@@ -134,3 +134,827 @@ math-grade-8,s08,,term,distance,seeded from m8-coordinate-distance words (stage 
 math-grade-8,s08,,term,coordinate,seeded from m8-coordinate-distance words (stage 4 fix 2026-11-24),planned,yes
 math-grade-8,s08,,term,horizontal,seeded from m8-coordinate-distance words (stage 4 fix 2026-11-24),planned,yes
 math-grade-8,s08,,term,vertical,seeded from m8-coordinate-distance words (stage 4 fix 2026-11-24),planned,yes
+math-grade-8,u01-1,,term,line of symmetry,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,parallel,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,right triangle,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,parallelogram,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,rectangle,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,point,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,endpoint,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,ray,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,line,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,segment,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,angle,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,vertex,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,degree,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-1,,term,perpendicular,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-1,,term,protractor,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-1,,term,straight angle,review of math-grade-4 u09-3,planned,no
+math-grade-8,u01-1,,term,square unit,review of math-grade-5 u03-2,planned,no
+math-grade-8,u01-1,,model,Paper triangle folded on its line of symmetry,review of math-grade-4 u09-5,planned,
+math-grade-8,u01-1,,model,Turnable outline and marked corners,review of math-grade-3 u08-1,planned,
+math-grade-8,u01-1,,routine,Partner turns,review of math-grade-3 u05-1,planned,
+math-grade-8,u01-1,,term,ordered pair,review of math-grade-6 unit 7 (ordered pair); planned only,planned,no
+math-grade-8,u01-1,,term,x-coordinate,review of math-grade-6 unit 7 (x-coordinate); planned only,planned,no
+math-grade-8,u01-1,,term,y-coordinate,review of math-grade-6 unit 7 (y-coordinate); planned only,planned,no
+math-grade-8,u01-1,,term,origin,review of math-grade-6 unit 7 (origin); planned only,planned,no
+math-grade-8,u01-1,,term,quadrant,review of math-grade-6 unit 7 (quadrant); planned only,planned,no
+math-grade-8,u01-1,,term,absolute value,review of math-grade-6 unit 7 (absolute value); planned only,planned,no
+math-grade-8,u01-1,,term,distance,review of math-grade-6 unit 7 (distance); planned only,planned,no
+math-grade-8,u01-1,,model,coordinate-plane,review of math-grade-6 unit 6 (coordinate-plane); planned only,planned,
+math-grade-8,u01-1,,term,scale drawing,review of math-grade-7 unit 1 (scale drawing); planned only,planned,no
+math-grade-8,u01-1,,term,scale factor,review of math-grade-7 unit 1 (scale factor); planned only,planned,no
+math-grade-8,u01-1,,term,scaled copy,review of math-grade-7 unit 1 (scaled copy); planned only,planned,no
+math-grade-8,u01-1,,term,triangle inequality,review of math-grade-7 unit 7 (triangle inequality); planned only,planned,no
+math-grade-8,u01-1,,term,supplementary,review of math-grade-7 unit 7 (supplementary); planned only,planned,no
+math-grade-8,u01-1,,term,polygon,review of math-grade-6 unit 1 (polygon); planned only,planned,no
+math-grade-8,u01-1,,term,reflection,review of math-grade-6 unit 7 (reflection); planned only; build the motion sense from the tracing,planned,yes
+math-grade-8,u01-1,,term,transformation,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,translation,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,rotation,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,clockwise,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,counterclockwise,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,center of rotation,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,line of reflection,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,image,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,notation,P′ for the image of P,Unit 1 notation for section 1.,planned,
+math-grade-8,u01-1,,notation,"(x,y) to (x+a,y+b)",Unit 1 notation for section 1.,planned,
+math-grade-8,u01-1,,notation,"Axis rules (x,-y) and (-x,y)",Unit 1 notation for section 1.,planned,
+math-grade-8,u01-1,,model,Tracing with a fixed reference point and marked paths,Unit 1 model for section 1.,planned,
+math-grade-8,u01-1,,routine,Exchange instructions without the prediction,Unit 1 routine for section 1.,planned,
+math-grade-8,u01-1,,routine,Replay a numbered chain,Unit 1 routine for section 1.,planned,
+math-grade-8,u01-1,,material,Translucent paper overlay with movable corner marks,Unit 1 material for section 1.,planned,
+math-grade-8,u01-1,,case,Turned flipped and doubled triangle puzzle,Unit 1 case for section 1.,planned,
+math-grade-8,u01-1,,case,Readiness 1 rectangle and scalene fold inventory,Reserved for the final ten minutes on day 1. Record separately.,planned,
+math-grade-8,u01-1,,case,Readiness 2 signed four-point plot,Reserved for the final ten minutes on day 1. Record separately.,planned,
+math-grade-8,u01-1,,case,Readiness 3 broken axis path,Reserved for the final ten minutes on day 1. Record separately.,planned,
+math-grade-8,u01-1,,case,Readiness 4 invented garden plan,Reserved for the final ten minutes on day 1. Record separately.,planned,
+math-grade-8,u01-1,,case,Strip closure and supplementary partner,Unit 1 case for section 1.,planned,
+math-grade-8,u01-1,,case,E2 crooked arrow route,"Reserved exit. Print three successive outlines of a crooked arrow on a square grid with the tail marked. For production move it seven left, then two down without turning.",planned,
+math-grade-8,u01-1,,case,E3 bent arms about H,Reserved exit. Print two bent arms on a grid about H. The first elbow is four squares right of H. Tips lie two farther right and one above the elbow.,planned,
+math-grade-8,u01-1,,case,E4 pennant and intermediate dot,"Reserved exit. On a grid with a marked center draw a pennant two right and one up from the center. Other corners lie five right and one up, and two right and three up. Star the first corner.",planned,
+math-grade-8,u01-1,,case,E5 fixed elbow with two directions,"Reserved exit. Show an L on a grid with elbow on a cross, arms eight up and three right. “Keep the elbow fixed. Point the long arm right and the short arm down.",planned,
+math-grade-8,u01-1,,case,Parallel mirrors and a slide,Unit 1 case for section 1.,planned,
+math-grade-8,u01-1,,case,E6 invented game board reflection,"Reserved exit. “A game board plan, invented for practice, has vertices (-4,1),(2,1),(2,-3),(-4,-3), one unit per square.",planned,
+math-grade-8,u01-2,,term,absolute value,review of math-grade-6 unit 7 (absolute value); planned only,planned,no
+math-grade-8,u01-2,,term,quadrant,review of math-grade-6 unit 7 (quadrant); planned only,planned,no
+math-grade-8,u01-2,,term,ordered pair,review of math-grade-6 unit 7 (ordered pair); planned only,planned,no
+math-grade-8,u01-2,,model,coordinate-plane,review of math-grade-6 unit 6 (coordinate-plane); planned only,planned,
+math-grade-8,u01-2,,model,Paper corner for a right angle,review of math-grade-4 u09-1,planned,
+math-grade-8,u01-2,,model,Tracing laid over an angle,review of math-grade-4 u09-1,planned,
+math-grade-8,u01-2,,term,protractor,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-2,,term,parallel,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-2,,term,vertical angles,review of math-grade-7 unit 7 (vertical angles); planned only,planned,no
+math-grade-8,u01-2,,term,corresponding,review of math-grade-7 unit 1 (corresponding); planned only; build the motion sense from the tracing,planned,yes
+math-grade-8,u01-2,,term,rigid transformation,Unit 1 term for section 2.,planned,yes
+math-grade-8,u01-2,,term,supporting line,Unit 1 term for section 2.,planned,yes
+math-grade-8,u01-2,,term,midpoint,review of math-grade-3 u06-4,planned,no
+math-grade-8,u01-2,,notation,x = c and y = c for vertical and horizontal lines,Unit 1 notation for section 2.,planned,
+math-grade-8,u01-2,,routine,Test a spoken rule at each corner,Unit 1 routine for section 2.,planned,
+math-grade-8,u01-2,,routine,Choose and compare overlay and measurement,Unit 1 routine for section 2.,planned,
+math-grade-8,u01-2,,model,Slanted ladder for line and angle tests,Unit 1 model for section 2.,planned,
+math-grade-8,u01-2,,model,Half-turn about the midpoint between crossings,Unit 1 model for section 2.,planned,
+math-grade-8,u01-2,,investigation,Four preservation tests under each rigid move,Unit 1 investigation for section 2.,planned,
+math-grade-8,u01-2,,case,E7 triangle rule with a separate reflection,"Reserved exit. “For triangle (-3,-4),(2,-4),(-3,-2), (a) write the rule for moving three left and two up. Verify all images. Use absolute values to show the horizontal side keeps its length.",planned,
+math-grade-8,u01-2,,case,E8 short tick on a turned strip,Reserved exit. Print a gridded strip between parallel lines with a five-square marked segment along one edge. A diagonal ray from its left end rises one for each square right.,planned,
+math-grade-8,u01-2,,case,Alternating triangle border,Unit 1 case for section 2.,planned,
+math-grade-8,u01-2,,case,E9 four blades and an interior dot,Reserved exit. Print a four-blade arrangement around O with a dot in each blade. The first dot lies three right and two below O. Make successive blades by clockwise quarter-turns.,planned,
+math-grade-8,u01-2,,case,E10 slide beyond a printed line,"Reserved exit. “A line goes through (1,-6) and (3,-1). It slides four right and ten up. Why is its image the same line or a distinct parallel?” Give an open grid.",planned,
+math-grade-8,u01-2,,case,M1 translated line with marked endpoints,Reserved for day 11 opening. Return before the day 12 comparison.,planned,
+math-grade-8,u01-2,,case,M2 turn of a 62 degree opening,Reserved for day 11 opening. Return before the day 12 comparison.,planned,
+math-grade-8,u01-2,,case,M3 vertical pair across a mirror,Reserved for day 11 opening. Return before the day 12 comparison.,planned,
+math-grade-8,u01-2,,case,Triangular composite around a corner,Unit 1 case for section 2.,planned,
+math-grade-8,u01-2,,case,E11 reflected square seam,Reserved exit. Print one square with labeled corners and empty grid space to its right. Mark its right edge as the seam. “Complete the pair by reflecting the left square across the seam.,planned,
+math-grade-8,u01-3,,term,quadrilateral,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-3,,term,vertical angles,review of math-grade-7 unit 7 (vertical angles); planned only,planned,no
+math-grade-8,u01-3,,term,supplementary,review of math-grade-7 unit 7 (supplementary); planned only,planned,no
+math-grade-8,u01-3,,term,congruent,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,sequence of transformations,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,map onto,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,transversal,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,alternate interior angles,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,corresponding angles,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,same-side interior angles,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,model,Hinged square with changed openings,Unit 1 model for section 3.,planned,
+math-grade-8,u01-3,,model,Wedge carried between crossings,Unit 1 model for section 3.,planned,
+math-grade-8,u01-3,,routine,Check every vertex in boundary order,Unit 1 routine for section 3.,planned,
+math-grade-8,u01-3,,routine,Challenge a claim with an invariant measurement,Unit 1 routine for section 3.,planned,
+math-grade-8,u01-3,,case,E12 equal-area square and slanted parallelogram,"Reserved exit. Print two closed outlines with equal area marked on each. One is a square of side ten. The other is a parallelogram with base ten, height ten and top shifted sideways.",planned,
+math-grade-8,u01-3,,case,E13 route through a required first stop,"Reserved exit. On one grid label the corners in order (1,4),(1,7),(3,7),(4,4) and their targets (2,-6),(5,-6),(5,-8),(2,-9). The first corner must visit (4,-1) after move one.",planned,
+math-grade-8,u01-3,,case,One by sixteen and four by four comparison,Unit 1 case for section 3.,planned,
+math-grade-8,u01-3,,case,Curved outline span test,Unit 1 case for section 3.,planned,
+math-grade-8,u01-3,,case,E14 frames of perimeter 36,Reserved exit. “Two rectangular frames each have a boundary length of 36 units. One is 7 by 11. The other is 5 by 13.,planned,
+math-grade-8,u01-3,,case,E15 sideways transversal UXY and VYX,Reserved exit. Print two vertical parallel lines cut by a line climbing right. Label crossings X on the left and Y on the right. Put U above X on the left line and V below Y on the right.,planned,
+math-grade-8,u01-4,,model,Paper angle pieces that fill a whole,review of math-grade-4 u09-3,planned,
+math-grade-8,u01-4,,term,straight angle,review of math-grade-4 u09-3,planned,no
+math-grade-8,u01-4,,term,adjacent,review of math-grade-7 unit 7 (adjacent); planned only,planned,no
+math-grade-8,u01-4,,routine,Return and repair,review of math-grade-3 u05-1,planned,
+math-grade-8,u01-4,,term,angle sum,Unit 1 term for section 4.,planned,yes
+math-grade-8,u01-4,,term,exterior angle,Unit 1 term for section 4.,planned,yes
+math-grade-8,u01-4,,term,repeating unit,Unit 1 term for section 4.,planned,yes
+math-grade-8,u01-4,,model,Two turned triangle copies on a common parallel,Unit 1 model for section 4.,planned,
+math-grade-8,u01-4,,investigation,Rearrange corners and justify a straight angle,Unit 1 investigation for section 4.,planned,
+math-grade-8,u01-4,,routine,Written seam and angle questions before independent revision,Unit 1 routine for section 4.,planned,
+math-grade-8,u01-4,,case,E16 wide corner objection,"Reserved exit. Print a wide obtuse triangle with corners named R, S and T. Beside it draw a straight edge with a single point marked.",planned,
+math-grade-8,u01-4,,case,Exterior calculation with 39 and 74 degrees,Unit 1 case for section 4.,planned,
+math-grade-8,u01-4,,case,E17 ray LH splitting MLD,Reserved exit. Print triangle KLM with K left of L and M above the base between them horizontally. Extend KL beyond L to D. Draw ray LH parallel to KM pointing up and right inside angle MLD.,planned,
+math-grade-8,u01-4,,case,Parallelogram border anchor,Unit 1 case for section 4.,planned,
+math-grade-8,u01-4,,case,P1 parallel through A with exterior at C,Day 18 draft with peer questions. Independent revision and sole score on day 19.,planned,
+math-grade-8,u01-4,,case,P2 right triangle repeat in two directions,Day 18 draft with peer questions. Independent revision and sole score on day 19.,planned,
+math-grade-8,u01-4,,case,E18 alternating dots in a marked strip,Reserved exit. Print a row of equal upright rectangles seven wide and five high. Mark each with a dot. In the first and third the dot is one right and two up from the lower left.,planned,
+math-grade-8,u01-4,,case,S1 three images of a five-unit segment and line,Day 19 independent work. Keep this case out of practice.,planned,
+math-grade-8,u01-4,,case,S2 three images of a 47 degree opening,Day 19 independent work. Keep this case out of practice.,planned,
+math-grade-8,u01-4,,case,S3 horizontal pair under three moves,Day 19 independent work. Keep this case out of practice.,planned,
+math-grade-8,u01-4,,case,S4 triangle sequence and equal-area rectangles,Unit 1 case for section 4.,planned,
+math-grade-8,u01-4,,case,Retry opposite corners and symmetry fold,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-4,,case,Retry scaffold with a 35 degree opening,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-4,,case,Retry quadrilateral route or square area comparison,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-4,,case,Retry exterior and transversal from 43 degrees,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-4,,case,Retry square neighbors in rows and columns,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-1,,case,"Horizontal-first rebuild at (5,-3)",Day 2 guided practice.,planned,
+math-grade-8,u01-1,,case,"Move (6,-7) four left and eight up","Day 6 worked rule gives (2,1).",planned,
+math-grade-8,u01-1,,case,Seven by three coverage retry model,Day 6 guided rectangle. Count 21 squares.,planned,
+math-grade-8,u01-2,,case,28 degree practice ray,Day 8 scale reading before the angle tests.,planned,
+math-grade-8,u01-3,,case,64 degree transversal wedge,Day 15 practice. Same-side partner 116 degrees.,planned,
+math-grade-8,u01-4,,case,103 degree adjacent angle,Day 16 example. Exterior 77 degrees.,planned,
+math-grade-8,u02-1,,term,scale drawing,review of math-grade-7 unit 1 (scale drawing); planned only,planned,no
+math-grade-8,u02-1,,term,scaled copy,review of math-grade-7 unit 1 (scaled copy); planned only,planned,no
+math-grade-8,u02-1,,term,scale factor,review of math-grade-7 unit 1 (scale factor); planned only,planned,no
+math-grade-8,u02-1,,term,corresponding,review of math-grade-7 unit 1 (corresponding); planned only,planned,no
+math-grade-8,u02-1,,term,scale,review of math-grade-7 unit 1 (scale); planned only,planned,no
+math-grade-8,u02-1,,term,ordered pair,review of math-grade-6 unit 7 (ordered pair); planned only,planned,no
+math-grade-8,u02-1,,term,x-coordinate,review of math-grade-6 unit 7 (x-coordinate); planned only,planned,no
+math-grade-8,u02-1,,term,y-coordinate,review of math-grade-6 unit 7 (y-coordinate); planned only,planned,no
+math-grade-8,u02-1,,term,origin,review of math-grade-6 unit 7 (origin); planned only,planned,no
+math-grade-8,u02-1,,term,quadrant,review of math-grade-6 unit 7 (quadrant); planned only,planned,no
+math-grade-8,u02-1,,term,distance,review of math-grade-6 unit 7 (distance); planned only,planned,no
+math-grade-8,u02-1,,term,axis,review of math-grade-5 unit 10 (axis); planned only,planned,no
+math-grade-8,u02-1,,term,millimeter,review of math-grade-5 u08-1; planned only,planned,no
+math-grade-8,u02-1,,term,radius,review of math-grade-7 unit 3 (radius); planned only,planned,no
+math-grade-8,u02-1,,term,quotient,review of math-grade-7 unit 5 (quotient); planned only,planned,no
+math-grade-8,u02-1,,term,point,review of math-grade-4 u09-1,planned,no
+math-grade-8,u02-1,,term,line,review of math-grade-4 u09-1,planned,no
+math-grade-8,u02-1,,term,endpoint,review of math-grade-4 u09-1,planned,no
+math-grade-8,u02-1,,term,segment,review of math-grade-4 u09-1,planned,no
+math-grade-8,u02-1,,term,ray,review of math-grade-4 u09-1,planned,no
+math-grade-8,u02-1,,term,angle,review of math-grade-4 u09-1,planned,no
+math-grade-8,u02-1,,term,vertex,review of math-grade-4 u09-1,planned,no
+math-grade-8,u02-1,,term,quadrilateral,review of math-grade-4 u09-1,planned,no
+math-grade-8,u02-1,,term,perpendicular,review of math-grade-4 u09-2,planned,no
+math-grade-8,u02-1,,term,degree,review of math-grade-4 u09-2,planned,no
+math-grade-8,u02-1,,term,rectangle,review of math-grade-4 u09-4,planned,no
+math-grade-8,u02-1,,term,triangle,review of math-grade-3 u08-1,planned,no
+math-grade-8,u02-1,,term,pentagon,review of math-grade-3 u08-1,planned,no
+math-grade-8,u02-1,,term,polygon,review of math-grade-3 u08-2,planned,no
+math-grade-8,u02-1,,term,ruler,review of math-grade-3 u08-2,planned,no
+math-grade-8,u02-1,,model,Turnable outline and marked corners,review of math-grade-3 u08-1,planned,
+math-grade-8,u02-1,,model,Tracing laid over an angle,review of math-grade-4 u09-1,planned,
+math-grade-8,u02-1,,routine,Partner turns,review of math-grade-3 u08-2,planned,
+math-grade-8,u02-1,,term,transformation,review of math-grade-8 u01-1; planned only,planned,no
+math-grade-8,u02-1,,term,translation,review of math-grade-8 u01-1; planned only,planned,no
+math-grade-8,u02-1,,term,rotation,review of math-grade-8 u01-1; planned only,planned,no
+math-grade-8,u02-1,,term,reflection,review of math-grade-8 u01-1; planned only,planned,no
+math-grade-8,u02-1,,term,clockwise,review of math-grade-8 u01-1; planned only,planned,no
+math-grade-8,u02-1,,term,counterclockwise,review of math-grade-8 u01-1; planned only,planned,no
+math-grade-8,u02-1,,term,image,review of math-grade-8 u01-1; planned only,planned,no
+math-grade-8,u02-1,,term,center of rotation,review of math-grade-8 u01-1; planned only,planned,no
+math-grade-8,u02-1,,term,line of reflection,review of math-grade-8 u01-1; planned only,planned,no
+math-grade-8,u02-1,,term,rigid transformation,review of math-grade-8 u01-2; planned only,planned,no
+math-grade-8,u02-1,,model,coordinate-plane,review of math-grade-8 u01-1; planned only,planned,
+math-grade-8,u02-1,,model,Tracing with a fixed reference point and marked paths,review of math-grade-8 u01-1; planned only,planned,
+math-grade-8,u02-1,,case,Turned flipped and doubled triangle puzzle,review of math-grade-8 u01-1; planned only,planned,
+math-grade-8,u02-1,,notation,P′ for the image of P,review of math-grade-8 u01-1; planned only,planned,
+math-grade-8,u02-1,,notation,"(x,y) to (x+a,y+b)",review of math-grade-8 u01-1; planned only,planned,
+math-grade-8,u02-1,,notation,"Axis rules (x,-y) and (-x,y)",review of math-grade-8 u01-1; planned only,planned,
+math-grade-8,u02-1,,term,dilation,Day 22 names the move. Day 23 fixes the center and multiplies every other distance on its ray by the same positive number.,planned,yes
+math-grade-8,u02-1,,term,center of dilation,Day 22. The fixed point from which to follow each path and measure.,planned,yes
+math-grade-8,u02-1,,term,preimage,Day 25. The starting figure before the move.,planned,yes
+math-grade-8,u02-1,,notation,CP′ = k × CP,Day 23. Compare distances from the chosen center C.,planned,
+math-grade-8,u02-1,,notation,"(x,y) → (kx,ky)",Day 25. This rule uses the origin as center.,planned,
+math-grade-8,u02-1,,notation,"(-y,x), (y,-x), (-x,-y)","Day 25. Origin quarter-turns counterclockwise and clockwise, then the half-turn.",planned,
+math-grade-8,u02-1,,model,Rectangles sharing a corner and two edge directions,Day 22. Follow the opposite corners on a ray.,planned,
+math-grade-8,u02-1,,model,Distance rings with rays from the center,Day 23. Connect the distance ratio to a positive scale factor and remove rings on day 24.,planned,
+math-grade-8,u02-1,,model,Gridless ruler construction on center rays,Days 23 and 24. Check direction before length.,planned,
+math-grade-8,u02-1,,model,Signed offsets from a fixed vertex,"Day 25. Subtract center coordinates, scale and add back.",planned,
+math-grade-8,u02-1,,routine,Sort written coordinate rules and test by plotting,Day 26. Give rules without completed images.,planned,
+math-grade-8,u02-1,,routine,Request missing dilation data,"Day 26. Request vertices, factor and center before drawing.",planned,
+math-grade-8,u02-1,,case,"Rectangle hook with 2 by 3, 4 by 6 and 4 by 5",Day 21. Return factor one half and rigid overlays.,planned,
+math-grade-8,u02-1,,case,Tripled five by eight rectangle,Day 21. Compare a scaled drawing and a translated original.,planned,
+math-grade-8,u02-1,,case,E21 vertical mirror span across zero,"Reserved. (8,-6) and (8,7).",planned,
+math-grade-8,u02-1,,case,"Aligned rectangles of widths 3, 6 and 9",Day 22. Compare each copy with the original.,planned,
+math-grade-8,u02-1,,case,E22 segment fan about O,Reserved. Compare AB and CD on rays through X and Y.,planned,
+math-grade-8,u02-1,,case,Boundary and interior distances of 20 and 40 mm,Day 23. Scale to 50 and 100 mm.,planned,
+math-grade-8,u02-1,,case,E23 travel toward K,Reserved. 14 mm traveled with 21 mm remaining.,planned,
+math-grade-8,u02-1,,case,Gridless triangle and pentagon,"Day 24. Enlarge from a vertex, reduce from inside or replace with an outside center.",planned,
+math-grade-8,u02-1,,case,E24 quadrilateral JKLM about H,"Reserved. Distances 30, 45, 54 and 36 mm with J prime at 20.",planned,
+math-grade-8,u02-1,,case,"Origin path from (5,-2) at triple scale","Day 25. Contrast with doubling about (4,4).",planned,
+math-grade-8,u02-1,,case,E25 bent line crossing both axes,"Reserved. Origin factor 3/4, test both spans.",planned,
+math-grade-8,u02-1,,case,"Quadrant II retrieval at (-5,4)",Day 26. Reflect across the horizontal axis.,planned,
+math-grade-8,u02-1,,case,E26 paired endpoints for a clockwise turn,"Reserved. (6,-9) and (7,-3).",planned,
+math-grade-8,u02-2,,term,square,review of math-grade-4 u09-4,planned,no
+math-grade-8,u02-2,,term,rhombus,review of math-grade-4 u09-4,planned,no
+math-grade-8,u02-2,,term,right triangle,review of math-grade-4 u09-4,planned,no
+math-grade-8,u02-2,,term,parallel,review of math-grade-4 u09-4,planned,no
+math-grade-8,u02-2,,term,protractor,review of math-grade-4 u09-2,planned,no
+math-grade-8,u02-2,,term,straight angle,review of math-grade-4 u09-3,planned,no
+math-grade-8,u02-2,,term,ratio,review of math-grade-6 unit 2 (ratio); planned only,planned,no
+math-grade-8,u02-2,,term,proportional relationship,review of math-grade-7 unit 2 (proportional relationship); planned only,planned,no
+math-grade-8,u02-2,,term,unit rate,review of math-grade-7 unit 2 (unit rate); planned only,planned,no
+math-grade-8,u02-2,,term,vertical angles,review of math-grade-7 unit 7 (vertical angles); planned only,planned,no
+math-grade-8,u02-2,,term,adjacent,review of math-grade-7 unit 7 (adjacent); planned only,planned,no
+math-grade-8,u02-2,,term,congruent,review of math-grade-8 u01-3; planned only,planned,no
+math-grade-8,u02-2,,term,sequence of transformations,review of math-grade-8 u01-3; planned only,planned,no
+math-grade-8,u02-2,,term,map onto,review of math-grade-8 u01-3; planned only,planned,no
+math-grade-8,u02-2,,term,transversal,review of math-grade-8 u01-3; planned only,planned,no
+math-grade-8,u02-2,,term,alternate interior angles,review of math-grade-8 u01-3; planned only,planned,no
+math-grade-8,u02-2,,term,corresponding angles,review of math-grade-8 u01-3; planned only,planned,no
+math-grade-8,u02-2,,term,same-side interior angles,review of math-grade-8 u01-3; planned only,planned,no
+math-grade-8,u02-2,,term,angle sum,review of math-grade-8 u01-4; planned only,planned,no
+math-grade-8,u02-2,,routine,Exchange instructions without the prediction,review of math-grade-8 u01-1; planned only,planned,
+math-grade-8,u02-2,,routine,Replay a numbered chain,review of math-grade-8 u01-1; planned only,planned,
+math-grade-8,u02-2,,routine,Check every vertex in boundary order,review of math-grade-8 u01-3; planned only,planned,
+math-grade-8,u02-2,,model,coordinate-plane,review of math-grade-8 u01-2; planned only,planned,
+math-grade-8,u02-2,,model,Paper angle pieces that fill a whole,review of math-grade-4 u09-3,planned,
+math-grade-8,u02-2,,term,similar,Day 27. One figure can be carried onto the other by rigid moves and dilations.,planned,yes
+math-grade-8,u02-2,,term,similarity transformation,Day 27. A mapping made from rigid moves and dilations.,planned,yes
+math-grade-8,u02-2,,term,leg,Day 28. Either side meeting at the right angle in a right triangle.,planned,yes
+math-grade-8,u02-2,,term,angle-angle,Day 29. Two equal pairs of corresponding angles establish triangle similarity.,planned,yes
+math-grade-8,u02-2,,term,slope triangle,Day 31. A right triangle with horizontal and vertical legs and its slanted side along the line.,planned,yes
+math-grade-8,u02-2,,term,rise,Day 31. The vertical change for a step to the right on a rising line.,planned,yes
+math-grade-8,u02-2,,term,run,Day 31. The horizontal change for that step.,planned,yes
+math-grade-8,u02-2,,term,slope,Day 31. The common ratio of rise to run on a rising line.,planned,yes
+math-grade-8,u02-2,,model,Base alignment and intersecting angle rays,Day 29. Match one side and see why the third vertex is forced.,planned,
+math-grade-8,u02-2,,model,Slope triangles on one rising line,Day 31. Right angles and matching inclinations justify the common ratio.,planned,
+math-grade-8,u02-2,,routine,Compare side quotients within and across figures,Days 28 and 30. Hold correspondence and order fixed.,planned,
+math-grade-8,u02-2,,routine,Record rise and run for separated triangles,Day 31. Compare quotients and explain cancellation.,planned,
+math-grade-8,u02-2,,case,Reflected outline doubled about an endpoint,Day 27. Replay with overlays.,planned,
+math-grade-8,u02-2,,case,Reverse a pentagon route,Day 27. Undo the last move first.,planned,
+math-grade-8,u02-2,,case,E27 nested marked squares,Reserved. Side 18 to side 6 with two marked corners.,planned,
+math-grade-8,u02-2,,case,M1 ABC to DEF by enlargement and translation,Mid-unit check on day 28. Hold for independent work.,planned,
+math-grade-8,u02-2,,case,M2 separate images of PQR,Mid-unit check on day 28. Four separate rules.,planned,
+math-grade-8,u02-2,,case,Square against a slanted rhombus,Day 28. Compare angles after checking equal sides.,planned,
+math-grade-8,u02-2,,case,Tripled right triangle with legs 6 and 10,Day 28. Compare internal quotients.,planned,
+math-grade-8,u02-2,,case,Covered side of a quadrupled quadrilateral,Day 28. 13 becomes 52.,planned,
+math-grade-8,u02-2,,case,E28 shifted rectangle labels WXYZ and JKLM,"Reserved. 22, 33 and 38 mm.",planned,
+math-grade-8,u02-2,,case,M1 retry from vertical to leftward,"Day 29. (0,8) to (-12,0) with a fixed endpoint.",planned,
+math-grade-8,u02-2,,case,Unequal bases with 48 and 67 degree openings,Day 29. Drawn rays replace loose pieces.,planned,
+math-grade-8,u02-2,,case,Triangle pair with 54 and 71 degree openings,Day 29. Compare intersections.,planned,
+math-grade-8,u02-2,,case,E29 crossing at Z with one marked angle pair,Reserved. Explain AZB and CZD.,planned,
+math-grade-8,u02-2,,case,"M2 retry at (-6,-8)",Day 30 or shortened day 31. One assigned rule.,planned,
+math-grade-8,u02-2,,case,"Sides 5, 7, 9 and 20, 28, 36",Day 30. Within and across quotients.,planned,
+math-grade-8,u02-2,,case,"Covered 25 on a scaled 6, 8, 10 triangle",Day 30. Verify with a second quotient.,planned,
+math-grade-8,u02-2,,case,"E30 near match with sides 27, 36, 47","Reserved. Compare with 9, 12, 16.",planned,
+math-grade-8,u02-2,,case,"Proportional graph through (4,12)",Day 31. Retrieve the unit step.,planned,
+math-grade-8,u02-2,,case,"Rising line from (0,2) through (5,6)",Day 31. Extend by a slope triangle.,planned,
+math-grade-8,u02-2,,case,E31 combined steps on UV and VW,Reserved. 14 right and 8 up followed by 21 right and 12 up.,planned,
+math-grade-8,u02-3,,term,variable,review of math-grade-6 unit 6 (variable); planned only,planned,no
+math-grade-8,u02-3,,term,equation,review of math-grade-7 unit 2 (equation); planned only,planned,no
+math-grade-8,u02-3,,term,estimate,review of math-grade-7 unit 5 (estimate); planned only,planned,no
+math-grade-8,u02-3,,term,circle,review of math-grade-3 u06-4,planned,no
+math-grade-8,u02-3,,term,midpoint,review of math-grade-3 u06-4,planned,no
+math-grade-8,u02-3,,term,radius,review of math-grade-7 unit 3 (radius); planned only,planned,no
+math-grade-8,u02-3,,term,supplementary,review of math-grade-7 unit 7 (supplementary); planned only,planned,no
+math-grade-8,u02-3,,model,Paper corner for a right angle,review of math-grade-4 u09-1,planned,
+math-grade-8,u02-3,,model,coordinate-plane,review of math-grade-8 u01-2; planned only,planned,
+math-grade-8,u02-3,,model,Half-turn about the midpoint between crossings,review of math-grade-8 u01-2; planned only,planned,
+math-grade-8,u02-3,,model,Wedge carried between crossings,review of math-grade-8 u01-3; planned only,planned,
+math-grade-8,u02-3,,model,Two turned triangle copies on a common parallel,review of math-grade-8 u01-4; planned only,planned,
+math-grade-8,u02-3,,term,angle sum,review of math-grade-8 u01-4; planned only,planned,no
+math-grade-8,u02-3,,term,exterior angle,review of math-grade-8 u01-4; planned only,planned,no
+math-grade-8,u02-3,,routine,Return and repair,review of math-grade-8 u01-4; planned only,planned,
+math-grade-8,u02-3,,model,Slope triangle from an anchor to a variable point,Day 32. Relate differences to the two legs. Remove prepared triangles on day 33.,planned,
+math-grade-8,u02-3,,model,Parallel light rays over level ground,Day 34. Use supplied diagrams only.,planned,
+math-grade-8,u02-3,,notation,y-4 = (x-1)/2,"Day 32. Use coordinate changes from (1,4) for one rising line.",planned,
+math-grade-8,u02-3,,routine,Test a plotted point by substituting changes,Days 32 and 33. Check both legs against a fixed starting point.,planned,
+math-grade-8,u02-3,,routine,Written measurement question and independent revision,Days 34 and 35. Score once after revision.,planned,
+math-grade-8,u02-3,,case,"Half-rise steps from (1,4)","Day 32. Double the step to (7,7).",planned,
+math-grade-8,u02-3,,case,E32 run beyond the second point,"Reserved. From (2,3) through (10,9), then 15 up.",planned,
+math-grade-8,u02-3,,case,"Dilate the slope triangle at (2,2)","Day 33. (5,3) goes to (8,4).",planned,
+math-grade-8,u02-3,,case,"Plotted tests from (4,5)","Day 33. Test (6,9) and (7,10).",planned,
+math-grade-8,u02-3,,case,"E33 proposed point (36,21)","Reserved. Rise 7 for run 11 from (3,7).",planned,
+math-grade-8,u02-3,,case,Uprights on one sight line,"Day 34. Invented for practice, distances 4 and 10 m.",planned,
+math-grade-8,u02-3,,case,P1 pole and second vertical object,"Invented for practice. Reserve the 1.6, 2.8 and 14 m shadow setup for day 34 and day 35 revision.",planned,
+math-grade-8,u02-3,,case,E34 triangular courtyard plan,"Reserved. Invented for practice, 13 cm for 39 m and a leg of 8.9 cm.",planned,
+math-grade-8,u02-3,,case,"S2 triangle with center B at (-2,3)",Day 35. Reserve separate images and size effects.,planned,
+math-grade-8,u02-3,,case,S3a parallel crossings P and Q,Day 35. Reserve three general relationships.,planned,
+math-grade-8,u02-3,,case,S3b auxiliary parallel through T,Day 35. Reserve arbitrary TUV.,planned,
+math-grade-8,u02-3,,case,S3c extension beyond V to W,Day 35. Reserve exterior TVW.,planned,
+math-grade-8,u02-3,,case,S3d general ABC and DEF angle argument,Day 35. Reserve arbitrary alignment and dilation argument.,planned,
+math-grade-8,u02-3,,case,"E36 marked 38 degree angle about (3,1)",Independent dilation retry.,planned,
+math-grade-8,u02-3,,case,E36 circles of radii 12 and 3,Independent sequence retry.,planned,
+math-grade-8,u02-3,,case,"E36 coordinate retry from (8,-11)",One assigned effect.,planned,
+math-grade-8,u02-3,,case,E36 nested apex triangles,Independent angle-angle retry with bases 17 and 34.,planned,
+math-grade-8,u02-3,,case,E36 perpendicular height for base 26,Independent ratio retry with larger base 65 and height 45.,planned,
+math-grade-8,u02-3,,case,E36 extended side with an opposite parallel,Independent exterior or transversal retry.,planned,
+math-grade-8,u03-1,,routine,Partner turns,review of math-grade-8 u01-1. planned only,planned,
+math-grade-8,u03-1,,model,coordinate-plane,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-2,,routine,Partner turns,review of math-grade-8 u01-1. planned only,planned,
+math-grade-8,u03-2,,model,coordinate-plane,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-3,,routine,Partner turns,review of math-grade-8 u01-1. planned only,planned,
+math-grade-8,u03-3,,model,coordinate-plane,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-4,,routine,Partner turns,review of math-grade-8 u01-1. planned only,planned,
+math-grade-8,u03-4,,model,coordinate-plane,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-2,,routine,Return and repair,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-4,,routine,Return and repair,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-1,,term,proportional relationship,review of math-grade-7 unit 2 (proportional relationship). planned only,planned,no
+math-grade-8,u03-1,,term,constant of proportionality,review of math-grade-7 unit 2 (constant of proportionality). planned only,planned,no
+math-grade-8,u03-1,,term,unit rate,review of math-grade-7 unit 2 (unit rate). planned only,planned,no
+math-grade-8,u03-1,,term,equation,review of math-grade-7 unit 2 (equation). planned only,planned,no
+math-grade-8,u03-1,,term,y = kx,review of math-grade-7 unit 2 (y = kx). planned only,planned,no
+math-grade-8,u03-1,,term,origin,review of math-grade-7 unit 2 (origin). planned only,planned,no
+math-grade-8,u03-1,,term,straight line,review of math-grade-7 unit 2 (straight line). planned only,planned,no
+math-grade-8,u03-1,,term,point,review of math-grade-7 unit 2 (point). planned only,planned,no
+math-grade-8,u03-1,,term,steepness,review of math-grade-7 unit 2 (steepness). planned only,planned,no
+math-grade-8,u03-1,,term,per,review of math-grade-7 unit 4 (per). planned only,planned,no
+math-grade-8,u03-1,,term,ratio of fractions,review of math-grade-7 unit 4 (ratio of fractions). planned only,planned,no
+math-grade-8,u03-1,,term,complex fraction,review of math-grade-7 unit 4 (complex fraction). planned only,planned,no
+math-grade-8,u03-1,,term,scale,review of math-grade-7 unit 1 (scale). planned only,planned,no
+math-grade-8,u03-1,,term,ratio,review of math-grade-6 unit 2 (ratio). planned only,planned,no
+math-grade-8,u03-1,,term,table,review of math-grade-6 unit 2 (table). planned only,planned,no
+math-grade-8,u03-1,,term,variable,review of math-grade-6 unit 6 (variable). planned only,planned,no
+math-grade-8,u03-1,,term,graph,review of math-grade-6 unit 6 (graph). planned only,planned,no
+math-grade-8,u03-1,,term,ordered pair,review of math-grade-6 unit 7 (ordered pair). planned only,planned,no
+math-grade-8,u03-1,,term,x-coordinate,review of math-grade-6 unit 7 (x-coordinate). planned only,planned,no
+math-grade-8,u03-1,,term,y-coordinate,review of math-grade-6 unit 7 (y-coordinate). planned only,planned,no
+math-grade-8,u03-1,,term,axis,review of math-grade-5 u10-1. planned only,planned,no
+math-grade-8,u03-1,,model,function-table,review of math-grade-7 unit 2 (function-table). planned only,planned,
+math-grade-8,u03-1,,term,scale factor,review of math-grade-8 u02-1. planned only,planned,no
+math-grade-8,u03-1,,term,dilation,review of math-grade-8 u02-1. planned only,planned,no
+math-grade-8,u03-1,,term,reflection,review of math-grade-8 u02-1. planned only,planned,no
+math-grade-8,u03-1,,term,slope,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-1,,term,rise,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-1,,term,run,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-1,,term,slope triangle,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-1,,term,angle-angle,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-1,,term,similar,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-1,,model,Slope triangles on one rising line,review of math-grade-8 u02-2. planned only,planned,
+math-grade-8,u03-1,,case,"Proportional graph through (4,12)",review of math-grade-8 u02-2. planned only,planned,
+math-grade-8,u03-2,,term,corresponding angles,review of math-grade-8 u01-3. planned only,planned,no
+math-grade-8,u03-2,,term,translation,review of math-grade-8 u01-1. planned only,planned,no
+math-grade-8,u03-2,,term,reflection,review of math-grade-8 u01-1. planned only,planned,no
+math-grade-8,u03-2,,term,angle-angle,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-2,,term,leg,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-2,,term,slope triangle,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-2,,routine,Record rise and run for separated triangles,review of math-grade-8 u02-2. planned only,planned,
+math-grade-8,u03-2,,model,Slope triangle from an anchor to a variable point,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-2,,term,difference,review of math-grade-7 unit 5 (difference). planned only,planned,no
+math-grade-8,u03-2,,term,sign,review of math-grade-7 unit 5 (sign). planned only,planned,no
+math-grade-8,u03-2,,term,quotient,review of math-grade-7 unit 5 (quotient). planned only,planned,no
+math-grade-8,u03-2,,term,coefficient,review of math-grade-6 unit 6 (coefficient). planned only,planned,no
+math-grade-8,u03-2,,term,milliliter,review of math-grade-4 u06-2,planned,no
+math-grade-8,u03-3,,routine,Record rise and run for separated triangles,review of math-grade-8 u02-2. planned only,planned,
+math-grade-8,u03-3,,case,"Rising line from (0,2) through (5,6)",review of math-grade-8 u02-2. planned only,planned,
+math-grade-8,u03-3,,routine,Test a plotted point by substituting changes,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-3,,term,scale factor,review of math-grade-8 u02-1. planned only,planned,no
+math-grade-8,u03-3,,term,parallel,review of math-grade-8 u01-2. planned only,planned,no
+math-grade-8,u03-3,,term,solution,review of math-grade-6 unit 6 (solution). planned only,planned,no
+math-grade-8,u03-3,,term,ordered pair,review of math-grade-6 unit 7 (ordered pair). planned only,planned,no
+math-grade-8,u03-3,,term,horizontal,review of math-grade-5 u10-1. planned only,planned,no
+math-grade-8,u03-3,,term,vertical,review of math-grade-5 u10-1. planned only,planned,no
+math-grade-8,u03-4,,routine,Written measurement question and independent revision,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-4,,routine,Test a plotted point by substituting changes,review of math-grade-8 u02-3. planned only,planned,
+math-grade-8,u03-4,,case,"Proportional graph through (4,12)",review of math-grade-8 u02-2. planned only,planned,
+math-grade-8,u03-4,,term,similar,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-4,,term,angle-angle,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-4,,term,slope triangle,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u03-4,,term,scale factor,review of math-grade-8 u02-1. planned only,planned,no
+math-grade-8,u03-4,,term,unit rate,review of math-grade-7 unit 2 (unit rate). planned only,planned,no
+math-grade-8,u03-4,,term,proportional relationship,review of math-grade-7 unit 2 (proportional relationship). planned only,planned,no
+math-grade-8,u03-1,,term,representation,"Day 39. A way to show the relationship, such as an equation or graph.",planned,yes
+math-grade-8,u03-1,,term,linear relationship,Day 41. Equal input steps give equal changes and the graph lies on a straight line.,planned,yes
+math-grade-8,u03-1,,term,initial value,Day 41. The output at input zero.,planned,yes
+math-grade-8,u03-1,,term,rate of change,Day 41. The change in output per unit of input.,planned,yes
+math-grade-8,u03-1,,notation,y = mx,Day 38. Write the proportional rule with m for the slope.,planned,
+math-grade-8,u03-1,,model,One-second strip divided into halves,Day 37. Relate fractional travel to a unit rate.,planned,
+math-grade-8,u03-1,,model,graph-of-function,Day 38. Connect the height at one to the slope through zero. Leave the function name to unit 6.,planned,
+math-grade-8,u03-1,,model,Fixed platform with repeated block outlines,Day 41. Keep the base when counting equal increases.,planned,
+math-grade-8,u03-1,,routine,Read axis units before comparing slopes,Days 38 to 40. Recover the two scales separately.,planned,
+math-grade-8,u03-1,,routine,Supply a missing representation,Day 39. Work from two forms and check units.,planned,
+math-grade-8,u03-1,,case,Two drawing robots,Day 37 hook. Three quarters of a meter in half a second against d = 2t. Reuse in practice only.,planned,
+math-grade-8,u03-1,,case,E37 missing output at 42,Equal input intervals of 14 and changes of 22.,planned,
+math-grade-8,u03-1,,case,Rescaled graphs for slopes 3 and 6,Day 38. Identify by height at one.,planned,
+math-grade-8,u03-1,,case,E38 spool tick intersection,Read 24 seconds and 33 centimeters on unequal axes.,planned,
+math-grade-8,u03-1,,case,Plot from 9 centimeters per minute,Day 39. Choose a scale for L = 9t.,planned,
+math-grade-8,u03-1,,case,E39 plotter at 1.7 centimeters per second,Create a table and graph from the equation.,planned,
+math-grade-8,u03-1,,case,"Third path through (10,18)",Day 40. Compare three paths after ten seconds.,planned,
+math-grade-8,u03-1,,case,E40 paper presses,Compare the 32-second table with the 30-second graph.,planned,
+math-grade-8,u03-1,,case,Platform with 6 cm blocks,Day 41. Start 9 cm above zero.,planned,
+math-grade-8,u03-1,,case,Rising lift from 12 meters,Days 41 and 42. Gain 3 meters per minute.,planned,
+math-grade-8,u03-1,,case,E41 tray stack with 15 extras,Separate the first tray from 18 centimeters of growth.,planned,
+math-grade-8,u03-2,,term,vertical intercept,Day 42. The point where a line crosses the vertical axis.,planned,yes
+math-grade-8,u03-2,,term,signed change,Day 47. End value minus starting value in the chosen direction.,planned,yes
+math-grade-8,u03-2,,term,negative slope,Day 47. The output decreases as the input increases.,planned,yes
+math-grade-8,u03-2,,notation,"(0,b)",Day 42. Distinguish the point from its height b.,planned,
+math-grade-8,u03-2,,notation,y = mx + b,Day 46. From the signed rise y minus b recover both forms and test the anchor.,planned,
+math-grade-8,u03-2,,model,Shifted slope triangles,Day 46. Translate a line without changing its differences.,planned,
+math-grade-8,u03-2,,model,Directed legs on a falling line,Day 47. Distinguish lengths from signed changes.,planned,
+math-grade-8,u03-2,,routine,Step back to zero input,Days 42 and 43. Subtract the accumulated changes from a known output.,planned,
+math-grade-8,u03-2,,routine,Reverse both differences,Days 46 and 47. Preserve the quotient under a change of direction.,planned,
+math-grade-8,u03-2,,case,Rising marker from 9 centimeters,Days 42 and 43. Recover the start from two readings.,planned,
+math-grade-8,u03-2,,case,E42 rod with sliding extension,Read the dimension 31 and the travel of 8 in 5 seconds.,planned,
+math-grade-8,u03-2,,case,Supplied cylinder displacement readings,Day 43. Read 38 and 62 milliliters after 3 and 7 equal objects.,planned,
+math-grade-8,u03-2,,case,E43 cable caption,Compare the unlabeled starting point with the first listed length 40 at second 6.,planned,
+math-grade-8,u03-2,,case,M1 ribbon feed in thirds of a minute,Day 44. Fractional input and output against a supplied graph.,planned,
+math-grade-8,u03-2,,case,M2 reservoir with 13 and 25 liters,Day 44. Build a line from two late readings.,planned,
+math-grade-8,u03-2,,case,E45 scaled travel label,"Recover kilometers per hour at the dot for (20,27).",planned,
+math-grade-8,u03-2,,case,E45 game account after 7 and 10 rounds,Reconstruct the starting score and gain.,planned,
+math-grade-8,u03-2,,case,Lift at 16 meters rising by 5/8,Day 46. Restore units to the shifted line.,planned,
+math-grade-8,u03-2,,case,"E46 leftward triangle from (0,-13)",Derive one shifted rule and check the anchor.,planned,
+math-grade-8,u03-2,,case,"Falling segment from (-3,15) to (6,-3)",Day 47. Reverse both differences.,planned,
+math-grade-8,u03-2,,case,Descending lift from 84 meters,"Day 47. Read the rate through (9,57).",planned,
+math-grade-8,u03-2,,case,Descent from 72 at 6 per second,Day 47. Generate the table and plot it.,planned,
+math-grade-8,u03-2,,case,E47 film left at minutes 17 and 29,Interpret a decline from 93 to 51 meters.,planned,
+math-grade-8,u03-3,,term,horizontal line,Day 49. The height stays fixed as horizontal position varies.,planned,yes
+math-grade-8,u03-3,,term,vertical line,Day 49. The horizontal position stays fixed as height varies.,planned,yes
+math-grade-8,u03-3,,term,undefined slope,Day 49. The run is zero and a nonzero rise cannot be divided by zero.,planned,yes
+math-grade-8,u03-3,,term,linear equation in two variables,Day 50. Its solution pairs form a straight line.,planned,yes
+math-grade-8,u03-3,,term,solution pair,Day 50. Two coordinates in order that make the equation true.,planned,yes
+math-grade-8,u03-3,,notation,x = c and y = c,Day 49. Hold one coordinate fixed at a constant c.,planned,
+math-grade-8,u03-3,,model,Constant-coordinate paths,Day 49. Slide an edge to show which coordinate varies.,planned,
+math-grade-8,u03-3,,model,Segment of possible cable cuts,Day 50. Compare physical solutions with the unrestricted line.,planned,
+math-grade-8,u03-3,,routine,Verify in the original equation,Days 50 and 51. Check each generated pair before accepting it.,planned,
+math-grade-8,u03-3,,case,"Falling line through (0,13)",Day 48. Three visible pairs with slope -4/3.,planned,
+math-grade-8,u03-3,,case,E48 two surviving points,"Justify the slope from (-17,38) to (13,14).",planned,
+math-grade-8,u03-3,,case,Fixed coordinates 15 and -9,Day 49. Compare a zero numerator with a zero denominator.,planned,
+math-grade-8,u03-3,,case,Horizontal at -12 and vertical at 16,Day 49. Pick points on separate axes.,planned,
+math-grade-8,u03-3,,case,E49 free coordinate t,Read the family with first coordinate -21.,planned,
+math-grade-8,u03-3,,case,Cable cut with total 30 meters,Days 50 and 51. Compare allowed lengths with unrestricted solutions.,planned,
+math-grade-8,u03-3,,case,Three times x plus y equals 27,Days 50 and 51. Make pairs and return to the original equality.,planned,
+math-grade-8,u03-3,,case,Two times x plus three times y equals 36,Day 50. Plot whole and fractional solutions.,planned,
+math-grade-8,u03-3,,case,E50 caption on the line with total 89,Compare the marked point with a near miss.,planned,
+math-grade-8,u03-3,,case,E51 signed solutions for total 43,Create three verified pairs with at least one negative coordinate.,planned,
+math-grade-8,u03-4,,term,linear model,Day 52. A straight-line description used within stated limits.,planned,yes
+math-grade-8,u03-4,,term,point of intersection,Day 52. The crossing represents a pair satisfying both rules.,planned,yes
+math-grade-8,u03-4,,model,Two balance segments on shared axes,Day 52. Read a pair and mark the end of the offer.,planned,
+math-grade-8,u03-4,,routine,Check a crossing in both equations,Day 52. Substitute the common week into each rule.,planned,
+math-grade-8,u03-4,,routine,Mark the allowed interval,Day 52. State why extending the line can give an impossible prediction.,planned,
+math-grade-8,u03-4,,case,Fictional balances through week 9,Day 52. Meet at week 6 with 78 credits each.,planned,
+math-grade-8,u03-4,,case,P1 tank from 11 to 46 liters,Day 52. Retain for S3 on day 54. Leave the prediction unscored.,planned,
+math-grade-8,u03-4,,case,E52 winch with 119 meters of loose rope,Explain the stop before minute 21.,planned,
+math-grade-8,u03-4,,case,Separate lengths 9 and 27 and signed rule,Day 53. Mixed practice with y = 18 minus 3x.,planned,
+math-grade-8,u03-4,,case,E53 nested triangles with runs 22 and 88,Recover the height and proportional rule.,planned,
+math-grade-8,u03-4,,case,S1 carts over three seconds,Day 54. Graph one and compare to the fractional rate in an equation.,planned,
+math-grade-8,u03-4,,case,S2a arbitrary triangles and both derivations,Day 54. General proof with signed changes and anchor cases.,planned,
+math-grade-8,u03-4,,case,"S2b line through (-2,5) and (4,-4)",Day 54. Find the rule and test two pairs.,planned,
+math-grade-8,u03-4,,case,S2c horizontal at -6 and vertical at 7,Day 54. Contrast a zero rise with a zero run.,planned,
+math-grade-8,u03-4,,case,E55 wire motors,Independent comparison including an optional graph construction for a graph gap.,planned,
+math-grade-8,u03-4,,case,E55 cropped spring graph,"Restore the start from (8,71) and (14,110).",planned,
+math-grade-8,u03-4,,case,E55 falling triangles with intercept c,Explain the ratio and derive the rule as needed.,planned,
+math-grade-8,u03-4,,case,"E55 test at (17,-6)",Recover the signed rule before testing the pair.,planned,
+math-grade-8,u03-4,,case,"E55 two paths through (32,-23)",Distinguish exceptional lines by allowed movements.,planned,
+math-grade-8,u03-4,,case,E55 light moving for 13 seconds,Unscored limit retry.,planned,
+math-grade-8,u04-1,,term,population,review of math-grade-7 unit 8 (population). planned only,planned,no
+math-grade-8,u04-1,,term,random sample,review of math-grade-7 unit 8 (random sample). planned only,planned,no
+math-grade-8,u04-1,,term,difference in centers,review of math-grade-7 unit 8 (difference in centers). planned only,planned,no
+math-grade-8,u04-1,,term,mean absolute deviation,review of math-grade-7 unit 8 (mean absolute deviation). planned only,planned,no
+math-grade-8,u04-1,,term,trial,review of math-grade-7 unit 8 (trial). planned only,planned,no
+math-grade-8,u04-1,,term,mean,review of math-grade-6 unit 8 (mean). planned only,planned,no
+math-grade-8,u04-1,,term,outlier,review of math-grade-6 unit 8 (outlier). planned only,planned,no
+math-grade-8,u04-1,,term,dot plot,review of math-grade-6 unit 8 (dot plot). planned only,planned,no
+math-grade-8,u04-1,,model,dot-plot,review of math-grade-7 unit 8 (dot-plot). planned only,planned,
+math-grade-8,u04-1,,term,proportional relationship,review of math-grade-7 unit 2 (proportional relationship). planned only,planned,no
+math-grade-8,u04-1,,term,unit rate,review of math-grade-7 unit 2 (unit rate). planned only,planned,no
+math-grade-8,u04-1,,term,y = kx,review of math-grade-7 unit 2 (y = kx). planned only,planned,no
+math-grade-8,u04-1,,model,coordinate-plane,review of math-grade-7 unit 2 (coordinate-plane). planned only,planned,
+math-grade-8,u04-1,,term,ordered pair,review of math-grade-6 unit 7 (ordered pair). planned only,planned,no
+math-grade-8,u04-1,,term,axis,review of math-grade-5 u10-1. planned only,planned,no
+math-grade-8,u04-1,,term,scale,review of math-grade-5 u10-1. planned only,planned,no
+math-grade-8,u04-1,,term,interpret,review of math-grade-5 u01-3,planned,no
+math-grade-8,u04-1,,term,reflection,review of math-grade-8 u02-1. planned only,planned,no
+math-grade-8,u04-2,,term,reflection,review of math-grade-8 u02-1. planned only,planned,no
+math-grade-8,u04-1,,term,slope triangle,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-1,,term,similar,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-1,,term,rise,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-1,,term,run,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-1,,term,slope,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-2,,term,slope triangle,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-2,,term,similar,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-2,,term,rise,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-2,,term,run,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-2,,term,slope,review of math-grade-8 u02-2. planned only,planned,no
+math-grade-8,u04-1,,routine,Record rise and run for separated triangles,review of math-grade-8 u03-2. planned only,planned,
+math-grade-8,u04-2,,routine,Record rise and run for separated triangles,review of math-grade-8 u03-2. planned only,planned,
+math-grade-8,u04-1,,routine,Read axis units before comparing slopes,review of math-grade-8 u03-1. planned only,planned,
+math-grade-8,u04-1,,routine,Partner turns,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u04-2,,routine,Partner turns,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u04-3,,routine,Partner turns,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u04-2,,routine,Return and repair,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u04-3,,routine,Return and repair,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u04-1,,notation,y = mx + b,review of math-grade-8 u03-2. planned only,planned,
+math-grade-8,u04-2,,notation,y = mx + b,review of math-grade-8 u03-2. planned only,planned,
+math-grade-8,u04-3,,notation,y = mx + b,review of math-grade-8 u03-2. planned only,planned,
+math-grade-8,u04-1,,model,graph-of-function,review of math-grade-8 u03-1. planned only,planned,
+math-grade-8,u04-2,,model,graph-of-function,review of math-grade-8 u03-1. planned only,planned,
+math-grade-8,u04-3,,model,graph-of-function,review of math-grade-8 u03-1. planned only,planned,
+math-grade-8,u04-2,,model,coordinate-plane,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u04-3,,model,coordinate-plane,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u04-2,,term,linear model,review of math-grade-8 u03-4. planned only,planned,no
+math-grade-8,u04-3,,term,linear model,review of math-grade-8 u03-4. planned only,planned,no
+math-grade-8,u04-2,,term,unit rate,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u04-2,,term,rate of change,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u04-3,,term,slope,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u04-3,,term,initial value,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u04-3,,term,rate of change,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u04-3,,term,vertical intercept,review of math-grade-8 u03-2. planned only,planned,no
+math-grade-8,u04-3,,routine,Step back to zero input,review of math-grade-8 u03-2. planned only,planned,
+math-grade-8,u04-3,,routine,Mark the allowed interval,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u04-3,,term,chance,review of math-grade-7 unit 8 (chance). planned only,planned,no
+math-grade-8,u04-3,,term,trial,review of math-grade-7 unit 8 (trial). planned only,planned,no
+math-grade-8,u04-3,,term,probability,review of math-grade-7 unit 8 (probability). planned only,planned,no
+math-grade-8,u04-3,,term,probability model,review of math-grade-7 unit 8 (probability model). planned only,planned,no
+math-grade-8,u04-3,,term,observed frequency,review of math-grade-7 unit 8 (observed frequency). planned only,planned,no
+math-grade-8,u04-3,,term,relative frequency,review of math-grade-7 unit 8 (relative frequency). planned only,planned,no
+math-grade-8,u04-3,,term,frequency,review of math-grade-6 unit 8 (frequency). planned only,planned,no
+math-grade-8,u04-3,,term,percent,review of math-grade-6 unit 3 (percent). planned only,planned,no
+math-grade-8,u04-3,,term,denominator,review of math-grade-5 u04-1,planned,no
+math-grade-8,u04-3,,term,row,review of math-grade-3 u08-2,planned,no
+math-grade-8,u04-3,,term,column,review of math-grade-3 u08-2,planned,no
+math-grade-8,u04-3,,term,tally,review of math-grade-3 u01-1,planned,no
+math-grade-8,u04-1,,term,paired observations,Day 56. Both measurements come from one subject or trial.,planned,yes
+math-grade-8,u04-1,,term,predict,Day 56. Use a pattern to estimate an unknown reading.,planned,yes
+math-grade-8,u04-1,,term,scatter plot,Day 57. A dot locates the two measurements on one record.,planned,yes
+math-grade-8,u04-1,,term,cluster,Day 58. A group of dots packed close together.,planned,yes
+math-grade-8,u04-1,,term,line of fit,Day 60. A straight line drawn near a roughly straight band of observations.,planned,yes
+math-grade-8,u04-1,,model,scatter-plot,"Day 57. Tie a record to a dot, then choose scales on day 58.",planned,
+math-grade-8,u04-1,,model,Spread units on a strip,Day 56. Mark the distance between sample centers in equal steps of one mean absolute deviation.,planned,
+math-grade-8,u04-1,,material,Paired-record cards,"Day 56. Use a whole trial as the movable unit, or copy intact rows.",planned,
+math-grade-8,u04-1,,routine,Move a whole record,Days 56 and 57. Preserve both entries when the order changes.,planned,
+math-grade-8,u04-1,,routine,Sweep the gaps across the cloud,Day 60. Check both ends and the middle before accepting a line.,planned,
+math-grade-8,u04-2,,term,association,Day 61. A pattern in the way two quantities go together.,planned,yes
+math-grade-8,u04-2,,term,positive association,Day 61. Larger values of one variable tend to go with larger values of the other.,planned,yes
+math-grade-8,u04-2,,term,negative association,Day 61. Larger values of one variable tend to go with smaller values of the other.,planned,yes
+math-grade-8,u04-2,,term,linear,Day 61. The points roughly follow a straight path.,planned,yes
+math-grade-8,u04-2,,term,nonlinear,Day 61. The pattern does not follow a straight path. Use a curve.,planned,yes
+math-grade-8,u04-2,,model,Measured point beside a fitted height,Day 63. Compare the observation and line value at one input.,planned,
+math-grade-8,u04-2,,routine,Sort by direction and then by shape,Day 61. Separate the two judgments and avoid causal language.,planned,
+math-grade-8,u04-2,,routine,Mark the line step and the observation separately,Day 63. Use the fitted step for the predicted rate.,planned,
+math-grade-8,u04-3,,term,intercept,Day 65. The fitted vertical intercept gives a prediction at zero input.,planned,yes
+math-grade-8,u04-3,,term,categorical data,Day 66. Records of labels for each subject.,planned,yes
+math-grade-8,u04-3,,term,two-way table,Day 66. Cross two categories and count each subject in one cell.,planned,yes
+math-grade-8,u04-3,,term,conditional proportion,Teacher wording for the share among members of a named group.,planned,no
+math-grade-8,u04-3,,model,two-way-table,Day 66. Reuse the same counts for a row view and a column view.,planned,
+math-grade-8,u04-3,,model,Equal strips for within-group shares,Days 66 and 67. Give each comparison group a strip of the same length.,planned,
+math-grade-8,u04-3,,routine,Circle the group named after among,Days 66 and 67. Decide which total supplies the denominator.,planned,
+math-grade-8,u04-2,,model,scatter-plot,review of math-grade-8 u04-1. planned only,planned,
+math-grade-8,u04-2,,term,line of fit,review of math-grade-8 u04-1. planned only,planned,no
+math-grade-8,u04-2,,term,cluster,review of math-grade-8 u04-1. planned only,planned,no
+math-grade-8,u04-2,,term,scatter plot,review of math-grade-8 u04-1. planned only,planned,no
+math-grade-8,u04-2,,term,outlier,review of math-grade-8 u04-1. planned only,planned,no
+math-grade-8,u04-2,,routine,Sweep the gaps across the cloud,review of math-grade-8 u04-1. planned only,planned,
+math-grade-8,u04-3,,case,Plant height and canopy width in centimeters,review of math-grade-8 u04-1. planned only,planned,
+math-grade-8,u04-3,,model,scatter-plot,review of math-grade-8 u04-1. planned only,planned,
+math-grade-8,u04-3,,term,association,review of math-grade-8 u04-2. planned only,planned,no
+math-grade-8,u04-3,,routine,Mark the line step and the observation separately,review of math-grade-8 u04-2. planned only,planned,
+math-grade-8,u04-3,,term,mean absolute deviation,review of math-grade-8 u04-1. planned only,planned,no
+math-grade-8,u04-3,,term,line of fit,review of math-grade-8 u04-1. planned only,planned,no
+math-grade-8,u04-3,,term,predict,review of math-grade-8 u04-1. planned only,planned,no
+math-grade-8,u04-1,,case,Ramp height and toy travel,Day 56. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,Paper-plane sample centers,Day 56. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,Distance rule d = 2t,Day 56. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,E56 pinwheel records before sorting,Day 56. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,"Line through (0,-3) and (4,5)",Day 57. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,Strip lengths and fold counts,Day 57. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,E57 tunnel names in two logs,Day 57. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,Slope steps 9 over 12 and 15 over 20,Day 58. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,Plant height and canopy width in centimeters,Day 58. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,E58 handle travel and cord released,Day 58. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,"Vertical reflection of (3,-2)",Day 59. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,Light hours and height gained by pots,Day 59. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,E59 wheel spin and travel,Day 59. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,"Line through (0,17) and (5,32)",Day 60. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,Turns and thread wound,Day 60. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-1,,case,E60 dowel mass and length with shared endpoint,Day 60. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,"Vertical reflection of (-13,8)",Day 61. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,Four sketches of direction and shape,Day 61. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,P1 card length and width fit,Day 61. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,E61 pin spacing and sound duration,Day 61. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,M1 Pattern panels with container spans,Day 62. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,M2 container line comparison,Day 62. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,Slope steps 14 over 21 and 22 over 33,Day 63. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,Drum turns and length wound,Day 63. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,E63 shade length under a wider opening,Day 63. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,"Vertical reflection of (17,-11)",Day 64. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,Bending position readings with a dense patch,Day 64. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-2,,case,E64 depth and reach with an empty middle,Day 64. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,"Line through (0,23) and (6,14)",Day 65. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E65 chalk remaining at minute 48,Day 65. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,Centers 41 and 53 with spread 4,Day 66. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,Blue spinner 14 in 35,Day 66. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,Gate and activity poll,Day 66. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,Supplied curfew and chores fallback,Day 66. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E66 round patches by color,Day 66. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,Centers 56 and 71 with spread 5,Day 67. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,Blue spinner 18 in 30,Day 67. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,T1 Sign poll by entrance,Day 67. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E67 stencil and stamp workshop rates,Day 67. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E1 paper panels and descending curve,Day 68. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E2 panel fit comparison,Day 68. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E3 Ribbon model,Day 68. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E4 club presentation preferences,Day 68. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,Start of y = 37 + 4x,Day 69. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,Equal shares 5/8 and 10/16,Day 69. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E69 chute log,Day 69. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E69 descending bend with high exception,Day 69. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E69 displaced rising fit,Day 69. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E69 crane clearance,Day 69. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u04-3,,case,E69 leaf and star badges,Day 69. Unit 4. Reserve assessment and exit cases for independent work.,planned,
+math-grade-8,u05-1,,routine,Partner turns,review of math-grade-8 u04-3. planned only,planned,
+math-grade-8,u05-2,,routine,Partner turns,review of math-grade-8 u04-3. planned only,planned,
+math-grade-8,u05-3,,routine,Partner turns,review of math-grade-8 u04-3. planned only,planned,
+math-grade-8,u05-4,,routine,Partner turns,review of math-grade-8 u04-3. planned only,planned,
+math-grade-8,u05-2,,routine,Return and repair,review of math-grade-8 u04-3. planned only,planned,
+math-grade-8,u05-4,,routine,Return and repair,review of math-grade-8 u04-3. planned only,planned,
+math-grade-8,u05-1,,term,equation,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-1,,term,variable,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-1,,term,initial value,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-1,,term,rate of change,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-1,,term,coefficient,review of math-grade-8 u03-2. planned only,planned,no
+math-grade-8,u05-1,,term,negative slope,review of math-grade-8 u03-2. planned only,planned,no
+math-grade-8,u05-1,,term,solution,review of math-grade-8 u03-3. planned only,planned,no
+math-grade-8,u05-1,,routine,Verify in the original equation,review of math-grade-8 u03-3. planned only,planned,
+math-grade-8,u05-1,,term,solve,review of math-grade-7 unit 6 (solve). planned only,planned,no
+math-grade-8,u05-2,,term,solve,review of math-grade-7 unit 6 (solve). planned only,planned,no
+math-grade-8,u05-1,,term,inverse operation,review of math-grade-7 unit 6 (inverse operation). planned only,planned,no
+math-grade-8,u05-2,,term,inverse operation,review of math-grade-7 unit 6 (inverse operation). planned only,planned,no
+math-grade-8,u05-1,,term,linear expression,review of math-grade-7 unit 6 (linear expression). planned only,planned,no
+math-grade-8,u05-2,,term,linear expression,review of math-grade-7 unit 6 (linear expression). planned only,planned,no
+math-grade-8,u05-1,,term,expand,review of math-grade-7 unit 6 (expand). planned only,planned,no
+math-grade-8,u05-2,,term,expand,review of math-grade-7 unit 6 (expand). planned only,planned,no
+math-grade-8,u05-1,,term,combine like terms,review of math-grade-7 unit 6 (combine like terms). planned only,planned,no
+math-grade-8,u05-2,,term,combine like terms,review of math-grade-7 unit 6 (combine like terms). planned only,planned,no
+math-grade-8,u05-1,,term,rational coefficient,review of math-grade-7 unit 6 (rational coefficient). planned only,planned,no
+math-grade-8,u05-2,,term,rational coefficient,review of math-grade-7 unit 6 (rational coefficient). planned only,planned,no
+math-grade-8,u05-1,,term,equivalent,review of math-grade-7 unit 6 (equivalent). planned only,planned,no
+math-grade-8,u05-2,,term,equivalent,review of math-grade-7 unit 6 (equivalent). planned only,planned,no
+math-grade-8,u05-1,,term,solution set,review of math-grade-7 unit 6 (solution set). planned only,planned,no
+math-grade-8,u05-2,,term,solution set,review of math-grade-7 unit 6 (solution set). planned only,planned,no
+math-grade-8,u05-1,,term,factor,review of math-grade-7 unit 6 (factor). planned only,planned,no
+math-grade-8,u05-1,,model,equation-balance,review of math-grade-7 unit 6 (equation-balance). planned only,planned,
+math-grade-8,u05-1,,term,rational number,review of math-grade-7 unit 5 (rational number). planned only,planned,no
+math-grade-8,u05-1,,term,sign,review of math-grade-7 unit 5 (sign). planned only,planned,no
+math-grade-8,u05-1,,term,estimate,review of math-grade-7 unit 5 (estimate). planned only,planned,no
+math-grade-8,u05-1,,term,distributive property,review of math-grade-6 unit 6 (distributive property). planned only,planned,no
+math-grade-8,u05-1,,term,substitution,review of math-grade-3 u05-2.,planned,no
+math-grade-8,u05-1,,term,slope,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-3,,term,slope,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-4,,term,slope,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-1,,term,slope triangle,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-3,,term,slope triangle,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-4,,term,slope triangle,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-2,,term,vertical intercept,review of math-grade-8 u03-2. planned only,planned,no
+math-grade-8,u05-4,,term,vertical intercept,review of math-grade-8 u03-2. planned only,planned,no
+math-grade-8,u05-2,,notation,y = mx + b,review of math-grade-8 u03-2. planned only,planned,
+math-grade-8,u05-3,,notation,y = mx + b,review of math-grade-8 u03-2. planned only,planned,
+math-grade-8,u05-3,,model,coordinate-plane,review of math-grade-8 u04-1. planned only,planned,
+math-grade-8,u05-3,,term,parallel,review of math-grade-8 u03-3. planned only,planned,no
+math-grade-8,u05-3,,term,solution pair,review of math-grade-8 u03-3. planned only,planned,no
+math-grade-8,u05-3,,term,linear equation in two variables,review of math-grade-8 u03-3. planned only,planned,no
+math-grade-8,u05-3,,term,vertical line,review of math-grade-8 u03-3. planned only,planned,no
+math-grade-8,u05-3,,term,horizontal line,review of math-grade-8 u03-3. planned only,planned,no
+math-grade-8,u05-3,,term,point of intersection,review of math-grade-8 u03-4. planned only,planned,no
+math-grade-8,u05-3,,routine,Check a crossing in both equations,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u05-3,,case,Fictional balances through week 9,review of math-grade-8 u03-4. planned only,planned,
+math-grade-8,u05-3,,term,ordered pair,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-3,,term,axis,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-3,,term,x-coordinate,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-3,,term,y-coordinate,review of math-grade-8 u03-1. planned only,planned,no
+math-grade-8,u05-4,,routine,Mark the allowed interval,review of math-grade-8 u04-3. planned only,planned,
+math-grade-8,u05-4,,term,similar,review of math-grade-8 u03-4. planned only,planned,no
+math-grade-8,u05-4,,term,unit rate,review of math-grade-8 u03-4. planned only,planned,no
+math-grade-8,u05-4,,term,proportional relationship,review of math-grade-8 u03-4. planned only,planned,no
+math-grade-8,u05-4,,term,exponent,review of math-grade-6 unit 6 (exponent). planned only,planned,no
+math-grade-8,u05-4,,term,power,review of math-grade-6 unit 6 (power). planned only,planned,no
+math-grade-8,u05-4,,term,perimeter,review of math-grade-5 u10-4. planned only,planned,no
+math-grade-8,u05-1,,term,equivalent equations,Day 73. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-1,,term,collect like terms,Day 76. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-1,,term,linear equation in one variable,Day 72. Unit 5. Use the section example and meaning.,planned,no
+math-grade-8,u05-1,,term,variable on both sides,Day 73. Unit 5. Use the section example and meaning.,planned,no
+math-grade-8,u05-1,,term,reversible move,Day 74. Unit 5. Use the section example and meaning.,planned,no
+math-grade-8,u05-1,,model,Reverse arrows on a signed number line,Day 72. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-1,,model,Split rectangle for two products,Day 72. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-1,,model,Factor arrows to signed terms,Day 75. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-1,,routine,Match snapshots to equation moves,Day 74. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-1,,routine,Trading moves,Day 76. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-2,,term,one solution,Day 78. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-2,,term,no solution,Day 78. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-2,,term,infinitely many solutions,Day 78. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-2,,term,identity,Day 78. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-2,,term,contradiction,Day 78. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-2,,term,real number,Day 78. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-2,,model,Aligned columns with a fixed gap,Day 78. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-2,,routine,Build backward from a solution,Day 79. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-2,,notation,"x = a, a = a and a = b for distinct constants",Day 78. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-3,,term,system of equations,Day 83. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-3,,term,simultaneous,Day 83. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-3,,term,coincident lines,Day 85. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-3,,term,substitution,Day 86. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-3,,term,inspection,Day 87. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-3,,model,Vertical slice at a shared time,Day 84. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-3,,routine,Two substitution rows,Day 83. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-3,,routine,Recover the second coordinate and compare to an estimate,Day 86. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-4,,term,constraint,Day 88. Unit 5. Use the section example and meaning.,planned,yes
+math-grade-8,u05-4,,model,Paired cost columns by hour,Day 88. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-4,,routine,Keep the first representation and test both conditions,Day 89. Unit 5. Use the section example and meaning.,planned,
+math-grade-8,u05-1,,case,Hire plans at 18 plus 3 and 6 plus 5,Day 72. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Decimal equation and signed expansion retrieval,Day 72. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Trial equation with 8k and 5k,Day 72. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Reverse puzzle ending at 48,Day 72. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Reverse path from 72,Day 72. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Original test at eight for 9m minus 13,Day 72. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,E72 multiply by four and reduce by seven,Day 72. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Start at 31,Day 73. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Six bags plus twelve and three bags plus thirty,Day 73. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,E73 five bags plus four opposite two plus nineteen,Day 73. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Fall of 27 in nine steps,Day 74. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Eight bags and four bags halved,Day 74. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,E74 undo removal of 3u,Day 74. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,"Slope from (-5,13) to (7,31)",Day 75. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Negative two fifths and a difference,Day 75. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Negative decimal audit at minus twelve,Day 75. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,E75 half of a difference in v,Day 75. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Rise of 18 over 27 scaled to 26 over 39,Day 76. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Trading moves with two distributed sides,Day 76. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Supplied expansion with 14b minus 8,Day 76. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Finish from 10c plus 5 minus 3c,Day 76. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,E76 twice a difference plus w,Day 76. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Table starting at 43,Day 77. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Common factor four on both sides,Day 77. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Divide or expand five groups of b plus six,Day 77. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,Matching expressions with 8c,Day 77. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,E77 common factor three and negative solution,Day 77. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-1,,case,"Paired subtraction, signed distribution and collection contrasts",Day 73-78. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Rate in 15 plus 17x,Day 78. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Two columns with gap twelve,Day 78. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Nine and six as distinct coefficients,Day 78. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Backward sums from constant statements,Day 78. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,E78 three final statements in q,Day 78. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Shift down 23,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Build backward from minus four,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Cancel the coefficient twelve,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Three equations,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,E79 claim about h and change to j,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Fall from 94,Day 80. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Filling and draining tanks,Day 80. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,Opposing lifts,Day 80. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,E80 two label printers,Day 80. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,M1 three supplied reductions,Day 81. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,M2 rational equations and chosen justification,Day 81. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,"Slope from (-6,15) to (4,-25)",Day 82. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,E82 subtracted group in p,Day 82. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,E82 split terms in v,Day 82. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,E82 one-unit gap in u,Day 82. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,"Equal moves, factors, like terms and constant contrasts",Day 78-82. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,"Changes from (-9,14) to (-2,2)",Day 83. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Sum twelve and a difference of four,Day 83. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Sum sixteen with y triple x,Day 83. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,"E83 common test at (2,7)",Day 83. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Week three meeting at 53,Day 84. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Two walkers and a third on the same path,Day 84. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,E84 shared output ten,Day 84. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Rise 22 over 55,Day 85. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Parallel starts at twelve and nineteen,Day 85. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Vertical lines at minus four and nine,Day 85. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,E85 three pairs with a doubled equation,Day 85. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Negative three fourths from 29,Day 86. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,"Shared y at (12,24)",Day 86. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,"Grid meeting near (5.75,11.5)",Day 86. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,"Audit the reading (7,14)",Day 86. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,E86 half slope and descending line,Day 86. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Start at minus thirteen with rate seven,Day 87. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Rearrange x plus twice y equals 32,Day 87. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Gap of eight with slope five,Day 87. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,"Implicit line through (11,6)",Day 87. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,E87 rearrangement and conflicting totals,Day 87. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,Sum fifteen and double x contrast,Day 84-88. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-3,,case,"Exact crossing at (4.2,16.8)",Day 84-88. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Start at 27 dollars,Day 88. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Parallel hire plans and revised hire table,Day 88. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E88 poster plans,Day 88. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,"Slope from (-4,13) to (8,-5)",Day 89. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Riders meeting at 400 meters,Day 89. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Tile display,Day 89. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E89 lines from two pairs of points,Day 89. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Rise nine over 21,Day 90. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Equal triangle and square boundaries,Day 90. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Slope triangle with run 56,Day 90. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Thirteen rolls at a common rate,Day 90. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E90 rectangle with perimeter 64,Day 90. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E1 cancellation and contradiction,Day 91. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E2 negative three fourths in z,Day 91. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E3 crossing and rejected point,Day 91. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,"E4 graph, substitution, inspection and reason",Day 91. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E5 verify seventeen of each tile,Day 91. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Intercept of 4x plus 3,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E92 right-hand collection,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E92 reversed true product,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E92 reversed false product,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,"E92 refine (3,8)",Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E92 two cords totaling 57,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,E92 replace x in a system,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,R1 four cubed,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,R2 square of one third,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,R3 cube of four tenths,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,R4 two different bases,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,R5 five plus square of six,Day 92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,"Equation, paired value, points and estimate contrasts",Day 88-92. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-4,,case,Hire plans at 18 plus 3 and 6 plus 5,review of math-grade-8 u05-1. planned only,planned,
