@@ -285,6 +285,13 @@ def recorded_parent(node):
     return r['parents'].split('=', 1)[1]
 
 
+def same_text(a, b):
+    """True when two anchors name the same files at the same hashes, in any order: reports list a section's files in
+    more than one order, and that alone must not reopen the days below (2026-12-26). '' never matches."""
+    cut = lambda s: sorted(re.split(r'; | \| ', s))
+    return bool(a) and bool(b) and (a == b or cut(a) == cut(b))
+
+
 _green = {}
 
 
@@ -299,7 +306,7 @@ def green(node):
     ok = stamp.state(node) == 'held' and stamp.is_final(stamp.held_row(node))
     p = parent_of(node)
     if ok and p:
-        ok = green(p) and bool(latest_anchor(p)) and recorded_parent(node) == latest_anchor(p)
+        ok = green(p) and same_text(recorded_parent(node), latest_anchor(p))
     _green[node] = ok
     return ok
 
@@ -315,7 +322,7 @@ def chain_state(node):
     if not all(green(a) for a in ancestors(node)):
         return 'blocked'
     p = parent_of(node)
-    held = stamp.state(node) == 'held' and (not p or recorded_parent(node) == latest_anchor(p))
+    held = stamp.state(node) == 'held' and (not p or same_text(recorded_parent(node), latest_anchor(p)))
     return 'ready' if held else 'open'
 
 
@@ -1539,6 +1546,8 @@ def self_test():
             old_fs = ['docs/courses/demo-k-2/scope-and-sequence.md', 'data/plans/demo-k-2/days.csv']
             stamp.add('ss:demo-k-2', 'docs/reviews/r.md', 'tester', files=old_fs, kind='mechanical', trust='final')
             reset()
+            assert same_text('a@1; b@2', 'b@2; a@1') and not same_text('', '') and not same_text('a@1', '')
+            assert not same_text('a@1; b@2', 'b@2') and not same_text('a@1; b@2', 'a@2; b@1')
             a0 = latest_anchor('ss:demo-k-2')
             dcsv.write_text('day,stretch,unit,shows\n1,1,1.1,sing = s01-X1\n2,1,1.1,\n3,C,,\n', encoding='utf-8')
             subprocess.run(g + ['commit', '-qam', 'shows'], check=True)
