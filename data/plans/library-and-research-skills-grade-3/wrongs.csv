@@ -1,0 +1,37 @@
+item_id,shown,compute,value,error,note
+s01-X1a,Thick,,,B,Only one result.
+s01-X1b,Thin,,,H,Neither record suffices alone.
+s01-X2a,I know it,,,G,Check the departure record.
+s01-X2a,Nobody can look this up,,,F,Check the departure record.
+s01-X2b,I know it,,,G,The next random drop is still open.
+s01-X2b,I need to look it up,,,C,The next random drop is still open.
+s01-X2c,I need to look it up,,,E,You remember the action.
+s01-X2c,Nobody can look this up,,,F,You remember the action.
+s01-X3,It listens for food. A Jumping Spider’s Hunt by Curio Class.,,,I,Unsupported for the sample.
+s01-X3,It uses sight. Threads Like Spokes by Curio Class.,,,J,Wrong source for the sample.
+s01-E1,Camels have broad feet.,,,A,Statement.
+s01-E1,Which camel will be my favorite next year?,,,C,Future preference.
+s01-E2,Thick for hump contents.,,,B,One fact.
+s01-E2,Thin for comparing tracks in two exclusive logs.,,,H,Requires both.
+s01-E3,An animal book because the cover is pretty.,,,D,Appearance only.
+s01-E3,A tracks-only chart for hump contents.,,,K,No information about humps.
+s01-E4,I need to look it up,,,E,The count is remembered.
+s01-E4,Nobody can look this up,,,F,The count is remembered.
+s01-E5,I know it,,,G,Consult an animal reference for this unfamiliar height.
+s01-E5,Nobody can look this up,,,F,Consult an animal reference for this unfamiliar height.
+s01-E6,I know it,,,G,A particular future spin is unsettled.
+s01-E6,I need to look it up,,,C,A particular future spin is unsettled.
+s01-E7,I know it,,,G,Check the saved notices.
+s01-E7,Nobody can look this up,,,F,Check the saved notices.
+s01-X5a,The tunnel goes under a hill.,,,A,Statement.
+s01-X5b,The ends look different.,,,A,Statement.
+s01-X5c,Thick,,,B,One fact.
+s01-X5d,Thin,,,H,Two records.
+s01-X5e,Try a book because it looks bright.,,,D,Appearance.
+s01-X5e,Try the artist list because it gives names.,,,K,No path information.
+s01-X5f,It tells which color will come out.,,,C,Future chance.
+s01-X5g,I need a book.,,,E,Overlooks memory.
+s01-X5h,Nowhere.,,,F,Record exists.
+s01-X5h,I just know it was blue.,,,G,Guess.
+s01-X5i,"Tower across the field from the well, correct credit.",,,I,Wrong relation.
+s01-X5i,"Tower beside well, no credit.",,,J,Missing trace.
