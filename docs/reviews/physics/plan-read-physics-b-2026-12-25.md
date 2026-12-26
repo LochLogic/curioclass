@@ -113,3 +113,56 @@ I followed the unit goals, practice and exit shapes, error letters, reserved rec
 - **Readiness and returns.** The 76 to 77 to 78 and 92 to 93 to 94 routes name senders, returns and repairs. The day 109 scale decisions feed 111 and 120. Day 129's goal confirms the next readiness response. The precise receiving scripts outside this batch were not judged.
 - **Classroom limits.** Paper paths and the distinction between recorded analysis and physical conduct are explicit. No live exposure or solar viewing is proposed. I could not verify actual bench settling and reset times, final extracts, printed word counts, figure legibility or teacher marking speed from plans. Source coverage here means a named unit reference or explicit check still due. I did not certify external pages, source rows or final apparatus. The slit-width relationship, dose and spectrum detail, qualitative motion key, activity and flare data, nuclear panels and sky-map provenance still need the checks named by their writers.
 - **Gate.** Before writing, the course gate reported zero failing lines for physics and no new lines. The index-reports and plan-links subprocesses returned nonzero. The runner owns the post-job check.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Locked both designs before releasing any procedure, data or accounts.
+2. Applied. Replaced solved conversions with interface observations and a missed-flash trial.
+3. Applied. Integrated whole-class repair with opening predictions and isolation checks. Protected all thirty turns, retries and cleanup subject to a timed equipment trial.
+4. Applied. Used the required combined 8/20/18/4 schedule with written peer cues, revised trace and four retained forms.
+5. Applied. Removed the technical verdict and required a matched subtraction.
+6. Applied. Supplied a quiet detector route from the hook through the argument and check, with two reserved publications, cultured tissue evidence and five scoring pairs.
+7. Applied. Completed the three transfer samples and the prior visual, numerical, written and oral evidence.
+8. Applied. Restored twenty independent revision minutes and six three-minute groups. Added the 40-minute route.
+9. Applied. Moved carrier help into model discussion, protecting all three repairs and revision.
+10. Applied. Integrated boundary repair into guided work and protected sixteen independent minutes on both routes.
+11. Applied. Rebalanced seven schedules and moved fuel and magnetic activity terms into teaching.
+12. Applied. Protected ten independent minutes on days 83 and 84 and thirteen on 85.
+13. Applied. Moved the writing model into guided instruction and protected fourteen independent minutes.
+14. Applied. Reserved fourteen minutes after support on day 67.
+15. Applied. Protected thirteen independent minutes on 72 and fifteen on 76.
+16. Applied. Moved partner minutes into explicit work and modeled the argument and conversion links.
+17. Applied. Moved optional labeling into independent work on 96 and 100.
+18. Applied. Used a source-off row in independent application with feedback afterward.
+19. Applied. Protected the full application with local diagrams and independent correction.
+20. Applied. Replaced unsupported dates with written grade 8 wave and grade 6 recovery and ray records.
+21. Applied. Corrected the Biology reference to u06-2 days 83 and 84, planned only.
+22. Applied. Corrected electric and magnetic field references to grade 8 days 64 and 53.
+23. Applied. Used written scale and galaxy records and marked earlier Physics and Chemistry planned only.
+24. Applied. Added viewpoint, element origins and element-dependent contributions to evidence directions.
+25. Applied. Withheld the diffraction and off-peak outcomes and required the duration contrast from the data.
+26. Applied. Replaced the energy distractor with a same-pole prediction and removed the unrelated error tag.
+27. Applied. Removed the supplied lifetime conclusion and required a defense with elapsed time and a model limit.
+28. Applied. Moved prediction and unit checks into Groups and scheduled full revision before the first hearing.
+29. Applied. Specified a 5/13/18/4 short period and protected every teacher hearing.
+30. Applied. Shifted three Share minutes to independent planning.
+31. Applied. Protected ten independent minutes on 79, 86, 99 and 117.
+32. Partly. Used the stricter ten-minute investigation target. The DEFAULTS.md template and ENGINES.md discrepancy remains for the lead.
+33. Applied. Added an iron-marked reference strip and different practice elements.
+34. Applied. Added detector matching, isolation, fixed-lead and missed-peak corrections before release.
+35. Applied. Connected the controlled audible route to the technical note, drawing and separate wavelength table.
+36. Applied. Specified invented schematic oxygen markers on one shared scale.
+37. Applied. Attached a disputed assertion to each substitute and narrowed the correction.
+38. Applied. Reserved a covered pre-opening E72 sitting at both ends.
+39. Applied. Named the private return before the two day 129 repairs.
+40. Applied. Marked frequency and wavelength as review and isolated the new period link.
+41. Applied. Marked frequency as grade 8 review.
+42. Applied. Marked the Chemistry ratio link planned only.
+43. Applied. Integrated the reliability recommendation and the protocol decision rule.
+44. Applied. Used a question-labeled field and current model.
+45. Applied. Recast the five wave and signal exits as single annotated products.
+46. Applied. Aligned the three readiness questions and the day 92 retry.
+47. Applied. Integrated the variation claim, cover model, pulse sequence and prediction table.
+48. Applied. Consolidated six exits and the model comparison with its revision rule.
+49. Applied. Aligned scale and lifetime prompts and restricted retries to the assigned model.
+50. Applied. Integrated the archive caption, environment comparison and two readiness responses.
