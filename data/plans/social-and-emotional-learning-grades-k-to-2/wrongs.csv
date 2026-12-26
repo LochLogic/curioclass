@@ -464,3 +464,50 @@ sC-X82b,Nice!,,,S,The message does not identify the helpful move.
 sC-X82c,Stop. Go around.,,,T,Skips thinking ahead.
 sC-X82c,Stop. The sun might disappear.,,,U,Does not choose a move.
 sC-X82c,Mops first and then thinks about losing the picture.,,,V,Does not pause first.
+s09-X83,Closes the book and leaves the ribbon behind.,,,B,Leaves the small problem in place
+s09-X84,Kit!,,,M,Names a helper without requesting help.
+s09-X85,Medium.,,,A,Uses the wrong meter size
+s09-X85,Big.,,,A,Uses the wrong meter size
+s09-X86,Only Ari mails a note. Kit's stays behind.,,,F,Gives the shared object to one person for the whole turn
+s09-X87,We both picked this spot. I need a place.,,,L,Gives the event and need without naming the character's feeling
+s09-X88,Paz gets to look.,,,G,Names a result only for the chooser
+s09-X89a,I do it all.,,,J,Takes all the leader's turns without asking for an idea
+s09-X89b,I have no idea.,,,K,Offers no idea in the follower turn
+s09-X90,Walks away to play without telling.,,,I,Moves away without telling
+s09-X91a,Only I build.,,,J,Takes all the leader's turns without asking for an idea
+s09-X91b,I have nothing to add.,,,K,Offers no idea in the follower turn
+s09-E1,Places all pieces without asking.,,,J,Takes all the leader's turns without asking for an idea
+s09-E1b,Gives no idea when invited.,,,K,Offers no idea in the follower turn
+s09-E2,No.,,,H,Says no without suggesting another action
+s09-E2b,Leaves without telling.,,,I,Moves away without telling
+s09-E3,Big.,,,A,Uses the wrong meter size
+s09-E3b,We both need it. I need a turn.,,,L,Gives the event and need without naming the character's feeling
+s09-E3c,I'll keep it all day.,,,F,Gives the shared object to one person for the whole turn
+s09-E4,Big.,,,A,Uses the wrong meter size
+s09-E4b,Small.,,,A,Uses the wrong meter size
+s09-E4c,Medium.,,,A,Uses the wrong meter size
+s09-E4d,Walks away leaving it there.,,,B,Leaves the small problem in place
+s09-E5,"Friend, clean this up yourself.",,,C,Asks only a peer to handle the big problem
+s09-E5,Teacher!,,,M,Names a helper without requesting help.
+s09-E5b,Takes the shapes without asking.,,,D,Takes over before offering help
+s09-E6,Notices the scraps and waits for instructions.,,,E,Waits for a reminder after noticing the job
+s09-E7,Ren keeps it until art ends.,,,F,Gives the shared object to one person for the whole turn
+s09-E8b,Only shows Sol using one.,,,G,Names a result only for the chooser
+s09-E9,No.,,,H,Says no without suggesting another action
+s09-E9b,Leaves without telling.,,,I,Moves away without telling
+s09-E10,I will do it all.,,,J,Takes all the leader's turns without asking for an idea
+s09-E10b,Places everything without asking or waiting.,,,J,Takes all the leader's turns without asking for an idea
+s09-E10c,Gives no suggestion.,,,K,Offers no idea in the follower turn
+s09-X93a,Small.,,,A,Uses the wrong meter size
+s09-X93b,"Friend, fix the rail alone.",,,C,Asks only a peer to handle the big problem
+s09-X93b,Teacher!,,,M,Names a helper without requesting help.
+s09-X93c,Leaves it open and goes elsewhere.,,,B,Leaves the small problem in place
+s09-X93d,Waits for instructions.,,,E,Waits for a reminder after noticing the job
+s09-X93e,Pulls the knot away.,,,D,Takes over before offering help
+s09-X93f,Jo keeps it all day.,,,F,Gives the shared object to one person for the whole turn
+s09-X93g,Jo sees.,,,G,Names a result only for the chooser
+s09-X93h,We both want it. I need a look.,,,L,Gives the event and need without naming the character's feeling
+s09-X93i,No.,,,H,Says no without suggesting another action
+s09-X93j,Goes off without telling.,,,I,Moves away without telling
+s09-X93k,Does the entire job alone.,,,J,Takes all the leader's turns without asking for an idea
+s09-X93l,Offers no idea.,,,K,Offers no idea in the follower turn
