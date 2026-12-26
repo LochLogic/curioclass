@@ -19,7 +19,7 @@ credit: ours
 Extend one continuous band with equal ten-year spaces. Sort these notes by force. Keep a second possible placement in mind.
 
 **Town power**  
-In 1641 a Massachusetts provision allowed freemen to choose people for town business. In 1756 Boston’s town meeting elected Samuel Adams tax collector.
+In 1641 a Massachusetts provision allowed freemen to choose people for town business. In 1756 Boston’s town meeting elected Samuel Adams tax collector. Most people could not vote in either one. Women, enslaved people and Native people were almost always shut out.
 
 Curio Class summary of provision 74 and the National Park Service biography.
 
