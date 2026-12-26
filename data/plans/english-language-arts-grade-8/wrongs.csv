@@ -1,0 +1,87 @@
+item_id,shown,compute,value,error,note
+s01-X1,The dirty stripe proves where the letter went.,,,A,Evidence is not compared.
+s01-X2,Bram is a genius.,,,B,Summary becomes evaluation.
+s01-X2,The theme is space.,,,C,A label replaces analysis.
+s01-X3,Bram speaks and Kit asks to go upstairs.,,,D,Sequence replaces causation.
+s01-X4,Four hundred proves he wants savings.,,,A,Evidence is not compared.
+s01-X5,We know only that Grace is away.,,,E,The information gap disappears.
+s01-X6,A movie tells us how big a box to use.,,,A,Evidence is not compared.
+s01-X7,The leaves prove the day.,,,A,Evidence is not compared.
+s01-X7,They read the invitation.,,,W,Comprehension is insecure.
+s01-X8,Finding carries the tense.,,,F,Word shape replaces function.
+s01-X9,Joss put a clean sheet there is passive.,,,O,The subject's role is missed.
+s01-X9,One is passive.,,,N,Form is detached from purpose.
+s01-X10,I brought no detail.,,,S,Evidence is unavailable.
+s01-X10,I cut in despite our rule.,,,T,Participation blocks the goal.
+s01-X10,What color are the flowers?,,,U,Talk does not build on contributions.
+s01-X10,I ignore your evidence.,,,V,The view cannot be tested.
+s01-X10,Kit heard his thoughts.,,,E,The information gap disappears.
+s01-X11,They played the entire ending at the preview.,,,W,Comprehension is insecure.
+s01-X12,Read the label is indicative because it ends in a period.,,,P,Communicative function is missed.
+s01-X13,Conditional and subjunctive.,,,N,Form is detached from purpose.
+s01-X13,"If we sort them, we may learn more is a contrary role.",,,P,Communicative function is missed.
+s01-X14,The fourth was left in my care keeps the signer active.,,,Q,Unintended voice shift obscures the intended subject focus.
+s01-X14,"If I were Dad, I’ll know exactly where to look.",,,X,Unintended mood shift changes the intended sentence job.
+s01-A1,The star proves June wrote it.,,,A,Evidence is not compared.
+s01-A2,Box size explains why light damages ink.,,,A,Evidence is not compared.
+s01-A3,Checking carries tense.,,,F,Word shape replaces function.
+s01-A4,Sal marked the route yesterday is passive.,,,O,The subject's role is missed.
+s01-X16a,The cloud proves the number.,,,A,Evidence is not compared.
+s01-X16b,The ban on glue explains why to stop bending.,,,A,Evidence is not compared.
+s01-X16c,Raised is the finite verb.,,,F,Word shape replaces function.
+s01-X16d,We passed the headphones around is passive.,,,O,The subject's role is missed.
+s01-A5,First this happens and then that happens.,,,G,Organization does not serve explanation.
+s01-A6,“A play by June” with no explanation.,,,H,Evidence replaces reasoning.
+s01-A7,Also begins every link.,,,I,Connections remain unspecified.
+s01-A8,The thing makes it good.,,,J,The referent is unclear.
+s01-A9,"Hey, this bit is awesome!",,,K,Register misses the task.
+s01-A10,June secretly ordered the theft.,,,L,The ending breaks from the explanation.
+s01-A11,I revised for my audience but saved nothing.,,,M,The process cannot be judged.
+s01-A12,"Active, passive, conditional, subjunctive.",,,N,Form is detached from purpose.
+s01-A13,June deliberately misled the audience.,,,A,Evidence is not compared.
+s01-A14,My final essay alone proves routine writing.,,,R,Time range is undocumented.
+s01-A15,The deadline proves she thinks notes are shameful.,,,A,Evidence is not compared.
+s01-A16,I love her speech.,,,B,Summary becomes evaluation.
+s01-A16,The theme is help.,,,C,A label replaces analysis.
+s01-A17,"Owen sees the counter, speaks and Nia stops talking.",,,D,Sequence replaces causation.
+s01-A18,Readers learn about the machine only when Owen does.,,,E,The information gap disappears.
+s01-A19,Renovation proves all repairs needed replacement.,,,A,Evidence is not compared.
+s01-A20,A visitor speaks through the wall.,,,W,Comprehension is insecure.
+s01-A21,They removed all earlier repairs.,,,W,Comprehension is insecure.
+s01-A22,The deadline alone proves her motive.,,,A,Evidence is not compared.
+s01-A23,The new case proves every repair needed replacement.,,,A,Evidence is not compared.
+s01-A24,I did not read it.,,,S,Evidence is unavailable.
+s01-A25,I take the next turn too despite the rule.,,,T,Participation blocks the goal.
+s01-A26,What is your favorite color?,,,U,Talk does not build on contributions.
+s01-A27,I will ignore that passage.,,,V,The view cannot be tested.
+s01-A28,Trembling is the finite predicate.,,,F,Word shape replaces function.
+s01-A29,The keeper moved the letter is passive.,,,O,The subject's role is missed.
+s01-A30,The machine is playing is imperative.,,,P,Communicative function is missed.
+s01-A31,Nia then placed it on the stand keeps the recorder as subject.,,,Q,Unintended voice shift obscures the intended subject focus.
+s01-A31,Does he restart the recording? reports an action.,,,X,Unintended mood shift changes the intended sentence job.
+s01-P1-1,She knows she saw it yesterday.,,,A,Preserve her uncertainty.
+s01-P1-2,It asked her to write a play.,,,W,Identify the matching task.
+s01-P2-1,He gets a better seat on the wall.,,,W,Trace the cost of making room.
+s01-P2-2,The topic is breakfast.,,,C,Link repeated choices to a developing idea.
+s01-P3-1,The box stops and he raises his hand.,,,D,Connect the failure to the offer.
+s01-P3-2,Frank remembers writing every word himself.,,,W,Distinguish performer from possible writer.
+s01-P4-1,The floor needs sanding.,,,A,Locate the objection from the audience’s position.
+s01-P4-2,He will never accept a different ending because he has drawings.,,,A,Weigh an alternative against a located detail. Keep the draft unscored.
+s01-P5-1,Both want to stop searching immediately.,,,W,Keep the speakers’ positions distinct.
+s01-P5-2,Kit witnessed the earlier scene herself.,,,E,Locate the viewpoint change.
+s01-P6-1,It proves the day the writer wrote the letter.,,,A,Distinguish mailing from writing.
+s01-P6-2,The label proves what was inside.,,,A,Separate visible wording from testimony about contents.
+s01-P6-3,Two hands tell you when the letter was written.,,,A,Connect the action to the stated risk.
+s01-P7-1,The last holes pierce the white scrap.,,,W,Distinguish the dark sheet from the white scrap.
+s01-P7-2,Every hole on the copy must be in the letter.,,,A,Locate each mark and explain the difference.
+s01-P8-1,Listening carries the tense.,,,F,Separate subject and tense carrier.
+s01-P8-2,Steady changes to steadies while held stays.,,,F,Locate the tense change.
+s01-P9-1,An unnamed seller is the grammatical subject.,,,O,Identify the receiver in a passive clause.
+s01-P9-2,It is passive.,,,N,Explain the effect of naming the actor.
+s01-P10-1,They are discussing their favorite boats.,,,U,Link both speakers to the same sound.
+s01-P10-2,Bram saw exactly the reaction Kit saw.,,,E,Keep the two witnesses separate.
+s01-P11-1,Nell made every frame alone.,,,W,Keep established details for the imagined scene.
+s01-P12-1,The catch is on the passage side.,,,W,Connect the command to the right listener.
+s01-P13-1,Grace thinks she might actually become June.,,,P,Connect the form to a contrary role.
+s01-P14-1,Every change of voice must be removed.,,,Q,Explain why this shift serves a purpose.
+s01-P16-1,The January date is Dad’s recollection.,,,A,Locate the speaker behind the report.

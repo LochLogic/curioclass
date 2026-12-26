@@ -1,0 +1,27 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,warm-up,5,A,Private return. Use the most common repair. Other needs: individual retry.
+2,3,s01-X2,warm-up,5,B,Private return. Use the most common repair. Other needs: C.
+2,3,Second group for E2,own,5,C,During solo work use a separate repair. Parallel written cues for any further needs.
+3,4,s01-X3,warm-up,5,D,Private return. Use the most common repair. Other needs: individual retry.
+4,5,s01-X4,warm-up,5,A,Private return. Use the most common repair. Other needs: individual retry.
+5,6,s01-X5,warm-up,5,E,Private return. Use the most common repair. Other needs: individual retry.
+6,7,s01-X6,warm-up,5,A,Private return. Use the most common repair. Other needs: individual retry.
+7,8,s01-X7,warm-up,5,A,Private return. Use the most common repair. Other needs: W.
+7,8,Second group for E7,own,5,W,During solo work use a separate repair. Parallel written cues for any further needs.
+8,9,s01-X8,warm-up,5,F,Private return. Use the most common repair. Other needs: individual retry.
+9,10,s01-X9,warm-up,5,O,Private return. Use the most common repair. Other needs: N.
+9,10,Second group for E9,own,5,N,During solo work use a separate repair. Parallel written cues for any further needs.
+10,11,s01-X10,warm-up,5,U,"Private return. Use the most common repair. Other needs: S, T, V, E."
+10,11,Second group for E10,own,5,S,During solo work use a separate repair. Parallel written cues for any further needs.
+11,12,s01-X11,warm-up,5,W,Private return. Use the most common repair. Other needs: individual retry.
+12,13,s01-X12,warm-up,5,P,Private return. Use the most common repair. Other needs: individual retry.
+13,14,s01-X13,warm-up,5,N,Private return. Use the most common repair. Other needs: P.
+13,14,Second group for E13,own,5,P,During solo work use a separate repair. Parallel written cues for any further needs.
+4,5,decision paragraph,own,5,,Give dated written peer feedback. Revise on day 6 and file both versions for 27.
+11,12,imagined chapter,own,5,,Give dated written peer feedback. Revise on day 13 and file both versions for 27.
+14,16,s01-X14,evidence,5,Q,Return privately at opening. Use final evidence round for Q and final sentence round for X.
+15,16,s01-A1 s01-A2 s01-A3 s01-A4,Groups,5,,Private component record and priority. Follow with two evidence and two language rounds.
+16,17,s01-X16a s01-X16b s01-X16c s01-X16d,warm-up,5,,One route each. Private retry. Deferred returns in separate supervised study before 17.
+27,30,s01-A5 s01-A6 s01-A7 s01-A8 s01-A9 s01-A10 s01-A11 s01-A12 s01-A13 s01-A14,repair,5,,Private folder at opening. Use one priority per student across the three records in the four five-minute groups.
+28,30,s01-A15 s01-A16 s01-A17 s01-A18 s01-A19 s01-A20 s01-A21 s01-A22 s01-A23,repair,5,,Private folder at opening. Use one priority per student across the three records in the four five-minute groups.
+29,30,s01-A24 s01-A25 s01-A26 s01-A27 s01-A28 s01-A29 s01-A30 s01-A31,repair,5,,Private folder at opening. Use one priority per student across the three records in the four five-minute groups.

@@ -1,0 +1,49 @@
+unit,word,text_id,week,when
+1,evidence,g8-u1-01,1,before
+1,cite,g8-u1-01,1,before
+1,inference,g8-u1-01,1,before
+1,theme,g8-u1-01,1,before
+1,setting,g8-u1-01,1,before
+1,incident,g8-u1-01,1,before
+1,suspense,g8-u1-01,1,before
+1,reader,g8-u1-01,1,before
+1,archive,g8-u1-02,2,before
+1,record,g8-u1-02,2,before
+1,source,g8-u1-02,2,before
+1,testimony,g8-u1-02,2,before
+1,verbal,g8-u1-01,2,before
+1,gerund,g8-u1-01,2,before
+1,participle,g8-u1-01,2,before
+1,infinitive,g8-u1-01,2,before
+1,dialogue,g8-u1-01,3,before
+1,propel,g8-u1-01,3,before
+1,reveal,g8-u1-01,3,before
+1,provoke,g8-u1-01,3,before
+1,active voice,g8-u1-01,3,before
+1,passive voice,g8-u1-01,3,before
+1,conditional,g8-u1-01,3,before
+1,subjunctive,g8-u1-01,3,before
+1,objective summary,g8-u1-01,4,before
+1,character,g8-u1-01,4,before
+1,plot,g8-u1-01,4,before
+1,dramatic irony,g8-u1-01,4,before
+1,audience,g8-u1-01,4,before
+1,category,g8-u1-01,4,before
+1,preview,g8-u1-01,4,before
+1,analysis,g8-u1-01,4,before
+1,quotation,g8-u1-01,5,before
+1,example,g8-u1-01,5,before
+1,precision,g8-u1-01,5,before
+1,cohesion,g8-u1-01,5,before
+1,transition,g8-u1-01,5,before
+1,formal style,g8-u1-01,5,before
+1,conclusion,g8-u1-01,5,before
+1,revise,g8-u1-01,5,before
+1,evidence,g8-u1-01,6,during
+1,inference,g8-u1-01,6,during
+1,theme,g8-u1-01,6,during
+1,record,g8-u1-02,6,during
+1,source,g8-u1-02,6,during
+1,audience,g8-u1-01,6,during
+1,voice,g8-u1-01,6,during
+1,mood,g8-u1-01,6,during
