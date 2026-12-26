@@ -331,6 +331,7 @@ s02-X106,Follow the first field’s rule whatever the request,,,F,Use the matchi
 s02-X107,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
 s02-X108,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
 s02-X109,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X109,Spend the entire cap on installation,,,G,Use the matching private contrast.
 s02-X110,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
 s02-X111,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
 s02-X112,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
@@ -344,6 +345,7 @@ s02-X119,Send it along without checking,,,F,Use the matching private contrast.
 s02-X120,Send it along without checking,,,F,Use the matching private contrast.
 s02-X121,Send it along without checking,,,F,Use the matching private contrast.
 s02-X122,Send it along without checking,,,F,Use the matching private contrast.
+s02-X122,Two frames fit because only their widths count,,,G,Use the matching private contrast.
 s02-X123,Send it along without checking,,,F,Use the matching private contrast.
 s02-X124,Send it along without checking,,,F,Use the matching private contrast.
 s02-X125,Send it along without checking,,,F,Use the matching private contrast.
@@ -363,6 +365,7 @@ s02-X138,Keep the plan and call the result close enough,,,F,Use the matching pri
 s02-X139,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
 s02-X140,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
 s02-X141,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X141,One panel is close enough,,,H,Use the matching private contrast.
 s02-X142,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
 s02-X143,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
 s02-X144,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
@@ -382,6 +385,7 @@ s02-X157,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X158,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X159,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X160,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X160,One row seats nearly enough,,,H,Use the matching private contrast.
 s02-X161,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X162,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X163,Use my favorite sketch,,,F,Use the matching private contrast.

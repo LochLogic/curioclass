@@ -57,16 +57,16 @@ Number tasks, rules and source entries in the margins. Keep prompts intact. Acce
 
 B • “Highest offer wins” beside “The higher rate comes with fewer projected openings.” Underline both hourly rates. Mark both projected opening counts. Revise your choice to show the trade-off.
 
-## What to copy on days 23, 25, 26 and 27
+## What to copy on days 23 to 28
 
 In class and at home show the short student page. Keep the field heading, credit, assignment, data, safety, current Turn line and job card through Correction and result. Fold back teacher ticks. Read background, models and back instructions aloud. Show only model numerals, chart marks and uncaptioned pictures.
 
-Issue one contrast, including the full applicant exercise for D. On 23 use A, B above or C and return the full evening ticket. Limit extra labels, cues and marked return excerpts together to 30 words. Give further feedback privately aloud. Include order credit and exact prompt without file heading.
+Issue one contrast, including the full applicant exercise for D. Read its folded check aloud. On 23 use A, B above or C and return the full evening ticket. Limit extra labels, cues and marked return excerpts together to 30 words. Give further feedback privately aloud. Include order credit and exact prompt without file heading.
 
 - **23.** Omit models. On 01 work East aloud. Resume at “Now audit” with the question, federal table, chart directions and memo. Start 58 after the book question. For 16 add station heading, credit, cautions, batch line and applicable results. For 37 keep through “both opening slips are in,” Turn 1 and job card. Add the planning strip. Issue only the current private rule to its presenter and opening then final lines to learners. Count both returned pairs.
-- **25.** Leave off the book model and its question on 18. Include the station heading, credit, cautions, load line and both support results if needed. Keep reveals folded. Stop 60 before rental. For 13 show the club returns only after the first claim. For 38 use the attendance directions below. For either 64 replacement use the selected brief through its response blanks with just line 3 and the duty and skill blanks from the field log.
+- **25.** Leave off the book model and its question on 18. Include the station heading, credit, cautions, load line and both support results if needed. Keep reveals folded. Stop 60 before rental. For 13 show the club returns only after the first claim. For 38 use the attendance directions below. On 69 credit leaving one kilogram behind, since both bags total 45 against 44. For either 64 replacement use the selected brief through its response blanks with just line 3 and the duty and skill blanks from the field log.
 - **26.** For 18 use the same station excerpts as on 25, plus the covered twist result after the exit sketch if needed. For desk or program replacements use line 4 and log blanks as on 25.
-- **27.** Keep the audit question on 10. Leave its earlier model and Turn 4 closed. Stop 36 before the supplier delay and 40 before family night figures. On 45 use the labeled bars with the limit. For 66 give the heading and credit, equipment supply paragraph, four dated entries, invented alternatives and job card. Begin a pay chart and record all three routes. Read the strategy directions on the student page. Hold the final comparison for tomorrow. Use only the first window problem or first program practice on replacements with line 5 and the duty and skill blanks from the log.
+- **27.** Keep the audit question on 10. Leave its earlier model and Turn 4 closed. Stop 36 before the supplier delay and 40 before family night figures. On 45 use the labeled bars with the limit. For 66 give the heading and credit, equipment supply paragraph, four dated entries, invented alternatives and job card. Begin a pay chart and record all three routes. Read the strategy directions on the student page. Hold the final comparison for tomorrow. On replacements use only the first window problem or first program practice with line 5 and the duty and skill blanks from the log.
 
 ## Paper displays in class and at home
 

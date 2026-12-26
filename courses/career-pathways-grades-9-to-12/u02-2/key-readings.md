@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Teacher only ? short keys
+# Teacher only • short keys
 
 Copy only selected lines after all readings are complete. Keep unassigned keys closed.
 
@@ -181,7 +181,7 @@ s02-Q255 / 10%
 
 ## Print guide for the teacher
 
- ? secure insert order
+ • secure insert order
 
 Use only the selected lines. Copy the named record immediately above its exact item prompt. No other field or key goes on the insert.
 
@@ -710,7 +710,7 @@ Day 27 / s02-X178 / Second field / order-196 / Choose Route total. 8 catches wit
 
 Day 27 / s02-X179 / Second field / order-197 / Choose Daily calendar. 19 catches with 2 false alarms. The other method has 11 catches with 0 false alarms. Both qualify, so more catches decide. Credit equivalent supported actions under the printed conditions.
 
-Day 27 / s02-X180 / Second field / order-198 / Choose Daily calendar. 19 catches with 2 false alarms. The other method has 11 catches with 0 false alarms. Both qualify, so more catches decide. For the route version substitute training timetable clashes for training timetable clashes throughout. Credit equivalent supported actions under the printed conditions.
+Day 27 / s02-X180 / Second field / order-198 / Choose Daily calendar. 19 catches with 2 false alarms. The other method has 11 catches with 0 false alarms. Both qualify, so more catches decide. Credit equivalent supported actions under the printed conditions.
 
 Day 28 / s02-X181 / Second field / order-079 / Fix keyboard navigation before release. Space exceeds need by 12 GB but focus still fails. Credit equivalent supported actions under the printed conditions.
 
