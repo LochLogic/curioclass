@@ -1,0 +1,26 @@
+item_id,shown,compute,value,error,note
+s01-R2,115 degrees,180-65,115,G,Reads the protractor scale from the opposite zero
+s01-X1,"5, 6 and 7",2+3|3+3|4+3,5|6|7,A,Adds a fixed amount to every length
+s01-X1,Double every turn.,,,B,Multiplies angle measures by the length factor
+s01-X2,Forward 0.4,12/30,0.4,F,Uses the factor for the opposite direction
+s01-X3,5 by 10,2+3|7+3,5|10,A,Adds a fixed amount to every length
+s01-X3,6 by 7,2*3|7,6|7,D,Changes only one dimension
+s01-X3,270 degrees,90*3,270,B,Multiplies angle measures by the length factor
+s01-X4,Forward 4/7,F(4;7),4/7,F,Uses the factor for the opposite direction
+s01-X5,12 square units,24/2,12,C,Multiplies area by the length factor once
+s01-X5,6 units,2*3,6,H,Labels an area with linear units
+s01-X6,48 m²,F(32;10)*F(15;10)*10,48,C,Multiplies area by the length factor once
+s01-X6,32 cm and 15 cm,32|15,32|15,E,Carries drawing units into actual-length answers
+s01-X6,480 m,32*15,480,H,Labels an area with linear units
+s01-X7,220 cm,F(44;10)*50,220,E,Carries drawing units into actual-length answers
+s01-X7,0.088 m,F(44;10)/50,0.088,F,Uses the factor for the opposite direction
+s01-X8,18 by 5 cm,18|30/6,18|5,D,Changes only one dimension
+s01-X9,25.2 by 10.8 cm,F(84;10)*3|F(36;10)*3,25.2|10.8,F,Uses the factor for the opposite direction
+s01-X10,1 to 8,8/1,8,I,Treats a dimensionless scale as different-unit correspondence
+s01-X12,7 by 17.5 cm,245/35|175/10,7|17.5,D,Changes only one dimension
+s01-E1,13/14 m,F(13;2)/7,13/14,F,Uses the factor for the opposite direction
+s01-E1,45.5 cm,F(13;2)*7,45.5,E,Carries drawing units into actual-length answers
+s01-E2,55 m²,F(55;4)*4,55,C,Multiplies area by the length factor once
+s01-E2,220 m,22*10,220,H,Labels an area with linear units
+s01-E3,4.32 by 2.88 cm,F(72;10)*F(3;5)|F(48;10)*F(3;5),4.32|2.88,F,Uses the factor for the opposite direction
+s01-E3,12 by 4.8 cm,72/6|48/10,12|4.8,D,Changes only one dimension
