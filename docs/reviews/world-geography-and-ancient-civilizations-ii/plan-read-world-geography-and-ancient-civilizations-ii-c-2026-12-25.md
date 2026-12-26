@@ -100,3 +100,43 @@ Filtered ledger checks distinguish day-numbered written entries from planned row
 The plans give paper paths and alternatives for unavailable pictures or peer work. A teacher still needs the route histories, maps, credited excerpts, private response variants and keys made in advance. This read checked source assignments and verification instructions. The source ledger, actual passages as printed, finished page counts, rights and completed sensitivity studies were outside this read. No student pages were opened. Cross-boundary returns from 100, 119 and 120 and later course checks were judged only from the supplied plans. Timing is a schedule analysis, without a classroom trial.
 
 The baseline course gate reported zero failing course lines and no new lines. Two component checks returned nonzero, index-reports and plan-links. The runner handles the post-job gate.
+
+
+## Fixes applied (2026-12-25)
+
+- **1** Applied. Days 115, 133, 144 and 156 match variants to missed components, including a bounded legacy, conflicting interest, new gloss pairing and two citations.
+- **2** Applied. Missing judgments now receive supervised completion, feedback and revision before scoring.
+- **3** Applied. Day 112 moves the retry ahead of 13 individual minutes.
+- **4** Applied. Days 102 and 106 retain the model, guided check and 15 individual minutes even on double repair paths.
+- **5** Applied. Day 109 screens for both link and weakness and offers an alternative case.
+- **6** Partly. Unit 9 and day 101 supply Cyrus as background and anchor Darius to the grade 6 ledger. The generated day 101 retrieval goal still needs correction upstream.
+- **7** Applied. The item 2 anchor ranks all three motives with land third.
+- **8** Applied. Day 132 item 5 requires a wealth counterexample alongside ancestry.
+- **9** Applied. E149 weighs district seed losses against a short closure and traces the effects.
+- **10** Applied. E142 requires explicit word-part meanings in both glosses.
+- **11** Applied. E129 uses a dated notice and purchase to test the descent claim.
+- **12** Applied. E102 to E104, E124 and E127 each use one integrated product.
+- **13** Applied. E138 compares three separate mechanisms in one causal matrix.
+- **14** Applied. E105 reserves a mosaic fragment for the new question.
+- **15** Applied. E112 uses the Nestoros ending separately from Dipylon practice.
+- **16** Applied. Day 112 includes a contrast for the day 111 I route and portfolio cues for H and G.
+- **17** Applied. E134 requires production of a payment allocation receipt.
+- **18** Applied. Day 141 practices an invented pair and reserves the English case.
+- **19** Applied. Days 129 and 130 describe coercion and resistance explicitly in the unit and section.
+- **20** Applied. Day 111 requires a new locator and inference for each route history.
+- **21** Applied. Days 133 and 156 use a written third round and private marking before contrast, revision and retry.
+- **22** Applied. Timed scans use in-place ticks on a preprinted record within the allowance.
+- **23** Applied. Day 122 splits readiness time and extends the timeline work.
+- **24** Applied. Day 111 sets aside sealed extras and budgets reading and collection.
+- **25** Applied. E108 makes the student choose the heading.
+- **26** Applied. E126 requires reasoning from appointments.
+- **27** Applied. Day 132 uses Q alone for the status evidence.
+- **28** Applied. E147 adds a growth mechanism to the permission judgment.
+- **29** Applied. E153 changes the relay endpoints.
+- **30** Applied. E155 leaves the causal link for students to construct.
+- **31** Applied. Inscription and alphabet now have grade 6 references.
+- **32** Applied. Unit 9 requires production in its day 105 and 111 examples.
+- **33** Applied. Units 9 through 12 assign item owners by teaching section.
+- **34** Applied. Independent components have sublabels and inherit the parent Shape reservations.
+- **35** Applied. Day 142 protects 13 silent minutes.
+- **36** Applied. Section 9.1 flags the supplementary lion, bull and modern allusion sources.

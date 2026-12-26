@@ -128,3 +128,59 @@ The following findings need decisions or edits in the named unit files. Keep ass
 - u03-1.md:157 [Busan port coordinates](https://www.busan.go.kr/eng/insights-into-busan-port). Check the gridded position used on day 27 and distinguish a port point from the city symbol.
 - u04-1.md:161 [Oval Liang Measure](https://www.npm.gov.tw/Articles.aspx?l=2&sno=04012815). Confirm the reported peace claim on days 38 and 49. Use the section’s common-measures and labor substitute until confirmed.
 - u04-2.md:141 [Strabo 11.11.1](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/11K%2A.html). Confirm the attribution of Menander’s expansion on E44. Keep the named alternative conquest off practice pages.
+
+
+## Fixes applied (2026-12-25)
+
+- **F01** Applied. Day 45 introduces the unit key in Teach and protects 13 individual minutes within 18 minutes of practice.
+- **F02** Applied. Day 2 separates grid, settlement and E1 groups, with individual retries.
+- **F03** Applied. Days 13 to 15 move repairs into one practice slot and adjust partner work to preserve the opening.
+- **F04** Applied. Days 16 to 23 protect map, law and place value retrieval by sharing the practice slot for repairs.
+- **F05** Applied. Day 49 separates writing, scanning, checking and collection. Owed work precedes day 50 and contrast returns on 51.
+- **F06** Applied. E15 requires inferring the legal protection and the role of Dalit action without printing the ban.
+- **F07** Applied. E33 holds back instruction in ritual by officials and practices other contexts.
+- **F08** Applied. E38 reserves the succession comparison. E41 uses new clues after separate practice with material notes and dated pairs.
+- **F09** Applied. E21 corrects a false label across three fields, including the 604 and 64 contrast.
+- **F10** Applied. E34 asks for one comparison of responsible action in two situations.
+- **F11** Applied. E6 ties the workshop clue, date and unread signs to one inventory entry.
+- **F12** Applied. E48 integrates two markets in a graph comparison with a lender competition label.
+- **F13** Applied. Day 36 item 6c requires one duty per relationship and gives concrete passing examples.
+- **F14** Applied. Day 50 C leaves conclusions open. The key traces the envoy, land and sea relays, goods and Buddhist transmission.
+- **F15** Applied. Item 4 scores six causal links, including three in sentences, within six minutes.
+- **F16** Applied. Units 2 and 5 distinguish mission accounts, the four inquiry regions, independent travel and conversion.
+- **F17** Applied. Items 8a and 8b take eight and two minutes. A modeled day 50 response of 200 words at ten per minute plus marks, plots and reading took 29.1 of 40 minutes. No classroom trial.
+- **F18** Applied. Day 36 items 6a to 6c separate stream, attributed advice and historical duties into two, two and four minutes.
+- **F19** Applied. Day 24 item 6a allows four minutes for the annotated collection and 6b one for chronology.
+- **F20** Applied. E1 uses one downstream route with a relief label and an independent outlet choice.
+- **F21** Applied. E26 combines a locator, measured western span and downstream trace on one map.
+- **F22** Applied. E35 asks what sustained cohesion amid political change.
+- **F23** Applied. Item 5 leaves the chronology open for students to locate X.
+- **F24** Applied. Day 46 gives seller response its own contrast alongside separate point and money repairs.
+- **F25** Applied. Unit 1 day allocations and coaching paths preserve the individual minimum.
+- **F26** Applied. Unit 2 reserves six minutes for E13 and five on other teaching days.
+- **F27** Applied. E26 through E35 provide private completion time before feedback, including at transitions.
+- **F28** Applied. Days 7 and 8 route misses on signs, maker, date and audience separately.
+- **F29** Applied. The plan identifies grade 6 dates for imports, exports and caravan.
+- **F30** Applied. Regional, source and chart references now say planned only where the ledger requires it.
+- **F31** Applied. E45 connects seller pressure to one prediction with supply fixed.
+- **F32** Applied. Day 13 records both attributions and the reasoned comparison before filing.
+- **F33** Applied. C requires a foundation and governor for the colonization inference. Residence on Socotra alone is insufficient.
+- **S01** Applied. Day 8 targets corroboration and tests witness independence in the caption.
+- **S02** Applied. Y adds Harappa context and uncertainty about the workshop.
+- **S03** Applied. Day 51 offers an attributed claim or cost route for the contrast.
+- **S04** Applied. Day 2 practices coordinate correction and sketching from prose.
+- **S05** Applied. E3 compares how the two water supplies affect settlement and farming.
+- **S06** Applied. E5 and E9 tie each limit to the inferred claim.
+- **S07** Applied. Day 17 practices speaker, audience and threat while reserving the inference.
+- **S08** Applied. E22 reserves the Delhi pillar and models forging separately.
+- **S09** Applied. Item 2 requires a link to later evidence beyond copying labels.
+- **S10** Applied. A and B captions stop at audience. Limits stay in the key.
+- **S11** Applied. Day 26 records individual road estimates before partner checks.
+- **S12** Applied. Day 34 uses short glossed columns, one paired comparison and two individual explanations.
+- **S13** Applied. A 12-point day 50 mock-up reserving map and graph space used 122, 97, 122 and 22 words across four faces, 363 total. Final layout is pending.
+- **S14** Applied. Units 1 to 4 reserve 180, 150, 150 and 240 marking minutes across evenings before return and flag insufficient calendar time.
+- **S15** Applied. Item owners follow the last teaching day. Sections own their daily exits.
+- **S16** Applied. Unit 3 cites the 50-minute and 400 and 750 word defaults.
+- **S17** Applied. Unit 2 routes late slips through immediate sorting, return and repair.
+- **S18** Applied. Day 45 cites the day 77 wages and interest work and distinguishes the new price units.
+- **S19** Applied. Item 7 uses food sellers and porters to keep the cloth and guide graphs fresh.
