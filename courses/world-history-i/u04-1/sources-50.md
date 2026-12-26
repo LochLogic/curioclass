@@ -15,7 +15,11 @@ Ma Yuan, *Scholar Viewing a Waterfall*, early 1200s, 1973.120.9. A scholar pause
 
 **Route inset** · Schematic, west to east. India · China · Korea · Japan. Trace one possible path and add a carrier ____.
 
-**Song markets and office** · The Song module describes buyers and sellers trading with coins and, later, paper notes. Mark the means of payment. Officials needed to read and write. Men might spend years studying for examinations without obtaining posts. Consider who could set aside those years.
+**Song markets and office** · The Song module describes buyers and sellers trading with coins and, later, paper notes. Officials needed to read and write. Men might spend years studying for examinations without obtaining posts. Consider who could set aside those years.
+
+List the route to office and the market activity. Underline both means of payment in the account and list them below.
+
+Appointment __________________ Commerce __________________ Payment __________________
 
 **Alone** · Invented. A commissioned painting shows a feast. A kitchen list records rice for four. Which better documents supplies? ____ Two notes repeat an armor label. A separate observer counts plates on the object. Mark the independent observation.
 

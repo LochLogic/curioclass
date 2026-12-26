@@ -18,10 +18,10 @@ Public image ___ Farmers’ evidence ___ Independence ___ Attribution and limit 
 
 **Explanations** · Use 2 for accurate and connected, 1 for partial or unexplained, 0 for wrong or missing. Enter each separately.
 
-- A1 Appointment ___ Access ___ Painting ___ Brushwork ___ Thought ___
+- A1 Appointment ___ Access ___ Painting ___ Brushwork ___ Exchange ___ Distinct positions ___
 - A2 Court ___ Command ___ Sculpture ___ Writing ___ Worship ___ Artistic work ___
 - A3 Buildings ___ Exchange ___
-- A4 Capital ___ Conquest ___ Tribute ___ Public display ___ Loss ___ Belief and authority ___ Limit ___
+- A4 Capital ___ Conquest and demands ___ Public display ___ Loss ___ Belief and authority ___ Limit ___
 - A5 Conquest ___ Roads ___ Records ___ Labor ___ Cusco ___ Machu Picchu ___
 - A6 Jurisdictions ___
 - A7 Income ___ Reform ___ Appointment dispute ___ Protection ___ Knight ___ Ideal ___ Charter ___ Representation ___
