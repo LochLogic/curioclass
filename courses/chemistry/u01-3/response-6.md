@@ -9,7 +9,7 @@ teacher_note: Issue only this assigned branch. Print readiness on the reverse an
 
 # Evidence
 
-Invented for practice. A report counts three O2 molecules becoming O3 molecules. One sensor detected O3 but could not count it. Defend a possible O3 count with an explicit limit on what the sensor establishes.
+Invented for practice. A report says that three O2 molecules all turned into O3 molecules. A sensor detected O3 but could not count it. How many O3 molecules could there be? Explain your count, and say what the sensor can and cannot show.
 
 My independent response
 

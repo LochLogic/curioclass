@@ -17,6 +17,14 @@ For day 18 put notes and models away. Return the ticket privately before distrib
 
 Day 19 starts with five minutes to return work. Run groups concurrently for seventeen minutes. Start with the largest gap. Order actions for A, F, H or J. Pair principle and demand for B, C, G or I. Trace makers for D, M or N. Revise from expert disagreement for E, K or L. Add five optional minutes on another example. Allow thirteen minutes for one private correction, then ten for the five concealed items. Return both on day 20.
 
+## Content notes
+
+George Washington led the army and in 1779 ordered it to destroy Haudenosaunee towns. Teach both. The Haudenosaunee nations made different choices in the war, and they govern today. On day 15 the ticket tells how soldiers burned Cayuga and Seneca food. Warn students before they read it.
+
+Black soldiers served on both sides, and many sought freedom from slavery. The day 18 petition was written by enslaved people asking lawmakers for freedom. Say that they were enslaved by people in Connecticut. Do not say what lawmakers decided until the work is collected.
+
+No student speaks for a nation or a race. No one acts out a battle, a surrender or an enslaved person's life.
+
 ## Before class
 
 Set out one reading sheet and half slip per student on teaching days, notebooks, portfolio folders and the private teacher key (key.md). Use the unit record for assessment. For maps add rulers or paper edges. Keep the grid and folded response pages separate. Offer enlarged print, neutral reading or a scribe. Do not ask for personal information or reenactments.

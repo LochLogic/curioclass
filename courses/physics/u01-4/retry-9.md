@@ -10,6 +10,6 @@ credit: ours
 
 Name ___________________
 
-Invented for practice. Two 1.2 kg rafts approach at +0.5 and -0.5 m/s and couple with negligible outside force. Predict shared velocity from the sum of both signed momentum calculations.
+Invented for practice. Two 1.2 kg rafts approach each other at +0.5 and -0.5 m/s and couple. Outside force is negligible. Work out each raft’s momentum with its sign. Then use the total to predict the velocity they share.
 
 <div style="height:2in;border-bottom:1px dashed"></div>

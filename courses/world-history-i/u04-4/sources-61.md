@@ -11,10 +11,10 @@ credit: Curio Class. Original tasks and summaries. See the course source registe
 
 **East Asia** · Song officials addressed the emperor in the 11th century. Wang Anshi proposed loans before harvest with repayment at tax time. Cheng Hao challenged interest charges and disturbances during enforcement. Summaries of two memorials, written submissions to a ruler.
 
-**Europe** · In the 1215 charter agreed with barons, King John promised readers that merchants could enter and leave safely under specified conditions (clause 41). A modern parliamentary history for public readers describes knights representing counties.
+**Europe** · In 1215 barons pressed King John to agree to a charter. It promised that merchants could enter and leave England safely under specified conditions (clause 41). A modern parliamentary history for public readers describes knights representing counties.
 
 **Americas** · Mendoza 37r, Indigenous painters and Spanish annotators for the Spanish crown, about 1541, records required tribute. Guaman Poma’s chronicle for Philip III, about 1615, page 336 [338], describes stores and lands assigned to the Inka, worship and communities.
 
-Compare the three regions on answer paper. Explain one credited detail per region. Include early Parliament. Answer a supported counterclaim. State whose views remain uncertain.
+Write your answer to the question at the top on answer paper. (a) Compare all three regions. Explain one detail from each and name its source. Include early Parliament. (b) Write one thing someone could say against your answer, with a reason. Then reply to it. (c) Name a group whose views we still do not know.
 
 **Written feedback** · East Asia ____ Europe ____ Americas ____ Parliament ____ Counterclaim ____ Limit ____ Question ____ Revise one point and share privately.

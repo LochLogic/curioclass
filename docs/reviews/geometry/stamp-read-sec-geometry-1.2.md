@@ -1,0 +1,7 @@
+STATUS: PASS
+Line: section geometry 1.2
+RIPPLE: none
+
+Worked every image, turn, reflection and symmetry list from coordinates and checked every grid, the rhombus, the decagon, the outlines and the protractor. Checked minutes, turns, compass safety and reading load. Fixed: mid-unit prompts rewritten as whole questions, exits for days 12, 13, 18 and 19 in plain sentences, one repair card that gave no action, a run-together line on the feedback sheet. Soft: the day 16 warm-up is full; practice tasks have no item rows yet.
+
+<!-- read-hashes {"section:geometry:1.2": {"docs/courses/geometry/u01-2.md": "28fedc3806a38ecc", "courses/geometry/u01-2/argument.md": "79fbc50c72fc93aa", "courses/geometry/u01-2/feedback.md": "e60d0f67d1a4d793", "courses/geometry/u01-2/figure-10.md": "544085fdd42937fc", "courses/geometry/u01-2/figure-11.md": "63f26f37de403b11", "courses/geometry/u01-2/figure-13.md": "cd1b70d32e9dd6d3", "courses/geometry/u01-2/figure-15.md": "1e714d9f13defbdc", "courses/geometry/u01-2/figure-16.md": "456ff2ded6cd9e12", "courses/geometry/u01-2/figure-17.md": "f4b5d266c7722d10", "courses/geometry/u01-2/figure-18.md": "706637ae15295706", "courses/geometry/u01-2/grid.md": "13dc1ae126ca7e14", "courses/geometry/u01-2/mid.md": "4421b58eb380a1a6", "courses/geometry/u01-2/opener.md": "37ef5b758c311f5e", "courses/geometry/u01-2/outlines.md": "77e5caa0ac20f0b2", "courses/geometry/u01-2/repairs.md": "0837b24153c6b458"}} -->
