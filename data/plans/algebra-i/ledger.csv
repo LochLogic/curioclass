@@ -1152,3 +1152,144 @@ algebra-i,u05-7,,case,Retry completed move labels,"Day 107. Use 17, 38 and 59 at
 algebra-i,u05-7,,case,Transfer two score points,Reserve 73 and 49 at moves two and six.,planned,
 algebra-i,u05-7,,case,Retry early rounding,Day 107. Compare 1.125 and 1.1 from 144 against a record of 183.,planned,
 algebra-i,u05-7,,case,Transfer later reversal,Compare 207 and 211 against two supplied estimates.,planned,
+algebra-i,u06-1,,case,Day 144 ordered extension,review of math-grade-3 u08-3 day 144 [Day 144 ordered extension]. Use half-centimeter widths on both sides of the square.,planned,
+algebra-i,u06-1,,term,pattern,review of math-grade-3 u03-1 day 40 [pattern]. Identify the rule behind a change.,planned,no
+algebra-i,u06-1,,term,perimeter,review of math-grade-5 u03-2 day 25 [perimeter]. Hold boundary length fixed and compare square coverage.,planned,no
+algebra-i,u06-1,,term,area,review of math-grade-5 u03-2 day 25 [area]. Hold boundary length fixed and compare square coverage.,planned,no
+algebra-i,u06-1,,term,linear function,review of math-grade-8 u06-1 [linear function]. planned only. Test the gain over the same step.,planned,no
+algebra-i,u06-1,,term,input,review of math-grade-8 u06-1 [input]. planned only. Test the gain over the same step.,planned,no
+algebra-i,u06-1,,term,output,review of math-grade-8 u06-1 [output]. planned only. Test the gain over the same step.,planned,no
+algebra-i,u06-1,,term,nonlinear,review of math-grade-8 u06-2 [nonlinear]. planned only. Compare the width and area record with a line.,planned,no
+algebra-i,u06-1,,routine,Supply a missing representation,review of math-grade-8 u06-2 [Supply a missing representation]. planned only. Draw the graph from measured pairs.,planned,
+algebra-i,u06-1,,term,integer exponent,review of math-grade-8 s07 [integer exponent]. planned only. Work back through zero in the day 114 opening.,planned,no
+algebra-i,u06-1,,term,squared,review of math-grade-8 u06-3 [squared]. planned only. Read the powers in the separate comparisons.,planned,no
+algebra-i,u06-1,,term,cubed,review of math-grade-8 u06-3 [cubed]. planned only. Read the powers in the separate comparisons.,planned,no
+algebra-i,u06-1,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Check the direction after division.,planned,no
+algebra-i,u06-1,,term,function notation,review of algebra-i u04-1 [function notation]. planned only. Connect a stage with its count.,planned,no
+algebra-i,u06-1,,term,equal differences,review of algebra-i u05-1 [equal differences]. planned only. Compare additive and multiplicative updates.,planned,no
+algebra-i,u06-1,,term,equal factors,review of algebra-i u05-1 [equal factors]. planned only. Compare additive and multiplicative updates.,planned,no
+algebra-i,u06-1,,term,growth factor,review of algebra-i u05-1 [growth factor]. planned only. Compare additive and multiplicative updates.,planned,no
+algebra-i,u06-1,,term,exponential,review of algebra-i u05-1 [exponential]. planned only. Compare additive and multiplicative updates.,planned,no
+algebra-i,u06-1,,term,power,review of algebra-i u05-1 [power]. planned only. Compare additive and multiplicative updates.,planned,no
+algebra-i,u06-1,,case,Add or multiply from ten,review of algebra-i u05-1 [Add or multiply from ten]. planned only. Rebuild the first two updates before drawing clusters.,planned,
+algebra-i,u06-1,,routine,Check the gaps before the ratios,review of algebra-i u05-1 [Check the gaps before the ratios]. planned only. Compare the designs over equal stage intervals.,planned,
+algebra-i,u06-1,,routine,Partner turns,review of algebra-i u05-1 [Partner turns]. planned only. Compare the designs over equal stage intervals.,planned,
+algebra-i,u06-1,,model,function-table,review of algebra-i u05-1 [function-table]. planned only. Carry each student's own values into a labeled sketch.,planned,
+algebra-i,u06-1,,model,graph-of-function,review of algebra-i u05-1 [graph-of-function]. planned only. Carry each student's own values into a labeled sketch.,planned,
+algebra-i,u06-1,,term,zero exponent,review of algebra-i u05-3 [zero exponent]. planned only. Divide backward along powers of two.,planned,no
+algebra-i,u06-1,,term,negative exponent,review of algebra-i u05-3 [negative exponent]. planned only. Divide backward along powers of two.,planned,no
+algebra-i,u06-1,,term,overtake,review of algebra-i u05-6 [overtake]. planned only. Compare later outputs after a reversal.,planned,no
+algebra-i,u06-1,,model,coordinate-plane,review of algebra-i u05-6 [coordinate-plane]. planned only. Use separate windows and compare adjacent outputs.,planned,
+algebra-i,u06-1,,model,Successive differences and ratios,review of algebra-i u05-6 [Successive differences and ratios]. planned only. Use separate windows and compare adjacent outputs.,planned,
+algebra-i,u06-1,,routine,Extend the viewing window,review of algebra-i u05-6 [Extend the viewing window]. planned only. Keep earlier point labels visible when extending each comparison.,planned,
+algebra-i,u06-1,,term,squared term,Day 112. A term such as n² or a number times n².,planned,yes
+algebra-i,u06-1,,term,quadratic,Day 112. A simplified polynomial whose highest variable power is two.,planned,yes
+algebra-i,u06-1,,term,quadratic expression,Day 112. A nonzero multiple of the variable squared plus possible linear and constant terms.,planned,yes
+algebra-i,u06-1,,term,quadratic function,Day 113. A function given by a quadratic expression.,planned,yes
+algebra-i,u06-1,,term,first difference,Day 113. Subtract one output from the next over an equal input step.,planned,yes
+algebra-i,u06-1,,term,second difference,Day 113. Subtract adjacent first differences in the same direction.,planned,yes
+algebra-i,u06-1,,model,Border and difference arrows,Day 113. Align two layers of arrows with the square borders.,planned,
+algebra-i,u06-1,,routine,Test the spacing before subtracting twice,Day 113. Restore a missing stage before comparing first differences.,planned,
+algebra-i,u06-1,,case,Three growth representations,"Day 111. Compare 2n + 1, the row 1,3,9 and n² at inputs 0 through 2.",planned,
+algebra-i,u06-1,,case,Half-centimeter widths,"Day 111. Widths 2.5,4.5,6,7.5,9.5 cm at perimeter 24 cm.",planned,
+algebra-i,u06-1,,case,E111 drawn heights,"Reserve the path 0,3,4,3,0 starting at zero.",planned,
+algebra-i,u06-1,,case,Direction after dividing by negative five,Day 112. Solve −5x < 65.,planned,
+algebra-i,u06-1,,case,Row of seven with four more,Day 112. Draw 7 + 4n.,planned,
+algebra-i,u06-1,,case,Square and five columns,Days 112 and 113. Count n(n + 5) two ways.,planned,
+algebra-i,u06-1,,case,Five splitting clusters,Day 112. Double from five at stage zero.,planned,
+algebra-i,u06-1,,case,E112 three tile designs,"Reserve 2n + 3, (n + 1)² and 3(2^n) at stages zero through three.",planned,
+algebra-i,u06-1,,case,Stage seven dot count,Day 113. Write D(7) = 43.,planned,
+algebra-i,u06-1,,case,Two equal squares,Day 113. Rebuild 2n² with a missing third stage.,planned,
+algebra-i,u06-1,,case,E113 square and loose tile,"Use side n + 5 with one extra tile. Reserve 26,37,50,65. Avoid the earlier E52 row.",planned,
+algebra-i,u06-1,,case,Powers backward from two,Day 114. Evaluate 2^0 and 2^(−2).,planned,
+algebra-i,u06-1,,case,Dot doubling against a square,"Day 114. Compare n² and 2^n at stages three, five and six.",planned,
+algebra-i,u06-1,,case,Later cube and fourth-power crossings,"Day 114. Compare with doubling at 9 and 10, then 15 and 17.",planned,
+algebra-i,u06-1,,case,E114 four rows through five,"Reserve 4^n versus three powers, ranked at three and five.",planned,
+algebra-i,u06-1,,case,Item 2 two graph windows,Reserve the five-family evidence with a line for day 129.,planned,
+algebra-i,u06-2,,routine,Mark the allowed interval,review of math-grade-8 u06-2 [Mark the allowed interval]. planned only. Mark only the modeled part of the graph.,planned,
+algebra-i,u06-2,,term,increasing,review of math-grade-8 u06-1 [increasing]. planned only. Label the flight curve on either side of its turning point.,planned,no
+algebra-i,u06-2,,term,decreasing,review of math-grade-8 u06-1 [decreasing]. planned only. Label the flight curve on either side of its turning point.,planned,no
+algebra-i,u06-2,,term,interval,review of math-grade-8 u06-1 [interval]. planned only. Label the flight curve on either side of its turning point.,planned,no
+algebra-i,u06-2,,term,ordered pair,review of math-grade-8 u06-1 [ordered pair]. planned only. Label the flight curve on either side of its turning point.,planned,no
+algebra-i,u06-2,,term,square unit,review of math-grade-5 u03-4 day 34 [square unit]. Distinguish width and area units.,planned,no
+algebra-i,u06-2,,term,function notation,review of algebra-i u04-1 [function notation]. planned only. Substitute seconds into the distance rule.,planned,no
+algebra-i,u06-2,,term,evaluate,review of algebra-i u04-2 [evaluate]. planned only. Read time separately from height.,planned,no
+algebra-i,u06-2,,term,maximum,review of algebra-i u04-2 [maximum]. planned only. Read time separately from height.,planned,no
+algebra-i,u06-2,,term,minimum,review of algebra-i u04-2 [minimum]. planned only. Read time separately from height.,planned,no
+algebra-i,u06-2,,term,vertical intercept,review of algebra-i u04-2 [vertical intercept]. planned only. Read time separately from height.,planned,no
+algebra-i,u06-2,,term,horizontal intercept,review of algebra-i u04-2 [horizontal intercept]. planned only. Read time separately from height.,planned,no
+algebra-i,u06-2,,case,Separate peak,review of algebra-i u04-2 [Separate peak]. planned only. Rebuild with a new point at 11 seconds and 23 meters.,planned,
+algebra-i,u06-2,,term,domain,review of algebra-i u04-4 [domain]. planned only. Compare ground contact with collapsed sides.,planned,no
+algebra-i,u06-2,,term,continuous,review of algebra-i u04-4 [continuous]. planned only. Compare ground contact with collapsed sides.,planned,no
+algebra-i,u06-2,,term,open endpoint,review of algebra-i u04-4 [open endpoint]. planned only. Compare ground contact with collapsed sides.,planned,no
+algebra-i,u06-2,,term,filled endpoint,review of algebra-i u04-4 [filled endpoint]. planned only. Compare ground contact with collapsed sides.,planned,no
+algebra-i,u06-2,,term,vertex,review of algebra-i u04-5 [vertex]. planned only. Connect the earlier turning point to the peak of a smooth curve.,planned,no
+algebra-i,u06-2,,routine,Partner turns,review of algebra-i u05-1 [Partner turns]. planned only. Compare strip and plot directions.,planned,
+algebra-i,u06-2,,term,elapsed time,review of algebra-i u05-3 [elapsed time]. planned only. Start at release.,planned,no
+algebra-i,u06-2,,routine,Mark allowed inputs before heights,review of algebra-i u05-3 [Mark allowed inputs before heights]. planned only. Set limits for seconds and widths.,planned,
+algebra-i,u06-2,,model,coordinate-plane,review of algebra-i u05-3 [coordinate-plane]. planned only. Build the height record before plotting.,planned,
+algebra-i,u06-2,,model,function-table,review of algebra-i u05-3 [function-table]. planned only. Build the height record before plotting.,planned,
+algebra-i,u06-2,,model,graph-of-function,review of algebra-i u05-3 [graph-of-function]. planned only. Build the height record before plotting.,planned,
+algebra-i,u06-2,,term,line of symmetry,review of algebra-i u05-4 [line of symmetry]. planned only. Compare mirrored heights and both tails.,planned,no
+algebra-i,u06-2,,term,end behavior,review of algebra-i u05-4 [end behavior]. planned only. Compare mirrored heights and both tails.,planned,no
+algebra-i,u06-2,,term,quadratic,review of algebra-i u06-1 [quadratic]. planned only. Use time as the squared input.,planned,no
+algebra-i,u06-2,,term,squared term,review of algebra-i u06-1 [squared term]. planned only. Use time as the squared input.,planned,no
+algebra-i,u06-2,,case,Half-centimeter widths,review of algebra-i u06-1 [Half-centimeter widths]. planned only. Day 117. Compare how the other side changes.,planned,
+algebra-i,u06-2,,case,Square and five columns,review of algebra-i u06-1 [Square and five columns]. planned only. Day 117. Compare how the other side changes.,planned,
+algebra-i,u06-2,,term,projectile,Day 116. The object moving after it is tossed.,planned,yes
+algebra-i,u06-2,,term,zero,Day 116. An input whose output is zero.,planned,yes
+algebra-i,u06-2,,term,parabola,Day 116. The curve formed by the full graph of a quadratic function.,planned,yes
+algebra-i,u06-2,,term,axis of symmetry,Day 116. A line with the two halves of the parabola mirrored across it.,planned,yes
+algebra-i,u06-2,,model,Vertical distance strip,Day 115. Follow the downward movement next to rising distances.,planned,
+algebra-i,u06-2,,model,Strip moved from a square,Day 117. A d by d square accounts for the area lost at a fixed perimeter.,planned,
+algebra-i,u06-2,,routine,Compare the full curve with the allowed segment,Day 116. Change the line pattern beyond the endpoints.,planned,
+algebra-i,u06-2,,case,Recover the input giving 62,Day 115. Use R(x) = 7x − 8.,planned,
+algebra-i,u06-2,,case,Falling bead,Day 115. D(t) = 3t² for the first five seconds.,planned,
+algebra-i,u06-2,,case,E115 distance after doubling,Reserve 4.9t² at two and four seconds.,planned,
+algebra-i,u06-2,,case,Seven-second ball,Day 116. H(t) = 14t − 2t² and the extended graph.,planned,
+algebra-i,u06-2,,case,Flight starting at fifteen,Day 116. Sketch a peak of sixteen at one and contact at five from words.,planned,
+algebra-i,u06-2,,case,E116 ground times in feet model,Reserve −16t² + 64t and ground times zero and four.,planned,
+algebra-i,u06-2,,case,Length through thirteen,Day 117. Mark 0 < x ≤ 13.,planned,
+algebra-i,u06-2,,case,Item 5 continuous perimeter model,"Reserve the 32 cm perimeter, independent rule, continuous domain, maximum, table and graph. Revise day 118.",planned,
+algebra-i,u06-2,,case,E117 unrestricted width proposal,Reserve w(18 − w) for perimeter 36 cm with labeled vertex.,planned,
+algebra-i,u06-2,,case,Item 9 descending height domain,Reserve 16 − t² and contact on the day 129 check.,planned,
+algebra-i,u06-3,,term,distributive property,review of math-grade-8 u05-1 [distributive property]. planned only. Retrieve one factor across a sum before using both rows.,planned,no
+algebra-i,u06-3,,term,linear equation in one variable,review of math-grade-8 u05-1 [linear equation in one variable]. planned only. Retrieve one factor across a sum before using both rows.,planned,no
+algebra-i,u06-3,,term,expand,review of math-grade-8 u05-1 [expand]. planned only. Retrieve one factor across a sum before using both rows.,planned,no
+algebra-i,u06-3,,term,combine like terms,review of math-grade-8 u05-1 [combine like terms]. planned only. Retrieve one factor across a sum before using both rows.,planned,no
+algebra-i,u06-3,,term,sign,review of math-grade-8 u05-1 [sign]. planned only. Retrieve one factor across a sum before using both rows.,planned,no
+algebra-i,u06-3,,model,area-model,review of math-grade-5 u07-2 day 99 [area-model]. Draw the two cuts and label every region.,planned,
+algebra-i,u06-3,,term,product,review of math-grade-5 u07-2 day 97 [product]. Read each cell as the result of multiplication.,planned,no
+algebra-i,u06-3,,term,square centimeter,review of math-grade-3 u02-2 day 28 [square centimeter]. Label the fixed corner in area units.,planned,no
+algebra-i,u06-3,,routine,Check in the original equation,review of algebra-i u02-1 [Check in the original equation]. planned only. Day 118. Substitute five before expanding.,planned,
+algebra-i,u06-3,,term,term,review of algebra-i u02-2 [term]. planned only. Distinguish a region from the lengths that give it.,planned,no
+algebra-i,u06-3,,term,coefficient,review of algebra-i u02-2 [coefficient]. planned only. Distinguish a region from the lengths that give it.,planned,no
+algebra-i,u06-3,,term,factor,review of algebra-i u02-2 [factor]. planned only. Distinguish a region from the lengths that give it.,planned,no
+algebra-i,u06-3,,routine,Choose a form for a feature,review of algebra-i u02-3 [Choose a form for a feature]. planned only. Day 120. Relate the form to the intercept.,planned,
+algebra-i,u06-3,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Day 119. Check the direction with a test value.,planned,no
+algebra-i,u06-3,,term,horizontal intercept,review of algebra-i u04-2 [horizontal intercept]. planned only. Identify a tie and a starting score difference.,planned,no
+algebra-i,u06-3,,term,vertical intercept,review of algebra-i u04-2 [vertical intercept]. planned only. Identify a tie and a starting score difference.,planned,no
+algebra-i,u06-3,,routine,Partner turns,review of algebra-i u05-1 [Partner turns]. planned only. Each student explains one signed product.,planned,
+algebra-i,u06-3,,term,zero,review of algebra-i u06-2 [zero]. planned only. Test an input in a supplied factor.,planned,no
+algebra-i,u06-3,,term,binomial,Day 118. An expression with two terms.,planned,yes
+algebra-i,u06-3,,term,factored form,Day 118. A quadratic written as a product of linear factors.,planned,yes
+algebra-i,u06-3,,term,standard form,Day 118. For a quadratic use ax² + bx + c with a nonzero.,planned,yes
+algebra-i,u06-3,,term,x-intercept,Day 120. A point on the graph where the output is zero.,planned,yes
+algebra-i,u06-3,,term,y-intercept,Day 120. The point on the graph at input zero when it belongs to the domain.,planned,yes
+algebra-i,u06-3,,model,Signed product array,Day 118. Record signed coefficients without treating them as geometric lengths.,planned,
+algebra-i,u06-3,,routine,Trace all four pairings,Day 118. Match every row term with both columns before combining.,planned,
+algebra-i,u06-3,,case,Three groups totaling twenty-one,Day 118. Check and distribute 3(x + 2) = 21.,planned,
+algebra-i,u06-3,,case,Two cuts at five and nine,Day 118. Interpret strips and corner for (x + 5)(x + 9).,planned,
+algebra-i,u06-3,,case,Missing strips in the two by three corner diagram,Day 118. Restore the middle products of (x + 2)(x + 3).,planned,
+algebra-i,u06-3,,case,Signed rows with negative eight,Days 118 and 119. Compare x − 3 and x + 3 as second factors.,planned,
+algebra-i,u06-3,,case,E118 four regions and strip widths,Reserve x + 1 and x + 4 centimeters.,planned,
+algebra-i,u06-3,,case,Negative six boundary,Day 119. Solve −6x ≥ 54.,planned,
+algebra-i,u06-3,,case,Missing negative five row,Day 119. Rebuild one row of (x − 5)(x − 8).,planned,
+algebra-i,u06-3,,case,Collected score rows,Days 119 and 120. Combine x² − 7x and 8x − 56. Test ties in (x + 8)(x − 7).,planned,
+algebra-i,u06-3,,case,Item 6 independent signed expansion,Reserve (x − 6)(x + 11) for day 119. Revise day 120.,planned,
+algebra-i,u06-3,,case,E119 proposed split,Reserve (x − 4)(x + 2) and a two-row sign audit.,planned,
+algebra-i,u06-3,,case,Intercept below zero,Day 120. Mark the start of y = 5x − 17.,planned,
+algebra-i,u06-3,,case,Reverse a linear difference,Day 120. Negate 6x − 12 before rewriting the exit independently.,planned,
+algebra-i,u06-3,,case,Item 8 interpretation of two area forms,Reserve sides x + 3 and x + 7 on day 120. Revise day 127.,planned,
+algebra-i,u06-3,,case,E120 verify the label,Reserve −(x + 3)(x − 5) with a claimed vertical intercept.,planned,
+algebra-i,u06-3,,case,Item 7 starting area,Reserve (x + 2)(x + 6) and its starting area for day 129.,planned,
