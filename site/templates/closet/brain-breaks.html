@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% from "macros.html" import crumbs %}
+{% block title %}{{ label }}: 30 seconds to 4 minutes, K to 12 · Curio Class{% endblock %}
+{% block description %}{{ what }} Free to read on screen or print and cut out.{% endblock %}
+{% block main %}
+<div class="wrap">
+  {{ crumbs([('Supply Closet', '/closet/'), (label, None)]) }}
+  <div class="page-head"><h1>{{ label }}</h1><p>{{ what }} Every card has a seated way to do it and a line that brings the class back. Anyone may pass. Looking for a project for a school holiday? That is <a href="/closet/break-box/">Break Box</a>.</p></div>
+  <nav class="bb-chips" aria-label="Grade bands">{% for s in sections %}<a href="#{{ s.id }}">{{ s.label }}</a>{% endfor %}</nav>
+  <form class="bb-pick" id="bb-pick" data-one="card" data-many="cards" hidden onsubmit="return false">
+    <p class="eyebrow">Pick for me</p>
+    <div class="bb-fields">
+      <label>Grades <select name="band"><option value="">Any grade</option>{% for s in sections %}<option value="{{ s.b }}">{{ s.label }}</option>{% endfor %}</select></label>
+      <label>Kind <select name="kind"><option value="">Any kind</option>{% for k, name in kinds.items() %}<option value="{{ k }}">{{ name }}</option>{% endfor %}</select></label>
+      <label>Length <select name="length"><option value="">Any length</option><option value="quick">30 seconds</option><option value="short">1 to 2 minutes</option><option value="full">3 to 4 minutes</option></select></label>
+      <label>Noise <select name="noise"><option value="">Any noise</option><option value="quiet">Quiet</option><option value="quiet medium">Quiet or medium</option></select></label>
+    </div>
+    <p class="bb-status"><span id="bb-count" aria-live="polite"></span> <button class="btn primary" type="button" id="bb-one">Pick one for me</button> <button class="btn" type="button" id="bb-reset">Show all</button></p>
+  </form>
+  {% for s in sections %}
+  <section class="group bb-group" id="{{ s.id }}">
+    <div class="group-head"><h2>{{ s.label }}</h2><a href="/closet/brain-breaks/print/{{ s.b }}/">Print all {{ s.cards | length }} to cut out</a></div>
+    <div class="module-grid">
+      {% for c in s.cards %}
+      <article class="module-card bb-card" data-band="{{ c.band }}" data-kind="{{ c.kind }}" data-length="{{ c.length }}" data-noise="{{ c.noise }}">
+        <h3><a href="{{ c.url }}">{{ c.title }}</a></h3>
+        <p class="desc bb-meta"><span class="tag">{{ kinds[c.kind] }}</span> {{ c.time }} · {{ c.noise | capitalize }}{{ ' noise' if c.noise == 'medium' }} · {{ c.space | capitalize }}</p>
+        <p class="desc">{{ c.idea }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}
+{% block scripts %}<script src="/assets/closet-pick.js"></script>{% endblock %}
