@@ -35,7 +35,7 @@ Curio Class summary of the Onondaga Nation timeline.
 
 “When your army entered the country of the Six Nations we called you the Town Destroyer”
 
-Cornplanter recalls children clinging to their mothers when the name was heard.
+Washington commanded the army that entered the country of the Six Nations in 1779. Cornplanter, a Seneca leader, recalls children clinging to their mothers when the name was heard.
 
 Cornplanter to George Washington, 1790, recorded account preserved in the Binghamton University collection. Historical words in the public domain, summary by Curio Class. The address reached readers through others who recorded the words.
 
