@@ -11,7 +11,7 @@ credit: ours
 
 Use six trays. Round the paper edges the day before. Give each group two broad beaks, three narrow ones and twenty large tokens. Stay seated. Keep hands and paper low over the tray and away from mouths. Stop for a throw, spill or sharp edge. Only the teacher gathers spills. Allow three minutes to set up, nine to compare and three to clear.
 
-Reset the layout between five one-minute turns. Each handler attempts five lifts. A lift clears the floor. Compare successes per attempt. Use another table if a tally fails. The invented spare gives seven of ten broad and nine of fifteen narrow. A lift measures access. The five study rows distinguish access, survival, inheritance and offspring. The finch bars sum to 38 and 15.
+Reset the layout between five one-minute turns. Each handler attempts five lifts. A lift clears the floor. Compare successes per attempt. Use another table if a tally fails. The invented spare gives seven of ten broad and nine of fifteen narrow. A lift measures access. The five study rows distinguish access, survival, inheritance and offspring. The finch counts come from a simplified sample based on a larger field study. The bars sum to 38 in 1976 and 15 in 1978.
 
 Trace inherited types from starters to survivors and parents. Run the paper draws twice, replacing and mixing every time. Check points against total young. Preserve separate plots for each repeat. Keep the root analysis private through feedback and revision.
 

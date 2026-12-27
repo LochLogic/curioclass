@@ -9,7 +9,9 @@ credit: ours
 
 Invented for practice.
 
-Start with equal groups. Fourteen of each crest type survive. Young copy their parent’s type. Pale parents leave 26 young and dark parents leave 14.
+Start with equal groups. On pale nesting ground, adults with pale crests reach their nests with fewer interruptions than those with dark crests. Fourteen of each crest type survive. Young copy their parent’s type.
+
+Pale parents leave 26 young and dark parents leave 14.
 
 ____________________________________________________
 
