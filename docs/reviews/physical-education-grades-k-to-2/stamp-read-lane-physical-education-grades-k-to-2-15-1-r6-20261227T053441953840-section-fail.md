@@ -1,0 +1,36 @@
+STATUS: FAIL
+Line: section physical-education-grades-k-to-2 15.1
+
+I read the complete section plan, all eleven non-day pieces, unit 15, the relevant course rules and supporting data. The sequence builds toward an independent circuit, preserves the distinction between movement, knowledge and conduct, and provides credible assessment and repair arrangements. One contradictory movement instruction needs correction before the section goes to final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u15-1.md:156` | FIRM | content | The day 162 Groups activity directs everyone to rock between planted feet on separate spots, then asks movers to pause when their hands take more weight. Hands bear no weight during that standing exercise. This contradicts the distinction between planted support and free limbs taught at lines 8 and 153. The actual mat transfer already has supervised time at line 155. | Replace the last sentence with “Pause over the foot carrying more weight. Show how this resembles the pause over planted hands on the mat.” Keep the hand demonstration with the teacher and the standing repetitions with the children. |
+| `u15-1.md:66,171,203` | SOFT | handoff | The assessment description promises a partner's count during supported practice. The partner blocks specify a quiet landing or hold reminder but never explicitly assign that count. The two-count criterion is taught elsewhere. | On day 163 and its folded day 165 version, specify that the watcher quietly counts two during one supported hold, then watches a repeat without counting. |
+| `u15-1.md:115,109` | SOFT | timing | The next-meeting option for an unclear oral answer is easy to misread. One 45-second answer plus six 10-second reminders requires 105 seconds, exceeding the first moving minute by 45 seconds. The separate supervised-time alternative makes the plan runnable. | Specify that pending oral answers use separately reserved supervised time before the scheduled reminders whenever the opening minute is fully allocated. |
+| `opener.md:20` | SOFT | other | The instruction to rotate six detailed watches and the instruction to watch every first try could be confused with the end-of-unit requirement. The assessment block and record sheet correctly require individual evidence for all thirty. | Add “On day 169 record all four assessment features for every child and carry the separate conduct mark.” |
+
+Counts: 1 FIRM, 3 SOFT
+
+Data fixes for the lead: none. The movement correction at line 156 changes neither the learning goal nor the assessed transfer.
+
+For the layer above: none.
+
+For the layers below: No FIRM on day 169. Its two SOFT findings are detailed below.
+
+Checked / not checked:
+
+- Read `u15-1.md` in full and `card.md`, `faces.md`, `family.md`, `lin.md`, `note.md`, `opener.md`, `reach.md`, `record.md`, `square.md`, `strip.md` and `support.md`. Checked the picture content and accessibility descriptions against their purposes.
+- Checked `s15.md`, relevant frame and scope lines, `DEFAULTS.md`, the engine and lesson rules, section-plan requirements, progression rows, indicator descriptions and section-specific CSV records.
+- All ten full-length day blocks total 30 minutes. The shortened teaching schedules total 20 minutes each. The usual six waves of five at 45 seconds plus five seconds to change require 300 seconds. The three paired waves at 100 seconds require 300 seconds. The conduct watch allows 360 seconds across three waves, with staggered exchanges and repeat opportunities.
+- Verified the reserved situations for E161 through E168 against their preceding instruction. E161 follows the modeled link at lines 136–139, E162 the planted transfer at 152–155, E163 the controlled pace and turn at 168–171, E164 the warm-muscle explanation at 185, E165 the settling explanation at 189 and practice at 200–205, E166 the card work at 217–219, E167 the exchange teaching at 153–154 and 235–236, and E168 the unaided reconstruction at 252–255. E170 follows the corrective practice at 287–297. The new entrances, paths, circumstances and partners preserve the intended transfer.
+- Checked the day 169 assessment and both directions of its handoff separately below. The 64-session path retains the day 167 conduct observation on day 168.
+- External sources opened and checked against the claims made: [Nova Scotia Physical Education Safety Guidelines, printed pages 76–77](https://curriculum.novascotia.ca/sites/default/files/documents/resource-files/Physical%20Education%20Safety%20Guidelines%20%282021%29%20EN.pdf#page=88) for mat placement, clearance and supervision, [Flexibility Exercise](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/flexibility-exercise-stretching) for warm muscles, [Warm Up, Cool Down](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down) for gentle stretching without bouncing, [Stretching Exercises for Kids](https://choc.org/rehabilitation/physical-therapy/physical-therapy-for-orthopedic-and-sports-related-conditions/stretching-exercises-kids-sports-injury-prevention/) for relaxation after activity, and [How to Keep Cool During Warm Weather Workouts](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/how-to-keep-cool-during-warm-weather-workouts) for water during warm-weather activity.
+- The anticipated errors are identified in the plan as from memory. The timing and route designs are original and untested. No additional factual finding here rests on memory.
+- Both requested `dayshape.py` reports completed. No section 15.1 fault appeared. The three reported day faults concern unit 7.
+- The filtered `lesson.py check` stopped because the read-only sandbox had no usable temporary directory. `frame.py check` returned zero failures. The equivalent course-filtered lesson check with printing disabled returned zero failures across this section's ten days and eleven pieces.
+- No print rendering, classroom trial, local surface inspection, separate safety or sensitivity read, or independent blind key read performed. No files changed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:physical-education-grades-k-to-2:15.1": {"courses/physical-education-grades-k-to-2/u15-1/card.md": "f4e7931c73deba5f", "courses/physical-education-grades-k-to-2/u15-1/faces.md": "7cff7b572783b66a", "courses/physical-education-grades-k-to-2/u15-1/family.md": "1ae3565189ba3eae", "courses/physical-education-grades-k-to-2/u15-1/lin.md": "755103a735eedc9c", "courses/physical-education-grades-k-to-2/u15-1/note.md": "ea226724f5e9adbe", "courses/physical-education-grades-k-to-2/u15-1/opener.md": "beb275adf8af3f83", "courses/physical-education-grades-k-to-2/u15-1/reach.md": "c6374c1fbe6bdbed", "courses/physical-education-grades-k-to-2/u15-1/record.md": "5b411af6e6f95602", "courses/physical-education-grades-k-to-2/u15-1/square.md": "1a9c745db4adeb9f", "courses/physical-education-grades-k-to-2/u15-1/strip.md": "c998570f8a1eb163", "courses/physical-education-grades-k-to-2/u15-1/support.md": "71bb8ca845ad0c25", "docs/courses/physical-education-grades-k-to-2/u15-1.md": "9568a8408da65a09"}} -->
