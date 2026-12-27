@@ -21,7 +21,7 @@ Label the links between the records. Which come from measurements? Which depend 
 
 ________________________________________
 
-What assumption lets you use both times? ________________________________________
+What could you no longer claim if natural processes had changed between the two times? ________________________________________
 
 ## Fold under until each try
 
