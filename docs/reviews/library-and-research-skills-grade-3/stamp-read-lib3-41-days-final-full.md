@@ -1,0 +1,6 @@
+STATUS: PASS
+RIPPLE: none
+
+Final read of library grade 3 section 4.1, days 21 to 28. A fresh cold reader read the section and all eight days, fixed eight faults and one item page. The lead reviewed every edit.
+
+<!-- read-hashes {"day:library-and-research-skills-grade-3:21": {"courses/library-and-research-skills-grade-3/u04-1/d021.md": "f3f261f99f906b75"}, "day:library-and-research-skills-grade-3:22": {"courses/library-and-research-skills-grade-3/u04-1/d022.md": "1decee2a50c8e2d5"}, "day:library-and-research-skills-grade-3:23": {"courses/library-and-research-skills-grade-3/u04-1/d023.md": "38e1daef1f89019a"}, "day:library-and-research-skills-grade-3:24": {"courses/library-and-research-skills-grade-3/u04-1/d024.md": "d8839b8d5ff946ea"}, "day:library-and-research-skills-grade-3:25": {"courses/library-and-research-skills-grade-3/u04-1/d025.md": "ab640c6fd725c21b"}, "day:library-and-research-skills-grade-3:26": {"courses/library-and-research-skills-grade-3/u04-1/d026.md": "43fcb063d582b749"}, "day:library-and-research-skills-grade-3:27": {"courses/library-and-research-skills-grade-3/u04-1/d027.md": "ed96549d682f6431"}, "day:library-and-research-skills-grade-3:28": {"courses/library-and-research-skills-grade-3/u04-1/d028.md": "3179c520ce404c3a"}} -->
