@@ -829,3 +829,38 @@ s15-P168-3,Only names travel.,,,x,Model the task again and invite a retry.
 s15-P170-1,Points to a free limb.,,,x,Model the task again and invite a retry.
 s15-P170-2,It is next.,,,D,Connect the reach to its effect.
 s15-P170-3,It comes last.,,,x,Model the task again and invite a retry.
+s16-X171,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X171,Steps left when throwing left.,,,B,Use repair B after independent evidence.
+s16-X171,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X172,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X173,I want to get better.,,,D,Use repair D after independent evidence.
+s16-X173,A hit every week for a year.,,,E,Use repair E after independent evidence.
+s16-X173,Counts a miss as a hit.,,,I,Use repair I after independent evidence.
+s16-X174,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X175a,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X175b,Shows success with three hits against four wanted.,,,F,Use repair F after independent evidence.
+s16-X176a,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X176b,I want to get better.,,,D,Use repair D after independent evidence.
+s16-X176b,Claims one hit when none is marked.,,,F,Use repair F after independent evidence.
+s16-X176b,Repeats the same failed step after falling short again.,,,J,Use repair J after independent evidence.
+s16-X177,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X178a,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X178a,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X178a,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X178b,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X178b,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X178b,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X178c,Marks two as enough for three.,,,F,Use repair F after independent evidence.
+s16-E1,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-E1,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-E1,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-E2a,I want to get better.,,,D,Use repair D after independent evidence.
+s16-E2a,A hit every week for a year.,,,E,Use repair E after independent evidence.
+s16-E2b,I practiced heel taps with no connection to the throw.,,,K,Use repair K after independent evidence.
+s16-E2c,Claims two hits when one is marked.,,,F,Use repair F after independent evidence.
+s16-E2c,Counts a miss as a hit.,,,I,Use repair I after independent evidence.
+s16-E3,Turns to send across lanes.,,,G,Use repair G after independent evidence.
+s16-E3,Leaves on stop before fetch.,,,H,Use repair H after independent evidence.
+s16-X180,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X180,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X180,Stops the hand at release.,,,C,Use repair C after independent evidence.
