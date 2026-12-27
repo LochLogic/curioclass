@@ -209,7 +209,7 @@ s03-P19-6,Pour before lifting the lid.,,,I,Put setup before use.
 s03-P19-7,Keep Go as the trigger.,,,J,Reset before each signal.
 s03-P19-8,Remove Dip.,,,B,Keep the action and reduce the count by one.
 s03-P19-9,Test for smooth and add one there.,,,C,Check both answers against the target.
-s03-P21-1,Mark only the last action.,,,x,Use the example chosen for the class and stop at the first difference.
+s03-P21-1,I marked Pour because it comes last.,,,x,Compare the work or run with the requirement from the start. Mark the first difference. On the H strip the missing builder credit comes first.
 s03-P21-2,Wait for Go.,,,J,Test both signals separately from rest and check credit.
 s03-P21-3,Keep the square test.,,,C,Cover the unused action and count all six moves.
 s03-P21-4,Put six in pin.,,,K,Follow what remains visible and read the entire label.
