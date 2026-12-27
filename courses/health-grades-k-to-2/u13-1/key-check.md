@@ -64,7 +64,7 @@ Model for one minute. Partners repeat the model for 45 seconds each. Hide it in 
 | B | For a scrape get the adult at the fruit stand. | A child scrapes a knee beside the flower stall helper. Who can help with this scrape right here? | Nearby stall helper. |
 | C | “My finger got pinched. Please help.” | A child bumped an elbow at the flower stall. What could the child tell the stall helper? | Bumped elbow and request for help. |
 | D | A shopper collapses and won't respond. No adult can help. Call 911 immediately from safety. | A flower seller can't breathe. You're safe. No adult can help. How can the child get help for the seller? | Call 911 immediately from safety. |
-| E, place | A seller fell and won't respond. Give the place, “Sun Market, fruit stand.” | Use the stall change below. | Market and new stall. |
+| E, place | A seller fell and won't respond. Give the place, “Sun Market, fruit stand.” | Use the stall change below. | New stall, the flower stall. The stall alone counts. The market alone does not. |
 | F | At the shore a grown-up watching closely can spot trouble and get help. | At the market pool Bo slips under a float. How could a watching adult help Bo? | Connect noticing Bo in trouble to getting help. |
 | G | In a yard without cars, a bike helmet still protects your head in a fall. | A bike skids on a gravel driveway. How could the helmet help in this skid? | Connect falling in the skid to protecting the head. |
 | H | Read the card “Try a cigarette.” Say no, trace away and tell the fruit seller about the offer. | Card says “Try a vape.” A trusted florist is across the aisle. Show the child’s whole response. | Refuse, move clear and tell a trusted adult about the vape. Note the selected step. |
