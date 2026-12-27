@@ -1,10 +1,10 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6 7 8 9 10 11,folder,student,Provide blank paper too.,no
+pencil,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25,folder,student,Provide blank paper too.,no
 ruler,1,1 2 10 11,folder,student,Or mark a strip from the scale.,no
 notebook,1,1 2 3 4 5 6 7 8 9 11,folder,student,Put away before check.,no
-question board,1,1 3 4 5 8 9,wall,room,Keep supporting questions visible during practice.,no
+question board,1,1 3 4 5 8 9 12 14 16 17,wall,room,Keep supporting questions visible during practice.,no
 record sheet,1,1 2 3 4 5 6 7 8 9 10 11,teacher folder,room,Use private notes and a single component scale.,no
-family note,1,1,home,student,English and Spanish.,no
+family note,1,1 12,home,student,English and Spanish.,no
 boards,2,2,folder,student,Use paper held up as needed.,no
 sources-1.md,1,1 2 3,folder,student,Two-sided source sheet. Keep for listed days.,no
 evidence-1.md,1,1,folder,student,Cover until exit. Full-size sheet with the exit prompt on the back.,no
@@ -28,5 +28,41 @@ half slip,1,1 2 3 4 5 6 7 8 9,teacher folder,student,Fresh daily copy. Return pr
 packet.md,10,10 11,teacher folder,student,"Folded assessment evidence. Collect, then return privately.",no
 response sheet,10,10 11,teacher folder,student,Numbered check and room for grid responses.,no
 key-map.md,10,10 11,teacher folder,room,Defer if work is owed.,no
-transfer panel,11,11,folder,student,Choose transfer-1.md through transfer-5.md by need. Scan s01-X11 at the desk during the day 11 exit. Give feedback immediately. Students keep their papers throughout.,no
+transfer panel,11,11 12,folder,student,Choose transfer-1.md through transfer-5.md by need. Scan s01-X11 at the desk during the day 11 exit. Give feedback immediately. Students keep their papers throughout. Retain the assigned panel for the day 12 evidence repair.,no
 key-transfer.md,11,11,teacher folder,room,Reveal assigned example only after individual work.,no
+half slips,12,12 13 14 15 16 17 18 19 20 21 22 23,folder,student,Print the exit stem once beside its separate covered evidence card.,no
+component record,12,12 13 14 15 16 17 18 19 20 21 22 23 24 25,teacher folder,room,Private record.md and individual feedback.,no
+lined paper,12,12 13 14 15 16 17 18 19 20 21 22 23 24 25,folder,student,Provide extra writing space.,no
+evidence-12.md,12,12,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-13.md,13,13,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-14.md,14,14,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-15.md,15,15,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-16.md,16,16,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-17.md,17,17,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-18.md,18,18,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-19.md,19,19,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-20.md,20,20,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-21.md,21,21,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-22.md,22,22,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+evidence-23.md,23,23,folder,student,Keep covered until the half slip. Read the card aloud without interpretation. Collect both together.,no
+sources-24.md,24,24 25,folder,student,Cover later panels. Read credits and license aloud during set-up. Return both sheets privately on day 25.,no
+sources-12.md,12,12 17 20 22 25,folder,student,Keep the hand-drawn timeline. Read all credits aloud.,no
+sources-13.md,13,13 23 25,folder,student,Record each attribution and the comparison privately. Keep the strips.,no
+sources-14.md,14,14 15 16 23 25,folder,student,Keep the chart for revision.,no
+sources-15.md,15,15 16 23 25,folder,student,,no
+sources-16.md,16,16 25,folder,student,,no
+sources-17.md,17,17 23 25,folder,student,Retain Rock XIII. Read the notice aloud.,no
+sources-18.md,18,18 19 25,folder,student,,no
+sources-19.md,19,19 20 25,folder,student,"Show both maps together. If unavailable, read two place lists. Rock XIII, third century BCE, promotes moral influence, circle at Egypt. Mahavamsa XII, fifth century CE, preserves mission accounts, with teachers sent to Lanka. Students add the square.",no
+sources-20.md,20,20 22 25,folder,student,,no
+sources-21.md,21,21 25,folder,student,,no
+sources-22.md,22,22 25,folder,student,,no
+sources-23.md,23,23 25,folder,student,,no
+transfer-1.md,25,25,folder,student,Assign just one version per student. Fold the case inside. Use key-transfer.md only after responses.,no
+transfer-2.md,25,25,folder,student,Assign just one version per student. Fold the case inside. Use key-transfer.md only after responses.,no
+transfer-3.md,25,25,folder,student,Assign just one version per student. Fold the case inside. Use key-transfer.md only after responses.,no
+transfer-4.md,25,25,folder,student,Assign just one version per student. Fold the case inside. Use key-transfer.md only after responses.,no
+transfer-5.md,25,25,folder,student,Assign just one version per student. Fold the case inside. Use key-transfer.md only after responses.,no
+transfer-6.md,25,25,folder,student,Assign just one version per student. Fold the case inside. Use key-transfer.md only after responses.,no
+key-transfer.md,25,25,teacher folder,room,Keep covered until independent responses are complete.,no
+assessment response sheet,24,24 25,teacher folder,student,Use both sides for the current assessment. Return privately with the evidence.,no
