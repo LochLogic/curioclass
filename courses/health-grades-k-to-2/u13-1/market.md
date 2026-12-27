@@ -18,7 +18,7 @@ teacher_note: After completion only. Cover the flower stall until the change. Fo
 
 <style>
 .student h2 { break-before:page; }
-.student h2 ~ p { break-inside:avoid; border-bottom:1px dotted; padding-bottom:.12in; }
+.student h2 ~ p { font-size:12pt; line-height:1.15; margin:.06in 0; break-inside:avoid; border-bottom:1px dotted; padding-bottom:.12in; }
 </style>
 
 ## Sun Market cards
