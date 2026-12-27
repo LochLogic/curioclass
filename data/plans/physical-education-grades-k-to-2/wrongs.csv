@@ -785,3 +785,47 @@ s14-P157-2,Only names the color of the mark.,,,x,Let the child indicate the part
 s14-P157-3,Describes only playing alone.,,,F,Repeat a partner movement and invite a sign.
 s14-P158-1,Keeps the first rate.,,,x,Repeat the beat more distinctly with a visible pulse.
 s14-P160-1,Only turns to face another direction.,,,x,Model two reachable heights and repeat the shape.
+s15-X161,Walks on without jumping.,,,G,Restore the middle move. Leave landing quality open.
+s15-X161,Steps away on landing.,,,C,Count two together and fade the count.
+s15-X162,Waves a hand while both feet still carry all the weight.,,,E,Feel pressure on planted palms.
+s15-X163,Crosses a lane edge into the next lane.,,,A,Walk between fresh edges.
+s15-X163,Lands with rigid knees.,,,B,Try a smaller jump with knees bending.
+s15-X163,Steps away on landing.,,,C,Count two together and fade the count.
+s15-X164,It's next.,,,D,Connect the reach to its effect.
+s15-X165,My teacher said to.,,,D,Connect the reach to its effect.
+s15-X166,Repeats the straight route inside the boundary.,,,H,Trace the current endpoint first.
+s15-X166,Crosses a lane edge into the next lane.,,,A,Walk between fresh edges.
+s15-X166,Walks on without jumping.,,,G,Restore the middle move. Leave landing quality open.
+s15-X167,Starts entering an occupied mat.,,,F,Stop at the boundary and wait for a reply and space.
+s15-X168,Lands with rigid knees.,,,B,Try a smaller jump with knees bending.
+s15-X168,Steps away on landing.,,,C,Count two together and fade the count.
+s15-E1,Crosses a lane edge into the next lane.,,,A,Walk between fresh edges.
+s15-E2,Lands with rigid knees.,,,B,Try a smaller jump with knees bending.
+s15-E2,Walks on without jumping.,,,G,Restore the middle move. Leave landing quality open.
+s15-E3,Steps away on landing.,,,C,Count two together and fade the count.
+s15-E4,The game ended.,,,D,Connect the reach to its effect.
+s15-E5,Starts entering an occupied mat.,,,F,Stop at the boundary and wait for a reply and space.
+s15-X170,Chooses landing and repeats a rigid landing.,,,B,Try a smaller jump with knees bending.
+s15-P161-1,Repeats the same walk.,,,x,Model the task again and invite a retry.
+s15-P161-2,Steps away immediately.,,,x,Model the task again and invite a retry.
+s15-P161-3,I stand still.,,,x,Model the task again and invite a retry.
+s15-P162-1,Waves only.,,,x,Model the task again and invite a retry.
+s15-P162-2,Points to a free hand.,,,x,Model the task again and invite a retry.
+s15-P162-3,Waves only.,,,x,Model the task again and invite a retry.
+s15-P163-1,Speeds up.,,,x,Model the task again and invite a retry.
+s15-P164-1,Points to the lane.,,,x,Model the task again and invite a retry.
+s15-P164-2,Points only to resting.,,,x,Model the task again and invite a retry.
+s15-P164-3,Names a cone.,,,x,Model the task again and invite a retry.
+s15-P165-1,Steps on.,,,x,Model the task again and invite a retry.
+s15-P165-2,Because it is time.,,,x,Model the task again and invite a retry.
+s15-P166-1,Points at a free arm.,,,x,Model the task again and invite a retry.
+s15-P166-2,Leaves out the middle panel.,,,x,Model the task again and invite a retry.
+s15-P166-3,Skips the jump.,,,x,Model the task again and invite a retry.
+s15-P166-4,Faster.,,,x,Model the task again and invite a retry.
+s15-P167-1,Enters early.,,,x,Model the task again and invite a retry.
+s15-P168-1,Steps away.,,,x,Model the task again and invite a retry.
+s15-P168-2,Names resting.,,,x,Model the task again and invite a retry.
+s15-P168-3,Only names travel.,,,x,Model the task again and invite a retry.
+s15-P170-1,Points to a free limb.,,,x,Model the task again and invite a retry.
+s15-P170-2,It is next.,,,D,Connect the reach to its effect.
+s15-P170-3,It comes last.,,,x,Model the task again and invite a retry.

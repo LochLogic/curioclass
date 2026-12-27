@@ -15,7 +15,7 @@ Invented library map, west to east. Each dot marks a holding.
 
 Hogendijk’s catalog. The Arabic algebra of al-Khwarizmi deals with equations. The catalog also lists a Latin translation by Robert of Chester. A catalog records surviving evidence. It does not count everyone who studied a work.
 
-St Andrews biography. Al-Khwarizmi wanted mathematics to help solve practical problems such as dividing property. His work on algebra reached Europe through Latin translation. A reader could learn a method without using it for the same purpose.
+St Andrews biography. Al-Khwarizmi wanted mathematics to help solve practical problems such as dividing property. His work became a source of mathematical knowledge in the East and the West. A reader could learn a method without using it for the same purpose.
 
 Supporting question __________
 
