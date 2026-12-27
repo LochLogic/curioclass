@@ -1,5 +1,5 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,own,5,A,"On both lengths including replay, use the private cue independently for five minutes before the four-minute retrace. Coach a small group."
+1,2,s01-X1,own,5,A,"Use the private cue independently for five minutes before the four-minute retrace. Coach a small group. If day 2 uses the replay, return it on day 3 instead: four minutes alone in Together, or the two minutes alone when day 3 also uses its replay. If day 3 is lost too, use the cue while branching the web on day 4."
 1,2,s01-P1-1 s01-P1-2 s01-P1-3,own,0,,Return with X1. Trace the corrected arrow in the first minute of the five for focus.
 2,3,s01-X2,own,5,E,"Apply the private cue independently while logging. If day 3 is lost, use X2 instead of X3 on day 4 at opening and during fit coaching."
 2,3,s01-P2-1 s01-P2-2 s01-P2-3 s01-P2-4,Together,1,,"Trace the fur index. If day 3 is lost, keep the three guide marks with X2 and return the coat sheet in place of the locator in the first search minute on day 4."
@@ -7,17 +7,17 @@ from_day,to_day,what,where,minutes,error,note
 3,4,s01-P3-1 s01-P3-2 s01-P3-3,own,1,,Reopen the locator slip and trace a title to its detail before following the new routes.
 4,5,s01-X4,Set-up,1,L,Circle the action before closing the notebook.
 4,5,s01-P4-1 s01-P4-2 s01-P4-3,Set-up,0,,"Return notebook with X4. Circle the chosen action on the work in the same minute, then put it away."
-5,6,s01-E1,repair,5,A,One packet. Revise the first flagged line beside the original.
-5,6,s01-E2,repair,0,B,One packet. Revise the first flagged line beside the original.
-5,6,s01-E3,repair,0,C,One packet. Revise the first flagged line beside the original.
-5,6,s01-E4,repair,0,D,One packet. Revise the first flagged line beside the original.
-5,6,s01-E5,repair,0,D,One packet. Revise the first flagged line beside the original.
-5,6,s01-E6,repair,0,E,One packet. Revise the first flagged line beside the original.
-5,6,s01-E7,repair,0,D,One packet. Revise the first flagged line beside the original.
-5,6,s01-E8,repair,0,I,One packet. Revise the first flagged line beside the original.
-5,6,s01-E9,repair,0,F,One packet. Revise the first flagged line beside the original.
-5,6,s01-E10,repair,0,G,One packet. Revise the first flagged line beside the original.
-5,6,s01-E11,repair,0,H,One packet. Revise the first flagged line beside the original.
+5,6,s01-E1,repair,5,A,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E2,repair,0,B,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E3,repair,0,C,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E4,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E5,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E6,repair,0,E,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E7,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E8,repair,0,I,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E9,repair,0,F,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E10,repair,0,G,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E11,repair,0,H,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
 6,7,s01-X6a,Warm-up,1,A,One assigned retry. Act on the private cue in the folder.
 6,7,s01-X6b,Warm-up,0,B,One assigned retry. Act on the private cue in the folder.
 6,7,s01-X6c,Warm-up,0,C,One assigned retry. Act on the private cue in the folder.

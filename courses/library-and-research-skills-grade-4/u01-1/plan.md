@@ -26,12 +26,22 @@ Our guess for one branch ___________________________________
 
 Sort these. Write known, guess or need beside each.
 
-Thick winter fur ________   I think it keeps heat in. ________
+The fox in the photo is white. ________
 
-Where fur grows ________   How fur helps ________
+I think it turns white in fall. ________
 
-Draw arrows from the needs to the coat passage or the picture.
+When the coat turns white ________
+
+Where the hair is longest ________
+
+Draw an arrow from each need to a source.
+
+**Coat photos** · one fox, every month
+
+**Hair chart** · hair length on each body part
+
+Invented titles by Curio Class, 2026.
 
 My order makes sense because ______________________________
 
-Without the picture ________________________________________
+Without the coat photos ________________________________________

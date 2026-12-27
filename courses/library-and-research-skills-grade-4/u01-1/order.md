@@ -18,7 +18,7 @@ We tested paper wind wheels. The wheels had different blades and stands.
 
 **Catalog · wheel stands**   Stand Sizes, page 2, height and loads.
 
-Which blades started first? Which turned longer?
+We compared blade shape, starting order and turning time. The blades were curved or straight.
 
 (a) What do you know?
 
@@ -26,7 +26,7 @@ ___________________________________________________
 
 ___________________________________________________
 
-(b) What do you need?
+(b) Which two results do you still need to compare the blades?
 
 ___________________________________________________
 
