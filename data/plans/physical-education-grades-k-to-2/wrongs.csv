@@ -864,3 +864,21 @@ s16-E3,Leaves on stop before fetch.,,,H,Use repair H after independent evidence.
 s16-X180,Starts square to the target.,,,A,Use repair A after independent evidence.
 s16-X180,Steps right when throwing right.,,,B,Use repair B after independent evidence.
 s16-X180,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-P171-1,I face the paper squarely throughout.,,,A,Show the free shoulder facing the paper.
+s16-P171-2,I will just do better.,,,D,Connect a wish to a visible result on day 173.
+s16-P171-3,The foot on the tossing side steps.,,,B,Point to the other foot and retry.
+s16-P172-1,Points into a neighbor’s space.,,,x,Widen the space before moving.
+s16-P172-2,I step on the side of my new throwing hand.,,,B,Switch hands slowly and point to the other foot.
+s16-P173-1,I just want to practice.,,,x,Point to the star for a success.
+s16-P173-2,I liked it.,,,x,Point to the wish and invite a specific action.
+s16-P173-3,I want to do well someday.,,,D,Show a result that can be seen today.
+s16-P173-4,I count every throw as a touch.,,,I,Replay one contact and one miss.
+s16-P174-1,I walk toward the sender with my hands down.,,,x,Reset on the patch and show ready hands.
+s16-P174-2,I step on the throwing side.,,,B,Point across and repeat the switch.
+s16-P175-1,I count all three turns.,,,I,Separate a chance from a touch.
+s16-P176-1,I would start square to the spot.,,,A,Rehearse the turn before trying again.
+s16-P176-2,I would use the same unsuccessful start again without changing anything.,,,J,Model changing position and invite a different action.
+s16-P177-1,I throw it into the bin.,,,x,Walk to the bin and lower it gently.
+s16-P177-2,It stops where I release the sock.,,,C,Trace the rest of the arc.
+s16-P178-1,I send while the receiver is still moving.,,,x,Wait until both feet are still and hands are ready.
+s16-P180-1,I start walking to fetch.,,,H,"Contrast stop and fetch, then repeat with a new pause."
