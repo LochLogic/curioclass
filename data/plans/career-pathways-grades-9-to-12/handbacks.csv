@@ -6,24 +6,24 @@ from_day,to_day,what,where,minutes,error,note
 1,2,s01-R4,Teach,,V,Shared readiness return. One studio table and one goal and decision demonstration.
 1,2,s01-P1-1 s01-P1-2,On your own,,,Practice checked in class. Return the private cue with the next ticket hand-back. Keep the practice page in the folder.
 2,3,s01-X2,On your own,5,Q,Use the private mark and contrast during the named work. Check the fresh attempt.
-2,10,goal steps,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 2,3,s01-P2-1,Warm-up,,,Practice checked in class. Return the private cue with the next ticket hand-back. Keep the practice page in the folder.
+2,10,goal steps,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 3,4,s01-X3,On your own,5,G,Use the private mark and contrast during the named work. Check the fresh attempt.
-3,10,values decision,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 3,4,s01-P3-1,Warm-up,,,Practice checked in class. Return the private cue with the next ticket hand-back. Keep the practice page in the folder.
+3,10,values decision,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 4,5,s01-X4,On your own,5,H,Use the private mark and contrast during the named work. Check the fresh attempt.
-4,10,learner timeline,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 4,5,s01-P4-1,Warm-up,,,Practice checked in class. Return the private cue with the next ticket hand-back. Keep the practice page in the folder.
+4,10,learner timeline,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 5,6,s01-X5,On your own,5,K,Use the private mark and contrast during the named work. Check the fresh attempt.
+5,6,s01-P5-1,Warm-up,,,Practice checked in class. Return the private cue with the next ticket hand-back. Keep the practice page in the folder.
 5,10,course plan,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 5,10,study log,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
-5,6,s01-P5-1,Warm-up,,,Practice checked in class. Return the private cue with the next ticket hand-back. Keep the practice page in the folder.
 6,7,s01-X6,On your own,5,X,Use the private mark and contrast during the named work. Check the fresh attempt.
 6,10,three sorts,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 6,10,job evidence,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 7,8,s01-X7,Teach,5,E,Use the private mark and contrast during the named work. Check the fresh attempt.
-7,10,grouping line,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 7,8,s01-P7-1 s01-P7-2,Warm-up,,,Practice checked in class. Return the private cue with the next ticket hand-back. Keep the practice page in the folder.
+7,10,grouping line,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 8,9,s01-X8,On your own,2,Y,Use the private mark and contrast during the named work. Verify counts as part of screening the actual pair.
 8,9,ballot argument,Warm-up,3,,Written cue on each decision or data line. Rewrite by minute five during opening checks.
 9,10,s01-X9,On your own,5,V,Use the private mark and contrast during the named work. Check the fresh attempt.
@@ -49,7 +49,7 @@ from_day,to_day,what,where,minutes,error,note
 12,15,s01-B4,Readiness reteach,,T,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
 13,14,s02-X316,On your own,3,A,"First three minutes. The group uses strip A to trace the median’s heading, crosses out the wrong starting pay and writes the posted rate with its date. Others start the second job."
 14,15,s02-X1,field work,2,,"One private two-minute visit, during planning in Education. B checks training lengths against the deadline. C replaces the degree claim with both credentials. Verify the correction and linked step at collection."
-21,23,s02-X2,Warm-up,5,,One shared return for the selected set. On the short path return on 32 instead.
+14,15,block 1 comparison and wage sheet,field work,,,With the returned exit.
 15,16,s02-X3,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 15,16,s02-X4,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 15,16,s02-X5,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -64,6 +64,7 @@ from_day,to_day,what,where,minutes,error,note
 15,16,s02-X14,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 15,16,s02-X15,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 15,16,s02-X16,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,block 1 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 16,17,s02-X17,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 16,17,s02-X18,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 16,17,s02-X19,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -80,6 +81,8 @@ from_day,to_day,what,where,minutes,error,note
 16,17,s02-X30,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 16,17,s02-X31,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 16,17,s02-X32,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,block 1 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+16,17,employer sheet,Warm-up,,,Return the written budget cue with the second turn. Use the same priority strip and five minutes before revision.
 17,18,s02-X33,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 17,18,s02-X34,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 17,18,s02-X35,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -96,6 +99,7 @@ from_day,to_day,what,where,minutes,error,note
 17,18,s02-X46,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 17,18,s02-X47,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 17,18,s02-X48,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,block 1 turn 3 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 18,19,s02-X49,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 18,19,s02-X50,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 18,19,s02-X51,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -112,6 +116,7 @@ from_day,to_day,what,where,minutes,error,note
 18,19,s02-X62,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 18,19,s02-X63,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 18,19,s02-X64,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,block 1 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 19,20,s02-X65,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 19,20,s02-X66,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 19,20,s02-X67,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -128,6 +133,7 @@ from_day,to_day,what,where,minutes,error,note
 19,20,s02-X78,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 19,20,s02-X79,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 19,20,s02-X80,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,block 1 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 20,21,s02-X81,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 20,21,s02-X82,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 20,21,s02-X83,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -148,6 +154,8 @@ from_day,to_day,what,where,minutes,error,note
 20,21,s02-X98,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 20,21,s02-X99,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 20,21,s02-X100,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+20,21,block 1 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+21,23,s02-X2,Warm-up,5,,One shared return for the selected set. On the short path return on 32 instead.
 22,23,s02-Q1,Warm-up,,,One shared return for the selected set. On the short path return on 32 instead.
 22,23,s02-Q2,Warm-up,,,One shared return for the selected set. On the short path return on 32 instead.
 22,23,s02-Q3,Warm-up,,,One shared return for the selected set. On the short path return on 32 instead.
@@ -320,7 +328,7 @@ from_day,to_day,what,where,minutes,error,note
 22,23,s02-Q170,Warm-up,,,One shared return for the selected set. On the short path return on 32 instead.
 22,23,s02-Q171,Warm-up,,,One shared return for the selected set. On the short path return on 32 instead.
 23,24,s02-X101,Warm-up,5,,One shared return for the selected set. For B use the opener’s hourly rates and projected openings contrast. Check the marked line privately.
-30,32,s02-X102,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+23,24,block 2 comparison and wage sheet,Warm-up,,,With the returned exit.
 24,25,s02-X103,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 24,25,s02-X104,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 24,25,s02-X105,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -335,6 +343,7 @@ from_day,to_day,what,where,minutes,error,note
 24,25,s02-X114,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 24,25,s02-X115,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 24,25,s02-X116,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,block 2 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 25,26,s02-X117,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 25,26,s02-X118,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 25,26,s02-X119,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -351,6 +360,7 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s02-X130,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 25,26,s02-X131,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 25,26,s02-X132,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,block 2 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 26,27,s02-X133,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 26,27,s02-X134,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 26,27,s02-X135,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -367,6 +377,7 @@ from_day,to_day,what,where,minutes,error,note
 26,27,s02-X146,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 26,27,s02-X147,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 26,27,s02-X148,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,block 2 turn 3 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 27,28,s02-X149,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 27,28,s02-X150,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 27,28,s02-X151,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -383,6 +394,7 @@ from_day,to_day,what,where,minutes,error,note
 27,28,s02-X162,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 27,28,s02-X163,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 27,28,s02-X164,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,block 2 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 28,29,s02-X165,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 28,29,s02-X166,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 28,29,s02-X167,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -399,6 +411,7 @@ from_day,to_day,what,where,minutes,error,note
 28,29,s02-X178,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 28,29,s02-X179,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 28,29,s02-X180,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,block 2 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 29,30,s02-X181,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 29,30,s02-X182,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 29,30,s02-X183,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -419,6 +432,9 @@ from_day,to_day,what,where,minutes,error,note
 29,30,s02-X198,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 29,30,s02-X199,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 29,30,s02-X200,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+29,30,block 2 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+29,30,block 2 revision,Warm-up,,,Return the marked draft with turn 6. Use the shared five minutes for the priority repair and the independent revision period for the full change.
+30,32,s02-X102,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 31,32,s02-Q172,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 31,32,s02-Q173,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 31,32,s02-Q174,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -591,9 +607,7 @@ from_day,to_day,what,where,minutes,error,note
 31,32,s02-Q341,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 31,32,s02-Q342,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 32,33,s02-X201,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X202,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
-40,42,s02-X203,Groups,5,,One shared return for the selected set. Check the marked line privately.
-42,44,s02-X204,Groups,1,,One shared return for the selected set. Check the marked line privately.
+32,33,block 3 comparison and wage sheet,Warm-up,,,With the returned exit.
 33,34,s02-X205,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 33,34,s02-X206,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 33,34,s02-X207,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -608,6 +622,7 @@ from_day,to_day,what,where,minutes,error,note
 33,34,s02-X216,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 33,34,s02-X217,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 33,34,s02-X218,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,block 3 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 34,35,s02-X219,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 34,35,s02-X220,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 34,35,s02-X221,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -624,6 +639,7 @@ from_day,to_day,what,where,minutes,error,note
 34,35,s02-X232,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 34,35,s02-X233,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 34,35,s02-X234,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,block 3 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 35,36,s02-X235,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 35,36,s02-X236,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 35,36,s02-X237,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -640,6 +656,7 @@ from_day,to_day,what,where,minutes,error,note
 35,36,s02-X248,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 35,36,s02-X249,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 35,36,s02-X250,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,block 3 turn 3 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 36,37,s02-X251,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 36,37,s02-X252,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 36,37,s02-X253,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -656,6 +673,7 @@ from_day,to_day,what,where,minutes,error,note
 36,37,s02-X264,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 36,37,s02-X265,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 36,37,s02-X266,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,block 3 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 37,38,s02-X267,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 37,38,s02-X268,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 37,38,s02-X269,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -672,6 +690,7 @@ from_day,to_day,what,where,minutes,error,note
 37,38,s02-X280,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 37,38,s02-X281,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 37,38,s02-X282,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,block 3 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 38,39,s02-X283,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
 38,39,s02-X284,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 38,39,s02-X285,Warm-up,,,One shared return for the selected set. Check the marked line privately.
@@ -692,6 +711,23 @@ from_day,to_day,what,where,minutes,error,note
 38,39,s02-X300,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 38,39,s02-X301,Warm-up,,,One shared return for the selected set. Check the marked line privately.
 38,39,s02-X302,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,block 3 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+39,40,s02-X202,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X303,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X304,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X305,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X306,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X307,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X308,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X309,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X310,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X311,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X312,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X313,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X314,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,s02-X315,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+39,40,block 3 revision,Warm-up,,,"Return marked piece, plan, attachments and learner notes with the job study ticket. Share its five minutes for repair before the independent revision."
+40,42,s02-X203,Groups,5,,One shared return for the selected set. Check the marked line privately.
 41,42,s02-Q343,Groups,,,One shared return for the selected set. Check the marked line privately.
 41,42,s02-Q344,Groups,,,One shared return for the selected set. Check the marked line privately.
 41,42,s02-Q345,Groups,,,One shared return for the selected set. Check the marked line privately.
@@ -869,43 +905,7 @@ from_day,to_day,what,where,minutes,error,note
 41,42,s02-Q517,Groups,,,One shared return for the selected set. Check the marked line privately.
 41,42,s02-Q518,Groups,,,One shared return for the selected set. Check the marked line privately.
 41,42,s02-Q519,Groups,,,One shared return for the selected set. Check the marked line privately.
-15,16,block 1 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-16,17,block 1 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-17,18,block 1 turn 3 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-18,19,block 1 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-19,20,block 1 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-20,21,block 1 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-14,15,block 1 comparison and wage sheet,field work,,,With the returned exit.
-24,25,block 2 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-25,26,block 2 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-26,27,block 2 turn 3 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-27,28,block 2 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-28,29,block 2 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-29,30,block 2 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-23,24,block 2 comparison and wage sheet,Warm-up,,,With the returned exit.
-33,34,block 3 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-34,35,block 3 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-35,36,block 3 turn 3 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-36,37,block 3 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-37,38,block 3 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-38,39,block 3 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
-32,33,block 3 comparison and wage sheet,Warm-up,,,With the returned exit.
-39,40,s02-X303,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X304,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X305,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X306,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X307,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X308,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X309,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X310,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X311,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X312,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X313,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X314,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-39,40,s02-X315,Warm-up,,,One shared return for the selected set. Check the marked line privately.
-16,17,employer sheet,Warm-up,,,Return the written budget cue with the second turn. Use the same priority strip and five minutes before revision.
-29,30,block 2 revision,Warm-up,,,Return the marked draft with turn 6. Use the shared five minutes for the priority repair and the independent revision period for the full change.
-39,40,block 3 revision,Warm-up,,,"Return marked piece, plan, attachments and learner notes with the job study ticket. Share its five minutes for repair before the independent revision."
+42,44,s02-X204,Groups,1,,One shared return for the selected set. Check the marked line privately.
 43,44,sC-Q1,Groups,4,,One shared four-minute return of the marked check after the separate day 42 cue. Flag a first miss and act on it before revising the plan.
 43,44,sC-Q2,Groups,,,One shared four-minute return of the marked check after the separate day 42 cue. Flag a first miss and act on it before revising the plan.
 43,44,sC-Q3,Groups,,,One shared four-minute return of the marked check after the separate day 42 cue. Flag a first miss and act on it before revising the plan.
@@ -915,17 +915,26 @@ from_day,to_day,what,where,minutes,error,note
 43,44,sC-Q7,Groups,,,One shared four-minute return of the marked check after the separate day 42 cue. Flag a first miss and act on it before revising the plan.
 43,44,sC-Q8,Groups,,,One shared four-minute return of the marked check after the separate day 42 cue. Flag a first miss and act on it before revising the plan.
 45,46,s03-X1,Warm-up,5,,"Return face down. Contrast, retry and verify. Folded path. Meeting 2, day 47 On your own decision, first five minutes with study notes. Retry place or duty."
+45,46,study notes,Warm-up,,,Return with E45 for one shared repair. On the folded path use the first five decision minutes on day 47.
 46,47,s03-X2,Warm-up,5,,"Return face down. Contrast, retry and verify. Folded path. Meeting 2, day 47 Warm-up, five minutes with earnings. Retry coverage or count."
+46,47,earnings practice,Warm-up,,,Return with E46 and trace the population.
+46,52,draft range,On your own,7,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
 47,48,s03-X3,Warm-up,5,,"Return face down. Contrast, retry and verify. Folded path. Meeting 3, combined day 48, five closing filing minutes. Retry entry or duty on C or D."
+47,52,draft timing,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
+47,52,draft experience,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
+47,52,draft decision,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
 48,49,s03-X4,Warm-up,5,,"Return face down. Contrast, retry and verify. Folded path. Meeting 4, day 51 first five analysis minutes on the studio notice. Retry service or coverage."
+48,52,draft fallback,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
+48,52,draft downturn,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
 49,50,s03-X5,Warm-up,5,,"Return face down. Contrast, retry and verify. Folded path. Meeting 4, day 51 five collection minutes. Draw the starting bar, retry signed change over starting count on I1 and check both terms, or check forecast certainty on M1."
+49,52,draft outlook,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
+49,52,draft team,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
 50,51,s03-X6,Warm-up,5,,"Return face down. Contrast, retry and verify. Folded path. Meeting 4, day 51 Warm-up, five minutes. Cross out the unmatched period and mark cost and goal on B1."
+50,52,draft region,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
 51,52,s03-X7,On your own,5,,"Return face down. Contrast, retry and verify."
+51,52,draft recruiting,On your own,,,Return on top at opening. Everyone checks the cue code and fixes and self-checks the marked line within five minutes. Verify arrows privately during the nine revision passes.
+51,52,job card and plan,Warm-up,3,,Return with written cues and locate the first change.
 52,54,s03-X8,Groups,5,,Return with rubric in feedback. Repair forecast certainty in the next round.
-54,56,s03-B1,Warm-up,4,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
-54,56,s03-B2,Warm-up,,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
-54,56,s03-B3,Together,6,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
-54,56,s03-B4,Together,,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
 53,54,s03-Q1,Groups,,,Same private feedback block as E52. Mark one priority.
 53,54,s03-Q2,Groups,,,Same private feedback block as E52. Mark one priority.
 53,54,s03-Q3,Groups,,,Same private feedback block as E52. Mark one priority.
@@ -944,17 +953,71 @@ from_day,to_day,what,where,minutes,error,note
 53,54,s03-Q16,Groups,,,Same private feedback block as E52. Mark one priority.
 53,54,s03-Q17,Groups,,,Same private feedback block as E52. Mark one priority.
 53,54,s03-Q18,Groups,,,Same private feedback block as E52. Mark one priority.
-46,52,draft range,On your own,7,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
-47,52,draft timing,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
-47,52,draft experience,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
-47,52,draft decision,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
-48,52,draft fallback,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
-48,52,draft downturn,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
-49,52,draft outlook,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
-49,52,draft team,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
-50,52,draft region,On your own,,,"Return privately at opening. One shared seven-minute focal pass, then two minutes per remaining draft. Written feedback before revision."
-51,52,draft recruiting,On your own,,,Return on top at opening. Everyone checks the cue code and fixes and self-checks the marked line within five minutes. Verify arrows privately during the nine revision passes.
 54,55,s03-X9,Warm-up,1,,Return the private retry face down with a written cue. Check the corrected line before choosing a display.
-45,46,study notes,Warm-up,,,Return with E45 for one shared repair. On the folded path use the first five decision minutes on day 47.
-46,47,earnings practice,Warm-up,,,Return with E46 and trace the population.
-51,52,job card and plan,Warm-up,3,,Return with written cues and locate the first change.
+54,56,s03-B1,Warm-up,4,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
+54,56,s03-B2,Warm-up,,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
+54,56,s03-B3,Together,6,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
+54,56,s03-B4,Together,,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
+55,56,s04-X1,On your own,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Compare lengths from zero."
+55,56,plan comparison,On your own,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+55,56,s04-P55-1,On your own,,,Check the opening response in class immediately. File it behind s04-X1 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+56,57,s04-X2,Warm-up,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Check the area heading."
+56,57,job card and corrected comparison,Warm-up,,,Return both with written comments for the area check and private edits.
+56,57,s04-P56-1,Warm-up,,,Check the opening response in class immediately. File it behind s04-X2 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+57,58,s04-X3,Warm-up,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Locate a trace for the claim."
+57,58,plan matrix,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+57,58,comparison chart,On your own,3,,Use the written cue to edit the attachment.
+57,58,s04-P57-1,Warm-up,,,Check the opening response in class immediately. File it behind s04-X3 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+58,59,s04-X4,Warm-up,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Check other entry rules."
+58,59,plan routes,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+58,59,s04-P58-1,Warm-up,,,Check the opening response in class immediately. File it behind s04-X4 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+59,60,s04-X5,Warm-up,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Test the binding condition."
+59,60,plan steps,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+59,60,s04-P59-1,Warm-up,,,Check the opening response in class immediately. File it behind s04-X5 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+60,61,s04-X6,Warm-up,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Locate a trace for the claim."
+60,61,plan school,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+60,61,plan checklist,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+60,61,s04-P60-1,Warm-up,,,Check the opening response in class immediately. File it behind s04-X6 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+61,62,s04-X7,Warm-up,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Test the binding condition."
+61,62,plan trade,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+61,62,s04-P61-1,Warm-up,,,Check the opening response in class immediately. File it behind s04-X7 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+62,63,s04-X8,Warm-up,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Test the barrier again."
+62,63,plan fallback,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+62,63,s04-P62-1,Warm-up,,,Check the opening response in class immediately. File it behind s04-X8 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+63,64,s04-X9,Warm-up,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Locate what is studied."
+63,64,plan plan,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+63,64,s04-P63-1,Warm-up,,,Check the opening response in class immediately. File it behind s04-X9 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+64,65,s04-X10,Warm-up,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Find what actually changed."
+64,65,plan change,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+64,65,plan reflections,Warm-up,,,Written tick and one next move beside the original. Fix with ticket or in separate edit minutes.
+64,65,assembled packet,On your own,11,,"Revise marked lines first, then use sixteen minutes for reflections and attachments."
+64,65,s04-P64-1,Warm-up,,,Check the opening response in class immediately. File it behind s04-X10 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+65,67,s04-X11,Groups,5,,"Return privately. Locate, contrast, retry and check with the marked draft. Find what actually changed."
+65,67,s04-P65-1,Groups,,,Check the opening response in class immediately. File it behind s04-X11 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+66,67,s04-Q1,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q2,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q3,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q4,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q5,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q6,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q7,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q8,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q9,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q10,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q11,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q12,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q13,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q14,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q15,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q16,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q17,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q18,Groups,,,Return privately with rubric and E65. Use the same feedback round.
+66,67,s04-Q19,Groups,,,Return with E65 and rubric in one shared feedback round.
+66,67,s04-Q20,Groups,,,Return with E65 and rubric in one shared feedback round.
+66,67,s04-Q21,Groups,,,Return with E65 and rubric in one shared feedback round.
+67,68,s04-B1,On your own,10,,"Shared second-half reteach. Model for four, retry for four and verify for two."
+67,68,s04-B2,On your own,,,"Shared second-half reteach. Model for four, retry for four and verify for two."
+67,68,s04-B3,On your own,,,"Shared second-half reteach. Model for four, retry for four and verify for two."
+67,68,s04-B4,On your own,,,"Shared second-half reteach. Model for four, retry for four and verify for two."
+67,68,s04-X12,On your own,1,,First minute of independent work. Return the private cue before the readiness group meets.
+67,68,s04-P67-1,On your own,,,Check the opening response in class immediately. File it behind s04-X12 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
