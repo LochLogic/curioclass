@@ -8,3 +8,8 @@ E3-ALG-PS-01,build,create,"Make runnable cards with an event, sequence, repeat a
 E3-ALG-IM-03,compare,compare,Compare the effects of two algorithms on people with different needs,2,2.1
 E3-SYS-HW-12,trace,describe,Describe the software instruction between input and output,2,2.1
 E3-SYS-SE-13,protect,judge,Identify clues to identity or location,2,2.1
+E3-PRO-PD-04,build,build,"Build and credit a running program from student cards with event, sequence, repeat and choice",3,3.1
+E3-PRO-PD-05,feedback,apply,"Give a specific suggestion, use feedback and test the change",3,3.1
+E3-PRO-RD-07,purpose,explain,Explain how a marked block helps and what removing it costs,3,3.1
+E3-PRO-VD-06,value,trace,"Name the variable, explain its contents and updates and trace its values",3,3.1
+E3-PRO-TR-08,debug,repair,"Locate the first wrong action, fix its cause and retest",3,3.1

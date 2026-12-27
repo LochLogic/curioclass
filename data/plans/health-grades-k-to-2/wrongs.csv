@@ -600,3 +600,67 @@ s13-P66-15,The trip is too short to buckle up.,,,P,Say the seat and buckle hold 
 s13-P66-16,Wait by the flowers.,,,Q,Locate the doctor at the staffed bread stall.
 s13-P66-17,Lean over the tea.,,,R,Mark a spot clear of the moving hot tea.
 s13-P66-18,Something happened.,,,C,Report the child’s breathing emergency.
+sC-E67a,Pick a food that isn’t there.,,,,One offered choice. Accept either food. Credit a clear selection even without a reason.
+sC-E67b,It matches the bag.,,,,"A short written or dictated reason linking the choice to energy, easing hunger or another fitting benefit. Credit a clear link even if the first mark is missing."
+sC-E67c,Oren slept.,,,,"Connect feeling well to attention, readiness or taking part. A picture of Oren noticing a bird works. A bird alone doesn’t show the link."
+sC-E67d,Wait for a mark to show.,,,,Recognize the continuing hurt as a reason to tell a trusted adult now about seeing a doctor or nurse. No diagnosis.
+sC-E67e,Only sick people go.,,,,"Recognize routine care while well. Credit any true way a visit helps a child who feels fine, such as checking growth, seeing how the child is doing or giving a vaccine."
+sC-E67f,The empty office.,,,,Mark the nurse at the bell. Credit another reachable trusted school adult if the child supplies both role and place. A request through a peer must reach such an adult.
+sC-E67g,The guard at the corner can do it.,,,,Select the doctor in the van or supply another available clinician and location. Distinguish doing the checkup from giving directions.
+sC-X68,Mark the ticket desk.,,,,Mark the teacher at the bridge. Accept any reachable trusted adult with a clear present location. An empty post or a peer alone misses the change.
+s14-X69,Jo likes it so Kai does too.,,,C,Show a possible different effect of the seat change. A different face linked to the seat suffices.
+s14-X70,"Yell Stars first, then breathe.",,,E,"Trace a calming move before words, feeling linked to the event and need, asking the other need, reply and mutual acceptance of any fair plan. Mark components separately."
+s14-X70,Whoever yells louder gets the whole sign.,,,D,"Trace a calming move before words, feeling linked to the event and need, asking the other need, reply and mutual acceptance of any fair plan. Mark components separately."
+s14-X71,"Stop, followed by one more move.",,,B,Credit a clear line or signal and immediate compliance separately.
+s14-X71,Say nothing because the photographer wants to move it.,,,H,Credit a clear line or signal and immediate compliance separately.
+s14-X72,Keep arguing till someone quits.,,,F,Ask an adult for help with a reason showing the plan failed. Accept a pictured appeal with failed turns inside.
+s14-X73,I asked once. I will put up with it.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Going straight to a trusted adult is safe, so leave skipped steps blank. Record other unseen steps separately."
+s14-E1a,I asked once. I give up.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Going straight to a trusted adult is safe, so leave skipped steps blank. Record other unseen steps separately."
+s14-E1b,I asked once. I give up.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Going straight to a trusted adult is safe, so leave skipped steps blank. Record other unseen steps separately."
+s14-E2,I cannot object because they want to lean.,,,H,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Going straight to a trusted adult is safe, so leave skipped steps blank. Record other unseen steps separately. Show a usable way out. Code H only for an explicit reason, never for silence."
+s14-E2,I asked once so I give up.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Going straight to a trusted adult is safe, so leave skipped steps blank. Record other unseen steps separately. Show a usable way out. Code H only for an explicit reason, never for silence."
+s14-E3,One last slide.,,,B,End the slide immediately. A pull back to clear the space counts.
+s14-E4,Everyone is excited because Eli is.,,,C,"Accept any plausible contrasting reaction to the visit, including a linked face."
+s14-E5,The louder one gets every turn.,,,D,Any workable agreement respecting both counts.
+s14-E6,Shout first and then pause.,,,E,Use a calming action before speaking.
+s14-E7,Keep arguing until someone gives up.,,,F,Seek adult help settling the continuing disagreement.
+s14-E8a,No interpretable advice yet.,,,,Record advice verbatim as context only. No separate score. Clarify an unclear mark privately.
+s14-E8b,Pick the back because I like the wall color.,,,G,"Score only a relevant unit idea explaining how the child’s own advice helps. Accept listening, different feelings or respect for space."
+s14-P69-1,Points to the tent.,,,x,Point to the drums or name the beat.
+s14-P69-2,I see drums.,,,x,Tell how the sound affects Kit and ask for help.
+s14-P69-3,Starts to say it back while Kit is speaking.,,,x,Wait while Kit finishes the message.
+s14-P69-4,You want to get closer like Bea.,,,C,Reflect the loud beat or the wish to back up.
+s14-P69-5,Both must be curious.,,,C,Use the stated reactions for each scene. Accept a gesture or a face linked to each speaker.
+s14-P69-6,Keeps going without a signal.,,,x,Collect ideas for the unit question without scoring. A signal or clear limit works.
+s14-P69-7,Only the louder voice counts.,,,D,Collect initial ideas without scoring. Consider both voices.
+s14-P70-1,Points to an empty doorway.,,,x,Indicate an available adult.
+s14-P70-2,Here is a roof.,,,x,Include the worry and a request for help.
+s14-P70-3,Rushes into speech after one.,,,x,Indicate five on the shared card or with fingers.
+s14-P70-4,Only the sloping part matters.,,,x,Connect a flat space to the garden need.
+s14-P70-5,Shouts for the garden before pausing.,,,E,"Pause before expressing a feeling, its cause and a need. Invite the other builder to speak."
+s14-P70-6,Both love it because the first one does.,,,C,Distinguish liking the sound from finding it sharp.
+s14-P71-1,I have to stay because you want to play.,,,H,Accept a clear limit or leaving directly for help.
+s14-P71-2,I played a game.,,,x,Describe the rough play and ask for support.
+s14-P71-3,Stays to argue.,,,x,Move clear or go directly to a safe adult.
+s14-P71-4,Asks once and gives up.,,,A,"For the safe rehearsal signal a limit, repeat stop if it continues, move away and tell a trusted adult. Immediate help is always available."
+s14-P71-5,Yells for the bag and then counts.,,,E,Pause before a request.
+s14-P71-6,The loudest helper gets both.,,,D,"Let the first sort and the second deliver, with a later swap by agreement."
+s14-P71-7,Asks once and lets it continue.,,,A,"State the limit, repeat it for the continuing action, move clear and tell a trusted adult. Accept direct help when needed."
+s14-P72-1,Points on top of the first player.,,,x,Find room for both without crowding.
+s14-P72-2,I get it every time because I shout louder.,,,D,Name the shared wish or suggest a way both can start.
+s14-P72-3,Skips the other voice and decides alone.,,,x,Listen to the other player after saying what happened.
+s14-P72-4,You spoke louder to win.,,,D,Link listening or an echo to the second player’s message.
+s14-P72-5,Keep arguing with the player.,,,F,Address the adult to get help settling the problem.
+s14-P72-6,I cannot say anything because you like stamping.,,,H,Communicate a clear limit by voice or signal.
+s14-P72-7,Says one more stamp after stop is fine.,,,B,Distinguish immediate stopping from an extra stamp.
+s14-P72-8,I know what I want. That is enough.,,,x,Reflect the shared wish to start on the square.
+s14-P73-1,Points to an empty room.,,,x,Identify the reachable recess teacher.
+s14-P73-2,Keep arguing until someone gives up.,,,F,Address the teacher for support in settling the disagreement.
+s14-P73-3,Decides before hearing the other player.,,,x,Listen after naming what happened.
+s14-P73-4,Only my start matters.,,,x,Reflect the wish to start in the square.
+s14-P73-5,Asks once and gives up.,,,A,"In this safe rehearsal state a limit, repeat stop on continuation, leave and tell a trusted adult. Never delay real help."
+s14-P73-6,Only one has room.,,,x,Show both players with room to start side by side.
+s14-P73-7,Gives up after one request.,,,A,Use the same four observations as for Kim. Repeat the action only after the first response.
+s14-P74-1,Faces the answer toward a neighbor.,,,x,Shield the work without showing any answers.
+s14-P74-2,Asks once and gives up.,,,A,Use the same four observations as for Pat. Show the repeat after the first response.
+s14-P74-3,Gives up after asking once.,,,x,"Match the selected step to the changed scene. For a continuing splash, repeat stop if the first limit was ignored. Accept direct help for safety."

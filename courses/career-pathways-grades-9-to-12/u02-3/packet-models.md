@@ -15,6 +15,28 @@ Curio Class, 2026, invented for practice.
 
 We want all bus riders’ views. Morning invitations miss people who ride only at night. Even many morning replies can give a biased picture. Offer the same voluntary survey on night buses too.
 
+## Day 35 • Attendance
+
+Curio Class, 2026, invented for practice.
+
+One class of 30. Draw a bar from zero for each day.
+
+<pre>
+Present    0    5    10   15   20   25   30
+Monday     |
+Tuesday    |
+</pre>
+
+**Under the fold**
+
+<pre>
+Share      0%   20%   40%   60%   80%   100%
+Monday     |
+Tuesday    |
+</pre>
+
+[[s02-P35-4]]
+
 ## Day 36 • Ecology
 
 Curio Class, 2026, invented for practice.
@@ -37,6 +59,10 @@ Set counts first. Two blue, one gold. Shuffle colors separately.
 Blue **R S** M T • Gold **V** W
 
 Take the first tickets in each list without repeats. Each has an equal chance within its color. Check 2 + 1 = 3.
+
+## Day 36 • Desk replacement
+
+[[s02-P36-3]]
 
 ## Day 37 • Stream readings
 

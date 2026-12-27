@@ -4,6 +4,7 @@
     python -X utf8 scripts/lane_batch.py build                 a new branch lead/batch-<time> from main, every lane that passes
     python -X utf8 scripts/lane_batch.py build --only sel,cte  only these lanes (a piece another lane waits for)
     python -X utf8 scripts/lane_batch.py build --skip eld      every lane but these
+    python -X utf8 scripts/lane_batch.py build --first lead/x  the lead's signed branches, merged before the lanes are judged
 
 Lanes push lane/<name> after each job and open no pull request (codex_lane.own_pr). About every three hours the lead runs
 this from the clean worktree _work/batch, reads what it says, looks at the diff, then pushes the branch and opens the pull request.
@@ -106,7 +107,7 @@ def owner(course, paths):
     return max(n, key=n.get) if any(n.values()) else None
 
 
-def build(only, skip):
+def build(only, skip, first=()):
     if git('status', '--porcelain', '--untracked-files=no'):
         sys.exit('this worktree has changes that are not committed')
     git('fetch', '-q', '--prune', 'origin')
@@ -134,6 +135,10 @@ def build(only, skip):
     out = {}
     while True:
         git('reset', '-q', '--hard', 'origin/main')
+        for ref in first:   # the lead's signed branches: a lane that carries the same section is then judged signed
+            why = merge(ref)
+            if why:
+                sys.exit('%s %s' % (ref, why))
         took = []
         for n, (sha, _) in lanes.items():
             if n not in out:
@@ -179,11 +184,13 @@ if __name__ == '__main__':
     ap.add_argument('do', nargs='?', choices=['build'])
     ap.add_argument('--only', default='')
     ap.add_argument('--skip', default='')
+    ap.add_argument('--first', default='', help='signed branches of the lead, merged before any lane')
     ap.add_argument('--self-test', action='store_true')
     a = ap.parse_args()
     if a.self_test:
         self_test()
     elif a.do:
-        sys.exit(build(set(filter(None, a.only.split(','))), set(filter(None, a.skip.split(',')))))
+        sys.exit(build(set(filter(None, a.only.split(','))), set(filter(None, a.skip.split(','))),
+                       list(filter(None, a.first.split(',')))))
     else:
         ap.print_help()

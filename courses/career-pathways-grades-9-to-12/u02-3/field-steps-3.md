@@ -21,7 +21,7 @@ Curio Class, 2026, invented for practice.
 
 **35** A model hill needs 5 cm of horizontal distance per centimeter of rise. For 1.7 cm up, allow 5 × 1.7 = 8.5 cm across. Flat stretches add length without adding rise.
 
-**38** A choir has 43 of 50 singers present. The attendance share is 43 ÷ 50 = 0.86, or 86%. A percent bar starts at zero and ends at 86.
+**38** A choir has 43 of 50 singers present. On a count scale the bar runs from 0 to 43. The attendance share is 43 ÷ 50 = 0.86, or 86%. On a percent scale the bar runs from 0 to 86.
 
 **43** Each collector supplies 129 kWh yearly. For a 620 kWh yearly need, round 620 ÷ 129 up to five collectors. They produce 645 kWh, but only 620 save money. Annual savings are 620 × $0.25 = $155. Five at $203 cost $1,015. At that rate, payback takes $1,015 ÷ $155 ≈ 6.5 years.
 
