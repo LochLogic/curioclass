@@ -11,7 +11,11 @@ credit: ours
 
 Two empires sign a river boundary agreement. Only their officials sign.
 
-A school exhibition drew little attention in 1900. In 1920 several schools adopted its teaching method. A 1950 anniversary drew crowds. Which detail helps test a lasting change in teaching?
+A school exhibition drew little attention in 1900. In 1920 several schools adopted its teaching method. Which detail helps test a lasting change in teaching?
+
+**Cover from here down.**
+
+A 1950 anniversary drew crowds.
 
 **Worked example**
 

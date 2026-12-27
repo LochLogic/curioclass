@@ -1,14 +1,11 @@
 item_id,task,key,run,date,pages
 s01-E1,164f8679c9dae747,bd3fe821e383253b,biology-u01-20261226-1,2026-12-26,courses/biology/u01-3/d012.md=be3b0c44298fc1c14.a6c82c1d9b4bcdf3
-s01-E2,42b43afcfa6831cf,ec5277d6fdcc4c67,biology-u01-20261226-1,2026-12-26,courses/biology/u01-3/d012.md=be3b0c44298fc1c14.a6c82c1d9b4bcdf3
-s01-E3,a3c1204350fe1563,489df5ce78ce32e9,biology-u01-20261226-3,2026-12-26,courses/biology/u01-2/audit.md=be3b0c44298fc1c14.d8e7d79f32feebda; courses/biology/u01-2/d006.md=be3b0c44298fc1c14.bd8c044ba3a61e2c; courses/biology/u01-2/d007.md=be3b0c44298fc1c14.be2c2602aa2edfe9; courses/biology/u01-2/d008.md=be3b0c44298fc1c14.167e0207b747d489; courses/biology/u01-2/investigation.md=be3b0c44298fc1c14.b2b32f235999919b; courses/biology/u01-2/observations.md=be3b0c44298fc1c14.bffcbb13d58aadae; courses/biology/u01-2/protocol.md=be3b0c44298fc1c14.1bd2d19746aff94d; courses/biology/u01-2/steps.md=be3b0c44298fc1c14.8ab237f8bc13b284; courses/biology/u01-2/strip6.md=be3b0c44298fc1c14.f94e204eb2755827; courses/biology/u01-3/d009.md=be3b0c44298fc1c14.37d77e6d25cfef42; courses/biology/u01-3/d012.md=be3b0c44298fc1c14.a6c82c1d9b4bcdf3
 s01-R1,5f14fe2144d91445,5e9ffc9eeef17dbc,biology-u01-20261226-1,2026-12-26,courses/biology/u01-1/d001.md=be3b0c44298fc1c14.fd4e7cd6b98d673e; courses/biology/u01-1/readiness.md=be3b0c44298fc1c14.d5011fa96ba32d5c
-s01-R3,1711b9117cce9619,0f5171c72bf51e7c,biology-u01-20261226-1,2026-12-26,courses/biology/u01-1/d001.md=be3b0c44298fc1c14.fd4e7cd6b98d673e; courses/biology/u01-1/readiness.md=be3b0c44298fc1c14.d5011fa96ba32d5c
+s01-R3,1711b9117cce9619,0f5171c72bf51e7c,biology-u01-20261226-1,2026-12-26,courses/biology/u01-1/d001.md=be3b0c44298fc1c14.fd4e7cd6b98d673e; courses/biology/u01-1/panel.md=be3b0c44298fc1c14.8fcc6d462eb42105; courses/biology/u01-1/readiness.md=be3b0c44298fc1c14.d5011fa96ba32d5c
 s01-X1,88026d15e8515cab,fa24c560018547df,biology-u01-20261226-1,2026-12-26,courses/biology/u01-1/readiness.md=be3b0c44298fc1c14.d5011fa96ba32d5c
-s01-X10,b7b07fcdd577c471,edc2a03aafd2e553,biology-u01-20261226-1,2026-12-26,courses/biology/u01-3/d010.md=be3b0c44298fc1c14.34cbd0095533596c
+s01-X10,b7b07fcdd577c471,edc2a03aafd2e553,biology-u01-20261226-1,2026-12-26,
 s01-X11,0fba3eb0fef6be40,9e75b7096e40c399,biology-u01-20261226-1,2026-12-26,
 s01-X13a,9133a561beb69cbb,70bff1e0819fb650,biology-u01-20261226-1,2026-12-26,courses/biology/u01-3/strips.md=be3b0c44298fc1c14.b19e9c67d6890527
-s01-X13b,eefa1677f60531b7,ef5863a743fc83c2,biology-u01-20261226-1,2026-12-26,courses/biology/u01-3/strips.md=be3b0c44298fc1c14.fbf13adc8ca6b9b3
 s01-X13c,1e0fe25aff773a53,193ed80c85d37b97,biology-u01-20261226-1,2026-12-26,courses/biology/u01-3/strips.md=be3b0c44298fc1c14.4948ef8b6b7fef24
 s01-X13d,237c9a3277f511fe,f9e40d84eb5e24d0,biology-u01-20261226-1,2026-12-26,courses/biology/u01-3/strips.md=be3b0c44298fc1c14.b4f397140453f2d1
 s01-X13e,0458294171b7b317,191ab9259fd351c5,biology-u01-20261226-1,2026-12-26,courses/biology/u01-3/strips.md=be3b0c44298fc1c14.390d0267f94cc5ee
@@ -16,7 +13,6 @@ s01-X2,bcf5ec865af011b6,382b48bf22930a70,biology-u01-20261226-1,2026-12-26,
 s01-X3,576588dc7403bf82,e5135d693d1791ef,biology-u01-20261226-1,2026-12-26,
 s01-X4,08c37ae9a9663818,fece7e03bf934b83,biology-u01-20261226-1,2026-12-26,
 s01-X5,237011910692c0d5,6ea22964a60a334b,biology-u01-20261226-1,2026-12-26,
-s01-X6,27a125703811b2fc,d70ebd2640645533,biology-u01-20261226-1,2026-12-26,courses/biology/u01-2/d006.md=be3b0c44298fc1c14.bd8c044ba3a61e2c; courses/biology/u01-2/observations.md=be3b0c44298fc1c14.bffcbb13d58aadae; courses/biology/u01-2/protocol.md=be3b0c44298fc1c14.1bd2d19746aff94d; courses/biology/u01-2/strip6.md=be3b0c44298fc1c14.f94e204eb2755827; courses/biology/u01-2/tally.md=be3b0c44298fc1c14.912ca17da6b12f27
 s01-X7,fe56412d93713536,4aa61de04ea02ab7,biology-u01-20261226-1,2026-12-26,
-s01-X8,8a94b70ead1cdf35,31f349ff491bb5ef,biology-u01-20261226-3,2026-12-26,courses/biology/u01-2/d005.md=be3b0c44298fc1c14.bce8283b289572a2; courses/biology/u01-2/d008.md=be3b0c44298fc1c14.167e0207b747d489; courses/biology/u01-2/forecast.md=be3b0c44298fc1c14.3832d3863583db42; courses/biology/u01-2/strip8.md=be3b0c44298fc1c14.7f052e4e6457a8e4; courses/biology/u01-2/tally.md=be3b0c44298fc1c14.912ca17da6b12f27
+s01-X8,8a94b70ead1cdf35,31f349ff491bb5ef,biology-u01-20261226-1,2026-12-26,courses/biology/u01-2/audit.md=be3b0c44298fc1c14.d8e7d79f32feebda; courses/biology/u01-2/d005.md=be3b0c44298fc1c14.bce8283b289572a2; courses/biology/u01-2/d008.md=be3b0c44298fc1c14.167e0207b747d489; courses/biology/u01-2/forecast.md=be3b0c44298fc1c14.3832d3863583db42; courses/biology/u01-2/investigation.md=be3b0c44298fc1c14.b2b32f235999919b; courses/biology/u01-2/protocol.md=be3b0c44298fc1c14.1bd2d19746aff94d; courses/biology/u01-2/strip8.md=be3b0c44298fc1c14.7f052e4e6457a8e4; courses/biology/u01-2/tally.md=be3b0c44298fc1c14.912ca17da6b12f27
 s01-X9,8da0161975e13b79,e04ca617036dbece,biology-u01-20261226-1,2026-12-26,
