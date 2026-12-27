@@ -3,6 +3,7 @@ piece: blank
 course: math-grade-5
 unit: 9.3
 version: draft, not yet taught
+audience: teacher
 credit: ours
 ---
 # Area and length display
