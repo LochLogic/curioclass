@@ -8,7 +8,7 @@ teacher_note: Keep covered until the half slip. Read the card aloud without inte
 ---
 # Advice to successors
 
-Ashoka’s forces conquer Kalinga. Later, the ruler advises his descendants about future conquests and restraint.
+Ashoka’s forces conquer Kalinga. Later, Ashoka urges his descendants to avoid new wars of conquest. If they do conquer, he asks them to be patient and punish lightly.
 
 17C, Rock XIII. Descendants are later generations.
 
