@@ -96,16 +96,16 @@ block 2 revision,29,29 30,private folder,student,Draft on the existing turn and 
 block 3 revision,39,39 40,private folder,student,Unscored draft on the selected piece and job study plan line. Keep written comments for revision on day 40.,no
 outside job card,43,43 44,closed check folder,student,Assign only one of four forms outside all studied clusters.,no
 course check sheet,43,43 44,closed check folder,student,Two sides. Collect closed with the assigned card and any extra working.,no
-draft range,46,46 52 53 54,private folder,student,range.md. Save the original with written feedback and revision.,yes 53
-draft timing,47,47 52 53 54,private folder,student,timing.md. Save the original with written feedback and revision.,yes 53
-draft experience,47,47 52 53 54,private folder,student,experience.md. Save the original with written feedback and revision.,yes 53
-draft decision,47,47 52 53 54,private folder,student,decision.md. Save the original with written feedback and revision.,yes 53
-draft fallback,48,48 52 53 54,private folder,student,fallback.md. Save the original with written feedback and revision.,yes 53
-draft downturn,48,48 52 53 54,private folder,student,downturn.md. Save the original with written feedback and revision.,yes 53
-draft outlook,49,49 52 53 54,private folder,student,outlook.md. Save the original with written feedback and revision.,yes 53
-draft team,49,49 52 53 54,private folder,student,team.md. Save the original with written feedback and revision.,yes 53
-draft region,50,50 52 53 54,private folder,student,region.md. Save the original with written feedback and revision.,yes 53
-draft recruiting,51,51 52 53 54,private folder,student,recruiting.md. Save the original with written feedback and revision.,yes 53
+draft range,46,46 52 53 54,private folder,student,range.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft timing,47,47 52 53 54,private folder,student,timing.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft experience,47,47 52 53 54,private folder,student,experience.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft decision,47,47 52 53 54,private folder,student,decision.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft fallback,48,48 52 53 54,private folder,student,fallback.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft downturn,48,48 52 53 54,private folder,student,downturn.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft outlook,49,49 52 53 54,private folder,student,outlook.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft team,49,49 52 53 54,private folder,student,team.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft region,50,50 52 53 54,private folder,student,region.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft recruiting,51,51 52 53 54,private folder,student,recruiting.md. Keep the unscored original and written cue beside the day 52 revision.,no
 private retry slip,54,54 55,private folder,student,retry.md. Issue only the assigned line. Use the first five independent minutes before rewriting. Return a written cue.,no
 section references,45,45 46 47 48 49 50 51 52 53 54,teacher file,room,"opener.md, record.md, pictures.md and practice.md. Copy public fragments only.",no
 repair strips,45,45 46 47 48 49 50 51 52 53 54,teacher file,room,repair-a.md through repair-m.md. Keep key-repairs.md covered. Use one priority at a time.,no
@@ -122,3 +122,15 @@ studio practice,51,51,private folder,student,studio.md. Print beside the daily d
 unseen data sheet,53,53 54,private folder,student,unseen.md with marking record. Print questions only on the assessment page.,no
 unseen readings teacher key,53,53,teacher file,room,key-short.md for teacher after collection.,no
 next unit readiness,54,54 56,private folder,student,readiness.md with next-note.md separately detachable.,no
+draft range,52,52 53 54,private folder,student,range.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft timing,52,52 53 54,private folder,student,timing.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft experience,52,52 53 54,private folder,student,experience.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft decision,52,52 53 54,private folder,student,decision.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft fallback,52,52 53 54,private folder,student,fallback.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft downturn,52,52 53 54,private folder,student,downturn.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft outlook,52,52 53 54,private folder,student,outlook.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft team,52,52 53 54,private folder,student,team.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft region,52,52 53 54,private folder,student,region.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft recruiting,52,52 53 54,private folder,student,recruiting.md. Score only the revision made on day 52 after written feedback.,yes 53
+folder,45,45 46 47 48 49 50 51 52 53 54,class files,student,Reuse the private folder for the Unit 3 job cards and draft set. Keep the route slip on its back and return work face down.,no
+family note,54,54,sent home,student,next-note.md. Detach the bilingual Unit 4 notice from the readiness sheet. Give it directly to students 18 or older.,no

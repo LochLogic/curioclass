@@ -1097,3 +1097,22 @@ s02-X230,Cleaning time can be dropped,,,G,Restore the cleaning interval before c
 s02-X241,Leave out the landing,,,G,Reserve the required level space before testing the sloped run.
 s02-X252,One post is almost enough,,,H,Test whether the proposed coverage serves every additional visit.
 s02-X295,Every program accepts all training,,,C,Compare the claimed transfer with the receiving program's confirmed credits.
+s03-P45-1,The share tells us who can enter.,,,D,A share is not an entry rule.
+s03-P45-2,Job title.,,,x,An action belongs under task.
+s03-P45-3,Our school’s helpers this year.,,,A,Read both headings.
+s03-P45-4,The estimate covers the whole country.,,,A,The heading specifies the city.
+s03-P46-1,The spring publication year.,,,x,Publication can follow the data year.
+s03-P46-2,Men earn $237 more for identical work.,,,L,The table mixes occupations.
+s03-P47-1,Assume a degree is required.,,,C,Verify the stated rule.
+s03-P47-2,Offered by chance.,,,F,Separate the invitation from the response.
+s03-P48-1,Training level.,,,x,The stop tells where.
+s03-P48-2,"March alone, plus 3 jobs.",,,K,The period includes all three months.
+s03-P49-1,30 divided by 180.,,,I,That uses the ending count.
+s03-P49-2,2036.,,,I,That is the projected year.
+s03-P50-1,The higher hourly figure settles it.,,,B,The cost must be counted over the comparison period.
+s03-P50-2,Compare one hourly rate with a monthly total.,,,B,The offers need a common period.
+s03-P51-1,Highest wage.,,,B,Pay does not identify the required action.
+s03-P51-2,The name proves ability.,,,D,An assumed trait is not task evidence.
+s03-P52-1,A new heading alone.,,,x,A heading does not identify the edit.
+s03-P52-2,The paper looks neat.,,,x,Use the requested evidence.
+s03-P54-1,The original start alone.,,,x,Find the date set for reviewing the decision.
