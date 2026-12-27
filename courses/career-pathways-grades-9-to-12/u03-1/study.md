@@ -28,6 +28,10 @@ US occupational handbook, 2026. Electricians read technical diagrams. Most train
 
 List options across your fields ______
 
+Use your chosen account and its job notes.
+
+[[s03-P45-5]]
+
 On detachable notes copy and underline a task, circle training and flag a working condition. Record your comparisons there. Keep the original cards and matching strips unmarked. Keep your group private.
 
 Job ______ Source ______ Year ______ Place ______ Population ______

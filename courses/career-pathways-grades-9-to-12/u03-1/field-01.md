@@ -20,6 +20,12 @@ Software developers | 20.3 | 51.9 | 5.4 | 39.8 | 6.1
 Computer support specialists | 29.1 | 68.7 | 13.1 | 14.0 | 9.2
 Information security analysts | 15.9 | 70.2 | 13.8 | 10.6 | 11.3
 
-Cybersecurity consultant, January 2018. A security consultant helps organizations protect their computer systems. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
+## Matched accounts, paraphrased
+
+**Software developers** (2019, U3M01A). Katelyn learned from coworkers while supporting clients. She works with an analyst to turn requests into changes to software tools.
+
+**Software developers** (2019, U3M01B). Josh learned programming through an online course and building a game. His work centers on data. The profile describes developers testing code with teammates.
+
+**Context only.** Cybersecurity consultant, January 2018. A security consultant helps organizations protect their computer systems. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
 
 Job ______   Share ______   Rule ______   Missing match ______

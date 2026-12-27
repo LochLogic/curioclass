@@ -19,7 +19,14 @@ Total, 16 years and over | 47.1 | 75.7 | 12.7 | 7.5 | 20.0
 Agricultural and food science technicians | 37.2 | 89.7 | 1.6 | 8.7 | 29.2
 Miscellaneous agricultural workers | 27.0 | 88.4 | 3.0 | 0.7 | 52.3
 Farmers, ranchers, and other agricultural managers | 25.7 | 95.0 | 1.7 | 0.8 | 7.1
+Veterinarians | 70.9 | 87.7 | 1.6 | 9.6 | 6.8
 
-Dairy farmer, June 2025. A dairy farmer manages cow care and hired labor. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
+## Matched accounts, paraphrased
+
+**Veterinarians** (2023, U3M05A). Gregg Laurence earned a veterinary degree and treats animals in a rural practice. He travels to farms as part of the job.
+
+**Veterinarians** (2023, U3M05B). Nathan Laurence earned a veterinary degree. Working with large dairy herds, he uses computer records to spot changes in milk production and signs of disease.
+
+**Context only.** Dairy farmer, June 2025. A dairy farmer manages cow care and hired labor. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
 
 Job ______   Share ______   Rule ______   Missing match ______

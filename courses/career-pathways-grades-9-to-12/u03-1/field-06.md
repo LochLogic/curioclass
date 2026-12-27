@@ -20,6 +20,12 @@ Graphic designers | 54.2 | 79.2 | 6.8 | 10.1 | 13.2
 Photographers | 50.7 | 88.3 | 1.8 | 3.9 | 15.1
 Fashion designers | - | - | - | - | -
 
-Fashion designer, September 2020. A designer coordinates work between fabric mills and design teams. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
+## Matched accounts, paraphrased
+
+**Graphic designers** (2024, U3M06A). Kailey Nguyen-Dong practiced design during an internship. She created posters and banners for clients, sometimes finishing several designs by the end of a shift.
+
+**Graphic designers** (2018, U3M06B). Kara Mongell studied animation and learned during a design internship. Working for varied clients, she turns complex ideas into visuals people can understand.
+
+**Context only.** Fashion designer, September 2020. A designer coordinates work between fabric mills and design teams. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
 
 Job ______   Share ______   Rule ______   Missing match ______

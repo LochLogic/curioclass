@@ -20,6 +20,12 @@ Machinists | 5.8 | 83.0 | 9.0 | 5.4 | 13.0
 Industrial engineers, including health and safety | 23.3 | 72.5 | 7.1 | 16.3 | 11.0
 Other woodworkers | - | - | - | - | -
 
-Woodworker, March 2016. A shop owner makes custom cabinets and doors. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
+## Matched accounts, paraphrased
+
+**Machinists** (2022, U3M04A). Wrindy Hauser combined classes with shop training. She and another apprentice programmed machines for a contest project, sometimes working right up to their shifts.
+
+**Machinists** (2024, U3M04B). Christian Ingwerson learned several machining processes during a four-year apprenticeship. Trainees rotate among shops and work with mentors to make precision parts.
+
+**Context only.** Woodworker, March 2016. A shop owner makes custom cabinets and doors. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
 
 Job ______   Share ______   Rule ______   Missing match ______

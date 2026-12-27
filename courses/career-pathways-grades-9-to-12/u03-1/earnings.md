@@ -22,9 +22,13 @@ Black or African American | $986
 Asian | $1,566
 Hispanic or Latino | $951
 
+Compare the men’s and women’s headings.
+
+[[s03-P46-4]]
+
 Ethnicity can overlap race. Table 39, electricians only, women’s weekly median suppressed.
 
-Write one comparison with the gap, source, population and time. What remains unknown about individual pay and pay for the same work?
+[[s03-P46-3]]
 
 __________________________________________________
 
