@@ -1,0 +1,60 @@
+from_day,to_day,what,where,minutes,error,note
+1,3,s01-R1,warm-up,5,,Rebuild intersections and margins together. Mask and retry in Teach.
+1,3,s01-R2,warm-up,0,,Rebuild intersections and margins together. Mask and retry in Teach.
+1,3,s01-R3,warm-up,0,,Rebuild intersections and margins together. Mask and retry in Teach.
+1,3,s01-R4,warm-up,0,,Rebuild intersections and margins together. Mask and retry in Teach.
+1,2,s01-X1,warm-up,5,A,Mask excluded rows and rebuild the share.
+2,3,s01-X2,own,5,A,Mask excluded rows and rebuild the share.
+3,4,s01-X3,own,5,B,Uncover both margins and trace the grand total.
+3,4,s01-X3,warm-up,5,A,Mask excluded rows and rebuild the share.
+4,5,s01-X4,own,5,C,Combine marked strips before dividing.
+5,6,s01-X5,own,5,D,Number every edge and restore empty intervals.
+6,7,s01-X6,warm-up,5,F,Count every squared distance and check the divisor.
+7,8,s01-X7,warm-up,5,E,Circle the last eligible observation.
+7,8,s01-X7,own,5,G,Move the extreme and track middle ranks.
+8,9,s01-X8,own,5,F,Count every squared distance and check the divisor.
+8,9,s01-X8,warm-up,5,E,Circle the last eligible observation.
+9,10,s01-X9,warm-up,5,G,Move the extreme and track middle ranks.
+10,11,s01-X10,warm-up,5,H,Bracket all ties.
+11,12,s01-X11,own,5,I,Slide a fixed interval.
+12,13,s01-X12,warm-up,5,K,Shade the named side before lookup.
+13,14,s01-X13,warm-up,5,K,Shade the named side before lookup.
+13,14,s01-X13,own,5,L,Walk labeled steps from the mean.
+14,15,s01-X14,warm-up,5,J,Locate peaks and compare with the center.
+15,16,s01-X15,set-up,2,,Private cue on rank or raw units. Close before opening the check.
+16,17,s01-E1,return,4,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E2,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E3,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E4,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E5,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E6,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E7,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E8,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E9,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E10,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E11,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E12,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E13,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E14,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E15,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E16,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E17,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E18,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E19,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E20,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E21,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E22,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E23,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+16,17,s01-E24,return,0,,Open one marked packet. Revise in the matching seven-minute group block.
+17,18,s01-X17a,warm-up,5,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17b,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17c,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17d,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17e,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17f,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17g,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17h,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17i,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17j,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17k,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.
+17,18,s01-X17l,warm-up,0,,Return all three attempts together. Rebuild a signed distance and check the divisor.

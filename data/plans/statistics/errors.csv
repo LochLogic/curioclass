@@ -1,0 +1,13 @@
+stretch,letter,error,shows,source,example,day,if_many
+1,A,Uses all records for a within-group share,Loses the condition,from memory (met on day 3),5/36 instead of 5/12 among round tags.,3,Mask excluded rows and rebuild the share.
+1,B,Uses a subgroup for a joint share,Confuses the cell with its reference group,from memory (met on day 3),5/12 instead of 5/36 for red and round among all tags.,3,Uncover both margins and trace the grand total.
+1,C,Averages rates equally,Ignores unequal weights,from memory (met on day 4),Equal average of 3/4 and 1/16 gives 40.625% instead of 4/20.,4,Combine marked strips before dividing.
+1,D,Skips empty intervals,Compresses distances,from memory (met on day 5),"For 13 and 37, draw one mark in the teens, leave the twenties empty and draw one mark in the thirties. Joining the occupied bins hides the gap.",5,Number every edge and restore empty intervals.
+1,E,Ends a whisker at a fence,Treats a boundary as observed,from memory (met on day 7),"With quartiles 14 and 18 and final values 22 and 33, stop at 22, not 24.",7,Circle the last eligible observation.
+1,F,Uses sample deviation for a whole population,Chooses the wrong divisor,from memory (met on day 6),"For 1 and 5, dividing by one yields 2.83 instead of 2.",6,Count every squared distance and check the divisor.
+1,G,Uses a pulled mean for a typical case,Misses sensitivity to extremes,from memory (met on day 7),"For 3, 4, 5, 6, 92 the mean 22 misses the cluster around 5.",7,Move the extreme and track middle ranks.
+1,H,Omits ties in an inclusive rank,Counts strictly lower values,from memory (met on day 10),"Zero instead of 2/3 for 2 in 2, 2, 5.",10,Bracket all ties.
+1,I,Adds a shift to the spread,Treats distances like positions,from memory (met on day 11),Adding 8 to a deviation of 2 gives 10.,11,Slide a fixed interval.
+1,J,Accepts symmetry alone,Ignores multiple peaks,from memory (met on day 14),"Accepting 2, 8, 1, 8, 2 on symmetry.",14,Locate peaks and compare with the center.
+1,K,Reports the opposite tail,Reads the cumulative entry directly,from memory (met on day 13),Above z = 0.5 use 0.3085 instead of 0.6915.,13,Shade the named side before lookup.
+1,L,Reports z in raw units,Stops before rescaling,from memory (met on day 13),"At mean 30 and deviation 7, z = 2 represents 44 units.",13,Walk labeled steps from the mean.

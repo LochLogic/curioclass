@@ -1,0 +1,10 @@
+code,part,verb,text,stretch,unit
+CUR-ST.1,1a,classify,Classify fields and summarize counts and shares using tables and bars.,1,1.1
+CUR-ST.1,1b,compare,Compare conditional distributions separately and pooled using weights.,1,1.1
+CUR-ST.2,2a,display,"Display quantitative observations with dots, stems and intervals.",1,1.2
+CUR-ST.2,2b,calculate,Calculate center and spread and construct modified box plots.,1,1.2
+CUR-ST.2,2c,compare,Compare distributions and justify summary choices.,1,1.2
+CUR-ST.3,3a,rank,Rank inclusively and compare standardized positions.,1,1.3
+CUR-ST.3,3b,describe,Describe translation and scaling of distributions.,1,1.3
+CUR-ST.3,3c,check,Check a normal fit against plotted evidence.,1,1.3
+CUR-ST.3,3d,estimate,Estimate and interpret normal areas and recover cutoffs.,1,1.3

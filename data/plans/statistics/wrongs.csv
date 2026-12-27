@@ -1,0 +1,51 @@
+item_id,shown,compute,value,error,note
+s01-R2,12/15,F(12;15),12/15,B,Confuses the cell with its reference group
+s01-R3,18/15,F(18;15),18/15,B,Confuses the cell with its reference group
+s01-R4,12/30,F(12;30),12/30,A,Loses the condition
+s01-X1,3/8,F(3;8),3/8,A,Loses the condition
+s01-X2,13/75,F(13;75),13/75,A,Loses the condition
+s01-X3,6/20 joint,F(6;20),6/20,B,Confuses the cell with its reference group
+s01-X3,6/50 conditional,F(6;50),6/50,A,Loses the condition
+s01-X4,55% pine,(90+20)/2,55,C,Ignores unequal weights
+s01-X5,Adjacent bars of 4 and 1.,,,D,Compresses distances
+s01-X6,"Short deviation √(20/3), about 2.58.",,,F,Chooses the wrong divisor
+s01-X7,Whisker to 39,36+3,39,E,Treats a boundary as observed
+s01-X7,Use the mean because it follows the delay.,,,G,Misses sensitivity to extremes
+s01-X8,Sample deviation 15.60.,,,F,Chooses the wrong divisor
+s01-X8,Tip at 44,51.5-7.5,44,E,Treats a boundary as observed
+s01-X9,The second mean is typical because it includes 68.,,,G,Misses sensitivity to extremes
+s01-X10,2/6,F(2;6),2/6,H,Counts strictly lower values
+s01-X11,−1 mm,6-7,-1,I,Treats distances like positions
+s01-X12,97.5% left,100-2.5,97.5,K,Reads the cumulative entry directly
+s01-X13,0.9332 above,,,K,Reads the cumulative entry directly
+s01-X13,−0.84 newtons,,,L,Stops before rescaling
+s01-X14,Ash fits because it is symmetric.,,,J,Ignores multiple peaks
+s01-X15,40%,100*2/5,40,H,Counts strictly lower values
+s01-X15,1.28 mm,,,L,Stops before rescaling
+s01-E2,60% for long car,100*60/100,60,B,Confuses the cell with its reference group
+s01-E5,60%,100*60/100,60,B,Confuses the cell with its reference group
+s01-E6,56% long among A car trips,100*56/100,56,A,Loses the condition
+s01-E6,45% pooled long car,(70+20)/2,45,C,Ignores unequal weights
+s01-E7,Give each state half the weight.,,,C,Ignores unequal weights
+s01-E9,Jump from stem 2 to 4.,,,D,Compresses distances
+s01-E10,Place the occupied bars together.,,,D,Compresses distances
+s01-E11,8.98 seconds,,,F,Chooses the wrong divisor
+s01-E12,Whisker to 28.25,24.5+1.5*2.5,28.25,E,Treats a boundary as observed
+s01-E14,Use the mean for typical P because it follows the delay.,,,G,Misses sensitivity to extremes
+s01-E15,37.5%,100*3/8,37.5,H,Counts strictly lower values
+s01-E17,25 mL spread,10+15,25,I,Treats distances like positions
+s01-E20,Accept S by symmetry alone.,,,J,Ignores multiple peaks
+s01-E22,0.8944 above,,,K,Reads the cumulative entry directly
+s01-E23,1.96 mL,,,L,Stops before rescaling
+s01-X17a,8/42,F(8;42),8/42,A,Loses the condition
+s01-X17b,8/17,F(8;17),8/17,B,Confuses the cell with its reference group
+s01-X17c,50%,(70+30)/2,50,C,Ignores unequal weights
+s01-X17d,Omit the 70s.,,,D,Compresses distances
+s01-X17e,52,46+6,52,E,Treats a boundary as observed
+s01-X17f,√18,,,F,Chooses the wrong divisor
+s01-X17g,Mean 21 because it follows 73.,,,G,Misses sensitivity to extremes
+s01-X17h,25%,100/4,25,H,Counts strictly lower values
+s01-X17i,13 cm,9+4,13,I,Treats distances like positions
+s01-X17j,Accept by symmetry alone.,,,J,Ignores multiple peaks
+s01-X17k,0.8413,,,K,Reads the cumulative entry directly
+s01-X17l,0.67 cm,,,L,Stops before rescaling
