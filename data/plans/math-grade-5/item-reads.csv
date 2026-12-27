@@ -332,6 +332,40 @@ s09-X134i,886d64407d573a98,69fac2092680d310,math-grade-5-u09-20261226-1,2026-12-
 s09-X134j,856feeebbc603d10,65104481f4d26f91,math-grade-5-u09-20261226-1,2026-12-26,courses/math-grade-5/u09-4/menu.md=be3b0c44298fc1c14.8714e494ad5536ba
 s09-X134k,bf646fc26f0bd099,a8524cef1cb437cc,math-grade-5-u09-20261226-1,2026-12-26,courses/math-grade-5/u09-4/menu.md=be3b0c44298fc1c14.d71a5a55af29944e
 s09-X134l,e1d26f69a91da20a,c49b03034d271826,math-grade-5-u09-20261226-1,2026-12-26,courses/math-grade-5/u09-4/menu.md=be3b0c44298fc1c14.e92ddf206daa997f
+s10-C1a,2a8594c4cc0b10da,e9e61d48e6b8ff8c,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/axes.md=be3b0c44298fc1c14.6185b4ffa3513184
+s10-C1b,5488fe42fe2b3d05,6ff7fe0d1c18b4da,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/axes.md=be3b0c44298fc1c14.246abb9a48956a79
+s10-C2b,75180de39b012d78,55a5f2accf3454cd,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/cart.md=be3b0c44298fc1c14.78caab00b513fb85
+s10-H1Qa,b81da056c1838768,96bbad5a6ef912f6,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-2/links.md=be3b0c44298fc1c14.ff8f7ebdc646038d
+s10-H1Qb,b9ae9b73b29cc18c,74bf753140404a19,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-2/links.md=be3b0c44298fc1c14.ff7600b38cac7760
+s10-H1Ta,86a3f33a8694dd62,7d353b6e5acdcdf2,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-3/triangles.md=be3b0c44298fc1c14.c2a57169794d7b6e
+s10-H1Tb,218138b563283335,4107797c65e64db4,math-grade-5-u10-20261227-2,2026-12-27,courses/math-grade-5/u10-3/triangles.md=be3b0c44298fc1c14.8955f0a9a5e6db94
+s10-M1,fa4fcf15965167c4,ae3a1795f00ca02c,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-2/products.md=be3b0c44298fc1c14.364e3a786fe15f03
+s10-X135,8f3f555b317b3bab,b0567ca56abd652f,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-1/dots.md=be3b0c44298fc1c14.f830834d2512f7c4
+s10-X136,60e5e2dc224c8781,080095366681180d,math-grade-5-u10-20261227-1,2026-12-27,
+s10-X137,f5c2ef98c439cef9,63c4dca30f7d6113,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-1/aligned.md=be3b0c44298fc1c14.fd97346faa00e52e
+s10-X138,3def32b5b35c1394,586b441d28502439,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-2/sort.md=be3b0c44298fc1c14.7e8df8cc6f2d0968
+s10-X139,d15a43399dbad19e,9d8493a50e9d8924,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-2/v.md=be3b0c44298fc1c14.662927c454dbf133
+s10-X140,5a0867b2bac5d13a,49f589c18280da83,math-grade-5-u10-20261227-1,2026-12-27,
+s10-X141,89be28455b8b8c53,3f84785f1a11e8ac,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-2/w.md=be3b0c44298fc1c14.711ccf0a65714328
+s10-X142,3b1715c953f428e2,f7b4c54145d6cfc6,math-grade-5-u10-20261227-1,2026-12-27,
+s10-X143,42a568b4fd16701a,809e49a3c346c835,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-3/table.md=be3b0c44298fc1c14.647ef97eb2d2b6c5
+s10-X144,dce6a63c7fd8b268,46a5f3c0113b573c,math-grade-5-u10-20261227-1,2026-12-27,
+s10-X145,a84eec4a76f4eace,322c6285060d5cc1,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-3/strips.md=be3b0c44298fc1c14.6ba85c432290bbec
+s10-X146,a074b0c7e7d1f999,ae1e39fb05bf07e5,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/tank.md=be3b0c44298fc1c14.e8a522c49f4800c7
+s10-X147,1fa98f29d0c4ad5b,4ef0f06f45d98f6a,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/rectangle.md=be3b0c44298fc1c14.2791e7334684261a
+s10-X149a,d9a72805d14fe5ab,d3abf1f25f4bc39e,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.a9b3e5a416208265
+s10-X149b,d5f70834510f5eb6,f79c91f24dfc74d9,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.367d51c74d53c859
+s10-X149c,a77c3e9863955cdb,61e0eff07f0e7c5c,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.3a24d9487dd6c608
+s10-X149d,fcab1651d1fbaf08,436bdff695de91f0,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/crossing.md=be3b0c44298fc1c14.c5e1f26ee127ac0e; courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.25386294d8a10760
+s10-X149e,ec75b876199211c2,c3c2d2e2ba1c5ad8,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.49f84d42d448f149
+s10-X149f,932131160d7b4d9d,b12ec35311e9460f,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.f7706efe4533c2f2
+s10-X149g,deb856f577ce1239,ec8430c82a4dea46,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.a59cb7d3c3c95988
+s10-X149h,eed8175843bb4b49,81c4d67dc221e4eb,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.726e374c669accb6
+s10-X149i,5e81e36873881496,883623b6a1a5875c,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.64f4e1b6e7aeb8ee
+s10-X149j,f312e7c83d046a00,6325dd783f8c6012,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.5b73b4541cdebb03
+s10-X149k,a89dfe890c1c6da0,85412d5b7e9563f2,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.302ee7bd0c225641
+s10-X149l,318d3f7918bffe43,5683d1a18825396c,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.ac33106e440c2cb6
+s10-X149m,ffe832f8e6e71926,865f9db58bc8c087,math-grade-5-u10-20261227-1,2026-12-27,courses/math-grade-5/u10-4/menu.md=be3b0c44298fc1c14.c15aa56079fee849
 sC-E108a,1d11c8ad4aefc84d,ce2f182b27221bb5,math-grade-5-uc-20261224-3,2026-12-24,courses/math-grade-5/u07-3/course-check-two-a-large.md=be3b0c44298fc1c14.10ea4d5db42ab9e6; courses/math-grade-5/u07-3/course-check-two-a.md=be3b0c44298fc1c14.7f086b8754b2850e
 sC-E108b,9ae38bd167ba7050,a18b5e0de43ede88,math-grade-5-uc-20261224-1,2026-12-24,courses/math-grade-5/u07-3/course-check-two-a-large.md=be3b0c44298fc1c14.b1f67cf6392c77a0; courses/math-grade-5/u07-3/course-check-two-a.md=be3b0c44298fc1c14.45eb2c5e461eeef7
 sC-E108c,a914fa76a779fa0f,f8098fcbc98e85d2,math-grade-5-uc-20261224-3,2026-12-24,courses/math-grade-5/u07-3/course-check-two-a-large.md=be3b0c44298fc1c14.3a76424cda82a2eb; courses/math-grade-5/u07-3/course-check-two-a.md=be3b0c44298fc1c14.43603236b426d8e7
