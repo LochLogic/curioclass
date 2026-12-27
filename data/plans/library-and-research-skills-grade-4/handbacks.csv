@@ -1,0 +1,31 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,own,5,A,Revise the question and guess during the focus sequence.
+1,2,s01-P1-1 s01-P1-2 s01-P1-3,own,1,,Reopen the web and trace one corrected arrow during the focus sequence.
+2,3,s01-X2,own,5,E,Trace the need to what a route gives.
+2,3,s01-P2-1 s01-P2-2 s01-P2-3 s01-P2-4,Together,1,,Reopen the corrected search sheet and point to the fur index trail.
+3,4,s01-X3,own,5,E,Underline evidence at opening. Coach fit while tracing.
+3,4,s01-P3-1 s01-P3-2 s01-P3-3,own,1,,Reopen the locator slip and trace a title to its detail before following the new routes.
+4,5,s01-X4,Set-up,1,L,Circle the action before closing the notebook.
+4,5,s01-P4-1 s01-P4-2 s01-P4-3,Set-up,0,,"Return notebook with X4. Circle the chosen action on the work in the same minute, then put it away."
+5,6,s01-E1,repair,5,A,One packet. Revise the first flagged line beside the original.
+5,6,s01-E2,repair,0,B,One packet. Revise the first flagged line beside the original.
+5,6,s01-E3,repair,0,C,One packet. Revise the first flagged line beside the original.
+5,6,s01-E4,repair,0,D,One packet. Revise the first flagged line beside the original.
+5,6,s01-E5,repair,0,D,One packet. Revise the first flagged line beside the original.
+5,6,s01-E6,repair,0,E,One packet. Revise the first flagged line beside the original.
+5,6,s01-E7,repair,0,D,One packet. Revise the first flagged line beside the original.
+5,6,s01-E8,repair,0,I,One packet. Revise the first flagged line beside the original.
+5,6,s01-E9,repair,0,F,One packet. Revise the first flagged line beside the original.
+5,6,s01-E10,repair,0,G,One packet. Revise the first flagged line beside the original.
+5,6,s01-E11,repair,0,H,One packet. Revise the first flagged line beside the original.
+6,7,s01-X6a,Warm-up,1,A,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6b,Warm-up,0,B,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6c,Warm-up,0,C,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6d,Warm-up,0,D,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6e,Warm-up,0,D,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6f,Warm-up,0,E,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6g,Warm-up,0,D,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6h,Warm-up,0,I,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6i,Warm-up,0,F,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6j,Warm-up,0,I,One assigned retry. Act on the private cue in the folder.
+6,7,s01-X6k,Warm-up,0,H,One assigned retry. Act on the private cue in the folder.

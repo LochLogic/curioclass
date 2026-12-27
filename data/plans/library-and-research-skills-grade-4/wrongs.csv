@@ -1,0 +1,46 @@
+item_id,shown,compute,value,error,note
+s01-X1,What about playground shade? I bet there is some.,,,A,"A question about a smaller feature, place or time with a possible answer. Accept the focus inside the question or separately."
+s01-X1,Slide shade. How high is the swing? Six feet.,,,B,"A question about a smaller feature, place or time with a possible answer. Accept the focus inside the question or separately."
+s01-X1,Is the ladder shaded at recess? Is it?,,,C,"A question about a smaller feature, place or time with a possible answer. Accept the focus inside the question or separately."
+s01-X2,A catalog for a book only about shell colors.,,,E,Any named route with a concrete way to compare activity under both conditions. Credit a catalog locating a suitable book.
+s01-X2,The encyclopedia helps me.,,,H,Any named route with a concrete way to compare activity under both conditions. Credit a catalog locating a suitable book.
+s01-X3,A seed list tells what grows there.,,,E,Accept any source with an explanation of how to compare shade across beds just before lunch. Accept a stated time identified as just before lunch.
+s01-X3,The photos would help.,,,H,Accept any source with an explanation of how to compare shade across beds just before lunch. Accept a stated time identified as just before lunch.
+s01-X4,I will try harder.,,,L,A specific action for the next inquiry. Accept a change to any step. The private rating and strength are unscored.
+s01-E1,Desert-night cooling.,,,A,Any smaller focus the foldout addresses.
+s01-E2,How much did bare ground cool? Which seeds need rain?,,,B,Two or three distinct questions about the chosen part that the pages can address. Follow the child’s focus throughout. Charge a prior error once.
+s01-E3,How much did it cool?,,,C,A possible answer linked by position or words to one question. Accuracy of the guess does not count.
+s01-E4,The overview tells the exact midnight reading.,,,D,Any accurate detail from the overview.
+s01-E5,I still need to know if dry deserts can lose heat after sunset.,,,D,"Identify missing information for every own question. Allow question references. If already answered, accept saying so."
+s01-E6,First Desert Plants for readings. Next Desert nights for the reason.,,,E,"Suitable sources in timed order. Accept relative times, other workable orders and repeated use of one useful passage. Judge fit with the next line once."
+s01-E7,"Use both to see if deserts can lose heat, already given.",,,D,Link every step to a needed detail. Credit a clear purpose even if source fit already missed.
+s01-E8,How much did it cool? Then which plants grow here?,,,I,One own question with stable relevant terms across tries. Accept either printed label where it works or equivalent terms that reach the entries.
+s01-E9,"Results page, Bare Ground After Sunset field sheet and Two Nights, One Site card.",,,F,Two different starting kinds with titles and traceable locations. Accept two clear references to the same entry where appropriate. Follow the child’s question.
+s01-E9,Catalog and results page. Found something.,,,G,Two different starting kinds with titles and traceable locations. Accept two clear references to the same entry where appropriate. Follow the child’s question.
+s01-E10,Both had something.,,,G,One supported relevant finding per route. Credit facts to destinations. Both full comparisons and the book and entry give clear 32 to 18 and cloudy 32 to 24 degrees Celsius. The field sheet gives only clear readings. Accept differences of 14 and 8 respectively. Do not penalize a route slip twice.
+s01-E11,They were both helpful.,,,H,"State a concrete job for each route. Accept other supported uses, even similar jobs."
+s01-X6a,The wheel tests.,,,A,"Accept blades, starts, duration, stands or another narrower test feature."
+s01-X6b,Which blades started first? Which stand was taller?,,,B,Two questions about the selected feature. Accept stand height and what each held. Follow own focus even after a miss.
+s01-X6c,Which started first?,,,C,Any prediction that answers one own question.
+s01-X6d,The introduction gives the winner.,,,D,Any stated feature of the tests.
+s01-X6e,Whether there were different blades.,,,D,Both start order and duration comparison.
+s01-X6f,"First Stand Sizes, then Wheel Film.",,,E,A timed sequence using the table or film or both. Accept first and next. Judge fit once.
+s01-X6g,Only whether blades differed.,,,D,Assign both outcomes across steps. Follow own order without double penalty.
+s01-X6h,"Wheel blades, then stand size for height.",,,I,One relevant phrase used throughout. Accept matching variants.
+s01-X6i,"Catalog twice, Blade Trials page 7 twice.",,,F,Both routes with traceable destinations.
+s01-X6i,Found two things.,,,G,Both routes with traceable destinations.
+s01-X6j,Both show curved blades starting first.,,,I,Both show straight blades turning longer. Credit each supported finding even after a route error.
+s01-X6k,Both were good.,,,H,"Name a useful job for each, allowing equivalent supported descriptions."
+s01-P1-1,It stays there all winter.,,,D,Accept a wonder. A photograph cannot settle a whole winter route.
+s01-P1-2,How does fur help?,,,E,Point to the location question.
+s01-P1-3,Picture alone for warmth.,,,E,Both paths fit. Accept either justified order.
+s01-P2-1,"river otter food, meals",,,I,Keep animal and activity. Accept a search alternative close in meaning.
+s01-P2-2,"Close it and tell an adult, then enter my school.",,,J,"Close or cover it, tell an adult and keep the school private with a reason."
+s01-P2-3,Page 2.,,,K,Follow the index to the detail.
+s01-P2-4,Three hits.,,,G,Book and entry explain protection. Drawing locates fur.
+s01-P3-1,How deep is it? What lives there? What color is the moon?,,,B,Three researchable questions. Mark one requiring multiple records.
+s01-P3-2,Where could it rest? My guess is where.,,,C,Fit each shared focus and predict one answer per web.
+s01-P3-3,Stop at page 2.,,,K,"Follow all three labels. Locate the chapter, index, meaning and detail."
+s01-P4-1,Check titles alone for warmth.,,,E,"Use a focused web with two questions, prediction and ordered source jobs. Accept a parallel host inquiry."
+s01-P4-2,Both look nice.,,,H,"Judge both by maker, purpose and support for the question."
+s01-P4-3,I found it in a book.,,,G,Credit a traceable line after two logged tries.
