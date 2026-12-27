@@ -664,3 +664,29 @@ s14-P73-7,Gives up after one request.,,,A,Use the same four observations as for 
 s14-P74-1,Faces the answer toward a neighbor.,,,x,Shield the work without showing any answers.
 s14-P74-2,Asks once and gives up.,,,A,Use the same four observations as for Pat. Show the repeat after the first response.
 s14-P74-3,Gives up after asking once.,,,x,"Match the selected step to the changed scene. For a continuing splash, repeat stop if the first limit was ignored. Accept direct help for safety."
+s15-X75a,You have to dance.,,,A,Offer a genuine choice by words or gesture.
+s15-X75b,Run across with us.,,,x,Offer a way to take part from one place.
+s15-X75c,That was awful.,,,x,"Encourage the attempt, including a kind gesture."
+s15-X75d,The path is yellow.,,,E,Connect the proposed part to a chance to move. Judge the link separately from fit in b.
+s15-X76a,Just think about moving.,,,x,Choose an accessible school movement.
+s15-X76b,Someday.,,,x,Identify either actual cleanup signal.
+s15-X76c,My coach at another school.,,,F,Any helper present and available then.
+s15-X76d,Only announces a future plan and declines the opportunity.,,,B,Observe an actual accessible attempt at the chosen cue. Date it. Leave unseen open for retry.
+s15-X76e,Ticks for a future plan.,,,B,Mark today after an actual attempt. Leave open without a try and offer another opportunity. Judge sequence separately from cue accuracy.
+s15-X76f,The cup is shiny.,,,E,Link the pause to another chance for activity.
+s15-X76f,Indoor movement never counts.,,,D,Link the pause to another chance for activity.
+s15-X77a,Describes only Noor's story.,,,x,Identify support consistent with school marks or report no start. Ask privately about gaps.
+s15-X77b,Names only a favorite color.,,,x,Describe a difficulty or report none. A blank by itself explains nothing.
+s15-X77c,I missed once so I quit.,,,C,Choose a feasible adjustment or keep a useful step in light of the account.
+s15-X77d,I like the color.,,,E,Connect the proposed step to an opening for activity. Accept a clarified proposal.
+s15-E1a,You must join.,,,A,Give Imani a choice to join.
+s15-E1b,Put the game away.,,,x,Supply a workable rhythm role.
+s15-E1c,Never try again.,,,x,Encourage the try by words or gesture.
+s15-E2a,Points only to an unrelated classroom decoration.,,,x,Identify the actual school movement plan by pointing or representation. Accept a revised goal.
+s15-E2b,I only planned to try.,,,B,"Match a specific action to a dated teacher observation, including an earlier try. Resolve differences privately. Leave unseen open. No date recitation required."
+s15-E3a,Only describes the playground game.,,,x,Use the updated record to identify what worked or never started. Accept uneven results.
+s15-E3b,Only names a favorite game.,,,x,Accept an obstacle or no difficulty consistent with the account across both weeks.
+s15-E3c,I missed once so I quit.,,,C,"Fit a possible next attempt to the account, including keeping a helpful change."
+s15-E4,Only outdoor play counts.,,,D,Any short feasible indoor movement between lessons.
+s15-E5a,No time selected.,,,x,Record either time for context only. Clarify an ambiguous selection privately. No independent score.
+s15-E5b,The crayon is blue.,,,E,Credit the reason alone for connecting either selected time to a chance to move. Accept the time embedded in the explanation.

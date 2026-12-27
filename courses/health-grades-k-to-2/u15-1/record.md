@@ -1,0 +1,70 @@
+---
+piece: record
+course: health-grades-k-to-2
+unit: 15.1
+stretch: 15
+version: draft 1
+credit: ours
+---
+
+# Private record
+
+Copy five sets. Keep rows in the same order. Enter day and form under Heard today for six children each lesson. For each step use shown, shown with help or not yet seen. Leave unseen actions blank. Access alone is independent. Mark help only after a successful prompted retry. Keep partial evidence in words.
+
+| Name | Heard today | 75a | b | c | d | First gap |
+|---|---|---|---|---|---|---|
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+
+| Name | 76a | b | c | d | e | f | Helper retry |
+|---|---|---|---|---|---|---|---|
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+
+| Name | 77a | b | c | d | Feedback | Revision |
+|---|---|---|---|---|---|---|
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+
+Observe six daily in each school week. Allow 90 seconds to set up and collect plus six turns of 45 seconds. Date what you see. Add rows for later tries. Offer unseen children a private retry before 78.
+
+| Name | Date | Cue | Action seen | Mark after | Retry date and action |
+|---|---|---|---|---|---|
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+
+| Name | 1a | 1b | 1c | 2a | 2b telling | Date matched |
+|---|---|---|---|---|---|---|
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |
+
+| Name | 3a | 3b | 3c | 4 | 5a choice only | 5b | 84 retry |
+|---|---|---|---|---|---|---|---|
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+|      |      |      |      |      |      |      |      |
+
+Give pictured feedback on 77 and return in the next school routine for revision. On 78 compare telling with observation privately. Count no ticks toward a grade. Allow an hour for 30 records. Carry action evidence to 83. Return covered work on 84.
