@@ -8,7 +8,7 @@ teacher_note: Hold separately until the exit ticket. Read credits aloud. Collect
 ---
 # Workshop clues
 
-Two descriptions of Shang bronze work, based on the British Museum teaching guide.
+Two descriptions of Shang bronze work, based on an Asian Art Museum teaching guide.
 
 A decorated bronze container served in ceremonies for high-ranking families.
 
