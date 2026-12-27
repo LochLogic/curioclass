@@ -33,6 +33,6 @@ Read length as relative energy only.
 | Break reactant bonds | ▮▮▮ |
 | Form product bonds | ▮▮▮▮▮ |
 
-Sort these claims into cost or release. Separate a joined pair. Make a new join. Break a food bond. Form bonds in carbon dioxide.
+Sort these claims into cost or release. A hydrogen pair splits. Two loose chlorine atoms join. A loose hydrogen atom joins a nitrogen atom. An ammonia molecule loses a hydrogen atom.
 
 Difference after costs __________  Destinations __________

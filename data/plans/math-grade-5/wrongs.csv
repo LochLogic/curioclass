@@ -1459,7 +1459,7 @@ s10-C1a,The zeros lie at different places.,,,B,Places the axes' zeros at differe
 s10-C1a,The gaps for ones vary.,,,C,Uses unequal gaps for equal numerical intervals on one axis.
 s10-C1a,Shade a cell for A.,,,D,Marks a grid cell instead of an intersection.
 s10-C1a,B cannot exist because x is zero.,,,E,Rejects an axis point because a coordinate is zero.
-s10-C1b,"D is (14,13).",,,A,Reverses the two coordinates.
+s10-C1b,"D is (6,4).",,,A,Reverses the two coordinates.
 s10-C2a,"Plot (4,1), (12,3), (20,5).",,,A,Reverses the two coordinates.
 s10-C2b,Twelve minutes and three meters.,,,A,Reverses the two coordinates.
 s10-C2b,Twelve meters alone.,,,K,Interprets a contextual point without identifying both quantities.
@@ -1550,3 +1550,34 @@ s10-P145-3,"Plot (12,6).",,,A,Reverses the two coordinates.
 s10-P145-4,Pair 16 with 29.,,,I,Pairs terms from different table positions.
 s10-P145-5,"Mark 1, 4 and 7 at uneven intervals on x.",,,C,Uses unequal gaps for equal numerical intervals on one axis.
 s10-P145-6,The second is always four more.,,,M,Assumes a constant difference between patterns from the first pair alone.
+s10-P146-1,0.952 is greater because it has more places.,,,x,Check the marked step with the student.
+s10-P146-2,After 16 minutes it measures eight centimeters.,,,A,Reverses the two coordinates.
+s10-P146-2,It measures 16 centimeters.,,,K,Interprets a contextual point without identifying both quantities.
+s10-P146-3,"Mark (14,16).",,,A,Reverses the two coordinates.
+s10-P146-3,Use a wider interval for the second eight minutes.,,,C,Uses unequal gaps for equal numerical intervals on one axis.
+s10-P146-4,Match 24 minutes with 15 centimeters.,,,I,Pairs terms from different table positions.
+s10-P146-4,Label the last dot only with 15 centimeters.,,,K,Interprets a contextual point without identifying both quantities.
+s10-P146-5,It grew two centimeters.,,,K,Interprets a contextual point without identifying both quantities.
+s10-P146-6,It got shorter.,,,K,Interprets a contextual point without identifying both quantities.
+s10-P146-7,Both gaps are six.,,,M,Assumes a constant difference between patterns from the first pair alone.
+s10-P146-7,"Read the first row as (2,16).",,,I,Pairs terms from different table positions.
+s10-P147-1,84 units from subtracting seven.,,,x,Check the marked step with the student.
+s10-P147-2,"Plot (5,9).",,,A,Reverses the two coordinates.
+s10-P147-2,The perimeter is 45 units.,,,x,Check the marked step with the student.
+s10-P147-3,Use 18 units for the width.,,,x,Check the marked step with the student.
+s10-P147-3,"Plot (4,10).",,,A,Reverses the two coordinates.
+s10-P147-4,"Plot (8,5) and (10,4).",,,A,Reverses the two coordinates.
+s10-P147-5,Each dot shows just one side.,,,K,Interprets a contextual point without identifying both quantities.
+s10-P147-6,Trace width to the horizontal length axis.,,,A,Reverses the two coordinates.
+s10-P149-1,They are equal because the hundredths match.,,,x,Check the marked step with the student.
+s10-P149-2,Shade the cell above the crossing.,,,D,Marks a grid cell instead of an intersection.
+s10-P149-2,"Mark (6,10).",,,A,Reverses the two coordinates.
+s10-P149-3,All parallelograms are rectangles because rectangles are parallelograms.,,,F,Reverses category inclusion.
+s10-P149-4,Mark two equal sides.,,,x,Check the marked step with the student.
+s10-P149-5,The lead stays 16.,,,M,Assumes a constant difference between patterns from the first pair alone.
+s10-P149-5,Pair 16 and 44.,,,I,Pairs terms from different table positions.
+s10-P149-5,Begin with 22 and 44.,,,J,Omits a supplied starting term.
+s10-P149-6,Label only the 27 centimeters.,,,K,Interprets a contextual point without identifying both quantities.
+s10-P149-7,The row represents 314.,,,L,Leaves the tens partial product in the ones position.
+s10-P149-8,Every trapezoid is a parallelogram since every parallelogram is a trapezoid.,,,F,Reverses category inclusion.
+s10-P149-9,The row is 832.,,,L,Leaves the tens partial product in the ones position.

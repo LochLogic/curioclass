@@ -22,7 +22,7 @@ Invented for practice.
 
 ## Lantern Score
 
-The game counts lantern points and lets the player see the points earned.
+The player lights lanterns.
 
 | Block | Words |
 |---|---|

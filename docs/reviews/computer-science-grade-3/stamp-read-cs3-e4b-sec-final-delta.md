@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+One direction in the day 20 score item is a word shorter to meet the grade 3 sentence limit, and a fresh blind reader passed it. Nothing else changed.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:computer-science-grade-3:3.1": {"docs/courses/computer-science-grade-3/u03-1.md": "56ae901a2a6e5054", "courses/computer-science-grade-3/u03-1/blocks.md": "91f21904cd4274da", "courses/computer-science-grade-3/u03-1/cone.md": "bdabf9f95fc1eb42", "courses/computer-science-grade-3/u03-1/family.md": "111b438f3fd65fa6", "courses/computer-science-grade-3/u03-1/faults.md": "200e62168c63588c", "courses/computer-science-grade-3/u03-1/mat.md": "13a69c730960e5af", "courses/computer-science-grade-3/u03-1/motion.md": "dd04130301461cef", "courses/computer-science-grade-3/u03-1/opener.md": "f38b02e5fb4edfb1", "courses/computer-science-grade-3/u03-1/paths.md": "279b51dbbae45db9", "courses/computer-science-grade-3/u03-1/points.md": "1e692ce94de3e967", "courses/computer-science-grade-3/u03-1/programs.md": "22e2571e8f4da78a", "courses/computer-science-grade-3/u03-1/record.md": "1305a1387ae99c4b", "courses/computer-science-grade-3/u03-1/repair.md": "9f53d530d3d9a664", "courses/computer-science-grade-3/u03-1/review.md": "860d0fb194536545", "courses/computer-science-grade-3/u03-1/shuffle.md": "77ae0c050777257b", "courses/computer-science-grade-3/u03-1/trace.md": "b4f5aea05830c95f", "courses/computer-science-grade-3/u03-1/values.md": "efbdabbb72ad2c23"}} -->

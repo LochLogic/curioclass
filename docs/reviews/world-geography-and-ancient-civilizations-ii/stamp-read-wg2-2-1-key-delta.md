@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+The day 12 and day 15 exit questions E12 and E15 now name every part that was already scored. The scored parts are unchanged. The evidence cards are unchanged.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-ii:2.1": {"docs/courses/world-geography-and-ancient-civilizations-ii/u02-1.md": "dd217d6210bee738", "courses/world-geography-and-ancient-civilizations-ii/u02-1/evidence-12.md": "d0196b008e9751be", "courses/world-geography-and-ancient-civilizations-ii/u02-1/evidence-13.md": "e728cf4d656aa717", "courses/world-geography-and-ancient-civilizations-ii/u02-1/evidence-14.md": "1f12f959252321fb", "courses/world-geography-and-ancient-civilizations-ii/u02-1/evidence-15.md": "d758f5ad8e425f57", "courses/world-geography-and-ancient-civilizations-ii/u02-1/family.md": "1742104fdc9013e0", "courses/world-geography-and-ancient-civilizations-ii/u02-1/opener.md": "386f810f5f0fa3f7", "courses/world-geography-and-ancient-civilizations-ii/u02-1/record.md": "11ba05a058eea5dc", "courses/world-geography-and-ancient-civilizations-ii/u02-1/sources-12.md": "11284dea970d2378", "courses/world-geography-and-ancient-civilizations-ii/u02-1/sources-13.md": "40aa940d52da2b8f", "courses/world-geography-and-ancient-civilizations-ii/u02-1/sources-14.md": "000731f5faef0396", "courses/world-geography-and-ancient-civilizations-ii/u02-1/sources-15.md": "f1e16675372d7448"}} -->

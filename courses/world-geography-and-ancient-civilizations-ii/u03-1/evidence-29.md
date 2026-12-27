@@ -15,4 +15,4 @@ Japan • 2026 classroom models. Dots represent equal groups of residents in equ
 | Mild, rainy coastal plain. Harbor, little farmland. | Colder winters. Forested slopes. |
 | ••••• ••••• | •　　　• |
 
-Port guide, Japan Meteorological Agency and Hokkaido forest office.
+Original Curio Class models and summaries. Copyrighted references include Japan’s transport ministry port guide, Japan Meteorological Agency climate normals and Hokkaido Regional Forest Office account.

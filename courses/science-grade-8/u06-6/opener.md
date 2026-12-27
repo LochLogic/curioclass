@@ -11,7 +11,7 @@ credit: ours
 
 Return only the embryo draft with its comment. Close it after fifteen minutes. Keep all other papers away until the transfer record is collected. Allow five minutes each for plants and anatomy and fifteen for the stream. Spend the last ten locating three dated products. Links carry no points. Keep incomplete products open for supervised completion with the original time and feedback.
 
-Choose one priority letter per student. Return private notes before group work. Visit up to four groups for five minutes each. Combine numerical and reproduction needs at one table with separate panels. Each student tries one changed case alone. Reopen the question board for a supported conclusion and a real uncertainty. Return the stream score on day 160. Allow fifty later minutes to score both short transfers and the revised embryo work. Return those scores with the course record.
+Choose one priority letter per student. Return private notes before group work. Give Fossil pads to a student who missed nothing. Visit up to four groups for five minutes each. Combine numerical and reproduction needs at one table with separate panels. Each student tries one changed case alone. Reopen the question board for a supported conclusion and a real uncertainty. Return the stream score on day 160. Allow fifty later minutes to score both short transfers and the revised embryo work. Return those scores with the course record.
 
 ## Materials
 

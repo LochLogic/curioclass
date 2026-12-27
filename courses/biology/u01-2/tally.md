@@ -20,4 +20,10 @@ Leave your name off. Fold this sheet. Keep personal counts with you. Use one row
 | First | | | |
 | Repeat | | | |
 
-Keep the last two positions of the day 6 repeat folded away from graph work. On day 8 keep the final comparison private until the ticket.
+**Day 6 repeat only.** Leave the last two places in the table empty. Fill these boxes. For pulse, make one dot for each beat. For pores, draw a circle for each open pore and a dash for each closed pore. Write no total until the ticket.
+
+| Minute 2 or watered field | Minute 3 or drier field |
+|---|---|
+| | |
+
+Fold the boxes away from graph work. On day 8 keep the final comparison private until the ticket.
