@@ -1,0 +1,10 @@
+---
+piece: blank
+course: physical-education-grades-k-to-2
+unit: 16.1
+version: draft, not yet taught
+credit: ours
+---
+# Overhand
+
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="240" viewBox="0 0 510 240" role="img" aria-label="Face right. Dark green shows the throwing arm and opposite leg. The arm continues down across the front."><g stroke="#163950" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0)"><rect x="3" y="4" width="163" height="230" rx="7"/><circle cx="69" cy="43" r="17" fill="white"/><path d="M84 43h5 M68 61V125L39 184H54 M71 70L124 75" stroke="#163950" stroke-width="6"/><path d="M68 125L89 184H105" stroke="#00756a" stroke-width="9"/><path d="M66 70L33 78 28 41" stroke="#00756a" stroke-width="9"/><circle cx="28" cy="37" r="9" fill="#f7b748"/><path d="M150 49V112" stroke="#ab532a" stroke-width="6"/><text x="55" y="218" font-family="sans-serif" font-size="24" stroke="none" fill="#163950">Side</text></g><g transform="translate(170 0)"><rect x="3" y="4" width="163" height="230" rx="7"/><circle cx="69" cy="43" r="17" fill="white"/><path d="M84 43h5 M68 61V125L39 184H54 M71 70L124 75" stroke="#163950" stroke-width="6"/><path d="M68 125L119 184H136" stroke="#00756a" stroke-width="9"/><path d="M65 70L39 46 66 23" stroke="#00756a" stroke-width="9"/><circle cx="66" cy="20" r="9" fill="#f7b748"/><path d="M150 49V112" stroke="#ab532a" stroke-width="6"/><text x="7" y="218" font-family="sans-serif" font-size="24" stroke="none" fill="#163950">Opposite foot</text></g><g transform="translate(340 0)"><rect x="3" y="4" width="163" height="230" rx="7"/><circle cx="69" cy="43" r="17" fill="white"/><path d="M84 43h5 M68 61V125L39 184H54 M71 70L48 109" stroke="#163950" stroke-width="6"/><path d="M68 125L119 184H136" stroke="#00756a" stroke-width="9"/><path d="M65 70Q109 80 91 123" stroke="#00756a" stroke-width="9"/><circle cx="137" cy="34" r="9" fill="#f7b748"/><path d="M150 49V112" stroke="#ab532a" stroke-width="6"/><text x="4" y="218" font-family="sans-serif" font-size="24" stroke="none" fill="#163950">Follow through</text></g></g></svg>
