@@ -1,151 +1,151 @@
 course,where,day,kind,entry,note,stage,student_word
-statistics,u01-1,,term,statistical question,review of algebra-i u01-1 [statistical question]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
-statistics,u01-1,,term,population,review of algebra-i u01-1 [population]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
-statistics,u01-1,,term,sample,review of algebra-i u01-1 [sample]. planned only. Reconstruct the sampled records behind a state estimate.,planned,yes
-statistics,u01-1,,term,statistic,review of algebra-ii s07 [statistic]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
-statistics,u01-1,,term,data,review of math-grade-3 u07-1 [data]. Day 1. Rebuild the question from the covered state totals.,planned,yes
-statistics,u01-1,,term,observation,review of algebra-i u01-1 [observation]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
-statistics,u01-1,,term,categorical data,review of geometry u08-2 [categorical data]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
-statistics,u01-1,,term,numerical data,review of algebra-i u01-1 [numerical data]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
-statistics,u01-1,,term,population parameter,"Day 1. Name the target value, field and two possible kinds of field.",planned,yes
-statistics,u01-1,,term,statistical variable,"Day 1. Name the target value, field and two possible kinds of field.",planned,yes
-statistics,u01-1,,term,categorical variable,"Day 1. Name the target value, field and two possible kinds of field.",planned,yes
-statistics,u01-1,,term,quantitative variable,"Day 1. Name the target value, field and two possible kinds of field.",planned,yes
-statistics,u01-1,,term,frequency,review of algebra-i u01-1 [frequency]. planned only. Days 1 and 2. Connect tallies to counts and shares.,planned,yes
-statistics,u01-1,,term,relative frequency,review of geometry u08-1 [relative frequency]. planned only. Days 1 and 2. Connect tallies to counts and shares.,planned,yes
-statistics,u01-1,,term,frequency table,Days 1 and 2. Connect tallies to counts and shares.,planned,yes
-statistics,u01-1,,term,tally,review of math-grade-3 u01-1 [tally]. Days 1 and 2. Connect tallies to counts and shares.,planned,yes
-statistics,u01-1,,term,bar graph,review of math-grade-3 u01-1 [bar graph]. Days 1 and 2. Connect tallies to counts and shares.,planned,yes
-statistics,u01-1,,term,bar chart,Days 1 and 2. Connect tallies to counts and shares.,planned,yes
-statistics,u01-1,,term,two-way table,review of geometry u08-2 [two-way table]. planned only. Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,joint frequency,review of geometry u08-2 [joint frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,marginal frequency,review of geometry u08-2 [marginal frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,joint relative frequency,review of geometry u08-2 [joint relative frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,marginal relative frequency,review of geometry u08-2 [marginal relative frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,conditional relative frequency,review of geometry u08-2 [conditional relative frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,marginal distribution,Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,conditional distribution,Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,association,review of geometry u08-2 [association]. planned only. Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,segmented bar chart,Day 3. Recover a base from the marked table.,planned,yes
-statistics,u01-1,,term,pooling,Days 3 and 4. Combine like counts before calculating shares.,planned,yes
-statistics,u01-1,,term,group weight,Days 3 and 4. Combine like counts before calculating shares.,planned,yes
-statistics,u01-1,,model,two-way-table,review of geometry u08-2 [two-way-table]. planned only. Day 3. Mask rows and restore the corner total.,planned,
-statistics,u01-1,,model,segmented percent strip,Day 3. Tie boundaries to cumulative shares.,planned,
-statistics,u01-1,,routine,Name the whole,Days 1 to 4. Say who can enter the denominator.,planned,
-statistics,u01-1,,investigation,State weight swap,Day 4. Vary contributions while holding rates fixed.,planned,
-statistics,u01-1,,material,State commute sheet,Day 1. Use only dated state aggregates with uncertainty.,planned,
-statistics,u01-1,,case,State commute estimates,Practice only. Use dated aggregates or identified substitutes.,planned,
-statistics,u01-1,,case,Park visits by type,Practice only. Use dated aggregates or identified substitutes.,planned,
-statistics,u01-1,,case,Red round tags,Practice only. Use dated aggregates or identified substitutes.,planned,
-statistics,u01-1,,case,Unequal marked strips,Practice only. Use dated aggregates or identified substitutes.,planned,
-statistics,u01-1,,case,Pea and bean germination table,Reserved in printed order for readiness and daily evidence.,planned,
-statistics,u01-1,,case,Glazed tile finish codes,Reserved in printed order for readiness and daily evidence.,planned,
-statistics,u01-1,,case,Matte cover colors,Reserved in printed order for readiness and daily evidence.,planned,
-statistics,u01-1,,case,Reel tears by width,Reserved in printed order for readiness and daily evidence.,planned,
-statistics,u01-1,,case,Hot and cool kiln glazes,Reserved in printed order for readiness and daily evidence.,planned,
-statistics,u01-1,,case,Two fictional state mode and travel bands,Day 16 only. Unit item 1.,planned,
-statistics,u01-2,,term,data set,review of math-grade-5 u09-2 [data set]. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,distribution,review of algebra-i u01-1 [distribution]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,shape,review of algebra-i u01-2 [shape]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,dot plot,review of algebra-i u01-1 [dot plot]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,histogram,review of algebra-i u01-1 [histogram]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,bin,review of algebra-i u01-1 [bin]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,stemplot,Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,stem,Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,leaf,Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,tail,review of algebra-i u01-2 [tail]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,gap,review of algebra-i u01-2 [gap]. planned only. Rebuild from plotted observations.,planned,yes
-statistics,u01-2,,term,skewed,review of algebra-i u01-2 [skewed]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,symmetric,review of algebra-i u01-2 [symmetric]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,cluster,review of algebra-i u01-2 [cluster]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,range,review of algebra-i u01-1 [range]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,center,review of algebra-i u01-1 [center]. planned only. Rebuild from plotted observations.,planned,yes
-statistics,u01-2,,term,spread,review of algebra-i u01-1 [spread]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
-statistics,u01-2,,term,mean,review of algebra-i u01-1 [mean]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,median,review of algebra-i u01-1 [median]. planned only. Rebuild from plotted observations.,planned,yes
-statistics,u01-2,,term,quartile,review of algebra-i u01-1 [quartile]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,five-number summary,review of algebra-i u01-1 [five-number summary]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,interquartile range,review of algebra-i u01-1 [interquartile range]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,standard deviation,review of algebra-i u01-3 [standard deviation]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,box plot,review of algebra-i u01-1 [box plot]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,fence,review of algebra-i u01-4 [fence]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,outlier,review of algebra-i u01-4 [outlier]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,resistant,review of algebra-i u01-2 [resistant]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,whisker,review of math-grade-6 u08-4 [whisker]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,term,modified box plot,Days 6 to 8. Attach units and check the population setting.,planned,yes
-statistics,u01-2,,model,dot-plot,review of algebra-i u01-1 [dot-plot]. planned only. Rebuild from plotted observations.,planned,
-statistics,u01-2,,model,histogram,review of algebra-i u01-1 [histogram]. planned only. Days 5 to 9. Remove marked scales before independent boxes.,planned,
-statistics,u01-2,,model,box-plot,review of algebra-i u01-1 [box-plot]. planned only. Days 5 to 9. Remove marked scales before independent boxes.,planned,
-statistics,u01-2,,model,tens and ones stemplot,Days 5 to 9. Remove marked scales before independent boxes.,planned,
-statistics,u01-2,,routine,Last eligible dot,Day 7. Trace a whisker to a reading.,planned,
-statistics,u01-2,,routine,Audit a summary,Day 8. Check count and order before interpreting output.,planned,
-statistics,u01-2,,investigation,Seasonal spread comparison,Day 9. Align axes in degrees.,planned,
-statistics,u01-2,,case,Tile widths in three bins,Unscored retrieval only.,planned,
-statistics,u01-2,,case,Spool batch means and spreads,Unscored retrieval only.,planned,
-statistics,u01-2,,case,Visits per park,Practice only. Label constructed records.,planned,
-statistics,u01-2,,case,Station year of highs,Practice only. Label constructed records.,planned,
-statistics,u01-2,,case,Two seasons of daily highs,Practice only. Label constructed records.,planned,
-statistics,u01-2,,case,State commute estimates,review of statistics u01-1 [State commute estimates]. planned only. Practice only. Label constructed records.,planned,
-statistics,u01-2,,case,Empty tens bin,Practice only. Label constructed records.,planned,
-statistics,u01-2,,case,Whisker inside 24,Practice only. Label constructed records.,planned,
-statistics,u01-2,,case,Two-value divisor,Practice only. Label constructed records.,planned,
-statistics,u01-2,,case,Extreme 92,Practice only. Label constructed records.,planned,
-statistics,u01-2,,case,Strip lengths with two gaps,"Daily evidence only, in day order.",planned,
-statistics,u01-2,,case,Two complete pin runs,"Daily evidence only, in day order.",planned,
-statistics,u01-2,,case,Winding time zero whisker,"Daily evidence only, in day order.",planned,
-statistics,u01-2,,case,Stamp depth low flag,"Daily evidence only, in day order.",planned,
-statistics,u01-2,,case,Varnish drying times,"Daily evidence only, in day order.",planned,
-statistics,u01-2,,case,Packing lines P and Q,Day 16 only. Unit item 2.,planned,
-statistics,u01-3,,term,percentile,Days 10 and 11. Rebuild signed distance and track units.,planned,yes
-statistics,u01-3,,term,percentile rank,Days 10 and 11. Rebuild signed distance and track units.,planned,yes
-statistics,u01-3,,term,z-score,review of algebra-ii s07 [z-score]. planned only. Days 10 and 11. Rebuild signed distance and track units.,planned,yes
-statistics,u01-3,,term,standardize,Days 10 and 11. Rebuild signed distance and track units.,planned,yes
-statistics,u01-3,,term,shift,review of algebra-i u01-3 [shift]. planned only. Slide both endpoints.,planned,yes
-statistics,u01-3,,term,linear transformation,Days 10 and 11. Rebuild signed distance and track units.,planned,yes
-statistics,u01-3,,term,standard deviation,review of statistics u01-2 [standard deviation]. planned only. Days 10 and 11. Rebuild signed distance and track units.,planned,yes
-statistics,u01-3,,term,density curve,Days 12 to 14. Rebuild shares from shading.,planned,yes
-statistics,u01-3,,term,area under a curve,review of algebra-ii s07 [area under a curve]. planned only. Days 12 to 14. Rebuild shares from shading.,planned,yes
-statistics,u01-3,,term,normal distribution,review of algebra-ii s07 [normal distribution]. planned only. Days 12 to 14. Rebuild shares from shading.,planned,yes
-statistics,u01-3,,term,normal model,Days 12 to 14. Rebuild shares from shading.,planned,yes
-statistics,u01-3,,term,bell-shaped,review of algebra-ii s07 [bell-shaped]. planned only. Days 12 to 14. Rebuild shares from shading.,planned,yes
-statistics,u01-3,,term,standard normal,Days 12 to 14. Rebuild shares from shading.,planned,yes
-statistics,u01-3,,term,cutoff,Days 12 to 14. Rebuild shares from shading.,planned,yes
-statistics,u01-3,,term,frequency polygon,Days 12 to 14. Rebuild shares from shading.,planned,yes
-statistics,u01-3,,term,bimodal,review of algebra-i u01-2 [bimodal]. planned only. Days 12 to 14. Rebuild shares from shading.,planned,yes
-statistics,u01-3,,model,normal-curve,Day 12. Connect area to a share before lookup.,planned,
-statistics,u01-3,,model,histogram,review of statistics u01-2 [histogram]. planned only. Day 12. Connect area to a share before lookup.,planned,
-statistics,u01-3,,model,standardized distance strips,Day 10. Align positions at the mean.,planned,
-statistics,u01-3,,notation,z = (x − mean) / standard deviation,Days 10 and 13. Signed score and recovery of raw units.,planned,
-statistics,u01-3,,material,cumulative normal table,Day 13. Read left areas and invert.,planned,
-statistics,u01-3,,routine,Shade before lookup,Days 13 to 15. Check the requested direction.,planned,
-statistics,u01-3,,investigation,Lap and geyser fit,Day 14. Compare peak locations against fitted centers.,planned,
-statistics,u01-3,,case,Station year of highs,review of statistics u01-2 [Station year of highs]. planned only. Practice only.,planned,
-statistics,u01-3,,case,Two station highs,Practice only.,planned,
-statistics,u01-3,,case,Ring diameter bell,Practice only.,planned,
-statistics,u01-3,,case,Selected lap times,Practice only.,planned,
-statistics,u01-3,,case,Waiting minutes before eruption,Practice only.,planned,
-statistics,u01-3,,case,Tied pair below five,Practice only.,planned,
-statistics,u01-3,,case,Shift by eight,Practice only.,planned,
-statistics,u01-3,,case,Balanced central dip,Practice only.,planned,
-statistics,u01-3,,case,Half-step tail,Practice only.,planned,
-statistics,u01-3,,case,Two steps above thirty,Practice only.,planned,
-statistics,u01-3,,case,Sensor windows and long runs,Daily evidence in order.,planned,
-statistics,u01-3,,case,Gauge ticks calibration,Daily evidence in order.,planned,
-statistics,u01-3,,case,Shaft diameter tail,Daily evidence in order.,planned,
-statistics,u01-3,,case,Thread tension boundary,Daily evidence in order.,planned,
-statistics,u01-3,,case,Cedar and ash diameter polygons,Daily evidence in order.,planned,
-statistics,u01-3,,case,Scanner width reference,Daily evidence in order.,planned,
-statistics,u01-3,,case,Fill lines R S and T,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Striped gate passes,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Inspection run mix,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Tens gap at seventy,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Whisker near 49,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Pair around sixty,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Setting with 73,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Ties at 39,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Nine centimeter spread,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Split peaks at twelve,Unit assessment and independent response only.,planned,
-statistics,u01-3,,case,Eighty centimeter normal,Unit assessment and independent response only.,planned,
+statistics,u01-1,1,term,statistical question,review of algebra-i u01-1 [statistical question]. planned only. Day 1. Rebuild the question from the covered state totals.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,population,review of algebra-i u01-1 [population]. planned only. Day 1. Rebuild the question from the covered state totals.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,sample,review of algebra-i u01-1 [sample]. planned only. Reconstruct the sampled records behind a state estimate.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,statistic,review of algebra-ii s07 [statistic]. planned only. Day 1. Rebuild the question from the covered state totals.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,data,review of math-grade-3 u07-1 [data]. Day 1. Rebuild the question from the covered state totals.; review of math-grade-3 u07-1,written,yes
+statistics,u01-1,1,term,observation,review of algebra-i u01-1 [observation]. planned only. Day 1. Rebuild the question from the covered state totals.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,categorical data,review of geometry u08-2 [categorical data]. planned only. Day 1. Rebuild the question from the covered state totals.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,numerical data,review of algebra-i u01-1 [numerical data]. planned only. Day 1. Rebuild the question from the covered state totals.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,population parameter,"Day 1. Name the target value, field and two possible kinds of field.; Introduced here from the record.",written,yes
+statistics,u01-1,1,term,statistical variable,"Day 1. Name the target value, field and two possible kinds of field.; Introduced here from the record.",written,yes
+statistics,u01-1,1,term,categorical variable,"Day 1. Name the target value, field and two possible kinds of field.; Introduced here from the record.",written,yes
+statistics,u01-1,1,term,quantitative variable,"Day 1. Name the target value, field and two possible kinds of field.; Introduced here from the record.",written,yes
+statistics,u01-1,1,term,frequency,review of algebra-i u01-1 [frequency]. planned only. Days 1 and 2. Connect tallies to counts and shares.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,relative frequency,review of geometry u08-1 [relative frequency]. planned only. Days 1 and 2. Connect tallies to counts and shares.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,frequency table,Days 1 and 2. Connect tallies to counts and shares.; Introduced here from the record.,written,yes
+statistics,u01-1,1,term,tally,review of math-grade-3 u01-1 [tally]. Days 1 and 2. Connect tallies to counts and shares.; review of math-grade-3 u01-1,written,yes
+statistics,u01-1,2,term,bar graph,review of math-grade-3 u01-1 [bar graph]. Days 1 and 2. Connect tallies to counts and shares.; review of math-grade-3 u01-1,written,yes
+statistics,u01-1,2,term,bar chart,Days 1 and 2. Connect tallies to counts and shares.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,two-way table,review of geometry u08-2 [two-way table]. planned only. Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,joint frequency,review of geometry u08-2 [joint frequency]. planned only. Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,marginal frequency,review of geometry u08-2 [marginal frequency]. planned only. Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,joint relative frequency,review of geometry u08-2 [joint relative frequency]. planned only. Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,marginal relative frequency,review of geometry u08-2 [marginal relative frequency]. planned only. Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,conditional relative frequency,review of geometry u08-2 [conditional relative frequency]. planned only. Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,marginal distribution,Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,conditional distribution,Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,association,review of geometry u08-2 [association]. planned only. Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,segmented bar chart,Day 3. Recover a base from the marked table.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,pooling,Days 3 and 4. Combine like counts before calculating shares.; Introduced here from the record.,written,yes
+statistics,u01-1,3,term,group weight,Days 3 and 4. Combine like counts before calculating shares.; Introduced here from the record.,written,yes
+statistics,u01-1,3,model,two-way-table,review of geometry u08-2 [two-way-table]. planned only. Day 3. Mask rows and restore the corner total.; Day 3. Which cells still count?.,written,
+statistics,u01-1,3,model,segmented percent strip,Day 3. Tie boundaries to cumulative shares.; Day 3. Which cells still count?.,written,
+statistics,u01-1,1,routine,Name the whole,Days 1 to 4. Say who can enter the denominator.; Day 1. Behind the totals.,written,
+statistics,u01-1,4,investigation,State weight swap,Day 4. Vary contributions while holding rates fixed.; Day 4. Exchange the weights.,written,
+statistics,u01-1,1,material,State commute sheet,Day 1. Use only dated state aggregates with uncertainty.; Day 1. Behind the totals.,written,
+statistics,u01-1,1,case,State commute estimates,Practice only. Use dated aggregates or identified substitutes.; Day 1. Behind the totals.,written,
+statistics,u01-1,2,case,Park visits by type,Practice only. Use dated aggregates or identified substitutes.; Day 2. A bar counts visits.,written,
+statistics,u01-1,3,case,Red round tags,Practice only. Use dated aggregates or identified substitutes.; Day 3. Which cells still count?.,written,
+statistics,u01-1,5,case,Unequal marked strips,Practice only. Use dated aggregates or identified substitutes.; Day 5. Where did the second dot go?.,written,
+statistics,u01-1,1,case,Pea and bean germination table,Reserved in printed order for readiness and daily evidence.; Day 1. Behind the totals.,written,
+statistics,u01-1,1,case,Glazed tile finish codes,Reserved in printed order for readiness and daily evidence.; Day 1. Behind the totals.,written,
+statistics,u01-1,2,case,Matte cover colors,Reserved in printed order for readiness and daily evidence.; Day 2. A bar counts visits.,written,
+statistics,u01-1,3,case,Reel tears by width,Reserved in printed order for readiness and daily evidence.; Day 3. Which cells still count?.,written,
+statistics,u01-1,4,case,Hot and cool kiln glazes,Reserved in printed order for readiness and daily evidence.; Day 4. Exchange the weights.,written,
+statistics,u01-1,16,case,Two fictional state mode and travel bands,"Day 16 only. Unit item 1.; Day 16. One variable, three decisions.",written,
+statistics,u01-2,5,term,data set,review of math-grade-5 u09-2 [data set]. Day 5. Rebuild the scale from individual park records.; review of math-grade-5 u09-2,written,yes
+statistics,u01-2,5,term,distribution,review of algebra-i u01-1 [distribution]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,shape,review of algebra-i u01-2 [shape]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,dot plot,review of algebra-i u01-1 [dot plot]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,histogram,review of algebra-i u01-1 [histogram]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,bin,review of algebra-i u01-1 [bin]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,stemplot,Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,stem,Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,leaf,Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,tail,review of algebra-i u01-2 [tail]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,gap,review of algebra-i u01-2 [gap]. planned only. Rebuild from plotted observations.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,skewed,review of algebra-i u01-2 [skewed]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,symmetric,review of algebra-i u01-2 [symmetric]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,cluster,review of algebra-i u01-2 [cluster]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,range,review of algebra-i u01-1 [range]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,center,review of algebra-i u01-1 [center]. planned only. Rebuild from plotted observations.; Introduced here from the record.,written,yes
+statistics,u01-2,5,term,spread,review of algebra-i u01-1 [spread]. planned only. Day 5. Rebuild the scale from individual park records.; Introduced here from the record.,written,yes
+statistics,u01-2,6,term,mean,review of algebra-i u01-1 [mean]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,6,term,median,review of algebra-i u01-1 [median]. planned only. Rebuild from plotted observations.; Introduced here from the record.,written,yes
+statistics,u01-2,6,term,quartile,review of algebra-i u01-1 [quartile]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,6,term,five-number summary,review of algebra-i u01-1 [five-number summary]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,6,term,interquartile range,review of algebra-i u01-1 [interquartile range]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,6,term,standard deviation,review of algebra-i u01-3 [standard deviation]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,7,term,box plot,review of algebra-i u01-1 [box plot]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,7,term,fence,review of algebra-i u01-4 [fence]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,7,term,outlier,review of algebra-i u01-4 [outlier]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,7,term,resistant,review of algebra-i u01-2 [resistant]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,7,term,whisker,review of math-grade-6 u08-4 [whisker]. planned only. Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,7,term,modified box plot,Days 6 to 8. Attach units and check the population setting.; Introduced here from the record.,written,yes
+statistics,u01-2,5,model,dot-plot,review of algebra-i u01-1 [dot-plot]. planned only. Rebuild from plotted observations.; review of math-grade-5 u09-2,written,
+statistics,u01-2,5,model,histogram,review of algebra-i u01-1 [histogram]. planned only. Days 5 to 9. Remove marked scales before independent boxes.; Day 5. Where did the second dot go?.,written,
+statistics,u01-2,7,model,box-plot,review of algebra-i u01-1 [box-plot]. planned only. Days 5 to 9. Remove marked scales before independent boxes.; Day 7. Where the whisker ends.,written,
+statistics,u01-2,5,model,tens and ones stemplot,Days 5 to 9. Remove marked scales before independent boxes.; Day 5. Where did the second dot go?.,written,
+statistics,u01-2,7,routine,Last eligible dot,Day 7. Trace a whisker to a reading.; Day 7. Where the whisker ends.,written,
+statistics,u01-2,8,routine,Audit a summary,Day 8. Check count and order before interpreting output.; Day 8. Can you trust the entry?.,written,
+statistics,u01-2,9,investigation,Seasonal spread comparison,Day 9. Align axes in degrees.; Day 9. Put both seasons on one scale.,written,
+statistics,u01-2,5,case,Tile widths in three bins,Unscored retrieval only.; Day 5. Where did the second dot go?.,written,
+statistics,u01-2,6,case,Spool batch means and spreads,Unscored retrieval only.; Day 6. Distances in degrees.,written,
+statistics,u01-2,5,case,Visits per park,Practice only. Label constructed records.; Day 5. Where did the second dot go?.,written,
+statistics,u01-2,6,case,Station year of highs,Practice only. Label constructed records.; Day 6. Distances in degrees.,written,
+statistics,u01-2,9,case,Two seasons of daily highs,Practice only. Label constructed records.; Day 9. Put both seasons on one scale.,written,
+statistics,u01-2,9,case,State commute estimates,review of statistics u01-1 [State commute estimates]. planned only. Practice only. Label constructed records.; review of statistics u01-1,written,
+statistics,u01-2,6,case,Empty tens bin,Practice only. Label constructed records.; Day 6. Distances in degrees.,written,
+statistics,u01-2,7,case,Whisker inside 24,Practice only. Label constructed records.; Day 7. Where the whisker ends.,written,
+statistics,u01-2,7,case,Two-value divisor,Practice only. Label constructed records.; Day 7. Where the whisker ends.,written,
+statistics,u01-2,8,case,Extreme 92,Practice only. Label constructed records.; Day 8. Can you trust the entry?.,written,
+statistics,u01-2,5,case,Strip lengths with two gaps,"Daily evidence only, in day order.; Day 5. Where did the second dot go?.",written,
+statistics,u01-2,6,case,Two complete pin runs,"Daily evidence only, in day order.; Day 6. Distances in degrees.",written,
+statistics,u01-2,7,case,Winding time zero whisker,"Daily evidence only, in day order.; Day 7. Where the whisker ends.",written,
+statistics,u01-2,8,case,Stamp depth low flag,"Daily evidence only, in day order.; Day 8. Can you trust the entry?.",written,
+statistics,u01-2,9,case,Varnish drying times,"Daily evidence only, in day order.; Day 9. Put both seasons on one scale.",written,
+statistics,u01-2,16,case,Packing lines P and Q,"Day 16 only. Unit item 2.; Day 16. One variable, three decisions.",written,
+statistics,u01-3,10,term,percentile,Days 10 and 11. Rebuild signed distance and track units.; Introduced here from the record.,written,yes
+statistics,u01-3,10,term,percentile rank,Days 10 and 11. Rebuild signed distance and track units.; Introduced here from the record.,written,yes
+statistics,u01-3,10,term,z-score,review of algebra-ii s07 [z-score]. planned only. Days 10 and 11. Rebuild signed distance and track units.; Introduced here from the record.,written,yes
+statistics,u01-3,10,term,standardize,Days 10 and 11. Rebuild signed distance and track units.; Introduced here from the record.,written,yes
+statistics,u01-3,11,term,shift,review of algebra-i u01-3 [shift]. planned only. Slide both endpoints.; Introduced here from the record.,written,yes
+statistics,u01-3,11,term,linear transformation,Days 10 and 11. Rebuild signed distance and track units.; Introduced here from the record.,written,yes
+statistics,u01-3,10,term,standard deviation,review of statistics u01-2 [standard deviation]. planned only. Days 10 and 11. Rebuild signed distance and track units.; review of statistics u01-2,written,yes
+statistics,u01-3,12,term,density curve,Days 12 to 14. Rebuild shares from shading.; Introduced here from the record.,written,yes
+statistics,u01-3,12,term,area under a curve,review of algebra-ii s07 [area under a curve]. planned only. Days 12 to 14. Rebuild shares from shading.; Introduced here from the record.,written,yes
+statistics,u01-3,12,term,normal distribution,review of algebra-ii s07 [normal distribution]. planned only. Days 12 to 14. Rebuild shares from shading.; Introduced here from the record.,written,yes
+statistics,u01-3,12,term,normal model,Days 12 to 14. Rebuild shares from shading.; Introduced here from the record.,written,yes
+statistics,u01-3,12,term,bell-shaped,review of algebra-ii s07 [bell-shaped]. planned only. Days 12 to 14. Rebuild shares from shading.; Introduced here from the record.,written,yes
+statistics,u01-3,13,term,standard normal,Days 12 to 14. Rebuild shares from shading.; Introduced here from the record.,written,yes
+statistics,u01-3,13,term,cutoff,Days 12 to 14. Rebuild shares from shading.; Introduced here from the record.,written,yes
+statistics,u01-3,12,term,frequency polygon,Days 12 to 14. Rebuild shares from shading.; Introduced here from the record.,written,yes
+statistics,u01-3,14,term,bimodal,review of algebra-i u01-2 [bimodal]. planned only. Days 12 to 14. Rebuild shares from shading.; Introduced here from the record.,written,yes
+statistics,u01-3,12,model,normal-curve,Day 12. Connect area to a share before lookup.; Day 12. A share of the area.,written,
+statistics,u01-3,12,model,histogram,review of statistics u01-2 [histogram]. planned only. Day 12. Connect area to a share before lookup.; review of statistics u01-2,written,
+statistics,u01-3,10,model,standardized distance strips,Day 10. Align positions at the mean.; Day 10. A different zero at each station.,written,
+statistics,u01-3,10,notation,z = (x − mean) / standard deviation,Days 10 and 13. Signed score and recovery of raw units.; Day 10. A different zero at each station.,written,
+statistics,u01-3,13,material,cumulative normal table,Day 13. Read left areas and invert.; Day 13. Read a table in both directions.,written,
+statistics,u01-3,13,routine,Shade before lookup,Days 13 to 15. Check the requested direction.; Day 13. Read a table in both directions.,written,
+statistics,u01-3,14,investigation,Lap and geyser fit,Day 14. Compare peak locations against fitted centers.; Day 14. What would one mound miss?.,written,
+statistics,u01-3,10,case,Station year of highs,review of statistics u01-2 [Station year of highs]. planned only. Practice only.; review of statistics u01-2,written,
+statistics,u01-3,10,case,Two station highs,Practice only.; Day 10. A different zero at each station.,written,
+statistics,u01-3,12,case,Ring diameter bell,Practice only.; Day 12. A share of the area.,written,
+statistics,u01-3,14,case,Selected lap times,Practice only.; Day 14. What would one mound miss?.,written,
+statistics,u01-3,14,case,Waiting minutes before eruption,Practice only.; Day 14. What would one mound miss?.,written,
+statistics,u01-3,11,case,Tied pair below five,"Practice only.; Day 11. Slide, stretch or reflect.",written,
+statistics,u01-3,11,case,Shift by eight,"Practice only.; Day 11. Slide, stretch or reflect.",written,
+statistics,u01-3,15,case,Balanced central dip,Practice only.; Day 15. Which side did you shade?.,written,
+statistics,u01-3,13,case,Half-step tail,Practice only.; Day 13. Read a table in both directions.,written,
+statistics,u01-3,14,case,Two steps above thirty,Practice only.; Day 14. What would one mound miss?.,written,
+statistics,u01-3,10,case,Sensor windows and long runs,Daily evidence in order.; Day 10. A different zero at each station.,written,
+statistics,u01-3,11,case,Gauge ticks calibration,"Daily evidence in order.; Day 11. Slide, stretch or reflect.",written,
+statistics,u01-3,12,case,Shaft diameter tail,Daily evidence in order.; Day 12. A share of the area.,written,
+statistics,u01-3,13,case,Thread tension boundary,Daily evidence in order.; Day 13. Read a table in both directions.,written,
+statistics,u01-3,14,case,Cedar and ash diameter polygons,Daily evidence in order.; Day 14. What would one mound miss?.,written,
+statistics,u01-3,15,case,Scanner width reference,Daily evidence in order.; Day 15. Which side did you shade?.,written,
+statistics,u01-3,16,case,Fill lines R S and T,"Unit assessment and independent response only.; Day 16. One variable, three decisions.",written,
+statistics,u01-3,17,case,Striped gate passes,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
+statistics,u01-3,17,case,Inspection run mix,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
+statistics,u01-3,17,case,Tens gap at seventy,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
+statistics,u01-3,17,case,Whisker near 49,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
+statistics,u01-3,17,case,Pair around sixty,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
+statistics,u01-3,17,case,Setting with 73,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
+statistics,u01-3,17,case,Ties at 39,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
+statistics,u01-3,17,case,Nine centimeter spread,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
+statistics,u01-3,17,case,Split peaks at twelve,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
+statistics,u01-3,17,case,Eighty centimeter normal,Unit assessment and independent response only.; Day 17. Revise one decision at a time.,written,
 statistics,u02-1,,term,scatter plot,review of algebra-i u03-2 [scatter plot]. planned only. Day 18. Restore a masked coordinate and explain the roles.,planned,yes
 statistics,u02-1,,term,ordered pair,review of algebra-i u02-2 [ordered pair]. planned only. Day 18. Restore a masked coordinate and explain the roles.,planned,yes
 statistics,u02-1,,term,explanatory variable,Day 18. Restore a masked coordinate and explain the roles.,planned,yes
@@ -353,3 +353,34 @@ statistics,u03-2,,case,Gallery map choice,Day 42 only.,planned,
 statistics,u03-2,,case,Seed archive packets,Day 43 only.,planned,
 statistics,u03-2,,case,Archivist label support,Day 43 only.,planned,
 statistics,u03-2,,case,Sound editor audit,Day 43 only.,planned,
+statistics,u01-1,1,case,Folder color tally,Behind the totals.,written,
+statistics,u01-1,1,skill,Classify fields and build a share table,Behind the totals.,written,
+statistics,u01-1,2,case,Open folder base,A bar counts visits.,written,
+statistics,u01-1,2,skill,Restore a percent axis,A bar counts visits.,written,
+statistics,u01-1,3,case,Notebook margin audit,Which cells still count?.,written,
+statistics,u01-1,3,skill,Mask a conditional distribution,Which cells still count?.,written,
+statistics,u01-1,4,case,New book denominator,Exchange the weights.,written,
+statistics,u01-1,4,skill,Predict a change in pooled rates,Exchange the weights.,written,
+statistics,u01-2,5,case,Width retry,Where did the second dot go?.,written,
+statistics,u01-2,5,skill,Trace a reading across representations,Where did the second dot go?.,written,
+statistics,u01-2,6,case,Spool retry,Distances in degrees.,written,
+statistics,u01-2,6,case,Four lengths for squared distances,Distances in degrees.,written,
+statistics,u01-2,6,skill,Summarize a frequency list,Distances in degrees.,written,
+statistics,u01-2,7,case,Moving maximum on seven marks,Where the whisker ends.,written,
+statistics,u01-2,7,skill,Choose summaries by resistance,Where the whisker ends.,written,
+statistics,u01-2,8,skill,Check calculator output against entries,Can you trust the entry?.,written,
+statistics,u01-2,9,routine,Mixed opening with folded feedback,Put both seasons on one scale.,written,
+statistics,u01-2,9,skill,Defend a common axis,Put both seasons on one scale.,written,
+statistics,u01-3,10,skill,Rank observations inclusively,A different zero at each station.,written,
+statistics,u01-3,11,case,Station conversion,"Slide, stretch or reflect.",written,
+statistics,u01-3,11,skill,Transform aligned histogram edges,"Slide, stretch or reflect.",written,
+statistics,u01-3,12,case,Bell retry,A share of the area.,written,
+statistics,u01-3,12,case,Equal area rectangles,A share of the area.,written,
+statistics,u01-3,12,skill,Estimate central normal areas,A share of the area.,written,
+statistics,u01-3,13,case,Two overlapping left areas,Read a table in both directions.,written,
+statistics,u01-3,13,skill,Invert a left area in raw units,Read a table in both directions.,written,
+statistics,u01-3,14,skill,Compare a predicted peak with observed counts,What would one mound miss?.,written,
+statistics,u01-3,15,case,Reversed tail labels,Which side did you shade?.,written,
+statistics,u01-3,15,routine,Mixed rank and normal lookup,Which side did you shade?.,written,
+statistics,u01-3,16,none,Independent assessment of unit 1,"One variable, three decisions.",written,
+statistics,u01-3,17,none,Respond to unit 1 evidence,Revise one decision at a time.,written,

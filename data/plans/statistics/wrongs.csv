@@ -49,3 +49,84 @@ s01-X17i,13 cm,9+4,13,I,Treats distances like positions
 s01-X17j,Accept by symmetry alone.,,,J,Ignores multiple peaks
 s01-X17k,0.8413,,,K,Reads the cumulative entry directly
 s01-X17l,0.67 cm,,,L,Stops before rescaling
+s01-P1-1,More long trips always means a greater share.,,,x,Recheck the marked quantity against the record.
+s01-P1-2,All California workers.,,,A,Loses the condition
+s01-P1-3,State is a measurement.,,,x,Recheck the marked quantity against the record.
+s01-P1-4,I counted each color once.,,,x,Recheck the marked quantity against the record.
+s01-P2-1,I kept 28.,,,A,Loses the condition
+s01-P2-2,Both types have two sites so each gets half.,,,x,Recheck the marked quantity against the record.
+s01-P2-3,Both bars reach 100%.,,,x,Recheck the marked quantity against the record.
+s01-P3-1,I accepted 34.,,,x,Recheck the marked quantity against the record.
+s01-P3-2,5/36,,,A,Loses the condition
+s01-P3-3,I used both states for the strip.,,,A,Loses the condition
+s01-P3-4,All four use the same base.,,,A,Loses the condition
+s01-P3-5,Average the two percentages equally.,,,C,Ignores unequal weights
+s01-P4-1,31,,,A,Loses the condition
+s01-P4-2,Neither local rate changes so the pooled rate cannot move.,,,x,Recheck the marked quantity against the record.
+s01-P4-3,I used one state total for both modes.,,,A,Loses the condition
+s01-P4-4,I gave each state half the weight.,,,C,Ignores unequal weights
+s01-P5-1,I moved 6 into the first bin.,,,x,Recheck the marked quantity against the record.
+s01-P5-2,"3, 2, 1.",,,x,Recheck the marked quantity against the record.
+s01-P5-3,One leaf suffices.,,,x,Recheck the marked quantity against the record.
+s01-P5-4,The maximum is typical.,,,G,Misses sensitivity to extremes
+s01-P5-5,Bins preserve all exact readings.,,,x,Recheck the marked quantity against the record.
+s01-P6-1,Second has both larger.,,,x,Recheck the marked quantity against the record.
+s01-P6-2,First has both larger.,,,x,Recheck the marked quantity against the record.
+s01-P6-3,Divide by three.,,,F,Chooses the wrong divisor
+s01-P6-4,I used 364 days as divisor.,,,F,Chooses the wrong divisor
+s01-P6-5,The mean must be the middle observation.,,,x,Recheck the marked quantity against the record.
+s01-P7-1,Divide by one.,,,F,Chooses the wrong divisor
+s01-P7-2,24,,,E,Treats a boundary as observed
+s01-P7-3,The park extreme represents the cluster.,,,G,Misses sensitivity to extremes
+s01-P7-4,The last whisker stops at 30.,,,E,Treats a boundary as observed
+s01-P7-5,Any reading on a fence is flagged.,,,x,Recheck the marked quantity against the record.
+s01-P8-1,42,,,E,Treats a boundary as observed
+s01-P8-2,Drop 61 and keep seven values.,,,x,Recheck the marked quantity against the record.
+s01-P8-3,Both centers move by 16.,,,x,Recheck the marked quantity against the record.
+s01-P8-4,Use the boundary 68 as the corrected tip.,,,E,Treats a boundary as observed
+s01-P8-5,Use the mean because it follows 133.,,,G,Misses sensitivity to extremes
+s01-P9-1,38,,,E,Treats a boundary as observed
+s01-P9-2,14,,,x,Recheck the marked quantity against the record.
+s01-P9-3,Equal paper lengths are enough.,,,x,Recheck the marked quantity against the record.
+s01-P9-4,Use 89 and 91.,,,F,Chooses the wrong divisor
+s01-P9-5,Use minutes as the count axis.,,,x,Recheck the marked quantity against the record.
+s01-P10-1,I averaged all three.,,,G,Misses sensitivity to extremes
+s01-P10-2,Positive 0.88.,,,x,Recheck the marked quantity against the record.
+s01-P10-3,63 must stand higher.,,,x,Recheck the marked quantity against the record.
+s01-P10-4,Three of nine.,,,H,Counts strictly lower values
+s01-P11-1,None.,,,H,Counts strictly lower values
+s01-P11-2,Categorical.,,,x,Recheck the marked quantity against the record.
+s01-P11-3,72.,,,x,Recheck the marked quantity against the record.
+s01-P11-4,Width 9°C.,,,x,Recheck the marked quantity against the record.
+s01-P11-5,The negative factor makes spread negative.,,,x,Recheck the marked quantity against the record.
+s01-P12-1,68%.,,,x,Recheck the marked quantity against the record.
+s01-P12-2,67.,,,x,Recheck the marked quantity against the record.
+s01-P12-3,95%.,,,x,Recheck the marked quantity against the record.
+s01-P12-4,Seven.,,,x,Recheck the marked quantity against the record.
+s01-P12-5,I joined across the empty bin.,,,D,Compresses distances
+s01-P12-6,First panel because any counts work.,,,x,Recheck the marked quantity against the record.
+s01-P12-7,The first has triple the share.,,,x,Recheck the marked quantity against the record.
+s01-P13-1,94%.,,,K,Reads the cumulative entry directly
+s01-P13-2,53.,,,A,Loses the condition
+s01-P13-3,49.,,,x,Recheck the marked quantity against the record.
+s01-P13-4,.6915,,,K,Reads the cumulative entry directly
+s01-P13-5,−2 units.,,,L,Stops before rescaling
+s01-P13-6,1.0819,,,x,Recheck the marked quantity against the record.
+s01-P14-1,.6179,,,K,Reads the cumulative entry directly
+s01-P14-2,The two rates count equally.,,,C,Ignores unequal weights
+s01-P14-3,"10, 14, 15, 16, 20.",,,x,Recheck the marked quantity against the record.
+s01-P14-4,Two neighboring tall bars prove separate peaks.,,,x,Recheck the marked quantity against the record.
+s01-P14-5,A fit is certain because times are numbers.,,,x,Recheck the marked quantity against the record.
+s01-P14-6,Tapering ends alone guarantee a fit.,,,J,Ignores multiple peaks
+s01-P14-7,2 seconds.,,,L,Stops before rescaling
+s01-P14-8,The middle must be tallest.,,,x,Recheck the marked quantity against the record.
+s01-P15-1,Symmetry guarantees agreement.,,,J,Ignores multiple peaks
+s01-P15-2,I put the occupied bins together.,,,D,Compresses distances
+s01-P15-3,216.,,,x,Recheck the marked quantity against the record.
+s01-P15-4,Rank 1/6.,,,H,Counts strictly lower values
+s01-P15-5,The right region is larger.,,,K,Reads the cumulative entry directly
+s01-P15-6,.2266,,,K,Reads the cumulative entry directly
+s01-P15-7,0.40 kg,,,L,Stops before rescaling
+s01-P16-1,3/7.,,,x,Recheck the marked quantity against the record.
+s01-P17-1,One of four.,,,H,Counts strictly lower values
+s01-P17-2,13.,,,F,Chooses the wrong divisor

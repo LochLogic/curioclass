@@ -1,0 +1,18 @@
+day,idea,kind,note
+1,The same numeral can label or measure.,hidden,Ask what subtraction would tell us.
+2,A visit and a park count different things.,picture is enough,Trace one bar to its observation unit.
+3,A single cell belongs to several possible wholes.,moves,Cover all but the requested group.
+4,Different groups give different weights to the same state.,moves,Follow the larger contribution in each column.
+5,One interval can hide many different readings.,picture is enough,Trace a repeated dot to its bin.
+6,Squared distances become a spread in the original unit.,hidden,Follow the unit through the square root.
+7,A whisker may end inside a fence.,picture is enough,Look for an actual observation at its tip.
+8,A wrong entry can look like a genuine extreme.,hidden,Match sorted values to the original record.
+9,A stretched axis can make equal differences look unequal.,moves,Align the tick intervals.
+10,A smaller reading can stand higher locally.,picture is enough,Place zero at each group mean.
+11,A shift moves locations but preserves gaps.,moves,Slide a marked interval intact.
+12,Area carries the share even when heights change.,hidden,Split a region into equal areas.
+13,Table entries are areas and margins are distances.,hidden,Trace the two lookup directions.
+14,Even tails can surround an empty center.,picture is enough,Compare the peak with the center bin.
+15,An observed rank can differ from fitted area.,hidden,Keep the count strip above the curve.
+16,Choosing a reference population underlies three different tasks.,hidden,Look for a named group or unit in each response.
+17,The correction must work beyond the marked case.,hidden,Check the fresh choice before returning to the first paper.
