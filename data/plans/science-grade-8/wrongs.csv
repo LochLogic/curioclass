@@ -1352,3 +1352,50 @@ s06-P158-3,The embryos are identical.,,,G,Embryos of different species are ident
 s06-P158-4,More purple flowers mean a larger share.,,,I,A rising count proves a rising proportion.
 s06-P158-5,All surviving adults reproduced.,,,L,Survival alone demonstrates reproductive success.
 s06-X158,The oldest must be the parent.,,,D,An older fossil must be a direct ancestor.
+s06-P132-1,One animal swims faster.,,,x,One tip is split and the other is rounded. Accept any visible contrast.
+s06-P132-2,We know exactly how fast they swam.,,,x,The flippers might start at similar places. Accept any prediction tied to a visible part.
+s06-P132-3,The larger fraction must be three ninths.,,,x,"The ancient model spans 9 of 18 spaces, or half. The living one spans 3 of 9, or a third. Half is larger."
+s06-P132-4,The older one must be the direct ancestor.,,,D,Both have flippers that might push water. An earlier population could have passed on the basic arrangement while proportions changed in separate lines.
+s06-P133-5,One kilometer.,,,M,Eight kilometers per space because three equal eights make 24.
+s06-P133-6,The top gravel came first.,,,x,"Bottom sand formed first, then clay, then gravel. Mark the midpoint from zero to 36."
+s06-P133-7,A loose fragment proves the sea was here.,,,x,The animal and sediment together support a former sea here. Someone could have moved the fragment.
+s06-P133-8,Twenty-one bright and thirteen dull remain.,,,x,Eleven bright and nineteen dull remain. More dull moths remain in this search.
+s06-P133-9,Drying guarantees moisture.,,,x,The damp bank supplies steady moisture. Drying could leave too little water.
+s06-P133-10,Warnings save every animal.,,,F,An alert can give time to hide. Fewer catches with warnings suggest protection here.
+s06-P134-1,The second mark after zero is two years ago.,,,M,The missing tick is 22 million years ago. Each space spans eleven million years.
+s06-P134-2,Between the present and 11.,,,x,Beyond 11 toward the larger ages. An age above 55 would need a longer strip.
+s06-P134-3,Put both at zero because both drawings exist now.,,,x,The living model fits at zero. The ancient model fits at 33 million years ago.
+s06-P134-4,Put it at 33 because the drawings are the same size.,,,x,About 36 million years ago lies a little over halfway from 30 to 40. Six of ten equal subdivisions beyond 30 works.
+s06-P134-5,The living model is three years younger.,,,M,The living drawing joins zero and the ancient one joins 33 million years ago. Every equal space represents eleven million years.
+s06-P135-1,Its favorite food.,,,x,The bumps can be counted. Accept another countable feature shown.
+s06-P135-2,"One, two and three years ago.",,,M,"Six, twelve and eighteen years ago."
+s06-P135-3,The sound of a call.,,,x,A visible feature such as the flipper tip or the shoulder position can be checked. Accept any visible observation.
+s06-P135-4,Which penguin is best?,,,x,How many grid spaces does the larger flipper span? Accept any question linked to a notice and an observable test.
+s06-P135-5,A fossil outline settles how often a bird calls.,,,x,The tips look different. The grid can settle a question about their outlines. Accept any match with suitable evidence.
+s06-P135-6,The birds grew deeper bills because they needed mates.,,,E,Bill depth is a feature. Calling is an action that might help a mate locate the caller. Accept another plausible route.
+s06-P135-7,Every visit makes seeds.,,,K,The visitor can leave pollen on the receiving surface. Fertilization could follow and seeds could develop.
+s06-P136-1,The young always get the symbol they need.,,,E,Circle with square and triangle with square. Either can occur without a need directing the result.
+s06-P136-2,Pollen starts inside a seed.,,,x,Show pollen moving from a source to the receiving surface. Accept transfer by a visitor.
+s06-P136-3,Only the animal could benefit.,,,x,The orangutan gets food. The tree can have seeds carried away from it.
+s06-P136-4,The flower always makes seeds.,,,K,The visitor gets nectar. The plant may receive pollen carried by the visitor.
+s06-P136-5,All paired birds raised young.,,,x,"Among 28 callers, 21 paired and 13 raised young. Among 28 silent birds, 10 paired and 6 raised young. Both outcomes occurred more often among callers."
+s06-P136-6,The visitor can deposit pollen only on the shelf.,,,x,Mark the contact between the pollen-bearing visitor and the receiving surface above it.
+s06-P136-7,All 26 must have made seeds.,,,K,Ten did not produce seeds. Transfer alone does not ensure seed production.
+s06-P136-8,All callers had deep bills.,,,x,Both depths occur in both groups. We need pairing results separated by depth to test the caption.
+s06-P137-1,The pollen landing outside is fertilization.,,,x,"Mark fertilization inside the ovule, where sperm and egg join."
+s06-P137-2,The adults survived so they raised young.,,,L,No eggs hatched. Adult survival cannot establish that the pair raised young from these eggs.
+s06-P137-3,Everyone who called found a mate.,,,x,"Pairing was more frequent among callers, 21 of 28 compared with 10 of 28."
+s06-P137-4,Transfer always leads to seeds.,,,K,No. Fertilization might not follow transfer. Accept another plausible reason for failure.
+s06-P137-5,We can hear each call from its outline.,,,x,One edge ends straight and the other forks. How often the bird calls requires living evidence. Accept another visible difference and a suitable observation.
+s06-P138-1,Every animal reached adulthood.,,,F,It cannot tell how many of the young survived to adulthood. The count does not follow young animals over time.
+s06-P138-2,Receiving pollen always produces a seed.,,,K,"Mark fertilization, the joining of sperm and egg inside the ovule."
+s06-P138-3,Two places always mean two forms.,,,x,A different form would increase the count by one. The same form would leave it alone. Accept either prediction before the reveal.
+s06-P138-4,The short form is certainly extinct at 33.,,,A,At 44 the two sites show two forms together. At 33 both show the long forked form so the count falls to one.
+s06-P138-5,Every form died at its last find.,,,A,"Straight occurs at 55 and 44, forked at 44 and 33. Circle 44 for straight and 33 for forked. Later bodies might leave no trace."
+s06-P138-6,One empty bed would settle it.,,,A,A later find would show persistence. Repeated absences would strengthen the case for loss while leaving some uncertainty. Accept either supported outcome.
+s06-P139-1,An animal passed here.,,,x,A three-toed print in the mud is the observation.
+s06-P139-2,A gap in West means extinction everywhere.,,,A,At 44 the short straight form is missing in West but present in East. Either edge illustrates the limit of one site.
+s06-P139-3,Nothing could change the date because the first search proved extinction.,,,A,Later finds could weaken a loss claim. Repeated absences in suitable places could strengthen it. Accept either reasoned prediction.
+s06-P139-4,A single bed already proved extinction.,,,A,Loss looks more likely because extensive later searches found only the forked form and living surveys missed the straight form. Coverage is incomplete.
+s06-P139-5,Swimming alone shows the closest relatives.,,,C,The arms of the attachment meet at the same position in all three profiles. Steering in water is a possible function. Accept another plausible function.
+s06-P139-6,The earliest fossil must be the direct ancestor.,,,D,The short form at 55 and the forked form at 33 share the living shoulder layout. Separate lines could inherit it from a common ancestor. The finds cannot identify a direct ancestor. Accept other supported comparisons and limits.
