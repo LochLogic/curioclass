@@ -29,7 +29,7 @@ Observed ____ Predicted ____ What stays fixed ____
 
 Write on separate paper. Include dates, skills, merchants and scale limits for both markets. Label fact and prediction.
 
-English model after Hamerow. Heavy plows turned dense soil. Shared fields could require coordinated sowing and maintenance. Move each use one space right each year, wrapping around.
+English model after Hamerow. Heavy plows turned dense soil. Shared fields could require coordinated sowing and maintenance. Move each use one space left each year, wrapping around.
 
 | West | Center | East |
 | --- | --- | --- |
