@@ -17,8 +17,8 @@ Esta semana practicamos cómo medir un problema, elegir a quién pedir ayuda, re
 
 ## If unit 9 is omitted
 
-If your school skips this unit, the year skips practice in sizing and solving problems, asking for and offering help, starting a safe job, settling disagreements, thinking ahead for both people, saying no and taking turns leading and following.
+If your school skips this unit, the year skips practice in sizing and solving problems (g1-rds-solve-problems), asking for and offering help (g1-rel-ask-offer-help), starting a safe job (g1-sm-step-forward), settling disagreements (g1-rel-settle-disagreements), thinking ahead for both people (g1-rds-think-ahead), saying no (g1-rel-say-no) and taking turns leading and following (g1-rel-lead-follow).
 
 ## Si se omite la unidad 9
 
-Si la escuela omite esta unidad, este año se omite la práctica de medir y resolver problemas, pedir y ofrecer ayuda, empezar una tarea segura, resolver desacuerdos, pensar en las consecuencias para ambos, decir que no y turnarse para dirigir y seguir.
+Si la escuela omite esta unidad, este año se omite la práctica de medir y resolver problemas (g1-rds-solve-problems), pedir y ofrecer ayuda (g1-rel-ask-offer-help), empezar una tarea segura (g1-sm-step-forward), resolver desacuerdos (g1-rel-settle-disagreements), pensar en las consecuencias para ambos (g1-rds-think-ahead), decir que no (g1-rel-say-no) y turnarse para dirigir y seguir (g1-rel-lead-follow).
