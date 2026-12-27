@@ -14,9 +14,9 @@ Track cell boundaries, complete copies and the work of new cells.
 
 ## How the days run
 
-Enlarge the onion still. Rotate counter, boundary checker and recorder every five minutes. Trace copies on day 19 and compare profiles on day 20. On day 21 allow 20 minutes per stem draft before the separate exit. Give written feedback in 90 minutes for 30 pairs. Allow 40 supervised minutes for missing drafts before feedback.
+Enlarge the onion still. Rotate counter, boundary checker and recorder every five minutes. Trace copies on day 19 and compare profiles on day 20. On day 21 allow 20 minutes for the first stem draft, 15 for the second and five to check and finish before the separate exit. Give written feedback in 90 minutes for 30 pairs. Allow 40 supervised minutes for missing drafts before feedback.
 
-Say “invented for practice” for every constructed record. Allow a private written turn. Keep work in private folders. Give five supervised minutes for an owed ticket before returning answers. Allow ten minutes to sort thirty tickets.
+Say “invented for practice” for every constructed record. Ask nothing about health, bodies or beliefs. Allow a private written turn. Keep work in private folders. Give five supervised minutes for an owed ticket before returning answers. Allow ten minutes to sort thirty tickets.
 
 ## The ideas, at an adult's level
 
