@@ -131,3 +131,32 @@ card E60,60,60,folder,student,Distribute with the half slip only. Print question
 card E61,61,61,folder,student,Distribute with the half slip only. Print questions once on slip.
 repairs 63,63,63,folder,student,Student page front with the assigned repair and one matching independent case. Keep the independent detail covered through both guided rounds. Use one numbered strip as the revision slip.
 readiness 5,63,63 64,folder,student,Student page back. Two private decisions. Record separately. Return on day 64.
+unit 5 study-64,64,64,folder,student,courses/world-history-i/u05-1/study-64.md
+unit 5 study-65,65,65,folder,student,courses/world-history-i/u05-1/study-65.md
+unit 5 study-66,66,66,folder,student,courses/world-history-i/u05-1/study-66.md
+unit 5 study-67,67,67,folder,student,courses/world-history-i/u05-2/study-67.md
+unit 5 study-68,68,68,folder,student,courses/world-history-i/u05-2/study-68.md
+unit 5 study-69,69,69,folder,student,courses/world-history-i/u05-3/study-69.md
+unit 5 study-70,70,70,folder,student,courses/world-history-i/u05-3/study-70.md
+unit 5 study-71,71,71,folder,student,courses/world-history-i/u05-3/study-71.md
+unit 5 study-72,72,72,folder,student,courses/world-history-i/u05-4/study-72.md
+unit 5 e64,64,64,folder,student,courses/world-history-i/u05-1/e64.md Separate check evidence only.
+unit 5 e65,65,65,folder,student,courses/world-history-i/u05-1/e65.md Separate check evidence only.
+unit 5 e66,66,66,folder,student,courses/world-history-i/u05-1/e66.md Separate check evidence only.
+unit 5 e67,67,67,folder,student,courses/world-history-i/u05-2/e67.md Separate check evidence only.
+unit 5 e68,68,68 72,folder,student,courses/world-history-i/u05-2/e68.md Separate check evidence only.
+unit 5 e69,69,69,folder,student,courses/world-history-i/u05-3/e69.md Separate check evidence only.
+unit 5 e70,70,70,folder,student,courses/world-history-i/u05-3/e70.md Separate check evidence only.
+unit 5 e71,71,71,folder,student,courses/world-history-i/u05-3/e71.md Separate check evidence only.
+unit 5 e72,72,72,folder,student,courses/world-history-i/u05-4/e72.md Separate check evidence only.
+unit 5 field,71,71,folder,student,courses/world-history-i/u05-3/field.md
+unit 5 a4,73,73,folder,student,courses/world-history-i/u05-4/a4.md
+unit 5 a5,73,73,folder,student,courses/world-history-i/u05-4/a5.md
+unit 5 a6,73,73,folder,student,courses/world-history-i/u05-4/a6.md
+unit 5 grid,73,73,folder,student,courses/world-history-i/u05-4/grid.md
+unit 5 repairs,74,74,folder,student,courses/world-history-i/u05-4/repairs.md
+unit 5 readiness,74,74 75,folder,student,courses/world-history-i/u05-4/readiness.md
+unit 5 map draft,68,68 69 72 73 74,folder,student,Written feedback day 69. Score only the day 72 revision. Transfer once.
+unit 5 market draft,71,71 72 73 74,folder,student,Return written feedback and revise day 72. Score only revision. Transfer once.
+unit 5 booklet,73,73 74,folder,student,Detach first block at minute 13. Fold later sources separately.
+unit 5 folder and pencil,64,64 65 66 67 68 69 70 71 72 73 74,folder,student,Preplace private returns. Put away before checks.

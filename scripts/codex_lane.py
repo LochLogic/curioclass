@@ -1047,7 +1047,8 @@ class Lane:
             return 'ok'                       # CURIO_READ_PLANS=0: a plan with no days waits; read with its days
         key = '%s|%s' % (course, sec)
         pend = self._json('read-fixes.json').get(key)
-        if pend and not any(node_state(n) == 'fail' for n in [sn] + [x for _, x, _w in days]):
+        # a fix that ran leaves its nodes unread, not failed: a restart then goes on to the re-read (2026-12-26)
+        if pend and not pend.get('fixed') and not any(node_state(n) == 'fail' for n in [sn] + [x for _, x, _w in days]):
             self.drop_fix(key)                # fixed and re-read elsewhere (main) since
             pend = None
         if pend:
@@ -3394,6 +3395,17 @@ def _self_test_loop(R, stamp, old_dir):
     assert lane.read_section(c, '1.3') == 'ok' and not script and jobs() == ['rd1.3f']
     reset_reads()
     assert node_state('day:%s:6' % c) == 'fail' and '%s|1.3' % c in lane._json('read-tried.json')
+
+    # 16a. a restart between a fix and its re-read keeps the round
+    _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6 fixed before a restart\n')
+    lane.save_fix('%s|1.3' % c, {'reports': [], 'fixed': True, 'round': 2, 'firm': 2})
+    reset_reads()
+    events.clear()
+    script[:] = [rep_('PASS', 'Line: days %s 6' % c)]
+    assert lane.read_section(c, '1.3') == 'ok' and not script and not jobs() and lane._json('read-fixes.json') == {}
+    assert 'clean after 2 fix rounds' in (lane.dir / 'run.log').read_text(encoding='utf-8').splitlines()[-1]
+    _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6 edited\n')
+    reset_reads()
 
     # 16b. the combined path (2026-12-26): the switch takes N sections, one DAY job a lane; the reader fixes its own
     # findings; two fix rounds at most
