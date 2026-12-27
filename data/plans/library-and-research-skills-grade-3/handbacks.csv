@@ -97,3 +97,19 @@ from_day,to_day,what,where,minutes,error,note
 20,21,s03-X20j,Warm-up,0,J,Return privately in the folder before day 21. One assigned row only.
 20,21,s03-X20k,Warm-up,0,K,Return privately in the folder before day 21. One assigned row only.
 20,21,s03-X20l,Warm-up,0,L,Return privately in the folder before day 21. One assigned row only.
+21,22,s04-X21,Warm-up,5,B,Match each voice to a mark. Extend during independent search if needed.
+22,23,s04-X22,Set-up,2,A,Return early feedback privately. Retrace the link during five waiting minutes. Keep noon independent.
+23,24,s04-E1,Warm-up,5,A,One private packet after all reports. Act on one cue. Continue readiness repair during independent work.
+23,24,s04-E2,Warm-up,0,B,One private packet after all reports. Act on one cue. Continue readiness repair during independent work.
+23,24,s04-X23,Warm-up,0,B,One private packet after all reports. Act on one cue. Continue readiness repair during independent work.
+23,24,waiting card,Warm-up,0,,One private packet after all reports. Act on one cue. Continue readiness repair during independent work.
+24,25,s04-X24,Warm-up,2,C,Correct the marked field. Rebuild during the first five independent minutes if needed.
+25,26,s04-X25,Warm-up,5,G,Return the pond draft with a written cue. Mark a revision spot. Revise on day 27 before scoring.
+25,26,pond draft,Warm-up,0,,Inside the same feedback folder as s04-X25. Save the original for revision.
+26,27,s04-X26a,Groups,5,E,One combined reader repair. Give screened notes to makers in the final three minutes.
+26,27,s04-X26b,Groups,0,F,One combined reader repair. Give screened notes to makers in the final three minutes.
+27,28,s04-E3,Set-up,2,H,Return private results. Mark the next step and close the folder before the sitting.
+28,29,s04-E4,Set-up,0,C,Return privately before day 29 at the library table. Allow two minutes together for the packet outside class. Regroup on day 30.
+28,29,s04-E5,Set-up,0,D,Return privately before day 29 at the library table. Allow two minutes together for the packet outside class. Regroup on day 30.
+28,29,s04-E6,Set-up,0,E,Return privately before day 29 at the library table. Allow two minutes together for the packet outside class. Regroup on day 30.
+28,29,s04-E7,Set-up,0,F,Return privately before day 29 at the library table. Allow two minutes together for the packet outside class. Regroup on day 30.
