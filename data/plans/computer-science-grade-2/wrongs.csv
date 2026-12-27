@@ -202,3 +202,40 @@ s04-E4b,Another bird on dots.,,,E,Score the pair once. A correct addition with a
 s04-E5,Tap.,,,F,One slide then four taps instead of three. Accept the count or repeat control.
 s04-E6a,12 alone.,,,G,Accept any equivalent marker count label or drawing.
 s04-E6b,Stays because the name stays.,,,I,Judge the change from 12 to 11 independently of naming.
+s04-P21-1,Yellow tells how many.,,,B,Describe one leaf and then count it.
+s04-P21-2,Cross out touch after an extra turn.,,,F,Keep the action and stop after the second pass.
+s04-P21-3,Use two spaces for one leaf.,,,x,Touch a leaf and then just one space.
+s04-P21-4,Two yellow.,,,x,Check each wavy leaf against one picture.
+s04-P21-5,Change the color to a number.,,,B,Keep the color and amend the count.
+s04-P21-6,Show the earlier tray.,,,x,Match each new leaf to one drawing.
+s04-P21-7,Red on the first tray.,,,x,Align the pictures and find the extra one.
+s04-P21-8,Count one pot.,,,A,Trace from soil to tip.
+s04-P22-1,Ring misses a turn.,,,x,Move Ring to the start twice.
+s04-P22-2,Count sticks to decide prettiest.,,,C,Different people may like different pots with the same counts.
+s04-P22-3,Red.,,,x,Check which tray supplied the table.
+s04-P22-4,Hopping leads after the last toss.,,,x,Match one mark to each slip.
+s04-P22-5,Which game is the nicest?,,,C,Choose something to count in the game picture.
+s04-P22-6,Three hopping marks.,,,x,Trace each slip to its game.
+s04-P22-7,Point to the old row.,,,x,Match the changed game word to the picture.
+s04-P23-1,Pressing the circle.,,,x,Return to the intended signal.
+s04-P23-2,The repeat block.,,,x,Try the triangle press before counting blinks.
+s04-P23-3,Drawing still wins because the front seats chose it.,,,D,Match all four added votes to seats.
+s04-P23-4,Drawing wins both times.,,,D,Add the four puzzle slips.
+s04-P23-5,Secret slip.,,,x,Cover the slip and compare views.
+s04-P23-6,Both show drawing.,,,D,Check for the four extra votes.
+s04-P23-7,The tally proves which game is best.,,,C,Point to what each mark counts.
+s04-P24-1,A striped card.,,,x,Replay the first turn with the stripes.
+s04-P24-2,Pile B.,,,x,Align the stripes.
+s04-P24-3,Width keeps the two kinds apart.,,,J,Look at both labels on the No side.
+s04-P24-4,Width works because the flyers match.,,,J,Check both sides before stopping.
+s04-P24-5,Bird for both.,,,x,Trace the second picture for a beak.
+s04-P24-6,Give both sitters a yes for width.,,,J,Compare the span of each drawing with its height.
+s04-P24-7,Every seat has one.,,,D,Give tokens only where the invitation went.
+s04-P25-1,It stays at eight because the name stays.,,,I,Recount with the added cube.
+s04-P25-2,Change the box name to eight.,,,G,Point to what the box tracks.
+s04-P25-3,Yes for a narrow leaf.,,,x,Compare the drawing spans with the card upright.
+s04-P25-4,Both sides get bird.,,,x,Check each side against its examples.
+s04-P25-5,Pick bird for sitters because the sorter likes birds.,,,H,Follow the width question without looking at true labels.
+s04-P25-6,More misses for flying birds.,,,E,Check each prediction against the revealed label.
+s04-P25-7,After the first matching example.,,,x,Try all five before keeping a question.
+s04-P25-8,A shuffle changes the rule.,,,x,Check both sides with the same questions in the same order.

@@ -7,3 +7,8 @@ day,idea,kind,note
 18,The finished program does not show who made each decision,hidden,The trial and the choice that followed it help identify a contribution.
 19,A first trace must preserve the faulty program even when the intended run is clear,moves,The actual stopping point can disappear from memory after the repair.
 20,The same repeat number can work in one program and fail in another,many tries,Compare each run with its own plan before deciding whether to keep the count.
+21,How one leaf appears in a picture row and in a total,hidden,A single added picture changes the count but leaves its color word in place.
+22,The same tally can settle one question and leave another open,hidden,Counted picks show which game got more votes even when people disagree about what best means.
+23,Asking every seat can still leave a visible choice open to influence,hidden,Keep the same six invitations and compare what the next voter can see.
+24,A question that fits the first examples can fail on the same side later,many tries,Both sides must be checked against all eight labels before a question can be kept.
+25,Why two sitting birds receive the same wrong label,hidden,No sitting birds appeared during training. The first working question then sends both to the side learned from narrow leaves.
