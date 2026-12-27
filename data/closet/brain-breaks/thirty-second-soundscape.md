@@ -1,4 +1,4 @@
-title: Thirty-Second Soundscape
+title: Fifteen-Second Soundscape
 idea: Build a place out of nothing but sound.
 kind: call
 band: 9-12

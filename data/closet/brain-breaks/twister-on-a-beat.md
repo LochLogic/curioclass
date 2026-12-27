@@ -13,7 +13,7 @@ spanish: no: write new ones in Spanish
 source: Written for this card. Some lines may echo older twisters.
 
 ## Use this: Four beats. Bold lands on the beat.
-- **Tacked** a track to the **back** of the black **rack** in the pack on my **back**.
+- **Tacked** a track to the **back** of the black **sack** in the pack on my **back**.
 - **Tracy** tried **trading** a **tray** for a **train**.
 - **Pay** for the paint on the **plain** gray plane by **late** on a rainy **day**.
 - **Bring** back the bread and a **big** blue bag and a **book** in a basket of **bricks**.

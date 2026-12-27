@@ -13,7 +13,7 @@ spanish: no: write new ones in Spanish
 source: Written for this card. Some lines may echo older twisters.
 
 ## Use this: The three lines, and three more for next time
-- **Band 1:** Big bass drums boom.
+- **Band 1:** Big blue drums boom.
 - **Band 2:** Tiny trumpets toot.
 - **Band 3:** Little lutes go la la la.
 - **Next time:** Jolly jesters jingle. Purple pipes play. Clever cats clap.
