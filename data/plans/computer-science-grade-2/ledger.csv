@@ -416,11 +416,11 @@ computer-science-grade-2,u04-1,25,case,cubes in the bin,Day 25 swap eight for ni
 computer-science-grade-2,u04-1,25,case,flyers and sitters,Keep the width rule while comparing errors across poses.,written,
 computer-science-grade-2,u04-1,25,case,wide leaf guess,E25 account for a bird prediction.,written,
 computer-science-grade-2,u04-1,25,case,folder covers,Second observation group makes a question for choosing a cover.,written,
-computer-science-grade-2,u04-1,,case,flag records,Day 26 separate length and pattern records.,planned,
-computer-science-grade-2,u04-1,,case,class sign slips,Day 26 explain the reach of a station invitation.,planned,
-computer-science-grade-2,u04-1,,case,dotted backgrounds,Day 26 trace the two backgrounds to the missing example.,planned,
-computer-science-grade-2,u04-1,,case,bell slide and taps,Day 26 diagnose an extra tap.,planned,
-computer-science-grade-2,u04-1,,case,marker tray,Day 26 give a lasting name for the changing amount.,planned,
+computer-science-grade-2,u04-1,26,case,flag records,Day 26 separate length and pattern records.,written,
+computer-science-grade-2,u04-1,26,case,class sign slips,Day 26 explain the reach of a station invitation.,written,
+computer-science-grade-2,u04-1,26,case,dotted backgrounds,Day 26 trace the two backgrounds to the missing example.,written,
+computer-science-grade-2,u04-1,26,case,bell slide and taps,Day 26 diagnose an extra tap.,written,
+computer-science-grade-2,u04-1,26,case,marker tray,Day 26 give a lasting name for the changing amount.,written,
 computer-science-grade-2,u05-1,,term,tool,"review of computer-science-grade-1 u01-1 [tool]. A helper for a job, such as a signal.",planned,yes
 computer-science-grade-2,u05-1,,term,job,review of computer-science-grade-1 u01-1 [job]. Review a task on day 28. Add occupation on day 30.,planned,no
 computer-science-grade-2,u05-1,,term,key,review of computer-science-grade-1 u01-1 [key]. Press to bring up the chosen picture.,planned,no
@@ -554,3 +554,24 @@ computer-science-grade-2,u04-1,24,skill,g2-ai-training-data,"Check every label u
 computer-science-grade-2,u04-1,25,skill,g2-ai-training-data,Compare errors by pose under a fixed width rule and explain a guess from the examples.,written,
 computer-science-grade-2,u04-1,25,skill,g2-data-questions,Complete the second observation group with a new choice.,written,
 computer-science-grade-2,u04-1,25,investigation,five guesses under one rule,"Hide labels, predict from width and compare observed misses for each bird pose.",written,
+computer-science-grade-2,u04-1,26,none,year-end check for unit 4,Individual paper and picture evidence. Transfer the question observation once. No new teaching.,written,
+computer-science-grade-2,u04-1,27,model,system-diagram,review of computer-science-grade-2 u01-1 [system-diagram]. Sort the pictured light reading by its direction.,written,
+computer-science-grade-2,u04-1,27,routine,label and swap,review of computer-science-grade-2 u03-1 [label and swap]. Keep the counter label and update the remaining count.,written,
+computer-science-grade-2,u04-1,27,routine,reset and retest,review of computer-science-grade-2 u03-1 [reset and retest]. Replay the two visits from the start.,written,
+computer-science-grade-2,u04-1,27,routine,try the features in order,review of computer-science-grade-2 u04-1 [try the features in order]. Keep the first clean split across the entire set.,written,
+computer-science-grade-2,u04-1,27,model,training-set,review of computer-science-grade-2 u04-1 [training-set]. Review the width split before the new frame task.,written,
+computer-science-grade-2,u04-1,27,model,data-table,review of computer-science-grade-2 u04-1 [data-table]. Separate the stamp count and description.,written,
+computer-science-grade-2,u04-1,27,term,input,review of computer-science-grade-2 u01-1 [input]. Information going into the computer.,written,no
+computer-science-grade-2,u04-1,27,term,light sensor,review of computer-science-grade-2 u01-1 [light sensor]. Takes in information about light.,written,no
+computer-science-grade-2,u04-1,27,term,repeat block,review of computer-science-grade-2 u03-1 [repeat block]. Count one visit per pass.,written,no
+computer-science-grade-2,u04-1,27,term,value,review of computer-science-grade-2 u03-1 [value]. Compare what is inside the box across two moments.,written,no
+computer-science-grade-2,u04-1,27,case,light sensor card,Sort a sensor reporting a light reading to a computer.,written,
+computer-science-grade-2,u04-1,27,case,strip and stamp cards,Measure one strip and distinguish a stamp count from its shape.,written,
+computer-science-grade-2,u04-1,27,case,mat vote and middle seats,Refine the mat question and trace missing invitations.,written,
+computer-science-grade-2,u04-1,27,case,two bird visits,"Repair three visits to two, trace the width guesses and remove one counter.",written,
+computer-science-grade-2,u04-1,27,case,kite tails,Separate two lengths from two pattern records.,written,
+computer-science-grade-2,u04-1,27,case,reading rug,Ask a checkable question about two possible locations.,written,
+computer-science-grade-2,u04-1,27,case,poster clubs,Compare morning and afternoon invitations.,written,
+computer-science-grade-2,u04-1,27,case,square frames,Test three pictures and link a miss to an absent kind.,written,
+computer-science-grade-2,u04-1,27,case,knock and stamp,Find the third stamp before a final wave.,written,
+computer-science-grade-2,u04-1,27,case,Pine route,Give a lasting label and compare the same word across a stop.,written,

@@ -57,3 +57,4 @@ from_day,to_day,what,where,minutes,error,note
 25,27,s04-X25,repair,5,,"Last five minutes. Replay the rule, repeat and counter box together."
 25,27,s04-E1,repair,4,,Middle four minutes. Both groups get private drawings back. Repair question and invitation together.
 26,27,s04-E2a s04-E2b s04-E2c s04-E2d s04-E3a s04-E3b s04-E4a s04-E4b s04-E5 s04-E6a s04-E6b,repair,5,,"First five minutes for data. Share the middle and last blocks already counted for questions, sorter and program. Return all cues privately before retries."
+27,28,s04-P27-X2a s04-P27-X2b s04-P27-X2c s04-P27-X2d s04-P27-X1 s04-P27-X3a s04-P27-X3b s04-P27-X4a s04-P27-X4b s04-P27-X5 s04-X27a s04-X27b,warm-up,1,,In the first minute return day 27 retries privately in folders. Trace the marked cue. Leave both attempts separate.
