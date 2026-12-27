@@ -21,6 +21,6 @@ Pause after the bag, the filter and the last two frames together.
 
 ## Unfold after viewing
 
-A separate instrument read one short DNA stretch as TAC CCT. A chain record lists oval, bar.
+Two more entries for this sample. DNA stretch: TAC CCT. Chain: oval, bar.
 
-What needed another method? ________________________________________
+Could the camera have shown either entry? ________________________________________
