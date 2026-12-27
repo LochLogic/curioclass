@@ -96,3 +96,29 @@ block 2 revision,29,29 30,private folder,student,Draft on the existing turn and 
 block 3 revision,39,39 40,private folder,student,Unscored draft on the selected piece and job study plan line. Keep written comments for revision on day 40.,no
 outside job card,43,43 44,closed check folder,student,Assign only one of four forms outside all studied clusters.,no
 course check sheet,43,43 44,closed check folder,student,Two sides. Collect closed with the assigned card and any extra working.,no
+draft range,46,46 52 53 54,private folder,student,range.md. Save the original with written feedback and revision.,yes 53
+draft timing,47,47 52 53 54,private folder,student,timing.md. Save the original with written feedback and revision.,yes 53
+draft experience,47,47 52 53 54,private folder,student,experience.md. Save the original with written feedback and revision.,yes 53
+draft decision,47,47 52 53 54,private folder,student,decision.md. Save the original with written feedback and revision.,yes 53
+draft fallback,48,48 52 53 54,private folder,student,fallback.md. Save the original with written feedback and revision.,yes 53
+draft downturn,48,48 52 53 54,private folder,student,downturn.md. Save the original with written feedback and revision.,yes 53
+draft outlook,49,49 52 53 54,private folder,student,outlook.md. Save the original with written feedback and revision.,yes 53
+draft team,49,49 52 53 54,private folder,student,team.md. Save the original with written feedback and revision.,yes 53
+draft region,50,50 52 53 54,private folder,student,region.md. Save the original with written feedback and revision.,yes 53
+draft recruiting,51,51 52 53 54,private folder,student,recruiting.md. Save the original with written feedback and revision.,yes 53
+private retry slip,54,54 55,private folder,student,retry.md. Issue only the assigned line. Use the first five independent minutes before rewriting. Return a written cue.,no
+section references,45,45 46 47 48 49 50 51 52 53 54,teacher file,room,"opener.md, record.md, pictures.md and practice.md. Copy public fragments only.",no
+repair strips,45,45 46 47 48 49 50 51 52 53 54,teacher file,room,repair-a.md through repair-m.md. Keep key-repairs.md covered. Use one priority at a time.,no
+paper supplies,45,45 46 47 48 49 50 51 52 53 54,private folder,student,"Scrap boards, pencils, private folders, paper slips and covered checks.",no
+job cards and share strips,45,45 46 47 51 52 54,private folder,student,study.md with matching field-01.md through field-14.md strips. Retain private notes.,no
+sealed field variants,48,48 51,private folder,student,case-01.md through case-14.md. Cut apart and issue only the assigned insert. File responses on draft fallback or draft recruiting.,no
+written feedback slip,46,46 47 48 49 50 51 52 53 54,private folder,student,feedback.md on folder reverse. Store revisions with numbered drafts.,no
+earnings practice,46,46 47,private folder,student,earnings.md. Print beside the daily draft area.,no
+access practice,47,47,private folder,student,access.md. Print beside the daily draft area.,no
+needs practice,48,48,private folder,student,needs.md. Print beside the daily draft area.,no
+counts practice,49,49,private folder,student,counts.md. Print beside the daily draft area.,no
+wage practice,50,50,private folder,student,wage.md. Print beside the daily draft area.,no
+studio practice,51,51,private folder,student,studio.md. Print beside the daily draft area.,no
+unseen data sheet,53,53 54,private folder,student,unseen.md with marking record. Print questions only on the assessment page.,no
+unseen readings teacher key,53,53,teacher file,room,key-short.md for teacher after collection.,no
+next unit readiness,54,54 56,private folder,student,readiness.md with next-note.md separately detachable.,no
