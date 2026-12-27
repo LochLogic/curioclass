@@ -1,2 +1,16 @@
 when,course,day,column,scope_value,proposed
 2026-12-26 02:52:56,biology,1,retrieves,,s8-senses-brain
+2026-12-26 16:31:03,biology,14,retrieves,,s8-genes-proteins-traits;s8-cell-parts-function;s8-growth-factors;bio-body-systems
+2026-12-26 16:31:03,biology,15,retrieves,,bio-homeostasis-feedback
+2026-12-26 16:31:03,biology,16,retrieves,,bio-homeostasis-feedback
+2026-12-26 16:31:03,biology,17,retrieves,,bio-homeostasis-feedback
+2026-12-26 16:31:03,biology,18,retrieves,,s8-growth-factors;bio-homeostasis-feedback
+2026-12-26 16:31:03,biology,19,note,No phase names; begin from a fertilised cell and preserve information through divisions.,No phase names; begin from a fertilized cell and preserve information through divisions.
+2026-12-26 16:31:03,biology,19,retrieves,,bio-homeostasis-feedback
+2026-12-26 16:31:03,biology,20,retrieves,,bio-body-systems
+2026-12-26 16:31:03,biology,21,note,"Image counts and specialised-cell evidence together, no memorised phase sequence.","Image counts and specialized-cell evidence together, no memorized phase sequence."
+2026-12-26 16:31:03,biology,21,retrieves,,bio-body-systems
+2026-12-26 16:31:03,biology,22,retrieves,,bio-homeostasis-feedback
+2026-12-26 16:31:03,biology,23,retrieves,,bio-body-systems
+2026-12-26 16:31:03,biology,25,skills,bio-dna-to-protein; bio-mitosis-differentiation,bio-dna-to-protein; bio-mitosis-differentiation; s7-reactions-atoms; s7-food-molecules
+2026-12-26 16:31:03,biology,25,retrieves,,bio-homeostasis-feedback
