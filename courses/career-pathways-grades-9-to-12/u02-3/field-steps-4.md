@@ -37,6 +37,6 @@ Curio Class, 2026, invented for practice.
 
 **70** One shelf holds 89 kg and another 78 kg. The gap is 89 − 78 = 11 kg regardless of which shelf is on the left.
 
-**deeper-65** On a common scale, plot 29 in spring and 43 in fall. Join that series with a solid rising line. Use a separate dashed line for the other series.
+**deeper-65** On a common scale, plot 29 in spring and 43 in fall. Join that series with a solid rising line. Use a separate dashed line for the other series. If that series reads 17 in spring, the spring total is 29 + 17 = 46. Check 46 − 17 = 29.
 
 **route-65** A fall course has 43 reading hours and 29 studio hours. The fall load is 43 + 29 = 72 hours. Keep spring hours separate.

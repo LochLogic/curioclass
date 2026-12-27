@@ -1097,3 +1097,5 @@ s02-X230,Cleaning time can be dropped,,,G,Restore the cleaning interval before c
 s02-X241,Leave out the landing,,,G,Reserve the required level space before testing the sloped run.
 s02-X252,One post is almost enough,,,H,Test whether the proposed coverage serves every additional visit.
 s02-X295,Every program accepts all training,,,C,Compare the claimed transfer with the receiving program's confirmed credits.
+s02-P35-4,Attendance fell by 5%.,,,E,Five is the gap in students. Divide each count by the 30 enrolled before comparing shares.
+s02-P36-3,Neither year needs relief because both railing counts fit.,,,G,Pair railings with hydrants in each year before testing crew capacity.
