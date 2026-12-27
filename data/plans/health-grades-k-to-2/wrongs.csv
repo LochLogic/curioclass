@@ -550,13 +550,13 @@ s13-E9,Refuse and leave but keep it secret.,,,H,"Refuse, take any workable way c
 s13-E10,Most smoke or vape.,,,I,Most do neither. Record a single product as partial and clarify privately.
 s13-E11a,Right beside the pot to see it better.,,,R,Record the placement for 11b. A safe spot is clear of heat. Score only the combined health link once.
 s13-E11b,The table is ugly.,,,J,Credit any viable placement supported by a unit health fact. Use the child's mark and reason together. No second penalty for placement.
-s13-E12,Go back for the bag first.,,,K,Avoid fire or smoke.
-s13-E13,Running puts it out faster.,,,L,Rolling helps extinguish burning clothes.
-s13-E14,It's safe to touch with an adult there.,,,M,Indicate a possible burn.
-s13-E15,It's safe to try medicine alone.,,,N,Link wrong medicine to illness.
-s13-E16,It's safe to taste a little.,,,O,Indicate sickness from swallowing cleaner.
-s13-E17,Buckles are only for long rides.,,,P,Connect a proper restraint to protection in a crash even on this ride.
-s13-X66,Sun Market alone.,,,E,For the location retry give the market and changed stall. For another missed step record only that step separately using the matching contrast in field 4.
+s13-E12,Go back for the bag first.,,,K,"Name a true danger that staying out avoids, such as smoke, flames, heat, falling things or a rescuer having to go in. A rule alone isn't enough."
+s13-E13,Running puts it out faster.,,,L,Link rolling to putting out the flames or stopping them from burning the child more. A rule alone isn't enough.
+s13-E14,It's safe to touch with an adult there.,,,M,"Name a true way the stove could hurt the child, such as a burn, a hot spill or clothes catching fire. A rule alone isn't enough."
+s13-E15,It's safe to try medicine alone.,,,N,"Name any true harm to Bea from medicine taken without an adult, such as getting sick from the wrong medicine or too much. A rule alone isn't enough."
+s13-E16,It's safe to taste a little.,,,O,"Name any true harm from the cleaner, such as sickness if swallowed or hurt eyes or skin from a spray or spill. A rule alone isn't enough."
+s13-E17,Buckles are only for long rides.,,,P,"Name a true way the check protects the child, such as the buckle holding the child in a crash or sudden stop or the adult finding a loose buckle that wouldn't hold. A rule alone isn't enough."
+s13-X66,Sun Market alone.,,,E,"For the location retry the changed stall is what matters, so the stall alone counts and the market alone does not. For another missed step record only that step separately, using its retry row in Check day readings."
 s13-P62-1,Points to the hurt ankle alone.,,,x,Indicate a helper able to act on Ari’s hurt in either setting.
 s13-P62-2,"Teacher, come quick!",,,C,"Address a helper, name the hurt and ask for help."
 s13-P62-3,Send Kai away alone.,,,x,Show a way to get adult care for Kai.
@@ -591,12 +591,12 @@ s13-P66-6,There are no cars here.,,,G,Connect falling in the skid to protecting 
 s13-P66-7,Say no and leave but tell nobody.,,,H,"Refuse, move clear and tell a trusted adult about the vape. Note the selected step."
 s13-P66-8,Most grown-ups vape.,,,I,Reject the new claim using the US majority fact about both products.
 s13-P66-9,The helmet looks nicer.,,,J,Give a health fact supporting the choice over a cap.
-s13-P66-10,Run in for the bag.,,,K,Link staying outside to avoiding smoke or flames.
-s13-P66-11,Running works faster.,,,L,Link rolling to putting out the fire on the coat.
-s13-P66-12,The cook makes it safe to touch.,,,M,Connect distance to avoiding a burn from the pan or its contents.
-s13-P66-13,I can try either one.,,,N,Link the risk of mixing up medicines to getting sick.
-s13-P66-14,A little cleaner is fine.,,,O,Connect eating the peach to swallowing cleaner and getting sick.
-s13-P66-15,The trip is too short to buckle up.,,,P,Connect the restraint to holding the child in a crash despite the short ride.
+s13-P66-10,Run in for the bag.,,,K,"Name a true danger of going back in, such as smoke, flames or falling things."
+s13-P66-11,Running works faster.,,,L,Link rolling to putting out the fire or stopping it from burning the child more.
+s13-P66-12,The cook makes it safe to touch.,,,M,"Name a true way the pan could hurt the child, such as a burn or a hot spill."
+s13-P66-13,I can try either one.,,,N,"Name any true harm from medicine taken without an adult, such as getting sick from the wrong medicine or too much."
+s13-P66-14,A little cleaner is fine.,,,O,"Name any true harm from the cleaner, such as getting sick from eating the peach or hurt skin from touching the spill."
+s13-P66-15,The trip is too short to buckle up.,,,P,Say the seat and buckle hold the child in a crash or keep the child from being thrown or hurt.
 s13-P66-16,Wait by the flowers.,,,Q,Locate the doctor at the staffed bread stall.
 s13-P66-17,Lean over the tea.,,,R,Mark a spot clear of the moving hot tea.
 s13-P66-18,Something happened.,,,C,Report the child’s breathing emergency.
