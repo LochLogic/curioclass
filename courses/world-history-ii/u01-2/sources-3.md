@@ -11,7 +11,7 @@ credit: ours
 
 **England.** Opponents feared James II would impose Catholic rule and override law. They invited William. The 1689 Bill of Rights barred suspension of laws by royal authority without Parliament’s consent. Raising money for the crown required a parliamentary grant. Voting remained restricted.
 
-**Russia under Peter.** Western models shaped army training and civil ranks. Serfs could be forced to labor and prevented from leaving. The 1721 mill decree allowed merchants to acquire villages with bound inhabitants for manufacturing.
+**Russia under Peter.** Western models shaped army training and civil ranks. Landlords could force serfs to labor and stop them leaving. The 1721 mill decree allowed merchants to acquire villages with bound inhabitants for manufacturing.
 
 **Dated strips.** Sweden acquired Baltic territory in 1648. Russia took Livonia in the 1721 settlement. Prussia expanded its army across the seventeenth and eighteenth centuries. At its height the Polish-Lithuanian Commonwealth included much of Ukraine and contested Baltic lands. Its neighbors divided territory in 1772, 1793 and 1795.
 
