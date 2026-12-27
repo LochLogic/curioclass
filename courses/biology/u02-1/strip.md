@@ -12,10 +12,10 @@ Mark each frame R for recording or P for paper replay (invented for practice). I
 
 | Frame | Checked | Source | Detail I could see or could not read |
 |---|---|---|---|
-| Bag | □ | ___ | _____________________ |
-| Filter | □ | ___ | _____________________ |
-| Upper layer | □ | ___ | _____________________ |
-| Cleanup | □ | ___ | _____________________ |
+| 1. ________ | □ | ___ | _____________________ |
+| 2. ________ | □ | ___ | _____________________ |
+| 3. ________ | □ | ___ | _____________________ |
+| 4. ________ | □ | ___ | _____________________ |
 
 Before and after
 
