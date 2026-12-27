@@ -18,11 +18,11 @@ Return the six rows face down. Repeat the setups for 12 to 17. “Use the other 
 
 ## Day 66 / help
 
-Show one directory strip per plan. Use loose response leaves for 3 through 6.
+During collection before item 1 say once for both maps, “Use a person's symbol or name.” Show one directory strip per plan. Point to each place as you name the roles evenly. Use loose response leaves for 3 through 6.
 
-**E1** Nia feels dizzy during art. From the left, the teacher is by the worktable, the nurse in the health room and the guard outside at the street. Use a person's symbol or name. Mark where Nia can get help at school.
+**E1** Nia feels dizzy in art. Teacher at the table, nurse in the health room, guard at the street. Mark where Nia can get help at school.
 
-**E2** Minh has been feeling ill. A trusted adult is taking him to see someone who can check why. From the left, the clinic doctor is in, the health center nurse is away, the crossing guard and the firefighter at the station are on duty. Use a person's symbol or name. Show where Minh can get that check.
+**E2** Minh needs an illness check. Clinic doctor here, health center nurse away, guard and firefighter on duty. Show where Minh can get that check.
 
 **E3** Sam falls on the library steps and hurts a leg. You're safe on the landing. A librarian is by the door. Show the first thing to do for Sam.
 

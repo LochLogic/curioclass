@@ -13,7 +13,7 @@ Private copy for __________________
 
 Heard today (circle)   62   63   64   65   66
 
-Use shown, shown with help or not yet seen per step. Leave unseen turns blank. Record partial evidence separately. Access alone needs no help mark.
+Use shown, shown with help or not yet seen per step. Mark shown with help when a step appears on some tries or only on a successful prompted retry. Keep independent attempts and prompted retries separate. Leave unobserved steps blank. Record partial evidence separately. Access alone needs no help mark.
 
 | Evidence | Alone | Retry |
 |---|---|---|
