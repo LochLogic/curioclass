@@ -19,7 +19,7 @@ During the Fish Wars, officials arrested Tribal fishers off reservations. Fisher
 
 In 1974 Judge George Boldt reaffirmed treaty fishing rights. The treaty nations were entitled to half the harvestable salmon and steelhead and gained an equal voice in managing fisheries with the state.
 
-The Tribe describes that split as losing half of what was rightfully theirs. Warming water and pollution still threaten salmon. Today the Puyallup Tribe raises salmon and defends treaty rights.
+The Tribe describes that split as losing half of what was rightfully theirs. Warming water and pollution still threaten salmon. The treaty remains in force. Today the Puyallup Tribe raises salmon and defends treaty rights.
 
 Curio Class summary of the Puyallup Tribe’s 50-year reflection.
 

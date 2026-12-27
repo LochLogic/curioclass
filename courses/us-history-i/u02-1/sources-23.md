@@ -13,15 +13,15 @@ In 1787 delegates at the Philadelphia Convention drafted a Constitution for stat
 
 **Article I, section 2. Three-fifths clause.** “Representatives and direct Taxes shall be apportioned among the several States which may be included within this Union, according to their respective Numbers, which shall be determined by adding to the whole Number of free Persons, including those bound to Service for a Term of Years, and excluding Indians not taxed, three fifths of all other Persons.”
 
-Apportioned means divided among states. Including three fifths of the enslaved population increased enslavers’ political influence compared with excluding that population. This calculation assigned neither votes nor human worth.
+Apportioned means divided among states. “All other Persons” means people enslavers held in slavery. The count gave them no vote and measures no one’s worth.
 
 **Article I, section 9. Slave trade clause.** “The Migration or Importation of such Persons as any of the States now existing shall think proper to admit, shall not be prohibited by the Congress prior to the Year one thousand eight hundred and eight, …”
 
-Congress could not ban forced importation into permitting original states before 1808. States could prohibit it themselves.
+“Such Persons” means captive Africans brought by force. Admit means allow to enter. Prior to means before.
 
 **Article IV, section 2. Fugitive slave clause.** “No Person held to Service or Labour in one State, under the Laws thereof, escaping into another, shall, in Consequence of any Law or Regulation therein, be discharged from such Service or Labour, but shall be delivered up on Claim of the Party to whom such Service or Labour may be due.”
 
-On an enslaver’s claim, escape across a state line could lead to forced return despite local laws.
+“Held to Service or Labour” includes people held in slavery. Discharged means freed. “Delivered up” means forcibly returned. For people who escaped slavery, the “Party” is the enslaver.
 
 20-CON. Public domain excerpts. Curio Class glosses.
 
