@@ -1476,3 +1476,77 @@ s10-X149j,"37, 31, 25.",,,J,Omits a supplied starting term.
 s10-X149k,It stays eleven.,,,M,Assumes a constant difference between patterns from the first pair alone.
 s10-X149l,52 pages alone.,,,K,Interprets a contextual point without identifying both quantities.
 s10-X149m,"The tens row is 2,035.",,,L,Leaves the tens partial product in the ones position.
+s10-P135-1,The size of the dot alone tells its position.,,,x,Check the specific marks or reasoning against the example.
+s10-P135-2,The parallel lines cross.,,,x,Check the specific marks or reasoning against the example.
+s10-P135-3,The middle is 0.261.,,,C,Uses unequal gaps for equal numerical intervals on one axis.
+s10-P135-4,It tells how long each line is.,,,x,Check the specific marks or reasoning against the example.
+s10-P135-5,Shade a whole box.,,,D,Marks a grid cell instead of an intersection.
+s10-P135-6,Circle a different zero on each axis.,,,B,Places the axes' zeros at different crossing points.
+s10-P135-7,"Put 1 and 2 one space apart, then skip two spaces to 3.",,,C,Uses unequal gaps for equal numerical intervals on one axis.
+s10-P135-8,Color the boxes above both dots.,,,D,Marks a grid cell instead of an intersection.
+s10-P135-9,"The top runs from (8,2) to (8,5).",,,A,Reverses the two coordinates.
+s10-P136-1,"Add 1,206 and 804 to get 2,010.",,,L,Leaves the tens partial product in the ones position.
+s10-P136-2,"Both walks end at (3,8).",,,A,Reverses the two coordinates.
+s10-P136-3,The height stays fixed.,,,A,Reverses the two coordinates.
+s10-P136-4,Neither point can be marked.,,,E,Rejects an axis point because a coordinate is zero.
+s10-P136-5,"Mark (11,4) and (7,1).",,,A,Reverses the two coordinates.
+s10-P136-6,The heights are 4 and 1.,,,A,Reverses the two coordinates.
+s10-P136-7,"Read (11,4) for the higher stop.",,,A,Reverses the two coordinates.
+s10-P137-1,The quotient is 4½.,,,x,Check the specific marks or reasoning against the example.
+s10-P137-2,"Mark (3,8).",,,A,Reverses the two coordinates.
+s10-P137-3,Use nine and seven spaces on both grids.,,,C,Uses unequal gaps for equal numerical intervals on one axis.
+s10-P137-4,The dot has no pair.,,,E,Rejects an axis point because a coordinate is zero.
+s10-P137-5,Shade the two nearby boxes.,,,D,Marks a grid cell instead of an intersection.
+s10-P137-6,"A is (1,2¾) and B is (½,4).",,,A,Reverses the two coordinates.
+s10-P137-7,A fourth takes one space on both.,,,C,Uses unequal gaps for equal numerical intervals on one axis.
+s10-P138-1,Both must have four equal sides.,,,F,Reverses category inclusion.
+s10-P138-2,They are equal.,,,x,Check the specific marks or reasoning against the example.
+s10-P138-3,Every parallelogram must have four right angles.,,,F,Reverses category inclusion.
+s10-P138-4,Only squares can be rhombuses.,,,F,Reverses category inclusion.
+s10-P138-5,Tilting removes the right angles.,,,x,Check the specific marks or reasoning against the example.
+s10-P138-6,Nest parallelograms inside rectangles.,,,F,Reverses category inclusion.
+s10-P138-7,Only squares fit the inner group.,,,F,Reverses category inclusion.
+s10-P139-1,"Add 1,208 and 1,812 to get 3,020.",,,L,Leaves the tens partial product in the ones position.
+s10-P139-2,Neither test admits two pairs.,,,G,Excludes parallelograms from trapezoids.
+s10-P139-3,Rectangles lie outside trapezoids.,,,G,Excludes parallelograms from trapezoids.
+s10-P139-4,Circle only one.,,,G,Excludes parallelograms from trapezoids.
+s10-P139-5,All parallelograms belong inside rhombuses.,,,F,Reverses category inclusion.
+s10-P139-6,Point from parallelogram to rectangle for “is a kind of.”,,,F,Reverses category inclusion.
+s10-P140-1,2.143 leaves both trades undone.,,,x,Check the specific marks or reasoning against the example.
+s10-P140-2,Two pairs are too many.,,,G,Excludes parallelograms from trapezoids.
+s10-P140-3,Every quadrilateral is a rhombus.,,,F,Reverses category inclusion.
+s10-P140-4,Every quadrilateral has two parallel pairs.,,,F,Reverses category inclusion.
+s10-P140-5,No exception exists because parallelograms have two pairs.,,,F,Reverses category inclusion.
+s10-P140-6,Every parallelogram inherits four right angles from rectangles.,,,F,Reverses category inclusion.
+s10-P140-7,Some means exactly one.,,,x,Check the specific marks or reasoning against the example.
+s10-P141-1,72 units comes from subtracting the width.,,,x,Check the specific marks or reasoning against the example.
+s10-P141-2,The rectangle group gives all parallelograms four right angles.,,,F,Reverses category inclusion.
+s10-P141-3,All rectangles must then be squares.,,,F,Reverses category inclusion.
+s10-P141-4,Only squares are rectangles.,,,F,Reverses category inclusion.
+s10-P141-5,All rhombuses must have right angles.,,,F,Reverses category inclusion.
+s10-P141-6,Tilted squares cannot be rectangles.,,,F,Reverses category inclusion.
+s10-P141-7,Four equal sides alone force square corners.,,,F,Reverses category inclusion.
+s10-P142-1,The third cannot be isosceles.,,,H,Excludes equilateral triangles from isosceles triangles.
+s10-P142-2,It is a right triangle.,,,x,Check the specific marks or reasoning against the example.
+s10-P142-3,The triangle is acute.,,,x,Check the specific marks or reasoning against the example.
+s10-P142-4,The marked angle is smaller than a right angle.,,,x,Check the specific marks or reasoning against the example.
+s10-P142-5,A rectangle with unequal adjacent sides cannot fit four right angles.,,,F,Reverses category inclusion.
+s10-P143-1,Start with 10.,,,J,Omits a supplied starting term.
+s10-P143-2,0.708 is greater.,,,x,Check the specific marks or reasoning against the example.
+s10-P143-3,Begin at 7 and 14.,,,J,Omits a supplied starting term.
+s10-P143-4,Match 13 with 20.,,,I,Pairs terms from different table positions.
+s10-P143-5,The first stage has 13 and 20.,,,J,Omits a supplied starting term.
+s10-P143-6,Compare 17 with 20.,,,I,Pairs terms from different table positions.
+s10-P143-7,The column starting with 13 adds 4.,,,J,Omits a supplied starting term.
+s10-P144-1,8.12 ignores both trades.,,,x,Check the specific marks or reasoning against the example.
+s10-P144-2,Four marks disappeared.,,,x,Check the specific marks or reasoning against the example.
+s10-P144-3,The second always has ten more.,,,M,Assumes a constant difference between patterns from the first pair alone.
+s10-P144-4,Pair the old 18 with the new 10.,,,I,Pairs terms from different table positions.
+s10-P144-5,"Only the first pile changes, so four are lost.",,,x,Check the specific marks or reasoning against the example.
+s10-P144-6,The total grows by four.,,,x,Check the specific marks or reasoning against the example.
+s10-P145-1,"Add 603 and 1,206 to get 1,809.",,,L,Leaves the tens partial product in the ones position.
+s10-P145-2,Use the position number and one term.,,,I,Pairs terms from different table positions.
+s10-P145-3,"Plot (12,6).",,,A,Reverses the two coordinates.
+s10-P145-4,Pair 16 with 29.,,,I,Pairs terms from different table positions.
+s10-P145-5,"Mark 1, 4 and 7 at uneven intervals on x.",,,C,Uses unequal gaps for equal numerical intervals on one axis.
+s10-P145-6,The second is always four more.,,,M,Assumes a constant difference between patterns from the first pair alone.
