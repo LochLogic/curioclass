@@ -59,10 +59,8 @@ from_day,to_day,what,where,minutes,error,note
 39,40,s03-P39-1,Exit,5,,Written feedback and correction. Score both versions together on day 41.
 39,40,s03-X39,Launch,1,,Hand out with P32 at entry. Review the tracer limit in Launch.
 40,43,s03-X40,Groups,1,,Return privately in one folder.
-41,43,s03-E1,Groups,1,,Return privately in one folder.
-41,43,s03-E2,Groups,1,,Return privately in one folder.
-42,43,s03-E3,Groups,1,,Return privately in one folder.
-42,43,s03-E4,Groups,1,,Return privately in one folder.
+41,43,s03-E1 s03-E2,Groups,1,,Return privately in one folder.
+42,43,s03-E3 s03-E4,Groups,2,,Return privately in one folder.
 37,39,Pond models,Teach,2,,Read written feedback before day 40 revision.
 38,39,Pond explanations,Teach,3,,Keep the first versions.
 40,43,Corrected procedure and translation,model,1,,Return with the portfolio. Identify the procedure or translation contrast in model repairs.
