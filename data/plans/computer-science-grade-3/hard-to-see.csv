@@ -9,3 +9,5 @@ day,idea,kind,note
 8,A change can affect just one of two runs.,many tries,Repeat both starts after an edit to see which finish stayed the same.
 9,A working first trial can hide a gap in the other path.,many tries,The second start must change the answer to reach the other move.
 10,A reserved minute can pass before its user arrives.,hidden,Beck arrives when the second square begins and cannot recover the first square.
+11,A rule can save a turn for someone who has not arrived yet.,hidden,One spot is available. Arrival order and list order can differ.
+12,A repeat runs to its count before the next choice happens.,moves,Following each step in turn shows whether a greeting also repeats.
