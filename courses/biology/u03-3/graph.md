@@ -10,7 +10,7 @@ credit: ours
 
 Invented for practice. Keep class readings separate.
 
-Day 38. Three turns at the balance, minutes 0 to 3, 3 to 6 and 6 to 9. Reserve the remaining minute for changes across turns. Check the empty envelope tare and the repeated cooled readings. Use one complete source.
+Day 38. Three turns at the balance, minutes 0 to 3, 3.5 to 6.5 and 7 to 10. Each change takes half a minute. Check the empty envelope tare and the repeated cooled readings. Use one complete source.
 
 | Paper set | Starting dry g | Light dry g | Dark dry g |
 |---|---|---|---|

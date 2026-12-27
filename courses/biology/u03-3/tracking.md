@@ -26,7 +26,7 @@ My model __________  Another destination for carbon __________
 
 ## Day 35
 
-A star travels with one carbon atom. Cover the destination column. Move a pencil token from each start to a possible destination. Reveal one independent run at a time.
+A star travels with one carbon atom. Cover the last column. Move a pencil token from each start to a possible destination. Reveal one independent run at a time.
 
 | Start | What the cell is doing | Prediction | Simulation frame |
 |---|---|---|---|
