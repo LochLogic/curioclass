@@ -59,6 +59,8 @@ credit: ours
 
 Use the letter beside the missing component. Accept equivalent explanations grounded in the assigned case.
 
+**A • s02-P30-18** The unelected board alone sets the tax. Merchants can support repairs yet object because no representatives they elect approve the tax.
+
 **Q • s02-P30-8** People already hold a natural right to liberty before any ruler issues a permit.
 
 **R • s02-P30-9** The hearing requirement binds the governor too. Denying it puts personal orders above law.

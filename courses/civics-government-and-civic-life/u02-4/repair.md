@@ -7,7 +7,9 @@ credit: ours
 ---
 # Try another case
 
-Made up for practice. Read only your assigned letter each round. Explain in your notebook.
+Made up for practice. Explain only your assigned case in your notebook.
+
+**A.** [[s02-P30-18]]
 
 **Q.** [[s02-P30-8]]
 
