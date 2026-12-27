@@ -33,6 +33,24 @@ Allow eight minutes to copy and sort sets. Set out 15 pair packs and 30 folders 
 
 Allow five minutes after class for simple marks or ten for short pages. Add written cues to sky maps on 277 and nest reports on 286. Return next morning for an overlay. Save both versions. Keep conference materials screened. Allow 20 minutes after 293 and ten after 294. Release cues only after all visits.
 
+## Twenty-minute periods through day 290
+
+Use the shorter minutes on each day page in order from opening through Together, Partners, individual work and ticket. Preseat pairs with numbered folders and covered tickets. Omit extra rounds and second builds.
+
+Open with one minute for the private return and old question. Give one minute to model the repair and one to retry on fresh pictures. In two-minute openings split the second minute between model and gesture check. Follow day 274’s separate return. Give everyone the model for a widespread miss. For a few, let others apply the same move to their own pictures. End Together with a minute for the echo, every board and a corrected try. Keep the weekly talk model.
+
+In two minutes give each partner 45 seconds to tell, take a question by gesture and answer. Allow 30 seconds for switching. In three minutes give each two 45-second turns. In five use six and reset. Switch speakers for the second fluency round. Keep individual tasks and scheduled private follow-ups.
+
+Keep the same questions and support changes. For four-minute spoken tickets allow 30 seconds for the source, 45 for covered marks, 45 for a private sample, 90 for unscored partners and 30 to scan everyone and collect. For five give one minute each to source and marks and 45 seconds to scan and collect. Follow special timings on the page.
+
+### When day 282 folds into day 283
+
+Open the earlier folder. Return boxes and check the hidden path in one minute. Restore roles and check all actor points in one. Use two minutes for paired reports and matching points.
+
+From minutes four to eight read the twig account in 30 seconds. Allow 15 seconds for a private high, middle or low dot on numbered scrap and 30 to scan and retain marks before covering. Hear one privately before partner practice, 45 seconds per telling. Scan gestures in 30 seconds.
+
+Give one minute to replay the cue and reply with game cards and check the starting move. In minute ten ask why passing helps, model the reason and place the deer picture and heading. Follow day 283 for the balance. Finish the caption model with the placement question and check every point. Hear two unclear twig reports privately for 45 seconds each while others place captions. Keep matches separate from spoken evidence. In 20 minutes use the four-minute spoken ticket for the oak.
+
 ## If the report breaks down
 
 Check meaning first by gesture. If one detail takes over, try a heading over several facts. For a missing call or mismatched reply replay each actor. Ask what a signal tells. Move reversed role names. Sweep both pictures or dates for a missing likeness or repeat. Trace movement against a fixed landmark. Replace pointing with a name and an action. Tap each verb in a link. Rebuild misplaced steps, then hide them. Move a caption away and back to show how a reader finds its picture. Group by need on 295.
