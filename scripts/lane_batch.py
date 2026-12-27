@@ -4,6 +4,7 @@
     python -X utf8 scripts/lane_batch.py build                 a new branch lead/batch-<time> from main, every lane that passes
     python -X utf8 scripts/lane_batch.py build --only sel,cte  only these lanes (a piece another lane waits for)
     python -X utf8 scripts/lane_batch.py build --skip eld      every lane but these
+    python -X utf8 scripts/lane_batch.py build --first lead/x  the lead's signed branches, merged before the lanes are judged
 
 Lanes push lane/<name> after each job and open no pull request (codex_lane.own_pr). About every three hours the lead runs
 this from the clean worktree _work/batch, reads what it says, looks at the diff, then pushes the branch and opens the pull request.
@@ -99,6 +100,12 @@ def locked(paths):
     return r.stdout.split('\n')[:-1]
 
 
+def lock_course(line):
+    """The course of a locked() line ('path|node|the layer above it that is not green')."""
+    p = line.split('|')
+    return p[1].split(':')[1] if len(p) == 3 and ':' in p[1] else ''
+
+
 def owner(course, paths):
     """The lane that changed the most files of a course: a failure there is laid to that lane first. When it is not the
     cause, the next round lays it to the next lane."""
@@ -106,7 +113,7 @@ def owner(course, paths):
     return max(n, key=n.get) if any(n.values()) else None
 
 
-def build(only, skip):
+def build(only, skip, first=()):
     if git('status', '--porcelain', '--untracked-files=no'):
         sys.exit('this worktree has changes that are not committed')
     git('fetch', '-q', '--prune', 'origin')
@@ -134,6 +141,10 @@ def build(only, skip):
     out = {}
     while True:
         git('reset', '-q', '--hard', 'origin/main')
+        for ref in first:   # the lead's signed branches: a lane that carries the same section is then judged signed
+            why = merge(ref)
+            if why:
+                sys.exit('%s %s' % (ref, why))
         took = []
         for n, (sha, _) in lanes.items():
             if n not in out:
@@ -145,9 +156,12 @@ def build(only, skip):
         after = all_fails([c for c in courses if any(c in of[n] for n in took)])
         new = {}
         blame = {c: owner(c, {n: lanes[n][1] for n in took}) for c in after}
+        # a lane also carries other courses' signed copies: an unsigned section is laid to the lane at work on that course
+        took_paths = {n: lanes[n][1] for n in took}
+        held = locked(sorted({p for n in took for p in lanes[n][1]}))
         for n in took:
             why = sorted(x for c in of[n] if blame.get(c) == n for x in after[c] - before[c])
-            why += ['below a layer that is not green: ' + x for x in locked(lanes[n][1])]
+            why += ['below a layer that is not green: ' + x for x in held if owner(lock_course(x), took_paths) in (n, None)]
             if why:
                 new[n] = why
         if not new:
@@ -170,6 +184,7 @@ def self_test():
     assert COURSE.match('data/plans/math-grade-5/days.csv')[1] == 'math-grade-5'
     assert COURSE.match('docs/courses/biology/u02-1.md')[1] == 'biology' and not COURSE.match('data/plans/defects.csv')
     assert owner('a-1', {'x': ['courses/a-1/d1.md'], 'y': ['courses/a-1/d1.md', 'docs/courses/a-1/s.md']}) == 'y'
+    assert lock_course('data/x.csv|day:a-1:3|section:a-1:1.2') == 'a-1' and lock_course('chain check stopped: x') == ''
     assert owner('b-1', {'x': ['courses/a-1/d1.md']}) is None
     print('lane_batch self-test: ok')
 
@@ -179,11 +194,13 @@ if __name__ == '__main__':
     ap.add_argument('do', nargs='?', choices=['build'])
     ap.add_argument('--only', default='')
     ap.add_argument('--skip', default='')
+    ap.add_argument('--first', default='', help='signed branches of the lead, merged before any lane')
     ap.add_argument('--self-test', action='store_true')
     a = ap.parse_args()
     if a.self_test:
         self_test()
     elif a.do:
-        sys.exit(build(set(filter(None, a.only.split(','))), set(filter(None, a.skip.split(',')))))
+        sys.exit(build(set(filter(None, a.only.split(','))), set(filter(None, a.skip.split(','))),
+                       list(filter(None, a.first.split(',')))))
     else:
         ap.print_help()

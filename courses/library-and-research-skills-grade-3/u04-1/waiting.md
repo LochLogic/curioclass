@@ -13,7 +13,7 @@ Seat _____
 
 **Book cover** • Kites by Mari Chen
 
-Write a credit for the book *Kites* by Mari Chen.
+Write a credit for the book on the waiting card.
 
 ____________________________________
 
@@ -21,15 +21,15 @@ ____________________________________
 
 What did this poster teach you?
 
-Tell a partner or write here. ____________________
+Write or draw your answer alone. ____________________
 
-Check under the flap. Keep your first try.
+Then tell a partner what the poster taught you. Check under the flap. Keep both first tries.
 
-Try again ___________________________________
+Correct the credit here. ______________________
 
-___________________________________________
+Correct your retelling here. ___________________
 
-Close the flap. Finish your notes. Star your private finding with its source. Read them together quietly. Trace your early finding to its page. Fix the link if needed.
+Close the flap. Finish your notes and headings. Trace your early finding to its page. Fix the link if needed. Then read your starred finding and its source silently. Keep it private until your turn.
 
 ---
 

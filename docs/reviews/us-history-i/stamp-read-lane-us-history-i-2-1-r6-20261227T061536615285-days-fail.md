@@ -1,0 +1,39 @@
+STATUS: FAIL
+Line: days us-history-i 20
+
+I read d020.md in full, its seven practice rows and exit row, all its supporting pieces and the relevant incoming and receiving handoff lines. The day runs the sources engine and provides a defensible new exit case. Two required teaching steps remain incomplete. The day needs a short fix round before Claude's final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d020.md:59,128; sources-20.md:10 | FIRM | ladder | `days.csv:21` requires students to explain “why they took effect in 1781.” Section plan line 21 expressly requires teaching why final state approval brought the Articles into force. The teacher marks two dates and the reading names Maryland's final approval. Neither supplies the rule that all thirteen states had to approve before the Articles could take effect. Students are asked to explain the gap without that rule. | Replace the reading's final chronology sentence with “All thirteen states had to approve before the Articles could take effect. Maryland was the last to approve, in 1781.” At d020.md:59 replace the date-marking instruction with “Trace the 1777 proposal to Maryland's approval in 1781. Explain why all thirteen approvals mattered.” Keep the dates-and-trade paragraph. The [National Archives](https://www.archives.gov/milestone-documents/articles-of-confederation) confirms the rule. |
+| d020.md:49-57,71; items.csv:256 | FIRM | lost | Unit plan line 51 requires item 1's repair to trace a state requisition against direct taxation using both provisions. Section plan line 79 specifically places the Article I, section 8 trace in Teach. The model draws only a state requisition. P20-3 practices only Article VIII. The first instruction in the repair to compare both plans comes in the independently judged retry. The earlier hook compares Article II with Article I, section 8 and does not perform the missing collection trace. Both repair routes inherit the omission. | Keep the five-minute model, three-minute practice and two-minute retry. During practice trace the fort's funding first through the state legislature under VIII, then through Congress's power to levy and collect under I.8. Revise P20-3 as specified below. Keep P20-4 unseen until the independent retry. |
+| d020.md:33-49 | SOFT | timing | The opening has no explicit margin. Folder work 60 seconds + review 30 + hook 120 + retrieval 90 + repair 300 = 600 seconds. The plan expects the levy response, question-board match, scan and possible second example inside those allowances. This is possible with posted prompts and simultaneous marks, but the sequence leaves the teacher little guidance when many miss. | Prepost the supporting-question matches. Include the levy mark in the 30-second review. Divide the 90-second retrieval into 30 seconds to mark, 30 to scan held-up pages and 30 to model and re-mark if needed. |
+| d020.md:15-16,79,83; materials.csv:88 | SOFT | handoff | The materials row says to save a blank reverse for day 31. Day 20 prints the diagram on the reverse of the reading and students fill it in. The full and short paths do preserve a separate blank diagram, so the handoff survives, but the storage instruction disagrees with the usable copy. | Change the materials note to “Keep the completed diagram for day 22. Save a blank notebook copy or the blank class master for day 31.” |
+
+Counts: 2 FIRM, 2 SOFT  
+Day 20: 2 FIRM, 2 SOFT
+
+Data fixes for the lead:
+
+- `items.csv:256`, `s02-P20-3`, replace `stem` with “Congress needs supplies for a fort. a. Trace who arranges taxes under Article VIII. b. Under Article I, section 8 of the Constitution, who can levy and collect the tax?” Replace `answer` and `steps` with “Under the Articles, state legislatures arrange taxation. Under the Constitution, Congress can levy and collect taxes directly.” Use that answer as the meeting sample and “Congress collects directly under both plans” as the nonmeeting sample. Keep the existing ID, day, code and skill.
+- `wrongs.csv:231`, `s02-P20-3`, replace `shown` with “Congress collects directly under both plans.” Keep error `x`.
+- `materials.csv:88`, `branches diagram`, replace `note` with the wording in the fourth finding.
+
+For the layer above: none. The unit and section plans already require both missing teaching steps.
+
+Checked / not checked:
+
+- The two day-shape reports had no finding for day 20. The full lesson check encountered the sandbox temporary-directory failure. The fallback frame check passed, and the course-level non-rendering check reported zero failures for day 20. Teacher prose was 744 words and the home block was 146 words and 34 minutes. Recount teacher prose after replacing the instructions.
+- **I1.** Lines 33-47 retrieve representation and constitutional limits through individual marks. Day 9 line 41 supplies the earlier representation teaching. Day 19 lines 32-36 establish the retained shipping-ban exercise.
+- **I2.** Lines 61-67 use `Show: mark the page` in Together. The teacher checks every diagram, redraws the levels when necessary and rechecks.
+- **I3.** Lines 69-75 allocate 15 minutes against the 13-minute floor. The main task is an individual source-based paragraph. The teacher's group comes from day 19. The readiness group uses 5 + 3 + 2 = 10 minutes and retains five minutes for a compact response while classmates annotate and write throughout.
+- **I4.** Lines 81-85 and 110-112 give everyone the exit and route both records forward. Day 21 lines 33-41 and 67 return the slips and provide the opening or postponed correction for error A.
+- Full schedule 10 + 10 + 6 + 15 + 5 + 4 = 50 minutes. Short schedule 10 + 10 + 6 + 15 + 4 = 45. Fifteen simultaneous pairs use two speaking minutes and three correction minutes. The exit leaves three minutes for closing folders, reading and writing, then one for collection. Marking costs 30 × 18 seconds = 9 minutes, plus at most 30 × 12 seconds = 6 minutes.
+- The student reading count using `lesson.py`'s `words()` is 115 student-page words + 197 reading words + 54 diagram words + 90 additional prompt words = 456 before exclusions. The explicitly read-aloud levy and chronology alone remove 45 words, leaving at most 411 from those materials, below 450. Both provisions are also read aloud.
+- **P20-4 readiness retry.** Lines 49-57 and sources-20.md:16,22 supply the component facts. The missing guided comparison is the second finding. The new army expense and folded response are separate from the ticket. The source sheet supplies the rules students must apply.
+- **X20 exit.** The benefit is taught at d020.md:43,59 and sources-20.md:10-14. The revenue dependency is taught at d020.md:49,53 and sources-20.md:16,22. The [Articles, particularly VIII](https://www.archives.gov/milestone-documents/articles-of-confederation), and [Constitution, Article I, section 8](https://www.archives.gov/founding-docs/constitution-transcript), support the distinction. I checked the title, teacher talk, all practice prompts, student page, branch diagram, reading, family note and returned readiness question. The earlier requisition question is related, but the withholding of a share of common war debt and the paired advantage-and-weakness judgment are fresh. No copyable answer to that same question was found. The teacher key agrees with `items.csv:228`.
+- Checked the day 17 argument return, day 19 correction and readiness return, day 21 receiving instructions, privacy, access, home route and short route. No physical safety or personal-disclosure fault found. No rendered print check, classroom trial or complete independent key read was performed. Timing judgments are untested estimates.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:us-history-i:20": {"courses/us-history-i/u02-1/d020.md": "6ce4f29ce3bba969"}} -->

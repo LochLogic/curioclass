@@ -425,83 +425,83 @@ biology,u02-3,25,model,linked-unit molecule model with arrows where the pattern 
 biology,u02-3,25,case,"water formation from paired tokens, new direction","Day 25 readiness 1. Construct from atoms, no earlier splitting diagram.",written,
 biology,u02-3,25,case,two pure samples with different melting points,"Day 25 readiness 2, invented matched-pressure comparison.",written,
 biology,u02-3,25,case,repeated food cluster through animal and environmental stores,Day 25 readiness 3. Original blank path.,written,
-biology,u03-1,,term,atom,review of science-grade-7 u01-4 day 18,planned,no
-biology,u03-1,,term,hydrogen and oxygen,review of science-grade-7 u01-4 day 18,planned,no
-biology,u03-1,,term,molecule,review of science-grade-7 u01-4 day 19,planned,no
-biology,u03-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20,planned,no
-biology,u03-1,,term,melting point,review of science-grade-7 u01-2 day 7,planned,no
-biology,u03-1,,term,new substance: material with different properties supported by controlled evidence,review of science-grade-5 u03-3 day 52,planned,no
-biology,u03-1,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58,planned,no
-biology,u03-1,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57,planned,no
-biology,u03-1,,term,dry mass: the mass left after all the water has been dried out,review of science-grade-7 u04-1 day 73,planned,no
-biology,u03-1,,term,baseline: a starting record for comparison,review of science-grade-4 u04-1 day 59,planned,no
-biology,u03-1,,term,control: a matched comparison that leaves out the tested change,review of science-grade-5 u03-3 day 52,planned,no
-biology,u03-1,,term,tare: account for the empty tray before recording contents,review of science-grade-5 u02-5 day 35,planned,no
-biology,u03-1,,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80,planned,no
-biology,u03-1,,term,"glucose: a sugar that plants make, with carbon, hydrogen and oxygen atoms",review of science-grade-7 u04-1 day 74,planned,no
-biology,u03-1,,term,chloroplast: the part of a plant cell where food is made,review of science-grade-7 u04-2 day 77,planned,no
-biology,u03-1,,term,light energy in plant food making,review of science-grade-4 u06-3 day 105,planned,no
-biology,u03-1,,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control",review of science-grade-7 u02-1 day 25,planned,no
-biology,u03-1,,term,reactant,"review of science-grade-7 s01, planned only. Day 28 supplies the starting substances.",planned,yes
-biology,u03-1,,term,product,"review of science-grade-7 s01, planned only. Day 28 labels what forms in the process.",planned,yes
-biology,u03-1,,term,fresh mass,Day 26. Mass with water still present.,planned,yes
-biology,u03-1,,term,cohort,Day 26. A group followed together.,planned,yes
-biology,u03-1,,term,chemical energy,Day 28. Energy associated with the arrangement of atoms in substances.,planned,yes
-biology,u03-1,,notation,"C, H and O with molecule counts and atom subscripts",Days 28 and 29. Read a supplied net equation only.,planned,
-biology,u03-1,,model,"atom-card consensus model: atoms regroup, none lost, boundary decides the reading",review of science-grade-7 u01-4 day 20,planned,
-biology,u03-1,,model,particle storyboard: unseen parts retained across a visible change,review of science-grade-6 u03-5 day 73,planned,
-biology,u03-1,,model,structure and function: the shape fits the job,review of science-grade-6 u06-2 day 144,planned,
-biology,u03-1,,model,cause-effect and data-graph: evidence arrows from change over time,review of science-grade-6 u05-1 day 116,planned,
-biology,u03-1,,model,stability and change across different observation spans,review of science-grade-6 u04-1 day 93,planned,
-biology,u03-1,,model,a drawing from cells to the work of the whole organism,"review of biology u02-1, planned only. Supply a new leaf boundary.",planned,
-biology,u03-1,,model,a count of atoms through a change and a return through environmental stores,"review of biology u02-3, planned only. Use the actual readiness responses or fresh paper tokens.",planned,
-biology,u03-1,,model,separate energy and matter routes through young plants,"Initial notebook on day 26, revise with gases on day 28 and count atoms on day 29.",planned,
-biology,u03-1,,model,photosynthesis input table,review of science-grade-7 u04-1 day 74,planned,
-biology,u03-1,,routine,question board: notices become questions,review of science-grade-6 u02-1 day 18,planned,
-biology,u03-1,,routine,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,planned,
-biology,u03-1,,routine,individual comparison plan and group setup,"review of biology u01-2, planned only. Give a new three-cohort diagram.",planned,
-biology,u03-1,,routine,"visit log of treatment, elapsed minutes, visible change and failed readings",Days 27 to 38. Separate supplied and observed rows.,planned,
-biology,u03-1,,routine,follow printed exceptions for missing groups or spills,Day 27. Preserve comparisons before resuming.,planned,
-biology,u03-1,,routine,translate a plant account and check one atom column at a time,Day 29. Feedback after individual counts.,planned,
-biology,u03-1,,case,Pip puts the fish in the meadow and the grass in the dark forest,review of science-kindergarten u04-2 day 36,planned,
-biology,u03-1,,case,"bean seedling in the dark: dry mass of seed halves, shoot and root on days 0, 4 and 8",review of science-grade-7 u04-4 day 87,planned,
-biology,u03-1,,case,runner change and leaf pore evidence,"review of biology u01-1, planned only. Provide new retrieval records.",planned,
-biology,u03-1,,case,visible findings from an extract,"review of biology u02-1, planned only. New cloudy sample on day 29.",planned,
-biology,u03-1,,case,short bean comparison beside a separate longer gain,"Days 26 to 39, invented fallback for matched cohorts.",planned,
-biology,u03-1,,case,"token regrouping, property change and litter loop",Day 26 readiness repairs only.,planned,
-biology,u03-1,,case,"watering and shade controls, continuous leaf light and green stem sugar","Days 27 to 29 practice, invented.",planned,
-biology,u03-1,,case,rooting green cuttings with shared fresh gain,"E26 only, invented.",planned,
-biology,u03-1,,case,premature watering and a verified dry replacement lot,"E27 only, invented.",planned,
-biology,u03-1,,case,green wall lamp pulses behind a screen,"E28 only, invented.",planned,
-biology,u03-1,,case,single aquatic cell and complete net inventory,"E29 only, invented.",planned,
-biology,u03-1,,investigation,matched groups of ten with separate destructive baseline,"Days 26 to 38. Keep dry seed, dried sprout and final readings distinct.",planned,
-biology,u03-1,,text,seedling procedure and three-cohort visit record,Original paper alternative with matched labels and stop rules.,planned,
-biology,u03-2,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62,planned,no
-biology,u03-2,,term,bond,Day 31. Connection holding atoms together.,planned,yes
-biology,u03-2,,term,net energy transfer,Day 31. Compare total release with the energy cost.,planned,yes
-biology,u03-2,,term,aerobic,Day 33. A process using oxygen.,planned,yes
-biology,u03-2,,term,anaerobic,Day 33. A process without oxygen use.,planned,yes
-biology,u03-2,,term,fermentation,Day 33. One way of getting energy from sugar without using oxygen.,planned,yes
-biology,u03-2,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60,planned,
-biology,u03-2,,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u04-3 day 85,planned,
-biology,u03-2,,model,chain and connection legend,"review of biology u02-1, planned only. Use a separate join drawing.",planned,
-biology,u03-2,,model,relative cost and release bars for food and oxygen becoming new products,Day 31. Revise the cell account with work and warmth.,planned,
-biology,u03-2,,model,energy moving onward beside returning carbon under contrasting oxygen conditions,Day 33. Revise the oxygen requirement.,planned,
-biology,u03-2,,routine,say which facts were measured and which come from a labeled model record,review of science-grade-8 u03-3 day 61,planned,
-biology,u03-2,,routine,retain a doubtful observation and mark the reason,"review of biology u01-2, planned only. Supply a new repeated reading.",planned,
-biology,u03-2,,routine,match observation times and signal an exception before proceeding,Day 32. Return advice on day 40. Distinguish record handling from execution.,planned,
-biology,u03-2,,investigation,open yeast comparison with a separate oxygen evidence record,Day 32. Paper procedure and observations when practical access fails.,planned,
-biology,u03-2,,material,open yeast comparison trays,Day 32. Contact-free paper alternative.,planned,
-biology,u03-2,,text,independent procedure and interrupted comparison log,P32. Concealed label branch and valid record.,planned,
-biology,u03-2,,case,bread dough and yeast evidence,review of science-grade-7 u03-5 day 67,planned,
-biology,u03-2,,case,dark germinating peas and reserve transfer to a shoot,"Day 30 retrieval and modeling, invented.",planned,
-biology,u03-2,,case,"nutrient vessel, repeated reading and uncertain pump diagrams","Days 30 to 33 retrieval only, invented.",planned,
-biology,u03-2,,case,waterlogged soil pockets beside oxygenated soil,"Day 33, invented for practice.",planned,
-biology,u03-2,,case,brief intense muscle contraction with oxygen insufficient for demand,"Day 33, invented, no exertion or disclosure.",planned,
-biology,u03-2,,case,stored bulb with differing inlet and outlet air,"E30 only, invented.",planned,
-biology,u03-2,,case,shuffled molecular joins and separations,"E31 only, invented.",planned,
-biology,u03-2,,case,visible yeast gas beside an oxygen-free instrument record,"E32 only, invented.",planned,
-biology,u03-2,,case,bacterial work through oxygen withdrawal and restoration,"E33 only, invented.",planned,
+biology,u03-1,26,term,atom,review of science-grade-7 u01-4 day 18,written,no
+biology,u03-1,26,term,hydrogen and oxygen,review of science-grade-7 u01-4 day 18,written,no
+biology,u03-1,26,term,molecule,review of science-grade-7 u01-4 day 19,written,no
+biology,u03-1,26,term,conservation of atoms,review of science-grade-7 u01-4 day 20,written,no
+biology,u03-1,26,term,melting point,review of science-grade-7 u01-2 day 7,written,no
+biology,u03-1,26,term,new substance: material with different properties supported by controlled evidence,review of science-grade-5 u03-3 day 52,written,no
+biology,u03-1,26,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58,written,no
+biology,u03-1,26,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57,written,no
+biology,u03-1,26,term,dry mass: the mass left after all the water has been dried out,review of science-grade-7 u04-1 day 73,written,no
+biology,u03-1,26,term,baseline: a starting record for comparison,review of science-grade-4 u04-1 day 59,written,no
+biology,u03-1,27,term,control: a matched comparison that leaves out the tested change,review of science-grade-5 u03-3 day 52,written,no
+biology,u03-1,27,term,tare: account for the empty tray before recording contents,review of science-grade-5 u02-5 day 35,written,no
+biology,u03-1,26,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80,written,no
+biology,u03-1,29,term,"glucose: a sugar that plants make, with carbon, hydrogen and oxygen atoms",review of science-grade-7 u04-1 day 74,written,no
+biology,u03-1,28,term,chloroplast: the part of a plant cell where food is made,review of science-grade-7 u04-2 day 77,written,no
+biology,u03-1,26,term,light energy in plant food making,review of science-grade-4 u06-3 day 105,written,no
+biology,u03-1,26,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control",review of science-grade-7 u02-1 day 25,written,no
+biology,u03-1,28,term,reactant,"review of science-grade-7 s01, planned only. Day 28 supplies the starting substances.; Teach as new here. The lower entry is planned only.",written,yes
+biology,u03-1,28,term,product,"review of science-grade-7 s01, planned only. Day 28 labels what forms in the process.; Teach as new here. The lower entry is planned only.",written,yes
+biology,u03-1,26,term,fresh mass,Day 26. Mass with water still present.,written,yes
+biology,u03-1,26,term,cohort,Day 26. A group followed together.,written,yes
+biology,u03-1,28,term,chemical energy,Day 28. Energy associated with the arrangement of atoms in substances.,written,yes
+biology,u03-1,28,notation,"C, H and O with molecule counts and atom subscripts",Days 28 and 29. Read a supplied net equation only.,written,
+biology,u03-1,26,model,"atom-card consensus model: atoms regroup, none lost, boundary decides the reading",review of science-grade-7 u01-4 day 20,written,
+biology,u03-1,26,model,particle storyboard: unseen parts retained across a visible change,review of science-grade-6 u03-5 day 73,written,
+biology,u03-1,26,model,structure and function: the shape fits the job,review of science-grade-6 u06-2 day 144,written,
+biology,u03-1,26,model,cause-effect and data-graph: evidence arrows from change over time,review of science-grade-6 u05-1 day 116,written,
+biology,u03-1,26,model,stability and change across different observation spans,review of science-grade-6 u04-1 day 93,written,
+biology,u03-1,26,model,a drawing from cells to the work of the whole organism,"review of biology u02-1, planned only. Supply a new leaf boundary.; review of biology u02-1 day 14",written,
+biology,u03-1,26,model,a count of atoms through a change and a return through environmental stores,"review of biology u02-3, planned only. Use the actual readiness responses or fresh paper tokens.; review of biology u02-3 day 25",written,
+biology,u03-1,26,model,separate energy and matter routes through young plants,"Initial notebook on day 26, revise with gases on day 28 and count atoms on day 29.",written,
+biology,u03-1,28,model,photosynthesis input table,review of science-grade-7 u04-1 day 74,written,
+biology,u03-1,26,routine,question board: notices become questions,review of science-grade-6 u02-1 day 18,written,
+biology,u03-1,27,routine,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,written,
+biology,u03-1,27,routine,individual comparison plan and group setup,"review of biology u01-2, planned only. Give a new three-cohort diagram.; review of biology u01-2 day 4",written,
+biology,u03-1,27,routine,"visit log of treatment, elapsed minutes, visible change and failed readings",Days 27 to 38. Separate supplied and observed rows.,written,
+biology,u03-1,27,routine,follow printed exceptions for missing groups or spills,Day 27. Preserve comparisons before resuming.,written,
+biology,u03-1,29,routine,translate a plant account and check one atom column at a time,Day 29. Feedback after individual counts.,written,
+biology,u03-1,26,case,Pip puts the fish in the meadow and the grass in the dark forest,review of science-kindergarten u04-2 day 36,written,
+biology,u03-1,26,case,"bean seedling in the dark: dry mass of seed halves, shoot and root on days 0, 4 and 8",review of science-grade-7 u04-4 day 87,written,
+biology,u03-1,26,case,runner change and leaf pore evidence,"review of biology u01-1, planned only. Provide new retrieval records.; review of biology u01-1 day 1",written,
+biology,u03-1,29,case,visible findings from an extract,"review of biology u02-1, planned only. New cloudy sample on day 29.; review of biology u02-1 day 15",written,
+biology,u03-1,26,case,short bean comparison beside a separate longer gain,"Days 26 to 39, invented fallback for matched cohorts.",written,
+biology,u03-1,26,case,"token regrouping, property change and litter loop",Day 26 readiness repairs only.,written,
+biology,u03-1,27,case,"watering and shade controls, continuous leaf light and green stem sugar","Days 27 to 29 practice, invented.",written,
+biology,u03-1,26,case,rooting green cuttings with shared fresh gain,"E26 only, invented.",written,
+biology,u03-1,27,case,premature watering and a verified dry replacement lot,"E27 only, invented.",written,
+biology,u03-1,28,case,green wall lamp pulses behind a screen,"E28 only, invented.",written,
+biology,u03-1,29,case,single aquatic cell and complete net inventory,"E29 only, invented.",written,
+biology,u03-1,27,investigation,matched groups of ten with separate destructive baseline,"Days 26 to 38. Keep dry seed, dried sprout and final readings distinct.",written,
+biology,u03-1,27,text,seedling procedure and three-cohort visit record,Original paper alternative with matched labels and stop rules.,written,
+biology,u03-2,30,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62,written,no
+biology,u03-2,31,term,bond,Day 31. Connection holding atoms together.,written,yes
+biology,u03-2,31,term,net energy transfer,Day 31. Compare total release with the energy cost.,written,yes
+biology,u03-2,33,term,aerobic,Day 33. A process using oxygen.,written,yes
+biology,u03-2,33,term,anaerobic,Day 33. A process without oxygen use.,written,yes
+biology,u03-2,33,term,fermentation,Day 33. One way of getting energy from sugar without using oxygen.,written,yes
+biology,u03-2,30,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60,written,
+biology,u03-2,30,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u04-3 day 85,written,
+biology,u03-2,31,model,chain and connection legend,"review of biology u02-1, planned only. Use a separate join drawing.; review of biology u02-1 day 16",written,
+biology,u03-2,31,model,relative cost and release bars for food and oxygen becoming new products,Day 31. Revise the cell account with work and warmth.,written,
+biology,u03-2,33,model,energy moving onward beside returning carbon under contrasting oxygen conditions,Day 33. Revise the oxygen requirement.,written,
+biology,u03-2,32,routine,say which facts were measured and which come from a labeled model record,review of science-grade-8 u03-3 day 61,written,
+biology,u03-2,32,routine,retain a doubtful observation and mark the reason,"review of biology u01-2, planned only. Supply a new repeated reading.; review of biology u01-2 day 7",written,
+biology,u03-2,32,routine,match observation times and signal an exception before proceeding,Day 32. Return advice on day 40. Distinguish record handling from execution.,written,
+biology,u03-2,32,investigation,open yeast comparison with a separate oxygen evidence record,Day 32. Paper procedure and observations when practical access fails.,written,
+biology,u03-2,32,material,open yeast comparison trays,Day 32. Contact-free paper alternative.,written,
+biology,u03-2,32,text,independent procedure and interrupted comparison log,P32. Concealed label branch and valid record.,written,
+biology,u03-2,33,case,bread dough and yeast evidence,review of science-grade-7 u03-5 day 67,written,
+biology,u03-2,30,case,dark germinating peas and reserve transfer to a shoot,"Day 30 retrieval and modeling, invented.",written,
+biology,u03-2,30,case,"nutrient vessel, repeated reading and uncertain pump diagrams","Days 30 to 33 retrieval only, invented.",written,
+biology,u03-2,33,case,waterlogged soil pockets beside oxygenated soil,"Day 33, invented for practice.",written,
+biology,u03-2,33,case,brief intense muscle contraction with oxygen insufficient for demand,"Day 33, invented, no exertion or disclosure.",written,
+biology,u03-2,30,case,stored bulb with differing inlet and outlet air,"E30 only, invented.",written,
+biology,u03-2,31,case,shuffled molecular joins and separations,"E31 only, invented.",written,
+biology,u03-2,32,case,visible yeast gas beside an oxygen-free instrument record,"E32 only, invented.",written,
+biology,u03-2,33,case,bacterial work through oxygen withdrawal and restoration,"E33 only, invented.",written,
 biology,u03-3,,term,amino acid: a small unit that protein chains are built from,review of science-grade-7 u03-2 day 51,planned,no
 biology,u03-3,,term,protein chains assembled from small units,review of science-grade-7 u03-2 day 51,planned,no
 biology,u03-3,,term,element,Day 34. One kind of atom.,planned,yes
@@ -1573,3 +1573,19 @@ biology,u02-2,20,skill,compare full DNA records separately from abundant protein
 biology,u02-2,21,skill,revise a growth model with counts and profiles for two tissue jobs,Day 21. Keep stem feedback separate from scores.,written,
 biology,u02-3,22,skill,write a supported closing explanation with a labeled figure and a limit,Day 22. Separate the animal outline from the constructed records and onion comparison.,written,
 biology,u02-3,23,skill,"align symbol meanings, count table and diagram prose during revision",Day 23. Record literacy evidence separately.,written,
+biology,u03-1,26,term,boiling point: temperature at which a liquid boils at a given pressure,review of science-grade-6 u03-3 day 66,written,no
+biology,u03-1,26,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62,written,no
+biology,u03-1,26,skill,compare whole dry mass against extension of one part,Keep seed leaves inside the boundary.,written,
+biology,u03-1,27,skill,"distinguish dry reference, dated seed mass and harvested starting mass",Use a tared balance at its actual resolution.,written,
+biology,u03-1,28,case,steady leaf gas changes with a stable blank,"Day 28 model revision, invented for practice.",written,
+biology,u03-1,28,skill,link a dated model change to gas trends and an unchanged comparison,Model stored energy separately.,written,
+biology,u03-1,29,skill,apply a molecule ratio to selected atom totals,Three water molecules give six hydrogen atoms to three oxygen atoms.,written,
+biology,u03-1,29,case,garden leaf and green stem translations with a partial three-sugar audit,Invented for practice. No complete inventory in practice.,written,
+biology,u03-2,30,skill,connect a reserve transfer and a gas loss to the same whole-plant measurement,Follow retained and exported carbon separately.,written,
+biology,u03-2,30,text,dark tray gas and respiration summary,Read the two traces before counting atoms.,written,
+biology,u03-2,31,skill,distinguish breaking costs from net release in a respiration account,Compare relative lengths without assigning physical units.,written,
+biology,u03-2,31,case,bead and link legend with three linked shapes,Invented chain for review of biology u02-1 day 16.,written,
+biology,u03-2,32,skill,distinguish a bubble observation from evidence about oxygen,Compare two visual records with separately established oxygen conditions.,written,
+biology,u03-2,32,case,uneven repeat lengths on a paper strip,Day 7 recording routine with a fresh series.,written,
+biology,u03-2,33,skill,revise the scope of an oxygen requirement across three settings,Separate what the measurements establish from possible simultaneous contributions.,written,
+biology,u03-2,33,case,uncertain connection from pump movement to delivery,Review of biology u01-3 day 11 with a new diagram.,written,
