@@ -13,7 +13,7 @@ source sheet 7,7,7 8,private folder,student,One double-sided copy. Close before 
 source sheet 8,8,8 9,private folder,student,One double-sided copy. Close before the slip. The repair group reopens it on day 9.,no
 source sheet 9,9,9 10,private folder,student,One double-sided copy. Close before the slip.,no
 source sheet 10,10,10 11 12,private folder,student,One double-sided copy. On day 12 use the chart’s grounds for knowing to weigh evidence in a margin reply. Close before the slip.,no
-source sheet 11,11,11,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 11,11,11 12,private folder,student,One double-sided copy. The repair group reopens it on day 12. Close before the slip.,no
 source sheet 12,12,12,private folder,student,One double-sided copy. Close before the slip.,no
 source sheet 13,13,13,private folder,student,One double-sided copy. Close before the slip.,no
 participation cards,2,2,private folder,student,Print on the reverse of source sheet 2. Cover the accounts until recall ends.,no
@@ -22,3 +22,38 @@ repair sheet,15,15,private folder,student,Copy routes on front and independent r
 readiness sheet,15,15 16 17,private folder,student,Separate half sheet. Hold until the last ten minutes. Return on day 16 and retain through day 17.,no
 retrieval notes,1,1 2 3,teacher file,room,Use notes.md for the unmarked opening probes.,no
 needs record,15,15 16 17,teacher file,room,Use needs.md to route separate repairs.,no
+pencil and notebook,16,16 17 18 19 20 21 22 23 24 25 26 27 28 29 30,private folder,student,Store practice separately. Close before checks. Use fresh paper on day 29.,no
+private source folder,16,16 17 18 19 20 21 22 23 24 25 26 27 28 29 30,private folder,student,Store practice separately. Close before checks. Use fresh paper on day 29.,no
+component record,16,16 17 18 19 20 21 22 23 24 25 26 27 28 29 30,teacher file,room,Separate diagnostic notes from the day 29 grid.,no
+assessment packet,29,29 30,private folder,student,Two double-sided sheets. Collect both and return for revision.,no
+transfer sheet,30,30,private folder,student,Hold until revision ends. Students retain their response.,no
+perspective chart,22,22 24 25 27,private folder,student,Keep the original and revise on day 27.,no
+blank claim organizer,26,26 28,private folder,student,Supply a fresh copy on day 28.,no
+source sheet 16,16,16 19 23,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 16,16,16 17,private folder,student,Half sheet. Collect face down.,no
+source sheet 17,17,17 18 19 25,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 17,17,17 18,private folder,student,Half sheet. Collect face down.,no
+source sheet 18,18,18,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 18,18,18 19,private folder,student,Half sheet. Collect face down.,no
+source sheet 19,19,19,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 19,19,19 20,private folder,student,Half sheet. Collect face down.,no
+source sheet 20,20,20,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 20,20,20 21,private folder,student,Half sheet. Collect face down.,no
+source sheet 21,21,21,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 21,21,21 22,private folder,student,Half sheet. Collect face down.,no
+source sheet 22,22,22,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 22,22,22 23,private folder,student,Half sheet. Collect face down.,no
+source sheet 23,23,23,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 23,23,23 24,private folder,student,Half sheet. Collect face down.,no
+source sheet 24,24,24 25,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 24,24,24 25,private folder,student,Half sheet. Collect face down.,no
+source sheet 25,25,25 27,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 25,25,25 26,private folder,student,Half sheet. Collect face down.,no
+source sheet 26,26,26,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 26,26,26 27,private folder,student,Half sheet. Collect face down.,no
+source sheet 27,27,27,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 27,27,27 28,private folder,student,Half sheet. Collect face down.,no
+source sheet 28,28,28,private folder,student,Read credited passages aloud. File before the exit ticket.,no
+exit slip 28,28,28 29,private folder,student,Half sheet. Collect face down.,no
+review flap 17,17,17,private folder,student,Fold on reverse of source sheet. Open only after collecting slips.,no
+review flap 18,18,18,private folder,student,Fold on reverse of source sheet. Open only after collecting slips.,no

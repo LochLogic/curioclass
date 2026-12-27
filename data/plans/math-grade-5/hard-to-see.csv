@@ -133,3 +133,14 @@ day,idea,kind,note
 132,A product can be above one factor and below the other.,hidden,Keep track of which factor represents one copy in each comparison.
 133,Renaming a starting amount can make a subtraction possible.,hidden,Look for an exchanged whole in the independent work.
 134,A corrected answer can hide the same misunderstanding.,hidden,Compare the first changed step with the reason on a fresh problem.
+135,Two separate zeros become a single origin.,moves,Sliding the two edges changes the crossing until both zeros coincide.
+136,Moving straight up changes only the vertical reading.,moves,A fixed horizontal reading selects one vertical line.
+137,A fraction of a unit can cover several spaces.,picture is enough,Brackets show the same fourth on two different scales.
+138,A tilted figure keeps its properties.,picture is enough,Turning the paper moves every corner and side together.
+139,A second parallel pair leaves the first pair intact.,hidden,Covering one pair of marks lets the other pair stand out.
+140,A guaranteed property travels back along an inclusion arrow.,hidden,The arrow names a larger group whose test each smaller group passes.
+141,Two categories overlap without either containing the other.,picture is enough,One figure passes both tests while each group also has a separate example.
+142,Three equal sides contain a pair of equal sides.,hidden,Marking two lengths leaves that pair visible when the third length matches.
+143,A step changes both counts while keeping their positions together.,moves,Matching each pair of additions keeps the starts and later terms aligned.
+144,Opposite changes can leave a total unchanged.,hidden,The same marks lost from one group arrive in the other group.
+145,Two entries in a single row move to different axes.,moves,Following the column headings keeps the position number out of the pair.
