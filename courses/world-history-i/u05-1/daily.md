@@ -5,9 +5,11 @@ unit: 5.1
 version: draft
 credit: Curio Class. Original activities and summaries. Source credits follow in the text and course register.
 ---
-# Private practice record
+# Private practice record: teacher’s copy
 
-Name __________   Use has it, nearly or not yet. Leave the originals unscored.
+For the teacher only. Keep one for each student, apart from the folders.
+
+Student __________   Write has it, nearly or not yet. Add an error letter and a next prompt only for nearly and not yet. Leave the originals unscored.
 
 Readiness 1 ____   Letter ____   Next prompt __________________
 
