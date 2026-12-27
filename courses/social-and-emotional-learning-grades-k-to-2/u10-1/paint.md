@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Sigh and lower the brush. Reach for a cloth. Hop as the teammate seeing a new color. Offer fixing with a cloth or a ball plus blanks. For the teammate start glad and “We can use this color.” Return only on 96.
+teacher_note: Sigh and lower the brush. Reach for a cloth. Hop as the teammate seeing a new color. Number the choices 1 sad face, 2 cloth, 3 ball. For the teammate start glad and “We can use this color.” Return only on 96.
 ---
 # Two painters
 
