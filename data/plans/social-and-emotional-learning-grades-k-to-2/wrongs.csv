@@ -541,3 +541,41 @@ s09-P90-3,Before hearing it.,,,J,Look for room for a reply.
 s09-P91-1,Rushes in without stopping.,,,x,Accept a quiet breath or a still gesture.
 s09-P93-1,Points to small.,,,A,Use a picture only. The ceiling needs adult help.
 s09-P86-4,For the whole session.,,,x,Listen again for when Kit finishes.
+s10-X94,Worried because puzzles are hard.,,,A,Accept any plausible feeling supported by two distinct observed details of the named actor.
+s10-X94,Unsure because Nel spoke softly.,,,I,Accept any plausible feeling supported by two distinct observed details of the named actor.
+s10-X95,Glad / glad / marble.,,,B,"Accept any connected feeling, thought and resulting action in order."
+s10-X96,I shut it to save my papers.,,,C,Credit the second voice interpreting the change from what that character knows. No extra action required.
+s10-X97,Asks and then threads the beads instead.,,,D,Look for a check-in before the reply and a move that respects the whole request.
+s10-X97,Holds the end without checking.,,,J,Look for a check-in before the reply and a move that respects the whole request.
+s10-X98,Thanks for being great.,,,E,"Accept thanks showing the act and how it helped this speaker, including pictures."
+s10-X98,"Thanks, now I’m through.",,,K,"Accept thanks showing the act and how it helped this speaker, including pictures."
+s10-X99,A heart alone.,,,E,"Accept thanks showing the act and how it helped this speaker, including pictures."
+s10-X99,"Thanks, I found the right tops.",,,K,"Accept thanks showing the act and how it helped this speaker, including pictures."
+s10-X100,Have you jumped rope before?,,,F,Credit a question to the newcomer about wanting the turning job. No reply needed.
+s10-X101,Only fetches a teacher.,,,G,"Support beside the figure with an objection to exclusion, then report what happened to a grown-up. Accept composed symbols."
+s10-X101,Objects beside the figure but leaves without reporting.,,,G,"Support beside the figure with an objection to exclusion, then report what happened to a grown-up. Accept composed symbols."
+s10-E9,Just a red shape.,,,H,Accept any action that follows the posted rule here.
+s10-X102,Just a finger.,,,H,Accept any action that follows the posted rule here.
+s10-E7,Objects beside the figure but never reports.,,,G,"Support beside the figure with an objection to exclusion, then report what happened to a grown-up. Accept composed symbols."
+s10-E1,Happy because plants are nice.,,,A,Accept any plausible feeling supported by two distinct observed details of the named actor.
+s10-E1,Happy because Len grinned.,,,I,Accept any plausible feeling supported by two distinct observed details of the named actor.
+s10-E2,Worried / worried / crown.,,,B,"Accept any connected feeling, thought and resulting action in order."
+s10-E3,I put the map away to keep it safe.,,,C,Credit the second voice interpreting the change from what that character knows. No extra action required.
+s10-E4,Asks but rebuilds it.,,,D,Look for a check-in before the reply and a move that respects the whole request.
+s10-E4,Stays nearby without checking.,,,J,Look for a check-in before the reply and a move that respects the whole request.
+s10-E5,Thanks for holding it still.,,,E,"Accept thanks showing the act and how it helped this speaker, including pictures."
+s10-E5,"Thanks, I got the seeds in.",,,K,"Accept thanks showing the act and how it helped this speaker, including pictures."
+s10-E6,Maybe Paz can only play a little one.,,,F,Check the particular guess with the person and use the reply.
+s10-E8,A picture of a gate.,,,H,Accept any action that follows the posted rule here.
+s10-X104a,Excited because gifts are nice.,,,A,Accept any plausible feeling supported by two distinct observed details of the named actor.
+s10-X104a,Excited from hopping alone.,,,I,Accept any plausible feeling supported by two distinct observed details of the named actor.
+s10-X104b,Sad / sad / sand.,,,B,"Accept any connected feeling, thought and resulting action in order."
+s10-X104c,I turned off the lamp.,,,C,Credit the second voice interpreting the change from what that character knows. No extra action required.
+s10-X104d,Asks and then collects the buttons instead.,,,D,Look for a check-in before the reply and a move that respects the whole request.
+s10-X104d,Brings a tray without asking.,,,J,Look for a check-in before the reply and a move that respects the whole request.
+s10-X104e,Thanks for lifting it.,,,E,"Accept thanks showing the act and how it helped this speaker, including pictures."
+s10-X104e,"Thanks, I can see.",,,K,"Accept thanks showing the act and how it helped this speaker, including pictures."
+s10-X104f,Maybe you like funny ones.,,,F,Accept any question to the storyteller that tests the preference.
+s10-X104g,Maybe only funny ones.,,,F,Credit using the stated preference independently of the earlier question.
+s10-X104h,Only protests.,,,G,"Support beside the figure with an objection to exclusion, then report what happened to a grown-up. Accept composed symbols."
+s10-X104i,There is a boot.,,,H,Accept any action that follows the posted rule here.
