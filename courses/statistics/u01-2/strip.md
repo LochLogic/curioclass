@@ -11,7 +11,7 @@ Invented for practice.
 
 
 
-<pre>Length (mm)
+<pre style="font:11pt/1.23 monospace;margin:0">Length (mm)
 
 
       | | | | | | | | | | | | | | | | | | | | |
