@@ -12,7 +12,9 @@ Invented for practice. Keep class readings separate.
 
 Paper check. Both open cups are labeled. Each should have 20 mL of water. The record shows 20 mL and 30 mL. Decision __________
 
-Corrected view after your decision. Each now has 20 mL. Repeat the missed step on your original form. __________
+Corrected amounts, copied from the board after your decision __________
+
+Repeat the missed step on your original form. __________
 
 New pond observation. Plant dry matter increases while microbial work continues in both oxygen conditions.
 
