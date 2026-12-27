@@ -1034,3 +1034,12 @@ s02-P39-1,The award title.,,,C,"An award names the outcome, not the entry rule."
 s02-P39-2,Use the pay rate.,,,B,Pay does not establish course order.
 s02-P40-1,A new date with no change to the work.,,,F,A date alone does not show a repair.
 s02-P40-2,I will improve my folder.,,,F,A general intention gives no place to verify the work.
+s02-P42-1,A plan to register.,,,F,An intention gives no observed result.
+sC-Q1,Outdoor jobs for all three sorts.,,,,"The same label cannot describe the task field, training and setting. Restore three headings."
+sC-Q2,The field group is best.,,,E,Link the sort to the search need.
+sC-Q3,The middle wage is my guaranteed starting pay.,,,O,Separate a median from an offer.
+sC-Q4,456 maps per hour.,,,,The whole run is reported as an hourly rate. Compare the total with one hour.
+sC-Q5,114%.,,,S,A count alone is not a percent.
+sC-Q6,Choose between Loom and Press. Their 2026 coaching ratings are 5 and 3. Schedule favors Press but coaching matters more. Pick Loom for its 5 and stop.,,,Q,A decision alone leaves no later test.
+sC-Q7,"Loom 7, Press 8.",,,P,Adding raw ratings reverses the ranking.
+sC-Q8,I used just the table so I cannot compare.,,,L,Recover the other working on the same pair before judging.
