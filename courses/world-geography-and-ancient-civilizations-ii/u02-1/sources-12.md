@@ -16,7 +16,7 @@ Made-up inset. Triangles mark mountains. Mark north.
 
 12D, Rock XII, summary after S. Dhammika.
 
-**B. Ancient remains.** Researchers studied inherited information from human remains at ancient settlements. They traced ancestry from steppe grasslands farther south into South Asia around 2000 to 1500 BCE. They ask whether people moving also carried related languages. Indo-Aryan names a language group.
+**B. Ancient remains.** Researchers studied inherited information from human remains at ancient settlements. They traced ancestry from steppe grasslands farther south into South Asia around 2000 to 1500 BCE.
 
 12C, summary after Narasimhan and colleagues.
 

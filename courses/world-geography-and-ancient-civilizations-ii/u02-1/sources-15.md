@@ -9,7 +9,7 @@ credit: Curio Class
 
 **Law**
 
-Untouchability denied people access because of caste. Many who face this oppression use the name Dalit. Article 17 of India’s Constitution abolished untouchability and forbids its practice. It took effect in 1950.
+Untouchability denied people access because of caste. Many who face this oppression use the name Dalit. India’s Constituent Assembly adopted the Constitution (15A). Article 17 abolished untouchability and forbids its practice. It took effect in 1950 (15B).
 
 14A, 15A and 15B, original summaries of Caste and Articles 17 and 394.
 

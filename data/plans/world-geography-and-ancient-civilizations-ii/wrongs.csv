@@ -173,7 +173,7 @@ s02-X25,I prefer my answer.,,,O,One specific clue linked to a decision. Unscored
 s02-P12-2,All people believe what rulers command.,,,E,Unscored. Accept an equivalent supported connection.
 s02-P12-3,One voice describes everyone.,,,I,Unscored. Accept an equivalent supported connection.
 s02-P12-4,Sacred texts identify ancestry.,,,P,Unscored. Accept an equivalent supported connection.
-s02-P13-2,It fixes worship.,,,P,Unscored. Accept an equivalent supported connection.
+s02-P13-2,The Vedas and Upanishads are sacred texts. Inherited traits tell us how people worshiped.,,,P,Unscored. Name the Vedas and Upanishads and distinguish teachings from evidence of population links.
 s02-P13-3,An act is the same as release.,,,S,Unscored. Accept an equivalent supported connection.
 s02-P13-4,A sacred text documents every action.,,,T,Unscored. Accept an equivalent supported connection.
 s02-P14-2,Every place changed at once.,,,J,Unscored. Accept an equivalent supported connection.
@@ -219,3 +219,4 @@ s02-P20-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check
 s02-P21-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
 s02-P22-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
 s02-P23-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P12-6,Only a written teaching can tell us anything about the past.,,,x,Unscored. Accept human remains or traces of a settlement with an explanation of how they could survive without written testimony.
