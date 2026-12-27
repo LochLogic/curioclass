@@ -9,7 +9,8 @@ takes and then the landing line, found by walking through the card; `seconds` is
 `goes` is how many times the card is fresh ("many" when it does not run out). `spanish` starts "yes" or "no: why".
 A list line
 "- setup || punchline" keeps the punchline hidden on the card's page until the teacher opens it.
-There are 5 kinds x 4 bands, 3 cards in each box, one of each length. build_site.py uses load() for
+There are 5 kinds x 4 bands, 9 cards in each box, 3 of each length, and no joke, twister or call is used on two cards.
+Each run of three (order 1 to 3, 4 to 6, 7 to 9) prints as one page. build_site.py uses load() for
 /closet/brain-breaks/ and runs problems() and set_problems(), so a bad card stops a closet build.
 """
 import html, re, sys
@@ -30,7 +31,8 @@ SPACE = {'at desks', 'beside desks', 'open floor'}
 HEADER = ['title', 'idea', 'kind', 'band', 'order', 'length', 'seconds', 'walk', 'noise', 'space', 'goes', 'spanish', 'source']
 PARTS = ['What to do', 'Seated way', 'Landing line']
 USE = 'Use this: '
-PER_BOX = 3
+PER_BOX = 9  # three printed pages of three
+CALM = 2  # quiet cards, and cards done at desks, every box needs at least this many of each
 WORDS = (60, 260)  # per card, so three fit on a printed page
 
 
@@ -147,12 +149,29 @@ def set_problems(cards):
             box = [c for c in cards.values() if (c.get('kind'), c.get('band')) == (kind, band)]
             if sorted(c.get('order', '') for c in box) != [str(i) for i in range(1, PER_BOX + 1)]:
                 out.append(f'{kind} {band}: {len(box)} cards, want {PER_BOX} ordered 1 to {PER_BOX}')
-            elif len({c.get('length') for c in box}) != len(LENGTHS):
-                out.append(f'{kind} {band}: want one card of each length')
+            each = Counter(c.get('length') for c in box)
+            if any(each[n] != PER_BOX // len(LENGTHS) for n in LENGTHS):
+                out.append(f'{kind} {band}: want {PER_BOX // len(LENGTHS)} cards of each length')
+            for k, v in (('noise', 'quiet'), ('space', 'at desks')):
+                if sum(c.get(k) == v for c in box) < CALM:
+                    out.append(f'{kind} {band}: fewer than {CALM} cards {v}')
     for title, n in Counter(c.get('title', '').lower() for c in cards.values()).items():
         if n > 1:
             out.append(f'title {title!r} used {n} times')
+    seen = {}
+    for c in cards.values():
+        for line in use_lines(c.get('body', '')):
+            if seen.setdefault(line, c['id']) != c['id']:
+                out.append(f"{c['id']} and {seen[line]} both use {line!r}")
     return out
+
+
+def use_lines(body):
+    """The list lines before the steps (jokes without their answers, twisters, calls), plain words only, four words or more."""
+    for line in re.findall(r'^- (.*)', body.partition('## What to do')[0], re.M):
+        words = re.findall(r"[a-z0-9']+", line.partition('||')[0].lower())
+        if len(words) > 3:
+            yield ' '.join(words)
 
 
 def self_test():
@@ -181,14 +200,22 @@ def self_test():
     full = {}
     for kind in KINDS:
         for band in BANDS:
-            for i, length in enumerate(LENGTHS, 1):
-                full[f'{kind}{band}{i}'] = dict(kind=kind, band=band, order=str(i), length=length, title=f'{kind}{band}{i}')
+            for i in range(1, PER_BOX + 1):
+                name = f'{kind}{band}{i}'
+                full[name] = dict(id=name, kind=kind, band=band, order=str(i), length=list(LENGTHS)[i % 3], title=name,
+                                  noise='quiet', space='at desks', body='')
     assert set_problems(full) == []
     short = dict(full)
     short.pop('jokesk-21')
-    assert any('2 cards' in p for p in set_problems(short))
+    assert any('8 cards' in p for p in set_problems(short))
     same = {k: dict(c, length='quick') for k, c in full.items()}
     assert len(set_problems(same)) == len(KINDS) * len(BANDS)
+    for key, value, want in (('noise', 'loud', 'cards quiet'), ('space', 'open floor', 'cards at desks')):
+        assert any(want in p for p in set_problems({k: dict(c, **{key: value}) for k, c in full.items()})), want
+    twice = dict(full)
+    for k, line in (('jokesk-21', '- Why did the hen sit? || One.'), ('jokes3-51', '- Why did the *hen* sit? || Two.')):
+        twice[k] = dict(full[k], body=f'## Use this: X\n{line}\n\n## What to do\n')
+    assert any('both use' in p for p in set_problems(twice))
     print('check_brain_breaks self-test: ok')
 
 
