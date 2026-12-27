@@ -5,7 +5,7 @@ unit: 11.1
 stretch: 11
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Keep hidden until after the live drawing. Use for the final trace.
+teacher_note: Keep hidden through the live drawing. Mark order with dots privately and show together before telling.
 ---
 # Picture 259
 

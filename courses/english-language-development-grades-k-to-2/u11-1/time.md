@@ -5,7 +5,7 @@ unit: 11.1
 stretch: 11
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Cut words. Cover pond on 258 and add bench to third slot. Leave bench slot open on 259. Remove after 259.
+teacher_note: Keep one set per pair. Cut words. Fill the third slot with the bench on 258. Cover the pond on 258 or the bench on 259. During Together each child copies four spaces and the three visible symbols on a separate board. Fill the gap alone later. Remove after 259.
 ---
 # Time cards
 

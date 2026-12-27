@@ -5,7 +5,7 @@ unit: 11.1
 stretch: 11
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Separate and mix. Reveal only after both tellings.
+teacher_note: Separate and mix. Uncover after the drawing. Order privately and show together before telling.
 ---
 # Picture 258
 
