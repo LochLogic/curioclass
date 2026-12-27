@@ -102,7 +102,9 @@ The 2026-12-16 state is [reviews/handoff-history-2026-12-16.md](reviews/handoff-
 - **How work lands.** Nothing pushes to main. Units are claimed with a `unit/<course>-uNN` branch, lanes push
   `lane/<subject>` and `lane/sections-<subject>`, other lead work goes on `lead/<topic>` or a session's `claude/`
   branch, outside work on `outside/<issue>-<name>`; each merges by pull request once its `gate` check shows 0 new
-  failures (AGENTS.md, "Who commits"). Open pull requests with auto-merge on; the gate takes about 25 minutes. The
+  failures (AGENTS.md, "Who commits"). Open pull requests with auto-merge on; the gate takes about 25 minutes. Lane
+  branches open none: the lead checks the finished lanes and merges them together about every three hours
+  (`scripts/lane_batch.py build`; Lemay, 2026-12-26). The
   lead merges with admin override when the review rule blocks. Every passing push to main deploys
   (.github/workflows/site.yml); no course is shown yet (course_pages.SHOWN_COURSES is empty), and science K to 3 go
   live first, on Cory's word.
