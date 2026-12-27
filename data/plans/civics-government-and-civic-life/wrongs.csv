@@ -28,26 +28,26 @@ s01-X13,Awareness proves borrowing.,,,P,criterion applied to ranking
 s01-X13,Ignore the other account.,,,J,criterion applied to ranking
 s01-X13,Likeness alone proves influence.,,,E,criterion applied to ranking
 s01-E1,Everyone could vote.,,,A,excluded group
-s01-E1,National laws pass in meetings of all voters.,,,O,excluded group
-s01-E1,Law is important.,,,R,excluded group
-s01-E2,The four roles are identical to our branches.,,,B,commanders and role
-s01-E2,Voting completes all duties.,,,Q,commanders and role
+s01-E1,National laws pass in meetings of all voters.,,,O,national representation
+s01-E1,Law is important.,,,R,legal restraint
+s01-E2,The four roles are identical to our branches.,,,B,modern similarity and specific difference
+s01-E2,Voting completes all duties.,,,Q,service
 s01-E3,Locke supplied the three functions.,,,C,consent thinker
-s01-E3,Montesquieu favored unlimited rulers.,,,H,consent thinker
+s01-E3,Montesquieu favored unlimited rulers.,,,H,separation thinker
 s01-E4,The charter freed everyone.,,,D,charter restraint
-s01-E4,Habeas corpus banned arrests.,,,I,charter restraint
-s01-E4,All four restrained power.,,,R,charter restraint
-s01-E4,Colonists had no governing practice.,,,M,charter restraint
+s01-E4,Habeas corpus banned arrests.,,,I,writ mechanism
+s01-E4,All four restrained power.,,,R,each protection’s mechanism
+s01-E4,Colonists had no governing practice.,,,M,both forms of practice
 s01-E5,The Confederacy no longer governs.,,,K,accurate living government
-s01-E5,M witnessed the drafting.,,,F,accurate living government
-s01-E5,Similarity proves total copying.,,,E,accurate living government
-s01-E5,Franklin’s contact guarantees adoption.,,,P,accurate living government
+s01-E5,M witnessed the drafting.,,,F,"M maker, date, purpose and how date and purpose limit evidence of drafting"
+s01-E5,Similarity proves total copying.,,,E,qualified judgment
+s01-E5,Franklin’s contact guarantees adoption.,,,P,qualified judgment
 s01-E6,One side favors union and the other describes roads.,,,G,opposing positions on union
-s01-E6,Similarities settle both arguments.,,,E,opposing positions on union
-s01-E6,I treat the committee as eyewitnesses.,,,F,opposing positions on union
-s01-E6,No reason is needed to reject the rival.,,,J,opposing positions on union
-s01-E6,Any meeting would prove borrowing.,,,P,opposing positions on union
-s01-E6,Two copies of one letter would independently confirm it.,,,L,opposing positions on union
+s01-E6,Similarities settle both arguments.,,,E,strengths and limits
+s01-E6,I treat the committee as eyewitnesses.,,,F,first limit
+s01-E6,No reason is needed to reject the rival.,,,J,concession and reasoned answer
+s01-E6,Any meeting would prove borrowing.,,,P,new evidence and its bearing
+s01-E6,Two copies of one letter would independently confirm it.,,,L,evidence strengths
 s02-N1,They opposed every tax.,,,x,"Unscored here. Unit 2 readiness error A, political cause."
 s02-N2,The announcement ended the war.,,,x,"Unscored here. Unit 2 readiness error B, declaration versus outcome."
 s01-P1-1,All residents.,,,A,eligibility
