@@ -238,3 +238,48 @@ s02-A29,The longer group must be a clause.,,,D,A clause is classified without ch
 s02-A30,Four labels alone without notes on meaning.,,,E,Sentence labels substitute for explaining relationships.
 s02-A31,The agency sent seeds to selected farmers.,,,F,A modifier attaches to the wrong noun.
 s02-A31,"Surveying the watershed, a plan took shape.",,,G,An opening modifier has no logical actor.
+s02-X45,The weather log records Gran’s words.,,,N,Fictional detail is treated as historical evidence.
+s02-X45,"“Hello,” I said. Nothing changed.",,,T,Dialogue or description does not develop the events.
+s02-X45,I am outside. I was at breakfast. I am outside.,,,U,A time shift has no signal.
+s02-X45,Next year I will buy a bicycle.,,,V,A conclusion does not follow from the narrated events.
+s02-X46,"Farms, government, grass.",,,H,An explanation lacks an organizing preview.
+s02-X47,He was obviously the best scientist.,,,I,Unsupported assertion substitutes for source development.
+s02-X47,1903. Chemistry. Office. No plan.,,,H,An explanation lacks an organizing preview.
+s02-X48,"Also, a tool passes. Also, stalks.",,,J,Repeated connectors substitute for cohesion.
+s02-X48,Stubble is loose soil.,,,K,A domain term receives an inaccurate meaning.
+s02-X49,His idea was pretty cool.,,,L,Casual commentary disrupts formal style.
+s02-X49,Every landowner adopted his plan.,,,M,A conclusion introduces an unrelated claim.
+s02-X50,My heading is Information. Any order works.,,,H,An explanation lacks an organizing preview.
+s02-X50,I copied it in ink to make it neat.,,,S,"Revision changes appearance, not what confused the reader."
+s02-X51,Only “but” is underlined.,,,D,A clause is classified without checking subject and predicate.
+s02-X51,Rain fell and the fields stayed bare.,,,E,Sentence labels substitute for explaining relationships.
+s02-X51,The rows wore boots.,,,F,A modifier attaches to the wrong noun.
+s02-X51,"Examining the soil, the plan made sense.",,,G,An opening modifier has no logical actor.
+s02-X52,Wind erosion proves all types of drought.,,,P,A source's evidence is extended beyond its scope.
+s02-X56,Topic note left unchanged.,,,A,Topics substitute for developing central ideas.
+s02-X56,Opinion note left unchanged.,,,B,Opinion enters an objective summary.
+s02-X56,Influence note left unchanged.,,,C,Sequence is treated as causation.
+s02-X56,Citation note left unchanged.,,,AA,Details are named without locating them in the text.
+s02-X56,Function note left unchanged.,,,D,A clause is classified without checking subject and predicate.
+s02-X56,Form note left unchanged.,,,E,Sentence labels substitute for explaining relationships.
+s02-X56,Placement note left unchanged.,,,F,A modifier attaches to the wrong noun.
+s02-X56,Actor note left unchanged.,,,G,An opening modifier has no logical actor.
+s02-X56,Preview note left unchanged.,,,H,An explanation lacks an organizing preview.
+s02-X56,Support note left unchanged.,,,I,Unsupported assertion substitutes for source development.
+s02-X56,Link note left unchanged.,,,J,Repeated connectors substitute for cohesion.
+s02-X56,Meaning note left unchanged.,,,K,A domain term receives an inaccurate meaning.
+s02-X56,Style note left unchanged.,,,L,Casual commentary disrupts formal style.
+s02-X56,Close note left unchanged.,,,M,A conclusion introduces an unrelated claim.
+s02-X56,Invention note left unchanged.,,,N,Fictional detail is treated as historical evidence.
+s02-X56,Preference note left unchanged.,,,O,Preference substitutes for a text-supported comparison.
+s02-X56,Scope note left unchanged.,,,P,A source's evidence is extended beyond its scope.
+s02-X56,Agreement note left unchanged.,,,Q,Social agreement substitutes for evidence.
+s02-X56,Effect note left unchanged.,,,R,Historical accuracy substitutes for explaining a fictional choice's effect.
+s02-X56,Revision note left unchanged.,,,S,"Revision changes appearance, not what confused the reader."
+s02-X56,Dialogue note left unchanged.,,,T,Dialogue or description does not develop the events.
+s02-X56,Shift note left unchanged.,,,U,A time shift has no signal.
+s02-X56,Reflection note left unchanged.,,,V,A conclusion does not follow from the narrated events.
+s02-X56,Role note left unchanged.,,,W,Turns or the agreed task are ignored in discussion.
+s02-X56,Probe note left unchanged.,,,X,A discussion question does not ask for elaboration on the topic.
+s02-X56,Response note left unchanged.,,,Y,A claim is repeated after new evidence is given.
+s02-X56,Authority note left unchanged.,,,Z,A claim is accepted because a government text states it.
