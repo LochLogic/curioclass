@@ -26,7 +26,7 @@ He also warns forest communities under his rule. Although he regrets the harm, h
 
 War ______  Message ______
 
-Annotate the warning with speaker, audience and threatened action. Cite a phrase.
+Annotate the warning with speaker, audience and threatened action. Cite a phrase that shows the power Ashoka kept. Why might its audience read his regret differently?
 
 ____________________________
 
