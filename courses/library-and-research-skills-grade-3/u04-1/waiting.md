@@ -21,13 +21,13 @@ ____________________________________
 
 What did this poster teach you?
 
-Tell a partner or write here. ____________________
+Write or draw your answer alone. ____________________
 
-Check under the flap. Keep your first try.
+Then tell a partner. Check under the flap. Keep both first tries.
 
-Try again ___________________________________
+Correct the credit here. ______________________
 
-___________________________________________
+Correct your retelling here. ___________________
 
 Close the flap. Finish your notes. Star your private finding with its source. Read them together quietly. Trace your early finding to its page. Fix the link if needed.
 
