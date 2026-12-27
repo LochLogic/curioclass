@@ -4,7 +4,7 @@ course: math-grade-5
 unit: 10.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Fold the question below the grid under before handing out the sheet. After plotting, cover the data, keep the graph visible and unfold the question. Keep original work and revisions together.
+teacher_note: Fold the question below the grid under before handing out the sheet. Unfold the question only when that student has plotted all three points. Cover the data and keep the graph visible. Keep original work and revisions together.
 ---
 # Cart readings
 
