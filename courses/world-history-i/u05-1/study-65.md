@@ -1,0 +1,29 @@
+---
+piece: blank
+course: world-history-i
+unit: 5.1
+version: draft
+credit: Curio Class. Original activities and summaries. Source credits follow in the text and course register.
+---
+# Who organized study?
+
+Made-up delivery note. A courier reached South Hall with a book. An editor added an index listing topics by page. Only readers of its language may borrow it.
+
+Benedict, Rule 48, translated by Henderson. The rule assigns periods for reading. UCLA book history describes monastic scribes making books by hand. Copying a Latin text could keep a Roman author’s words available.
+
+Hoque and Abdullah describe al-Qarawiyyin at Fez. The mosque dates to the ninth century. Religious study developed there. A building date and the history of teaching answer different questions.
+
+Bologna’s history traces legal instruction to the late eleventh century. Students organized to protect their interests.
+
+Paris history and the rules of 1215. Teachers and students secured recognition in the early thirteenth century. Rules covered theology.
+
+Gillard’s education history describes schools near an Oxford church in the early 1100s. Masters later organized as a body, or corporation.
+
+| Place | Date | Purpose | Organizer |
+|---|---|---|---|
+| Fez | | | |
+| Bologna | | | |
+| Paris | | | |
+| Oxford | | | |
+
+Difference __________   Missing perspective __________
