@@ -209,13 +209,13 @@ s03-P19-6,Pour before lifting the lid.,,,I,Put setup before use.
 s03-P19-7,Keep Go as the trigger.,,,J,Reset before each signal.
 s03-P19-8,Remove Dip.,,,B,Keep the action and reduce the count by one.
 s03-P19-9,Test for smooth and add one there.,,,C,Check both answers against the target.
-s03-P21-1,I marked Pour because it comes last.,,,x,Compare the work or run with the requirement from the start. Mark the first difference. On the H strip the missing builder credit comes first.
-s03-P21-2,Wait for Go.,,,J,Test both signals separately from rest and check credit.
+s03-P21-1,I marked Drop in toy because it comes last.,,,x,Compare the work or run with the requirement from the start. Mark the first difference. On the H strip the missing builder credit comes first.
+s03-P21-2,Wait for the horn.,,,J,Test both signals separately from rest and check credit.
 s03-P21-3,Keep the square test.,,,C,Cover the unused action and count all six moves.
 s03-P21-4,Put six in pin.,,,K,Follow what remains visible and read the entire label.
-s03-P21-5,Change the picture only.,,,F,Time the visible part of the run in beats.
+s03-P21-5,I changed the start sound.,,,F,Count squares from the start to the door.
 s03-P21-6,Repeat the original start only.,,,x,Compare a different input or signal with the plan.
 s03-P17-7,The stroke grows longer with the brush lifted.,,,x,Follow the brush height through the extra move.
 s03-P21-2,I left out the start block.,,,G,Add the missing click event and test both signals from rest.
 s03-P21-2,I kept just Author V4.,,,H,Restore Build T9 beside the author code and retest.
-s03-P21-2,I poured before lifting the lid.,,,I,Lift the lid before pouring and retest from rest.
+s03-P21-2,I dropped the toy before opening the drawer.,,,I,Open the drawer before dropping in the toy and retest from rest.
