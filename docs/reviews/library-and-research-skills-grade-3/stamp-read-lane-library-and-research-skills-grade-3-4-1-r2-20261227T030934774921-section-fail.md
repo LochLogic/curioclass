@@ -1,0 +1,44 @@
+STATUS: FAIL
+Line: section library-and-research-skills-grade-3 4.1
+
+I read the complete section plan, all 20 accompanying pieces, the unit plan, the relevant course rules and data rows, and days 21 through 28. The inquiry has a coherent sequence, and the observed meeting fits one adult's schedule. Three faults need correction before the final read. The product example omits a required source, the waiting card can lose evidence needed for the next day's repair, and the day 22 readiness check loses a specified retrieval and repair.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u04-1.md:62-64,147,153,281 | FIRM | key | The successful fish product credits *Early Walk* and *At Noon* only. The inquiry requires a second morning source, identified for fish as *Along the Bank*. Line 281 expressly includes a source used to check a detail. The example therefore fails its own source-list criterion. The same omission appears in three item samples. This breaks lessons.txt:29. | Add the matching morning photograph to the example's notes and add *Along the Bank*, Tia Rey, 2021, captioned photograph, to its credits. Keep the two existing entries. Replace the suggested next search with one the required search did not already make, such as looking for a night observation. Update the three samples below. |
+| waiting.md:20-30, u04-1.md:178 | FIRM | handoff | The card permits an oral-only first poster response. Unit plan s04.md:35 requires the teacher to receive the first attempt beside the retry. The teacher is observing another team and cannot recover what a child said before opening the key. Day 23's written instruction to retain both attempts cannot guarantee the evidence for day 24's readiness group. | Require a brief individual written or drawn retelling before partner talk. Keep the original and put any correction on the retry line. In the five minutes allow 90 seconds for the credit and individual response, 135 seconds for three 45-second turns in the largest group, and 75 seconds for checking and repair. Change the section directions and day 23 to match. |
+| u04-1.md:145-147,155 | FIRM | lost | Unit plan s04.md:34 specifies two inquiry retrievals, including “What belongs in that question's box?” and a guided placement of a relevant detail for a child who gets stuck. The section checks the index word, then proceeds to searching and completing the assessed boxes. Its ten-minute replay repairs speaker matching. It never supplies the second readiness prompt or its specified repair. | Add the box-placement retrieval to the opening inquiry demonstration. Use the familiar drum material for a guided retry, placing a relevant detail under its question with the source header. Preserve the nine independent pond minutes and never model an answer to X22. Add the practice row described below and use it on day 22. |
+| u04-1.md:249,254,258, learn.md:8, change.md:8 | SOFT | handoff | The normal next-desk assignment identifies each reader indirectly. Substituting another eligible product can give two readers the same destination number. A stack of slips bearing only that number is then ambiguous for private feedback to writers. | Give each reader a private code on the reverse of both slips and retain the assignment list. Cover or remove that code before delivering the screened notes. |
+| u04-1.md:145 | SOFT | content | The plan's practice question names “bend” in the question itself. The actual item s04-P22-2 and day 22 avoid that cue. This is a practice discrepancy, with no scored answer exposed. | Use the item wording, “Which word in Jo's line would help you find where the path turns?” |
+| u04-1.md:255-256 | SOFT | content | The reflection asks for a face, a success and a change, but does not explicitly connect the rating to the team skill card's steps as frame.md:53-55 specifies. | After collecting the slips, recall the five card steps and ask children to choose a face for how independently they used those steps. Retain the success and next change. |
+
+**Counts: 3 FIRM, 3 SOFT**
+
+**Data fixes for the lead:**
+
+- `items.csv`, rows `s04-X25`, `s04-P27-3` and `s04-E3`, `samples` column. Add “Along the Bank, Tia Rey, 2021, captioned photograph.” to the successful fish example alongside the existing two credits. Retain the existing unsuccessful samples and four scoring criteria. Increment the item versions.
+- `items.csv`, add `s04-P22-6`, stretch `4`, unit `4.1`, day `22`, check `practice`, n `22-6`, code `~AASL.IV.B.4`, part `notes`, practice `On your own`, judged `teacher`, skill `g3-notes-in-boxes`. Stem “What belongs in that question's box?” Answer and steps “Choose a relevant detail for the question and keep its source header with it.” Samples “A construction detail with its maker under the building question. | A playing detail under the building question.” Leave computation, figure and other unused fields empty.
+- `wrongs.csv`, add `s04-P22-6` with shown “A playing detail under the building question.”, error `x`, note “Match the detail to the question and keep its source.” Leave compute and value empty.
+
+**For the layer above:** In `s04.md:62`, clarify that the frog example's two credited sources suffice only when those are the complete sources used. For the actual three-source inquiry, include *Pond Edges*, Lou Han, 2022, booklet, as the morning comparison. The section's requirement to credit the checking source makes the distinction material.
+
+**For the layers below:** Carry the fixes above through days 22, 23, 25, 26 and 27 and the corresponding pieces. The separate day 26 error-G repair is reported below.
+
+### Late leans
+
+None within section 4.1. The two warnings returned by `school_year.py pack` concern units 1 and 3.
+
+**Checked / not checked:**
+
+- Read all eleven section fields, all 20 pieces, the complete unit plan, relevant frame and scope lines, DEFAULTS.md, the applicable engine and lesson rules, and the filtered course ledgers.
+- Checked the seven assessment parts against the five owned standards and the credit and honest-use review. The search improvement remains unscored.
+- Traced all five animal routes through both panel versions, the index and the private meeting key. The locations, times, makers, years and diagram relationships agree with unit field 8.
+- Checked the six-step cycle, skill-card withdrawal, private meeting records, screening, public passes, restricted paper materials and family note.
+- Both requested `dayshape.py` reports found zero exceptions. `frame.py check` returned zero failures.
+- The original `lesson.py check` stopped because the read-only sandbox had no usable temporary directory. With browser printing disabled, the filtered run reported zero failures on all 20 pieces and eight days. Physical print fit remains unverified.
+- The section uses invented materials. No outside source verification was requested for these cases. No factual judgment here rests on memory. The section identifies its own error forecasts as memory-based.
+- No files changed.
+
+**Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)**
+
+<!-- read-hashes {"section:library-and-research-skills-grade-3:4.1": {"courses/library-and-research-skills-grade-3/u04-1/boxes.md": "798cc0d501e5c5ca", "courses/library-and-research-skills-grade-3/u04-1/card.md": "fb0e8deed2b013de", "courses/library-and-research-skills-grade-3/u04-1/change.md": "605733759e17cccd", "courses/library-and-research-skills-grade-3/u04-1/covers.md": "ddc727c5089182ab", "courses/library-and-research-skills-grade-3/u04-1/cycle.md": "ab73b3e739f65909", "courses/library-and-research-skills-grade-3/u04-1/draft.md": "bbc2e1758ae0a927", "courses/library-and-research-skills-grade-3/u04-1/family.md": "6d36345175490bde", "courses/library-and-research-skills-grade-3/u04-1/key-meeting.md": "788cb4aa4706ddb4", "courses/library-and-research-skills-grade-3/u04-1/key-read.md": "1546ff9b742e860b", "courses/library-and-research-skills-grade-3/u04-1/learn.md": "fae54737ba13d5d4", "courses/library-and-research-skills-grade-3/u04-1/model.md": "73905f425487e413", "courses/library-and-research-skills-grade-3/u04-1/opener.md": "cbd057dd68bcc70d", "courses/library-and-research-skills-grade-3/u04-1/panels.md": "d2c1b9bd2323e0bc", "courses/library-and-research-skills-grade-3/u04-1/record.md": "0ad659df2975366f", "courses/library-and-research-skills-grade-3/u04-1/sand.md": "b064ad5899049e80", "courses/library-and-research-skills-grade-3/u04-1/scene.md": "fac996fd18286de9", "courses/library-and-research-skills-grade-3/u04-1/short.md": "a2f7865738afc8f7", "courses/library-and-research-skills-grade-3/u04-1/strips.md": "e6aa202a4b121883", "courses/library-and-research-skills-grade-3/u04-1/team.md": "64a59bb795cb1ab3", "courses/library-and-research-skills-grade-3/u04-1/waiting.md": "530b356be9efac2a", "docs/courses/library-and-research-skills-grade-3/u04-1.md": "ecb4cdd0a942dd12"}} -->
