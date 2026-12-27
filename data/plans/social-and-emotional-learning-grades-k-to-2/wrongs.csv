@@ -511,3 +511,32 @@ s09-X93i,No.,,,H,Says no without suggesting another action
 s09-X93j,Goes off without telling.,,,I,Moves away without telling
 s09-X93k,Does the entire job alone.,,,J,Takes all the leader's turns without asking for an idea
 s09-X93l,Offers no idea.,,,K,Offers no idea in the follower turn
+s09-P83-1,Walks over it.,,,B,Accept any safe recovery.
+s09-P83-2,Big.,,,A,Ari can safely handle this piece.
+s09-P83-3,Nobody can help.,,,x,Credit a safe helper or Ari.
+s09-P83-4,Teacher!,,,M,Look for a request.
+s09-P83-5,Does nothing after the signal.,,,x,Watch for starting on the cue.
+s09-P84-1,Points only to the missing crayon.,,,x,Accept any available helper.
+s09-P84-2,Sends a friend to handle it.,,,C,Keep the figure well away.
+s09-P84-3,It said yes.,,,D,Check whether the helper honors the puppet’s answer.
+s09-P85-1,Reaches at once.,,,x,A still hand can show the pause.
+s09-P85-2,Jo!,,,M,Listen for more than a name.
+s09-P85-3,Waits for a reminder.,,,E,Look for a safe start without naming the job.
+s09-P86-1,Reaches for the chair without a pause.,,,x,Accept a quiet stop and a calm want.
+s09-P86-2,Points to the floor.,,,x,Trace the effect of putting it away.
+s09-P86-3,Points back to Paz.,,,G,Follow the effect at the other desk.
+s09-P87-1,Grabs the marker.,,,x,Allow a quiet gesture.
+s09-P87-2,Points to Ari again.,,,x,Check the change of speaker.
+s09-P87-3,One puppet opens the whole show alone.,,,F,Accept a shared opening.
+s09-P88-1,Starts in the middle.,,,x,Watch for waiting through the last word.
+s09-P88-2,Raises Paz’s desk again.,,,G,Check Kit’s shade after Paz’s view.
+s09-P88-3,Points only to the artist using glue.,,,G,Accept the second artist in the chosen order.
+s09-P89-1,Only Paz sees the board.,,,G,Track the second desk when the screen slides away.
+s09-P89-2,"All right, I will.",,,x,Accept any clear refusal.
+s09-P89-3,Places pieces without waiting.,,,J,Notice the listening pause.
+s09-P89-4,Shows no suggestion.,,,K,Accept another join tried by the pair.
+s09-P90-1,Raises it in the middle.,,,x,Watch for listening to the whole idea.
+s09-P90-2,Stops at no.,,,H,The figure can offer a safe activity.
+s09-P90-3,Before hearing it.,,,J,Look for room for a reply.
+s09-P91-1,Rushes in without stopping.,,,x,Accept a quiet breath or a still gesture.
+s09-P93-1,Points to small.,,,A,Use a picture only. The ceiling needs adult help.
