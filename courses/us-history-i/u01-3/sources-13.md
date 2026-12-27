@@ -11,7 +11,7 @@ credit: ours
 The dock committee announces a repair. The neighborhood circular prints the committee’s announcement unchanged.
 
 **Public record label**  
-William Penn, governor, Pennsylvania Charter of Privileges, October 28, 1701, addressed to those receiving the charter. A later archive publishes the text.
+William Penn, governor, Pennsylvania Charter of Privileges, October 28, 1701, addressed to the freemen, planters and other inhabitants of Pennsylvania. A later archive publishes the text.
 
 Curio Class summary of the charter heading.
 

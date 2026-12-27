@@ -53,7 +53,7 @@ Exit 74 another way,74,74,teacher,room,"courses/us-history-i/u05-1/exit-74b.md; 
 Day 1 sources,1,1 2 4 11,folder,student,courses/us-history-i/u01-1/sources-1.md. Keep raw sources separate from annotations.
 Day 2 sources,2,2 3 4 13 17,folder,student,courses/us-history-i/u01-1/sources-2.md. Keep raw sources separate from annotations.
 Day 3 sources,3,3 4 13 17,folder,student,courses/us-history-i/u01-1/sources-3.md. Keep raw sources separate from annotations.
-Day 4 sources,4,4 9 13 17 18,folder,student,courses/us-history-i/u01-1/sources-4.md. Only the covered register for Task 8 on day 18.
+Day 4 sources,4,4 9 13 17,folder,student,courses/us-history-i/u01-1/sources-4.md. On day 17 separate the raw register for the Task 8 reference packet.
 Day 5 sources,5,5 10,folder,student,courses/us-history-i/u01-2/sources-5.md. Keep raw sources separate from annotations.
 Day 6 sources,6,6,folder,student,courses/us-history-i/u01-2/sources-6.md. Keep raw sources separate from annotations.
 Day 7 sources,7,7 8 10,folder,student,courses/us-history-i/u01-2/sources-7.md. Keep raw sources separate from annotations.
@@ -68,8 +68,8 @@ Day 15 sources,15,15 16 17,folder,student,courses/us-history-i/u01-4/sources-15.
 Day 16 sources,16,16,folder,student,courses/us-history-i/u01-4/sources-16.md. Keep raw sources separate from annotations.
 Day 17 sources,17,17,folder,student,courses/us-history-i/u01-4/sources-17.md. Keep raw sources separate from annotations.
 notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,folder,student,
-portfolio folder,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,folder,student,
-eight-source register,4,4 13 17 18,folder,student,Students keep the raw extracts and private source list covered. Collect the detachable eight-entry practice record and separate draft on day 4 and return both with comments on day 13.
+portfolio folder,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 19,folder,student,
+eight-source register,4,4 13 17,folder,student,Students keep the raw extracts and private source list covered. Collect the detachable eight-entry practice record and separate draft on day 4 and return both with comments on day 13.
 ruler or paper edge,14,14 15 16,folder,student,
 readiness sheet,1,1 2 3 6,folder,student,On day 3 open question 3 only. On day 6 open question 1 only.
 response sheet,19,19,folder,student,
@@ -77,6 +77,8 @@ policy grid,18,18 19,folder,student,
 assessment booklet,18,18 19,folder,student,
 revised inquiry portfolio,17,17 18 19,folder,student,Score only the six final day 17 revisions on day 18. Written draft feedback returned on days 13 and 14. Return scored work on day 19.
 class record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,teacher,room,Private. Record components separately.
-half slips,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18,teacher,student,Issue fresh tickets through day 17. Day 1 readiness on reverse.
+half slips,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,teacher,student,Issue fresh tickets through day 17. Day 1 readiness on reverse.
 Unit 1 family note,1,1,folder,student,Send at opening.
 Fairfield petition,18,18 19,folder,student,courses/us-history-i/u01-4/petition.md. Insert at Task 5. Retain for Tasks 7 and 8. Return with marked work.
+Task 8 reference packet,17,17 18,teacher,student,"On day 17 isolate the saved eight-source register in a plain folded cover. Expose only the question, makers, dates and raw details. Release solely for Task 8. No score for the register."
+day 17 ticket,17,17 18 19,teacher,student,Last half slip in the set. Return privately before the sitting and put away before opening the booklet. Keep the returned ticket in the individual folder for the day 19 Sources repair.
