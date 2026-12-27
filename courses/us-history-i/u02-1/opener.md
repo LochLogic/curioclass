@@ -13,7 +13,7 @@ On days 21, 22 and 24 use the last five opening minutes for the returned ticket 
 
 On both routes have students doing the retry label a notebook slip with their name and P20-4, P21-4, P22-4 or P24-4. Fold it and collect it with the ticket. Keep the exit hidden until its turn. Allow nine minutes for tickets and up to six for retries. Record each retry separately beside the day 19 result and return both papers privately the next day.
 
-Ask how a written constitution grants and limits authority. Compare retained state powers with national taxation. Revisit the reasons for replacement, who gained through compromise and what a treaty requires. Use sources-20 through sources-25 and the branches sheet. Save a blank diagram. Keep raw clauses and conventions for day 32.
+Compare retained state powers with national taxation. Have each student mark what problem each provision might solve and whose authority it might protect. Then use those notes to ask how a written constitution grants and limits authority. Revisit the reasons for replacement, who gained through compromise and what a treaty requires. Use sources-20 through sources-25 and the branches sheet. Save a blank diagram. Keep raw clauses and conventions for day 32.
 
 Give notice before reading about enslavement. Explain forced transportation and return directly. Never assign roles or bargain over rights. Use both nations’ own accounts of continuing government. On day 25 discuss salmon and justice, read for twelve minutes and allow twelve for the document cartoon. Use the printed accounts if offline.
 
