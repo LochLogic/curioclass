@@ -216,3 +216,6 @@ s03-P21-4,Put six in pin.,,,K,Follow what remains visible and read the entire la
 s03-P21-5,Change the picture only.,,,F,Time the visible part of the run in beats.
 s03-P21-6,Repeat the original start only.,,,x,Compare a different input or signal with the plan.
 s03-P17-7,The stroke grows longer with the brush lifted.,,,x,Follow the brush height through the extra move.
+s03-P21-2,I left out the start block.,,,G,Add the missing click event and test both signals from rest.
+s03-P21-2,I kept just Author V4.,,,H,Restore Build T9 beside the author code and retest.
+s03-P21-2,I poured before lifting the lid.,,,I,Lift the lid before pouring and retest from rest.
