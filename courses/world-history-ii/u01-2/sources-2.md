@@ -9,7 +9,7 @@ credit: ours
 
 **1618 to 1648.** Conflict in Bohemia widened. Rulers competed over religious practice and the power of the Habsburg dynasty. Armies needed revenue. Officials who collected taxes could extend royal reach.
 
-**Motive strip.** Protect a religious community. Check a rival family. Secure territory. Sort by purpose and flag overlapping motives.
+**Motive strip.** Protect a religious community. Check a rival family. Secure territory. Label each one religion or power.
 
 **1648.** Imperial estates were political members of the Holy Roman Empire. The treaties confirmed the estates’ control over their own territories. An estate could make alliances with foreign rulers, but not against the Emperor or the Empire. Some Christians outside the established church gained protection for private worship and public worship at set times.
 
