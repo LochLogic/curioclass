@@ -1061,8 +1061,8 @@ s03-B2,140 local jobs today.,,,A,Trace the first mismatch to the printed evidenc
 s03-B3,Four months and $350 for the whole route.,,,K,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-B4,I would pick the highest paying job instead of a program.,,,B,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-Q1,I know I looked widely because my cards had different wages,,,E,Trace the first mismatch to the printed evidence. Use the register repair.
-s03-Q2,Luck made it happen. I cannot say when anything changed.,,,F,Trace the first mismatch to the printed evidence. Use the register repair.
-s03-Q3,"The seat opened right before registration closed and that got me started sooner. Luck decides everything, so there is nothing for me to do",,,F,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q2,Luck did everything. I cannot tell when the opening mattered.,,,F,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q3,"The seat opened in time. Luck decides everything, so there is nothing for me to do.",,,F,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-Q4,"I did an inventory task, then I put stock control on my list. That task mattered most",,,G,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-Q5,"I did an inventory task, then I put stock control on my list. That task mattered most",,,G,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-Q6,"The job offers training and I would have to travel, but the small share of women means they can't do it",,,D,Trace the first mismatch to the printed evidence. Use the register repair.
@@ -1085,7 +1085,7 @@ s03-X9,My four-year degree is required.,,,C,Trace the first mismatch to the prin
 s03-X9,No younger applicant qualifies.,,,D,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,Whichever pays more.,,,E,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,Nothing is left to decide.,,,F,Trace the first mismatch to the printed evidence. Use the register repair.
-s03-X9,The tour happened first.,,,G,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,The print-shop visit happened first.,,,G,Gives the order alone. Ask how the experience shaped the choice.
 s03-X9,Printing more maps.,,,H,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,9/54.,,,I,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,I drew it well so everyone understands.,,,J,Trace the first mismatch to the printed evidence. Use the register repair.
@@ -1099,3 +1099,31 @@ s02-X252,One post is almost enough,,,H,Test whether the proposed coverage serves
 s02-X295,Every program accepts all training,,,C,Compare the claimed transfer with the receiving program's confirmed credits.
 s02-P35-4,Attendance fell by 5%.,,,E,Five is the gap in students. Divide each count by the 30 enrolled before comparing shares.
 s02-P36-3,Neither year needs relief because both railing counts fit.,,,G,Pair railings with hydrants in each year before testing crew capacity.
+s03-P45-1,The share tells us who can enter.,,,D,A share is not an entry rule.
+s03-P45-2,Job title.,,,x,An action belongs under task.
+s03-P45-3,Our school’s helpers this year.,,,A,Read both headings.
+s03-P45-4,The estimate covers the whole country.,,,A,The heading specifies the city.
+s03-P46-1,The spring publication year.,,,x,Publication can follow the data year.
+s03-P46-2,Men earn $237 more for identical work.,,,L,The table mixes occupations.
+s03-P47-1,Assume a degree is required.,,,C,Verify the stated rule.
+s03-P47-2,The learner controlled whether the studio offered the visit.,,,F,Separate the invitation from the response.
+s03-P48-1,Training level.,,,x,The stop tells where.
+s03-P48-2,"March alone, plus 3 jobs.",,,K,The period includes all three months.
+s03-P49-1,30 divided by 180.,,,I,That uses the ending count.
+s03-P49-2,2036.,,,I,That is the projected year.
+s03-P50-1,The higher hourly figure settles it.,,,B,The cost must be counted over the comparison period.
+s03-P50-2,Compare one hourly rate with a monthly total.,,,B,The offers need a common period.
+s03-P51-1,Highest wage.,,,B,Pay does not identify the required action.
+s03-P51-2,The name proves ability.,,,D,An assumed trait is not task evidence.
+s03-P52-1,A new heading alone.,,,x,A heading does not identify the edit.
+s03-P52-2,The paper looks neat.,,,x,Use the requested evidence.
+s03-P54-1,The original start alone.,,,x,Find the date set for reviewing the decision.
+s03-P51-3,Show that you are a natural leader.,,,D,Ask for the work an applicant can demonstrate.
+s03-P45-5,Software developer.,,,x,Point to a work verb.
+s03-P46-3,The $335 difference proves a gap for identical work.,,,L,Check what is matched across the two rows.
+s03-P46-4,All workers in one job.,,,L,"Check employment status, age and coverage."
+s03-P49-3,2035.,,,I,That is the end of the interval.
+s03-P50-3,"Pine pays $19 and Birch pays $1,680.",,,B,Compare monthly totals for equal hours.
+s03-P50-4,The worker can go back and forth during class.,,,B,Check the shared hour and travel limit.
+s03-P50-5,Nothing changes except pay.,,,B,Locate a town activity and check the schedule.
+s03-P51-4,Beginners have no talent.,,,D,Separate the stated experience rule from a judgment of ability.

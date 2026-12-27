@@ -13,7 +13,7 @@ credit: ours
 
 One sound can bring two feelings. Keep the drum picture still and change the speaker. Listen for the detail the child gives back. Looking away or moving can help a listener attend. Never require eye contact or stillness. Discuss the imagined crunch without tasting or judging food.
 
-A limit takes effect as soon as someone sets it. A listener stops right away. A disagreement about a shared place leaves room for a plan. Use separate strips so a child never has to negotiate a stop. If unsafe, move to help immediately. Nobody needs to explain a limit or wait for another attempt.
+A limit takes effect as soon as someone sets it. A listener stops right away. A disagreement about a shared place leaves room for a plan. Use separate strips so a child never has to negotiate a stop. Harm, or a touch that is unsafe or kept secret, is never a disagreement to settle. Go straight to a trusted adult. If unsafe, move to help immediately. Nobody needs to explain a limit or wait for another attempt.
 
 Confirm a reachable school helper and backup with the office. Tell children and families how to reach both. Only the teacher reads pressure lines. Move one paper figure at a time. No contact, acting out pressure, body judgments or personal stories. Children may watch, pause, pass or answer privately. Listen privately to a disclosure without probing or promising secrecy. Follow school reporting procedures promptly and say who helps next.
 
@@ -29,4 +29,4 @@ Hide models and earlier work before each ticket. Keep strips down from the start
 
 For everyone feeling alike, play back each account. For shouting first, move a pause ahead of the words. If volume wins, check the jobs against each voice. If a child thinks a wish cancels a limit, offer a first signal. If one request seems enough despite continued action, coach the next move. Compare stopping now with one extra action. If arguing continues, bring in the helper. For an unrelated reason, return to the character's need.
 
-Budget ten minutes to mark tickets on 69, 71 and 72. Allow thirty on 70 and 73 to trace sequences. Mark observations live and allow sixty minutes after 74 for thirty sets. Return covered sheets on 84. With one child, take the other voice, hear the private turn on 73 and save feedback until the pictures are in. A home day may be skipped.
+Budget ten minutes to mark tickets on 69, 71 and 72. Allow thirty on 70 and 73 to trace sequences. Mark observations live. On 74 use thirty marking minutes after collection and hearings to tally every step before the final five minutes. Use thirty more after feedback to finish records and group the class. Return covered sheets on 84. With one child, take the other voice, hear the private turn on 73 and save feedback until the pictures are in. A home day may be skipped.

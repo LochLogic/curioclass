@@ -8,19 +8,25 @@ teacher_note: Read the historical lines and glosses aloud. Keep source copies av
 ---
 # Power and liberty in three clauses
 
-**Original Constitution • 1787 • public domain, paraphrased**
+**U.S. Constitution • 1787 • public domain.** […] marks omissions. These clauses protected slavery without naming it. Enslavers, most of them white, held Black people in bondage and claimed them as property. Underline the words that set each rule.
 
-I.2 • Representation and direct taxes included a count of three fifths of the enslaved population.
+**I.2** “Representatives and direct Taxes shall be apportioned […] by adding to the whole Number of free Persons, […] three fifths of all other Persons.”
 
-I.9 • Congress could not prohibit the importation of enslaved people into states already existing that chose to allow it before 1808.
+**Gloss.** The count for House seats and direct taxes included three fifths of the enslaved population (“other Persons”).
 
-IV.2 • A person escaping enslavement into another state had to be returned on the enslaver’s claim.
+**I.9** “[…] Importation of such Persons […] shall not be prohibited by the Congress prior to the Year one thousand eight hundred and eight […]”
 
-**Gloss.** Apportionment means distributing seats. Importation here means forcibly bringing people into the country.
+**Gloss.** Before 1808 Congress could not ban traders from forcibly bringing enslaved people into existing states that allowed it. Slavery continued after 1808.
 
-**Context.** Counting enslaved people increased slaveholding states’ representation over a count excluding them. Enslaved people gained no vote. Slavery continued after 1808. Original summary from A New Nation and the abolition amendment record.
+**IV.2** “[…] shall be delivered up on Claim […]”
 
-For each clause mark the power protected and the freedom denied.
+**Gloss.** A person escaping enslavement into another state had to be returned on the enslaver’s claim.
+
+**Compare** the count in I.2 with a count that leaves out the enslaved population.
+
+Context draws on A New Nation and the abolition amendment record.
+
+Mark power protected / freedom denied.
 
 I.2 ______ / ______
 
