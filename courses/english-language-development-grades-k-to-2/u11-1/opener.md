@@ -17,7 +17,7 @@ Seat fifteen pairs. In full periods hear six children through 268. On 258 and 26
 
 For spoken exits hide models. All mark privately, show together for a silent scan and cover again. Score original marks for meaning. Give 45 seconds each. Hear one pair. Record only heard words. Delay the scan on 260, 264 and 268 until both tellings end. On 268 keep both orders hidden. For personal reflections use the child’s own label or check.
 
-On 251 to 268 hear two private clarifications during 90 seconds of folder retrieval. Review and model a different case in 90 seconds. During two minutes of retries hear two more privately, 45 seconds each. Pair those two. Each retries independently during the other turn. Keep answers covered until clarification. Check in 30 seconds. For larger groups all clarify marks separately on scraps during retrieval. Keep originals. Take unresolved papers first next day before revealing answers. Follow days 250 and 269 to 271 for their slots.
+On 251 to 268 hear two private clarifications during 90 seconds of folder retrieval. Review and model another case in 90 seconds. During the two-minute retry pair two more children for private 45-second clarifications. Each retries alone during the other's turn. Check in 30 seconds. For larger groups all clarify separately on scraps during retrieval. Keep originals. Cover answers until clarification. Take unresolved papers first next day. See 269 to 271 for later slots.
 
 Share pair sets. For simultaneous shows sketch on individual boards. Copy four park spaces during Together on 258 and 259. Offer frame one at 1 and 2, frame two from 250 at 3 and 4. Add job frames on 251. At 5 and 6 compare without frames after 253. Clear frames before solo work on 266. Keep picture banks at 1 and 2 and all access aids, including raised outlines, signing, gaze, wait time and exact scribes. Welcome any language. Note English separately. Ignore accent, dialect, spelling and handwriting.
 
@@ -30,7 +30,7 @@ For 20 minutes preplace covered materials. Skip Another try and repeated models.
 | Day | Open | Together | Pairs | Alone | Exit | What to keep |
 | --- | --- | --- | --- | --- | --- | --- |
 | 249 | 3 | 4 | 5 | 5 | 3 | Give one minute each to return, name and check raised pictures together, then ask both map questions. Trace route, bend and edge. |
-| 250 | 10 | 2 | 0 | 5 | 3 | Keep helper turns in the full retrieval. Read the hill model, ask about the opening and place strips together once. |
+| 250 | 10 | 2 | 0 | 5 | 3 | Keep helper turns. Read the hill model, ask about its opening and place strips together once. Show boat and below separately. Save isolated marks for 259. |
 | 251 | 5 | 4 | 3 | 5 | 3 | Remove and restore the path, swap in the river, name the six cards and beach. |
 | 252, 255, 257, 263 | 5 | 3 | 4 | 5 | 3 | Use two short rounds with place names, jobs, cliff captions or questions respectively. On 255 ask for the job words. On 263 copy the entrance gap and give the clue during the model. |
 | 253 | 5 | 3 | 2 | 5 | 5 | Name isolated pictures, sort fence and watering, trade one strip each. |
@@ -47,7 +47,7 @@ For 20 minutes preplace covered materials. Skip Another try and repeated models.
 
 Sample up to six complete 45-second turns. Hear four helper turns on 250 and two questions on 258 and 263, one per turn or round respectively, in different pairs. In two minutes each gives a fact and question or reply. Reset in 30 seconds. In three minutes take four turns in place. In four run two two-minute rounds. On 263 ask, combine fact and reply, then use 30 seconds for evidence and changes. Switch to park. In five minutes take six turns and reset in 30 seconds. On 260 instead ask, combine clue and reply, then draw for one minute each way. Compare in the first solo minute.
 
-On 250 show boat and below separately. Save isolated marks for 259. Keep both private slots and the garden repair during solo work as printed.
+**250, both schedules.** For a few misses keep the small group. If over a third missed the bend or evidence is uncertain, trace a new delivery around and through a group during the 2-minute helper inspection. Everyone works alone for 5 minutes. Trace yesterday’s mark, draw a path around a fresh garden and check the edge. Hear 4 private 45-second turns, then scan for 2 minutes.
 
 For three-minute spoken exits allow 45 seconds for prompt and private marks, 30 to show and scan, 45 per telling and 15 to collect. On 260 and 264 allow 30 seconds to change listeners and open distinct views, 30 to mark privately and cover, 45 per telling and 30 to reveal, scan and collect. Add one minute for the 259 drawing or 267 assembly, two for the 258 drawing. On 249 and 254 read twice in 30 seconds, mark for 90 and collect after scanning in one minute.
 
@@ -59,6 +59,4 @@ For each folded exit uncover the road photo or loose river pictures. Give 30 sec
 
 On 268 keep the five-minute return. Check old pages and echo time links during repair. Give 45 seconds each for steps and questions, 30 to clear and hear labels. Skip scrap matching and extra practice. Keep both five-minute maker turns and the three-minute exit as printed. Begin visits on 269.
 
-In a year that is both short and on 20-minute periods, do not fold 257 or 267. Teach each on its own 20-minute day.
-
-For 20-minute periods on 268 to 272 follow the private visit guide behind the screen.
+In 20-minute periods never fold 257 or 267. On 268 to 272 follow the private visit guide behind the screen.
