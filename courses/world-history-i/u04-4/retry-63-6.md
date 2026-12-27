@@ -20,7 +20,7 @@ body.student td+td {border-left:2px dashed #333}
 
 | Together | Cover until you work alone |
 |---|---|
-| **31.** Day 55, clause 20. Identify who received protection against excessive fines. Distinguish a limit on the king from equal political rights. | Magna Carta protected merchants entering and leaving England. Clause 41 made an exception during war for merchants from enemy lands. [[s04-P63g]]<br><br>**Last three minutes.** [[s04-X63]] |
+| **31.** Day 55, clause 20. Identify who received protection against excessive fines. Distinguish a limit on the king from equal political rights. | Magna Carta protected merchants entering and leaving England. Clause 41 made an exception during war for merchants from enemy lands. Imagine England is at war with one land. A wool buyer comes from that land. A wine seller comes from a land at peace with England. [[s04-P63g]]<br><br>**Last three minutes.** [[s04-X63]] |
 | **32.** Day 55, Who speaks? Match county knights and selected town delegates to their constituencies. Contrast consultation with equal participation. | Imagine a parliamentary roll listing two county knights and a delegate from one town. A nearby town has no delegate listed. [[s04-P63r32]]<br><br>**Last three minutes.** [[s04-X63]] |
 | **33.** Day 56, Novgorod. Separate what collectors took from what the prince decided. Contrast local rule with full independence. | Imagine a Rus prince settling a local dispute while tribute collectors count his town’s households. [[s04-P63r33]]<br><br>**Last three minutes.** [[s04-X63]] |
 
