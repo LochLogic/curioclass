@@ -14,7 +14,7 @@ Record day 29 retries separately from the ticket. For Court, Congress makes the 
 
 **s02-X29.** Revenue pays obligations and peace preserves resources. Shared interests drew Federalists toward national finance and British ties. Democratic-Republicans often feared concentration and favored France. Accept equivalent program links.
 
-**s02-X30.** Federal punishment of opposition writing for security threatened political expression. Washington peacefully yielded to Adams in 1797. Jefferson succeeding Adams in 1801 marked the first peaceful rival-party presidential transfer.
+**s02-X30.** The act let the federal government punish certain writing against officials. Critics said it went past constitutional limits and threatened political expression. Washington peacefully yielded to Adams in 1797. Jefferson succeeding Adams in 1801 marked the first peaceful rival-party presidential transfer.
 
 **s02-X31.** Acquisition extended federal reach and restrictions widened trade control. Judicial review tested legislation and could limit Congress independently of presidential policy. A claim boundary cannot establish agreement. Accept a reasoned distinction about the ruling.
 
