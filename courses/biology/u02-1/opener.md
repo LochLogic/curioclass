@@ -24,7 +24,7 @@ A protein-coding sequence specifies the order of separate amino acids. Their arr
 
 ## The errors, in plain words
 
-For D revisit shared instructions on day 15. For A hide the reading on day 16. For B separate the two materials. For F check a prediction against a measurement. Give B and F successive five-minute independent slots on days 17 and 18.
+For D revisit shared instructions on day 15. For A hide the reading on day 16. For B separate the two materials. For F check a prediction against a measurement. On day 17 give B the first five independent minutes and F the next five. Repeat on day 18 for misses on that day's ticket.
 
 ## Supplies for the section
 
