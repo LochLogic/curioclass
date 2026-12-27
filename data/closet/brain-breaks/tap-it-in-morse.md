@@ -13,9 +13,10 @@ spanish: yes: the letters are the same, so pick Spanish words
 source: Written for this card. The letters are International Morse code.
 
 ## Use this: Put this on the board. A dot is a tap. A dash is a slide of the finger.
-| E | T | A | N | I | M | S | O |
-|---|---|---|---|---|---|---|---|
-| . | - | . - | - . | . . | - - | . . . | - - - |
+- **E** dot. **T** dash.
+- **A** dot, dash. **N** dash, dot.
+- **I** dot, dot. **M** dash, dash.
+- **S** three dots. **O** three dashes.
 **Words to send:** SO, NO, IT, ME, TEA, NOT, MOON, SOS
 
 ## What to do
