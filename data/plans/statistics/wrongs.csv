@@ -57,7 +57,7 @@ s01-P2-1,I kept 28.,,,A,Loses the condition
 s01-P2-2,Both types have two sites so each gets half.,,,x,Recheck the marked quantity against the record.
 s01-P2-3,Both bars reach 100%.,,,x,Recheck the marked quantity against the record.
 s01-P3-1,I accepted 34.,,,x,Recheck the marked quantity against the record.
-s01-P3-2,5/36,,,A,Loses the condition
+s01-P3-2,5/36 red among round tags.,,,A,Uses all 36 tags for the conditional share instead of the 12 round tags.
 s01-P3-3,I used both states for the strip.,,,A,Loses the condition
 s01-P3-4,All four use the same base.,,,A,Loses the condition
 s01-P3-5,Average the two percentages equally.,,,C,Ignores unequal weights

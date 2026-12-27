@@ -2,7 +2,7 @@
 piece: blank
 course: statistics
 unit: 1.1
-version: draft
+version: draft 2
 credit: ours
 ---
 # Two travel bands
@@ -13,8 +13,8 @@ credit: ours
 
 | Car, truck or van | Under 10 min | 60 min or longer |
 |---|---|---|
-| Drove alone | 66,749 (61,161 to 72,337) | 89,082 (83,556 to 94,608) |
-| Carpooled | 11,673 (9,574 to 13,772) | 14,036 (11,615 to 16,457) |
+| Drove alone | 1,061,456 (1,041,084 to 1,081,828) | 1,332,223 (1,311,937 to 1,352,509) |
+| Carpooled | 166,047 (156,754 to 175,340) | 252,297 (241,474 to 263,120) |
 
 
 
@@ -22,8 +22,8 @@ credit: ours
 
 | Car, truck or van | Under 10 min | 60 min or longer |
 |---|---|---|
-| Drove alone | 109,835 (104,116 to 115,554) | 69,236 (65,613 to 72,859) |
-| Carpooled | 13,161 (11,225 to 15,097) | 9,362 (7,912 to 10,812) |
+| Drove alone | 531,569 (518,800 to 544,338) | 459,940 (444,579 to 475,301) |
+| Carpooled | 66,554 (61,476 to 71,632) | 78,937 (73,821 to 84,053) |
 
 Fold a paper strip over the first time column. Uncover it to find each row total for the two bands.
 
