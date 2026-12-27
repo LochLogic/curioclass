@@ -161,7 +161,7 @@ from_day,to_day,what,where,minutes,error,note
 70,71,s05-X70,Warm-up,5,,Return privately. Use one contrast with readiness if needed. Continue five minutes in independent work.
 71,72,s05-P71f s05-P71,Warm-up,0,,Check during work. Return field strip privately with E71.
 71,72,s05-X71,Warm-up,5,,Read written comments on both products privately.
-72,74,s05-X72,Groups,0,,Include in shared return. Hold through day 73.
+72,74,s05-X72,Groups,5,,Include in shared return. Hold through day 73. A letter from E72 (H or B) goes on the folder cue and gets its own round.
 73,74,s05-A1 s05-A1a s05-A1b s05-A2 s05-A3 s05-A4 s05-A5 s05-A6 s05-A2m s05-A4m,Groups,5,,Return privately with held ticket and revised products. Mark one priority.
 74,75,s06-R1 s06-R2,Warm-up,0,,Preplace privately. Guide day 75. Repair on days 76 and 81.
 72,74,s05-P72c s05-P72,Groups,0,,Include in shared return. Hold through day 73.
@@ -177,6 +177,7 @@ from_day,to_day,what,where,minutes,error,note
 71,72,s05-X71,On your own,5,,Revise market response independently after written comments.
 68,73,s05-X68,Clean-up,0,,Transfer the revised components once.
 71,73,s05-X71,Clean-up,0,,Transfer the revised components once.
+71,74,s05-P71f,Groups,5,,A field strip letter (F or J) goes on the folder cue and gets its own round at the water lines.
 75,76,s06-X75,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
 76,77,s06-X76 s06-P76,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
 77,78,s06-X77,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
