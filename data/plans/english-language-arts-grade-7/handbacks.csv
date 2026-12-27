@@ -56,3 +56,4 @@ from_day,to_day,what,where,minutes,error,note
 24,25,Episode draft,warm-up,0,,Return the written reader question with the slip before revision.
 26,28,Edited episode and notes,revision,10,,Revise from written feedback before submitting the episode and trail.
 12,13,Third group for day 12,own,5,U,"Separate five minutes after the second group if needed. Take the remaining W, X or U repair."
+30,31,s01-P30-2 s01-P30-3,warm-up,0,,Return the two unmarked products with the six observations inside the five-minute assessment return. Use one priority cue.
