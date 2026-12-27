@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: civics-government-and-civic-life
 unit: 1.5
 version: draft
