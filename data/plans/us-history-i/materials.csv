@@ -93,7 +93,7 @@ sources 23,23,23 32,folder,student,Use printed text if offline. Keep only raw re
 sources 24,24,24 25 32,folder,student,Use printed text if offline. Return the table with the day 24 ticket for day 25. Keep only raw records for later citation.
 sources 25,25,25,folder,student,Use printed text if offline. Keep only raw records for later citation.
 sources 26,26,26,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 27,27,27,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 27,27,27 28,folder,student,Use printed text if offline. Keep only raw records for later citation.
 sources 28,28,28 32,folder,student,Choose one pair.
 sources 29,29,29 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
 sources 30,30,30 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
@@ -101,3 +101,4 @@ sources 31,31,31 32,folder,student,Use printed text if offline. Keep only raw re
 unit 2 half slips,20,20 21 22 23 24 25 26 27 28 29 30 31 32,covered stack,student,Fresh daily. Use lined response paper on day 32. Return privately next day.
 day 33 booklet and clean insert,33,33 34,private file,student,Print prompts only on student page with blank response space and one clean route.
 folded response and readiness,34,34,folder,student,Give one branch. Keep readiness hidden until final ten minutes.
+source notes,28,28 32,folder,student,Reverse of the chosen pair.
