@@ -24,6 +24,8 @@ Read aloud. “We made up these stories and places for practice. Draw or use sym
 
 **X63** At Elm Field a runner fell down and won't answer. You're in a safe spot. No grown-up can help. Record each key in order and draw your message. Show the whole call for help on this paper phone.
 
+After all calls are secure, show just the responder at the end of *Two play areas*. “Help has arrived.” Cover the picture.
+
 ## Day 64 / party
 
 
@@ -34,7 +36,7 @@ Read aloud. “We made up these stories and places for practice. Draw or use sym
 
 ## Day 65 / reasons
 
-Use the left box first. Leave the right box for changes.
+Use the left box first. Leave the right box for changes. Keep the last picture from *A trip to the center* hidden. On day 65, after all answers to 12 are covered, show just that trusted adult. “A helper is here.” Hide it again. Repeat after securing 13. On day 66 wait until revisions are in.
 
 **E12** A child is outside after leaving a fire by a safe exit. Why stay outside?
 

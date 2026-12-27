@@ -14,7 +14,7 @@ Read aloud. “We made up these stories and places for practice. Draw or use sym
 
 ## Day 66 / reasons
 
-Return the six rows face down. Repeat the setups for 12 to 17. “Use the other box for changes.” Collect before starting 1.
+Return the six rows face down. Repeat the setups for 12 to 17. “Use the other box for changes.” Collect before starting 1. Once revisions are secure, show the trusted adult from *A trip to the center* separately for 12 and 13. Hide the picture each time.
 
 ## Day 66 / help
 
@@ -33,6 +33,8 @@ During collection before item 1 say once for both maps, “Use a person's symbol
 Keep the bench picture visible and the answer covered. Reveal the map. Point or guide touch as you name both gates evenly.
 
 **E6** The sign says “Willow Park.” On the left is the west gate. On the right is the east gate. You're beside the bench on the right. What first message goes to the person answering?
+
+Keep the responder hidden through both park questions. Once all messages are secure, show only the last picture from *Two play areas*. “Help has arrived.” Cover it before the pool scene.
 
 ## Day 66 / protect
 
