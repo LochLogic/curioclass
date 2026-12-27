@@ -15,7 +15,11 @@ St Andrews biography. Baghdad scholars translated Greek science. Al-Khwarizmi wo
 
 Butzer. Some Greek plant names had been written in Arabic letters without identifying local equivalents. In Córdoba a team helped readers connect names with plants they knew.
 
-Stanford biography and National Library of Medicine. Ibn Sina grew up near Bukhara in Central Asia and later worked in Iran. His Canon arranged medical knowledge within a tradition drawing on Greek, Persian and Indian learning. Latin readers later studied it.
+Stanford biography. Ibn Sina grew up in Bukhara in Central Asia and later worked in Iran.
+
+Library of Congress, The Canon of Medicine. Ibn Sina organized his Canon into five books. He began with general principles and treated diseases of individual organs separately from illnesses affecting the whole body. Medical students in Europe later studied a Latin translation.
+
+Bodleian Libraries. Ibn Sina tried to explain the medical ideas of Galen, a Greek physician, through the Greek philosopher Aristotle’s ideas about nature.
 
 Maker ____ Date ____ Audience ____ Purpose ____
 
