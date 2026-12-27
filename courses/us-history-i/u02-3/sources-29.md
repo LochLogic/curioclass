@@ -5,13 +5,13 @@ unit: 2.3
 version: draft
 credit: ours
 ---
-# Washington and national power
+# National power
 
-**Three cards.** Number the presidents before uncovering the reminder. Connect public debt to the president who received Hamilton’s plan.
+**Three cards.** Number the presidents. Connect public debt to the president who received Hamilton’s plan.
 
 [ Jefferson ___ ]   [ Washington ___ ]   [ Adams ___ ]
 
-**Cover until the retry.** Washington served first, followed by Adams and Jefferson. Congress makes federal law. Executive officers enforce it. Courts consider constitutionality in cases.
+<div style="break-before:page"></div>
 
 **Finance.** Hamilton proposed paying national obligations and assuming state debts to strengthen credit. Opponents disputed whether the Constitution permitted a national bank. Federalists read national powers broadly. Democratic-Republicans feared concentrated financial authority.
 
