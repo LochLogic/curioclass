@@ -20,7 +20,7 @@ Original summaries from A More Perfect Union, A New Nation and the Senate histor
 
 **Constitution • 1787 • Articles I to III.** Congress could tax. States kept governments of their own. Congress made laws, the executive carried them out and courts interpreted them. The plan restricted suspension of habeas corpus, a way to challenge detention in court. Public domain, paraphrased.
 
-Delegates rejected adding a general bill of rights. Original summary from the national archive’s account of the Bill of Rights.
+Delegates rejected adding a general bill of rights. Original summary from A New Nation.
 
 Lawmaking ______ Enforcement ______ Interpretation ______
 

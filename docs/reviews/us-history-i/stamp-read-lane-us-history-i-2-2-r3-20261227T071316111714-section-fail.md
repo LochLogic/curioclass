@@ -1,0 +1,36 @@
+STATUS: FAIL  
+Line: section us-history-i 2.2
+
+I read the complete section plan, opener, teacher key, source notes and all four reading sheets against the unit plan, applicable course rules and ledger rows. The section preserves both journalism choices, the reserved editorial and the progression from survey to independent analysis. One instructional gap remains before the section is ready for final reading. The distinction between transmission speed and verification is assessed for everyone but taught explicitly only on a conditional repair path.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u02-2.md:20,41,65-68 | FIRM | ladder | Unit plan s02.md:71,81 and items.csv:243 require everyone to explain why faster circulation does not establish truth. Error E is assigned to the concert retry, which tests permission to publish and independent evidence. Students who pass the dock recheck need never hear the speed distinction. The general access account in sources-26.md:26 mentions verification time without explaining the distinction. | Put a common demonstration in day 26 Together. Send the same mistaken ship report by messenger and wire. Establish that the wire changes arrival time while independent observation tests accuracy. Use part of the existing two-minute demonstration and retain the five-minute scan. Keep the separate permission retry. |
+| u02-2.md:131-133 | SOFT | content | The production instructions still direct the writer toward March 23 and describe an unresolved fallback. The actual packet and sources.csv:205 use March 30. The selected later issue satisfies the unit's requirement, but the plan leaves two competing instructions for assembling the assessment. | Identify March 30, 1827, volume 1, number 3, as the selected issue. Replace the March 23 fallback instructions with the selected scan, passage boundaries and the requirement to preserve the verified wording in both packets. |
+| u02-2.md:25-30 | SOFT | other | The three exit descriptions preserve the intended reasoning but differ from the final stems and keys in items.csv:234-236, particularly the lettered directions for E27 and E28. | Synchronize the three printed exit descriptions with the corresponding CSV stems and answers. Retain the separate shape and reservation notes. |
+| sources-26.md:10-20 | SOFT | content | The sheet asks students to label each interval, but four of its seven century intervals contain no example. The final interval ends in 2099 while all five supplied examples precede 2000. | Say to label only intervals containing a supplied example, leave the others blank and order the three entries within 1900 to 1999. |
+| u02-2.md:52 | SOFT | timing | The plan promises a full private makeup interval before examples or feedback without identifying a dependable place for it. On day 27, the preceding ticket takes five minutes, while the opening has only 8 minus 5 = 3 minutes before the scheduled repair. The day page places the instruction under Before class, so a separate arrangement remains possible. | Specify an available supervised five-minute preclass makeup slot, or give a protected alternative with the repair concealed until collection. State what the student retrieves afterward. |
+
+Counts: 1 FIRM, 4 SOFT
+
+Data fixes for the lead: In materials.csv:96, change `sources 27` used_days from `27` to `27 28`. The day 28 materials and receiving directions explicitly use the saved survey. In ledger.csv:221, add the common speed-versus-verification demonstration to the teaching note when implemented. Preserve the existing technology and access requirements.
+
+For the layer above: In s02.md:71, add “Identify who might still lack access” to the printed Task 3 prompt. The look-fors at line 81, record.md:18 and actual assessment row s02-E3 already require access. The section correctly preserves that demand.
+
+For the layers below: Day 26 needs the common verification demonstration and a broader P26-4 scoring criterion. Day 27 needs clearer paper instructions and a more explicit makeup arrangement. The shared verification gap is counted here only.
+
+Checked / not checked:
+
+- Read all eleven section fields, all three planned day blocks and all seven non-day pieces. Read days 26 and 27 in full. Checked the relevant receiving instructions on day 28 and in section 2.3 without conducting a separate day 28 review.
+- Checked the specified engine, lesson, unit-plan and repository rules, the complete unit plan, course defaults, pertinent frame and scope lines, and the associated CSV records.
+- Both verbose day-shape reports completed. Their eight flagged plans belong to Unit 5. Neither report identified section 2.2.
+- The requested full lesson check stopped because the sandbox had no usable temporary directory. The scoped nonprinting check returned zero failures for all seven pieces and both assigned days. The fallback frame check returned zero failures. The supplementary repository-wide nonprinting run had not finished at reporting time.
+- Day totals are 50, 50 and 50 minutes. The planned individual blocks are 15, 17 and 23 minutes against a 13-minute floor. Day 28's report inspection requires 30 × 15 seconds = 450 seconds, fitting its final eight minutes with 30 seconds remaining.
+- Checked the teaching excerpts against [Federalist No. 10](https://avalon.law.yale.edu/18th_century/fed10.asp), [Brutus No. 1](https://teachingamericanhistory.org/document/brutus-i/) and [Douglass's editorial](https://macmillan.yale.edu/glc/our-paper-and-its-prospects). The Douglass selections fall in the specified paragraphs. Each teaching selection stays within 50 words.
+- Checked the Black press account against [Buffalo State Archives](https://library.buffalostate.edu/archives/mfc/freedoms_journal) and the [Smithsonian's newspaper history](https://www.searchablemuseum.com/black-newspapers-issues-for-the-times/). The [reproduced March 30 issue](https://upload.wikimedia.org/wikipedia/commons/c/c3/The_Afro-American_press_and_its_editors_%28IA_afroamericanpres00penn_0%29.pdf#page=33) supports the Cuffee passage. **Browser check:** the [original cited scan](https://www.searchablemuseum.com/static/7d69ddc68b113f137278f9aa777f426e/3fa48/SMMW009.jpg) did not render for independent visual verification of the masthead and transcription.
+- Checked that the March 16 assessment wording stays outside the teaching packets, and that the key distinguishes editorial selection from authorship.
+- No historical finding rests solely on memory. Anticipated student errors remain the plan's stated, untested predictions. Classroom pacing was assessed from the written directions, without a classroom trial.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:us-history-i:2.2": {"courses/us-history-i/u02-2/key.md": "012711de53ec33f9", "courses/us-history-i/u02-2/opener.md": "4606628c27fb071e", "courses/us-history-i/u02-2/source-notes.md": "55f953df81720bc3", "courses/us-history-i/u02-2/sources-26.md": "693498adc8ece90d", "courses/us-history-i/u02-2/sources-27.md": "ee7e896b6a2a9d63", "courses/us-history-i/u02-2/sources-28-a.md": "0e6562f1a63a74e9", "courses/us-history-i/u02-2/sources-28-b.md": "3e61636a62426b7f", "docs/courses/us-history-i/u02-2.md": "de3d3ead990c0cba"}} -->

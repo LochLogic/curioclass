@@ -13,6 +13,6 @@ Curio Class, invented for practice.
 
 Studio interest form. Experienced staff only. A beginner folds the form and leaves without signing.
 
-Underline what happened. Mark the rule. Which part refers to experience?
+[[s03-P51-4]]
 
 __________________________________________________
