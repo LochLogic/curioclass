@@ -24,6 +24,8 @@ On day 30 recount atoms and separate light in successive five-minute groups. Res
 
 ## Supplies for the section
 
+With one teacher and more than 24 students, including 30, use supplied records throughout for both seedlings and yeast. Live work requires adequate trained supervision, room occupancy and workspace within limits, working equipment, protection and washing capacity. Otherwise use records.
+
 Check allergies, ventilation, eyewash, goggles and handwashing capacity. Teacher portions powders. Keep cups open. Never heat, sniff or taste. Stop for spills. Follow school disposal rules.
 
 ## A room with nothing
