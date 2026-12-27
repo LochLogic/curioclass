@@ -28,7 +28,7 @@ Use five independent minutes per contrast. Separate division from job change on 
 
 ## Supplies for the section
 
-Prepare a paper frame and the root fields. Use images only. Fold the audit rows and keep personal stem packets apart from exit sketches.
+Prepare a paper frame and the root fields. Use images only. Display reusable masters or draw on the board. Cover feedback and exits until needed. Keep both stem records in view during drafting. Use notebook paper and loose private slips.
 
 ## A room with nothing
 
