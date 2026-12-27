@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 9.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: One row at a time. Both want the opening voice. Ari wants fast music and Kit wants slow. Ari wants stripes and Kit wants spots. Use scraps to move the two banner designs.
+teacher_note: One row at a time. Both want the opening voice. Ari wants fast music and Kit wants slow. Ari wants stripes and Kit wants spots. Cut out one of each design per child for the private banner plan.
 ---
 # Three disagreements
 

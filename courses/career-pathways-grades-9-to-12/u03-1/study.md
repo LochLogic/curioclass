@@ -1,0 +1,33 @@
+---
+piece: blank
+course: career-pathways-grades-9-to-12
+unit: 3.1
+stretch: 3
+version: draft 1, not ready, not yet taught
+credit: ours
+---
+
+# Follow one job
+
+US Bureau of Labor Statistics, 2025, table 11. Eleven months, October missing. Sex is reported as percent women. Hispanic or Latino ethnicity can overlap race.
+
+Percent | Women | Black | Asian | Hispanic or Latino
+---|---:|---:|---:|---:
+Employed people 16 and older | 47.1 | 12.7 | 7.5 | 20.0
+Electricians | 3.5 | 9.3 | 3.0 | 25.0
+
+US Department of Labor, 2026 accounts, paraphrased.
+
+Ashlynn McShane entered an electrical apprenticeship in September 2024. She wanted steady work and reports understanding electricity better.
+
+Beau Vea learned about industrial electrical training through a contact. Classes and job practice helped him work with others.
+
+US occupational handbook, 2026. Electricians read technical diagrams. Most train through apprenticeships. Some attend technical school first. Shifts may include weekends.
+
+List options across your fields ______
+
+Underline a task, circle training and flag a working condition. Attach a matching strip. Keep your group private.
+
+Job ______ Source ______ Year ______ Place ______ Population ______
+
+Share ______ Counting rule ______ Evidence to keep ______

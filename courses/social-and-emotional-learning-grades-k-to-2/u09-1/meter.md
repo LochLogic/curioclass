@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 9.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Build across each row top down. Small, fix it myself. Medium, ask a friend. Big, get a grown-up. Hide helpers and use the plain back in three folds for independent work.
+teacher_note: Build across each row top down. Small, fix it myself. Medium, ask a friend. Big, get a grown-up. Hide helpers and turn the sheet over for independent work. The three spaces on the mat are small, medium, big from the left.
 ---
 # Problem size meter
 

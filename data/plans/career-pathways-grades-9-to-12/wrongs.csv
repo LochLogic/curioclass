@@ -1043,3 +1043,59 @@ sC-Q5,114%.,,,S,A count alone is not a percent.
 sC-Q6,Choose between Loom and Press. Their 2026 coaching ratings are 5 and 3. Schedule favors Press but coaching matters more. Pick Loom for its 5 and stop.,,,Q,A decision alone leaves no later test.
 sC-Q7,"Loom 7, Press 8.",,,P,Adding raw ratings reverses the ranking.
 sC-Q8,I used just the table so I cannot compare.,,,L,Recover the other working on the same pair before judging.
+s03-X1,Our town's pilots were 14% women,,,A,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X1,Only men can signal turns,,,D,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X2,The gap proves equal work pays differently,,,L,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X2,Higher pay means greater openness,,,E,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X3,Only the usual group can do the work,,,D,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X3,"I'd need a four-year degree first, as always",,,C,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X4,Count on more counter jobs,,,H,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X4,My town lost those jobs,,,A,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X5,About +13% and −4.2%,,,I,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X5,Indexing guarantees me a position,,,M,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X6,"Move because $32,860 is higher. Nothing else matters",,,B,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X7,Keep the rule because parents explain best,,,D,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X8,I can wait for one of my guaranteed jobs,,,M,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-B1,9/45 = 20%,,,I,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-B2,140 local jobs today.,,,A,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-B3,Four months and $350 for the whole route.,,,K,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-B4,I would pick the highest paying job instead of a program.,,,B,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q1,I know I looked widely because my cards had different wages,,,E,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q2,Luck made it happen. I cannot say when anything changed.,,,F,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q3,"The seat opened right before registration closed and that got me started sooner. Luck decides everything, so there is nothing for me to do",,,F,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q4,"I did an inventory task, then I put stock control on my list. That task mattered most",,,G,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q5,"I did an inventory task, then I put stock control on my list. That task mattered most",,,G,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q6,"The job offers training and I would have to travel, but the small share of women means they can't do it",,,D,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q7,"The town needs step-free homes now. If most homes become accessible and demand drops, I'll plan for more of the same ramp jobs",,,H,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q8,"Payroll fell by about 1.08 million, so my town lost that many jobs and I must move",,,A,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q9,"I divided 75.9 by 896.9 and 0.4 by 65.4, so the rates are about 8.5% and 0.6%. I'll look at those apprenticeships first and check local openings",,,I,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q10,Typing makes me ready for everything.,,,J,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q11,I can label files so I can work with anyone.,,,J,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q12,I'd move because $36.59 is more than $29.92. That's all I need to know,,,B,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q13,The higher wage settles it regardless of my goal.,,,B,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q14,The ad made Sam set it aside. I'll keep ‘young men’ since the 2025 share was low. I'll check qualifications on my own shortlist,,,D,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q15,I will keep ruling people out by group.,,,D,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q16,The workplace share is 87.3%.,,,A,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q16,Men cannot do this work.,,,D,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q17,"A loss of 1,317,000 jobs.",,,K,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q18,9.9% and 1.9% using the ending counts.,,,I,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,Neighborhood data.,,,A,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,An $80 gain.,,,B,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,My four-year degree is required.,,,C,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,No younger applicant qualifies.,,,D,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,Whichever pays more.,,,E,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,Nothing is left to decide.,,,F,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,The tour happened first.,,,G,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,Printing more maps.,,,H,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,9/54.,,,I,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,I drew it well so everyone understands.,,,J,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,123 jobs.,,,K,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,The overall gap already measures that.,,,L,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,The forecast confirms it.,,,M,Trace the first mismatch to the printed evidence. Use the register repair.
+s02-X209,Thirty-seven plants,,,E,Identify days as the duration and count back from the delivery deadline.
+s02-X230,Cleaning time can be dropped,,,G,Restore the cleaning interval before checking the arrival time.
+s02-X241,Leave out the landing,,,G,Reserve the required level space before testing the sloped run.
+s02-X252,One post is almost enough,,,H,Test whether the proposed coverage serves every additional visit.
+s02-X295,Every program accepts all training,,,C,Compare the claimed transfer with the receiving program's confirmed credits.
+s02-P35-4,Attendance fell by 5%.,,,E,Five is the gap in students. Divide each count by the 30 enrolled before comparing shares.
+s02-P36-3,Neither year needs relief because both railing counts fit.,,,G,Pair railings with hydrants in each year before testing crew capacity.
