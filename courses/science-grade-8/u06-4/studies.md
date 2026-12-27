@@ -3,7 +3,7 @@ piece: blank
 course: science-grade-8
 unit: 6.4
 version: draft
-credit: ours
+credit: Adapted from OpenSciEd Unit 8.6, lesson 7, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
 teacher_note: Print the count tables on the back. Read the five rows aloud on day 145. Use source rows 145A through 145E for study credits and the day credit. On day 146 show only the tables until everyone records both fractions and a limit on the survival claim.
 ---
 # Five population studies
@@ -53,3 +53,5 @@ Each year's finch counts continue in the second table. Beak lengths are in milli
 | --- | --- | --- | --- | --- | --- | --- |
 | 1976 | 4 | 0 | 3 | 2 | 0 | 1 |
 | 1978 | 1 | 0 | 3 | 3 | 1 | 0 |
+
+<p style="font-size:9pt">Adapted from OpenSciEd Unit 8.6, lesson 7. Studies in sheet order. Brown and Brown (2013), with bee-eater evidence from Lessells and Ovenden (1989). Grant (2005). Tabak (1999) after Grant (1986), with beak evidence from Lamichhaney and colleagues (2016). Bell, Aguirre and Buck (2004), with escape evidence from Reimchen (2000). Franks, Sim and Weis (2007).</p>

@@ -1438,16 +1438,17 @@ s06-P148-2,A need for a different type changes the parent.,,,E,Pale parents leav
 s06-P148-3,The relative increase is 20%.,,,x,The gain is 20 percentage points. Divide 20 by 40 to get a relative increase of 50%.
 s06-P148-4,Exactly three of every four young must be A.,,,J,Projected counts are 2 × 3/4 × 2 and 2 × 1/4 × 2. Three of four gives 75%. A draw can differ.
 s06-P148-5,Draw only once per type.,,,x,"Use one replacement draw per individual and double each surviving type. Recompute the total and share each round. Label any substitute and match its rule. In the X backup the shares are half, half and one. In the Y backup one survivor of each type gives two young each, then two B survivors give four B. A shares are 1/2, 1/2 and 0."
-s06-P148-6,A different outcome proves the rule failed.,,,J,Inputs include starting counts and survival rules. Output counts determine the share. Compare with 3/4 in X or 1/4 in Y. Actual draws may differ or leave no share.
+s06-P148-6,A different outcome proves the rule failed.,,,J,"Inputs include starting counts and survival rules. New counts, total and share are outputs. Chance acts at the survival draw. Compare with 3/4 in X or 1/4 in Y. Those are averages over many runs, so one run may land above or below or leave no share."
 s06-P149-1,The range is eleven.,,,x,Eleven minus four gives seven lifts.
 s06-P149-2,Both must survive because A has the better chance.,,,J,Two lets A survive and four does not. The same rules can produce different results.
-s06-P149-3,The same rules fix every outcome.,,,J,No. Survival depends on fresh draws even when the start and environment match.
+s06-P149-3,The same rules fix every outcome.,,,J,"Expect a share near 3/4 in X or 1/4 in Y. Fresh draws could also give 0, 1/3, 1/2, 2/3 or 1, or no share if none survive. Accept any of these as the other result."
 s06-P149-4,One agreeing run proves every future result.,,,J,Plot each A count divided by its current total against generation. Compare the observed first shares with the projected share for that environment. Missing totals of zero leave gaps. Agreement in one run cannot guarantee the next.
 s06-P149-5,Thirty is more so the share rose.,,,I,Both shares are one fifth because the count and total increased by the same factor.
 s06-P150-1,The mean is eight because it occurs twice.,,,x,The sum is 21. Divide by three to get seven captures.
-s06-P150-2,The last count is higher so the share rose.,,,I,"Use 160 under 32. The share falls from 27/90 to 32/160, or 30% to 20%."
+s06-P150-2,The last count is higher so the share rose.,,,I,"Use 128 under 32. The share falls from 27/90 to 32/128, or 30% to 25%."
 s06-P150-3,All later trials must have the same counts.,,,J,"With food fixed, A is less visible in X and more visible in Y. From half, A reaches 4/6 in X and 2/6 in Y. Survival draws can vary."
 s06-P150-4,Every trial must remove the disadvantaged type.,,,J,"A reaches scattered food more easily. From half, A reaches 4/4 in X and 0/4 in Y where B has better access. The results could vary."
+s06-P150-5,More A young always means a gain in share.,,,I,"Subtract the earlier share from the later one. For example, half to 4/6 is a gain of about 17 percentage points because two A and one B survived. A round with no total has no change to give."
 s06-P151-1,The smaller pup needed exercise and changed its inherited size at birth.,,,E,No. The size difference came before the exercise. Its cause is still open.
 s06-P151-2,More carriers mean a larger share.,,,I,The shares are 15/50 and 24/120. The share fell from 30% to 20%.
 s06-P151-3,Equal survival proves equal reproduction.,,,L,No. The types might leave unequal numbers of young even with equal survival.
