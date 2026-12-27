@@ -4,9 +4,18 @@ course: science-grade-8
 unit: 6.4
 version: draft
 credit: ours
-teacher_note: Read the five rows aloud. Use source rows 145A through 145E for study credits and the day credit. Display both finch tables on day 146 before checking the summary.
+teacher_note: Print the count tables on the back. Read the five rows aloud on day 145. Use source rows 145A through 145E for study credits and the day credit. On day 146 show only the tables until everyone records both fractions and a limit on the survival claim.
 ---
 # Five population studies
+
+<style>
+@media print {
+  body.student { font-size: 12pt; line-height: 1.15; }
+  .student th, .student td { padding: .15em .3em; }
+  .student table:first-of-type th:first-child { width: 17%; }
+  .student table:first-of-type th:nth-child(2) { width: 41%; }
+}
+</style>
 
 Read each change in its own units. About marks an estimate from a graph.
 
@@ -29,7 +38,9 @@ In the tray trial, compare food access with one study. Mark what the evidence le
 
 ____________________________________________________
 
-**Day 146. Dry-season finch counts by beak length**
+<h2 style="break-before: page">Day 146. Dry-season finch counts by beak length</h2>
+
+Keep this side up until you have written both fractions and a limit on the survival claim.
 
 Each year's row continues in the second table. Lengths are in millimeters.
 
