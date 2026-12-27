@@ -11,7 +11,7 @@ Student number ______
 
 In France poor harvests in 1787 and 1788 preceded soaring bread prices. People listed grievances about unequal burdens. Consider how a food crisis could intensify protest.
 
-Meghan K Bowe, French Revolution. Original summary.
+Original summary of Christopher Brooks, *French Revolution*, in the revised edition by Meghan K. Bowe.
 
 A design can exist long before a builder has funds to install it. Compare money available for investment with equipment already in a mill.
 

@@ -25,7 +25,9 @@ UK Parliament, University of Manchester, Victoria and Albert Museum and Industri
 
 In an invented trial the old tool takes nine minutes and the new one seven for equal lengths of the same yarn.
 
-Observation ______  What a food surplus makes possible ______
+| Compare times for equal output | How could surplus beans support a spinner and lead to cloth? Use labeled arrows. |
+|---|---|
+| Old ___ min, new ___ min | |
 
 Claim about land ______  Detail ______  Reason ______
 
