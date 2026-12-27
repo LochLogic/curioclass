@@ -1,0 +1,45 @@
+# Grade 3 library and research skills, unit 3 cold key read
+
+Run `library-and-research-skills-grade-3-u03-20261226-1`. Full read of 28 items. Solved 28 cold, exposed 0, unsolved 0. No blocking item or open unit point found. The result belongs to `keyread.py close`.
+
+## Findings
+
+1. **Small, s03-X18, page, rule 4.** In the gym option, panel A repeats the entire warm-air drawing from storm panel 6, including its cloud, arrow and label. Panel P reuses the hall cloud and roof with a door in place of the banner. Panel T repeats Mina's sentence "I went straight into the school when I heard thunder." Days 15 to 17 already use that material. This breaks the intended reservation of new panels. The gym records, credits and dismissal comparison are new. No earlier page gives a completed search, comparison or linked answer for the child's chosen questions. Use a new side view of the gym, a different diagram of rising warm air and a distinct firsthand line such as "At the first thunder I stepped right inside our school." Keep the guide and the separate coach report.
+2. **Small, s03-E5b, data.** The positive sample "Surface / hanging down in water" follows question order, opposite the printed boxes. It could be misread as a filled row. The scoring steps use the child's headings and the wrong example explicitly rejects surface under roots. Label the sample "Little root = hanging down in water / Green pieces of duckweed = surface." Keep the one-swap rule.
+3. **Small, s03-E2c, section plan.** "Eli's location" could mean where Eli stood. Item 2a and the linked log make the plant's location clear in context. Use "Show how the photo supports or challenges what Eli says about where the duckweed was." Keep the same evidence and accept links.
+4. **Small, s03-X18, page.** The notebook boxes name credits and open questions but have no explicit place labeled for a short note. Day 18 directs the notes and the supplied directions mention linking them. Add "Key words ____" above each credit line to make the required work visible. Print the five private rating cues from d018 in place of the six cycle spaces on the master. My cold method followed the unpatched notebook. The day directions settle the difference and the ratings are unscored.
+5. **Small, s03-X20b, s03-X20d and s03-X20l, page.** The raw exhibit master leaves the writer and first listener implicit and stops at K. The day 20 print directions explicitly replace B and D and supply L, so the prepared version has all twelve and matches the key. Put the three d020 strips directly on the master and remove the manual patch instructions. Keep only the assigned strip visible and audible. Reading all rows as the blind packet suggests could cue other prompts. Follow d020's private reading in future packets.
+
+## Comparison and scoring
+
+I compared all answers, scoring steps, samples and wrong examples in reveal.md with the student evidence and day directions. No withheld pages or premarked choices were listed. The three unit standards cover checking makers, purposes and evidence (~AASL.IV.B.3), choosing sources with reasons (~AASL.IV.A.3) and sorting and explaining notes (~AASL.IV.B.4).
+
+| Items | Teaching and check |
+|---|---|
+| X15 | Day 15 traces witnesses and signatures. The signed letter supports primary and Cal separately. Pip is the recipient. |
+| X16, X17 | Days 16 and 17 model trimming and sorting. The seat slip needs both room and distance. The watcher slip puts flash under event and school library under place. A sentence copy and a misplaced detail are different errors. Charge one swap once. |
+| X18 | Days 15 to 17 teach choices, independent evidence and brief credited notes. Day 18 reviews searching. The marsh stick checks Luz's report, and the book supplies root function. In the gym, Bea and the quoted coach independently agree on dismissal. The diagram derives from the book and the guide cannot verify Tia's conduct. Both routes allow panel links to credits. The written or sketched answer stays with the search, reasons, check, notes and open questions. Retry follows a miss. Reflection stays private. |
+| E1a, E1b, E1c | Days 15 and 17 prepare the three judgments. The photo, log and letter are firsthand, the book draws on reports. Ruiz, Park, Vega and Cole match the four credits. Accept supported purposes independently. Only the letter's kind drops on the short sitting. |
+| E2a, E2b, E2c, E3 | Days 15 to 17 teach comparison, preference and caption fit. Only the first log sentence names the spot. Best expresses preference. The bank photo supports the position, the repeated entry supplies no independent check and the rock is bare. No reason required for E3. Mark the photo link separately from the first selection. |
+| E4 | Days 15 and 18 teach choice. Either bank record plus 4 works in either order with specific reasons. Only 4 addresses roots. The teacher collects the coded strip before revealing E5, including for delayed sittings. Check coverage once. |
+| E5a, E5b, E5c, E5d | Days 16 to 18 teach headings, notes, fit and credit. The root box comes first. Judge brief notes under the child's labels, allow a justified correction and link both boxes to A Plant That Floats by Ren Cole. The private record keeps these steps separate. |
+| X20a, b, c, d, e, f, l | Day 20 revisits days 15 to 17. The letter is firsthand, Tess writes to Lou about a sound she enjoyed, Moe can check it, love signals feeling, the curtain hangs below the skylight and Moe locates the tap on that skylight. A show alone does not identify the surface. The picture requires reversing the stated relation. Extracting requested words is the task. |
+| X20g, h, i, j, k | The day 20 repair returns to choice and notes. Either listener with sound evidence works. Keep tapping brief, accept any question answered by round skylight, connect stripes to pattern and pair Roof Watch with Moe Nash. Only the assigned retry is collected, apart from original scores. |
+
+## Reservation, ledger and sources
+
+I checked days 15 to 20, the storm, strip, readiness and practice materials, the private record and the unit and section check instructions. The daily cuts stay separate. Apart from the gym overlap above, I found no early release of a held case, picture or passage. The pond fold protects item 4 and the exhibit stays sealed through Cloud Watch.
+
+Filtered library ledger terms were duckweed, storm, pond, chime, seat, flash, cattail, skylight, 9:15, 9:00 and air. The earlier *At the Pond Edge* is a frog text with a shared title. The new bank picture, plant observation and story differ. Hall seating, ponds, rocks, weather and clouds recur as objects or settings. I found no wholesale repeated check case. **Numbers only.** No reused worked numerical case found. The pond times differ from 2:10 and 2:20. The marsh stick scale is new. Panel numbers and box counts organize the task.
+
+Opened the printed sources in the packet and via view, plus the course sources.csv. Rows 3-cases, 3-marsh, 3-gym, 3-pond and 3-exhibit cover the invented observations, credits, times and images. Rows 3-storm, 3-strips and 3-practice identify teaching material. Background rows 3P, 3T, 3S, 3C, 3R, 3D and 3L cover source kinds, storm formation, shelter, cattail habitat, water uptake, floating duckweed and single roots. I judged those facts against the panels and source descriptions only. I did not open external references. No refused source or new browser check.
+
+## Exposure and limits
+
+**Exposure** none. Before reveal I opened `docs/pipeline/briefs/key-read.md`, `_scratch/keyread/library-and-research-skills-grade-3-u03-20261226-1/packet.md` and that run's `answers.csv`. The job and repository instructions were supplied in chat. I checked the exact path `_scratch/keyread/directions-library-and-research-skills-grade-3-u03.md` and read its contents through pack. Under `courses/library-and-research-skills-grade-3/u03-1/` the packet and view provided d019.md, exhibit.md, cases.md, marsh.md, gym.md, notebook.md, pond.md, d020.md and d018.md, student portions only. I viewed all five PNGs under the run's pictures/ folder, 352c4e0f0e9b8424.png, 09cc59289b4e4f89.png, d88d408ee8a9075d.png, 31eee8f08b704a9e.png and 158c38cd58a54c51.png.
+
+My six-rating assumption is explained in finding 4. Two CSV validation attempts caught a duplicated ID field before writing. I corrected the serialization, saved and read back all 28 rows before reveal. My first ledger query used the course prefix instead of the subject token. I used the listed subject library for the filtered checks. No command was denied and no known reading rule was broken. I did not simulate class performance, verify physical copies, run a browser or gate, or audit unrelated plans. Part of the long section plan output was truncated. I used the check section and all six actual day pages.
+
+## Late leans
+
+No late-lean list came with this key job. The key-read brief restricts script calls, so I did not run a separate school-year check. The supplied panels and teaching cover the knowledge needed to answer the items.

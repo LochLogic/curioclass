@@ -2,13 +2,13 @@ from_day,to_day,what,where,minutes,error,note
 1,2,grid retrieval,warm-up,5,,Unmarked bridge. Use with everyone above one third.
 1,2,map retry,own,5,,Unmarked bridge. Use with everyone above one third.
 1,2,settlement retrieval,own,10,,Unmarked bridge. Use with everyone above one third.
-6,7,Kush retrieval,warm-up,5,,Unmarked bridge. Use with everyone above one third.
-6,7,Kush comparison,own,5,,Unmarked bridge. Use with everyone above one third.
 1,2,s01-X1,own,5,,Return privately at opening. Repair in practice.
 2,3,s01-X2,own,5,,Return privately at opening. Repair in practice.
 3,4,s01-X3,own,5,,Return privately at opening. Repair in practice.
 4,5,s01-X4,own,5,,Return privately at opening. Repair in practice.
 5,6,s01-X5,own,5,,Return privately at opening. Repair in practice.
+6,7,Kush retrieval,warm-up,5,,Unmarked bridge. Use with everyone above one third.
+6,7,Kush comparison,own,5,,Unmarked bridge. Use with everyone above one third.
 6,7,s01-X6,own,5,,Return privately at opening. Repair in practice.
 7,8,s01-X7,own,5,,Return privately at opening. Repair in practice.
 8,9,s01-X8,own,5,,Return privately at opening. Repair in practice.
@@ -16,3 +16,44 @@ from_day,to_day,what,where,minutes,error,note
 9,11,E9 claim repair,own,5,,Link one clue to the claim before transfer.
 10,11,s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6,Groups,5,,Private return by component. Two conferences follow during repair.
 11,11,s01-X11,Exit ticket,5,M,Return feedback immediately at the desk. Each student retains the panel with the reflection.
+12,13,s02-X12,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+12,13,s02-P12-1 s02-P12-2 s02-P12-3 s02-P12-4 s02-P12-5 s02-P12-6 s02-P12-7,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+13,14,s02-X13,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+13,14,s02-P13-1 s02-P13-2 s02-P13-3 s02-P13-4 s02-P13-5,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+14,15,s02-X14,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+14,15,s02-P14-1 s02-P14-2 s02-P14-3 s02-P14-4 s02-P14-5,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+15,16,s02-X15,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+15,16,s02-P15-1 s02-P15-2 s02-P15-3 s02-P15-4 s02-P15-5,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+16,17,s02-X16,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+16,17,s02-P16-1 s02-P16-2 s02-P16-3 s02-P16-4 s02-P16-5,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+17,18,s02-X17,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+17,18,s02-P17-1 s02-P17-2 s02-P17-3 s02-P17-4 s02-P17-5 s02-P17-6,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+18,19,s02-X18,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+18,19,s02-P18-1 s02-P18-2 s02-P18-3 s02-P18-4 s02-P18-5,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+19,20,s02-X19,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+19,20,s02-P19-1 s02-P19-2 s02-P19-3 s02-P19-4 s02-P19-5 s02-P19-6,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+20,21,s02-X20,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+20,21,s02-P20-1 s02-P20-2 s02-P20-3 s02-P20-4 s02-P20-5,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+21,22,s02-X21,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+21,22,s02-P21-1 s02-P21-2 s02-P21-3 s02-P21-4 s02-P21-5 s02-P21-6,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+22,23,s02-X22,own,5,,Return privately in folders during opening. Use first five minutes of independent work for the contrast.
+22,23,s02-P22-1 s02-P22-2 s02-P22-3 s02-P22-4 s02-P22-5,warm-up,1,,"Students keep practice and receive feedback in class. At opening, check one marked link privately in the folder while retrieving the prior slip."
+23,24,s02-X23,Set-up,1,,Private process cue only. File face down before evidence.
+23,25,E23 content repair,own,5,,Check a reason against a detail before fresh work.
+23,24,s02-P23-1 s02-P23-2 s02-P23-3 s02-P23-4 s02-P23-5,Set-up,1,,"Use a private process cue only. Check that the practice page has a reason marked, then file it before distributing assessment evidence."
+24,25,s02-E1 s02-E2 s02-E3 s02-E4 s02-E5 s02-E6a s02-E6b,Groups,5,,Return privately with component record and mark a priority.
+25,25,s02-X25,Exit ticket,5,,Give immediate feedback at each desk. Students retain the reflection.
+26,27,s03-X26,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+27,28,s03-X27,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+28,29,s03-X28,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+29,30,s03-X29,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+30,31,s03-X30,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+31,32,s03-X31,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+32,33,s03-X32,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+33,34,s03-X33,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+34,35,s03-X34,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+35,36,s03-X35,Set-up,2,,"Process cue only. Mark a reason, then file before assessment."
+35,37,E35 content repair,own,5,,Repair an evidence link before C.
+36,37,s03-E1 s03-E2 s03-E3 s03-E4 s03-E5 s03-E6a s03-E6b s03-E6c,Groups,5,,Return with private judgments. Mark a priority.
+37,38,s03-P37-1,own,5,,"Students check C privately on day 37 and keep it. In the day 38 group, return to an unsupported decision and connect it to a detail. Others label their chronology."
+37,38,s03-X37,warm-up,1,,Give feedback at the desk on day 37. Students keep the page. On day 38 reopen the private cue and revisit one unsupported reason.
