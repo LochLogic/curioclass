@@ -1459,7 +1459,7 @@ s10-C1a,The zeros lie at different places.,,,B,Places the axes' zeros at differe
 s10-C1a,The gaps for ones vary.,,,C,Uses unequal gaps for equal numerical intervals on one axis.
 s10-C1a,Shade a cell for A.,,,D,Marks a grid cell instead of an intersection.
 s10-C1a,B cannot exist because x is zero.,,,E,Rejects an axis point because a coordinate is zero.
-s10-C1b,"D is (14,13).",,,A,Reverses the two coordinates.
+s10-C1b,"D is (6,4).",,,A,Reverses the two coordinates.
 s10-C2a,"Plot (4,1), (12,3), (20,5).",,,A,Reverses the two coordinates.
 s10-C2b,Twelve minutes and three meters.,,,A,Reverses the two coordinates.
 s10-C2b,Twelve meters alone.,,,K,Interprets a contextual point without identifying both quantities.
