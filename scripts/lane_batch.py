@@ -100,6 +100,12 @@ def locked(paths):
     return r.stdout.split('\n')[:-1]
 
 
+def lock_course(line):
+    """The course of a locked() line ('path|node|the layer above it that is not green')."""
+    p = line.split('|')
+    return p[1].split(':')[1] if len(p) == 3 and ':' in p[1] else ''
+
+
 def owner(course, paths):
     """The lane that changed the most files of a course: a failure there is laid to that lane first. When it is not the
     cause, the next round lays it to the next lane."""
@@ -150,9 +156,12 @@ def build(only, skip, first=()):
         after = all_fails([c for c in courses if any(c in of[n] for n in took)])
         new = {}
         blame = {c: owner(c, {n: lanes[n][1] for n in took}) for c in after}
+        # a lane also carries other courses' signed copies: an unsigned section is laid to the lane at work on that course
+        took_paths = {n: lanes[n][1] for n in took}
+        held = locked(sorted({p for n in took for p in lanes[n][1]}))
         for n in took:
             why = sorted(x for c in of[n] if blame.get(c) == n for x in after[c] - before[c])
-            why += ['below a layer that is not green: ' + x for x in locked(lanes[n][1])]
+            why += ['below a layer that is not green: ' + x for x in held if owner(lock_course(x), took_paths) in (n, None)]
             if why:
                 new[n] = why
         if not new:
@@ -175,6 +184,7 @@ def self_test():
     assert COURSE.match('data/plans/math-grade-5/days.csv')[1] == 'math-grade-5'
     assert COURSE.match('docs/courses/biology/u02-1.md')[1] == 'biology' and not COURSE.match('data/plans/defects.csv')
     assert owner('a-1', {'x': ['courses/a-1/d1.md'], 'y': ['courses/a-1/d1.md', 'docs/courses/a-1/s.md']}) == 'y'
+    assert lock_course('data/x.csv|day:a-1:3|section:a-1:1.2') == 'a-1' and lock_course('chain check stopped: x') == ''
     assert owner('b-1', {'x': ['courses/a-1/d1.md']}) is None
     print('lane_batch self-test: ok')
 
