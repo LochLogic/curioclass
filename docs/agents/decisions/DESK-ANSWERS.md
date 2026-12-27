@@ -3039,3 +3039,7 @@ lanes", "The lanes") and ENGINES.md.
 - **Spoken answers in K to 2 computer science** (Lemay, 2026-12-26: "Pictures, then listen"): every child answers alone in
   pictures, the scored record, then tells a partner. The teacher privately hears any child whose picture is unclear.
   For days where one adult cannot hear all thirty. Homes: each course's frame.md, Evidence; kit/lessons.txt 30.
+- **Fewer pull requests from the lanes** (Lemay, 2026-12-26: "Yes please"): lanes still push their own branches after every
+  job, but open no pull requests. The lead checks the finished lanes and merges them in one pull request about every three
+  hours, leaving out any lane with a problem and merging early a piece another lane waits for. Homes: scripts/lane_batch.py,
+  HANDOFF.md, "How work lands".
