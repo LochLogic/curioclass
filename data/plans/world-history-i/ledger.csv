@@ -396,13 +396,13 @@ world-history-i,u05-3,69,model,diverting water to a field and arranging upkeep,D
 world-history-i,u05-3,69,text,"nonreserved Niger and Song selections, crop route summaries and Hamerow on English fields",Use separate evidence for E69.,written,
 world-history-i,u05-3,69,case,"E69 Jenne-jeno, Song cultivation labor and eastern Spain canal selections",Keep these three selections for the ticket.,written,
 world-history-i,u05-3,71,case,"English open fields, heavy plowing, crop rotation and unequal effects",Days 69 and 71. Keep the invented French case separate.,written,
-world-history-i,u05-3,,text,"Shaikh, Barnes, Kachchh artisans and the catalog record of 30.112.32",Day 70. Separate present testimony and historical evidence.,planned,
+world-history-i,u05-3,70,text,"Shaikh, Barnes, Kachchh artisans and the catalog record of 30.112.32",Day 70. Separate present testimony and historical evidence.,written,
 world-history-i,u05-3,70,case,teaching cloth 30.112.32 and skilled Indian production,Use for origin and findspot only after teaching the operations.,written,
 world-history-i,u05-3,70,model,"processing cotton, spinning, weaving and two variable finishing operations",Day 70. Work strip separate from photograph.,written,
 world-history-i,u05-3,70,case,E70 Gujarat textile 30.112.38 close-up,Practice exit only. Never score the first reconstruction.,written,
 world-history-i,u05-3,71,model,supply and demand with a fixed comparison price and possible later response,Day 71. Hold other conditions steady and separate model predictions from evidence.,written,
 world-history-i,u05-3,,case,invented basket transport and fictional household purchase of cloth,No personal prices or finances.,planned,
-world-history-i,u05-3,,text,European market record 229490 beside the medieval Egypt trade account,Day 71. Text only. Reserve Riello for A4.,planned,
+world-history-i,u05-3,71,text,European market record 229490 beside the medieval Egypt trade account,Day 71. Text only. Reserve Riello for A4.,written,
 world-history-i,u05-3,71,case,E71 distant cloth orders with limited fiber and a northern French village schedule,French field access is a separate individual check before E71. Revise only the demand explanation for scoring.,written,
 world-history-i,u05-4,72,routine,private revision of the compass map and the cloth prediction after written feedback,Day 72. Score only revised components.,written,
 world-history-i,u05-4,,text,"Rosen?s 1831 preface translation, manuscript history, Benedict?s reading rule and Bologna?s history",Day 72. Compare the writer?s purpose with what later records establish.,planned,
@@ -1182,7 +1182,7 @@ world-history-i,u05-2,68,text,Vanderbilt mill history beside the Silk Roads acco
 world-history-i,u05-3,69,term,habitat: where a living thing finds what it needs,review of world-geography-and-ancient-civilizations-i u11-1 day 146,written,no
 world-history-i,u05-3,69,case,"Wet bank, dry field and marsh in a water survey",Invented survey for retrieval and repair.,written,
 world-history-i,u05-3,71,case,"Hill yarn workshop, cloth at Bay and a household order at a fixed price",Invented evidence for observation and prediction.,written,
-world-history-i,u05-3,71,text,Barnes on medieval Egypt and the Victoria and Albert Museum on later European trade,Distinguish destinations and dates.,written,
+world-history-i,u05-3,71,text,Barnes on medieval Egypt and the Victoria and Albert Museum on later European trade,"Read with Shaikh on Fustat and record 229490 on painted cotton. Distinguish recorded trade, evidence of a sale and predictions about buyers.",written,
 world-history-i,u05-3,71,term,fallow: resting without crops,review of world-history-i u05-3 day 69,written,no
 world-history-i,u05-3,71,term,three-field rotation: cycling crops and a fallow period among three fields,review of world-history-i u05-3 day 69,written,no
 world-history-i,u05-4,72,term,preface: an introduction to a text,review of social-studies-grade-5 u01-3 day 7,written,no
@@ -1197,8 +1197,9 @@ world-history-i,u05-3,70,term,observation and inference in object photographs,re
 world-history-i,u05-3,70,routine,sort finds into made here and brought here,review of world-history-i u03-1 day 34,written,
 world-history-i,u05-3,70,term,Silk Roads: changing land and sea routes linking communities through exchange,review of world-geography-and-ancient-civilizations-i u08-1 day 100,written,no
 world-history-i,u05-3,70,term,yarn: a continuous strand of twisted fibers,Cotton production before weaving.,written,yes
-world-history-i,u05-3,70,text,"Barnes, Kachchh artisans, the Victoria and Albert Museum and the catalog record of 30.112.32",Separate modern craft testimony from the historical find.,written,
+world-history-i,u05-3,70,text,"Barnes, Kachchh artisans, the Victoria and Albert Museum and the catalog record of 30.112.32",Compare the thirteenth- to fourteenth-century cotton with the 2010 effort and relate the findspot to Shaikh’s Fustat records.,written,
 world-history-i,u05-3,70,case,invented grain shipments in 1010 and 1140 and basket transport by two roads,"Repair timing and local upkeep, then distinguish costs from demand.",written,
 world-history-i,u05-3,70,skill,connect a skilled task to the next material and distinguish visible traces from inferred work,Order the work strip separately from the study object.,written,
 world-history-i,u05-4,73,text,"Toth, Bhayro and Emery on the Syriac palimpsest and Oxford’s institutional history",Unseen credited selections after recall.,written,
 world-history-i,u05-4,73,text,"L’Horta heritage account on channels, rules and the irrigation cycle",Reserved excerpts for the final judgment.,written,
+world-history-i,u05-3,69,case,river diversion and branching canals in medieval al-Andalus,Agresta on large networks. Infer how shared clearing could keep several fields in cultivation.,written,

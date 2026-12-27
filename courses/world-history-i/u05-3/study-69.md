@@ -7,31 +7,47 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 ---
 # Water and work
 
-Invented survey, 1100. Two dots mark wet ground. A ship nearby carries a cargo list and a heading aid.
+**Look back.** [[s05-P69-1]]
+
+**Water and habitat.** [[s05-P69]]
+
+**Review.** Irrigation supplies water to fields. A food surplus is production beyond needs. A fallow field rests without crops. A plow prepares soil for planting.
+
+**English example.** Three-field rotation cycles crops and a fallow period among three fields.
+
+**On your own.** Map one practice in the inner Niger delta or Song China.
+
+[[s05-P69-2]]
+
+[[s05-P69-3]]
+
+Use separate paper for both answers and a question about missing evidence.
+
+**Invented survey, 1100.** Two dots mark wet ground. A ship nearby carries a cargo list and a heading aid.
 
     • Wet bank       Dry field       • Marsh
 
-Rain falls often on the bank. The field gets little rain. The marsh receives runoff. Add a channel and predict a habitat change.
+Rain falls often on the bank. The field gets little rain. The marsh receives runoff.
 
-Hawaiʻi account. Jenne-jeno grew in the inner Niger delta. Floodplain farming supported town life. African growers had long cultivated local rice and sorghum. Consider how a food surplus could support towns in Mali.
+**McIntosh, inner Niger delta.** African farmers matched crops to flood levels. Low basins suited rice. Higher ground could support sorghum as water receded.
 
-Columbia, Song agriculture. Early-ripening rice from Champa reached Chinese growing areas by the early eleventh century. A shorter season could allow another harvest. Water control mattered.
+**Columbia, Song agriculture.** By the early eleventh century, Champa rice reached China. It ripened sooner. Growers irrigated their fields.
 
-Columbia, cultivation. Wet fields needed careful preparation and workers to tend plants. What could limit expansion?
+**Columbia, hillsides.** Farmers built terraces, flat steps on slopes, to grow rice.
 
-Butzer’s studies. Spain already had irrigation. Farmers later expanded cultivation. Consider Egypt and North Africa as possible intermediate regions for crops and techniques. Rice, citrus, sugar cane and cotton need separate histories.
+**Butzer.** Spain already had irrigation. Crops and irrigation skills may have spread via Egypt and North Africa. Rice, citrus, sugar cane and cotton have distinct histories.
 
-Regional map, schematic. North is up. Mark one production area and label a change.
+**Agresta, medieval al-Andalus.** Diversion dams raised river levels. Water flowed downhill through branching canals to several fields.
+
+**Regional map.** North up. No scale.
 
     Spain                                  Song China
     North Africa      Egypt
     Inner Niger delta                      Champa
 
-Hamerow, English farming. A resting field is fallow.
+**English fields after Hamerow.** Follow one plot for three years.
 
     Plot    First year    Second     Third
     A       Winter crop   Spring     Fallow
     B       Spring crop   Fallow     Winter
     C       Fallow        Winter     Spring
-
-Local knowledge ____ Food supply ____ Missing evidence ____

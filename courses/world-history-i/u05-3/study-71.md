@@ -7,7 +7,7 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 ---
 # Orders and evidence
 
-Invented label. Yarn workshop at Hill. Cloth found at Bay. Crossed threads are visible. The spinner’s name is missing.
+**Invented label.** Yarn made in a workshop at Hill. Cloth found at Bay. Crossed threads are visible.
 
 Invented household purchase at one price. Cover the final line at first.
 
@@ -17,16 +17,23 @@ Invented household purchase at one price. Cover the final line at first.
 
 Observed ____ Predicted ____ What stays fixed ____
 
-Barnes traces Indian block-printed textiles to Egypt. Merchants could connect skilled producers with buyers who wanted particular patterns.
+**Barnes.** Indian block-printed cottons survive in Egypt. Merchants moved cloth between markets. Printers could repeat designs.
 
-Victoria and Albert Museum. By about 1600 Indian cloth already had buyers in Europe. Over the following centuries imports included large quantities of patterned cotton. Designs varied with buyers’ tastes.
+**Shaikh.** Fustat records document textile trade between Gujarat and Egypt from the tenth through thirteenth centuries.
 
-Medieval evidence ____ Later evidence ____ Scale limit ____
+**Victoria and Albert Museum.** Europe bought Indian cloth by about 1600. Imports grew. Designs reflected buyers’ tastes.
+
+**Museum record 229490.** Painted Indian cotton, about 1725. Europeans bought such fabrics in bulk in the late 1600s and 1700s.
+
+[[s05-P71-1]]
+
+Write on separate paper. Include dates, skills, merchants and scale limits for both markets. Label fact and prediction.
 
 English model after Hamerow. Heavy plows turned dense soil. Shared fields could require coordinated sowing and maintenance. Move each use one space right each year, wrapping around.
 
-    West            Center          East
-    Winter grain    Spring grain    Fallow
-    ____________    ____________    ____________
+| West | Center | East |
+| --- | --- | --- |
+| Winter grain | Spring grain | Fallow |
+| ____________ | ____________ | ____________ |
 
 Maintenance decision __________
