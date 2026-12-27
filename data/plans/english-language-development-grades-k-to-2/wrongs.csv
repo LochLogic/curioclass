@@ -931,7 +931,7 @@ s12-X279,"When the baby stretches, the parent leaves.",,,B,Replay the reply afte
 s12-X279,"Baby and parent, without an action link.",,,L,Tap once per action and restore both verbs.
 s12-X280,"Mouth open, then the adult flies off without feeding.",,,B,Replay the reply after the cue.
 s12-X281,Feed under signal and call under response.,,,D,Move each role label to its actor.
-s12-X281,"One call only, followed by food.",,,J,Pause before the response and restore the entire cue.
+s12-X281,"Food under response, with nothing under signal.",,,J,Pause before the response and restore the entire cue.
 s12-X282,Lift and open followed by waiting.,,,B,Replay the reply after the cue.
 s12-X282,Rest followed by feeding.,,,J,Pause before the response and restore the entire cue.
 s12-X283,Heading before the words below.,,,G,Rebuild in the observed order and hide the steps.

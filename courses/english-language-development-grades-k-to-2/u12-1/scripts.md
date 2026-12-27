@@ -28,7 +28,7 @@ Keep other children out of earshot. Never repeat a match or visit. In ordinary p
 
 **I1b** Cover the heading marks. Read across each row. Parent covers a chick. Chick stretches and calls. Chick opens its wings with beak closed. Parent feeds a chick. “Join the chick’s signal to what the adult does next.” Collect the listening sheet.
 
-**I2** After collecting the listening sheet give blank space and the still. “Make a little report for our animal book.” Pause separately. “Name your topic.” “Draw the signal.” “Label it.” “Draw the response.” “Label it.” “What does the signal tell us?” “Put that meaning in your label.”
+**I2** After collecting the listening sheet give blank space and the still. “Make a little report for our animal book.” Pause separately. “Name the animal and what your report tells about it.” “Draw the signal.” “Label it.” “Draw the response.” “Label it.” “What does the signal tell us?” “Put that meaning in your label.”
 
 **I3a** At the scheduled visit after the reading. “Include the birds and everything the chick does to ask for food.” “Tell the whole feeding pattern.” 
 
