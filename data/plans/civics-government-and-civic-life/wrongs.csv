@@ -160,11 +160,11 @@ s02-P17-6,The complaint says nothing about royal power.,,,N,The Declaration's gr
 s02-P18-1,Rights exist only as gifts from rulers.,,,Q,Natural rights are gifts from rulers.
 s02-P18-2,Only the ruler benefits.,,,S,The common good means the ruler's private benefit.
 s02-P18-3,Government exists only to make people obey.,,,T,Government's purpose is obedience for its own sake.
-s02-P18-4,It is a neutral note without a speaker.,,,N,The Declaration's grievances are neutral accounts without an accusing author.
+s02-P18-4,A clerk is reporting trade news to merchants without accusing anyone.,,,N,The Declaration's grievances are neutral accounts without an accusing author.
 s02-P18-5,The complaints give no evidence about limits.,,,O,Rulers need no representative consent.
 s02-P18-6,Obedience alone justified rule.,,,T,Government's purpose is obedience for its own sake.
 s02-P18-7,The ruler alone can consent for everyone.,,,O,Rulers need no representative consent.
-s02-P19-1,The ruler made it without voters.,,,O,Rulers need no representative consent.
+s02-P19-1,In both cases voters just choose lawmakers who decide for them.,,,O,The writer treats a direct vote on a rule as an election of representatives.
 s02-P19-2,The only thing to mark is the loss of a vote.,,,Z,Slavery affected political rights but not social lives.
 s02-P19-3,The words gave everyone equal freedom immediately.,,,C,Equality claims instantly delivered equal freedom and voting rights.
 s02-P19-4,The governor alone provides everyone’s consent.,,,O,Rulers need no representative consent.
@@ -212,3 +212,7 @@ s02-P26-3,The promise immediately put the amendments into force.,,,K,The Bill of
 s02-P26-4,The state wants no government at all.,,,G,Ratification opponents rejected all government.
 s02-P26-5,No one could disagree after a promise.,,,P,An unsupported opinion answers a source-based objection.
 s02-P26-6,The Bill of Rights was already binding.,,,K,The Bill of Rights preceded ratification.
+s02-P18-1,The ruler alone gives the government authority.,,,O,Rulers need no representative consent.
+s02-P18-8,The judge is above the rule and can stay silent.,,,R,Rulers stand above the law.
+s02-P18-9,Only the mayor benefits by getting credit.,,,S,The common good means the ruler's private benefit.
+s02-P18-10,No protection is missing because the government only needs to make people obey.,,,T,Government's purpose is obedience for its own sake.
