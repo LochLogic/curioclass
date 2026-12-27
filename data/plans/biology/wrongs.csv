@@ -145,7 +145,7 @@ s03-X28,The lamp turns into sugar atoms.,,,C,Use only for this specific error.
 s03-X29,Unused oxygen atoms vanish.,,,A,Use only for this specific error.
 s03-X29,Light becomes the added material.,,,C,Use only for this specific error.
 s03-X30,Food atoms disappear as the shoot grows.,,,A,Use only for this specific error.
-s03-X31,R sends energy out as the food bond breaks.,,,E,Use only for this specific error.
+s03-X31,R sends energy out as the fuel bond breaks.,,,E,Use only for this specific error.
 s03-P32-1,I guessed the missing label to finish.,,,L,Use only for this specific error.
 s03-X32,Bubbles show the first sample had no oxygen.,,,J,Use only for this specific error.
 s03-X33,No oxygen means no energy from food.,,,G,Use only for this specific error.
@@ -206,7 +206,7 @@ s03-P30-3,Carbon can disappear as food is used.,,,A,Check the evidence before ch
 s03-P30-4,The oxygen originally in glucose disappears.,,,A,Check the evidence before choosing a repair.
 s03-P30-5,In light the respiration arrows disappear.,,,B,Check the evidence before choosing a repair.
 s03-P31-1,There are five units because every line counts as one.,,,x,Other response. Check the reasoning individually.
-s03-P31-2,Separating a joined pair releases energy.,,,E,Check the evidence before choosing a repair.
+s03-P31-2,A hydrogen pair releases energy when it splits.,,,E,Check the evidence before choosing a repair.
 s03-P31-3,The shorter bar adds to the payout because breaking bonds releases energy.,,,E,Check the evidence before choosing a repair.
 s03-P31-4,Light switches respiration off.,,,B,Check the evidence before choosing a repair.
 s03-P32-2,Delete 59 mm.,,,x,Other response. Check the reasoning individually.
@@ -219,3 +219,5 @@ s03-P27-3,Light supplies the carbon.,,,C,Check the matter and energy arrows sepa
 s03-P27-2,"Ten seedlings are enough, so I can restart with the older group.",,,L,Check the evidence before choosing a repair.
 s03-P32-4,Both records identify oxygen because gas is visible.,,,x,Other response. Check the reasoning individually.
 s03-P33-5,Delivery below demand proves there is no oxygen.,,,x,Other response. Check the reasoning individually.
+s03-P31-5,The three-block bar points out because breaking food bonds releases energy.,,,E,Check the evidence before choosing a repair.
+s03-P32-5,The cup without sugar is there to show what no oxygen does.,,,J,Check the evidence before choosing a repair.
