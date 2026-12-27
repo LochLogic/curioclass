@@ -32,7 +32,7 @@ Print six sets. Keep five names in the same order. Copy the daily grid for each 
 
 ## Conduct during practice
 
-Groups 1 and 2 on 184, 3 and 4 on 185, 5 and 6 on 188. Note the help given. Give private feedback at the next practice visit.
+Groups 1 and 2 on 184, 3 and 4 on 185, 5 and 6 on 188. Note the help given. Give private feedback at the bay on the next practice day. Groups 5 and 6 hear theirs in the opening of day 190.
 
 | Name | Stop | Say | Listen | Fair way | Adult | Help | Mark |
 |---|---|---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Groups 1 and 2 on 184, 3 and 4 on 185, 5 and 6 on 188. Note the help given. Give
 
 ## Private recall on 189
 
-Enter the order heard. Keep this apart from conduct. Compare movement with the same child's first try. Circle one picture inside each numbered reminder and fold it closed. Return privately after deferred responses.
+Enter the order heard. Keep this apart from conduct. Compare movement with the same child's first try. Circle one picture inside each numbered reminder and fold it closed. Draw an agreed equal cue over a picture that does not match the child. Return privately after deferred responses.
 
 | Name | Stop | Say | Listen | Fair way | Adult | Mark | Retry |
 |---|---|---|---|---|---|---|---|
