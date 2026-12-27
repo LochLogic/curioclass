@@ -8,16 +8,18 @@ teacher_note: Three minutes, four minutes, three minutes. No extra points.
 ---
 # Evidence links
 
+Student number ______
+
 Open one pocket at a time. Mark the date and page of your revised work and the place where evidence supports your claim.
 
-**P1** Scored from your revised three species sheet. Write nothing here.
+**P1** Scored from your revised three species sheet. Write nothing here except its link.
 
-Link only. Date ___   Page ___   Evidence location ___
+Date ___   Page ___   Evidence location ____________________
 
-**P2** Scored from your revised root record. Write nothing here.
+**P2** Scored from your revised root record. Write nothing here except its link.
 
-Link only. Date ___   Page ___   Evidence location ___
+Date ___   Page ___   Evidence location ____________________
 
-**P3** Scored from your revised nest and flower record. Write nothing here.
+**P3** Scored from your revised nest and flower record. Write nothing here except its link.
 
-Link only. Date ___   Page ___   Evidence location ___
+Date ___   Page ___   Evidence location ____________________

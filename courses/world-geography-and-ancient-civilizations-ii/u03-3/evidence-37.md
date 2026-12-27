@@ -18,6 +18,10 @@ Daodejing 25, an early Taoist work traditionally linked to Laozi. Its authorship
 
 Paraphrase from Legge.
 
+[[s03-P37-1]]
+
+______
+
 ______
 
 ______
