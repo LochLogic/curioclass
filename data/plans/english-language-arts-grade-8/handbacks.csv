@@ -1,0 +1,43 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1 s01-P1-1 s01-P1-2,warm-up,5,A,"Private return. Use the most common repair. Other needs: individual retry. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+2,3,s01-X2 s01-P2-1 s01-P2-2,warm-up,5,B,"Private return. Use the most common repair. Other needs: C. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+2,3,Second group for E2,own,5,C,During solo work use a separate repair. Parallel written cues for any further needs.
+3,4,s01-X3 s01-P3-1 s01-P3-2,warm-up,5,D,"Private return. Use the most common repair. Other needs: individual retry. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+4,5,s01-X4 s01-P4-1 s01-P4-2,warm-up,5,A,"Private return. Use the most common repair. Other needs: individual retry. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair. Keep the decision draft unscored for written feedback today."
+4,5,decision paragraph,own,5,,Give dated written peer feedback. Revise on day 6 and file both versions for 27.
+5,6,s01-X5 s01-P5-1 s01-P5-2,warm-up,5,E,"Private return. Use the most common repair. Other needs: individual retry. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+6,7,s01-X6 s01-P6-1 s01-P6-2 s01-P6-3,warm-up,5,A,"Private return. Use the most common repair. Other needs: individual retry. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+7,8,s01-X7 s01-P7-1 s01-P7-2,warm-up,5,A,"Private return. Use the most common repair. Other needs: W. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+7,8,Second group for E7,own,5,W,During solo work use a separate repair. Parallel written cues for any further needs.
+8,9,s01-X8 s01-P8-1 s01-P8-2,warm-up,5,F,"Private return. Use the most common repair. Other needs: individual retry. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+9,10,s01-X9 s01-P9-1 s01-P9-2,warm-up,5,O,"Private return. Use the most common repair. Other needs: N. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+9,10,Second group for E9,own,5,N,During solo work use a separate repair. Parallel written cues for any further needs.
+10,11,s01-X10 s01-P10-1 s01-P10-2,warm-up,5,U,"Private return. Use the most common repair. Other needs: S, T, V, E. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+10,11,Second group for E10,own,5,S,During solo work use a separate repair. Parallel written cues for any further needs.
+11,12,s01-X11 s01-P11-1,warm-up,5,W,"Private return. Use the most common repair. Other needs: individual retry. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+11,12,imagined chapter,own,5,,Give dated written peer feedback. Revise on day 13 and file both versions for 27.
+12,13,s01-X12 s01-P12-1,warm-up,5,P,"Private return. Use the most common repair. Other needs: individual retry. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+13,14,s01-X13 s01-P13-1,warm-up,5,N,"Private return. Use the most common repair. Other needs: P. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+13,14,Second group for E13,own,5,P,During solo work use a separate repair. Parallel written cues for any further needs.
+14,16,s01-X14 s01-P14-1,evidence,5,Q,"Return privately at opening. Use final evidence round for Q and final sentence round for X. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+15,16,s01-A1 s01-A2 s01-A3 s01-A4,Groups,5,,Private component record and priority. Follow with two evidence and two language rounds.
+16,17,s01-X16a s01-X16b s01-X16c s01-X16d s01-P16-1,warm-up,5,,"One route each. Private retry. Deferred returns in separate supervised study before 17. Return the folder practice with the slip. Use the first minute to check a marked detail, then apply one priority cue across both during the repair."
+17,18,s01-X17,warm-up,5,D,Private cue and retry before the next task.
+17,18,Second group for E17,own,5,E,Separate five minutes during independent work. Others continue writing.
+18,19,s01-X18,warm-up,5,B,Private cue and retry before the next task.
+18,19,Second group for E18,own,5,C,Separate five minutes during independent work. Others continue writing.
+19,20,s01-X19,warm-up,5,G,Private cue and retry before the next task.
+20,21,s01-X20,warm-up,5,V,Private cue and retry before the next task.
+21,22,s01-X21,Partners,5,H,Return at opening. Move partner minutes before drafting for a common miss.
+22,23,s01-X22,warm-up,5,J,Private cue and retry before the next task.
+22,23,essay process folder,own,15,,Finish individual written comments after five minutes during partner work. Revise on 24 to 26 before 27.
+23,24,s01-X23,own,5,M,Return at opening. Use the first five minutes of the new approach for missing versions.
+23,24,Second group for E23,own,5,K,Separate five minutes during independent work. Others continue writing.
+24,25,s01-X24,warm-up,5,I,Private cue and retry before the next task.
+24,25,language effects record,Partners,8,,Written peer note on effect. Verify receipt. Revise on 26 before 27.
+25,26,s01-X25,warm-up,5,L,Private cue and retry before the next task.
+26,27,s01-X26,submission,5,N,After submission read the private cue. Carry language repair to day 30.
+27,30,s01-A5 s01-A6 s01-A7 s01-A8 s01-A9 s01-A10 s01-A11 s01-A12 s01-A13 s01-A14,repair,5,,Private folder at opening. Use one priority per student across the three records in the four five-minute groups.
+28,30,s01-A15 s01-A16 s01-A17 s01-A18 s01-A19 s01-A20 s01-A21 s01-A22 s01-A23,repair,5,,Private folder at opening. Use one priority per student across the three records in the four five-minute groups.
+29,30,s01-A24 s01-A25 s01-A26 s01-A27 s01-A28 s01-A29 s01-A30 s01-A31,repair,5,,Private folder at opening. Use one priority per student across the three records in the four five-minute groups.
+30,31,s01-X30a s01-X30w s01-X30b s01-X30c s01-X30d s01-X30e s01-X30g s01-X30h s01-X30i s01-X30j s01-X30k s01-X30l s01-X30m s01-X30r s01-X30f s01-X30n s01-X30o s01-X30p s01-X30q s01-X30x s01-X30s s01-X30t s01-X30u s01-X30v,warm-up,5,,Return only the assigned goal slip. Read the cue and retry. Carry the reading target to conference.
