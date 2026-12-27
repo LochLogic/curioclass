@@ -9,7 +9,7 @@ credit: ours
 
 # Private record
 
-Copy five sets. Keep rows in the same order. Enter day and form under Heard today for six children each lesson. For each step use shown, shown with help or not yet seen. Leave unseen actions blank. Access alone is independent. Mark help only after a successful prompted retry. Keep partial evidence in words.
+Copy five sets. Keep rows in the same order. Enter day and form under Heard today for six children each lesson. For each step use shown, shown with help or not yet seen. Access alone is independent. Mark shown with help when a step appears on some tries or only after a cue. Record partial evidence in words. Leave an unobserved action blank. Use first teaching marks for feedback only.
 
 | Name | Heard today | 75a | b | c | d | First gap |
 |---|---|---|---|---|---|---|
