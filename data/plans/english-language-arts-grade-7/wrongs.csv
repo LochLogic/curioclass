@@ -283,3 +283,51 @@ s02-X56,Role note left unchanged.,,,W,Turns or the agreed task are ignored in di
 s02-X56,Probe note left unchanged.,,,X,A discussion question does not ask for elaboration on the topic.
 s02-X56,Response note left unchanged.,,,Y,A claim is repeated after new evidence is given.
 s02-X56,Authority note left unchanged.,,,Z,A claim is accepted because a government text states it.
+s02-P31-1,The town lost its street.,,,x,Distinguish the deposit from the loss.
+s02-P31-2,A grain.,,,A,Trace the opening image into an action.
+s02-P31-3,Both are Mae’s memories.,,,x,Match motion and verb and distinguish the tellers.
+s02-P31-4,The street.,,,x,Locate a barrier in the paragraph.
+s02-P31-5,Dirt and stems.,,,A,File actions beneath distinct headings.
+s02-P31-6,A foot across the whole street.,,,P,Match a depth to its location.
+s02-P32-1,Cross out inventor.,,,B,Remove praise and keep the reported action.
+s02-P32-2,The far fence moves closer.,,,x,Distinguish the barrier from the boundary.
+s02-P32-3,"A federal agency ran it, so it must work.",,,Z,Explain what the example establishes and what remains open.
+s02-P32-4,A big field.,,,A,Connect the new detail to earlier thinking.
+s02-P32-5,Great inventions!,,,B,Fit the heading to a reported change.
+s02-P33-1,An inference that the window was open.,,,x,Separate sight from an explanation added by the reader.
+s02-P33-2,September 1933.,,,C,Identify an action made possible by funds.
+s02-P33-3,April 12.,,,x,Distinguish the later storm from cleanup.
+s02-P33-4,They both mention Bennett.,,,AA,Locate the match and the language of influence.
+s02-P33-5,The election caused every project because it came first.,,,C,Distinguish an inferred link from the writer’s stated links.
+s02-P33-6,1929 comes before 1928.,,,x,Keep order and intervals when changing scale.
+s02-P34-1,Before harvest the stalks remain.,,,x,Keep the timing and identify what stands out.
+s02-P34-2,The field’s work.,,,x,Test the pronoun in context.
+s02-P34-3,A faster way and turning.,,,D,Identify who did the main action and the verb.
+s02-P34-4,The farmer disappears.,,,D,Identify what the removed clause adds to seeing.
+s02-P34-5,We no longer know who should move a finger.,,,D,Identify the information supplied by the smaller group.
+s02-P34-6,I spoke faster both times.,,,x,Distinguish a shift of emphasis from speed.
+s02-P35-1,Office is the subject of studied.,,,D,Locate the subject and action apart from the place.
+s02-P35-2,A survey → the author.,,,x,Distinguish the source of a claim from its subject.
+s02-P35-3,Being a visionary.,,,x,Identify the work rather than praise.
+s02-P35-4,He was born and later worked outdoors.,,,C,Cite the language that supports a change in thinking.
+s02-P35-5,Every family lost its income.,,,P,Limit the inference to what the tribute supports.
+s02-P35-6,Replace “tireless” with “amazing.”,,,B,Keep the reported effort without adding praise.
+s02-P36-1,Everyone likes the project.,,,Q,Prepare a claim with two source locations.
+s02-P36-2,Do you agree with me?,,,X,Ask for more detail on the point at hand.
+s02-P36-3,The tribute.,,,AA,Locate the cost in the feature.
+s02-P36-4,Everyone likes demonstrations.,,,Q,Record a specific unresolved question grounded in the exchange.
+s02-P36-5,Dust and protection. Your turn.,,,A,Develop both ideas and invite a specific contribution.
+s02-P36-6,I want to talk about my weekend.,,,X,Respond to the specific point with a located detail.
+s02-P36-7,It solved every bill.,,,P,Compare greater capacity with possible debt.
+s02-P36-8,I kept my view because I liked it.,,,Y,Consider another contribution and give a reasoned decision.
+s02-P37-1,We know the brother forgot.,,,x,Limit direct knowledge to the speaker.
+s02-P37-2,Dad.,,,x,Distinguish the speaker of the joke from the speaker of the reply.
+s02-P37-3,C2 records the words Will used.,,,N,Identify each source without assigning private speech to a public account.
+s02-P37-4,Everyone forgot to speak.,,,x,Connect the silence to a specific earlier line.
+s02-P37-5,The chair moves across the floor.,,,x,Locate a change in time rather than movement.
+s02-P38-1,The rainfall total proves the wish.,,,N,Identify a source with access to private thoughts.
+s02-P38-2,The observers were Nell’s family.,,,N,Keep fictional witnesses distinct from observers.
+s02-P38-3,The hearings must have been during the April storm.,,,C,Distinguish March hearings from the later local storm.
+s02-P38-4,I like the family better.,,,O,Trace the interruption and its effect with locations in all three texts.
+s02-P38-5,The report proves the observers knew Bess.,,,N,Flag the attribution and locate the observation.
+s02-P38-6,Both texts have the same speaker.,,,N,Make the source of a detail clear.
