@@ -1,0 +1,35 @@
+STATUS: FAIL
+Line: section statistics 1.2
+
+I read the complete section plan, all ten non-day pieces, the unit plan, the relevant course rules and CSV rows, and days 5 through 9. The sequence develops the intended statistical ideas, and the numerical summaries agree with the supplied records. Two hard faults remain. The park display distorts quantitative distances, and the plan releases students to paired work before the required individual check on two days. The section needs another round before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `courses/statistics/u01-2/parks.md:10-38` | FIRM | content | The purported dot plot gives successive occupied values equal vertical spacing. The gap from 47 to 133 occupies the same distance as the step from 46 to 47. This contradicts `s01.md:26`, the display goal in `days.csv:6` and the teaching of error D at `u01-2.md:75`. The frequencies are correct, but the representation erases the very distances students are supposed to interpret. | Draw the 63 dots on a numerical axis with constant spacing per 100,000 visits. Stack repeats perpendicular to that axis. Retain the empty space through 132, the rounding note, the keyed leaves and the interval counts. |
+| `docs/courses/statistics/u01-2.md:112,194` | FIRM | engine | Both Together blocks put four minutes of work in fifteen pairs before the boards check. `ENGINES.md:53,57-63` requires the teacher to check every student before releasing the class to paired work. The day pages repeat this order at `d005.md:44-46` and `d009.md:40-42`. | On day 5 use five minutes of guided tracing, one minute for individual bin assignments, scanning and correction, then four minutes in pairs. On day 9 use six minutes of guided plotting, five minutes for individual axis proposals, scanning and correction, then four minutes in pairs. Put the `Show:` line before the pair release on both pages. |
+| `docs/courses/statistics/u01-2.md:5` | SOFT | other | The header omits the day range and counts by kind required by `UNIT-PLAN.md:237-238`. | Add “Days 5 to 9. Three Understanding days, one Fluency day and one Application day.” |
+| `courses/statistics/u01-2/opener.md:10-20` | SOFT | content | The opener gives the conventions and routine but omits much of the adult explanation, error register and supply list specified in `LESSON-DAY.md:32-34`. A substitute has to reconstruct why the four errors matter. | Add the D through G examples and repairs, a short explanation of resistance and population deviation, and the section's paper and calculator supplies. |
+| `docs/courses/statistics/u01-2.md:193` | SOFT | handoff | “Its upper quartile” suggests the folded check belongs to the preceding strip. `s01-P9-1` and `s01-P9-2` use different records. The intended retrieval and immediate feedback are still present. | Change that sentence to “In the last minute find the upper quartile of a separate four-value list, reveal the folded answer and correct immediately.” |
+| `docs/courses/statistics/u01-2.md:217` | SOFT | other | The unfinished-work list still calls for extracts, output strips, grids, slips and keys that the section already supplies. | Retain the outstanding source verification and plotting-tool qualification. Remove completed deliverables from this list. |
+
+Counts: 2 FIRM, 4 SOFT
+
+Data fixes for the lead: none. The park counts and item keys can stay unchanged.
+
+For the layer above: none. The unit and course requirements allow both hard faults to be corrected within the section.
+
+For the layers below: Correct the two pair-release sequences on days 5 and 9. The days report also identifies the independent work, home teaching, printing and written-comparison issues.
+
+Checked / not checked:
+
+- Read the kit lessons first, then the section plan, pieces, days, unit plan, applicable frame and scope lines, defaults, engine and lesson rules, section-plan rules, and relevant ledgers. Checked CUR-ST.2 against its recorded outcome.
+- Both requested `dayshape.py` reports completed with zero engine mismatches. The structural fallback `frame.py check statistics` reported zero failures. The filtered `lesson.py check` stopped because the sandbox supplied no writable temporary directory. Direct read-only calls to its day, new-day and piece checks found no failures. The five kit-number notes are informational.
+- Reconstructed the rounded 63-park distribution from [National Park Service, 2023 visitor spending effects, Table 5](https://irma.nps.gov/DataStore/FileSource/Get/2305351?filename=NPS_2023_Visitor_Spending_Effects.pdf). The values, repetitions, median, range and histogram counts agree.
+- Checked the state estimates and margins against the [2023 ACS data file](https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b08134.dat), [B08134 field definitions](https://api.census.gov/data/2023/acs/acs1/groups/B08134.html) and [confidence-bound instructions](https://www2.census.gov/programs-surveys/acs/tech_docs/accuracy/MultiyearACSAccuracyofData2023.pdf#page=14). The eight estimates and their endpoints agree.
+- Recomputed the station and seasonal summaries from the supplied frequencies. Checked the [NOAA file specification](https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt) and consulted the [2023 annual climate report](https://www.ncei.noaa.gov/pub/access/cebrequests/2023lcdannual/01202313NYC.pdf). Browser check remains for the [original daily station file](https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly). I could not independently match all 365 observations or their flags.
+- The [2020 textbook catalog](https://nru.oer4pacific.org/id/eprint/177/) supports the edition and attribution. The [current descriptive statistics lab](https://openstax.org/books/statistics/pages/2-8-descriptive-statistics) confirms the survey context that the adaptation removes. The archived textbook itself remains a browser check as recorded in `sources.csv:12`. I did not retry the previously refused archive.
+- Checked the numerical content of the supplied displays, including the varnish SVG coordinates. No general art review or rendered-page inspection. Error predictions are marked from memory in the plan. No outside numerical claim in this report rests on memory.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:statistics:1.2": {"courses/statistics/u01-2/audit.md": "d5ac643f3d696ad7", "courses/statistics/u01-2/feedback.md": "822c5d09f43c9a3f", "courses/statistics/u01-2/opener.md": "65c316fea71c779a", "courses/statistics/u01-2/parks.md": "ddd8855596c60434", "courses/statistics/u01-2/pins.md": "a8f348e45cbca434", "courses/statistics/u01-2/roots.md": "8723507d8246c14d", "courses/statistics/u01-2/seasons.md": "d6361fa34bf7cb97", "courses/statistics/u01-2/station.md": "c716f01e0bf2cc2d", "courses/statistics/u01-2/strip.md": "2a02ecf57266bc20", "courses/statistics/u01-2/varnish.md": "964421aebf1b11f8", "docs/courses/statistics/u01-2.md": "20cd55892c21cfc1"}} -->
