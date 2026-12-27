@@ -1,0 +1,11 @@
+diff --git a/courses/world-history-i/u05-1/daily.md b/courses/world-history-i/u05-1/daily.md
+index f80595a4e2..75bb3b33b9 100644
+--- a/courses/world-history-i/u05-1/daily.md
++++ b/courses/world-history-i/u05-1/daily.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: blank
++audience: teacher
+ course: world-history-i
+ unit: 5.1
+ version: draft
