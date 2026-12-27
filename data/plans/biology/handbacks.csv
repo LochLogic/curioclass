@@ -30,8 +30,8 @@ from_day,to_day,what,where,minutes,error,note
 19,20,s02-X19,Warm-up,1,C,Open the private folder and flag one link to revisit.
 20,21,s02-X20,Warm-up,1,D,Open the private folder and flag one link to revisit.
 21,22,s02-X21,Warm-up,1,,Open the private folder and flag one link to revisit.
-22,23,s02-X22,Warm-up,1,E,On the short path return on day 25 in Groups.
-23,25,s02-X23,Groups,1,,Return margin with packet. Address B or E during parallel repairs.
+22,23,s02-X22,Warm-up,1,E,"If day 23 is omitted, return in day 25 Groups. Use the first function comparison for E. If outside the assessment row, replace the layout with this comparison and an independent corrected arrow. On a shortened day use round two instead. Check profiles on the ring."
+23,25,s02-X23,Groups,1,,"Return margin with packet. Use the second information comparison for B or first function comparison for E. If outside the assessment row, replace the layout with this comparison and an independent corrected arrow. On a shortened day use round two instead. Check separate units or profiles on the ring."
 24,25,s02-E1,Groups,1,,Read component marks and select a weak link.
 24,25,s02-E2,Groups,1,,Read component marks and select a weak link.
 25,26,s02-X25a,Warm-up,1,,Preload the strip and folded samples in one folder. Return together during the first minute. Route by evidence.

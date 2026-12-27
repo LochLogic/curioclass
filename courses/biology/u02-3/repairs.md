@@ -12,7 +12,7 @@ Invented for practice. Mark the least certain link.
 
 Cell → tissue → organ
 
-Use one row. In each five-minute round, apply the comparison to your leaf packet. First correct one link. Then label its evidence.
+Use your assigned comparisons. Correct the leaf link and label its evidence. If assigned a separate ticket comparison, correct that arrow alone and mark its evidence.
 
 | Group | First comparison | Second comparison |
 |---|---|---|
