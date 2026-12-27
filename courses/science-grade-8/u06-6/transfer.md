@@ -48,7 +48,7 @@ ____________________________________________________
 
 [[s06-T3]]
 
-Stream beetle family records show that leg length was inherited before the flood. Fast water swept through the stream.
+Family records from before the flood show long-legged parents with long-legged young and short-legged parents with short-legged young. Fast water swept through the stream.
 
 | Legs | Starting adults | Survived |
 | --- | --- | --- |
