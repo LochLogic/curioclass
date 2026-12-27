@@ -1,0 +1,26 @@
+---
+piece: blank
+course: us-history-i
+unit: 2.1
+version: draft
+credit: ours
+---
+# Slavery in the original Constitution
+
+These passages describe forced captivity, transportation and return. The Constitution used indirect language for people enslavers forced to serve them.
+
+**Article I, section 2. Three-fifths clause.** “Representatives and direct Taxes shall be apportioned among the several States which may be included within this Union, according to their respective Numbers, which shall be determined by adding to the whole Number of free Persons, including those bound to Service for a Term of Years, and excluding Indians not taxed, three fifths of all other Persons.”
+
+Apportioned means divided among states. Including three fifths of the enslaved population increased enslavers’ political influence compared with excluding that population. This calculation assigned neither votes nor human worth.
+
+**Article I, section 9. Slave trade clause.** “The Migration or Importation of such Persons as any of the States now existing shall think proper to admit, shall not be prohibited by the Congress prior to the Year one thousand eight hundred and eight, …”
+
+Congress could not ban forced importation into permitting original states before 1808. States could prohibit it themselves.
+
+**Article IV, section 2. Fugitive slave clause.** “No Person held to Service or Labour in one State, under the Laws thereof, escaping into another, shall, in Consequence of any Law or Regulation therein, be discharged from such Service or Labour, but shall be delivered up on Claim of the Party to whom such Service or Labour may be due.”
+
+On an enslaver’s claim, escape across a state line could lead to forced return despite local laws.
+
+20-CON. Public domain excerpts. Curio Class glosses.
+
+Underline the words that gave someone power. Who could compel action? Who faced force? ______
