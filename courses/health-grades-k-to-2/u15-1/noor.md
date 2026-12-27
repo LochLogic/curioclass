@@ -5,7 +5,7 @@ unit: 15.1
 stretch: 15
 version: draft 1
 credit: ours
-teacher_note: Trace two story times and the assembly. Cut apart the second strip. Place the break on return, first at the desk and then at the rug.
+teacher_note: Trace two story times and the assembly. Keep the first two strips whole and show them before Noor explains. Cut apart the third strip. Place the break at the desk on return, then at the rug while the class waits.
 ---
 
 # Noor’s week

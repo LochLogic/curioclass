@@ -5,7 +5,7 @@ unit: 15.1
 stretch: 15
 version: draft 1
 credit: ours
-teacher_note: Cut the players apart. Use the crowded tracks first, then the curve. Kai watches in the last frame.
+teacher_note: Cut the players apart. Use the crowded tracks first, then the curve. Use the last frame for Kai, then for Fay.
 ---
 
 # The chalk line

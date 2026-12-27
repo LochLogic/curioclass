@@ -67,4 +67,4 @@ Observe six daily in each school week. Allow 90 seconds to set up and collect pl
 |      |      |      |      |      |      |      |      |
 |      |      |      |      |      |      |      |      |
 
-Return the chart with its first feedback picture in the day 77 opening. Allow private revision before cleanup on 383. Return chart and note with fuller pictured feedback on 384 for another revision. On 78 compare telling with observation privately. Count no ticks toward a grade. Allow an hour for 30 records. Carry action evidence to 83. Return covered work on 84.
+Return the chart with its first feedback picture in the day 77 opening. Allow private revision after that lesson and before the next cleanup (usually school day 383). Return chart and note with fuller pictured feedback the next school day (usually 384) for another revision. If the unit moves, count from the day you teach. On 78 compare telling with observation privately. Count no ticks toward a grade. Allow an hour for 30 records. Carry action evidence to 83. Return covered work on 84.

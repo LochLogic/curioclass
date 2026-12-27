@@ -693,21 +693,22 @@ s15-E5b,The crayon is blue.,,,E,Credit the reason alone for connecting either se
 s15-P75-1,Crowds the tracks.,,,x,Show enough space around a player.
 s15-P75-2,Both rush to start.,,,x,Give one player a turn while another waits clear.
 s15-P75-3,Cheers before offering a part.,,,x,"After an accepted invitation, offer a way to join."
-s15-P75-4,Kai has to copy.,,,A,Keep the choice to watch open.
-s15-P75-5,Keeps insisting Kai play.,,,A,Accept immediately and leave a clear view outside the play space.
+s15-P75-4,You have to keep playing.,,,A,Accept the rest kindly. The offer can stay open.
+s15-P75-5,Keeps asking Fay to play.,,,A,Accept immediately and leave Fay a clear view outside the play space.
 s15-P76-1,I will have a snack.,,,x,State the plan to wash hands before snack.
 s15-P76-2,A visitor who already left.,,,F,Identify someone present when Eli needs help.
 s15-P76-3,Start eating.,,,x,Show a possible first action on the way to washing hands.
 s15-P76-4,Go straight to snack without washing.,,,x,Continue the plan to wash before eating.
 s15-P76-5,Only before going to the sink.,,,x,Give a time to look back after the planned washing.
 s15-P76-6,Give a signal before school instead.,,,x,Give a timely way to prompt a reach after math.
-s15-P76-7,Marks a try before moving.,,,B,Try the planned movement after the reminder.
-s15-P76-8,You must take the scarf.,,,A,Give the watcher a real choice.
+s15-P76-7,Marks a try before moving.,,,B,Try the planned reach after the reminder.
+s15-P76-8,You must take the scarf.,,,A,Give the watcher a real choice with a part that can be done seated.
 s15-P76-9,Pushes the scarf at the watcher.,,,A,Accept the choice and leave the scarf in place.
 s15-P77-1,Points to breakfast.,,,x,Choose a time after the planned try.
 s15-P77-2,Raises the desk without locating the interruption.,,,x,Find the gap on assembly day.
-s15-P77-3,The rug.,,,x,Identify the event that changed the schedule.
-s15-P77-4,During the story that was canceled.,,,x,Use an open time on the return to class.
-s15-P77-5,Points to the musician who left.,,,F,Choose an available adult after the musician leaves.
+s15-P77-3,Leaves out the assembly.,,,x,"Retell the reminder, the interruption and the new time in order."
+s15-P77-4,At the desk as work starts.,,,x,Find the open time while the class waits at the rug.
+s15-P77-5,Points to the musician who left.,,,F,Choose a helper who is present and able to give the signal after the musician leaves.
 s15-P77-6,Asks the absent musician to wave.,,,F,Make a clear request of an available helper.
 s15-P77-7,Draws someone who left for the day.,,,F,Represent an available helper in the new space.
+s15-P76-10,You did it wrong.,,,x,Encourage the try by words or gesture.

@@ -5,7 +5,7 @@ unit: 15.1
 stretch: 15
 version: draft 1
 credit: ours
-teacher_note: Hold for 75 only. Say the dance setup. Keep the three answer bubbles on the slip and Exit box, with the reason on the back.
+teacher_note: Hold for 75 only. Say the dance setup. Answer two bubbles on the slip and the third on scrap, with the reason on the back.
 ---
 
 # Sol
