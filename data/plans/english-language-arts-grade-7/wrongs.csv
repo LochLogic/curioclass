@@ -123,3 +123,32 @@ s01-P10-1,Everybody thinks she will do it.,,,S,Treats agreement as evidence.
 s01-P10-2,What color boots do you like?,,,R,Asks about taste instead of the passage.
 s01-P10-3,Grandma wisely made a sign.,,,B,Keeps the praise.
 s01-P10-4,Oren tells the story badly.,,,B,Substitutes a verdict for an action.
+s01-P11-1,There is a lady talking.,,,A,Finds two competing sounds that make speech hard to hear.
+s01-P11-2,Kit is nosy.,,,E,Connects the missing role with Oren’s expectation.
+s01-P11-3,Use a drum because I like drums.,,,x,Connects the sound to the twins’ brief attention.
+s01-P12-1,Chairs.,,,B,Identifies the opinion word.
+s01-P12-2,The Klamath River.,,,x,Locates a cause in the released wording.
+s01-P12-3,The reading proves the project succeeded.,,,U,Uses forecast wording to keep the prediction in its own time.
+s01-P12-4,He counted all day.,,,x,Reports the count or its duration without inventing a result.
+s01-P12-5,Barriers are a kind of fish.,,,x,Uses nearby words to support the gloss.
+s01-P13-1,Len.,,,Z,Uses the heading to identify the narrator.
+s01-P13-2,Len asks Oren.,,,Z,Tracks the speaker through the exchange.
+s01-P13-3,Here are two quotations. They both mention the window.,,,F,"Plans one claim and two explained links across chapters, comparing an unreserved seventh-installment detail with an earlier viewpoint entry."
+s01-P13-4,He forgets everything.,,,E,Replaces a trait with a reason for checking.
+s01-P14-1,Jo reads the list.,,,x,Names the reader of the list in the paraphrase.
+s01-P14-2,Very useful news.,,,M,Chooses specific information supported by the list.
+s01-P14-3,Grandma lists reminders.,,,x,Retains the Sunday detail.
+s01-P16-1,It is in a theater.,,,D,Links limited space with a specific difficulty.
+s01-P17-1,Len tells it and makes the joke.,,,Z,Separates the narrator from the speaker of the quoted line.
+s01-P17-2,Somebody must be walking inside.,,,x,Identifies an alternative cause for the sensation using a word from the scene.
+s01-P17-3,Anywhere will sound exactly the same.,,,x,Suggests a listening position that fits the source of the sound.
+s01-P18-1,Are we almost done?,,,Q,Identifies the unfinished choice.
+s01-P18-2,The trial is funny.,,,P,Locates a specific problem in each trial.
+s01-P18-3,Did you like the breakfast?,,,R,Uses a trial detail and asks for relevant elaboration.
+s01-P18-4,Len is clumsy.,,,E,Grounds a job in the difficulty Len experiences.
+s01-P19-1,Oren tells this part.,,,Z,Separates the person making the sound from the narrator who describes it.
+s01-P19-2,The pipe knocks.,,,x,Identifies the clock and locates a pause between clicks.
+s01-P19-3,Oren is funny.,,,x,Uses the order on the page to predict an effect of changing it.
+s01-P20-1,Cross out steadied.,,,B,Removes the judgment while retaining the action.
+s01-P20-2,The family already saw the result.,,,U,Identifies the source and date with a forecast word.
+s01-P20-3,The sentences are long.,,,F,Names an unexplained connection or a link worth strengthening.
