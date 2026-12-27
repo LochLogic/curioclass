@@ -9,7 +9,11 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 
 Made-up delivery note. A courier reached South Hall with a book. An editor added an index listing topics by page. Only readers of its language may borrow it.
 
-Benedict, Rule 48, translated by Henderson. The rule assigns periods for reading. UCLA book history describes monastic scribes making books by hand. Copying a Latin text could keep a Roman author’s words available.
+Benedict’s Rule, chapter 48. After assigning time for work, Benedict tells monks how to spend other hours. “... and again, at fixed times, in sacred reading.”
+
+Excerpt from Ernest F. Henderson’s 1910 translation, public domain.
+
+UCLA book history describes monastic scribes making books by hand. Copying a Latin text could keep a Roman author’s words available.
 
 Hoque and Abdullah describe al-Qarawiyyin at Fez. The mosque dates to the ninth century. Religious study developed there. A building date and the history of teaching answer different questions.
 
