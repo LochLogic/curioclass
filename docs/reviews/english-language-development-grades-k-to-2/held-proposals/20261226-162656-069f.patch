@@ -1,0 +1,31 @@
+diff --git a/courses/english-language-development-grades-k-to-2/u10-1/d244.md b/courses/english-language-development-grades-k-to-2/u10-1/d244.md
+index 5b70d7134c..cfe643234c 100644
+--- a/courses/english-language-development-grades-k-to-2/u10-1/d244.md
++++ b/courses/english-language-development-grades-k-to-2/u10-1/d244.md
+@@ -11,7 +11,7 @@ new_print: 0
+ drop_first: none, assessment
+ look_back: none, assessment
+ materials: sound bank, sound papers, sound self, sound match, sound opener, sound record, sound roster, sound trials, sound sound, sound box, sound page, sound kit
+-print: Use the returned For a classmate page and kept icons. Read the student reminders aloud from one class copy. Keep the drum pair unmarked. No new child sheets.
++print: Return each child’s own For a classmate page with the kept icons. Use one class copy of the student page. Cover both talks while reading the reminders aloud. At each private visit read one prompt at a time, keeping later prompts covered. Ask the last question only at levels 5 and 6. Keep the drum pair unmarked.
+ leans_on: docs/courses/english-language-development-grades-k-to-2/s10.md; docs/courses/english-language-development-grades-k-to-2/u10-1.md; courses/english-language-development-grades-k-to-2/u10-1/opener.md; courses/english-language-development-grades-k-to-2/u10-1/bank.md; courses/english-language-development-grades-k-to-2/u10-1/papers.md; courses/english-language-development-grades-k-to-2/u10-1/self.md; courses/english-language-development-grades-k-to-2/u10-1/match.md; courses/english-language-development-grades-k-to-2/u10-1/record.md; courses/english-language-development-grades-k-to-2/u10-1/roster.md; courses/english-language-development-grades-k-to-2/u10-1/trials.md; courses/english-language-development-grades-k-to-2/u10-1/sound.md; courses/english-language-development-grades-k-to-2/u10-1/box.md; courses/english-language-development-grades-k-to-2/u10-1/page.md
+ credit: ours
+ ---
+@@ -95,3 +95,17 @@ Curio Class originals, CC BY 4.0.
+ **My cue**
+ 
+ **My page**
++
++**The drum**
++
++[[s10-I3a1]]
++
++[[s10-I3a2]]
++
++**Find a match**
++
++[[s10-I3b1]]
++
++[[s10-I3b2]]
++
++[[s10-I3b3]]
