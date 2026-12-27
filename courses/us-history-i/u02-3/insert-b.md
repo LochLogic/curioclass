@@ -13,6 +13,8 @@ Front page, “MEMOIRS OF CAPT. PAUL CUFFEE.” His “fishing establishment …
 
 Proprietors means owners. Establishment means business. Public domain excerpts.
 
+Curio Class note. Cuffee was a Black and Native sea captain whose father had been enslaved. The paper carried births, deaths and news from Black communities.
+
 **Frederick Douglass, The North Star, December 3, 1847.** “Our press and printing materials are bought, and paid for. … such a Journal, if conducted with only moderate skill and ability, would do a most important and indispensable work, which it would be wholly impossible for our white friends to do for us.”
 
 Indispensable means necessary. Public domain excerpts.

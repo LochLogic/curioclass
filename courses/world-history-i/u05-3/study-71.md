@@ -7,26 +7,43 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 ---
 # Orders and evidence
 
-Invented label. Yarn workshop at Hill. Cloth found at Bay. Crossed threads are visible. The spinner’s name is missing.
+**Invented label.** Yarn made in a workshop at Hill. Cloth found at Bay. Crossed threads are visible.
 
-Invented household purchase at one price. Cover the final line at first.
+**Invented household purchase.** Cover the shipping change until your first prediction is down.
 
-    First order      2 lengths
-    Next order       5 lengths
-    Later possibility     Freight costs rise.
+    First order      2 lengths at 3 coins each
+    Next order       5 lengths at 3 coins each
+    Shipping change       Freight costs rise.
+
+[[s05-P71]]
 
 Observed ____ Predicted ____ What stays fixed ____
 
-Barnes traces Indian block-printed textiles to Egypt. Merchants could connect skilled producers with buyers who wanted particular patterns.
+[[s05-P71-4]]
 
-Victoria and Albert Museum. By about 1600 Indian cloth already had buyers in Europe. Over the following centuries imports included large quantities of patterned cotton. Designs varied with buyers’ tastes.
+____________________________________________________________
 
-Medieval evidence ____ Later evidence ____ Scale limit ____
+If ______ stays the same, ______ may ______.
 
-English model after Hamerow. Heavy plows turned dense soil. Shared fields could require coordinated sowing and maintenance. Move each use one space right each year, wrapping around.
+**Barnes.** Indian block-printed cottons survive in Egypt. Merchants moved cloth between markets. Printers could repeat designs.
 
-    West            Center          East
-    Winter grain    Spring grain    Fallow
-    ____________    ____________    ____________
+**Shaikh.** Fustat records document textile trade between Gujarat and Egypt from the tenth through thirteenth centuries.
 
-Maintenance decision __________
+**Victoria and Albert Museum.** Europe bought Indian cloth by about 1600. Imports grew. Designs reflected buyers’ tastes.
+
+**Museum record 229490.** Painted Indian cotton, about 1725. Europeans bought such fabrics in bulk in the late 1600s and 1700s.
+
+[[s05-P71-1]]
+
+Write on separate paper. Include dates, skills, merchants and scale limits for both markets. Label fact and prediction.
+
+**English model after Hamerow.** Heavy plows turned dense soil. Neighbors used parts of the same field. Fallow means resting without crops. Move each use one space left, wrapping around.
+
+| West | Center | East |
+| --- | --- | --- |
+| Winter grain | Spring grain | Fallow |
+| ____________ | ____________ | ____________ |
+
+[[s05-P71-2]]
+
+Use the soil and the new schedule to justify a maintenance decision.

@@ -1,0 +1,199 @@
+diff --git a/courses/science-grade-8/u05-5/d131.md b/courses/science-grade-8/u05-5/d131.md
+index d85cc66721..07b8975b4c 100644
+--- a/courses/science-grade-8/u05-5/d131.md
++++ b/courses/science-grade-8/u05-5/d131.md
+@@ -11,10 +11,10 @@ drop_first: Groups: extra comparison
+ look_back: day 53, a claim and evidence
+ exit: master
+ materials: Per student: pencil, notebook, one loose notebook leaf, second color, desk cover, folder, Genetics exit 129, Repair routes and independent rechecks and Unit 6 readiness boxes. Per class: End-of-unit sheets, private tags, day 132 return slips, Five repair strips and the two teacher keys.
+-print: Show the student page only for the opening. Copy the private route card with Independent cards on the back and a separate Before unit 6 sheet. Keep the rechecks covered.
++print: Show the student page only for the opening. For each student, copy the private route card with Independent cards on the back. Copy one separate Before unit 6 sheet per student from section 6.1. Keep the rechecks covered.
+ version: draft 1, not ready, not yet taught
+ credit: ours
+-leans_on: docs/courses/science-grade-8/s05.md; docs/courses/science-grade-8/u05-5.md; courses/science-grade-8/u05-5/opener.md; courses/science-grade-8/u05-5/routes-131.md; courses/science-grade-8/u05-5/recheck-131.md; courses/science-grade-8/u05-5/key-131.md; courses/science-grade-8/u05-5/readiness-131.md; courses/science-grade-8/u05-5/key-readiness-131.md; courses/science-grade-8/u05-4/repair-122.md
++leans_on: docs/courses/science-grade-8/s05.md; docs/courses/science-grade-8/u05-5.md; courses/science-grade-8/u05-5/opener.md; courses/science-grade-8/u05-5/routes-131.md; courses/science-grade-8/u05-5/recheck-131.md; courses/science-grade-8/u05-5/key-131.md; courses/science-grade-8/u06-1/readiness-131.md; courses/science-grade-8/u05-5/key-readiness-131.md; courses/science-grade-8/u05-4/repair-122.md
+ ---
+ # Day 131: Which link needs repair?
+ 
+@@ -63,7 +63,7 @@ Use the last seven minutes for correction. Have everyone put pencils down before
+ 
+ #### 10 min. Exit ticket
+ 
+-Collect the route cards before handing out the readiness sheet. Read each prompt aloud with its box in view. Allow two minutes each including collection. Everyone marks all five boxes independently. Save the review of fossil layers and time for day 133. Wait until all five answers are in before checking any box privately.
++Collect the route cards. Give each student a Before unit 6 sheet. Read each prompt aloud with its box in view. Allow two minutes each including collection. Everyone marks all five boxes independently. Save the review of fossil layers and time for day 133. Wait until all five answers are in before checking any box privately.
+ 
+ ### Marking
+ 
+diff --git a/courses/science-grade-8/u05-5/readiness-131.md b/courses/science-grade-8/u05-5/readiness-131.md
+deleted file mode 100644
+index 841cdd82b3..0000000000
+--- a/courses/science-grade-8/u05-5/readiness-131.md
++++ /dev/null
+@@ -1,32 +0,0 @@
+----
+-piece: blank
+-course: science-grade-8
+-unit: 5.5
+-version: draft
+-credit: ours
+----
+-# Before unit 6
+-
+-Name ____________ Date ____________
+-
+-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Undisturbed layers and time before present" viewBox="0 0 600 125" width="600" height="125"><g stroke="#172d38" fill="none" stroke-width="2"><rect x="14" y="5" width="110" height="114" rx="6"/><path d="M14 43H124 M14 81H124 M190 64H570"/><text x="69" y="30" font-family="Arial" font-size="17" stroke="none" fill="#142935" text-anchor="middle">N</text><text x="69" y="68" font-family="Arial" font-size="17" stroke="none" fill="#142935" text-anchor="middle">M</text><text x="69" y="106" font-family="Arial" font-size="17" stroke="none" fill="#142935" text-anchor="middle">L</text><path d="M190 54v20"/><text x="190" y="97" font-family="Arial" font-size="17" stroke="none" fill="#142935" text-anchor="middle">0</text><path d="M285 54v20"/><text x="285" y="97" font-family="Arial" font-size="17" stroke="none" fill="#142935" text-anchor="middle">10</text><path d="M380 54v20"/><text x="380" y="97" font-family="Arial" font-size="17" stroke="none" fill="#142935" text-anchor="middle">20</text><path d="M475 54v20"/><text x="475" y="97" font-family="Arial" font-size="17" stroke="none" fill="#142935" text-anchor="middle">30</text><path d="M570 54v20"/><text x="570" y="97" font-family="Arial" font-size="17" stroke="none" fill="#142935" text-anchor="middle">40</text><text x="375" y="35" font-family="Arial" font-size="17" stroke="none" fill="#142935" text-anchor="middle">Millions of years ago</text></g></svg>
+-
+-**1.** [[s06-R1]]
+-
+-□ ________________________________________________________
+-
+-**2.** [[s06-R2]]
+-
+-□ ________________________________________________________
+-
+-**3.** [[s06-R3]]
+-
+-□ ________________________________________________________
+-
+-**4.** [[s06-R4]]
+-
+-□ ________________________________________________________
+-
+-**5.** [[s06-R5]]
+-
+-□ ________________________________________________________
+diff --git a/courses/science-grade-8/u06-1/d133.md b/courses/science-grade-8/u06-1/d133.md
+index 4affc16f52..26644379c8 100644
+--- a/courses/science-grade-8/u06-1/d133.md
++++ b/courses/science-grade-8/u06-1/d133.md
+@@ -10,11 +10,11 @@ new_print: 2
+ drop_first: Groups: moth comparison
+ look_back: day 98, a scale gives each space a value
+ exit: half
+-materials: Per student: Pencil, notebook, folder, Five private marks, Readiness follow-up, half slip. Per class: board, private class record and teacher key, Readiness follow-up and returned Unit 6 readiness boxes.
+-print: Copy Five private marks for each student and keep Readiness follow-up for the teacher. Copy one half slip per student. Display the student page one part at a time.
++materials: Per student: Pencil, notebook, folder, Five evidence checks, half slip. Per class: board, private class record and teacher key, Readiness follow-up and returned Unit 6 readiness boxes.
++print: Copy Five evidence checks for each student and keep Readiness follow-up for the teacher. Copy one half slip per student. Display the student page one part at a time.
+ version: draft 4, not ready, not yet taught
+ credit: ours
+-leans_on: docs/courses/science-grade-8/s06.md; docs/courses/science-grade-8/u06-1.md; courses/science-grade-8/u06-1/opener.md; courses/science-grade-8/u06-1/record.md; courses/science-grade-8/u06-1/readiness.md; courses/science-grade-8/u06-1/recheck.md; courses/science-grade-8/u05-5/readiness-131.md; docs/courses/science-grade-8/s05.md
++leans_on: docs/courses/science-grade-8/s06.md; docs/courses/science-grade-8/u06-1.md; courses/science-grade-8/u06-1/opener.md; courses/science-grade-8/u06-1/record.md; courses/science-grade-8/u06-1/readiness.md; courses/science-grade-8/u06-1/recheck.md; courses/science-grade-8/u06-1/readiness-131.md; docs/courses/science-grade-8/s05.md
+ ---
+ # Day 133: Which clues support the explanation?
+ 
+@@ -80,7 +80,7 @@ Draw practice strips on the board. Slide each cover down one line at a time. Giv
+ 
+ ### At home
+ 
+-**Swap.** Draw an undisturbed stack with sand at the bottom, clay in the middle and gravel on top. Draw a separate practice strip labeled 0 and 36 million years ago at its ends. Keep Five private marks covered until each recheck.
++**Swap.** Draw an undisturbed stack with sand at the bottom, clay in the middle and gravel on top. Draw a separate practice strip labeled 0 and 36 million years ago at its ends. Keep Five evidence checks covered until each recheck.
+ 
+ **Skip.** Omit the second moth drawing.
+ 
+@@ -112,7 +112,7 @@ Written by Curio Class for this day.
+ 
+ I can repair five links between records and explanations.
+ 
+-Use your notebook for practice. Keep later lines of Five private marks covered.
++Use your notebook for practice. Keep later lines of Five evidence checks covered.
+ 
+ **1.** [[s06-P133-5]]
+ 
+diff --git a/courses/science-grade-8/u06-1/d134.md b/courses/science-grade-8/u06-1/d134.md
+index 3931ad8b61..85785f470e 100644
+--- a/courses/science-grade-8/u06-1/d134.md
++++ b/courses/science-grade-8/u06-1/d134.md
+@@ -10,7 +10,7 @@ new_print: 2
+ drop_first: Share
+ look_back: day 14, equal steps on an axis
+ exit: half
+-materials: Per student: Pencil, notebook, folder, Penguin grid, Five private marks, Two time strips, Penguin model, half slip. Per class: board, private class record and teacher key.
++materials: Per student: Pencil, notebook, folder, Penguin grid, Five evidence checks, Two time strips, Penguin model, half slip. Per class: board, private class record and teacher key.
+ print: Copy Two time strips for each student. Copy one half slip per student. Display the student page one part at a time.
+ version: draft 2, not ready, not yet taught
+ credit: Adapted from OpenSciEd Unit 8.6, lesson 1, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+@@ -32,7 +32,7 @@ Read captions and axes aloud. Print and say “Invented for practice” for the
+ 
+ #### 8 min. Warm-up
+ 
+-Give two minutes for students to open folders, read the day 129 cell and synthesis scores and underline one link to keep in each revised piece. Give one minute for the day 133 exit tickets with Five private marks. Students mark the private cue and flag any scale gap.
++Give two minutes for students to open folders, read the day 129 cell and synthesis scores and underline one link to keep in each revised piece. Give one minute for the day 133 exit tickets with Five evidence checks. Students mark the private cue and flag any scale gap.
+ 
+ Pass out Two time strips. Review day 14’s equal steps with [[s06-P134-1]] Use five minutes to restore the deep-time scale. Check each label. If many miss, trace jumps of eleven from today. Have students rebuild the missing mark and verify the next one.
+ 
+diff --git a/courses/science-grade-8/u06-1/d135.md b/courses/science-grade-8/u06-1/d135.md
+index d4a291f39b..ee45e8a5f9 100644
+--- a/courses/science-grade-8/u06-1/d135.md
++++ b/courses/science-grade-8/u06-1/d135.md
+@@ -58,11 +58,13 @@ For ten minutes everyone works alone on [[s06-P135-5]] Students sketch the neede
+ 
+ At minute 35 (30 without the symbol exchange) open Bills and calls. Review inherited, passed on from parents to young. Behavior is what an animal does. Reproduction means producing offspring. Courtship is behavior that helps attract a mate. Give three minutes for [[s06-P135-6]] Underline the body feature and box the action. Reveal outcomes only after both marks. The model assigns inheritance to bill depth and the tendency to call. Seeing a call alone cannot establish inheritance. Copy the outcomes onto tomorrow’s class table.
+ 
+-#### 12 min. Exit ticket
++#### 5 min. Exit ticket
+ 
+ Close folders and cover the board. Read [[s06-X135]] aloud as students start four minutes alone. Give one minute to underline the factor held fixed and collect the slips.
+ 
+-Uncover the visitor sketch as slips come in. Sort for seven minutes while everyone works alone. Give two minutes to review pollination as pollen transfer with [[s06-P135-7]] Then give five minutes to reopen Bills and calls, draw a path for each group from adults to pairs to young and label each step with its count.
++#### 7 min. Independent practice
++
++Uncover the visitor sketch. Sort the slips while everyone works alone. Give two minutes to review pollination as pollen transfer with [[s06-P135-7]] Then give five minutes to reopen Bills and calls, draw a path for each group from adults to pairs to young and label each step with its count.
+ 
+ ### Marking
+ 
+diff --git a/courses/science-grade-8/u06-1/opener.md b/courses/science-grade-8/u06-1/opener.md
+index 10c4d2b474..74b66af6a1 100644
+--- a/courses/science-grade-8/u06-1/opener.md
++++ b/courses/science-grade-8/u06-1/opener.md
+@@ -17,7 +17,7 @@ Build the question board from observations. An action can be influenced by inher
+ 
+ ## Materials
+ 
+-Bring pencils, notebooks, folders, a board and paper for private responses. Prepare these records. Penguin grid, Five private marks, Two time strips, Bills and calls, Nest and flower record, Readiness follow-up. Enlarge outlines or give a raised tracing. Read captions aloud. Give a quiet writing turn to anyone who passes in discussion.
++Bring pencils, notebooks, folders, a board and paper for private responses. Prepare these records. Penguin grid, Five evidence checks, Two time strips, Bills and calls, Nest and flower record, Readiness follow-up. Enlarge outlines or give a raised tracing. Read captions aloud. Give a quiet writing turn to anyone who passes in discussion.
+ 
+ ## Keep the evidence private
+ 
+diff --git a/courses/science-grade-8/u06-1/readiness.md b/courses/science-grade-8/u06-1/readiness.md
+index 084905584a..d41140f1ac 100644
+--- a/courses/science-grade-8/u06-1/readiness.md
++++ b/courses/science-grade-8/u06-1/readiness.md
+@@ -4,7 +4,8 @@ course: science-grade-8
+ unit: 6.1
+ version: draft
+ credit: ours
+-teacher_note: One teacher copy for the class. Use readiness-131.md in section 5.5 for the original questions. Do not repeat them.
++audience: teacher
++teacher_note: One teacher copy for the class. Use readiness-131.md in section 6.1 for the original questions. Do not repeat them.
+ ---
+ # Readiness follow-up
+ 
+diff --git a/courses/science-grade-8/u06-1/recheck.md b/courses/science-grade-8/u06-1/recheck.md
+index 5220934e6b..e2c415cd63 100644
+--- a/courses/science-grade-8/u06-1/recheck.md
++++ b/courses/science-grade-8/u06-1/recheck.md
+@@ -6,7 +6,7 @@ version: draft
+ credit: ours
+ teacher_note: Cover later lines. Return all five results separately.
+ ---
+-# Five private marks
++# Five evidence checks
+ 
+ Invented for practice.
+ 
+@@ -14,9 +14,11 @@ Open one line at a time. Give the final response on the separate slip.
+ 
+ **1.** [[s06-P133-1]]
+ 
+-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Equal time intervals" viewBox="0 0 600 62" width="600" height="62"><g stroke="#183950" fill="none" stroke-width="2" stroke-linejoin="round"><path d="M48 20H552" /><path d="M48.0 12v16" /><text x="48.0" y="51" text-anchor="middle" font-family="Arial" font-size="16" fill="#132f47" stroke="none">0</text><path d="M300.0 12v16" /><text x="300.0" y="51" text-anchor="middle" font-family="Arial" font-size="16" fill="#132f47" stroke="none">46</text><path d="M552.0 12v16" /><text x="552.0" y="51" text-anchor="middle" font-family="Arial" font-size="16" fill="#132f47" stroke="none">92</text></g></svg>
++(a) ____________________________________________________
+ 
++(b) Mark the strip below.
+ 
++<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Equal time intervals" viewBox="0 0 600 62" width="600" height="62"><g stroke="#183950" fill="none" stroke-width="2" stroke-linejoin="round"><path d="M48 20H552" /><path d="M48.0 12v16" /><text x="48.0" y="51" text-anchor="middle" font-family="Arial" font-size="16" fill="#132f47" stroke="none">0</text><path d="M300.0 12v16" /><text x="300.0" y="51" text-anchor="middle" font-family="Arial" font-size="16" fill="#132f47" stroke="none">46</text><path d="M552.0 12v16" /><text x="552.0" y="51" text-anchor="middle" font-family="Arial" font-size="16" fill="#132f47" stroke="none">92</text></g></svg>
+ 
+ **2.** [[s06-P133-2]]
+ 
+warning: in the working copy of 'courses/science-grade-8/u06-1/d134.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/science-grade-8/u06-1/d135.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/science-grade-8/u06-1/opener.md', LF will be replaced by CRLF the next time Git touches it

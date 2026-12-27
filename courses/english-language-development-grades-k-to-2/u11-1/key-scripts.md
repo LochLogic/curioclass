@@ -21,11 +21,13 @@ Draw silently on blank paper. Keep order marks off the sketch.
 
 On every visit day, including all five days from 268 through 272 in short periods, ask separately behind the screen.
 
+During the screened introduction, before the first turn, say “Start with the place and add a detail.” Then say “Use time words for all four moves.”
+
 **Item 3.** Cover the drawing. Show one pair of views. Ask “Tell me about the place on your card.” At 5 and 6 ask instead “Tell me about these places by comparing them.”
 
 **Item 4.** After the reply, hide the card and uncover the unnumbered drawing. Ask “Tell me how we made today's map.” Cover the drawing again before the next visit.
 
-For everyone on 270 read twice before item 1. "The water goes all the way around this land. A hill rises at one end." Gather those sheets before opening the map page. Point out the heading and caption spaces. Read item 2 from the day. Return the same page without comments on 271.
+For everyone on 270 read twice before item 1. "The water goes all the way around this land. A hill rises at one end." Gather those sheets before opening the map page. Point out the heading and caption spaces. Read item 2 from the day. At 5 and 6 add "Show how the two streams are different." Return the same page without comments on 271.
 
 <style>body.key {font-size:11pt;line-height:1.3}</style>
 
