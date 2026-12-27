@@ -6,7 +6,7 @@
     python -X utf8 scripts/lane_batch.py build --skip eld      every lane but these
 
 Lanes push lane/<name> after each job and open no pull request (codex_lane.own_pr). About every three hours the lead runs
-this in a clean worktree, reads what it says, looks at the diff, then pushes the branch and opens the pull request.
+this from the clean worktree _work/batch, reads what it says, looks at the diff, then pushes the branch and opens the pull request.
 It pushes nothing itself. A lane stays out, with the reason printed, when:
   - it does not merge cleanly (data/plans/defects.csv, a shared list, is settled by keeping both sides);
   - plan.py check or kit21.py check shows a failure that main does not have, in a course the lane changed;
@@ -19,17 +19,19 @@ import io
 import re
 import subprocess
 import sys
+import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path.cwd()   # the worktree the batch is built in; run it from there with any copy of this file
 SHARED = 'data/plans/defects.csv'
 COURSE = re.compile(r'^(?:docs/courses|courses|data/plans)/([a-z0-9-]+)/')
-# run in its own process after the merge: the nodes a list of paths touches that sit below a layer that is not green
+# run in its own process after the merge: the nodes a list of paths touches that sit below a layer that is not green.
+# argv[1] holds main's copy of each changed plan table, so a changed row counts as a change to its day or section
 LOCK = ("import sys;sys.path.insert(0,'scripts');import chain;from pathlib import Path\n"
         "for p in sys.stdin.read().split():\n"
-        "    for n in chain.nodes_of_path(p, Path('.').resolve()):\n"
+        "    for n in chain.nodes_of_path(p, Path(sys.argv[1])):\n"
         "        s=next((a for a in reversed(chain.ancestors(n)) if not chain.green(a)),None)\n"
         "        if s: print(p,n,s,sep='|')\n")
 
@@ -83,11 +85,25 @@ def all_fails(courses):
 
 
 def locked(paths):
-    r = subprocess.run([sys.executable, '-X', 'utf8', '-c', LOCK], cwd=ROOT, input='\n'.join(paths),
-                       capture_output=True, text=True, encoding='utf-8', errors='replace')
+    with tempfile.TemporaryDirectory(prefix='lane-batch-') as t:
+        for p in paths:
+            if p.startswith('data/') and p.endswith('.csv'):
+                was = subprocess.run(['git', 'show', 'origin/main:' + p], cwd=ROOT, capture_output=True)
+                if not was.returncode:
+                    (Path(t) / p).parent.mkdir(parents=True, exist_ok=True)
+                    (Path(t) / p).write_bytes(was.stdout)
+        r = subprocess.run([sys.executable, '-X', 'utf8', '-c', LOCK, t], cwd=ROOT, input='\n'.join(paths),
+                           capture_output=True, text=True, encoding='utf-8', errors='replace')
     if r.returncode:
         return ['chain check stopped: ' + r.stderr.strip()[-200:]]
     return r.stdout.split('\n')[:-1]
+
+
+def owner(course, paths):
+    """The lane that changed the most files of a course: a failure there is laid to that lane first. When it is not the
+    cause, the next round lays it to the next lane."""
+    n = {k: sum(1 for p in v if (m := COURSE.match(p)) and m[1] == course) for k, v in paths.items()}
+    return max(n, key=n.get) if any(n.values()) else None
 
 
 def build(only, skip):
@@ -100,7 +116,10 @@ def build(only, skip):
         name = ref.split('/lane/', 1)[1]
         if (only and name not in only) or name in skip:
             continue
-        paths = git('diff', '--name-only', 'origin/main...' + ref).split()
+        # the tree this lane alone would leave on main: a list from the last shared commit also names files that reached
+        # main another way, and lays another lane's fault to this one
+        tree = git('merge-tree', '--write-tree', 'origin/main', ref, check=False).stdout.split('\n', 1)[0]
+        paths = git('diff', '--name-only', 'origin/main', tree).split()
         if paths:
             lanes[name] = (git('rev-parse', ref), paths)
     if not lanes:
@@ -125,8 +144,9 @@ def build(only, skip):
                     took.append(n)
         after = all_fails([c for c in courses if any(c in of[n] for n in took)])
         new = {}
+        blame = {c: owner(c, {n: lanes[n][1] for n in took}) for c in after}
         for n in took:
-            why = sorted(x for c in of[n] for x in after.get(c, set()) - before.get(c, set()))
+            why = sorted(x for c in of[n] if blame.get(c) == n for x in after[c] - before[c])
             why += ['below a layer that is not green: ' + x for x in locked(lanes[n][1])]
             if why:
                 new[n] = why
@@ -149,6 +169,8 @@ def self_test():
     assert both_sides(b'a,b\n<<<<<<< HEAD\n1,2\n=======\n3,4,5\n>>>>>>> x\n') is None
     assert COURSE.match('data/plans/math-grade-5/days.csv')[1] == 'math-grade-5'
     assert COURSE.match('docs/courses/biology/u02-1.md')[1] == 'biology' and not COURSE.match('data/plans/defects.csv')
+    assert owner('a-1', {'x': ['courses/a-1/d1.md'], 'y': ['courses/a-1/d1.md', 'docs/courses/a-1/s.md']}) == 'y'
+    assert owner('b-1', {'x': ['courses/a-1/d1.md']}) is None
     print('lane_batch self-test: ok')
 
 
