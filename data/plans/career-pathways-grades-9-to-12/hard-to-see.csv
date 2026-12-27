@@ -18,3 +18,14 @@ day,idea,kind,note
 29,Finding the condition that still binds,hidden,A good result on one measure can conceal a failure on a separate requirement.
 30,Seeing what changed because of feedback,hidden,An attractive final copy can hide the connection between the original problem and the change that fixed it.
 31,Keeping unseen evidence separate from revised work,none,The check asks for independent readings and collection of existing work without a new demonstration.
+32,Pay figures describe different populations and periods,picture is enough,A heading and its column show whose pay is counted and over what time.
+33,How the inspection position affects both speed and rejects,moves,Following an envelope between stations makes travel and repeated checks visible.
+34,How an individual record supports a recommendation,hidden,Tracing a claim to one original entry exposes a skipped check.
+35,Which change corrected a failed attempt,many tries,The initial condition and the retest must stay visible together.
+36,Whether two features still work together,many tries,A joint trial can expose a conflict that separate sketches hide.
+37,Separating the effect of a method from the setting,hidden,A trace of what changed can distinguish a checking action from a favorable setting.
+38,Whether a decision holds when a second condition applies,hidden,A second pass against the original requirement can expose a conflict in the proposed action.
+39,Which requirement controls entry to a training program,picture is enough,Arrows show where a required course sits relative to training and the award.
+40,How a dated result changes a proposed next step,hidden,The comment and the revised evidence need to stay beside the original decision.
+42,How a correction in a field record changes the next step in a plan,hidden,A flag links the new evidence to the action it supports while the first version remains visible.
+43,Why weighting can reverse the order of two choices,hidden,A stronger rating in a priority column can matter more than several extra marks in another column.
