@@ -81,6 +81,12 @@ chain section whose unit plan or anything above is not green (a fix would fail t
 course, and other agents' units claimed by a unit/ branch. A READS_ONLY file holding the word "mine" limits it to the
 lane's own sections. It waits out the soft floor and usage-limit pauses, and ends with a summary once a pass starts
 no read and no fix. Contributor reads are never --final and never turn a core node green (as above).
+The combined path (Lemay, 2026-12-26: "try the new combined version on the next four sections", then all lanes if it
+helps): combined.txt beside the lane worktrees switches it for every lane, with no restart. Its first line is "trial N"
+(the next N sections, one DAY job a lane) or "all"; no file is off. A DAY job that starts under it is listed there. Its
+writer then checks its own days in the same session (lane-reads/SELF.md: the common faults, then a pass that shows its
+work), the agent that ran the first contributor read fixes its own findings, and a new agent confirms, with at most
+COMBINED_ROUNDS fix rounds before Claude's final read.
 Green-parent cap lift (Lemay, 2026-12-20; CURIO_AHEAD_GREEN_PARENT=1): a section whose unit plan node (chain.parent_of,
 else unit:<course>:<N>) a Claude read holds on the lane's merged main (a trusted final in a chain course; elsewhere a
 held row by a Claude reader that is not a contributor) does not count toward CURIO_AHEAD. The cap holds elsewhere.
@@ -220,7 +226,11 @@ FIX_ROUNDS = max(1, int(os.environ.get('CURIO_FIX_ROUNDS', '1') or 1))
 FIX_PATIENCE = max(1, int(os.environ.get('CURIO_FIX_PATIENCE', '1') or 1))
 PAST_NOTE = ('\n\nEARLIER ROUNDS. The reports below were fixed in rounds before this one. Do not redo them: check that nothing '
              'you change now brings one of their faults back.\n\n')
+READER_FIXES = ('You read this section and filed the findings below in this session. Your reading is over and the read-only '
+                'rule with it: you may now edit files, within the limits below. You are the fix round. Open each file '
+                'again before you change it. A new reader checks your fixes.\n\n')
 READS_ONLY = os.environ.get('CURIO_READS_ONLY', '').strip()
+COMBINED_ROUNDS = 2        # the combined path (docstring): fix rounds before the section goes to Claude
 AHEAD_GREEN_PARENT = os.environ.get('CURIO_AHEAD_GREEN_PARENT', '').strip() not in ('', '0')
 AHEAD_DAYS = os.environ.get('CURIO_AHEAD_DAYS', '').strip() not in ('', '0')   # only DAY jobs wait, only written days count
 FIRM_ROW = re.compile(r'^\s*\|[^\n]*\|\s*\**\s*FIRM\s*\**\s*\|', re.M | re.I)   # a findings table row whose severity is FIRM
@@ -375,6 +385,7 @@ class Lane:
         self.dir = LANES_DIR / subj
         self.dir.mkdir(parents=True, exist_ok=True)
         self.pause_until = 0.0
+        self.reader = None         # the session of the latest contributor read (the combined path)
         self.skip_key = set()
         self.read_errors = set()     # (course, section, nodes) whose in-lane read could not be filed this run
         self.acted = 0               # contributor reads and fix rounds started this run (the reads-only loop's progress)
@@ -478,7 +489,7 @@ class Lane:
                                        'read; the lead adds %s to data/lanes/cleared.txt when it passes'
                                   % (course, self.subj, key))
 
-    def one_job(self, course, step, text, msg, gated=False, still=None):
+    def one_job(self, course, step, text, msg, gated=False, still=None, thread=None):
         """Run one Codex job outside a queue (skills content, retrofit): waits out the soft floor and usage limits,
         hands new gate lines back once when gated, commits, logs usage. (result, sha), or None when stopped."""
         while True:
@@ -502,7 +513,7 @@ class Lane:
             if gated and not dirty(course):
                 self.gate(course)
             before, t0 = dict(porcelain()), time.time()
-            job = self.codex(step, text, model_opts(step['kind']))
+            job = self.codex(step, text, model_opts(step['kind']), thread)
             if job['limit']:
                 self.pause_until = time.time() + LIMIT_PAUSE
                 self.usage_row(step, 'limit', t0, job, '')
@@ -810,6 +821,45 @@ class Lane:
         self.log('reads-only lane done after %d pass(es): %d read(s) and fix round(s) started; %d section(s) not green '
                  'remain (read-queue.txt)' % (passes, self.acted - start, len(lines)))
 
+    def combined_file(self):
+        return ROOT.parent / 'combined.txt'
+
+    def combined_lines(self):
+        f = self.combined_file()
+        return [x.strip() for x in f.read_text(encoding='utf-8').splitlines() if x.strip()] if f.exists() else []
+
+    def combined_on(self, course, sec):
+        """True when the section's days were written under the combined path."""
+        return any(x.split('|')[:2] == [course, sec] for x in self.combined_lines()[1:])
+
+    def combined_claim(self, course, detail):
+        """List a finished DAY job's sections in combined.txt when the switch takes them; True when it did."""
+        lines, secs = self.combined_lines(), re.findall(r'\d+\.\d+', detail)
+        if not lines or not secs or self.subj in RETRO:
+            return False
+        new = [x for x in secs if not self.combined_on(course, x)]
+        if not new:
+            return True
+        m = re.fullmatch(r'trial (\d+)', lines[0])
+        if m and (len(lines) > int(m[1]) or any(x.split('|')[2:3] == [LANE_BRANCH or self.subj] for x in lines[1:])):
+            return False
+        if not m and lines[0] != 'all':
+            return False
+        with open(self.combined_file(), 'a', encoding='utf-8', newline='\n') as f:
+            f.write(''.join('%s|%s|%s|%s\n' % (course, x, LANE_BRANCH or self.subj, now()) for x in new))
+        return True
+
+    def self_check(self, course, step, job):
+        """The writer's two passes over its own days, in its own session, before the gate and any other reader."""
+        text = (READ_DIR / 'SELF.md').read_text(encoding='utf-8')
+        for i, t in enumerate(text.split('===PASS===\n'), 1):
+            self.log('%s %s: the writer checks its own days, pass %d of 2' % (course, step['detail'], i))
+            job['resume'](t.replace('{course}', course).replace('{days}', '(section %s)' % step['detail']), '-self%d' % i)
+            if job['limit'] or not job['last'].strip():
+                self.log('%s %s: self-check pass %d did not finish (%s)' % (
+                    course, step['detail'], i, 'usage limit' if job['limit'] else 'no last message'))
+                return
+
     def rewrite_on(self):
         return self.subj not in RETRO and switch_on(DAY_REWRITE, self.subj)
 
@@ -997,7 +1047,8 @@ class Lane:
             return 'ok'                       # CURIO_READ_PLANS=0: a plan with no days waits; read with its days
         key = '%s|%s' % (course, sec)
         pend = self._json('read-fixes.json').get(key)
-        if pend and not any(node_state(n) == 'fail' for n in [sn] + [x for _, x, _w in days]):
+        # a fix that ran leaves its nodes unread, not failed: a restart then goes on to the re-read (2026-12-26)
+        if pend and not pend.get('fixed') and not any(node_state(n) == 'fail' for n in [sn] + [x for _, x, _w in days]):
             self.drop_fix(key)                # fixed and re-read elsewhere (main) since
             pend = None
         if pend:
@@ -1027,6 +1078,8 @@ class Lane:
             return 'ok'
         reps = [r for r in filed if r.endswith(('-fail.md',))] or filed
         pend = {'reports': reps, 'fixed': False, 'round': 1, 'firm': firm_count(reps)}
+        if self.combined_on(course, sec) and self.reader:
+            pend['reader'] = self.reader
         self.save_fix(key, pend)
         return self.fix_and_reread(course, sec, pend)
 
@@ -1043,6 +1096,7 @@ class Lane:
         and the section waits in read-queue.txt for Claude's fix pass. read-fixes.json holds the round, the reports it
         fixes and whether its fix ran, so a restart resumes where it stopped."""
         key = '%s|%s' % (course, sec)
+        most = COMBINED_ROUNDS if self.combined_on(course, sec) else FIX_ROUNDS
         while True:
             rnd = int(pend.get('round', 1))
             if not pend.get('fixed'):
@@ -1063,14 +1117,16 @@ class Lane:
                 if past:
                     reports += PAST_NOTE + '\n\n'.join('=== %s ===\n%s' % (p, (ROOT / p).read_text(encoding='utf-8'))
                                                       for p in past)
+                if pend.get('reader'):
+                    text = READER_FIXES + text
                 text += reports + NO_BROWSER + python_note() + packet(course, 'DAY', sec)
                 step = dict(num='rd%sf' % sec + ('' if rnd == 1 else str(rnd)), kind='PLAN-FIX', course=course,
                             detail='read fix %s round %d' % (sec, rnd), file='', gate=None)
                 self.log('%s %s: read failed; Codex fix round %d of %d on its FIRMs'
-                         % (course, sec, rnd, FIX_ROUNDS))
+                         % (course, sec, rnd, most))
                 self.acted += 1
                 res = self.one_job(course, step, text, 'read fix %s %s round %d' % (course, sec, rnd), gated=True,
-                                   still=lambda: self.still_failed(course, sec))
+                                   still=lambda: self.still_failed(course, sec), thread=pend.get('reader'))
                 if res is None:
                     return None
                 if res[0] == 'stale':
@@ -1092,7 +1148,7 @@ class Lane:
             # read failed too, changed or not, so a day a days report failed with no FIRM of its own gets its own
             # verdict and the FIRM count compares whole re-reads (a Claude FAIL on unchanged text is never re-read)
             want = [n for n in [sn] + [x for _, x, w in days if w] if n and (node_state(n) == 'none' or (
-                FIX_ROUNDS > 1 and node_state(n) == 'fail' and lane_fail(n)))]
+                most > 1 and node_state(n) == 'fail' and lane_fail(n)))]
             if not want:
                 self.drop_fix(key)
                 return 'ok'
@@ -1114,7 +1170,7 @@ class Lane:
             reset_reads()
             now_fail = self.fail_reports(course, sec) or [r for r in res[1] if r.endswith('-fail.md')] or res[1]
             firm = firm_count(now_fail)
-            if rnd >= FIX_ROUNDS:
+            if rnd >= most:
                 self.log('%s %s: contributor read failed after %d fix round(s) (%d FIRM); filed FAIL, the section waits '
                          'for Claude\'s fix pass' % (course, sec, rnd, firm))
                 self.end_fix(key, now_fail)
@@ -1135,6 +1191,8 @@ class Lane:
                 pend['flat'] = flat
             if past:
                 pend['past'] = past
+            if self.combined_on(course, sec) and self.reader:
+                pend['reader'] = self.reader
             self.save_fix(key, pend)
 
     def still_failed(self, course, sec):
@@ -1191,6 +1249,8 @@ class Lane:
             return False, False, ''
         log = Path(str(out) + '.log')
         logt = log.read_text(encoding='utf-8', errors='replace').lower() if log.exists() else ''
+        m = re.search(r'^session id: ([0-9a-f-]{36})\s*$', logt, re.M)
+        self.reader = m[1] if m else None       # the combined path: this agent fixes what it found
         text = out.read_text(encoding='utf-8', errors='replace') if out.exists() else ''
         ok = p.returncode == 0 and bool(text.strip())
         return ok, (not ok and any(w in logt for w in LIMIT_WORDS)), text
@@ -1242,6 +1302,7 @@ class Lane:
         t0 = time.time()
         self.acted += 1
         self.log('start contributor read %s %s round %d: %s' % (course, sec, rnd, '; '.join(lines)))
+        self.reader = None
         ok, limit, text = self.run_read(bf, self.dir / 'reads' / (name + '.md'), course)
         if limit:
             self.pause_until = time.time() + LIMIT_PAUSE
@@ -1640,9 +1701,10 @@ class Lane:
             return git('rev-parse', '--short', 'HEAD')[1].strip()
 
     # ------------------------------------------------------------ one Codex job
-    def codex(self, step, prompt, extra=()):
+    def codex(self, step, prompt, extra=(), thread=None):
         """One Codex job; extra holds added exec options, such as ('-c', 'model="gpt-6.2-sol"', '-c',
-        'model_reasoning_effort="high"') from scripts/section_run.py (they hold for the resume too)."""
+        'model_reasoning_effort="high"') from scripts/section_run.py (they hold for the resume too). thread: go on in
+        that earlier session; a new one starts when it can't be opened."""
         extra = list(extra)
         stem = self.dir / 'jobs' / ('%s-%s-%s' % (step['course'], step['num'], step['kind'].lower()))
         stem.parent.mkdir(parents=True, exist_ok=True)
@@ -1695,6 +1757,14 @@ class Lane:
             return session(['exec', 'resume', '-c', 'sandbox_mode="workspace-write"', '-c', 'tools.web_search=true',
                             *extra, job['thread']], text, suffix)
 
+        if thread:
+            job['thread'] = thread
+            resume(prompt, '')
+            if job['limit'] or job['last'].strip():
+                job['resume'] = resume
+                return job
+            self.log('%s: the earlier session did not answer; a new one starts' % step['num'])
+            job['thread'], job['t0'] = None, time.time()
         stalled = session(['exec', '-s', 'workspace-write', '-C', str(ROOT), '-c', 'tools.web_search=true',
                            '--color', 'never', *extra], prompt, '')
         if not job['limit'] and (stalled or not job['last'].strip()) and job['thread']:
@@ -2033,6 +2103,9 @@ class Lane:
                         continue
                     break
                 result, newn = ('ok' if job['last'].strip() else 'failed'), ''
+                if kind == 'DAY' and result == 'ok' and job['thread'] and self.reads_on() and \
+                        self.combined_claim(course, step['detail']):
+                    self.self_check(course, step, job)
                 if kind == 'DATA' and result == 'ok':
                     self.log(prefill(course, step['detail'], 'post').strip())
                 if result == 'ok' and kind in GATED_AFTER:
@@ -2998,7 +3071,7 @@ def _self_test_lane(R, stamp, chain):
         return True, False, script.pop(0)
     fixes = {}
 
-    def fake_job(course, step, text, msg, gated=False, still=None):
+    def fake_job(course, step, text, msg, gated=False, still=None, thread=None):
         events.append(('job', course, step, text))
         act = fixes.pop(step['num'], None)
         if act:
@@ -3239,7 +3312,7 @@ def _self_test_loop(R, stamp, old_dir):
         events.append(('read', course, brief.read_text(encoding='utf-8')))
         return True, False, script.pop(0)
 
-    def fake_job(course, step, text, msg, gated=False, still=None):
+    def fake_job(course, step, text, msg, gated=False, still=None, thread=None):
         events.append(('job', course, step, text))
         act = fixes.pop(step['num'], None)
         if act == 'stop':
@@ -3302,7 +3375,7 @@ def _self_test_loop(R, stamp, old_dir):
     # 15b. a section that passes elsewhere while the lane waits for its pool is not fixed (2026-12-26)
     seen = []
 
-    def stale_job(course, step, text, msg, gated=False, still=None):
+    def stale_job(course, step, text, msg, gated=False, still=None, thread=None):
         seen.append(still())                    # failed at pickup
         stamp.add('day:%s:5' % c, 'docs/reviews/r.md', 'Claude final read')      # passed during the wait
         seen.append(still())
@@ -3322,6 +3395,53 @@ def _self_test_loop(R, stamp, old_dir):
     assert lane.read_section(c, '1.3') == 'ok' and not script and jobs() == ['rd1.3f']
     reset_reads()
     assert node_state('day:%s:6' % c) == 'fail' and '%s|1.3' % c in lane._json('read-tried.json')
+
+    # 16a. a restart between a fix and its re-read keeps the round
+    _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6 fixed before a restart\n')
+    lane.save_fix('%s|1.3' % c, {'reports': [], 'fixed': True, 'round': 2, 'firm': 2})
+    reset_reads()
+    events.clear()
+    script[:] = [rep_('PASS', 'Line: days %s 6' % c)]
+    assert lane.read_section(c, '1.3') == 'ok' and not script and not jobs() and lane._json('read-fixes.json') == {}
+    assert 'clean after 2 fix rounds' in (lane.dir / 'run.log').read_text(encoding='utf-8').splitlines()[-1]
+    _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6 edited\n')
+    reset_reads()
+
+    # 16b. the combined path (2026-12-26): the switch takes N sections, one DAY job a lane; the reader fixes its own
+    # findings; two fix rounds at most
+    lane.combined_file = lambda: R / 'combined.txt'
+    assert not lane.combined_claim(c, '1.3') and not lane.combined_on(c, '1.3')
+    _w(R / 'combined.txt', 'trial 2\n')
+    assert lane.combined_claim(c, '1.3') and lane.combined_on(c, '1.3') and lane.combined_claim(c, '1.3')
+    assert not lane.combined_claim(c, '1.2')                      # this lane has had its turn
+    _w(R / 'combined.txt', 'trial 1\nx|1.1|other|t\n')
+    assert not lane.combined_claim(c, '1.3')                      # the trial is full
+    _w(R / 'combined.txt', 'all\n%s|1.3|selftest2|t\n' % c)
+    assert lane.combined_claim(c, '1.1+1.2') and lane.combined_on(c, '1.2')
+    asked = []
+    lane.self_check(c, {'detail': '1.3'}, {'resume': lambda t, x: asked.append((t, x)), 'limit': False, 'last': 'ok'})
+    assert [x for _, x in asked] == ['-self1', '-self2'] and '{' not in asked[0][0] + asked[1][0]
+    threads, n = [], [6]
+
+    def reading(brief, out, course):
+        lane.reader = 't%d' % len(threads)
+        return True, False, script.pop(0)
+
+    def fixing(course, step, text, msg, gated=False, still=None, thread=None):
+        threads.append((thread, text.startswith(READER_FIXES)))
+        n[0] += 1
+        _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6 fix %d\n' % n[0])
+        return 'ok', 'sha'
+    lane.run_read, lane.one_job = reading, fixing
+    _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6 combined\n')
+    reset_reads()
+    script[:] = [rep_('FAIL', 'Line: days %s 6' % c, k) for k in (4, 3, 2)]
+    assert lane.read_section(c, '1.3') == 'ok' and not script
+    assert threads == [('t0', True), ('t1', True)], threads
+    del lane.combined_file
+    lane.run_read, lane.one_job = fake_read, fake_job
+    _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6 edited\n')
+    reset_reads()
 
     # 17. reads-only: no queue job; a Claude FAIL first, then this lane's sections, then the others; ends when nothing
     #     is left. 1.1 is the lane's (green-free, read PASS), 1.2 holds a tried FAIL, 1.3 day 6 gets a Claude FAIL
