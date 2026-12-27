@@ -27,3 +27,5 @@ day,idea,kind,note
 38,Whether a decision holds when a second condition applies,hidden,A second pass against the original requirement can expose a conflict in the proposed action.
 39,Which requirement controls entry to a training program,picture is enough,Arrows show where a required course sits relative to training and the award.
 40,How a dated result changes a proposed next step,hidden,The comment and the revised evidence need to stay beside the original decision.
+42,How a correction in a field record changes the next step in a plan,hidden,A flag links the new evidence to the action it supports while the first version remains visible.
+43,Why weighting can reverse the order of two choices,hidden,A stronger rating in a priority column can matter more than several extra marks in another column.
