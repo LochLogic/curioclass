@@ -25,7 +25,7 @@ For each student cross off the fields studied in both shared blocks and the inde
 
 **2.** Credit the advantage of a grouping for that worker’s particular search. For example, training reveals a route without college on card 1. Setting separates shipboard work from work on land on card 2. The field helps find other financial risk decisions across workplaces on card 3. Setting distinguishes field studies from desk research on card 4. Accept another supported answer. Naming a group alone leaves the need unclear (error E).
 
-**3.** Require the typical preparation above, source and edition year, dated US annual median and projected direction and size over the stated period. Accept a common heading for the source. The source is the US Bureau of Labor Statistics, 2026. These are May 2025 medians and employment projections for 2025 to 2035.
+**3.** Require the typical entry credential above. Job training or supervised practice is welcome but not needed. Also require the source and edition year, dated US annual median and projected direction and size over the stated period. Accept a common heading for the source. The source is the US Bureau of Labor Statistics, 2026. These are May 2025 medians and employment projections for 2025 to 2035.
 
 | Card | Population | Annual median | Projected change |
 | --- | --- | --- | --- |
