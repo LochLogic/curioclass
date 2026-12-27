@@ -182,3 +182,37 @@ s03-X43d,Dry gain is 3 g,,,D,Use only for this specific error.
 s03-X43i,The gain proves protein formed,,,I,Use only for this specific error.
 s03-X43j,Foam proves absence,,,J,Use only for this specific error.
 s03-X43k,Carbon traces hydrogen,,,K,Use only for this specific error.
+s03-P26-1,The graph proves the fan caused the change.,,,x,Other response. Check the reasoning individually.
+s03-P26-2,The longer shoots must have gained dry mass because they took in water.,,,D,Check the evidence before choosing a repair.
+s03-P26-3,Light supplies the leaf’s atoms.,,,C,Check the evidence before choosing a repair.
+s03-P26-4,One B is used up.,,,A,Check the evidence before choosing a repair.
+s03-P26-5,The warmth returns to make more sugar on its own.,,,F,Check the evidence before choosing a repair.
+s03-P26-6,Use a fresh mass as the starting dry reading.,,,D,Check the evidence before choosing a repair.
+s03-P27-1,Give both groups shade.,,,x,Other response. Check the reasoning individually.
+s03-P27-2,Start with two groups.,,,L,Check the evidence before choosing a repair.
+s03-P27-3,Vary light and temperature.,,,x,Other response. Check the reasoning individually.
+s03-P27-4,Use the mass of the wet sprouts in place of either reading.,,,D,Check the evidence before choosing a repair.
+s03-P28-1,The drawing alone proves the cause.,,,x,Other response. Check the reasoning individually.
+s03-P28-2,Move both and fill the gap later.,,,L,Check the evidence before choosing a repair.
+s03-P28-3,Light enters as carbon atoms.,,,C,Check the evidence before choosing a repair.
+s03-P28-4,Light supplies hydrogen.,,,C,Check the evidence before choosing a repair.
+s03-P28-5,Every arrow must cross the new boundary.,,,x,Other response. Check the reasoning individually.
+s03-P29-1,Cloudiness proves sugar is present.,,,x,Other response. Check the reasoning individually.
+s03-P29-2,Some oxygen disappears when the molecules are grouped.,,,A,Check the evidence before choosing a repair.
+s03-P29-3,Light supplies the sugar carbon.,,,C,Check the evidence before choosing a repair.
+s03-P29-4,The oxygen in sugar vanishes from the product count.,,,A,Check the evidence before choosing a repair.
+s03-P30-1,The crossing is along the vessel inside the blood.,,,x,Other response. Check the reasoning individually.
+s03-P30-2,Only dark plants can release food energy.,,,B,Check the evidence before choosing a repair.
+s03-P30-3,Carbon can disappear as food is used.,,,A,Check the evidence before choosing a repair.
+s03-P30-4,The oxygen originally in glucose disappears.,,,A,Check the evidence before choosing a repair.
+s03-P30-5,In light the respiration arrows disappear.,,,B,Check the evidence before choosing a repair.
+s03-P31-1,There are five units because every line counts as one.,,,x,Other response. Check the reasoning individually.
+s03-P31-2,Separating a joined pair releases energy.,,,E,Check the evidence before choosing a repair.
+s03-P31-3,The shorter bar adds to the payout because breaking bonds releases energy.,,,E,Check the evidence before choosing a repair.
+s03-P31-4,Light switches respiration off.,,,B,Check the evidence before choosing a repair.
+s03-P32-2,Delete 59 mm.,,,x,Other response. Check the reasoning individually.
+s03-P32-3,Any bubbles prove oxygen is absent.,,,J,Check the evidence before choosing a repair.
+s03-P33-1,Seeing the pump move proves delivery.,,,x,Other response. Check the reasoning individually.
+s03-P33-2,The pocket cannot use food because it lacks oxygen.,,,G,Check the evidence before choosing a repair.
+s03-P33-3,Fermentation cannot provide energy unless the process uses oxygen.,,,G,Check the evidence before choosing a repair.
+s03-P33-4,A shortfall in oxygen means all energy transfer from food stops.,,,G,Check the evidence before choosing a repair.
