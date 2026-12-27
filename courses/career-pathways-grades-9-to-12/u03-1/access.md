@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 3.1
 stretch: 3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -15,7 +15,7 @@ US Department of Labor, consulted 2026. An assigned mentor guides an apprentice 
 
 Curio Class, invented for practice.
 
-A learner practices at school and works an early shift. A studio unexpectedly offers an afternoon visit. The learner accepts. At home a shared calendar helps the learner find an open afternoon.
+A learner practices at school and works an early shift. A studio unexpectedly offers an afternoon visit. At home a shared calendar helps the learner find an open afternoon. The learner reserves a time.
 
 Mark opportunity and preparation. Explain how school, work and the calendar affect the visit.
 

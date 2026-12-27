@@ -3,11 +3,13 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 3.1
 stretch: 3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
 # 6. A slowdown
+
+Prepared for the 2026–27 school year. Please check these figures this school year.
 
 Bureau of Labor Statistics, June 2020, table C. US construction payroll changes in thousands of jobs, seasonally adjusted.
 

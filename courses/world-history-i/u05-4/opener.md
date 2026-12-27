@@ -9,6 +9,8 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 
 On day 72 allow five minutes to read written comments and five per revision before the claim. Keep feedback private. Allow 60 minutes to mark revisions and ten for tickets.
 
-On day 73 clear displays and notes. Use the student page as the sole booklet. Detach the first three answers at minute 13. Release folded sources only at their items. Mark in three one-hour blocks before day 74. Return privately then. Use three rounds with at most three guided groups. Give the Roman cases separately without role play. Enslavers forced people to serve. Never ask for personal histories.
+On day 73 clear displays and notes. Use the student page as the sole booklet. Detach the first three answers at minute 13. Release folded sources only at their items. Mark in three one-hour blocks before day 74. Return privately then.
 
-Preplace personal sheets and separate tickets. Close practice before checks. Offer large print, independent dictation or written exchange. Public talk is optional. In pairs allow one minute each. At home an adult handles papers privately. Give absent writers the full time under supervision before feedback. For more than a third missing a point, guide everyone. Otherwise guide those writers, even one.
+On day 74 count one assigned priority letter per student. If the largest group exceeds a third of the class, teach only its contrast to everyone in round one. Break ties in favor of the weakest component. Guide up to two groups after a shared round, or three without one. Others work in pairs on their printed lines. Give the Roman cases separately without role play. Enslavers forced people to serve. Never ask for personal histories.
+
+Preplace personal sheets and separate tickets. Close practice before checks. Offer large print, independent dictation or written exchange. Public talk is optional. In pairs allow one minute each. At home an adult handles papers privately. Give absent writers the full time under supervision before feedback.

@@ -9,17 +9,38 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 
 Invented handbook notices. North room, 950, topic list. South room, 980, topic list with a page index.
 
-Columbia printing history. In China a carved woodblock could leave an impression on many sheets. Books became cheaper. European printing developed centuries later. A surviving book dates one printing, not every reader’s access.
+British Library catalog. A surviving Chinese woodblock print on paper dates to 868.
 
-UNESCO catalog. Buddhist printers at Cheongju in Korea used movable metal type in 1377. Exchange of texts is one possible link.
+Columbia printing history. In China printers carved a page into a wooden block. Books became cheaper. European printing developed centuries later.
 
-Columbia military history and World History, section 17.3. Chinese forces used gunpowder in sieges. Mongol armies took knowledge west. Thirteenth-century Arabic accounts describe weapons. Conquest could force specialists to travel. The records do not name every carrier.
+UNESCO catalog. Buddhist printers at Cheongju in Korea used movable metal type in 1377.
 
-Vanderbilt and the paper museum. Craftspeople suspend fibers in water and form a sheet on a screen. Follow Chinese papermaking through Central Asia, Baghdad and North Africa toward Spain. A sheet could hold a trade record.
+    Year   800    900    1000   1100   1200   1300   1400
+    China  |------|------|------|------|------|------|
+    Korea  |------|------|------|------|------|------|
 
-Columbia shipbuilding history. A magnetic needle gave Chinese sailors a direction at sea. Later European navigators also used a compass. A compass rose labels directions on a map.
+Columbia military history. Chinese forces used gunpowder in sieges. Mongol forces gained new weapons knowledge, often by capturing Chinese engineers and gunners.
 
-Cause ____ Mechanism ____ Effect ____ Uncertain step ____
+World History, section 17.3. Gunpowder knowledge spread west with Mongol armies. Thirteenth-century Arabic accounts describe weapons.
 
-    Carved face  >  impression  >  another impression
-    China        ...           ...           Spain
+Day 37 review. Mongol forces captured craftworkers and forced some to move. These records do not name who carried gunpowder knowledge farther west.
+
+Vanderbilt and the paper museum. Craftspeople suspend fibers in water and form a sheet on a screen. Papermaking spread from China through Central Asia, Baghdad and North Africa to Spain. A sheet could hold a trade record.
+
+Columbia shipbuilding history. A magnetic needle gave Chinese sailors a direction at sea. A compass rose labels directions on a map.
+
+NOAA. A European account describes compass navigation in the late twelfth century.
+
+**Paper route**
+
+    China  ..............................................  Spain
+
+**Paper chain**
+
+Cause ______________________________________________________________
+
+Mechanism ______________________________________________________________
+
+Effect ______________________________________________________________
+
+Uncertain step ______________________________________________________________
