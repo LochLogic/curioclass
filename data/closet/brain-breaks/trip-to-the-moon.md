@@ -13,11 +13,11 @@ spanish: yes
 source: Written for this card. Echo adventures with a rush home at the end are traditional.
 
 ## Use this: You say a line, they say it back
-- We are going to the moon. *(echo)* We are not scared! *(echo)*
+- We are going to the moon. *(echo)* Helmets on, here we go! *(echo)*
 - **Uh-oh! Space rocks!** Cannot go through them. Go around! *(lean and dodge)*
-- **Uh-oh! Moon dust!** Thick, sticky moon dust. *(big slow steps)*
+- **Uh-oh! Moon dust!** It sticks to our boots. *(big slow steps)*
 - **Uh-oh! A deep, dark hole!** Tiptoe past it. *(tiptoe on the spot)*
-- **What is that?** Something round... something blue... It is Earth! Time to go home!
+- **Look up!** A blue ball, far away. That is Earth! Time to go home!
 
 ## What to do
 1. Children stand by their desks. "Say what I say. Do what I do." Try the first line.

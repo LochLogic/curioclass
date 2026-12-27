@@ -18,7 +18,7 @@ source: The specimens are familiar twisters or close to them. The lab was writte
 **Where things happen:** *P, B, M* both lips. *F, V* teeth on lip. *TH* tongue at the teeth. *T, D, N, L* tongue tip on the ridge behind the teeth. *K, G* back of the tongue.
 
 ## What to do
-1. Say "puh, tuh, kuh" slowly. "Lips, tip, back. Feel where each one happens." Do it five times and speed up.
+1. Say "pah, tah, kah" slowly. "Lips, tip, back. Feel where each one happens." Do it five times and speed up.
 2. Take one specimen. Say it at a quarter of the speed. With a partner, work out what has to move, and where to. Then find the exact spot where it breaks at full speed.
 3. Hear three or four findings. "The G and the B trade places." "The L and the N want to be the same sound." Test each one as a class.
 4. Fix it: say only the hard join, back and forth, ten times. Then the whole thing at full speed. Did it hold?

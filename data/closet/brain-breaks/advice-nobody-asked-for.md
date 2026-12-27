@@ -13,7 +13,7 @@ spanish: yes: check the wording of each tip
 source: Written for this card.
 
 ## Use this: Use one each time
-- If you are lost in the woods, || stop reading this and look for a path.
+- If you are lost in the library, || stop reading this and look for a map.
 - To remember a password, || make it the thing you always forget.
 - If you drop your sandwich, || you now have a floor sandwich.
 - To save time in the morning, || start in the afternoon.
