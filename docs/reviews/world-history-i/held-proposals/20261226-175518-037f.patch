@@ -1,0 +1,11 @@
+diff --git a/courses/world-history-i/u04-4/diagnostic.md b/courses/world-history-i/u04-4/diagnostic.md
+index 83b19d2ed6..931a97d475 100644
+--- a/courses/world-history-i/u04-4/diagnostic.md
++++ b/courses/world-history-i/u04-4/diagnostic.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: blank
++audience: teacher
+ course: world-history-i
+ unit: 4.4
+ version: draft

@@ -17,8 +17,9 @@ North is up. The locator shows relative positions only. Trace by dates, without 
 
     NEW YORK                    MASSACHUSETTS
     Saratoga (1777)
-         |                      Concord - Lexington (1775)
+         |
     Albany
+                                Concord - Lexington (1775)
 
     PENNSYLVANIA
     Valley Forge (winter 1777 to 1778)
