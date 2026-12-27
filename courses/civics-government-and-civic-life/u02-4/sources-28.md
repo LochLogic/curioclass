@@ -12,7 +12,7 @@ teacher_note: Read the historical lines and glosses aloud. Keep source copies av
 
 **Black petitioners • Massachusetts • 1777.** They called for lawmakers to restore their freedom using principles Americans invoked against Britain. Public domain, paraphrased.
 
-**Constitution • Article I, section 2 • 1787.** Representation and direct taxes included a count of three fifths of the enslaved population. Public domain, paraphrased.
+**Constitutional Convention • Constitution • Article I, section 2 • 1787.** Representation and direct taxes included a count of three fifths of the enslaved population. Public domain, paraphrased.
 
 **James Madison • Federalist No. 51 • February 8, 1788 • to New York readers**
 
@@ -28,4 +28,4 @@ Gloss. Respective means each in its own state.
 
 Both excerpts are public domain.
 
-Mark a source that challenges your first judgment. Use your blank organizer to plan two paragraphs.
+Mark a source that challenges your first judgment. Use the claim headings to plan two paragraphs.

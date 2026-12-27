@@ -9,6 +9,7 @@ The shape of the day (where the readers' own checks fail most)
 21. A repair fixes the mistakes the exit can show, in a slot that is free. Two repairs never share one slot. The day before, the receiving day, the plan and handbacks.csv all say the same thing.
 22. When children take turns or the class rotates, multiply it out for the largest class, on every path, with the change time. If it does not fit, change the plan, not the sum.
 23. A fix goes everywhere the old wording stood: day page, student page, home page, key, section plan and ledger rows. Search for the old words, then read the fixed days once more from the top.
+47. Before you move or cut a line, ask what it carried: feedback a child was promised, a repair, a sheet, a check. Give each one a new place with its own minutes, or keep the line. Most new faults in a second read come from an edit that dropped a promise made on another day.
 42. Mend the piece itself. A new direction that works around a faulty sheet, map or question is not a fix.
 24. The short lesson is a real plan. When it gives a part fewer minutes, it says what is left out inside that part and how the minutes that remain are split. "Eight minutes together" with ten minutes of steps still in it is a hard fault. Never cut the check of every child, the time alone or the return of a paper.
 25. When the teacher works with a few, the page gives everyone else a task that lasts the whole time, with nothing new to hand out. "Others match the two pictures" for five minutes is a hard fault. So is a coaching minute at the start of class with no task for the rest.
@@ -19,14 +20,21 @@ The shape of the day (where the readers' own checks fail most)
 33. What the short lesson drops never holds the check of every child, a promised repair or the minutes of a station that stays. Read the drop line beside the part it cuts.
 34. One minute holds one or two actions. Return, mark, draw and check in a single minute is a hard fault. Name the action each minute holds and do them yourself, for the whole class.
 35. A plan for many misses needs its partner: say what the teacher does when only a few miss it.
+48. Say "more than a third of the class", not a head count, so the plan works for a class of twelve and a class of thirty.
+49. Cutting, folding, tearing and labeling a sheet are finished before the exit starts. The exit's minutes are for thinking and answering.
+43. Say how the teacher sees every paper, with seconds for each look and time for students to write first. Reading full answers from thirty students in one minute is a hard fault. Ask for one large word or mark to hold up, or walk the rows and look for one thing.
+44. A repair covers every kind of miss the exit can show, in every lettered part. A student who misses the repair too gets a second try on a named day with its own minutes.
 36. Practice for the whole class at once uses only moves that are safe on every child's spot. A jump, a throw or a mat move needs its own landing, space or mat for each child doing it at that moment, at the exit too.
 37. List every paper and supply the day touches: a sheet from an earlier day, what attaches it, what it goes into. One per child when each child needs it. A paper that changes hands carries its owner's number.
+45. Anything that must be grown, dried, ordered or set out ahead has a line on the day the teacher starts it. A note on the day it is used comes too late.
 
 Answers given away
 1. It is a hard fault only when the student can copy the answer to that same question: it was just said, or it is printed in the stem, the scene line or something the student holds.
 2. On a daily check with a new example, notes, a class model or a definition in view are a small point and never fail a read. On a unit or course check they are away unless the page says otherwise. Page and key say the same thing about what is away.
 3. Never edit a page that has passed because of points 1 and 2.
 29. Read the page in order with each question covered. The title, the teacher's worked example and the class talk just before a question must not say its answer. Model on a different case, and mark up only what the next question does not ask for.
+50. Ask first, then show. The review question comes before the card, gesture or cue that answers it, and nothing handed out before a prediction shows the result.
+46. Independent work uses a new case. The one the teacher just modeled or guided, with the same numbers, people or drawing, is an answer given away.
 31. A question sounds like a teacher talking to a student. No label pieces inside it ("Timeline. Correct the order. Credit.") and no wording from the standard. Say what to look at, what to do and what to write, in whole sentences. When a question has parts, letter them.
 38. Print student sheets, maps and diagrams unmarked. An answer printed on the sheet and "kept covered" is an answer given away. So is a frame, support or direction that names it.
 39. Partners who answer in turn get different cases when the answer is scored. A unit check uses a new case, not the practice again with the names changed.
@@ -54,4 +62,5 @@ Facts and people
 
 Files
 17. Before using a script from an earlier job, read what it writes. Your last message lists every file you changed, and any outside your job is named first.
+51. Search the files you saved for garbled marks (an a with a hat where a quotation mark should be) and mend them. They print.
 32. In sources.csv the rights cell starts with one of these, spelled this way: public domain, CC BY, CC0, ours, paraphrase only. The detail follows ("public domain in the US, published 1911"; "paraphrase only. Reference page, no text copied"). use is teach, exit, reserved, packet or background; a page only the teacher checks is background.

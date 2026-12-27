@@ -5,7 +5,7 @@ unit: 1.5
 version: draft
 credit: ours
 ---
-# Teacher reading for E11
+# E11 · Read-aloud script
 
 Read the entire [Misión](https://ecuarunari.net/quienes-somos/) directly from ECUARUNARI’s Quiénes Somos page or an authorized offline copy. Pause for the following oral rendering.
 

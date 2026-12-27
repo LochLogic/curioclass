@@ -7,7 +7,9 @@ credit: Curio Class
 ---
 # What could a ruler learn from a record?
 
-Add “What did Shang rulers record?” to the board. Read the catalog line instead of showing an object. Never assign the numbered entries to that object. Use paper strips only. Do not heat materials, imitate rituals or perform divination. Describe a belief as the court’s view. Ask what each entry actually records.
+Add “What did Shang rulers record?” to the board. Read the catalog line instead of showing an object. Never assign the numbered entries to that object. Use paper only for the casting steps. Do not heat materials, imitate rituals or perform divination. Describe a belief as the court’s view. Ask what each entry actually records.
+
+The father and grandfather in the entries had died. Shang kings believed ancestors could help or harm the living. Many people today honor ancestors in their own ways, so speak of this without ridicule and ask no one about home. If a student asks, say plainly that Shang ceremonies sometimes included killing people, often war captives. Show no pictures of this. These ancient kingdoms are not today’s states or people.
 
 Keep Two proposals, the updated chart, timeline and school account. Add questions about what continued and who learned. Give a fresh chart and equal century marks if needed. Compare formal study with learning at work without assuming every person had the same opportunities.
 
