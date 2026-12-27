@@ -159,10 +159,10 @@ from_day,to_day,what,where,minutes,error,note
 125,126,s09-P0,Warm-up,0,,Return the formative plot privately with the other papers.
 135,136,s10-X135,On your own,10,,Return privately at opening. Align zeros and check scale.
 136,137,s10-X136,On your own,10,,Return privately at opening. Trace both axis distances.
-137,138,s10-X137,On your own,10,,Return privately at opening. Check half steps and zero travel.
-138,139,s10-X138,On your own,10,,Return privately at opening. Check shared properties.
-139,140,s10-X139,On your own,10,,Return privately at opening. Test the first parallel pair.
-140,141,s10-X140,On your own,10,,Return privately at opening. Trace inheritance.
+137,138,s10-X137,On your own,6,,Return privately at opening for one minute with the half step. Give the group five more in On your own. Check half steps and zero travel.
+138,139,s10-X138,On your own,6,,"Return privately in the first minute of On your own, after multiplication. Give the group five more. Check shared properties."
+139,140,s10-X139,On your own,10,,Return privately at opening for five minutes. Give the group five more in On your own. Test the first parallel pair.
+140,141,s10-X140,On your own,10,,Return privately at opening for five minutes. Give the group five more in On your own. Trace inheritance.
 141,142,s10-X141,On your own,4,,"Return only after H1Q. Check corners and unequal adjacent lengths with W. For late H1Q, copy W onto the back of E141 and return the slip after collection in the first four supervised minutes after class on day 143. Keep the two five-minute E142 repairs separate, fourteen minutes total."
 142,143,s10-X142,On your own,10,,Return privately at opening. Allow five each for sides and parallels.
 143,144,s10-X143,On your own,5,,Return privately at opening. Align starting terms.
