@@ -152,3 +152,28 @@ from_day,to_day,what,where,minutes,error,note
 63,64,s05-R1,Warm-up,0,,Private return. Use for grouping on day 65.
 63,64,s05-R2,Warm-up,0,,Private return. Use for grouping on day 66.
 63,64,s04-X63,Warm-up,0,,Scan the revision in class. Return a private follow-up note with readiness in the opening folder.
+64,65,s05-X64,Warm-up,5,,Return privately. Use one contrast with readiness if needed. Continue five minutes in independent work.
+65,66,s05-X65,Warm-up,5,,Return privately. Use one contrast with readiness if needed. Continue five minutes in independent work.
+66,67,s05-X66,Warm-up,5,,Return privately. Use one contrast with readiness if needed. Continue five minutes in independent work.
+67,68,s05-X67,Warm-up,5,,Return privately. Use one contrast with readiness if needed. Continue five minutes in independent work.
+68,69,s05-X68,Warm-up,5,,"Written questions on dated locations, possible route, limits and both effects. Keep map through day 72."
+69,70,s05-X69,Warm-up,5,,Return privately. Use one contrast with readiness if needed. Continue five minutes in independent work.
+70,71,s05-X70,Warm-up,5,,Return privately. Use one contrast with readiness if needed. Continue five minutes in independent work.
+71,72,s05-P71f s05-P71,Warm-up,0,,Check during work. Return field strip privately with E71.
+71,72,s05-X71,Warm-up,5,,Read written comments on both products privately.
+72,74,s05-X72,Groups,0,,Include in shared return. Hold through day 73.
+73,74,s05-A1 s05-A1a s05-A1b s05-A2 s05-A3 s05-A4 s05-A5 s05-A6 s05-A2m s05-A4m,Groups,5,,Return privately with held ticket and revised products. Mark one priority.
+74,75,s06-R1 s06-R2,Warm-up,0,,Preplace privately. Guide day 75. Repair on days 76 and 81.
+72,74,s05-P72c s05-P72,Groups,0,,Include in shared return. Hold through day 73.
+74,75,s05-X74 s05-P74,Warm-up,0,,Scan in class. Students keep work. Preplace private follow-up with readiness.
+64,65,s05-P64,Warm-up,0,,Check in class. Return private cue with ticket.
+65,66,s05-P65,Warm-up,0,,Check in class. Return private cue with ticket.
+66,67,s05-P66,Warm-up,0,,Check in class. Return private cue with ticket.
+67,68,s05-P67,Warm-up,0,,Check in class. Return private cue with ticket.
+68,69,s05-P68,Warm-up,0,,Check in class. Return private cue with ticket.
+69,70,s05-P69,Warm-up,0,,Check in class. Return private cue with ticket.
+70,71,s05-P70,Warm-up,0,,Check in class. Return private cue with ticket.
+68,72,s05-X68,Together,5,,Revise map independently from written day 69 comments.
+71,72,s05-X71,On your own,5,,Revise market response independently after written comments.
+68,73,s05-X68,Clean-up,0,,Transfer the revised components once.
+71,73,s05-X71,Clean-up,0,,Transfer the revised components once.
