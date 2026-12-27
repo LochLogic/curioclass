@@ -59,7 +59,7 @@ Accept either program with a reason supported by the figures. Stopping at enroll
 
 **7.** Loom earns 5 × 4 + 2 × 2 = 20 + 4 = 24. Press earns 3 × 4 + 5 × 2 = 12 + 10 = 22. Look for both weighted products per row and both totals. Adding ratings alone (error P) would put Press first.
 
-**8.** Either method can earn credit. Require a comparison tied to this decision. For instance, “The table suits Nori because 24 versus 22 shows how much coaching offsets the schedule disadvantage. My steps described that trade-off without measuring it.” Or “The steps suit Nori because they include a check on attendance. The totals alone cannot show whether the schedule works.” A single method without the other working (error L) gives no basis for comparison. Carry through an earlier arithmetic slip without charging it twice.
+**8.** Either method can earn credit. Require a comparison tied to this decision. For instance, “The table suits Nori because 24 versus 22 shows how much coaching offsets the schedule disadvantage. My steps described that trade-off without measuring it.” Or “The steps suit Nori because they include a later check on coaching sessions. The totals alone cannot show whether the coaching happens as rated.” A single method without the other working (error L) gives no basis for comparison. Carry through an earlier arithmetic slip without charging it twice.
 
 <div style="break-before:page"></div>
 
