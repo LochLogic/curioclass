@@ -1,0 +1,11 @@
+---
+piece: blank
+course: math-grade-5
+unit: 10.4
+version: draft, not yet taught
+credit: ours
+teacher_note: Give only with the matching slip.
+---
+# Rectangle grid
+
+<div style="font-size:14pt;line-height:1.15">Name ______________________<svg xmlns="http://www.w3.org/2000/svg" width="466" height="474" viewBox="0 0 466 474" style="display:block;max-width:100%;height:auto"><line x1="46" y1="38" x2="46" y2="422" stroke="#999" stroke-width="1"/><line x1="78" y1="38" x2="78" y2="422" stroke="#999" stroke-width="1"/><line x1="110" y1="38" x2="110" y2="422" stroke="#999" stroke-width="1"/><line x1="142" y1="38" x2="142" y2="422" stroke="#999" stroke-width="1"/><line x1="174" y1="38" x2="174" y2="422" stroke="#999" stroke-width="1"/><line x1="206" y1="38" x2="206" y2="422" stroke="#999" stroke-width="1"/><line x1="238" y1="38" x2="238" y2="422" stroke="#999" stroke-width="1"/><line x1="270" y1="38" x2="270" y2="422" stroke="#999" stroke-width="1"/><line x1="302" y1="38" x2="302" y2="422" stroke="#999" stroke-width="1"/><line x1="334" y1="38" x2="334" y2="422" stroke="#999" stroke-width="1"/><line x1="366" y1="38" x2="366" y2="422" stroke="#999" stroke-width="1"/><line x1="398" y1="38" x2="398" y2="422" stroke="#999" stroke-width="1"/><line x1="430" y1="38" x2="430" y2="422" stroke="#999" stroke-width="1"/><line x1="46" y1="422" x2="430" y2="422" stroke="#999" stroke-width="1"/><line x1="46" y1="390" x2="430" y2="390" stroke="#999" stroke-width="1"/><line x1="46" y1="358" x2="430" y2="358" stroke="#999" stroke-width="1"/><line x1="46" y1="326" x2="430" y2="326" stroke="#999" stroke-width="1"/><line x1="46" y1="294" x2="430" y2="294" stroke="#999" stroke-width="1"/><line x1="46" y1="262" x2="430" y2="262" stroke="#999" stroke-width="1"/><line x1="46" y1="230" x2="430" y2="230" stroke="#999" stroke-width="1"/><line x1="46" y1="198" x2="430" y2="198" stroke="#999" stroke-width="1"/><line x1="46" y1="166" x2="430" y2="166" stroke="#999" stroke-width="1"/><line x1="46" y1="134" x2="430" y2="134" stroke="#999" stroke-width="1"/><line x1="46" y1="102" x2="430" y2="102" stroke="#999" stroke-width="1"/><line x1="46" y1="70" x2="430" y2="70" stroke="#999" stroke-width="1"/><line x1="46" y1="38" x2="430" y2="38" stroke="#999" stroke-width="1"/></svg><div style="height:1in;border:1px solid #888"></div></div>
