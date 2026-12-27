@@ -1,0 +1,24 @@
+diff --git a/courses/civics-government-and-civic-life/u01-1/notes.md b/courses/civics-government-and-civic-life/u01-1/notes.md
+index 0c19f7fce4..54b5237af5 100644
+--- a/courses/civics-government-and-civic-life/u01-1/notes.md
++++ b/courses/civics-government-and-civic-life/u01-1/notes.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: story
++audience: teacher
+ course: civics-government-and-civic-life
+ unit: 1.1
+ version: draft
+diff --git a/courses/civics-government-and-civic-life/u01-5/needs.md b/courses/civics-government-and-civic-life/u01-5/needs.md
+index e148d05459..629ed237a0 100644
+--- a/courses/civics-government-and-civic-life/u01-5/needs.md
++++ b/courses/civics-government-and-civic-life/u01-5/needs.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: story
++audience: teacher
+ course: civics-government-and-civic-life
+ unit: 1.5
+ version: draft
+warning: in the working copy of 'courses/civics-government-and-civic-life/u01-1/notes.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/civics-government-and-civic-life/u01-5/needs.md', LF will be replaced by CRLF the next time Git touches it
