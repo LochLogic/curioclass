@@ -1,0 +1,34 @@
+STATUS: FAIL  
+Line: section statistics 1.3
+
+Read the complete section plan, all eleven non-day pieces, Unit 1, the relevant course rules, standards, ledger rows and assessment materials. The progression from observed rank through standardized distance to model area is coherent. The numerical records and normal table check out internally. Two faults prevent forwarding the section for final read. Day 14 releases pairs before checking individual understanding, and the assessment materials omit response spaces the plan expressly requires.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/statistics/u01-3.md:234 | FIRM | engine | ENGINES.md:53 requires the individual show before release to pairs or independent work. The plan starts six minutes of paired replotting before the overlay comparison and board check. The day follows that order. | Start Together with three minutes of individual peak prediction, board inspection and correction using the first overlay. Then use six minutes for paired replotting, three more for overlay comparison and three for polygons. Keep the total at 15 minutes and the overlay work at six. |
+| courses/statistics/u01-3/grids.md:36-85 | FIRM | lost | The section plan at lines 19 and 274 requires the assessment sublabels and compact comparison cells. The grids supply the summary row, deviation column, stem grid and scales, but no comparison cells. The student page uses only consecutive numbers 1 through 24. The generated student HTML confirms that the sublabels do not appear. | Add a compact P/Q comparison grid with shape, center, spread, unusual times and justified summary choices. Print the existing item `n` labels, 1a.1 through 3d.4, beside the corresponding prompts and response areas. Keep every scored prompt once. |
+| courses/statistics/u01-3/repairs.md:16 | SOFT | content | The two rates in the worked pooling repair are both 20%. Averaging their percentages gives the same result as combining counts, so the example cannot expose error C. | Use 1 of 5 and 9 of 15. Show 10 of 20, or 50%, against the mistaken equal-weight average of 40%. |
+| docs/courses/statistics/u01-3.md:293 | SOFT | handoff | The instruction to choose the first missed step does not explain how to choose a variant for an unlettered miss, such as a wrong signed z-score in 3a.2. The student still has a revision slot and a retry for that code. | Give a routing example for an unlettered miss. Correct that step on the returned paper, supply a worked example using different numbers, and assign the nearest available retry for the code. |
+| courses/statistics/u01-3/opener.md:10-20 | SOFT | other | LESSON-DAY.md:32-34 calls for the adult explanation, error register and supply list in the opener. The opener gives useful logistics but leaves the main mathematical distinctions and H through L largely to the individual days. | Add a short explanation of observed rank versus modeled area, positive spread versus normal fit, the five error cues and a consolidated list of reusable materials. |
+
+**Counts:** 2 FIRM, 3 SOFT.
+
+**Data fixes for the lead:** None required for these findings. The existing assessment item `n` values already supply the missing labels. Preserve the day 17 Exit box rows as `check=practice`, as specified in data/plans/README.md:30-32.
+
+**For the layer above:** None. The unit supplies the necessary outcomes, assessment cases, repair models and minutes.
+
+**For the layers below:** Apply the day 14 change to d014.md:40-42 and the assessment printing change to d016.md:20,89-145. Additional day findings follow in the days report.
+
+**Checked / not checked:**
+
+- Both verbose dayshape reports returned zero off-engine plans and days. The statistics frame check returned zero failures. The requested lesson check stopped because the sandbox has no writable temporary directory. A text-only rerun was still running at reporting time. Direct checks of all nineteen scoped files, including the additional day and piece checks, returned no FAILs.
+- Checked the nine assessment parts, all six daily exits, twelve retry variants, error register, handbacks, supply records and relevant source placements. Checked the SVG coordinates and frequency labels for factual agreement.
+- Recomputed both station means and population deviations, all 350 normal-table entries, the 120 selected lap frequencies and the 299 supplied waiting-time frequencies. The three shifted wait counts are 86, 71 and 125.
+- Verified the station readings against the [Central Park January 2023 calendar](https://mesonet.agron.iastate.edu/sites/hist.phtml?month=1&network=NYCLIMATE&station=NYTNYC&year=2023), [second station file](https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00023174.dly) and [station format definition](https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt). The [first station file](https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly) was inaccessible through the web tool.
+- Verified the lap selection against [Statistics Appendix C](https://openstax.org/books/statistics/pages/c-data-sets) and the direction, dates and sample size of the waits against the [geyser data definition](https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/geyser.html). The [waiting-time CSV](https://vincentarelbundock.github.io/Rdatasets/csv/MASS/geyser.csv) was inaccessible, so its individual observations remain independently unverified.
+- The [2020 catalog record](https://nru.oer4pacific.org/id/eprint/177/) supports the edition and attribution. Preserve the existing browser checks for the [archived textbook](https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/Statistics-WEB.pdf) and [Progressions](https://mathematicalmusings.org/wp-content/uploads/2023/05/Progressions.pdf). No alternate fetch of those refused pages was attempted.
+- The plan identifies its error forecasts as from memory. No external fact in this verdict relies solely on memory. Print pagination and classroom performance were not tested.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:statistics:1.3": {"courses/statistics/u01-3/bands.md": "59cc825aeb59112a", "courses/statistics/u01-3/beads.md": "22a6325e16588dd4", "courses/statistics/u01-3/cases.md": "1021e6b283dd0459", "courses/statistics/u01-3/grids.md": "ca3efac42730c633", "courses/statistics/u01-3/normal.md": "8a51157f23d40e0f", "courses/statistics/u01-3/observations.md": "4369027efaaf0792", "courses/statistics/u01-3/opener.md": "444801d16e3a9cc8", "courses/statistics/u01-3/overlay.md": "88bd11525c8fc542", "courses/statistics/u01-3/repairs.md": "51a22fb6f8a4c260", "courses/statistics/u01-3/scanner.md": "7ced4b0f7f8c299e", "courses/statistics/u01-3/steps.md": "d15adcef2f3f62f0", "docs/courses/statistics/u01-3.md": "2cd979c47e14e113"}} -->
