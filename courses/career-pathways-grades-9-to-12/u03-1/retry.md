@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 3.1
 stretch: 3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -23,7 +23,7 @@ E. A search counts jobs below a 25% benchmark. Two shares are 25% and 19%. Which
 
 F. A random draw offers a lab visit. What can the learner still decide?
 
-G. A quiet lab made it easier to focus. Why might a learner choose that lab after a tour?
+G. On a print-shop visit, Lee spotted three errors on a proof and asked to check another. Lee later added proofreading to the shortlist. How could the visit explain that choice?
 
 H. Requests for printed maps disappear as calls for spoken directions grow. Which task deserves more staffing?
 
