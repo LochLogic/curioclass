@@ -28,7 +28,7 @@ For D revisit shared instructions on day 15. For A hide the reading on day 16. F
 
 ## Supplies for the section
 
-Copy outlines, probes, cutaways, the log, strips and folded runs. Keep each exit record sealed until its slip.
+Display the student pages and shared records or use the board. Use existing folded runs and cards again. Students sketch in notebooks and use loose paper for the observation strip and private half slips. Keep each exit record and question covered until the exit. Show them privately for an owed slip.
 
 ## A room with nothing
 

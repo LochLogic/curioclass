@@ -8,7 +8,7 @@ credit: ours
 
 # Two versions of a protein
 
-Published comparison from California State University, Sacramento, Protein folding activity, page 6.
+Rutgers University, Heredity at the Molecular Level, section 1.4, page 19.
 
 | Version | Coding DNA block | Unit at position six of the mature chain |
 |---|---|---|
