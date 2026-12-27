@@ -30,7 +30,7 @@ from_day,to_day,what,where,minutes,error,note
 15,16,s01-A1 s01-A2 s01-A3 s01-A4 s01-A5,Groups,5,,Return one integrated record privately. Group by priority cue before independent revision.
 27,28,s01-A6 s01-A7 s01-A8 s01-A9 s01-A10,preparation,5,,Return one integrated record privately. Written paired repair before revision.
 28,29,s01-A11 s01-A12 s01-A13 s01-A14 s01-A15 s01-A16 s01-A17 s01-A18 s01-A19,discussion,5,,Return one integrated record privately. Silent pairs during waiting time.
-29,30,s01-A20 s01-A21 s01-A22 s01-A23 s01-A24 s01-A25,own,3,,Finish the five-minute day 29 return alone after two minutes of written exchanges in Groups. Act on the private cue.
+29,30,s01-A20 s01-A21 s01-A22 s01-A23 s01-A24 s01-A25,own,5,,Return privately. Five solo minutes on yesterday’s cue at the start of On your own. A second need takes the last two.
 30,31,s01-A26 s01-A27 s01-A28,warm-up,5,,Return one integrated record privately. One priority repair and unmarked retrieval observations.
 17,18,s01-X17,warm-up,5,D,Private return. Repair one priority in the group or with an individual cue. D
 17,18,Small group for day 17,own,5,,Guide the smaller setting group during practice. Protect twenty minutes alone counting reading. D
@@ -48,7 +48,7 @@ from_day,to_day,what,where,minutes,error,note
 23,24,Small group for day 23,own,5,,"Use for a smaller group or a second need during independent work. I, J"
 24,25,s01-X24,warm-up,5,K,Private return. Repair one priority in the group or with an individual cue. K
 24,25,Small group for day 24,own,5,,Use for a smaller group or a second need during independent work. K
-25,26,s01-X25,warm-up,5,L,Private return. Repair one priority in the group or with an individual cue. L
+25,26,s01-X25,warm-up,4,L,Private return. Reread and edit for one reader need in four minutes. Use the individual cue. L
 25,26,Small group for day 25,own,5,,Use for a smaller group or a second need during independent work. L
 26,28,s01-X26,preparation,5,N,"Private return. Repair one priority in the group or with an individual cue. N, O, Y"
 20,21,Literary analysis,warm-up,0,,"Return the marked extract with the federal slip in the same repair. Keep the submission unchanged. F, V"
@@ -57,7 +57,6 @@ from_day,to_day,what,where,minutes,error,note
 26,28,Edited episode and notes,revision,10,,Revise from written feedback before submitting the episode and trail.
 12,13,Third group for day 12,own,5,U,"Separate five minutes after the second group if needed. Take the remaining W, X or U repair."
 30,31,s01-P30-2 s01-P30-3,warm-up,0,,Return the two unmarked products with the six observations inside the five-minute assessment return. Use one priority cue.
-29,30,s01-A20 s01-A21 s01-A22 s01-A23 s01-A24 s01-A25,extra comparison,2,,Start the five-minute day 29 repair in Groups with two one-minute written exchanges. Keep these on both schedules. Three minutes follow in On your own.
 31,32,s02-X31,warm-up,5,A,Private return and one common repair. A AA
 31,32,Small group from day 31,own,5,AA,Only for a smaller or separate priority. Each reader takes one route. A AA
 32,33,s02-X32,warm-up,5,A,Private return and one common repair. A B
