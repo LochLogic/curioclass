@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 3.1
 stretch: 3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -11,7 +11,7 @@ credit: ours
 
 Curio Class, invented for practice.
 
-Mark the starting whole in each new record. Use one round at a time.
+Draw a bar for the starting count. Write the signed change over that starting count as a fraction. Use one row at a time.
 
 1. 80 to 90 ______
 
