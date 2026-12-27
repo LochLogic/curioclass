@@ -18,7 +18,7 @@ teacher_note: Teacher only. Cover all but the current account. Use the robin mod
 
 **X288** Indicate the two spaces. Read “When the nestling opens wide, the big robin brings a bite.” “What does “when” join here?” 
 
-**X289** Name the bank swallow and nest tunnel. Read twice. “A young bank swallow calls from inside its nest tunnel. Its parent comes into the tunnel and feeds it. Both birds have beaks.” “Make your own report for our book.” Pause separately. “Name the topic.” “Show the visit.” “Show a likeness.”
+**X289** Name the bank swallow and nest tunnel. Read twice. “A young bank swallow calls from inside its nest tunnel. Its parent comes into the tunnel and feeds it.” “Make your own report for our book.” Pause separately. “Name the topic.” “Show the visit.” “Show a likeness.”
 
 **X292** Read “Food comes again. This time a little bank swallow calls from the back. The adult carries a bite all the way in to the caller.” Let children point to the caller. Hide the view. “Give your partner the news from this visit.” 
 

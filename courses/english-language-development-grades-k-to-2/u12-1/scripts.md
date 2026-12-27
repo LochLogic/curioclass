@@ -24,7 +24,7 @@ body.student { font-size: 11pt; line-height: 1.32; }
 
 Keep other children out of earshot. Never repeat a match or visit. In ordinary periods ten listen on 292 and twenty on 293. On 293 give the first ten drawing directions at setup. They draw while the others listen. Reread once on 294 as everyone finishes.
 
-**I1a** Read twice. “A parent canary comes back to the nest. A chick stretches up, opens its beak and calls for food. Its open beak and call are signals that it is hungry. The parent bends down and feeds the chick. This can happen again when a chick is hungry. Both canaries have beaks. In this pair the chick is smaller than the parent.” Read the marks from left to right. Circle, The chick’s size. Square, How the parent canary feeds the chick. Triangle, A canary’s beak. “Which heading fits the whole report?” 
+**I1a** Read twice. “A parent canary comes back to the nest. A chick stretches up, opens its beak and calls for food. Its open beak and call are signals that it is hungry. The parent bends down and feeds the chick. This can happen again when a chick is hungry.” Read the marks from left to right. Circle, The chick’s call. Square, How the parent canary feeds the chick. Triangle, A canary’s beak. “Which heading fits the whole report?” 
 
 **I1b** Cover the heading marks. Read across each row. Parent covers a chick. Chick stretches and calls. Chick opens its wings with beak closed. Parent feeds a chick. “Join the chick’s signal to what the adult does next.” Collect the listening sheet.
 
