@@ -11,4 +11,4 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-The town gives access to occupied buildings priority. A washed path cuts off a workshop. A cracked plaza still has open entrances.
+The town gives access to occupied buildings priority. A washed path cuts off an occupied workshop. A cracked plaza still has open entrances.

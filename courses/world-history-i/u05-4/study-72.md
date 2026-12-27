@@ -7,13 +7,13 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 ---
 # Who carried knowledge forward?
 
-Private revision strip, invented. A carrier raises freight charges. A neighbor wants to plant early while others schedule ditch cleaning. Whose choices narrow?
+Private revision strip, invented. A carrier raises freight charges. A neighbor wants to plant early while others schedule ditch cleaning. Whose timing could change?
 
-Preface means an author’s introduction. Al-Khwarizmi names uses for calculation, including “inheritance, legacies, partition, law-suits, and trade” (Rosen translation, 1831, pages 2 to 3). Legacies are gifts left at death. Partition means division.
+Preface means an author’s introduction. Al-Khwarizmi wrote in ninth-century Baghdad. He names uses for calculation, including “inheritance, legacies, partition, law-suits, and trade” (Rosen translation, 1831, pages 2 to 3). Legacies are gifts left at death. Partition means division.
 
-Hogendijk lists Arabic algebra manuscripts and Robert of Chester’s medieval Latin translation. Rosen translated the work centuries later.
+Hogendijk lists Arabic algebra manuscripts and Robert of Chester’s twelfth-century Latin translation of the part on equations. Rosen translated the work centuries later.
 
-Benedict’s Rule, chapter 48, Henderson translation. The rule assigns reading “at fixed times.” A rule prescribes conduct.
+Benedict’s sixth-century Rule, chapter 48, Henderson translation, 1910. The rule assigns reading “at fixed times.” A rule prescribes conduct.
 
 Bologna’s institutional history describes students gathering to study law from the late eleventh century and developing associations.
 

@@ -4,7 +4,7 @@ course: science-grade-8
 unit: 6.5
 version: draft
 credit: ours
-teacher_note: Open only with the separate X156 slip.
+teacher_note: Copy above the X156 slip as one page. Open only for the ticket. Collect the page whole.
 ---
 # Four species sheet
 

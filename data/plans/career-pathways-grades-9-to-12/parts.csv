@@ -291,3 +291,21 @@ CD4.A5,a,choose,Choose and explain a place,3,3.1
 CD4.R5,a,weigh,Weigh a choice,3,3.1
 CD2.A7,a,find,Find an option closed,3,3.1
 CD2.R7,a,plan,Plan a check,3,3.1
+CD3.R2,a,judge,"Judge support from job, training, hiring and economic facts together",4,4.1
+CD2.R4,a,evaluate,Evaluate the reach of your search for three routes to one job,4,4.1
+ALL2.A5,a,show,Show a step you took toward a route with its dated trace attached,4,4.1
+ALL2.R5,a,weigh,Weigh two routes against your goal using dated total time and published cost for each,4,4.1
+ALL1.A1,a,connect,Connect a required school result to the credential through a specific school action,4,4.1
+ALL1.R1,a,judge,Judge progress against the unit 1 target with evidence from the course record,4,4.1
+ALL2.R4,a,judge,Judge readiness for the next step from the evidence or gap for every requirement,4,4.1
+CD2.R9,a,judge,Judge how well your plan handles a gain and a sacrifice against your priority,4,4.1
+ALL2.A6,a,defend,Defend a named program by linking its learning to the job and first credential,4,4.1
+ALL2.R6,a,judge,Judge how the program prepares you for changing work using a dated outlook figure with its area and a course feature,4,4.1
+CD3.R1,a,replace,Replace a stale claim with a fair reading of a current figure,4,4.1
+CD1.R5,a,judge,Judge how well the plan has kept up since its first entry with both a changed interest and a dated labor outlook figure,4,4.1
+CD1.R2,a,show,Show every affected original line beside its replacement and the reason for changing it,4,4.1
+CD1.R1,a,judge,Judge which planning steps moved you forward,4,4.1
+CD2.R1,a,weigh,Weigh one strength and one limit of how you chose the cluster and job,4,4.1
+CTE.Career Ready Practices.5,a,defend,Defend a decision with a sourced table of two jobs across studied clusters and a fair chart,4,4.1
+CTE.Career Ready Practices.6,a,defend,Defend a workable fallback for a setback with a transferable skill visible in past work,4,4.1
+CTE.Career Ready Practices.10,a,justify,Justify a revised path through the first credential,4,4.1

@@ -24,7 +24,7 @@ Mark each component 0 or 1 once. Use the revised map and market prediction only 
 
 **A3**  [ ] Niger production   [ ] Song production   [ ] European plow and rotation   [ ] qualified crop route   [ ] irrigation labor and management
 
-**A4**  [ ] prepare   [ ] spin   [ ] weave   [ ] print   [ ] dye   [ ] skilled labor   [ ] African appeal   [ ] European appeal   [ ] timing and scale   [ ] object limit
+**A4**  [ ] prepare   [ ] spin   [ ] weave   [ ] print   [ ] dye   [ ] how the operations made cloth merchants could sell   [ ] African appeal   [ ] European preference explained through a skilled operation   [ ] timing and scale   [ ] object limit
 
 **A5**  [ ] S1 persistence   [ ] S1 change   [ ] S2 persistence   [ ] S2 change   [ ] dates   [ ] attribution   [ ] limits
 
@@ -34,4 +34,4 @@ Mark each component 0 or 1 once. Use the revised map and market prediction only 
 
 **A4m**  [ ] conditional price and output   [ ] supply   [ ] costs
 
-Priority letter ____   Supporting detail __________   Next move __________
+Priority letters ____ ____ ____   Supporting detail __________   Next move __________
