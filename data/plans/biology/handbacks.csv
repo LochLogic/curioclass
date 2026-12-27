@@ -43,7 +43,7 @@ from_day,to_day,what,where,minutes,error,note
 21,22,stem draft pair,Teach,5,,Read both written cues before revision. Keep both versions unscored.
 15,16,observation strip,Warm-up,1,,Revisit a frame and one mark.
 26,27,s03-X26,Warm-up,1,,Return privately in one folder.
-27,28,s03-X27,Warm-up,1,,Return privately in one folder.
+27,28,s03-X27,Warm-up,1,,Return privately in one folder. Complete a log that left out a matched condition during the first five minutes of On your own.
 28,29,s03-X28,Warm-up,1,,Return privately in one folder.
 29,30,s03-X29,Warm-up,1,,Return privately in one folder.
 30,31,s03-X30,Warm-up,1,,Return privately in one folder.
@@ -59,10 +59,9 @@ from_day,to_day,what,where,minutes,error,note
 39,40,s03-P39-1,Exit,5,,Written feedback and correction. Score both versions together on day 41.
 39,40,s03-X39,Launch,1,,Hand out with P32 at entry. Review the tracer limit in Launch.
 40,43,s03-X40,Groups,1,,Return privately in one folder.
-41,43,s03-E1,Groups,1,,Return privately in one folder.
-41,43,s03-E2,Groups,1,,Return privately in one folder.
-42,43,s03-E3,Groups,1,,Return privately in one folder.
-42,43,s03-E4,Groups,1,,Return privately in one folder.
+41,43,s03-E1 s03-E2,Groups,1,,Return privately in one folder.
+42,43,s03-E3 s03-E4,Groups,2,,Return privately in one folder.
 37,39,Pond models,Teach,2,,Read written feedback before day 40 revision.
 38,39,Pond explanations,Teach,3,,Keep the first versions.
 40,43,Corrected procedure and translation,model,1,,Return with the portfolio. Identify the procedure or translation contrast in model repairs.
+43,43,s03-X43h s03-X43e s03-X43m s03-X43l s03-X43a s03-X43c s03-X43b s03-X43f s03-X43g s03-X43d s03-X43i s03-X43j s03-X43k,Exit ticket,5,,One assigned strip each. Return in place during the private scan and separate corrections.

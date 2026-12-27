@@ -141,7 +141,7 @@ s03-X13,"Wave, then clap.",,,A,Follow only the no path.
 s03-X14,I erased the whole repeated action. I expected one move but stayed at the start.,,,B,"Check one effective edit, prediction before testing and comparison with the actual run. One pass also works. Accept a different prediction honestly compared."
 s03-X15,I left out the tap block. Nothing started.,,,G,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device. Require a fresh start and individual fix and retest, or a translated card and its successful result."
 s03-X15,The runs matched but my comment said only Author P7.,,,H,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device. Require a fresh start and individual fix and retest, or a translated card and its successful result."
-s03-X16,They asked for slower travel on ice. We changed the start sound and heard it.,,,F,Check each outgoing form for kind specific advice grounded in the reviewed run. Match the saved edit to received advice and the individual test to that edit.
+s03-X16,They asked for slower travel on ice. We changed the start sound and heard it.,,,F,Match the saved edit to the chosen suggestion and the test to that edit.
 s03-X17,It shows an arrow.,,,D,Require lost direction. Naming the remaining sound is optional.
 s03-X18,"stars holds earned stars. Line 2 adds two. I got 6, 2, 2.",,,E,"Check label, meaning, update and three values. Accept the trace as evidence of change."
 s03-X19,Boots for sun. Keep sunny. Sun gets boots and rain gets a hat.,,,C,"Identify first error, replace the test and trace both results against the proposed question."
@@ -167,3 +167,55 @@ s03-P4,gem and gems share one box.,,,K,"Check exact name, meaning, gain, row, va
 s03-P5,Keep wide as the left test.,,,C,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action.
 s03-P5,Remove the stamp block.,,,B,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action.
 s03-P5,Send a wide crate both ways.,,,A,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action.
+s03-P13-1,One blink.,,,x,Count one blink per trip through the repeat.
+s03-P13-2,The player steps onto the cone.,,,x,Check the occupied square before each move. The cone blocks entry.
+s03-P13-3,Turn and move on the first pass.,,,A,Choose just one action each time through the pocket.
+s03-P13-4,I tested the square ahead and turned.,,,C,Restore the original question about the square underfoot.
+s03-P13-5,Both stop after two.,,,x,Check which instruction ends the repeat.
+s03-P14-1,Go in and wait.,,,A,Match the action to the one true answer.
+s03-P14-2,Turn twice at the cone.,,,x,Look ahead again in the new direction.
+s03-P14-3,Only the first pass at the cone.,,,x,Follow the changed move only on the no path.
+s03-P14-4,I erased Move so the clear lane needed no passes.,,,B,Keep the move and shorten the count. Restore both passes before changing the question.
+s03-P14-5,Both start by moving.,,,x,Compare the first test after facing up.
+s03-P15-1,Go in and wait at the open gate.,,,A,Read the question on the actual card and check the chosen path.
+s03-P15-2,Start with Move.,,,G,Nothing should move before the matching event.
+s03-P15-3,I dropped the repeated move to shorten the run.,,,B,"Check the actual card, its count and the action inside."
+s03-P15-4,I pointed to the credit line for the first move.,,,x,Link the action to an executed block.
+s03-P16-1,The click draws the flag by itself.,,,x,Trace the instruction from input to output.
+s03-P16-2,Change the picture.,,,F,Compare the waiting times against the request.
+s03-P16-3,I checked only one start and marked both as matches.,,,x,Use the two actual runs.
+s03-P16-4,The first comment has only the author.,,,H,Check the trigger and both codes on the personal strip.
+s03-P16-5,Please change something.,,,x,Ground the suggestion in what the reviewer saw.
+s03-P16-6,I tested a path that skips the change.,,,x,Use the condition for the affected path.
+s03-P17-1,I made a game.,,,x,Accept two actual steps in order.
+s03-P17-2,It opens.,,,D,Connect opening to the route out.
+s03-P17-3,The brush paints in the air.,,,x,Watch for contact during the sideways move.
+s03-P17-4,I changed the picture and kept one beat.,,,F,Match the requested time to the longer pause.
+s03-P17-5,The second move leaves a gap without Lift.,,,x,Check the brush height at the next move.
+s03-P17-6,The tap put paint on the paper.,,,x,Distinguish the event from the first contact.
+s03-P18-1,The diamond changed too.,,,x,Compare each row before and after the click.
+s03-P18-2,One goes in.,,,E,Add one to the old nine.
+s03-P18-3,Use the same cup for both labels.,,,K,Read the complete name on each cup.
+s03-P18-4,One and one.,,,E,Start with eight and add one on each pass.
+s03-P18-5,Open opens the roof.,,,D,Follow the balloon beyond the roof.
+s03-P18-6,"First run 3, 5, 5, 1.",,,E,Carry the previous value through the pause and add to it on a gain.
+s03-P18-7,"First run 3, 4, 4, 1.",,,E,Change only the first gain and keep the position of each pause.
+s03-P19-1,Remove the drawing action.,,,B,Use one side per pass.
+s03-P19-2,The first read is wrong.,,,x,Separate reading the tile from giving the point.
+s03-P19-3,Keep testing smooth.,,,C,Carry each value through Read and Test. Change it only on Add.
+s03-P19-4,Replace eight with three.,,,E,Combine the old amount and the gain.
+s03-P19-5,"One, two, two.",,,C,Add only on rough tiles.
+s03-P19-6,Pour before lifting the lid.,,,I,Put setup before use.
+s03-P19-7,Keep Go as the trigger.,,,J,Reset before each signal.
+s03-P19-8,Remove Dip.,,,B,Keep the action and reduce the count by one.
+s03-P19-9,Test for smooth and add one there.,,,C,Check both answers against the target.
+s03-P21-1,I marked Drop in toy because it comes last.,,,x,Compare the work or run with the requirement from the start. Mark the first difference. On the H strip the missing builder credit comes first.
+s03-P21-2,Wait for the horn.,,,J,Test both signals separately from rest and check credit.
+s03-P21-3,Keep the square test.,,,C,Cover the unused action and count all six moves.
+s03-P21-4,Put six in pin.,,,K,Follow what remains visible and read the entire label.
+s03-P21-5,I changed the start sound.,,,F,Count squares from the start to the door.
+s03-P21-6,Repeat the original start only.,,,x,Compare a different input or signal with the plan.
+s03-P17-7,The stroke grows longer with the brush lifted.,,,x,Follow the brush height through the extra move.
+s03-P21-2,I left out the start block.,,,G,Add the missing click event and test both signals from rest.
+s03-P21-2,I kept just Author V4.,,,H,Restore Build T9 beside the author code and retest.
+s03-P21-2,I dropped the toy before opening the drawer.,,,I,Open the drawer before dropping in the toy and retest from rest.

@@ -12,6 +12,6 @@ Keep these same selections for the clean inserts. Madison runs from “To” to 
 
 **s02-X26.** Signals could deliver the report faster than physical transport. Local printing and distribution continued.
 
-**s02-X27.** Did this subscriber welcome the voices the editor hoped to include? One letter cannot establish general support. Accept any question using both and a valid limit.
+**s02-X27.** a. Did this subscriber welcome the voices the editor hoped to include? b. The claim that most readers agreed with the policy would still need evidence. One letter cannot establish it. Accept any question using both records and any unproved claim about readers.
 
 **s02-X28.** The appeal invites more people into reporting. A copy shows circulation without an independent statement of agreement.
