@@ -209,9 +209,9 @@ s03-E5b,Surface under roots,,,I,Mark this step only. Accept equivalent evidence.
 s03-E5c,I like roots.,,,J,Mark this step only. Accept equivalent evidence.
 s03-E5d,Ren Cole alone,,,K,Mark this step only. Accept equivalent evidence.
 s03-X20a,Secondary,,,A,Mark this step only. Accept equivalent evidence.
-s03-X20b,Lou King,,,B,Mark this step only. Accept equivalent evidence.
+s03-X20b,Lou King,,,B,"Lou received the letter. Follow the signature to the letter writer, Tess Lee."
 s03-X20c,Sell tickets,,,C,Mark this step only. Accept equivalent evidence.
-s03-X20d,Tess again,,,D,Mark this step only. Accept equivalent evidence.
+s03-X20d,Tess again,,,D,Tess made the first report. Moe heard the tapping independently.
 s03-X20e,I heard rain tap the round skylight.,,,E,Mark this step only. Accept equivalent evidence.
 s03-X20f,Above the skylight,,,F,Mark this step only. Accept equivalent evidence.
 s03-X20g,The cloth guide looks pretty.,,,G,Mark this step only. Accept equivalent evidence.
@@ -238,6 +238,7 @@ s03-P18-1,Play drum.,,,x,Use the answering clue in the practice case.
 s03-P18-2,Drum music.,,,x,Use the answering clue in the practice case.
 s03-P20-1,Only Curio Class.,,,K,Use the answering clue in the practice case.
 s03-P20-2,The drawing helps because it looks nice.,,,G,Use the answering clue in the practice case.
-s03-X20l,At the same show.,,,L,Find the words that name the place.
+s03-X20l,At the same show.,,,L,This identifies the event. Find the words naming the surface where the tapping sounded.
 s03-P20-3,I drew both views from Eli’s log.,,,D,Compare evidence from both makers.
 s03-P20-4,There.,,,L,Find the words that name the place.
+s03-P16-7,Both books describe the painted turtle.,,,,Check each book’s turtle name against the museum labels.
