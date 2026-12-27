@@ -15,7 +15,13 @@ Columbia printing history. In China printers carved a page into a wooden block. 
 
 UNESCO catalog. Buddhist printers at Cheongju in Korea used movable metal type in 1377. Exchange of texts is one possible link.
 
-Columbia military history and World History, section 17.3. Chinese forces used gunpowder in sieges. Mongol armies took knowledge west. Thirteenth-century Arabic accounts describe weapons. Conquest could force specialists to travel. The records do not name every carrier.
+    Year   800    900    1000   1100   1200   1300   1400
+    China  |------|------|------|------|------|------|
+    Korea  |------|------|------|------|------|------|
+
+Columbia military history and World History, section 17.3. Chinese forces used gunpowder in sieges. Mongol campaigns helped gunpowder knowledge spread west. Thirteenth-century Arabic accounts describe weapons.
+
+Day 37 review. Mongol forces captured craftworkers and forced some to move. These records do not establish whether the captives carried gunpowder knowledge.
 
 Vanderbilt and the paper museum. Craftspeople suspend fibers in water and form a sheet on a screen. Follow Chinese papermaking through Central Asia, Baghdad and North Africa toward Spain. A sheet could hold a trade record.
 
