@@ -11,7 +11,7 @@ Invented for practice. Fold the answer column away. Reveal it after each attempt
 
 | Day | Try | Check |
 |---|---|---|
-| 9 | Upper quartile of 6, 10, 14, 18 | 16 |
+| 9 | Upper quartile of 2, 6, 10, 11, 13, 14, 18, 39 | 16 |
 | 10 | Median of 3, 6, 22 | 6 |
 | 11 | Mean of 33 and 39 | 36 |
 | 12 | IQR from quartiles 26 and 41 | 15 |
