@@ -1,0 +1,51 @@
+STATUS: FAIL  
+Line: days world-history-i 69-71
+
+I read days 69, 70 and 71 in full and in order, including teacher, student and home versions, their items, evidence, repairs and hand-offs. All three use the sources engine substantially. Their retrieval, visible checks, individual work and exits are present. The remaining hard faults concern the supplies needed for written work, unusable printed response spaces and a lost part of the day 71 evidence task. Section-level faults are counted only in the preceding report.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d069.md:15-16,56,112-118`, `d071.md:15-16,48-56,126` | FIRM | lost | Day 69 requires notebook writing without response lines for the independent explanations. Day 71 requires notebook notes that students retain after surrendering the field sheet, then use during Partners. Neither day lists writing paper or a notebook. `materials.csv:163` ends the reusable writing-paper allocation on day 68. The day 71 collection and subsequent comparison cannot run as directed with the listed papers alone. | Add `unit 5 writing paper` to both materials headers. Preplace the existing notebook or a loose answer leaf for each writer. Direct day 69 writers to use it for both explanations and their question. On day 71 keep it separate from the collected sheet and close it before E71. |
+| `d070.md:111-114`, `d071.md:128-132` | FIRM | mechanical | `LESSON-DAY.md:204-215` requires usable room for the responses. In-memory generation of the actual student HTML converts the indented underscore blanks into escaped HTML inside a code block. The shipment rows and the rotation answer row display literal `<span class="blank" ...>` text. Students lose the intended town spaces and aligned field positions. | Replace the indented shipment and field grids with ordinary Markdown tables containing blank cells. Give the shipment table two destination columns and the field table three named columns with a second writable row. Verify the generated HTML has actual blank spans in table cells and no escaped span text. |
+| `d071.md:38-48,114-126` | FIRM | lost | `days.csv:72` requires students to distinguish actual trade from model predictions using evidence. Section plan line 129 explicitly requires the recorded-sale question and the observation/prediction boundary in the trade paragraph. `s05-P71` distinguishes an invented order from a predicted price. `s05-P71-1` asks about appeal and scale. Neither asks students to connect the actual historical evidence to the model or identify what would establish a sale. The teacher checks only the market dates at line 48. | Extend `s05-P71-1` with “What evidence would establish a sale? Distinguish one recorded trade fact from a prediction about buyers.” Have writers label both in the existing eight-minute paragraph. Check for a transaction record, a supported historical observation and a qualified prediction alongside the two markets. |
+| `d069.md:48`, `d071.md:42` | SOFT | engine | Both `Show:` checks have a teacher scan and a many-miss response. Neither explicitly says what happens to the few students who make the same mistake. Day 70 supplies both branches. | On day 69 point individual writers back to the separate growers and recheck the arrows. On day 71 point individual writers to the unchanged price and recheck their labels. |
+| `d069.md:34,40` | SOFT | content | The recalled Garamantes example loses the earlier lesson's caution about forced labor. `u01-2/d006.md:43` and `land-water-wind.md:42-44` explicitly distinguish engineering skill from coercion. The next model describes voluntary cooperation, making the distinction worth retaining. | Add one sentence reminding students that scholars think enslaved people did much of the digging in the Garamantes case. Identify the neighbors' shared maintenance as the separate invented example. |
+| `d070.md:38-42,87` | SOFT | timing | The shortened Teach allocation gives four minutes to trade and the basket repair. Three minutes of writing plus one minute drawing uses all four, leaving the introductory definitions and discussion without an explicit allocation. | In the revised seven-minute Teach part, use one minute for the definitions, two for the independent trade response, one for the basket comparison and three for cotton processing and spinning. |
+| `d070.md:56-58,126,162` | SOFT | other | The instruction to turn to side one for the trade scan is ambiguous. The cost response is on side one, but the skilled-work and export explanation immediately preceding the scan is on side two. | Identify the side-one scan as the supply-and-demand response and check the skilled-work explanation on side two while circulating. Keep the existing five-minute scan allocation. |
+
+Counts: **3 FIRM, 4 SOFT**
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 69 | 1 | 2 |
+| 70 | 1 | 2 |
+| 71 | 1 | 0 |
+
+Shared findings are counted on their first affected day. Day 71 also needs both shared corrections and the individual `Show:` follow-up.
+
+Data fixes for the lead:
+
+- `materials.csv:163`, `unit 5 writing paper`: change `used_days` from `64 65 66 67 68` to `64 65 66 67 68 69 71`. Extend the note to cover day 69 explanations and day 71 retained trade notes.
+- `items.csv:596`, `s05-P71-1`: append the recorded-sale and observation/prediction questions specified above. Extend `steps` with `transaction evidence | observation versus prediction`. Add to the meeting answer and sample that a dated receipt or merchant's sale entry could document a transaction, while the Egyptian find supports movement and a preference for repeated patterns remains inferred.
+- Retain all existing item IDs and handback destinations. The section report lists the related E69 and source changes.
+
+For the layer above: none beyond the section findings already reported.
+
+Checked / not checked:
+
+- **Day 69 engine.** Retrieval at lines 32-34, `Show: mark the page` and scan at 48, E68 group at 54, thirteen minutes of individual work at 56, exit at 60 and hand-off at 88. The preceding map feedback and day 70 return agree.
+- **Day 70 engine.** Retrieval at 32-34, individual and whole-class correction at 48, E69 group at 54, thirteen independent minutes at 56, exit at 66 and hand-off at 95-97. The first-cut failure is counted in the section report.
+- **Day 71 engine.** Retrieval at 32-34, `Show:` and scan at 42, E70 group at 46, independent source and field work at 48-52, exit at 60 and hand-off at 88. Day 72 receives the field strip and written market feedback. Day 74 explicitly routes F and J to the water cases.
+- **Minutes and one adult.** Day 69 totals `5 + 11 + 8 + 18 + 8 = 50`, or 45 after the optional comparison. Day 70 totals `5 + 10 + 8 + 18 + 2 + 7 = 50`. Day 71 totals `5 + 10 + 22 + 5 + 8 = 50`, or 45 without Partners. After the five-minute guided groups, individual work is 13, 13 and 16.5 minutes respectively, excluding field collection. Day 70's 30 scans at ten seconds take five minutes. Day 71's 30 field scans at twelve seconds take six minutes, fitting five partner minutes plus one writing minute, or all six quiet exit-writing minutes on the short route. The latter has no spare scanning time. Paired turns run simultaneously.
+- **Preparation and marking.** Preparation is nine minutes each day. Marking is `30 × 30 seconds = 15 minutes` on days 69 and 70 and `30 × 60 seconds = 30 minutes` on day 71, with reasons supplied. Home routes total 37, 38 and 39 minutes.
+- **Reading load.** Using `lesson.words()` with expanded item stems, the embedded student pages plus exits and evidence total 415, 367 and 387 words. Including the stated or budgeted return cues gives 439, 397 and 417 respectively, within 450. These totals assume the incorporated study material is printed once. The separate study copies must be synchronized before treating them as interchangeable.
+- **E69, `s05-X69`.** Water and maintenance are taught at `d069.md:38-40`, regional contrasts at 46 and 128-134, food production at 54-56. Checked the survey, map, both teaching copies and `e69.md:10-14` for supplied answers. The reserved-source overlap and missing large-system mechanism are counted in the section report.
+- **E70, `s05-X70`.** Processing and spinning are taught at `d070.md:42`, evidentiary limits at 46-48, weaving and finishing at 50 and 148. Checked both study copies, student sequence, spoken model and `e70.md:10`. The unseen object description supplies observable traces. Students must reconstruct the operations and distinguish inference from observation. The key permits coherent finishing variations.
+- **French field check, `s05-P71f`.** Rotation is taught at `d069.md:50,110,142-147`, heavy soil and shared scheduling at `d071.md:50,128-136`. Checked `field.md:10-14`, `study-71.md:26-32` and the embedded French case. The grazing conflict requires an independent judgment.
+- **E71, `s05-X71`.** Supply and demand are taught at `d070.md:38-40,122-124` and `d071.md:38-42`. Checked the purchase strip, freight change, trade notes, field case and `e71.md:10-12`. Limited fiber is a fresh constraint. The model does not supply the complete answer to that case. Only the revised market response is scored.
+- **Mechanical limits.** Both engine reports and the structural frame check completed. The full lesson check stopped at the sandbox's temporary-directory restriction. Scoped in-memory checks returned no failures. Generated student HTML was inspected without writing files. Printed pagination and actual classroom performance remain unverified.
+- **Safety and evidence.** No physical hazard or required personal disclosure found. Historical source verification and browser-check exceptions are recorded in the section report. Timing feasibility judgments are desk estimates, with no empirical classroom measurements claimed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:world-history-i:69": {"courses/world-history-i/u05-3/d069.md": "ff820685f0b173fb"}, "day:world-history-i:70": {"courses/world-history-i/u05-3/d070.md": "1959ca148773ca7c"}, "day:world-history-i:71": {"courses/world-history-i/u05-3/d071.md": "2deca7c2142cf47e"}} -->

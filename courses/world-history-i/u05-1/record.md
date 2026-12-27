@@ -34,4 +34,4 @@ Mark each component 0 or 1 once. Use the revised map and market prediction only 
 
 **A4m**  [ ] conditional price and output   [ ] supply   [ ] costs
 
-Priority letter ____   Supporting detail __________   Next move __________
+Priority letters ____ ____ ____   Supporting detail __________   Next move __________
