@@ -27,9 +27,13 @@ Water spreads across a busy walkway. How big is this problem?
 
 ## 4
 
+*Adult only. Cover the water. Show only row 1’s paper square with the size mark hidden.*
+
 What fix can Ren start?
 
 ## 5
+
+*Adult only. Cover the square. Show only row 3’s water picture with the size mark hidden.*
 
 Show Ren asking the right person for help with the water.
 
