@@ -1,8 +1,8 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,own,5,A,Revise the question and guess during the focus sequence.
-1,2,s01-P1-1 s01-P1-2 s01-P1-3,own,1,,Reopen the web and trace one corrected arrow during the focus sequence.
-2,3,s01-X2,own,5,E,Trace the need to what a route gives.
-2,3,s01-P2-1 s01-P2-2 s01-P2-3 s01-P2-4,Together,1,,Reopen the corrected search sheet and point to the fur index trail.
+1,2,s01-X1,own,5,A,"On both lengths including replay, use the private cue independently for five minutes before the four-minute retrace. Coach a small group."
+1,2,s01-P1-1 s01-P1-2 s01-P1-3,own,0,,Return with X1. Trace the corrected arrow in the first minute of the five for focus.
+2,3,s01-X2,own,5,E,"Apply the private cue independently while logging. If day 3 is lost, use X2 instead of X3 on day 4 at opening and during fit coaching."
+2,3,s01-P2-1 s01-P2-2 s01-P2-3 s01-P2-4,Together,1,,"Trace the fur index. If day 3 is lost, keep the three guide marks with X2 and return the coat sheet in place of the locator in the first search minute on day 4."
 3,4,s01-X3,own,5,E,Underline evidence at opening. Coach fit while tracing.
 3,4,s01-P3-1 s01-P3-2 s01-P3-3,own,1,,Reopen the locator slip and trace a title to its detail before following the new routes.
 4,5,s01-X4,Set-up,1,L,Circle the action before closing the notebook.

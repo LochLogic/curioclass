@@ -6,6 +6,7 @@ version: draft
 credit: Curio Class
 stretch: 1
 rows: 30
+exitlooks: 6
 ---
 # Planning a research path | Private record
 

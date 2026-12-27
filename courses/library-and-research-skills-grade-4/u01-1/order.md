@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-4
 unit: 1.1
 version: draft
 credit: Curio Class
-teacher_note: Give only this version. Leave inside shut.
+teacher_note: Give only this version. No outcomes on this sheet.
 ---
 # Paper wind wheels
 
@@ -43,16 +43,3 @@ ___________________________________________________
 ___________________________________________________
 
 ___________________________________________________
-
-## Inside fold
-
-**Blade Trials · page 7**
-
-| Blades | Started | Turned |
-| --- | --- | --- |
-| Curved | First | Shorter |
-| Straight | Second | Longer |
-
-**Wheel Film · scene B**   Curved blades started first. Straight blades turned longer.
-
-**Stand Sizes · page 2**   The red stand was taller than the blue one. Both held the same wheels.

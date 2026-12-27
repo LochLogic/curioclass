@@ -2,8 +2,8 @@ item_id,shown,compute,value,error,note
 s01-X1,What about playground shade? I bet there is some.,,,A,"A question about a smaller feature, place or time with a possible answer. Accept the focus inside the question or separately."
 s01-X1,Slide shade. How high is the swing? Six feet.,,,B,"A question about a smaller feature, place or time with a possible answer. Accept the focus inside the question or separately."
 s01-X1,Is the ladder shaded at recess? Is it?,,,C,"A question about a smaller feature, place or time with a possible answer. Accept the focus inside the question or separately."
-s01-X2,A catalog for a book only about shell colors.,,,E,Any named route with a concrete way to compare activity under both conditions. Credit a catalog locating a suitable book.
-s01-X2,The encyclopedia helps me.,,,H,Any named route with a concrete way to compare activity under both conditions. Credit a catalog locating a suitable book.
+s01-X2,A catalog for a book only about shell colors.,,,E,"Accept a named kind with a relevant use for the comparison, including an encyclopedia overview of snail behavior or a catalog locating a suitable book."
+s01-X2,The encyclopedia helps me.,,,H,"Accept a named kind with a relevant use for the comparison, including an encyclopedia overview of snail behavior or a catalog locating a suitable book."
 s01-X3,A seed list tells what grows there.,,,E,Accept any source with an explanation of how to compare shade across beds just before lunch. Accept a stated time identified as just before lunch.
 s01-X3,The photos would help.,,,H,Accept any source with an explanation of how to compare shade across beds just before lunch. Accept a stated time identified as just before lunch.
 s01-X4,I will try harder.,,,L,A specific action for the next inquiry. Accept a change to any step. The private rating and strength are unscored.

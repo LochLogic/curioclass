@@ -8,6 +8,10 @@ teacher_note: Give only this version. Leave inside shut.
 ---
 # Paper wind wheels
 
+<style>
+.student h2 { border-top: 1pt dashed black; padding-top: 5pt; }
+</style>
+
 Curio Class, 2026. Invented tests and readings.
 
 We tested paper wind wheels. The wheels had different blades and stands.
