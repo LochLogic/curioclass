@@ -9,7 +9,9 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 
 Invented handbook notices. North room, 950, topic list. South room, 980, topic list with a page index.
 
-Columbia printing history. In China a carved woodblock could leave an impression on many sheets. Books became cheaper. European printing developed centuries later. A surviving book dates one printing, not every reader’s access.
+British Library catalog. A surviving Chinese woodblock print on paper dates to 868.
+
+Columbia printing history. In China printers carved a page into a wooden block. Books became cheaper. European printing developed centuries later.
 
 UNESCO catalog. Buddhist printers at Cheongju in Korea used movable metal type in 1377. Exchange of texts is one possible link.
 

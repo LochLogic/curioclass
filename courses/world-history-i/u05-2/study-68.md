@@ -12,7 +12,13 @@ Invented notices. West workshop, 1060, a sheet for writing. East workshop, 1120,
     West  1000 |-----|-----|-----| 1150
     East  1000 |-----|-----|-----| 1150
 
-Vanderbilt records a mill at Xàtiva in eastern Spain by 1151. Rags supplied material there. UNESCO’s Silk Roads account describes interconnected trading places in Central Asia. A network account can suggest contact without identifying a mill’s first craftworker.
+Vanderbilt records paper mills in Baghdad and North Africa by 1100. Papermaking spread from North Africa to Spain. By 1151 a mill in Xàtiva in eastern Spain used rags to make paper. UNESCO’s Silk Roads account describes interconnected trading places in Central Asia. A network account can suggest contact without identifying a mill’s first craftworker.
+
+Papermaking map. North is up. No scale.
+
+    Xàtiva
+                                      Baghdad
+             North Africa
 
 Practice map. Invented depots around the mill, west to east. Use a paper edge to compare straight distances from M.
 
