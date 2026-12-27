@@ -1,0 +1,40 @@
+---
+piece: opener
+course: english-language-development-grades-k-to-2
+unit: 12.1
+stretch: 12
+version: draft 1, not yet taught
+credit: Curio Class original, CC BY 4.0.
+teacher_note: Read before day 273.
+---
+# What happens again?
+
+## From talk to a book
+
+Use science grade 1 units 1 and 3 before unit 7 opens on day 278. Read every word aloud. Say “We made this up for practice” before invented accounts and drawings. Use indoor sky records. Leave nests and animals alone. Read the host pages even if science runs late. Keep comparisons about animals and plants. Invite no personal story or translation. Welcome a private turn or a public pass. For a disclosure of harm listen privately without probing or promising secrecy. Follow school safeguarding procedures and name the next adult.
+
+A text map keeps a topic near its facts. Sweep across dates for a repeat. A coat pattern can stay still. A sky event happens again. Use “both” for a shared part. A signal can give information. The response can vary. A picture can show a mouth. The account supplies the sound. Hiding can protect a fawn. Nursing is a separate action. Compare elefante and elephant by ear.
+
+## Tell and ask
+
+Before writing, tell one fact, ask about it, reply and switch. Use six 45-second turns and half a minute to reset. Hear three pairs daily in rotation. Take another two turns each if time allows. Model weekly. During partner exits plan privately first. Everyone answers and shows a gesture or arrangement. Scan all 30. Record only observed evidence. Give the whole class the contrast at return. Use the first 90 seconds of the next independent practice for two unclear turns where available, before coaching. Keep heard language separate from points.
+
+Introduce both on 274 and every day on 275. Remove sky strips before individual work on 277. Regroup the map on 281. Clear maps before independent reporting on 286. Use step cards and the step frame on 283 and 284 only in rehearsal. Before a page explanation remind makers to include the order and why the words go there for a reader.
+
+- At 1 and 2 model the short when frame on 279. Accept pointing with key words. Give newcomers the picture bank after the on-ramp.
+- At 3 and 4 model the longer frame and add the benefit. Seek linked clauses with clear actors. Clear all clozes after rehearsal on 289 at both lower bands.
+- At 5 and 6 end frames after 277. Study the 279 model and hide it before practice. Add contrasts independently. Try a listener without the picture.
+
+Use only mixed picture words for rehearsal on 292. Only 1 and 2 keep them during the check. Retain tactile or enlarged views, signing, gaze, communication devices, wait time and verbatim scribes. Accept familiar languages. Ignore accent, dialect, spelling and handwriting. Use more than one check for entry changes. Slow English growth alone cannot establish disability.
+
+## Prepare
+
+Allow eight minutes to copy and sort sets. Set out 15 pair packs and 30 folders with pencils, scrap boards, overlays, picture words and response space. Adults cut. Pass pieces flat and clear aisles. Read loose choices evenly. Mix duplicates and extras. Use sketches or pointing grids if copies run short. At home a grown-up takes the partner role. With one screen display only the current view.
+
+Allow five minutes after class for simple marks or ten for short pages. Add written cues to sky maps on 277 and nest reports on 286. Return next morning for an overlay. Save both versions. Keep conference materials screened. Allow 20 minutes after 293 and ten after 294. Release cues only after all visits.
+
+## If the report breaks down
+
+Check meaning first by gesture. If one detail takes over, try a heading over several facts. For a missing call or mismatched reply replay each actor. Ask what a signal tells. Move reversed role names. Sweep both pictures or dates for a missing likeness or repeat. Trace movement against a fixed landmark. Replace pointing with a name and an action. Tap each verb in a link. Rebuild misplaced steps, then hide them. Move a caption away and back to show how a reader finds its picture. Group by need on 295.
+
+Sentence study on 275 and 279 adapts the 2017 K to 5 language arts routine under CC BY 4.0 with new science sentences. Photo credits go with the prints. Use the local deer print by James “Newt” Perdue and the wide robin photograph by Courtney Celley, U.S. Fish and Wildlife Service. Mask faces on the first deer view. If the wide print is missing, use the practice drawings with the host account.
