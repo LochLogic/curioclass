@@ -32,7 +32,7 @@ During collection before item 1 say once for both maps, “Use a person's symbol
 
 Keep the bench picture visible and the answer covered. Reveal the map. Point or guide touch as you name both gates evenly.
 
-**E6** The sign says “Willow Park.” On the left is the west gate. On the right is the east gate. You're beside the bench on the right. What first message goes to the person answering?
+**E6** The sign says “Willow Park.” On the left is the west gate. On the right is the east gate. You're beside the bench on the right. What whole message do you give the person answering?
 
 Keep the responder hidden through both park questions. Once all messages are secure, show only the last picture from *Two play areas*. “Help has arrived.” Cover it before the pool scene.
 

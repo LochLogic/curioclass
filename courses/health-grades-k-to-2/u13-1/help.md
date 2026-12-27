@@ -50,6 +50,6 @@ Show how to get help now.
 
 ## 6
 
-What first message goes to the person answering?
+What whole message do you give the person answering?
 
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="70" viewBox="0 0 300 70" style="width:100%;height:auto;max-width:6in" role="img" aria-label="Sign above the map reads Willow Park. Left entrance, west gate. Right entrance, east gate. Caller by the bench on the right." fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="98" y="1" width="104" height="21" rx="3"/><path d="M150 22V29M7 33H45M85 33H215M255 33H293M7 37H45M85 37H215M255 37H293"/><g fill="#183949" stroke="none" font-family="sans-serif" font-size="13" text-anchor="middle"><text x="150" y="16">Willow Park</text><text x="65" y="66">West gate</text><text x="235" y="66">East gate</text></g><path d="M45 50V27H85V50M50 50V32H80V50M65 32V50M215 50V27H255V50M220 50V32H250V50M235 32V50"/><path d="M155 43H180V51H155ZM153 55H182V58H153ZM157 58V65M178 58V65"/><circle cx="196" cy="44" r="4"/><path d="M196 48V57L190 65M196 57L202 65M189 54L196 50L203 54"/></svg>
