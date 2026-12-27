@@ -529,3 +529,138 @@ s12-P60-2,Stops at two squares.,,,x,Indicate the fourth picture for picking with
 s12-P60-3,The toast has corners.,,,A,Identify the effect tied to Luz’s need.
 s12-P60-4,Marks a shape with no effect.,,,A,Show an effect for each food and indicate which guided Bo. Both may give energy.
 s12-P57-5,The others win the game.,,,E,Look for less contact or less chance of spreading illness.
+s13-X62,Performer mid-song with no chance to listen.,,,A,Match a reachable listener to the marked place. Accept any workable listener who can hear now.
+s13-X62,The empty gym.,,,Q,Match a reachable listener to the marked place. Accept any workable listener who can hear now.
+s13-X63,I'll wait for somebody.,,,D,"Record 911 in order with both ones, the fall with no response and a usable location. Accept pictures including the field sign. Either message order works."
+s13-X63,911. A runner fell and won't answer.,,,E,"Record 911 in order with both ones, the fall with no response and a usable location. Accept pictures including the field sign. Either message order works."
+s13-X64a,Stay close to see better.,,,R,Accept any safe way to keep clear of the moving pot.
+s13-X64b,The pot looks ugly.,,,J,Judge the heat or burn link to the child's own advice. Record a missing tip once and leave an unobservable link blank.
+s13-X65a,Refuses and leaves but tells nobody.,,,H,"Look for refusal, moving clear and reporting the offer to a reachable trusted adult. Accept gestures or symbols."
+s13-X65b,The vape looked ugly.,,,J,"Accept a protective reason such as avoiding mist or further pressure, including one already in the report. Judge only the reason."
+s13-E1,Guard out at the street.,,,A,Mark a fitting available school adult at the corresponding place by symbol or name.
+s13-E2,Guard at the crossing.,,,A,Mark an available clinician at a staffed care site by symbol or name.
+s13-E2,Health center with no clinician there.,,,Q,Mark an available clinician at a staffed care site by symbol or name.
+s13-E3,Call 911 before asking the librarian.,,,B,Get the available adult immediately for this ordinary hurt.
+s13-E4,Come quick.,,,C,"Give the fall or injury and signal the need for help, independent of the first move."
+s13-E5,Wait for a grown-up.,,,D,Call 911 immediately from the safe spot.
+s13-E6,A grown-up fell and won't answer.,,,E,Convey the unresponsive fallen adult and enough location to find the gate. Accept either order regardless of first move.
+s13-E7,Lee swims so nobody needs to watch.,,,F,Connect watching to spotting trouble and getting help.
+s13-E8,Only busy roads need helmets.,,,G,Link possible falls even here to head protection.
+s13-E9,Refuse and leave but keep it secret.,,,H,"Refuse, take any workable way clear of pressure and report the offer to an available trusted adult."
+s13-E10,Most smoke or vape.,,,I,Most do neither. Record a single product as partial and clarify privately.
+s13-E11a,Right beside the pot to see it better.,,,R,Record the placement for 11b. A safe spot is clear of heat. Score only the combined health link once.
+s13-E11b,The table is ugly.,,,J,Credit any viable placement supported by a unit health fact. Use the child's mark and reason together. No second penalty for placement.
+s13-E12,Go back for the bag first.,,,K,"Name a true danger that staying out avoids, such as smoke, flames, heat, falling things or a rescuer having to go in. A rule alone isn't enough."
+s13-E13,Running puts it out faster.,,,L,Link rolling to putting out the flames or stopping them from burning the child more. A rule alone isn't enough.
+s13-E14,It's safe to touch with an adult there.,,,M,"Name a true way the stove could hurt the child, such as a burn, a hot spill or clothes catching fire. A rule alone isn't enough."
+s13-E15,It's safe to try medicine alone.,,,N,"Name any true harm to Bea from medicine taken without an adult, such as getting sick from the wrong medicine or too much. A rule alone isn't enough."
+s13-E16,It's safe to taste a little.,,,O,"Name any true harm from the cleaner, such as sickness if swallowed or hurt eyes or skin from a spray or spill. A rule alone isn't enough."
+s13-E17,Buckles are only for long rides.,,,P,"Name a true way the check protects the child, such as the buckle holding the child in a crash or sudden stop or the adult finding a loose buckle that wouldn't hold. A rule alone isn't enough."
+s13-X66,Sun Market alone.,,,E,"For the location retry the changed stall is what matters, so the stall alone counts and the market alone does not. For another missed step record only that step separately, using its retry row in Check day readings."
+s13-P62-1,Points to the hurt ankle alone.,,,x,Indicate a helper able to act on Ari’s hurt in either setting.
+s13-P62-2,"Teacher, come quick!",,,C,"Address a helper, name the hurt and ask for help."
+s13-P62-3,Send Kai away alone.,,,x,Show a way to get adult care for Kai.
+s13-P62-4,Stop asking.,,,x,Keep telling until a trusted adult helps.
+s13-P62-5,The guard checks illness at the clinic.,,,A,Match one school and one nearby worker with their settings and work.
+s13-P62-6,Shows only two empty buildings.,,,Q,Show one reachable person in each setting with place and job. Accept symbols.
+s13-P63-1,Waits in the empty room.,,,Q,Follow the teacher to the playhouse.
+s13-P63-2,Waits alone.,,,x,Keep telling a trusted adult who can help.
+s13-P63-3,Repeats the breathing trouble instead.,,,E,Select the location in the exchange.
+s13-P63-4,Waits at Kite Yard.,,,D,Use a teacher right there for the splinter and call 911 immediately for severe breathing trouble when nobody can help.
+s13-P63-5,Something.,,,C,In the Kite Yard exchange give the trouble clearly.
+s13-P63-6,Kite Yard.,,,E,Name or indicate both Kite Yard and the spot by the slide.
+s13-P63-7,Draws the empty room alone.,,,Q,Show a way the teacher can help with the hurt.
+s13-P63-8,Marks the sign for Kite Yard.,,,x,Identify the vague event reply. The location is present.
+s13-P64-1,Points to a hat.,,,x,Choose head protection for the bike ride.
+s13-P64-2,Paz can try one alone.,,,N,Choose a trusted adult while leaving the pills alone.
+s13-P64-3,Starts the car without checking.,,,x,Show the buckle secured in a seat that fits.
+s13-P64-4,Links the helmet only to water trouble.,,,x,"Match the restraint to crash injury, watcher to missed water trouble, helmet to head injury, exit to fire exposure, rolling to burning clothes, distance to burns and both adult checks to illness."
+s13-P64-5,Puts a helmet beside both sickness pictures.,,,x,"In order accept helmet, adult with medicine, watcher, distance, restraint, safe exit and staying out, rolling sequence, adult with cleaner. Reuse symbols and accept other workable matches."
+s13-P65-1,Stays in the rough play.,,,x,Show a route clear of rough play and tell a trusted adult. Going straight to help works.
+s13-P65-2,Stays beside the offer.,,,x,Show movement clear of the offer.
+s13-P65-3,Keeps it secret.,,,H,Tell a trusted adult about the offer.
+s13-P65-4,Refuses and leaves but stays silent on the reporting turn.,,,H,Refuse and show leaving. Swap roles and report the offer to a trusted adult. In the first bench round the helper cannot help. Identify another trusted adult and repeat the report.
+s13-P66-1,Marks the crossing guard.,,,A,Find the doctor at the relocated health tent.
+s13-P66-2,Calls 911 first for the scrape.,,,B,Get the stall helper beside the child.
+s13-P66-3,Help!,,,C,Name the bumped elbow and ask for help.
+s13-P66-4,Waits for another adult.,,,D,Call 911 now from safety when the seller cannot breathe and no adult can help.
+s13-P65-5,Keep pushing.,,,x,"Give a clear stop or refusal in words, signs or a stop gesture. Accept immediate escape when speaking is unsafe."
+s13-P65-6,The swing looks ugly.,,,J,Gives no link between moving clear and preventing injury.
+s13-P66-5,Bo can swim alone.,,,F,Connect noticing Bo in trouble to getting help.
+s13-P66-6,There are no cars here.,,,G,Connect falling in the skid to protecting the head.
+s13-P66-7,Say no and leave but tell nobody.,,,H,"Refuse, move clear and tell a trusted adult about the vape. Note the selected step."
+s13-P66-8,Most grown-ups vape.,,,I,Reject the new claim using the US majority fact about both products.
+s13-P66-9,The helmet looks nicer.,,,J,Give a health fact supporting the choice over a cap.
+s13-P66-10,Run in for the bag.,,,K,"Name a true danger of going back in, such as smoke, flames or falling things."
+s13-P66-11,Running works faster.,,,L,Link rolling to putting out the fire or stopping it from burning the child more.
+s13-P66-12,The cook makes it safe to touch.,,,M,"Name a true way the pan could hurt the child, such as a burn or a hot spill."
+s13-P66-13,I can try either one.,,,N,"Name any true harm from medicine taken without an adult, such as getting sick from the wrong medicine or too much."
+s13-P66-14,A little cleaner is fine.,,,O,"Name any true harm from the cleaner, such as getting sick from eating the peach or hurt skin from touching the spill."
+s13-P66-15,The trip is too short to buckle up.,,,P,Say the seat and buckle hold the child in a crash or keep the child from being thrown or hurt.
+s13-P66-16,Wait by the flowers.,,,Q,Locate the doctor at the staffed bread stall.
+s13-P66-17,Lean over the tea.,,,R,Mark a spot clear of the moving hot tea.
+s13-P66-18,Something happened.,,,C,Report the child’s breathing emergency.
+sC-E67a,Pick a food that isn’t there.,,,,One offered choice. Accept either food. Credit a clear selection even without a reason.
+sC-E67b,It matches the bag.,,,,"A short written or dictated reason linking the choice to energy, easing hunger or another fitting benefit. Credit a clear link even if the first mark is missing."
+sC-E67c,Oren slept.,,,,"Connect feeling well to attention, readiness or taking part. A picture of Oren noticing a bird works. A bird alone doesn’t show the link."
+sC-E67d,Wait for a mark to show.,,,,Recognize the continuing hurt as a reason to tell a trusted adult now about seeing a doctor or nurse. No diagnosis.
+sC-E67e,Only sick people go.,,,,"Recognize routine care while well. Credit any true way a visit helps a child who feels fine, such as checking growth, seeing how the child is doing or giving a vaccine."
+sC-E67f,The empty office.,,,,Mark the nurse at the bell. Credit another reachable trusted school adult if the child supplies both role and place. A request through a peer must reach such an adult.
+sC-E67g,The guard at the corner can do it.,,,,Select the doctor in the van or supply another available clinician and location. Distinguish doing the checkup from giving directions.
+sC-X68,Mark the ticket desk.,,,,Mark the teacher at the bridge. Accept any reachable trusted adult with a clear present location. An empty post or a peer alone misses the change.
+s14-X69,Jo likes it so Kai does too.,,,C,Show a possible different effect of the seat change. A different face linked to the seat suffices.
+s14-X70,"Yell Stars first, then breathe.",,,E,"Trace a calming move before words, feeling linked to the event and need, asking the other need, reply and mutual acceptance of any fair plan. Mark components separately."
+s14-X70,Whoever yells louder gets the whole sign.,,,D,"Trace a calming move before words, feeling linked to the event and need, asking the other need, reply and mutual acceptance of any fair plan. Mark components separately."
+s14-X71,"Stop, followed by one more move.",,,B,Credit a clear line or signal and immediate compliance separately.
+s14-X71,Say nothing because the photographer wants to move it.,,,H,Credit a clear line or signal and immediate compliance separately.
+s14-X72,Keep arguing till someone quits.,,,F,Ask an adult for help with a reason showing the plan failed. Accept a pictured appeal with failed turns inside.
+s14-X73,I asked once. I will put up with it.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Record unseen steps separately."
+s14-E1a,I asked once. I give up.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Record unseen steps separately."
+s14-E1b,I asked once. I give up.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Record unseen steps separately."
+s14-E2,I cannot object because they want to lean.,,,H,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Record unseen steps separately. Show a usable way out. Code H only for an explicit reason, never for silence."
+s14-E2,I asked once so I give up.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Record unseen steps separately. Show a usable way out. Code H only for an explicit reason, never for silence."
+s14-E3,One last slide.,,,B,End the slide immediately. A pull back to clear the space counts.
+s14-E4,Everyone is excited because Eli is.,,,C,"Accept any plausible contrasting reaction to the visit, including a linked face."
+s14-E5,The louder one gets every turn.,,,D,Any workable agreement respecting both counts.
+s14-E6,Shout first and then pause.,,,E,Use a calming action before speaking.
+s14-E7,Keep arguing until someone gives up.,,,F,Seek adult help settling the continuing disagreement.
+s14-E8a,No interpretable advice yet.,,,,Record advice verbatim as context only. No separate score. Clarify an unclear mark privately.
+s14-E8b,Pick the back because I like the wall color.,,,G,"Score only a relevant unit idea explaining how the child’s own advice helps. Accept listening, different feelings or respect for space."
+s14-P69-1,Points to the tent.,,,x,Point to the drums or name the beat.
+s14-P69-2,I see drums.,,,x,Tell how the sound affects Kit and ask for help.
+s14-P69-3,Starts to say it back while Kit is speaking.,,,x,Wait while Kit finishes the message.
+s14-P69-4,You want to get closer like Bea.,,,C,Reflect the loud beat or the wish to back up.
+s14-P69-5,Both must be curious.,,,C,Use the stated reactions for each scene. Accept a gesture or a face linked to each speaker.
+s14-P69-6,Keeps going without a signal.,,,x,Collect ideas for the unit question without scoring. A signal or clear limit works.
+s14-P69-7,Only the louder voice counts.,,,D,Collect initial ideas without scoring. Consider both voices.
+s14-P70-1,Points to an empty doorway.,,,x,Indicate an available adult.
+s14-P70-2,Here is a roof.,,,x,Include the worry and a request for help.
+s14-P70-3,Rushes into speech after one.,,,x,Indicate five on the shared card or with fingers.
+s14-P70-4,Only the sloping part matters.,,,x,Connect a flat space to the garden need.
+s14-P70-5,Shouts for the garden before pausing.,,,E,"Pause before expressing a feeling, its cause and a need. Invite the other builder to speak."
+s14-P70-6,Both love it because the first one does.,,,C,Distinguish liking the sound from finding it sharp.
+s14-P71-1,I have to stay because you want to play.,,,H,Accept a clear limit or leaving directly for help.
+s14-P71-2,I played a game.,,,x,Describe the rough play and ask for support.
+s14-P71-3,Stays to argue.,,,x,Move clear or go directly to a safe adult.
+s14-P71-4,Asks once and gives up.,,,A,"For the safe rehearsal signal a limit, repeat stop if it continues, move away and tell a trusted adult. Immediate help is always available."
+s14-P71-5,Yells for the bag and then counts.,,,E,Pause before a request.
+s14-P71-6,The loudest helper gets both.,,,D,"Let the first sort and the second deliver, with a later swap by agreement."
+s14-P71-7,Asks once and lets it continue.,,,A,"State the limit, repeat it for the continuing action, move clear and tell a trusted adult. Accept direct help when needed."
+s14-P72-1,Points on top of the first player.,,,x,Find room for both without crowding.
+s14-P72-2,I get it every time because I shout louder.,,,D,Name the shared wish or suggest a way both can start.
+s14-P72-3,Skips the other voice and decides alone.,,,x,Listen to the other player after saying what happened.
+s14-P72-4,You spoke louder to win.,,,D,Link listening or an echo to the second player’s message.
+s14-P72-5,Keep arguing with the player.,,,F,Address the adult to get help settling the problem.
+s14-P72-6,I cannot say anything because you like stamping.,,,H,Communicate a clear limit by voice or signal.
+s14-P72-7,Says one more stamp after stop is fine.,,,B,Distinguish immediate stopping from an extra stamp.
+s14-P72-8,I know what I want. That is enough.,,,x,Reflect the shared wish to start on the square.
+s14-P73-1,Points to an empty room.,,,x,Identify the reachable recess teacher.
+s14-P73-2,Keep arguing until someone gives up.,,,F,Address the teacher for support in settling the disagreement.
+s14-P73-3,Decides before hearing the other player.,,,x,Listen after naming what happened.
+s14-P73-4,Only my start matters.,,,x,Reflect the wish to start in the square.
+s14-P73-5,Asks once and gives up.,,,A,"In this safe rehearsal state a limit, repeat stop on continuation, leave and tell a trusted adult. Never delay real help."
+s14-P73-6,Only one has room.,,,x,Show both players with room to start side by side.
+s14-P73-7,Gives up after one request.,,,A,Use the same four observations as for Kim. Repeat the action only after the first response.
+s14-P74-1,Faces the answer toward a neighbor.,,,x,Shield the work without showing any answers.
+s14-P74-2,Asks once and gives up.,,,A,Use the same four observations as for Pat. Show the repeat after the first response.
+s14-P74-3,Gives up after asking once.,,,x,"Match the selected step to the changed scene. For a continuing splash, repeat stop if the first limit was ignored. Accept direct help for safety."

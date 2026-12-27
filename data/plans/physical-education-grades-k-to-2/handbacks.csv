@@ -201,37 +201,37 @@ from_day,to_day,what,where,minutes,error,note
 99,101,s09-E1 s09-E3,Groups: return and repair,3,,"First round, shifts and pressure. Share the same five minutes across forms. Give one private priority cue."
 99,101,s09-E2,Groups: return and repair,2,,"Second shared round, takeoff and soft landing before crossing."
 99,101,s09-E2b,On your own,2,,"Third shared round, balance on a fresh line. Then retry."
+99,101,s09-E4,Groups: warm-up,4,,Use the last half minute of setup and first half minute of warm-up for contrast and signals. Then four minutes of F practice and paired retries.
 100,101,s09-E1r s09-E3r,Groups: return and repair,3,,"First round, shifts and pressure. Share the same five minutes across forms. Give one private priority cue."
 100,101,s09-E2r,Groups: return and repair,2,,"Second shared round, takeoff and soft landing before crossing."
 100,101,s09-E2br,On your own,2,,"Third shared round, balance on a fresh line. Then retry."
-99,101,s09-E4,Groups: warm-up,4,,Use the last half minute of setup and first half minute of warm-up for contrast and signals. Then four minutes of F practice and paired retries.
 101,102,s09-X101a s09-X101b s09-X101c s09-X101d s09-X101e,Warm-up,1,,Six private ten-second reminders across variants during opening movement. Keep the original check marks.
-102,103,s10-X102,Warm-up,5,,"One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. "
-103,104,s10-X103a s10-X103b,Warm-up,5,,"One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. If 104 drops return on 105 or 106."
-104,105,s10-X104a s10-X104b s10-X104c,Warm-up,5,,"One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. If 105 drops return on 106."
-105,106,s10-X105,Warm-up,5,,"One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. The marked sketch waits behind the lane end for On your own."
-106,107,s10-X106,Warm-up,5,,"One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. "
-107,108,s10-X107a s10-X107b,Warm-up,5,,"One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry across the four runs. If 108 drops return on 109."
-108,109,s10-X108a s10-X108b s10-X108d s10-X108e,Warm-up,5,,"One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry across the four runs. "
-109,110,s10-X109a s10-X109b,Warm-up,5,,"One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry across the four runs. Movement only. Withhold conduct."
+102,103,s10-X102,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. 
+103,104,s10-X103a s10-X103b,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. If 104 drops return on 105 or 106.
+104,105,s10-X104a s10-X104b s10-X104c,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. If 105 drops return on 106.
+105,106,s10-X105,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. The marked sketch waits behind the lane end for On your own.
 105,106,s10-P105-1,On your own,1,,In the first minute each child opens the marked sketch and takes one toss with that change. Skip if 105 drops.
+106,107,s10-X106,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. 
+107,108,s10-X107a s10-X107b,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry across the four runs. If 108 drops return on 109.
+108,109,s10-X108a s10-X108b s10-X108d s10-X108e,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry across the four runs. 
+109,110,s10-X109a s10-X109b,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry across the four runs. Movement only. Withhold conduct.
 109,112,s10-E6 s10-E7,On your own,3,,"Third round after private feedback. Encourage a hesitant player and reset a dropped catch, 90 seconds each."
 110,112,s10-E1 s10-E2,Groups: return and repair,5,,"Share both rounds across groups. Step and look first, then low swing and distance."
-111,112,s10-E1r s10-E2r,Groups: return and repair,5,,"Share both rounds across groups. Step and look first, then low swing and distance."
 110,112,s10-E5,On your own,1,,Everyone shares 90 seconds on the fresh bottom faces with names covered.
+111,112,s10-E1r s10-E2r,Groups: return and repair,5,,"Share both rounds across groups. Step and look first, then low swing and distance."
 111,112,s10-E5r,On your own,1,,Everyone shares 90 seconds on the fresh bottom faces with names covered.
 112,113,s10-X112a s10-X112b,Warm-up,1,,Six private ten-second reminders as children step. Preserve check ratings.
 113,114,s11-X113,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
 114,115,s11-X114,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
+114,115,s11-P114-1,On your own,1,,Revisit gestures with those heard during first visits. If folded use next retained practice.
 115,116,s11-X115,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
+115,116,s11-P115-1,Warm-up,1,,Return sketch privately during opening movement before the repair.
 116,117,s11-X116,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
+116,117,s11-P116-1,On your own,1,,Revisit gestures with those heard during first visits. If folded use next retained practice.
 117,118,s11-X117a s11-X117b,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
 118,119,s11-X118,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
-115,116,s11-P115-1,Warm-up,1,,Return sketch privately during opening movement before the repair.
-114,115,s11-P114-1,On your own,1,,Revisit gestures with those heard during first visits. If folded use next retained practice.
-116,117,s11-P116-1,On your own,1,,Revisit gestures with those heard during first visits. If folded use next retained practice.
-119,120,practice cue,Warm-up,2,,Reopen private drawing for revision. Hold conduct.
 118,122,s11-E8,On your own,5,,After outstanding turns give one priority in the opening. Share motor rounds and one five-minute conduct round. Include E6 in the settling round. Keep marks.
+119,120,practice cue,Warm-up,2,,Reopen private drawing for revision. Hold conduct.
 119,122,s11-E7,On your own,0,,After outstanding turns give one priority in the opening. Share motor rounds and one five-minute conduct round. Include E6 in the settling round. Keep marks.
 120,122,s11-E2 s11-E3 s11-E1,Groups: return and repair,5,,After outstanding turns give one priority in the opening. Share motor rounds and one five-minute conduct round. Include E6 in the settling round. Keep marks.
 121,122,s11-E4 s11-E5 s11-E6,Groups: return and repair,5,,After outstanding turns give one priority in the opening. Share motor rounds and one five-minute conduct round. Include E6 in the settling round. Keep marks.
@@ -269,10 +269,22 @@ from_day,to_day,what,where,minutes,error,note
 154,155,s14-X154a s14-X154b s14-X154c,Warm-up,6,,Six private cues in one minute and a shared five-minute moving repair. Return on 156 if 155 drops.
 155,156,s14-X155,Warm-up,6,,Six private cues in one minute and a shared five-minute moving repair. Omit on short path.
 156,157,s14-X156a s14-X156b,Warm-up,6,,Six private cues in one minute and a shared five-minute moving repair. 
-157,158,s14-X157a s14-X157b,Warm-up,6,,Return the star and wish card with written feedback. Read panel questions for one minute. Replay details for five. Revise during On your own before scoring.
+157,158,s14-X157a s14-X157b,Warm-up,5,,Return the star and wish card with written feedback. Read panel questions for one minute. Replay details for four. Revise during On your own before scoring.
 157,158,star and wish card,On your own,3,,"Revise privately, keeping first marks. Collect for day 159."
-158,160,s14-X158,Groups: warm-up,1,,Six private cues of ten seconds as all step. Keep open work covered.
-158,160,s14-E1a s14-E6,On your own,5,,Return movement and conduct separately on folded feedback. Round two includes welcome and reentry.
+158,160,s14-X158,Groups: warm-up,1,,"Give six private cues of ten seconds while all step, after each recipient has completed related assessment responses. Keep open work covered."
+158,160,s14-E1a s14-E6,On your own,5,,Return movement and conduct separately on the back of the slip. Round two includes welcome and reentry.
 159,160,s14-E1b s14-E1c,Groups: return and repair,5,,"Return all completed results privately at opening. Round one revisits pace, stop and recall."
 159,160,s14-E2a s14-E2b s14-E3 s14-E4a s14-E4b s14-E5a s14-E5b,On your own,5,,"Return movement slip and star and wish card privately. Mirror during round two. Round three for place, mode and reflection."
 160,161,s14-X160,Warm-up,1,,Give immediate private feedback in closure. Remind six children of the chosen movement detail during circuit entry.
+161,162,s15-X161 s15-P161-1 s15-P161-2 s15-P161-3,Warm-up,6,,Six private reminders in one minute then one moving repair for five. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue. In 20 to 25 minutes keep one minute of private reminders. Keep five minutes of supervised landing repair with unaided mat retrieval after the two-minute warm-up and before Teach.
+162,163,s15-X162 s15-P162-1 s15-P162-2 s15-P162-3,Warm-up,6,,"Six private reminders in one minute then one moving repair for five. Use 164 if 163 drops. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue. In 20 to 25 minutes keep one minute of private reminders. Use five minutes of supervised On your own for shift repair. If 163 drops, use five minutes of guided circuit practice before stretching on 164."
+163,164,s15-X163 s15-P163-1,Warm-up,6,,Six private reminders in one minute then one moving repair for five. Omit on short path. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue. In 20 to 25 minutes keep one minute of private reminders. Guide five minutes of circuit repair before stretching.
+164,165,s15-X164 s15-P164-1 s15-P164-2 s15-P164-3,Warm-up,6,,Six private reminders in one minute then one moving repair for five. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue. In 20 to 25 minutes keep one minute of private reminders. Use five minutes of supervised On your own for the reason repair between trips.
+165,166,s15-X165 s15-P165-1 s15-P165-2,Warm-up,6,,Six private reminders in one minute then one moving repair for five. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue. In 20 to 25 minutes keep one minute of private reminders. Use five minutes of supervised Partners for the reason repair as pairs rotate through stepping and the cooling sentence.
+166,167,s15-X166 s15-P166-2 s15-P166-1 s15-P166-3 s15-P166-4,Warm-up,6,,"Return both drawings face down in folders. Give six private reminders in one minute, explain marks to all for 30 seconds, then replay marked panels for 300 seconds including changes. Give six waves 45 seconds plus five to change. The final 30 seconds of independent replay use the first half of the retrieval minute. Use the remaining 30 seconds for the question and collection. Use 168 if 167 drops. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue. In 20 to 25 minutes keep one minute of private reminders. After reminders explain marks for 30 seconds. Fold panel retries into four supervised minutes of On your own on 167 or its 168 replacement. Use two waves of eight and seven pairs on eight inspected lanes with separate soft landings and mat spaces or relocate. Give each mover 50 seconds including the offer and reply plus ten to change."
+167,168,s15-X167 s15-P167-1,Warm-up,6,,Six private reminders in one minute then one moving repair for five. Omit if folded. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue. In 20 to 25 minutes keep one minute of private reminders. Fold the exchange repair into four supervised minutes of On your own. Use two waves of eight and seven pairs on eight inspected lanes with separate soft landings and mat spaces or relocate. Give each mover 50 seconds including the offer and reply plus ten to change.
+168,170,s15-X168 s15-P168-1 s15-P168-2 s15-P168-3,Groups: warm-up,2,,Return with folded check notes after all pending answers. Include the finish in round one. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue.
+169,170,s15-E5,On your own,5,,"Carry conduct privately into 169. Retry in round two. Give three waves of five pairs 100 seconds each. Within each 50-second turn guide the exchange and repeat unaided before switching, including five seconds to change. On the short schedule keep the second five-minute block unaided. Observe on 168 if shortened."
+169,170,s15-E1 s15-E2 s15-E3,Groups: return and repair,5,,Return privately at opening and retry movement in round one.
+169,170,s15-E4,On your own,5,,Return any folded answer at opening. Retry the reason in round three.
+170,171,s15-X170 s15-P170-1 s15-P170-2 s15-P170-3,Warm-up,1,,Give immediate private closure feedback. Remind six children of the corrected detail while stepping at entry. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue.

@@ -9,12 +9,18 @@ The shape of the day (where the readers' own checks fail most)
 21. A repair fixes the mistakes the exit can show, in a slot that is free. Two repairs never share one slot. The day before, the receiving day, the plan and handbacks.csv all say the same thing.
 22. When children take turns or the class rotates, multiply it out for the largest class, on every path, with the change time. If it does not fit, change the plan, not the sum.
 23. A fix goes everywhere the old wording stood: day page, student page, home page, key, section plan and ledger rows. Search for the old words, then read the fixed days once more from the top.
+42. Mend the piece itself. A new direction that works around a faulty sheet, map or question is not a fix.
 24. The short lesson is a real plan. When it gives a part fewer minutes, it says what is left out inside that part and how the minutes that remain are split. "Eight minutes together" with ten minutes of steps still in it is a hard fault. Never cut the check of every child, the time alone or the return of a paper.
 25. When the teacher works with a few, the page gives everyone else a task that lasts the whole time, with nothing new to hand out. "Others match the two pictures" for five minutes is a hard fault. So is a coaching minute at the start of class with no task for the rest.
 26. The student word limit in DEFAULTS.md covers everything one student must read alone that day, added together: the student page, every sheet, slip and question. Text the teacher reads aloud to everyone does not count, when the page says so and the minutes hold it. The lesson check counts the student page alone, so do the sum yourself for the longest path, with words() in scripts/lesson.py. Over the limit, first cut directions said twice, then split the day into two lessons. Never raise the limit, and never cut a source, a caution or a scored prompt.
 27. A paper handed back has its own minutes: opening the folder, one short cue the child can use alone (a picture for young children) and time to act on it. "Return the tickets as they get their folders" with no minutes is a hard fault. When the class has thirty, say how the papers reach them, such as already in the folders.
 28. A care note a teacher needs (a loss, a people, a faith, food, money at home) stands on the opener or the day page. A note in a hidden comment, a source file or the plan reaches nobody.
 30. In kindergarten to grade 2, when one adult cannot hear every child in the minutes given, every child answers alone in pictures first, and that sheet is the scored record. Then partners tell each other. The teacher privately hears the children whose sheet is unclear, on a named day with counted minutes.
+33. What the short lesson drops never holds the check of every child, a promised repair or the minutes of a station that stays. Read the drop line beside the part it cuts.
+34. One minute holds one or two actions. Return, mark, draw and check in a single minute is a hard fault. Name the action each minute holds and do them yourself, for the whole class.
+35. A plan for many misses needs its partner: say what the teacher does when only a few miss it.
+36. Practice for the whole class at once uses only moves that are safe on every child's spot. A jump, a throw or a mat move needs its own landing, space or mat for each child doing it at that moment, at the exit too.
+37. List every paper and supply the day touches: a sheet from an earlier day, what attaches it, what it goes into. One per child when each child needs it. A paper that changes hands carries its owner's number.
 
 Answers given away
 1. It is a hard fault only when the student can copy the answer to that same question: it was just said, or it is printed in the stem, the scene line or something the student holds.
@@ -22,12 +28,16 @@ Answers given away
 3. Never edit a page that has passed because of points 1 and 2.
 29. Read the page in order with each question covered. The title, the teacher's worked example and the class talk just before a question must not say its answer. Model on a different case, and mark up only what the next question does not ask for.
 31. A question sounds like a teacher talking to a student. No label pieces inside it ("Timeline. Correct the order. Credit.") and no wording from the standard. Say what to look at, what to do and what to write, in whole sentences. When a question has parts, letter them.
+38. Print student sheets, maps and diagrams unmarked. An answer printed on the sheet and "kept covered" is an answer given away. So is a frame, support or direction that names it.
+39. Partners who answer in turn get different cases when the answer is scored. A unit check uses a new case, not the practice again with the names changed.
+40. The teacher's model never makes the mistake the lesson is repairing.
 
 Keys
 4. A key never pays for repeating the teacher's words, for copying a list the student holds, or for a stereotype. Credit needs the particular thing the lesson taught.
 5. Every version of a task (each case, packet or text a student may be given) can earn every point. Solve each one before you stop.
 6. A "Meets" sample and the teacher's own model hold every piece the prompt asks for.
 7. A key in one section never contradicts a key in an earlier one. Search items.csv for the same place, person or idea.
+41. Work each question on the printed page, with its picture, grid and lines: the answer fits the space, the picture shows what the key says, and the direction names every blank. The key asks for nothing the prompt does not ask, and accepts other true reasons.
 
 Minutes and marking
 8. Table every minute of the day, on both paths: set-up, passing out, moving, collecting, clean-up, and time to act on a miss. A safety step the plan requires has its own minutes.
