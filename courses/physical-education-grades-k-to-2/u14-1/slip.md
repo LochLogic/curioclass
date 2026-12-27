@@ -4,7 +4,7 @@ course: physical-education-grades-k-to-2
 unit: 14.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Use as the blank response area for the day 159 student page. Read item 3 then 4a then 4b. Fold inward. Put private feedback on the back.
+teacher_note: Use as the blank response area for the day 159 student page. Read item 3 then 4a then 4b. Fold inward. Put private feedback on the back, with a ring for the circle walk and a hand for the welcome.
 ---
 # My moves
 
