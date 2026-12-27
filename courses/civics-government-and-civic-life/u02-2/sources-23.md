@@ -8,7 +8,7 @@ teacher_note: Read the historical lines and glosses aloud. Keep source copies av
 ---
 # Power and liberty in three clauses
 
-**U.S. Constitution • 1787 • public domain.** […] marks omissions. These clauses protected slavery without naming it. Underline the words that set each rule.
+**U.S. Constitution • 1787 • public domain.** […] marks omissions. These clauses protected slavery without naming it. Enslavers, most of them white, held Black people in bondage and claimed them as property. Underline the words that set each rule.
 
 **I.2** “Representatives and direct Taxes shall be apportioned […] by adding to the whole Number of free Persons, […] three fifths of all other Persons.”
 
