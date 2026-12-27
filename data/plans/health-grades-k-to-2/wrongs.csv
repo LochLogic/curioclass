@@ -556,7 +556,7 @@ s13-E14,It's safe to touch with an adult there.,,,M,"Name a true way the stove c
 s13-E15,It's safe to try medicine alone.,,,N,"Name any true harm to Bea from medicine taken without an adult, such as getting sick from the wrong medicine or too much. A rule alone isn't enough."
 s13-E16,It's safe to taste a little.,,,O,"Name any true harm from the cleaner, such as sickness if swallowed or hurt eyes or skin from a spray or spill. A rule alone isn't enough."
 s13-E17,Buckles are only for long rides.,,,P,"Name a true way the check protects the child, such as the buckle holding the child in a crash or sudden stop or the adult finding a loose buckle that wouldn't hold. A rule alone isn't enough."
-s13-X66,Sun Market alone.,,,E,For the location retry give the market and changed stall. For another missed step record only that step separately using the matching contrast in field 4.
+s13-X66,Sun Market alone.,,,E,"For the location retry the changed stall is what matters, so the stall alone counts and the market alone does not. For another missed step record only that step separately, using its retry row in Check day readings."
 s13-P62-1,Points to the hurt ankle alone.,,,x,Indicate a helper able to act on Ari’s hurt in either setting.
 s13-P62-2,"Teacher, come quick!",,,C,"Address a helper, name the hurt and ask for help."
 s13-P62-3,Send Kai away alone.,,,x,Show a way to get adult care for Kai.
@@ -596,7 +596,7 @@ s13-P66-11,Running works faster.,,,L,Link rolling to putting out the fire or sto
 s13-P66-12,The cook makes it safe to touch.,,,M,"Name a true way the pan could hurt the child, such as a burn or a hot spill."
 s13-P66-13,I can try either one.,,,N,"Name any true harm from medicine taken without an adult, such as getting sick from the wrong medicine or too much."
 s13-P66-14,A little cleaner is fine.,,,O,"Name any true harm from the cleaner, such as getting sick from eating the peach or hurt skin from touching the spill."
-s13-P66-15,The trip is too short to buckle up.,,,P,Say the seat and buckle hold the child in a crash.
+s13-P66-15,The trip is too short to buckle up.,,,P,Say the seat and buckle hold the child in a crash or keep the child from being thrown or hurt.
 s13-P66-16,Wait by the flowers.,,,Q,Locate the doctor at the staffed bread stall.
 s13-P66-17,Lean over the tea.,,,R,Mark a spot clear of the moving hot tea.
 s13-P66-18,Something happened.,,,C,Report the child’s breathing emergency.
