@@ -25,4 +25,4 @@ Use both sets of comments. Amend your individual draft in place. Mark the final 
 
 ## A separate argument
 
-Was the American Revolution radical? Define your test for radical change. Distinguish political power from equality in practice. Use details from the Declaration, Wheatley’s Dartmouth poem, Cornplanter’s address and one war map. Answer a counterclaim. Write in your notebook and submit separately.
+Was the American Revolution radical? Define your test for radical change. Distinguish political power from equality in practice. Use details from the Declaration, Wheatley’s Dartmouth poem, Cornplanter’s address and one war map. Answer a counterclaim. Write on loose paper and submit it separately.

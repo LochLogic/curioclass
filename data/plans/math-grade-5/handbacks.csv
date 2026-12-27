@@ -157,3 +157,24 @@ from_day,to_day,what,where,minutes,error,note
 132,133,s09-S1a s09-S1b1 s09-S1b2 s09-S1b3,On your own,7,,Return written feedback privately. Revise in color and collect. Allow three minutes for comparisons and four for explanations. Return scored work by day 134.
 133,134,s09-C1a1 s09-C1a2 s09-C1b1 s09-C1b2,Groups,4,,Return written feedback privately. Revise in color and collect. Return scored work by day 135.
 125,126,s09-P0,Warm-up,0,,Return the formative plot privately with the other papers.
+135,136,s10-X135,On your own,10,,Return privately at opening. Align zeros and check scale.
+136,137,s10-X136,On your own,10,,Return privately at opening. Trace both axis distances.
+137,138,s10-X137,On your own,10,,Return privately at opening. Check half steps and zero travel.
+138,139,s10-X138,On your own,10,,Return privately at opening. Check shared properties.
+139,140,s10-X139,On your own,10,,Return privately at opening. Test the first parallel pair.
+140,141,s10-X140,On your own,10,,Return privately at opening. Trace inheritance.
+141,142,s10-X141,On your own,4,,Return only after H1Q. Check corner marks.
+142,143,s10-X142,On your own,10,,Return privately at opening. Allow five each for sides and parallels.
+143,144,s10-X143,On your own,5,,Return privately at opening. Align starting terms.
+144,145,s10-X144,On your own,10,,Return privately at opening. Compare successive gaps.
+145,146,s10-X145,On your own,10,,Return privately at opening. Check rows and scales.
+146,147,s10-X146,On your own,5,,Return privately at opening. Reconnect readings and units.
+147,148,s10-X147,Launch,0,,Return privately at opening. Keep face down until response day.
+149,150,s10-X149a s10-X149b s10-X149c s10-X149d s10-X149e s10-X149f s10-X149g s10-X149h s10-X149i s10-X149j s10-X149k s10-X149l s10-X149m,Warm-up,0,,Return the assigned slip and revised checks privately before day 150.
+142,144,s10-H1Qa s10-H1Qb,On your own,4,,Return written feedback privately. Revise beside originals. Score day 148. Return decisions day 149.
+142,145,s10-M1,Warm-up,3,,Return written feedback privately. Revise beside originals. Score after day 146 and return day 147.
+144,146,s10-H1Ta s10-H1Tb,On your own,4,,Return written feedback privately. Revise beside originals. Score day 148. Return decisions day 149.
+147,148,s10-P1a s10-P1b s10-P1c s10-P1d,On your own,4,,Return written feedback privately. Revise beside originals. Score today. Return decisions day 149.
+147,148,s10-F1,On your own,2,,Return written feedback privately. Revise beside originals. Feedback only.
+148,149,s10-C1a s10-C1b,On your own,5,,Return written feedback privately. Revise beside originals. Score afterward.
+148,149,s10-C2a s10-C2b,On your own,3,,Return written feedback privately. Revise beside originals. Score afterward.
