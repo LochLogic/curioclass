@@ -23,7 +23,7 @@ Read or sign all cues. Offer a private response, a scribe, home language or extr
 - Day 28. Use School crossing for the three-place mat, car moves and library repair. Cover the action cards before each try. Give Pool gate with Pool choices face down. Secure the exit box before the half slip.
 - Day 29. Use Messages and bands opposite Periods. Fit by placing a tab at each named period. Use a second copy for loose bands if desired. Hide the reference. Give Exhibit strip with Exhibit visitors on the back.
 - Day 30. Use Bus stop and clinic opposite Chains. Clear both. Use Pick beside the two exit boxes and the sketch slip.
-- Day 31. Put Parcel building opposite Two workers. Keep Dates face down. Collect everything before alternating Job pictures 1 and 2. Print prompts once on the student page, with two history drawing boxes. Hide models, notes and all later prompts.
+- Day 31. Put Parcel building opposite Two workers. Keep Dates face down. Cover the machine on Two workers until the age answer is secure. Collect everything before alternating Job pictures 1 and 2. Print prompts once on the student page, with two history drawing boxes. Hide models, notes and all later prompts.
 - Day 32. Use Repair, then cover it. Give Retry opposite Badges. Keep the grade 3 note on the exit slip. Give private feedback with the handoff.
 
 On teaching days everyone shows an individual answer before paired talk. Hear one rotating pair, 45 seconds each. After both turns give a cue. Keep the first mark visible beside any change. Use the next repair to clarify unclear pictures in private before coaching.

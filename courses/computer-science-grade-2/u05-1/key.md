@@ -32,7 +32,7 @@ Keep this copy away during all checks. Read labels aloud. Check for a language b
 
 **s05-E2a** Join 1890 to 1950. Place the dated card beside the six ticks and show the whole interval.
 
-**s05-E2b** Age in years, here seven. Decode a punched field. Accept age or an equivalent reading.
+**s05-E2b** Seven years old. Decode the punched age. Accept a drawing, a directed mark at 7 or an equivalent reading of seven years. The heading alone is insufficient.
 
 **s05-E2c** It added up answers. Explain the change in the machine total. Speed optional.
 

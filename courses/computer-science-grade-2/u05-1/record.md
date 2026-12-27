@@ -7,12 +7,12 @@ credit: ours
 stretch: 5
 rows: 30
 exitlooks: 28;29;30;32
-factcols: Heard=13
+factcols: Heard=13;Link=30
 lookfors: E1a=1;E1b=1;E2a=1;E2b=1;E2c=1;E3b=1;E3c=1
 ---
 # Unit 5. Private skill record
 
-Use shown, shown with help or not yet seen. Leave unattempted parts blank. Write the day heard under Heard. Read the first two pool responses together. Record the user separately. For the exhibit distinguish the span from the comparison. For the job keep the link and action separate.
+Use shown, shown with help or not yet seen. Leave unattempted parts blank. Write the day heard under Heard. Read the first two pool responses together. Record the user separately. For the exhibit distinguish the span from the comparison. On day 30 record the interest and job match (s05-P30-X2) under Link and the computing action under E30 (action).
 
 On day 31 give one mark per machine, then span, meaning and help, then link and action. The interest supplies context. Use the child's own drawing or private turn. Never score a partner report. Hear up to seven private turns on day 31 and five on day 32, one minute each including 15 seconds to mark and move. Start with access needs. Flag unresolved speech for the handoff.
 

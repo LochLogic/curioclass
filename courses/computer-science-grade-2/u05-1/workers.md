@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 5.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Use the loose card beside the strip. Read labels in order. Keep separate answer spaces on the day page.
+teacher_note: Use the loose card beside the strip. Cover the right panel before handing out the sheet. Reveal it only after saving the age response. Keep separate answer spaces on the day page.
 ---
 # Two workers
 

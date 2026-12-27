@@ -263,7 +263,7 @@ s05-X30,A worker beside a computer doing nothing.,,,F,"Compose a work scene for 
 s05-E1a,Find the address.,,,A,Link the elevator to a need in the parcel building. Allow reuse.
 s05-E1b,Find the address.,,,A,Link the digital scale independently using the same choices.
 s05-E2a,Only 1890.,,,B,Place the dated card beside the six ticks and show the whole interval.
-s05-E2b,Just decoration.,,,C,Decode a punched field. Accept age or an equivalent reading.
+s05-E2b,Just decoration.,,,C,"Decode the punched age. Accept a drawing, a directed mark at 7 or an equivalent reading of seven years. The heading alone is insufficient."
 s05-E2c,It went out to ask people.,,,D,Explain the change in the machine total. Speed optional.
 s05-E3b,Birds with a room planner drawing a kitchen without a link.,,,E,Complete a link from shuffled pictures. Accept any credible pairing with the child’s choice.
 s05-E3c,The worker has a computer.,,,F,Draw the action in the last box. Accept any specific computing use for the chosen job even after a link error. Use the private turn if needed.
