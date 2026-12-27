@@ -24,7 +24,7 @@ Kachchh artisans today describe spinning and weaving local cotton. Their account
 
 Compare both places with Shaikh’s account. Compare the cotton and dates with the Kachchh account.
 
-Production note after Barnes and the Victoria and Albert Museum. Prepare cotton by cleaning and separating fibers. Twist them into continuous yarn. Cross threads to weave cloth. A block repeats a design. A resist keeps color out. A mordant helps dye bind. Finishing can involve several passes.
+**Production note after Barnes and the Victoria and Albert Museum.** Weaving crosses threads to make cloth. Processing cleans and separates cotton fibers. Dyeing uses dye to color material. A resist keeps dye out of selected areas. A mordant helps dye bind. Spinning twists fibers into yarn, a continuous strand. Block printing on cloth applies a design with a block. Finishing may take several passes.
 
 Number one possible sequence.
 
