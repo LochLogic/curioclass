@@ -72,13 +72,13 @@ block 2 turn 5,28,28 29 30 31 40 41 42,private folder,student,"Selected field br
 block 2 turn 6,29,29 30 31 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback. Use the opener excerpts.",yes 31 41
 block 2 revision,30,30 31 42,private folder,student,courses/career-pathways-grades-9-to-12/u02-1/revision.md with marked originals.,yes 31
 block 2 insert,31,31,private folder,student,Fresh selected questions and separate covered short key.,no
-block 3 comparison,32,32 33 34 35 36 37 38 39 40 41 42,private folder,student,"Selected compare sheet, wage record and map. Return written cue before revision.",yes 41
+block 3 comparison,32,32 33 34 35 36 37 38 39 40 41 42,private folder,student,"Selected compare sheet, wage record and map. Return written cue before revision. Place the dated pair from training.md beside the wage rows, including any matching cost or hours note. Keep full program and hiring details for day 39.",yes 41
 block 3 turn 1,33,33 34 35 36 37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 41
-block 3 turn 2,34,34 35 36 37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 41
+block 3 turn 2,34,34 35 36 37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback. For field 13 put the bus survey example under the flap. Keep club returns covered until day 35.",yes 41
 block 3 turn 3,35,35 36 37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 41
-block 3 turn 4,36,36 37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 41
-block 3 turn 5,37,37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 41
-block 3 turn 6,38,38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 41
+block 3 turn 4,36,36 37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback. For field 44 include the A to F stem display and a separate worked shuffled-group example under the flap.",yes 41
+block 3 turn 5,37,37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback. For field 45 include both reaches on a common scale with the 61-unit limit.",yes 41
+block 3 turn 6,38,38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback. For field 06 include the keyboard paths under the flap. Cover them before the order.",yes 41
 block 3 revision,40,40 41 42,private folder,student,courses/career-pathways-grades-9-to-12/u02-1/revision.md with marked originals.,yes 41
 block 3 insert,41,41,private folder,student,Fresh selected questions and separate covered short key.,no
 station kit,15,15 17 18 24 26 27 33 35 36,teacher cabinet,room,"Counted coins, card, scrap, school scissors, classroom clock, trial and twist fallback.",no
@@ -89,9 +89,9 @@ retry slip,15,15,private folder,student,Readiness retry with Unit 1 studio and m
 group rounds,42,42,private folder,student,Three covered repair rounds.,no
 teaching strip,15,15 16 24 25 33 34,private folder,student,Education trios. File results in field brief.,no
 field model,13,13 14 23 32,teacher cabinet,room,Withdraw model and picture prompts after use.,no
-metric ruler,17,17 18 26 27,field folder,student,One per architecture or interiors student. Supply a metric ruler or a paper copy with millimeters verified against 10 cm at actual size. Keep for scale orders and home use.,no
+metric ruler,17,17 18 26 27 35 36,field folder,student,One per architecture or interiors student. Supply a metric ruler or a paper copy with millimeters verified against 10 cm at actual size. Keep for scale orders and home use.,no
 ecology draw kit,18,18 27,teacher cabinet,room,"Two opaque containers and two distinguishable sets of six numbered slips. Supply two opaque folded paper pockets and twelve prepared labels for home or paper use. Mark each set 1 to 6, one red and one blue.",no
-ecology exit lists,18,18 27,covered exit,student,"Print both independently shuffled lists on each ecology order-055, one for shaded and one for open plots, each numbered 1 to 12 once. Supply the same covered order at home. Reveal only at the exit.",no
+ecology exit lists,18,18 27 36,covered exit,student,"Print both independently shuffled lists on each ecology order-055, one for shaded and one for open plots, each numbered 1 to 12 once. Supply the same covered order at home. Reveal only at the exit.",no
 block 2 revision,29,29 30,private folder,student,Draft on the existing turn and plan lines. Return a written cue on the problem and measure before the full revision.,no
 block 3 revision,39,39 40,private folder,student,Unscored draft on the selected piece and job study plan line. Keep written comments for revision on day 40.,no
 outside job card,43,43 44,closed check folder,student,Assign only one of four forms outside all studied clusters.,no
