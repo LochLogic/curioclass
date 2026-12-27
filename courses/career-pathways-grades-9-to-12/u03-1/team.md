@@ -3,13 +3,15 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 3.1
 stretch: 3
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 
 # 8. Across roles
 
 ## Field evidence
+
+Prepared for the 2026–27 school year. Please check these figures this school year.
 
 US Bureau of Labor Statistics, American Community Survey. Share of US workers in each industry who usually worked from home, 2019 to 2021. Each share covers the whole industry.
 
@@ -31,11 +33,15 @@ Field | Industry | 2019 | 2021 | Remote exchange, Curio Class, invented for prac
 
 ## Field 13 | Public service
 
+Prepared for the 2026–27 school year. Please check these figures this school year.
+
 US Government Accountability Office, 2022. In January 2020, 13 of 24 federal agencies reported that at least a quarter of employees worked remotely at least some of the time. By April all 24 did.
 
 Curio Class, invented for practice. You send a hearing calendar. A new clerk finds the time but asks which link works.
 
 ## Solar permits
+
+Prepared for the 2026–27 school year. Please check these figures this school year.
 
 US Department of Energy, 2021. A new system let local governments automate review of eligible home solar permits.
 
@@ -45,10 +51,14 @@ Curio Class, invented for practice. A new teammate misread your drawing labels. 
 
 How ready are you to work across experience levels as the field changes? Link present learning to the dated change. Support your judgment with this exchange or a class example. Name a next skill and explain why learning continues.
 
-__________________________________________________
+Learning and dated change ________________________
 
-__________________________________________________
+Evidence from the exchange _______________________
 
-__________________________________________________
+My readiness and why _____________________________
+
+Next skill _______________________________________
+
+Why keep learning ________________________________
 
 Written cue __________________  Revision on reverse __________________

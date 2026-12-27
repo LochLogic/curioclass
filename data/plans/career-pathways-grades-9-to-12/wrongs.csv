@@ -1061,8 +1061,8 @@ s03-B2,140 local jobs today.,,,A,Trace the first mismatch to the printed evidenc
 s03-B3,Four months and $350 for the whole route.,,,K,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-B4,I would pick the highest paying job instead of a program.,,,B,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-Q1,I know I looked widely because my cards had different wages,,,E,Trace the first mismatch to the printed evidence. Use the register repair.
-s03-Q2,Luck made it happen. I cannot say when anything changed.,,,F,Trace the first mismatch to the printed evidence. Use the register repair.
-s03-Q3,"The seat opened right before registration closed and that got me started sooner. Luck decides everything, so there is nothing for me to do",,,F,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q2,Luck did everything. I cannot tell when the opening mattered.,,,F,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-Q3,"The seat opened in time. Luck decides everything, so there is nothing for me to do.",,,F,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-Q4,"I did an inventory task, then I put stock control on my list. That task mattered most",,,G,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-Q5,"I did an inventory task, then I put stock control on my list. That task mattered most",,,G,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-Q6,"The job offers training and I would have to travel, but the small share of women means they can't do it",,,D,Trace the first mismatch to the printed evidence. Use the register repair.

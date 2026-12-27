@@ -3,11 +3,13 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 3.1
 stretch: 3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
 # Which headings match?
+
+Prepared for the 2026–27 school year. Please check these figures this school year.
 
 US Bureau of Labor Statistics, 2025. Eleven months excluding October. Table 37 covers full-time wage and salary workers age 16 and older across occupations.
 
