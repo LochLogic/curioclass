@@ -11,9 +11,9 @@ credit: Curio Class
 
 20B, archaeological survey summary.
 
-**Ajanta.** Cave 16 has murals, or wall paintings, from the late fifth century CE. An inscription names its donor, Varahadeva, a minister of Vakataka king Harisena.
+**Ajanta.** Cave 16 has murals, or wall paintings, from the late fifth century CE. An inscription names its donor, Varahadeva, a minister of Vakataka king Harisena. The Vakatakas and the Guptas were separate ruling families in the same century.
 
-22A and 20A, original summaries.
+22A, 22F and 20A, original summaries.
 
 Date ______  Donor ______  Evidence ______
 
