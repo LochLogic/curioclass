@@ -4,9 +4,11 @@ course: science-grade-8
 unit: 6.4
 version: draft
 credit: ours
-teacher_note: Start alone on day 149. Finish on day 150. Return written feedback on day 151. Revise before scoring on day 154.
+teacher_note: Start alone on day 149. Finish on day 150. Check student numbers at collection and sort originals by number. Return written feedback on day 151. Date the revision before scoring on day 154.
 ---
 # Root record
+
+Student number ___    Started on ___
 
 [[s06-P2]]
 
@@ -38,4 +40,4 @@ ____________________________________________________
 
 ____________________________________________________
 
-Comment ___    Dated revision on back ___
+Comment ___    Revised on ___    Write your revision on the back.

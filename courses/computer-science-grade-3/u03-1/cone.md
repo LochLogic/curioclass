@@ -27,7 +27,7 @@ My prediction for both passes ______ / ______
 
 My run ______ / ______
 
-Swap the question for [Cone one square ahead?].
+My new question [____________________]
 
 Reset and try again. Pass one ______ Pass two ______
 

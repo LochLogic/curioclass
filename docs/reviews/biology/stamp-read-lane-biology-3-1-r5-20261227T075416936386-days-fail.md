@@ -1,0 +1,54 @@
+STATUS: FAIL
+Line: days biology 26-29
+
+I read all four days in order, the section plan and all eight pieces, the complete unit plan, the relevant course rules and ledger rows, and the incoming and outgoing handoffs. The classroom sequence develops a coherent account of plant matter and energy. All four exits use fresh cases. Two practice questions disclose part of their own answers, and the home sequence loses the initial model needed for revision. These three findings need correction before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `courses/biology/u03-1/d026.md:57–61`, `readiness.md:33`, `items.csv:165` | FIRM | key | P26-5 asks students to add a separate energy path. The sheet they hold supplies the complete path from light through food to work and warmth. The teacher also reads that direction aloud. Students can reproduce the energy component of the judged answer directly. This breaks `AGENTS.md:110–113` and the instruction at day 26 line 57 to withhold independent answers. | Replace `readiness.md:33` with “On your seedling drawing, add a separate energy path. Label its source, where energy is stored and where it goes.” Keep the worked repair on the plant-and-eater example. Have students transfer it to their own seedling drawing. |
+| `courses/biology/u03-1/d026.md:84–85`, `d028.md:86` | FIRM | handoff | Unit plan `s03.md:28` requires an initial model on day 26 and its revision on day 28. Classroom line 61 creates the dated seedling model. At home, students trace the carbon returns and draw energy separately, then are told to save a first model they were never directed to make. Day 28 asks them to date and revise that drawing. The prescribed home sequence loses the seedling model. | Within day 26's existing 20-minute Trace part, keep ten minutes for P26-4. Give five minutes to the two carbon returns and five to a dated whole-seedling drawing showing possible reserve destinations and a separate energy path. Save that drawing with the grid for day 28. |
+| `courses/biology/u03-1/d027.md:40–44`, `cohorts.md:15`, `items.csv:168` | FIRM | key | P27-2 asks how to resume safely after a whole group is missing. The procedure explicitly names that exception and supplies the complete restart condition, which the teacher has just read aloud. The location of the pause still requires inspecting the steps, but the restart answer can be copied directly. This breaks `AGENTS.md:110–113` and kit 21 rule 11. | Preserve the safety directions. Give P27-2 a specific proposed replacement that students must evaluate against the procedure. Use the revised row below. Check the stop point and replacement decision before handling. |
+| `courses/biology/u03-1/d028.md:48`, `d029.md:47` | SOFT | engine | Both board checks require inspecting every answer and describe a response to widespread errors. Neither specifies what happens to the few students who reverse a gas arrow or miss a multiplier when everyone else is ready. I2 is present, but the smaller response is underspecified under `lessons.txt` point 35. | On day 28, cue individual students to identify the air side and redraw before lowering boards. On day 29, have individual students circle repeated groups and show a corrected count before the reveal. |
+| `courses/biology/u03-1/d028.md:56–58` | SOFT | timing | Students receiving the full L repair have only ten minutes of unequivocally independent model revision. The explicit engine's nominal floor is 13 minutes. Ten of 50 minutes is 20%, five percentage points below 25%, within the SOFT allowance in `ENGINES.md:81,156`. The first five minutes currently assign both input labeling and the procedure repair to those students. | Use two minutes for a modeled unstable-reading interruption and three for each student to mark the stopping point independently and label model inputs. Retain the ten-minute revision. That gives 3 + 10 = 13 independent minutes while preserving the five-minute repair slot. |
+
+**Counts: 3 FIRM, 2 SOFT**
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 26 | 2 | 0 |
+| 27 | 1 | 0 |
+| 28 | 0 | 2 |
+| 29 | 0 | 0 |
+
+The shared board-check finding is counted once on day 28.
+
+**Data fixes for the lead**
+
+- `data/plans/biology/items.csv:168`, `s03-P27-2`. Retain the ID, day, code and practice classification. The day 27 goal is “Set matched light and dark cohorts and record initial mass and conditions.” Section plan `u03-1.md:100` requires stopping for a missing cohort or spill and resuming only with a safe matched set. Preserve both demands.
+  - `stem` = `One whole group is missing. Mark where you pause in the procedure. A replacement has ten seedlings but is two days older. Decide whether you can restart with it. Explain what you must do before continuing.`
+  - `answer` = `Stop at the group check and report the missing group. Reject the older replacement because age would also change. Resume only after the teacher verifies a matched set or provides a complete matched paper record.`
+  - `steps` = `Identify the first group check, report the missing group, compare ages and require a verified matched set before resuming.`
+  - `samples` = `I stopped at step 1 and told the teacher. The older group changes age as well as light. I need a verified same-age group or the matched paper record. | Ten seedlings are enough, so I can restart with the older group.`
+- `data/plans/biology/wrongs.csv:192`, `s03-P27-2`. Change `shown` to `Ten seedlings are enough, so I can restart with the older group.` Retain error `L` and the existing note.
+
+**For the layer above**
+
+- `courses/biology/u03-1/readiness.md:33` needs the replacement direction in finding 1. The supplied piece currently prevents an independent energy-path response. No change to the unit goal, section timing, progression or safety procedure is needed.
+
+**Checked / not checked**
+
+- **Mechanical checks.** Both requested `dayshape.py` reports ran. Neither named section 3.1 or days 26–29. The full `lesson.py check` encountered the sandbox's missing writable temporary directory. The scoped retry with printing disabled reported zero failures for all four days and eight pieces. `frame.py check biology` reported zero failures. The full nonprinting retry reported zero failures on the four day pages before the remaining repository checks continued. Printed page dimensions and fold alignment remain unverified.
+- **Engine and minutes.** Day 26 totals 10 + 5 + 5 + 20 + 7 + 3 = 50. Day 27 totals 5 + 5 + 15 + 15 + 5 + 5 = 50. Day 28 totals 5 + 8 + 9 + 15 + 5 + 5 + 3 = 50. Day 29 totals 5 + 8 + 9 + 18 + 5 + 5 = 50. Each short path removes five minutes. The home paths total 40, 40, 35 and 38 minutes respectively. Warm-ups retrieve visible work, the designated Show lines have teacher checks, and each final ticket reaches every student.
+- **One adult.** Day 26's scan uses 30 × 2 seconds = 60 seconds. Each day's marking uses 30 × 20 seconds = 10 minutes. The live balance rotation permits 10 × 1 minute = 10 minutes including transitions. Five sinks serving six successive 45-second washes take 270 seconds, leaving 30 seconds within five minutes. The one-teacher class of 30 uses the supplied records. No timing failure was established on either classroom path.
+- **Reading load.** Used `lesson.words()` on student prose, item stems, exits and relevant pieces. The new page and exit totals before read-aloud exclusions are 281, 250, 286 and 190 words. Day 26 excludes the 57-word Whole plants reading, the 38-word grid task and the spoken readiness sheet. Day 27 includes the 43-word folded return and excludes the 54-word P27-4 and spoken procedure. Day 28 excludes the 92-word definition box. The independent workload fits the section's 260-word allowance with the stated read-aloud arrangements. Kit 21's teacher-page allowance supersedes the older 750-word default.
+- **E26, `items.csv:127`.** Taught at `d026.md:41,49,59–61,118–120`. Checked the whole-plant record, leaf frame, readiness sheet, preceding returns and teacher model. The rooting cuttings and opposing dry-mass changes under shared fresh gain remain withheld. The practice disclosure in finding 1 does not supply this exit's complete account.
+- **E27, `items.csv:128`.** Taught at `d027.md:36–50,56–60` and `cohorts.md:15–27`. Checked the setup record, practice reference, leaf comparison, folded return and generated slip text. The premature watering is a fresh exception. The return supplies measurements after the decision, without a completed log. The exit itself passes the answer-disclosure check.
+- **E28, `items.csv:129`.** Taught at `d028.md:40–52,56–58,121–133`. Checked the steady-light frame, unchanged blank, word box, revised model and teacher explanation. The pulse-and-screen comparison is new and requires applying the gas and energy account.
+- **E29, `items.csv:130`.** Taught at `d028.md:50–52,129–133` and `d029.md:39–55,110–128`. Checked the teacher's reveal column, garden leaf, stem translation and partial inventory. The single-cell equation and complete inventory remain withheld. Both sides contain 6 carbon, 12 hydrogen and 18 oxygen atoms. The three-sugar practice corrections are 36 hydrogen and 54 oxygen, with 18 sugar carbons.
+- **Handoffs.** Checked the day 25 return, day 26 readiness repairs, successive C/D/L repairs and day 30's receipt of A/C against the pages and handback rows. Day 34's section plan reserves the subunit repair at `u03-3.md:88`. Its day page is unwritten, so actual receipt remains unverified.
+- **Sources and safety.** Checked [NASA's fast carbon cycle](https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/), [Díaz-Ruiz and colleagues' bean seedling study, pp. 204–205](https://hrcak.srce.hr/file/49504), and [NSTA's school science safety guidance](https://www.nsta.org/nstas-official-positions/safety-and-school-science-instruction). These support the background matter transfers, reserve redistribution, whole-plant accounting and supervision precautions. The numerical classroom records remain identified as invented. No unsafe handling or required personal disclosure was found. The earlier learning links were checked against repository pages where needed. Anticipated error frequencies remain from memory as labeled by the unit plan. Classroom pacing, equipment availability and actual drying results were not tested.
+- **Scope.** No files changed. No rendered-art quality review or separate blind key read was performed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:biology:26": {"courses/biology/u03-1/d026.md": "e6dda6250a2043f6"}, "day:biology:27": {"courses/biology/u03-1/d027.md": "e2754a968db29081"}, "day:biology:28": {"courses/biology/u03-1/d028.md": "1677b78ea0ba4e47"}, "day:biology:29": {"courses/biology/u03-1/d029.md": "54abf94f6043b803"}} -->

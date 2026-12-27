@@ -45,7 +45,7 @@ credit: ours
 
 **s02-E4** Washington presided. Madison shaped the Virginia Plan and recorded debates. Hamilton argued for strong national power. Franklin urged agreement. Sherman helped broker representation. Delegates created a stronger national government with divided branches and federal and state powers. Some specific protections remained, but they rejected adding a general bill of rights at the Convention. The House used population and the Senate equal state representation. Counting three fifths of enslaved people for representation and direct taxes increased slaveholding states' representation without giving enslaved people votes. Congress could not prohibit the covered importation before 1808. The clause did not abolish slavery then. The fugitive slave clause required return of people escaping enslavement. These choices protected slavery. The importation limit shielded enslavers’ access to forced labor. Return on claim protected enslavers against loss of control. Credit equivalent reasoning. Count a carried error once.
 
-**s02-E5** F is Federalist: many interests make an oppressive majority harder to form. R is Anti-Federalist: representing such a large country adequately could require too many members for an assembly to function well. Federalists argued divided state and national authority and competing branches restrained power. Critics feared broad national powers would overwhelm those limits and the states. Both sought limited government but disagreed about safeguards. Many Federalists considered enumerated powers sufficient. Opponents demanded explicit rights protections. Promises to recommend amendments persuaded some hesitant ratifiers. The Constitution was ratified before the Bill of Rights was adopted in 1791, and opposition continued. R links adequate representation to the danger of an unwieldy assembly. Accept either wording for that tradeoff. Credit equivalent reasoning. Count a carried error once.
+**s02-E5** F is Federalist: many interests make an oppressive majority harder to form. R is Anti-Federalist: representing such a large country adequately could require too many members for an assembly to function well. Federalists argued divided state and national authority and competing branches restrained power. Critics feared broad national powers would overwhelm those limits and the states. Both sought limited government but disagreed about safeguards. Many Federalists considered enumerated powers sufficient. Opponents demanded explicit rights protections. The prospect of written protections reassured some hesitant ratifiers. Others doubted that a recommendation would become binding or still opposed the proposed powers. The Constitution won ratification before the Bill of Rights was adopted in 1791. R links adequate representation to the danger of an unwieldy assembly. Accept either wording for that tradeoff. Award the last cell only for both reasons and the correct year and order. Credit equivalent reasoning. Count a carried error once.
 
 **s02-P30-1** Other residents lack the same means of challenge. Credit equivalent reasoning. Count a carried error once.
 
@@ -54,3 +54,29 @@ credit: ours
 **s02-P30-3** Inclusion in the count does not establish eligibility. Credit equivalent reasoning. Count a carried error once.
 
 **s02-P30-4** Attendance need not guarantee access to a written record. Credit equivalent reasoning. Count a carried error once.
+
+## Day 30 repair master
+
+Use the letter beside the missing component. Accept equivalent explanations grounded in the assigned case.
+
+**A • s02-P30-18** The unelected board alone sets the tax. Merchants can support repairs yet object because no representatives they elect approve the tax.
+
+**Q • s02-P30-8** People already hold a natural right to liberty before any ruler issues a permit.
+
+**R • s02-P30-9** The hearing requirement binds the governor too. Denying it puts personal orders above law.
+
+**S • s02-P30-10** The wall protects residents from flooding, so its benefit extends to the community.
+
+**T • s02-P30-11** Government should secure rights. Jailing people without cause threatens their liberty.
+
+**U • s02-P30-12** Congress lacked a separate national executive to compel delivery and depended on the state to act.
+
+**V • s02-P30-13** Each state has one vote. Eight exceed the seven needed for ordinary substantive business but fall short of nine for borrowing. An amendment also needs confirmation by all thirteen state legislatures after congressional agreement.
+
+**W • s02-P30-14** Congress can levy the tax itself instead of relying on state contributions. The executive carries out the law.
+
+**X • s02-P30-15** The limit was a specific protection for challenging detention. Delegates rejected adding a general bill of rights.
+
+**Y • s02-P30-16** The larger population accounts for more House seats. Each state has two Senate seats regardless of population.
+
+**Z • s02-P30-17** Forced separation could keep the sisters from sharing daily care and support. Accept another supported effect on family life.
