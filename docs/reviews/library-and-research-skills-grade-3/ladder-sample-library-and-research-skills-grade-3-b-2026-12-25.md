@@ -117,3 +117,41 @@ Section 2.1 lines 271 to 274 prescribe the repeated forms for G and H. The unit 
 | **All** | **4** | **4** | **0** |
 
 Each findings row counts once. The two related safety retries share one rule 4 finding.
+
+
+## Fixes applied (2026-12-25)
+
+- Day 16 FIRM, applied. The separate entry in storm.md did not establish a second listener. Both clerk entries now report personal hearing before reading the other accounts. The opener, section and days 15, 16, 17 and 20 trace the evidence to the clerk. The bell order supports Ari, but the first thunder time stays open.
+- Day 16 FIRM, applied. Ask about conflicting times before modeling. For early misses use two minutes in Teach, two in Together and six alone. Combine the day 15 maker repair with the first contrast. For first widespread misses in Together use 1 minute to ask and scan, 2 on turtles, 2 on listeners and 2 to retry and distinguish opinion. Six solo minutes recheck the evidence. Both routes protect four minutes for notes.
+- Day 12 FIRM, applied. The school request repeated day 9 and the doll repeated day 11. Replace both in the section bank and slips. Remove the school line from the mask message because it identifies the group. Correct Jo because the second example joins four unrelated words. Keys, samples, wrongs and feedback now follow those tasks.
+- Day 16 FIRM, applied. The old practice prompt labeled both strips as safety. Match a cloud and a shelter action to the two questions with evidence, then repair two misplaced notes and credits. The seat exit stays unchanged.
+- Day 12 SOFT, applied. Preplace each slip under the repair sheet. Close practice first. Ten readings at 15 seconds, three full minutes alone and 30 seconds for collection fit six minutes.
+- Day 16 SOFT, applied. Recall day 7’s reference shelf and grade 2’s picture dictionary. Ask for sketches of the sources before the two requests.
+- Day 22 SOFT, applied. Read My search, My boxes and the early prompt in minute one. Read the index and full panels during eight search minutes or the short set during five after the replay. Leave nine minutes alone.
+- Day 28 SOFT, applied. Code “Add the year” as x and point to the existing year. Reserve F for praise such as “Great job!” The useful, courteous change criterion stands.
+
+### Key lines in pieces
+
+Checked 77 Markdown pieces under the course, excluding numbered days and key-* files. No matches for Key:, Answer: or Right answer, ignoring case. No child keys moved and no teacher-only matches left.
+
+### Course gate
+
+Three failing lines before, all kit21 look_back. Zero after, zero new. All three repaired. The day counter uses lesson numbers even for weekly meetings. Day 15 now recalls day 3’s maker and purpose, day 16 uses day 1’s map and day 17 recalls day 3’s title and maker. The day 7 and 10 reviews still run. No template points left. The local gate could not verify every rendered page count.
+
+### For the lead: sweep
+
+- Section plans, unit 1. Check unused inquiry pieces for lost-session branches, return folders and time to read and file. Unit 2 needs a private meaning check before confirming a search.
+- Section plans, unit 2. Compare unused response banks to earlier checks and immediate revisions. Watch for unchanged decisions under new names and for launch time spent passing out different versions.
+- Section plans, unit 3. Check whether independent witnesses actually observed the event. Check every shared panel and its opener.
+- Section plans, unit 4. Budget retries after a full board scan and preserve step-by-step self-checks when cards return.
+- Data, unit 4. Check feedback codes for a request that overlooks an existing feature versus praise alone.
+
+### For the lead: read again
+
+- Version 2 checks are s02-X12f, s02-X12g, sC-B14-1, sC-B14-13, sC-X14 and s04-E7. Day 12 gives one slip only. Day 14 scores one assigned reply with sC-X14. Read its full printed set, sC-B14-1 through sC-B14-16. The day 28 sitting includes s04-E4, s04-E5, s04-E6 and s04-E7.
+- Version 2 practice rows are sC-P14-6, sC-P14-8, sC-P14-9, s03-P16-5 and s04-P26-5. Recheck the edited pages and their shared material. The independent day 16 and day 26 checks retain their prompts and keys.
+- The day 12 goal ends “ending with one fresh try” and s02.md field 7 says “finish with a fresh independent try (6).” Day 14 requires “small-group reteach of the missed step from the mid-year sheet, ending with one fresh try” and frame.md specifies “reteaches the missed step in small groups from the sheet, ending with one fresh try.” Both still require the missed move.
+
+### Ledger for the lead
+
+No ledger edits. Replace day 12 “club page school request” and “doll password comparison” with the outgoing mask message and Jo’s mistaken claim. Replace day 14 “potter interview” and “riddle for a photo” with paper fan making and the optional story fields. Link day 26 “three-face scale” to day 5 “pointing self-check.” Both late leans stand as recorded above.

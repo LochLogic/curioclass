@@ -113,3 +113,44 @@ No sampled goal requires a change to the progression, frame or scope. The shorte
 | 21 | 0 | 1 | 0 |
 | 26 | 1 | 1 | 0 |
 | **All** | **3** | **8** | **0** |
+
+
+## Fixes applied (2026-12-25)
+
+- Day 3 FIRM, applied. Confirmed the missing branch against scope-and-sequence.md 194 to 200. In u01-1.md and d003.md the combined session now returns day 1 labels, skips day 2 papers and coaching, and sorts all three questions twice. Minutes are 3 + 1 + 5 + 1 + 5 + 3 + 7 + 4 + 3 + 3. The 30-minute option saves 1 reading, 1 title match, 1 correction and 2 filing minutes.
+- Day 14 FIRM, applied. Job 13 repeated the photo bargain in s02-E4 immediately after revision. On the new story form protect both name and town because they identify the writer. Ink color need not be withheld. The sheet, numbered key, shared key, examples, errors, source and handback agree.
+- Day 26 FIRM, applied. The original correction changed little more than a preposition. All paths now use the teacher’s sketch to retell the count with credit to Luz’s log. Keep the full header and leave duration unknown.
+- Day 14 SOFT, applied. Job 1 asks about making a paper fan beyond its color. Asking how to fold it works. Repeating the color request fails.
+- Day 14 SOFT, applied. Jobs 9, 12 and 14 rehearse finding a missing result, helping as the adult and counting the parts of one example. The fresh jobs still require a log, the reader’s response and a reasoned choice.
+- Day 14 SOFT, applied. Preplace closed packets and mask other jobs. The demonstration takes three minutes. Four minutes cover launch and one reading per assigned case, followed by 3.5 alone and 0.5 to collect.
+- Day 14 SOFT, applied. Four groups cover jobs 1 to 4, 5 to 7, 8 to 11 and 12 to 16. Follow a marked correction with a separate independent case, retaining the missed-session notebook comparison and private second cue.
+- Day 3 SOFT, applied. The regular path takes 4 + 5 + 4 + 13 + 9. Opening folders gets one minute and reading gets five. The shorter park rehearsal leaves three minutes to file after both listener turns and the correction.
+- Day 21 SOFT, applied. Preassign animals. Spend two minutes drawing and checking links including a retry, two acting and one finding assignments. The short path omits Partners and allows three minutes for the account and answer plus one to collect.
+- Day 7 SOFT, applied. Check every child’s whole-strip choice before confirming the restriction. Mime both actions and check again on widespread misses.
+- Day 26 SOFT, applied on the pages. After both notes go face down, reuse day 5’s faces privately for each team step and record a success and change. The ledger link is for the lead.
+
+### Key lines in pieces
+
+Checked 77 Markdown pieces under the course, excluding numbered days and key-* files. No matches for Key:, Answer: or Right answer, ignoring case. No child keys moved and no teacher-only matches left.
+
+### Course gate
+
+Three failing lines before, all kit21 look_back. Zero after, zero new. All three repaired. The day counter uses lesson numbers even for weekly meetings. Day 15 now recalls day 3’s maker and purpose, day 16 uses day 1’s map and day 17 recalls day 3’s title and maker. The day 7 and 10 reviews still run. No template points left. The local gate could not verify every rendered page count.
+
+### For the lead: sweep
+
+- Section plans, unit 1. Check unused inquiry pieces for lost-session branches, return folders and time to read and file. Unit 2 needs a private meaning check before confirming a search.
+- Section plans, unit 2. Compare unused response banks to earlier checks and immediate revisions. Watch for unchanged decisions under new names and for launch time spent passing out different versions.
+- Section plans, unit 3. Check whether independent witnesses actually observed the event. Check every shared panel and its opener.
+- Section plans, unit 4. Budget retries after a full board scan and preserve step-by-step self-checks when cards return.
+- Data, unit 4. Check feedback codes for a request that overlooks an existing feature versus praise alone.
+
+### For the lead: read again
+
+- Version 2 checks are s02-X12f, s02-X12g, sC-B14-1, sC-B14-13, sC-X14 and s04-E7. Day 12 gives one slip only. Day 14 scores one assigned reply with sC-X14. Read its full printed set, sC-B14-1 through sC-B14-16. The day 28 sitting includes s04-E4, s04-E5, s04-E6 and s04-E7.
+- Version 2 practice rows are sC-P14-6, sC-P14-8, sC-P14-9, s03-P16-5 and s04-P26-5. Recheck the edited pages and their shared material. The independent day 16 and day 26 checks retain their prompts and keys.
+- The day 12 goal ends “ending with one fresh try” and s02.md field 7 says “finish with a fresh independent try (6).” Day 14 requires “small-group reteach of the missed step from the mid-year sheet, ending with one fresh try” and frame.md specifies “reteaches the missed step in small groups from the sheet, ending with one fresh try.” Both still require the missed move.
+
+### Ledger for the lead
+
+No ledger edits. Replace day 12 “club page school request” and “doll password comparison” with the outgoing mask message and Jo’s mistaken claim. Replace day 14 “potter interview” and “riddle for a photo” with paper fan making and the optional story fields. Link day 26 “three-face scale” to day 5 “pointing self-check.” Both late leans stand as recorded above.
