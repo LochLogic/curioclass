@@ -16,13 +16,13 @@ Keep the step cards, scripts, examples, practice maps, feedback and this sheet o
 
 **2.** Keep both foods visible. “How could that snack help Fia fill the packets?”
 
-**3.** “Oren got plenty of sleep. Today is the bird count. Oren must listen for bird calls.” “Why might feeling rested matter on the bird count?”
+**3.** “Oren got plenty of sleep. Today Oren’s class will count birds.” “Why might feeling rested matter on the bird count?”
 
 **4.** “Mika’s toe still hurts after many days. It looks just the same.” “When should Mika tell a grown-up about getting care?”
 
 Turn the sheet over.
 
-**5.** “Arielle feels fine. A grown-up has planned a checkup together.” “Why might a visit help even now?”
+**5.** “Arielle feels fine. A grown-up has planned a checkup.” “Why might a visit help even now?”
 
 **6.** “Nico feels very hot at school. Here’s the empty office. Here’s the school nurse by the bell. Here’s a classmate by the books.” “Show where Nico can find help now.”
 
@@ -34,9 +34,9 @@ Turn the sheet over.
 |---|---|---|---|
 | 1 | One offered choice. Accept either food. Credit a clear selection even without a reason. | Circle the peaches. | Pick a food that isn’t there. |
 | 2 | A short written or dictated reason linking the choice to energy, easing hunger or another fitting benefit. Credit a clear link even if the first mark is missing. | The peaches could give her energy to keep filling bags. | It matches the bag. |
-| 3 | Connect feeling well to attention, readiness or taking part. A picture of catching a call works. | It could help Oren notice a quiet chirp. | Oren slept. |
+| 3 | Connect feeling well to attention, readiness or taking part. A picture of Oren noticing a bird works. A bird alone doesn’t show the link. | It could help Oren notice a quiet chirp. | Oren slept. |
 | 4 | Recognize the continuing hurt as a reason to tell a trusted adult now about seeing a doctor or nurse. No diagnosis. | Tell now. It still hurts. | Wait for a mark to show. |
-| 5 | Recognize routine care while well. Credit checking growth or how the child is doing. | The nurse can see how Arielle is growing. | Only sick people go. |
+| 5 | Recognize routine care while well. Credit any true way a visit helps a child who feels fine, such as checking growth, seeing how the child is doing or giving a vaccine. | The nurse can see how Arielle is growing. | Only sick people go. |
 | 6 | Mark the nurse at the bell. Credit another reachable trusted school adult if the child supplies both role and place. A request through a peer must reach such an adult. | Circle the bell panel with the nurse. | The empty office. |
 | 7 | Select the doctor in the van or supply another available clinician and location. Distinguish doing the checkup from giving directions. | Mark the doctor’s van. | The guard at the corner can do it. |
 
