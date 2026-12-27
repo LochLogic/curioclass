@@ -23,6 +23,8 @@ Add verbs to the branches. Draw another branch for a third pressure.
                                    Mill output
     Access to power > _______    ↗
 
+Imagine investors pay to drain and strengthen a muddy road. Draw one delivery to or from a mill. What changes if a flood closes the road? ______
+
 ## Invented cloth market
 
 Plot both sets. Each step across represents one roll.

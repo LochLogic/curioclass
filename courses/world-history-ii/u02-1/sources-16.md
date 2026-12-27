@@ -29,4 +29,8 @@ Observation ______  What a food surplus makes possible ______
 
 Claim about land ______  Detail ______  Reason ______
 
-Power ______  Cotton supply ______  Buyers ______
+How did coal help power factory machines? ______
+
+In one sentence, explain how the change in job choices and the use of steam power could come together in a factory.
+
+Who forced people to grow cotton? ______  Where was cloth sold? ______
