@@ -56,11 +56,22 @@ own decision,10,10 11 12,closed folder,student,"decision.md and two attached job
 values decision,10,10 11 12,closed folder,student,"choice.md, updated on day 9 and revised after the written feedback returned on day 10. Score this version only.",yes 11
 block 1 comparison,13,13 14 15 16 17 18 19 20 21 22 23 40 41 42,private folder,student,"Day 13 sheet with the table, first job, posted offer and map, job record on the back. Day 14 half sheet with the second job, practice jobs A and B and the program step. Separate entry and experienced rates in manufacturing, construction and warehousing. Return written cue before revision.",yes 22 41
 block 1 turn 1,15,15 16 17 18 19 20 21 22 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback.",yes 22 41
-block 1 turn 2,16,16 17 18 19 20 21 22 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback.",yes 22 41
-block 1 turn 3,17,17 18 19 20 21 22 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback.",yes 22 41
-block 1 turn 4,18,18 19 20 21 22 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback. Leadership & Operations compares visitor demand and staffed capacity displays to reallocate nine posts. Retain both displays.",yes 22 41
-block 1 turn 5,19,19 20 21 22 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback. Leadership & Operations reuses the visitor demand and staffed capacity displays to audit all three revised hours.",yes 22 41
-block 1 turn 6,20,20 21 22 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback.",yes 22 41
+block 1 turn 2,16,16 17 18 19 20 21,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback.",no
+block 1 turn 2,21,21 22,private folder,student,Corrected copy filed on 21 with its marked original and written feedback.,yes 22
+block 1 turn 2,40,40 41 42,private folder,student,Packet copy after the unit plan day. Keep the marked original and written feedback with it.,yes 41
+block 1 turn 3,17,17 18 19 20 21,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback.",no
+block 1 turn 3,21,21 22,private folder,student,Corrected copy filed on 21 with its marked original and written feedback.,yes 22
+block 1 turn 3,40,40 41 42,private folder,student,Packet copy after the unit plan day. Keep the marked original and written feedback with it.,yes 41
+block 1 turn 4,18,18 19 20 21,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback. Leadership & Operations compares visitor demand and staffed capacity displays to reallocate nine posts. Retain both displays.",no
+block 1 turn 4,21,21 22,private folder,student,Corrected copy filed on 21 with its marked original and written feedback.,yes 22
+block 1 turn 4,40,40 41 42,private folder,student,Packet copy after the unit plan day. Keep the marked original and written feedback with it.,yes 41
+block 1 turn 5,19,19 20 21,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback. Leadership & Operations reuses the visitor demand and staffed capacity displays to audit all three revised hours.",no
+block 1 turn 5,21,21 22,private folder,student,Corrected copy filed on 21 with its marked original and written feedback.,yes 22
+block 1 turn 5,40,40 41 42,private folder,student,Packet copy after the unit plan day. Keep the marked original and written feedback with it.,yes 41
+block 1 turn 6,20,20 21,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback.",no
+block 1 turn 6,21,21 22,private folder,student,Corrected copy filed on 21 with its marked original and written feedback.,yes 22
+block 1 turn 6,40,40 41 42,private folder,student,Packet copy after the unit plan day. Keep the marked original and written feedback with it.,yes 41
+block 1 revision,20,21,private folder,student,The marked piece the student will revise in full. Its written feedback comes back on 21.,no
 block 1 revision,21,21 22 42,private folder,student,revision.md with marked originals.,yes 22
 block 1 insert,22,22,private folder,student,Fresh selected questions and separate covered short key.,no
 block 2 comparison,23,23 24 25 26 27 28 29 30 31 32 40 41 42,private folder,student,"Selected compare sheet, wage record and map. Return written cue before revision. Print the day 23 excerpt. For a Judicial Systems leave-out replace B with the assistant to the budget aide from route-63 before copying. Keep both jobs and label the replacement forecast invented.",yes 31 41
@@ -82,7 +93,8 @@ block 3 turn 6,38,38 39 40 41 42,private folder,student,"Selected field brief, j
 block 3 revision,40,40 41 42,private folder,student,courses/career-pathways-grades-9-to-12/u02-1/revision.md with marked originals.,yes 41
 block 3 insert,41,41,private folder,student,Fresh selected questions and separate covered short key.,no
 station kit,15,15 17 18 24 26 27 33 35 36,teacher cabinet,room,"Counted coins, card, scrap, school scissors, classroom clock, trial and twist fallback.",no
-employer sheet,16,16 17 21 22 40 41,private folder,student,"Label order with written cue, revise before final score.",yes 41
+employer sheet,16,16 17 21 22,private folder,student,"Label order with written cue, revise before final score.",no
+employer sheet,40,40 41,private folder,student,Packet copy after the unit plan day. Keep the marked original and written feedback with it.,yes 41
 packet visits,33,33 34 36 37 38 39 40 41,private folder,student,Study sheet with three visit marks and revised route.,yes 41
 repair strips,14,14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 32 33 34 35 36 37 38 39 40 42,private folder,student,"Feedback contrasts and private amendment. Strip D includes two invented applicants with coverable names, one filing orders by customer and one filing receipts by date.",no
 retry slip,15,15,private folder,student,Readiness retry with Unit 1 studio and map.,no
@@ -96,21 +108,21 @@ block 2 revision,29,29 30,private folder,student,Draft on the existing turn and 
 block 3 revision,39,39 40,private folder,student,Unscored draft on the selected piece and job study plan line. Keep written comments for revision on day 40.,no
 outside job card,43,43 44,closed check folder,student,Assign only one of four forms outside all studied clusters.,no
 course check sheet,43,43 44,closed check folder,student,Two sides. Collect closed with the assigned card and any extra working.,no
-draft range,46,46 52 53 54,private folder,student,range.md. Save the original with written feedback and revision.,yes 53
-draft timing,47,47 52 53 54,private folder,student,timing.md. Save the original with written feedback and revision.,yes 53
-draft experience,47,47 52 53 54,private folder,student,experience.md. Save the original with written feedback and revision.,yes 53
-draft decision,47,47 52 53 54,private folder,student,decision.md. Save the original with written feedback and revision.,yes 53
-draft fallback,48,48 52 53 54,private folder,student,fallback.md. Save the original with written feedback and revision.,yes 53
-draft downturn,48,48 52 53 54,private folder,student,downturn.md. Save the original with written feedback and revision.,yes 53
-draft outlook,49,49 52 53 54,private folder,student,outlook.md. Save the original with written feedback and revision.,yes 53
-draft team,49,49 52 53 54,private folder,student,team.md. Save the original with written feedback and revision.,yes 53
-draft region,50,50 52 53 54,private folder,student,region.md. Save the original with written feedback and revision.,yes 53
-draft recruiting,51,51 52 53 54,private folder,student,recruiting.md. Save the original with written feedback and revision.,yes 53
+draft range,46,46 52 53 54,private folder,student,range.md. Seal only the separate evidence strip with the reflection. Keep the unscored original and written cue beside the day 52 revision.,no
+draft timing,47,47 52 53 54,private folder,student,timing.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft experience,47,47 52 53 54,private folder,student,experience.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft decision,47,47 52 53 54,private folder,student,decision.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft fallback,48,48 52 53 54,private folder,student,fallback.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft downturn,48,48 52 53 54,private folder,student,downturn.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft outlook,49,49 52 53 54,private folder,student,outlook.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft team,49,49 52 53 54,private folder,student,"team.md, item 8. Include the assigned dated field extract and exchange (01 to 14) or the common solar panel. Keep this evidence, the original and written cue beside the day 52 revision.",no
+draft region,50,50 52 53 54,private folder,student,region.md. Keep the unscored original and written cue beside the day 52 revision.,no
+draft recruiting,51,51 52 53 54,private folder,student,recruiting.md. Keep the unscored original and written cue beside the day 52 revision.,no
 private retry slip,54,54 55,private folder,student,retry.md. Issue only the assigned line. Use the first five independent minutes before rewriting. Return a written cue.,no
 section references,45,45 46 47 48 49 50 51 52 53 54,teacher file,room,"opener.md, record.md, pictures.md and practice.md. Copy public fragments only.",no
-repair strips,45,45 46 47 48 49 50 51 52 53 54,teacher file,room,repair-a.md through repair-m.md. Keep key-repairs.md covered. Use one priority at a time.,no
+repair strips,45,45 46 47 48 49 50 51 52 53 54,teacher file,room,"repair-a.md through repair-m.md. Uncover only the current check in key-repairs.md. Use A1 or D1 on 46 (folded 47), D2 on 48, A2 on 49 (folded 51), D3 on 52. On 54 use A3 then A4, D4 then D5 and rows 2 then 3 for other letters. B compares periods, cost and goal. I checks signed change over starting count.",no
 paper supplies,45,45 46 47 48 49 50 51 52 53 54,private folder,student,"Scrap boards, pencils, private folders, paper slips and covered checks.",no
-job cards and share strips,45,45 46 47 51 52 54,private folder,student,study.md with matching field-01.md through field-14.md strips. Retain private notes.,no
+job cards and share strips,45,45 46 47 51 52 54,private folder,student,study.md with matching field-01.md through field-14.md strips. Use detachable notes for classifications. Keep original cards and shares unmarked in the working folder for days 47 and 51. Seal a separate evidence strip with the reflection.,no
 sealed field variants,48,48 51,private folder,student,case-01.md through case-14.md. Cut apart and issue only the assigned insert. File responses on draft fallback or draft recruiting.,no
 written feedback slip,46,46 47 48 49 50 51 52 53 54,private folder,student,feedback.md on folder reverse. Store revisions with numbered drafts.,no
 earnings practice,46,46 47,private folder,student,earnings.md. Print beside the daily draft area.,no
@@ -122,3 +134,15 @@ studio practice,51,51,private folder,student,studio.md. Print beside the daily d
 unseen data sheet,53,53 54,private folder,student,unseen.md with marking record. Print questions only on the assessment page.,no
 unseen readings teacher key,53,53,teacher file,room,key-short.md for teacher after collection.,no
 next unit readiness,54,54 56,private folder,student,readiness.md with next-note.md separately detachable.,no
+draft range,52,52 53 54,private folder,student,range.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft timing,52,52 53 54,private folder,student,timing.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft experience,52,52 53 54,private folder,student,experience.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft decision,52,52 53 54,private folder,student,decision.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft fallback,52,52 53 54,private folder,student,fallback.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft downturn,52,52 53 54,private folder,student,downturn.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft outlook,52,52 53 54,private folder,student,outlook.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft team,52,52 53 54,private folder,student,team.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft region,52,52 53 54,private folder,student,region.md. Score only the revision made on day 52 after written feedback.,yes 53
+draft recruiting,52,52 53 54,private folder,student,recruiting.md. Score only the revision made on day 52 after written feedback.,yes 53
+folder,45,45 46 47 48 49 50 51 52 53 54,class files,student,Reuse the private folder for the Unit 3 job cards and draft set. Keep the route slip on its back and return work face down.,no
+family note,54,54,sent home,student,next-note.md. Detach the bilingual Unit 4 notice from the readiness sheet. Give it directly to students 18 or older.,no

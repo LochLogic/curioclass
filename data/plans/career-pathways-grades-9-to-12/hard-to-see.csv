@@ -29,3 +29,13 @@ day,idea,kind,note
 40,How a dated result changes a proposed next step,hidden,The comment and the revised evidence need to stay beside the original decision.
 42,How a correction in a field record changes the next step in a plan,hidden,A flag links the new evidence to the action it supports while the first version remains visible.
 43,Why weighting can reverse the order of two choices,hidden,A stronger rating in a priority column can matter more than several extra marks in another column.
+45,Which population sits behind a small employment share,picture is enough,Shading part of one occupation row shows why changing the row changes the whole.
+46,Why the difference between group medians cannot isolate equal work,hidden,The occupation mix inside each group is missing from the two rows.
+47,How a chance opening and preparation can matter together,hidden,Moving the invitation along a timeline can change the options even when preparation stays fixed.
+48,How a positive month can leave payrolls below the starting level,moves,Carry each change forward so the rebound begins at the lower count.
+49,Why a change has to be measured against its own starting count,picture is enough,The full starting bar stays fixed as the difference extends or shortens it.
+50,How a one-time expense changes a full year of hourly differences,moves,The earnings gap builds with hours while the cost is subtracted once.
+51,How words in a notice can close an option before anyone applies,hidden,Trace a qualified reader’s action back to the precise phrase that changed it.
+52,How an edit can change the reason for a decision even when the choice stands,hidden,An arrow from a comment to the supporting detail makes the change visible.
+53,Why two different judgments can come from one piece,picture is enough,One index number can connect an experience to both a link and a judgment of its influence.
+54,How one source error can affect several plan lines,hidden,Following the same dated detail from the first flag to each decision shows where a repair belongs.
