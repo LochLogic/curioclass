@@ -233,6 +233,12 @@ READS_ONLY = os.environ.get('CURIO_READS_ONLY', '').strip()
 COMBINED_ROUNDS = 2        # the combined path (docstring): fix rounds before the section goes to Claude
 AHEAD_GREEN_PARENT = os.environ.get('CURIO_AHEAD_GREEN_PARENT', '').strip() not in ('', '0')
 AHEAD_DAYS = os.environ.get('CURIO_AHEAD_DAYS', '').strip() not in ('', '0')   # only DAY jobs wait, only written days count
+# CURIO_NARROW_READS=1 or a comma list of lanes (2026-12-27): the first contributor read of a section is three readers of
+# the same text at once, each on one kind of fault with its own working table (lane-reads/FOCUS.md: the clock, the questions, the promises
+# between pages); their reports are joined, PASS only when all three pass. The reads after a fix stay one general reader.
+# Why: in the push of 2026-12-26 one general reader passed 12 of 80 sections in up to six rounds, and Claude still found
+# faults. On World Geography II 2.2, passed in round 5, the three found 7 of the 8 faults Claude's read had found.
+NARROW_READS = os.environ.get('CURIO_NARROW_READS', '').strip()
 FIRM_ROW = re.compile(r'^\s*\|[^\n]*\|\s*\**\s*FIRM\s*\**\s*\|', re.M | re.I)   # a findings table row whose severity is FIRM
 LANE_READER = 'Codex lane read'          # the reader name on every stamp an in-lane read files (never --final)
 LANE_REPORT = 'stamp-read-lane-'         # the filed name of every in-lane read report under docs/reviews/<course>/
@@ -1255,6 +1261,29 @@ class Lane:
         ok = p.returncode == 0 and bool(text.strip())
         return ok, (not ok and any(w in logt for w in LIMIT_WORDS)), text
 
+    def narrow_read(self, brief, name, course, parts):
+        """The three readers of FOCUS.md on one brief, side by side: (finished, usage limit, one joined report). A reader
+        that fails without a usage limit runs once more; if it fails again the whole read is unfinished."""
+        from concurrent.futures import ThreadPoolExecutor
+        focus = focus_parts((READ_DIR / 'FOCUS.md').read_text(encoding='utf-8'))
+
+        def one(k):
+            f = self.dir / 'reads' / ('%s-%s-brief.md' % (name, k))
+            f.write_text(brief + FOCUS_HEAD + focus[k] + FOCUS_TAIL, encoding='utf-8')
+            for _ in range(2):
+                ok, limit, text = self.run_read(f, self.dir / 'reads' / ('%s-%s.md' % (name, k)), course)
+                if limit or (ok and split_reports(text, parts)):
+                    break
+            return ok, limit, text
+        with ThreadPoolExecutor(len(focus)) as pool:
+            got = dict(zip(focus, pool.map(one, focus)))
+        self.reader = None                      # three readers: none of them is 'the' reader who fixes its own findings
+        if any(limit for _, limit, _ in got.values()):
+            return False, True, ''
+        if not all(ok for ok, _, _ in got.values()):
+            return False, False, ''
+        return True, False, join_reports({k: v[2] for k, v in got.items()}, parts)
+
     def contributor_read(self, course, sec, want, rnd):
         """One contributor read of the nodes in want (a section node, day nodes). Each report part gets its read-hashes
         footer from `stamp.py line` taken before the read and is filed as docs/reviews/<course>/stamp-read-lane-*.md:
@@ -1303,7 +1332,11 @@ class Lane:
         self.acted += 1
         self.log('start contributor read %s %s round %d: %s' % (course, sec, rnd, '; '.join(lines)))
         self.reader = None
-        ok, limit, text = self.run_read(bf, self.dir / 'reads' / (name + '.md'), course)
+        narrow = rnd == 1 and switch_on(NARROW_READS, self.subj)
+        if narrow:
+            ok, limit, text = self.narrow_read(brief, name, course, list(parts))
+        else:
+            ok, limit, text = self.run_read(bf, self.dir / 'reads' / (name + '.md'), course)
         if limit:
             self.pause_until = time.time() + LIMIT_PAUSE
             self.usage_row(step, 'limit', t0, None, '')
@@ -2449,6 +2482,36 @@ def split_reports(text, parts):
     return {p: out[p] for p in parts}
 
 
+FOCUS_HEAD = '\n\n## Your part of this read (it narrows everything above)\n\n'
+FOCUS_TAIL = ('\n\nKeep your table in your working notes, not in the report. List every FIRM fault you can prove, and stop only '
+              'when every line of the table is done.\n')
+
+
+def focus_parts(text):
+    """{name: its text} of FOCUS.md, in order."""
+    p = re.split(r'^===FOCUS (\w+)===\n', text, flags=re.M)
+    return {p[i]: p[i + 1].strip() for i in range(1, len(p), 2)}
+
+
+def join_reports(texts, parts):
+    """One message in split_reports' form from several readers' messages: each part FAILs when any reader failed it, and
+    holds every reader's body under its name. '' when a reader left a part out."""
+    got = {k: split_reports(t, parts) for k, t in texts.items()}
+    if not all(got.values()):
+        return ''
+    out = []
+    for p in parts:
+        fail = any(STATUS_HEAD.match(g[p].lstrip().replace('*', '').upper()).group(1) == 'FAIL' for g in got.values())
+        line = next((m[0] for g in got.values() for m in [re.search(r'^Line: .*$', g[p], re.M)] if m), '')
+        out.append('=== %s REPORT ===\nSTATUS: %s\n%s' % (p.upper(), 'FAIL' if fail else 'PASS', line))
+        for k, g in got.items():
+            own = STATUS_HEAD.match(g[p].lstrip().replace('*', '').upper()).group(1).lower()
+            body = '\n'.join(x for x in g[p].splitlines()
+                             if not x.strip().replace('*', '').startswith(('STATUS:', 'Line:')))
+            out.append('\n## Reader: %s (its own verdict: %s)\n\n%s\n' % (k, own, body.strip()))
+    return '\n'.join(out)
+
+
 def plan_hashes(course, sec):
     """{plan, parts, items}: hashes of a section's plan file and of its parts.csv and items.csv rows (stamp.file_hash
     with a row filter on the unit column)."""
@@ -3227,6 +3290,32 @@ def _self_test_lane(R, stamp, chain):
     fix = [e for e in events if e[0] == 'job']
     assert len(fix) == 1 and 'docs/courses/demo-core/u01-1.md' in fix[0][3] and 'courses/demo-core/u01-1/card.md' \
         in fix[0][3], fix[0][3][:600]
+
+    # 10b. three narrow readers on one text: joined, FAIL when one fails, a usage limit holds, a lost part is no report
+    _w(R / 'docs' / 'FOCUS.md', '===FOCUS a===\nlook at a\n===FOCUS b===\nlook at b\n')
+    real_dir, g['READ_DIR'] = READ_DIR, R / 'docs'
+    good = '=== DAYS REPORT ===\n**STATUS: PASS**\nLine: days x 1\n\nfine\n'
+    bad = '=== DAYS REPORT ===\nSTATUS: FAIL\nLine: days x 1\n\n| d001.md:3 | FIRM | timing | x | y |\n'
+    says = {'a': (True, False, good), 'b': (True, False, bad)}
+    seen, faked = [], lane.run_read
+
+    def narrow_fake(brief, out, course):
+        k = brief.stem.split('-')[-2]
+        seen.append((k, brief.read_text(encoding='utf-8')))
+        return says[k]
+    lane.run_read = narrow_fake
+    ok, limit, text = lane.narrow_read('BRIEF', 'n', 'demo-core', ['days'])
+    d = split_reports(text, ['days'])['days']
+    assert ok and not limit and d.startswith('STATUS: FAIL') and len(FIRM_ROW.findall(d)) == 1 and d.count('STATUS:') == 1
+    assert sorted(k for k, _ in seen) == ['a', 'b'] and all(t.startswith('BRIEF') and 'look at ' + k in t for k, t in seen)
+    says['b'] = (True, False, good)
+    assert split_reports(lane.narrow_read('B', 'n', 'demo-core', ['days'])[2], ['days'])['days'].startswith('STATUS: PASS')
+    says['b'] = (True, False, 'no marker')
+    assert split_reports(lane.narrow_read('B', 'n', 'demo-core', ['days'])[2], ['days']) is None
+    says['b'] = (False, True, '')
+    assert lane.narrow_read('B', 'n', 'demo-core', ['days'])[:2] == (False, True)
+    lane.run_read, g['READ_DIR'] = faked, real_dir
+    assert set(focus_parts((READ_DIR / 'FOCUS.md').read_text(encoding='utf-8'))) == {'clock', 'questions', 'promises'}
 
     # 11. the real read call: codex_read.py (here a stand-in that writes the report or a usage-limit log)
     _w(R / 'scripts' / 'codex_read.py', 'import os, sys\nout = sys.argv[2]\nif os.environ.get("FAKE_LIMIT"):\n'

@@ -19,6 +19,9 @@ contributor read follows you. Never run git.
   printed stem, picture or key unless the finding is FIRM about it.
 - A "For the layer above" finding is never fixed here: carry it to your last message.
 - SOFT findings: leave them.
+- Reports from three readers (the clock, the questions, the promises) may name one fault twice: fix it once, with one change
+  that answers both. Before each fix that adds minutes or words, name what gives them up; never add a step to a full
+  minute. A finding that the files show to be wrong is not fixed: quote the line that shows it in your last message.
 - US spelling, no em dashes, "Curio Class" in full, no company or product names; ids are never renamed.
 - Run the read's mechanical checks after your fixes (`scripts/dayshape.py report --course {course} --verbose`, the
   same with `--plans`, and `scripts/lesson.py check` filtered to `courses/{course}/{uu}/`).
