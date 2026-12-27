@@ -770,3 +770,18 @@ s04-X40a,"Taps five, resets, then taps five more.",,,,No matching register lette
 s04-E4,"Taps five, resets, then taps five more.",,,,No matching register letter.
 s04-X40d,Stops the ball short with a gap before the line.,,,,No matching register letter.
 s04-E5,Stops the ball short with a gap before the line.,,,,No matching register letter.
+s14-P151-1,Keeps the same speed.,,,A,Give a slower beat between the lane marks.
+s14-P151-2,Keeps stepping at one pace.,,,A,Repeat the circling signal between two distinct rates.
+s14-P152-1,Drifts into the next lane.,,,x,Use wider paths and shorter steps.
+s14-P153-1,Keeps the old beat.,,,x,Slow the beat and make each beat visible.
+s14-P153-2,Closes the gap to touch the leader.,,,x,Separate starts and trace the gap from a distance.
+s14-P154-1,Only names the station.,,,x,Repeat the move and invite a private expression.
+s14-P154-2,Offers only the earlier solo hold.,,,F,Replay the partner action and invite a sign.
+s14-P155-1,Rushes into the round.,,,K,Offer the count or a breath and retry.
+s14-P155-2,Describes only a solo activity.,,,F,Walk the ring with a partner and name the shared move.
+s14-P156-1,Points only to equipment.,,,x,Offer balance and reach pictures and replay a choice.
+s14-P157-1,Keeps starting before the partner can move.,,,x,Pause across the gap and follow the new leader.
+s14-P157-2,Only names the color of the mark.,,,x,Let the child indicate the part without offering an example.
+s14-P157-3,Describes only playing alone.,,,F,Repeat a partner movement and invite a sign.
+s14-P158-1,Keeps the first rate.,,,x,Repeat the beat more distinctly with a visible pulse.
+s14-P160-1,Only turns to face another direction.,,,x,Model two reachable heights and repeat the shape.
