@@ -58,3 +58,32 @@ from_day,to_day,what,where,minutes,error,note
 12,13,Third group for day 12,own,5,U,"Separate five minutes after the second group if needed. Take the remaining W, X or U repair."
 30,31,s01-P30-2 s01-P30-3,warm-up,0,,Return the two unmarked products with the six observations inside the five-minute assessment return. Use one priority cue.
 29,30,s01-A20 s01-A21 s01-A22 s01-A23 s01-A24 s01-A25,extra comparison,2,,Start the five-minute day 29 repair in Groups with two one-minute written exchanges. Keep these on both schedules. Three minutes follow in On your own.
+31,32,s02-X31,warm-up,5,A,Private return and one common repair. A AA
+31,32,Small group from day 31,own,5,AA,Only for a smaller or separate priority. Each reader takes one route. A AA
+32,33,s02-X32,warm-up,5,A,Private return and one common repair. A B
+32,33,Small group from day 32,own,5,B,Only for a smaller or separate priority. Each reader takes one route. A B
+33,34,s02-X33,warm-up,5,C,Private return and one common repair. C AA
+33,34,Small group from day 33,own,5,AA,Only for a smaller or separate priority. Each reader takes one route. C AA
+34,35,s02-X34,warm-up,5,D,Private return and one common repair. D
+34,35,Small group from day 34,own,5,D,Only for a smaller or separate priority. Each reader takes one route. D
+35,36,s02-X35,warm-up,5,C,Private return and one common repair. C P
+35,36,Small group from day 35,own,5,P,Only for a smaller or separate priority. Each reader takes one route. C P
+36,37,s02-X36,warm-up,5,Q,Private return and one common repair. Q P
+36,37,Small group from day 36,own,5,P,Only for a smaller or separate priority. Each reader takes one route. Q P
+37,38,s02-X37,warm-up,5,N,Private return and one common repair. N
+37,38,Small group from day 37,own,5,N,Only for a smaller or separate priority. Each reader takes one route. N
+38,39,s02-X38,warm-up,5,O,Private return and one common repair. O R N
+38,39,Small group from day 38,own,5,N,Only for a smaller or separate priority. Each reader takes one route. O R N
+39,40,s02-X39,warm-up,5,P,Private return and one common repair. P
+39,40,Small group from day 39,own,5,P,Only for a smaller or separate priority. Each reader takes one route. P
+40,41,s02-X40,warm-up,5,E,Private return and one common repair. E
+40,41,Small group from day 40,own,5,E,Only for a smaller or separate priority. Each reader takes one route. E
+41,42,s02-X41,warm-up,5,P,Private return and one common repair. P
+41,42,Small group from day 41,own,5,P,Only for a smaller or separate priority. Each reader takes one route. P
+42,44,s02-X42,Groups,0,F,Return with the check. Use the sentence group for the retry. F G
+42,44,Individual discussion cue,Groups,0,Y,Return with the check. Save the written cue for day 52.
+43,44,s02-A1 s02-A2 s02-A3 s02-A4 s02-A5,Groups,5,,Return privately and select one priority for the reading or sentence group.
+44,45,s02-X44,warm-up,5,,One priority group during scene planning. Others plan from the source.
+53,56,s02-A6 s02-A7 s02-A8 s02-A9 s02-A10 s02-A11 s02-A12 s02-A13 s02-A14 s02-A15 s02-A16 s02-A17 s02-A18 s02-A19 s02-A20 s02-A21,Groups,5,,One combined private folder return with E52 and the other checks. Select one priority.
+54,56,s02-A22 s02-A23 s02-A24 s02-A25 s02-A26,Groups,0,,One combined private folder return with E52 and the other checks. Select one priority.
+55,56,s02-A27 s02-A28 s02-A29 s02-A30 s02-A31,Groups,0,,One combined private folder return with E52 and the other checks. Select one priority.
