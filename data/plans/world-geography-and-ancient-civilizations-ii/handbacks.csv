@@ -43,13 +43,14 @@ from_day,to_day,what,where,minutes,error,note
 23,24,s02-P23-1 s02-P23-2 s02-P23-3 s02-P23-4 s02-P23-5,Set-up,1,,"Use a private process cue only. Check that the practice page has a reason marked, then file it before distributing assessment evidence."
 24,25,s02-E1 s02-E2 s02-E3 s02-E4 s02-E5 s02-E6a s02-E6b,Groups,5,,Return privately with component record and mark a priority.
 25,25,s02-X25,Exit ticket,5,,Give immediate feedback at each desk. Students retain the reflection.
-26,27,s03-X26,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
-27,28,s03-X27,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
-28,29,s03-X28,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
-29,30,s03-X29,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
-30,31,s03-X30,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
-31,32,s03-X31,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
-32,33,s03-X32,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
+25,26,s02-P25-1 s02-P25-2 s02-P25-3 s02-P25-4 s02-P25-5 s02-P25-6 s02-P25-7,own,5,,The students ticked on day 25 reopen the task and mend one reason. Others keep it in the folder.
+26,27,s03-X26,warm-up,5,,Return privately in folders. Use the leading contrast and retry. A second miss meets the group in On your own for five minutes.
+27,28,s03-X27,warm-up,5,,Return privately in folders. Use the leading contrast and retry. A second miss meets the group in On your own for five minutes.
+28,29,s03-X28,warm-up,5,,Return privately in folders. Use the leading contrast and retry. A second miss meets the group in On your own for five minutes.
+29,30,s03-X29,warm-up,5,,Return privately in folders. Use the leading contrast and retry. A second miss meets the group in On your own for five minutes.
+30,31,s03-X30,warm-up,5,,Return privately in folders. Use the leading contrast and retry. A second miss meets the group in On your own for five minutes.
+31,32,s03-X31,warm-up,5,,Return privately in folders. Use the leading contrast and retry. A second miss meets the group in On your own for five minutes.
+32,33,s03-X32,warm-up,5,,Return privately in folders. Use the leading contrast and retry. A second miss meets the group in On your own for five minutes.
 33,34,s03-X33,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
 34,35,s03-X34,warm-up,5,,Return privately in folders. Use the leading contrast and retry.
 35,36,s03-X35,Set-up,2,,"Process cue only. Mark a reason, then file before assessment."

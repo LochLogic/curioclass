@@ -1,0 +1,12 @@
+---
+piece: blank
+course: english-language-development-grades-k-to-2
+unit: 12.1
+stretch: 12
+version: draft 1, not yet taught
+credit: Curio Class original, CC BY 4.0.
+teacher_note: Ticket only. Uncover the whole strip and voice dates left to right.
+---
+# Pictures 275
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:6in;height:auto" viewBox="0 0 600 128" role="img" aria-label="Picture cards"><g stroke="#18384a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="196" height="124" fill="white"/><g transform="translate(3 0) scale(0.98)"><circle cx="24" cy="65" r="13" fill="#ffc657"/><path d="M1 93H97V114H1Z" fill="#94d5bc"/><path d="M7 102H89M7 88H89M42 76V111M63 76V111M84 76V111" fill="none"/></g><g transform="translate(99 0) scale(0.98)"><circle cx="24" cy="97" r="13" fill="#ffc657"/><path d="M1 93H97V114H1Z" fill="#94d5bc"/><path d="M7 102H89M7 88H89M42 76V111M63 76V111M84 76V111" fill="none"/></g><path d="M100 12V115" fill="none"/><text x="99" y="24" text-anchor="middle" fill="#172f42" stroke="none" font-family="Arial" font-size="23">Mon</text></g><g transform="translate(200 0) scale(1)"><rect x="2" y="2" width="196" height="124" fill="white"/><g transform="translate(3 0) scale(0.98)"><circle cx="24" cy="65" r="13" fill="#ffc657"/><path d="M1 93H97V114H1Z" fill="#94d5bc"/><path d="M7 102H89M7 88H89M42 76V111M63 76V111M84 76V111" fill="none"/></g><g transform="translate(99 0) scale(0.98)"><circle cx="24" cy="97" r="13" fill="#ffc657"/><path d="M1 93H97V114H1Z" fill="#94d5bc"/><path d="M7 102H89M7 88H89M42 76V111M63 76V111M84 76V111" fill="none"/></g><path d="M100 12V115" fill="none"/><text x="99" y="24" text-anchor="middle" fill="#172f42" stroke="none" font-family="Arial" font-size="23">Tue</text></g><g transform="translate(400 0) scale(1)"><rect x="2" y="2" width="196" height="124" fill="white"/><g transform="translate(3 0) scale(0.98)"><circle cx="24" cy="65" r="13" fill="#ffc657"/><path d="M1 93H97V114H1Z" fill="#94d5bc"/><path d="M7 102H89M7 88H89M42 76V111M63 76V111M84 76V111" fill="none"/></g><g transform="translate(99 0) scale(0.98)"><circle cx="24" cy="97" r="13" fill="#ffc657"/><path d="M1 93H97V114H1Z" fill="#94d5bc"/><path d="M7 102H89M7 88H89M42 76V111M63 76V111M84 76V111" fill="none"/></g><path d="M100 12V115" fill="none"/><text x="99" y="24" text-anchor="middle" fill="#172f42" stroke="none" font-family="Arial" font-size="23">Wed</text></g></g></svg></div>

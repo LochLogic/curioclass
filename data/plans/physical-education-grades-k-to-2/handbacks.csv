@@ -288,3 +288,23 @@ from_day,to_day,what,where,minutes,error,note
 169,170,s15-E1 s15-E2 s15-E3,Groups: return and repair,5,,Return privately at opening and retry movement in round one.
 169,170,s15-E4,On your own,5,,Return any folded answer at opening. Retry the reason in round three.
 170,171,s15-X170 s15-P170-1 s15-P170-2 s15-P170-3,Warm-up,1,,Give immediate private closure feedback. Remind six children of the corrected detail while stepping at entry. Unscored practice gets immediate feedback. Fold any related reminder into the same private cue.
+171,172,s16-X171,Warm-up,6,,Give six private reminders in one minute and one moving repair in five. Watch fresh tries during On your own. Repair the whole pattern on 173 if 172 drops.
+172,173,s16-X172,Warm-up,6,,Give six private reminders in one minute and one moving repair in five. Watch fresh tries during On your own. 
+173,174,s16-X173,Warm-up,6,,Give six private reminders in one minute and one moving repair in five. Watch fresh tries during On your own. Use 175 if 174 drops.
+174,175,s16-X174,Warm-up,6,,Give six private reminders in one minute and one moving repair in five. Watch fresh tries during On your own. 
+175,176,s16-X175a s16-X175b,Warm-up,6,,Give six private reminders in one minute and one moving repair in five. Watch fresh tries during On your own. 
+176,177,s16-X176a s16-X176b,Warm-up,6,,Give six private reminders in one minute and one moving repair in five. Watch fresh tries during On your own. Return marked cards face down and collect again. Use 178 if 177 drops.
+177,178,s16-X177,Warm-up,6,,Give six five-second reminders in half a minute and one moving repair in five. Watch fresh tries during On your own. 
+178,180,s16-X178a s16-X178b s16-X178c,Groups: warm-up,2,,Feedback on the X178c comparison comes at closure on 178. Return folded observations and slips after deferred replies. Recheck during the three rounds.
+179,180,s16-E1 s16-E2a s16-E2b s16-E2c s16-E3,Groups: return and repair,5,,"Distribute notes with the partner records. Repair signals first, then goals and cues during On your own."
+180,181,s16-X180,Warm-up,1,,Give immediate private feedback. A second miss gets one more try in the last minute of round three on 180. Recall the corrected action at entry to ball stations and list anyone still missing for days 201 and 202.
+181,182,s17-X181 s17-P181-1 s17-P181-2 s17-P181-3 s17-P181-4,Warm-up,6,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Match object to action. If folded use 183."
+182,183,s17-X182 s17-P182-1 s17-P182-2,Warm-up,6,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Contrast personal cues."
+183,184,s17-X183 s17-P183-1 s17-P183-2,Warm-up,6,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Ask what happened first, replay both voices and try a fair fix."
+184,185,s17-X184 s17-P184-1,Warm-up,5,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Share after listening."
+185,186,s17-X185 s17-P185-1,Warm-up,6,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Trace and share. If folded use 188."
+186,187,s17-X186 s17-P186-1 s17-P186-2,Warm-up,6,,"Give practice feedback on the spot. Return drawings during 186 closure. At this return, recall the practice cue within the exit retry. Offer and wait. If folded use 188."
+187,188,s17-X187 s17-P187-1,Warm-up,5,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Rehearse the personal action."
+188,190,s17-X188 s17-P188-1,Groups: warm-up,2,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Give folded reminders privately after deferred accounts."
+189,190,s17-E1 s17-E2 s17-E3 s17-E4 s17-E5 s17-E6 s17-E7 s17-E8 s17-E9,Groups: return and repair,5,,Use the folded reminders from opening. Groups 5 and 6 hear conduct feedback in the opening. Repair talk with the last cone. Follow with movement in On your own.
+190,191,s17-X190 s17-P190-1,Warm-up,1,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. A second miss gets one more try in the last minute of On your own on 190. List anyone still missing for days 191, 201 and 202. Give private feedback at closure and recall the reminder before rope work."

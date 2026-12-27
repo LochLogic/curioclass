@@ -7,9 +7,14 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 ---
 # Repair strips
 
-Invented notices. “I counted the books myself.” Mark how the writer knows. Use your assigned line. Compare the two details. Give a reason, then try another detail from your work.
+Invented anonymous inventory. “I moved the books one by one. Here is my shelf log.”
 
-A. A crate arrived. Only two borrowers signed.
+    Top      ||||
+    Lower    |||
+
+Use the letters on your cue in order. Mark a clue and give a reason. With no letter left, try another example from your work.
+
+A. A crate of books arrived. Only two borrowers signed.
 
 B. A catalog lists a volume in May. The June shelf list is lost.
 
@@ -27,13 +32,17 @@ H. A medical list survives. An editor adds commentary.
 
 I. A scribe copies a poem in 940. A translator renders it in another language in 1010.
 
-J. Water falls. Compare a plot near the intake with one at the far end.
+J. Less water enters a channel. Compare a plot near the intake with one at the far end.
 
 K. Match gunpowder, compass, paper and printing to these uses. Keep accounts, multiply books, guide ships, propel projectiles.
 
 L. Compare African floodplain farming and Asian early rice with European plowing.
 
-Evidence __________   Contrast __________
+1. Letter ____ Clue and reason ____________________________________________
+
+2. Letter ____ Clue and reason ____________________________________________
+
+3. Letter ____ Clue and reason ____________________________________________
 
 Optional second contrast. A copy reaches a locked room. A later note lists one borrower. Reverse speaking roles.
 

@@ -5,9 +5,9 @@ etsu-06-french,Ch. 6: the French Revolution (with the guillotine),"causes, cours
 etsu-06-haitian,Ch. 6: the Haitian Revolution; Haitian independence,Haiti as self-liberation,MA.WHII.T1.5,1.4,,cut,No base adaptation. Use original accounts and separately attributed sources instead.,,
 etsu-06-south-america,Ch. 6: Revolution in South America; the battle of Ayacucho,Latin American independence,MA.WHII.T1.7,1.5,,cut,No base adaptation. Use original accounts and separately attributed sources instead.,,
 etsu-06-summary,Ch. 6: Summary,,,,,cut,a chapter summary adds no content,,
-etsu-07-britain,Ch. 7 Remaking the World: the Industrial Revolution in Britain,why industry began in Britain,MA.WHII.T2.1,2.1,16 17,split,"causes on day 16, the cause chain on day 17; adapted down to the grade band; ETSU text and its own maps CC BY 4.0; every image checked on its own terms",,
-etsu-07-critiques,Ch. 7: critiques of industrialization,the new philosophies,MA.WHII.T2.3,2.3,22,keep,adapted down to the grade band; ETSU text and its own maps CC BY 4.0; every image checked on its own terms,,
-etsu-07-united-states,Ch. 7: industrialization in the United States,the spread of industry,MA.WHII.T2.5,2.1,18,keep,adapted down to the grade band; ETSU text and its own maps CC BY 4.0; every image checked on its own terms,,
+etsu-07-britain,Ch. 7 Remaking the World: the Industrial Revolution in Britain,why industry began in Britain,MA.WHII.T2.1,2.1,,cut,Original accounts with independent references. No base adaptation.,,
+etsu-07-critiques,Ch. 7: critiques of industrialization,the new philosophies,MA.WHII.T2.3,2.3,,cut,Original accounts with independent references. No base adaptation.,,
+etsu-07-united-states,Ch. 7: industrialization in the United States,the spread of industry,MA.WHII.T2.5,2.1,,cut,Original accounts with independent references. No base adaptation.,,
 etsu-07-summary,Ch. 7: Summary,,,,,cut,a chapter summary adds no content,,
 etsu-08-russia,"Ch. 8 Nation Building and Reform: Russia (Peter the Great, Catherine the Great)",Peter the Great and serfdom,MA.WHII.T1.1c,1.2,,cut,No base adaptation. Use original accounts and separately attributed sources instead.,,
 etsu-08-latin-america,Ch. 8: nation building in Latin America,strongmen and the new nations,MA.WHII.T1.7,1.5,,cut,No base adaptation. Use original accounts and separately attributed sources instead.,,
@@ -17,7 +17,7 @@ etsu-08-ottomans,Ch. 8: the Ottomans,the empire's decline as background,MA.WHII.
 etsu-08-africa,"Ch. 8: nation building and reform in Africa, 1700 to 1900",African states before the scramble,MA.WHII.T3.3,3.3,32,merge,merged into the Africa day so African states act before the scramble; adapted down to the grade band; ETSU text and its own maps CC BY 4.0; every image checked on its own terms,"used on day 32, after chapter 9's Asia day: merged into the Africa day so African states act before the scramble",no
 etsu-08-summary,Ch. 8: Summary,,,,,cut,a chapter summary adds no content,,
 etsu-09-china-mughals,Ch. 9 Managing Modernity in Asia: China (the Opium Wars); the Mughals,empire's impact in Asia,MA.WHII.T3.3,3.3,31,keep,adapted down to the grade band; ETSU text and its own maps CC BY 4.0; every image checked on its own terms; checked against Indian and Chinese scholarship,,
-etsu-09-japan,Ch. 9: Japan (the Meiji Restoration),Meiji industrialization,MA.WHII.T2.5,2.1,18,merge,"one passage on day 18 (the Meiji candidate), beside the ch. 7 United States section; adapted down to the grade band; ETSU text and its own maps CC BY 4.0; every image checked on its own terms","used on day 18, before chapter 8's unification: Meiji industry goes with industry's spread",no
+etsu-09-japan,Ch. 9: Japan (the Meiji Restoration),Meiji industrialization,MA.WHII.T2.5,2.1,,cut,Original accounts with independent references. No base adaptation.,,
 etsu-09-korea,Ch. 9: Korea; external pressures,,,,,cut,not among the standard cases for this unit and no day is free; Korea returns with the Korean War in unit 7,,
 etsu-09-summary,Ch. 9: Summary,,,,,cut,a chapter summary adds no content,,
 etsu-10-racism,Ch. 10 The Second Wave of Imperialism: scientific racism,race theories as false claims made to justify rule,MA.WHII.T3.2d,3.2,30,keep,adapted down to the grade band; ETSU text and its own maps CC BY 4.0; every image checked on its own terms,"used on day 30, before chapter 9's Asia day: the justifications are causes, and causes come before impact",no
@@ -66,7 +66,7 @@ ours,our own days in section 1.2,,,1.2,2 3,ours,Original tasks and dated evidenc
 ours,our own days in section 1.3,,,1.3,4 5 6 7,ours,Original tasks and dated evidence. Source selections in sources.csv.,,
 ours,our own days in section 1.5,,,1.5,10 11 12 13 14 15,ours,Original tasks and dated evidence. Source selections in sources.csv.,,
 ours,our own days in section 2.2,,,2.2,19 20 21,ours,"no base passage fits these days: our own primary sources, testimony, data, assessments and writing days",,
-ours,our own days in section 2.3,,,2.3,23 24 25 26,ours,"no base passage fits these days: our own primary sources, testimony, data, assessments and writing days",,
+ours,our own days in section 2.3,,,2.3,22 23 24 25 26,ours,"no base passage fits these days: our own primary sources, testimony, data, assessments and writing days",,
 ours,our own days in section 3.2,,,3.2,28,ours,"no base passage fits these days: our own primary sources, testimony, data, assessments and writing days",,
 ours,our own days in section 3.3,,,3.3,33,ours,"no base passage fits these days: our own primary sources, testimony, data, assessments and writing days",,
 ours,our own days in section 3.4,,,3.4,34 35,ours,"no base passage fits these days: our own primary sources, testimony, data, assessments and writing days",,
@@ -106,3 +106,4 @@ ours,our own days in section 11.2,,,11.2,146 147,ours,"no base passage fits thes
 ours,our own days in section 11.3,,,11.3,148 149 150 151 152,ours,"no base passage fits these days: our own primary sources, testimony, data, assessments and writing days",,
 ours,our own days in section 11.4,,,11.4,153 154 155 156 157,ours,"no base passage fits these days: our own primary sources, testimony, data, assessments and writing days",,
 ours,Original Atlantic accounts,,,1.4,8 9,ours,Original tasks and dated evidence. Source selections in sources.csv.,,
+ours,British industry and its spread,,,2.1,16 17 18,ours,Independent readings and original comparisons.,,

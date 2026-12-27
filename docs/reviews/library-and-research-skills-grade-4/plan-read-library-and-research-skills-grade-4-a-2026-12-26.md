@@ -105,3 +105,45 @@ Filtered ledger matches include kindergarten u01-1 day 1 wonder, Grade 2 u04-1 d
 The ordinary 35-minute totals add up on paper. The day 19 spoken round takes exactly 3 × 45 + 2 × 45 + 15 = 240 seconds with simultaneous trios and pairs. Strip assembly must be inside the preceding three minutes. Days 6 to 7 and 21 to 22 have receiving cues. Assessment marking is separately budgeted at 45, 60, 60 and 90 minutes for 30 packets.
 
 This read covers the named plans. I could verify references to the unit source lists and invented-case labels, not the unwritten packets, actual print totals, local observations, classroom pace or the receiving plans for days 14, 15, 29 and 30. The continuum link in s01.md:111 and s03.md:115 already carries a browser-check note. No new source access was attempted or refused.
+
+
+## Fixes applied (2026-12-26)
+
+1. Applied. Day 17 checks paired prompts and follow-ups. Day 18 requires private clearance for changes. Day 20 clears both student questions before use and preserves the pass.
+2. Applied. Unit 4 and section 4.1 now require 3 p.m. from an invented schedule. The log alone cannot supply it.
+3. Applied. Day 10 gives the notes repair three guided and seven solo minutes, then five separate solo minutes for E9.
+4. Applied. Day 12 preplaces numbered sheets and uses 1 + 27 + 2 minutes on the short path.
+5. Applied. Added 30-minute routes for days 1 to 4, 6 to 11 and 13, including both retrieval replays.
+6. Applied. Unit 3 and section 3.1 follow the scope and day 20 row. Ten written minutes precede observation. Two 33-second turns plus four seconds to move give 70 seconds, or two 28-second turns plus four give 60. Deferred turns have a supervised return before feedback. The arithmetic is checked, classroom pace untested.
+7. Applied. Waiting students finish writing or read and illustrate an unscored story. The final pair has time for item 7 before cleanup on both paths.
+8. Applied. Day 25 allows up to 45 minutes after class for screening and alternatives. Each writer receives two supported choices, retains both and makes a visible revision.
+9. Applied. The rubric, change mark and cue stay on a private numbered notebook page. Readers see only clean drafts and credits.
+10. Applied. Section 2.1 labels the Grade 4 search and Fox Coats planned only, supplies the index and notebook and names the written Grade 3 day 18 index.
+11. Applied. Section 3.1 labels the earlier Grade 4 returns planned only and supplies a question, steps and worked credit.
+12. Applied. Section 4.1 labels prior Grade 4 links planned only and introduces the drum story independently.
+13. Applied. Units 2 to 4 distinguish planned only Grade 4 links from written Grade 3 work and name substitutes.
+14. Applied. On the day 3 replay, the first five trail minutes include a folded chapter-to-line check alongside E2 coaching. Two minutes remain to verify the searches.
+15. Applied. Day 19 prepares bars before the repair and gives the teacher a separate summing interval during individual bar checks.
+16. Applied. Day 4 keeps annotated findings and both source judgments. Partners discuss the jobs orally. Day 5 retains the independent written comparison.
+17. Applied. The park replay checks one sketch against multiple keepers with log entries hidden, preserving the E3 decision.
+18. Applied. Retain the three marked paths on day 2 and three checked results on day 3. E2 and E3 show fit only.
+19. Applied. E1 to E3 request one product each. E4 and E11 keep ratings and strengths on the work. R6 and the box retry have distinct response lines and checks.
+20. Applied. E16 and the decision retry request one justified choice. E18, E19, E23 and E25 retain earlier evidence in the work and end with one prompt.
+21. Applied. Units 1 to 3 and their sections separate prompt parts and look-fors under existing IDs, including one first action naming the method.
+22. Applied. Each R13 source and credit task and each item 5 comparison has its own shape and exclusion. Timing strips and program marks require direct evidence.
+23. Applied. R21 separates the plan alternatives, uses missing returns for rehearsal and keeps waiting scripts unseen through separate readers or private turns.
+24. Applied. Stand Sizes now advertises both height and what the stands held. Outcomes and unassigned tasks stay hidden.
+25. Applied. Day 8 explains all four purposes, contrasts an appeal and a sale and checks everyone before the four-panel sort.
+26. Applied. Day 9 checks all four credit fields on a second invented cover in the fourth retrieval minute.
+27. Applied. The team replay uses the marked spot. The day 19 delivery replaces the cart, including in the ledger.
+28. Applied. A groove absent at baseline counts once per later observed date at that spot. Missing looks stay separate.
+29. Applied. Day 17 supplies a matched observation set for science and home, with checked openings and follow-ups for day 18.
+30. Applied. Day 28 preserves 15 gallery minutes or 14 on the short path. The ten-minute response includes the independent retry.
+31. Applied. Unit 4 explicitly documents the day 26 card exception required by the day 26 row. The section keeps the card away for the sitting. Flagged for the lead against the subject approach.
+32. Partly applied. The folded routes retain the three-way try, thick question and E2 repair and route day 5 and day 12 work by first miss to day 15. The course-check writer must confirm receiving minutes, including two retries for one child.
+33. Applied. Daily sorts and assessment records are separate. Each retry retains its original scale and leaves class counts intact.
+34. Applied. Units 2 and 4 state the basis for error predictions. Unit 2 limits the recorded reading to the named sections and retains the beaver source check.
+35. Applied. Day 25 uses landmarks to distinguish doors and the button case for coaching. Starting arrows and labels stay with E26.
+36. Applied. Day 22 checks readiness. Day 23 opens an approved record and print companion or the supplied set, with no survey during search time.
+37. Applied. Day 12 uses the shorter print copy and longer oral reading. Any longer print version requires sentence splits and a whole-packet count.
+38. Applied. Day 5 gives time to mark an action beside the E4 cue before clearing notes, including on the short path.
