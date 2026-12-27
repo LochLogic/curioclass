@@ -11,8 +11,8 @@ Invented for practice. Face the top. The cone blocks entry.
 
 | Left | Middle | Right |
 |---|---|---|
-| Free | ___ | Free |
-| Free | ___ | Free |
-| Free | ___ | Free |
+| Free | Cone | Free |
+| Free | Free | Free |
+| Free | Start ↑ | Free |
 
-Loose pieces   [Player ↑]   [Cone]   [Free]   [________]
+Loose pieces   [Player ↑]   [________]   [________]

@@ -9,6 +9,8 @@ credit: ours
 
 Invented for practice. Copy one block per scrap.
 
+[First comment ______]
+
 [On ______]   [Do ______]   [Repeat ___ times [______]]
 
 [If ______ then ______]   [Else ______]   [______]

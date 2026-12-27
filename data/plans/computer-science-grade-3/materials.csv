@@ -30,8 +30,8 @@ program kit,13,13 14 15 16 17 18 19 20 21,desk tray,pair,"Offline device if avai
 program note,13,13,private folder,student,Send home.,no
 program slips,13,13 14 15 16 17 18 19 20,private folder,student,One fresh half slip per teaching day. Return privately next session.,no
 cone sheet,13,13 14,private folder,student,Hide the run during the shuffle.,no
-path cards,14,14,desk tray,pair,Use only the two practice starts.,no
-stop mat,14,14,desk tray,pair,Assemble under cover for the exit only.,no
+path cards,14,14,desk tray,student,One sheet each to mark. Use only the two practice starts.,no
+stop mat,14,14,desk tray,pair,Positions are printed. Keep covered until the exit.,no
 block kit,15,15 16 20 21,desk tray,pair,Duplicate loose blanks for individual checks.,no
 draft strips,15,15 16 17 20,private folder,student,"Save the coded draft, revision and private lines for supporting evidence only.",no
 review form,16,16 17 20,private folder,student,Return marked forms then file with drafts.,no
@@ -43,3 +43,4 @@ solo sets,20,20 21,private folder,student,Selected copies of returned student ca
 program packet,20,20 21,private folder,student,Fresh sitting and saved solo work. Return privately.,no
 repair cards,21,21,desk tray,pair,Practice only. Collect before retry.,no
 retry panels,21,21 22,private folder,student,Issue only the assigned new panel. Return privately.,no
+draft listings,16,16,private folder,pair,Print each saved draft before class. On paper use the joined build.,no
