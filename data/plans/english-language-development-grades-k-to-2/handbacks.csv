@@ -258,7 +258,7 @@ from_day,to_day,what,where,minutes,error,note
 243,244,s10-I2a s10-I2b s10-I2c,Return,3,,Private written cue for light only. Revise independently before scoring on 244.
 243,245,s10-I1a s10-I1b s10-I1c s10-I1d1 s10-I1d2,return,1,,Return listening sheets including early group and revised light pages in the same folder.
 244,245,s10-I3a1 s10-I3a2 s10-I3b1 s10-I3b2 s10-I3b3,return,1,,Give private talk feedback to all three groups in the same folder. Finish missing turns before sharing.
-245,248,s10-R245a s10-R245c s10-R245b s10-R245d s10-R245e s10-R245f,Return,1,,Close repair on 245. Preplace private marked slips with the return folders on 248. No repair on 246. Record only heard speech.
+245,248,s10-R245a s10-R245c s10-R245b s10-R245d s10-R245e s10-R245f,Return,1,,"Repair opens on 245. Preplace private marked slips with the return folders on 248. Misses on s10-R245a, b and c come back in new forms as sC-P248-7, 8 and 9 in the second three-minute coaching round of 248. No repair on 246. Record only heard speech."
 246,248,sC-246a sC-246b sC-246c sC-246d sC-246e sC-246w sC-246t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 247,248,sC-247t,Return,1,,Return second visit feedback privately. Mark only observed features.
 248,249,sC-248a sC-248b sC-248c sC-248d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
