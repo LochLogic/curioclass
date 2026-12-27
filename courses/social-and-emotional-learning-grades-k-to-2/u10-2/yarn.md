@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Show the worker untangling yarn. After private questions say â€œI need elbow room.â€
+teacher_note: Show the worker untangling yarn. After private questions say “I need elbow room.”
 ---
 # Elbow room
 

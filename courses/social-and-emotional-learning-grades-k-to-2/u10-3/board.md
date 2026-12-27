@@ -8,4 +8,6 @@ teacher_note: One behind each screen. Supply a loose helper and usual mixed symb
 ---
 # Helper board
 
+[[s10-E7]]
+
 <div style="display:grid;grid-template-columns:repeat(1,1fr);gap:4px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 94" width="300" height="188" style="width:100%;height:auto"><g stroke="#143854" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="1" width="148" height="92" fill="white"/></g></svg></div>

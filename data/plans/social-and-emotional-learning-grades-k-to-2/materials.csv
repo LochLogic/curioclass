@@ -357,7 +357,7 @@ Calm teacher key 1,73,73 74 75,teacher file,room,courses/social-and-emotional-le
 Calm teacher key 2,76,76 77 78 79 80,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-2/key2.md,no
 calm folders,73,73 74 75 76 77 78 79 80 81 82,class bin,student,"Screen, pencil, scrap paper, two paper figures and neutral covers. Day 78 add sign paper, leftovers, crayons and a class ballot box.",no
 Flag reading order,79,79,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-2/read79.md,no
-Glue sticks,79,79,class bin,student,Attach chosen picture words in each response box before covering it.,no
+Glue sticks,79,79 98,class bin,student,Attach chosen picture words in each response box before covering it.,no
 Stage sheet,81,81 82,check folder,room,Private roster with Heard and one column per step. Discard with the saved calm column on day 82.,no
 Stage page,81,81 82,check folder,student,One pictured page in d081.md. Return under cover on day 82.,no
 Stage key,81,81,check folder,room,Teacher copy d081-key.html only.,no
@@ -421,9 +421,9 @@ Two clues and their view,94,94 95 104,private unit folder,pair,courses/social-an
 Three-box strip,94,94 95 96,private unit folder,student,courses/social-and-emotional-learning-grades-k-to-2/u10-1/strip.md,no
 Two painters,95,95 96,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-1/paint.md,no
 At the bell,96,96 97,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/bell.md,no
-Arch builder,97,97 98,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-2/builder.md,no
+Arch builder,97,97 98 99,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-2/builder.md,no
 Care and thanks,97,97 98 104,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-2/care.md,no
-Paper links,98,98 99,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-2/links.md,no
+Paper links,97,97 98 99,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-2/links.md Prepare on day 97 only for the once-weekly session. Otherwise prepare on day 98 or on day 99 in a short year.,no
 Elbow room,99,99,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-2/yarn.md,no
 Counter notes,99,99 100,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-2/notes.md,no
 Kit and Lee,100,100 101,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/fair.md,no
@@ -449,3 +449,4 @@ Last views,103,103,private unit folder,room,courses/social-and-emotional-learnin
 Reply flaps,103,103,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/flaps.md,no
 Story 104,104,104,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/view104.md,no
 Message board,98,98,private unit folder,student,courses/social-and-emotional-learning-grades-k-to-2/u10-2/message.md,no
+The Paper Sail,97,97,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/sail.md Once weekly only. Set out the day 94 display again.,no
