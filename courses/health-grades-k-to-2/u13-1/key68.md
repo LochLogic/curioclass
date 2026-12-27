@@ -10,7 +10,7 @@ teacher_note: Private teacher copy. Keep covered and away from student desks.
 
 # Spring outing teacher key
 
-Cover the right column with a paper flap. Read one middle cell at a time. Lift the flap toward yourself to check, then show the action or say the short link. Read the last four cues separately. Keep all answers covered until independent work is collected. The little squares record attempts only.
+Cover the right column with a paper flap. Read one middle cell at a time. Lift the flap toward yourself to check, then show the action or say the short link. For a reason, credit any true danger or protection, not just the example shown. Read the last four cues separately. Keep all answers covered until independent work is collected. The little squares record attempts only. After pictures 13, 21, 26 and 28 are answered, briefly show only the calm helper from *Two play areas*. For 28 wait until sheets are folded.
 
 ## How to model a gap
 
@@ -67,7 +67,7 @@ Draw a spring fair booth. Model just the missing step on this practice picture b
 | Picture | Read aloud | Check privately |
 |---|---|---|
 | 27 | At the boat shed Bo is hungry before stacking oars. There are rolls and pears. Show a snack plan for the job. | Choose either and show a benefit such as energy to stack oars. Look for a mark on the roll or pear and a picture of its effect. |
-| 28 | At Moss Hill arch a hiker fell and won’t answer. Nobody can help. You’re safe. Show the whole call on paper. | Call 911 immediately. A hiker fell and won’t answer at Moss Hill arch. Stay on and follow directions. Allow paper taps or written digits and symbols in the box. |
+| 28 | At Moss Hill arch a hiker fell and won’t answer. No adult can help. You’re safe. Show the whole call on paper. | Call 911 immediately. A hiker fell and won’t answer at Moss Hill arch. Stay on and follow directions. Allow paper taps or written digits and symbols in the box. |
 | 29 | At the meadow Tia says “I can’t hear the guide in the wind.” Show what a listener could say back. | Reflect the trouble hearing the guide because of wind. A drawn wind between an ear and the speaker works. |
 | 30 | At the model train show, Ren feels sick. The teacher left the ticket desk to stand by the bridge. A child is by the train. Mark where Ren can find a grown-up to help now. | Mark the teacher at the bridge. Accept any reachable trusted adult with a clear present location. An empty post or a peer alone misses the change. Point to the empty desk, teacher by the bridge and child by the train in that order. |
 
