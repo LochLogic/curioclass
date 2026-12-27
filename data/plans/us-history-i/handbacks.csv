@@ -46,9 +46,9 @@ from_day,to_day,what,where,minutes,error,note
 1,14,s01-R4,warm-up,5,F,Return all on day 2. Model this gap here. Finish on day 16.
 1,16,s01-R4,warm-up,5,F,Finish significance retry.
 19,20,s02-R1,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair.
-19,24,s02-R2,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair.
-19,21,s02-R3,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair.
-19,22,s02-R4,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair.
+19,24,s02-R2,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair. Collect the folded s02-P24-4 retry with s02-X24. Record support for union and limits on searches separately and return both on day 25.
+19,21,s02-R3,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair. Collect the folded s02-P21-4 retry with s02-X21. Record press credibility separately and return both on day 22.
+19,22,s02-R4,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair. Collect the folded s02-P22-4 retry with s02-X22. Record review versus legislation separately and return both on day 23.
 19,29,s02-R5,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair.
 1,2,s01-X1,warm-up,0,B,Return with R2. Trace the eligible group during the same consent model. For late X1 misses use the same supervised day 2 session as late R2 misses after checking and returning papers privately. Link voters to tax expectations.
 2,3,s01-X2,own,5,K,"Return privately at opening. For a few misses meet during independent work. For many revisit one question per reading and recurring issue of power. After class on day 3 check late slips at 16 seconds each and return privately. For missed or incomplete answers supervise five separate minutes later that day. Use two for a question per reading, two for recurring disputes over power and one to rule out a date-only answer."
@@ -89,11 +89,11 @@ from_day,to_day,what,where,minutes,error,note
 13,14,s01-P13-1,warm-up,0,,Return with the source comments.
 16,17,s01-P16-1,warm-up,0,,Notebook stays with the writer. Confirm the checked entry at the next opening.
 17,20,s01-P17-1,warm-up,0,,Return with the argument comments.
-20,21,s02-X20,warm-up,5,A,Trace VIII and IX. Use own for a small group or an opening conflict.
-21,22,s02-X21,warm-up,5,B,Date the proposal before the closures. Use own for a small group or an opening conflict.
-22,23,s02-X22,warm-up,5,K,Contrast recording with deciding. Use own for a small group or an opening conflict.
-23,24,s02-X23,warm-up,5,C,Distinguish counting from voting. Use own for a small group or an opening conflict.
-24,25,s02-X24,warm-up,5,D,D and L together for all groups. Return the ticket with the Massachusetts table. Retrieve the disputed claim and correct it on that record using dissent and the later amendment date.
+20,21,s02-X20,warm-up,5,A,"Use VIII and IX for a dependency and a power. Coach up to ten in the opening or work with everyone above ten. If the readiness model fills the opening, the same writers correct individually from the posted cue for five minutes of On your own, then do ten minutes of new source work."
+21,22,s02-X21,warm-up,5,B,"Separate the earlier proposal from the closures. Label an arrow from interrupted proceedings through fear of disorder to added pressure. Coach up to ten in the opening or work with everyone above ten. If the readiness model fills the opening, the same writers correct individually from the posted cue for five minutes of On your own, then do ten minutes of new source work. Return folded P21-4 with the ticket. Revisit press evidence on day 26."
+22,23,s02-X22,warm-up,5,K,Contrast recording with deciding. Use own for a small group or an opening conflict. Return folded P22-4 with the ticket. Revisit review and legislation on day 29.
+23,24,s02-X23,warm-up,5,C,"Label both uses of the count and reject the voting inference. Coach up to ten in the opening or work with everyone above ten. If the readiness model fills the opening, the same writers correct individually from the posted cue for five minutes of On your own, then do ten minutes of new source work."
+24,25,s02-X24,warm-up,5,D,D and L together for all groups. Return the ticket and folded P24-4 with the Massachusetts table. Retrieve the disputed claim and correct it on that record using dissent and the later amendment date. For flagged retries trace approval to the safeguard sought during the same comparison.
 25,26,s02-X25,warm-up,5,J,Place treaty before judgment. Use own for a small group or an opening conflict.
 26,27,s02-X26,warm-up,5,R,Compare simultaneous schedules. Use own for a small group or an opening conflict.
 27,28,s02-X27,warm-up,5,F,Separate goal from support. Use own for a small group or an opening conflict.

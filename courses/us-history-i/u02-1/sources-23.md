@@ -9,6 +9,8 @@ credit: ours
 
 These passages describe forced captivity, transportation and return. The Constitution used indirect language for people enslavers forced to serve them.
 
+In 1787 delegates at the Philadelphia Convention drafted a Constitution for state conventions to consider. These clauses set rules for representation, taxes, importation and forced return.
+
 **Article I, section 2. Three-fifths clause.** “Representatives and direct Taxes shall be apportioned among the several States which may be included within this Union, according to their respective Numbers, which shall be determined by adding to the whole Number of free Persons, including those bound to Service for a Term of Years, and excluding Indians not taxed, three fifths of all other Persons.”
 
 Apportioned means divided among states. Including three fifths of the enslaved population increased enslavers’ political influence compared with excluding that population. This calculation assigned neither votes nor human worth.
