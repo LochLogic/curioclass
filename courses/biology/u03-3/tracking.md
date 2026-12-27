@@ -28,13 +28,13 @@ My model __________  Another destination for carbon __________
 
 A star travels with one carbon atom. Cover the destination column. Move a pencil token from each start to a possible destination. Reveal one independent run at a time.
 
-| Start | Prediction | Simulation frame |
-|---|---|---|
-| Sugar C★ | ___ | C★ in an amino acid |
-| Sugar C★ | ___ | C★ in carbon dioxide |
-| Sugar C★ | ___ | C★ in an amino acid within a longer chain |
+| Start | What the cell is doing | Prediction | Simulation frame |
+|---|---|---|---|
+| Sugar C★ | It needs new small units for protein. | ___ | C★ in an amino acid |
+| Sugar C★ | It is using the sugar to power its work. | ___ | C★ in carbon dioxide |
+| Sugar C★ | It has not used this sugar yet. | ___ | C★ still in the sugar |
 
-Trace the last run by hand. Mark possible paths of water atoms separately. Which element did you follow? __________
+Mark possible paths of water atoms separately. Which element did you follow? __________
 
 ## Day 36
 
