@@ -5,9 +5,9 @@ Independence regions,10,10 11 12 13,private folder,student,courses/world-history
 Two openings,1,1 5 7 9 12 13,private folder,student,courses/world-history-ii/u01-1/sources-1.md,no
 Why was force used?,1,1 7 12,private folder,student,courses/world-history-ii/u01-1/readings.md,no
 Inquiry folder,1,1 2 3 4 5 6 7 8 9 10 11 12,private folder,student,courses/world-history-ii/u01-1/questions.md,no
-Parallel timeline,2,2 3 4 5 6 7 8 9 10 11,private folder,student,courses/world-history-ii/u01-2/timeline.md,no
+Parallel timeline,2,2 3 4 5 6 7 8 9 10 11 15,private folder,student,courses/world-history-ii/u01-2/timeline.md,no
 Motives and powers,2,2,private folder,student,courses/world-history-ii/u01-2/sources-2.md,no
-Who could decide?,3,3,private folder,student,courses/world-history-ii/u01-2/sources-3.md,no
+Who could decide?,3,3 15,private folder,student,courses/world-history-ii/u01-2/sources-3.md,no
 Pressure on decisions,4,4 5,private folder,student,courses/world-history-ii/u01-3/sources-4.md,no
 Law and emergency,5,5 6 7,private folder,student,courses/world-history-ii/u01-3/sources-5.md,no
 Who could enforce a decision?,6,6 7 10 11 13,private folder,student,courses/world-history-ii/u01-3/sources-6.md,no
@@ -20,7 +20,7 @@ Which evidence could decide?,12,12 13,private folder,student,courses/world-histo
 Argument and comparisons,13,13,private folder,student,courses/world-history-ii/u01-5/attachment.md,no
 E1 · Evidence,1,1,private folder,student,courses/world-history-ii/u01-1/e1.md,no
 E2 · Evidence,2,2,private folder,student,courses/world-history-ii/u01-2/e2.md,no
-E3 · Evidence,3,3,private folder,student,courses/world-history-ii/u01-2/e3.md,no
+E3 · Evidence,3,3 15,private folder,student,courses/world-history-ii/u01-2/e3.md,no
 E4 · Evidence,4,4,private folder,student,courses/world-history-ii/u01-3/e4.md,no
 E5 · Evidence,5,5 6,private folder,student,courses/world-history-ii/u01-3/e5.md,no
 E6 · Evidence,6,6,private folder,student,courses/world-history-ii/u01-3/e6.md,no
