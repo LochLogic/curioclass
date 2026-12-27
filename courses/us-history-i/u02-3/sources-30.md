@@ -1,0 +1,28 @@
+---
+piece: blank
+course: us-history-i
+unit: 2.3
+version: draft
+credit: ours
+---
+# Security and political expression
+
+**The French crisis.** Conflict over shipping led to undeclared naval fighting with France. Adams pursued negotiations that ended the conflict.
+
+**Federal action in 1798.** The Alien and Sedition Acts made citizenship harder to obtain, expanded power over noncitizens and targeted certain political writings. Under the Sedition Act, section 2 covered “false, scandalous and malicious writing” against the government, Congress or the president with specified intent, such as damaging reputation. Malicious means intended to harm. Officials prosecuted opposition journalists.
+
+**State protests.** The Virginia and Kentucky Resolutions argued the federal government exceeded constitutional limits. These were protests by state legislatures. Compare the First Amendment’s protection of the press.
+
+Curio Class summaries from Miller Center, National Archives and The American Yawp. Act excerpt, public domain.
+
+| Government action | Claimed aim | Cost for debate |
+|---|---|---|
+| ______ | ______ | ______ |
+
+**Election record.** After the 1800 election the House broke a tie. Democratic-Republican Thomas Jefferson took office in 1801 as Federalist John Adams departed peacefully.
+
+**Retirement record.** Washington voluntarily left office in 1797 when Adams became president.
+
+Curio Class summaries from The American Yawp and Miller Center.
+
+Trace the election to the inauguration. ______
