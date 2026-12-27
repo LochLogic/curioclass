@@ -7,6 +7,7 @@ credit: Curio Class
 stretch: 4
 rows: 30
 lookfors: 1=1;2=1;3=4;4=1;5=1;6=1;7=1
+exitlooks: 26
 ---
 # Research teams | Private record
 
