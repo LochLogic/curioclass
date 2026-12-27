@@ -106,7 +106,7 @@ sources 57,57,57 63,folder,student,The readings printed on the day 57 student pa
 sources 58,58,58 60 63,folder,student,The readings printed on the day 58 student page. Source sheet 58 is for display or enlarged text.
 sources 59,59,59 60 63,folder,student,The readings printed on the day 59 student page. Source sheet 59 is for display or enlarged text.
 sources 60,60,60 63,folder,student,The readings printed on the day 60 student page. Source sheet 60 is for display or enlarged text.
-sources 61,61,61 63,folder,student,Original credited summaries. Use source sheet 61.
+sources 61,61,61 63,folder,student,Use the source sheet on the day 61 student page. Keep the merchant clause on the separate master out of practice for the day 63 retry.
 locator 53,53,53 54,folder,student,Included on the two-sided student sheet. Do not duplicate.
 comparison 56,56,56 57 58 61 62,folder,student,"Side one of the day 56 student page. Written feedback day 57, revise day 58, return day 61, carry scores day 62."
 repair-map 57,57,57,folder,student,Included on the two-sided student sheet. Do not duplicate.
@@ -116,7 +116,7 @@ roads 59,59,59,folder,student,Included on the two-sided student sheet. Do not du
 axes 62,62,62,folder,student,Private check insert.
 coast-3 62,62,62,folder,student,Private check insert.
 coast-6 62,62,62,folder,student,Private check insert.
-source-s 62,62,62,folder,student,Private check insert.
+source-s 62,62,62 63,folder,student,Private check insert. Reopen the returned complaint for the assigned repair on day 63.
 card E50,50,50,folder,student,Distribute with the half slip only. Print questions once on slip.
 card E51,51,51,folder,student,Distribute with the half slip only. Print questions once on slip.
 card E52,52,52,folder,student,Print the evidence on the back of the half slip. X52a goes on the slip and X52b in the Exit box. Hand out both together.
@@ -129,5 +129,5 @@ card E58,58,58,folder,student,Distribute with the half slip only. Print question
 card E59,59,59,folder,student,Distribute with the half slip only. Print questions once on slip.
 card E60,60,60,folder,student,Distribute with the half slip only. Print questions once on slip.
 card E61,61,61,folder,student,Distribute with the half slip only. Print questions once on slip.
-repairs 63,63,63,folder,student,Fold under retry until independent work.
-readiness 5,63,63 64,folder,student,Two private decisions. Record separately.
+repairs 63,63,63,folder,student,Student page front with the assigned repair and one matching independent case. Keep the independent detail covered through both guided rounds. Use one numbered strip as the revision slip.
+readiness 5,63,63 64,folder,student,Student page back. Two private decisions. Record separately. Return on day 64.

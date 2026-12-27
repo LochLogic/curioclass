@@ -20,8 +20,9 @@ every job and hands the new failing lines back to the same Codex session once, t
 files (the course's docs/courses/<course>/ and data/plans/<course>/ paths, its docs/reviews/ reports, and the shared
 defects and ELA text tables), under one lock shared with every lane and the lead (lead-commit). A job never runs git.
 Since 2026-12-01 (later.csv L179) nothing is pushed to main: each push first merges origin/main in, then goes to the
-branch lane/<subject> (lead-commit: lead/lane-commits), and the lead merges it by pull request once its gate check is
-green. A job waits while another agent holds its unit: a unit/<course>-uNN branch on origin (AGENTS.md "Who commits").
+branch lane/<subject> (lead-commit: lead/lane-commits). The lead merges the finished lanes in one pull request about
+every three hours (scripts/lane_batch.py). A job waits while another agent holds its unit: a unit/<course>-uNN branch on
+origin (AGENTS.md "Who commits").
 
 Key reads: before each KEY session, the lane runs scripts/keyread.py draw outside the reader's sandbox, with the
 unit's directions file if present. A failed draw waits for the lead, then tries again before starting the reader.
@@ -2767,7 +2768,9 @@ class gitlock:
 def push(log, branch):
     """Push the work to its own branch, never to main (AGENTS.md "Who commits", later.csv L179): a lane pushes
     lane/<subject>, the lead's lead-commit pushes lead/lane-commits. Main's latest is merged in first, so the branch's
-    pull request merges cleanly; its pull request auto-merges once the gate passes (auto_pr)."""
+    pull request merges cleanly. A lane's branch opens no pull request of its own: the lead checks the finished lanes and
+    merges them together about every three hours (scripts/lane_batch.py; Lemay, 2026-12-26). CURIO_LANE_PR=1 brings
+    back one auto-merging pull request per lane (auto_pr)."""
     code, out = git('pull', '-q', '--no-rebase', '--no-edit', 'origin', 'main')
     if code:
         git('merge', '--abort')
@@ -2775,8 +2778,13 @@ def push(log, branch):
     code, out = git('push', '-q', 'origin', 'HEAD:refs/heads/' + branch)
     if code:
         log('push held (the commit stays local; the next push carries it): %s' % out.strip()[:200])
-    else:
+    elif own_pr(branch):
         auto_pr(log, branch)
+
+
+def own_pr(branch):
+    """True when a pushed branch opens its own pull request: every branch but a lane's, unless CURIO_LANE_PR=1."""
+    return not branch.startswith('lane/') or os.environ.get('CURIO_LANE_PR', '0') == '1'
 
 
 def auto_pr(log, branch):
@@ -3289,6 +3297,8 @@ def _self_test_loop(R, stamp, old_dir):
     reset_reads()
     assert node_state('day:%s:5' % c) == 'pass' and lane._json('read-fixes.json') == {}
 
+    # 15a. a lane's branch opens no pull request of its own (2026-12-26); any other branch still does
+    assert not own_pr('lane/sel') and own_pr('lead/lane-commits')
     # 15b. a section that passes elsewhere while the lane waits for its pool is not fixed (2026-12-26)
     seen = []
 
