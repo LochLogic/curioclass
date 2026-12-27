@@ -198,7 +198,7 @@ s03-X18,Maker alone without link,,,K,Mark this step only. Accept equivalent evid
 s03-E1a,The printed photo is secondary,,,A,Mark this step only. Accept equivalent evidence.
 s03-E1b,Aunt Rosa made 3,,,B,Mark this step only. Accept equivalent evidence.
 s03-E1c,Sell a book in the letter,,,C,Mark this step only. Accept equivalent evidence.
-s03-E2a,At 9:15 it was still there.,,,D,Mark this step only. Accept equivalent evidence.
+s03-E2a,At 9:15 it was still there.,,,L,Trace “there” to the words naming the spot. Judge the separate photo check in 2c independently.
 s03-E2b,At 9:15 it was still there.,,,E,Mark this step only. Accept equivalent evidence.
 s03-E2c,"Yes, Eli repeats it at 9:15.",,,D,Mark this step only. Accept equivalent evidence.
 s03-E3,Yes,,,F,Mark this step only. Accept equivalent evidence.
@@ -238,3 +238,6 @@ s03-P18-1,Play drum.,,,x,Use the answering clue in the practice case.
 s03-P18-2,Drum music.,,,x,Use the answering clue in the practice case.
 s03-P20-1,Only Curio Class.,,,K,Use the answering clue in the practice case.
 s03-P20-2,The drawing helps because it looks nice.,,,G,Use the answering clue in the practice case.
+s03-X20l,At the same show.,,,L,Find the words that name the place.
+s03-P20-3,I drew both views from Eli’s log.,,,D,Compare evidence from both makers.
+s03-P20-4,There.,,,L,Find the words that name the place.

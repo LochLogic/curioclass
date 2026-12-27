@@ -73,18 +73,18 @@ from_day,to_day,what,where,minutes,error,note
 16,17,s03-X16,Warm-up,1,H,Check the heading privately. Model for many in Together. Coach a few during the first five minutes of On your own.
 17,18,s03-X17,Warm-up,3,H,Return and check corrections privately. Use the extended sort only with 35 minutes. In 30 keep the ordinary inquiry.
 18,19,s03-X18,Set-up,2,G,Read private feedback and close folders before the check.
-19,20,s03-E1a,Groups,4,A,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E1b,Groups,0,B,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E1c,Groups,0,C,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E2a,Groups,0,D,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E2b,Groups,0,E,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E2c,Groups,0,D,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E3,Groups,0,F,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E4,Groups,0,G,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E5a,Groups,0,I,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E5b,Groups,0,H,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E5c,Groups,0,J,One packet return. Repair in parallel for six minutes and revise for eight.
-19,20,s03-E5d,Groups,0,K,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E1a,Groups,4,A,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E1b,Groups,0,B,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E1c,Groups,0,C,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E2a,Groups,0,L,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four. In job 2 trace “there” to the named place. Retry with the place strip."
+19,20,s03-E2b,Groups,0,E,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E2c,Groups,0,D,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E3,Groups,0,F,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E4,Groups,0,G,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E5a,Groups,0,I,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E5b,Groups,0,H,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E5c,Groups,0,J,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
+19,20,s03-E5d,Groups,0,K,"One packet return. Repair in parallel for six minutes. Revise for four, then compare pond views or continue revising for four."
 20,21,s03-X20a,Warm-up,0,A,Return privately in the folder before day 21. One assigned row only.
 20,21,s03-X20b,Warm-up,0,B,Return privately in the folder before day 21. One assigned row only.
 20,21,s03-X20c,Warm-up,0,C,Return privately in the folder before day 21. One assigned row only.
@@ -96,3 +96,4 @@ from_day,to_day,what,where,minutes,error,note
 20,21,s03-X20i,Warm-up,0,I,Return privately in the folder before day 21. One assigned row only.
 20,21,s03-X20j,Warm-up,0,J,Return privately in the folder before day 21. One assigned row only.
 20,21,s03-X20k,Warm-up,0,K,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20l,Warm-up,0,L,Return privately in the folder before day 21. One assigned row only.
