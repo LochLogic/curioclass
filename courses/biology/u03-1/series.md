@@ -22,4 +22,4 @@ Set A has ten seeds per lot, 6.5 g dry per lot before wetting. Sprouts are four 
 
 Both sets retain all roots, shoots and seed leaves, including one loose seed leaf on A2. No visible mold.
 
-Whole dry mass at a 0.1 g step starts at 6.2 g for A0. A1 ends at 6.0 g and A2 at 5.5 g. In a separate longer trial the lit group gains dry matter.
+At harvest A0 weighs 16.2 g fresh. The same ten seedlings weigh 6.2 g after drying to constant mass at a 0.1 g step. Assume only water leaves during drying. Final dry masses are 6.0 g for A1 and 5.5 g for A2. In a separate longer trial the lit group gains dry matter.

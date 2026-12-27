@@ -33,3 +33,11 @@ Alone, trace a return from fallen litter to a new plant. __________
 Add a separate energy line from light through food to work and warmth. __________
 
 Keep your cluster drawing for day 34.
+
+## Plan for day 27
+
+| Set | Baseline | Light | Dark | What varies? |
+|---|---|---|---|---|
+| A | ___ | ___ | ___ | __________ |
+| B | ___ | ___ | ___ | __________ |
+| C | ___ | ___ | ___ | __________ |
