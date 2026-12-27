@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Ari guesses the quiet reader wants to be alone. Kit guesses Lee has never played hopscotch. â€œHave you played hopscotch?â€ Lee says â€œI played at my last school.â€ Adult to game figure â€œYou canâ€™t play.â€ Clear the blocks. Walk at the hall sign. Keep this sign off the route.
+teacher_note: Ari guesses the quiet reader wants to be alone. Kit guesses Lee has never played hopscotch. “Have you played hopscotch?” Lee says “I played at my last school.” Adult to game figure “You can’t play.” Clear the blocks. Walk at the hall sign. Keep this sign off the route.
 ---
 # Kit and Lee
 
