@@ -11,7 +11,9 @@ Open with the public appeal, then post “How did ancient India’s beliefs shap
 
 Teach living traditions through named accounts. Never rank beliefs, assign caste, simulate exclusion or ask about home or faith. Interrupt stereotypes by returning to a source. Keep ancestry separate from language and religion. Never suggest a teaching explains anyone’s social position.
 
-On day 13 allow thirty seconds per slip. During the last five comparison minutes and the five-minute check, scan thirty paragraphs at twenty seconds each. Record both text names and the supported comparison. Prompt any missing link in writing. Supervise a five-minute revision before day 14. Keep the strips and the revised day 14 chart for day 23.
+On day 13 allow thirty seconds per slip. On both 45-minute routes use six minutes for Warm-up, eight for Teach, five for Together, twenty for On your own and six for the exit. Use the twenty minutes for repair or annotation (five), comparison (ten) and silent checking (five).
+
+On every route, record both attributions and the supported comparison before students file their work. Check fifteen paragraphs in the last five writing minutes and fifteen during the five-minute check at twenty seconds each. Prompt any missing link in writing. Supervise a separate five-minute revision before day 14. Keep the strips and the revised day 14 chart for day 23.
 
 ## Teaching days
 
