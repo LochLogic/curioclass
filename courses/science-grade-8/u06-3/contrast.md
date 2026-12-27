@@ -4,7 +4,7 @@ course: science-grade-8
 unit: 6.3
 version: draft
 credit: ours
-teacher_note: Use just the assigned contrast. Uncover both surveys immediately after the five-minute caption, at minute 35 or minute 30 if you dropped extra titles.
+teacher_note: Use just the assigned contrast. Uncover both surveys after the caption and the two-minute print sketch, at minute 37 or minute 32 if you dropped extra titles.
 ---
 # Crest snapshots
 
@@ -33,8 +33,8 @@ Each survey covers 34 animals. Pale and dark crests are inherited.
 
 | Pale crests | First survey | Next survey |
 | --- | --- | --- |
-| Island one | 12 | 17 |
-| Island two | 17 | 12 |
+| Island one | 12 of 34 | 17 of 34 |
+| Island two | 17 of 34 | 12 of 34 |
 
 Shares ___    Evidence still needed ___
 

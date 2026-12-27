@@ -9,6 +9,6 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 
 Invented case. A northern French village starts heavy plowing and a shared three-field rotation. A household wants to graze animals where others plan to sow.
 
-How might the plan on the French field strip change land use and customary access for these neighbors?
+[[s05-P71f]]
 
 __________________________________________________

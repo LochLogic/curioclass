@@ -29,7 +29,7 @@ Cover the last column. Show one count before moving the cover.
 | 4 CO₂ | O ___ | 8 |
 | 2 O₂ | O ___ | 4 |
 
-A green stem retains newly made sugar while oxygen escapes. Translate this record into arrows. Keep light outside the atom columns.
+Water rises from the roots into a green stem. Carbon dioxide enters from the air in sunlight. The stem keeps part of the sugar it makes and sends part down to the roots. Oxygen escapes. Translate this record into arrows. Keep light outside the atom columns.
 
 Audit only these entries. Mark corrections beside them.
 

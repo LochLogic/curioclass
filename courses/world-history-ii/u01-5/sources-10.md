@@ -7,11 +7,11 @@ credit: ours
 ---
 # Regions and voices
 
-**Campaigns.** Hidalgo began a revolt in Mexico in 1810. Morelos continued the struggle before royal authorities executed him. Mexico became independent in 1821. Bolívar fought Spanish rule in Venezuela. San Martín took forces across the Andes into Chile and continued to Peru. Brazil became independent under a monarch in 1822.
+**Campaigns.** Hidalgo began a revolt in Mexico in 1810. Most of his soldiers were Indigenous. Many others were of mixed ancestry. Morelos continued the struggle before royal authorities executed him. Mexico became independent in 1821. Bolívar fought Spanish rule in Venezuela and Colombia. Mixed-ancestry plains riders called llaneros joined his army by the thousands. San Martín took forces across the Andes into Chile and continued to Peru. Brazil became independent under a monarch in 1822.
 
 **Central America.** Five states joined in a federation in 1823. It began breaking up in 1838. Compare the level of government with the restored crowns after Vienna.
 
-**Simón Bolívar, Jamaica, 1815.** In his account, Spanish restrictions confined Americans to producing and buying within limits. He complains that provinces could not freely trade with each other. Curio Class summary of the passage on trade in the Sherwell edition.
+**Simón Bolívar, Jamaica, 1815.** In his account, Spanish restrictions confined people born in Spanish America to producing and buying within limits. He complains that provinces could not freely trade with each other. Curio Class summary of the passage on trade in the Sherwell edition.
 
 **Mexico today.** The Congreso Nacional Indígena includes Nahua participants. It calls for communities to make decisions about territory and collective organization. Use this present claim cautiously when considering colonial restrictions.
 
