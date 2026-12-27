@@ -18,3 +18,5 @@ Point to an actual trace.
 2. Guess or checked line ______
 
 3. Marked proof or rumor ______
+
+4. Signed log or promise ______

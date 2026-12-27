@@ -11,10 +11,10 @@ credit: ours
 
 Curio Class, invented for practice, 2026. 
 
-What entry does this post allow?
+Read each post. Answer yes or no.
 
-1. Diploma or degree ______
+1. “High school diploma. We train on payroll.” Is a degree required? ______
 
-2. Paid beginner training ______
+2. “Degree or passed skills test.” Can a person without a degree apply? ______
 
-3. Skills test alone ______
+3. “Six-week safety course required.” Is a four-year degree required? ______

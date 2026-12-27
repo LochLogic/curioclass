@@ -4,7 +4,7 @@ course: career-pathways-grades-9-to-12
 unit: 4.1
 stretch: 4
 version: draft 1, not ready, not yet taught
-credit: Madison College catalog, US Department of Labor and US Bureau of Labor Statistics. Original summaries.
+credit: Madison College catalog, University of Wisconsin-Milwaukee, US Department of Labor and US Bureau of Labor Statistics. Original summaries.
 ---
 
 # Program sheets
@@ -17,7 +17,9 @@ Network systems administration associate degree (U4B). Two years, 61 credits, $1
 
 **Separate certificate listing.** Service center technician (U4C). Part time, one semester, six credits, $1,082.22. Install software and diagnose faults. Check individual employer requirements.
 
-**Entry for the school completion path on all three.** Application and official school transcript by the deadline. Seniors may submit a transcript showing work in progress. Other education options exist. Check course entry separately. Plan only. Use no real application.
+**Four-year listing.** University of Wisconsin-Milwaukee (U4G), consulted December 2026. Online bachelor’s degree in information science and technology. 120 credits at $392 each, $47,040 listed. Study databases and web applications. At 15 credits a term, 120 credits take eight terms. Entry (U4H) needs high school graduation, an application and a transcript. Check other charges.
+
+**Entry for the school completion path on the three Madison listings.** Application and official school transcript by the deadline. Seniors may submit a transcript showing work in progress. Other education options exist. Check course entry separately. Plan only. Use no real application.
 
 **US route notes consulted in 2026.** Registered apprenticeships (U4APP) combine paid work, mentoring and classes toward a credential. Verify a specific opening before counting it.
 

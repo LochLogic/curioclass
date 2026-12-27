@@ -11,10 +11,10 @@ credit: ours
 
 Curio Class, invented for practice, 2026. 
 
-Which area can use this row?
+Which plan line can use the row?
 
-1. State wage ______
+1. Row headed Ridge County. Line about the whole state or Ridge County? ______
 
-2. County sales ______
+2. Row headed US. Line about West Town pay or US pay? ______
 
-3. Town orders ______
+3. Row headed North State. Line about North State or Pine County? ______

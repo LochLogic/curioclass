@@ -10,6 +10,8 @@ credit: ours
 # Public records
 
 Curio Class, invented for practice, 2026. 
+**57. Trial copies.** The print desk ran 40 trial copies in May and 46 in June. What was the percent increase?
+
 **59. Binding lab invoice.** Two consecutive terms, six weeks each. Tuition $215 per term. Registration $35 once. Paper fee pending.
 
 Free lab Tuesday at noon. Required class Tuesday from 11 to 1. Paid lab Thursday at noon.

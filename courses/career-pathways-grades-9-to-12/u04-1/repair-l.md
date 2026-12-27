@@ -11,10 +11,10 @@ credit: ours
 
 Curio Class, invented for practice, 2026. 
 
-What is the starting whole?
+Name the starting whole. Then find the percent change.
 
-1. 75 down to 45 ______
+1. 90 down to 72 ______
 
-2. 90 down to 72 ______
+2. 50 up to 65 ______
 
-3. 35 down to 28 ______
+3. 40 down to 26 ______
