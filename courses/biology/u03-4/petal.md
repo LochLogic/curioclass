@@ -14,7 +14,7 @@ A petal receives sugar, water and minerals. Oxygen use continues. Only supplied 
 
 Procedure route only. The comparison panel is missing. Decision __________
 
-Corrected panel after the decision. Unmarked controls show no mark.
+Comparison copied from the board __________
 
 One supported link __________
 
