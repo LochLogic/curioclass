@@ -12,15 +12,29 @@ Invented for practice.
 
 **Group panel**
 
-I. Compare 20 of 100 with 30 of 150. J. Equal starts with scattered food favor A. K. Pollen reaches a flower.
+Use only your assigned row.
 
-First explanation ___
+**Shares.** Compare 20 of 100 with 30 of 150. Shade each share on a strip.
+
+**Chances.** Animals A and B start in equal numbers. Scattered food favors A. Sketch both types before and after.
+
+**Flowers.** Pollen reaches a flower. Draw each step to a seed. Mark two that could fail.
+
+First explanation
+
+____________________________________________________
 
 **Uncover after your try**
 
-I. Change 150 to 200. J. Begin again with clustered food favoring B. K. No seed develops.
+**Shares.** Change 150 to 200. Draw the new strip.
 
-Changed link ___
+**Chances.** Begin again with equal numbers. Clustered food favors B. Sketch it.
+
+**Flowers.** No seed develops. Show where your steps could have stopped.
+
+Changed link
+
+____________________________________________________
 
 **Fold under until independent work**
 
@@ -32,6 +46,4 @@ ____________________________________________________
 
 **Comparison strip**
 
-Check the total in each group and the two flower outcomes.
-
-One remaining gap ___
+Check the total in each group and the two flower outcomes. One remaining gap ___
