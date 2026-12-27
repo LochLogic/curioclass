@@ -1,0 +1,36 @@
+---
+piece: blank
+course: career-pathways-grades-9-to-12
+unit: 3.1
+stretch: 3
+version: draft 1, not ready, not yet taught
+credit: ours
+---
+
+# Field 3 | Sealed inserts
+
+Curio Class, invented for practice.
+
+## Day 48 only
+
+Requests shift from posters to audio notices. Use this change with fallback 5.
+
+## Day 51 only | 10
+
+Trainee notice for this field. “Young men wanted. Complete our introductory course. Log requests about audio notices and check entries.”
+
+Ari finished the course but drops the notice because it sounds closed to other people.
+
+US Bureau of Labor Statistics, 2025 table 11. Eleven months without October. Women as a share of workers in a related occupation, market research analysts and marketing specialists, 62.3%. This row covers the occupation as a whole.
+
+Write an annotated ad that welcomes all qualified applicants. Keep the training and tasks. Label the stereotype, lost option and evidence. Defend the edit with the dated workforce figure and its meaning. Add an evidence check for your next choice.
+
+__________________________________________________
+
+__________________________________________________
+
+__________________________________________________
+
+__________________________________________________
+
+Written cue ______   Revision on reverse ______

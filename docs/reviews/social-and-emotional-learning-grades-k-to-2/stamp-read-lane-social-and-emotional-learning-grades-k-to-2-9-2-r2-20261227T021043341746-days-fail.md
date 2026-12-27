@@ -1,0 +1,49 @@
+STATUS: FAIL  
+Line: days social-and-emotional-learning-grades-k-to-2 86-88
+
+I read days 86, 87 and 88 in full and in order, checked their practice and exit rows, and followed the feedback through day 89. All three use the people-skill engine with genuine individual responses and explicit teacher moves before release. The scored exits use fresh situations. Two hard faults remain, one in day 86's prediction retrieval and one shared by the home directions for days 86 and 87. The section-level timing fault is counted above.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d086.md:39`, `items.csv:438` | FIRM | ladder | Unit plan `s09.md:58` requires the child to say what happens next for the puppet after putting a piece away. The teacher says the puppet puts it **in its box**, then P86-2 asks where the puppet can find it next and credits pointing to that box. The just-spoken location supplies the entire keyed response. The child can repeat a location without predicting a consequence. This loses the named kindergarten think-ahead retrieval. | Keep the piece-put-away case. Ask what will be easier when the puppet wants to play again. Accept finding the piece without searching. Model the consequence and retry with another piece on a miss. Update the item, wrong row and section opening together as specified below. |
+| `d086.md:79`, `d087.md:75-81` | FIRM | lost | `LESSON-DAY.md:248-269` requires the home version to carry the same goal and items. The generated day 86 home view asks the parent to read a mail story but omits the rule that every envelope needs a stamp. Its ticket contains only the ending prompt. The day 87 home view asks for the three wishes and the other speaker's reply without supplying the wishes or replies. It also refers to figures at a gap without naming the school line. The parent receives neither the classroom script nor these separate picture notes in the home view. | On 86 supply the complete mail condition and tell the parent to draw two notes, one large envelope and one stamp. On 87 give the three paired wishes and the adult's calm replies from lines 51-53. Name the gap in the school line and tell the parent to sketch the two views or use View 87. Keep the existing exit IDs and the 15-minute schedules. Counted once here at its first occurrence. |
+| `d086.md:89-91`, `d087.md:91-93`, `d088.md:89-91` | SOFT | handoff | Tomorrow names what comes back but omits the observable error and the resulting instructional move required by `LESSON-DAY.md:145-149`. The receiving pages do contain the repairs, so no child loses a slot. | On 86 name an ending leaving one note behind and the chair-switch repair. On 87 name a missing feeling and the song-message repair. On 88 name a result for only one searcher and the two-desk repair. Retain the existing receiving days. |
+| `d087.md:49-55` | SOFT | content | The adult's fixed replies represent Kit in the music and banner cases. The directions do not explicitly say that when partners switch performer and coach, the new performer still voices Ari. A reader could switch character as well and give Kit the same wish twice. | Say that both performers take Ari's part in turn, the teacher voices Kit, and the partner coaches. |
+| `d088.md:49-53` | SOFT | content | The pairs predict before agreeing, which preserves the unit's think-ahead requirement. The `days.csv` goal also calls for saying what each choice means for both after the fair agreement. The final replay covers only the chosen order and is droppable. | During the existing feedback minute have each pair restate the two consequences of each order after confirming its agreement. Keep the private prediction before choosing. |
+
+Counts: 2 FIRM, 3 SOFT
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 86 | 2 | 1 |
+| 87 | 0 | 1 |
+| 88 | 0 | 1 |
+
+The shared home-direction finding includes day 87. The shared Tomorrow finding includes days 87 and 88. Both are counted at their first occurrence.
+
+Data fixes for the lead:
+
+- `items.csv:438`, `s09-P86-2`. Retain the ID, code, skill, part and spoken path. Change `stem` to `What will be easier when the puppet wants to play again?`, `answer` to `The puppet can find the piece without searching.`, `steps` to `Accept a plausible later benefit of putting the piece away, shown in words, signs or actions.` and `samples` to `Shown: It can find the piece right away. | Not yet seen: It puts the piece away. (x)`. Increment the item and day versions.
+- `wrongs.csv:526`, `s09-P86-2`. Change `shown` to `It puts the piece away.` and `note` to `Repeats the action without identifying a later result.` Retain error `x`.
+- The governing day 86 goal is “Model the I-statement frame, "I feel ___ when ___. I need ___.", with a partner on an invented disagreement (both want the same seat) after sizing it, ending in a fair end; then "stop, think, choose" on a scene card, naming what happens next for the character and one other person.” The corresponding readiness line in `s09.md:58` says “For a puppet who puts one piece away, say what happens next for that puppet.” The revised retrieval preserves that demand.
+- No change to X86, X87, X88 or their handback rows.
+
+For the layer above: In `u09-2.md:59`, replace the direction to point to the future location with a direction to show a later benefit of putting the piece away. Keep the model and fresh retry. This is the same retrieval fault counted on day 86.
+
+Checked / not checked:
+
+- **Day 86.** I1 at lines 35-39 retrieves the size judgment and calm request, with the prediction fault above. I2 at lines 47-49 checks every pointing response, retraces the missing desk and retries. I3 at lines 59-61 provides a private comparison and an E85 group. I4 at lines 63-65 and 89-91 sends the individual drawing to day 87.
+- **Day 87.** I1 at lines 35-39 returns the drawing and retrieves the pause. I2 at lines 41-45 scans every response and replays the speaker change. I3 at lines 61-63 provides private banner planning and the E86 group. I4 at lines 65-67 and 91-93 fixes the message before partner speech and sends it to day 88.
+- **Day 88.** I1 at lines 35-39 returns the message, restores a feeling and retrieves listening. I2 at lines 41-45 checks the desk cards and retraces both positions. I3 at lines 59-61 provides private work on both orders and the E87 group. I4 at lines 63-65 and 89-91 sends both recorded effects to day 89, whose lines 31-39 explicitly retrieve them.
+- **X86, `items.csv:383`.** Fair access is taught at `d086.md:43-45,53`. Comparing effects before selecting a solution is taught at lines 47-49, 53-61. Checked the title, chair dialogue, desk demonstration, student mat, View 86, mail narration and ticket. None supplies the joint delivery ending. The key allows other workable deliveries.
+- **X87, `items.csv:384`.** Feeling, neutral event and need are modeled at `d086.md:43-45` and rehearsed at `d087.md:49-55`. Checked the opening, dialogue, Three disagreements, loose signs, folder, View 87, student page and exit narration. The new line-up message is not supplied. The key correctly requires all three parts without requiring an ending.
+- **X88, `items.csv:385`.** Two people's results are taught at `d086.md:47-61`, rehearsed at `d087.md:55,63` and applied at `d088.md:43-61`. Checked the screen, song and artist examples, loose signs, folder, View 88, student mat and book narration. The two search outcomes are not supplied. The key accepts either order.
+- **Minutes.** Day 86 totals 5 + 5 + 3 + 2 + 3 + 2 = 20. Day 87 totals 5 + 1 + 6 + 2 + 3 + 3 = 20. Day 88 totals 5 + 2 + 5 + 2 + 3 + 3 = 20. The opening allocation is 60 + 60 + 2 × 90 = 300 seconds. Day 87's three cards use 3 × (15 + 90 + 15) = 360 seconds. Day 88's main rehearsal uses 60 + 90 + 90 + 60 = 300 seconds. The optional replays use 90 + 30 = 120 seconds each.
+- **One adult.** Fifteen pairs work concurrently. Hearing three pairs takes 6 × 45 = 270 seconds within the regular practice rounds. X87 and X88 each use 15 + 60 + 90 + 15 = 180 seconds. The fixed private arrangements provide individual records before partner speech. The subsequent private clarification allowance is 45 seconds per unclear record at arrival. Marking 30 records at 20 seconds each totals ten minutes.
+- **Access and safety.** Checked invented cases, adult-only pressure and distress, private response options, plain pause cues, large paper materials, disclosure directions and private disposal of records. No personal disclosure is required. All three home schedules total 15 minutes. Student-page counts are 26, 24 and 25 words, with the other prompts and picture labels read aloud. Kit 21's teacher ceiling is 480 words. The measured counts are 470, 414 and 466.
+- **Mechanical checks.** Both day-shape reports returned no finding for these days or this section. The frame check returned zero failures. The filtered full lesson check and the scoped cross-check returned zero failures for these days and pieces. The day 88 NOTE concerns numbers in the combined-session paragraph. The full command exited 1 outside the filtered results. Print side counts and physical classroom execution were not checked.
+- Verified the home-view and ticket text in memory through the repository's rendering functions without creating files. No findings rely on recalled outside facts.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:86": {"courses/social-and-emotional-learning-grades-k-to-2/u09-2/d086.md": "f6d5c79b99a5960b"}, "day:social-and-emotional-learning-grades-k-to-2:87": {"courses/social-and-emotional-learning-grades-k-to-2/u09-2/d087.md": "1142a31d665b9bc6"}, "day:social-and-emotional-learning-grades-k-to-2:88": {"courses/social-and-emotional-learning-grades-k-to-2/u09-2/d088.md": "1ced89f81238aa6b"}} -->

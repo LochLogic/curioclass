@@ -203,7 +203,9 @@ they share weeks with other after-core checks (frame For the lead, item 5).
   the first ten minutes of the Respond day (where the talk task tells about the check's new text, each day's group
   before the check first takes the heard part and its interpretive item with the teacher); course-level checks spread theirs over the two
   Check days and the first ten minutes of the Respond day. In a year that is both short and on this period, a fold-in
-  round that lands on a day of end-of-unit talk tasks waits until the last talk task of that day is heard.
+  round that lands on a day of end-of-unit talk tasks waits until the last talk task of that day is heard. Grade 1 days
+  97 and 107 (course days 257 and 267) do not fold in such a year: the day after each is full, so both keep their own
+  20-minute day and grade 1 folds 8 days, not 10.
 - **Leave-out bridge rule:** where a fold-in day is dropped, the next day opens with its cards (the partner round or
   the sentence cards), so a later day that uses those cards still has them.
 - **Newcomer strand:** an added 20-day period a year with the ELD teacher, outside the 160 days (frame For the lead,
