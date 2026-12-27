@@ -7,14 +7,16 @@ credit: ours
 ---
 # One correction
 
-Read only your assigned row with your group. Use your returned work. Spend five minutes per contrast and two minutes marking changed reasoning.
+Use only your group row. Start with your marked gap. Read just the named lines for each contrast. Spend five minutes per round and two minutes marking what changed in your explanation.
 
-1. Mark a congressional power and a limit on your sequence. Compare two state votes and date amendment approval. Match a proposal to its author and identify who chaired debate.
-2. Check what the population count distributed. Separate what the treaty kept from what the court enforced. Trace who benefited from an increase in authority.
-3. Order dated media and mark an access barrier. Locate the original maker of a fast report. Find what evidence of readers’ views is missing.
-4. Label office records by party and date. Weigh a trade restriction. Compare positions on neutrality and identify who agreed to the purchase.
+1. **Articles and Convention.** On sheet 20 use the opening and VIII and IX for adoption, power and limits. On 21 compare Reform with Unrest and the first Ordinance sentence. On 24 compare Vote totals and the amendment dates with the Massachusetts recommendation and opening threshold. On 22 use “Delegates met” and Articles I and II to separate proposals, chairing and settlements.
+2. **Protections and rights.** On 23 check what Article I, section 2 distributed, the 1808 limit in section 9 and forced return in Article IV. For case 28 replace one round. Compare the Article II sentence on 22 with “but shall be delivered up on Claim” and its gloss on 23. Who can act? Who bears the cost? On 25 compare Article VI, the Puyallup Tribe’s opening treaty paragraph and “In 1974.” Trace benefits and limits.
+3. **Media and evidence.** On 26 use “In 1400s Europe” and Access to order channels, check continued use and find a barrier. Compare the dock notice and log for independent origins. Use one line from each of the first two selections on your insert to compare makers, intended readers and purposes. Identify missing evidence of reception.
+4. **Presidents.** On 30 label Retirement and Election by year and party. On 31 weigh Embargo and check Louisiana Purchase against Osage Nation for whose agreement appears. On 29 compare Finance and Jay Treaty for party interests and check Neutrality. For a specific policy gap use Enforcement on 29 or French crisis and Federal action on 30.
 
-Check another detail together. Fold this side away. Read your matching question silently and explain your answer alone.
+Close the records. Read your assigned slip alone. Write your answer and reason on named notebook paper.
+
+<div style="break-before:page"></div>
 
 1. Invented minutes show a request for commercial reform dated before an emergency session. The session adds signatures to it. How should a caption credit the emergency? Explain.
 

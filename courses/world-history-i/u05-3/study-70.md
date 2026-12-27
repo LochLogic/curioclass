@@ -7,20 +7,35 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 ---
 # From fiber to cloth
 
-Invented shipment records. African growers sent grain in 1010. Asian growers sent rice in 1140. Each group maintained its own channels. Add one upkeep decision.
+**Invented shipments.** African growers sent grain in 1010. Asian growers sent rice in 1140. Each group maintained its own channels. Traders carried each load through several towns.
 
-Barnes, Ashmolean collection. Indian patterned cottons survive in Egypt. The findspot helps trace trade. A textile is material made from fibers.
+[[s05-P70-1]]
 
-Kachchh artisans today describe spinning and weaving local cotton. Their account dates a new production effort to 2010. That testimony alone cannot date a medieval process.
+| Origin | What the date records | A cost at one stop |
+| --- | --- | --- |
+| Africa 1010 | ______________ | ______________ |
+| Asia 1140 | ______________ | ______________ |
 
-Museum study object 30.112.32, Gujarat, found near Fustat in Egypt. Description in place of photograph. Colored forms repeat across the fabric. Look separately at the place of production and the findspot.
+**Barnes, Ashmolean collection.** Indian patterned cottons survive in Egypt. The findspot helps trace trade. A textile is material made from fibers.
 
-Production note after Barnes and the Victoria and Albert Museum. Prepare cotton by cleaning and separating fibers. Twist them into continuous yarn. Cross threads to weave cloth. A block repeats a design. A resist keeps color out. A mordant helps dye bind. Finishing can involve several passes.
+**Shaikh.** Fustat records document textile trade between Gujarat and Egypt from the tenth through thirteenth centuries.
 
-Number one possible sequence.
+**Kachchh artisans today** describe spinning and weaving local cotton. Their account dates a new production effort to 2010. Circle the date and label the event. __________
+
+**Museum study object 30.112.32.** Cotton made in Gujarat, thirteenth to fourteenth century. Found near Fustat in Egypt. Colored forms repeat across the fabric.
+
+**Production note after Barnes and the Victoria and Albert Museum.** Skilled people in India did each task. Weavers cross threads to make cloth. Processing cleans and separates cotton fibers. Dyers use dye to color material. A resist keeps dye out of selected areas. A mordant helps dye bind. Spinners twist fibers into yarn, a continuous strand. Printers apply a design to cloth with a block. Finishing may take several passes.
+
+**On your own.** [[s05-P70-2]]
 
 ___ Weave   ___ Apply dye   ___ Prepare fiber   ___ Print with a block   ___ Spin
 
-One necessary link __________
+____________________________________________________________
 
-Made here ____ Brought here ____ Buyer appeal ____
+**Study object.** Compare both places with Shaikh’s account.
+
+Made here __________________   Brought here __________________
+
+[[s05-P70-3]]
+
+____________________________________________________________
