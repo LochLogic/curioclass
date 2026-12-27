@@ -22,7 +22,9 @@ teacher_note: Read the historical lines and glosses aloud. Keep source copies av
 
 **Gloss.** A person escaping enslavement into another state had to be returned on the enslaver’s claim.
 
-**Context.** The count increased slaveholding states’ representation. Enslaved people gained no vote. From A New Nation and the abolition amendment record.
+**Compare** the count in I.2 with a count that leaves out the enslaved population.
+
+Context draws on A New Nation and the abolition amendment record.
 
 Mark power protected / freedom denied.
 
