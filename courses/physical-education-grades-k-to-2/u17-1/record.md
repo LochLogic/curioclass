@@ -44,7 +44,7 @@ Groups 1 and 2 on 184, 3 and 4 on 185, 5 and 6 on 188. Note the help given. Give
 
 ## Private recall on 189
 
-Enter the order heard. Keep this apart from conduct. Compare movement with the same child's first try. Draw one next step inside each numbered reminder and fold it closed. Return privately after deferred responses.
+Enter the order heard. Keep this apart from conduct. Compare movement with the same child's first try. Circle one picture inside each numbered reminder and fold it closed. Return privately after deferred responses.
 
 | Name | Stop | Say | Listen | Fair way | Adult | Mark | Retry |
 |---|---|---|---|---|---|---|---|
