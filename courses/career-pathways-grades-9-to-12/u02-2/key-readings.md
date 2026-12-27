@@ -624,7 +624,7 @@ Day 26 / s02-X135 / Second field / order-033 / Replace the loaded question with 
 
 Day 26 / s02-X136 / Second field / order-034 / Annotate a tie joining the feet to limit spreading. Retest at the same load and check both marks while the support holds. Credit other feasible changes with both checks. Credit equivalent supported actions under the printed conditions.
 
-Day 26 / s02-X137 / Second field / order-035 / Redraw a uniform scale and replot. The last gap must span five times the first. Credit equivalent supported actions under the printed conditions.
+Day 26 / s02-X137 / Second field / order-035 / Redraw a uniform scale and replot. If 31 and 33 and 43 stay as labels then the gap from 33 to 43 is five times the gap from 31 to 33. Also credit new labels that rise by an equal amount at each equal step such as 31 then 37 then 43. Credit equivalent supported actions under the printed conditions.
 
 Day 26 / s02-X138 / Second field / order-036 / Move the effect to a spare interval with enough capacity. Recheck the original cue at 26 W below the limit. Credit equivalent supported actions under the printed conditions.
 
