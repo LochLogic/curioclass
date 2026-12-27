@@ -27,7 +27,7 @@ Curio Class summary of the Declaration, 1776.
 
 **Political decisions**
 
-The Onondaga Nation records agreement to neutrality in 1775. In 1778 Haudenosaunee leaders denied that the United States could draft their men. Draft means require military service.
+The Onondaga Nation records that Haudenosaunee delegates agreed to neutrality in 1775. In 1778 Haudenosaunee leaders denied that the United States could draft their men. Draft means require military service.
 
 Curio Class summary of the Onondaga Nation timeline.
 
@@ -35,7 +35,7 @@ Curio Class summary of the Onondaga Nation timeline.
 
 “When your army entered the country of the Six Nations we called you the Town Destroyer”
 
-Washington commanded the army that entered the country of the Six Nations in 1779. Cornplanter, a Seneca leader, recalls children clinging to their mothers when the name was heard.
+In 1779 Washington ordered an American army into the country of the Six Nations. Cornplanter, a Seneca leader, recalls children clinging to their mothers when the name was heard.
 
 Cornplanter to George Washington, 1790, recorded account preserved in the Binghamton University collection. Historical words in the public domain, summary by Curio Class. The address reached readers through others who recorded the words.
 
