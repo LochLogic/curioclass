@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 3.1
 stretch: 3
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 
@@ -21,7 +21,7 @@ June 4. You accept an offer for June 10.
 
 June 5. Registration for June closes.
 
-a. Which event changed when you could start? Explain how its timing affected your options.
+a. Which event changed when you could start? How did its timing in relation to the registration deadline change your options?
 
 b. How much did chance shape your choice? Give a reason and a step you still control.
 
