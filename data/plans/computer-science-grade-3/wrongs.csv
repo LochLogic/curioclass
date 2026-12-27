@@ -122,3 +122,48 @@ s02-P10-6,Leave the second start without a move.,,,C,Check the observed move aga
 s02-P10-7,The rule is fair to everyone.,,,D,Check the observed move against the case during practice.
 s02-P10-8,Beck is short just one minute.,,,x,Check the observed move against the case during practice.
 s02-P10-9,Both finish because Ash leaves two squares unused.,,,x,Check the observed move against the case during practice.
+s02-E1,"At the bell repeat three times [pack one beanbag]. If hot, add water. Stop.",,,C,The cool case has no extra supply.
+s02-P1,"At curtain rise enter. Repeat four steps, but stop after the first step. If quiet wave, otherwise call hello.",,,B,Look for a single pass despite the count.
+s02-P1,"At curtain rise enter. Repeat four times [step]. If quiet, wave. Stop.",,,C,There is no greeting for a noisy crowd.
+s02-E1,"Repeat three times [pack one beanbag]. If hot pack water, otherwise pack a jacket.",,,x,Missing start signal. Point to the moment the run starts.
+s02-P1,"Enter. Repeat four times [step]. Wave if quiet, otherwise call hello.",,,x,Missing start signal. Point to the moment the run starts.
+s02-E1,At the bell close the empty bag. Pack three beanbags into the closed bag.,,,x,Find the first step that cannot happen in this order.
+s02-P1,At curtain rise take four steps before entering. Then greet the crowd.,,,x,Find the first step that cannot happen in this order.
+s02-P12-1,Choose turns for a bag with both extras.,,,x,Match the displayed mistake to the task. For the double supply use round one.
+s02-P12-2,The finger shows the larger lake.,,,x,Look for the output part. Accept a screen drawing.
+s02-P12-3,Pack both extras every time.,,,A,"Check order, count and just the matching extra on each run."
+s02-P12-4,A list is always fair.,,,D,Look for a reason for each outcome.
+s02-P12-5,The key alone prints it.,,,E,Look for an instruction tied to the press.
+s02-P12-6,Just Paper Moon School.,,,F,Check both places and leave the hobby alone.
+s02-P12-7,One beanbag in each bag despite the new count.,,,B,Change only the repeat count and trace the two weather cases.
+s02-P12-8,I picked the bend because I like it.,,,x,Check the drawn lengths rather than preference.
+s03-X13,"Wave, then clap.",,,A,Follow only the no path.
+s03-X14,I erased the whole repeated action. I expected one move but stayed at the start.,,,B,"Check one effective edit, prediction before testing and comparison with the actual run. One pass also works. Accept a different prediction honestly compared."
+s03-X15,I left out the tap block. Nothing started.,,,G,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device. Require a fresh start and individual fix and retest, or a translated card and its successful result."
+s03-X15,The runs matched but my comment said only Author P7.,,,H,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device. Require a fresh start and individual fix and retest, or a translated card and its successful result."
+s03-X16,They asked for slower travel on ice. We changed the start sound and heard it.,,,F,Check each outgoing form for kind specific advice grounded in the reviewed run. Match the saved edit to received advice and the individual test to that edit.
+s03-X17,It shows an arrow.,,,D,Require lost direction. Naming the remaining sound is optional.
+s03-X18,"stars holds earned stars. Line 2 adds two. I got 6, 2, 2.",,,E,"Check label, meaning, update and three values. Accept the trace as evidence of change."
+s03-X19,Boots for sun. Keep sunny. Sun gets boots and rain gets a hat.,,,C,"Identify first error, replace the test and trace both results against the proposed question."
+s03-E1,My kite has the moves but no Start block.,,,G,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device."
+s03-E1,Only Author A3 appears in the first comment.,,,H,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device."
+s03-E1,I tugged before raising the kite.,,,I,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device."
+s03-E1,I used a tap instead of Start.,,,J,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device."
+s03-E2,I changed to three waves. Tap and count three waves.,,,F,Keep the signal and both waves. Move the cue and give a trial with the requested order.
+s03-E3,It shows a number.,,,D,Connect the display to seeing the earned total and identify the loss. Counting continues.
+s03-E4,"Values are 2, 3, 4, 4.",,,E,"Check label, meaning, setup, updates, all values and distinct names with reason. Carry earlier totals forward. No spelling penalty for a clear reference."
+s03-E4,scores is the same box because it sounds close.,,,K,"Check label, meaning, setup, updates, all values and distinct names with reason. Carry earlier totals forward. No spelling penalty for a clear reference."
+s03-E5,Keep the circle test. Dock for star and sail for circle.,,,C,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action. Omit bell in the short sitting.
+s03-E5,Delete the ring action.,,,B,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action. Omit bell in the short sitting.
+s03-E5,Sail and dock for the first sign.,,,A,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action. Omit bell in the short sitting.
+s03-P1,No event starts my jar program.,,,G,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device."
+s03-P1,I credited only N2.,,,H,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device."
+s03-P1,I dropped a marble before opening the jar.,,,I,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device."
+s03-P1,I waited for a clap instead of Go.,,,J,"Check both assigned codes on the first comment, event, order, repeat count, choice and matching runs on both paths. Use the actual student set. Paper alone is part met without a device."
+s03-P2,They wanted a visible ending. I made the first move longer.,,,F,Match the edit and actual rerun to the fresh request. Check each affected path.
+s03-P3,It turns on the pump.,,,D,Link lost pumping to dry seeds.
+s03-P4,"I got 7, 7, 4.",,,E,"Check exact name, meaning, gain, row, values and reason for distinct boxes."
+s03-P4,gem and gems share one box.,,,K,"Check exact name, meaning, gain, row, values and reason for distinct boxes."
+s03-P5,Keep wide as the left test.,,,C,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action.
+s03-P5,Remove the stamp block.,,,B,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action.
+s03-P5,Send a wide crate both ways.,,,A,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action.
