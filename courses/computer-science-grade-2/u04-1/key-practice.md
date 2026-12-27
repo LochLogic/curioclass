@@ -14,11 +14,11 @@ Keep this page away from children.
 
 **22.** Dot never starts. Counting works for chairs and comparing sticks, but cannot settle prettiest. Two picks each tie. The last toss makes three against two.
 
-**23.** Triangle does not trigger circle press. Change that start and reset for two blinks. Two front votes favor drawing. Four more give puzzles the lead. A hand can be seen and copied. A hidden slip conceals the pick.
+**23.** Triangle does not trigger circle press. Change that start and reset for two blinks. Two front votes favor drawing. Four more give puzzles the lead. A hand can be seen and copied. A hidden slip conceals the pick. With the picks swapped, puzzles leads two to zero in front and drawing leads four to two overall. A front-only count misses the four drawing votes behind.
 
 **24.** Plain never starts. Stripes suggest A. Across the printed rows the width answers are yes, no, no, no, no, no, no, yes. Beak gives yes, no, yes, no, no, yes, no, yes. Width mixes names. Beak separates. The practice backs read bird then leaf.
 
-**25.** Keep the bin label. Replace eight with nine. The mixed strip gives yes, no, yes, yes, no for width. The first question works. Test guesses are leaf, bird, leaf, bird, leaf. The two sitting birds are missed. Neither flying bird is missed.
+**25.** Keep the bin label. Replace eight with nine. The mixed strip gives yes, no, yes, yes, no for width. The first question works. Test guesses are leaf, bird, leaf, bird, leaf. The two sitting birds are missed. Neither flying bird is missed. A new sitting bird drawn taller than wide gets leaf, a miss. A new flying bird drawn wider than tall gets bird.
 
 ## Check notes
 
