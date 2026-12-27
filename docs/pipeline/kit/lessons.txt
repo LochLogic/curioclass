@@ -44,3 +44,4 @@ Facts and people
 
 Files
 17. Before using a script from an earlier job, read what it writes. Your last message lists every file you changed, and any outside your job is named first.
+32. In sources.csv the rights cell starts with one of these, spelled this way: public domain, CC BY, CC0, ours, paraphrase only. The detail follows ("public domain in the US, published 1911"; "paraphrase only. Reference page, no text copied"). use is teach, exit, reserved, packet or background; a page only the teacher checks is background.
