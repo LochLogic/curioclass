@@ -95,3 +95,44 @@ Locations are under docs/courses/statistics unless qualified. E means the daily 
 - Each of the 43 printed schedules sums to 50. Thirty serial spoken answers at 45 seconds each would need 22.5 minutes. The plans use simultaneous boards, 15 pairs or ten trios. Two one-minute partner turns fit a five-minute exchange. The ordinary sort is 30 × 20 seconds = 10 minutes. Day 1 adds five minutes for readiness. Check days budget 30 × 4 = 120 minutes. The single ordinary scale and separate diagnostic notes can coexist. Actual marking speed and accommodations need a classroom trial.
 - All daily exits and parent check parts have shape notes. I checked the preceding and same-day tasks against them. The private responses on days 17 and 30 have receiving openings on days 18 and 31. Day 43 points to day 46. The filtered days.csv:45-47 confirms the intervening checks use earlier units and day 46 ends with ten minutes of readiness. It does not establish an opening return slot. Verify that receiving end when the course-check plan is available.
 - The plans use supplied aggregates, private answers, paper substitutes and invented records. Keep the day 37 historical account and day 40 simulated investigation separate from personal disclosure. The named sources and fallback instructions are present. The excerpts, dated extracts, published lists and final print layouts were outside this read. I could not verify source contents, pending archive checks, the final 450 student and 750 teacher word limits, physical fit or actual pacing. No day pages, keys on finished pages or source rows were inspected.
+
+## Fixes applied (2026-12-26)
+
+1. Applied. Day 35 models one repair in Together and protects three five-minute solo blocks with separate cues.
+2. Applied. Day 43 prints complete packet and filter cases, with treatment codes hidden from scorers until ratings lock in the L key.
+3. Applied. R1-C predicts meters from days using sample standard deviations. The slope is 1.6 meters per day.
+4. Applied. Day 33 compares four within-design ranges of ten estimates each as s03 already requires.
+5. Applied. Day 21 teaches the device fit and verifies coefficients. Day 22 reuses paired sample z products on paper.
+6. Applied. Day 12 constructs a frequency polygon and checks peaks and empty bins before day 14.
+7. Applied. E27 requires the four plotted side residuals, raw comparison, fitted side and original-area interpolation.
+8. Applied. Day 35 uses frame tracing, a changed access route and oral park design before the written ferry proposal.
+9. Applied. Day 43 uses distinct evidence for each archive diagnosis. F compares reply fractions and the rise from 20/40 to 18/28.
+10. Applied. E41 replaces the supplied explanation with grouped means. The key limits the comparison to bands and requires evidence for both links.
+11. Applied. Day 1 introduces parameter. The statistic and table reviews are planned only and day 3 rebuilds from counts.
+12. Applied. s02 and s03 qualify intended secondary handoffs as planned only and retain local reconstruction.
+13. Applied. Unit 1 sections qualify earlier displays, summaries, fences, scores and normal review and distinguish modified whiskers.
+14. Applied. Unit 2 sections name planned-only graph, regression, score, residual, causation and logarithm review.
+15. Applied. Unit 3 sections qualify sampling, spread, causal limits, study type and reshuffling review as planned only.
+16. Applied. Opening tasks now rotate fresh summaries and position checks with immediate correction. Required retrievals and repairs remain. Check setups avoid preview.
+17. Applied. E15, E28 and E41 are pre-filed with private cues. Each check setup budgets opening, action, closure and launch.
+18. Partly. E6 uses ordered and preloaded rows, spread frames, weighted totals and a root table. The four-minute student paper trial remains unverified.
+19. Partly. Packing provides calculator access, aligned scales, scratch and root support and a 4/6/4 split. A timed student paper trial remains unverified.
+20. Applied. Days 32 and 33 use common scans, trio audits, indexed lookups and backup rows. Day 33 includes the calculator overlap and posting minute.
+21. Applied. Check errors select one scored retry per code. Earlier cues and unresolved errors have separate private corrections and strips.
+22. Applied. All sections reserve supervised parallel makeups with original minutes, held scores and keys, and private repair.
+23. Applied. Day 13 uses repaired parts among inspected parts and leaves striped passes unseen.
+24. Applied. Day 39 repairs one changed claim at a time before the independent four-cell grid.
+25. Applied. Day 28 tests an early fit through runs of signs and defends the full-series choice before the two original-unit plots.
+26. Applied. Day 37 adds a source-based comparison at each protection and distinguishes design evidence from participation.
+27. Applied. E1 and E3 use one labeled table and one keyed bar respectively.
+28. Applied. E5 through E7 use a captioned display, interpretation grid and justified plot label.
+29. Applied. E10, E12, E13 and E15 use integrated strips, curves or reference sheets with all required values.
+30. Applied. E19 through E22 each give one supported judgment or forecast. The two-part direction is removed.
+31. Applied. E24 through E27 each integrate the reasoning with the plot, rule or prediction.
+32. Applied. E31 through E35 use a scope record, comparison log, linked sampler report, signed grid and annotated proposal.
+33. Applied. E36 and E38 use comparison charts. Day 43 asks for one signed diagnosis or justified correction per assigned case.
+34. Applied. All three unit plans define scored lines under existing parts. Section reservations match the sublabels, including separate miniature fits and gallery confounder.
+35. Applied. Every independently assigned retry has a separate shape and usable setup, including the archive variants.
+36. Applied. Day 1 reveals the totals in minute five before the optional comparison.
+37. Partly. Retained the Statistics credit mapping. The generic math brief needs a grade 12 exception from the lead and is outside this edit scope.
+38. Applied. s01 and day 6 add independent captions for mean, median and both quartiles while keeping both exit spread meanings.
