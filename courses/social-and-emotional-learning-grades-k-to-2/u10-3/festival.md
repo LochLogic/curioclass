@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Maker calls â€œOur turn!â€ Waiting performer needs strings. â€œFree this string.â€ â€œThanks for untangling it. Now it moves.â€ Newcomer says â€œI ran a show before.â€ Adult to figure â€œYou canâ€™t go on stage.â€ Leave chairs in the marked row. Separate before coaching.
+teacher_note: Maker calls “Our turn!” Waiting performer needs strings. “Free this string.” “Thanks for untangling it. Now it moves.” Newcomer says “I ran a show before.” Adult to figure “You can’t go on stage.” Leave chairs in the marked row. Separate before coaching.
 ---
 # Puppet festival
 

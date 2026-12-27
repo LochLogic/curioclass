@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Guess the quiet announcer cannot call loudly. â€œHow do you call the score?â€ â€œI call it loudly.â€ Guess the new goalie never played in goal. â€œWhere have you played?â€ â€œI played goalie at the park.â€ Teacher to figure â€œYou canâ€™t join our band.â€
+teacher_note: Guess the quiet announcer cannot call loudly. “How do you call the score?” “I call it loudly.” Guess the new goalie never played in goal. “Where have you played?” “I played goalie at the park.” Teacher to figure “You can’t join the band.”
 ---
 # Two guesses and a band
 

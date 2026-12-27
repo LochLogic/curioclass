@@ -96,9 +96,9 @@ from_day,to_day,what,where,minutes,error,note
 96,97,s10-X96,Warm-up,5,,Return privately after all responses. Use the contrast and two exchanges.
 97,98,s10-X97,Warm-up,5,,"Return privately after all responses. Use the contrast and two exchanges. In a short year return in the five-minute Warm-up on day 99 instead. Repair D and J with offer, wait and act. Use this group during the counter note. Mark a second miss in Retry for day 104. Once weekly return in the next combined opening in 10.3."
 98,99,s10-X98,Warm-up,5,,Only when day 98 runs separately. Hear unclear messages privately before class at 45 seconds each. Return oral feedback to all. Mark a second miss in Retry for day 104.
-99,100,s10-X99,Warm-up,5,,Return privately after all responses. Use the contrast and two exchanges.
-100,101,s10-X100,Warm-up,5,,Return privately after all responses. Use the contrast and two exchanges.
-101,104,s10-X101,Groups,1,,Open folded helper feedback.
+99,100,s10-X99,Warm-up,5,,Return privately after all responses. Use the contrast and two exchanges. Mark a second miss in Retry for day 104.
+100,101,s10-X100,Warm-up,5,,Return privately after all responses. Use the contrast and two exchanges. Mark a second miss in Retry for day 104.
+101,102,s10-X101,Warm-up,1,,Open folded pictures and trace the cue. Contrast objecting alone with also telling the teacher before item 7. A miss on item 7 joins the day 104 groups.
 102,104,s10-E9 s10-X102,Groups,1,,"Return both boxes as one slip. If delayed, complete the supervised walk before return."
 102,104,s10-E7,Groups,1,,Include six mural pairs from 103. Open the observation record privately.
 103,104,s10-E1 s10-E2 s10-E3 s10-E4 s10-E5 s10-E6 s10-E8,Groups,1,,Return the scene page with the priority cue.
