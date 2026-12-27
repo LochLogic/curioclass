@@ -7,7 +7,7 @@ credit: Curio Class
 ---
 # Private transfer check
 
-After writing, uncover only the assigned criterion for two minutes. Accept equivalent supported explanations.
+Teacher key. In class and at home keep these examples private until the independent reflection and any corrections are complete. Accept equivalent supported explanations.
 
 **Beliefs** Hindu traditions have Vedic roots and developed over centuries. One modern account of liberation cannot date their origin or bind every Hindu.
 
