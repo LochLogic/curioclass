@@ -477,7 +477,7 @@ class Lane:
                                        'read; the lead adds %s to data/lanes/cleared.txt when it passes'
                                   % (course, self.subj, key))
 
-    def one_job(self, course, step, text, msg, gated=False):
+    def one_job(self, course, step, text, msg, gated=False, still=None):
         """Run one Codex job outside a queue (skills content, retrofit): waits out the soft floor and usage limits,
         hands new gate lines back once when gated, commits, logs usage. (result, sha), or None when stopped."""
         while True:
@@ -496,6 +496,8 @@ class Lane:
                     self.codex(probe, 'Reply with the single word OK. Do nothing else.', model_opts('KEY'))
                 self.pause_until = time.time() + LIMIT_PAUSE
                 continue
+            if still and not still():         # its reason went away during a wait (fixed and passed elsewhere)
+                return 'stale', ''
             if gated and not dirty(course):
                 self.gate(course)
             before, t0 = dict(porcelain()), time.time()
@@ -1066,9 +1068,14 @@ class Lane:
                 self.log('%s %s: read failed; Codex fix round %d of %d on its FIRMs'
                          % (course, sec, rnd, FIX_ROUNDS))
                 self.acted += 1
-                res = self.one_job(course, step, text, 'read fix %s %s round %d' % (course, sec, rnd), gated=True)
+                res = self.one_job(course, step, text, 'read fix %s %s round %d' % (course, sec, rnd), gated=True,
+                                   still=lambda: self.still_failed(course, sec))
                 if res is None:
                     return None
+                if res[0] == 'stale':
+                    self.log('%s %s: passed elsewhere while this lane waited; the fix is dropped' % (course, sec))
+                    self.drop_fix(key)
+                    return 'ok'
                 if self.rewrite_on():
                     self.record_plan(course, sec)
                 if not res[1]:
@@ -1128,6 +1135,13 @@ class Lane:
             if past:
                 pend['past'] = past
             self.save_fix(key, pend)
+
+    def still_failed(self, course, sec):
+        """True while a node of the section still shows a failed read, read fresh from disk: a lane that slept through
+        a usage limit (2026-12-26) went on to 'fix' sections Claude had passed and merged meanwhile."""
+        reset_reads()
+        sn, days = section_nodes(course, sec)
+        return any(node_state(n) == 'fail' for n in [sn] + [x for _, x, w in days if w] if n)
 
     def save_fix(self, key, pend):
         fixes = self._json('read-fixes.json')
@@ -2976,7 +2990,7 @@ def _self_test_lane(R, stamp, chain):
         return True, False, script.pop(0)
     fixes = {}
 
-    def fake_job(course, step, text, msg, gated=False):
+    def fake_job(course, step, text, msg, gated=False, still=None):
         events.append(('job', course, step, text))
         act = fixes.pop(step['num'], None)
         if act:
@@ -3217,7 +3231,7 @@ def _self_test_loop(R, stamp, old_dir):
         events.append(('read', course, brief.read_text(encoding='utf-8')))
         return True, False, script.pop(0)
 
-    def fake_job(course, step, text, msg, gated=False):
+    def fake_job(course, step, text, msg, gated=False, still=None):
         events.append(('job', course, step, text))
         act = fixes.pop(step['num'], None)
         if act == 'stop':
@@ -3274,6 +3288,22 @@ def _self_test_loop(R, stamp, old_dir):
     assert lane.read_section(c, '1.3') == 'ok' and not script and jobs() == ['rd1.3f', 'rd1.3f2', 'rd1.3f2']
     reset_reads()
     assert node_state('day:%s:5' % c) == 'pass' and lane._json('read-fixes.json') == {}
+
+    # 15b. a section that passes elsewhere while the lane waits for its pool is not fixed (2026-12-26)
+    seen = []
+
+    def stale_job(course, step, text, msg, gated=False, still=None):
+        seen.append(still())                    # failed at pickup
+        stamp.add('day:%s:5' % c, 'docs/reviews/r.md', 'Claude final read')      # passed during the wait
+        seen.append(still())
+        return 'stale', ''
+    _w(R / 'courses' / c / 'u01-3' / 'd005.md', 'day 5 edited\n')
+    script[:] = [rep_('FAIL', 'Line: days %s 5' % c, 1)]
+    lane.one_job = stale_job
+    assert lane.read_section(c, '1.3') == 'ok' and not script
+    assert seen == [True, False] and lane._json('read-fixes.json') == {}, seen
+    lane.one_job = fake_job
+    reset_reads()
 
     # 16. a fix round that changes no file ends the loop
     events.clear()
