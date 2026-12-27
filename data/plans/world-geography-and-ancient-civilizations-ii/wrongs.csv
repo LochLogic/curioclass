@@ -262,3 +262,46 @@ s03-E6c,Rulers and husbands owed nothing.,,,H,Compare with parent and child.
 s03-E6c,Every family today must follow these roles.,,,O,Compare with parent and child.
 s03-P37-1,Nobody should make a decision.,,,I,Compare with timing decision.
 s03-X37,I just like my new answer.,,,P,Compare with specific detail linked to revision.
+s03-P26-1,The catalog proves a ruler asked about fields.,,,G,Keep the suggestion separate from the label.
+s03-P26-2,The hill counts residents.,,,K,Identify a physical feature.
+s03-P26-3,The desert patch is a river.,,,J,Use the line and area symbols separately.
+s03-P26-4,Dark mountains mean crowds.,,,K,Match the west and east across the views.
+s03-P26-5,The gap between ends measures the whole road.,,,x,Include the turn.
+s03-P27-1,"64° S, 12° W.",,,A,Track each axis.
+s03-P27-2,Japan is the marked city.,,,B,Use the square.
+s03-P27-3,Shade the country as the capital.,,,B,Use one point inside the area.
+s03-P27-4,"Cove is at 6° N, 8° E.",,,A,Follow the row from Oak.
+s03-P27-5,Go north and east again.,,,x,Reverse each leg and their order.
+s03-P28-1,The rain sets the exact number of farmers.,,,C,Trace a possible effect.
+s03-P28-2,The rain proves that one king ruled.,,,S,Separate growing conditions from political decisions.
+s03-P28-3,No route can cross the mountains.,,,D,Follow the middle row.
+s03-P28-4,Grain creates one government automatically.,,,S,Connect food and movement through a decision.
+s03-P28-5,The dry squares block all routes.,,,D,Check each adjacent square.
+s03-P29-1,The depot appears on a different empty lot.,,,x,Keep the site fixed.
+s03-P29-2,The rain row counts residents.,,,K,Use matching columns.
+s03-P29-3,The total stays 800 because density stays fixed.,,,x,Repeat the area and its residents.
+s03-P29-4,The coordinates fix the exact number of people.,,,C,Connect access to an occupation and a possible change in concentration.
+s03-P29-5,Nearby places must have identical jobs.,,,R,Test a choice while the land stays fixed.
+s03-P30-1,Everyone becomes a potter.,,,Q,Distinguish specialized work from the town’s entire economy.
+s03-P30-2,The king’s father caused the harm.,,,G,Separate the proposal from an outcome.
+s03-P30-3,Pour before fitting the pieces.,,,x,Check the fit before pouring.
+s03-P30-4,The first surviving inscription dates the invention.,,,G,Separate survival from invention.
+s03-P30-5,All inscribed bones record Gu’s words.,,,G,Keep the catalog separate from the numbered entries.
+s03-P31-1,The order proves delivery.,,,G,Separate instruction from evidence of arrival.
+s03-P31-2,Two witnesses confirm the same cause.,,,G,Identify the shared setting and changed proposal.
+s03-P31-3,A selective royal source is worthless.,,,N,Connect a specific proposal with royal concerns and bound the inference.
+s03-P31-4,The catalog proves that entry 9 appears on this object.,,,G,Distinguish shared material from identical objects.
+s03-P32-1,The same voting rules mean nothing changed.,,,L,Check each feature separately.
+s03-P32-2,A single family continued.,,,E,Place the break at the conquest.
+s03-P32-3,A royal title proves control everywhere.,,,L,Use the local decisions row to distinguish title from power.
+s03-P32-4,A longer dynasty makes each century longer.,,,x,Check equal lengths for equal times.
+s03-P33-1,The cuts prove that a royal official taught the lesson.,,,G,Bound the inference.
+s03-P33-2,Everyone at court must have written both entries.,,,Q,Name the skill without assuming everyone had it.
+s03-P33-3,Every child now attended a school.,,,F,Match the later period without assuming universal access.
+s03-P33-4,Only school pupils could learn.,,,M,Distinguish teaching beyond court from practice at work.
+s03-P33-5,The first school opened in 770 BCE.,,,G,Separate spread from a first date.
+s03-P35-1,I like the list better.,,,P,Match the evidence to intended conduct.
+s03-P35-2,The river line counts people.,,,K,Tie a specific detail to the view that supplies it.
+s03-P35-3,Land matters most because I like rivers.,,,P,"Check the geographic mechanism, use of all sources, weighed alternative and evidence limit."
+s03-P35-4,My choice needs no other evidence.,,,P,Connect a second source to the original reason.
+s03-P37-2,Two versions mean two witnesses.,,,x,Trace both versions to the writer.
