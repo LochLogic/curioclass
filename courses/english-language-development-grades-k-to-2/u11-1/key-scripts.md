@@ -5,7 +5,7 @@ unit: 11.1
 stretch: 11
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Teacher only. Read prompts once from the day. Keep this guide behind the screen.
+teacher_note: Teacher only. Keep this guide behind the screen. Ask each visit prompt once.
 ---
 # Private visit guide
 
@@ -19,7 +19,11 @@ Draw silently on blank paper. Keep order marks off the sketch.
 | 270 | Pond, reeds, path, circle a meeting spot |
 | 271 | Path, circle a meeting spot, pond, reeds |
 
-Cover the drawing. Offer one private pair of views. Read item 3 from the day. At 5 and 6 use "Tell me about these places by comparing them." Hide the card and uncover the drawing for item 4. Keep the drawing covered between turns.
+On every visit day, including all five days from 268 through 272 in short periods, ask separately behind the screen.
+
+**Item 3.** Cover the drawing. Show one pair of views. Ask “Tell me about the place on your card.” At 5 and 6 ask instead “Tell me about these places by comparing them.”
+
+**Item 4.** After the reply, hide the card and uncover the unnumbered drawing. Ask “Tell me how we made today's map.” Cover the drawing again before the next visit.
 
 For everyone on 270 read twice before item 1. "The water goes all the way around this land. A hill rises at one end." Gather those sheets before opening the map page. Point out the heading and caption spaces. Read item 2 from the day. Return the same page without comments on 271.
 
@@ -27,7 +31,7 @@ For everyone on 270 read twice before item 1. "The water goes all the way around
 
 ## Five visit days with 20-minute periods
 
-Keep the same two-minute screened build and 100 seconds per child. Use day 269’s description prompt and day 271’s recount prompt. Keep both responses and all four time links. Seal each row separately. For an alternative sketch the same places from another angle with the object on the opposite panel. Withhold feedback until all 30 visits end.
+Keep the same two-minute screened build and 100 seconds per child. Use the two prompts above. Keep both responses and all four time links. Seal each row separately. For an alternative sketch the same places from another angle with the object on the opposite panel. Withhold feedback until all 30 visits end.
 
 **268 and 269.** Six visitors daily, each paired with a nonvisitor. Keep five minutes to open and three to exit. On 269 give 45 seconds for private exit marks, 30 to show and scan, 45 per telling and 15 to collect. Skip Another try. On 268 give 90 seconds for private returns and packet retrieval, 90 for the repair model and old page check, then 45 per partner for steps and questions and 30 to clear and hear loose words. For extra private turns each child at your table practices the old page steps independently while the other clarifies. Omit scrap matching. On 269 give 90 seconds for private turns and retrieval, 90 for modeling and the board check, then two minutes for paired retries with the opener’s extra private turns. Skip whole-class descriptions.
 
