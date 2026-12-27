@@ -22,7 +22,7 @@ Use six copies for thirty children. Keep the same five names in order. S means s
 
 ## Separate observations
 
-Record the departing exchange during practice on 167 or 168. Keep the arriving turn separate. Record a fitness action on 164. Keep counts and effort choices off this sheet.
+On 167 or 168 record an unprompted request or offer, listening for agreement and a clear exchange during practice. Keep the prompted arrival separate. Record a fitness action on 164. Keep counts and effort choices off this sheet.
 
 | No. | Shift | Fitness | Exchange | Date | Reason169 | Priority | Retry170 |
 |---|---|---|---|---|---|---|---|
