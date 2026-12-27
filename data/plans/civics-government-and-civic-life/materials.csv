@@ -57,3 +57,5 @@ source sheet 28,28,28,private folder,student,Read credited passages aloud. File 
 exit slip 28,28,28 29,private folder,student,Half sheet. Collect face down.,no
 review flap 17,17,17,private folder,student,"Fold up over the bottom strip of the source side, below all source text. Open only after collecting slips.",no
 review flap 18,18,18,private folder,student,"Fold up over the bottom strip of the source side, below all source text. Open only after collecting slips.",no
+repair master,30,30,teacher file,room,Use the assigned fresh case during the numbered repair round.,no
+repair sheet,30,30,private folder,student,One copy of the repair master per writer. Read only the assigned cases. File before transfer.,no

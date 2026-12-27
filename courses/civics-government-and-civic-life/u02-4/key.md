@@ -54,3 +54,27 @@ credit: ours
 **s02-P30-3** Inclusion in the count does not establish eligibility. Credit equivalent reasoning. Count a carried error once.
 
 **s02-P30-4** Attendance need not guarantee access to a written record. Credit equivalent reasoning. Count a carried error once.
+
+## Day 30 repair master
+
+Use the letter beside the missing component. Accept equivalent explanations grounded in the assigned case.
+
+**Q • s02-P30-8** People already hold a natural right to liberty before any ruler issues a permit.
+
+**R • s02-P30-9** The hearing requirement binds the governor too. Denying it puts personal orders above law.
+
+**S • s02-P30-10** The wall protects residents from flooding, so its benefit extends to the community.
+
+**T • s02-P30-11** Government should secure rights. Jailing people without cause threatens their liberty.
+
+**U • s02-P30-12** Congress lacked a separate national executive to compel delivery and depended on the state to act.
+
+**V • s02-P30-13** Each state has one vote. Eight exceed the seven needed for ordinary substantive business but fall short of nine for borrowing. An amendment also needs confirmation by all thirteen state legislatures after congressional agreement.
+
+**W • s02-P30-14** Congress can levy the tax itself instead of relying on state contributions. The executive carries out the law.
+
+**X • s02-P30-15** The limit was a specific protection for challenging detention. Delegates rejected adding a general bill of rights.
+
+**Y • s02-P30-16** The larger population accounts for more House seats. Each state has two Senate seats regardless of population.
+
+**Z • s02-P30-17** Forced separation could keep the sisters from sharing daily care and support. Accept another supported effect on family life.
