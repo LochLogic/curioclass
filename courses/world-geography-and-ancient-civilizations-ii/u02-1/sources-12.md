@@ -28,6 +28,8 @@ Draw equal century spaces on lined paper. Label ancient bands from 2000 BCE thro
 
 Movement estimate ______  Vedic tradition ______  Later reflection ______
 
+**Evidence audit.** [[s02-P12-7]]
+
 Which source, B or C, helps more with the growth of teachings? Explain your choice.
 
 ____________________________

@@ -106,8 +106,8 @@ s01-P11-5,Everyone must make pots.,,,C,Connect a local condition to possible wor
 s01-P11-6,The gardens prove why people moved.,,,J,Connect movement to a land change without claiming certainty.
 s01-P11-7,The peak includes all earlier work.,,,L,Use a production clue and a correct time relationship.
 s01-P11-8,The roadside must be the workshop.,,,E,Use a companion clue for the assigned inference.
-s02-X12,Ancestors decide language and faith.,,,P,Plausible spread | Limit on founding claim
-s02-X12,One army began the religion.,,,A,Plausible spread | Limit on founding claim
+s02-X12,Ancestors decide language and faith.,,,P,Plausible spread | Limit on founding claim | Vedic roots and later Upanishadic reflection
+s02-X12,One army began the religion.,,,A,Plausible spread | Limit on founding claim | Vedic roots and later Upanishadic reflection
 s02-X13,All Hindus worship identically.,,,I,Both texts and four connected ideas | Diversity
 s02-X13,Duty means the result of an action.,,,S,Both texts and four connected ideas | Diversity
 s02-X13,Scripture records every household’s behavior.,,,T,Both texts and four connected ideas | Diversity
@@ -220,3 +220,4 @@ s02-P21-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check
 s02-P22-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
 s02-P23-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
 s02-P12-6,Only a written teaching can tell us anything about the past.,,,x,Unscored. Accept human remains or traces of a settlement with an explanation of how they could survive without written testimony.
+s02-P12-7,The Vedic texts began in 2000 BCE and ended in 1500 BCE because those are the movement dates.,,,A,Unscored. Movement interval and five century spaces | Evidence for each band | Why both other bands lack exact dates
