@@ -8,7 +8,7 @@ audience: teacher
 ---
 # Views
 
-Read the quoted lines. Keep the sources on your copy. Source checks dated December 25, 2026, except the pending Tupicocha check.
+Read the quoted lines. Keep the sources on your copy. Source checks dated December 25, 2026.
 
 ## School crossing
 
@@ -18,7 +18,7 @@ Read the quoted lines. Keep the sources on your copy. Source checks dated Decemb
 ## Periods
 
 - “A clerk adds with a counting frame called an abacus. The clerk needs to know which beads to move. Frames in China and Japan can look different.” Trace the open edge past Tokyo in 1946 to today. Computer History Museum, 1946 example, and Spurlock Museum, Abacus and Coins. Show the one-over-four drawing as one form.
-- “Here are knotted cords called khipu. In the Andes, Inka specialists kept records with them.” Point separately to the Wari object dated about 600 to 1000 and the Inka period. Museo de Arte de Lima, 2020 and 2021, and Maxwell Museum, 2020. “In Tupicocha the cords also show who belongs to the community and who holds authority.” Peru Ministry of Culture, 2019, Resolution 236, pending browser check. The box marks a report, not a beginning or an end.
+- “Here are knotted cords called khipu. In the Andes, Inka specialists kept records with them.” Point separately to the Wari object dated about 600 to 1000 and the Inka period. Museo de Arte de Lima, 2020 and 2021, and Maxwell Museum, 2020. “In Tupicocha the cords are a sign of community identity. Local leaders wear them as a sign of their office.” Peru Ministry of Culture, 2019, Resolution 236. The box marks a report, not a beginning or an end.
 - “In France a blind teenager named Louis Braille worked out a way to read and write with raised dots. A reader can feel the dots. Someone needs to prepare the text in braille.” Trace the 1820s to today. Library of Congress, 2009 overview and Braille Resources for Transcribers. Dot and knot pictures are symbols only. Do not decode them.
 
 ## Clinic
