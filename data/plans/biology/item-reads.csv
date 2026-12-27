@@ -18,7 +18,7 @@ s01-X4,08c37ae9a9663818,fece7e03bf934b83,biology-u01-20261226-1,2026-12-26,
 s01-X5,237011910692c0d5,6ea22964a60a334b,biology-u01-20261226-1,2026-12-26,
 s01-X6,27a125703811b2fc,d70ebd2640645533,biology-u01-20261227-1,2026-12-27,courses/biology/u01-2/protocol.md=be3b0c44298fc1c14.1bd2d19746aff94d; courses/biology/u01-2/strip6.md=be3b0c44298fc1c14.f94e204eb2755827; courses/biology/u01-2/tally.md=be3b0c44298fc1c14.b64997d9bf6927d8
 s01-X7,fe56412d93713536,4aa61de04ea02ab7,biology-u01-20261226-1,2026-12-26,
-s01-X8,8a94b70ead1cdf35,31f349ff491bb5ef,biology-u01-20261226-1,2026-12-26,courses/biology/u01-2/audit.md=be3b0c44298fc1c14.d8e7d79f32feebda; courses/biology/u01-2/d005.md=be3b0c44298fc1c14.bce8283b289572a2; courses/biology/u01-2/d008.md=be3b0c44298fc1c14.167e0207b747d489; courses/biology/u01-2/forecast.md=be3b0c44298fc1c14.3832d3863583db42; courses/biology/u01-2/investigation.md=be3b0c44298fc1c14.b2b32f235999919b; courses/biology/u01-2/protocol.md=be3b0c44298fc1c14.1bd2d19746aff94d; courses/biology/u01-2/strip8.md=be3b0c44298fc1c14.7f052e4e6457a8e4; courses/biology/u01-2/tally.md=be3b0c44298fc1c14.912ca17da6b12f27
+s01-X8,8a94b70ead1cdf35,31f349ff491bb5ef,biology-u01-20261226-1,2026-12-26,courses/biology/u01-2/audit.md=be3b0c44298fc1c14.d8e7d79f32feebda; courses/biology/u01-2/d005.md=be3b0c44298fc1c14.bce8283b289572a2; courses/biology/u01-2/d008.md=be3b0c44298fc1c14.167e0207b747d489; courses/biology/u01-2/forecast.md=be3b0c44298fc1c14.3832d3863583db42; courses/biology/u01-2/investigation.md=be3b0c44298fc1c14.b2b32f235999919b; courses/biology/u01-2/protocol.md=be3b0c44298fc1c14.1bd2d19746aff94d; courses/biology/u01-2/strip8.md=be3b0c44298fc1c14.7f052e4e6457a8e4; courses/biology/u01-2/tally.md=be3b0c44298fc1c14.b64997d9bf6927d8
 s01-X9,8da0161975e13b79,e04ca617036dbece,biology-u01-20261226-1,2026-12-26,
 s02-E1,6d396b3733c55f42,440cb2beb8aa756d,biology-u02-20261226-1,2026-12-26,courses/biology/u02-3/d024.md=be3b0c44298fc1c14.6a872e7b7c580771; courses/biology/u02-3/leaf.md=be3b0c44298fc1c14.4f74a7a2e079824e
 s02-E2,1cc929e94df1bde5,37a75e6352a7f44b,biology-u02-20261226-1,2026-12-26,courses/biology/u02-3/d024.md=be3b0c44298fc1c14.6a872e7b7c580771; courses/biology/u02-3/leaf.md=be3b0c44298fc1c14.4f74a7a2e079824e
@@ -28,7 +28,7 @@ s02-R3,05892c1fe83815cb,48a35f8157018e1c,biology-u02-20261226-1,2026-12-26,cours
 s02-X14,afc68a77325ff64e,aa5fd393b98bed15,biology-u02-20261226-1,2026-12-26,courses/biology/u02-1/feeler.md=be3b0c44298fc1c14.596b1b55a8249860
 s02-X15,ce47795e7e4034d3,b3d1c207c8b99243,biology-u02-20261226-1,2026-12-26,courses/biology/u02-1/notes.md=be3b0c44298fc1c14.0265a3930e11aa64
 s02-X16,71295aa7f24cab14,b863e1d98c7cdadc,biology-u02-20261226-1,2026-12-26,courses/biology/u02-1/backward.md=be3b0c44298fc1c14.ec3bd94bd451d2bb
-s02-X17,a0a24450625fa7b9,ffcc7f4f68e11d1b,biology-u02-20261226-1,2026-12-26,courses/biology/u02-1/pond.md=be3b0c44298fc1c14.e1f531723bf8df06
+s02-X17,a0a24450625fa7b9,ffcc7f4f68e11d1b,biology-u02-20261226-1,2026-12-26,courses/biology/u02-1/pond.md=be3b0c44298fc1c14.309f381db60f1bb3
 s02-X18,83bcbd4aaca64ada,941aeca4fa62ddc2,biology-u02-20261226-1,2026-12-26,courses/biology/u02-2/framed.md=be3b0c44298fc1c14.fa0846f8ad98f6bb
 s02-X19,421152cd02ed74fa,8ad3812ee348f7d3,biology-u02-20261226-1,2026-12-26,
 s02-X20,2a676d591f07657d,bc17ce9b2439d705,biology-u02-20261226-1,2026-12-26,
@@ -36,5 +36,5 @@ s02-X21,5f77f06f1ec0c097,d18700a962a6bbb6,biology-u02-20261226-1,2026-12-26,cour
 s02-X22,ebc51cf1cb83eeab,3f232a55005947c7,biology-u02-20261226-1,2026-12-26,
 s02-X23,0e708e5a71e3670a,aa1b5baac3a61fce,biology-u02-20261226-1,2026-12-26,
 s02-X25a,f3cac78f6241197d,da426d00a48231a2,biology-u02-20261227-1,2026-12-27,courses/biology/u02-3/strips.md=be3b0c44298fc1c14.f10469fc61eb51a5
-s02-X25b,9d57d70bf43b7cb4,d2424230acea4888,biology-u02-20261226-1,2026-12-26,courses/biology/u02-3/strips.md=be3b0c44298fc1c14.68935f8ec98daa72
-s02-X25c,c8110427d3c08e7d,5ec78657d764723d,biology-u02-20261226-1,2026-12-26,courses/biology/u02-3/strips.md=be3b0c44298fc1c14.d6cebbff576de40e
+s02-X25b,9d57d70bf43b7cb4,d2424230acea4888,biology-u02-20261226-1,2026-12-26,courses/biology/u02-3/strips.md=be3b0c44298fc1c14.b11b18937a00b0aa
+s02-X25c,c8110427d3c08e7d,5ec78657d764723d,biology-u02-20261226-1,2026-12-26,courses/biology/u02-3/strips.md=be3b0c44298fc1c14.969b47c64fe78944
