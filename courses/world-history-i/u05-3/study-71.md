@@ -9,13 +9,21 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 
 **Invented label.** Yarn made in a workshop at Hill. Cloth found at Bay. Crossed threads are visible.
 
-Invented household purchase at one price. Cover the final line at first.
+**Invented household purchase.** Cover the shipping change until your first prediction is down.
 
-    First order      2 lengths
-    Next order       5 lengths
-    Later possibility     Freight costs rise.
+    First order      2 lengths at 3 coins each
+    Next order       5 lengths at 3 coins each
+    Shipping change       Freight costs rise.
+
+[[s05-P71]]
 
 Observed ____ Predicted ____ What stays fixed ____
+
+[[s05-P71-4]]
+
+____________________________________________________________
+
+If ______ stays the same, ______ may ______.
 
 **Barnes.** Indian block-printed cottons survive in Egypt. Merchants moved cloth between markets. Printers could repeat designs.
 
@@ -29,11 +37,13 @@ Observed ____ Predicted ____ What stays fixed ____
 
 Write on separate paper. Include dates, skills, merchants and scale limits for both markets. Label fact and prediction.
 
-English model after Hamerow. Heavy plows turned dense soil. Shared fields could require coordinated sowing and maintenance. Move each use one space left each year, wrapping around.
+**English model after Hamerow.** Heavy plows turned dense soil. Neighbors used parts of the same field. Fallow means resting without crops. Move each use one space left, wrapping around.
 
 | West | Center | East |
 | --- | --- | --- |
 | Winter grain | Spring grain | Fallow |
 | ____________ | ____________ | ____________ |
 
-Maintenance decision __________
+[[s05-P71-2]]
+
+Use the soil and the new schedule to justify a maintenance decision.
