@@ -11,7 +11,7 @@ Send the family note on day 20. Return the five day 19 results privately. Revisi
 
 On days 21, 22 and 24 use the last five opening minutes for the returned ticket unless the readiness model fills them. Then post the day’s source cue for individual corrections. If both groups exceed ten, everyone writes alone for five minutes on the returned ticket and ten on new sources. Coach individually as writers work. With ten or fewer ticket misses, only those writers use five minutes for corrections.
 
-On both routes have students doing the retry label a notebook slip with their name and P21-4, P22-4 or P24-4. Fold it and collect it with the ticket. Keep the exit hidden until its turn. Record readiness separately and return both papers next day.
+On both routes have students doing the retry label a notebook slip with their name and P20-4, P21-4, P22-4 or P24-4. Fold it and collect it with the ticket. Keep the exit hidden until its turn. Allow nine minutes for tickets and up to six for retries. Record each retry separately beside the day 19 result and return both papers privately the next day.
 
 Ask how a written constitution grants and limits authority. Compare retained state powers with national taxation. Revisit the reasons for replacement, who gained through compromise and what a treaty requires. Use sources-20 through sources-25 and the branches sheet. Save a blank diagram. Keep raw clauses and conventions for day 32.
 
