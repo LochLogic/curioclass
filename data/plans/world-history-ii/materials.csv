@@ -5,7 +5,7 @@ Independence regions,10,10 11 12 13,private folder,student,courses/world-history
 Two openings,1,1 5 7 9 12 13,private folder,student,courses/world-history-ii/u01-1/sources-1.md,no
 Why was force used?,1,1 7 12,private folder,student,courses/world-history-ii/u01-1/readings.md,no
 Inquiry folder,1,1 2 3 4 5 6 7 8 9 10 11 12,private folder,student,courses/world-history-ii/u01-1/questions.md,no
-Parallel timeline,2,2 3 4 5 6 7 8 9 10 11 15,private folder,student,courses/world-history-ii/u01-2/timeline.md,no
+Parallel timeline,2,2 3 4 5 6 7 8 9 10 11 13 15,private folder,student,courses/world-history-ii/u01-2/timeline.md,no
 Motives and powers,2,2,private folder,student,courses/world-history-ii/u01-2/sources-2.md,no
 Who could decide?,3,3 15,private folder,student,courses/world-history-ii/u01-2/sources-3.md,no
 Pressure on decisions,4,4 5,private folder,student,courses/world-history-ii/u01-3/sources-4.md,no
@@ -26,16 +26,16 @@ E5 · Evidence,5,5 6,private folder,student,courses/world-history-ii/u01-3/e5.md
 E6 · Evidence,6,6,private folder,student,courses/world-history-ii/u01-3/e6.md,no
 E7 · Evidence,7,7,private folder,student,courses/world-history-ii/u01-3/e7.md,no
 E8 · Evidence,8,8,private folder,student,courses/world-history-ii/u01-4/e8.md,no
-Teacher reading for E8,8,8,private folder,room,courses/world-history-ii/u01-4/reading-8.md,no
+E8 · Read-aloud script,8,8,private folder,room,courses/world-history-ii/u01-4/reading-8.md,no
 E9 · Evidence,9,9 15,private folder,student,courses/world-history-ii/u01-4/e9.md,no
 E10 · Evidence,10,10,private folder,student,courses/world-history-ii/u01-5/e10.md,no
 E11 · Evidence,11,11,private folder,student,courses/world-history-ii/u01-5/e11.md,no
-Teacher reading for E11,11,11,private folder,room,courses/world-history-ii/u01-5/reading-11.md,no
+E11 · Read-aloud script,11,11,private folder,room,courses/world-history-ii/u01-5/reading-11.md,no
 E12 · Evidence,12,12,private folder,student,courses/world-history-ii/u01-5/e12.md,no
-E13 · Evidence,13,13,private folder,student,courses/world-history-ii/u01-5/e13.md,no
+E13 · Evidence,13,13 15,private folder,student,courses/world-history-ii/u01-5/e13.md,no
 E15 · Evidence,15,15,private folder,student,courses/world-history-ii/u01-5/e15.md,no
 Assessment sources,14,14 15,private folder,student,courses/world-history-ii/u01-5/sources-14.md,no
-P3 · Teacher reading,14,14,private folder,room,courses/world-history-ii/u01-5/reading-14.md,no
+P3 · Read-aloud script,14,14,private folder,room,courses/world-history-ii/u01-5/reading-14.md,no
 New evidence strips,15,15,private folder,student,courses/world-history-ii/u01-5/parallel.md,no
 revised argument,13,13 14 15,teacher file,student,Written peer feedback for six minutes and revision for four before collection. Return day 15.,yes 14
 revised comparisons,13,13 14 15,teacher file,student,"American row, four contrasts and regional grid. Same written feedback and revision as argument.",yes 14
