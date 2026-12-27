@@ -32,4 +32,6 @@ Miss: The date and name alone prove her count.
 
 Penn’s 1701 Pennsylvania charter addresses recipients of a grant. Its bill provision documents assembly authority. It cannot show how often that power was used. Seek minutes and ask which bills reached debate.
 
+Some records do not state a place, audience or purpose. Accept “unknown” when the student explains how the gap limits the use.
+
 Miss: The heading proves what happened in practice.
