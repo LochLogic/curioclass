@@ -737,7 +737,7 @@ sC-X150,Replays the whole station without isolating the reminder.,,,AS,Name one 
 s14-X151,Takes another step after the turn.,,,B,Travel during the words and stop at the turn.
 s14-X152,Keeps going briskly until the stop.,,,A,Switch to slow on the signal and stop at the turn.
 s14-X152,Slows but rolls past the turn.,,,B,Switch to slow on the signal and stop at the turn.
-s14-X153,Sits down to watch by choice.,,,D,Take a ring spot and continue stepping there.
+s14-X153,"Sits down as if the game is over, and again on the repeat.",,,D,Keep playing in a next job. Step in place at a ring spot or take the lead for the next walk. Either job counts.
 s14-X154b,Repeats the favorite without a mode.,,,G,Indicate alone or with others for the chosen move. Credit mode even if the move needs clarification.
 s14-X154c,Rushes into the round without settling.,,,K,Demonstrate a settling action. Defer for rest or an opted-out turn.
 s14-X155,Restarts without settling.,,,K,Settle and resume play in the open place. Record the two features separately.
