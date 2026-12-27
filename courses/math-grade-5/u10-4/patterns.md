@@ -4,7 +4,7 @@ course: math-grade-5
 unit: 10.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Print on both sides. Cover the back for sixteen minutes. Fold the front under before revealing the back. Reopen the graph without changing it. Use another color or underline changes. Score only the numerical work.
+teacher_note: Print on both sides. Give sixteen minutes for the front. Keep the back hidden and silent until all fronts are complete. Fold the front under before revealing the back. Give four private minutes. Reopen the graph without changing it. Use another color or underline changes. Score only the numerical work.
 ---
 # Pattern graph
 
