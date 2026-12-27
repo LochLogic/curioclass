@@ -8,14 +8,14 @@ credit: ours
 
 # My observation strip
 
-Mark one source. Recording ___ Paper replay invented for practice ___
+Mark each frame R for recording or P for paper replay (invented for practice). If a recording fails, keep R and write “unreadable.” Add a line for the same frame with P and the detail from the log.
 
-| Frame | Checked | Detail I could see or could not read |
-|---|---|---|
-| Bag | □ | _____________________ |
-| Filter | □ | _____________________ |
-| Upper layer | □ | _____________________ |
-| Cleanup | □ | _____________________ |
+| Frame | Checked | Source | Detail I could see or could not read |
+|---|---|---|---|
+| Bag | □ | ___ | _____________________ |
+| Filter | □ | ___ | _____________________ |
+| Upper layer | □ | ___ | _____________________ |
+| Cleanup | □ | ___ | _____________________ |
 
 Before and after
 
