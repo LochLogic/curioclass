@@ -28,4 +28,4 @@ We left Oak due east and stopped at ______ before turning north to Pier.
 
 Evidence ______ Return directions ______
 
-Natural Earth and House of Commons Library.
+Natural Earth map data are public domain. Curio Class made the practice grids and summarized the copyrighted House of Commons Library account.

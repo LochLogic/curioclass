@@ -7,7 +7,7 @@ credit: Curio Class
 ---
 # Where could people settle in East Asia?
 
-Put the catalog description beside the river map. Ask how land might enter a ruler’s questions. Post “What held early China together: its land, its rulers or its teachers?” Start a question board. Use day 25’s private notes to connect clues to inferences.
+Show the photograph of oracle bone 67.43.16 beside the river map. The label identifies the object but gives no reading of its inscription. Ask how land might enter a ruler’s questions. Post “What held early China together: its land, its rulers or its teachers?” Start a question board. Use day 25’s private notes to connect clues to inferences.
 
 Give each reader a paper edge and a personal map. Keep a scale with its drawing when enlarging it. Contrast broad regions with the invented counts. Read the status note aloud without settling claims. Keep Matching coastlines for the court records and argument. On day 27 hide the sentence until the category flap is closed.
 
