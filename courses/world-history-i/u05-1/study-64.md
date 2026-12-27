@@ -9,7 +9,7 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 
 Made-up notice. East Hall, 920. I am the clerk who listed this volume. A courier delivered it.
 
-Hogendijk’s catalog lists Arabic manuscripts of al-Khwarizmi’s algebra and Robert of Chester’s Latin version. A manuscript is written by hand. A translation expresses a work in another language.
+Hogendijk’s catalog, dated 2022, lists Arabic manuscripts of al-Khwarizmi’s algebra and Robert of Chester’s Latin version. A manuscript is written by hand. A translation expresses a work in another language.
 
 St Andrews biography. Baghdad scholars translated Greek science. Al-Khwarizmi worked on calculation with Indian numerals and wrote a separate study of algebra. One treated ways of calculating. The other organized ways to solve equations.
 
