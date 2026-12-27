@@ -10,7 +10,7 @@ grouping line,7,7 8 9 10 11 12,closed folder,student,"grouping.md, first draft. 
 own decision,9,9 10 11 12,closed folder,student,"decision.md and two attached job.md records, first draft. Kept beside the revision and not scored.",no
 job evidence,6,6 7 8 9 10 11 12,closed folder,student,"job.md, keep the original if reused in the decision",yes 11
 shared case,8,8 9 10,closed folder,student,decision.md and job.md,no
-folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40,closed folder,student,"Folded paper, spare paper and pencils. Preview all six models with blank plan pages.",no
+folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40,closed folder,student,"Folded paper, spare paper and pencils. Preview all six models with blank plan pages.",no
 portfolio index,1,1 10 11 12,closed folder,student,portfolio.md,no
 Sam accounts,1,1,closed folder,student,sam.md and job.md,no
 family note,1,1,closed folder,student,family.md,no
@@ -146,3 +146,28 @@ draft region,52,52 53 54,private folder,student,region.md. Score only the revisi
 draft recruiting,52,52 53 54,private folder,student,recruiting.md. Score only the revision made on day 52 after written feedback.,yes 53
 folder,45,45 46 47 48 49 50 51 52 53 54,class files,student,Reuse the private folder for the Unit 3 job cards and draft set. Keep the route slip on its back and return work face down.,no
 family note,54,54,sent home,student,next-note.md. Detach the bilingual Unit 4 notice from the readiness sheet. Give it directly to students 18 or older.,no
+plan matrix,57,57 58 65 66 67,private folder,student,matrix.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan routes,58,58 59 65 66 67,private folder,student,routes.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan steps,59,59 60 65 66 67,private folder,student,steps.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan school,60,60 61 65 66 67,private folder,student,school.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan checklist,60,60 61 65 66 67,private folder,student,checklist.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan trade,61,61 62 65 66 67,private folder,student,trade.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan plan,63,63 64 65 66 67,private folder,student,plan.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan change,64,64 65 66 67,private folder,student,change.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan revision,65,65 66 67,private folder,student,revision.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan reflections,64,64 65 66 67,private folder,student,reflections.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan comparison,55,55 56 57 58 65 66 67,private folder,student,comparison.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+plan fallback,62,62 63 65 66 67,private folder,student,fallback.md. Keep original with written cue and day 65 revision. Score revised evidence only.,yes 66
+school progress record,60,60 66 67,teacher file,room,progress.md. Teacher records the immediate revision after written feedback. Reuse item 6 privately.,no
+operator record,55,55 56 57 66 67,teacher file,room,"observation.md. One teacher checklist per ten operators, verify corrections individually.",no
+unit folder,55,55 56 57 58 59 60 61 62 63 64 65 66 67,private folder,student,"Numbered folder, pencil, scrap boards, paper flags and clips. Include target and feedback, job cards, cluster map, training table, skills log, shortlist, ballot, prior work, change log, wage sheet and fallback.",no
+annotated study card,56,56 57 58 59 60 61 62 63 64 65 66 67,private folder,student,study.md. Return written comments on day 57.,no
+route references,55,55 56 57 58 59 60 61 62 63 64 65,private folder,student,"regional.md, programs.md, survey.md. Attach dated sources to matching plan rows. Include earlier field cards and course guide.",no
+public models,55,55 56 57 58 59 60 61 62 63 64 65,teacher file,room,"models.md, profile.md, practice.md and pictures.md. Show one fragment at a time. Cover before independent work.",no
+repair strips,56,56 57 58 59 60 61 62 63 64 65 66 67,teacher file,room,repair-a.md through repair-m.md. First fragment for daily repair. Use second and third for day 67. Hold key-repairs.md separately.,no
+feedback strips,55,55 56 57 58 59 60 61 62 63 64 65 66 67,private folder,student,feedback.md in margin. Use record.md for the rubric. Keep every written cue.,no
+offline spreadsheet,55,55 56 57,classroom,room,One school device with blank table and chart. Paper path uses the comparison sheet and loose paper.,no
+exit slips,55,55 56 57 58 59 60 61 62 63 64 65 66 67,private folder,student,One half slip daily through 65. Use grid.md on 55. Hold the last for return on 67.,no
+unseen page,66,66 67,private folder,student,Day 66 student page only. Seal items 19 to 21 separately from folders. Hold key-short.md privately.,no
+studio and inventory cards,67,67 68,private folder,student,"readiness.md only. Studio card on questions 1, 2 and 4. Inventory card on 3. Print once.",no
+family note,67,67,sent home,student,next-note.md goes home. Use the earlier day 54 copy of family.md for unit 4.,no
