@@ -5,7 +5,7 @@ unit: 1.1
 version: draft
 credit: ours
 ---
-# Private retrieval notes • Days 1 and 2
+# Retrieval notes • Days 1 and 2
 
 Enter the missing idea in words. Keep voting and jury notes separate. Leave unseen work blank.
 
