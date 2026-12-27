@@ -31,4 +31,4 @@ Swap the question for [Cone one square ahead?].
 
 Reset and try again. Pass one ______ Pass two ______
 
-Swap the count for [Until Stop]. Try Stop after three passes.
+Put the first question back. Swap the count for [Until Stop]. Press Stop after three passes.
