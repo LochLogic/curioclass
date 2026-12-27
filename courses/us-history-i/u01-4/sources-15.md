@@ -43,7 +43,7 @@ Curio Class summaries of The American Yawp and National Park Service.
 
 **Political choices and destruction**
 
-The Oneida Indian Nation describes Hanyery’s support for the Americans and Mohawk leader Joseph Brant’s support for Britain. Trace their different commitments beside the Onondaga Nation’s record of earlier neutrality and its 1778 rejection of American draft authority.
+The Oneida Indian Nation describes Hanyery’s support for the Americans and Mohawk leader Joseph Brant’s support for Britain. Trace their different commitments beside the Onondaga Nation’s timeline. It records earlier neutrality. It also reports that in 1778 Haudenosaunee leaders denied that the United States could draft their men.
 
 In 1779 George Washington ordered his armies to destroy Haudenosaunee towns. American soldiers led by General John Sullivan and others burned them. Read Cornplanter’s later address on the day 12 sheet. The Seneca Nation describes its place among the Six Nations and its language programs today.
 
