@@ -31,11 +31,11 @@ Use only mixed picture words for rehearsal on 292. Only 1 and 2 keep them during
 
 Allow eight minutes to copy and sort sets. Set out 15 pair packs and 30 folders with pencils, scrap boards, overlays, picture words and response space. Adults cut. Pass pieces flat and clear aisles. Read loose choices evenly. Mix duplicates and extras. Use sketches or pointing grids if copies run short. At home a grown-up takes the partner role. With one screen display only the current view.
 
-Allow five minutes after class for simple marks or ten for short pages. Add written cues to sky maps on 277 and nest reports on 286. Return next morning for an overlay. Save both versions. Keep conference materials screened. Allow 20 minutes after 293 and ten after 294. Release cues only after all visits.
+Allow five minutes for marks or ten for short pages. Add written cues to sky maps on 277 and nest reports on 286. Return next morning for an overlay. Save both versions. Screen conferences. Allow 20 minutes after 293 and ten after 294. Withhold cues through the last visit.
 
 ## Twenty-minute periods through day 290
 
-Use the shorter minutes on each day page in order from opening through Together, Partners, individual work and ticket. Preseat pairs with numbered folders and covered tickets. Omit extra rounds and second builds.
+Follow each day’s short schedule in order. Preseat pairs with numbered folders and covered tickets. Omit extra rounds and second builds.
 
 Open with one minute for the private return and old question. Give one minute to model the repair and one to retry on fresh pictures. In two-minute openings split the second minute between model and gesture check. Follow day 274’s separate return. Give everyone the model for a widespread miss. For a few, let others apply the same move to their own pictures. End Together with a minute for the echo, every board and a corrected try. Keep the weekly talk model.
 
@@ -50,6 +50,18 @@ Open the earlier folder. Return boxes and check the hidden path in one minute. R
 From minutes four to eight read the twig account in 30 seconds. Allow 15 seconds for a private high, middle or low dot on numbered scrap and 30 to scan and retain marks before covering. Hear one privately before partner practice, 45 seconds per telling. Scan gestures in 30 seconds.
 
 Give one minute to replay the cue and reply with game cards and check the starting move. In minute ten ask why passing helps, model the reason and place the deer picture and heading. Follow day 283 for the balance. Finish the caption model with the placement question and check every point. Hear two unclear twig reports privately for 45 seconds each while others place captions. Keep matches separate from spoken evidence. In 20 minutes use the four-minute spoken ticket for the oak.
+
+## Short periods from day 291
+
+Arrange 45 extra minutes plus access time with the lead first. Follow the private script. Open cues after the last visit.
+
+| Day | Extra minutes | New listeners | Speakers | Build |
+| --- | --- | --- | --- | --- |
+| 291 | 10 (pair only) | 1 to 2 | 1 to 2 | Shells |
+| 292 | 5 | 3 to 8 | 3 to 8 | Shells |
+| 293 | 10 | 9 to 30 | 9 to 18 | Leaf |
+| 294 | 0 | Reread | 19 to 26 | Stone |
+| 295 | 20 | None | 27 to 30 | Stone |
 
 ## If the report breaks down
 

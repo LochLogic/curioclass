@@ -569,22 +569,22 @@ sky view289,289,289,private folder,student,view289.md. Ticket only. Resting bank
 sky view290,290,290,private folder,student,view290.md. Ticket only. Entrance from outside.,no
 sky view291,291,291,private folder,student,view291.md. Ticket only. Separate the three pieces. Give a blank scrap page.,no
 sky view292,292,292,private folder,student,"view292.md. Ticket only. Back at left, opening on right. Cover after pointing.",no
-sky source,292,292 293 294,private folder,student,"source.md. Check only. Show this still during listening, independent work and visits.",no
-sky listen,292,292 293,private folder,student,listen.md. Listening only. Cover the upper band after the first mark. Collect before drawing.,no
-sky demo292,292,292,section envelope,room,demo292.md. Private demonstration picture. Keep the assembly out of sight until the check.,no
+sky source,291,291 292 293 294 295,private folder,student,"source.md. Check only. Show this still during listening, independent work and visits.",no
+sky listen,291,291 292 293,private folder,student,listen.md. Listening only. Cover the upper band after the first mark. Collect before drawing.,no
+sky demo292,291,291 292,section envelope,room,demo292.md. Private demonstration picture. Keep the assembly out of sight until the check.,no
 sky demo293,293,293,section envelope,room,demo293.md. Private demonstration picture. Keep the assembly out of sight until the check.,no
-sky demo294,294,294,section envelope,room,demo294.md. Private demonstration picture. Keep the assembly out of sight until the check.,no
+sky demo294,294,294 295,section envelope,room,demo294.md. Private demonstration picture. Keep the assembly out of sight until the check.,no
 sky view295,295,295,private folder,student,view295.md. Retry only. Cover unrelated panels. Two mornings below the puppets. Mount cloud separately.,no
 sky bank,273,273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295,private folder,student,"bank.md. Mix isolated bird, sky and deer words including fawn, nurse and hide. Read evenly. No role assignments. During checks only levels 1 and 2 keep these.",no
-sky labels,277,277 278 279 280 281 282 283 284 285 286 287 288 289 293 294,private folder,student,labels.md. Supply duplicate loose labels and blanks. Mix. Remove named species until their source day. Offer the printed bank only at 1 and 2 in checks. Others draw or supply words.,no
+sky labels,277,277 278 279 280 281 282 283 284 285 286 287 288 289 293 294 295,private folder,student,labels.md. Supply duplicate loose labels and blanks. Mix. Remove named species until their source day. Offer the printed bank only at 1 and 2 in checks. Others draw or supply words.,no
 sky words290,290,290,private folder,student,words290.md. Ticket only. Give each child a mixed set with duplicates. Voice each word.,no
 sky strips,275,275 276 277 279 280 281 282 288 295,private folder,student,strips.md. Practice. Cover the second sentence until 279. Read the separate pieces.,no
 sky frames,274,274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 295,private folder,student,frames.md. Practice only. Reveal one line at its introduction. Remove as in the opener.,no
 sky steps,283,283 284 295,private folder,student,steps.md. Loose step cards. Point to the shaded change. Remove before independent turns.,no
 sky witness,291,291 292,private folder,student,witness.md. Track actual order behind a screen. Clip uncertain sequences in order to numbered scraps. Retain privately for the next opening.,no
-sky self,288,288 294,private folder,student,self.md. Private. Touch the two action spaces. Check your own page. Keep it.,no
+sky self,288,288 294 295,private folder,student,self.md. Private. Touch the two action spaces. Check your own page. Keep it.,no
 sky roles,281,281,private folder,student,roles.md. Ticket only. Voice role names from left to right.,no
-sky paper,286,286 287 289 293 294,private folder,student,paper.md. Fresh blank report space. Give separate scrap overlays. Retain both versions.,no
+sky paper,286,286 287 289 293 294 295,private folder,student,paper.md. Fresh blank report space. Give separate scrap overlays. Retain both versions.,no
 sky chart,273,273 274 275 276 277 278 295,private folder,student,chart.md. Invented school chart. Mornings above evenings. Read the dates. Follow each cell from left to right.,no
 sky weather,275,275,private folder,student,weather.md. Today is Friday. Scan the date before it.,no
 sky animals,278,278 279 280 281 282 283 284 285 286 287 288 289 290 292 295,section envelope,pair,animals.md. Practice drawings. A cheep comes from the words. Read the fawn captions. Show a resting comparison separately.,no
@@ -593,9 +593,9 @@ sky pairs,274,274 275 283 284 285 290 291 293 294 295,section envelope,pair,pair
 sky review,277,277 278 280 281 282 284 286 287 289 290 291,private folder,student,review.md. Cover unused cells. Read the labels. Move a scrap picture on 278. Hide the path end on 282. Add gate or sign on scrap.,no
 sky family,273,273,private folder,student,family.md. Send home on day 273.,no
 sky record,273,273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295,section envelope,room,record.md. One private copy per child.,no
-sky roster,292,292 293 294 295,section envelope,room,roster.md. Teacher only. Tick once per child per task.,no
+sky roster,291,291 292 293 294 295,section envelope,room,roster.md. Teacher only. Tick once per child per task.,no
 sky opener,273,273,section envelope,room,opener.md. Read before day 273.,no
-sky scripts,292,292 293 294,section envelope,room,scripts.md. Teacher only. Keep behind the screen.,no
+sky scripts,291,291 292 293 294 295,section envelope,room,scripts.md. Teacher only. Keep behind the screen.,no
 sky accounts,278,278 279 281 288 289 292 295,section envelope,room,accounts.md. Teacher only. Start with the invented rain story. Cover all but the current account.,no
 sky faces,273,273 274 285,host folder,pair,"courses/science-grade-1/u03-1/photo-24-doe-fawn.jpg. Cover faces until 274. Use only faces for the ticket. Credit James “Newt” Perdue, USFWS.",no
 sky moon,275,275 276,host folder,pair,courses/science-grade-1/u01-1/cards-moon-strips.md. Compare two positions per turn.,no
