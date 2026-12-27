@@ -11,6 +11,8 @@ days: 27
 rights: Curio Class original
 ---
 
+<!-- reserved-text:start -->
+
 # The Empty Square
 
 This story is invented for practice. Its students and exhibition are fictional.
@@ -26,3 +28,5 @@ This story is invented for practice. Its students and exhibition are fictional.
 **5. Lin.** We wrote CHOICES ON TWELVE COMPLETED CARDS. Beside the empty square we explained that eight cards gave no choice, for reasons we had not all established. The gold pen lay between us. "We could ask again, with the doors open," Dev said. The bell rang before I answered. A new survey would have to wait until the next exhibition. I used the gold pen to outline the unanswered square. It was the largest thing on the poster now, though I had measured all the squares the same.
 
 **6. Dev.** At lunch someone asked why there was no winner. Lin pointed to the heading rather than to me. I explained the two different blanks we had traced and the six we had not. "Then what should we do next time?" the visitor asked. Lin turned the poster over. On its plain back she drew the corridor, this time with every doorway marked. I picked up a pencil and wrote the question I should have written down that morning.
+
+<!-- reserved-text:end -->
