@@ -17,7 +17,7 @@ Retry. Town desk survey 2022, 15 of 50 workers use a second language. City estim
 
 46. Weekly pay in dollars, 480, 520, 740. District survey, all jobs, 2021. Group P full-time $630, group R part-time $390.
 
-47. A school visit features a quiet room. The invitation arrives unexpectedly. The learner accepts a tour.
+47. A school visit features a quiet room. The invitation arrives unexpectedly. The learner accepts a tour. An art class prepared the learner. A swapped shift freed the hour. The home calendar showed the date.
 
 48. Shuttle jobs, start 900, change −70 then +35.
 

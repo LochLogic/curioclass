@@ -3,11 +3,13 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 3.1
 stretch: 3
-version: draft 1, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 
 # Follow one job
+
+Prepared for the 2026–27 school year. Please check these figures this school year.
 
 US Bureau of Labor Statistics, 2025, table 11. Eleven months, October missing. Sex is reported as percent women. Hispanic or Latino ethnicity can overlap race.
 
@@ -26,7 +28,11 @@ US occupational handbook, 2026. Electricians read technical diagrams. Most train
 
 List options across your fields ______
 
-Underline a task, circle training and flag a working condition. Attach a matching strip. Keep your group private.
+Use your chosen account and its job notes.
+
+[[s03-P45-5]]
+
+On detachable notes copy and underline a task, circle training and flag a working condition. Record your comparisons there. Keep the original cards and matching strips unmarked. Keep your group private.
 
 Job ______ Source ______ Year ______ Place ______ Population ______
 

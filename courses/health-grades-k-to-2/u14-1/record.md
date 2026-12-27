@@ -9,7 +9,7 @@ credit: ours
 
 # Private observations
 
-Copy five times for thirty children. Mark heard today with day and form. Flag six names on each observation day. Use shown, shown with help or not yet seen for each component. Use initials S, H or N below. Leave unobserved steps blank. Access alone is independent. Keep retries separate. Mark help for partial consistency or a successful prompted retry. Record no personal details.
+Copy five times for thirty children. Mark heard today with day and form. Flag six names on each observation day. Use shown, shown with help or not yet seen for each component. Use initials S, H or N below. Write N when a child had the chance and gave up or gave in. A child who goes straight to a trusted adult has chosen safely. Leave the skipped steps blank, never N. Access alone is independent. Keep retries separate. Mark help for partial consistency or a successful prompted retry. Record no personal details.
 
 | Child | Heard today | Limit | Again | Away | Tell |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Copy five times for thirty children. Mark heard today with day and form. Flag si
 | ______ | ______ | ____ | ____ | ____ | ____ |
 | ______ | ______ | ____ | ____ | ____ | ____ |
 
-Hear ten on 73, fourteen in class on 74 and six in routine time before feedback. One minute each. Keep just one completed turn per child. Carry to 83 unchanged.
+On the regular schedule hear ten on 73, fourteen in class on 74 and six in routine time before feedback. If day 73 folds, hear ten on 72, nine in class on 74 and eleven in routine time. One minute each. Keep just one completed turn per child. Carry to 83 unchanged.
 
 ## Individual record
 
@@ -44,8 +44,19 @@ Copy this part per child. Name __________   Heard today on 69 / 70 / 71 / 72 ___
 
 Advice for context ____________________   First gap __________   Group on 84 __________
 
-Scan groups of 5, 5, 4, 4, 4, 4, 4. Record misses over completed tries only.
+## Class tally before feedback
 
-2 ___/___   3 ___/___   4 ___/___   5 ___/___   6 ___/___   7 ___/___   8 ___/___
+Use one copy for the class. For each step write N marks over all observed marks (S, H and N). Exclude blanks. Fill the last column when marking day 73 tickets. On day 74 count each child's completed hearing and final pictures once. For each boundary step add the two N counts and the two observed counts from items 1 and 2.
 
-Compare with private turns ___/___ by proportion. Break ties with the last ticket.
+| Step | 1 Hearing | 2 Chair | Combined | Tapping (ties only) |
+|---|---|---|---|---|
+| Limit | `___/___` | `___/___` | `___/___` | `___/___` |
+| Repeat stop | `___/___` | `___/___` | `___/___` | `___/___` |
+| Move away | `___/___` | `___/___` | `___/___` | `___/___` |
+| Report | `___/___` | `___/___` | `___/___` | `___/___` |
+
+3 Stop immediately `___/___`   4 Different effect `___/___`   5 Fair plan `___/___`
+
+6 Calm first `___/___`   7 Adult help `___/___`   8 Reason `___/___`
+
+Compare the four combined rates with the six single rates. Skip steps with no observations. Practice the step with the highest miss rate. For tied boundary steps favor the higher tapping miss rate. If the tickets cannot settle a tie or day 73 folded, use the first tied step listed.

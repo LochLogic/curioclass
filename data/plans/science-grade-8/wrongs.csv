@@ -1387,11 +1387,11 @@ s06-P137-2,The adults survived so they raised young.,,,L,No eggs hatched. Adult 
 s06-P137-3,Everyone who called found a mate.,,,x,"Pairing was more frequent among callers, 21 of 28 compared with 10 of 28."
 s06-P137-4,Transfer always leads to seeds.,,,K,No. Fertilization might not follow transfer. Accept another plausible reason for failure.
 s06-P137-5,We can hear each call from its outline.,,,x,One edge ends straight and the other forks. How often the bird calls requires living evidence. Accept another visible difference and a suitable observation.
-s06-P138-1,Every animal reached adulthood.,,,F,It cannot tell how many of the young survived to adulthood. The count does not follow young animals over time.
+s06-P138-1,Every animal reached adulthood.,,,x,It cannot tell how many of the young survived to adulthood. The count does not follow young animals over time.
 s06-P138-2,Receiving pollen always produces a seed.,,,K,"Mark fertilization, the joining of sperm and egg inside the ovule."
 s06-P138-3,Two places always mean two forms.,,,x,A different form would increase the count by one. The same form would leave it alone. Accept either prediction before the reveal.
 s06-P138-4,The short form is certainly extinct at 33.,,,A,At 44 the two sites show two forms together. At 33 both show the long forked form so the count falls to one.
-s06-P138-5,Every form died at its last find.,,,A,"Straight occurs at 55 and 44, forked at 44 and 33. Circle 44 for straight and 33 for forked. Later bodies might leave no trace."
+s06-P138-5,Every form died at its last find.,,,A,"Straight occurs at 55 and 44, forked at 44 and 33. Circle 44 for straight and 33 for forked. Dot straight after 44 and forked before it. Later bodies might leave no trace."
 s06-P138-6,One empty bed would settle it.,,,A,A later find would show persistence. Repeated absences would strengthen the case for loss while leaving some uncertainty. Accept either supported outcome.
 s06-P139-1,An animal passed here.,,,x,A three-toed print in the mud is the observation.
 s06-P139-2,A gap in West means extinction everywhere.,,,A,At 44 the short straight form is missing in West but present in East. Either edge illustrates the limit of one site.
@@ -1399,3 +1399,52 @@ s06-P139-3,Nothing could change the date because the first search proved extinct
 s06-P139-4,A single bed already proved extinction.,,,A,Loss looks more likely because extensive later searches found only the forked form and living surveys missed the straight form. Coverage is incomplete.
 s06-P139-5,Swimming alone shows the closest relatives.,,,C,The arms of the attachment meet at the same position in all three profiles. Steering in water is a possible function. Accept another plausible function.
 s06-P139-6,The earliest fossil must be the direct ancestor.,,,D,The short form at 55 and the forked form at 33 share the living shoulder layout. Separate lines could inherit it from a common ancestor. The finds cannot identify a direct ancestor. Accept other supported comparisons and limits.
+s06-P140-1,The scrape could pass on because it lasted a long time.,,,x,The stripe was present at hatching in relatives raised apart. The scrape came from a later fall.
+s06-P140-2,Only the more divided edge could exist later.,,,B,"At 44 million years both occur, long forked in West and short straight in East."
+s06-P140-3,Steering means the supports must match.,,,C,They might differ inside. The job cannot settle how the parts connect.
+s06-P140-4,Different jobs rule out any shared origin.,,,C,"Above, a continuous rim contrasts with a chain. Below, plates meet at an offset hub in both. A shared ancestor could pass on that arrangement while plate lengths changed."
+s06-P140-5,The fossil must have given rise to the living penguin.,,,D,The outer plates reach their hubs. In the penguins the shoulder blade meets the joint where the upper wing bone starts. This could reflect inheritance without identifying a direct ancestor.
+s06-P141-1,The earlier print proves direct descent.,,,D,Circle direct descent. Keep the print dates fixed and place the earlier maker on a side branch sharing an older ancestor.
+s06-P141-2,I can see the underside from the top.,,,x,The central ridge is visible. It might continue into a support below. Accept other testable predictions distinguished from observations.
+s06-P141-3,Wear proves there was no edge.,,,x,The first two seams meet paired arches. The last meets a block. Its worn right edge is unknown.
+s06-P141-4,The first fossil must be the direct ancestor because its arches match.,,,D,The paired arches support the first pair. The intact block weakens grouping all three. Accept a supported comparison of the assigned pair. Horses share a central hoof but differ in side toes. Whales have long jaws with or without teeth. Both crabs have a rounded shield and pointed tail but differ in width. Each fits shared ancestry with change. None proves direct descent.
+s06-P142-1,The longer drawing must represent a longer specimen.,,,x,Both represent 8 cm. Compare actual lengths using each scale.
+s06-P142-2,Steering proves the same internal pattern.,,,C,The fin has a continuous rim and the limb has a chain of plates.
+s06-P142-3,Every line must add parts.,,,B,Another line could stay plain or lose divisions. Other testable directions are acceptable.
+s06-P142-4,The later date always has more complex edges.,,,B,"Northern gains a division, coastal stays plain and inland loses a division. Both edge types coexist at both dates. Fossil ages in millions of years ago. Horses, Oregon about 30 and Mongolia today, central hoof with side toes only in the fossil. Whales, Oregon 23 to 34 and all major oceans today, both have long jaws, but only the fossil shows teeth. Horseshoe crabs, Germany about 150 and US Atlantic coast today, rounded shields and tails, widths 6 to 13 versus 25 cm. Each pair fits shared ancestry with change but leaves direct descent open."
+s06-P142-5,The oldest specimen must be the direct ancestor.,,,D,"The shoulder joint and upper wing attachment match. The edge models vary in length and outline. Inheritance could explain the shared arrangement, but a direct ancestor is uncertain."
+s06-P144-1,The snapshots prove every proposed link.,,,x,Accept the assigned link. The nearby find rules out global loss. Both shapes coexist. Supports differ under the same display job. Dates allow a side branch. Secure answers cite a matching observation.
+s06-P144-2,Circle only the six marked prints.,,,x,Circle all eleven prints.
+s06-P144-3,The older penguin must be the direct ancestor because their shoulders match.,,,D,The second claim goes too far. The older age and shared shoulder arrangement also fit relatives on separate branches.
+s06-P144-4,Animals with the same job must be closest.,,,C,Accept a repair supported by the assigned crest contrast. Penguin flipper proportions differ despite a shared shoulder arrangement. The arrangement suggests inheritance but leaves the exact branch uncertain.
+s06-P144-5,Each animal changed its inherited crest to fit the island.,,,E,Island one rises from 12/34 to 17/34. Island two falls from 17/34 to 12/34. Survival by type and contributions of young are unknown.
+s06-P145-1,Give the broad scoop a larger pile.,,,x,Keep pile size and layout the same. Accept another relevant control.
+s06-P145-2,Every animal grows a needed crest.,,,E,Both types were already present. Less food could reduce survival or young and lower numbers before any inherited shift is evident.
+s06-P145-3,A wing mean directly measures food access.,,,x,A type better able to reach remaining food might increase if it leaves more young. None of these summaries directly measures access.
+s06-P145-4,Nine lifts always beat seven regardless of attempts.,,,x,Divide broad successes by ten and narrow successes by fifteen. Accept the measured ranking or tie. The spare gives 7/10 above 9/15.
+s06-P145-5,Successful lifts prove that those feeders had more young.,,,L,Better access could help a type leave young. Few plates rose from about 15% to 75% despite better trout escape by heavily armored fish. Plate counts resemble parents. Young per type and food access remain unknown. Accept any supported comparison.
+s06-P146-1,All eight live because they feed well.,,,F,Mark six survivors and two losses. Feeding well did not guarantee survival.
+s06-P146-2,Drought supplies whichever edge the young need.,,,E,No. Smooth and notched edges were already present across both gardens before drought.
+s06-P146-3,Five of the original four birds survived.,,,x,The sample share rose from 4/38 to 5/15. The samples do not track survival of individuals.
+s06-P146-4,All nine pale survivors left young.,,,L,Pale gives 9/12 and 6/12. Dark gives 11/22 and 5/22. Both fractions are higher for pale.
+s06-P146-5,All pale animals must survive and reproduce.,,,F,Pale and dark are inherited. On pale rocks the pale group had higher survival and parent fractions. Pale could become more common if those parents contribute enough pale young. Counts of young by type are missing.
+s06-P147-1,The inherited growth pattern is the outside cause.,,,x,Food intake is the outside factor. The pair cannot settle its effect alone.
+s06-P147-2,No survivors lacked young.,,,L,Nine minus six gives three pale survivors without young. Eleven minus five gives six dark survivors without young.
+s06-P147-3,Equal survival fixes the number of young.,,,L,Yes. Survivors might leave different numbers of young even if equal numbers survive.
+s06-P147-4,Fewer eaters must always increase the next food supply.,,,x,"Fewer eaters can allow seed recovery and bring numbers back toward the old range. Fewer carriers can reduce new plants and food, leading to more losses."
+s06-P147-5,The dark survivors turned pale because they needed to.,,,E,Both inherited types start equally common under the same conditions. Equal survival still leaves unequal contributions of 26 pale and 14 dark young. Copying raises the pale share from half to 26/40.
+s06-P148-1,Every resting adult must have young.,,,x,The tally cannot show how many young they leave or which types appear among young.
+s06-P148-2,A need for a different type changes the parent.,,,E,Pale parents leave pale young and dark parents leave dark young. Both types existed at the start.
+s06-P148-3,The relative increase is 20%.,,,x,The gain is 20 percentage points. Divide 20 by 40 to get a relative increase of 50%.
+s06-P148-4,Exactly three of every four young must be A.,,,J,Projected counts are 2 × 3/4 × 2 and 2 × 1/4 × 2. Three of four gives 75%. A draw can differ.
+s06-P148-5,Draw only once per type.,,,x,"Use one replacement draw per individual and double each surviving type. Recompute the total and share each round. In the X backup the shares are half, half and one."
+s06-P148-6,A different outcome proves the rule failed.,,,J,Inputs include starting counts and survival rules. Output counts determine the share. Compare with 3/4 in X or 1/4 in Y. Actual draws may differ or leave no share.
+s06-P149-1,The range is eleven.,,,x,Eleven minus four gives seven lifts.
+s06-P149-2,Both must survive because A has the better chance.,,,J,Two lets A survive and four does not. The same rules can produce different results.
+s06-P149-3,The same rules fix every outcome.,,,J,No. Survival depends on fresh draws even when the start and environment match.
+s06-P149-4,One agreeing run proves every future result.,,,J,Plot each A count divided by its current total against generation. Compare the observed first shares with the projected share for that environment. Missing totals of zero leave gaps. Agreement in one run cannot guarantee the next.
+s06-P149-5,Thirty is more so the share rose.,,,I,Both shares are one fifth because the count and total increased by the same factor.
+s06-P150-1,The mean is eight because it occurs twice.,,,x,The sum is 21. Divide by three to get seven captures.
+s06-P150-2,The last count is higher so the share rose.,,,I,"Use 160 under 32. The share falls from 27/90 to 32/160, or 30% to 20%."
+s06-P150-3,All later trials must have the same counts.,,,J,"With food fixed, A is less visible in X and more visible in Y. From half, A reaches 4/6 in X and 2/6 in Y. Survival draws can vary."
+s06-P150-4,Every trial must remove the disadvantaged type.,,,J,"A reaches scattered food more easily. From half, A reaches 4/4 in X and 0/4 in Y where B has better access. The results could vary."
