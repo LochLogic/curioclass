@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 9.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Separate and mix the fish, cat and rabbit halves. Match by the join. Use three sets per trio so each child can try a fresh pair.
+teacher_note: Cut apart before class and mix the fish, cat and rabbit halves. Match by the join. Use three sets per trio so each child can try a fresh pair.
 ---
 # Match the tails
 
