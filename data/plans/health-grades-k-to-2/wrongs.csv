@@ -600,3 +600,11 @@ s13-P66-15,The trip is too short to buckle up.,,,P,Connect the restraint to hold
 s13-P66-16,Wait by the flowers.,,,Q,Locate the doctor at the staffed bread stall.
 s13-P66-17,Lean over the tea.,,,R,Mark a spot clear of the moving hot tea.
 s13-P66-18,Something happened.,,,C,Report the child’s breathing emergency.
+sC-E67a,Pick a food that isn’t there.,,,,One offered choice. Accept either food. Credit a clear selection even without a reason.
+sC-E67b,It matches the bag.,,,,"A short written or dictated reason linking the choice to energy, easing hunger or another fitting benefit. Credit a clear link even if the first mark is missing."
+sC-E67c,Oren slept.,,,,"Connect feeling well to attention, readiness or taking part. A picture of catching a call works."
+sC-E67d,Wait for a mark to show.,,,,Recognize the continuing hurt as a reason to tell a trusted adult now about seeing a doctor or nurse. No diagnosis.
+sC-E67e,Only sick people go.,,,,Recognize routine care while well. Credit checking growth or how the child is doing.
+sC-E67f,The empty office.,,,,Mark the nurse at the bell. Credit another reachable trusted school adult if the child supplies both role and place. A request through a peer must reach such an adult.
+sC-E67g,The guard at the corner can do it.,,,,Select the doctor in the van or supply another available clinician and location. Distinguish doing the checkup from giving directions.
+sC-X68,Mark the ticket desk.,,,,Mark the teacher at the bridge. Accept any reachable trusted adult with a clear present location. An empty post or a peer alone misses the change.
