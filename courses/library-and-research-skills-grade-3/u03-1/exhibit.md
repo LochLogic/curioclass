@@ -40,11 +40,11 @@ ____________________________________
 
 <div style="break-before:page;border-top:1px dotted black;min-height:0.45in"><b>A</b> Which kind of source belongs on the printed letter's shelf?</div>
 
-<div style="border-top:1px dotted black;min-height:0.45in"><b>B</b> Whose name goes on the writer's badge?</div>
+<div style="border-top:1px dotted black;min-height:0.45in"><b>B</b> Whose name goes on the letter writer's badge?</div>
 
 <div style="border-top:1px dotted black;min-height:0.45in"><b>C</b> What was the writer trying to tell Lou?</div>
 
-<div style="border-top:1px dotted black;min-height:0.45in"><b>D</b> Which other listener could check the tapping?</div>
+<div style="border-top:1px dotted black;min-height:0.45in"><b>D</b> Who else could check Tess's report of tapping?</div>
 
 <div style="border-top:1px dotted black;min-height:0.45in"><b>E</b> Copy the words that tell how Tess feels.</div>
 
@@ -59,3 +59,5 @@ ____________________________________
 <div style="border-top:1px dotted black;min-height:0.45in"><b>J</b> ‘Striped’ is under ‘What pattern?’ Explain the match.</div>
 
 <div style="border-top:1px dotted black;min-height:0.45in"><b>K</b> Write the exhibit credit for the second listener's record.</div>
+
+<div style="border-top:1px dotted black;min-height:0.45in"><b>L</b> Which words tell where the tapping sounded in Moe's report?</div>

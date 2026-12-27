@@ -7,6 +7,8 @@ credit: Curio Class
 ---
 # My search record
 
+Make a record that shows how you found your answer for a partner.
+
 Use your index. Match all words. Plurals count. Try another listed word after a miss.
 
 | Smaller question | Words tried | Where | Results | Next try |
@@ -43,6 +45,14 @@ After sharing, draw a face for each step.
 
 ☺ work alone     😐 with help     ☹ still trying
 
-Ask ___ Find ___ Judge ___ Use ___ Share ___ Reflect ___
+Firsthand or about it? _____
+
+Who made it? _____
+
+Why? _____
+
+Checked a detail in a second source? _____
+
+Key words in the right box? _____
 
 Success ______________ Next move ______________
