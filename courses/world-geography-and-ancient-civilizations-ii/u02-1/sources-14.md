@@ -8,7 +8,7 @@ teacher_note: Keep the chart for revision.
 ---
 # Questions about boundaries
 
-**A. A classification.** Some early texts describe varna, an ideal of four ranked categories. Accounts of local society describe many jatis, groups with membership inherited at birth. Their histories vary by region. A text alone cannot date local changes.
+**A. A classification.** Some early texts describe varna, an ideal of four ranked categories. Accounts of local society describe many jatis, groups with membership inherited at birth. Their histories vary by region.
 
 14A, original summary from Encyclopedia of Modern Asia.
 
@@ -24,7 +24,7 @@ Broad textual classification ______  Reading ______
 
 Local inherited membership ______  Reading ______
 
-| Source | Ideal or practice | What could persist? | Time clue or gap |
+| Source | Ideal or practice | What could persist or change? | Time clue or gap |
 |---|---|---|---|
 | A | ______ | ______ | ______ |
 | B | ______ | ______ | ______ |

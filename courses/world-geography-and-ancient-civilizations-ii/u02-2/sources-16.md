@@ -25,7 +25,7 @@ Draw arrows from each branch to a shared purpose.
 | Conduct | Speech, action, livelihood (earning a living) | ______ |
 | Mental training | Effort, mindfulness (awareness), concentration (focus) | ______ |
 
-Curio Class diagram after 16A.
+Curio Class diagram. Practices after 16A. Groups after 16C, Discourse 44, Thanissaro Bhikkhu, ©1998, CC BY-NC 4.0.
 
 Explain why the three branches belong together in this teaching.
 
