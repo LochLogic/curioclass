@@ -298,3 +298,13 @@ from_day,to_day,what,where,minutes,error,note
 178,180,s16-X178a s16-X178b s16-X178c,Groups: warm-up,2,,Return folded observations and comparisons after deferred replies. Recheck during the three rounds.
 179,180,s16-E1 s16-E2a s16-E2b s16-E2c s16-E3,Groups: return and repair,5,,"Distribute notes with the partner records. Repair signals first, then goals and cues during On your own."
 180,181,s16-X180,Warm-up,1,,Give immediate private feedback. Recall the corrected action at entry to ball stations.
+181,182,s17-X181 s17-P181-1 s17-P181-2 s17-P181-3 s17-P181-4,Warm-up,6,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Match object to action. If folded use 183."
+182,183,s17-X182 s17-P182-1 s17-P182-2,Warm-up,6,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Contrast personal cues."
+183,184,s17-X183 s17-P183-1 s17-P183-2,Warm-up,6,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Replay both voices and try a fair fix."
+184,185,s17-X184 s17-P184-1,Warm-up,5,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Share after listening."
+185,186,s17-X185 s17-P185-1,Warm-up,6,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Trace and share. If folded use 188."
+186,187,s17-X186 s17-P186-1 s17-P186-2,Warm-up,6,,"Give practice feedback on the spot. Return drawings during 186 closure. At this return, recall the practice cue within the exit retry. Offer and wait. If folded use 188."
+187,188,s17-X187 s17-P187-1,Warm-up,5,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Rehearse the personal action."
+188,190,s17-X188 s17-P188-1,Groups: warm-up,2,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Give folded reminders privately after deferred accounts."
+189,190,s17-E1 s17-E2 s17-E3 s17-E4 s17-E5 s17-E6 s17-E7 s17-E8 s17-E9,Groups: return and repair,5,,Use the folded reminders from opening. Repair talk with the last cone. Follow with movement in On your own.
+190,191,s17-X190 s17-P190-1,Warm-up,1,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Give private feedback at closure and recall the reminder before rope work."
