@@ -22,7 +22,7 @@ Public domain, paraphrased. A grievance is a complaint.
 
 **Treaty of Paris • 1783, Article 1.** Britain recognized the independent states in the peace settlement after continued war. Public domain, paraphrased.
 
-**Made up for practice.** An island announces a break. Fighting continues until a treaty recognizes independence. Where does the conflict end? __________
+**Made up for practice.** During fighting, island leaders ask the king for peace talks. He refuses. The leaders announce independence. After months of further fighting, the king’s army surrenders. In a peace treaty the king accepts the island as an independent nation.
 
 **Margin marks.** Maker ______ Date ______ Audience ______ Purpose ______
 
