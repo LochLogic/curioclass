@@ -1,0 +1,38 @@
+---
+piece: blank
+course: library-and-research-skills-grade-3
+unit: 4.1
+version: draft
+credit: Curio Class
+---
+# While we wait
+
+These cases, sources and makers are invented for practice.
+
+Seat _____
+
+**Book cover** • Kites by Mari Chen
+
+Write a credit for the book *Kites* by Mari Chen.
+
+____________________________________
+
+**Poster** • Our kite flew above the fence twice in four tries.
+
+What did this poster teach you?
+
+Tell a partner or write here. ____________________
+
+Check under the flap. Keep your first try.
+
+Try again ___________________________________
+
+___________________________________________
+
+Close the flap. Finish your notes. Star your private finding with its source. Read them together quietly. Trace your early finding to its page. Fix the link if needed.
+
+---
+
+**Fold over the check strip here.**
+
+Keep it closed during the meeting.
