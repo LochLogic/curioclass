@@ -3,6 +3,7 @@ piece: blank
 course: world-history-i
 unit: 5.1
 version: draft
+audience: teacher
 credit: Curio Class. Original activities and summaries. Source credits follow in the text and course register.
 ---
 # Private practice record: teacher’s copy
