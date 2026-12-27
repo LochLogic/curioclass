@@ -60,7 +60,7 @@ Use just the matching example with the largest group. The other pairs follow the
 ### First round
 
 - **Team.** For a topic alone (error A), report a detail from the notes. For a mixed-up speaker (error B), match that detail to the reporter. Model with “Ira saw a green pennant. Paz counted two poles.” Point to Paz as you say “Paz gave the number of poles.”
-- **Credit.** For a missing field (error C), rebuild the entry. For a copied line (error D), hide it and retell with credit. Model with “Gate Count, Paz, 2020, log.” Cover “There were two poles beside the gate.” Say “A pair of poles stood by the gate, from Gate Count by Paz.”
+- **Credit.** For a missing field (error C), rebuild the entry. For a copied line (error D), hide it and retell with credit. Model with “Pole Count, Paz, 2020, log.” Cover “There were two poles beside the gate.” Say “A pair of poles stood by the gate, from Pole Count by Paz.”
 - **Gallery.** For a bare topic (error E), say what the reader learned. For praise alone (error F), suggest one kind change. Model “I learned there were two poles. Please add the word poles by the two.”
 - **Product.** For an extra claim (error G), cross out what the notes cannot support. For facts without a conclusion (error H), name what is settled or open. Model “Two poles answer how many. I cannot say how tall.”
 
