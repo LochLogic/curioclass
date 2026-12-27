@@ -9,7 +9,7 @@ credit: Curio Class
 
 Show the photograph of oracle bone 67.43.16 beside the river map. The label identifies the object but gives no reading of its inscription. Ask how land might enter a ruler’s questions. Post “What held early China together: its land, its rulers or its teachers?” Start a question board. Use day 25’s private notes to connect clues to inferences.
 
-Give each reader a paper edge and a personal map. Keep a scale with its drawing when enlarging it. Contrast broad regions with the invented counts. Read the status note aloud without settling claims. Keep Matching coastlines for the court records and argument. On day 27 hide the sentence until the category flap is closed.
+Give each reader a paper edge and a personal map. Keep a scale with its drawing when enlarging it. Match one landmark on two maps before switching keys, since the same patch can mean height on one and residents per area on the other. Contrast broad regions with the invented counts. Speak of herders, farmers and the peoples of the west and north as people at home there. Land shapes choices but does not decide them. Read the status note aloud without settling claims. Keep Matching coastlines for the court records and argument. On day 27 keep the sentence strip folded behind until the category strip is folded away.
 
 In class and at home, read the goal aloud at the start. Read practice prompts, sheet directions and credits aloud as they come up. Give directions for independent work before releasing students. Read each exit part aloud only when it opens. Use a neutral voice. Students read the evidence and interpret the symbols themselves. Allow 80 to 160 words of independent reading each day.
 
