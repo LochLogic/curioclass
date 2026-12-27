@@ -20,7 +20,7 @@ Say “invented for practice” for supplied records. Keep actual readings disti
 
 ## The errors, in plain words
 
-On day 30 recount atoms and separate light in successive five-minute groups. Restore gas losses and overlay daylight arrows on day 31. Revisit E on day 32 and J on day 33.
+On day 30 recount atoms and separate light in successive five-minute groups. Restore gas losses and overlay daylight arrows on day 31. Revisit E on day 32 and J on day 33. A second E miss has five minutes on day 33. G and F return on day 34. A later miss of any of these joins the day 43 repair groups.
 
 ## Supplies for the section
 

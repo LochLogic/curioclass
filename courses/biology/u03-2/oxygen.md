@@ -18,10 +18,10 @@ Both trials bubble, but measured oxygen is present in one and absent in the othe
 
 | Setting | Oxygen evidence | Other observations |
 |---|---|---|
-| Wet soil pocket | Verified absent | Food use and cellular work |
+| Waterlogged soil pocket | Verified absent | Food use and cellular work |
 | Aerated soil | Present | Food use and cellular work |
 | Bread dough | Oxygen used | Fermentation also detected |
-| Muscle model during brief contraction | Delivery below demand | Sugar use, continued work, warmth and carbon retained in dissolved organic products |
+| Muscle model during a brief intense contraction | Delivery below demand | Sugar use, continued work, warmth and carbon retained in dissolved organic products |
 
 First claim __________
 
