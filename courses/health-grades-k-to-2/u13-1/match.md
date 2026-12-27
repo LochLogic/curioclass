@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1
 credit: ours
-teacher_note: Name actions. Draw the symbol for a fitting action beside each risk. Allow repeats. Read two risks at a time.
+teacher_note: Name actions. Draw the symbol for a fitting action beside each risk. Allow repeats. Name each pair during partner feedback before the five silent minutes.
 ---
 
 # Find a match

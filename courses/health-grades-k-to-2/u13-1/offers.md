@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1
 credit: ours
-teacher_note: Cut apart. Only the adult reads the offers. Use the bottom row for Tess before the park.
+teacher_note: Cut apart. Only the adult reads the offers. Use the bottom row for Tess before the park. Ask “What could Tess say?” Then “Show how Tess can get away and get help.” Accept a stop gesture or immediate escape if speaking is unsafe. Look for telling the adult.
 ---
 
 # Park cards

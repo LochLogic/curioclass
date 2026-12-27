@@ -576,7 +576,7 @@ s13-P64-2,Paz can try one alone.,,,N,Choose a trusted adult while leaving the pi
 s13-P64-3,Starts the car without checking.,,,x,Show the buckle secured in a seat that fits.
 s13-P64-4,Links the helmet only to water trouble.,,,x,"Match the restraint to crash injury, watcher to missed water trouble, helmet to head injury, exit to fire exposure, rolling to burning clothes, distance to burns and both adult checks to illness."
 s13-P64-5,Puts a helmet beside both sickness pictures.,,,x,"In order accept helmet, adult with medicine, watcher, distance, restraint, safe exit and staying out, rolling sequence, adult with cleaner. Reuse symbols and accept other workable matches."
-s13-P65-1,Stays in the rough play.,,,x,Show a route clear of rough play to a trusted adult. Going straight to help works.
+s13-P65-1,Stays in the rough play.,,,x,Show a route clear of rough play and tell a trusted adult. Going straight to help works.
 s13-P65-2,Stays beside the offer.,,,x,Show movement clear of the offer.
 s13-P65-3,Keeps it secret.,,,H,Tell a trusted adult about the offer.
 s13-P65-4,Refuses and leaves but stays silent on the reporting turn.,,,H,In one role refuse and indicate leaving. In the other report the actual offer to a trusted adult. Swap roles.
@@ -584,3 +584,4 @@ s13-P66-1,Marks the crossing guard.,,,A,Find the doctor at the relocated health 
 s13-P66-2,Calls 911 first for the scrape.,,,B,Get the stall helper beside the child.
 s13-P66-3,Help!,,,C,Name the bumped elbow and ask for help.
 s13-P66-4,Waits for another adult.,,,D,Call 911 now from safety when the seller cannot breathe and no adult can help.
+s13-P65-5,Keep pushing.,,,x,"Give a clear stop or refusal in words, signs or a stop gesture. Accept immediate escape when speaking is unsafe."

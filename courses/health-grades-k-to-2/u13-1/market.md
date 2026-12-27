@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1
 credit: ours
-teacher_note: After collection only. Cover the flower stall until the change. Use only the relevant contrast. Move the adult on a separate scrap.
+teacher_note: After completion only. Cover the flower stall until the change. For the location retry show the heading separately. Keep both stall symbols visible. Cover the top adult and reveal the lower adult. Use the spoken positions in Check day.
 ---
 
 # Sun Market

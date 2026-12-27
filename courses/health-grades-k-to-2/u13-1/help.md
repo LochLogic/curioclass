@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1
 credit: ours
-teacher_note: Keep each scene covered until read. Use loose leaves for 3 through 6. Name the role signs on the separate strips.
+teacher_note: Keep each scene covered until read. Use loose leaves for 3 through 6. Name the role signs on the separate strips. Keep the bench picture visible for 6. Read the park sign separately and name both gates evenly.
 ---
 
 # 1 to 6
@@ -20,4 +20,4 @@ teacher_note: Keep each scene covered until read. Use loose leaves for 3 through
 
 <svg xmlns="http://www.w3.org/2000/svg" width="170" height="44" viewBox="0 0 170 44" style="width:100%;height:auto;max-width:4in" role="img" aria-label="fallen bench" fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><circle cx="7" cy="28" r="4"/><path d="M11 28H25L30 19L36 28M15 28L22 23M25 28H36M3 34H37"/></g><g transform="translate(42 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M5 7H35V19H5ZM3 23H37V27H3ZM8 27V35M32 27V35"/></g><rect x="86" y="2" width="82" height="40" rx="2"/></svg>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="170" height="44" viewBox="0 0 170 44" style="width:100%;height:auto;max-width:4in" role="img" aria-label="gate sign" fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M5 36V7H35V36M12 36V13H28V36M20 13V36"/></g><g transform="translate(42 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M4 4H36V24H4ZM20 24V37"/></g><rect x="86" y="2" width="82" height="40" rx="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="70" viewBox="0 0 300 70" style="width:100%;height:auto;max-width:6in" role="img" aria-label="Sign above the map reads Willow Park. Left entrance, west gate. Right entrance, east gate. Caller by the bench on the right." fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="98" y="1" width="104" height="21" rx="3"/><path d="M150 22V29M7 33H45M85 33H215M255 33H293M7 37H45M85 37H215M255 37H293"/><g fill="#183949" stroke="none" font-family="sans-serif" font-size="13" text-anchor="middle"><text x="150" y="16">Willow Park</text><text x="65" y="66">West gate</text><text x="235" y="66">East gate</text></g><path d="M45 50V27H85V50M50 50V32H80V50M65 32V50M215 50V27H255V50M220 50V32H250V50M235 32V50"/><path d="M155 43H180V51H155ZM153 55H182V58H153ZM157 58V65M178 58V65"/><circle cx="196" cy="44" r="4"/><path d="M196 48V57L190 65M196 57L202 65M189 54L196 50L203 54"/></svg>

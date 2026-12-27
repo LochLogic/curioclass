@@ -30,7 +30,9 @@ During collection before item 1 say once for both maps, “Use a person's symbol
 
 **E5** At the park a grown-up has fallen and won't answer. You're safe by a bench. No other adult can help. Show how to get help now.
 
-**E6** A grown-up fell and won't answer. The sign says “Willow Park, east gate.” What first message goes to the person answering?
+Keep the bench picture visible and the answer covered. Reveal the map. Point or guide touch as you name both gates evenly.
+
+**E6** The sign says “Willow Park.” On the left is the west gate. On the right is the east gate. You're beside the bench on the right. What first message goes to the person answering?
 
 ## Day 66 / protect
 
@@ -50,6 +52,8 @@ During collection before item 1 say once for both maps, “Use a person's symbol
 
 ## Day 66 / market
 
-After collection only. Model at the fruit stand. “A seller cannot breathe. No adult can help. The sign says Sun Market, fruit stand. Where should help go?” Change the stall for the location retry.
+After all answers are in, model at the fruit stand. “A seller cannot breathe. No adult can help. Send help to Sun Market, fruit stand.” Cover the model.
 
-**X66** The seller who can't breathe is now at the flower stall. The sign says “Sun Market, flower stall.” Where should help go now?
+For the retry show the heading separately. Uncover both stall symbols. Cover the top adult and reveal the lower one. Point or guide touch in reading order. Name both stalls evenly.
+
+**X66** Sun Market. Top, fruit stand. Bottom, flower stall. The seller moved to the bottom row. Where should help go now?
