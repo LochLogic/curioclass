@@ -7,7 +7,7 @@ credit: ours
 ---
 # How a report travels
 
-**A comparison across centuries.** Label each interval with the technology or technologies described. Use the century of the example. Each row spans 100 years.
+**A comparison across centuries.** Label each row that holds an example and leave the others blank. Number technologies that share a row in date order. Each row spans 100 years.
 
 | Years | Labels |
 |---|---|
@@ -29,4 +29,4 @@ Curio Class account based on Media and Culture, sections 1.3 and 11.3.
 
 How could more people participate? ______
 
-Invented dock notice from Harbor Council. “Closed today.” Harbor log for today. “Open at noon.” Check the maker, backer and independent evidence for a new report. ______
+Invented dock notice from Harbor Council. “Closed today.” Harbor log for today. “Opened at noon.” Check the maker, backer and independent evidence for a new report. ______

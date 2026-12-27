@@ -1,0 +1,56 @@
+diff --git a/courses/world-history-ii/u01-4/d008.md b/courses/world-history-ii/u01-4/d008.md
+index 0187dde1d6..d529c4a8c7 100644
+--- a/courses/world-history-ii/u01-4/d008.md
++++ b/courses/world-history-ii/u01-4/d008.md
+@@ -14,8 +14,8 @@ new_print: 2
+ drop_first: Together
+ look_back: none, first ten days
+ exit: half
+-materials: Each student needs a notebook, pencil and folder. Use From ocean to island, Inquiry folder, Parallel timeline, Actions in Saint-Domingue, E8 · Evidence, Teacher reading for E8, retry slips from notebook paper, and half slips. The class needs a board.
+-print: Per student make one duplex sheet. Put the student page above Actions in Saint-Domingue on one side and From ocean to island on the other. Pair E8 · Evidence with the half slip as one folded sheet. For the room keep Teacher reading for E8 and an authorized copy of the French passage.
++materials: Each student needs a notebook, pencil and folder. Use From ocean to island, Inquiry folder, Parallel timeline, Actions in Saint-Domingue, E8 · Evidence, E8 · Read-aloud script, retry slips from notebook paper, and half slips. The class needs a board.
++print: Per student make one duplex sheet. Put the student page above Actions in Saint-Domingue on one side and From ocean to island on the other. Pair E8 · Evidence with the half slip as one folded sheet. For the room keep E8 · Read-aloud script and an authorized copy of the French passage.
+ credit: ours
+ leans_on: docs/courses/world-history-ii/s01.md; docs/courses/world-history-ii/u01-4.md; courses/world-history-ii/u01-4/opener.md; courses/world-history-ii/u01-4/maps-8.md; courses/world-history-ii/u01-1/questions.md; courses/world-history-ii/u01-2/timeline.md; courses/world-history-ii/u01-4/sources-8.md; courses/world-history-ii/u01-4/e8.md; courses/world-history-ii/u01-4/reading-8.md
+ ---
+diff --git a/courses/world-history-ii/u01-4/reading-8.md b/courses/world-history-ii/u01-4/reading-8.md
+index 510b2e216c..b9c321d428 100644
+--- a/courses/world-history-ii/u01-4/reading-8.md
++++ b/courses/world-history-ii/u01-4/reading-8.md
+@@ -5,7 +5,7 @@ unit: 1.4
+ version: draft
+ credit: ours
+ ---
+-# Teacher reading for E8
++# E8 · Read-aloud script
+ 
+ [Watson Denis, 8 juillet 1825, bicentenaire](https://www.haitirevolution.org/haiti/histoire/8-juillet-1825-8-juillet-2025-rememoration-du-bicentenaire-de-l-acceptation-de-l-ordonnance-de-charles-x-par-le-gouvernement-de-jean-pierre-boyer-prof-watson-denis/7), July 8, 2025. Prepare an authorized offline copy of section 1. Read from “Article premier” through “néo-colonialisme[2]” before the paragraph beginning “Contrairement”. Use the original directly. Give this oral rendering in short units.
+ 
+diff --git a/courses/world-history-ii/u01-5/reading-11.md b/courses/world-history-ii/u01-5/reading-11.md
+index 4489ed2d2a..f6ca0cf62a 100644
+--- a/courses/world-history-ii/u01-5/reading-11.md
++++ b/courses/world-history-ii/u01-5/reading-11.md
+@@ -5,7 +5,7 @@ unit: 1.5
+ version: draft
+ credit: ours
+ ---
+-# Teacher reading for E11
++# E11 · Read-aloud script
+ 
+ Read the entire [Misión](https://ecuarunari.net/quienes-somos/) directly from ECUARUNARI’s Quiénes Somos page or an authorized offline copy. Pause for the following oral rendering.
+ 
+diff --git a/courses/world-history-ii/u01-5/reading-14.md b/courses/world-history-ii/u01-5/reading-14.md
+index 5274cf37a6..7479c6917b 100644
+--- a/courses/world-history-ii/u01-5/reading-14.md
++++ b/courses/world-history-ii/u01-5/reading-14.md
+@@ -5,7 +5,7 @@ unit: 1.5
+ version: draft
+ credit: ours
+ ---
+-# P3 · Teacher reading
++# P3 · Read-aloud script
+ 
+ [World History Volume 2, section 9.1](https://openstax.org/books/world-history-volume-2/pages/9-1-the-second-industrial-revolution), Kordas, Lynch, Nelson and Tatlock, 2022. © Rice University. Unchanged extracts under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), separate from the original exercises.
+ 
+warning: in the working copy of 'courses/world-history-ii/u01-5/reading-11.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/world-history-ii/u01-5/reading-14.md', LF will be replaced by CRLF the next time Git touches it

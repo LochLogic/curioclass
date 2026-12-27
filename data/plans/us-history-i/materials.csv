@@ -86,18 +86,23 @@ unit 2 notebook and pencil,20,20 21 22 23 24 25 26 27 28 29 30 31 32 34,folder,s
 question board,20,20 21 22 23 24 25 27 28 29 30 31 32,wall,room,Co-write and revise questions. Cover before the check.
 unit 2 record,20,20 21 22 23 24 25 26 27 28 29 30 31 32 33 34,private file,room,"Separate readiness, ticket and assessment records."
 branches diagram,20,20 22 31,folder,student,Keep the completed diagram for day 22. Save a blank notebook copy or the blank class master for day 31.
-sources 20,20,20,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 21,21,21,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 22,22,22 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 23,23,23 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 24,24,24 25 32,folder,student,Use printed text if offline. Return the table with the day 24 ticket for day 25. Keep only raw records for later citation.
-sources 25,25,25,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 26,26,26,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 27,27,27,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 20,20,20 34,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 21,21,21 34,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 22,22,22 32 34,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 23,23,23 32 34,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 24,24,24 25 32 34,folder,student,Use printed text if offline. Return the table with the day 24 ticket for day 25. Keep only raw records for later citation.
+sources 25,25,25 34,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 26,26,26 34,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 27,27,27 28,folder,student,Use printed text if offline. Keep only raw records for later citation.
 sources 28,28,28 32,folder,student,Choose one pair.
-sources 29,29,29 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 30,30,30 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 31,31,31 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 29,29,29 30 32 34,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 30,30,30 31 32 34,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 31,31,31 32 34,folder,student,Use printed text if offline. Keep only raw records for later citation.
 unit 2 half slips,20,20 21 22 23 24 25 26 27 28 29 30 31 32,covered stack,student,Fresh daily. Use lined response paper on day 32. Return privately next day.
 day 33 booklet and clean insert,33,33 34,private file,student,Print prompts only on student page with blank response space and one clean route.
-folded response and readiness,34,34,folder,student,Give one branch. Keep readiness hidden until final ten minutes.
+folded response and readiness,34,34,folder,student,Write on loose notebook paper with one assigned case. Keep readiness.md separate.
+source notes,28,28 32,folder,student,Reverse of the chosen pair.
+retry slips,29,29 30,folder,student,Two blank scraps per writer. Name and fold Court and Order separately.
+blank covers,29,29 32,folder,student,"Hide records or earlier writing, including the day 28 reverse."
+clean class copy,32,32,teacher file,room,One unmarked set of the cited records to supply obscured lines.
+correction masters,34,34,teacher file,room,"Display the rows from response.md. Cut assigned cases in stacks from response.md and cases-1.md, cases-2.md, cases-3.md, cases-4.md and cases-5.md. Issue only one per student."

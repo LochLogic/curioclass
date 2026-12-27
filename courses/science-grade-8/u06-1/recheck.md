@@ -6,7 +6,7 @@ version: draft
 credit: ours
 teacher_note: Cover later lines. Return all five results separately.
 ---
-# Five private marks
+# Five evidence checks
 
 Invented for practice.
 

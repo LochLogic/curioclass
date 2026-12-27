@@ -24,4 +24,4 @@ Start with four counters. Three visits would reach a blank after the two birds. 
 
 **Knock.** The program stamps three times before waving once. Mark the repeat or its count. Two passes would match.
 
-**Bus.** Accept a label or sketch for the bus route name. Pine alone gives the displayed word. The value stays the same across the stop. Mark each part independently.
+**Bus.** Accept a label or sketch for the bus route name or what the sign says. Pine alone gives the displayed word. The value stays the same across the stop. Mark each part independently.

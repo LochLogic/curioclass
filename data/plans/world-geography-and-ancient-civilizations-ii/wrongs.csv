@@ -10,8 +10,8 @@ s01-X4,Trees prove people left to plant forests.,,,J,Contrast with urban concent
 s01-X4,Departures cannot affect land use.,,,N,Contrast with urban concentration with internal and international moves.
 s01-X5,A grid proves one king ran every city.,,,K,Contrast with specific feature and connected inference.
 s01-X5,They cooperated. No clue needed.,,,M,Contrast with specific feature and connected inference.
-s01-X6,Use the publication year as the ancient date.,,,F,Contrast with no agreed reading.
-s01-X6,The weight alone gives both answers.,,,S,Contrast with no agreed reading.
+s01-X6,Use the publication year as the ancient date.,,,F,Compare a publication date with a dated layer.
+s01-X6,The weight alone gives both answers.,,,S,Look for a separate clue for each estimate.
 s01-X7,The excavator made it.,,,O,Contrast with maker of impression with clue.
 s01-X7,Finding it here proves it was pressed here.,,,E,Contrast with maker of impression with clue.
 s01-X8,Discovery proves local production.,,,E,Contrast with origin supported beyond record.
@@ -24,9 +24,9 @@ s01-E1,The plain is a country.,,,B,Contrast with regional outlines.
 s01-E1,The gap looks short so it must be 10 km.,,,T,Contrast with regional outlines.
 s01-E1,Label the western shore as the Ganges outlet.,,,H,Contrast with regional outlines.
 s01-E2,Karachi is the capital.,,,B,Contrast with categories.
-s01-E2,"Kathmandu lies at 85° N, 28° E.",,,A,Contrast with categories.
-s01-E2,Ignore the bar and call the gap 100 km.,,,T,Contrast with categories.
-s01-E2,Both places are places.,,,M,Contrast with categories.
+s01-E2,"Kathmandu lies at 85° N, 28° E.",,,A,Contrast with coordinates.
+s01-E2,Ignore the bar and call the gap 100 km.,,,T,Contrast with distance measured on the scale bar.
+s01-E2,Both places are places.,,,M,Contrast with an added map fact.
 s01-E3,Climate makes everyone farm.,,,C,"Contrast with plain factors linked to settlement, capacity and economy."
 s01-E3,Both have abundant rainfall everywhere.,,,I,"Contrast with plain factors linked to settlement, capacity and economy."
 s01-E4,All growth comes from arrivals.,,,D,Contrast with worldwide redistribution.
@@ -192,7 +192,7 @@ s02-P18-2,The claim proves universal protection.,,,E,Unscored. Accept an equival
 s02-P18-3,The order shows that they always obeyed.,,,E,Unscored. Accept an equivalent supported connection.
 s02-P18-4,The ruler’s purpose makes the order useless.,,,L,Unscored. Accept an equivalent supported connection.
 s02-P19-2,Both prove journeys.,,,F,Unscored. Accept an equivalent supported connection.
-s02-P19-3,Draw a verified route to every region.,,,F,Unscored. Accept an equivalent supported connection.
+s02-P19-3,Draw a verified route to every region.,,,F,Place one square. The account gives a destination and no route.
 s02-P19-4,Every marked place converted.,,,M,Unscored. Accept an equivalent supported connection.
 s02-P20-2,Every visitor converted everyone.,,,M,Unscored. Accept an equivalent supported connection.
 s02-P20-3,One creator made everything at once.,,,R,Unscored. Accept an equivalent supported connection.
@@ -227,12 +227,12 @@ s02-X17,He favored nonviolence but warned forest communities he could still puni
 s02-P19-6,The entire route is proved.,,,F,Evidence of one stop does not independently establish the whole journey.
 s02-P21-6,Aryabhata invented all three in 499 CE.,,,H,Separate the dated text from the longer histories of notation and medical collections.
 s02-P22-2,Aryabhata did all three as part of astronomy.,,,H,"Separate notation, sky motion and medical collections by field."
-s03-X26,The dotted desert drains into the sea.,,,J,Compare with pacific locator.
+s03-X26,The dotted desert drains into the sea.,,,J,"Follow the winding river line, not the shaded area."
 s03-X27,Seoul is a country.,,,B,Compare with three political categories.
-s03-X27,"Busan is at 129° N, 35° E.",,,A,Compare with three political categories.
-s03-X28,Good soil automatically puts one king in charge.,,,S,Compare with benefit and risk.
-s03-X29,Japanese places all have the same jobs.,,,R,Compare with both locations with terrain and climate.
-s03-X29,Latitude fixes the exact number of residents.,,,C,Compare with both locations with terrain and climate.
+s03-X27,"Busan is at 129° N, 35° E.",,,A,Track latitude and longitude separately to their numbered edges.
+s03-X28,Good soil automatically puts one king in charge.,,,S,Name a decision people make between extra grain and organized work.
+s03-X29,Japanese places all have the same jobs.,,,R,Compare the work a harbor supports with the work a forest supports.
+s03-X29,Latitude fixes the exact number of residents.,,,C,Change a decision while the land stays fixed.
 s03-X30,Everyone in town made royal bronzes.,,,Q,Compare with organization from use.
 s03-X31,The town succeeded.,,,G,Compare with royal concern linked to proposals.
 s03-X31,Court records can tell us nothing.,,,N,Compare with royal concern linked to proposals.

@@ -4,7 +4,7 @@ course: science-grade-8
 unit: 6.5
 version: draft
 credit: ours
-teacher_note: Reveal young only after prediction.
+teacher_note: Give out only after every prediction is written.
 ---
 # Calls in two colonies
 

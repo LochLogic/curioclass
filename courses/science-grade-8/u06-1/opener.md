@@ -17,7 +17,7 @@ Build the question board from observations. An action can be influenced by inher
 
 ## Materials
 
-Bring pencils, notebooks, folders, a board and paper for private responses. Prepare these records. Penguin grid, Five private marks, Two time strips, Bills and calls, Nest and flower record, Readiness follow-up. Enlarge outlines or give a raised tracing. Read captions aloud. Give a quiet writing turn to anyone who passes in discussion.
+Bring pencils, notebooks, folders, a board and paper for private responses. Prepare these records. Penguin grid, Five evidence checks, Two time strips, Bills and calls, Nest and flower record, Readiness follow-up. Enlarge outlines or give a raised tracing. Read captions aloud. Give a quiet writing turn to anyone who passes in discussion.
 
 ## Keep the evidence private
 

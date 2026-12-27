@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+One line changed: the printed key of X124. It scores pollen on both stigmas, and sperm reaching and joining the egg only in B. Combining both parents' information is no longer scored, because the question does not ask for it. The key now asks only what the prompt asks, matches items.csv and the slip, and the wrong answer (M) still fails it. The two parental contributions are still tested by X125 and practiced in P124-2. The merge joined this line with the naming of error M.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:science-grade-8:5.4": {"docs/courses/science-grade-8/u05-4.md": "dd1f0ad33efd4431", "courses/science-grade-8/u05-4/boundary-122.md": "03e828c02cc8a42a", "courses/science-grade-8/u05-4/exit-124.md": "4598c3a41013ef9c", "courses/science-grade-8/u05-4/flower-123.md": "ff5bde4997bdf66e", "courses/science-grade-8/u05-4/last-122.md": "8fd13adc9fb41cce", "courses/science-grade-8/u05-4/leaf-125.md": "4ff0d1c9a45518b2", "courses/science-grade-8/u05-4/models-123.md": "0cc4a5c82501eee4", "courses/science-grade-8/u05-4/opener.md": "324424b1faa89fae", "courses/science-grade-8/u05-4/repair-122.md": "7ab27555e07c493a", "courses/science-grade-8/u05-4/routes-126.md": "39fad69d35b288a0", "courses/science-grade-8/u05-4/runner-125.md": "acc14ae2628cdc91", "courses/science-grade-8/u05-4/sequence-122.md": "4adf9278b4b2861d", "courses/science-grade-8/u05-4/visitor-124.md": "9deb9267db30436b"}} -->
