@@ -821,8 +821,8 @@ science-grade-8,u06-3,142,term,complexity: here the number of connected sections
 science-grade-8,u06-3,144,term,trait frequency: the share of a population with a trait,day 144,written,yes
 science-grade-8,u06-3,140,term,evolutionary relationship: how lines are connected by descent,days 140 to 142,written,no
 science-grade-8,u06-3,140,case,"steering fin and limb, digging paddle and climbing pad","day 140, invented for practice",written,
-science-grade-8,u06-3,141,case,"back plate seams, arches and a solid block","day 141, invented for practice",written,
-science-grade-8,u06-3,142,case,"northern, coastal and inland edges through two intervals","day 142, invented for practice",written,
+science-grade-8,u06-3,141,case,"back plate seams, arches and a solid block","day 141, invented for practice. Only the plates are invented on Back plates. The animal pairs are separate records.",written,
+science-grade-8,u06-3,142,case,"northern, coastal and inland edges through two intervals","day 142, invented for practice. Only the edge chart uses shared dates. The organizer uses each real fossil age.",written,
 science-grade-8,u06-3,141,investigation,test surface groupings by revealing connections on the underside,"day 141, invented for practice",written,
 science-grade-8,u06-3,141,model,two branching histories consistent with the same fossil dates,days 141 and 142,written,
 science-grade-8,u06-3,144,case,unseen plain and split crest repair with different supports,"day 144, invented for practice",written,
@@ -1040,7 +1040,7 @@ science-grade-8,u06-2,137,case,wind carrying pollen between flowers to a receivi
 science-grade-8,u06-2,137,model,retained day 124 flower drawing and argument,"review of science-grade-8 u05-4 day 124, annotated Flower views and argument reopened on days 136 and 137, close both before revision",written,
 science-grade-8,u06-3,140,skill,trace attachments across different functions to infer a possible inherited pattern,steering surfaces and penguin shoulder,written,
 science-grade-8,u06-3,140,case,"Flint, Moss and Slate ear covers","invented for practice, exit only",written,
-science-grade-8,u06-3,140,model,shoulder attachments joined to scaled fossil ranges,review of science-grade-8 u06-2 day 139,written,
+science-grade-8,u06-3,140,model,shoulder attachments joined to scaled fossil ranges,"review of science-grade-8 u06-2 day 139. Source 132A discovery strip used on days 140, 142 and 144. Keep model measurements separate.",written,
 science-grade-8,u06-3,141,skill,test a proposed grouping against intact contacts and mark wear unknown,back plate undersides,written,
 science-grade-8,u06-3,141,case,glider chest straps with recovered center,"invented for practice, exit only",written,
 science-grade-8,u06-3,142,skill,distinguish persistence of lineages from change in their features,compare aligned dates in three rows,written,
@@ -1063,3 +1063,6 @@ science-grade-8,u06-4,150,model,class selection chain linked to generation axes 
 science-grade-8,u06-4,150,investigation,separate predator visibility and food placement comparisons,"invented for practice, four independent runs",written,
 science-grade-8,u06-4,150,skill,explain opposite changes using inherited differences and unequal survival under changed conditions,private plant analysis with feedback before scoring,written,
 science-grade-8,u06-4,150,case,warm and cold pond tadpole shares,"invented for practice, exit only",written,
+science-grade-8,u06-3,141,case,"horse front feet, whale jaws and horseshoe crab shields in fossil and living pairs","sources 141A to 141F, real records on Back plates after the invented underside prediction",written,
+science-grade-8,u06-3,142,investigation,"compare three fossil and living pairs by age, place, shared part, difference and evidence limit",review of science-grade-8 u06-3 day 141. Three lines uses real records from sources 141A to 141F separately from the invented edges.,written,
+science-grade-8,u06-3,144,model,two proposed penguin histories at the same dates tested against an unmarked discovery strip,review of science-grade-8 u06-3 day 142. Compare with the saved model only after every jot. Source 132A.,written,
