@@ -1,0 +1,47 @@
+STATUS: FAIL  
+Line: days math-grade-5 143-145
+
+I read all three days in order, including the teacher, student, home, shorter and combined paths, and traced their questions, materials, repairs and assessment returns. The ordinary classroom sequences teach their intended goals and provide substantive board checks. Two hard faults affect students owing Shape links on day 143. The makeup instructions can expose a withheld question before the independent diagram, and the shorter schedule places the entire independent pattern task before its guided check. Days 144 and 145 have no separate FIRM findings.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `courses/math-grade-5/u10-3/d143.md:25,51,55,57` and `d144.md:90` | FIRM | handoff | `u10-3.md:95` requires E141 with W and E142 to be withheld until late H1Q is collected. Day 143 line 51 instead gives a student owing both a diagram and an exit the exit before class, ahead of the diagram. The combined instructions repeat that order. E142 explicitly asks for the parallelogram inclusion arrow that the independent hierarchy must contain. The blanket makeup direction contradicts the protected collection order. | Give H1Q first, with its 12 + 8 minutes intact. For a student also owing E142, give that exit privately for five additional supervised minutes after collecting H1Q and before any feedback. Then give the existing 4 + 5 + 5 minutes of return and repair. This requires 19 minutes after collection for that student. Apply the same exception to the combined schedule and the generic missed-slip direction. |
+| `courses/math-grade-5/u10-3/d143.md:53,89` | FIRM | engine | The shorter schedule assigns all 20 solo minutes to late H1Q. It therefore moves the four-minute Growing rows sketch and three-minute independent extension and explanation before class. That student completes the entire 4 + 3 = 7 minutes of independent pattern work before Teach and the eight-minute or shortened five-minute Together check. This breaks I2 in `ENGINES.md:53,57-63` on the path where the check is supposed to precede independent work. Keeping the later board check does not establish readiness for work already completed. | For late H1Q students who must finish the pattern work before class, precede it with the short five-minute model and five-minute guided board check, including the response and retry. Then give the seven independent minutes. State the 5 + 5 + 7 = 17 supervised minutes explicitly. On the ordinary path likewise put a guided check before any independent advance sketch, or make that sketch teacher-guided preparation. Preserve the twenty-minute diagram window and the full class board check. |
+| `courses/math-grade-5/u10-3/d144.md:25,31,88` and `d145.md:98` | SOFT | handoff | Green and Gold and Reading strips are the actual answer sheets. The receiving directions use them again, but `materials.csv:434,437` lists only their original administration days. The handback rows and day prose already provide the returns. | Add the receiving days to the two materials rows as specified below. |
+| `courses/math-grade-5/u10-3/d145.md:26,32,48` | SOFT | handoff | `handbacks.csv:169` and the section's opening routine say to return E144 privately at the opening. The marked slip is in the folder then, but the day tells students to leave it until the gap comparison. A teacher could interpret the two directions differently. The ten-minute repair still exists. | Say that the marked slip is returned in the closed folder at the opening and is opened only during the first twenty seconds of the gap comparison. Preserve the three-minute M1 revision and two-minute multiplication retrieval. |
+
+Counts: 2 FIRM, 2 SOFT
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 143 | 2 | 0 |
+| 144 | 0 | 1 |
+| 145 | 0 | 1 |
+
+Data fixes for the lead:
+
+- `data/plans/math-grade-5/materials.csv:434`, Green and Gold, change `used_days` from `143` to `143 144`.
+- `data/plans/math-grade-5/materials.csv:437`, Reading strips, change `used_days` from `145` to `145 146`.
+
+For the layer above: none. The two makeup faults can be repaired without changing the assessment goals, required evidence or unit allocations.
+
+Checked / not checked:
+
+- **Day 143.** Retrieval is at line 31. Lines 35-43 teach starts, matching positions, corresponding additions and differences. Lines 41-43 require every board and give a realignment response. Lines 47-49 identify the previous exit group and the independent work. Lines 65-67 collect and sort E143. Line 99 routes the evidence to day 144.
+- **Day 144.** Retrieval and the returned table are at line 31. Lines 35-43 teach transfers, corresponding growth and changing gaps, with a board scan and a retry. Lines 47-51 provide independent explanation, H1Q revision and fresh H1T. Lines 61-65 collect the exit and separate the F repair. Line 106 sends the results forward.
+- **Day 145.** Lines 30-32 maintain multiplication without a countdown. Lines 36-44 teach pairing, axis labels, fractional locations and equal scales, then check every board. Lines 48-56 separate gap work, tens repair, triangle makeup and plotting. Lines 66-68 collect the exit and budget the feedback. Line 98 names the receiving work.
+- **E143, `s10-X143`.** Day 143 lines 35-43 teach both starts, aligned rows and subtraction of the smaller count from the larger. Lines 47-49 contrast equal additions. Checked the practice prompts, Growing rows, teacher explanations and Green and Gold. The new starts, jumps and changing difference column are reserved. No copyable answer found.
+- **H1Ta, `s10-H1Ta`.** Day 142 lines 36-44 teach inclusive side categories and separate angle classifications. Day 143 line 47 repairs lost membership. Checked Triangle groups, the earlier triangle cases, returned work and day 144 lines 49-51. The three assessment descriptions are fresh and the hierarchy is blank.
+- **H1Tb, `s10-H1Tb`.** Day 140 line 35 teaches inheritance through category inclusion. Day 142 line 36 establishes the relevant triangle inclusion. Checked the printed hierarchy prompt, prior examples, supports and day 144's collection sequence. Students must supply the inherited property and its source. No supplied inheritance sentence answers the question.
+- **E144, `s10-X144`.** Day 143 line 43 teaches comparison of successive differences. Day 144 lines 37, 43 and 47 connect what changes in each list to the resulting relationship. Checked the transfer examples, growing groups, partner work and both exit prompts on the combined path. The two decreasing lists and disputed lead are fresh.
+- **E145, `s10-X145` (a).** Day 137 lines 35-49 establish fractional plotting and scale. Day 145 lines 36-44 and 50-56 establish corresponding positions, axis assignment and regular spacing. Checked Practice squares, notebook rows, the model, partner prompts and Reading strips. The opposite reading directions are reserved and the grid is unmarked.
+- **E145, `s10-X145` (b).** Day 143 line 43 and day 144 line 43 teach explaining a multiplier from starts and changes. Day 145 lines 44 and 62 provide further comparison practice. The strips do not print the relationship or explanation. The key accepts other justified relationships covering all three pairs.
+- **Saved work.** H1Q revisits the inclusion and counterexample teaching in days 139-141. M1 revisits the place-value algorithm taught earlier, including day 63 lines 55-61. The ordinary revision paths retain original work and written cues. The late H1Q exception is identified above.
+- **Timing.** Ordinary part totals are 7 + 10 + 8 + 23 + 7 + 5 = 60, 5 + 10 + 8 + 27 + 6 + 4 = 60, and 5 + 10 + 8 + 24 + 7 + 6 = 60. Separate shorter totals are 5 + 5 + 5 + 5 + 20 + 5 = 45, 5 + 5 + 4 + 27 + 4 = 45, and 5 + 5 + 5 + 24 + 6 = 45. Fifteen simultaneous pairs allow two one-minute turns in two elapsed minutes. Exit distribution and collection consume one minute per exit, leaving four, three and five minutes respectively. Sorting costs 30 × 18 seconds = 9 minutes per set. Day 145's additional feedback costs 30 × 3 = 90 minutes. Home totals are 35, 40 and 35 minutes.
+- **Reading and access.** Used `lesson.words()` on the student text, prompts and associated pieces, accounting for directions read aloud and alternative paths. Student-page totals are 169, 134 and 156 words. I found no demonstrated breach of the 350-word independent reading limit. The paper alternatives, written responses, enlarged materials and student-directed plotting are available. No hazardous activity or required personal disclosure found.
+- **Mechanical checks.** Both verbose shape reports had no findings for these days. The filtered `lesson.py check` stopped because no writable temporary directory was available. `frame.py check math-grade-5` returned zero failures. The in-memory day and piece checks returned no failures, with notes about unwritten receiving days.
+- **Limits.** Days 146-149 were not present as day files. I checked their planned handoffs in `u10-4.md` and the ledgers. Rendered print fit, actual classroom timing and a full blind key read remain unverified. No files changed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:math-grade-5:143": {"courses/math-grade-5/u10-3/d143.md": "0539c12778b84008"}, "day:math-grade-5:144": {"courses/math-grade-5/u10-3/d144.md": "53167f69a40f9b72"}, "day:math-grade-5:145": {"courses/math-grade-5/u10-3/d145.md": "c588c461cb2b372f"}} -->

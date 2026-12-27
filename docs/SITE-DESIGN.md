@@ -20,6 +20,9 @@ Words on this page follow [GLOSSARY.md](GLOSSARY.md); where they differ, the glo
 on 2026-11-12 (Desk card 112, `q-course-level-names`): a **unit** is the long run of days on a block of standards, a
 **section** is the short package inside it, and the year's order is the **scope and sequence**. URL slugs may lag.
 
+**A full refresh is planned** (Lemay, 2026-12-26; L316 in `data/plans/later.csv`): everything on this page may be
+reconsidered then. Until it happens, this design stands.
+
 ## What changed
 
 Curio Class began as a library of tools. It is now a set of full courses, and tools are one ingredient of a lesson

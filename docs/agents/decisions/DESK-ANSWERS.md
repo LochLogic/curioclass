@@ -3051,3 +3051,35 @@ Lemay: "yes, try the new combined version on the next four sections. then check 
 - **The path.** Codex writes. The same agent checks its days for the common faults, then shows its work (`docs/pipeline/shared/curriculum/lane-reads/SELF.md`). A new agent reads and fixes what it found. Another new agent confirms, with two fix rounds at most. Claude does the final read, makes the small fixes and sends large ones back.
 - **The switch.** `combined.txt` beside the lane worktrees: `trial 4` now, `all` for every lane.
 - **Pass marks, set before the trial.** (1) The first fresh Codex read finds at most 1.0 serious fault a day of lessons; 15 sections read on December 26 averaged 1.4 (85 faults in 62 days). (2) Claude's final read finds fewer than 6 a section, the count for US History 1.3. (3) At least three of the four are clear, or down to one fault, after two fix rounds. (4) The Codex pool used for each day of lessons does not rise much. It rolls out when 1 and 2 hold and 3 and 4 are no worse than before.
+
+## 2026-12-26, one size test on statistics
+
+Lemay asked for a one-time test of how large a lane's jobs can be, on the statistics sections and days. The lesson job stopped at the ledger gate: 12 ideas it builds on are planned only in Algebra I, Algebra II, Geometry and math grade 6. Asked whether to skip that rule once for the test, Lemay: "Yes, we can do the other half of the test".
+
+- **What it covers.** Statistics days 1 to 17, once. The gate itself is unchanged and stays closed for every other day and course.
+- **Where the lessons go.** They stay on `lane/statistics` and are not merged or published. Before any of them are used, they are checked against the earlier courses' written lessons.
+
+## 2026-12-26, a novel is held by minutes, not by the page cap
+
+Lead's reading of two rules already in force, after a lane failed ELA grade 7 section 1.5 six times by counting the novella inside the 400-word page cap.
+
+- **The page cap** (LESSON-DAY.md) covers the page, sheets, slips and questions one student reads alone.
+- **A novel or other long class text** is held by "Reading fits the minutes" in the course's DEFAULTS.md, about 120 words a minute, inside the day's own parts.
+- Neither limit changes. A day whose reading does not fit its minutes still fails.
+
+## 2026-12-26: The combined path trial missed its marks and stays off (the lead, by the pass marks Lemay approved)
+
+The trial gave each writing job two self-check passes, had the first fresh reader fix what it found, and allowed two fix
+rounds before the final read. The first four sections are read: library 3 section 4.1, World History I 5.1 and 5.2, and
+math 5 section 10.1 (16 days).
+
+| Mark, fixed beforehand | Result | Met |
+|---|---|---|
+| First fresh read: at most 1.0 serious fault a day | 25 in 16 days, 1.6 (1.4 before the trial) | No |
+| Final read finds fewer than 6 a section | 8, 8, 9 and 5, average 7.5 (6.2 before, over 17 sections) | No |
+| At least 3 of 4 down to one fault after two fix rounds | 1 of 4 for certain; math had 1 or 2 left, by reader | No |
+| Codex tokens per day of lessons about the same | Writing took about 2.3 million a day; jobs of 12 days or fewer took 1.5 to 2.0 | No |
+
+**Decision:** the regular path stays: up to five fix rounds, each checked by a new reader. Two sections already in their
+trial fix rounds finish that way; the two not yet started go back to the regular path. Four sections are a small sample,
+and the trial sections had fewer fix rounds before the final read, so this shows no gain, not proof of harm.
