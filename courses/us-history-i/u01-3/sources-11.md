@@ -35,4 +35,4 @@ A grievance is a complaint.
 
 “these United Colonies are, and of Right ought to be Free and Independent States”
 
-Mark the claim. In your notebook connect one grievance to that claim through a principle. What does a pattern of injury add to the case?
+Mark the claim. In your notebook connect the trade grievance to that claim through a principle. What does a pattern of injury add to the case?
