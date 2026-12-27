@@ -21,7 +21,7 @@ Mix five teams of four and two of five without sorting by background. Seat them 
 
 Model with the puddle team. Listen, say back, ask a question, add your idea. Keep the morning rehearsal separate from the private noon report. Compare makers and purposes. A later account may borrow a detail. Agreement alone cannot prove a second witness. Hide the cycle and all models for checks. Withdraw the team card after the first lesson. Bring it back only for pair work on credits and gallery practice. Reveal the list model again only for final verification.
 
-Give each child 45 seconds to report. All listeners privately capture one other speaker's detail. Give each table 45 seconds to show private matches together. Allow 75 seconds total to move. Finish missed work at a supervised table before feedback or reuse, with the original time and supports. For a missed meeting allow at least five minutes with peers bringing unheard findings. Keep records private until all are heard.
+On day 23 visit all seven teams in 21 minutes. At each table allow 100 seconds for reports, 25 seconds per speaker in teams of four or 20 in teams of five. All listeners privately capture one other speaker's detail. Give the table 50 seconds to finish and show private matches together. Allow 30 seconds to finish recording both scores, collect responses and move. Finish missed work at a supervised table before feedback or reuse, with the original time and supports. For a missed meeting allow at least five minutes with peers bringing unheard findings. Keep records private until all are heard.
 
 ## Where to help
 
