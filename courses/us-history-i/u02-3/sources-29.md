@@ -15,7 +15,7 @@ credit: ours
 
 **Finance.** Hamilton proposed paying national obligations and assuming state debts to strengthen credit. Opponents disputed whether the Constitution permitted a national bank. Federalists read national powers broadly. Democratic-Republicans feared concentrated financial authority.
 
-**Enforcement.** Congress taxed distilled spirits. Some western farmers resisted a burden on their trade. Washington called out militia in 1794 to uphold federal law.
+**Enforcement.** Congress taxed distilled spirits. Some western farmers resisted a burden on their trade. In 1794 armed groups attacked tax collectors. Washington called out militia to uphold federal law.
 
 Curio Class summaries from The American Yawp and Miller Center presidential histories.
 

@@ -37,13 +37,13 @@ Before filing slips, give any unresolved T priority over every other gap, even w
 | Group | Printed case number, error letter if any, and gap |
 |---|---|
 | 1 | **20** Choice and approval of the Articles. **5** (A) Limits, achievement or replacement. **1** (B) Pressure for reform. **21** Convention setting and aim. **7** (K) Delegate roles. **22** Representation. **23** Executive selection. **6** (D) Vote totals. **8** (L) Ratification threshold, recommendations or amendments. |
-| 2 | **2** (T) Authority and equal rights. **9** (C) Three-fifths counting. **24** Slavery protections. **10** (J) Treaty enforcement. **28** National gain and human cost. |
-| 3 | **12** (N) Media order. **13** (R) Two mechanisms or coexistence. **11** (M) Access. **14** (E) Verification. **3** (G) Shared origin. **25** Both source analyses or comparison of voices. **15** (F) Limits on inferring reception. |
-| 4 | **29** Washington’s finance or enforcement. **26** Neutrality or Jay Treaty effects. **4** (P) Avoiding war as diplomacy. **27** Adams’s crisis policy or domestic measures. **17** (I) Jefferson’s policies and federal reach. **19** (S) Consent. **18** (Q) Party formation and disagreements. **16** (H) Presidential transfer. |
+| 2 | **2** (T) Authority and equal rights. **9** (C) Three-fifths counting. **24** Slavery protections. **10** (J) Treaty enforcement. **28** National gain and human cost, or an unanswered objection in the day 32 argument. |
+| 3 | **12** (N) Media order. **13** (R) Two mechanisms or coexistence. **11** (M) Access. **14** (E) Verification. **3** (G) Shared origin. **25** Both source analyses, comparison of voices or a missing source in the day 32 argument. **15** (F) Limits on inferring reception. |
+| 4 | **29** Washington’s finance or enforcement. **26** Neutrality or Jay Treaty effects. **4** (P) Avoiding war as diplomacy. **27** Adams’s crisis policy, domestic measures or the power disputed on ticket 30. **17** (I) Jefferson’s policies and federal reach. **19** (S) Consent. **18** (Q) Party formation and disagreements. **16** (H) Presidential transfer. |
 
 O belongs only to the day 25 discussion. For day 34 use only the assigned case. Cases 1 through 4 use the same item suffix. For cases 5 through 29 add six to the case number for the suffix. Accept equivalent reasoning supported by the case.
 
-**s02-P34-1.** The session increased support because the request already existed.
+**s02-P34-1.** The earlier request shows the effort already existed. The added signatures show the session increased support.
 
 **s02-P34-2.** Even with a new office, outsiders cannot appeal because eligibility is restricted.
 

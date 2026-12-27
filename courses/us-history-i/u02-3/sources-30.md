@@ -19,7 +19,7 @@ Curio Class summaries from Miller Center, National Archives and The American Yaw
 |---|---|---|
 | ______ | ______ | ______ |
 
-**Election record.** After the 1800 election the House broke a tie. Democratic-Republican Thomas Jefferson took office in 1801 as Federalist John Adams departed peacefully.
+**Election record.** In the 1800 election Democratic-Republican Thomas Jefferson and his running mate, Aaron Burr, tied ahead of Adams. The House broke the tie for Jefferson. He took office in 1801 as Federalist John Adams departed peacefully.
 
 **Retirement record.** Washington served without representing a political party. He retired peacefully in 1797, when Federalist John Adams took office.
 
