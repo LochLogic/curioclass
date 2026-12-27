@@ -682,11 +682,10 @@ s15-X77d,I like the color.,,,E,Connect the proposed step to an opening for activ
 s15-E1a,You must join.,,,A,Give Imani a choice to join.
 s15-E1b,Put the game away.,,,x,Supply a workable rhythm role.
 s15-E1c,Never try again.,,,x,Encourage the try by words or gesture.
-s15-E2a,Points only to an unrelated classroom decoration.,,,x,Identify the actual school movement plan by pointing or representation. Accept a revised goal.
-s15-E2b,I only planned to try.,,,B,"Match a specific action to a dated teacher observation, including an earlier try. Resolve differences privately. Leave unseen open. No date recitation required."
-s15-E3a,Only describes the playground game.,,,x,Use the updated record to identify what worked or never started. Accept uneven results.
-s15-E3b,Only names a favorite game.,,,x,Accept an obstacle or no difficulty consistent with the account across both weeks.
-s15-E3c,I missed once so I quit.,,,C,"Fit a possible next attempt to the account, including keeping a helpful change."
+s15-E2b,I only planned to try.,,,B,"An answer drawn, told or signed on day 78 matches a specific action to a dated teacher observation, including an earlier try. A tick on the chart is not enough. Resolve differences privately. Leave unseen open. No date recitation required."
+s15-E3a,Only describes the playground game.,,,x,"An answer drawn, told or signed on day 78, using the chart as notes, identifies what worked or that the plan never started. Accept uneven results."
+s15-E3b,Only names a favorite game.,,,x,"An answer drawn, told or signed on day 78 gives an obstacle or no difficulty, consistent with the account across both weeks."
+s15-E3c,I missed once so I quit.,,,C,"An answer drawn, told or signed on day 78 gives a possible next attempt that fits the account, including keeping a helpful change."
 s15-E4,Only outdoor play counts.,,,D,Any short feasible indoor movement between lessons.
 s15-E5a,No time selected.,,,x,Record either time for context only. Clarify an ambiguous selection privately. No independent score.
 s15-E5b,The crayon is blue.,,,E,Credit the reason alone for connecting either selected time to a chance to move. Accept the time embedded in the explanation.
@@ -712,3 +711,4 @@ s15-P77-5,Points to the musician who left.,,,F,Choose a helper who is present an
 s15-P77-6,Asks the absent musician to wave.,,,F,Make a clear request of an available helper.
 s15-P77-7,Draws someone who left for the day.,,,F,Represent an available helper in the new space.
 s15-P76-10,You did it wrong.,,,x,Encourage the try by words or gesture.
+s15-E2a,Draws only the clapping game.,,,x,"Shows the child's own school movement goal in an answer drawn, told or signed on day 78. Accept a first or revised goal. If the child only points to the chart, ask for the move. Give no credit for the chart itself."
