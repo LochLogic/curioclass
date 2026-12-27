@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-grade-2
+unit: 4.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Cut off the last four tabs before giving out blank mats. Place the tabs in the model table for the repair. Draw small copies of the leaves.
+---
+# One picture for each
+
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 660 456" role="img" aria-label="One picture for each"><g stroke="#15384c" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><text x="178" y="35" font-size="25" font-family="Helvetica" text-anchor="middle" stroke="none" fill="#15384c">Picture graph</text><text x="432" y="35" font-size="25" font-family="Helvetica" text-anchor="middle" stroke="none" fill="#15384c">Color</text><text x="572" y="35" font-size="25" font-family="Helvetica" text-anchor="middle" stroke="none" fill="#15384c">How many</text><rect x="5" y="55" width="84" height="144" rx="4"/><rect x="91" y="55" width="84" height="144" rx="4"/><rect x="177" y="55" width="84" height="144" rx="4"/><rect x="263" y="55" width="84" height="144" rx="4"/><rect x="358" y="55" width="139" height="144" rx="4"/><rect x="502" y="55" width="150" height="144" rx="4"/><rect x="5" y="207" width="84" height="144" rx="4"/><rect x="91" y="207" width="84" height="144" rx="4"/><rect x="177" y="207" width="84" height="144" rx="4"/><rect x="263" y="207" width="84" height="144" rx="4"/><rect x="358" y="207" width="139" height="144" rx="4"/><rect x="502" y="207" width="150" height="144" rx="4"/><rect x="6" y="383" width="158" height="54" rx="4"/><text x="85" y="419" font-size="25" font-family="Helvetica" text-anchor="middle" stroke="none" fill="#15384c">Yellow</text><rect x="168" y="383" width="158" height="54" rx="4"/><text x="247" y="419" font-size="25" font-family="Helvetica" text-anchor="middle" stroke="none" fill="#15384c">2</text><rect x="330" y="383" width="158" height="54" rx="4"/><text x="409" y="419" font-size="25" font-family="Helvetica" text-anchor="middle" stroke="none" fill="#15384c">Red</text><rect x="492" y="383" width="158" height="54" rx="4"/><text x="571" y="419" font-size="25" font-family="Helvetica" text-anchor="middle" stroke="none" fill="#15384c">2</text></g></svg>
