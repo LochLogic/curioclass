@@ -5,7 +5,7 @@ unit: 11.1
 stretch: 11
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Read the first three strips. Use replacements from 251. Remove after 253.
+teacher_note: Cut in stacks for 15 pairs and one display. Read the first three strips. Hold replacements until 251. Reuse sets through 253.
 ---
 # This is a hill
 

@@ -11,6 +11,10 @@ teacher_note: Use the record scale only. Blank means unobserved. Keep private.
 
 Day ____   Group ____
 
+Question turns on 258 and 263. Enter one listener per pair in order. In short periods use only slots 1 and 2.
+
+1 ______  2 ______  3 ______  4 ______  5 ______  6 ______
+
 | Name | Entry | Heard | Place | Job | Order | Help |
 | --- | --- | --- | --- | --- | --- | --- |
 | __________ | | | | | | |

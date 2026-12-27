@@ -505,13 +505,13 @@ sign retry sheet,248,248,private folders,student,Day 248. Fold to hide the botto
 atlas opener,249,249,teacher envelope,room,opener.md. Read before day 249. Adults read all print aloud.,no
 atlas family,249,249,private folders,student,family.md. Send home on day 249.,no
 atlas record,249,249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272,teacher envelope,room,record.md. One per child in the teacher binder. Keep private.,no
-atlas kit,249,249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272,teacher envelope,room,"Thirty pencils, scraps and reused boards. Fold fifteen screens. Adult separates cards. On 254 and 255 give each pair and the teacher one reusable cup, two cloths, one book and a paper mat. Use paper puppet on 255, a folded cover per maker on 268, screen and blank drawing paper for visits, ribbon, spool, square, arch, bell and stripe for 272.",no
+atlas kit,249,249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272,teacher envelope,room,"Thirty pencils, scraps and reused boards. Fold fifteen screens. Adult separates cards. On 254 and 255 give each pair and the teacher one reusable cup, two cloths, one book and a paper mat. Use paper puppet on 255, two covered four-pocket paper strips per maker on 268, screen and blank drawing paper for visits, ribbon, spool, square, arch, bell and stripe for 272.",no
 atlas drawing,260,260 261,private folders,student,Save the unchanged tent drawing for a reader label.,no
 atlas draft,266,266 267 268,private folders,student,Blank paper for the independent page. Return privately and save for rehearsal.,no
 atlas park,249,249 253 256 257 258 263,teacher envelope,pair,park.md. Use 52A without an island or this invented park. Trace from entrance to seat.,no
 atlas bank,249,249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272,teacher envelope,pair,bank.md. Cut apart. Add boat on 250 and the full land and water set on 251. Shuffle. Withhold target names. Keep pictures only during checks.,no
 atlas jobs,250,250 251 253 254 255 256 261 267 268 269 272,teacher envelope,pair,"jobs.md. Read across for Mara, Ben, Aiko and Tomas. Then paper delivery, chair stacker, cup passer and cloth gatherer. Isolate one at a time.",no
-atlas model,250,250 251 253,teacher envelope,room,model.md. Read the first three strips. Use replacements from 251. Remove after 253.,no
+atlas model,250,250 251 253,teacher envelope,pair,model.md. Cut 15 reusable sets and one teacher display in stacks. Use board mats with topic above place and role. Hold replacements until 251. Remove after 253.,no
 atlas frames,249,249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 272,teacher envelope,pair,frames.md. Fold to expose only the current strip. Use opener withdrawal dates. Restore briefly for repair.,no
 atlas groups,253,253 254 255 265,teacher envelope,pair,groups.md. Use top columns as open groups. Cut lower strips loose. Add more on scraps. Retire filled map before 260.,no
 atlas strips,256,256,teacher envelope,pair,strips.md. Separate and mix. Read aloud.,no
@@ -520,7 +520,7 @@ atlas tents,260,260 261,teacher envelope,pair,tents.md. Cut apart. One view per 
 atlas garden,262,262 263 271 272,teacher envelope,pair,"garden.md. Use first space for heading, last two for caption pictures. Turn sheet sideways if useful.",no
 atlas door,264,264,teacher envelope,pair,door.md. Isolate the shop detail from 56F or use this invented view.,no
 atlas self,265,265 266 271,private folders,student,"self.md. Read by row across. Topic first, still need a topic, topic with detail. Mark privately and keep.",no
-atlas witness,268,268,teacher envelope,student,witness.md. One set of four order icons per maker. Mark a separate folded cover to match each page. Keep the record concealed with its page through the listener change. Read and separate loose words.,no
+atlas witness,268,268,teacher envelope,student,witness.md. Two copies per maker. Give maker and witness separate shuffled sets of four action icons and covered rows. Keep both with each page until both tellings end. Read loose words aloud.,no
 atlas view249,249,249,private folders,student,view249.md. Hold for the exit. Read the prompt from the ticket aloud.,no
 atlas view250,250,250,private folders,student,"view250.md. Top space for topic, bottom for fact. Accept drawn labels.",no
 atlas view251,251,251,private folders,student,view251.md. Use top scene first. Cut lower pictures apart for the order signal.,no
@@ -550,4 +550,5 @@ atlas talk271,271,271 272,teacher envelope,room,talk271.md. Keep both rows scree
 atlas view272,272,272,private folders,student,view272.md. Cut apart. Top only for A. Bottom only for B.,no
 atlas details,250,250 253 256 259 262 266,teacher envelope,room,"details.md. Cut apart. Show boat and marks singly on 250. Add pack through dock on 253, wall through stream and tower on 256, sign and trail on 262, cabin on 266. Remove before exits.",no
 atlas roster,249,249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272,teacher envelope,room,roster.md. Use the record scale only. Blank means unobserved. Keep private.,no
-atlas scripts,268,268 269 270 271 272,teacher envelope,room,scripts.md. Teacher only. Read prompts once from the day. Keep this guide behind the screen.,no
+atlas scripts,268,268 269 270 271 272,teacher envelope,room,key-scripts.md. Teacher only. Read prompts once from the day. Keep this guide behind the screen.,no
+atlas helper text map,250,250,teacher envelope,room,"courses/english-language-development-grades-k-to-2/u05-1/map.md. Display the kindergarten helper card for newcomers. Worker in center, place upper left, action lower right.",no
