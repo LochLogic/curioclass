@@ -48,7 +48,7 @@ Miss: The longer path proves which event mattered more.
 
 **s01-X15** military result linked to continuing harm in the other record
 
-A British army surrendered. The destruction of Cayuga and Seneca food supplies could still endanger families. The surrender guaranteed no recovery.
+A British army surrendered. The destruction of Cayuga and Seneca food supplies could still endanger families. The surrender did not guarantee recovery.
 
 Miss: Victory ended Native governments.
 
@@ -84,7 +84,7 @@ Miss: The two descriptions suffice.
 
 **s01-P19-4** Assigned branch only. Correction with a reason.
 
-How did the exemptions change who could afford to travel?
+How did the exemptions change who could afford to travel? Exempt travelers paid no toll, so an open road may not have served everyone equally.
 
 Miss: Ask only the opening year.
 
@@ -102,7 +102,7 @@ Miss: The peace ended Native claims.
 
 **s01-E3** settlement rule, purpose and objection. named interest. chosen Act, purpose and objection. evidence needed. status of one entry
 
-The Crown limited western settlement to contain conflict. Land seekers lost opportunities. Odawa communities could value protection of homelands (inference). Parliament taxed printed material for revenue despite objections to representation. Seek a named nation’s statement on that tax.
+The Crown limited western settlement to contain conflict. Land seekers lost opportunities. Odawa communities could value protection of homelands (inference). Parliament taxed printed material for revenue. Colonists objected because they had no elected members there. Seek a named nation’s statement on that tax.
 
 Miss: All Native nations supported every British act.
 
@@ -132,7 +132,7 @@ Miss: An old document proves everyone was freed.
 
 **s01-E8** three distinct makers and relevant details for the student’s question. origin, authority, structure, context and independent support across the selection
 
-Who could claim political rights? The Connecticut petitioners knew their own exclusion and sought relief in 1779. Congress justified separation by consent in 1776. Penn’s 1701 charter formally gave freemen a choice of assembly. The latter makers could state official principles. These independent records support comparing who claimed authority, but a request, a declaration and a charter cannot confirm enforcement.
+Who could claim political rights? The Connecticut petitioners knew their own exclusion and sought relief in 1779. Congress justified separation by consent in 1776. Penn’s 1701 charter formally gave freemen a choice of assembly. The latter makers could state official principles. These independent records support comparing who claimed authority, but a request, a declaration and a charter cannot confirm enforcement. Accept a related question named for this task.
 
 Miss: Eight copies of the Declaration give eight perspectives.
 
@@ -174,7 +174,7 @@ Miss: A famous expert likes it, so every detail is accurate.
 
 **s01-P16-1** comparative criterion. dated effect. other explanation
 
-For attracting allies I put Saratoga ahead of Yorktown because the alliance followed in 1778. French interests might also explain support.
+For attracting allies I put Saratoga ahead of Yorktown. The alliance followed the 1777 victory in 1778, while the Yorktown map shows a siege in 1781. French interests might also explain support.
 
 Miss: The best-known campaign always mattered most.
 
