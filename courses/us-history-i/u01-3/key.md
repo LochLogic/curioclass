@@ -18,7 +18,7 @@ Miss: Declaring rights made abuse impossible.
 
 **s01-X12** political aim. limitation grounded in the account
 
-It could rally support for separation. The attack on Onondaga shows harm the appeal leaves out. It cannot establish uniform conduct.
+It could rally support for separation. The account names one nation whose own families were attacked. A leaflet that treats several nations as one danger cannot show how each nation acted.
 
 Miss: The appeal describes every nation accurately.
 
