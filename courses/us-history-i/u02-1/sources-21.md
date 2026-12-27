@@ -15,13 +15,13 @@ Public domain. Invented headlines for comparison. “Hall opens today.” “Hal
 
 **Unrest.** Two histories explain the crisis to readers studying the founding. The National Archives draws on Roger Bruns’s 1986 account. The American Yawp is a textbook consulted in 2026.
 
-In 1786 indebted Massachusetts farmers blocked courts that handled claims against them. Interrupted proceedings alarmed people who feared spreading disorder. The crisis continued into 1787.
+In 1786, during Shays’ Rebellion, indebted Massachusetts farmers blocked courts that handled claims against them. Interrupted proceedings alarmed people who feared spreading disorder. The crisis continued into 1787.
 
 Curio Class summaries of the resolution, report and histories.
 
 Pressure ______ led to ______ because ______
 
-**21-NW. Northwest Ordinance, 1787.** The Confederation Congress set rules for territorial officials and residents and a path toward statehood. Article 3 promised good faith toward nations whose homelands lay there.
+**21-NW. Northwest Ordinance, 1787.** The Confederation Congress set up territorial government and a path toward statehood on Native homelands. Article 3 promised good faith and said nations’ land would not be taken without their consent.
 
 The National Park Service history for visitors, consulted in 2026, traces the struggle for land. Compare the promise with US military victory at Fallen Timbers in 1794 and land lost under the 1795 Treaty of Greenville.
 

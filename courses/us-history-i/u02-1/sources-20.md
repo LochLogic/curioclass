@@ -7,7 +7,7 @@ credit: ours
 ---
 # Who holds the power?
 
-**20-ART. Articles of Confederation.** In 1777 the Continental Congress sent the states a wartime plan for joint defense. States wary of distant rule kept authority. Maryland completed state approval in 1781.
+**20-ART. Articles of Confederation.** In 1777 the Continental Congress sent the states a wartime plan for joint defense. States wary of distant rule kept authority. All thirteen states had to approve before the Articles took effect. Maryland was last, in 1781.
 
 II. “Each state retains its sovereignty, freedom and independence” and powers it did not expressly grant Congress. Sovereignty means authority to govern itself.
 
