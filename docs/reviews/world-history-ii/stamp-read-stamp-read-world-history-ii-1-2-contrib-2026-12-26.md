@@ -26,7 +26,7 @@ Contributor read by Claude: the section plan, both days and all seven pieces, re
 
 **Questions.** Every question on both days was worked from the printed sheets and agrees with its key.
 
-**Sources.** Opened again and in agreement: 2A and 2D, 2B, 2G (article 65), 3A, 3B and 3C, 3E, 3G, 3H, 3I, 3K. The address recorded for 2B does open. Browser check needed, since the pages refused this reader: 2C and 2E (Bowe, chapters 1 and 2) and 3F (Ivleva, repository copy). Not opened: 2F, 3D and 3J.
+**Sources.** Opened again and in agreement: 2A and 2D, 2B, 2G (article 65), 3A, 3B and 3C, 3E, 3G, 3H, 3I, 3K. The address recorded for 2B does open. Browser check needed, since the pages refused this reader: 2C and 2E (Bowe, chapters 1 and 2) and 3F (Ivleva, repository copy) and 3J (Parliament, 1832). 3D supports the opposition to James and his removal, but not the word "invited" (SOFT): name a page that does, such as the Parliament page the round 6 report cites. Not opened: 2F.
 
 **For the layer above.** s01.md, daily evidence rows for days 2 and 3, still prints the earlier E2 and E3 prompts. The days test at least as much. The row for day 3 in days.csv still names chapter 8 as a base, which source-map.csv cuts.
 
