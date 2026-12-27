@@ -116,7 +116,10 @@ def build(only, skip):
         name = ref.split('/lane/', 1)[1]
         if (only and name not in only) or name in skip:
             continue
-        paths = git('diff', '--name-only', 'origin/main...' + ref).split()
+        # the tree this lane alone would leave on main: a list from the last shared commit also names files that reached
+        # main another way, and lays another lane's fault to this one
+        tree = git('merge-tree', '--write-tree', 'origin/main', ref, check=False).stdout.split('\n', 1)[0]
+        paths = git('diff', '--name-only', 'origin/main', tree).split()
         if paths:
             lanes[name] = (git('rev-parse', ref), paths)
     if not lanes:
