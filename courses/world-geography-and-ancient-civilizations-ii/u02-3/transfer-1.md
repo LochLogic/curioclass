@@ -20,7 +20,7 @@ Fold here. Keep the case inside until independent work.
 
 **Made-up case**
 
-A modern community describes release. The catalog dates the whole religion to the note’s publication.
+A modern Hindu community writes its own account of release from the cycle of rebirth. A catalog dates the whole religion to the year of that account.
 
 Why should the catalog separate the account from the tradition? Give a reason.
 
