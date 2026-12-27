@@ -8,7 +8,7 @@ credit: ours
 
 # Open cups | Individual record
 
-Name __________ Mode __________ Shared observations __________
+Name __________
 
 Carry out the procedure in order. Record each decision and the matched observations.
 
@@ -24,6 +24,8 @@ Write each choice before anyone acts. Use paper throughout if directed. Wear spl
 | ___ | __________ | __________ |
 | ___ | __________ | __________ |
 
-5. Decision __________ Follow the teacher’s school disposal directions promptly. Wipe surfaces, clean goggles and wash hands with soap. On paper record those actions.
+5. Decision __________ Follow the teacher’s school disposal directions promptly. Wash surfaces, clean goggles and wash hands with soap. On paper record those actions.
 
-Completed steps __________  Written advice __________  Day 40 correction __________
+**Teacher marks.** Mode ___ Order ___ Comparison ___ Exception ___ Prompted retry ___ Complete ___ Shared readings ___ Actions seen, by step ___
+
+Written advice __________  Day 40 correction __________
