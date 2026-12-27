@@ -12,15 +12,23 @@ Invented for practice.
 
 **Group panel**
 
-A pair survives through breeding season.
+A pair survives through breeding season. Draw one row for adults and one for young. Fill in only what you know.
 
-First explanation ___
+First explanation
+
+____________________________________________________
+
+____________________________________________________
 
 **Uncover after your try**
 
-The pair has no young. Mark each outcome separately.
+The pair has no young. A second pair also survives and raises three young. Draw both rows for each pair and compare them.
 
-Changed link ___
+Changed link
+
+____________________________________________________
+
+____________________________________________________
 
 **Fold under until independent work**
 

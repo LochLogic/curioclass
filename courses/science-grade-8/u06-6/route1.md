@@ -12,15 +12,23 @@ Invented for practice.
 
 **Group panel**
 
-An older divided lifting pad has two struts. The next bed is empty. A younger plain lifting pad has one bar.
+An older divided lifting pad has two struts. The next bed is empty. A younger plain lifting pad has one bar. Draw the three beds in order and label the supports.
 
-First explanation ___
+First explanation
+
+____________________________________________________
+
+____________________________________________________
 
 **Uncover after your try**
 
 Another divided pad occurs beside the plain one. Sketch a second history that fits.
 
-Changed link ___
+Changed link
+
+____________________________________________________
+
+____________________________________________________
 
 **Fold under until independent work**
 

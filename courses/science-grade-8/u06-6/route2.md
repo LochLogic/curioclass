@@ -12,15 +12,23 @@ Invented for practice.
 
 **Group panel**
 
-Before cold weather, ten animals had inherited short coats and ten had thick coats. Three short and eight thick survived. Each survivor left one similar young.
+Before cold weather, ten animals had inherited short coats and ten had thick coats. Three short and eight thick survived. Each survivor left one similar young. Draw a mark for each adult, then one for each young.
 
-First explanation ___
+First explanation
+
+____________________________________________________
+
+____________________________________________________
 
 **Uncover after your try**
 
 Change one thick survivor to a loss. Trace each type to its young.
 
-Changed link ___
+Changed link
+
+____________________________________________________
+
+____________________________________________________
 
 **Fold under until independent work**
 
