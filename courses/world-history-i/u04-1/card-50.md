@@ -7,4 +7,4 @@ credit: Curio Class. Original tasks and summaries. See the course source registe
 ---
 # E50 · Evidence
 
-Invented case. A Song merchant replaces a sack of coins with paper notes. A talented farmer needs each day’s earnings to support himself and cannot take time off from the fields.
+Invented case. A Song merchant replaces a sack of coins with paper notes before a long trip. A talented farmer needs each day’s earnings to support himself and cannot take time off from the fields.

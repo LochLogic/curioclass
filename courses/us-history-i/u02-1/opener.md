@@ -1,0 +1,18 @@
+---
+piece: opener
+course: us-history-i
+unit: 2.1
+version: draft
+credit: ours
+---
+# Section 2.1 opener
+
+Send the family note on day 20. Return the five day 19 results privately. Revisit items 1, 3, 4 and 2 on days 20, 21, 22 and 24. Model for five minutes, practice for three and retry for two. Above ten misses use the last five opening minutes and first five of Teach. Otherwise use ten minutes of independent work with a group. Move the previous ticket repair into independent work if the opening is full.
+
+Ask how a written constitution grants and limits authority. Compare retained state powers with national taxation. Revisit the reasons for replacement, who gained through compromise and what a treaty requires. Use sources-20 through sources-25 and the branches sheet. Save a blank diagram. Keep raw clauses and conventions for day 32.
+
+Give notice before reading about enslavement. Explain forced transportation and return directly. Never assign roles or bargain over rights. Use both nations’ own accounts of continuing government. On day 25 discuss salmon and justice, read for twelve minutes and allow twelve for the document cartoon. Use the printed accounts if offline.
+
+## Before class
+
+Set out folders, pencils, notebooks, printed records, the private key in key.md and half slips for daily exits. Use the unit record. Read difficult wording aloud and offer enlarged print or a scribe. Give no personal examples. Pair fifteen teams simultaneously for one minute each way or allow private writing. Protect makeup time before sharing feedback. Allow five minutes next opening for a widespread ticket error or use a small group while others write. Keep all scores private.

@@ -1,0 +1,12 @@
+diff --git a/courses/math-grade-5/u09-3/display.md b/courses/math-grade-5/u09-3/display.md
+index 573327dfe8..774058c4da 100644
+--- a/courses/math-grade-5/u09-3/display.md
++++ b/courses/math-grade-5/u09-3/display.md
+@@ -4,6 +4,7 @@ course: math-grade-5
+ unit: 9.3
+ version: draft, not yet taught
+ credit: ours
++audience: teacher
+ ---
+ # Area and length display
+ 
