@@ -8,11 +8,11 @@ teacher_note: Read credits aloud. Say which cases are made up. Distinguish the p
 ---
 # Two proposals
 
-**Oracle bone records • late Shang court, late second millennium BCE.** Royal inquiries could be recorded on bone or shell for the king and court. These summaries come from numbered inscriptions. They are separate from the catalog example.
+**Oracle bone records • late Shang court, late second millennium BCE.** Royal inquiries could be recorded on bone or shell for the king and court. Shang kings believed that ancestors who had died could help or harm the living. These summaries come from numbered inscriptions. They are separate from the catalog example.
 
-**8.** Gu considered whether the king’s father was causing him harm.
+**8.** Gu considered whether the king’s father, an ancestor, was causing him harm.
 
-**9A.** A court inquiry proposed the king’s grandfather Ding as the cause of harm.
+**9A.** A court inquiry proposed another ancestor, the king’s grandfather Ding, as the cause of harm.
 
 **9B.** Another entry denied that attribution.
 

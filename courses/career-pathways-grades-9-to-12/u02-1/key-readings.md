@@ -626,7 +626,7 @@ Day 16 / s02-X30 / First field / order-028 / Divert or delay at least 13 cases. 
 
 Day 16 / s02-X31 / First field / order-029 / Add two clerks for the 16 extra filings. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X32 / First field / order-030 / Add two clerks for the 16 extra filings. On a second route use the same gap between trainees and lab places, eight per added group. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X32 / First field / order-030 / Add two groups for the 16 trainees without a lab place. Credit equivalent supported actions under the printed conditions.
 
 Day 17 / s02-X33 / First field / order-031 / Change field retention first. Resubmit and check that the field persists. Credit equivalent supported actions under the printed conditions.
 
@@ -636,7 +636,7 @@ Day 17 / s02-X35 / First field / order-033 / Replace the loaded question with ne
 
 Day 17 / s02-X36 / First field / order-034 / Annotate a tie joining the feet to limit spreading. Retest at the same load and check both marks while the support holds. Credit other feasible changes with both checks. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X37 / First field / order-035 / Redraw a uniform scale and replot. The last gap must span five times the first. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X37 / First field / order-035 / Redraw a uniform scale and replot. If 31 and 33 and 43 stay as labels then the gap from 33 to 43 is five times the gap from 31 to 33. Also credit new labels that rise by an equal amount at each equal step such as 31 then 37 then 43. Credit equivalent supported actions under the printed conditions.
 
 Day 17 / s02-X38 / First field / order-036 / Move the effect to a spare interval with enough capacity. Recheck the original cue at 26 W below the limit. Credit equivalent supported actions under the printed conditions.
 
@@ -658,7 +658,7 @@ Day 17 / s02-X46 / First field / order-044 / Reschedule loading no earlier than 
 
 Day 17 / s02-X47 / First field / order-045 / Open east for at least 13 more slots and recheck coverage. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X48 / First field / order-046 / Open east for at least 13 more slots and recheck coverage. On a route use two training centers with these places. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X48 / First field / order-046 / Open east for at least 13 more places and recheck coverage. Credit equivalent supported actions under the printed conditions.
 
 Day 18 / s02-X49 / First field / order-047 / Schedule both beds for 53 minutes. Fourteen remain, three above reserve. Credit equivalent supported actions under the printed conditions.
 
@@ -690,7 +690,7 @@ Day 18 / s02-X62 / First field / order-060 / Apply both for a gap of two. Check 
 
 Day 18 / s02-X63 / First field / order-061 / Use both for 40 and verify the extra place. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X64 / First field / order-062 / Use both for 40 and verify the extra place. On a route use early and late course sections. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X64 / First field / order-062 / Use both for 40 and verify the extra place. Credit equivalent supported actions under the printed conditions.
 
 Day 19 / s02-X65 / First field / order-063 / Use Service groups for this goal. It found 17 of 21 versus 9 on equal trials. Credit equivalent supported actions under the printed conditions.
 
@@ -754,15 +754,15 @@ Day 20 / s02-X94 / First field / order-092 / Start with the request, $18 cheaper
 
 Day 20 / s02-X95 / First field / order-093 / Provide at least 12 extra afternoon places. Credit equivalent supported actions under the printed conditions.
 
-Day 20 / s02-X96 / First field / order-094 / Provide at least 12 extra afternoon places. On a route use afternoon workshop seats. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X96 / First field / order-094 / Provide at least 12 extra afternoon seats. Credit equivalent supported actions under the printed conditions.
 
 Day 20 / s02-X97 / First field / order-095 / Schedule at least eight further reviews. Credit equivalent supported actions under the printed conditions.
 
-Day 20 / s02-X98 / First field / order-096 / Schedule at least eight further reviews. On a route use undated training certificates. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X98 / First field / order-096 / Schedule at least eight further reviews. Credit equivalent supported actions under the printed conditions.
 
 Day 20 / s02-X99 / First field / order-097 / Arrange or shift 16 units. Credit equivalent supported actions under the printed conditions.
 
-Day 20 / s02-X100 / First field / order-098 / Arrange or shift 16 units. On a route use required training hours against evening availability. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X100 / First field / order-098 / Arrange or shift 16 evening hours. Credit equivalent supported actions under the printed conditions.
 
 ## Practice notes
 

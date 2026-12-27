@@ -144,3 +144,7 @@ day,idea,kind,note
 143,A step changes both counts while keeping their positions together.,moves,Matching each pair of additions keeps the starts and later terms aligned.
 144,Opposite changes can leave a total unchanged.,hidden,The same marks lost from one group arrive in the other group.
 145,Two entries in a single row move to different axes.,moves,Following the column headings keeps the position number out of the pair.
+146,One point carries two different units.,hidden,Follow the point to both scales to recover the time and the length.
+147,A single point represents an entire rectangle.,hidden,A dot can represent the dimensions even when the outline sits on a different page.
+148,An x reading gives the distance from the vertical axis.,hidden,Follow the horizontal segment from the point back to the other axis.
+149,A different mark can hide unchanged reasoning.,hidden,Compare the student’s reason for the first changed step with the evidence in a fresh example.

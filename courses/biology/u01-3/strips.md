@@ -15,7 +15,7 @@ ____________________________________________
 
 ---
 
-**B** Curio Class original, invented for practice. Each flash from a colony triggers more flashes until a screen blocks the light. Explain the direction and limit of this feedback.
+**B** Curio Class original, invented for practice. One animal in a dark colony flashes. Next 3 flash, then 9. Each new animal flashes only after it sees a flash. Then a screen blocks light between the animals. Use the counts to explain the direction of this feedback and what the screen should change.
 
 ____________________________________________
 

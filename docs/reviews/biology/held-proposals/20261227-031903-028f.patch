@@ -1,0 +1,34 @@
+diff --git a/courses/biology/u03-1/d026.md b/courses/biology/u03-1/d026.md
+index 9b1e583c69..b7794e5d10 100644
+--- a/courses/biology/u03-1/d026.md
++++ b/courses/biology/u03-1/d026.md
+@@ -62,9 +62,13 @@ Use the first ten minutes for [[s03-P26-4]]. Review the particle model with penc
+ 
+ Use the next ten minutes for [[s03-P26-5]]. Model plant to eater to air to plant. Guide the soil route from the eater’s remains and restore missing energy arrows beside this example for four minutes. Wipe the board. Give six minutes alone, two for the fallen leaf and four for the dated first drawing of a seedling. Look for a named stop between the fallen leaf and the air, and for energy drawn apart from carbon. Keep the drawing for day 28.
+ 
+-#### 7 min. Exit ticket
++#### 2 min. On your own: cohort plan
+ 
+-Allow two minutes for [[s03-P26-6]]. Read the grid headings and task aloud to everyone. Have each student check all three rows for distinct groups, a harvest in each set and one planned difference. Save the grid for tomorrow and close practice pages. Give out [[s03-X26]] alone for five minutes including collection. Say the case is invented for practice.
++Read the grid headings and [[s03-P26-6]] aloud to everyone. Have each student complete the grid and check all three rows for distinct groups, a harvest in each set and one planned difference. Save the grid for tomorrow and close practice pages.
++
++#### 5 min. Exit ticket
++
++Give each student a half slip with [[s03-X26]]. Say the case is invented for practice. Allow five minutes for individual work and collection.
+ 
+ #### 3 min. Clean-up
+ 
+diff --git a/docs/courses/biology/u03-1.md b/docs/courses/biology/u03-1.md
+index 8eac998255..e831eebc99 100644
+--- a/docs/courses/biology/u03-1.md
++++ b/docs/courses/biology/u03-1.md
+@@ -76,7 +76,8 @@ Hard to see (hidden). A growing part can draw from a shrinking reserve.
+ - **5 min. Launch.** Show: jot. Give everyone one minute to predict the inputs to a lit leaf and a seedling cell. For 90 seconds scan all raised jots for missing water or oxygen. Use sealed-jar-gas (key), leaf view, show why, two and a half minutes. Within those minutes retrace missing inputs, have students correct incomplete jots and trace light to food storage and food reactions to work and warmth. Flag missing arrows for support.
+ - **5 min. Together.** Pairs try alternative titles for the three question columns. Compare two ways to group the notices. Leave unanswered questions posted.
+ - **20 min. On your own.** Pull readiness groups for ten minutes each. First model atom regrouping with paired tokens, guide a recount and compare pure samples under matched conditions. Students independently judge a fresh regrouping and changed boiling point. Then model a carbon route through plant, eater and air. Guide a soil return from the eater’s remains for four minutes and repair missing energy arrows beside that loop. For six minutes students alone check a fresh loop through plant litter and make a dated first drawing of a seedling with its own energy path. Others use the same timed paper sequence independently and extend it. Look for conserved kinds and a return route.
+-- **7 min. Exit ticket.** Give each student two minutes on the preprinted grid to plan three independent matched sets. Each row needs ten different plants per group, a baseline harvested for drying and light as the only intended difference between continuing groups. Save the grid for day 27. Use five minutes for E26. Keep this first model for revision.
++- **2 min. On your own: cohort plan.** Give each student two minutes on the preprinted grid to plan three independent matched sets. Each row needs ten different plants per group, a baseline harvested for drying and light as the only intended difference between continuing groups. Save the grid for day 27.
++- **5 min. Exit ticket.** Use five minutes for E26. Keep this first model for revision.
+ - **3 min. Clean-up.** Students file logs and clear desks. The teacher puts away the dry sample and washes hands.
+ 
+ ## Day 27

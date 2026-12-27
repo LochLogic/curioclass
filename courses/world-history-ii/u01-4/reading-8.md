@@ -5,7 +5,7 @@ unit: 1.4
 version: draft
 credit: ours
 ---
-# Teacher reading for E8
+# E8 · Read-aloud script
 
 [Watson Denis, 8 juillet 1825, bicentenaire](https://www.haitirevolution.org/haiti/histoire/8-juillet-1825-8-juillet-2025-rememoration-du-bicentenaire-de-l-acceptation-de-l-ordonnance-de-charles-x-par-le-gouvernement-de-jean-pierre-boyer-prof-watson-denis/7), July 8, 2025. Prepare an authorized offline copy of section 1. Read from “Article premier” through “néo-colonialisme[2]” before the paragraph beginning “Contrairement”. Use the original directly. Give this oral rendering in short units.
 
