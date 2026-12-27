@@ -18,3 +18,5 @@ Required class at noon. Which lab fits?
 2. Paid at ten or free noon ______
 
 3. Free noon or paid at four ______
+
+4. Paid at nine or free noon ______

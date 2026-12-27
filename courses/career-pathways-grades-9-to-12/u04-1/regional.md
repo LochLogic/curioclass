@@ -24,7 +24,7 @@ Job | Wisconsin U4WI | US
 User support | $27.58 | $28.48 U4US1
 Surveying and mapping | $25.92 | $23.53 U4US2
 
-**Wisconsin, all industries.** Federal turnover bulletin U4MARKET, December 2025, 119,000 openings and 107,000 hires. State economy sheet U4ECON, October 2026 unemployment rate 3.3%. Neither series isolates these jobs. State occupational projections unavailable in this packet.
+**Wisconsin, all industries.** Federal turnover bulletin U4MARKET, December 2025, 119,000 openings and 107,000 hires, both preliminary. State economy sheet U4ECON, October 2026 unemployment rate 3.3%. Neither series isolates these jobs. State occupational projections unavailable in this packet.
 
 Other job ______  Source and year ______  Second source ______
 
