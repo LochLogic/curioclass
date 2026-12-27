@@ -10,7 +10,7 @@ exitlooks: 171;172;173;174;175;176;177;178;180
 ---
 # Private throwing record, group ____
 
-Print six sets. Keep the same five names in order. Use a new daily grid for each watch. Rotate six detailed entries daily and record only what you see. Leave deferred observations blank and date the next watch.
+Print six sets. Keep the same five names in order. Use a new daily grid for each watch. Rotate six detailed entries daily and record only what you see. Write open for a deferred observation and date the next watch.
 
 | Name | Distance | Access | Side171 | Step171 | Arm171 | Help |
 |---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Print six sets. Keep the same five names in order. Use a new daily grid for each
 | 4 |     |     |     |     |     |     |
 | 5 |     |     |     |     |     |     |
 
-Baseline is unscored. Tick each attempt in order for each feature. Note help separately. Compare only this child's attempts in comparable conditions.
+Baseline is unscored. Under a cue write only the number of a try that missed it. Check the name once the watch is complete. Then a blank means shown on all three. Use Access for equal cues or a different ball. Note help separately. Compare only this child's attempts in comparable conditions.
 
 | Send178 | Side179 | Step179 | Arm179 | Direction | Fetch |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Baseline is unscored. Tick each attempt in order for each feature. Note help sep
 | 4 |     |     |     |     |     |
 | 5 |     |     |     |     |     |
 
-Use three spaces in Send for side, step and arm. Keep conduct separate. Each 179 cue gets three attempt marks. Use shown for all, shown with help for some or only after support, not yet seen for none. Apply the same scale to knowledge and conduct features. Keep the original marks after retries.
+Use three spaces in Send for side, step and arm. Keep conduct separate. Mark 179 cues like the baseline, by the number of a missed try. Use shown for all, shown with help for some or only after support, not yet seen for none. Apply the same scale to knowledge and conduct features. Keep the original marks after retries.
 
 | Goal | Step | Check | Wall178 | Count179 | Feedback | Retry |
 |---|---|---|---|---|---|---|
