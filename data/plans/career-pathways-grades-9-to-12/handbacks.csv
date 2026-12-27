@@ -875,6 +875,12 @@ from_day,to_day,what,where,minutes,error,note
 18,19,block 1 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 19,20,block 1 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 20,21,block 1 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+16,17,block 1 turn 2,Warm-up,,,The marked piece itself. It shares the five minutes of its ticket.
+17,18,block 1 turn 3,Warm-up,,,The marked piece itself. It shares the five minutes of its ticket.
+18,19,block 1 turn 4,Warm-up,,,The marked piece itself. It shares the five minutes of its ticket.
+19,20,block 1 turn 5,Warm-up,,,The marked piece itself. It shares the five minutes of its ticket.
+20,21,block 1 turn 6,Warm-up,,,The marked piece itself. It shares the five minutes of its ticket.
+20,21,block 1 revision,On your own,10,,Revise the chosen marked piece in full from its written feedback.
 14,15,block 1 comparison and wage sheet,field work,,,With the returned exit.
 24,25,block 2 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
 25,26,block 2 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.

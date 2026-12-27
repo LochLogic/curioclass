@@ -600,4 +600,6 @@ s10-P101-1,Points only to the player.,,,G,Identify the person who can help.
 s10-P101-2,Stops with the excluded figure.,,,G,After an objection look for a report to an adult.
 s10-P102-1,Starts in the middle.,,,x,Look for a pause through the last word.
 s10-P104-1,Raises it during the pause.,,,x,Wait for the entire idea.
+s10-P94-4,Points to Bea’s place.,,,C,Look for the sailor who still holds a sail.
+s10-P94-5,I want to add my spare sail.,,,C,Watch the drawing as it is made. Accept any thought that fits what Bea can see.
 s10-P97-4,The helper likes standing far away.,,,x,"Accept equivalent reasons based on the builder's reply, including wanting to try alone."

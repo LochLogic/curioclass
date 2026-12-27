@@ -29,3 +29,9 @@ E2-ALG-ML-02,miss,explain,Trace a wrong guess back to missing examples.,4,4.1
 E2-PRO-TR-07,repair,locate,Trace the first block causing the extra action.,4,4.1
 E2-PRO-VD-05,name,name,Give a lasting name for the information in both views.,4,4.1
 E2-PRO-VD-05,value,compare,Tell whether the value changes between views.,4,4.1
+E2-SOC-HU-15,need,match,Match a machine to the problem it solves for a person.,5,5.1
+E2-SOC-HI-14,span,place,Place evidence of use on a timeline.,5,5.1
+E2-SOC-HI-14,meaning,explain,Explain what a mark records.,5,5.1
+E2-SOC-HI-14,help,explain,Explain how a tool helped its users.,5,5.1
+E2-SOC-CE-16,link,connect,Link an interest to work.,5,5.1
+E2-SOC-CE-16,action,describe,Describe a computing task in that work.,5,5.1

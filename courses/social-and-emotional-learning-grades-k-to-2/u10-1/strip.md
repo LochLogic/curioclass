@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Fold scraps to match. Anchor one end for painters. Keep the baker strips blank until children use the three places for feeling, thought and action. Put the two observed clues beside each strip.
+teacher_note: Use the left, middle and right of plain scraps, with no folding. Anchor one end for painters. Keep the baker strips blank until children use the three places for feeling, thought and action. Put two observed clues beside the mitt baker’s strip.
 ---
 # Three-box strip
 
