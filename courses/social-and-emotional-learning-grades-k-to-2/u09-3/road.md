@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 9.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Tear out the road pieces. Match ends, turn one and try a new bend.
+teacher_note: Cut the four road pieces apart before class. Match ends, turn one and try a new bend.
 ---
 # Road bends
 
