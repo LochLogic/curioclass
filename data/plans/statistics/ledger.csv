@@ -1,1 +1,355 @@
 course,where,day,kind,entry,note,stage,student_word
+statistics,u01-1,,term,statistical question,review of algebra-i u01-1 [statistical question]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
+statistics,u01-1,,term,population,review of algebra-i u01-1 [population]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
+statistics,u01-1,,term,sample,review of algebra-i u01-1 [sample]. planned only. Reconstruct the sampled records behind a state estimate.,planned,yes
+statistics,u01-1,,term,statistic,review of algebra-ii s07 [statistic]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
+statistics,u01-1,,term,data,review of math-grade-3 u07-1 [data]. Day 1. Rebuild the question from the covered state totals.,planned,yes
+statistics,u01-1,,term,observation,review of algebra-i u01-1 [observation]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
+statistics,u01-1,,term,categorical data,review of geometry u08-2 [categorical data]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
+statistics,u01-1,,term,numerical data,review of algebra-i u01-1 [numerical data]. planned only. Day 1. Rebuild the question from the covered state totals.,planned,yes
+statistics,u01-1,,term,population parameter,"Day 1. Name the target value, field and two possible kinds of field.",planned,yes
+statistics,u01-1,,term,statistical variable,"Day 1. Name the target value, field and two possible kinds of field.",planned,yes
+statistics,u01-1,,term,categorical variable,"Day 1. Name the target value, field and two possible kinds of field.",planned,yes
+statistics,u01-1,,term,quantitative variable,"Day 1. Name the target value, field and two possible kinds of field.",planned,yes
+statistics,u01-1,,term,frequency,review of algebra-i u01-1 [frequency]. planned only. Days 1 and 2. Connect tallies to counts and shares.,planned,yes
+statistics,u01-1,,term,relative frequency,review of geometry u08-1 [relative frequency]. planned only. Days 1 and 2. Connect tallies to counts and shares.,planned,yes
+statistics,u01-1,,term,frequency table,Days 1 and 2. Connect tallies to counts and shares.,planned,yes
+statistics,u01-1,,term,tally,review of math-grade-3 u01-1 [tally]. Days 1 and 2. Connect tallies to counts and shares.,planned,yes
+statistics,u01-1,,term,bar graph,review of math-grade-3 u01-1 [bar graph]. Days 1 and 2. Connect tallies to counts and shares.,planned,yes
+statistics,u01-1,,term,bar chart,Days 1 and 2. Connect tallies to counts and shares.,planned,yes
+statistics,u01-1,,term,two-way table,review of geometry u08-2 [two-way table]. planned only. Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,joint frequency,review of geometry u08-2 [joint frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,marginal frequency,review of geometry u08-2 [marginal frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,joint relative frequency,review of geometry u08-2 [joint relative frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,marginal relative frequency,review of geometry u08-2 [marginal relative frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,conditional relative frequency,review of geometry u08-2 [conditional relative frequency]. planned only. Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,marginal distribution,Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,conditional distribution,Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,association,review of geometry u08-2 [association]. planned only. Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,segmented bar chart,Day 3. Recover a base from the marked table.,planned,yes
+statistics,u01-1,,term,pooling,Days 3 and 4. Combine like counts before calculating shares.,planned,yes
+statistics,u01-1,,term,group weight,Days 3 and 4. Combine like counts before calculating shares.,planned,yes
+statistics,u01-1,,model,two-way-table,review of geometry u08-2 [two-way-table]. planned only. Day 3. Mask rows and restore the corner total.,planned,
+statistics,u01-1,,model,segmented percent strip,Day 3. Tie boundaries to cumulative shares.,planned,
+statistics,u01-1,,routine,Name the whole,Days 1 to 4. Say who can enter the denominator.,planned,
+statistics,u01-1,,investigation,State weight swap,Day 4. Vary contributions while holding rates fixed.,planned,
+statistics,u01-1,,material,State commute sheet,Day 1. Use only dated state aggregates with uncertainty.,planned,
+statistics,u01-1,,case,State commute estimates,Practice only. Use dated aggregates or identified substitutes.,planned,
+statistics,u01-1,,case,Park visits by type,Practice only. Use dated aggregates or identified substitutes.,planned,
+statistics,u01-1,,case,Red round tags,Practice only. Use dated aggregates or identified substitutes.,planned,
+statistics,u01-1,,case,Unequal marked strips,Practice only. Use dated aggregates or identified substitutes.,planned,
+statistics,u01-1,,case,Pea and bean germination table,Reserved in printed order for readiness and daily evidence.,planned,
+statistics,u01-1,,case,Glazed tile finish codes,Reserved in printed order for readiness and daily evidence.,planned,
+statistics,u01-1,,case,Matte cover colors,Reserved in printed order for readiness and daily evidence.,planned,
+statistics,u01-1,,case,Reel tears by width,Reserved in printed order for readiness and daily evidence.,planned,
+statistics,u01-1,,case,Hot and cool kiln glazes,Reserved in printed order for readiness and daily evidence.,planned,
+statistics,u01-1,,case,Two fictional state mode and travel bands,Day 16 only. Unit item 1.,planned,
+statistics,u01-2,,term,data set,review of math-grade-5 u09-2 [data set]. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,distribution,review of algebra-i u01-1 [distribution]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,shape,review of algebra-i u01-2 [shape]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,dot plot,review of algebra-i u01-1 [dot plot]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,histogram,review of algebra-i u01-1 [histogram]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,bin,review of algebra-i u01-1 [bin]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,stemplot,Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,stem,Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,leaf,Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,tail,review of algebra-i u01-2 [tail]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,gap,review of algebra-i u01-2 [gap]. planned only. Rebuild from plotted observations.,planned,yes
+statistics,u01-2,,term,skewed,review of algebra-i u01-2 [skewed]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,symmetric,review of algebra-i u01-2 [symmetric]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,cluster,review of algebra-i u01-2 [cluster]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,range,review of algebra-i u01-1 [range]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,center,review of algebra-i u01-1 [center]. planned only. Rebuild from plotted observations.,planned,yes
+statistics,u01-2,,term,spread,review of algebra-i u01-1 [spread]. planned only. Day 5. Rebuild the scale from individual park records.,planned,yes
+statistics,u01-2,,term,mean,review of algebra-i u01-1 [mean]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,median,review of algebra-i u01-1 [median]. planned only. Rebuild from plotted observations.,planned,yes
+statistics,u01-2,,term,quartile,review of algebra-i u01-1 [quartile]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,five-number summary,review of algebra-i u01-1 [five-number summary]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,interquartile range,review of algebra-i u01-1 [interquartile range]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,standard deviation,review of algebra-i u01-3 [standard deviation]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,box plot,review of algebra-i u01-1 [box plot]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,fence,review of algebra-i u01-4 [fence]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,outlier,review of algebra-i u01-4 [outlier]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,resistant,review of algebra-i u01-2 [resistant]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,whisker,review of math-grade-6 u08-4 [whisker]. planned only. Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,term,modified box plot,Days 6 to 8. Attach units and check the population setting.,planned,yes
+statistics,u01-2,,model,dot-plot,review of algebra-i u01-1 [dot-plot]. planned only. Rebuild from plotted observations.,planned,
+statistics,u01-2,,model,histogram,review of algebra-i u01-1 [histogram]. planned only. Days 5 to 9. Remove marked scales before independent boxes.,planned,
+statistics,u01-2,,model,box-plot,review of algebra-i u01-1 [box-plot]. planned only. Days 5 to 9. Remove marked scales before independent boxes.,planned,
+statistics,u01-2,,model,tens and ones stemplot,Days 5 to 9. Remove marked scales before independent boxes.,planned,
+statistics,u01-2,,routine,Last eligible dot,Day 7. Trace a whisker to a reading.,planned,
+statistics,u01-2,,routine,Audit a summary,Day 8. Check count and order before interpreting output.,planned,
+statistics,u01-2,,investigation,Seasonal spread comparison,Day 9. Align axes in degrees.,planned,
+statistics,u01-2,,case,Tile widths in three bins,Unscored retrieval only.,planned,
+statistics,u01-2,,case,Spool batch means and spreads,Unscored retrieval only.,planned,
+statistics,u01-2,,case,Visits per park,Practice only. Label constructed records.,planned,
+statistics,u01-2,,case,Station year of highs,Practice only. Label constructed records.,planned,
+statistics,u01-2,,case,Two seasons of daily highs,Practice only. Label constructed records.,planned,
+statistics,u01-2,,case,State commute estimates,review of statistics u01-1 [State commute estimates]. planned only. Practice only. Label constructed records.,planned,
+statistics,u01-2,,case,Empty tens bin,Practice only. Label constructed records.,planned,
+statistics,u01-2,,case,Whisker inside 24,Practice only. Label constructed records.,planned,
+statistics,u01-2,,case,Two-value divisor,Practice only. Label constructed records.,planned,
+statistics,u01-2,,case,Extreme 92,Practice only. Label constructed records.,planned,
+statistics,u01-2,,case,Strip lengths with two gaps,"Daily evidence only, in day order.",planned,
+statistics,u01-2,,case,Two complete pin runs,"Daily evidence only, in day order.",planned,
+statistics,u01-2,,case,Winding time zero whisker,"Daily evidence only, in day order.",planned,
+statistics,u01-2,,case,Stamp depth low flag,"Daily evidence only, in day order.",planned,
+statistics,u01-2,,case,Varnish drying times,"Daily evidence only, in day order.",planned,
+statistics,u01-2,,case,Packing lines P and Q,Day 16 only. Unit item 2.,planned,
+statistics,u01-3,,term,percentile,Days 10 and 11. Rebuild signed distance and track units.,planned,yes
+statistics,u01-3,,term,percentile rank,Days 10 and 11. Rebuild signed distance and track units.,planned,yes
+statistics,u01-3,,term,z-score,review of algebra-ii s07 [z-score]. planned only. Days 10 and 11. Rebuild signed distance and track units.,planned,yes
+statistics,u01-3,,term,standardize,Days 10 and 11. Rebuild signed distance and track units.,planned,yes
+statistics,u01-3,,term,shift,review of algebra-i u01-3 [shift]. planned only. Slide both endpoints.,planned,yes
+statistics,u01-3,,term,linear transformation,Days 10 and 11. Rebuild signed distance and track units.,planned,yes
+statistics,u01-3,,term,standard deviation,review of statistics u01-2 [standard deviation]. planned only. Days 10 and 11. Rebuild signed distance and track units.,planned,yes
+statistics,u01-3,,term,density curve,Days 12 to 14. Rebuild shares from shading.,planned,yes
+statistics,u01-3,,term,area under a curve,review of algebra-ii s07 [area under a curve]. planned only. Days 12 to 14. Rebuild shares from shading.,planned,yes
+statistics,u01-3,,term,normal distribution,review of algebra-ii s07 [normal distribution]. planned only. Days 12 to 14. Rebuild shares from shading.,planned,yes
+statistics,u01-3,,term,normal model,Days 12 to 14. Rebuild shares from shading.,planned,yes
+statistics,u01-3,,term,bell-shaped,review of algebra-ii s07 [bell-shaped]. planned only. Days 12 to 14. Rebuild shares from shading.,planned,yes
+statistics,u01-3,,term,standard normal,Days 12 to 14. Rebuild shares from shading.,planned,yes
+statistics,u01-3,,term,cutoff,Days 12 to 14. Rebuild shares from shading.,planned,yes
+statistics,u01-3,,term,frequency polygon,Days 12 to 14. Rebuild shares from shading.,planned,yes
+statistics,u01-3,,term,bimodal,review of algebra-i u01-2 [bimodal]. planned only. Days 12 to 14. Rebuild shares from shading.,planned,yes
+statistics,u01-3,,model,normal-curve,Day 12. Connect area to a share before lookup.,planned,
+statistics,u01-3,,model,histogram,review of statistics u01-2 [histogram]. planned only. Day 12. Connect area to a share before lookup.,planned,
+statistics,u01-3,,model,standardized distance strips,Day 10. Align positions at the mean.,planned,
+statistics,u01-3,,notation,z = (x − mean) / standard deviation,Days 10 and 13. Signed score and recovery of raw units.,planned,
+statistics,u01-3,,material,cumulative normal table,Day 13. Read left areas and invert.,planned,
+statistics,u01-3,,routine,Shade before lookup,Days 13 to 15. Check the requested direction.,planned,
+statistics,u01-3,,investigation,Lap and geyser fit,Day 14. Compare peak locations against fitted centers.,planned,
+statistics,u01-3,,case,Station year of highs,review of statistics u01-2 [Station year of highs]. planned only. Practice only.,planned,
+statistics,u01-3,,case,Two station highs,Practice only.,planned,
+statistics,u01-3,,case,Ring diameter bell,Practice only.,planned,
+statistics,u01-3,,case,Selected lap times,Practice only.,planned,
+statistics,u01-3,,case,Waiting minutes before eruption,Practice only.,planned,
+statistics,u01-3,,case,Tied pair below five,Practice only.,planned,
+statistics,u01-3,,case,Shift by eight,Practice only.,planned,
+statistics,u01-3,,case,Balanced central dip,Practice only.,planned,
+statistics,u01-3,,case,Half-step tail,Practice only.,planned,
+statistics,u01-3,,case,Two steps above thirty,Practice only.,planned,
+statistics,u01-3,,case,Sensor windows and long runs,Daily evidence in order.,planned,
+statistics,u01-3,,case,Gauge ticks calibration,Daily evidence in order.,planned,
+statistics,u01-3,,case,Shaft diameter tail,Daily evidence in order.,planned,
+statistics,u01-3,,case,Thread tension boundary,Daily evidence in order.,planned,
+statistics,u01-3,,case,Cedar and ash diameter polygons,Daily evidence in order.,planned,
+statistics,u01-3,,case,Scanner width reference,Daily evidence in order.,planned,
+statistics,u01-3,,case,Fill lines R S and T,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Striped gate passes,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Inspection run mix,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Tens gap at seventy,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Whisker near 49,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Pair around sixty,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Setting with 73,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Ties at 39,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Nine centimeter spread,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Split peaks at twelve,Unit assessment and independent response only.,planned,
+statistics,u01-3,,case,Eighty centimeter normal,Unit assessment and independent response only.,planned,
+statistics,u02-1,,term,scatter plot,review of algebra-i u03-2 [scatter plot]. planned only. Day 18. Restore a masked coordinate and explain the roles.,planned,yes
+statistics,u02-1,,term,ordered pair,review of algebra-i u02-2 [ordered pair]. planned only. Day 18. Restore a masked coordinate and explain the roles.,planned,yes
+statistics,u02-1,,term,explanatory variable,Day 18. Restore a masked coordinate and explain the roles.,planned,yes
+statistics,u02-1,,term,response variable,Day 18. Restore a masked coordinate and explain the roles.,planned,yes
+statistics,u02-1,,term,linear,review of algebra-i u03-2 [linear]. planned only. Day 18. Restore a masked coordinate and explain the roles.,planned,yes
+statistics,u02-1,,term,nonlinear,review of algebra-i u03-2 [nonlinear]. planned only. Day 18. Restore a masked coordinate and explain the roles.,planned,yes
+statistics,u02-1,,term,line of fit,review of algebra-i u02-8 [line of fit]. planned only. Day 18. Restore a masked coordinate and explain the roles.,planned,yes
+statistics,u02-1,,term,sample standard deviation,Day 19. Rebuild paired scores using sample spreads.,planned,yes
+statistics,u02-1,,term,z-score,review of statistics u01-3 [z-score]. planned only. Day 19. Rebuild paired scores using sample spreads.,planned,yes
+statistics,u02-1,,term,correlation,Day 19. Rebuild paired scores using sample spreads.,planned,yes
+statistics,u02-1,,term,correlation coefficient,review of algebra-i u03-3 [correlation coefficient]. planned only. Day 19. Rebuild paired scores using sample spreads.,planned,yes
+statistics,u02-1,,term,association,review of statistics u01-1 [association]. planned only. Day 19. Rebuild paired scores using sample spreads.,planned,yes
+statistics,u02-1,,term,causation,review of algebra-i u03-4 [causation]. planned only. Day 19. Rebuild paired scores using sample spreads.,planned,yes
+statistics,u02-1,,term,lurking variable,review of algebra-i u03-4 [lurking variable]. planned only. Day 19. Rebuild paired scores using sample spreads.,planned,yes
+statistics,u02-1,,term,linear regression,"review of algebra-i u03-2 [linear regression]. planned only. Days 20 to 23. Check units, errors and range.",planned,yes
+statistics,u02-1,,term,least-squares regression line,"Days 20 to 23. Check units, errors and range.",planned,yes
+statistics,u02-1,,term,slope,"review of algebra-i u02-2 [slope]. planned only. Days 20 to 23. Check units, errors and range.",planned,yes
+statistics,u02-1,,term,intercept,"review of algebra-i u02-3 [intercept]. planned only. Days 20 to 23. Check units, errors and range.",planned,yes
+statistics,u02-1,,term,residual,"review of algebra-i u03-2 [residual]. planned only. Days 20 to 23. Check units, errors and range.",planned,yes
+statistics,u02-1,,term,coefficient of determination,"Days 20 to 23. Check units, errors and range.",planned,yes
+statistics,u02-1,,term,extrapolation,"Days 20 to 23. Check units, errors and range.",planned,yes
+statistics,u02-1,,term,interpolation,"Days 20 to 23. Check units, errors and range.",planned,yes
+statistics,u02-1,,model,scatter-plot,review of algebra-i u03-2 [scatter-plot]. planned only. Day 18. Restore both coordinates.,planned,
+statistics,u02-1,,model,vertical error squares,Day 20. Use area before total squared error.,planned,
+statistics,u02-1,,notation,r,review of algebra-i u03-3 [r]. planned only. Days 19 to 21. Identify each quantity before calculation.,planned,
+statistics,u02-1,,notation,r²,Days 19 to 21. Identify each quantity before calculation.,planned,
+statistics,u02-1,,notation,ŷ,Days 19 to 21. Identify each quantity before calculation.,planned,
+statistics,u02-1,,routine,Predict direction before computing r,review of algebra-i u03-3 [Predict direction before computing r]. planned only. Day 19. Rebuild locally from signs.,planned,
+statistics,u02-1,,routine,Trace both arrows,review of algebra-i u03-4 [Trace both arrows]. planned only. Day 19. Rebuild locally from signs.,planned,
+statistics,u02-1,,routine,Pair the lists before fitting,review of algebra-i u03-2 [Pair the lists before fitting]. planned only. Day 22. Audit all paired entries.,planned,
+statistics,u02-1,,routine,Audit a summary,review of statistics u01-2 [Audit a summary]. planned only. Day 22. Audit all paired entries.,planned,
+statistics,u02-1,,material,Vehicle fit workbook,Day 23. Keep class labels only.,planned,
+statistics,u02-1,,investigation,Buyer note by vehicle class,Day 23. Predict under comparable conditions.,planned,
+statistics,u02-1,,case,Test weight and fuel economy,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Copied pages by hour,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Windows and lamp sales,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Published page counts and prices,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Ink used by pages,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Four score products,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Two opposite error pairs,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Unsupported seven intercept,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Negative seven tenths fit,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Pages per hour ratio,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Unsupported speed forecast,Practice and retrieval only.,planned,
+statistics,u02-1,,case,Ribbon after bows,Reserve these independent exits in day order.,planned,
+statistics,u02-1,,case,Rehearsals and missed cues,Reserve these independent exits in day order.,planned,
+statistics,u02-1,,case,Cutter scrap totals,Reserve these independent exits in day order.,planned,
+statistics,u02-1,,case,Winding tension forecast,Reserve these independent exits in day order.,planned,
+statistics,u02-1,,case,Fan cooling trials,Reserve these independent exits in day order.,planned,
+statistics,u02-1,,case,Insulated crate order,Reserve these independent exits in day order.,planned,
+statistics,u02-1,,case,Five delivery routes,Day 29 only.,planned,
+statistics,u02-2,,term,residual,review of statistics u02-1 [residual]. planned only. Day 24. Compare the two line positions.,planned,yes
+statistics,u02-2,,term,residual plot,review of algebra-i u03-2 [residual plot]. planned only. Day 24. Compare the two line positions.,planned,yes
+statistics,u02-2,,term,outlier,review of statistics u01-2 [outlier]. planned only. Day 24. Compare the two line positions.,planned,yes
+statistics,u02-2,,term,high leverage,Day 24. Compare the two line positions.,planned,yes
+statistics,u02-2,,term,influential point,Day 24. Compare the two line positions.,planned,yes
+statistics,u02-2,,term,logarithm,review of algebra-ii s04 [logarithm]. planned only. Days 25 to 28. Describe the new scale and undo it.,planned,yes
+statistics,u02-2,,term,exponential function,review of algebra-i u05-3 [exponential function]. planned only. Days 25 to 28. Describe the new scale and undo it.,planned,yes
+statistics,u02-2,,term,transformation,Day 25. Changing the measurement scale before fitting a line.,planned,yes
+statistics,u02-2,,term,logarithmic transformation,Days 25 to 28. Describe the new scale and undo it.,planned,yes
+statistics,u02-2,,term,square root,review of algebra-i u01-3 [square root]. planned only. Days 25 to 28. Describe the new scale and undo it.,planned,yes
+statistics,u02-2,,term,reciprocal,review of math-grade-6 u03-2 [reciprocal]. planned only. Days 25 to 28. Describe the new scale and undo it.,planned,yes
+statistics,u02-2,,model,scatter-plot,review of statistics u02-1 [scatter-plot]. planned only. Day 24. Keep horizontal positions fixed.,planned,
+statistics,u02-2,,model,paired residual grids,Day 24. Keep horizontal positions fixed.,planned,
+statistics,u02-2,,routine,Verify before exclusion,review of algebra-i u01-4 [Verify before exclusion]. planned only. Day 24. Check the record before testing deletion.,planned,
+statistics,u02-2,,routine,"Fit, invert and check",Days 25 to 28. Restore the original response.,planned,
+statistics,u02-2,,investigation,Annual carbon dioxide model,Day 28. Diagnose the time pattern on common units.,planned,
+statistics,u02-2,,case,Test weight and fuel economy,review of statistics u02-1 [Test weight and fuel economy]. planned only. Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Powers of ten tile sequence,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Census decade counts,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Historical speed and stopping distance,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Airflow and drying durations,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Mauna Loa annual means,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Four-unit vertical arrow,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Slope three deletion,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Ninefold initial factor,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Eleven centimeter side,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Eighteen minute reciprocal,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Three negative six three residuals,Practice. Use only verified historical extracts or labeled substitutes.,planned,
+statistics,u02-2,,case,Coating thickness refits,Exit only in order.,planned,
+statistics,u02-2,,case,Fifty marks per first cycle,Exit only in order.,planned,
+statistics,u02-2,,case,Pump cycle reciprocal,Exit only in order.,planned,
+statistics,u02-2,,case,Patch area at missing setting,Exit only in order.,planned,
+statistics,u02-2,,case,Doubling motif errors,Exit only in order.,planned,
+statistics,u02-2,,case,Printing setup departures,Day 29 only.,planned,
+statistics,u02-2,,case,Square mosaic stages,Day 29 only.,planned,
+statistics,u02-2,,case,Tripling display lights,Day 29 only.,planned,
+statistics,u02-2,,case,Identical printer duration,Day 29 only.,planned,
+statistics,u02-2,,case,Six paired products,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Nine tenths explained share,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Meters by days refit,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Misses of five and two,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Length on settings seven to seventeen,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Frame mass role,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Seam length residual,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Endpoint slope change,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Fourteen centimeter side,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Three plus x binary log,Day 30 individual variants.,planned,
+statistics,u02-2,,case,Four hundredths rate,Day 30 individual variants.,planned,
+statistics,u03-1,,term,population,review of statistics u01-1 [population]. planned only. Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,sample,review of statistics u01-1 [sample]. planned only. Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,population parameter,review of statistics u01-1 [population parameter]. planned only. Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,statistic,review of statistics u01-1 [statistic]. planned only. Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,census,Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,survey,review of algebra-ii s07 [survey]. planned only. Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,sample survey,Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,random sample,review of algebra-i u01-1 [random sample]. planned only. Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,observational study,review of algebra-ii s07 [observational study]. planned only. Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,experiment,review of algebra-ii s07 [experiment]. planned only. Day 31. Rebuild the question from the covered list.,planned,yes
+statistics,u03-1,,term,simple random sample,Days 32 and 33. Record all accepted labels.,planned,yes
+statistics,u03-1,,term,stratified sample,Days 32 and 33. Record all accepted labels.,planned,yes
+statistics,u03-1,,term,stratum,Days 32 and 33. Record all accepted labels.,planned,yes
+statistics,u03-1,,term,cluster sample,Days 32 and 33. Record all accepted labels.,planned,yes
+statistics,u03-1,,term,systematic sample,Days 32 and 33. Record all accepted labels.,planned,yes
+statistics,u03-1,,term,sampling variability,review of algebra-ii s07 [sampling variability]. planned only. Days 32 and 33. Record all accepted labels.,planned,yes
+statistics,u03-1,,term,sampling frame,Days 34 and 35. Identify the affected step before the direction.,planned,yes
+statistics,u03-1,,term,bias,Days 34 and 35. Identify the affected step before the direction.,planned,yes
+statistics,u03-1,,term,undercoverage,Days 34 and 35. Identify the affected step before the direction.,planned,yes
+statistics,u03-1,,term,nonresponse,Days 34 and 35. Identify the affected step before the direction.,planned,yes
+statistics,u03-1,,term,wording bias,Days 34 and 35. Identify the affected step before the direction.,planned,yes
+statistics,u03-1,,term,response bias,Days 34 and 35. Identify the affected step before the direction.,planned,yes
+statistics,u03-1,,term,voluntary response,Days 34 and 35. Identify the affected step before the direction.,planned,yes
+statistics,u03-1,,term,convenience sample,Days 34 and 35. Identify the affected step before the direction.,planned,yes
+statistics,u03-1,,model,fixed-width draw log,Day 32. Mark each rejection and keep its reason.,planned,
+statistics,u03-1,,model,dot-plot,review of statistics u01-2 [dot-plot]. planned only. Day 33. Use common scales.,planned,
+statistics,u03-1,,material,random digit table,Day 32. Use indexed paper and independent streams.,planned,
+statistics,u03-1,,material,indexed county roster,Day 32. Use indexed paper and independent streams.,planned,
+statistics,u03-1,,routine,Skip invalid and repeated labels,Days 32 and 33. Keep the width constant even after rejection.,planned,
+statistics,u03-1,,investigation,Four county sampling designs,Days 32 and 33. Pool ten independent sets.,planned,
+statistics,u03-1,,case,July county threshold,Day 31 opening and retrieval.,planned,
+statistics,u03-1,,case,Theater signs and door choices,Day 31 opening and retrieval.,planned,
+statistics,u03-1,,case,Selected lap times,review of statistics u01-3 [Selected lap times]. planned only. Practice only.,planned,
+statistics,u03-1,,case,Missing hall,Practice only.,planned,
+statistics,u03-1,,case,Repeated fourth label,Practice only.,planned,
+statistics,u03-1,,case,North and south shelves,Practice only.,planned,
+statistics,u03-1,,case,Whole cartons,Practice only.,planned,
+statistics,u03-1,,case,Six-step start,Practice only.,planned,
+statistics,u03-1,,case,Alternating color list,Practice only.,planned,
+statistics,u03-1,,case,Dissenting tally,Practice only.,planned,
+statistics,u03-1,,case,Praise in question,Practice only.,planned,
+statistics,u03-1,,case,Open microphone,Practice only.,planned,
+statistics,u03-1,,case,Nearest counter,Practice only.,planned,
+statistics,u03-1,,text,Community survey method,Day 35. Prepare verified methods only.,planned,
+statistics,u03-1,,text,Household travel survey method,Day 35. Prepare verified methods only.,planned,
+statistics,u03-1,,text,Park visitor recruitment,Day 35. Prepare verified methods only.,planned,
+statistics,u03-1,,case,Studio easel directory,Reserve independent evidence in order.,planned,
+statistics,u03-1,,case,Loom room strips,Reserve independent evidence in order.,planned,
+statistics,u03-1,,case,Rack bins and estimate ranges,Reserve independent evidence in order.,planned,
+statistics,u03-1,,case,Garden mulch survey,Reserve independent evidence in order.,planned,
+statistics,u03-1,,case,Ferry departure waiting plan,Reserve independent evidence in order.,planned,
+statistics,u03-1,,case,Marina slip selection,Day 42 only.,planned,
+statistics,u03-1,,case,Museum closing poll,Day 42 only.,planned,
+statistics,u03-2,,term,observational study,review of statistics u03-1 [observational study]. planned only. Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,experiment,review of statistics u03-1 [experiment]. planned only. Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,randomized experiment,review of algebra-ii s07 [randomized experiment]. planned only. Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,treatment,review of algebra-ii s07 [treatment]. planned only. Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,control,review of algebra-ii s07 [control]. planned only. Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,experimental unit,Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,random assignment,Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,replication,Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,confounding,Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,re-randomization,review of algebra-ii s07 [re-randomization]. planned only. Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,difference of means,review of algebra-ii s07 [difference of means]. planned only. Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,lurking variable,review of statistics u02-1 [lurking variable]. planned only. Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,causation,review of statistics u02-1 [causation]. planned only. Day 36. Restore the assigned unit and comparison.,planned,yes
+statistics,u03-2,,term,factor,New sense. Day 36. A condition varied in a design.,planned,yes
+statistics,u03-2,,term,control group,Days 37 to 39. Connect design features to claim limits.,planned,yes
+statistics,u03-2,,term,placebo,Days 37 to 39. Connect design features to claim limits.,planned,yes
+statistics,u03-2,,term,blinding,Days 37 to 39. Connect design features to claim limits.,planned,yes
+statistics,u03-2,,term,double-blind,Days 37 to 39. Connect design features to claim limits.,planned,yes
+statistics,u03-2,,term,blocking,Days 37 to 39. Connect design features to claim limits.,planned,yes
+statistics,u03-2,,term,matched pairs,Days 37 to 39. Connect design features to claim limits.,planned,yes
+statistics,u03-2,,term,repeated measures,Days 37 to 39. Connect design features to claim limits.,planned,yes
+statistics,u03-2,,term,carryover,Days 37 to 39. Connect design features to claim limits.,planned,yes
+statistics,u03-2,,term,scope of inference,Days 37 to 39. Connect design features to claim limits.,planned,yes
+statistics,u03-2,,model,selection and assignment arrows,Day 36. Separate recruitment from allocation.,planned,
+statistics,u03-2,,model,four-cell scope grid,Day 39. Remove labels before a fresh decision.,planned,
+statistics,u03-2,,routine,Change one arrow,Days 39 to 41. Test which claim survives.,planned,
+statistics,u03-2,,investigation,Biology feedback redesign,Day 40. Simulated comparisons only.,planned,
+statistics,u03-2,,text,Historical trial participation account,Days 37 and 41. Verify design details before preparing new summaries.,planned,
+statistics,u03-2,,text,Polio trial comparison methods,Days 37 and 41. Verify design details before preparing new summaries.,planned,
+statistics,u03-2,,text,Lunar seedling methods,Days 37 and 41. Verify design details before preparing new summaries.,planned,
+statistics,u03-2,,text,Time-use report methods,Days 37 and 41. Verify design details before preparing new summaries.,planned,
+statistics,u03-2,,case,Panel coating reshuffles,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Randomized and observed vaccine groups,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Reversible condition order,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Fictional recovery times,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Thirty board readings,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Chosen pens,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Coded judges,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Visible sham mark,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Older machine setting,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Faster matched partner,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Volunteer applicants,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Self-chosen seating,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Recorded paper helicopter drops,Practice and retrieval only.,planned,
+statistics,u03-2,,case,Shade cloth comparison,Independent daily evidence only.,planned,
+statistics,u03-2,,case,Coded scent cartridges,Independent daily evidence only.,planned,
+statistics,u03-2,,case,Press vibration mounts,Independent daily evidence only.,planned,
+statistics,u03-2,,case,Artist instruction formats,Independent daily evidence only.,planned,
+statistics,u03-2,,case,Simulated tank feedback,Independent daily evidence only.,planned,
+statistics,u03-2,,case,Costume accuracy headline,Independent daily evidence only.,planned,
+statistics,u03-2,,case,Keyboard volunteers and concealed signal,Day 42 only.,planned,
+statistics,u03-2,,case,Gallery map choice,Day 42 only.,planned,
+statistics,u03-2,,case,Seed archive packets,Day 43 only.,planned,
+statistics,u03-2,,case,Archivist label support,Day 43 only.,planned,
+statistics,u03-2,,case,Sound editor audit,Day 43 only.,planned,
