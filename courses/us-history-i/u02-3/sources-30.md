@@ -9,7 +9,7 @@ credit: ours
 
 **The French crisis.** Conflict over shipping led to undeclared naval fighting with France. Adams pursued negotiations that ended the conflict.
 
-**Federal action in 1798.** The Alien and Sedition Acts made citizenship harder to obtain, expanded power over noncitizens and targeted certain political writings. Under the Sedition Act, section 2 covered “false, scandalous and malicious writing” against the government, Congress or the president with specified intent, such as damaging reputation. Malicious means intended to harm. Officials prosecuted opposition journalists.
+**Federal action in 1798.** The Naturalization Act lengthened the wait for citizenship. The Alien Friends Act allowed the president to order a noncitizen he judged dangerous to leave the country. Under the Sedition Act, section 2 covered “false, scandalous and malicious writing” against the government, Congress or the president with specified intent, such as damaging reputation. Malicious means intended to harm. Officials prosecuted opposition journalists.
 
 **State protests.** The Virginia and Kentucky Resolutions argued the federal government exceeded constitutional limits. These were protests by state legislatures. Compare the First Amendment’s protection of the press.
 
@@ -21,8 +21,8 @@ Curio Class summaries from Miller Center, National Archives and The American Yaw
 
 **Election record.** After the 1800 election the House broke a tie. Democratic-Republican Thomas Jefferson took office in 1801 as Federalist John Adams departed peacefully.
 
-**Retirement record.** Washington voluntarily left office in 1797 when Adams became president.
+**Retirement record.** Washington served without representing a political party. He retired peacefully in 1797, when Federalist John Adams took office.
 
-Curio Class summaries from The American Yawp and Miller Center.
+Curio Class summaries from The American Yawp and Miller Center. Washington’s party status comes from “Political Parties” at George Washington’s Mount Vernon.
 
 Trace the election to the inauguration. ______

@@ -97,14 +97,16 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s02-X25,warm-up,5,J,Place treaty before judgment. Add Article VI if the ticket let the state’s ban stand. Use own for a small group or an opening conflict.
 26,27,s02-X26,warm-up,5,R,"Compare simultaneous schedules. Use own for a small group or an opening conflict. The group marks the step that sped up and the step that stayed. Return folded P26-4 retries privately with E26. Keep the readiness item 3 result separate from the news-route result. A second miss gets minutes 6 to 9 of On your own: revisit the concert for two, then P27-6 alone for two, with everyone if more than ten missed."
 27,28,s02-X27,warm-up,5,F,Separate goal from support. Rewrite a question that needed only one record. Use own for a small group or an opening conflict.
-28,29,s02-X28,warm-up,5,G,Trace copies to their issuer. Use own for a small group or an opening conflict.
+28,29,s02-X28,warm-up,5,G,Underline invited contributors and requested action on the returned appeal and revise purpose. Trace the copied circular to its issuer. Combine both in one comparison.
 29,30,s02-X29,warm-up,5,P,Mark diplomatic aims and party interests. Use own for a small group or an opening conflict.
 30,31,s02-X30,warm-up,5,H,Label office records. Use own for a small group or an opening conflict.
 31,32,s02-X31,warm-up,5,I,Identify actors and limits. Use own for a small group or an opening conflict.
-32,33,s02-X32,set-up,1,T,Private comments before check. Reserve five minutes in group 2 on day 34.
-33,34,s02-E1 s02-E2 s02-E3 s02-E4 s02-E5,warm-up,5,,Use priority comment to select one group. Return every component privately.
-34,35,s02-P34-1 s02-P34-2 s02-P34-3 s02-P34-4,warm-up,1,,Private correction comments on assigned branch only.
+32,33,s02-X32,set-up,1,T,"Private comments before check. Assign outstanding T to group 2, case 2 before preparing day 34 slips. Reserve five minutes there for rights."
+33,34,s02-E1 s02-E2 s02-E3 s02-E4 s02-E5,warm-up,5,,"Check unresolved tickets and low components before recording one priority, group and case. Outstanding T takes group 2, case 2 first. Otherwise match the chosen gap. Use group 3, case 3 as fallback only with no gap. Return all component comments privately."
+34,35,s02-P34-1 s02-P34-2 s02-P34-3 s02-P34-4 s02-P34-11 s02-P34-12 s02-P34-13 s02-P34-14 s02-P34-15 s02-P34-16 s02-P34-17 s02-P34-18 s02-P34-19 s02-P34-20 s02-P34-21 s02-P34-22 s02-P34-23 s02-P34-24 s02-P34-25 s02-P34-26 s02-P34-27 s02-P34-28 s02-P34-29 s02-P34-30 s02-P34-31 s02-P34-32 s02-P34-33 s02-P34-34 s02-P34-35,warm-up,1,,Private correction comments on assigned branch only.
 34,35,s03-R1,warm-up,1,,Return privately day 35. Use scheduled readiness repair.
 34,36,s03-R2,warm-up,0,,Return privately day 35. Use scheduled readiness repair.
 34,37,s03-R3,warm-up,0,,Return privately day 35. Use scheduled readiness repair.
 34,40,s03-R4,warm-up,0,,Return privately day 35. Reask day 40 for day 41 repair.
+29,30,s02-P29-6,own,2,,"Return privately with E29. Court second. Record day 19 item 4 separately. Recheck legislation, enforcement and review on the stamp case."
+29,30,s02-P29-7,own,2,,Return privately with E29. Order first. Record day 19 item 5 separately. Rebuild succession and check payment placement.
