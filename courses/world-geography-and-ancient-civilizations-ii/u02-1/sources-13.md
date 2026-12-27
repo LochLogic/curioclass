@@ -24,11 +24,13 @@ Brihadaranyaka Upanishad 4.4.5 links what someone does with what that person bec
 
 13B, summary after Swami Madhavananda.
 
-**Jewish text strip**
+**Jewish text strip (13C)**
 
-Deuteronomy 17, verses 18 to 20, calls on a king to keep reading the law and follow it. He should avoid raising himself above others.
+## A rule for kings
 
-13C, summary after World English Bible Updated, public domain.
+**Deuteronomy 17:18 to 20.** A king must write a copy of the law. He must read it all his life. He must not think that he is above his people.
+
+*Quoted words: Updated World English Bible, 66-book edition, public domain. Other lines are summaries by Curio Class.*
 
 Compare conduct in both texts in a paragraph. Name each text and explain one similarity or difference using both.
 

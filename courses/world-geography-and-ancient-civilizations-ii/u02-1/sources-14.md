@@ -18,6 +18,12 @@ teacher_note: Keep the chart for revision.
 
 **Continuity and change**
 
+With a partner, write *varna* or *jati* beside each description. Cite the reading for each choice.
+
+Broad textual classification ______  Reading ______
+
+Local inherited membership ______  Reading ______
+
 | Source | Ideal or practice | What could persist? | Time clue or gap |
 |---|---|---|---|
 | A | ______ | ______ | ______ |
