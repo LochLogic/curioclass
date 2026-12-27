@@ -2,12 +2,12 @@
 piece: blank
 course: science-grade-8
 unit: 6.3
-version: draft
+version: draft 2
 credit: ours
 ---
 # Three lines
 
-Invented for practice.
+**Edge model.** Invented for practice.
 
 
 
@@ -19,8 +19,14 @@ Invented for practice.
 
 Trace each line. Add a dotted branch where you infer a link.
 
-____________________________________________________
+**Animal records.** Use the real pairs on Back plates. Record short notes here or copy the headings into your notebook. Keep the different fossil ages separate.
 
-____________________________________________________
+| Pair | Fossil age and site | Living location | Shared part | Difference | Limit |
+| --- | --- | --- | --- | --- | --- |
+| Horses | ___ | ___ | ___ | ___ | ___ |
+| Whales | ___ | ___ | ___ | ___ | ___ |
+| Horseshoe crabs | ___ | ___ | ___ | ___ | ___ |
+
+Penguin pattern supported or challenged? Use one pair to explain.
 
 ____________________________________________________
