@@ -1085,7 +1085,7 @@ s03-X9,My four-year degree is required.,,,C,Trace the first mismatch to the prin
 s03-X9,No younger applicant qualifies.,,,D,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,Whichever pays more.,,,E,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,Nothing is left to decide.,,,F,Trace the first mismatch to the printed evidence. Use the register repair.
-s03-X9,The tour happened first.,,,G,Trace the first mismatch to the printed evidence. Use the register repair.
+s03-X9,The print-shop visit happened first.,,,G,Gives the order alone. Ask how the experience shaped the choice.
 s03-X9,Printing more maps.,,,H,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,9/54.,,,I,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,I drew it well so everyone understands.,,,J,Trace the first mismatch to the printed evidence. Use the register repair.
@@ -1104,7 +1104,7 @@ s03-P45-4,The estimate covers the whole country.,,,A,The heading specifies the c
 s03-P46-1,The spring publication year.,,,x,Publication can follow the data year.
 s03-P46-2,Men earn $237 more for identical work.,,,L,The table mixes occupations.
 s03-P47-1,Assume a degree is required.,,,C,Verify the stated rule.
-s03-P47-2,Offered by chance.,,,F,Separate the invitation from the response.
+s03-P47-2,The learner controlled whether the studio offered the visit.,,,F,Separate the invitation from the response.
 s03-P48-1,Training level.,,,x,The stop tells where.
 s03-P48-2,"March alone, plus 3 jobs.",,,K,The period includes all three months.
 s03-P49-1,30 divided by 180.,,,I,That uses the ending count.
@@ -1116,3 +1116,4 @@ s03-P51-2,The name proves ability.,,,D,An assumed trait is not task evidence.
 s03-P52-1,A new heading alone.,,,x,A heading does not identify the edit.
 s03-P52-2,The paper looks neat.,,,x,Use the requested evidence.
 s03-P54-1,The original start alone.,,,x,Find the date set for reviewing the decision.
+s03-P51-3,Show that you are a natural leader.,,,D,Ask for the work an applicant can demonstrate.
