@@ -286,3 +286,49 @@ from_day,to_day,what,where,minutes,error,note
 61,62,s12-E7,Warm-up,,A,"Return folded after marking at folder time before day 62, outside instruction. Keep remaining needs for the shared day 68 group model, parallel rehearsal and independent retry."
 61,62,s12-X61a,Warm-up,,A,"Return folded after marking at folder time before day 62, outside instruction. Keep remaining needs for the shared day 68 group model, parallel rehearsal and independent retry."
 61,62,s12-X61b,Warm-up,,A,"Return folded after marking at folder time before day 62, outside instruction. Keep remaining needs for the shared day 68 group model, parallel rehearsal and independent retry."
+62,63,s13-X62,Warm-up,5,Q,Move the teacher for Q. Repair A during independent work.
+63,64,s13-X63,Warm-up,1,D,Replay the missed step privately. Retry on paper during independent work.
+64,65,s13-X64a,Warm-up,1,R,Keep feedback covered. Practice the protective link with Tess. Return folded after overlapping checks on 68.
+64,65,s13-X64b,Warm-up,,J,Keep feedback covered. Practice the protective link with Tess. Return folded after overlapping checks on 68.
+65,68,s13-X65a,Warm-up,4,H,Return after the check with the other folded work.
+65,68,s13-X65b,Warm-up,,J,Return after the check with the other folded work.
+66,68,s13-E1,Warm-up,,A,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E2,Warm-up,,A,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E3,Warm-up,,B,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E4,Warm-up,,C,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E5,Warm-up,,D,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E6,Warm-up,,E,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E7,Warm-up,,F,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E8,Warm-up,,G,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E9,Warm-up,,H,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E10,Warm-up,,I,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E11a,Warm-up,,R,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E11b,Warm-up,,J,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E12,Warm-up,,K,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E13,Warm-up,,L,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E14,Warm-up,,M,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E15,Warm-up,,N,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E16,Warm-up,,O,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-E17,Warm-up,,P,Return folded at setup. Rehearse the missed component in the shared response groups.
+66,68,s13-X66,Warm-up,,E,Return folded at setup. Rehearse the missed component in the shared response groups.
+65,66,Six kept reasons,Warm-up,4,,Private picture flags. Revise separately before scoring 12 to 17.
+62,63,Listener match,On your own,5,A,Retry with the teacher by the playhouse and mark a next step.
+63,64,Missing call detail,On your own,1,E,Retry one missing step on paper. Keep full call repairs for day 68.
+66,68,s13-P66-1,Warm-up,,A,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-2,Warm-up,,B,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-3,Warm-up,,C,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-4,Warm-up,,D,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-5,Warm-up,,F,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-6,Warm-up,,G,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-7,Warm-up,,H,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-8,Warm-up,,I,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-9,Warm-up,,J,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-10,Warm-up,,K,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-11,Warm-up,,L,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-12,Warm-up,,M,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-13,Warm-up,,N,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-14,Warm-up,,O,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-15,Warm-up,,P,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-16,Warm-up,,Q,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-17,Warm-up,,R,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
+66,68,s13-P66-18,Warm-up,,C,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
