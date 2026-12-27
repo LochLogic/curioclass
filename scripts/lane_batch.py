@@ -19,6 +19,7 @@ import io
 import re
 import subprocess
 import sys
+import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -26,10 +27,11 @@ from pathlib import Path
 ROOT = Path.cwd()   # the worktree the batch is built in; run it from there with any copy of this file
 SHARED = 'data/plans/defects.csv'
 COURSE = re.compile(r'^(?:docs/courses|courses|data/plans)/([a-z0-9-]+)/')
-# run in its own process after the merge: the nodes a list of paths touches that sit below a layer that is not green
+# run in its own process after the merge: the nodes a list of paths touches that sit below a layer that is not green.
+# argv[1] holds main's copy of each changed plan table, so a changed row counts as a change to its day or section
 LOCK = ("import sys;sys.path.insert(0,'scripts');import chain;from pathlib import Path\n"
         "for p in sys.stdin.read().split():\n"
-        "    for n in chain.nodes_of_path(p, Path('.').resolve()):\n"
+        "    for n in chain.nodes_of_path(p, Path(sys.argv[1])):\n"
         "        s=next((a for a in reversed(chain.ancestors(n)) if not chain.green(a)),None)\n"
         "        if s: print(p,n,s,sep='|')\n")
 
@@ -83,8 +85,15 @@ def all_fails(courses):
 
 
 def locked(paths):
-    r = subprocess.run([sys.executable, '-X', 'utf8', '-c', LOCK], cwd=ROOT, input='\n'.join(paths),
-                       capture_output=True, text=True, encoding='utf-8', errors='replace')
+    with tempfile.TemporaryDirectory(prefix='lane-batch-') as t:
+        for p in paths:
+            if p.startswith('data/') and p.endswith('.csv'):
+                was = subprocess.run(['git', 'show', 'origin/main:' + p], cwd=ROOT, capture_output=True)
+                if not was.returncode:
+                    (Path(t) / p).parent.mkdir(parents=True, exist_ok=True)
+                    (Path(t) / p).write_bytes(was.stdout)
+        r = subprocess.run([sys.executable, '-X', 'utf8', '-c', LOCK, t], cwd=ROOT, input='\n'.join(paths),
+                           capture_output=True, text=True, encoding='utf-8', errors='replace')
     if r.returncode:
         return ['chain check stopped: ' + r.stderr.strip()[-200:]]
     return r.stdout.split('\n')[:-1]
