@@ -9,7 +9,7 @@ credit: ours
 
 **The French crisis.** Conflict over shipping led to undeclared naval fighting with France. Adams pursued negotiations that ended the conflict.
 
-**Federal action in 1798.** The Alien and Sedition Acts made citizenship harder to obtain, expanded power over noncitizens and targeted certain political writings. Under the Sedition Act, section 2 covered “false, scandalous and malicious writing” against the government, Congress or the president with specified intent, such as damaging reputation. Malicious means intended to harm. Officials prosecuted opposition journalists.
+**Federal action in 1798.** The Naturalization Act lengthened the wait for citizenship. The Alien Friends Act allowed the president to order a noncitizen he judged dangerous to leave the country. Under the Sedition Act, section 2 covered “false, scandalous and malicious writing” against the government, Congress or the president with specified intent, such as damaging reputation. Malicious means intended to harm. Officials prosecuted opposition journalists.
 
 **State protests.** The Virginia and Kentucky Resolutions argued the federal government exceeded constitutional limits. These were protests by state legislatures. Compare the First Amendment’s protection of the press.
 
