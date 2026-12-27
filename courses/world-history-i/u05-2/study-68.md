@@ -7,19 +7,29 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 ---
 # How far apart?
 
-Invented notices. West workshop, 1060, a sheet for writing. East workshop, 1120, a block for repeated impressions.
+Invented workshop notices
+
+West, 1060. A customer buys a sheet to write on.
+
+East, 1120. A printer uses a block for repeated impressions.
 
     West  1000 |-----|-----|-----| 1150
     East  1000 |-----|-----|-----| 1150
 
-Vanderbilt records a mill at Xàtiva in eastern Spain by 1151. Rags supplied material there. UNESCO’s Silk Roads account describes interconnected trading places in Central Asia. A network account can suggest contact without identifying a mill’s first craftworker.
+Vanderbilt records paper mills in Baghdad and North Africa by 1100. Papermaking spread from North Africa to Spain. By 1151 a mill in Xàtiva in eastern Spain used rags to make paper.
 
-Practice map. Invented depots around the mill, west to east. Use a paper edge to compare straight distances from M.
+UNESCO’s Silk Roads account describes interconnected trading places in Central Asia.
+
+Papermaking map. North is up. No scale.
+
+    Xàtiva
+                                      Baghdad
+             North Africa
+
+Practice map. West is left. M marks the mill at Xàtiva. A and B are invented depots. Use the centers of the letters.
 
     A-------M-----------B
     0---4 km
-
-Legend. M marks Xàtiva’s mill. A and B mark fictional depots. Each four spaces equal one bar.
 
 A to M ____ bars   M to B ____ bars
 

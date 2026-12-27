@@ -1512,7 +1512,7 @@ s10-P139-3,Rectangles lie outside trapezoids.,,,G,Excludes parallelograms from t
 s10-P139-4,Circle only one.,,,G,Excludes parallelograms from trapezoids.
 s10-P139-5,All parallelograms belong inside rhombuses.,,,F,Reverses category inclusion.
 s10-P139-6,Point from parallelogram to rectangle for “is a kind of.”,,,F,Reverses category inclusion.
-s10-P140-1,2.143 leaves both trades undone.,,,x,Check the specific marks or reasoning against the example.
+s10-P140-1,2.143 trades the hundredths but leaves fourteen tenths untraded.,,,x,Check the specific marks or reasoning against the example.
 s10-P140-2,Two pairs are too many.,,,G,Excludes parallelograms from trapezoids.
 s10-P140-3,Every quadrilateral is a rhombus.,,,F,Reverses category inclusion.
 s10-P140-4,Every quadrilateral has two parallel pairs.,,,F,Reverses category inclusion.

@@ -1,0 +1,51 @@
+STATUS: FAIL  
+Line: days math-grade-5 138-141
+
+I read days 138 through 141 in full and in order, including their teacher, student and home paths, item records, pieces, and incoming and outgoing handoffs. All four ordinary 60-minute lessons enact the explicit engine, and all four exits ask for taught reasoning on fresh material. Two FIRM findings remain at the day layer. The short schedules lose the required synthesis, and the printer-free path fails to preserve the figure needed for day 140's return. The separate handback-minute discrepancy is counted once in the section report.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d138.md:85`, `d139.md:87`, `d140.md:85`, `d141.md:85` | FIRM | timing | `scope-and-sequence.md:164` directs the 45-minute path to retain ten minutes of first teaching and a model-to-symbol example, fifteen minutes of selected independent work, ten minutes of synthesis and the five-minute opening and exit. `source-map.csv:122-125` explicitly preserves synthesis. Days 138, 140 and 141 use `7 + 5 + 5 + 23 + 5 = 45`. Day 139 uses `5 + 5 + 5 + 25 + 5 = 45`. Each drops Partners and leaves zero minutes for the synthesis. The five Together minutes are already occupied by guided responses, scanning and retrying. Adding the missing ten minutes makes 55 on either path. | Rewrite all four short instructions around `5 + 10 + 15 + 10 + 5 = 45`. Within the ten teaching minutes retain the model, guided attempt, scan and retry. Allocate fifteen minutes of selected individual work and ten minutes to pulling the reasoning together, including the necessary guided repair and individual verification. Explicitly preserve both distinct repairs on day 139. Use the synthesis to connect a turned figure to its category on 138, parallel-pair counts to inclusion on 139, arrow direction to property direction on 140, and the square claim to its counterexample on 141. Name the duplicate practice that drops. Coordinate the shortened handback locations with the section correction. |
+| `d139.md:69`, `d140.md:14-17,25,31,67` | FIRM | handoff | The no-printer version of day 139 displays V only at the exit and collects a loose-paper answer. Day 140 requires every student to reopen the V card, cover one marked pair, trace the other and uncover both. No copy or retained drawing is created on the no-printer path. Day 140 supplies neither the card nor an alternative for this operation. This breaks `LESSON-DAY.md:136-138` and the promised E139 repair. | On day 139 retain the exact board drawing of V and its legend privately for tomorrow. On day 140 prepare that drawing again and give each child two small scrap covers or have them draw the marked outline on scrap during the five-minute return. Explicitly use the returned answer beside that drawing. For a student still owing E139, supply the unmarked-for-feedback drawing and original prompt privately before discussing the repair. Name V in day 140's materials, preparation and `leans_on`, and update its material row. |
+| `d138.md:14-17,25,31`, `d139.md:14-17,25,47` | SOFT | handoff | The returned R and S grid and the P, Q and R sheet are available because the preceding days collect them, but the receiving pages do not name those pieces in their materials or dependencies. `materials.csv:427-428` likewise stops each piece's use on its first day. | Name the returned R and S grid on day 138 and the returned P, Q and R sheet on day 139. Add their paths to `leans_on` and extend their `used_days` as listed below. |
+| `d140.md:25,87-89` | SOFT | other | The prepared counterexample calls for squared paper. The header supplies scrap, and `opener.md:16` permits hand-ruled squares, so the example remains runnable. The stand-alone preparation direction omits that substitution. | Change the preparation line to “On squared paper, or scrap ruled into equal squares, join points (1,1), (5,1), (4,4) and (1,3) in order.” |
+| `d141.md:47` | SOFT | handoff | Day 140's Tomorrow line names students who omitted the category connection as well as those who reversed inheritance. Day 141 supplies the group and a relevant link exercise, but only explicitly identifies reversal in its whole-class branch. | Add “For a missing link, have students name the larger group before tracing its property back.” Include either common miss in the more-than-a-third condition. |
+
+Counts: 2 FIRM, 3 SOFT. Repeated findings are charged to their first affected day.
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 138 | 1 | 1 |
+| 139 | 1 | 0 |
+| 140 | 0 | 1 |
+| 141 | 0 | 1 |
+| Total | 2 | 3 |
+
+Data fixes for the lead:
+
+- `materials.csv:427`, R and S grid, change `used_days` from `137` to `137 138`.
+- `materials.csv:428`, P, Q and R, change `used_days` from `138` to `138 139`.
+- `materials.csv:430`, V card, change `used_days` from `139` to `139 140`. Expand its note to preserve the original marked card for the private return and parallel-pair repair.
+- Keep all corresponding item IDs, goals, codes, keys and wrong-answer rows. No assessment demand needs to change.
+- Preserve `handbacks.csv:162-165` as discussed in the section report. If a repair moves to a different part on the shortened schedule, record that exception in the corresponding `note`.
+
+For the layer above: The ten-minute handback discrepancy is reported against the section plan. No further change to the unit, scope, frame or progression is needed. The existing 45-minute course guidance supplies the missing synthesis requirement.
+
+Checked / not checked:
+
+- **Day 138.** I1 at line 31 retrieves grade 4 shape properties and decimal comparison. I2 at lines 41-43 checks every sheet and retries omissions. I3 at lines 47-51 provides `5 + 13 = 18` independent minutes after the guided repair. I4 at lines 61-63 and 93 leads to day 139 line 47. Day 137 line 91 names the incoming A, D and E repairs, all present at day 138 line 47.
+- **Day 139.** I1 at line 31 gives independent standard multiplication and feedback. I2 at lines 41-43 checks every diagram, with a concrete repair for G. I3 at lines 47-53 provides `4 + 1 + 10 = 15` independent minutes for a student receiving both repairs. I4 at lines 63-65 and 95 leads to day 140 lines 31 and 47. The no-printer problem is listed above.
+- **Day 140.** I1 at line 31 retrieves decimal addition and the inclusive condition. I2 at lines 41-43 checks the missing link and the first guaranteed parallel pairs. I3 at lines 47-51 provides `5 + 13 = 18` independent minutes after repair. I4 at lines 61-63 and 93 leads to day 141 lines 31 and 47.
+- **Day 141.** I1 at line 31 retrieves division and inheritance. I2 at lines 41-43 checks every rectangle and supplies a counterexample repair. I3 at lines 47-51 provides `5 + 13 = 18` independent minutes after repair. I4 at lines 61-63 and 93 is received at `d142.md:48-52,97`, including the held feedback for an owed hierarchy. Only the receiving handoff was checked on that day.
+- **E138, `s10-X138`.** The two tests are taught at `d138.md:31,35-43,49`. Checked the mixed strip, earlier drawings, chart, student prompts and `sort.md:11`. The new marks yield Q and R for equal sides and P and R for right angles. Neither completed list is supplied.
+- **E139, `s10-X139`.** The definition, placement and reason are taught at `d139.md:35-43,49-53`. Checked the marked teaching example, loops, counts, partner prompt and `v.md:11`. The legend explains notation. It leaves the placement and justification to the child.
+- **E140, `s10-X140`.** The rhombus link is established at `d139.md:37,53`. The direction of inheritance is taught at `d140.md:35-43,51`. Checked the covered chart, chain, counterexample, notebook prompts and partner claim. The exit supplies a new property. It requires students to select and justify the link. No worked opposite-length inheritance answer appears.
+- **E141, `s10-X141`.** The rectangle and square tests are taught at `d141.md:35-43,49-51`. Checked the three fully marked cards, overlapping loops, student prompts, partner descriptions and `w.md:11`. W supplies four right-angle marks and adjacent lengths 12 and 15. The student must use both pieces of evidence. The key accepts the correct two decisions.
+- **Timing and one adult.** Days 138, 140 and 141 total `7 + 10 + 8 + 23 + 7 + 5 = 60`. Day 139 totals `5 + 10 + 8 + 25 + 7 + 5 = 60`. The fifteen pairs operate simultaneously. Day 141's trade uses `2 × (1 + 2) + 1 = 7` minutes per pair. All four exits reserve `5 − 0.5 − 0.5 = 4` minutes for the prompt and independent answer after passing and collection. Marking is `30 × 16 = 480` seconds, eight minutes. Home paths each total 35 minutes. These are paper feasibility checks, not measured classroom times.
+- **Reading and access.** Using `lesson.py`'s `words()` on student text, item stems, relevant figures and a previous owed prompt gives conservative totals of 240, 189, 183 and 198 words respectively, all below 350 even before excluding read-aloud text. Checked enlarged figures, dictation, directed drawing, private feedback and public passes. No unsafe materials or personal disclosures were required.
+- **Mechanical checks.** Both requested day-shape reports identified only days 52, 75, 76 and 97 elsewhere. Interleaving was reported course-wide as advisory. `frame.py check math-grade-5` returned zero failures. The repository-wide `lesson.py check` remained unfinished. The same course-filtered checks returned zero failures for the four assigned days and all section pieces. Browser-generated print dimensions were not checked because printing would create files.
+- The linked source pages were checked as listed in the section report. The curriculum's anticipated misconceptions are marked from memory. The timing estimates remain untested. No files were changed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:math-grade-5:138": {"courses/math-grade-5/u10-2/d138.md": "fc3a0f8b7b86516c"}, "day:math-grade-5:139": {"courses/math-grade-5/u10-2/d139.md": "9cbf3b65dd1e4ae6"}, "day:math-grade-5:140": {"courses/math-grade-5/u10-2/d140.md": "cca1a8fa95eed44a"}, "day:math-grade-5:141": {"courses/math-grade-5/u10-2/d141.md": "b08b9ef8ab300d95"}} -->

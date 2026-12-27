@@ -24,7 +24,11 @@ Counts support replacement only with evidence of losses or tracking. Profiles he
 
 ## The errors, in plain words
 
-Use successive five-minute slots for D and E on day 22 and revisit E on day 23. On day 25 run three pairs of five-minute repairs in parallel. Lead the largest group. Give each student one matching strip before the ten-minute matter check.
+Use successive five-minute slots for D and E on day 22 and revisit E on day 23. On day 25 run three pairs of five-minute repairs in parallel. Lead the largest group. Give each student one matching strip before the ten-minute matter check. If both papers are secure, give the function strip.
+
+If the day 23 ticket shows both B and E and the assessment needs a different repair, use round one for the assessment, round two for B and the layout slot for E. Allow three minutes per comparison and two to correct the corresponding arrow alone with evidence. For a shortened or home lesson, move E to five supervised minutes in day 25 advisory after scoring the completed assessment and before the response lesson. Use a copy of the student's claim. Keep the one-minute ticket return, independent ring and assessment strip.
+
+For three repairs at home only, start advisory with three extra minutes before E. Return the ticket and both assessment responses privately. Give one minute per paper to mark a weak link. After these eight supervised minutes, replace Return and Compare at home with the two five-minute rounds for the assessment and B. Keep 15 minutes for the ring and 15 for the exit ticket including readiness.
 
 ## Supplies for the section
 
