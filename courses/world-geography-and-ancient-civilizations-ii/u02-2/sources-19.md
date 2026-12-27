@@ -24,7 +24,9 @@ North up. Shading shows land. Pointers locate places. A star would mean independ
 
 17B, Natural Earth land, public domain. Curio Class labels.
 
-**Port register, made up.** On the day of a reported voyage, officials tracking departures list two teachers boarding a ship.
+**Coastal journey, made up.** A made-up account says two teachers sailed from Harbor A through Harbor B to Harbor C. An independent dock record from that season names both teachers at Harbor B. (a) Which part of the account does it support? (b) What remains uncertain?
+
+**Port register, a different made-up voyage.** On the day of a reported voyage, officials tracking departures list two teachers boarding a ship.
 
 Which part of the journey could this register support? Use its timing and purpose.
 
