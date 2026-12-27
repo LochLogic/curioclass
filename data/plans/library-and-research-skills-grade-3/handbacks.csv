@@ -113,3 +113,15 @@ from_day,to_day,what,where,minutes,error,note
 28,29,s04-E5,Set-up,0,D,Return privately before day 29 at the library table. Allow two minutes together for the packet outside class. Regroup on day 30.
 28,29,s04-E6,Set-up,0,E,Return privately before day 29 at the library table. Allow two minutes together for the packet outside class. Regroup on day 30.
 28,29,s04-E7,Set-up,0,F,Return privately before day 29 at the library table. Allow two minutes together for the packet outside class. Regroup on day 30.
+29,30,sC-E29a,Warm-up,2,A,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29b,Warm-up,0,B,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29c,Warm-up,0,A,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29d,Warm-up,0,F,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29e,Warm-up,0,I,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29f,Warm-up,0,A,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29g,Warm-up,0,B,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29h,Warm-up,0,C,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29i,Warm-up,0,D,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29j,Warm-up,0,H,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+29,30,sC-E29k,Warm-up,0,J,"One packet. Open and act on the cue during the first two minutes, including retrieval. Revisit one priority in the second group period."
+30,30,sC-X30,Exit ticket,0,,"After marking, return slips privately the same day. Give two minutes together at the library table outside class to use the cue."
