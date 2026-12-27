@@ -168,7 +168,7 @@ from_day,to_day,what,where,minutes,error,note
 143,144,s10-X143,On your own,5,,Return privately at opening. Two minutes on starts and matching rows. Three on two leads.
 144,145,s10-X144,On your own,10,,Return privately at opening. Compare successive gaps.
 145,146,s10-X145,On your own,10,,Return privately at opening. Check rows and scales.
-146,147,s10-X146,On your own,5,,Return privately at opening. Reconnect readings and units.
+146,147,s10-X146,On your own,5,,Return privately at opening or in the first two minutes of area repair on a short day. Reconnect readings and units.
 147,148,s10-X147,Launch,0,,Return privately at opening. Keep face down until response day.
 149,150,s10-X149a s10-X149b s10-X149c s10-X149d s10-X149e s10-X149f s10-X149g s10-X149h s10-X149i s10-X149j s10-X149k s10-X149l s10-X149m,Warm-up,0,,Return the assigned slip and revised checks privately before day 150.
 142,144,s10-H1Qa s10-H1Qb,On your own,4,,Return written feedback privately. Revise beside originals. Score day 148. Return decisions day 149.
