@@ -20,3 +20,12 @@ E2-PRO-TR-07,repair,debug,"Trace from the signal, locate the first faulty block,
 E2-PRO-RD-06,jobs,explain,"Locate and explain the event, enclosed actions and pass count",3,3.1
 E2-PRO-RD-06,story,describe,"Recount plan, first block, test and decision in order",3,3.1
 E2-PRO-RD-06,credit,credit,Identify own work and help received,3,3.1
+E2-DAT-DC-08,method,compare,Connect ways to collect data with what the records tell.,4,4.1
+E2-DAT-DC-08,kind,compare,Group amounts and descriptions and compare records.,4,4.1
+E2-DAT-DI-09,ask,refine,Make a question that data can settle.,4,4.1
+E2-DAT-IM-10,invite,explain,Trace how a collection method can leave out choices.,4,4.1
+E2-ALG-ML-02,guess,predict,Use the first feature separating all training labels.,4,4.1
+E2-ALG-ML-02,miss,explain,Trace a wrong guess back to missing examples.,4,4.1
+E2-PRO-TR-07,repair,locate,Trace the first block causing the extra action.,4,4.1
+E2-PRO-VD-05,name,name,Give a lasting name for the information in both views.,4,4.1
+E2-PRO-VD-05,value,compare,Tell whether the value changes between views.,4,4.1
