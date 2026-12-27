@@ -5,7 +5,7 @@ unit: 15.1
 stretch: 15
 version: draft 1
 credit: ours
-teacher_note: Use four spaces in order for the private note. Leave the final pair for revision. Keep separate from the chart.
+teacher_note: Before distribution write the child’s folder number on the outside of the folded note. Keep it visible at collection. Use four spaces in order for the private note. Leave the final pair for revision. Keep separate from the chart.
 ---
 
 # Next week

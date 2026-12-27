@@ -5,7 +5,7 @@ unit: 15.1
 stretch: 15
 version: draft 1
 credit: ours
-teacher_note: Date both five-space rows before use. Point to today. Top spaces take move, cue and helper. Below the weeks use separate spaces for the reason, helper retry and revisions. Cover everything except the requested data.
+teacher_note: Date both five-space rows before use. Before distribution write the child’s folder number on the outside so it stays visible when collected closed. Point to today. Top spaces take move, cue and helper. Below the weeks use separate spaces for the reason, helper retry and revisions. Cover everything except the requested data.
 ---
 
 # My school chart

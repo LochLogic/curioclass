@@ -9,7 +9,7 @@ credit: ours
 
 # Private record
 
-Copy five sets. Keep rows in the same order. Enter day and form under Heard today for six children each lesson. For each step use shown, shown with help or not yet seen. Access alone is independent. Mark shown with help when a step appears on some tries or only after a cue. Record partial evidence in words. Leave an unobserved action blank. Use first teaching marks for feedback only.
+Copy five sets. Keep rows in the same order. Enter day and form under Heard today for six children each lesson. On 75 and 76 sort for feedback only. Record the first gap in its column on 75 or the affected step cell on 76. Keep every response for review. Use other step cells only for exceptional evidence. Date observed actions below. On 78 mark each scored component separately. Use shown, shown with help or not yet seen. Access alone is independent. Mark shown with help when a step appears on some tries or only after a cue. Record partial evidence in words. Leave an unobserved action blank. Use first teaching marks for feedback only.
 
 | Name | Heard today | 75a | b | c | d | First gap |
 |---|---|---|---|---|---|---|
@@ -67,4 +67,4 @@ Observe six daily in each school week. Allow 90 seconds to set up and collect pl
 |      |      |      |      |      |      |      |      |
 |      |      |      |      |      |      |      |      |
 
-Give pictured feedback on 77 and return in the next school routine for revision. On 78 compare telling with observation privately. Count no ticks toward a grade. Allow an hour for 30 records. Carry action evidence to 83. Return covered work on 84.
+Return the chart with its first feedback picture in the day 77 opening. Allow private revision before cleanup on 383. Return chart and note with fuller pictured feedback on 384 for another revision. On 78 compare telling with observation privately. Count no ticks toward a grade. Allow an hour for 30 records. Carry action evidence to 83. Return covered work on 84.
