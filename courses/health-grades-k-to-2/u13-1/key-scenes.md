@@ -38,6 +38,8 @@ After all calls are secure, show just the responder at the end of *Two play area
 
 Use the left box first. Leave the right box for changes. Keep the last picture from *A trip to the center* hidden. On day 65, after all answers to 12 are covered, show just that trusted adult. “A helper is here.” Hide it again. Repeat after securing 13. On day 66 wait until revisions are in.
 
+Credit any true danger or protection a child names for 12 to 17. “It's a rule” or “An adult said so” alone isn't enough.
+
 **E12** A child is outside after leaving a fire by a safe exit. Why stay outside?
 
 **E13** A child's sleeve catches fire. Why would rolling after stopping and dropping help?
