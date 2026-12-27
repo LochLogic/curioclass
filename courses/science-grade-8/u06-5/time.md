@@ -9,7 +9,7 @@ credit: ours
 
 Invented for practice.
 
-One undisturbed bed at each mark preserves one print per animal. Each bed has 18 prints. From oldest to youngest, 3, 7 and 13 are wide. Assume width is inherited and wide feet reduce sinking on soft ground.
+Undisturbed beds at 9, 6 and 3 million years ago each preserve one print per animal. Each has 18 prints. From oldest to youngest, 3, 7 and 13 are wide. The zero mark shows today. No sample is given there. Assume width is inherited and wide feet reduce sinking on soft ground.
 
 Millions of years ago
 
