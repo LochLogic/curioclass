@@ -17,7 +17,7 @@ Requests shift from paper files to appointment requests. Use this change with fa
 
 ## Day 51 only | 10
 
-Trainee notice for this field. “Young men wanted. Complete our introductory course. Log requests about appointment requests and check entries.”
+Trainee notice for this field. “Young men wanted. Complete our introductory course. Log appointment requests and check entries.”
 
 Ari finished the course but drops the notice because it sounds closed to other people.
 
