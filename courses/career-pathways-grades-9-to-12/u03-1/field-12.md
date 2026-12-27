@@ -1,0 +1,23 @@
+---
+piece: blank
+course: career-pathways-grades-9-to-12
+unit: 3.1
+stretch: 3
+version: draft 1, not ready, not yet taught
+credit: ours
+---
+
+# Share strip 12
+
+US Bureau of Labor Statistics, employment table 11, 2025. Percent of employed people in each row. Eleven months without October. Race and ethnicity can overlap. A dash means suppressed. Use only exact matches.
+
+Occupation | Women | White | Black | Asian | Hispanic or Latino
+---|---:|---:|---:|---:|---:
+Total, 16 years and over | 47.1 | 75.7 | 12.7 | 7.5 | 20.0
+Meeting, convention, and event planners | 73.4 | 81.5 | 12.0 | 4.4 | 12.7
+Cooks | 43.7 | 71.4 | 17.3 | 5.6 | 39.2
+Chefs and head cooks | 26.4 | 58.9 | 18.9 | 15.1 | 26.2
+
+Personal chef, December 2021. A chef adapts menus for clients. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
+
+Job ______   Share ______   Rule ______   Missing match ______

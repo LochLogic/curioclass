@@ -3051,3 +3051,18 @@ Lemay: "yes, try the new combined version on the next four sections. then check 
 - **The path.** Codex writes. The same agent checks its days for the common faults, then shows its work (`docs/pipeline/shared/curriculum/lane-reads/SELF.md`). A new agent reads and fixes what it found. Another new agent confirms, with two fix rounds at most. Claude does the final read, makes the small fixes and sends large ones back.
 - **The switch.** `combined.txt` beside the lane worktrees: `trial 4` now, `all` for every lane.
 - **Pass marks, set before the trial.** (1) The first fresh Codex read finds at most 1.0 serious fault a day of lessons; 15 sections read on December 26 averaged 1.4 (85 faults in 62 days). (2) Claude's final read finds fewer than 6 a section, the count for US History 1.3. (3) At least three of the four are clear, or down to one fault, after two fix rounds. (4) The Codex pool used for each day of lessons does not rise much. It rolls out when 1 and 2 hold and 3 and 4 are no worse than before.
+
+## 2026-12-26, one size test on statistics
+
+Lemay asked for a one-time test of how large a lane's jobs can be, on the statistics sections and days. The lesson job stopped at the ledger gate: 12 ideas it builds on are planned only in Algebra I, Algebra II, Geometry and math grade 6. Asked whether to skip that rule once for the test, Lemay: "Yes, we can do the other half of the test".
+
+- **What it covers.** Statistics days 1 to 17, once. The gate itself is unchanged and stays closed for every other day and course.
+- **Where the lessons go.** They stay on `lane/statistics` and are not merged or published. Before any of them are used, they are checked against the earlier courses' written lessons.
+
+## 2026-12-26, a novel is held by minutes, not by the page cap
+
+Lead's reading of two rules already in force, after a lane failed ELA grade 7 section 1.5 six times by counting the novella inside the 400-word page cap.
+
+- **The page cap** (LESSON-DAY.md) covers the page, sheets, slips and questions one student reads alone.
+- **A novel or other long class text** is held by "Reading fits the minutes" in the course's DEFAULTS.md, about 120 words a minute, inside the day's own parts.
+- Neither limit changes. A day whose reading does not fit its minutes still fails.
