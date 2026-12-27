@@ -1092,3 +1092,8 @@ s03-X9,I drew it well so everyone understands.,,,J,Trace the first mismatch to t
 s03-X9,123 jobs.,,,K,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,The overall gap already measures that.,,,L,Trace the first mismatch to the printed evidence. Use the register repair.
 s03-X9,The forecast confirms it.,,,M,Trace the first mismatch to the printed evidence. Use the register repair.
+s02-X209,Thirty-seven plants,,,E,Identify days as the duration and count back from the delivery deadline.
+s02-X230,Cleaning time can be dropped,,,G,Restore the cleaning interval before checking the arrival time.
+s02-X241,Leave out the landing,,,G,Reserve the required level space before testing the sloped run.
+s02-X252,One post is almost enough,,,H,Test whether the proposed coverage serves every additional visit.
+s02-X295,Every program accepts all training,,,C,Compare the claimed transfer with the receiving program's confirmed credits.
