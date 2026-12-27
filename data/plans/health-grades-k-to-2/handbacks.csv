@@ -383,3 +383,4 @@ from_day,to_day,what,where,minutes,error,note
 78,84,s15-E4,Groups,,D,Return covered with unit 14 in one shared block. Retry first gap.
 78,84,s15-E5a,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
 78,84,s15-E5b,Groups,,E,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-P78-2,Groups,,,Return the separate retry scrap with the covered sheets. Use it only for feedback on the first gap. An action may be shown in class instead.
