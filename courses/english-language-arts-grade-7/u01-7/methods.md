@@ -7,6 +7,8 @@ credit: U.S. Geological Survey, Klamath Dam Removal Studies, public domain text
 ---
 # Klamath Dam Removal Studies | U.S. Geological Survey
 
+**Word help, added by Curio Class.** Turbidity is cloudiness. A surrogate is a stand-in. Riparian means along a river. Geomorphology is landforms and their changes. Scour is wearing away. Deposition is settling of material.
+
 **1.** How will suspended sediment transport change?
 
 In collaboration with the Yurok and Karuk Tribes, six continuous monitoring stations were established to measure suspended sediment transport using turbidity as a surrogate measurement. Suspended-sediment transport before, during, and after dam removal will be computed, and changes in transport will be calculated.

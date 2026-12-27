@@ -1,0 +1,6 @@
+STATUS: PASS
+RIPPLE: none
+
+Lead's final read. The contributor read's fourteen faults and their fixes were checked against the pages: warm-up minutes, throw counts, goal cards, equal cues, two-meeting short days and second-miss repair. kit21, plan and lesson checks pass.
+
+<!-- read-hashes {"section:physical-education-grades-k-to-2:16.1": {"courses/physical-education-grades-k-to-2/u16-1/counters.md": "6d9a7561e482fa45", "courses/physical-education-grades-k-to-2/u16-1/family.md": "eb829cb9370e6594", "courses/physical-education-grades-k-to-2/u16-1/helper.md": "beeeb11df03af3e6", "courses/physical-education-grades-k-to-2/u16-1/opener.md": "53a3165c8388d25b", "courses/physical-education-grades-k-to-2/u16-1/overhand.md": "4267c0d88a4983ce", "courses/physical-education-grades-k-to-2/u16-1/plan.md": "4a630d9bbad98d4b", "courses/physical-education-grades-k-to-2/u16-1/record.md": "41f6c4f4c45f9356", "courses/physical-education-grades-k-to-2/u16-1/round.md": "32ce7022a0fe298a", "courses/physical-education-grades-k-to-2/u16-1/steps.md": "6a5d397f75ee88dd", "courses/physical-education-grades-k-to-2/u16-1/wall.md": "96fd695e9eca6790", "docs/courses/physical-education-grades-k-to-2/u16-1.md": "e7c32b8dc76a9a22"}} -->

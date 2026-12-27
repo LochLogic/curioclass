@@ -11,3 +11,12 @@ day,idea,kind,note
 10,A reserved minute can pass before its user arrives.,hidden,Beck arrives when the second square begins and cannot recover the first square.
 11,A rule can save a turn for someone who has not arrived yet.,hidden,One spot is available. Arrival order and list order can differ.
 12,A repeat runs to its count before the next choice happens.,moves,Following each step in turn shows whether a greeting also repeats.
+13,A blocked move leaves the player on the same square.,hidden,The second test still sees the empty square under the player.
+14,A run can miss the path that changed.,many tries,Try starts that reach different actions and check which one actually changed.
+15,The first comment records two jobs without causing an action.,hidden,Follow the run from rest to see where the first action begins.
+16,A working change can leave the request unanswered.,many tries,Choose a starting case that reaches the requested action.
+17,The same upward move stops in a different place when the roof is shut.,moves,Compare the balloon’s last position with and without the opening.
+18,The new value replaces the old one while the label stays put.,hidden,Follow the old value through an addition and through a pause.
+19,The first bad action can follow the question that caused it.,hidden,Look back from the first extra point to the test that allowed it.
+20,A build that matches one trial can fail on another start.,many tries,The two starts need to exercise different paths from rest.
+21,A repair must still work when the other path runs.,many tries,A second start can expose a change that only fixed the first case.

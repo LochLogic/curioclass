@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-grade-2
+unit: 5.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Keep needs face down. Use this as the first exit box with the day page cue.
+---
+# Pool gate
+
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 720 350" role="img" aria-label="Pool gate"><g fill="none" stroke="#193e50" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.0" y="3" width="174.0" height="154" rx="4"/><g transform="translate(90.0 65.0) scale(1)"><path d="M-39 36V-33H39V36M-39 8H23"/><rect x="-24" y="-29" width="48" height="29" rx="4"/><text x="0" y="-6" font-family="Helvetica" text-anchor="middle" font-size="24" stroke="none" fill="#152f44">12</text></g><text x="90.0" y="148" font-family="Helvetica" text-anchor="middle" font-size="24" stroke="none" fill="#152f44">Before</text><rect x="183.0" y="3" width="174.0" height="154" rx="4"/><g transform="translate(270.0 65.0) scale(1)"><g transform="translate(-46 0) scale(1)"><circle cx="0" cy="-23" r="11" fill="none"/><path d="M0 -12V12L-15 34M0 12L16 33M-16 5L0 -6L21 2"/></g><g transform="translate(23 0) scale(0.84)"><path d="M-28 27V-26H28V27"/></g></g><text x="270.0" y="148" font-family="Helvetica" text-anchor="middle" font-size="24" stroke="none" fill="#152f44">In</text><rect x="363.0" y="3" width="174.0" height="154" rx="4"/><g transform="translate(450.0 65.0) scale(1)"><g transform="translate(-46 0) scale(1)"><circle cx="0" cy="-23" r="11" fill="none"/><path d="M0 -12V12L-15 34M0 12L16 33M-16 5L0 -6L21 2"/></g><g transform="translate(23 0) scale(0.84)"><path d="M-28 27V-26H28V27"/></g></g><text x="450.0" y="148" font-family="Helvetica" text-anchor="middle" font-size="24" stroke="none" fill="#152f44">In</text><rect x="543.0" y="3" width="174.0" height="154" rx="4"/><g transform="translate(630.0 65.0) scale(1)"><path d="M-39 36V-33H39V36M-39 8H23"/><rect x="-24" y="-29" width="48" height="29" rx="4"/><text x="0" y="-6" font-family="Helvetica" text-anchor="middle" font-size="24" stroke="none" fill="#152f44">14</text></g><text x="630.0" y="148" font-family="Helvetica" text-anchor="middle" font-size="24" stroke="none" fill="#152f44">After</text><rect x="5" y="172" width="710" height="170" rx="4"/></g></svg>
