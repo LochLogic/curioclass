@@ -11,11 +11,11 @@ credit: ours
 
 Public domain. Invented headlines for comparison. “Hall opens today.” “Hall still closed.”
 
-**21-ANN. Reform.** Trouble raising money and regulating commerce led to proposals for a commercial meeting. In September 1786 commissioners at Annapolis called for broader changes at Philadelphia.
+**21-VA and 21-ANN. Reform.** Congress struggled to raise money and regulate trade. In January 1786, before the Massachusetts court closures, Virginia proposed a meeting on commerce. That September, during the unrest, commissioners at Annapolis called for wider revision at Philadelphia.
 
 **Unrest.** In 1786 indebted Massachusetts farmers blocked courts that handled claims against them. Interrupted proceedings alarmed people who feared spreading disorder. The crisis continued into 1787.
 
-Curio Class summaries from the Annapolis report, National Archives and The American Yawp.
+Curio Class summaries from Virginia’s resolution, the Annapolis report, National Archives and The American Yawp.
 
 Pressure ______ led to ______ because ______
 

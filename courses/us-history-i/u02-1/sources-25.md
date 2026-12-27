@@ -11,9 +11,17 @@ credit: ours
 
 20-CON. Public domain excerpt with Curio Class summary.
 
-**The Puyallup Tribe’s account.** Access to salmon connects fishing, food and the authority of a nation to govern itself. The Medicine Creek Treaty of 1854 reserved fishing rights. Reserved means kept. Tribal fishers defended those rights when officials interfered. In 1974 Judge George Boldt reaffirmed treaty fishing rights. The Puyallup Tribe continues to defend salmon and treaty rights.
+**Salmon and justice.** The Level 1 guide describes abundant salmon at treaty time. As runs declined, Northwest nations faced the loss of food, livelihoods and ways of life.
 
-Curio Class summary from the Puyallup Tribe.
+**The Puyallup Tribe’s account.** Generations fished these rivers before the 1854 Medicine Creek Treaty. In it, nations reserved fishing rights at their usual places. Reserved means kept.
+
+During the Fish Wars, officials arrested Tribal fishers off reservations. Fishers held fish-ins to defend treaty rights. In 1970 officers attacked fishers and allies at a Puyallup River camp. The United States sued Washington.
+
+In 1974 Judge George Boldt reaffirmed treaty fishing rights. The treaty nations were entitled to half the harvestable salmon and steelhead and gained an equal voice in managing fisheries with the state.
+
+The Tribe describes that split as losing half of what was rightfully theirs. Warming water and pollution still threaten salmon. Today the Puyallup Tribe raises salmon and defends treaty rights.
+
+Curio Class summary of the Puyallup Tribe’s 50-year reflection.
 
 **The Nisqually Indian Tribe’s account.** Salmon sustain Nisqually life. The Nisqually Indian Tribe cares for fisheries on the Nisqually River. Its government helps determine what happens to the resource.
 

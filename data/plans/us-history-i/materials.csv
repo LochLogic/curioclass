@@ -90,7 +90,7 @@ sources 20,20,20,folder,student,Use printed text if offline. Keep only raw recor
 sources 21,21,21,folder,student,Use printed text if offline. Keep only raw records for later citation.
 sources 22,22,22 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
 sources 23,23,23 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
-sources 24,24,24 32,folder,student,Use printed text if offline. Keep only raw records for later citation.
+sources 24,24,24 25 32,folder,student,Use printed text if offline. Return the table with the day 24 ticket for day 25. Keep only raw records for later citation.
 sources 25,25,25,folder,student,Use printed text if offline. Keep only raw records for later citation.
 sources 26,26,26,folder,student,Use printed text if offline. Keep only raw records for later citation.
 sources 27,27,27,folder,student,Use printed text if offline. Keep only raw records for later citation.
