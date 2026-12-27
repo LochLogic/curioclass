@@ -10,6 +10,8 @@ teacher_note: Teacher only. Cover all but the current account. Use the robin mod
 ---
 # Private reading cards
 
+**278, invented rain story.** “Rain falls. A little bird calls. Its parent spreads a wing over the little bird to keep it dry.”
+
 **279** When the young robin cheeps, the adult can feed it.
 
 **X281** Read twice. “A robin chick in a nest on a low branch gives two short calls. The adult drops food into its mouth.” Name “Signal” and “Response.” “How would you fill this map?” 
