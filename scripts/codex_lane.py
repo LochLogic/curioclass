@@ -20,8 +20,9 @@ every job and hands the new failing lines back to the same Codex session once, t
 files (the course's docs/courses/<course>/ and data/plans/<course>/ paths, its docs/reviews/ reports, and the shared
 defects and ELA text tables), under one lock shared with every lane and the lead (lead-commit). A job never runs git.
 Since 2026-12-01 (later.csv L179) nothing is pushed to main: each push first merges origin/main in, then goes to the
-branch lane/<subject> (lead-commit: lead/lane-commits), and the lead merges it by pull request once its gate check is
-green. A job waits while another agent holds its unit: a unit/<course>-uNN branch on origin (AGENTS.md "Who commits").
+branch lane/<subject> (lead-commit: lead/lane-commits). The lead merges the finished lanes in one pull request about
+every three hours (scripts/lane_batch.py). A job waits while another agent holds its unit: a unit/<course>-uNN branch on
+origin (AGENTS.md "Who commits").
 
 Key reads: before each KEY session, the lane runs scripts/keyread.py draw outside the reader's sandbox, with the
 unit's directions file if present. A failed draw waits for the lead, then tries again before starting the reader.
@@ -477,7 +478,7 @@ class Lane:
                                        'read; the lead adds %s to data/lanes/cleared.txt when it passes'
                                   % (course, self.subj, key))
 
-    def one_job(self, course, step, text, msg, gated=False):
+    def one_job(self, course, step, text, msg, gated=False, still=None):
         """Run one Codex job outside a queue (skills content, retrofit): waits out the soft floor and usage limits,
         hands new gate lines back once when gated, commits, logs usage. (result, sha), or None when stopped."""
         while True:
@@ -496,6 +497,8 @@ class Lane:
                     self.codex(probe, 'Reply with the single word OK. Do nothing else.', model_opts('KEY'))
                 self.pause_until = time.time() + LIMIT_PAUSE
                 continue
+            if still and not still():         # its reason went away during a wait (fixed and passed elsewhere)
+                return 'stale', ''
             if gated and not dirty(course):
                 self.gate(course)
             before, t0 = dict(porcelain()), time.time()
@@ -1066,9 +1069,14 @@ class Lane:
                 self.log('%s %s: read failed; Codex fix round %d of %d on its FIRMs'
                          % (course, sec, rnd, FIX_ROUNDS))
                 self.acted += 1
-                res = self.one_job(course, step, text, 'read fix %s %s round %d' % (course, sec, rnd), gated=True)
+                res = self.one_job(course, step, text, 'read fix %s %s round %d' % (course, sec, rnd), gated=True,
+                                   still=lambda: self.still_failed(course, sec))
                 if res is None:
                     return None
+                if res[0] == 'stale':
+                    self.log('%s %s: passed elsewhere while this lane waited; the fix is dropped' % (course, sec))
+                    self.drop_fix(key)
+                    return 'ok'
                 if self.rewrite_on():
                     self.record_plan(course, sec)
                 if not res[1]:
@@ -1128,6 +1136,13 @@ class Lane:
             if past:
                 pend['past'] = past
             self.save_fix(key, pend)
+
+    def still_failed(self, course, sec):
+        """True while a node of the section still shows a failed read, read fresh from disk: a lane that slept through
+        a usage limit (2026-12-26) went on to 'fix' sections Claude had passed and merged meanwhile."""
+        reset_reads()
+        sn, days = section_nodes(course, sec)
+        return any(node_state(n) == 'fail' for n in [sn] + [x for _, x, w in days if w] if n)
 
     def save_fix(self, key, pend):
         fixes = self._json('read-fixes.json')
@@ -2753,7 +2768,9 @@ class gitlock:
 def push(log, branch):
     """Push the work to its own branch, never to main (AGENTS.md "Who commits", later.csv L179): a lane pushes
     lane/<subject>, the lead's lead-commit pushes lead/lane-commits. Main's latest is merged in first, so the branch's
-    pull request merges cleanly; its pull request auto-merges once the gate passes (auto_pr)."""
+    pull request merges cleanly. A lane's branch opens no pull request of its own: the lead checks the finished lanes and
+    merges them together about every three hours (scripts/lane_batch.py; Lemay, 2026-12-26). CURIO_LANE_PR=1 brings
+    back one auto-merging pull request per lane (auto_pr)."""
     code, out = git('pull', '-q', '--no-rebase', '--no-edit', 'origin', 'main')
     if code:
         git('merge', '--abort')
@@ -2761,8 +2778,13 @@ def push(log, branch):
     code, out = git('push', '-q', 'origin', 'HEAD:refs/heads/' + branch)
     if code:
         log('push held (the commit stays local; the next push carries it): %s' % out.strip()[:200])
-    else:
+    elif own_pr(branch):
         auto_pr(log, branch)
+
+
+def own_pr(branch):
+    """True when a pushed branch opens its own pull request: every branch but a lane's, unless CURIO_LANE_PR=1."""
+    return not branch.startswith('lane/') or os.environ.get('CURIO_LANE_PR', '0') == '1'
 
 
 def auto_pr(log, branch):
@@ -2976,7 +2998,7 @@ def _self_test_lane(R, stamp, chain):
         return True, False, script.pop(0)
     fixes = {}
 
-    def fake_job(course, step, text, msg, gated=False):
+    def fake_job(course, step, text, msg, gated=False, still=None):
         events.append(('job', course, step, text))
         act = fixes.pop(step['num'], None)
         if act:
@@ -3217,7 +3239,7 @@ def _self_test_loop(R, stamp, old_dir):
         events.append(('read', course, brief.read_text(encoding='utf-8')))
         return True, False, script.pop(0)
 
-    def fake_job(course, step, text, msg, gated=False):
+    def fake_job(course, step, text, msg, gated=False, still=None):
         events.append(('job', course, step, text))
         act = fixes.pop(step['num'], None)
         if act == 'stop':
@@ -3274,6 +3296,24 @@ def _self_test_loop(R, stamp, old_dir):
     assert lane.read_section(c, '1.3') == 'ok' and not script and jobs() == ['rd1.3f', 'rd1.3f2', 'rd1.3f2']
     reset_reads()
     assert node_state('day:%s:5' % c) == 'pass' and lane._json('read-fixes.json') == {}
+
+    # 15a. a lane's branch opens no pull request of its own (2026-12-26); any other branch still does
+    assert not own_pr('lane/sel') and own_pr('lead/lane-commits')
+    # 15b. a section that passes elsewhere while the lane waits for its pool is not fixed (2026-12-26)
+    seen = []
+
+    def stale_job(course, step, text, msg, gated=False, still=None):
+        seen.append(still())                    # failed at pickup
+        stamp.add('day:%s:5' % c, 'docs/reviews/r.md', 'Claude final read')      # passed during the wait
+        seen.append(still())
+        return 'stale', ''
+    _w(R / 'courses' / c / 'u01-3' / 'd005.md', 'day 5 edited\n')
+    script[:] = [rep_('FAIL', 'Line: days %s 5' % c, 1)]
+    lane.one_job = stale_job
+    assert lane.read_section(c, '1.3') == 'ok' and not script
+    assert seen == [True, False] and lane._json('read-fixes.json') == {}, seen
+    lane.one_job = fake_job
+    reset_reads()
 
     # 16. a fix round that changes no file ends the loop
     events.clear()

@@ -5,7 +5,7 @@ unit: 10.1
 stretch: 10
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Enter dates. In regular periods hear ten daily on 242 to 244. With the extra time in the opener use rows 1 to 4 on 241, 5 to 14 on 242, 15 to 24 on 243, 25 to 29 on 244 and 30 on 245. Arrange private makeups before feedback.
+teacher_note: Enter dates. First ten on 242, next ten on 243, last ten on 244. Arrange private makeups before feedback.
 ---
 # Private visits
 
