@@ -9,7 +9,7 @@ teacher_note: Teacher only. Read prompts once from the day. Keep this guide behi
 ---
 # Private visit guide
 
-Seat ten new speakers daily. Screen the build for two minutes. Allow 45 seconds for each prompt and reply and ten seconds to mark and switch. Ten visits take 16 minutes 40 seconds. Allow extended turns during the private check on 271.
+For 30-minute periods seat ten new speakers daily. Screen the build for two minutes. Allow 45 seconds for each prompt and reply and ten seconds to mark and switch. Ten visits take 16 minutes 40 seconds. Allow extended turns during the private check on 271.
 
 Draw silently on blank paper. Keep order marks off the sketch.
 
@@ -22,3 +22,24 @@ Draw silently on blank paper. Keep order marks off the sketch.
 Cover the drawing. Offer one private pair of views. Read item 3 from the day. At 5 and 6 use "Tell me about these places by comparing them." Hide the card and uncover the drawing for item 4. Keep the drawing covered between turns.
 
 For everyone on 270 read twice before item 1. "The water goes all the way around this land. A hill rises at one end." Gather those sheets before opening the map page. Point out the heading and caption spaces. Read item 2 from the day. Return the same page without comments on 271.
+
+<style>body.student {font-size:11pt;line-height:1.3}</style>
+
+## Five visit days with 20-minute periods
+
+Keep the same two-minute screened build and 100 seconds per child. Use day 269’s description prompt and day 271’s recount prompt. Keep both responses and all four time links. Seal each row separately. For an alternative sketch the same places from another angle with the object on the opposite panel. Withhold feedback until all 30 visits end.
+
+**268 and 269.** Six visitors daily, each paired with a nonvisitor. Keep five minutes to open and three to exit. Skip Another try. On 268 return cues and retrieve the packet action in one minute, model and check first and last on old pages in two, then give each partner 45 seconds for steps and questions and 30 seconds together to clear and hear loose words. Omit scrap matching. On 269 keep both opening parts.
+
+During the build others plan page space or trace practice outlines. Then run three blocks of 200 seconds. Call two visitors per block. In their block each visitor works alone for the spare 100 seconds and their partner for all 200.
+
+- **268.** Use gardens and the 269 order. Work alone on layout or refinements without adding steps. In the two free blocks take turns making and witnessing, one block per maker for all four actions. Keep separate records covered. Nonvisiting pairs give each maker five minutes.
+- **269.** Use beaches and redraw in the 269 order with the path opposite. In one free block run two rounds of 45 seconds each partner for fact and question or reply plus ten seconds to change. Use the other block and individual time to draw and label alone. Nonvisiting pairs do two rounds of six 25-second turns and five minutes alone.
+
+**270.** Hills, 270 order. One minute for cliff facts and gesture, three for listening, one each to check panels and read twice, mark, collect. Introduce the map in one. Two for build, twelve for seven visits while others label independently. Collect in one.
+
+**271.** Lakes, 271 order. One minute to return pages and check gestures. Two for build, fifteen for nine visits while others finish independently. One to check privately, one to collect. Mark papers and prepare provisional groups.
+
+**272.** Mountains, 271 order with pond opposite. Build and hear two in 5 minutes 20 seconds. Others sketch garden details and trace their order. Finalize groups. Open papers then feedback during four 30-second repair models. Check everyone’s first move. Give recount feedback as partners retry with frames for 45 seconds each. Revise alone without frames for one minute and clear in ten seconds. Keep two minutes for cues, six alone and two for the exit.
+
+

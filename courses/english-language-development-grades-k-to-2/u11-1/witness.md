@@ -5,7 +5,7 @@ unit: 11.1
 stretch: 11
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Separate title, sketch, label and choice icons. Witness hides each in actual order. Read and separate loose words.
+teacher_note: One sheet per maker. Mark a folded cover to match each page. Keep its four icons in order under that cover through the listener change. Read and separate loose words.
 ---
 # Small page
 
