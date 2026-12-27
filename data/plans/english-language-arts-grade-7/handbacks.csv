@@ -18,7 +18,7 @@ from_day,to_day,what,where,minutes,error,note
 10,11,Second group for day 10,own,5,A,Use during independent work for a distinct second need only. A
 11,12,s01-X11,warm-up,5,C,Return privately. Repair one common need. Use the solo group for a smaller need. C
 12,13,s01-X12,warm-up,5,W,"Return privately. Repair one common need. Use the solo group for a smaller need. W, X, U"
-12,13,Second group for day 12,own,5,X,"Use during independent work for a distinct second need only. X, U"
+12,13,Second group for day 12,own,5,X,"Second need after Warm-up. Bound place and time for W, label sources for X or contrast forecast and observation for U."
 13,14,s01-X13,warm-up,5,E,"Return privately. Repair one common need. Use the solo group for a smaller need. E, F"
 13,14,Second group for day 13,own,5,F,Use during independent work for a distinct second need only. F
 16,17,s01-X16,warm-up,5,A,"Return privately. Repair one common need. Use the solo group for a smaller need. A, B, C, D, E, F, Z"
@@ -55,3 +55,4 @@ from_day,to_day,what,where,minutes,error,note
 20,22,Reading extracts,own,6,,Revise both samples from written cues in the reading block. File separately for day 29.
 24,25,Episode draft,warm-up,0,,Return the written reader question with the slip before revision.
 26,28,Edited episode and notes,revision,10,,Revise from written feedback before submitting the episode and trail.
+12,13,Third group for day 12,own,5,U,"Separate five minutes after the second group if needed. Take the remaining W, X or U repair."
