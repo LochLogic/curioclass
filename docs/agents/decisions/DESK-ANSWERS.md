@@ -3043,3 +3043,11 @@ lanes", "The lanes") and ENGINES.md.
   job, but open no pull requests. The lead checks the finished lanes and merges them in one pull request about every three
   hours, leaving out any lane with a problem and merging early a piece another lane waits for. Homes: scripts/lane_batch.py,
   HANDOFF.md, "How work lands".
+
+## 2026-12-26, the combined path for Codex lessons
+
+Lemay: "yes, try the new combined version on the next four sections. then check the results. if the results are positive, implement to all lanes."
+
+- **The path.** Codex writes. The same agent checks its days for the common faults, then shows its work (`docs/pipeline/shared/curriculum/lane-reads/SELF.md`). A new agent reads and fixes what it found. Another new agent confirms, with two fix rounds at most. Claude does the final read, makes the small fixes and sends large ones back.
+- **The switch.** `combined.txt` beside the lane worktrees: `trial 4` now, `all` for every lane.
+- **Pass marks, set before the trial.** (1) The first fresh Codex read finds at most 1.0 serious fault a day of lessons; 15 sections read on December 26 averaged 1.4 (85 faults in 62 days). (2) Claude's final read finds fewer than 6 a section, the count for US History 1.3. (3) At least three of the four are clear, or down to one fault, after two fix rounds. (4) The Codex pool used for each day of lessons does not rise much. It rolls out when 1 and 2 hold and 3 and 4 are no worse than before.
