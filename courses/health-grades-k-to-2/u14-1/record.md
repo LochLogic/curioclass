@@ -44,8 +44,19 @@ Copy this part per child. Name __________   Heard today on 69 / 70 / 71 / 72 ___
 
 Advice for context ____________________   First gap __________   Group on 84 __________
 
-Scan groups of 5, 5, 4, 4, 4, 4, 4. Record misses over completed tries only.
+## Class tally before feedback
 
-2 ___/___   3 ___/___   4 ___/___   5 ___/___   6 ___/___   7 ___/___   8 ___/___
+Use one copy for the class. For each step write N marks over all observed marks (S, H and N). Exclude blanks. Fill the last column when marking day 73 tickets. On day 74 count each child's completed hearing and final pictures once. For each boundary step add the two N counts and the two observed counts from items 1 and 2.
 
-Compare with private turns ___/___ by proportion. Break ties with the last ticket.
+| Step | 1 Hearing | 2 Chair | Combined | Tapping (ties only) |
+|---|---|---|---|---|
+| Limit | `___/___` | `___/___` | `___/___` | `___/___` |
+| Repeat stop | `___/___` | `___/___` | `___/___` | `___/___` |
+| Move away | `___/___` | `___/___` | `___/___` | `___/___` |
+| Report | `___/___` | `___/___` | `___/___` | `___/___` |
+
+3 Stop immediately `___/___`   4 Different effect `___/___`   5 Fair plan `___/___`
+
+6 Calm first `___/___`   7 Adult help `___/___`   8 Reason `___/___`
+
+Compare the four combined rates with the six single rates. Skip steps with no observations. Practice the step with the highest miss rate. For tied boundary steps favor the higher tapping miss rate. If the tickets cannot settle a tie or day 73 folded, use the first tied step listed.
