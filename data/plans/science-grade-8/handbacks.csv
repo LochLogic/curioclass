@@ -356,7 +356,7 @@ from_day,to_day,what,where,minutes,error,note
 136,137,s06-X136,Warm-up,1,L,Read the private cue and mark the link. Use the assigned contrast if needed.
 137,138,s06-X137,Warm-up,1,K D C,Read the private cue and mark the link. Use the assigned contrast if needed.
 138,139,s06-X138,Warm-up,1,A,Read the private cue and mark the link. Use the assigned contrast if needed.
-139,140,s06-X139,Warm-up,1,B A,Read the private cue and mark the link. Use the assigned contrast if needed.
+139,140,s06-X139,Warm-up,1,B A,Read the private cue and mark the link. Repair error B later in the Warm-up and error A in the first five minutes of On your own.
 140,141,s06-X140,Warm-up,1,D,Read the private cue and mark the link. Use the assigned contrast if needed.
 141,142,s06-X141,Warm-up,1,C,Read the private cue and mark the link. Use the assigned contrast if needed.
 142,144,s06-X142,Warm-up,1,C A,Read the private cue and mark the link. Use the assigned contrast if needed.
@@ -378,7 +378,7 @@ from_day,to_day,what,where,minutes,error,note
 158,159,s06-P158-1 s06-P158-2 s06-P158-3 s06-P158-4 s06-P158-5,Check,0,,Returned and checked in class on day 158. Students keep their work. No separate hand-back or review during the check.
 136,137,s06-P3 written feedback and revision,On your own,10,,Read the private comment and revise the nest and flower argument before scoring.
 137,139,s06-P3 score,Warm-up,1,,Read the private cue and mark one change.
-143,144,s06-M1 s06-M2 priority note,Warm-up,4,,Read the private cue and mark one change.
+143,144,s06-M1 s06-M2 priority note,Warm-up,5,,Read the private cue and mark one change.
 143,145,s06-M1,Warm-up,1,,Read the private cue and mark one change.
 143,146,s06-M2,Warm-up,1,,Read the private cue and mark one change.
 150,151,s06-P2 written feedback,Warm-up,1,,Read the private cue and mark one change.
