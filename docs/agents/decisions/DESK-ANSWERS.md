@@ -3098,5 +3098,5 @@ Lemay: "please make any improvements needed for what didnt go so well."
   faults Claude's final read had found. They also overcalled, so each kind now has a fair limit. One section is a small test.
 - **Pass marks.** On the first four sections read this way, Claude's final read should find fewer than 5 a section (6.2
   before). If not, the lanes go back to the old path.
-- **Order.** Math grade 6 and biology hold nine later courses back, and in-lane reads took most of a lane's time. Those
+- **Order.** Math grade 6 and biology hold six later courses back, and in-lane reads took most of a lane's time. Those
   two write straight through first; their in-lane reads run after. Nothing of theirs is final without Claude's read.
