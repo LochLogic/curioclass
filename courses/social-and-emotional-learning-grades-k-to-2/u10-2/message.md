@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Set loose pictures on this private surface. No marks.
+teacher_note: Children glue pictures here in private and draw on blank pictures if none fits. Put the roster number on the back.
 ---
 # Message board
 

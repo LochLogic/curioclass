@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Drop a tray. Bo finds Kayâ€™s mitten. The arch falls. Ask the builder. Voice â€œStay with me.â€ Then â€œGive me room to try.â€ Move the helper closer or farther. On 98 replay only the arch.
+teacher_note: Drop a tray. Bo finds Kay’s mitten. The arch falls. Ask the builder. Voice “Stay with me.” Then “Give me room to try.” Move the helper closer or farther. On 98 replay only the arch.
 ---
 # Arch builder
 

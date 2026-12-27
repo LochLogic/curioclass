@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Point to the waiting hand after asking and before choosing a move. Choose company or space after the reply. Model the note â€œThanks for stepping back. Now I have room to build.â€ Cover half for partner work.
+teacher_note: Point to the waiting hand after asking and before choosing a move. Choose company or space after the reply. Model the note “Thanks for stepping back. Now I have room to build.” Cover half for partner work.
 ---
 # Care and thanks
 

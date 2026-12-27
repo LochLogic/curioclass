@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 10.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: The paper chain breaks. Voice â€œGive me room to fix it.â€ The shoe outlines mark where the helper stood. The arrow shows the step back. On day 98 show only the broken links until children choose a spot. Then show the act and the new space separately. Save for the return.
+teacher_note: The paper chain breaks. Voice “Give me room to fix it.” The shoe outlines mark where the helper stood. The arrow shows the step back. On day 98 show only the broken links until children choose a spot. Then show the act and the new space separately. Save for the return.
 ---
 # Paper links
 
