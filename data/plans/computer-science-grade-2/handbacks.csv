@@ -6,11 +6,13 @@ from_day,to_day,what,where,minutes,error,note
 3,4,s01-X3a,own,5,F,One shared replay. Compare game endings.
 3,4,s01-X3b,own,0,E,Same replay. Compare game endings.
 3,4,s01-X3c,own,0,D,Same replay. Compare game endings.
+3,6,s01-E1c3,parts,5,C,One shared replay. Private written cues in return. Revise before scoring.
+3,6,lamp account,return,0,,Written picture feedback in folder. Revise in parts repair before scoring.
 4,6,s01-X4a,people,5,G,One shared replay. Private written cues in return. Revise before scoring.
 4,6,s01-X4b,people,0,H,Same replay. Private written cues in return. Revise before scoring.
 4,6,s01-X4c,people,0,J,Same replay. Private written cues in return. Revise before scoring.
-3,6,s01-E1c3,parts,5,C,One shared replay. Private written cues in return. Revise before scoring.
 4,6,s01-E1c4,parts,0,C,Same replay. Private written cues in return. Revise before scoring.
+4,6,music account,return,0,,Written picture feedback in folder. Revise in parts repair before scoring.
 5,6,s01-E1a1,parts,0,B,Same replay. Private written cues in return. Revise before scoring.
 5,6,s01-E1a2,parts,0,A,Same replay. Private written cues in return. Revise before scoring.
 5,6,s01-E1a3,parts,0,B,Same replay. Private written cues in return. Revise before scoring.
@@ -24,21 +26,19 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-E3a,people,0,G,Same replay. Private written cues in return. Revise before scoring.
 5,6,s01-E3b,people,0,H,Same replay. Private written cues in return. Revise before scoring.
 5,6,s01-E3c,people,0,J,Same replay. Private written cues in return. Revise before scoring.
-6,8,s01-P1a1 s01-P1a2 s01-P1b s01-P1c s01-P2a s01-P2b s01-P2c s01-P3a s01-P3b s01-P3c,own,0,,Enclose fresh panels privately with day 7 returns. Next steps already marked.
-3,6,lamp account,return,0,,Written picture feedback in folder. Revise in parts repair before scoring.
-4,6,music account,return,0,,Written picture feedback in folder. Revise in parts repair before scoring.
 5,6,paper answers,return,0,,Written picture feedback in folder. Revise in both repairs before scoring.
 5,6,boat account,return,0,,Written picture feedback in folder. Revise in people repair before scoring.
+6,8,s01-P1a1 s01-P1a2 s01-P1b s01-P1c s01-P2a s01-P2b s01-P2c s01-P3a s01-P3b s01-P3c,own,0,,Enclose fresh panels privately with day 7 returns. Next steps already marked.
 7,8,s02-X7,own,5,A,Combined A/B/C/G replay. Include fresh panels privately.
 8,9,s02-X8,own,5,A,Compare start signals during design.
+8,12,s02-P8-5 s02-P8-6,Reteach,0,,Enclose the unscored trial note in the private folder for the first replay with s02-E1.
 9,10,s02-X9,own,5,A,Replay A/B/C/G together.
+9,12,s02-P9-6,Reteach,0,,Enclose the unscored trial note in the private folder for the first replay with s02-E1.
 10,12,s02-X10,Reteach,5,D,Second replay with E and F. Wait until all private turns finish.
 11,12,s02-E1,Reteach,5,B,First replay covers A/B/C/G. Return trial notes privately too.
 11,12,s02-E2,Reteach,0,E,Second replay with D and F.
 11,12,s02-E3,Reteach,0,F,Second replay with D and E.
 11,12,s02-E4,Reteach,0,D,Second replay with E10. At 25 minutes hear final six during day 12 opening before returns.
-8,12,s02-P8-5 s02-P8-6,Reteach,0,,Enclose the unscored trial note in the private folder for the first replay with s02-E1.
-9,12,s02-P9-6,Reteach,0,,Enclose the unscored trial note in the private folder for the first replay with s02-E1.
 12,13,s02-X12 s02-P12-X2 s02-P12-X3 s02-P12-X4,own,1,,Return day 12 slips and Exit boxes privately with the marked next step during On your own. Keep original marks separate.
 13,14,s03-X13a s03-X13b,own,5,,One shared five-minute replay including private return.
 14,15,s03-X14,own,4,,One shared four-minute replay including private return.
@@ -58,3 +58,10 @@ from_day,to_day,what,where,minutes,error,note
 25,27,s04-E1,repair,4,,Middle four minutes. Both groups get private drawings back. Repair question and invitation together.
 26,27,s04-E2a s04-E2b s04-E2c s04-E2d s04-E3a s04-E3b s04-E4a s04-E4b s04-E5 s04-E6a s04-E6b,repair,5,,"First five minutes for data. Share the middle and last blocks already counted for questions, sorter and program. Return all cues privately before retries."
 27,28,s04-P27-X2a s04-P27-X2b s04-P27-X2c s04-P27-X2d s04-P27-X1 s04-P27-X3a s04-P27-X3b s04-P27-X4a s04-P27-X4b s04-P27-X5 s04-X27a s04-X27b,warm-up,1,,In the first minute return day 27 retries privately in folders. Trace the marked cue. Leave both attempts separate.
+28,29,s05-P28-X1 s05-X28b s05-X28c,own,5,,Return privately. Trace the loan to its user for A and G.
+28,32,s05-P28-1 s05-P28-2 s05-P28-3 s05-P28-4 s05-P28-5,repair,0,,Immediate oral feedback on day 28. No paper to collect. Revisit any remaining needs within the single eight-minute day 31 check repair on day 32.
+29,30,s05-X29a s05-X29b,own,5,,"Return strips. Check the label, bands and uses together."
+29,32,s05-P29-1 s05-P29-2 s05-P29-3 s05-P29-4 s05-P29-5,repair,0,,Immediate oral feedback on day 29. No paper to collect. Revisit any remaining needs within the single eight-minute day 31 check repair on day 32.
+30,32,s05-P30-X1 s05-P30-X2 s05-X30,warm-up,1,,Return sketches privately before repair. Immediate cue after both tellings on day 30.
+30,32,s05-P30-9 s05-P30-1 s05-P30-2 s05-P30-3 s05-P30-4 s05-P30-5 s05-P30-6,repair,0,,Immediate oral feedback on day 30. No paper to collect. Revisit any remaining needs within the single eight-minute day 31 check repair on day 32.
+31,32,s05-E1a s05-E1b s05-E2a s05-E2b s05-E2c s05-E3a s05-E3b s05-E3c,repair,8,,Return privately at the sort. Use one combined repair before fresh evidence.
