@@ -33,7 +33,7 @@ from_day,to_day,what,where,minutes,error,note
 29,30,s01-A20 s01-A21 s01-A22 s01-A23 s01-A24 s01-A25,own,5,,Return one integrated record privately. First five minutes for written repair.
 30,31,s01-A26 s01-A27 s01-A28,warm-up,5,,Return one integrated record privately. One priority repair and unmarked retrieval observations.
 17,18,s01-X17,warm-up,5,D,Private return. Repair one priority in the group or with an individual cue. D
-17,18,Small group for day 17,own,5,,Guide the smaller setting group during practice. Protect twenty solo writing minutes. D
+17,18,Small group for day 17,own,5,,Guide the smaller setting group during practice. Protect twenty minutes alone counting reading. D
 18,19,s01-X18,warm-up,5,E,"Return slip and discussion record privately. Choose one cue per reader. Model the largest need over ten. E, S, P, Q, R"
 18,19,Small group for day 18,own,5,,"Guide one smaller group on the matching slip or discussion repair. Use private cues for other needs. E, S, P, Q, R"
 19,20,s01-X19,warm-up,5,C,Private return. Repair one priority in the group or with an individual cue. C
