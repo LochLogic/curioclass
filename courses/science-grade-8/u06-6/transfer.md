@@ -48,12 +48,12 @@ ____________________________________________________
 
 [[s06-T3]]
 
-Stream beetle family records show that leg length was inherited before the flood. Fast water swept through the stream.
+Stream beetle family records from before the flood show long-legged parents with long-legged young and short-legged parents with short-legged young. Fast water swept through the stream.
 
 | Legs | Starting adults | Survived |
 | --- | --- | --- |
 | Long | 40 | 30 |
-| Short | 40 | 10 |
+| Short | 40 | 20 |
 
 Survivors reproduce asexually. Offspring copy the parent’s leg length. Each survivor has the same expected number of surviving offspring. There is no migration or mutation.
 
