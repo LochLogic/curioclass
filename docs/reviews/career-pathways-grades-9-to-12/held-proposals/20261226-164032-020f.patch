@@ -1,0 +1,57 @@
+diff --git a/courses/career-pathways-grades-9-to-12/u02-1/selection.md b/courses/career-pathways-grades-9-to-12/u02-1/selection.md
+index e5e0997157..05c001c3a1 100644
+--- a/courses/career-pathways-grades-9-to-12/u02-1/selection.md
++++ b/courses/career-pathways-grades-9-to-12/u02-1/selection.md
+@@ -7,11 +7,11 @@ version: draft 1, not ready, not yet taught
+ credit: ours
+ ---
+ 
+-# My private packet
++# My packet index
+ 
+ Field ______ Comparison ______ Program source ______
+ 
+-Keep all originals and comments. List each assignment once. Add the second decision to the same line when a turn continues.
++Keep this packet private. Save all originals and comments. List each assignment once. Add the second decision to the same line when a turn continues.
+ 
+ 1. Work ______ Dated result ______ Written cue ______ Revision ______
+ 
+diff --git a/courses/career-pathways-grades-9-to-12/u02-2/selection.md b/courses/career-pathways-grades-9-to-12/u02-2/selection.md
+index e3efe97e86..e72b633dab 100644
+--- a/courses/career-pathways-grades-9-to-12/u02-2/selection.md
++++ b/courses/career-pathways-grades-9-to-12/u02-2/selection.md
+@@ -7,11 +7,11 @@ version: draft 1, not ready, not yet taught
+ credit: ours
+ ---
+ 
+-# My private packet
++# My packet index
+ 
+ Field ______ Comparison ______ Program source ______
+ 
+-Keep all originals and comments. List each assignment once. Add the second decision to the same line when a turn continues.
++Keep this packet private. Save all originals and comments. List each assignment once. Add the second decision to the same line when a turn continues.
+ 
+ 1. Work ______ Dated result ______ Written cue ______ Revision ______
+ 
+diff --git a/courses/career-pathways-grades-9-to-12/u02-3/selection.md b/courses/career-pathways-grades-9-to-12/u02-3/selection.md
+index d7d38a918f..bbd9a36092 100644
+--- a/courses/career-pathways-grades-9-to-12/u02-3/selection.md
++++ b/courses/career-pathways-grades-9-to-12/u02-3/selection.md
+@@ -7,11 +7,11 @@ version: draft 1, not ready, not yet taught
+ credit: ours
+ ---
+ 
+-# My private packet
++# My packet index
+ 
+ Field ______ Comparison ______ Program source ______
+ 
+-Keep all originals and comments. List each assignment once. Add the second decision to the same line when a turn continues.
++Keep this packet private. Save all originals and comments. List each assignment once. Add the second decision to the same line when a turn continues.
+ 
+ 1. Work ______ Dated result ______ Written cue ______ Revision ______
+ 
+warning: in the working copy of 'courses/career-pathways-grades-9-to-12/u02-1/selection.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/career-pathways-grades-9-to-12/u02-2/selection.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/career-pathways-grades-9-to-12/u02-3/selection.md', LF will be replaced by CRLF the next time Git touches it
