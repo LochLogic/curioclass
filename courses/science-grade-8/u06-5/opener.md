@@ -9,7 +9,7 @@ credit: ours
 
 ## Evidence and timing
 
-Compare the span of the colony records with the intervals between prints. Mark each assumed link separately. Reopen the earlier fork and ask whether another branch also fits. Replay the saved food trials by changing just the food arrangement. A mechanism can explain a change without establishing which branch led to a living form.
+Compare the span of the colony records with the intervals between prints. Mark each assumed link separately. Reopen the earlier fork and ask whether another branch also fits. Compare day 149’s repeats with day 150’s food trials. Distinguish a sudden food change from shifts in inherited shares over generations. A mechanism can explain a change without establishing which branch led to a living form.
 
 Give ten minutes on day 154 to revise the original numerical work after written feedback. On day 155 defend a relationship using order, anatomy and possible selection. Then compare one developmental milestone across the three teaching views. The tail bud provides a way to align them even when outlines differ. The bars are approximate. Use the whole bodies. If the print fails, enlarge the same outlines. On day 156 close the practice views before giving the independent set. Give written feedback that evening.
 

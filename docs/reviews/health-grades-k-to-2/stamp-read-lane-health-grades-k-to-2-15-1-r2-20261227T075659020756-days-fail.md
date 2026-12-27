@@ -1,0 +1,47 @@
+STATUS: FAIL
+Line: days health-grades-k-to-2 75-77
+
+I read d075.md, d076.md and d077.md in order, including their teacher, student and home versions, and traced the questions, materials, teaching steps, observation arrangements and returns against the section plan and data. The three school lessons teach their principal goals and use genuine individual exit evidence. Two additional FIRM findings concern the identification of returned work and the teaching supplied to the home learner. The section-level findings above also require changes to these pages and are counted there only.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d076.md:17–18,68–70 | FIRM | handoff | The chart is collected closed by row and subsequently returned, observed against and used for individual assessment. The instruction numbers the folder but never the chart. chart.md:11–21 has no owner field. The same problem recurs when d077.md:65 collects folded scrap notes separately. This loses the reliable child-to-paper link required by lessons.txt:23, particularly when comparing a child's telling with the dated observation. | Put the child's folder number on the chart and on the outside of the folded first-week note before distribution. Keep those numbers visible when collecting closed work. Add the instruction to both print lines and the chart and note teacher notes. |
+| d076.md:80–86 | FIRM | ladder | The home exit asks `s15-X76f`, “Why take this break?” The home model demonstrates a signal, a reach and a mark, but never teaches the reason required by items.csv:806. The preceding home lesson also omits the classroom explanation in d075.md:42. The home learner is asked for a connection that the school learner receives explicitly at d076.md:46. | In the home model, after the pretend math reach, have the adult explain that a pause between jobs gave them a chance to move. Keep the cleanup situation and the child's own reason for the exit. |
+| d075.md:64 | SOFT | one-adult | The three independent minutes rely on adjusting one watching place. A child who finds a suitable spot immediately has little remaining work while the teacher coaches the group. | Have each child try three arrangements independently, moving the play line each time and showing a clear viewing place and acceptance of Kai's choice. Keep the final new arrangement for the individual retry. |
+| d075.md:68–70 | SOFT | timing | The last minute combines reading both languages, sending the note and offering the alternative adult. The complete family piece contains 122 words by the lesson counter, so reading the whole piece in 60 seconds leaves little distribution time. | Place notes in the numbered folders beforehand and specify that the teacher reads the two prescribed invitation sentences from unit field 9. Let families read the additional context at home. |
+| d076.md:36,94 | SOFT | ladder | “Review Theo at club” and “class safe list” rely on earlier material without giving the returning teacher the actual cue or the available safe-list choices. Section field 8 says to supply the cues here. Eli's example still makes the core retrieval possible. | Add a brief cue that Theo planned to wash before club snack and could ask the club leader for help. Put the permitted private choices from u15-1.md:184 in the teacher preparation or opener. |
+| d077.md:19,37 | SOFT | content | The Warm-up calls for pointing to a later time on a picture schedule. The print instructions identify windmills and Noor's response sets without identifying which sequence serves the lunch question. The repair strip contains usable pictures. | Specify that pairs lay out the lunch, windmill turn and return-to-desk pictures from repair.md before the opening. Ask children to point to a check time after the turn. |
+| d077.md:59–61 | SOFT | one-adult | The three-minute independent variation of a request has no specified variation after the first request. Children can finish quickly while the teacher works with the unavailable-helper group. | Give three independent variations using the existing scrap and pictures, such as a spoken reminder, a wave and a picture signal. Have each child choose one they could use before the separate helper retry. |
+
+**Counts: 2 FIRM, 5 SOFT.**
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 75 | 0 | 2 |
+| 76 | 2 | 1 |
+| 77 | 0 | 2 |
+
+The owner-number finding begins on day 76 and includes its recurrence on day 77. The section-level engine, handoff and marking findings are excluded from these counts.
+
+**Data fixes for the lead:** None. The existing prompts, answers and wrong-answer rows can remain unchanged.
+
+**For the layer above:** Apply the section report's findings on the day 77 Warm-up, feedback before the next cleanup try and the day 75–76 marking allocation. No reduction in the goals or assessment evidence is needed.
+
+**Checked / not checked:**
+
+- **Mechanical checks.** Both requested day-shape reports showed zero exceptions. `frame.py check health-grades-k-to-2` passed. The filtered lesson check stopped at the sandbox temporary-directory restriction. Direct read-only `check_day`, `new_day_gates`, `check_piece` and `new_piece_gates` checks returned no failures. Day 77 had informational notes concerning the unwritten day 78.
+- **Day 75 engine.** Retrieval at lines 34–38, card response and teacher recheck at 46–48, independent work and the prior-limit group at 62–64, individual exit at 66–70 and handoff at 96–98. The teacher accepts watching and checks movement space before the game.
+- **Day 76 engine.** Retrieval at lines 34–42, whole-class reach check and replay at 48–50, independent scarf work and the orders group at 62–64, individual chart and live opportunity at 66–70, and handoff at 96–102. Teacher assistance is available throughout the school plan.
+- **Day 77 engine.** Retrieval at lines 35–39, Noor check and recheck at 45–47, independent helper work at 57–61 and individual note at 63–67. The earlier pair release and second-week feedback sequence are addressed in the section report.
+- **Timing.** Each teaching day allocates 5 + 5 + 5 + 3 + 5 + 7 = 30 minutes. The two required partner rounds take 2 × 2 × 45 = 180 seconds in parallel across 15 pairs. Day 75 adds the 120-second game. Day 76 adds 30 seconds for materials, 30 for feedback and 60 for the first face check. Day 77 adds 60 seconds for arranging pictures and 60 for feedback. Extra rounds take another 180 seconds. Each independent block is 1 + 3 + 1 minutes.
+- **Exit timing.** Day 75 uses 1 + 4 + 1 + 1 = 7 minutes. Day 76 uses 3 + 2 + 1 + 1 = 7 before the collection concern recorded above. Day 77 uses 0.5 + 4 + 0.5 + 1 + 1 = 7. Each home version totals 26 minutes. The short teaching paths retain 3 + 5 + 5 + 7 = 20 scheduled minutes and move another ten minutes into adjoining routines. The three-minute optional drop preserves the required rounds and solo blocks.
+- **E75a** is taught at d075.md:44,54. **E75b** is taught at 44–48,56 through adapting or sharing a role. **E75c** is taught at 44,48,56. **E75d** is grounded in 42,44,56. Checked the Kai model, invite strip, park figures, Sol scene, ticket, Exit box, home task and response pictures. The stationary dance role and its explanation remain the child's decisions.
+- **E76a** is taught at d076.md:46–50. **E76b** is taught by the after-math cue at 46–54. **E76c** is taught at 36–46. **E76d** is modeled at 46–50. **E76e** is taught at 46–54,94. **E76f** is explicitly taught at 46 in school, with the home gap identified above. Checked the goal card, routine strip, loose signal pictures, face card, scarf rehearsal, blank chart, cleanup instructions and Exit box. The live cleanup choices remain distinct from the math model.
+- **E77a** is taught at d077.md:43,51. **E77b** is taught at 43–47. **E77c** is taught at 43,51. **E77d** is taught at 43,51. Checked Noor's story and schedule, windmill repair, visitor strip, face card, chart, note and Exit box. The worked account concerns Noor. The child must interpret their own evidence, including an unstarted plan or an absence of difficulty.
+- **Reading and marking.** The lesson counter gives student-page totals of 32, 28 and 28 words, with another 11, 10 and 10 words on the respective paper slips. The directions require reading or signing aloud. Teacher prose totals of 716, 716 and 710 fit kit 21's 720-word ceiling. The day 77 pictured-feedback allowance is 30 × 1 = 30 minutes and is explained in its header.
+- **Safety and access.** Checked the public pass, movement alternatives, space and mobility-aid instructions, private records, character option, bilingual home task, both optional-unit notices and the alternative calendars. Checked the four external references linked in the section report. No additional health claim relies on memory.
+- **Not checked.** Day 78 has no day file yet. Its planned receipt of work was checked against the section plan and data only. Physical print fit, actual classroom timing, local supervision arrangements, rendering quality and a separate blind key solve remain unverified.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:health-grades-k-to-2:75": {"courses/health-grades-k-to-2/u15-1/d075.md": "85f8714d8731cae7"}, "day:health-grades-k-to-2:76": {"courses/health-grades-k-to-2/u15-1/d076.md": "ded607a7e8f49d54"}, "day:health-grades-k-to-2:77": {"courses/health-grades-k-to-2/u15-1/d077.md": "ba8d6cd1b4055294"}} -->

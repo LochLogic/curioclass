@@ -4,7 +4,7 @@ session log,1,1 2 3 4 5 6 7 8,unit 1 teacher folder,room,courses/social-and-emot
 first circle,1,1,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-1/readiness.md Keep covered until its turn.,no
 family note,8,8,unit 1 teacher folder,student,courses/social-and-emotional-learning-grades-k-to-2/u01-1/family.md Keep covered until its turn.,no
 helper pictures,1,1 2 3 4 8 22,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/helpers.md Keep covered until its turn.,no
-talk turn card,1,1 2 3 4 8 22 52 82,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Keep covered until its turn.,no
+talk turn card,1,1 2 3 4 8 22 52 82 99,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Keep covered until its turn.,no
 request cue,1,1 2,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/request.md Keep covered until its turn.,no
 zipper picture,2,2 3,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-1/zipper.md Keep covered until its turn.,no
 school stories,3,3,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/needs.md Keep covered until its turn.,no
@@ -39,7 +39,7 @@ Parts taught,9,9 10 11 12 13 14 15 16 17 18 19 20,unit 2 folder,room,courses/soc
 Calm strip,18,18 19 20 21 22,unit 2 folder,room,courses/social-and-emotional-learning-grades-k-to-2/u02-3/watch.md Use roster order and the class sheet scale. Keep privately through day 22 only.,no
 Step marks,19,19 20,unit 2 folder,room,courses/social-and-emotional-learning-grades-k-to-2/u02-3/marks.md Use the class sheet scale. Keep first marks separate. Discard on day 20.,no
 Nico and the Paper Kite,9,9 10,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u02-1/nico.md Cut down the middle. Read one pair at a time. Our class hangs the kite in the window and Nico grins. A puppet takes the decorating paper. Nico pulls both brows together. A gust rattles the window and Nico opens both eyes wide. The kite must come down and Nico looks down too.,no
-Feelings faces,9,9 10 20,unit 2 folder,student,"courses/social-and-emotional-learning-grades-k-to-2/u02-1/faces.md Read happy, sad, mad, scared. Cut a second copy for matching. Save the chart.",no
+Feelings faces,9,9 10 20 94 95 96 97,unit 2 folder,student,"courses/social-and-emotional-learning-grades-k-to-2/u02-1/faces.md Read happy, sad, mad, scared. Cut a second copy for matching. Save the chart.",no
 Story words,9,9 10,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u02-1/because.md Point along the frame. ___ feels ___ because ___.,no
 Jo at the show,10,10 11 12,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u02-1/stage.md The toy bird vanishes. Jo looks down. The bird comes back. Jo grins. Keep the curtain still.,no
 Under the lid,11,11,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u02-1/lid-story.md Sol finds an empty space in the puzzle. Paz finds the piece under the lid. Cut across for two panels.,no
@@ -137,7 +137,7 @@ Going out,32,32,Covered table packet,student,Use the two clouds on the same shee
 Sol,33,33,Covered table packet,student,Show silently.,no
 Loose figures,33,33 34 35 38,Covered table packet,student,Cut apart. Keep the two roles separate.,no
 Hand puppets,36,36 37,Covered table packet,student,Tape each face to a loose paper loop for a finger puppet. Keep both at each seat.,no
-Class rule poster,34,34 35,Covered table packet,pair,Walk paper figures between the tables one at a time.,no
+Class rule poster,34,34 35 100,Covered table packet,pair,Walk paper figures between the tables one at a time.,no
 Fair and thankful cards,34,34 35 38,Covered table packet,pair,Hold first. Let pairs rehearse on day 35. Remove before private work.,no
 Picture message bank,34,34 35 36 37 38,Covered table packet,student,Cut apart and mix after reading. Use yes and no as reply cards. A blank can stand for another idea.,no
 Pictures and tag,34,34,Covered table packet,pair,Hang a picture. Ren guesses Kit cannot play tag because Kit is new. Voice Ren and let Kit answer. Keep the thumb panel covered until the return.,no
@@ -357,7 +357,7 @@ Calm teacher key 1,73,73 74 75,teacher file,room,courses/social-and-emotional-le
 Calm teacher key 2,76,76 77 78 79 80,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-2/key2.md,no
 calm folders,73,73 74 75 76 77 78 79 80 81 82,class bin,student,"Screen, pencil, scrap paper, two paper figures and neutral covers. Day 78 add sign paper, leftovers, crayons and a class ballot box.",no
 Flag reading order,79,79,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-2/read79.md,no
-Glue sticks,79,79,class bin,student,Attach chosen picture words in each response box before covering it.,no
+Glue sticks,79,79 98,class bin,student,Attach chosen picture words in each response box before covering it.,no
 Stage sheet,81,81 82,check folder,room,Private roster with Heard and one column per step. Discard with the saved calm column on day 82.,no
 Stage page,81,81 82,check folder,student,One pictured page in d081.md. Return under cover on day 82.,no
 Stage key,81,81,check folder,room,Teacher copy d081-key.html only.,no
@@ -369,7 +369,7 @@ Problem lesson log,83,83 84 85 86 87 88 89 90 91 92 93,unit folder,room,courses/
 Puzzle folders,83,83 84 85 86 87 88 89 90 91 92 93,private folder,student,"Standing folder with flap, scrap paper, folded puppet, large figures, crayons and removable tabs. Keep one tray per table. For 85 add one spare folder and one loose page per child with the same mark on both.",no
 Loose signs,83,83 84 85 86 87 88 89 90 91 92 93,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u09-1/loose.md,no
 My folder,84,84 87 88 91 92,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u09-1/fold.md,no
-Problem size meter,83,83 84 85 86 87 88 90 93,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u09-1/meter.md,no
+Problem size meter,83,83 84 85 86 87 88 90 93 100,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u09-1/meter.md,no
 Offer and start,83,83 84 85 86 87 93,private folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u09-1/steps.md,no
 The Puzzle Shelf,83,83 84 86 90,private folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u09-1/shelf.md,no
 Puppet jobs,83,83 84 85 87 90,private folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u09-1/jobs.md,no
@@ -412,3 +412,41 @@ Problem key 3,89,89 90 91,unit folder,room,courses/social-and-emotional-learning
 Problem key 4,92,92,unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u09-3/key4.md,no
 Problem key 5,93,93,unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u09-3/key5.md,no
 Art table reading order,92,92,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u09-3/read92.md,no
+Character steps,94,94 95 96 97 98 99 100 101 102 103 104,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/record.md,no
+Lesson record,94,94 95 96 97 98 99 100 101 102 103 104,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/log.md,no
+How do they feel? / ¿Cómo se sienten?,104,104,private unit folder,student,courses/social-and-emotional-learning-grades-k-to-2/u10-1/family.md,no
+The Paper Sail,94,94 95 96,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/sail.md,no
+First clues,94,94 95,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/recall.md,no
+Two clues and their view,94,94 95 104,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-1/voices.md,no
+Three-box strip,94,94 95 96,private unit folder,student,courses/social-and-emotional-learning-grades-k-to-2/u10-1/strip.md,no
+Two painters,95,95 96,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-1/paint.md,no
+At the bell,96,96 97,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/bell.md,no
+Arch builder,97,97 98 99,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-2/builder.md,no
+Care and thanks,97,97 98 104,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-2/care.md,no
+Paper links,97,97 98 99,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-2/links.md Prepare on day 97 only for the once-weekly session. Otherwise prepare on day 98 or on day 99 in a short year.,no
+Elbow room,99,99,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-2/yarn.md,no
+Counter notes,99,99 100,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-2/notes.md,no
+Kit and Lee,100,100 101,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/fair.md,no
+Ask and stand up,100,100 101 104,private unit folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u10-3/stand.md,no
+Route outline,100,100 102,private unit folder,student,courses/social-and-emotional-learning-grades-k-to-2/u10-3/route.md,no
+Two guesses and a band,101,101,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/band.md,no
+Puppet festival,104,104,private unit folder,group,courses/social-and-emotional-learning-grades-k-to-2/u10-3/festival.md,no
+My next step,104,104,private unit folder,student,courses/social-and-emotional-learning-grades-k-to-2/u10-3/self.md,no
+Story 94,94,94,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/view94.md,no
+Story 95,95,95,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/view95.md,no
+Story 96,96,96,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/view96.md,no
+Story 97,97,97,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-2/view97.md,no
+Story 98,98,98,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-2/view98.md,no
+Story 99,99,99,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-2/view99.md,no
+Story 100,100,100,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/view100.md,no
+Story 101,101,101,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/view101.md,no
+Walk slip,102,102,private unit folder,student,courses/social-and-emotional-learning-grades-k-to-2/u10-3/walk.md,no
+Helper board,102,102 103,private unit folder,student,courses/social-and-emotional-learning-grades-k-to-2/u10-3/board.md,no
+Chalk game,102,102,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/chalk.md,no
+Mural turn,103,103,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/mural.md,no
+Story 103,103,103,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/view103.md,no
+Last views,103,103,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/last.md,no
+Reply flaps,103,103,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/flaps.md,no
+Story 104,104,104,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-3/view104.md,no
+Message board,98,98,private unit folder,student,courses/social-and-emotional-learning-grades-k-to-2/u10-2/message.md,no
+The Paper Sail,97,97,private unit folder,room,courses/social-and-emotional-learning-grades-k-to-2/u10-1/sail.md Once weekly only. Set out the day 94 display again.,no
