@@ -14,11 +14,11 @@ teacher_note: Tap only on paper. Hide the model before reading the incomplete ex
 
 What happened? A child is having trouble breathing.
 
-Where? Kite Yard.
+Where? Kite Yard, by the slide.
 
 What happened? Something.
 
-Where? Kite Yard.
+Where? Kite Yard, by the slide.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="190" height="44" viewBox="0 0 190 44" style="width:100%;height:auto;max-width:6in" role="img" aria-label="talk sign" fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M4 6H36V27H19L10 35V27H4ZM10 14H29M10 20H22"/></g><g transform="translate(42 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M4 4H36V24H4ZM20 24V37"/></g><rect x="86" y="2" width="102" height="40" rx="2"/></svg>
 

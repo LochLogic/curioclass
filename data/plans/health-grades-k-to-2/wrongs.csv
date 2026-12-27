@@ -568,7 +568,7 @@ s13-P63-2,Waits alone.,,,x,Keep telling a trusted adult who can help.
 s13-P63-3,Repeats the breathing trouble instead.,,,E,Select the location in the exchange.
 s13-P63-4,Waits at Kite Yard.,,,D,Use a teacher right there for the splinter and call 911 immediately for severe breathing trouble when nobody can help.
 s13-P63-5,Something.,,,C,In the Kite Yard exchange give the trouble clearly.
-s13-P63-6,Leaves out the place.,,,E,Give the name shown by the kite.
+s13-P63-6,Kite Yard.,,,E,Name or indicate both Kite Yard and the spot by the slide.
 s13-P63-7,Draws the empty room alone.,,,Q,Show a way the teacher can help with the hurt.
 s13-P63-8,Marks the sign for Kite Yard.,,,x,Identify the vague event reply. The location is present.
 s13-P64-1,Points to a hat.,,,x,Choose head protection for the bike ride.
@@ -579,9 +579,10 @@ s13-P64-5,Puts a helmet beside both sickness pictures.,,,x,"In order accept helm
 s13-P65-1,Stays in the rough play.,,,x,Show a route clear of rough play and tell a trusted adult. Going straight to help works.
 s13-P65-2,Stays beside the offer.,,,x,Show movement clear of the offer.
 s13-P65-3,Keeps it secret.,,,H,Tell a trusted adult about the offer.
-s13-P65-4,Refuses and leaves but stays silent on the reporting turn.,,,H,In one role refuse and indicate leaving. In the other report the actual offer to a trusted adult. Swap roles.
+s13-P65-4,Refuses and leaves but stays silent on the reporting turn.,,,H,Refuse and show leaving. Swap roles and report the offer to a trusted adult. In the first bench round the helper cannot help. Identify another trusted adult and repeat the report.
 s13-P66-1,Marks the crossing guard.,,,A,Find the doctor at the relocated health tent.
 s13-P66-2,Calls 911 first for the scrape.,,,B,Get the stall helper beside the child.
 s13-P66-3,Help!,,,C,Name the bumped elbow and ask for help.
 s13-P66-4,Waits for another adult.,,,D,Call 911 now from safety when the seller cannot breathe and no adult can help.
 s13-P65-5,Keep pushing.,,,x,"Give a clear stop or refusal in words, signs or a stop gesture. Accept immediate escape when speaking is unsafe."
+s13-P65-6,The swing looks ugly.,,,J,Gives no link between moving clear and preventing injury.
