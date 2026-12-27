@@ -48,7 +48,7 @@ Keep this copy away during all checks. Read labels aloud. Check for a language b
 
 **s05-P32-X2a** Join 1872 to 1880. Bound two reports without inferring annual use.
 
-**s05-P32-X2b** One answer. Interpret a manual tally.
+**s05-P32-X2b** One person answered Yes. Read the marked column. Accept one Yes response shown in words, a picture or a directed mark. A tally definition alone is insufficient.
 
 **s05-P32-X2c** It puts sheets together for easier counting. Explain support for manual work. Accept easier comparison across sheets.
 
