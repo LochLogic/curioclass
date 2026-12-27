@@ -613,7 +613,7 @@ s14-X70,"Yell Stars first, then breathe.",,,E,"Trace a calming move before words
 s14-X70,Whoever yells louder gets the whole sign.,,,D,"Trace a calming move before words, feeling linked to the event and need, asking the other need, reply and mutual acceptance of any fair plan. Mark components separately."
 s14-X71,"Stop, followed by one more move.",,,B,Credit a clear line or signal and immediate compliance separately.
 s14-X71,Say nothing because the photographer wants to move it.,,,H,Credit a clear line or signal and immediate compliance separately.
-s14-X72,Keep arguing till someone quits.,,,F,Ask an adult for help with a reason showing the plan failed. Accept a pictured appeal with failed turns inside.
+s14-X72,Keep arguing till someone quits.,,,F,Ask an adult for help with a reason showing the plan failed. Accept a pictured appeal with failed turns inside. Any adult who could help counts. For a plan the players make alone reread the setup once without coaching and score what the child adds.
 s14-X73,I asked once. I will put up with it.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Going straight to a trusted adult is safe, so leave skipped steps blank. Record other unseen steps separately."
 s14-E1a,I asked once. I give up.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Going straight to a trusted adult is safe, so leave skipped steps blank. Record other unseen steps separately."
 s14-E1b,I asked once. I give up.,,,A,"In this safe scene look separately for a clear limit, a second stop on continuation, moving clear and telling a trusted adult what happened. Accept equivalent communication. Never require waiting for real help. Going straight to a trusted adult is safe, so leave skipped steps blank. Record other unseen steps separately."
@@ -623,7 +623,7 @@ s14-E3,One last slide.,,,B,End the slide immediately. A pull back to clear the s
 s14-E4,Everyone is excited because Eli is.,,,C,"Accept any plausible contrasting reaction to the visit, including a linked face."
 s14-E5,The louder one gets every turn.,,,D,Any workable agreement respecting both counts.
 s14-E6,Shout first and then pause.,,,E,Use a calming action before speaking.
-s14-E7,Keep arguing until someone gives up.,,,F,Seek adult help settling the continuing disagreement.
+s14-E7,Keep arguing until someone gives up.,,,F,Seek adult help settling the continuing disagreement. Any adult who could help counts. For a plan the players make alone reread the setup once without coaching and score what the child adds.
 s14-E8a,No interpretable advice yet.,,,,Record advice verbatim as context only. No separate score. Clarify an unclear mark privately.
 s14-E8b,Pick the back because I like the wall color.,,,G,"Score only a relevant unit idea explaining how the child’s own advice helps. Accept listening, different feelings or respect for space."
 s14-P69-1,Points to the tent.,,,x,Point to the drums or name the beat.
@@ -664,3 +664,67 @@ s14-P73-7,Gives up after one request.,,,A,Use the same four observations as for 
 s14-P74-1,Faces the answer toward a neighbor.,,,x,Shield the work without showing any answers.
 s14-P74-2,Asks once and gives up.,,,A,Use the same four observations as for Pat. Show the repeat after the first response.
 s14-P74-3,Gives up after asking once.,,,x,"Match the selected step to the changed scene. For a continuing splash, repeat stop if the first limit was ignored. Accept direct help for safety."
+s15-X75a,You have to dance.,,,A,Offer a genuine choice by words or gesture.
+s15-X75b,Run across with us.,,,x,Offer a way to take part from one place.
+s15-X75c,That was awful.,,,x,"Encourage the attempt, including a kind gesture."
+s15-X75d,The path is yellow.,,,E,Connect the proposed part to a chance to move. Judge the link separately from fit in b.
+s15-X76a,Just think about moving.,,,x,Choose an accessible school movement.
+s15-X76b,Someday.,,,x,Identify either actual cleanup signal.
+s15-X76c,My coach at another school.,,,F,Any helper present and available then.
+s15-X76d,Only announces a future plan and declines the opportunity.,,,B,Observe an actual accessible attempt at the chosen cue. Date it. Leave unseen open for retry.
+s15-X76e,Ticks for a future plan.,,,B,Mark today after an actual attempt. Leave open without a try and offer another opportunity. Judge sequence separately from cue accuracy.
+s15-X76f,The cup is shiny.,,,E,Link the pause to another chance for activity.
+s15-X76f,Indoor movement never counts.,,,D,Link the pause to another chance for activity.
+s15-X77a,Describes only Noor's story.,,,x,Identify support consistent with school marks or report no start. Ask privately about gaps.
+s15-X77b,Names only a favorite color.,,,x,Describe a difficulty or report none. A blank by itself explains nothing.
+s15-X77c,I missed once so I quit.,,,C,Choose a feasible adjustment or keep a useful step in light of the account.
+s15-X77d,I like the color.,,,E,Connect the proposed step to an opening for activity. Accept a clarified proposal.
+s15-E1a,You must join.,,,A,Give Imani a choice to join.
+s15-E1b,Put the game away.,,,x,Supply a workable rhythm role.
+s15-E1c,Never try again.,,,x,Encourage the try by words or gesture.
+s15-E2b,I only planned to try.,,,B,"An answer drawn, told or signed on day 78 matches a specific action to a dated teacher observation, including an earlier try. A tick on the chart is not enough. Resolve differences privately. Leave unseen open. No date recitation required."
+s15-E3a,Only describes the playground game.,,,x,"An answer drawn, told or signed on day 78, using the chart as notes, identifies what worked or that the plan never started. Accept uneven results."
+s15-E3b,Only names a favorite game.,,,x,"An answer drawn, told or signed on day 78 gives an obstacle or no difficulty, consistent with the account across both weeks."
+s15-E3c,I missed once so I quit.,,,C,"An answer drawn, told or signed on day 78 gives a possible next attempt that fits the account, including keeping a helpful change."
+s15-E4,Only outdoor play counts.,,,D,Any short feasible indoor movement between lessons.
+s15-E5a,No time selected.,,,x,Record either time for context only. Clarify an ambiguous selection privately. No independent score.
+s15-E5b,The crayon is blue.,,,E,Credit the reason alone for connecting either selected time to a chance to move. Accept the time embedded in the explanation.
+s15-P75-1,Crowds the tracks.,,,x,Show enough space around a player.
+s15-P75-2,Both rush to start.,,,x,Give one player a turn while another waits clear.
+s15-P75-3,Cheers before offering a part.,,,x,"After an accepted invitation, offer a way to join."
+s15-P75-4,You have to keep playing.,,,A,Accept the rest kindly. The offer can stay open.
+s15-P75-5,Keeps asking Fay to play.,,,A,Accept immediately and leave Fay a clear view outside the play space.
+s15-P76-1,I will have a snack.,,,x,State the plan to wash hands before snack.
+s15-P76-2,A visitor who already left.,,,F,Identify someone present when Eli needs help.
+s15-P76-3,Start eating.,,,x,Show a possible first action on the way to washing hands.
+s15-P76-4,Go straight to snack without washing.,,,x,Continue the plan to wash before eating.
+s15-P76-5,Only before going to the sink.,,,x,Give a time to look back after the planned washing.
+s15-P76-6,Give a signal before school instead.,,,x,Give a timely way to prompt a reach after math.
+s15-P76-7,Marks a try before moving.,,,B,Try the planned reach after the reminder.
+s15-P76-8,You must take the scarf.,,,A,Give the watcher a real choice with a part that can be done seated.
+s15-P76-9,Pushes the scarf at the watcher.,,,A,Accept the choice and leave the scarf in place.
+s15-P77-1,Points to breakfast.,,,x,Choose a time after the planned try.
+s15-P77-2,Raises the desk without locating the interruption.,,,x,Find the gap on assembly day.
+s15-P77-3,Leaves out the assembly.,,,x,"Retell the reminder, the interruption and the new time in order."
+s15-P77-4,At the desk as work starts.,,,x,Find the open time while the class waits at the rug.
+s15-P77-5,Points to the musician who left.,,,F,Choose a helper who is present and able to give the signal after the musician leaves.
+s15-P77-6,Asks the absent musician to wave.,,,F,Make a clear request of an available helper.
+s15-P77-7,Draws someone who left for the day.,,,F,Represent an available helper in the new space.
+s15-P76-10,You did it wrong.,,,x,Encourage the try by words or gesture.
+s15-E2a,Draws only the clapping game.,,,x,"Shows the child's own school movement goal in an answer drawn, told or signed on day 78. Accept a first or revised goal. If the child only points to the chart, ask for the move. Give no credit for the chart itself."
+s15-P78-1,Shows the marks to a neighbor.,,,x,Shield the chart so nobody else can see its marks.
+s15-P78-2,Repeats the earlier scene without showing the selected step.,,,x,"Use the selected step in the new scene. For an offer, let the other player choose. For doing, make a move before marking. For a delay, find an open time. Accept a fitting indoor motion, a reason tied to movement or an available helper when that is the step."
+s16-P79-1,Points only to home.,,,x,Indicate the school stop.
+s16-P79-2,Wait forever.,,,B,"Where unit 10 was taught, accept reaching another trusted adult. Otherwise model first."
+s16-P79-3,Only a child.,,,E,Indicate a trusted adult at the indicated stop.
+s16-P79-4,Starts the report over without asking.,,,x,After the event indicate the request.
+s16-P79-5,Show off the stripes.,,,D,Accept listening and taking protective action.
+s16-X79,Wait for the first person forever.,,,B,In one response note a different trusted adult at school and how that person could help. Protective action can show trust. A title alone leaves the reason unclear. Give feedback only.
+s16-X79,The teacher because of those shoes.,,,D,In one response note a different trusted adult at school and how that person could help. Protective action can show trust. A title alone leaves the reason unclear. Give feedback only.
+s16-X79,Only another kid needs to know.,,,E,In one response note a different trusted adult at school and how that person could help. Protective action can show trust. A title alone leaves the reason unclear. Give feedback only.
+s16-E1,"Coach, look at my booth!",,,A,"Note each part of one communication separately. Address a trusted adult there, convey the unwanted hand hold and signal a need for help. Accept a designated listener and gestures or symbols. A job alone does not establish trust."
+s16-E1,Only my friend should know. No adults.,,,E,"Note each part of one communication separately. Address a trusted adult there, convey the unwanted hand hold and signal a need for help. Accept a designated listener and gestures or symbols. A job alone does not establish trust."
+s16-E2,Mo waits all day.,,,B,Credit directing Mo to another trusted adult for help at any staffed stop. Accept a directed mark or indicated route with the new listener clear. Use the stated first report regardless of item 1.
+s16-E2,Mo stops with a friend and rules out adults.,,,E,Credit directing Mo to another trusted adult for help at any staffed stop. Accept a directed mark or indicated route with the new listener clear. Use the stated first report regardless of item 1.
+s16-E3,You had to say stop first.,,,C,Accept any reply that removes blame from Inez even though she stayed quiet. No explanation required.
+s16-E4,Her teacher likes music.,,,D,Credit only a reason connecting another telling to support still needed or possible. Accept any trusted adult.

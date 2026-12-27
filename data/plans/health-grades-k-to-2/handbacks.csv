@@ -215,10 +215,10 @@ from_day,to_day,what,where,minutes,error,note
 48,49,s09-X48a,Warm-up,5,A,One welcome replay. Give written picture feedback before drafting.
 48,49,s09-X48b,Warm-up,,G,One welcome replay. Give written picture feedback before drafting.
 48,49,s09-P48-1 s09-P48-2 s09-P48-3 s09-P48-4 s09-P48-5,Warm-up: E48 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
-49,56,s09-P49-1 s09-P49-2 s09-P49-3,Groups,5,,Coach and retry during day 49 rehearsal. Revisit remaining needs in the first shared Unit 9 round on day 56. Use the rest goal to link an action to its benefit and order the steps before the check.
 49,50,s09-X49a,Warm-up,2,B,Two minutes on Ada and the goats before the check. The slip goes back with the check next school day. Further practice on 56.
 49,50,s09-X49b,Warm-up,,J,Two minutes on Ada and the goats before the check. The slip goes back with the check next school day. Further practice on 56.
 49,50,s09-X49c,Warm-up,,G,Two minutes on Ada and the goats before the check. The slip goes back with the check next school day. Further practice on 56.
+49,56,s09-P49-1 s09-P49-2 s09-P49-3,Groups,5,,Coach and retry during day 49 rehearsal. Revisit remaining needs in the first shared Unit 9 round on day 56. Use the rest goal to link an action to its benefit and order the steps before the check.
 50,56,s09-E1a,Groups,,A,Five private minutes together with the E49 slips next school day. Day 56 groups share two five-minute rounds.
 50,56,s09-E1b,Groups,,G,Five private minutes together with the E49 slips next school day. Day 56 groups share two five-minute rounds.
 50,56,s09-E2a,Groups,,B,Five private minutes together with the E49 slips next school day. Day 56 groups share two five-minute rounds.
@@ -287,9 +287,12 @@ from_day,to_day,what,where,minutes,error,note
 61,62,s12-X61a,Warm-up,,A,"Return folded after marking at folder time before day 62, outside instruction. Keep remaining needs for the shared day 68 group model, parallel rehearsal and independent retry."
 61,62,s12-X61b,Warm-up,,A,"Return folded after marking at folder time before day 62, outside instruction. Keep remaining needs for the shared day 68 group model, parallel rehearsal and independent retry."
 62,63,s13-X62,Warm-up,5,Q,Move the teacher for Q. Repair A during independent work.
+62,63,Listener match,On your own,5,A,Retry with the teacher by the playhouse and mark a next step.
 63,64,s13-X63,Warm-up,1,D,Replay the missed step privately. Retry on paper during independent work.
+63,64,Missing call detail,On your own,1,E,Retry one missing step on paper. Keep full call repairs for day 68.
 64,65,s13-X64a,Warm-up,1,R,Keep feedback covered. Practice the protective link with Tess. Return folded after overlapping checks on 68.
 64,65,s13-X64b,Warm-up,,J,Keep feedback covered. Practice the protective link with Tess. Return folded after overlapping checks on 68.
+65,66,Six kept reasons,Warm-up,4,,Private picture flags. Revise separately before scoring 12 to 17.
 65,68,s13-X65a,Warm-up,4,H,Return after the check with the other folded work.
 65,68,s13-X65b,Warm-up,,J,Return after the check with the other folded work.
 66,68,s13-E1,Warm-up,,A,Return folded at setup. Rehearse the missed component in the shared response groups.
@@ -311,9 +314,6 @@ from_day,to_day,what,where,minutes,error,note
 66,68,s13-E16,Warm-up,,O,Return folded at setup. Rehearse the missed component in the shared response groups.
 66,68,s13-E17,Warm-up,,P,Return folded at setup. Rehearse the missed component in the shared response groups.
 66,68,s13-X66,Warm-up,,E,Return folded at setup. Rehearse the missed component in the shared response groups.
-65,66,Six kept reasons,Warm-up,4,,Private picture flags. Revise separately before scoring 12 to 17.
-62,63,Listener match,On your own,5,A,Retry with the teacher by the playhouse and mark a next step.
-63,64,Missing call detail,On your own,1,E,Retry one missing step on paper. Keep full call repairs for day 68.
 66,68,s13-P66-1,Warm-up,,A,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
 66,68,s13-P66-2,Warm-up,,B,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
 66,68,s13-P66-3,Warm-up,,C,Return the selected market retry with the folded check. Keep the retry separate from the assessment.
@@ -340,6 +340,13 @@ from_day,to_day,what,where,minutes,error,note
 67,68,sC-E67f,Warm-up,,,Return folded with days 64 to 66 in the same four minutes. Use the matching spring outing picture for each missing step.
 67,68,sC-E67g,Warm-up,,,Return folded with days 64 to 66 in the same four minutes. Use the matching spring outing picture for each missing step.
 68,69,sC-X68,Warm-up,1,,Return the folded ticket and solo strip at seats. Use the first minute of the fair opening to point to the helper now present and echo a detail. Give longer retries in classroom practice first.
+69,70,s14-X69,On your own,5,C,Match each chime voice to its own face.
+70,71,s14-X70,On your own,5,E,Pause before asking for the mailbag.
+70,71,Mail split,On your own,5,D,Move the two jobs and check both voices.
+71,72,s14-X71,On your own,5,H,Signal the page owner’s limit.
+71,72,Stamp timing,On your own,5,B,Remove the extra stamp.
+72,73,s14-X72,Warm-up,5,F,Address the recess teacher at the mural.
+73,74,s14-X73,Partners,3,A,After all hearings lay covered papers at seats during the marking break. Model and retry the leading gap. Use final two minutes for private retry.
 73,84,s14-E1a,Groups,,A,Return covered in one shared block. Retry the first gap with a new scene. Carry the live observation to 83 without scoring again.
 74,84,s14-E1b,Groups,,A,Return covered in one shared block. Retry the first gap with a new scene. Carry the live observation to 83 without scoring again.
 74,84,s14-E2,Groups,,H,Return covered in one shared block. Retry the first gap with a new scene. 
@@ -350,10 +357,36 @@ from_day,to_day,what,where,minutes,error,note
 74,84,s14-E7,Groups,,F,Return covered in one shared block. Retry the first gap with a new scene. 
 74,84,s14-E8a,Groups,,,Return covered in one shared block. Retry the first gap with a new scene. 
 74,84,s14-E8b,Groups,,G,Return covered in one shared block. Retry the first gap with a new scene. 
-69,70,s14-X69,On your own,5,C,Match each chime voice to its own face.
-70,71,s14-X70,On your own,5,E,Pause before asking for the mailbag.
-70,71,Mail split,On your own,5,D,Move the two jobs and check both voices.
-71,72,s14-X71,On your own,5,H,Signal the page owner’s limit.
-71,72,Stamp timing,On your own,5,B,Remove the extra stamp.
-72,73,s14-X72,Warm-up,5,F,Address the recess teacher at the mural.
-73,74,s14-X73,Partners,3,A,After all hearings lay covered papers at seats during the marking break. Model and retry the leading gap. Use final two minutes for private retry.
+75,76,s15-X75a,On your own,5,A,"Return folded together. Scarf offer in minute two. A repair missed twice, five minutes on 381."
+75,76,s15-X75b,On your own,,,"Return folded together. Scarf part that works from a chair in minute two. A repair missed twice, five minutes on 381."
+75,76,s15-X75c,On your own,,,"Return folded together. Cheer after a scarf try in minute three. A repair missed twice, five minutes on 381."
+75,76,s15-X75d,On your own,,E,"Return folded together. Rug reasons in a five-minute opening the next school day, usually 374. A repair missed twice, five minutes on 381."
+76,77,s15-X76a,Warm-up,5,,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76b,Warm-up,,,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76c,Warm-up,,F,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76d,Warm-up,,B,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76e,Warm-up,,B,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76f,Warm-up,,E,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,School break chart,Warm-up,,,Return with written or pictured feedback. Revise the plan before the next cleanup try.
+77,78,s15-X77a,Warm-up,,,"Return first week note with pictured feedback the school day after day 77, usually 384, before this lesson. Revise then. Keep covered at setup."
+77,78,s15-X77b,Warm-up,,,"Return first week note with pictured feedback the school day after day 77, usually 384, before this lesson. Revise then. Keep covered at setup."
+77,78,s15-X77c,Warm-up,,C,"Return first week note with pictured feedback the school day after day 77, usually 384, before this lesson. Revise then. Keep covered at setup."
+77,78,s15-X77d,Warm-up,,E,"Return first week note with pictured feedback the school day after day 77, usually 384, before this lesson. Revise then. Keep covered at setup."
+78,84,s15-E1a,Groups,,A,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E1b,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E1c,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E2a,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E2b,Groups,,B,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E3a,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E3b,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E3c,Groups,,C,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E4,Groups,,D,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E5a,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E5b,Groups,,E,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-P78-2,Groups,,,Return the separate retry scrap with the covered sheets. Use it only for feedback on the first gap. An action may be shown in class instead.
+79,80,s16-X79,Warm-up,5,,"Private covered return. Rehearse the largest B, D or E gap with Jo. Give each other gap five private minutes before 80."
+79,80,s16-P79-1 s16-P79-2 s16-P79-3 s16-P79-4 s16-P79-5,Warm-up: return and rehearsal,,,Give immediate feedback in guided turns. Revisit the first missing step with Jo in the five minutes already counted for s16-X79. No separate practice papers.
+80,81,s16-E1,Warm-up,,,"Separate private classroom warm-up on school day 399, before lesson 81 even if unit 17 is omitted. No unit 17 minutes or groups. Confirm notice, participation and separate supervision. Return folded papers in the first minute. Share up to four five-minute warm-ups across all items, one per remaining gap. If secure use one minute only. Keep day 80 response and retry separate."
+80,81,s16-E2,Warm-up,,,"Separate private classroom warm-up on school day 399, before lesson 81 even if unit 17 is omitted. No unit 17 minutes or groups. Confirm notice, participation and separate supervision. Return folded papers in the first minute. Share up to four five-minute warm-ups across all items, one per remaining gap. If secure use one minute only. Keep day 80 response and retry separate."
+80,81,s16-E3,Warm-up,,,"Separate private classroom warm-up on school day 399, before lesson 81 even if unit 17 is omitted. No unit 17 minutes or groups. Confirm notice, participation and separate supervision. Return folded papers in the first minute. Share up to four five-minute warm-ups across all items, one per remaining gap. If secure use one minute only. Keep day 80 response and retry separate."
+80,81,s16-E4,Warm-up,,,"Separate private classroom warm-up on school day 399, before lesson 81 even if unit 17 is omitted. No unit 17 minutes or groups. Confirm notice, participation and separate supervision. Return folded papers in the first minute. Share up to four five-minute warm-ups across all items, one per remaining gap. If secure use one minute only. Keep day 80 response and retry separate."

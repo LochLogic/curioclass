@@ -829,3 +829,119 @@ s15-P168-3,Only names travel.,,,x,Model the task again and invite a retry.
 s15-P170-1,Points to a free limb.,,,x,Model the task again and invite a retry.
 s15-P170-2,It is next.,,,D,Connect the reach to its effect.
 s15-P170-3,It comes last.,,,x,Model the task again and invite a retry.
+s16-X171,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X171,Steps left when throwing left.,,,B,Use repair B after independent evidence.
+s16-X171,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X172,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X173,I want to get better.,,,D,Use repair D after independent evidence.
+s16-X173,A hit every week for a year.,,,E,Use repair E after independent evidence.
+s16-X173,Counts a miss as a hit.,,,I,Use repair I after independent evidence.
+s16-X174,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X175a,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X175b,Shows success with three hits against four wanted.,,,F,Use repair F after independent evidence.
+s16-X176a,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X176b,I want to get better.,,,D,Use repair D after independent evidence.
+s16-X176b,Claims one hit when none is marked.,,,F,Use repair F after independent evidence.
+s16-X176b,Repeats the same failed step after falling short again.,,,J,Use repair J after independent evidence.
+s16-X177,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X178a,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X178a,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X178a,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X178b,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X178b,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X178b,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-X178c,Marks two as enough for three.,,,F,Use repair F after independent evidence.
+s16-E1,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-E1,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-E1,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-E2a,I want to get better.,,,D,Use repair D after independent evidence.
+s16-E2a,A hit every week for a year.,,,E,Use repair E after independent evidence.
+s16-E2b,I practiced heel taps with no connection to the throw.,,,K,Use repair K after independent evidence.
+s16-E2c,Claims two hits when one is marked.,,,F,Use repair F after independent evidence.
+s16-E2c,Counts a miss as a hit.,,,I,Use repair I after independent evidence.
+s16-E3,Turns to send across lanes.,,,G,Use repair G after independent evidence.
+s16-E3,Leaves on stop before fetch.,,,H,Use repair H after independent evidence.
+s16-X180,Starts square to the target.,,,A,Use repair A after independent evidence.
+s16-X180,Steps right when throwing right.,,,B,Use repair B after independent evidence.
+s16-X180,Stops the hand at release.,,,C,Use repair C after independent evidence.
+s16-P171-1,I face the paper squarely throughout.,,,A,Show the free shoulder facing the paper.
+s16-P171-2,I will just do better.,,,D,Connect a wish to a visible result on day 173.
+s16-P171-3,The foot on the tossing side steps.,,,B,Point to the other foot and retry.
+s16-P172-1,Points into a neighbor’s space.,,,x,Widen the space before moving.
+s16-P172-2,I step on the side of my new throwing hand.,,,B,Switch hands slowly and point to the other foot.
+s16-P173-1,I just want to practice.,,,x,Point to the star for a success.
+s16-P173-2,I liked it.,,,x,Point to the wish and invite a specific action.
+s16-P173-3,I want to do well someday.,,,D,Show a result that can be seen today.
+s16-P173-4,I count every throw as a touch.,,,I,Replay one contact and one miss.
+s16-P174-1,I walk toward the sender with my hands down.,,,x,Reset on the patch and show ready hands.
+s16-P174-2,I step on the throwing side.,,,B,Point across and repeat the switch.
+s16-P175-1,I count all three turns.,,,I,Separate a chance from a touch.
+s16-P176-1,I would start square to the spot.,,,A,Rehearse the turn before trying again.
+s16-P176-2,I would use the same unsuccessful start again without changing anything.,,,J,Model changing position and invite a different action.
+s16-P177-1,I throw it into the bin.,,,x,Walk to the bin and lower it gently.
+s16-P177-2,It stops where I release the sock.,,,C,Trace the rest of the arc.
+s16-P178-1,I send while the receiver is still moving.,,,x,Wait until both feet are still and hands are ready.
+s16-P180-1,I start walking to fetch.,,,H,"Contrast stop and fetch, then repeat with a new pause."
+s17-X181,Names only the equipment.,,,I,Revisit the contrast for I after independent work.
+s17-X182,Lets the ball drop.,,,A,Revisit the contrast for A after independent work.
+s17-X182,Hands stay down until impact.,,,B,Revisit the contrast for B after independent work.
+s17-X182,Plants far behind the ball.,,,C,Revisit the contrast for C after independent work.
+s17-X182,Kicks beyond reach.,,,D,Revisit the contrast for D after independent work.
+s17-X182,Punches with a fist.,,,E,Revisit the contrast for E after independent work.
+s17-X182,Looks away before contact.,,,F,Revisit the contrast for F after independent work.
+s17-X183,Decides without hearing anyone.,,,J,Revisit the contrast for J after independent work.
+s17-X183,Keeps arguing when stuck.,,,G,Revisit the contrast for G after independent work.
+s17-X184,Decides without hearing anyone.,,,J,Revisit the contrast for J after independent work.
+s17-X184,Hears both but awards every turn to one.,,,H,Revisit the contrast for H after independent work.
+s17-X185,Decides without hearing anyone.,,,J,Revisit the contrast for J after independent work.
+s17-X185,Agrees on a carrier but goes to the wrong sign.,,,K,Revisit the contrast for K after independent work.
+s17-X186,Decides without hearing anyone.,,,J,Revisit the contrast for J after independent work.
+s17-X187,Kicks beyond reach.,,,D,Revisit the contrast for D after independent work.
+s17-X187,Lets the ball drop.,,,A,Revisit the contrast for A after independent work.
+s17-X187,Hands stay down until impact.,,,B,Revisit the contrast for B after independent work.
+s17-X187,Plants far behind the ball.,,,C,Revisit the contrast for C after independent work.
+s17-X187,Punches with a fist.,,,E,Revisit the contrast for E after independent work.
+s17-X187,Looks away before contact.,,,F,Revisit the contrast for F after independent work.
+s17-X188,Looks away before contact.,,,F,Revisit the contrast for F after independent work.
+s17-X188,Lets the ball drop.,,,A,Revisit the contrast for A after independent work.
+s17-X188,Hands stay down until impact.,,,B,Revisit the contrast for B after independent work.
+s17-X188,Plants far behind the ball.,,,C,Revisit the contrast for C after independent work.
+s17-X188,Kicks beyond reach.,,,D,Revisit the contrast for D after independent work.
+s17-X188,Punches with a fist.,,,E,Revisit the contrast for E after independent work.
+s17-E1,Lets the ball drop.,,,A,Revisit the contrast for A after independent work.
+s17-E2,Hands stay down until impact.,,,B,Revisit the contrast for B after independent work.
+s17-E3,Plants far behind the ball.,,,C,Revisit the contrast for C after independent work.
+s17-E4,Kicks beyond reach.,,,D,Revisit the contrast for D after independent work.
+s17-E5,Punches with a fist.,,,E,Revisit the contrast for E after independent work.
+s17-E6,Looks away before contact.,,,F,Revisit the contrast for F after independent work.
+s17-E7,Keeps arguing when stuck.,,,G,Revisit the contrast for G after independent work.
+s17-E7,Decides without hearing anyone.,,,J,Revisit the contrast for J after independent work.
+s17-E7,Gives a solution before naming the problem and scrambles the remaining steps.,,,L,Revisit the contrast for L after independent work.
+s17-E8,Hears both but awards every turn to one.,,,H,Revisit the contrast for H after independent work.
+s17-E8,Keeps arguing when stuck.,,,G,Revisit the contrast for G after independent work.
+s17-X190,Keeps arguing when stuck.,,,G,Revisit the contrast for G after independent work.
+s17-X190,Hears both but awards every turn to one.,,,H,Revisit the contrast for H after independent work.
+s17-X190,Decides without hearing anyone.,,,J,Revisit the contrast for J after independent work.
+s17-X190,Gives a solution before naming the problem and scrambles the remaining steps.,,,L,Revisit the contrast for L after independent work.
+s17-X190,Lets the ball drop.,,,A,Revisit the contrast for A after independent work.
+s17-X190,Hands stay down until impact.,,,B,Revisit the contrast for B after independent work.
+s17-X190,Plants far behind the ball.,,,C,Revisit the contrast for C after independent work.
+s17-X190,Kicks beyond reach.,,,D,Revisit the contrast for D after independent work.
+s17-X190,Punches with a fist.,,,E,Revisit the contrast for E after independent work.
+s17-X190,Looks away before contact.,,,F,Revisit the contrast for F after independent work.
+s17-P181-1,Just keep playing alone.,,,x,Demonstrate and repeat safely.
+s17-P181-2,Stands still for each call.,,,x,Demonstrate and repeat safely.
+s17-P181-3,Let it fall.,,,A,Revisit the contrast for A after independent work.
+s17-P181-4,Just opened.,,,A,Revisit the contrast for A after independent work.
+s17-P182-1,At my sides.,,,B,Revisit the contrast for B after independent work.
+s17-P182-2,I drop instead of pushing.,,,A,Revisit the contrast for A after independent work.
+s17-P183-1,You spoiled it.,,,x,Demonstrate and repeat safely.
+s17-P183-2,One gets every turn.,,,H,Revisit the contrast for H after independent work.
+s17-P184-1,Kick hard.,,,D,Revisit the contrast for D after independent work.
+s17-P185-1,Inside the swing space.,,,x,Demonstrate and repeat safely.
+s17-P186-1,Roll it across the path.,,,x,Demonstrate and repeat safely.
+s17-P186-2,Ball on the walking path.,,,x,Demonstrate and repeat safely.
+s17-P187-1,Show a fist.,,,E,Revisit the contrast for E after independent work.
+s17-P188-1,Keep turning.,,,x,Demonstrate and repeat safely.
+s17-P190-1,Keep it raised.,,,x,Demonstrate and repeat safely.
+s17-E9,Assigns turns without listening.,,,J,Count once within conduct. Rehearse pausing for both ideas.
