@@ -21,8 +21,8 @@ Curio Class summaries from Miller Center, National Archives and The American Yaw
 
 **Election record.** After the 1800 election the House broke a tie. Democratic-Republican Thomas Jefferson took office in 1801 as Federalist John Adams departed peacefully.
 
-**Retirement record.** Washington voluntarily left office in 1797 when Adams became president.
+**Retirement record.** Washington served without representing a political party. He retired peacefully in 1797, when Federalist John Adams took office.
 
-Curio Class summaries from The American Yawp and Miller Center.
+Curio Class summaries from The American Yawp and Miller Center. Washington’s party status comes from “Political Parties” at George Washington’s Mount Vernon.
 
 Trace the election to the inauguration. ______

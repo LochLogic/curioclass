@@ -30,7 +30,18 @@ Record day 29 retries separately from the ticket. For Court, Congress makes the 
 
 **s02-E5.** Washington’s plan enlarged federal debt management and supported credit. Whiskey enforcement demonstrated federal collection power. Neutrality asserted presidential direction and kept the US outside European war. Federal treaty making settled British disputes through concessions. Adams used federal laws against perceived threats and opposition, provoking state protests. Naval action expanded federal defense and diplomacy ended undeclared fighting with France. Jefferson’s purchase extended federal reach by acquiring France’s territorial claim. Federal trade controls hurt merchants and failed to force British and French concessions. Shared disputes about constitutional authority drew Federalists toward national finance and British ties while Democratic-Republicans often feared concentration and favored France. Jefferson’s victory in the 1800 election brought the first peaceful rival transfer from Adams in 1801. Score only chosen policies.
 
-For day 34 use only the assigned case. Cases 1 through 4 use the same item suffix. For cases 5 through 29 add six to the case number for the suffix. Accept equivalent reasoning supported by the case.
+## Day 34 lookup
+
+Before filing slips, give any unresolved T priority over every other gap, even with full credit. Assign group 2, case 2. Otherwise choose one unresolved ticket or low component. Use the same row for a missing skill without a letter. Only if no gap remains, assign group 3, case 3 for practice.
+
+| Group | Printed case number, error letter if any, and gap |
+|---|---|
+| 1 | **20** Choice and approval of the Articles. **5** (A) Limits, achievement or replacement. **1** (B) Pressure for reform. **21** Convention setting and aim. **7** (K) Delegate roles. **22** Representation. **23** Executive selection. **6** (D) Vote totals. **8** (L) Ratification threshold, recommendations or amendments. |
+| 2 | **2** (T) Authority and equal rights. **9** (C) Three-fifths counting. **24** Slavery protections. **10** (J) Treaty enforcement. **28** National gain and human cost. |
+| 3 | **12** (N) Media order. **13** (R) Two mechanisms or coexistence. **11** (M) Access. **14** (E) Verification. **3** (G) Shared origin. **25** Both source analyses or comparison of voices. **15** (F) Limits on inferring reception. |
+| 4 | **29** Washington’s finance or enforcement. **26** Neutrality or Jay Treaty effects. **4** (P) Avoiding war as diplomacy. **27** Adams’s crisis policy or domestic measures. **17** (I) Jefferson’s policies and federal reach. **19** (S) Consent. **18** (Q) Party formation and disagreements. **16** (H) Presidential transfer. |
+
+O belongs only to the day 25 discussion. For day 34 use only the assigned case. Cases 1 through 4 use the same item suffix. For cases 5 through 29 add six to the case number for the suffix. Accept equivalent reasoning supported by the case.
 
 **s02-P34-1.** The session increased support because the request already existed.
 
