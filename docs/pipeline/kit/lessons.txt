@@ -27,6 +27,9 @@ The shape of the day (where the readers' own checks fail most)
 36. Practice for the whole class at once uses only moves that are safe on every child's spot. A jump, a throw or a mat move needs its own landing, space or mat for each child doing it at that moment, at the exit too.
 37. List every paper and supply the day touches: a sheet from an earlier day, what attaches it, what it goes into. One per child when each child needs it. A paper that changes hands carries its owner's number.
 45. Anything that must be grown, dried, ordered or set out ahead has a line on the day the teacher starts it. A note on the day it is used comes too late.
+52. The day after a check has work for everyone, by name: each group of misses gets a new case, a child with no miss gets a real task, and a child who was absent gets a time and place before the answers are shown. "Others draw" or "others illustrate" is a hard fault.
+53. On a check day and the day after it, name every paper that comes back and every paper that goes home, by its item id. A cue handed back with no new question to answer is not a repair.
+54. When a pair or group activity needs cards, count the sets. One teacher set for fifteen pairs is a hard fault.
 
 Answers given away
 1. It is a hard fault only when the student can copy the answer to that same question: it was just said, or it is printed in the stem, the scene line or something the student holds.
