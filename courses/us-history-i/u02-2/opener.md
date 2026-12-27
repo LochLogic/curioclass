@@ -7,7 +7,11 @@ credit: ours
 ---
 # Section 2.2 opener
 
-Who could shape public debate? Recheck press freedom on day 26 with the dock notice. With more than ten gaps use five minutes at the opening and five of Teach. Otherwise work with the group for ten minutes during independent work. Keep five minutes separate for the treaty repair.
+Who could shape public debate? Use day 26’s first five minutes for returns, sponsor and treaty retrieval and the dock recheck. Scan every explanation about publication rights and every log detail. Keep all eight minutes of Teach for the chronology and new instruction.
+
+If more than ten miss either part, model the press distinction in the second five minutes of Warm-up. Start On your own with three minutes comparing the records and two for an independent concert retry. Reserve the next five for treaty correction from the dated cue.
+
+Otherwise use the second five minutes of Warm-up for the treaty correction. Meet any small press group at the start of On your own for five minutes of modeling, three of comparison and two for the independent retry.
 
 Copy sources-26 and sources-27. Announce that the second investigation considers anti-Black exclusion. Let students read both survey panels before choosing. Give each person sources-28-a or sources-28-b and blank source notes. For a student working alone both surveys stay available. The March 30 text is an editorial selection. The editors need not have written the memoir. No author speaks for every reader.
 
