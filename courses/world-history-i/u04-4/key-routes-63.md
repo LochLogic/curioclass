@@ -1,0 +1,60 @@
+---
+piece: blank
+audience: teacher
+course: world-history-i
+unit: 4.4
+version: draft
+credit: Curio Class. Original practice cases and summaries based on the unit readings.
+---
+# Day 63 · Repair and revision key
+
+Teacher only. Match the error and topic to one numbered strip. The day number identifies the earlier reading. Use the middle column in both rounds. Keep the right side of the strip folded under, including during the optional example.
+
+For the revision, look for the relationship the student corrected or strengthened and the marked detail that justifies it. Accept other supported readings. For a strip with several letters, check the assigned point. Use the original work to identify the place or component.
+
+<style>tr {break-inside:avoid} th:first-child {width:15%} th:nth-child(2) {width:42%}</style>
+
+| Strip and error | Reading and guided contrast | Independent evidence and link |
+|---|---|---|
+| **1** · AH/D | Days 50 and 56, Song. Trace study through exams to office instead of assuming inheritance. Contrast eligibility with the cost of years away from work. | An exam offered a route to appointment. Lost wages limited preparation and competition left even diligent candidates without a guarantee. |
+| **2** · T painting | Day 51, Early Spring. Follow the mist from trees to peaks. Explain how the painter leads the eye beyond decoration. | A small reader against great cliffs could express humility before nature. |
+| **3** · T writing | Day 51, Brushwork. Separate Su Shi’s poem from his work with the brush. Link the written form to learning. | The words match, but spacing or changing strokes could reveal a writer’s skill and style. |
+| **4** · J | Day 51, Debate. Mark shared Buddhist, Daoist and Confucian language about nature. Contrast it with the Confucian objection to withdrawing from family ties. | Using the same term shows exchange. Giving it a distinctive meaning tied to social duties leaves room for disagreement. |
+| **5** · AI/E | Days 52 and 56, Japan. Separate the emperor’s court duties from shogunal orders to samurai through lords. Compare Fulbert’s obligations before assuming identical systems. | The emperor retained court duties while the shogun directed warriors through lords who called samurai. Neither record establishes a land grant. |
+| **6** · P/O | Day 52, Later events. Match each invasion year to what happened to the fleet. Distinguish fighting from establishing rule. | The first withdrawal marks the failure of 1274. The scattered fleet marks another failure in 1281. |
+| **7** · R/T statue | Day 52, Todai-ji and An audience. Contrast devotion before a statue with writing by a named Zen teacher. Check which attribution the credits support. | Its position suggests devotion. The setting alone cannot identify the statue as Zen. |
+| **8** · T Zen | Day 52, An audience. Compare the sermon with the regulations. Link each ink scroll to what a Zen teacher could communicate. | The written reply could carry the teacher’s instruction to the absent pupil. |
+| **9** · U | Day 52, Todai-ji. Trace war damage through Chogen’s work to the dedication. Connect restored worship with making replacement statues. | Services show worship could resume. Work on altar figures shows rebuilding also renewed artistic work. |
+| **10** · O hall | Day 52, Todai-ji. Put the attack and first dedication before the later fire. Distinguish the two buildings. | Seven spaces after the fire understate the earlier eleven. |
+| **11** · V Maya | Day 57, city map. Orient the coast. Trace each site to its latitude and check which lies farther west. Correct any swap. | Tikal is northwest of camp, Copan southeast. Check marks near 17.22 N 89.62 W and 14.84 N 89.14 W respectively, within one degree without a swap. |
+| **12** · O cities | Day 57, sort cards. Put the Classic band in its own lane. Compare its end with the later Mexica and Inca dates. | About 250 to 900 CE includes 600. The 1450 pin belongs with later Mexica and Inca power, centuries after the band. |
+| **13** · T temples | Day 57, Copan and your city answer. Connect repeated building with organized work and religious or royal activity. | Buried floors show repeated coordination of work at a ceremonial center. |
+| **14** · W | Day 57, Exchange. Match obsidian, jade and cacao to their uses. Trace each from a producer to a city user. | Obsidian supplied blade makers, jade supplied ornament makers and cacao supplied drinks for gatherings. Exchange provisioned city activities. |
+| **15** · S | Day 57, Exchange and sort cards. Separate trade from rule. Look for evidence that identifies rulers in each city. | Matching blades suggest trade. Different named rulers weaken the inference of one government, which the blades cannot prove. |
+| **16** · G | Day 57, Maya communities today. Date Angélica Collí Abnal’s account beside the Classic band. Distinguish a period ending from people disappearing. | A living speaker gives evidence of continuity after the Classic city period ended. |
+| **17** · N | Day 57, sort cards. Place Copan and Cusco in different regions. Date each before comparing them. | Tikal belongs in Classic Mesoamerica, earlier than the Inca road in the Andes in the 1400s. |
+| **18** · AJ/X/C tribute | Day 58, At the capital and Mendoza. Trace tribute from a defeated town to Tenochtitlan. Mark who imposed it and what the town lost. Link the tribute to public displays of power. | The capital’s rulers could compel payments after conquest. Crops could feed sculptors displaying power while leaving the town less food and choice. |
+| **19** · T/B stone | Day 58, Public art. Link carved day signs to public belief and power. Distinguish the message from subjects’ reactions. | A public calendar could link sacred time to political authority. Without viewers’ accounts it cannot establish universal approval. |
+| **20** · M | Day 58, Two accounts. Add market activity and tribute to an account confined to sacrifice. Distinguish sale from payment owed. | Sales show commerce and compulsory deliveries show political extraction. Both broaden the account beyond sacrifice. |
+| **21** · X/C labor | Day 59, Levy. Identify who imposed work after conquest. Contrast a household’s own tasks with work rulers could require. | Rulers could claim builders after conquest, forcing households to divert labor from planting. |
+| **22** · Q | Day 59, Road and Levy. Trace a message along a road. Contrast the benefit with time households owed for upkeep. | Maintaining military stores could take workers away from household tasks. |
+| **23** · Y | Day 59, Records and Road. Trace a quipu count of workers to a decision about how much food to send. Explain why counting mattered. | The count reveals a surplus and a shortage. An official could send eight loads along the road from the first stop to the second. |
+| **24** · H | Day 59, Road and map. Match government to Cusco and probable royal estate use to Machu Picchu. Separate size from function. | Cusco fits central administration and Machu Picchu the probable estate. Both had monumental buildings, so size cannot identify the capital. |
+| **25** · V Europe | Day 53, map. Find your region against the coast. Check its direction from a neighbor. Distinguish island, peninsula and mainland. | Check the historical region first. Typical directions are northwest for England and France, southwest for Iberia and northeast for Rus and the empire. Accept directions matching any valid point. |
+| **26** · A | Day 53, About 1300. Contrast the outline of Iberia with its kingdoms. Check the reach of imperial rule across several regions. | Castile and Portugal, for example, needed separate entries. A single crown would conceal divided rule. |
+| **27** · Z | Day 54, farmland example and notes. Distinguish a single gift from recurring rent. Follow a tenant’s payment to the Church estate. | The gift gives the estate a recurring claim to grain. Each autumn brings another payment from the tenant. |
+| **28** · F | Day 54, Reform and letters. Separate clergy opposing purchased offices from the clash between royal and papal authority over bishops. | The clerics disagree over buying office within the Church. The king contests appointment authority with Church leaders. |
+| **29** · AA | Day 53, Dates and 56, Fulbert. Put weak central defense before the local bargain. Connect support to military help. | Unreliable royal defense creates demand for local guards. Land could secure their service. |
+| **30** · K/AB | Day 54, Estate and 56, Fulbert. Match farm work, sworn help and mounted fighting to roles. Contrast a knight’s promise with evidence of conduct. | Grain is a tenant obligation. As a vassal the knight owes defense for land. The mounted warrior could be a knight yet break a chivalric ideal. |
+| **31** · L | Day 55, clause 20. Identify who received protection against excessive fines. Distinguish a limit on the king from equal political rights. | Merchants gained protected passage with a wartime exception for those from enemy lands. |
+| **32** · AC | Day 55, Who speaks? Match county knights and selected town delegates to their constituencies. Contrast consultation with equal participation. | Some counties and towns had voices, but the neighboring town has no listed delegate. The roll cannot establish equal participation by all adults. |
+| **33** · X Rus | Day 56, Novgorod. Separate what collectors took from what the prince decided. Contrast local rule with full independence. | Judging locally shows princely authority. The count for tribute shows that Mongol demands still limited independence. |
+| **34** · E | Day 56, comparison readings. Compare two verbs for service, selection or payment. Use a sourced detail for a similarity and another for a difference. | Both list ways authorities recruited people. Exam performance could lead to office while land rewarded military service. |
+| **35** · C/AG | Day 62, petition. Mark who demanded work. Trace the villagers’ appeal past the manager to the temple owner. Separate a summons from a choice. | The steward could compel hauling despite planting needs. The villagers appealed to the proprietor as someone who could intervene. |
+| **36** · AD/B | Day 62, petition header and text. Connect the village and its intended reader to a request for relief. Identify one missing voice. | Seeking relief could lead the villagers to stress a harvest burden for the owner. Other villages might see the demand differently. |
+| **37** · AE | Day 62, petition. Mark two separate actions by the steward. Explain how each supports the complaint instead of repeating the conclusion. | Losing carts removed transport and losing drivers removed labor. Both could impede harvesting and support relief. |
+| **38** · AF | Day 62, petition. Match repeated summons to a separately kept work roster. Contrast checking dates with rereading a copy. | Compare a separately issued order for draft animals with the petition’s date and number of oxen. Copies repeat the claim. |
+| **39** · I | Day 50, Two copies. Draw both notes back to the same label. Contrast that shared origin with a separate observation. | The visitor made a separate observation. The two reports both depend on the same caption. |
+| **40** · B/C tribute | Day 61, Mendoza and returned ticket. Trace who imposed goods and whose voice is missing. Separate evidence of demands from evidence of approval. | The list shows compulsion despite the praise. Neither record tells how every household felt. |
+| **41** · B/E/AC claim | Day 61, draft and summaries. Contrast Song policy advice with English consultation. Identify who spoke and whose views are missing. | Both sought relief through different roles, official advice and county representation. Neither establishes tenants’ views or equal participation. |
+| **42** · B/AD records | Day 60, Andean author and Mendoza. Link each maker to the royal reader. Distinguish a request or tribute list from workers’ testimony. | To move the king the writer may stress costs. The carriers’ own views are missing. |
