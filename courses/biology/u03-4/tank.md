@@ -22,12 +22,12 @@ Use the facing student page for the two model prompts. Keep this record in view.
 
 ## Photosynthesis panel
 
-12CO? + 12H?O ? 2C?H??O? + 12O?
+12CO₂ + 12H₂O → 2C₆H₁₂O₆ + 12O₂
 
-Model ____________________________________________________
+Draw the model and write its caption on blank paper.
 
 ## Respiration panel
 
-2C?H??O? + 12O? ? 12CO? + 12H?O
+2C₆H₁₂O₆ + 12O₂ → 12CO₂ + 12H₂O
 
-Model ____________________________________________________
+Draw the model and write its caption on blank paper.
