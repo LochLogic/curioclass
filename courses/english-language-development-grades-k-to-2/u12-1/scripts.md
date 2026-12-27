@@ -28,4 +28,14 @@ Use the first ten on 292 and the other twenty on 293 for listening. On 294 rerea
 
 **I4b** Leave today’s finished page visible. “Why did I put the caption there?” 
 
-Demonstrate before visits. Use the finished page only. Give five seconds per prompt and 30, 20, 25 and 15 seconds for the four replies. Mark and switch in ten seconds. At 5 and 6 use ten seconds each for likeness and contrast with five to ask for the difference and five to switch. On 292 hear nine in 18 minutes after all ten match. On 293 hear the next ten in 20 minutes. On 294 hear the last ten in 20 minutes and the remaining listener from 292 in the first two minutes of self-check. If 292 ran late, hear eight there and both deferred partners in four self-check minutes on 294. Use the stone build for everyone heard on 294. After visits release covered written cues for private revision.
+Demonstrate before visits. Use the finished page only. Give five seconds per prompt and 30, 20, 25 and 15 seconds for the four replies. Mark and switch in ten seconds. At 5 and 6 use ten seconds each for likeness and contrast with five to ask for the difference and five to switch.
+
+Before 292, reserve two minutes for everyone to open cues and revise after the last visit on 294. Subtract extra access time from the other three self-check minutes. Allow one more two-minute visit only if two minutes remain. Put longer visits in the stone group.
+
+| Extra time on 294 | Shell on 292 | Leaf on 293 | Stone on 294 |
+| --- | --- | --- | --- |
+| Up to one minute | 9 | 10 | 11 |
+| Up to one minute, three minutes lost on 292 | 8 | 11 | 11 |
+| Over one through three minutes, full 292 | 9 | 11 | 10 |
+
+Hear shell speakers from the first ten and leaf speakers from the other twenty. For eleven leaf visits use all 21 work minutes and the minute when tables file folders independently. Hear everyone still due with the stone. For any excess arrange separate protected time with the lead before proceeding. Keep cues sealed through the last visit.
