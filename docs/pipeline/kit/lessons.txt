@@ -51,6 +51,7 @@ Keys
 6. A "Meets" sample and the teacher's own model hold every piece the prompt asks for.
 7. A key in one section never contradicts a key in an earlier one. Search items.csv for the same place, person or idea.
 41. Work each question on the printed page, with its picture, grid and lines: the answer fits the space, the picture shows what the key says, and the direction names every blank. The key asks for nothing the prompt does not ask, and accepts other true reasons.
+57. In items.csv the steps cell says "Needed for has it:" and lists only what the question asks for. Anything true but unasked goes after "| Extra, never required:". A copy of the model answer is not a key.
 
 Minutes and marking
 8. Table every minute of the day, on both paths: set-up, passing out, moving, collecting, clean-up, and time to act on a miss. A safety step the plan requires has its own minutes.
