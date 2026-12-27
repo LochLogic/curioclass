@@ -14,7 +14,7 @@ Keep one row per student on each grid. Enter 1 for a demonstrated component and 
 
 1. excluded group, democratic precedent, voting, juries, legal restraint, national representation.
 
-2. commanders and role, council and role, citizen body and role, protector and role, how roles restrain, service, modern parallel without identity.
+2. commanders and role, council and role, citizen body and role, protector and role, how roles restrain, service, modern similarity and specific difference.
 
 3. consent thinker, rights and resistance, Declaration connection, separation thinker, resistance to arbitrary power, constitutional design.
 

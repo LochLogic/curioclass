@@ -46,7 +46,9 @@ Observe the outgoing leader’s movement and the incoming leader’s welcome on 
 
 ## Daily observations | Day ____ | Copy for each watch
 
-Rotate six names for close observation. Distinguish practice from exit evidence. Mark heard or seen and record the cue and each feature separately. Keep the first mark after the retry.
+Rotate six names for close observation. Distinguish practice from exit evidence. Mark heard or seen and record the cue and each feature separately. Keep the first mark after the retry. List everyone else who missed by number here. The rest count as shown, and a child who was absent or out of view stays open.
+
+Missed, by number and feature: ______________________________
 
 | No. | Name | Heard or seen | Cue | First | Help | Retry | Next date |
 |---|---|---|---|---|---|---|---|
