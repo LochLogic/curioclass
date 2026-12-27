@@ -11,9 +11,9 @@ credit: ours
 
 Curio Class summary from Federalist 10 and Brutus No. 1.
 
-**Black editors, 1827 and 1847.** Samuel Cornish and John Russwurm published Freedom’s Journal in New York. The paper covered community events and challenged slavery and racist portrayals. Twenty years later Frederick Douglass described the work of establishing The North Star. Who controlled what appeared in print mattered. No editor represents every Black reader.
+**Black editors, 1827 and 1847.** White enslavers held Black people in slavery. Many white newspapers openly backed slavery and racial bias. Samuel Cornish and John Russwurm, free Black men, answered in New York with Freedom’s Journal. They chose community news and argued against slavery and racist portrayals. Twenty years later Frederick Douglass, who had escaped slavery, wrote that people harmed by slavery and prejudice had held little share in editing. He argued for a press under their own control, The North Star. Who controlled what appeared in print mattered. No editor represents every Black reader.
 
-Curio Class summary from Buffalo State Archives and Douglass.
+Curio Class summary from Buffalo State Archives, the National Park Service and Douglass.
 
 A subscriber signs up to receive a paper. Reception means how readers respond.
 

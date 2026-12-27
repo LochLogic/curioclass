@@ -26,11 +26,9 @@ Two pure samples boil at different temperatures under the same pressure. What do
 
 Follow one carbon atom from a plant to an eater, then to carbon dioxide in air and back to a leaf.
 
-Together, add a soil organism between dead material and air. __________
+Together, the eater dies. Add a soil organism between its remains and the air. __________
 
-Alone, trace a return from fallen litter to a new plant. __________
-
-Add a separate energy line from light through food to work and warmth. __________
+Alone, start with a fallen leaf that no animal ate. Trace its carbon to a new plant and name every stop. __________
 
 Keep your cluster drawing for day 34.
 

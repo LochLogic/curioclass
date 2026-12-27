@@ -501,7 +501,7 @@ winder listening sheet,246,246 247 248,private folders,student,Day 246 side 1. C
 winder writing page,246,246 247 248,private folders,student,Day 246 side 2. Issue separately. Allow a finish on day 247 and return privately on day 248.,no
 drying picture,246,246 247,visit folder,room,Day 247 side 1. Copy once on day 246 and reveal only during a private turn.,no
 art room sheet,247,247,student folder,student,Day 247 side 2. Keep both drawings.,no
-sign retry sheet,248,248,private folders,student,Day 248. Fold to hide the bottom half. Return the marked ticket on day 249.,no
+sign retry sheet,248,248,private folders,student,Day 248 side 1. Fold to hide the bottom half. Return the marked ticket on day 249.,no
 atlas opener,249,249,teacher envelope,room,opener.md. Read before day 249. Adults read all print aloud.,no
 atlas family,249,249,private folders,student,family.md. Send home on day 249.,no
 atlas record,249,249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272,teacher envelope,room,record.md. One per child in the teacher binder. Keep private.,no
@@ -552,3 +552,72 @@ atlas details,250,250 253 256 259 262 266,teacher envelope,room,"details.md. Cut
 atlas roster,249,249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272,teacher envelope,room,roster.md. Use the record scale only. Blank means unobserved. Keep private.,no
 atlas scripts,268,268 269 270 271 272,teacher envelope,room,key-scripts.md. Teacher only. Keep this guide behind the screen. Ask each visit prompt once.,no
 atlas helper text map,250,250,teacher envelope,room,"courses/english-language-development-grades-k-to-2/u05-1/map.md. Display the kindergarten helper card for newcomers. Worker in center, place upper left, action lower right.",no
+sky view273,273,273,private folder,student,"view273.md. Ticket only. Monday left, Tuesday right. Read each cell from the left.",no
+sky view275,275,275,private folder,student,view275.md. Ticket only. Uncover the whole strip and voice dates left to right.,no
+sky view276,276,276,private folder,student,view276.md. Ticket only. Read times from the left.,no
+sky view277,277,277,private folder,student,view277.md. Ticket only. Read dates from the left and remove before drawing.,no
+sky view278,278,278,private folder,student,view278.md. Ticket only. Read each row from the left.,no
+sky view279,279,279,private folder,student,view279.md. Ticket only. Name the separate actions.,no
+sky view280,280,280,private folder,student,view280.md. Ticket only. Original tight view in place of a crop.,no
+sky view282,282,282,private folder,student,"view282.md. Ticket only. Point to a whole row, then cover.",no
+sky view283,283,283,section envelope,room,view283.md. Ticket only. Place on blank scrap.,no
+sky view284,284,284,section envelope,room,view284.md. Ticket only. Place on blank scrap.,no
+sky view285,285,285,private folder,student,view285.md. Ticket portrait. Attach caption below.,no
+sky view286,286,286,private folder,student,view286.md. Ticket only. Voice the sound on the left.,no
+sky view287,287,287,private folder,student,view287.md. Ticket only. Attach caption below.,no
+sky view289,289,289,private folder,student,view289.md. Ticket only. Resting bank swallows.,no
+sky view290,290,290,private folder,student,view290.md. Ticket only. Entrance from outside.,no
+sky view291,291,291,private folder,student,view291.md. Ticket only. Separate the three pieces. Give a blank scrap page.,no
+sky view292,292,292,private folder,student,"view292.md. Ticket only. Back at left, opening on right. Cover after pointing.",no
+sky source,291,291 292 293 294 295,private folder,student,"source.md. Check only. Show this still during listening, independent work and visits.",no
+sky listen,291,291 292 293,private folder,student,listen.md. Listening only. Cover the upper band after the first mark. Collect before drawing.,no
+sky demo292,291,291 292,section envelope,room,demo292.md. Private demonstration picture. Keep the assembly out of sight until the check.,no
+sky demo293,293,293,section envelope,room,demo293.md. Private demonstration picture. Keep the assembly out of sight until the check.,no
+sky demo294,294,294 295,section envelope,room,demo294.md. Private demonstration picture. Keep the assembly out of sight until the check.,no
+sky view295,295,295,private folder,student,view295.md. Retry only. Cover unrelated panels. Two mornings below the puppets. Mount cloud separately.,no
+sky bank,273,273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295,private folder,student,"bank.md. Mix isolated bird, sky and deer words including fawn, nurse and hide. Read evenly. No role assignments. During checks only levels 1 and 2 keep these.",no
+sky labels,277,277 278 279 280 281 282 283 284 285 286 287 288 289 293 294 295,private folder,student,labels.md. Supply duplicate loose labels and blanks. Mix. Remove named species until their source day. Offer the printed bank only at 1 and 2 in checks. Others draw or supply words.,no
+sky words290,290,290,private folder,student,words290.md. Ticket only. Give each child a mixed set with duplicates. Voice each word.,no
+sky strips,275,275 276 277 279 280 281 282 288 295,private folder,student,strips.md. Practice. Cover the second sentence until 279. Read the separate pieces.,no
+sky frames,274,274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 295,private folder,student,frames.md. Practice only. Reveal one line at its introduction. Remove as in the opener.,no
+sky steps,283,283 284 295,private folder,student,steps.md. Loose step cards. Point to the shaded change. Remove before independent turns.,no
+sky witness,291,291 292,private folder,student,witness.md. Track actual order behind a screen. Clip uncertain sequences in order to numbered scraps. Retain privately for the next opening.,no
+sky self,288,288 294 295,private folder,student,self.md. Private. Touch the two action spaces. Check your own page. Keep it.,no
+sky roles,281,281,private folder,student,roles.md. Ticket only. Voice role names from left to right.,no
+sky paper,286,286 287 289 293 294 295,private folder,student,paper.md. Fresh blank report space. Give separate scrap overlays. Retain both versions.,no
+sky chart,273,273 274 275 276 277 278 295,private folder,student,chart.md. Invented school chart. Mornings above evenings. Read the dates. Follow each cell from left to right.,no
+sky weather,275,275,private folder,student,weather.md. Today is Friday. Scan the date before it.,no
+sky animals,278,278 279 280 281 282 283 284 285 286 287 288 289 290 292 295,section envelope,pair,animals.md. Practice drawings. A cheep comes from the words. Read the fawn captions. Show a resting comparison separately.,no
+sky details,274,274 281 282 283 284 285 286 295,private folder,student,details.md. Practice. Use only the current topic. Move caption strips below the matching pictures.,no
+sky pairs,274,274 275 283 284 285 290 291 293 294 295,section envelope,pair,pairs.md. Detail cards for M22 and D23. Use the full host cards for first teaching. Compare tails or leaf blades.,no
+sky review,277,277 278 280 281 282 284 286 287 289 290 291,private folder,student,review.md. Cover unused cells. Read the labels. Move a scrap picture on 278. Hide the path end on 282. Add gate or sign on scrap.,no
+sky family,273,273,private folder,student,family.md. Send home on day 273.,no
+sky record,273,273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295,section envelope,room,record.md. One private copy per child.,no
+sky roster,291,291 292 293 294 295,section envelope,room,roster.md. Teacher only. Tick once per child per task.,no
+sky opener,273,273,section envelope,room,opener.md. Read before day 273.,no
+sky scripts,291,291 292 293 294 295,section envelope,room,scripts.md. Teacher only. Keep behind the screen.,no
+sky accounts,278,278 279 281 288 289 292 295,section envelope,room,accounts.md. Teacher only. Start with the invented rain story. Cover all but the current account.,no
+sky faces,273,273 274 285,host folder,pair,"courses/science-grade-1/u03-1/photo-24-doe-fawn.jpg. Cover faces until 274. Use only faces for the ticket. Credit James “Newt” Perdue, USFWS.",no
+sky moon,275,275 276,host folder,pair,courses/science-grade-1/u01-1/cards-moon-strips.md. Compare two positions per turn.,no
+sky maple,274,274 284 293,host folder,pair,courses/science-grade-1/u03-1/cards-m22.md. MP and MY1.,no
+sky dogs,274,274 290 294,host folder,pair,courses/science-grade-1/u03-1/cards-d23.md. DP and DY1.,no
+sky story,278,278,host folder,pair,courses/science-grade-1/u07-1/story-cheep-at-the-nest.md. Read captions with drawings.,no
+sky fawn,278,278 280 285,host folder,pair,courses/science-grade-1/u07-1/page-fawn.md. Read the three captions.,no
+sky robin,279,279 280 281 286,host folder,pair,courses/science-grade-1/u07-1/page-robin.md. Read the two captions.,no
+sky wheel,285,285,host folder,pair,courses/english-language-development-grades-k-to-2/u07-1/load.md. Add heading Wheelbarrows and caption The wheelbarrow carries bricks.,no
+sky photo,278,278 280 286 287 289,host folder,pair,"American Robin Feeding Young, Courtney Celley, USFWS. Print s12-wide. Cover other chicks. Use animals.md if unavailable.",no
+sky kit,273,273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295,folder,student,"Pencils, screens, loose paper, clips, blank labels, overlays and boards. Pass precut pieces flat. Number scraps and boards by child. For uncut grids on 290 reuse scrap markers numbered 1 through 18 with duplicates per child. Keep action order and likeness selections separate.",no
+sky record map,277,277 278 295,private folder,student,Keep original and overlay separate. Return privately.,no
+sky book draft,286,286 287 288,private folder,student,Keep original and overlay separate. Return privately.,no
+sky independent page,289,289 290 291,private folder,student,Keep original and overlay separate. Return privately.,no
+sky check drawing,293,293 294 295,private folder,student,Keep original and overlay separate. Return privately.,no
+sky topic grid,274,274 277 281 282 283 284 285 286,private folder,student,"map.md. Topic above, details below. Use only blank copies for the ticket.",no
+year-end roster,296,296 297 298,private teacher folder,room,"Use the paper observation sheet. Keep meaning, English forms, supports and turn dates separate.",no
+garden listening sheet,296,296 297 298,numbered folders,student,Day 296 side 1. Cover each response before the next. Clarify marks on day 297 and return on day 298.,no
+cove report page,296,296 297 298,numbered folders,student,Day 296 side 2 on separate paper. Finish incomplete work on day 297 without feedback. Return on day 298.,no
+garden visit map,296,296 297 298,teacher screen,room,Day 297 side 1. Use an empty map at every visit. Cover the mixed pictures above entry 2.,no
+puppet sketch page,297,297,student folder,student,Day 297 side 2. Unrelated drawing during visits. The child keeps it.,no
+fair retry sheet,298,298 299,numbered folders,student,Day 298 side 1. Fold the retry under the practice box. Return with a private picture cue on day 299.,no
+mixed tune sketch,298,298,teacher screen,room,"Three mixed scenes for the tune story at entry 1 and 2. A full row of notes with clapping hands, the last notes ringed, a row missing its last notes.",no
+sky retry bank,295,295,private folder,student,retry.md. Mixed picture words for all four retries. Give each child the full set. Read evenly.,no
+punch page,248,248,private folders,student,"Day 248 side 2. Copy separately. Give only to children assigned the listening caption, face down after the speaking round. Return on day 249.",no

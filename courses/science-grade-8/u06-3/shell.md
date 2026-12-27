@@ -8,6 +8,8 @@ teacher_note: First private sheet. Collect before the next.
 ---
 # Shell record
 
+Student number ______
+
 [[s06-M1]]
 
 Well-sampled marine layers lie undisturbed. Ages are in millions of years ago.

@@ -14,11 +14,13 @@ During the later Zhou period private teachers drew learners beyond government in
 
 **Compare the evidence.** Open Two proposals. What skill would making a written record require? ______
 
-Match the spread of private teaching to a part of A changing court. ______
+Mark a change in access. Match the spread of private teaching to a part of A changing court. ______
 
-Mark a change in access. Explain two ways someone could learn outside official schools. Which detail supports each route?
+Explain two ways someone could learn outside official schools. Which detail supports each route?
 
 1. ______
 2. ______
+
+Name one group whose learning an official school enrollment record could miss. Explain why. ______
 
 What does the writer leave uncertain? ______
