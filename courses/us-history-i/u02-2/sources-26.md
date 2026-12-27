@@ -19,7 +19,7 @@ credit: ours
 | 1900 to 1999 | ______ |
 | 2000 to 2099 | ______ |
 
-In 1400s Europe printers arranged reusable type to multiply pages. In the 1840s telegraph operators sent coded signals by wire. Radio reached many listeners at once in the 1920s. Television brought sound and moving pictures into many US homes in the 1950s. Internet publishing grew late in that century.
+In 1400s Europe printers arranged reusable type to multiply pages. In the 1840s telegraph operators sent coded signals by wire. News of a ship’s departure could arrive before a messenger carrying the written report. Radio reached many listeners at once in the 1920s. Television brought sound and moving pictures into many US homes in the 1950s. Internet publishing grew late in that century.
 
 Curio Class summary from Media and Culture and The American Yawp.
 

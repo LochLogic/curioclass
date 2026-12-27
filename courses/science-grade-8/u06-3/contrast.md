@@ -4,7 +4,7 @@ course: science-grade-8
 unit: 6.3
 version: draft
 credit: ours
-teacher_note: Use just the assigned contrast. Keep surveys covered until minute 35.
+teacher_note: Use just the assigned contrast. Uncover both surveys immediately after the five-minute caption, at minute 35 or minute 30 if you dropped extra titles.
 ---
 # Crest snapshots
 
