@@ -50,3 +50,11 @@ from_day,to_day,what,where,minutes,error,note
 18,20,s03-X18a s03-X18b,reteach,5,,"One shared replay with assessment. Hear missed cues in pairs, flag unheard parts for R4. Keep oral marks blank unless heard."
 19,20,s03-E1a s03-E1b s03-E2 s03-E3 s03-E4b s03-E4c,warm-up,1,,Return face down in warm-up. Open in reteach before recording scores.
 20,21,s03-X20a s03-X20b s03-P20-X3 s03-P20-X4 s03-P20-X5 s03-P20-X6 s03-P20-X7,Warm-up,1,,Return private retry cues before any new score.
+21,22,s04-X21,own,5,,"Return tables and private ribbon cues. Compare pots and height, restore a leaf."
+22,23,s04-X22,own,5,,Return sketches before observation. Test wording against the game tally.
+23,24,s04-X23,own,5,,Return visit cues and restore missing seat votes.
+24,25,s04-X24,own,5,,"Practice only. Compare splits in minute one, then trace and check."
+25,27,s04-X25,repair,5,,"Last five minutes. Replay the rule, repeat and counter box together."
+25,27,s04-E1,repair,4,,Middle four minutes. Both groups get private drawings back. Repair question and invitation together.
+26,27,s04-E2a s04-E2b s04-E2c s04-E2d s04-E3a s04-E3b s04-E4a s04-E4b s04-E5 s04-E6a s04-E6b,repair,5,,"First five minutes for data. Share the middle and last blocks already counted for questions, sorter and program. Return all cues privately before retries."
+27,28,s04-P27-X2a s04-P27-X2b s04-P27-X2c s04-P27-X2d s04-P27-X1 s04-P27-X3a s04-P27-X3b s04-P27-X4a s04-P27-X4b s04-P27-X5 s04-X27a s04-X27b,warm-up,1,,In the first minute return day 27 retries privately in folders. Trace the marked cue. Leave both attempts separate.

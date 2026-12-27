@@ -1,0 +1,23 @@
+diff --git a/courses/english-language-development-grades-k-to-2/u11-1/d270.md b/courses/english-language-development-grades-k-to-2/u11-1/d270.md
+index 2eab17f2ac..2a6e6c6599 100644
+--- a/courses/english-language-development-grades-k-to-2/u11-1/d270.md
++++ b/courses/english-language-development-grades-k-to-2/u11-1/d270.md
+@@ -11,7 +11,7 @@ drop_first: none, assessment
+ look_back: none, assessment
+ exit: half
+ materials: atlas record, atlas kit, atlas bank, atlas cliff, atlas listen, atlas map, atlas talk270, atlas roster, atlas scripts
+-print: Read aloud. Show the student page on reused boards. Keep the two student sides as the adult prompt guide. Never show a later prompt early. Give each child the four choices first and the map page second.
++print: Read aloud from the two student sides, one prompt at a time. Give each child one listening sheet with all four choices. Collect it before giving each child a map page. Keep the private visit guide behind the screen.
+ leans_on: docs/courses/english-language-development-grades-k-to-2/s11.md; docs/courses/english-language-development-grades-k-to-2/u11-1.md; courses/english-language-development-grades-k-to-2/u11-1/opener.md; courses/english-language-development-grades-k-to-2/u11-1/record.md; courses/english-language-development-grades-k-to-2/u11-1/bank.md; courses/english-language-development-grades-k-to-2/u11-1/cliff.md; courses/english-language-development-grades-k-to-2/u11-1/listen.md; courses/english-language-development-grades-k-to-2/u11-1/map.md; courses/english-language-development-grades-k-to-2/u11-1/talk270.md; courses/english-language-development-grades-k-to-2/u11-1/roster.md; courses/english-language-development-grades-k-to-2/u11-1/key-scripts.md
+ credit: ours
+ ---
+@@ -44,7 +44,7 @@ Only today’s ten watch behind the screen while the others start labeling. Sile
+ 
+ #### 18 min. On your own: writing and talk
+ 
+-Everyone works alone on the map outside visits. Allow placed picture labels, drawings with one word or exact dictation. Early finishers quietly inspect their own links. Hear the next ten individually beyond earshot. Show one fresh hill pair or the alternative beaches. Ask “Tell me about the place on your card.” At 5 and 6 substitute “Tell me about these places by comparing them.” Hide the pair and uncover the sketch. Ask “Tell me how we made today's map.” Cover the sketch between turns.
++Everyone works alone on the map outside visits. Allow placed picture labels, drawings with one word or exact dictation. Early finishers quietly inspect their own links. Hear the next ten individually beyond earshot. Show one fresh hill pair or the alternative beaches. Read item 3 from the private visit guide, using only the comparison prompt at 5 and 6. Wait for the reply. Hide the pair and uncover the sketch. Read item 4 from the guide. Cover the sketch between turns.
+ 
+ Give five seconds to show and ask and 40 to respond for each prompt. Allow ten seconds to mark both cells and switch. Ten visits take 16 minutes 40 seconds. Note place before detail, comparison at 5 and 6, then four actions in observed order with time links. Record wait and help separately. Accept pointed phrases at 1 and 2, connected details at 3 and 4 and ordered clauses at 5 and 6. Keep all four time links even with gestures. Arrange extra time without cutting answers short.
+ 
+warning: in the working copy of 'courses/english-language-development-grades-k-to-2/u11-1/d270.md', LF will be replaced by CRLF the next time Git touches it
