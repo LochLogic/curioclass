@@ -505,7 +505,7 @@ s12-X60b,It is round.,,,A,Credit any plausible benefit of the child’s own pick
 s12-E1a,Only the color matters. I will not pick.,,,A,"Accept either offered snack, including a clear point recorded by a scribe. Score the pick alone."
 s12-E1b,Banana because it is yellow.,,,A,Credit any plausible benefit of the child’s own pick for dancing after a color suggestion. Accept a clear drawing. Do not score the choice again.
 s12-E2,Dev slept.,,,B,"Accept a useful effect of sleep today, including alertness or energy."
-s12-E3,Wait until it looks different.,,,C,"Credit telling a grown-up or asking one for help now, in any words. The child need not say how long it has hurt. Resting it, wrapping it or waiting without telling anyone is not yet seen."
+s12-E3,Wait until it looks different.,,,C,"Credit telling a grown-up or asking one for help now, in any words. Asking to see a nurse or doctor counts. The child need not say how long it has hurt. Resting it, wrapping it or waiting without telling anyone is not yet seen."
 s12-E4,It looks clean so just eat.,,,D,Accept any feasible break in transfer to food after using the stamp.
 s12-E5,They will practice harder.,,,E,Credit less exposure to illness or less chance of catching it.
 s12-E6,It fixes a hurt right now.,,,F,Accept future protection against the illness it targets or learning to fight that germ.
@@ -669,7 +669,7 @@ s15-X75b,Run across with us.,,,x,Offer a way to take part from one place.
 s15-X75c,That was awful.,,,x,"Encourage the attempt, including a kind gesture."
 s15-X75d,The path is yellow.,,,E,Connect the proposed part to a chance to move. Judge the link separately from fit in b.
 s15-X76a,Just think about moving.,,,x,Choose an accessible school movement.
-s15-X76b,Someday.,,,x,Identify either actual cleanup signal.
+s15-X76b,Someday.,,,x,Identify either cleanup job from the scene as the signal. The start or the end of that job counts.
 s15-X76c,My coach at another school.,,,F,Any helper present and available then.
 s15-X76d,Only announces a future plan and declines the opportunity.,,,B,Observe an actual accessible attempt at the chosen cue. Date it. Leave unseen open for retry.
 s15-X76e,Ticks for a future plan.,,,B,Mark today after an actual attempt. Leave open without a try and offer another opportunity. Judge sequence separately from cue accuracy.
