@@ -26,6 +26,8 @@ Counts support replacement only with evidence of losses or tracking. Profiles he
 
 Use successive five-minute slots for D and E on day 22 and revisit E on day 23. On day 25 run three pairs of five-minute repairs in parallel. Lead the largest group. Give each student one matching strip before the ten-minute matter check.
 
+If the day 23 ticket shows both B and E and the assessment needs a different repair, use round one for the assessment, round two for B and the layout slot for E. Allow three minutes per comparison and two to correct the corresponding arrow alone with evidence. For a shortened or home lesson, move E to five supervised minutes in day 25 advisory after scoring the completed assessment and before the response lesson. Use a copy of the student's claim. Keep the one-minute ticket return, independent ring and assessment strip.
+
 ## Supplies for the section
 
 File both drafts, figure and feedback together. Reserve the two-sided leaf record, response paper, repair cards, strip masters and folded matter sheet separately. Return the last papers in one folder on day 26.
