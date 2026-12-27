@@ -19,6 +19,8 @@ Continue private reading conferences with eight readers and then seven. Log comm
 
 ## The ideas and errors
 
+Keep two causes apart. Falling prices help explain why farmers plowed more land. Drought helps explain why the crop that replaced the grass failed. Neither account says low prices caused the drought.
+
 When a heading takes the place of an idea, ask what changed. Have a partner find the words that support an arrow. Before calling a word group a clause, listen for what is said about its subject.
 
 ## Content notes

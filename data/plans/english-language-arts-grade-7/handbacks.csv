@@ -58,11 +58,11 @@ from_day,to_day,what,where,minutes,error,note
 12,13,Third group for day 12,own,5,U,"Separate five minutes after the second group if needed. Take the remaining W, X or U repair."
 30,31,s01-P30-2 s01-P30-3,warm-up,0,,Return the two unmarked products with the six observations inside the five-minute assessment return. Use one priority cue.
 31,32,s02-X31,warm-up,5,A,Private return and one common repair. A AA
-31,32,Small group from day 31,own,5,AA,Only for a smaller or separate priority. Each reader takes one route. A AA
+31,32,Small group from day 31,own,5,AA,"Only for a smaller or separate priority, or a reader's second need. A AA"
 32,33,s02-X32,warm-up,5,A,Private return and one priority. Give Z first place if more than a third accept the claim on authority. A B Z
-32,33,Small group from day 32,own,5,B,First five annotation minutes for a smaller or separate priority. Each reader takes one route. A B Z
+32,33,Small group from day 32,own,5,B,"First five annotation minutes for a smaller or separate priority, or a reader's second need. A B Z"
 33,34,s02-X33,warm-up,5,C,Private return and one common repair. C AA
-33,34,Small group from day 33,own,5,AA,Only for a smaller or separate priority. Each reader takes one route. C AA
+33,34,Small group from day 33,own,5,AA,"Only for a smaller or separate priority, or a reader's second need. C AA"
 34,35,s02-X34,warm-up,5,D,Private return and one common repair. D
 34,35,Small group from day 34,own,5,D,Only for a smaller or separate priority. Each reader takes one route. D
 35,36,s02-X35,warm-up,5,C,Private return and one common repair. C P
@@ -102,4 +102,4 @@ from_day,to_day,what,where,minutes,error,note
 50,51,Flagged passages,warm-up,0,,Return with the slip before editing.
 52,56,s02-X52,Groups,0,,Include with the single portfolio return. P
 56,57,s02-X56,Check,0,,Private folder pickup after the check. No class repair.
-32,33,s02-P32-3,own,5,Z,"When the other two routes are occupied, use five separate annotation minutes for a written evidence-limit repair. One route per reader."
+32,33,s02-P32-3,own,5,Z,"When the other two routes are occupied, use five separate annotation minutes for a written repair of whichever need remains, including a reader's second. Z goes first at opening when more than ten rely on authority."
