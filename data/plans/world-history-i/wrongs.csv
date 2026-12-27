@@ -464,3 +464,35 @@ s05-P70,Buyers alone determine price.,,,E,Use the corresponding repair strip.
 s05-P71,The strip records a price rise.,,,B,Use the corresponding repair strip.
 s05-P72,All buyers always gain.,,,J,Use the corresponding repair strip.
 s05-P74,A signature alone proves it.,,,B,Use the corresponding repair strip.
+s05-P64-1,Both wrote the same book of equations.,,,H,Return to the marked evidence and test the connection.
+s05-P65-1,The same group ran both schools.,,,C,Return to the marked evidence and test the connection.
+s05-P66-1,Every reader used it to divide property.,,,B,Return to the marked evidence and test the connection.
+s05-P67-1,The records name the sailor who carried it directly.,,,B,Return to the marked evidence and test the connection.
+s05-P68-1,The paper distances tell the length of the actual journey.,,,B,Return to the marked evidence and test the connection.
+s05-P68-2,The trading places prove the mill’s first worker came directly from China.,,,B,Return to the marked evidence and test the connection.
+s05-P69-1,The dots prove an existing canal.,,,B,Return to the marked evidence and test the connection.
+s05-P69-2,Every growing practice started in Europe.,,,L,Return to the marked evidence and test the connection.
+s05-P69-3,Early rice made all places expand at once.,,,D,Return to the marked evidence and test the connection.
+s05-P71-1,One find proves equal sales in every market.,,,B,Return to the marked evidence and test the connection.
+s05-P71-2,Only soil would change.,,,F,Return to the marked evidence and test the connection.
+s05-P71-3,Every local spinner benefited from this find.,,,J,A location cannot establish how the gains were shared.
+s05-P72-1,My possible contact is a documented journey.,,,B,Return to the marked evidence and test the connection.
+s05-P72-2,More orders guarantee more production.,,,E,Return to the marked evidence and test the connection.
+s05-P74-1,One book arrival proves everyone used it.,,,A,Return to the marked evidence and test the connection.
+s05-P71-3,The find identifies the spinner.,,,B,A findspot is not a name.
+s05-P74-1,The missing June list proves the book was gone.,,,B,Ask which detail on the assigned line tests that claim.
+s05-P74-1,All teaching groups used identical rules.,,,C,Ask which detail on the assigned line tests that claim.
+s05-P74-1,The two mills opened at the same time.,,,D,Ask which detail on the assigned line tests that claim.
+s05-P74-1,Orders guarantee more production.,,,E,Ask which detail on the assigned line tests that claim.
+s05-P74-1,Only the soil changes.,,,F,Ask which detail on the assigned line tests that claim.
+s05-P74-1,Yarn is already woven fabric.,,,G,Ask which detail on the assigned line tests that claim.
+s05-P74-1,Commentary can never change how a list is used.,,,H,Ask which detail on the assigned line tests that claim.
+s05-P74-1,Nobody used the text after it was copied.,,,I,Ask which detail on the assigned line tests that claim.
+s05-P74-1,All plots have equal access.,,,J,Ask which detail on the assigned line tests that claim.
+s05-P74-1,Both devices print a page.,,,K,Ask which detail on the assigned line tests that claim.
+s05-P74-1,The European plow explains every farming change.,,,L,Ask which detail on the assigned line tests that claim.
+s05-P65-2,Each earliest date tells when every program and association began.,,,B,Match each date to the event its account records.
+s05-P65-2,Students organized all four communities in the same way.,,,C,Compare the organizers named at Bologna and Oxford. Mark unknown where the history gives no organizer.
+s05-P65-3,The rule itself proves everyone followed it.,,,B,The rule prescribes reading. Look for a record of what monks did at that time.
+s05-P67-2,One surviving book proves everyone could read it.,,,B,Separate production evidence from evidence about readers.
+s05-P67-3,One worker walked from China to Spain with the secret.,,,B,Separate places the accounts name from people they do not name.
