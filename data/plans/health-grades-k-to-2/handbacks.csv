@@ -357,3 +357,29 @@ from_day,to_day,what,where,minutes,error,note
 71,72,Stamp timing,On your own,5,B,Remove the extra stamp.
 72,73,s14-X72,Warm-up,5,F,Address the recess teacher at the mural.
 73,74,s14-X73,Partners,3,A,After all hearings lay covered papers at seats during the marking break. Model and retry the leading gap. Use final two minutes for private retry.
+75,76,s15-X75a,On your own,5,A,"Return folded together. Scarf offer in minute two. A repair missed twice, five minutes on 381."
+75,76,s15-X75b,On your own,,,"Return folded together. Scarf part that works from a chair in minute two. A repair missed twice, five minutes on 381."
+75,76,s15-X75c,On your own,,,"Return folded together. Cheer after a scarf try in minute three. A repair missed twice, five minutes on 381."
+75,76,s15-X75d,On your own,,E,"Return folded together. Rug reasons in a five-minute opening the next school day, usually 374. A repair missed twice, five minutes on 381."
+76,77,s15-X76a,Warm-up,5,,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76b,Warm-up,,,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76c,Warm-up,,F,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76d,Warm-up,,B,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76e,Warm-up,,B,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,s15-X76f,Warm-up,,E,Return school break chart privately. Windmill retry. Helper retry during On your own. Give pictured feedback and revise before 78.
+76,77,School break chart,Warm-up,,,Return with written or pictured feedback. Revise the plan before the next cleanup try.
+77,78,s15-X77a,Warm-up,,,"Return first week note with pictured feedback the school day after day 77, usually 384, before this lesson. Revise then. Keep covered at setup."
+77,78,s15-X77b,Warm-up,,,"Return first week note with pictured feedback the school day after day 77, usually 384, before this lesson. Revise then. Keep covered at setup."
+77,78,s15-X77c,Warm-up,,C,"Return first week note with pictured feedback the school day after day 77, usually 384, before this lesson. Revise then. Keep covered at setup."
+77,78,s15-X77d,Warm-up,,E,"Return first week note with pictured feedback the school day after day 77, usually 384, before this lesson. Revise then. Keep covered at setup."
+78,84,s15-E1a,Groups,,A,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E1b,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E1c,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E2a,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E2b,Groups,,B,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E3a,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E3b,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E3c,Groups,,C,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E4,Groups,,D,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E5a,Groups,,,Return covered with unit 14 in one shared block. Retry first gap.
+78,84,s15-E5b,Groups,,E,Return covered with unit 14 in one shared block. Retry first gap.

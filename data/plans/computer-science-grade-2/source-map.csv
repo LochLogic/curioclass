@@ -28,3 +28,8 @@ ours,Lantern start,Trace missing choices,E2-DAT-IM-10 E2-DAT-DI-09,4.1,23,ours,O
 ours,Cube box,Explain uneven guesses,E2-ALG-ML-02 E2-DAT-DI-09,4.1,25,ours,Original paper cases and drawings.,,
 y3-data1,Yes or no questions,Split objects by one attribute.,E2-ALG-ML-02,4.1,24,merge,Use one split only. Original paper sorter and pictures.,,
 y3-data2,Making groups,Choose a feature to separate groups.,E2-ALG-ML-02,4.1,24,merge,Use one split only. Original paper sorter and pictures.,,
+ours,Key and screen,Identify a need and user,E2-SOC-HU-15,5.1,28,ours,Original pictures and tasks. No base lesson.,,
+ours,Letter and photo,Compare evidence of tool use,E2-SOC-HI-14,5.1,29,ours,Original pictures and tasks. No base lesson.,,
+ours,Bus arrival,Link an interest to work,E2-SOC-CE-16,5.1,30,ours,Original pictures and tasks. No base lesson.,,
+ours,Settle and explain the check,Apply evidence independently,E2-SOC-HU-15 E2-SOC-HI-14 E2-SOC-CE-16,5.1,31,ours,Original pictures and tasks. No base lesson.,,
+ours,Repeat block,Repair and retry,E2-SOC-HU-15 E2-SOC-HI-14 E2-SOC-CE-16,5.1,32,ours,Original pictures and tasks. No base lesson.,,

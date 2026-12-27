@@ -1,0 +1,23 @@
+diff --git a/courses/computer-science-grade-2/u05-1/d030.md b/courses/computer-science-grade-2/u05-1/d030.md
+index 8add0c45ed..8762e1b000 100644
+--- a/courses/computer-science-grade-2/u05-1/d030.md
++++ b/courses/computer-science-grade-2/u05-1/d030.md
+@@ -17,7 +17,7 @@ exit: half
+ tools: None
+ materials: desk kit, teacher packet, history bands, exhibit strip, work chains, work choices
+ safety: Adult precuts broad paper. Clear aisles. No devices, personal data, loose cords, beads, pins or blindfolds. Keep responses private. Read aloud.
+-print: Allow four minutes to copy Bus stop and clinic opposite Chains and to put Pick with the Exit box above the half slip. Display practice directions from one copy. Allow three minutes to cut the result column in stacks and fold covers, then three to set out fifteen pair folders. Lay out the chains with the last two results shuffled. Have spare broad tabs for pointing. During stack cutting, cut large folder shapes from scraps. Fold a broad paper label across each top, with one ridge on one stack and two on the other. Fold sample tabs to match either label. Include both fronts and one sample per desk kit. Save the sets for day 32. Hide the clinic below the bus stop. Keep the Teacher key and Views in the teacher packet. Draw cues on returned work using the private cue pattern. Read or sign all print and describe pictures aloud. Offer large outlines, folded ridges, home language, a verbatim scribe and scheduled extra time. Allow a pass on public talk. Keep each response private until the child chooses to share.
++print: Allow four minutes to copy Bus stop and clinic opposite Chains and to print one copy of Pick per child with the Exit box above the half slip. Display practice directions from one copy. Allow three minutes to cut the result column in stacks and fold covers, then three to set out fifteen pair folders. Lay out the chains with the last two results shuffled. Have spare broad tabs for pointing. During stack cutting, cut large folder shapes from scraps. Fold a broad paper label across each top, with one ridge on one stack and two on the other. Fold sample tabs to match either label. Include both fronts and one sample per desk kit. Save the sets for day 32. Hide the clinic below the bus stop. Keep the Teacher key and Views in the teacher packet. Draw cues on returned work using the private cue pattern. Read or sign all print and describe pictures aloud. Offer large outlines, folded ridges, home language, a verbatim scribe and scheduled extra time. Allow a pass on public talk. Keep each response private until the child chooses to share.
+ leans_on: docs/courses/computer-science-grade-2/s05.md; docs/courses/computer-science-grade-2/u05-1.md; courses/computer-science-grade-2/u05-1/opener.md; courses/computer-science-grade-2/u05-1/views.md; courses/computer-science-grade-2/u05-1/key.md; courses/computer-science-grade-2/u05-1/record.md; courses/computer-science-grade-2/u05-1/cue.md; courses/computer-science-grade-2/u05-1/periods.md; courses/computer-science-grade-2/u05-1/messages.md; courses/computer-science-grade-2/u05-1/lanes.md; courses/computer-science-grade-2/u05-1/visitors.md; courses/computer-science-grade-2/u05-1/stop.md; courses/computer-science-grade-2/u05-1/chains.md; courses/computer-science-grade-2/u05-1/pick.md
+ credit: ours
+ ---
+@@ -68,6 +68,8 @@ Swap the field and town endings. The driver tests and restores one chain while t
+ 
+ In 15 seconds read Pick, both Exit box prompts and the sketch prompt aloud. Give 75 seconds to circle an interest and worker and sketch alone. For 30 seconds everyone holds up both parts while you scan each sketch for a specific computing action.
+ 
++##### Spoken practice with a partner
++
+ [[s05-P30-9]] In fifteen pairs allow 45 seconds each. Note a new pair under Heard during talk. Use 30 seconds to point to the work result and let children add beside the first attempt. Collect and pack for four minutes.
+ 
+ ### Other rooms
+warning: in the working copy of 'courses/computer-science-grade-2/u05-1/d030.md', LF will be replaced by CRLF the next time Git touches it
