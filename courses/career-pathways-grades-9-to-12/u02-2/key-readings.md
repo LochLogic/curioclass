@@ -614,7 +614,7 @@ Day 25 / s02-X130 / Second field / order-028 / Divert or delay at least 13 cases
 
 Day 25 / s02-X131 / Second field / order-029 / Add two clerks for the 16 extra filings. Credit equivalent supported actions under the printed conditions.
 
-Day 25 / s02-X132 / Second field / order-030 / Add two clerks for the 16 extra filings. On a second route use the same gap between trainees and lab places, eight per added group. Credit equivalent supported actions under the printed conditions.
+Day 25 / s02-X132 / Second field / order-030 / Add two groups for the 16 trainees without a lab place. Credit equivalent supported actions under the printed conditions.
 
 Day 26 / s02-X133 / Second field / order-031 / Change field retention first. Resubmit and check that the field persists. Credit equivalent supported actions under the printed conditions.
 
@@ -646,7 +646,7 @@ Day 26 / s02-X146 / Second field / order-044 / Reschedule loading no earlier tha
 
 Day 26 / s02-X147 / Second field / order-045 / Open east for at least 13 more slots and recheck coverage. Credit equivalent supported actions under the printed conditions.
 
-Day 26 / s02-X148 / Second field / order-046 / Open east for at least 13 more slots and recheck coverage. On a route use two training centers with these places. Credit equivalent supported actions under the printed conditions.
+Day 26 / s02-X148 / Second field / order-046 / Open east for at least 13 more places and recheck coverage. Credit equivalent supported actions under the printed conditions.
 
 Day 27 / s02-X149 / Second field / order-047 / Schedule both beds for 53 minutes. Fourteen remain, three above reserve. Credit equivalent supported actions under the printed conditions.
 
@@ -664,7 +664,7 @@ Day 27 / s02-X155 / Second field / order-053 / Join a return with a separate lev
 
 Day 27 / s02-X156 / Second field / order-054 / Lines between 1 and 2 and between 4 and 5 enclose all three marks. Showing A, B, A matches all three turns, so pass. A border excluding 4 fails on B even with correct signals. Credit either verdict supported by the actual border, positions and signal trace. Credit equivalent supported actions under the printed conditions.
 
-Day 27 / s02-X157 / Second field / order-055 / Draw five from each side at random. Check five plus five against ten. Credit equivalent supported actions under the printed conditions.
+Day 27 / s02-X157 / Second field / order-055 / Use a fixed position rule on each shuffled list, independent of plot numbers. Mark five distinct plots per side and explain why the draw avoids preference. Verify equal coverage and 5 + 5 = 10. Accept equivalent fair selections.
 
 Day 27 / s02-X158 / Second field / order-056 / $70,000 + $1,500 − $400 = $71,100. The benchmark is 97 × $733 = $71,101. The $1 difference passes the $50 limit. Require both adjustments and the test. Credit equivalent supported actions under the printed conditions.
 
@@ -678,7 +678,7 @@ Day 27 / s02-X162 / Second field / order-060 / Apply both for a gap of two. Chec
 
 Day 27 / s02-X163 / Second field / order-061 / Use both for 40 and verify the extra place. Credit equivalent supported actions under the printed conditions.
 
-Day 27 / s02-X164 / Second field / order-062 / Use both for 40 and verify the extra place. On a route use early and late course sections. Credit equivalent supported actions under the printed conditions.
+Day 27 / s02-X164 / Second field / order-062 / Use both for 40 and verify the extra place. Credit equivalent supported actions under the printed conditions.
 
 Day 28 / s02-X165 / Second field / order-183 / Choose Time order. 9 catches with 0 false alarms. The other method has 17 catches with 3 false alarms. The higher count breaks the limit. Credit equivalent supported actions under the printed conditions.
 
@@ -742,12 +742,12 @@ Day 29 / s02-X194 / Second field / order-092 / Start with the request, $18 cheap
 
 Day 29 / s02-X195 / Second field / order-093 / Provide at least 12 extra afternoon places. Credit equivalent supported actions under the printed conditions.
 
-Day 29 / s02-X196 / Second field / order-094 / Provide at least 12 extra afternoon places. On a route use afternoon workshop seats. Credit equivalent supported actions under the printed conditions.
+Day 29 / s02-X196 / Second field / order-094 / Provide at least 12 extra afternoon seats. Credit equivalent supported actions under the printed conditions.
 
 Day 29 / s02-X197 / Second field / order-095 / Schedule at least eight further reviews. Credit equivalent supported actions under the printed conditions.
 
-Day 29 / s02-X198 / Second field / order-096 / Schedule at least eight further reviews. On a route use undated training certificates. Credit equivalent supported actions under the printed conditions.
+Day 29 / s02-X198 / Second field / order-096 / Schedule at least eight further reviews. Credit equivalent supported actions under the printed conditions.
 
 Day 29 / s02-X199 / Second field / order-097 / Arrange or shift 16 units. Credit equivalent supported actions under the printed conditions.
 
-Day 29 / s02-X200 / Second field / order-098 / Arrange or shift 16 units. On a route use required training hours against evening availability. Credit equivalent supported actions under the printed conditions.
+Day 29 / s02-X200 / Second field / order-098 / Arrange or shift 16 evening hours. Credit equivalent supported actions under the printed conditions.
