@@ -239,3 +239,4 @@ s04-P25-5,Pick bird for sitters because the sorter likes birds.,,,H,Follow the w
 s04-P25-6,More misses for flying birds.,,,E,Check each prediction against the revealed label.
 s04-P25-7,After the first matching example.,,,x,Check all eight of yesterday's examples on both sides before keeping a question.
 s04-P25-8,A shuffle changes the rule.,,,x,Check both sides with the same questions in the same order.
+s04-P25-9,The sorter likes flying birds better.,,,H,Trace the width rule and compare the sitting and flying misses. Accept an explanation of unequal mistakes without attributing wishes to the sorter.
