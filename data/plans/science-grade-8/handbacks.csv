@@ -367,12 +367,12 @@ from_day,to_day,what,where,minutes,error,note
 148,149,s06-X148,Warm-up,1,J,Read the private cue and mark the link. Use the assigned contrast if needed.
 149,150,s06-X149,Warm-up,1,I,Read the private cue and mark the link. Use the assigned contrast if needed.
 150,151,s06-X150,Warm-up,1,I,Read the private cue and mark the link. Use the assigned contrast if needed.
-151,152,s06-X151,Warm-up,1,E,Read the private cue and mark the link. Use the assigned contrast if needed.
-152,153,s06-X152,Warm-up,1,J,Read the private cue and mark the link. Use the assigned contrast if needed.
-153,154,s06-X153,Warm-up,1,J,Read the private cue and mark the link. Use the assigned contrast if needed.
-154,155,s06-X154,Warm-up,1,C,Read the private cue and mark the link. Use the assigned contrast if needed.
-155,156,s06-X155,Warm-up,1,D,Read the private cue and mark the link. Use the assigned contrast if needed.
-156,158,s06-X156,Groups,1,H,Read the private cue and mark the link. Use the assigned contrast if needed.
+151,152,s06-X151,Warm-up,1,E,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in the first five minutes of On your own. A second miss joins the next group.
+152,153,s06-X152,Warm-up,1,J,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in the first five minutes of On your own. A second miss joins the next group.
+153,154,s06-X153,Warm-up,1,J,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in the first five minutes of On your own. A second miss joins the next group.
+154,155,s06-X154,Warm-up,1,C,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in the first five minutes of On your own. A second miss joins the next group.
+155,156,s06-X155,Warm-up,1,D,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in the first five minutes of Partners. A second miss joins the next group.
+156,158,s06-X156,Groups,1,H,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in Groups.
 158,159,s06-X158,Check,0,D,Returned and checked in class on day 158. Students keep their work. No separate hand-back or review during the check.
 133,134,s06-P133-1 s06-P133-2 s06-P133-3 s06-P133-4,Warm-up,0,,Mark each in class. Return with the ticket.
 158,159,s06-P158-1 s06-P158-2 s06-P158-3 s06-P158-4 s06-P158-5,Check,0,,Returned and checked in class on day 158. Students keep their work. No separate hand-back or review during the check.
