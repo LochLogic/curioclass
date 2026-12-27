@@ -13,7 +13,7 @@ credit: ours
 
 One sound can bring two feelings. Keep the drum picture still and change the speaker. Listen for the detail the child gives back. Looking away or moving can help a listener attend. Never require eye contact or stillness. Discuss the imagined crunch without tasting or judging food.
 
-A limit takes effect as soon as someone sets it. A listener stops right away. A disagreement about a shared place leaves room for a plan. Use separate strips so a child never has to negotiate a stop. If unsafe, move to help immediately. Nobody needs to explain a limit or wait for another attempt.
+A limit takes effect as soon as someone sets it. A listener stops right away. A disagreement about a shared place leaves room for a plan. Use separate strips so a child never has to negotiate a stop. Harm, or a touch that is unsafe or kept secret, is never a disagreement to settle. Go straight to a trusted adult. If unsafe, move to help immediately. Nobody needs to explain a limit or wait for another attempt.
 
 Confirm a reachable school helper and backup with the office. Tell children and families how to reach both. Only the teacher reads pressure lines. Move one paper figure at a time. No contact, acting out pressure, body judgments or personal stories. Children may watch, pause, pass or answer privately. Listen privately to a disclosure without probing or promising secrecy. Follow school reporting procedures promptly and say who helps next.
 

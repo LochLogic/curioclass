@@ -9,7 +9,7 @@ credit: ours
 
 # Private observations
 
-Copy five times for thirty children. Mark heard today with day and form. Flag six names on each observation day. Use shown, shown with help or not yet seen for each component. Use initials S, H or N below. Leave unobserved steps blank. Access alone is independent. Keep retries separate. Mark help for partial consistency or a successful prompted retry. Record no personal details.
+Copy five times for thirty children. Mark heard today with day and form. Flag six names on each observation day. Use shown, shown with help or not yet seen for each component. Use initials S, H or N below. Write N when a child had the chance and gave up or gave in. A child who goes straight to a trusted adult has chosen safely. Leave the skipped steps blank, never N. Access alone is independent. Keep retries separate. Mark help for partial consistency or a successful prompted retry. Record no personal details.
 
 | Child | Heard today | Limit | Again | Away | Tell |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Copy five times for thirty children. Mark heard today with day and form. Flag si
 | ______ | ______ | ____ | ____ | ____ | ____ |
 | ______ | ______ | ____ | ____ | ____ | ____ |
 
-Hear ten on 73, fourteen in class on 74 and six in routine time before feedback. One minute each. Keep just one completed turn per child. Carry to 83 unchanged.
+On the regular schedule hear ten on 73, fourteen in class on 74 and six in routine time before feedback. If day 73 folds, hear ten on 72, nine in class on 74 and eleven in routine time. One minute each. Keep just one completed turn per child. Carry to 83 unchanged.
 
 ## Individual record
 
