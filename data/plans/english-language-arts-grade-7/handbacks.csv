@@ -19,8 +19,8 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s01-X11,warm-up,5,C,Return privately. Repair one common need. Use the solo group for a smaller need. C
 12,13,s01-X12,warm-up,5,W,"Return privately. Repair one common need. Use the solo group for a smaller need. W, X, U"
 12,13,Second group for day 12,own,5,X,"Second need after Warm-up. Bound place and time for W, label sources for X or contrast forecast and observation for U."
-13,14,s01-X13,warm-up,5,E,"Return privately. Repair one common need. Use the solo group for a smaller need. E, F"
-13,14,Second group for day 13,own,5,F,Use during independent work for a distinct second need only. F
+13,14,s01-X13,warm-up,5,E,"Return privately. Repair the larger need, E first on ties. Use private cues for ten or fewer. If F is larger, swap E and F between slots."
+13,14,Second group for day 13,own,5,F,"Coach the other need during drafting. For F explain the link from quotation to claim. If F opened, replace a trait with a motive for E."
 16,17,s01-X16,warm-up,5,A,"Return privately. Repair one common need. Use the solo group for a smaller need. A, B, C, D, E, F, Z"
 16,17,Second group for day 16,own,5,B,"Use during independent work for a distinct second need only. B, C, D, E, F, Z"
 6,7,Phrasing reports,Share,5,,"Recheck uncertain readings privately, up to five. Finish any remaining checks in roster order during oral rotations through day 10."
