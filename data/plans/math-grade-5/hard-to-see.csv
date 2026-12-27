@@ -129,3 +129,7 @@ day,idea,kind,note
 128,A selected part of a region becomes the new reference.,hidden,Identify the full region for the next cut.
 129,The same product can be above one factor and below the other.,hidden,Name the reference before inspecting the other factor.
 130,The extra part is measured against the starting amount.,hidden,Locate the original copy inside the new length.
+131,Both counts grow while the shaded area stays fixed.,hidden,Trace the boundary before and after the new cuts.
+132,A product can be above one factor and below the other.,hidden,Keep track of which factor represents one copy in each comparison.
+133,Renaming a starting amount can make a subtraction possible.,hidden,Look for an exchanged whole in the independent work.
+134,A corrected answer can hide the same misunderstanding.,hidden,Compare the first changed step with the reason on a fresh problem.

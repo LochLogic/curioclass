@@ -1,0 +1,54 @@
+unit,word,text_id,week,when
+1,impunity,g9-u1-01,1,before
+1,connoisseur,g9-u1-01,1,before
+1,revenge,g9-u1-01,1,before
+1,vault,g9-u1-01,1,before
+1,repose,g9-u1-01,1,before
+1,explicit,g9-u1-01,1,before
+1,inference,g9-u1-01,1,before
+1,motive,g9-u1-01,1,before
+1,quotation,g9-u1-01,1,before
+1,analysis,g9-u1-01,1,before
+1,structure,g9-u1-01,1,before
+1,analyze,g9-u1-01,1,during
+1,analytical,g9-u1-01,1,during
+1,compensation,g9-u1-02,2,before
+1,foreshadowing,g9-u1-02,2,before
+1,consequences,g9-u1-02,2,before
+1,credulity,g9-u1-02,2,before
+1,verify,g9-u1-02,2,before
+1,commentary,g9-u1-02,2,before
+1,derive,g9-u1-02,2,during
+1,derivation,g9-u1-02,2,during
+1,derivative,g9-u1-02,2,during
+1,resignation,g9-u1-02,2,after
+1,assurance,g9-u1-02,3,before
+1,retreat,g9-u1-03,3,before
+1,endeavored,g9-u1-03,3,before
+1,falteringly,g9-u1-03,3,before
+1,derive,g9-u1-03,3,during
+1,ambiguity,g9-u1-03,3,during
+1,analysis,g9-u1-03,3,during
+1,analytical,g9-u1-03,3,during
+1,instinct,g9-u1-04,3,before
+1,deliberate,g9-u1-04,3,before
+1,resourceful,g9-u1-04,4,before
+1,apprehensive,g9-u1-04,4,before
+1,pacing,g9-u1-04,4,before
+1,tension,g9-u1-04,4,before
+1,relevant,g9-u1-04,4,before
+1,interpretation,g9-u1-04,4,before
+1,analyze,g9-u1-04,4,during
+1,analysis,g9-u1-04,4,during
+1,analytical,g9-u1-04,4,during
+1,jest,g9-u1-01,5,during
+1,analyze,g9-u1-01,5,during
+1,analytical,g9-u1-01,5,during
+1,explicit,g9-u1-01 g9-u1-06,5,after
+1,inference,g9-u1-01 g9-u1-06,5,after
+1,analysis,g9-u1-01 g9-u1-06,5,after
+1,verify,g9-u1-01 g9-u1-06,5,after
+1,structure,g9-u1-01 g9-u1-06,5,after
+1,commentary,g9-u1-01 g9-u1-06,5,after
+1,pacing,g9-u1-01 g9-u1-06,5,after
+1,interpretation,g9-u1-01 g9-u1-06,5,after
