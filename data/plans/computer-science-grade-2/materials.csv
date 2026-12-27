@@ -74,7 +74,7 @@ game cards,22,22 23,class envelope,pair,"games, save the tally.",no
 shelf sheet,22,22 23,private folder,student,"shelves, private sketch for the exit.",no
 seat slips,23,23 24,class envelope,pair,"seats, save both invitation totals.",no
 visit strip,23,23 24,private folder,student,"visits, only for exit and return.",no
-bookmark sheet,23,23 27,private folder,student,"marks or tabs, first fifteen only. Score after class.",no
+bookmark sheet,23,23 25 27,private folder,student,"marks or tabs, first fifteen only. Score after class. On day 25 privately reopen only an unclear day 23 drawing with its original design, within the five available turns.",no
 feature mat,24,24 25,private folder,student,"paths, keep both routes open.",no
 training cards,24,24 25,class envelope,pair,"examples and trials, separate envelopes.",no
 placement card,24,24,private folder,student,"perch, release at silent exit only.",no
@@ -82,7 +82,7 @@ mixed strip,25,25,private folder,student,"mixed, keep upright and unsorted.",no
 guess sheet,25,25,private folder,student,"poses, cover labels through all guesses.",no
 cover sheet,25,25 27,private folder,student,"covers or jackets, second fifteen only. Score after class.",no
 guess card,25,25 27,private folder,student,"broad, new exit only, then private return.",no
-review cards,21,21 22 23 24 25,class envelope,room,"starts, show only the current row.",no
+review cards,21,21 22 23 24 25,class envelope,room,"starts, show only the current row. Day 24 keeps a second striped trial covered for the retry.",no
 signal cards,21,21 22 23 24 25,private folder,student,"signals, lay out just the needed responses.",no
 paper kit,21,21 22 23 24 25,class envelope,pair,"Pencils, ruler, scraps, covers, large paper tokens, envelopes.",no
 family note,21,21,family message,student,Send the unit 4 note in both languages through the usual family message.,no
