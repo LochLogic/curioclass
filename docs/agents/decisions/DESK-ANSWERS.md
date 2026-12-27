@@ -3083,3 +3083,20 @@ math 5 section 10.1 (16 days).
 **Decision:** the regular path stays: up to five fix rounds, each checked by a new reader. Two sections already in their
 trial fix rounds finish that way; the two not yet started go back to the regular path. Four sections are a small sample,
 and the trial sections had fewer fix rounds before the final read, so this shows no gain, not proof of harm.
+
+## 2026-12-27: Three narrow first readers, and courses others wait for write first
+
+Lemay: "please make any improvements needed for what didnt go so well."
+
+- **What went wrong.** In the push of December 26, one general Codex reader passed 12 of 80 sections in up to six rounds,
+  and Claude's reads still found 6 to 9 serious faults in most sections. Sorted, 748 faults fall mostly into three kinds:
+  minutes that do not fit or leave students idle, answers given away, and promises one page makes and another drops.
+- **The change.** The first Codex read of a section is now three readers at once, one for each kind
+  (`docs/pipeline/shared/curriculum/lane-reads/FOCUS.md`, switch `CURIO_NARROW_READS`). The reads after a fix stay one
+  general reader, with three fix rounds in place of five. Claude's final read does not change.
+- **The test first.** On World Geography II section 2.2, which the general reader had passed, the three found 7 of the 8
+  faults Claude's final read had found. They also overcalled, so each kind now has a fair limit. One section is a small test.
+- **Pass marks.** On the first four sections read this way, Claude's final read should find fewer than 5 a section (6.2
+  before). If not, the lanes go back to the old path.
+- **Order.** Math grade 6 and biology hold nine later courses back, and in-lane reads took most of a lane's time. Those
+  two write straight through first; their in-lane reads run after. Nothing of theirs is final without Claude's read.
