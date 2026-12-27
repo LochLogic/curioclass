@@ -59,6 +59,6 @@ For each folded exit uncover the road photo or loose river pictures. Give 30 sec
 
 On 268 keep the five-minute return. Check old pages and echo time links during repair. Give 45 seconds each for steps and questions, 30 to clear and hear labels. Skip scrap matching and extra practice. Keep both five-minute maker turns and the three-minute exit as printed. Begin visits on 269.
 
-Combining calendars needs separate slots for both rounds, the second after the last visit on 268.
+In a year that is both short and on 20-minute periods, do not fold 257 or 267. Teach each on its own 20-minute day.
 
 For 20-minute periods on 268 to 272 follow the private visit guide behind the screen.

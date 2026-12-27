@@ -1,0 +1,23 @@
+---
+piece: blank
+course: career-pathways-grades-9-to-12
+unit: 3.1
+stretch: 3
+version: draft 1, not ready, not yet taught
+credit: ours
+---
+
+# Share strip 9
+
+US Bureau of Labor Statistics, employment table 11, 2025. Percent of employed people in each row. Eleven months without October. Race and ethnicity can overlap. A dash means suppressed. Use only exact matches.
+
+Occupation | Women | White | Black | Asian | Hispanic or Latino
+---|---:|---:|---:|---:|---:
+Total, 16 years and over | 47.1 | 75.7 | 12.7 | 7.5 | 20.0
+Environmental science and geoscience technicians | - | - | - | - | -
+Environmental scientists and specialists, including health | 46.1 | 76.9 | 2.7 | 8.4 | 12.0
+Tour and travel guides | 43.6 | 95.1 | 1.4 | 0.6 | 8.7
+
+Park interpreter, July 2017. A park interpreter describes days spent hiking. The guide row is related work only. Public interview paraphrased from the Bureau of Labor Statistics. Keep separate from any broader category.
+
+Job ______   Share ______   Rule ______   Missing match ______
