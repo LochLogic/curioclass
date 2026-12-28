@@ -25,7 +25,9 @@ Fee / starting cost • 6 / 30 ______%     9 / 60 ______%
 
 Risky voyage loan • 100 borrowed for one year, 108 due. Payment for borrowing ______
 
-**Bowl retry** Compare moving to another price with more orders at every price. Mark the new crossing. What could rivals do?
+**Sales** Profit and limits on blank paper • Cup, then basket
+
+**Bowl retry** Compare moving to another price with more orders at every price. Mark the new crossing. What could rivals do? Retry on paper with cups.
 
 ```
 │ · · · · · · · · · ·
@@ -37,7 +39,7 @@ Risky voyage loan • 100 borrowed for one year, 108 due. Payment for borrowing 
 └────────────────────
 ```
 
-**Voyages** A captain accepts coins but needs no grain. Choose between two routes. Best alternative given up ______
+**Voyages** A trader has grain. The captain needs rope. Both accept coins. Payment ______ Why it works ______ Best alternative given up ______
 
 **Shipping notice** A new import permit adds three days of storage charges. A nearby supplier has stock.
 
