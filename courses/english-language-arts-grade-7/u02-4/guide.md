@@ -27,17 +27,19 @@ A cloud reveals only part of the movement.
 
 Curio Class. From The Plough and the Wind, 4 and 5.
 
+<div style="page-break-before:always"></div>
+
 ## A guide for my explanation
 
 Name __________ Date __________
 
 | Look for | Strength and location | Next step |
 |---|---|---|
-| Topic, preview, order, headings and useful sourced chart | ____ | ____ |
-| Relevant facts, definition, detail and credited words | ____ | ____ |
-| Links within and between paragraphs | ____ | ____ |
-| Precise terms | ____ | ____ |
-| Formal voice throughout | ____ | ____ |
-| Conclusion that follows from the evidence | ____ | ____ |
+| Topic, preview, order, headings and useful sourced chart | <div style="width:2.4in;height:.85in"></div> | <div style="width:2.4in;height:.85in"></div> |
+| Relevant facts, definition, detail and credited words | <div style="width:2.4in;height:.85in"></div> | <div style="width:2.4in;height:.85in"></div> |
+| Links within and between paragraphs | <div style="width:2.4in;height:.85in"></div> | <div style="width:2.4in;height:.85in"></div> |
+| Precise terms | <div style="width:2.4in;height:.85in"></div> | <div style="width:2.4in;height:.85in"></div> |
+| Formal voice throughout | <div style="width:2.4in;height:.85in"></div> | <div style="width:2.4in;height:.85in"></div> |
+| Conclusion that follows from the evidence | <div style="width:2.4in;height:.85in"></div> | <div style="width:2.4in;height:.85in"></div> |
 
 Keep this guide with the draft.

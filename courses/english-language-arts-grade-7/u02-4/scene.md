@@ -15,17 +15,23 @@ Tell a Black Sunday scene through someone of Grandpa’s generation in Nell’s 
 
 | Plan | My choices |
 |---|---|
-| When, where, whose eyes, who else? | __________ |
-| Which actions follow one another? | __________ |
-| Where will speech interrupt or slow the action? | __________ |
-| Which different words or phrases will show the order of events and a change of time or place? | __________ |
-| Which exact sound, sight or touch matters? | __________ |
-| What will the teller think back on? | __________ |
+| When, where, whose eyes, who else? | <div style="width:3.9in;height:.55in"></div> |
+| Which actions follow one another? | <div style="width:3.9in;height:.55in"></div> |
+| Where will speech interrupt or slow the action? | <div style="width:3.9in;height:.55in"></div> |
+| Which different words or phrases will show the order of events and a change of time or place? | <div style="width:3.9in;height:.55in"></div> |
+| Which exact sound, sight or touch matters? | <div style="width:3.9in;height:.55in"></div> |
+| What will the teller think back on? | <div style="width:3.9in;height:.55in"></div> |
 
 Use those signals as you draft on a separate page. Mark one invention and its effect beside the recorded detail.
 
-Reader’s cue __________
+Reader’s cue
 
-Day 47 change __________
+__________
+
+__________
+
+Day 47 change
+
+__________
 
 Weather detail from Soil, dust and public action, C1, National Weather Service.
