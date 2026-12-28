@@ -7,7 +7,7 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # Time, place and testimony
 
-Roman evidence | In the 400s Augustine describes a Roman ban on sending enslaved people overseas for sale. Justinian’s later Institutes describe capture, birth and release.
+Europe, 400s | Patrick reports that soldiers captured people in Ireland and sold them into slavery. Justinian’s later Institutes describe capture, birth and release.
 
 Medieval routes | Lewis describes forced movement from the region between the Black and Caspian seas to markets in western Asia. Ibn Battuta reports raids from the East African coast in the 1300s. Compare the Red Sea record overleaf.
 
