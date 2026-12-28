@@ -9,7 +9,7 @@ credit: US Bureau of Labor Statistics and federal occupational task descriptions
 
 # Regional sheet
 
-Check these figures this school year. Wisconsin is a comparison area. Write unavailable for missing local data.
+Check these figures this school year. Wisconsin is a comparison area. Write unavailable for missing local data. Codes such as U4HELP match your teacher's source list.
 
 US occupational handbook, 2026 edition. Annual medians are for May 2025. Projections cover US employment from 2025 to 2035.
 
