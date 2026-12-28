@@ -62,7 +62,7 @@ Send family.md home on day 85. Prepare anchor-records.md with anchor-landscape.s
 component-cards.md, action-strips.md and individual evidence-notes.md. Cut the strips apart.
 Use one set per child for independent work. The climate sheet is on day 86 side 2.
 Keep ocean-cards.md out of practice. Print only today's block of held-exits.md.
-85 and 87 use the ticket alone. On 86 collect X86-1 with the profile and X86-2 on side 1. On 88 collect X88-1 with X88-2 and X88-3 on side 2.
+85 and 87 use the ticket alone. On 86 collect X86-1 with the profile and X86-2 on side 1. On 88 collect the student page first, then give one sheet with all three items.
 Before class name the separate teacher key. No equipment, plants or water are handled here.
 
 ## Errors and returns

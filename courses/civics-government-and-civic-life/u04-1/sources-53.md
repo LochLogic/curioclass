@@ -32,11 +32,15 @@ XXIII (1961) • The District of Columbia appoints presidential electors under r
 
 Public domain • Federal excerpts and summaries.
 
-Invented for practice. December meetings record separate choices. A January joint session records totals. Who casts ballots when? Who records the totals and how? ______
+Invented for practice. December meetings record separate choices. A January joint session records totals. Who casts ballots when? Who records the totals and how?
 
-Trace both missing majorities. Give chambers, candidate pools and presidential voting unit.
+______
 
-Mark term ends. Do term lengths limit reelection to Congress? Explain using XXII for comparison.
+______
+
+Trace both missing majorities in your notebook.
+
+Mark term ends. Explain in your notebook.
 
 House  1 2 3 4 5 6 7 8 9 10 11 12
 
@@ -44,6 +48,16 @@ Senate 1 2 3 4 5 6 7 8 9 10 11 12
 
 Executive 1 2 3 4 5 6 7 8 9 10 11 12
 
-Invented for practice. Defend election caps after first acting for 18 ___ 24 ___ 30 ___ months of another’s term. Which words decide 24?
+Invented for practice. Write each election cap after first acting for
 
-How could Maine split? ______
+18 months __________ 24 months __________ 30 months __________
+
+of another’s term. Which words decide 24?
+
+______
+
+How could Maine split?
+
+______
+
+______

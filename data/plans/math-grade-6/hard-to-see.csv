@@ -80,3 +80,17 @@ day,idea,kind,note
 79,The base must be measured in square units before the height can be checked in layers.,hidden,The area of the base counts two directions. A layer adds a measure in the third direction.
 80,A reciprocal rate describes the same motion with a different unit on top.,picture is enough,Labels on a pair of aligned scales show what each quotient measures.
 81,The given count can occupy only part of the unknown whole.,hidden,The unlabeled end of a strip stands for full capacity even when the count stops earlier.
+82,An exchange changes the count without changing the amount.,moves,Ten smaller pieces have the value of one larger piece.
+83,One whole can pass through two empty columns.,hidden,Each exchange leaves nine units behind when the next trade uses one.
+84,The product can count smaller units than either factor names.,hidden,Multiplying both denominators determines the size of one piece.
+85,A tens row counts ten copies for every one shown by its digit.,picture is enough,A strip one unit wide holds ten strips one tenth wide.
+86,The small corner counts a product of two fractional lengths.,picture is enough,Two columns of four tiny cells occupy eight thousandths of a square unit.
+87,An internal zero holds a place even when a whole row is empty.,hidden,Skipping the empty row can shift the hundreds product into the tens.
+88,Width counts groups while area counts their contents.,picture is enough,"The same side multiplies every width, even when the first cut changes."
+89,A remainder becomes ten times as many pieces in the next place.,moves,The next digit joins the traded pieces before groups are counted again.
+90,A remainder can name loose objects or part of each share.,hidden,Sharing seven remaining units among twelve gives each share seven twelfths more.
+91,A share smaller than one can still contain several tenths.,hidden,An empty ones place and a nonempty tenths place can occur together.
+92,Renaming the unit changes both counts while preserving the number of groups.,moves,Each group and the total acquire the same scale factor.
+93,One remaining length has two uses.,hidden,It is both a rectangle edge and the distance available for repeated intervals.
+94,A remainder can count loose objects or be divided among all the pieces.,hidden,Check the requested unit before deciding what to do with the remainder.
+95,A later calculation can be sound even when its starting value is wrong.,hidden,Trace the first change in value before judging the next operation.

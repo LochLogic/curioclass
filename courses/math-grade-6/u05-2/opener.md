@@ -11,6 +11,6 @@ Use the Place chart to name the product unit, then put it away. Display Partial 
 
 Give each student Two scaled grids and a ruler or card edge on day 86. A column is ten times as wide as a row is tall. Pair regions by multiplier place. Keep the grid visible during practice and remove it before the exit. Leave the back of the slip blank for the explanation. Withdraw supplied rectangles on day 87.
 
-Give each student paper, a pencil and a folder. Use Show each answer on paper. Scan one mark per sheet for two seconds each. If more than a third miss it, model that step again and check everyone again. In pairs allow a minute each to explain or point. Anyone may pass in public.
+Give each student paper, a pencil and a folder. Use Show each answer on paper. Scan one mark per sheet for two seconds each. If more than a third miss it, model that step again and check everyone again. In pairs allow a minute each to explain or point. Show a correct answer before pairs file their work. Anyone may pass in public.
 
 Collect named slips privately. Allow five supervised minutes for missing attempts before sharing answers. Sort into has it, nearly and not yet. Place returns face down before the next opening. Students trace the first flagged place. Replace mixed practice with one five-minute repair for a widespread miss. Meet smaller groups or a second need in separate five-minute rounds during solo work. Recheck the step in fresh work. Keep unresolved needs for day 95.

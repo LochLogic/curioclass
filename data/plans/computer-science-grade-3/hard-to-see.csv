@@ -24,3 +24,10 @@ day,idea,kind,note
 23,Two records from different weeks can belong to one picture.,many tries,An unmatched mark waits for a record with both attributes alike.
 24,A total cannot show which tables never received an invitation.,hidden,A blank return and a missing invitation can both leave the count unchanged.
 25,Adding examples can reverse a guess for a picture that never changed.,hidden,Both labels occur on one path. The more frequent label changes there alone.
+26,The largest number right may come from a different test.,hidden,Hold the test pictures fixed when judging the effect of new examples.
+27,A choice can fail on both passes even when the repeat count is right.,moves,The position after each move determines which action runs.
+28,Choosing a route brings up one particular list of stops.,hidden,Follow the name into its row before reading the first stop.
+29,A later way to pay can exist alongside an earlier one.,picture is enough,The recent store list includes cash alongside taps.
+30,An option that helps one person may leave another without a way to ask.,hidden,Contrast a spoken request with a quiet way to ask.
+31,The person doing the scan changes.,picture is enough,Follow the book from the desk to the station and notice who holds it.
+32,A visible action can leave the human purpose unstated.,hidden,Start with the difficulty and then check whether the action could help.

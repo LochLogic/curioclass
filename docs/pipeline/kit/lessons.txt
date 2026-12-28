@@ -55,12 +55,14 @@ Keys
 7. A key in one section never contradicts a key in an earlier one. Search items.csv for the same place, person or idea.
 41. Work each question on the printed page, with its picture, grid and lines: the answer fits the space, the picture shows what the key says, and the direction names every blank. The key asks for nothing the prompt does not ask, and accepts other true reasons.
 58. When a question asks for a drawing, table or model, leave open space for it: put {tall} or a blank box or grid under the question, big enough for every part asked. Ruled lines alone are a hard fault. A slip or sheet that goes back to its student has a name line.
+64. Sizes that worked in print: a grid students plot on is about 3 inches wide, a long division has a box at least 2 inches tall, and an answer in words gets full-width lines, never a blank under 3 inches. Two long divisions with three or more digits need 8 minutes on an exit.
 57. In items.csv the steps cell says "Needed for has it:" and lists only what the question asks for. Anything true but unasked goes after "| Extra, never required:". A copy of the model answer is not a key.
 
 Minutes and marking
 8. Table every minute of the day, on both paths: set-up, passing out, moving, collecting, clean-up, and time to act on a miss. A safety step the plan requires has its own minutes.
 9. Writing time is set for a slow writer, not a quick one.
 10. Marking follows voice.txt point 6, counted honestly: about a minute for four short boxes. If a page cannot meet it, state the true number and why.
+63. Give back at most one retry inside independent work each day, at a named minute, and say how the strip reaches the student. Never stack retries in minutes six, seven and eight. The day's main task keeps at least two thirds of the block. A scan of the room lasts no longer than the class has work to do: give a two-part question before a scan over 60 seconds.
 11. Every collected paper comes back on a named day, before the student is scored on the same skill again. The day that hands it back says so on its own page.
 12. A student who still owes a paper has a named place and time to finish it, and does not see the answers first. The time on the day page matches the plan.
 
@@ -69,6 +71,7 @@ Facts and people
 14. Slavery, conquest and forced work: say who did it, to whom, and how they were treated, as the source does. Never soften it into "worked" or "cleared land".
 15. A faith or people is spoken of as living today, in words its members would accept. Nothing sacred is acted out, copied as a craft or left out of the teacher's hands unread.
 16. A sensitive choice the plan does not settle goes to the lead, with the safer option on the page.
+62. Never tell a child to keep a story, worry, feeling or experience private or to themselves, on a page, in a spoken line or in a family note. Say they do not have to tell it here and can always tell a grown-up they trust. When the teacher stops to hear one child alone, name the work the rest of the class does within sight.
 
 Files
 17. Before using a script from an earlier job, read what it writes. Your last message lists every file you changed, and any outside your job is named first.

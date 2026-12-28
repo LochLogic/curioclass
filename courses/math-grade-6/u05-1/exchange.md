@@ -13,6 +13,7 @@ credit: ours
 |---|---|---|
 | 5.97 + 0.8 | ___ tenths become ___ whole | 6.77 |
 | 9.02 − 4.69 | 8 ones, ___ tenths, ___ hundredths | ___ |
+| 7.4 − 3.86 | 6 ones, 13 tenths, ___ hundredths | ___ |
 
 ## Day 83
 

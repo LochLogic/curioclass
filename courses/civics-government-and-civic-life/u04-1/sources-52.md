@@ -26,7 +26,7 @@ Public vote reports • 52S Minnesota Secretary of State (unofficial) and 52H US
 | Royce White | Republican | 1,291,712 | 1,291,712 |
 | Rebecca Whiting | Libertarian | 55,215 | 55,215 |
 
-Together • Leading candidate ______ Office ______
+Together • Leading candidate __________________ Office ______________
 
 52H • Clerk’s summary, Democratic Senate vote 1,792,441. Presidential electors, Democratic 1,656,979 and Republican 1,519,032.
 
@@ -36,16 +36,24 @@ Together • Leading candidate ______ Office ______
 
 52R • National Archives, January 2025. Public electoral results. Minnesota gave Harris and Walz all ten votes. Nationally Trump and Vance won with 312 to 226.
 
+52E and 52K • National Archives, June 2024, and US House historians, undated. Public election history. In 1888 Democrat Grover Cleveland led the popular vote. Republican Benjamin Harrison won the electoral vote, 233 to 168.
+
 52C and 52M • US Constitution, Article I (1787) and Amendment XVII (1913). Rules for voters and officials. The people choose House members every second year. The people of each state elect its senators.
 
-Curio Class summaries • Federal records in the public domain. State figures and House guide paraphrased.
+Federal records, public domain. State figures and House pages paraphrased.
 
 Alone • Trace each route on the branch diagram.
 
-District voters → ______   State voters → ______
+District voters → ______________________________
 
-State presidential vote → ______ → ______
+State voters → ______________________________
 
-Compare Minnesota’s presidential result with the national outcome. What does Minnesota settle? Why is a national popular total insufficient? Answer in your notebook.
+State presidential vote → ________________ → ________________
 
-Compare the Clerk’s detail and summary. What source might they share? ______
+Answer parts b and c in your notebook.
+
+Compare the Clerk’s detail and summary Senate totals. One source or two? Why?
+
+______
+
+______
