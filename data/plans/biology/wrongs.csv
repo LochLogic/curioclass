@@ -521,7 +521,7 @@ s06-X84,Exchange created an allele.,,,D,Review the evidence for this link only.
 s06-X84,Shell changes reached offspring.,,,F,Review the evidence for this link only.
 s06-X84,Growth proves mutation.,,,G,Review the evidence for this link only.
 s06-X85,The first four must include two yellow.,,,I,Review the evidence for this link only.
-s06-X86,Each group of four must have three black.,,,I,Review the evidence for this link only.
+s06-X86,Each group of four must have three black.,,,I,Give 3 to 1 from the pairings that are not yellow. Say this litter does not disprove the rules because a small count can vary by chance.
 s06-X87,Use the tray count as each length.,,,J,Review the evidence for this link only.
 s06-X88,A pod measured seven millimeters.,,,J,Review the evidence for this link only.
 s06-X88,All differences must be inherited.,,,K,Review the evidence for this link only.
@@ -594,11 +594,14 @@ s06-P85-3,Only BE and be are possible.,,,x,Represent all four independent combin
 s06-P85-4,All cells with B must be black.,,,x,Represent all sixteen equally likely pairings and apply masking first.
 s06-P85-5,Different lengths prove a mutation.,,,G,Trace intact ends and separate growth evidence from sequence evidence.
 s06-P85-6,Every sixteen births must have exactly those counts.,,,I,Count all cells and explain a shared outcome with different pairings.
+s06-P85-7,Bbee is black because it has B.,,,x,Use the coat rule and list two equally likely contributions for each dog tried.
+s06-P85-8,Be with be is black because it has B.,,,x,"Show eight equally likely pairings, apply the coat rule and give all three chances."
 s06-P86-1,Chocolate must come next.,,,I,Reset both contributions despite the observed colors.
 s06-P86-2,One patch represents every site.,,,x,Identify the restricted sampling area.
 s06-P86-3,The next litter must complete the pattern.,,,I,Multiply each share by 32 and distinguish an expectation from a quota.
 s06-P86-4,The counts must exactly equal their averages.,,,I,Record predictions before results and compare all three pooled counts to expectations.
-s06-P86-5,Yellow must always match because it did here.,,,I,Explain masking across distinct pairings and compare all three shares allowing for chance.
+s06-P86-5,All four yellow cells must be bbee.,,,x,Name different combinations that all have ee and use them to reject the claim.
+s06-P86-6,The second litter had to make up for the first.,,,I,"Give both sets of expected counts, compare the observed counts for all three colors and name chance."
 s06-P87-1,The pooled counts must match.,,,I,Use one pooled result and allow for variation.
 s06-P87-2,Five is the middle width.,,,J,"Use labeled axes, the central width and the difference between extremes."
 s06-P87-3,Use the number of beans as the length.,,,J,Read the aligned endpoint and correct the tilt.
@@ -613,7 +616,8 @@ s06-P89-2,The height gives the length of one bean.,,,J,Use the corresponding val
 s06-P89-3,Light alone must explain it.,,,H,Name the watering difference.
 s06-P89-4,A difference between any two means proves cause.,,,H,Refer to assignment and matched conditions.
 s06-P89-5,Each mean angle counts plants.,,,J,Label both quantities and plot the means over the measured interval.
-s06-P89-6,Each rise is six so the slope is six per hour.,,,x,Use both differences and distinguish the intercept from an observation.
+s06-P89-6,Each rise is four so the slope is four.,,,x,"Divide both rises by the change in depth, give the intercept and say it lies outside the study."
+s06-P89-7,B is supported because the table says 29.,,,x,"Judge all three claims and tie each reason to assignment, the mean or the single genotype."
 s06-P90-1,Longer shoots show that DNA changed.,,,G,Identify the missing sequence evidence.
 s06-P90-2,The shape changes the color directly.,,,x,Link shape to binding and then to pigment.
 s06-P90-3,Recombination must make a new e.,,,D,Trace both inherited copies.
