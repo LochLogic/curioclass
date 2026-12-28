@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 3.3
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Print duplex on 11 by 17 inch paper at actual size. Print panel 1 on front and 2 and 3 on back. Fold to expose one task at a time. Read all map text and credits aloud. Use blank paper for labels if needed.
+teacher_note: Print duplex on 11 by 17 inch paper at actual size. Print panel 1 on front and 2 and 3 on back. Fold to expose one task at a time. Say once, “Grid numbers give degrees. Letters show direction.” Students read grid and scale values unless they need individual reading. Read titles, other labels, legends, district profiles and credits neutrally. Use blank paper for labels if needed.
 ---
 # Atlas • 2026
 
