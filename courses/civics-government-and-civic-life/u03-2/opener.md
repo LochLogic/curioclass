@@ -11,7 +11,7 @@ Days 36 to 39. Does the Constitution keep any one part of government from growin
 
 Keep one diagram across the section. Follow the action even when the building name is missing. Contrast evidence before a committee with decisions on the floor. Use the dated House chart without asking for party preferences. Save the bill path and the expanded diagram for the next section.
 
-Read legal language aloud. Offer large print or a private scribe who records the student's words. Keep work private. Students may pass or exchange writing in pairs. Never ask for personal political views.
+Read legal language aloud. Offer large print or a private scribe who records the student's words. Keep work private. Students may pass or exchange writing in pairs. Never ask for personal political views or a family’s military service.
 
 Before feedback, supervise unfinished work separately. Give five minutes for an owed slip, plus 25 for the day 35 comparison or 15 for the day 37 trace if owed. Return numbered papers in closed folders at the next opening. Include both slip and comparison on day 36, both slip and trace on day 38. Students read one private cue per paper before recall.
 
