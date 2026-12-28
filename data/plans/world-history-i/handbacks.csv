@@ -213,3 +213,15 @@ from_day,to_day,what,where,minutes,error,note
 82,83,s06-X82,Warm-up,3,J,Distinguish asking for release from the authority to sign it.
 82,83,s06-X82,On your own,2,C,Retry with the military rule on children.
 82,83,s06-X82,On your own,3,J,Retry with a new notice allowing a petition and a separate grant. Distinguish permission from the outcome.
+83,84,s06-X83,Warm-up,3,E,"Compare place, interval and population."
+83,84,s06-X83,Warm-up,2,G,Separate a mapped location from movement evidence.
+83,84,s06-X83,On your own,3,E,Retry coverage with the Egyptian report.
+83,84,s06-X83,On your own,2,G,Test a different route against a travel report.
+84,85,s06-X84,Warm-up,5,E,"Identify cause, interval, coverage and missing denominator."
+84,85,s06-X84,On your own,5,E,Retry the distinction between a local report and a rate.
+85,86,s06-X85,Warm-up,3,F,Change enforcement while holding the shortage fixed.
+85,86,s06-X85,Warm-up,2,H,Reject false blame and separate infection from official choices.
+85,86,s06-X85,On your own,3,F,Retry a conditional link with a changed decision.
+85,86,s06-X85,On your own,2,H,Separate a fresh infection report from a decision to harm people.
+86,87,s06-X86,Warm-up,5,F,Integrate a condition into the opening map comparison.
+86,87,s06-X86,On your own,5,F,Retry a weak link in the guided opening of drafting.
