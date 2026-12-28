@@ -782,7 +782,7 @@ s12-P124-4,Only the organizer.,,,x,Identify a user from beyond the class.
 s12-P125-1,Mix counted votes back in.,,,x,Separate counted and waiting votes.
 s12-P125-2,Greeting.,,,x,Select the pile with a missed ballot.
 s12-P126-1,Interrupt the speaker.,,,x,Wait for the end of the message.
-s12-P126-2,Back into the waiting tray.,,,x,Point to the receiving tray.
+s12-P126-2,Back into the waiting tray.,,,x,Point to the tray separate from the waiting supplies. Accept either position when the trays are reversed.
 s12-P128-1,Signal in the middle.,,,x,Signal after the whole message.
 s12-P118-7,Beyond the bottom row.,,,x,Show support beneath the next row. Accept pointing across two supporting cups.
 s12-P119-4,I wished harder.,,,C,"Compare attempts in light of the adjustment tried. Accept “I tried starting higher, but the strokes still look alike.”"
@@ -793,3 +793,9 @@ s12-P123-4,Close it faster.,,,F,Connect a choice to getting the note inside.
 s12-P123-5,"We did the steps, so it must be done.",,,E,Check the actual result against the goal.
 s12-P123-6,The napkins left under the wet cloth.,,,x,Distinguish the napkins moved aside from those left in the wet spot.
 s12-P123-7,Points to a corner sticking out.,,,x,Identify a corner kept inside the stack by aligning the mat edges.
+s12-P124-5,Because I like books.,,,x,Connect the result to reading leading with five against two and three. Accept saying it got the most.
+s12-P124-6,Read because the first class chose reading.,,,x,"Tally four paper, two reading and one shelf ballot. Use the largest count to explain the choice."
+s12-P124-7,Only the collector gains.,,,x,Give one plausible gain per partner for the collector who likes scraps and the class reading on the floor.
+s12-P124-8,One mark for each kind.,,,x,Show one mark per shape vote in its own group.
+s12-P124-9,A child asking only for rectangles.,,,x,"Indicate a plausible user of the stars, which have three votes against one circle and two rectangles."
+s12-P125-3,Only the helper handing it out.,,,x,Identify a plausible user beyond the desk.
