@@ -9,7 +9,7 @@ credit: ours
 
 Invented for practice.
 
-Table □   Picture graph □
+Point to your choice. Table □   Picture graph □
 
 One circle stands for two days.
 
@@ -18,12 +18,12 @@ One circle stands for two days.
 | Windy | ○ ○ |  |
 | Calm | ○ | ○ ○ |
 
-Start with windy. Match each circle to two days. Mark any difference. ______
+Start with windy. Match each circle to two days. Mark any difference in your notebook.
 
-Switch. Choose the picture graph again. Trace the calm row. ______
+Switch. Choose the picture graph again. Trace the calm row.
 
-Write what you found. Compare cold days in both groups.
+In your notebook, compare cold days in both groups.
 
-Windy ___ of ___    Calm ___ of ___    My finding __________________
+Windy ___ of ___    Calm ___ of ___    My finding ___
 
-One thing outside this record ________________________
+One thing outside this record ___
