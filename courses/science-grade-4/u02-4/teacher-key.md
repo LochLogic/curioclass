@@ -34,7 +34,7 @@ Wrong K: Burning fuel releases no air pollutants.
 
 ## s02-X33
 
-A explains wind motion turning a generator to supply electricity for clinic lighting. B identifies blade noise as an environmental effect. In the invented record, noise fell from 9 checks to 3; the land covered stayed at 6 fields. Accept these source contributions and the land still covered as the remaining effect. Component-production effects are also accepted, not required.
+A explains wind motion turning a generator to supply electricity for clinic lighting. B identifies blade noise as an environmental effect. In the invented record, noise fell from 9 checks to 3; the land covered stayed at 6 fields. Accept these source contributions and the land still covered as the remaining effect. Component-production effects are also accepted, not required. Noise still heard at 3 of 10 checks also counts as the remaining effect.
 
 Wrong F: This improvement removes every environmental effect.
 
