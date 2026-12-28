@@ -714,6 +714,8 @@ s04-P72-7,15/56 groups.,F(5;8)*F(3;7),15/56,C,Multiplies the two fractions.
 s04-P72-8,4 quarter steps.,9//2,4,x,Ignores the last eighth.
 s04-P72-9,3/8 unit.,F(5;8)*F(3;5),3/8,C,Multiplies the two givens.
 s04-P72-10,The row count is the width.,,,x,Confuses directions.
+s04-P72-11,49/80 unit.,F(7;8)*F(7;10),49/80,C,Multiplies the area by the side.
+s04-P72-12,7/50 step.,F(7;10)*F(1;5),7/50,C,Multiplies the length by the step.
 s04-P73-1,5 pins.,,,x,Gives the number of groups.
 s04-P73-2,1/4 group.,F(1;4),1/4,D,Uses the original whole.
 s04-K73-3,1/12 square unit.,F(1;5+7),1/12,x,Adds the partition counts.
@@ -723,6 +725,9 @@ s04-P73-6,1/16 step.,F(3;8)*F(1;6),1/16,C,Multiplies length and step.
 s04-P73-7,12/13 square unit.,F(12;8+5),12/13,x,Adds the partition counts in the denominator.
 s04-P73-8,It gains a row and more area.,,,x,Ignores the change in columns.
 s04-P73-9,21/2 liters.,3*F(7;2),21/2,K,Names the amount unit.
+s04-P73-10,(4/5) × count = 3/10.,,,B,Swaps the total and the serving size.
+s04-P73-11,27/100 unit.,F(9;20)*F(3;5),27/100,C,Multiplies the area by the side.
+s04-P73-12,6 square units.,2*3,6,x,Treats each tile as a whole square.
 s04-P74-1,162 square units.,18*9,162,x,Keeps both copies.
 s04-P74-2,729 units.,81*9,729,C,Multiplies area by side.
 s04-K74-3,2/3 unit.,F(8;21)*F(7;4),2/3,G,Uses just one triangle’s area.
@@ -740,6 +745,7 @@ s04-P75-6,15/56 cubic unit.,F(3;8)*F(5;7),15/56,I,Stops at the base.
 s04-P75-7,68/45 units.,F(17;9)*F(4;5),68/45,J,Divides by only the first edge.
 s04-P75-8,14/5 cubic units.,F(11;5)+F(3;5),14/5,x,Adds occupied and total volumes.
 s04-P75-9,Keep all three factors in the base.,,,x,Uses three directions for area.
+s04-P75-10,3/10 cubic unit.,F(3;10),3/10,I,Stops at the base area.
 s04-P76-1,8.,32//4,8,x,Takes a quarter of the part.
 s04-P76-2,15/56 cubic unit.,F(3;8)*F(5;7),15/56,I,Uses the base area only.
 s04-P76-3,68/45 units.,F(17;9)*F(4;5),68/45,J,Divides by just 5/4.
