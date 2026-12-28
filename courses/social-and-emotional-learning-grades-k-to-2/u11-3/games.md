@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 11.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Ren used to live in Japan. Ren starts with jan-ken and points after winning. Bea tries the point. Bea shows a path of colors. Ren moves one color at a time. Shade the path squares red, yellow and blue in climbing order before use.
+teacher_note: Ren and Bea grew up in different places. Ren used to live in Japan. Ren starts with jan-ken and points after winning. Bea tries the point. Bea shows a path of colors. Ren moves one color at a time. Shade the path squares red, yellow and blue in climbing order before use.
 ---
 # Two Games at One Table
 
