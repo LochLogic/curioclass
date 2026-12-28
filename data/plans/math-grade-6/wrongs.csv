@@ -102,12 +102,13 @@ s01-P12-3,Use five copies of s × s.,,,D,Drops a hidden panel.
 s01-P13-1,Only the longer sides stay parallel.,,,x,Loses a pair on turning.
 s01-K13-1,Use three rectangles.,,,D,Leaves a long face bare.
 s01-T13-1,The six panels cover the box.,,,D,Counts an overlap as the missing end.
-s01-P13-2,192 square units,4*44+16,192,D,Leaves out one square end.
+s01-P13-2,25 square units,4*6+1,25,D,Leaves out one square end.
 s01-P14-1,4 cubes,2*2,4,x,Stops at one layer.
 s01-P14-2,30,10*3,30,G,Uses three as a multiplier.
 s01-T14-1,7² = 14,7*2,14,G,Multiplies by the exponent.
 s01-P14-3,4³ = 12,4*3,12,G,Uses three as a multiplier.
 s01-P14-4,One layer covers 16 cm³.,,,F,Uses cubic units to label a surface.
+s01-P14-5,"Yes, 3³.",3*3*3,27,x,Counts a third layer to make the factors equal.
 s01-P15-1,19 square units,11+8,19,K,Adds lengths.
 s01-T15-1,"1,764 square units",(6*7)**2,1764,H,Squares the face count with the edge.
 s01-T15-2,6 square units,6*F(1;2)*2,6,G,Doubles the edge instead of squaring it.
