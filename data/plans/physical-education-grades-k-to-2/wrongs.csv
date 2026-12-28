@@ -1078,3 +1078,22 @@ s19-E2b,So nobody gets hurt.,,,B,Show who benefits and how.
 s19-X212a,"For level path, sweeps steeply down.",,,A,Sweep across the middle.
 s19-X212b,"For sharing, signals both turns for self.",,,C,Give the other player a chance.
 s19-X212b,"For parking, mimes walking off with the bat.",,,F,Stop and park before leaving.
+s20-X213a,Steps straight toward the tag.,,,J,Change the path.
+s20-X213a,Swerves so fast balance goes.,,,B,Ease the pace.
+s20-X213b,Points across the ring to a patch never reached.,,,I,Match the actual finish.
+s20-X214a,Goes directly after the player without a false start.,,,G,Suggest another way first.
+s20-X214b,Runs straight for the middle without a hint.,,,G,Start with a hint.
+s20-X214b,Loses balance rushing the turn.,,,B,Slow before changing direction.
+s20-X215,I got caught.,,,H,Name the action.
+s20-X215,Says “I faked” after a plain turn.,,,I,Match the action witnessed.
+s20-X216a,I’ll win.,,,H,Give a move.
+s20-X216b,Names a bend to the middle but points along the short edge.,,,I,Match the intended route.
+s20-E3,Grabs a sleeve.,,,E,Touch and release.
+s20-E3,Insults the giver after being tagged.,,,F,Try a kind response.
+s20-X217a,Carries on straight.,,,A,Turn on cue.
+s20-X217a,Tips off balance rushing the turn.,,,B,Slow into the turn.
+s20-X217b,I caught you.,,,H,Recall actions instead of results.
+s20-E1,Continues straight past the signal.,,,A,Change on cue.
+s20-E1,Stumbles to a stop on a rushed turn.,,,B,Ease the pace.
+s20-E2a,Keeps going straight through the crowd.,,,C,Follow through clear space.
+s20-E2b,Squeezes between players with no clearance.,,,D,Find room to escape.

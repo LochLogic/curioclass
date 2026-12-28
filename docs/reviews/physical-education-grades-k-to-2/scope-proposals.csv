@@ -40,3 +40,10 @@ when,course,day,column,scope_value,proposed
 2026-12-27 18:18:56,physical-education-grades-k-to-2,198,assess,,observe
 2026-12-27 21:32:36,physical-education-grades-k-to-2,210,assess,,observe
 2026-12-27 21:56:28,physical-education-grades-k-to-2,210,assess,,observe
+2026-12-27 23:59:16,physical-education-grades-k-to-2,214,retrieves,,g1-travel-ways; g1-move-words
+2026-12-27 23:59:16,physical-education-grades-k-to-2,215,retrieves,,g2-rope-fixed
+2026-12-27 23:59:16,physical-education-grades-k-to-2,216,retrieves,,g1-world-games
+2026-12-27 23:59:16,physical-education-grades-k-to-2,217,skills,g2-chase-flee,g2-chase-flee; g1-travel-ways; g1-kind-teammates
+2026-12-27 23:59:16,physical-education-grades-k-to-2,217,assess,,observe
+2026-12-27 23:59:16,physical-education-grades-k-to-2,217,retrieves,,g2-travel-jump-balance
+2026-12-27 23:59:16,physical-education-grades-k-to-2,218,skills,g2-chase-flee,g2-chase-flee; g1-travel-ways
