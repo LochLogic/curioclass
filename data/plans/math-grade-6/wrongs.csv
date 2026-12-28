@@ -780,3 +780,66 @@ s04-P79-17,4/5 unit.,F(16;15)*F(3;4),4/5,J,Uses only the height.
 s04-P76-13,75% is 32.,32,32,x,Takes one quarter for three.
 s04-P79-18,10/3 meters for the first edge.,F(5;2)*F(4;3),10/3,L,Scales the edge as if the old gap held part of a box.
 s04-P79-19,"1/2, 5/2 and 5/4, since the first two already make 5/4.",F(1;2)*F(5;2)*F(5;4),25/16,I,Counts the base area as the volume.
+sC-W80,20,20,20,F,Unit 3. Uses the rate as the amount.
+sC-A80,211 square meters,17*11+6*4,211,I,Unit 1. Adds the cutout.
+sC-B80a,13 and 18 dots,8+5|8+10,13|18,B,Unit 2. Adds the same amount to both columns.
+sC-B80b,"The first point is (8, 5).",8|5,8|5,E,Unit 2. Swaps the axes.
+sC-B80c,"Yes, add 2 to both counts.",7-5,2,B,Unit 2. Treats equal additions as scaling.
+sC-C80a,1/13 meter per second,F(7;91),1/13,A,Unit 3. Keeps the original units on the reciprocal.
+sC-C80b,224 meters per second,16*14,224,D,Unit 3. Keeps the time divisor.
+sC-C80c,The smaller pack wins at $24.,24,24,K,Unit 3. Compares package totals.
+sC-C80d,23/3 feet and 29 yards,F(23;3)|87/3,23/3|29,C,Unit 3. Divides to count smaller units.
+sC-D80a,35 tiles,35,35,F,Unit 3. Reads the rate as a count.
+sC-D80b,42 tiles,42,42,G,Unit 3. Treats the given part as the whole.
+sC-D80c,400/3 percent,F(76;57)*100,400/3,H,Unit 3. Reverses part and whole.
+sC-E80a,26/39 minute per badge,F(26;39),26/39,A,Unit 3. Uses the count per minute.
+sC-E80b,38 badges,26+12,38,B,Unit 2. Adds twelve instead of preserving the rate.
+sC-R81w,40,40,40,F,Unit 3. Reads a rate as an amount.
+sC-R81a,282 cm²,19*13+5*7,282,I,Unit 1. Adds the hole.
+sC-R81b,"The first point is (11, 6).",11|6,11|6,E,Unit 2. Reverses coordinates.
+sC-R81c,Equal because both counts rose by 7.,13-6,7,B,Unit 2. Assumes an equal increase keeps the ratio.
+sC-R81d,192 m/s,12*16,192,D,Unit 3. Keeps the time divisor.
+sC-R81e,The smaller pack wins at $14.,14,14,K,Unit 3. Compares package totals.
+sC-R81f,1029 rolls,147*7,1029,C,Unit 3. Multiplies to count larger units.
+sC-R81g,44 pieces at 100%,44,44,G,Unit 3. Starts with the part as the whole.
+sC-R81h,800/3 percent,F(88;33)*100,800/3,H,Unit 3. Divides all by striped.
+sC-R81i,55/12 complete lengths,F(11;6)*F(5;2),55/12,L,Unit 4. Counts part of a length as usable.
+sC-R81j,3 meters,F(9;4)*F(4;3),3,J,Unit 4. Uses just one base edge.
+sC-R81k,5/8 meter,F(5;12)*F(3;2),5/8,x,Unit 4. Omits doubling the triangle area.
+sC-R81l,30/7 cubic meters,30*F(1;7),30/7,x,Unit 4. Uses the cube edge as its volume.
+sC-X81,0.60 × 51 = 30.6 sticks,F(60;100)*51,30.6,G,Unit 3. Takes a percent of the given part.
+s05-X82a,1.54 meters,"F(78+1462,1000)",1.54,A,Aligns final digits.
+s05-X82b,2.57 meters,"F(257,100)",2.57,B,Takes digit distances.
+s05-X83a,13.183,"F(12504+679,1000)",13.183,A,Aligns ends.
+s05-X83b,14.762,"F(14762,1000)",14.762,B,Takes digit distances.
+s05-X84,2.24,"F(7*32,100)",2.24,C,Keeps only two places.
+s05-X85,3.24,"F(252+72,100)",3.24,D,Omits the tens shift.
+s05-X86,7.14,"F(17*42,100)",7.14,C,Keeps only two places.
+s05-X87,580.92,"F(1236*47,100)",580.92,C,Keeps only two places.
+s05-X88,886 left after 50 groups,936-50,886,I,Removes the count instead of its product with 18.
+s05-X89,39,3*10+9,39,E,Skips zero tens.
+s05-X90a,23,2*10+3,23,E,Skips zero tens.
+s05-X90b,219.5 centimeters,"219+F(5,10)",219.5,F,Appends the remainder.
+s05-X91,243 meters,5832//24,243,H,Reads hundredths as wholes.
+s05-X92,0.207,"F(5796,28000)",0.207,G,Scales only the divisor.
+s05-P1a,7.541 m,"F(785+6756,1000)",7.541,A,Aligns final digits.
+s05-P1b,13.56 m,"F(13560,1000)",13.56,B,Takes digit distances.
+s05-P1c,1680 square meters,"F(1344*125,100)",1680,C,Keeps two places.
+s05-P1d,0.42 intervals,"F(1344,3200)",0.42,G,Scales only the divisor.
+s05-P2,228.18 cases,"228+F(18,100)",228.18,F,Appends loose markers.
+s05-S1,48.163,"F(47306+857,1000)",48.163,A,Aligns ends.
+s05-S2,6.782,"F(6782,1000)",6.782,B,Takes digit distances.
+s05-S3,842.4,"F(624*135,100)",842.4,C,Keeps two places.
+s05-S4,0.378,"F(18144,48000)",0.378,G,Scales only the divisor.
+s05-S4,378,18144//48,378,H,Drops the point after rewriting as 1814.4 ÷ 48.
+s05-S5,54,5*10+4,54,E,Skips zero tens.
+s05-S6,205.17 millimeters,"205+F(17,100)",205.17,F,Appends the remainder.
+s05-X95a,5.201,"F(4806+395,1000)",5.201,A,Aligns ends.
+s05-X95b,16.583,"F(16583,1000)",16.583,B,Takes digit distances.
+s05-X95c,493,425*116//100,493,C,Keeps two places.
+s05-X95c,4.5475,"F(2550+425+42500,10000)",4.5475,D,Loses the tens shift.
+s05-X95d,0.372,"F(26784,72000)",0.372,G,Scales only the divisor.
+s05-X95d,372,26784//72,372,H,Reads tenths as ones after scaling.
+s05-X95e,59,5*10+9,59,E,Skips zero tens.
+s05-X95e,42256 left after 500 groups,42756-500,42256,I,Subtracts the group count.
+s05-X95f,509.17,"509+F(17,100)",509.17,F,Appends the remainder.
