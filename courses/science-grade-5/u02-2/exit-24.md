@@ -13,7 +13,7 @@ Name: ____________________
 
 **s02-X24**
 
-Invented for practice. A basil drawing shows a growing plant without visible solid food entering. The space around the plant is blank. Revise the tiny-parts drawing to account for incoming matter.
+Invented for practice. A basil drawing shows a growing plant without visible solid food entering. The space around the plant is blank. Revise the tiny-parts drawing to account for incoming matter. Label what light supplies.
 
 ```text
                  basil leaves

@@ -66,7 +66,7 @@ Expected wrong answers: L, because shine proves stiffness (A): A: One shared vis
 
 ## s03-X47
 
-Answer: T leaves solid while comparison clears; obtain starting powder weights in grams under matched water, stirring and interval. No unique identity follows.
+Answer: T leaves solid while comparison clears; obtain starting powder weights in grams under matched water, stirring and interval. Accept a further water-volume measurement in mL if clearly tied to fair comparison. No unique identity follows.
 
 Look-fors: contrasting dissolving observations | matched starting powder weights in grams
 

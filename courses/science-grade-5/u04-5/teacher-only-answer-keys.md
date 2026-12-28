@@ -88,13 +88,13 @@ Read both marks independently of the retry. Route transport gaps to 85 and map g
 
 Answer: Slope to channel, transport of already loose material, distinct from breakage.
 
-Meets: Slope to channel, transport of already loose material, distinct from breakage. | Not yet: Marked evidence does not match the record. (error x)
+Meets: The arrow goes down the slope into the channel. The rain carries loose grains. | Not yet: Marked evidence does not match the record. (error x)
 
 ## s04-P81-map
 
 Answer: Wavy area ocean, triangle area ice; use key.
 
-Meets: Wavy area ocean, triangle area ice; use key. | Not yet: Marked evidence does not match the record. (error x)
+Meets: Area 1 is ocean. Area 2 is ice. | Not yet: Marked evidence does not match the record. (error x)
 
 ## s04-P81-repairA
 
