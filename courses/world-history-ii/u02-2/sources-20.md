@@ -11,7 +11,7 @@ Student number ______
 
 ## A witness answers questions
 
-Elizabeth Bentley told a parliamentary committee she began factory work at six. She described losing her appetite. Dust covered the little food she had, making it hard to eat.
+Elizabeth Bentley told a parliamentary committee she began factory work at age six. She described losing her appetite. Dust covered the little food she had, making it hard to eat.
 
 Bentley, evidence to the Sadler committee. Original summary.
 

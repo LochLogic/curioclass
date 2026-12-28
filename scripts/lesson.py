@@ -11,7 +11,7 @@ A day file is courses/<course>/u<unit>-<section>/d<day>.md: a header block, "## 
 headings, then "## Student page". Questions are named by id, [[s11-P90-1]], and live in
 data/plans/<course>/items.csv with their computed keys (scripts/plan.py). Nothing here types a key.
 """
-import html, re, subprocess, sys, os, time
+import contextlib, html, re, shutil, subprocess, sys, os, tempfile, time, uuid
 from fractions import Fraction
 from pathlib import Path
 
@@ -3380,6 +3380,36 @@ def teacher_key(name, title):
     return name.startswith('key') and (name != 'keys' or bool(re.search(r'\bkeys?\b', title, re.I)))
 
 
+def in_codex_sandbox():
+    """True under the Windows accounts Codex runs its jobs as (CodexSandboxOnline, CodexSandboxOffline). Asks Windows:
+    the USERNAME variable there still names the person's own account."""
+    if os.name != 'nt':
+        return False
+    import ctypes
+    size = ctypes.c_ulong(257)
+    name = ctypes.create_unicode_buffer(size.value)
+    return bool(ctypes.windll.advapi32.GetUserNameW(name, ctypes.byref(size))) and name.value.startswith('CodexSandbox')
+
+
+@contextlib.contextmanager
+def chrome_profile():
+    """A throwaway profile folder for one headless Chrome, whose last part is always curioprint. Windows keeps one
+    shared table of 16,384 names for the whole login, Chrome adds a name made from its profile folder, and under a
+    sandbox account that name stays after Chrome ends. Left to itself headless Chrome makes up a new name each time;
+    on 2026-12-27 those filled the table and Steam and the admin prompt stopped working. One fixed last part means one
+    name, and the fresh parent folder lets prints run side by side."""
+    top = Path(tempfile.gettempdir()) / ('curio-print-' + uuid.uuid4().hex)
+    top.mkdir()   # not mkdtemp: its private permissions can lock a sandboxed Chrome out
+    try:
+        yield '--user-data-dir=%s' % (top / 'curioprint')
+    finally:
+        for _ in range(10):   # Chrome's helpers can hold the folder for a moment after it ends
+            shutil.rmtree(top, ignore_errors=True)
+            if not top.exists():
+                break
+            time.sleep(0.2)
+
+
 def print_sides(src):
     """Print the student page to PDF with headless Chrome and count its sides. A PDF newer than its page is
     counted as it stands; a fresh print that matches the old PDF but for its dates leaves the old file alone, so an
@@ -3389,20 +3419,23 @@ def print_sides(src):
         return count_sides(final)
     if not CHROME.exists():
         return 'page count not checked (no Chrome)'
+    if in_codex_sandbox():   # it always came back empty there, ten seconds later; the runner's own gate prints outside
+        return 'page count not checked (Chrome cannot print in this sandbox)'
     pdf = src.with_name(src.stem + '.printing.pdf')
     if pdf.exists():
         pdf.unlink()
-    args = ['--headless=new', '--disable-extensions', '--log-level=3', '--disable-gpu', '--no-pdf-header-footer', '--print-to-pdf=%s' % pdf, src.as_uri()]
-    if os.name == 'nt':  # a bare call can return with nothing written under the sandbox; Start-Process -Wait works
-        ps = "Start-Process -FilePath '%s' -ArgumentList %s -Wait -PassThru | Out-Null" % (
-            CHROME, ','.join("'%s'" % a for a in args))
-        subprocess.run(['powershell', '-NoProfile', '-Command', ps], capture_output=True)
-    else:
-        subprocess.run([str(CHROME), '--no-sandbox'] + args, capture_output=True)
-    for _ in range(20):
-        if pdf.exists() and pdf.stat().st_size:
-            break
-        time.sleep(0.5)
+    with chrome_profile() as profile:
+        args = ['--headless=new', '--disable-extensions', '--log-level=3', '--disable-gpu', '--no-pdf-header-footer', '--no-first-run', profile, '--print-to-pdf=%s' % pdf, src.as_uri()]
+        if os.name == 'nt':  # a bare call can return with nothing written under the sandbox; Start-Process -Wait works
+            ps = "Start-Process -FilePath '%s' -ArgumentList %s -Wait -PassThru | Out-Null" % (
+                CHROME, ','.join("'%s'" % a for a in args))
+            subprocess.run(['powershell', '-NoProfile', '-Command', ps], capture_output=True)
+        else:
+            subprocess.run([str(CHROME), '--no-sandbox'] + args, capture_output=True)
+        for _ in range(20):
+            if pdf.exists() and pdf.stat().st_size:
+                break
+            time.sleep(0.5)
     if not pdf.exists():
         return 'page count not checked (Chrome wrote nothing)'
     time.sleep(0.3)   # let Chrome finish the file
