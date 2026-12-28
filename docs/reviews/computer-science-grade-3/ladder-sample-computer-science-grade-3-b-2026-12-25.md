@@ -107,3 +107,46 @@ The course's `sources.csv` rows for day 30 carry `checked: 2026-12-25`. I checke
 | **All** | **4** | **7** | **0** |
 
 The pre-write course gate returned 0 with zero course failing lines and no new lines. The shared steps `index-reports` and `plan-links` exited nonzero. No curriculum, ledger, source or stamp changes were made.
+
+## Fixes applied (2026-12-25)
+
+Verified all four FIRM findings and applied all four. Two SOFT fixes applied and five left.
+
+- Day 25, FIRM exit goal, applied. Require a gain of three or both counts and how more examples might change a guess on a similar tile. A chronology alone gets a three-minute repair before day 26. A guarantee remains F. No particular changed tile is inferable.
+- Day 6, FIRM map, applied. The two middle groups really were empty. Direct children to draw the box and cloud in that gap and join the path. Accept linked symbols. Read the direction on all paths.
+- Day 6, FIRM ladder, applied. In the Devices round add and remove scrap to demonstrate Undo as reversing the last action. The club, drawing and stripe remain unseen until the retry.
+- Day 6, FIRM child key, applied. A player starting sound models the sequence. Leave the link instruction blank and confirm the browser step from the teacher key only after the attempt.
+- Day 11, SOFT ticket, left. The generic signal meets unit field 5. A ride-specific scoring requirement needs coordinated work on the unit, check and replay outside the files already under repair.
+- Day 25, SOFT ladder, applied. Contrast the earlier clean split with counting labels at a mixed end. Children supply the winner.
+- Day 30, SOFT key, applied. The key now requires a hands-free need plus spoken requests from the account. Naming voice twice earns E. The question and plan already ask for this link.
+- Day 11, SOFT count, left. Changing day 7’s chime would require a separate retrieval, strip and ledger revision. The new choice still distinguishes the field-day build.
+- Day 25, SOFT drawings, left. Changing several drawings needs a separate check of visible parts, mixed paths and the 7 then 9 totals. These pieces were outside the short edits.
+- Day 30, SOFT timing, left. Moving the route reading into Teach and timing each row would change the separate section and both lesson paths. Keep the proposed read-aloud sequence for that pass.
+- Day 18, SOFT words, left. The roof group stops after A. Separating the displayed extension is an edit to another day.
+
+The scope now says one side-view spider initially. The one-screen schedule in units 3 and 4, the day 20 directions and the opener now distinguish the separate fifth turns on days 22, 24 and 25. Full periods hold 27 turns in class and three separately. Short periods hold ten in class, eight in two supervised sittings and twelve more in separate five-minute slots.
+
+### For the lead: sweep
+
+Check section 1.1 for unexplained controls and missing steps printed beside their own repair. Check section 4.1 for keys that accept a chronology as an explanation. Check unit-level device schedules against actual paper windows and the scope against the supplied training set.
+
+### For the lead: read again
+
+Day 6 has s01-P2 v3. Read s01-P1, s01-P2, s01-P3, s01-P4 and s01-P5 together and check the new context for s01-P6-4. Day 25 has s04-X25 v2. Day 30 has s05-X30 v3, including the associated claim s05-P30-2. Day 20’s teacher schedule changed, with s03-E1, s03-E2, s03-E3, s03-E4 and s03-E5 unchanged. Include revised plans and pieces. No read filed.
+
+Ledger for the lead. Add the day 6 scrap reversal and clarify the day 25 tile note must link training to guesses for similar tiles. No ledger edits made.
+
+### Key lines in pieces
+
+Scanned 64 non-day, non-key-prefixed Markdown pieces for “Key:”, “Answer:” and “Right answer” without regard to case. Zero matches, zero moved and zero matching pieces left. The unmarked sentence on Stations was removed under sample B. The separate day 5 sort-key.md is withheld until all pencils are down, including makeups.
+
+### Gate counts
+
+Course failing lines before 0, after 0. No baseline debt by rule, no new failures or orphans. The final gate exited 0. Shared index-reports and plan-links exited nonzero on both runs. Of 18 new note lines, the order note concerns s03-P21-7 before s03-P4 on separate cut strips assigned to different children. Other lines report sizes and coverage. The sandbox could not verify print counts for d003, d006, d021, d027, fresh, profile, stations and shuffle. Timing and solutions were checked on paper.
+
+### Files changed across both samples
+
+- Course pages and pieces under u01-1 (d003, profile, d006, fresh, stations), u03-1 (d013, shuffle, d020, opener, d021) and u04-1 (d025, record, d027), all .md.
+- Course plans scope-and-sequence.md, u01-1.md, s03.md, u03-1.md, s04.md and u04-1.md.
+- Course data items.csv, wrongs.csv, handbacks.csv and materials.csv.
+- Both December 25 ladder sample reports. Scratch helpers update.py, scan.py, verify.py and reports.py stay in the assigned temporary folder.

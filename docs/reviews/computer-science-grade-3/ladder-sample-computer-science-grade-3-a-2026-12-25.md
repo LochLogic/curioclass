@@ -90,3 +90,47 @@ After a year between passes through the material, the short retrievals give chil
 | 21 | 3 | 1 | 0 |
 | 27 | 3 | 1 | 0 |
 | All | 9 | 5 | 0 |
+
+## Fixes applied (2026-12-25)
+
+Verified all nine FIRM findings and applied all nine. Four SOFT fixes applied and one left.
+
+- Day 21, FIRM ladder, applied. Grade 2 Knock already made stamp three extra. The new window needs four flashes in eight passes. Flash five is first extra. Keep Flash and repeat four times. Updated section 3.1, print, keys, wrongs and return.
+- Day 27, FIRM rule 4, applied. Children now test two questions on separate open-ground and arch cards. The open test gives duck then stand, the opposite of the goal. The independent lamp still needs a condition repair after two moves.
+- Day 21, FIRM timing, applied. In the short paired conflict both reconstruct for three minutes and retry on paper for five. Reserve five supervised device minutes each before credit and keep four to close.
+- Day 21, FIRM handoff, applied. Successful pairs take carts. After clearing practice, children test two gates alone on scrap, including at home. Circle then square gives open/closed and closed/open. Reverse both for the last four minutes. Short classes test the original order and check.
+- Day 3, FIRM independent practice, applied. The teacher models the prize. The child faces a locked level, withholds a school name and seeks trusted adult help. Updated the panel, practice row and home route.
+- Day 27, FIRM handoff, applied. Return the outstanding coded build result in its own closed pocket as panel 1 opens. Point privately to the cue while others find flags. Keep the result separate from year-end scores.
+- Day 27, FIRM timing, applied. Display the error and strip beforehand. Introduction and reading take ten seconds, counting ten, thirty signals thirty, and tracing ten on both paths.
+- Day 3, FIRM timing, applied. Mark, scan and retry take 40, 60 and 20 seconds. Check the private recipient and public readers in successive leader turns. The short final minute splits evenly between scanning the clue pair and correcting it.
+- Day 13, FIRM timing, applied. Model the common gap in warm-up minute two. Private cues and silent checks preserve five independent repair minutes and five for the shuffle.
+- Day 21, SOFT strips, applied. Separate coded crate and window strips each have a direction and work space. Hold the second for its own sitting.
+- Day 27, SOFT key, applied. The leaf prompt asks for the test counts and training change. Keep the same eleven, gain of two and added curled leaves.
+- Day 13, SOFT words, applied. Matching loops beside the repeated steps leave Face outside the repeat.
+- Day 3, SOFT words, applied. Each child fills the instruction gap before pointing. Both repair decisions use more than a third.
+- Day 8, SOFT ladder, left. The diagram goes back to day 1 and the Play trace to day 2. Correct the reference when that separate page next changes.
+
+### For the lead: sweep
+
+Check unused section 1.1 pieces for modeled requests repeated alone and scans that omit marking time. Check section 3.1 retries against lower grades and check for a complete route after a successful assessment. In unit field 5, check that a correction prompt asks for every explanation the key requires.
+
+### For the lead: read again
+
+Day 3 practice s01-P3-9 v2, with s01-X3 on the day. Day 13 needs a page read with s03-X13. Day 21 has s03-P5 v2, new s03-P6 v1 and unscored s03-P21-7 v1. Read s03-P1, s03-P2, s03-P3, s03-P4, s03-P5 and s03-P6 together. Day 27 has s04-P4 v2 and practice s04-P27-8 v2. Read s04-P1, s04-P2, s04-P3, s04-P4, s04-P5 and s04-P6 together. Include the revised sections and pieces. No read filed.
+
+Ledger for the lead. Keep the prize as a model and add the locked level. Replace day 21 “extra stamps” with window flashes and add the two gates. Record day 27's stationary arch comparison. No ledger edits made.
+
+### Key lines in pieces
+
+Scanned 64 non-day, non-key-prefixed Markdown pieces for “Key:”, “Answer:” and “Right answer” without regard to case. Zero matches, zero moved and zero matching pieces left. The unmarked sentence on Stations was removed under sample B. The separate day 5 sort-key.md is withheld until all pencils are down, including makeups.
+
+### Gate counts
+
+Course failing lines before 0, after 0. No baseline debt by rule, no new failures or orphans. The final gate exited 0. Shared index-reports and plan-links exited nonzero on both runs. Of 18 new note lines, the order note concerns s03-P21-7 before s03-P4 on separate cut strips assigned to different children. Other lines report sizes and coverage. The sandbox could not verify print counts for d003, d006, d021, d027, fresh, profile, stations and shuffle. Timing and solutions were checked on paper.
+
+### Files changed across both samples
+
+- Course pages and pieces under u01-1 (d003, profile, d006, fresh, stations), u03-1 (d013, shuffle, d020, opener, d021) and u04-1 (d025, record, d027), all .md.
+- Course plans scope-and-sequence.md, u01-1.md, s03.md, u03-1.md, s04.md and u04-1.md.
+- Course data items.csv, wrongs.csv, handbacks.csv and materials.csv.
+- Both December 25 ladder sample reports. Scratch helpers update.py, scan.py, verify.py and reports.py stay in the assigned temporary folder.
