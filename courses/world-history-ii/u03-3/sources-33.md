@@ -9,16 +9,32 @@ credit: ours
 
 Name ____________________
 
-**Colonial comparison** · Spanish officials demanded goods and services from Nahua people in Huexotzinco. Their 1531 legal challenge documents action against abuse. Separately, histories of Brazilian missions describe officials pursuing control and missionaries seeking converts in settlements that compelled labor.
+**Colonial comparison** · Nahua people in Huexotzinco challenged Spanish demands for goods and services in court in 1531.
 
-**Meeting in 1519** · Compare these summaries of selections with different starting points.
+*Library of Congress, Huexotzinco Codex. Paraphrase only.*
 
-**Cortés, letter to his ruler** · Cortés recounts approaching Moctezuma, exchanging ornaments and receiving valuable gifts. He describes the welcome in a report of his own expedition.
+In Brazil, officials pursued control and missionaries sought converts in settlements that compelled labor.
 
-**Mexica account, later compiled by Miguel León-Portilla** · Moctezuma gives necklaces and welcomes the visitors. Malintzin translates his address so Cortés can understand. These recorded speeches passed through other hands.
+*Brown University, Jesuit Order in Colonial Brazil. Paraphrase only.*
 
-Who acts first in each selection? How does translation change what a reader can see? ____________________
+**Meeting in 1519** · Original summaries of selected passages.
 
-**Continuity** · Nahua people continue to speak Nahuatl. The Kichwa people of Sarayaku in Ecuador describe their own community organization today. Neither example speaks for all communities.
+**Expedition leader’s letter to his ruler** · Cortés approaches Moctezuma and places a collar around his neck. Moctezuma welcomes him and gives him gold and textiles.
 
-**Independent Latin American republic, invented** · Overseas buyers specify textile patterns. Legislators in the republic make local laws. What could a lost order change? ____________________
+*Cortés, conquest letter. Paraphrase only.*
+
+**Mexica account** · Moctezuma gives necklaces and addresses his visitors in welcome. Malintzin translates his speech.
+
+*Mexica recollections compiled by Miguel León-Portilla. Paraphrase only.*
+
+Who acts first in each selection? ____________________
+
+**Mexico** · A 1758 religious text pairs Spanish with Nahuatl. Nahua communities speak Nahuatl today.
+
+*Smithsonian, Spanish-Nahuatl Catechism. Paraphrase only.*
+
+**Ecuador** · The Kichwa people of Sarayaku report that Ecuador authorized oil exploration in 1996 without consulting them. Their community now seeks legal protection for their forest against oil extraction.
+
+*Sarayaku, Caso Sarayaku and Living Forest proposal. Paraphrase only.*
+
+**Independent Latin American republic, invented** · Overseas buyers specify textile patterns. Legislators in the republic make local laws. (a) What could losing the order change for producers? (b) Would it change who makes local laws? Explain. ____________________
