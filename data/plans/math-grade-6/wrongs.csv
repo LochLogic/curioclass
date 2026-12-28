@@ -36,3 +36,280 @@ s01-P5,112 cm²,4*28,112,D,Omits a face.
 s01-P5,288 cm²,64+4*8*7,288,C,Credits one triangle with the whole product.
 s01-X18,160 cm²,8+26+30+2*48,160,C,Credits one triangle with the whole product.
 s01-X18,104 cm²,26+30+48,104,D,Omits a face.
+s01-P1-1,3 square units,F(3;2)/F(1;2),3,x,Counts tiles without checking their size.
+s01-P1-2,"No, because the sides are equal.",,,x,Adds an unequal-side condition.
+s01-K1-1,The spread-out tiles cover more.,,,A,Includes the gaps.
+s01-K1-2,Just measure the outside edge.,,,x,Measures boundary length.
+s01-T1-1,8 square units,4+4,8,K,Adds the factors.
+s01-P1-3,The new seam made more space.,,,A,Treats the move as a gain.
+s01-C1-1,One seam gives more area.,,,A,Confuses a different split with a gain.
+s01-P2-1,15/2 square units,F(7;2)+4,15/2,K,Adds the dimensions.
+s01-K2-1,204 square units,16*11+4*7,204,I,Adds the missing notch.
+s01-T2-1,132 square units,6*11+6*11,132,x,Omits the bridge.
+s01-T2-2,Any slide changes the area.,,,A,Treats every move as a gain or loss.
+s01-P2-2,112 square units,12*8+2*4*2,112,I,Adds both notches.
+s01-C2-1,No lengths matter.,,,x,Does not connect measurements to pieces.
+s01-P3-1,"No, it has square corners.",,,x,Excludes a shape that has both parallel pairs.
+s01-T3-1,Slide the wedge into the middle.,,,x,Leaves an overlap.
+s01-F3-1,94 square units,11*8+1*6,94,I,Adds the missing strip.
+s01-P3-2,Only the long sides are parallel.,,,x,Overlooks the second pair.
+s01-P4-1,10,2*3+4,10,x,Doubles only the first addend.
+s01-T4-1,Follow the tilted side.,,,B,Uses a sloping edge without a right angle.
+s01-T4-2,51/4 square units,12+F(3;4),51/4,K,Adds the two lengths.
+s01-F4-1,13 squares,8+5,13,K,Adds the row count and row length.
+s01-P4-2,Any side touching the base works.,,,B,Does not check the angle.
+s01-C4-1,The sloping edge sets both lengths.,,,B,Uses the slant as distance across.
+s01-P5-1,75,(13+2)*5,75,x,Adds before multiplying.
+s01-T5-1,19 square units,12+7,19,K,Adds the lengths.
+s01-T5-2,37/4 square units,8+F(5;4),37/4,K,Adds the lengths.
+s01-P5-2,53/12 square units,F(7;4)+F(8;3),53/12,K,Adds the lengths.
+s01-P5-3,12.2 square units,F(22;10)+10,61/5,K,Adds the lengths.
+s01-C5-1,The area must be less than 8.,,,x,Treats an improper fraction as less than one.
+s01-P6-1,41/4 square units,F(9;4)+8,41/4,K,Adds the factors.
+s01-T6-1,The seam is an outside edge.,,,x,Counts an internal edge.
+s01-P6-2,Keep the same endpoints together and stack the copies.,,,x,Does not form a four-sided boundary.
+s01-P7-1,It has no right angle when turned.,,,x,Uses orientation instead of the angle.
+s01-K7-1,They look about equal.,,,x,Does not check the fit.
+s01-T7-1,38 square units each,38*1,38,C,Gives each copy the entire area.
+s01-P7-2,32 and 46 for each column,32*1|46*1,32|46,C,Gives each half the whole.
+s01-P7-3,Each triangle covers bh.,,,C,Assigns the two-copy product to one.
+s01-P8-1,41,3*11+8,41,x,Multiplies before adding the group.
+s01-T8-1,132 square units,12*11,132,C,Keeps both copies.
+s01-T8-2,2 square units,F(5;4)*F(8;5),2,C,Gives one the pair’s area.
+s01-P8-2,3.08 square units,F(22;10)*F(14;10),77/25,C,Keeps the whole product.
+s01-P8-3,70 square units,10*7,70,C,Omits the half.
+s01-C8-1,Halve both factors.,,,x,Takes a quarter of the product.
+s01-P9-1,43/3 square units,12+F(7;3),43/3,K,Adds the lengths.
+s01-T9-1,Use the tilted edge.,,,B,Skips the right-angle test.
+s01-P9-2,"Neither height fits inside, so neither exists.",,,E,Rejects exterior perpendiculars.
+s01-P9-3,70 square units,14*5,70,C,Leaves both copies in the product.
+s01-C9-1,Only the longest side is a valid base.,,,E,Excludes heights beyond endpoints.
+s01-P10-1,"No, it has two parallel pairs.",,,J,Treats at least one as exactly one.
+s01-K10-1,Draw only part of a diagonal.,,,x,Does not close the parts.
+s01-T10-1,Count the whole rectangle.,,,x,Includes both absent corners.
+s01-P10-2,Each sloping edge gives a height.,,,B,Does not check for a right angle.
+s01-P10-3,80 square units,12*10-2*4*5,80,C,Subtracts two whole rectangles for the trims.
+s01-P11-1,Cubic centimeters for both.,,,F,Uses filling units for a cover.
+s01-T11-1,Mark just the visible end of the prism.,,,D,Loses the hidden base.
+s01-P11-2,16 square units,4*4,16,C,Keeps the full square.
+s01-P11-3,Two pairs rule it out.,,,J,Excludes parallelograms.
+s01-P11-4,64 square units,16+4*12,64,D,Leaves out a square end.
+s01-P12-1,37 square units,31+6,37,I,Adds the unused strip.
+s01-K12-1,120 square units,10*12,120,C,Keeps both copies.
+s01-T12-1,Use only widths 6 and 8.,,,D,Omits the side along the longest edge.
+s01-P12-2,120 square units,4*(6+8+10)+6*8/2,120,D,Counts one triangular end.
+s01-P12-3,Use five copies of s × s.,,,D,Drops a hidden panel.
+s01-P13-1,Only the longer sides stay parallel.,,,x,Loses a pair on turning.
+s01-K13-1,Use three rectangles.,,,D,Leaves a long face bare.
+s01-T13-1,The six panels cover the box.,,,D,Counts an overlap as the missing end.
+s01-P13-2,25 square units,4*6+1,25,D,Leaves out one square end.
+s01-P14-1,4 cubes,2*2,4,x,Stops at one layer.
+s01-P14-2,30,10*3,30,G,Uses three as a multiplier.
+s01-T14-1,7² = 14,7*2,14,G,Multiplies by the exponent.
+s01-P14-3,4³ = 12,4*3,12,G,Uses three as a multiplier.
+s01-P14-4,One layer covers 16 cm³.,,,F,Uses cubic units to label a surface.
+s01-P14-5,"Yes, 3³.",3*3*3,27,x,Counts a third layer to make the factors equal.
+s01-P15-1,19 square units,11+8,19,K,Adds lengths.
+s01-T15-1,"1,764 square units",(6*7)**2,1764,H,Squares the face count with the edge.
+s01-T15-2,6 square units,6*F(1;2)*2,6,G,Doubles the edge instead of squaring it.
+s01-P15-2,26.4 square units,6*F(22;10)*2,26.4,G,Uses two as a multiplier.
+s01-P15-3,20.25 square units,(6*F(3;4))**2,20.25,H,Squares all six edge lengths as a single quantity.
+s01-P16-1,28,3*8+4,28,x,Multiplies before using the grouping marks.
+s01-P17-1,17 square units,13+4,17,K,Adds the dimensions.
+s01-P18-1,126,14*9,126,C,Keeps both halves.
+s01-P18-2,Point to a corner alone.,,,x,Gives a vertex instead of an edge.
+s01-P18-3,Only inside the triangle.,,,E,Rejects an exterior foot.
+s02-X19,Triangles to circles 15:9.,,,A,Order reversed.
+s02-X20,Equal blocks marked 1 and 2 objects.,,,G,Equal lengths have unequal values.
+s02-X21,21 cups orange and 4 apple.,7*3,21,C,Changes just one amount.
+s02-X22,Both match because adding 4 gives 8 and 11.,4+4,8,B,Adds equally instead of scaling.
+s02-X23,9:14 matches because both rose by 3.,11+3,14,B,Adds equally instead of scaling.
+s02-X24,"Evenly spaced minutes 0, 5, 12, 15.",,,D,Equal spaces have unequal steps.
+s02-X25,40 meters in 3 seconds.,5*8,40,C,Changes just one amount.
+s02-X26,2/7 dollar per card.,F(6;21),2/7,H,Reverses the rate.
+s02-X27,2/7 meter per second.,F(8;28),2/7,H,Reverses the rate.
+s02-X29,15 squares to 8 circles.,5*3,15,C,Changes just one amount.
+s02-X29,"Equal spaces labeled 0, 5, 12, 15.",,,D,Equal spaces have unequal steps.
+s02-X30,E and F match because both counts rose by 3 to 12 dollars and 6 cards.,9+3|3+3,12|6,B,Adds equally instead of scaling.
+s02-X31,"(18,4) after doubling.",9*2,18,C,Changes just one amount.
+s02-X32,4 bags still hold 36 cards.,12//3,4,C,Changes just one amount.
+s02-X33,"Plots (8,5) for the first interval.",,,E,Coordinates reversed.
+s02-X34,16 flags with 7 beads.,4*4,16,C,Changes just one amount.
+s02-X35,"4/5 of 63 stars, or 252/5.",F(4*63;5),252/5,F,Uses the second part as the whole.
+s02-X35,Equal lengths marked 6 and 8.,,,G,Equal lengths have unequal values.
+s02-X36,3/7 of 90 gives 270/7 triangles.,F(3*90;7),270/7,F,Uses the second part as the whole.
+s02-X39,Half of 18 gives 9 red.,18//2,9,F,Uses the second part as the whole.
+s02-X39,"Plots (12,6) for the last row.",,,E,Coordinates reversed.
+s02-M1a,"For every 21 squares there are 14 circles, 21:14.",,,A,Order reversed.
+s02-M1b,Repeats 14:21.,,,A,Order reversed.
+s02-M2,"Yes, adding 4 to both gives 12:17.",8+4|13+4,12|17,B,Adds equally instead of scaling.
+s02-M3,"Equally spaced distances 0, 6, 9, 18.",,,D,Equal spaces have unequal steps.
+s02-R1a,How do we prove the school actually has ten classes?,,,I,Reports a choice as a fact.
+s02-R1b,The school definitely has 24 children in every class.,,,I,Reports a choice as a fact.
+s02-R1c,About 50 sheets for ten classes at about 50 each.,,,C,Changes just one amount.
+s02-R1d,"When children double from 24 to 48, sheets stay at 48.",,,C,Changes just one amount.
+s02-R1e,My table lets me change only the children.,,,C,Changes just one amount.
+s02-R1f,Still 480 sheets for 240 children after changing from 2 to 3 sheets each.,,,C,Changes just one amount.
+s02-R2a,1:2 while saying two sheets for each child.,,,A,Order reversed.
+s02-R2b,1:2 while saying two sheets for each child.,,,A,Order reversed.
+s02-S1a,Keeps 7:4 for triangles to circles.,,,A,Order reversed.
+s02-S1b,Keeps 16:28 for circles to triangles.,,,A,Order reversed.
+s02-S2a,"(10,3) doubles yellow only.",5*2,10,C,Changes just one amount.
+s02-S2b,"Plots (3,5) for the row (5,3).",,,E,Coordinates reversed.
+s02-S3,Tie because both differences are 2.,5-3,2,J,Matches differences.
+s02-S4a,3/5 of 56 gives 168/5 stars.,F(3*56;5),168/5,F,Uses the second part as the whole.
+s02-S4b,Uses the circle count alone as the target total.,,,F,Uses the second part as the whole.
+s02-P19-1,Only the triangles doubled.,,,C,Overlooks the second group.
+s02-P19-2,39 square units.,,,x,Halves the full product.
+s02-P19-3,Less of the first and just as much of the second.,,,C,Holds one amount fixed.
+s02-P19-4,Keeping just one amount fixed always works.,,,C,Ignores the paired amounts.
+s02-K19-1,3/4 cup.,,,x,Keeps the full amount.
+s02-K19-2,Three parts hold five cups with one part worth one cup.,,,G,Changes the value of equal lengths.
+s02-K19-3,Six circles.,,,A,Starts with the second name.
+s02-T19-1,12:8,,,A,Reverses the requested order.
+s02-T19-2,Points to the triangles.,,,A,Follows the old order.
+s02-P19-5,15:10 squares to circles.,,,A,Puts circles first.
+s02-P19-6,A longer row always means more squares altogether.,,,x,Counts one row only.
+s02-P19-7,22:8 leaves to acorns.,,,A,Puts the second name first.
+s02-P19-8,The 5 counts stars.,,,A,Reads the second count with the first name.
+s02-P20-1,Circles.,,,A,Reverses the order.
+s02-P20-2,112 square units.,,,x,Uses both halves.
+s02-K20-1,Three blocks for striped and ten for plain.,,,G,Uses different counts for equal blocks.
+s02-T20-1,The first block holds four and the second holds six.,,,G,Breaks the common scale.
+s02-P20-3,Eight striped and seven plain marks.,,,G,Gives an equal block a different value.
+s02-P20-4,Changing rows creates more pairs.,,,x,Confuses arrangement with count.
+s02-P20-5,Twelve round blocks and nine square blocks marked three.,,,G,Uses one block per bead but labels it three.
+s02-P20-6,20:2,,,G,Counts four in the red blocks and one in the blue.
+s02-P21-1,Six buttons.,,,G,Gives different values to equal lengths.
+s02-P21-2,34 square units.,,,x,Halves a complete rectangle.
+s02-K21-1,Just the second lime strip.,,,C,Leaves out the water.
+s02-T21-1,Zero more water.,,,C,Copies only lime.
+s02-T21-2,Thirteen measures.,,,C,Keeps the original water amount.
+s02-P21-3,Eight lemon and nine water.,,,C,Counts water only once.
+s02-P21-4,One stack has all the water.,,,C,Separates ingredients instead of keeping batches together.
+s02-P21-5,Seven measures of water.,,,C,Keeps the water from one batch.
+s02-P21-6,The card is right because there is more grape juice.,,,C,Accepts one unchanged amount.
+s02-P22-1,Thirteen stays thirteen.,,,C,Holds water fixed.
+s02-P22-2,9 square units.,18*F(1;2),9,x,Omits the triangle half.
+s02-K22-1,Six purple and ten white.,,,C,Repeats just purple.
+s02-T22-1,No gap because each original amount grew by three.,,,B,Assumes equal addition preserves a mixture.
+s02-P22-3,Two copies have four black and seven white.,,,C,Doubles only black.
+s02-P22-4,Compare the darkness of the strips.,,,x,Does not use the counts.
+s02-P22-5,None because both counts grew by three.,,,B,Assumes equal addition keeps the mixture.
+s02-P22-6,Add two black marks.,,,B,Evens the gap by adding to the other color.
+s02-P23-1,None because the black counts agree.,,,x,Checks only the matched color.
+s02-P23-2,6 square units.,,,x,Halves a parallelogram.
+s02-K23-1,6:5,,,C,Scales just the first count.
+s02-K23-2,Nothing is missing because both grew by six.,,,B,Preserves a difference instead of a ratio.
+s02-T23-1,7:22,,,C,Halves just one count.
+s02-P23-3,12:39,,,C,Leaves out the fourth group of thirteen.
+s02-P23-4,It works because the gap stays the same.,,,B,Confuses a fixed difference with a common factor.
+s02-P23-5,It never works even for equal counts.,,,x,Overgeneralizes the unequal case.
+s02-P23-6,5:10 and 6:11.,,,B,Adds the same number to both counts.
+s02-P24-1,96 pins.,,,x,Treats one ten as one tray.
+s02-P24-2,22 square units.,,,x,Adds lengths.
+s02-K24-1,Ten trays and 24 pins.,,,C,Leaves the pin count unchanged.
+s02-T24-1,Two trays at 36 pins between 24 and 72.,,,D,Splits the numerical interval unevenly.
+s02-P24-3,"Equally spaced knots read 0, 13, 27, 39.",,,D,Gives unequal increases equal distances.
+s02-P24-4,Equal gaps must mean equal numbers on both lines.,,,x,Ignores separate scales.
+s02-P24-5,Both give equivalent ratios because both counts increase by four.,,,B,Uses addition in place of repeated groups.
+s02-P24-6,72 is wrong because 50 and 18 make 68.,,,D,Continues from the uneven label.
+s02-P25-1,Five.,,,D,Creates jumps of three and one.
+s02-P25-2,48 units.,,,x,Finds perimeter.
+s02-K25-1,Twelve loops and seven knots.,,,C,Doubles just the loops.
+s02-T25-1,"Knots 0, 7, 14, 20, 28 at equal distances.",,,D,Changes the last two steps.
+s02-P25-3,Sixteen trays with eleven stamps at the fourth step.,,,C,Scales only trays.
+s02-P25-4,Halve all the labels.,,,x,Changes values with the drawing size.
+s02-P25-5,The fifth pair is 15 boxes and 7 beads.,,,C,Scales only the boxes.
+s02-P26-1,Twelve loops and seven knots.,,,C,Keeps the knots fixed.
+s02-P26-2,27 square units.,,,x,Uses the full product.
+s02-K26-1,Bring the dollars to one for dollars per tag.,,,H,Finds tags per dollar instead.
+s02-T26-1,One third of a dollar per stamp.,,,H,Reverses the division.
+s02-P26-3,2 1/2 labels per dollar.,,,H,Attaches the reciprocal unit to the number.
+s02-P26-4,Two splits always make tenths.,,,x,Ignores the sizes of the splits.
+s02-P26-5,2/13 inch per ribbon.,,,H,Reverses the division.
+s02-P27-1,Circles one dollar.,,,H,Reverses the rate.
+s02-P27-2,20 square units.,,,x,Adds the sides.
+s02-K27-1,One fifth of a meter.,,,H,Divides seconds by meters.
+s02-T27-1,It should still be twenty meters.,,,C,Changes time only.
+s02-P27-3,One fourth of a meter per second.,,,H,Uses seconds per meter.
+s02-P27-4,Any spacing works if the last pair is right.,,,D,Ignores the scale between the endpoints.
+s02-P27-5,45 should be 55 because the last gap must match 20.,,,D,Trusts the uneven jump.
+s02-P28-1,26:4,,,C,Only the first count doubles.
+s02-P28-2,44 units.,,,x,Finds perimeter instead of area.
+s02-P29-1,Tags per dollar.,,,H,Reverses the requested unit.
+s02-P29-2,90 square units.,,,x,Keeps both copies.
+s02-P29-3,Five loops to twelve knots reads 12:5.,,,A,Starts with the knots.
+s02-P29-4,Both match because four was added twice.,,,B,Confuses a common addend with a common factor.
+s02-P29-5,Twelve loops with thirteen knots.,,,C,Leaves two sets of knots out.
+s02-P29-6,"Equal spaces show 0, 14, 30, 42 pins.",,,D,Uses unequal increases.
+s02-P29-7,Four loops with nine knots.,,,C,Keeps the second amount fixed.
+s02-P29-8,"Equal tray jumps give 12, 14 and 16 pins.",,,D,Keeps the total but loses equal steps.
+s02-P29-9,Half a dollar per tag.,,,H,Reverses the division.
+s02-P29-10,"Yes, because both counts went up.",,,B,Trusts an increase instead of scaling.
+s02-P29-11,30:35 matches because both counts grew by 27.,,,B,Adds equally instead of scaling.
+s02-P29-12,Equal spaces show unequal increases on one line.,,,D,Labels equal spaces with unequal steps.
+s02-P30-1,Writes 7.,,,D,Unequal jumps occupy equal spaces.
+s02-P30-2,13 and 19 square units.,7+6|7+12,13|19,x,Adds instead of multiplying.
+s02-K30-1,They tie since the differences are both 3.,9-6,3,J,Uses a common difference.
+s02-P30-3,The first goes 11 meters in six seconds.,,,C,Leaves distance unchanged.
+s02-P30-4,It costs 22 dollars.,7+15,22,B,Adds 15 to both amounts.
+s02-P30-5,The height also doubles.,,,x,Changes both dimensions.
+s02-P30-6,The second has more because 25 is greater than 9.,25-9,16,C,Compares clear counts at different dotted amounts.
+s02-P30-7,No. Cart Q is faster because it rolls 26 more meters.,39-13,26,C,Compares distances at different times.
+s02-P31-1,20 dollars.,,,A,Swaps the quantity names.
+s02-P31-2,60 square units.,20*3,60,x,Omits division by four.
+s02-K31-1,Three batches have 12 loops and 11 knots.,4*3,12,C,Scales only loops.
+s02-P31-3,Only the loop arrow shows ×6.,,,C,Changes just one quantity.
+s02-P31-4,"Returns to (7,65).",35//5,7,C,Divides only the ties.
+s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
+s02-P31-6,Ten batches have 60 rings and 7 hooks.,6*10,60,C,Scales only rings.
+s02-P32-1,Only the tags show ÷9.,,,C,Leaves ties unchanged.
+s02-P32-2,46 units.,2*(18+5),46,x,Finds the perimeter.
+s02-K32-1,6 bins with 100 spools.,24//4,6,C,Divides just the bins.
+s02-P32-3,Divide bins by 3 and keep 75 spools.,,,C,Changes only bins.
+s02-P32-4,"No, the last count should be 36.",44-8,36,B,Subtracts eight from each count.
+s02-P32-5,Six trays hold 26 pins.,2*13,26,C,Leaves the starting count unchanged.
+s02-P32-6,Yes. Double both counts to get 24 bins and 150 spools.,75*2,150,C,Doubles only the spools correctly.
+s02-P32-7,Six ropes hold 41 beads.,45-4,41,B,Subtracts four from each count.
+s02-P32-8,It is right because both counts were divided.,,,C,Accepts two different divisors.
+s02-P33-1,"Starts with (5,2).",,,E,Reverses pattern order.
+s02-P33-2,104 square units.,13*8,104,x,Uses the full parallelogram.
+s02-K33-1,"Marks (10,4).",,,E,Reverses the two distances.
+s02-K33-2,The second wins because its difference is 8 instead of 7.,11-3|9-2,8|7,J,Compares differences without matching one quantity.
+s02-P33-3,Uses fourteen across and six up.,,,E,Reverses coordinates.
+s02-P33-4,Spaces all three points one batch apart.,,,D,Uses equal single steps for skipped rows.
+s02-P33-5,Uses 9 over 4.,,,C,Changes just one count.
+s02-P33-6,Yes. Both counts went up by 3 from 9 and 12.,9+3|12+3,12|15,B,Adds equally to both counts.
+s02-P34-1,"Writes (6,11).",,,E,Starts vertically.
+s02-P34-2,170 square units.,17*10,170,x,Uses the leaning side.
+s02-K34-1,There must be 35 pins.,5*7,35,I,Treats a guess as known.
+s02-P34-3,Eight bins use 11 labels.,,,C,Leaves the label count unchanged.
+s02-P34-4,Eight bins still take 10 labels.,,,C,Scales only bins.
+s02-P34-5,Only the bin count needs an arrow.,,,C,Omits the second scaling step.
+s02-P35-1,"Writes (13,7).",,,E,Starts with the vertical distance.
+s02-P35-2,136 square units.,17*8,136,x,Uses both copies.
+s02-K35-1,One block holds 10 pins.,30//3,10,F,Shares thirty among plain blocks alone.
+s02-P35-3,Two blocks of 6 and one of 9 give 21.,6+6+9,21,G,Assigns unequal counts to equal lengths.
+s02-P35-4,14 marks and 11 dots.,7*2,14,C,Doubles the marks only.
+s02-P35-5,The striped share is 3/8.,,,F,Counts the plain blocks as the whole.
+s02-P35-6,Stretch just the striped blocks.,,,G,Changes the values of equal parts.
+s02-P36-1,Some hold 4 and some hold 5.,,,G,Changes the value of an equal block.
+s02-P36-2,23 square units.,19+4,23,x,Adds the sides.
+s02-K36-1,14 striped and 7 plain make 21 ties.,14+7,21,C,Keeps the plain count fixed.
+s02-P36-3,4 striped and 7 plain make 11.,4+7,11,C,Leaves the plain count fixed.
+s02-P36-4,They tie because both differences are 7.,11-4,7,J,Compares differences instead of matching the blue amounts.
+s02-P36-5,"Plots (4,11) for the first row.",,,E,Reverses the distances.
+s02-P36-6,Seven plain blocks make the whole.,,,F,Omits the striped blocks.
+s02-P37-1,22:8.,11*2,22,C,Doubles the first count only.
+s02-P37-2,32 square units.,16*2,32,x,Multiplies by two instead of one half.
+s02-P38-1,13:16.,26//2,13,C,Halves the first quantity only.
+s02-P38-2,44 units.,2*(17+5),44,x,Calculates perimeter.
+s02-P39-1,Brackets only the plain blocks.,,,F,Counts one category as the whole.
+s02-P39-2,162 square units.,18*9,162,x,Uses the sloping side.
+s02-P39-3,14:2.,,,A,Reverses the names.
+s02-P39-4,The mixtures match because each difference is 3.,13-10,3,J,Uses equal differences.
+s02-P39-5,"Uses (11,6).",,,E,Swaps directions.
+s02-P39-6,The whole is 21.,3*7,21,F,Counts only the remaining three blocks.
+s02-P39-7,There are definitely 40 pins.,5*8,40,I,Reports an assumption as measured.
+s02-P39-8,Five striped with four plain gives 9 ties.,5+4,9,C,Holds plain fixed.

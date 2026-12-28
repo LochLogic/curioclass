@@ -11,7 +11,7 @@ Assign years from earliest to latest, using each once. Keep panels intact.
 
 1096 / 1099 / 1187 / 1204 / 1291
 
-A ___ The last major mainland crusader port at Acre falls.
+A ___ Mamluk forces capture the major mainland crusader port of Acre.
 
 B ___ Saladin regains Jerusalem.
 
