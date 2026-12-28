@@ -791,3 +791,4 @@ s12-P121-5,An empty pocket means the whole bin is ready.,,,E,Compare the whole b
 s12-P122-4,Both give clay to the row that already has it.,,,F,Trace how a choice avoids a repeat and reaches both rows.
 s12-P123-4,Close it faster.,,,F,Connect a choice to getting the note inside.
 s12-P123-5,"We did the steps, so it must be done.",,,E,Check the actual result against the goal.
+s12-P123-6,The napkins left under the wet cloth.,,,x,Distinguish the napkins moved aside from those left in the wet spot.
