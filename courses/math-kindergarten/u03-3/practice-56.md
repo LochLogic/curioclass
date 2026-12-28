@@ -19,7 +19,7 @@ Finish this transfer picture.
 
 Show the space still empty.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 255" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><path d="M65,85 L73,170 L132,170 L140,85 Z" /><path d="M265,55 L273,195 L437,195 L445,55 Z" /><path d="M276,150 L435,150" stroke="#555"/><rect x="485" y="35" width="120" height="170" stroke-dasharray="7 6" stroke="#777"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 255" width="100%" role="img"><g fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"><path d="M85,75 L85,170 L125,170 L125,75 Z" /><path d="M240,95 L262,195 L458,195 L480,95 Z" /><path d="M253,155 L467,155" stroke="#555"/><rect x="485" y="35" width="120" height="170" stroke-dasharray="7 6" stroke="#777"/></g></svg>
 
 </div>
 
