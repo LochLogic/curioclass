@@ -531,3 +531,49 @@ s03-P59-12,400%.,104*100//26,400,H,Reverses part and whole.
 s03-P59-13,No such amount.,,,J,Stops the comparison at 100%.
 s03-P59-14,25 square units.,9+16,25,I,Adds the lengths.
 s03-P51-8,25.,25,25,F,Copies the percentage instead of taking a quarter.
+s04-X60,Both below 1.,,,A,Assumes division always shrinks.
+s04-X61,6 tiles in the second case.,18//3,6,K,Labels a count with the object unit.
+s04-X62,x = 3 ÷ (11/8).,3*F(8;11),24/11,B,Reverses total and count.
+s04-X63,7/9.,F(7;3)*F(1;3),7/9,C,Multiplies lengths.
+s04-X64,2 1/3 groups.,2+F(1;3),7/3,D,Uses the original unit.
+s04-X65,27/32.,F(9;4)*F(3;8),27/32,C,Multiplies inputs.
+s04-X66,25/98.,F(5;14)*F(5;7),25/98,C,Multiplies lengths.
+s04-X67,27/50 liter.,F(9;10)*F(3;5),27/50,C,Scales down again.
+s04-X68,7/2 liters for the portion count.,F(7;8)*4,7/2,K,Uses an amount unit.
+s04-X69,32/135.,F(8;15)*F(4;9),32/135,C,Multiplies by the given factor.
+s04-X70,4.,F(4;5)*F(10;2),4,F,Adds whole to numerator twice.
+s04-X70,11/24.,F(5;12)*F(11;10),11/24,E,Inverts the dividend.
+s04-X72,23/36 unit.,F(23;30)*F(5;6),23/36,C,Multiplies to find width.
+s04-X72,69/125 steps for width 23/25.,F(23;25)*F(3;5),69/125,C,Multiplies to count steps.
+s04-X73,175/486 units.,F(35;54)*F(5;9),175/486,C,Multiplies to recover side.
+s04-X74,Height 2/5 unit.,F(7;10)*F(4;7),2/5,G,Skips doubling.
+s04-X74,24/10 cubic units.,24*F(1;10),12/5,H,Uses edge as cube volume.
+s04-X75,13/4 units.,F(39;16)*F(4;3),13/4,J,Divides by one edge.
+s04-X76a,13/3 pounds.,F(13;15)*5,13/3,C,Multiplies by count.
+s04-X76,19/6 liters for the count.,F(19;20)*F(10;3),19/6,K,Uses the amount unit.
+s04-X79,320/243 units.,F(40;27)*F(8;9),320/243,C,Multiplies directly.
+s04-X79,40/3 cubic units.,40*F(1;3),40/3,H,Uses length for cube volume.
+s04-M1,15/8 meters.,F(3;8)*5,15/8,C,Multiplies by five.
+s04-M2a,1 1/9 servings.,1+F(1;9),10/9,D,Uses the remaining cup fraction as a serving fraction.
+s04-M2b,14/27.,F(7;9)*F(2;3),14/27,C,Multiplies directly.
+s04-M2c,(7/9) × count = 2/3.,,,B,Exchanges total and group size.
+s04-M3a,1/2 kilometer.,F(5;8)*F(4;5),1/2,C,Multiplies by the completed fraction.
+s04-M3b,Full length equals (4/5) × (5/8).,F(4;5)*F(5;8),1/2,C,Treats the part as the whole.
+s04-P1a,About 35 because partial boxes count.,,,L,Explicitly accepts partial boxes.
+s04-P1b,3/10 for the first axis.,F(3;4)*F(2;5),3/10,B,Reverses dimensions.
+s04-P1c,35 whole boxes from multiplying fractional counts.,,,L,Counts partial boxes.
+s04-P1d,Pool the gaps to fit more boxes.,,,L,Ignores row limits.
+s04-P2a,35/8 cubic meters.,F(5;2)*F(7;4),35/8,I,Stops at base area.
+s04-P2b,3/8 cubic meter.,F(3;4)*F(1;2),3/8,I,Omits height.
+s04-P2c,Zero by counting fractional boxes despite a plan of 27.,F(105;16)-35*F(3;16),0,L,Replaces actual count with volume ratio.
+s04-P2d,35 whole boxes from multiplying fractional counts.,,,L,Counts partial boxes.
+s04-S1,14/5 liters.,F(7;10)*4,14/5,C,Multiplies by count.
+s04-S2a,How many 5/8-cup servings in 11/12 cup?,,,B,Reverses amounts.
+s04-S2b,15/22 cups for a serving count.,F(5;8)*F(12;11),15/22,K,Labels count with amount.
+s04-S2c,55/96 servings.,F(5;8)*F(11;12),55/96,C,Multiplies inputs.
+s04-S3,91/162 kilometer.,F(13;18)*F(7;9),91/162,C,Multiplies dimensions of different kinds.
+s04-S4a1,1/3 cube along the first edge.,F(1;4)*F(4;3),1/3,B,Divides cube edge by prism length.
+s04-S4a2,105/4 cubic units.,105*F(1;4),105/4,H,Uses edge as volume.
+s04-S4a3,15/16 cubic unit.,F(3;4)*F(5;4),15/16,I,Stops at base area.
+s04-S4b,3/4 unit.,F(9;16)*F(4;3),3/4,J,Uses first edge only.
+s04-S4b,9/20 unit.,F(9;16)*F(4;5),9/20,J,Uses second edge only.
