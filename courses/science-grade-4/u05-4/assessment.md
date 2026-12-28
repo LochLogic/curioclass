@@ -75,7 +75,7 @@ Goal: less harm to people and buildings. The trials are matched.
 </div>
 </div>
 
-Monitoring covers the whole volcano. Notices use only the loudspeaker (dotted ring).
+Monitoring covers the whole volcano. Notices: loudspeaker only, heard inside the dotted ring.
 The tsunami alert reaches the waterfront. Thick line: the only inland route.
 River: solid lines, small flow; dashed lines, larger flow.
 
