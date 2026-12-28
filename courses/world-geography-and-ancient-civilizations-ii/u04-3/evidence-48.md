@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 4.3
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.
+teacher_note: Print the question once on the front of the numbered half slip and Twin grids on the reverse. Answer on the reverse only. Leave a margin for the explanation. Fold before distribution.
 ---
 # Twin grids
 
