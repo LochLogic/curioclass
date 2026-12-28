@@ -1099,3 +1099,4 @@ from_day,to_day,what,where,minutes,error,note
 72,73,marked week and plan copy,Warm-up,5,,Fix ticked decision or target and keep edit.
 73,74,two-card copy,Warm-up,5,,Repair the ticked link against both cards.
 80,81,s05-X11,Warm-up,1,,Return the two-minute recheck separately before readiness repair. Point to the requested action.
+80,81,s05-P80-1,Warm-up,,,Return the written task with the cue slip. Match each requested action to the evidence in the same one-minute repair.
