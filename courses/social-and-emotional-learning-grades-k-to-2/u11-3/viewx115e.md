@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 11.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Keep covered until called. Read aloud. Dot teaches Vic to fold a fan. Vic teaches Dot to balance it on a fingertip. Tell what each can do now thanks to the other.
+teacher_note: Keep covered until called. Read aloud. Dot shows how to fold a fan. Vic shows how to balance it on a fingertip. Tell what each can do now thanks to the other.
 ---
 # Story X115e
 
