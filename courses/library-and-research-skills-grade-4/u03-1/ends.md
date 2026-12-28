@@ -31,7 +31,7 @@ Show your opening privately. Whisper your next question to the adult first. Wait
 
 5. Say back the idea your partner just gave you.
 
-6. Ask a follow-up about something in your partner's answer.
+6. Ask an open follow-up about something in your partner's answer.
 
 7. In your interview record, write your speaker's role and their first answer.
 

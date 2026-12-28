@@ -11,7 +11,7 @@ Number ____
 
 Invented practice.
 
-Which return cart fills first? Explain a plan that could settle this.
+How could you fairly compare which return cart fills first? Explain how to start and decide when each is full.
 
 ______________________________________
 

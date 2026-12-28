@@ -9,7 +9,7 @@ credit: Curio Class
 
 Number ____
 
-1. Explain how your group's plan answered your question. Include the question, what your group gathered and how it counted the results.
+1. Explain how your group's plan answered your question. Include the question, what your group gathered and how it counted the results. Tell the steps in the order your group took them.
 
 ______________________________________
 

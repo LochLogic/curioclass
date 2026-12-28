@@ -11,7 +11,7 @@ Number ____
 
 Invented practice.
 
-A classmate says, ‘I’d put our model town low so everyone can see the roofs.’ What would you ask next about that idea?
+Classmate: I'd put our model town low so everyone can see the roofs. What open question would you ask next about that idea?
 
 ______________________________________
 

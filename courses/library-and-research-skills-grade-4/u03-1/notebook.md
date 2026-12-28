@@ -23,7 +23,7 @@ Record the last new answer with credit by role.
 
 ______________________________________
 
-Speaker check ____
+Speaker check ____ Corrected detail if needed __________________
 
 **Day 19**
 

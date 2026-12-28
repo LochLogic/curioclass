@@ -7,6 +7,8 @@ credit: Curio Class
 ---
 # One class record
 
+Question ______________________________________
+
 Condition ____ Time ____ Spots ____ ____ ____
 
 Use a mark for present and zero for absent. Leave a missed look blank.
@@ -18,6 +20,8 @@ Use a mark for present and zero for absent. Leave a missed look blank.
 | ____ | ____ | ____ | ____ | ______ |
 | ____ | ____ | ____ | ____ | ______ |
 | ____ | ____ | ____ | ____ | ______ |
+
+On the home copy, record all five picture dates. Return it with pictures on day 19.
 
 For ballots use separate piles.
 

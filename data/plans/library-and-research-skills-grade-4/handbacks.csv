@@ -105,7 +105,7 @@ from_day,to_day,what,where,minutes,error,note
 20,21,s03-E5,repair,0,C,"One packet, first missed step only. Match the meaning to the speaker."
 20,21,s03-E6,repair,0,D,"One packet, first missed step only. Link the question to a reply detail."
 20,21,s03-E7,repair,0,E,"One packet, first missed step only. Remove names and credit the role."
-21,22,s03-X21a,Warm-up,1,A,One assigned retry. Trace the claim to the evidence.
+21,22,s03-X21a,Warm-up,2,A,One assigned retry shares two minutes with returned practice. Coach repeat misses for five minutes during independent work.
 21,22,s03-X21b,Warm-up,0,A,One assigned retry. Trace the claim to the evidence.
 21,22,s03-X21c,Warm-up,0,A,One assigned retry. Trace the claim to the evidence.
 21,22,s03-X21d,Warm-up,0,B,One assigned retry. Test whether yes alone would do.
@@ -114,3 +114,7 @@ from_day,to_day,what,where,minutes,error,note
 21,22,s03-X21g,Warm-up,0,E,One assigned retry. Remove names and credit the role.
 21,22,s03-X21h,Warm-up,0,F,One assigned retry. Wait for the entire answer.
 21,22,s03-P21-1,Warm-up,0,,Check in class as students respond. Return practice with the assigned retry in the same folder. Use one cue on the first missed step during that return.
+16,17,s03-P16-3 s03-P16-4,own,0,,Check in class and return with the other practice in the same folder and time.
+19,20,s03-P19-4,Set-up,0,,Check in class and return with the other practice in the same folder and time.
+21,22,s03-P21-2,Warm-up,0,,Check in class and return with the other practice in the same folder and time.
+16,17,s03-P16-5,own,0,,Discuss during the sketch model. Return with the other practice.

@@ -11,7 +11,7 @@ Number ____
 
 Invented practice.
 
-A classmate says, ‘I’d put our model town low so everyone can see the roofs.’ Save that idea with credit by role.
+A builder made the model town. A classmate suggested where to put it. “Down low so everyone can see the roofs.” Credit the speaker by role. Save the suggestion and reason in your words.
 
 ______________________________________
 
