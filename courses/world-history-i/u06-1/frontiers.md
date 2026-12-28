@@ -23,6 +23,10 @@ Maker and evidence __________   Missing evidence __________
 
 Question about permission __________
 
-Try two headings. Make one more cautious. What might the word Reconquista hide about changing frontiers if it makes the outcome sound certain?
+Try two headings. Make one more cautious.
 
 First __________   Second __________
+
+**Later frontiers.** Over centuries Christian rulers took land from Muslim rulers in Iberia. In 1085 Alfonso VI took Toledo (Metropolitan Museum of Art chronology). García-Contreras and colleagues also trace rivalries between rulers of the same faith. Reconquista means reconquest.
+
+What might the heading “Reconquista” hide by suggesting one inevitable outcome? Use a change in who ruled a place and explain your reasoning.

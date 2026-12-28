@@ -40,5 +40,5 @@ Before returning work, mark has it, nearly or not yet and record every error let
 | E77 | MA.WHI.T3.8 | ___ | ___ |
 | E78 | D2.His.4.9-12 | ___ | ___ |
 | E79 | MA.WHI.T3.8 | ___ | ___ |
-| P80 argument | MA.WHI.T3.8 | ___ | ___ |
+| P80 completed argument, all six criteria | MA.WHI.T3.8 | ___ | ___ |
 | E80 | D2.His.4.9-12 | ___ | ___ |
