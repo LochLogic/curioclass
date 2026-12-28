@@ -36,6 +36,6 @@ Place each action in context. Use vote or testimony, party outreach, group resea
 | Hearing | ___ | ___ | ___ | ___ |
 | Forum | ___ | ___ | ___ | ___ |
 
-Why respect voter choice, name sponsors, check figures and correct errors even without penalties? ______
+[[s04-P57-11]] Write four short reasons in your notebook.
 
 Challenge one label with words from a rule. ______
