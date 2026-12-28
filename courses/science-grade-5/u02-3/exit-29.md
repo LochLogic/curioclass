@@ -13,7 +13,7 @@ Name: ____________________
 
 **s02-X29**
 
-Invented for practice. A model shows dead pondweed and snail waste. No routes continue beyond those boxes. Add decomposers and routes returning matter to the environment for reuse.
+Invented for practice. A model shows dead pondweed and snail waste. No routes continue beyond those boxes. Add decomposers and routes returning matter to the environment for reuse. Include gas and water exchanges.
 
 ```text
 [dead pondweed]       [snail waste]

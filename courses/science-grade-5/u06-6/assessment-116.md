@@ -32,7 +32,7 @@ My observed failure or supported limit: ___________________________
 
 ## s06-Q2b
 
-Use a revised system drawing to compare both catchers and justify a failure-based improvement. Include every goal, limit and a retest prediction.
+Compare both catchers with every goal and limit, using all trials. Then draw a revised system for one catcher. Explain how the change answers a failure in your records. Predict what a retest would show.
 
 ________________________________________________________________
 

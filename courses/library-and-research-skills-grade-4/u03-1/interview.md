@@ -13,6 +13,14 @@ Invented practice. Match the three jobs you hear to their work.
 
 Map ____ Wet marks ____ Total ____
 
+What would be unknown without the wet marks?
+
+______________________________________
+
+Add a new idea for helping listeners.
+
+______________________________________
+
 Rewrite each question to invite an idea. Star three for the interview.
 
 Should I change voices?

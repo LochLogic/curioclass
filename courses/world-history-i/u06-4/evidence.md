@@ -7,13 +7,11 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # S1
 
-Barker, Kloss, Schiel, Trigger and Equiano.
-
-Roman 400s, captivity and birth. Medieval Black Sea raids. Late 1200s, traders forced people from Ethiopia to Yemen. Mediterranean 1400s, forced household service, sometimes inherited through mothers, possible manumission. Siena 1460, Giorgio, kidnapped as a child, petitions for freedom. Mexica 1400s, household debt bondage, generally not inherited, possible redemption. Equiano recalls capture and sale, 1700s.
+Barker, Kloss, John of Sultaniya. Roman 400s, captivity and birth. Black Sea raids and sales, 1404. Late 1200s, traders forced people from Ethiopia to Yemen. Mediterranean 1400s, sometimes inherited maternally, manumission possible. Siena 1460. Giorgio petitions for freedom after childhood kidnapping and forced household service. Mexica 1400s, household debt bondage, freeborn children (Smith), possible redemption (Trigger). Nahua authors, Florentine Codex, 1500s. Wealthy merchant holds people enslaved. Equiano recalls capture and sale, 1700s.
 
 ## S2
 
-Genetic study. Central Asian plague burials, 1338 and 1339. Black Sea shipping, 1347 to 1351. Severe losses throughout. Europe estimated a third or more. Slavin and Borsch and Sabraa report London 1361 and Cairo 1430 and 1460.
+Genetic study. Central Asian plague burials, 1338 and 1339. Black Sea shipping, 1347 to 1351. Severe losses throughout. Europe estimated a third or more. Earn’s team reports London 1361. Borsch and Sabraa report Cairo 1430 and 1460.
 
 ## S3
 
@@ -25,4 +23,4 @@ Equiano, formerly enslaved, writing during slavery debates in 1789. He recalls m
 
 ## S5 labor
 
-English statute, 1351. Lawmakers report deaths, scarce labor and higher wage demands. They order earlier rates for specified service.
+English statute, 1351. Lawmakers report deaths, scarce labor and higher wage demands, ordering earlier rates for specified service.
