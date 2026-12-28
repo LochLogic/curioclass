@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Adult cuts. Present ordered lines and lift just one part. Hold the spare phrases separately.
+teacher_note: Adult cuts 30 individual sets. Give each child an ordered opening and both loose endings. Present ordered lines and lift just one part. Hold the spare phrases separately.
 ---
 # Lift one part
 
