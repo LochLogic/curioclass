@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+One of a batch of nodes changed together. The batch mended serious faults from the two sample reads and a course search: answers no longer sit in a stem, picture, board, sheet or words just said; materials counts, minutes, safety lines and held papers agree across plan, day and rows. No goal, standard or point changed.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:science-grade-4:3.3": {"docs/courses/science-grade-4/u03-3.md": "056653998cbb2226", "courses/science-grade-4/u03-3/assembly-check.md": "65b84e21ac3fa0af", "courses/science-grade-4/u03-3/boundary-diagnostic.md": "d67f693f7343f47e", "courses/science-grade-4/u03-3/digits-account.md": "e19bab71f508a30e", "courses/science-grade-4/u03-3/exit-d048.md": "6b5f64a2cf64843b", "courses/science-grade-4/u03-3/exit-d049.md": "dab1c4308edd419f", "courses/science-grade-4/u03-3/exit-d050.md": "34efca8540cd93f6", "courses/science-grade-4/u03-3/opener.md": "15799d5351003fa9", "courses/science-grade-4/u03-3/peer-response.md": "33a2f055b3b03f80", "courses/science-grade-4/u03-3/proposals.md": "7660a14e0699621d", "courses/science-grade-4/u03-3/record.md": "d2b6f031032a7b40", "courses/science-grade-4/u03-3/research-fallback.md": "511ff07aba63eab5", "courses/science-grade-4/u03-3/source-notes.md": "b7811bf3b359ed92", "courses/science-grade-4/u03-3/teacher-key.md": "2ec0664519bae1cf", "courses/science-grade-4/u03-3/three-cell-strips-d050.md": "53c1e0967479b400", "courses/science-grade-4/u03-3/three-cell-strips.md": "d00972f3a68eef95"}} -->
