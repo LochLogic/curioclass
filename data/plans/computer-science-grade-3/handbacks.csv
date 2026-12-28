@@ -102,3 +102,8 @@ from_day,to_day,what,where,minutes,error,note
 31,32,s05-E2,repair,0,D,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.
 31,32,s05-E2,repair,0,G,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.
 31,32,s05-E3,repair,1,E,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.
+28,29,s05-P28-6 s05-P28-7 s05-P28-8,Warm-up,0,,Return practice marks in the same coded folder and minute as the slip. Spoken follow-ups get immediate feedback.
+29,30,s05-P29-5 s05-P29-6 s05-P29-7 s05-P29-8 s05-P29-9,Warm-up,0,,Return practice marks in the same coded folder and minute as the slip. Spoken follow-ups get immediate feedback.
+30,31,s05-P30-4 s05-P30-5 s05-P30-6 s05-P30-7 s05-P30-8 s05-P30-9 s05-P30-10,Set-up,0,,Return practice marks in the same coded folder and minute as the slip. Spoken follow-ups get immediate feedback.
+32,32,s05-P1 s05-P2 s05-P3,Exit ticket,0,,"After marking, return assigned responses and repairs in final school folders before dismissal for the year."
+32,32,s05-P32-1 s05-P32-2 s05-P32-3 s05-P32-7 s05-P32-8 s05-P32-9 s05-P32-10,Exit ticket,0,,"After marking, return assigned responses and repairs in final school folders before dismissal for the year."
