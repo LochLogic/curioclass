@@ -21,13 +21,13 @@ Before either partner answers a shared question, save private symbols or exact w
 
 ## Short calendars
 
-In 20 minutes drop Another try and follow the day’s clock. Give three-minute openings 30 seconds for return, 90 for contrast and 60 for simultaneous retries. Protect two private completion minutes. Give delayed cues first in the solo group.
+For 20 minutes drop Another try. Follow the day’s short clock, including any exceptions below. For openings of 1, 2, 2½ or 3 minutes allow 20/20/20, 30/45/45, 30/90/30 or 30/90/60 seconds respectively for return and review, contrast and simultaneous retry. Protect two private completion minutes before feedback. On 333 use partner minute four for delayed review and retry. Give delayed feedback first in the group.
 
-For boards use 45 seconds to model, echo and show, 90 to scan, 15 to correct and 30 to recheck. Above a third retry together and sample ten. For short relays give a fact and ask. Everyone shows an answer together in 15 seconds. One child per trio relays a partner’s answer to the third in 45 seconds. Rotate daily. Keep the other minute for second tries. Hear one speaker except during visits.
+Model, echo and show in 45 seconds. Scan all in 90, correct in 15 and recheck ten in 30. Above a third retry together. On teaching days keep at least five minutes each for Partners and On your own. Use regular Partners unless the day specifies a change. During retries partners exchange simultaneous signals and check each match. Allow 45 seconds per voice. Ask by pointing during the telling and relay the answer to a third listener. Rotate daily.
 
-Follow the teacher roster for five, six, six, ten and three visits on days 335 through 339 respectively.
+Refer 322 to the lead for extra time. Follow the roster for 335 through 339. Book 12 and 14 minutes separately after 335 and 336. Protect four minutes alone after repair on 339.
 
-On 323 to 325, 329 to 331 and 333 to 334 hear four nearby children in four 45-second turns. Use minute 4 for paired work and 5 for retries or review. Hear two more in Another try. If skipped, record four and prioritize the other two next time. Short periods keep one observation.
+In regular periods on 323 to 325, 329 to 331 and 333 to 334 hear four nearby children in four 45-second turns. Use minute 4 for paired work and 5 for retries or review. Hear two more in Another try. If skipped, record four and prioritize the other two next time. In short periods hear one during practice and carry other names forward.
 
 ## If the first repair misses
 
@@ -68,8 +68,8 @@ See the roster for makeups and both repair cases. Attend all needed rounds. Chec
 
 For a shortened year keep the first ten minutes of 327 for the 326 cards and a separate easel result. Bring coats, chunks, cart, joins, solo strips and covered drying rack views. Return cues. Use 30 seconds to toggle one coat and several and retry with hooks, then 30 to trace ownership and retry with two schools. In minutes two through four give the three-minute board check. Contrast *also*, *another* and *for example* by gesture. Echo the example. Everyone lifts the specific case. Scan all, model again if needed and recheck before release.
 
-In minute five give the two parallel day 325 retries, added scarf fact then hook claim, 30 seconds each. In minute six give the unjoined hook line. Everyone chooses a join before hearing the model. Relay the choice to a third listener for 45 seconds. In minutes seven through ten use the fresh easel view. Give 15 seconds for directions, 30 for a private mark of detail and link, two 45-second tellings, 90 seconds to scan and 15 to gather.
+In minute five have partners check each other’s two parallel day 325 retries, added scarf fact then hook claim, 30 seconds each. In minute six give the unjoined hook line. Everyone chooses a join before hearing the model. Relay the choice to a third listener for 45 seconds. In minutes seven through ten use the fresh easel view. Give 15 seconds for directions, 30 for a private mark of detail and link, two 45-second tellings, 90 seconds to scan and 15 to gather.
 
-Use the short 327 clock for the remaining 20 minutes with these changes. In the opening model and retry a link between two fresh cart parts for one minute. Then spend one minute covering used parts and supplying two different cart facts. Give each contrast and simultaneous response 30 seconds. Keep the third minute for the parallel two-cart verb and ownership retries. Keep the full halfway model and boards. In Partners follow the shop relay with a minute of complete display moves. All work alone for three minutes linking cart facts, sketching the addition and reversing the order, then two sketching the fresh moves and question symbol. Keep the six-minute mail exit.
+Use the short 327 clock including the link repair, halfway check, paired retries and mail exit. In On your own link cart facts, sketch the addition and reverse the order for three minutes. For repeats use those minutes to cover each used part and give two different facts twice with changed parts. Allow 30 seconds to model, 60 to retry and 90 to check. All sketch fresh moves and the question symbol for two minutes.
 
-If both calendars apply, refer the fold to the lead before scheduling. Two board checks take six minutes, the two exits take ten and the two independent products take five. Even these alone exceed 20 minutes. Keep both sets of evidence and request a 30-minute block or a separate period.
+If both calendars apply, request separate periods or a 30-minute block. Boards, exits and solo work alone require 21 minutes.
