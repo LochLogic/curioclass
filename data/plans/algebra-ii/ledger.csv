@@ -1199,3 +1199,349 @@ algebra-ii,u05-3,,term,horizontal compression,review of algebra-ii u05-2 [horizo
 algebra-ii,u05-3,,term,vertical stretch,review of algebra-ii u05-2 [vertical stretch]. planned only. Reconstruct on a fresh case before the independent record.,planned,no
 algebra-ii,u05-3,,term,vertical compression,review of algebra-ii u05-2 [vertical compression]. planned only. Reconstruct on a fresh case before the independent record.,planned,no
 algebra-ii,u05-3,,model,Signed ratios at matching coordinates,review of algebra-ii u05-2 [Signed ratios at matching coordinates]. planned only. Reconstruct on a fresh case before the independent record.,planned,
+algebra-ii,u06-1,,term,reference angle,review of geometry u04-1 [reference angle]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,reference angle,"review of geometry u04-1 [reference angle]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,opposite,review of geometry u04-1 [opposite]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,opposite,"review of geometry u04-1 [opposite]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,adjacent,review of geometry u04-1 [adjacent]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,adjacent,"review of geometry u04-1 [adjacent]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,hypotenuse,review of geometry u04-1 [hypotenuse]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,hypotenuse,"review of geometry u04-1 [hypotenuse]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,trigonometric ratio,review of geometry u04-1 [trigonometric ratio]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,trigonometric ratio,"review of geometry u04-1 [trigonometric ratio]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,sine,review of geometry u04-1 [sine]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,sine,"review of geometry u04-1 [sine]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,cosine,review of geometry u04-1 [cosine]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,cosine,"review of geometry u04-1 [cosine]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,tangent,review of geometry u04-1 [tangent]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,tangent,"review of geometry u04-1 [tangent]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,right triangle,review of geometry u04-1 [right triangle]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,right triangle,"review of geometry u04-1 [right triangle]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,leg,review of geometry u04-1 [leg]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,leg,"review of geometry u04-1 [leg]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,Pythagorean theorem,review of geometry u04-1 [Pythagorean theorem]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,Pythagorean theorem,"review of geometry u04-1 [Pythagorean theorem]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,acute angle,review of geometry u04-1 [acute angle]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-1,,term,measurement error,review of geometry u04-1 [measurement error]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-1,,term,similar triangles,review of geometry u04-1 [similar triangles]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-1,,routine,mark the reference angle before naming the legs,review of geometry u04-1 [mark the reference angle before naming the legs]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,routine,mark the reference angle before naming the legs,"review of geometry u04-1 [mark the reference angle before naming the legs]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-1,,term,circle equation,review of geometry u06-2 [circle equation]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-1,,model,center-to-point right triangle,review of geometry u06-2 [center-to-point right triangle]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,model,center-to-point right triangle,"review of geometry u06-2 [center-to-point right triangle]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-1,,term,arc length,review of geometry u07-3 [arc length]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-1,,term,central angle,review of geometry u07-3 [central angle]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-1,,term,circumference,review of geometry u07-3 [circumference]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-1,,term,dilation,review of geometry u07-3 [dilation]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-1,,term,unit circle,review of geometry u07-3 [unit circle]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,unit circle,"review of geometry u07-3 [unit circle]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,unit circle,review of geometry u07-3 [unit circle]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,unit circle,review of geometry u07-3 [unit circle]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,radian,review of geometry u07-3 [radian]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,radian,"review of geometry u07-3 [radian]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,radian,review of geometry u07-3 [radian]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,radian,review of geometry u07-3 [radian]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,radius,review of geometry u07-3 [radius]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,radius,"review of geometry u07-3 [radius]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,radius,review of geometry u07-3 [radius]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,radius,review of geometry u07-3 [radius]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,model,unit-circle,review of geometry u07-3 [unit-circle]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,model,unit-circle,"review of geometry u07-3 [unit-circle]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,model,unit-circle,review of geometry u07-3 [unit-circle]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-4,,model,unit-circle,review of geometry u07-3 [unit-circle]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-1,,model,folded disk with equal sector shares,review of geometry u07-3 [folded disk with equal sector shares]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-1,,routine,turn and trace,review of geometry u01-2 [turn and trace]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,routine,turn and trace,"review of geometry u01-2 [turn and trace]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,term,tangent,review of geometry u04-1 [tangent]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-1,,term,clockwise,review of math-grade-8 u02-1 [clockwise]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,clockwise,"review of math-grade-8 u02-1 [clockwise]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,counterclockwise,review of math-grade-8 u02-1 [counterclockwise]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,counterclockwise,"review of math-grade-8 u02-1 [counterclockwise]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,quadrant,review of math-grade-8 u08-3 [quadrant]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,quadrant,"review of math-grade-8 u08-3 [quadrant]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,reference level,review of math-grade-6 u07-2 [reference level]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,reference level,review of math-grade-6 u07-2 [reference level]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,population,review of algebra-i u01-1 [population]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,random sample,review of algebra-i u01-1 [random sample]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,sample,review of algebra-i u01-1 [sample]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,dot plot,review of algebra-i u01-1 [dot plot]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,histogram,review of algebra-i u01-1 [histogram]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,mean,review of algebra-i u01-1 [mean]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,median,review of algebra-i u01-1 [median]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,interquartile range,review of algebra-i u01-1 [interquartile range]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,model,histogram,review of algebra-i u01-1 [histogram]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-4,,term,standard deviation,review of algebra-i u01-3 [standard deviation]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,outlier,review of algebra-i u01-4 [outlier]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,association,review of algebra-i u03-1 [association]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,causation,review of algebra-i u03-4 [causation]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,routine,Partner turns,review of algebra-ii u01-2 [Partner turns]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,routine,Partner turns,"review of algebra-ii u01-2 [Partner turns]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,routine,Partner turns,review of algebra-ii u01-2 [Partner turns]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-4,,routine,Partner turns,review of algebra-ii u01-2 [Partner turns]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-1,,routine,Private correction and fresh retry,review of algebra-ii u01-3 [Private correction and fresh retry]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,routine,Private correction and fresh retry,"review of algebra-ii u01-3 [Private correction and fresh retry]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,routine,Private correction and fresh retry,review of algebra-ii u01-3 [Private correction and fresh retry]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-4,,routine,Private correction and fresh retry,review of algebra-ii u01-3 [Private correction and fresh retry]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-4,,routine,Write the prediction before receiving the count,review of algebra-ii u01-3 [Write the prediction before receiving the count]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-1,,term,polynomial,review of algebra-ii u02-1 [polynomial]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,polynomial,"review of algebra-ii u02-1 [polynomial]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,polynomial,review of algebra-ii u02-1 [polynomial]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,polynomial,review of algebra-ii u02-1 [polynomial]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,maximum,review of algebra-ii u02-2 [maximum]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,maximum,"review of algebra-ii u02-2 [maximum]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,maximum,review of algebra-ii u02-2 [maximum]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,maximum,review of algebra-ii u02-2 [maximum]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,minimum,review of algebra-ii u02-2 [minimum]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,minimum,"review of algebra-ii u02-2 [minimum]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,minimum,review of algebra-ii u02-2 [minimum]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,minimum,review of algebra-ii u02-2 [minimum]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,zero,review of algebra-ii u02-2 [zero]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,zero,"review of algebra-ii u02-2 [zero]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,zero,review of algebra-ii u02-2 [zero]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,zero,review of algebra-ii u02-2 [zero]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,factor,review of algebra-ii u02-2 [factor]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,factor,"review of algebra-ii u02-2 [factor]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,factor,review of algebra-ii u02-2 [factor]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,factor,review of algebra-ii u02-2 [factor]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,end behavior,review of algebra-ii u02-2 [end behavior]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,end behavior,"review of algebra-ii u02-2 [end behavior]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,end behavior,review of algebra-ii u02-2 [end behavior]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,end behavior,review of algebra-ii u02-2 [end behavior]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,scale,review of algebra-ii u02-2 [scale]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,scale,"review of algebra-ii u02-2 [scale]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,scale,review of algebra-ii u02-2 [scale]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,scale,review of algebra-ii u02-2 [scale]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-2,,term,interval,"review of algebra-ii u02-2 [interval]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,interval,review of algebra-ii u02-2 [interval]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,interval,review of algebra-ii u02-2 [interval]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-2,,term,horizontal intercept,"review of algebra-ii u02-2 [horizontal intercept]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,horizontal intercept,review of algebra-ii u02-2 [horizontal intercept]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,horizontal intercept,review of algebra-ii u02-2 [horizontal intercept]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-2,,term,vertical intercept,"review of algebra-ii u02-2 [vertical intercept]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,vertical intercept,review of algebra-ii u02-2 [vertical intercept]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,vertical intercept,review of algebra-ii u02-2 [vertical intercept]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,quotient,review of algebra-ii u02-3 [quotient]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,quotient,"review of algebra-ii u02-3 [quotient]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,quotient,review of algebra-ii u02-3 [quotient]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-1,,term,remainder,review of algebra-ii u02-3 [remainder]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,remainder,"review of algebra-ii u02-3 [remainder]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,remainder,review of algebra-ii u02-3 [remainder]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-1,,term,polynomial division,review of algebra-ii u02-3 [polynomial division]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,polynomial division,"review of algebra-ii u02-3 [polynomial division]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,polynomial division,review of algebra-ii u02-3 [polynomial division]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-1,,term,rational function,review of algebra-ii u02-4 [rational function]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,rational function,"review of algebra-ii u02-4 [rational function]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,rational function,review of algebra-ii u02-4 [rational function]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-2,,term,vertical asymptote,"review of algebra-ii u02-4 [vertical asymptote]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,vertical asymptote,review of algebra-ii u02-4 [vertical asymptote]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,vertical asymptote,review of algebra-ii u02-4 [vertical asymptote]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-2,,term,excluded input,"review of algebra-ii u02-4 [excluded input]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,excluded input,review of algebra-ii u02-4 [excluded input]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,excluded input,review of algebra-ii u02-4 [excluded input]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-2,,term,undefined,"review of algebra-ii u02-4 [undefined]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,undefined,review of algebra-ii u02-4 [undefined]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,undefined,review of algebra-ii u02-4 [undefined]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,routine,Recombine the remainder fraction,review of algebra-ii u02-4 [Recombine the remainder fraction]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,routine,Recombine the remainder fraction,"review of algebra-ii u02-4 [Recombine the remainder fraction]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,routine,Recombine the remainder fraction,review of algebra-ii u02-4 [Recombine the remainder fraction]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-1,,term,identity,review of algebra-ii u02-5 [identity]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,identity,"review of algebra-ii u02-5 [identity]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,identity,review of algebra-ii u02-5 [identity]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,identity,review of algebra-ii u02-5 [identity]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,finite geometric series,review of algebra-ii u02-5 [finite geometric series]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,finite geometric series,"review of algebra-ii u02-5 [finite geometric series]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-4,,term,finite geometric series,review of algebra-ii u02-5 [finite geometric series]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,routine,Shift and subtract the entire row,review of algebra-ii u02-5 [Shift and subtract the entire row]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,routine,Shift and subtract the entire row,"review of algebra-ii u02-5 [Shift and subtract the entire row]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-4,,routine,Shift and subtract the entire row,review of algebra-ii u02-5 [Shift and subtract the entire row]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-1,,term,square root,review of algebra-ii u03-1 [square root]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,square root,"review of algebra-ii u03-1 [square root]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-2,,term,radical equation,"review of algebra-ii u03-2 [radical equation]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,radical equation,review of algebra-ii u03-2 [radical equation]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-2,,routine,Check in the original equation,"review of algebra-ii u02-5 [Check in the original equation]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,routine,Check in the original equation,review of algebra-ii u02-5 [Check in the original equation]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-2,,term,complex solution,"review of algebra-ii u03-4 [complex solution]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,complex solution,review of algebra-ii u03-4 [complex solution]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-1,,term,completing the square,review of algebra-ii u03-4 [completing the square]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,completing the square,"review of algebra-ii u03-4 [completing the square]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,completing the square,review of algebra-ii u03-4 [completing the square]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,completing the square,review of algebra-ii u03-4 [completing the square]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,perfect square,review of algebra-ii u03-4 [perfect square]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,perfect square,"review of algebra-ii u03-4 [perfect square]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,perfect square,review of algebra-ii u03-4 [perfect square]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,perfect square,review of algebra-ii u03-4 [perfect square]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,monthly rate,review of algebra-ii u04-1 [monthly rate]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,monthly rate,"review of algebra-ii u04-1 [monthly rate]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,monthly rate,review of algebra-ii u04-1 [monthly rate]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-1,,routine,Label the clock before changing the factor,review of algebra-ii u04-1 [Label the clock before changing the factor]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,routine,Label the clock before changing the factor,"review of algebra-ii u04-1 [Label the clock before changing the factor]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,routine,Label the clock before changing the factor,review of algebra-ii u04-1 [Label the clock before changing the factor]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-1,,term,logarithm,review of algebra-ii u04-2 [logarithm]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,logarithm,"review of algebra-ii u04-2 [logarithm]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,logarithm,review of algebra-ii u04-2 [logarithm]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,logarithm,review of algebra-ii u04-2 [logarithm]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,exponential function,review of algebra-ii u04-4 [exponential function]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,exponential function,"review of algebra-ii u04-4 [exponential function]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,exponential function,review of algebra-ii u04-4 [exponential function]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,exponential function,review of algebra-ii u04-4 [exponential function]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-2,,term,increasing,"review of algebra-ii u04-4 [increasing]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,increasing,review of algebra-ii u04-4 [increasing]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,increasing,review of algebra-ii u04-4 [increasing]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-2,,term,decreasing,"review of algebra-ii u04-4 [decreasing]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,decreasing,review of algebra-ii u04-4 [decreasing]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,decreasing,review of algebra-ii u04-4 [decreasing]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,domain,review of algebra-ii u05-1 [domain]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,domain,"review of algebra-ii u05-1 [domain]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,domain,review of algebra-ii u05-1 [domain]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,domain,review of algebra-ii u05-1 [domain]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,ordered pair,review of algebra-ii u05-1 [ordered pair]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,ordered pair,"review of algebra-ii u05-1 [ordered pair]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,ordered pair,review of algebra-ii u05-1 [ordered pair]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,ordered pair,review of algebra-ii u05-1 [ordered pair]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,input,review of algebra-ii u05-1 [input]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,input,"review of algebra-ii u05-1 [input]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,input,review of algebra-ii u05-1 [input]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,input,review of algebra-ii u05-1 [input]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,output,review of algebra-ii u05-1 [output]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,output,"review of algebra-ii u05-1 [output]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,output,review of algebra-ii u05-1 [output]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,output,review of algebra-ii u05-1 [output]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,translation,review of algebra-ii u05-1 [translation]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,translation,"review of algebra-ii u05-1 [translation]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,translation,review of algebra-ii u05-1 [translation]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-1,,term,reflection,review of algebra-ii u05-1 [reflection]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,reflection,"review of algebra-ii u05-1 [reflection]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,reflection,review of algebra-ii u05-1 [reflection]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-2,,term,even function,"review of algebra-ii u05-1 [even function]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,even function,review of algebra-ii u05-1 [even function]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-2,,term,odd function,"review of algebra-ii u05-1 [odd function]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,odd function,review of algebra-ii u05-1 [odd function]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-2,,term,origin symmetry,"review of algebra-ii u05-1 [origin symmetry]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-3,,term,origin symmetry,review of algebra-ii u05-1 [origin symmetry]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-2,,routine,Restore the old argument,"review of algebra-ii u05-1 [Restore the old argument]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,routine,Restore the old argument,review of algebra-ii u05-1 [Restore the old argument]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-2,,routine,Test every opposite pair,"review of algebra-ii u05-1 [Test every opposite pair]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-1,,model,graph-of-function,review of algebra-ii u05-2 [graph-of-function]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,model,graph-of-function,"review of algebra-ii u05-2 [graph-of-function]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,model,graph-of-function,review of algebra-ii u05-2 [graph-of-function]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-4,,model,graph-of-function,review of algebra-ii u05-2 [graph-of-function]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-1,,model,coordinate-plane,review of algebra-ii u05-2 [coordinate-plane]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,model,coordinate-plane,"review of algebra-ii u05-2 [coordinate-plane]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,model,coordinate-plane,review of algebra-ii u05-2 [coordinate-plane]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-4,,model,coordinate-plane,review of algebra-ii u05-2 [coordinate-plane]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-1,,model,function-table,review of algebra-ii u05-2 [function-table]. planned only. Recover from the drawing or the opening calculation.,planned,
+algebra-ii,u06-2,,model,function-table,"review of algebra-ii u05-2 [function-table]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,
+algebra-ii,u06-3,,model,function-table,review of algebra-ii u05-2 [function-table]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-4,,model,function-table,review of algebra-ii u05-2 [function-table]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-3,,term,horizontal compression,review of algebra-ii u05-2 [horizontal compression]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,horizontal compression,review of algebra-ii u05-2 [horizontal compression]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,horizontal stretch,review of algebra-ii u05-2 [horizontal stretch]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,horizontal stretch,review of algebra-ii u05-2 [horizontal stretch]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,vertical stretch,review of algebra-ii u05-2 [vertical stretch]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,vertical stretch,review of algebra-ii u05-2 [vertical stretch]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,input multiplier,review of algebra-ii u05-2 [input multiplier]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,input multiplier,review of algebra-ii u05-2 [input multiplier]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,reciprocal,review of algebra-ii u05-2 [reciprocal]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,reciprocal,review of algebra-ii u05-2 [reciprocal]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,parameter,review of algebra-ii u05-3 [parameter]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,parameter,review of algebra-ii u05-3 [parameter]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,model,review of algebra-ii u05-3 [model]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,model,review of algebra-ii u05-3 [model]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,fit,review of algebra-ii u05-3 [fit]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,fit,review of algebra-ii u05-3 [fit]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,data,review of algebra-ii u05-3 [data]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,data,review of algebra-ii u05-3 [data]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,assumption,review of algebra-ii u05-3 [assumption]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,assumption,review of algebra-ii u05-3 [assumption]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,term,observation,review of algebra-ii u05-3 [observation]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,no
+algebra-ii,u06-4,,term,observation,review of algebra-ii u05-3 [observation]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-3,,routine,Record a live correspondence before explaining,review of algebra-ii u05-3 [Record a live correspondence before explaining]. planned only. Reconstruct the graph changes or the prerequisite calculation on paper.,planned,
+algebra-ii,u06-4,,term,period of a pendulum,review of algebra-ii u05-3 [period of a pendulum]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,case,E105 exact pendulum audit,review of algebra-ii u05-3 [E105 exact pendulum audit]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,
+algebra-ii,u06-4,,term,absolute value,review of algebra-ii u05-1 [absolute value]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,cube-root function,review of algebra-ii u03-2 [cube-root function]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-4,,term,quadratic function,review of algebra-ii u05-3 [quadratic function]. planned only. Use the current observations or fresh retrievals. Keep check cases separate.,planned,no
+algebra-ii,u06-1,,term,sign,review of algebra-i u06-3 [sign]. planned only. Recover from the drawing or the opening calculation.,planned,no
+algebra-ii,u06-2,,term,sign,"review of algebra-i u06-3 [sign]. planned only. Rebuild with signed legs, a table or a fresh opening case.",planned,no
+algebra-ii,u06-1,,term,standard position,Vertex at the origin and initial ray on the positive horizontal axis.,planned,yes
+algebra-ii,u06-1,,term,terminal side,The ray where the rotation ends.,planned,yes
+algebra-ii,u06-1,,term,coordinates,The signed horizontal and vertical values of the point on the circle.,planned,yes
+algebra-ii,u06-1,,term,Pythagorean identity,The two squared unit coordinates sum to one for every angle.,planned,yes
+algebra-ii,u06-1,,term,sine squared,Square the vertical coordinate.,planned,yes
+algebra-ii,u06-1,,term,cosine squared,Square the horizontal coordinate.,planned,yes
+algebra-ii,u06-1,,notation,"(cos θ, sin θ)",Day 114 orders the horizontal and vertical outputs.,planned,
+algebra-ii,u06-1,,notation,sin²θ + cos²θ,"Day 118 squares the values, keeping the angle fixed.",planned,
+algebra-ii,u06-1,,investigation,Radius lengths on a paper arc,Day 115 measures before projecting. Compare with the calculated turn.,planned,
+algebra-ii,u06-1,,investigation,Concentric wheel arcs,Day 116 tests why the scale cancels and saves the explanation.,planned,
+algebra-ii,u06-1,,routine,Measure along the rim before projecting,"Trace a positive arc, label its input, then read horizontal and vertical outputs.",planned,
+algebra-ii,u06-2,,term,periodic,The outputs repeat after a fixed positive input change across the domain.,planned,yes
+algebra-ii,u06-2,,term,period,The shortest positive input change giving the entire pattern again for these waves.,planned,yes
+algebra-ii,u06-2,,term,trigonometric function,Use a real radian input to read a coordinate or a defined quotient.,planned,yes
+algebra-ii,u06-2,,term,signed arc,Use travel from the rightmost point with direction indicated by the input sign.,planned,yes
+algebra-ii,u06-2,,notation,tan θ,The vertical coordinate divided by the nonzero horizontal coordinate.,planned,
+algebra-ii,u06-2,,model,Circle beside a radian strip,Days 122 to 124 transfer a single projection while the angle changes.,planned,
+algebra-ii,u06-2,,routine,Mark signs before taking roots,Locate the quadrant before choosing either root.,planned,
+algebra-ii,u06-2,,routine,Trace one projection at a time,Label accumulated angle on the graph and transfer the chosen coordinate.,planned,
+algebra-ii,u06-2,,investigation,Half-turn quotient comparison,Day 121 compares the returns of a pair of coordinates with the return of their quotient.,planned,
+algebra-ii,u06-3,,term,amplitude,Distance from the midline to a peak of a sinusoid.,planned,yes
+algebra-ii,u06-3,,term,midline,Horizontal level halfway between the extremes.,planned,yes
+algebra-ii,u06-3,,term,sinusoid,A shifted or scaled sine or cosine wave.,planned,yes
+algebra-ii,u06-3,,term,frequency,"Number of cycles per time unit, distinct from a data count.",planned,yes
+algebra-ii,u06-3,,term,periodic phenomenon,A change whose pattern repeats after a fixed interval.,planned,yes
+algebra-ii,u06-3,,term,angular speed,Angle swept per unit of time.,planned,yes
+algebra-ii,u06-3,,term,displacement,Signed position measured from a chosen reference.,planned,yes
+algebra-ii,u06-3,,term,equilibrium,The reference position used as zero for displacement in these motion examples.,planned,yes
+algebra-ii,u06-3,,model,Tangent branches between excluded inputs,Day 125 uses a quotient table and sketches separately on either side.,planned,
+algebra-ii,u06-3,,model,Wheel centered height trace,Day 129 measures height from center and time from a rising crossing.,planned,
+algebra-ii,u06-3,,routine,Solve for one full turn,Find the time or input distance that changes the argument by one full revolution.,planned,
+algebra-ii,u06-3,,investigation,Dated sine experiment,"Day 130 predict, request a change, observe live graphs and explain before feedback. Revise on day 131.",planned,
+algebra-ii,u06-4,,term,tolerance,Largest absolute gap allowed for this modeling decision.,planned,yes
+algebra-ii,u06-4,,investigation,Two wheel speeds,Day 131 changes turns per second while preserving the radius.,planned,
+algebra-ii,u06-4,,investigation,Invented sky brightness,Day 132 fits changing readings and checks every discrepancy.,planned,
+algebra-ii,u06-4,,routine,Test every gap before revising,Compare the absolute differences with the same tolerance and report the limit.,planned,
+algebra-ii,u06-4,,routine,Four parallel trigonometry groups,"Day 136 uses one private priority, a changed case and a recorded retry.",planned,
+algebra-ii,u06-4,,model,Daylight and harbor fits,Separate independent periodic models for two different applications on days 133 and 134.,planned,
+algebra-ii,u06-1,,case,Clock hand and two wheel laps,Day 113 links height and return time.,planned,
+algebra-ii,u06-1,,case,E113 lower rim return,Radius 61 and horizontal offset 11.,planned,
+algebra-ii,u06-1,,case,Rotated leg roles,Day 114 changes reference angle in a complete triangle.,planned,
+algebra-ii,u06-1,,case,E114 acute leg recovery,Opposite 7 and hypotenuse 11.,planned,
+algebra-ii,u06-1,,case,E115 displaced arc scale,Read from 0.4 to 1.6 and project.,planned,
+algebra-ii,u06-1,,case,E116 reversed wheel rankings,Compare 42 on 14 with 54 on 27.,planned,
+algebra-ii,u06-1,,case,Diagonal paper turns,Day 117 uses reflected eighth turns.,planned,
+algebra-ii,u06-1,,case,E117 detached triangle,Locate five sixths of pi.,planned,
+algebra-ii,u06-1,,case,Exact circle sorting,Day 118 tests complete pairs and an axis point.,planned,
+algebra-ii,u06-1,,case,E118 misleading sum,Test two sevenths with five sevenths.,planned,
+algebra-ii,u06-2,,case,Signed quadrant cards,Day 119 recovers a single blank with sign evidence.,planned,
+algebra-ii,u06-2,,case,E119 radical cosine,Quadrant III with a negative irrational horizontal coordinate.,planned,
+algebra-ii,u06-2,,case,Ferris wheel offsets,Day 120 uses radius ten with six and eight.,planned,
+algebra-ii,u06-2,,case,E120 reversed ray,Opposite direction from negative offsets 28 and 45.,planned,
+algebra-ii,u06-2,,case,E121 squared cosine peaks,Explain a shortened return.,planned,
+algebra-ii,u06-2,,case,E122 offset cosine strip,From a quarter-turn to a full turn.,planned,
+algebra-ii,u06-2,,case,Repeated coordinate strips,Day 123 extends plotted anchor readings.,planned,
+algebra-ii,u06-2,,case,E123 interior trend,Read nineteen fourths of pi.,planned,
+algebra-ii,u06-2,,case,Clockwise height extension,Day 124 uses a single reverse lap.,planned,
+algebra-ii,u06-2,,case,E124 negative overshoot,One clockwise turn plus 2.6 radians.,planned,
+algebra-ii,u06-3,,case,Near vertical quotients,Day 125 compares both sides of a denominator zero.,planned,
+algebra-ii,u06-3,,case,E125 clipped tangent,Two finite boundaries around one excluded input.,planned,
+algebra-ii,u06-3,,case,Blade height strips,Day 126 infers centers and sizes.,planned,
+algebra-ii,u06-3,,case,E126 erased scale,Amplitude 4.5 and center negative 1.5.,planned,
+algebra-ii,u06-3,,case,Fan mark shift,Day 127 tracks corresponding peaks on paired plots.,planned,
+algebra-ii,u06-3,,case,E127 beacon schedule,Delay a 14-second return by 6.5 seconds.,planned,
+algebra-ii,u06-3,,case,Whole multiplier cards,Day 128 matches waves and periods.,planned,
+algebra-ii,u06-3,,case,E128 fractional width,Use the multiplier three sevenths with a reflected wave.,planned,
+algebra-ii,u06-3,,case,Ferris wheel centered at zero,Day 129 uses 28 seconds and radius nine.,planned,
+algebra-ii,u06-3,,case,E129 pump flow,Interpret the eleven-minute period during 77 minutes.,planned,
+algebra-ii,u06-3,,case,E6 graph and equation comparison,Retain the q predictions and the supplied p graph for revision.,planned,
+algebra-ii,u06-3,,case,E130 maximum comparison,Compare a peak at six with a rule peaking at five.,planned,
+algebra-ii,u06-4,,case,Carousel start and wheel rates,Day 131 links the first direction and period to a rule.,planned,
+algebra-ii,u06-4,,case,E131 high start at half speed,Test the old return after halving the speed.,planned,
+algebra-ii,u06-4,,case,E132 failed float return,Check minute twenty against the first cycle.,planned,
+algebra-ii,u06-4,,case,E1 dated city table,Independent 2025 daylight fits with withheld May readings.,planned,
+algebra-ii,u06-4,,case,E2 harbor forecast,Invented tide series and hour thirty release.,planned,
+algebra-ii,u06-4,,case,E3 unit arc explanation,Scale the measured arc by similarity.,planned,
+algebra-ii,u06-4,,case,E4 three signed positions,"Use the decimal arc, extra turn and reversed arc.",planned,
+algebra-ii,u06-4,,case,E5 general proof and ratio cases,Include axis points and cases from all three ratios.,planned,
+algebra-ii,u06-4,,case,E6 hand panels,"Keep separate exponential, logarithm and tangent plots with shared bounded waves.",planned,
+algebra-ii,u06-4,,case,E7 motion records,"Interpret a continuing graph, separate table and new verbal sketch.",planned,
+algebra-ii,u06-4,,case,Unit 6 parallel retries,"Day 136 coordinates, models, graphs and extension.",planned,
+algebra-ii,u06-4,,case,Unit 7 readiness on day 136,"Roster draws, puzzles, bins and an outlier.",planned,
