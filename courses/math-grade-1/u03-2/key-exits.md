@@ -45,15 +45,16 @@ Shape: Name one's own route for one fact. Practice never asks a child to mark a 
 
 ## E47 (s03-X47)
 
-Stem: How many hearts? Show it with one ring around ten, then write the number.
+Stem: Ring ten hearts. Then fill the boxes: __ ten and __ ones make __.
 
-Key: One ring around exactly ten hearts, six outside; 16.
+Key: One ring around exactly ten hearts; 1 ten and 6 ones make 16.
 
-Setup: E47. Sixteen loose paper hearts, scattered with no rows or grid. A ring round ten and 16 meets; 16 with no ring is shown with help.
+Setup: E47. Sixteen loose paper hearts, scattered with no rows or grid. The two asks are read one at a time and scored together; "__ ten and __ ones make __" is printed under the picture. The ring and all three boxes meet; three right boxes with no ring is shown with help.
 
-- 7, the ring counted as one with the six (B).
+- 7 in the last box, the ring counted as one with the six (B).
+- 10 in the ten box, the ring still counted as ten ones. Write a note, no letter; it joins the B repair.
 
-Shape: Bundle a printed loose teen and name it. Bundle practice handles real pieces and paper strips; no practice prints a loose teen picture to ring, and no collection is sixteen hearts.
+Shape: Bundle a printed loose teen and name it. Bundle practice handles real pieces and paper strips; the warm-up's twelve dots sit in frames. No practice prints a loose teen picture to ring, and no collection is sixteen hearts.
 
 ## E48 (s03-X48)
 

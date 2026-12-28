@@ -20,9 +20,9 @@ Print only current-day portions of assessment-59, assessment-60, practical-actio
 
 ## Running the section
 
-Both Checks use six four-minute visits and seventeen uninterrupted minutes alone. Day 59 allows one minute for directions, two for final washing and one for collection. Within each visit observe five 45-second turns covering tare, weight, length and magnet, then reset for fifteen seconds.
+Both Checks use 24 minutes of observed turns and seventeen uninterrupted minutes alone. Day 59 allows one minute for directions, two for final washing and one for collection. Fifteen pairs take 90-second turns at two matched stations side by side, covering tare, weight, length and magnet. Another 90 seconds covers resets and retries.
 
-Day 60 gives everyone two minutes for directions and planning before visits. Check one action per child in five ten-second observations per visit. Collect records during the last two minutes of washing.
+Day 60 uses six four-minute group visits. Everyone gets two minutes for directions and planning first. Check one action per child in five ten-second observations per visit. Collect records during the last two minutes of washing.
 
 Day 61 begins with five private minutes. Scan every marked feature against the sort routine. Start with the largest group. Four five-minute repairs include two individual minutes at the end. Collect one assigned ten-minute retry per child and keep the last ten minutes for readiness.
 
@@ -30,7 +30,7 @@ Give no scientific hints during either Check. Keep completed charts covered. Eve
 
 ## Safety and fallback
 
-Teacher stages smooth checked samples and portions. Goggles, trays, two sinks, soap/towels and approved wipes ready. Earlier groups wash during later visits, one group per two-minute slot; last group washes before paper. Retry failed readings within the personal slot or mark unobserved. Never credit an invented measurement as firsthand. No heating, live conduction, cleaners, tasting or child wire handling. Ask food/mineral allergies privately; use paper when safe handling is unavailable.
+Teacher stages smooth checked samples and portions. Goggles, trays, two sinks, soap/towels and approved wipes ready. On day 59 each pair washes during the next pair's turn. On day 60 earlier groups wash during later visits, one group per two-minute slot. The last pair or group washes before paper. Retry failed readings within the personal slot or mark unobserved. Never credit an invented measurement as firsthand. No heating, live conduction, cleaners, tasting or child wire handling. Ask food/mineral allergies privately; use paper when safe handling is unavailable.
 
 ## Common errors and response
 

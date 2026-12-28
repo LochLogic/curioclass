@@ -9,21 +9,22 @@ credit: ours
 
 <div style="font-size:.86em"><p>Give yourself 1 point for each line that is right, and 0 for a line that is not. A line with only half of it right is 0.</p>
 <h3>Part 1, question 1</h3>
+<p>Score each line by its own cards. If another card is in the row too, you lose only the point for that card.</p>
 <ul>
-<li><strong>Force, 1 point.</strong> A and F are both in the first row, and no other card is.</li>
-<li><strong>Force, 1 point.</strong> C is in the last row, with <strong>net force</strong> and <strong>mass</strong>.</li>
-<li><strong>Energy, 1 point.</strong> D and H are both in the second row, and no other card is.</li>
-<li><strong>Energy, 1 point.</strong> E is in the last row, with <strong>mass</strong> and <strong>speed</strong>.</li>
-<li><strong>Wave, 1 point.</strong> B is in the third row, and no other card is.</li>
-<li><strong>Wave, 1 point.</strong> G is in the last row, with <strong>amplitude</strong> and <strong>waves each second</strong>, or frequency.</li>
+<li><strong>Force, 1 point.</strong> A and F are both in the first row, and in no other row.</li>
+<li><strong>Force, 1 point.</strong> C is in the last row only, with <strong>net force</strong> and <strong>mass</strong>.</li>
+<li><strong>Energy, 1 point.</strong> D and H are both in the second row, and in no other row.</li>
+<li><strong>Energy, 1 point.</strong> E is in the last row only, with <strong>mass</strong> and <strong>speed</strong>.</li>
+<li><strong>Wave, 1 point.</strong> B is in the third row, and in no other row.</li>
+<li><strong>Wave, 1 point.</strong> G is in the last row only, with <strong>amplitude</strong> and <strong>waves each second</strong>, or frequency.</li>
 </ul>
 <h3>Part 2, question 2, the plan. Force, 1 point for each box</h3>
 <ul>
-<li><strong>(a)</strong> Two or more net forces and one mass, with units. For example, 0.1 and 0.3 newton, with 0.8 kilogram.</li>
-<li><strong>(b)</strong> Two or more masses, each 0.8 kilogram or more, and one net force, with units. For example, 0.8 and 1.6 kilograms, with 0.3 newton.</li>
-<li><strong>(c)</strong> Two of these: how long the force acts, the starting speed, the track or shelf, the tram itself, which way the force pulls, or how far the tram goes when you time a set distance.</li>
-<li><strong>(d)</strong> The speed before and after. If the tram starts at rest, the speed after is enough. The change in speed is right, and so is the time to go a set distance, or how far the tram goes in a set time from rest.</li>
-<li><strong>(e)</strong> The shelf, the track or the room, and one way, such as right.</li>
+<li><strong>(a)</strong> Two or more different net forces, and one mass of 0.8 kilogram or more, with units. For example, 0.1 and 0.3 newton, with 0.8 kilogram.</li>
+<li><strong>(b)</strong> Two or more different masses, each 0.8 kilogram or more, and one net force that is not zero, with units. For example, 0.8 and 1.6 kilograms, with 0.3 newton.</li>
+<li><strong>(c)</strong> Two things that could change the motion. For example, how long the force acts, the starting speed, the track or shelf, the tram itself, which way the force pulls, rubbing at the wheels, or how far the tram goes when you time a set distance.</li>
+<li><strong>(d)</strong> The speed before and after. If the tram starts at rest, the speed after is enough. The change in speed is right, and so is the time to go a set distance, or how far the tram goes in a set time from rest. The acceleration over the same time in each run is right too.</li>
+<li><strong>(e)</strong> The shelf, the track, the room or another thing that does not move, and one way as plus, such as right.</li>
 <li><strong>(f)</strong> Three times or more.</li>
 </ul>
 <h3>Part 3, questions 5 to 7</h3>

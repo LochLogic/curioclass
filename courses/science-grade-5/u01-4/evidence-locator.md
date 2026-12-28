@@ -8,11 +8,11 @@ credit: All ours.
 
 # Day 15: locate familiar evidence
 
-Name: __________________ Assigned link: ______________________
+Name: __________________ My claim: ______________________
 
-On your own, circle the existing record that supports your oral explanation.
+On your own, circle the record that best supports your claim.
 
-Ball record / syringe record / recovered salt / melting / cooling / salt mixing
+Ball record / syringe record / recovered salt / melting / freezing / salt mixing
 
 Point to the relevant reading, drawing or observation in your folder.
 Then explain your evidence to a partner. Leave your drawings unchanged.

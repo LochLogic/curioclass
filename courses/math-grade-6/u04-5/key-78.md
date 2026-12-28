@@ -11,7 +11,7 @@ Display only after all papers are collected. Keep pens down.
 
 S1   7/40 liter per student
 
-S2   15/22 serving
+S2   15/22 serving if you counted servings. 15/22 of your amount unit if you found one serving.
 
 S3   13/14 kilometer
 
