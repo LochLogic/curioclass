@@ -27,3 +27,14 @@ Read just your row. Which words work better?
 | Decision: What should I pull? | I agree. | I’ll name the cord so you know what to pull. |
 | Match: I named the part. | Pull here. | Pull the cord. |
 | Support: How many pulls? | Pull twice. | The note gives no count. |
+
+**Sign record, stage crew, 2026**
+
+We lifted the sign with a handle.
+
+Wait for the signal. Answer just your sign question on scrap.
+
+- **Answer:** How did the sign go up? Finish the answer for a visitor.
+- **Decision:** Readers want the part used and the height reached. Which would you add? Why?
+- **Match:** The writer promised to name the part. Repair “Lift here.”
+- **Support:** Does the sign record show how high the sign went? Explain.
