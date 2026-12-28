@@ -255,19 +255,24 @@ s02-K30-1,They tie since the differences are both 3.,9-6,3,J,Uses a common diffe
 s02-P30-3,The first goes 11 meters in six seconds.,,,C,Leaves distance unchanged.
 s02-P30-4,It costs 22 dollars.,7+15,22,B,Adds 15 to both amounts.
 s02-P30-5,The height also doubles.,,,x,Changes both dimensions.
+s02-P30-6,The second has more because 25 is greater than 9.,25-9,16,C,Compares clear counts at different dotted amounts.
+s02-P30-7,No. Cart Q is faster because it rolls 26 more meters.,39-13,26,C,Compares distances at different times.
 s02-P31-1,20 dollars.,,,A,Swaps the quantity names.
 s02-P31-2,60 square units.,20*3,60,x,Omits division by four.
 s02-K31-1,Three batches have 12 loops and 11 knots.,4*3,12,C,Scales only loops.
 s02-P31-3,Only the loop arrow shows ×6.,,,C,Changes just one quantity.
 s02-P31-4,"Returns to (7,65).",35//5,7,C,Divides only the ties.
-s02-P31-5,Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
-s02-P32-1,Only the tags show ÷5.,,,C,Leaves ties unchanged.
+s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
+s02-P31-6,Ten batches have 60 rings and 7 hooks.,6*10,60,C,Scales only rings.
+s02-P32-1,Only the tags show ÷9.,,,C,Leaves ties unchanged.
 s02-P32-2,46 units.,2*(18+5),46,x,Finds the perimeter.
 s02-K32-1,6 bins with 100 spools.,24//4,6,C,Divides just the bins.
 s02-P32-3,Divide bins by 3 and keep 75 spools.,,,C,Changes only bins.
 s02-P32-4,"No, the last count should be 36.",44-8,36,B,Subtracts eight from each count.
 s02-P32-5,Six trays hold 26 pins.,2*13,26,C,Leaves the starting count unchanged.
-s02-P32-6,Double both counts from the middle to get 24 bins and 150 spools.,75*2,150,C,Doubles only the spools correctly.
+s02-P32-6,Yes. Double both counts to get 24 bins and 150 spools.,75*2,150,C,Doubles only the spools correctly.
+s02-P32-7,Six ropes hold 41 beads.,45-4,41,B,Subtracts four from each count.
+s02-P32-8,It is right because both counts were divided.,,,C,Accepts two different divisors.
 s02-P33-1,"Starts with (5,2).",,,E,Reverses pattern order.
 s02-P33-2,104 square units.,13*8,104,x,Uses the full parallelogram.
 s02-K33-1,"Marks (10,4).",,,E,Reverses the two distances.
@@ -275,7 +280,7 @@ s02-K33-2,The second wins because its difference is 8 instead of 7.,11-3|9-2,8|7
 s02-P33-3,Uses fourteen across and six up.,,,E,Reverses coordinates.
 s02-P33-4,Spaces all three points one batch apart.,,,D,Uses equal single steps for skipped rows.
 s02-P33-5,Uses 9 over 4.,,,C,Changes just one count.
-s02-P33-6,The origin stands for the first full group.,,,D,Shifts the starting point by one interval.
+s02-P33-6,Yes. Both counts went up by 3 from 9 and 12.,9+3|12+3,12|15,B,Adds equally to both counts.
 s02-P34-1,"Writes (6,11).",,,E,Starts vertically.
 s02-P34-2,170 square units.,17*10,170,x,Uses the leaning side.
 s02-K34-1,There must be 35 pins.,5*7,35,I,Treats a guess as known.
