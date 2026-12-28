@@ -25,7 +25,7 @@ ________________________________________________________________
 
 **s02-E3**
 
-Use your new dune model. Add a second arrow style with a legend for energy. Trace energy from its original source into mouse food and onward to an owl. Explain growth, repair, motion and warmth using food energy. Show food material used in growth and repair, and energy leaving the system.
+Use your new dune model. Add a second arrow style with a legend for energy. Trace energy from its original source into mouse food and onward to an owl. Name four ways the mouse uses food energy. Name two ways it uses food material. Show where the energy goes last.
 
 ________________________________________________________________
 

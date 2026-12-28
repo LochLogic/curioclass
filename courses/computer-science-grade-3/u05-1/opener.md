@@ -2,7 +2,7 @@
 piece: opener
 course: computer-science-grade-3
 unit: 5.1
-version: draft 3, not yet taught
+version: draft 4, not yet taught
 credit: ours
 ---
 # Section 5.1. What does the tool help someone do?
@@ -24,11 +24,11 @@ After attempts, check for Jo comparing the fields and choosing Hill or Ed enteri
 
 Day 30. Show C and D separately after attempts. C goes cash, stripe, phone. D shows a shopper sliding the card through the reader.
 
-Day 32. Keep each comparison separate until all assigned attempts on that panel are in. The builder reads the door plan on the tablet or follows a paper plan. Counting cash comes before sliding a card here. The shop still takes cash. The crew needs time to bring boats back. An early storm warning could let them start back sooner. The caller can ask hands-free because the account reports spoken questions.
+Day 32. Keep each comparison separate until all assigned attempts on that panel are in. The builder reads the door plan on the tablet or follows a paper plan. Counting cash comes before sliding a card here. The shop still takes cash. The crew needs time to bring boats back. An early storm warning could let them start back sooner. The caller can ask hands-free because the account reports spoken questions. For the pool worker look for a user, an action, a reason and another way. For the claim look for two jobs with a way to work without a computer.
 
 ## Keep the evidence private
 
-Display the whole bus match and then the ordered shop strip on their days through paired work. Hide the crew claim before solo practice. Clear models and papers before checks. On day 32 tuck the final half slip beside its picture for assigned children only. Give out only the assigned pictures with each half slip. Leave the 2022 account visible for the last slip.
+Display the whole bus match and then the ordered shop strip on their days through paired work. Hide the crew claim before solo practice. Clear models and papers before checks. On day 32 tuck the final half slip beside its picture for assigned children only. Give out only the assigned pictures with each half slip. On day 30 keep the 2022 account beside Three scenes for the exit.
 
 Hear one full spoken form privately per sitting. Reserve three minutes for work, two for time and three for needs. Arrange additional supervised turns before feedback. Restore missed teaching first. Give the original time for makeup, including eight minutes for an unfinished slip. Return coded folders face down after everyone finishes.
 

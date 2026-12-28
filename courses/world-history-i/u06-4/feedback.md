@@ -15,9 +15,9 @@ Draw on Fulcher, Solomon, Usama and Choniates, your slavery comparison and plagu
 
 Use both maps. Evaluate the importance of one plague consequence each for trade, political decisions and migration. State a causal limit. Keep the judgment within 750 to 1500.
 
-Mark your evidence by the fifth drafting minute. Fold this sheet for private written feedback. A check means supported. A circle means strengthen the link.
+By minute five copy a number from Side 1 into each box. For strands, group three codes. Clip the sheet face up, then fold after marking. Check means supported. Circle means reconsider. Use 7 for your account notes and 8 for your slavery comparison.
 
-| Evidence | Your detail | Feedback |
+| Evidence | Source code | Feedback |
 |---|---|---|
 | Trade | __________ | [   ] |
 | Politics | __________ | [   ] |

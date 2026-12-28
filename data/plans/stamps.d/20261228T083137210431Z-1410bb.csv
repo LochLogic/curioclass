@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:math-grade-1:3,docs/courses/math-grade-1/s03.md,811b1461416f5b68,2026-12-28,docs/reviews/math-grade-1/stamp-read-m1rd-u3.md,Claude contributor read,pass,delta,,"ss:math-grade-1=docs/courses/math-grade-1/scope-and-sequence.md@b013cf91b6ba8434; data/plans/math-grade-1/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@c7ea8998efb3b0d8",,

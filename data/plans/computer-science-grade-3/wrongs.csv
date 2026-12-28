@@ -348,8 +348,8 @@ s05-P30-9,Everyone wants to speak.,,,x,Allow any reason for choosing another met
 s05-P30-10,The map always knows.,,,x,Accept any matching help and limit from one pair.
 s05-P32-7,"For “Cash is gone,” my arrow points to Work.",,,x,Check for a missing arrow or the wrong destination. A sorting miss alone does not identify a content error.
 s05-P32-8,Without the screen there can be no door.,,,F,Check the result both ways.
-s05-P32-9,The example proves it.,,,G,Limit the claim to the evidence.
-s05-P32-10,The tap replaced all cash.,,,G,Check the recent list.
+s05-P32-9,It shows a number.,,,E,Ask who wants to know and why.
+s05-P32-10,No computer means no work.,,,F,Try one job with a paper way.
 s05-P32-11,A computer.,,,B,Look for an action the worker can learn.
 s05-P29-9,Read the last stop.,,,A,Trace from the route name to its first stop.
 s05-P28-9,The driver uses a computer.,,,B,Connect a displayed stop to the rider’s destination.

@@ -8,4 +8,4 @@ teacher_note: Adult precuts all three strips. Use the ends as the corners; hold 
 ---
 # Triangle practice strips
 
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 620 40" role="img" aria-label="Three matching wide paper strips" style="display:block;max-width:100%;height:40px;margin:1px auto"><g fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"><rect x="32" y="6" width="115" height="24" /><rect x="169" y="6" width="115" height="24" /><rect x="307" y="6" width="115" height="24" /></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 620 332" role="img" aria-label="Three matching wide paper strips" style="display:block;max-width:100%;height:332px;margin:1px auto"><g fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"><rect x="32" y="8" width="480" height="96" /><rect x="32" y="118" width="480" height="96" /><rect x="32" y="228" width="480" height="96" /></g></svg>
