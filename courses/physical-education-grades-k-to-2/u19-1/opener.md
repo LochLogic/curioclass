@@ -1,0 +1,26 @@
+---
+piece: opener
+course: physical-education-grades-k-to-2
+unit: 19.1
+version: draft, not yet taught
+credit: ours
+---
+# Swing level and share the tee
+
+At the tee ask, “How do I hit a ball off a tee with a long bat or stick, and why do rules keep us safe and fair?” Read every picture aloud. Say “These are made-up stories for practice.” Anyone may pass in public. Give private turns with sign, home language, a board or a scribe.
+
+## Before the first swing
+
+Allow 15 minutes to inspect grips, foam balls, cone tees, shoes and dry level footing. Keep first aid and a way to call handy. Aim one lane into empty space. Check full reach all around and overhead plus a buffer. Place five moving stations well back to the side outside reach and flight, all in sight. Use six groups of five. Cut the five pictures apart. March, step sideways, touch heels, lift knees or take quick steps on personal spots.
+
+One player enters on a sweep and “Go” after clearance. Stay well back beside the lane. Nobody pitches, catches or stands in front. Raise a palm and call “Stop” for any intrusion. Keep hold through the finish, then lay the bat down. Collect only on your signal after all bats are down. Check again before restarting. Move the cone out of reach before drops. Watch each first try. Let a poor drop fall. Never rush a reset to finish a round.
+
+## One cue at a time
+
+Show “side to the target, eyes on the ball, level swing.” Freeze the middle where the bat passes the ball. Ask the watcher to follow just that part. On 207 give the puppet a voice, “I want to keep playing until I hit.” Read the five team-talk pictures from unit 17. Put teaching pictures away before each exit and the swing card away before play on 209. Keep stop signals visible. Cover class signs for independent work. Save the second bay for the 205 exit. Show the hoop contrast only after check responses are in on 212.
+
+## A place for everyone
+
+Use controlled steps indoors in wet weather. Pause for water and shade in heat. Follow school, family and nurse plans, stop for symptoms and offer rest or a watcher role. Adjust the tee or offer a larger foam ball or stable seated space with full clearance. Use a soft noodle with a loose rolled sock where permitted. Without a clear lane or suitable gear, mime with empty hands and leave contact open for a supervised try elsewhere.
+
+Assign mixed groups privately. No touching to correct, rankings or comments on bodies. Offer a reset or the school counselor. If a child shares a worry, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
