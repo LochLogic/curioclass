@@ -9,7 +9,7 @@ credit: Curio Class
 
 **All exercises are invented.**
 
-Plot (2, 8) and (4, 6) on one demand line. Down to bundles/day, left to coins/bundle. Retry (5, 5).
+One demand line through (2, 8) and (4, 6). Down to bundles/day, left to coins/bundle.
 
 Stamp • Packed at Red Dock. Origin of contents ______
 
@@ -18,8 +18,6 @@ A price of 20 rises by ten percent. New price ______ Show ten equal shares _____
 **Historical account** An envoy reported Parthian efforts to keep trade overland to avoid sea customs charges.
 
 *Rome’s Eastern Trade, Parthian contacts. Paraphrase.*
-
-Reported motive ______ What remains uncertain ______
 
 Fee / starting cost • 6 / 30 ______%     9 / 60 ______%
 
@@ -47,6 +45,6 @@ Circle mismatched goods. Link payment to purchase. Cross out the forgone trip.
 
 **Shipping notice** A new import permit adds three days of storage charges. A nearby supplier has stock.
 
-Rule ______ → Cost ______ Buyer’s possible decision ______ Clue ______
+Rule ______ → Added cost ______ → Buyer’s decision ______
 
-Private cue • 1 Add rule | 2 Link cost | 3 Check decision
+Private cues • 1 Name rule | 2 Link cost | 3 Check decision | 4 Underline clue
