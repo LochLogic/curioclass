@@ -663,6 +663,8 @@ s04-P68-4,4/11 meter.,F(6;11)*F(2;3),4/11,C,Takes a fraction of the known part.
 s04-P68-5,11/4 meters.,F(11;6)*F(3;2),11/4,K,Labels a count as distance.
 s04-P68-6,16/147 meter.,F(8;21)*F(2;7),16/147,C,Multiplies the given fractions.
 s04-P68-7,Both factors measure meters.,,,K,Attaches length to a count.
+s04-P68-8,7/4 meters.,F(7;10)*F(5;2),7/4,K,Labels a count as distance.
+s04-P68-9,27/40 meter.,F(9;10)*F(3;4),27/40,C,Takes a fraction of the known part.
 s04-P69-1,13 tags per mark.,39//3,13,K,Switches units.
 s04-P69-2,21/2 liters.,3*F(7;2),21/2,K,Calls the count liters.
 s04-K69-3,22/75 groups.,F(11;15)*F(2;5),22/75,C,Multiplies by the size of a pair.
@@ -671,6 +673,7 @@ s04-P69-5,3/6 or 1/2.,F(3;6),1/2,F,Adds whole and numerator.
 s04-P69-6,4/8 or 1/2.,F(4;8),1/2,F,Counts wholes as single eighths.
 s04-P69-7,26/15.,F(13;6)*F(4;5),26/15,C,Uses the divisor itself.
 s04-P69-8,Multiply by four fifths twice.,,,C,Repeats the same factor.
+s04-P69-9,21/40.,F(7;5)*F(3;8),21/40,C,Uses the divisor itself.
 s04-P70-1,30% is 47.,470//10,47,x,Scales only the percentage.
 s04-P70-2,15/56.,F(5;8)*F(3;7),15/56,C,Multiplies the inputs.
 s04-K70-3,7/6.,F(7;6),7/6,F,Adds two and five directly.
@@ -680,7 +683,10 @@ s04-P70-6,15/28.,F(10;7)*F(3;8),15/28,E,Inverts the dividend.
 s04-P70-7,11/3.,F(11;6)*2,11/3,F,Renames one and one fourth as two fourths.
 s04-P70-8,16/21.,F(8;7)*F(2;3),16/21,E,Inverts the dividend.
 s04-P70-9,Remove two from the numerator only.,,,x,Changes the product.
+s04-P70-10,12/5.,F(4;2)*F(6;5),12/5,F,Renames three and one half as four halves.
+s04-P70-11,5/6.,F(10;9)*F(3;4),5/6,E,Inverts the dividend.
 s04-P71-1,62:9.,31*2,62,x,Doubles only the first entry.
+s04-P71-2,93:9.,31*3,93,x,Multiplies only the first entry.
 s04-P60-13,"Yes, it is three.",36//12,3,B,Reverses the inputs.
 s04-P60-14,No divisor can give more than 6.,,,A,Assumes division never grows the dividend.
 s04-P60-15,9 ÷ (1/3) is 3.,9*F(1;3),3,C,Multiplies by a third.
@@ -708,6 +714,8 @@ s04-P72-7,15/56 groups.,F(5;8)*F(3;7),15/56,C,Multiplies the two fractions.
 s04-P72-8,4 quarter steps.,9//2,4,x,Ignores the last eighth.
 s04-P72-9,3/8 unit.,F(5;8)*F(3;5),3/8,C,Multiplies the two givens.
 s04-P72-10,The row count is the width.,,,x,Confuses directions.
+s04-P72-11,49/80 unit.,F(7;8)*F(7;10),49/80,C,Multiplies the area by the side.
+s04-P72-12,7/50 step.,F(7;10)*F(1;5),7/50,C,Multiplies the length by the step.
 s04-P73-1,5 pins.,,,x,Gives the number of groups.
 s04-P73-2,1/4 group.,F(1;4),1/4,D,Uses the original whole.
 s04-K73-3,1/12 square unit.,F(1;5+7),1/12,x,Adds the partition counts.
@@ -717,6 +725,9 @@ s04-P73-6,1/16 step.,F(3;8)*F(1;6),1/16,C,Multiplies length and step.
 s04-P73-7,12/13 square unit.,F(12;8+5),12/13,x,Adds the partition counts in the denominator.
 s04-P73-8,It gains a row and more area.,,,x,Ignores the change in columns.
 s04-P73-9,21/2 liters.,3*F(7;2),21/2,K,Names the amount unit.
+s04-P73-10,(4/5) × count = 3/10.,,,B,Swaps the total and the serving size.
+s04-P73-11,27/100 unit.,F(9;20)*F(3;5),27/100,C,Multiplies the area by the side.
+s04-P73-12,6 square units.,2*3,6,x,Treats each tile as a whole square.
 s04-P74-1,162 square units.,18*9,162,x,Keeps both copies.
 s04-P74-2,729 units.,81*9,729,C,Multiplies area by side.
 s04-K74-3,2/3 unit.,F(8;21)*F(7;4),2/3,G,Uses just one triangle’s area.
@@ -734,9 +745,10 @@ s04-P75-6,15/56 cubic unit.,F(3;8)*F(5;7),15/56,I,Stops at the base.
 s04-P75-7,68/45 units.,F(17;9)*F(4;5),68/45,J,Divides by only the first edge.
 s04-P75-8,14/5 cubic units.,F(11;5)+F(3;5),14/5,x,Adds occupied and total volumes.
 s04-P75-9,Keep all three factors in the base.,,,x,Uses three directions for area.
+s04-P75-10,3/10 cubic unit.,F(3;10),3/10,I,Stops at the base area.
 s04-P76-1,8.,32//4,8,x,Takes a quarter of the part.
-s04-P76-2,15/56 cubic unit.,F(3;8)*F(5;7),15/56,I,Uses the base area only.
-s04-P76-3,68/45 units.,F(17;9)*F(4;5),68/45,J,Divides by just 5/4.
+s04-P76-2,8/35 cubic unit.,F(2;7)*F(4;5),8/35,I,Uses the base area only.
+s04-P76-3,7/9 unit.,F(7;6)*F(2;3),7/9,J,Divides by just 3/2.
 s04-K76-4,12/7 meters.,3*F(4;7),12/7,C,Multiplies by three.
 s04-K76-5,3/4 cup.,F(3;4),3/4,K,Labels the count as an amount.
 s04-K76-6,51/100 meter wide.,F(17;20)*F(3;5),51/100,C,Multiplies the area by the side.
@@ -749,22 +761,25 @@ s04-P76-12,The remaining space always counts as a box.,,,L,Counts a partial box.
 s04-P77-1,13.,52//4,13,x,Gives only a quarter.
 s04-P78-1,34:23.,,,x,Scales only the first part.
 s04-P79-1,400%.,84*100//21,400,x,Uses the part as the whole.
-s04-P79-2,Less than three.,,,A,Assumes division shrinks.
+s04-P79-2,Less than four.,,,A,Assumes division shrinks.
 s04-P79-3,2/25 lengths.,F(2;5)*F(1;5),2/25,B,Reverses the division.
-s04-P79-4,15/56 groups.,F(5;8)*F(3;7),15/56,C,Multiplies rather than divides.
-s04-P79-5,2 1/4 groups.,2+F(1;4),9/4,D,Uses the original unit.
-s04-P79-6,9/10.,F(12;5)*F(3;8),9/10,E,Inverts the dividend.
-s04-P79-7,7 ninths.,5+2,7,F,Adds a count of wholes to part counts.
-s04-P79-8,11/10 units.,F(11;12)*F(6;5),11/10,G,Uses a single area.
-s04-P79-9,1/5 cubic unit.,F(1;5),1/5,H,Uses edge length as volume.
-s04-P79-10,15/56 cubic unit.,F(15;56),15/56,I,Stops at the base.
-s04-P79-11,68/45 units.,F(17;9)*F(4;5),68/45,J,Uses only the first edge.
-s04-P79-12,21/2 liters.,F(21;2),21/2,K,Uses the amount unit.
+s04-P79-4,3/10 groups.,F(3;4)*F(2;5),3/10,C,Multiplies rather than divides.
+s04-P79-5,2 1/5 groups.,2+F(1;5),11/5,D,Uses the original unit.
+s04-P79-6,27/20.,F(9;5)*F(3;4),27/20,E,Inverts the dividend.
+s04-P79-7,6 sevenths.,4+2,6,F,Adds a count of wholes to part counts.
+s04-P79-8,6/5 units.,F(9;10)*F(4;3),6/5,G,Uses a single area.
+s04-P79-9,1/6 cubic unit.,F(1;6),1/6,H,Uses edge length as volume.
+s04-P79-10,4/15 cubic unit.,F(4;15),4/15,I,Stops at the base.
+s04-P79-11,11/6 units.,F(11;8)*F(4;3),11/6,J,Uses only the first edge.
+s04-P79-12,20/3 liters.,F(20;3),20/3,K,Uses the amount unit.
 s04-P79-13,77/3 boxes.,11*F(7;3),77/3,L,Counts a partial box.
 s04-P79-14,39/2 boxes.,13*F(3;2),39/2,L,Includes a partial box.
 s04-P79-15,77/64 groups.,F(11;8)*F(7;8),77/64,C,Multiplies both fractions.
 s04-P79-16,21/20 units.,F(7;8)*F(6;5),21/20,G,Uses only one triangle.
-s04-P79-17,64/75 unit.,F(16;15)*F(4;5),64/75,C,Multiplies volume by base area.
+s04-P79-17,4/5 unit.,F(16;15)*F(3;4),4/5,J,Uses only the height.
+s04-P76-13,75% is 32.,32,32,x,Takes one quarter for three.
+s04-P79-18,10/3 meters for the first edge.,F(5;2)*F(4;3),10/3,L,Scales the edge as if the old gap held part of a box.
+s04-P79-19,"1/2, 5/2 and 5/4, since the first two already make 5/4.",F(1;2)*F(5;2)*F(5;4),25/16,I,Counts the base area as the volume.
 sC-W80,20,20,20,F,Unit 3. Uses the rate as the amount.
 sC-A80,211 square meters,17*11+6*4,211,I,Unit 1. Adds the cutout.
 sC-B80a,13 and 18 dots,8+5|8+10,13|18,B,Unit 2. Adds the same amount to both columns.
@@ -784,12 +799,14 @@ sC-R81a,282 cm²,19*13+5*7,282,I,Unit 1. Adds the hole.
 sC-R81b,"The first point is (11, 6).",11|6,11|6,E,Unit 2. Reverses coordinates.
 sC-R81c,Equal because both counts rose by 7.,13-6,7,B,Unit 2. Assumes an equal increase keeps the ratio.
 sC-R81d,192 m/s,12*16,192,D,Unit 3. Keeps the time divisor.
-sC-R81e,2/3 and 1/2 dollar per clip,F(14;21)|F(19;38),2/3|1/2,A,Unit 3. Quotes clips per dollar as dollars per clip.
+sC-R81e,The smaller pack wins at $14.,14,14,K,Unit 3. Compares package totals.
 sC-R81f,1029 rolls,147*7,1029,C,Unit 3. Multiplies to count larger units.
 sC-R81g,44 pieces at 100%,44,44,G,Unit 3. Starts with the part as the whole.
 sC-R81h,800/3 percent,F(88;33)*100,800/3,H,Unit 3. Divides all by striped.
 sC-R81i,55/12 complete lengths,F(11;6)*F(5;2),55/12,L,Unit 4. Counts part of a length as usable.
 sC-R81j,3 meters,F(9;4)*F(4;3),3,J,Unit 4. Uses just one base edge.
+sC-R81k,5/8 meter,F(5;12)*F(3;2),5/8,x,Unit 4. Omits doubling the triangle area.
+sC-R81l,30/7 cubic meters,30*F(1;7),30/7,x,Unit 4. Uses the cube edge as its volume.
 sC-X81,0.60 × 51 = 30.6 sticks,F(60;100)*51,30.6,G,Unit 3. Takes a percent of the given part.
 s05-X82a,1.54 meters,"F(78+1462,1000)",1.54,A,Aligns final digits.
 s05-X82b,2.57 meters,"F(257,100)",2.57,B,Takes digit distances.
