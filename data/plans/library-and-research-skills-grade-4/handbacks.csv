@@ -142,3 +142,18 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s04-P25-2,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
 26,27,s04-P26-1 s04-P26-4,Set-up,0,,Return retained practice with the same folder and private cue. No separate task.
 26,27,s04-P26-5,Set-up,1,,Read written feedback on the revision and log for one minute immediately after the two-minute slip correction. On the short path use the second portfolio minute. File cues before any repeat practice and independent work.
+29,30,sC-E29-1,Warm-up,2,D,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Cross off what the overview already tells you. Find a gap for each aid."
+29,30,sC-E29-2,Warm-up,0,E,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Match each source to the detail you want from it."
+29,30,sC-E29-3,Warm-up,0,A,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Point to what helped each toy. Leave out the rest."
+29,30,sC-E29-4,Warm-up,0,C,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Replace numbers with labels that tell what belongs together."
+29,30,sC-E29-5,Warm-up,0,E,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Look past the topic to what each writer wants readers to know, feel or do."
+29,30,sC-E29-6,Warm-up,0,H,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Distinguish the person who made the design from the person who traced it."
+29,30,sC-E29-7,Warm-up,0,B,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Try answering with just yes or no. Open up any question that allows that."
+29,30,sC-E29-8,Warm-up,0,A,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Match the evidence to whose choices you need."
+30,30,sC-X30a,Clean-up,2,E,One assigned slip per child. Return all together and use the cue before leaving. Draw a link from each job to an unknown.
+30,30,sC-X30b,Clean-up,0,A,One assigned slip per child. Return all together and use the cue before leaving. Keep just the action that slowed the drop.
+30,30,sC-X30c,Clean-up,0,C,One assigned slip per child. Return all together and use the cue before leaving. Give each box a name that explains the group.
+30,30,sC-X30d,Clean-up,0,E,One assigned slip per child. Return all together and use the cue before leaving. Name what each writer wants the reader to do.
+30,30,sC-X30e,Clean-up,0,H,One assigned slip per child. Return all together and use the cue before leaving. Separate teaching a game from inventing it.
+30,30,sC-X30f,Clean-up,0,B,One assigned slip per child. Return all together and use the cue before leaving. Make room for an idea beyond yes or no.
+30,30,sC-X30g,Clean-up,0,A,One assigned slip per child. Return all together and use the cue before leaving. Match evidence to the finish rather than a preference.
