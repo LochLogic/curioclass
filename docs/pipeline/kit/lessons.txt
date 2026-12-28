@@ -31,11 +31,13 @@ The shape of the day (where the readers' own checks fail most)
 53. On a check day and the day after it, name every paper that comes back and every paper that goes home, by its item id. A cue handed back with no new question to answer is not a repair.
 54. When a pair or group activity needs cards, count the sets. One teacher set for fifteen pairs is a hard fault.
 56. Before you write a day, open the days before it and list every promise they make to it: a return, a missing part, a second try, a letter of error. Tick each one off on the finished page. A promise nobody receives is a hard fault.
+60. A short day must save the minutes it claims even when a student still owes a retry or a repair. Add up the short version with the retry in it. If the part you drop also held the retry, move the retry to the start of On your own and say so on the page and in the section plan. The part named first to drop is the same in both.
 
 Answers given away
 1. It is a hard fault only when the student can copy the answer to that same question: it was just said, or it is printed in the stem, the scene line or something the student holds.
 2. On a daily check with a new example, notes, a class model or a definition in view are a small point and never fail a read. On a unit or course check they are away unless the page says otherwise. Page and key say the same thing about what is away.
 3. Never edit a page that has passed because of points 1 and 2.
+59. While the teacher holds a five-minute group, everyone else has enough named work for the whole part. Do each task yourself and add up the minutes: one or two short tasks in a fifteen-minute part is a hard fault. Give a second new case with its own key, and name the one a returning student leaves out.
 29. Read the page in order with each question covered. The title, the teacher's worked example and the class talk just before a question must not say its answer. Model on a different case, and mark up only what the next question does not ask for.
 50. Ask first, then show. The review question comes before the card, gesture or cue that answers it, and nothing handed out before a prediction shows the result.
 46. Independent work uses a new case. The one the teacher just modeled or guided, with the same numbers, people or drawing, is an answer given away.
@@ -51,6 +53,7 @@ Keys
 6. A "Meets" sample and the teacher's own model hold every piece the prompt asks for.
 7. A key in one section never contradicts a key in an earlier one. Search items.csv for the same place, person or idea.
 41. Work each question on the printed page, with its picture, grid and lines: the answer fits the space, the picture shows what the key says, and the direction names every blank. The key asks for nothing the prompt does not ask, and accepts other true reasons.
+58. When a question asks for a drawing, table or model, leave open space for it: put {tall} or a blank box or grid under the question, big enough for every part asked. Ruled lines alone are a hard fault. A slip or sheet that goes back to its student has a name line.
 57. In items.csv the steps cell says "Needed for has it:" and lists only what the question asks for. Anything true but unasked goes after "| Extra, never required:". A copy of the model answer is not a key.
 
 Minutes and marking
