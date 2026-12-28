@@ -16,4 +16,4 @@ Release only after every response is closed.
 5. German industry drew on British engineers.
 6. P4 places new homes near suburban stops.
 
-Ask privately which item needs attention. Judge explanations from the written answers.
+Students check their own facts with pens down. Invite a hand by item or a private choice. Use these choices for provisional groups and confirm or adjust them from written explanations.
