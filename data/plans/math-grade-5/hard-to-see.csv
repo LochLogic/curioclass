@@ -148,3 +148,14 @@ day,idea,kind,note
 147,A single point represents an entire rectangle.,hidden,A dot can represent the dimensions even when the outline sits on a different page.
 148,An x reading gives the distance from the vertical axis.,hidden,Follow the horizontal segment from the point back to the other axis.
 149,A different mark can hide unchanged reasoning.,hidden,Compare the student’s reason for the first changed step with the evidence in a fresh example.
+150,Several rectangles combine into one row.,hidden,Group areas by multiplier place.
+151,Different first chunks can lead to the same count.,many tries,Track amounts and counts separately.
+152,Moving groups between steps keeps the total fixed.,moves,Compare the first removal with what remains.
+153,The whole being partitioned may itself be part of one.,hidden,Mark the starting length before cutting.
+154,A fraction of a jump can finish a decimal quotient.,hidden,Compare the leftover distance to a full jump.
+155,A smaller piece changes the count that names a length.,picture is enough,Line up endpoints.
+156,The same length has different counts in different units.,hidden,Keep both labels on one strip.
+157,The inside cubes count even when no face shows.,hidden,Draw one layer and repeat it.
+158,Turning a load changes the layers that fit.,moves,Label the footprint and stack height.
+159,Different counts can describe the same distance.,picture is enough,Keep the whole fixed while splitting.
+160,A jump through a whole spans the same gap as subtraction.,moves,Mark both endpoints before exchanging.

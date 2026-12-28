@@ -959,7 +959,7 @@ from_day,to_day,what,where,minutes,error,note
 53,54,s03-Q16,Groups,,,Same private feedback block as E52. Mark one priority.
 53,54,s03-Q17,Groups,,,Same private feedback block as E52. Mark one priority.
 53,54,s03-Q18,Groups,,,Same private feedback block as E52. Mark one priority.
-54,55,s03-X9,Warm-up,1,,Return the private retry face down with a written cue. Check the corrected line before choosing a display.
+54,55,s03-X9,Warm-up,3,,Return the private retry face down with a written cue. Check the corrected line before choosing a display.
 54,56,s03-B1,Warm-up,4,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
 54,56,s03-B2,Warm-up,,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
 54,56,s03-B3,Together,6,,One shared return. Model in Warm-up for four minutes and retry and verify in Together for six.
@@ -1023,7 +1023,21 @@ from_day,to_day,what,where,minutes,error,note
 66,67,s04-Q21,Groups,,,Return with E65 and rubric in one shared feedback round.
 67,68,s04-B1,On your own,10,,"Shared second-half reteach. Model for four, retry for four and verify for two."
 67,68,s04-B2,On your own,,,"Shared second-half reteach. Model for four, retry for four and verify for two."
-67,68,s04-B3,On your own,,,"Shared second-half reteach. Model for four, retry for four and verify for two."
-67,68,s04-B4,On your own,,,"Shared second-half reteach. Model for four, retry for four and verify for two."
+67,68,s04-B3,On your own,,,"Grade 9 uses supported Exploration retrieval in the same second-half block. Model for four, retry for four and verify for two."
+67,68,s04-B4,On your own,,,"Grade 9 uses supported Exploration retrieval in the same second-half block. Model for four, retry for four and verify for two."
 67,68,s04-X12,On your own,1,,First minute of independent work. Return the private cue before the readiness group meets.
 67,68,s04-P67-1,On your own,,,Check the opening response in class immediately. File it behind s04-X12 in the numbered folder. Return both papers together during that ticket's feedback time. Use one priority cue for the pair.
+55,56,s04-P55-2,On your own,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+56,57,s04-P56-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+56,57,s04-P56-3,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+57,58,s04-P57-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+57,58,s04-P57-3,Warm-up,,,Check privately after all attempts. Inspect starting wholes after the last turn. Return with the opening and ticket. Use two minutes before chart edits for a wrong base.
+58,59,s04-P58-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+58,59,s04-P58-3,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+59,60,s04-P59-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+60,61,s04-P60-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+61,62,s04-P61-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+62,63,s04-P62-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+63,64,s04-P63-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+64,65,s04-P64-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+65,67,s04-P65-2,Groups,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
