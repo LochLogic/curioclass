@@ -78,7 +78,7 @@ Prompt: Invented for practice. A bead rolls right into a still card. The bead sl
 
 Expected response: Retain remaining bead motion energy. Show transfer to card motion, the reported sound and possible slight warming from the scientific account. A contact-force arrow starts on the card, pointing right. Energy arrows connect initial motion energy to destinations. Motion and sound are supplied observations; warming is account-based, not measured.
 
-Look for: Replace vanished energy with remaining bead motion and transfer destinations. Put the contact push on the card, pointing right. Label force arrows as pushes and energy arrows as transfers to destinations. Identify sound as reported and possible slight warming as account-based; no temperature was measured.
+Look for: Replace vanished energy with remaining bead motion and transfer destinations. Put the contact push on the card, pointing right. Label force arrows as pushes and energy arrows as transfers to destinations. Include sound and possible slight warming. The child need not say where each comes from. Do not accept a claim that warming was measured.
 
 Expected wrong responses: Energy vanished as the bead slowed (C); The force arrow carries energy from the card into air (J).
 
@@ -108,10 +108,10 @@ Expected wrong responses: The ball slows because energy vanishes (C).
 
 ## s01-X13
 
-Prompt: Invented for practice. The same orange hits the same bottle under matching conditions. Three faster contacts each move it farther and sound louder than three slower contacts. Use the scientific account for possible warming; no temperature was measured. Now a second bottle stands in the first bottle's path. Predict the two-bottle chain if contact occurs, using the record to support your model.
+Prompt: Invented for practice. The same orange hits the same bottle. Faster hits move the bottle farther and sound louder than slower hits. No one measured temperature. Now a second bottle stands behind the first. (1) The first bottle hits the second. Use energy to explain what can happen to the second bottle. (2) Name three forms the orange's motion energy can end up in. (3) Which hits start with more motion energy? Use the record to show how you know.
 
-Expected response: The first bottle can transfer energy to second-bottle motion if it reaches it. The first may slow, stop or rebound. Faster recorded effects support more starting motion energy, without guaranteeing second contact. Retain energy in continuing motion and reported sound. Include possible slight warming from the scientific account, without claiming a measured temperature change.
+Expected response: Part 1: the second bottle can start to move, because the first bottle can pass some energy to it when they touch. Part 2: motion, sound and a little warming. Part 3: the faster hits. The bottle moved farther and sounded louder in the faster hits.
 
-Look for: Use the controlled single-contact record to support the conditional prediction. Show a possible first-to-second bottle energy transfer if contact occurs. Retain energy in continuing motion and reported sound; reaching the second bottle is uncertain. Include possible slight warming from the scientific account, clearly separate from the supplied motion and sound observations.
+Look for: Part 1: say the second bottle can move, because the first bottle passes energy to it when they touch. Part 2, motion and sound: name both motion (of the orange or either bottle) and sound. Part 2, warming: name slight warming or heat. Do not accept a claim that warming was measured. Part 3: choose the faster hits, and point to the bottle moving farther or sounding louder.
 
 Expected wrong responses: The same orange has equal initial motion energy at both speeds (A); The energy vanishes after contact (C); All energy becomes sound (D).

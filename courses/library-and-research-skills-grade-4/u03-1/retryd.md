@@ -11,7 +11,7 @@ Number ____
 
 Invented practice.
 
-Invite a classmate to explain how a comic could show a sudden sound.
+In your comic, a balloon pops. You want a classmate's help showing the noise. Write one open question to ask.
 
 ______________________________________
 

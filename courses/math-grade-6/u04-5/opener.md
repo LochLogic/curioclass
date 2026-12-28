@@ -11,4 +11,4 @@ Use Panel and plot before collecting the share slip separately from E76. Save bo
 
 Give each student paper, a pencil and a private folder. Use Show each answer on paper before solo work. In fifteen pairs allow one minute each to explain or point. Anyone may pass in public. Enlarge drawings or accept a scribe without hints.
 
-Sort slips into has it, nearly and not yet. If more than ten of thirty miss one idea, repair it together for five minutes. Otherwise meet the group during solo work. Protect independent checks and defer repairs to the response slot. Give missing slips their full time before sharing answers.
+Sort slips into has it, nearly and not yet. If more than a third of the class miss one idea, repair it together for five minutes. Otherwise meet the group during solo work. Protect independent checks and defer repairs to the response slot. Give missing slips their full time before sharing answers.

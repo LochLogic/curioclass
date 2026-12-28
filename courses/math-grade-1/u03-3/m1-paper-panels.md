@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.3
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Kept folded; opened only after the child's oral turn. The teacher says the six facts again, one at a time, and the child writes each answer in its box. Revised day 55 in a second color; the oral record never changes.
+teacher_note: Kept folded until every child's oral turn is done. On day 56 the teacher says the six facts again, one at a time, and every child writes each answer in its box. Revised day 58 in a second color; the oral record never changes.
 ---
 # M1 paper panels
 

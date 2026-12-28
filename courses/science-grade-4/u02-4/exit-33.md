@@ -9,7 +9,7 @@ teacher_note: Exit ticket only. One individual response per child. Reveal the he
 
 # Day 33 exit ticket
 
-Invented for practice. A wind generator supplies clinic lights. Matched blade trials show less noise afterward. Bird collisions stay unchanged. Use both sources and the trial record to explain improvement and a remaining effect.
+Invented for practice. A wind generator supplies clinic lights. Its blades were changed. Listeners heard noise at 9 of 10 checks before and 3 of 10 after. The site covered 6 fields before and 6 after. Use both sources and the record to explain what improved and one effect that remains.
 
 Response: __________________________________
 

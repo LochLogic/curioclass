@@ -26,7 +26,7 @@ Two observations have locators on Q. Shape: Two observations have locators on Q.
 
 ## s05-X79-table
 
-R: western continental edge, mountains; S: interior, mountains; T: offshore seafloor, trench.
+R: on land beside the coast, mountains; S: interior of the land, mountains; T: offshore seafloor, trench.
 
 Three faithful rows. Shape: Three faithful rows.
 

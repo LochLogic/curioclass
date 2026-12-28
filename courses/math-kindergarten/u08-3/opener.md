@@ -14,7 +14,7 @@ Days 146 to 148: ten different named children per day, one three-minute observat
 
 Days 149 to 151: ten different named children per day, four 45-second fact asks plus 15 transition, 3.25 minutes each. Thirty-five minutes holds 32.5 observation and 2.5 setup/tidy. No peer answers or supplied solutions. Counter choice is recorded, no child-facing timer. Four sampled facts do not establish every fact within five. The separate strategy notes are just knows, quick strategy or counts all.
 
-Write picture feedback for ten after-class minutes each window day. Next day, child revisits only the named count stretch or annotates the fact record for three independent minutes. Preserve original strategy/help. Eligible earlier work closes day 151; new day 151 work receives feedback afterward, day 152 revision and first judgment after revision. Carry actual records to days 152/153, no recollection; remaining teaching needs go to 154/155.
+Write picture feedback for ten after-class minutes each window day. Next day, child revisits only the named count stretch or revises the written tasks for three independent minutes. All thirty fact records stay filed until day 152 Revision, after the last ask. Preserve original strategy/help. Eligible earlier work closes day 151; new day 151 work receives feedback afterward, day 152 revision and first judgment after revision. Carry actual records to days 152/153, no recollection; remaining teaching needs go to 154/155.
 
 Supplies: one hundred large paper squares in ten loose groups, folded cover, hand-drawn domino/dot cards, optional frames and private count/fact sheets. Use counting-groups.md, daily partial practice, sealed exits, section 8.1 record/feedback/game/frames. No external hinge.
 
