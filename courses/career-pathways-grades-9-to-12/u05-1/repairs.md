@@ -7,7 +7,7 @@ version: draft 4, not ready, not yet taught
 credit: ours
 ---
 
-# Private repair strips
+# Individual repair strips
 
 Curio Class, invented for practice. Use only your row. Write on numbered paper. Open its separate check afterward.
 

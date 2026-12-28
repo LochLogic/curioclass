@@ -7,7 +7,7 @@ version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
-# Private practice turn
+# Interview practice turn
 
 Curio Class, invented for practice. Use a new duty from the chosen job card.
 
