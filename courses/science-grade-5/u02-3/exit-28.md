@@ -13,7 +13,7 @@ Name: ____________________
 
 **s02-X28**
 
-Invented for practice. In an invented orchard, caterpillars eat tree leaves. Small birds eat caterpillars. Water reaches roots and air reaches leaves. Draw a food web linking these organisms with incoming water and air.
+Invented for practice. In an invented orchard, caterpillars and beetles eat tree leaves. Small birds eat caterpillars and beetles. Water reaches roots and air reaches leaves. Draw a food web linking these organisms with incoming water and air. Label one producer and one consumer.
 
 ________________________________________________________________
 

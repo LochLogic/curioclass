@@ -18,15 +18,15 @@ Frozen water transports land material, accumulating it ahead. Label an evidence-
 
 Look-fors: water-land parts | transport/accumulation | observations
 
-Meets: Ice pushes stones into the forward ridge. | Not yet: Land, water, air. (A)
+Meets: The ice moved down and pushed the stones into a ridge in front. | Not yet: Land, water, air. (A)
 
 ## s05-R99-air
 
-Air acts on living leaves; start/stop effects support interaction with unseen air.
+Air acts on living leaves; the open and shut window effects support interaction with unseen air.
 
 Look-fors: air-life action | start/stop evidence
 
-Meets: Air bends leaves; they settle when it stops. | Not yet: Unseen air cannot act. (C)
+Meets: Moving air bends the leaves; they straighten when the window shuts. | Not yet: Unseen air cannot act. (C)
 
 ## s05-R99-distribution
 

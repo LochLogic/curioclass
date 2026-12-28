@@ -35,7 +35,7 @@ Keep this copy private. Accept equivalent answers, labels and exact dictation. U
 
 **s04-X28a** Indicate ribbon as farther by words or sketch. Example: The ribbon reached farther.
 
-**s04-X28b** Explain adding contact with the pad because it must precede pressing. Example: Add touching the pad because it comes before pressing.
+**s04-X28b** Add the pad step before pressing and explain why it helps, using either test result. Example: Add touching the pad first because the dry stamp made no dot.
 
 **s04-X28c** Clearly mark the left wheel as the one that spins. Example: Spins on the left wheel.
 

@@ -379,18 +379,18 @@ s04-P42-1,Everyone adopted the teaching.,,,x,Use the practice cue at the desk. A
 s04-P42-2,One traveler must reach every stop.,,,G,Use the practice cue at the desk. Accept equivalent wording.
 s04-P42-3,The envoy traveled to Rome.,,,AA,Use the practice cue at the desk. Accept equivalent wording.
 s04-P42-4,Zhang Qian founded Buddhism.,,,X,Use the practice cue at the desk. Accept equivalent wording.
-s04-P42-5,The envoy’s mission dates the first adoption.,,,X,Use the practice cue at the desk. Accept equivalent wording.
-s04-P43-1,The ridge prevents all travel.,,,Y,Use the practice cue at the desk. Accept equivalent wording.
+s04-P42-5,The envoy’s mission dates the first adoption.,,,x,Separate the date of a visit from evidence that anyone adopted the teaching.
+s04-P43-1,The ridge prevents all travel.,,,x,Find the opening and explain how it changes access without removing every travel cost.
 s04-P43-2,Indian iron means India governed the port.,,,Q,Use the practice cue at the desk. Accept equivalent wording.
 s04-P43-3,The entire trip used a single road.,,,Y,Use the practice cue at the desk. Accept equivalent wording.
 s04-P43-4,Every voyage took exactly one month.,,,x,Use the practice cue at the desk. Accept equivalent wording.
 s04-P44-2,Two copies prove two witnesses.,,,x,Use the practice cue at the desk. Accept equivalent wording.
 s04-P44-3,Every action requires military conquest.,,,F,Use the practice cue at the desk. Accept equivalent wording.
-s04-P44-5,Hearing another language establishes a border.,,,Q,Use the practice cue at the desk. Accept equivalent wording.
+s04-P44-5,Hearing another language establishes a border.,,,x,Separate evidence of language contact from evidence of political authority.
 s04-P45-1,Water always improves access.,,,x,Use the practice cue at the desk. Accept equivalent wording.
 s04-P45-2,The cost is every possible trip combined.,,,x,Use the practice cue at the desk. Accept equivalent wording.
-s04-P45-3,Seven bundles at three coins each.,,,J,Use the practice cue at the desk. Accept equivalent wording.
-s04-P45-4,The price alone gives the whole crossing.,,,J,Use the practice cue at the desk. Accept equivalent wording.
+s04-P45-3,Seven bundles at three coins each.,,,x,"Read quantity first and price second, with both units."
+s04-P45-4,The price alone gives the whole crossing.,,,x,Project the crossing to both axes.
 s04-P45-5,The lamp price alone shifts supply.,,,S,Use the practice cue at the desk. Accept equivalent wording.
 s04-P45-6,Only the fee changes.,,,J,Use the practice cue at the desk. Accept equivalent wording.
 s04-P45-7,Competition must make every price rise.,,,I,Use the practice cue at the desk. Accept equivalent wording.
@@ -403,14 +403,24 @@ s04-P46-6,Six coins means six percent.,,,L,Use the practice cue at the desk. Acc
 s04-P46-7,Divide by sixty-nine.,,,L,Use the practice cue at the desk. Accept equivalent wording.
 s04-P46-8,A price rise shifts demand.,,,S,Use the practice cue at the desk. Accept equivalent wording.
 s04-P46-9,The coins paid are the next best voyage.,,,x,Use the practice cue at the desk. Accept equivalent wording.
-s04-P47-1,Every crossing guarantees a profit.,,,H,Use the practice cue at the desk. Accept equivalent wording.
-s04-P47-2,Hiring falls but wages must rise.,,,I,Use the practice cue at the desk. Accept equivalent wording.
-s04-P47-3,Only sales change.,,,J,Use the practice cue at the desk. Accept equivalent wording.
+s04-P47-1,Every crossing guarantees a profit.,,,x,A crossing may improve access. Profit also depends on receipts and costs.
+s04-P47-2,Hiring falls but wages must rise.,,,x,Trace the lower demand crossing to the wage axis as well as the hiring axis.
+s04-P47-3,Only sales change.,,,x,Trace the new crossing to the price axis.
 s04-P47-4,The guide supplies money and hires the employer.,,,x,Use the practice cue at the desk. Accept equivalent wording.
 s04-P47-5,Competition always lowers wages.,,,I,Use the practice cue at the desk. Accept equivalent wording.
 s04-P48-1,The three keeps its value.,,,x,Use the practice cue at the desk. Accept equivalent wording.
-s04-P48-2,Only the amount borrowed changes.,,,J,Use the practice cue at the desk. Accept equivalent wording.
-s04-P48-3,One local coin costs five foreign coins.,,,T,Use the practice cue at the desk. Accept equivalent wording.
+s04-P48-2,Only the amount borrowed changes.,,,x,Read the annual interest rate as well as the amount lent.
+s04-P48-3,One local coin costs five foreign coins.,,,x,Identify the coin being bought. Divide local coins paid by foreign coins received.
 s04-P48-4,The exchange rate is just a number.,,,T,Use the practice cue at the desk. Accept equivalent wording.
 s04-P48-5,Interest is the amount lent.,,,K,Use the practice cue at the desk. Accept equivalent wording.
-s04-P48-6,The loans differ by three coins of principal.,,,K,Use the practice cue at the desk. Accept equivalent wording.
+s04-P48-6,The loans differ by three coins of principal.,,,x,Both borrowers receive the same principal. Compare the charges for its use.
+s04-P44-6,A pass removes every travel cost.,,,x,A crossing can still involve a steep climb.
+s04-P45-9,A higher lamp price shifts demand.,,,S,Use the practice cue at the desk. Accept equivalent wording.
+s04-P45-10,The amount borrowed is the price of credit.,,,K,Use the practice cue at the desk. Accept equivalent wording.
+s04-P46-10,All twelve coins are profit.,,,H,Use the practice cue at the desk. Accept equivalent wording.
+s04-P46-11,Every basket sells for nine.,,,R,Use the practice cue at the desk. Accept equivalent wording.
+s04-P46-12,A higher price alone shifts demand.,,,S,Use the practice cue at the desk. Accept equivalent wording.
+s04-P47-6,The guide hires the employer.,,,x,Use the practice cue at the desk. Accept equivalent wording.
+s04-P47-7,Only the price changes.,,,J,Use the practice cue at the desk. Accept equivalent wording.
+s04-P48-7,More coins raise their price.,,,x,Follow the increased supply crossing to the price axis at fixed demand.
+s04-P46-13,Four bundles per day at six coins per bundle.,,,x,Trace down to the quantity axis and left to the price axis. Read each unit again.

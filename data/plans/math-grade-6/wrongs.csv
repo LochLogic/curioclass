@@ -909,7 +909,7 @@ s05-P88-5,821 left,851-30,821,I,Subtracts the first width.
 s05-P88-6,831 left,851-20,831,I,Subtracts just twenty.
 s05-P88-7,50 groups,30+20,50,x,Combines first cuts from different rectangles.
 s05-P88-8,Width 20 leaves less.,,,x,Assumes a smaller first cut leaves a smaller area.
-s05-P89-1,33:17,,,x,Changes one entry only.
+s05-P89-1,42:19,,,x,Changes one entry only.
 s05-P89-2,Skip the place.,,,E,Omits the empty place.
 s05-P89-3,50 hundredths,5*10,50,x,Forgets the six hundredths in the dividend.
 s05-P89-4,27,2*10+7,27,E,Drops zero tens.

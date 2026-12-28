@@ -24,7 +24,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 - **Problem 1.** 1/6 × 5 = 5/6 mile.
 - **Problem 2.** 1/2 × 9 = 9/2 meters.
-- **Problem 3.** 1/10 × 9 = 9/10 liter.
+- **Problem 3.** 1/10 × 2 = 2/10 liter.
 - **Problem 4.** 1/5 × 6 = 6/5 yards.
 - **Finished early.** 12 meters.
 - A student may shade one part of each whole, or one equal share of the whole tape. Both are right.
