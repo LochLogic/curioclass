@@ -1,0 +1,39 @@
+---
+piece: blank
+course: us-history-i
+unit: 4.4
+version: draft
+credit: Curio Class originals and summaries. Historical quotations are public domain.
+audience: teacher
+---
+# Private scoring notes 4.4
+
+## s04-X60
+
+The account recalls carrying wood before table service. A recorder’s retrospective third-person framing under segregation could shape the words, so check whether Everette herself saw this as promotion or compare other accounts before generalizing.
+
+Accept equivalent evidence. Error H shows this response: The text reproduces every word exactly. Error AB shows this response: Later memories show nothing.
+
+## s04-X61
+
+The diary records transport arrangements. Ask a visiting speaker whether the wagon actually arrived. Allow another specific view tied to a gap.
+
+Accept equivalent evidence. Error H shows this response: The oldest is automatically best. Error K shows this response: Two printings prove the visit.
+
+## s04-X62
+
+In line 1 he copied shipyard letters to teach himself writing despite controls. That cannot show how others learned or how common those opportunities were.
+
+Accept equivalent evidence. Error Y shows this response: Writing automatically ended his enslavement. Error T shows this response: Only armed rebellion counts.
+
+## s04-X63
+
+a. Both accounts describe seizing weapons from storage. Neither establishes each person’s intent or independence of the reports. b. Both put abolition into public policy at different stages. Neither proves enforcement in every district. c. Turner links Hark to preparations and the court treats Hark as involved. The conviction alone cannot verify the meal or Hark’s reasons. d. Both locate a safety check at the box by knocking, from inside and outside. They cannot establish what happened at each earlier stop. e. The Maryland gathering was broken up and Virginia law authorized interference with group instruction. Neither demonstrates how often such intervention succeeded.
+
+Accept equivalent evidence. Error K shows this response: Two accounts prove every motive.
+
+## s04-X64
+
+The log places both guests there that night. They reached shelter together, without confirmation of every earlier step or motive.
+
+Accept equivalent evidence. Error V shows this response: There are two papers. Error H shows this response: The log confirms every motive.
