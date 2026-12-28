@@ -56,3 +56,11 @@ day,idea,kind,note
 55,A carbon arrow carries no fixed feeding percentage.,picture is enough,Read the two units aloud at one boundary.
 56,The growth share at one level becomes the whole at the next.,hidden,Read each annual transfer in its own row.
 57,A carbon route can remain sound even when the energy route needs repair.,moves,Check the two paths separately.
+58,A change in food can affect a later count.,hidden,Survival and the number of young connect food now to a later population.
+59,Changing area changes the meaning of a total.,picture is enough,Equal patches make a smaller total with greater support per patch visible.
+60,Both rates act on the same starting count.,hidden,Trace the birth and death shares back to the same row entry.
+61,Today’s output determines the next branch.,moves,Follow the end of one year back to the start of the next before selecting a rate.
+62,Repeated steps can move above and below a changing limit.,many tries,A shared count selects opposite rates when the two resource thresholds differ.
+63,A species seen in several plots counts once in a combined list.,picture is enough,A repeated symbol represents another individual of a kind already present.
+64,The same gain represents different shares of different starting counts.,hidden,Place each gain above its own starting mean before comparing percentages.
+65,A precise estimate from one habitat can miss another habitat entirely.,hidden,The map separates a change in coverage from a change at the original plots.

@@ -388,3 +388,47 @@ s05-E3,The old total proves full recovery,,,E,Use only for this reasoning.
 s05-E4,Food differences cannot matter because helpers did better,,,F,Use only for this reasoning.
 s05-E4,Birds decide to evolve,,,G,Use only for this reasoning.
 s05-E4,The species is safe forever,,,H,Use only for this reasoning.
+s05-P58-1,Heat from the grazer supplies the leaf again.,,,x,Check the marked step against the original record.
+s05-P58-2,A missing estimate means no animals.,,,x,Check the marked step against the original record.
+s05-P58-3,The decline proves that all eaters died from hunger.,,,F,Consider a second cause.
+s05-P58-4,The survey measured exactly why moose survived.,,,F,Consider a second cause.
+s05-P58-5,Two curves prove that predators alone caused the crash.,,,F,Consider a second cause.
+s05-P59-1,The first animal must have attracted the second.,,,F,Consider a second cause.
+s05-P59-2,The three points prove food was the only cause.,,,F,Consider a second cause.
+s05-P59-3,A regional total describes each pond equally well.,,,D,Trace where the observations were made.
+s05-P59-4,One edge describes competition across both belts.,,,D,Trace where the observations were made.
+s05-P59-5,The larger total means greater support per patch.,,,B,Compare equal areas.
+s05-P60-1,The first area supports more per patch because 360 exceeds 210.,,,B,Compare equal areas.
+s05-P60-2,The loss is 4% of 165.,,,x,Check the marked step against the original record.
+s05-P60-3,The population cannot pass 425.,,,A,Check which rate the starting count selects.
+s05-P60-4,All three starts must end below the switch.,,,A,Check which rate the starting count selects.
+s05-P60-5,The year must end at the switch.,,,A,Check which rate the starting count selects.
+s05-P61-1,The end must equal 425.,,,A,Check which rate the starting count selects.
+s05-P61-2,The second gain is larger because 42 is larger.,,,x,Check the marked step against the original record.
+s05-P61-3,A smaller birth rate must cause a decline.,,,x,Check the marked step against the original record.
+s05-P61-4,A close fit proves that only births changed.,,,F,Consider a second cause.
+s05-P61-5,The second year stops at 425.,,,A,Check which rate the starting count selects.
+s05-P62-1,The two increases prove food caused both.,,,F,Consider a second cause.
+s05-P62-2,The 73 shoots are this season’s production.,,,x,Check the marked step against the original record.
+s05-P62-3,The second count instantly becomes 550.,,,A,Check which rate the starting count selects.
+s05-P62-4,Both paths must follow the same rule branch at 594.,,,A,Check which rate the starting count selects.
+s05-P62-5,The single patch establishes recovery everywhere.,,,D,Trace where the observations were made.
+s05-P63-1,The rate cannot change because support is fixed.,,,A,Check which rate the starting count selects.
+s05-P63-2,The station represents every stream.,,,D,Trace where the observations were made.
+s05-P63-3,The change proves drying alone caused the loss.,,,F,Consider a second cause.
+s05-P63-4,There are 6 species.,,,C,Count distinct kinds separately.
+s05-P63-5,Use the garden sum as the mean.,,,x,Check the marked step against the original record.
+s05-P63-6,Use the stem gains as species gains.,,,C,Count distinct kinds separately.
+s05-P64-1,Six dots mean six species.,,,C,Count distinct kinds separately.
+s05-P64-2,Use 33 as the whole.,,,x,Check the marked step against the original record.
+s05-P64-3,Divide both gains by the same starting value.,,,x,Check the marked step against the original record.
+s05-P64-4,Use 16 and 15 as the starting means.,,,x,Check the marked step against the original record.
+s05-P64-5,Adding both plot counts gives 5 different species.,,,C,Count distinct kinds separately.
+s05-P64-6,Every watershed plot improved just like the garden.,,,D,Trace where the observations were made.
+s05-P65-1,Roadside cover describes every slope.,,,D,Trace where the observations were made.
+s05-P65-2,The root proves that the whole plant lost carbon.,,,D,Trace where the observations were made.
+s05-P65-3,The path sample already settles every bank.,,,D,Trace where the observations were made.
+s05-P65-4,The wider route makes the first observations false.,,,D,Trace where the observations were made.
+s05-P65-5,Five plants mean five kinds.,,,C,Count distinct kinds separately.
+s05-P65-6,The path results apply to the lower bank too.,,,D,Trace where the observations were made.
+s05-P65-7,The differences prove erosion was the only cause.,,,F,Consider a second cause.
