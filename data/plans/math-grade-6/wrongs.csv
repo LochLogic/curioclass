@@ -765,3 +765,29 @@ s04-P79-14,39/2 boxes.,13*F(3;2),39/2,L,Includes a partial box.
 s04-P79-15,77/64 groups.,F(11;8)*F(7;8),77/64,C,Multiplies both fractions.
 s04-P79-16,21/20 units.,F(7;8)*F(6;5),21/20,G,Uses only one triangle.
 s04-P79-17,64/75 unit.,F(16;15)*F(4;5),64/75,C,Multiplies volume by base area.
+sC-W80,20,20,20,F,Unit 3. Uses the rate as the amount.
+sC-A80,211 square meters,17*11+6*4,211,I,Unit 1. Adds the cutout.
+sC-B80a,13 and 18 dots,8+5|8+10,13|18,B,Unit 2. Adds the same amount to both columns.
+sC-B80b,"The first point is (8, 5).",8|5,8|5,E,Unit 2. Swaps the axes.
+sC-B80c,"Yes, add 2 to both counts.",7-5,2,B,Unit 2. Treats equal additions as scaling.
+sC-C80a,1/13 meter per second,F(7;91),1/13,A,Unit 3. Keeps the original units on the reciprocal.
+sC-C80b,224 meters per second,16*14,224,D,Unit 3. Keeps the time divisor.
+sC-C80c,The smaller pack wins at $24.,24,24,K,Unit 3. Compares package totals.
+sC-C80d,23/3 feet and 29 yards,F(23;3)|87/3,23/3|29,C,Unit 3. Divides to count smaller units.
+sC-D80a,35 tiles,35,35,F,Unit 3. Reads the rate as a count.
+sC-D80b,42 tiles,42,42,G,Unit 3. Treats the given part as the whole.
+sC-D80c,400/3 percent,F(76;57)*100,400/3,H,Unit 3. Reverses part and whole.
+sC-E80a,26/39 minute per badge,F(26;39),26/39,A,Unit 3. Uses the count per minute.
+sC-E80b,38 badges,26+12,38,B,Unit 2. Adds twelve instead of preserving the rate.
+sC-R81w,40,40,40,F,Unit 3. Reads a rate as an amount.
+sC-R81a,282 cm²,19*13+5*7,282,I,Unit 1. Adds the hole.
+sC-R81b,"The first point is (11, 6).",11|6,11|6,E,Unit 2. Reverses coordinates.
+sC-R81c,Equal because both counts rose by 7.,13-6,7,B,Unit 2. Assumes an equal increase keeps the ratio.
+sC-R81d,192 m/s,12*16,192,D,Unit 3. Keeps the time divisor.
+sC-R81e,2/3 and 1/2 dollar per clip,F(14;21)|F(19;38),2/3|1/2,A,Unit 3. Quotes clips per dollar as dollars per clip.
+sC-R81f,1029 rolls,147*7,1029,C,Unit 3. Multiplies to count larger units.
+sC-R81g,44 pieces at 100%,44,44,G,Unit 3. Starts with the part as the whole.
+sC-R81h,800/3 percent,F(88;33)*100,800/3,H,Unit 3. Divides all by striped.
+sC-R81i,55/12 complete lengths,F(11;6)*F(5;2),55/12,L,Unit 4. Counts part of a length as usable.
+sC-R81j,3 meters,F(9;4)*F(4;3),3,J,Unit 4. Uses just one base edge.
+sC-X81,0.60 × 51 = 30.6 sticks,F(60;100)*51,30.6,G,Unit 3. Takes a percent of the given part.

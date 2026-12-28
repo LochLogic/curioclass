@@ -163,3 +163,7 @@ Division repair cues,79,79,private folder,student,Collect before retry.,no
 Short key 71,71,71,teacher file,room,Display only after all independent papers are collected.,no
 Short key 78,78,78,teacher file,room,Display after collection only when all independent work is in.,no
 Share record,76,76 77 78 79,private folder,student,Use the Exit box on side 2 of day 76. Collect before giving the half slip.,no
+Station sheet,80,80 81,private folder,student,Keep both sides with numbered graph paper. Return with cues.,no
+Retry choices,81,81,private folder,student,Keep notebook responses separate from the exit.,no
+Exit slip 81,81,81 82,private folder,student,Return during mixed practice.,no
+Station and retry key,80,80 81,teacher file,room,Keep private through all sittings.,no
