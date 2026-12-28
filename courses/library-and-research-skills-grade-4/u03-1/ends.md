@@ -23,7 +23,7 @@ ______________________________________
 
 ______________________________________
 
-For your interview, ask about the ends of the bridge.
+You might ask about the ends of the bridge.
 
 Show your opening privately. Whisper your next question to the adult first. Wait for each signal.
 

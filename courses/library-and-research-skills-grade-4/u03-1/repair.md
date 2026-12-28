@@ -9,25 +9,31 @@ credit: Curio Class
 
 Number ____
 
-Invented practice. Use only your part. Take five minutes per row.
+Invented practice. Use only your part. Take five minutes per round.
 
 Work alone for two minutes. Compare for one minute each. Revise for one minute.
 
 **Plan**
+
+Spend one draft minute on the question and one on the matching strip test.
+With no miss, sketch two possible results instead of fixing strips.
 
 Match each question to votes or dated sketches. What would you do first to get that evidence?
 
 1. Which story should we repeat? Three voted for drums. Two skipped voting.
 2. Which spot changed? Two spots changed. A third was hidden.
 
-For overclaims, use these votes instead. Two children skipped each vote.
+For overclaims, do only these votes. Two children skipped each vote.
 
 1. Drums got 4 votes, bells got 3 and flutes got 2.
 2. Drums got 6 votes, bells got 2 and flutes got 1.
 
 A choice can lead without getting most votes. Most means more than half. Drums need more votes than bells and flutes together. For each vote, fix “Everyone chose drums.” Say whether most voters chose drums and whose views are missing.
 
-Compare water rising on equal paper strips. Start together and time water reaching matching lines. Fix a head start, then uneven lines. Explain each fix.
+Compare water rising on equal paper strips. Fix each test and explain why.
+
+1. One strip gets a head start.
+2. One finish line is higher.
 
 **Questions**
 
@@ -43,10 +49,9 @@ Write your own opening privately. Speak only the checked pair. Compare what each
 
 Switch readers. Signal when finished. Check your wait, say-back or role note. Explain and fix a missed detail.
 
-For follow-ups, underline one detail per reply. In your two minutes, privately write your own open question about it on scrap. Then compare with the matching question below and revise privately. Say only the checked question.
+**Follow-ups only**
 
-1. “How would the pause help listeners?”
-2. “What would distinguish the speakers?”
+Underline one detail per reply. Privately write an open question about it on scrap before comparing. Compare with the adult’s example and revise privately. Say only the checked question.
 
 **Waiting practice only**
 

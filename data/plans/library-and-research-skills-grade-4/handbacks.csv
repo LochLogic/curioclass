@@ -91,10 +91,10 @@ from_day,to_day,what,where,minutes,error,note
 16,17,s03-X16,own,5,A,Trace the claim to the evidence.
 16,17,s03-P16-1 s03-P16-2,own,0,,Check in class as students respond. Return practice with the exit in the same folder. Use one cue on the first missed step during that return.
 17,18,s03-X17,own,5,B,Test whether yes alone would do.
-17,18,s03-P17-1 s03-P17-2,own,0,,Check in class as students respond. Return practice with the exit in the same folder. Use one cue on the first missed step during that return.
+17,18,s03-P17-1 s03-P17-2 s03-P17-3 s03-P17-4,own,0,,Return the assigned story or schoolyard edits with the other practice and exit. Use one cue on the first missed step.
 18,19,s03-X18,own,5,C,Match the meaning to the speaker.
 18,19,s03-P18-2,own,0,A,Same notebook return as the exit. Repair only the first missed link.
-18,19,s03-P18-1,own,0,,Check in class as students respond. Return practice with the notebook in the same folder. Use one cue on the first missed step during that return.
+18,19,s03-P18-1 s03-P18-3 s03-P18-4,own,0,,Check the survey or observation match in class. Return the assigned practice with the notebook. Use one cue on the first missed step.
 19,20,s03-X19,Set-up,1,A,Trace the claim to the evidence.
 19,20,s03-P19-3,Set-up,0,A,Same notebook return as the exit. Repair only the first missed link.
 19,20,s03-P19-1 s03-P19-2,Set-up,0,,Check in class as students respond. Return practice with the notebook in the same folder. Use one cue on the first missed step during that return.
@@ -116,5 +116,5 @@ from_day,to_day,what,where,minutes,error,note
 21,22,s03-P21-1,Warm-up,0,,Check in class as students respond. Return practice with the assigned retry in the same folder. Use one cue on the first missed step during that return.
 16,17,s03-P16-3 s03-P16-4,own,0,,Check in class and return with the other practice in the same folder and time.
 19,20,s03-P19-4,Set-up,0,,Check in class and return with the other practice in the same folder and time.
-21,22,s03-P21-2,Warm-up,0,,Check in class and return with the other practice in the same folder and time.
+21,22,s03-P21-2 s03-P21-3 s03-P21-4 s03-P21-5,Warm-up,0,,Return only the practice used for the assigned repair with the retry. Share its two minutes and cue.
 16,17,s03-P16-5,own,0,,Discuss during the sketch model. Return with the other practice.

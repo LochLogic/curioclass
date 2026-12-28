@@ -13,7 +13,7 @@ Invented practice. Match the three jobs you hear to their work.
 
 Map ____ Wet marks ____ Total ____
 
-Edit these together. Star three for the interview.
+Rewrite each question to invite an idea. Star three for the interview.
 
 Look by the gate?
 
