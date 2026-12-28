@@ -3123,3 +3123,14 @@ Lemay: "please make any improvements needed for what didnt go so well."
 - **The mark, set beforehand.** Counted per lesson, since sections run from 2 to 12: at most 1.0 serious fault a lesson at
   Claude's final read (first set 1.4). A result above that means the checks are not improving and the lead proposes the
   next change. The new checks stay on in either case.
+
+## 2026-12-27: One last Codex fix after its last check (Lemay: "yes. please add that final Codex fix for all the lanes?")
+
+- **The second set's result.** Four sections, 14 lessons (World History I 6.2, civics 3.2, World History II 2.3, SEL 11.2): 21
+  serious faults at Claude's final read, 1.5 a lesson, so the mark of 1.0 set beforehand was missed.
+- **Why this change.** Codex's own last check had already named 10 of the 21, but the three fix rounds were used up, so they
+  reached Claude unfixed. The other 11 come to about 0.8 a lesson.
+- **The change.** When the loop ends on a failed check, Codex fixes what that check found, with no Codex check after it.
+  Three fix rounds stay; this comes after them. Claude's full final read of every section stays, and now also reads the last fixes.
+- **Where.** On for every lane by default in scripts/codex_lane.py (CURIO_LAST_FIX=0 turns it off). Paused lanes take it when
+  they restart.

@@ -103,7 +103,7 @@ Private number strip,49,49 58,folder,student,Separate blank scrap each sitting. 
 Short key 49,49,49,teacher file,room,Display only after all work is collected.,no
 Short key 58,58,58,teacher file,room,Display only after all work is collected.,no
 Response cues,50,50 51,teacher file,room,Copy on the backs of the slips.,no
-Repair sheet 59,59,59,folder,student,One per student. Put away before the retry.,no
+Repair sheet 59,59,59,teacher file,room,Display one cue at a time for notebook copies. Cover before the retry.,no
 Exit slip 40,40,40 41,folder,student,One half slip each. Return privately.,no
 Exit slip 41,41,41 42,folder,student,One half slip each. Return privately.,no
 Practice sheet 41,41,41,folder,student,One copy each. Keep separate from the exit.,no
@@ -119,9 +119,9 @@ Check sheet 49,49,49,folder,student,Fresh student page each. Two separate sheets
 Mid-unit responses,49,49 50 51 52,private file,student,Give written feedback before revision. Score once afterward.,yes 51
 Exit slip 50,50,50 51,folder,student,One half slip each. Return privately.,no
 Exit slip 51,51,51 52,folder,student,One half slip each. Return privately.,no
-Practice sheet 51,51,51,folder,student,One copy each. Keep separate from the exit.,no
+Practice sheet 51,51,51,teacher file,room,Display for notebook copies. Keep separate from the exit.,no
 Exit slip 52,52,52 53,folder,student,One half slip each. Return privately.,no
-Practice sheet 52,52,52,folder,student,One copy each. Keep separate from the exit.,no
+Practice sheet 52,52,52,teacher file,room,Display for notebook copies. Keep separate from the exit.,no
 Exit slip 53,53,53 54,folder,student,One half slip each. Return privately.,no
 Exit slip 54,54,54 55,folder,student,One half slip each. Return privately.,no
 Exit slip 55,55,55 56,folder,student,One half slip each. Return privately.,no
