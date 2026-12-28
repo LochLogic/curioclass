@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut apart before class. Offer extras and blanks. Children may assign any meaning or draw their own. Reset after each turn.
+teacher_note: Use this sheet as a teacher pattern. Stack-cut neutral shapes from unprinted scrap before class. Include a rectangle, a person shape and blanks per child. Offer extras. Children may assign any meaning or draw their own. Reset after each turn.
 ---
 # Loose shapes for stories
 

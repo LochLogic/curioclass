@@ -13,4 +13,6 @@ If kindergarten unit 6 was skipped, spend the first ten minutes on “my goal, o
 
 Read or sign every line. Offer a public pass, a private turn, loose shapes or a scribe. Accept any language. Model first, let pairs hold cues next and put them away before independent application and exits. At work time say “I can try, then ask.” At home an adult takes the other role and offers a new solo scene.
 
-Never ask about personal struggles, family, health or conduct. Know the reporting route and counselor. Listen privately without probing or promising secrecy. Report promptly, involve the counselor and name the next adult. At home follow the health guide's disclosure steps.
+Never ask about personal struggles, family, health or conduct. Know the reporting route and counselor. Listen privately without probing or promising secrecy. Report promptly, involve the counselor and name the next adult.
+
+**At home.** Never handle a disclosure alone. If your child describes harm, listen privately without probing or promising secrecy. Involve another trusted adult and tell your child who will help next. In the US, call the National Child Abuse Hotline at 1-800-422-4453 for guidance about suspected abuse. For an emotional crisis, call [988](tel:988).
