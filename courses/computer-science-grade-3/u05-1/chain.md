@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-3
 unit: 5.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # Parked bus
@@ -40,14 +40,16 @@ How can the driver use the screen to answer the rider? Give a reason.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="80" viewBox="0 0 600 80" role="img" aria-label="Weather screen, closed chart, building plan and stock list"><g transform="translate(0 0)" stroke="#102938" stroke-width="2.4" stroke-linejoin="round" fill="none"><path d="M16 20a10 10 0 1 0 20 0a10 10 0 1 0 -20 0 M9 65v-21q17 -19 34 0v21 M26 45l21 10 16 -10 M65 9h73v54H65z M102 63v7h22 -44 M73 29l12 -9 13 16 21 -13 M75 51h48"/></g><g transform="translate(150 0)" stroke="#102938" stroke-width="2.4" stroke-linejoin="round" fill="none"><path d="M16 20a10 10 0 1 0 20 0a10 10 0 1 0 -20 0 M9 65v-21q17 -19 34 0v21 M26 45l21 10 16 -10 M65 60V13h54v47z M75 13v47 M86 32h20 M96 22v20"/></g><g transform="translate(300 0)" stroke="#102938" stroke-width="2.4" stroke-linejoin="round" fill="none"><path d="M16 20a10 10 0 1 0 20 0a10 10 0 1 0 -20 0 M9 65v-21q17 -19 34 0v21 M26 45l21 10 16 -10 M65 9h73v54H65z M102 63v7h22 -44 M76 20h46v32h-46z M98 20v22 M98 37h24"/></g><g transform="translate(450 0)" stroke="#102938" stroke-width="2.4" stroke-linejoin="round" fill="none"><path d="M16 20a10 10 0 1 0 20 0a10 10 0 1 0 -20 0 M9 65v-21q17 -19 34 0v21 M26 45l21 10 16 -10 M65 9h73v54H65z M102 63v7h22 -44 M75 21h45 M75 33h45 M75 45h45 M111 15v40"/></g></svg>
 
-Ana and Maya are women. Ben and Luis are men. Farmers watch weather. Farm maps can show soil moisture. Nurses keep records. A chart can be on a screen. Builders follow plans. Shop workers track stock.
+Ana and Maya are women. Ben and Luis are men. Farmers watch the weather. Nurses keep records. Builders measure openings. Shop workers count goods.
 
-| Worker and tool | Result |
+**Tools, left to right.** Weather screen / Closed chart on screen / Tablet with plans / Digital stock list.
+
+| Worker | Result |
 |---|---|
-| Ana on a farm, weather screen | Know how wet the soil is after rain |
-| Ben in a rural clinic, closed chart on screen | Find the right record |
-| Maya at a town building site, tablet | Place a door |
-| Luis in a town shop, stock list | Know what is left |
+| Maya at a town building site | Place a door |
+| Luis in a town shop | Know what is left |
+| Ana on a farm | Know how wet the soil is after rain |
+| Ben in a rural clinic | Find the right record |
 
 **On your own.** Use the new jobs. Copy one wrong action. __________
 

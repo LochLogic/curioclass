@@ -334,7 +334,7 @@ s05-P32-2,Stripe first.,,,C,Compare actions and dates.
 s05-P32-3,It shows storms.,,,E,Look for a person’s difficulty.
 s05-P28-6,A coach likes sports.,,,B,Connect the job to what the program does.
 s05-P28-7,"The first stop will still be Oak on the display, so the driver will say Oak.",,,A,Distinguish the stop given from the first stop shown.
-s05-P28-8,Ben should read the plans.,,,A,Test each action against the result.
+s05-P28-8,Ben uses the stock list to find the clinic record and reads the plans.,,,A,Test each tool and action against the worker’s result.
 s05-P29-5,Counting frame first.,,,C,Compare only the two dates shown.
 s05-P29-6,Compare soil readings.,,,A,Follow Leaf to its first stop.
 s05-P29-7,"No, the screen is covered.",,,F,Trace the printed stops.
@@ -346,7 +346,7 @@ s05-P30-7,The bag gets full.,,,D,Trace the reader arrow and show the card action
 s05-P30-8,All shops stopped taking cash.,,,G,Check the store list.
 s05-P30-9,Everyone wants to speak.,,,x,Allow any reason for choosing another method.
 s05-P30-10,The map always knows.,,,x,Accept any matching help and limit from one pair.
-s05-P32-7,A blank screen.,,,B,Show a result of using the program.
+s05-P32-7,"For “Cash is gone,” my arrow points to Work.",,,x,Check for a missing arrow or the wrong destination. A sorting miss alone does not identify a content error.
 s05-P32-8,Without the screen there can be no door.,,,F,Check the result both ways.
 s05-P32-9,The example proves it.,,,G,Limit the claim to the evidence.
 s05-P32-10,The tap replaced all cash.,,,G,Check the recent list.

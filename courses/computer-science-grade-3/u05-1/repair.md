@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-3
 unit: 5.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Repair and retry
@@ -20,9 +20,13 @@ Invented for practice. Follow your repair numbers. Keep marked work private.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="150" height="80" viewBox="0 0 150 80" role="img" aria-label="A sign on a drawing screen"><g transform="translate(0 0)" stroke="#102938" stroke-width="2.4" stroke-linejoin="round" fill="none"><path d="M16 20a10 10 0 1 0 20 0a10 10 0 1 0 -20 0 M9 65v-21q17 -19 34 0v21 M26 45l21 10 16 -10 M65 9h73v54H65z M102 63v7h22 -44 M78 24h32v-8l20 17 -20 17v-8H78z"/></g></svg>
 
-Sketch what the drawing program did.
+Sketch what the drawing program did. Point your arrow from the mistake to its repair.
+
+<div style="text-align:center"><b>Mistake</b></div>
 
 {small}
+
+<div style="display:flex;justify-content:space-between"><b>Work</b><b>Time</b><b>Purpose</b></div>
 
 ## Work
 
@@ -64,7 +68,7 @@ What difficulty does the crew face? __________
 
 Uncover the forecast. Test your idea. __________
 
-**Account repair.** A caller holds books in both hands. In 2022 people asked a helper questions aloud.
+**Account repair.** A caller holds books in both hands. A study published in 2022 describes people asking a voice helper questions aloud.
 
 What does the caller need? Explain with a detail from the 2022 account.
 
