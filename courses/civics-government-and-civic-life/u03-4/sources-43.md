@@ -26,4 +26,4 @@ Alone, invented for practice. The constitution lets passenger claims begin in th
 
 Request ______ → constitutional grant ______ → filing rule ______ → decision still needed ______
 
-Back to Marbury. Add a review arrow. Explain why a preference alone cannot settle this conflict. ______________________
+Back to Marbury. Add a review arrow. Would a different preference about the appointment change the constitutional limit? Explain. ______________________

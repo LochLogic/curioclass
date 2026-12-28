@@ -4,6 +4,7 @@ course: civics-government-and-civic-life
 unit: 3.4
 version: draft
 credit: ours
+teacher_note: Back sheet one with evidence through 4a. Hold sheet two with 4b through 8 until everyone closes 4a.
 ---
 # Evidence
 
@@ -26,6 +27,8 @@ Cases invented for practice. Curio Class paraphrases. US originals public domain
 **3/5** Congress funds weather stations. Treasury staff collect taxes. The President directs lawful disaster operations. District court decides a challenge. Supreme Court reviews it.
 
 **4a** Public library funding bill.
+
+<hr style="break-after: page">
 
 **4b** Weather warning bill vetoed. S. Convention, 1787, I.7. Lawmaking rules for officials. After both chambers pass the same bill, it goes to the President. If returned with objections, each chamber must reconsider it; two thirds in each can enact it despite those objections.
 

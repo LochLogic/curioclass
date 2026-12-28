@@ -4,7 +4,7 @@ course: civics-government-and-civic-life
 unit: 3.4
 version: draft
 credit: ours
-teacher_note: Display only the current paragraph. Keep later questions out of view.
+teacher_note: Display only the current paragraph. Release sheet two at 4b only after everyone closes 4a.
 ---
 # Questions
 
@@ -12,7 +12,7 @@ teacher_note: Display only the current paragraph. Keep later questions out of vi
 body.student p { break-inside: avoid; }
 </style>
 
-Number both sheets alike. Use phrases, initials or arrows. Use blank continuation paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Follow the row directions when you reach question 6.
+Number sheets alike. Use phrases, initials or arrows. Use extra paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Follow row directions at 6.
 
 **1.** Replace the exhibit in phrases. Give the six aims. Give each article’s job. Summarize all ten amendments by group. Why were the first ten amendments added? Give the proposal and adoption dates.
 
@@ -20,7 +20,7 @@ Number both sheets alike. Use phrases, initials or arrows. Use blank continuatio
 
 **3/5.** Label each actor’s branch. Describe each branch’s general job. Justify the agency and lower court placements. Give the branches in actor order. Give jobs in legislative, executive and judicial order. Keep 3/5 closed from 4a onward.
 
-**4a.** Trace introduction through presentment. Include referral, a hearing, committee options and both floor votes. Show how differences can be settled. Mark possible stops. Explain why the hearing cannot enact the bill.
+**4a.** Trace introduction through presentment. Include referral, a hearing, committee options and both floor votes. Show how differences can be settled. Mark possible stops. Explain why the hearing cannot enact the bill. Close 4a before taking sheet two.
 
 **4b.** Use S to explain the return, which chamber reconsiders first and the threshold for success, including who counts and quorum. Give Congress one power and its constitutional boundary. Canvass means ask about support. Match each row to its best role. Write bank numbers. How do whips seek support? What can’t they require? Show where agencies may sit. Place all six services by department. Mark both routes for the Coast Guard exception. Give one presidential power and limit. Explain Senate confirmation. Explain impeachment through trial, including the vote for removal.
 

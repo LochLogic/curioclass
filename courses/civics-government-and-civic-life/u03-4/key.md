@@ -9,7 +9,7 @@ credit: ours
 
 Accept equivalent supported answers. Score each error once. Follow consistent reasoning from earlier responses. Read the headings and printed asks aloud. Read the timed directions for day 46 exactly as printed below.
 
-Use the numbered student page beside Evidence 46. Read the joint 3/5 prompt for E3 and E3b. Read 4a for E4 and 4b for E5. Put folders away. Say “Use phrases, initials or arrows. Use blank continuation paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Follow the row directions when you reach question 6.” Read each ask at its timed start. Read S and N verbatim. Read the role bank aloud. Explain that canvass means ask about support. Read the short printed cues aloud. Only at 3/5 read “Give the branches in actor order. Give jobs in legislative, executive and judicial order.”
+Give only sheet one through 4a. Read the joint 3/5 prompt for E3 and E3b. Read 4a for E4 and 4b for E5. Put folders away. Say “Number sheets alike. Use phrases, initials or arrows. Use extra paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Follow row directions at 6.” Read each ask at its timed start. Read S and N verbatim. Read the role bank aloud. Explain that canvass means ask about support. Read the short printed cues aloud. Only at 3/5 read “Give the branches in actor order. Give jobs in legislative, executive and judicial order.”
 
 1. Replace the exhibit in phrases. Give the six aims. Give each article’s job. Summarize all ten amendments by group. Why were the first ten amendments added? Give the proposal and adoption dates.
 
@@ -19,7 +19,9 @@ Use the numbered student page beside Evidence 46. Read the joint 3/5 prompt for 
 
 Close the 3/5 response before continuing. Keep it closed.
 
-4a. Trace introduction through presentment. Include referral, a hearing, committee options and both floor votes. Show how differences can be settled. Mark possible stops. Explain why the hearing cannot enact the bill.
+4a. Trace introduction through presentment. Include referral, a hearing, committee options and both floor votes. Show how differences can be settled. Mark possible stops. Explain why the hearing cannot enact the bill. Close 4a before taking sheet two.
+
+Once everyone closes 4a, release sheet two with S and the bank as you begin reading 4b. No changes to sheet one.
 
 4b. Use S to explain the return, which chamber reconsiders first and the threshold for success, including who counts and quorum. Give Congress one power and its constitutional boundary. Match each row to its best role. How do whips seek support? What can’t they require? Show where agencies may sit. Place all six services by department. Mark both routes for the Coast Guard exception. Give one presidential power and limit. Explain Senate confirmation. Explain impeachment through trial, including the vote for removal.
 
