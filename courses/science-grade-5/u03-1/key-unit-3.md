@@ -256,11 +256,11 @@ Expected wrong answers: Two changes isolate temperature. (I): I: Changing two co
 
 ## s03-E4b
 
-Answer: Four points: two for accurate repeated treatment/control and changed dissolving interpretation; two for explaining how these support formation, without identifying the solid or claiming it existed before filtering. The fresh-water portions are equal small portions of each starting powder and the collected solid.
+Answer: Four points, one for each step. Mixing X and Y made a lasting solid in all three trials, while the controls stayed clear. The starting powders dissolve, but the collected solid does not. A solid with a different property, made only when X and Y mix, supports a new substance. Any one true limit earns the last point. The solid was not there before mixing; filtering only collected it. The fresh-water portions are equal small portions of each starting powder and the collected solid.
 
-Look-fors: accurate repeated property interpretation /2 | evidence-linked formation account and identity limit /2
+Look-fors: says the mixed trials all made a lasting solid while the controls stayed clear /1 | says the starting powders dissolve but the collected solid does not /1 | explains how these results support a new substance forming /1 | names one true limit of the evidence, such as what the solid is, whether it is safe, or what would happen at another temperature /1
 
-Samples: Meets: Only mixed X/Y makes lasting solid across repeats. Different dissolving supports new material without identifying it; filtering collected it after mixing. | Not yet: Filtering proves the solid existed before mixing.
+Samples: Meets: All three X and Y mixes made a solid that lasted. The controls stayed clear. The powders dissolve, but the solid does not. The solid has a different property, so it supports a new substance. The tests do not tell what the solid is. | Not yet: Filtering proves the solid existed before mixing.
 
 Expected wrong answers: Any mixture automatically makes new material. (E): E: Every mixture makes a new substance.; Filtering alone determines whether material is new. (H): H: Reversibility alone determines whether a new substance formed.
 

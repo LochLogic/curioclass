@@ -22,11 +22,11 @@ Does not yet: The bird gets food energy straight from sunlight
 
 ## s02-X35
 
-Plant-made grain provides chick growth/repair material and energy originally captured from sunlight. The nearby plant is context, not a hidden second ask.
+The chick's body uses matter in the grain to grow and to repair itself. It uses the energy to move, keep warm or grow. The grain plant captured sunlight and stored its energy in the grain. The nearby plant is context, not a hidden second ask. Building new body parts, such as feathers or muscle, counts as growth.
 
-Look for: food material for growth and repair | food energy traced to sunlight through plants
+Look for: two uses of the matter: growth and repair of the body | one use of the energy, such as moving, keeping warm or growing | a plant captured the energy from sunlight and stored it in the grain
 
-Meets: Grain supplies matter to build and repair the chick. Its energy originally came from sunlight captured by plants.
+Meets: The matter in the grain helps the chick grow and repair its body. The energy helps it move. The grain plant captured sunlight and stored the energy in the grain.
 
 Does not yet: Food provides energy but no body material
 

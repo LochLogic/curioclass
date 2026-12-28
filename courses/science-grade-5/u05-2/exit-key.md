@@ -16,9 +16,9 @@ Check each child's independent paper. On 89 collect X89-2 with X89-1 in the Exit
 
 ## s05-X89-1
 
-Moving water carried the loose grains from beside the berm, left around the bend, and left them past it. Carrying loose grains is erosion.
+Moving water carried the loose grains from beside the berm, left around the bend, and left them past it. "Around the bend" counts as the route without the word "left". Carrying loose grains is erosion; naming it is not needed.
 
-Look-fors: water carries the grains | start and finish | left-bending route
+Look-fors: water carries the grains | start beside the berm and finish past the bend | route around the bend
 
 Meets: The water carried the grains from beside the berm, left around the bend and past it. | Not yet: The grains stayed still; carrying is weathering. (B)
 
