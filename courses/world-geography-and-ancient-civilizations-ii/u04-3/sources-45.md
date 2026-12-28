@@ -26,13 +26,13 @@ Opening point (3, 7) • bundles per week, coins per bundle
 
 **Repairs** Draw fresh rising supply and falling demand on the back. Fewer customers want repairs at each fee. Mark both crossings.
 
-**Unit guide** Pair each vertical price with a horizontal amount per week.
+**Unit guide** Read together, then fold away. Rebuild both columns on blank paper before checking.
 
 Coins per lamp • lamps | Fee per repair • repairs | Wage per guide-day • guide-days
 
 Annual interest per 100 lent • funds lent | Local coins per foreign coin • foreign coins
 
-**Route notes** Compact luxury goods could travel far. Roman buyers sought silk. Long journeys involved many exchanges.
+**Route notes** Compact luxury goods could travel far. Roman buyers sought silk. Merchants from China exchanged goods with other merchants at a place called the Stone Tower.
 
 *Trade Routes and Rome’s Eastern Trade. Paraphrase.*
 

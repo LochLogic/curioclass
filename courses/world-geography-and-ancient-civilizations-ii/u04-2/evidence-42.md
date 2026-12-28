@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 4.2
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.
+teacher_note: Print the item once on the numbered half slip front and Route inset on the reverse. Answer on the front. Fold before distribution.
 ---
 # Route inset
 

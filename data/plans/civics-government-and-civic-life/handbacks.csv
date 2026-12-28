@@ -16,8 +16,8 @@ from_day,to_day,what,where,minutes,error,note
 14,15,s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6,Groups,5,,Return privately with a written focus. Then use ten minutes for parallel repairs.
 15,16,s02-N1 s02-N2,warm-up,1,,Return the two written prompts together before the repair. Keep N2 available for day 17.
 15,16,Consent group,Together,10,,Use N1 after the opening to repair consent and representation. Teach all if more than a third missed it.
-15,17,War and settlement group,own,5,,Finish the timeline and recheck N2 with a fresh sequence at the start of independent work. Teach all if more than a third missed it.
 15,16,s01-P15-1 s01-P15-2 s01-P15-3 s01-P15-4 s01-P15-5,warm-up,1,,Return one marked transfer slip per writer with a reminder of the correction checked in class. Students keep their revisions.
+15,17,War and settlement group,own,5,,Finish the timeline and recheck N2 with a fresh sequence at the start of independent work. Teach all if more than a third missed it.
 15,17,War and settlement group,warm-up,5,,"Reopen N2 and begin the declaration, war and settlement timeline. Teach all if more than a third missed it."
 16,17,s02-X16,Together,1,,First minute of sourcing. Read the private date cue as the teacher locates the Declaration in time.
 16,17,Repair 16,own,5,,Combine with the scheduled war timeline.
@@ -48,6 +48,7 @@ from_day,to_day,what,where,minutes,error,note
 30,31,s02-P30-1 s02-P30-2 s02-P30-3 s02-P30-4,warm-up,1,,Give immediate feedback during the day 30 scan. Students keep the transfer sheet. Return the folded feedback cue privately during the first minute of the day 31 preview review. Students read their cue before recalling who carries out a decision. A weak link between a rule and its effect is repaired with a checked arrow on a provision during On your own.
 31,32,s03-X31 s03-P31,warm-up,1,,Recall aim versus grant with folders closed (20 seconds). Read the private cue and hear the full gloss of domestic tranquility (40 seconds). Notebook work stays with its owner.
 31,32,Repair 31,own,10,,"Use the opening and first five minutes of Together for any office or restraint gaps (A and I). For B give five minutes of guidance on the I.8 army grant and two-year limit here, then five minutes alone on the soldier-pay case. Guide everyone if more than a third of the class missed B, otherwise the group. Only if both tallies are clear and more than a third missed B, give the contrast in the opening and use five minutes here for the case. Keep at least 15 minutes for the diagram and historical evidence."
+31,32,Office retrieval,Together,5,,Finish the sort begun in the opening and recheck borrowing. Use separate name and restraint tallies.
 32,33,s03-X32,warm-up,1,,Read the private cue. Notebook work stays with its owner.
 32,33,Repair 32,own,10,,"If more than a third of the class miss a point, contrast it in recall and apply for five minutes here. Otherwise use ten minutes with the group. For H sort implementation and decision verbs, then check the aide and court."
 33,34,s03-X33,warm-up,1,,Read the private cue. Notebook work stays with its owner.
@@ -71,10 +72,26 @@ from_day,to_day,what,where,minutes,error,note
 42,43,s03-X42,warm-up,1,,Read the private cue. Notebook work stays with its owner.
 42,43,Repair 42,own,10,,"Use one contrast for the group. If more than a third of the class miss a point, include the contrast in recall and apply for five minutes here."
 43,44,s03-X43,warm-up,1,,Read the private cue. Notebook work stays with its owner.
-43,44,Repair 43,own,10,,Use one contrast for the group. For more than ten misses include the contrast in recall and apply for five minutes here.
+43,44,Repair 43,own,10,,"Use one contrast for the group. If more than a third of the class miss the point, include the contrast in recall and apply for five minutes here."
 44,45,s03-X44 s03-P44,warm-up,1,,Return chart and slip privately. Scan selection links during class. Use clean copies for writing.
-44,45,Repair 44,own,10,,Use one contrast for the group. For more than ten misses include the contrast in recall and apply for five minutes here.
+44,45,Repair 44,own,10,,"Use five minutes for G, petition versus grant, and five minutes for R, judgment versus dissent. Give both when needed. Address more than a third of the class together for the affected distinction. Book five supervised minutes per unresolved error on day 46."
 45,46,s03-X45 s03-P45,Share,1,,Return face down without coaching. Route evidence gaps to day 47.
-46,47,s03-E1 s03-E2 s03-E3 s03-E3b s03-E4 s03-E5 s03-E6 s03-E7 s03-E8,Groups,5,,Return the marked packet privately. Locate first gap and include day 45 needs.
-47,48,s03-P47-1 s03-P47-2 s03-P47-3 s03-P47-4 s03-P47-5 s03-P47-6 s03-P47-7 s03-P47-8 s03-X47,Share,1,,Give feedback in class on day 47. Students keep the transfer. Return a folded reminder privately before day 48 directions without coaching.
-31,32,Office retrieval,Together,5,,Finish the sort begun in the opening and recheck borrowing. Use separate name and restraint tallies.
+46,47,s03-E1 s03-E2 s03-E3 s03-E3b s03-E4 s03-E5 s03-E6 s03-E7 s03-E8,warm-up,5,,Return the marked packet privately. Locate first gap and include day 45 needs.
+47,48,s03-P47-1 s03-P47-2 s03-P47-3 s03-P47-4 s03-P47-5 s03-P47-6 s03-P47-7 s03-P47-8 s03-P47-11 s03-P47-12 s03-P47-13 s03-P47-14 s03-P47-15 s03-P47-16 s03-P47-17 s03-P47-18 s03-P47-19 s03-P47-20 s03-P47-21 s03-P47-22 s03-P47-23 s03-P47-24 s03-P47-25 s03-P47-26 s03-X47,Share,1,,Give feedback in class on day 47. Students keep the transfer. Return a folded reminder privately before day 48 directions without coaching.
+48,50,sC-E48-1 sC-E48-2 sC-E48-3 sC-E48-4 sC-E48-5 sC-E48-6,warm-up,2,,Read the convention paper and its first cue.
+49,50,sC-E49-1 sC-E49-2 sC-E49-3 sC-E49-4 sC-E49-5 sC-E49-6 sC-E49-7 sC-E49-8 sC-E49-9 sC-E49-10,warm-up,1,,File the branch paper privately for day 51.
+49,51,sC-E49-1 sC-E49-2 sC-E49-3 sC-E49-4 sC-E49-5 sC-E49-6 sC-E49-7 sC-E49-8 sC-E49-9 sC-E49-10,Groups,5,,Reopen the filed check. Revise one answer or qualify a sound answer.
+50,51,sC-X50,warm-up,3,,Read the cue and revise the appeal inference.
+51,51,sC-X51,Exit ticket,5,,Mark and return each slip in class. Students correct the removal sequence.
+52,53,s04-X52 s04-P52-1 s04-P52-3 s04-P52-4 s04-P52-5,warm-up,2,,Restore the nomination step. Students keep practice with in-class feedback. Use the slip cue for one linked correction. Give feedback on the additional practice in class. Students keep it.
+53,54,s04-X53a s04-X53b s04-P53-1 s04-P53-3 s04-P53-4 s04-P53-5 s04-P53-6,warm-up,2,,Return both faces of the half slip together. Use the cue to correct one counting or time mark. Students keep their other practice with in-class feedback.
+54,55,s04-X54 s04-P54-1 s04-P54-2 s04-P54-3 s04-P54-4 s04-P54-5,warm-up,2,,Restore consent and conditional tenure. Students keep practice with in-class feedback. Use the slip cue for one linked correction. Give feedback on the additional practice in class. Students keep it.
+55,56,s04-X55 s04-P55-1 s04-P55-3 s04-P55-4 s04-P55-5 s04-P55-6,warm-up,2,,Move the party outside lawmaking. Students keep practice with in-class feedback. Use the slip cue for one linked correction. Give feedback on the additional practice in class. Students keep it.
+56,57,s04-X56 s04-P56-1 s04-P56-3 s04-P56-4 s04-P56-5 s04-P56-6,warm-up,2,,Trace a nonvoting action. Students keep practice with in-class feedback. Use the slip cue for one linked correction. Give feedback on the additional practice in class. Students keep it.
+57,58,s04-X57 s04-P57-1 s04-P57-3 s04-P57-4 s04-P57-5 s04-P57-6,warm-up,2,,Separate duties from certification. Students keep practice with in-class feedback. Use the slip cue for one linked correction. Give feedback on the additional practice in class. Students keep it.
+58,59,s04-X58 s04-P58-1 s04-P58-3 s04-P58-4 s04-P58-5 s04-P58-6,warm-up,2,,Separate promise from delivery. Students keep practice with in-class feedback. Use the slip cue for one linked correction. Give feedback on the additional practice in class. Students keep it.
+59,60,s04-X59 s04-P59-1 s04-P59-3 s04-P59-4 s04-P59-5 s04-P59-6,warm-up,2,,Check the receipt base and limit. Students keep practice with in-class feedback. Use the slip cue for one linked correction. Give feedback on the additional practice in class. Students keep it.
+60,61,s04-X60 s04-P60-1 s04-P60-2 s04-P60-3 s04-P60-4 s04-P60-5 s04-P60-6,warm-up,2,,Correct the survey base. Students keep practice with in-class feedback. Use the slip cue for one linked correction. Give feedback on the additional practice in class. Students keep it.
+61,63,s04-X61 s04-P61-1 s04-P61-3 s04-P61-4 s04-P61-5,contrasts,5,Q,Open the sealed slip in contrasts. Revisit unequal influence. Students keep practice with in-class feedback. Use the slip cue for one linked correction. Give feedback on the additional practice in class. Students keep it.
+62,63,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5,Groups,5,,Read private feedback before contrasts and revision.
+63,64,s04-P63-1 s04-P63-2 s04-P63-3 s04-P63-4 s04-X63 s04-P63-5 s04-P63-6,warm-up,1,,Check assigned transfer and reflection in class on day 63. Students keep both. Return a private next-step reminder during the opening participation review on day 64. Give feedback on the additional practice in class. Students keep it.
