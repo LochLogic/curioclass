@@ -319,8 +319,8 @@ s05-P2,No one gets paper anymore.,,,G,A new option leaves other possibilities.
 s05-P3,It turns off.,,,E,Whose difficulty does this solve?
 s05-P28-1,Star goes to Pond.,,,A,Trace the work result.
 s05-P28-2,Mill.,,,A,Trace the work result.
-s05-P28-3,The farmer updates stock to check rain.,,,A,Trace the work result.
-s05-P28-4,They use computers.,,,B,Trace the work result.
+s05-P28-3,Jo checks wind speed to choose a field.,,,A,Trace a map clue to a field choice or a delivery to the log.
+s05-P28-4,Ed uses a computer.,,,B,Check how the marked clue supports the field choice or the entry for hats received.
 s05-P28-5,No device means no work.,,,F,Trace the work result.
 s05-P29-1,A proves there is only one way.,,,G,Compare actions and dates.
 s05-P29-2,Phones ended cash.,,,G,Compare actions and dates.
@@ -339,7 +339,7 @@ s05-P29-5,Counting frame first.,,,C,Compare only the two dates shown.
 s05-P29-6,Compare soil readings.,,,A,Follow Leaf to its first stop.
 s05-P29-7,"No, the screen is covered.",,,F,Trace the printed stops.
 s05-P29-8,The phone account proves everyone stopped taking cash.,,,G,Use a counterexample to test an absolute claim.
-s05-P30-4,The test got longer.,,,x,Check both totals against the same ten tests.
+s05-P30-4,The test got longer.,,,x,Check the unchanged ten tests. Repeating “more labeled side views” alone misses how the sorter could recognize similar pictures.
 s05-P30-5,The map makes every road open.,,,x,Compare the turn and the barrier.
 s05-P30-6,Cash after the trial.,,,C,Read the dates.
 s05-P30-7,The bag gets full.,,,D,Trace the reader arrow and show the card action.
@@ -355,3 +355,6 @@ s05-P29-9,Read the last stop.,,,A,Trace from the route name to its first stop.
 s05-P28-9,The driver uses a computer.,,,B,Connect a displayed stop to the rider’s destination.
 s05-P30-11,It will rain for sure.,,,E,Use the changed forecast and name what remains uncertain.
 s05-P32-12,The caller needs hands-free help because of the books.,,,E,"Redo the link using the account, not just the scene."
+s05-P32-13,Use a drawing program and leave the picture on the screen.,,,A,Trace the play to the other team and check for a reply.
+s05-P32-14,The website ended chalkboards.,,,G,A dated use does not show that anyone stopped using a board.
+s05-P32-15,The letters grow.,,,E,Ask how the bigger letters might help the reader.

@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-3
 unit: 5.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Parked bus
@@ -49,13 +49,13 @@ Ana and Maya are women. Ben and Luis are men. Farmers watch weather. Farm maps c
 | Maya at a town building site, tablet | Place a door |
 | Luis in a town shop, stock list | Know what is left |
 
-On your own, copy one wrong action from the new list. __________
+**On your own.** Use the new jobs. Copy one wrong action. __________
 
-Cross out one wrong action. Draw your fix.
+Cross it out. Draw a better action for Jo or Ed using the tool.
 
 {sketch}
 
-How does your new action get that result? Mark a clue.
+How does your new action get that result? Mark a clue in your drawing.
 
 {work}
 

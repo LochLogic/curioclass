@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-3
 unit: 5.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # What can people choose?
@@ -26,7 +26,7 @@ Side view example: insect, drawn from one side.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="150" height="80" role="img" aria-label="Insect from the side"><path stroke="#102938" stroke-width="2" fill="none" d="M22 32a10 10 0 1 0 20 0a10 10 0 1 0 -20 0 M42 32a13 11 0 1 0 26 0a13 11 0 1 0 -26 0 M68 32a24 12 0 1 0 48 0a24 12 0 1 0 -48 0 M26 24L12 10 M31 22L22 7 M47 40L28 60 M55 43V64 M62 42L78 60"/></svg>
 
-Gain ___ Likely reason __________
+On your board, show the gain. Why might the new examples help with pictures from the side?
 
 <svg xmlns="http://www.w3.org/2000/svg" width="150" height="80" viewBox="0 0 150 80" role="img" aria-label="Suggested turn and road barrier"><g transform="translate(0 0)" stroke="#102938" stroke-width="2.4" stroke-linejoin="round" fill="none"><path d="M15 10h120v60H15z M30 60h27V29h46 M96 21l9 8 -9 8 M57 42v28 M45 46h24 M49 40l15 12"/></g></svg>
 

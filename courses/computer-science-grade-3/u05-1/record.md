@@ -2,7 +2,7 @@
 piece: record
 course: computer-science-grade-3
 unit: 5.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 stretch: 5
 rows: 30
@@ -17,4 +17,4 @@ A checks fit, B explanation, F backup. C checks order, D action, G an unsupporte
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ___ | ___ | ___ | ___ | __ / __ | ___ | ___ | ___ | ___ | ___ | ___ | ___ | ___ |
 
-Allow ten minutes daily for thirty slips and ten closer looks at fifteen seconds each. Rotate thirds. On day 31 allow sixty minutes including grouping. On day 32 allow one shared folder minute, then the first numbered correction and two group rounds. Check a carried need and its account evidence separately. Use the last 90 seconds before covering for comparisons. Before fresh work give five supervised minutes per unfinished, unresolved or coached panel for a model, independent redo and recheck. Retain secure check evidence. Allow a minute per fresh work panel, thirty seconds per timeline and fifteen per need. Include fifteen minutes for notes within the 68 minutes before final folder return. For each remaining gap record the next action to model and retry and the support still needed for grade 4 on job skills, learning from examples and earlier limits.
+Allow ten minutes daily for thirty slips and ten closer looks at fifteen seconds each. Rotate thirds. On day 31 allow sixty minutes including grouping. On day 32 allow one shared folder minute, then the first numbered correction and two group rounds. Check a carried need and its account evidence separately. Use the last 90 seconds before covering for comparisons. Log the letter and a day 32 intervention time for each unfinished, missed or coached panel. Hold that retry and give unscored practice instead. Before marking, meet only those children. Per panel allow one minute to model, three for written redo and one to recheck, then the full assigned retry alone (7, 6 or 4 minutes). Retain secure check evidence. Allow a minute per fresh work panel, thirty seconds per timeline and fifteen per need. Include fifteen minutes for notes within the 68 minutes before final folder return. For each remaining gap record the next action to model and retry and the support still needed for grade 4 on job skills, learning from examples and earlier limits.

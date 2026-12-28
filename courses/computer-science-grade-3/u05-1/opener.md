@@ -2,7 +2,7 @@
 piece: opener
 course: computer-science-grade-3
 unit: 5.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Section 5.1. What does the tool help someone do?
@@ -15,14 +15,12 @@ Give everyone a numbered copy, pencil, scrap markers and a paper board. Prepare 
 
 ## Teacher display strips
 
-Show the solo list only after the paired exchange. Read down the rows in worker order.
+Replace the paired list with these two new jobs after the exchange. Read both aloud.
 
-- Ana. Update stock.
-- Ben. Look up the chart.
-- Maya. Read plans.
-- Luis. Compare weather and soil readings.
+- Jo must choose a field to water. Her farm map shows Hill dry and Lake wet. Try checking wind speed.
+- Ed must record a delivery of four hats. His shop computer shows a delivery log. Try erasing a sale.
 
-After the solo attempt, check Ana against the soil result and Luis against the stock count.
+After attempts, check for Jo comparing the fields and choosing Hill or Ed entering four hats received. Check the marked clue in the drawing.
 
 Day 30. Show C and D separately after attempts. C goes cash, stripe, phone. D shows a shopper sliding the card through the reader.
 
