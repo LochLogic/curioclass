@@ -29,6 +29,16 @@ The sorter wants bigger letters to read from the chair. The designer wants the w
 
 Jo marked the library on Cedar. The street register lists Birch. Jo moved the mark to Birch. A second location still needs checking. Evidence ______
 
+## Partner fold only
+
+Jo’s map puts the theater on Oak.
+
+## Open the register separately
+
+Street register, theater on Pine.
+
+[[s06-Map]]
+
 ## Public exhibit index
 
 Maya's book delivery. Cover, desk sketch, sorting log, resume excerpt. Work example ______

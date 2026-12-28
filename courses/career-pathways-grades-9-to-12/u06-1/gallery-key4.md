@@ -10,7 +10,7 @@ rows: 5
 
 # Gallery checks · set 4
 
-Trial 11 / E. Keep separate trips to protect distant shifts despite eight more miles of local travel and emissions. Accept a reasoned balance either way.
+Trial 11 / E. Combining saves eight local miles and could reduce emissions with comparable vehicles and driving conditions. Separate trips avoid a two-hour delay for distant staff. Accept either supported balance.
 
 Trial E90. Time several kinds of returns before setting one allowance because the observation covers one envelope.
 

@@ -9,42 +9,42 @@ credit: ours
 
 # Gallery loans · set 2
 
-## Data 17 / N
+## Data 17 / N · G06
 
 Invented for practice by Curio Class, 2026.
 
-Median packing times were 26 minutes at the east gallery and 19 at the west. How far apart were they?
+[[s06-G06]]
 
 Number ____   Response ____________________________
 
-## Trial 1 / E
+## Trial 1 / E · G07
 
 Invented for practice by Curio Class, 2026.
 
-An employer needs earlier dispatch. Your time log shows sorting takes 12 minutes and wrapping takes four. What change would you defend to the employer from that exhibit?
+[[s06-G07]]
 
 Number ____   Response ____________________________
 
-## Trial 2 / E
+## Trial 2 / E · G08
 
 Invented for practice by Curio Class, 2026.
 
-Your exhibit shows a repaired label. What four ways could you show an employer this skill, with an example for each?
+[[s06-G08]]
 
 Number ____   Response ____________________________
 
-## Trial 5 / E
+## Trial 5 / E · G09
 
 Invented for practice by Curio Class, 2026.
 
-A search of the loan register reveals a second frame missing from a one-frame packing list. What revision would you annotate with that source?
+[[s06-G09]]
 
 Number ____   Response ____________________________
 
-## Trial 6 / E
+## Trial 6 / E · G10
 
 Invented for practice by Curio Class, 2026.
 
-Searching only ‘paintings’ left sculptures off the loan forecast. How would you judge that search for the next forecast?
+[[s06-G10]]
 
 Number ____   Response ____________________________

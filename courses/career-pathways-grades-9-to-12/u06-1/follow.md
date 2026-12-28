@@ -9,4 +9,4 @@ credit: ours
 
 # Second question
 
-Which exhibit supports that answer?
+[[s06-PanelFollow]]

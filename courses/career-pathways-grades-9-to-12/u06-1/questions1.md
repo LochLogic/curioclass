@@ -9,22 +9,22 @@ credit: ours
 
 # First question · set 1
 
-1. How would half the work area affect your choice?
+1. [[s06-Panel1]]
 
-2. How would one fewer helper affect your choice?
+2. [[s06-Panel2]]
 
-3. How would an earlier deadline affect your choice?
+3. [[s06-Panel3]]
 
-4. How would a smaller display affect your choice?
+4. [[s06-Panel4]]
 
-5. How would half the paper supply affect your choice?
+5. [[s06-Panel5]]
 
-6. How would a new reader unfamiliar with your terms affect your choice?
+6. [[s06-Panel6]]
 
-7. How would a longer trip affect your choice?
+7. [[s06-Panel7]]
 
-8. How would one fewer review period affect your choice?
+8. [[s06-Panel8]]
 
-9. How would a later start affect your choice?
+9. [[s06-Panel9]]
 
-10. How would a second delivery point affect your choice?
+10. [[s06-Panel10]]

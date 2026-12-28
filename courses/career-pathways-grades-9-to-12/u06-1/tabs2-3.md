@@ -13,4 +13,4 @@ Invented for practice by Curio Class, 2026.
 
 Fall 2026.
 
-A labor bulletin found only daytime shifts last spring.
+An independent union observer saw the signed hire for Oak’s only evening vacancy on October 10.

@@ -11,7 +11,7 @@ credit: ours
 
 Name or class number __________________   Date __________
 
-Use one minute each. My point is ____. That matters because ____. My example is ____. Partners mark each feature heard and write one specific suggestion. Keep questions for panel day.
+You may use your English presentation topic if it fits your field. Use one minute each. My point is ____. That matters because ____. My example is ____. Partners mark each feature heard and write one specific suggestion. Keep questions for panel day.
 
 
 Feature | Evidence heard | Next move

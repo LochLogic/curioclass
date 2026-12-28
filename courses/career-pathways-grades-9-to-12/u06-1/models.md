@@ -15,7 +15,7 @@ Invented for practice by Curio Class, 2026.
 
 Maya, a logistician, schedules a book delivery. Reading group starts at 2:15. Sorting ends at 2:30. Box color blue. Plan fragment, investigate sorting delays.
 
-Print desk, 2025 order sheet. One of four proofs needed a change. Two notices repeat the same order sheet. A paper listing gives width only.
+Print desk, 2026 reprint. Two notices copy the 2025 order sheet for job Red. One of four proofs needed a change. The proofreader’s separate 2025 log for Red shows one change in four proofs. Paper listing gives width only.
 
 ## Day 82
 
@@ -29,4 +29,8 @@ Room B signed shelf count, March 2026, 52 books. Notice, 50 books. Two newslette
 
 Maya's opening. I can spot a delay. The reading group depends on an early finish. My log puts the last sort after the group began.
 
-Rehearsal desk. Ren's resume says, “Put cues in performance order.” Cue marks show the welcome first, then music, then closing remarks.
+Rehearsal desk, guided extract. Sam claims to have numbered props and sewn curtains. Prop register, chair 14, stool 15. Costume list, silk ribbon.
+
+## Second listening only
+
+Ren’s entrance assignments, cue 1 main door, cue 2 side door, cue 3 rear door.

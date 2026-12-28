@@ -15,6 +15,6 @@ Fall 2026.
 
 The whole course costs $140 this fall.
 
-## B. About the owner
+## B. About the owner (fold behind A until you leave the claim)
 
 We enroll students and collect fees.

@@ -18,4 +18,4 @@ Trial 2 / E. Portfolio with before and after labels, resume line on corrections,
 
 Trial 5 / E. Add the second frame and cite the register entry that changed the list.
 
-Trial 6 / E. Too narrow for total loans. Search by loan date across all object types next time.
+Trial 6 / E. Too narrow for total loans. Search by loan date across all object types next time. Accept other specific searches covering the omitted category.

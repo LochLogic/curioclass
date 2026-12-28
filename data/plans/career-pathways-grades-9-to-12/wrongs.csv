@@ -1428,6 +1428,135 @@ s06-P85-1,The timetable measures the waste.,,,D,Use the discard tally. Accept a 
 s06-P86-1,Departure moves later.,,,I,The time available for sorting gets shorter.
 s06-P87-1,The first correction proves Jo can read any map.,,,E,Compare both attempts against the register to see whether Jo locates a new place correctly.
 s06-P88-1,The stops alone must cause delays.,,,E,The counts rise together on these routes. A difference such as route length could affect delays.
-s06-P89-1,Ren is friendly.,,,E,Ordering the cues for the performance.
+s06-P89-1,The sheet proves Ren tested the lights.,,,E,Match the claimed action to a detail the record actually contains.
 s06-P90-1,Change the title only.,,,G,Name the responsible role beside the correction in the action entry.
 s06-P94-1,Compare starting pay.,,,K,The plan to attend daytime training.
+s06-G01,21%.,,,A,21/30 × 100 = 70%. The whole is all loans due.
+s06-G02,2026.,,,B,"2023, when lenders were polled."
+s06-G03,The blog confirms all forty.,,,C,"Weak. The seller benefits, the copy adds no check and the same-year records cover only 32. They cannot confirm condition for all 40."
+s06-G04,"Seven fit, so book one van.",,,D,"Incomplete. All 11 exceed nine, so allow another trip or more room."
+s06-G05,Every town has that median.,,,J,The national result leaves the town median unknown.
+s06-G06,45 minutes.,,,N,"Seven minutes, 26 minus 19."
+s06-G07,We have a folder.,,,E,"Start sorting earlier because the log shows it takes the longer block, 12 minutes."
+s06-G08,Just show the label.,,,E,"Portfolio with before and after labels, resume line on corrections, interview story about the error, follow-up note with the new label."
+s06-G09,I looked it up.,,,E,Add the second frame and cite the register entry that changed the list.
+s06-G10,It worked well enough.,,,E,Too narrow for total loans. Search by loan date across all object types next time. Accept other specific searches covering the omitted category.
+s06-G11,Every location is correct.,,,E,"Some ability to locate shelves using the key, with accuracy still uneven on the third attempt."
+s06-G12,Both habits were useful.,,,E,The second check exposed reversed numbers. No correction is documented. The shuffled forms lack dates or another way to verify order. Require one supporting detail per judgment.
+s06-G13,All stacks will stay upright.,,,E,"Use low stacks here for stability. The log shows three fewer tips per ten, but only these heights were tried."
+s06-G14,Repeat without changes.,,,F,Shorten the catching flap and count snags over five otherwise identical passes against the original three.
+s06-G15,Choose the lightest.,,,O,"A holds all six at 4 kg, under 5 kg. B is too heavy at 6 kg and C holds only five."
+s06-G16,Everybody benefits.,,,E,Combining saves eight local miles and could reduce emissions with comparable vehicles and driving conditions. Separate trips avoid a two-hour delay for distant staff. Accept either supported balance.
+s06-G17,Use ten minutes every time.,,,E,Time several kinds of returns before setting one allowance because the observation covers one envelope.
+s06-G18,The team fixed it.,,,G,Wednesday morning I counted each crate and added every required count before the new noon handoff.
+s06-G19,Let the driver decide.,,,H,"Hear the snag location and the departure limit, then check the wrap there before release and tell the driver if departure must move."
+s06-G20,Inspect before packing.,,,I,"Pack Tuesday evening, use Wednesday for inspection and pass the checked shipment to delivery before Thursday morning."
+s06-G21,Take the highest pay.,,,K,The intake runs during the day and starts on the tenth of this month. The gallery trains at night.
+s06-G22,A degree is always necessary.,,,L,Padded dividers keeping frames apart. Require visible protection that could serve as evidence under the second rule.
+s06-G23,Only age matters.,,,M,The ordered sample demonstrates sorting by deadline. Age does not establish it.
+s06-G24,All widths fit.,,,E,Only narrow frames were tested. Check the wider dimensions before committing.
+s06-Panel1,We have a folder.,,,E,Explain how half the work area changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel2,We have a folder.,,,E,Explain how one fewer helper changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel3,We have a folder.,,,E,Explain how an earlier deadline changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel4,We have a folder.,,,E,Explain how a smaller display changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel5,We have a folder.,,,E,Explain how half the paper supply changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel6,We have a folder.,,,E,Explain how a new reader unfamiliar with your terms changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel7,We have a folder.,,,E,Explain how a longer trip changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel8,We have a folder.,,,E,Explain how one fewer review period changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel9,We have a folder.,,,E,Explain how a later start changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel10,We have a folder.,,,E,Explain how a second delivery point changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel11,We have a folder.,,,E,Explain how double the usual demand changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel12,We have a folder.,,,E,Explain how a shared desk changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel13,We have a folder.,,,E,Explain how a shorter trial period changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel14,We have a folder.,,,E,Explain how a missing input changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel15,We have a folder.,,,E,Explain how a different receiving team changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel16,We have a folder.,,,E,Explain how an extra inspection changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel17,We have a folder.,,,E,Explain how limited storage changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel18,We have a folder.,,,E,Explain how an earlier handoff changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel19,We have a folder.,,,E,Explain how a second audience changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel20,We have a folder.,,,E,Explain how a smaller team budget changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel21,We have a folder.,,,E,Explain how a delayed shipment changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel22,We have a folder.,,,E,Explain how a narrower entrance changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel23,We have a folder.,,,E,Explain how a change of venue changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel24,We have a folder.,,,E,Explain how an extra work shift changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel25,We have a folder.,,,E,Explain how a larger display changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel26,We have a folder.,,,E,Explain how a shorter setup period changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel27,We have a folder.,,,E,Explain how a second work site changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel28,We have a folder.,,,E,Explain how a new trainee changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel29,We have a folder.,,,E,Explain how a longer wait for materials changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel30,We have a folder.,,,E,Explain how an extra quality rule changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel31,We have a folder.,,,E,Explain how an additional language requirement changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel32,We have a folder.,,,E,Explain how an earlier closing time changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel33,We have a folder.,,,E,Explain how a smaller shipment changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel34,We have a folder.,,,E,Explain how a new partner changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel35,We have a folder.,,,E,Explain how a longer approval process changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel36,We have a folder.,,,E,Explain how an extra batch changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel37,We have a folder.,,,E,Explain how less time for cleanup changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel38,We have a folder.,,,E,Explain how a larger audience changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel39,We have a folder.,,,E,Explain how a later pickup changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-Panel40,We have a folder.,,,E,Explain how a new reporting requirement changes the decision or why it can stand. Judge supporting evidence with the follow-up.
+s06-PanelFollow,All our papers.,,,E,Identify the exhibit supporting the preceding answer. Accept a clear reference to that record.
+s06-Repair1,Trust the two notices.,,,C,"20%, observed in 2024. Receiving counted the same ten separately and found two changes. The repeated three comes from one report. Width is missing."
+s06-Repair1,Two percent.,,,A,"20%, observed in 2024. Receiving counted the same ten separately and found two changes. The repeated three comes from one report. Width is missing."
+s06-Repair1,2026.,,,B,"20%, observed in 2024. Receiving counted the same ten separately and found two changes. The repeated three comes from one report. Width is missing."
+s06-Repair1,Nothing is missing.,,,D,"20%, observed in 2024. Receiving counted the same ten separately and found two changes. The repeated three comes from one report. Width is missing."
+s06-Repair2,Sort without codes.,,,I,Sorting waits for codes.
+s06-Repair3,"Yes, it is thin.",,,O,No. It fails the rule.
+s06-Repair4,Repeat unchanged.,,,F,Move the tab away from the seam.
+s06-Repair5,Nothing.,,,D,Saturday.
+s06-Repair6,It looks clean.,,,E,Three fewer sheets in that run.
+s06-Repair7,File immediately.,,,I,Filing must wait for the scan.
+s06-Repair8,Keep seven.,,,E,Change 7 to 6 because the marks total four plus two.
+s06-Repair9,Use the morning count.,,,D,Evening exceeds the limit by three.
+s06-Repair10,It looks nice.,,,E,Go to page 8. Pairing each scene with its page makes the script searchable.
+s06-Repair11,Let the majority vote.,,,H,Hear each reason before comparing arrangements.
+s06-Repair12,Take the highest pay.,,,K,The hours conflict with the goal.
+s06-Interview,It was difficult.,,,E,The time sorting ended.
+s06-Board1,"1, Ledger.",,,C,"2, the signed count."
+s06-Board2,"3, both.",,,C,"1, West only."
+s06-Board3,"2, the format.",,,C,"3, Ledger reports 68 against 63."
+s06-Digest,Two publications prove the total.,,,C,Digest to Ledger to phone estimate. It adds no check.
+s06-Cue1,Sewing.,,,E,"1, numbering props."
+s06-Cue2,The ribbon.,,,E,"2, the numbered chair."
+s06-Cue3,The costume list.,,,E,"2, the prop register."
+s06-Cue4,Main door.,,,E,Side door for cue 2.
+s06-Round1A,9%.,,,A,"45%, using 9 of 20."
+s06-Round1B,2025.,,,B,"2021, the census year."
+s06-Round1C,Two ads prove it.,,,C,No. One source conflicts with the independent 13.
+s06-Round1D,Three lists suffice.,,,D,Sunday service times.
+s06-Round1E,All correct.,,,E,"17 correct filings in 18 checks, short of perfect."
+s06-Round1F,Repeat unchanged.,,,F,Try a wider seal under the same pull.
+s06-Round1G,We handled it.,,,G,Wednesday I restored the required total.
+s06-Round1H,Vote first.,,,H,"Hear each, then try bold compact type against both needs."
+s06-Round1I,Release Tuesday.,,,I,Review Wednesday before Thursday release.
+s06-Round1J,The state median.,,,J,A town wage record for the same job and period.
+s06-Round1K,Highest pay.,,,K,"The second, short and daytime."
+s06-Round1L,Every job requires a degree.,,,L,"Yes, the helper card accepts experience alone."
+s06-Round1M,Too young.,,,M,Nine matches support accuracy on this batch regardless of age.
+s06-Round1N,20 days.,,,N,"8 days, the interval from 6 to 14."
+s06-Round1O,"Yes, cheapest.",,,O,"No, it exceeds the shelf by 2 cm."
+s06-Round2A,11%.,,,A,"44%, using 11 of 25."
+s06-Round2B,2026.,,,B,"2020, the visit year."
+s06-Round2C,The posts agree.,,,C,The posts share a source and conflict with the independent 22.
+s06-Round2D,Four reports suffice.,,,D,Heights of the children who will use it.
+s06-Round2E,Set the whole schedule now.,,,E,Check other days and weeks before setting staffing because one Monday is limited.
+s06-Round2F,Repeat unchanged.,,,F,Enlarge type and repeat the same copy test.
+s06-Round2G,The team did it.,,,G,Friday I added the bin ID before noon pickup.
+s06-Round2H,Vote immediately.,,,H,"Hear both, then test an overhead shade that leaves the view clear."
+s06-Round2I,Ship Friday.,,,I,Use Monday for testing before Tuesday shipment.
+s06-Round2J,Six days everywhere.,,,J,County records for that service and period.
+s06-Round2K,Always take higher pay.,,,K,Saturday fits both timing needs despite lower pay.
+s06-Round2L,Neither without a degree.,,,L,Assistant accepts that certificate. Lead requires a degree.
+s06-Round2M,Age predicts delay.,,,M,Seven timely handoffs support punctuality regardless of age.
+s06-Round2N,35 minutes.,,,N,11 minutes between the marks.
+s06-Round2O,Fastest wins.,,,O,"No, visible labels are required."
+s06-Retry83,Print now.,,,I,Printing labels waits for approval.
+s06-Retry84,It costs least.,,,O,"No, it lets light through."
+s06-Retry85,Repeat unchanged.,,,F,Try dry stock with the same ink and pattern.
+s06-Retry86,More north totals.,,,D,A matching south count.
+s06-Retry87,It is better.,,,E,The route adds 7 km near school.
+s06-Retry88,Paint before noon.,,,I,Start painting after noon once dry.
+s06-Retry89,Perfect.,,,E,"Four correct out of five, still one miss."
+s06-Retry90,Day capacity is enough.,,,D,Night room falls short by three seats.
+s06-Map,Use Oak without checking.,,,E,Change Oak to Pine because the theater register gives Pine.
+s06-Code,Both require a certificate.,,,E,Meadow uses credential review. Harbor uses task demonstration.

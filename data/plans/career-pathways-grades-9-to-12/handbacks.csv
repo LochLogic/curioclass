@@ -1112,83 +1112,91 @@ from_day,to_day,what,where,minutes,error,note
 75,76,E74 retry 76Hr,On your own,1,,"Individual minute six from the strip clipped in the folder, or parallel minute 16. When moved use fallback minute one on 73. When folded use second hearing block. Each strip has 30 seconds to try and 30 to verify."
 76,77,E75 retry 77Ar,On your own,1,,"Revision minute six from the strip clipped in the folder. Folded, revision minute six after the last hearing. Each strip has 30 seconds to try and 30 to verify."
 76,77,E76 retry 77Cr,On your own,1,,Revision minute six when 77C missed and no 77Ar is owed. Same minute when folded. Anyone owing both meets judgment again on 80. Each strip has 30 seconds to try and 30 to verify.
-81,82,s06-X1,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
-82,83,s06-X2,Warm-up,5,,Use the marked move in the shared written fix.
-83,84,s06-X3,Warm-up,5,,Use the marked move in the shared written fix.
-84,85,s06-X4,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
-85,86,s06-X5,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
-86,87,s06-X6,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
-87,88,s06-X7,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
-88,89,s06-X8,Warm-up,5,,Use the marked move in the shared written fix.
-89,90,s06-X9,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
-90,94,s06-X10,Groups,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
-91,94,s06-Q1,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q1b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q1c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q2,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q2b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q2c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q3,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q3b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q3c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q4,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q4b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q4c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q5,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q5b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q5c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q6,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q6b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q6c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q7,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q7b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q7c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q8,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q8b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q8c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q9,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q9b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q9c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q10,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q10b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q10c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q11,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q11b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q11c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q12,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q12b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q12c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q13,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q13b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q13c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q14,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-92,94,s06-Q14b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-93,94,s06-Q14c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
-91,94,s06-Q15,Groups,,,One shared repair by priority after all panels. Mark at desks first.
-91,94,s06-Q16,Groups,,,One shared repair by priority after all panels. Mark at desks first.
-91,94,s06-Q17,Groups,,,One shared repair by priority after all panels. Mark at desks first.
-81,82,project brief,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-81,82,private plan line,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-81,82,weekly status notes,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-81,82,milestone plan,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-81,82,norms and disagreement record,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-82,83,decision sheet,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-83,84,trial log,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-84,87,source log,On your own,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-85,86,effects map,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-87,90,log annotation,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-87,90,learning reflections,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-88,90,evidence line,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-88,90,habits reflection,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-89,90,employer examples,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-89,90,portfolio choices,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-91,92,final status strip,Rotation,,,Written cue and revision in shared block. Keep originals. Score only after revision.
-84,85,project and plan cue,Warm-up,,,Return privately with written feedback.
-86,87,handoff and plan,Warm-up,,,Return privately with written feedback.
-87,88,brief and plan change,Warm-up,,,Return privately with written feedback.
-88,89,decision and plan,Warm-up,,,Return privately with written feedback.
-89,90,partner rehearsal note,Warm-up,,,Return privately with written feedback.
-86,90,weekly status notes,On your own,,,Two minutes each in the shared six-minute attachment revision.
-86,90,milestone plan,On your own,,,Two minutes each in the shared six-minute attachment revision.
-86,90,norms and disagreement record,On your own,,,Two minutes each in the shared six-minute attachment revision.
+81,82,s06-X1,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs. Nine meetings on 82 in opening fix.
+82,83,s06-X2,Warm-up,5,,Use the marked move in the shared written fix. Nine meetings on 84 in opening fix.
+83,84,s06-X3,Warm-up,5,,Use the marked move in the shared written fix. After combined 83/85 on 84 with separate self-check.
+84,85,s06-X4,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs. After combined 83/85 on 86. Nine on 88 or above 30 on 90.
+85,86,s06-X5,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs. Combined 83/85 on 84 with separate self-check.
+86,87,s06-X6,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs. After combined 86/87 on 88.
+87,88,s06-X7,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs. After combined 86/87 on 88 parallel to Dependency.
+88,89,s06-X8,Warm-up,5,,Use the marked move in the shared written fix. Nine meetings from 88 or 84 to 90. Ten losses above 30 from 88 to 90.
+89,90,s06-X9,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs. Ten losses above 30 from 88 to 90 beside Decision.
+90,94,s06-X10,Groups: return and repair,5,,Second five minutes. Round two plan case if E90 missed. Otherwise second need or alternate duty.
+91,94,s06-Q1,Groups: return and repair,5,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q1b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q1c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q2,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q2b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q2c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q3,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q3b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q3c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q4,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q4b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q4c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q5,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q5b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q5c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q6,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q6b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q6c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q7,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q7b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q7c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q8,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q8b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q8c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q9,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q9b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q9c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q10,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q10b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q10c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q11,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q11b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q11c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q12,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q12b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q12c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q13,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q13b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q13c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q14,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+92,94,s06-Q14b,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+93,94,s06-Q14c,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q15,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q16,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+91,94,s06-Q17,Groups: return and repair,,,"Round one shared with s06-Q1 by first priority after all panels, including extra roster. Revise week five before judging item 12."
+81,82,project brief,Warm-up,5,,Launch batch anchor on all paths. Keep originals and revisions.
+81,82,private plan line,Warm-up,,,Share project brief anchor. Keep originals and revisions.
+81,82,weekly status notes,Warm-up,,,Share project brief anchor. Keep originals and revisions.
+81,82,milestone plan,Warm-up,,,Share project brief anchor. Keep originals and revisions.
+81,82,norms and disagreement record,Warm-up,,,Share project brief anchor. Keep originals and revisions.
+82,83,decision sheet,Warm-up,,,Share s06-X2 on 83. Nine meetings return with trial on 84. Keep originals and revisions.
+83,84,trial log,Warm-up,,,Share s06-X3 on 84. Nine meetings return from 82 with s06-X2. Keep originals and revisions.
+84,87,source log,restore the dependency and check the log,5,,Last five with originals. Combined on 86 first five of log block. Nine on 90 during brief revision. Keep originals and revisions.
+85,86,effects map,Warm-up,5,,Map and plan. Combined on 84 with s06-X3 then coverage cue on 86. Nine on 88 or above 30 on 84. Keep originals and revisions.
+87,90,log annotation,evidence and revisions,5,,"Brief and log minutes 6 to 10 with original tabs, job and trial. Nine minutes 6 to 12. Keep originals and revisions."
+87,90,learning reflections,evidence and revisions,7,,All three reflections minutes 11 to 17. Nine meetings use nine minutes. Keep originals and revisions.
+88,90,evidence line,evidence and revisions,,,Share log annotation block. Keep originals and revisions.
+88,90,habits reflection,evidence and revisions,,,Share learning reflections block. Keep originals and revisions.
+89,90,employer examples,Warm-up,4,,Employer edits begin after recall. Nine meetings include coded check. Keep originals and revisions.
+89,90,portfolio choices,Warm-up,,,Share employer examples block. Keep originals and revisions.
+91,92,final status strip,Rotation,5,,"Second actual hearing, on 91 after extra roster. Slots one and two use 9 to 13, others 1 to 5. Keep originals and revisions."
+84,85,project and plan cue,Warm-up,5,,Working copy. With combined effects use 86. Nine use 88 or above 30 use plan day. Keep originals and revisions.
+86,87,handoff and plan,Warm-up,5,,Combined 86/87 returns on 88. Keep originals and revisions.
+87,88,brief and plan change,Warm-up,5,,Combined share handoff fix. Nine use plan day. Keep originals and revisions.
+88,89,decision and plan,Warm-up,,,Share s06-X8. When 89 folds into earlier meetings return on 90. Keep originals and revisions.
+89,90,partner rehearsal note,Groups: revised opening,2,,First two minutes. Return privately at opening. Keep originals and revisions.
+86,90,weekly status notes,evidence and revisions,2,,Attachments first two minutes for weekly work. Keep originals and revisions.
+86,90,milestone plan,evidence and revisions,2,,Attachments last two minutes for milestone replan. Keep originals and revisions.
+86,90,norms and disagreement record,evidence and revisions,2,,Attachments middle two minutes for norms and settlement. Keep originals and revisions.
 94,95,s06-X11,setup,,,Return the checked slip privately inside the closed unscored panel record. Keep it closed through the course check.
+82,83,s06-Retry83 Input retry,interpret the trials,2,I,One minute each for attempt and separate check starting at minute 1. On folds use free collection minutes or a separate appointment before scoring.
+83,84,s06-Retry84 Requirement retry,paper tabs and source log,2,O,One minute each for attempt and separate check starting at minute 1. On folds use free collection minutes or a separate appointment before scoring.
+84,85,s06-Retry85 Trial retry,source coverage and map,2,F,One minute each for attempt and separate check starting at minute 6. On folds use free collection minutes or a separate appointment before scoring.
+85,86,s06-Retry86 Coverage retry,claim and milestone replan,2,D,One minute each for attempt and separate check starting at minute 6. On folds use free collection minutes or a separate appointment before scoring.
+86,87,s06-Retry87 Effect retry,learn and reflect,2,E,One minute each for attempt and separate check starting at minute 1. On folds use free collection minutes or a separate appointment before scoring.
+87,88,s06-Retry88 Dependency retry,learning evidence and decision,2,I,One minute each for attempt and separate check starting at minute 6. On folds use free collection minutes or a separate appointment before scoring.
+88,89,s06-Retry89 Evidence retry,employer file,2,E,One minute each for attempt and separate check starting at minute 1. On folds use free collection minutes or a separate appointment before scoring.
+89,90,s06-Retry90 Decision retry,locate the change,2,D,One minute each for attempt and separate check starting after 30 seconds during the visible code scan. On folds use free collection minutes or a separate appointment before scoring.

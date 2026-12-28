@@ -9,22 +9,22 @@ credit: ours
 
 # First question · set 4
 
-31. How would an additional language requirement affect your choice?
+31. [[s06-Panel31]]
 
-32. How would an earlier closing time affect your choice?
+32. [[s06-Panel32]]
 
-33. How would a smaller shipment affect your choice?
+33. [[s06-Panel33]]
 
-34. How would a new partner affect your choice?
+34. [[s06-Panel34]]
 
-35. How would a longer approval process affect your choice?
+35. [[s06-Panel35]]
 
-36. How would an extra batch affect your choice?
+36. [[s06-Panel36]]
 
-37. How would less time for cleanup affect your choice?
+37. [[s06-Panel37]]
 
-38. How would a larger audience affect your choice?
+38. [[s06-Panel38]]
 
-39. How would a later pickup affect your choice?
+39. [[s06-Panel39]]
 
-40. How would a new reporting requirement affect your choice?
+40. [[s06-Panel40]]

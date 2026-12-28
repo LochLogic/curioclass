@@ -9,42 +9,42 @@ credit: ours
 
 # Gallery loans · set 4
 
-## Trial 11 / E
+## Trial 11 / E · G16
 
 Invented for practice by Curio Class, 2026.
 
-Combining trips saves eight miles near the gallery but delays unloading for distant staff by two hours. What decision can you defend?
+[[s06-G16]]
 
 Number ____   Response ____________________________
 
-## Trial E90
+## Trial E90 · G17
 
 Invented for practice by Curio Class, 2026.
 
-Plan: ‘Allow ten minutes for all returns.’ Feedback: ‘Only one envelope took ten minutes.’ What revision uses that limit?
+[[s06-G17]]
 
 Number ____   Response ____________________________
 
-## Team 12 / G
+## Team 12 / G · G18
 
 Invented for practice by Curio Class, 2026.
 
-Your Tuesday crate list lacks a required count. The receiver agrees to Wednesday noon. What dated status note documents your repair?
+[[s06-G18]]
 
 Number ____   Response ____________________________
 
-## Team 13 / H
+## Team 13 / H · G19
 
 Invented for practice by Curio Class, 2026.
 
-The packer reports a snag. The driver wants to leave now. The team rule requires hearing both. What settlement uses each contribution?
+[[s06-G19]]
 
 Number ____   Response ____________________________
 
-## Team 14 / I
+## Team 14 / I · G20
 
 Invented for practice by Curio Class, 2026.
 
-Packing moved from Monday to Tuesday evening. Inspection needs a full day after packing. Wednesday is reserved. Delivery is Thursday morning. What revised handoff protects delivery?
+[[s06-G20]]
 
 Number ____   Response ____________________________

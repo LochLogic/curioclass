@@ -11,26 +11,26 @@ credit: ours
 
 Invented for practice by Curio Class, 2026.
 
-**Print desk** In 2026 two of ten drafts changed. Both notices copy one order. A sheet lists length only. Give the share, year, independent check and missing dimension. ______
+**Print desk** [[s06-Repair1]] ______
 
-**Input** Sorting needs codes. The codes are missing. What waits? ______
+**Input** [[s06-Repair2]] ______
 
-**Requirement** A thin stand falls. The rule requires standing. May it advance? ______
+**Requirement** [[s06-Repair3]] ______
 
-**Trial** A tab catches on a seam. What could change? ______
+**Trial** [[s06-Repair4]] ______
 
-**Coverage** A weekend duty sheet covers just Sunday. What is missing? ______
+**Coverage** [[s06-Repair5]] ______
 
-**Effect** Waste fell from five sheets to two. What supports a waste claim? ______
+**Effect** [[s06-Repair6]] ______
 
-**Dependency** A scan must precede filing. The scanner is late. What has to move? ______
+**Dependency** [[s06-Repair7]] ______
 
-**Evidence** A count was checked against raw marks. What could verify the check? ______
+**Evidence** [[s06-Repair8]] ______
 
-**Decision** Eight evening orders fit. Morning count six, evening eleven. Where is the gap? ______
+**Decision** [[s06-Repair9]] ______
 
-**Support** An index links each scene to a page. What work detail shows organization? ______
+**Support** [[s06-Repair10]] ______
 
-**Team** One teammate needs space. Another needs quiet. What norm could help? ______
+**Team** [[s06-Repair11]] ______
 
-**Fit** A learner needs evenings. A better-paid placement runs at noon. What matters here? ______
+**Fit** [[s06-Repair12]] ______

@@ -15,6 +15,6 @@ Fall 2026.
 
 Every applicant needs a certificate this fall.
 
-## B. About the owner
+## B. About the owner (fold behind A until you leave the claim)
 
 Our training directory sells certificate listings.

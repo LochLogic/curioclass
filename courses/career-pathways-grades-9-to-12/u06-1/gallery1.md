@@ -9,42 +9,42 @@ credit: ours
 
 # Gallery loans · set 1
 
-## Data 15 / A
+## Data 15 / A · G01
 
 Invented for practice by Curio Class, 2026.
 
-Of 30 gallery loans due, 21 came back. What percentage of the loans due came back?
+[[s06-G01]]
 
 Number ____   Response ____________________________
 
-## Data 16 / B
+## Data 16 / B · G02
 
 Invented for practice by Curio Class, 2026.
 
-A 2026 brochure prints a 2023 lender poll beside a 2025 exhibit count. Which year belongs on the poll chart?
+[[s06-G02]]
 
 Number ____   Response ____________________________
 
-## Data 4 / C
+## Data 4 / C · G03
 
 Invented for practice by Curio Class, 2026.
 
-A crate seller promises all 40 loans arrived intact in 2026. A blog copies it. An independent report and the 2026 register cover only 32 arrivals. How reliable is the promise?
+[[s06-G03]]
 
 Number ____   Response ____________________________
 
-## Data 3 / D
+## Data 3 / D · G04
 
 Invented for practice by Curio Class, 2026.
 
-A return van holds nine cases. The painting list shows seven. A separate sculpture list adds four for the same trip. How adequate is the painting list for booking the van?
+[[s06-G04]]
 
 Number ____   Response ____________________________
 
-## Data J
+## Data J · G05
 
 Invented for practice by Curio Class, 2026.
 
-A 2022 US gallery survey lists a median of 47 loans per site. What does that establish about the median for our town?
+[[s06-G05]]
 
 Number ____   Response ____________________________

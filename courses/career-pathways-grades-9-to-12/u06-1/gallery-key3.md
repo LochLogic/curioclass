@@ -12,7 +12,7 @@ rows: 5
 
 Trial 7 / E. Some ability to locate shelves using the key, with accuracy still uneven on the third attempt.
 
-Trial 8 / E. Rechecking restored the right tags. Delayed dating damaged the sequence.
+Trial 8 / E. The second check exposed reversed numbers. No correction is documented. The shuffled forms lack dates or another way to verify order. Require one supporting detail per judgment.
 
 Trial 9 / E. Use low stacks here for stability. The log shows three fewer tips per ten, but only these heights were tried.
 

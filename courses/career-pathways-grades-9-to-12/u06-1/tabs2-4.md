@@ -13,7 +13,8 @@ Invented for practice by Curio Class, 2026.
 
 Fall 2026.
 
-2026 roster | Day shifts | Evening shifts
----|---|---
-Spring | 6 | 0
-Fall | 4 | 2
+Oak evening register, 2026 | Staff | Vacancies | Filled posts
+---|---|---|---
+October 8 | 1 | 1 | 1
+October 10 | 2 | 0 | 2
+October 12 | 2 | 0 | 2

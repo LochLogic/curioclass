@@ -13,8 +13,8 @@ Invented for practice by Curio Class, 2026.
 
 Fall 2026.
 
-Evening shifts are available this term.
+One evening post at Oak is still open to applicants on October 12.
 
-## B. About the owner
+## B. About the owner (fold behind A until you leave the claim)
 
 We earn a fee for each placement.
