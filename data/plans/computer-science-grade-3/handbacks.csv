@@ -6,7 +6,6 @@ from_day,to_day,what,where,minutes,error,note
 3,4,s01-X3,own,5,G,First five. Mask the remaining clue. Restore missing news or add a missing picture decision on the returned notice without exposing anyone. Do not assign G from an omission alone.
 3,4,s01-X3,own,5,H,Second five. Trace another reader.
 4,5,s01-X4,Set-up,1,I,Private feedback only. Repair in day 4 exit.
-6,7,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5,Warm-up,1,,Return fresh work in folders before retrieval.
 5,6,s01-E1,repair,7,A,Return before scoring. Five minutes for main miss plus Devices round.
 5,6,s01-E1,repair,0,B,Return before scoring. Same main repair and four shared rounds. Devices
 5,6,s01-E1,repair,0,C,Return before scoring. Same main repair and four shared rounds. Devices
@@ -18,6 +17,7 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-E4,repair,2,I,Return before scoring. Same main repair and four shared rounds. Effects
 5,6,s01-E5,repair,0,J,Return before scoring. Same main repair and four shared rounds. Effects
 5,6,s01-E5,repair,0,K,Return before scoring. Same main repair and four shared rounds. Effects
+6,7,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5,Warm-up,1,,Return fresh work in folders before retrieval.
 7,8,s02-X7,own,5,A,Cover the unused action and run both weathers.
 8,9,s02-X8,own,5,C,Restore one move per start.
 9,10,s02-X9,own,5,C,"Check the event, order, count and both starts. File for day 15."
@@ -26,9 +26,9 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s02-E2,repair,2,D,Compare the same people.
 11,12,s02-E3,repair,2,E,Insert software.
 11,12,s02-E4,repair,2,F,Find a place clue.
-12,13,s02-P1 s02-P2 s02-P3 s02-P4,Warm-up,1,,Return assigned fresh work privately.
 11,12,s02-E1,repair,0,B,Same two-minute card run as the first repair. Count each pass.
 11,12,s02-E1,repair,0,C,Same two-minute card run as the first repair. Try both starts.
+12,13,s02-P1 s02-P2 s02-P3 s02-P4,Warm-up,1,,Return assigned fresh work privately.
 13,14,s03-X13,own,5,A,Cover the unused path. The same try serves a child who took the wrong path.
 14,15,s03-X14,own,5,B,Restore the body and count passes. A bump or a missing result gets a loose rerun in the same minutes.
 15,16,s03-X15,own,5,G,First five. Restore the trigger. A flagged count or path becomes the suggestion to test in the day 16 exit.
@@ -51,12 +51,27 @@ from_day,to_day,what,where,minutes,error,note
 21,22,s03-P1 s03-P2 s03-P3 s03-P4 s03-P5,Warm-up,1,,Return assigned retry in private folder. Return late builds at the next opening.
 22,23,s04-X22,own,1,A,Interval 1. Open the closed folder and compare the missing observation in row C with the available slips. Guide first flags and give additional flags the desk check.
 22,23,s04-X22,own,1,I,Interval 2. Closed folder at entry. Check heading and source for A on Evidence. Use the desk task for another flag in this interval.
+22,23,s04-X22,Before class,3,,Separate support per unlettered gap. Check availability of evidence. Recheck and return privately.
 23,24,s04-X23,own,2,B,Interval 1. Recount warm days on Display. Use the desk task for another flag in this interval.
 23,24,s04-X23,own,2,C,Interval 2. Mark a day beyond the weather table. Use the desk task for another flag in this interval.
+23,24,s04-P23-4,Before class,5,A,Separate supervised second try on missing bud count. Before the lesson or sitting. Return privately at once.
+23,24,s04-P23-5,Before class,5,I,Separate supervised second try on leaf width versus slip. Before the lesson or sitting. Return privately at once.
+23,24,s04-X23,Before class,3,,Separate support for unmet components without a letter. Compare garden counts. Recheck and return privately. Repeat separately for each further gap.
 24,25,s04-X24,own,5,D,Interval 1. Restore all invitations. First flag only.
 24,25,s04-X24,own,5,E,Interval 2. Remove signature and mix replies. First flag only. On short days use four minutes with a one-minute test.
 24,25,s04-X24,own,5,J,Interval 3. Test a private blank return. First flag only. On short days use four minutes with a one-minute test.
+24,25,s04-P24-9,Before class,5,B,Separate supervised second try on rain circles. Before the lesson or sitting. Return privately at once.
+24,25,s04-P24-10,Before class,5,C,Separate supervised second try on rain dates. Before the lesson or sitting. Return privately at once.
+24,25,s04-X24,Before class,3,,Separate support for unmet components without a letter. Demonstrate a second way to reply. Recheck and return privately. Repeat separately for each further gap.
+24,26,s04-X24 s04-P25-8,Before class,5,E,"Additional signature repair after day 25 trials, before second tries. Use the marked row on Guesses. Return immediately."
+24,26,s04-X24 s04-P25-8,Before class,5,J,"Additional required choice repair after day 25 trials, before second tries. Use the marked row on Guesses. Return immediately."
 25,26,s04-X25,Settle,1,F,Return with coded builds. Flag the promise and close folders. Repair on day 27 panel 4.
+25,26,s04-P25-8,Before class,5,D,Separate supervised second try on delivery to East only. Before the lesson or sitting. Return privately at once.
+25,26,s04-P25-8,Before class,5,E,Separate supervised second try on initials on tickets. Before the lesson or sitting. Return privately at once.
+25,26,s04-P25-8,Before class,5,J,Separate supervised second try on required mark. Before the lesson or sitting. Return privately at once.
+25,26,s04-X25,Before class,3,,Separate support for unmet components without a letter. Link gain to added examples. Recheck and return privately. Repeat separately for each further gap.
+25,27,s04-X25,repair,0,F,Join the existing one-minute panel 4 even without an item 4 miss. Give the separate second try if still needed.
+25,27,s04-X25,After panel 4,5,F,Separate supervised second try on missed striped shell after panel 4 before reassessment. Return privately at once.
 26,27,s04-E1,repair,2,A,Private return. Use panel 1 for all its flags before the fresh form.
 26,27,s04-E1,repair,0,I,Private return. Use panel 1 for all its flags before the fresh form.
 26,27,s04-E2,repair,2,B,Private return. Use panel 2 for all its flags before the fresh form.
@@ -65,21 +80,25 @@ from_day,to_day,what,where,minutes,error,note
 26,27,s04-E3,repair,0,E,Private return. Use panel 3 for all its flags before the fresh form.
 26,27,s04-E3,repair,0,J,Private return. Use panel 3 for all its flags before the fresh form.
 26,27,s04-E4,repair,1,F,Private return. Use panel 4 for all its flags before the fresh form.
-23,24,s04-P23-4,Before class,5,A,Separate supervised second try on missing bud count. Before the lesson or sitting. Return privately at once.
-23,24,s04-P23-5,Before class,5,I,Separate supervised second try on leaf width versus slip. Before the lesson or sitting. Return privately at once.
-24,25,s04-P24-9,Before class,5,B,Separate supervised second try on rain circles. Before the lesson or sitting. Return privately at once.
-24,25,s04-P24-10,Before class,5,C,Separate supervised second try on rain dates. Before the lesson or sitting. Return privately at once.
-25,26,s04-P25-8,Before class,5,D,Separate supervised second try on delivery to East only. Before the lesson or sitting. Return privately at once.
-25,26,s04-P25-8,Before class,5,E,Separate supervised second try on initials on tickets. Before the lesson or sitting. Return privately at once.
-25,26,s04-P25-8,Before class,5,J,Separate supervised second try on required mark. Before the lesson or sitting. Return privately at once.
-25,27,s04-X25,repair,0,F,Join the existing one-minute panel 4 even without an item 4 miss. Give the separate second try if still needed.
-24,26,s04-X24 s04-P25-8,Before class,5,E,"Additional signature repair after day 25 trials, before second tries. Use the marked row on Guesses. Return immediately."
-24,26,s04-X24 s04-P25-8,Before class,5,J,"Additional required choice repair after day 25 trials, before second tries. Use the marked row on Guesses. Return immediately."
-23,24,s04-X23,Before class,3,,Separate support for unmet components without a letter. Compare garden counts. Recheck and return privately. Repeat separately for each further gap.
-24,25,s04-X24,Before class,3,,Separate support for unmet components without a letter. Demonstrate a second way to reply. Recheck and return privately. Repeat separately for each further gap.
-25,26,s04-X25,Before class,3,,Separate support for unmet components without a letter. Link gain to added examples. Recheck and return privately. Repeat separately for each further gap.
-25,27,s04-X25,After panel 4,5,F,Separate supervised second try on missed striped shell after panel 4 before reassessment. Return privately at once.
-22,23,s04-X22,Before class,3,,Separate support per unlettered gap. Check availability of evidence. Recheck and return privately.
 26,27,s04-E5,repair,1,G,Carry the current score through the gain in panel 5.
 26,27,s04-E6,repair,1,H,Try the new choice both ways in panel 6.
 27,28,s04-P1 s04-P2 s04-P3 s04-P4 s04-P5 s04-P6,Warm-up,1,,Return assigned papers privately in folders. Read the cue and point to the change before retrieval.
+28,29,s05-X28,Warm-up,1,,Open coded folder privately. Point to marked link. Close before new evidence.
+28,29,s05-X28,own,3,A,First round. Restore route action.
+28,29,s05-X28,own,3,F,Second round. Test paper stops.
+28,29,s05-P28-1 s05-P28-2 s05-P28-3 s05-P28-4 s05-P28-5,Warm-up,0,,Return the practice sheet and s05-X28 together in the same private folder. Use the minute counted on the slip row to point to the flagged link across both papers.
+29,30,s05-X29,Warm-up,1,,Open coded folder privately. Point to marked link. Close before new evidence.
+29,30,s05-X29,own,2,C,First round. Restore date.
+29,30,s05-X29,own,1,D,Second round. Follow the paying hand.
+29,30,s05-X29,Partners,4,G,Check cash against store view.
+29,30,s05-P29-1 s05-P29-2 s05-P29-3 s05-P29-4,Warm-up,0,,Return the practice sheet and s05-X29 together in the same private folder. Use the minute counted on the slip row to point to the flagged link across both papers.
+30,31,s05-X30,Set-up,1,,Open coded folder privately. Point to marked link. Close before new evidence.
+30,32,s05-X30,Groups,0,E,Join purpose repair even if check secure. Use opening when both other groups are needed.
+30,31,s05-P30-1 s05-P30-2 s05-P30-3,Set-up,0,,Return the practice sheet and s05-X30 together in the same private folder. Use the minute counted on the slip row to point to the flagged link across both papers.
+31,32,s05-E1,repair,1,A,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.
+31,32,s05-E1,repair,0,B,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.
+31,32,s05-E1,repair,0,F,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.
+31,32,s05-E2,repair,1,C,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.
+31,32,s05-E2,repair,0,D,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.
+31,32,s05-E2,repair,0,G,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.
+31,32,s05-E3,repair,1,E,One private folder return per panel. Mark first repair in opening. Route others to successive five-minute Groups slots.

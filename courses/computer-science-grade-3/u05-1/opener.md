@@ -1,0 +1,22 @@
+---
+piece: opener
+course: computer-science-grade-3
+unit: 5.1
+version: draft, not yet taught
+credit: ours
+---
+# Section 5.1. What does the tool help someone do?
+
+Send the family note on day 28. Say “Invented for practice” for each fictional scene. Read every panel aloud. Keep family work, money and health private. Welcome an offered comment and turn back to the scene. Respect cash use and ways of communicating. Never simulate a disability. Use paper only, with no accounts, live sites, recordings, generated text or real records.
+
+## Set up fifteen pairs
+
+Give everyone a numbered copy, pencil, scrap markers and a paper board. Prepare covers, folds and raised edges before class. Keep aisles clear. Stay seated. The driver points and the navigator checks. Switch halfway. Offer pointing, home-language labels, large print, flat copies with covers or a private scribe. Allow a public pass. Alone, uncover a comparison after trying. At home take the other role and step away for checks.
+
+## Keep the evidence private
+
+Display the whole bus match and then the ordered shop strip on their days through paired work. Hide the crew claim before solo practice. Clear models and papers before checks. On day 32 tuck the final half slip beside its picture for assigned children only. Give out only the assigned pictures with each half slip. Leave the 2022 account visible for the last slip.
+
+Hear one full spoken form privately per sitting. Reserve three minutes for work, two for time and three for needs. Arrange additional supervised turns before feedback. Restore missed teaching first. Give the original time for makeup, including eight minutes for an unfinished slip. Return coded folders face down after everyone finishes.
+
+Use one minute of each opening for the return. For more than a third missing a link, show its first move at the next teaching opening. Use the marked panels for smaller groups. Keep the cash test even on a short day. Collect every paper and pencil.

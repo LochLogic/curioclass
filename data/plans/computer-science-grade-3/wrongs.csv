@@ -297,3 +297,38 @@ s04-P27-7,Five.,,,G,The starting three was replaced by six.
 s04-P27-8,Try only once.,,,H,Recheck the question on both paths.
 s04-P27-9,Draw one loop. Stop.,,,x,Look for the repeated pair.
 s04-P27-10,Four right means it always works.,,,F,Compare the drawing with its guess.
+s05-X28,Draw the picture to find the room.,,,A,Trace how the action finds a room.
+s05-X28,Without the list it is lost forever.,,,F,Try a paper record.
+s05-X29,"2, 3, 1",,,C,Compare both later dates.
+s05-X29,They see different paintings.,,,D,Trace the paying hand.
+s05-X29,Nobody can pay cash anymore.,,,G,Check the scope of the evidence.
+s05-X30,It answers questions.,,,E,Name the difficulty and the evidence.
+s05-E1,Reporter uses a route map.,,,A,Test the pair against the task.
+s05-E1,It uses a computer.,,,B,Point to the result.
+s05-E1,The designer could never make the poster.,,,F,Test a paper way.
+s05-E2,2002 before 1982,,,C,Trace earlier to later.
+s05-E2,Now they read the book on a screen.,,,D,Stay with the activity.
+s05-E2,Nobody can check out at a desk now.,,,G,A new option leaves other possibilities.
+s05-E3,It takes pictures when a bird lands.,,,E,Whose difficulty does this solve?
+s05-P1,Scheduler looks up part sizes.,,,A,Test the pair against the task.
+s05-P1,It uses a computer.,,,B,Point to the result.
+s05-P1,No program means no shifts.,,,F,Test a paper way.
+s05-P2,1998 before 1978,,,C,Trace earlier to later.
+s05-P2,School ends later.,,,D,Stay with the activity.
+s05-P2,No one gets paper anymore.,,,G,A new option leaves other possibilities.
+s05-P3,It turns off.,,,E,Whose difficulty does this solve?
+s05-P28-1,Star goes to Pond.,,,A,Trace the work result.
+s05-P28-2,Mill.,,,A,Trace the work result.
+s05-P28-3,The farmer updates stock to check rain.,,,A,Trace the work result.
+s05-P28-4,They use computers.,,,B,Trace the work result.
+s05-P28-5,No device means no work.,,,F,Trace the work result.
+s05-P29-1,A proves there is only one way.,,,G,Compare actions and dates.
+s05-P29-2,Phones ended cash.,,,G,Compare actions and dates.
+s05-P29-3,All shops stopped using cash.,,,G,Compare actions and dates.
+s05-P29-4,Cash is gone.,,,G,Compare actions and dates.
+s05-P30-1,It has a microphone.,,,E,Look for a person’s difficulty.
+s05-P30-2,It shows weather.,,,E,Look for a person’s difficulty.
+s05-P30-3,They have screens.,,,E,Look for a person’s difficulty.
+s05-P32-1,Check the farm screen.,,,A,Trace the work result.
+s05-P32-2,Stripe first.,,,C,Compare actions and dates.
+s05-P32-3,It shows storms.,,,E,Look for a person’s difficulty.
