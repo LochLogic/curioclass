@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Stack art mats with edges together. Split clay delivery by row. On 123 use only books and tray.
+teacher_note: Stack art mats with edges together. Split clay delivery by row. On ordinary day 123 use only books and tray. If day 122 was omitted, use the mat views for Together, then the books and tray.
 ---
 # Two jobs
 

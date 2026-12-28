@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut four strips. Fold the lower rectangles up at the line and tape both sides. Leave tops open. Use one practice pocket and one saved pocket.
+teacher_note: Cut four strips. Fold the lower rectangles up at the line and tape both sides. Leave tops open. Save one pocket by the bin. Use the other and an extra open envelope per pair for solo practice on 121. Share one practice pocket on 122.
 ---
 # Story pocket kit
 
