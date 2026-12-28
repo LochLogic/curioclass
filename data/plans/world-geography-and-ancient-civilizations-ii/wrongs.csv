@@ -241,7 +241,7 @@ s03-X32,The Zhou were the same ruling family as the Shang.,,,E,Compare with succ
 s03-X33,Every child attended.,,,F,Compare with both forms of service.
 s03-X33,Nobody outside school learned anything.,,,M,Compare with both forms of service.
 s03-X34,Only officials have duties.,,,H,Compare with both duties.
-s03-X34,Never act.,,,I,Compare with both duties.
+s03-X34,Never act.,,,I,Identify a deliberate action that respects the vessel’s limit.
 s03-X35,My favorite explanation must be true.,,,P,Compare with supported choice.
 s03-X35,One ceremony proves one government controlled everything.,,,L,Compare with supported choice.
 s03-E1,The Gobi is a river.,,,J,Compare with world position.
@@ -305,3 +305,9 @@ s03-P35-2,The river line counts people.,,,K,Tie a specific detail to the view th
 s03-P35-3,Land matters most because I like rivers.,,,P,"Check the geographic mechanism, use of all sources, weighed alternative and evidence limit."
 s03-P35-4,My choice needs no other evidence.,,,P,Connect a second source to the original reason.
 s03-P37-2,Two versions mean two witnesses.,,,x,Trace both versions to the writer.
+s03-P34-1,All gardeners share seeds.,,,x,Identify who speaks and explain whose practices the statement leaves unknown.
+s03-P34-2,Providing a meal fulfills every duty.,,,x,Accept any explanation of what respect adds to material care.
+s03-P34-3,Tong wrote the early saying.,,,x,Distinguish the early text from the modern speaker. Use a clue from each to explain a shared idea.
+s03-P34-4,The Taoist account says both must stop painting.,,,I,Accept any plausible practice from each account with a reason it could ease this dispute.
+s03-P34-5,What every family believes today,,,O,Accept any fitting title that limits the idea to the account or allows different readings.
+s03-P35-5,My favorite source must be best.,,,P,Use the log to connect the intended audience and purpose to a ruler’s concern.
