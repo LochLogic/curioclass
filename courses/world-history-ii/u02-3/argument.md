@@ -21,7 +21,7 @@ Trace a connection among them.
 
 Answer a counterclaim with evidence.
 
-Use the back if needed. Label possibilities from the invented map.
+Label invented map possibilities.
 
 | Argument | Regional margin |
 |---|---|
@@ -36,18 +36,18 @@ Use the back if needed. Label possibilities from the invented map.
 | _________________________________ | _________________ |
 | _________________________________ | _________________ |
 
-## Writer check | One minute
+## Writer check
 
-Check your dated group judgment, source links, reply, four effects and regional reasoning. Star a gap or the support you most need to strengthen.
+Check group, date, sources, reply and criteria below. Star gaps.
 
-## Written feedback | Six minutes
+## Peer feedback
 
-Mark each detail beside the writer’s evidence. Write one question about a gap.
+Mark evidence.
 
-Migration ___  Middle-class growth ___  Pollution ___  Urban poverty ___  Three regions ___
+Migration ___  Middle-class growth ___  Pollution ___  Urban poverty ___  Regional reasoning ___
 
-Question __________________________________________________
+Question about a gap __________________________________________________
 
-## Revision | Four minutes
+## Revise
 
-Change your argument or margin. Additions ______________________________
+____________________________________________________

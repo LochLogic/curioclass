@@ -22,7 +22,7 @@ Match the priority letter on each return to one contrast and one sheet. For a se
 | H | 7. Firewood | Buying fuel could require cash, making it harder to turn down wages. |
 | C | 8. Spinner | One worker can describe a shift. Unchanged hours elsewhere challenge a general claim. |
 | I | 9. Petition | The 1649 legal claim predates industry. Exclusion from skilled mill wages gives equality a new urgency. |
-| L | 10. Foundry | Output can grow while workers without land still fail the voting test. |
+| L | 10. Shipyard | New arrivals can help build more boats before they meet the two-year residence rule for voting. |
 | K | 11. Dock | Cheap land might attract builders. Similar growth on equally cheap lots farther away would weaken the case for dock access. |
 
 ## Supervised support after class on day 26
