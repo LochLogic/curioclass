@@ -784,3 +784,5 @@ s12-P125-2,Greeting.,,,x,Select the pile with a missed ballot.
 s12-P126-1,Interrupt the speaker.,,,x,Wait for the end of the message.
 s12-P126-2,Back into the waiting tray.,,,x,Point to the receiving tray.
 s12-P128-1,Signal in the middle.,,,x,Signal after the whole message.
+s12-P118-7,Beyond the bottom row.,,,x,Show support beneath the next row. Accept pointing across two supporting cups.
+s12-P119-4,I wished harder.,,,C,"Compare attempts in light of the adjustment tried. Accept “I tried starting higher, but the strokes still look alike.”"
