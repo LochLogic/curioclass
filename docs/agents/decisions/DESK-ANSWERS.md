@@ -3114,3 +3114,12 @@ Lemay: "please make any improvements needed for what didnt go so well."
   small sample, so neither way is shown to be better. The new checks use three fix rounds where the old use up to five.
 - **What does not change.** Three fix rounds, and Claude's full final read of every section. Each fix round now also hands Codex
   the faults the lesson script finds.
+
+## 2026-12-27: A second set for the narrow first readers (Lemay: "lets try another set of the new stuff")
+
+- **The set.** The next four sections that finish their Codex checks with the narrow readers, in a lane that already held the
+  change handing script faults to each fix round before the section's last fix round. PE section 18.1 does not count: its
+  fix rounds ran before that change.
+- **The mark, set beforehand.** Counted per lesson, since sections run from 2 to 12: at most 1.0 serious fault a lesson at
+  Claude's final read (first set 1.4). A result above that means the checks are not improving and the lead proposes the
+  next change. The new checks stay on in either case.
