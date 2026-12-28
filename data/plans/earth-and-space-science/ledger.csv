@@ -1015,3 +1015,138 @@ earth-and-space-science,u06-1,,model,planetary balance with a second guided comp
 earth-and-space-science,u06-1,,case,Dock Line three seasonal catch and temperature observations,Day 89. Invented fallback only.,planned,
 earth-and-space-science,u06-1,,term,exploitation rate,Day 89. Give a first glossary for later argument. Day 97 applies the share removed during a period.,planned,yes
 earth-and-space-science,u06-1,,term,recruitment to a fish stock,Day 89. review of biology u10-1. planned only. Introduce the meaning when defining landings.,planned,yes
+earth-and-space-science,u07-1,,routine,question board: notices become questions,Day 107. review of science-grade-6 u04-1 day 92.,planned,
+earth-and-space-science,u07-1,,term,energy budget,Days 107. The input and its destinations over a stated interval. review of biology u04-1 day 48.,planned,no
+earth-and-space-science,u07-1,,model,two branches carrying different heat at equal flow,Day 107. review of earth-and-space-science u06-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-1,,routine,collect private hypotheses beside initial observations,Day 107. review of earth-and-space-science u06-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-1,,term,ice core,Day 107. A column through accumulated ice.,planned,yes
+earth-and-space-science,u07-1,,term,"trend: a change in the long average of a record, told apart from year-to-year variation and from one event",Day 108. review of science-grade-7 u06-1 day 131.,planned,no
+earth-and-space-science,u07-1,,term,carbon stock and carbon flow: stored amount against yearly rate,Day 108. review of science-grade-7 u06-4 day 146.,planned,no
+earth-and-space-science,u07-1,,term,carbon cycle,Day 108. Routes between carbon stores. review of biology u04-2 day 51.,planned,no
+earth-and-space-science,u07-1,,term,weathering: breaking rock material down,Day 108. review of science-grade-6 u04-1 day 94.,planned,no
+earth-and-space-science,u07-1,,model,stability and change across different observation spans,Day 107. review of science-grade-6 u04-1 day 93.,planned,
+earth-and-space-science,u07-1,,case,"North Greenland oxygen trace around 11,700 years before 2000",Day 107. Preserve the first bracket for day 113.,planned,
+earth-and-space-science,u07-1,,case,Melt Arch steep rise between two steady spans,Day 107. Invented backup only.,planned,
+earth-and-space-science,u07-1,,case,planet absorbing 231 and emitting 235,Day 107. Invented retrieval.,planned,
+earth-and-space-science,u07-1,,investigation,plot and bracket the steep part of a masked oxygen record,Day 107. Compare alternative bounds.,planned,
+earth-and-space-science,u07-1,,model,"ocean, air and snowfall sketch beside an uninterpreted core trace",Day 107. Revise through day 120.,planned,
+earth-and-space-science,u07-1,,routine,"group private questions by dates, temperature, causes and planning",Day 107. Reopen after each evidence set.,planned,
+earth-and-space-science,u07-1,,case,Rime Gap signal drop with wind shift,Day 107. Invented exit only.,planned,
+earth-and-space-science,u07-1,,term,departure relative to a seasonal mean,Day 108. review of earth-and-space-science u06-3. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u07-1,,model,place and time windows on a climate observation,Day 108. review of chemistry u09-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-1,,model,separate a measured rate from conditional future changes,Day 108. review of chemistry u09-4. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-1,,model,air inventory with gains and uptake on separate arrows,Day 108. review of chemistry u10-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-1,,text,short weathering and slow carbon removal account,Day 108. Original extension with conditions supplied. review of chemistry u09-2. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-1,,routine,"three private rounds on trend, gauge and carbon evidence","Days 108. Interleave model, guided work and individual retry.",planned,
+earth-and-space-science,u07-1,,case,snowy week against increasing absolute decade means,Day 108. Invented retry 1.,planned,
+earth-and-space-science,u07-1,,case,seven-year gain and two possible next gauge increments,Day 108. Invented retry 2.,planned,
+earth-and-space-science,u07-1,,case,air store falling after net uptake exceeds fuel input,Day 108. Invented retry 3.,planned,
+earth-and-space-science,u07-2,,term,layer order: lower formed earlier in an undisturbed column,Day 109. review of science-grade-6 u04-1 day 93.,planned,no
+earth-and-space-science,u07-2,,term,uncertainty: what the evidence cannot settle yet,Day 109. review of science-grade-6 u02-1 day 18.,planned,no
+earth-and-space-science,u07-2,,model,stack undisturbed deposits to recover their sequence,Day 109. review of earth-and-space-science u02-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-2,,term,proxy,Day 109. Measure a feature to estimate a different quantity. review of chemistry u02-2. planned only. Supply a fresh example before use.,planned,yes
+earth-and-space-science,u07-2,,term,annual layer,Day 109. Count a full cycle.,planned,yes
+earth-and-space-science,u07-2,,term,oxygen isotope ratio,Day 109. Use as a local signal without isotope chemistry.,planned,yes
+earth-and-space-science,u07-2,,notation,‰ for parts per thousand relative to a standard on the oxygen plot,Day 109. Compare negative values.,planned,
+earth-and-space-science,u07-2,,term,calibration,Day 109. Relate a signal to thermometer readings from the overlap.,planned,yes
+earth-and-space-science,u07-2,,term,calibration period,Day 113. Distinguish the fit years from sample dates.,planned,yes
+earth-and-space-science,u07-2,,case,DYE-3 winter troughs on a seasonal depth series,Day 109. Check against published marks.,planned,
+earth-and-space-science,u07-2,,material,seasonal core image and layer strip,Day 109. Keep the date marks separate until needed.,planned,
+earth-and-space-science,u07-2,,text,Physical Geology 2e section 8.5 annual layers,Day 109. Shortened dating account with changes credited.,planned,
+earth-and-space-science,u07-2,,investigation,count annual intervals against an independent chronology and fit a local thermometer line,Day 109. Keep unclear cycles visible.,planned,
+earth-and-space-science,u07-2,,routine,commit a winter count before comparing published marks,Day 109. Withdraw the guide on day 112.,planned,
+earth-and-space-science,u07-2,,model,local straight line from proxy on the horizontal to temperature on the vertical,Days 109 to 113. Use only within range.,planned,
+earth-and-space-science,u07-2,,case,Fog Notch buried summer with upper peak X,Day 109. Invented exit only.,planned,
+earth-and-space-science,u07-2,,case,ring evidence constraining time,Day 110. Supply a fresh band comparison. review of earth-and-space-science u03-4. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-2,,term,cross-dating,Days 110. Match runs of wide and narrow rings across samples.,planned,yes
+earth-and-space-science,u07-2,,term,temperature-limited stand,Day 110. Summer warmth limits growth here.,planned,yes
+earth-and-space-science,u07-2,,material,sanded wood round with two radii and a matching dated reference,Day 110. Enlarged photographs as alternate.,planned,
+earth-and-space-science,u07-2,,investigation,compare two radii and test a fitted line on a withheld summer,Days 110. Check for missing rings and rainfall.,planned,
+earth-and-space-science,u07-2,,routine,rotate six ring observation jobs at a seated table,Day 110. One viewer per turn.,planned,
+earth-and-space-science,u07-2,,case,midpoint index 14 on a fitted temperature line,Day 110. Invented retrieval.,planned,
+earth-and-space-science,u07-2,,case,broken five-ring sample with a dated interior dot,Day 110. Invented exit only.,planned,
+earth-and-space-science,u07-2,,term,transport of heat by moving water,Day 111. review of earth-and-space-science u06-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u07-2,,model,northward heat delivery under a weaker overturning flow,Day 111. review of earth-and-space-science u06-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-2,,term,glacial period,Day 111. Recognize the colder span in an archive.,planned,yes
+earth-and-space-science,u07-2,,term,dated horizon,Day 111. A level with an independently known age.,planned,yes
+earth-and-space-science,u07-2,,term,shell index,Day 111. Calibrate the marine signal separately.,planned,yes
+earth-and-space-science,u07-2,,term,pollen index,Day 111. Calibrate the lake signal separately.,planned,yes
+earth-and-space-science,u07-2,,term,abrupt change,Day 111. Most of the shift in one sampled interval between steady spans.,planned,yes
+earth-and-space-science,u07-2,,term,gradual change,Day 111. Similar gains per unit time across intervals.,planned,yes
+earth-and-space-science,u07-2,,term,sampling interval,Day 111. Time between successive measurements limits timing claims.,planned,yes
+earth-and-space-science,u07-2,,term,interpolation between measured anchors,Day 111. Give the constant accumulation assumption. review of earth-and-space-science u04-2. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u07-2,,text,Physical Geology 2e section 16.1 glacial periods,Days 111. Shortened and credited.,planned,
+earth-and-space-science,u07-2,,model,uniform accumulation between dated sediment horizons,Day 111. Use a different scale for each site.,planned,
+earth-and-space-science,u07-2,,investigation,interpolate sediment ages and compare independently calibrated marine and lake histories,Day 111. Discuss unsampled shifts.,planned,
+earth-and-space-science,u07-2,,case,Spindle Shoal and Fork Marsh cooling at irregular sample dates,Day 111. Invented exit only.,planned,
+earth-and-space-science,u07-2,,case,"Slate Bowl seasonal cycles, matched wood and sediment pairs",Days 109 to 113. Invented backup only.,planned,
+earth-and-space-science,u07-2,,model,constrain a hidden event between dated deposits,Day 112. review of earth-and-space-science u02-3. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-2,,case,unguided winter series and lake core with shifted origin,Day 112. Separate practice records.,planned,
+earth-and-space-science,u07-2,,routine,repair calendar direction and scale placement before comparing rates,Day 112. Untimed fluency.,planned,
+earth-and-space-science,u07-2,,case,backward shell and pollen calendars with opposite trends,Day 112. Invented exit only.,planned,
+earth-and-space-science,u07-2,,routine,match the dates of parallel timelines with unequal tick spacing,Day 113. review of earth-and-space-science u02-4. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-2,,model,separate ancient and modern rows for four archives with explicit gaps,Days 113. Mark sites and seasons.,planned,
+earth-and-space-science,u07-2,,case,valley calibration windows overlap while estimated summers do not,Day 113. Invented exit only.,planned,
+earth-and-space-science,u07-3,,term,"system boundary: what is inside, and where energy crosses",Day 114. review of biology u03-1 day 26.,planned,no
+earth-and-space-science,u07-3,,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,Day 114. review of science-grade-7 u06-3 day 140.,planned,no
+earth-and-space-science,u07-3,,term,feedback loop: an effect returns to change a starting condition,Day 114. review of science-grade-8 u06-4 day 147.,planned,no
+earth-and-space-science,u07-3,,model,a warm patch loses more energy under fixed external input,Day 114. review of earth-and-space-science u06-4. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-3,,model,compare energy retained on Earth with transfers within Earth,Day 114. review of chemistry u09-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-3,,text,"climate controls, human influence, weather, zones and energy in one reading","Days 114. Shorten and combine Physical Geology 2e 5.6, 19.1, 19.2 and three JetStream selections.",planned,
+earth-and-space-science,u07-3,,case,simultaneous haze and continuing fuel use on a planet with reduced emission,Day 114. Invented exit only.,planned,
+earth-and-space-science,u07-3,,term,logarithm as the exponent needed to reach a given factor,Day 115. review of earth-and-space-science u02-3. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u07-3,,notation,ppm for parts per million in dry air,Day 115. review of biology u04-2 day 51.,planned,
+earth-and-space-science,u07-3,,model,computational-model with the prior end supplying a new starting state,Day 115. Include a two-row bridge. review of physics u04-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-3,,term,forcing,Day 115. Imposed change to the energy budget in watts per square meter. review of chemistry u09-3. planned only. Supply a fresh example before use.,planned,yes
+earth-and-space-science,u07-3,,term,heat capacity per unit area,Day 115. Stored energy per area needed for a degree of warming. review of chemistry u03-3. planned only. Supply a fresh example before use.,planned,yes
+earth-and-space-science,u07-3,,term,equilibrium response,Day 115. Final departure when forcing equals extra loss.,planned,yes
+earth-and-space-science,u07-3,,term,one-box model,Days 115. One global temperature and one heat store.,planned,yes
+earth-and-space-science,u07-3,,notation,F = 4 log₂(C/B) and next T = T + (F − 1.25T)/10 for one year,Day 115. Teaching parameters only.,planned,
+earth-and-space-science,u07-3,,case,180 through 360 to 720,Day 115. Invented doubling retrieval.,planned,
+earth-and-space-science,u07-3,,investigation,build yearly columns and compare a sustained doubling with a constant control,Day 115. Decide axes before stepping.,planned,
+earth-and-space-science,u07-3,,model,one global heat store with temperature-dependent outgoing radiation,Days 115 to 117. Keep the conservation rule.,planned,
+earth-and-space-science,u07-3,,case,saved warm run reaching 550 ppm,Day 115. Invented exit only.,planned,
+earth-and-space-science,u07-3,,term,temperature departure with an explicit reference mean,Day 116. review of chemistry u09-4. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u07-3,,model,subtract a seasonally matched reference from an observation,Day 116. review of earth-and-space-science u06-3. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-3,,term,signed gap,Day 116. Measurement minus modeled value at the same time.,planned,yes
+earth-and-space-science,u07-3,,case,2010 global departure and 2011 to 2019 annual carbon dioxide and measured temperatures,Day 116. Compare after plotting.,planned,
+earth-and-space-science,u07-3,,routine,ink the prediction before releasing matched observation years,Days 116. Quantify a miss and limit attribution.,planned,
+earth-and-space-science,u07-3,,case,Ridge Lab complete comparison series,Day 116. Invented backup only.,planned,
+earth-and-space-science,u07-3,,case,cooling extension above the next measurement,Day 116. Invented exit only.,planned,
+earth-and-space-science,u07-3,,model,transport across a basin under reduced warm flow,Day 117. review of earth-and-space-science u06-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-3,,case,cold climate reset and sustained half-watt forcing per square meter,Day 117. Invented test.,planned,
+earth-and-space-science,u07-3,,investigation,compare a forcing step envelope with Greenland and slower sediment change,Day 117. Revise the spatial assumption.,planned,
+earth-and-space-science,u07-3,,case,Mist Cut coastal cooling beside a nearly steady global mean,Day 117. Invented exit only.,planned,
+earth-and-space-science,u07-3,,term,downward movement of the land surface,Day 118. review of earth-and-space-science u03-3. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u07-3,,term,scenario,Day 118. Chosen future path. review of chemistry u09-4. planned only. Supply a fresh example before use.,planned,yes
+earth-and-space-science,u07-3,,term,exceedance,Day 118. Going above a stated level.,planned,yes
+earth-and-space-science,u07-3,,term,regional projection,Days 118. Conditional result for a specified region and time.,planned,yes
+earth-and-space-science,u07-3,,text,Physical Geology 2e section 17.4 relative sea level,Days 118. Adapt the land and sea comparison only.,planned,
+earth-and-space-science,u07-3,,case,2050 Northwest scenario pair and Tacoma exceedance levels,Day 118. Restrict the table to one horizon.,planned,
+earth-and-space-science,u07-3,,routine,separate path choice from uncertainty within a path,"Days 118. Keep units, horizon and reference together.",planned,
+earth-and-space-science,u07-3,,case,Sill Cove reference and future rows,Day 118. Invented fallback.,planned,
+earth-and-space-science,u07-3,,case,Brass Reach two land assumptions under one path,Day 118. Invented exit only.,planned,
+earth-and-space-science,u07-3,,term,fossil fuel: carbon from living things buried and pressed over millions of years,Day 114. review of science-grade-7 u06-4 day 143.,planned,no
+earth-and-space-science,u07-3,,case,five hundredths below the modeled value at a matched input,Day 116. Invented retrieval.,planned,
+earth-and-space-science,u07-4,,routine,"claim-evidence-reasoning with qualified wording (is supported, is not ruled out)",Day 119. review of science-grade-7 u01-3 day 17.,planned,
+earth-and-space-science,u07-4,,routine,weigh rival evidence and retain an original argument for revision,Days 119 and 121. review of earth-and-space-science u06-4. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-4,,case,2021 to 2025 measured comparison for the coastal planning team,Days 119 and 121. Report item 1 and plot only.,planned,
+earth-and-space-science,u07-4,,case,"Summit earlier warming, Antarctic carbon evidence and idealized immediate gas step",Days 119 and 121. Report item 2 only.,planned,
+earth-and-space-science,u07-4,,case,Northwest 2100 scenario comparison with an invented four-foot road threshold,Days 119 and 121. Report item 3 only.,planned,
+earth-and-space-science,u07-4,,routine,"draft, receive a private evidence question and submit a revised model report",Days 119 and 121. Score the revision alone.,planned,
+earth-and-space-science,u07-4,,case,three mountain stations on one slope,Day 119. Invented exit only.,planned,
+earth-and-space-science,u07-4,,model,consensus ice and box explanation with a separate regional heat pathway,Days 120. Keep both plots and close the question board.,planned,
+earth-and-space-science,u07-4,,case,inland ice change after air diversion,Day 120. Invented independent transfer.,planned,
+earth-and-space-science,u07-4,,case,lake pollen jump beside shoreward current movement,Day 120. Invented exit only.,planned,
+earth-and-space-science,u07-4,,case,harbor projection rebased from a historical mean,Day 121. Invented exit only.,planned,
+earth-and-space-science,u07-4,,case,"Pine Sound highland ice, upper forest wood, offshore shells and lake pollen",Day 122. Invented sitting items 4 to 6 only.,planned,
+earth-and-space-science,u07-4,,routine,organize private repairs by missed action on a grid,Day 123. review of earth-and-space-science u04-4. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-4,,model,anomaly with an identified reference period,Day 123. review of earth-and-space-science u06-3. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u07-4,,case,two annual steps at constant forcing and a nested valley comparison,Days 123. Invented retries 1 and 2.,planned,
+earth-and-space-science,u07-4,,case,dock margins under paths L and M,Day 123. Invented retry 3.,planned,
+earth-and-space-science,u07-4,,case,off-center mud date and falling shell fit,Days 123. Invented retries 4 and 5.,planned,
+earth-and-space-science,u07-4,,case,two cooling records at two-year spacing,Day 123. Invented retry 6.,planned,
+earth-and-space-science,u07-4,,routine,six interleaved contrasts and private attempts before a separate sky check,Day 123. Preserve four independent minutes each.,planned,
+earth-and-space-science,u07-4,,model,"drawing from above with eight Moon places, a line from Earth and a line across the Moon","Day 123. Readiness only, keep the diagram away. review of science-grade-8 u04-3 day 88.",planned,
+earth-and-space-science,u07-4,,model,"a leaning pencil carried around a small Sun, always leaning to the clock wall",Day 123. Retrieve the tilt idea without displaying the model. review of science-grade-8 u04-2 day 82.,planned,
+earth-and-space-science,u07-4,,case,right-angle view and equal opposite latitudes for the sky log,Day 123. Unit 8 readiness only.,planned,
