@@ -65,3 +65,26 @@ from_day,to_day,what,where,minutes,error,note
 10,11,s02-X9,own,1,H,First investigation minute. Retry the tracing label and reason privately.
 10,11,s02-X10,own,1,F,Second investigation minute. Retry witness coverage after the opening repair.
 11,13,s02-X11,revise with a reader,5,J,Apply the specific change to the inquiry first. Assessment exchange follows separately.
+14,15,sC-E14-1,repair,5,A,One packet. Act on the marked line in the opening and revise in Groups. Ring just one action or time.
+14,15,sC-E14-2,repair,0,B,One packet. Act on the marked line in the opening and revise in Groups. Trace both questions to the chosen part.
+14,15,sC-E14-3,repair,0,C,One packet. Act on the marked line in the opening and revise in Groups. Turn the question into a possible answer.
+14,15,sC-E14-4,repair,0,,One packet. Act on the marked line in the opening and revise in Groups. Compare the detail with the overview alone.
+14,15,sC-E14-5,repair,0,D,One packet. Act on the marked line in the opening and revise in Groups. Separate given details from missing ones.
+14,15,sC-E14-6,repair,0,E,One packet. Act on the marked line in the opening and revise in Groups. Follow the topic label to a source that addresses the gap.
+14,15,sC-E14-7,repair,0,D,One packet. Act on the marked line in the opening and revise in Groups. Point each step at an unknown.
+14,15,sC-E14-8,repair,0,I,One packet. Act on the marked line in the opening and revise in Groups. Keep the same question and terms.
+14,15,sC-E14-9,repair,0,F,One packet. Act on the marked line in the opening and revise in Groups. Start once from each kind.
+14,15,sC-E14-10,repair,0,G,One packet. Act on the marked line in the opening and revise in Groups. Follow the listing through to a specific finding.
+14,15,sC-E14-11,repair,0,H,One packet. Act on the marked line in the opening and revise in Groups. Replace praise with what the route let you do.
+15,16,sC-X15a,Warm-up,2,A,One assigned retry. Use the private cue and change that step. Choose one feature and link both questions to it.
+15,16,sC-X15b,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Offer a possible answer.
+15,16,sC-X15c,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Follow the need to the right source.
+15,16,sC-X15d,Warm-up,0,H,One assigned retry. Use the private cue and change that step. Say what each starting list helped you do.
+15,16,sC-X15e,Warm-up,0,A,One assigned retry. Use the private cue and change that step. Cover the lines and retell just the method.
+15,16,sC-X15f,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Give each box a name that explains the connection.
+15,16,sC-X15g,Warm-up,0,D,One assigned retry. Use the private cue and change that step. Name the detail each maker alone contributes.
+15,16,sC-X15h,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Name the effect on the reader.
+15,16,sC-X15i,Warm-up,0,I,One assigned retry. Use the private cue and change that step. Locate the offer to sell.
+15,16,sC-X15j,Warm-up,0,F,One assigned retry. Use the private cue and change that step. Check which arrival the guard could see.
+15,16,sC-X15k,Warm-up,0,G,One assigned retry. Use the private cue and change that step. Show where Lee’s exact wording starts and ends.
+15,16,sC-X15l,Warm-up,0,H,One assigned retry. Use the private cue and change that step. Name who supplied the idea and why.

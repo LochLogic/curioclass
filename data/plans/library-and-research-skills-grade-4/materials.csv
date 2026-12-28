@@ -9,21 +9,26 @@ coat search sheet,2,2 3 4 6,numbered folder,student,Book tabs and drawing. Subst
 scenario slip,2,2 6,numbered folder,student,Back of coat search sheet with search plan.,no
 tide pool and tail sheet,3,3 4 6,numbered folder,student,Keep corrected locator on back.,no
 inquiry sheet,4,4,numbered folder,student,Use notebook for answers.,no
-notebook,4,4 5 7 8 9 10 11 12 13,numbered folder,student,Private reflection and next cue.,no
+notebook,4,4 5 7 8 9 10 11 12 13 15,numbered folder,student,Private reflection and next cue.,no
 assessment packet,5,5 6,numbered folder,student,Fresh foldout and question sheet. Return with feedback for revision.,no
-retry sheet,6,6 7,numbered folder,student,"One task only. Print demonstration on reverse. Only the routes sheet has a fold. Return privately for one minute on day 7. If day 6 is lost, use the marked day 5 packet in that minute and save the assigned retry for day 15 pending separate time.",no
+retry sheet,6,6 7 15 16,numbered folder,student,"One task with the demonstration on the reverse. Return privately on day 7. If day 6 is lost, use the marked day 5 packet in that minute. Use the saved retry on day 15 and return it on day 16.",no
 replay,2,2 3,teacher file,room,Use for everyone without grade 3 library or when more than ten students miss retrieval.,no
-record,1,1 2 3 4 5 6,teacher file,room,Private teacher copy.,no
-research supplies,7,7 8 9 10 11 12 13,numbered folder,student,"Numbered folder, pencil, notebook, board paper and cover. Keep notebook for days 18 and 19.",no
+record,1,1 2 3 4 5 6 15,teacher file,room,Private teacher copy. Use on day 15 only if the day 6 response was postponed.,no
+research supplies,7,7 8 9 10 11 12 13 14 15,numbered folder,student,"Numbered folder, pencil, notebook, board paper and cover. Keep notebook for days 18 and 19.",no
 dam sheet,7,7 8 11 13,numbered folder,student,Keep photograph for context. Use printed description if needed. Includes Rock Run sketch.,no
-comparison sheet,8,8 9 13,numbered folder,student,"Weather, pond, gate and dock pages. Keep four messages for day 13.",no
+comparison sheet,8,8 9 13 15,numbered folder,student,"Weather, pond, gate and dock pages. Keep the four messages for day 13 or its replacement on day 15.",no
 case sheet,9,9 10 13,numbered folder,student,"Covers, older works, four cards and two independent lines.",no
 rounds sheet,10,10 11,numbered folder,student,Collect before exit. Keep card side covered on return.,no
-otter packet,12,12 13,numbered folder,student,Two sheets. Numbered prompts and source sheet. Return closed.,no
-repair sheet,13,13 14,numbered folder,student,One demonstration path per reader.,no
-assigned retry,13,13 14,numbered folder,student,"One face-down version per student, filed separately.",no
+otter packet,12,12 13 14 15,numbered folder,student,Two sheets. Numbered prompts and source sheet. Return closed.,no
+repair sheet,13,13 14 15,numbered folder,student,One demonstration path per reader.,no
+assigned retry,13,13 14 15 16,numbered folder,student,"One covered theater task per student. If day 13 is lost, give it on day 15 and return it on day 16.",no
 notes exit slips,7,7 8 9 10 11,numbered folder,student,Separate half slips on days 7 to 10. Return next session. Retain flagged slips through their second attempts on days 9 to 11.,no
 evidence skill card,7,7 8 9 10,teacher file,pair,Teacher retains until day 10. Print on one reverse per pair.,no
-stream inquiry sheet,11,11 12 13,numbered folder,student,Use the printed index and notebook. Close before assessment.,no
-notes class record,7,7 8 9 10 11 12 13 14,teacher file,room,Record and teacher keys. Transfer original counts only.,no
-marked day 5 assessment packet,5,7,numbered folder,student,Only if day 6 was lost. Preplace the returned assessment packet and first-miss cue instead of the retry sheet for day 7. Keep the assigned retry for day 15.,no
+stream inquiry sheet,11,11 12 13 15,numbered folder,student,Use the printed index and notebook. Close before assessment.,no
+notes class record,7,7 8 9 10 11 12 13 14 15,teacher file,room,Record and teacher keys. Transfer original counts only.,no
+marked day 5 assessment packet,5,7 15,numbered folder,student,Only if day 6 was lost. Preplace the returned assessment packet and first-miss cue instead of the retry sheet for day 7. Keep the assigned retry for day 15.,no
+midyear packet,14,14 15,numbered folder,student,Question page and story pages. Return both on day 15.,no
+midyear record,14,14 15,teacher file,room,"Private counts, first flags and a separate retry column.",no
+practice page,15,15,numbered folder,student,Model and practice side. Keep every fresh task covered until the independent try.,no
+reader retry,15,15 16,numbered folder,student,One of four masters. Return the marked sheet in the day 16 folder for two minutes of action.,no
+answer paper,14,14 15,numbered folder,student,"One loose blank notebook sheet, numbered to match the packet. Use both sides.",no
