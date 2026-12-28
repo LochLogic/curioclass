@@ -271,3 +271,90 @@ s04-P25-8,All five tables must pick a flower.,,,J,"Verify invitations, privacy a
 s04-P25-9,Both switch to spider.,,,x,Check unchanged paths.
 s04-P24-9,Two warm days.,,,B,Count days using the picture key.
 s04-P24-10,The last day of week two.,,,C,Check the last date in the record.
+s04-E5,"9, 5, 15, 6.",,,G,The last two changes start from nine again.
+s04-E6,Repeat once.,,,H,The first arrival still gets a wait.
+s04-P1,U must have flat tips.,,,A,There is no slip for U.
+s04-P1,Keep wide because it is a word.,,,I,Match the filled field to the allowed shapes.
+s04-P2,Wide wings always land near.,,,C,Bound the result to this test.
+s04-P2,Each kind went far once.,,,B,Each picture counts two flights.
+s04-P3,Only the cutters need a say.,,,D,Check who receives the offer.
+s04-P3,Sign each slip.,,,E,A signature links a person to a vote.
+s04-P3,Everyone must choose a shape.,,,J,Check the way to decline privately.
+s04-P4,Now every curled leaf will be right.,,,F,The test still has misses.
+s04-P5,"7, 12, 5, 11.",,,G,The last two changes restart at seven.
+s04-P6,Repeat once.,,,H,On gold the lamp still turns off.
+s04-P27-1,Eight dots.,,,x,Trace one pass before counting dots.
+s04-P27-2,Use panel 5 for a missing entry in a list.,,,x,Find the task on the returned sheet.
+s04-P27-3,Put zero for the count.,,,A,No count was supplied.
+s04-P27-3,Keep red.,,,I,Check the slip again.
+s04-P27-4,Three tails.,,,B,Match each picture to its pair.
+s04-P27-4,Every batch has six tails.,,,C,Mark the tested batch only.
+s04-P27-5,Give slips only to the front table.,,,D,Move one counter for each table.
+s04-P27-5,Sign the pass.,,,E,A signature can identify the voter.
+s04-P27-5,A blank slip must go back to the voter.,,,J,Keep declines private.
+s04-P27-6,More examples fixed every guess.,,,F,Compare the new guess with the insect label.
+s04-P27-7,Five.,,,G,The starting three was replaced by six.
+s04-P27-8,Try only once.,,,H,Recheck the question on both paths.
+s04-P27-9,Draw one loop. Stop.,,,x,Look for the repeated pair.
+s04-P27-10,Four right means it always works.,,,F,Compare the drawing with its guess.
+s05-X28,Draw the picture to find the room.,,,A,Trace how the action finds a room.
+s05-X28,Without the list it is lost forever.,,,F,Try a paper record.
+s05-X29,"2, 3, 1",,,C,Compare both later dates.
+s05-X29,They see different paintings.,,,D,Trace the paying hand.
+s05-X29,Nobody can pay cash anymore.,,,G,Check the scope of the evidence.
+s05-X30,It answers questions.,,,E,Name the difficulty and the evidence.
+s05-E1,Reporter uses a route map.,,,A,Test the pair against the task.
+s05-E1,It uses a computer.,,,B,Point to the result.
+s05-E1,The designer could never make the poster.,,,F,Test a paper way.
+s05-E2,2002 before 1982,,,C,Trace earlier to later.
+s05-E2,Now they read the book on a screen.,,,D,Stay with the activity.
+s05-E2,Nobody can check out at a desk now.,,,G,A new option leaves other possibilities.
+s05-E3,It takes pictures when a bird lands.,,,E,Whose difficulty does this solve?
+s05-P1,Scheduler looks up part sizes.,,,A,Test the pair against the task.
+s05-P1,It uses a computer.,,,B,Point to the result.
+s05-P1,No program means no shifts.,,,F,Test a paper way.
+s05-P2,1998 before 1978,,,C,Trace earlier to later.
+s05-P2,School ends later.,,,D,Stay with the activity.
+s05-P2,No one gets paper anymore.,,,G,A new option leaves other possibilities.
+s05-P3,It turns off.,,,E,Whose difficulty does this solve?
+s05-P28-1,Star goes to Pond.,,,A,Trace the work result.
+s05-P28-2,Mill.,,,A,Trace the work result.
+s05-P28-3,Jo checks wind speed to choose a field.,,,A,Trace a map clue to a field choice or a delivery to the log.
+s05-P28-4,Ed uses a computer.,,,B,Check how the marked clue supports the field choice or the entry for hats received.
+s05-P28-5,No device means no work.,,,F,Trace the work result.
+s05-P29-1,A proves there is only one way.,,,G,Compare actions and dates.
+s05-P29-2,Phones ended cash.,,,G,Compare actions and dates.
+s05-P29-3,All shops stopped using cash.,,,G,Compare actions and dates.
+s05-P29-4,Cash is gone.,,,G,Compare actions and dates.
+s05-P30-1,It has a microphone.,,,E,Look for a person’s difficulty.
+s05-P30-2,It shows weather.,,,E,"Check the help, limit and choice for each user. Look for a written reason linking spoken questions and missed words to the reader’s choice."
+s05-P30-3,They have screens.,,,E,Look for a person’s difficulty.
+s05-P32-1,Check the farm screen.,,,A,Trace the work result.
+s05-P32-2,Stripe first.,,,C,Compare actions and dates.
+s05-P32-3,It shows storms.,,,E,Check for the crew’s difficulty and how the warning could help.
+s05-P28-6,A coach likes sports.,,,B,Connect the job to what the program does.
+s05-P28-7,"The first stop will still be Oak on the display, so the driver will say Oak.",,,A,Distinguish the stop given from the first stop shown.
+s05-P28-8,Ben uses the stock list to find the clinic record and reads the plans.,,,A,Test each tool and action against the worker’s result.
+s05-P29-5,Counting frame first.,,,C,Compare only the two dates shown.
+s05-P29-6,Compare soil readings.,,,A,Follow Leaf to its first stop.
+s05-P29-7,"No, the screen is covered.",,,F,Trace the printed stops.
+s05-P29-8,The phone account proves everyone stopped taking cash.,,,G,Use a counterexample to test an absolute claim.
+s05-P30-4,The test got longer.,,,x,Check the unchanged ten tests. Repeating “more labeled side views” alone misses how the sorter could recognize similar pictures.
+s05-P30-5,The map makes every road open.,,,x,Compare the turn and the barrier.
+s05-P30-6,Cash after the trial.,,,C,Read the dates.
+s05-P30-7,The bag gets full.,,,D,Trace the reader arrow and show the card action.
+s05-P30-8,All shops stopped taking cash.,,,G,Check the store list.
+s05-P30-9,Everyone wants to speak.,,,x,Allow any reason for choosing another method.
+s05-P30-10,The map always knows.,,,x,Accept any matching help and limit from one pair.
+s05-P32-7,"For “Cash is gone,” my arrow points to Work.",,,x,Check for a missing arrow or the wrong destination. A sorting miss alone does not identify a content error.
+s05-P32-8,Without the screen there can be no door.,,,F,Check the result both ways.
+s05-P32-9,It shows a number.,,,E,Ask who wants to know and why.
+s05-P32-10,No computer means no work.,,,F,Try one job with a paper way.
+s05-P32-11,A computer.,,,B,Look for an action the worker can learn.
+s05-P29-9,Read the last stop.,,,A,Trace from the route name to its first stop.
+s05-P28-9,The driver uses a computer.,,,B,Connect a displayed stop to the rider’s destination.
+s05-P30-11,It will rain for sure.,,,E,Use the changed forecast and name what remains uncertain.
+s05-P32-12,The caller needs hands-free help because of the books.,,,E,"Redo the link using the account, not just the scene."
+s05-P32-13,Use a drawing program and leave the picture on the screen.,,,A,Trace the play to the other team and check for a reply.
+s05-P32-14,The website ended chalkboards.,,,G,A dated use does not show that anyone stopped using a board.
+s05-P32-15,The letters grow.,,,E,Ask how the bigger letters might help the reader.

@@ -12,7 +12,7 @@ Name: ____ Date: ____ Group: ____
 
 Record your own observations. Do not copy a predicted result.
 
-| Condition | Bank start, cm | Bank end, cm | Retreat in equal time, cm | Observed grain movement |
+| Condition | Bank start, cm | Bank end, cm | Retreat, cm | Observed grain movement |
 |---|---|---|---|---|
 | Gentle slope | | | | |
 | Steep slope | | | | |

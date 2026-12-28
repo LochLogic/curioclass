@@ -22,7 +22,7 @@ Two distinct feasible water-route changes. Shape: Two distinct feasible water-ro
 
 The channel better meets both-clusters-dry under this small flow. Barrier protects only upstream.
 
-Use both clusters and limit the claim to supplied condition. Shape: Use both clusters and limit the claim to supplied condition.
+Use both clusters; accept no claim about larger flows. Shape: Use both clusters; accept no claim about larger flows.
 
 ## s05-X88-revise
 
