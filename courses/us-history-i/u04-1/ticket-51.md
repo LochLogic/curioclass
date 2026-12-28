@@ -7,7 +7,7 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # Evidence 51
 
-Invented for practice. Route map, connections only.
+Invented for practice, based on US History 9.3. Route map, connections only.
 
 Pottery → wagon road → canal wharf
 

@@ -7,7 +7,7 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # Harbor routes and cotton reminders
 
-Harbor grid invented for practice from US History 9.1 and 9.3. Read along each row. Each square is one mile. Copy the bar onto a paper strip.
+Grid and shop cases invented for practice, based on US History 9.1 and 9.3. Copy the bar onto a strip.
 
 Bar | □□ | two miles
 
@@ -17,12 +17,16 @@ Shop □□ Mill □□□□ Port
 
 Landing □□□□□ Store
 
-Mark the dock route first. Slide the bar along each next route. Record distances ___ and ___. What would a price estimate still require?
+Shop note. A spinner’s drive shaft broke. The mill supplied iron. A shop billed the mill for shaping a new shaft.
 
-Shop note invented for practice from US History 9.1. The spinner’s drive shaft broke. A nearby shop billed the mill for shaping a new shaft. The mill supplied the iron. Label the buyer, supplier and each direction of movement.
+Delay. Yarn is ready. A broken loom awaits a gear from the shop.
 
 A power loom interlaces threads to weave cloth. A merchant buys to resell. Capital includes funds invested in production. Profit remains after costs.
 
-Field reminder, National Archives cotton gin history, summarized. Separate planting, picking and removing seeds. Circle the task a gin performs. Trace what must happen before that task. Retry on paper for an expanded second farm.
+Field reminder, National Archives cotton gin history, summarized. Circle the gin’s task among planting, picking and seed removal.
 
-Supply map, National Park Service, Southern Ties, summarized. South → coastal shipment north → New England port → mill. Enslavers forced people to grow cotton. Mill hands earned wages. Trace fiber into cloth. Retry through a different Northern port. Which link survives a port change?
+Second farm claim, invented for practice, based on that history. With faster cleaning we can double the acreage without more field work.
+
+Supply map from the National Park Service, Southern Ties and Lowell Talks, episode 7. Fields worked by enslaved people → New Orleans → Boston by ship → Lowell wage mill.
+
+Retry invented for practice, based on those accounts. The manager says rerouting these bales through Salem ends the mill’s dependence on slavery. Does the manager’s claim follow? Trace the cotton through the new port to explain.

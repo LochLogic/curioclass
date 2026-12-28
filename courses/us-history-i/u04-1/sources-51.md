@@ -7,20 +7,36 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # From lake to ocean
 
-Erie route, west to east. Line order only. National Park Service canal history, summarized.
+Erie route, west to east. Main line shows order only. National Park Service canal history, summarized.
 
 1817 construction begins on planned connection | Lake Erie at Buffalo → proposed canal → Albany on the Hudson
 
 1825 opening | Buffalo → operating canal → Albany → Hudson River south to New York Harbor
 
-Invented practice overlays based on US History 9.3. In 1825 an inland farm road meets the operating canal. A second road ends a mile short. A river steamboat travels north from the harbor. In 1850 trains can carry loads beyond a river terminus to a hill district. Cover later lines until their year.
+Roads, count, trips and storage note invented for practice, based on US History 9.3.
 
-Storage note, invented for practice from the same history. Grain waited under cover at the river transfer until vessels arrived. The storekeeper added a second floor.
+1825 inset. Each village has a seller. One square spans one mile. A dot ends each wagon road.
 
-Sarah Bagley, Lowell Offering, 1840. “Pleasures there are, even in factory life; and we have many, known only to those of like employment.” Public domain. Contemporaries could disagree about factory choices.
+```
+Bar    □□   two miles
+Pine   □□□●│Canal
+Oak    □□● │Canal
+```
+
+Transfer log, November 12, 1825. At Pine, four wagon loads went aboard canal boats.
+
+1825 trip. A farm wagon meets a canal boat bound for Albany. A riverboat continues south to the harbor. A separate steamboat heads north from the harbor.
+
+1850 trip. Riverboat → river terminus → train → hill district.
+
+Shipping claim to check. In 1825 our load went upriver and then by train to the hills.
+
+Storage note. Grain waited under cover at the river transfer until vessels arrived. The storekeeper added a second floor.
+
+Sarah Bagley, Lowell Offering, 1840. “Pleasures there are, even in factory life; and we have many, known only to those of like employment.” Public domain.
 
 After retrieval, uncover the reminder. A steam engine needs fuel. Investors must pay for equipment, people supply skills, producers need materials and sellers need customers.
 
-After the hook, trace what one group could reach. On separate paper record earlier access ___, later access ___, what stayed ___ and evidence still needed ___. Mark the transfer in the storage note.
+After the hook, trace what one group could reach. On separate paper record earlier access ___, later access ___, what stayed ___ and evidence still needed ___. Compare the road lines with the count.
 
 Cotton reminder. Separate a grower forcing people to cultivate cotton from a mill buying the fiber. National Park Service, Southern Ties, summarized.
