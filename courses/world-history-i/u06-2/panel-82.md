@@ -13,7 +13,7 @@ A. A household enslaver compels cooking. A child inherits the mother’s enslave
 
 B. A ruler forces an enslaved person into military service. The rule excludes children from this status. A ransom may secure release.
 
-C. An owner compels field labor. The record says nothing about a child’s status. It describes an unsuccessful attempt to escape.
+C. An owner compels field labor. A person forced to work there tried to escape but was caught.
 
 | Case | Work | Child’s status | Prospect of release |
 |---|---|---|---|

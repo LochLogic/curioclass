@@ -17,7 +17,7 @@ Mark a clue and its voice or key.
 - Beyond official schools ______
 - Who speaks about conduct?, Analects 12:11 ______
 
-**Together.** While your teacher checks map clues, reopen the log. [[s03-P35-5]] Use the audience and purpose columns.
+**Together.** While your teacher checks map clues, compare all four selections. [[s03-P35-5]]
 
 ______
 

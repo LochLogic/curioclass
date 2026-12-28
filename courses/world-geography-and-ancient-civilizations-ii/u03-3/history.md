@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 3.3
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Print duplex on 11 by 17 inch paper at actual size. Print 4 and 5 on front and 6 on back. Read all map text, captions and credits aloud. Fold to expose one task at a time.
+teacher_note: Print duplex on 11 by 17 inch paper at actual size. Print 4 and 5 on front and 6 on back. Students read grid and scale values unless they need individual reading. Read titles, other map labels, legend, A and B captions and credits neutrally. Fold to expose one task at a time.
 ---
 # History • 2026
 
