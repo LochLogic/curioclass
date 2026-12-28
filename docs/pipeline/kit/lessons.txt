@@ -74,3 +74,4 @@ Files
 17. Before using a script from an earlier job, read what it writes. Your last message lists every file you changed, and any outside your job is named first.
 51. Search the files you saved for garbled marks (an a with a hat where a quotation mark should be) and mend them. They print.
 32. In sources.csv the rights cell starts with one of these, spelled this way: public domain, CC BY, CC0, ours, paraphrase only. The detail follows ("public domain in the US, published 1911"; "paraphrase only. Reference page, no text copied"). use is teach, exit, reserved, packet or background; a page only the teacher checks is background.
+62. Never tell a child to keep a story, worry, feeling or experience private or to themselves, on a page, in a spoken line or in a family note. Say they do not have to tell it here and can always tell a grown-up they trust. When the teacher stops to hear one child alone, name the work the rest of the class does within sight.
