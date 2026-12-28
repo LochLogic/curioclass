@@ -10,27 +10,33 @@ teacher_note: Read headings and hard words aloud. Say that all invented records 
 
 Name ____________________
 
-53A • National Archives, November 2024. Public allocation guide. Most states give every elector position to the statewide winner’s slate. Maine and Nebraska assign two statewide and one for each congressional district won.
+National Archives • Public guides and results
 
-52R • National Archives, January 2025. Public results for Maine in 2024. Harris received three electoral votes and Trump one.
+53A • November 2024. Most states award all electors statewide. Maine and Nebraska award two statewide and one per congressional district won.
 
-52P • National Archives, May 2025. Public process guide. With 538 electors appointed, 270 makes a majority. Congress counts the votes.
+52R • January 2025. Maine’s 2024 electoral votes, Harris 3, Trump 1.
 
-52C • US Constitution, Articles I and II (1787). Rules for officials and voters. House terms last two years. President and Vice President serve four. Congress has no constitutional ceiling on repeated terms.
+52P • May 2025. The District contributes 3 of 538 electors. Congress counts votes.
 
-52M • Constitutional amendments for officials and voters
+52C • US Constitution (1787), rules for voters and officials. Article I gives representatives two years. Article II gives President and Vice President four.
 
-XII (1804) • Electors use “distinct ballots” (separate votes) for the two offices. Each needs more than half of all electors appointed. If that fails for President, the House chooses among up to three leaders. Each state gets one vote. For Vice President the Senate chooses between the two leaders if neither has a majority.
+52M • Constitutional rules for voters and officials
+
+XII (1804) • Electors use “distinct ballots” (separate votes). Each office requires over half of all appointed electors. Without that majority for President, the House chooses among up to three leaders, one vote per state. Without a vice-presidential majority, the Senate chooses between the top two.
 
 XVII (1913) • Senators serve six years.
 
 XXII (1951) • The presidential election limit is twice. It falls to once after holding or acting as President for “more than two years” of someone else’s term.
 
-Federal texts • public domain, short extracts and summaries.
+XXIII (1961) • The District of Columbia appoints presidential electors under rules Congress sets.
 
-Mark the ballot caster. Trace each missing majority to its deciding chamber. ______
+Public domain • Federal excerpts and summaries.
 
-Mark term ends on each twelve-year strip.
+Invented for practice. December meetings record separate choices. A January joint session records totals. Who casts ballots when? Who records the totals and how? ______
+
+Trace both missing majorities. Give chambers, candidate pools and presidential voting unit.
+
+Mark term ends. Do term lengths limit reelection to Congress? Explain using XXII for comparison.
 
 House  1 2 3 4 5 6 7 8 9 10 11 12
 
@@ -38,6 +44,6 @@ Senate 1 2 3 4 5 6 7 8 9 10 11 12
 
 Executive 1 2 3 4 5 6 7 8 9 10 11 12
 
-Invented for practice. Label elections available after first acting for 18 ___ 24 ___ 30 ___ months. Defend your boundary. ______
+Invented for practice. Defend election caps after first acting for 18 ___ 24 ___ 30 ___ months of another’s term. Which words decide 24?
 
 How could Maine split? ______
