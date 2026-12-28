@@ -9,8 +9,41 @@ coat search sheet,2,2 3 4 6,numbered folder,student,Book tabs and drawing. Subst
 scenario slip,2,2 6,numbered folder,student,Back of coat search sheet with search plan.,no
 tide pool and tail sheet,3,3 4 6,numbered folder,student,Keep corrected locator on back.,no
 inquiry sheet,4,4,numbered folder,student,Use notebook for answers.,no
-notebook,4,4 5,numbered folder,student,Private reflection and next cue.,no
+notebook,4,4 5 7 8 9 10 11 12 13 15 16 17 21,numbered folder,student,Private reflection and next cue.,no
 assessment packet,5,5 6,numbered folder,student,Fresh foldout and question sheet. Return with feedback for revision.,no
-retry sheet,6,6 7,numbered folder,student,"One task only. Print demonstration on reverse. Only the routes sheet has a fold. Return privately for one minute on day 7. If day 6 is lost, use the marked day 5 packet in that minute and save the assigned retry for day 15 pending separate time.",no
+retry sheet,6,6 7 15 16,numbered folder,student,"One task with the demonstration on the reverse. Return privately on day 7. If day 6 is lost, use the marked day 5 packet in that minute. Use the saved retry on day 15 and return it on day 16.",no
 replay,2,2 3,teacher file,room,Use for everyone without grade 3 library or when more than ten students miss retrieval.,no
-record,1,1 2 3 4 5 6,teacher file,room,Private teacher copy.,no
+record,1,1 2 3 4 5 6 15,teacher file,room,Private teacher copy. Use on day 15 only if the day 6 response was postponed.,no
+research supplies,7,7 8 9 10 11 12 13 14 15,numbered folder,student,"Numbered folder, pencil, notebook, board paper and cover. Keep notebook for days 18 and 19.",no
+dam sheet,7,7 8 11 13,numbered folder,student,Keep photograph for context. Use printed description if needed. Includes Rock Run sketch.,no
+comparison sheet,8,8 9 13 15,numbered folder,student,"Weather, pond, gate and dock pages. Keep the four messages for day 13 or its replacement on day 15.",no
+case sheet,9,9 10 13,numbered folder,student,"Covers, older works, four cards and two independent lines.",no
+rounds sheet,10,10 11,numbered folder,student,Collect before exit. Keep card side covered on return.,no
+otter packet,12,12 13 14 15,numbered folder,student,Two sheets. Numbered prompts and source sheet. Return closed.,no
+repair sheet,13,13 14 15,numbered folder,student,One demonstration path per reader. Keep for day 15 if day 13 was lost.,no
+assigned retry,13,13 14 15 16,numbered folder,student,"One covered theater task per student. If day 13 is lost, give it on day 15 and return it on day 16.",no
+notes exit slips,7,7 8 9 10 11,numbered folder,student,Separate half slips on days 7 to 10. Return next session. Retain flagged slips through their second attempts on days 9 to 11.,no
+evidence skill card,7,7 8 9 10,teacher file,pair,Teacher retains until day 10. Print on one reverse per pair.,no
+stream inquiry sheet,11,11 12 13 15,numbered folder,student,Use the printed index and notebook. Close before assessment.,no
+notes class record,7,7 8 9 10 11 12 13 14 15,teacher file,room,Record and teacher keys. Transfer original counts only.,no
+marked day 5 assessment packet,5,7 15,numbered folder,student,Only if day 6 was lost. Preplace the returned assessment packet and first-miss cue instead of the retry sheet for day 7. Keep the assigned retry for day 15.,no
+midyear packet,14,14 15,numbered folder,student,Question page and story pages. Return both on day 15.,no
+midyear record,14,14 15,teacher file,room,"Private counts, first flags and a separate retry column.",no
+practice page,15,15,numbered folder,student,Model and practice side. Keep every fresh task covered until the independent try.,no
+reader retry,15,15 16,numbered folder,student,One of four masters. Return the marked sheet in the day 16 folder for two minutes of action.,no
+answer paper,14,14 15,numbered folder,student,"One loose blank notebook sheet, numbered to match the packet. Use both sides.",no
+inquiry kit,16,16 17 18 19 20 21,numbered folder,student,"Numbered folder, notebook, pencils, scrap for showing and covering. Board and clear aisle for the room.",no
+new evidence card,16,16 17,teacher file,pair,Teacher only at first. Collect before the second exit.,no
+story covers,16,16 18,teacher file,room,Use the top row for the class or draw familiar titles. Model with the other row.,no
+schoolyard sketch,16,16 18,teacher file,room,Copy twice for the later looks.,no
+inquiry slips,16,16 17,numbered folder,student,Preplace numbered half slips face down under folders before each exit.,no
+interview sheet,17,17 18 19,numbered folder,student,Use one route. Reproduce the grade 3 team columns on the board. Initial three checked questions and attach approved continuations. Screen for names before sharing.,no
+collection sheet,18,18 19,teacher file,room,Retain one class master. Send a blank grid backed with After the Rain home on day 18 for return on day 19. Use separate anonymous scraps and five envelopes for voting.,no
+practice voices,18,18,teacher file,pair,Copy on reverse. Reveal one matching reply to speaker only.,no
+class chart,18,18 19 20,teacher file,room,Keep five bar strips with table tallies. Send five separate subtotal and gap slips. File ten numbered trio strips by role with the private chart. Share only checked results.,no
+numbered interview assessment,20,20 21,numbered folder,student,"One private two-sided version per seat, alternating focus.",no
+exchange notes,20,20 21,teacher file,room,Keep with private record.,no
+fresh try,21,21 22,numbered folder,student,Issue one unseen half slip. Keep the private reader strip with the speaker for h only. Return the retry for two minutes on day 22.,no
+inquiry notebook,18,18 19 20,numbered folder,student,Copy notebook.md onto scrap. Preserve the original with any speaker correction. Leave closed in the owner’s folder after return.,no
+inquiry planner,16,16 18 19,numbered folder,student,Keep in the notebook through day 19. Hold back on day 20 and return in the day 21 folder.,no
+interview repair,21,21,numbered folder,student,Give the two cases on the marked route. Include three waiting transcripts on the same sheet. Precheck printed questions.,no

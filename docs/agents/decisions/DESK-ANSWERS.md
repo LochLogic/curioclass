@@ -3104,3 +3104,33 @@ Lemay: "please make any improvements needed for what didnt go so well."
   grade band. SUPPLY-CLOSET-PLAN.md, Brain Breaks.
 - **Three fix rounds stay** (Lemay, 2026-12-27: "Keep the codex three fix rounds"). The lead had thought of cutting them to one
   because the later rounds clear few faults. Not done.
+
+## 2026-12-27: The three narrow first readers stay (Lemay: "Keep the new checks")
+
+- **What the test showed.** Nine sections, 47 days, went through the narrow readers. Claude's final reads still found 68 serious
+  faults, about 1.4 a day and more than 5 a section, so the pass mark set beforehand was missed.
+- **Why they stay anyway.** The older figure, about 0.9 a day, came from earlier reads that look to have been less strict. One
+  section on the old checks, read the same evening (ELA grade 7 section 2.2, 4 days), had 6, or 1.5 a day. One section is a
+  small sample, so neither way is shown to be better. The new checks use three fix rounds where the old use up to five.
+- **What does not change.** Three fix rounds, and Claude's full final read of every section. Each fix round now also hands Codex
+  the faults the lesson script finds.
+
+## 2026-12-27: A second set for the narrow first readers (Lemay: "lets try another set of the new stuff")
+
+- **The set.** The next four sections that finish their Codex checks with the narrow readers, in a lane that already held the
+  change handing script faults to each fix round before the section's last fix round. PE section 18.1 does not count: its
+  fix rounds ran before that change.
+- **The mark, set beforehand.** Counted per lesson, since sections run from 2 to 12: at most 1.0 serious fault a lesson at
+  Claude's final read (first set 1.4). A result above that means the checks are not improving and the lead proposes the
+  next change. The new checks stay on in either case.
+
+## 2026-12-27: One last Codex fix after its last check (Lemay: "yes. please add that final Codex fix for all the lanes?")
+
+- **The second set's result.** Four sections, 14 lessons (World History I 6.2, civics 3.2, World History II 2.3, SEL 11.2): 21
+  serious faults at Claude's final read, 1.5 a lesson, so the mark of 1.0 set beforehand was missed.
+- **Why this change.** Codex's own last check had already named 10 of the 21, but the three fix rounds were used up, so they
+  reached Claude unfixed. The other 11 come to about 0.8 a lesson.
+- **The change.** When the loop ends on a failed check, Codex fixes what that check found, with no Codex check after it.
+  Three fix rounds stay; this comes after them. Claude's full final read of every section stays, and now also reads the last fixes.
+- **Where.** On for every lane by default in scripts/codex_lane.py (CURIO_LAST_FIX=0 turns it off). Paused lanes take it when
+  they restart.

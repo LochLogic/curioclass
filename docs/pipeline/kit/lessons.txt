@@ -31,6 +31,7 @@ The shape of the day (where the readers' own checks fail most)
 53. On a check day and the day after it, name every paper that comes back and every paper that goes home, by its item id. A cue handed back with no new question to answer is not a repair.
 54. When a pair or group activity needs cards, count the sets. One teacher set for fifteen pairs is a hard fault.
 56. Before you write a day, open the days before it and list every promise they make to it: a return, a missing part, a second try, a letter of error. Tick each one off on the finished page. A promise nobody receives is a hard fault.
+60. A short day must save the minutes it claims even when a student still owes a retry or a repair. Add up the short version with the retry in it. If the part you drop also held the retry, move the retry to the start of On your own and say so on the page and in the section plan. The part named first to drop is the same in both.
 
 Answers given away
 1. It is a hard fault only when the student can copy the answer to that same question: it was just said, or it is printed in the stem, the scene line or something the student holds.
