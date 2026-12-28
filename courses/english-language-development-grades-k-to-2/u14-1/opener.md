@@ -3,7 +3,7 @@ piece: opener
 course: english-language-development-grades-k-to-2
 unit: 14.1
 stretch: 14
-version: draft 3, not yet taught
+version: draft 4, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Teacher copy for every day. Keep the timing and return directions. Arrange sensitivity and Spanish reads before use.
 ---
@@ -27,9 +27,11 @@ For boards use 45 seconds to model, echo and show, 90 to scan, 15 to correct and
 
 Follow the teacher roster for five, six, six, ten and three visits on days 335 through 339 respectively.
 
+On 323 to 325, 329 to 331 and 333 to 334 hear four nearby children in four 45-second turns. Use minute 4 for paired work and 5 for retries or review. Hear two more in Another try. If skipped, record four and prioritize the other two next time. Short periods keep one observation.
+
 ## If the first repair misses
 
-Replace the last required partner minute with second tries. Exceptions are the switch on 326, linking on 331, dictation on 332, both starts on 335 and the first minute of report two on 336. Follow short clocks separately. Divide the minute equally by case. Everyone responds simultaneously on boards using gestures, pictures or words. Signal a source match in the last five seconds of each case.
+Use the last required partner minute for second tries except on 326 (switch), 332 (dictation), 335 (both starts) and 336 (first minute of report two). Follow short clocks separately. Divide time equally by case. All respond together on boards with gestures, pictures or words. Signal a source match in each case’s last five seconds.
 
 - 323. Check a bowl count against the cart.
 - 324. Verify a serving fact, then relay two different lunch jobs.
@@ -48,7 +50,14 @@ Replace the last required partner minute with second tries. Exceptions are the s
 
 ## Four groups on 339
 
-Use the private roster for missed appointments and both cases of every repair. Join every needed group. Check each response separately before the second try.
+In regular periods run four 4-minute rounds. Model for 60 seconds. Give 120 for changed responses and second tries. Follow this order in each final minute.
+
+- 1. Ask about a shop tool. Allow 45 seconds to tell and answer, 15 to reset.
+- 2. Allow 45 seconds to relay that answer to a third listener, 15 to reset.
+- 3. Give C/D sewing and E/F cubby cues, 30 seconds each.
+- 4. Give G/H badge, A/B fountain and J flag cues, 20 seconds each. Clear practice supports for cues. Give only one priority task per child.
+
+See the roster for makeups and both repair cases. Attend all needed rounds. Check each response before retrying.
 
 1. Compare broad and narrow lines. Read “Our school yard has places to play. A path circles the swings. A bench faces the slide” twice. Match “The path circles the swings” and “The bench faces the gate” to heard words and correct the changed claim.
 2. Join facts, close and separately identify what the heard link adds.

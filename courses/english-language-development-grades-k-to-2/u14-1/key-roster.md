@@ -3,7 +3,7 @@ piece: blank
 course: english-language-development-grades-k-to-2
 unit: 14.1
 stretch: 14
-version: draft 3, not yet taught
+version: draft 4, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Teacher only. Make three copies. Check one visit per child. Keep short-period directions private.
 ---
@@ -28,6 +28,8 @@ teacher_note: Teacher only. Make three copies. Check one visit per child. Keep s
 On 338 confirm a separate teacher-supervised appointment at the private table before the 339 return. Reserve six minutes for missed Oak listening, the missed Cedar blocks (20 minutes for 337 and 26 for 338, or 12 and 18 on short days), and 105 seconds for an outstanding visit. Allow transitions separately. Use the original private materials and order. If delayed, keep that folder sealed. Seat the child away from answers for independent shop review under school supervision. If separate supervision is unavailable, keep answers sealed and give only private feedback until completion. At the next supervised appointment finish first, then return privately and repeat the relevant repair rounds and priority try. Keep this time outside class.
 
 ## Four groups on 339
+
+In regular periods give each group four minutes. Model for 60 seconds and give 120 for changed responses and second tries. Use the final minute of each round as follows. In round one ask about a shop tool. Give one speaker 45 seconds to tell and answer. Allow 15 to reset. In round two give the partner 45 seconds to relay that answer from memory to a third listener and 15 to reset. In round three give the sewing cues to C and D for 30 seconds and the key and cubby cues to E and F for 30. Cover the materials again until individual work. In round four give G and H the badge picture cues for 20 seconds, A and B the fountain reading and questions for 20 and J the flag reading and question for 20. Give each child only the assigned priority cue. Keep practice supports away for these cues.
 
 For each missed letter model the contrast, then give a changed try and a different second try if needed. Children attend every relevant round. Keep one private row per letter. In the regular two minutes for responses divide time equally by letter and then by case. Everyone answers together with private symbols, actions or signs and checks against the example. For the last round use 30 seconds for both place names and two 45-second reports spoken quietly at the same time, with partners checking the covered notes. In each round watch one pair closely. Leave unobserved language blank. If secure, rehearse both cases for someone who cannot see. Only the final priority ticket uses the reserved retry sources.
 
