@@ -1417,3 +1417,14 @@ s06-Q15,28%,,,A,Shade the part on a percent bar and trace its whole.
 s06-Q16,2026,,,B,Cover the page footer and find when the observation happened.
 s06-Q17,21 weeks,,,N,Trace the interval on a common scale.
 s06-X11,All sizes fit because six fit.,,,E,Transfer only. Use the marked priority on other slips.
+s06-P81-1,Pick the first option.,,,D,Gather facts about the options.
+s06-P82-1,Pick the lightest stock immediately.,,,O,Gather comparable facts about each stock.
+s06-P83-1,Hide the label inside the band.,,,O,Accept a band that holds the set with the identifying label visible.
+s06-P84-1,"Yes, every depot pays that rate.",,,J,No. It covers the country and cannot establish a single depot’s rate.
+s06-P85-1,The timetable measures the waste.,,,D,Use the discard tally. Accept a limit such as missing waste from another site.
+s06-P86-1,Departure moves later.,,,I,The time available for sorting gets shorter.
+s06-P87-1,The first correction proves Jo can read any map.,,,E,Compare both attempts against the register to see whether Jo locates a new place correctly.
+s06-P88-1,The stops alone must cause delays.,,,E,The counts rise together on these routes. A difference such as route length could affect delays.
+s06-P89-1,Ren is friendly.,,,E,Ordering the cues for the performance.
+s06-P90-1,Change the title only.,,,G,Name the responsible role beside the correction in the action entry.
+s06-P94-1,Compare starting pay.,,,K,The plan to attend daytime training.

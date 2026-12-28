@@ -222,14 +222,14 @@ milestone plan,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,stude
 norms and disagreement record,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,team.md. Retain both versions.,yes
 decision sheet,82,82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,choice.md. Retain both versions.,yes
 trial log,83,83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,trial.md. Retain both versions.,yes
-source log,84,84 85 86 87 88 89 90 91 92 93 94,private folder,student,log.md. Retain both versions.,yes
+source log,84,84 85 86 87 88 89 90 91 92 93 94,private folder,student,log.md. Keep the unscored draft beside its revision.,no
 effects map,85,85 86 87 88 89 90 91 92 93 94,private folder,student,effects.md. Retain both versions.,yes
-log annotation,87,87 88 89 90 91 92 93 94,private folder,student,learn.md. Retain both versions.,yes
-learning reflections,87,87 88 89 90 91 92 93 94,private folder,student,learn.md. Retain both versions.,yes
-evidence line,88,88 89 90 91 92 93 94,private folder,student,evidence.md. Retain both versions.,yes
-habits reflection,88,88 89 90 91 92 93 94,private folder,student,evidence.md. Retain both versions.,yes
-employer examples,89,89 90 91 92 93 94,private folder,student,employer.md. Retain both versions.,yes
-portfolio choices,89,89 90 91 92 93 94,private folder,student,public.md. Retain both versions.,yes
+log annotation,87,87 88 89 90 91 92 93 94,private folder,student,learn.md. Keep the unscored draft beside its revision.,no
+learning reflections,87,87 88 89 90 91 92 93 94,private folder,student,learn.md. Keep the unscored draft beside its revision.,no
+evidence line,88,88 89 90 91 92 93 94,private folder,student,evidence.md. Keep the unscored draft beside its revision.,no
+habits reflection,88,88 89 90 91 92 93 94,private folder,student,evidence.md. Keep the unscored draft beside its revision.,no
+employer examples,89,89 90 91 92 93 94,private folder,student,employer.md. Keep the unscored draft beside its revision.,no
+portfolio choices,89,89 90 91 92 93 94,private folder,student,public.md. Keep the unscored draft beside its revision.,no
 final status strip,91,91 92 93 94,private folder,student,fifth.md. Retain both versions.,yes 92 93
 folder covers,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,public private,no
 job extracts,81,81 82 83 84 85 86 87 88 89 90,private folder,student,jobs and chosen unit 4 sheet with duplicate,no
@@ -250,3 +250,10 @@ model records,81,81 82 83 84 85 86 87 88 89 90 94,teacher file,room,models.md an
 panel questions,91,91 92 93,teacher file,room,"questions, separate sealed changes and follow-up",no
 project repair checks,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,teacher file,room,"checks, data key and gallery keys. Copy for each respondent only after closure.",no
 score sheets,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,teacher file,room,"record, one per student",no
+source log,90,90 91 92 93 94,private folder,student,log.md. Score the revision after written feedback.,yes 91 92 93
+log annotation,90,90 91 92 93 94,private folder,student,learn.md. Score the revision after written feedback.,yes 91 92 93
+learning reflections,90,90 91 92 93 94,private folder,student,learn.md. Score the revision after written feedback.,yes 91 92 93
+evidence line,90,90 91 92 93 94,private folder,student,evidence.md. Score the revision after written feedback.,yes 91 92 93
+habits reflection,90,90 91 92 93 94,private folder,student,evidence.md. Score the revision after written feedback.,yes 91 92 93
+employer examples,90,90 91 92 93 94,private folder,student,employer.md. Score the revision after written feedback.,yes 91 92 93
+portfolio choices,90,90 91 92 93 94,private folder,student,public.md. Score the revision after written feedback.,yes 91 92 93
