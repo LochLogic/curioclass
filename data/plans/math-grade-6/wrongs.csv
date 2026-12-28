@@ -449,3 +449,80 @@ s03-P48-9,Meters.,,,E,Omits time from the speed.
 s03-P48-10,$51 for three packs.,3*17,51,x,Rounds down despite the shortage.
 s03-P49-1,20:14.,17+3|11+3,20|14,B,Adds three to each entry.
 s03-P49-2,27 square units.,23+4,27,x,Adds lengths instead of multiplying.
+s03-P50-1,2/46 seal per minute.,F(2;46),1/23,A,Divides time by count but keeps count per minute.
+s03-P50-2,0.375 > 0.4.,,,x,Compares the lengths of the numeral strings.
+s03-P50-3,7.,28//4,7,x,Stops after one fourth.
+s03-K50-4,20.,20,20,F,Copies the percent.
+s03-P50-5,There is no such mark.,,,J,Stops at one whole.
+s03-P50-6,50 and 25.,50|25,50|25,F,Copies both percentages.
+s03-P50-7,30.,30,30,F,Copies the rate.
+s03-P50-8,50.,50,50,F,Counts the percent as the amount.
+s03-P51-1,"40,000 meters.",400*100,40000,C,Multiplies by the smaller units per meter.
+s03-K51-2,9.6.,24*4/10,9.6,G,Treats 24 as the whole.
+s03-P51-3,50 and 25.,50|25,50|25,F,Uses the rates as amounts.
+s03-P51-4,30.,30,30,F,Uses the percentage as a count.
+s03-P51-5,16.5.,33/2,16.5,G,Halves the given part.
+s03-P51-6,42.75.,57*3/4,42.75,G,Takes a fraction of the part.
+s03-P51-7,130 and 33.,130|33,130|33,G,Uses the known part as the second endpoint.
+s03-P52-1,50 pins.,55-5,50,x,Removes five pins instead of sharing.
+s03-P52-2,51 square units.,17*6//2,51,x,Halves a full parallelogram.
+s03-K52-3,"25, 50 and 75 objects.",25|50|75,25|50|75,F,Uses the percent numbers for the counts.
+s03-P52-4,10 and 50 objects.,10|50,10|50,F,Copies the percentages.
+s03-P52-5,The whole is 31.,31,31,G,Calls one block the whole.
+s03-P52-6,50 objects.,50,50,F,Copies the percentage.
+s03-P52-7,Five blocks on both.,,,x,Ignores the number of blocks in each outline.
+s03-P53-1,33:39.,11+22|17+22,33|39,B,Adds the same amount to both entries.
+s03-P53-2,52.5 square units.,21*5/2,52.5,x,Uses the triangle rule.
+s03-K53-3,50 and 25.,50|25,50|25,F,Copies the percentage numbers.
+s03-P53-4,75.,75,75,F,Copies the percent number.
+s03-P53-5,10.,10,10,F,Copies the percent number.
+s03-P53-6,25.,25,25,F,Copies the percent number.
+s03-P53-7,50.,50,50,F,Copies the percent number.
+s03-P53-8,75.,75,75,F,Copies the percentage.
+s03-P53-9,29.,116//4,29,x,Gives the amount removed.
+s03-P54-1,19:6.,19|6,19|6,x,Keeps the original order.
+s03-P54-2,154 square units.,14*11,154,x,Uses the whole rectangle.
+s03-K54-3,11 square units for the whole.,4+7,11,I,Adds side lengths.
+s03-P54-4,13 square units.,26//2,13,G,Treats the half as the whole.
+s03-P54-5,16 square units.,16,16,F,Uses the rate as an area.
+s03-P54-6,9.9 centimeters.,33*3/10,9.9,G,Takes 30% of the given length.
+s03-P54-7,19 square units for the whole.,6+13,19,I,Adds the two lengths.
+s03-P54-8,Three jumps are the entire strip.,,,G,Uses the given length as the whole.
+s03-P55-1,56:20.,58-2|22-2,56|20,B,Subtracts two from both.
+s03-P55-2,26 square feet.,23+3,26,I,Adds side lengths.
+s03-K55-3,30.,30,30,F,Copies the percentage.
+s03-P55-4,15.,15,15,F,Uses the rate as the count.
+s03-P55-5,The amount should be 20.,20,20,F,Copies the rate.
+s03-P55-6,Use 5.,5,5,F,Copies the rate.
+s03-P55-7,Use 15.,15,15,F,Confuses the percent with the count.
+s03-P55-8,Keep 105.,105,105,x,Does not check four groups.
+s03-P55-9,One fifth gives twice as much.,,,x,Treats two tenths as one tenth.
+s03-P56-1,80 pins.,85-5,80,x,Takes away the number of groups.
+s03-P56-2,154 square units.,22*7,154,x,Uses the full parallelogram.
+s03-K56-3,333 1/3%.,F(40;12)*100,1000/3,H,Reverses the comparison.
+s03-P56-4,The whole is missing.,,,G,Misplaces the whole.
+s03-P56-5,The part is missing.,,,G,Confuses a given part with a whole.
+s03-P56-6,The reference is 31.,31,31,H,Reverses the reference.
+s03-P56-7,400%.,44*100//11,400,H,Divides the reference by the part.
+s03-P56-8,The mark is impossible.,,,J,Stops at the whole.
+s03-P56-9,250%.,95*100//38,250,H,Reverses the comparison.
+s03-P56-10,Every hidden amount is the whole.,,,G,Ignores the corresponding rate.
+s03-P57-1,21:13.,19+2|11+2,21|13,B,Adds two instead of doubling.
+s03-P57-2,12.75 square units.,17*1.5/2,12.75,x,Halves the parallelogram.
+s03-P58-1,16:10.,13+3|7+3,16|10,B,Adds three to both entries.
+s03-P58-2,102 square units.,34*3,102,x,Leaves the full parallelogram.
+s03-P59-1,25:9.,23+2|7+2,25|9,B,Adds two to both entries.
+s03-P59-2,67.5 square units.,27*5/2,67.5,x,Halves a full parallelogram.
+s03-P59-3,8/60 second.,F(8;60),2/15,C,Reverses the conversion.
+s03-P59-4,16:9.,13+3|6+3,16|9,B,Adds three to each.
+s03-P59-5,20.,20,20,F,Copies the percentage.
+s03-P59-6,5/9 meter per shelf.,F(5;9),5/9,A,Swaps the quotient only.
+s03-P59-7,Choose one pack for $8.,8,8,K,Compares pack totals and falls short.
+s03-P59-8,153 yards.,51*3,153,C,Reverses the conversion.
+s03-P59-9,66 centimeters per second.,11*6,66,D,Leaves time in the product.
+s03-P59-10,13 centimeters.,91//7,13,E,Drops time from speed.
+s03-P59-11,38.25 centimeters.,51*3/4,38.25,G,Uses the part as the whole.
+s03-P59-12,400%.,104*100//26,400,H,Reverses part and whole.
+s03-P59-13,No such amount.,,,J,Stops the comparison at 100%.
+s03-P59-14,25 square units.,9+16,25,I,Adds the lengths.
+s03-P51-8,25.,25,25,F,Copies the percentage instead of taking a quarter.
