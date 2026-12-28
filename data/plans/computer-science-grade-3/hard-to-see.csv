@@ -24,3 +24,5 @@ day,idea,kind,note
 23,Two records from different weeks can belong to one picture.,many tries,An unmatched mark waits for a record with both attributes alike.
 24,A total cannot show which tables never received an invitation.,hidden,A blank return and a missing invitation can both leave the count unchanged.
 25,Adding examples can reverse a guess for a picture that never changed.,hidden,Both labels occur on one path. The more frequent label changes there alone.
+26,The largest number right may come from a different test.,hidden,Hold the test pictures fixed when judging the effect of new examples.
+27,A choice can fail on both passes even when the repeat count is right.,moves,The position after each move determines which action runs.

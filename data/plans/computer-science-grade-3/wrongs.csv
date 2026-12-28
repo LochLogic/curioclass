@@ -271,3 +271,29 @@ s04-P25-8,All five tables must pick a flower.,,,J,"Verify invitations, privacy a
 s04-P25-9,Both switch to spider.,,,x,Check unchanged paths.
 s04-P24-9,Two warm days.,,,B,Count days using the picture key.
 s04-P24-10,The last day of week two.,,,C,Check the last date in the record.
+s04-E5,"9, 5, 15, 6.",,,G,The last two changes start from nine again.
+s04-E6,Repeat once.,,,H,The first arrival still gets a wait.
+s04-P1,U must have flat tips.,,,A,There is no slip for U.
+s04-P1,Keep wide because it is a word.,,,I,Match the filled field to the allowed shapes.
+s04-P2,Wide wings always land near.,,,C,Bound the result to this test.
+s04-P2,Each kind went far once.,,,B,Each picture counts two flights.
+s04-P3,Only the cutters need a say.,,,D,Check who receives the offer.
+s04-P3,Sign each slip.,,,E,A signature links a person to a vote.
+s04-P3,Everyone must choose a shape.,,,J,Check the way to decline privately.
+s04-P4,Now every curled leaf will be right.,,,F,The test still has misses.
+s04-P5,"7, 12, 5, 11.",,,G,The last two changes restart at seven.
+s04-P6,Repeat once.,,,H,On gold the lamp still turns off.
+s04-P27-1,Eight dots.,,,x,Trace one pass before counting dots.
+s04-P27-2,Use panel 5 for a missing entry in a list.,,,x,Find the task on the returned sheet.
+s04-P27-3,Put zero for the count.,,,A,No count was supplied.
+s04-P27-3,Keep red.,,,I,Check the slip again.
+s04-P27-4,Three tails.,,,B,Match each picture to its pair.
+s04-P27-4,Every batch has six tails.,,,C,Mark the tested batch only.
+s04-P27-5,Give slips only to the front table.,,,D,Move one counter for each table.
+s04-P27-5,Sign the pass.,,,E,A signature can identify the voter.
+s04-P27-5,A blank slip must go back to the voter.,,,J,Keep declines private.
+s04-P27-6,More examples fixed every guess.,,,F,Compare the new guess with the insect label.
+s04-P27-7,Five.,,,G,The starting three was replaced by six.
+s04-P27-8,Try only once.,,,H,Recheck the question on both paths.
+s04-P27-9,Draw one loop. Stop.,,,x,Look for the repeated pair.
+s04-P27-10,Four right means it always works.,,,F,Compare the drawing with its guess.

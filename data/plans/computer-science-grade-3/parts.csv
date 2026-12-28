@@ -17,3 +17,5 @@ E3-DAT-DC-09,check,check,Check number and word entries for accuracy and complete
 E3-DAT-DI-10,graph,answer,Answer a question with two attributes and a scaled picture graph and state a limit,4,4.1
 E3-DAT-IM-11,collect,design,Design an anonymous collection with a private pass and compare access,4,4.1
 E3-ALG-ML-02,retest,explain,Explain changed results on a fixed test after adding training examples,4,4.1
+E3-PRO-VD-06,value,trace,Sample from unit 3. Trace the value of score after each of four steps.,4,3.1
+E3-PRO-TR-08,debug,repair,Sample from unit 3. Repair the first wrong block in a two-pass choice.,4,3.1
