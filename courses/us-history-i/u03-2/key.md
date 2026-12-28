@@ -42,7 +42,19 @@ Give item 5 four blank rows labeled Louisiana Purchase, War of 1812, Manifest De
 
 ## Day 47 private assignments
 
-Use cases.md for 1 to 4, cases-2.md for 5 to 8, cases-3.md for 9 to 12, cases-4.md for 13 to 16, cases-5.md for 17 to 20, cases-6.md for 21 to 24 and cases-7.md for 25 to 28. Match the priority error to a panel. A 1, B 5, C 2, D 6, E 7, F 8, G 9, H 10, I 11, J 12, K 13, L 14, M 15, N 16, O 17, P 4, Q 18, R 3, S 19. For missing reasoning without a letter use the closest skill. Use 20 for cause and timescales, 21 for transfer methods, 22 for route economics, 23 for representation, 24 for credit and power, 25 for consistency, 26 for turnover and competence, 27 for administrations and removal, 28 for residents and protection. Use 4 for cultural inference or complete work. For a missing map limit choose 10 or 18. Check historical specifics against the saved source during Groups. Score only the reasoned final sentence on the new case.
+Use cases.md for 1 to 4, cases-2.md for 5 to 8, cases-3.md for 9 to 12, cases-4.md for 13 to 16, cases-5.md for 17 to 20, cases-6.md for 21 to 24 and cases-7.md for 25 to 28. Match the priority error to a panel. A 1, B 5, C 2, D 6, E 7, F 8, G 9, H 10, I (gain, ticket 45) 11, I (protection, ticket 43) 28, J 12, K 13, L 14, M 15, N 16, O 17, P 4, Q 18, R 3, S 19. For missing reasoning without a letter use the closest skill. Use 20 for cause and timescales, 21 for transfer methods, 22 for route economics, 23 for representation, 24 for credit and power, 25 for consistency, 26 for turnover and competence, 27 for administrations and removal, 28 for residents and protection. Use 4 for cultural inference or complete work. For a missing map limit choose 10 or 18. Check historical specifics against the saved source during Groups. Score only the reasoned final sentence on the new case.
+
+**Flagging for Groups.** During feedback give one priority cue of up to eight words. Mark three choices on response.md with a code or two words each. Keep both I entries separate, including in the later list. Carry the ticket number and source through day 49. Keep panel numbers private. Mark only the relevant phrase of each old answer (up to six words, none for a blank). Students need no other feedback text.
+
+Flag one row per round by its printed headings, at most 60 words of evidence total. Use the named paragraphs only, without assigning credit lines or old questions. T36, T37 and T45 mean the full evidence paragraph. For G include 1803 with the first sale sentence. For R pair all of Ghent on ticket 41 with the last sentence of War account. For J use both full journey paragraphs. For L and M use Court record with the McGirt paragraph on ticket 39. For map work flag one location and its key or route, up to ten label words, with the treaty card. Use the card text alone with Los Angeles for O. Leave source credits attached.
+
+For a missing skill write a short cue such as “Texas effects” in place of the letter. Use these selections within the same limit.
+
+- **Cause and effects.** For Louisiana use 40’s 1803 paragraph and 44’s 1803 entry. For war use 41 Commerce and Inland. For Manifest Destiny use F. For Texas use 42 Entry and Border.
+- **Transfers.** Use 40’s 1846, 1848 and 1853 to 1854 entries. For a resident consequence use the card and 43 California record.
+- **Trade, representation or community.** Use a route on A, a state and adjacent territory on B or California on B, respectively, with the card. For Texas statehood use 44’s Texas entry and the 42 Congress forecast.
+- **Credit and power.** Use 35 Veto and Senate defense. For consistency use 36 Proclamation, 38 Worcester and the sentence beginning “Under Van Buren.” For competence use A. For removal use 38 Cherokee Nation and 35 Cherokee Nation history. Cue Jackson’s policy in the priority comment.
+- **Second interpretation.** Choose A, E or P and ask for a different inference and a way to test it.
 
 **s03-P47-1** The mayor rewarded donors, so the replacements cannot show wider public control.
 
