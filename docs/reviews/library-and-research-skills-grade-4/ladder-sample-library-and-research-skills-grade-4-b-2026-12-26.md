@@ -128,3 +128,42 @@ All six stand as written (d). The closed tasks work without the other courses.
 No higher goal needs to be reduced. The day 6 section plan itself places the query on the outside and assigns the same four minutes twice. Correct its reveal order and schedule with the day. Preserve the unit’s separate response groups, partner trace and independent retry. The year-end frame requires an honest-use repair with a reason, leaving room for a fresh case.
 
 The pre-edit course gate exited 0 with zero failing lines. No new lines to report.
+
+
+## Fixes applied (2026-12-26)
+
+- Day 6, FIRM, applied. The section plan and routes master put all listings and outcomes below the fold. School, home and deferred searchers must record words before opening it. The independent marks remain separate.
+- Day 6, FIRM, applied. Reserve the first revision minute for starting the star and four for the second flag. Finish the star during coaching. Use the separate four-minute exchange for title, location and job together. Include second-flag writers and protect that exchange on the short path. The private record and return rows agree.
+- Day 29, FIRM, applied. Replace the tracing with an invented skit. A fair program credit names Rin as writer and the speaker as actor with a reason. Give two minutes for this response within the same 27-minute sitting. Updated the key, wrong example, source and return cue.
+- Day 29, SOFT, applied. Three open invitations now address the beginning, surprise and ending of a mystery. The key accepts different approaches to each decision.
+- Day 29, SOFT, applied. Three short telescope pages now offer a paid turn, guide readers to a room and joke about turning the moon around. The purpose sort takes two minutes. The source rows, key, wrongs and cue follow the new cases.
+- Day 22, SOFT, left. Separating the form sketch from the audience line would change the practice evidence and timing on an otherwise untouched day.
+- Day 18, SOFT, left. Individual interview copies need coordinated changes to preparation, screening and the day 19 return. The opening two minutes already include evidence and job entries.
+- Day 10, SOFT, applied. The alternate sort now places all six additions in the item sample and teacher key, including clay and the poster. Other sound rules still count.
+- Day 22, SOFT, left. The shared jar display is workable. Aligning the optional copy count would open a separate day and its print directions.
+
+### Key-line scan
+
+The case-insensitive scan of 100 Markdown pieces excluded days and key-prefixed files. One child-facing file matched, `u04-1/stage.md` lines 26 and 37. “Answer” names one of four routes in the curtain comparison and the sign question. Neither label marks a correct choice or supplies the response. The records are evidence. Left one file unchanged and moved zero keys.
+
+### Course gate
+
+The unchanged verbose run and final course run both reported zero failing lines for this course. No new failing lines. No baselined debt or template points by rule. The shared index-reports and plan-links checks exited nonzero on both runs. Page counts for routes.md and the day 15 and 29 student pages could not be checked in this sandbox.
+
+### For the lead: sweep
+
+- Section plan, day 6. Check unused folded searches for query clues above the fold and group plans for a second flag charged to a full partner exchange.
+- Data, day 29. Compare credit cases against taught repairs as well as other assessments. Check for the same reasoning with only the names changed.
+- Day and handback schedules, days 15, 25 and 26. Check lost-session replacements against the individual flag and ensure short paths retain a real supervised retry. The day 15 alternate requires separate library time as detailed in *Midyear and retries*.
+
+### For the lead: read again
+
+- The changed search page carries s01-X6h, s01-X6i, s01-X6j and s01-X6k. The focus and planning masters are separate. Check the deferred administration too.
+- The year-end packet carries sC-E29-1, sC-E29-2, sC-E29-3, sC-E29-4, sC-E29-5, sC-E29-6, sC-E29-7 and sC-E29-8. Re-solve the whole packet.
+- Versions also raised for s02-P10-7, sC-P15-3, sC-P15-6 and s04-P26-6. Check the revised practice and assignment instructions against sC-X15a through sC-X15l, s01-X6a through s01-X6k and s02-X13a through s02-X13h. Those are alternative assignments. No new read is claimed.
+
+### Ledger for the lead
+
+- Day 6, paper wind wheel tests. Note that search listings and outcomes stay hidden through (a), including the deferred use.
+- Day 15, shape order lists and missing hats and seat messages. Note the faulty location and rewriting a sale as a request.
+- Day 29, update the telescope pages, Rin’s star map and sandcastle ideas cases to the paid turn, directions and joke, the skit credit and the mystery invitations. Replace the four old text entries Telescope hours, Telescope trouble, Telescope posters and Star map with Telescope turns, Telescope room, Tiny moon and Our skit. The case records are invented. No real source requires a browser check.

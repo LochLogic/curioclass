@@ -7,28 +7,28 @@ from_day,to_day,what,where,minutes,error,note
 3,4,s01-P3-1 s01-P3-2 s01-P3-3,own,1,,Reopen the locator slip and trace a title to its detail before following the new routes.
 4,5,s01-X4,Set-up,1,L,Circle the action before closing the notebook.
 4,5,s01-P4-1 s01-P4-2 s01-P4-3,Set-up,0,,"Return notebook with X4. Circle the chosen action on the work in the same minute, then put it away."
-5,6,s01-E1,repair,5,A,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E2,repair,0,B,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E3,repair,0,C,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E4,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E5,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E6,repair,0,E,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E7,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E8,repair,0,I,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E9,repair,0,F,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E10,repair,0,G,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E11,repair,0,H,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-6,7,s01-X6a,Warm-up,1,A,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6b,Warm-up,0,B,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6c,Warm-up,0,C,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6d,Warm-up,0,D,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6e,Warm-up,0,D,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6f,Warm-up,0,E,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6g,Warm-up,0,D,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6h,Warm-up,0,I,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6i,Warm-up,0,F,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6j,Warm-up,0,I,One assigned retry. Act on the private cue in the folder.
-6,7,s01-X6k,Warm-up,0,H,One assigned retry. Act on the private cue in the folder.
+5,6,s01-E1,repair,5,A,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E2,repair,0,B,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E3,repair,0,C,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E4,repair,0,D,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E5,repair,0,D,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E6,repair,0,E,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E7,repair,0,D,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E8,repair,0,I,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E9,repair,0,F,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E10,repair,0,G,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+5,6,s01-E11,repair,0,H,"One packet. Start the star in one minute. Use four for the second flagged row and correction if needed. Finish the star during coaching. Check G and H together in a separate four-minute exchange. If deferred, use the saved wheel schedule on day 15."
+6,7,s01-X6a,Warm-up,1,A,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6b,Warm-up,0,B,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6c,Warm-up,0,C,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6d,Warm-up,0,D,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6e,Warm-up,0,D,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6f,Warm-up,0,E,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6g,Warm-up,0,D,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6h,Warm-up,0,I,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6i,Warm-up,0,F,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6j,Warm-up,0,I,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+6,7,s01-X6k,Warm-up,0,H,"One assigned retry. Act on the private cue in the folder. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
 7,8,s02-X7,own,5,A,Trace each action back to changed.
 7,8,s02-P7-1 s02-P7-2 s02-P7-3 s02-P7-4,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
 7,8,s02-P7-5 s02-P7-6 s02-P7-7,own,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
@@ -56,38 +56,38 @@ from_day,to_day,what,where,minutes,error,note
 12,13,s02-E6,repair,0,F,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
 12,13,s02-E7,repair,0,G,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
 12,13,s02-E8,repair,0,H,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
-13,14,s02-X13a,Set-up,1,A,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
-13,14,s02-X13b,Set-up,0,C,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
-13,14,s02-X13c,Set-up,0,D,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
-13,14,s02-X13d,Set-up,0,E,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
-13,14,s02-X13e,Set-up,0,I,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
-13,14,s02-X13f,Set-up,0,F,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
-13,14,s02-X13g,Set-up,0,G,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
-13,14,s02-X13h,Set-up,0,H,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
+13,14,s02-X13a,Set-up,1,A,"One assigned slip. Act on the private cue in the folder before the mid-year sitting. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+13,14,s02-X13b,Set-up,0,C,"One assigned slip. Act on the private cue in the folder before the mid-year sitting. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+13,14,s02-X13c,Set-up,0,D,"One assigned slip. Act on the private cue in the folder before the mid-year sitting. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+13,14,s02-X13d,Set-up,0,E,"One assigned slip. Act on the private cue in the folder before the mid-year sitting. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+13,14,s02-X13e,Set-up,0,I,"One assigned slip. Act on the private cue in the folder before the mid-year sitting. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+13,14,s02-X13f,Set-up,0,F,"One assigned slip. Act on the private cue in the folder before the mid-year sitting. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+13,14,s02-X13g,Set-up,0,G,"One assigned slip. Act on the private cue in the folder before the mid-year sitting. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
+13,14,s02-X13h,Set-up,0,H,"One assigned slip. Act on the private cue in the folder before the mid-year sitting. If deferred to day 15, use its saved task schedule. Return in day 16 Warm-up or, with a separate Reader, in one supervised library minute before day 16."
 13,14,s02-P13-1 s02-P13-2 s02-P13-3 s02-P13-4,Set-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
-14,15,sC-E14-1,repair,5,A,One packet. Act on the marked line in the opening and revise in Groups. Ring just one action or time.
-14,15,sC-E14-2,repair,0,B,One packet. Act on the marked line in the opening and revise in Groups. Trace both questions to the chosen part.
-14,15,sC-E14-3,repair,0,C,One packet. Act on the marked line in the opening and revise in Groups. Turn the question into a possible answer.
-14,15,sC-E14-4,repair,0,,One packet. Act on the marked line in the opening and revise in Groups. Compare the detail with the overview alone.
-14,15,sC-E14-5,repair,0,D,One packet. Act on the marked line in the opening and revise in Groups. Separate given details from missing ones.
-14,15,sC-E14-6,repair,0,E,One packet. Act on the marked line in the opening and revise in Groups. Follow the topic label to a source that addresses the gap.
-14,15,sC-E14-7,repair,0,D,One packet. Act on the marked line in the opening and revise in Groups. Point each step at an unknown.
-14,15,sC-E14-8,repair,0,I,One packet. Act on the marked line in the opening and revise in Groups. Keep the same question and terms.
-14,15,sC-E14-9,repair,0,F,One packet. Act on the marked line in the opening and revise in Groups. Start once from each kind.
-14,15,sC-E14-10,repair,0,G,One packet. Act on the marked line in the opening and revise in Groups. Follow the listing through to a specific finding.
-14,15,sC-E14-11,repair,0,H,One packet. Act on the marked line in the opening and revise in Groups. Replace praise with what the route let you do.
-15,16,sC-X15a,Warm-up,2,A,One assigned retry. Use the private cue and change that step. Choose one feature and link both questions to it.
-15,16,sC-X15b,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Offer a possible answer.
-15,16,sC-X15c,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Follow the need to the right source.
-15,16,sC-X15d,Warm-up,0,H,One assigned retry. Use the private cue and change that step. Say what each starting list helped you do.
-15,16,sC-X15e,Warm-up,0,A,One assigned retry. Use the private cue and change that step. Cover the lines and retell just the method.
-15,16,sC-X15f,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Give each box a name that explains the connection.
-15,16,sC-X15g,Warm-up,0,D,One assigned retry. Use the private cue and change that step. Name the detail each maker alone contributes.
-15,16,sC-X15h,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Name the effect on the reader.
-15,16,sC-X15i,Warm-up,0,I,One assigned retry. Use the private cue and change that step. Locate the offer to sell.
-15,16,sC-X15j,Warm-up,0,F,One assigned retry. Use the private cue and change that step. Check which arrival the guard could see.
-15,16,sC-X15k,Warm-up,0,G,One assigned retry. Use the private cue and change that step. Show where Lee’s exact wording starts and ends.
-15,16,sC-X15l,Warm-up,0,H,One assigned retry. Use the private cue and change that step. Name who supplied the idea and why.
+14,15,sC-E14-1,repair,5,A,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Ring just one action or time."
+14,15,sC-E14-2,repair,0,B,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Trace both questions to the chosen part."
+14,15,sC-E14-3,repair,0,C,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Turn the question into a possible answer."
+14,15,sC-E14-4,repair,0,,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Compare the detail with the overview alone."
+14,15,sC-E14-5,repair,0,D,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Separate given details from missing ones."
+14,15,sC-E14-6,repair,0,E,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Follow the topic label to a source that addresses the gap."
+14,15,sC-E14-7,repair,0,D,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Point each step at an unknown."
+14,15,sC-E14-8,repair,0,I,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Keep the same question and terms."
+14,15,sC-E14-9,repair,0,F,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Start once from each kind."
+14,15,sC-E14-10,repair,0,G,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Follow the listing through to a specific finding."
+14,15,sC-E14-11,repair,0,H,"One packet. Start in the opening (2 minutes) and finish in Groups (3), even after a lost session. Replace praise with what the route let you do."
+15,16,sC-X15a,Warm-up,2,A,One assigned retry. Use the private cue and change that step. Choose one feature and link both questions to it. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15b,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Offer a possible answer. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15c,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Follow the need to the right source. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15d,Warm-up,0,H,One assigned retry. Use the private cue and change that step. Say what each starting list helped you do. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15e,Warm-up,0,A,One assigned retry. Use the private cue and change that step. Cover the lines and retell just the method. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15f,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Give each box a name that explains the connection. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15g,Warm-up,0,D,One assigned retry. Use the private cue and change that step. Name the detail each maker alone contributes. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15h,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Name the effect on the reader. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15i,Warm-up,0,I,One assigned retry. Use the private cue and change that step. Locate the offer to sell. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15j,Warm-up,0,F,One assigned retry. Use the private cue and change that step. Check which arrival the guard could see. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15k,Warm-up,0,G,One assigned retry. Use the private cue and change that step. Show where Lee’s exact wording starts and ends. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
+15,16,sC-X15l,Warm-up,0,H,One assigned retry. Use the private cue and change that step. Name who supplied the idea and why. After a loss count only a matching saved task. Return saved work separately before day 16 if a distinct Reader is owed. See Midyear and retries.
 16,17,s03-X16,own,5,A,Trace the claim to the evidence.
 16,17,s03-P16-1 s03-P16-2,own,0,,Check in class as students respond. Return practice with the exit in the same folder. Use one cue on the first missed step during that return.
 17,18,s03-X17,own,5,B,Test whether yes alone would do.
@@ -122,8 +122,8 @@ from_day,to_day,what,where,minutes,error,note
 16,17,s03-P16-5,own,0,,Discuss during the sketch model. Return with the other practice.
 22,23,s04-X22,own,5,E,"Return chosen question with written reader cue. Revise reader or question and record changes. Include planning for the reader. Repeat E, three supervised classroom writing minutes before day 24 for the lost hats case s04-P23-7. Without that time, use three minutes of day 23 Share."
 23,24,s04-X23,own,5,A,"Link each finding to the question and verify support. Repeat A or D, three supervised classroom writing minutes before day 25 for seeds s04-P24-5. Without that time, use three minutes of day 24 Share."
-24,25,s04-X24,own,5,D,"Return clean draft with separate written cue. Coach for four minutes to clarify the spot. Each writer checks the mark independently against a source for one minute. Repeat F or D, three supervised classroom writing minutes before day 26 for bins s04-P25-6. Without that time, use three minutes of day 25 Share."
-25,26,s04-X25,Warm-up,3,F,"Return reader cue privately. Retry the missed note. Release only screened advice. For a repeated F on the button retry, give three separate supervised classroom writing minutes before day 27 for the wish on s04-P26-6. Without that time, use three minutes of day 26 Partners."
+24,25,s04-X24,own,5,D,"Return clean draft with separate written cue. Coach for four minutes to clarify the spot. Each writer checks the mark independently against a source for one minute. Repeat F or D, three supervised classroom writing minutes before day 26 for bins s04-P25-6. Without classroom writing, use day 25 Share for one child on the full path. Book separate supervised three-minute library appointments for others and all short-day retries before day 26. One minute each for case, response and private check."
+25,26,s04-X25,Warm-up,3,F,"Return reader cue privately. Retry the missed note. Release only screened advice. For a repeated F on the button retry, give three separate supervised classroom writing minutes before day 27 for the wish on s04-P26-6. Without classroom writing, use day 26 Partners for one child on the full path. Book separate supervised three-minute library appointments for others and all short-day retries before day 27. One minute each for case, response and private check."
 26,27,s04-X26,Set-up,2,B,"Open and correct the slip privately in two minutes. On the short path use one minute of Set-up and the first portfolio minute. After feedback, give repeat B or D misses three separate supervised classroom writing minutes for s04-P27-1. Without that time, use the day 28 Decision or Support route. Clear practice before independent work."
 27,28,s04-E1,repair,9,A,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
 27,28,s04-E2,repair,0,C,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
@@ -135,7 +135,7 @@ from_day,to_day,what,where,minutes,error,note
 28,29,s04-X28b,Set-up,0,B,Already returned by the classroom teacher before day 29. Two minutes at classroom writing time for the private cue. No check-day minutes.
 28,29,s04-X28c,Set-up,0,C,Already returned by the classroom teacher before day 29. Two minutes at classroom writing time for the private cue. No check-day minutes.
 28,29,s04-X28d,Set-up,0,D,Already returned by the classroom teacher before day 29. Two minutes at classroom writing time for the private cue. No check-day minutes.
-25,26,s04-P25-1,Warm-up,0,A,"Same slip and three minutes. Return a private cue and retry the takeaway. For a repeated A on the button retry, give three separate supervised classroom writing minutes before day 27 for the takeaway on s04-P26-6. Without that time, use three minutes of day 26 Partners."
+25,26,s04-P25-1,Warm-up,0,A,"Same slip and three minutes. Return a private cue and retry the takeaway. For a repeated A on the button retry, give three separate supervised classroom writing minutes before day 27 for the takeaway on s04-P26-6. Without classroom writing, use day 26 Partners for one child on the full path. Book separate supervised three-minute library appointments for others and all short-day retries before day 27. One minute each for case, response and private check."
 22,23,s04-P22-2 s04-P22-3,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
 23,24,s04-P23-1 s04-P23-5,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
 24,25,s04-P24-1 s04-P24-3,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
@@ -146,9 +146,9 @@ from_day,to_day,what,where,minutes,error,note
 29,30,sC-E29-2,Warm-up,0,E,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Match each source to the detail you want from it."
 29,30,sC-E29-3,Warm-up,0,A,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Point to what helped each toy. Leave out the rest."
 29,30,sC-E29-4,Warm-up,0,C,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Replace numbers with labels that tell what belongs together."
-29,30,sC-E29-5,Warm-up,0,E,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Look past the topic to what each writer wants readers to know, feel or do."
-29,30,sC-E29-6,Warm-up,0,H,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Distinguish the person who made the design from the person who traced it."
-29,30,sC-E29-7,Warm-up,0,B,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Try answering with just yes or no. Open up any question that allows that."
+29,30,sC-E29-5,Warm-up,0,E,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Look for the effect on the reader of each page, beyond its topic."
+29,30,sC-E29-6,Warm-up,0,H,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Trace the words and the performance to the people responsible for each."
+29,30,sC-E29-7,Warm-up,0,B,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Test each question for a yes or no answer. Invite a different idea each time."
 29,30,sC-E29-8,Warm-up,0,A,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Match the evidence to whose choices you need."
 30,30,sC-X30a,Clean-up,2,E,One assigned slip per child. Return all together and use the cue before leaving. Draw a link from each job to an unknown.
 30,30,sC-X30b,Clean-up,0,A,One assigned slip per child. Return all together and use the cue before leaving. Keep just the action that slowed the drop.

@@ -103,3 +103,40 @@ The interval since grade 3 makes recall most vulnerable when a class has skipped
 ## For the layer above
 
 No progression or scope change is needed. The day 26 block of u04-1.md gives `mark_min: 10` at line 202 but budgets 25 at line 216. The day correctly uses 25. Keep that figure when the section metadata is reconciled. This is a plan discrepancy, excluded from the day counts.
+
+
+## Fixes applied (2026-12-26)
+
+- Day 15, FIRM, applied. The first unresolved unit 2 step takes priority, otherwise keep the day 14 assignment. Match saved retries by skill. Everyone gets 2 + 3 minutes on day 14. With only day 13 lost, a secure otter writer needing search gets theater b and nine minutes on Banner hunt. After a lost day 6, any uncovered priority gets its own supervised Reader sitting before day 16. The key separates guidance, returns and scoring on both schedules.
+- Days 25 and 26, FIRM, applied. Keep three supervised minutes per repeat miss before the next lesson, one each for case, response and private check. Without writing time take one child during a retained Share or Partners and book separate library time for others, including all short-day retries. Handbacks and section directions agree.
+- Day 15, SOFT, applied. Students now repair a faulty panel reference with evidence and rewrite a sales pitch as a request. Practice no longer rewards choosing the second offer or filling another blank log.
+- Day 19, SOFT, left. Distinguishing two counts of one ballot from two matching votes requires changing the demonstration and practice guidance on an otherwise untouched day.
+- Day 26, SOFT, applied. The first sample models both assigned successes and the second both misses. Judge only the assigned note. Also reconciled the section header to the existing 25-minute marking budget.
+- Day 19, SOFT, left. Changing the noon and blue retrieval needs a coordinated board case and two practice records outside the current day edits.
+- Day 7, SOFT, left. The hat explanation needs changes to the section, printed field card, teacher and home prompts, and practice key. The wind exit stands.
+
+### Key-line scan
+
+The case-insensitive scan of 100 Markdown pieces excluded days and key-prefixed files. One child-facing file matched, `u04-1/stage.md` lines 26 and 37. “Answer” names one of four routes in the curtain comparison and the sign question. Neither label marks a correct choice or supplies the response. The records are evidence. Left one file unchanged and moved zero keys.
+
+### Course gate
+
+The unchanged verbose run and final course run both reported zero failing lines for this course. No new failing lines. No baselined debt or template points by rule. The shared index-reports and plan-links checks exited nonzero on both runs. Page counts for routes.md and the day 15 and 29 student pages could not be checked in this sandbox.
+
+### For the lead: sweep
+
+- Section plan, day 6. Check unused folded searches for query clues above the fold and group plans for a second flag charged to a full partner exchange.
+- Data, day 29. Compare credit cases against taught repairs as well as other assessments. Check for the same reasoning with only the names changed.
+- Day and handback schedules, days 15, 25 and 26. Check lost-session replacements against the individual flag and ensure short paths retain a real supervised retry. The day 15 alternate requires separate library time as detailed in *Midyear and retries*.
+
+### For the lead: read again
+
+- The changed search page carries s01-X6h, s01-X6i, s01-X6j and s01-X6k. The focus and planning masters are separate. Check the deferred administration too.
+- The year-end packet carries sC-E29-1, sC-E29-2, sC-E29-3, sC-E29-4, sC-E29-5, sC-E29-6, sC-E29-7 and sC-E29-8. Re-solve the whole packet.
+- Versions also raised for s02-P10-7, sC-P15-3, sC-P15-6 and s04-P26-6. Check the revised practice and assignment instructions against sC-X15a through sC-X15l, s01-X6a through s01-X6k and s02-X13a through s02-X13h. Those are alternative assignments. No new read is claimed.
+
+### Ledger for the lead
+
+- Day 6, paper wind wheel tests. Note that search listings and outcomes stay hidden through (a), including the deferred use.
+- Day 15, shape order lists and missing hats and seat messages. Note the faulty location and rewriting a sale as a request.
+- Day 29, update the telescope pages, Rin’s star map and sandcastle ideas cases to the paid turn, directions and joke, the skit credit and the mystery invitations. Replace the four old text entries Telescope hours, Telescope trouble, Telescope posters and Star map with Telescope turns, Telescope room, Tiny moon and Our skit. The case records are invented. No real source requires a browser check.
