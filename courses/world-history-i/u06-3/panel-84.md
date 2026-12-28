@@ -7,6 +7,6 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # E84
 
-England | Broadberry and colleagues report a further outbreak in 1375.
+England | Broadberry and colleagues report a further plague outbreak in 1375.
 
-Cairo | Borsch and Sabraa reproduce figures for 1419. On day 47 of the outbreak a register recorded 196 deaths from all causes.
+Cairo | Borsch and Sabraa reproduce figures for 1419. On day 47 of that plague outbreak a register recorded 196 deaths from all causes.

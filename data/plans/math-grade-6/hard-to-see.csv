@@ -58,3 +58,15 @@ day,idea,kind,note
 57,The purchase depends on the area after both dimensions are converted.,hidden,Track how the chosen dimensions affect later quantities.
 58,One comparison lacks a whole and the other lacks a percentage.,hidden,Check which quantity the student identifies as the reference.
 59,An amount found in one calculation can be a part of another whole.,hidden,Identify the reference anew before comparing.
+60,A single group can be longer than the available strip.,hidden,Look for the effect of the long group as well as the short one.
+61,The divisor can name a count or the size of one group.,hidden,Look at the unit on the second line.
+62,In a group-count question the smaller number can be the dividend.,picture is enough,Check the label for x against the full bracket.
+63,The same length can have different counts if the measuring part changes.,picture is enough,Look for equal spaces continuing past each whole.
+64,A leftover keeps its size when the name of its unit changes.,hidden,Look for a leftover measured against one complete group.
+65,A jump spans several spaces and ends where the next jump starts.,moves,Check that the product uses the same jumps as the tape.
+66,One serving and one cup end at different marks.,hidden,Look for the length that stands for one group.
+67,One small part must be repeated past the known total.,moves,Look for equal steps beyond the known amount.
+68,The same product can check two answers with different units.,hidden,Look for different units on the two results.
+69,Multiplying by the denominator counts little parts before they are grouped.,hidden,Look for why the chosen factor leaves the unknown alone.
+70,The reciprocal belongs to the divisor even when the dividend looks easier to invert.,many tries,Look for a reason for each conversion and for the reciprocal.
+71,A path label can measure just the completed part.,hidden,Distinguish the fraction completed from the distance it covers.
