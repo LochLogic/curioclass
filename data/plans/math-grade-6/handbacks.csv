@@ -1,7 +1,7 @@
 from_day,to_day,what,where,minutes,error,note
 1,2,s01-X1,On your own,5,A,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
 2,3,s01-X2,On your own,5,I,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
-3,4,s01-X3,On your own,5,K,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+3,4,s01-X3,On your own,5,K,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed. Mend incomplete drawings in the same five minutes.
 4,5,s01-X4,On your own,5,B,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
 5,6,s01-X5 s01-R5,On your own,5,K,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
 6,7,s01-X6,On your own,5,C,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
