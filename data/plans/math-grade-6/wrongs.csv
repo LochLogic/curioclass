@@ -805,8 +805,8 @@ sC-R81g,44 pieces at 100%,44,44,G,Unit 3. Starts with the part as the whole.
 sC-R81h,800/3 percent,F(88;33)*100,800/3,H,Unit 3. Divides all by striped.
 sC-R81i,55/12 complete lengths,F(11;6)*F(5;2),55/12,L,Unit 4. Counts part of a length as usable.
 sC-R81j,3 meters,F(9;4)*F(4;3),3,J,Unit 4. Uses just one base edge.
-sC-R81k,7/8 meter,F(7;10)*F(5;4),7/8,x,Unit 4. Omits doubling the triangle area.
-sC-R81l,42/5 cubic meters,42*F(1;5),42/5,x,Unit 4. Uses the cube edge as its volume.
+sC-R81k,5/8 meter,F(5;12)*F(3;2),5/8,x,Unit 4. Omits doubling the triangle area.
+sC-R81l,30/7 cubic meters,30*F(1;7),30/7,x,Unit 4. Uses the cube edge as its volume.
 sC-X81,0.60 × 51 = 30.6 sticks,F(60;100)*51,30.6,G,Unit 3. Takes a percent of the given part.
 s05-X82a,1.54 meters,"F(78+1462,1000)",1.54,A,Aligns final digits.
 s05-X82b,2.57 meters,"F(257,100)",2.57,B,Takes digit distances.

@@ -37,7 +37,7 @@ Counts: 0 FIRM left, 4 SOFT open.
 | 80 | 322 | 3 | 0 | 325 |
 | 81 | 325 | 2 | 24 | 351 |
 
-**Repeated numbers.** Every question was compared by its numbers with the course's other questions, day 79's new cases included. None repeats a day 79 case.
+**Repeated numbers.** Every question was compared by its numbers with the course's other questions, day 79's new cases included. None repeats a day 79 case. The first numbers of sC-R81k and sC-R81l repeated days 74 and 75, so both were changed just after this report was filed. The day pages did not change.
 
 **Scored questions.** No wording or key of a day 80 check question or of exit sC-X81 was changed. Changed practice questions: sC-R81a, sC-R81b, sC-R81e, sC-R81i. New practice questions: sC-R81k, sC-R81l, sC-R81m, sC-R81n.
 
