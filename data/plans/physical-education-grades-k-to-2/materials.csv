@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 private record,1,1 2 3 4 5 6 7 8 9 10 11 12 13,closed folder,room,"record.md, keep observations private.",no
-flat marks,1,1 2 3 4 5 6 7 8 9 10 11 12 13 113 114 115 116 117 118 119 120 121 122 123 124 125 148 149 150,floor kit,room,Use existing lines or flush tape. Reserve visible lines for crossings.,no
+flat marks,1,1 2 3 4 5 6 7 8 9 10 11 12 13 113 114 115 116 117 118 119 120 121 122 123 124 125 148 149 150 214,floor kit,room,Use existing lines or flush tape. Reserve visible lines for crossings.,no
 bubble picture,1,1 2 3,picture folder,room,"bubble.md, cover before each exit.",no
 jump card,2,2 3 7 8,picture folder,room,"jump.md, one cue at a time.",no
 station pictures,3,3,picture folder,room,"stations.md, cut apart.",no
@@ -95,7 +95,7 @@ class map,87,87,practice envelope,room,map.md and marker. Remove before the exit
 turn sheet,87,87 88,private folder,student,turn.md. Cut off arrow before distribution. Attach with a removable tab. Return flat privately on 88.,no
 privacy screens,85,85 86 87 88 89 90,side table,group,Five screened reply places facing teacher outside traffic. Use staggered sightlines if needed.,no
 soft lane ball,85,85,bin,pair,Use a rolled sock if needed.,no
-movement-word pictures,84,84 85 86,practice envelope,room,words.md. Read one panel at a time. Withdraw both cards after 86.,no
+movement-word pictures,84,84 85 86 213,practice envelope,room,words.md. Read one panel at a time. Withdraw both cards after 86.,no
 shift record,91,91 92 93 94 95 96 97 98 99 100 101 123 124,private file,group,record.md per five. Keep dated evidence and baseline private.,no
 floor spaces,91,91 92 93 94 95 96 97 98 99 100 101,equipment area,room,Secure nonslip mats or permitted soft ground. One manageable mat for paired deliveries.,no
 shift card,91,91 92 93 97 125 160,picture folder,pair,shift.md. Read one cue aloud.,no
@@ -167,7 +167,7 @@ circuit lanes,161,161 162 163 164 165 166 167 168 169 170,equipment bin,room,"Ta
 circuit mats,162,162 163 164 166 167 168 170,secure storage,room,"Five inspected mats. For 20 to 25 minutes provide ten separate mat spaces on 162 and eight on 167 and 168. Use inspected mats, suitable carpet or level dry grass. Relocate if needed. Adults secure mats after dismissal.",no
 circuit strip,161,161 162 163 164 165 166 167 170,picture folder,room,strip.md. Hide before checks.,no
 support picture,162,162 163 166 167 170,picture folder,room,support.md. For supervised practice.,no
-stretch picture,164,164 165 166 167 170,picture folder,room,reach.md. Practice only.,no
+stretch picture,164,164 165 166 167 170 213 214 215 216,picture folder,room,reach.md. Practice only.,no
 circuit effort faces,164,164,picture folder,room,faces.md. Private choice only.,no
 dance scene,164,164,closed folder,room,lin.md. Reveal at exit only.,no
 blank circuit card,166,166 167 168,private folder,student,card.md and pencil. Roster number on the back. Return face down with a panel cue on 167 or 168 if shortened.,no
@@ -222,3 +222,22 @@ rope kite,199,199 200,rope kit,student,kite.md. Prepare 30 paired sheets with fl
 rope flag,199,199 200 201,rope kit,student,flag.md. Second half of the 30 paired sheets prepared on 199. Add one grid of 30 roll cards to saved drinks on 200. Independent retry from right. Return on 201.,no
 rope kite comparison,200,200,rope kit,group,comparison.md. Six covered kite contrasts in accessible format. Hide before flag retry and lantern exit.,no
 rope drink grids,198,198 200,rope kit,room,"Copy the drink cards from kite.md, flag.md and lantern.md in twelve grids of 30. Hold unseen until 200. Add one food grid per walk before cutting in stacks.",no
+striking stations,204,204 205 206 207 208 209 210 211 212,Long bat kit,room,"Tape, 30 spots, side boundaries, water, first aid, communication, timer, raised palm and voice. Cut steps.md into five signs. Use the familiar stretch picture from unit 15.",no
+long bat lane,204,204 206 208 209 210 211 212,Long bat kit,room,"Light plastic bat, ten foam balls per double visit, two cone heights, fresh tape bases, distant strip, two gate markers. Soft noodle and loose sock fallback.",no
+tee roster,204,204 205 206 207 208 209 210 211 212,Long bat kit,room,"record.md, six sets per feature, pencil, clipboard and cover.",no
+long bat card,204,204 205 206 207 208,Long bat kit,room,"swing.md, two copies for teacher and side watcher. Cover for exits.",no
+bat sketches,204,204 205 206 207 208 209 210 212,Long bat kit,room,Paper and marker for contrasts. Use exchange.md on 205. Hide before checks.,no
+double bay,205,205,Long bat kit,room,"bay.md, exit only. Enlarge. Never set out close tees.",no
+tee puppet,207,207,Long bat kit,room,Use puppet.md and courses/physical-education-grades-k-to-2/u17-1/talk.md for practice. Cover before exit.,no
+starter circle,207,207 211,Private numbered folder,student,"token.md, precut one loose token and two marks per child. Use circle only on 211.",no
+station mural,209,209 210,Long bat kit,room,"signs.md enlarged. Shared paper, tape and 30 pencils. Hide for exits.",no
+guest sign,209,209 210,Private numbered folder,student,"guest.md, pencil, folder and owner number. Return privately for revision.",no
+reason page,211,211 212,Private numbered folder,student,"Day 211 student page with two blank panels, pencil and number. Return face down for clarification. Teacher keeps folded pretend list.",no
+tee reminder,211,211 212,Private numbered folder,student,cue.md. Teacher sketches one change inside after class. Fold and file privately.,no
+hoop comparison,212,212,Long bat kit,group,"contrast.md, two copies per five for pair and trio. Tape two spots and an imaginary hoop away from live lane.",no
+tag courts,213,213 214 215 216 217 218,Teacher kit,room,"layout.md, cones or flat tape, chalk or floor lines. Optional pinnies. Ten trios or six groups of five. Water, first aid and communication ready.",no
+tag roster,213,213 214 215 216 217 218,Private clipboard,room,record.md and pencil. Six copies per task. Keep numbered folders and screens outside travel.,no
+tactics question,213,213 214 215 216,Teacher folder,room,question.md on scrap paper. Cover at exits and remove before final round on 216.,no
+reset drawing,215,215 216,Numbered folder,student,reset.md and pencil. Return face down at personal spot on 216. Skip on shorter path.,no
+turn slip,217,217 218,Numbered folder,student,slip.md folded after 217. Open only after all checks.,no
+tag reminder,218,218 219,Numbered folder,student,reminder.md. Sketch after checks for the first two minutes of 219.,no

@@ -1361,6 +1361,9 @@ s05-P75-listen,The small hall.,,,J,Listen for the new request.
 s05-P77-schedule,The whole page.,,,C,Point to the feature being judged.
 s05-P72-hours,"Yes, the supervisor hired me.",,,G,Compare the assigned hours with the school-day limit even after hiring.
 s05-P80-plan,I am organized and will work hard.,,,A,Find the ordering action in a trace and show how the plan protects the closing slot.
+s05-P77-line,Chorus at four.,,,B,Compare the comment's request for an end time with the line.
+s05-P79-plan,"Chorus 9 to 11, soloists 11 to 1, band 2 to 4.",,,B,Test each group's hours against every stated limit.
+s05-P79-change,Band 2 to 4 as before.,,,B,Compare the band's hours with the new leaving time.
 s06-X1,Help the printer sometime Thursday,,,I,Connect dependent tasks with an arrow and find spare time.
 s06-X2,B wins because it costs least,,,O,Check every binding condition before ranking.
 s06-X3,"Both wait one turn, then both reach the center on turn two",,,F,Point to the failure and alter the feature that caused it.

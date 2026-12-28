@@ -15,9 +15,15 @@ Exit ticket only. Answer alone.
 
 ### s06-X112
 
-Invented for practice. Community record L: Crews remove pavement leaves before rain reaches the drain. Equal-input model trials count large paper leaves entering a pipe. Loose-leaf model: 6, 7, 6. Swept model: 2, 2, 3. Neither record measures tiny material. Combine the community record and trial data into one protection claim with a limit.
+Invented for practice. Community record L: Crews remove pavement leaves before rain reaches the drain. Equal-input model trials count large paper leaves entering a pipe. Loose-leaf model: 6, 7, 6. Swept model: 2, 2, 3. Combine the community record and trial data into one protection claim with a limit.
 
-________________________________________
+________________________________________________________________
+
+________________________________________________________________
+
+________________________________________________________________
+
+________________________________________________________________
 
 ## Day 113
 
