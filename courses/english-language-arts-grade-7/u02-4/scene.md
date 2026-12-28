@@ -18,11 +18,11 @@ Tell a Black Sunday scene through someone of Grandpa’s generation in Nell’s 
 | When, where, whose eyes, who else? | __________ |
 | Which actions follow one another? | __________ |
 | Where will speech interrupt or slow the action? | __________ |
-| What signals a change of place or time? | __________ |
+| Which different words or phrases will show the order of events and a change of time or place? | __________ |
 | Which exact sound, sight or touch matters? | __________ |
 | What will the teller think back on? | __________ |
 
-Write on a separate page. Mark one invention and its effect beside the recorded detail.
+Use those signals as you draft on a separate page. Mark one invention and its effect beside the recorded detail.
 
 Reader’s cue __________
 

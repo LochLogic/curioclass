@@ -15,6 +15,8 @@ Reader’s question __________
 
 Topic and preview __________
 
+Include at least one exact quotation in quotation marks. Give its paragraph and sentence and explain what it supports. Use facts in your own words for the other entries.
+
 | Source | Paragraph and sentence | Fact or exact words | What they explain |
 |---|---|---|---|
 | The Plough and the Wind | ____ | ____ | ____ |
