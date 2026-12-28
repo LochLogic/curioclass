@@ -931,7 +931,7 @@ s12-X279,"When the baby stretches, the parent leaves.",,,B,Replay the reply afte
 s12-X279,"Baby and parent, without an action link.",,,L,Tap once per action and restore both verbs.
 s12-X280,"Mouth open, then the adult flies off without feeding.",,,B,Replay the reply after the cue.
 s12-X281,Feed under signal and call under response.,,,D,Move each role label to its actor.
-s12-X281,"One call only, followed by food.",,,J,Pause before the response and restore the entire cue.
+s12-X281,"Food under response, with nothing under signal.",,,J,Pause before the response and restore the entire cue.
 s12-X282,Lift and open followed by waiting.,,,B,Replay the reply after the cue.
 s12-X282,Rest followed by feeding.,,,J,Pause before the response and restore the entire cue.
 s12-X283,Heading before the words below.,,,G,Rebuild in the observed order and hide the steps.
@@ -1008,3 +1008,8 @@ sC-P298-3,Only a ringing gong.,,,E,Trace the middle change before the result.
 sC-P298-4,Only a tent.,,,F,Locate a landmark for someone without the picture.
 s12-P278-3,It brings food.,,,B,Replay the call and mime the protective wing.
 s12-P285-3,Our deer.,,,K,Point to the adult's action. Read the two lines again and find the one that names it.
+sC-P248-5,Touches the handle label.,,,J,Contrast the line that names the page with the label for one part.
+sC-P248-6,The star shows before the flag moves.,,,C,Retell the change with the pictures in order.
+sC-P248-7,What color is the drum?,,,B,Match the question to what changed and what was watched.
+sC-P248-8,The rice jumped because it jumped.,,,G,Trace back from the jumping rice to the loud drum.
+sC-P248-9,Points to the quiet drum alone.,,,B,Match the claim to the picture that shows the rice moving.

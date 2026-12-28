@@ -314,7 +314,7 @@ from_day,to_day,what,where,minutes,error,note
 123,124,s05-X123,Warm-up,0,L,Private return. Correct in another color in class. File privately.
 124,125,s05-X124,Warm-up,0,M,Private return. Correct in another color in class. File privately.
 125,126,s05-X125,Warm-up,0,G,Private return. Correct in another color in class. File privately.
-126,127,s05-X126,Warm-up,0,G,Private return. Correct in another color in class. File privately.
+126,127,s05-X126,Warm-up,0,G,Private return. Correct in another color in class. File privately. A missed route in (a) is redrawn in the first five minutes of On your own.
 127,128,s05-X127,Warm-up,0,G,Private return. Correct in another color in class. File privately.
 128,129,s05-X128,Warm-up,0,K A,Private return. Correct in another color in class. File privately.
 129,130,s05-P1 s05-P2 s05-P3 evidence lines,Check,15,,"Five each, different ink, no score or edits."
@@ -372,7 +372,7 @@ from_day,to_day,what,where,minutes,error,note
 153,154,s06-X153,Warm-up,1,J,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in the first five minutes of On your own. A second miss joins the next group.
 154,155,s06-X154,Warm-up,1,C,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in the first five minutes of On your own. A second miss joins the next group.
 155,156,s06-X155,Warm-up,1,D,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in the first five minutes of Partners. A second miss joins the next group.
-156,158,s06-X156,Groups,1,H,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added in Groups.
+156,158,s06-X156,Groups,1,H,Read the private cue and mark the link. Use the assigned contrast if needed. A missing part is added first in the repair part of Groups.
 158,159,s06-X158,Check,0,D,Returned and checked in class on day 158. Students keep their work. No separate hand-back or review during the check.
 133,134,s06-P133-1 s06-P133-2 s06-P133-3 s06-P133-4,Warm-up,0,,Mark each in class. Return with the ticket.
 158,159,s06-P158-1 s06-P158-2 s06-P158-3 s06-P158-4 s06-P158-5,Check,0,,Returned and checked in class on day 158. Students keep their work. No separate hand-back or review during the check.
@@ -387,6 +387,6 @@ from_day,to_day,what,where,minutes,error,note
 156,157,s06-P1 written feedback and revision,Check,15,,Revise only the three species record with its comment before scoring.
 137,157,s06-P3 link,links,3,,Locate dated evidence only. No new work or points.
 150,157,s06-P2 link,links,4,,Locate dated evidence only. No new work or points.
-157,158,s06-T1 s06-T2 s06-T3 s06-P1 feedback,Groups,4,,Return one priority note with the papers for inspection. Collect again before repair.
+157,158,s06-T1 s06-T2 s06-T3 s06-P1 feedback,Groups,2,,Return one priority note with the papers for inspection. Collect again before repair.
 157,160,s06-T3 score,Groups,1,,"Return privately. Final T1, T2 and P1 scores follow with the course record after day 160."
 156,157,s06-P1 link,links,3,,Locate the dated revision after transfer. No extra score.
