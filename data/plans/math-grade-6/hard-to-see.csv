@@ -48,3 +48,13 @@ day,idea,kind,note
 47,Adding interval lengths produces distance while sharing distance across seconds produces speed.,hidden,Read the label for one jump and then for the full span.
 48,A lower price per meter can require buying more than the job needs.,hidden,Compare the first sufficient purchase with the amount actually needed.
 49,The same operation can produce different units depending on the quantities.,hidden,Read the requested quantity before checking the label.
+50,A comparison can extend past the reference amount.,hidden,Keep the spacing constant across the whole mark.
+51,The known amount can sit inside the scale.,moves,Move both labels the same number of equal steps.
+52,Each block carries both a share of the whole and an amount.,picture is enough,Compare two labels along a single bracket.
+53,The same share acts on different amounts as the whole changes.,hidden,Identify the full span before comparing jumps.
+54,The reference area includes the unshaded squares.,picture is enough,Trace the outside before counting the inside rows.
+55,One multiplier acts on both entries of a ratio.,hidden,Reverse a change on both rows to check the whole.
+56,The amount used as the reference may be the smaller number.,hidden,Keep the 100% mark fixed when extending the line.
+57,The purchase depends on the area after both dimensions are converted.,hidden,Track how the chosen dimensions affect later quantities.
+58,One comparison lacks a whole and the other lacks a percentage.,hidden,Check which quantity the student identifies as the reference.
+59,An amount found in one calculation can be a part of another whole.,hidden,Identify the reference anew before comparing.
