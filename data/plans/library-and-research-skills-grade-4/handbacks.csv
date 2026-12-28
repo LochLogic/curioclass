@@ -125,12 +125,12 @@ from_day,to_day,what,where,minutes,error,note
 24,25,s04-X24,own,5,D,"Return clean draft with separate written cue. Clarify the spot and verify support. Repeat F or D, three supervised writing minutes before day 26 for bins s04-P25-6."
 25,26,s04-X25,Warm-up,3,F,Return reader cue privately. Retry the missed note. Release only screened advice.
 26,27,s04-X26,Set-up,2,B,"Open and correct the slip privately in two minutes. Repeat B or D, three separate supervised classroom writing minutes after day 27 Set-up before the sitting for s04-P27-1. Remove practice before assessment."
-27,28,s04-E1,repair,10,A,One folder and ten minutes shared. Repair first miss only.
-27,28,s04-E2,repair,0,C,One folder and ten minutes shared. Repair first miss only.
-27,28,s04-E3,repair,0,B,One folder and ten minutes shared. Repair first miss only.
-27,28,s04-E4,repair,0,D,One folder and ten minutes shared. Repair first miss only.
-27,28,s04-E5a,repair,0,C,One folder and ten minutes shared. Repair first miss only.
-27,28,s04-E5b,repair,0,C,One folder and ten minutes shared. Repair first miss only.
+27,28,s04-E1,repair,9,A,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
+27,28,s04-E2,repair,0,C,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
+27,28,s04-E3,repair,0,B,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
+27,28,s04-E4,repair,0,D,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
+27,28,s04-E5a,repair,0,C,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
+27,28,s04-E5b,repair,0,C,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
 28,29,s04-X28a,Set-up,0,A,Already returned by the classroom teacher before day 29. Two minutes at classroom writing time for the private cue. No check-day minutes.
 28,29,s04-X28b,Set-up,0,B,Already returned by the classroom teacher before day 29. Two minutes at classroom writing time for the private cue. No check-day minutes.
 28,29,s04-X28c,Set-up,0,C,Already returned by the classroom teacher before day 29. Two minutes at classroom writing time for the private cue. No check-day minutes.
