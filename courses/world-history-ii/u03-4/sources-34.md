@@ -13,7 +13,7 @@ Name ____________________
 
 **Food** · Maize from the Americas entered European diets. In the United States, familiarity with canned chili could obscure the dish's Mexican roots.
 
-**Collections** · Archaeologists use find locations to investigate exchange. Cultural anthropologists study ways of life. Museums and expositions select which objects visitors see. In Paris the Trocadéro displayed material from societies under colonial pressure.
+**Collections** · Find locations help archaeologists study trade. At Oyo-Ile, mapped pottery finds guided excavations. Cultural anthropologists study ways of life. A museum groups Asante brass weights by design. Museums and expositions select what visitors see. Paris’s Trocadéro exhibited African sculpture after colonial conquests.
 
 **Invented catalog** · A metal buckle was excavated near a market. A distant museum lists it under clothing. The register begins with its arrival.
 
