@@ -13,7 +13,7 @@ Name ____________________
 
 *Kordas and colleagues, Colonial Empires. Paraphrase only.*
 
-**India, 1857** · Indian soldiers in the company’s Bengal army faced poor pay and little chance of promotion. Rulers and ordinary people joined soldiers in revolt against company rule.
+**India, 1857** · Indian soldiers in the company’s Bengal army faced poor pay and little chance of promotion. Some rulers and ordinary people joined soldiers in revolt against company rule.
 
 *National Army Museum, Why did the Indian Rebellion happen? Paraphrase only.*
 
