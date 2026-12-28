@@ -33,9 +33,9 @@ Invented for practice. Use only your assigned record.
 
 <div style="break-before: page"></div>
 
-**15.** A museum dates the First Amendment to the signing in 1787.
+**15.** A printer in 1790 says the First Amendment is already in force. Can the printer rely on its ratification yet? Use the proposal and ratification years.
 
-**16.** A caption says the Bill of Rights freed everyone enslaved in 1791.
+**16.** A historian finds a 1792 notice advertising the sale of an enslaved person. Does the notice alone prove that the Bill of Rights had been rejected?
 
 **17.** A writer says an unlisted right must have vanished when ten amendments passed.
 

@@ -8,11 +8,11 @@ teacher_note: Back sheet one with evidence through 4a. Hold sheet two with 4b th
 ---
 # Evidence
 
-Cases invented for practice. Curio Class paraphrases. US originals public domain.
+◆ Invented for practice. Curio Class paraphrases. US originals public domain.
 
-**1** The Constitution only lists officials. The Bill of Rights was signed in 1787.
+**1 ◆** The Constitution only lists officials. The Bill of Rights was signed in 1787.
 
-**2** Origin • Public provision • Afterward
+**2** Origin • Provision • Afterward
 
 1. Constitution, 1787. State conventions ratified • Congress receives listed powers • Congress convened.
 
@@ -24,24 +24,28 @@ Cases invented for practice. Curio Class paraphrases. US originals public domain
 
 5. United Nations Charter, 1945. States ratified • Establish General Assembly • Delegates gathered.
 
-**3/5** Congress funds weather stations. Treasury staff collect taxes. The President directs lawful disaster operations. District court decides a challenge. Supreme Court reviews it.
+**3/5 ◆** Congress funds weather stations. Treasury staff collect taxes. The President directs lawful disaster operations. District court decides a challenge. Supreme Court reviews it.
 
-**4a** Public library funding bill.
+**4a ◆** Public library funding bill.
 
 <hr style="break-after: page">
 
-**4b** Weather warning bill vetoed. S. Convention, 1787, I.7. Lawmaking rules for officials. After both chambers pass the same bill, it goes to the President. If returned with objections, each chamber must reconsider it; two thirds in each can enact it despite those objections.
+◆ Invented for practice.
+
+**4b ◆** Vetoed weather-warning bill (Senate origin).
+
+**S.** Convention, 1787, I.7. Lawmaking rules for officials. After both chambers pass identical text, the President may return it with objections. The originating chamber reconsiders first. If two thirds approve, the other chamber reconsiders. Two thirds there enact it.
 
 Speaker • majority leader • minority leader • whips • President • Cabinet heads • departments • agencies • armed services
 
 1 advise and administer / 2 command / 3 organize opposition / 4 canvass / 5 adjudicate / 6 organize business / 7 implement / 8 preside / 9 try impeachments / 10 serve under civilian command / 11 manage policy
 
-**6** State legislature funds roads. Governor deploys crews. State court hears challenge. State-authorized council regulates revenue. Staff collect fees.
+**6 ◆** State legislature funds roads. Governor deploys crews. State court hears challenge. State-authorized council regulates revenue. Staff collect fees.
 
-Britain. Parliament passes legislation. Commons backs ministers directing departments. English court resolves disputed wording. Act stands. English councils assign crews repairs.
+**◆** Britain. Parliament passes legislation. Commons backs ministers directing departments. English court resolves disputed wording. Act stands. English councils assign crews repairs.
 
-**7** Congress creates a secure tax and debt payment service using constitutionally unlisted technology.
+**7 ◆** Congress creates a secure tax and debt payment service using constitutionally unlisted technology.
 
-**8** Federal district court rejects constitutional challenge to navigation fee. Unsuccessful appellant petitions Supreme Court. Review granted. Briefs, argument. Majority rejects fee. Dissent defends fee.
+**8 ◆** Federal district court rejects constitutional challenge to navigation fee. Unsuccessful appellant petitions Supreme Court. Review granted. Briefs, argument. Majority rejects fee. Dissent defends fee.
 
 N. Chief Justice Burger, United States v. Nixon, 1974. Trial subpoena (court evidence demand) explained to parties. Curio Class paraphrase, public domain original. A general interest in keeping presidential conversations confidential cannot by itself defeat a demonstrated need for evidence in a criminal trial. The Court must weigh the claim against the constitutional work of the courts.
