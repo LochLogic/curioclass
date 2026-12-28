@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Private scoring grid
+# Island assessment feedback grid
 
 Number ______   Date ______
 

@@ -18,7 +18,7 @@ Send the family note on day 58. Start with the island outline and both winter tr
 
 ## The errors, in plain words
 
-For a fixed ceiling, follow one high starting count through the next year. For a misleading total, divide by area. For a causal leap, match a possible second cause. Meet again in Share or Partners before independent work. Return slips privately at the next opening through day 71. Give five supervised minutes before feedback for a missed slip. Model for everyone if more than a third miss. Otherwise give private cues.
+For a fixed ceiling, follow one high starting count through the next year. For a misleading total, divide by area. For a causal leap, match a possible second cause. Meet again in Share or Partners before independent work. On a short day meet in the first five minutes of On your own. Return slips privately at the next opening through day 71. Give five supervised minutes before feedback for a missed slip. Model for everyone if more than a third miss. Otherwise give private cues.
 
 ## Supplies for the section
 

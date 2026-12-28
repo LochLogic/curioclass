@@ -381,6 +381,7 @@ s03-P41-6,Compares 18 to both ones.,,,x,Ignores unlike units.
 s03-P41-7,25000 meters.,250*100,25000,C,Uses the conversion factor backward.
 s03-P41-8,Picks the shorter object automatically.,,,x,Ignores distance from the target.
 s03-P41-9,31 inches.,19+12,31,x,Adds the lengths instead of comparing them.
+s03-P41-10,"The tray, because 19 is more than 12.",,,x,Looks at the larger length instead of the smaller gap.
 s03-P42-1,5 lime and 14 water.,2+3|11+3,5|14,B,Adds three to each quantity.
 s03-P42-2,66 square units.,22*3,66,x,Uses the full parallelogram.
 s03-K42-3,2/3 of a clip.,F(2;3),2/3,C,Divides when counting smaller units.
@@ -398,6 +399,7 @@ s03-P43-5,39 feet give 3.25 inches.,39/12,3.25,C,Divides the foot count by twelv
 s03-P43-6,153 yards.,51*3,153,C,Multiplies instead of grouping.
 s03-P43-7,8 inches.,,,x,Retains the starting unit.
 s03-P43-8,Multiply 468 by twelve for feet.,468*12,5616,C,Applies the forward factor again.
+s03-P43-9,15 feet.,,,x,Retains the starting unit.
 s03-P44-1,4/3.,F(4;3),4/3,x,Reverses dividend and divisor.
 s03-P44-2,10 groups.,,,x,Stops after the first partial quotient.
 s03-P44-3,24 square units.,16*1.5,24,x,Uses the full parallelogram.
@@ -418,6 +420,7 @@ s03-P45-6,11/7 minutes per bead.,F(11;7),11/7,A,Gives beads per minute with reve
 s03-P45-7,5/19 centimeter per section.,F(5;19),5/19,A,Uses sections per centimeter.
 s03-P45-8,Changes only the plural ending.,,,x,Keeps the same reference.
 s03-P45-9,The pack fails because $26 exceeds $3.,,,K,Compares unlike amounts.
+s03-P45-10,7/25 centimeter per tile.,F(7;25),7/25,A,Uses tiles per centimeter.
 s03-P46-1,17:6.,,,x,Keeps the original order.
 s03-P46-2,130 square units.,26*5,130,x,Uses the full parallelogram.
 s03-K46-3,Pairs 3 with 16.,,,x,Matches different positions.
@@ -427,6 +430,7 @@ s03-P46-6,Both fit because both start with 26.,,,x,Ignores the second entry.
 s03-P46-7,68:5.,,,x,Changes one entry only.
 s03-P46-8,13/4 for the reverse order.,F(13;4),13/4,A,Keeps the old quotient when reversing the labels.
 s03-P46-9,5/2 seconds.,F(5;2),5/2,A,Uses the distance per second as time per meter.
+s03-P46-10,54:18.,57-3|21-3,54|18,B,Subtracts three from both entries.
 s03-P47-1,15:13.,13+2|11+2,15|13,B,Adds two to both entries.
 s03-P47-2,23.5 square units.,1.5+22,23.5,x,Adds lengths instead of multiplying.
 s03-K47-3,24 meters per second.,8*3,24,D,Keeps the divisor after accumulating distance.
@@ -437,6 +441,7 @@ s03-P47-7,7 meters.,77//11,7,x,Names the number of jumps as a length.
 s03-P47-8,9 kilometers per hour.,18//2,9,D,Reports the distance as a speed.
 s03-P47-9,Both are measured in meters alone.,,,E,Drops time from the speed label.
 s03-P47-10,Both changes keep the ratio.,,,B,Accepts equal addition as scaling.
+s03-P47-11,3 hours.,49//14,3,x,Drops the partial jump.
 s03-P48-1,44:24.,46-2|26-2,44|24,B,Subtracts two from each entry.
 s03-P48-2,48 square units.,32*1.5,48,x,Uses the full parallelogram.
 s03-K48-3,Buy five because $3 is less than $4.50.,,,x,Ignores the extra notebooks in a whole pack.

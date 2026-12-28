@@ -5,7 +5,7 @@ unit: 3.1
 version: draft
 credit: ours
 ---
-# Keep the endpoints fixed
+# Two steps, one strip
 
 Invented for practice. Trace a single step if clips are unavailable.
 

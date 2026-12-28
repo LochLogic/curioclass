@@ -83,7 +83,7 @@ from_day,to_day,what,where,minutes,error,note
 58,59,s05-X58,Warm-up,5,F,Return privately. Match shade.
 59,60,s05-X59,Warm-up,5,B,Return privately. Compare equal patches.
 60,61,s05-X60,Warm-up,5,A,Return privately. Trace the next branch.
-61,62,s05-X61,Warm-up,5,F,Return privately. Match shelter.
+61,62,s05-X61,Warm-up,5,F,Return privately. Trace each monthly start and the gap. Match shelter.
 62,63,s05-X62,Warm-up,5,A,Return privately. Move the space limit.
 63,64,s05-X63,Warm-up,5,C,Return privately. Count repeats.
 64,65,s05-X64,Warm-up,5,D,Return privately. Shade unsampled slopes. Retry counting and reach in Together.
@@ -91,10 +91,13 @@ from_day,to_day,what,where,minutes,error,note
 66,67,s05-X66,Warm-up,5,F,Return privately. Match depth.
 67,68,s05-X67,Warm-up,5,E,Return privately. Compare membership.
 68,69,s05-X68,Warm-up,5,E,Return privately. Check the feeding link.
-69,70,s05-X69,Warm-up,5,F,Return privately. Match food.
+69,70,s05-X69,Warm-up,5,F,Return privately. Match food. Retry purpose and species claims in Together.
 70,71,s05-X70,Warm-up,5,F,Return privately. Match terrain.
 71,72,s05-X71,Warm-up,5,F,Return privately. Match prey access. On the folded path check immediately on day 71.
 72,75,s05-X72,Groups,1,,Self-correct on day 72 before assessment. Reopen the private slip during the day 75 sort. Mark the boundary or causal limit that still needs practice. On the folded path use the day 71 caption.
 73,75,s05-E1 s05-E2,Groups,2,,Return in numbered folders. Mark the weakest component before the group contrast.
 74,75,s05-E3 s05-E4,Groups,2,,Return in numbered folders. Mark the weakest component before the group contrast.
 75,78,s05-X75a s05-X75b s05-X75c s05-X75d,Groups,1,,Self-check the assigned retry on day 75. Keep it away during both course checks. Return it privately with course feedback. Compare the marked step with the evidence needed for the day 78 revision.
+76,78,c2-E76a c2-E76b c2-E76c c2-E76d,Groups,2,,Open the study and trace a marked amount or arrow in the numbered folder.
+77,78,c2-E77a c2-E77b c2-E77c c2-E77d,Groups,2,,Read the private cue and locate the supporting observation or missing comparison.
+78,78,c2-X78 c2-P78-X1 c2-P78-X2 c2-P78-X3 c2-P78-X4 c2-P78-X5 c2-P78-X6,Exit ticket,8,,Return each slip privately with a cue. Each student writes one scored revision. While waiting they try another row on the back.
