@@ -656,7 +656,7 @@ s11-P107-2,Points back to lunch.,,,x,Find the activity in the office.
 s11-P108-1,I'm next.,,,x,Invite an answer before joining.
 s11-P108-2,I saved a place for Lux.,,,x,Take the arriving character's view.
 s11-P108-3,A cat did it.,,,x,Match the figure's action.
-s11-P108-4,Shows May sticking the star on.,,,x,Notice what hearing the news changes.
+s11-P108-4,May stuck the star on.,,,x,Show a plausible reaction to hearing the truth or a responsibility accepted by telling.
 s11-P108-5,Just the word sorry.,,,x,Identify a practical need.
 s11-P109-1,Shows the star vanishing.,,,x,Match the actual event.
 s11-P109-2,The shirt player’s.,,,x,Return the turn to the skipped player.
@@ -679,3 +679,7 @@ s11-P113-3,Points to the first speaker.,,,x,Identify the listener's turn.
 s11-P114-1,Points during the pause.,,,x,Wait until the speaker finishes.
 s11-P115-1,Interrupts the pause.,,,x,Let the maker finish.
 s11-P108-6,The counters are round.,,,x,Name a responsibility accepted by telling or a reaction to the news.
+s11-P108-7,It forgot to water. The soil is dry.,,,x,Show the missed watering and a reaction to hearing or a responsibility accepted by telling. Dry soil alone is insufficient.
+s11-P109-5,It went back clean.,,,x,Identify the paint mark and loss of a clean white apron or an equivalent effect.
+s11-P109-6,The book just closed.,,,x,Identify the detached page and the gap in the book or an equivalent effect.
+s11-P110-3,I started another picture. You can go when I'm done.,,,x,"Own starting another painting, restore the friend's turn and show the interruption accepted by admitting it. Accept action or symbols."
