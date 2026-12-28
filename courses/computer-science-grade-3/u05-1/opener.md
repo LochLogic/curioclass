@@ -11,7 +11,22 @@ Send the family note on day 28. Say “Invented for practice” for each fiction
 
 ## Set up fifteen pairs
 
-Give everyone a numbered copy, pencil, scrap markers and a paper board. Prepare covers, folds and raised edges before class. Keep aisles clear. Stay seated. The driver points and the navigator checks. Switch halfway. Offer pointing, home-language labels, large print, flat copies with covers or a private scribe. Allow a public pass. Alone, uncover a comparison after trying. At home take the other role and step away for checks.
+Give everyone a numbered copy, pencil, scrap markers and a paper board. Prepare covers, folds and raised edges before class. Keep aisles clear. Stay seated. The driver points and the navigator checks. Switch halfway. Offer pointing, home-language labels, large print, flat copies with covers or a private scribe. Allow a public pass. Keep comparisons at your desk. Show each only after everyone assigned it has tried. At home take the other role and step away for checks.
+
+## Teacher display strips
+
+Show the solo list only after the paired exchange. Read down the rows in worker order.
+
+- Ana. Update stock.
+- Ben. Look up the chart.
+- Maya. Read plans.
+- Luis. Compare weather and soil readings.
+
+After the solo attempt, check Ana against the soil result and Luis against the stock count.
+
+Day 30. Show C and D separately after attempts. C goes cash, stripe, phone. D shows a shopper sliding the card through the reader.
+
+Day 32. Keep each comparison separate until all assigned attempts on that panel are in. The builder reads the door plan on the tablet or follows a paper plan. Counting cash comes before sliding a card here. The shop still takes cash. The crew needs time to bring boats in. In the second case the caller can ask without touching the screen because the account reports spoken questions.
 
 ## Keep the evidence private
 
@@ -19,4 +34,4 @@ Display the whole bus match and then the ordered shop strip on their days throug
 
 Hear one full spoken form privately per sitting. Reserve three minutes for work, two for time and three for needs. Arrange additional supervised turns before feedback. Restore missed teaching first. Give the original time for makeup, including eight minutes for an unfinished slip. Return coded folders face down after everyone finishes.
 
-Use one minute of each opening for the return. For more than a third missing a link, show its first move at the next teaching opening. Use the marked panels for smaller groups. Keep the cash test even on a short day. Collect every paper and pencil.
+Use one shared folder minute per opening. On day 32 follow repair numbers after that minute. For more than a third missing a link, show its first move at the next teaching opening. Use the marked panels for smaller groups. Keep the cash test even on a short day. Collect every paper and pencil.

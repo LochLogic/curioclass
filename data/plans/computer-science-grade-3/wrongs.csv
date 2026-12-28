@@ -342,7 +342,7 @@ s05-P29-8,The phone account proves everyone stopped taking cash.,,,G,Use a count
 s05-P30-4,The test got longer.,,,x,Check both totals against the same ten tests.
 s05-P30-5,The map makes every road open.,,,x,Compare the turn and the barrier.
 s05-P30-6,Cash after the trial.,,,C,Read the dates.
-s05-P30-7,The bag gets full.,,,D,Follow the paying hand.
+s05-P30-7,The bag gets full.,,,D,Trace the reader arrow and show the card action.
 s05-P30-8,All shops stopped taking cash.,,,G,Check the store list.
 s05-P30-9,Everyone wants to speak.,,,x,Allow any reason for choosing another method.
 s05-P30-10,The map always knows.,,,x,Accept any matching help and limit from one pair.
@@ -352,3 +352,6 @@ s05-P32-9,The example proves it.,,,G,Limit the claim to the evidence.
 s05-P32-10,The tap replaced all cash.,,,G,Check the recent list.
 s05-P32-11,A computer.,,,B,Look for an action the worker can learn.
 s05-P29-9,Read the last stop.,,,A,Trace from the route name to its first stop.
+s05-P28-9,The driver uses a computer.,,,B,Connect a displayed stop to the rider’s destination.
+s05-P30-11,It will rain for sure.,,,E,Use the changed forecast and name what remains uncertain.
+s05-P32-12,The caller needs hands-free help because of the books.,,,E,"Redo the link using the account, not just the scene."

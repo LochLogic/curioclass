@@ -13,7 +13,11 @@ Check the strip. Earlier goes on the left.
 
 Counting frame, 1946. Raised dots, 1820s.
 
-Older __________ → Newer __________ Sketch one use. __________
+Older __________ → Newer __________
+
+Sketch one use.
+
+{sketch}
 
 ## Shop scenes invented for practice
 

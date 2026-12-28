@@ -9,7 +9,7 @@ rows: 30
 ---
 # Unit 5. Private record
 
-Use H for has it, N for nearly (partial) and Y for not yet (no usable evidence). Leave unassigned cells blank. Mark each worker match, use, backup, order, change and need separately. Follow the child's own sequence. Flag a carried error once. Star the earliest gap.
+Use H for has it, N for nearly (partial) and Y for not yet (no usable evidence). Leave unassigned cells blank. Mark each worker match, use, backup, order, change and need separately. Follow the child's own sequence. Flag a carried error once. Star the earliest check gap. Separately number needed repairs in work, time, purpose order. Include carried day 30 flags even with a secure check. For three use purpose first, work second and time third.
 
 A checks fit, B explanation, F backup. C checks order, D action, G an unsupported end. E checks purpose. Keep a note for each missing detail.
 
@@ -17,4 +17,4 @@ A checks fit, B explanation, F backup. C checks order, D action, G an unsupporte
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ___ | ___ | ___ | ___ | __ / __ | ___ | ___ | ___ | ___ | ___ | ___ | ___ | ___ |
 
-Allow ten minutes daily for thirty slips and ten closer looks at fifteen seconds each. Rotate thirds. On day 31 allow sixty minutes including grouping. On day 32 use the opening for one repair per child and two five-minute rounds for others. Include any unresolved purpose flag. Use secure check evidence after that repair. Allow a minute per fresh work panel, thirty seconds per timeline and fifteen per need. Include fifteen minutes for notes within the 68 minutes before final folder return. Record the support still needed for grade 4 on job skills, learning from examples and earlier limits.
+Allow ten minutes daily for thirty slips and ten closer looks at fifteen seconds each. Rotate thirds. On day 31 allow sixty minutes including grouping. On day 32 allow one shared folder minute, then the first numbered correction and two group rounds. Check a carried need and its account evidence separately. Use the last 90 seconds before covering for comparisons. Before fresh work give five supervised minutes per unfinished, unresolved or coached panel for a model, independent redo and recheck. Retain secure check evidence. Allow a minute per fresh work panel, thirty seconds per timeline and fifteen per need. Include fifteen minutes for notes within the 68 minutes before final folder return. For each remaining gap record the next action to model and retry and the support still needed for grade 4 on job skills, learning from examples and earlier limits.
