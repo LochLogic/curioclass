@@ -29,12 +29,3 @@ Were windy days colder here? Mark two headings.
 | 2.3 | calm | cold | clear |
 | 2.4 | calm | warm | cloudy |
 | 2.5 | windy | cold | cloudy |
-
-One circle stands for two days. Keep single marks until a partner appears.
-
-| Wind | Cold | Warm |
-|---|---|---|
-| Windy | ________ | ________ |
-| Calm | ________ | ________ |
-
-My prediction for the display ____________________

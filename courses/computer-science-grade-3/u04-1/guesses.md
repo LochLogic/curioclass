@@ -30,8 +30,12 @@ Trace a new miss. Card ___   Path ______________________
 
 ## Folded return check
 
-Tables □ □ □ □ □   Slips □ □ □ □ □
+Try your first marked row now. Save other marked rows for separate turns.
 
-Name ______   □ Bells   □ Cups
+| Test | What happens now | My change |
+|---|---|---|
+| Delivery | A □ B □ C □ D □ E □. Only C gets slips. | ___ |
+| Return | □ Star □ Ring □ Skip. Sign here ___. | ___ |
+| Choice | □ Star □ Ring. Empty slips come back to you. | ___ |
 
-Check who gets a slip. Remove names. Make room to pass. Test a folded return.
+Test your plan with a blank scrap. Can anyone spot it? ___

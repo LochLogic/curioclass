@@ -22,14 +22,8 @@ Start with windy. Match each circle to two days. Mark any difference. ______
 
 Switch. Choose the picture graph again. Trace the calm row. ______
 
-Take turns telling what happened in each group.
+Write what you found. Compare cold days in both groups.
+
+Windy ___ of ___    Calm ___ of ___    My finding __________________
 
 One thing outside this record ________________________
-
-## Fold back for tomorrow
-
-B. Put a pair of counters on each warm circle. Warm days ______
-
-C. Draw a loop around the two weeks. Put a later day outside.
-
-Check under the fold. Two warm circles cover four days. A later day has no record here.

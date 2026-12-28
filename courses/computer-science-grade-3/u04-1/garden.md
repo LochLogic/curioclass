@@ -13,7 +13,10 @@ Ash arrives at the bell. Beck comes two minutes later.
 
 Door vote ends after one minute. Who misses it? ______
 
-First in line ______   First turn reserved for Beck at minute three ______
+First in line ___
+
+The later arrival gets the first slot at minute three if present.
+Who takes it? ___ Show why. ____________________
 
 ## Invitation map
 
@@ -24,6 +27,15 @@ Move one counter per table. Mark each table reached.
 | Slips for A only | □ | □ | □ | □ | □ |
 | Slips for every seat | □ | □ | □ | □ | □ |
 
+## New routes to test alone
+
+Mark the tables missed.
+
+| Deliver to | A | B | C | D | E |
+|---|---|---|---|---|---|
+| B and D | □ | □ | □ | □ | □ |
+| A, B, C and E | □ | □ | □ | □ |
+
 ## Pretend ballot
 
 Which flowers shall we plant?
@@ -32,14 +44,20 @@ Which flowers shall we plant?
 
 □ Pass
 
-Try pointing in private. Try marking a scrap. Fold and mix the replies.
+Try each choice silently. Use a counter for each test.
+
+| Trial | Can I reply? | Can a watcher tell? | Retest |
+|---|---|---|---|
+| Bells | ___ | ___ | ___ |
+| Cups | ___ | ___ | ___ |
+| Pass | ___ | ___ | ___ |
 
 ## Spare ballot
 
 Name __________   □ Bells   □ Cups
 
-Remove the name line. Add a box to pass. ______
+Change this so anyone can reply privately or choose not to reply.
 
-Draw the private return route. ___________________________
+Draw how it comes back. ___________________________
 
 Try a folded blank. Can a watcher spot it? ______

@@ -9,21 +9,27 @@ credit: ours
 
 Invented for practice.
 
-Rebuild the log from the slips. Keep unverified cells open.
+## New field slips
+
+| Pot | Observation |
+|---|---|
+| H | Yellow leaf |
+| F | Growth of 5 inches |
+| E | Green leaf |
+| H | Growth of 2 inches |
+| E | Growth of 3 inches |
+
+Rebuild this log. Which slips do you still need?
 
 | Pot | Growth in inches | Leaf color | Slips still needed |
 |---|---|---|---|
-| A | ______ | ______ | ______ |
-| B | ______ | ______ | ______ |
-| C | ______ | ______ | ______ |
-| D | ______ | ______ | ______ |
+| E | ______ | ______ | ______ |
+| F | ______ | ______ | ______ |
+| G | ______ | ______ | ______ |
+| H | ______ | ______ | ______ |
 
-Hide one slip. Mark its cell with a counter. Put the slip back.
+## Tomorrow, use Bean log
 
-## Fold back for tomorrow
+Which missing observation would complete row C? ______
 
-A. C has no color slip. Draw the slip you would need. ______
-
-I. A grew 400 inches in the log. Match its growth slip to the heading. ______
-
-Lift the fold to check. C still needs a color observation. A's slip gives 4 inches.
+Check A's growth against its original field slip. ______

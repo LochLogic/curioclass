@@ -44,16 +44,16 @@ program packet,20,20 21,private folder,student,Fresh sitting and saved solo work
 repair cards,21,21,desk tray,pair,Practice only. Collect before retry.,no
 retry panels,21,21 22,private folder,student,Issue only the assigned new panel. Return privately.,no
 draft listings,16,16,private folder,pair,Print each saved draft before class. On paper use the joined build.,no
-bean log,22,22 23,private folder,student,Print Log and Evidence back to back.,no
-field slips,22,22 23,private folder,student,Print Log and Evidence back to back.,no
+bean log,22,22 23,private folder,student,Pair Log with Evidence. Use A to D together and retain Log for the separate day 23 checks.,no
+field slips,22,22 23,private folder,student,Print Evidence on the back of Log. Supply E to H observations for independent use. Teacher keeps both day 23 corrections separately.,no
 day 22 papers,22,22 23,private folder,student,Return artifact and exit together next opening. Include Stock.,no
-weather grid,23,23 24,private folder,student,Keep Display covered until comparison. Use print if offline view is unavailable.,no
-graph display,23,23 24,private folder,student,Keep Display covered until comparison. Use print if offline view is unavailable.,no
+weather grid,23,23 24,private folder,student,Give Weather first. Supply grid headings on the board after children commit. Draw the grid in notebooks. Show the whole four-day model only.,no
+graph display,23,23 24,private folder,student,Show the separate model graph during teaching. Issue reusable Display only after predictions. Use print if the offline view is unavailable. Keep repair answers with the teacher.,no
 day 23 papers,23,23 24,private folder,student,Return artifact and exit together next opening. Include Spots.,no
-garden ballots,24,24,private folder,student,Use Garden with folded scrap replies.,no
-return scraps,24,24,private folder,student,Use Garden with folded scrap replies.,no
+garden ballots,24,24,private folder,student,"Garden includes fresh routes, three silent tests and a spare ballot. Keep test replies separate.",no
+return scraps,24,24 25,desk,student,Prepare identical anonymous reply scraps on both days. Supply fresh blanks and pretend marked replies on day 25. Use flat slips in an opaque pocket if needed.,no
 day 24 papers,24,24 25,private folder,student,Return artifact and exit together next opening. Keep pretend votes separate.,no
 sorter panels,25,25,private folder,student,Print Sorter and Guesses back to back. Cover additions and labels separately.,no
-guess strips,25,25,private folder,student,Print Sorter and Guesses back to back. Cover additions and labels separately.,no
+guess strips,25,25,private folder,student,"Back Training set with Same test twice. Mark separate delivery, return and choice tasks. Provide private additions and label covers for both early groups.",no
 day 25 papers,25,25 26,private folder,student,Return artifact and exit together next opening. Close before the sitting.,no
-data kit,22,22 23 24 25,desk,student,"Pencil, paper board, counters, covers and private folder. Five table copies of the sorter for pointing on day 25.",no
+data kit,22,22 23 24 25,desk,student,"Pencil, paper board, counters, covers, private folder, notebook and opaque return pocket. Five table copies of the sorter. Without copies hand-draw separate covered additions and keys for early trials.",no
