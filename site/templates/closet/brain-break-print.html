@@ -1,19 +1,21 @@
 {% extends "base.html" %}
 {% from "macros.html" import crumbs %}
 {% block title %}Brain Breaks to cut out, {{ s.label | lower | replace('k-', 'K-') }} · Curio Class{% endblock %}
-{% block description %}Print and cut out {{ s.cards | length }} brain break cards for {{ s.label | lower | replace('k-', 'K-') }}, three to a page.{% endblock %}
+{% block description %}Print and cut out {{ s.cards | length }} brain break cards for {{ s.label | lower | replace('k-', 'K-') }}, three to a page. Print one kind or all of them.{% endblock %}
 {% block main %}
 <div class="wrap brk-print">
   <div class="no-print">
     {{ crumbs([('Supply Closet', '/closet/'), ('Brain Breaks', '/closet/brain-breaks/'), (s.label, '/closet/brain-breaks/#' ~ s.id), ('Print', None)]) }}
-    <div class="page-head"><h1>{{ s.label }}: cards to cut out</h1><p>{{ s.cards | length }} cards on {{ kinds | length }} pages, one page for each kind. Cut on the dashed lines. This page shows the answers to the jokes, so open it away from the projector.</p></div>
-    <p><button class="btn primary" type="button" onclick="print()">Print</button>{% for b, name in bands.items() if b != s.b %} <a class="btn" href="/closet/brain-breaks/print/{{ b }}/">{{ name }}</a>{% endfor %}</p>
+    <div class="page-head"><h1>{{ s.label }}: cards to cut out</h1><p>{{ s.cards | length }} cards, three to a page. Print them all, or choose one kind. Cut on the dashed lines. This page shows the answers to the jokes, so open it away from the projector.</p></div>
+    <p class="brk-choose"><label id="brk-which" hidden>Cards <select><option value="">All kinds ({{ (s.cards | length / 3) | int }} pages)</option>{% for kind, name in kinds.items() %}<option value="{{ kind }}">{{ name }} ({{ (s.cards | selectattr('kind', 'equalto', kind) | list | length / 3) | int }} pages)</option>{% endfor %}</select></label>
+      <button class="btn primary" type="button" onclick="print()">Print</button>{% for b, name in bands.items() if b != s.b %} <a class="btn" href="/closet/brain-breaks/print/{{ b }}/">{{ name }}</a>{% endfor %}</p>
   </div>
   {% for kind, name in kinds.items() %}
-  <section class="brk-sheet {{ kind }}">
-    <p class="brk-top"><b>{{ s.label }}: {{ name }}</b> <span>Everyone stays in. Anyone may pass.</span></p>
+  {% for sheet in s.cards | selectattr('kind', 'equalto', kind) | batch(3) %}
+  <section class="brk-sheet {{ kind }}" data-kind="{{ kind }}">
+    <p class="brk-top"><b>{{ s.label }}: {{ name }}, page {{ loop.index }} of {{ loop.length }}</b> <span>Everyone stays in. Anyone may pass.</span></p>
     <div class="brk-cards">
-      {% for c in s.cards if c.kind == kind %}
+      {% for c in sheet %}
       <article class="brk-cut">
         <header><h2>{{ c.title }}</h2><p><b>{{ c.time }}</b> · {{ c.noise | capitalize }}{{ ' noise' if c.noise == 'medium' }} · {{ c.space | capitalize }}{% if c.goes != 'many' %} · {{ c.goes }} uses{% endif %}</p></header>
         <div class="brk-two{{ '' if c.use else ' one' }}">
@@ -30,5 +32,19 @@
     <p class="brk-credit">Brain Breaks · Curio Class, curioclass.org/closet/brain-breaks/ · free under CC BY 4.0</p>
   </section>
   {% endfor %}
+  {% endfor %}
 </div>
+{% endblock %}
+{% block scripts %}
+<script>
+/* print one kind: the other pages are hidden on screen and on paper. #jokes in the address starts on that kind */
+(function () {
+  var box = document.getElementById('brk-which'), pick = box.querySelector('select');
+  function show() { document.querySelectorAll('.brk-sheet').forEach(function (s) { s.hidden = !!pick.value && s.dataset.kind !== pick.value; }); }
+  box.hidden = false;
+  pick.addEventListener('change', show);
+  if ([].some.call(pick.options, function (o) { return o.value === location.hash.slice(1); })) pick.value = location.hash.slice(1);
+  show();
+})();
+</script>
 {% endblock %}

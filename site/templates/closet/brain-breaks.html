@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "macros.html" import crumbs %}
+{% set COLOR = {'jokes': 'ela', 'twisters': 'lang', 'call': 'arts', 'leader': 'math', 'stretch': 'science'} %}
 {% block title %}{{ label }}: 30 seconds to 4 minutes, K to 12 · Curio Class{% endblock %}
 {% block description %}{{ what }} Free to read on screen or print and cut out.{% endblock %}
 {% block main %}
@@ -19,16 +20,21 @@
   </form>
   {% for s in sections %}
   <section class="group bb-group" id="{{ s.id }}">
-    <div class="group-head"><h2>{{ s.label }}</h2><a href="/closet/brain-breaks/print/{{ s.b }}/">Print all {{ s.cards | length }} to cut out</a></div>
-    <div class="module-grid">
-      {% for c in s.cards %}
+    <div class="group-head"><h2>{{ s.label }}</h2><a href="/closet/brain-breaks/print/{{ s.b }}/">Print {{ s.label | lower | replace('k-', 'K-') }} cards to cut out</a></div>
+    {% for kind, name in kinds.items() %}{% set box = s.cards | selectattr('kind', 'equalto', kind) | list %}
+    <details class="brk-kind bb-group" style="--band: var(--{{ COLOR[kind] }})">
+      <summary><h3>{{ name }}</h3> <span>{{ box | length }} cards</span></summary>
+      <div class="module-grid">
+      {% for c in box %}
       <article class="module-card bb-card" data-band="{{ c.band }}" data-kind="{{ c.kind }}" data-length="{{ c.length }}" data-noise="{{ c.noise }}">
-        <h3><a href="{{ c.url }}">{{ c.title }}</a></h3>
-        <p class="desc bb-meta"><span class="tag">{{ kinds[c.kind] }}</span> {{ c.time }} · {{ c.noise | capitalize }}{{ ' noise' if c.noise == 'medium' }} · {{ c.space | capitalize }}</p>
+        <h4><a href="{{ c.url }}">{{ c.title }}</a></h4>
+        <p class="desc bb-meta"><b>{{ c.time }}</b> · {{ c.noise | capitalize }}{{ ' noise' if c.noise == 'medium' }} · {{ c.space | capitalize }}</p>
         <p class="desc">{{ c.idea }}</p>
       </article>
       {% endfor %}
-    </div>
+      </div>
+    </details>
+    {% endfor %}
   </section>
   {% endfor %}
 </div>
