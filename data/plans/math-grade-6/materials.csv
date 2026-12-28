@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 Paper folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 18,folder,student,Use folded scrap. Put away during assessment.,no
-Blunt scissors,1,1 2 3 6 7 12 13 63,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
+Blunt scissors,1,1 2 3 6 7 12 13 63 74,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
 Folded paper corner,4,4 5 6 9 10 12 13 15 16 17 18,folder,student,Use as a straightedge or angle guide.,no
 Folding kit,11,11 12 13,tray,pair,15 sets and one model. Trace on paper instead. Put supplied patterns away before day 13.,no
 Paper triangle model,6,6,supply bin,room,Teacher model with three unequal sides. Reuse as a tracing guide.,no
@@ -45,7 +45,7 @@ Short key,18,18,teacher file,room,Show only after collecting all originals.,no
 Ratio folder,19,19 20 21 22 23 24 25 26 27 29 30 31 32 33 34 35 36 39,folder,student,One numbered folder per student. Set papers face down before class.,no
 Pencil and scrap paper,19,19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39,desk,student,One set each. Hold up paper for boards. Tear counters or draw marks.,no
 Straightedge,24,24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39,desk,student,Use a folded paper edge and repeated pencil marks.,no
-Ratio record,19,19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39,teacher file,room,Keep private. Send the family note on day 19.,no
+Ratio record,19,19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 80,teacher file,room,Keep private. Send the family note on day 19.,no
 Ratio family note,19,19,home,student,One bilingual copy each.,no
 Practice sheet 19,19,19 20,folder,student,One copy each. Use the back for drawings. Keep for review.,no
 Exit slip 19,19,19 20,folder,student,Half sheet. Collect privately and keep apart from practice.,no
@@ -93,7 +93,7 @@ Short key 29,29,29,teacher file,room,Show only after all originals are in.,no
 Short key 39,39,39,teacher file,room,Show only after all originals are in.,no
 Folded information cards,34,34,desk,pair,15 pairs of panels on the practice copies. Fold before distribution.,no
 Pencil and scrap,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59,folder,student,"One notebook, pencil, blank paper and numbered folder each. Hold up paper for boards.",no
-Rate record,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59,teacher file,room,Keep private. Include a feedback space per student.,no
+Rate record,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 80,teacher file,room,Keep private. Include a feedback space per student.,no
 Family note 3,40,40,folder,student,Send one bilingual copy each.,no
 Length kit,41,41 42,tray,pair,"15 sets. Ruler with inches and centimeters, book, pencil, paper edge for string, three closed clips or traced steps. Use printed outlines if needed.",no
 Track sheet,42,42 43,folder,student,One each with matching torn steps and scale check. Collect with the slip.,no
@@ -146,8 +146,8 @@ Exit slip 72,72,72 73,private folder,student,Half slip. Return privately.,no
 Exit slip 73,73,73 74,private folder,student,Half slip. Return privately.,no
 Exit slip 74,74,74 75,private folder,student,Half slip. Return privately.,no
 Exit slip 75,75,75 76,private folder,student,Half slip. Return privately.,no
-Exit slip 76,76,76 77 78 79,private folder,student,"Two separate half slips, share first.",no
-Exit slip 79,79,79 80,private folder,student,Half slip. Return privately.,no
+Exit slip 76,76,76 77 78 79,private folder,student,Half-sheet master for the portion count and plot width. Keep with the separate share record.,no
+Exit slip 79,79,79 80,private folder,student,Half-sheet master with two boxes. Return privately.,no
 Sorting cards and retrieval boxes,60,60,private folder,student,Keep unmarked.,no
 Matching strips,63,63 64,private folder,student,Save both eighths strips.,no
 Endpoint line,65,65,teacher file,room,Display for notebook copies. Remove before exit.,no
@@ -156,8 +156,42 @@ Panel tape,67,67,teacher file,room,Display for notebook copies. Label endpoints.
 Division check,71,71 72 73 74,private folder,student,Written comments before revision.,yes 73
 Tile grids,73,73,private folder,student,One sheet.,no
 Net and layers,74,74 75,private folder,student,Keep the retrieval panel unmarked.,no
-Panel and plot,76,76,private folder,student,Solo practice.,no
+Panel and plot,76,76,teacher file,room,Display both diagrams. Students copy labels and work on notebook paper.,no
 Carton plan,77,77 78 79 80,private folder,student,Retain once. Revise after written feedback.,yes 79
 Short division and volume paper,78,78 79 80,private folder,student,Preserve original beside revisions.,yes 79
 Division repair cues,79,79,private folder,student,Collect before retry.,no
+Division and volume record,71,71 72 73 74 77 78 79 80 81,teacher file,student,Keep private. Mark each component once after revision.,no
 Short key 71,71,71,teacher file,room,Display only after all independent papers are collected.,no
+Short key 78,78,78,teacher file,room,Display after collection only when all independent work is in.,no
+Share record,76,76 77 78 79,private folder,student,Half sheet with one box. Collect before giving Exit slip 76.,no
+Station sheet,80,80 81,private folder,student,Keep both sides with two sheets of numbered graph paper. Return with cues.,no
+Retry choices,81,81,private folder,student,Keep notebook responses separate from the exit.,no
+Exit slip 81,81,81 82,private folder,student,Return during mixed practice.,no
+Station and retry key,80,80 81,teacher file,room,Keep private through all sittings.,no
+Exit slip 82,82,82 83,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 83,83,83 84,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 84,84,84 85,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 85,85,85 86,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 86,86,86 87,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 87,87,87 88,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 88,88,88 89,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 89,89,89 90,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 90,90,90 91,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 91,91,91 92,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 92,92,92 93 95,private folder,student,Half sheet with blank back. Return privately.,no
+Decimal work supplies,82,82 83 84 85 86 87 88 89 90 91 92 93 94 95,private folder,student,"Pencil, notebook, blank paper and folder. Number all loose sheets.",no
+Decimal family note,82,82,private folder,student,Send home once.,no
+Place chart,82,82 84 89 92,private folder,student,One clean copy per student on each listed day. Collect after use.,no
+Exchange records,82,82 83,teacher file,room,Show one incomplete record at a time. Copy onto paper.,no
+Partial product records,84,84 85 87,teacher file,room,Display one row at a time.,no
+Two scaled grids,86,86,private folder,student,One sheet each. Use a ruler or card edge.,no
+Straight edge,86,86 93,private folder,student,Ruler or stiff card for drawing only.,no
+Division rectangles,88,88,private folder,student,Supply both first cuts.,no
+Covered division records,89,89 90 91 92,teacher file,room,Show one record at a time.,no
+Measurement plan,93,93 94 95 96,private folder,student,"Day 93 student page, both sides. Hold during day 94. Write feedback before revision.",yes 95
+Short algorithm paper,94,94 95 96,private folder,student,Day 94 student page. Preserve first steps beside revisions after feedback.,yes 95
+Algorithm record,93,93 94 95 96,teacher file,room,One comment record per student. Keep private.,no
+Short key 94,94,94,teacher file,room,Display after collection only.,no
+Four repair routes,95,95 96,private folder,student,Remove before the retry. Give only the matching contrast on day 96.,no
+Assigned retry,95,95 96,private folder,student,One half slip each from six separate masters. Sort separately.,no
+Raised blank grid,88,88 89 90 91 92,private folder,student,"As needed, including on exits. Leave numbers, place labels and steps off the grid.",no
