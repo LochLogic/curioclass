@@ -150,3 +150,80 @@ algebra-ii,s07,,term,difference of means,seeded from alg2-experiments-significan
 algebra-ii,s07,,term,re-randomization,seeded from alg2-experiments-significance words (stage 4 fix 2026-11-24),planned,yes
 algebra-ii,s07,,term,significant,seeded from alg2-experiments-significance words (stage 4 fix 2026-11-24),planned,yes
 algebra-ii,s07,,term,report,seeded from alg2-experiments-significance words (stage 4 fix 2026-11-24),planned,yes
+algebra-ii,u01-2,,term,function notation,review of algebra-i u04-1 [function notation]. planned only. Read the index inside parentheses on days 6 to 10.,planned,no
+algebra-ii,u01-2,,term,exponential function,review of algebra-i u05-3 [exponential function]. planned only. Reconstruct consecutive outputs in each opening.,planned,no
+algebra-ii,u01-2,,term,domain,review of algebra-i u04-1 [domain]. planned only. Review the start and the counts a stack allows.,planned,no
+algebra-ii,u01-2,,term,discrete,review of algebra-i u04-4 [discrete]. planned only. Plot separate dots on day 6 and restrict stacks to whole counts on day 10.,planned,no
+algebra-ii,u01-2,,term,growth factor,review of algebra-i u05-1 [growth factor]. planned only. Recover a multiplier for each jump.,planned,no
+algebra-ii,u01-2,,term,exponential decay,review of algebra-i u05-1 [exponential decay]. planned only. Review repeated halving on day 8.,planned,no
+algebra-ii,u01-2,,term,ordered pair,review of math-grade-5 u10-4 [ordered pair]. Read across first and up second on day 6.,planned,no
+algebra-ii,u01-2,,term,coordinate plane,review of math-grade-5 u10-1 [coordinate plane]. Review a flat surface with axes for locating points.,planned,no
+algebra-ii,u01-2,,term,difference,review of math-grade-5 u07-1 [difference]. Subtract to compare outputs on day 6.,planned,no
+algebra-ii,u01-2,,term,ratio,review of math-grade-6 u02-1 [ratio]. planned only. Compare successive positive terms in order.,planned,no
+algebra-ii,u01-2,,term,integer,review of algebra-i u02-1 [integer]. planned only. Test positions against the first index.,planned,no
+algebra-ii,u01-2,,term,input,review of algebra-i u02-1 [input]. planned only. Label the position in a table.,planned,no
+algebra-ii,u01-2,,term,output,review of algebra-i u02-1 [output]. planned only. Read the term beside a position.,planned,no
+algebra-ii,u01-2,,term,function,review of algebra-i u02-2 [function]. planned only. Trace each allowed index to one term.,planned,no
+algebra-ii,u01-2,,term,power,review of algebra-i u05-1 [power]. planned only. Rebuild a repeated product before writing the exponent.,planned,no
+algebra-ii,u01-2,,term,initial value,review of algebra-i u02-3 [initial value]. planned only. Distinguish a first output from its position.,planned,no
+algebra-ii,u01-2,,routine,Partner turns,review of math-grade-3 u08-3 [Partner turns]. Exchange the question and response roles on day 7.,planned,
+algebra-ii,u01-2,,routine,Supply a missing representation,review of algebra-i u05-1 [Supply a missing representation]. planned only. Reconstruct the graph from a rule on day 6.,planned,
+algebra-ii,u01-2,,routine,Check the gaps before the ratios,review of algebra-i u05-1 [Check the gaps before the ratios]. planned only. Draw one arrow for every integer interval on day 8.,planned,
+algebra-ii,u01-2,,routine,Recover one step and check forward,review of algebra-i u05-2 [Recover one step and check forward]. planned only. Rebuild a positive factor from equal jumps. Test a third value on day 8.,planned,
+algebra-ii,u01-2,,term,sequence,Section 1.1 returns on day 6. Match a function on integer positions to its dots.,planned,no
+algebra-ii,u01-2,,term,term,Section 1.1 returns on day 6. Separate the output from the position.,planned,no
+algebra-ii,u01-2,,term,recurrence,Section 1.1 returns on day 6. Connect the starting information and repeated operation.,planned,no
+algebra-ii,u01-2,,term,recursive,Section 1.1 returns on day 7. Use earlier outputs with one or more starting values.,planned,no
+algebra-ii,u01-2,,term,starting index,Count zero changes at the first position.,planned,no
+algebra-ii,u01-2,,term,explicit,Day 8. A direct formula uses the index without requiring earlier terms.,planned,yes
+algebra-ii,u01-2,,term,arithmetic sequence,Day 8. Each new term adds the same amount to the preceding term.,planned,yes
+algebra-ii,u01-2,,term,geometric sequence,Day 8. Each new term multiplies the preceding term by a fixed factor.,planned,yes
+algebra-ii,u01-2,,term,common difference,Day 8. The amount added at every step.,planned,yes
+algebra-ii,u01-2,,term,common ratio,Day 8. The factor used at every step.,planned,yes
+algebra-ii,u01-2,,notation,n minus the starting index,Day 8. Count jumps in both an additive term and an exponent.,planned,
+algebra-ii,u01-2,,model,"Recurrence, function table and discrete graph",Days 6 to 9. Align the three views from section 1.1. Withdraw supplied tables and plots on day 9.,planned,
+algebra-ii,u01-2,,model,Arrows between indexed terms,Day 8. Count separate intervals when the middle rows are missing.,planned,
+algebra-ii,u01-2,,model,Nested cup height table,Day 10. One full height and the exposed height of each additional cup.,planned,
+algebra-ii,u01-2,,routine,Ask for a missing change,"Day 7. Ask, give a reason and wait for a fact before defining the sequence.",planned,
+algebra-ii,u01-2,,routine,Choose a form by the question,Day 9. Sort questions separately from translating rules with fading support.,planned,
+algebra-ii,u01-2,,case,Six mismatched representation sets,Day 6. Repair a rule or shifted plot after the examples starting at 30 and 1.,planned,
+algebra-ii,u01-2,,case,E6 last cell and corrected dot,"Reserve 4, 12, 36, 100 and the point (3,108).",planned,
+algebra-ii,u01-2,,case,Bakery and half cards,Day 7. Invented for practice. Use 24 loaves and five more per day before the information exchange.,planned,
+algebra-ii,u01-2,,case,E7 garden club rows,Invented for practice. Keep week 1 with six rows oral until the request is written.,planned,
+algebra-ii,u01-2,,case,Reindexed addition and repeated halving,Day 8. Start at 10 and add 4. Halve from 80.,planned,
+algebra-ii,u01-2,,case,Two pairs several steps apart,Day 8. Practice 17 to 37 over four steps and 12 to 96 over three.,planned,
+algebra-ii,u01-2,,case,E8 two labels for one geometric sequence,Reserve 9 and 81 at indices 1 and 3.,planned,
+algebra-ii,u01-2,,case,Eight translation cards and six questions,Day 9. Compare a target output of 112 with a successor to 2048.,planned,
+algebra-ii,u01-2,,case,E9 distant twentieth term,Reserve 150 decreasing by six from position 1.,planned,
+algebra-ii,u01-2,,case,Nested cups and stack stories,"Day 10. Invented for practice. Use 3, 5 and 7 cm and check the twelfth height.",planned,
+algebra-ii,u01-2,,case,E10 stack of trays,Invented for practice. Reserve 13 cm with 4 cm added and the input 4.5.,planned,
+algebra-ii,u01-2,,case,Assessment construction from graphs and pairs,"Item 4. Reserve both three-dot graphs, the gapped 13 and 31 table and the 10 and 40 pair.",planned,
+algebra-ii,u01-3,,term,sum,review of math-grade-5 u07-1 [sum]. Use addition again to collect contributions on day 11.,planned,no
+algebra-ii,u01-3,,term,model,review of math-grade-5 u01-4 [model]. Use a drawing or expression that stands for the real thing on days 11 and 12.,planned,no
+algebra-ii,u01-3,,term,estimate,review of math-grade-5 u10-1 [estimate]. Round the factors first before checking by multiplication.,planned,no
+algebra-ii,u01-3,,term,function notation,review of algebra-i u04-1 [function notation]. planned only. Label input and output on days 11 and 12.,planned,no
+algebra-ii,u01-3,,term,exponential function,review of algebra-i u05-3 [exponential function]. planned only. Reconstruct a growth or decay factor from adjacent outputs.,planned,no
+algebra-ii,u01-3,,term,assumption,review of geometry u01-3 [assumption]. planned only. Distinguish a tentative condition from a count on day 12.,planned,no
+algebra-ii,u01-3,,term,observation,review of algebra-i u01-1 [observation]. planned only. Compare a newly supplied count to the earlier forecast.,planned,no
+algebra-ii,u01-3,,term,quadratic,review of algebra-i u06-1 [quadratic]. planned only. Day 14 readiness only. Recognize the second power.,planned,no
+algebra-ii,u01-3,,term,horizontal intercept,review of algebra-i u04-2 [horizontal intercept]. planned only. Day 14 readiness only. Locate zeros on the sketch.,planned,no
+algebra-ii,u01-3,,term,parabola,review of algebra-i u06-2 [parabola]. planned only. Day 14 readiness only. Sketch the curve.,planned,no
+algebra-ii,u01-3,,term,zero product property,review of algebra-i u07-2 [zero product property]. planned only. Day 14 readiness only. Recover both roots.,planned,no
+algebra-ii,u01-3,,term,constraint,review of algebra-i u02-1 [constraint]. planned only. Day 14 readiness only. Interpret the panel bounds.,planned,no
+algebra-ii,u01-3,,routine,Private correction and fresh retry,review of algebra-i u01-5 [Private correction and fresh retry]. planned only. Day 14. Assign one priority in four simultaneous groups before the independent attempt.,planned,
+algebra-ii,u01-3,,term,running total,Day 11. The sum of all contributions through a given step.,planned,yes
+algebra-ii,u01-3,,term,contribution,Day 11. The amount added during just one step.,planned,yes
+algebra-ii,u01-3,,model,Bracket over adjacent paper lengths,Day 11. Tie the full length to the running total. Withdraw before the ticket.,planned,
+algebra-ii,u01-3,,model,One column for each new amount and one for its running total,Day 11. Each row adds its contribution once.,planned,
+algebra-ii,u01-3,,model,First-time readers by round,Day 12. Count distinct people only when first reached.,planned,
+algebra-ii,u01-3,,routine,Write the prediction before receiving the count,Days 12 and 13. Keep the original visible while revising the assumption.,planned,
+algebra-ii,u01-3,,text,Sample claim about certain doubling,Day 12. Original fictional statement for critique. Compare 54 with 50 only after the estimate.,planned,
+algebra-ii,u01-3,,case,Paper decoration and weekly pennants,Day 11. Invented for practice. Use lengths growing by four and compare two pennant patterns.,planned,
+algebra-ii,u01-3,,case,E11 festival art prints,Invented for practice. Reserve 296 and the three later contributions totaling 259.,planned,
+algebra-ii,u01-3,,case,Festival notice and rehearsal message,Day 12. Invented for practice. Hold back 159 and 137 until after the respective forecasts.,planned,
+algebra-ii,u01-3,,case,E12 club membership bound,Invented for practice. Reserve 613 members and 53 first readers. Round 3 exceeds the remaining audience.,planned,
+algebra-ii,u01-3,,case,Assessment two seeds,Item 1. Reserve 4 and 7 at indices 0 and 1 and the uniqueness explanation.,planned,
+algebra-ii,u01-3,,case,Assessment translations and tray design,"Item 2. Reserve 19 decreasing by four, 28 halving and the invented seven-place design.",planned,
+algebra-ii,u01-3,,case,Assessment new tiles and sealed observation,Item 3. Invented for practice. Keep the observation of 60 and change of 24 off part one.,planned,
+algebra-ii,u01-3,,case,Four sequence retry routes,"Day 14. Frame numbers, spaced outputs, starts and two seeds, rehearsal totals and competing continuations.",planned,
+algebra-ii,u01-3,,case,Unit 2 readiness on day 14,"Reserve both quadratics, the square panel, equality chain and exponential parameters for the last ten minutes.",planned,
