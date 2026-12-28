@@ -80,7 +80,7 @@ from_day,to_day,what,where,minutes,error,note
 73,74,s04-X73,Warm-up,4,,Recover the missing factor during area review.
 74,75,s04-X74,On your own,5,,Return at opening. Use the solo group for targeted repair.
 75,76,s04-X75,On your own,5,,Return at opening. Use the solo group for targeted repair.
-76,79,s04-X76a s04-X76,Groups,5,,Return both slips at opening. Repair the main need and revise labels independently.
+76,79,s04-X76a s04-X76,Groups,5,,Return the share record and comparison slip together at opening. Repair the main need and revise labels independently.
 77,79,s04-P1a s04-P1b s04-P1c s04-P1d s04-P2a s04-P2b s04-P2c s04-P2d,Share,3,,Written plan feedback before revision.
 78,79,s04-S1 s04-S2a s04-S2b s04-S2c s04-S3 s04-S4a1 s04-S4a2 s04-S4a3 s04-S4b,Share,2,,Return written cues before revision.
 79,80,s04-X79,Warm-up,1,,File privately. Send remaining needs to day 81.

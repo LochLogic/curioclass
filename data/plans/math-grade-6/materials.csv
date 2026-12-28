@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 Paper folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 18,folder,student,Use folded scrap. Put away during assessment.,no
-Blunt scissors,1,1 2 3 6 7 12 13 63,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
+Blunt scissors,1,1 2 3 6 7 12 13 63 74,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
 Folded paper corner,4,4 5 6 9 10 12 13 15 16 17 18,folder,student,Use as a straightedge or angle guide.,no
 Folding kit,11,11 12 13,tray,pair,15 sets and one model. Trace on paper instead. Put supplied patterns away before day 13.,no
 Paper triangle model,6,6,supply bin,room,Teacher model with three unequal sides. Reuse as a tracing guide.,no
@@ -146,7 +146,7 @@ Exit slip 72,72,72 73,private folder,student,Half slip. Return privately.,no
 Exit slip 73,73,73 74,private folder,student,Half slip. Return privately.,no
 Exit slip 74,74,74 75,private folder,student,Half slip. Return privately.,no
 Exit slip 75,75,75 76,private folder,student,Half slip. Return privately.,no
-Exit slip 76,76,76 77 78 79,private folder,student,"Two separate half slips, share first.",no
+Exit slip 76,76,76 77 78 79,private folder,student,One half slip for the portion count and plot width. Keep with the separate share record.,no
 Exit slip 79,79,79 80,private folder,student,Half slip. Return privately.,no
 Sorting cards and retrieval boxes,60,60,private folder,student,Keep unmarked.,no
 Matching strips,63,63 64,private folder,student,Save both eighths strips.,no
@@ -156,8 +156,11 @@ Panel tape,67,67,teacher file,room,Display for notebook copies. Label endpoints.
 Division check,71,71 72 73 74,private folder,student,Written comments before revision.,yes 73
 Tile grids,73,73,private folder,student,One sheet.,no
 Net and layers,74,74 75,private folder,student,Keep the retrieval panel unmarked.,no
-Panel and plot,76,76,private folder,student,Solo practice.,no
+Panel and plot,76,76,teacher file,room,Display both diagrams. Students copy labels and work on notebook paper.,no
 Carton plan,77,77 78 79 80,private folder,student,Retain once. Revise after written feedback.,yes 79
 Short division and volume paper,78,78 79 80,private folder,student,Preserve original beside revisions.,yes 79
 Division repair cues,79,79,private folder,student,Collect before retry.,no
+Division and volume record,71,71 72 73 74 77 78 79,teacher file,student,Keep private. Mark each component once after revision.,no
 Short key 71,71,71,teacher file,room,Display only after all independent papers are collected.,no
+Short key 78,78,78,teacher file,room,Display after collection only when all independent work is in.,no
+Share record,76,76 77 78 79,private folder,student,Use the Exit box on side 2 of day 76. Collect before giving the half slip.,no

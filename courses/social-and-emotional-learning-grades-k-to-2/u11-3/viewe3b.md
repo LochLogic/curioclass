@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 11.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Keep covered until called. Read aloud. The rabbit puppet accidentally folds a friend's paper kite. What does the rabbit do to put this right?
+teacher_note: Keep covered until called. Read aloud. The rabbit puppet accidentally folds a friend's paper kite. Show the rabbit puppet's two repair steps.
 ---
 # Story E3b
 
