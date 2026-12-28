@@ -21,7 +21,7 @@ Name ____________________
 
 *Naoroji on British rule. Paraphrase only.*
 
-**Qing China** · After the Opium Wars, treaties forced market access. Some foreign defendants came under foreign courts. Within China, population growth put pressure on land. The Taiping movement challenged Qing authority and proposed land reform. Self-strengthening reformers pursued technical and military knowledge.
+**Qing China** · After the Opium Wars, treaties forced market access. Some foreign defendants came under foreign courts. Population growth strained farmland. During the Taiping conflict (1850 to 1864), rebels challenged Qing rule and proposed land reform. In the 1860s, self-strengthening reformers began seeking technical and military knowledge.
 
 **Japan** · The settlement after war with Qing China brought Taiwan under Japanese rule in 1895. Japan annexed Korea in 1910.
 
@@ -33,6 +33,11 @@ India | ____ | ____ | ____
 China | ____ | ____ | ____
 Japan | ____ | ____ | ____
 
-Timeline · 1850s ______  1860s ______  1895 ______  1910 ______
+**Timeline** · Use short labels and draw lines across dates.
+
+1850 | 1857 | 1860s | 1895 | 1910
+---|---|---|---|---
+________ | ________ | ____________ | ________ | ________
+________ | ________ | ____________ | ________ | ________
 
 (a) Which pressure in the Qing account might lead a reformer to seek technical knowledge? (b) Explain what that knowledge could help the government do. ______________________
