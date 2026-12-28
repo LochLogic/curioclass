@@ -1,0 +1,42 @@
+STATUS: PASS  
+Line: days computer-science-grade-3 22-25
+
+I read d022.md through d025.md in order, including each teacher page, student page, home version, shortened schedule, referenced practice items, exit, materials and hand-offs. All four run the explicit engine with a substantive retrieval, a checked board response, independent work, targeted repairs and an individual exit. The day 23 alternate-path teaching gap originates in the section plan and is counted there once. These pages have no additional independent FIRM findings. Day 23 still needs the corresponding section correction before the combined package advances.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d022.md:38 | SOFT | engine | “Keep the label and swap the value” immediately precedes the question asking which part stays the same. A teacher reading the direction aloud could supply that retrieval answer. The separate number-and-word sort still provides genuine retrieval. | Direct the teacher to replace 5 with 7 silently, ask `s04-P22-1`, and name the unchanged label only after children point. |
+| d022.md:90 | SOFT | timing | The ordinary short version specifies solo batches of five, five and two minutes. The retry group gets its original five-minute repair and five minutes for F and G, leaving only two for E and H. The reduction is less explicit than the adjacent one-screen version. | Specify that the retry group enters the four supported E and H cells in the last two minutes and omits the hide-and-restore extension. |
+| d023.md:43–45 | SOFT | engine | The checked response asks for the number of pictures representing two days immediately after the teacher supplies the two-day key. This is a very narrow test of applying the scale. Children still have to select the attributes and construct a new graph independently. | After supplying the scale, show four matching practice records and ask for the numeral representing their picture count. Change the second clause, key and wrong example of `s04-P23-2` together if adopted. |
+| d023.md:77–81 | SOFT | handoff | The section plan explicitly requires the third private builder to predict before leaving at minute 17. The day says only to predict before comparison. A teacher following the day alone could leave that prediction until the child returns at minute 22, when Display is revealed. | Add “The third builder records all four predictions before leaving at minute 17. Check that mark before uncovering Display.” |
+| d024.md:58–60,131–144 | SOFT | other | The student page places assigned weather checks after Partners, although the teacher uses them at the beginnings of solo intervals one and two. The mechanical check also notes this order. | Place `s04-P24-9` immediately before `s04-P24-5` and `s04-P24-10` immediately before `s04-P24-6`, each labeled “If assigned.” Renumber the printed sequence while retaining item IDs. |
+| d025.md:44–46 | SOFT | content | The page invites a child's question and then has the teacher write the common questions. The class's contribution to forming both questions is less explicit than the `days.csv:26` requirement that the class write its feature questions. | During the existing first minute, ask children to propose a visible feature question and test it. Elicit the leg and body-part wording from the class before recording the common pair for the reproducible run. |
+
+**Counts:** 0 FIRM, 6 SOFT.
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 22 | 0 | 2 |
+| 23 | 0 | 2 |
+| 24 | 0 | 1 |
+| 25 | 0 | 1 |
+
+**Data fixes for the lead:** none required. If strengthening the scale check, revise `items.csv` row `s04-P23-2` to ask how many circles four matching days make, key two circles, and revise its `wrongs.csv` example to four circles. Increment the item and day versions. Preserve the heading-selection requirement.
+
+**For the layer above:** The section report records the missing graph-limit demonstration on alternate schedules. Apply that single correction to d023.md:45,79,90,98. No further change to the unit plan or course data is needed.
+
+**Checked / not checked:**
+
+- **Day 22, `s04-X22`.** d022.md:42–50 teaches checking a source, matching entry type, requesting verification and withholding unavailable evidence. Lines 54–56 give fresh solo reconstruction. Checked Bean log, Evidence, Stock, the board directions and home script for answers. Stock supplies the tray restrictions without marking the six decisions. The key correctly preserves P and R's finish, queries both Q entries and withholds R's count.
+- **Day 23, `s04-X23`.** d023.md:43–49 teaches attributes, scale and the limit of a recorded period. Lines 55–65 teach constructing both rows and comparing counts. The alternate-path omission is recorded in the section report. Checked Weather, Display, Garden spots, returned bean materials, student directions and home script. The garden grid remains blank. Two dry pictures for open and one dry and one damp for shaded support the keyed comparison. The weather finding does not answer the garden question.
+- **Day 24, `s04-X24`.** d024.md:44–52 teaches the choice, audience, tool, reply methods and private pass. Lines 58–60 teach detecting omissions and repairing a ballot. Checked Garden vote, the spare ballot, returned weather materials and family note. None supplies the calendar choices or the first-finished-table omission. The faulty name line is deliberately repaired, and the page prohibits collecting names.
+- **Day 25, `s04-X25`.** d025.md:44–52 teaches the training-label rule and initial test. Lines 58–64 teach how additional examples change predictions and why a gain still leaves a miss. Checked Training set, Same test twice, the separately covered label strip, the home script and the note stem. The tile totals are given evidence. The student must connect their change to the added examples. The key permits both counts or the gain and does not require identifying an unknowable individual tile.
+- **Engine and minutes.** Full-day totals are 4 + 3 + 7 + 16 + 4 + 6 = 40, 3 + 10 + 11 + 6 + 6 + 4 = 40, 4 + 3 + 7 + 15 + 4 + 7 = 40 and 5 + 3 + 7 + 15 + 4 + 6 = 40. Ordinary short totals are 30 each. Home totals are 36, 33, 31 and 33 minutes. Thirty board marks at three seconds each take 90 seconds. The retrieval scans and Together checks provide that time. Fifteen pairs can complete five two-minute waves on three devices. The private build schedule totals 6 + 6 + 4 + 3 + 4 + 4 + 3 separate turns = 30.
+- **Hand-offs.** Checked the day 21 return, A/I on day 23, B/C on day 24, D/E/J on day 25, and F through the day 26 return and day 27 repair. Additional ballot repairs, persistent flags and unlettered gaps have separate slots in Record and `handbacks.csv`. The receiving day 26 and 27 pages do not yet exist in this checkout, so their execution remains unverified.
+- **Reading and marking.** Used `lesson.words()` with expanded item stems and the relevant sheets. The 350-word independent reading limit relies on the explicit read-aloud directions for the longer combined packets. The kit 21 teacher counts are 945, 960, 941 and 954 words against its 960-word ceiling. Ordinary marking is 30 × 15 seconds + 10 × 15 seconds = 600 seconds. Delayed builds have separate marking allowances.
+- **Safety and sources.** Checked device handling, invented examples, anonymous returns, private passes, drawing-only sorting and day 24's disclosure wording against `docs/courses/health/APPROACH.md:80–83`. Verified the archived sequence and resource terms linked in the section report. No factual finding rests on memory.
+- **Mechanical checks.** Both verbose day-shape reports found zero failures. The filtered lesson check could not finish because the sandbox had no usable temporary directory. Direct nonprinting checks of all four days and 15 pieces returned no FAIL lines. `frame.py check computer-science-grade-3` returned zero failures. Printed fit and classroom timings remain untested.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs).
+
+<!-- read-hashes {"day:computer-science-grade-3:22": {"courses/computer-science-grade-3/u04-1/d022.md": "ab89d3a39e6f9f1f"}, "day:computer-science-grade-3:23": {"courses/computer-science-grade-3/u04-1/d023.md": "ff4e5e0ffd1b09aa"}, "day:computer-science-grade-3:24": {"courses/computer-science-grade-3/u04-1/d024.md": "c8a8a721d43a8384"}, "day:computer-science-grade-3:25": {"courses/computer-science-grade-3/u04-1/d025.md": "57340ce79bd2a074"}} -->

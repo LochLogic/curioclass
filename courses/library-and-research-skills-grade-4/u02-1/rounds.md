@@ -16,10 +16,10 @@ Jot two key-word notes.
 
 ## Four pages
 
-- Open Room, Val, notice. We open from noon to four.
-- Save Scraps, Lou, appeal. Please reuse scraps before getting fresh paper.
-- Paper Rolls, Nat, order form. Buy a roll for two dollars here.
-- Hiccups, Lin, tale. My pencil had hiccups! There was a squeak between each word.
+- Open Room, Val, page. We open from noon to four.
+- Save Scraps, Lou, page. Please reuse scraps before getting fresh paper.
+- Paper Rolls, Nat, page. Buy a roll for two dollars here.
+- Hiccups, Lin, page. My pencil had hiccups! There was a squeak between each word.
 
 Mark the offer. Wait for the check. Then sort by purpose together.
 

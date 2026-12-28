@@ -19,7 +19,7 @@ How does water move behind a dam? A photographer wore a hat. The stream flowed s
 
 ## 2 • Boxes
 
-- Rae saw water reach the post on Monday.
+- Rae saw water reach the mark on the post Monday.
 - Rae saw water over the trail on Thursday.
 - Mina explains how water rises.
 - Jun explains how pools spread.
@@ -33,6 +33,16 @@ Trace the day to Rae’s field log and the cause to Mina’s book. Rae watched t
 Use all four pages of *Who could know?* Mark and explain each intended action. Compare a request with a sale. Cover your work. Rebuild the sort in your notebook and check each maker’s words.
 
 Cal reports a departure from the stone dock. Gil saw that same departure there. Match the places to see why Gil backs Cal.
+
+**For makers.** Use the gate and storm records. What can each maker tell that the other can’t? Write a line for each.
+
+**For claims.** Check three claims against Gil’s and Sal’s logs.
+
+- The red boat left at noon.
+- A blue boat left at dawn.
+- The line reached the road on Friday.
+
+Mark each supported, contradicted or not settled. Show the deciding words.
 
 ## 4 • Credit
 

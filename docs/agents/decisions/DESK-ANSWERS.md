@@ -3102,3 +3102,5 @@ Lemay: "please make any improvements needed for what didnt go so well."
   two write straight through first; their in-lane reads run after. Nothing of theirs is final without Claude's read.
 - **Brain Breaks tripled** (Lemay, 2026-12-27: "let's triple the count in all areas please"): 180 cards, nine for each kind and
   grade band. SUPPLY-CLOSET-PLAN.md, Brain Breaks.
+- **Three fix rounds stay** (Lemay, 2026-12-27: "Keep the codex three fix rounds"). The lead had thought of cutting them to one
+  because the later rounds clear few faults. Not done.
