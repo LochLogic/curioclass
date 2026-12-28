@@ -4,13 +4,19 @@ course: civics-government-and-civic-life
 unit: 3.1
 version: draft
 credit: ours
-teacher_note: Read legal passages and glosses aloud. Say that invented events are made up. File before the exit ticket.
+teacher_note: Read legal passages and glosses aloud. Say that invented events are made up. Collect numbered comparison sheets face down in separate row stacks as the exit begins. Return both papers on day 36.
 ---
 # What actually changed?
 
 Student number ______
 
-**Articles of Confederation.** Congress sent this governing plan to states in 1777. All states ratified by 1781. Article VIII put approved common costs on a shared treasury supplied by states. Congress depended on state contributions.
+**Articles of Confederation.** Congress adopted this governing plan in 1777. The Continental Congress addressed the states to organize their joint government. All states ratified by 1781.
+
+Model, Article V. Each state had one vote in Congress.
+
+Independent reading, Article VIII. A common treasury paid approved expenses for shared defense and general welfare. State legislatures had to raise their states’ shares through taxes.
+
+Original text in the public domain. Summary by Curio Class.
 
 **Invented for practice**
 
@@ -30,7 +36,7 @@ A treaty binds its parties under international law. A charter can establish an o
 
 | Record | Maker | Purpose | Result |
 |---|---|---|---|
-| Articles | ____________ | ____________ | ____________ |
+| Article VIII | ____________ | ____________ | ____________ |
 | Market | ____________ | ____________ | ____________ |
 | Rescue | ____________ | ____________ | ____________ |
 | Reports | ____________ | ____________ | ____________ |

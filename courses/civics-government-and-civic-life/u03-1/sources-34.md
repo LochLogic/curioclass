@@ -10,9 +10,13 @@ teacher_note: Read legal passages and glosses aloud. Say that invented events ar
 
 Student number ______
 
-Congress to the states, 1789. The proposal sought clear limits after state conventions raised fears of abuse. Of twelve proposals, states ratified ten in 1791. These limits originally restrained the federal government. Slavery continued.
+Proposing resolution. Congress to the states, 1789. The proposal sought clear limits after state conventions raised fears of abuse.
 
-**Bill of Rights in plain words.** Mark the protection and whom it binds.
+Original text in the public domain. Summary by Curio Class.
+
+**Bill of Rights.** Congress proposed twelve changes in 1789. States ratified ten in 1791 to protect the people against federal abuses. Slavery continued.
+
+For each, show a restricted action or a distinction. Keep the limiting words.
 
 1. Congress may neither establish religion nor prohibit its free exercise. Protect speech, press, peaceful assembly and petitions for redress (asking government to correct wrongs).
 2. Protect keeping and bearing arms.
@@ -23,5 +27,7 @@ Congress to the states, 1789. The proposal sought clear limits after state conve
 7. Preserve civil juries in covered suits and limit rechecking facts found by juries.
 8. Ban excessive bail and fines and cruel and unusual punishment.
 9. Listing certain rights cannot deny or diminish others retained by the people. 10. Powers neither delegated to the United States nor forbidden to states remain with states or the people.
+
+Original text in the public domain. Summary by Curio Class.
 
 Demand ______   Response ______   Continuing exclusion ______

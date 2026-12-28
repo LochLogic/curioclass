@@ -13,4 +13,4 @@ Read the opening for aims and the numbered provisions for grants. Have students 
 
 Read legal language aloud. Offer large print or a private scribe who records the student's words. Keep work private. Students may pass or exchange writing in pairs. Never ask for personal political views.
 
-Put numbered returns in closed folders. Read one cue before recall. For more than ten misses, weave a contrast into recall and recheck independently. Otherwise meet the group during investigation. Keep unfinished checks separate until students have five supervised minutes to finish before feedback. Use the teacher key in section 3.4 privately.
+Put numbered returns in closed folders. Read one cue before recall. If more than a third of the class miss a point, weave a contrast into recall and recheck independently. Otherwise meet the group during investigation. Keep unfinished checks separate until students have five supervised minutes to finish before feedback. Use the teacher key in section 3.4 privately.

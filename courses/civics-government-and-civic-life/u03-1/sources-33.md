@@ -10,7 +10,7 @@ teacher_note: Read legal passages and glosses aloud. Say that invented events ar
 
 Student number ______
 
-Convention delegates, 1787. Plan for the states and people, in plain words.
+Constitutional Convention, 1787. Plan of government for the states and people.
 
 IV. States honor one another’s public acts, records and court proceedings. An original clause required the return of people escaping slavery to those claiming them.
 
@@ -24,7 +24,11 @@ VI. Earlier national debts remain valid. The Constitution, valid federal laws an
 
 VII. Nine state conventions could establish this plan among ratifying states.
 
-**Later law.** Congress proposed and states ratified Amendment 13 in 1865. It abolished slavery, with an exception for punishment after conviction of a crime.
+Original text in the public domain. Summary by Curio Class.
+
+**Later law.** In 1865 Congress proposed and states ratified Amendment 13 to abolish slavery throughout the United States. It bound officials and the public, with an exception for punishment after conviction of a crime.
+
+Original text in the public domain. Summary by Curio Class.
 
 Original rule ______ → later change ______
 
