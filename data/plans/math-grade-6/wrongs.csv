@@ -747,8 +747,8 @@ s04-P75-8,14/5 cubic units.,F(11;5)+F(3;5),14/5,x,Adds occupied and total volume
 s04-P75-9,Keep all three factors in the base.,,,x,Uses three directions for area.
 s04-P75-10,3/10 cubic unit.,F(3;10),3/10,I,Stops at the base area.
 s04-P76-1,8.,32//4,8,x,Takes a quarter of the part.
-s04-P76-2,15/56 cubic unit.,F(3;8)*F(5;7),15/56,I,Uses the base area only.
-s04-P76-3,68/45 units.,F(17;9)*F(4;5),68/45,J,Divides by just 5/4.
+s04-P76-2,8/35 cubic unit.,F(2;7)*F(4;5),8/35,I,Uses the base area only.
+s04-P76-3,7/9 unit.,F(7;6)*F(2;3),7/9,J,Divides by just 3/2.
 s04-K76-4,12/7 meters.,3*F(4;7),12/7,C,Multiplies by three.
 s04-K76-5,3/4 cup.,F(3;4),3/4,K,Labels the count as an amount.
 s04-K76-6,51/100 meter wide.,F(17;20)*F(3;5),51/100,C,Multiplies the area by the side.
@@ -761,19 +761,22 @@ s04-P76-12,The remaining space always counts as a box.,,,L,Counts a partial box.
 s04-P77-1,13.,52//4,13,x,Gives only a quarter.
 s04-P78-1,34:23.,,,x,Scales only the first part.
 s04-P79-1,400%.,84*100//21,400,x,Uses the part as the whole.
-s04-P79-2,Less than three.,,,A,Assumes division shrinks.
+s04-P79-2,Less than four.,,,A,Assumes division shrinks.
 s04-P79-3,2/25 lengths.,F(2;5)*F(1;5),2/25,B,Reverses the division.
-s04-P79-4,15/56 groups.,F(5;8)*F(3;7),15/56,C,Multiplies rather than divides.
-s04-P79-5,2 1/4 groups.,2+F(1;4),9/4,D,Uses the original unit.
-s04-P79-6,9/10.,F(12;5)*F(3;8),9/10,E,Inverts the dividend.
-s04-P79-7,7 ninths.,5+2,7,F,Adds a count of wholes to part counts.
-s04-P79-8,11/10 units.,F(11;12)*F(6;5),11/10,G,Uses a single area.
-s04-P79-9,1/5 cubic unit.,F(1;5),1/5,H,Uses edge length as volume.
-s04-P79-10,15/56 cubic unit.,F(15;56),15/56,I,Stops at the base.
-s04-P79-11,68/45 units.,F(17;9)*F(4;5),68/45,J,Uses only the first edge.
-s04-P79-12,21/2 liters.,F(21;2),21/2,K,Uses the amount unit.
+s04-P79-4,3/10 groups.,F(3;4)*F(2;5),3/10,C,Multiplies rather than divides.
+s04-P79-5,2 1/5 groups.,2+F(1;5),11/5,D,Uses the original unit.
+s04-P79-6,27/20.,F(9;5)*F(3;4),27/20,E,Inverts the dividend.
+s04-P79-7,6 sevenths.,4+2,6,F,Adds a count of wholes to part counts.
+s04-P79-8,6/5 units.,F(9;10)*F(4;3),6/5,G,Uses a single area.
+s04-P79-9,1/6 cubic unit.,F(1;6),1/6,H,Uses edge length as volume.
+s04-P79-10,4/15 cubic unit.,F(4;15),4/15,I,Stops at the base.
+s04-P79-11,11/6 units.,F(11;8)*F(4;3),11/6,J,Uses only the first edge.
+s04-P79-12,20/3 liters.,F(20;3),20/3,K,Uses the amount unit.
 s04-P79-13,77/3 boxes.,11*F(7;3),77/3,L,Counts a partial box.
 s04-P79-14,39/2 boxes.,13*F(3;2),39/2,L,Includes a partial box.
 s04-P79-15,77/64 groups.,F(11;8)*F(7;8),77/64,C,Multiplies both fractions.
 s04-P79-16,21/20 units.,F(7;8)*F(6;5),21/20,G,Uses only one triangle.
-s04-P79-17,64/75 unit.,F(16;15)*F(4;5),64/75,C,Multiplies volume by base area.
+s04-P79-17,4/5 unit.,F(16;15)*F(3;4),4/5,J,Uses only the height.
+s04-P76-13,75% is 32.,32,32,x,Takes one quarter for three.
+s04-P79-18,10/3 meters for the first edge.,F(5;2)*F(4;3),10/3,L,Scales the edge as if the old gap held part of a box.
+s04-P79-19,"1/2, 5/2 and 5/4, since the first two already make 5/4.",F(1;2)*F(5;2)*F(5;4),25/16,I,Counts the base area as the volume.
