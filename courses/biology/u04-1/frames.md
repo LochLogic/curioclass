@@ -13,7 +13,7 @@ Invented for practice. Show only the current prompt. Ask everyone to predict on 
 
 ## Day 48
 
-Draw ten equal cells per strip. The whole first strip holds 900 kJ. Growth takes 90. The independent second strip holds 500 kJ. Growth takes 100. Show each fraction before shading one cell above and two below. For a new whole of 450 kJ, ask what a fifth stores.
+Draw ten equal cells per strip. The whole first strip holds 900 kJ. Growth takes 90. The independent second strip holds 800 kJ. Growth takes 160. Show each fraction before shading one cell above and two below. For a new whole of 450 kJ, ask what a fifth stores.
 
 ## Day 49
 
@@ -22,6 +22,15 @@ In the separate river run, draw one bar for 950 kJ per square meter over the yea
 ## Day 50
 
 Return to the first bar. Hold heat fixed and move 38 from growth to waste. Show 152, 310 and 488 after predictions. For a fresh try move another 19 the same way. Check for 133, 310 and 507.
+
+Show this separate atom audit only for independent work.
+
+| Element | Total input | Retained | Reported output |
+|---|---:|---:|---:|
+| Carbon | 55 | 25 | 30 |
+| Oxygen | 85 | 35 | 50 |
+| Hydrogen | 115 | 40 | 75 |
+| Nitrogen | 45 | 10 | 35 |
 
 ## Day 51
 

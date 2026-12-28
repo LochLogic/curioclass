@@ -7,7 +7,7 @@ credit: ours
 ---
 # Match opposite panels
 
-This box measures 4 by 3 by 4 units. Label matching panels and total their areas. Explain what your sum measures.
+This box measures 4 by 3 by 4 units. Label matching panels. Draw each face on the grid, one square per unit. Total the areas. Explain what your sum measures.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="415" height="290" viewBox="0 0 415 290" style="max-width:100%;height:auto" role="img" aria-label=""><path d="M7 106v73.5 M105 106v73.5 M203 106v73.5 M301 106v73.5 M399 106v73.5 M7 106.0h392 M7 179.5h392" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M7 8v98 M105 8v98 M7 8h98 M7 106h98" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M203 179.5v98 M301 179.5v98 M203 179.5h98 M203 277.5h98" fill="none" stroke="#172e42" stroke-width="1.7"/></svg>
 

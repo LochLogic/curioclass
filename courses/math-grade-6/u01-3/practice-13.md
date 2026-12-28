@@ -7,7 +7,9 @@ credit: ours
 ---
 # Which rim?
 
-A box has square ends of side 4 and length 11. Sketch two ways to attach ends to your strip so both close. Trace the seams. Total one cover. Explain what happens if both ends attach to the same rim.
+A new box has square ends of side 1 and length 6. Sketch two ways to attach ends to your strip so both close. Trace the seams. Total one cover.
+
+A friend makes a cover from three side panels and three square ends. Explain what happens when it folds.
 
 
 
