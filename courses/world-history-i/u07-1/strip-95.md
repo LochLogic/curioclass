@@ -7,12 +7,14 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Frontier strip
 
+<style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot { font-size: 12pt; line-height: 1.25; } body.student p { margin: .22em 0; } body.student h2 { margin: .4em 0 .2em; } body.student .foot { margin-top: .25em; padding-top: .15em; } body.student svg { display: block; margin: 0 auto; }</style>
+
 West     Ottoman lands     |     contested border     |     Safavid lands     East
 
 Political sketch without scale.
 
-How did the two religious claims support competing territorial claims on the frontier strip?
+[[s07-P95]]
 
-__________________________________________
+Folder number ______
 
-__________________________________________
+<div style="height:1.15in;border:1px solid"></div>

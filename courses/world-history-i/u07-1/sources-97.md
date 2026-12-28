@@ -7,9 +7,11 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Policy comparison
 
+<style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot { font-size: 12pt; line-height: 1.25; } body.student p { margin: .35em 0; } body.student svg { display: block; margin: 0 auto; }</style>
+
 Invented. An envoy watches an appointment but misses the private meeting beforehand. Mark what the envoy could report directly.
 
-Busbecq, imperial ambassador, letters from the Ottoman court. He praises advancement by ability. Compare the recruitment evidence from the earlier historian. Do the sources answer the same question?
+Busbecq, imperial ambassador, letters from the Ottoman court. He praises advancement by ability. Use the World History paragraph under State service in Power and choice. [[s07-P97-2]]
 
 World History, volume 2. Ottoman authorities allowed some religious communities to use their own rules in internal matters.
 
@@ -20,4 +22,4 @@ Victoria and Albert Museum. Akbar married into Rajput ruling families. Hindu off
 | ______ | ______ | ______ | ______ |
 | ______ | ______ | ______ | ______ |
 
-Which detail best supports a claim about participation? __________________
+[[s07-P97-3]]
