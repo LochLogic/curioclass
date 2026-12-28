@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+Line: section math-grade-6 1.1
+
+Contributor read by Claude for the lead (not a final read, not signed). The plan and its 13 pieces were read whole with days 1 to 5, and re-read here because the day fixes changed them. Plan changes: E3 height moved beside the shape, E5 second method, day 1 extra squares, day 2 example matched to the day and data, day 3 side letters and area reason, day 4 printed outline and incomplete drawings. Piece changes: practice sheets 1, 3 and 5 and exit slips 1, 3 and 4. The full table is in the days report of the same date. The reader made these changes. 0 FIRM left.
+
+<!-- read-hashes {"section:math-grade-6:1.1": {"courses/math-grade-6/u01-1/exit-1.md": "ccc0ecfb77a5fac0", "courses/math-grade-6/u01-1/exit-2.md": "04c7c00895a0fd11", "courses/math-grade-6/u01-1/exit-3.md": "b59e1fcdbb62a4cf", "courses/math-grade-6/u01-1/exit-4.md": "2c3fa411678c2659", "courses/math-grade-6/u01-1/exit-5.md": "4478dbc475ff3ca0", "courses/math-grade-6/u01-1/family.md": "9abcf7ad6e0b8eb6", "courses/math-grade-6/u01-1/opener.md": "2bd05c2b006bc771", "courses/math-grade-6/u01-1/practice-1.md": "2736f0159e33b784", "courses/math-grade-6/u01-1/practice-2.md": "485eec2c85c62ce7", "courses/math-grade-6/u01-1/practice-3.md": "d93fc0ae15207988", "courses/math-grade-6/u01-1/practice-4.md": "8071f8981a002e56", "courses/math-grade-6/u01-1/practice-5.md": "86f84ce4332b01b7", "courses/math-grade-6/u01-1/record.md": "3b4ba937c51037e8", "docs/courses/math-grade-6/u01-1.md": "bd3749c08340c85e"}} -->
