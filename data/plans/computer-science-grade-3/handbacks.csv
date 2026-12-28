@@ -49,3 +49,19 @@ from_day,to_day,what,where,minutes,error,note
 20,21,s03-E5,Return,0,B,Private folder. Match marks to parallel Groups. Purpose and points share one return. Schedule additional retries separately.
 20,21,s03-E5,Return,0,A,Private folder. Match marks to parallel Groups. Purpose and points share one return. Schedule additional retries separately.
 21,22,s03-P1 s03-P2 s03-P3 s03-P4 s03-P5,Warm-up,1,,Return assigned retry in private folder. Return late builds at the next opening.
+22,23,s04-X22,own,5,A,Return privately at opening. Interval 1. Match gap to missing evidence.
+22,23,s04-X22,own,5,I,Return privately at opening. Interval 2. Check heading against slip.
+23,24,s04-X23,own,5,B,Return privately at opening. Interval 1. Cover each picture with two counters.
+23,24,s04-X23,own,5,C,Return privately at opening. Interval 2. Fence off observed days.
+24,25,s04-X24,own,5,D,Return privately at opening. Interval 1. Deliver to all five tables.
+24,25,s04-X24,own,5,E,Return privately at opening. Interval 2. Remove signature and mix replies.
+24,25,s04-X24,own,5,J,Return privately at opening. Interval 3. Test a folded pass.
+25,26,s04-X25,Settle,1,F,Return with coded builds. Flag the promise and close folders. Repair on day 27 panel 4.
+26,27,s04-E1,repair,2,A,Private return. Use panel 1 for all its flags before the fresh form.
+26,27,s04-E1,repair,0,I,Private return. Use panel 1 for all its flags before the fresh form.
+26,27,s04-E2,repair,2,B,Private return. Use panel 2 for all its flags before the fresh form.
+26,27,s04-E2,repair,0,C,Private return. Use panel 2 for all its flags before the fresh form.
+26,27,s04-E3,repair,1,D,Private return. Use panel 3 for all its flags before the fresh form.
+26,27,s04-E3,repair,0,E,Private return. Use panel 3 for all its flags before the fresh form.
+26,27,s04-E3,repair,0,J,Private return. Use panel 3 for all its flags before the fresh form.
+26,27,s04-E4,repair,1,F,Private return. Use panel 4 for all its flags before the fresh form.
