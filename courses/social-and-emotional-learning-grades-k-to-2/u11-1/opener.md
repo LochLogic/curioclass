@@ -27,6 +27,12 @@ Combine days 105 and 106. Prepare both sets of numbered story slips. Keep them c
 
 For the weekly return, put folded picture feedback in each numbered folder. On the library picture cue a voice change for Tom. On Jo’s page cue the two links for Quinn. Before day 113 give unfinished work its own private 45 seconds per slip before any feedback, separate from clarification.
 
-On day 113 bring Visits with Jo and covered, numbered Story X107 slips. Use the first 30 seconds of the two visit minutes to open the cues, replay each step privately and cover the cues as you introduce day 107’s changed scenes. Give 45 seconds each for the class at the office and the reading club at lunch, including the group signs. Kai needs three separate minutes after the visits. Read the art show scene and let everyone fix a greeting showing who came and how they greet (one minute). Exchange for 90 seconds. Collect in 30 seconds. Check both details after class in ten minutes.
+**Shared application on day 113 (20 minutes).** Set out Visits with Jo, covered, numbered Story X107 slips and screened stamp and repair materials before class.
+
+- **Two minutes for visits.** In 30 seconds open the cues, replay each step privately and cover the cues as you introduce day 107’s changed scenes. Give 45 seconds each for the class at the office and the reading club at lunch, including the group signs.
+- **Three minutes for Kai.** Read the art show scene and let everyone fix a greeting showing who came and how they greet (one minute). Exchange for 90 seconds. Collect in 30 seconds. Check both details after class in ten minutes.
+- **Five minutes for the tower (T).** Keep the 30-second challenge and both two-minute builder turns. Stow blocks in 15 seconds. In the last 15 read “The puppet promised a friend the next turn but stamped twice. The stamp is still here. Show what the puppet says and does and what telling the truth costs.”
+- **Six minutes for repair (3a).** See three pairs every two minutes as in section 11.3. During their first free round all children act out their own stamp decisions behind screens. In their second, finish the tower sketch and comparison. Pairs scheduled for the next check use round one for stamps and the last two for tower work. Give no hints or feedback.
+- **Three minutes for puzzle club (F).** Follow day 113’s private advice and class rewrite through testing Cal’s turn. Use the remaining minute to gather materials.
 
 Return Kai in the shared check’s setup minute. Give 45 seconds to finish privately while others recall the visit. Use the last 15 seconds to open a folded picture cue and retry a small greeting with the visiting group sign. Close folders before the check.
