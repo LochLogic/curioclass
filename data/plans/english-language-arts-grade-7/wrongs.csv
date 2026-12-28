@@ -354,7 +354,7 @@ s02-P42-5,"Inspecting the leaves, a spot caught my attention.",,,G,Supply a subj
 s02-P44-1,Street dirt.,,,A,State one accurate idea about the street from paragraph 1. A topic alone is insufficient.
 s02-P44-2,Every buyer had to plant more because the next paragraph says so.,,,C,Locate the pressure and preserve the possibility.
 s02-P44-3,Buying is the main verb.,,,D,Find the subject group and what it did.
-s02-P44-4,Paragraph 6 is about grains.,,,A,Connect a specific mark to the assigned reading or language cue.
+s02-P44-4,Paragraph 6 is about grains.,,,A,Explain what the comparison develops.
 s02-P45-1,The word just adds conversation.,,,T,Name the change in action.
 s02-P45-2,She can see exactly what Grandpa thinks about Will.,,,N,Distinguish observable detail from a guess.
 s02-P45-3,The observer recorded the family’s exact conversation.,,,N,"Use an older viewpoint, purposeful speech and pacing, signaled action, sensory detail and reflection. Distinguish invention and effect."
@@ -368,3 +368,26 @@ s02-P47-2,Both expressions are exact quotations.,,,I,Distinguish exact wording f
 s02-P47-3,I copied everything more neatly.,,,S,Record a revision tied to the cue and retain both versions.
 s02-P47-4,Everyone knew what to do.,,,I,"Check the preview, headings, three locations, definition, quotation and action chart against the reader’s question."
 s02-P35-7,The lower ends of the stalks can remain standing after a grain harvest.,,,x,The facts are intact. Explain what the reader notices first in the new order.
+s02-P40-6,Although is the whole clause.,,,D,Find the subject and verb within the group.
+s02-P40-6,"Although I see one place, this proves every town went dark.",,,P,Limit the inference to the shot.
+s02-P42-6,The drawing measures how much soil real farms lost.,,,P,Separate model distances and historical claims.
+s02-P42-6,Both connectors have the same job.,,,E,Explain which connector names a cause.
+s02-P42-7,I explained how wind in class crossed the model fields.,,,F,Place the phrase with the explanation.
+s02-P42-1,How many cells are in B with cover?,,,F,Move the phrase to make its target clear.
+s02-P44-4,The wicked wind attacked.,,,B,Remove judgment.
+s02-P44-4,The plant gets hurt because it comes last.,,,C,Explain the physical link.
+s02-P44-4,The example is somewhere in the book.,,,AA,Locate the evidence by sentence.
+s02-P44-4,It is a clause because it is long.,,,D,Test for a subject and predicate.
+s02-P44-4,Compound.,,,E,Show and explain the contrast.
+s02-P44-4,The rock has torn leaves.,,,F,Attach the description to the plant.
+s02-P44-4,"Counting grains, a handful hit me.",,,G,Supply the counter.
+s02-P44-4,Every plant dies.,,,P,Respect the possibility in can.
+s02-P44-5,Farms.,,,A,Say what can change.
+s02-P44-5,Brilliant farmers saved the land.,,,B,Remove praise and preserve uncertainty.
+s02-P44-5,It worked because the action came second.,,,C,Explain how separating the measures helps.
+s02-P44-5,It says distance somewhere.,,,AA,Locate both the reference and its meaning.
+s02-P44-5,Even if is a complete thought.,,,D,Locate the subject and predicate and explain dependency.
+s02-P44-5,Complex.,,,E,Explain how the ideas fit.
+s02-P44-5,We studied a farm from a hill with bare soil.,,,F,Move the phrase to the farm.
+s02-P44-5,"Measuring exposed soil, the distance was surprising.",,,G,Name who measures.
+s02-P44-5,They saved every acre.,,,P,Separate opportunity from outcome.
