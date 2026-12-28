@@ -10,13 +10,17 @@ teacher_note: Read legal passages and glosses aloud. Say that invented events ar
 
 Student number ______
 
-**Constitutional Convention, 1787. Rules for federal offices in plain words.**
+**Constitutional Convention, 1787. Delegates proposed rules for governing to state ratifying conventions.**
 
 I.7. On a regular veto the President sends objections back to the house where the bill began. Reconsideration starts there. To override, both chambers need two thirds of those voting, with a quorum (enough members present to do business).
+
+*Curio Class paraphrase of the public domain Constitution and House Practice (115th Congress), the US House guide to voting procedures for members.*
 
 II.2. For a covered office the President nominates a person. With Senate advice and consent the President can appoint that person.
 
 I.2 and I.3. The House impeaches (formally charges). The Senate tries the case. Conviction requires two thirds of senators present. II.4 requires removal of a covered officer upon impeachment and conviction for an impeachable offense.
+
+*Public domain Constitution. Curio Class paraphrase.*
 
 **Separate files, invented for practice**
 
