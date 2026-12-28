@@ -1,0 +1,44 @@
+STATUS: FAIL  
+Line: section world-history-i 6.1
+
+I read the complete section plan and all 15 pieces against unit 6, the relevant frame and scope requirements, the course data and the lesson rules. The historical inquiry builds coherently from contact and legal status to an argument using four accounts. The section needs one correction before the final read. E78 supplies a distinction that its own key requires students to establish.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u06-1.md:38–40`, `items.csv:610` | FIRM | key | E78 asks about each writer's access to **different events**. Its third look-for is “distinct events and access.” Unit `s06.md:59` requires students to explain why these are not two eyewitness reports of one event. The stem supplies the event distinction itself. This breaks the same-question answer rule in `AGENTS.md:110–114` and lesson 55. | Remove “different events” from the stem. Ask students to identify what each account describes and evaluate whether the two writers provide eyewitness evidence of the same event. Keep both selections and all three look-fors. |
+| `u06-1.md:28–34,38,46` | SOFT | other | The quoted E76, E77, E78 and P80 questions are abbreviated versions of the served stems. E76 omits the explicit example requirement, E77 omits the final instruction and E78 omits the explicit eyewitness instruction. The surrounding plan generally retains the intended work. | Substitute the exact final `items.csv` stems in field 3, including the corrected E78 stem. Print the separate P76 question there as well. |
+| `record.md:8,15,19–25` | SOFT | key | The record says to enter one score per item, but `lookfors` assigns two generated cells to each assessment item. `lesson.py:3750–3768` treats those numbers as column counts. The A3 shorthand also omits the explicit territorial judgment in `s06.md:80,102`. | Remove the two-cell overrides so the generated record has one 0, 1 or 2 score per assessment item. Change A3's reminder to “Linked motives, reversal, territorial judgment and human cost.” |
+| `u06-1.md:196,214` | SOFT | other | The closing notes still describe unit 5 as planned only and the Choniates translation as awaiting verification. Days 64 and 69 now exist, and the [actual Choniates reader](https://web.mit.edu/aorlando/www/ChurchHistory/Church%20History%20Readings/Nicetas%20Choniates%20-%20The%20Sack%20of%20Constantinople.pdf) identifies Munro's 1912 edition. | Name the existing earlier lessons while retaining the independent introduction. Record the confirmed Munro attribution and distinguish completed source checks from outstanding ones. |
+
+Counts: 1 FIRM, 3 SOFT.
+
+**Data fixes for the lead**
+
+- `items.csv`, `s06-X78`, stem: “How did faith, power and audience shape the E78 accounts? Identify the event each writer describes. Using a detail from each, explain whether these are two eyewitness reports of the same event.” Preserve the existing answer and look-fors.
+
+**For the layer above**
+
+- `s06.md:52` says every daily miss uses the following warm-up and first five teaching minutes. The course defaults and `LESSON-DAY.md:155–159,186–188` route overflow to independent work. Replace that blanket instruction with “Use the next opening and the named repair during On your own. Preserve the separately scheduled readiness repairs.” The section's current daily allocations fit that rule.
+- `s06.md:110–111` should identify the linked Choniates translation as D. C. Munro, revised edition, 1912, pages 15–16. The reader itself supplies that credit. The section correctly uses it.
+
+**For the layers below**
+
+- Day 76 needs a clearer materials trail for the Roman port retry.
+- Day 79's diagnostic example needs to match the invented port records.
+- The day 80 handoff loses promised retries on the receiving day. See the days report.
+- Carry the E78 correction through the generated question and teacher directions. Counted above only.
+
+**Checked / not checked**
+
+- Read all section pieces, the complete unit plan, relevant course rules and the corresponding lesson, assessment, source, materials, error and handback rows.
+- Both verbose day-shape reports returned no finding for this section. The frame check returned zero failures.
+- The original filtered lesson check stopped because the sandbox has no usable temporary directory. The course-specific check with browser printing disabled returned zero failures for all six days and all 15 pieces. The full repository retry had not finished at reporting time.
+- Verified the Iberian chronology and evidence against [the Umayyad history](https://www.metmuseum.org/es/essays/the-art-of-the-umayyad-period-in-spain-711-1031), [Perratore](https://www.metmuseum.org/pt/met-publications/spain-1000-1200-art-at-the-frontiers-of-faith), [Cohen](https://assets.press.princeton.edu/chapters/p10098.pdf), [Molénat's published abstract](https://al-qantara.revistas.csic.es/index.php/al-qantara/article/view/275), [Freudenhammer](https://www.academia.edu/42907709/Rafica_Early_Medieval_Caravan_Trade_between_the_West_Frankish_Kingdom_and_Al_Andalus), [García-Contreras and colleagues](https://www.cambridge.org/core/journals/antiquity/article/landscapes-of-reconquest-dynamics-of-multicultural-frontiers-in-medieval-southwest-europe/65192621B95CA557C9E2FC96D0033033) and [the Toledo chronology](https://www.metmuseum.org/es/toah/ht/07/eusi.html).
+- [Cardoso's cited copy](https://newdiscoveries.sites.uu.nl/wp-content/uploads/sites/712/2025/04/Elsa-Cardoso_The-Scenography-of-Power_Medieval-Encounters-002.pdf) presented a bot wall. The ninth-century embassy is independently supported by [the diplomatic history in Al-Mulk](https://storage.e.jimdo.com/file/download/895bf63b-00ae-4ae3-9c7c-fc1b73260485/Al-Mulk_n20_2022-cita.pdf#page=19). The [Szpiech file](https://sites.lsa.umich.edu/ryanszpiech/wp-content/uploads/sites/88/2021/07/Szpiech.Routledge.Iberia.Handbook.Turning.Finalprint.pdf.pdf.pdf) was inaccessible. The alternate chronology supports 756 and 929.
+- Checked [Wilson on Sicily](https://sites.utexas.edu/swilson/wp-content/uploads/sites/3975/2025/12/Wilson-Sicily-1125.pdf), [the campaign chronology](https://piccionep.people.charleston.edu/graphics/crusadeschronology.htm), [the imperial appeal](https://openstax.org/books/world-history-volume-1/pages/13-2-the-seljuk-migration-and-the-call-from-the-east), [the campaign account including expulsions and Acre](https://openstax.org/books/world-history-volume-1/pages/13-4-the-crusading-movement) and [the 1192 truce](https://sourcebooks.fordham.edu/source/1192peace.asp). The section correctly uses 1291 despite the chronology's erroneous final Acre entry.
+- Checked [Fulcher](https://sourcebooks.web.fordham.edu/source/urban2-fulcher.asp), [his biographical context](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/fulcher-chartres), [Solomon](https://sourcebooks.web.fordham.edu/source/1096jews-mainz.asp), [Usama](https://sourcebooks.web.fordham.edu/source/Usamah2.asp), the Munro translation above, [Bhatia's note 119](https://ciaotest.cc.columbia.edu/wps/rsis/0021868/f_0021868_18104.pdf), [Mourad's summary](https://www.cambridge.org/core/books/abs/cambridge-history-of-the-crusades/arabicislamic-sources-for-the-crusades/F20FFA7D70C04D16B772639770E3BB01) and [the contemporary Muslim interpretation](https://yaqeeninstitute.org/watch/series/al-aqsa-past-present-and-promise/salahuddin-the-legend-who-liberated-jerusalem-al-aqsa).
+- No finding rests solely on memory. Predicted student errors remain author expectations, untested in class. Physical print fit, classroom performance and a full blind key read were not checked.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:world-history-i:6.1": {"courses/world-history-i/u06-1/accounts.md": "b48cefef436c5d22", "courses/world-history-i/u06-1/argument.md": "031f42c6a7259180", "courses/world-history-i/u06-1/family.md": "8ed0595bc12919b7", "courses/world-history-i/u06-1/frontiers.md": "31ff7d1ad4e4bc85", "courses/world-history-i/u06-1/motives.md": "a7b1df9e3edbdb52", "courses/world-history-i/u06-1/opener.md": "f7fbd7bc841f6129", "courses/world-history-i/u06-1/outline.md": "87bc7c084309524a", "courses/world-history-i/u06-1/panel-75.md": "95d83e2489f9a95a", "courses/world-history-i/u06-1/panel-76.md": "343ab99bd50b0e20", "courses/world-history-i/u06-1/panel-77.md": "c374431e809ed38c", "courses/world-history-i/u06-1/panel-78.md": "fd141769456c1d50", "courses/world-history-i/u06-1/panel-79.md": "a17d3a30eef8ca15", "courses/world-history-i/u06-1/record.md": "82febd6cc3fb7514", "courses/world-history-i/u06-1/status.md": "9a94dac291a5db4f", "courses/world-history-i/u06-1/trace.md": "6c44ad0b5c4a93cf", "docs/courses/world-history-i/u06-1.md": "be17a7ba3b2c151f"}} -->
