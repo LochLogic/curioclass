@@ -11,31 +11,37 @@ Number ____
 
 Invented practice. Use only your part.
 
-Each round, work alone for two minutes. Compare for one minute each. Revise for one.
+Write what your marked or strongest step needed.
+
+______________________________________
+
+Each round, draft for two minutes, compare, then revise.
 
 **Plan**
 
 Answer the question for one minute, then fix its strip test.
-With no miss, sketch two possible results instead of fixing strips.
+With no miss, sketch two possible results instead.
+
+For a missed order or count, skip strips. List the steps in order. Tell how the count answers the question.
 
 Match each question to votes or dated sketches. What would you do first to get that evidence?
 
 1. Which story should we repeat? Three voted for drums. Two skipped voting.
 2. Which spot changed? Two spots changed. A third was hidden.
 
-For overclaims, do only these votes. Two children skipped each vote.
+For overclaims, do only these votes. Twelve children could vote.
 
-1. Drums got 4 votes, bells got 3 and flutes got 2.
-2. Drums got 6 votes, bells got 2 and flutes got 1.
+1. Drums got 4 votes, bells 3, flutes 2.
+2. Drums got 6 votes, bells 2, flutes 1.
 
-A choice can lead without getting most votes. Most means more than half. Drums need more votes than bells and flutes together. For each vote, fix “Everyone chose drums.” Did most voters choose drums? Whose views are missing?
+Most means more than half of the votes. For each vote, fix “Everyone chose drums.” Did most voters choose drums? Whose views are missing?
 
 Compare water rising on equal paper strips. Fix each test. Explain why.
 
 1. One strip gets a head start.
 2. One finish line is higher.
 
-Then compare. “Which marble rolls faster?” First line both up. Release them together. Use one finish line.
+Then compare. “Which marble rolls faster?” First line both up. Release them together. Use one finish line. The first across answers the question.
 
 **Questions**
 
@@ -53,7 +59,7 @@ Switch readers. Signal when finished. Check your wait, say-back or role note. Ex
 
 **Follow-ups only**
 
-Underline one detail per reply. Privately write an open question about it on scrap before comparing. Compare with the adult’s example. Revise. Say only the checked question.
+Underline one detail per reply. Privately write an open question about it on scrap before comparing. Then say only the checked question.
 
 **Waiting practice only**
 

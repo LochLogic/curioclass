@@ -80,10 +80,29 @@ from_day,to_day,what,where,minutes,error,note
 73,74,s04-X73,Warm-up,4,,Recover the missing factor during area review.
 74,75,s04-X74,On your own,5,,Return at opening. Use the solo group for targeted repair.
 75,76,s04-X75,On your own,5,,Return at opening. Use the solo group for targeted repair.
-76,79,s04-X76a s04-X76,Groups,5,,Return both slips at opening. Repair the main need and revise labels independently.
+76,79,s04-X76a s04-X76,Groups,5,,Return the share record and comparison slip together at opening. Repair the main need and revise labels independently.
 77,79,s04-P1a s04-P1b s04-P1c s04-P1d s04-P2a s04-P2b s04-P2c s04-P2d,Share,3,,Written plan feedback before revision.
 78,79,s04-S1 s04-S2a s04-S2b s04-S2c s04-S3 s04-S4a1 s04-S4a2 s04-S4a3 s04-S4b,Share,2,,Return written cues before revision.
 79,80,s04-X79,Warm-up,1,,File privately. Send remaining needs to day 81.
 73,74,Revised unit 4 papers from day 73,Warm-up,1,,File scored papers privately.
 79,80,Revised unit 4 papers from day 79,Warm-up,1,,File scored papers privately.
-72,73,Annotated division check,Warm-up,5,,Revise the serving response. Complete the path in solo work.
+72,73,Annotated division check,Warm-up,4,,"Revise the serving response for error B, D or K. Finish it and the path in solo work."
+80,81,sC-A80 sC-B80a sC-B80b sC-B80c sC-C80a sC-C80b sC-C80c sC-C80d sC-D80a sC-D80b sC-D80c sC-E80a sC-E80b,Return and repair,5,,Return both sides and the numbered work. Read the cue and identify the first change.
+81,82,sC-X81,Teach,5,,Use the mixed practice block to return the slip and try the missing factor for one quarter equal to 68. A second try waits in On your own.
+82,83,s05-X82a,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+82,83,s05-X82b,On your own,5,,Return face down at opening. Second five-minute round for a small group. Move one widespread repair to Warm-up instead.
+83,84,s05-X83a,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+83,84,s05-X83b,On your own,5,,Return face down at opening. Second five-minute round for a small group. Move one widespread repair to Warm-up instead.
+84,85,s05-X84,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+85,86,s05-X85,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+86,87,s05-X86,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+87,88,s05-X87,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+88,89,s05-X88,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+89,90,s05-X89,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+90,91,s05-X90a,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+90,91,s05-X90b,On your own,5,,Return face down at opening. Second five-minute round for a small group. Move one widespread repair to Warm-up instead.
+91,92,s05-X91,On your own,5,,Return face down at opening. Third five-minute round for a small group. Move one widespread repair to Warm-up instead.
+92,95,s05-X92,Return and repair,1,,File face down on day 93. Identify unmatched scaling before Groups.
+93,95,s05-P1a s05-P1b s05-P1c s05-P1d s05-P2,Return and repair,2,,Read written plan comments and flag a revision.
+94,95,s05-S1 s05-S2 s05-S3 s05-S4 s05-S5 s05-S6,Return and repair,2,,Read short paper comments and select a repair.
+95,96,s05-X95a s05-X95b s05-X95c s05-X95d s05-X95e s05-X95f,Warm-up,1,,Return revised record and assigned retry together. Flag missed steps for algorithm practice.
