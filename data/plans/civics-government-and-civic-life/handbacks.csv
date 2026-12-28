@@ -57,13 +57,13 @@ from_day,to_day,what,where,minutes,error,note
 35,36,s03-X35 s03-P35,warm-up,1,,Read the private cue. Return both marked papers together.
 35,36,Repair 35,own,10,,"If more than a third of the class miss a point, contrast it in recall and apply for five minutes here. Otherwise use ten minutes with the group. For C use the choir. For L use the separate river council prompt from day 35 Tomorrow. If both, give each five minutes including a written contrast and fresh check. Book five supervised minutes per remaining gap before day 37."
 36,37,s03-X36,warm-up,1,,Read the private cue. Notebook work stays with its owner.
-36,37,Repair 36,own,10,,Use one contrast for the group. For more than ten misses include the contrast in recall and apply for five minutes here.
+36,37,Repair 36,own,10,,"If more than a third of the class miss a point, contrast it in recall and apply for five minutes here. Otherwise use ten minutes with the group."
 37,38,s03-X37 s03-P37,warm-up,1,,Read the private cue. Return both marked papers together.
-37,38,Repair 37,own,10,,Use one contrast for the group. For more than ten misses include the contrast in recall and apply for five minutes here.
+37,38,Repair 37,own,10,,"If more than a third of the class miss a point, contrast it in recall and apply for five minutes here. Otherwise use ten minutes with the group. Check D with the harbor hearing and M with the atlas. If both occur, give each five minutes for a written contrast and check even after class repair. Book five supervised minutes per remaining gap before day 39."
 38,39,s03-X38,warm-up,1,,Read the private cue. Notebook work stays with its owner.
-38,39,Repair 38,own,10,,Use one contrast for the group. For more than ten misses include the contrast in recall and apply for five minutes here.
+38,39,Repair 38,own,10,,"If more than a third of the class miss a point, contrast it in recall and apply for five minutes here. Otherwise use ten minutes with the group."
 39,40,s03-X39,warm-up,1,,Read the private cue. Notebook work stays with its owner.
-39,40,Repair 39,own,10,,Use one contrast for the group. For more than ten misses include the contrast in recall and apply for five minutes here.
+39,40,Repair 39,own,10,,"If more than a third of the class miss a point, contrast it in recall and apply for five minutes here. Otherwise use ten minutes with the group."
 40,41,s03-X40,warm-up,1,,Read the private cue. Notebook work stays with its owner.
 40,41,Repair 40,consent,10,,Use the second Together block for the consent group or the class. Preserve all fifteen independent minutes.
 41,42,s03-X41 s03-P41,warm-up,1,,Read the private cue. Return both marked papers together.
