@@ -13,7 +13,7 @@ Read a tribute for both evidence and praise. Then ask what a storyteller can giv
 
 ## How the days run
 
-Use B1 to B5 first. Give B6 with the final three sentences of A3 at collection time. Keep the chart for discussion. Begin the story through 12 on day 36. On day 37 stop at 35. Read 18 and 19 silently without comment. Use C2 and only the bird observations from C1 during practice. Keep both storm estimates for later.
+Give B1, B3, B5 and only the first sentences of B2 and B4. Reserve sentences 2 and 3 of B4 for day 47 and of B2 for day 49. Give B6 with the final three sentences of A3 at the day 35 exit ticket. Keep the chart for discussion. Begin the story through 12 on day 36. On day 37 stop at 35. Read 18 and 19 silently without comment. Use C2 and only the bird observations from C1 during practice. Keep both storm estimates for later.
 
 Continue private reading conferences with eight readers and then seven. Log common reading separately. Offer enlarged print, voice beside the text and exact dictation. Record support.
 
