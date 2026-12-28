@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Private feedback | Inheritance
+# Inheritance feedback grid
 
 Number ______    Date ______
 
