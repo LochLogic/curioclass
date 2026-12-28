@@ -68,7 +68,7 @@ Repair cards and final strips,57,57,board,room,Display group choices before indi
 Island family note,58,58,folder,student,Send once in both languages.,no
 Island board and dated winter table,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72,wall,room,Keep winter and dates together. Use ridge only as a separate fallback. Cover before checks.,no
 Island notebooks and pencil,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75,numbered folder,student,Keep the dated food web and both survey accounts. Loose paper serves as boards. Only fresh paper and pencil during the check.,no
-Island exit slips,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 75,private folder,student,Use numbered loose half sheets with one displayed master each day. Copy the claims for underlining on day 66. Assign only one retry on day 75.,no
+Island exit slips,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 75 78,private folder,student,Use numbered loose half sheets with one displayed master each day. Copy the claims for underlining on day 66. Assign only one retry on day 75. Keep the assigned retry for private return on day 78.,no
 Boundary factor table,59,59,board,room,Copy the three boundaries.,no
 Offline device or blank step rows,60,60 61 62 71 73,station,group,Ten trios. Each student uses separate rows. Use a cleared screen or blank paper without feedback on day 73.,no
 Meadow and basin trials,60,60 61 62 71,board,room,Use trials with meadow then basin. Hold comparison-key until after attempts.,no
@@ -82,3 +82,6 @@ Forecast and survey side,73,73 75,secure folder,student,Day 73 student page. Cov
 Woodland and behavior side,74,74 75,secure folder,student,Day 74 student page. Cover composition until revision.,no
 Island scoring grid,73,73 74 75,secure folder,student,Copy grid onto collected papers. Return privately.,no
 Island repair cards,75,75,board,room,Copy two boxes and write independently after the group contrast.,no
+Estuary study,76,76 78,numbered folder,student,Keep the two sides and numbered answers together.,no
+River matrices,77,77 78,numbered folder,student,File the two facing tasks with the numbered reasons.,no
+Response sheet,78,78,numbered folder,student,Use one row per student. Keep the Exit box face down until the signal.,no
