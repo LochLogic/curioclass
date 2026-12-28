@@ -30,4 +30,4 @@ Jo says, “I'd like to wave.”
 
 Start again at Jo's first request. The listener says, “Okay. I'll give you space.” Move the marker back.
 
-If ignored, Jo goes to a trusted teacher. “I'm moving to my teacher. I need help with this.”
+**Rehearsal only.** If ignored, Jo goes to a trusted teacher. “I'm moving to my teacher. I need help with this.”
