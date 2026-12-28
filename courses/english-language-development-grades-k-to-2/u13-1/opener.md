@@ -11,9 +11,15 @@ teacher_note: Read before 299. Adult cuts large pieces. Keep them flat on tables
 
 ## Start with a listener
 
-Use the youngest grade’s year in mixed groups. Newcomers take the newcomer strand first. For grade 1 joiners without kindergarten use entry points 1 and 2 with the earlier model card on 300. Cover one side of a triangle. Let fingers trace the rest. Uncover it and connect the shape to its row on Class tiles. Give the math teacher our focus. We name a shape or group first, then describe sides, compare rows or answer a choice with evidence. Use grade 1 math units 7 and 8 and recall the display from unit 1. If copies are missing use the practice outlines, draw an open fence through four dots for a fifth join and use Two groups.
+Use the youngest grade’s year in mixed groups. Start newcomers with their strand. On 300 give grade 1 joiners without kindergarten the earlier model card at levels 1 and 2. Trace the partly hidden triangle, then reveal it beside Class tiles. Tell the math teacher we name groups and shapes before describing, comparing or defending choices. Use math units 7 and 8 and unit 1’s display. Substitute practice outlines, a four-dot open fence and Two groups.
 
 Read everything aloud. All votes and examples are invented. Invite planning in any language, a private rehearsal and a public pass. Compare “It has three sides” with “Tiene tres lados.” The second can leave the subject understood. Connect category and categoría. Require no translation or personal account. Honor accents and dialects. Check the idea in a familiar mode first. Consult the school team for difficulties across languages. English growth alone cannot establish a disability. Listen privately to disclosures without probing or promising secrecy. Follow school reporting procedures and name the next adult.
+
+## Prepare the folders
+
+Before 299 allow 30 minutes to copy and stack cut Picture words into 30 numbered sleeves. On 299 print the family note and ticket.
+
+Pair each ticket with Lift one part on 300, Practice labels on 301 and My words on 313. Follow daily cutting times. Keep study sleeves covered until 301. Print Pairs and Mural on 318.
 
 ## Give every voice time
 
@@ -23,7 +29,7 @@ At levels 1 and 2 point and use short phrases. End frames after 316. Keep only t
 
 ## Keep the evidence private
 
-Allow ten minutes for 30 paper tickets. Hear eight on 317, ten on 318 and twelve on 319 including two during revision. Post pair numbers only. Practice on 316. Follow the screened script for each card. Allow 10 seconds to settle and uncover, 30 to inspect, 30 for each prompted turn and 10 to mark and cover. Reserve ten more for movement and access. Read only the printed preference and question for the reply. Replace a visit per two minutes of dictation or extra access. Use open revision places first, then the private makeup appointments on day 320 before feedback. Allow five minutes for Pairs, ten for Mural, six for revision, two per missed visit and one to mark. Keep packets sealed until complete, even for late returns. Check listening in five minutes after 318 and labels and roster in twelve after 319 (13 on short periods). Group by every missed form and entry point. Send the unscored record and retained year-end roster to grade 2. Placement stays with the school.
+Mark 30 tickets in ten minutes. Practice rotating on 316. Post only pair numbers. Hear 8 on 317, 10 on 318 and 12 on 319 including two during revision. Screen each card. Allow 10 seconds to settle and uncover, 30 to inspect, 30 per prompted turn, 10 to mark and cover and 10 for movement and access. Read only the scripted reply prompt. Replace a visit per two minutes of dictation or extra access. Use open revision places, then private makeups before feedback on 320. Allow five minutes for Pairs, ten for Mural, six for revision, two per missed visit and one to mark. Keep packets sealed until complete, including late returns. Allow five minutes after 318 for listening marks and twelve after 319 for labels and roster (13 on short periods). Group by every miss and entry point. Send the unscored record and retained year-end roster to grade 2. School decides placement.
 
 ## Shorter calendars
 
@@ -31,17 +37,19 @@ Read the five times as Warm-up, Together, Partners, On your own and Exit ticket.
 
 In a four-minute opening allow 30 seconds for the private cue and question, 90 for the scan, 60 to model and two 30-second individual retries. In 4½ minutes give two minutes for private completion or the day's review, 15 seconds to ask, 90 to scan, 15 to model and two 15-second individual retries. In three minutes together teach and echo for 60 seconds, scan for 90 and correct for 30.
 
-During both scans keep each first answer fixed and visible. Keep views separate. Partners explain the old clue during the first scan and describe their show during the second. Give each speaker 45 seconds per scan including a listener question and reply. Count three paired minutes once. Split subsequent exchanges evenly. In Fluency both lead in each of two rounds. Sample six voices except during visits.
+Keep answers fixed and views separate. Partners explain the old clue during scan one and their show during scan two. Allow 45 seconds each per scan including question and reply. Count three minutes once. Divide exchanges equally. Both lead twice in Fluency. Sample six except during visits.
 
 For oral tickets give 90 seconds to prompt, tell privately and secure, then 90 to scan. Close boards at seats. In four minutes add 30 seconds each for gathering and a private hearing. Give any balance to preparation. Follow special ticket times on the day. Keep the full rehearsal on 311.
 
-In short periods hear 2, 6, 8, 9 and 5 on 316 through 320. Use the screened 317 card and prompts for eight, 318 for eight and 319 for fourteen. Tick once each. Await confirmation for paired retrieval on 300 and the combined calendar.
+On 316 through 320 hear 2, 6, 8, 9 and 5. Use screened cards and scripts 317, 318 and 319 for 8, 8 and 14 respectively. Tick once each. Await confirmation for paired retrieval on 300 and the combined calendar.
 
 **Ten-minute card round on 316.** Return 314 labels. Give two minutes to finish privately or count ridged scraps. With both cuts finish sketches if labels are complete. Ask the opinion question in 15 seconds. Scan fixed signals during a 90-second rectangle word swap. Model the count correction in 15 seconds. Swap smooth counts for 90 seconds. Give each leader 45 seconds per round. At 5 and 6 choose cards and flip to speak. Correct fuzzy alone and link for one minute. Voice mixed ticket words. Build and tell privately within two minutes. Restore flipped lines. Scan counts and features for 90 seconds.
 
 Follow day 316 for visits and turns. In a short year alone use the first 30 seconds after the cards for the marked-start retry. Prompt and model for one minute, scan for 90 seconds and retry on a rotated shape for one minute.
 
-With both cuts allow 15 seconds for recall and echo, 90 to scan fixed strips at joins during round one and 15 to realign. Each visitor keeps two sketch minutes, two completion minutes and one fuzzy minute alone. Run the card round after visits. Mark the start and retry the count immediately afterward.
+With both cuts recall a join and model “a long side” in 15 seconds. Scan all 30 for strips on both possible edges during guided explanations, 45 seconds each. Realign and retry in 15 seconds. Release pairs for 90 seconds on hidden sides. Sketch through four visit minutes. Run the card round. During the rectangle swap change corners to sides and give a length on a hidden rectangle. The listener asks which side. Trace it. Visitors keep two sketch minutes, two completion minutes and one fuzzy minute alone. Immediately mark the start and retry counting.
+
+On 318 one gives a music count while the listener points. Reverse roles for an edge on 319. Allow 45 seconds, then 15 for directions.
 
 **Day 320.** Use four three-minute rounds. Give prompts in the remaining minute before six minutes alone. Hear two privately at closing. Route pointing to the rank group even with correct ranks.
 

@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Cut one set per child before 301. Pair names with duplicate headers. Voice and mix the choices. Keep counts loose beside the two ordered lines. Use only for practice.
+teacher_note: For 301 an adult stack cuts 30 sets and files one per numbered sleeve. Pair names with duplicate headers. Voice and mix the choices. Keep counts loose beside the two ordered lines. Use only for practice.
 ---
 # Practice labels
 

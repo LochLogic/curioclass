@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Screen until the private visit. Remove after the reply.
+teacher_note: Screen the card. Only levels 1 and 2 keep the mixed picture bank. During inspection name the pictures. “Square, pentagon, triangle. Popular means chosen by voters.” Ask “Tell someone who cannot see the chart what it shows about the most and least popular designs. Describe those designs by their sides. Tell how many sides each of those designs has.” At levels 5 and 6 turn the card over before the report. Restore it for the reply. Say only “I'd pick the pentagon because I like its corners. What would you pick in reply?” Cover the card. Judge both ranks with their side counts separately from the reply. Accept any responsive choice backed by an accurate chart fact.
 ---
 # Vote 319
 
