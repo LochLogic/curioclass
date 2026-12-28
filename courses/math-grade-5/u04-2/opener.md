@@ -23,13 +23,13 @@ The right size does not prove an answer. The multiplication does. No one learns 
 
 ## Before day 46
 
-Cut 16 equal paper strips for day 46, 16 for day 47 and 24 for day 48. One sheet of paper makes 8 strips.
+Cut 32 equal paper strips for day 46, 32 for day 47 and 48 for day 48. One sheet of paper makes 8 strips.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
-| 46 | Match and Check | exit slip, 16 strips, boards, the day 45 slips |
-| 47 | Match the Story | exit sheet, 16 strips, boards, the day 46 slips |
-| 48 | Does It Make Sense? | exit slip, 24 strips, boards, the day 47 exit sheets |
+| 46 | Match and Check | exit slip, 32 strips, boards, the day 45 slips |
+| 47 | Match the Story | exit sheet, 32 strips, boards, the day 46 slips |
+| 48 | Does It Make Sense? | exit slip, 48 strips, boards, the day 47 exit sheets |
 
 The day 47 exit is a full page, because it holds a tape and a story.
 
