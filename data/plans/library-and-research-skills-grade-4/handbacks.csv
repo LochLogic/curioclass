@@ -124,7 +124,7 @@ from_day,to_day,what,where,minutes,error,note
 23,24,s04-X23,own,5,A,"Link each finding to the question and verify support. Repeat A or D, three supervised writing minutes before day 25 for seeds s04-P24-5."
 24,25,s04-X24,own,5,D,"Return clean draft with separate written cue. Clarify the spot and verify support. Repeat F or D, three supervised writing minutes before day 26 for bins s04-P25-6."
 25,26,s04-X25,Warm-up,3,F,Return reader cue privately. Retry the missed note. Release only screened advice.
-26,27,s04-X26,Set-up,2,B,"Open and correct the slip privately in two minutes. Repeat B or D, three separate supervised classroom writing minutes after day 27 Set-up before the sitting for s04-P27-1. Remove practice before assessment."
+26,27,s04-X26,Set-up,2,B,"Open and correct the slip privately in two minutes. On the short path use one minute of Set-up and the first portfolio minute. After feedback, give repeat B or D misses three separate supervised classroom writing minutes for s04-P27-1. Clear practice before independent work."
 27,28,s04-E1,repair,9,A,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
 27,28,s04-E2,repair,0,C,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
 27,28,s04-E3,repair,0,B,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
@@ -141,4 +141,4 @@ from_day,to_day,what,where,minutes,error,note
 24,25,s04-P24-1 s04-P24-3,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
 25,26,s04-P25-2,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
 26,27,s04-P26-1 s04-P26-4,Set-up,0,,Return retained practice with the same folder and private cue. No separate task.
-26,27,s04-P26-5,Set-up,1,,Read written feedback on the revision and log for one minute after the two-minute slip return. On the short path use the first portfolio minute. Remove cues before working independently.
+26,27,s04-P26-5,Set-up,1,,Read written feedback on the revision and log for one minute immediately after the two-minute slip correction. On the short path use the second portfolio minute. File cues before any repeat practice and independent work.
