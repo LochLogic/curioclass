@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 11.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: A figure spills counters. May promises to save the last paper star. May sticks it on a project. May can tell about using it or claim it vanished. Voice the friend's disappointment on hearing the news. Use a blank for the child's own reaction symbol among extras.
+teacher_note: A figure spills counters. May promises to save the last paper star but sticks it on a project. Stop at her admission. Offer mixed symbols and blanks. Ask what might make telling hard. Only after all choices, voice the friend's disappointment at hearing the news. For recall show just the project and blank square first.
 ---
 # The Last Paper Star
 
