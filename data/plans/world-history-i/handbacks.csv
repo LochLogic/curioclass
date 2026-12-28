@@ -163,7 +163,7 @@ from_day,to_day,what,where,minutes,error,note
 71,72,s05-X71,Warm-up,5,,Read written comments on both products privately.
 72,74,s05-X72,Groups,5,,Include in shared return. Hold through day 73. A letter from E72 (H or B) goes on the folder cue and gets its own round.
 73,74,s05-A1 s05-A1a s05-A1b s05-A2 s05-A3 s05-A4 s05-A5 s05-A6 s05-A2m s05-A4m,Groups,5,,Return unscored booklets privately with held ticket and revised products. Up to three letters from the first reading are on the component record and the folder cue. Mark one priority. Collect the booklets again for scoring.
-74,75,s06-R1 s06-R2,Warm-up,0,,Preplace privately. Guide day 75. Repair on days 76 and 81.
+74,75,s06-R1 s06-R2,Warm-up,5,,"Preplace both. Use day 74 cues and guide R1 contact versus rights and jurisdiction (A, C). Hold R2 for day 81."
 72,74,s05-P72c s05-P72 s05-P72-3 s05-P72-4,Groups,0,,Include in shared return. Hold through day 73.
 74,75,s05-X74 s05-P74,Warm-up,0,,Scan in class. Students keep work. Preplace private follow-up with readiness.
 64,65,s05-P64,Warm-up,0,,Check in class. Return private cue with ticket.
@@ -178,14 +178,14 @@ from_day,to_day,what,where,minutes,error,note
 68,73,s05-X68,Clean-up,1,,"Each writer confirms the revised map after every booklet is in, then passes it back. Transfer the revised components once."
 71,73,s05-X71,Clean-up,1,,"Each writer confirms the revised market answer after every booklet is in, then passes it back. Transfer the revised components once."
 71,74,s05-P71f,Groups,5,,A field strip letter (F or J) goes on the folder cue and gets its own round at the water lines.
-75,76,s06-X75,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
-76,77,s06-X76 s06-P76,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
-77,78,s06-X77,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
-78,79,s06-X78,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
-79,80,s06-X79,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
-80,81,s06-X80 s06-P80,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
-81,82,s06-X81,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
-82,83,s06-X82,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
+75,76,s06-X75,Warm-up,0,,Preplace privately for On your own.
+76,77,s06-X76 s06-P76,Warm-up,0,,Preplace annotated map and separate strip privately.
+77,78,s06-X77,Warm-up,5,B,"Return privately. Correct years, reversal and changed target."
+78,79,s06-X78,Warm-up,5,D,Return privately. Connect role and audience for Fulcher. Retry with Solomon.
+79,80,s06-X79,Warm-up,5,,"Return privately. Use one five-minute comparison of the promise, guard spending and displacement. Test motive and audience together, then retry on the petition. Record B and D separately."
+80,81,s06-X80 s06-P80,Warm-up,0,,Preplace both privately. Leave the readiness repair intact.
+81,82,s06-X81,Warm-up,0,,Preplace privately. Use both repair slots below.
+82,83,s06-X82,Warm-up,0,,Preplace privately. Use both repair slots below.
 83,84,s06-X83,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
 84,85,s06-X84,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
 85,86,s06-X85,Warm-up,0,,Preplace privately. Include in opening repair or guide during independent work.
@@ -194,3 +194,22 @@ from_day,to_day,what,where,minutes,error,note
 87,89,s06-X87 s06-P87,Groups,0,,Return with the assessment. Keep the ticket formative.
 88,89,s06-A1 s06-A2 s06-A3 s06-A4 s06-A5 s06-A6 s06-A7,Groups,5,,Return all papers privately and choose one priority.
 89,90,s06-X89 s06-X89b,Opening,0,,One version per student. Leave in private folders for checking and return before day 90 starts.
+73,77,s05-A1 s05-A1a s05-A1b s05-A2 s05-A3 s05-A4 s05-A5 s05-A6 s05-A2m s05-A4m,Warm-up,1,,Private final return. Open scored booklet and read component record.
+74,75,s06-R1,On your own,5,,A. Compare Cohen with the design and retry the permission distinction.
+74,76,s06-R1,Warm-up,5,,First readiness half. A. Compare compelled service and restricted free trade on status strips.
+74,76,s06-R1,Teach,5,,Second readiness half. C. Bound the rule by place and retry both distinctions on the Roman port.
+74,81,s06-R2,Warm-up,5,,First readiness half. M. Mark status before and after release.
+74,81,s06-R2,Teach,5,,Second readiness half. M. Test ancestry against the third strip.
+75,76,s06-X75,On your own,5,,"Shared travel contrast. Identify commerce (I) and test rights (A), then retry on the two journeys and tax."
+76,77,s06-P76,Warm-up,5,B,Link military need and leadership. Retry with pilgrimage and the offer.
+76,77,s06-X76,On your own,5,A,Correct dates and locations. Contrast architecture with rights and retry on commerce.
+77,78,s06-X77,On your own,5,B,Second chronology contrast. Compare alliance in 1168 with attack in 1204.
+78,79,s06-X78,On your own,5,K,Answerable question and limit for Usama. Retry with Choniates.
+80,81,s06-P80,On your own,2,B,"First two guided minutes. Separate bracketed dates, then try another turning point."
+80,81,s06-X80,On your own,3,,Remaining three guided minutes. Connect remembered separation to readers (D) and an answerable question (K). Retry with the seizure.
+81,82,s06-X81,Warm-up,5,C,Bound the attempted sale at Hippo by place and date. Compare the tale and the contract.
+81,82,s06-X81,On your own,5,C,Retry on strip B. Limit the office rule to visitors in that town. Test a claim about a different town.
+82,83,s06-X82,Warm-up,2,C,Limit the household rule to those it covers.
+82,83,s06-X82,Warm-up,3,J,Distinguish asking for release from the authority to sign it.
+82,83,s06-X82,On your own,2,C,Retry with the military rule on children.
+82,83,s06-X82,On your own,3,J,Retry with a new notice allowing a petition and a separate grant. Distinguish permission from the outcome.

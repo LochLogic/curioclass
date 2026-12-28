@@ -9,3 +9,42 @@ day,idea,kind,note
 8,Halving one factor halves the entire product.,picture is enough,Compare half of the base with half of the full product.
 9,A perpendicular may meet the base line beyond an endpoint.,hidden,Follow the line until the guide reaches the opposite vertex.
 10,Different partitions can cover the same region once.,picture is enough,Point from each term to the part it counts.
+11,The bottom face belongs to the cover.,hidden,Track the underside as the box turns.
+12,Separate flat edges can meet after folding.,moves,Trace the seam in both positions.
+13,Two flaps can land on the same face.,moves,Track which end each flap reaches.
+14,One layer counts only part of the solid.,hidden,Show a grid for each level.
+15,Only the edge length gets squared.,picture is enough,Separate one face from the count of faces.
+16,An end height and a roof width have different jobs.,hidden,Keep this distinction off the assessment sheet.
+17,A face height lies in a tilted plane.,hidden,Keep all dimensions on the correct face.
+18,A folded face can disappear from view.,hidden,Check the student’s face labels after the retry.
+19,Changing the order changes which count comes first.,hidden,Trace the path from the first name to its count.
+20,Equal blocks can each stand for several objects.,hidden,Match each pair of marks to one length.
+21,A copy carries both ingredient amounts with it.,moves,Outline each complete batch before totaling.
+22,One color alone cannot settle a comparison.,hidden,Match the striped amounts and inspect the plain marks.
+23,The difference between the counts can stay fixed while the ratio changes.,hidden,Look for the same factor on both quantities.
+24,Moving along either line changes both amounts together.,moves,Trace both labels at one position.
+25,A gap between two labeled marks can hold several groups.,hidden,Count the spaces before assigning values.
+26,One item and one dollar can be at different positions.,hidden,Trace from the requested one to the facing unit.
+27,Equal times must add equal distances throughout a constant run.,moves,Mark an interior second at its fraction of the interval.
+28,A correct endpoint can conceal unequal jumps.,hidden,Inspect each interval as well as the final mark.
+29,The number of groups changes as you move from words to a position.,hidden,Check which step the caption describes.
+30,A fair comparison can require changing both records.,moves,Follow both quantities until one matches across records.
+31,A row can skip batches while both amounts still change by the same factor.,hidden,Compare each row to the first one.
+32,Reversing a jump undoes the change in both columns.,moves,Read the direction before checking the factor.
+33,Two aligned marks become distances measured in different directions.,moves,Trace the first distance across before turning upward.
+34,The missing quantity determines what information to request.,hidden,Distinguish a stated amount from a choice used to test the result.
+35,"One block counts several objects, and the total covers both categories.",hidden,Trace the entire strip before sharing the count.
+36,A third column can track the whole as both parts change.,hidden,Read each row across before comparing the rows.
+37,Changing one assumption can change the estimate without changing the method.,many tries,Keep the other choices fixed when testing a change.
+38,A point keeps the order of the table even when the axes use different steps.,hidden,Check the two distances against the student’s own scales.
+39,The total fixes a point that a proposed pair might miss.,hidden,Compare at the same horizontal position.
+40,The quantity reduced to one determines which way to divide.,hidden,Trace from one mark to its partner and read both units.
+41,One edge can have two different readings.,picture is enough,Line up both zero marks with the same endpoint.
+42,The endpoints stay fixed as the step length changes.,moves,Trace a single step across each group of three.
+43,A factor can undo a change of units without changing the length.,hidden,Read the same pair of marks in both directions.
+44,A higher speed and a higher price per item have different consequences.,hidden,Name which side of each target meets the need.
+45,The two marks labeled one stand for different quantities.,hidden,Trace from each one to its partner on the opposite line.
+46,Both numbers can change while their quotient stays fixed.,many tries,Undo the shared multiplier before comparing quotients.
+47,Adding interval lengths produces distance while sharing distance across seconds produces speed.,hidden,Read the label for one jump and then for the full span.
+48,A lower price per meter can require buying more than the job needs.,hidden,Compare the first sufficient purchase with the amount actually needed.
+49,The same operation can produce different units depending on the quantities.,hidden,Read the requested quantity before checking the label.

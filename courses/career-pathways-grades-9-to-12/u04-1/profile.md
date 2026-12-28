@@ -20,7 +20,7 @@ Room Blue       Room Bl ue        join letters
 
 Proofreaders compare headings and spacing. Typical entry here is a diploma. The print certificate requires the binding lab. Its modules run in order, eleven weeks at $125 then twenty-one at $175.
 
-East shop, 2026. Hourly pay in order, $16, $18, $20, $23, $26. West shop, 2026. Hourly pay in order, $17, $18, $22.
+East shop, 2026. Hourly pay in order, $16, $18, $20, $23, $26. West shop, 2026. Hourly pay in order, $17, $18, $22. Lake shop, 2026. Hourly pay in order, $14, $15, $19.
 
 The team marked 16 of 80 proofs.
 
