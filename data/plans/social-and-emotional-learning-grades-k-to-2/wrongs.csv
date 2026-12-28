@@ -603,3 +603,45 @@ s10-P104-1,Cups an ear during the pause.,,,x,Wait for the entire idea.
 s10-P94-4,Points to Bea’s place.,,,C,Look for the sailor who still holds a sail.
 s10-P94-5,I want to add my spare sail.,,,C,Watch the drawing as it is made. Accept any thought that fits what Bea can see.
 s10-P97-4,The helper likes standing far away.,,,x,"Accept equivalent reasons based on the builder's reply, including wanting to try alone."
+s11-X105,Shouts in both.,,,B,A contrast fitting both activities. Accept soft then bright voice or two quiet gestures with different reach.
+s11-X106,I like singing.,,,A,"Both singing group and runners, in any words or signs. Exclude unsupported groups."
+s11-X106,Choir and book club.,,,I,"Both singing group and runners, in any words or signs. Exclude unsupported groups."
+s11-X107,Shouts hello from our class.,,,B,Class identified within a quiet greeting. Accept a small wave with a class sign.
+s11-X107,Whispers hello from our family.,,,I,Class identified within a quiet greeting. Accept a small wave with a class sign.
+s11-X108,I'll say there never was one so you won't worry.,,,D,Owns loss and links telling to a possible reaction or responsibility accepted. A delay from the loss alone is insufficient.
+s11-X108,I lost it.,,,J,Owns loss and links telling to a possible reaction or responsibility accepted. A delay from the loss alone is insufficient.
+s11-X109,"Sorry, then nothing.",,,C,Regret plus a useful fix such as smoothing or helping redraw.
+s11-X109,Smooths it silently.,,,K,Regret plus a useful fix such as smoothing or helping redraw.
+s11-X110a,Sorry alone.,,,C,Regret and restoring the ribbon or a useful equivalent.
+s11-X110a,Gives it back silently.,,,K,Regret and restoring the ribbon or a useful equivalent.
+s11-X110b,I'll say it blew away so you won't worry.,,,D,Owns use plus a reaction to hearing or responsibility accepted by telling. Score independently of repair.
+s11-X110b,I used it.,,,J,Owns use plus a reaction to hearing or responsibility accepted by telling. Score independently of repair.
+s11-X111,Put them there.,,,F,Invites a different placement or way to free space. No reply required.
+s11-X112,Another rock hand.,,,L,"Any one point up, down, left or right, including an arrow or equivalent sign."
+s11-ET,Orders the partner to build without asking.,,,F,"Genuine question and trial of a distinct suggestion against that partner's record. Accept a fallen trial and any equivalent sketch. If no different suggestion comes, arrange a new turn. Leave unclear requests blank."
+s11-ET,Hears two stacks and builds only the original one.,,,H,"Genuine question and trial of a distinct suggestion against that partner's record. Accept a fallen trial and any equivalent sketch. If no different suggestion comes, arrange a new turn. Leave unclear requests blank."
+s11-E3a,"Sorry, then leaves.",,,C,Regret plus useful restoration or offer of fresh chalk to redraw. Direct a puppet privately on the screened board.
+s11-E3a,Redraws without apology.,,,K,Regret plus useful restoration or offer of fresh chalk to redraw. Direct a puppet privately on the screened board.
+s11-EF,Cal can watch while yesterday's players take turns.,,,G,Cal barred by past attendance and an effective rule opening participation. Accept an equivalent pictured explanation. Count once before class discussion.
+s11-E3b,"Sorry, then puts it away.",,,C,Regret and a useful fix such as unfolding or offering replacement. Direct a puppet privately on the screened board.
+s11-E3b,Unfolds it silently.,,,K,Regret and a useful fix such as unfolding or offering replacement. Direct a puppet privately on the screened board.
+s11-E1,Ty likes plants.,,,A,"Any two or more distinct supported groups of garden club, chorus and family linked to Ty. Leave spare circles empty."
+s11-E1,Garden club and soccer team.,,,I,"Any two or more distinct supported groups of garden club, chorus and family linked to Ty. Leave spare circles empty."
+s11-E2,Shouts hello and rushes over.,,,B,"A quiet greeting and suitable wait, including sitting quietly beside the adult."
+s11-E4,I'll blame the wind so you won't be upset with me.,,,D,Owns leaving it out and names a plausible reaction to hearing or responsibility taken on by telling. Damage alone is insufficient. No apology required.
+s11-E4,I left it out.,,,J,Owns leaving it out and names a plausible reaction to hearing or responsibility taken on by telling. Damage alone is insufficient. No apology required.
+s11-E5,Ira learned the yarn target and Lee learned pebble scoring.,,,E,Attribute both new moves to their learners. Accept a drawing or description of each.
+s11-E6,Uma can't join because she doesn't know it. Only people who know it may play.,,,G,Connect Uma's exclusion to missing story knowledge and replace that barrier with a way in.
+s11-E7,Taller sides with the same narrow bottom.,,,H,"Wider bottom relative to the first boat, drawn or described. No other change required."
+s11-X115a,Likes sketching.,,,A,Both hiking club and band without an unsupported group.
+s11-X115a,Band and choir.,,,I,Both hiking club and band without an unsupported group.
+s11-X115b,Yells hello.,,,B,Any quiet greeting fitting pretend sleep.
+s11-X115c,Sorry alone.,,,C,Regret and a useful offer to restore the score.
+s11-X115c,Restores it silently.,,,K,Regret and a useful offer to restore the score.
+s11-X115d,I'll blame the bell so you won't be mad.,,,D,"Owns forgetting and names a cost of admitting it, including responsibility accepted."
+s11-X115d,I forgot.,,,J,"Owns forgetting and names a cost of admitting it, including responsibility accepted."
+s11-X115e,Dot learned folding and Vic learned balancing.,,,E,Both new actions attributed to their learners.
+s11-X115f,Plays scissors again.,,,L,"Any one point up, down, left or right, or equivalent sign."
+s11-X115g,Only gold gets in.,,,G,Connect Pip's exclusion to color and give a rule letting Pip play.
+s11-X115h,Orders a change without asking.,,,F,"An actual invitation and a move matching the partner's different idea. Use the partner's slip for comparison. If no new idea comes, provide another turn."
+s11-X115h,Hears ring and returns to a row.,,,H,"An actual invitation and a move matching the partner's different idea. Use the partner's slip for comparison. If no new idea comes, provide another turn."
