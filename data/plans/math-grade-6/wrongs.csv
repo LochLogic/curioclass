@@ -354,7 +354,7 @@ s03-P3a,About 2700 quarts using 27 quarts per square foot for about 100 square f
 s03-P3b,2916 quarts from 27 quarts per square foot.,108*27,2916,A,Gives the reciprocal number with the original rate's units.
 s03-P3c,The quart can has a lower rate because $7 is less than $24.,,,K,Chooses a smaller package price without comparing equal amounts.
 s03-P3d,Buy one quart because $7 is less than $24.,,,K,Chooses a smaller package price without comparing equal amounts.
-s03-P1c,16 gallons.,4*4,16,C,Uses the conversion factor in reverse.
+s03-P1c,4 × 4 gives 16 gallons.,4*4,16,C,Uses the conversion factor in reverse.
 s03-P4a,25 square feet of accent.,25,25,F,Treats the percentage number as the measured quantity.
 s03-P4b,25 quarts for accent because it says 25%.,25,25,F,Treats the percentage number as the measured quantity.
 s03-S1,35 kilometers because both numbers increase by five.,30+5,35,B,Adds equally to both quantities to preserve a ratio.
