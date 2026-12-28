@@ -510,3 +510,185 @@ c2-X78,The threshold is fixed at 126 forever.,,,R,Use only when the response sho
 c2-X78,The row proves a gain throughout the orchard.,,,Q,Use only when the response shows this error.
 c2-X78,The 41 mites establish full recovery.,,,N,Use only when the response shows this error.
 c2-X78,Fanning alone must explain the extra hatchlings.,,,O,Use only when the response shows this error.
+s06-X79,Genes float over separately from chromosome DNA.,,,A,Review the evidence for this link only.
+s06-X80,X must code for a protein because every stretch does.,,,B,Review the evidence for this link only.
+s06-X80,Flexible fins lack F.,,,C,Review the evidence for this link only.
+s06-X81,The rooms prove heat causes gray.,,,H,Review the evidence for this link only.
+s06-X82,The exchange invented N.,,,D,Review the evidence for this link only.
+s06-X83,The first change killed the plant.,,,E,Review the evidence for this link only.
+s06-X83,All 14 passed their changes on.,,,F,Review the evidence for this link only.
+s06-X84,Exchange created an allele.,,,D,Review the evidence for this link only.
+s06-X84,Shell changes reached offspring.,,,F,Review the evidence for this link only.
+s06-X84,Growth proves mutation.,,,G,Review the evidence for this link only.
+s06-X85,The first four must include two yellow.,,,I,Review the evidence for this link only.
+s06-X86,Each group of four must have three black.,,,I,Give 3 to 1 from the pairings that are not yellow. Say this litter does not disprove the rules because a small count can vary by chance.
+s06-X87,Use the tray count as each length.,,,J,Review the evidence for this link only.
+s06-X88,A pod measured seven millimeters.,,,J,Review the evidence for this link only.
+s06-X88,All differences must be inherited.,,,K,Review the evidence for this link only.
+s06-X89,Taller plants must have mutated.,,,G,Review the evidence for this link only.
+s06-X89,Genes alone explain this spread.,,,K,Review the evidence for this link only.
+s06-X90,Recombination invents versions.,,,D,Review the evidence for this link only.
+s06-X90,Depth rewrote the DNA.,,,G,Review the evidence for this link only.
+s06-X91,Exactly five must show it.,,,I,Review the evidence for this link only.
+s06-X91,Warmth alone caused larger size.,,,H,Review the evidence for this link only.
+s06-E1,Genes travel apart from DNA.,,,A,Review the evidence for this link only.
+s06-E1,U must encode a protein because all DNA does.,,,B,Review the evidence for this link only.
+s06-E1,Leaves lack P.,,,C,Review the evidence for this link only.
+s06-E1,Darker petals prove the variant caused it.,,,H,Review the evidence for this link only.
+s06-E2,Ab requires a new allele.,,,D,Review the evidence for this link only.
+s06-E2,Every variant dies.,,,E,Review the evidence for this link only.
+s06-E2,The leaf change passes on.,,,F,Review the evidence for this link only.
+s06-E2,Height proves mutation.,,,G,Review the evidence for this link only.
+s06-E3,Exactly 54 must be purple.,,,I,Review the evidence for this link only.
+s06-E3,Peak plants measure 12 cm.,,,J,Review the evidence for this link only.
+s06-E3,All spread is genetic.,,,K,Review the evidence for this link only.
+s06-E3,Salt proves mutation.,,,G,Review the evidence for this link only.
+s06-E3,The sample alone proves cause.,,,H,Review the evidence for this link only.
+s06-X94a,Q sits outside DNA.,,,A,Review the evidence for this link only.
+s06-X94a,The regulator must encode protein.,,,B,Review the evidence for this link only.
+s06-X94a,The bud lacks Q.,,,C,Review the evidence for this link only.
+s06-X94b,Pairing made a new allele.,,,D,Review the evidence for this link only.
+s06-X94b,The animal cannot survive.,,,E,Review the evidence for this link only.
+s06-X94b,The scale change must pass.,,,F,Review the evidence for this link only.
+s06-X94c,Eight is impossible.,,,I,Review the evidence for this link only.
+s06-X94c,Eight millimeters long.,,,J,Review the evidence for this link only.
+s06-X94d,Thickness proves mutation.,,,G,Review the evidence for this link only.
+s06-X94d,Wind must be responsible.,,,H,Review the evidence for this link only.
+s06-X94d,Only inherited differences matter.,,,K,Review the evidence for this link only.
+s06-P79-1,Genes float to the pups apart from DNA.,,,A,Accept a tentative explanation linked to the different coats.
+s06-P79-2,A gene travels outside the chromosome DNA.,,,A,Trace both contributions through a protein to the trait.
+s06-P79-3,A curved pod proves which parent supplied the version.,,,H,Distinguish choosing a visible trait from tracing a version.
+s06-P79-4,The tally proves which versions caused the colors.,,,H,Count pups only and distinguish a proposed cause from an observation.
+s06-P79-5,Separate genes arrive after the chromosomes.,,,A,Show both paths and a reason the visible pattern leaves a link uncertain.
+s06-P80-1,It belongs beside the DNA.,,,A,Place the gene within the DNA.
+s06-P80-2,"Muscle must lack the skin genes, so the map differs.",,,C,Identify output despite matching DNA.
+s06-P80-3,The project read a whole reference in one piece.,,,x,Connect an instrument to reading DNA and a decision to a wider effect.
+s06-P80-4,The dot tracks DNA but the gene is separate.,,,A,Match the dot and the letter on the same stretch.
+s06-P80-5,Each letter names a gene outside the DNA.,,,A,Explain both symbols in context and specify the inherited feature.
+s06-P80-6,Muscle lacks the gene.,,,C,Compare output with sequence and leave untested mechanisms open.
+s06-P81-1,All three stretches code for proteins.,,,B,Distinguish a regulatory region from the coding stretch.
+s06-P81-2,Shade must have caused it.,,,H,Name the competing condition.
+s06-P81-3,"Yes, the bench labels settle it.",,,H,Reject the comparison as a test of wind alone.
+s06-P81-4,The outdoor count proves wind causes bending.,,,H,"Separate a test, an observed association and a preference."
+s06-P81-5,A. More plants from the same two groups will prove pot size matters.,,,H,Specify a matched comparison and a measurable response.
+s06-P81-6,What is a puppy?,,,x,Turn a broad question into a specific comparison.
+s06-P82-1,Both tray means prove the light effect.,,,H,Represent both light levels in both trays.
+s06-P82-2,Any change kills the organism.,,,E,Link the possibility of an unchanged trait to retained function.
+s06-P82-3,The exchange adds a new version.,,,D,Predict no change in the set of labels.
+s06-P82-4,The join creates a new lowercase l.,,,D,Keep both untouched copies and trace both exchanged ends.
+s06-P82-5,A different choice from pair two writes new letters on pair one.,,,D,Show both states and contrast an exchange with two independent choices.
+s06-P83-1,The exchange made a new L.,,,D,Trace both letters back.
+s06-P83-2,The final G changed.,,,x,Locate the middle position in the second copy.
+s06-P83-3,Every exposed line passed on a change.,,,F,Use both matched comparisons and the two descendant examples.
+s06-P83-4,Growth proves a mutation.,,,G,Distinguish growth evidence from sequence evidence.
+s06-P83-5,The change must have killed the plant.,,,E,Connect the copying event to survival and the observed descendants.
+s06-P83-6,All 11 passed their changes on.,,,F,Use both counts for the effect and actual offspring for transmission.
+s06-P84-1,No changed plant survived.,,,E,Cite survival with the tracked version.
+s06-P84-2,Shelter alone must be the cause.,,,H,Identify food as an untested alternative.
+s06-P84-3,A plant with any mutation must die.,,,E,Use a survivor to challenge the universal claim.
+s06-P84-4,The exchanged ends created new versions.,,,D,Separate rearrangement from measured sequence changes using the controlled comparison.
+s06-P84-5,The leaf automatically passes the change on.,,,F,Weigh the claim against location and offspring evidence without generalizing beyond the record.
+s06-P85-1,Every shell change passes to young.,,,F,Stop at the last observed cells.
+s06-P85-2,There are only two outcomes because there are two spinners.,,,x,Show all pairs and use the whole set.
+s06-P85-3,Only BE and be are possible.,,,x,Represent all four independent combinations with equal weights.
+s06-P85-4,All cells with B must be black.,,,x,Represent all sixteen equally likely pairings and apply masking first.
+s06-P85-5,Different lengths prove a mutation.,,,G,Trace intact ends and separate growth evidence from sequence evidence.
+s06-P85-6,Every sixteen births must have exactly those counts.,,,I,Count all cells and explain a shared outcome with different pairings.
+s06-P85-7,Bbee is black because it has B.,,,x,Use the coat rule and list two equally likely contributions for each dog tried.
+s06-P85-8,Be with be is black because it has B.,,,x,"Show eight equally likely pairings, apply the coat rule and give all three chances."
+s06-P86-1,Chocolate must come next.,,,I,Reset both contributions despite the observed colors.
+s06-P86-2,One patch represents every site.,,,x,Identify the restricted sampling area.
+s06-P86-3,The next litter must complete the pattern.,,,I,Multiply each share by 32 and distinguish an expectation from a quota.
+s06-P86-4,The counts must exactly equal their averages.,,,I,Record predictions before results and compare all three pooled counts to expectations.
+s06-P86-5,All four yellow cells must be bbee.,,,x,Name different combinations that all have ee and use them to reject the claim.
+s06-P86-6,The second litter had to make up for the first.,,,I,"Give both sets of expected counts, compare the observed counts for all three colors and name chance."
+s06-P87-1,The pooled counts must match.,,,I,Use one pooled result and allow for variation.
+s06-P87-2,Five is the middle width.,,,J,"Use labeled axes, the central width and the difference between extremes."
+s06-P87-3,Use the number of beans as the length.,,,J,Read the aligned endpoint and correct the tilt.
+s06-P87-4,Enter the tray count as each length.,,,J,"Specify sampling, common endpoints, rounding, a recheck and a record of every seed."
+s06-P87-5,A mark adds one millimeter to the bean.,,,J,Separate length units from the number of beans.
+s06-P88-1,The bean is 5 mm long.,,,J,Distinguish a new count from an individual length.
+s06-P88-2,The corner tells us about all stems.,,,x,Keep the first observation while widening the claim.
+s06-P88-3,The length goes up two millimeters.,,,J,Count both beans in the same bin.
+s06-P88-4,Each bean measures ten because the tray has ten.,,,J,Use the agreed rule and reconcile the row with ten readings.
+s06-P88-5,All the spread must come from genes.,,,K,Label origin and both axes. Account for 100 readings. Describe a reasonable center and range with units and a sampling reason.
+s06-P89-2,The height gives the length of one bean.,,,J,Use the corresponding value and its count.
+s06-P89-3,Light alone must explain it.,,,H,Name the watering difference.
+s06-P89-4,A difference between any two means proves cause.,,,H,Refer to assignment and matched conditions.
+s06-P89-5,Each mean angle counts plants.,,,J,Label both quantities and plot the means over the measured interval.
+s06-P89-6,Each rise is four so the slope is four.,,,x,"Divide both rises by the change in depth, give the intercept and say it lies outside the study."
+s06-P89-7,B is supported because the table says 29.,,,x,"Judge all three claims and tie each reason to assignment, the mean or the single genotype."
+s06-P90-1,Longer shoots show that DNA changed.,,,G,Identify the missing sequence evidence.
+s06-P90-2,The shape changes the color directly.,,,x,Link shape to binding and then to pigment.
+s06-P90-3,Recombination must make a new e.,,,D,Trace both inherited copies.
+s06-P90-4,Did the gene travel separately from the DNA?,,,A,Ask about a traceable relationship on the strip.
+s06-P90-5,The spread of bean lengths proves that all variation is inherited.,,,K,Link chromosome instructions and the cross to the tally. Distinguish possible variation sources from evidence for this litter.
+s06-P91-1,The exchange made a new allele.,,,D,Track both original marks.
+s06-P91-2,There are 51 individuals per plot.,,,x,Report the mean with its sampling unit.
+s06-P91-3,A high bud count proves which parent passed the version.,,,H,Identify inheritance evidence that could distinguish the parents.
+s06-P91-4,Different output proves a mutation.,,,G,Distinguish protein output from a sequence change.
+s06-P91-5,The second draw must contain four upright seedlings.,,,I,Compare each count to its expectation and allow sample variation.
+s06-P91-6,The bigger harvest proves that water did it.,,,H,Give a matched watering comparison and a separate marker comparison for transmission.
+s06-P91-7,Longer light explains the upright leaves.,,,H,"Answer all three claims with chance, the single genotype and the separate records."
+s06-P91-7,A correct model would give exactly five.,,,I,"Answer all three claims with chance, the single genotype and the separate records."
+s06-P94-1,More algae in the shaded pool proves shade caused the difference.,,,H,Hold depth fixed when testing shade.
+s06-P94-2,The low-output cell lost the gene.,,,C,Account for both the matching DNA and the difference in use.
+s06-P94-3,Exchange must have made a new allele.,,,D,Contrast the preserved labels with the surviving copying change.
+s06-P94-4,The seeds now measure nine millimeters.,,,J,Distinguish the combined frequency from the measured length.
+s06-P94-5,The first comparison isolates shade.,,,H,Use the allocation and the fixed condition.
+s06-P94-6,The gene rides beside the DNA.,,,A,Place the gene within the DNA and give the known job of each stretch.
+s06-P94-6,The unknown stretch must code for a protein.,,,B,Place the gene within the DNA and give the known job of each stretch.
+s06-P94-7,The petal change must reach the seeds.,,,F,End the petal path and continue the pollen path toward a seed.
+s06-P94-8,The third tray has to match the average.,,,I,Use the two unequal trays to show that a random tray need not match the average.
+s06-P94-9,Different leaves prove a mutation.,,,G,Use the matching DNA against the mutation claim and the unequal leaves against the genes-alone claim.
+s06-P94-9,Only genes can change leaf size.,,,K,Use the matching DNA against the mutation claim and the unequal leaves against the genes-alone claim.
+s07-X95,The upper fish alive today became the lower fish,,,A,Link the hinge to shared descent and explain how inheritance could produce the local pattern. Accept other defensible proposals.
+s07-X95,The cave made the fish grow the armor they needed,,,C,Link the hinge to shared descent and explain how inheritance could produce the local pattern. Accept other defensible proposals.
+s07-X96,The matching chain proves the GGT group produced the newcomer,,,A,Place both living tips on a closer fork and support it with both sequences.
+s07-X97,L must be N’s living ancestor,,,A,Compare each source with the grouping and identify what the missing shoulders leave open.
+s07-X98,Living V gave rise to W,,,A,"Label the favored pair, agreement, counterevidence and fossil limit. Give a credible condition for changing the branch."
+s07-X98,A theory is a guess,,,B,"Label the favored pair, agreement, counterevidence and fossil limit. Give a credible condition for changing the branch."
+s07-X99,The cracks made each head narrow as needed,,,C,"Connect excess offspring, limited sites, inherited access and unequal reproduction to the forecast despite tied survival."
+s07-X99,"Both types survived, so they were equally successful",,,E,"Connect excess offspring, limited sites, inherited access and unequal reproduction to the forecast despite tied survival."
+s07-X100,The thickened pads must pass on,,,D,Identify the study and mark both transmission under common care and differential output.
+s07-X100,Fast water supplied the needed change,,,C,Identify the study and mark both transmission under common care and differential output.
+s07-X101,Shade invents the needed curl,,,C,Connect all four factors to the shift and mark the transmission break.
+s07-X101,Leaf injury would pass automatically,,,D,Connect all four factors to the shift and mark the transmission break.
+s07-X102,A bigger count of wide claws would prove a larger share by itself,,,G,"Use the share, middle, peak and family evidence to judge support."
+s07-X102,Every wide animal leaves young,,,H,"Use the share, middle, peak and family evidence to judge support."
+s07-X103,One striped stem guarantees offspring,,,H,Support a qualified direction numerically. A count of changes or a mean comparison works.
+s07-X104,The same roots win everywhere,,,F,Connect opposite frequency shifts to transmission and reproductive advantage in each soil.
+s07-X105,Every carrier reproduces,,,H,"Use all runs and their mean, both variant changes and the reproductive link to qualify the claim."
+s07-X105,Shade success proves a universal benefit,,,F,"Use all runs and their mean, both variant changes and the reproductive link to qualify the claim."
+s07-X106,Put one living glider at the fork,,,A,Plan words and an illustration connecting all three lines to a shared fork. Accept other layouts.
+s07-X107,The three changes prove D gave rise to F,,,A,Replace the middle claim with a supported branch and numerical contrast.
+s07-X108,Mud supplied the change they needed,,,C,"Link shared structure, timing and unequal transmission to a population shift that walking alone cannot explain."
+s07-X108,Exercise must pass to young,,,D,"Link shared structure, timing and unequal transmission to a population shift that walking alone cannot explain."
+s07-X109,"Sixteen is larger, so the share rose",,,G,Keep the ancestry inference and compare both fractions in the corrected account.
+s07-X110,One living lineage produced the other,,,A,Join branching evidence and four factors to a repeated comparison of both measures in each setting.
+s07-X110,Survival settles success,,,E,Join branching evidence and four factors to a repeated comparison of both measures in each setting.
+s07-X110,One shell must win everywhere,,,F,Join branching evidence and four factors to a repeated comparison of both measures in each setting.
+s07-E1,T descended from living S,,,A,"12 points. Two for the closer fork with living tips. One each for interpreting DNA, amino acids, anatomy, development, fossil order and agreement across independent lines. Count related molecular records as one line for independence. One each for a numerical contrast, theory as repeatedly tested explanation, investigation with possible revision and consistent laws."
+s07-E1,A theory is a guess,,,B,"12 points. Two for the closer fork with living tips. One each for interpreting DNA, amino acids, anatomy, development, fossil order and agreement across independent lines. Count related molecular records as one line for independence. One each for a numerical contrast, theory as repeatedly tested explanation, investigation with possible revision and consistent laws."
+s07-E2,Wetness supplied needed ridges,,,C,"16 points. Two each for growth beyond replacement, inherited variation, competition over limited prey and unequal reproduction shifting contributions. Within variation count both sources together for one and prior inheritance for one. One each for grip, capture, matched offspring evidence and rebutting directed change. Two for lost transmission and consequence. Two for a measurable contrast and controls. Accept equivalent tests."
+s07-E2,Use passes automatically to young,,,D,"16 points. Two each for growth beyond replacement, inherited variation, competition over limited prey and unequal reproduction shifting contributions. Within variation count both sources together for one and prior inheritance for one. One each for grip, capture, matched offspring evidence and rebutting directed change. Two for lost transmission and consequence. Two for a measurable contrast and controls. Accept equivalent tests."
+s07-E2,Survival alone settles success,,,E,"16 points. Two each for growth beyond replacement, inherited variation, competition over limited prey and unequal reproduction shifting contributions. Within variation count both sources together for one and prior inheritance for one. One each for grip, capture, matched offspring evidence and rebutting directed change. Two for lost transmission and consequence. Two for a measurable contrast and controls. Accept equivalent tests."
+s07-E3,The variant always helps,,,F,Six points. For each contrast give one for numerical comparison and one for interpreting reproductive differences. One for conditional inherited adaptation and one for the causal limit.
+s07-E4,The larger count proves a larger share,,,G,"Six points. One each for plotting both values on the labeled scale, the two correct shares, median comparison, range comparison, five increases with mean and a qualified inference. Accept consistent plotting of own shares. Count each error once."
+s07-E4,Every high-ridge adult will reproduce,,,H,"Six points. One each for plotting both values on the labeled scale, the two correct shares, median comparison, range comparison, five increases with mean and a qualified inference. Accept consistent plotting of own shares. Count each error once."
+s07-P107-1,My figure shows living P giving rise to Q,,,A,"Written feedback only. Check a coherent written, labeled graphic, numerical and spoken explanation using the assigned records at their own scales. Check explaining the mapping limit and proposing a matched pressure test in the talk."
+s07-P107-1,Reduced armor is always best,,,F,"Written feedback only. Check a coherent written, labeled graphic, numerical and spoken explanation using the assigned records at their own scales. Check explaining the mapping limit and proposing a matched pressure test in the talk."
+s07-E5,My figure shows living P giving rise to Q,,,A,"One point for a coherent written, labeled graphic, numerical and spoken explanation using the assigned records at their own scales. One for explaining the mapping limit and proposing a matched pressure test in the talk. Score only once on day 111."
+s07-E5,Reduced armor is always best,,,F,"One point for a coherent written, labeled graphic, numerical and spoken explanation using the assigned records at their own scales. One for explaining the mapping limit and proposing a matched pressure test in the talk. Score only once on day 111."
+s07-P103-1,The larger count alone proves a greater share,,,G,"Written feedback only. Check accurate displays with labeled shares. Check median, range and shape comparisons. Accept consistent comparisons from own plots after one plotting error. Probability is unscored."
+s07-E6,The larger count alone proves a greater share,,,G,"One point for accurate displays with labeled shares. One for median, range and shape comparisons. Accept consistent comparisons from own plots after one plotting error. Probability is unscored. Score only once on day 111."
+s07-P105-1,The highest reading settles every habitat,,,F,Written feedback only. Check all six paired comparisons including the unchanged baseline. Check revising the universal claim through unequal reproduction and inheritance across generations. Avoid inferring output in the stable row.
+s07-E7,The highest reading settles every habitat,,,F,One point for all six paired comparisons including the unchanged baseline. One for revising the universal claim through unequal reproduction and inheritance across generations. Avoid inferring output in the stable row. Score only once on day 111.
+s07-X112a,One living swimmer produced the other,,,A,Link fossil timing and repeated evidence to shared descent.
+s07-X112a,Repeated tests leave only a guess,,,B,Link fossil timing and repeated evidence to shared descent.
+s07-X112b,Need produced the calls,,,C,Link competition and existing inherited differences to output despite survival.
+s07-X112b,Practiced calls must pass on,,,D,Link competition and existing inherited differences to output despite survival.
+s07-X112b,Short callers succeed most because they live longer,,,E,Link competition and existing inherited differences to output despite survival.
+s07-X112c,Deep cups always win,,,F,Predict the direction in wind through inherited reproductive differences.
+s07-X112d,Higher counts mean a higher share,,,G,Compare both shares and separate group change from individual fate.
+s07-X112d,Every unmarked adult reproduced,,,H,Compare both shares and separate group change from individual fate.

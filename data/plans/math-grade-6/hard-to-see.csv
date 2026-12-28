@@ -48,3 +48,25 @@ day,idea,kind,note
 47,Adding interval lengths produces distance while sharing distance across seconds produces speed.,hidden,Read the label for one jump and then for the full span.
 48,A lower price per meter can require buying more than the job needs.,hidden,Compare the first sufficient purchase with the amount actually needed.
 49,The same operation can produce different units depending on the quantities.,hidden,Read the requested quantity before checking the label.
+50,A comparison can extend past the reference amount.,hidden,Keep the spacing constant across the whole mark.
+51,The known amount can sit inside the scale.,moves,Move both labels the same number of equal steps.
+52,Each block carries both a share of the whole and an amount.,picture is enough,Compare two labels along a single bracket.
+53,The same share acts on different amounts as the whole changes.,hidden,Identify the full span before comparing jumps.
+54,The reference area includes the unshaded squares.,picture is enough,Trace the outside before counting the inside rows.
+55,One multiplier acts on both entries of a ratio.,hidden,Reverse a change on both rows to check the whole.
+56,The amount used as the reference may be the smaller number.,hidden,Keep the 100% mark fixed when extending the line.
+57,The purchase depends on the area after both dimensions are converted.,hidden,Track how the chosen dimensions affect later quantities.
+58,One comparison lacks a whole and the other lacks a percentage.,hidden,Check which quantity the student identifies as the reference.
+59,An amount found in one calculation can be a part of another whole.,hidden,Identify the reference anew before comparing.
+60,A single group can be longer than the available strip.,hidden,Look for the effect of the long group as well as the short one.
+61,The divisor can name a count or the size of one group.,hidden,Look at the unit on the second line.
+62,In a group-count question the smaller number can be the dividend.,picture is enough,Check the label for x against the full bracket.
+63,The same length can have different counts if the measuring part changes.,picture is enough,Look for equal spaces continuing past each whole.
+64,A leftover keeps its size when the name of its unit changes.,hidden,Look for a leftover measured against one complete group.
+65,A jump spans several spaces and ends where the next jump starts.,moves,Check that the product uses the same jumps as the tape.
+66,One serving and one cup end at different marks.,hidden,Look for the length that stands for one group.
+67,One small part must be repeated past the known total.,moves,Look for equal steps beyond the known amount.
+68,The same product can check two answers with different units.,hidden,Look for different units on the two results.
+69,Multiplying by the denominator counts little parts before they are grouped.,hidden,Look for why the chosen factor leaves the unknown alone.
+70,The reciprocal belongs to the divisor even when the dividend looks easier to invert.,many tries,Look for a reason for each conversion and for the reciprocal.
+71,A path label can measure just the completed part.,hidden,Distinguish the fraction completed from the distance it covers.
