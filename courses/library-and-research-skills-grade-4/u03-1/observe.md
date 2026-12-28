@@ -1,0 +1,50 @@
+---
+piece: blank
+course: library-and-research-skills-grade-4
+unit: 3.1
+version: draft
+credit: Curio Class
+---
+# Schoolyard changes
+
+Number ____
+
+Invented practice. Match the three jobs you hear to their work.
+
+Map ____ Wet marks ____ Total ____
+
+Rewrite each question to invite an idea. Star three for the interview.
+
+Look by the gate?
+
+______________________________________
+
+Write a date?
+
+______________________________________
+
+Compare two pictures?
+
+______________________________________
+
+Use a sketch?
+
+______________________________________
+
+Steps
+
+______________________________________
+
+Adult initials ____
+
+What they said by role, first two turns
+
+______________________________________
+
+
+
+______________________________________
+
+Detail to follow ____ Reply __________
+
+Keep the last note private.
