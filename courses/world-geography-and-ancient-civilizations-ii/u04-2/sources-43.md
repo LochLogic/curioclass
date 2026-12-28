@@ -17,7 +17,9 @@ Mountain ridge  ∧ gap ∧
            • Khotan · · · • Miran
 ```
 
-Dots on the southern rim show oasis stops. The gap illustrates a pass. Positions are approximate. Trace the first stage west from Dunhuang and a crossing through the ridge. The route history describes towns along the desert rim. Caravans needed food for animals as well as water.
+Dots on the southern rim show oasis stops. The gap illustrates a pass. Positions are approximate. Trace the first stage west from Dunhuang and a crossing through the ridge.
+
+**Route history** Roads west from Dunhuang went around the desert. The southern road linked oasis towns along its rim. Caravans needed water there and food for their animals.
 
 *Trade Routes, Horses and Camels and Life on the Road. Original schematic and paraphrase.*
 

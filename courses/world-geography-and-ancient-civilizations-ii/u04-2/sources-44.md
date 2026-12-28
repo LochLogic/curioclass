@@ -33,6 +33,6 @@ Silk • Action and places __________________ What this shows __________________
 
 Iron • Action and places __________________ What this shows __________________
 
-Box the limit of each claim and the evidence needed to show who governed or where rule ended.
+Box each claim’s limit and the evidence needed.
 
 Evidence ________________________________________________________________
