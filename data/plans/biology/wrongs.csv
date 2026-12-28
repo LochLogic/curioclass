@@ -706,18 +706,18 @@ s07-P99-1,One tip belongs at the base of the other.,,,A,Locate the shared point 
 s07-P99-2,JJ,,,x,Take one version from each choice.
 s07-P99-3,Count only the adults still alive.,,,E,Count descendants from each group.
 s07-P99-4,Long flowers made all the tongues grow longer.,,,C,Compare both outputs with the prediction. Accept a corrected forecast.
-s07-P99-5,The need for nectar creates a new inherited tongue length.,,,C,"Connect growth, inherited variation, competition and unequal contributions. Change access while keeping supply comparable."
-s07-P100-1,Scarcity made narrow heads appear as needed.,,,C,Place both widths before the shortage.
+s07-P99-5,Thirst gives each plant deeper inherited roots.,,,C,"Link excess seedlings, competition for water, inherited access and unequal output to a directional forecast with evidence. Test access at fixed supply in matched groups."
+s07-P100-1,Scarcity made narrow heads appear as needed.,,,C,Order both widths before scarcity and exclude the later shortage as their origin.
 s07-P100-2,Fewer injuries establish reproductive success.,,,E,Identify the missing descendant comparison.
 s07-P100-3,The new situation gives every parent the strength it needs.,,,C,Connect a prediction to changed access. Allow any reasoned forecast.
 s07-P100-4,The open pods removed the inherited trait itself.,,,x,Identify the lost advantage using both comparisons.
-s07-P100-5,Strength must spread because the adults survive.,,,E,Limit the forecast to equal output and isolate access.
-s07-P100-6,Practice by the parents must make the young stronger.,,,D,Distinguish prior inheritance from a claim about use.
-s07-P101-1,Fast water produced the needed stiffness.,,,C,Order the inherited difference before the swimming challenge.
+s07-P100-5,Curved bills must spread because the adults survive.,,,E,Use both comparisons to limit the forecast to equal output. Isolate access and compare output under matched conditions.
+s07-P100-6,Practicing at the tube must make the young inherit curved bills.,,,D,Use the earlier inherited shapes to evaluate the claim about use.
+s07-P101-1,Fast water produced the needed stiffness.,,,C,Place the stiffness difference before first exposure and rule out that exposure as its origin.
 s07-P101-2,A scratch automatically passes on.,,,D,Distinguish possible transmission from a change confined to the wound.
-s07-P101-3,A lake predator must have created the needed armor.,,,C,Separate the supported links from the untested pressure.
+s07-P101-3,The cross proves a predator caused the difference.,,,C,"Mark the body and applicable cross links supported and the pressure proposed. With the separate cross, identify the genetic location as unknown."
 s07-P101-4,Count only fish with low coverage.,,,G,Specify the group and the total for each generation.
-s07-P101-5,The lake changed the genes of each fish as needed.,,,C,Connect the fork and cross to a conditional four-factor path. Isolate a proposed pressure in a matched comparison.
+s07-P101-5,The lake changed the genes of each fish as needed.,,,C,"Join the supported fork and applicable cross to excess young, competition, inherited variation and unequal output. Use both counts for conditional shifts. Mark pressure uncertain and isolate it in a matched test. Keep pond results separate from lake evidence."
 s07-P102-1,The torn edge must be inherited too.,,,D,Identify the shape as supported by the family record.
 s07-P102-2,The tallest bar means the center is 2 millimeters.,,,x,"Show labeled counts, middle, symmetry and numerical spread."
 s07-P102-3,The longest share is six because six buds have that length.,,,G,Use the full total and both middle values. Locate the peak.
@@ -726,13 +726,13 @@ s07-P102-5,Five wide leaves by itself proves the share grew.,,,G,"Translate both
 s07-P103-2,Eight is larger so its share is larger.,,,G,Compare both parts with their own totals.
 s07-P103-3,The mean is 19 because it is in the middle.,,,x,Average all three values.
 s07-P103-4,Every long-plumed parent must reproduce.,,,H,Distinguish the individual outcome from the group average.
-s07-P103-5,A mean of 39% guarantees that exact result next time.,,,H,Check the forecast against all runs and compare the mean with the start. Use complementary shares.
+s07-P103-5,A mean of 39% guarantees that exact result next time.,,,H,Accept any advance prediction checked accurately against all three runs. Use complementary shares and compare the mean with the start.
 s07-P104-1,A higher average guarantees young for every parent.,,,H,Use an individual exception to interpret a group average.
 s07-P104-2,Its young must inherit the new angle.,,,D,Limit the inference to this plant during life.
 s07-P104-3,A helpful variant has to increase in every setting.,,,F,Separate physical from living factors and make a forecast for each.
-s07-P104-4,The early type must help in every environment.,,,F,Compare each rise with its flat reference and use reproduction and inheritance. Bound the causal claim.
+s07-P104-4,Late flowering must help everywhere because the variant rose in both trials.,,,F,Compare both increases with flat references. Link greater reproductive output to transmission in each setting and limit the causal claim.
 s07-P104-5,Being inherited guarantees an advantage everywhere.,,,F,Save a reasoned first position. No particular outcome is required.
-s07-P105-2,The larger increase proves the trait helps everywhere.,,,F,Connect each increase to its setting and limit the claim.
+s07-P105-2,The rise to 37% proves an advantage everywhere.,,,F,Match both increases to their conditions and limit the claim.
 s07-P105-3,Exactly seven must occur in every set.,,,x,Multiply 28 by one quarter or give seven as an expectation.
 s07-P105-4,The offspring automatically inherit the bend.,,,D,Identify the short time span or missing inheritance evidence.
 s07-P105-5,Early flowering wins in all settings.,,,F,Compare both outputs within each setting and correct forecasts as needed.
@@ -825,3 +825,19 @@ s08-P123-1,Cold creates the needed inherited coat.,,,A,Place variation before th
 s08-P123-2,One empty roost proves extinction.,,,C,Use the assigned contrast to support a corrected or limited claim. Accept any assigned pathway.
 s08-P123-3,Only the ground affects nests.,,,E,Use the new observation or comparable rates to correct or qualify the assigned inference. Accept any assigned pathway.
 s08-P123-4,I ignored both time intervals.,,,x,Explain how evidence or elapsed time affects the individual inference.
+s07-P100-7,Only access changed.,,,x,Identify both changes and the difficulty separating their effects.
+s07-P99-6,A living tip.,,,A,Select the earlier junction.
+s07-P99-7,A repeat of the match.,,,B,Choose the conflicting tests.
+s07-P100-8,Winter snow.,,,C,Exclude the later snow.
+s07-P100-9,Tie.,,,E,Select M.
+s07-P101-6,Salt rise.,,,C,Select the width difference.
+s07-P101-7,Cuts.,,,D,Select stripes.
+s07-P99-8,"A theory is only a guess, so no test matters.",,,B,"A testable prediction, two independent tests such as sequences and fossil order, and dependable conflicting evidence that warrants reconsideration."
+s07-P100-10,Both contribute equally because both survived.,,,E,The second adult contributes more surviving offspring despite equal survival.
+s07-P101-8,The acquired pads must pass to offspring.,,,D,Fin stiffness tracks parents under common care. The pad record does not establish transmission of acquired thickness.
+s07-P102-6,Chips.,,,D,Choose color.
+s07-P102-7,"No, drought created the thick bill.",,,C,Choose yes.
+s07-P102-8,It counts twelve buds.,,,x,Give the count at the longest length.
+s07-P103-6,Nine is more so the second share is larger.,,,G,Choose the first share.
+s07-P104-6,Both denominators count individual organisms.,,,x,Distinguish all organisms from all copies of the gene.
+s07-P105-6,"No, five young are guaranteed.",,,H,Choose yes.
