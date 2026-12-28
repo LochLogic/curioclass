@@ -9,9 +9,9 @@ credit: Wisconsin college catalogs and US Bureau of Labor Statistics. Facts summ
 
 # Surveying options
 
-Check these figures this school year. Wisconsin catalogs consulted December 2026. Use an invented Wisconsin applicant. Keep school records private.
+Check these figures this school year. Wisconsin catalogs consulted December 2026. Use an invented Wisconsin applicant. Keep school records private. Codes such as U4D match your teacher's source list.
 
-**U4D. Madison College.** Civil engineering technology associate degree. Survey distances and angles. Estimated two years, 65 credits and $11,634.55. For the high school path plan for the deadline, application and official transcript showing completion. Seniors can submit work in progress. Check residency priority, academic preparation and declaration before relying on a place. Completers with at least a 2.0 transfer grade average are listed for admission to a four-year construction management degree at another Wisconsin campus.
+**U4D. Madison College.** Civil engineering technology associate degree. Survey distances and angles. Estimated two years, 65 credits and $11,634.55. For the high school path plan for the deadline, application and official transcript showing completion. Seniors can submit work in progress. Check residency priority, academic preparation and declaration before relying on a place. Transfer to a four-year construction management degree at another Wisconsin campus requires this associate degree and all admission conditions, including at least a 2.0 transfer grade average and good standing at the earlier school.
 
 **U4E. Milwaukee Area Technical College.** Surveying and mapping technical diploma. Learn drawing and surveying in person. High school diploma or equivalent required. Three listed semesters, 25 credits. Check individual prerequisites.
 

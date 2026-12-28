@@ -21,4 +21,4 @@ Release | Lewis describes a written agreement. The enslaver agreed to grant free
 
 Conditions for release and control __________
 
-Choose a household task from each account and explain the difference. Compare descent separately. What did each release require, and what could the person control?
+What differs within each pair? Compare (a) one household task from each account, (b) the two descent rules and (c) the conditions for release and what each person could control. Support each difference with both accounts.
