@@ -257,7 +257,7 @@ s03-X36,Applying a statute makes the decision-maker a legislator.,,,X,The judici
 s03-X37,One chamber can pass an ordinary federal bill alone.,,,M,No. Both chambers must pass identical text before presentment. Conference is optional.
 s03-X38,A whip compels votes.,,,N,No. Whips count and persuade. The Speaker presides in the House. Leaders organize majority business or minority strategy. None has a personal legislative veto.
 s03-X39,Executive agencies can disregard statutes.,,,P,"The secretary heads an executive department, ordinarily in the Cabinet. Carrying out a statute does not authorize rewriting it."
-s03-X40,The House must confirm the ambassador.,,,O,Senate advice and consent must precede this ordinary appointment. For removal the House charges and the Senate tries and must convict.
+s03-X40,The House must confirm the ambassador.,,,O,"No. Nomination alone falls short. The Senate must consent before the President appoints the ambassador. No. The House charges, but removal requires Senate trial and conviction."
 s03-X41,Both can ignore their legislatures.,,,P,Government depends politically on Commons support. The state agency is bound by its law and can face legislative oversight or legal challenge.
 s03-X42,Elastic means any desired power.,,,F,An unnamed sorting method may suitably serve the listed postal power. Means must serve a granted end and respect constitutional prohibitions.
 s03-X43,Proof of a right lets the high court hear any first filing.,,,V,Decline the order. The constitution controls over the statute. Appeals alone give no original jurisdiction here. Proving a right cannot expand that grant.
@@ -355,21 +355,21 @@ s03-P39-7,Command permits unlimited spending.,,,P,"Article II gives the Presiden
 s03-P39-8,Military commanders appropriate the money.,,,x,Congress authorizes spending through appropriations or declares war. Either gives civilians a decision distinct from military command.
 s03-P40-3,Only the enforcing desk makes all laws.,,,A,One desk makes the rule. Another carries it out.
 s03-P40-4,The House charges and removes.,,,E,The Senate tries impeachments.
-s03-P40-5,Inspectors can set aside the law.,,,P,Inspection authority covers public pools during open hours.
+s03-P40-5,Inspectors can set aside the law.,,,P,One hour after closing falls outside the open hours the law allows.
 s03-P40-6,One chamber may override on its own.,,,M,The President returns objections to the originating chamber. It reconsiders first. Each chamber needs two thirds voting with a quorum.
 s03-P40-7,The House approves the appointment.,,,O,"II.2 has presidential nomination, Senate consent and presidential appointment. I.2 and I.3 give House charge and Senate trial with acquittal here. Two thirds present must convict for removal under II.4."
 s03-P40-8,Charging the judge removes the judge.,,,E,The Senate acquitted. II.4 requires conviction after impeachment for removal.
 s03-P40-9,The House could refuse confirmation.,,,O,The Senate could withhold consent under II.2. Also accept the President declining to proceed.
 s03-P41-3,The ruler needs no grant.,,,x,Parliament must grant the tax.
-s03-P41-4,Congress must direct all town staff.,,,U,The council directs the gardeners under the state assignment.
-s03-P41-5,The House gives consent.,,,O,"The President nominates, the Senate consents and the President appoints. The House charges and the Senate tries in impeachment."
-s03-P41-6,Both court systems can generally set aside primary legislation.,,,x,Congress and Parliament legislate. Executive officials and ministers with staff administer. Courts interpret. US courts can test legislation against the Constitution. British courts generally cannot invalidate Acts of Parliament.
-s03-P41-7,Every town needs three national branches.,,,U,English councils have assigned services such as waste management. The town has assigned park work. Neither record establishes a universal local structure.
-s03-P42-3,Any action Congress chooses is listed.,,,F,Borrowing on United States credit.
-s03-P42-4,The tax fell on Congress’s power to pass laws generally.,,,Q,Maryland taxed the national bank operating without a state charter.
-s03-P42-5,The bureau may ignore the state law.,,,P,The bureau can direct the clerk to print maps under the state grant.
-s03-P42-6,Maryland could tax away the lawful national measure.,,,Q,A fiscal grant supports a suitable constitutional bank. That lawful national instrument has federal supremacy against Maryland’s interfering tax.
-s03-P42-7,Congress may choose any goal.,,,F,Means can adapt to a granted end within constitutional limits.
+s03-P41-4,Congress must direct all town staff.,,,U,Underline the council directing gardeners. Circle the state assigning park care to the town.
+s03-P41-5,The House gives consent.,,,O,"The President nominates, the Senate can withhold consent and the President appoints after consent. The House charges and the Senate tries. Sixty of ninety reaches two thirds present, so conviction removes the officer."
+s03-P41-6,Both court systems can generally set aside primary legislation.,,,x,Congress and Parliament legislate. US executives and British ministers direct staff implementing law. Courts interpret law. State authority gives the town park work. An Act of Parliament assigns household waste collection duties to the responsible English councils. No. US courts can refuse to apply unconstitutional laws. British courts generally cannot set aside Acts of Parliament.
+s03-P41-7,Every town needs three national branches.,,,U,English councils have assigned waste services. The town has assigned park work. Neither example establishes one structure for all local governments.
+s03-P42-3,Any action Congress chooses is listed.,,,F,Borrowing on US credit is listed. Creating the repayment office needs further justification.
+s03-P42-4,The tax fell on Congress’s power to pass laws generally.,,,Q,Underline the national bank. Circle the lack of a state charter.
+s03-P42-5,The bureau may ignore the state law.,,,P,The clerk acts on the bureau’s assignment. The state authorizes the bureau to publish maps.
+s03-P42-6,Maryland could tax away the lawful national measure.,,,Q,The critic is mistaken. A bank could receive loan proceeds for Congress under the borrowing power if it respects constitutional restrictions. Supremacy barred Maryland’s interference with this lawful federal instrument. An unauthorized measure would lack that protection.
+s03-P42-7,Congress may choose any goal.,,,F,"Congress may adapt its means by using an unnamed bank to receive loans, but the means must serve the granted borrowing power and obey constitutional limits."
 s03-P42-8,The state could defeat this national measure by taxing it.,,,Q,The decision concerns interference with this lawful national instrument.
 s03-P43-3,The abolition amendment was in the original text.,,,J,The Thirteenth Amendment abolished slavery and displaced that requirement.
 s03-P43-4,State power to tax always prevailed.,,,Q,A bank could serve granted federal powers. Supremacy barred this state interference with the lawful federal measure.
@@ -400,3 +400,7 @@ s03-P31-10,The President allowed the people to write it.,,,A,"“We the People�
 s03-P37-8,Hearing sailors puts the funding into effect.,,,D,"Funding safer navigation can serve general welfare. Congress cannot use the bill to punish named sailors without a judicial trial. If the committee shelves the bill, this route ends before a floor vote. Accept other sound links and outcomes."
 s03-P38-9,Hearing the witnesses enacted the harbor bill.,,,D,Witnesses supply evidence. The committee must decide to report the bill on this route. Both chambers must pass identical text before delivery.
 s03-P36-8,Inspectors and judges are one branch because both apply the law.,,,H,Inspectors carry out law. Judges decide cases.
+s03-P41-5,The House charge removes the officer.,,,E,The House charges. The Senate tries. Sixty of ninety present meets the two-thirds threshold for conviction and removal.
+s03-P41-8,The agency could rewrite its law.,,,P,The secretary headed the department. The agency carried out work assigned by law.
+s03-P41-9,Accountability requires identical branches.,,,U,The Commons holds the government to its need for political support. The town council can check whether gardeners follow its park directions under the state grant.
+s03-P42-9,Every town must have three separate branches.,,,U,No. The grant shows a council directing staff to sweep streets. It establishes no requirement for three separate branches.

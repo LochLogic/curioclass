@@ -8,7 +8,7 @@ credit: ours
 
 # Exit ticket 86
 
-Invented for practice. Both parents are BbEe. A litter has six black pups, one chocolate pup and no yellow pups. A recorder counts only pups that are not yellow. Explain the expected black-to-chocolate ratio in that count and how the litter compares.
+Invented for practice. Both parents are BbEe. A litter has seven black pups, two chocolate pups and no yellow pups. A recorder counts only pups that are not yellow. Use the black-to-chocolate ratio our rules predict for that count to decide whether this litter shows the rules are wrong.
 
 _______________________________
 

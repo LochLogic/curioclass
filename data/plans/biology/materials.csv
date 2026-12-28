@@ -85,6 +85,7 @@ Island repair cards,75,75,board,room,Copy two boxes and write independently afte
 Estuary study,76,76 78,numbered folder,student,Keep the two sides and numbered answers together.,no
 River matrices,77,77 78,numbered folder,student,File the two facing tasks with the numbered reasons.,no
 Response sheet,78,78,numbered folder,student,Use one row per student. Keep the Exit box face down until the signal.,no
+Day 78 revision slip,78,79,numbered folder,student,Filed on day 78 with its private cue. Reopen for the check and the retry.,no
 Ticket 79,79,79 80,numbered folder,student,Keep covered. Use loose paper for extra space.,no
 Ticket 80,80,80 81,numbered folder,student,Keep covered. Use loose paper for extra space.,no
 Ticket 81,81,81 82 93,numbered folder,student,Keep covered. Use loose paper for extra space.,no
@@ -115,8 +116,8 @@ Challenge records,84,84,numbered folder,student,Cover the second record until in
 Cross square,85,85 86 90,numbered folder,student,Copy on paper. Reveal feedback one row at a time.,no
 Covered draws,86,86 87 90,numbered folder,student,Reveal rounds separately.,no
 Ruler views,87,87 88,numbered folder,student,Trace ruler positions.,no
-Tray record,87,87 88 89 90,numbered folder,student,Three per trio. Label supplied data separately.,no
-Class tally,87,87 88 89 90,numbered folder,student,One board grid and one notebook copy each.,no
+Tray record,87,87 88 89 90,numbered folder,student,"Three per trio, on ten numbered notebook lines. Label supplied data separately.",no
+Class tally,87,87 88 89 90,class file,room,One board grid. Students copy the column totals to graph.,no
 Leaf angle panel,89,89 90,numbered folder,student,Keep corrected axes.,no
 Seedling study,91,91,numbered folder,student,Record two independent comparisons.,no
 Greenhouse model side,92,92 94,numbered folder,student,First student page with item 1 only. Collect immediately.,no
@@ -126,7 +127,7 @@ Inheritance repair cards,94,94,numbered folder,student,One group box and one ind
 Council diagram,89,89 90 93 94,secure folder,student,Written cues after day 89. Revise for eight minutes on day 90. Score that revision only.,yes 93
 Bean kit,87,87 88,supply table,group,"Ten dry untreated grocery beans, plastic tray and smooth millimeter ruler per trio. Use supplied pool if unsafe.",no
 Wash supplies,87,87 88,wash area,room,"Ten wash positions with soap and towels, wipes and locally required eye protection. Otherwise use paper.",no
-Cross feedback,85,85 86 87 88,teacher folder,room,Cover until each prediction.,no
+Cross feedback,85,85 86 87 88 89,teacher folder,room,Cover until each prediction.,no
 Evolution notebook,95,95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112,desk,student,"Numbered folder, pencil, loose leaves and half slips. Close notes for day 111.",no
 Evidence board,95,95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 112,covered board,room,Cover upcoming records and predictions separately. Provide paper boards for simultaneous answers.,no
 Fish outlines,95,95 97 98 101 107 108 109 110,covered board,room,One comparison and cross summary. Keep the cross covered until day 101.,no

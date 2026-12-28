@@ -26,6 +26,6 @@ Add a column for each rounded length in millimeters. Extend the table as needed.
 | 10 | | | | | | ___ |
 | All | | | | | | ___ |
 
-Graph the counts on loose paper.
+Graph the counts in your notebook.
 
 Center ______   Range ______   One sampling limit ___________________

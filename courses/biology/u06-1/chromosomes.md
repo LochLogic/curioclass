@@ -27,6 +27,6 @@ Enlargement of a different stretch
 
 B and b in this model mean ____________________
 
-Replace a vague phrase in “Where did it come from?”
+Replace the vague words in “Did the next pup get it too?”
 
 ________________________________________________
