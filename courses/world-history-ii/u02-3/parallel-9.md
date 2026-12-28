@@ -5,9 +5,9 @@ unit: 2.3
 version: draft
 credit: ours
 ---
-# Petition and invented dispute | 9
+# Two invented records | 9
 
-Women’s Petition, 1649. Women claim equal legal liberties. Invented mill dispute, 1840. Women demand access to skilled jobs. Date the claim that predates industrialization. What new pressure shaped the later demand?
+Town petition, 1690. Widows demand the right to run family shops. Mill dispute, 1840. Women demand access to skilled jobs. Date the claim that predates industrialization. What new pressure shaped the later demand?
 
 First detail ______  Second detail ______
 

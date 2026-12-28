@@ -9,7 +9,7 @@ credit: ours
 
 ## During class
 
-Match the priority letter on each return to one contrast and one sheet. For a secure writer use the least certain explanation. Print only that pair on the back. Keep this key private. Look for the link below and how the second detail changed or qualified the claim. Accept other supported reasoning.
+Match the priority letter on each return to one contrast and one sheet. For a secure writer use the least certain explanation. Print only that pair on the back. Keep this key private. Look for the link below and how the second detail changed or qualified the claim. Accept other supported reasoning. A third record from an early finisher should challenge the claim, and the revision should narrow the claim or name a condition.
 
 | Error | Sheet | What to look for |
 |---|---|---|
@@ -21,7 +21,7 @@ Match the priority letter on each return to one contrast and one sheet. For a se
 | G or J | 6. Wool | Trace the rural sale to the suburban depot and a possible extra trip after city officials move the market. For J distinguish trade from the public decision. |
 | H | 7. Firewood | Buying fuel could require cash, making it harder to turn down wages. |
 | C | 8. Spinner | One worker can describe a shift. Unchanged hours elsewhere challenge a general claim. |
-| I | 9. Petition | The 1649 legal claim predates industry. Exclusion from skilled mill wages gives equality a new urgency. |
+| I | 9. Widows | The 1690 claim to run shops predates industry. Exclusion from skilled mill wages gives equality a new urgency. |
 | L | 10. Shipyard | New arrivals can help build more boats before they meet the two-year residence rule for voting. |
 | K | 11. Dock | Cheap land might attract builders. Similar growth on equally cheap lots farther away would weaken the case for dock access. |
 
