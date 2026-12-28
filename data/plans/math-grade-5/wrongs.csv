@@ -1581,3 +1581,37 @@ s10-P149-6,Label only the 27 centimeters.,,,K,Interprets a contextual point with
 s10-P149-7,The row represents 314.,,,L,Leaves the tens partial product in the ones position.
 s10-P149-8,Every trapezoid is a parallelogram since every parallelogram is a trapezoid.,,,F,Reverses category inclusion.
 s10-P149-9,The row is 832.,,,L,Leaves the tens partial product in the ones position.
+sC-E153a,I marked 4/7 of one tile.,,,AJ,Treats the starting amount as one whole
+sC-E153b,21/11 meter,F(3*7;11),21/11,Q,Multiplies the numerators but keeps the second denominator
+sC-E153c,1/6 meter each,,,R,Names a share of a unit fraction as 1/n of the whole
+sC-E153d,8 tabs in all,,,S,Counts the groups in one whole and stops
+sC-E153e,8/18,F(8;18),4/9,T,Adds denominators when adding fractions.
+sC-E153f,7/36 − 5/36 = 2/36,,,U,Changes a denominator without changing the numerator.
+sC-E153g,3 5/13,,,T,Adds denominators when adding fractions.
+sC-E153h,4 19/40,,,V,Subtracts the smaller fractional part from the larger regardless of order.
+sC-E153i,Both increase because both multiply.,,,W,Believes multiplication always increases a positive quantity.
+sC-E153j,Both increase.,,,W,Believes multiplication always increases a positive quantity.
+sC-E153k,47/52,F(8+39;13+39),47/52,Y,Adds the same number to numerator and denominator to make an equivalent fraction.
+sC-E153l,Multiplying makes it longer.,,,W,Believes multiplication always increases a positive quantity.
+sC-E154a,"Tens row worth 7,694.",3847*2,7694,GG,Writes the tens row as ones
+sC-E154b,"Tens row worth 3,556.",508*7,3556,GG,Writes the tens row as ones
+sC-E154c,"Tens row worth 4,320.",864*5,4320,GG,Writes the tens row as ones
+sC-E154d,"Tens row worth 18,600.",6200*3,18600,GG,Writes the tens row as ones
+sC-E154e,"1,396 beads per tray",100+1296,1396,MM,Counts what is left as groups
+sC-E154f,0.37 + 0.86 = 1.23,,,Z,Right-aligns digits of unequal decimal lengths
+sC-E154g,4.25,,,AB,Subtracts the smaller digit from the larger in each column
+sC-E154h,6.3,,,AC,Calls a tenth times a tenth a tenth
+sC-E154i,Multiply by 0.6.,,,AD,Multiplies by the decimal divisor to find a quotient
+sC-E154j,91 cubic inches,13*7,91,D,"Mixes up one layer and the whole box: stops at one layer, leaves out an edge, or names the wrong layer"
+sC-E154k,"28,400 meters",284*100,28400,AE,Always multiplies during conversion to a larger unit.
+sC-E154l,32.5 inches for the first length.,,,AF,Uses factor ten for feet and inches.
+sC-P150-5,"126 + 2,520",,,CC,Leaves out a zero that holds a place in a number
+sC-X150,"4,510 in the tens row.",902*5,4510,GG,Writes the tens row as ones
+sC-X151,532 boxes,100+432,532,MM,Counts what is left as groups
+sC-X152,17 groups in all.,,,NN,Leaves out a zero in a quotient
+sC-X155,One part measures 1/5 meter.,,,AJ,Treats the starting amount as one whole
+sC-X156,47.5 inches,,,AF,Uses factor ten for feet and inches.
+sC-X157,85 cubic units,17*5,85,D,"Mixes up one layer and the whole box: stops at one layer, leaves out an edge, or names the wrong layer"
+sC-X158,480 cubic feet,15*32,480,LL,Leaves out a part of the product
+sC-X159,12/30 of a tank,F(12;30),2/5,T,Adds denominators when adding fractions.
+sC-X160,2 7/24 miles,,,V,Subtracts the smaller fractional part from the larger regardless of order.
