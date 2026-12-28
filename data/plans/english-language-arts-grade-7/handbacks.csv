@@ -63,8 +63,8 @@ from_day,to_day,what,where,minutes,error,note
 32,33,Small group from day 32,own,5,B,"First five annotation minutes for a smaller or separate priority, or a reader's second need. A B Z"
 33,34,s02-X33,warm-up,5,C,Private return and one common repair. C AA
 33,34,Small group from day 33,own,5,AA,"Only for a smaller or separate priority, or a reader's second need. C AA"
-34,35,s02-X34,warm-up,5,D,Private return and one common repair. D
-34,35,Small group from day 34,own,5,D,Only for a smaller or separate priority. Each reader takes one route. D
+34,35,s02-X34,warm-up,5,D,"Private return. Repair a common gap in the general rule or specific job. For two needs, test the subject and predicate and explain the clause first. D"
+34,35,Small group from day 34,own,5,D,Repair a smaller gap in a general rule or specific job. Include readers with two needs for their second repair. Bracket the place phrase and explain how phrases work and what this one locates. D
 35,36,s02-X35,warm-up,5,C,Private return and one common repair. C P
 35,36,Small group from day 35,own,5,P,Only for a smaller or separate priority. Each reader takes one route. C P
 36,37,s02-X36,warm-up,5,Q,Private return and one common repair. Q P
