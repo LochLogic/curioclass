@@ -204,35 +204,42 @@ s02-T24-1,Two trays at 36 pins between 24 and 72.,,,D,Splits the numerical inter
 s02-P24-3,"Equally spaced knots read 0, 13, 27, 39.",,,D,Gives unequal increases equal distances.
 s02-P24-4,Equal gaps must mean equal numbers on both lines.,,,x,Ignores separate scales.
 s02-P24-5,Both give equivalent ratios because both counts increase by four.,,,B,Uses addition in place of repeated groups.
+s02-P24-6,72 is wrong because 50 and 18 make 68.,,,D,Continues from the uneven label.
 s02-P25-1,Five.,,,D,Creates jumps of three and one.
 s02-P25-2,48 units.,,,x,Finds perimeter.
 s02-K25-1,Twelve loops and seven knots.,,,C,Doubles just the loops.
 s02-T25-1,"Knots 0, 7, 14, 20, 28 at equal distances.",,,D,Changes the last two steps.
 s02-P25-3,Sixteen trays with eleven stamps at the fourth step.,,,C,Scales only trays.
 s02-P25-4,Halve all the labels.,,,x,Changes values with the drawing size.
+s02-P25-5,The fifth pair is 15 boxes and 7 beads.,,,C,Scales only the boxes.
 s02-P26-1,Twelve loops and seven knots.,,,C,Keeps the knots fixed.
 s02-P26-2,27 square units.,,,x,Uses the full product.
 s02-K26-1,Bring the dollars to one for dollars per tag.,,,H,Finds tags per dollar instead.
 s02-T26-1,One third of a dollar per stamp.,,,H,Reverses the division.
 s02-P26-3,2 1/2 labels per dollar.,,,H,Attaches the reciprocal unit to the number.
 s02-P26-4,Two splits always make tenths.,,,x,Ignores the sizes of the splits.
+s02-P26-5,2/13 inch per ribbon.,,,H,Reverses the division.
 s02-P27-1,Circles one dollar.,,,H,Reverses the rate.
 s02-P27-2,20 square units.,,,x,Adds the sides.
 s02-K27-1,One fifth of a meter.,,,H,Divides seconds by meters.
 s02-T27-1,It should still be twenty meters.,,,C,Changes time only.
 s02-P27-3,One fourth of a meter per second.,,,H,Uses seconds per meter.
 s02-P27-4,Any spacing works if the last pair is right.,,,D,Ignores the scale between the endpoints.
+s02-P27-5,45 should be 55 because the last gap must match 20.,,,D,Trusts the uneven jump.
 s02-P28-1,26:4,,,C,Only the first count doubles.
 s02-P28-2,44 units.,,,x,Finds perimeter instead of area.
 s02-P29-1,Tags per dollar.,,,H,Reverses the requested unit.
 s02-P29-2,90 square units.,,,x,Keeps both copies.
-s02-P29-3,12:5,,,A,Starts with the knots.
+s02-P29-3,Five loops to twelve knots reads 12:5.,,,A,Starts with the knots.
 s02-P29-4,Both match because four was added twice.,,,B,Confuses a common addend with a common factor.
 s02-P29-5,Twelve loops with thirteen knots.,,,C,Leaves two sets of knots out.
 s02-P29-6,"Equal spaces show 0, 14, 30, 42 pins.",,,D,Uses unequal increases.
 s02-P29-7,Four loops with nine knots.,,,C,Keeps the second amount fixed.
 s02-P29-8,"Equal tray jumps give 12, 14 and 16 pins.",,,D,Keeps the total but loses equal steps.
 s02-P29-9,Half a dollar per tag.,,,H,Reverses the division.
+s02-P29-10,"Yes, because both counts went up.",,,B,Trusts an increase instead of scaling.
+s02-P29-11,30:35 matches because both counts grew by 27.,,,B,Adds equally instead of scaling.
+s02-P29-12,Equal spaces show unequal increases on one line.,,,D,Labels equal spaces with unequal steps.
 s02-P30-1,Writes 7.,,,D,Unequal jumps occupy equal spaces.
 s02-P30-2,13 and 19 square units.,7+6|7+12,13|19,x,Adds instead of multiplying.
 s02-K30-1,They tie since the differences are both 3.,9-6,3,J,Uses a common difference.
