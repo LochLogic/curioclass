@@ -30,7 +30,7 @@ Give no scientific hints during either Check. Keep completed charts covered. Eve
 
 ## Safety and fallback
 
-Teacher stages smooth checked samples and portions. Goggles, trays, two sinks, soap/towels and approved wipes ready. Earlier groups wash during later visits, one group per two-minute slot; last group washes before paper. Retry failed readings within the personal slot or mark unobserved. Never credit an invented measurement as firsthand. No heating, live conduction, cleaners, tasting or child wire handling. Ask food/mineral allergies privately; use paper when safe handling is unavailable.
+Teacher stages smooth checked samples and portions. Goggles, trays, two sinks, soap/towels and approved wipes ready. On day 59 each pair washes during the next pair's turn. On day 60 earlier groups wash during later visits, one group per two-minute slot. The last pair or group washes before paper. Retry failed readings within the personal slot or mark unobserved. Never credit an invented measurement as firsthand. No heating, live conduction, cleaners, tasting or child wire handling. Ask food/mineral allergies privately; use paper when safe handling is unavailable.
 
 ## Common errors and response
 
