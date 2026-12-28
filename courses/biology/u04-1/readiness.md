@@ -16,7 +16,7 @@ Worked route. A bank plant feeds an eater. Decomposers take in the eater’s rem
 
 Together, draw the feeding arrows. Circle a carbon atom’s return through gas. __________
 
-Alone, start with the eater’s waste. Trace one atom back to living plant tissue. __________
+Alone, with the worked route covered, start with an insect’s droppings in the soil. Trace one carbon atom back to a living plant. Name what moves it at each step. __________
 
 ## Follow energy
 
@@ -26,4 +26,8 @@ Together, show the boundary. Mark what can still feed a decomposer. __________
 
 Alone, test a split of 155 units into 50 in growth, 75 in heat and 30 in remains. Show a possible carbon return separately. __________
 
-Try a second decomposer route and change the split without changing the total. __________
+## Ready tasks
+
+First ten minutes. Redraw your pond web and add a second route through dead roots. Label each step as feeding, respiration or sugar making. Write which route you think takes longer and why.
+
+Second ten minutes. Choose a different split of 155 units and draw it as a bar to scale. Draw a second bar for the remains, split again after decomposers feed. Check both sums. Write what can still be used and what has left as heat.

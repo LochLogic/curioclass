@@ -8,7 +8,7 @@ credit: ours
 
 # Inlet section
 
-Invented for practice. Copy this side view.
+Copy this side view.
 
     Shore      Air                      Offshore
       |~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -18,7 +18,7 @@ Invented for practice. Copy this side view.
       |           Buried layers
       |_______________________________________
 
-Use the inlet section. Invented for practice. making sugar.
+Use the inlet section. Invented for practice. One arrow is labeled “making sugar.” A wind shift carries surface water rich in dissolved carbon offshore. Some algal remains become part of rock over long periods. Correct the section using a key for biological uptake, respiratory return, physical movement, burial into long storage and where light energy is stored.
 
 
 
