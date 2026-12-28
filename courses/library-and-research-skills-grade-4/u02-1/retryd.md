@@ -9,7 +9,7 @@ credit: Curio Class
 
 Invented case. Curio Class, 2026.
 
-Come early so everyone can see the stage. What action does the writer want readers to take?
+The line at the door takes ten minutes. Don’t miss the opening scene! What does the writer want you to do about arrival?
 
 ___________________________________
 

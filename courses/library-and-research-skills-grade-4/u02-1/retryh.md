@@ -9,7 +9,7 @@ credit: Curio Class
 
 Invented case. Curio Class, 2026.
 
-Bo designed the paper crown. The program calls it the actor’s design. Explain how you would fix the credit.
+Bo chose the crown’s shape and drew its pattern. Lee wore it. The program says “Crown design by Lee.” Who deserves the design credit? I’d credit ___ because ___.
 
 ___________________________________
 

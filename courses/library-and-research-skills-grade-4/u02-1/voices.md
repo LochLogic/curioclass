@@ -15,6 +15,13 @@ By L. Paz
 
 Give its source-list line.
 
+**Book cover**  
+By J. Lee  
+**Tall Stems**  
+2024
+
+Write the new entry.
+
 **Luz’s log** • 2017  
 Gate Count
 
@@ -22,13 +29,6 @@ Gate Count
 Signed Teo, 2017
 
 Rebuild both entries.
-
-**Book cover**  
-By J. Lee  
-**Tall Stems**  
-2024
-
-Write the new entry.
 
 ## At Willow Bend
 

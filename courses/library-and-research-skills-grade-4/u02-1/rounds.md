@@ -14,14 +14,14 @@ Tray Watch, Sue, log. Rain filled a tray. By noon the rim was wet.
 
 Jot two key-word notes.
 
-## Sort by purpose
+## Four pages
 
 - Open Room, Val, notice. We open from noon to four.
 - Save Scraps, Lou, appeal. Please reuse scraps before getting fresh paper.
 - Paper Rolls, Nat, order form. Buy a roll for two dollars here.
 - Hiccups, Lin, tale. My pencil had hiccups! There was a squeak between each word.
 
-Mark the offer. Check your sort together.
+Mark the offer. Wait for the check. Then sort by purpose together.
 
 ## Repair both lines. Keep the exact wording in line 1.
 

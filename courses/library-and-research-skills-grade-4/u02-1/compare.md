@@ -23,15 +23,17 @@ Window Log, Ari Bell, log. I heard thunder.
 
 Storms from the Ground, Kit Shah, book. I brought reports together to explain storms.
 
+Who heard the thunder firsthand?
+
 At Willow Bend, Rae, wildlife worker’s field log. Monday. I saw water reach the marked post.
 
 Water Above the Dam, Mina, book. Several reports show how a dam holds water back. The growing pool can spread over the bank here.
 
-Short reading • Rae saw water at the post on Monday. Mina explains how trapped water spreads.
-
-Draw paths from post and spreading water to the makers.
+Short reading • Rae’s log • Monday. I saw water reach the post. Mina’s book • Reports show that trapped water can spread.
 
 Who can date the sighting? __________
+
+What did Rae see herself? What does Mina explain using reports? Draw paths to both makers.
 
 ## At the gate
 

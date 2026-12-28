@@ -29,7 +29,7 @@ credit: Curio Class
 
 **X13c** Pia gives the late opening. The history gives the construction from stitched panels. Accept equivalent details.
 
-**X13d** Arrive early or an equivalent request for early arrival.
+**X13d** Arrive early enough to get inside before the opening scene. Accept equivalent wording.
 
 **X13e** Only B offers a sale.
 
@@ -37,4 +37,4 @@ credit: Curio Class
 
 **X13g** Enclose the phrase from the through laughter because those are Uma’s exact words. Accept either placement of final punctuation.
 
-**X13h** Name Bo as designer because Bo created the design. Accept a corrected credit showing that role.
+**X13h** Credit Bo as the designer and explain that Bo chose the shape or drew the pattern.
