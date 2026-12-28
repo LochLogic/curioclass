@@ -1,0 +1,34 @@
+---
+piece: blank
+course: library-and-research-skills-grade-4
+unit: 2.1
+version: draft
+credit: Curio Class
+---
+# Teacher key | Notes that answer
+
+Keep this copy out of view. Accept equivalent answers and home language responses. Charge an error once. Follow each child’s actual notes and sources. Use one assigned retry only.
+
+**X7** Strike only the star and pole location sentences. Example: Cross out sentences 1 and 3 after the question.
+
+**X8** Accept the fallen trunk or resulting blockage on that path. No date required. Example: A tree blocked the north path.
+
+**X9** Identify the tracing and credit Jo with a reason distinguishing the two roles. Example: I’d write “Traced from Jo’s sketch” because Jo made the original.
+
+**X10** Not settled. The other bridge is unobserved. No explanation required. Example: Not settled.
+
+**X11** Accept a specific action linked to this inquiry. Check the starred success beside the notes separately. Ignore the rating level. Example: I will write each year as I read.
+
+## Practice after each try
+
+Day 7. Trace stream to page 2. A single view gives no comparison with yesterday. Put wider pool under Space. Follow slower flow along the stream and spreading water across it. The hat belongs with the photographer.
+
+Day 8. Kim made the primary log. Bo used it for a secondary account. Ari heard thunder and Kit combined reports. Rae can date the sighting. Mina explains the pool. The two stone dock accounts support each other. A wooden dock for that same departure would contradict the report. Yesterday alone leaves today unsettled. Cal informs, Fay persuades, Dan sells and Miri entertains. Circle Dan’s offer.
+
+Day 9. Small Seeds, L. Paz, 2021, book. Tall Stems, J. Lee, 2024, book. Use the four printed fields for each older entry. Cards 1 and 3 work. On 2 enclose “Leaves danced in a circle.” On 4 replace the false witness claim with “Rae saw leaves turning.”
+
+Day 10. Tray full, wet edge at noon. Val informs, Lou persuades, Nat sells and Lin entertains. Mark Nat’s roll offer. Enclose “a squeak between each word” and credit Lin for the noisy pencil. File bowls and brushes under Tables, maps and charts under Walls. Leave out the clock.
+
+Day 11. Accept a log plus either indexed route. Rae records a flooded trail on Thursday. Jun explains slowing and widening, Mina explains rising water. A dam can leave water over nearby ground. Check each chosen title, maker, year and kind. Accept corresponding evidence from the alternate inquiry.
+
+Day 13. The jars are new. Use the assigned demonstration only.
