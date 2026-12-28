@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 11.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Emi saves a seat. Lux thinks it is taken. Now Oli borrows a bookmark. Oli bends it by mistake. The friend still needs a marker. Show the spare after the apology.
+teacher_note: Emi saves a seat. Lux thinks it is taken. Oli borrows a bookmark and bends it by mistake. After the apology ask what the owner needs. Wait for answers before naming the need and showing the spare.
 ---
 # The Bent Bookmark
 
