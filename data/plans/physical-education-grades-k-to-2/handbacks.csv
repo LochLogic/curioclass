@@ -308,13 +308,23 @@ from_day,to_day,what,where,minutes,error,note
 188,190,s17-X188 s17-P188-1,Groups: warm-up,2,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. Give folded reminders privately after deferred accounts."
 189,190,s17-E1 s17-E2 s17-E3 s17-E4 s17-E5 s17-E6 s17-E7 s17-E8 s17-E9,Groups: return and repair,5,,Use the folded reminders from opening. Groups 5 and 6 hear conduct feedback in the opening. Repair talk with the last cone. Follow with movement in On your own.
 190,191,s17-X190 s17-P190-1,Warm-up,1,,"Give practice feedback on the spot. At this return, recall the practice cue within the exit retry. A second miss gets one more try in the last minute of On your own on 190. List anyone still missing for days 191, 201 and 202. Give private feedback at closure and recall the reminder before rope work."
-191,192,s18-X191 s18-P191-1,Warm-up,3,,Recall the finish after the day 190 space return.
+191,192,s18-X191 s18-P191-1,Warm-up,3,,"Model for 30 seconds, then six 25-second scans. Keep two minutes for the old landing. If folded use five minutes on 193."
 192,193,s18-X192 s18-P192-1 s18-P192-2,Warm-up,5,,Retry compact turns or arrival timing.
-193,194,s18-X193a s18-X193b s18-X193c s18-P193-1 s18-P193-2,Warm-up,5,,Hear pending bench replies before opening numbered bags. Correct one choice privately.
+193,194,s18-X193a s18-X193b s18-X193c s18-P193-1 s18-P193-2 s18-P193-3 s18-P193-4,Warm-up,5,,"Practice feedback immediately. Reserve 90 seconds for two fives before help, 45 for movement, 30 for contrast and six 22-second checks. Confirm first five here. Fold to 195."
 194,195,s18-X194 s18-P194-1 s18-P194-2,Warm-up,5,,Link without parking or lower the jump.
 195,196,s18-X195 s18-P195-1,Warm-up,5,,Track with empty hands. Watch live on 197 or 198.
-196,197,s18-X196a s18-X196b s18-X196c s18-X196d s18-P196-1 s18-P196-2 s18-P196-3,Warm-up,5,,Return strips and revise privately. Recheck wrist turns.
-197,198,s18-X197 s18-P197-1,Warm-up,5,,Trace the new direction or repeat the station move.
-198,200,s18-X198 s18-X198a s18-E6 s18-X198b s18-P198-1,Groups: warm-up,5,,Return the last watch and conduct privately after pending answers.
-199,200,s18-E1 s18-E2 s18-E3 s18-E4 s18-E5,Groups: return and repair,7,,Repair one priority with two tries and feedback between.
-200,201,s18-X200a s18-X200b s18-P200-1,Warm-up,1,,"Give immediate feedback at closure on 200. After marking, tuck corrected lantern strips and retry cues inside numbered folders. Return privately as children start stepping on 201. Carry the record unscored."
+196,197,s18-X196a s18-X196b s18-X196c s18-X196d s18-P196-1 s18-P196-2 s18-P196-3,Warm-up,5,,Return both strips. Model for 30 seconds. In six 35-second scans check one placement and the original coil. Confirm first group here. Recheck wrists. Fold to 198.
+197,198,s18-X197 s18-P197-1,Warm-up,5,,Trace and walk the new arrow with ropes down. Check destinations. Rehearse missed moves. If folded use the strip return instead.
+198,200,s18-X198 s18-X198a s18-E6 s18-X198b s18-P198-1,Groups: warm-up,2,,After pending work take 90 seconds for matches before 30 seconds to reveal reminders. Keep conduct and movement distinct.
+199,200,s18-E1 s18-E2 s18-E3 s18-E4 s18-E5,Groups: return and repair,10,,Six 100-second coached visits after private match. Preserve all six 80-second independent visits in On your own.
+200,201,s18-X200a s18-X200b s18-P200-1,Warm-up,1,,Give each exit miss a separate five-minute practice visit on 200 after inspection. Return corrected flag and lantern work and folded cues privately in numbered folders as children step on 201. Carry unscored through 202.
+191,192,s18-X191,On your own,5,,Separate extension meeting per five for each additional or repeated miss. C. Fold to 193.
+192,193,s18-X192,On your own,5,,Separate extension meeting per five for each additional or repeated miss. A and J separately. Omit if 192 folded.
+193,194,s18-X193a s18-X193b s18-X193c,On your own,5,,"Separate extension meeting per five for each additional or repeated miss. Bag E, F/I and G/L. Fold to 195. Before help take separate bench visits for more than ten short replies or any extended reply."
+194,195,s18-X194,On your own,5,,Separate extension meeting per five for each additional or repeated miss. B and K. Omit if 194 folded.
+195,196,s18-X195,On your own,5,,Separate extension meeting per five for each additional or repeated miss. D tracking. Live retry on 197 or folded 198.
+196,197,s18-X196a s18-X196b s18-X196c s18-X196d s18-P196-3,On your own,5,,"Separate extension meeting per five for each additional or repeated miss. Strip E, F/I, G/L, coil and A separately. Fold to 198."
+197,198,s18-X197,On your own,5,,"Separate extension meeting per five for each additional or repeated miss. M first before the watch. Trace and walk another changed arrow. Check actual arrival. Take A, K and D separately. Omit if 197 folded."
+198,200,s18-X198 s18-X198a s18-X198b s18-E6,On your own,5,,"Separate extension meeting per five for each additional or repeated miss. Separate conduct H and N, then each movement miss A/B/C/D/K after the main visits."
+199,200,s18-E1 s18-E2 s18-E3 s18-E4 s18-E5,On your own,5,,"Separate extension meeting per five for each additional or repeated miss. After 198 follow-up, take each remaining movement and food miss B/D/E/F/I/G/L separately. Keep the regular independent round intact."
+199,200,s18-E1 s18-E2 s18-E3 s18-E4 s18-E5,Groups: warm-up,2,,Two individual 45-second replies and 30 seconds to group before matches. For overflow before this opening repeat 20-minute check meetings with three separate three-minute visits. Use the fresh sidewalk bend.

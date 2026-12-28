@@ -10,7 +10,7 @@ exitlooks: 191;192;193;194;195;196;197;198;200
 ---
 # Private rope record, group ____
 
-Print six sets. Copy the daily grid for each feature. Mark shown, shown with help or not yet seen. Leave unseen work blank with a new date. Keep names in order. Describe both first landings without scoring. Compare only like conditions for the same child.
+Print six sets. Copy the daily grid for each feature. Send the receiving teacher each open letter and next date in Retry. Use separate lines for further misses. Mark shown, shown with help or not yet seen. Leave unseen work blank with a new date. Keep names in order. Describe both first landings without scoring. Compare only like conditions for the same child.
 
 | Name | Access | Short191 | Long191 | Rope199 | Landing199 |
 |---|---|---|---|---|---|
