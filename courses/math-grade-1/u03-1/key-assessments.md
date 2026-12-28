@@ -9,19 +9,19 @@ credit: ours
 
 Teacher copy; never printed on a child's page. Mark shown, shown with help or not yet seen. Write an error letter only when the marks or the child's words show that reasoning; any other wrong answer gets a short note. Judge a later answer against the child's own earlier marks, so one error is scored once.
 
-Retained work (T53, P54, P55, S63, S64, N65, S67, P67, T67, S67b and the M1 paper) gets written feedback after its day and one revision in a second color before it is scored; keep both dates. M1 and M3 keep the original oral observation: accurate counting all is strategy evidence, not fluency. M2 (day 57) and C1 and C2 (day 68) are fresh. The whole class writes the M3 paper once, on day 68, after the last oral turn. On day 68 read aloud only the numerical answers of the M3 paper and the revision lines; never read C1 or C2 aloud.
+Retained work (T53, P54, P55, S63, S64, N65, S67, P67, T67, S67b and the M1 and M3 paper) gets written feedback after its day and one revision in a second color before it is scored; keep both dates. M1 and M3 keep the original oral observation: accurate counting all is strategy evidence, not fluency. M2 (day 57) and C1 and C2 (day 68) are fresh. On day 68 read aloud only the numerical answers of the revision lines; never read C1 or C2 aloud.
 
 # Day 53
 
 ## T53a (s03-T53a)
 
-Stem: Draw one stick for all these squares. Write how many squares are in your stick.
+Stem: Draw these ten squares as one ten-stick, and label it.
 
-Key: One stick with 10 or ten written, for the same ten squares.
+Key: One stick labeled ten or 10, for the same ten squares.
 
 Setup: T53a, day 53, 3 minutes, on the Ten structure sheet. Ten separate squares printed in a row. Written feedback after day 53; revised day 54; filed day 57.
 
-- One stick with 1 written (B).
+- The stick labeled 1 (B).
 
 Shape: Turn ten printed ones into one drawn ten. Practice bundles real pieces from counted bags; no practice gives ten printed squares to redraw.
 
@@ -43,7 +43,7 @@ Stem: Four plus four. How many?
 
 Key: 8.
 
-Setup: M1, card 1 (4 + 4). Days 53 (roster 1 to 10), 54 (11 to 20), 55 (21 to 26) and 56 (27 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The whole class writes the paper panel on day 56, after the last turn; paper revised day 58.
+Setup: M1, card 1 (4 + 4). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
 - A different numeral, 9. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -55,7 +55,7 @@ Stem: Zero plus five. How many?
 
 Key: 5.
 
-Setup: M1, card 2 (0 + 5). Days 53 (roster 1 to 10), 54 (11 to 20), 55 (21 to 26) and 56 (27 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The whole class writes the paper panel on day 56, after the last turn; paper revised day 58.
+Setup: M1, card 2 (0 + 5). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
 - A different numeral, 6. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -67,7 +67,7 @@ Stem: Six plus one. How many?
 
 Key: 7.
 
-Setup: M1, card 3 (6 + 1). Days 53 (roster 1 to 10), 54 (11 to 20), 55 (21 to 26) and 56 (27 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The whole class writes the paper panel on day 56, after the last turn; paper revised day 58.
+Setup: M1, card 3 (6 + 1). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
 - A different numeral, 8. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -79,7 +79,7 @@ Stem: Nine take away four. How many?
 
 Key: 5.
 
-Setup: M1, card 4 (9 − 4). Days 53 (roster 1 to 10), 54 (11 to 20), 55 (21 to 26) and 56 (27 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The whole class writes the paper panel on day 56, after the last turn; paper revised day 58.
+Setup: M1, card 4 (9 − 4). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
 - A different numeral, 6. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -91,7 +91,7 @@ Stem: Five take away zero. How many?
 
 Key: 5.
 
-Setup: M1, card 5 (5 − 0). Days 53 (roster 1 to 10), 54 (11 to 20), 55 (21 to 26) and 56 (27 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The whole class writes the paper panel on day 56, after the last turn; paper revised day 58.
+Setup: M1, card 5 (5 − 0). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
 - A different numeral, 6. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -103,7 +103,7 @@ Stem: Seven take away seven. How many?
 
 Key: 0.
 
-Setup: M1, card 6 (7 − 7). Days 53 (roster 1 to 10), 54 (11 to 20), 55 (21 to 26) and 56 (27 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The whole class writes the paper panel on day 56, after the last turn; paper revised day 58.
+Setup: M1, card 6 (7 − 7). Days 53 (roster 1 to 15) and 54 (roster 16 to 30), private, no objects, no paper during the oral turn. Record accurate or not, and just knows, quick mental strategy or counts all. Accurate counting all is strategy evidence, not fluency. The child marks the folded paper panel after the turn; paper revised day 55.
 
 - A different numeral, 1. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -285,7 +285,7 @@ Stem: Three plus three. How many?
 
 Key: 6.
 
-Setup: M3, card 1 (3 + 3). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. The whole class writes the paper panel on day 68, after the last turn. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 1 (3 + 3). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 7. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -297,7 +297,7 @@ Stem: Seven plus zero. How many?
 
 Key: 7.
 
-Setup: M3, card 2 (7 + 0). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. The whole class writes the paper panel on day 68, after the last turn. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 2 (7 + 0). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 8. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -309,7 +309,7 @@ Stem: One plus eight. How many?
 
 Key: 9.
 
-Setup: M3, card 3 (1 + 8). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. The whole class writes the paper panel on day 68, after the last turn. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 3 (1 + 8). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 10. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -321,7 +321,7 @@ Stem: Ten take away six. How many?
 
 Key: 4.
 
-Setup: M3, card 4 (10 − 6). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. The whole class writes the paper panel on day 68, after the last turn. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 4 (10 − 6). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 5. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -333,7 +333,7 @@ Stem: Six take away zero. How many?
 
 Key: 6.
 
-Setup: M3, card 5 (6 − 0). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. The whole class writes the paper panel on day 68, after the last turn. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 5 (6 − 0). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 7. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -345,7 +345,7 @@ Stem: Four take away four. How many?
 
 Key: 0.
 
-Setup: M3, card 6 (4 − 4). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. The whole class writes the paper panel on day 68, after the last turn. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 6 (4 − 4). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 1. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -404,13 +404,13 @@ Shape: As S67.
 
 ## T67a (s03-T67a)
 
-Stem: Draw one stick for all these buttons. Write how many buttons are in your stick.
+Stem: Draw these ten buttons as one ten-stick, and label it.
 
-Key: One stick with 10 or ten written, for the same ten buttons.
+Key: One stick labeled ten or 10.
 
 Setup: T67a, day 67, 3 minutes, on the Closing ten sheet. Ten printed buttons. Written feedback after day 67; revised day 68.
 
-- One stick with 1 written (B).
+- The stick labeled 1 (B).
 
 Shape: As T53, new case: no practice draws nineteen from a spoken numeral.
 

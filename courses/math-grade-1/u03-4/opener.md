@@ -21,7 +21,7 @@ D: leaves a group out after making ten. M: adds the first two mats because of wh
 
 ## Checks in this section
 
-P54 (day 54, 4 minutes) and P55 (day 55, 6 minutes) are retained: feedback after class, revision on day 56, filing on day 57. M1 is heard for roster 11 to 20 on day 54, 21 to 26 on day 55 and 27 to 30 on day 56; then the whole class writes the paper, revised on day 58. Day 57 is the mid-unit check: M2 is its only fresh item (6 minutes); T53 and P are reread and fixed; the record is assembled while children start the Matching cards. No reteaching on day 57; E56 waits for day 58.
+P54 (day 54, 4 minutes) and P55 (day 55, 6 minutes) are retained: feedback after class, revision on day 56, filing on day 57. M1 finishes on day 54 for roster 16 to 30, then both halves revise the paper on day 55. Day 57 is the mid-unit check: M2 is its only fresh item (6 minutes); T53 and P are reread and fixed; the record is assembled while children start the Matching cards. No reteaching on day 57; E56 waits for day 58.
 
 ## Supplies
 

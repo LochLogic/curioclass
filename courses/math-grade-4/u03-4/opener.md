@@ -17,7 +17,7 @@ A plot's scale must start at or before the shortest length and end at or after t
 
 ## Before day 41
 
-Keep the class record of crayon lengths from day 40. Put the paper rulers and straight edge cards on the tables for days 41 to 43. Choose the five inch numbers that students write in the boxes on Leaf Lengths. They must cover every length in the record. Before day 43, copy the packet and the large-print copies, and put strips, tapes and word lists out of view. Before day 44, write the short answers and the "Try" answers on the board and cover them.
+Keep the class record of crayon lengths from day 40. Put the paper rulers and straight edge cards on the tables for days 41 to 43. Set the printed scale on Leaf Lengths to fit the record. Before day 43, copy the packet and the large-print copies, and put strips, tapes and word lists out of view. Before day 44, write the short answers and the "Try" answers on the board and cover them.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |

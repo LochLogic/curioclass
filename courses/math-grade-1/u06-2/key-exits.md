@@ -41,4 +41,4 @@ How can four big units measure the very same length?
 
 **Answer.** Each big unit covers two small units, and the ends stay the same, so four big units make the same length as eight small units. Exploratory, descriptive only. Accept a mark showing one big unit over two small ones, or the same pairing along the row, with a spoken or drawn reason.
 
-- One small unit drawn under each big one, four for four. No letter. The two sizes are matched one for one, so the ends do not meet.
+- Three big and two small called five units. Error E. Mixes unit sizes in one count.

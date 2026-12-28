@@ -17,14 +17,4 @@ Check this four-plus-zero joining claim.
 
 </div>
 
-<div>
-
-Repair this triangle-removal claim.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 115" width="100%" role="img" aria-label="Three triangles with two more joining and a claim"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><path d="M60,38l22,38.28h-44Z"/><path d="M130,38l22,38.28h-44Z"/><path d="M200,38l22,38.28h-44Z"/><path d="M370,38l22,38.28h-44Z"/><path d="M440,38l22,38.28h-44Z"/><rect x="20" y="20" width="225" height="75" rx="3" fill="none"/><path d="M345,58H265m8,-7 -8,7 8,7" fill="none"/><text x="500" y="70" font-size="28" fill="black" stroke="none" font-family="sans-serif">3 - 2 = 5</text></g></svg>
-
-<div style="height:1in;border:2px solid black;margin:0.1in 0"></div>
-
-</div>
-
 Invented for practice.

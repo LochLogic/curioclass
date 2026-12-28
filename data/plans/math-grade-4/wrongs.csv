@@ -63,8 +63,6 @@ s02-X21,"8/12 is farther, because 12 is more than 10.",8/12>4/5,False,E,The larg
 s02-X21,4/5 = 8/5,4*2/5,8/5,D,Only the count changed.
 s02-X21,4/5 = 4/10,4/(5*2),2/5,D,Only the parts in the whole changed.
 s02-X22,11/12 = 11/60 and 4/5 = 4/60,11/60|4/60,11/60|1/15,D,Only the denominators changed.
-s02-X22,11/12 is greater because 11 is more than 4,,,C,The numerators alone decided it.
-s02-X22,4/5 is greater because fifths are larger,,,E,The size of the parts alone decided it.
 s02-X23,7/6 < 9/10 < 13/12,7/6<9/10,False,C,Orders by the numerators.
 s02-X23,"9/10 > 13/12 > 7/6, with the words ""9/10 is least"".",9/10>13/12,False,G,The signs are turned around beside right words.
 s02-X25,8/10,(16/2)/10,4/5,D,Only the count was divided.
@@ -122,8 +120,7 @@ s03-X39,"No, the jugs are different sizes",,,x,The jugs are taken as the wholes.
 s03-X39,7/10 liter,(4+3)/(5+5),7/10,A,
 s03-X40,a mark that does not halve the space,,,K,
 s03-X40,1 3/4 inches,1+3/4,7/4,x,Read to the nearest fourth.
-s03-X41,7/16,(1+6)/(8+8),7/16,A,
-s03-X41,one dot at 4/8 for two seeds,,,J,
+s03-X41,10/16,(3+7)/(8+8),10/16,A,
 s03-X41,marks with uneven spaces,,,K,
 s03-X42,6 5/8,6+(2+3)/(4+4),53/8,A,
 s03-X44,8/12,8/12,2/3,B,
@@ -155,9 +152,9 @@ s04-X48,9¢,2+7,9,D,
 s04-X48,$2.7,27/10,27/10,E,
 s04-X49,0.8,8/10,8/10,E,
 s04-X49,8.0,8,8,E,
-s04-X50,4.2 = 4.02,,,E,
-s04-X50,4.20 is the largest because 20 is more than 2,,,G,
-s04-X50,4.2 is larger than 4.20 because tenths are larger,,,x,The size of one part is compared without the number of parts.
+s04-X50,0.4 = 0.04,,,E,
+s04-X50,0.40 is the largest because 40 is more than 4,,,G,
+s04-X50,0.4 is larger than 0.40 because tenths are larger,,,x,The size of one part is compared without the number of parts.
 s04-X51,a point at 0.81,81/100,81/100,F,
 s04-X51,a point at 0.72,72/100,72/100,F,
 s04-X51,0.82 > 0.9,,,G,
@@ -301,9 +298,6 @@ s06-X93,"2,400 inches and 1,200 inches",24*100|12*100,2400|1200,E,
 s06-X93,a mark that is not halfway,,,H,
 s06-X95,324,54*6,324,B,
 s06-X95,48,54-6,48,A,
-s06-X95,13 ounces,,,D,The number stays and only the unit name changes.
-s06-X95,"1,304",13*100+4,1304,E,
-s06-X95,17,13+4,17,F,
 s06-P1,"1,646",1650-4,1646,F,
 s06-P2,12 milliliters,6*2,12,D,
 s06-P2,"1,200 milliliters",6*2*100,1200,E,
@@ -369,7 +363,6 @@ s08-X117,"100, with 135 not shared",300/3,100,C,
 s08-X117,"111, with 102 not shared",333/3,111,C,
 s08-X118,23,20+3,23,O,
 s08-X118,6,1+2+3,6,B,
-s08-X118,120 with 18 left,100+20,120,C,
 s08-X119,895 and 8,6*895+8,5378,A,
 s08-X119,96,90+6,96,O,
 s08-X120,20 in (b),19+1,20,M,

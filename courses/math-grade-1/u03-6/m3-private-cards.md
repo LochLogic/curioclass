@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 3.6
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Teacher only, sealed until day 66. M1's protocol: one quiet minute, no objects, no paper, no hints. Record on the Mental facts record in the same minute. A turn that does not show fluency is marked not yet seen, never hurried.
+teacher_note: Teacher only, sealed until day 66. M1's protocol: one quiet minute, no objects, no paper, no hints. Record on the Mental facts record before the child marks paper. A turn that does not show fluency is marked not yet seen, never hurried.
 ---
 # M3 sealed fact cards
 

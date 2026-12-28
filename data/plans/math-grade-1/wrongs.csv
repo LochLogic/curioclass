@@ -99,7 +99,7 @@ s03-X43,"10, the known total copied",8+2,10,H,Use the letter only when the marks
 s03-X44,"7 in the box, the whole put where the missing part goes",7,7,F,Use the letter only when the marks or words show this reasoning.
 s03-X45,"18, adding both numbers",10+8,18,K,Use the letter only when the marks or words show this reasoning.
 s03-X46a,"7, saying ""five, six, seven"" from the held five",5+3-1,7,A,Use the letter only when the marks or words show this reasoning.
-s03-X47,"7 in the last box, the ring counted as one with the six",1+6,7,B,Use the letter only when the marks or words show this reasoning.
+s03-X47,"7, the ring counted as one with the six",1+6,7,B,Use the letter only when the marks or words show this reasoning.
 s03-X48,"13, the whole put for the hidden part",13,13,F,Use the letter only when the marks or words show this reasoning.
 s03-X48,"12, the stick counted as one",13-1,12,B,Use the letter only when the marks or words show this reasoning.
 s03-X49,"1, the stick counted as one",1,1,B,Use the letter only when the marks or words show this reasoning.
@@ -111,7 +111,7 @@ s03-X52a,"4, the string counted as one shell",1+7-4,4,B,Use the letter only when
 s03-X52b,"10, the shells that stayed",10,10,F,Use the letter only when the marks or words show this reasoning.
 s03-X53,"15, saying ""twelve, thirteen, fourteen, fifteen""",12+4-1,15,A,Use the letter only when the marks or words show this reasoning.
 s03-X53,"7, one for the ten plus two plus four",1+2+4,7,B,Use the letter only when the marks or words show this reasoning.
-s03-T53a,One stick with 1 written,1,1,B,Use the letter only when the marks or words show this reasoning.
+s03-T53a,The stick labeled 1,1,1,B,Use the letter only when the marks or words show this reasoning.
 s03-T53b,2 for eleven's stick and dot together,1+1,2,B,Use the letter only when the marks or words show this reasoning.
 s03-M1a,"A different numeral, 9",4+4+1,9,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
 s03-M1b,"A different numeral, 6",0+5+1,6,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
@@ -157,7 +157,7 @@ s03-S67-story,Tells a story with only two groups,,,D,Use the letter only when th
 s03-P67,"Rings the two fives and writes 10 only, the six dropped",5+5,10,D,Use the letter only when the marks or words show this reasoning.
 s03-P67-removal,"Says ""six take away sixteen is ten too"" in the spoken reason",,,E,Use the letter only when the marks or words show this reasoning.
 s03-P67-removal,"9, a wrong numeral",16-6-1,9,,"A wrong numeral alone gets a note, never a letter (unit plan field 5)."
-s03-T67a,One stick with 1 written,1,1,B,Use the letter only when the marks or words show this reasoning.
+s03-T67a,The stick labeled 1,1,1,B,Use the letter only when the marks or words show this reasoning.
 s03-T67b,10 for the stick and nine dots,1+9,10,B,Use the letter only when the marks or words show this reasoning.
 s03-S67b,"Takes ten, then tries to take eleven more and writes 0",,,G,Use the letter only when the marks or words show this reasoning.
 s03-C1,"15, two moved and all five still counted",10+5,15,C,Use the letter only when the marks or words show this reasoning.
@@ -206,9 +206,7 @@ s04-X84b,< in the middle box,,,A,"Counts the eight sticks on the left as eight o
 s04-X84c,81 < 69,,,C,Compares the single one with the nine loose ones despite unequal tens.
 s04-X85,"62, 65, 27",,,C,Makes 27 greatest because its ones digit is greatest.
 s04-X85b,27 > 62,,,D,Writes the opposite sign after saying twenty-seven is less.
-s04-X85b,27 < 62 with the 7 and the 2 circled,,,C,Names the ones as deciding when the tens differ.
 s04-X85c,62 > 65,,,D,Writes the opposite sign after saying sixty-two is less.
-s04-X85c,62 < 65 with the two 6s circled,,,,"No letter: the tens match, so they do not decide."
 s04-X86,33 > 37,,,D,Writes the opposite sign despite saying the left has fewer.
 s04-X86,33 < 73,,,B,Reverses 37 after correctly grouping it.
 s04-X87,Three tens and two singles,,,A,The opened ten becomes one single.
@@ -292,8 +290,7 @@ s07-X131b,Gives the shapes' color as the side rule.,,,A,Error A. See the unit 7 
 s07-X132a,Draws a large circle because size makes it fit.,,,A,Error A. See the unit 7 register for a fresh repair.
 s07-X133a,Leaves a corner open and accepts the figure as a triangle.,,,B,Error B. See the unit 7 register for a fresh repair.
 s07-X133b,Draws a bowed side and treats it as straight.,,,C,Error C. See the unit 7 register for a fresh repair.
-s07-X133d,"Crosses out the turned drawing, or says a triangle must always look one way.",,,A,Error A. See the unit 7 register for a fresh repair.
-s07-X133d,Draws a change that leaves a corner open.,,,B,Error B. See the unit 7 register for a fresh repair.
+s07-X133d,Crosses out the turned drawing because it cannot be a triangle.,,,A,Error A. See the unit 7 register for a fresh repair.
 s07-X134a,Leaves out the recolored rectangle because of its color.,,,A,Error A. See the unit 7 register for a fresh repair.
 s07-X134a,Marks the slanted figure because it has four sides.,,,J,Error J. See the unit 7 register for a fresh repair.
 s07-X134b,Says it stays a rectangle because it is still the same color.,,,A,Error A. See the unit 7 register for a fresh repair.
@@ -645,7 +642,7 @@ s06-X115,7,1+1+1+1+1+1+1,7,D,Lays singles over each other.
 s06-X116,4,3+1,4,E,Keeps the double and counts four pieces.
 s06-X116,6,1+1+1+1+1+1,6,D,Keeps the overlaps and counts six pieces.
 s06-X117a,9,8+1,9,G,Counts one unit twice.
-s06-X117b,"Draws one small unit under each big one, four for four.",,,,"No letter: the two sizes are matched one for one, so the ends do not meet."
+s06-X117b,Three big and two small called five units.,,,E,Mixes unit sizes in one count.
 s06-X118,1009,,,F,Writes one hundred nine by appending 9 to 100.
 s06-X118,110,90+7+13,110,G,Counts the starred unit on both pages.
 s06-X119a,117,116+1,117,G,Counts one single twice.

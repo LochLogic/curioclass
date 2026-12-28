@@ -155,9 +155,6 @@ from_day,to_day,what,where,minutes,error,note
 92,93,s06-X92,Warm-up,0,C,Inside the shared four-minute repair.
 95,96,s06-X95,Warm-up,4,B,
 95,96,s06-X95,Warm-up,0,A,Inside the shared four-minute repair.
-95,96,s06-X95,On your own,8,F,Small group: change 10 pounds 5 ounces to ounces.
-95,96,s06-X95,On your own,0,D,Inside the same small group.
-95,96,s06-X95,On your own,0,E,Inside the same small group.
 96,97,s07-X96,Warm-up,4,A,
 97,98,s07-X97,Warm-up,4,C,
 98,99,s07-X98,Warm-up,4,,

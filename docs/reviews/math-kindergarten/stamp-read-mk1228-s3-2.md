@@ -1,7 +1,0 @@
-STATUS: PASS
-RIPPLE: none
-
-Closing sample mend. Named counting work and Side 1 kept blank in Together on day 50.
-
-<!-- read-kind delta -->
-<!-- read-hashes {"section:math-kindergarten:3.2": {"docs/courses/math-kindergarten/u03-2.md": "e3d8756c0984281b", "courses/math-kindergarten/u03-2/assessment-pairs.md": "794c7d261518e957", "courses/math-kindergarten/u03-2/check-50.md": "dceb9d1fb0f7c3fc", "courses/math-kindergarten/u03-2/exit-50.md": "42eb5a3e3ff67c78", "courses/math-kindergarten/u03-2/exit-51.md": "d6e25789476f0f64", "courses/math-kindergarten/u03-2/exit-52.md": "be30c4f33d2e684b", "courses/math-kindergarten/u03-2/opener.md": "7824b972d7ef6d78", "courses/math-kindergarten/u03-2/packet-52.md": "d2071f6d35d4e1cf", "courses/math-kindergarten/u03-2/paper-joins.md": "df56cc98ef69aacd", "courses/math-kindergarten/u03-2/practice-50.md": "d5e85e46d66b656f", "courses/math-kindergarten/u03-2/practice-51.md": "0c08990a3c1272d2", "courses/math-kindergarten/u03-2/practice-52.md": "2ad710d3ccf7300f", "courses/math-kindergarten/u03-2/practice-records.md": "32eac8b03173aacf", "courses/math-kindergarten/u03-2/repair-50-C.md": "c4f7193dffebbe25", "courses/math-kindergarten/u03-2/repair-51-C.md": "d27a9572bfb99fd5", "courses/math-kindergarten/u03-2/repair-52-G.md": "8c2d02cc0b027d5b", "courses/math-kindergarten/u03-2/repair-52-O.md": "c2b977c9a4e9b82c", "courses/math-kindergarten/u03-2/teacher-key.md": "b6363a6e555f841f"}} -->

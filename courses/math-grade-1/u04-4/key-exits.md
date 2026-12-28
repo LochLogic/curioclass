@@ -68,21 +68,19 @@ Shape: Order a complete scrambled set independently in one open response space.
 
 ### s04-X85b
 
-27 < 62, with the 2 and the 6 circled. Two tens are fewer than six tens.
+27 < 62. Two tens are fewer than six tens.
 
 Shape: Record the first fixed link after the independent ordering and mark the deciding tens.
 
 - D: 27 > 62. Writes the opposite sign after saying twenty-seven is less.
-- C: 27 < 62 with the 7 and the 2 circled. Names the ones as deciding when the tens differ.
 
 ### s04-X85c
 
-62 < 65, with the 2 and the 5 circled. Six tens match, and two ones are fewer than five ones.
+62 < 65. Six tens match, and two ones are fewer than five ones.
 
 Shape: Record the second fixed link after the independent ordering and mark the deciding ones.
 
 - D: 62 > 65. Writes the opposite sign after saying sixty-two is less.
-- No letter: 62 < 65 with the two 6s circled. The tens match, so they do not decide.
 
 ### s04-X86
 

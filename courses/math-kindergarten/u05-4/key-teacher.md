@@ -348,7 +348,7 @@ Count these places again to fix their labels.
 
 **Key** Five places numbered one through five.
 
-Supply completed five/five record with plain places labeled 0 through 4. Touch-count from one and correct labels. Fresh supplied retry on completed one/nine labels nine places 0 through 8; correct to 1 through 9. All supplied squares visible. Keep initial marks and separate retry.
+Supply completed five/five record with plain places labeled 0 through 4. Touch-count from one and correct labels. Fresh supplied retry on completed three/seven labels seven places 0 through 6; correct to 1 through 7. All supplied squares visible. Keep initial marks and separate retry.
 
 Shown: Five places numbered one through five.
 

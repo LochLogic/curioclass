@@ -21,7 +21,7 @@ A: counts the held teen again ("fourteen, fifteen, sixteen" for 14 + 3). B: coun
 
 ## Checks in this section
 
-T53 (day 53, six minutes): ten printed squares drawn as one ten-stick, then eleven drawn as a ten and one. M1 (days 53 to 56): six spoken facts in one private turn of about 90 seconds at a side table, no objects and no paper during the turn; roster 1 to 10 on day 53 during Teen rounds, 11 to 20 on day 54, 21 to 26 on day 55, 27 to 30 on day 56. Record accurate or not and just knows, quick mental strategy or counts all. The time is the teacher's budget, never a limit shown to children. The whole class writes the paper panel on day 56, after the last turn. Keep the M1 cards sealed: the six facts appear in no deck, retrieval or At home.
+T53 (day 53, six minutes): ten printed squares drawn as one ten-stick, then eleven drawn as a ten and one. M1 (days 53 and 54): six spoken facts in one private minute at a side table, no objects and no paper during the turn; roster 1 to 15 on day 53 during Teen rounds, 16 to 30 on day 54. Record accurate or not and just knows, quick mental strategy or counts all. The minute is the teacher's budget, never a limit shown to children. After the turn the child marks the folded paper panel. Keep the M1 cards sealed: the six facts appear in no deck, retrieval or At home.
 
 ## Supplies
 
