@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-3
 unit: 5.1
-version: draft 3, not yet taught
+version: draft 4, not yet taught
 credit: ours
 ---
 # Repair and retry
@@ -74,10 +74,10 @@ What does the caller need? Explain with a detail from the 2022 account.
 
 {work}
 
-**Test both claims.** Use the store list and this view. In 2014 people could pay by phone.
+**New cases.** Use the back of your board.
 
-“Every shop takes a phone.” Evidence or gap __________
+1. A pool worker must tell swimmers how warm the water is. Draw a computing tool that could help. Show who uses it and what they do. Why might people want it? Add a way without it.
 
-“Cash must be old.” Evidence or gap __________
+2. Test “Every worker needs a computer for every task.” Use two jobs. Write a truer claim.
 
 **Return note.** Grade 4 explores changing job skills, learning from examples and the limits of earlier tools.

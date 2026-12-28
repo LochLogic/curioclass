@@ -2,7 +2,7 @@
 piece: opener
 course: computer-science-grade-3
 unit: 5.1
-version: draft 3, not yet taught
+version: draft 4, not yet taught
 credit: ours
 ---
 # Section 5.1. What does the tool help someone do?
@@ -24,7 +24,7 @@ After attempts, check for Jo comparing the fields and choosing Hill or Ed enteri
 
 Day 30. Show C and D separately after attempts. C goes cash, stripe, phone. D shows a shopper sliding the card through the reader.
 
-Day 32. Keep each comparison separate until all assigned attempts on that panel are in. The builder reads the door plan on the tablet or follows a paper plan. Counting cash comes before sliding a card here. The shop still takes cash. The crew needs time to bring boats back. An early storm warning could let them start back sooner. The caller can ask hands-free because the account reports spoken questions.
+Day 32. Keep each comparison separate until all assigned attempts on that panel are in. The builder reads the door plan on the tablet or follows a paper plan. Counting cash comes before sliding a card here. The shop still takes cash. The crew needs time to bring boats back. An early storm warning could let them start back sooner. The caller can ask hands-free because the account reports spoken questions. For the pool worker look for a user, an action, a reason and another way. For the claim look for two jobs with a way to work without a computer.
 
 ## Keep the evidence private
 
