@@ -1,0 +1,6 @@
+STATUS: PASS
+RIPPLE: none
+
+Final read of 19.1: the one open fault (short periods on days 210 to 212) is fixed inside the section and nothing serious is left
+
+<!-- read-hashes {"day:physical-education-grades-k-to-2:204": {"courses/physical-education-grades-k-to-2/u19-1/d204.md": "05d8cc391861e454"}, "day:physical-education-grades-k-to-2:205": {"courses/physical-education-grades-k-to-2/u19-1/d205.md": "554beb80fab99395"}, "day:physical-education-grades-k-to-2:206": {"courses/physical-education-grades-k-to-2/u19-1/d206.md": "002837a694aeb773"}, "day:physical-education-grades-k-to-2:207": {"courses/physical-education-grades-k-to-2/u19-1/d207.md": "a00a199c443fe3ea"}, "day:physical-education-grades-k-to-2:208": {"courses/physical-education-grades-k-to-2/u19-1/d208.md": "64aad79b5f02627e"}, "day:physical-education-grades-k-to-2:209": {"courses/physical-education-grades-k-to-2/u19-1/d209.md": "afd144e45211c923"}, "day:physical-education-grades-k-to-2:210": {"courses/physical-education-grades-k-to-2/u19-1/d210.md": "a9bbfa30a5a75f22"}, "day:physical-education-grades-k-to-2:211": {"courses/physical-education-grades-k-to-2/u19-1/d211.md": "9915b7a7f108d89e"}, "day:physical-education-grades-k-to-2:212": {"courses/physical-education-grades-k-to-2/u19-1/d212.md": "426dbdf4d1ded1e4"}} -->

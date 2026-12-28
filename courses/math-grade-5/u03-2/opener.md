@@ -23,7 +23,7 @@ A side of 3 1/2 units can be split into 3 and 1/2. Both parts are multiplied by 
 
 ## Before day 25
 
-Cut 16 equal paper strips for the small group. From day 26 the small groups use grid paper. Print each board picture once. Copy Tile and Count and the exit slip.
+Cut 32 equal paper strips for the small group. From day 26 the small groups use grid paper. Print each board picture once. Copy Tile and Count and the exit slip.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |

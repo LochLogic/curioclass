@@ -5,7 +5,7 @@ unit: 3.1
 version: draft
 credit: Curio Class
 ---
-# Private reader strip
+# Reader strip for Fresh try h
 
 Invented line. Keep it out of sight. Read the words aloud. Pause at the brackets.
 

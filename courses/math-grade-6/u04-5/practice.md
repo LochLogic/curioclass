@@ -19,6 +19,6 @@ Does 7/15 cup fill a serving of 4/9 cup? Check. ____________________
 
 Test the proposed width on this plan.
 
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180"><path d="M70 40L70 170" stroke="black" stroke-width="1"/><path d="M330 40L330 170" stroke="black" stroke-width="1"/><path d="M70 40L330 40" stroke="black" stroke-width="1"/><path d="M70 170L330 170" stroke="black" stroke-width="1"/><text x="120" y="30" font-size="17">3/4 meter</text><text x="106" y="115" font-size="17">5/7 square meter</text><text x="342" y="105" font-size="17">20/21 meter?</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="A rectangle with area 5/7 square meter, a top side of 3/4 meter and a proposed other side of 20/21 meter"><rect x="70" y="35" width="144" height="183" fill="none" stroke="black"/><text x="142" y="25" font-size="17" text-anchor="middle">3/4 meter</text><text x="142" y="122" font-size="17" text-anchor="middle">5/7 square</text><text x="142" y="144" font-size="17" text-anchor="middle">meter</text><text x="228" y="132" font-size="17">20/21 meter?</text></svg>
 
 Product ____________________
