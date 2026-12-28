@@ -136,6 +136,7 @@ s01-P15-j,The Directory passed it.,,,R,"When expressed, check the supporting det
 s01-P15-k,Every region followed the same path.,,,F,"When expressed, check the supporting detail together."
 s02-X16,Only the engine matters.,,,A,Record once only when expressed.
 s02-X16,Everyone losing land freely wanted mill work.,,,H,Record once only when expressed.
+s02-X16,More cloth proves everyone benefited.,,,B,Record once only when expressed.
 s02-X17,Both districts must build mills because both have coal.,,,A,Record once only when expressed.
 s02-X18,All countries imported identical factories at once.,,,F,Record once only when expressed.
 s02-X18,Mills automatically guaranteed democracy.,,,L,Record once only when expressed.
@@ -178,3 +179,29 @@ s02-P20,Bentley describes every child.,,,C,Record once only when expressed.
 s02-P21,The freight market set the hours rule.,,,J,Record once only when expressed.
 s02-P22,All propose one remedy.,,,E,Record once only when expressed.
 s02-P23,Inspection ended every violation.,,,D,Record once only when expressed.
+s02-P16-a,The rule proves everyone could enter.,,,D,Use only for an expressed inference. Check the revision in class.
+s02-P16-b,A bigger crop makes everyone rich.,,,B,Use only for an expressed inference. Check the revision in class.
+s02-P16-c,Weaving comes first because the loom does everything.,,,A,Use only for an expressed inference. Check the revision in class.
+s02-P16-d,The new design alone proves success.,,,A,Use only for an expressed inference. Check the revision in class.
+s02-P16-e,More goods guarantee a better day for every child.,,,B,Use only for an expressed inference. Check the revision in class.
+s02-P17-a,A failed harvest by itself always produces revolt.,,,A,Use only for an expressed inference. Check the revision in class.
+s02-P17-b,A new design pays for its own installation.,,,A,Use only for an expressed inference. Check the revision in class.
+s02-P18-a,"Both grew, so their relative positions cannot change.",,,F,Use only for an expressed inference. Check the revision in class.
+s02-P18-b,All mills were started by the same foreign engineers.,,,F,Use only for an expressed inference. Check the revision in class.
+s02-P19-a,Unchanged pay guarantees unchanged living conditions.,,,B,Use only for an expressed inference. Check the revision in class.
+s02-P19-b,Demand proves every newcomer got a room.,,,K,Use only for an expressed inference. Check the revision in class.
+s02-P20-a,Two copies show what every tenant paid.,,,C,Use only for an expressed inference. Check the revision in class.
+s02-P20-b,One inspector saw all these events.,,,C,Use only for an expressed inference. Check the revision in class.
+s02-P21-a,The rule alone proves improvement.,,,D,Use only for an expressed inference. Check the revision in class.
+s02-P21-b,Treatment must explain the whole change.,,,K,Use only for an expressed inference. Check the revision in class.
+s02-P22-a,Everyone is guaranteed a place.,,,D,Check the stated reasoning in class. Accept other supported answers.
+s02-P23-a,Announcing the tax makes it law.,,,D,Check the stated reasoning in class. Accept other supported answers.
+s02-P24-a,Cheaper rooms help everybody equally.,,,B,Check the stated reasoning in class. Accept other supported answers.
+s02-P26-a,The contract guarantees a gain for everybody.,,,B,Check the stated reasoning in class. Accept other supported answers.
+s02-P26-b,The later harvest proves drainage caused the increase.,,,K,Check the stated reasoning in class. Accept other supported answers.
+s02-P26-c,Every country must have copied this route.,,,F,Check the stated reasoning in class. Accept other supported answers.
+s02-P26-d,Tenants must be equally well off because pay stayed level.,,,B,Check the stated reasoning in class. Accept other supported answers.
+s02-P26-e,Education and shared control are identical.,,,E,Check the stated reasoning in class. Accept other supported answers.
+s02-P26-f,Funding makes every workplace safe immediately.,,,D,Check the stated reasoning in class. Accept other supported answers.
+s02-P26-g,The decisions affect only the city.,,,G,Check the stated reasoning in class. Accept other supported answers.
+s02-P26-h,A larger area alone proves a stronger army.,,,K,Check the stated reasoning in class. Accept other supported answers.
