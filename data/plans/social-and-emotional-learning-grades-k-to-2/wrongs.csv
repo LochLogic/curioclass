@@ -755,3 +755,32 @@ s12-X128f,Stars are pretty.,,,J,Spots lead with ten against eight and nine. Diag
 s12-X128f,Stripes after counting one mark several times.,,,L,Spots lead with ten against eight and nine. Diagnose errors only from observed strategy.
 s12-X128g,The guide enjoys explaining.,,,G,Show a plausible gain for each side.
 s12-X128h,Helpers only.,,,H,Include someone doing the work in class and someone plausibly affected outside it.
+s12-P118-1,Just finish the fan.,,,x,Show a feasible first action.
+s12-P118-2,Nobody can help.,,,x,Identify a possible helper.
+s12-P118-3,Wish for the job to finish.,,,x,Offer a possible class approach. Revisit during the vote.
+s12-P118-4,The helper comes next on this card.,,,x,Identify the second action in this sequence.
+s12-P118-5,Wish harder.,,,x,Suggest a change Lee can use.
+s12-P118-6,Kit cannot choose a picture.,,,x,Choose any available topic for Kit.
+s12-P119-1,Add the top row in empty space.,,,x,Indicate a workable first action.
+s12-P119-2,Just a cup.,,,x,Identify a person to ask.
+s12-P119-3,Beyond the row.,,,x,Indicate support beneath the cup.
+s12-P120-1,Kit must erase everything first.,,,x,Choose a topic from the pictures.
+s12-P120-2,The frame alone.,,,x,Locate the moving part.
+s12-P121-1,Just want a tidy shelf.,,,x,Show one action toward tidying.
+s12-P121-2,Push harder right away.,,,x,Consider the fit first.
+s12-P121-3,Leave napkins in the wet spot.,,,x,Identify something to move to keep dry.
+s12-P122-1,Only after finishing.,,,x,Signal before the sort starts.
+s12-P122-2,The empty bin.,,,x,Pick the bin that falls short.
+s12-P122-3,Check before tucking.,,,x,Indicate the second action.
+s12-P123-1,Say it is done without looking.,,,x,Show an action toward clearing.
+s12-P123-2,The one both reach for.,,,x,Indicate the untouched pile.
+s12-P123-3,Because it was a rule.,,,x,Connect a choice with the result.
+s12-P124-1,Hoops.,,,x,Choose the larger group.
+s12-P124-2,Only the new player gains.,,,x,Name a gain for each.
+s12-P124-3,Nobody playing.,,,x,Identify a person affected.
+s12-P124-4,Only the organizer.,,,x,Identify a user from beyond the class.
+s12-P125-1,Mix counted votes back in.,,,x,Separate counted and waiting votes.
+s12-P125-2,Greeting.,,,x,Select the pile with a missed ballot.
+s12-P126-1,Interrupt the speaker.,,,x,Wait for the end of the message.
+s12-P126-2,Back into the waiting tray.,,,x,Point to the receiving tray.
+s12-P128-1,Signal in the middle.,,,x,Signal after the whole message.
