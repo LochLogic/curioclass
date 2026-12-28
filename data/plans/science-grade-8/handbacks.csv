@@ -390,3 +390,5 @@ from_day,to_day,what,where,minutes,error,note
 157,158,s06-T1 s06-T2 s06-T3 s06-P1 feedback,Groups,2,,Return one priority note with the papers for inspection. Collect again before repair.
 157,160,s06-T3 score,Groups,1,,"Return privately. Final T1, T2 and P1 scores follow with the course record after day 160."
 156,157,s06-P1 link,links,3,,Locate the dated revision after transfer. No extra score.
+159,160,c2-E159-1 c2-E159-2 c2-E159-3,Warm-up,4,,Read the cue and mark the missing link in the notebook. All three panels return together.
+160,160,c2-X160,Exit ticket,5,H,"Sort, give back each slip and use the two settings to repair the claim before leaving."

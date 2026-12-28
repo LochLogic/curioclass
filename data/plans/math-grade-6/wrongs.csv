@@ -36,3 +36,56 @@ s01-P5,112 cm²,4*28,112,D,Omits a face.
 s01-P5,288 cm²,64+4*8*7,288,C,Credits one triangle with the whole product.
 s01-X18,160 cm²,8+26+30+2*48,160,C,Credits one triangle with the whole product.
 s01-X18,104 cm²,26+30+48,104,D,Omits a face.
+s01-P1-1,3 square units,F(3;2)/F(1;2),3,x,Counts tiles without checking their size.
+s01-P1-2,"No, because the sides are equal.",,,x,Adds an unequal-side condition.
+s01-K1-1,The spread-out tiles cover more.,,,A,Includes the gaps.
+s01-K1-2,Just measure the outside edge.,,,x,Measures boundary length.
+s01-T1-1,8 square units,4+4,8,K,Adds the factors.
+s01-P1-3,The new seam made more space.,,,A,Treats the move as a gain.
+s01-C1-1,One seam gives more area.,,,A,Confuses a different split with a gain.
+s01-P2-1,15/2 square units,F(7;2)+4,15/2,K,Adds the dimensions.
+s01-K2-1,204 square units,16*11+4*7,204,I,Adds the missing notch.
+s01-T2-1,132 square units,6*11+6*11,132,x,Omits the bridge.
+s01-T2-2,Any slide changes the area.,,,A,Treats every move as a gain or loss.
+s01-P2-2,112 square units,12*8+2*4*2,112,I,Adds both notches.
+s01-C2-1,No lengths matter.,,,x,Does not connect measurements to pieces.
+s01-P3-1,"No, it has square corners.",,,x,Excludes a shape that has both parallel pairs.
+s01-T3-1,Slide the wedge into the middle.,,,x,Leaves an overlap.
+s01-F3-1,94 square units,11*8+1*6,94,I,Adds the missing strip.
+s01-P3-2,Only the long sides are parallel.,,,x,Overlooks the second pair.
+s01-P4-1,10,2*3+4,10,x,Doubles only the first addend.
+s01-T4-1,Follow the tilted side.,,,B,Uses a sloping edge without a right angle.
+s01-T4-2,51/4 square units,12+F(3;4),51/4,K,Adds the two lengths.
+s01-F4-1,13 squares,8+5,13,K,Adds the row count and row length.
+s01-P4-2,Any side touching the base works.,,,B,Does not check the angle.
+s01-C4-1,The sloping edge sets both lengths.,,,B,Uses the slant as distance across.
+s01-P5-1,75,(13+2)*5,75,x,Adds before multiplying.
+s01-T5-1,19 square units,12+7,19,K,Adds the lengths.
+s01-T5-2,37/4 square units,8+F(5;4),37/4,K,Adds the lengths.
+s01-P5-2,53/12 square units,F(7;4)+F(8;3),53/12,K,Adds the lengths.
+s01-P5-3,12.2 square units,F(22;10)+10,61/5,K,Adds the lengths.
+s01-C5-1,The area must be less than 8.,,,x,Treats an improper fraction as less than one.
+s01-P6-1,41/4 square units,F(9;4)+8,41/4,K,Adds the factors.
+s01-T6-1,The seam is an outside edge.,,,x,Counts an internal edge.
+s01-P6-2,Keep the same endpoints together and stack the copies.,,,x,Does not form a four-sided boundary.
+s01-P7-1,It has no right angle when turned.,,,x,Uses orientation instead of the angle.
+s01-K7-1,They look about equal.,,,x,Does not check the fit.
+s01-T7-1,38 square units each,38*1,38,C,Gives each copy the entire area.
+s01-P7-2,32 and 46 for each column,32*1|46*1,32|46,C,Gives each half the whole.
+s01-P7-3,Each triangle covers bh.,,,C,Assigns the two-copy product to one.
+s01-P8-1,41,3*11+8,41,x,Multiplies before adding the group.
+s01-T8-1,132 square units,12*11,132,C,Keeps both copies.
+s01-T8-2,2 square units,F(5;4)*F(8;5),2,C,Gives one the pair’s area.
+s01-P8-2,3.08 square units,F(22;10)*F(14;10),77/25,C,Keeps the whole product.
+s01-P8-3,70 square units,10*7,70,C,Omits the half.
+s01-C8-1,Halve both factors.,,,x,Takes a quarter of the product.
+s01-P9-1,43/3 square units,12+F(7;3),43/3,K,Adds the lengths.
+s01-T9-1,Use the tilted edge.,,,B,Skips the right-angle test.
+s01-P9-2,"Neither height fits inside, so neither exists.",,,E,Rejects exterior perpendiculars.
+s01-P9-3,70 square units,14*5,70,C,Leaves both copies in the product.
+s01-C9-1,Only the longest side is a valid base.,,,E,Excludes heights beyond endpoints.
+s01-P10-1,"No, it has two parallel pairs.",,,J,Treats at least one as exactly one.
+s01-K10-1,Draw only part of a diagonal.,,,x,Does not close the parts.
+s01-T10-1,Count the whole rectangle.,,,x,Includes both absent corners.
+s01-P10-2,Each sloping edge gives a height.,,,B,Does not check for a right angle.
+s01-P10-3,80 square units,12*10-2*4*5,80,C,Subtracts two whole rectangles for the trims.
