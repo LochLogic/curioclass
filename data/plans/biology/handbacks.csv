@@ -9,7 +9,9 @@ from_day,to_day,what,where,minutes,error,note
 6,7,s01-X6,Warm-up,5,F,Private return. Recover withheld final positions from raw marks.
 7,8,s01-X7,Warm-up,5,F,Private return. Resolve the sensor limit under a two-trial budget.
 8,9,s01-X8,Warm-up,5,G,Private return. Judge a sealed forecast from fresh observations.
+8,9,investigation record,On your own,5,E,Revise from written feedback before scoring.
 9,10,s01-X9,Warm-up,5,C,Private return. Close a waste-removal loop.
+9,11,two headed drafts,On your own,15,,Review six features during revision.
 10,11,s01-X10,Warm-up,5,D,Private return. Compare two amplifying loops and limits from memory.
 11,13,s01-X11,Groups,1,A,Private return. Reconcile nested sensing with continued disturbance.
 12,13,s01-E1,Groups,1,,Private return. Nested lung route and three local failures. One point per supported link or consequence within each pair.
@@ -20,16 +22,16 @@ from_day,to_day,what,where,minutes,error,note
 13,13,s01-X13c,Exit ticket,1,C,Private return. Interpret a recovered moisture band.
 13,13,s01-X13d,Exit ticket,1,,Private return. Audit a truncated record.
 13,13,s01-X13e,Exit ticket,1,G,Private return. Resolve a disputed field.
-8,9,investigation record,On your own,5,E,Revise from written feedback before scoring.
-9,11,two headed drafts,On your own,15,,Review six features during revision.
 14,15,s02-X14,Warm-up,1,D,Open the private folder and flag one link to revisit.
 15,16,s02-X15,Warm-up,1,A,Open the private folder and flag one link to revisit.
+15,16,observation strip,Warm-up,1,,Revisit a frame and one mark.
 16,17,s02-X16,Warm-up,1,B,Open the private folder and flag one link to revisit.
 17,18,s02-X17,Warm-up,1,,Open the private folder and flag one link to revisit.
 18,19,s02-X18,Warm-up,1,E,Open the private folder and flag one link to revisit.
 19,20,s02-X19,Warm-up,1,C,Open the private folder and flag one link to revisit.
 20,21,s02-X20,Warm-up,1,D,Open the private folder and flag one link to revisit.
 21,22,s02-X21,Warm-up,1,,Open the private folder and flag one link to revisit.
+21,22,stem draft pair,Teach,5,,Read both written cues before revision. Keep both versions unscored.
 22,23,s02-X22,Warm-up,1,E,"If day 23 is omitted, return in day 25 Groups. Use the first function comparison for E. If outside the assessment row, replace the layout with this comparison and an independent corrected arrow. On a shortened day use round two instead. Check profiles on the ring."
 23,25,s02-X23,Groups,1,,"Return margin with packet for one minute apart from repairs. Use the second information comparison for B and the first function comparison for E as needed. For one miss outside the assessment row use the layout slot, or round two on a shortened day. For both B and E with a different assessment priority use round one for the assessment, round two for B and the layout slot for E. Give each three minutes to compare and two to correct the arrow independently with evidence. For a shortened or home lesson move E to five supervised minutes in day 25 advisory after the completed assessment is scored and before the response lesson. Use a copy of the claim. For the three-repair home route only, start advisory with three extra minutes before E to return and mark the ticket and both assessment responses privately, one minute each. After eight supervised minutes, replace Return and Compare at home with five minutes each for the assessment and B, three to compare and two to correct independently with evidence. Check separate units and profiles on the independent ring. Keep the assessment strip and ten readiness minutes."
 24,25,s02-E1,Groups,1,,Read component marks and select a weak link.
@@ -40,28 +42,59 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s02-R1,Warm-up,1,,Preload the strip and folded samples in one folder. Return together during the first minute. Route by evidence.
 25,26,s02-R2,Warm-up,1,,Preload the strip and folded samples in one folder. Return together during the first minute. Route by evidence.
 25,26,s02-R3,Warm-up,1,,Preload the strip and folded samples in one folder. Return together during the first minute. Route by evidence.
-21,22,stem draft pair,Teach,5,,Read both written cues before revision. Keep both versions unscored.
-15,16,observation strip,Warm-up,1,,Revisit a frame and one mark.
 26,27,s03-X26,Warm-up,1,,Return privately in one folder.
 27,28,s03-X27,Warm-up,1,,Return privately in one folder. Complete a log that left out a matched condition during the first five minutes of On your own.
 28,29,s03-X28,Warm-up,1,,Return privately in one folder.
 29,30,s03-X29,Warm-up,1,,Return privately in one folder.
 30,31,s03-X30,Warm-up,1,,Return privately in one folder.
 31,32,s03-X31,Warm-up,1,,Return privately in one folder.
-32,40,s03-P32-1,Warm-up,5,,Written feedback and correction. Score both versions together on day 41.
 32,33,s03-X32,Warm-up,1,,Return privately in one folder.
+32,40,s03-P32-1,Warm-up,5,,Written feedback and correction. Score both versions together on day 41.
 33,34,s03-X33,Warm-up,1,,Return privately in one folder.
 34,35,s03-X34,Warm-up,1,,Return privately in one folder.
 35,36,s03-X35,Warm-up,1,,Return privately in one folder.
 36,37,s03-X36,Warm-up,1,,Return privately in one folder.
 37,38,s03-X37,Warm-up,1,,Return privately in one folder.
+37,39,Pond models,Teach,2,,Read written feedback before day 40 revision.
 38,39,s03-X38,Warm-up,1,,Return privately in one folder.
+38,39,Pond explanations,Teach,3,,Keep the first versions.
 39,40,s03-P39-1,Exit,5,,Written feedback and correction. Score both versions together on day 41.
 39,40,s03-X39,Launch,1,,Hand out with P32 at entry. Review the tracer limit in Launch.
 40,43,s03-X40,Groups,1,,Return privately in one folder.
+40,43,Corrected procedure and translation,model,1,,Return with the portfolio. Identify the procedure or translation contrast in model repairs.
 41,43,s03-E1 s03-E2,Groups,1,,Return privately in one folder.
 42,43,s03-E3 s03-E4,Groups,2,,Return privately in one folder.
-37,39,Pond models,Teach,2,,Read written feedback before day 40 revision.
-38,39,Pond explanations,Teach,3,,Keep the first versions.
-40,43,Corrected procedure and translation,model,1,,Return with the portfolio. Identify the procedure or translation contrast in model repairs.
 43,43,s03-X43h s03-X43e s03-X43m s03-X43l s03-X43a s03-X43c s03-X43b s03-X43f s03-X43g s03-X43d s03-X43i s03-X43j s03-X43k,Exit ticket,5,,One assigned strip each. Return in place during the private scan and separate corrections.
+44,46,c1-E44a c1-E44b c1-E44c,Warm-up,2,,Trace the marked gap or compare the two sets of readings.
+45,46,c1-E45a c1-E45b,Warm-up,2,,Use the marked card to locate a missing substance or energy transfer.
+46,46,c1-X46 c1-P46-X2 c1-P46-X3 c1-P46-X4 c1-P46-X5,Exit ticket,5,,Each student answers one route on a slip. Return it privately at the desk.
+46,47,c1-R1 c1-R2,Warm-up,1,,Return the numbered page privately. Use the two ten-minute Together blocks after the hook.
+47,48,s04-X47,On your own,5,,Return privately in Warm-up. Separate detritus from heat and open the loop.
+48,49,s04-X48,On your own,5,,Return privately in Warm-up. Circle each whole and contrast two percentages.
+49,50,s04-X49,On your own,5,,Return privately in Warm-up. Trace stored energy in waste.
+50,51,s04-X50,On your own,5,,Return privately in Warm-up. Bracket the stock date and count carbon outputs.
+51,52,s04-X51,On your own,5,,Return privately in Warm-up. Pair uptake and respiratory return.
+52,53,s04-X52,On your own,5,,Return privately in Warm-up. Locate uptake and stored light energy.
+53,54,s04-X53,On your own,5,,Return privately in Warm-up. Mark both footprints and check uptake.
+54,55,s04-X54,On your own,5,,Return privately in Warm-up. Recount carbon and trace heat. On the shorter path meet before day 56.
+56,57,s04-E1 s04-E2,Groups,5,,Return both responses with the grid. Mark the first unsupported link.
+57,57,s04-X57a s04-X57b s04-X57c,Exit ticket,5,,One assigned response per person. Return in place for a separate correction.
+55,57,s04-X55,calculation,1,,Students kept and corrected this unscored slip on day 55. Reopen it for a source comparison after return of the assessment. Skip on the shorter path.
+58,59,s05-X58,Warm-up,5,F,Return privately. Match shade.
+59,60,s05-X59,Warm-up,5,B,Return privately. Compare equal patches.
+60,61,s05-X60,Warm-up,5,A,Return privately. Trace the next branch.
+61,62,s05-X61,Warm-up,5,F,Return privately. Match shelter.
+62,63,s05-X62,Warm-up,5,A,Return privately. Move the space limit.
+63,64,s05-X63,Warm-up,5,C,Return privately. Count repeats.
+64,65,s05-X64,Warm-up,5,D,Return privately. Shade unsampled slopes. Retry counting and reach in Together.
+65,66,s05-X65,Warm-up,5,D,Return privately. Mark missed weeks.
+66,67,s05-X66,Warm-up,5,F,Return privately. Match depth.
+67,68,s05-X67,Warm-up,5,E,Return privately. Compare membership.
+68,69,s05-X68,Warm-up,5,E,Return privately. Check the feeding link.
+69,70,s05-X69,Warm-up,5,F,Return privately. Match food.
+70,71,s05-X70,Warm-up,5,F,Return privately. Match terrain.
+71,72,s05-X71,Warm-up,5,F,Return privately. Match prey access. On the folded path check immediately on day 71.
+72,75,s05-X72,Groups,1,,Self-correct on day 72 before assessment. Reopen the private slip during the day 75 sort. Mark the boundary or causal limit that still needs practice. On the folded path use the day 71 caption.
+73,75,s05-E1 s05-E2,Groups,2,,Return in numbered folders. Mark the weakest component before the group contrast.
+74,75,s05-E3 s05-E4,Groups,2,,Return in numbered folders. Mark the weakest component before the group contrast.
+75,78,s05-X75a s05-X75b s05-X75c s05-X75d,Groups,1,,Self-check the assigned retry on day 75. Keep it away during both course checks. Return it privately with course feedback. Compare the marked step with the evidence needed for the day 78 revision.
