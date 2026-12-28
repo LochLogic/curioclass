@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 5.1
 stretch: 5
-version: draft 3, not ready, not yet taught
+version: draft 4, not ready, not yet taught
 credit: ours
 ---
 
@@ -27,6 +27,8 @@ credit: ours
 
 76. Direct entrances is a duty. Describe names the request.
 
-77. “The order was set” hides who did it. Put the ending beside four.
+77. “The order was set” hides who did it. Put the ending beside four. The revised line reads “Chorus, 4 to 4:50,” so a singer knows when the rehearsal ends.
+
+79. One sample. Soloists 9 to 11, chorus 11 to 12 and 1 to 2, band 2 to 4. After the change, band 11 to 12 and 1 to 2, chorus 2 to 4. Notices give each group its times and the reason.
 
 80. Emphasize two.
