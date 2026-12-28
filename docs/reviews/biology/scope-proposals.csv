@@ -58,3 +58,16 @@ when,course,day,column,scope_value,proposed
 2026-12-27 23:18:12,biology,108,retrieves,,bio-group-behavior
 2026-12-27 23:18:12,biology,109,assess,,observe
 2026-12-27 23:18:12,biology,110,retrieves,,bio-trait-distribution
+2026-12-28 00:54:09,biology,113,retrieves,,s8-natural-selection;s8-fossil-record
+2026-12-28 00:54:09,biology,114,retrieves,,bio-photosynthesis-energy
+2026-12-28 00:54:09,biology,115,retrieves,,bio-carbon-cycle
+2026-12-28 00:54:09,biology,116,retrieves,,bio-trait-proportion-shifts
+2026-12-28 00:54:09,biology,117,retrieves,,bio-evidence-common-ancestry
+2026-12-28 00:54:09,biology,118,retrieves,,bio-natural-selection-factors
+2026-12-28 00:54:09,biology,119,retrieves,,bio-evidence-common-ancestry
+2026-12-28 00:54:09,biology,120,assess,,observe
+2026-12-28 00:54:09,biology,120,note,"Retrieve day 113's writing frame; ELA ends day 116, so this argument does not depend on its completion. Data/model reasoning only today, no new physical procedure. Literacy alongside science, no separate owned row or extra day. For 30 students: six groups of five, three-minute arguments with a contribution recorded for each student (18 minutes); independent writing 22 minutes, evidence revision 10. Keep this oral record for day 122 rather than collect another talk.","Retrieve day 113's writing frame; ELA ends day 116, so this argument does not depend on its completion. Data/model reasoning only today, no new physical procedure. Literacy alongside science, no separate owned row or extra day. Six five-minute listening rounds. Each learner writes for 22 minutes and revises for eight outside their round. Keep speech for day 122."
+2026-12-28 00:54:09,biology,120,retrieves,,bio-evidence-common-ancestry
+2026-12-28 00:54:09,biology,121,note,Fold-in day: combine with day 120; evidence-coverage judgment remains on day 119. Save 50 minutes by the named fold-in.,Reuse the day 120 argument in a separate period for feedback and individual amendment. Evidence coverage remains on day 119.
+2026-12-28 00:54:09,biology,121,retrieves,,bio-natural-selection-factors
+2026-12-28 00:54:09,biology,123,retrieves,,bio-natural-selection-factors

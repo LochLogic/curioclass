@@ -8,21 +8,19 @@ teacher_note: Reverse beside items 4 to 6. Allow writing around the map.
 ---
 # C
 
-Modern maps • dots = links
+**300s BCE+** Alexander invaded Central Asia/NW India, founded Alexandria (Paropamisus), appointed its governor. Bactria • Greek settlements, adapted Greek art. Sogdiana • Macedonian naming.
 
-**300s BCE onward** Alexander invaded Central Asia and NW India. Paropamisus • he founded Alexandria, appointed governor. Bactria • Greek foundations, adapted Greek art. Sogdiana • Macedonian naming.
-
-**Han era**
+**Han**
 
 ```
-Europe (Rome) · Western Asia · Central Asia · China
-                  Gulf        passes   ⌒ oases
-                    ·           ·     Taklamakan
-East Africa ······· Indian ports
+Mediterranean Europe/Rome ↔ Western Asia ↔ Central Asia ↔ China
+                            Persian Gulf    passes   ⌒ oases
+                                 ↕             ↕    Taklamakan
+East Africa ↔────────────── Indian ports ──────┘
 ```
 
-Socotra • Indian, Arab and Greek residents
+Socotra • Indian, Arab, Greek residents
 
-Embassy report • cargo transfers • translated Buddhist texts
+Embassy • port transfers • translated Buddhist texts
 
 *Strabo, Iranica, Ashmolean, Periplus, Buddhist history. Paraphrase.*

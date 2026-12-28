@@ -93,3 +93,30 @@ day,idea,kind,note
 92,Matching DNA can accompany different amounts of protein.,hidden,Compare the two tissue maps with the output shown below them.
 93,Studies on the same kind of plant can use different samples.,hidden,"Keep the offspring, the random sample and the assigned groups separate."
 94,A missing comparison can leave a claim unsettled.,picture is enough,Two pools differ in two ways. Hold one condition fixed to test the other.
+95,A shared ancestor can leave descendants that look different.,hidden,Trace both branches backward before following a change within one branch.
+96,Different DNA sequences can specify the same amino acid chain.,picture is enough,Match each group of three letters to the corresponding chain position.
+99,Unequal contributions can shift a population while adults remain unchanged.,hidden,Follow surviving young back to equally sized parent groups.
+100,A useful inherited difference can persist without increasing.,many tries,Hold starting groups and supply steady while access changes.
+101,A region linked to armor does not identify the pressure that favored it.,hidden,Separate the family comparison from an experiment that changes a pressure.
+102,The highest bar and the highest trait value describe different things.,picture is enough,Follow one bar down to the measured value and across to its count.
+103,A group with higher average output can include individuals with no offspring.,many tries,"Compare each run with its start, then follow one parent."
+104,A trait share counts organisms while gene frequency counts copies of a variant among all copies of that gene.,hidden,Label the whole before interpreting a percentage.
+105,Changing conditions can reverse which parents contribute more descendants.,many tries,Keep starting groups equal and compare offspring counts within each setting.
+106,An arrow and a branch tell different stories.,picture is enough,Trace two paths to a fork and one cause toward its effect.
+107,A protein comparison may repeat information already in the DNA.,hidden,Trace the translated chain back to the coding fragment before counting independent tests.
+108,Different records support different links in a single explanation.,hidden,Attach a source to each branch or arrow and mark the link that still needs a test.
+109,A mapped association leaves the environmental pressure untested.,hidden,Separate the observed inheritance pattern from a proposed comparison of reproductive outcomes.
+110,A consistent population pattern can coexist with individual exceptions.,many tries,Compare the repeated shares with the record for one parent.
+111,Shared ancestry and local population change call for different evidence.,hidden,Distinguish evidence about an earlier fork from records of reproductive outcomes.
+112,Matching rock bands can now lie far apart.,moves,"Check how the band ends meet after repositioning the coasts, separately from the age pattern."
+113,A deposit can record both a living action and a later habitat.,hidden,What could a grain tell us about ancient air?
+114,Oxygen production can continue without a net rise.,hidden,Where did the oxygen go?
+115,A living structure changes how much material moves.,hidden,Does the diagram agree with the account?
+116,A rising share can hide a falling count.,picture is enough,Which populations gained ground?
+117,Separation can precede a change in reproductive compatibility.,hidden,Can a map settle a species claim?
+118,Habitat can disappear between breeding seasons.,moves,How many generations fit?
+119,A narrow sample can represent only a small part of a long history.,picture is enough,Where does the evidence run out?
+120,Evidence for a local mechanism may leave a broader claim open.,hidden,How far does your argument reach?
+121,A slow return effect can lag behind rapid habitat change.,moves,What if the return effect takes longer?
+122,A matched reach can weaken a proposed cause without ruling out every other difference.,hidden,Two changing landscapes
+123,A smaller input may slow future loss without immediately restoring habitat.,moves,Which observation changed your conclusion?
