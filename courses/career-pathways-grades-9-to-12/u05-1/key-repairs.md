@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 5.1
 stretch: 5
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 
@@ -159,7 +159,7 @@ N2 No gaps in seam.
 
 N3 Edges match guide.
 
-**Festival desk.** Accept other supported lines with the same evidence and limits.
+**Festival desk.** Accept equivalent sequencing evidence for Ren.
 
 Desk 0. Festival. Sequenced acts from noon to two by program time. This leaves live stage management unproven.
 
@@ -168,3 +168,5 @@ Desk 1. Science. Ordered plant stages by observation date.
 Desk 2. Festival. Moved the speech from first to last using program times.
 
 Desk 3. Science. Arranged three plant study stages chronologically.
+
+Individual revision. Check for a trace-based line and a plan protecting the last slot. Example. Ordered plant stages by date. Recheck speech placement after each schedule change.

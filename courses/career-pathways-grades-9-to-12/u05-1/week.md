@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 5.1
 stretch: 5
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -19,7 +19,7 @@ How I will meet the shift requirement ______________________________________
 
 How I will use coaching for the new duty ______________________________________
 
-Dated count and how it supports a decision ______________________________________
+Draft support only. Dated count or job-card figure and its link to a decision ______________________________________
 
 Draft date ______   Keep these words beside the revision.
 

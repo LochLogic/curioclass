@@ -1076,8 +1076,8 @@ from_day,to_day,what,where,minutes,error,note
 70,71,s05-P70-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
 71,72,s05-P71-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Recover the learned skill.
 72,73,s05-P72-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Use the supervisor observations.
-73,74,s05-P73-1,On your own,1,,"Practice only during the ticket group. If both, 74F, reading minute one or day 75 preparation minute six if moved. Allow 30 seconds to try and 30 to check."
-74,75,s05-P74-1,On your own,1,,"Practice only during the ticket group. If both, 75K, preparation minute six or early senior hearing minute two. Allow 30 seconds to try and 30 to check."
+73,74,s05-P73-1,On your own,1,,Use 74F during the ticket group or for overlap in independent minute six on 74 (75 at ten losses). On eight sessions use day 75 hearing minute six. Allow 30 seconds to try and 30 to check. Resume after a turn.
+74,75,s05-P74-1,On your own,1,,Use 75K during the ticket group or in preparation minute six for overlap. At ten losses use extra drafting minute one on combined 71/72. On eight sessions use day 75 hearing minute seven. Early seniors use hearing minute two. Allow 30 seconds to try and 30 to check. Resume after a turn.
 75,76,s05-P75-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
 76,77,s05-P76-1,On your own,1,,"Practice only during the ticket group. If both, 77B1 duty, minute six. Allow 30 seconds to try and 30 to check."
 77,80,s05-P77-1,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."

@@ -1241,23 +1241,23 @@ s05-P74-2,Only local photographers.,,,H,Restore the group and date.
 s05-P76-2,Reserve.,,,B,Trace each request to its own evidence.
 s05-X11,Joined the cast.,,,D,Recover the learned skill.
 s05-P80-1,I marked the hall opening at one.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
-s05-X3,The second is better.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
-s05-P68-order,Send the form before reading the posting.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
-s05-P68-purpose,Every step gives the job title.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
-s05-P70-times,It starts at 50.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-X3,The second is better.,,,B,Explain what teaching the return procedure shows that a deadline reminder does not.
+s05-P68-order,Send the form before reading the posting.,,,B,Trace the document dependencies before ordering the steps.
+s05-P68-purpose,Every step gives the job title.,,,B,Match each search step to the information it supplies.
+s05-P70-times,It starts at 50.,,,B,Distinguish a clock time from elapsed minutes.
 s05-F68-R,400%.,,,I,Mark the whole first.
-s05-F68-S,A job.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-F68-S,A job.,,,B,Name an application document and match a demonstrated skill to the duty.
 s05-F68-T,2029 estimate.,,,H,Restore the group and date.
 s05-F69-R,500%.,,,I,Mark the whole first.
 s05-F69-A,Kind.,,,A,Find a visible action.
 s05-F70-C,Nice form.,,,C,Point to the feature being judged.
 s05-F70-A,Eager.,,,A,Find a visible action.
-s05-F70-B,Target.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-F70-B,Target.,,,B,Distinguish the opening sought from past experience.
 s05-F70-Ar,Patient.,,,A,Find a visible action.
-s05-F71-B,Repeat the alias.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-F71-B,Repeat the alias.,,,B,Find the requested skill field that remains empty.
 s05-F71-Cr,Nice.,,,C,Point to the feature being judged.
 s05-F72-D,Attended.,,,D,Recover the learned skill.
-s05-F72-Br,"Yes, a time is enough.",,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-F72-Br,"Yes, a time is enough.",,,B,Distinguish giving a time from explaining a route.
 s05-F73-G,Nothing.,,,G,Use the supervisor observations.
 s05-F73-N,Keep trying.,,,N,Name a result someone can observe.
 s05-F73-Dr,Joined band.,,,D,Recover the learned skill.
@@ -1271,16 +1271,16 @@ s05-F75-Er,Passing sewing proves both.,,,E,Match an operation to the job.
 s05-F76-A,Thoughtful.,,,A,Find a visible action.
 s05-F76-Hr,Whole school.,,,H,Restore the group and date.
 s05-F77-C,Fine.,,,C,Point to the feature being judged.
-s05-F77-B1,Attend training.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
-s05-F77-B2,Seat.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-F77-B1,Attend training.,,,B,Separate the work duty from preparation for it.
+s05-F77-B2,Seat.,,,B,Identify the verb directing the response.
 s05-F77-Ar,Being nice.,,,A,Find a visible action.
 s05-F77-Cr,It was great.,,,C,Point to the feature being judged.
 s05-F80-A1,Reliable.,,,A,Find a visible action.
 s05-F80-A2,Friendly.,,,A,Find a visible action.
 s05-F80-A3,Careful.,,,A,Find a visible action.
-s05-F80-B1,Date.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
-s05-F80-B2,Tool.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
-s05-F80-B3,Time.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-F80-B1,Date.,,,B,Compare the requested name and date with the date supplied.
+s05-F80-B2,Tool.,,,B,Compare the requested tool and use with the tool supplied.
+s05-F80-B3,Time.,,,B,Compare the requested place and time with the time supplied.
 s05-F80-C1,Nice.,,,C,Point to the feature being judged.
 s05-F80-C2,Fine.,,,C,Point to the feature being judged.
 s05-F80-C3,Great.,,,C,Point to the feature being judged.
@@ -1344,12 +1344,12 @@ s05-P79-card3b,I already told you.,,,J,Listen for the new request.
 s05-P76-hearing1,I learn fast.,,,A,Find a visible action.
 s05-P76-hearing2,I would just learn it.,,,J,Listen for the new request.
 s05-P68-verify,Alex is good with files.,,,A,Find a visible action.
-s05-P68-lead,It guarantees a job.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-P68-lead,It guarantees a job.,,,B,Check the opening and its requirements before assuming an offer.
 s05-P68-trace,Dependable.,,,A,Find a visible action.
 s05-P68-entry,Yes.,,,L,Read the entry clause.
 s05-P68-fit,Only one group can do it.,,,M,Match work evidence to the duty.
-s05-P69-layout,Remove the target.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
-s05-P70-deadline,Four.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-P69-layout,Remove the target.,,,B,Keep the target visible near the top of the resume.
+s05-P70-deadline,Four.,,,B,Distinguish the reservation deadline from the later call time.
 s05-P71-sort,Joining proves growth.,,,D,Recover the learned skill.
 s05-P72-change,The selection.,,,G,Use the supervisor observations.
 s05-P72-safe,I was hired so any shift is fine.,,,G,Use the supervisor observations.
@@ -1359,3 +1359,5 @@ s05-P74-offer,Only the fee matters.,,,K,Test pay against the priority.
 s05-P75-parts,All three just state a claim.,,,A,Find a visible action.
 s05-P75-listen,The small hall.,,,J,Listen for the new request.
 s05-P77-schedule,The whole page.,,,C,Point to the feature being judged.
+s05-P72-hours,"Yes, the supervisor hired me.",,,G,Compare the assigned hours with the school-day limit even after hiring.
+s05-P80-plan,I am organized and will work hard.,,,A,Find the ordering action in a trace and show how the plan protects the closing slot.

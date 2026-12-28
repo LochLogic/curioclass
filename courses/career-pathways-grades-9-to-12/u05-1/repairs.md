@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 5.1
 stretch: 5
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 
@@ -69,7 +69,9 @@ N1 [[s05-F80-N1]]
 N2 [[s05-F80-N2]]  
 N3 [[s05-F80-N3]]
 
-**Festival desk.** Use the festival and science traces from Opening and work evidence. Start with 0. In each later round choose evidence for one minute, revise the line for three and check for one.
+**Festival desk.** Invented opening. Festival scheduler wanted. Stage manager Ren needs acts in start-time order with the closing speech last.
+
+Write for Ren using the festival and science traces. After desk 0, find evidence in one minute, revise in three and check in one.
 
 Desk 0. [[s05-P80-desk0]]
 
@@ -78,3 +80,5 @@ Desk 1. [[s05-P80-desk1]]
 Desk 2. [[s05-P80-desk2]]
 
 Desk 3. [[s05-P80-desk3]]
+
+Individual revision. [[s05-P80-plan]]
