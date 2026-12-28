@@ -1,0 +1,49 @@
+STATUS: FAIL  
+Line: section world-geography-and-ancient-civilizations-ii 3.3
+
+I read the complete section plan, all nine non-day pieces, the unit plan, the relevant course rules, ledger rows and assessment items. The section builds a coherent progression from attributed teachings to an argument about cohesion and an independent assessment. Three FIRM findings remain. Two concern information supplied on assessment sheets, and one concerns the scheduled return of E35. Day 34 itself passes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `history.md:25` | FIRM | key | The historical map prints **Huang He** and **Chang Jiang** beside their respective paths. Students must identify those same two rivers on Atlas 1. This breaks `u03-3.md:30`, which expressly requires keeping place labels that solve another item off every view. Folding the second sheet does not cure the printed disclosure under `lessons.txt:43`. | Remove both river-name text elements from the historical SVG. Retain the river paths, settlement, landforms, moisture clues and symbols. Item 4 requires explaining the setting and its consequences, so its full task remains available. |
+| `history.md:47` | FIRM | key | The invented stream scene supplies “instead of forcing a crossing.” Item `s03-E6a` separately scores non-forcing and response to conditions (`items.csv:193`). A student can repeat the scene's explanation for the non-forcing component. This breaks the withheld-principle direction at `u03-3.md:42` and the scene-line rule in `AGENTS.md:110-112`. | Replace the scene with “Invented. A learner reaches a rising stream, notices a higher path and takes it.” Keep the question, two scoring components and two minutes. Students must explain what the choice illustrates. |
+| `u03-3.md:88` | FIRM | handoff | “Return E35 before day 36” contradicts the same plan at lines 134 and 152 and `handbacks.csv:56`, which schedules the return and process cue during the first two minutes of day 36. The content repair belongs on day 37. | Replace that sentence with “Put E35 in folders before day 36. Return it during the first two minutes of Set-up on day 36 for a process cue. Repair the content on day 37.” |
+| `u03-3.md:30,153` and `opener.md:12` | SOFT | timing | The assessment's oral-reading estimate is optimistic. The expanded Atlas and History contain 281 + 248 = 529 words under `lesson.words()`. The SVG labels alone contribute 159, and the legends, headings, credits and two principal captions add approximately 110. Reading 269 counted words in two minutes requires 135 words per minute before expanding 67 coordinate labels into spoken numbers and directions. Saying each number and direction separately brings the estimate to at least 168 words per minute. The printed grid readings make the estimate especially uncertain. | Specify the grid endpoints and intervals the teacher reads aloud once per view, with individual coordinate labels available for students to interpret. Recount the independent text and rehearse the oral reading inside the existing item allocations. |
+| `sources-34.md:23`, `evidence-34.md:15`, `evidence-35.md:13`, `evidence-37.md:19`, `history.md:70` | SOFT | other | The pieces name their sources, but the short credits do not distinguish copyrighted reference material from public-domain translation. `LESSON-DAY.md`, under Social studies, calls for a rights line under each source. The necessary distinctions already exist in `sources.csv`. | Add concise rights wording beside each relevant credit, identifying original paraphrases of copyrighted references and the public-domain US Legge translation. Read the credits aloud as planned. |
+
+**Counts: 3 FIRM, 2 SOFT**
+
+**Data fixes for the lead:** none. The existing assessment components and handback rows support the proposed fixes.
+
+**For the layer above:** none. The neutral stream scene preserves the unit's required adjustment to changing conditions and its non-forcing interpretation. The unit already assigns the correct assessment and response minutes.
+
+**For the layers below:** none independently identified on day 34. Carry the corrected assessment pieces into day 36 printing. Day 38 remains unwritten, but its section plan at `u04-1.md:76,79` and `handbacks.csv:59-60` receive both promised needs.
+
+**Checked / not checked:**
+
+- Both verbose `dayshape.py report` commands returned zero off-engine days or plans. `frame.py check` returned zero failures.
+- The ordinary `lesson.py check` could not create its temporary print files in the read-only sandbox. Its print-disabled rerun exited 1 globally, with zero FAIL lines in this section. The separate course-filtered check confirmed zero failures across all four day files and nine pieces. Printed page counts and physical fold placement remain unverified.
+- Full-day totals are 50 minutes each. Day 34 uses 8 + 12 + 7 + 13 + 5 + 5. Day 35 uses 8 + 5 + 6 + 20 + 5 + 6. Day 36 uses 5 + 40 + 5, with 6 + 5 + 7 + 6 + 8 + 8 working minutes. Day 37 uses 5 + 15 + 5 + 20 + 5. Its three-minute exit walk allows 30 × 6 seconds. Assessment marking allows 30 × 5 = 150 minutes across three evenings.
+- Checked all assessment SVGs for content, labels, coordinates, symbol keys and agreement with the overlay. The two Atlas traces measure approximately 4,133 and 4,552 classroom kilometers using the printed 500 km bar. The overlay duplicates the student relief geometry. Ulaanbaatar's plotted position supports approximately 48° N, 107° E and northwest of Beijing. I did not judge artistic quality or independently reconstruct the underlying geographic datasets.
+- Checked the assessment ladder and exposure item by item.
+
+| Item | Where taught | Where I looked for its answer |
+|---|---|---|
+| E34 | `d034.md:41-49,55-63` | Both day 34 pieces, the modeled passages, practice prompts and exit stem. The interpretation and vessel decision remain fresh. |
+| E35 | `d023.md:39-41,57`, `d035.md:37-51` | `sources-35.md:11-28`, returned E34, the four selections and `evidence-35.md:11`. Students must choose and weigh a cause. |
+| 1 | `d026.md:41-55`, `d029.md:41-47` | Atlas world, relief and thematic views, History 4 and private overlay. River-label disclosure recorded above. |
+| 2 | `d027.md:39-51,59`, `d028.md:33` | Atlas political view, inset and staged sentence at lines 36-48. The classification needs its separate fold. |
+| 3 | `d029.md:39-43,61-65` | Atlas 3 profiles, resource and population models. The clues do not supply the required causal diagram. |
+| 4 | `d028.md:39-55,63` | History 4 and its legend. The map supplies the environmental clues, leaving the social links and difficulty to the student. |
+| 5 | `d030.md:41-43`, `d031.md:33-57`, `d032.md:39-59`, `d033.md:39-57` | History 5's inscription, chronology and education notes. Students still have to establish continuity, change, justification, service and evidence limits. |
+| 6a | `d034.md:49,55-63` | History 6 stream scene and `s03-E6a`. Disclosure recorded above. |
+| 6b | `d031.md:33-39,57`, `d034.md:43-47,63` | History B, its audience and transmission caption, and the question. The passage gives the attributed remedy to interpret. The student must explain the evidentiary limitation. |
+| 6c | `d034.md:41,47`, `sources-34.md:19` | History's four blank duty rows and the preceding panels. No completed relationship table is supplied. |
+| Day 37 transfer and E37 | `d034.md:49,63`, `u03-3.md:173-177` | `evidence-37.md:11-27`, revision fields and the delayed criterion. Neither the student's chosen action nor the personal revision reason is printed. |
+
+- Verified the relevant historical and geographical claims against [Columbia's oracle inscriptions](https://afe.easia.columbia.edu/main_pop/ps/ps_china-oracle-bone.htm), [the Metropolitan Museum's chronology](https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china), [Schools in Ancient China](https://chiculture.org.hk/en/china-five-thousand-years/3208), [Ting Xu's study of education](https://www.lse.ac.uk/Economic-History/Assets/Documents/Research/URKEW/Discussion-Paper/4-Xu.pdf), [Columbia's geography references](https://afe.easia.columbia.edu/china/geog/maps.htm), [Mongolia Environmental Monitor](https://documents1.worldbank.org/curated/en/426741468757827763/pdf/270300PAPER0Mongolia0Env0monitor02003.pdf) and [the House of Commons Library's Taiwan briefing](https://commonslibrary.parliament.uk/research-briefings/cbp-9254/).
+- The register's anticipated student errors are identified as memory-based in the plan. No FIRM finding rests on memory. Classroom reading speed and practical printing remain untested. The separate sensitivity read is still due.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-ii:3.3": {"courses/world-geography-and-ancient-civilizations-ii/u03-3/atlas.md": "edf3500cb60c5b53", "courses/world-geography-and-ancient-civilizations-ii/u03-3/evidence-34.md": "513d3c5b1b422dbb", "courses/world-geography-and-ancient-civilizations-ii/u03-3/evidence-35.md": "4428544e5c07963a", "courses/world-geography-and-ancient-civilizations-ii/u03-3/evidence-37.md": "1e00a8d1e02ac5d7", "courses/world-geography-and-ancient-civilizations-ii/u03-3/history.md": "642e9dfff6e27cb4", "courses/world-geography-and-ancient-civilizations-ii/u03-3/key-atlas.md": "9e60f52de17afe94", "courses/world-geography-and-ancient-civilizations-ii/u03-3/opener.md": "3089230558a6443a", "courses/world-geography-and-ancient-civilizations-ii/u03-3/sources-34.md": "8945df05a9b0395a", "courses/world-geography-and-ancient-civilizations-ii/u03-3/sources-35.md": "388a0bc4d6178bfd", "docs/courses/world-geography-and-ancient-civilizations-ii/u03-3.md": "e950d88eeb261c3e"}} -->
