@@ -53,7 +53,7 @@ Hopper study,44,44 46,private folder,student,Keep answers with the study.,no
 Bark cards,45,45 46,private folder,student,Collect both sorts with the numbered sheet.,no
 Response and pond sheet,46,46 47,private folder,student,Keep the exit separate from the two pond answers on the reverse.,no
 River and air study sheet,47,47 48 49 50 51 52 53 54 55,trio folder,group,Ten copies. River front and monthly grid back. Use the invented river for fish.,no
-Question board,47,47 48 49 50 51 52 53 54 55,wall,room,Keep open questions. Remove before the check.,no
+Question board,47,47 48 49 50 51 52 53 54 55 58 59,wall,room,Keep open questions. Remove before the check.,no
 Notebook and pencil,47,47 48 49 50 51 52 53 54 55 56 57,private folder,student,"Use grid paper and loose sheets for boards, diagrams and corrections. Put notebooks away on day 56.",no
 Pond support sheet,47,47,board,room,Copy two paths on paper after the private return.,no
 Covered frames,48,48 49 50 51 52 53 54,teacher folder,room,Show one prediction at a time. Use the notes on day 52.,no
@@ -68,7 +68,7 @@ Repair cards and final strips,57,57,board,room,Display group choices before indi
 Island family note,58,58,folder,student,Send once in both languages.,no
 Island board and dated winter table,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72,wall,room,Keep winter and dates together. Use ridge only as a separate fallback. Cover before checks.,no
 Island notebooks and pencil,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75,numbered folder,student,Keep the dated food web and both survey accounts. Loose paper serves as boards. Only fresh paper and pencil during the check.,no
-Island exit slips,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 75,private folder,student,Use numbered loose half sheets with one displayed master each day. Copy the claims for underlining on day 66. Assign only one retry on day 75.,no
+Island exit slips,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 75 78,private folder,student,Use numbered loose half sheets with one displayed master each day. Copy the claims for underlining on day 66. Assign only one retry on day 75. Keep the assigned retry for private return on day 78.,no
 Boundary factor table,59,59,board,room,Copy the three boundaries.,no
 Offline device or blank step rows,60,60 61 62 71 73,station,group,Ten trios. Each student uses separate rows. Use a cleared screen or blank paper without feedback on day 73.,no
 Meadow and basin trials,60,60 61 62 71,board,room,Use trials with meadow then basin. Hold comparison-key until after attempts.,no
@@ -82,3 +82,70 @@ Forecast and survey side,73,73 75,secure folder,student,Day 73 student page. Cov
 Woodland and behavior side,74,74 75,secure folder,student,Day 74 student page. Cover composition until revision.,no
 Island scoring grid,73,73 74 75,secure folder,student,Copy grid onto collected papers. Return privately.,no
 Island repair cards,75,75,board,room,Copy two boxes and write independently after the group contrast.,no
+Estuary study,76,76 78,numbered folder,student,Keep the two sides and numbered answers together.,no
+River matrices,77,77 78,numbered folder,student,File the two facing tasks with the numbered reasons.,no
+Response sheet,78,78,numbered folder,student,Use one row per student. Keep the Exit box face down until the signal.,no
+Day 78 revision slip,78,79,numbered folder,student,Filed on day 78 with its private cue. Reopen for the check and the retry.,no
+Ticket 79,79,79 80,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 80,80,80 81,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 81,81,81 82 93,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 82,82,82 83,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 83,83,83 84,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 84,84,84 85,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 85,85,85 86,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 86,86,86 87,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 87,87,87 88,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 88,88,88 89,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 89,89,89 90,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 90,90,90 91,numbered folder,student,Keep covered. Use loose paper for extra space.,no
+Ticket 91,91,91 94,numbered folder,student,File the self-correction privately until the day 94 return.,no
+Ticket 94a,94,94 95,numbered folder,student,Only the assigned ticket travels in the folder for the day 95 repair.,no
+Ticket 94b,94,94 95,numbered folder,student,Only the assigned ticket travels in the folder for the day 95 repair.,no
+Ticket 94c,94,94 95,numbered folder,student,Only the assigned ticket travels in the folder for the day 95 repair.,no
+Ticket 94d,94,94 95,numbered folder,student,Only the assigned ticket travels in the folder for the day 95 repair.,no
+Inheritance folder,79,79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94,numbered folder,student,"Notebook, pencil, loose paper, covers and reusable response board. Clear all notes for sittings.",no
+Inheritance question board,79,79 80 81 82 83 84 85 86 87 88 89 90 91,wall,room,"Keep hidden instructions, new variation and distributions separate. Cover before assessment.",no
+Litter silhouettes,79,79 80 85 86 90,numbered folder,student,Draw from litter on the board. Keep each original sketch.,no
+Plant labels,79,79,numbered folder,student,Copy the three labels onto scrap paper.,no
+Chromosome strips,80,80 81 82 90,numbered folder,student,Trace one copy each.,no
+Genome history,80,80 89,numbered folder,student,Read aloud. Cover before individual work.,no
+Pod questions,81,81,numbered folder,student,Copy three rows.,no
+Exchange strips,82,82 83 84 85,numbered folder,student,Fold at the marked boundary.,no
+Study panels,83,83 84,numbered folder,student,Read from the board.,no
+Challenge records,84,84,numbered folder,student,Cover the second record until independent work.,no
+Cross square,85,85 86 90,numbered folder,student,Copy on paper. Reveal feedback one row at a time.,no
+Covered draws,86,86 87 90,numbered folder,student,Reveal rounds separately.,no
+Ruler views,87,87 88,numbered folder,student,Trace ruler positions.,no
+Tray record,87,87 88 89 90,numbered folder,student,"Three per trio, on ten numbered notebook lines. Label supplied data separately.",no
+Class tally,87,87 88 89 90,class file,room,One board grid. Students copy the column totals to graph.,no
+Leaf angle panel,89,89 90,numbered folder,student,Keep corrected axes.,no
+Seedling study,91,91,numbered folder,student,Record two independent comparisons.,no
+Greenhouse model side,92,92 94,numbered folder,student,First student page with item 1 only. Collect immediately.,no
+Greenhouse studies side,93,93 94,numbered folder,student,Second student page with items 2 and 3 and saved-work notice.,no
+Inheritance feedback grid,92,92 93 94,numbered folder,student,Copy onto returned work.,no
+Inheritance repair cards,94,94,numbered folder,student,One group box and one individual box.,no
+Council diagram,89,89 90 93 94,secure folder,student,Written cues after day 89. Revise for eight minutes on day 90. Score that revision only.,yes 93
+Bean kit,87,87 88,supply table,group,"Ten dry untreated grocery beans, plastic tray and smooth millimeter ruler per trio. Use supplied pool if unsafe.",no
+Wash supplies,87,87 88,wash area,room,"Ten wash positions with soap and towels, wipes and locally required eye protection. Otherwise use paper.",no
+Cross feedback,85,85 86 87 88 89,teacher folder,room,Cover until each prediction.,no
+Evolution notebook,95,95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112,desk,student,"Numbered folder, pencil, loose leaves and half slips. Close notes for day 111.",no
+Evidence board,95,95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 112,covered board,room,Cover upcoming records and predictions separately. Provide paper boards for simultaneous answers.,no
+Fish outlines,95,95 97 98 101 107 108 109 110,covered board,room,One comparison and cross summary. Keep the cross covered until day 101.,no
+Runner card,95,95,covered board,room,Display after the fish comparison.,no
+Ancestry model,95,95 96 97 98 101 106 107 108 109 110,folder,student,Keep the original and dated revisions.,no
+Aligned fragments,96,96 97 98 106 107 108 109 110,covered board,room,Copy ordered sites into notebooks.,no
+Stage and layer views,97,97 98 107 108 109 110,covered board,room,Use the independent invented stage series if images fail. Keep it separate from named animals.,no
+Selection runs,99,99 100 101 106 108 110,covered board,room,One covered set for ten trios. Give three scrap copies per trio and reveal one result at a time.,no
+Translation sheet,102,102 103,notebook,student,Copy the seed prose and leaf graph.,no
+Repeat views,103,103 104 105 106 108 110,covered board,room,Cover results until predictions. Use one printed or drawn view at a time.,no
+Basic calculator,102,102 103 104 105 111,desk,student,Allow manual work.,no
+Spot graphs,103,103 104 105 111 112,private folder,student,Written feedback day 104. Revise day 105.,yes 111
+Wax account,105,105 106 108 111 112,private folder,student,Attach day 104 first thoughts. Written feedback day 106. Revise day 108.,yes 111
+Nectar report,106,106 107,covered board,room,Display the model and blank outline separately.,no
+Portfolio,107,107 108 109 111 112,private folder,student,Written feedback day 108. Revise before day 109. Attach one account and question response.,yes 111
+Listening grid,107,107 108 109 111 112,teacher folder,room,Capture the spoken component in the portfolio row. Keep one record per person.,no
+Private comparison,110,110,folded paper,student,Uncover only after collecting original responses.,no
+Marsh packet,111,111 112,secure folder,student,One duplex sheet plus blank paper. Keep all copies secure.,no
+Component grid,111,111 112,private folder,student,One row per component on reused paper.,no
+Repair cards,112,112,envelope,group,One set per trio. Issue just one individual response slip per learner.,no
+Separated coasts,112,112 113 117,covered board,room,Two maps on one board. Individual outlines on scrap paper.,no

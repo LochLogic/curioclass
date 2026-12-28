@@ -83,7 +83,7 @@ from_day,to_day,what,where,minutes,error,note
 58,59,s05-X58,Warm-up,5,F,Return privately. Match shade.
 59,60,s05-X59,Warm-up,5,B,Return privately. Compare equal patches.
 60,61,s05-X60,Warm-up,5,A,Return privately. Trace the next branch.
-61,62,s05-X61,Warm-up,5,F,Return privately. Match shelter.
+61,62,s05-X61,Warm-up,5,F,Return privately. Trace each monthly start and the gap. Match shelter.
 62,63,s05-X62,Warm-up,5,A,Return privately. Move the space limit.
 63,64,s05-X63,Warm-up,5,C,Return privately. Count repeats.
 64,65,s05-X64,Warm-up,5,D,Return privately. Shade unsampled slopes. Retry counting and reach in Together.
@@ -91,10 +91,71 @@ from_day,to_day,what,where,minutes,error,note
 66,67,s05-X66,Warm-up,5,F,Return privately. Match depth.
 67,68,s05-X67,Warm-up,5,E,Return privately. Compare membership.
 68,69,s05-X68,Warm-up,5,E,Return privately. Check the feeding link.
-69,70,s05-X69,Warm-up,5,F,Return privately. Match food.
+69,70,s05-X69,Warm-up,5,F,Return privately. Match food. Retry purpose and species claims in Together.
 70,71,s05-X70,Warm-up,5,F,Return privately. Match terrain.
 71,72,s05-X71,Warm-up,5,F,Return privately. Match prey access. On the folded path check immediately on day 71.
 72,75,s05-X72,Groups,1,,Self-correct on day 72 before assessment. Reopen the private slip during the day 75 sort. Mark the boundary or causal limit that still needs practice. On the folded path use the day 71 caption.
 73,75,s05-E1 s05-E2,Groups,2,,Return in numbered folders. Mark the weakest component before the group contrast.
 74,75,s05-E3 s05-E4,Groups,2,,Return in numbered folders. Mark the weakest component before the group contrast.
 75,78,s05-X75a s05-X75b s05-X75c s05-X75d,Groups,1,,Self-check the assigned retry on day 75. Keep it away during both course checks. Return it privately with course feedback. Compare the marked step with the evidence needed for the day 78 revision.
+76,78,c2-E76a c2-E76b c2-E76c c2-E76d,Groups,2,,Open the study and trace a marked amount or arrow in the numbered folder.
+77,78,c2-E77a c2-E77b c2-E77c c2-E77d,Groups,2,,Read the private cue and locate the supporting observation or missing comparison.
+78,78,c2-X78 c2-P78-X1 c2-P78-X2 c2-P78-X3 c2-P78-X4 c2-P78-X5 c2-P78-X6,Exit ticket,8,,Return each slip privately with a cue. Each student writes one scored revision. While waiting they try another row on the back.
+78,79,Guided check of the day 78 revision,Together,3,,First three minutes. Everyone joins the evidence on the filed slip to its claim.
+78,79,Guided retry of the day 78 revision,Share,5,,First five minutes with the nearly and not yet group. Compare the worked contrast and revise again.
+79,80,s06-X79,Warm-up,5,A,Return privately. Trace the gene on chromosome DNA.
+80,81,s06-X80,Warm-up,5,B,Return privately. Contrast coding and regulatory regions.
+81,82,s06-X81,Warm-up,5,H,Return privately. Cross light with tray position. File the question until after day 93.
+82,83,s06-X82,Warm-up,5,D,Return privately. Trace original labels across the join.
+83,84,s06-X83,Warm-up,5,E,Return privately. Trace the surviving variant to seeds.
+84,85,s06-X84,Warm-up,5,F,Return privately. Stop the path at the shell branch.
+85,86,s06-X85,Warm-up,5,I,Return privately. Compare two independent draws.
+86,87,s06-X86,Warm-up,5,I,Return privately. Pool repeated draws.
+87,88,s06-X87,Warm-up,5,J,Return privately. Trace one reading to its bin.
+88,89,s06-X88,Warm-up,5,J,Return privately. Count marks at one value.
+89,90,s06-X89,Warm-up,5,G,Return privately. Identify missing sequence evidence.
+90,91,s06-X90,Warm-up,5,D,Return privately. Trace exchanged ends.
+80,81,Guided retry C,Share,5,C,Match maps before comparing output.
+83,84,Guided retry F,Share,5,F,Trace a branch to an egg.
+84,85,Guided retry D,Groups,5,D,First five minutes. Outline intact ends.
+84,85,Guided retry G,Groups,5,G,Second five minutes. Compare matching DNA with unequal growth.
+85,86,Guided retry pairings,On your own,4,,First four minutes. Retrace two yellow cells for a missed pairing or masking.
+88,89,Guided retry K,Partners,5,K,Contrast assigned conditions within genotype.
+89,90,Guided retry K,On your own,5,K,Minutes 9 to 13. Separate controlled effect from population spread.
+90,91,Guided retry G,Partners,5,G,Check expression against DNA evidence.
+89,90,s06-P89-1,On your own,8,,First eight minutes. Return written cues. Revise privately and collect for first scoring on day 93.
+81,91,Second retry coding contrast,On your own,5,B,First five minutes. Label the known job of three stretches on one strip.
+91,94,s06-X91,Groups,1,,Self-check and correct privately in the last five minutes on day 91. Return the filed slip with day 94 feedback to identify a remaining need.
+92,94,s06-E1,Groups,2,,Return in folders. Locate the weakest question or evidence.
+93,94,s06-E2 s06-E3 s06-E4,Groups,2,,Read the remaining component cues together and flag one weak link.
+94,95,s06-X94a s06-X94b s06-X94c s06-X94d,Warm-up,5,,Give a private cue on day 94 before the eight-minute explanation. Return the completed assigned slip on day 95 for the weakest link contrast. Check transmission in Share if needed.
+95,96,s07-X95,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
+95,96,Guided contrast C,Share,5,C,Order variation before environmental change.
+96,97,s07-X96,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
+97,98,s07-X97,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
+98,99,s07-X98,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
+98,99,Guided contrast B,Share,5,B,Check a prediction against independent tests.
+99,100,s07-X99,Warm-up,5,C,Return privately. Locate both forms before the change.
+99,100,Guided contrast E,On your own,5,E,Compare survivors with different offspring totals.
+100,101,s07-X100,Warm-up,5,C,Return privately. Locate both forms before the change.
+100,101,Guided contrast D,Partners,5,D,Trace the parental difference under common care.
+101,102,s07-X101,Warm-up,5,D,Return privately. Check offspring under common care.
+101,102,Guided contrast C,Partners,5,C,Order variation before environmental change.
+102,103,s07-X102,Warm-up,5,G,Return privately. Compare shares with denominators.
+102,103,Guided contrast H,Share,5,H,Locate the individual with no offspring.
+103,104,s07-X103,Warm-up,5,H,Return privately. Compare the group with an individual exception.
+104,105,s07-X104,Warm-up,5,F,Return privately. Attach the setting to the advantage.
+105,106,s07-X105,Warm-up,5,H,Return privately. Compare the group with an individual exception.
+105,106,Guided contrast F,Share,5,F,Check the limits of the habitat claim.
+106,107,s07-X106,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
+107,108,s07-X107,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
+108,109,s07-X108,Warm-up,5,C,Return privately. Locate both forms before the change.
+108,109,Guided contrast D,Together,5,D,Trace the parental difference under common care.
+109,110,s07-X109,Warm-up,5,G,Return privately. Compare shares with denominators.
+110,112,s07-X110,Groups,1,,Check privately in the second five minutes on day 110. Return the filed original with the feedback folder in the first minute on day 112.
+103,104,s07-P103-1,Warm-up,1,,Separate minute after the contrast. Return written feedback. Spot graphs. Revise on day 105 for five minutes.
+105,106,s07-P105-1,Warm-up,1,,Separate minute after the contrast. Return written feedback. Wax account. Revise on day 108 for five minutes.
+107,108,s07-P107-1,Warm-up,1,,Separate minute after the contrast. Return written feedback. Portfolio. Revise before the talk on day 109.
+111,112,s07-E1 s07-E2 s07-E3 s07-E4 s07-E5 s07-E6 s07-E7,Groups,4,,"After the first minute with the filed slip, review all component cues in the folder and choose one priority."
+112,113,s07-X112a s07-X112b s07-X112c s07-X112d,Warm-up,1,,Students use their assigned slip through the day 112 explanation. Return it in the map folder during the first minute on day 113.
+112,113,s07-R1,Launch,10,,Return maps at opening. Work alignment and motion for five minutes each. Retain flags through day 117.

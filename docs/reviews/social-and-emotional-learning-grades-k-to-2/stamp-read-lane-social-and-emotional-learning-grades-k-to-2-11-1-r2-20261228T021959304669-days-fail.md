@@ -1,0 +1,43 @@
+STATUS: FAIL  
+Line: days social-and-emotional-learning-grades-k-to-2 105-107
+
+I read days 105–107 in full, including teacher directions, home versions, student pages, the referenced pieces, assessment rows and adjacent handoffs. All three days have the expected engine order, active retrieval, an individual exit record and a named next-day response. Day 106 discloses the drum pause before the planned independent choice. The independent-work shortage on days 105 and 107 originates in the section plan and is counted only there.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d106.md:44–46` | FIRM | engine | The teacher asks whether the drummer is still playing and supplies its reply, “We're between songs,” before children choose between playing and resting drums. The section plan at `u11-1.md:78` explicitly requires naming the pause **after** their choices. The planned check of whether each child notices the change has become a choice made after the puppet announces it. This also reverses the sequence required by `lessons.txt:40`. | Tap, ask the puppet whether it is still playing, then stop without answering. Ask `[[s11-P106-2]]` and have everyone lift a card. Scan all choices. Only then have the puppet confirm the pause. Replay the change for misses and rehearse the greeting. Keep the two minutes and existing item. |
+| `d105.md:19,52–62` | SOFT | one-adult | The directions prepare 15 double-sided Jo and visit sets. The independent route then asks 30 children to move Jo from the team circle. Two children can use separate figures beside one shared diagram, but the page does not say how to keep those first decisions independent. | During the last 15 seconds of mandatory Partners, have each child place a separate scrap team sign and figure behind the folder. Use those for the independent route. |
+| `d105.md:19,48–50` | SOFT | timing | The 40-second comparison followed by 90 seconds of scanning and five seconds of correction leaves the distribution and selection of the seated and standing cards implicit. The four-minute part already totals 75 + 30 + 40 + 90 + 5 = 240 seconds. | Put both cards within reach before class. Reserve the last five seconds of the 40-second comparison for silently choosing and lifting a card. Keep the full scan and correction. |
+| `d106.md:19,42–46` | SOFT | timing | The two-minute part calls for a row-by-row scan and a replay but does not budget either. The move is feasible with the large contrasting cards, yet a teacher has to determine the pace while teaching. | Allocate 15 seconds to tap and ask, 10 to choose, 60 to scan 30 cards at two seconds each, 20 to confirm or replay, and 15 to greet. Total 120 seconds. |
+| `d107.md:44–48` | SOFT | timing | The two-minute Together part specifies a point from everyone but gives no pace for checking individual points. This is especially easy to miss with 15 shared picture sets. | Allow 20 seconds to present the two stops, 10 to choose, 75 to inspect 30 points at 2.5 seconds each, and 15 to reread or reset. Have partners point from opposite sides of their shared sheet. Total 120 seconds. |
+
+**Counts:** 1 FIRM, 4 SOFT.
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 105 | 0 | 2 |
+| 106 | 1 | 1 |
+| 107 | 0 | 1 |
+
+The shared I3 finding on 105 and 107 is counted in the section report only. Both pages still require that correction.
+
+**Data fixes for the lead:** none. The correction on 106 changes the order of the teacher's words, preserving the existing goal, question, key, error and minutes.
+
+**For the layer above:** Apply the section-plan independent-work correction at `u11-1.md:66,96`. Preserve the complete E107 evidence when resolving the weekly schedule at `u11-1.md:101`. Both are already counted in the section report.
+
+**Checked / not checked:**
+
+- **Day 105.** The opening retrieves the group on an earlier picture page, with 30 × 3 = 90 seconds of inspection within the two-minute Teo task. Day 104's folded feedback receives its promised minute. The four-minute Together part checks every bus choice. Mandatory Partners uses three simultaneous 90-second exchanges and 30 seconds for changes and directions. The optional turn takes 90 + 30 seconds. The waiting figures take 30 × 3 = 90 seconds to inspect. The coached children currently receive only two independent minutes. Tom's exit takes 20 + 80 + 20 = 120 seconds. Total 20 minutes, or 18 after the optional turn is removed.
+- **Day 106.** The return uses 15 + 45 + 10 + 15 + 35 + 180 = 300 seconds. Two exchanges allow inspection of 15 saved marks apiece at three seconds each, leaving 45 seconds of coaching in each exchange. Together needs the sequencing correction above. Partners takes 270 + 30 seconds, with a separate 120-second optional turn. The private drawing gives the coached group 4 − 1 = 3 independent minutes. Quinn's exit takes 20 + 80 + 20 = 120 seconds. Total 20 minutes, or 18 without the optional turn.
+- **Day 107.** The return uses 15 + 45 + 10 + 15 + 35 + 180 = 300 seconds. Each exchange allows 15 × 4 = 60 seconds of individual listening checks and 30 seconds of repair. Mandatory Partners takes 270 + 30 seconds. The optional exchange takes 90 + 30 seconds. The coached group currently receives two independent minutes. Kai's exit takes 60 + 90 + 30 = 180 seconds. Total 20 minutes, or 18 without the repeat.
+- **E105, `s11-X105`.** The contrast is taught at `d105.md:46–54`, building on `u05-1/d039.md:39–43`. Searched the teacher's model, practice pictures, student frames, Jo and visit sheets, loose symbols, `viewx105.md:7–13`, home directions and `items.csv:507`. Neither of Tom's greetings is supplied. The key accepts changes in gesture as well as voice.
+- **E106, `s11-X106`.** The distinction between a solitary interest and membership is introduced at `d105.md:38–44` and practiced through the private page at `d106.md:56–58`. Searched the Jo model, private page, drum and team scenes, retained symbols, student directions, `viewx106.md:7–13`, home directions and `items.csv:508`. The three activities are evidence from which the child identifies two memberships. The sheet does not provide a completed sentence or selected answer. The drum demonstration finding concerns practice, not this exit.
+- **E107, `s11-X107`.** The class symbol is taught at `d105.md:40–44`. Greeting choices and group attribution are practiced at `d106.md:48–50` and `d107.md:40–62`. Searched the route mat, class and club symbols, visit pictures, loose choices, `viewx107.md:7–13`, home directions and `items.csv:509`. Reading Kai's class symbol is part of the intended skill. The quiet group greeting is neither printed nor demonstrated for Kai.
+- **Handoffs.** Verified `handbacks.csv:105–108`, day 104's Tomorrow, both internal returns and day 108's ordinary B and I repair. Day 108 needs the explicit private-completion instruction identified in the section report. Day 115 includes the A, B and I contrasts for the owned unit items.
+- **Access and safety.** All three home versions total 16 minutes. The student-page word counts are 29, 38 and 22. The teacher reads or signs the words, and the response sheets require no additional independent reading. The seated work, invented cases, private alternative and disclosure directions agree with the course rules. Each daily set of 30 slips takes 30 × 20 = 600 seconds to mark, before any separately needed clarification. The frequency of such clarification is untested.
+- **Mechanical checks.** Both engine reports found no local issue. `kit21.py check` and `frame.py check` returned zero failures. The full lesson check stopped for lack of a writable temporary directory. Direct read-only day and piece checks returned zero failures and one informational note about the weekly text following day 107. Kit 21's current 24-word-per-minute ceiling applies under `voice.txt:1–4`. Teacher counts are 479, 450 and 470 against 480.
+- No printed-page measurement, classroom trial or independent blind key pass was performed. The expected-error examples are from memory as marked in the register.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:105": {"courses/social-and-emotional-learning-grades-k-to-2/u11-1/d105.md": "ca2a8b5ee3de0b7c"}, "day:social-and-emotional-learning-grades-k-to-2:106": {"courses/social-and-emotional-learning-grades-k-to-2/u11-1/d106.md": "2860fadd0f16ed5b"}, "day:social-and-emotional-learning-grades-k-to-2:107": {"courses/social-and-emotional-learning-grades-k-to-2/u11-1/d107.md": "5a6333eaa66ec201"}} -->
