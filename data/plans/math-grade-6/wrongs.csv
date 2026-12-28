@@ -170,12 +170,16 @@ s02-T19-1,12:8,,,A,Reverses the requested order.
 s02-T19-2,Points to the triangles.,,,A,Follows the old order.
 s02-P19-5,15:10 squares to circles.,,,A,Puts circles first.
 s02-P19-6,A longer row always means more squares altogether.,,,x,Counts one row only.
+s02-P19-7,22:8 leaves to acorns.,,,A,Puts the second name first.
+s02-P19-8,The 5 counts stars.,,,A,Reads the second count with the first name.
 s02-P20-1,Circles.,,,A,Reverses the order.
 s02-P20-2,112 square units.,,,x,Uses both halves.
 s02-K20-1,Three blocks for striped and ten for plain.,,,G,Uses different counts for equal blocks.
 s02-T20-1,The first block holds four and the second holds six.,,,G,Breaks the common scale.
 s02-P20-3,Eight striped and seven plain marks.,,,G,Gives an equal block a different value.
 s02-P20-4,Changing rows creates more pairs.,,,x,Confuses arrangement with count.
+s02-P20-5,Twelve round blocks and nine square blocks marked three.,,,G,Uses one block per bead but labels it three.
+s02-P20-6,20:2,,,G,Counts four in the red blocks and one in the blue.
 s02-P21-1,Six buttons.,,,G,Gives different values to equal lengths.
 s02-P21-2,34 square units.,,,x,Halves a complete rectangle.
 s02-K21-1,Just the second lime strip.,,,C,Leaves out the water.
@@ -183,12 +187,16 @@ s02-T21-1,Zero more water.,,,C,Copies only lime.
 s02-T21-2,Thirteen measures.,,,C,Keeps the original water amount.
 s02-P21-3,Eight lemon and nine water.,,,C,Counts water only once.
 s02-P21-4,One stack has all the water.,,,C,Separates ingredients instead of keeping batches together.
+s02-P21-5,Seven measures of water.,,,C,Keeps the water from one batch.
+s02-P21-6,The card is right because there is more grape juice.,,,C,Accepts one unchanged amount.
 s02-P22-1,Thirteen stays thirteen.,,,C,Holds water fixed.
 s02-P22-2,9 square units.,18*F(1;2),9,x,Omits the triangle half.
 s02-K22-1,Six purple and ten white.,,,C,Repeats just purple.
 s02-T22-1,No gap because each original amount grew by three.,,,B,Assumes equal addition preserves a mixture.
 s02-P22-3,Two copies have four black and seven white.,,,C,Doubles only black.
 s02-P22-4,Compare the darkness of the strips.,,,x,Does not use the counts.
+s02-P22-5,None because both counts grew by three.,,,B,Assumes equal addition keeps the mixture.
+s02-P22-6,Add two black marks.,,,B,Evens the gap by adding to the other color.
 s02-P23-1,None because the black counts agree.,,,x,Checks only the matched color.
 s02-P23-2,6 square units.,,,x,Halves a parallelogram.
 s02-K23-1,6:5,,,C,Scales just the first count.
@@ -197,6 +205,7 @@ s02-T23-1,7:22,,,C,Halves just one count.
 s02-P23-3,12:39,,,C,Leaves out the fourth group of thirteen.
 s02-P23-4,It works because the gap stays the same.,,,B,Confuses a fixed difference with a common factor.
 s02-P23-5,It never works even for equal counts.,,,x,Overgeneralizes the unequal case.
+s02-P23-6,5:10 and 6:11.,,,B,Adds the same number to both counts.
 s02-P24-1,96 pins.,,,x,Treats one ten as one tray.
 s02-P24-2,22 square units.,,,x,Adds lengths.
 s02-K24-1,Ten trays and 24 pins.,,,C,Leaves the pin count unchanged.
