@@ -24,3 +24,35 @@ Use shade, water and shorter turns in heat. Move indoors in wet weather. Tap gen
 Watch solos before partners. Offer visible beats, seated spot actions, wheeled travel, easy grips and shorter paths. Accept signs, home language and personal communication aids. Follow family, specialist and nurse directions. Stop for symptoms and follow school procedures. Offer rest or a beat role and revisit when cleared. Keep feedback and changing private. Offer a reset and the school counselor. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
 
 Display cue.md on 219 and 220. Give each pair one on 221 and 222. Hide all pictures for exits and remove before final practice on 222 through 224. Use moves.md only on 220. On 224 one teacher sees six groups of five once each for three minutes. Keep review spots in view, facing away and beyond earshot. Finish all responses before feedback.
+
+## Short periods
+
+At 27 minutes drop only the extra round named on the day. For 20 to 25 minutes use the row below with that day's prompts, signals and observations. Times are minutes. Start at 20 except on 224. Add one minute at a time as shown. Keep separate spots and brisk steps between tries as tolerated.
+
+| Day | Short schedule | Extra time |
+|---|---|---|
+| 219 | 4 opening, 3 Together, 6 baseline, 2 mirrors, 5 exit | Repeat whole echoes in pairs. Trade leads each minute. |
+| 220 | 2 warm-up, 3 repair, 1 paths, 2 Together, 1 retry, 2 solo choices, 4 guided practice and sketch, 5 exit | Vary one solo choice at a time. |
+| 221 | 2 warm-up, 3 repair, 1 turns and kindness, 2 Together, 1 retry, 2 solo entries, 5 pairs, 4 exit | Vary the paired walking pace. |
+| 222 | 2 warm-up, 3 repair, 1 waves, 1 Together, 1 retry, 2 solos, 5 pairs, 5 exit | Repeat alone, alternating which hold you watch. |
+| 223 | 2 warm-up, 3 repair, 1 speed and Together, 5 solos including retry, 4 pairs, 5 exit | Teach in pieces. Trade leads each minute. |
+| 224 | At 24 only with uninterrupted turns. 2 opening, 18 check, 2 slowing and storage, 2 return. | At 25 use the full 5-minute closure. Below 24 seek a longer slot or supervised continuation from the lead. |
+| 225 | 2 level scan, 3 private return, 5 repairs, 5 On your own, 5 exit | At 21 add a solo retry minute. At 22 to 25 add paired leads before exit, switching each minute. |
+
+**219.** Keep 20 seconds for reminders, 15 for the space question, stop and redirect, then 50 per leader. Use 45 for collection and a remembered step. Give the speed question, scan and correction one minute. Keep every first echo. Switch mirror leaders halfway and hide pictures.
+
+**Returns on 220 to 223.** Warm up with one minute for the return and contrast, then one for practice. Keep the sketch trace on 221 and signs only on 223. Coach for one more practice minute and two minutes of changed attempts while other pairs repeat their cue. Scan each five for 20 seconds. Start solo work with a separate minute for persistent misses. Watch each five for ten seconds while others step.
+
+**220 and 221.** Use 75 seconds to model without extra examples, then 45 for the signal and correction. For first tries use two waves of fifteen in three files of five. Watch three abreast every ten seconds, then allow ten seconds to switch. Others step. On 220 use parallel lanes throughout. Keep both guided leads and the whole sketch routine.
+
+**221.** Give turns 45 seconds and the pretend catch and kind sign 15. Ask where the moves fit before showing the insert. During paired walks watch both restarts in five pairs, 30 seconds each plus six to shift. Revisit silence during two minutes with another agreed phrase. With one lane do solo entries on spots. Give each set 55 seconds in the lane plus five to change.
+
+**222.** Halve wave practice. Model for 15 seconds. Give everyone a scarf or strip for the 45-second signal check and solos. Watch starts for one minute and finishes for one. Keep the first four partner minutes with both role visits. Hide cards before minute five. Both lead side by side from memory on your slower call. Revisit silence, needed role first.
+
+**223.** Allow 30 seconds each for the heel question and scan, then the speed signal and correction. After retry, give everyone one minute to order moves with scarves or strips. During three minutes of paused solo repeats record both orders for each of ten pairs outside today's conduct watch. Take 15 seconds per pair plus 30 total to shift. Keep those orders. During paired teaching record the last five pairs and both restarts in three minutes. Revisit silence in minute four.
+
+**224.** Use one minute for spacing, the stop and both movement prompts read separately, then one for the lane test. Keep recall private after each solo.
+
+**225.** Return cues while others retry on spots. Keep one minute for support and two each for the priority and another check cue. Start On your own with one minute of new dances alone for the separate 223 repair or pace change. Add any extra solo minute here. Allow 30 seconds for water and lane clearance. Everyone continues independently. Hear six messages at 15 seconds each plus five to switch. Scan twelve other pairs for seven seconds each and finish notes in six seconds. Leave unheard messages pending.
+
+**Exits.** Keep the full exit on 219, 222 and 225. On 220 and 223 give directions in 15 seconds and scan everyone answering together for 45. Pair the six together. During two one-minute partner leads hear three messages per minute, 15 seconds each plus five to switch. Slow and store for two minutes. On 221 slow and face back for two minutes. Give directions in 15 seconds, scan everyone for 45, then watch the three focus pairs repeat together for 45 while others continue. Clear in 15.
