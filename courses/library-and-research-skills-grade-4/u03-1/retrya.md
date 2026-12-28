@@ -11,7 +11,11 @@ Number ____
 
 Invented practice.
 
-How could you fairly compare which return cart fills first? Explain how to start and decide when each is full.
+Which return cart fills first? Plan a fair test.
+
+List your steps in order. Include how to start and decide when each is full.
+
+Explain how your record answers the question.
 
 ______________________________________
 
@@ -20,5 +24,7 @@ ______________________________________
 ______________________________________
 
 
+
+______________________________________
 
 ______________________________________

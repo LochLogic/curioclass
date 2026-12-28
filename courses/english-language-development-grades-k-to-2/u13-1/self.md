@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Read each question aloud. Keep privately. On 319 ask how a word helps the reader find the comparison.
+teacher_note: Read each question aloud. Keep privately. On 319 ask instead “What in your label helps a reader compare the two groups?”
 ---
 # My words
 
