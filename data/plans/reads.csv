@@ -1639,3 +1639,18 @@ math-grade-1,7,key,2026-12-28,pass,yes,docs/reviews/math-grade-1/key-read-u7-202
 math-grade-5,C,key,2026-12-28,pass,yes,docs/reviews/math-grade-5/key-read-uC-20261228-a.md,math-grade-5-uc-20261228-1,
 science-grade-8,C,key,2026-12-28,pass,yes,docs/reviews/science-grade-8/key-read-uC-20261228-a.md,science-grade-8-uc-20261228-1,
 math-grade-5,10,key,2026-12-28,pass,yes,docs/reviews/math-grade-5/key-read-u10-20261228-a.md,math-grade-5-u10-20261228-1,
+science-grade-4,2,key,2026-12-28,fail,yes,docs/reviews/science-grade-4/key-read-u2-20261228-a.md,science-grade-4-u02-20261228-1,not settled: s02-E3
+science-grade-4,4,key,2026-12-28,fail,yes,docs/reviews/science-grade-4/key-read-u4-20261228-a.md,science-grade-4-u04-20261228-1,not settled: s04-X62-claim
+science-grade-4,5,key,2026-12-28,fail,yes,docs/reviews/science-grade-4/key-read-u5-20261228-a.md,science-grade-4-u05-20261228-1,not settled: s05-X79-table
+science-grade-4,6,key,2026-12-28,incomplete,yes,docs/reviews/science-grade-4/key-read-u6-20261228-a.md,science-grade-4-u06-20261228-1,
+science-grade-4,6,key,2026-12-28,pass,yes,docs/reviews/science-grade-4/key-read-u6-20261228-b.md,science-grade-4-u06-20261228-2,
+science-grade-4,C,key,2026-12-28,fail,yes,docs/reviews/science-grade-4/key-read-uC-20261228-a.md,science-grade-4-uc-20261228-1,"not settled: C-E39-predict, C-E74-test, C-X120"
+science-grade-4,1,key,2026-12-28,fail,yes,docs/reviews/science-grade-4/key-read-u1-20261228-a.md,science-grade-4-u01-20261228-1,not settled: s01-X13
+science-grade-4,2,key,2026-12-28,pass,yes,docs/reviews/science-grade-4/key-read-u2-20261228-b.md,science-grade-4-u02-20261228-2,
+science-grade-4,4,key,2026-12-28,pass,yes,docs/reviews/science-grade-4/key-read-u4-20261228-b.md,science-grade-4-u04-20261228-2,
+science-grade-4,5,key,2026-12-28,pass,yes,docs/reviews/science-grade-4/key-read-u5-20261228-b.md,science-grade-4-u05-20261228-2,
+science-grade-4,6,key,2026-12-28,pass,yes,docs/reviews/science-grade-4/key-read-u6-20261228-c.md,science-grade-4-u06-20261228-3,
+science-grade-4,C,key,2026-12-28,fail,yes,docs/reviews/science-grade-4/key-read-uC-20261228-b.md,science-grade-4-uc-20261228-2,"not settled: C-E119-plant, C-E75-plan"
+science-grade-4,1,key,2026-12-28,fail,yes,docs/reviews/science-grade-4/key-read-u1-20261228-b.md,science-grade-4-u01-20261228-2,not settled: s01-X13
+science-grade-4,C,key,2026-12-28,pass,yes,docs/reviews/science-grade-4/key-read-uC-20261228-c.md,science-grade-4-uc-20261228-3,
+science-grade-4,1,key,2026-12-28,pass,yes,docs/reviews/science-grade-4/key-read-u1-20261228-c.md,science-grade-4-u01-20261228-3,
