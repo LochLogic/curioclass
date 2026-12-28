@@ -7,11 +7,11 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Teacher folder
+# Confidential folder checklist
 
 Name or class number __________________   Date __________
 
-Keep closed. Attach originals, written feedback and revisions.
+Keep this folder closed. Share it only with your teacher. Attach originals, written feedback and revisions.
 
 
 File | Original | Comment | Revision

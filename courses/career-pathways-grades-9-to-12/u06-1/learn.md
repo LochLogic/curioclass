@@ -7,11 +7,11 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private learning notes
+# Learning notes
 
 Name or class number __________________   Date __________
 
-Attach your first attempt and independent check. Keep search terms, results and both versions of the changed work.
+Keep these notes private. Attach your first attempt and independent check. Keep search terms, results and both versions of the changed work.
 
 
 Entry | Draft | Revision

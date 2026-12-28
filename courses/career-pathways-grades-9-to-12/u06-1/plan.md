@@ -7,11 +7,11 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private career plan
+# Career plan
 
 Name or class number __________________   Date __________
 
-Use a made-up learner if you like. Keep personal information out. Attach the earlier plan and date each change.
+Keep this plan private. Use a made-up learner if you like. Keep personal information out. Attach the earlier plan and date each change.
 
 
 Entry | Draft | Revision
