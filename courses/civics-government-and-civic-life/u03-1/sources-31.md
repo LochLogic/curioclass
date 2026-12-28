@@ -26,4 +26,4 @@ Speaker ______   Six purposes ______ / ______ / ______ / ______ / ______ / _____
 
 Provision ______   Link to an aim __________________________________
 
-Try a second link in your notebook.
+Link the other provision in your notebook.
