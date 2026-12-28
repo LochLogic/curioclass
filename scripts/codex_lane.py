@@ -277,6 +277,20 @@ OLD_ROOT = re.compile(r'(?i)(?<![\w/])(?:S:(\\\\|\\|/)CurioClass|/s/CurioClass)(
 DATA_EFFORT = os.environ.get('CURIO_DATA_EFFORT', 'low')
 
 
+# 2026-12-27: a fix round also carries the plan checks its days still fail (a look-back too recent, a skipped part too
+# short). The write job hands them back once; what it left used to reach Claude's final read (5 of 13 faults in CS3 4.1
+# and World History I 6.1).
+SCRIPT_NOTE = ('\n\n=== plan checks these days still fail ===\nFix each one honestly, in the day page, days.csv and the plan '
+               'together. Never bend content to pass a check.\n')
+
+
+def script_faults(out, days):
+    """The FAIL lines of a kit21.py or plan.py check that name one of these days."""
+    want = set(days)
+    return [ln.strip() for ln in out.splitlines()
+            if 'FAIL' in ln and any(int(x) in want for x in re.findall(r'\bday (\d+)\b', ln))]
+
+
 def model_opts(kind):
     model, effort = WRITE_MODEL if kind in MAKE_KINDS else CHECK_MODEL
     if kind == 'DATA':
@@ -1125,6 +1139,9 @@ class Lane:
                                                       for p in past)
                 if pend.get('reader'):
                     text = READER_FIXES + text
+                left = script_faults(self.py('scripts/kit21.py', 'check', course)[1], dnums)
+                if left:
+                    reports += SCRIPT_NOTE + '\n'.join(left)
                 text += reports + NO_BROWSER + python_note() + packet(course, 'DAY', sec)
                 step = dict(num='rd%sf' % sec + ('' if rnd == 1 else str(rnd)), kind='PLAN-FIX', course=course,
                             detail='read fix %s round %d' % (sec, rnd), file='', gate=None)
@@ -3144,6 +3161,7 @@ def _self_test_lane(R, stamp, chain):
     lane.commit = lambda course, msg, before, extra=(): commits.append((msg, tuple(extra))) or 'c%d' % len(commits)
     lane.sync = lambda: None
     reads = lambda: [e for e in events if e[0] == 'read']   # noqa: E731
+    assert script_faults('  FAIL c day 22: look_back\n  FAIL c day 3: x\nok day 22', [22, 23]) == ['FAIL c day 22: look_back']
     PASS, FAIL = 'STATUS: PASS\n%s\nAll fine.\n', 'STATUS: FAIL\n%s\n| d00x.md:4 | FIRM | timing | 40 turns in 5 minutes | cut |\n'
 
     def rep(**parts):
