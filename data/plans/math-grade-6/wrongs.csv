@@ -928,3 +928,11 @@ s05-P92-5,0.063,F(3276;52000),0.063,G,Leaves 3.276 unchanged.
 s05-P92-6,0.021,F(945;45000),0.021,G,Leaves 0.945 unchanged.
 s05-P92-7,0.69,F(1449;2100),0.69,G,Changes only the divisor.
 s05-P92-8,The second quotient is ten times larger.,,,x,Ignores that group size also grows.
+s05-P93-1,38,76//2,38,x,Stops at one half.
+s05-P94-1,38:31,19*2|31,38|31,x,Doubles only the first term.
+s05-P95-1,1/5,F(4;11)/F(20;11),1/5,x,Reverses the two quantities.
+s05-P95-2,Hundredths,,,A,Aligns the last places instead of the tenths.
+s05-P95-3,209,209*1,209,D,Loses the tens shift.
+s05-P95-4,Leave it blank.,,,E,Omits the zero ones place.
+s05-P95-5,0.63,F(63;100),0.63,x,Leaves the divisor unchanged when the dividend changes.
+s05-P95-6,Marks a later result that uses an earlier wrong length.,,,x,Confuses a carried error with the first change.
