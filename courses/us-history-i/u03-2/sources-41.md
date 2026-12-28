@@ -22,8 +22,8 @@ Compare a paid recruit signing freely and a sailor kept under guard.
 **Inland.** As US settlers advanced onto Native lands, Tecumseh gathered nations at Prophetstown and sought southern allies. His Shawnee-led confederacy fought alongside Britain. Tecumseh died in battle in 1813 and the coalition broke apart.  
 *Absentee Shawnee Tribal Historic Preservation Office, August 2010, p. 14. Paraphrase only.*
 
-The Shawnee Tribe honors Tecumseh through community service.  
-*Shawnee Tribe, Tecumseh Memorial Day. Paraphrase only.*
+The Shawnee Tribe honors Tecumseh through community service. Today its government is based in Miami, Oklahoma. The Absentee Shawnee Tribe has a separate government in Shawnee, Oklahoma.  
+*Shawnee Tribe, Tecumseh Memorial Day and museum pledge. Absentee Shawnee Tribe, Government. Paraphrases only.*
 
 **Monroe, 1823.** The American continents were “henceforth not to be considered as subjects for future colonization by any European powers.” Henceforth means from then on.
 

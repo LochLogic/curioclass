@@ -33,8 +33,8 @@ body.student {font-size:12pt; line-height:1.22}
 
 <div class="panel">
 <p><b>R27  Name __________________</b></p>
-<p>Invented case. One director orders a move. A successor uses force to carry it out. Families lose homes but their council still meets. Caption. One official carried out the entire move and ended government. Replace the caption with one sentence explaining your correction.</p>
-<p>Mark the unsupported words. Underline the contrary detail. Draft below. Test your draft against each fact. Explain the flaw in your notes. Check that your final sentence gives a reason. If early, try a different wording and defend the stronger one.</p>
+<p>Invented case. One director orders a move. A successor uses force to carry it out. Families lose homes but their council still meets. Caption. One official carried out the entire move and ended government. Replace the caption with one sentence distinguishing the two officials’ roles, one human cost and what happened to the council.</p>
+<p>Mark unsupported words. Underline contrary evidence. Note the flaw. Draft and test each fact. Check that your final sentence gives a reason. If early, compare versions and defend the stronger one.</p>
 <p>Notes and draft ____________________________________________<br>__________________________________________________________<br>__________________________________________________________<br>Final _____________________________________________________<br>__________________________________________________________<br>__________________________________________________________</p>
 </div>
 

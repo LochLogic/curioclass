@@ -42,8 +42,8 @@ body.student {font-size:12pt; line-height:1.22}
 
 <div class="panel">
 <p><b>R24  Name __________________</b></p>
-<p>Invented case. A head official vetoes renewal of a privileged lender’s charter. Farmers rely on its seasonal loans. Caption. Removing privilege guarantees safer credit. Replace the caption with one sentence explaining your correction.</p>
-<p>Mark the unsupported words. Underline the contrary detail. Draft below. Test your draft against each fact. Explain the flaw in your notes. Check that your final sentence gives a reason. If early, try a different wording and defend the stronger one.</p>
+<p>Invented case. A head official vetoes renewal of a privileged lender’s charter. Farmers rely on its seasonal loans. Caption. Removing privilege guarantees safer credit. Replace the caption with one sentence weighing the official’s power against the risk to borrowers.</p>
+<p>Mark unsupported words. Underline contrary evidence. Explain the flaw in your notes. Draft and test each fact. Check your final sentence gives a reason. If early, compare versions and defend the stronger one.</p>
 <p>Notes and draft ____________________________________________<br>__________________________________________________________<br>__________________________________________________________<br>Final _____________________________________________________<br>__________________________________________________________<br>__________________________________________________________</p>
 </div>
 

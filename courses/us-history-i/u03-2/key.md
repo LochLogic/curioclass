@@ -36,7 +36,7 @@ Give item 5 four blank rows labeled Louisiana Purchase, War of 1812, Manifest De
 
 **s03-E4** South Carolina claimed it could void federal duties. Jackson backed collection while compromise reduced rates and the state withdrew its tariff challenge. His defense of federal law contrasts with failure to protect Cherokee authority against Georgia.
 
-**s03-E5** Louisiana Purchase: port access, expanded claims, mounting settlement pressure. War of 1812: impressment, military defeat of Tecumseh’s alliance, weakened resistance to settlement. Manifest Destiny: appetite for land, public support for annexation, continued dispossession. Texas annexation: slaveholding interests, statehood, lasting conflict over slavery in lands gained after war. Oregon agreement with Britain, treaty after war with Mexico, Gadsden Purchase of a southern rail corridor from Mexico. Mexican residents who stayed could become US citizens without moving.
+**s03-E5** Louisiana Purchase: port access, expanded claims, mounting settlement pressure. War of 1812: impressment, military defeat of Tecumseh’s alliance, weakened resistance to settlement. Manifest Destiny: appetite for land, public support for annexation, continued dispossession. Texas annexation: slaveholding interests, statehood, lasting conflict over slavery in lands gained after war. Oregon agreement with Britain, treaty after war with Mexico, southern rail corridor purchased from Mexico. Mexican residents who stayed could become US citizens without moving.
 
 **s03-E6** Mitchell’s Oregon route beside the Platte could guide migrants west along a river. Reynolds places free California beside western territory open to dispute over slavery, making control of neighboring lands politically important. Mexican neighbors in California could stay under new rule and maintain property ties under Article VIII. The maps cannot verify enforcement.
 
@@ -115,7 +115,7 @@ For a handwritten set allow fifteen minutes per full set or three per descriptio
 
 Use this grid for the assessment. Reserve the earlier unit sheet for daily records. Each numbered row belongs to one folder. Score 0, 1 or 2 per cell, blank for absence. Add error letters beside low scores. Keep ticket letters separate. Ignore optional notes.
 
-1 to 4 follow the four policy judgments above. For each of the first four expansion cells require a cause and both timescales. For each transfer require parties and method. Score the resident effect separately. In the last four cells require located reasoning and a limit. Check off maps A, B and the card in the margin. Charge a missing source only once against an affected relationship.
+1 to 4 follow the four policy judgments above. For each of the first four expansion cells require a cause and both timescales. For each transfer require its distinct method. Accept accurate parties as supporting detail. Score the resident effect separately. In the last four cells require located reasoning and a limit. Check off maps A, B and the card in the margin. Charge a missing source only once against an affected relationship.
 
 <div style="break-before:page"></div>
 

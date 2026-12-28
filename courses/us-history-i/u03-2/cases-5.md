@@ -42,8 +42,8 @@ body.student {font-size:12pt; line-height:1.22}
 
 <div class="panel">
 <p><b>R20  Name __________________</b></p>
-<p>Invented case. A board funds a canal to cut costs. Crews open it in May. Five years later mills line its banks. Caption. The mills caused the board to build the canal. Replace the caption with one sentence explaining your correction.</p>
-<p>Mark the unsupported words. Underline the contrary detail. Draft below. Test your draft against each fact. Explain the flaw in your notes. Check that your final sentence gives a reason. If early, try a different wording and defend the stronger one.</p>
+<p>Invented case. A board funds a canal to cut costs. Crews open it in May. Five years later mills line its banks. Caption. The mills caused the board to build the canal. Replace the caption with one sentence explaining the original motive, the immediate change and the later development.</p>
+<p>Mark unsupported words. Underline contrary evidence. Explain the flaw in your notes. Draft and test each fact. Check your final sentence gives a reason. If early, compare versions and defend the stronger one.</p>
 <p>Notes and draft ____________________________________________<br>__________________________________________________________<br>__________________________________________________________<br>Final _____________________________________________________<br>__________________________________________________________<br>__________________________________________________________</p>
 </div>
 

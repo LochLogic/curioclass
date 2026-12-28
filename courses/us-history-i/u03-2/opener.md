@@ -9,7 +9,7 @@ credit: ours
 
 On day 40 revisit government, recognition and title for D, L and M. Ask the naval service question aloud and take written responses. Rebuild coastal access and inland administration from the sketch. Repair remaining service gaps on day 41 with five opening minutes, three independent minutes of sorting and two of retry. Recheck in writing day 42.
 
-Read the outline by layers. Cover later regions with paper. A scale estimates distance only on the generalized overview. Never measure the schematic insets. Ask what authority looked like on the ground. On day 41 separate Q and G with a missing voice and purchase date. On days 42 to 45 return R and S with lost capacity and stated policy, F with an interest, O and I with an earlier grant and uncertain protection, H and P with enforcement and community evidence.
+Read the outline by layers. Cover later regions with paper. A scale estimates distance only on the generalized overview. Never measure the schematic insets. Ask what authority looked like on the ground. On day 41 separate Q and G with a missing voice and purchase date. On days 42 to 45 return R and S with lost capacity and stated policy, F with an interest, O and I with an earlier grant and uncertain protection, then Texas statehood with representation and H and P with enforcement and community evidence.
 
 Day 46 returns day 45 feedback privately, then closes folders. Print side 1 alone. Release side 2 with the treaty card and insert-46.md only after expansion closes. Reserve key.md for private scoring and the post-writing factual comparison. Allow two 75-minute sittings including individual assignments and flagging evidence. Use its sixteen-cell assessment grid. Keep other records separate.
 

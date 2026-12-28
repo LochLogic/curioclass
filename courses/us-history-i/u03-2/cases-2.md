@@ -42,8 +42,8 @@ body.student {font-size:12pt; line-height:1.22}
 
 <div class="panel">
 <p><b>R8  Name __________________</b></p>
-<p>Invented case. A newspaper calls a bridge inevitable. Merchants lobby for it to cut hauling costs. A council approves funds. Caption. The editorial legally required the bridge. Replace the caption with one sentence explaining your correction.</p>
-<p>Mark the unsupported words. Underline the contrary detail. Draft below. Test your draft against each fact. Explain the flaw in your notes. Check that your final sentence gives a reason. If early, try a different wording and defend the stronger one.</p>
+<p>Invented case. A newspaper calls a bridge inevitable. Merchants lobby for it to cut hauling costs. A council approves funds. Caption. The editorial legally required the bridge. Replace the caption with one sentence explaining the editor’s role, the merchants’ interest and the council’s decision.</p>
+<p>Mark unsupported words. Underline contrary evidence. Explain the flaw in your notes. Draft and test each fact. Check your final sentence gives a reason. If early, compare versions and defend the stronger one.</p>
 <p>Notes and draft ____________________________________________<br>__________________________________________________________<br>__________________________________________________________<br>Final _____________________________________________________<br>__________________________________________________________<br>__________________________________________________________</p>
 </div>
 

@@ -19,8 +19,8 @@ credit: Curio Class originals and summaries. Sources and rights below.
 **Article IX.** Congress would judge the “proper time” for full rights. The treaty promised protection in the meantime.  
 *Treaty, IX. Public domain excerpt and summary.*
 
-**Places.** By 1829 trade connected Santa Fe in New Mexico and Los Angeles in California under Mexican rule. The southern Plains are part of Comanche history. Death Valley is the homeland of the Timbisha Shoshone. Keep national authority separate from individual citizenship choices.  
-*National Park Service, Old Spanish Trail and Death Valley, and The American Yawp, Manifest Destiny. Paraphrases only.*
+**Places.** By 1829 trade connected Santa Fe in New Mexico and Los Angeles in California under Mexican rule. Comanche homelands include the southern Plains. Today the Comanche Nation’s elected committee conducts government business in Lawton, Oklahoma. Death Valley is part of the Timbisha Shoshone homeland. Today the Tribe governs reservation lands in that region.  
+*National Park Service, Old Spanish Trail and Death Valley. The American Yawp, Manifest Destiny. Comanche Nation resolution and Oklahoma tribal directory. Timbisha Shoshone Tribe and California, 2024 compact. Paraphrases only.*
 
 **Los Angeles.** Around the old plaza stand a home from 1818 and a church from 1822.  
 *National Park Service, El Pueblo cultural resources. Paraphrase only.*
