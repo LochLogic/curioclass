@@ -11,7 +11,7 @@ Before day 49, use “A limit of ___ is ___” as the written sample-size cue in
 
 Before scheduling, arrange school duplication if the room has no copier. Request thirty private assessment pairs and thirty large folded revision sheets. Store them sealed by day. Flag gaps to the lead before scheduling. Stack copies by row. Use fifteen seated pairs for thirty students. Allow one minute each or exchange notes. Anyone may pass in public. Give a personal sheet, enlarged print or a neutral scribe. Read captions and credits aloud. At home an adult takes the partner turn and withdraws for independent work.
 
-Return slips privately in folders. Give anyone owing a slip its full time before feedback. If more than a third miss, lead the contrast for everyone. Otherwise meet that group while peers annotate. Keep all fourteen independent revision minutes even without Partners.
+Return slips privately in folders. Give anyone owing a slip its full time before feedback. On day 51, students who owe E49 take it first and their assessment priority second. Others start with their assessment priority. In each round lead the largest assigned group while other pairs work their written rows. If more than a third of the class miss, include everyone only if the same contrast fits every assignment. Keep all fourteen independent revision minutes even without Partners.
 
 ## Using One revision on day 51
 
