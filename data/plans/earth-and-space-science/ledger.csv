@@ -43,7 +43,7 @@ earth-and-space-science,u01-1,,case,misplotted quarry break,Day E4. Invented for
 earth-and-space-science,u01-2,,term,compass needle: a small magnet that turns until it lines up with the field,review of science-grade-8 u03-2 day 53.,planned,no
 earth-and-space-science,u01-2,,term,map key,review of science-grade-2 u01-2 day 6.,planned,no
 earth-and-space-science,u01-2,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-5 u03-3 day 52.,planned,no
-earth-and-space-science,u01-2,,term,interpolation: estimating a value between observations,review of biology u06-3. planned only. Supply the evidence here.,planned,yes
+earth-and-space-science,u01-2,,term,interpolation: estimating a value between observations,Day 7. Written review of biology u06-3 day 89. Supply a fresh straight-edge example here.,planned,yes
 earth-and-space-science,u01-2,,term,field survey,Day 5. Define in the geological or survey context on first use.,planned,yes
 earth-and-space-science,u01-2,,term,pace calibration,Day 5. Define in the geological or survey context on first use.,planned,yes
 earth-and-space-science,u01-2,,term,baseline,Day 5. Define in the geological or survey context on first use.,planned,yes
@@ -1150,3 +1150,258 @@ earth-and-space-science,u07-4,,routine,six interleaved contrasts and private att
 earth-and-space-science,u07-4,,model,"drawing from above with eight Moon places, a line from Earth and a line across the Moon","Day 123. Readiness only, keep the diagram away. review of science-grade-8 u04-3 day 88.",planned,
 earth-and-space-science,u07-4,,model,"a leaning pencil carried around a small Sun, always leaning to the clock wall",Day 123. Retrieve the tilt idea without displaying the model. review of science-grade-8 u04-2 day 82.,planned,
 earth-and-space-science,u07-4,,case,right-angle view and equal opposite latitudes for the sky log,Day 123. Unit 8 readiness only.,planned,
+earth-and-space-science,u08-1,,routine,question board,review of science-grade-7 u01-2 day 10.,planned,
+earth-and-space-science,u08-1,,model,"drawing from above with eight Moon places, a line from Earth and a line across the Moon",review of science-grade-8 u04-3 day 88.,planned,
+earth-and-space-science,u08-1,,model,"a leaning pencil carried around a small Sun, always leaning to the clock wall",review of science-grade-8 u04-2 day 82.,planned,
+earth-and-space-science,u08-1,,term,map scale,review of earth-and-space-science u01-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-1,,routine,return separate Moon and daylight decisions before starting observations,review of earth-and-space-science u07-4. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-1,,term,orbit: a path around another object,review of science-grade-5 u04-3 day 72.,planned,no
+earth-and-space-science,u08-1,,term,"radiation: energy carried by waves, here light",review of science-grade-6 u02-6 day 46.,planned,no
+earth-and-space-science,u08-1,,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10.,planned,no
+earth-and-space-science,u08-1,,term,reflection,review of science-grade-6 u01-1 day 2.,planned,no
+earth-and-space-science,u08-1,,term,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8.,planned,no
+earth-and-space-science,u08-1,,model,energy reaching a planet from stellar fusion,review of physics u08-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-1,,term,fusion,review of physics u08-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-1,,term,inverse square,review of physics u03-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-1,,term,astronomical unit,review of science-grade-8 s04. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-1,,term,kelvin,review of physics u08-3. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-1,,term,albedo,review of chemistry u09-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-1,,term,energy budget,review of earth-and-space-science u06-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-1,,model,planetary gain and emission at the outer boundary,review of earth-and-space-science u06-1. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-1,,model,heat storage and a temperature response,review of earth-and-space-science u07-3. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-1,,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94.,planned,no
+earth-and-space-science,u08-1,,term,fan,124. A deposit spreading from a narrow opening.,planned,yes
+earth-and-space-science,u08-1,,term,sky log,124. A dated record of sky observations with interpretation separate.,planned,yes
+earth-and-space-science,u08-1,,term,incident flux,125. Incoming power per unit facing area.,planned,yes
+earth-and-space-science,u08-1,,term,inverse-square law for sunlight,125. Relate fixed power to expanding area.,planned,yes
+earth-and-space-science,u08-1,,term,Bond albedo,126. Fraction of incident sunlight reflected overall.,planned,yes
+earth-and-space-science,u08-1,,term,steady state,126. No net change in stored energy over the interval.,planned,yes
+earth-and-space-science,u08-1,,term,effective temperature,126. Temperature that accounts for the mean emitted flux.,planned,yes
+earth-and-space-science,u08-1,,notation,"r in AU, S and Q in W/m², Te in K and supplied σ",125 and 126. Keep mean absorption distinct from incident flux.,planned,
+earth-and-space-science,u08-1,,case,"Jezero overhead fan beside Venus, Earth and Mars mean temperatures",124. Open the question board.,planned,
+earth-and-space-science,u08-1,,model,"three rocky worlds with sunlight, air and tentative sediment paths",124. Keep original arrows for revision.,planned,
+earth-and-space-science,u08-1,,routine,"twice weekly sky entries with direction, height, Moon shape, planets, stars and honest gaps",124. Begin after repair. Continue into unit 9.,planned,
+earth-and-space-science,u08-1,,material,personal sky log booklet with chart and dated alternate views,124. Label the source of each entry.,planned,
+earth-and-space-science,u08-1,,case,Moon opposite the Sun outside shadow and opposite 28 degree latitudes,124. Separate readiness retries.,planned,
+earth-and-space-science,u08-1,,case,cold notch above a loose spreading deposit,E124 only.,planned,
+earth-and-space-science,u08-1,,investigation,shared lamp exposure at two selected distances with matched starting readings,125. The teacher handles the kit. Compare rises at scale precision.,planned,
+earth-and-space-science,u08-1,,case,invented 46 and 92 cm lamp record,125. Replace a failed series in full.,planned,
+earth-and-space-science,u08-1,,model,concentric spheres carrying equal power past larger areas,125. Explain the graph without inferring an exponent from heating.,planned,
+earth-and-space-science,u08-1,,case,two collector radii of seven and eleven grid spaces,E125 only.,planned,
+earth-and-space-science,u08-1,,model,intercepting disk and emitting sphere linked to a fourth root,126. Use mean absorbed power at balance.,planned,
+earth-and-space-science,u08-1,,routine,predict the ordering before revealing a calculated column,126. Retain intermediate values.,planned,
+earth-and-space-science,u08-1,,case,equally illuminated bright and dark ice surfaces,E126 only.,planned,
+earth-and-space-science,u08-2,,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,review of science-grade-7 u06-3 day 140.,planned,no
+earth-and-space-science,u08-2,,term,infrared radiation,review of chemistry u09-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-2,,model,calibration using a measured pair and a line,review of earth-and-space-science u07-2. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-2,,model,heat storage with outgoing energy responding to temperature,review of earth-and-space-science u07-3. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-2,,term,greenhouse effect,127. Infrared exchange changes the surface temperature needed for balance.,planned,yes
+earth-and-space-science,u08-2,,term,signed prediction error,127. Model minus observed in kelvin.,planned,yes
+earth-and-space-science,u08-2,,term,effective layer count,128. Strength of warming expressed in equivalent ideal layers.,planned,yes
+earth-and-space-science,u08-2,,notation,Ts = Te(n + 1)^(1/4) and n = (observed Ts/Te)^4 − 1,127 forward and 128 inverse.,planned,
+earth-and-space-science,u08-2,,model,one layer passing sunlight and emitting infrared both upward and downward,127. Account for surface and space fluxes separately.,planned,
+earth-and-space-science,u08-2,,investigation,rank three signed one-layer misses before fitting a separate count for each atmosphere,127 and 128. Keep the measured means visible after prediction.,planned,
+earth-and-space-science,u08-2,,case,"one-layer failure for reflective Venus, Earth and thin-air Mars",127. Reuse the temperature table from section 8.1.,planned,
+earth-and-space-science,u08-2,,case,probe interval above the one-layer prediction for 218 K effective,E127 only.,planned,
+earth-and-space-science,u08-2,,model,continuous fitted exchange with unchanged loss to space,128. The fit measures strength without counting physical sheets.,planned,
+earth-and-space-science,u08-2,,routine,substitute a fitted count back and flag that the same observation was used,128. Separate calculation checks from independent tests.,planned,
+earth-and-space-science,u08-2,,case,percentage excess in a fourth atmosphere,E128 only.,planned,
+earth-and-space-science,u08-2,,routine,withdraw worked columns and alternate forward and inverse rows without speed targets,129. Feedback after individual work.,planned,
+earth-and-space-science,u08-2,,case,invented forward worlds with incident fluxes near 420 and 1680 and a separate 200 to 220 K inverse row,129. No probe packet.,planned,
+earth-and-space-science,u08-2,,case,"steady tank, 64 W/m² emission row and guided 1400 W/m² input",129. Invented retrieval and practice.,planned,
+earth-and-space-science,u08-2,,case,incorrect pair of equal arrows on a planet reflecting one fifth,E129 only.,planned,
+earth-and-space-science,u08-3,,model,"Model 1, a poster with one false scale, beside Model 2, two strips with their own scales",review of science-grade-8 u04-5 day 98.,planned,
+earth-and-space-science,u08-3,,term,"relative age: older and younger from position, dates from separate evidence",review of science-grade-6 u04-4 day 110.,planned,no
+earth-and-space-science,u08-3,,term,scale bar: a line showing a stated length in the specimen,review of science-grade-6 u06-2 day 141.,planned,no
+earth-and-space-science,u08-3,,term,impact crater,review of physics u10-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,term,exposure time,review of physics u10-2. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,term,resurfacing,review of physics u10-2. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,investigation,compare crater abundance on matched areas,review of physics u10-2. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-3,,term,map scale,review of earth-and-space-science u01-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,term,profile,review of earth-and-space-science u01-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,term,cross-cutting relations,review of earth-and-space-science u02-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,term,fault,review of earth-and-space-science u02-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,term,bed,review of earth-and-space-science u02-1. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,term,transport energy,review of earth-and-space-science u01-4. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,term,mudstone,review of earth-and-space-science u01-4. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,term,discharge,review of earth-and-space-science u04-2. planned only. Supply a fresh example before use.,planned,no
+earth-and-space-science,u08-3,,investigation,controlled stream table trial with a reset,review of earth-and-space-science u04-3. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-3,,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94.,planned,no
+earth-and-space-science,u08-3,,term,deposition,review of science-grade-6 u04-2 day 98.,planned,no
+earth-and-space-science,u08-3,,term,sedimentary rock: here sediment packed and bound together,review of science-grade-6 u04-2 day 98.,planned,no
+earth-and-space-science,u08-3,,term,water vapor: water as an invisible gas,review of science-grade-6 u03-3 day 63.,planned,no
+earth-and-space-science,u08-3,,term,water cycle: connected paths through water stores,review of science-grade-6 u03-3 day 64.,planned,no
+earth-and-space-science,u08-3,,term,hydrogen and oxygen,review of science-grade-7 u01-4 day 18.,planned,no
+earth-and-space-science,u08-3,,model,storage change from energy entering and leaving,review of earth-and-space-science u07-3. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-3,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-7 u05-6 day 126.,planned,
+earth-and-space-science,u08-3,,routine,revise a mechanism after an evidence question,review of earth-and-space-science u06-4. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-3,,routine,use a private grid to locate the next repair,review of earth-and-space-science u07-4. planned only. Supply a fresh example before use.,planned,
+earth-and-space-science,u08-3,,term,orbiter,130. Spacecraft observing from orbit.,planned,yes
+earth-and-space-science,u08-3,,term,rover,130. Mobile explorer on a surface.,planned,yes
+earth-and-space-science,u08-3,,term,channel,130. A path cut into the surface that may have carried flow.,planned,yes
+earth-and-space-science,u08-3,,term,outflow,130. Flow leaving a basin.,planned,yes
+earth-and-space-science,u08-3,,term,delta,131. Sediment building where a flow enters standing water.,planned,yes
+earth-and-space-science,u08-3,,term,footprint area,131. Area covered in plan view.,planned,yes
+earth-and-space-science,u08-3,,term,sedimentary layer,132. A bed of deposited material.,planned,yes
+earth-and-space-science,u08-3,,term,outcrop,132. Rock exposed at the surface.,planned,yes
+earth-and-space-science,u08-3,,term,clay mineral,132. Evidence of water interaction whose site may be uncertain.,planned,yes
+earth-and-space-science,u08-3,,term,atmospheric escape,133. Particles leaving a world for space.,planned,yes
+earth-and-space-science,u08-3,,case,matched surface patches and the inlet to Jezero,130. Use published views. Invented fallback tallies of 16 and 29.,planned,
+earth-and-space-science,u08-3,,routine,count comparable crater centers once and mark uncertain rims separately,130. Check resolution and preservation before interpreting.,planned,
+earth-and-space-science,u08-3,,case,channel interrupting both crater rims,E130 only.,planned,
+earth-and-space-science,u08-3,,investigation,build two tray deltas at different pour rates into still water,"131. Hold volume, slope and sand supply fixed.",planned,
+earth-and-space-science,u08-3,,routine,"rotate pourer, timer, outliner, measurer, recorder and checker after reset",131. Five groups run together.,planned,
+earth-and-space-science,u08-3,,model,estimate volume from a traced footprint and equal-area thickness samples,131. Compare slope and outline with published views.,planned,
+earth-and-space-science,u08-3,,case,two invented tray deposits with equal volume and different footprints,131. Recorded fallback.,planned,
+earth-and-space-science,u08-3,,case,a taper on a profile with unequal grid scales and constant width,E131 only.,planned,
+earth-and-space-science,u08-3,,case,Kodiak beds and separately located Jezero clay evidence,132. Weigh a river entering standing water against a dry slide.,planned,
+earth-and-space-science,u08-3,,investigation,"compare a tray margin, inclined beds and mineral origin against a rival history",132. Keep mineral transport possible.,planned,
+earth-and-space-science,u08-3,,case,sloping beds turning flat and clay matching upland material,E132 only.,planned,
+earth-and-space-science,u08-3,,model,three planetary energy budgets linked to polar storage and loss of hydrogen,133. Revise the original map and close the question board.,planned,
+earth-and-space-science,u08-3,,case,Mars polar water ice and upper atmosphere hydrogen records,133. Distinguish a reservoir from measured escape.,planned,
+earth-and-space-science,u08-3,,case,sealed underground ice and hydrogen above escape speed,E133 only.,planned,
+earth-and-space-science,u08-3,,case,Conamara displaced ice fragments beside intact crust on Europa,134. Interpret only what the view can support.,planned,
+earth-and-space-science,u08-3,,investigation,compare fragment margins and test an alternative substrate and timing,134. Movement could predate the image.,planned,
+earth-and-space-science,u08-3,,case,unbroken ridge spanning displaced ice fragments,E134 only.,planned,
+earth-and-space-science,u08-3,,routine,trade numbered lake arguments and question one unsupported link before revision,135. Keep the writing unscored.,planned,
+earth-and-space-science,u08-3,,case,sharp jumbled fan below a cliff with no visible inlet,E135 only.,planned,
+earth-and-space-science,u08-3,,case,solar twin probe at 1.25 AU with a 280 K mean,136. Reserve for items 1 to 3.,planned,
+earth-and-space-science,u08-3,,case,"Gale orbital view, Hottah close view and separate Yellowknife Bay sample",136. Reserve for items 4 to 6.,planned,
+earth-and-space-science,u08-3,,routine,alternate two independent twenty-minute cases with a cleared calculator,136. Hold all keys until collection.,planned,
+earth-and-space-science,u08-3,,routine,six guided contrasts each followed by a separate private transfer,137. Return each numbered decision before its round.,planned,
+earth-and-space-science,u08-3,,case,"station at 2.5 AU, facing input of 900 W/m² and a separate 250 to 350 K fit",137. Reserve for R1 to R3.,planned,
+earth-and-space-science,u08-3,,case,"windblown clay, branching inlet with outward sorting and shaded frost with escaping hydrogen",137. Reserve for R4 to R6.,planned,
+earth-and-space-science,u09-1,,routine,question board: notices become questions,review of science-grade-6 u04-1 day 92.,planned,
+earth-and-space-science,u09-1,,routine,"sky rule: nobody looks at the Sun, watching the Moon at home is optional, with an equal paper choice",review of science-grade-8 u04-1 day 77.,planned,
+earth-and-space-science,u09-1,,model,"drawing from above with eight Moon places, a line from Earth and a line across the Moon",review of science-grade-8 u04-3 day 88.,planned,
+earth-and-space-science,u09-1,,term,orbit: a path around another object,review of science-grade-5 u04-3 day 72.,planned,no
+earth-and-space-science,u09-1,,routine,tag the origin of a supplied reading and preserve a gap,review of earth-and-space-science u01-2. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-1,,model,changing Moon geometry after the sky readiness question,review of earth-and-space-science u07-4. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-1,,routine,continue two comparable sky views a week and distinguish chart entries,review of earth-and-space-science u08-1. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-1,,term,personal sky log,review of earth-and-space-science u08-1. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-1,,model,fixed lamp power spreads over a larger area,review of earth-and-space-science u08-1. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-1,,term,light curve,138. Received light plotted against time.,planned,yes
+earth-and-space-science,u09-1,,term,dip in received light,138. Temporary fall below the surrounding level.,planned,yes
+earth-and-space-science,u09-1,,term,Moon phase,139. Shape of the illuminated portion visible from Earth.,planned,yes
+earth-and-space-science,u09-1,,term,crescent Moon,139. Less than half of the visible disk looks lit. Supply a fresh sketch.,planned,yes
+earth-and-space-science,u09-1,,material,discovery light curve without planet labels,138. Use checked observations or the numerical record.,planned,
+earth-and-space-science,u09-1,,model,competing paths for an obstruction or a fading source,138. Keep the first graph guesses.,planned,
+earth-and-space-science,u09-1,,case,TRAPPIST-1 discovery intervals and one recorded transit of h in that series,"138. Use the discovery observations, distinct from the later reconstruction.",planned,
+earth-and-space-science,u09-1,,case,relative light backup with two equal lows and an intervening shallow low,138. Invented for practice.,planned,
+earth-and-space-science,u09-1,,case,recurring cluster with shallow flanks and a prospective bright point,138. Withheld invented exit.,planned,
+earth-and-space-science,u09-1,,investigation,two-week Moon audit with common horizon marks and source tags,139. Preserve original sightings.,planned,
+earth-and-space-science,u09-1,,case,invented western evening pair rising from 15 to 45 degrees,139. Alternate comparison only.,planned,
+earth-and-space-science,u09-1,,case,two dawn rail sketches with absent clock times,139. Withheld invented exit.,planned,
+earth-and-space-science,u09-1,,routine,retain duplicate sky entries while the teacher annotates the original booklet,139. Return feedback by day 141.,planned,
+earth-and-space-science,u09-2,,model,"the planet pulls its moon: one arrow from the moon to the planet, for 1 kilogram",review of science-grade-8 u04-5 day 99.,planned,
+earth-and-space-science,u09-2,,term,light-year: distance light travels in one year,review of science-grade-5 u04-4 day 77.,planned,no
+earth-and-space-science,u09-2,,term,survey baseline,review of earth-and-space-science u01-2. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-2,,term,bearing and line of sight,review of earth-and-space-science u01-2. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-2,,routine,limit a calibration to measured widths,review of earth-and-space-science u07-2. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-2,,term,astronomical unit for the Earth to Sun scale,review of earth-and-space-science u08-1. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-2,,term,altitude above the horizon,140. Angle up from the horizon.,planned,yes
+earth-and-space-science,u09-2,,term,azimuth,140. Angle measured clockwise from true north.,planned,yes
+earth-and-space-science,u09-2,,term,ecliptic,140. The apparent yearly path of the Sun against the stars.,planned,yes
+earth-and-space-science,u09-2,,term,waning,140. The visible bright fraction decreases.,planned,yes
+earth-and-space-science,u09-2,,term,parallax,141. Apparent shift with viewpoint. Stellar p uses the half-span.,planned,yes
+earth-and-space-science,u09-2,,term,arcsecond,141. One part in 3600 of a degree.,planned,yes
+earth-and-space-science,u09-2,,term,parsec,141. Distance giving one arcsecond of annual parallax.,planned,yes
+earth-and-space-science,u09-2,,term,proper motion,"142. Apparent drift of the star relative to the background, removed in the supplied data.",planned,yes
+earth-and-space-science,u09-2,,notation,d in pc equals 1/p with p in arcseconds,141. Convert with 3.26 light-years per parsec.,planned,
+earth-and-space-science,u09-2,,material,true-north chart ring with vertical angle arc,140. Read to printed marks.,planned,
+earth-and-space-science,u09-2,,case,class Moon traces and planet against a falling hook of stars,140. Keep any invented fallback separate.,planned,
+earth-and-space-science,u09-2,,case,predawn spoke and shrinking disk with the ecliptic below,140. Withheld invented exit.,planned,
+earth-and-space-science,u09-2,,model,horizon and star pattern as separate references,140. Compare motion in each.,planned,
+earth-and-space-science,u09-2,,investigation,two reaches against a distant grid while alternating eyes,141. Measure angles only on paper.,planned,
+earth-and-space-science,u09-2,,case,enlarged near and far sightlines separated by 24 and 10 degrees,141. Invented alternate data.,planned,
+earth-and-space-science,u09-2,,model,eye separation mapped to opposite Earth positions about the Sun,141. Mark the center ray.,planned,
+earth-and-space-science,u09-2,,case,one-sided survey message with a 0.032 arcsecond angle,141. Withheld invented exit.,planned,
+earth-and-space-science,u09-2,,case,Proxima and TRAPPIST-1 reconstructed opposite extrema from release 2,142. Numbers only. Attribute the survey.,planned,
+earth-and-space-science,u09-2,,routine,"subtract signed extrema, bisect and convert before rounding",142. Remove the example.,planned,
+earth-and-space-science,u09-2,,case,off-center catalog audit in thousandths of an arcsecond,142. Withheld invented exit.,planned,
+earth-and-space-science,u09-3,,term,apparent brightness: how bright a source looks at the observer,review of science-grade-5 u04-4 day 75.,planned,no
+earth-and-space-science,u09-3,,term,"wavelength: the distance from one top to the next, read from a distance graph",review of science-grade-8 u02-2 day 34.,planned,no
+earth-and-space-science,u09-3,,term,logarithm as a power,review of earth-and-space-science u02-3. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-3,,routine,use measurements to bound a calibration,review of earth-and-space-science u07-2. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-3,,model,surface emission proportional to the fourth power of temperature,review of earth-and-space-science u08-1. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-3,,term,incident light per unit area,review of earth-and-space-science u08-1. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-3,,term,kelvin for absolute temperature,review of physics u08-3. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-3,,term,luminosity expressed as energy sent out each second,review of physics u08-1. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-3,,term,fusion of hydrogen into helium in the core,review of physics u08-1. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-3,,term,stellar stage inferred from the region occupied,review of physics u08-2. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-3,,term,solar mass as a unit for comparing stars,review of physics u08-1. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-3,,term,logarithmic scale,143. Equal steps multiply the value by the same factor.,planned,yes
+earth-and-space-science,u09-3,,term,corrected star color,143. Color after allowing for changes along the light path.,planned,yes
+earth-and-space-science,u09-3,,term,solar radius,144. Unit equal to the radius of the Sun.,planned,yes
+earth-and-space-science,u09-3,,term,main sequence,144. Band occupied by stars fusing hydrogen in their cores.,planned,yes
+earth-and-space-science,u09-3,,term,giant star,144. Expanded star beyond core hydrogen burning in this comparison.,planned,yes
+earth-and-space-science,u09-3,,term,white dwarf,144. Compact remnant in the hot faint region of the supplied diagram.,planned,yes
+earth-and-space-science,u09-3,,term,binary system of stars,145. Two stars orbiting a common center.,planned,yes
+earth-and-space-science,u09-3,,material,corrected color strips with temperature keys and wavelength labels,143. Give names and texture alternatives.,planned,
+earth-and-space-science,u09-3,,material,stellar cards with temperature and luminosity grids,144. Extend lower luminosity bounds on the exit.,planned,
+earth-and-space-science,u09-3,,model,luminosity proportional to received flux times squared distance,143. Ignore extinction.,planned,
+earth-and-space-science,u09-3,,model,brightness-temperature diagram with radius curves and marked regions,144. Add measured mass marks on day 145.,planned,
+earth-and-space-science,u09-3,,notation,L = R²(T/5800)⁴ in solar units with T in kelvin,144. Supply the relation.,planned,
+earth-and-space-science,u09-3,,investigation,plot class star positions and test a local mass calibration on independent binary data,144 and 145. Require commitment before release.,planned,
+earth-and-space-science,u09-3,,routine,separate color comparison from distance correction,143. Use corrected bands.,planned,
+earth-and-space-science,u09-3,,routine,read vertical tracks at one temperature before consulting the sequence mass marks,144 to 146. Withdraw examples.,planned,
+earth-and-space-science,u09-3,,case,equal distance detectors and a separate flux ratio of five at twice the distance,143. Invented practice.,planned,
+earth-and-space-science,u09-3,,case,orange star with weaker received flux than a nearer yellow-white star,143. Reserved invented exit.,planned,
+earth-and-space-science,u09-3,,case,solar reference and equal-temperature track at 4640 K,144. Invented calibration exercise.,planned,
+earth-and-space-science,u09-3,,case,faint extension at 8700 K,144. Reserved invented exit.,planned,
+earth-and-space-science,u09-3,,case,quarter step between two binary mass anchors,145. Invented practice.,planned,
+earth-and-space-science,u09-3,,case,magnified 5625 K segment with a separate measurement,145. Reserved invented exit.,planned,
+earth-and-space-science,u09-3,,case,three fresh cards with a different property read on each,146. Invented practice.,planned,
+earth-and-space-science,u09-3,,case,misplaced luminosity decimal in a giant catalog,146. Reserved invented exit.,planned,
+earth-and-space-science,u09-4,,term,orbit: a path around another object,review of science-grade-5 u04-3 day 72.,planned,no
+earth-and-space-science,u09-4,,model,"the planet pulls its moon: one arrow from the moon to the planet, for 1 kilogram",review of science-grade-8 u04-5 day 99.,planned,
+earth-and-space-science,u09-4,,routine,"claim-evidence-reasoning with qualified wording (is supported, is not ruled out)",review of science-grade-7 u01-3 day 17.,planned,
+earth-and-space-science,u09-4,,term,period as the interval for one revolution,review of physics u03-2. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-4,,term,ellipse and its two foci,review of physics u03-2. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-4,,term,major axis and semimajor axis of the orbit,review of physics u03-2. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-4,,model,"Kepler orbit shape, equal areas and relation between period and orbital scale",review of physics u03-2. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-4,,routine,use the star and year units before checking a cubed length,review of physics u03-2. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-4,,model,steady energy exchange in a computational model,review of earth-and-space-science u07-3. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-4,,routine,use a private question to improve a draft report,review of earth-and-space-science u07-4. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-4,,term,albedo as the reflected share,review of earth-and-space-science u08-1. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-4,,model,intercepted energy and emission from the full globe,review of earth-and-space-science u08-1. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-4,,term,effective layer count for infrared exchange,review of earth-and-space-science u08-2. planned only. Supply the example and method here.,planned,no
+earth-and-space-science,u09-4,,model,surface temperature at steady balance with adjustable warming,review of earth-and-space-science u08-2. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-4,,routine,limit an inference about water to the available evidence,review of earth-and-space-science u08-3. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-4,,routine,use two independent cases with alternate access to a calculator,review of earth-and-space-science u08-3. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-4,,routine,respond to private decisions with new evidence by part,review of earth-and-space-science u08-3. planned only. Supply the example and method here.,planned,
+earth-and-space-science,u09-4,,term,transit,147. A crossing in front of a star as seen from the observer.,planned,yes
+earth-and-space-science,u09-4,,term,transit depth,147. Fraction of the steady light lost.,planned,yes
+earth-and-space-science,u09-4,,term,uniform stellar disk,147. Equal brightness per projected area throughout the disk.,planned,yes
+earth-and-space-science,u09-4,,term,non-grazing crossing,147. The whole planet silhouette fits inside the star at maximum overlap.,planned,yes
+earth-and-space-science,u09-4,,term,normalized light curve,147. Divide received light by its steady level.,planned,yes
+earth-and-space-science,u09-4,,term,transit candidate,147. Repeated matching light losses support a possible orbiting object.,planned,yes
+earth-and-space-science,u09-4,,notation,planet radius equals host radius times the square root of depth,147. Limit to the full uniform disk model.,planned,
+earth-and-space-science,u09-4,,notation,a = M^(1/3)P^(2/3),"148. Use AU, solar masses and years.",planned,
+earth-and-space-science,u09-4,,material,overlapping planet and host outlines with matching loss traces,147. Use paper grids and printed times.,planned,
+earth-and-space-science,u09-4,,material,seven labeled reconstruction strips with power and temperature margins,149. Use published inputs and explicit assumptions.,planned,
+earth-and-space-science,u09-4,,model,projected overlap linked to the recovered light level,147. Hold one radius fixed at a time.,planned,
+earth-and-space-science,u09-4,,model,mass-dependent orbit and two atmospheric screens for each candidate,148 to 151. Keep pressure explicit.,planned,
+earth-and-space-science,u09-4,,investigation,"infer radii, years and orbital sizes for seven reconstructed crossings then vary infrared exchange",147 to 151. Mark the reconstruction as dependent on published radii.,planned,
+earth-and-space-science,u09-4,,routine,measure depth vertically and the year between consecutive centers,147. Keep width separate.,planned,
+earth-and-space-science,u09-4,,routine,hold the orbit fixed while testing a second warming assumption,149. Preserve both columns.,planned,
+earth-and-space-science,u09-4,,routine,"retain draft, written questions and revisions for both product parts",152 and 153. Score the revision.,planned,
+earth-and-space-science,u09-4,,case,host radius 40 with a covered fraction of 0.0225,147. Invented worked area only.,planned,
+earth-and-space-science,u09-4,,case,upward missing-light peaks on scaled time ticks,147. Withheld invented exit.,planned,
+earth-and-space-science,u09-4,,case,equal eight-year periods at two host masses,148. Invented practice.,planned,
+earth-and-space-science,u09-4,,case,three equal months at stellar mass 0.432,148. Withheld invented exit.,planned,
+earth-and-space-science,u09-4,,case,TRAPPIST-1 b through h under two layer settings,149 and 151. Reconstruction with a conditional water screen.,planned,
+earth-and-space-science,u09-4,,case,800-count trace and a temperature interval spanning freezing,149. Withheld invented exit.,planned,
+earth-and-space-science,u09-4,,case,two paired traces in a blank comparison table,150. Invented practice.,planned,
+earth-and-space-science,u09-4,,case,four-center survey with an erroneous three-hour year,150. Withheld invented exit.,planned,
+earth-and-space-science,u09-4,,case,fixed luminosity host revised between two radius contours,151. Withheld invented exit.,planned,
+earth-and-space-science,u09-4,,case,western bend and late third entry in August,152. Withheld invented exit.,planned,
+earth-and-space-science,u09-4,,case,September gap between opposite sides of a bright point,153. Withheld invented exit.,planned,
+earth-and-space-science,u09-4,,case,individual six-week observing product with separately scored interpretation,152 and 153. Reserve item 1.,planned,
+earth-and-space-science,u09-4,,case,positive extrema at 0.48 and 0.73 arcseconds,152 and 153. Invented item 2 only.,planned,
+earth-and-space-science,u09-4,,case,stars J and K on a calibrated diagram,154. Invented items 3 to 6 only.,planned,
+earth-and-space-science,u09-4,,case,72 Earth-radius star with three four-hour events,154. Invented items 7 to 9 only.,planned,
+earth-and-space-science,u09-4,,case,unused views or a star fork with a cloud gap,155. Retry 1. Invented fallback for interpretation.,planned,
+earth-and-space-science,u09-4,,case,signed extrema spanning 0.32 arcsecond,155. Invented retry 2.,planned,
+earth-and-space-science,u09-4,,case,sequence member V and giant W with a new mass tick,155. Invented retries 3 to 6.,planned,
+earth-and-space-science,u09-4,,case,52 Earth-radius star with equal 121.75 day gaps,155. Invented retries 7 to 9.,planned,
