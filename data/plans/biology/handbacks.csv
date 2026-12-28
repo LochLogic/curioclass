@@ -183,3 +183,5 @@ from_day,to_day,what,where,minutes,error,note
 99,100,Independent retry E,On your own,2,E,"Minutes 8 to 9 on either path. If still due, s07-P100-9. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
 100,101,Independent retry C,On your own,2,C,"Minutes 6 to 7 on either path. If still due, s07-P101-6. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
 100,101,Independent retry D,On your own,2,D,"Minutes 8 to 9 on either path. If still due, s07-P101-7. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
+101,102,Independent retry D,On your own,2,D,"Minutes 6 to 7 on either path. If still due, planned s07-P102-6. Mark in 30 seconds and scan for 90 seconds during translation work."
+101,102,Independent retry C,On your own,2,C,"Minutes 8 to 9 on either path. If still due, planned s07-P102-7. Mark in 30 seconds and scan for 90 seconds during translation work."
