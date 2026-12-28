@@ -16,7 +16,7 @@ Sea | Acre             Sea | Acre
         Crusader rule          Saladin’s rule
 ```
 
-Violent expulsions accompanied conquest in the region. A later treaty permitted pilgrim visits. Which movements are documented? What could a traveler infer about exchange?
+Violent expulsions accompanied conquest in the region. A later treaty permitted pilgrim visits. Distinguish forced movement from permission to travel. What effect might either have on exchange? Name evidence that could test your idea.
 
 Plan in phrases.
 

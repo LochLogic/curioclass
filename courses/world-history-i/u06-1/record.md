@@ -27,3 +27,18 @@ Use one score per row. Give 0 for absent or contradictory reasoning, 1 for parti
 A7 evidence locations, revised claim __________ and sitting __________. Count each once. Keep the daily sort separate.
 
 Day 89 priority __________ New evidence __________ Changed link __________
+
+## Private daily record
+
+Before returning work, mark has it, nearly or not yet and record every error letter. Use each letter to assign the next repair. Keep these decisions out of the scores above.
+
+| Item | Code | Decision | Letters |
+|---|---|---|---|
+| E75 | MA.WHI.T3.6 | ___ | ___ |
+| P76 strip | MA.WHI.T3.8 | ___ | ___ |
+| E76 map | MA.WHI.T3.6 | ___ | ___ |
+| E77 | MA.WHI.T3.8 | ___ | ___ |
+| E78 | D2.His.4.9-12 | ___ | ___ |
+| E79 | MA.WHI.T3.8 | ___ | ___ |
+| P80 argument | MA.WHI.T3.8 | ___ | ___ |
+| E80 | D2.His.4.9-12 | ___ | ___ |
