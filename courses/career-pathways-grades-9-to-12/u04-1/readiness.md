@@ -23,7 +23,7 @@ ___________________________________________________________
 
 ___________________________________________________________
 
-4. Curio Class, invented for practice, 2026. On the studio card, sort solving ratios in algebra, calibrating a studio light and meeting a deadline into school, job-specific and general skills.
+4. Curio Class, invented for practice, 2026. On the studio card, classify each skill as school, job-specific or general. Match each skill to its category. (a) Meeting a deadline. (b) Solving ratios in algebra. (c) Calibrating a studio light.
 
 ___________________________________________________________
 

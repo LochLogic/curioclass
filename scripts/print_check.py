@@ -17,7 +17,7 @@ checks. Each failure is one line, `FAIL <path>: <what>`. `--compare` prints the 
 and exits 1 when there are any: CI runs this script in the base commit's worktree too, so a page that already
 failed does not fail the pull request. Exits 2 when Chrome is missing, so a skip is never silent.
 """
-import os, re, subprocess, sys, tempfile, zlib
+import contextlib, os, re, subprocess, sys, tempfile, zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -67,9 +67,11 @@ def measure(html_path):
     its narrowest cell, in px (a sheet may hide the generated tables behind its own, as grade 2 math's do). A wide table does not show as overflow in a PDF (Chrome clips it at the page edge)."""
     t = Path(tempfile.gettempdir()) / ('measure-' + html_path.name)
     t.write_text(html_path.read_text(encoding='utf-8').replace('</body>', MEASURE + '</body>'), encoding='utf-8')
-    r = subprocess.run([str(lesson.CHROME), '--headless=new', '--no-sandbox', '--disable-gpu', '--log-level=3',
-                        '--window-size=%d,800' % PAGE_PX, '--virtual-time-budget=3000', '--dump-dom', t.as_uri()],
-                       capture_output=True, text=True, encoding='utf-8', errors='replace')
+    make = getattr(lesson, 'chrome_profile', None)   # a base commit's lesson.py can predate it
+    with make() if make else contextlib.nullcontext('--no-first-run') as profile:
+        r = subprocess.run([str(lesson.CHROME), '--headless=new', '--no-sandbox', '--disable-gpu', '--log-level=3', '--no-first-run', profile,
+                            '--window-size=%d,800' % PAGE_PX, '--virtual-time-budget=3000', '--dump-dom', t.as_uri()],
+                           capture_output=True, text=True, encoding='utf-8', errors='replace')
     m = re.search(r'data-measure="([^"]*)"', r.stdout)
     return None if m is None else [tuple(map(int, x.split(':'))) for x in m[1].split(',') if x]
 
