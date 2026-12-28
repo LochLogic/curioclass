@@ -73,15 +73,17 @@ from_day,to_day,what,where,minutes,error,note
 44,45,s04-X44,Warm-up,1,,Return privately in folders and begin a correction. Finish during On your own.
 44,45,E44 contrast,own,5,,Contrast a shipment with an order to govern.
 45,46,s04-X45,Warm-up,1,,Return privately in folders and begin a correction. Finish during Together.
-45,46,E45 contrast,Together,5,,"Retry on bowls with a movement, shift and competing sellers."
+45,46,E45 contrast,Together,5,,Use three minutes for bowls and two for a fresh cup retry including rival offers. Follow both axes.
 46,47,s04-X46,Warm-up,1,,Return privately in folders and begin a correction. Finish during On your own.
 46,47,E46 contrast,own,5,,Use the original cost and follow the fee.
 47,48,s04-X47,Warm-up,1,,Return privately in folders and begin a correction. Finish during On your own.
 47,48,E47 contrast,own,5,,Trace both coordinates after supply changes.
 48,49,s04-X48,Warm-up,1,,Return privately in folders and begin a correction. Finish during On your own.
-48,49,E48 contrast,own,5,,Separate principal from interest and label both currencies.
+48,49,E48 contrast,own,5,,Separate principal from interest and label both currencies. For two misses use two minutes each and one minute for a fresh retry.
 49,50,s04-X49,Set-up,1,,Private return and file immediately. No content review.
 49,51,E49 repair,contrasts,5,,First round in parallel. Compare convenience with required service or proposal with outcome.
 50,51,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6 s04-E7 s04-E8a s04-E8b s04-E9,Groups,5,,Return both sheets and private component record. Mark a priority.
 44,44,s04-P44-1,own,5,,At desks check both actions and regional links plus the boxed authority limit. Give private cues immediately. Students keep the sheet and revise in the final minute.
-46,46,s04-P46-1,own,1,,Check at desks and return the cue privately. Students retain the page.
+46,46,s04-P46-1,own,4,,"Finish the rule, added cost and buying decision and mark the clue before circulation. Count the final 30 seconds of writing, three minutes to check all three links and the clue privately with immediate pointing cues, then 30 seconds to revise and file. Students keep the sheet."
+45,46,H and R,Teach,2,,Subtract expenses from one cup sale and limit its scope before the bowl task.
+45,46,H and R retry,Teach,1,,Retry profit and scope on one basket sale after the cup correction.
