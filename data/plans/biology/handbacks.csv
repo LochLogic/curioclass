@@ -83,7 +83,7 @@ from_day,to_day,what,where,minutes,error,note
 58,59,s05-X58,Warm-up,5,F,Return privately. Match shade.
 59,60,s05-X59,Warm-up,5,B,Return privately. Compare equal patches.
 60,61,s05-X60,Warm-up,5,A,Return privately. Trace the next branch.
-61,62,s05-X61,Warm-up,5,F,Return privately. Match shelter.
+61,62,s05-X61,Warm-up,5,F,Return privately. Trace each monthly start and the gap. Match shelter.
 62,63,s05-X62,Warm-up,5,A,Return privately. Move the space limit.
 63,64,s05-X63,Warm-up,5,C,Return privately. Count repeats.
 64,65,s05-X64,Warm-up,5,D,Return privately. Shade unsampled slopes. Retry counting and reach in Together.
