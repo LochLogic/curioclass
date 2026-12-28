@@ -31,7 +31,7 @@ Use your assigned row. Practice scenarios are invented. Keep other conditions fi
 | A | Separate death in 210 BCE from collapse in 206 BCE. | Measure rule after death. |
 | B | Compare compulsory cart unloading with volunteering. | Test refusal on roads. |
 | C | Separate proposed hauling from actual work. | Check book surrender evidence. |
-| D | Mark river sound and meaning clues. | Compare letters in fish. |
+| D | Mark river sound and meaning clues. | “The water part gives both river signs their sound.” Test this claim. How does *ch* in *chop* differ? |
 | E | Order silk and Han paper with uses. | Add bronze and gunpowder. |
 | F | Compare buying grain and seizing land. | Test a cloth sale for force. |
 | G | Trace a parcel by foot to dock, then boat to island. Separate carrier paths. | Switch carriers at a port. |
