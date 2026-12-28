@@ -9,23 +9,25 @@ credit: ours
 
 Accept equivalent supported answers. Score each error once. Follow consistent reasoning from earlier responses. Read the headings and printed asks aloud. Read the timed directions for day 46 exactly as printed below.
 
-Use the numbered student page beside Evidence 46. Read the joint 3/5 prompt for E3 and E3b. Read 4a for E4 and 4b for E5. Put folders away. Say “Use phrases, initials or arrows. Use blank continuation paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Use lawmaking, administration and courts in that order for national and state rows. List local actors in reading order. For Britain, put local services last. Use the two columns for power and limit.” Read each ask at its timed start. Read S and N verbatim. Read the role bank aloud. Explain that canvass means ask about support. Read the short printed cues aloud. For 3/5 read “Give the branches in actor order. Give jobs in legislative, executive and judicial order.”
+Use the numbered student page beside Evidence 46. Read the joint 3/5 prompt for E3 and E3b. Read 4a for E4 and 4b for E5. Put folders away. Say “Use phrases, initials or arrows. Use blank continuation paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Follow the row directions when you reach question 6.” Read each ask at its timed start. Read S and N verbatim. Read the role bank aloud. Explain that canvass means ask about support. Read the short printed cues aloud. Only at 3/5 read “Give the branches in actor order. Give jobs in legislative, executive and judicial order.”
 
-1. Replace the exhibit in phrases. Give the six aims. Give each article’s job. Summarize all ten amendments by group. Explain the 1791 addition, including proposal and adoption dates.
+1. Replace the exhibit in phrases. Give the six aims. Give each article’s job. Summarize all ten amendments by group. Why were the first ten amendments added? Give the proposal and adoption dates.
 
-2. Identify who authorized each document. State each purpose. Give a supported effect for each of two. Explain a difference using both records. How can a charter also be a treaty?
+2. Who authorized each document? Infer its purpose from the provision. For each of two documents, link a specific detail to what changed. Explain a difference using both. How can a charter also be a treaty?
 
 3/5. Label each actor’s branch. Describe each branch’s general job. Justify the agency and lower court placements.
+
+Close the 3/5 response before continuing. Keep it closed.
 
 4a. Trace introduction through presentment. Include referral, a hearing, committee options and both floor votes. Show how differences can be settled. Mark possible stops. Explain why the hearing cannot enact the bill.
 
 4b. Use S to explain the return, which chamber reconsiders first and the threshold for success, including who counts and quorum. Give Congress one power and its constitutional boundary. Match each row to its best role. How do whips seek support? What can’t they require? Show where agencies may sit. Place all six services by department. Mark both routes for the Coast Guard exception. Give one presidential power and limit. Explain Senate confirmation. Explain impeachment through trial, including the vote for removal.
 
-6. Chart powers and limits for US branches from 4 and for state and local actors here. Chart British lawmakers, ministers, departments, courts and local staff. Explain one difference between countries. Must local government repeat three separate branches? Explain.
+6. Chart each power. Infer its limit from the action. Use 4 for US national rows. Order national and state rows by lawmaking, administration and courts. Follow local order. For Britain use Parliament, ministers with departments, courts, then council with staff. Compare what the English court could and could not do with US constitutional review. Must local government repeat three branches? Explain.
 
 7. Explain an enumerated end, a possible implied means and a limit. Use both McCulloch rulings to explain elastic.
 
-8. Explain each stage through deliberation and decision. Why was review uncertain? Which opinion controls? What does dissent contribute? Explain judicial review through Marbury. Why did he receive no order? Use N to identify an executive limit. Give the Court’s reason.
+8. Explain each stage through deliberation and decision. Why was review uncertain? Which opinion controls? What does dissent contribute? Explain judicial review through Marbury. Why did he receive no order? Invented for practice. A President’s adviser says confidentiality alone blocks a subpoena for a recording shown necessary at a criminal trial. Apply N. Does that claim succeed? Which competing duty explains the limit?
 
 **s03-X31** The opening states aims, including peace within the country. The articles give detailed powers.
 
@@ -65,7 +67,7 @@ Use the numbered student page beside Evidence 46. Read the joint 3/5 prompt for 
 
 **s03-P41** State lawmakers authorize inspections. Governor directs and staff inspect under that law. Court hears an authorized challenge. State authority allows the council to assign pickup and staff carry it out. The town record shows no requirement for three separate branches.
 
-**s03-P44** Mark the Court’s choice whether to grant review after the petition.
+**s03-P44** Petition → denial → no Supreme Court merits briefs, oral argument or ruling on the claim. The justices declined discretionary review.
 
 **s03-P45** One defensible claim follows. I assigns legislative power, II executive power and III judicial power. Courts can check officials, but Marbury shows that a court must respect limits on where a case starts.
 
@@ -73,19 +75,21 @@ Breyer saw cancellation as permitted budget discretion. Yet the Clinton majority
 
 **s03-E1** Stronger union, justice, domestic peace, common defense, general welfare and liberty now and for posterity. I Congress, II executive, III federal judiciary, IV state relations, V amendment, VI debts, supremacy and oaths, VII ratification. 1 religion, speech, press, assembly and petition. 2 arms. 3 protection against forced quartering. 4 unreasonable searches and seizures barred. 5 grand jury in covered cases, double jeopardy and compelled self-incrimination barred, due process and just compensation. 6 criminal trial safeguards. 7 jury in covered civil cases. 8 no excessive bail or fines or cruel and unusual punishment. 9 other rights retained. 10 undelegated powers reserved to states or people unless barred to states. Ratification disputes prompted explicit protections. Congress proposed amendments in 1789. Ten were ratified in 1791, separate from signing in 1787.
 
-**s03-E2** 1. State conventions ratified the delegates’ framework of national authority. 2. Congress organized federal courts. 3. Britain and the United States sought to manage shared waters. 4. 35 states sought cooperation, security and rights. 5. Ratifying states founded an international organization. Effects in order include congressional legislative authority, district and circuit courts, joint commission, monitoring and operating organs. Any two supported effects and a grounded difference count. For example record 2 established domestic courts while record 3 coordinated governments through a commission. A charter can found an organization by binding treaty between states.
+**s03-E2** 1. State conventions ratified a framework of limited national authority. 2. Congress organized the federal judiciary. 3. Britain and the United States sought to manage shared waters. 4. The 35 states made political commitments to protect rights and promote cooperation and security. Accept a supported focus on religious liberty. 5. Ratifying states founded an international organization. Require two changes tied to details. For example, district and circuit sessions gave litigants new federal forums, while the commission meeting gave two governments a joint way to handle water disputes. One organized domestic courts, the other coordinated countries. Other links include Congress exercising assigned powers, monitors using pledges to challenge violations and delegates gaining a common forum in the Assembly. A charter can establish an organization through a binding treaty between states.
 
 **s03-E3 and s03-E3b** Congress legislates and funds. Treasury staff collect under law and the President directs implementation, both executive. District and Supreme Courts are judicial. Both interpret law in deciding cases, including the district court’s initial decision. Score roles once for MA.8.T3.3.
 
 **s03-E4** Member introduces. Referral to committee. A hearing gathers evidence but does not supply passage votes. Committee may revise and report or stop by inaction. Both chambers vote on the floor. Either may reject. Resolve differences by exchanges or conference and pass identical text before presenting to President.
 
-**s03-E5** Under S the President returns objections to the originating chamber. It reconsiders first. Two thirds voting in each chamber with a quorum can override. Congress may tax but must keep duties uniform across states. Accept another accurate power and applicable boundary. 8 6 3 4 2 1 11 7 10 in order. Whips count support and persuade but cannot compel votes. Cabinet heads advise and run departments. Agencies administer inside or outside Cabinet departments. Defense includes Army, Navy, Marine Corps, Air Force and Space Force. Coast Guard belongs to Homeland Security but operates in the Navy by presidential direction or congressional direction in a declaration of war. Civilian command remains. The President commands but Congress controls funding and declarations of war. Accept another correct power with limit and defensible matches explained. Senate consents to covered presidential nominees before appointment. House impeaches and Senate tries. Conviction by two thirds of senators present removes.
+**s03-E5** Under S the President returns objections to the originating chamber. It reconsiders first. Two thirds voting in each chamber with a quorum can override. Congress may tax but must keep duties uniform across states. Accept another accurate power and applicable boundary. 8 6 3 4 2 1 11 7 10 in order. Whips count support and persuade but cannot compel votes. Cabinet heads advise and run departments. Agencies administer inside or outside Cabinet departments. Defense includes Army, Navy, Marine Corps, Air Force and Space Force. Coast Guard belongs to Homeland Security but operates in the Navy by presidential direction or congressional direction in a declaration of war. Require both alternatives for full service credit. A declaration alone is insufficient. Civilian command remains. The President commands but Congress controls funding and declarations of war. Accept another correct power with limit and defensible matches explained. Senate consents to covered presidential nominees before appointment. House impeaches and Senate tries. Conviction by two thirds of senators present removes.
 
-**s03-E6** Congress legislates within constitutional grants. President and staff implement statutes. Federal courts decide within jurisdiction and review constitutionality. State legislators fund roads within constitutional bounds. Governor and staff act under law. Courts hear authorized disputes. State law bounds local council collection rules and staff implementation. Parliament legislates but cannot bind future Parliaments against change. Ministers need Commons confidence and departments administer under law. British courts interpret but generally cannot invalidate Acts of Parliament, unlike US constitutional review. English councils and staff perform assigned services. A council and staff need not duplicate national branches. Accept other supported comparisons and limits. Count errors carried from 4 once.
+**s03-E6** Tie each boundary to an action. Congress may fund libraries within its grants, the President can veto subject to override and federal courts can review laws in cases within jurisdiction. State road funding must respect constitutional limits. The governor and crews must follow the appropriation. State courts need jurisdiction over the challenge. The council may regulate only within the state grant and collectors must use authorized fees. Parliament makes law but a later Parliament can change the Act. Ministers rely on Commons confidence and departments execute lawful instructions within the Act. The English court could interpret disputed wording but generally could not invalidate Parliament’s Act as unconstitutional. US courts can refuse to enforce legislation conflicting with the Constitution. Council crews can make assigned repairs within their legal duties. Council and staff can divide local work without three separate branches. Accept other supported limits. Count errors carried from 4 once.
 
 **s03-E7** Taxing or paying national debts is enumerated. The service could be an implied means if appropriate and constitutionally permitted. Necessary and proper allows adaptable means for granted ends. McCulloch sustained a bank to carry out federal powers and barred Maryland’s interfering tax on it.
 
-**s03-E8** District court hears the challenge and appeals court reviews for error. Petition seeks discretionary review. Grant allows merits briefs in writing and oral argument before private deliberation and vote. Majority rejection controls. Dissent defends the fee and may inform future argument without changing judgment. Judicial review applies the Constitution over conflicting law. Marbury could not get his order because a statute could not enlarge the Court’s original jurisdiction. N rejects absolute confidentiality because courts need demonstrated evidence to administer criminal justice.
+**s03-E8** District court hears the challenge and appeals court reviews for error. Petition seeks discretionary review. Grant allows merits briefs in writing and oral argument before private deliberation and vote. Majority rejection controls. Dissent defends the fee and may inform future argument without changing judgment. Judicial review applies the Constitution over conflicting law. Marbury could not get his order because a statute could not enlarge the Court’s original jurisdiction. No. The President cannot withhold this needed recording on general confidentiality alone. Courts must secure evidence to administer criminal justice fairly. This concerns production of evidence. An immunity claim does not answer it.
+
+Assign by first error. X 1, S 2, L 3, D 4, E 5, F 6, R 7, U 8, A 11, H 12, I 13, B 14, J 15, K 16, T 17, C 18, M 19, N 20, O 21, P 22, Q 23, G 24, V 25, W 26.
 
 **s03-P47-1** It implements a rule already made by another body.
 
@@ -102,5 +106,37 @@ Breyer saw cancellation as permitted budget discretion. Yet the Clinton majority
 **s03-P47-7** Attention changes no judgment because the dissent does not control.
 
 **s03-P47-8** State authority bounds local administration. These duties require no separate town judiciary.
+
+**s03-P47-11** Congress must authorize the tax. An executive announcement cannot enact it.
+
+**s03-P47-12** The agency executes the grant law. The judge applies law to decide a case in a separate branch.
+
+**s03-P47-13** Blocking action is a shared restraint. A tribune could intervene directly, while a justice decides cases with a court.
+
+**s03-P47-14** An aim in the Preamble supplies no seizure power. The mayor needs a separate lawful grant.
+
+**s03-P47-15** Congress proposed amendments in 1789 and states ratified the First in 1791, after the original signing.
+
+**s03-P47-16** Adoption of protections did not end slavery. Enslavers continued forcing people to labor.
+
+**s03-P47-17** The Ninth prevents treating the list as exhaustive. Omission alone cannot deny a retained right.
+
+**s03-P47-18** The states agree on exchange duties. They do not establish a national framework of government.
+
+**s03-P47-19** They must resolve the dates and pass identical text before presentment. Neither chamber can settle it alone.
+
+**s03-P47-20** A whip counts support and persuades members. That role gives no authority to void the vote.
+
+**s03-P47-21** Senate consent is still required before this ordinary appointment. The House vote cannot supply it.
+
+**s03-P47-22** The agency must administer grants within the statutory cap. Its award exceeds that authority by $200.
+
+**s03-P47-23** As in McCulloch, supremacy bars a targeted state tax that would defeat a lawful federal operation.
+
+**s03-P47-24** The trip assumes too much. The justices can deny the petition on this ordinary route.
+
+**s03-P47-25** The wage court lacks jurisdiction over rent, even with proof. It cannot grant relief on this claim.
+
+**s03-P47-26** The critic should cite the two-signature requirement. Trust cannot supply the missing second signature.
 
 **s03-X47** Name an action that connects evidence to a claim, such as checking which clause supports the action named. Accept any concrete verification step.

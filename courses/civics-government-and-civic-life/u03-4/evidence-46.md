@@ -7,38 +7,38 @@ credit: ours
 ---
 # Evidence
 
-Cases invented for practice. Historical paraphrases.
+Cases invented for practice. Curio Class paraphrases. US originals public domain.
 
 **1** The Constitution only lists officials. The Bill of Rights was signed in 1787.
 
-**2**
+**2** Origin • Public provision • Afterward
 
-1. Constitution, 1787. Delegates drafted. State conventions ratified. Congress gained legislative powers.
+1. Constitution, 1787. State conventions ratified • Congress receives listed powers • Congress convened.
 
-2. Judiciary Act, 1789. Congress organized federal courts, creating district and circuit courts.
+2. Judiciary Act, 1789. Congress enacted • Establish district and circuit courts • Sessions opened.
 
-3. Boundary Waters Treaty, 1909. Britain and the US addressed shared Canadian border waters, creating a joint commission.
+3. Boundary Waters Treaty, 1909. Britain and US • Establish joint commission for US-Canada waters • Commissioners met.
 
-4. Helsinki Final Act, 1975. 35 states made political commitments on security, cooperation and rights. Monitors documented violations.
+4. Helsinki Final Act, 1975. 35 states pledged • Respect freedom of belief • Monitors reported violations.
 
-5. United Nations Charter, 1945. States signed and ratified. New international bodies began operating.
+5. United Nations Charter, 1945. States ratified • Establish General Assembly • Delegates gathered.
 
 **3/5** Congress funds weather stations. Treasury staff collect taxes. The President directs lawful disaster operations. District court decides a challenge. Supreme Court reviews it.
 
 **4a** Public library funding bill.
 
-**4b** Weather warning bill vetoed. S. Convention, 1787, Article I.7, lawmaking procedure, paraphrased. After both chambers pass the same bill, it goes to the President. If returned with objections, each chamber must reconsider it; two thirds in each can enact it despite those objections.
+**4b** Weather warning bill vetoed. S. Convention, 1787, I.7. Lawmaking rules for officials. After both chambers pass the same bill, it goes to the President. If returned with objections, each chamber must reconsider it; two thirds in each can enact it despite those objections.
 
 Speaker • majority leader • minority leader • whips • President • Cabinet heads • departments • agencies • armed services
 
 1 advise and administer / 2 command / 3 organize opposition / 4 canvass / 5 adjudicate / 6 organize business / 7 implement / 8 preside / 9 try impeachments / 10 serve under civilian command / 11 manage policy
 
-**6** State lawmakers fund roads. Governor and transport staff implement. Courts hear authorized challenges. State law authorizes council revenue rules. Staff collect.
+**6** State legislature funds roads. Governor deploys crews. State court hears challenge. State-authorized council regulates revenue. Staff collect fees.
 
-Britain. Parliament legislates. Ministers depend on Commons confidence. Departments administer. Courts interpret but generally cannot invalidate Parliament’s primary legislation. English councils and staff deliver assigned services.
+Britain. Parliament passes legislation. Commons backs ministers directing departments. English court resolves disputed wording. Act stands. English councils assign crews repairs.
 
 **7** Congress creates a secure tax and debt payment service using constitutionally unlisted technology.
 
 **8** Federal district court rejects constitutional challenge to navigation fee. Unsuccessful appellant petitions Supreme Court. Review granted. Briefs, argument. Majority rejects fee. Dissent defends fee.
 
-N. Chief Justice Burger, United States v. Nixon, 1974. Criminal trial subpoena (court demand for evidence). Paraphrase. A general interest in keeping presidential conversations confidential cannot by itself defeat a demonstrated need for evidence in a criminal trial. The Court must weigh the claim against the constitutional work of the courts.
+N. Chief Justice Burger, United States v. Nixon, 1974. Trial subpoena (court evidence demand) explained to parties. Curio Class paraphrase, public domain original. A general interest in keeping presidential conversations confidential cannot by itself defeat a demonstrated need for evidence in a criminal trial. The Court must weigh the claim against the constitutional work of the courts.

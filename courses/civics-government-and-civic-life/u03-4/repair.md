@@ -17,7 +17,7 @@ Read the row your teacher marked. Draw an arrow from the mistake to your correct
 
 4a. Referral can lead to testimony, revision and reporting. Both chambers must pass identical words before presentment.
 
-4b. A returned veto needs two thirds voting in each chamber with a quorum to override. The Speaker presides. Leaders organize. Whips persuade. Civilian command depends on funding. Senate consent precedes covered appointments. House charges lead to Senate trial. Conviction by two thirds present removes.
+4b. A returned veto needs two thirds voting in each chamber with a quorum to override. The Speaker presides. Leaders organize. Whips persuade. The President commands the armed forces. Congress controls appropriations and declares war. Senate consent precedes covered appointments. House charges lead to Senate trial. Conviction by two thirds present removes.
 
 6. Local powers vary under state law. British governments depend on Commons confidence.
 
