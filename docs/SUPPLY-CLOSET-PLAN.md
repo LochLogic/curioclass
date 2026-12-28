@@ -403,12 +403,13 @@ board.
 
 ## Brain Breaks: a reset in the middle of class
 
-Asked for and approved by Lemay, 2026-12-25: 60 cards at `/closet/brain-breaks/`. A teacher picks one, runs it from the
+Asked for and approved by Lemay, 2026-12-25, and tripled 2026-12-27: 180 cards at `/closet/brain-breaks/`. A teacher picks one, runs it from the
 screen or a cut-out card, and is back to the lesson in 30 seconds to 4 minutes. Break Box is the other shelf: one to two
 hour projects for home.
 
 - **Spread:** 5 kinds (jokes, tongue twisters, call and response, leader games, stretch and calm) x 4 bands (K-2, 3-5,
-  6-8, 9-12) x 3 cards, one of each length: Quick (30 seconds), Short (1 to 2 minutes), Full (3 to 4 minutes).
+  6-8, 9-12) x 9 cards, three of each length: Quick (30 seconds), Short (1 to 2 minutes), Full (3 to 4 minutes). Every
+  box has at least two quiet cards and two done at desks. No joke, twister or call is on two cards.
 - **Every card:** no materials, a few short steps, a seated way, noise and space labels, and a landing line that brings
   the class back. Times come from walking through the steps (the `walk` line) and are estimates until teachers try them.
 - **Rules:** nobody is ever out and anyone may pass. No required touching, and no jokes about people, bodies, families,
@@ -418,9 +419,11 @@ hour projects for home.
   is called familiar.
 - **Files:** `data/closet/brain-breaks/<id>.md`, checked by `scripts/check_brain_breaks.py`, which the site build runs.
   `- setup || punchline` keeps the punchline closed on the card's page; the print pages show it.
+- **Pages:** the shelf folds each kind up inside its grade band and opens the ones a filter fits. The print pages hold three
+  cards each and can print one kind alone.
 - **Spanish:** English only so far. Each card's `spanish` line says whether it translates; puns and twisters need new
   ones written in Spanish.
-- **Next:** grow to about 100 cards if teachers like them, then a projector page that picks one.
+- **Next:** a projector page that picks one, and Spanish versions.
 
 ---
 
