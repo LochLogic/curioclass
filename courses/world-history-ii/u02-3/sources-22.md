@@ -11,9 +11,9 @@ Student number ______
 
 ## Three arguments
 
-In 1791 Olympe de Gouges claimed equal rights for women. In 1851 Harriet Taylor Mill argued for women’s political participation and defended married women’s freedom to earn outside the home. Why assume one role suits everyone?
+In 1649 women of London and Westminster claimed an equal stake in legal freedoms and challenged their exclusion from petitioning Parliament. In 1791 Olympe de Gouges claimed equal rights for women. In 1851 Harriet Taylor Mill argued for women’s political participation and defended married women’s freedom to earn outside the home.
 
-De Gouges, declaration, and Stanford Encyclopedia of Philosophy on Taylor Mill. Original summary.
+Women’s Petition, de Gouges’s declaration, and Stanford Encyclopedia of Philosophy on Taylor Mill. Original summary.
 
 Robert Owen argued that education and surroundings shape habits. His cooperative settlements would organize production around a community. Consider how a different environment might change daily work.
 
@@ -27,12 +27,16 @@ Marx and Engels, Manifesto, chapters I and II. Original summary.
 
 A liberal argument favors freedom to choose a contract. A conservative argument values continuity because sudden change can disrupt a community. Possible objections concern weak bargaining power, exclusion, traditional roles, incentives to contribute or individual control. These are invented arguments.
 
-| View | Industrial pressure | Supporter’s reason | Possible criticism |
-|---|---|---|---|
-| Feminism | ___ | ___ | ___ |
-| Owen’s socialism | ___ | ___ | ___ |
-| Marx’s communism | ___ | ___ | ___ |
-| Liberal | ___ | ___ | ___ |
-| Conservative | ___ | ___ | ___ |
+## Five invented workplaces
 
-Who could change a workplace first? __________________
+Use each view once. Give reasons and objections that fit the particular problem. Continue in your notebook.
+
+| Situation | View | Supporter’s response and reason | Criticism |
+|---|---|---|---|
+| A town assigns weavers to employers for life. | ___ | ___ | ___ |
+| Two crews hide useful techniques from each other. | ___ | ___ | ___ |
+| A skilled dyer is barred from supervising because she is a woman. | ___ | ___ | ___ |
+| A sudden workshop closure threatens a town’s apprenticeship system. | ___ | ___ | ___ |
+| Shareholders alone decide where to move the looms. | ___ | ___ | ___ |
+
+Owen and Marx on control of work __________________

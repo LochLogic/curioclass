@@ -10,7 +10,13 @@ teacher_note: Read legal passages and glosses aloud. Say that invented events ar
 
 Student number ______
 
-Constitutional Convention, 1787. The plan assigns public authority. Article I places granted legislative powers in Congress. Article II places executive power in the President. Article III places judicial power in the Supreme Court and lower federal courts.
+**Constitutional Convention, 1787.** The delegates proposed this division of power for state ratifying conventions to consider. Article I places granted legislative powers in Congress. Article II places executive power in the President. Article III places judicial power in the Supreme Court and lower federal courts.
+
+*Public domain Constitution. Curio Class summary.*
+
+**US District Court, Northern District of New York, undated.** Its public guide explains where federal trials take place. District courts hear trials.
+
+*Curio Class paraphrase of About the Court.*
 
 **Inspection notice and office panels, invented for practice**
 

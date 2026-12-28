@@ -7,20 +7,20 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # A network in the first wave
 
-1347 to 1351. North up. Double lines suggest sea connections. Dots suggest overland links. Direction and distance are approximate.
+1347 to 1351. North up. Dates mark reported events. Possible routes use double lines at sea and dots on land. Distances and directions are approximate.
 
 ```
-Europe ___                    Black Sea
-Marseille == Genoa ============ /
+Europe ___                    Black Sea 1347
+Marseille == Genoa 1347 ======= /
                     Mediterranean    Asia
-                            . . . Damascus ___
+                            . . . Damascus 1348 ___
                  Nile Delta .
                   Africa ___
 ```
 
 Genetic research in Central Asia identifies an early plague strain in burials. It cannot locate every later infection or establish a total for China.
 
-World History, chapter 16, follows trade routes through the Black Sea into Mediterranean Europe. Sorensen estimates about a third of Europeans died. Other estimates run higher. Merchants and travelers could carry infection along more than one route.
+World History, chapter 16, describes ships carrying plague across the Black Sea to Genoa in 1347. Travelers could spread infection by several routes. Sorensen estimates about a third of Europeans died. Europe, A Concise History also reports higher estimates.
 
 Ibn Battuta reports severe losses in Damascus in 1348 and encounters plague in Egypt. Comparable population totals for western Asia and North Africa are missing here.
 

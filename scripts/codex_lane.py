@@ -72,6 +72,9 @@ reaches the reader). With N > 1 a re-read covers the nodes the fix changed and e
 each day gets its own verdict. The loop stops at the first clean re-read, when a fix round changes no file, when a
 round's FIRM count (FIRM rows of the failing reports) does not drop, or after round N; the FAIL then stays filed for
 Claude. read-fixes.json holds the round, so a restart resumes it; read-tried.json lists FAILs a loop gave up on.
+The last fix (Lemay, 2026-12-27; CURIO_LAST_FIX=0 turns it off): when the loop ends on a FAIL, Codex fixes what that last
+read found, and no Codex read follows: Claude's full final read is next. last-fix.json holds the text it left, so the
+lane does not read that text again; a node that changes later is read as before.
 Reads-only lanes (Lemay, 2026-12-20; a build/lanes/<lane>/READS_ONLY file, or CURIO_READS_ONLY=1 or a comma list):
 the lane runs no queue job and honours no WAITING; pass after pass (pulling main first) it runs the contributor read
 and fix loop on every section of its courses that is not green and not awaiting Claude: a Claude FAIL on file first,
@@ -224,6 +227,11 @@ FIX_ROUNDS = max(1, int(os.environ.get('CURIO_FIX_ROUNDS', '1') or 1))
 # below the lowest so far. A cold re-read often finds faults the read before it missed, so one flat count is no proof the
 # fixes failed. From 2 up, a fix job also gets the reports of the rounds before, so it does not bring an old fault back.
 FIX_PATIENCE = max(1, int(os.environ.get('CURIO_FIX_PATIENCE', '1') or 1))
+LAST_FIX = os.environ.get('CURIO_LAST_FIX', '1').strip() != '0'
+LAST_NOTE = ('THE LAST FIX (this wins over the job below where they differ): no Codex read follows you. The next reader is '
+             'the final one and opens every page. After your fixes, open each file you changed once more and check that '
+             'each fix is whole on every page, sheet, plan line and row it touches, that it broke nothing beside it, and '
+             'that no fix gives an answer away or adds work to a full minute.\n\n')
 PAST_NOTE = ('\n\nEARLIER ROUNDS. The reports below were fixed in rounds before this one. Do not redo them: check that nothing '
              'you change now brings one of their faults back.\n\n')
 READER_FIXES = ('You read this section and filed the findings below in this session. Your reading is over and the read-only '
@@ -939,7 +947,7 @@ class Lane:
             sn, days = section_nodes(c, s)
             tags = (['days not all written'] if unwritten and st != 'writing' else []) + \
                 (['R2 unit'] if '%s:u%s' % (c, s.split('.')[0]) in exempt else [])
-            lines.append('%s %s | %s%s | %s' % (c, s, SEC_STATE[st], ' (%s)' % ', '.join(tags) if tags else '',
+            lines.append('%s %s | %s%s | %s' % (c, s, self.queue_state(c, s, st), ' (%s)' % ', '.join(tags) if tags else '',
                                                 ' '.join(([sn] if sn else []) + [x for _, x, _w in days])))
             n[st] = n.get(st, 0) + 1
         head = ('# %s read queue of lane %s, oldest first: %d section(s) not green (%s)\n'
@@ -1082,7 +1090,8 @@ class Lane:
                 self.save_fix(key, pend)
                 self.log('%s %s: a FAIL on file (%s); the fix loop starts' % (course, sec, ', '.join(reps)))
                 return self.fix_and_reread(course, sec, pend)
-        want = [n for n in [sn] + [x for _, x, w in days if w] if node_state(n) == 'none']
+        want = [n for n in [sn] + [x for _, x, w in days if w] if node_state(n) == 'none'
+                and not self.last_fixed(course, sec, n)]
         if not want or (course, sec, tuple(want)) in self.read_errors:
             return 'ok'
         if self.over_floor():
@@ -1139,13 +1148,16 @@ class Lane:
                                                       for p in past)
                 if pend.get('reader'):
                     text = READER_FIXES + text
+                if pend.get('last'):
+                    text = LAST_NOTE + text
                 left = script_faults(self.py('scripts/kit21.py', 'check', course)[1], dnums)
                 if left:
                     reports += SCRIPT_NOTE + '\n'.join(left)
                 text += reports + NO_BROWSER + python_note() + packet(course, 'DAY', sec)
                 step = dict(num='rd%sf' % sec + ('' if rnd == 1 else str(rnd)), kind='PLAN-FIX', course=course,
                             detail='read fix %s round %d' % (sec, rnd), file='', gate=None)
-                self.log('%s %s: read failed; Codex fix round %d of %d on its FIRMs'
+                self.log('%s %s: the last read\'s FIRMs get the last Codex fix, with no re-read' % (course, sec)
+                         if pend.get('last') else '%s %s: read failed; Codex fix round %d of %d on its FIRMs'
                          % (course, sec, rnd, most))
                 self.acted += 1
                 res = self.one_job(course, step, text, 'read fix %s %s round %d' % (course, sec, rnd), gated=True,
@@ -1162,6 +1174,11 @@ class Lane:
                     self.log('%s %s: fix round %d changed no file (%s); the FAIL stands for Claude\'s fix pass'
                              % (course, sec, rnd, res[0]))
                     self.end_fix(key, pend['reports'])
+                    return 'ok'
+                if pend.get('last'):
+                    self.note_last_fix(course, sec)
+                    self.end_fix(key, pend['reports'])
+                    self.log('%s %s: last fix made; the section waits for Claude\'s final read' % (course, sec))
                     return 'ok'
                 pend['fixed'] = True
                 self.save_fix(key, pend)
@@ -1194,16 +1211,22 @@ class Lane:
             now_fail = self.fail_reports(course, sec) or [r for r in res[1] if r.endswith('-fail.md')] or res[1]
             firm = firm_count(now_fail)
             if rnd >= most:
-                self.log('%s %s: contributor read failed after %d fix round(s) (%d FIRM); filed FAIL, the section waits '
-                         'for Claude\'s fix pass' % (course, sec, rnd, firm))
+                self.log('%s %s: contributor read failed after %d fix round(s) (%d FIRM); filed FAIL%s' % (
+                    course, sec, rnd, firm, '' if LAST_FIX else ', the section waits for Claude\'s fix pass'))
+                if LAST_FIX:
+                    pend = self.last_fix(key, pend, now_fail, rnd, firm)
+                    continue
                 self.end_fix(key, now_fail)
                 return 'ok'
             prev = pend.get('firm')
             prev = firm_count(pend['reports']) if prev is None else prev
             flat = int(pend.get('flat', 0)) + 1 if prev and firm >= prev else 0
             if flat >= FIX_PATIENCE:
-                self.log('%s %s: FIRM count did not drop in fix round %d (%d before, %d now); the loop stops, the FAIL '
-                         'waits for Claude\'s fix pass' % (course, sec, rnd, prev, firm))
+                self.log('%s %s: FIRM count did not drop in fix round %d (%d before, %d now); the loop stops%s' % (
+                    course, sec, rnd, prev, firm, '' if LAST_FIX else ', the FAIL waits for Claude\'s fix pass'))
+                if LAST_FIX:
+                    pend = self.last_fix(key, pend, now_fail, rnd, firm)
+                    continue
                 self.end_fix(key, now_fail)
                 return 'ok'
             self.log('%s %s: re-read after fix round %d failed (%d FIRM, %d before); next round' % (
@@ -1217,6 +1240,39 @@ class Lane:
             if self.combined_on(course, sec) and self.reader:
                 pend['reader'] = self.reader
             self.save_fix(key, pend)
+
+    def last_fix(self, key, pend, reports, rnd, firm):
+        """The fix on the loop's last FAIL, which no Codex read follows; saved, so a restart resumes it."""
+        new = {'reports': reports, 'fixed': False, 'round': rnd + 1, 'firm': firm, 'last': True}
+        past = pend.get('past', []) + pend['reports'] if FIX_PATIENCE > 1 else []
+        if past:
+            new['past'] = past
+        self.save_fix(key, new)
+        return new
+
+    def queue_state(self, course, sec, st):
+        """The section's state in words for read-queue.txt; one the last fix left says so, not 'no read yet'."""
+        sn, days = section_nodes(course, sec)
+        unread = [n for n in [sn] + [x for _, x, w in days if w] if n and node_state(n) in ('none', 'fail')]
+        if st in ('none', 'fail') and unread and all(self.last_fixed(course, sec, n) for n in unread):
+            return 'last fix made, awaiting Claude final'
+        return SEC_STATE[st]
+
+    def note_last_fix(self, course, sec):
+        """last-fix.json: the text of each node Claude has not passed, as the last fix left it."""
+        import stamp
+        reset_reads()
+        sn, days = section_nodes(course, sec)
+        rec = self._json('last-fix.json')
+        rec['%s|%s' % (course, sec)] = {n: {f: stamp.file_hash(f) for f in stamp.files_of(n)} for n in
+                                        [sn] + [x for _, x, w in days if w] if n and node_state(n) != 'green'}
+        self._json('last-fix.json', rec)
+
+    def last_fixed(self, course, sec, node):
+        """True while the node stands as the last fix left it: Claude reads it next, not Codex."""
+        import stamp
+        was = self._json('last-fix.json').get('%s|%s' % (course, sec), {}).get(node)
+        return bool(was) and was == {f: stamp.file_hash(f) for f in stamp.files_of(node)}
 
     def still_failed(self, course, sec):
         """True while a node of the section still shows a failed read, read fresh from disk: a lane that slept through
@@ -3086,9 +3142,10 @@ def self_test():
     import chain
     g = globals()
     names = ('ROOT', 'LANES_DIR', 'LANE_READS', 'DAY_REWRITE', 'AHEAD', 'POLL', 'SOFT_FLOOR', 'codex_left',
-             'FIX_ROUNDS', 'FIX_PATIENCE', 'READS_ONLY', 'AHEAD_GREEN_PARENT', 'AHEAD_DAYS', 'claimed')
+             'FIX_ROUNDS', 'FIX_PATIENCE', 'LAST_FIX', 'READS_ONLY', 'AHEAD_GREEN_PARENT', 'AHEAD_DAYS', 'claimed')
     keep, skeep = {k: g[k] for k in names}, (stamp.ROOT, stamp.STAMPS)
     lanes_keep = dict(LANES)
+    g['LAST_FIX'] = False                     # on in its own case (19); the cases before it test the loop alone
     with tempfile.TemporaryDirectory() as t:
         T = Path(t)
         try:
@@ -3608,6 +3665,28 @@ def _self_test_loop(R, stamp, old_dir):
         assert all('EARLIER ROUNDS' not in x[2] for x in reads())                              # the re-read stays cold
         reset_reads()
         assert node_state('day:%s:6' % c) == want and lane._json('read-fixes.json') == {}
+
+    # 19. the last fix: the last FAIL's findings get one more fix and no re-read, also after a stop; text it left is not
+    #     read again, text changed later is
+    g['LAST_FIX'], g['FIX_ROUNDS'], g['FIX_PATIENCE'] = True, 1, 1
+    events.clear()
+    reset_reads()
+    _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6, last fix\n')
+    script[:] = [rep_('FAIL', line, 2), rep_('FAIL', line, 1)]
+    fixes['rd1.3f'], fixes['rd1.3f2'] = edit(3, 6, 'r'), 'stop'
+    assert lane.read_section(c, '1.3') is None and lane._json('read-fixes.json')['%s|1.3' % c]['last'] is True
+    fixes['rd1.3f2'] = edit(3, 6, 's')
+    assert lane.read_section(c, '1.3') == 'ok' and not script and len(reads()) == 2, events
+    texts = [e[3] for e in events if e[0] == 'job']
+    assert jobs() == ['rd1.3f', 'rd1.3f2', 'rd1.3f2'] and 'THE LAST FIX' not in texts[0] and 'THE LAST FIX' in texts[2]
+    assert lane._json('read-fixes.json') == {}
+    assert lane.queue_state(c, '1.3', section_state(c, '1.3')[0]) == 'last fix made, awaiting Claude final'
+    n = len(events)
+    assert lane.read_section(c, '1.3') == 'ok' and lane.read_section(c, '1.3', refix=True) == 'ok' and len(events) == n
+    _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6, changed after the last fix\n')
+    reset_reads()
+    script[:] = [rep_('PASS', line)]
+    assert lane.read_section(c, '1.3') == 'ok' and not script and len(reads()) == 3
 
 
 def _self_test_merge(G, stamp):
