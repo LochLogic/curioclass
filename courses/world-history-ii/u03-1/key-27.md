@@ -7,7 +7,9 @@ credit: ours
 ---
 # Teacher overlay | Day 27
 
-Keep private. Match the dates to the student panels. Follow the heavy outlines from left to right.
+Keep private. Match dates and follow heavy outlines left to right.
+
+**After P27-b.** Kordas and colleagues (2022, section 9.3, following figure 9.20) report that Mahdist forces controlled Sudan in 1892, blocking Rhodes’s planned railway there. The giant spans Africa, but Britain lacked control along that route.
 
 **Italy.** Cavour secured French help in the war that brought Lombardy to Piedmont in 1859. Garibaldi’s volunteers took the Two Sicilies in 1860. Trace both into the kingdom in 1861.
 
