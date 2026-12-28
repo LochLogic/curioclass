@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 11.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep covered until called. Read aloud. Kai wears this group sign at the school art show. Kai came with this group. People are looking quietly at pictures. Give Kai's hello from that group.
+teacher_note: Keep covered until called. Read aloud. Kai wears this group sign at the school art show. Kai came with this group. People are looking quietly at pictures. Give Kai a hello that tells who came together.
 ---
 # Story X107
 

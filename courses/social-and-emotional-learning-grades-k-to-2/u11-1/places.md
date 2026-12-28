@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 11.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Teo draws alone, then sits with the class for a story. A ball is in use. Jo visits library readers, then rides the bus. Show the seat. On 106 the drum club plays, pauses and the team rests in the lounge. Save the last row for 107. The class visits a busy lunch table. The reading club visits the office during a call.
+teacher_note: Teo draws alone, then sits with the class for a story. A ball is in use. Jo visits library readers, then rides the bus. Show the seat. On 106 the drum club plays, pauses and the team rests in the lounge. Save the last row for 107. The class visits a busy lunch table. The reading club visits the office during a call. On 105 Jo's blue team joins a puppet show already in progress. For solo visits on 107 the clerk invites the class over after the call. The reading club arrives at lunch during an announcement.
 ---
 # Visits with Jo
 
