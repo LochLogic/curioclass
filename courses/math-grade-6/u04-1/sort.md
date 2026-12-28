@@ -27,6 +27,8 @@ Draw your reasons below.
 
 {tall}
 
+{tall}
+
 If the dividend becomes zero on every card, what changes?
 
 ________________________________________________

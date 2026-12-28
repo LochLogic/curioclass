@@ -150,9 +150,9 @@ Exit slip 76,76,76 77 78 79,private folder,student,One half slip for the portion
 Exit slip 79,79,79 80,private folder,student,Half slip. Return privately.,no
 Sorting cards and retrieval boxes,60,60,private folder,student,Keep unmarked.,no
 Matching strips,63,63 64,private folder,student,Save both eighths strips.,no
-Endpoint line,65,65,private folder,student,Remove before exit.,no
-Serving sketch,66,66,private folder,student,Mark the gap.,no
-Panel tape,67,67,private folder,student,Label endpoints.,no
+Endpoint line,65,65,teacher file,room,Display for notebook copies. Remove before exit.,no
+Serving sketch,66,66,teacher file,room,Display for notebook copies. Mark the gap.,no
+Panel tape,67,67,teacher file,room,Display for notebook copies. Label endpoints.,no
 Division check,71,71 72 73 74,private folder,student,Written comments before revision.,yes 73
 Tile grids,73,73,private folder,student,One sheet.,no
 Net and layers,74,74 75,private folder,student,Keep the retrieval panel unmarked.,no
