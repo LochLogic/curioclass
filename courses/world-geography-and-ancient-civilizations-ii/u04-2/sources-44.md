@@ -7,7 +7,15 @@ credit: Curio Class
 ---
 # Actions at a port
 
-**Made-up reports** Underline the action in each. Give each pair two different labels.
+**Historical reports** Underline each action and label the contact.
+
+Qin forces seized six rival states. Later, Han China exchanged silk for horses.
+
+*Qin Dynasty and Horses and Camels. Paraphrases.*
+
+Labels ______ / ______
+
+**Made-up reports** Underline and label each action.
 
 I • A distant ruler sends a governor to establish a harbor community. Visiting merchants learn local speech to bargain.
 
@@ -19,10 +27,12 @@ Labels ______ / ______
 
 Alternative reading ______ Supporting detail ______
 
-**Historical comparison** Use the envoy sheet and port account. Distinguish taking control by force from receiving goods.
+**Historical comparison** Use the envoy sheet and port account. Underline each action and circle the linked places.
 
-Central Asia • Link west ______ What changed hands ______
+Silk • Action and places __________________ What this shows __________________
 
-Indian coast • Destination ______ Evidence ______
+Iron • Action and places __________________ What this shows __________________
 
-What more would establish a border? ______
+Box the limit of each claim and the evidence needed to show who governed or where rule ended.
+
+Evidence ________________________________________________________________

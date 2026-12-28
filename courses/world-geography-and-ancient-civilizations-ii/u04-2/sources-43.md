@@ -17,11 +17,11 @@ Mountain ridge  ∧ gap ∧
            • Khotan · · · • Miran
 ```
 
-Dots on the southern rim show oasis stops. The gap illustrates a pass. Positions are approximate. Trace west from Dunhuang. The route history describes towns along the desert rim. Caravans needed food for animals as well as water.
+Dots on the southern rim show oasis stops. The gap illustrates a pass. Positions are approximate. Trace the first stage west from Dunhuang and a crossing through the ridge. The route history describes towns along the desert rim. Caravans needed food for animals as well as water.
 
 *Trade Routes, Horses and Camels and Life on the Road. Original schematic and paraphrase.*
 
-Place ______ Resource ______ Effect of a steep climb ______
+Place ______ Resource ______ Pass access ______ Effect of a steep climb ______
 
 **Port account • first century CE**
 
@@ -37,6 +37,6 @@ Mediterranean Europe ··· Western Asia (Persian Gulf) ← Indian coast
 
 Dots show onward stages. Seasonal winds can change the departure window.
 
-*Periplus and Rome’s Eastern Trade. Original reconstruction.*
+*Periplus 6, 35 and 36 and Rome’s Eastern Trade. Original reconstruction.*
 
 What the map adds ______ Possible delay ______ Unknown cost ______
