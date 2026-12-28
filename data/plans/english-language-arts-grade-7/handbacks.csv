@@ -88,7 +88,7 @@ from_day,to_day,what,where,minutes,error,note
 55,56,s02-A27 s02-A28 s02-A29 s02-A30 s02-A31,Groups,0,,One combined private folder return with E52 and the other checks. Select one priority.
 45,46,s02-X45,warm-up,5,N,"If more than a third miss one move, move Share to the opening. Use the private cue before five minutes of organization retrieval. N T U V"
 45,46,Small group from day 45,own,5,V,Coach one remaining priority group. Other writers needing repair apply their own written cues independently and mark the changes. All repairing writers skip the model annotation. Secure writers annotate. N T U V
-46,47,s02-X46,warm-up,5,H,One priority with the private cue. H
+46,47,s02-X46,warm-up,5,H,"Return the private cue. Only if more than a third miss H, use the whole opening to match the new preview to headings. Otherwise use the evidence slot. H"
 47,48,s02-X47,own,5,I,"Return at opening. Use the first five drafting minutes for one priority. If more than a third miss a move, transfer those minutes to the opening for that move. Reserve the next five drafting minutes for a separate need. I H"
 48,49,s02-X48,warm-up,2,J,One priority with the private cue. J K
 48,49,Small group from day 48,own,5,K,Separate need only. Others work independently. J K
@@ -104,3 +104,4 @@ from_day,to_day,what,where,minutes,error,note
 56,57,s02-X56,Check,0,,Private folder pickup after the check. No class repair.
 32,33,s02-P32-3,own,5,Z,"When the other two routes are occupied, use five separate annotation minutes for a written repair of whichever need remains, including a reader's second. Z goes first at opening when more than ten rely on authority."
 47,48,Small group from day 47,own,5,H,Use the next five drafting minutes only for a different need. Locate and explain evidence or match preview to heading order. Others draft. I H
+46,47,Small group from day 46,own,5,H,"Only if a third or fewer miss H, coach them during the first five evidence minutes instead of the opening. Match preview to headings while placing evidence. Others tag evidence independently. H"
