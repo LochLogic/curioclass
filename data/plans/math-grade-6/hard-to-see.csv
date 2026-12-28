@@ -78,3 +78,5 @@ day,idea,kind,note
 77,Empty strips along different edges cannot be collected into a new straight row.,hidden,A gap can extend across the carton yet be too narrow for another row.
 78,Two prisms can share a base without sharing a height.,hidden,One base can support two stacks of different heights.
 79,The base must be measured in square units before the height can be checked in layers.,hidden,The area of the base counts two directions. A layer adds a measure in the third direction.
+80,A reciprocal rate describes the same motion with a different unit on top.,picture is enough,Labels on a pair of aligned scales show what each quotient measures.
+81,The given count can occupy only part of the unknown whole.,hidden,The unlabeled end of a strip stands for full capacity even when the count stops earlier.
