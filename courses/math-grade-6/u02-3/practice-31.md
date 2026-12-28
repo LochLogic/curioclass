@@ -5,7 +5,7 @@ unit: 2.3
 version: draft
 credit: ours
 ---
-# Rows can skip batches
+# Loops, knots, ties and tags
 
 Invented for practice. Name ____________________
 
@@ -25,10 +25,15 @@ Use seven ties for thirteen tags. Complete the rows. Show how to undo the last m
 | 2 | ____ | ____ |
 | 5 | ____ | ____ |
 
-
-
 __________________________________________
 
-Use the back for more space.
+[[s02-P31-6]]
 
-__________________________________________
+| Batches | Rings | Hooks |
+|---|---|---|
+| 1 | 6 | 7 |
+| 2 | ____ | ____ |
+| 5 | ____ | ____ |
+| 10 | ____ | ____ |
+
+{small}

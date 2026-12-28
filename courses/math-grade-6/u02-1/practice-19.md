@@ -27,12 +27,15 @@ Use the top two strips for one cup. The bottom strip uses a different scale for 
 
 Arrange ten squares and fifteen circles in rows. Write squares to circles. Explain one label.
 
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="176" viewBox="0 0 280 176" style="max-width:100%;height:auto" role="img" aria-label="Work diagram"><path d="M36 10v138 M59 10v138 M82 10v138 M105 10v138 M128 10v138 M151 10v138 M174 10v138 M197 10v138 M220 10v138 M243 10v138 M266 10v138 M36 10h230 M36 33h230 M36 56h230 M36 79h230 M36 102h230 M36 125h230 M36 148h230" stroke="#a2b3bf" stroke-width="1.4" fill="none"/></svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="128" viewBox="0 0 280 128" style="max-width:100%;height:auto" role="img" aria-label="Work diagram"><path d="M36 10v115 M59 10v115 M82 10v115 M105 10v115 M128 10v115 M151 10v115 M174 10v115 M197 10v115 M220 10v115 M243 10v115 M266 10v115 M36 10h230 M36 33h230 M36 56h230 M36 79h230 M36 102h230 M36 125h230" stroke="#a2b3bf" stroke-width="1.4" fill="none"/></svg>
 
 
 __________________________________________
 
-Use the back for more space.
+[[s02-P19-7]]
+
+__________________________________________
+
+[[s02-P19-8]]
 
 __________________________________________

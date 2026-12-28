@@ -7,6 +7,8 @@ credit: ours
 ---
 # Exit ticket 30
 
+Name ____________________
+
 [[s02-X30]]
 
 

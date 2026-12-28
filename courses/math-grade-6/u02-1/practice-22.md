@@ -26,9 +26,10 @@ X X X X O O O O O O O O O O O O O O O O
 <svg xmlns="http://www.w3.org/2000/svg" width="490" height="126" viewBox="0 0 490 126" style="max-width:100%;height:auto" role="img" aria-label="Work diagram"><path d="M36 10v88 M58 10v88 M80 10v88 M102 10v88 M124 10v88 M146 10v88 M168 10v88 M190 10v88 M212 10v88 M234 10v88 M256 10v88 M278 10v88 M300 10v88 M322 10v88 M344 10v88 M366 10v88 M388 10v88 M410 10v88 M432 10v88 M454 10v88 M476 10v88 M36 10h440 M36 32h440 M36 54h440 M36 76h440 M36 98h440" stroke="#a2b3bf" stroke-width="1.4" fill="none"/></svg>
 
 
+[[s02-P22-6]]
 
 __________________________________________
 
-Use the back for more space.
+[[s02-P22-5]] Draw on scrap.
 
 __________________________________________
