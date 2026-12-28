@@ -36,6 +36,10 @@ Use the back if needed. Label possibilities from the invented map.
 | _________________________________ | _________________ |
 | _________________________________ | _________________ |
 
+## Writer check | One minute
+
+Check your dated group judgment, source links, reply, four effects and regional reasoning. Star a gap or the support you most need to strengthen.
+
 ## Written feedback | Six minutes
 
 Mark each detail beside the writer’s evidence. Write one question about a gap.

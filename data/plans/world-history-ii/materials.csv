@@ -45,14 +45,14 @@ half slips,1,1 2 3 4 5 6 7 8 9 10 11 12 13 15,private folder,student,Print each 
 assessment booklet,14,14 15,private folder,student,Fresh day 14 questions only. Return privately.,no
 "numbered folder, notebook, graph paper and pencil",16,16 17 18 19 20 21 22 23 24 25 26,private folder,student,Keep work by student number. Close all notes for the check.,no
 half slips,16,16 17 18 19 20 21 22 23 24 26,private folder,student,Issue one per exit. Return privately next opening.,no
-sources-16.md,16,16 17 18 19 20 22 23 24,private folder,student,Save individually. Use marked extracts only on day 24.,no
-sources-17.md,17,17 18 19,private folder,student,Save individually. Use marked extracts only on day 24.,no
-sources-18.md,18,18 19,private folder,student,Save individually. Use marked extracts only on day 24.,no
-sources-19.md,19,19 20 24,private folder,student,Save individually. Use marked extracts only on day 24.,no
-sources-20.md,20,20 21 23 24,private folder,student,Save individually. Use marked extracts only on day 24.,no
-sources-21.md,21,21 22 24,private folder,student,Save individually. Use marked extracts only on day 24.,no
-sources-22.md,22,22 23 24,private folder,student,Save individually. Use marked extracts only on day 24.,no
-sources-23.md,23,23 24,private folder,student,Save individually. Use marked extracts only on day 24.,no
+sources-16.md,16,16 17 18 19 20 22 23 24 26,private folder,student,"Save individually. Use marked extracts only on day 24. Day 26 repair only, enclosure or Rochester. Close before fresh work.",no
+sources-17.md,17,17 18 19 26,private folder,student,"Save individually. Day 26 repair only, investment, road and buyers. Close before fresh work.",no
+sources-18.md,18,18 19 26,private folder,student,"Save individually. Day 26 repair only, US and Japanese industrial paths. Close before fresh work.",no
+sources-19.md,19,19 20 23 24 26,private folder,student,"Save individually. Use marked extracts only on day 24. Include historical trend, index notes and labeled invented graphs for illustration only. Day 26 repair only, wages, prices or occupations. Close before fresh work.",no
+sources-20.md,20,20 21 23 24 26,private folder,student,"Save individually. Use marked extracts only on day 24. Day 26 repair only, witness, conditions or October entry. Close before fresh work.",no
+sources-21.md,21,21 22 23 24 26,private folder,student,"Save individually. Use marked extracts only on day 24. Day 26 repair only, three-region route and decisions. Close before fresh work.",no
+sources-22.md,22,22 23 24 26,private folder,student,"Save individually. Use marked extracts only on day 24. Day 26 repair only, rights chronology or control. Close before fresh work.",no
+sources-23.md,23,23 24 26,private folder,student,"Save individually. Use marked extracts only on day 24. Day 26 repair only, reform, union status or voting. Close before fresh work.",no
 E16 evidence,16,16,private folder,student,Release exit-16.md only at exit.,no
 E17 evidence,17,17,private folder,student,Release exit-17.md only at exit.,no
 E18 evidence,18,18,private folder,student,Release exit-18.md only at exit.,no
@@ -63,11 +63,11 @@ E22 evidence,22,22,private folder,student,Release exit-22.md only at exit.,no
 E23 evidence,23,23,private folder,student,Release exit-23.md only at exit.,no
 E24 evidence,24,24,private folder,student,Release exit-24.md only at exit.,no
 E26 evidence,26,26,private folder,student,Release exit-26.md only at exit.,no
-revised argument,24,24 25 26,private folder,student,argument.md with feedback and regional margin. Return after revision.,yes 25
+revised argument,24,24 25 26,private folder,student,"argument.md with writer check, written feedback and regional margin. Return after revision.",yes 25
 check booklet and packet,25,25 26,private folder,student,Fresh student questions and packet.md. Return privately.,no
 factual key,25,25,teacher file,room,Teacher only after all papers close.,no
-repair contrasts,26,26,teacher file,room,Read from one room copy. Each writer keeps the assigned comparison in the notebook.,no
-parallel sheet,26,26,private folder,student,One fresh pair per student.,no
+repair contrasts,26,26,private folder,student,On the front of the response sheet. Find the assigned line by the private letter on the returned work. Read during modeling.,no
+parallel sheet,26,26,private folder,student,One fresh pair per student on the back of the response sheet. Turn over only after repair.,no
 packet reading,25,25,teacher file,room,reading.md for the teacher. Accessible transcript on request.,no
 section 1 opener,16,16 17 18,teacher file,room,Keep with planning pages.,no
 section 2 opener,19,19 20 21,teacher file,room,Keep with planning pages.,no
