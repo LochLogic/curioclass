@@ -18,11 +18,11 @@ On day 56 remove old work, definitions and displays. Give five minutes to read, 
 
 ## The errors, in plain words
 
-Use the first missed step to assign budgets, destinations, matter or solar capture. Model a shared miss for more than a third. Others work from the cards. Secure students defend a choice. Check one new link per person over ten minutes and one repair per person over five.
+Use the first missed step to assign budgets, destinations, matter or solar capture. Model a shared miss for more than a third. Others work from the cards. Secure students defend a choice. After three minutes of writing, look once at each person's repair and new link over seven minutes.
 
 ## Supplies for the section
 
-Give one wetland side per person with loose paper. Place the two prompts once on that side with their records. Say “invented for practice.” Hand copy the component grid after collection. Use the repair board only after return.
+Give one wetland side per person with loose paper. Place the two prompts once on that side with their records. Say “invented for practice.” Students copy a score strip for your marks. Keep one component grid beside you. Use the repair board only after return.
 
 ## A room with nothing
 

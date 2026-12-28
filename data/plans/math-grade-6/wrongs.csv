@@ -159,3 +159,615 @@ s02-S2b,"Plots (3,5) for the row (5,3).",,,E,Coordinates reversed.
 s02-S3,Tie because both differences are 2.,5-3,2,J,Matches differences.
 s02-S4a,3/5 of 56 gives 168/5 stars.,F(3*56;5),168/5,F,Uses the second part as the whole.
 s02-S4b,Uses the circle count alone as the target total.,,,F,Uses the second part as the whole.
+s02-P19-1,Only the triangles doubled.,,,C,Overlooks the second group.
+s02-P19-2,39 square units.,,,x,Halves the full product.
+s02-P19-3,Less of the first and just as much of the second.,,,C,Holds one amount fixed.
+s02-P19-4,Keeping just one amount fixed always works.,,,C,Ignores the paired amounts.
+s02-K19-1,3/4 cup.,,,x,Keeps the full amount.
+s02-K19-2,Three parts hold five cups with one part worth one cup.,,,G,Changes the value of equal lengths.
+s02-K19-3,Six circles.,,,A,Starts with the second name.
+s02-T19-1,12:8,,,A,Reverses the requested order.
+s02-T19-2,Points to the triangles.,,,A,Follows the old order.
+s02-P19-5,15:10 squares to circles.,,,A,Puts circles first.
+s02-P19-6,A longer row always means more squares altogether.,,,x,Counts one row only.
+s02-P19-7,22:8 leaves to acorns.,,,A,Puts the second name first.
+s02-P19-8,The 5 counts stars.,,,A,Reads the second count with the first name.
+s02-P20-1,Circles.,,,A,Reverses the order.
+s02-P20-2,112 square units.,,,x,Uses both halves.
+s02-K20-1,Three blocks for striped and ten for plain.,,,G,Uses different counts for equal blocks.
+s02-T20-1,The first block holds four and the second holds six.,,,G,Breaks the common scale.
+s02-P20-3,Eight striped and seven plain marks.,,,G,Gives an equal block a different value.
+s02-P20-4,Changing rows creates more pairs.,,,x,Confuses arrangement with count.
+s02-P20-5,Twelve round blocks and nine square blocks marked three.,,,G,Uses one block per bead but labels it three.
+s02-P20-6,20:2,,,G,Counts four in the red blocks and one in the blue.
+s02-P21-1,Six buttons.,,,G,Gives different values to equal lengths.
+s02-P21-2,34 square units.,,,x,Halves a complete rectangle.
+s02-K21-1,Just the second lime strip.,,,C,Leaves out the water.
+s02-T21-1,Zero more water.,,,C,Copies only lime.
+s02-T21-2,Thirteen measures.,,,C,Keeps the original water amount.
+s02-P21-3,Eight lemon and nine water.,,,C,Counts water only once.
+s02-P21-4,One stack has all the water.,,,C,Separates ingredients instead of keeping batches together.
+s02-P21-5,Seven measures of water.,,,C,Keeps the water from one batch.
+s02-P21-6,The card is right because there is more grape juice.,,,C,Accepts one unchanged amount.
+s02-P22-1,Thirteen stays thirteen.,,,C,Holds water fixed.
+s02-P22-2,9 square units.,18*F(1;2),9,x,Omits the triangle half.
+s02-K22-1,Six purple and ten white.,,,C,Repeats just purple.
+s02-T22-1,No gap because each original amount grew by three.,,,B,Assumes equal addition preserves a mixture.
+s02-P22-3,Two copies have four black and seven white.,,,C,Doubles only black.
+s02-P22-4,Compare the darkness of the strips.,,,x,Does not use the counts.
+s02-P22-5,None because both counts grew by three.,,,B,Assumes equal addition keeps the mixture.
+s02-P22-6,Add two black marks.,,,B,Evens the gap by adding to the other color.
+s02-P23-1,None because the black counts agree.,,,x,Checks only the matched color.
+s02-P23-2,6 square units.,,,x,Halves a parallelogram.
+s02-K23-1,6:5,,,C,Scales just the first count.
+s02-K23-2,Nothing is missing because both grew by six.,,,B,Preserves a difference instead of a ratio.
+s02-T23-1,7:22,,,C,Halves just one count.
+s02-P23-3,12:39,,,C,Leaves out the fourth group of thirteen.
+s02-P23-4,It works because the gap stays the same.,,,B,Confuses a fixed difference with a common factor.
+s02-P23-5,It never works even for equal counts.,,,x,Overgeneralizes the unequal case.
+s02-P23-6,5:10 and 6:11.,,,B,Adds the same number to both counts.
+s02-P24-1,96 pins.,,,x,Treats one ten as one tray.
+s02-P24-2,22 square units.,,,x,Adds lengths.
+s02-K24-1,Ten trays and 24 pins.,,,C,Leaves the pin count unchanged.
+s02-T24-1,Two trays at 36 pins between 24 and 72.,,,D,Splits the numerical interval unevenly.
+s02-P24-3,"Equally spaced knots read 0, 13, 27, 39.",,,D,Gives unequal increases equal distances.
+s02-P24-4,Equal gaps must mean equal numbers on both lines.,,,x,Ignores separate scales.
+s02-P24-5,Both give equivalent ratios because both counts increase by four.,,,B,Uses addition in place of repeated groups.
+s02-P24-6,72 is wrong because 50 and 18 make 68.,,,D,Continues from the uneven label.
+s02-P25-1,Five.,,,D,Creates jumps of three and one.
+s02-P25-2,48 units.,,,x,Finds perimeter.
+s02-K25-1,Twelve loops and seven knots.,,,C,Doubles just the loops.
+s02-T25-1,"Knots 0, 7, 14, 20, 28 at equal distances.",,,D,Changes the last two steps.
+s02-P25-3,Sixteen trays with eleven stamps at the fourth step.,,,C,Scales only trays.
+s02-P25-4,Halve all the labels.,,,x,Changes values with the drawing size.
+s02-P25-5,The fifth pair is 15 boxes and 7 beads.,,,C,Scales only the boxes.
+s02-P26-1,Twelve loops and seven knots.,,,C,Keeps the knots fixed.
+s02-P26-2,27 square units.,,,x,Uses the full product.
+s02-K26-1,Bring the dollars to one for dollars per tag.,,,H,Finds tags per dollar instead.
+s02-T26-1,One third of a dollar per stamp.,,,H,Reverses the division.
+s02-P26-3,2 1/2 labels per dollar.,,,H,Attaches the reciprocal unit to the number.
+s02-P26-4,Two splits always make tenths.,,,x,Ignores the sizes of the splits.
+s02-P26-5,2/13 inch per ribbon.,,,H,Reverses the division.
+s02-P27-1,Circles one dollar.,,,H,Reverses the rate.
+s02-P27-2,20 square units.,,,x,Adds the sides.
+s02-K27-1,One fifth of a meter.,,,H,Divides seconds by meters.
+s02-T27-1,It should still be twenty meters.,,,C,Changes time only.
+s02-P27-3,One fourth of a meter per second.,,,H,Uses seconds per meter.
+s02-P27-4,Any spacing works if the last pair is right.,,,D,Ignores the scale between the endpoints.
+s02-P27-5,45 should be 55 because the last gap must match 20.,,,D,Trusts the uneven jump.
+s02-P28-1,26:4,,,C,Only the first count doubles.
+s02-P28-2,44 units.,,,x,Finds perimeter instead of area.
+s02-P29-1,Tags per dollar.,,,H,Reverses the requested unit.
+s02-P29-2,90 square units.,,,x,Keeps both copies.
+s02-P29-3,Five loops to twelve knots reads 12:5.,,,A,Starts with the knots.
+s02-P29-4,Both match because four was added twice.,,,B,Confuses a common addend with a common factor.
+s02-P29-5,Twelve loops with thirteen knots.,,,C,Leaves two sets of knots out.
+s02-P29-6,"Equal spaces show 0, 14, 30, 42 pins.",,,D,Uses unequal increases.
+s02-P29-7,Four loops with nine knots.,,,C,Keeps the second amount fixed.
+s02-P29-8,"Equal tray jumps give 12, 14 and 16 pins.",,,D,Keeps the total but loses equal steps.
+s02-P29-9,Half a dollar per tag.,,,H,Reverses the division.
+s02-P29-10,"Yes, because both counts went up.",,,B,Trusts an increase instead of scaling.
+s02-P29-11,30:35 matches because both counts grew by 27.,,,B,Adds equally instead of scaling.
+s02-P29-12,Equal spaces show unequal increases on one line.,,,D,Labels equal spaces with unequal steps.
+s02-P30-1,Writes 7.,,,D,Unequal jumps occupy equal spaces.
+s02-P30-2,13 and 19 square units.,7+6|7+12,13|19,x,Adds instead of multiplying.
+s02-K30-1,They tie since the differences are both 3.,9-6,3,J,Uses a common difference.
+s02-P30-3,The first goes 11 meters in six seconds.,,,C,Leaves distance unchanged.
+s02-P30-4,It costs 22 dollars.,7+15,22,B,Adds 15 to both amounts.
+s02-P30-5,The height also doubles.,,,x,Changes both dimensions.
+s02-P30-6,The second has more because 25 is greater than 9.,25-9,16,C,Compares clear counts at different dotted amounts.
+s02-P30-7,No. Cart Q is faster because it rolls 26 more meters.,39-13,26,C,Compares distances at different times.
+s02-P31-1,20 dollars.,,,A,Swaps the quantity names.
+s02-P31-2,60 square units.,20*3,60,x,Omits division by four.
+s02-K31-1,Three batches have 12 loops and 11 knots.,4*3,12,C,Scales only loops.
+s02-P31-3,Only the loop arrow shows ×6.,,,C,Changes just one quantity.
+s02-P31-4,"Returns to (7,65).",35//5,7,C,Divides only the ties.
+s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
+s02-P31-6,Ten batches have 60 rings and 7 hooks.,6*10,60,C,Scales only rings.
+s02-P32-1,Only the tags show ÷9.,,,C,Leaves ties unchanged.
+s02-P32-2,46 units.,2*(18+5),46,x,Finds the perimeter.
+s02-K32-1,6 bins with 100 spools.,24//4,6,C,Divides just the bins.
+s02-P32-3,Divide bins by 3 and keep 75 spools.,,,C,Changes only bins.
+s02-P32-4,"No, the last count should be 36.",44-8,36,B,Subtracts eight from each count.
+s02-P32-5,Six trays hold 26 pins.,2*13,26,C,Leaves the starting count unchanged.
+s02-P32-6,Yes. Double both counts to get 24 bins and 150 spools.,75*2,150,C,Doubles only the spools correctly.
+s02-P32-7,Six ropes hold 41 beads.,45-4,41,B,Subtracts four from each count.
+s02-P32-8,It is right because both counts were divided.,,,C,Accepts two different divisors.
+s02-P33-1,"Starts with (5,2).",,,E,Reverses pattern order.
+s02-P33-2,104 square units.,13*8,104,x,Uses the full parallelogram.
+s02-K33-1,"Marks (10,4).",,,E,Reverses the two distances.
+s02-K33-2,The second wins because its difference is 8 instead of 7.,11-3|9-2,8|7,J,Compares differences without matching one quantity.
+s02-P33-3,Uses fourteen across and six up.,,,E,Reverses coordinates.
+s02-P33-4,Spaces all three points one batch apart.,,,D,Uses equal single steps for skipped rows.
+s02-P33-5,Uses 9 over 4.,,,C,Changes just one count.
+s02-P33-6,Yes. Both counts went up by 3 from 9 and 12.,9+3|12+3,12|15,B,Adds equally to both counts.
+s02-P34-1,"Writes (6,11).",,,E,Starts vertically.
+s02-P34-2,170 square units.,17*10,170,x,Uses the leaning side.
+s02-K34-1,There must be 35 pins.,5*7,35,I,Treats a guess as known.
+s02-P34-3,Eight bins use 11 labels.,,,C,Leaves the label count unchanged.
+s02-P34-4,Eight bins still take 10 labels.,,,C,Scales only bins.
+s02-P34-5,Only the bin count needs an arrow.,,,C,Omits the second scaling step.
+s02-P35-1,"Writes (13,7).",,,E,Starts with the vertical distance.
+s02-P35-2,136 square units.,17*8,136,x,Uses both copies.
+s02-K35-1,One block holds 10 pins.,30//3,10,F,Shares thirty among plain blocks alone.
+s02-P35-3,Two blocks of 6 and one of 9 give 21.,6+6+9,21,G,Assigns unequal counts to equal lengths.
+s02-P35-4,14 marks and 11 dots.,7*2,14,C,Doubles the marks only.
+s02-P35-5,The striped share is 3/8.,,,F,Counts the plain blocks as the whole.
+s02-P35-6,Stretch just the striped blocks.,,,G,Changes the values of equal parts.
+s02-P36-1,Some hold 4 and some hold 5.,,,G,Changes the value of an equal block.
+s02-P36-2,23 square units.,19+4,23,x,Adds the sides.
+s02-K36-1,14 striped and 7 plain make 21 ties.,14+7,21,C,Keeps the plain count fixed.
+s02-P36-3,4 striped and 7 plain make 11.,4+7,11,C,Leaves the plain count fixed.
+s02-P36-4,They tie because both differences are 7.,11-4,7,J,Compares differences instead of matching the blue amounts.
+s02-P36-5,"Plots (4,11) for the first row.",,,E,Reverses the distances.
+s02-P36-6,Seven plain blocks make the whole.,,,F,Omits the striped blocks.
+s02-P37-1,22:8.,11*2,22,C,Doubles the first count only.
+s02-P37-2,32 square units.,16*2,32,x,Multiplies by two instead of one half.
+s02-P38-1,13:16.,26//2,13,C,Halves the first quantity only.
+s02-P38-2,44 units.,2*(17+5),44,x,Calculates perimeter.
+s02-P39-1,Brackets only the plain blocks.,,,F,Counts one category as the whole.
+s02-P39-2,162 square units.,18*9,162,x,Uses the sloping side.
+s02-P39-3,14:2.,,,A,Reverses the names.
+s02-P39-4,The mixtures match because each difference is 3.,13-10,3,J,Uses equal differences.
+s02-P39-5,"Uses (11,6).",,,E,Swaps directions.
+s02-P39-6,The whole is 21.,3*7,21,F,Counts only the remaining three blocks.
+s02-P39-7,There are definitely 40 pins.,5*8,40,I,Reports an assumption as measured.
+s02-P39-8,Five striped with four plain gives 9 ties.,5+4,9,C,Holds plain fixed.
+s03-X40,5/34 liter per minute.,F(5;34),5/34,A,Gives the reciprocal number with the original rate's units.
+s03-X41,100 cm gives 3000 feet.,100*30,3000,C,Uses the conversion factor in reverse.
+s03-X42,16 long steps for eight short ones.,8*2,16,C,Uses the conversion factor in reverse.
+s03-X43,980 cm gives 98000 m.,980*100,98000,C,Uses the conversion factor in reverse.
+s03-X44,The first offer wins because $6 is less than $7.,,,K,Chooses a smaller package price without comparing equal amounts.
+s03-X45,9/14 cards per minute.,F(9;14),9/14,A,Gives the reciprocal number with the original rate's units.
+s03-X46,Both work because adding four to both numbers keeps the pace.,,,B,Adds equally to both quantities to preserve a ratio.
+s03-X47,The distance is 70 km/h.,28*5//2,70,D,Keeps a rate's time divisor after multiplying by time.
+s03-X47,The speed is 28 km.,84//3,28,E,Drops time from the unit when dividing distance by time.
+s03-X48,Second because $14 is less than $18.,,,K,Chooses a smaller package price without comparing equal amounts.
+s03-X50,Impossible because percentages stop at 100%.,,,J,Rejects every percentage above 100.
+s03-X50,125 counters because it says 125%.,125,125,F,Treats the percentage number as the measured quantity.
+s03-X51,B totals 22.05.,63*35/100,22.05,G,Uses the given part as 100 percent when finding the whole.
+s03-X52,The whole is 2.8 counters.,14*20/100,2.8,G,Uses the given part as 100 percent when finding the whole.
+s03-X53,75% gives 75.,75,75,F,Treats the percentage number as the measured quantity.
+s03-X54,B totals 38.4.,96*40/100,38.4,G,Uses the given part as 100 percent when finding the whole.
+s03-X55,28% gives 28.,28,28,F,Treats the percentage number as the measured quantity.
+s03-X56,A is 166 2/3%.,F(6500;39),500/3,H,Reverses part and whole when finding the percentage.
+s03-X56,B totals 7.2.,18*40/100,7.2,G,Uses the given part as 100 percent when finding the whole.
+s03-X59a,2/9 cards per minute.,F(8;36),2/9,A,Gives the reciprocal number with the original rate's units.
+s03-X59a,Output is 45 cards per minute.,36*10//8,45,D,Keeps a rate's time divisor after multiplying by time.
+s03-X59b,The whole is 33.75.,45*75/100,33.75,G,Uses the given part as 100 percent when finding the whole.
+s03-X59b,The quarter is 25 cards.,25,25,F,Treats the percentage number as the measured quantity.
+s03-X59b,The last entry is 166 2/3%.,F(6000;36),500/3,H,Reverses part and whole when finding the percentage.
+s03-M1a,11/4 minutes per bag.,F(11;4),11/4,A,Gives the reciprocal number with the original rate's units.
+s03-M1b,4/11 bags per minute.,F(4;11),4/11,A,Gives the reciprocal number with the original rate's units.
+s03-M2a1,About $15 and $20 per folder.,,,K,Chooses a smaller package price without comparing equal amounts.
+s03-M2a2,The first because $15 is less than $20.,,,K,Chooses a smaller package price without comparing equal amounts.
+s03-M2b,74 kilometers by adding two.,72+2,74,B,Adds equally to both quantities to preserve a ratio.
+s03-M3a1,5/12 inch.,F(5;12),5/12,C,Uses the conversion factor in reverse.
+s03-M3a2,1008 feet.,84*12,1008,C,Uses the conversion factor in reverse.
+s03-M3b,54 centimeters per second.,9*6,54,D,Keeps a rate's time divisor after multiplying by time.
+s03-M3c,6 centimeters.,54//9,6,E,Drops time from the unit when dividing distance by time.
+s03-P1a,2/3 foot per side.,F(2;3),2/3,C,Uses the conversion factor in reverse.
+s03-P1b,6 + 6 gives 12 square feet per panel.,6+6,12,I,Adds side lengths to find rectangular area.
+s03-P2a,1/27 square foot per quart.,F(2;54),1/27,A,Gives the reciprocal number with the original rate's units.
+s03-P2b,27 quarts per square foot.,54//2,27,A,Gives the reciprocal number with the original rate's units.
+s03-P3a,About 2700 quarts using 27 quarts per square foot for about 100 square feet.,100*27,2700,A,Gives the reciprocal number with the original rate's units.
+s03-P3b,2916 quarts from 27 quarts per square foot.,108*27,2916,A,Gives the reciprocal number with the original rate's units.
+s03-P3c,The quart can has a lower rate because $7 is less than $24.,,,K,Chooses a smaller package price without comparing equal amounts.
+s03-P3d,Buy one quart because $7 is less than $24.,,,K,Chooses a smaller package price without comparing equal amounts.
+s03-P1c,4 × 4 gives 16 gallons.,4*4,16,C,Uses the conversion factor in reverse.
+s03-P4a,25 square feet of accent.,25,25,F,Treats the percentage number as the measured quantity.
+s03-P4b,25 quarts for accent because it says 25%.,25,25,F,Treats the percentage number as the measured quantity.
+s03-S1,35 kilometers because both numbers increase by five.,30+5,35,B,Adds equally to both quantities to preserve a ratio.
+s03-S2a,14.7 sheets.,42*35/100,14.7,G,Uses the given part as 100 percent when finding the whole.
+s03-S2b,333 1/3%.,F(18000;54),1000/3,H,Reverses part and whole when finding the percentage.
+s03-S3a1,350/127 centimeters.,F(700;254),350/127,C,Uses the conversion factor in reverse.
+s03-S3a2,64.516 inches.,254*254/1000,64.516,C,Uses the conversion factor in reverse.
+s03-S3b,15 meters.,75//5,15,E,Drops time from the unit when dividing distance by time.
+s03-P40-1,28 minutes.,12+16,28,B,Adds sixteen to both amounts.
+s03-P40-2,6/15 labels per minute.,F(6;15),2/5,A,Reverses the quotient without switching units.
+s03-P40-3,25 square units.,23+2,25,x,Adds lengths instead of multiplying.
+s03-P40-4,8/12 minute per crate.,F(8;12),2/3,A,Divides crates by minutes but names time per crate.
+s03-P40-5,13 knots at ten minutes.,,,x,Changes just one count.
+s03-P40-6,13/5 minutes per knot.,F(13;5),13/5,A,Gives the number of knots per minute with the units reversed.
+s03-P40-7,29/12 minutes per bow.,F(29;12),29/12,A,Divides in the other order.
+s03-P40-8,Each batch takes 1.5 minutes.,,,x,Treats a crate as a batch.
+s03-P40-9,The smaller total always wins.,,,K,Ignores what each amount buys.
+s03-P41-1,0.02 centimeter.,2/100,0.02,C,Divides the meter count by 100.
+s03-P41-2,18 square units.,13+5,18,x,Adds lengths instead of multiplying.
+s03-K41-3,30000 meters.,300*100,30000,C,Multiplies the centimeter count by 100.
+s03-P41-4,Starts the second reading at a different point.,,,x,Measures two different spans.
+s03-P41-5,Chooses an inch just because the ruler shows inches.,,,x,Does not compare gaps.
+s03-P41-6,Compares 18 to both ones.,,,x,Ignores unlike units.
+s03-P41-7,25000 meters.,250*100,25000,C,Uses the conversion factor backward.
+s03-P41-8,Picks the shorter object automatically.,,,x,Ignores distance from the target.
+s03-P41-9,31 inches.,19+12,31,x,Adds the lengths instead of comparing them.
+s03-P41-10,"The tray, because 19 is more than 12.",,,x,Looks at the larger length instead of the smaller gap.
+s03-P42-1,5 lime and 14 water.,2+3|11+3,5|14,B,Adds three to each quantity.
+s03-P42-2,66 square units.,22*3,66,x,Uses the full parallelogram.
+s03-K42-3,2/3 of a clip.,F(2;3),2/3,C,Divides when counting smaller units.
+s03-P42-4,Two long steps and five singles with gaps.,,,x,Skips part of the length.
+s03-P42-5,The far end moves when the unit changes.,,,x,Changes the span.
+s03-P42-6,1.27 centimeters for two inches.,254/200,1.27,C,Halves the centimeter count instead of doubling it.
+s03-P42-7,5/4 of a container.,F(5;4),5/4,C,Divides by four going to smaller units.
+s03-P42-8,The complete steps cover everything.,,,x,Discards the remainder without noticing the changed endpoint.
+s03-P42-9,Half an inch.,F(6;12),1/2,C,Divides by twelve instead of multiplying.
+s03-P43-1,19 knots and 8 loops.,17+2|6+2,19|8,B,Adds two to both counts.
+s03-P43-2,22 square units.,19+3,22,x,Adds lengths instead of multiplying.
+s03-K43-3,11/3 feet.,F(11;3),11/3,C,Divides the yard count by three.
+s03-P43-4,1584 feet.,132*12,1584,C,Multiplies the inch count by twelve.
+s03-P43-5,39 feet give 3.25 inches.,39/12,3.25,C,Divides the foot count by twelve.
+s03-P43-6,153 yards.,51*3,153,C,Multiplies instead of grouping.
+s03-P43-7,8 inches.,,,x,Retains the starting unit.
+s03-P43-8,Multiply 468 by twelve for feet.,468*12,5616,C,Applies the forward factor again.
+s03-P43-9,15 feet.,,,x,Retains the starting unit.
+s03-P44-1,4/3.,F(4;3),4/3,x,Reverses dividend and divisor.
+s03-P44-2,10 groups.,,,x,Stops after the first partial quotient.
+s03-P44-3,24 square units.,16*1.5,24,x,Uses the full parallelogram.
+s03-P44-4,120.,10*12,120,x,Uses only ten groups.
+s03-K44-5,"No, because $26 exceeds $3.",,,K,Compares a pack price with a single price.
+s03-P44-6,4 meters.,52//13,4,E,Drops the time unit.
+s03-P44-7,"No, because $16 exceeds $1.",,,K,Compares the package with a single stamp.
+s03-P44-8,1/6 meter per second.,F(11;66),1/6,A,Swaps the quotient but keeps the speed unit.
+s03-P44-9,$0.50 per pin.,17/34,0.5,A,Uses pins per dollar as dollars per pin.
+s03-P44-10,Raising the stamp limit rules out the pack.,,,x,Moves the limit the wrong way.
+s03-P44-11,Half an inch.,F(6;12),1/2,C,Divides by twelve instead of multiplying.
+s03-P45-1,$0.50 per tag.,11/22,0.5,A,Uses tags per dollar as dollars per tag.
+s03-P45-2,30 square units.,27+3,30,x,Adds lengths instead of multiplying.
+s03-K45-3,One second matches 2/5 meter.,F(2;5),2/5,A,Swaps the rates without swapping the reference.
+s03-P45-4,17/6 minutes per knot.,F(17;6),17/6,A,Swaps labels without reversing the quotient.
+s03-P45-5,"Stamp, because the rate measures time for one stamp.",,,A,Reverses the reference.
+s03-P45-6,11/7 minutes per bead.,F(11;7),11/7,A,Gives beads per minute with reversed units.
+s03-P45-7,5/19 centimeter per section.,F(5;19),5/19,A,Uses sections per centimeter.
+s03-P45-8,Changes only the plural ending.,,,x,Keeps the same reference.
+s03-P45-9,The pack fails because $26 exceeds $3.,,,K,Compares unlike amounts.
+s03-P45-10,7/25 centimeter per tile.,F(7;25),7/25,A,Uses tiles per centimeter.
+s03-P46-1,17:6.,,,x,Keeps the original order.
+s03-P46-2,130 square units.,26*5,130,x,Uses the full parallelogram.
+s03-K46-3,Pairs 3 with 16.,,,x,Matches different positions.
+s03-P46-4,24:3.,,,x,Scales only the first amount.
+s03-P46-5,26:4.,,,x,Doubles the first entry alone.
+s03-P46-6,Both fit because both start with 26.,,,x,Ignores the second entry.
+s03-P46-7,68:5.,,,x,Changes one entry only.
+s03-P46-8,13/4 for the reverse order.,F(13;4),13/4,A,Keeps the old quotient when reversing the labels.
+s03-P46-9,5/2 seconds.,F(5;2),5/2,A,Uses the distance per second as time per meter.
+s03-P46-10,54:18.,57-3|21-3,54|18,B,Subtracts three from both entries.
+s03-P47-1,15:13.,13+2|11+2,15|13,B,Adds two to both entries.
+s03-P47-2,23.5 square units.,1.5+22,23.5,x,Adds lengths instead of multiplying.
+s03-K47-3,24 meters per second.,8*3,24,D,Keeps the divisor after accumulating distance.
+s03-K47-4,5 meters.,20//4,5,E,Names a length without a time unit.
+s03-P47-5,5 seconds.,30//6,5,x,Drops the last three meters.
+s03-P47-6,52 meters per second.,13*4,52,D,Keeps the time divisor.
+s03-P47-7,7 meters.,77//11,7,x,Names the number of jumps as a length.
+s03-P47-8,9 kilometers per hour.,18//2,9,D,Reports the distance as a speed.
+s03-P47-9,Both are measured in meters alone.,,,E,Drops time from the speed label.
+s03-P47-10,Both changes keep the ratio.,,,B,Accepts equal addition as scaling.
+s03-P47-11,3 hours.,49//14,3,x,Drops the partial jump.
+s03-P48-1,44:24.,46-2|26-2,44|24,B,Subtracts two from each entry.
+s03-P48-2,48 square units.,32*1.5,48,x,Uses the full parallelogram.
+s03-K48-3,Buy five because $3 is less than $4.50.,,,x,Ignores the extra notebooks in a whole pack.
+s03-P48-4,Choose the $9 pack because it costs less.,,,K,One small pack supplies too few.
+s03-P48-5,Pay $8.25 for part of the large spool.,11*3/4,8.25,x,Assumes partial spools are sold.
+s03-P48-6,Two packs for $26.,2*13,26,x,Rounds down and leaves the desk short.
+s03-P48-7,Choose a pair because $6 is less than $11.,,,K,Compares the cost of one pair with the large spool without checking the length.
+s03-P48-8,24 meters per second at the end.,8*3,24,D,Keeps time in the distance unit.
+s03-P48-9,Meters.,,,E,Omits time from the speed.
+s03-P48-10,$51 for three packs.,3*17,51,x,Rounds down despite the shortage.
+s03-P49-1,20:14.,17+3|11+3,20|14,B,Adds three to each entry.
+s03-P49-2,27 square units.,23+4,27,x,Adds lengths instead of multiplying.
+s03-P50-1,2/46 seal per minute.,F(2;46),1/23,A,Divides time by count but keeps count per minute.
+s03-P50-2,0.375 > 0.4.,,,x,Compares the lengths of the numeral strings.
+s03-P50-3,7.,28//4,7,x,Stops after one fourth.
+s03-K50-4,20.,20,20,F,Copies the percent.
+s03-P50-5,There is no such mark.,,,J,Stops at one whole.
+s03-P50-6,50 and 25.,50|25,50|25,F,Copies both percentages.
+s03-P50-7,30.,30,30,F,Copies the rate.
+s03-P50-8,50.,50,50,F,Counts the percent as the amount.
+s03-P51-1,"40,000 meters.",400*100,40000,C,Multiplies by the smaller units per meter.
+s03-K51-2,9.6.,24*4/10,9.6,G,Treats 24 as the whole.
+s03-P51-3,50 and 25.,50|25,50|25,F,Uses the rates as amounts.
+s03-P51-4,30.,30,30,F,Uses the percentage as a count.
+s03-P51-5,16.5.,33/2,16.5,G,Halves the given part.
+s03-P51-6,42.75.,57*3/4,42.75,G,Takes a fraction of the part.
+s03-P51-7,130 and 33.,130|33,130|33,G,Uses the known part as the second endpoint.
+s03-P52-1,50 pins.,55-5,50,x,Removes five pins instead of sharing.
+s03-P52-2,51 square units.,17*6//2,51,x,Halves a full parallelogram.
+s03-K52-3,"25, 50 and 75 objects.",25|50|75,25|50|75,F,Uses the percent numbers for the counts.
+s03-P52-4,10 and 50 objects.,10|50,10|50,F,Copies the percentages.
+s03-P52-5,The whole is 31.,31,31,G,Calls one block the whole.
+s03-P52-6,50 objects.,50,50,F,Copies the percentage.
+s03-P52-7,Five blocks on both.,,,x,Ignores the number of blocks in each outline.
+s03-P53-1,33:39.,11+22|17+22,33|39,B,Adds the same amount to both entries.
+s03-P53-2,52.5 square units.,21*5/2,52.5,x,Uses the triangle rule.
+s03-K53-3,50 and 25.,50|25,50|25,F,Copies the percentage numbers.
+s03-P53-4,75.,75,75,F,Copies the percent number.
+s03-P53-5,10.,10,10,F,Copies the percent number.
+s03-P53-6,25.,25,25,F,Copies the percent number.
+s03-P53-7,50.,50,50,F,Copies the percent number.
+s03-P53-8,75.,75,75,F,Copies the percentage.
+s03-P53-9,29.,116//4,29,x,Gives the amount removed.
+s03-P54-1,19:6.,19|6,19|6,x,Keeps the original order.
+s03-P54-2,154 square units.,14*11,154,x,Uses the whole rectangle.
+s03-K54-3,11 square units for the whole.,4+7,11,I,Adds side lengths.
+s03-P54-4,13 square units.,26//2,13,G,Treats the half as the whole.
+s03-P54-5,16 square units.,16,16,F,Uses the rate as an area.
+s03-P54-6,9.9 centimeters.,33*3/10,9.9,G,Takes 30% of the given length.
+s03-P54-7,19 square units for the whole.,6+13,19,I,Adds the two lengths.
+s03-P54-8,Three jumps are the entire strip.,,,G,Uses the given length as the whole.
+s03-P55-1,56:20.,58-2|22-2,56|20,B,Subtracts two from both.
+s03-P55-2,26 square feet.,23+3,26,I,Adds side lengths.
+s03-K55-3,30.,30,30,F,Copies the percentage.
+s03-P55-4,15.,15,15,F,Uses the rate as the count.
+s03-P55-5,The amount should be 20.,20,20,F,Copies the rate.
+s03-P55-6,Use 5.,5,5,F,Copies the rate.
+s03-P55-7,Use 15.,15,15,F,Confuses the percent with the count.
+s03-P55-8,Keep 105.,105,105,x,Does not check four groups.
+s03-P55-9,One fifth gives twice as much.,,,x,Treats two tenths as one tenth.
+s03-P56-1,80 pins.,85-5,80,x,Takes away the number of groups.
+s03-P56-2,154 square units.,22*7,154,x,Uses the full parallelogram.
+s03-K56-3,333 1/3%.,F(40;12)*100,1000/3,H,Reverses the comparison.
+s03-P56-4,The whole is missing.,,,G,Misplaces the whole.
+s03-P56-5,The part is missing.,,,G,Confuses a given part with a whole.
+s03-P56-6,The reference is 31.,31,31,H,Reverses the reference.
+s03-P56-7,400%.,44*100//11,400,H,Divides the reference by the part.
+s03-P56-8,The mark is impossible.,,,J,Stops at the whole.
+s03-P56-9,250%.,95*100//38,250,H,Reverses the comparison.
+s03-P56-10,Every hidden amount is the whole.,,,G,Ignores the corresponding rate.
+s03-P57-1,21:13.,19+2|11+2,21|13,B,Adds two instead of doubling.
+s03-P57-2,12.75 square units.,17*1.5/2,12.75,x,Halves the parallelogram.
+s03-P58-1,16:10.,13+3|7+3,16|10,B,Adds three to both entries.
+s03-P58-2,102 square units.,34*3,102,x,Leaves the full parallelogram.
+s03-P59-1,25:9.,23+2|7+2,25|9,B,Adds two to both entries.
+s03-P59-2,67.5 square units.,27*5/2,67.5,x,Halves a full parallelogram.
+s03-P59-3,8/60 second.,F(8;60),2/15,C,Reverses the conversion.
+s03-P59-4,16:9.,13+3|6+3,16|9,B,Adds three to each.
+s03-P59-5,20.,20,20,F,Copies the percentage.
+s03-P59-6,5/9 meter per shelf.,F(5;9),5/9,A,Swaps the quotient only.
+s03-P59-7,Choose one pack for $8.,8,8,K,Compares pack totals and falls short.
+s03-P59-8,153 yards.,51*3,153,C,Reverses the conversion.
+s03-P59-9,66 centimeters per second.,11*6,66,D,Leaves time in the product.
+s03-P59-10,13 centimeters.,91//7,13,E,Drops time from speed.
+s03-P59-11,38.25 centimeters.,51*3/4,38.25,G,Uses the part as the whole.
+s03-P59-12,400%.,104*100//26,400,H,Reverses part and whole.
+s03-P59-13,No such amount.,,,J,Stops the comparison at 100%.
+s03-P59-14,25 square units.,9+16,25,I,Adds the lengths.
+s03-P51-8,25.,25,25,F,Copies the percentage instead of taking a quarter.
+s03-P50-9,75.,75,75,F,Copies the rate.
+s03-P50-10,48 is the last mark.,48,48,J,Stops at one whole.
+s03-P50-11,50 for every whole.,50,50,F,Counts the percent as the amount.
+s03-P51-9,6.3.,21*3/10,6.3,G,Takes 30% of the given part.
+s03-P52-8,The whole is 12.,12,12,G,Calls one block the whole.
+s03-P52-9,50 objects.,50,50,F,Copies the percentage.
+s03-P53-10,13.,52//4,13,x,Gives the amount removed.
+s03-P54-9,29.4 centimeters.,42*7/10,29.4,G,Takes 70% of the given length.
+s03-P55-10,45.,45,45,F,Uses the rate as the count.
+s03-P55-11,Keep 72.,72,72,x,Stops at the 30% row.
+s03-P56-11,133 1/3%.,F(48;36)*100,400/3,H,Reverses the comparison.
+s03-P56-12,The covered whole is 4.5.,15*3/10,4.5,G,Uses the part as the whole.
+s03-P59-15,The pack of six because $9 is less than $14.,,,K,Compares pack totals.
+s03-P59-16,250%.,75*100//30,250,H,Reverses part and whole.
+s03-P59-17,14 square units for the whole.,6+8,14,I,Adds the lengths.
+s03-P59-18,The speed is 5 centimeters.,45//9,5,E,Drops time from speed.
+s04-X60,Both below 1.,,,A,Assumes division always shrinks.
+s04-X61,6 tiles in the second case.,18//3,6,K,Labels a count with the object unit.
+s04-X62,x = 3 ÷ (11/8).,3*F(8;11),24/11,B,Reverses total and count.
+s04-X63,7/9.,F(7;3)*F(1;3),7/9,C,Multiplies lengths.
+s04-X64,2 1/3 groups.,2+F(1;3),7/3,D,Uses the original unit.
+s04-X65,27/32.,F(9;4)*F(3;8),27/32,C,Multiplies inputs.
+s04-X66,25/98.,F(5;14)*F(5;7),25/98,C,Multiplies lengths.
+s04-X67,27/50 liter.,F(9;10)*F(3;5),27/50,C,Scales down again.
+s04-X68,7/2 liters for the portion count.,F(7;8)*4,7/2,K,Uses an amount unit.
+s04-X69,32/135.,F(8;15)*F(4;9),32/135,C,Multiplies by the given factor.
+s04-X70,4.,F(4;5)*F(10;2),4,F,Adds whole to numerator twice.
+s04-X70,11/24.,F(5;12)*F(11;10),11/24,E,Inverts the dividend.
+s04-X72,23/36 unit.,F(23;30)*F(5;6),23/36,C,Multiplies to find width.
+s04-X72,69/125 steps for width 23/25.,F(23;25)*F(3;5),69/125,C,Multiplies to count steps.
+s04-X73,175/486 units.,F(35;54)*F(5;9),175/486,C,Multiplies to recover side.
+s04-X74,Height 2/5 unit.,F(7;10)*F(4;7),2/5,G,Skips doubling.
+s04-X74,24/10 cubic units.,24*F(1;10),12/5,H,Uses edge as cube volume.
+s04-X75,13/4 units.,F(39;16)*F(4;3),13/4,J,Divides by one edge.
+s04-X76a,13/3 pounds.,F(13;15)*5,13/3,C,Multiplies by count.
+s04-X76,19/6 liters for the count.,F(19;20)*F(10;3),19/6,K,Uses the amount unit.
+s04-X79,320/243 units.,F(40;27)*F(8;9),320/243,C,Multiplies directly.
+s04-X79,40/3 cubic units.,40*F(1;3),40/3,H,Uses length for cube volume.
+s04-M1,15/8 meters.,F(3;8)*5,15/8,C,Multiplies by five.
+s04-M2a,1 1/9 servings.,1+F(1;9),10/9,D,Uses the remaining cup fraction as a serving fraction.
+s04-M2b,14/27.,F(7;9)*F(2;3),14/27,C,Multiplies directly.
+s04-M2c,(7/9) × count = 2/3.,,,B,Exchanges total and group size.
+s04-M3a,1/2 kilometer.,F(5;8)*F(4;5),1/2,C,Multiplies by the completed fraction.
+s04-M3b,Full length equals (4/5) × (5/8).,F(4;5)*F(5;8),1/2,C,Treats the part as the whole.
+s04-P1a,About 35 because partial boxes count.,,,L,Explicitly accepts partial boxes.
+s04-P1b,3/10 for the first axis.,F(3;4)*F(2;5),3/10,B,Reverses dimensions.
+s04-P1c,35 whole boxes from multiplying fractional counts.,,,L,Counts partial boxes.
+s04-P1d,Pool the gaps to fit more boxes.,,,L,Ignores row limits.
+s04-P2a,35/8 cubic meters.,F(5;2)*F(7;4),35/8,I,Stops at base area.
+s04-P2b,3/8 cubic meter.,F(3;4)*F(1;2),3/8,I,Omits height.
+s04-P2c,Zero by counting fractional boxes despite a plan of 27.,F(105;16)-35*F(3;16),0,L,Replaces actual count with volume ratio.
+s04-P2d,35 whole boxes from multiplying fractional counts.,,,L,Counts partial boxes.
+s04-S1,14/5 liters.,F(7;10)*4,14/5,C,Multiplies by count.
+s04-S2a,How many 5/8-cup servings in 11/12 cup?,,,B,Reverses amounts.
+s04-S2b,15/22 cups for a serving count.,F(5;8)*F(12;11),15/22,K,Labels count with amount.
+s04-S2c,55/96 servings.,F(5;8)*F(11;12),55/96,C,Multiplies inputs.
+s04-S3,91/162 kilometer.,F(13;18)*F(7;9),91/162,C,Multiplies dimensions of different kinds.
+s04-S4a1,1/3 cube along the first edge.,F(1;4)*F(4;3),1/3,B,Divides cube edge by prism length.
+s04-S4a2,105/4 cubic units.,105*F(1;4),105/4,H,Uses edge as volume.
+s04-S4a3,15/16 cubic unit.,F(3;4)*F(5;4),15/16,I,Stops at base area.
+s04-S4b,3/4 unit.,F(9;16)*F(4;3),3/4,J,Uses first edge only.
+s04-S4b,9/20 unit.,F(9;16)*F(4;5),9/20,J,Uses second edge only.
+s04-P60-1,2 short pieces.,4*F(1;2),2,C,Multiplies by the piece size.
+s04-P60-2,1/2 serving.,F(2;3)*F(3;4),1/2,C,Multiplies the amounts.
+s04-P60-3,1/17 mark.,F(4;68),1/17,B,Reverses the rate.
+s04-P60-4,1/2.,2*F(1;4),1/2,C,Multiplies by a fourth.
+s04-P60-5,2/3.,F(1;3)*2,2/3,C,Multiplies instead of sharing.
+s04-P60-6,8/5.,F(8;5),8/5,B,Reverses the inputs.
+s04-P60-7,2.,14//7,2,x,Finds only one seventh.
+s04-P60-8,6/9 or 2/3.,F(6;9),2/3,x,Adds denominators.
+s04-P60-9,2/5.,F(2;5),2/5,x,Adds across.
+s04-P60-10,No.,,,A,Assumes every quotient shrinks.
+s04-P60-11,All smaller.,,,A,Treats all division as shrinking.
+s04-P60-12,All become smaller than zero.,,,A,Assumes division always shrinks.
+s04-P61-1,19 piles.,95//5,19,K,Labels the share as a count.
+s04-P61-2,Less than three.,,,A,Assumes division shrinks.
+s04-K61-3,4 mats.,20//5,4,K,Calls the share a count.
+s04-P61-4,9 marks.,36//4,9,K,Uses the amount unit.
+s04-P61-5,8 envelopes.,32//4,8,K,Treats the share as a count.
+s04-P61-6,11 sticks.,55//5,11,K,Calls the number of groups sticks.
+s04-P61-7,Both factors must count sticks.,,,K,Drops the group label.
+s04-P62-1,16 lime and 17 gray squares.,8*2,16,x,Changes only one quantity.
+s04-P62-2,3 tiles.,12//4,3,K,Uses the amount unit.
+s04-K62-3,1/5 loop.,F(1;6)*F(6;5),1/5,B,Starts with one loop.
+s04-P62-4,20 sheets.,4*5,20,B,Starts with the design count.
+s04-P62-5,1/4 seam.,F(1;7)*F(7;4),1/4,B,Reverses the lengths.
+s04-P62-6,8/3 sheet.,8*F(1;3),8/3,C,Multiplies the inputs.
+s04-P62-7,Eight patches.,,,B,Takes a count as the total amount.
+s04-P63-1,1/19 mark.,F(4;76),1/19,B,Reverses the rate.
+s04-P63-2,1/3 unit.,F(4;12),1/3,B,Starts with the number of shares.
+s04-K63-3,1/16.,F(3;4)*F(1;12),1/16,C,Multiplies the fractions.
+s04-P63-4,9.,8+1,9,x,Includes the starting mark.
+s04-P63-5,5/64.,F(5;8)*F(1;8),5/64,C,Multiplies the lengths.
+s04-P63-6,5 again.,,,x,Holds the count fixed when the measuring part halves.
+s04-P63-7,Match only the right end of unequal wholes.,,,x,Uses unequal units.
+s04-P64-1,37 per ten.,,,x,Uses the wrong whole.
+s04-P64-2,5/64.,F(5;8)*F(1;8),5/64,C,Multiplies the two lengths.
+s04-K64-3,2 3/8 groups or 19/8.,2+F(3;8),19/8,D,Uses the original eighths.
+s04-P64-4,3/6 or 1/2 of a group.,F(3;6),1/2,D,Keeps the original denominator.
+s04-P64-5,2 4/14 or 16/7 groups.,2+F(4;14),16/7,D,Uses all the pieces as one group.
+s04-P64-6,4 2/14 or 29/7 groups.,4+F(2;14),29/7,D,Compares with the total.
+s04-P64-7,Still two thirds of a pile.,,,D,Keeps the old group.
+s04-P65-1,17:33.,51//3,17,x,Changes one entry only.
+s04-P65-2,2 1/4 or 9/4 groups.,2+F(1;4),9/4,D,Keeps quarters as the group unit.
+s04-K65-3,5 jumps.,16//4+1,5,x,Counts boundary marks.
+s04-P65-4,5 jumps.,4+1,5,x,Counts the starting point.
+s04-P65-5,10 jumps.,9+1,10,x,Counts marks.
+s04-P65-6,The endpoint triples to 27/5.,F(18;10)*3,27/5,x,Triples the length without reducing the count.
+s04-P65-7,Every drawing needs the same width.,,,x,Confuses scale within and across drawings.
+s04-P66-1,23/4.,23*F(1;4),23/4,C,Multiplies by a quarter again.
+s04-P66-2,5/64.,F(5;8)*F(1;8),5/64,C,Multiplies both lengths.
+s04-K66-3,1/12 serving.,F(3;4)-F(2;3),1/12,D,Names the gap using the cup.
+s04-P66-4,8/12 or 2/3 serving.,F(8;12),2/3,D,Counts the entire cup as one serving.
+s04-P66-5,2/5 cup.,F(2;5),2/5,D,Uses serving cells as the cup.
+s04-P66-6,1/4 serving.,F(2;8),1/4,D,Uses all eight cells.
+s04-P66-7,1/5 serving.,F(2;10),1/5,D,Uses the cup as the serving.
+s04-P66-8,The fraction stays fixed because the cup stays fixed.,,,D,Keeps the wrong whole.
+s04-P67-1,110.,115-5,110,x,Subtracts the number of blocks.
+s04-P67-2,1/8 of the bracket.,F(1;8),1/8,D,Keeps the original whole.
+s04-K67-3,18/7 meters per panel.,F(6;7)*3,18/7,C,Multiplies by three.
+s04-P67-4,32/63 unit.,F(8;9)*F(4;7),32/63,C,Takes four sevenths again.
+s04-P67-5,25/44 unit for the last mark.,F(10;11)*F(5;8),25/44,C,Takes five eighths again.
+s04-P67-6,6/11.,F(2;11)*3,6/11,x,Gives the distance moved.
+s04-P67-7,8/13 at the end.,F(12;13)*F(4;6),8/13,C,Shrinks a partial length.
+s04-P67-8,10/11.,5*F(2;11),10/11,x,Reports the distance back.
+s04-P68-1,23 tags per mark.,92//4,23,K,Attaches the reversed units.
+s04-P68-2,15/56.,F(5;8)*F(3;7),15/56,C,Multiplies the fractions.
+s04-P68-3,2/3 meter.,F(4;9)*F(3;2),2/3,K,Calls a count a length.
+s04-P68-4,4/11 meter.,F(6;11)*F(2;3),4/11,C,Takes a fraction of the known part.
+s04-P68-5,11/4 meters.,F(11;6)*F(3;2),11/4,K,Labels a count as distance.
+s04-P68-6,16/147 meter.,F(8;21)*F(2;7),16/147,C,Multiplies the given fractions.
+s04-P68-7,Both factors measure meters.,,,K,Attaches length to a count.
+s04-P68-8,7/4 meters.,F(7;10)*F(5;2),7/4,K,Labels a count as distance.
+s04-P68-9,27/40 meter.,F(9;10)*F(3;4),27/40,C,Takes a fraction of the known part.
+s04-P69-1,13 tags per mark.,39//3,13,K,Switches units.
+s04-P69-2,21/2 liters.,3*F(7;2),21/2,K,Calls the count liters.
+s04-K69-3,22/75 groups.,F(11;15)*F(2;5),22/75,C,Multiplies by the size of a pair.
+s04-P69-4,2/5.,,,C,Reuses the divisor.
+s04-P69-5,3/6 or 1/2.,F(3;6),1/2,F,Adds whole and numerator.
+s04-P69-6,4/8 or 1/2.,F(4;8),1/2,F,Counts wholes as single eighths.
+s04-P69-7,26/15.,F(13;6)*F(4;5),26/15,C,Uses the divisor itself.
+s04-P69-8,Multiply by four fifths twice.,,,C,Repeats the same factor.
+s04-P69-9,21/40.,F(7;5)*F(3;8),21/40,C,Uses the divisor itself.
+s04-P70-1,30% is 47.,470//10,47,x,Scales only the percentage.
+s04-P70-2,15/56.,F(5;8)*F(3;7),15/56,C,Multiplies the inputs.
+s04-K70-3,7/6.,F(7;6),7/6,F,Adds two and five directly.
+s04-P70-4,7/9.,F(7;9),7/9,F,Adds five and two directly.
+s04-P70-5,14/17.,F(6;17)*F(7;3),14/17,E,Inverts the dividend.
+s04-P70-6,15/28.,F(10;7)*F(3;8),15/28,E,Inverts the dividend.
+s04-P70-7,11/3.,F(11;6)*2,11/3,F,Renames one and one fourth as two fourths.
+s04-P70-8,16/21.,F(8;7)*F(2;3),16/21,E,Inverts the dividend.
+s04-P70-9,Remove two from the numerator only.,,,x,Changes the product.
+s04-P70-10,12/5.,F(4;2)*F(6;5),12/5,F,Renames three and one half as four halves.
+s04-P70-11,5/6.,F(10;9)*F(3;4),5/6,E,Inverts the dividend.
+s04-P71-1,62:9.,31*2,62,x,Doubles only the first entry.
+s04-P71-2,93:9.,31*3,93,x,Multiplies only the first entry.
+s04-P60-13,"Yes, it is three.",36//12,3,B,Reverses the inputs.
+s04-P60-14,No divisor can give more than 6.,,,A,Assumes division never grows the dividend.
+s04-P60-15,9 ÷ (1/3) is 3.,9*F(1;3),3,C,Multiplies by a third.
+s04-P61-8,6 jars.,48//8,6,K,Labels the group count as an amount.
+s04-P61-9,9 pens when each box holds six pens.,54//6,9,K,Calls the number of boxes pens.
+s04-P62-8,10 kilograms.,6*F(5;3),10,B,Starts with the mold count.
+s04-P62-9,x = (1/9) ÷ (8/9).,F(1;9)*F(9;8),1/8,B,Takes the first number as the total.
+s04-P63-8,5/72.,F(5;6)*F(1;12),5/72,C,Multiplies the lengths.
+s04-P63-9,3/32.,F(3;4)*F(1;8),3/32,C,Multiplies the lengths.
+s04-P64-8,4 1/17 groups.,4+F(1;17),69/17,D,Compares the leftover with the total.
+s04-P64-9,2 1/9 groups of four.,2+F(1;9),19/9,D,Compares the leftover with the total.
+s04-P65-8,6 jumps.,15//3+1,6,x,Counts marks.
+s04-P65-9,20/49.,F(10;7)*F(2;7),20/49,C,Multiplies the lengths.
+s04-P66-9,3/4 cup.,F(3;4),3/4,D,Reads the share of a serving as cups.
+s04-P66-10,4/9 serving.,F(4;9),4/9,D,Uses the cup as the serving.
+s04-P67-9,25/51 at the far end.,F(15;17)*F(5;9),25/51,C,Shrinks a partial length.
+s04-P67-10,27/44 unit.,F(9;11)*F(3;4),27/44,C,Takes three fourths again.
+s04-P72-1,31 tags.,,,x,Swaps the label for the rate.
+s04-K72-2,6 steps.,5+1,6,x,Counts both endpoints as steps.
+s04-K72-3,4 units.,8//2,4,x,Reports columns as whole units.
+s04-P72-4,6/35 unit.,F(3;7)*F(2;5),6/35,C,Multiplies the known measures.
+s04-P72-5,7/9.,F(5+2;9),7/9,F,Adds the whole count directly.
+s04-P72-6,9/10.,F(12;5)*F(3;8),9/10,E,Inverts the dividend.
+s04-P72-7,15/56 groups.,F(5;8)*F(3;7),15/56,C,Multiplies the two fractions.
+s04-P72-8,4 quarter steps.,9//2,4,x,Ignores the last eighth.
+s04-P72-9,3/8 unit.,F(5;8)*F(3;5),3/8,C,Multiplies the two givens.
+s04-P72-10,The row count is the width.,,,x,Confuses directions.
+s04-P73-1,5 pins.,,,x,Gives the number of groups.
+s04-P73-2,1/4 group.,F(1;4),1/4,D,Uses the original whole.
+s04-K73-3,1/12 square unit.,F(1;5+7),1/12,x,Adds the partition counts.
+s04-P73-4,3 units.,12//4,3,x,Counts rows without their scale.
+s04-P73-5,8 square units.,2*4,8,x,Treats each tile as a whole square.
+s04-P73-6,1/16 step.,F(3;8)*F(1;6),1/16,C,Multiplies length and step.
+s04-P73-7,12/13 square unit.,F(12;8+5),12/13,x,Adds the partition counts in the denominator.
+s04-P73-8,It gains a row and more area.,,,x,Ignores the change in columns.
+s04-P73-9,21/2 liters.,3*F(7;2),21/2,K,Names the amount unit.
+s04-P74-1,162 square units.,18*9,162,x,Keeps both copies.
+s04-P74-2,729 units.,81*9,729,C,Multiplies area by side.
+s04-K74-3,2/3 unit.,F(8;21)*F(7;4),2/3,G,Uses just one triangle’s area.
+s04-P74-4,6 cubic units.,2*3,6,I,Gives the base area only.
+s04-P74-5,6 square units.,2*3,6,x,Counts overlaps as whole squares.
+s04-P74-6,9 cubes.,3**2,9,x,Counts only one layer.
+s04-P74-7,8 cubic units.,24*F(1;3),8,H,Multiplies by edge length instead of cube volume.
+s04-P74-8,The top square is the entire cube.,,,x,Leaves out the third direction.
+s04-P75-1,16 cubic units.,4**2,16,I,Stops at one face.
+s04-P75-2,11/10 units.,F(11;12)*F(6;5),11/10,G,Omits the second copy.
+s04-P75-3,1/5 cubic unit.,F(1;5),1/5,H,Uses the edge length.
+s04-K75-4,42/5 cubic units.,42*F(1;5),42/5,H,Uses the edge as volume.
+s04-P75-5,112/243 units.,F(28;27)*F(4;9),112/243,C,Multiplies the two givens.
+s04-P75-6,15/56 cubic unit.,F(3;8)*F(5;7),15/56,I,Stops at the base.
+s04-P75-7,68/45 units.,F(17;9)*F(4;5),68/45,J,Divides by only the first edge.
+s04-P75-8,14/5 cubic units.,F(11;5)+F(3;5),14/5,x,Adds occupied and total volumes.
+s04-P75-9,Keep all three factors in the base.,,,x,Uses three directions for area.
+s04-P76-1,8.,32//4,8,x,Takes a quarter of the part.
+s04-P76-2,15/56 cubic unit.,F(3;8)*F(5;7),15/56,I,Uses the base area only.
+s04-P76-3,68/45 units.,F(17;9)*F(4;5),68/45,J,Divides by just 5/4.
+s04-K76-4,12/7 meters.,3*F(4;7),12/7,C,Multiplies by three.
+s04-K76-5,3/4 cup.,F(3;4),3/4,K,Labels the count as an amount.
+s04-K76-6,51/100 meter wide.,F(17;20)*F(3;5),51/100,C,Multiplies the area by the side.
+s04-P76-7,5 units.,5,5,L,Counts an incomplete interval.
+s04-P76-8,8/3 layers of whole boxes.,2*F(4;3),8/3,L,Counts a partial layer.
+s04-P76-9,45/16 meters.,3*F(15;16),45/16,C,Multiplies by the panel count.
+s04-P76-10,21/20 cups.,F(21;20),21/20,K,Gives the count in cups.
+s04-P76-11,15/28 meter wide.,F(5;7)*F(3;4),15/28,C,Multiplies the area by the length.
+s04-P76-12,The remaining space always counts as a box.,,,L,Counts a partial box.
+s04-P77-1,13.,52//4,13,x,Gives only a quarter.
+s04-P78-1,34:23.,,,x,Scales only the first part.
+s04-P79-1,400%.,84*100//21,400,x,Uses the part as the whole.
+s04-P79-2,Less than three.,,,A,Assumes division shrinks.
+s04-P79-3,2/25 lengths.,F(2;5)*F(1;5),2/25,B,Reverses the division.
+s04-P79-4,15/56 groups.,F(5;8)*F(3;7),15/56,C,Multiplies rather than divides.
+s04-P79-5,2 1/4 groups.,2+F(1;4),9/4,D,Uses the original unit.
+s04-P79-6,9/10.,F(12;5)*F(3;8),9/10,E,Inverts the dividend.
+s04-P79-7,7 ninths.,5+2,7,F,Adds a count of wholes to part counts.
+s04-P79-8,11/10 units.,F(11;12)*F(6;5),11/10,G,Uses a single area.
+s04-P79-9,1/5 cubic unit.,F(1;5),1/5,H,Uses edge length as volume.
+s04-P79-10,15/56 cubic unit.,F(15;56),15/56,I,Stops at the base.
+s04-P79-11,68/45 units.,F(17;9)*F(4;5),68/45,J,Uses only the first edge.
+s04-P79-12,21/2 liters.,F(21;2),21/2,K,Uses the amount unit.
+s04-P79-13,77/3 boxes.,11*F(7;3),77/3,L,Counts a partial box.
+s04-P79-14,39/2 boxes.,13*F(3;2),39/2,L,Includes a partial box.
+s04-P79-15,77/64 groups.,F(11;8)*F(7;8),77/64,C,Multiplies both fractions.
+s04-P79-16,21/20 units.,F(7;8)*F(6;5),21/20,G,Uses only one triangle.
+s04-P79-17,64/75 unit.,F(16;15)*F(4;5),64/75,C,Multiplies volume by base area.

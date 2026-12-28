@@ -11,28 +11,34 @@ Invented for practice. Name ____________________
 
 **Names and units**
 
-Touch each name before its count. Eleven loops to two knots reads 11:2. Try five loops to twelve knots. For a price, circle one tag in the four-tag drawing.
+Touch each name before its count. Eleven loops to two knots reads 11:2.
 
-__________________________________________
+[[s02-P29-3]]
+
+{small}
+
+[[s02-P29-9]]
+
+{work}
 
 **Copies**
 
-Double both counts. Four loops and thirteen knots make eight loops and twenty-six knots in two copies. Test adding four instead. Try three copies of the original.
+Two loops and five knots double to four loops and ten knots. Both counts double.
 
-__________________________________________
+[[s02-P29-4]]
+
+{work}
+
+[[s02-P29-5]]
+
+{small}
 
 **Jumps**
 
-Equal jumps of two give 0, 2, 4, 6, 8. Draw three equal jumps to three trays and 42 pins.
+Equal jumps of two give 0, 2, 4, 6, 8.
 
-__________________________________________
+[[s02-P29-6]]
 
-**Alone**
+[[s02-P29-8]]
 
-Use two loops for nine knots. Try your move with four loops or find knots per loop. Revise beside your first answer.
-
-__________________________________________
-
-Use the back for more space.
-
-__________________________________________
+{work}

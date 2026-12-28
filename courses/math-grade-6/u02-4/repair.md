@@ -9,42 +9,28 @@ credit: ours
 
 Invented for practice. Name ____________________
 
+Work on grid paper or scrap.
+
 **Names**
 
-Touch the first name. Fourteen loops to two pins gives 14:2. Try pins first.
-
-__________________________________________
+Fourteen loops to two pins is 14:2. Calling it 2:14 reverses the order. **Try.** [[s02-P39-3]]
 
 **Scaling**
 
-Doubling 7:11 gives 14:22. Mark both arrows. Use your striped mixtures from day 30. Match thirty plain measures before comparing.
-
-__________________________________________
+Doubling 7:11 gives 14:22. Leaving 14:11 keeps one count fixed. Both 9:6 and 13:10 differ by three, but at 30 plain they give 45 and 39 striped. **Try.** [[s02-P39-4]]
 
 **Plotting**
 
-Trace eleven across and six up for (11,6). Draw axes and try six across and eleven up.
-
-__________________________________________
+Eleven across and six up is (11,6). Writing (6,11) reverses the directions. **Try.** [[s02-P39-5]]
 
 **Equal parts**
 
-Bracket five equal blocks with six in each. Two blocks cover two fifths. Try seven in each.
-
-__________________________________________
+Two of five equal blocks are 2/5. Taking 2/3 leaves out two blocks. If each holds six, labeling one nine breaks the tape. **Try.** [[s02-P39-6]]
 
 **Assumptions**
 
-Underline the choice in “I assumed seven pins per tray.” Try a different choice for five trays.
+“I assumed seven pins per tray” names a choice. “The tray holds seven” claims a fact without evidence. **Try.** [[s02-P39-7]]
 
-__________________________________________
+**Any total**
 
-**Alone**
-
-For every striped tie there are four plain ties. Try your corrected move with five striped ties. Revise beside your first work.
-
-__________________________________________
-
-Use the back for more space.
-
-__________________________________________
+[[s02-P39-9]]

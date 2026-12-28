@@ -11,9 +11,7 @@ Invented for practice. Name ____________________
 
 Use the first grid for the two patterns. Mark the loop and knot point with a different symbol.
 
-<svg xmlns="http://www.w3.org/2000/svg" width="206" height="246" viewBox="0 0 206 246" style="max-width:100%;height:auto" role="img" aria-label="Work diagram"><path d="M36 10v208 M49 10v208 M62 10v208 M75 10v208 M88 10v208 M101 10v208 M114 10v208 M127 10v208 M140 10v208 M153 10v208 M166 10v208 M179 10v208 M192 10v208 M36 10h156 M36 23h156 M36 36h156 M36 49h156 M36 62h156 M36 75h156 M36 88h156 M36 101h156 M36 114h156 M36 127h156 M36 140h156 M36 153h156 M36 166h156 M36 179h156 M36 192h156 M36 205h156 M36 218h156" stroke="#a2b3bf" stroke-width="1.4" fill="none"/><path d="M36 10v208h156" stroke="#22394c" stroke-width="1.4" fill="none"/></svg>
-
-Plot the rows on the second grid with the first count horizontal. Explain how skipping rows changes the distances. Match a line interval to one row on the back.
+Plot these rows on the second grid with the first count horizontal. Explain how skipping rows changes the distances. Match a line interval to one row on the other side.
 
 | First count | Second count |
 |---|---|
@@ -21,14 +19,4 @@ Plot the rows on the second grid with the first count horizontal. Explain how sk
 | 9 | 12 |
 | 15 | 20 |
 
-
-
-<svg xmlns="http://www.w3.org/2000/svg" width="258" height="298" viewBox="0 0 258 298" style="max-width:100%;height:auto" role="img" aria-label="Work diagram"><path d="M36 10v260 M49 10v260 M62 10v260 M75 10v260 M88 10v260 M101 10v260 M114 10v260 M127 10v260 M140 10v260 M153 10v260 M166 10v260 M179 10v260 M192 10v260 M205 10v260 M218 10v260 M231 10v260 M244 10v260 M36 10h208 M36 23h208 M36 36h208 M36 49h208 M36 62h208 M36 75h208 M36 88h208 M36 101h208 M36 114h208 M36 127h208 M36 140h208 M36 153h208 M36 166h208 M36 179h208 M36 192h208 M36 205h208 M36 218h208 M36 231h208 M36 244h208 M36 257h208 M36 270h208" stroke="#a2b3bf" stroke-width="1.4" fill="none"/><path d="M36 10v260h208" stroke="#22394c" stroke-width="1.4" fill="none"/></svg>
-
-
-
-__________________________________________
-
-Use the back for more space.
-
-__________________________________________
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="376" viewBox="0 0 560 376" style="max-width:100%;height:auto" role="img" aria-label="Two blank grids, 12 by 16 squares and 16 by 20 squares"><text x="30" y="16" font-family="sans-serif" font-size="15">First grid</text><path d="M30 90v256 M46 90v256 M62 90v256 M78 90v256 M94 90v256 M110 90v256 M126 90v256 M142 90v256 M158 90v256 M174 90v256 M190 90v256 M206 90v256 M222 90v256 M30 90h192 M30 106h192 M30 122h192 M30 138h192 M30 154h192 M30 170h192 M30 186h192 M30 202h192 M30 218h192 M30 234h192 M30 250h192 M30 266h192 M30 282h192 M30 298h192 M30 314h192 M30 330h192 M30 346h192" stroke="#a2b3bf" stroke-width="1.4" fill="none"/><path d="M30 90v256h192" stroke="#22394c" stroke-width="1.4" fill="none"/><text x="272" y="16" font-family="sans-serif" font-size="15">Second grid</text><path d="M272 26v320 M288 26v320 M304 26v320 M320 26v320 M336 26v320 M352 26v320 M368 26v320 M384 26v320 M400 26v320 M416 26v320 M432 26v320 M448 26v320 M464 26v320 M480 26v320 M496 26v320 M512 26v320 M528 26v320 M272 26h256 M272 42h256 M272 58h256 M272 74h256 M272 90h256 M272 106h256 M272 122h256 M272 138h256 M272 154h256 M272 170h256 M272 186h256 M272 202h256 M272 218h256 M272 234h256 M272 250h256 M272 266h256 M272 282h256 M272 298h256 M272 314h256 M272 330h256 M272 346h256" stroke="#a2b3bf" stroke-width="1.4" fill="none"/><path d="M272 26v320h256" stroke="#22394c" stroke-width="1.4" fill="none"/></svg>
