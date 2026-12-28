@@ -22,7 +22,7 @@ By the mid-1800s, British machinery and engineers reached German producers. Rail
 
 Industrialization Spreads, Waltham Museum and Industrial Revolution reference article. Original summary.
 
-The Meiji government commissioned a silk mill at Tomioka. A French adviser helped obtain machinery. The buildings were ready in 1872. Japan’s national library describes women learning skills in government factories and knowledge spreading beyond them. Its account gives no individual worker’s daily schedule.
+The Meiji government commissioned a silk mill at Tomioka. A French adviser helped obtain machinery. The buildings were ready in 1872. Japan’s national library describes women learning skills in government factories and knowledge spreading beyond them.
 
 Japan Tourism Agency and National Diet Library of Japan. Original summary.
 
