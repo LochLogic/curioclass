@@ -20,10 +20,10 @@ credit: Curio Class originals and summaries. Sources and rights below.
 
 **Claim sequence.** A cession transfers a territorial claim.
 
-- 1845. Texas joined the US. Mexico disputed the boundary.
-- 1846. Britain and the US settled their Oregon boundary largely along latitude 49° north.
-- 1848. Mexico ceded western territory by treaty after war.
-- 1853 to 1854. The US and Mexico signed and then completed a purchase south of New Mexico. Planners sought a southern railroad corridor.
+- **1845.** Texas joined the US. Mexico disputed the boundary.
+- **1846.** Britain and the US settled their Oregon boundary largely along latitude 49° north.
+- **1848.** Mexico ceded western territory by treaty after war.
+- **1853 to 1854.** The US and Mexico signed and then completed a purchase south of New Mexico. Planners sought a southern railroad corridor.
 
 *Office of the Historian, Texas, Oregon and Gadsden histories. Paraphrases only.*
 
