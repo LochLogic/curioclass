@@ -217,7 +217,7 @@ s04-X83b,27c236f563ef1162,d1fe772c67cde9e3,math-grade-1-u04-20261222-1,2026-12-2
 s04-X84,f2d47aed62d773de,e51da08500f0163a,math-grade-1-u04-20261214-1,2026-12-14,courses/math-grade-1/u04-4/exit-84.md=be3b0c44298fc1c14.480c9f9f2251e621
 s04-X84b,4fc04d446bd2da9d,811b125cd0271b91,math-grade-1-u04-20261214-1,2026-12-14,courses/math-grade-1/u04-4/exit-84.md=be3b0c44298fc1c14.2b73a5f22bf42b55
 s04-X84c,9add173c0bc6c79c,b5d73f16c02ec8f2,math-grade-1-u04-20261222-1,2026-12-22,courses/math-grade-1/u04-4/d084.md=be3b0c44298fc1c14.8bd2edccf1a21ecc; courses/math-grade-1/u04-4/exit-box-84.md=be3b0c44298fc1c14.c7a3a6834c685046
-s04-X85,b70bf793c1260db3,4f158f634ad8727c,math-grade-1-u04-20261214-1,2026-12-14,courses/math-grade-1/u04-4/exit-85.md=be3b0c44298fc1c14.7eb2588781c1ef9f
+s04-X85,b70bf793c1260db3,4f158f634ad8727c,math-grade-1-u04-20261214-1,2026-12-14,courses/math-grade-1/u04-4/exit-85.md=be3b0c44298fc1c14.de028f2ffa63b3aa
 s04-X85b,14f475f29f127f8a,c8175c186c8b87fb,math-grade-1-u04-20261228-1,2026-12-28,courses/math-grade-1/u04-4/exit-85.md=be3b0c44298fc1c14.77b546a35b1bc288
 s04-X85c,76f08ff1649ddcc7,1d487a5c0912df28,math-grade-1-u04-20261228-1,2026-12-28,courses/math-grade-1/u04-4/d085.md=be3b0c44298fc1c14.d61d10b7f725b02c; courses/math-grade-1/u04-4/exit-box-85.md=be3b0c44298fc1c14.1d09d63e308321a3
 s04-X86,75334277bfa122d8,d5090536d78bce13,math-grade-1-u04-20261214-1,2026-12-14,courses/math-grade-1/u04-4/exit-86.md=be3b0c44298fc1c14.52be135218effc2f
@@ -365,9 +365,9 @@ s07-X131b,0ccd73f4b105d850,306e0fdac9905ae4,math-grade-1-u07-20261222-2,2026-12-
 s07-X132a,d23504c2bdd9f45b,cade33a9793ea0ee,math-grade-1-u07-20261222-2,2026-12-22,courses/math-grade-1/u07-2/exit-132.md=be3b0c44298fc1c14.52a5f33f42e235a7
 s07-X132b,f354620655e04f2f,0984c20edb48f401,math-grade-1-u07-20261222-2,2026-12-22,courses/math-grade-1/u07-2/exit-132.md=be3b0c44298fc1c14.be4927344e512441
 s07-X132c,b6ad3955db8fddeb,ea177a67c938d9b1,math-grade-1-u07-20261222-2,2026-12-22,courses/math-grade-1/u07-2/d132.md=be3b0c44298fc1c14.9c0761cf37c1a814; courses/math-grade-1/u07-2/exit-132.md=be3b0c44298fc1c14.be4927344e512441; courses/math-grade-1/u07-2/exit-box-132.md=be3b0c44298fc1c14.0edf484deb83a435
-s07-X133a,3bda29acb4385ed4,ad063801b21213e6,math-grade-1-u07-20261222-2,2026-12-22,courses/math-grade-1/u07-2/exit-133.md=be3b0c44298fc1c14.a64efbc48f7b4eb7
-s07-X133b,783b03d3e38b5663,25a0d78d593e211e,math-grade-1-u07-20261222-2,2026-12-22,courses/math-grade-1/u07-2/exit-133.md=be3b0c44298fc1c14.014158ae8e705365
-s07-X133c,1b6a8c4605ad5811,d17d73d7d62e130b,math-grade-1-u07-20261222-5,2026-12-22,courses/math-grade-1/u07-2/d133.md=be3b0c44298fc1c14.8173c4fa7099f45b; courses/math-grade-1/u07-2/exit-133.md=be3b0c44298fc1c14.c8ec4b6c16a928b6; courses/math-grade-1/u07-2/exit-box-133.md=be3b0c44298fc1c14.d744274cbc84bc9d
+s07-X133a,3bda29acb4385ed4,ad063801b21213e6,math-grade-1-u07-20261222-2,2026-12-22,courses/math-grade-1/u07-2/exit-133.md=be3b0c44298fc1c14.f20de2f97be0096d
+s07-X133b,783b03d3e38b5663,25a0d78d593e211e,math-grade-1-u07-20261222-2,2026-12-22,courses/math-grade-1/u07-2/exit-133.md=be3b0c44298fc1c14.ef832c32dbbd242c
+s07-X133c,1b6a8c4605ad5811,d17d73d7d62e130b,math-grade-1-u07-20261222-5,2026-12-22,courses/math-grade-1/u07-2/d133.md=be3b0c44298fc1c14.8173c4fa7099f45b; courses/math-grade-1/u07-2/exit-133.md=be3b0c44298fc1c14.a35a23e2c17ee48d; courses/math-grade-1/u07-2/exit-box-133.md=be3b0c44298fc1c14.13dbcabd8805e540
 s07-X133d,03c4f0e0e9a7a183,1ef703524d5e2fe9,math-grade-1-u07-20261228-1,2026-12-28,courses/math-grade-1/u07-2/d133.md=be3b0c44298fc1c14.8173c4fa7099f45b; courses/math-grade-1/u07-2/exit-133.md=be3b0c44298fc1c14.a35a23e2c17ee48d; courses/math-grade-1/u07-2/exit-box-133.md=be3b0c44298fc1c14.794d405d6b7e1eaa
 s07-X134a,3c10cf8bc9191619,b426d11ad58b3625,math-grade-1-u07-20261222-2,2026-12-22,courses/math-grade-1/u07-2/exit-134.md=be3b0c44298fc1c14.0faa2f26848a150a
 s07-X134b,8dd5eaf8875ce7c7,b328415eab027d8f,math-grade-1-u07-20261222-2,2026-12-22,courses/math-grade-1/u07-2/exit-134.md=be3b0c44298fc1c14.c462570aa0dfc354
