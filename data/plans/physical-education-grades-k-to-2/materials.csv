@@ -200,24 +200,25 @@ long rope,191,191 195 197 198 199 200,rope kit,room,Use fixed ends and a separat
 rope bay,191,191 192 193 194 195 196 197 198 199 200,rope kit,room,"Tape or seams, side baskets, first aid, communication, sketch pad and marker.",no
 water place,191,191 192 193 194 195 196 197 198 199 200,rope kit,student,Separate from walking and swinging space.,no
 rope record,191,191 192 193 194 195 196 197 198 199 200,private file,room,record.md. Six sets of five. Carry unscored to 201 and 202.,no
-rope folder,191,191 192 193 194 195 196 197 198 199 200 201,private file,student,"Numbered screen, folder.md, tape, pencil and clips. Precut flaps.",no
+rope folder,191,191 192 193 194 195 196 197 198 199 200 201,private file,student,"Use 30 stock two-pocket folders numbered in roster order, one folder.md guide, six trays of clips and pencils. Screen choices and cover each separately.",no
 stretch picture,191,191 192 193 194 195 196 197 198 199 200,rope kit,room,Reuse courses/physical-education-grades-k-to-2/u15-1/reach.md and the unit 6 body cues.,no
-rope card,191,191 192 193 194 195 196 197 200,rope kit,pair,cues.md. One per pair or trio plus teacher copy. Hide for checks.,no
-rope family note,191,191,rope kit,student,family.md. Send home.,no
-rope faces,193,193,rope kit,student,faces.md. Private point only.,no
-rope chalk,193,193,rope kit,student,chalk.md. One per child plus a teacher copy for retrieval.,no
-rope mara,193,193 194 195,rope kit,student,"mara.md. One per child plus a teacher tray. Show orange and water alone, then toast and water for retries. Save teacher tray for 194 or folded 195.",no
-rope gate,193,193,rope kit,room,gate.md. Reveal at exit only.,no
-rope bag,193,193 194 195,rope kit,student,"bag.md. Duplicate cards. Number two blanks by folder and item for drawings, snack left and drink right. Seal and return on 194 or folded 195.",no
-rope bench,193,193 194 195,rope kit,room,bench.md. After bags close. Save for pending replies.,no
-rope route,196,196 197 198,rope kit,student,route.md. One each plus six group sets. Clip original drawing inside numbered folder and return on 197 or folded 198.,no
-rope pinwheel,196,196 197 198,rope kit,student,"pinwheel.md. Duplicate cards. Number two blanks by folder and item for drawings, snack above drink. Return on 197 or folded 198.",no
-rope signs,196,196 197 198 200,rope kit,group,signs.md. Six sets. Remove cues before watches.,no
-rope ribbon,198,198,rope kit,student,ribbon.md. Private tray revision.,no
-rope sidewalk,199,199 200,rope kit,student,sidewalk.md. Hold clean copies for pending work. For the fresh bend turn the last arrow up and shuffle loose pictures.,no
-rope drinks,199,199 200,rope kit,student,drinks.md. Second array only. Hide before halfway prompt.,no
-rope reminder,199,199 200 201,rope kit,student,reminder.md. Mark after check. Open only after pending answers and private station match. Return on 201.,no
-rope lantern,200,200 201,rope kit,student,lantern.md. Reserve blank toast walk for exit only. Return corrected strip privately on 201.,no
-rope kite,200,200,rope kit,student,kite.md. Guided trail from the left with carrot sticks.,no
-rope flag,200,200 201,rope kit,student,flag.md. Independent retry from the right with a roll. Return marked strips on 201.,no
-rope lantern comparison,200,200,rope kit,group,comparison.md. Prepare one covered kite contrast per five in an accessible format. Hide before flag retry and lantern exit.,no
+rope card,191,191 192 193 194 195 196 197 200,rope kit,pair,cues.md. Print 13 copies for twelve pairs or trios and teacher. Hide for checks.,no
+rope family note,191,191,rope kit,student,family.md. Print 30 to send home.,no
+rope faces,193,193,rope kit,student,faces.md. Top band of 31 uncut pointing sheets with chalk and Mara. Private points.,no
+rope chalk,193,193,rope kit,student,chalk.md. Middle band on the same 31 sheets including teacher copy.,no
+rope mara,193,193 194 195,rope kit,student,"mara.md. Bottom band on the same 31 sheets. Mask all except orange and water, then toast and water. Reuse teacher tray on 194 or folded 195.",no
+rope gate,193,193,rope kit,room,gate.md. One copy for exit only.,no
+rope bag,193,193 194 195,rope kit,student,bag.md. Copy 30 bases and ten grids of 30 cards for duplicate sets. Stack cut. Include 60 blanks numbered by folder and item. Snack left and drink right. Return sealed on 194 or folded 195.,no
+rope bench,193,193 194 195,rope kit,room,bench.md. One copy after bags close. Save for pending replies.,no
+rope route,195,195 196 197 198,rope kit,student,route.md. Prepare 30 bases with seven grids of 30 loose pictures and six group strips on 195. Use on 196. Clip original drawing in numbered folder for 197 or folded 198.,no
+rope pinwheel,196,196 197 198,rope kit,student,pinwheel.md. Copy 30 bases with eight grids of 30 loose pictures and 60 blanks numbered by folder and item. Snack above drink. Return on 197 or folded 198.,no
+rope signs,195,195 196 197 198 200,rope kit,group,signs.md. Stack cut six sets on 195. Use from 196. Remove cues before watches.,no
+rope ribbon,198,198,rope kit,student,ribbon.md. Copy 30 trays and three grids of 30 loose cards. Private revision.,no
+rope sidewalk,198,198 199 200,rope kit,student,"sidewalk.md. Prepare 35 sheets with numbered blanks on 198. Hide until 199. Mark or draw on 30 intact sheets. Match five spare sets to absent children, turn last arrow up and shuffle loose choices for 200.",no
+rope drinks,199,199 200,rope kit,student,drinks.md. Copy 35 sheets with numbered blanks. Mark or draw on 30 intact sheets. Save five for makeup. Second array only. Hide before halfway.,no
+rope reminder,199,199 200 201,rope kit,student,reminder.md. Print 30 and fold in six stacks. Mark after check. Open after pending answers and private station match. Return on 201.,no
+rope lantern,200,200 201,rope kit,student,lantern.md. Copy 30 bases and one grid of 30 toast cards to go with saved drinks. Reserve for exit. Return privately on 201.,no
+rope kite,199,199 200,rope kit,student,kite.md. Prepare 30 paired sheets with flag on 199. On 200 separate in a stack and add one grid of 30 carrot cards to saved drinks. Guided trail from left.,no
+rope flag,199,199 200 201,rope kit,student,flag.md. Second half of the 30 paired sheets prepared on 199. Add one grid of 30 roll cards to saved drinks on 200. Independent retry from right. Return on 201.,no
+rope lantern comparison,200,200,rope kit,group,comparison.md. Six covered kite contrasts in accessible format. Hide before flag retry and lantern exit.,no
+rope drink grids,198,198 200,rope kit,room,"Copy the drink cards from kite.md, flag.md and lantern.md in twelve grids of 30. Hold unseen until 200. Add one food grid per walk before cutting in stacks.",no

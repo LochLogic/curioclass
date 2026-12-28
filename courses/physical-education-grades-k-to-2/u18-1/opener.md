@@ -37,7 +37,7 @@ Take remaining C on 193, bag work on 195 and strip work on 198 before related he
 
 ## Short periods
 
-Where unlabeled use the smaller count at 20 minutes and the larger at 25. Each group holds up to five. Keep slots for smaller classes. For five opening minutes warm up for two and use three for the remaining return. Only spare seconds can fund additional returns. On 200 deduct the minute for away directions first when needed. March in unused time. Never omit children or assume another session. Refer any shortfall before teaching.
+Keep six fives. Drop extra repeats. Split five opening minutes into two to warm up and three to finish repairs. Slow for two minutes. Count every borrowed slot once. Refer shortfalls before teaching. Never omit a group or assume another session.
 
 ## Picture rounds on day 200
 
@@ -47,8 +47,14 @@ For a play priority, watch a kite placement and coach it. Cover the comparison. 
 
 In the five minutes away, spend one looking at the contrast, two fixing the kite choice, one checking it against the model and one covering it and stepping. In the four minutes away take two for a private flag retry, one to clip it and one to compare with the kite model and cover both. Keep the lantern walk hidden for the exit.
 
+## Make the reusable kit
+
+Allow ten minutes for the bay and five for the daily Print schedule. Include six copies of each private grid. Use a numbering copier with repeat image, a stack cutter, stock two-pocket folders and six trays in roster order.
+
+Copy each scene without its card rows. Repeat each card in a five by six grid. Stack grids in pictured order including duplicates, omitting blanks. Cut along grid lines for 30 complete decks. Size cards first. Use half-size route pictures to fit two at the start. Print two blanks in each bag and pinwheel margin with folder number and item letter. Stack cut and deal in order. Clip answers to their sheets and cover them separately.
+
 ## Private choices
 
-Check pictures against family guidance and allergy plans. Use pictures only. Avoid food rankings, diet, body or home questions. Give each child a numbered folder. Cut cards and flaps before class. Tape flap tops to a backing sheet. Screen choices, clip placements and close the folder. For route, pinwheel and lantern strips, cut loose cards close to each picture and reduce those cards to half size. Stack both start cards vertically. Name pictures left to right without hints. For the garden and pinwheel, prepare two blanks per child with folder number and item on the back. Give pencils. Accept a recognizable drawing instead of a printed choice within the same turn. Keep snack left and drink right in the bag, snack above drink at the pinwheel. Keep unclear choices open for private identification before help. For the sidewalk take names privately as scheduled. Offer signs, enlarged cards or usual communication aids. Keep all responses private until everyone has answered.
+Check pictures against family guidance and allergy plans. Use pictures only. Avoid food rankings, diet, body or home questions. Name pictures from left to right. Give pencils for other choices. Clip snack left and drink right in the bag, snack above drink on the route. Draw on numbered blanks. Clarify unclear drawings privately before help. Offer signs, enlarged pictures or usual communication aids.
 
 No contact, elimination, public picks, comparisons, exercise penalties or dress marks. Keep changing private. Offer a reset and access to the school counselor. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
