@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 11.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Keep covered until called. Read aloud. Only people who already know the ending can join the puppet club. Uma is new and has never heard the story. Tell why the rule needs changing in your advice. Explain a fairer rule for Uma's first visit.
+teacher_note: Keep covered until called. Read aloud. Only people who already know the ending can join the puppet club. Uma is new and has never heard the story. Explain why Uma cannot join under this rule and how the club could change it.
 ---
 # Story E6
 
