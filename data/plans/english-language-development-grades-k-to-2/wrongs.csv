@@ -1090,3 +1090,7 @@ s13-P316-2,A corner alone.,,,G,Use the partner’s final answer. Compare with th
 s13-P317-1,A corner alone.,,,G,Offer a turned rectangle. Check for an extended trace.
 s13-P317-2,A color word alone.,,,G,Use the practice rectangle. Accept a length gesture or attached word.
 s13-P320-1,The sun is pretty.,,,D,Use the original club badge vote. Accept a point to the matching row.
+s13-P308-3,Two clouds linked to 14.,,,D,Restore all marks. Match the two pictures and link them to the full vote count.
+s13-P308-4,Two suns linked to 17.,,,D,Restore all marks. Match the two pictures and link them to the full vote count.
+s13-P310-4,I like bells.,,,H,Restore all marks. Match the group picture or name to its full count.
+s13-P310-5,Shakers with 12.,,,H,Restore all marks. Match the group picture or name to its full count.
