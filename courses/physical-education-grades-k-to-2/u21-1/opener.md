@@ -23,7 +23,9 @@ Use shade, water and shorter turns in heat. Move indoors in wet weather. Tap gen
 
 Watch solos before partners. Offer visible beats, seated spot actions, wheeled travel, easy grips and shorter paths. Accept signs, home language and personal communication aids. Follow family, specialist and nurse directions. Stop for symptoms and follow school procedures. Offer rest or a beat role and revisit when cleared. Keep feedback and changing private. Offer a reset and the school counselor. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
 
-Display cue.md on 219 and 220. Give each pair one on 221 and 222. Hide all pictures for exits and remove before final practice on 222 through 224. Use moves.md only on 220. On 224 one teacher sees six groups of five once each for three minutes. Keep review spots in view, facing away and beyond earshot. Finish all responses before feedback.
+Display cue.md on 219 and 220. Give each pair one on 221 and 222. Hide all pictures for exits and remove before final practice on 222 through 224. Use moves.md only on 220.
+
+On 224 one teacher visits six groups of five for three minutes each. Stagger starts so each dancer plans silently for at least 15 seconds before a 30-second watch. Keep review spots in sight, facing away beyond earshot. Finish all responses before feedback.
 
 ## Short periods
 
@@ -51,7 +53,7 @@ At 27 minutes drop only the extra round named on the day. For 20 to 25 minutes u
 
 **223.** Allow 30 seconds each for the heel question and scan, then the speed signal and correction. After retry, give everyone one minute to order moves with scarves or strips. During three minutes of paused solo repeats record both orders for each of ten pairs outside today's conduct watch. Take 15 seconds per pair plus 30 total to shift. Keep those orders. During paired teaching record the last five pairs and both restarts in three minutes. Revisit silence in minute four.
 
-**224.** Use one minute for spacing, the stop and both movement prompts read separately, then one for the lane test. Keep recall private after each solo.
+**224.** Give spacing, objects and stop 20 seconds, prompts and taps 40, then test lanes for one minute. Keep private recall after each solo.
 
 **225.** Return cues while others retry on spots. Keep one minute for support and two each for the priority and another check cue. Start On your own with one minute of new dances alone. For a remaining 223 cue, retry the original three moves in order and describe each while repairing the cue. Otherwise describe travel, a spot move and a scarf action in one moving sentence, varying pace if secure. Add any extra solo minute here. Allow 30 seconds for water and lane clearance. Everyone continues independently. Hear six messages at 15 seconds each plus five to switch. Scan twelve other pairs for seven seconds each and finish notes in six seconds. Leave unheard messages pending.
 
