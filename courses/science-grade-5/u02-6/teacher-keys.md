@@ -44,7 +44,7 @@ Does not yet: Energy circles from owl waste through soil into grass.
 
 A 32 g gain exceeds 2 g soil loss. Soil-free growth retains minerals; controlled air evidence supports air. Chiefly air/water supply matter; sunlight supplies energy. Exact fractions and mineral necessity remain untested.
 
-Components: links all three comparisons to chief air/water inputs | distinguishes light energy
+Components: links all three comparisons to chief air/water inputs | distinguishes light energy and retains mineral inputs
 
 Meets: The 32 g gain exceeds 2 g soil loss. Soil-free growth with minerals and changed growth under controlled air support air and water. Light supplies energy.
 

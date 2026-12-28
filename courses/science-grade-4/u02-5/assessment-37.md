@@ -10,7 +10,7 @@ credit: ours
 
 Name: ____
 
-Invented for practice. An unnamed river facility supplies lighting. After a passage is added, some fish travel upstream. The dam and reservoir stay in place. Use both sources to revise its energy-and-effects model, showing the improvement and remaining effects.
+Invented for practice. An unnamed river facility supplies lighting. After a passage is added, some fish travel upstream. Flooded habitat remains. Use both sources to revise its energy-and-effects model, showing the improvement and remaining effects.
 
 | Model component | My supported labels and arrows |
 |---|---|

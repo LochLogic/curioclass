@@ -37,7 +37,7 @@ Wrong: Show the same blank card for both meanings. Error U.
 
 Answer: B passes: five correct within 35 seconds in both conditions. A passes quiet but fails conversation accuracy despite being faster. My new code has no results, so it cannot yet outrank B. Check its feasibility against paper/no-power/no-shouting limits.
 
-Look for: Look for all three systems, accuracy and duration in both conditions. The child need not repeat the paper, power and shouting limits. Do not invent results for the new code.
+Look for: Look for all three systems, accuracy and duration, both conditions and limits. Do not invent results for the new code.
 
 Wrong: A wins because it is fastest. Error S.
 
@@ -45,7 +45,7 @@ Wrong: A wins because it is fastest. Error S.
 
 Answer: Test five messages in quiet and five with conversation at identical positions. Keep an agreed message list. Record each decoded meaning and whole-second elapsed duration. Check five correct within 35 seconds in each condition. Retain failed trials.
 
-Look for: Look for both conditions, something kept the same (such as the positions), decoded accuracy and elapsed duration. The child need not repeat the success rules. An untested proposal has no claimed performance.
+Look for: Look for both conditions, something kept the same (such as the positions), decoded accuracy, elapsed duration and both success rules. An untested proposal has no claimed performance.
 
 Wrong: One quiet success proves it works in every condition. Error T.
 
@@ -69,15 +69,15 @@ Wrong: A black cell can go anywhere because order does not matter. Error U.
 
 Answer: Voice is encoded as ordered digits, transmitted, then decoded with an agreed rule to recover voice. Digital information can travel far with little loss when digits and order are preserved.
 
-Look for: Look for encoding into digits and decoding into sound. The agreed rule and travel with little loss are not required. No device or voice recording required.
+Look for: Look for encoding into digits and decoding into sound. No device or voice recording required.
 
 Wrong: Digits become any voice without a decoding rule. Error U.
 
 ## C-E74-question
 
-Answer: Does a heavier cylinder at the same speed move the same panel farther? Keep speed, panel and surface unchanged. Accept any one changed condition except speed, tied to motion or sound.
+Answer: Does rolling the same cylinder faster make the same panel move farther after contact? Keep cylinder, panel and surface unchanged. Other speed questions tied to observable motion or sound count.
 
-Look for: Look for one changed condition other than speed and an observable collision effect; best or nicest alone is not observable.
+Look for: Look for changed speed and observable collision effect; best or nicest alone is not observable.
 
 Wrong: Which speed is nicest? Error C.
 

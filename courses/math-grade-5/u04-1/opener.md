@@ -19,7 +19,7 @@ A share is named by the whole. In 1/3 ÷ 4, each third is cut into 4 parts. The 
 
 ## Before day 42
 
-Fold three sheets of paper into fourths. Cut 32 equal paper strips for day 42, and 16 for each later day. Copy the family note. Write the class names on the Unit 4 Record a day or more ahead, about 3 minutes.
+Fold three sheets of paper into fourths. Cut 16 equal paper strips for day 42, and 8 for each later day. Copy the family note. Write the class names on the Unit 4 Record a day or more ahead, about 3 minutes.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |

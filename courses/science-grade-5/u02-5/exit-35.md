@@ -13,7 +13,7 @@ Name: ____________________
 
 **s02-X35**
 
-Invented for practice. A chick eats grain. Nearby, a plant grows a new leaf. Name two things the chick's body does with the matter in the grain. Name one thing it does with the energy. Tell how the energy got from the sun into the grain.
+Invented for practice. A chick eats grain. Nearby, a plant grows a new leaf. Explain how food supplies the chick's growth and repair material. Include energy and its original source.
 
 ________________________________________________________________
 

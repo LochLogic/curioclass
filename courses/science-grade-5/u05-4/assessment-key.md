@@ -21,23 +21,23 @@ Water/land named (1); bank-to-stream transport (1); deposition (1); both observe
 
 Look-fors: parts 1 | transport 1 | deposition 1 | observed changes 2 | annotation 1
 
-Meets: Drawn water/land labels; bank -> carried grains -> beach arrows. The stream cut grains from the bank and left them on the beach, which grew wider. | Not yet: Only water and land labels, without arrows or explanation. (A)
+Meets: Drawn water/land labels; bank -> carried grains -> beach arrows. The stream removes bank grains and deposits them where the beach grows. | Not yet: Only water and land labels, without arrows or explanation. (A)
 
 ## s05-Q1b: 1 points
 
-Waves transport land material, consistent with the missing path sand (1).
+Waves transport land material, consistent with the moved grains (1).
 
 Look-fors: water-land action 1
 
-Meets: Moving ocean water carried the path sand away. | Not yet: Land, water, air. (A)
+Meets: Moving ocean water carries cliff grains. | Not yet: Land, water, air. (A)
 
 ## s05-Q1c: 1 points
 
-Ocean water provides habitat for the sea stars (1).
+Coastal water provides habitat for fish and submerged plants (1).
 
 Look-fors: water-life habitat 1
 
-Meets: Ocean water gives sea stars a place to live. | Not yet: Land, water, air. (A)
+Meets: Coastal water supplies habitat for these living things. | Not yet: Land, water, air. (A)
 
 ## s05-Q1d: 1 points
 
@@ -53,7 +53,7 @@ One specific observation supports its matching two-system explanation (1).
 
 Look-fors: specific evidence link 1
 
-Meets: Half the path is gone after high waves; this supports water carrying land material. | Not yet: Land, water, air. (A)
+Meets: Cliff grains move after wave strikes; this supports water carrying land material. | Not yet: Land, water, air. (A)
 
 ## s05-Q2a1: 3 points
 

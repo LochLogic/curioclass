@@ -23,7 +23,7 @@ In 1/2 × 3/5, each of the three fifths is cut in half. The whole then has 10 eq
 
 ## Before day 32
 
-Print each board page once, and cover each picture until its turn. Copy each sheet on two sides, and cut the exit slips. For day 32, cut two equal paper strips for the first lesson and 62 more for the small groups on later days. For day 33, cut 32 paper squares from one stack. For day 34, cut 30 more: 15 for that day and 15 for day 37. Any scrap paper works.
+Print each board page once, and cover each picture until its turn. Copy each sheet on two sides, and cut the exit slips. For day 32, cut two equal paper strips for the first lesson and 33 more for the small groups on later days. For day 33, cut 32 paper squares from one stack. For day 34, cut 10 more. Any scrap paper works.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |

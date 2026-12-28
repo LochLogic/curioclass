@@ -21,13 +21,10 @@ ________________________________________________________________
 
 ## Cord, day 64
 
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Earth disk with two cords at one slanted site. Cord 1 hangs free from a support. Cord 2 is tied at both ends along a rail."><g fill="none" stroke="#111" stroke-width="2"><circle cx="340" cy="150" r="90"/><circle cx="340" cy="150" r="3" fill="#111"/><path d="M300,69 L268,8 L232,42" stroke-width="4"/><path d="M232,42 L258,68"/><circle cx="263" cy="73" r="7" fill="#111"/><path d="M160,60 L160,190" stroke-width="6"/><path d="M160,75 H180 V175 H160"/><text x="350" y="156" fill="#111" stroke="none" font-size="20">center</text><text x="440" y="235" fill="#111" stroke="none" font-size="20">Earth</text><text x="140" y="35" fill="#111" stroke="none" font-size="20">Cord 1</text><text x="190" y="130" fill="#111" stroke="none" font-size="20">Cord 2</text><text x="100" y="215" fill="#111" stroke="none" font-size="20">rail</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Correct centerward arrow at one slanted practice site"><g fill="none" stroke="#111" stroke-width="2"><circle cx="300" cy="125" r="95"/><text x="275" y="135" fill="#111" stroke="none" font-size="20">center</text><circle cx="233" cy="58" r="5" fill="#111"/><path d="M233,58 L276,101 M273.1715728752538,89.68629150101523 L276,101 L264.68629150101526,98.17157287525382"/><text x="10" y="35" fill="#111" stroke="none" font-size="20">practice site</text><text x="365" y="225" fill="#111" stroke="none" font-size="20">Earth</text></g></svg>
+At this slanted site, free weight hangs inward. Another cord is tied along a rail.
 
-At this slanted site, cord 1 hangs free with a weight. Cord 2 is tied at both ends along a rail.
-
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200" role="img" aria-label="Cord held sideways by a hand above local ground"><g fill="none" stroke="#111" stroke-width="2"><path d="M60,165 H540"/><path d="M200,165 V30" stroke-width="4"/><path d="M200,30 L330,70"/><circle cx="337" cy="72" r="7" fill="#111"/><rect x="346" y="56" width="60" height="32" rx="10"/><text x="354" y="78" fill="#111" stroke="none" font-size="20">hand</text><text x="215" y="25" fill="#111" stroke="none" font-size="20">Cord held sideways by a hand</text><text x="60" y="187" fill="#111" stroke="none" font-size="20">local ground</text></g></svg>
-
-Signal one for cord 1 or two for cord 2.
+Signal one for the first cord or two for the second.
 
 [[s04-P64-free]]
 

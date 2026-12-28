@@ -26,12 +26,10 @@ Tumult means noise. Contrite means sorry for wrongdoing.
 
 Callousness means lack of concern. The essay extends the warning to whole peoples pursuing wealth and power. This is an independent critique.
 
-Mark an image or example in each. Begin your account twice with different details.
+Mark an image or example in each. Use the writing task on the student page.
 
 First opening ______________________
 
 Second opening ______________________
-
-What changed? ______________________
 
 Public domain texts. Tagore selection ends inside a sentence.

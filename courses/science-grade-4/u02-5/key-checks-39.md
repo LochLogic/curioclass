@@ -27,15 +27,15 @@ Wrong: The same toy always has equal motion energy. Error A.
 
 ## C-E39-question
 
-Answer: Does a heavier toy at the same speed move the gate farther? Keep speed, gate and surface unchanged. Accept any one changed condition except speed, tied to an observable effect.
+Answer: Does changing this toy from slower to faster increase gate movement after contact? Keep toy, gate and surface unchanged. Accept other speed questions with observable transfer effects.
 
-Look for: Look for one changed condition other than speed and an observable collision outcome. One category for the whole question.
+Look for: Look for changed speed and observable collision outcome. One category for the whole question.
 
 Wrong: Which speed is nicest? Error C.
 
 ## C-E39-predict
 
-Answer: Compared with a faster repeat, predict less gate motion. The toy loses motion energy as it slows, transferring energy to gate motion, sound and slight warming of objects and air. Retain motion energy for any continuing motion. Warming is account-based, not measured here.
+Answer: Compared with a faster repeat, predict less gate motion and usually quieter sound. The toy loses motion energy as it slows, transferring energy to gate motion, sound and slight warming of objects and air. Retain motion energy for any continuing motion. Warming is account-based, not measured here.
 
 Look for: Look for both objects and motion-energy changes, slower/faster comparison and sound/warming destinations. One category per component.
 

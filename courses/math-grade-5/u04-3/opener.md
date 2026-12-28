@@ -27,14 +27,14 @@ No one learns to flip a fraction in this unit.
 
 ## Before day 49
 
-Cut 16 equal paper strips for day 49, 48 for day 50, 24 for day 52 and about 30 for day 54. One sheet of paper makes 8 strips. Copy each check sheet and its large print the day before it is used. Keep the two sheets apart, and do not staple them.
+Cut 8 equal paper strips for day 49, 24 for day 50, 12 for day 52 and about 30 for day 54. One sheet of paper makes 8 strips. Copy each check sheet and its large print the day before it is used. Keep the two sheets apart, and do not staple them.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
-| 49 | Rewrite, Then Multiply | exit slip, 16 strips, boards, the day 48 slips |
-| 50 | Multiply or Divide? | exit slip, 48 strips, boards, Facts Card, the day 49 slips |
+| 49 | Rewrite, Then Multiply | exit slip, 8 strips, boards, the day 48 slips |
+| 50 | Multiply or Divide? | exit slip, 24 strips, boards, Facts Card, the day 49 slips |
 | 51 | Unit 4 Check, Sheet 1 | exit slip, large print, boards, the day 50 slips |
-| 52 | Sheet 1 again, then Card Choices | exit slip, colored pencils, 24 strips, boards, the day 51 slips |
+| 52 | Sheet 1 again, then Card Choices | exit slip, colored pencils, 12 strips, boards, the day 51 slips |
 | 53 | Unit 4 Check, Sheet 2 | large print |
 | 54 | Repair Boxes | exit page, folders, boards, colored pencils, strips, grid paper, scrap paper, Board Page, the short answers on a covered board |
 

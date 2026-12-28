@@ -1,7 +1,0 @@
-STATUS: PASS
-RIPPLE: none
-
-Assessment comparison scenes, day 97 marking and maps, day 99 retry wording.
-
-<!-- read-kind delta -->
-<!-- read-hashes {"section:science-grade-5:5.4": {"docs/courses/science-grade-5/u05-4.md": "d5a5baf5749a826c", "courses/science-grade-5/u05-4/access-components.md": "10bcad6ec8039c9d", "courses/science-grade-5/u05-4/assessment-key.md": "5da4e1e6ae07eb76", "courses/science-grade-5/u05-4/assessment.md": "7375188b516b4cd0", "courses/science-grade-5/u05-4/consensus-stations.md": "47694a942b98dc63", "courses/science-grade-5/u05-4/exit-key.md": "91197a221b3821c2", "courses/science-grade-5/u05-4/handoff.md": "e49398e122b9bff3", "courses/science-grade-5/u05-4/held-evidence-96.md": "06ffbae5cf518838", "courses/science-grade-5/u05-4/held-exits.md": "0969060ee7d878d6", "courses/science-grade-5/u05-4/opener.md": "42084acf33923864", "courses/science-grade-5/u05-4/repair-key.md": "ae71c62095292782", "courses/science-grade-5/u05-4/repair-packets.md": "fb53da91716b8ac1", "courses/science-grade-5/u05-4/retry-access.md": "bccbddca504eb705", "courses/science-grade-5/u05-4/retry-air.md": "871d28fe8d522bd6", "courses/science-grade-5/u05-4/retry-distribution.md": "2b15d142528ea010", "courses/science-grade-5/u05-4/retry-key.md": "13a8b8c6d071d67d", "courses/science-grade-5/u05-4/retry-salt.md": "f5230e25fdcc979a", "courses/science-grade-5/u05-4/retry-systems.md": "36957160bad146b7"}} -->

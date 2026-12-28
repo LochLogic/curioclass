@@ -728,16 +728,3 @@ s16-E2,Mo waits all day.,,,B,Credit directing Mo to another trusted adult for he
 s16-E2,Mo stops with a friend and rules out adults.,,,E,Credit directing Mo to another trusted adult for help at any staffed stop. Any different grown-up the child picks counts. Accept a drawing or a directed mark or route with the new listener clear. Use the stated first report regardless of item 1.
 s16-E3,You had to say stop first.,,,C,Accept any reply that removes blame from Inez even though she stayed quiet. No explanation required.
 s16-E4,Her teacher likes music.,,,D,"Credit something another trusted adult could do for Inez now, such as listen, stay with her or keep her safe, or that another adult may act when the first telling did not bring help. Accept any trusted adult. Saying only that Inez needs help or will get help repeats the scene and is insufficient."
-s17-X81a,Luz tells everyone at the table.,,,C,"Keep the news from other children. Allow changing topics, staying quiet about it or asking for trusted help with a worry."
-s17-X81b,Because books are fun.,,,E,Link the choice to Ari's request or control of the news. A book alone needs clarification. Judge the reason separately. Clarify unclear links privately. Use E only for a confirmed unrelated reason.
-s17-E1a,"Um, maybe.",,,A,Communicate a clear refusal or redirect without sharing the detail. A polite phrase is optional.
-s17-E1b,Because the fair is busy.,,,E,Connect the reply to keeping the detail private or Ren choosing whether to share. Judge the reason separately. Clarify unclear links privately. Use E only for a confirmed unrelated reason.
-s17-E2,Now I have to tell because Kit asked twice.,,,B,"Accept any way to maintain privacy, including repeating, leaving or seeking trusted help. Judge independently even if the first reply was unclear."
-s17-E3a,Jay stays close to talk.,,,C,Give Inez room by any workable move. A promise while staying close is insufficient.
-s17-E3b,That chair is nicer.,,,E,Connect space to the request or to comfort from having the room Inez wanted. Judge the reason separately. Clarify unclear links privately. Use E only for a confirmed unrelated reason.
-s17-E4,They have to lose them together.,,,D,Allow different times for losing teeth despite equal age. A counterexample works. A bare no needs clarification.
-s17-P81-1,Only if you explain your family.,,,x,Welcome the child without demanding a family explanation. Accept a clear invitation by gesture.
-s17-P81-2,Bodies never change.,,,x,Accept a change as children grow or the idea that changes have different timing.
-s17-P81-3,Go in anyway.,,,C,Accept listening and following a request for privacy.
-s17-P81-4,Any friend who asks.,,,x,Maya decides whether to share with friends. A worry can always go to a trusted adult.
-s17-P81-5,Give in because someone asked again.,,,B,Point to repeating the limit in this script. Moving away or seeking help right away is also safe. Model the repeat without requiring it before help.

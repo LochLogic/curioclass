@@ -14,15 +14,15 @@ Keep private; name in Before class. Never include in student printing.
 
 Case A: the same dots before and after, closer together while the cushion is flat; the sealed cushion still holds the air. Case B: dots of the solid spread through the water; clear water does not mean the solid is gone. Each case earns four points: retained matter, explanatory arrangement, unseen scale and an explanation linked to the evidence. 8 points in all.
 
-Look-fors: Case A, retained matter: the same dots in the cushion before and after, none vanish | Case A, arrangement: the dots are closer together in less space while flat | Case A, unseen scale: dots stand for parts too small to see, not visible grains | Case A, evidence: the explanation uses the sealed cushion to say the air is still there | Case B, retained matter: dots of the solid are drawn after it spreads, not gone | Case B, arrangement: the dots of the solid are spread through the water | Case B, unseen scale: dots are smaller than any grain; clear water does not mean nothing is there | Case B, evidence: the explanation uses the sealed pouch to say the solid is still inside the clear water
+Look-fors: Case A, retained matter: the same dots in the cushion before and after, none vanish | Case A, arrangement: the dots are closer together in less space while flat | Case A, unseen scale: dots stand for parts too small to see, not visible grains | Case A, evidence: the explanation uses the sealed, flattened cushion to say the air is still there | Case B, retained matter: dots of the solid are drawn after it spreads, not gone | Case B, arrangement: the dots of the solid are spread through the water | Case B, unseen scale: dots are smaller than any grain; clear water does not mean nothing is there | Case B, evidence: the explanation uses the sealed pouch and the clear water to say the solid is still inside
 
-Samples: The cushion has the same dots before and after, closer together when it is flat. It is still sealed, so the air is still inside. In the pouch, dots of the solid spread through the water. The pouch is still sealed, so the solid is still inside. Each dot stands for a part too small to see. | Nothing remains inside either.
+Samples: Dots stand for parts smaller than grains. The cushion keeps all its parts in less space. The solid's parts spread through the water. Becoming clear does not prove disappearance. | Nothing remains inside either.
 
 ## s01-E2
 
 The empty scale is zeroed, the whole pouch is weighed, a whole-gram value holds on the second reading, and the comparison says the matter was kept, within the limit of a scale that reads whole grams. 4 points, one for each. Score the child's actual readings and reasoning, not exact agreement.
 
-Look-fors: zeroes the empty scale before weighing | weighs the whole pouch, not only the water | records a stable whole-gram value that holds on a second reading | says what the comparison shows about retained matter
+Look-fors: zeroes the empty scale before weighing | weighs the whole pouch, not only the water | records a stable whole-gram value that holds on a second reading | says what the comparison shows about retained matter, with the limit of the scale
 
 Samples: I zeroed the scale. The whole dry pouch settled at 104 g on two readings, matching the earlier 104 g. No change was detected within the scale's whole-gram limit, so the readings support retained matter through warming. | I weighed only the water.
 

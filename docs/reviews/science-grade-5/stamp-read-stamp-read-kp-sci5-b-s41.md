@@ -1,7 +1,0 @@
-STATUS: PASS
-RIPPLE: none
-
-Clearer asks in the named items, or a part no question asked for is no longer scored. Keys and plan match. Nothing else changed. Items X63 and X65.
-
-<!-- read-kind delta -->
-<!-- read-hashes {"section:science-grade-5:4.1": {"docs/courses/science-grade-5/u04-1.md": "c2c3c283c2ef82d4", "courses/science-grade-5/u04-1/actual-log.md": "2202d34f017c66ce", "courses/science-grade-5/u04-1/argument-fragments.md": "7b4fd2afc894e4da", "courses/science-grade-5/u04-1/australia-diagram.md": "9989a64a8de159b7", "courses/science-grade-5/u04-1/daylight-strips.md": "abc8b3cd8e65d38e", "courses/science-grade-5/u04-1/drop-cord-records.md": "9797e4f6a31f42fa", "courses/science-grade-5/u04-1/earth-disk.md": "32c1cc5093936ee9", "courses/science-grade-5/u04-1/evidence-chart.md": "04bd25c9e6f4f1e7", "courses/science-grade-5/u04-1/exits.md": "de70779c1b7047bb", "courses/science-grade-5/u04-1/family.md": "6850f14e0c12432c", "courses/science-grade-5/u04-1/force-arrow-cards.md": "079f28c1552a16c3", "courses/science-grade-5/u04-1/opener.md": "0b8f4dd45b0fb735", "courses/science-grade-5/u04-1/readiness-contrasts.md": "6a2a4b90268287b4", "courses/science-grade-5/u04-1/readiness.md": "96d44160de73c50f", "courses/science-grade-5/u04-1/record.md": "3554707e9fec2473", "courses/science-grade-5/u04-1/shadow-puzzle.md": "b57d33ad7f874786", "courses/science-grade-5/u04-1/sun-moon-strips.md": "43d9fe06487fabcf", "courses/science-grade-5/u04-1/teacher-only-answer-keys.md": "16269d0923948165"}} -->
