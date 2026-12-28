@@ -363,3 +363,89 @@ s03-S2b,333 1/3%.,F(18000;54),1000/3,H,Reverses part and whole when finding the 
 s03-S3a1,350/127 centimeters.,F(700;254),350/127,C,Uses the conversion factor in reverse.
 s03-S3a2,64.516 inches.,254*254/1000,64.516,C,Uses the conversion factor in reverse.
 s03-S3b,15 meters.,75//5,15,E,Drops time from the unit when dividing distance by time.
+s03-P40-1,28 minutes.,12+16,28,B,Adds sixteen to both amounts.
+s03-P40-2,6/15 labels per minute.,F(6;15),2/5,A,Reverses the quotient without switching units.
+s03-P40-3,25 square units.,23+2,25,x,Adds lengths instead of multiplying.
+s03-P40-4,8/12 minute per crate.,F(8;12),2/3,A,Divides crates by minutes but names time per crate.
+s03-P40-5,13 knots at ten minutes.,,,x,Changes just one count.
+s03-P40-6,13/5 minutes per knot.,F(13;5),13/5,A,Gives the number of knots per minute with the units reversed.
+s03-P40-7,29/12 minutes per bow.,F(29;12),29/12,A,Divides in the other order.
+s03-P40-8,Each batch takes 1.5 minutes.,,,x,Treats a crate as a batch.
+s03-P40-9,The smaller total always wins.,,,K,Ignores what each amount buys.
+s03-P41-1,0.02 centimeter.,2/100,0.02,C,Divides the meter count by 100.
+s03-P41-2,18 square units.,13+5,18,x,Adds lengths instead of multiplying.
+s03-K41-3,30000 meters.,300*100,30000,C,Multiplies the centimeter count by 100.
+s03-P41-4,Starts the second reading at a different point.,,,x,Measures two different spans.
+s03-P41-5,Chooses an inch just because the ruler shows inches.,,,x,Does not compare gaps.
+s03-P41-6,Compares 18 to both ones.,,,x,Ignores unlike units.
+s03-P41-7,25000 meters.,250*100,25000,C,Uses the conversion factor backward.
+s03-P41-8,Picks the shorter object automatically.,,,x,Ignores distance from the target.
+s03-P41-9,31 inches.,19+12,31,x,Adds the lengths instead of comparing them.
+s03-P42-1,5 lime and 14 water.,2+3|11+3,5|14,B,Adds three to each quantity.
+s03-P42-2,66 square units.,22*3,66,x,Uses the full parallelogram.
+s03-K42-3,2/3 of a clip.,F(2;3),2/3,C,Divides when counting smaller units.
+s03-P42-4,Two long steps and five singles with gaps.,,,x,Skips part of the length.
+s03-P42-5,The far end moves when the unit changes.,,,x,Changes the span.
+s03-P42-6,1.27 centimeters for two inches.,254/200,1.27,C,Halves the centimeter count instead of doubling it.
+s03-P42-7,5/4 of a container.,F(5;4),5/4,C,Divides by four going to smaller units.
+s03-P42-8,The complete steps cover everything.,,,x,Discards the remainder without noticing the changed endpoint.
+s03-P42-9,Half an inch.,F(6;12),1/2,C,Divides by twelve instead of multiplying.
+s03-P43-1,19 knots and 8 loops.,17+2|6+2,19|8,B,Adds two to both counts.
+s03-P43-2,22 square units.,19+3,22,x,Adds lengths instead of multiplying.
+s03-K43-3,11/3 feet.,F(11;3),11/3,C,Divides the yard count by three.
+s03-P43-4,1584 feet.,132*12,1584,C,Multiplies the inch count by twelve.
+s03-P43-5,39 feet give 3.25 inches.,39/12,3.25,C,Divides the foot count by twelve.
+s03-P43-6,153 yards.,51*3,153,C,Multiplies instead of grouping.
+s03-P43-7,8 inches.,,,x,Retains the starting unit.
+s03-P43-8,Multiply 468 by twelve for feet.,468*12,5616,C,Applies the forward factor again.
+s03-P44-1,4/3.,F(4;3),4/3,x,Reverses dividend and divisor.
+s03-P44-2,10 groups.,,,x,Stops after the first partial quotient.
+s03-P44-3,24 square units.,16*1.5,24,x,Uses the full parallelogram.
+s03-P44-4,120.,10*12,120,x,Uses only ten groups.
+s03-K44-5,"No, because $26 exceeds $3.",,,K,Compares a pack price with a single price.
+s03-P44-6,4 meters.,52//13,4,E,Drops the time unit.
+s03-P44-7,"No, because $16 exceeds $1.",,,K,Compares the package with a single stamp.
+s03-P44-8,1/6 meter per second.,F(11;66),1/6,A,Swaps the quotient but keeps the speed unit.
+s03-P44-9,$0.50 per pin.,17/34,0.5,A,Uses pins per dollar as dollars per pin.
+s03-P44-10,Raising the stamp limit rules out the pack.,,,x,Moves the limit the wrong way.
+s03-P44-11,Half an inch.,F(6;12),1/2,C,Divides by twelve instead of multiplying.
+s03-P45-1,$0.50 per tag.,11/22,0.5,A,Uses tags per dollar as dollars per tag.
+s03-P45-2,30 square units.,27+3,30,x,Adds lengths instead of multiplying.
+s03-K45-3,One second matches 2/5 meter.,F(2;5),2/5,A,Swaps the rates without swapping the reference.
+s03-P45-4,17/6 minutes per knot.,F(17;6),17/6,A,Swaps labels without reversing the quotient.
+s03-P45-5,"Stamp, because the rate measures time for one stamp.",,,A,Reverses the reference.
+s03-P45-6,11/7 minutes per bead.,F(11;7),11/7,A,Gives beads per minute with reversed units.
+s03-P45-7,5/19 centimeter per section.,F(5;19),5/19,A,Uses sections per centimeter.
+s03-P45-8,Changes only the plural ending.,,,x,Keeps the same reference.
+s03-P45-9,The pack fails because $26 exceeds $3.,,,K,Compares unlike amounts.
+s03-P46-1,17:6.,,,x,Keeps the original order.
+s03-P46-2,130 square units.,26*5,130,x,Uses the full parallelogram.
+s03-K46-3,Pairs 3 with 16.,,,x,Matches different positions.
+s03-P46-4,24:3.,,,x,Scales only the first amount.
+s03-P46-5,26:4.,,,x,Doubles the first entry alone.
+s03-P46-6,Both fit because both start with 26.,,,x,Ignores the second entry.
+s03-P46-7,68:5.,,,x,Changes one entry only.
+s03-P46-8,13/4 for the reverse order.,F(13;4),13/4,A,Keeps the old quotient when reversing the labels.
+s03-P46-9,5/2 seconds.,F(5;2),5/2,A,Uses the distance per second as time per meter.
+s03-P47-1,15:13.,13+2|11+2,15|13,B,Adds two to both entries.
+s03-P47-2,23.5 square units.,1.5+22,23.5,x,Adds lengths instead of multiplying.
+s03-K47-3,24 meters per second.,8*3,24,D,Keeps the divisor after accumulating distance.
+s03-K47-4,5 meters.,20//4,5,E,Names a length without a time unit.
+s03-P47-5,5 seconds.,30//6,5,x,Drops the last three meters.
+s03-P47-6,52 meters per second.,13*4,52,D,Keeps the time divisor.
+s03-P47-7,7 meters.,77//11,7,x,Names the number of jumps as a length.
+s03-P47-8,9 kilometers per hour.,18//2,9,D,Reports the distance as a speed.
+s03-P47-9,Both are measured in meters alone.,,,E,Drops time from the speed label.
+s03-P47-10,Both changes keep the ratio.,,,B,Accepts equal addition as scaling.
+s03-P48-1,44:24.,46-2|26-2,44|24,B,Subtracts two from each entry.
+s03-P48-2,48 square units.,32*1.5,48,x,Uses the full parallelogram.
+s03-K48-3,Buy five because $3 is less than $4.50.,,,x,Ignores the extra notebooks in a whole pack.
+s03-P48-4,Choose the $9 pack because it costs less.,,,K,One small pack supplies too few.
+s03-P48-5,Pay $8.25 for part of the large spool.,11*3/4,8.25,x,Assumes partial spools are sold.
+s03-P48-6,Two packs for $26.,2*13,26,x,Rounds down and leaves the desk short.
+s03-P48-7,Choose a pair because $6 is less than $11.,,,K,Compares the cost of one pair with the large spool without checking the length.
+s03-P48-8,24 meters per second at the end.,8*3,24,D,Keeps time in the distance unit.
+s03-P48-9,Meters.,,,E,Omits time from the speed.
+s03-P48-10,$51 for three packs.,3*17,51,x,Rounds down despite the shortage.
+s03-P49-1,20:14.,17+3|11+3,20|14,B,Adds three to each entry.
+s03-P49-2,27 square units.,23+4,27,x,Adds lengths instead of multiplying.
