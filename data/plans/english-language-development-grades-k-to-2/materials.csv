@@ -642,22 +642,22 @@ tile repair,320,320,table folder,pair,courses\english-language-development-grade
 tile roster,317,317 318 319 320,table folder,room,courses\english-language-development-grades-k-to-2\u13-1\roster.md. Use three copies. Move names when a visit shifts. Check one visit per child.,no
 tile record,299,299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\record.md. One private teacher copy per child.,no
 tile family,299,299,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\family.md. Send home on day 299.,no
-tile x299,299,299,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x299.md. Hold apart until the exit. Read all words aloud.,no
-tile x300,300,300,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x300.md. Hold apart until the exit. Read all words aloud.,no
-tile x301,301,301,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x301.md. Cut the mixed grid free and separate the parts. Use the two blank rows for the rebuilt line.,no
+tile x299,299,299 300,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x299.md. Hold apart until the exit. Read all words aloud.,no
+tile x300,300,300 301,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x300.md. Hold apart until the exit. Read all words aloud.,no
+tile x301,301,301 302,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x301.md. Cut the mixed grid free and separate the parts. Use the two blank rows for the rebuilt line.,no
 tile x302,302,302,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x302.md. Hold apart until the exit. Read all words aloud.,no
-tile x303,303,303,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x303.md. Hold apart until the exit. Read all words aloud.,no
+tile x303,303,303 304,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x303.md. Hold apart until the exit. Read all words aloud.,no
 tile x304,304,304,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x304.md. Hold apart until the exit. Read all words aloud.,no
 tile x305,305,305,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x305.md. Hold apart until the exit. Read all words aloud.,no
 tile x306,306,306,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x306.md. Hold apart until the exit. Read all words aloud.,no
 tile x307,307,307,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x307.md. Hold apart until the exit. Read all words aloud.,no
 tile x308,308,308,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x308.md. Hold apart until the exit. Read all words aloud.,no
-tile x309,309,309,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x309.md. Hold apart until the exit. Read all words aloud.,no
+tile x309,309,309 310,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x309.md. Hold apart until the exit. Read all words aloud.,no
 tile x310,310,310,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x310.md. Hold apart until the exit. Read all words aloud.,no
 tile x311,311,311,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x311.md. Hold apart until the exit. Read all words aloud.,no
 tile x312,312,312,table folder,room,courses\english-language-development-grades-k-to-2\u13-1\x312.md. Teacher only. Keep hidden.,no
 tile x313,313,313,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x313.md. Hold apart until the exit. Read all words aloud.,no
-tile x314,314,314,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x314.md. Hold apart until the exit. Read all words aloud.,no
+tile x314,314,314 315,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x314.md. Hold apart until the exit. Read all words aloud.,no
 tile x315,315,315,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x315.md. Adult cuts below the outline and separates words. Gesture each meaning.,no
 tile x316,316,316,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x316.md. Attach a flap over everything above the guide. Cover the guide itself.,no
 tile x317,317,317,private folder,student,courses\english-language-development-grades-k-to-2\u13-1\x317.md. Hold apart until the exit. Read all words aloud.,no
