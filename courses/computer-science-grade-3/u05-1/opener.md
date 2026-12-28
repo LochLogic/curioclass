@@ -28,7 +28,7 @@ Day 32. Keep each comparison separate until all assigned attempts on that panel 
 
 ## Keep the evidence private
 
-Display the whole bus match and then the ordered shop strip on their days through paired work. Hide the crew claim before solo practice. Clear models and papers before checks. On day 32 tuck the final half slip beside its picture for assigned children only. Give out only the assigned pictures with each half slip. Leave the 2022 account visible for the last slip.
+Display the whole bus match and then the ordered shop strip on their days through paired work. Hide the crew claim before solo practice. Clear models and papers before checks. On day 32 tuck the final half slip beside its picture for assigned children only. Give out only the assigned pictures with each half slip. On day 30 keep the 2022 account beside Three scenes for the exit.
 
 Hear one full spoken form privately per sitting. Reserve three minutes for work, two for time and three for needs. Arrange additional supervised turns before feedback. Restore missed teaching first. Give the original time for makeup, including eight minutes for an unfinished slip. Return coded folders face down after everyone finishes.
 
