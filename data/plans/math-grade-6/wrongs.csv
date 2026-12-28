@@ -531,6 +531,22 @@ s03-P59-12,400%.,104*100//26,400,H,Reverses part and whole.
 s03-P59-13,No such amount.,,,J,Stops the comparison at 100%.
 s03-P59-14,25 square units.,9+16,25,I,Adds the lengths.
 s03-P51-8,25.,25,25,F,Copies the percentage instead of taking a quarter.
+s03-P50-9,75.,75,75,F,Copies the rate.
+s03-P50-10,48 is the last mark.,48,48,J,Stops at one whole.
+s03-P50-11,50 for every whole.,50,50,F,Counts the percent as the amount.
+s03-P51-9,6.3.,21*3/10,6.3,G,Takes 30% of the given part.
+s03-P52-8,The whole is 12.,12,12,G,Calls one block the whole.
+s03-P52-9,50 objects.,50,50,F,Copies the percentage.
+s03-P53-10,13.,52//4,13,x,Gives the amount removed.
+s03-P54-9,29.4 centimeters.,42*7/10,29.4,G,Takes 70% of the given length.
+s03-P55-10,45.,45,45,F,Uses the rate as the count.
+s03-P55-11,Keep 72.,72,72,x,Stops at the 30% row.
+s03-P56-11,133 1/3%.,F(48;36)*100,400/3,H,Reverses the comparison.
+s03-P56-12,The covered whole is 4.5.,15*3/10,4.5,G,Uses the part as the whole.
+s03-P59-15,The pack of six because $9 is less than $14.,,,K,Compares pack totals.
+s03-P59-16,250%.,75*100//30,250,H,Reverses part and whole.
+s03-P59-17,14 square units for the whole.,6+8,14,I,Adds the lengths.
+s03-P59-18,The speed is 5 centimeters.,45//9,5,E,Drops time from speed.
 s04-X60,Both below 1.,,,A,Assumes division always shrinks.
 s04-X61,6 tiles in the second case.,18//3,6,K,Labels a count with the object unit.
 s04-X62,x = 3 ÷ (11/8).,3*F(8;11),24/11,B,Reverses total and count.
