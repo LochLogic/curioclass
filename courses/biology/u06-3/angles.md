@@ -26,5 +26,3 @@ Repair this draft so the assigned condition runs across.
        17          23           29   Mean angle (degrees)
 
 Correct horizontal label ______   Vertical label ______
-
-Test the suggestion of six degrees per hour. ___________________

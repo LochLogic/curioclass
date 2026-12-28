@@ -117,6 +117,7 @@ from_day,to_day,what,where,minutes,error,note
 83,84,Guided retry F,Share,5,F,Trace a branch to an egg.
 84,85,Guided retry D,Groups,5,D,First five minutes. Outline intact ends.
 84,85,Guided retry G,Groups,5,G,Second five minutes. Compare matching DNA with unequal growth.
+85,86,Guided retry pairings,On your own,4,,First four minutes. Retrace two yellow cells for a missed pairing or masking.
 88,89,Guided retry K,Partners,5,K,Contrast assigned conditions within genotype.
 89,90,Guided retry K,On your own,5,K,Minutes 9 to 13. Separate controlled effect from population spread.
 90,91,Guided retry G,Partners,5,G,Check expression against DNA evidence.
