@@ -15,6 +15,8 @@ On days 22 to 24 allow five minutes in all for return and repair. Return slips p
 
 ## Day 24 master selections
 
+Without copies, write these selections with their credits, the labeled graphs and both district sketches on one covered board panel or chart before day 23. Allow about 30 minutes. Uncover it for the last two minutes of day 23’s independent work and from day 24’s opening through revision. Before day 26 write out each assigned group’s extract, up to 90 words, for a separate covered panel. Uncover these for Groups and cover them before independent work.
+
 On day 23 bracket just these passages on one set of saved readings. Include the named credit fragments. The six selections total 240 words. The brackets mark separate extracts from summaries, never direct quotations from speakers.
 
 - **16 (33 words).** Mark 1832, “Archbishop of Canterbury” and “said the petitioners” through “at work.” Keep “House of Lords, Rochester petition.” Mark “Parliament could permit enclosure” through “open fields” and “UK Parliament.”

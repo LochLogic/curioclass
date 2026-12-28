@@ -25,7 +25,7 @@ G. Only the center changes. / A rural trip can change too. Trace a possible deli
 
 H. Every move is voluntary. / Losing land can narrow choices. (16)
 
-I. Rights claims began with mills. / Earlier demands took new forms. Compare the 1649 petition before industrialization, the 1791 declaration and the 1851 employment claim on day 22’s sheet.
+I. Rights claims began with mills. / Earlier demands took new forms. Compare the three dated claims on day 22’s sheet.
 
 J. Buyers pass laws. / Officials choose service areas. (21)
 
