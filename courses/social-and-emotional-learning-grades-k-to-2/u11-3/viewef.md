@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 11.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Keep covered until called. Read aloud. Only people who came yesterday can play at puzzle club. Today is Cal's first day. Give advice that tells the club why. Explain a rule change that would let Cal play.
+teacher_note: Keep covered until called. Read aloud. Only people who came yesterday can play at puzzle club. Today is Cal's first day. Explain why Cal cannot play under this rule and how the club could change it.
 ---
 # Story EF
 
