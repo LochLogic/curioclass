@@ -7,9 +7,9 @@ credit: ours
 ---
 # Check a product
 
-Estimate first. Complete each area and check another way. The numbers give base and perpendicular height in units. Turn the page sideways for the second drawing. Sketch sizes are approximate.
+Estimate first. Complete each area and check another way. The numbers give base and perpendicular height in units. The second drawing is turned, so its base stands upright. Each drawing has its own scale.
 
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="145" viewBox="0 0 500 145" style="max-width:100%;height:auto" role="img" aria-label=""><path d="M10 112h138l44 -105h-138Z" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M54 7v105m0 -8h8v8" fill="none" stroke="#172e42" stroke-width="1" stroke-dasharray="4 3"/><text x="79.0" y="129" font-family="Helvetica" font-size="15" fill="#111111">7/4</text><text x="61" y="59.5" font-family="Helvetica" font-size="15" fill="#111111">8/3</text><path d="M255 112h135l48 -97h-135Z" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M303 15v97m0 -8h8v8" fill="none" stroke="#172e42" stroke-width="1" stroke-dasharray="4 3"/><text x="322.5" y="129" font-family="Helvetica" font-size="15" fill="#111111">2.2</text><text x="310" y="63.5" font-family="Helvetica" font-size="15" fill="#111111">10</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="145" viewBox="0 0 450 145" style="max-width:100%;height:auto" role="img" aria-label="Two labeled parallelograms, the second turned"><path d="M10 118h70l35 -107h-70Z" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M45 11v107m0 -8h8v8" fill="none" stroke="#172e42" stroke-width="1" stroke-dasharray="4 3"/><text x="33" y="136" font-family="Helvetica" font-size="15" fill="#111111">7/4</text><text x="50" y="70" font-family="Helvetica" font-size="15" fill="#111111">8/3</text><path d="M220 40v44l200 20v-44Z" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M220 78h200M220 70h8v8" fill="none" stroke="#172e42" stroke-width="1" stroke-dasharray="4 3"/><text x="193" y="67" font-family="Helvetica" font-size="15" fill="#111111">2.2</text><text x="312" y="74" font-family="Helvetica" font-size="15" fill="#111111">10</text></svg>
 
 7/4 × ___ = ___     and     ___ × 10 = ___
 
