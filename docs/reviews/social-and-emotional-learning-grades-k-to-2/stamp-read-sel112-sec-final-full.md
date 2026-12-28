@@ -1,0 +1,6 @@
+STATUS: PASS
+RIPPLE: none
+
+Final read of SEL K to 2 section 11.2, days 108 to 110: seven serious faults found, the six in this section fixed
+
+<!-- read-hashes {"section:social-and-emotional-learning-grades-k-to-2:11.2": {"docs/courses/social-and-emotional-learning-grades-k-to-2/u11-2.md": "c0cb75809d8d544c", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/choices.md": "7e24858f5f52e62d", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/may.md": "5b47fc02914c6fb0", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/oli.md": "a167ca08334aef42", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/opener.md": "d4b00dcce73e5e56", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/stamp.md": "8c749673b90afe4e", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/turn.md": "8d9156c002349922", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/viewx108.md": "7655bcf2104f40bc", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/viewx109.md": "b980511bcf839a32", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/viewx110a.md": "cf63597c62931ea6", "courses/social-and-emotional-learning-grades-k-to-2/u11-2/viewx110b.md": "4da052dfebcbb99c"}} -->

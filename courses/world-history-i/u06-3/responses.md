@@ -9,9 +9,11 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 
 World History, chapter 16 | Deaths reduced the number of people available for work. Some Italian authorities limited travel. Some members of Cairo’s ruling group left for rural areas in 1347. Others stayed.
 
-Milone | In England disputes over controlled wages and taxes figured in the revolt of 1381. Look for pressures already present before a particular decision.
+Milone | In England disputes over controlled wages and taxes figured in the revolt of 1381. A law limited pay.
 
-Jewish community history and World History | Some Christians joined public penitential processions to express sorrow for wrongdoing. Attackers murdered members of Jewish communities. Accusations against Jewish people were false. The attackers chose violence.
+World History, chapter 16 | Some Christians joined public penitential processions to express sorrow for wrongdoing. False accusations led to attacks on Jewish people.
+
+Jewish community history | Mobs attacked Jewish communities, including the community in Erfurt. Attackers murdered Jewish people. The accusations were false. Jewish people were innocent.
 
 | Change or action | Who could act? | Evidence or inference? |
 |---|---|---|
