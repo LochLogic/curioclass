@@ -1,0 +1,35 @@
+---
+piece: blank
+course: civics-government-and-civic-life
+unit: 4.1
+version: draft
+credit: ours
+teacher_note: Read headings and hard words aloud. Say that all invented records are made up. Put the sheet away before the exit ticket.
+---
+# Who completes an appointment?
+
+Name ____________________
+
+52C • US Constitution (1787), public rules for the branches
+
+Article II • The President “shall nominate” and with Senate “Advice and Consent” shall appoint. Nominate means propose. Consent means agree.
+
+Article III • Judges hold office “during good Behaviour” (service can last for life).
+
+Articles I and II • The House can impeach (bring charges). The Senate tries the case. Conviction takes two thirds present and results in removal. The Constitution sets no term length for a department secretary.
+
+54N • US Senate, undated public guide to nominations. Confirmation is Senate approval. Federal judicial and Cabinet nominations come before the Senate.
+
+Federal texts • public domain, excerpts and summaries.
+
+Together • Circle the appointing actor. Invented for practice. A proposed department secretary receives Senate approval. A judge is acquitted (found not guilty). Mark each next step. ______
+
+Alone • Invented for practice. A district court vacancy opens. A new department head is needed. Add labeled arrows to separate branches.
+
+Court ______ → ______ → ______   Time ______
+
+Department ______ → ______ → ______   Time ______
+
+Trace a charge to trial. Compare what acquittal and conviction would do to the judge’s service. ______
+
+Check the trial arrow against the constitutional rule. ______

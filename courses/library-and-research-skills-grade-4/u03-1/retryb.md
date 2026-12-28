@@ -11,7 +11,7 @@ Number ____
 
 Invented practice.
 
-Seven of eleven voters chose poems. Someone says all readers want poems. Did most voters choose poems? Explain why the vote cannot speak for everyone.
+Seven of eleven voters chose poems. Someone says all readers want poems. Did most voters choose poems? Tell how the count shows it. Explain why the vote cannot speak for everyone.
 
 ______________________________________
 
@@ -20,5 +20,7 @@ ______________________________________
 ______________________________________
 
 
+
+______________________________________
 
 ______________________________________
