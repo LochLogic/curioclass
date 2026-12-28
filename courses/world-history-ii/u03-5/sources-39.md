@@ -23,7 +23,9 @@ Equal areas and populations. Annual rain and language R shares are 300 mm and 10
 
 **Regional effects** · Local courts remain. A foreign monopoly sets export purchase prices. Growers win an exemption for local sales. Which decision did they protect?
 
-**Culture** · A buyer orders a patterned lamp. A catalog names the donor. A workshop lists a designer but no removal permission. Makers now request credit. Compare what the records highlight and leave uncertain. Distinguish borrowing the layout from changing the lamp's shape.
+**Culture · Records** · A buyer orders a patterned lamp. A catalog names the donor. A workshop lists a designer but no removal permission. Makers now request credit. Compare what the records highlight and leave uncertain.
+
+**Culture · Form** · Original and adapted lamp shades show three stars along the left edge. Original base · round. New base · six flat faces. What layout did the designer borrow? How did the form change? Revise “The designer copied everything.”
 
 Evidence ______  Revised explanation ______  Change in reasoning ______
 

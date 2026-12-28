@@ -21,8 +21,9 @@ Name ____________________
 
 **Namibian remembrance, May 28, 2025** · Namibia marked its first Genocide Remembrance Day. Both peoples continue today. The national notice cannot establish every descendant's view.
 
-Resisting | Negotiating | Governing
----|---|---
-____ | ____ | ____
+People | Resisting | Negotiating | Governing
+---|---|---|---
+Ethiopia | ______ | ______ | ______
+Ovaherero and Nama | ______ | ______ | ______
 
 What might a public day of remembrance preserve? ____________________
