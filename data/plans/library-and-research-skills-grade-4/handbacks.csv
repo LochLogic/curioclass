@@ -29,3 +29,39 @@ from_day,to_day,what,where,minutes,error,note
 6,7,s01-X6i,Warm-up,0,F,One assigned retry. Act on the private cue in the folder.
 6,7,s01-X6j,Warm-up,0,I,One assigned retry. Act on the private cue in the folder.
 6,7,s01-X6k,Warm-up,0,H,One assigned retry. Act on the private cue in the folder.
+7,8,s02-X7,own,5,A,Trace each action back to changed.
+8,9,s02-X8,own,5,D,"Independently mark both accounts, give the photo’s unique detail and check the cue."
+9,10,s02-X9,own,5,H,Last five minutes. Restore the original artist privately.
+10,11,s02-X10,Warm-up,3,F,Trace the reach of the observation. Continue coaching during the three search minutes after the two retries.
+11,12,s02-X11,Set-up,1,J,Act on the private notebook cue and close it. Return vague changes to day 13 revision.
+12,13,s02-E1,repair,10,A,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
+12,13,s02-E2,repair,0,C,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
+12,13,s02-E3,repair,0,D,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
+12,13,s02-E4,repair,0,E,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
+12,13,s02-E5,repair,0,I,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
+12,13,s02-E6,repair,0,F,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
+12,13,s02-E7,repair,0,G,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
+12,13,s02-E8,repair,0,H,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
+13,14,s02-X13a,Set-up,1,A,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
+13,14,s02-X13b,Set-up,0,C,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
+13,14,s02-X13c,Set-up,0,D,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
+13,14,s02-X13d,Set-up,0,E,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
+13,14,s02-X13e,Set-up,0,I,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
+13,14,s02-X13f,Set-up,0,F,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
+13,14,s02-X13g,Set-up,0,G,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
+13,14,s02-X13h,Set-up,0,H,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
+7,8,s02-P7-1 s02-P7-2 s02-P7-3 s02-P7-4,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+8,9,s02-P8-1 s02-P8-2 s02-P8-3,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+9,10,s02-P9-1 s02-P9-2 s02-P9-3,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+10,11,s02-P10-1 s02-P10-2 s02-P10-3 s02-P10-4,Warm-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+11,12,s02-P11-1 s02-P11-2 s02-P11-3 s02-P11-4 s02-P11-5 s02-P11-6 s02-P11-7,Set-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+13,14,s02-P13-1 s02-P13-2 s02-P13-3 s02-P13-4,Set-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+7,8,s02-P7-5 s02-P7-6 s02-P7-7,own,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
+10,11,s02-P10-5 s02-P10-6 s02-P10-7,Warm-up,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
+8,9,s02-P8-4 s02-P8-5 s02-P8-6 s02-P8-7 s02-P8-8 s02-P8-9,own,0,,Use the returned practice sheet and shared cue during the exit repair.
+9,10,s02-P9-4 s02-P9-5 s02-P9-6 s02-P9-7 s02-P9-8,own,0,,Use the returned practice sheet and shared cue during the exit repair.
+8,9,s02-X7,own,1,A,Minute six. Retry the flag changes from the reread paragraph.
+9,10,s02-X8,own,1,D,Minute seven (minute eight if short). Retry the photo obstacle with old answers covered.
+10,11,s02-X9,own,1,H,First investigation minute. Retry the tracing label and reason privately.
+10,11,s02-X10,own,1,F,Second investigation minute. Retry witness coverage after the opening repair.
+11,13,s02-X11,revise with a reader,5,J,Apply the specific change to the inquiry first. Assessment exchange follows separately.
