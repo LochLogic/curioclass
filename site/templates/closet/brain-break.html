@@ -34,7 +34,7 @@
   </article>
   <div class="no-print brk-more">
     <p><button class="btn primary" type="button" onclick="print()">Print this card</button> <a class="btn" href="/closet/brain-breaks/print/{{ c.band }}/">Print all {{ bands[c.band] | lower | replace('k-', 'K-') }} cards</a></p>
-    <p>More like this: {% for x in box %}<a href="{{ x.url }}">{{ x.title }}</a> ({{ x.time }}){{ ', ' if not loop.last }}{% endfor %}</p>
+    <p>More {{ kinds[c.kind] | lower }} for {{ bands[c.band] | lower | replace('k-', 'K-') }}: {% for x in box %}<a href="{{ x.url }}">{{ x.title }}</a> ({{ x.time }}){{ ', ' if not loop.last }}{% endfor %}</p>
   </div>
 </div>
 {% endblock %}
