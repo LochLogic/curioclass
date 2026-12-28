@@ -7,7 +7,7 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # S5
 
-North up. Line marks documented trade, volume unknown. Schematic.
+↑N. Trade link, volume unknown.
 
 ```
 Before 1204
