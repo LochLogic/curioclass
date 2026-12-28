@@ -9,11 +9,23 @@ credit: ours
 
 Name ____________________
 
-**India** · A history of empire records that a British trading company governed extensive territory and collected revenue. Soldiers rose against its rule in 1857. Parliament transferred government to the Crown in 1858. A separate army museum account follows grievances among soldiers and wider resistance. In 1871 Dadabhai Naoroji criticized taxation and limited efforts to improve people's ability to pay.
+**India, chronology** · A British trading company governed much of India and collected revenue. Soldiers rose against its rule in 1857. Parliament transferred government to the Crown in 1858.
 
-**Qing China** · After the Opium Wars, treaties forced market access. Some foreign defendants came under foreign courts. Within China, population growth put pressure on land. The Taiping movement challenged Qing authority and proposed land reform. Self-strengthening reformers pursued technical and military knowledge.
+*Kordas and colleagues, Colonial Empires. Paraphrase only.*
+
+**India, 1857** · Indian soldiers in the company’s Bengal army faced poor pay and little chance of promotion. Some rulers and ordinary people joined soldiers in revolt against company rule.
+
+*National Army Museum, Why did the Indian Rebellion happen? Paraphrase only.*
+
+**India, 1871** · Dadabhai Naoroji criticized taxation and limited efforts to improve people's ability to pay.
+
+*Naoroji on British rule. Paraphrase only.*
+
+**Qing China** · After the Opium Wars, treaties forced market access. Some foreign defendants came under foreign courts. Population growth strained farmland. During the Taiping conflict (1850 to 1864), rebels challenged Qing rule and proposed land reform. In the 1860s, self-strengthening reformers began seeking technical and military knowledge.
 
 **Japan** · The settlement after war with Qing China brought Taiwan under Japanese rule in 1895. Japan annexed Korea in 1910.
+
+*China and Japan, original summaries from Kordas and colleagues and Columbia University’s land and Taiping histories. Paraphrase only.*
 
 Place | Authority | Resources | Action
 ---|---|---|---
@@ -21,8 +33,11 @@ India | ____ | ____ | ____
 China | ____ | ____ | ____
 Japan | ____ | ____ | ____
 
-Timeline · 1850s ______  1860s ______  1895 ______  1910 ______
+**Timeline** · Use short labels and draw lines across dates.
 
-Why seek technical knowledge? ______________________
+1850 | 1857 | 1860s | 1895 | 1910
+---|---|---|---|---
+________ | ________ | ____________ | ________ | ________
+________ | ________ | ____________ | ________ | ________
 
-Original summaries of the colonial history, army museum, Naoroji and Asia for Educators accounts.
+(a) Which pressure in the Qing account might lead a reformer to seek technical knowledge? (b) Explain what that knowledge could help the government do. ______________________

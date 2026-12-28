@@ -3,22 +3,26 @@ piece: blank
 course: us-history-i
 unit: 3.2
 version: draft
-credit: Curio Class summaries and diagrams. Historical excerpts from the records named below.
+credit: Curio Class originals and summaries. Sources and rights below.
 ---
 # The Texas question
 
-**Invented appeal.** “Members of the assembly, pass this measure.” Mark the intended audience.
+**Invented appeal.** “Members of the assembly, pass this measure.”  
+*Curio Class original.*
 
-**John O’Sullivan, 1845, writing for magazine readers.** “Texas is now ours.” He treated approval as virtually certain before formal entry. His phrase Manifest Destiny presented national expansion as a rightful future. Does one editorial establish public opinion?
+**Magazine, summer 1845.** “Texas is now ours.”  
+*John O’Sullivan, Annexation. Public domain.*
 
-**Opposition.** Opponents feared admitting Texas would extend slavery and shift the balance between states. Each state had a voice in the Senate. Enslavers stood to gain political allies.
+**Congress.** “The next session of Congress will see the representatives of the new young state in their places in both our halls of national legislation”  
+*O’Sullivan, Annexation, same issue. Public domain.*
 
-**Support.** President Tyler pursued admission through Congress after a treaty failed. O’Sullivan pictured the Texas star already on the national flag. Mark a prediction and evidence of disagreement.
+**House speech, 1838.** Should the Union take in a state whose laws prevent even willing enslavers from freeing people they hold in slavery?  
+*John Quincy Adams, Texas speech, p. 104. Public domain, paraphrased.*
 
-**Entry record.** Migration into Mexican Texas preceded independence in 1836. Annexation added Texas to the US on December 29, 1845.
+**Entry record.** Migration into Mexican Texas preceded independence in 1836. President Tyler pursued admission through Congress after a treaty failed. Texas joined on December 29, 1845.  
+*Office of the Historian, Texas annexation. Paraphrase only.*
 
-**Border record.** Mexico placed the boundary at the Nueces River. Texas claimed the Rio Grande farther south. US troops entered disputed territory before fighting broke out.
+**Border record.** Mexico placed the boundary at the Nueces River. Texas claimed the Rio Grande farther south. US troops entered disputed territory before fighting broke out.  
+*The American Yawp, Manifest Destiny. Paraphrase only.*
 
 Prediction ____   Dated event ____   Interest served ____
-
-Defend one reading with the writer’s words. Sources include “Annexation,” Texas diplomatic papers and US diplomatic history.

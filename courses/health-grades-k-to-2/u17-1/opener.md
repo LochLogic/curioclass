@@ -17,7 +17,7 @@ List actual teaching weeks, dates, procedures and contacts in both languages. In
 
 Practice NHES.S4.2.4 and NHES.S1.2.2. Use made-up stories. Set aside assumptions about growth and family privacy. Stay seated apart. Move only your own marker. No touch, comparisons or personal accounts. Allow passing. Offer a trusted school adult privately through the office.
 
-If a child tells you, pause the lesson. Have the others silently sketch or revise an empty setting on scrap within your sight. Listen calmly out of their hearing. If you cannot do both, arrange relief supervision for the class. Thank them. Avoid probing or promising secrecy. Explain who helps next. Report promptly under local requirements and school procedures. Keep personal details off class records and returned work. At home contact local child protection to report. The national child abuse hotline offers guidance. In the US, 988 offers emotional crisis support.
+If a child tells you, pause the lesson. Have the others silently sketch or revise an empty setting on scrap within your sight. Listen calmly out of their hearing. If you cannot do both, arrange relief supervision for the class. Thank them. Avoid probing or promising secrecy. Explain who helps next. Report promptly under local requirements and school procedures. Keep personal details off class records and returned work. In danger call 911. At home contact local child protection to report. The national child abuse hotline (800-422-4453) offers guidance. In the US, 988 offers emotional crisis support.
 
 ## Both meetings
 
