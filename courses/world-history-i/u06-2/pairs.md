@@ -7,16 +7,18 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # Three comparisons
 
-Service | Equiano recalls caring for poultry while enslaved. Lewis describes enslavers compelling domestic service and work in shops. Compare poultry care with helping in a merchant’s shop. In Mediterranean lands, enslavers also forced people to cultivate fields.
+Service | Equiano recalls tending poultry while enslaved. Lewis describes enslavers forcing some people to guard a household’s private quarters and others to assist in shops. In Mediterranean lands enslavers also forced people to cultivate fields.
 
-Military evidence | In Egypt rulers had boys enslaved and trained for military service. Mamluks could receive freedom after training. World History, chapter 17. Underline the evidence of legal status separately from military duty.
+Military evidence | In Egypt rulers had boys enslaved and trained for military service. In this account Mamluks were freed upon completing training. World History, chapter 17. Underline evidence of status separately from duty.
 
 Tasks compared __________
 
-Descent | Justinian’s Institutes, 533, explain that a child born to an enslaved mother could be free if she had been free during pregnancy. Trigger reports that children of Mexica people enslaved for debt were born free. Compare the rules. Check what the Nahuatl passage actually says about descent.
+Descent | Justinian’s Institutes, 533, explain that a child born to an enslaved mother could be free if she had been free during pregnancy. Trigger reports that children of Mexica people enslaved for debt were born free.
 
 Conditions compared __________
 
-Release | Lewis describes agreements enabling some enslaved people to purchase freedom. Compare the military record above. Manumission means an enslaver legally grants freedom. A ransom is payment sought for release.
+Release | Lewis describes a written agreement. The enslaver agreed to grant freedom for a fixed payment. Only the enslaved person could cancel the agreement. Compare the Egyptian account. Manumission means an enslaver legally grants freedom. A ransom is payment sought for release.
 
-Who controlled each decision? __________
+Conditions for release and control __________
+
+Choose a household task from each account and explain the difference. Compare descent separately. What did each release require, and what could the person control?
