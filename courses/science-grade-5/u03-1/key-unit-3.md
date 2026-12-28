@@ -98,7 +98,7 @@ Expected wrong answers: Its hardness is 4 cm (D): D: A hardness rank is a length
 
 Answer: The first bar warmed more, consistent with greater warmth transfer from the plate under matched conditions. Match bar dimensions, starting temperatures, plate temperature, contact area and interval. The records alone do not identify either material.
 
-Look-fors: greater warming linked to transfer | matched dimensions, temperatures, contact area and interval
+Look-fors: greater warming linked to transfer | any three of: bar dimensions, starting or plate temperature, contact area, contact time
 
 Samples: Meets: The first bar warmed more from the plate. Match dimensions, starting temperatures, contact area and interval. | Not yet: Different plate temperatures still isolate bar material. (I)
 
@@ -316,7 +316,7 @@ Expected wrong answers: It vanished when clear. (F): F: Dissolved material disap
 
 ## s03-R61I
 
-Answer: No. Match starting temperature or portions, and record starting properties before controlled repeats. One repair does not fix every flaw.
+Answer: No. The mixed cups started warmer and held more gel. Match starting temperature or portions, and record starting properties before controlled repeats. One repair does not fix every flaw.
 
 Look-fors: confounding recognized | relevant repair
 
@@ -662,7 +662,7 @@ Samples: Meets: The labeled sample lit the bulb after the checking strip worked.
 
 ## s03-P48s
 
-Answer: Accept actual shine and liquid appearance descriptions under the same light, with sample labels. If supplied, M48 liquids are clear water and pale oil; no identity claim requested.
+Answer: Accept actual shine and liquid appearance descriptions under the same light, with sample labels. If supplied, M48 steel is shiny and silver, copper is shiny and reddish, and the liquids are clear water and pale oil; no identity claim requested.
 
 Look-fors: labeled appearance observations | actual or supplied
 

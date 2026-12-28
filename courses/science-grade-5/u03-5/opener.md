@@ -20,9 +20,9 @@ Print only current-day portions of assessment-59, assessment-60, practical-actio
 
 ## Running the section
 
-Both Checks use six four-minute visits and seventeen uninterrupted minutes alone. Day 59 allows one minute for directions, two for final washing and one for collection. Within each visit observe five 45-second turns covering tare, weight, length and magnet, then reset for fifteen seconds.
+Both Checks use 24 minutes of observed turns and seventeen uninterrupted minutes alone. Day 59 allows one minute for directions, two for final washing and one for collection. Fifteen pairs take 90-second turns at two matched stations side by side, covering tare, weight, length and magnet. Another 90 seconds covers resets and retries.
 
-Day 60 gives everyone two minutes for directions and planning before visits. Check one action per child in five ten-second observations per visit. Collect records during the last two minutes of washing.
+Day 60 uses six four-minute group visits. Everyone gets two minutes for directions and planning first. Check one action per child in five ten-second observations per visit. Collect records during the last two minutes of washing.
 
 Day 61 begins with five private minutes. Scan every marked feature against the sort routine. Start with the largest group. Four five-minute repairs include two individual minutes at the end. Collect one assigned ten-minute retry per child and keep the last ten minutes for readiness.
 

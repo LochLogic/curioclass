@@ -13,7 +13,7 @@ Work alone. Hand in your card for day 18 feedback.
 
 ## Route A
 
-Invented for practice. Air was trapped when an empty-looking float was sealed. Draw what occupies it and explain its unseen scale.
+Invented for practice. A hollow plastic float was sealed shut in a classroom. It looks empty. Draw what is inside it. Explain why you cannot see the parts.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="105" viewBox="0 0 320 105" role="img" aria-label="My model"><rect x="2" y="2" width="316" height="101" fill="white" stroke="black"/><text x="10" y="22" font-size="19">My model</text></svg>
 
@@ -65,7 +65,7 @@ ________________________________________________________________
 
 ## Route E
 
-Invented for practice. A closed liquid kit reads 108 g, then 105 g. No spill, leak or scale checks were recorded. Explain why the drop alone cannot identify escaping gas.
+Invented for practice. A closed liquid kit reads 108 g, then 105 g. Explain why the drop alone cannot identify escaping gas. Name a check that is missing.
 
 
 

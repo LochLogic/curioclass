@@ -13,7 +13,7 @@ Name: ____________________
 
 **s02-X35**
 
-Invented for practice. A chick eats grain. Nearby, a plant grows a new leaf. Explain how food supplies the chick's growth and repair material. Include energy and its original source.
+Invented for practice. A chick eats grain. Nearby, a plant grows a new leaf. Explain what the chick's body uses the grain for. Include matter and energy. Tell where the energy first came from.
 
 ________________________________________________________________
 

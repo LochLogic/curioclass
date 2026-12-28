@@ -8,7 +8,7 @@ credit: All ours.
 
 # Day 15: locate familiar evidence
 
-Name: __________________ Assigned link: ______________________
+Name: __________________ My claim: ______________________
 
 On your own, circle the existing record that supports your oral explanation.
 

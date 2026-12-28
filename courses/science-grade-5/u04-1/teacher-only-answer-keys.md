@@ -113,11 +113,11 @@ Not yet: Marked evidence does not match the record. (error x)
 
 ### s04-X64
 
-Answer: Arrow starts on bead and points upper-right toward center, aligned with free cord. Release agrees with the independent alignment evidence.
+Answer: Arrow starts on the bead and points toward Earth's center, the way the free cord hangs. The cord is free, so its line shows the direction of Earth's pull there.
 
-Look-fors or worked steps: arrow origin and upper-right direction | cord alignment linked to pull
+Look-fors or worked steps: arrow starts on the bead and points toward Earth's center | free cord named as the evidence
 
-Meets: My bead arrow points upper-right inward, along the free cord.
+Meets: My bead arrow points toward Earth's center. The cord hangs free, and it points that way too.
 
 Not yet: Down always points toward the page bottom. (error A)
 
@@ -159,7 +159,7 @@ Answer: Both point toward Earth center despite different page directions. Earth'
 
 Look-fors or worked steps: two records | common centerward meaning | noncontact cause
 
-Meets: Upper-left and upper-right both lead inward from these sites. Earth pulls toward center.
+Meets: Upper-left and page-left both lead inward from these sites. Earth pulls toward center.
 
 Not yet: Down always points toward the page bottom. (error A)
 

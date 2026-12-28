@@ -16,11 +16,11 @@ Check each child's independent paper. On 89 collect X89-2 with X89-1 in the Exit
 
 ## s05-X89-1
 
-Beside the berm, following moving water left, then beyond the bend. Already loose grains are transported, which is erosion.
+Moving water carried the loose grains from beside the berm, left around the bend, and left them past it. Carrying loose grains is erosion.
 
-Look-fors: start | finish | left-bending route
+Look-fors: water carries the grains | start and finish | left-bending route
 
-Meets: Beside berm, around its left bend, then beyond the bend. | Not yet: The grains stayed still; carrying is weathering. (B)
+Meets: The water carried the grains from beside the berm, left around the bend and past it. | Not yet: The grains stayed still; carrying is weathering. (B)
 
 ## s05-X89-2
 
@@ -40,16 +40,16 @@ Meets: P -> Q -> R, ending at lake R. | Not yet: P, Q and R listed without a con
 
 ## s05-X90-2
 
-The map supports the downhill route; the source note identifies the supply. Neither establishes drinking-water safety or treatment.
+The map supports the downhill route; the source note identifies the supply. Neither establishes drinking-water safety or treatment, so the friend is not supported.
 
 Look-fors: map distinguished from source note | safety limit
 
-Meets: Map: route. Note: supply source. Neither gives testing evidence. | Not yet: Fresh means safe without testing evidence. (G)
+Meets: The map shows the route. The note shows where the supply comes from. Neither shows any testing, so we cannot say it is safe. | Not yet: Fresh means safe without testing evidence. (G)
 
 ## s05-X91
 
-Air acts on living stems. Label air pushing/bending stems; bending during the gust and recovery afterward support the arrow, not growth.
+Moving air acts on living stems. Label air pushing the stems. The ribbon shows when air moves; stems leaning then and standing up afterward support the arrow, not growth.
 
 Look-fors: air-life parts | action arrow | start/stop observations
 
-Meets: Air bends stems. They rise when the gust stops, supporting my air-to-life arrow. | Not yet: Unseen air cannot act. (C)
+Meets: Moving air bends the stems. They lean when the ribbon flies and stand when it drops, supporting my air-to-life arrow. | Not yet: Unseen air cannot act. (C)
