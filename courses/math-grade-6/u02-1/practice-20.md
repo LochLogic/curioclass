@@ -24,9 +24,18 @@ Each block below stands for two pins. Draw individual marks. Explain one block.
 <svg xmlns="http://www.w3.org/2000/svg" width="386" height="158" viewBox="0 0 386 158" style="max-width:100%;height:auto" role="img" aria-label="Work diagram"><path d="M36 10v120 M60 10v120 M84 10v120 M108 10v120 M132 10v120 M156 10v120 M180 10v120 M204 10v120 M228 10v120 M252 10v120 M276 10v120 M300 10v120 M324 10v120 M348 10v120 M372 10v120 M36 10h336 M36 34h336 M36 58h336 M36 82h336 M36 106h336 M36 130h336" stroke="#a2b3bf" stroke-width="1.4" fill="none"/></svg>
 
 
+__________________________________________
+
+Round beads   ○ ○ ○ ○ ○ ○ ○ ○ ○ ○ ○ ○
+
+Square beads   □ □ □ □ □ □ □ □ □
+
+[[s02-P20-5]]
+
+{small}
+
+[[s02-P20-6]]
 
 __________________________________________
 
-Use the back for more space.
-
-__________________________________________
+Use scrap for more space.
