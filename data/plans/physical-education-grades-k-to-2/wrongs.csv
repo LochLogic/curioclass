@@ -1010,3 +1010,19 @@ s18-P198-1,Steps off.,,,x,Model and retry.
 s18-P200-1,Shows only a landing at the turn station.,,,x,Model and retry.
 s18-P193-3,Points only to water.,,,x,Toast supplies food energy. Water replaces lost fluid.
 s18-P193-4,Compares classmates instead of showing personal effort.,,,x,Show your own effort privately. Any of the three faces can fit.
+s18-P196-4,Chooses water alone for energy.,,,E,Separate a pictured food from the drink that goes with it.
+s18-P196-5,No drink until home.,,,F,Pause the picture story before the first step and add a drink.
+s18-P196-5,Picks caffeinated soda.,,,I,Name the drinks on a mixed tray and replace the soda with water or suitable milk.
+s18-P196-6,Wait until play ends.,,,G,Interrupt the moving story for a sip and resume.
+s18-P196-6,Milk alone.,,,L,Move milk to the start and put water at the pause.
+s18-P200-2,Chooses water alone for energy.,,,E,Separate a pictured food from the drink that goes with it.
+s18-P200-3,No drink until home.,,,F,Pause the picture story before the first step and add a drink.
+s18-P200-3,Picks caffeinated soda.,,,I,Name the drinks on a mixed tray and replace the soda with water or suitable milk.
+s18-P200-4,Wait until play ends.,,,G,Interrupt the moving story for a sip and resume.
+s18-P200-4,Milk alone.,,,L,Move milk to the start and put water at the pause.
+s18-P200-5,Chooses water alone for energy.,,,E,Separate a pictured food from the drink that goes with it.
+s18-P200-6,No drink until home.,,,F,Pause the picture story before the first step and add a drink.
+s18-P200-6,Picks caffeinated soda.,,,I,Name the drinks on a mixed tray and replace the soda with water or suitable milk.
+s18-P200-7,Wait until play ends.,,,G,Interrupt the moving story for a sip and resume.
+s18-P200-7,Milk alone.,,,L,Move milk to the start and put water at the pause.
+s18-P198-2,Milk alone.,,,L,Move milk to the start and put water at the pause.

@@ -25,9 +25,19 @@ Show “turn from the wrists, small jumps, soft landing.” Keep wrists moving t
 
 ## When another try is due
 
-Keep a private list by child and letter on copies of the record. Cross off only the action you saw corrected. Give the receiving teacher the rest. Use a separate practice meeting for extra or repeated misses, even on a short calendar. Start with two minutes to check space and equipment and three to march. Extend On your own in this separate meeting. Allow five minutes per group of up to five on one missed feature. Show the contrast for 30 seconds. Give each child 45 seconds to try, hear one cue and retry on a changed example. Use the last 45 seconds to record and switch. Others alternate steps and heel touches in view without ropes. Stop flat for two minutes of water, then resume with two minutes of gentle reaches. Run up to two visits in 19 minutes. Repeat meetings for the rest. Defer unsafe live work and keep a date for it.
+Keep the first return. List every additional or repeated miss privately by child, item, letter and attempt. Keep the original mark. Give the list to the receiving teacher.
 
-For unfinished bench answers, use the same meeting before giving any help. Take 45 seconds per five short replies or per individual extended answer, up to six slots per five minutes. Keep all bags closed.
+On 192 through 198 and 200 replace up to three minutes of optional repetition. Move each slot to the point of need and deduct it once. Keep others marching or alternating heel touches in view out of earshot with ropes down.
+
+- Before related help allow 45 seconds for five short bench replies, one extended reply or one unclear drawing. Show only that blank. Record what the child names by item and folder number. Keep unidentified answers open.
+- For one feature allow 90 seconds. Direct a changed try for 15. Watch five children for 12 seconds each with a cue and retry, or three for 20 seconds each on long turns. Allow 15 seconds to reset.
+- For pictures, gestures or changed walks already modeled use 15 seconds to direct and five 15-second scans of five. For thirty use three minutes, 30 seconds to model and six 25-second scans. Each repeated miss needs another slot.
+
+Take remaining C on 193, bag work on 195 and strip work on 198 before related help or reassessment. Otherwise use the receiving day only. Keep evidence open and refer excess minutes to the lead before proceeding.
+
+## Short periods
+
+Where unlabeled use the smaller count at 20 minutes and the larger at 25. Each group holds up to five. Keep slots for smaller classes. For five opening minutes warm up for two and use three for the remaining return. Only spare seconds can fund additional returns. On 200 deduct the minute for away directions first when needed. March in unused time. Never omit children or assume another session. Refer any shortfall before teaching.
 
 ## Picture rounds on day 200
 
@@ -39,6 +49,6 @@ In the five minutes away, spend one looking at the contrast, two fixing the kite
 
 ## Private choices
 
-Check pictures against family guidance and allergy plans. Use pictures only. Avoid food rankings, diet, body or home questions. Give each child a numbered folder. Cut cards and flaps before class. Tape flap tops to a backing sheet. Screen choices, clip placements and close the folder. For route, pinwheel and lantern strips, cut loose cards close to each picture and reduce those cards to half size. Stack both start cards vertically. Name pictures left to right without hints. A blank lets the child name another option. Offer signs, enlarged cards or usual communication aids. Keep all responses private until everyone has answered.
+Check pictures against family guidance and allergy plans. Use pictures only. Avoid food rankings, diet, body or home questions. Give each child a numbered folder. Cut cards and flaps before class. Tape flap tops to a backing sheet. Screen choices, clip placements and close the folder. For route, pinwheel and lantern strips, cut loose cards close to each picture and reduce those cards to half size. Stack both start cards vertically. Name pictures left to right without hints. For the garden and pinwheel, prepare two blanks per child with folder number and item on the back. Give pencils. Accept a recognizable drawing instead of a printed choice within the same turn. Keep snack left and drink right in the bag, snack above drink at the pinwheel. Keep unclear choices open for private identification before help. For the sidewalk take names privately as scheduled. Offer signs, enlarged cards or usual communication aids. Keep all responses private until everyone has answered.
 
 No contact, elimination, public picks, comparisons, exercise penalties or dress marks. Keep changing private. Offer a reset and access to the school counselor. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
