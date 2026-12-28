@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-3
 unit: 5.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # What can people choose?
@@ -65,6 +65,10 @@ Mark + by a help and ? by a limit. Circle a useful choice in each row.
 | Outdoor painter | Rain might start early. Dry hours appear on the forecast. | Check again / Ignore changes |
 | Delivery driver | A map shows turns. The new street is missing. | Guess / Ask for directions |
 | Reader in a quiet room | Talking disturbs others. A helper takes spoken questions. | Speak louder / Type |
+
+Should the reader keep both ways to ask for a book title? Write why using both speech views, 2022 and 2024.
+
+{work}
 
 **Laundry.** A neighbor hangs sheets outside. The forecast changes from sun to rain.
 

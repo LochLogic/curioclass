@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-3
 unit: 5.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # Repair and retry
@@ -62,11 +62,11 @@ Cash / Cards / Taps
 
 <svg xmlns="http://www.w3.org/2000/svg" width="150" height="80" viewBox="0 0 150 80" role="img" aria-label="Forecast of a possible storm"><g transform="translate(0 0)" stroke="#102938" stroke-width="2.4" stroke-linejoin="round" fill="none"><path d="M28 41q-22 -20 8 -23q18 -31 44 1q40 -9 27 22z M57 43l-8 13h14l-9 18 28 -26H68l4 -5"/></g></svg>
 
-Cover the storm picture. A crew has boats far from shore. Bad weather may come.
+Cover the picture. A crew has boats far from shore. Bad weather may come.
 
-What difficulty does the crew face? __________
+What difficulty does the crew face? _______________________
 
-Uncover the forecast. Test your idea. __________
+Uncover the forecast. How could it help? _________________________
 
 **Account repair.** A caller holds books in both hands. A study published in 2022 describes people asking a voice helper questions aloud.
 
@@ -79,3 +79,5 @@ What does the caller need? Explain with a detail from the 2022 account.
 “Every shop takes a phone.” Evidence or gap __________
 
 “Cash must be old.” Evidence or gap __________
+
+**Return note.** Grade 4 explores changing job skills, learning from examples and the limits of earlier tools.
