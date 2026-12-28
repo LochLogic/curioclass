@@ -64,3 +64,13 @@ day,idea,kind,note
 63,A species seen in several plots counts once in a combined list.,picture is enough,A repeated symbol represents another individual of a kind already present.
 64,The same gain represents different shares of different starting counts.,hidden,Place each gain above its own starting mean before comparing percentages.
 65,A precise estimate from one habitat can miss another habitat entirely.,hidden,The map separates a change in coverage from a change at the original plots.
+66,A tally of groups can omit the individual outcome a writer claims.,hidden,The missing column makes it possible to see what two seasons still cannot settle.
+67,A feeding link can weaken briefly or disappear for years.,moves,Renewal and loss occur at different times along the same route.
+68,New individuals can sustain a feeding link while the total varies.,hidden,The old food and eater must both be present for that link to resume.
+69,A helper can affect the transmission of shared inherited variants through relatives.,hidden,A cost to the helper and a benefit through kin can occur together.
+70,Hunters counted at an encounter do not provide a record of descendants.,hidden,The fitted capture curve stops before the outcomes in the writer’s claim.
+71,A change in capture success cannot supply an annual loss rate.,hidden,"The number of attacks, actual kills and other losses are missing from the encounter comparison."
+72,Records from different boundaries can support different links in one account.,hidden,Place and interval labels prevent an outside result from becoming an island measurement.
+73,Both populations must return to their own starting values on reset.,many tries,Old and changed runs are comparable only when each starts from its original boundary and count.
+74,Similar totals can hide lost interactions and other conditions can affect apparent group benefits.,hidden,Identifying who is present and which comparisons are missing changes the judgment.
+75,The missing comparison sets the limit on a correction.,picture is enough,A marked boundary or missing link shows what the student can still defend.
