@@ -13,4 +13,4 @@ Open with the unit question about exchange and harm. Keep the timeline and sourc
 
 Keep the motive strip separate from the outline. Withdraw completed models before the argument. Return both day 80 papers on day 81.
 
-Guide everyone above one third missing a move. Otherwise guide the group while others annotate. With one learner, work privately. If copies fail, read credited notes aloud and let students copy the spatial lists before uncovering each fresh question.
+Guide everyone above one third missing a move. Otherwise guide the group while others annotate. With one learner, work privately. Before the unit, allow an extra hour to stock 30 numbered reserve slips per day, including unmarked panels and separate folded motive strips. Without a reserve, prepare covered board readings, maps and prompts in advance (one hour per day and two extra hours for 30 individual blank outlines). Read notes aloud. Use numbered answer paper. Uncover each fresh task only at its signal.
