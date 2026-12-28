@@ -12,11 +12,17 @@ teacher_note: Teacher only after collection. Model the largest gap first. For a 
 
 Nia wants privacy to change. Instead of “Um, maybe,” say “Please wait outside while I change.”
 
+For the speaker, contrast “because the club is busy” with “I ask you to wait because I choose privacy while I change.” Try Nia's request and her reason.
+
 Adult only. “Can I come in now?”
 
 Instead of “You asked twice, so come in,” say “I still need privacy.” Point toward the teacher's bell.
 
-Start again. Instead of going in, wait on the mat. “I'm waiting because Nia asked for privacy.” Liking the mat doesn't explain the request. Try at the other door.
+Jay moves back. Contrast “because that chair is nicer” with “Inez asked for room.”
+
+Start again at Nia's door. Instead of going in, wait on the mat. “I'm waiting because Nia asked for privacy.”
+
+At the other door retry the missed part alone. As speaker explain why you ask for privacy. As listener explain why you wait. Give each persistent reason its own turn.
 
 ## A change
 
