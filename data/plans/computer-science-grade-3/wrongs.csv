@@ -235,3 +235,37 @@ s04-E3,Ask just the painters.,,,D,Trace every invitation.
 s04-E3,Record each name beside the choice.,,,E,Remove identifying marks.
 s04-E3,No one may skip the vote.,,,J,Allow a private pass.
 s04-E4,It must get ten right on any twelve stamps now.,,,F,Check what the test actually shows.
+s04-P22-1,The value stays at five.,,,x,Check the outside label.
+s04-P22-2,Smooth is a number.,,,I,Match each entry to its heading.
+s04-P22-3,"400 is a number, so it works.",,,I,Check against the original observation.
+s04-P22-4,Yellow belongs there.,,,I,Follow the column to its unit.
+s04-P22-5,Just swap the two entries for B.,,,I,Verify the proposed correction and check for gaps.
+s04-P22-6,No color entered means green.,,,A,Keep only what each slip confirms.
+s04-P22-7,All of D loses support.,,,x,Match the pot and the observation.
+s04-P23-1,"2, 3, 3, 0.",,,G,Carry the current value to the next step.
+s04-P23-2,"Wind and temperature, one day per circle.",,,B,Read the question and scale.
+s04-P23-3,Two circles.,,,B,Use one circle per pair in the same cell.
+s04-P23-4,Use green from D.,,,A,Seek the same pot and observation.
+s04-P23-5,Keep 400.,,,I,Follow the original observation.
+s04-P23-6,Draw four windy cold circles.,,,B,Keep one mark per day and circle each pair.
+s04-P23-7,"Windy 4 and 0, calm 2 and 4.",,,B,Match each pair to a picture.
+s04-P23-8,Each mark matches one day.,,,B,Use each day once. Accept other pairings within a cell.
+s04-P23-9,Two windy days were cold.,,,B,Compare the cold counts within both groups.
+s04-P23-10,Wind always brings cold.,,,C,Name something outside these observations.
+s04-P24-1,Both vote because both arrive.,,,D,Check the closing time.
+s04-P24-2,Ash starts both times.,,,x,Compare arrival order with the reservation.
+s04-P24-3,Both reach everyone.,,,D,Trace where each slip arrives.
+s04-P24-4,One table speaks for all.,,,D,Check invitations separately from votes.
+s04-P24-5,Every table got a slip both times.,,,D,"Track every table, including those with no vote."
+s04-P24-6,Everyone must write a flower name.,,,J,Allow a silent choice or pass.
+s04-P24-7,Sign here.,,,E,Check for a nameless return including a pass.
+s04-P24-8,No blank returns.,,,J,Test the same route with a folded blank.
+s04-P25-1,The sorter gets both right.,,,F,Apply the same question to both.
+s04-P25-2,Is it really a spider?,,,x,Use a question about visible features.
+s04-P25-3,Spider wins because one example is a spider.,,,x,Compare all labels on this path.
+s04-P25-4,All ten match.,,,F,Record first and uncover second.
+s04-P25-5,Every path changes to spider.,,,x,Recount the affected path.
+s04-P25-6,Change only the three missed spiders.,,,x,Change every guess on the mixed path.
+s04-P25-7,All right now.,,,F,Trace the new error to the changed label.
+s04-P25-8,All five tables must pick a flower.,,,J,"Verify invitations, privacy and a pass."
+s04-P25-9,Both switch to spider.,,,x,Check unchanged paths.

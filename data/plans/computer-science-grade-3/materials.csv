@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 pencil,1,1 2 3 4 5 6 11 12,private folder,student,Include scrap and a cover.,no
-family note,1,1,private folder,student,Send home.,no
+family note,1,1 22,private folder,student,Send home.,no
 class record,1,1 2 3 4 5 6,teacher cabinet,room,Keep private.,no
 drawing device,1,1,teacher cabinet,pair,Optional offline trial.,no
 teacher screen,2,2,teacher cabinet,room,Optional teacher search.,no
@@ -39,16 +39,16 @@ motion sheet,17,17 18,private folder,student,Keep the roof for repair.,no
 value sheet,18,18,private folder,student,Cover the model before independent work.,no
 cup kit,18,18 19,desk tray,pair,"Cup, removable labels and value cards.",no
 fault strips,19,19,private folder,student,Include the blank trace grid.,no
-solo sets,20,20 21,private folder,student,Selected copies of returned student cards. Keep later sets separate.,no
+solo sets,20,20 21 22 23 24 25,private folder,student,Selected copies of returned student cards. Keep later sets separate.,no
 program packet,20,20 21,private folder,student,Fresh sitting and saved solo work. Return privately.,no
 repair cards,21,21,desk tray,pair,Practice only. Collect before retry.,no
 retry panels,21,21 22,private folder,student,Issue only the assigned new panel. Return privately.,no
 draft listings,16,16,private folder,pair,Print each saved draft before class. On paper use the joined build.,no
-bean log,22,22,private folder,student,Print Log and Evidence back to back.,no
-field slips,22,22,private folder,student,Print Log and Evidence back to back.,no
+bean log,22,22 23,private folder,student,Print Log and Evidence back to back.,no
+field slips,22,22 23,private folder,student,Print Log and Evidence back to back.,no
 day 22 papers,22,22 23,private folder,student,Return artifact and exit together next opening. Include Stock.,no
-weather grid,23,23,private folder,student,Keep Display covered until comparison. Use print if offline view is unavailable.,no
-graph display,23,23,private folder,student,Keep Display covered until comparison. Use print if offline view is unavailable.,no
+weather grid,23,23 24,private folder,student,Keep Display covered until comparison. Use print if offline view is unavailable.,no
+graph display,23,23 24,private folder,student,Keep Display covered until comparison. Use print if offline view is unavailable.,no
 day 23 papers,23,23 24,private folder,student,Return artifact and exit together next opening. Include Spots.,no
 garden ballots,24,24,private folder,student,Use Garden with folded scrap replies.,no
 return scraps,24,24,private folder,student,Use Garden with folded scrap replies.,no
