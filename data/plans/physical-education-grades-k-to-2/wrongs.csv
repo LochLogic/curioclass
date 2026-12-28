@@ -1028,3 +1028,32 @@ s18-P200-7,Milk alone.,,,L,Move milk to the start and put water at the pause.
 s18-P198-2,Milk alone.,,,L,Move milk to the start and put water at the pause.
 s18-P198-3,Picks caffeinated soda.,,,I,Name the drinks on a mixed tray and replace the soda with water or suitable milk.
 s18-P198-3,No drink until home.,,,F,Pause the picture story before the first step and add a drink.
+sC-E201-1,Cuts out of the lane at the turn.,,,AT,Walk around a new corner before picking up speed.
+sC-E201-2,Faces the wall squarely to start.,,,AX,Aim the free shoulder at the new target before starting.
+sC-E201-2,Steps with the foot on the throwing side.,,,AY,Step with the foot across from the throwing hand.
+sC-E201-2,Stops the arm at release.,,,AZ,Keep the arm moving toward the far hip after release.
+sC-E201-3,Moves into the spot without arranging a turn.,,,BA,Offer an order and wait for agreement before moving.
+sC-E201-3,Takes the ball before the reply.,,,BB,Ask for the ball and wait through a pause for the reply.
+sC-E201-4,Drops the ball without pushing.,,,BC,Press down toward a different floor mark with the receiver ready.
+sC-E201-5,Plants far behind the ball.,,,BD,Step beside a still ball before kicking along a new path.
+sC-E201-6,Says only that deliveries are over.,,,BE,Show a slow stretch after brisk steps and explain how it may help muscles relax.
+sC-E201-7,Keeps arguing when the groups cannot agree.,,,BF,Replay a stalled choice and bring in an adult when words fail.
+sC-E201-7,Gives one group the cart every time.,,,BG,Hear both ideas and try alternating turns.
+sC-E201-8,"Lands with straight, stiff legs.",,,AU,Lower the jump and let both knees bend on landing.
+sC-E201-8,Travels straight into a still pose without a jump.,,,AW,Link a low jump to the last step before holding still.
+sC-E201-9,Steps away as soon as both feet land.,,,AV,Keep the last shape while counting slowly to two.
+sC-E202-1,Cuts out of the lane at the turn.,,,AT,Walk around a new corner before picking up speed.
+sC-E202-2,Faces the wall squarely to start.,,,AX,Aim the free shoulder at the new target before starting.
+sC-E202-2,Steps with the foot on the throwing side.,,,AY,Step with the foot across from the throwing hand.
+sC-E202-2,Stops the arm at release.,,,AZ,Keep the arm moving toward the far hip after release.
+sC-E202-3,Moves into the spot without arranging a turn.,,,BA,Offer an order and wait for agreement before moving.
+sC-E202-3,Takes the ball before the reply.,,,BB,Ask for the ball and wait through a pause for the reply.
+sC-E202-4,Drops the ball without pushing.,,,BC,Press down toward a different floor mark with the receiver ready.
+sC-E202-5,Plants far behind the ball.,,,BD,Step beside a still ball before kicking along a new path.
+sC-E202-6,Says only that deliveries are over.,,,BE,Show a slow stretch after brisk steps and explain how it may help muscles relax.
+sC-E202-7,Keeps arguing when the groups cannot agree.,,,BF,Replay a stalled choice and bring in an adult when words fail.
+sC-E202-7,Gives one group the cart every time.,,,BG,Hear both ideas and try alternating turns.
+sC-E202-8,"Lands with straight, stiff legs.",,,AU,Lower the jump and let both knees bend on landing.
+sC-E202-8,Travels straight into a still pose without a jump.,,,AW,Link a low jump to the last step before holding still.
+sC-E202-9,Steps away as soon as both feet land.,,,AV,Keep the last shape while counting slowly to two.
+sC-X203,Shows an unrelated move when the room changes.,,,BH,Recall the private change and show it without gear at another spot.
