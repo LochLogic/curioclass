@@ -91,7 +91,7 @@ from_day,to_day,what,where,minutes,error,note
 66,67,s05-X66,Warm-up,5,F,Return privately. Match depth.
 67,68,s05-X67,Warm-up,5,E,Return privately. Compare membership.
 68,69,s05-X68,Warm-up,5,E,Return privately. Check the feeding link.
-69,70,s05-X69,Warm-up,5,F,Return privately. Match food.
+69,70,s05-X69,Warm-up,5,F,Return privately. Match food. Retry purpose and species claims in Together.
 70,71,s05-X70,Warm-up,5,F,Return privately. Match terrain.
 71,72,s05-X71,Warm-up,5,F,Return privately. Match prey access. On the folded path check immediately on day 71.
 72,75,s05-X72,Groups,1,,Self-correct on day 72 before assessment. Reopen the private slip during the day 75 sort. Mark the boundary or causal limit that still needs practice. On the folded path use the day 71 caption.
