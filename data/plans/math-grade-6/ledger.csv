@@ -180,11 +180,11 @@ math-grade-6,s08,,term,outlier,seeded from m6-summarize-data words (stage 4 fix 
 math-grade-6,s08,,term,summary,seeded from m6-summarize-data words (stage 4 fix 2026-11-24),planned,yes
 math-grade-6,u01-1,1,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,written,
 math-grade-6,u01-2,6,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,written,
-math-grade-6,u01-3,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
+math-grade-6,u01-3,11,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,written,
 math-grade-6,u01-1,1,model,area-model,review of math-grade-5 u03-4 [area-model].,written,
 math-grade-6,u01-2,6,model,area-model,review of math-grade-5 u03-4 [area-model].,written,
-math-grade-6,u01-3,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
-math-grade-6,u01-4,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
+math-grade-6,u01-3,12,model,area-model,review of math-grade-5 u03-4 [area-model].,written,
+math-grade-6,u01-4,16,model,area-model,review of math-grade-5 u03-4 [area-model].,written,
 math-grade-6,u01-1,1,term,compose,review of math-kindergarten u03-4 [compose].,written,no
 math-grade-6,u01-1,1,term,decompose,review of math-kindergarten u05-1 [decompose].,written,no
 math-grade-6,u01-1,1,term,rectangle,review of math-kindergarten u03-1 [rectangle].,written,no
@@ -247,50 +247,50 @@ math-grade-6,u01-2,7,case,Two diagonal splits,Day 7. Start from whole areas 38 a
 math-grade-6,u01-2,8,case,Partial triangle calculations,Day 8. Complete and check values by doubling.,written,
 math-grade-6,u01-2,9,case,Turned obtuse outlines,"Day 9. Compare feet without lengths, then evaluate one separate case.",written,
 math-grade-6,u01-2,10,case,Opposite corners clipped,Day 10. Remove two right triangles from a 12 by 10 rectangle.,written,
-math-grade-6,u01-3,,term,volume,review of math-grade-5 u01-1 [volume].,planned,no
-math-grade-6,u01-3,,term,layer,review of math-grade-5 u01-1 [layer].,planned,no
-math-grade-6,u01-3,,term,solid,review of math-grade-5 u01-1 [solid].,planned,no
-math-grade-6,u01-3,,term,unit cube,review of math-grade-5 u01-1 [unit cube].,planned,no
-math-grade-6,u01-3,,term,cubic unit,review of math-grade-5 u01-1 [cubic unit].,planned,no
-math-grade-6,u01-3,,term,right rectangular prism,review of math-grade-5 u01-1 [right rectangular prism].,planned,no
-math-grade-6,u01-3,,term,cube,review of math-grade-5 u01-1 [cube].,planned,no
-math-grade-6,u01-3,,term,face,review of math-grade-5 u01-1 [face].,planned,no
-math-grade-6,u01-3,,term,edge length,review of math-grade-5 u01-2 [edge length].,planned,no
-math-grade-6,u01-3,,term,cubic centimeter,review of math-grade-5 u01-2 [cubic centimeter].,planned,no
-math-grade-6,u01-3,,term,formula,review of math-grade-5 u01-2 [formula].,planned,no
-math-grade-6,u01-3,,model,Layer drawing,review of math-grade-5 u01-1 [Layer drawing].,planned,
-math-grade-6,u01-3,,term,power of ten,review of math-grade-5 u08-1 [power of ten]. planned only.,planned,no
-math-grade-6,u01-3,,term,exponent,review of math-grade-5 u08-1 [exponent]. planned only.,planned,no
-math-grade-6,u01-3,,notation,10³,review of math-grade-5 u08-1 [power of ten]. planned only. Rebuild the product from three tens on day 14.,planned,
-math-grade-6,u01-3,,term,edge,Day 11. A segment where two faces meet.,planned,yes
-math-grade-6,u01-3,,term,vertex,Day 11. A corner where edges of a solid meet.,planned,yes
-math-grade-6,u01-3,,term,prism,Day 11. Extend the familiar box to right prisms with matching parallel bases and rectangular side faces.,planned,yes
-math-grade-6,u01-3,,term,pyramid,Day 11. A solid with a polygon base and triangular faces meeting at one point above the base.,planned,yes
-math-grade-6,u01-3,,term,net,Day 11. A flat pattern that folds to make a solid.,planned,yes
-math-grade-6,u01-3,,term,surface area,Day 11. The total area of all outside faces.,planned,yes
-math-grade-6,u01-3,,term,squared,Day 14. Use the number twice as a factor.,planned,yes
-math-grade-6,u01-3,,term,cubed,Day 14. Use the number three times as a factor.,planned,yes
-math-grade-6,u01-3,,model,net,Day 11 introduces the unfolded cover. Tie to the sum on day 12 and remove supplied outlines on day 13.,planned,
-math-grade-6,u01-3,,material,Hinged paper panels,Days 11 to 13. Trace matching edges or fold a shared paper pattern.,planned,
-math-grade-6,u01-3,,notation,6 × (s × s),Day 12. Six copies of one square face.,planned,
-math-grade-6,u01-3,,notation,6s²,Day 14. Square the edge length before multiplying by six.,planned,
-math-grade-6,u01-3,,notation,cm³,Day 11. Cubic centimeters measure filling. Connect the power to three factors on day 14.,planned,
-math-grade-6,u01-3,,routine,Match every panel once,Days 11 to 13. Number the positions on the solid and trace each to a distinct panel.,planned,
-math-grade-6,u01-3,,case,One unfolded box,Day 11. Match opposite panels of a 4 by 3 by 4 box.,planned,
-math-grade-6,u01-3,,case,Three folded patterns,"Day 12. Trace a rectangular prism, a square pyramid and a triangular prism with 6, 8, 10 ends.",planned,
-math-grade-6,u01-3,,case,Two ends on one rim,Day 13. Test closure for a square-ended box of length 11 and side 4.,planned,
-math-grade-6,u01-3,,case,Separate square and stack,Day 14. Compare seven squared with three cubed.,planned,
-math-grade-6,u01-3,,case,Partial six-face sums,"Day 15. Different edges, student drawings and estimated totals.",planned,
-math-grade-6,u01-4,,routine,Saved problem,review of math-grade-4 u06-2 [Saved problem].,planned,
-math-grade-6,u01-4,,term,pentagon,review of math-grade-2 u06-1 [pentagon].,planned,no
-math-grade-6,u01-4,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
-math-grade-6,u01-4,,case,T1 closed tent net,"Day 16 only. Invented for practice. Floor and roofs, two ends, length 2.5 or 3 m, limit 20 square meters.",planned,
-math-grade-6,u01-4,,case,T2 end argument and comparison,Day 16 only. Same tent sheet. Count the half product once and compare fabric needs.,planned,
-math-grade-6,u01-4,,case,P1 right triangle enclosure,Day 17 only. Legs 3.6 and 2.5 cm.,planned,
-math-grade-6,u01-4,,case,P2 turned exterior choice,"Day 17 only. Use 7.5 and 4.4 cm, with 5.5 cm on the slope.",planned,
-math-grade-6,u01-4,,case,P3 three quadrilaterals,"Day 17 only. Parallelogram, rhombus and centered trapezoid.",planned,
-math-grade-6,u01-4,,case,P4 pentagonal paper label,Day 17 only. Invented for practice. Rectangle with a triangular top.,planned,
-math-grade-6,u01-4,,case,P5 closed square pyramid,Day 17 only. Invented for practice. Base side 8 cm and face height 7 cm.,planned,
+math-grade-6,u01-3,11,term,volume,review of math-grade-5 u01-1 [volume].,written,no
+math-grade-6,u01-3,11,term,layer,review of math-grade-5 u01-1 [layer].,written,no
+math-grade-6,u01-3,11,term,solid,review of math-grade-5 u01-1 [solid].,written,no
+math-grade-6,u01-3,11,term,unit cube,review of math-grade-5 u01-1 [unit cube].,written,no
+math-grade-6,u01-3,11,term,cubic unit,review of math-grade-5 u01-1 [cubic unit].,written,no
+math-grade-6,u01-3,11,term,right rectangular prism,review of math-grade-5 u01-1 [right rectangular prism].,written,no
+math-grade-6,u01-3,11,term,cube,review of math-grade-5 u01-1 [cube].,written,no
+math-grade-6,u01-3,11,term,face,review of math-grade-5 u01-1 [face].,written,no
+math-grade-6,u01-3,12,term,edge length,review of math-grade-5 u01-2 [edge length].,written,no
+math-grade-6,u01-3,11,term,cubic centimeter,review of math-grade-5 u01-2 [cubic centimeter].,written,no
+math-grade-6,u01-3,14,term,formula,review of math-grade-5 u01-2 [formula].,written,no
+math-grade-6,u01-3,11,model,Layer drawing,review of math-grade-5 u01-1 [Layer drawing].,written,
+math-grade-6,u01-3,14,term,power of ten,review of math-grade-5 u08-1 [power of ten]. planned only.; Confirmed written in grade 5 on day 111. Review by rebuilding the product.,written,no
+math-grade-6,u01-3,14,term,exponent,review of math-grade-5 u08-1 [exponent]. planned only.; Confirmed written in grade 5 on day 111. Review by rebuilding the product.,written,no
+math-grade-6,u01-3,14,notation,10³,review of math-grade-5 u08-1 [power of ten]. planned only. Rebuild the product from three tens on day 14.; Confirmed written in grade 5 on day 111. Review by rebuilding the product.,written,
+math-grade-6,u01-3,11,term,edge,Day 11. A segment where two faces meet.,written,yes
+math-grade-6,u01-3,11,term,vertex,Day 11. A corner where edges of a solid meet.; review of math-grade-4 u09-1 [vertex]. Extend the corner to a solid.,written,yes
+math-grade-6,u01-3,11,term,prism,Day 11. Extend the familiar box to right prisms with matching parallel bases and rectangular side faces.; review of math-grade-5 u01-1 [prism]. Extend the box case to other right prisms.,written,yes
+math-grade-6,u01-3,11,term,pyramid,Day 11. A solid with a polygon base and triangular faces meeting at one point above the base.,written,yes
+math-grade-6,u01-3,11,term,net,Day 11. A flat pattern that folds to make a solid.,written,yes
+math-grade-6,u01-3,11,term,surface area,Day 11. The total area of all outside faces.,written,yes
+math-grade-6,u01-3,14,term,squared,Day 14. Use the number twice as a factor.,written,yes
+math-grade-6,u01-3,14,term,cubed,Day 14. Use the number three times as a factor.,written,yes
+math-grade-6,u01-3,11,model,net,Day 11 introduces the unfolded cover. Tie to the sum on day 12 and remove supplied outlines on day 13.,written,
+math-grade-6,u01-3,11,material,Hinged paper panels,Days 11 to 13. Trace matching edges or fold a shared paper pattern.,written,
+math-grade-6,u01-3,12,notation,6 × (s × s),Day 12. Six copies of one square face.,written,
+math-grade-6,u01-3,14,notation,6s²,Day 14. Square the edge length before multiplying by six.,written,
+math-grade-6,u01-3,11,notation,cm³,Day 11. Cubic centimeters measure filling. Connect the power to three factors on day 14.,written,
+math-grade-6,u01-3,11,routine,Match every panel once,Days 11 to 13. Number the positions on the solid and trace each to a distinct panel.,written,
+math-grade-6,u01-3,11,case,One unfolded box,Day 11. Match opposite panels of a 4 by 3 by 4 box.,written,
+math-grade-6,u01-3,12,case,Three folded patterns,"Day 12. Trace a rectangular prism, a square pyramid and a triangular prism with 6, 8, 10 ends.",written,
+math-grade-6,u01-3,13,case,Two ends on one rim,Day 13. Test closure for a square-ended box of length 11 and side 4.,written,
+math-grade-6,u01-3,14,case,Separate square and stack,Day 14. Compare seven squared with three cubed.,written,
+math-grade-6,u01-3,15,case,Partial six-face sums,"Day 15. Different edges, student drawings and estimated totals.",written,
+math-grade-6,u01-4,18,routine,Saved problem,review of math-grade-4 u06-2 [Saved problem].,written,
+math-grade-6,u01-4,18,term,pentagon,review of math-grade-2 u06-1 [pentagon].,written,no
+math-grade-6,u01-4,16,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,written,
+math-grade-6,u01-4,16,case,T1 closed tent net,"Day 16 only. Invented for practice. Floor and roofs, two ends, length 2.5 or 3 m, limit 20 square meters.",written,
+math-grade-6,u01-4,16,case,T2 end argument and comparison,Day 16 only. Same tent sheet. Count the half product once and compare fabric needs.,written,
+math-grade-6,u01-4,17,case,P1 right triangle enclosure,Day 17 only. Legs 3.6 and 2.5 cm.,written,
+math-grade-6,u01-4,17,case,P2 turned exterior choice,"Day 17 only. Use 7.5 and 4.4 cm, with 5.5 cm on the slope.",written,
+math-grade-6,u01-4,17,case,P3 three quadrilaterals,"Day 17 only. Parallelogram, rhombus and centered trapezoid.",written,
+math-grade-6,u01-4,17,case,P4 pentagonal paper label,Day 17 only. Invented for practice. Rectangle with a triangular top.,written,
+math-grade-6,u01-4,17,case,P5 closed square pyramid,Day 17 only. Invented for practice. Base side 8 cm and face height 7 cm.,written,
 math-grade-6,u01-1,1,case,E1 L to straight bar,Day 1 exit only. Six plus three tiles.,written,
 math-grade-6,u01-1,2,case,E2 Missing square corner,Day 2 exit only. 6 by 5 less 2 by 2.,written,
 math-grade-6,u01-1,3,case,E3 Lettered wedge transfer,Day 3 exit only. Base 7 and height 3.,written,
@@ -301,12 +301,12 @@ math-grade-6,u01-2,7,case,E7 Single measured triangle proof,Day 7 exit only. Bas
 math-grade-6,u01-2,8,case,E8 Mixed triangle assignment,Day 8 exit only. Reserve 3/2 with 0.8. Use 14 with 3 in practice.,written,
 math-grade-6,u01-2,9,case,E9 Two heights on ABC,"Day 9 exit only. AB 6, outside height 4, BC 5 and height 4.8.",written,
 math-grade-6,u01-2,10,case,E10 Paper banner,"Day 10 exit only. Invented for practice. Bases 2 and 6, height 3.",written,
-math-grade-6,u01-3,,case,E11 Two face inventories,Day 11 exit only. 7 by 2 by 1 prism and square pyramid.,planned,
-math-grade-6,u01-3,,case,E12 Blank prism net,Day 12 exit only. 3 by 2 by 1.,planned,
-math-grade-6,u01-3,,case,E13 Three cube drawings,"Day 13 exit only. Cross, staircase and missing flap, edge 3.",planned,
-math-grade-6,u01-3,,case,E14 One edge and two powers,Day 14 exit only. Edge 5 cm.,planned,
-math-grade-6,u01-3,,case,E15 Decimal cube explanation,Day 15 exit only. Edge 1.5 cm.,planned,
-math-grade-6,u01-4,,case,E18 Exterior height and prism labels,"Day 18 exit only. One right prism net of length 2 with triangular ends of sides 4, 13 and 15 and exterior height 12.",planned,
+math-grade-6,u01-3,11,case,E11 Two face inventories,Day 11 exit only. 7 by 2 by 1 prism and square pyramid.,written,
+math-grade-6,u01-3,12,case,E12 Blank prism net,Day 12 exit only. 3 by 2 by 1.,written,
+math-grade-6,u01-3,13,case,E13 Three cube drawings,"Day 13 exit only. Cross, staircase and missing flap, edge 3.",written,
+math-grade-6,u01-3,14,case,E14 One edge and two powers,Day 14 exit only. Edge 5 cm.,written,
+math-grade-6,u01-3,15,case,E15 Decimal cube explanation,Day 15 exit only. Edge 1.5 cm.,written,
+math-grade-6,u01-4,18,case,E18 Exterior height and prism labels,"Day 18 exit only. One right prism net of length 2 with triangular ends of sides 4, 13 and 15 and exterior height 12.",written,
 math-grade-6,u02-1,,routine,Show each answer on paper,review of math-grade-5 u07-3 day 102 [Show each answer on paper].,planned,
 math-grade-6,u02-1,,term,base,review of math-grade-6 u01-1 [base]. planned only.,planned,no
 math-grade-6,u02-1,,term,height,review of math-grade-6 u01-1 [height]. planned only.,planned,no
@@ -1903,3 +1903,20 @@ math-grade-6,u01-2,7,skill,Derive triangle area from equal halves of a parallelo
 math-grade-6,u01-2,9,skill,Locate a triangle height on the line through any chosen side,Find heights for different triangle bases even when a height falls outside.,written,
 math-grade-6,u01-2,9,term,foot,The point where a height meets the base line.,written,yes
 math-grade-6,u01-2,10,skill,Justify a polygon area by matching each term to a region,Split polygons and justify an area calculation for a paper design.,written,
+math-grade-6,u01-3,11,skill,Relate surface coverage to all faces of a solid,Match hidden and visible panels and distinguish covering from filling.,written,
+math-grade-6,u01-3,11,case,Cover or fill a closed box,Choose units for a 5 by 2 by 2 box.,written,
+math-grade-6,u01-3,12,term,triangular prism,A prism with two matching parallel triangular bases.,written,yes
+math-grade-6,u01-3,12,skill,Match hinge lengths to face areas,Fold three patterns and connect each panel to one term.,written,
+math-grade-6,u01-3,12,case,A strip left unused,Remove 6 from 31 square units.,written,
+math-grade-6,u01-3,12,case,One face of a square pyramid,Base 10 and height 12 within a triangle.,written,
+math-grade-6,u01-3,13,skill,Test a cover by tracking each end through a fold,Explain why an overlap can leave a face bare.,written,
+math-grade-6,u01-3,14,skill,Read equal factors from units and powers,Connect a square or stack to its exponent and rewrite the cube sum.,written,
+math-grade-6,u01-3,14,term,base of a power,The number used repeatedly as a factor.,written,yes
+math-grade-6,u01-3,14,notation,s²,The product of two copies of s.,written,
+math-grade-6,u01-3,14,case,A prism three layers high,Count four cubes in each two by two layer.,written,
+math-grade-6,u01-3,14,case,Square tile array and separate cube stack,Six rows of six and two layers of four.,written,
+math-grade-6,u01-3,14,case,Products for a square and four layers,A square of side 1.2 and a separate stack of 64 unit cubes.,written,
+math-grade-6,u01-3,15,none,Fluency practice with the cube formula,Estimate and check six equal terms using the rule already explained on day 14.,written,
+math-grade-6,u01-4,16,none,Independent tent assessment,Day 16 collects one design with a shared calculation.,written,
+math-grade-6,u01-4,17,none,Independent short assessment,Day 17 checks the remaining polygon and surface area reasoning.,written,
+math-grade-6,u01-4,18,none,Response and independent retry for unit 1,Use comments to revise saved components and check transfer separately.,written,
