@@ -645,3 +645,37 @@ s11-X115f,Plays scissors again.,,,L,"Any one point up, down, left or right, or e
 s11-X115g,Only gold gets in.,,,G,Connect Pip's exclusion to color and give a rule letting Pip play.
 s11-X115h,Orders a change without asking.,,,F,"An actual invitation and a move matching the partner's different idea. Use the partner's slip for comparison. If no new idea comes, provide another turn."
 s11-X115h,Hears ring and returns to a row.,,,H,"An actual invitation and a move matching the partner's different idea. Use the partner's slip for comparison. If no new idea comes, provide another turn."
+s11-P105-1,Points only to the pencil.,,,x,Find the people together.
+s11-P105-2,Grabs the ball.,,,x,Wait clear of the game.
+s11-P105-3,At the book.,,,x,Trace the groups to one member.
+s11-P105-4,Stays in the aisle.,,,x,Leave the aisle clear.
+s11-P106-1,Points to the biggest mark.,,,x,Choose a voice that lets readers listen.
+s11-P106-2,The players are still drumming.,,,x,Notice the pause.
+s11-P107-1,Signals during the pause.,,,x,Wait through the whole idea.
+s11-P107-2,Points back to lunch.,,,x,Find the activity in the office.
+s11-P108-1,I'm next.,,,x,Invite an answer before joining.
+s11-P108-2,I saved a place for Lux.,,,x,Take the arriving character's view.
+s11-P108-3,A cat did it.,,,x,Match the figure's action.
+s11-P108-4,Shows May sticking the star on.,,,x,Notice what hearing the news changes.
+s11-P108-5,Just the word sorry.,,,x,Identify a practical need.
+s11-P109-1,Shows the star vanishing.,,,x,Match the actual event.
+s11-P109-2,The shirt player’s.,,,x,Return the turn to the skipped player.
+s11-P109-3,The return.,,,x,Match the missing cap.
+s11-P109-4,A spill.,,,x,Match the torn map.
+s11-P110-1,Signals during the pause.,,,x,Let the puppet finish.
+s11-P110-2,The puppet's stamped page.,,,x,Find the waiting page.
+s11-P111-1,Both have a jump.,,,x,Identify a shared feature.
+s11-P111-2,Both have partners.,,,x,Identify a visible difference.
+s11-P111-3,Bea.,,,x,Follow the move to the learner.
+s11-P111-4,Only blue sleeves can sit.,,,x,Remove the clothing condition.
+s11-P111-5,It curls.,,,x,Ask about the road.
+s11-P111-6,Points to the original top.,,,x,Locate the proposed change.
+s11-P112-1,Only afterward.,,,x,Pause before choosing.
+s11-P112-2,Points.,,,x,Play jan-ken again.
+s11-P112-3,The child who brought one.,,,x,Identify who lacks a turn.
+s11-P113-1,Signals during the pause.,,,x,Wait for the last word.
+s11-P113-2,Only moves a color counter.,,,x,Show Bea taking up Ren's move.
+s11-P113-3,Points to the first speaker.,,,x,Identify the listener's turn.
+s11-P114-1,Points during the pause.,,,x,Wait until the speaker finishes.
+s11-P115-1,Interrupts the pause.,,,x,Let the maker finish.
+s11-P108-6,The counters are round.,,,x,Name a responsibility accepted by telling or a reaction to the news.
