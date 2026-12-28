@@ -22,8 +22,8 @@ Together, trace Marbury. Request ______ → statutory authority as read ______ �
 
 Concede a point ______   Explain the result ______
 
-Alone, invented for practice. Under a constitution only land title cases may start in the high court. A statute lets passengers sue there first for refunds. A passenger proves an overcharge and asks that court directly for repayment.
+Alone, invented for practice. The constitution lets passenger claims begin in the high court. A statute requires a signed form. A passenger signs and files the form to seek a refund for a disputed fare.
 
-Request ______ → statute ______ → constitutional limit ______ → result ______
+Request ______ → constitutional grant ______ → filing rule ______ → decision still needed ______
 
 Back to Marbury. Add a review arrow. Explain why a preference alone cannot settle this conflict. ______________________

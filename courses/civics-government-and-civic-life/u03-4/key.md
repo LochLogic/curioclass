@@ -23,7 +23,7 @@ Close the 3/5 response before continuing. Keep it closed.
 
 4b. Use S to explain the return, which chamber reconsiders first and the threshold for success, including who counts and quorum. Give Congress one power and its constitutional boundary. Match each row to its best role. How do whips seek support? What can’t they require? Show where agencies may sit. Place all six services by department. Mark both routes for the Coast Guard exception. Give one presidential power and limit. Explain Senate confirmation. Explain impeachment through trial, including the vote for removal.
 
-6. Chart each power. Infer its limit from the action. Use 4 for US national rows. Order national and state rows by lawmaking, administration and courts. Follow local order. For Britain use Parliament, ministers with departments, courts, then council with staff. Compare what the English court could and could not do with US constitutional review. Must local government repeat three branches? Explain.
+6. Chart powers and infer limits from actions. Use Congress (4a), the President (4b), then this case for US courts. Invented for practice. A federal court hears a challenge to a law. Follow panel order. Group British ministers with departments and councils with staff. Compare the English court’s powers and limits with US constitutional review. Must local governments have three branches? Explain.
 
 7. Explain an enumerated end, a possible implied means and a limit. Use both McCulloch rulings to explain elastic.
 
