@@ -23,8 +23,8 @@ evidence-7.md,7,7,folder,student,Cover until exit. Pair with half slip.,no
 sources-8.md,8,8 9,folder,student,One-sided source sheet. Keep for listed days.,no
 evidence-8.md,8,8,folder,student,Cover until exit. Pair with half slip.,no
 sources-9.md,9,9,folder,student,One-sided source sheet. Keep for listed days.,no
-evidence-9.md,9,9,folder,student,Cover until exit. Pair with half slip.,no
-half slip,1,1 2 3 4 5 6 7 8 9 26 27 28 29 30 31 32 33 35 37,teacher folder,student,Fresh daily copy. Return privately.,no
+evidence-9.md,9,9 10,folder,student,Print Room inventory on the reverse of the day 9 half slip (s01-X9). Cover until the exit. Return privately on day 10. Keep in the folder as returned work for day 11.,no
+half slip,1,1 2 3 4 5 6 7 8 9 10 26 27 28 29 30 31 32 33 34 35 37,teacher folder,student,Fresh copies on exit days. Return privately. On day 10 return the marked day 9 slip (s01-X9) and keep it as returned work for day 11.,no
 packet.md,10,10 11,teacher folder,student,"Folded assessment evidence. Collect, then return privately.",no
 response sheet,10,10 11,teacher folder,student,Numbered check and room for grid responses.,no
 key-map.md,10,10 11,teacher folder,room,Defer if work is owed.,no
@@ -85,7 +85,7 @@ evidence-29.md,29,29 30,private folder,student,Reserved exit evidence on reverse
 evidence-30.md,30,30 31,private folder,student,Reserved exit evidence on reverse of half slip. Return the complete marked sheet privately on day 31.,no
 evidence-31.md,31,31 32,private folder,student,Reserved exit evidence on reverse of half slip. Return the complete marked sheet privately on day 32.,no
 evidence-32.md,32,32 33,private folder,student,Reserved exit evidence on reverse of half slip. Return the complete marked sheet privately on day 33.,no
-evidence-33.md,33,33,private folder,student,Reserved exit evidence on reverse of half slip. Return the complete marked sheet privately on day 34.,no
+evidence-33.md,33,33 34,private folder,student,Reserved exit evidence on reverse of half slip. Return the complete marked sheet privately on day 34.,no
 evidence-34.md,34,34 35,private folder,student,Reserved exit evidence on reverse of half slip. Return the complete marked sheet privately on day 35.,no
 evidence-35.md,35,35 36 37,private folder,student,Reserved exit evidence on reverse of half slip. Return the complete marked sheet privately on day 36. Repair it on day 37.,no
 A new reading,37,37,private folder,student,Inside fold for transfer.,no
@@ -94,3 +94,4 @@ East Asia marking record,26,26 27 28 29 30 31 32 33 34 35 36 37,teacher file,roo
 private map key,36,36 37,teacher file,room,key-atlas.md. Withhold until all finish.,no
 map measuring strips,26,26 27 28 29 36 37,private folder,student,Measure or sequence. Provide blank paper and a pencil.,no
 response boards,27,27,private folder,student,Or use paper held up.,no
+returned work,9,11,folder,student,Use the marked day 9 half slip (s01-X9) with Room inventory (evidence-9.md) on the reverse. Keep the original returned privately on day 10 for the five-minute claim repair before transfer. No new copy.,no
