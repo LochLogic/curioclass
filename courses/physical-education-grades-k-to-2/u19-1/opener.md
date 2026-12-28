@@ -28,7 +28,7 @@ Show “side to the target, eyes on the ball, level swing.” Watch the middle. 
 | E | Swings level but misses the ball | Check reach or drop timing and retry with a larger ball. |
 | F | Leaves carrying the bat instead of laying it down | Stop, mime parking and watch the next live park. |
 
-Use pictures for mistakes. Put teaching pictures away before each exit and the swing card away before play on 209. Keep stop signals visible. Cover class signs for independent work. Save the second bay for the 205 exit. Show the hoop contrast only after check responses are in on 212.
+Use pictures for mistakes. Put teaching pictures away before each exit and the swing card away before play on 209. Keep stop signals visible. Keep class signs up for station practice on 209 and 210. Cover them for exits and checks. Save the second bay for the 205 exit. Show the hoop contrast only after check responses are in on 212.
 
 ## A place for everyone
 
