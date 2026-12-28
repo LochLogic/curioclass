@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 5.1
 stretch: 5
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 
@@ -36,7 +36,7 @@ Staff desk. Fixed afternoons. The desk chooses assignments.
 
 Independent desk. Clients offer varied subjects. Some forbid showing the work in a portfolio.
 
-Weekend offer. A higher fee requires a morning already reserved for class. [[s05-P74-offer]]
+Weekend offer. A higher fee means working until midnight. The staff desk opens at six the next morning. [[s05-P74-offer]]
 
 Upside ______   Risk ______   Schedule conflict ______ 
 

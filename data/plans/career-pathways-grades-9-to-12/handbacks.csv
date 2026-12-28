@@ -1045,7 +1045,7 @@ from_day,to_day,what,where,minutes,error,note
 69,70,s05-X2,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 70C judgment. Eight sessions, second separate minute after modeling in meeting two."
 70,71,s05-X3,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 71B request. Combined week, return after safety."
 71,72,s05-X4,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 72D learned action. Combined week, school minute six on 73 or first correction minute during hearings on 75."
-72,73,s05-X5,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 73G for overlooked feedback or 73N for a visible test. Second mark in school minute seven. Eight sessions, hearing minutes two and three on 75."
+72,73,s05-X5,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 73G for overlooked feedback or 73N for a visible test. A second mark waits for 74Gr or 74Nr. Eight sessions, hearing minutes two and three on 75."
 73,74,s05-X6,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 74E school claim. At ten losses use independent group on 75. Eight sessions, hearing minute four on 75."
 74,75,s05-X7,On your own,5,,Return privately at opening. Use the five-minute group on regular days. 75H scope. After combined forms use separate minute after safety. Early seniors during first hearings.
 75,76,s05-X8,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 76A supporting action. Folded, first working minute during remaining hearings on 77."
@@ -1072,16 +1072,16 @@ from_day,to_day,what,where,minutes,error,note
 80,81,s05-B3,On your own,,,"One shared second-half block. Model five, try three and verify two."
 80,81,s05-B4,On your own,,,"One shared second-half block. Model five, try three and verify two."
 68,69,s05-P68-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
-69,70,s05-P69-1,On your own,1,,"Practice only during the ticket group. If both, 70A, letter minute six. Allow 30 seconds to try and 30 to check."
+69,70,s05-P69-1,On your own,1,,"Practice only during the ticket group on 70A. Ticket group students were corrected in class on 69. Allow 30 seconds to try and 30 to check."
 70,71,s05-P70-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
 71,72,s05-P71-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Recover the learned skill.
 72,73,s05-P72-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Use the supervisor observations.
-73,74,s05-P73-1,On your own,1,,Use 74F during the ticket group or for overlap in independent minute six on 74 (75 at ten losses). On eight sessions use day 75 hearing minute six. Allow 30 seconds to try and 30 to check. Resume after a turn.
+73,74,s05-P73-1,On your own,1,,Practice only during the ticket group on 74F. Ticket group students were corrected in class on 73. At ten losses use independent minute six on 75. On eight sessions use day 75 hearing minute six. Allow 30 seconds to try and 30 to check. Resume after a turn.
 74,75,s05-P74-1,On your own,1,,Use 75K during the ticket group or in preparation minute six for overlap. At ten losses use extra drafting minute one on combined 71/72. On eight sessions use day 75 hearing minute seven. Early seniors use hearing minute two. Allow 30 seconds to try and 30 to check. Resume after a turn.
 75,76,s05-P75-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
 76,77,s05-P76-1,On your own,1,,"Practice only during the ticket group. If both, 77B1 duty, minute six. Allow 30 seconds to try and 30 to check."
 77,80,s05-P77-1,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
-69,70,s05-P69-2,On your own,1,,"Practice only during the ticket group. If both, 70B, application minute one. Allow 30 seconds to try and 30 to check."
+69,70,s05-P69-2,On your own,1,,"Practice only during the ticket group on 70B. Ticket group students were corrected in class on 69. Allow 30 seconds to try and 30 to check."
 70,71,s05-P70-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
 72,73,s05-P72-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Use the supervisor observations.
 74,75,s05-P74-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Restore the group and date.
@@ -1103,13 +1103,12 @@ from_day,to_day,what,where,minutes,error,note
 68,69,search strip,Warm-up,,,In the ticket folder at opening. On eight sessions return at forms setup.
 75,76,paired interview notes,Warm-up,,,Open with the ticket. Folded groups use the back during the same meeting and receive notes at plan setup.
 68,69,unresolved readiness,On your own,4,,"Draft minutes 6 through 9. Reopen earlier cards, try changed 69R entries for three and check in one. On eight sessions use flagged parts only in two minutes with posting and figure."
-69,70,E68 retry 70Ar,On your own,1,,"Application minute two. Eight sessions, after safety at meeting three. Each strip has 30 seconds to try and 30 to verify."
+69,70,E68 retry 70Ar,On your own,1,,"Letter minute six from the strip clipped in the folder. Ten losses, form repair minute two. Eight sessions, after safety at meeting three. Each strip has 30 seconds to try and 30 to verify."
 70,71,E69 retry 71Cr,On your own,1,,"Entry minute six. Combined week, after safety. Each strip has 30 seconds to try and 30 to verify."
-71,72,E70 retry 72Br,On your own,1,,"Decision minute six. Combined week, school minute eight or first hearing block on eight sessions. Each strip has 30 seconds to try and 30 to verify."
-72,73,E71 retry 73Dr,On your own,1,,"School minute six. After combined week, next independent minute nine on 74 or 75, or second hearing block on eight sessions. Each strip has 30 seconds to try and 30 to verify."
-73,74,E72 retry 74Gr 74Nr,On your own,2,,Independent minutes eight and nine. After combined week move the latter to ten. At ten losses use 75 minutes seven and eight. On eight sessions use second hearing block. Each strip has 30 seconds to try and 30 to verify.
+71,72,E70 retry 72Br,On your own,1,,"Decision minute six. Combined week, school minute seven or first hearing block on eight sessions. Each strip has 30 seconds to try and 30 to verify."
+72,73,E71 retry 73Dr,On your own,1,,"School minute six. After combined week, independent minute six on 74 or nine on 75, or second hearing block on eight sessions. Each strip has 30 seconds to try and 30 to verify."
+73,74,E72 retry 74Gr 74Nr,On your own,1,,Independent minute six for the one owed. After combined week use seven. At ten losses use 75 minutes seven and eight. On eight sessions use second hearing block. Each strip has 30 seconds to try and 30 to verify.
 74,75,E73 retry 75Er,On your own,1,,Preparation minute seven. At ten losses use day 76 individual work. On eight sessions use second hearing block. Each strip has 30 seconds to try and 30 to verify.
 75,76,E74 retry 76Hr,On your own,1,,Individual minute six or parallel minute 16. When moved use fallback minute one on 73. When folded use second hearing block. Each strip has 30 seconds to try and 30 to verify.
 76,77,E75 retry 77Ar,On your own,1,,Minute eight. Folded revision minute six. Each strip has 30 seconds to try and 30 to verify.
 76,77,E76 retry 77Cr,On your own,1,,"After the first repair within revision, minute nine before scoring. Folded revision minute seven. Each strip has 30 seconds to try and 30 to verify."
-72,73,second feedback mark,On your own,1,,73G or 73N after the first repair. School minute seven or separate folded slot.
