@@ -22,4 +22,4 @@ Read printed directions exactly. Clear examples, notes and calculators. Enlarge 
 - Day 146. Compare the last two shadows. Save selecting the lower reading for the Tank grid.
 - Day 147. Model from known sides. Save equal coordinates for the Rectangle grid. Keep Pattern graph independent.
 - Day 148. Use Axes and points then Cart readings. Keep all keys away from unfinished work. Allow ninety minutes for feedback and ninety for saved decisions.
-- Day 149. Revise both checks before repair. Assign one question from One more try. Give the Crossing grid only with question four. Score revisions in ninety minutes after class. Return before day 150.
+- Day 149. Revise both checks before repair. Groups without you use Repair cards. Collect them before the exit. Assign one question from One more try. Give the Crossing grid only with question four. Score revisions in ninety minutes after class. Return before day 150.
