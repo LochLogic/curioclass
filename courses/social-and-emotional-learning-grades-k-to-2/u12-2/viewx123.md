@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep closed until called. Read aloud. Two helpers must move a wide drawing from the floor to the display board. How could thinking first help them carry it?
+teacher_note: Keep closed until called. Read aloud. Two helpers must move a wide drawing from the floor to the display board. What could they decide first and how would it help them carry it?
 ---
 # View X123
 
