@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 11.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Keep covered until called. Read aloud. The puppy puppet accidentally smears a friend's chalk picture. Show the puppy's repair.
+teacher_note: Keep covered until called. Read aloud. The puppy puppet accidentally smears a friend's chalk picture. Show the puppy puppet's two repair steps.
 ---
 # Story E3a
 

@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 11.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep covered until called. Read aloud. In each pair of pictures the puppet plays first on the left. First a tie. Now the puppet wins. Draw its next move after the win.
+teacher_note: Keep covered until called. Read aloud. In each pair of pictures the puppet’s hand is on the left. First a tie. Now the puppet wins. Draw its next move after the win.
 ---
 # Story X112
 
