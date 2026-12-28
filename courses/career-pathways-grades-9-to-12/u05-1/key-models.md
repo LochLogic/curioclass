@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 5.1
 stretch: 5
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 
@@ -17,7 +17,7 @@ credit: ours
 
 71. Joining is participation. The change in timing marks and finish suggests growth.
 
-72. One reminder to speak louder. Check whether a back-row listener can repeat the next announcement unaided.
+72. One reminder to speak louder. Everyone eventually heard, but being heard without help is “not yet” because the announcer needed that reminder. Check whether a back-row listener can repeat the next announcement unaided.
 
 73. Both put events in order. Comparing durations helps scheduling.
 
