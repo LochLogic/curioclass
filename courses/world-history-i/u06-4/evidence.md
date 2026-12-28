@@ -7,7 +7,7 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # S1
 
-Barker, Kloss, Schiel. Roman 400s, captivity and birth. Medieval Black Sea raids. Late 1200s, traders forced people from Ethiopia to Yemen. Mediterranean 1400s, forced household service, sometimes inherited maternally, possible manumission. Kidnapped Giorgio petitions for freedom, Siena 1460. Mexica 1400s, household debt bondage, children born free (Smith), possible redemption (Trigger). Nahua authors, Florentine Codex, 1500s, describe a wealthy merchant holding people enslaved. Equiano recalls capture and sale, 1700s.
+Barker, Kloss, Schiel. Roman 400s, captivity and birth. Medieval Black Sea raids. Late 1200s, traders forced people from Ethiopia to Yemen. Mediterranean 1400s, sometimes inherited maternally, manumission possible. Siena 1460. Giorgio petitions for freedom after childhood kidnapping and forced household service. Mexica 1400s, household debt bondage, children born free (Smith), possible redemption (Trigger). Nahua authors, Florentine Codex, 1500s. Wealthy merchant holds people enslaved. Equiano recalls capture and sale, 1700s.
 
 ## S2
 
