@@ -20,7 +20,12 @@ Match each question to votes or dated sketches. What would you do first to get t
 1. Which story should we repeat? Three voted for drums. Two skipped voting.
 2. Which spot changed? Two spots changed. A third was hidden.
 
-For a claim, fix “Everyone chose drums” or “All spots changed.” Explain the gap.
+For overclaims, use these votes instead. Two children skipped each vote.
+
+1. Drums got 4 votes, bells got 3 and flutes got 2.
+2. Drums got 6 votes, bells got 2 and flutes got 1.
+
+A choice can lead without getting most votes. Most means more than half. Drums need more votes than bells and flutes together. For each vote, fix “Everyone chose drums.” Say whether most voters chose drums and whose views are missing.
 
 Compare water rising on equal paper strips. Start together and time water reaching matching lines. Fix a head start, then uneven lines. Explain each fix.
 
@@ -33,10 +38,15 @@ Write your own opening privately. Speak only the checked pair. Compare what each
 
 **Listening**
 
-1. “I’d pause after each scene so listeners can picture it.” “How would the pause help listeners?”
-2. “I’d draw each speaker so listeners can tell them apart.” “What would distinguish the speakers?”
+1. “I’d pause after each scene so listeners can picture it.”
+2. “I’d draw each speaker so listeners can tell them apart.”
 
-Switch readers. Signal when finished. Check the wait, say-back, question link or role note. Explain your choice. Fix a missed detail.
+Switch readers. Signal when finished. Check your wait, say-back or role note. Explain and fix a missed detail.
+
+For follow-ups, underline one detail per reply. In your two minutes, privately write your own open question about it on scrap. Then compare with the matching question below and revise privately. Say only the checked question.
+
+1. “How would the pause help listeners?”
+2. “What would distinguish the speakers?”
 
 **Waiting practice only**
 
