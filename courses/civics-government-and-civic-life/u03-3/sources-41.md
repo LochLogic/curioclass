@@ -10,19 +10,26 @@ teacher_note: Read legal passages and glosses aloud. Say that invented events ar
 
 Student number ______
 
-**Institutional guides in plain words.** Parliament and public service guides explain who does what for residents.
+**Britain.** UK Parliament, the Courts and Tribunals Judiciary and the UK Government explain public duties to residents in undated guides. The UK Civil Service issued its 2015 code to guide staff.
 
-In Britain, Parliament makes laws. A later Parliament can change them. Ministers direct departments where civil servants carry out policy. Government needs the confidence (continued support) of the elected House of Commons. Courts interpret law and generally cannot set aside Acts of Parliament. Rules made under an Act are distinct from the Act itself. English councils have assigned services such as waste management.
+Parliament makes laws. A later Parliament can change them. Ministers direct departments where civil servants carry out policy. Government needs the confidence (continued support) of the elected House of Commons. Courts interpret law and generally cannot set aside Acts of Parliament. Parliament can authorize detailed rules under an Act. Under an Act of Parliament, English councils responsible for household waste collection must generally arrange that service.
 
-In the United States, Congress legislates within constitutional grants. Executive officials administer laws. Federal courts decide cases within their authority and can test legislation against the Constitution. State governments have their own legislative, executive and judicial offices. Local powers come from states. Local structures vary.
+*Curio Class paraphrase of the British guides, code and Environmental Protection Act 1990, section 45(1)(a).*
 
-**Guided notes**
+**United States.** Undated White House guides explain government to residents. The Constitutional Convention (1787) proposed powers for state conventions to consider. The Supreme Court (1803) explained review to litigants.
+
+Congress legislates within constitutional grants. Executive officials administer laws. Federal courts decide cases within their authority and can test legislation against the Constitution. State governments have their own legislative, executive and judicial offices. Local powers come from states. Local structures vary. Legislators can review agency work.
+
+*Curio Class paraphrase of the guides, public domain Constitution and opinion, and the National Conference of State Legislatures’ 2025 oversight guide for lawmakers.*
+
+**Guided notes. Use short phrases. Continue in your notebook.**
 
 | Function | United States | Britain |
 |---|---|---|
 | Law | ____________ | ____________ |
 | Administration | ____________ | ____________ |
 | Courts | ____________ | ____________ |
+| Local service and grant | ____________ | ____________ |
 
 **Invented for practice**
 
