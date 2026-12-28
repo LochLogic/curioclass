@@ -95,7 +95,7 @@ Both accounts of Cline's life say that his wife, Cora, died, and the biography s
 
 These lessons blame no one. Cline called the warnings “timely,” and the profile calls that “his interpretation.” Emily Senesac writes that he raised the flags “without prior permission.” The [Galveston history center](https://www.galvestonhistorycenter.org/research/storm-faqs), citing the office’s daily journal, says the order came at 11:30 that morning. The accounts disagree, and we leave the question open.
 
-All three accounts are by or about one weather office. None tells whose voices were left out, and the class says so on day 139 and makes nothing up. If a student asks who else knew, you can share this much. A [history from Ohio State University](https://origins.osu.edu/read/galveston-1900-hurricane-storm) says that the United States weather service ignored, and even blocked, storm warnings from the Belen Observatory in Cuba. Say whose account it is.
+All three accounts are by or about one weather office. None tells whose voices were left out, and the class says so on day 139 and makes nothing up. If a student asks who else knew, you can share this. A [history from Ohio State University](https://origins.osu.edu/read/galveston-1900-hurricane-storm) says that the United States weather service ignored, and even blocked, storm warnings from the Belen Observatory in Cuba. Say whose account it is.
 
 ## A note for home, before day 137
 
