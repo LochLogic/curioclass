@@ -1041,51 +1041,51 @@ from_day,to_day,what,where,minutes,error,note
 63,64,s04-P63-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
 64,65,s04-P64-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
 65,67,s04-P65-2,Groups,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
-68,69,s05-X1,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
-69,70,s05-X2,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Point to the feature being judged.
-70,71,s05-X3,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
-71,72,s05-X4,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Recover the learned skill.
-72,73,s05-X5,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Use the supervisor observations.
-73,74,s05-X6,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Match an operation to the job.
-74,75,s05-X7,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Restore the group and date.
-75,76,s05-X8,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
-76,77,s05-X9,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Point to the feature being judged.
-77,80,s05-X10,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q1,repair,10,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q2,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q3a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q3b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q4a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q4b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q5a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q5b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q6a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q6b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q7a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q7b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q8a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q8b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-78,80,s05-Q8c,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-79,80,s05-Q9,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+68,69,s05-X1,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 69A action. Eight sessions, first separate minute after modeling in meeting two."
+69,70,s05-X2,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 70C judgment. Eight sessions, second separate minute after modeling in meeting two."
+70,71,s05-X3,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 71B request. Combined week, return after safety."
+71,72,s05-X4,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 72D learned action. Combined week, school minute six on 73 or first correction minute during hearings on 75."
+72,73,s05-X5,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 73G for overlooked feedback or 73N for a visible test. Second mark in school minute seven. Eight sessions, hearing minutes two and three on 75."
+73,74,s05-X6,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 74E school claim. At ten losses use independent group on 75. Eight sessions, hearing minute four on 75."
+74,75,s05-X7,On your own,5,,Return privately at opening. Use the five-minute group on regular days. 75H scope. After combined forms use separate minute after safety. Early seniors during first hearings.
+75,76,s05-X8,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 76A supporting action. Folded, first working minute during remaining hearings on 77."
+76,77,s05-X9,On your own,5,,"Return privately at opening. Use the five-minute group on regular days. 77C judgment and actual edit. Folded, first five revision minutes after last hearing."
+77,80,s05-X10,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q1,repair,10,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q2,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q3a,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q3b,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q4a,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q4b,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q5a,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q5b,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q6a,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q6b,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q7a,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q7b,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q8a,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q8b,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+78,80,s05-Q8c,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+79,80,s05-Q9,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
 80,81,s05-B1,On your own,10,,"One shared second-half block. Model five, try three and verify two."
 80,81,s05-B2,On your own,,,"One shared second-half block. Model five, try three and verify two."
 80,81,s05-B3,On your own,,,"One shared second-half block. Model five, try three and verify two."
 80,81,s05-B4,On your own,,,"One shared second-half block. Model five, try three and verify two."
 68,69,s05-P68-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
-69,70,s05-P69-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
+69,70,s05-P69-1,On your own,1,,"Practice only during the ticket group. If both, 70A, letter minute six. Allow 30 seconds to try and 30 to check."
 70,71,s05-P70-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
 71,72,s05-P71-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Recover the learned skill.
 72,73,s05-P72-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Use the supervisor observations.
-73,74,s05-P73-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Compare actions across settings.
-74,75,s05-P74-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Test pay against the priority.
+73,74,s05-P73-1,On your own,1,,"Practice only during the ticket group. If both, 74F, reading minute one or day 75 preparation minute six if moved. Allow 30 seconds to try and 30 to check."
+74,75,s05-P74-1,On your own,1,,"Practice only during the ticket group. If both, 75K, preparation minute six or early senior hearing minute two. Allow 30 seconds to try and 30 to check."
 75,76,s05-P75-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
-76,77,s05-P76-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
-77,80,s05-P77-1,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
-69,70,s05-P69-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
+76,77,s05-P76-1,On your own,1,,"Practice only during the ticket group. If both, 77B1 duty, minute six. Allow 30 seconds to try and 30 to check."
+77,80,s05-P77-1,repair,,,"Return privately. Round one uses strip 1. Round two uses strip 2 for a retry or 1 for a second mark. If both, two minutes then three with checks. Row 3 for extra practice. Hold cues for pending speakers until all turns finish."
+69,70,s05-P69-2,On your own,1,,"Practice only during the ticket group. If both, 70B, application minute one. Allow 30 seconds to try and 30 to check."
 70,71,s05-P70-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
 72,73,s05-P72-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Use the supervisor observations.
 74,75,s05-P74-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Restore the group and date.
-76,77,s05-P76-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
+76,77,s05-P76-2,On your own,1,,"Practice only during the ticket group. If both, 77B2 command, minute seven. Allow 30 seconds to try and 30 to check."
 69,77,resume draft,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
 70,77,cover letter,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
 70,77,practice application,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
@@ -1096,7 +1096,20 @@ from_day,to_day,what,where,minutes,error,note
 73,77,fallback line,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
 74,77,independent work decision,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
 76,77,interview trail,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
-72,73,marked week and plan copy,Warm-up,5,,Fix ticked decision or target and keep edit.
-73,74,two-card copy,Warm-up,5,,Repair the ticked link against both cards.
+72,73,marked week and plan copy,Warm-up,5,,"Fix ticked decision or target and keep edit. Eight sessions, use day 75 opening before three separate exit returns during hearings."
+73,74,two-card copy,Warm-up,5,,Repair the ticked link against both cards. At ten losses correct the marked copy with both cards and plan on 75.
 80,81,s05-X11,Warm-up,1,,Return the two-minute recheck separately before readiness repair. Point to the requested action.
 80,81,s05-P80-1,Warm-up,,,Return the written task with the cue slip. Match each requested action to the evidence in the same one-minute repair.
+68,69,search strip,Warm-up,,,In the ticket folder at opening. On eight sessions return at forms setup.
+75,76,paired interview notes,Warm-up,,,Open with the ticket. Folded groups use the back during the same meeting and receive notes at plan setup.
+68,69,unresolved readiness,On your own,4,,"Draft minutes 6 through 9. Reopen earlier cards, try changed 69R entries for three and check in one. On eight sessions use flagged parts only in two minutes with posting and figure."
+69,70,E68 retry 70Ar,On your own,1,,"Application minute two. Eight sessions, after safety at meeting three. Each strip has 30 seconds to try and 30 to verify."
+70,71,E69 retry 71Cr,On your own,1,,"Entry minute six. Combined week, after safety. Each strip has 30 seconds to try and 30 to verify."
+71,72,E70 retry 72Br,On your own,1,,"Decision minute six. Combined week, school minute eight or first hearing block on eight sessions. Each strip has 30 seconds to try and 30 to verify."
+72,73,E71 retry 73Dr,On your own,1,,"School minute six. After combined week, next independent minute nine on 74 or 75, or second hearing block on eight sessions. Each strip has 30 seconds to try and 30 to verify."
+73,74,E72 retry 74Gr 74Nr,On your own,2,,Independent minutes eight and nine. After combined week move the latter to ten. At ten losses use 75 minutes seven and eight. On eight sessions use second hearing block. Each strip has 30 seconds to try and 30 to verify.
+74,75,E73 retry 75Er,On your own,1,,Preparation minute seven. At ten losses use day 76 individual work. On eight sessions use second hearing block. Each strip has 30 seconds to try and 30 to verify.
+75,76,E74 retry 76Hr,On your own,1,,Individual minute six or parallel minute 16. When moved use fallback minute one on 73. When folded use second hearing block. Each strip has 30 seconds to try and 30 to verify.
+76,77,E75 retry 77Ar,On your own,1,,Minute eight. Folded revision minute six. Each strip has 30 seconds to try and 30 to verify.
+76,77,E76 retry 77Cr,On your own,1,,"After the first repair within revision, minute nine before scoring. Folded revision minute seven. Each strip has 30 seconds to try and 30 to verify."
+72,73,second feedback mark,On your own,1,,73G or 73N after the first repair. School minute seven or separate folded slot.
