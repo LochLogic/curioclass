@@ -19,6 +19,14 @@ ______________________________________
 
 **Day 18**
 
+What step follows your choice?
+
+______________________________________
+
+What is lost without your job?
+
+______________________________________
+
 Record the last new answer with credit by role.
 
 ______________________________________
@@ -26,6 +34,14 @@ ______________________________________
 Speaker check ____ Corrected detail if needed __________________
 
 **Day 19**
+
+What question does the other sentence answer?
+
+______________________________________
+
+How would you stop a double count?
+
+______________________________________
 
 What does your count show?
 

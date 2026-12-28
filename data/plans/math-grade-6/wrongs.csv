@@ -663,6 +663,8 @@ s04-P68-4,4/11 meter.,F(6;11)*F(2;3),4/11,C,Takes a fraction of the known part.
 s04-P68-5,11/4 meters.,F(11;6)*F(3;2),11/4,K,Labels a count as distance.
 s04-P68-6,16/147 meter.,F(8;21)*F(2;7),16/147,C,Multiplies the given fractions.
 s04-P68-7,Both factors measure meters.,,,K,Attaches length to a count.
+s04-P68-8,7/4 meters.,F(7;10)*F(5;2),7/4,K,Labels a count as distance.
+s04-P68-9,27/40 meter.,F(9;10)*F(3;4),27/40,C,Takes a fraction of the known part.
 s04-P69-1,13 tags per mark.,39//3,13,K,Switches units.
 s04-P69-2,21/2 liters.,3*F(7;2),21/2,K,Calls the count liters.
 s04-K69-3,22/75 groups.,F(11;15)*F(2;5),22/75,C,Multiplies by the size of a pair.
@@ -671,6 +673,7 @@ s04-P69-5,3/6 or 1/2.,F(3;6),1/2,F,Adds whole and numerator.
 s04-P69-6,4/8 or 1/2.,F(4;8),1/2,F,Counts wholes as single eighths.
 s04-P69-7,26/15.,F(13;6)*F(4;5),26/15,C,Uses the divisor itself.
 s04-P69-8,Multiply by four fifths twice.,,,C,Repeats the same factor.
+s04-P69-9,21/40.,F(7;5)*F(3;8),21/40,C,Uses the divisor itself.
 s04-P70-1,30% is 47.,470//10,47,x,Scales only the percentage.
 s04-P70-2,15/56.,F(5;8)*F(3;7),15/56,C,Multiplies the inputs.
 s04-K70-3,7/6.,F(7;6),7/6,F,Adds two and five directly.
@@ -680,7 +683,10 @@ s04-P70-6,15/28.,F(10;7)*F(3;8),15/28,E,Inverts the dividend.
 s04-P70-7,11/3.,F(11;6)*2,11/3,F,Renames one and one fourth as two fourths.
 s04-P70-8,16/21.,F(8;7)*F(2;3),16/21,E,Inverts the dividend.
 s04-P70-9,Remove two from the numerator only.,,,x,Changes the product.
+s04-P70-10,12/5.,F(4;2)*F(6;5),12/5,F,Renames three and one half as four halves.
+s04-P70-11,5/6.,F(10;9)*F(3;4),5/6,E,Inverts the dividend.
 s04-P71-1,62:9.,31*2,62,x,Doubles only the first entry.
+s04-P71-2,93:9.,31*3,93,x,Multiplies only the first entry.
 s04-P60-13,"Yes, it is three.",36//12,3,B,Reverses the inputs.
 s04-P60-14,No divisor can give more than 6.,,,A,Assumes division never grows the dividend.
 s04-P60-15,9 ÷ (1/3) is 3.,9*F(1;3),3,C,Multiplies by a third.
@@ -698,3 +704,258 @@ s04-P66-9,3/4 cup.,F(3;4),3/4,D,Reads the share of a serving as cups.
 s04-P66-10,4/9 serving.,F(4;9),4/9,D,Uses the cup as the serving.
 s04-P67-9,25/51 at the far end.,F(15;17)*F(5;9),25/51,C,Shrinks a partial length.
 s04-P67-10,27/44 unit.,F(9;11)*F(3;4),27/44,C,Takes three fourths again.
+s04-P72-1,31 tags.,,,x,Swaps the label for the rate.
+s04-K72-2,6 steps.,5+1,6,x,Counts both endpoints as steps.
+s04-K72-3,4 units.,8//2,4,x,Reports columns as whole units.
+s04-P72-4,6/35 unit.,F(3;7)*F(2;5),6/35,C,Multiplies the known measures.
+s04-P72-5,7/9.,F(5+2;9),7/9,F,Adds the whole count directly.
+s04-P72-6,9/10.,F(12;5)*F(3;8),9/10,E,Inverts the dividend.
+s04-P72-7,15/56 groups.,F(5;8)*F(3;7),15/56,C,Multiplies the two fractions.
+s04-P72-8,4 quarter steps.,9//2,4,x,Ignores the last eighth.
+s04-P72-9,3/8 unit.,F(5;8)*F(3;5),3/8,C,Multiplies the two givens.
+s04-P72-10,The row count is the width.,,,x,Confuses directions.
+s04-P72-11,49/80 unit.,F(7;8)*F(7;10),49/80,C,Multiplies the area by the side.
+s04-P72-12,7/50 step.,F(7;10)*F(1;5),7/50,C,Multiplies the length by the step.
+s04-P73-1,5 pins.,,,x,Gives the number of groups.
+s04-P73-2,1/4 group.,F(1;4),1/4,D,Uses the original whole.
+s04-K73-3,1/12 square unit.,F(1;5+7),1/12,x,Adds the partition counts.
+s04-P73-4,3 units.,12//4,3,x,Counts rows without their scale.
+s04-P73-5,8 square units.,2*4,8,x,Treats each tile as a whole square.
+s04-P73-6,1/16 step.,F(3;8)*F(1;6),1/16,C,Multiplies length and step.
+s04-P73-7,12/13 square unit.,F(12;8+5),12/13,x,Adds the partition counts in the denominator.
+s04-P73-8,It gains a row and more area.,,,x,Ignores the change in columns.
+s04-P73-9,21/2 liters.,3*F(7;2),21/2,K,Names the amount unit.
+s04-P73-10,(4/5) × count = 3/10.,,,B,Swaps the total and the serving size.
+s04-P73-11,27/100 unit.,F(9;20)*F(3;5),27/100,C,Multiplies the area by the side.
+s04-P73-12,6 square units.,2*3,6,x,Treats each tile as a whole square.
+s04-P74-1,162 square units.,18*9,162,x,Keeps both copies.
+s04-P74-2,729 units.,81*9,729,C,Multiplies area by side.
+s04-K74-3,2/3 unit.,F(8;21)*F(7;4),2/3,G,Uses just one triangle’s area.
+s04-P74-4,6 cubic units.,2*3,6,I,Gives the base area only.
+s04-P74-5,6 square units.,2*3,6,x,Counts overlaps as whole squares.
+s04-P74-6,9 cubes.,3**2,9,x,Counts only one layer.
+s04-P74-7,8 cubic units.,24*F(1;3),8,H,Multiplies by edge length instead of cube volume.
+s04-P74-8,The top square is the entire cube.,,,x,Leaves out the third direction.
+s04-P75-1,16 cubic units.,4**2,16,I,Stops at one face.
+s04-P75-2,11/10 units.,F(11;12)*F(6;5),11/10,G,Omits the second copy.
+s04-P75-3,1/5 cubic unit.,F(1;5),1/5,H,Uses the edge length.
+s04-K75-4,42/5 cubic units.,42*F(1;5),42/5,H,Uses the edge as volume.
+s04-P75-5,112/243 units.,F(28;27)*F(4;9),112/243,C,Multiplies the two givens.
+s04-P75-6,15/56 cubic unit.,F(3;8)*F(5;7),15/56,I,Stops at the base.
+s04-P75-7,68/45 units.,F(17;9)*F(4;5),68/45,J,Divides by only the first edge.
+s04-P75-8,14/5 cubic units.,F(11;5)+F(3;5),14/5,x,Adds occupied and total volumes.
+s04-P75-9,Keep all three factors in the base.,,,x,Uses three directions for area.
+s04-P75-10,3/10 cubic unit.,F(3;10),3/10,I,Stops at the base area.
+s04-P76-1,8.,32//4,8,x,Takes a quarter of the part.
+s04-P76-2,8/35 cubic unit.,F(2;7)*F(4;5),8/35,I,Uses the base area only.
+s04-P76-3,7/9 unit.,F(7;6)*F(2;3),7/9,J,Divides by just 3/2.
+s04-K76-4,12/7 meters.,3*F(4;7),12/7,C,Multiplies by three.
+s04-K76-5,3/4 cup.,F(3;4),3/4,K,Labels the count as an amount.
+s04-K76-6,51/100 meter wide.,F(17;20)*F(3;5),51/100,C,Multiplies the area by the side.
+s04-P76-7,5 units.,5,5,L,Counts an incomplete interval.
+s04-P76-8,8/3 layers of whole boxes.,2*F(4;3),8/3,L,Counts a partial layer.
+s04-P76-9,45/16 meters.,3*F(15;16),45/16,C,Multiplies by the panel count.
+s04-P76-10,21/20 cups.,F(21;20),21/20,K,Gives the count in cups.
+s04-P76-11,15/28 meter wide.,F(5;7)*F(3;4),15/28,C,Multiplies the area by the length.
+s04-P76-12,The remaining space always counts as a box.,,,L,Counts a partial box.
+s04-P77-1,13.,52//4,13,x,Gives only a quarter.
+s04-P78-1,34:23.,,,x,Scales only the first part.
+s04-P79-1,400%.,84*100//21,400,x,Uses the part as the whole.
+s04-P79-2,Less than four.,,,A,Assumes division shrinks.
+s04-P79-3,2/25 lengths.,F(2;5)*F(1;5),2/25,B,Reverses the division.
+s04-P79-4,3/10 groups.,F(3;4)*F(2;5),3/10,C,Multiplies rather than divides.
+s04-P79-5,2 1/5 groups.,2+F(1;5),11/5,D,Uses the original unit.
+s04-P79-6,27/20.,F(9;5)*F(3;4),27/20,E,Inverts the dividend.
+s04-P79-7,6 sevenths.,4+2,6,F,Adds a count of wholes to part counts.
+s04-P79-8,6/5 units.,F(9;10)*F(4;3),6/5,G,Uses a single area.
+s04-P79-9,1/6 cubic unit.,F(1;6),1/6,H,Uses edge length as volume.
+s04-P79-10,4/15 cubic unit.,F(4;15),4/15,I,Stops at the base.
+s04-P79-11,11/6 units.,F(11;8)*F(4;3),11/6,J,Uses only the first edge.
+s04-P79-12,20/3 liters.,F(20;3),20/3,K,Uses the amount unit.
+s04-P79-13,77/3 boxes.,11*F(7;3),77/3,L,Counts a partial box.
+s04-P79-14,39/2 boxes.,13*F(3;2),39/2,L,Includes a partial box.
+s04-P79-15,77/64 groups.,F(11;8)*F(7;8),77/64,C,Multiplies both fractions.
+s04-P79-16,21/20 units.,F(7;8)*F(6;5),21/20,G,Uses only one triangle.
+s04-P79-17,4/5 unit.,F(16;15)*F(3;4),4/5,J,Uses only the height.
+s04-P76-13,75% is 32.,32,32,x,Takes one quarter for three.
+s04-P79-18,10/3 meters for the first edge.,F(5;2)*F(4;3),10/3,L,Scales the edge as if the old gap held part of a box.
+s04-P79-19,"1/2, 5/2 and 5/4, since the first two already make 5/4.",F(1;2)*F(5;2)*F(5;4),25/16,I,Counts the base area as the volume.
+sC-W80,20,20,20,F,Unit 3. Uses the rate as the amount.
+sC-A80,211 square meters,17*11+6*4,211,I,Unit 1. Adds the cutout.
+sC-B80a,13 and 18 dots,8+5|8+10,13|18,B,Unit 2. Adds the same amount to both columns.
+sC-B80b,"The first point is (8, 5).",8|5,8|5,E,Unit 2. Swaps the axes.
+sC-B80c,"Yes, add 2 to both counts.",7-5,2,B,Unit 2. Treats equal additions as scaling.
+sC-C80a,1/13 meter per second,F(7;91),1/13,A,Unit 3. Keeps the original units on the reciprocal.
+sC-C80b,224 meters per second,16*14,224,D,Unit 3. Keeps the time divisor.
+sC-C80c,The smaller pack wins at $24.,24,24,K,Unit 3. Compares package totals.
+sC-C80d,23/3 feet and 29 yards,F(23;3)|87/3,23/3|29,C,Unit 3. Divides to count smaller units.
+sC-D80a,35 tiles,35,35,F,Unit 3. Reads the rate as a count.
+sC-D80b,42 tiles,42,42,G,Unit 3. Treats the given part as the whole.
+sC-D80c,400/3 percent,F(76;57)*100,400/3,H,Unit 3. Reverses part and whole.
+sC-E80a,26/39 minute per badge,F(26;39),26/39,A,Unit 3. Uses the count per minute.
+sC-E80b,38 badges,26+12,38,B,Unit 2. Adds twelve instead of preserving the rate.
+sC-R81w,40,40,40,F,Unit 3. Reads a rate as an amount.
+sC-R81a,282 cm²,19*13+5*7,282,I,Unit 1. Adds the hole.
+sC-R81b,"The first point is (11, 6).",11|6,11|6,E,Unit 2. Reverses coordinates.
+sC-R81c,Equal because both counts rose by 7.,13-6,7,B,Unit 2. Assumes an equal increase keeps the ratio.
+sC-R81d,192 m/s,12*16,192,D,Unit 3. Keeps the time divisor.
+sC-R81e,The smaller pack wins at $14.,14,14,K,Unit 3. Compares package totals.
+sC-R81f,1029 rolls,147*7,1029,C,Unit 3. Multiplies to count larger units.
+sC-R81g,44 pieces at 100%,44,44,G,Unit 3. Starts with the part as the whole.
+sC-R81h,800/3 percent,F(88;33)*100,800/3,H,Unit 3. Divides all by striped.
+sC-R81i,55/12 complete lengths,F(11;6)*F(5;2),55/12,L,Unit 4. Counts part of a length as usable.
+sC-R81j,3 meters,F(9;4)*F(4;3),3,J,Unit 4. Uses just one base edge.
+sC-R81k,5/8 meter,F(5;12)*F(3;2),5/8,x,Unit 4. Omits doubling the triangle area.
+sC-R81l,30/7 cubic meters,30*F(1;7),30/7,x,Unit 4. Uses the cube edge as its volume.
+sC-X81,0.60 × 51 = 30.6 sticks,F(60;100)*51,30.6,G,Unit 3. Takes a percent of the given part.
+s05-X82a,1.54 meters,"F(78+1462,1000)",1.54,A,Aligns final digits.
+s05-X82b,2.57 meters,"F(257,100)",2.57,B,Takes digit distances.
+s05-X83a,13.183,"F(12504+679,1000)",13.183,A,Aligns ends.
+s05-X83b,14.762,"F(14762,1000)",14.762,B,Takes digit distances.
+s05-X84,2.24,"F(7*32,100)",2.24,C,Keeps only two places.
+s05-X85,3.24,"F(252+72,100)",3.24,D,Omits the tens shift.
+s05-X86,7.14,"F(17*42,100)",7.14,C,Keeps only two places.
+s05-X87,580.92,"F(1236*47,100)",580.92,C,Keeps only two places.
+s05-X88,886 left after 50 groups,936-50,886,I,Removes the count instead of its product with 18.
+s05-X89,39,3*10+9,39,E,Skips zero tens.
+s05-X90a,23,2*10+3,23,E,Skips zero tens.
+s05-X90b,219.5 centimeters,"219+F(5,10)",219.5,F,Appends the remainder.
+s05-X91,243 meters,5832//24,243,H,Reads hundredths as wholes.
+s05-X92,0.207,"F(5796,28000)",0.207,G,Scales only the divisor.
+s05-P1a,7.541 m,"F(785+6756,1000)",7.541,A,Aligns final digits.
+s05-P1b,13.56 m,"F(13560,1000)",13.56,B,Takes digit distances.
+s05-P1c,1680 square meters,"F(1344*125,100)",1680,C,Keeps two places.
+s05-P1d,0.42 intervals,"F(1344,3200)",0.42,G,Scales only the divisor.
+s05-P2,228.18 cases,"228+F(18,100)",228.18,F,Appends loose markers.
+s05-S1,48.163,"F(47306+857,1000)",48.163,A,Aligns ends.
+s05-S2,6.782,"F(6782,1000)",6.782,B,Takes digit distances.
+s05-S3,842.4,"F(624*135,100)",842.4,C,Keeps two places.
+s05-S4,0.378,"F(18144,48000)",0.378,G,Scales only the divisor.
+s05-S4,378,18144//48,378,H,Drops the point after rewriting as 1814.4 ÷ 48.
+s05-S5,54,5*10+4,54,E,Skips zero tens.
+s05-S6,205.17 millimeters,"205+F(17,100)",205.17,F,Appends the remainder.
+s05-X95a,5.201,"F(4806+395,1000)",5.201,A,Aligns ends.
+s05-X95b,16.583,"F(16583,1000)",16.583,B,Takes digit distances.
+s05-X95c,493,425*116//100,493,C,Keeps two places.
+s05-X95c,4.5475,"F(2550+425+42500,10000)",4.5475,D,Loses the tens shift.
+s05-X95d,0.372,"F(26784,72000)",0.372,G,Scales only the divisor.
+s05-X95d,372,26784//72,372,H,Reads tenths as ones after scaling.
+s05-X95e,59,5*10+9,59,E,Skips zero tens.
+s05-X95e,42256 left after 500 groups,42756-500,42256,I,Subtracts the group count.
+s05-X95f,509.17,"509+F(17,100)",509.17,F,Appends the remainder.
+s05-P82-1,"No, about $6.",,,x,Rounds both prices to three dollars.
+s05-P82-2,17,F(68;4),17,x,Divides the given part by four again.
+s05-P82-3,0.33,F(6+27;100),0.33,A,Treats six tenths as six hundredths.
+s05-P82-4,0.06,F(6;100),0.06,x,Names hundredths.
+s05-P82-5,6.4,F(64;100)*10,6.4,x,Uses only one tenfold change.
+s05-P82-6,216,36*4+36*2,216,D,Uses two ones for the second row.
+s05-P82-7,They come last.,,,A,Uses position from the right without checking units.
+s05-P82-8,10,1*10,10,x,Forgets the original dot.
+s05-P82-9,No carry.,,,A,Puts the eight below the hundredths.
+s05-P82-10,5.67,F(500+60+7;100),5.67,B,Takes the distance between digits.
+s05-P82-11,The mark means one tenth.,,,x,Keeps the old place after the exchange.
+s05-P82-12,Only 18 hundredths in all.,,,x,Drops the nine remaining tenths.
+s05-P83-1,26:19,,,x,Changes only the first count.
+s05-P83-2,A zero always becomes nine.,,,x,Omits the condition that a unit is passed on.
+s05-P83-3,0.0286,F(286;10000),0.0286,A,Aligns the final digits.
+s05-P83-4,27.723,F(20040+7683;1000),27.723,x,Adds both given amounts.
+s05-P83-5,5.9496,F(58602+894;10000),5.9496,A,Aligns 894 at the right end of the first number.
+s05-P83-6,7.183,F(7000+100+80+3;1000),7.183,B,Uses the distance between each pair of digits.
+s05-P83-7,It supplied ten hundredths directly.,,,x,Treats a whole as one tenth.
+s05-P84-1,34,68//2,34,x,Stops at half.
+s05-P84-2,0.01,F(1;100),0.01,C,Keeps just hundredths.
+s05-P84-3,8.4 fits.,,,C,Uses hundredths alone.
+s05-P84-4,1000,10**3,1000,C,Keeps only thousandths.
+s05-P84-5,3.15,F(315;100),3.15,C,Counts hundredths just once.
+s05-P84-6,0.432,F(432;1000),0.432,C,Keeps thousandths alone.
+s05-P84-7,2.52,F(252;100),2.52,C,Uses the larger denominator alone.
+s05-P84-8,25.2,F(252*100;1000),25.2,x,Changes both factors tenfold.
+s05-P84-9,Multiplication always increases the amount.,,,x,Assumes a multiplier greater than one.
+s05-P84-10,0.27 is right.,,,C,Keeps thousandths alone.
+s05-P84-11,0.57 × 0.04,F(57*4;10000),0.0228,x,Counts one place too many.
+s05-P85-1,7 groups.,,,x,Reports the group size.
+s05-P85-2,28 hundredths,28*1,28,D,Ignores the tens shift.
+s05-P85-3,49 hundredths,49*1,49,D,Uses the tens digit as ones.
+s05-P85-4,The full unit strip.,,,x,Puts the smaller area in the larger region.
+s05-P85-5,38 hundredths,38*1,38,D,Drops the shift.
+s05-P85-6,1.90,F(152+38;100),1.9,D,Adds an unshifted row.
+s05-P85-7,1.45,F(58+87;100),1.45,D,Uses two copies in place of twenty.
+s05-P85-8,The 3.8 side because it moved.,,,x,Confuses turning with reversing the factors.
+s05-P85-9,"Both rows are right, giving 1.41.",F(94+47;100),1.41,D,Adds an unshifted row.
+s05-P85-10,560 fits the narrow strip.,,,x,Puts the larger area in the narrower strip.
+s05-P86-1,2 groups.,,,x,Reports the numerator of the group size.
+s05-P86-2,0.01 square unit.,F(1;100),0.01,C,Counts rows alone.
+s05-P86-3,Corner of 0.08,F(8;100),0.08,C,Counts eight hundredths.
+s05-P86-4,Corner of 0.3,F(30;100),0.3,C,Counts thirty hundredths.
+s05-P86-5,30 and 90 thousandths,15*2,30,D,Omits the tens shift.
+s05-P86-6,3.9,F(390;100),3.9,C,Uses hundredths alone.
+s05-P86-7,The zero can go anywhere.,,,x,Treats all zeros as removable.
+s05-P86-8,15 cells across the top,,,x,Counts columns alone.
+s05-P86-9,0.15,F(3*5;100),0.15,C,Counts hundredths for the corner.
+s05-P86-10,26 and 130,26*1,26,D,Omits the tens shift.
+s05-P87-1,500%,135*100//27,500,x,Reverses the part and whole.
+s05-P87-2,"2,863",409*7,2863,D,Multiplies by seven ones.
+s05-P87-3,0.3708,F(2472+1236;10000),0.3708,D,Adds 1236 without shifting.
+s05-P87-4,0.9888,F(1648+8240;10000),0.9888,x,Treats four hundreds as four tens.
+s05-P87-5,0.4024,F(1006+3018;10000),0.4024,D,Misses the shift.
+s05-P87-6,It equals 8 exactly.,,,x,Treats the lower estimate as exact.
+s05-P87-7,0.4935 is right.,F(2820+2115;10000),0.4935,D,Accepts the unshifted row.
+s05-P87-8,70,56420//806,70,x,Reports the value of the row multiplier as the digit.
+s05-P88-1,3 groups,,,x,Reports the numerator of the group size.
+s05-P88-2,28 with no product,,,x,Omits the multiplication check.
+s05-P88-3,30 individual units of area.,,,I,Confuses width with area.
+s05-P88-4,540,570-30,540,I,Removes the width alone.
+s05-P88-5,821 left,851-30,821,I,Subtracts the first width.
+s05-P88-6,831 left,851-20,831,I,Subtracts just twenty.
+s05-P88-7,50 groups,30+20,50,x,Combines first cuts from different rectangles.
+s05-P88-8,Width 20 leaves less.,,,x,Assumes a smaller first cut leaves a smaller area.
+s05-P89-1,33:17,,,x,Changes one entry only.
+s05-P89-2,Skip the place.,,,E,Omits the empty place.
+s05-P89-3,50 hundredths,5*10,50,x,Forgets the six hundredths in the dividend.
+s05-P89-4,27,2*10+7,27,E,Drops zero tens.
+s05-P89-5,9 wholes each,,,H,Loses the hundredths unit.
+s05-P89-6,4 wholes per share,,,H,Reads hundredths as ones.
+s05-P89-7,23.5,23+F(5;10),23.5,F,Appends the remainder as tenths.
+s05-P90-1,10.75,F(43;4),10.75,x,Takes a quarter of the part.
+s05-P90-2,64.7 units,64+F(7;10),64.7,F,Records seven tenths in place of seven twelfths.
+s05-P90-3,7 tens,,,E,Skips the empty tens place and shifts the ones digit.
+s05-P90-4,26,2*10+6,26,E,Skips zero tens.
+s05-P90-5,229.2,229+F(2;10),229.2,F,Turns the remainder into tenths.
+s05-P90-6,12 with 75 left,,,E,Drops the empty tens place.
+s05-P90-7,0.2 per share,F(2;10),0.2,F,Assumes ten shares.
+s05-P91-1,3 groups,,,x,Gives the numerator of one group.
+s05-P91-2,3 ones,,,H,Reads tenths as ones.
+s05-P91-3,54 wholes,864//16,54,H,Uses whole units for hundredths.
+s05-P91-4,0.54,F(54;100),0.54,E,Skips the empty hundredths place.
+s05-P91-5,42 wholes,756//18,42,H,Treats 756 hundredths as whole units.
+s05-P91-6,Both zeros can be removed.,,,E,Drops an internal placeholder.
+s05-P92-1,17:145,,,x,Changes just the second entry.
+s05-P92-2,1.2 groups,F(72;60),1.2,G,Changes the divisor alone.
+s05-P92-3,4.536,F(4536;1000),4.536,G,Keeps the original dividend.
+s05-P92-4,1.07,F(963;900),1.07,G,Uses 9.63 with the new divisor.
+s05-P92-5,0.063,F(3276;52000),0.063,G,Leaves 3.276 unchanged.
+s05-P92-6,0.021,F(945;45000),0.021,G,Leaves 0.945 unchanged.
+s05-P92-7,0.69,F(1449;2100),0.69,G,Changes only the divisor.
+s05-P92-8,The second quotient is ten times larger.,,,x,Ignores that group size also grows.
+s05-P82-13,17.1,F(30*57;100),17.1,x,Takes a percent of the given part.
+s05-P82-16,8.8,F(44;5),8.8,x,Divides the given part by five again.
+s05-P82-14,4.66,F(400+60+6;100),4.66,B,Takes the distance between digits.
+s05-P82-15,Seven tenths and four tenths made the whole.,,,x,Leaves out the tenth traded from the hundredths.
+s05-P83-8,The zero in 3.07.,,,x,Reads every zero as empty.
+s05-P83-9,6.555 is correct.,F(6555;1000),6.555,B,Accepts the distance between digits.
+s05-P83-10,3.956 + 0.97 = 4.826,F(97;100),0.97,x,Leaves out the traded tenth when finding the missing digit.
+s05-P83-11,0.85,F(48+37;100),0.85,A,Keeps the final digits lined up.
+s05-P83-12,5.564 is correct.,F(5564;1000),5.564,B,Accepts the distance between digits.
+s05-P93-1,38,76//2,38,x,Stops at one half.
+s05-P94-1,38:31,19*2|31,38|31,x,Doubles only the first term.
+s05-P95-1,1/5,F(4;11)/F(20;11),1/5,x,Reverses the two quantities.
+s05-P95-2,Hundredths,,,A,Aligns the last places instead of the tenths.
+s05-P95-3,209,209*1,209,D,Loses the tens shift.
+s05-P95-4,Leave it blank.,,,E,Omits the zero ones place.
+s05-P95-5,0.63,F(63;100),0.63,x,Leaves the divisor unchanged when the dividend changes.
+s05-P95-6,Marks a later result that uses an earlier wrong length.,,,x,Confuses a carried error with the first change.
+s05-P88-9,"1,151 left",1176-25,1151,I,Subtracts the width as an area.
+s05-P88-10,8.37,F(27*31;100),8.37,C,Keeps only the hundredths place of the second factor.
+s05-P89-8,84,8*10+4,84,E,Drops the empty tens place.
+s05-P90-8,35 with 22 left,3*10+5,35,E,Omits zero tens.
+s05-P91-7,36 wholes,792//22,36,H,Reads hundredths as wholes.
