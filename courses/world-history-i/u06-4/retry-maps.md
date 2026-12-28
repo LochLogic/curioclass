@@ -17,13 +17,13 @@ Marseille ... Genoa ... Black Sea
 
 First wave and later reports
 Marseille ... Genoa ... Black Sea
-           Italian markets X
+              City markets X
                       Egypt X
 ```
 
-Some Italian authorities closed markets and restricted travel. In Egypt some nomadic groups retreated into the desert. Nile routes suffered disruption. Plague returned to Cairo in 1416.
+Some cities closed markets. Some Italian cities restricted travel. In Egypt some nomadic groups retreated into the desert. Nile routes suffered disruption. Plague returned to Cairo in 1416 (Borsch and Sabraa).
 
-Rate strip | Borsch and Sabraa report 50 registered deaths from all causes on day 15 in Cairo in 1419.
+Rate strip | Borsch and Sabraa report 50 registered deaths from all causes on day 15 of an outbreak in Cairo in 1419.
 
 Agency strip | Strasbourg, 1349. Some officials tried to protect Jewish residents. A mob attacked them on false charges. How do these actions test the claim that violence was inevitable?
 

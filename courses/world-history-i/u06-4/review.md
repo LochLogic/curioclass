@@ -65,7 +65,7 @@ Final review | The Song examination system offered a path into government servic
 
 Proposed label. Sergius certainly translated Galen’s work into Syriac. The team’s preliminary study identified several leaves. Another manuscript preserves part of the text for comparison. Revise the label and justify your degree of certainty. __________
 
-Cairo officials registered deaths in 1419. Borsch and Sabraa analyzed the entries in 2016. Label each record with its makers and year. Why do the dates differ? __________
+Cairo officials registered deaths in 1419. Borsch and Sabraa analyzed the entries in 2016. A display dates both 1419. Label each correctly. How could that mistake mislead readers? __________
 
 ## Private follow-up before day 90
 
