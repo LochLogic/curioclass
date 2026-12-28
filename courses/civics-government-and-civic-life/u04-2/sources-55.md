@@ -12,6 +12,16 @@ Name ____________________
 
 Invented for practice. April 1, year J. State party to residents. Join our volunteer night!
 
+Invented for practice. April 2, year J. Party platforms urging residents to support public projects.
+
+Ridge Party proposes trail signs.
+
+Pine Party seeks street trees. Lake Party proposes orchard grants.
+
+[[s04-P55-4]]
+
+52V and 52D • US government, February 2026. Public guides explaining presidential nominations. Rules vary. Caucuses (party meetings) can help choose delegates. Delegates select a nominee at a national convention. Public domain, summarized.
+
 55D • Democratic Party, 2024 platform, education. The party proposes recruiting more teachers and other school staff.
 
 55R • Republican Party, 2024 platform, chapter 7. The party proposes universal school choice in every state nationwide.
@@ -38,4 +48,4 @@ National • Delegates choose a presidential ticket. Campaign staff arrange spee
 
 Trace one assigned event to a voter opportunity. ______
 
-Which verb might wrongly suggest every member agrees? ______
+Partners • [[s04-P55-6]] Use your notebook.

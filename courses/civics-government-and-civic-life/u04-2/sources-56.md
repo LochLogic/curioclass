@@ -12,7 +12,7 @@ Name ____________________
 
 Invented for practice. June of year J, public meeting materials.
 
-Council staff, June 2, briefing residents. A technician estimates rental fee costs. The council alone sets fees.
+Council staff, June 2, briefing residents. A technician estimates rental costs. The council alone sets fees. A council member also belongs to a music group seeking lower fees.
 
 Council agenda, June 8, announcing business. Council members decide playground resurfacing after hearing public evidence. Anyone may submit a count of rough patches.
 
@@ -24,7 +24,7 @@ Local editor, June 8, informing readers. First report covers repair costs. Secon
 
 56V • American Association of People with Disabilities, About REV UP, undated. Public invitation to advocacy. Local coalitions work toward accessible elections and greater participation by people with disabilities. Curio Class summary, reference only.
 
-Circle the fee decision maker.
+[[s04-P56-4]] __________________________
 
 Trace the vote and the calls separately to the resurfacing decision. ______
 
@@ -34,4 +34,4 @@ Explain how a young observer could help and why adoption remains uncertain. ____
 
 Test the travel assumption against the access account. ______
 
-What might readers notice if the reports traded places? ______
+Partners • [[s04-P56-6]] Use your notebook.

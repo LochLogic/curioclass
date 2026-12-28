@@ -12,7 +12,13 @@ Name ____________________
 
 Invented for practice. Public records for residents in July of year J.
 
-State legislature, July 1, assigning power. The town inspector can issue a stall permit.
+State legislature, July 1, assigning power. A clerk receives applications. Only the town inspector may issue a permit to open a stall.
+
+[[s04-P57-3]] ________________________
+
+Museum board, July 1, advisory meeting rules. Visitors advise. The board chooses exhibits. Presenters must sign handouts. The art guild promises to translate its handouts.
+
+[[s04-P57-4]] ________________________
 
 Council, July 2, hearing instructions. The council decides permit fees. Speakers must stop at the time limit. A residents’ association promises accurate evidence.
 
@@ -20,7 +26,7 @@ State legislature, July 3, election law. Eligible voters may vote once. State el
 
 Community host, July 5, forum schedule. The host assigns speaking slots. Speakers must stay in their slots. The forum offers advice.
 
-Circle the permit official and mark the binding hearing step.
+Use the election, council hearing and forum for the chart.
 
 Place each action in context. Use vote or testimony, party outreach, group research and press coverage. Give each a limit. Label the source of each duty as law, meeting rule or civic expectation.
 
