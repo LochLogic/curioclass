@@ -7,7 +7,7 @@ credit: ours
 ---
 # Slide a wedge
 
-Try a cut from each end on separate tracings. Test both against the empty rectangle. Mark opposite sides and angles on an uncut copy.
+Try a cut from each end on separate tracings. Test both against the empty rectangle. Explain why the move keeps the area the same. Mark opposite sides and angles on the lower uncut figure. Write which sides are parallel.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="240" viewBox="0 0 520 240" style="max-width:100%;height:auto" role="img" aria-label=""><path d="M5 99h170l48 -90h-170Z" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M270 99h170l26 -90h-170Z" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M8 135v90 M178 135v90 M8 135h170 M8 225h170" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M274 218h152l36 -72h-152Z" fill="none" stroke="#172e42" stroke-width="1.7"/></svg>
 
