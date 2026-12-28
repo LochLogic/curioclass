@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 5.1
 stretch: 5
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -27,7 +27,7 @@ Each team requests a resume, a short letter to the team and the practice applica
 
 Project trace, festival club. My first storyboard put the closing speech first. I used the program times to rearrange the panels. New strip, welcome at noon, music at one, closing at two.
 
-Separate class sample, science. I put three stages of a plant study in time order using observation dates.
+Science log. May 8, two leaves. May 2, seed planted. May 5, sprout visible.
 
 Alternate trace, art group. My first display mixed themes. I grouped the prints by subject. New layout, landscapes together above the portraits.
 

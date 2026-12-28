@@ -1318,9 +1318,9 @@ s05-F80-N1,Try often.,,,N,Name a result someone can observe.
 s05-F80-N2,Practice more.,,,N,Name a result someone can observe.
 s05-F80-N3,Repeat.,,,N,Name a result someone can observe.
 s05-P80-desk0,I belong to a club.,,,A,Find a visible action.
-s05-P80-desk1,I studied plants.,,,A,Find a visible action.
+s05-P80-desk1,"Listed two leaves, planting, then sprouting as printed.",,,A,Use the observation dates to establish the sequence instead of copying list order.
 s05-P80-desk2,I joined the festival.,,,A,Find a visible action.
-s05-P80-desk3,I took science.,,,A,Find a visible action.
+s05-P80-desk3,"Scheduled water first, soil second and air third.",,,A,Check the only slot available for air before assigning the other two talks.
 s05-P75-card1a,I am dependable.,,,A,Find a visible action.
 s05-P75-card1b,I already told you.,,,J,Listen for the new request.
 s05-P76-card1a,I am dependable.,,,A,Find a visible action.

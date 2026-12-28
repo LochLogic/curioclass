@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 5.1
 stretch: 5
-version: draft 3, not ready, not yet taught
+version: draft 4, not ready, not yet taught
 credit: ours
 ---
 
@@ -163,10 +163,10 @@ N3 Edges match guide.
 
 Desk 0. Festival. Sequenced acts from noon to two by program time. This leaves live stage management unproven.
 
-Desk 1. Science. Ordered plant stages by observation date.
+Desk 1. Require dated order. Sequenced observations from planting May 2 to sprouting May 5 to two leaves May 8.
 
 Desk 2. Festival. Moved the speech from first to last using program times.
 
-Desk 3. Science. Arranged three plant study stages chronologically.
+Desk 3. Require order and reason. Air needs slot 2, forcing water into 1 and soil into 3.
 
 Individual revision. Check for a trace-based line and a plan protecting the last slot. Example. Ordered plant stages by date. Recheck speech placement after each schedule change.
