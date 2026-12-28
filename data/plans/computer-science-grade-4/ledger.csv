@@ -383,3 +383,136 @@ computer-science-grade-4,u03-1,,case,repair choice,Day 18. Use a row or bar prob
 computer-science-grade-4,u03-1,,case,Wooden Strips,R1 only. Order two records by centimeters.,planned,
 computer-science-grade-4,u03-1,,case,tile shapes,R2 only. Rebuild the missed chart or report part.,planned,
 computer-science-grade-4,u03-1,,case,fair desk,R3 only. Connect the two map formats to access.,planned,
+computer-science-grade-4,u04-1,,term,event,review of computer-science-grade-3 u03-1 [event].,planned,yes
+computer-science-grade-4,u04-1,,term,repeat,review of computer-science-grade-3 u03-1 [repeat].,planned,yes
+computer-science-grade-4,u04-1,,term,choice,review of computer-science-grade-3 u03-1 [choice].,planned,yes
+computer-science-grade-4,u04-1,,term,trace,review of computer-science-grade-3 u03-1 [trace].,planned,yes
+computer-science-grade-4,u04-1,,term,variable,review of computer-science-grade-3 u03-1 [variable].,planned,yes
+computer-science-grade-4,u04-1,,term,value,review of computer-science-grade-3 u03-1 [value].,planned,yes
+computer-science-grade-4,u04-1,,term,comment,review of computer-science-grade-3 u03-1 [comment].,planned,yes
+computer-science-grade-4,u04-1,,term,bug,review of computer-science-grade-3 u03-1 [bug].,planned,no
+computer-science-grade-4,u04-1,,term,run,review of computer-science-grade-3 u03-1 [run].,planned,no
+computer-science-grade-4,u04-1,,term,step,review of computer-science-grade-3 u03-1 [step].,planned,no
+computer-science-grade-4,u04-1,,term,sequence,review of computer-science-grade-3 u03-1 [sequence].,planned,no
+computer-science-grade-4,u04-1,,term,pass,review of computer-science-grade-3 u03-1 [pass].,planned,no
+computer-science-grade-4,u04-1,,term,count,review of computer-science-grade-3 u03-1 [count].,planned,no
+computer-science-grade-4,u04-1,,term,program,review of computer-science-grade-3 u03-1 [program].,planned,no
+computer-science-grade-4,u04-1,,term,order,review of computer-science-grade-3 u03-1 [order].,planned,no
+computer-science-grade-4,u04-1,,term,block,review of computer-science-grade-3 u03-1 [block].,planned,no
+computer-science-grade-4,u04-1,,term,code,review of computer-science-grade-3 u03-1 [code].,planned,no
+computer-science-grade-4,u04-1,,term,if,review of computer-science-grade-3 u03-1 [if].,planned,no
+computer-science-grade-4,u04-1,,term,otherwise,review of computer-science-grade-3 u03-1 [otherwise].,planned,no
+computer-science-grade-4,u04-1,,term,else,review of computer-science-grade-3 u03-1 [else].,planned,no
+computer-science-grade-4,u04-1,,term,condition,review of computer-science-grade-3 u03-1 [condition].,planned,no
+computer-science-grade-4,u04-1,,term,score,review of computer-science-grade-3 u03-1 [score].,planned,no
+computer-science-grade-4,u04-1,,term,update,review of computer-science-grade-3 u03-1 [update].,planned,no
+computer-science-grade-4,u04-1,,term,test,review of computer-science-grade-3 u03-1 [test].,planned,no
+computer-science-grade-4,u04-1,,term,fix,review of computer-science-grade-3 u03-1 [fix].,planned,no
+computer-science-grade-4,u04-1,,term,debug,review of computer-science-grade-3 u03-1 [debug].,planned,no
+computer-science-grade-4,u04-1,,term,retest,review of computer-science-grade-3 u03-1 [retest].,planned,no
+computer-science-grade-4,u04-1,,term,reset,review of computer-science-grade-3 u03-1 [reset].,planned,no
+computer-science-grade-4,u04-1,,term,predict,review of computer-science-grade-3 u03-1 [predict].,planned,no
+computer-science-grade-4,u04-1,,term,input,review of computer-science-grade-3 u03-1 [input].,planned,no
+computer-science-grade-4,u04-1,,term,output,review of computer-science-grade-3 u03-1 [output].,planned,no
+computer-science-grade-4,u04-1,,term,driver,review of computer-science-grade-3 u03-1 [driver].,planned,no
+computer-science-grade-4,u04-1,,term,navigator,review of computer-science-grade-3 u03-1 [navigator].,planned,no
+computer-science-grade-4,u04-1,,term,compare,review of computer-science-grade-3 u03-1 [compare].,planned,no
+computer-science-grade-4,u04-1,,term,label,review of computer-science-grade-3 u03-1 [label].,planned,no
+computer-science-grade-4,u04-1,,term,feedback,review of computer-science-grade-3 u03-1 [feedback].,planned,no
+computer-science-grade-4,u04-1,,term,instruction,review of computer-science-grade-3 u03-1 [instruction].,planned,no
+computer-science-grade-4,u04-1,,term,edit,review of computer-science-grade-3 u03-1 [edit].,planned,no
+computer-science-grade-4,u04-1,,term,change,review of computer-science-grade-3 u03-1 [change].,planned,no
+computer-science-grade-4,u04-1,,term,box,review of computer-science-grade-3 u03-1 [box].,planned,no
+computer-science-grade-4,u04-1,,term,name,review of computer-science-grade-3 u03-1 [name].,planned,no
+computer-science-grade-4,u04-1,,term,credit,review of computer-science-grade-3 u03-1 [credit].,planned,no
+computer-science-grade-4,u04-1,,term,signal,review of computer-science-grade-3 u03-1 [signal].,planned,no
+computer-science-grade-4,u04-1,,term,path,review of computer-science-grade-3 u03-1 [path].,planned,no
+computer-science-grade-4,u04-1,,term,command,review of computer-science-grade-3 u03-1 [command].,planned,no
+computer-science-grade-4,u04-1,,term,event block,review of computer-science-grade-3 u03-1 [event block].,planned,no
+computer-science-grade-4,u04-1,,term,repeat block,review of computer-science-grade-3 u03-1 [repeat block].,planned,no
+computer-science-grade-4,u04-1,,term,save,review of computer-science-grade-3 u03-1 [save].,planned,no
+computer-science-grade-4,u04-1,,term,start block,review of computer-science-grade-3 u03-1 [start block].,planned,no
+computer-science-grade-4,u04-1,,term,loop,review of computer-science-grade-3 u02-1 [loop].,planned,no
+computer-science-grade-4,u04-1,,term,key,review of computer-science-grade-4 u01-1 [key]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,device,review of computer-science-grade-4 u01-1 [device]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,screen,review of computer-science-grade-4 u01-1 [screen]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,reader,review of computer-science-grade-4 u01-1 [reader]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,message,review of computer-science-grade-4 u01-1 [message]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,algorithm,review of computer-science-grade-4 u02-1 [algorithm]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,author code,review of computer-science-grade-4 u02-1 [author code]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,numbered line,review of computer-science-grade-4 u02-1 [numbered line]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,question,review of computer-science-grade-4 u03-1 [question]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,answer,review of computer-science-grade-4 u03-1 [answer]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,cell,review of computer-science-grade-4 u03-1 [cell]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,row,review of computer-science-grade-4 u03-1 [row]. planned only.,planned,no
+computer-science-grade-4,u04-1,,term,table,review of computer-science-grade-4 u03-1 [table]. planned only.,planned,no
+computer-science-grade-4,u04-1,,model,block-program,review of computer-science-grade-3 u03-1 [block-program].,planned,
+computer-science-grade-4,u04-1,,model,block-and-text-view,review of computer-science-grade-3 u03-1 [block-and-text-view].,planned,
+computer-science-grade-4,u04-1,,model,named-box,review of computer-science-grade-3 u03-1 [named-box].,planned,
+computer-science-grade-4,u04-1,,model,trace-table,review of computer-science-grade-3 u03-1 [trace-table].,planned,
+computer-science-grade-4,u04-1,,model,choice card,review of computer-science-grade-3 u03-1 [choice card].,planned,
+computer-science-grade-4,u04-1,,model,step-card,review of computer-science-grade-3 u03-1 [step-card].,planned,
+computer-science-grade-4,u04-1,,model,data-table,review of computer-science-grade-4 u03-1 [data-table]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,read both views,review of computer-science-grade-3 u03-1 [read both views].,planned,
+computer-science-grade-4,u04-1,,routine,cover a block,review of computer-science-grade-3 u03-1 [cover a block].,planned,
+computer-science-grade-4,u04-1,,routine,label and swap,review of computer-science-grade-3 u03-1 [label and swap].,planned,
+computer-science-grade-4,u04-1,,routine,step and record,review of computer-science-grade-3 u03-1 [step and record].,planned,
+computer-science-grade-4,u04-1,,routine,test both signals,review of computer-science-grade-3 u03-1 [test both signals].,planned,
+computer-science-grade-4,u04-1,,routine,test story,review of computer-science-grade-3 u03-1 [test story].,planned,
+computer-science-grade-4,u04-1,,routine,driver and navigator,review of computer-science-grade-4 u01-1 [driver and navigator]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,count complete passes,review of computer-science-grade-4 u02-1 [count complete passes]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,cover the unused path,review of computer-science-grade-4 u02-1 [cover the unused path]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,change one card,review of computer-science-grade-4 u02-1 [change one card]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,test both paths,review of computer-science-grade-4 u02-1 [test both paths]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,find the first mismatch,review of computer-science-grade-4 u02-1 [find the first mismatch]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,reset and retest,review of computer-science-grade-4 u02-1 [reset and retest]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,trace a table row,review of computer-science-grade-4 u03-1 [trace a table row]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,exchange and return,review of computer-science-grade-4 u03-1 [exchange and return]. planned only.,planned,
+computer-science-grade-4,u04-1,,routine,feedback trade,review of computer-science-grade-4 u03-1 [feedback trade]. planned only.,planned,
+computer-science-grade-4,u04-1,,case,score update,review of computer-science-grade-3 u03-1 [score update].,planned,
+computer-science-grade-4,u04-1,,case,Kit and Ren at the reading corner,review of computer-science-grade-4 u02-1 [Kit and Ren at the reading corner]. planned only.,planned,
+computer-science-grade-4,u04-1,,case,print rack inventory,review of computer-science-grade-4 u03-1 [print rack inventory]. planned only.,planned,
+computer-science-grade-4,u04-1,,term,test-table,Day 21. Put what we tried beside what we expected and what happened.,planned,yes
+computer-science-grade-4,u04-1,,term,expected,"The result the design calls for, recorded before the run.",planned,no
+computer-science-grade-4,u04-1,,term,actual,The result observed when the instructions run.,planned,no
+computer-science-grade-4,u04-1,,term,counter,The marker showing the current number in the box.,planned,no
+computer-science-grade-4,u04-1,,term,correctness,Compare the results of the tests with the stated job.,planned,no
+computer-science-grade-4,u04-1,,term,clarity,How easily a reader can follow the instructions.,planned,no
+computer-science-grade-4,u04-1,,term,shell,Supplied quiz program with scoring already in place.,planned,no
+computer-science-grade-4,u04-1,,term,slot,One numbered place for a question in the shell.,planned,no
+computer-science-grade-4,u04-1,,term,feedback message,The response the program gives after an answer. Distinguish it from a reader suggestion.,planned,no
+computer-science-grade-4,u04-1,,term,display,The result shown to the player.,planned,no
+computer-science-grade-4,u04-1,,term,project code,"An assigned author mark on the program, plan and test rows.",planned,no
+computer-science-grade-4,u04-1,,term,step-through,Follow the running instructions one at a time in the two views.,planned,no
+computer-science-grade-4,u04-1,,term,build,A version of the program ready for a test.,planned,no
+computer-science-grade-4,u04-1,,term,revision,A change to the code or its comment in response to a reader.,planned,no
+computer-science-grade-4,u04-1,,model,test-table,Introduce on day 21 with a row per trial. Keep the first run and add retests through day 23.,planned,
+computer-science-grade-4,u04-1,,model,output strip,Day 20. Begin empty for each test. Each show fills the next box.,planned,
+computer-science-grade-4,u04-1,,model,six-slot shell,On day 22 combine three pairs of questions with a shared ending. Leave scoring intact.,planned,
+computer-science-grade-4,u04-1,,model,numbered quiz plan,Mark the author beside each pair of steps and check off the working parts.,planned,
+computer-science-grade-4,u04-1,,material,author sheet,Day 22. Hold the coded blocks and first tests. Add the revision and dated retests on day 23.,planned,
+computer-science-grade-4,u04-1,,material,reader slip,Day 23. Return one specific request with the coded part.,planned,
+computer-science-grade-4,u04-1,,routine,compare two programs,Day 20. Run both on the same inputs before explaining a preference to a reader.,planned,
+computer-science-grade-4,u04-1,,routine,add and retest,"Day 21. Start from a passing build. Add one part, compare with the design and rerun old and new tests.",planned,
+computer-science-grade-4,u04-1,,routine,three author turns,"Day 22. Each author directs two slots while the other members operate and check, trading halfway.",planned,
+computer-science-grade-4,u04-1,,routine,test a new answer,Day 22. A navigator supplies an unused input after the planned runs.,planned,
+computer-science-grade-4,u04-1,,routine,check the comment,Day 23. Run another author’s part and ask for a specific improvement based on the blocks.,planned,
+computer-science-grade-4,u04-1,,routine,replay every test,"Day 23. Match each dated input to a fresh result after revision, even for a comment change.",planned,
+computer-science-grade-4,u04-1,,case,Shape Quiz,"Day 19. Five side counts give 5. The week, gloves and dozen produce 7 instead of 8. Repair the stale answer on day 21.",planned,
+computer-science-grade-4,u04-1,,case,leaf score,Day 19 opening. Start at 4 and add one on leaf.,planned,
+computer-science-grade-4,u04-1,,case,counting loop,"Day 19. Follow 1, 2, 3 with a counter and one row per step.",planned,
+computer-science-grade-4,u04-1,,case,spinner trace,"E19 only. Start at 2, add 3 twice and display 8.",planned,
+computer-science-grade-4,u04-1,,case,go ring done,"Day 20 opening. On one press show go, ring once and show done. Short form shows the updated 3.",planned,
+computer-science-grade-4,u04-1,,case,symbol printers,"Day 20. Show three copies by listing or repeating. Model with a star and test sun, moon and cloud.",planned,
+computer-science-grade-4,u04-1,,case,two scorers,"Day 20. Compare x and score on a right, wrong and blank answer.",planned,
+computer-science-grade-4,u04-1,,case,visitor lights,"E20 only. Two names per lamp, with a verdict about the order and the labels.",planned,
+computer-science-grade-4,u04-1,,case,square test,Day 21 opening. Find the first test that prevents a square from saying tile.,planned,
+computer-science-grade-4,u04-1,,case,tree and picker,"Day 21. Preserve the tree while repairing bird, leaves and selected shape outputs.",planned,
+computer-science-grade-4,u04-1,,case,pencil and eraser,E21 only. Keep P and repair the added trigger for E. Retest both.,planned,
+computer-science-grade-4,u04-1,,case,paper puppet,"Day 22 opening. Remove the turn from hello, turn and wave.",planned,
+computer-science-grade-4,u04-1,,case,cross and spiral,Day 22. Model two stamp questions with a helpful comment.,planned,
+computer-science-grade-4,u04-1,,case,six object quiz,"Teacher example only. Utensils, clothing and dishes with two complete runs.",planned,
+computer-science-grade-4,u04-1,,case,class picture quiz,"Days 22 and 23. Build, exchange, revise and retest the six questions. Reserve fresh answers and notes.",planned,
+computer-science-grade-4,u04-1,,case,compass card,E22 teacher example only. A west arrow receives east as the test answer.,planned,
+computer-science-grade-4,u04-1,,case,ring drawing,"Day 23 opening. Trace a dot, a pair of rings and a line.",planned,
+computer-science-grade-4,u04-1,,case,dot tiles,Day 23 teacher sample only. Keep the six and eight dot questions and revised hint out of practice.,planned,
