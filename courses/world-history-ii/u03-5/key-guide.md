@@ -20,9 +20,12 @@ Keep private. Use the record for the revised work. Return each slip with one spe
 - 35. Accept a change from departing rulers to moral concern if supported by the poem. The separate essay links business organization to loss of concern.
 - 36. Menelik’s coordination of local rulers helped raise an army to resist Italy. Peace terms recognized Ethiopian independence while Italy retained Eritrea. Accept any supported contrast using both accounts. On E36 require German responsibility for genocide and explain how the fictional speaker’s family loss shapes concern about who decides. Never treat fiction as testimony. Public remembrance can preserve recognition of dispossession.
 - 37. Check an interaction of aim, means and defense, two regional responses, sourced reasoning and an answered objection. North is 500 mm below the mean and 30 percentage points above for L3. South reverses both differences. Neither establishes cause. For C37 check access to both fields, the online catalog’s audience and authority after looting, and a named movement and influence per tradition. Catalog publication cannot establish gallery display or consent.
+- 38. Private scoring for 7. Accept any supported limit students derive, including that Morel was not reporting on this genocide.
 - 39. Union permits joint bargaining without control of the pass. Means of 500 and 20 hide both valley differences. Credit enables carts for copper. Six left over proves no human rank. Accept any supported limit. Threats deny choice. Growers protect local sales. A donor record omits design credit and cannot prove permission. Credit a surviving claim with evidence. Only claim 2 belongs on the list. Everyone can petition but only owners vote. Doubled output with unchanged pay leaves purchasing power unknown. A rule cannot establish compliance.
 
-**Day 39 private cues.** Give only the assigned move in the written feedback. Use separate support for additional needs.
+**Day 39 private cues.** During marking, use a short factual extract from the relevant lesson as the feedback cue for each missing recall component, including blanks. Label it by item on the returned answer paper. Give facts only. Mark one priority and save the rest for separate support.
+
+For 3c select missing facts from the Spanish and Portuguese rule paragraphs in sources-29.md. For a blank use this summary of both. “California and Brazil missions · conversion, forced labor. Officials pressed Spanish (New Mexico), Portuguese (Brazil). Huexotzinco Nahua challenged taxes in court (1531).”
 
 - Borders, error B. Compare Portuguese Brazil in 1810 with independent Brazil in 1890. Mark independence in 1822.
 - Causes, error V. If upkeep exceeds receipts, explain why a state might still seek a port for strategic access.
@@ -33,4 +36,4 @@ Restore original minutes in supervised support before feedback. Before day 40 cl
 
 ## Before the sitting | Read aloud
 
-Morel addressed readers of an imperial critique. He was not reporting on this genocide. The association contests exclusion from negotiations. Its statement represents the association. Descendants live in Namibia and elsewhere. Crown government followed the Indian uprising. Treaties limited Qing power. The Taiping conflict had domestic causes. Japan acquired Taiwan and Korea. P5 objects are bowl 1984.449, chairs 2015.535.1-2 and bedcover 2022.147.10.
+In 1920 Morel wrote about Africa for British readers of an imperial critique. The Nama Traditional Leaders Association issued its statement on April 22, 2025, contesting exclusion from negotiations. Descendants live in Namibia and elsewhere. Crown government followed the Indian uprising. Treaties limited Qing power. The Taiping conflict had domestic causes. Japan acquired Taiwan and Korea. P5 objects are bowl 1984.449, chairs 2015.535.1-2 and bedcover 2022.147.10.

@@ -29,7 +29,9 @@ Manacled = chained. Supplicating = pleading.
 
 **P5** · Chinese exports for Western buyers. Overseas commission for an American officer’s certificate design on a porcelain punch bowl. Reclining armchairs. Indian patterns on embroidered bedcovers.
 
-Preconquest Mexica cacao drinks. Atlantic trade brought cacao to European and North American homes before 1800. Soconusco paid cacao tribute to Spain (1548).
+Byker · Preconquest Mexica cacao drinks. Soconusco paid cacao tribute to Spain (1548). Atlantic cargo from Veracruz to Seville (1585) · cacao. European households drank chocolate by 1700.
+
+Wees · Chocolate at breakfast in colonial North American homes.
 
 **4** · Invented official. Victory proves inherited superiority. Domination is natural selection. Slavery benefits people.
 

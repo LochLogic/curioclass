@@ -33,7 +33,7 @@ C1 · Cambridge history. French soldiers found the Rosetta Stone in 1799. Britis
 
 C2 · The museum’s public online catalog shows plaque 4393. Igun Eronmwon makers recorded Edo history on palace plaques. Looted in 1897, this plaque entered a British anthropology collection by purchase in 1898.
 
-C3 · Art histories. Degas studied Japanese prints and placed figures off center. Picasso studied stylized African sculpture while experimenting with cubist form.
+C3 · Art histories. Degas studied Japanese prints and placed figures off center. After studying African sculpture, Picasso experimented with angular planes and simplified forms.
 
 6c. How did access to C1 and C2 shape archaeological interpretation and anthropological classification? ______
 
