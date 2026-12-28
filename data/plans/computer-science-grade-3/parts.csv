@@ -13,3 +13,7 @@ E3-PRO-PD-05,feedback,apply,"Give a specific suggestion, use feedback and test t
 E3-PRO-RD-07,purpose,explain,Explain how a marked block helps and what removing it costs,3,3.1
 E3-PRO-VD-06,value,trace,"Name the variable, explain its contents and updates and trace its values",3,3.1
 E3-PRO-TR-08,debug,repair,"Locate the first wrong action, fix its cause and retest",3,3.1
+E3-DAT-DC-09,check,check,Check number and word entries for accuracy and completeness and mark unresolved cells,4,4.1
+E3-DAT-DI-10,graph,answer,Answer a question with two attributes and a scaled picture graph and state a limit,4,4.1
+E3-DAT-IM-11,collect,design,Design an anonymous collection with a private pass and compare access,4,4.1
+E3-ALG-ML-02,retest,explain,Explain changed results on a fixed test after adding training examples,4,4.1
