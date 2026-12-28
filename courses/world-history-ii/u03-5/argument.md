@@ -31,16 +31,14 @@ ______________________
 
 C1 · Cambridge history. French soldiers found the Rosetta Stone in 1799. British forces acquired it after victory. It entered a London museum in 1802. Universities received casts of the writing.
 
-C2 · Plaque 4393 catalog. Igun Eronmwon makers recorded Edo palace history. Looted in 1897, the plaque entered a British anthropology collection by purchase in 1898.
+C2 · The museum’s public online catalog shows plaque 4393. Igun Eronmwon makers recorded Edo history on palace plaques. Looted in 1897, this plaque entered a British anthropology collection by purchase in 1898.
 
 C3 · Art histories. Degas studied Japanese prints and placed figures off center. Picasso studied stylized African sculpture while experimenting with cubist form.
 
-Explain how these records changed Western scholarship, public display and painting. Identify an acquisition or authority problem. Distinguish both artistic traditions.
+6c. How did access to C1 and C2 shape archaeological interpretation and anthropological classification? ______
 
-6c ______
+6d. How did C2’s online presentation change audience and interpretive authority? Explain one acquisition problem. ______
 
-6d ______
-
-6e ______
+6e. How did each C3 tradition influence a different painting movement? Name both movements. ______
 
 Peer question ______  Revision ______

@@ -25,9 +25,9 @@ Manacled = chained. Supplicating = pleading.
 
 **P3** · Congo Free State agents forced rubber collection through killings and mutilation. Belgium took over in 1908. Ethiopia defeated Italy at Adwa. German forces committed genocide against Ovaherero and Nama peoples (1904 to 1908).
 
-**P4** · Invented independent Latin American republic. Elected officials. Faster wheat shipments. Foreign debts due. Two foreign markets dominate. Prices fluctuate.
+**P4** · Invented independent Latin American republic. Elected government, overseas debts. A foreign-financed port speeds wheat shipments. Two foreign markets dominate. Farmers face prices set abroad.
 
-**P5** · Chinese exports for Western orders. Certificate design on porcelain. Reclining armchairs. Indian patterns on embroidered bedcovers.
+**P5** · Chinese exports for Western buyers. Overseas commission for an American officer’s certificate design on a porcelain punch bowl. Reclining armchairs. Indian patterns on embroidered bedcovers.
 
 Preconquest Mexica cacao drinks. Atlantic trade brought cacao to European and North American homes before 1800. Soconusco paid cacao tribute to Spain (1548).
 

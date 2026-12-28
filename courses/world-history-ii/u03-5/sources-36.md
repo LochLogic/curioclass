@@ -9,13 +9,15 @@ credit: ours
 
 Name ____________________
 
-**Ethiopia, 1896** · A history of colonial empires describes a treaty dispute. Italy claimed control of foreign affairs. Menelik contested that reading. Ethiopian forces outnumbered and defeated Italian troops at Adwa, defending independence.
+**Adwa, 1896 · Kordas and colleagues (2022)** · Italy insisted on its treaty reading. Menelik challenged it. Ethiopia’s larger army defeated Italy. Menelik accepted peace terms reaffirming Ethiopian independence while Italy kept Eritrea.
 
-**Leadership** · Raymond Jonas stresses the political connections Taytu brought to her partnership with Menelik. An Ethiopian painting by Tamrat Mamo depicts several commanders and Taytu. A later depiction is evidence of commemoration.
+**Adwa, 1896 · Open University** · Menelik united local rulers. Taytu’s ties to northern leaders helped assemble a large army. After victory Menelik secured cancellation of the earlier treaty and recognition of independence.
+
+**Later commemoration** · Tamrat Mamo’s painting shows Taytu and several commanders.
 
 **Content notice** · Genocide and loss of land.
 
-**German colonial rule, 1904 to 1908** · German settlers took land. Ovaherero and Nama communities resisted in 1904. German commanders ordered destruction. German forces committed genocide against the Ovaherero and Nama.
+**German colonial rule, 1904 to 1908** · German settlers took land. Ovaherero communities rose against colonial rule in January 1904 and Nama communities in October. German General von Trotha issued an extermination order against the Ovaherero in October 1904 and another against the Nama in April 1905. German forces committed genocide against both peoples.
 
 **Namibian remembrance, May 28, 2025** · Namibia marked its first Genocide Remembrance Day. Both peoples continue today. The national notice cannot establish every descendant's view.
 

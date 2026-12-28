@@ -18,11 +18,18 @@ Keep private. Use the record for the revised work. Return each slip with one spe
 - 33. Cortés foregrounds his approach. Translation in the compiled account makes an intermediary visible. Buyers control designs but legislators still make laws.
 - 34. Missing custody records leave permission open. Accept a shifted grouping for composition or simpler outlines for form.
 - 35. Accept a change from departing rulers to moral concern if supported by the poem. The separate essay links business organization to loss of concern.
-- 36. Mobilizing an army involved governing. Treaty disagreement involved negotiation. Public remembrance can preserve recognition of dispossession.
-- 37. Check an interaction of aim, means and defense, two regional responses, sourced reasoning and an answered objection. North is 500 mm below the mean and 30 percentage points above for L3. South reverses both differences. Neither establishes cause.
-- 39. Union permits joint bargaining without control of the pass. Means of 500 and 20 hide both valley differences. Credit enables carts. Six left over proves no human rank. Threats deny choice. Growers protect local sales. A donor record omits design credit and cannot prove permission. Petition access differs from voting, output from pay and a rule from enforcement.
+- 36. Menelik’s coordination of local rulers helped raise an army to resist Italy. Peace terms recognized Ethiopian independence while Italy retained Eritrea. Accept any supported contrast using both accounts. On E36 require German responsibility for genocide and explain how the fictional speaker’s family loss shapes concern about who decides. Never treat fiction as testimony. Public remembrance can preserve recognition of dispossession.
+- 37. Check an interaction of aim, means and defense, two regional responses, sourced reasoning and an answered objection. North is 500 mm below the mean and 30 percentage points above for L3. South reverses both differences. Neither establishes cause. For C37 check access to both fields, the online catalog’s audience and authority after looting, and a named movement and influence per tradition. Catalog publication cannot establish gallery display or consent.
+- 39. Union permits joint bargaining without control of the pass. Means of 500 and 20 hide both valley differences. Credit enables carts for copper. Six left over proves no human rank. Accept any supported limit. Threats deny choice. Growers protect local sales. A donor record omits design credit and cannot prove permission. Credit a surviving claim with evidence. Only claim 2 belongs on the list. Everyone can petition but only owners vote. Doubled output with unchanged pay leaves purchasing power unknown. A rule cannot establish compliance.
 
-Restore original minutes in supervised support before feedback. Return E39 before day 40 class in supervised support and allow five minutes to retry before the next check.
+**Day 39 private cues.** Give only the assigned move in the written feedback. Use separate support for additional needs.
+
+- Borders, error B. Compare Portuguese Brazil in 1810 with independent Brazil in 1890. Mark independence in 1822.
+- Causes, error V. If upkeep exceeds receipts, explain why a state might still seek a port for strategic access.
+- Causes, error R. Name the enslaved people forced to produce goods and the enslavers who took the receipts. Distinguish receipts from wages.
+- Interpretation, error AB. Contrast Kipling’s warning about fading imperial power with Morel’s reform appeal against imperial suffering.
+
+Restore original minutes in supervised support before feedback. Before day 40 class in supervised support, return E39 privately. Give five minutes for one retry, five separately for a second error and five more per failed retry for another attempt. For error M compare lost fees with retained road control. For error AF contrast the timber aim with the fleet as a means. Keep all attempts outside the sitting.
 
 ## Before the sitting | Read aloud
 
