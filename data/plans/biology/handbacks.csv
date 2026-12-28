@@ -134,11 +134,11 @@ from_day,to_day,what,where,minutes,error,note
 96,97,s07-X96,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
 97,98,s07-X97,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
 98,99,s07-X98,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
-98,99,Guided contrast B,Share,5,B,Check a prediction against independent tests.
+98,99,Guided contrast B,Groups,5,B,"Final five minutes. Check prediction, two tests and challenge. If clear, guide A again. On a short day use the first five of On your own instead of annotation."
 99,100,s07-X99,Warm-up,5,C,Return privately. Locate both forms before the change.
-99,100,Guided contrast E,On your own,5,E,Compare survivors with different offspring totals.
+99,100,Guided contrast E,On your own,5,E,"First five minutes. Compare survivors with different offspring totals. If clear, guide C again."
 100,101,s07-X100,Warm-up,5,C,Return privately. Locate both forms before the change.
-100,101,Guided contrast D,Partners,5,D,Trace the parental difference under common care.
+100,101,Guided contrast D,Partners,5,D,"Check transmission under common care. If clear, guide C again. On a short day use the first five of On your own instead of annotation."
 101,102,s07-X101,Warm-up,5,D,Return privately. Check offspring under common care.
 101,102,Guided contrast C,Partners,5,C,Order variation before environmental change.
 102,103,s07-X102,Warm-up,5,G,Return privately. Compare shares with denominators.
@@ -177,3 +177,9 @@ from_day,to_day,what,where,minutes,error,note
 122,123,s08-E1 s08-E2 s08-E3,Groups,5,,Review all three in one private folder. Pick one repair.
 123,124,s08-X123,Warm-up,5,,Trace rate or return arrow.
 123,124,s08-R1 s08-R2,Together,10,,Five minutes each for diversity and sediment monitoring.
+98,99,Independent retry A,On your own,2,A,"Minutes 6 to 7 on either path. If still due, s07-P99-6. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
+98,99,Independent retry B,On your own,2,B,"Minutes 8 to 9 on either path. If still due, s07-P99-7. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
+99,100,Independent retry C,On your own,2,C,"Minutes 6 to 7 on either path. If still due, s07-P100-8. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
+99,100,Independent retry E,On your own,2,E,"Minutes 8 to 9 on either path. If still due, s07-P100-9. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
+100,101,Independent retry C,On your own,2,C,"Minutes 6 to 7 on either path. If still due, s07-P101-6. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
+100,101,Independent retry D,On your own,2,D,"Minutes 8 to 9 on either path. If still due, s07-P101-7. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
