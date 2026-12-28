@@ -21,7 +21,7 @@ Marseille ... Genoa ... Black Sea
                       Egypt X
 ```
 
-Some Italian authorities closed markets and restricted travel. Some leaders left Cairo. Nile routes suffered disruption. Cairo saw plague again in 1416.
+Some Italian authorities closed markets and restricted travel. In Egypt some nomadic groups retreated into the desert. Nile routes suffered disruption. Plague returned to Cairo in 1416.
 
 Rate strip | Borsch and Sabraa report 50 registered deaths from all causes on day 15 in Cairo in 1419.
 
@@ -29,4 +29,4 @@ Agency strip | Strasbourg, 1349. Some officials tried to protect Jewish resident
 
 Labor strip | Invented. After deaths left too few workers, two mills competed to hire. One town enforced a pay ceiling. Another suspended it. How might these decisions alter the effect of scarcity on pay?
 
-Revise the assigned explanation independently. Mark new evidence and explain the change. __________
+Revise the assigned explanation independently. Mark new evidence and explain the change. For movement or consequences, what does the retreat tell you about lasting settlement? For consequences, also explain how the market closure affected trade and what it shows about political power. __________
