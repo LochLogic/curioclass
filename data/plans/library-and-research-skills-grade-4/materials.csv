@@ -9,7 +9,7 @@ coat search sheet,2,2 3 4 6,numbered folder,student,Book tabs and drawing. Subst
 scenario slip,2,2 6,numbered folder,student,Back of coat search sheet with search plan.,no
 tide pool and tail sheet,3,3 4 6,numbered folder,student,Keep corrected locator on back.,no
 inquiry sheet,4,4,numbered folder,student,Use notebook for answers.,no
-notebook,4,4 5 7 8 9 10 11 12 13 15 16 17 21,numbered folder,student,Private reflection and next cue.,no
+notebook,4,4 5 7 8 9 10 11 12 13 15 16 17 21 22 23 24 25 26 27 28,numbered folder,student,Private reflection and next cue.,no
 assessment packet,5,5 6,numbered folder,student,Fresh foldout and question sheet. Return with feedback for revision.,no
 retry sheet,6,6 7 15 16,numbered folder,student,"One task with the demonstration on the reverse. Return privately on day 7. If day 6 is lost, use the marked day 5 packet in that minute. Use the saved retry on day 15 and return it on day 16.",no
 replay,2,2 3,teacher file,room,Use for everyone without grade 3 library or when more than ten students miss retrieval.,no
@@ -50,13 +50,15 @@ interview repair,21,21 22,numbered folder,student,Give the two cases on the mark
 gallery kit,22,22 23 24 25 26 27 28,numbered folder,student,"Pencil, notebook, scrap, blank paper and numbered folder. Board and display copies for the room. Keep the previous retry for day 22.",no
 wonder display,22,22,numbered folder,pair,Jar and choices. Display or share one per pair.,no
 inquiry steps,22,22 23 24 25 26,numbered folder,student,Teacher holds first. Issue day 23 and withdraw before day 26 exit.,no
-chosen question,22,22 23 24 25 26 27 28,numbered folder,student,Keep the original and any later choice together.,yes 27
-search records,23,23 24 25 26,numbered folder,student,Four cards on one sheet. Use these if approved records are unavailable. Keep the notebook plan for the portfolio.,no
-private rubric,24,24 25 26,numbered folder,student,Keep separate from the draft.,no
-clean draft,24,24 25 26 27 28,numbered folder,student,Keep both sides free of cues. Compare with revision.,yes 27
+chosen question,22,22 23 24 25 26 27 28,numbered folder,student,Keep the original as evidence of choice. Confirm or update it in the search plan after feedback.,no
+search records,23,23 24 25 26 27 28,numbered folder,student,Four records with My search on the reverse. Fold to expose only the confirmed question for assessment. Teacher holds a separate master and private approved accounts. Reopen evidence privately for day 28 correction.,no
+private rubric,24,24 25 26 27 28,numbered folder,student,Separate from draft. Fold over the private mark and keep both covered during assessment. Return in the folder.,no
+clean draft,24,24 25 26 27 28,numbered folder,student,Keep both sides free of cues. Use as the comparison copy for the scored revision and log.,no
 reader slip,25,25 26 27 28,numbered folder,student,Fold scrap. Keep screened advice with its alternative.,no
 revised sheet,26,26 27 28,numbered folder,student,Give a written cue before independent finishing.,yes 27
 change log,26,26 27 28,numbered folder,student,Give a written cue before independent finishing.,yes 27
 fresh sitting,27,27 28,numbered folder,student,One two-sided assessment per child.,no
-gallery exhibit,28,28,numbered folder,student,"Stage example outside, one assigned retry inside.",no
-teaching pictures,23,23 24 25 26,teacher file,room,Display only the current example. Keep exit drawings covered.,no
+gallery exhibit,28,28,numbered folder,student,"Stage outside and assigned retry inside. Without copies use one shared stage board and four large handwritten exhibits with paper covers, one per route. Provide numbered scrap per student.",no
+teaching pictures,23,23 24 25 26,teacher file,room,Display only the current example. Use a disposable painting copy and loose paper dot on day 24. Keep exit drawings covered.,no
+confirmed question,23,23 24 25 26 27 28,numbered folder,student,Question line on My search. Score the final choice on the revised sheet against this line and the original. Retain any changes.,yes 27
+gallery alternatives,28,28,teacher file,room,Display two separate credited sheets from gallery.md for private writers and anyone without a shared page.,no
