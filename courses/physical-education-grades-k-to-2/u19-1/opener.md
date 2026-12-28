@@ -17,7 +17,18 @@ One player enters on a sweep and “Go” after clearance. Stay well back beside
 
 ## One cue at a time
 
-Show “side to the target, eyes on the ball, level swing.” Freeze the middle where the bat passes the ball. Ask the watcher to follow just that part. On 207 give the puppet a voice, “I want to keep playing until I hit.” Read the five team-talk pictures from unit 17. Put teaching pictures away before each exit and the swing card away before play on 209. Keep stop signals visible. Cover class signs for independent work. Save the second bay for the 205 exit. Show the hoop contrast only after check responses are in on 212.
+Show “side to the target, eyes on the ball, level swing.” Watch the middle. On 207 hide the team-talk strip after guided practice.
+
+| Error | What to compare | Try first |
+|---|---|---|
+| A | Bat cuts down or up instead of across at ball height | Trace across with empty hands and retry. |
+| B | Names the rule but misses protection or a chance to play | Walk to each place and explain both reasons. |
+| C | Keeps both turns instead of sharing | Pause at the switch and invite the waiting player. |
+| D | Shows a cone alone instead of a hand putting it away | Add the action together, then revise privately. |
+| E | Swings level but misses the ball | Check reach or drop timing and retry with a larger ball. |
+| F | Leaves carrying the bat instead of laying it down | Stop, mime parking and watch the next live park. |
+
+Use pictures for mistakes. Put teaching pictures away before each exit and the swing card away before play on 209. Keep stop signals visible. Cover class signs for independent work. Save the second bay for the 205 exit. Show the hoop contrast only after check responses are in on 212.
 
 ## A place for everyone
 
