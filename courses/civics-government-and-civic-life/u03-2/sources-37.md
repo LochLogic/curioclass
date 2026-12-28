@@ -10,13 +10,21 @@ teacher_note: Read legal passages and glosses aloud. Say that invented events ar
 
 Student number ______
 
-Article I, 1787. Convention delegates set limits for national lawmakers. Congress may tax and spend for the common defense and general welfare. It may not enact a bill of attainder (legislative punishment without trial).
+**Article I, Constitutional Convention, 1787.** Delegates proposed powers and limits for state conventions to consider. Congress may tax and spend for the common defense and general welfare. It may not enact a bill of attainder.
 
-A bill proposes a law. On one common route a committee can gather testimony, revise a proposal and report it to the chamber. It can also set it aside. Each chamber must approve the same text before delivery to the President. Exchanges or a conference can settle differences.
+*Public domain Constitution. Curio Class summary.*
+
+**Legal Information Institute, 2025.** Its public glossary explains the ban. A bill of attainder is a law that punishes particular people or an identifiable group without a judicial trial.
+
+*Curio Class paraphrase.*
+
+**House and Senate public guides (undated) and Congressional Research Service report for Congress (2026).** They explain how bills move. Each chamber must approve the same text before delivery to the President. Exchanges or a conference can settle differences.
+
+*Curio Class paraphrase.*
 
 **Invented for practice**
 
-Lighthouse model. A House member introduces a lighthouse funding bill. A committee hears sailors and reports the bill. Both chambers pass it unchanged. It goes to the President.
+Lighthouse model. A House member introduces a lighthouse funding bill. The House refers it to committee. Sailors testify. Continue the route here. ________________________
 
 Seed vault notices. No hearing took place.
 
