@@ -8,15 +8,15 @@ teacher_note: First face beside items 1 to 3. Leave margins for annotations.
 ---
 # A
 
-Modern map • west → east
+Modern reconstructions • → advance • ↔ ↕ links
 
-Qin → • • • • • • (rivals)
+West→east • Qin → ○ ○ ○ ○ ○ ○ rivals
 
-Li Si to Qin’s king. Recorded later by Han historian Sima Qian.
+Li Si to Qin’s king before unification. Han historian Sima Qian’s record, over 100 years later.
 
 “the feudal lords can be annihilated, imperial rule can be established, and unification of the world can be brought about.”
 
-*Sources of Chinese Tradition, 1999, 208–210. Excerpt.*
+*Sources of Chinese Tradition, 1999, 208–210.*
 
 Feudal lords = regional rulers. Annihilated = destroyed.
 

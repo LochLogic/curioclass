@@ -157,3 +157,63 @@ s03-X21g,Gives a personal name.,,,E,Use the actual record or reply where answers
 s03-X21h,Enters at the pause.,,,F,Use the actual record or reply where answers vary.
 s03-P18-2,A groove proves rain caused it.,,,A,Use the actual record or reply where answers vary.
 s03-P19-3,Everyone chose it despite a split vote.,,,A,Use the actual record or reply where answers vary.
+s04-X22,A picture.,,,E,Use the actual record. Count a single mistake once.
+s04-X23,Both pages mention bridges.,,,A,Use the actual record. Count a single mistake once.
+s04-X23,The guide gives the winning load.,,,D,Use the actual record. Count a single mistake once.
+s04-X24,Make it pretty.,,,F,Use the actual record. Count a single mistake once.
+s04-X24,Add flag colors absent from the records.,,,D,Use the actual record. Count a single mistake once.
+s04-X25,Nice!,,,F,Use the actual record. Count a single mistake once.
+s04-P25-1,Bridges are fun.,,,A,Use the actual record. Count a single mistake once.
+s04-X26,"Yes, I will fix it.",,,B,Use the actual record. Count a single mistake once.
+s04-X26,Put Start on the bench.,,,D,Use the actual record. Count a single mistake once.
+s04-E1,Which held more? We built two bridges.,,,A,Use the actual record. Count a single mistake once.
+s04-E1,Folded held nine in Fold Test.,,,D,Use the actual record. Count a single mistake once.
+s04-E2,Logged bottom drawer but left the arrow unchanged.,,,C,Use the actual record. Count a single mistake once.
+s04-E2,Copied both requests without choosing.,,,B,Use the actual record. Count a single mistake once.
+s04-E3,Yes. Yes. Yes.,,,B,Use the actual record. Count a single mistake once.
+s04-E4,Look for the striped cup.,,,D,Use the actual record. Count a single mistake once.
+s04-E4,Logged only a shelf change but added only the return tray.,,,C,Use the actual record. Count a single mistake once.
+s04-E5a,at noon,,,C,Use the actual record. Count a single mistake once.
+s04-E5b,Friday,,,C,Use the actual record. Count a single mistake once.
+s04-X28a,We used string.,,,A,Use the actual record. Count a single mistake once.
+s04-X28b,Sure.,,,B,Use the actual record. Count a single mistake once.
+s04-X28c,Both wheels blank.,,,C,Use the actual record. Count a single mistake once.
+s04-X28d,Take a purple ticket.,,,D,Use the actual record. Count a single mistake once.
+s04-P22-1,The messenger.,,,x,Name the person who drew it.
+s04-P22-2,Only the fence.,,,x,Show the roll before the stop.
+s04-P22-3,A diagram with no reader.,,,E,Accept a school question and a reader linked to a useful form.
+s04-P23-1,There were six bags.,,,D,Identify the claim about zippers.
+s04-P23-2,Luz.,,,A,Identify the maker of the sketch or its title.
+s04-P23-3,"Yes, two days.",,,D,Neither gives a duration or observations over time.
+s04-P23-4,The titles prove how long the puddles lasted.,,,D,Allow a plausible order and a reason based on the titles.
+s04-P23-5,I opened some records.,,,x,Link a question to ordered searches with terms and results.
+s04-P24-1,On the floor.,,,D,Show the board without copying the full sentence.
+s04-P24-2,A page I liked.,,,x,Name a title or approved account connected to the question.
+s04-P24-3,I studied water.,,,A,"Look for an answer from notes and the title, maker, year and kind for each source used."
+s04-P24-4,Luz drew the bench.,,,D,Link one maker to the correct detail.
+s04-P25-2,Great job.,,,F,Name a doable improvement tied to the map.
+s04-P25-3,The square button.,,,x,Indicate the slot or its edge.
+s04-P25-4,Looks good.,,,F,Name a feasible change to make the opening clear.
+s04-P25-5,They are doors.,,,x,Distinguish the doors by their different landmarks.
+s04-P26-1,Buttons are great.,,,F,"Give an accurate observation or a kind, specific request as assigned."
+s04-P26-2,The last reader.,,,D,Indicate that the person is unknown.
+s04-P26-3,The rack location is missing.,,,D,Identify the time request because the sketch lacks timing.
+s04-P26-4,A line to paintings alone.,,,C,Link the window near the rack to the added location.
+s04-P26-5,I liked both ideas.,,,B,Use at least one supported request. Show each change or a reason to keep the wording.
+s04-P28-1,Hook Chart.,,,x,Indicate the stage helpers.
+s04-P28-2,Points only to the title when the answer is elsewhere.,,,A,Locate the answer in the work or flag that it is missing.
+s04-P28-3,Names only a year.,,,x,Identify the credited maker for a detail or flag a missing link.
+s04-P28-4,Pull here names the part.,,,C,Use the assigned row and connect the choice to the stage note or the promised edit.
+s04-P28-5,No next step yet.,,,x,Accept the student’s own reflection without a score.
+s04-P22-4,A picture.,,,E,Identify a reader and a first need for that reader.
+s04-P23-6,Teo tells how long it lasted.,,,D,Give information from the other maker’s record. Accept either route.
+s04-P23-7,A map.,,,E,Name a plausible reader and a form that would help locate hats.
+s04-P24-5,Both tell the count.,,,D,Connect the log to four sprouts and distinguish the guide’s lack of a count.
+s04-P25-6,Make the page prettier.,,,F,Locate the vague bin reference and specify the tall bin.
+s04-P27-1,I will fix it.,,,B,Make the sink clear as the end of the route.
+s04-P28-6,There was a sign.,,,A,Connect lifting the sign with using the handle.
+s04-P28-7,I agree.,,,B,Choose the handle and explain that the record names it or lacks a height.
+s04-P28-8,Lift here.,,,C,Name the handle in the instruction.
+s04-P28-9,It rose three feet.,,,D,Reject a height because the record describes a method without a measurement.
+s04-P26-6,Boots go on a shelf.,,,A,The draft puts boots on a mat. A shelf changes the meaning.
+s04-P26-6,Great!,,,F,Praise alone gives the writer no action to help a reader choose between the mats.

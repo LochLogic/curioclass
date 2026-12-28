@@ -1097,3 +1097,53 @@ s20-E1,Continues straight past the signal.,,,A,Change on cue.
 s20-E1,Stumbles to a stop on a rushed turn.,,,B,Ease the pace.
 s20-E2a,Keeps going straight through the crowd.,,,C,Follow through clear space.
 s20-E2b,Squeezes between players with no clearance.,,,D,Find room to escape.
+s21-P219-1,Points into traffic.,,,I,Check the requested movement.
+s21-P219-2,Moves toward the other walker.,,,I,Check the requested movement.
+s21-P219-3,Speeds up.,,,C,Follow the pulse.
+s21-X219,Walks through the finish.,,,A,Hold still at each end.
+s21-X219,Skips the middle.,,,B,Join three different moves.
+s21-X219,Finishes ahead.,,,C,Follow the pulse.
+s21-X219,Repeats the stamp.,,,G,Check what changed.
+s21-P220-1,Traces a curve.,,,D,Match the word to the action.
+s21-P220-2,Draws horizontally.,,,D,Match the word to the action.
+s21-X220,Says around but walks straight.,,,D,Match the word to the action.
+s21-X220,Leaves scarf still.,,,E,Give the scarf its own movement.
+s21-X220,Lists only move names.,,,F,Describe each action.
+s21-X220,Accurately names a high reach instead of moving low.,,,I,Check the requested movement.
+s21-P221-1,Continues straight.,,,I,Check the requested movement.
+s21-P221-2,Starts during the first walk.,,,C,Follow the pulse.
+s21-X221,Only heel touches.,,,B,Join three different moves.
+s21-X221,Finishes well ahead.,,,C,Follow the pulse.
+s21-X221,Repeats the whole agreed insert.,,,G,Check what changed.
+s21-P222-1,Keeps the faster tempo.,,,C,Follow the pulse.
+s21-X222,Starts while walking in.,,,A,Hold still at each end.
+s21-X222,Stops after two.,,,B,Join three different moves.
+s21-X222,Races the beat.,,,C,Follow the pulse.
+s21-X222,Carries a still scarf.,,,E,Give the scarf its own movement.
+s21-X222,Repeats the practice dance unchanged.,,,G,Check what changed.
+s21-P223-1,Slows down.,,,C,Follow the pulse.
+s21-X223,Only two moves.,,,B,Join three different moves.
+s21-X223,Calls a high circle low.,,,D,Match the word to the action.
+s21-X223,No scarf action.,,,E,Give the scarf its own movement.
+s21-X223,Only names actions.,,,F,Describe each action.
+s21-X223,Nothing changes.,,,G,Check what changed.
+s21-E3,Says “Give up.”,,,H,Support another try.
+s21-E1,Walks through the ending.,,,A,Hold still at each end.
+s21-E1,Repeats one move only.,,,B,Join three different moves.
+s21-E1,Loses the beat.,,,C,Follow the pulse.
+s21-E1,Keeps the taught order.,,,G,Check what changed.
+s21-E1r,Just repeat one move forever.,,,B,Join three different moves.
+s21-E2,Says fast during a slow turn.,,,D,Match the word to the action.
+s21-E2,Only carries the scarf.,,,E,Give the scarf its own movement.
+s21-E2,Leaves one action undescribed.,,,F,Describe each action.
+s21-E2,Travels twice instead of staying for one action.,,,I,Check the requested movement.
+s21-P225-1,Raises them higher.,,,I,Check the requested movement.
+s21-X225,Walks through assigned ending.,,,A,Hold still at each end.
+s21-X225,Links only two when assigned three.,,,B,Join three different moves.
+s21-X225,Loses assigned beat.,,,C,Follow the pulse.
+s21-X225,Calls a low action high.,,,D,Match the word to the action.
+s21-X225,Keeps assigned scarf still.,,,E,Give the scarf its own movement.
+s21-X225,Omits assigned description.,,,F,Describe each action.
+s21-X225,Repeats unchanged despite change request.,,,G,Check what changed.
+s21-X225,Discourages a retry.,,,H,Support another try.
+s21-X225,Travels on an assigned stationary action.,,,I,Check the requested movement.

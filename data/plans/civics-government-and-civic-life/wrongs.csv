@@ -482,10 +482,10 @@ s04-P63-1,Two elections remain.,,,J,Repair the first broken link. Follow consist
 s04-P63-2,The state is bound.,,,K,Repair the first broken link. Follow consistent later work.
 s04-P63-3,Readers changed votes.,,,P,Repair the first broken link. Follow consistent later work.
 s04-P63-4,Use 50 to get 78%.,,,N,Repair the first broken link. Follow consistent later work.
-s04-P52-1,Congress normally chooses.,,,G,Repair the first broken link. Follow consistent later work.
-s04-P53-1,All three allow two elections.,,,J,Repair the first broken link. Follow consistent later work.
+s04-P52-1,Congress normally chooses.,,,G,"District voters elect House members and statewide voters elect senators. State rules turn presidential votes into elector choices. Electors vote for President and Vice President. Minnesota gave Harris and Walz all ten electoral votes, but Trump and Vance won nationally, 312 to 226. Minnesota settles only its allocation. A national popular sum cannot show how electors are distributed."
+s04-P53-1,All three allow two elections.,,,J,"House ends at 2, 4, 6, 8, 10 and 12, Senate at 6 and 12, President and Vice President at 4, 8 and 12. Articles I and II and XVII give lengths. No constitutional rule caps the number of congressional terms. XXII limits presidential elections. Acting for 18 or 24 months allows two elections because neither is “more than two years.” At 30 months only one is possible."
 s04-P54-1,Voters appoint.,,,H,Repair the first broken link. Follow consistent later work.
-s04-P54-2,The judge always stays.,,,I,Repair the first broken link. Follow consistent later work.
+s04-P54-2,39 of 60 is enough to convict.,,,I,"For each office the President nominates, the Senate consents and the President appoints. A secretary has no fixed constitutional term. An Article III judge serves during good behavior, potentially for life. Conviction needs two thirds present, or 40 of 60. At 39 the judge is acquitted and stays. At 40 the judge is convicted and removed."
 s04-P55-1,The statements enact policy.,,,K,Repair the first broken link. Follow consistent later work.
 s04-P56-1,Only voters can contribute.,,,D,Repair the first broken link. Follow consistent later work.
 s04-P57-1,Press reports certify results.,,,L,Repair the first broken link. Follow consistent later work.
@@ -499,10 +499,10 @@ s04-P52-3,Congress carries it out.,,,x,The executive branch.
 s04-P52-4,The party name is the office.,,,x,Amy Klobuchar leads for the Senate.
 s04-P52-5,Two lines prove independent confirmation.,,,x,The Clerk could use the same return twice.
 s04-P53-3,The House alone.,,,x,The Senate.
-s04-P53-4,Congress casts them in the ordinary count.,,,G,The electors.
+s04-P53-4,Congress casts the ballots and electors count them.,,,G,In December electors cast separate ballots for President and Vice President. In January Congress counts electoral votes.
 s04-P53-5,The spring choice fills it.,,,A,The fall election decides the seat.
 s04-P53-6,All states must award one undivided slate.,,,x,A district winner can differ from the statewide winner.
-s04-P54-3,The Senate appoints the secretary.,,,x,The President appoints the approved secretary. The acquitted judge stays.
+s04-P54-3,The Senate appoints the secretary.,,,x,The President can appoint the secretary but may still decline until appointment is complete. The acquitted judge stays in office.
 s04-P54-4,Both chambers have four-year terms.,,,B,Electors cast separate ballots and Congress counts. House terms last two years and Senate terms six. The acting period allows one election. Accept the assigned correction alone.
 s04-P54-5,The charge alone removes the judge.,,,x,The Senate still has to try the case.
 s04-P55-3,The legislature wants a vote on a bill.,,,C,A state party wants to recruit volunteers.
@@ -534,3 +534,11 @@ s04-P61-4,Both statements are laws.,,,K,Amendment XVII supplies the rule and the
 s04-P61-5,The lower rate proves lack of interest.,,,Q,Accept a matching voting count divided by its citizen base times 100 and a testable possibility such as surveying travel barriers.
 s04-P63-5,A slow count alone proves error.,,,x,The second count matched the first.
 s04-P63-6,More coverage proves that votes changed.,,,P,"For example, wider coverage could draw attention, but no voting change was measured. Accept a justified correction or limit on the assigned part."
+s04-P53-7,Congress chooses both in a joint vote.,,,G,"Without a presidential majority the House chooses the President from up to the top three, one vote per state. Without a vice-presidential majority the Senate chooses the Vice President from the top two."
+s04-P53-8,257 is enough.,,,G,"Half of 514 is 257. A majority must exceed half, so 258 is the smallest."
+s04-P54-6,June fills the seat.,,,A,June picks a party nominee. In November district voters choose the representative.
+s04-P54-7,G. The House chooses both.,,,G,"G. Electors vote separately and Congress counts. The presidential majority decides that office. The Senate chooses the Vice President from the top two. B. House year 3 after two years, Senate year 7 after six. J. One election because 27 months exceeds two years."
+s04-P54-8,I. The justice stays for life.,,,I,"H. The President nominates, the Senate consents and the President appoints. I. Two thirds of 75 is 50. With 51 votes the Senate convicts and the justice is removed despite potential life service."
+s04-P54-7,B. Both terms start again in year 5.,,,B,Count two and six years from year 1.
+s04-P54-7,J. Acting never counts.,,,J,27 months acting exceeds two years.
+s04-P54-8,H. Voters choose the next justice.,,,H,The President nominates and appoints with Senate consent.

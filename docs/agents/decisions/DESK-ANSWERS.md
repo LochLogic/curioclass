@@ -3134,3 +3134,10 @@ Lemay: "please make any improvements needed for what didnt go so well."
   Three fix rounds stay; this comes after them. Claude's full final read of every section stays, and now also reads the last fixes.
 - **Where.** On for every lane by default in scripts/codex_lane.py (CURIO_LAST_FIX=0 turns it off). Paused lanes take it when
   they restart.
+
+## 2026-12-28: marking time on heavy days, every course (Lemay: "Yes, that sounds good")
+
+- **The question.** Plans allow about 15 minutes of marking a day; some written days honestly need 30 to 120, a few 3 to 4 hours.
+- **The decision.** Keep the student work. The teacher marks only the key questions closely, sorts or spot-checks the rest,
+  spreads it over several days, and the page prints the honest time. End-of-unit check questions stay marked in full.
+- **Where.** docs/pipeline/kit/voice.txt point 6 and AGENTS.md. Days already written come over at their next pass (later.csv L317).

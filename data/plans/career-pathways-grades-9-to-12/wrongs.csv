@@ -1190,3 +1190,177 @@ s04-P62-2,Checking paper proofs.,,,K,Trace the equipment each task requires.
 s04-P63-2,Become a proofreader.,,,I,Point to an action in the duty list.
 s04-P64-2,A growth rate.,,,E,Read the unit beside the count.
 s04-P65-2,The second mark is neater.,,,J,Match the new need to the lab activity.
+s05-X1,I am helpful.,,,A,Find a visible action.
+s05-X2,My whole resume looks good.,,,C,Point to the feature being judged.
+s05-X3,The first covers everything because it mentions a due date.,,,B,Trace each request to its own evidence.
+s05-X4,Kit went to the exchange and took science.,,,D,Recover the learned skill.
+s05-X5,"I was hired, so I need no practice.",,,G,Use the supervisor observations.
+s05-X5,Practice version labels more.,,,N,Name a result someone can observe.
+s05-X6,"Nothing, because Bo passed drawing.",,,E,Match an operation to the job.
+s05-X7,"Later because hours vary, although 35% of all painters in town work independently.",,,H,Restore the group and date.
+s05-X8,I'm a patient teacher.,,,A,Find a visible action.
+s05-X9,It all sounded great.,,,C,Point to the feature being judged.
+s05-X10,My application because it's good.,,,C,Point to the feature being judged.
+s05-Q1,I work hard is the only evidence.,,,A,Find a visible action.
+s05-Q1,Experience left empty.,,,B,Trace each request to its own evidence.
+s05-Q2,All four are good.,,,C,Point to the feature being judged.
+s05-Q3a,Joined the crew.,,,D,Recover the learned skill.
+s05-Q3b,I also took algebra.,,,D,Recover the learned skill.
+s05-Q4a,I passed math so I qualify for both.,,,E,Match an operation to the job.
+s05-Q4b,Any diploma proves I qualify.,,,E,Match an operation to the job.
+s05-Q5a,Both jobs are indoors.,,,F,Compare actions across settings.
+s05-Q5b,Both are inside so I could do either.,,,F,Compare actions across settings.
+s05-Q6a,Getting hired covers the whole week.,,,G,Use the supervisor observations.
+s05-Q6b,All secure because hired.,,,G,Use the supervisor observations.
+s05-Q6b,Practice often.,,,N,Name a result someone can observe.
+s05-Q7a,The US share is the town share.,,,H,Restore the group and date.
+s05-Q7b,Highest pay settles it.,,,K,Test pay against the priority.
+s05-Q8a,Full match because all 12 are there.,,,B,Trace each request to its own evidence.
+s05-Q8b,I work hard on projects.,,,A,Find a visible action.
+s05-Q8c,25% of all workers work independently.,,,H,Restore the group and date.
+s05-Q8c,400% of surveyed workers work independently.,,,I,Mark the whole first.
+s05-Q9,I know how to check work. I just knew.,,,J,Listen for the new request.
+s05-B1,133.33%,,,I,Mark the whole first.
+s05-B2,2025,,,H,Restore the group and date.
+s05-B3,"Both say 90%, so the ad checks out.",,,H,Restore the group and date.
+s05-B4,"Nothing, the listing looks good.",,,C,Point to the feature being judged.
+s05-P68-1,Jo is helpful.,,,A,Find a visible action.
+s05-P69-1,I am punctual.,,,A,Find a visible action.
+s05-P70-1,The start time alone.,,,B,Trace each request to its own evidence.
+s05-P71-1,The club name.,,,D,Recover the learned skill.
+s05-P72-1,Getting hired.,,,G,Use the supervisor observations.
+s05-P73-1,Being indoors.,,,F,Compare actions across settings.
+s05-P74-1,Only the pay.,,,K,Test pay against the priority.
+s05-P75-1,They are reliable.,,,A,Find a visible action.
+s05-P76-1,Attend orientation.,,,B,Trace each request to its own evidence.
+s05-P77-1,The page looks fine.,,,C,Point to the feature being judged.
+s05-P69-2,Target job.,,,B,Trace each request to its own evidence.
+s05-P70-2,Opening sought.,,,B,Trace each request to its own evidence.
+s05-P72-2,The announcer was selected.,,,G,Selection alone gives no evidence of independent performance.
+s05-P74-2,Only local photographers.,,,H,Restore the group and date.
+s05-P76-2,Reserve.,,,B,Trace each request to its own evidence.
+s05-X11,Joined the cast.,,,D,Recover the learned skill.
+s05-P80-1,I marked the hall opening at one.,,,B,Distinguish the requested rehearsal start from the opening of the hall.
+s05-X3,The second is better.,,,B,Explain what teaching the return procedure shows that a deadline reminder does not.
+s05-P68-order,Send the form before reading the posting.,,,B,Trace the document dependencies before ordering the steps.
+s05-P68-purpose,Every step gives the job title.,,,B,Match each search step to the information it supplies.
+s05-P70-times,It starts at 50.,,,B,Distinguish a clock time from elapsed minutes.
+s05-F68-R,400%.,,,I,Mark the whole first.
+s05-F68-S,A job.,,,B,Name an application document and match a demonstrated skill to the duty.
+s05-F68-T,2029 estimate.,,,H,Restore the group and date.
+s05-F69-R,500%.,,,I,Mark the whole first.
+s05-F69-A,Kind.,,,A,Find a visible action.
+s05-F70-C,Nice form.,,,C,Point to the feature being judged.
+s05-F70-A,Eager.,,,A,Find a visible action.
+s05-F70-B,Target.,,,B,Distinguish the opening sought from past experience.
+s05-F70-Ar,Patient.,,,A,Find a visible action.
+s05-F71-B,Repeat the alias.,,,B,Find the requested skill field that remains empty.
+s05-F71-Cr,Nice.,,,C,Point to the feature being judged.
+s05-F72-D,Attended.,,,D,Recover the learned skill.
+s05-F72-Br,"Yes, a time is enough.",,,B,Distinguish giving a time from explaining a route.
+s05-F73-G,Nothing.,,,G,Use the supervisor observations.
+s05-F73-N,Keep trying.,,,N,Name a result someone can observe.
+s05-F73-Dr,Joined band.,,,D,Recover the learned skill.
+s05-F74-E,Passed art.,,,E,Match an operation to the job.
+s05-F74-F,Same room.,,,F,Compare actions across settings.
+s05-F74-Gr,Nothing.,,,G,Use the supervisor observations.
+s05-F74-Nr,Fold more.,,,N,Name a result someone can observe.
+s05-F75-H,"Yes, every block.",,,H,Restore the group and date.
+s05-F75-K,Only pay.,,,K,Test pay against the priority.
+s05-F75-Er,Passing sewing proves both.,,,E,Match an operation to the job.
+s05-F76-A,Thoughtful.,,,A,Find a visible action.
+s05-F76-Hr,Whole school.,,,H,Restore the group and date.
+s05-F77-C,Fine.,,,C,Point to the feature being judged.
+s05-F77-B1,Attend training.,,,B,Separate the work duty from preparation for it.
+s05-F77-B2,Seat.,,,B,Identify the verb directing the response.
+s05-F77-Ar,Being nice.,,,A,Find a visible action.
+s05-F77-Cr,It was great.,,,C,Point to the feature being judged.
+s05-F80-A1,Reliable.,,,A,Find a visible action.
+s05-F80-A2,Friendly.,,,A,Find a visible action.
+s05-F80-A3,Careful.,,,A,Find a visible action.
+s05-F80-B1,Date.,,,B,Compare the requested name and date with the date supplied.
+s05-F80-B2,Tool.,,,B,Compare the requested tool and use with the tool supplied.
+s05-F80-B3,Time.,,,B,Compare the requested place and time with the time supplied.
+s05-F80-C1,Nice.,,,C,Point to the feature being judged.
+s05-F80-C2,Fine.,,,C,Point to the feature being judged.
+s05-F80-C3,Great.,,,C,Point to the feature being judged.
+s05-F80-D1,Joined.,,,D,Recover the learned skill.
+s05-F80-D2,Played.,,,D,Recover the learned skill.
+s05-F80-D3,Attended.,,,D,Recover the learned skill.
+s05-F80-E1,Passed math.,,,E,Match an operation to the job.
+s05-F80-E2,Passed geography.,,,E,Match an operation to the job.
+s05-F80-E3,Took business.,,,E,Match an operation to the job.
+s05-F80-F1,Same park.,,,F,Compare actions across settings.
+s05-F80-F2,Same shop.,,,F,Compare actions across settings.
+s05-F80-F3,Same yard.,,,F,Compare actions across settings.
+s05-F80-G1,Nothing.,,,G,Use the supervisor observations.
+s05-F80-G2,Nothing.,,,G,Use the supervisor observations.
+s05-F80-G3,Nothing.,,,G,Use the supervisor observations.
+s05-F80-H1,25% everywhere.,,,H,Restore the group and date.
+s05-F80-H2,30% everywhere.,,,H,Restore the group and date.
+s05-F80-H3,40% everywhere.,,,H,Restore the group and date.
+s05-F80-I1,Divide by 2.,,,I,Mark the whole first.
+s05-F80-I2,Divide by 3.,,,I,Mark the whole first.
+s05-F80-I3,Divide by 1.,,,I,Mark the whole first.
+s05-F80-K1,Take the bonus.,,,K,Test pay against the priority.
+s05-F80-K2,Take the bonus.,,,K,Test pay against the priority.
+s05-F80-K3,Take the bonus.,,,K,Test pay against the priority.
+s05-F80-J1,I booked it.,,,J,Listen for the new request.
+s05-F80-J2,We met.,,,J,Listen for the new request.
+s05-F80-J3,I invited them.,,,J,Listen for the new request.
+s05-F80-L1,Yes.,,,L,Read the entry clause.
+s05-F80-L2,Yes.,,,L,Read the entry clause.
+s05-F80-L3,Every entrant needs one.,,,L,Read the entry clause.
+s05-F80-M1,A certain group.,,,M,Match work evidence to the duty.
+s05-F80-M2,Group membership.,,,M,Match work evidence to the duty.
+s05-F80-M3,Identity alone.,,,M,Match work evidence to the duty.
+s05-F80-N1,Try often.,,,N,Name a result someone can observe.
+s05-F80-N2,Practice more.,,,N,Name a result someone can observe.
+s05-F80-N3,Repeat.,,,N,Name a result someone can observe.
+s05-P80-desk0,I belong to a club.,,,A,Find a visible action.
+s05-P80-desk1,"Listed two leaves, planting, then sprouting as printed.",,,A,Use the observation dates to establish the sequence instead of copying list order.
+s05-P80-desk2,I joined the festival.,,,A,Find a visible action.
+s05-P80-desk3,"Scheduled water first, soil second and air third.",,,A,Check the only slot available for air before assigning the other two talks.
+s05-P75-card1a,I am dependable.,,,A,Find a visible action.
+s05-P75-card1b,I already told you.,,,J,Listen for the new request.
+s05-P76-card1a,I am dependable.,,,A,Find a visible action.
+s05-P76-card1b,I already told you.,,,J,Listen for the new request.
+s05-P76-card2a,I am dependable.,,,A,Find a visible action.
+s05-P76-card2b,I already told you.,,,J,Listen for the new request.
+s05-P76-card3a,I am dependable.,,,A,Find a visible action.
+s05-P76-card3b,I already told you.,,,J,Listen for the new request.
+s05-P76-card4a,I am dependable.,,,A,Find a visible action.
+s05-P76-card4b,I already told you.,,,J,Listen for the new request.
+s05-P76-card5a,I am dependable.,,,A,Find a visible action.
+s05-P76-card5b,I already told you.,,,J,Listen for the new request.
+s05-P76-card6a,I am dependable.,,,A,Find a visible action.
+s05-P76-card6b,I already told you.,,,J,Listen for the new request.
+s05-P79-card1a,I am dependable.,,,A,Find a visible action.
+s05-P79-card1b,I already told you.,,,J,Listen for the new request.
+s05-P79-card2a,I am dependable.,,,A,Find a visible action.
+s05-P79-card2b,I already told you.,,,J,Listen for the new request.
+s05-P79-card3a,I am dependable.,,,A,Find a visible action.
+s05-P79-card3b,I already told you.,,,J,Listen for the new request.
+s05-P76-hearing1,I learn fast.,,,A,Find a visible action.
+s05-P76-hearing2,I would just learn it.,,,J,Listen for the new request.
+s05-P68-verify,Alex is good with files.,,,A,Find a visible action.
+s05-P68-lead,It guarantees a job.,,,B,Check the opening and its requirements before assuming an offer.
+s05-P68-trace,Dependable.,,,A,Find a visible action.
+s05-P68-entry,Yes.,,,L,Read the entry clause.
+s05-P68-fit,Only one group can do it.,,,M,Match work evidence to the duty.
+s05-P69-layout,Remove the target.,,,B,Keep the target visible near the top of the resume.
+s05-P70-deadline,Four.,,,B,Distinguish the reservation deadline from the later call time.
+s05-P71-sort,Joining proves growth.,,,D,Recover the learned skill.
+s05-P72-change,The selection.,,,G,Use the supervisor observations.
+s05-P72-safe,I was hired so any shift is fine.,,,G,Use the supervisor observations.
+s05-P73-transfer,Sharing a hall.,,,F,Compare actions across settings.
+s05-P74-trade,Choose by pay.,,,K,Test pay against the priority.
+s05-P74-offer,Only the fee matters.,,,K,Test pay against the priority.
+s05-P75-parts,All three just state a claim.,,,A,Find a visible action.
+s05-P75-listen,The small hall.,,,J,Listen for the new request.
+s05-P77-schedule,The whole page.,,,C,Point to the feature being judged.
+s05-P72-hours,"Yes, the supervisor hired me.",,,G,Compare the assigned hours with the school-day limit even after hiring.
+s05-P80-plan,I am organized and will work hard.,,,A,Find the ordering action in a trace and show how the plan protects the closing slot.
+s05-P77-line,Chorus at four.,,,B,Compare the comment's request for an end time with the line.
+s05-P79-plan,"Chorus 9 to 11, soloists 11 to 1, band 2 to 4.",,,B,Test each group's hours against every stated limit.
+s05-P79-change,Band 2 to 4 as before.,,,B,Compare the band's hours with the new leaving time.
