@@ -7,6 +7,8 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # Reading a frontier
 
+Iberia is the peninsula of present-day Spain and Portugal, at the southwest corner of Europe.
+
 756 to 929 | Umayyad emirate in Iberia. From 929 | Caliphate based at Córdoba. Follow the line to about 1000. Szpiech and Cardoso.
 
 Perratore traces shared designs among Christians, Muslims and Jews in Iberia from 1000 to 1200.
