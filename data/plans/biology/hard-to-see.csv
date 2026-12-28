@@ -88,3 +88,8 @@ day,idea,kind,note
 87,The endpoints chosen can change a rounded length.,picture is enough,Align zero and the farthest end on one straight span.
 88,Several seeds can have the same rounded length.,many tries,Count seeds separately even when their marks stack.
 89,A population spread cannot tell how much is due to growing conditions.,hidden,Compare means within one genotype under assigned conditions.
+90,A possible source of variation need not explain this litter.,hidden,Trace existing versions to the pup before asking what evidence would require a new sequence.
+91,Sample composition can hide an environmental effect.,many tries,Different draws can give different counts even when the probability stays fixed.
+92,Matching DNA can accompany different amounts of protein.,hidden,Compare the two tissue maps with the output shown below them.
+93,Studies on the same kind of plant can use different samples.,hidden,"Keep the offspring, the random sample and the assigned groups separate."
+94,A missing comparison can leave a claim unsettled.,picture is enough,Two pools differ in two ways. Hold one condition fixed to test the other.
