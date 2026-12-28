@@ -5,13 +5,13 @@ unit: 2.1
 version: draft
 credit: ours
 ---
-# Which link carries the most weight\
+# Which link carries the most weight?
 
 Student number ______
 
 In France poor harvests in 1787 and 1788 preceded soaring bread prices. People listed grievances about unequal burdens. Consider how a food crisis could intensify protest.
 
-Meghan K Bowe, French Revolution. Original summary.
+Original summary of Christopher Brooks, *French Revolution*, in the revised edition by Meghan K. Bowe.
 
 A design can exist long before a builder has funds to install it. Compare money available for investment with equipment already in a mill.
 
@@ -22,6 +22,8 @@ Add verbs to the branches. Draw another branch for a third pressure.
     Land use     > __________    ↘
                                    Mill output
     Access to power > _______    ↗
+
+Imagine investors pay to drain and strengthen a muddy road. Draw one delivery to or from a mill. What changes if a flood closes the road? ______
 
 ## Invented cloth market
 

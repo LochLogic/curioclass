@@ -20,7 +20,7 @@ Marseille == Genoa ============ /
 
 Genetic research in Central Asia identifies an early plague strain in burials. It cannot locate every later infection or establish a total for China.
 
-World History, chapter 16, follows trade routes through the Black Sea into Mediterranean Europe. Sorensen estimates about a third of Europeans died. Other estimates run higher. Merchants and travelers could carry infection along more than one route.
+World History, chapter 16, follows trade routes through the Black Sea into Mediterranean Europe. Sorensen estimates about a third of Europeans died. Europe, A Concise History also reports higher estimates. Merchants and travelers could carry infection along more than one route.
 
 Ibn Battuta reports severe losses in Damascus in 1348 and encounters plague in Egypt. Comparable population totals for western Asia and North Africa are missing here.
 

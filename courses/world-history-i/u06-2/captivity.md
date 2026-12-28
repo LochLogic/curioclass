@@ -7,18 +7,32 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # Time, place and testimony
 
-Roman evidence | Roman law distinguished capture and birth. A later compilation, Justinian’s Institutes, records both and describes legal release. Hereditary status passes from parent to child.
+Europe, 400s | Patrick reports that soldiers captured people in Ireland and sold them into slavery. Justinian’s later Institutes describe capture, birth and release.
 
-Medieval routes | Lewis describes forced movement from the region between the Black and Caspian seas to markets in western Asia. Ibn Battuta reports raids from the East African coast in the 1300s. Distinguish this account from records of Red Sea traders forcing people across to Arabia.
+Medieval routes | Lewis describes forced movement from the region between the Black and Caspian seas to markets in western Asia. Ibn Battuta reports raids from the East African coast in the 1300s.
 
-Central Mexico | Nahua contributors working with the friar Sahagún describe a wealthy merchant whose standing depended on holding people in slavery. The Nahuatl term tealtiani appears in the Florentine Codex, book 10. Anderson and Dibble translated the Nahuatl. The dictionary edited by Wood reproduces the passage. Keep the Spanish rendering separate. The edition also describes summaries for readers of Eastern Huasteca Nahuatl. Use the printed Nahuatl evidence here if the site fails.
+Central Mexico, 1500s | Nahua contributors working with the friar Sahagún describe a leading merchant whose wealth included the people he held in slavery. See tealtiani in Wood’s dictionary, from Florentine Codex, book 10. Anderson and Dibble translated the Nahuatl. The Spanish account is separate.
 
-Historian’s comparison | Trigger discusses debt bondage among the Mexica. A debt and a war capture have different starting points.
+Historian’s comparison | Smith distinguishes debt from birth among the Mexica.
 
-Olaudah Equiano, 1789 | He remembers being at home with his sister when kidnappers “seized us both.” He describes trying to stay close to her. He later addressed readers debating slavery. Scholars dispute his birthplace. Attribute the memory to him.
+Olaudah Equiano, 1789 | He recalls being with his sister when kidnappers “seized us both.” He describes trying to stay close to her. He recalls that their captors separated them despite their pleas. He later addressed readers debating slavery. Scholars dispute his birthplace.
 
-Place the records along a time strip. Mark an action by someone facing force.
+What does Equiano remember trying to do himself that a record of sale might leave out?
 
-400s __________ 1300s __________ 1500s __________ 1700s __________
+## Side 2
 
-Whose words are missing? __________
+Kloss describes late thirteenth-century records from Yemen of traders forcing people from Ethiopia across the Red Sea.
+
+Abbasid rulers bought people from Central Asia to serve as soldiers. World History, chapter 17.
+
+How did capture and buyers sustain slavery across regions over time? Use the time strip and identify a voice the records leave out.
+
+400s __________ 1200s __________ 1300s __________
+
+1500s __________ 1700s __________
+
+**Work alone.** Equiano recalls calling to distant people for help as his captors took him away.
+
+Mark his action. Whose account of this incident is missing? What could that account answer that his cannot?
+
+This account establishes ___ but leaves ___ open.
