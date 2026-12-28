@@ -34,7 +34,7 @@ Mark the tables missed.
 | Deliver to | A | B | C | D | E |
 |---|---|---|---|---|---|
 | B and D | □ | □ | □ | □ | □ |
-| A, B, C and E | □ | □ | □ | □ |
+| A, B, C and E | □ | □ | □ | □ | □ |
 
 ## Pretend ballot
 

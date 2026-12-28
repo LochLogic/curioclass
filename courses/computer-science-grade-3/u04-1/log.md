@@ -9,7 +9,11 @@ credit: ours
 
 Invented for practice.
 
-Box labeled pots. Replace 5 with 7. What stayed the same? ______
+| pots |
+|---|
+| 5 |
+
+In this box, replace 5 with 7. What stayed the same? ______
 
 12 · smooth · 8 · rough
 
