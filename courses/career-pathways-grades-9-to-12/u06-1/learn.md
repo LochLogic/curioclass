@@ -1,0 +1,27 @@
+---
+piece: blank
+course: career-pathways-grades-9-to-12
+unit: 6.1
+stretch: 6
+version: draft 1, not ready, not yet taught
+credit: ours
+---
+
+# Private learning notes
+
+Name or class number __________________   Date __________
+
+Attach your first attempt and independent check. Keep search terms, results and both versions of the changed work.
+
+
+Entry | Draft | Revision
+---|---|---
+Source and search trace | ______ | ______
+Log entry and project change | ______ | ______
+How well finding and using worked with an example | ______ | ______
+Specific search improvement | ______ | ______
+Skill learned alone | ______ | ______
+How well I learned it with check evidence | ______ | ______
+
+
+Continue on a numbered sheet if needed.

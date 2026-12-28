@@ -1361,3 +1361,59 @@ s05-P75-listen,The small hall.,,,J,Listen for the new request.
 s05-P77-schedule,The whole page.,,,C,Point to the feature being judged.
 s05-P72-hours,"Yes, the supervisor hired me.",,,G,Compare the assigned hours with the school-day limit even after hiring.
 s05-P80-plan,I am organized and will work hard.,,,A,Find the ordering action in a trace and show how the plan protects the closing slot.
+s06-X1,Help the printer sometime Thursday,,,I,Connect dependent tasks with an arrow and find spare time.
+s06-X2,B wins because it costs least,,,O,Check every binding condition before ranking.
+s06-X3,"Both wait one turn, then both reach the center on turn two",,,F,Point to the failure and alter the feature that caused it.
+s06-X4,Strong because three sources are plenty,,,D,Underline a decision need and locate evidence that actually covers it.
+s06-X5,Everyone everywhere benefits,,,E,Match a claim to a verifiable mark.
+s06-X6,Just work faster,,,I,Connect dependent tasks with an arrow and find spare time.
+s06-X7,They learned everything perfectly,,,E,Match a claim to a verifiable mark.
+s06-X8,Two days of figures are plenty to prove the plan works,,,D,Underline a decision need and locate evidence that actually covers it.
+s06-X9,Here are my cards,,,E,Match a claim to a verifiable mark.
+s06-X10,I'll definitely try it,,,E,Match a claim to a verifiable mark.
+s06-Q1,We have a folder.,,,E,Match a claim to a verifiable mark.
+s06-Q1b,We have a folder.,,,E,Match a claim to a verifiable mark.
+s06-Q1c,We have a folder.,,,E,Match a claim to a verifiable mark.
+s06-Q2,"Portfolio, resume, interview, note.",,,E,Match a claim to a verifiable mark.
+s06-Q2b,"Portfolio, resume, interview, note.",,,E,Match a claim to a verifiable mark.
+s06-Q2c,"Portfolio, resume, interview, note.",,,E,Match a claim to a verifiable mark.
+s06-Q3,Three sites are enough.,,,D,Underline a decision need and locate evidence that actually covers it.
+s06-Q3b,Three sites are enough.,,,D,Underline a decision need and locate evidence that actually covers it.
+s06-Q3c,Three sites are enough.,,,D,Underline a decision need and locate evidence that actually covers it.
+s06-Q4,The copies agree.,,,C,Draw arrows back to the origin and inspect a separate record for the same group.
+s06-Q4b,The copies agree.,,,C,Draw arrows back to the origin and inspect a separate record for the same group.
+s06-Q4c,The copies agree.,,,C,Draw arrows back to the origin and inspect a separate record for the same group.
+s06-Q5,I found a bulletin.,,,E,Match a claim to a verifiable mark.
+s06-Q5b,I found a bulletin.,,,E,Match a claim to a verifiable mark.
+s06-Q5c,I found a bulletin.,,,E,Match a claim to a verifiable mark.
+s06-Q6,My search was great.,,,E,Match a claim to a verifiable mark.
+s06-Q6b,My search was great.,,,E,Match a claim to a verifiable mark.
+s06-Q6c,My search was great.,,,E,Match a claim to a verifiable mark.
+s06-Q7,I worked alone so I learned it.,,,E,Match a claim to a verifiable mark.
+s06-Q7b,I worked alone so I learned it.,,,E,Match a claim to a verifiable mark.
+s06-Q7c,I worked alone so I learned it.,,,E,Match a claim to a verifiable mark.
+s06-Q8,I am positive.,,,E,Match a claim to a verifiable mark.
+s06-Q8b,I am positive.,,,E,Match a claim to a verifiable mark.
+s06-Q8c,I am positive.,,,E,Match a claim to a verifiable mark.
+s06-Q9,Everyone liked it.,,,E,Match a claim to a verifiable mark.
+s06-Q9b,Everyone liked it.,,,E,Match a claim to a verifiable mark.
+s06-Q9c,Everyone liked it.,,,E,Match a claim to a verifiable mark.
+s06-Q10,We repeated the jam unchanged.,,,F,Point to the failure and alter the feature that caused it.
+s06-Q10b,We repeated the jam unchanged.,,,F,Point to the failure and alter the feature that caused it.
+s06-Q10c,We repeated the jam unchanged.,,,F,Point to the failure and alter the feature that caused it.
+s06-Q11,Everyone benefits.,,,E,Match a claim to a verifiable mark.
+s06-Q11b,Everyone benefits.,,,E,Match a claim to a verifiable mark.
+s06-Q11c,Everyone benefits.,,,E,Match a claim to a verifiable mark.
+s06-Q12,We stayed busy.,,,G,Match one signed correction to the field rule.
+s06-Q12b,We stayed busy.,,,G,Match one signed correction to the field rule.
+s06-Q12c,We stayed busy.,,,G,Match one signed correction to the field rule.
+s06-Q13,We voted before hearing the clerk.,,,H,Give each reason a space and use the norm.
+s06-Q13b,We voted before hearing the clerk.,,,H,Give each reason a space and use the norm.
+s06-Q13c,We voted before hearing the clerk.,,,H,Give each reason a space and use the norm.
+s06-Q14,We will catch up.,,,I,Connect dependent tasks with an arrow and find spare time.
+s06-Q14b,We will catch up.,,,I,Connect dependent tasks with an arrow and find spare time.
+s06-Q14c,We will catch up.,,,I,Connect dependent tasks with an arrow and find spare time.
+s06-Q15,28%,,,A,Shade the part on a percent bar and trace its whole.
+s06-Q16,2026,,,B,Cover the page footer and find when the observation happened.
+s06-Q17,21 weeks,,,N,Trace the interval on a common scale.
+s06-X11,All sizes fit because six fit.,,,E,Transfer only. Use the marked priority on other slips.

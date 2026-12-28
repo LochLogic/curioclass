@@ -1113,3 +1113,83 @@ from_day,to_day,what,where,minutes,error,note
 76,77,E75 retry 77Ar,On your own,1,,Minute eight. Folded revision minute six. Each strip has 30 seconds to try and 30 to verify.
 76,77,E76 retry 77Cr,On your own,1,,"After the first repair within revision, minute nine before scoring. Folded revision minute seven. Each strip has 30 seconds to try and 30 to verify."
 72,73,second feedback mark,On your own,1,,73G or 73N after the first repair. School minute seven or separate folded slot.
+81,82,s06-X1,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
+82,83,s06-X2,Warm-up,5,,Use the marked move in the shared written fix.
+83,84,s06-X3,Warm-up,5,,Use the marked move in the shared written fix.
+84,85,s06-X4,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
+85,86,s06-X5,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
+86,87,s06-X6,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
+87,88,s06-X7,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
+88,89,s06-X8,Warm-up,5,,Use the marked move in the shared written fix.
+89,90,s06-X9,On your own,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
+90,94,s06-X10,Groups,5,,Five-minute repair within the named part. Use parallel strips for concurrent needs.
+91,94,s06-Q1,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q1b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q1c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q2,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q2b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q2c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q3,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q3b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q3c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q4,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q4b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q4c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q5,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q5b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q5c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q6,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q6b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q6c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q7,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q7b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q7c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q8,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q8b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q8c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q9,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q9b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q9c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q10,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q10b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q10c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q11,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q11b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q11c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q12,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q12b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q12c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q13,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q13b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q13c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q14,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+92,94,s06-Q14b,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+93,94,s06-Q14c,Groups,,,One shared repair by priority after all panels. Hold item 12 until the fifth note is revised.
+91,94,s06-Q15,Groups,,,One shared repair by priority after all panels. Mark at desks first.
+91,94,s06-Q16,Groups,,,One shared repair by priority after all panels. Mark at desks first.
+91,94,s06-Q17,Groups,,,One shared repair by priority after all panels. Mark at desks first.
+81,82,project brief,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+81,82,private plan line,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+81,82,weekly status notes,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+81,82,milestone plan,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+81,82,norms and disagreement record,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+82,83,decision sheet,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+83,84,trial log,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+84,87,source log,On your own,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+85,86,effects map,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+87,90,log annotation,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+87,90,learning reflections,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+88,90,evidence line,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+88,90,habits reflection,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+89,90,employer examples,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+89,90,portfolio choices,Warm-up,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+91,92,final status strip,Rotation,,,Written cue and revision in shared block. Keep originals. Score only after revision.
+84,85,project and plan cue,Warm-up,,,Return privately with written feedback.
+86,87,handoff and plan,Warm-up,,,Return privately with written feedback.
+87,88,brief and plan change,Warm-up,,,Return privately with written feedback.
+88,89,decision and plan,Warm-up,,,Return privately with written feedback.
+89,90,partner rehearsal note,Warm-up,,,Return privately with written feedback.
+86,90,weekly status notes,On your own,,,Two minutes each in the shared six-minute attachment revision.
+86,90,milestone plan,On your own,,,Two minutes each in the shared six-minute attachment revision.
+86,90,norms and disagreement record,On your own,,,Two minutes each in the shared six-minute attachment revision.
+94,95,s06-X11,setup,,,Return the checked slip privately inside the closed unscored panel record. Keep it closed through the course check.

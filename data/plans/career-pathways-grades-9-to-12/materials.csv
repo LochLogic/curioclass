@@ -162,7 +162,7 @@ school progress record,60,60 66 67,teacher file,room,progress.md. Teacher record
 operator record,55,55 56 57 66 67,teacher file,room,"observation.md. One teacher checklist per ten operators, verify corrections individually.",no
 unit folder,55,55 56 57 58 59 60 61 62 63 64 65 66 67,private folder,student,"Numbered folder, pencil, scrap boards, paper flags and clips. Include target and feedback, job cards, cluster map, training table, skills log, shortlist, private cluster choice notes and weighted decision record, prior work, change log, wage sheet and fallback.",no
 annotated study card,56,56 57 58 59 60 61 62 63 64 65 66 67,private folder,student,study.md. Return written comments on day 57.,no
-section references,55,55,teacher file,room,"opener.md. Read before day 55. Teacher only.",no
+section references,55,55,teacher file,room,opener.md. Read before day 55. Teacher only.,no
 route references,55,55 56 57 58 59 60 61 62 63 64 65 66,private folder,student,"regional.md, programs.md, survey.md. Attach dated sources to matching plan rows. Include earlier field cards and course guide.",no
 public models,55,55 56 57 58 59 60 61 62 63 64 65,teacher file,room,"models.md, profile.md, practice.md and pictures.md. Show one fragment at a time. Cover before independent work.",no
 repair strips,56,56 57 58 59 60 61 62 63 64 65 66 67,teacher file,room,repair-a.md through repair-m.md. Row 1 for the first daily repair. E2 on 61 and M2 on 62. Use L1 before day 58 chart edits. Save C2 and C3 for day 67 after C1 on day 59. Use the remaining rows on day 67. Hold key-repairs.md separately.,no
@@ -215,3 +215,38 @@ independent work decision,70,70,private folder,student,decision.md. Issue during
 interview trail,75,75,private folder,student,trail.md. Separate individual trail for the first folded hearing group and parallel writers.,no
 field table,70,70,private folder,student,"fields.md. Keep both headings, checking line and independent record on the combined forms extract.",no
 teacher questions,75,75,teacher file,room,"Combined calendar only. hearing.md. Separate folds for private exchange. One master plus a numbered, separately folded two-prompt set per parallel or extended writer, including six extra sets on shortened 76. Folded hearings on 75 and 77.",no
+project brief,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,brief.md. Retain both versions.,yes
+private plan line,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,plan.md. Retain both versions.,yes
+weekly status notes,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,weeks.md. Retain both versions.,yes 92 93
+milestone plan,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,dates.md. Retain both versions.,yes
+norms and disagreement record,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,team.md. Retain both versions.,yes
+decision sheet,82,82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,choice.md. Retain both versions.,yes
+trial log,83,83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,trial.md. Retain both versions.,yes
+source log,84,84 85 86 87 88 89 90 91 92 93 94,private folder,student,log.md. Retain both versions.,yes
+effects map,85,85 86 87 88 89 90 91 92 93 94,private folder,student,effects.md. Retain both versions.,yes
+log annotation,87,87 88 89 90 91 92 93 94,private folder,student,learn.md. Retain both versions.,yes
+learning reflections,87,87 88 89 90 91 92 93 94,private folder,student,learn.md. Retain both versions.,yes
+evidence line,88,88 89 90 91 92 93 94,private folder,student,evidence.md. Retain both versions.,yes
+habits reflection,88,88 89 90 91 92 93 94,private folder,student,evidence.md. Retain both versions.,yes
+employer examples,89,89 90 91 92 93 94,private folder,student,employer.md. Retain both versions.,yes
+portfolio choices,89,89 90 91 92 93 94,private folder,student,public.md. Retain both versions.,yes
+final status strip,91,91 92 93 94,private folder,student,fifth.md. Retain both versions.,yes 92 93
+folder covers,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,public private,no
+job extracts,81,81 82 83 84 85 86 87 88 89 90,private folder,student,jobs and chosen unit 4 sheet with duplicate,no
+project inputs,81,81 82 83 84 85 86 87 88 89 90,private folder,student,"field.md including reserve log, reserve.md, roles.md and unit 4 cluster map.",no
+repair strips,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,repair and separate checks,no
+paper and pencils,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,private folder,student,"Include marked workspace, folders, numbered envelopes, loose leaves and half slips",no
+school stock,83,83,private folder,student,Precut bands and equal card sets,no
+cart sheet,83,83,private folder,student,cart,no
+independent symbol guide,87,87,private folder,student,guide,no
+route sheet,88,88,private folder,student,routes,no
+revised resume excerpt,89,89 90 91 92 93 94,private folder,student,Public copy from day 80,no
+panel card,89,89 90,private folder,student,rehearse,no
+data sheet,91,91,private folder,student,data,no
+gallery slip,94,94,private folder,student,gallery sets by priority,no
+paper tabs,81,81 82 83 84,teacher file,pair,"tabs 1 to 3, four leaves per set. 15 copies each.",no
+staffing packet,84,84,teacher file,pair,flyer with three loose slips,no
+model records,81,81 82 83 84 85 86 87 88 89 90 94,teacher file,room,models.md and fragments.md. Cover before independent work. Supply individual public forms for marking.,no
+panel questions,91,91 92 93,teacher file,room,"questions, separate sealed changes and follow-up",no
+project repair checks,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,teacher file,room,"checks, data key and gallery keys. Copy for each respondent only after closure.",no
+score sheets,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94,teacher file,room,"record, one per student",no
