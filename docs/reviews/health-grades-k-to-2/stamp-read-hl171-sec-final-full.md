@@ -1,0 +1,6 @@
+STATUS: PASS
+RIPPLE: none
+
+Final read of section 17.1 and days 81 and 82: passed after two safety fixes, keys read.
+
+<!-- read-hashes {"section:health-grades-k-to-2:17.1": {"courses/health-grades-k-to-2/u17-1/books.md": "5f2c370c55b91a95", "courses/health-grades-k-to-2/u17-1/doors.md": "a6e07c65f11dbd4b", "courses/health-grades-k-to-2/u17-1/drawer.md": "b7e6a7c17439d141", "courses/health-grades-k-to-2/u17-1/family.md": "9b7a394494bfee31", "courses/health-grades-k-to-2/u17-1/growth.md": "359e93e4fe737b65", "courses/health-grades-k-to-2/u17-1/home.md": "a91cd147ae03ab39", "courses/health-grades-k-to-2/u17-1/kite.md": "a7f81ee8d5220eee", "courses/health-grades-k-to-2/u17-1/lines.md": "1e3c4fc8b777174e", "courses/health-grades-k-to-2/u17-1/opener.md": "fb01c755ccfcb379", "courses/health-grades-k-to-2/u17-1/play.md": "fe39c33c7cb95ba6", "courses/health-grades-k-to-2/u17-1/pool.md": "cc5cd8d5e7f74c5e", "courses/health-grades-k-to-2/u17-1/record.md": "b39f5c635e41ff18", "courses/health-grades-k-to-2/u17-1/retry.md": "259552c422b034f7", "courses/health-grades-k-to-2/u17-1/route.md": "a9852accf09e402c", "courses/health-grades-k-to-2/u17-1/spaces.md": "2c04ed1b4ca4d1c1", "courses/health-grades-k-to-2/u17-1/table.md": "bfd88e89adecfa93", "docs/courses/health-grades-k-to-2/u17-1.md": "14657c58ecd61481"}} -->

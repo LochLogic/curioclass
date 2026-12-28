@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Day 90's exit holds two long divisions, so it now has eight minutes and On your own seventeen. s05-P90-6 becomes the early finisher task, self-checked by multiplying back. The class, home and short paths, days.csv, the section plan and the unit plan agree. The day still adds to 50 minutes, 45 without Partners and 40 at home. No question or key changed. The reader also made the change.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"unit:math-grade-6:5": {"docs/courses/math-grade-6/s05.md": "39b399b3f61c73a9"}} -->

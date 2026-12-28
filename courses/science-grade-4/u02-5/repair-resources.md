@@ -38,4 +38,4 @@ Place the prior source's formation time beside extraction.
 
 Claim to reconsider: Burning releases no pollutants.
 
-Reread the prior burning source; mark its pollutant and effect.
+Reread day 32's Source B. Mark its pollutant and effect.

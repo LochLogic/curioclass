@@ -198,7 +198,7 @@ Shape: Plan one more controlled trial after conflicting records.
 
 Answer: Pour once at the center and once at the edge. Keep water, sand and slope equal, and keep both results.
 
-Look-fors: Tests both positions. | Keeps other conditions equal. | Keeps both results.
+Look-fors: Tests both positions. | Keeps other conditions equal. The child need not say both results are kept.
 
 Meets: Pour once at the center and once at the edge. Keep water, sand and slope equal, and keep both results. | Does not meet: Run only edge pouring because it won trial 1. (error C).
 
