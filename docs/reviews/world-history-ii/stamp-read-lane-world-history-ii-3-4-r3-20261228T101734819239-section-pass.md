@@ -1,0 +1,34 @@
+STATUS: PASS
+Line: section world-history-ii 3.4
+
+I read `u03-4.md` in full, all five non-day pieces, the unit plan, the applicable course rules and the supporting data. The section carries the gallery inquiry, both literary readings, the distinct artistic influences and the two fresh exits. Its repair schedule and later assessment handoffs are workable. The source references and historical framing need tightening, but I found no FIRM fault in the section.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u03-4.md:134` | SOFT | content | Two linked examples differ from the gallery. The [lacquer account](https://www.metmuseum.org/art/collection/search/4281?gallerynos=713) discusses imitation in England. The [cotton record](https://www.metmuseum.org/art/collection/search/231243) describes curtains. The lesson actually uses Japanese cabinets for Portugal and Indian cotton wall hangings. Both claims have independent support. | Replace the first two links with the [V&A lacquer history](https://www.vam.ac.uk/articles/east-asian-lacquer-influence) and the [Royal Ontario Museum chintz account](https://www.rom.on.ca/news-releases/rom-explores-indias-most-influential-textile-cloth-changed-world-indias-painted-and). Retain the gallery examples. |
+| `sources-35.md:12-27`, `u03-4.md:106-107` | SOFT | ladder | The excerpts identify authors, works and dates, but the selected stanza never names Britain or empire. Students have little context for bringing this particular poem into the argument on day 37. The selection and emphasis exercise itself remains possible. | Add a neutral introduction before reading. Explain that Kipling published the poem near the close of Queen Victoria's 1897 Jubilee celebrations. Identify Tagore as writing while India was under British rule. Keep interpretations and the exit's heroic framing withheld. The [Kipling Society's account](https://www.kiplingsociety.co.uk/readers-guide/rg_recess1.htm) establishes the occasion. |
+| `sources-34.md:32`, `sources-35.md:35`, `e35.md:14` | SOFT | other | The gallery's general credit does not identify its source accounts. The literary pieces give one collective public-domain statement instead of a rights line under each source, as `LESSON-DAY.md:441-445` specifies. The source ledger does carry the records. | Give the gallery a compact, identifiable credit for each group of descriptions. Put the public-domain designation with each literary selection. Recount the printed words and shorten general directions where necessary. |
+
+Counts: 0 FIRM, 3 SOFT.
+
+Data fixes for the lead: In `sources.csv`, add the Royal Ontario Museum account as supporting evidence for `s03-R41`. Record the Kipling Society's Jubilee account as day 35 background if the contextual introduction is adopted. No changes to goals, assessment items, error letters or handback minutes.
+
+For the layer above: none.
+
+For the layers below: Day 34 could give a more explicit instruction for the gallery question and clarify reading on the correction path. Day 35 could make the distinction between Tagore's words and the supplied summary clearer. See the days report.
+
+Checked / not checked:
+
+- Read the prescribed kit lessons, engine rules, lesson-day rules, section-plan rules, course defaults, applicable frame and scope lines, the complete unit plan and the relevant CSV rows. Checked the section's item ownership against unit plan lines 62-70 and 106-112.
+- Both `dayshape.py report` runs finished with no finding for section 3.4 or days 34-35. Eight findings concerned other section plans.
+- The standard lesson check stopped because the sandbox had no writable temporary directory. The nonprinting rerun reported zero failures on all seven files here, although the repository-wide command exited 1. `frame.py check world-history-ii` reported zero failures.
+- Verified the [export ewer and model distinction](https://www.metmuseum.org/essays/east-and-west-chinese-export-porcelain), [tureens](https://www.unm.edu/~toh/china/export-pottery.html), [lacquer furniture](https://www.vam.ac.uk/articles/east-asian-lacquer-influence), [Indian chintz](https://www.rom.on.ca/news-releases/rom-explores-indias-most-influential-textile-cloth-changed-world-indias-painted-and) and [canned chili history](https://www.nps.gov/articles/latinothemefood.htm).
+- Verified [archaeological distribution and exchange](https://asccc-oeri.org/wp-content/uploads/2020/06/OERI-Archaeology_Final_4_29.pdf#page=113), [Oyo-Ile survey findings](https://www.africamuseum.be/sites/default/files/media/docs/research/publications/rmca/online/documents-social-sciences-humanities/FMAA/en/LR/chapters/Eng_FMA_Chap2_LR.pdf#page=18) and the [Asante weights catalog](https://collection.sciencemuseumgroup.org.uk/objects/co57972).
+- Verified [Cassatt's collecting](https://www.polamuseum.or.jp/en/exhibition/20230715c02/), [Japanese influence on composition](https://teachersinstitute.yale.edu/curriculum/units/1982/4/82.04.03.x.html), [Matisse's study of African sculpture](https://wheatoncollege.edu/news/matisses-sculpture/) and the [Trocadéro and cubist influence account](https://www.metmuseum.org/essays/african-influences-in-modern-art).
+- Verified the selections against [Kipling](https://en.wikisource.org/wiki/The_Five_Nations/Recessional), [Tagore](https://www.tagoreweb.in/Essays/nationalism-216/nationalism-in-india-2626) and [Conrad, printed page 7](https://assets.cambridge.org/97811084/28897/excerpt/9781108428897_excerpt.pdf). The teaching and exit passages remain distinct.
+- The registered [maize article](https://comptes-rendus.academie-sciences.fr/biologies/articles/en/10.1016/j.crvi.2010.12.015/), [chintz article](https://www.vam.ac.uk/blog/fabric-of-india/guest-post-indian-chintz-a-legacy-of-luxury) and [poem page](https://www.poetryfoundation.org/poems/46780/recessional) were inaccessible through the web tool. Alternate evidence supports the claims. The [alternate maize study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8780548/) was available through indexed text only. Browser check remains appropriate for the inaccessible links.
+- No physical print test, classroom trial, separate sensitivity read or blind key read. Anticipated errors are marked from memory in the plan. Timing judgments are estimates. No historical finding rests solely on memory.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:world-history-ii:3.4": {"courses/world-history-ii/u03-4/e34.md": "b534e4dd4ae7e932", "courses/world-history-ii/u03-4/e35.md": "5979f3b88d903451", "courses/world-history-ii/u03-4/opener.md": "d0b851b766742dd7", "courses/world-history-ii/u03-4/sources-34.md": "6707a3629ede04e1", "courses/world-history-ii/u03-4/sources-35.md": "64b02653f063652f", "docs/courses/world-history-ii/u03-4.md": "7e7f7744a9681a2d"}} -->
