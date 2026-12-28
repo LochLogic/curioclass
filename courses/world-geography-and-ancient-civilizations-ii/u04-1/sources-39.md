@@ -27,4 +27,6 @@ Tomb construction • Who controlled time? ______
 
 Reading • Who could restrict access? ______
 
+Decision ______ Person affected ______ Consequence ______
+
 Compare the earlier account. Which detail reveals a court priority? ______

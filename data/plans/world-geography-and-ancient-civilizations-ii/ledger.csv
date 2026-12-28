@@ -659,7 +659,7 @@ world-geography-and-ancient-civilizations-ii,u04-1,40,term,gunpowder: material l
 world-geography-and-ancient-civilizations-ii,u04-1,38,term,"Qin unification, First Emperor and end of the dynasty","Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 38.",written,no
 world-geography-and-ancient-civilizations-ii,u04-1,39,term,terracotta army in the tomb complex,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 39.",written,no
 world-geography-and-ancient-civilizations-ii,u04-1,41,term,Cai Lun and improvements to paper making,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 41.",written,no
-world-geography-and-ancient-civilizations-ii,u04-1,,term,Tang evidence for gunpowder,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.",planned,no
+world-geography-and-ancient-civilizations-ii,u04-1,41,term,Tang evidence for gunpowder,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Ninth-century evidence, dates and later uses only (4Z12).",written,no
 world-geography-and-ancient-civilizations-ii,u04-1,38,model,single district instruction and cause chain,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 38.",written,
 world-geography-and-ancient-civilizations-ii,u04-1,38,model,separate ruler and dynasty bands,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 38.",written,
 world-geography-and-ancient-civilizations-ii,u04-1,40,model,character components keyed to sound and meaning,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 40.",written,
@@ -670,14 +670,14 @@ world-geography-and-ancient-civilizations-ii,u04-1,41,routine,compare two dated 
 world-geography-and-ancient-civilizations-ii,u04-1,,text,Oval Liang Measure museum paraphrase pending browser check,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.",planned,
 world-geography-and-ancient-civilizations-ii,u04-1,38,text,Qin history on common measures and compulsory projects as fallback,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 38.",written,
 world-geography-and-ancient-civilizations-ii,u04-1,39,text,Li Si book-burning proposal as transmitted by Sima Qian,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 39.",written,
-world-geography-and-ancient-civilizations-ii,u04-1,,text,Visible Language on two river characters,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.",planned,
-world-geography-and-ancient-civilizations-ii,u04-1,,text,Han paper and Tang gunpowder process panel,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.",planned,
-world-geography-and-ancient-civilizations-ii,u04-1,38,case,cart count order and district chain,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 38.",written,
+world-geography-and-ancient-civilizations-ii,u04-1,,text,Visible Language on two river characters,Superseded by the day 40 Dictionary of Character Variants entries 4Z35 and 4Z36. Use 4Z53 for independent inference.,planned,
+world-geography-and-ancient-civilizations-ii,u04-1,,text,Han paper and Tang gunpowder process panel,Replaced by the undated material panel on day 40 (4Z39 for paper) and the dated comparisons on day 41 (4Z49 and 4Z12).,planned,
+world-geography-and-ancient-civilizations-ii,u04-1,38,case,cart count order and district chain,"The maker is unknown. In a separate hypothetical, map a court appointment and trace the order to the district gatekeeper.",written,
 world-geography-and-ancient-civilizations-ii,u04-1,39,case,common scoops in two grain stores,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 39.",written,
 world-geography-and-ancient-civilizations-ii,u04-1,39,case,"Qin measures, tomb labor and book restrictions","Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 39.",written,
 world-geography-and-ancient-civilizations-ii,u04-1,40,case,"river readings jiāng and hé with ship, sun and fish","Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 40.",written,
 world-geography-and-ancient-civilizations-ii,u04-1,41,case,workshop sketch and evidence of improvement,"Unit 4, section 4.1. Use the plan's source limits. Label hypothetical cases.; Use with the evidence on day 41.",written,
-world-geography-and-ancient-civilizations-ii,u04-1,38,case,E38 district appointment branches,Use only for the named evidence.; Use with the evidence on day 38.,written,
+world-geography-and-ancient-civilizations-ii,u04-1,38,case,E38 district appointment branches,"Reserve both branches for E38. The emperor selects the governors of districts A and B (4Z52, pp. 2-3).",written,
 world-geography-and-ancient-civilizations-ii,u04-1,39,case,"E39 measure, road service and restricted reading entries",Use only for the named evidence.; Use with the evidence on day 39.,written,
 world-geography-and-ancient-civilizations-ii,u04-1,40,case,E40 learner claiming universal picture reading,Use only for the named evidence.; Use with the evidence on day 40.,written,
 world-geography-and-ancient-civilizations-ii,u04-1,41,case,E41 mixed bank of four technology records around Qin,Use only for the named evidence.; Use with the evidence on day 41.,written,
@@ -2148,3 +2148,4 @@ world-geography-and-ancient-civilizations-ii,u04-3,47,model,Guide labor supply t
 world-geography-and-ancient-civilizations-ii,u04-3,47,case,Silk demand after a festival ends,Invented modeling example.,written,
 world-geography-and-ancient-civilizations-ii,u04-3,48,case,One-year repayment of 104 and a separate exchange quote of two local coins,Invented practice only.,written,
 world-geography-and-ancient-civilizations-ii,u04-3,48,routine,Fold one market plot away before reconstructing the other,Keep the paired supply comparison for the exit.,written,
+world-geography-and-ancient-civilizations-ii,u04-1,40,case,Unfamiliar 湖 with 氵 and 胡,"4Z53, A02262. Reveal hú, lake, only after the inference.",written,

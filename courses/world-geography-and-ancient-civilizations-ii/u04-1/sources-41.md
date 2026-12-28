@@ -11,7 +11,7 @@ Cover the second pair. Point to the earlier record and show why. Swap covers.
 
 **Pair I** • Shang bronze vessel, before 1000 BCE | Early Han paper fragment, second century BCE
 
-**Pair II** • Gunpowder reference, ninth century CE | Silk garment material, before Qin
+**Pair II** • Gunpowder reference, Tang dynasty, ninth century CE | Silk garment material, before Qin
 
 **Fold behind** • In 105 CE Cai Lun reported on papermaking. He promoted materials including bark and hemp.
 

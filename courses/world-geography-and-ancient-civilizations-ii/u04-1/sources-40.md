@@ -11,20 +11,18 @@ credit: Curio Class
 
 江 jiāng • river • 氵 suggests water. 工 gives a historical pronunciation clue.
 
-河 hé • river • Find 氵 and 可. One suggests water. The other once suggested sound. Underline the shared part. Circle what differs.
+河 hé • river • Mark the two parts.
 
 *Dictionary of Character Variants, A02133 and A02162. Paraphrase.*
 
-Sound clues can change in usefulness as pronunciations change. Try reading with the pronunciation guide covered.
-
-Guide needed because ______
+Guide choice ______ What each guide leaves open ______ Limits of the parts ______
 
 Mark letters that work together in ship. Try fish alone. Sound groups ______
 
-Earlier Shang writing ______ Change under Qin ______
+Earlier writing ______ Change under Qin ______
 
 **Material panel • cover until directed**
 
 Liquid metal poured into a mold • Thread unwound from cocoons and woven • Plant fibers formed into sheets • A mixture later used in fireworks
 
-*Art and Archaeology of Ancient China, Early Papermaking and Gunpowder and Firearms in Ancient China. Paraphrases.*
+*Art and Archaeology of Ancient China, The History of the Book in China, p. 3, and Gunpowder and Firearms in Ancient China. Paraphrases.*

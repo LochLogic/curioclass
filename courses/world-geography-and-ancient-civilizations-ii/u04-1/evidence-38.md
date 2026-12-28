@@ -11,9 +11,10 @@ teacher_note: Reserve for the half slip. Print the item once beside this evidenc
 Qin • after conquest
 
 ```
-        Emperor
-        ↙     ↘
-District A    District B
+            Emperor
+           ↙       ↘
+  Governor of     Governor of
+  District A      District B
 ```
 
-Each arrow means “chooses the official.” Modern diagram after Eno, The Qin Dynasty.
+Each arrow means “chooses the governor.” Modern diagram after Jianxun Wang, pp. 2 to 3 (4Z52).

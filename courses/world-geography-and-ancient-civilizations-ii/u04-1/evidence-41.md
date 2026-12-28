@@ -12,4 +12,4 @@ Early cocoon textile • Han writing sheet • Shang cast container • Ninth-ce
 
 Earlier __________ and __________ • Qin • Later __________ → Latest __________
 
-Modern clues after Art and Archaeology of Ancient China, Why Did They Invent Paper? and Gunpowder and Firearms in Ancient China.
+Modern clues adapted from sources 4Z9, 4Z49 and 4Z12.

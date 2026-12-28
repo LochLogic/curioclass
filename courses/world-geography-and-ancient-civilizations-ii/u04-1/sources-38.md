@@ -24,6 +24,10 @@ Maker ______ Date ______ Audience ______ Purpose ______ What remains unknown ___
 
 Earlier rule ______ What continued ______ What changed ______
 
-**District sketch** Capital •                       • District
+**District sketch for the imagined case**
+
+Capital • __________________________ • District
+
+______ appoints ______. Dot the sender and draw the instruction arrow above.
 
 Instruction ______ Enforcement ______ Effect ______ Evidence still needed ______

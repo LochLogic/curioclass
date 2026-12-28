@@ -108,10 +108,10 @@ sources-47.md,47,47,folder,student,Who supplies time?. ,no
 sources-48.md,48,48,folder,student,What does one unit cost?. ,no
 sources-49.md,49,49,folder,student,Who gained and who paid?. ,no
 evidence-51.md,51,51,folder,student,One revision. Fold the transfer area inside. Place the generated E51 prompt there once.,no
-evidence-38.md,38,38,folder,student,District offices. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.,no
-evidence-39.md,39,39,folder,student,Three entries. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.,no
-evidence-40.md,40,40,folder,student,Reader note. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.,no
-evidence-41.md,41,41,folder,student,Time strip. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.,no
+evidence-38.md,38,38 39,folder,student,District offices. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution. Return the marked slip intact in its owner’s private folder on day 39.,no
+evidence-39.md,39,39 40,folder,student,Three entries. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution. Return the marked slip intact in its owner’s private folder on day 40.,no
+evidence-40.md,40,40 41,folder,student,Reader note. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution. Return the marked slip intact in its owner’s private folder on day 41.,no
+evidence-41.md,41,41,folder,student,"Time strip print master for the half slip. Fold before distribution. The marked copy returns on day 42 under unit 4 slips, made day 41.",no
 evidence-42.md,42,42,folder,student,Route inset. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.,no
 evidence-43.md,43,43,folder,student,Fork. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.,no
 evidence-44.md,44,44,folder,student,Six reports. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.,no
@@ -129,3 +129,4 @@ question board,38,38 39 40 41 42 43 44 45 46 47 48 49,wall,room,Cover before the
 unit 4 slips,38,38 39 40 41 42 43 44 45 46 47 48 49,folder,student,One half slip each teaching day. Return privately next class.,no
 response boards,41,41 45 47 48,desk,student,Sleeve over card and erasable marker or hold up paper.,no
 feedback,50,50 51,folder,student,File returned slip. Return both marked sheets with a private component record on day 51.,no
+unit 4 slips,41,41 42,folder,student,The numbered Time strip (evidence-41.md) on the back of s04-X41. Return that same marked slip intact in the private folder on day 42. No extra copy.,no
