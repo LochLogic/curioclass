@@ -17,7 +17,7 @@ China ______ Central Asia ______ Parthia ______ Rome
 
 **Route history** Traders could pass silk on through Central Asia and Parthia toward Rome. Han expansion strengthened older contacts.
 
-*Trade Routes and Rome’s Eastern Trade. Paraphrase.*
+*Trade Routes, Horses and Camels and Rome’s Eastern Trade. Paraphrase.*
 
 Cover the mission. Mark changes of carrier on this made-up relay.
 
