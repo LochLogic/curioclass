@@ -7,7 +7,7 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 ---
 # What counts as a gain?
 
-Jerusalem, north up. Compare control at the same site. Lines locate nearby places. Campaign chronology and World History, chapter 13.
+Jerusalem, north up. Compare rulers. Campaign chronology and World History, chapter 13.
 
 ```
 After 1099             After 1187
@@ -16,7 +16,7 @@ Sea | Acre             Sea | Acre
         Crusader rule          Saladin’s rule
 ```
 
-Violent expulsions accompanied conquest in the region. A later treaty permitted pilgrim visits. Distinguish forced movement from permission to travel. What effect might either have on exchange? Name evidence that could test your idea.
+Crusaders forced Muslim and Jewish residents from some holy sites and strategic places. A later treaty permitted pilgrim visits. Distinguish forced movement from permission to travel. What effect might either have on exchange? Name evidence that could test your idea.
 
 Plan in phrases.
 

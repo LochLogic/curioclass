@@ -13,11 +13,11 @@ Solomon bar Samson | Writing around 1140, this Jewish chronicler recalls people 
 
 Usama ibn Munqidh | This Muslim warrior and courtier recalls a Frankish acquaintance offering to educate his son abroad. Usama disliked the idea. He distinguishes longtime neighbors from newcomers.
 
-Niketas Choniates | This Byzantine historian describes nobles reduced to wandering and families separated during the sack. He recalls wealthy people falling into poverty. Summary from D. C. Munro’s translation.
+Niketas Choniates | This Byzantine historian describes captives, separated families and wandering nobles during the sack of Constantinople. He recalls wealthy people falling into poverty. Summary from D. C. Munro’s translation.
 
 Further voices | Bhatia compares accounts of Damascus. Ibn al-Qalanisi stresses fighting. Ibn al-Athir gives diplomacy more room. Mourad argues for consulting varied Arabic records. A modern Muslim community account celebrates Saladin’s recovery of Jerusalem as liberation. Keep it separate from medieval testimony.
 
-Together, use redirected fighting or wandering nobles. Save the other details for your own claims.
+Together, explain redirected fighting or wandering nobles. Use the trace and Choniates to test two possible causes. Did the 1168 alliance lead to the 1204 attack? Did the attack separate families? Explain what the evidence supports and what would need another source.
 
 Fulcher __________
 
