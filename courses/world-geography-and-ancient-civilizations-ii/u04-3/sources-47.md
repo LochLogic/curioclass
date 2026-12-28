@@ -9,7 +9,7 @@ credit: Curio Class
 
 **Invented markets** Keep other conditions fixed. Clear earlier plots.
 
-**Together** On the back sketch the pear market, then guide work. Start each with rising supply and falling demand. Fewer trips need guides. Show the two guide arrows separately.
+**Together** On the back, start each market with rising supply and falling demand. For pears, show price and weekly sales arrows together. After the check, sketch guide work. Fewer trips need guides. Show pay and hiring arrows separately.
 
 **Alone** Buyers lose interest in silk. Use lengths per week and coins per length. Draw both crossings.
 
