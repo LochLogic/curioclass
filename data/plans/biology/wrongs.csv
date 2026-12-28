@@ -349,6 +349,7 @@ s04-P55-1,All the energy has already become heat.,,,B,Use only for this reasonin
 s04-P55-2,Use kJ to count carbon atoms.,,,x,Check the evidence for this step individually.
 s04-P55-3,Heat returns as sunlight.,,,G,Use only for this reasoning.
 s04-P55-4,The entire detritus entry is already heat.,,,B,Use only for this reasoning.
+s04-P55-5,Heat carries the missing carbon away.,,,C,Use only for this reasoning.
 s04-P57-1,Light supplies the carbon atoms.,,,x,Check the evidence for this step individually.
 s04-P57-2,Use the receiving amount as the whole.,,,A,Use only for this reasoning.
 s04-P57-3,Heat makes the new food.,,,G,Use only for this reasoning.
@@ -388,3 +389,124 @@ s05-E3,The old total proves full recovery,,,E,Use only for this reasoning.
 s05-E4,Food differences cannot matter because helpers did better,,,F,Use only for this reasoning.
 s05-E4,Birds decide to evolve,,,G,Use only for this reasoning.
 s05-E4,The species is safe forever,,,H,Use only for this reasoning.
+s05-P58-1,Heat from the grazer supplies the leaf again.,,,x,Check the marked step against the original record.
+s05-P58-2,A missing estimate means no animals.,,,x,Check the marked step against the original record.
+s05-P58-3,The decline proves that all eaters died from hunger.,,,F,Consider a second cause.
+s05-P58-4,The survey measured exactly why moose survived.,,,F,Consider a second cause.
+s05-P58-5,Two curves prove that predators alone caused the crash.,,,F,Consider a second cause.
+s05-P59-1,The first animal must have attracted the second.,,,F,Consider a second cause.
+s05-P59-2,The three points prove food was the only cause.,,,F,Consider a second cause.
+s05-P59-3,A regional total describes each pond equally well.,,,D,Trace where the observations were made.
+s05-P59-4,One edge describes competition across both belts.,,,D,Trace where the observations were made.
+s05-P59-5,The larger total means greater support per patch.,,,B,Compare equal areas.
+s05-P60-1,The first area supports more per patch because 360 exceeds 210.,,,B,Compare equal areas.
+s05-P60-2,The loss is 4% of 165.,,,x,Check the marked step against the original record.
+s05-P60-3,The population cannot pass 425.,,,A,Check which rate the starting count selects.
+s05-P60-4,All three starts must end below the switch.,,,A,Check which rate the starting count selects.
+s05-P60-5,The year must end at the switch.,,,A,Check which rate the starting count selects.
+s05-P61-1,The end must equal 425.,,,A,Check which rate the starting count selects.
+s05-P61-2,The second gain is larger because 42 is larger.,,,x,Check the marked step against the original record.
+s05-P61-3,A smaller birth rate must cause a decline.,,,x,Check the marked step against the original record.
+s05-P61-4,A close fit proves that only births changed.,,,F,Consider a second cause.
+s05-P61-5,The second year stops at 425.,,,A,Check which rate the starting count selects.
+s05-P62-1,The two increases prove food caused both.,,,F,Consider a second cause.
+s05-P62-2,The 73 shoots are this season’s production.,,,x,Check the marked step against the original record.
+s05-P62-3,The second count instantly becomes 550.,,,A,Check which rate the starting count selects.
+s05-P62-4,Both paths must follow the same rule branch at 594.,,,A,Check which rate the starting count selects.
+s05-P62-5,The single patch establishes recovery everywhere.,,,D,Trace where the observations were made.
+s05-P63-1,The rate cannot change because support is fixed.,,,A,Check which rate the starting count selects.
+s05-P63-2,The station represents every stream.,,,D,Trace where the observations were made.
+s05-P63-3,The change proves drying alone caused the loss.,,,F,Consider a second cause.
+s05-P63-4,There are 6 species.,,,C,Count distinct kinds separately.
+s05-P63-5,Use the garden sum as the mean.,,,x,Check the marked step against the original record.
+s05-P63-6,Use the stem gains as species gains.,,,C,Count distinct kinds separately.
+s05-P64-1,Six dots mean six species.,,,C,Count distinct kinds separately.
+s05-P64-2,Use 33 as the whole.,,,x,Check the marked step against the original record.
+s05-P64-3,Divide both gains by the same starting value.,,,x,Check the marked step against the original record.
+s05-P64-4,Use 16 and 15 as the starting means.,,,x,Check the marked step against the original record.
+s05-P64-5,Adding both plot counts gives 5 different species.,,,C,Count distinct kinds separately.
+s05-P64-6,Every watershed plot improved just like the garden.,,,D,Trace where the observations were made.
+s05-P65-1,Roadside cover describes every slope.,,,D,Trace where the observations were made.
+s05-P65-2,The root proves that the whole plant lost carbon.,,,D,Trace where the observations were made.
+s05-P65-3,The path sample already settles every bank.,,,D,Trace where the observations were made.
+s05-P65-4,The wider route makes the first observations false.,,,D,Trace where the observations were made.
+s05-P65-5,Five plants mean five kinds.,,,C,Count distinct kinds separately.
+s05-P65-6,The path results apply to the lower bank too.,,,D,Trace where the observations were made.
+s05-P65-7,The differences prove erosion was the only cause.,,,F,Consider a second cause.
+s05-P66-1,The first crew covered every week.,,,D,Match each mark to a visit.
+s05-P66-2,The suburbs had the same rise.,,,D,Trace the air sample to its location.
+s05-P66-3,Groups must have kept the population stable.,,,F,Match the outcome to the count.
+s05-P66-4,The joint decline establishes that grouping determines survival.,,,F,Separate a feeding observation from a later fate.
+s05-P66-5,Grouping controls seed supply.,,,F,Keep the title descriptive.
+s05-P66-6,Two seasons prove that feeding together keeps animals alive.,,,F,Match food and follow actual outcomes.
+s05-P67-1,The shallow group proves that joining helps.,,,F,Pair like depths.
+s05-P67-2,The arrow runs from mouse to seeds.,,,x,Start with the food.
+s05-P67-3,Reaching the old total proves every link returned.,,,E,Follow both food and feeder.
+s05-P67-4,Any plants would restore the former feeding link.,,,E,Check both ends against the last record.
+s05-P67-5,A solid line marks permanent change.,,,x,Mark the last visit.
+s05-P67-6,The arrivals alone caused food to return.,,,F,Separate net change from a resource mechanism.
+s05-P68-1,All four returned because there are four symbols.,,,E,Match letters across rows.
+s05-P68-2,The store holds 83 seeds per week.,,,x,Separate the snapshot from the weekly flow.
+s05-P68-3,Replacement of any kind restores both links.,,,E,Check the eater at each end date.
+s05-P68-4,The coast can never recover.,,,x,Keep future visits open.
+s05-P68-5,Equal cover settles recovery.,,,E,Compare the food and grazer lists.
+s05-P69-1,Equal plant counts restore the arrow.,,,E,Check the eater.
+s05-P69-2,Divide by 102.,,,x,Select the count before growth.
+s05-P69-3,Guarding caused the entire gap.,,,F,Check whether shelter was matched.
+s05-P69-4,All five actions secure the species’ future.,,,H,Keep outcomes specific to the observed animals.
+s05-P69-5,Turning together proves one bird directed the rest.,,,F,Look for timing evidence.
+s05-P69-6,Swimming together caused the whole gap.,,,F,Compare conditions as well as shares.
+s05-P69-7,Workers chose to evolve to preserve the colony.,,,G,Trace transmission through surviving relatives.
+s05-P70-1,More food proves a benefit from grouping.,,,F,Match fruit availability.
+s05-P70-2,One shore represents the whole lake exactly.,,,D,Mark each survey boundary.
+s05-P70-3,A capture count alone measures the number of hunters.,,,x,Identify what is counted.
+s05-P70-4,Group size alone determined success.,,,F,Check for differences between encounters.
+s05-P70-5,They decided to pass on a new trait to save their kind.,,,G,Trace descendants carrying a shared variant.
+s05-P70-6,One season guarantees future survival.,,,H,Look for empty cells.
+s05-P70-7,The capture pattern guarantees that the species will persist.,,,H,Trace the missing outcomes.
+s05-P71-1,Group travel alone explains the distance.,,,F,Match the surface.
+s05-P71-2,The reading covers the entire lake.,,,D,Trace the crew’s reach.
+s05-P71-3,A capture chance gives the exact annual death rate.,,,F,Compare time units.
+s05-P71-4,The second trial starts with 749 prey.,,,x,Restore the original count.
+s05-P71-5,A solid causal arrow shows the study established the rate.,,,F,Distinguish inputs from observations.
+s05-P71-6,The bison study establishes the island death rate.,,,F,Separate a hunt from a population year.
+s05-P72-1,The open group and lone hunters isolate grouping.,,,F,Match access first.
+s05-P72-2,Extra growth fixes the final mass exactly.,,,x,Distinguish growth from the stock.
+s05-P72-3,The counts isolate food as the only cause.,,,F,Allow competing pressures.
+s05-P72-4,The path result describes every habitat.,,,D,Locate the added habitats.
+s05-P72-5,The hunt gives the island loss rate.,,,F,Match the place and interval.
+s05-P72-6,The runs prove the island cause.,,,F,Separate possibilities from observations.
+s05-P72-7,The outside comparisons identify a single island cause.,,,F,Label the source beside each arrow.
+s05-P75-1,The bend describes the entire stream.,,,D,Match the reading to the reach.
+s05-P75-2,The former total alone establishes recovery.,,,E,Trace the claim back to the relevant evidence.
+c2-E76a,Divide each heat amount by new grazer growth to find its share of production.,,,H,Use only when the response shows this error.
+c2-E76a,East releases 82% and West releases 80% as heat.,,,I,Use only when the response shows this error.
+c2-E76b,Carbon out is zero because all remaining carbon became heat.,,,J,Use only when the response shows this error.
+c2-E76c,Photosynthesis moves the mark from sugar into dissolved gas.,,,K,Use only when the response shows this error.
+c2-E76c,Only animals can release carbon dioxide by respiration.,,,L,Use only when the response shows this error.
+c2-E76d,Plant sugar gains no energy from light.,,,M,Use only when the response shows this error.
+c2-E76d,Heat cycles back into the plants as food energy.,,,G,Use only when the response shows this error.
+c2-E77a,The late counts are back in range so the old community has recovered.,,,N,Use only when the response shows this error.
+c2-E77b,All bends now have collectors instead of scrapers.,,,Q,Use only when the response shows this error.
+c2-E77c,"Use survivors as the whole for the survival rate, giving 80/64 and 50/30.",,,H,Use only when the response shows this error.
+c2-E77d,Swimming together must have caused the difference because more survived.,,,O,Use only when the response shows this error.
+c2-E77d,This one study guarantees that the species will persist.,,,P,Use only when the response shows this error.
+c2-P78-1,None leave because the other atoms become heat.,,,J,Use only when the response shows this error.
+c2-P78-2,All 500 kJ outside growth went straight to heat.,,,I,Use only when the response shows this error.
+c2-P78-3,The moss cannot respire.,,,L,Use only when the response shows this error.
+c2-P78-4,The first supports more per plot because 168 exceeds 135.,,,S,Use only when the response shows this error.
+c2-P78-5,There are six species because six individuals were recorded.,,,T,Use only when the response shows this error.
+c2-P78-6,The final count alone proves full recovery.,,,F,Use only when the response shows this error.
+c2-P78-7,Spotting threats in pairs guarantees the species will last.,,,P,Use only when the response shows this error.
+c2-P78-X1,All 320 kJ must be heat.,,,I,Use only when the response shows this error.
+c2-P78-X2,The lamp turns light into the carbon in sugar.,,,C,Use only when the response shows this error.
+c2-P78-X3,The threshold is fixed at 126 forever.,,,R,Use only when the response shows this error.
+c2-P78-X4,The row proves a gain throughout the orchard.,,,Q,Use only when the response shows this error.
+c2-P78-X5,The 41 mites establish full recovery.,,,N,Use only when the response shows this error.
+c2-P78-X6,Fanning alone must explain the extra hatchlings.,,,O,Use only when the response shows this error.
+c2-X78,All 320 kJ must be heat.,,,I,Use only when the response shows this error.
+c2-X78,The lamp turns light into the carbon in sugar.,,,C,Use only when the response shows this error.
+c2-X78,The threshold is fixed at 126 forever.,,,R,Use only when the response shows this error.
+c2-X78,The row proves a gain throughout the orchard.,,,Q,Use only when the response shows this error.
+c2-X78,The 41 mites establish full recovery.,,,N,Use only when the response shows this error.
+c2-X78,Fanning alone must explain the extra hatchlings.,,,O,Use only when the response shows this error.

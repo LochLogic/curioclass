@@ -22,7 +22,7 @@ Mark unobserved weeks. Test depth as a rival. Check which kinds returned. On day
 
 ## Supplies for the section
 
-Display one card set for all trios. Allow a minute each for reader, tracer and skeptic. Keep the coastal follow-up for day 68. Use loose paper for boards. Label and say “invented for practice” on each fictional record. Read directions aloud or offer large print and a verbatim scribe.
+Display one card set for all trios. Allow a minute each for reader, tracer and skeptic. Keep the coastal follow-up covered until work alone on day 68. Use loose paper for boards. Label and say “invented for practice” on each fictional record. Read directions aloud or offer large print and a verbatim scribe.
 
 ## A room with nothing
 

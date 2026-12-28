@@ -19,15 +19,19 @@ Rhineland 1096
 
 1096 | Crusaders massacred Jewish communities in the Rhineland. Solomon remembers resistance at Mainz.
 
-1099 | Crusaders captured Jerusalem and killed inhabitants. In 1187 Saladin’s forces defeated the crusader army and recovered Jerusalem.
+1099 | Crusaders captured Jerusalem and killed inhabitants.
+
+1168 | King Amalric of Jerusalem allied with Byzantium against Egypt.
+
+1187 | Saladin’s forces defeated the crusader army and recovered Jerusalem.
 
 1191 | Richard’s troops killed captives at Acre. Saladin’s forces killed prisoners in response. In 1192 the leaders agreed to a truce allowing Christian pilgrimage.
 
-1204 | Crusaders sacked Christian Constantinople. Byzantine historian Choniates describes families separated by force.
+1204 | Fourth Crusade forces sacked Constantinople, the Byzantine Christian capital. Byzantine historian Choniates describes families separated by force.
 
 1291 | Mamluk forces took Acre, ending a major mainland foothold.
 
-Add one note to each lane on the same time scale.
+Compare Byzantium’s position in 1168 and 1204 in your commentary. Use the same scale for both lanes.
 
 Control __________
 

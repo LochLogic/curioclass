@@ -16,9 +16,11 @@ Curio Class, invented for practice, 2026.
 
 Free lab Tuesday at noon. Required class Tuesday from 11 to 1. Paid lab Thursday at noon.
 
-**60. Course record.** Composition, E. Layout, C. E means enrolled. C means credit earned.
+**60. Course record.** Composition, E. Layout, C. E means enrolled. C means credit earned. School guide requires composition and layout for graduation. Transcript request drafted but unsigned. No application submitted.
 
-Private alternative. First target, finish layout this term. Record above. School guide requires composition and layout for graduation. Transcript request drafted but unsigned. No application submitted.
+Sample school line. The print certificate requires composition credit, so I'll finish the last draft at Thursday's help session.
+
+Private alternative. First target, finish layout this term. Use the record above.
 
 **61. Crew posts.** Stay in East. East print desk entry $19 per hour for 20 hours. West entry $23 per hour for 20 hours on site in West. Print course fee $570.
 

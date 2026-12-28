@@ -24,3 +24,9 @@ ours,Values over time,Trace updates,E3-PRO-VD-06,3.1,18,ours,Original programs a
 ours,Rough tiles,Fix one cause,E3-PRO-TR-08,3.1,19,ours,Original programs and student work.,,
 ours,Independent programs,Check all five skills in new runs,E3-PRO-PD-04; E3-PRO-PD-05; E3-PRO-RD-07; E3-PRO-VD-06; E3-PRO-TR-08,3.1,20,ours,Original programs and student work.,,
 ours,Repair and retry,Retest the missed component,E3-PRO-PD-04; E3-PRO-PD-05; E3-PRO-RD-07; E3-PRO-VD-06; E3-PRO-TR-08,3.1,21,ours,Original programs and student work.,,
+logging-l1,Answering questions,Check usable evidence,E3-DAT-DC-09,4.1,22,keep,Use original records and drawings. Omit sensors.,,
+logging-l4,Analyzing data,Compare groups,E3-DAT-DI-10,4.1,23,merge,Use original records and drawings. Omit sensors.,Read supplied records before designing collection in lesson 2.,no
+logging-l5,Data for answers,Choose attributes,E3-DAT-DI-10,4.1,23,merge,Use original records and drawings. Omit sensors.,Read supplied records before designing collection in lesson 2.,no
+logging-l6,Answering my question,Bound the finding,E3-DAT-DI-10,4.1,23,merge,Use original records and drawings. Omit sensors.,Read supplied records before designing collection in lesson 2.,no
+logging-l2,Data collection,Compare access,E3-DAT-IM-11,4.1,24,keep,Use original records and drawings. Omit sensors.,Read supplied records before designing collection in lesson 2.,no
+ours,Same test twice,Retest after adding examples,E3-ALG-ML-02,4.1,25,ours,Original card trial.,,
