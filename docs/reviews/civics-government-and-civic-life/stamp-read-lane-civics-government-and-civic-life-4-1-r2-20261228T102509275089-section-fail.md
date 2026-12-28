@@ -1,0 +1,34 @@
+STATUS: FAIL  
+Line: section civics-government-and-civic-life 4.1
+
+I read the complete section plan, all nine pieces, the unit plan, the relevant course rules and supporting data. The election and appointment content is accurate, the independent exit cases are reserved, and the error routes have named destinations. One FIRM remains in the shorter calendar. Dropping Partners removes two distinct source comparisons without assigning them elsewhere. The section needs that correction before final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u04-1.md:74,84,93,104,113` | FIRM | lost | `scope-and-sequence.md:134` requires every 45-minute teaching day to keep its source work. The only scheduled comparison of the Clerk's detailed and summary returns is Partners on day 52. Comparing the state and federal publications earlier is a different comparison. On day 53, Partners alone applies the allocation rule to Maine's actual split. The short instructions at `d052.md:83` and `d053.md:85` drop those parts entirely. The printed questions remain, but neither short schedule assigns them. This loses `s04-P52-5` and `s04-P53-6`. | Keep the exchange as the first cut. On both short days, replace optional source annotations with the last two minutes of independent source verification. Have everyone answer the existing comparison question individually and check against the relevant rows or allocation rule. Write this substitution in the plan and both shorter-day instructions. The repair group retains 13 minutes for the core investigation plus two for the comparison. The other students have 23 plus two. The total remains 5 + 10 + 25 + 5 = 45. |
+| `u04-1.md:142` | SOFT | other | The plan calls sections 3.2 and 3.3's diagrams, confirmation and trial cases planned only. The earlier pages now exist, including `sources-36.md:13–21` and `sources-40.md:19–39`. The plan already supplies the steps afresh, so this stale description does not prevent teaching. | Replace the final two sentences with “Reopen the branch diagram from section 3.2 and the confirmation and trial cases from section 3.3. Supply the steps afresh if those records are unavailable.” |
+
+**Counts:** 1 FIRM, 1 SOFT.
+
+**Data fixes for the lead:** none. The two comparison items already exist with usable keys.
+
+**For the layer above:** none. The shorter route can preserve the required source work within the existing minutes.
+
+**For the layers below:** Carry the short-calendar correction into days 52 and 53. The days report lists two additional SOFT findings. The shared FIRM is counted here only.
+
+**Checked / not checked:**
+
+- Read `u04-1.md`, `opener.md`, `family.md`, `record.md`, all three source sheets and all three exit cards. Checked the full `s04.md`, relevant frame and scope lines, defaults, engine and lesson rules, section-plan requirements and repository severity rules.
+- Checked the section's days, standard part, items, wrong answers, anticipated errors, handbacks, materials, hard-to-see ideas, source map, source records and ledger entries. The record allocates 7 + 3 + 4 + 5 + 6 = 25 components. Thirty packets at 15 seconds per component require 187.5 minutes, consistent with two 94-minute marking blocks.
+- Verified the three Minnesota Senate totals, eight district headings and presidential vote totals against the [Minnesota Secretary of State's unofficial return](https://electionresults.sos.mn.gov/Results/Index?ErsElectionId=170&electionDate=11%2F05%2F2024+00%3A00%3A00&officeInElectionIdList=-1&officeInElectionIdList=33593&scenario=USSenate) and [House Clerk's 2024 statistics](https://clerk.house.gov/member_info/electionInfo/2024/statistics2024.pdf), PDF pages 39–40. District representation agrees with [The House Explained](https://www.house.gov/the-house-explained).
+- Checked nomination and delegate descriptions against [Presidential primaries and caucuses](https://www.usa.gov/primaries-caucuses) and [National conventions](https://www.usa.gov/national-conventions).
+- Checked electoral selection, counting, Maine's split and Minnesota's ten votes against the National Archives' [electoral process](https://www.archives.gov/electoral-college/about), [allocation guide](https://www.archives.gov/electoral-college/allocation) and [2024 results](https://www.archives.gov/electoral-college/2024).
+- Checked constitutional terms, succession, contingent elections, appointments and removal against [Articles I–III](https://www.archives.gov/founding-docs/constitution-transcript) and [Amendments XII, XVII, XXII and XXIII](https://www.archives.gov/founding-docs/amendments-11-27). Checked judicial coverage and presidential discretion against the [Senate nominations account](https://www.senate.gov/about/powers-procedures/nominations.htm), [US Courts judicial guide](https://www.uscourts.gov/about-federal-courts/types-federal-judges) and [Office of Legal Counsel opinion](https://www.justice.gov/olc/opinion/appointment-senate-confirmed-nominee).
+- Both requested `dayshape.py` reports identified only day 151 in section 10.1, outside this read. The frame check returned zero failures.
+- The filtered `lesson.py check` stopped because the sandbox had no usable temporary directory. The nonprinting `lesson_course.py` check for days 52–54 returned zero failures across the three days and nine pieces. Physical print fit remains unverified.
+- Checked privacy, political neutrality, family-note content, material availability and the ordinary classroom and home routes. No image-content or safety fault found.
+- The anticipated errors are explicitly from memory in the plan. Classroom pacing and marking rates are estimates, not observed results. No substantive civic fact in this verdict rests solely on memory. I did not conduct a separate sensitivity read or verify a future teacher's off-year election selection.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:civics-government-and-civic-life:4.1": {"courses/civics-government-and-civic-life/u04-1/exit-52.md": "6020fb6e8f435396", "courses/civics-government-and-civic-life/u04-1/exit-53.md": "fe2af7ba611fd1e7", "courses/civics-government-and-civic-life/u04-1/exit-54.md": "c6c1b02c0f4a3170", "courses/civics-government-and-civic-life/u04-1/family.md": "5cd73866784f3a56", "courses/civics-government-and-civic-life/u04-1/opener.md": "d7415b09f84cbe70", "courses/civics-government-and-civic-life/u04-1/record.md": "f4ca96398d444588", "courses/civics-government-and-civic-life/u04-1/sources-52.md": "e1b08e19d10a7fed", "courses/civics-government-and-civic-life/u04-1/sources-53.md": "2663f67879d39eb3", "courses/civics-government-and-civic-life/u04-1/sources-54.md": "52a1fc3dcbf34b1a", "docs/courses/civics-government-and-civic-life/u04-1.md": "a515a0f442fa71c9"}} -->

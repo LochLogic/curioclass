@@ -909,7 +909,7 @@ s05-P88-5,821 left,851-30,821,I,Subtracts the first width.
 s05-P88-6,831 left,851-20,831,I,Subtracts just twenty.
 s05-P88-7,50 groups,30+20,50,x,Combines first cuts from different rectangles.
 s05-P88-8,Width 20 leaves less.,,,x,Assumes a smaller first cut leaves a smaller area.
-s05-P89-1,33:17,,,x,Changes one entry only.
+s05-P89-1,42:19,,,x,Changes one entry only.
 s05-P89-2,Skip the place.,,,E,Omits the empty place.
 s05-P89-3,50 hundredths,5*10,50,x,Forgets the six hundredths in the dividend.
 s05-P89-4,27,2*10+7,27,E,Drops zero tens.
@@ -959,3 +959,8 @@ s05-P88-10,8.37,F(27*31;100),8.37,C,Keeps only the hundredths place of the secon
 s05-P89-8,84,8*10+4,84,E,Drops the empty tens place.
 s05-P90-8,35 with 22 left,3*10+5,35,E,Omits zero tens.
 s05-P91-7,36 wholes,792//22,36,H,Reads hundredths as wholes.
+s05-P95-7,3 thousandths,3,3,B,Keeps the original digit without trading through the zeros.
+s05-P95-8,Hundredths,F(1;100),0.01,C,Keeps the smaller factor unit instead of multiplying both units.
+s05-P95-9,0.4 meter,F(4;10),0.4,F,Appends the remainder as tenths instead of sharing it among nine teams.
+s05-P95-10,33,33,33,H,Treats hundredths as ones.
+s05-P95-11,30,30,30,I,Subtracts the group count instead of the amount removed.

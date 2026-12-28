@@ -12,4 +12,4 @@ Invented for practice. These fish have no recorded lake or marine origin.
 
 Under identical care, offspring of two low-plate parents usually have few plates. Offspring of two complete-row parents usually have full rows. Mixed crosses produce both patterns in the second generation.
 
-Mark the link this supports. Leave the lake question open.
+Compare parent and offspring patterns using the separate cross question.

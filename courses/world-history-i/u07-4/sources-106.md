@@ -1,0 +1,26 @@
+---
+piece: blank
+course: world-history-i
+unit: 7.4
+version: draft
+credit: Curio Class. Original text. See the credited sources in the unit register.
+---
+# Authority and conflict
+
+Invented. A fair closes during a storm. What else could contribute?
+
+## Inside states
+
+The English crown could enforce religious conformity. Catholics who refused faced penalties. Douai parish history remembers families maintaining private chapels. Later examples cannot prove how everyone lived under Elizabeth.
+
+Mennonite history and an account of the movement beginning in 1525 describe Anabaptist commitments and persecution by both Catholic and Protestant authorities.
+
+French Wars of Religion, 1562 to 1598. In 1562 the Duke of Guise’s forces attacked Protestants at worship in Wassy. Conflict between Catholic and Huguenot nobles also involved influence over the monarchy. Huguenots were French Protestants. Protestant Museum.
+
+## Between states, 1588
+
+Spanish aims, summarized from World History Encyclopedia. Philip II sent an invasion fleet against England. Catholic and Protestant rivalry overlapped with conflict about English help for opponents of Spanish power.
+
+English response, summarized from the Royal Museums Greenwich account. Victory imagery celebrated Elizabeth and projected England’s power. What might a victory portrait leave out?
+
+Condition ______ Decision ______ How it contributed ______________
