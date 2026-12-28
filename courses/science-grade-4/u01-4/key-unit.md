@@ -112,6 +112,6 @@ Prompt: Invented for practice. The same orange hits the same bottle under matchi
 
 Expected response: The first bottle can transfer energy to second-bottle motion if it reaches it. The first may slow, stop or rebound. Faster recorded effects support more starting motion energy, without guaranteeing second contact. Retain energy in continuing motion and reported sound. Include possible slight warming from the scientific account, without claiming a measured temperature change.
 
-Look for: Use the controlled single-contact record to support the conditional prediction. Show a possible first-to-second bottle energy transfer if contact occurs. Retain energy in continuing motion and reported sound; reaching the second bottle is uncertain. Include possible slight warming from the scientific account. The child need not name its source. Do not accept a claim that warming was measured.
+Look for: Use the controlled single-contact record to support the conditional prediction. Show a possible first-to-second bottle energy transfer if contact occurs. Retain energy in continuing motion and reported sound. The child need not say that reaching the second bottle is uncertain. Do not accept a claim that contact is certain. Include possible slight warming from the scientific account. The child need not name its source. Do not accept a claim that warming was measured.
 
 Expected wrong responses: The same orange has equal initial motion energy at both speeds (A); The energy vanishes after contact (C); All energy becomes sound (D).

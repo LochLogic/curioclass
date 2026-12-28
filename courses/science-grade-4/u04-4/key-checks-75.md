@@ -13,7 +13,7 @@ TEACHER ONLY. Use the category and routing directions in key-checks-74-76.md. No
 
 Answer: Keep slope, starting sediment, moisture, pouring position and trial interval the same; change only water amount. Repeat both conditions with reset matched beds. Alternatively hold water fixed and vary only slope. Observe marked grains before/after to distinguish movement from breakage.
 
-Look for: Look for exactly one changed condition, explicit controls and before/after observations. Repeats are good but not required.
+Look for: Look for exactly one changed condition, the other named cause (slope or water) kept the same, and before/after observations. Naming more controls is good but not required. Repeats are good but not required.
 
 Wrong: Changing slope and water together proves water caused the difference. Error V.
 
