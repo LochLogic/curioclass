@@ -645,7 +645,7 @@ s06-X115,7,1+1+1+1+1+1+1,7,D,Lays singles over each other.
 s06-X116,4,3+1,4,E,Keeps the double and counts four pieces.
 s06-X116,6,1+1+1+1+1+1,6,D,Keeps the overlaps and counts six pieces.
 s06-X117a,9,8+1,9,G,Counts one unit twice.
-s06-X117b,Three big and two small called five units.,,,E,Mixes unit sizes in one count.
+s06-X117b,"Draws one small unit under each big one, four for four.",,,,"No letter: the two sizes are matched one for one, so the ends do not meet."
 s06-X118,1009,,,F,Writes one hundred nine by appending 9 to 100.
 s06-X118,110,90+7+13,110,G,Counts the starred unit on both pages.
 s06-X119a,117,116+1,117,G,Counts one single twice.
