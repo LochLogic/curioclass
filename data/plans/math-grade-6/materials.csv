@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 Paper folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 18,folder,student,Use folded scrap. Put away during assessment.,no
-Blunt scissors,1,1 2 3 6 7 12 13,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
+Blunt scissors,1,1 2 3 6 7 12 13 63,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
 Folded paper corner,4,4 5 6 9 10 12 13 15 16 17 18,folder,student,Use as a straightedge or angle guide.,no
 Folding kit,11,11 12 13,tray,pair,15 sets and one model. Trace on paper instead. Put supplied patterns away before day 13.,no
 Paper triangle model,6,6,supply bin,room,Teacher model with three unequal sides. Reuse as a tracing guide.,no
@@ -97,7 +97,7 @@ Rate record,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59,teach
 Family note 3,40,40,folder,student,Send one bilingual copy each.,no
 Length kit,41,41 42,tray,pair,"15 sets. Ruler with inches and centimeters, book, pencil, paper edge for string, three closed clips or traced steps. Use printed outlines if needed.",no
 Track sheet,42,42 43,folder,student,One each with matching torn steps and scale check. Collect with the slip.,no
-Straight paper edge,51,51 57,folder,student,Fold paper if no ruler is available.,no
+Straight paper edge,51,51 57 65,folder,student,Fold paper if no ruler is available.,no
 Grid space,54,54 57,folder,student,Use grid paper or draw square rows on scrap.,no
 Private number strip,49,49 58,folder,student,Separate blank scrap each sitting. Keep covered until collection.,no
 Short key 49,49,49,teacher file,room,Display only after all work is collected.,no
@@ -160,3 +160,4 @@ Panel and plot,76,76,private folder,student,Solo practice.,no
 Carton plan,77,77 78 79 80,private folder,student,Retain once. Revise after written feedback.,yes 79
 Short division and volume paper,78,78 79 80,private folder,student,Preserve original beside revisions.,yes 79
 Division repair cues,79,79,private folder,student,Collect before retry.,no
+Short key 71,71,71,teacher file,room,Display only after all independent papers are collected.,no
