@@ -9,35 +9,27 @@ credit: ours
 
 Student number ______
 
-## First try | Invented population
+## Two invented graphs
+
+First try is the town on the left. Another try is the workshop on the right.
 
     Thousands of people
-    20 |
-    18 |
-    16 |
-    14 |        ●───────●
-    12 |      ╱
-    10 |   ╱
-     8 |●
+    20 |                                  People
+    18 |                                  23 |                ●
+    16 |                                  21 |             ╱
+    14 |        ●───────●                 19 |          ╱
+    12 |      ╱                           17 |●───────●
+    10 |   ╱                                 +------------------
+     8 |●                                     1       2       3    Year
      6 |
      4 |
      2 |
      0 +-------------------
        1800    1810    1820   Year
 
-Axes ______  Rising ______  Level ______
+First try. Axes ______  Rising ______  Level ______
 
-## Another try | Invented workshop
-
-    People
-    23 |                ●
-    21 |             ╱
-    19 |          ╱
-    17 |●───────●
-       +------------------
-        1       2       3    Year
-
-Axes ______  Rising ______  Level ______
+Another try. Axes ______  Rising ______  Level ______
 
 ## Manchester
 
@@ -51,7 +43,7 @@ Industrialization, section 2. Original summary.
 
 ## Britain, 1770 to 1870
 
-For part of this period, output per worker grew faster than real wages. Buying power picked up later. Each series averages ten years at a time. Each uses its own 1900 value as 100.
+For part of this period, output per worker grew faster than real wages. Buying power picked up later. Each point is a moving average over ten years. Each uses its own 1900 value as 100.
 
 Mark Carney, 2018, chart 1a. Original trend description.
 

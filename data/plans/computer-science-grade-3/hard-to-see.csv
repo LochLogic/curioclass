@@ -20,3 +20,7 @@ day,idea,kind,note
 19,The first bad action can follow the question that caused it.,hidden,Look back from the first extra point to the test that allowed it.
 20,A build that matches one trial can fail on another start.,many tries,The two starts need to exercise different paths from rest.
 21,A repair must still work when the other path runs.,many tries,A second start can expose a change that only fixed the first case.
+22,A filled cell can disagree with the original observation.,hidden,A number can fit the heading and still conflict with the field slip.
+23,Two records from different weeks can belong to one picture.,many tries,An unmatched mark waits for a record with both attributes alike.
+24,A total cannot show which tables never received an invitation.,hidden,A blank return and a missing invitation can both leave the count unchanged.
+25,Adding examples can reverse a guess for a picture that never changed.,hidden,Both labels occur on one path. The more frequent label changes there alone.

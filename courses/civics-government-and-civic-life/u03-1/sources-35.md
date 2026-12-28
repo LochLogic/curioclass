@@ -28,7 +28,7 @@ Market. Legislators set earlier stall hours to allow morning trade. Markets open
 
 Rescue. Two governments made a binding treaty to share rescue crews. Crews deployed across the border.
 
-Reports. Ministers voluntarily pledged to publish reports for public use. Reports appeared. They accepted no legal obligation.
+Reports. Ministers from two countries voluntarily pledged to publish reports for public use. Reports appeared. They accepted no legal obligation.
 
 Observatory. Governments ratified a binding international charter to create a joint observatory. It opened.
 
@@ -44,4 +44,4 @@ A treaty binds its parties under international law. A charter can establish an o
 
 Two descriptions of the last record and why they fit ____________________
 
-Underline one comparison for feedback. __________________________________
+Compare two records, using a detail from each. Underline it for feedback. __________________________________

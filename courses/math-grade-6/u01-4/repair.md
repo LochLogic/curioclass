@@ -7,7 +7,7 @@ credit: ours
 ---
 # Find your next move
 
-Use the line marked in your comment. Try it on an earlier example. Check your change and put this side away.
+Use the line marked in your comment. Try it on an earlier example. Check your change, then turn this side down. Revise on the back.
 
 ## Heights
 
@@ -31,21 +31,10 @@ J. Two parallel pairs satisfy “at least one.” Nest parallelograms inside tra
 
 K. Eight rows of five cover 40 squares. Label the factors.
 
+Grouping. In 2 × (3 + 4), the sum 7 is one factor. Circle the sum, then multiply.
+
 ## Faces
 
 D. A cube needs six different faces. Number them on a sketch and match them to panels.
 
 F. A unit square covers one square unit. A unit cube fills one cubic unit. Trace one face.
-
-## Revision on the back
-
-Name __________________   Item ________   Step I changed ____________________
-
-
-__________________________________________
-
-__________________________________________
-
-__________________________________________
-
-__________________________________________

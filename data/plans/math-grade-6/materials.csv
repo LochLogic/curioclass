@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 Paper folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 18,folder,student,Use folded scrap. Put away during assessment.,no
-Blunt scissors,1,1 2 3 6 7 12 13,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
+Blunt scissors,1,1 2 3 6 7 12 13 63,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
 Folded paper corner,4,4 5 6 9 10 12 13 15 16 17 18,folder,student,Use as a straightedge or angle guide.,no
 Folding kit,11,11 12 13,tray,pair,15 sets and one model. Trace on paper instead. Put supplied patterns away before day 13.,no
 Paper triangle model,6,6,supply bin,room,Teacher model with three unequal sides. Reuse as a tracing guide.,no
@@ -26,19 +26,138 @@ Exit slip 9,9,9 10,folder,student,Keep separate until the last five minutes.,no
 Practice sheet 10,10,10,folder,student,Fresh copy. Use both sides as needed.,no
 Exit slip 10,10,10 11,folder,student,Keep separate until the last five minutes.,no
 Practice sheet 11,11,11,folder,student,Fresh copy. Use both sides as needed.,no
-Exit slip 11,11,11,folder,student,Keep separate until the last five minutes.,no
+Exit slip 11,11,11 12,folder,student,Keep separate until the last five minutes.,no
 Practice sheet 12,12,12,folder,student,Fresh copy. Use both sides as needed.,no
-Exit slip 12,12,12,folder,student,Keep separate until the last five minutes.,no
+Exit slip 12,12,12 13,folder,student,Keep separate until the last five minutes.,no
 Practice sheet 13,13,13,folder,student,Fresh copy. Use both sides as needed.,no
-Exit slip 13,13,13,folder,student,Keep separate until the last five minutes.,no
+Exit slip 13,13,13 14,folder,student,Keep separate until the last five minutes.,no
 Practice sheet 14,14,14,folder,student,Fresh copy. Use both sides as needed.,no
-Exit slip 14,14,14,folder,student,Keep separate until the last five minutes.,no
+Exit slip 14,14,14 15,folder,student,Keep separate until the last five minutes.,no
 Practice sheet 15,15,15,folder,student,Fresh copy. Use both sides as needed.,no
-Exit slip 15,15,15,folder,student,Keep separate until the last five minutes.,no
+Exit slip 15,15,15 18,folder,student,Keep separate until the last five minutes.,no
 Tent sheet,16,16,folder,student,Fresh copy. Use both sides as needed.,no
 Short assessment sheet,17,17,folder,student,Fresh copy. Use both sides as needed.,no
 Repair sheet,18,18,folder,student,Fresh copy. Use the reverse for revisions.,no
-Exit slip 18,18,18,folder,student,Keep separate until the last five minutes.,no
-Tent design,16,18,private file,student,Return written feedback before revision. Score revised components once.,yes 18
-Short answers,17,18,private file,student,Return written feedback before revision. Score revised components once.,yes 18
+Exit slip 18,18,18 19,folder,student,Keep separate until the last five minutes.,no
+Tent design,16,18 19,private file,student,Return written feedback before revision. Score revised components once.,yes 18
+Short answers,17,18 19,private file,student,Return written feedback before revision. Score revised components once.,yes 18
 Short key,18,18,teacher file,room,Show only after collecting all originals.,no
+Ratio folder,19,19 20 21 22 23 24 25 26 27 29 30 31 32 33 34 35 36 39,folder,student,One numbered folder per student. Set papers face down before class.,no
+Pencil and scrap paper,19,19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39,desk,student,One set each. Hold up paper for boards. Tear counters or draw marks.,no
+Straightedge,24,24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39,desk,student,Use a folded paper edge and repeated pencil marks.,no
+Ratio record,19,19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39,teacher file,room,Keep private. Send the family note on day 19.,no
+Ratio family note,19,19,home,student,One bilingual copy each.,no
+Practice sheet 19,19,19 20,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 19,19,19 20,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 20,20,20 21,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 20,20,20 21,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 21,21,21 22,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 21,21,21 22,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 22,22,22 23,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 22,22,22 23,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 23,23,23,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 23,23,23 24,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 24,24,24,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 24,24,24 25,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 25,25,25 26,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 25,25,25 26,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 26,26,26 27,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 26,26,26 29,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 27,27,27,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 27,27,27 29,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Mid-unit ratio work,28,28 29 30,private file,student,One double-sided paper each. Return written feedback and allow revision before scoring.,yes 29
+Check sheet 28,28,28,check stack,student,Fresh double-sided assessment. Clear all aids first.,no
+Repair sheet 29,29,29,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 29,29,29 30,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 30,30,30 31 39,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 30,30,30 31,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 31,31,31 32,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 31,31,31 32,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 32,32,32,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 32,32,32 33,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 33,33,33,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 33,33,33 34,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 34,34,34,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 34,34,34 35,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 35,35,35 36 39,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 35,35,35 36,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Practice sheet 36,36,36,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 36,36,36 39,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Drawing estimate,37,37 39 40,private file,student,One double-sided paper each. Return written feedback and allow revision before scoring.,yes 39
+Check sheet 37,37,37,check stack,student,Fresh double-sided assessment. Clear all aids first.,no
+Short ratio responses,38,38 39 40,private file,student,One double-sided paper each. Return written feedback and allow revision before scoring.,yes 39
+Check sheet 38,38,38,check stack,student,Fresh double-sided assessment. Clear all aids first.,no
+Repair sheet 39,39,39,folder,student,One copy each. Use the back for drawings. Keep for review.,no
+Exit slip 39,39,39 40,folder,student,Half sheet. Collect privately and keep apart from practice.,no
+Short key 29,29,29,teacher file,room,Show only after all originals are in.,no
+Short key 39,39,39,teacher file,room,Show only after all originals are in.,no
+Folded information cards,34,34,desk,pair,15 pairs of panels on the practice copies. Fold before distribution.,no
+Pencil and scrap,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59,folder,student,"One notebook, pencil, blank paper and numbered folder each. Hold up paper for boards.",no
+Rate record,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59,teacher file,room,Keep private. Include a feedback space per student.,no
+Family note 3,40,40,folder,student,Send one bilingual copy each.,no
+Length kit,41,41 42,tray,pair,"15 sets. Ruler with inches and centimeters, book, pencil, paper edge for string, three closed clips or traced steps. Use printed outlines if needed.",no
+Track sheet,42,42 43,folder,student,One each with matching torn steps and scale check. Collect with the slip.,no
+Straight paper edge,51,51 57 65,folder,student,Fold paper if no ruler is available.,no
+Grid space,54,54 57,folder,student,Use grid paper or draw square rows on scrap.,no
+Private number strip,49,49 58,folder,student,Separate blank scrap each sitting. Keep covered until collection.,no
+Short key 49,49,49,teacher file,room,Display only after all work is collected.,no
+Short key 58,58,58,teacher file,room,Display only after all work is collected.,no
+Response cues,50,50 51,teacher file,room,Copy on the backs of the slips.,no
+Repair sheet 59,59,59,teacher file,room,Display one cue at a time for notebook copies. Cover before the retry.,no
+Exit slip 40,40,40 41,folder,student,One half slip each. Return privately.,no
+Exit slip 41,41,41 42,folder,student,One half slip each. Return privately.,no
+Practice sheet 41,41,41,folder,student,One copy each. Keep separate from the exit.,no
+Exit slip 42,42,42 43,folder,student,One half slip each. Return privately.,no
+Practice sheet 42,42,42,folder,student,One copy each. Keep separate from the exit.,no
+Exit slip 43,43,43 44,folder,student,One half slip each. Return privately.,no
+Exit slip 44,44,44 45,folder,student,One half slip each. Return privately.,no
+Exit slip 45,45,45 46,folder,student,One half slip each. Return privately.,no
+Exit slip 46,46,46 47,folder,student,One half slip each. Return privately.,no
+Exit slip 47,47,47 48,folder,student,One half slip each. Return privately.,no
+Exit slip 48,48,48 49 50,folder,student,One half slip each. Return privately.,no
+Check sheet 49,49,49,folder,student,Fresh student page each. Two separate sheets. Collect the first before M3c.,no
+Mid-unit responses,49,49 50 51 52,private file,student,Give written feedback before revision. Score once afterward.,yes 51
+Exit slip 50,50,50 51,folder,student,One half slip each. Return privately.,no
+Exit slip 51,51,51 52,folder,student,One half slip each. Return privately.,no
+Practice sheet 51,51,51,teacher file,room,Display for notebook copies. Keep separate from the exit.,no
+Exit slip 52,52,52 53,folder,student,One half slip each. Return privately.,no
+Practice sheet 52,52,52,teacher file,room,Display for notebook copies. Keep separate from the exit.,no
+Exit slip 53,53,53 54,folder,student,One half slip each. Return privately.,no
+Exit slip 54,54,54 55,folder,student,One half slip each. Return privately.,no
+Exit slip 55,55,55 56,folder,student,One half slip each. Return privately.,no
+Exit slip 56,56,56 57 59,folder,student,One half slip each. Return privately.,no
+Check sheet 57,57,57,folder,student,Fresh student page each. One double-sided copy.,no
+Paint plan,57,57 59 60,private file,student,Give written feedback before revision. Score once afterward.,yes 59
+Check sheet 58,58,58,folder,student,Fresh student page each. One double-sided copy.,no
+Travel and paper responses,58,58 59 60,private file,student,Give written feedback before revision. Score once afterward.,yes 59
+Exit slip 59,59,59 60,folder,student,Two half slips. Collect the first before releasing the second.,no
+Exit slip 60,60,60 61,private folder,student,Half slip. Return privately.,no
+Exit slip 61,61,61 62,private folder,student,Half slip. Return privately.,no
+Exit slip 62,62,62 63,private folder,student,Half slip. Return privately.,no
+Exit slip 63,63,63 64,private folder,student,Half slip. Return privately.,no
+Exit slip 64,64,64 65,private folder,student,Half slip. Return privately.,no
+Exit slip 65,65,65 66,private folder,student,Half slip. Return privately.,no
+Exit slip 66,66,66 67,private folder,student,Half slip. Return privately.,no
+Exit slip 67,67,67 68,private folder,student,Half slip. Return privately.,no
+Exit slip 68,68,68 69,private folder,student,Half slip. Return privately.,no
+Exit slip 69,69,69 70,private folder,student,Half slip. Return privately.,no
+Exit slip 70,70,70 71 72,private folder,student,Half slip. Return privately.,no
+Exit slip 72,72,72 73,private folder,student,Half slip. Return privately.,no
+Exit slip 73,73,73 74,private folder,student,Half slip. Return privately.,no
+Exit slip 74,74,74 75,private folder,student,Half slip. Return privately.,no
+Exit slip 75,75,75 76,private folder,student,Half slip. Return privately.,no
+Exit slip 76,76,76 77 78 79,private folder,student,"Two separate half slips, share first.",no
+Exit slip 79,79,79 80,private folder,student,Half slip. Return privately.,no
+Sorting cards and retrieval boxes,60,60,private folder,student,Keep unmarked.,no
+Matching strips,63,63 64,private folder,student,Save both eighths strips.,no
+Endpoint line,65,65,teacher file,room,Display for notebook copies. Remove before exit.,no
+Serving sketch,66,66,teacher file,room,Display for notebook copies. Mark the gap.,no
+Panel tape,67,67,teacher file,room,Display for notebook copies. Label endpoints.,no
+Division check,71,71 72 73 74,private folder,student,Written comments before revision.,yes 73
+Tile grids,73,73,private folder,student,One sheet.,no
+Net and layers,74,74 75,private folder,student,Keep the retrieval panel unmarked.,no
+Panel and plot,76,76,private folder,student,Solo practice.,no
+Carton plan,77,77 78 79 80,private folder,student,Retain once. Revise after written feedback.,yes 79
+Short division and volume paper,78,78 79 80,private folder,student,Preserve original beside revisions.,yes 79
+Division repair cues,79,79,private folder,student,Collect before retry.,no
+Short key 71,71,71,teacher file,room,Display only after all independent papers are collected.,no

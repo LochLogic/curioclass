@@ -56,3 +56,40 @@ day,idea,kind,note
 55,A carbon arrow carries no fixed feeding percentage.,picture is enough,Read the two units aloud at one boundary.
 56,The growth share at one level becomes the whole at the next.,hidden,Read each annual transfer in its own row.
 57,A carbon route can remain sound even when the energy route needs repair.,moves,Check the two paths separately.
+58,A change in food can affect a later count.,hidden,Survival and the number of young connect food now to a later population.
+59,Changing area changes the meaning of a total.,picture is enough,Equal patches make a smaller total with greater support per patch visible.
+60,Both rates act on the same starting count.,hidden,Trace the birth and death shares back to the same row entry.
+61,Today’s output determines the next branch.,moves,Follow the end of one year back to the start of the next before selecting a rate.
+62,Repeated steps can move above and below a changing limit.,many tries,A shared count selects opposite rates when the two resource thresholds differ.
+63,A species seen in several plots counts once in a combined list.,picture is enough,A repeated symbol represents another individual of a kind already present.
+64,The same gain represents different shares of different starting counts.,hidden,Place each gain above its own starting mean before comparing percentages.
+65,A precise estimate from one habitat can miss another habitat entirely.,hidden,The map separates a change in coverage from a change at the original plots.
+66,A tally of groups can omit the individual outcome a writer claims.,hidden,The missing column makes it possible to see what two seasons still cannot settle.
+67,A feeding link can weaken briefly or disappear for years.,moves,Renewal and loss occur at different times along the same route.
+68,New individuals can sustain a feeding link while the total varies.,hidden,The old food and eater must both be present for that link to resume.
+69,A helper can affect the transmission of shared inherited variants through relatives.,hidden,A cost to the helper and a benefit through kin can occur together.
+70,Hunters counted at an encounter do not provide a record of descendants.,hidden,The fitted capture curve stops before the outcomes in the writer’s claim.
+71,A change in capture success cannot supply an annual loss rate.,hidden,"The number of attacks, actual kills and other losses are missing from the encounter comparison."
+72,Records from different boundaries can support different links in one account.,hidden,Place and interval labels prevent an outside result from becoming an island measurement.
+73,Both populations must return to their own starting values on reset.,many tries,Old and changed runs are comparable only when each starts from its original boundary and count.
+74,Similar totals can hide lost interactions and other conditions can affect apparent group benefits.,hidden,Identifying who is present and which comparisons are missing changes the judgment.
+75,The missing comparison sets the limit on a correction.,picture is enough,A marked boundary or missing link shows what the student can still defend.
+76,A carbon mark can return to water while the energy that reached a decomposer leaves as heat.,moves,Two paths meet in detritus and then separate.
+77,A higher chance of surviving the season can accompany fewer surviving offspring per starting female.,picture is enough,Compare two outcome columns for the same starting groups.
+78,A comparison may change the conclusion even when the original observation still holds.,picture is enough,A second column shows which part of the first claim needs revision.
+79,A parent can pass on instructions hidden by its own coat.,hidden,Trace one contribution from each parent to the young.
+80,A nearby DNA region can affect protein output.,hidden,Align identical genes before comparing amounts.
+81,A comparison can tie two possible causes together.,picture is enough,Look for empty combinations of bench and marker.
+82,Exchanging matching ends changes which versions travel together.,moves,Trace each side of a join back to its origin.
+83,A change can persist in just one cell lineage.,hidden,Follow the changed branch all the way to its last observed cells.
+84,A difference in growth need not signal a DNA change.,hidden,Check measured sequences separately from appearance.
+85,Different gamete pairings can give the same coat.,many tries,Group the complete square by visible result.
+86,The next birth need not correct earlier draws.,many tries,Reset both parents’ choices each time.
+87,The endpoints chosen can change a rounded length.,picture is enough,Align zero and the farthest end on one straight span.
+88,Several seeds can have the same rounded length.,many tries,Count seeds separately even when their marks stack.
+89,A population spread cannot tell how much is due to growing conditions.,hidden,Compare means within one genotype under assigned conditions.
+90,A possible source of variation need not explain this litter.,hidden,Trace existing versions to the pup before asking what evidence would require a new sequence.
+91,Sample composition can hide an environmental effect.,many tries,Different draws can give different counts even when the probability stays fixed.
+92,Matching DNA can accompany different amounts of protein.,hidden,Compare the two tissue maps with the output shown below them.
+93,Studies on the same kind of plant can use different samples.,hidden,"Keep the offspring, the random sample and the assigned groups separate."
+94,A missing comparison can leave a claim unsettled.,picture is enough,Two pools differ in two ways. Hold one condition fixed to test the other.
