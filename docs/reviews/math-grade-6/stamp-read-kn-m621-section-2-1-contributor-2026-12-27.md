@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+Line: section math-grade-6 2.1
+
+Contributor read by Claude for the lead (not a final read, not signed). The plan and its 13 pieces were read whole with days 19 to 23, and re-read after the fixes. Plan changes: wording of E19, E20, E21 and E23, day 19 minutes, added solo tasks on days 19 to 23, and the day 22 triangle. Piece changes: practice sheets 19 to 23 and exit slips 20 to 23. The full table is in the days report of the same date. The reader made these changes. 0 FIRM left.
+
+<!-- read-hashes {"section:math-grade-6:2.1": {"docs/courses/math-grade-6/u02-1.md": "e2b9bf1683eb0b3b", "courses/math-grade-6/u02-1/exit-19.md": "1ca91b855e50cb4c", "courses/math-grade-6/u02-1/exit-20.md": "23036d679aefebc1", "courses/math-grade-6/u02-1/exit-21.md": "632e35d2fb26a6c6", "courses/math-grade-6/u02-1/exit-22.md": "cbebe5275e440792", "courses/math-grade-6/u02-1/exit-23.md": "33d75c858cc53c07", "courses/math-grade-6/u02-1/family.md": "a72f79294f80cb14", "courses/math-grade-6/u02-1/opener.md": "7d8df73af7ec5339", "courses/math-grade-6/u02-1/practice-19.md": "7287cd84932eeae5", "courses/math-grade-6/u02-1/practice-20.md": "c4487d7e4453dea7", "courses/math-grade-6/u02-1/practice-21.md": "b57d1b41934114a5", "courses/math-grade-6/u02-1/practice-22.md": "ab2122ff32f32207", "courses/math-grade-6/u02-1/practice-23.md": "00ef6a3d7129f651", "courses/math-grade-6/u02-1/record.md": "17902f5115eecbd3"}} -->
