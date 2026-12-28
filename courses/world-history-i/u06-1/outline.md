@@ -20,14 +20,18 @@ Crusaders forced Muslim and Jewish residents from some holy sites and strategic 
 
 Plan in phrases.
 
-Judgment and people affected __________
+| Part | My phrases |
+|---|---|
+| Judgment and people affected | ____________________________________________ |
+| Causes and turning point | ____________________________________________ |
+| Control and costs | ____________________________________________ |
+| Fair objection | ____________________________________________ |
+| Reply | ____________________________________________ |
+| Limit | ____________________________________________ |
 
-Causes and turning point __________
-
-Control and costs __________
-
-Fulcher ___ Solomon ___ Usama ___ Choniates ___
-
-Fair objection __________ Reply __________
-
-Limit __________
+| Writer | Detail | Two pressures |
+|---|---|---|
+| Fulcher | __________________________ | __________________________ |
+| Solomon | __________________________ | __________________________ |
+| Usama | __________________________ | __________________________ |
+| Choniates | __________________________ | __________________________ |
