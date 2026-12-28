@@ -1,0 +1,34 @@
+STATUS: FAIL  
+Line: section social-and-emotional-learning-grades-k-to-2 12.1
+
+I read the complete section plan, all 15 supporting pieces, unit plan 12, the relevant course rules and ledger rows, and the three teaching days. The regular sequence teaches the three intended skills, keeps private work with its maker and reserves distinct assessment situations. One FIRM remains on the kindergarten unit 6 omission path. The section needs a small correction before final reading.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u12-1.md:110 | FIRM | lost | The twice-weekly omission path gives 45 seconds to Lee's clap and the chart stroke with children mirroring. It loses the independent retrieval of a partner's helpful suggestion required by `s12.md:36` and `days.csv:119` before the teacher models the move. `d118.md:93` repeats the omission. The once-weekly alternative at line 114 explicitly retains retrieval. | Within the existing 45 seconds, give 10 seconds to describe Lee's miss and ask `s12-P118-5`, 10 for everyone to show a suggestion, 10 to model and mirror the slower pattern, and 15 to demonstrate and mark the stroke. Make the same change on day 118. |
+| u12-1.md:72,110,114 and goal.md:7–21 | SOFT | content | The goal card has empty boxes. The regular model explicitly draws the first row, then adds the smaller row with cups. The omission versions say to finish with the builder. The card's own note says to reveal the next step and helper without explaining how those pictures get there. | Before class, put the smaller row and builder pictures in the teacher card's Next and Helper boxes and cover them. Reveal them after checking the first response. Specify the same second action and helper on both omission paths. |
+| u12-1.md:58,72 and shapes.md:7 | SOFT | engine | The row-or-helper check has a teacher response, but the plan leaves the mapping of the individual response cards implicit. The tower pictures are supplied per pair. | Assign each child's existing loose rectangle to the row and person shape to the helper. Have each child hold up one independently. Scan before uncovering the next picture. |
+| u12-1.md:60,76 | SOFT | other | The preparation summary calls for scrap for E118, while `d118.md:22` specifies a half slip with the bridge on one face and the printed answer box on the other. Both can support the task, but the copying instructions differ. | Name the half slip as the regular paper path and the teacher's bridge sketch with blank scrap as the alternative without printing. |
+| u12-1.md:103 and like.md:7 | SOFT | handoff | The chart return specifies a cue and replay but does not say what to do with a child whose actual attempt is present and whose tip is unusable for a reason other than wishing. The child still has a coaching slot. | In the existing stroke group, have the child replace vague advice with a specific change and demonstrate it on another stroke. |
+
+Counts: 1 FIRM, 4 SOFT
+
+Data fixes for the lead: none. The missing retrieval already has item `s12-P118-5`, its key and its wrong-answer row.
+
+For the layer above: none.
+
+For the layers below: Apply the omission-path correction to `d118.md:93` and the card clarification to `d118.md:31,45–49`. The shared omission is counted here only.
+
+Checked / not checked:
+
+- Read the kit lessons first, the required engine and lesson rules, the specified unit-plan rules, course defaults, relevant frame and scope lines, and the applicable read rules.
+- Checked the section's standards against `casel-5.txt:16–18`, its assessment ownership against `s12.md:46–58`, and its goals, materials, sources, error letters, cases and returns against the corresponding CSV rows. Error K is a documented section register addition. The error examples are identified as coming from memory.
+- Checked O3 and item 1 against the tower model and planning rehearsals at `d118.md:43–57` and `d120.md:45–55`. Checked item 2 against `d118.md:51` and `d119.md:55–65`. Checked item 3 against `d118.md:53,67` and `d120.md:63`. The reserved situations and solutions do not appear in the practice pieces. Reading a supplied picture is part of the intended task.
+- Checked the regular 20-minute totals, the 18-minute shortened versions and both weekly alternatives. The weekly first session uses 720 + 180 + 300 = 1,200 seconds normally and 600 + 170 + 180 + 250 = 1,200 seconds after omission. The weekly return uses 60 + 20 + 120 + 100 = 300 seconds.
+- Checked the original SVG content, English and Spanish family note, private record, disclosure instructions and home alternatives. The home contact information agrees with [Childhelp](https://childhelphotline.org/contact-us/) and [SAMHSA](https://www.samhsa.gov/mental-health/988/faqs). No outside curriculum claims were needed.
+- Both required day-shape reports named only an unrelated day 27 fault. The frame check returned zero failures.
+- The full filtered lesson check stopped because the sandbox had no usable temporary directory. The equivalent scoped `lesson_course.py` check with printing disabled returned zero failures for all three days and 15 pieces. Printed fit and classroom performance remain unverified.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:social-and-emotional-learning-grades-k-to-2:12.1": {"courses/social-and-emotional-learning-grades-k-to-2/u12-1/chart.md": "5e322223626610ae", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/family.md": "bfccafa77f74ff55", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/frame.md": "a9323b65f822495a", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/goal.md": "4280302be6d4427b", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/like.md": "0acedebbf12568e8", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/log.md": "a0b887400da66c9f", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/opener.md": "67c563a1a97321e4", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/record.md": "cc840c8d5a44feb9", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/shapes.md": "6d24d5725c422b26", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/starts.md": "03c5cfcff41049c6", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/tower.md": "9e23e98f588ee0f7", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/try.md": "091e79a28f555f2f", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/viewx118.md": "fe884dd000095d76", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/viewx119.md": "d802b8b7e99f0c0d", "courses/social-and-emotional-learning-grades-k-to-2/u12-1/viewx120.md": "d5ae771c6413a020", "docs/courses/social-and-emotional-learning-grades-k-to-2/u12-1.md": "b2697b2712009236"}} -->

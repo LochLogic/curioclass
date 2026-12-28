@@ -16,30 +16,44 @@ Invented for practice. “The national popular-vote winner always becomes Presid
 
 52V and 52D • US government, February 2026. Public guides to presidential nominations. Party rules vary. Primaries and caucuses (party meetings) can help select delegates. Delegates represent participants at a convention to choose a nominee, the party’s candidate.
 
-52H • US House Clerk, November 2024 election. Public return for Minnesota. Selected Senate totals
+Minnesota • November 5, 2024 • U.S. Senator
 
-| Candidate | Party | Votes |
-|---|---|---:|
-| Amy Klobuchar | Democratic | 1,792,441 |
-| Royce White | Republican | 1,291,712 |
-| Rebecca Whiting | Libertarian | 55,215 |
+Public vote reports • 52S Minnesota Secretary of State (unofficial) and 52H US House Clerk (detail). Selected rows only.
 
-Summary line, Democratic Senate vote 1,792,441. Presidential electors, Democratic 1,656,979 and Republican 1,519,032.
+| Candidate | Party | State votes | Clerk votes |
+|---|---|---:|---:|
+| Amy Klobuchar | Democratic | 1,792,441 | 1,792,441 |
+| Royce White | Republican | 1,291,712 | 1,291,712 |
+| Rebecca Whiting | Libertarian | 55,215 | 55,215 |
+
+Together • Leading candidate __________________ Office ______________
+
+52H • Clerk’s summary, Democratic Senate vote 1,792,441. Presidential electors, Democratic 1,656,979 and Republican 1,519,032.
+
+52H • U.S. Representative, Minnesota district headings 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th.
+
+52U • US House, The House Explained, undated public guide. Each representative serves the people of one congressional district.
 
 52R • National Archives, January 2025. Public electoral results. Minnesota gave Harris and Walz all ten votes. Nationally Trump and Vance won with 312 to 226.
 
+52E and 52K • National Archives, June 2024, and US House historians, undated. Public election history. In 1888 Democrat Grover Cleveland led the popular vote. Republican Benjamin Harrison won the electoral vote, 233 to 168.
+
 52C and 52M • US Constitution, Article I (1787) and Amendment XVII (1913). Rules for voters and officials. The people choose House members every second year. The people of each state elect its senators.
 
-Federal sources above • public domain, summarized by Curio Class.
-
-Together • Leading Senate candidate ______ Office ______
+Federal records, public domain. State figures and House pages paraphrased.
 
 Alone • Trace each route on the branch diagram.
 
-District voters → ______   State voters → ______
+District voters → ______________________________
 
-State presidential vote → ______ → ______
+State voters → ______________________________
 
-What does Minnesota settle? Why is a national popular total insufficient? ____________________
+State presidential vote → ________________ → ________________
 
-Compare the detail and summary. What source might they share? ______
+Answer parts b and c in your notebook.
+
+Compare the Clerk’s detail and summary Senate totals. One source or two? Why?
+
+______
+
+______

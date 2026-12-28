@@ -1,0 +1,26 @@
+---
+piece: blank
+course: us-history-i
+unit: 4.4
+version: draft
+credit: Curio Class originals and summaries. Historical quotations are public domain.
+---
+# From evidence to a claim
+
+Invented for practice. A class gave the archive three notebooks. A caption says the class wanted fame. Cross out anything unsupported.
+
+On separate paper complete your 300 to 450 word investigation. State your question. Situate a claim about a condition of enslavement and how people acted. Use two primary records and the context account. Cite specific lines. Explain the agreement and whether one depends on the other. Identify a limit on your conclusion.
+
+Mark your strongest detail and bracket the claim it supports. Hand in this practice version.
+
+Written feedback for return on day 65
+
+Claim ___
+
+Agency ___
+
+Corroboration ___
+
+Limit ___
+
+Priority for revision on day 68 ___
