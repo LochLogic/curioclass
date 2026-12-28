@@ -90,11 +90,11 @@ from_day,to_day,what,where,minutes,error,note
 45,46,Small group from day 45,own,5,V,Coach one remaining priority group. Other writers needing repair apply their own written cues independently and mark the changes. All repairing writers skip the model annotation. Secure writers annotate. N T U V
 46,47,s02-X46,warm-up,5,H,"Return the private cue. Only if more than a third miss H, use the whole opening to match the new preview to headings. Otherwise use the evidence slot. H"
 47,48,s02-X47,own,5,I,"Return at opening. Use the first five drafting minutes for one priority. If more than a third miss a move, transfer those minutes to the opening for that move. Reserve the next five drafting minutes for a separate need. I H"
-48,49,s02-X48,warm-up,2,J,One priority with the private cue. J K
+48,49,s02-X48,warm-up,5,J,"For a common miss, move three minutes of applying feedback to the draft into the two-minute opening. Otherwise coach the priority during drafting. Keep five separate minutes for the other need. J K"
 48,49,Small group from day 48,own,5,K,Separate need only. Others work independently. J K
 49,50,s02-X49,warm-up,5,L,One priority with the private cue. L M
 49,50,Small group from day 49,own,5,M,Separate need only. Others work independently. L M
-50,51,s02-X50,warm-up,3,H,One priority with the private cue. H S
+50,51,s02-X50,warm-up,5,H,"For a common miss, move two minutes of applying feedback to the revision into the three-minute opening. Otherwise coach the priority during editing. Keep five separate minutes for the other need. H S"
 50,51,Small group from day 50,own,5,S,Separate need only. Others work independently. H S
 51,52,s02-X51,Partners,5,D,One priority with the private cue. D E F G
 45,46,Scene draft,own,0,,File the written cue during reading. Revise for five minutes on day 47.
