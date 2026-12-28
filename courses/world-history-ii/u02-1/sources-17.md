@@ -5,7 +5,7 @@ unit: 2.1
 version: draft
 credit: ours
 ---
-# Which link carries the most weight\
+# Which link carries the most weight?
 
 Student number ______
 

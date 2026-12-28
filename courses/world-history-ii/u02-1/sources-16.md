@@ -11,7 +11,7 @@ Student number ______
 
 ## A request to Parliament
 
-On March 1, 1832, a speaker in the House of Lords presented a request from people in and around Rochester. They wanted Parliament to limit children’s factory hours. According to the speaker, the petitioners said children often spent thirteen to sixteen hours a day at work. They reported meal breaks totaling an hour or less. They feared for children’s health and wanted a ceiling of ten hours. We hear a speaker describing a written request. Whose own account would help us check it?
+On March 1, 1832, the Archbishop of Canterbury presented to the House of Lords a request from people in and around Rochester. They wanted Parliament to limit children’s factory hours. He said the petitioners said children often spent thirteen to sixteen hours a day at work. They reported meal breaks totaling an hour or less. They feared for children’s health and wanted a ceiling of ten hours. We hear a speaker describing a written request. Whose own account would help us check it?
 
 House of Lords, Rochester petition. Original summary.
 

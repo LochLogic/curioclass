@@ -36,3 +36,126 @@ s01-P5,112 cm²,4*28,112,D,Omits a face.
 s01-P5,288 cm²,64+4*8*7,288,C,Credits one triangle with the whole product.
 s01-X18,160 cm²,8+26+30+2*48,160,C,Credits one triangle with the whole product.
 s01-X18,104 cm²,26+30+48,104,D,Omits a face.
+s01-P1-1,3 square units,F(3;2)/F(1;2),3,x,Counts tiles without checking their size.
+s01-P1-2,"No, because the sides are equal.",,,x,Adds an unequal-side condition.
+s01-K1-1,The spread-out tiles cover more.,,,A,Includes the gaps.
+s01-K1-2,Just measure the outside edge.,,,x,Measures boundary length.
+s01-T1-1,8 square units,4+4,8,K,Adds the factors.
+s01-P1-3,The new seam made more space.,,,A,Treats the move as a gain.
+s01-C1-1,One seam gives more area.,,,A,Confuses a different split with a gain.
+s01-P2-1,15/2 square units,F(7;2)+4,15/2,K,Adds the dimensions.
+s01-K2-1,204 square units,16*11+4*7,204,I,Adds the missing notch.
+s01-T2-1,132 square units,6*11+6*11,132,x,Omits the bridge.
+s01-T2-2,Any slide changes the area.,,,A,Treats every move as a gain or loss.
+s01-P2-2,112 square units,12*8+2*4*2,112,I,Adds both notches.
+s01-C2-1,No lengths matter.,,,x,Does not connect measurements to pieces.
+s01-P3-1,"No, it has square corners.",,,x,Excludes a shape that has both parallel pairs.
+s01-T3-1,Slide the wedge into the middle.,,,x,Leaves an overlap.
+s01-F3-1,94 square units,11*8+1*6,94,I,Adds the missing strip.
+s01-P3-2,Only the long sides are parallel.,,,x,Overlooks the second pair.
+s01-P4-1,10,2*3+4,10,x,Doubles only the first addend.
+s01-T4-1,Follow the tilted side.,,,B,Uses a sloping edge without a right angle.
+s01-T4-2,51/4 square units,12+F(3;4),51/4,K,Adds the two lengths.
+s01-F4-1,13 squares,8+5,13,K,Adds the row count and row length.
+s01-P4-2,Any side touching the base works.,,,B,Does not check the angle.
+s01-C4-1,The sloping edge sets both lengths.,,,B,Uses the slant as distance across.
+s01-P5-1,75,(13+2)*5,75,x,Adds before multiplying.
+s01-T5-1,19 square units,12+7,19,K,Adds the lengths.
+s01-T5-2,37/4 square units,8+F(5;4),37/4,K,Adds the lengths.
+s01-P5-2,53/12 square units,F(7;4)+F(8;3),53/12,K,Adds the lengths.
+s01-P5-3,12.2 square units,F(22;10)+10,61/5,K,Adds the lengths.
+s01-C5-1,The area must be less than 8.,,,x,Treats an improper fraction as less than one.
+s01-P6-1,41/4 square units,F(9;4)+8,41/4,K,Adds the factors.
+s01-T6-1,The seam is an outside edge.,,,x,Counts an internal edge.
+s01-P6-2,Keep the same endpoints together and stack the copies.,,,x,Does not form a four-sided boundary.
+s01-P7-1,It has no right angle when turned.,,,x,Uses orientation instead of the angle.
+s01-K7-1,They look about equal.,,,x,Does not check the fit.
+s01-T7-1,38 square units each,38*1,38,C,Gives each copy the entire area.
+s01-P7-2,32 and 46 for each column,32*1|46*1,32|46,C,Gives each half the whole.
+s01-P7-3,Each triangle covers bh.,,,C,Assigns the two-copy product to one.
+s01-P8-1,41,3*11+8,41,x,Multiplies before adding the group.
+s01-T8-1,132 square units,12*11,132,C,Keeps both copies.
+s01-T8-2,2 square units,F(5;4)*F(8;5),2,C,Gives one the pair’s area.
+s01-P8-2,3.08 square units,F(22;10)*F(14;10),77/25,C,Keeps the whole product.
+s01-P8-3,70 square units,10*7,70,C,Omits the half.
+s01-C8-1,Halve both factors.,,,x,Takes a quarter of the product.
+s01-P9-1,43/3 square units,12+F(7;3),43/3,K,Adds the lengths.
+s01-T9-1,Use the tilted edge.,,,B,Skips the right-angle test.
+s01-P9-2,"Neither height fits inside, so neither exists.",,,E,Rejects exterior perpendiculars.
+s01-P9-3,70 square units,14*5,70,C,Leaves both copies in the product.
+s01-C9-1,Only the longest side is a valid base.,,,E,Excludes heights beyond endpoints.
+s01-P10-1,"No, it has two parallel pairs.",,,J,Treats at least one as exactly one.
+s01-K10-1,Draw only part of a diagonal.,,,x,Does not close the parts.
+s01-T10-1,Count the whole rectangle.,,,x,Includes both absent corners.
+s01-P10-2,Each sloping edge gives a height.,,,B,Does not check for a right angle.
+s01-P10-3,80 square units,12*10-2*4*5,80,C,Subtracts two whole rectangles for the trims.
+s01-P11-1,Cubic centimeters for both.,,,F,Uses filling units for a cover.
+s01-T11-1,Mark just the visible end of the prism.,,,D,Loses the hidden base.
+s01-P11-2,16 square units,4*4,16,C,Keeps the full square.
+s01-P11-3,Two pairs rule it out.,,,J,Excludes parallelograms.
+s01-P11-4,64 square units,16+4*12,64,D,Leaves out a square end.
+s01-P12-1,37 square units,31+6,37,I,Adds the unused strip.
+s01-K12-1,120 square units,10*12,120,C,Keeps both copies.
+s01-T12-1,Use only widths 6 and 8.,,,D,Omits the side along the longest edge.
+s01-P12-2,120 square units,4*(6+8+10)+6*8/2,120,D,Counts one triangular end.
+s01-P12-3,Use five copies of s × s.,,,D,Drops a hidden panel.
+s01-P13-1,Only the longer sides stay parallel.,,,x,Loses a pair on turning.
+s01-K13-1,Use three rectangles.,,,D,Leaves a long face bare.
+s01-T13-1,The six panels cover the box.,,,D,Counts an overlap as the missing end.
+s01-P13-2,25 square units,4*6+1,25,D,Leaves out one square end.
+s01-P14-1,4 cubes,2*2,4,x,Stops at one layer.
+s01-P14-2,30,10*3,30,G,Uses three as a multiplier.
+s01-T14-1,7² = 14,7*2,14,G,Multiplies by the exponent.
+s01-P14-3,4³ = 12,4*3,12,G,Uses three as a multiplier.
+s01-P14-4,One layer covers 16 cm³.,,,F,Uses cubic units to label a surface.
+s01-P14-5,"Yes, 3³.",3*3*3,27,x,Counts a third layer to make the factors equal.
+s01-P15-1,19 square units,11+8,19,K,Adds lengths.
+s01-T15-1,"1,764 square units",(6*7)**2,1764,H,Squares the face count with the edge.
+s01-T15-2,6 square units,6*F(1;2)*2,6,G,Doubles the edge instead of squaring it.
+s01-P15-2,26.4 square units,6*F(22;10)*2,26.4,G,Uses two as a multiplier.
+s01-P15-3,20.25 square units,(6*F(3;4))**2,20.25,H,Squares all six edge lengths as a single quantity.
+s01-P16-1,28,3*8+4,28,x,Multiplies before using the grouping marks.
+s01-P17-1,17 square units,13+4,17,K,Adds the dimensions.
+s01-P18-1,126,14*9,126,C,Keeps both halves.
+s01-P18-2,Point to a corner alone.,,,x,Gives a vertex instead of an edge.
+s01-P18-3,Only inside the triangle.,,,E,Rejects an exterior foot.
+s02-X19,Triangles to circles 15:9.,,,A,Order reversed.
+s02-X20,Equal blocks marked 1 and 2 objects.,,,G,Equal lengths have unequal values.
+s02-X21,21 cups orange and 4 apple.,7*3,21,C,Changes just one amount.
+s02-X22,Both match because adding 4 gives 8 and 11.,4+4,8,B,Adds equally instead of scaling.
+s02-X23,9:14 matches because both rose by 3.,11+3,14,B,Adds equally instead of scaling.
+s02-X24,"Evenly spaced minutes 0, 5, 12, 15.",,,D,Equal spaces have unequal steps.
+s02-X25,40 meters in 3 seconds.,5*8,40,C,Changes just one amount.
+s02-X26,2/7 dollar per card.,F(6;21),2/7,H,Reverses the rate.
+s02-X27,2/7 meter per second.,F(8;28),2/7,H,Reverses the rate.
+s02-X29,15 squares to 8 circles.,5*3,15,C,Changes just one amount.
+s02-X29,"Equal spaces labeled 0, 5, 12, 15.",,,D,Equal spaces have unequal steps.
+s02-X30,E and F match because both counts rose by 3 to 12 dollars and 6 cards.,9+3|3+3,12|6,B,Adds equally instead of scaling.
+s02-X31,"(18,4) after doubling.",9*2,18,C,Changes just one amount.
+s02-X32,4 bags still hold 36 cards.,12//3,4,C,Changes just one amount.
+s02-X33,"Plots (8,5) for the first interval.",,,E,Coordinates reversed.
+s02-X34,16 flags with 7 beads.,4*4,16,C,Changes just one amount.
+s02-X35,"4/5 of 63 stars, or 252/5.",F(4*63;5),252/5,F,Uses the second part as the whole.
+s02-X35,Equal lengths marked 6 and 8.,,,G,Equal lengths have unequal values.
+s02-X36,3/7 of 90 gives 270/7 triangles.,F(3*90;7),270/7,F,Uses the second part as the whole.
+s02-X39,Half of 18 gives 9 red.,18//2,9,F,Uses the second part as the whole.
+s02-X39,"Plots (12,6) for the last row.",,,E,Coordinates reversed.
+s02-M1a,"For every 21 squares there are 14 circles, 21:14.",,,A,Order reversed.
+s02-M1b,Repeats 14:21.,,,A,Order reversed.
+s02-M2,"Yes, adding 4 to both gives 12:17.",8+4|13+4,12|17,B,Adds equally instead of scaling.
+s02-M3,"Equally spaced distances 0, 6, 9, 18.",,,D,Equal spaces have unequal steps.
+s02-R1a,How do we prove the school actually has ten classes?,,,I,Reports a choice as a fact.
+s02-R1b,The school definitely has 24 children in every class.,,,I,Reports a choice as a fact.
+s02-R1c,About 50 sheets for ten classes at about 50 each.,,,C,Changes just one amount.
+s02-R1d,"When children double from 24 to 48, sheets stay at 48.",,,C,Changes just one amount.
+s02-R1e,My table lets me change only the children.,,,C,Changes just one amount.
+s02-R1f,Still 480 sheets for 240 children after changing from 2 to 3 sheets each.,,,C,Changes just one amount.
+s02-R2a,1:2 while saying two sheets for each child.,,,A,Order reversed.
+s02-R2b,1:2 while saying two sheets for each child.,,,A,Order reversed.
+s02-S1a,Keeps 7:4 for triangles to circles.,,,A,Order reversed.
+s02-S1b,Keeps 16:28 for circles to triangles.,,,A,Order reversed.
+s02-S2a,"(10,3) doubles yellow only.",5*2,10,C,Changes just one amount.
+s02-S2b,"Plots (3,5) for the row (5,3).",,,E,Coordinates reversed.
+s02-S3,Tie because both differences are 2.,5-3,2,J,Matches differences.
+s02-S4a,3/5 of 56 gives 168/5 stars.,F(3*56;5),168/5,F,Uses the second part as the whole.
+s02-S4b,Uses the circle count alone as the target total.,,,F,Uses the second part as the whole.

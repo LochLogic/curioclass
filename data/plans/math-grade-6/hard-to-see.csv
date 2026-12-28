@@ -1,0 +1,19 @@
+day,idea,kind,note
+1,A new seam can leave the same squares covered.,moves,Match the corners before sliding either half.
+2,An enclosing rectangle includes space outside the shape.,hidden,Shade the two spaces that come out of the frame.
+3,A moved wedge exactly fills the gap at the far end.,moves,Match the tilted edges and test the new corners.
+4,The distance across parallel lines stays fixed as the top slides sideways.,picture is enough,Keep one edge of a square corner along the base.
+5,A product can count parts of a square unit.,picture is enough,Mark a fractional strip beside the estimated product.
+6,A half turn reverses the shared endpoints and puts matching edges on parallel lines.,moves,Trace the outside while keeping the join inside.
+7,Either diagonal makes matching halves of a parallelogram.,moves,Rotate one half about the middle of the diagonal and overlay the other.
+8,Halving one factor halves the entire product.,picture is enough,Compare half of the base with half of the full product.
+9,A perpendicular may meet the base line beyond an endpoint.,hidden,Follow the line until the guide reaches the opposite vertex.
+10,Different partitions can cover the same region once.,picture is enough,Point from each term to the part it counts.
+11,The bottom face belongs to the cover.,hidden,Track the underside as the box turns.
+12,Separate flat edges can meet after folding.,moves,Trace the seam in both positions.
+13,Two flaps can land on the same face.,moves,Track which end each flap reaches.
+14,One layer counts only part of the solid.,hidden,Show a grid for each level.
+15,Only the edge length gets squared.,picture is enough,Separate one face from the count of faces.
+16,An end height and a roof width have different jobs.,hidden,Keep this distinction off the assessment sheet.
+17,A face height lies in a tilted plane.,hidden,Keep all dimensions on the correct face.
+18,A folded face can disappear from view.,hidden,Check the student’s face labels after the retry.
