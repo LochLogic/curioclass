@@ -14,8 +14,8 @@ Name: ____________________ Date: __________
 
 **1.** Invented for practice. Use cards R, S and T. Table each card's location and feature.
 
-| Feature | Location |
-|---|---|
-| ______ | ______ |
-| ______ | ______ |
-| ______ | ______ |
+| Card | Feature | Location |
+|---|---|---|
+| R | ______ | ______ |
+| S | ______ | ______ |
+| T | ______ | ______ |

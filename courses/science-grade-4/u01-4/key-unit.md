@@ -78,7 +78,7 @@ Prompt: Invented for practice. A bead rolls right into a still card. The bead sl
 
 Expected response: Retain remaining bead motion energy. Show transfer to card motion, the reported sound and possible slight warming from the scientific account. A contact-force arrow starts on the card, pointing right. Energy arrows connect initial motion energy to destinations. Motion and sound are supplied observations; warming is account-based, not measured.
 
-Look for: Replace vanished energy with remaining bead motion and transfer destinations. Put the contact push on the card, pointing right. Label force arrows as pushes and energy arrows as transfers to destinations. Identify sound as reported and possible slight warming as account-based; no temperature was measured.
+Look for: Replace vanished energy with remaining bead motion and transfer destinations. Put the contact push on the card, pointing right. Label force arrows as pushes and energy arrows as transfers to destinations. Include sound and possible slight warming. The child need not say where each comes from. Do not accept a claim that warming was measured.
 
 Expected wrong responses: Energy vanished as the bead slowed (C); The force arrow carries energy from the card into air (J).
 
@@ -112,6 +112,6 @@ Prompt: Invented for practice. The same orange hits the same bottle under matchi
 
 Expected response: The first bottle can transfer energy to second-bottle motion if it reaches it. The first may slow, stop or rebound. Faster recorded effects support more starting motion energy, without guaranteeing second contact. Retain energy in continuing motion and reported sound. Include possible slight warming from the scientific account, without claiming a measured temperature change.
 
-Look for: Use the controlled single-contact record to support the conditional prediction. Show a possible first-to-second bottle energy transfer if contact occurs. Retain energy in continuing motion and reported sound; reaching the second bottle is uncertain. Include possible slight warming from the scientific account, clearly separate from the supplied motion and sound observations.
+Look for: Use the controlled single-contact record to support the conditional prediction. Show a possible first-to-second bottle energy transfer if contact occurs. Retain energy in continuing motion and reported sound; reaching the second bottle is uncertain. Include possible slight warming from the scientific account. The child need not name its source. Do not accept a claim that warming was measured.
 
 Expected wrong responses: The same orange has equal initial motion energy at both speeds (A); The energy vanishes after contact (C); All energy becomes sound (D).
