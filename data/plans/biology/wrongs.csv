@@ -272,3 +272,38 @@ c1-P46-X4,Brighter light could supply carbon.,,,C,Use only for this response.
 c1-P46-X5,Splitting food supplies the heat.,,,E,Use only for this response.
 c1-R1,Light replaces the carbon lost to the snail.,,,C,Use only for this response.
 c1-R2,Heat circles back as sunlight.,,,G,Use only for this response.
+s04-X47,All its energy became heat as it drifted out,,,B,Use only for this reasoning.
+s04-X47,Heat returns as sunlight,,,G,Use only for this reasoning.
+s04-X48,"Each must keep a tenth, so 175 and 17.5",,,I,Use only for this reasoning.
+s04-X48,The shredder amount is the denominator for the first transfer fraction,,,A,Use only for this reasoning.
+s04-X49,"The waste joins heat, giving 535 as heat",,,B,Use only for this reasoning.
+s04-X50,The census must also halve,,,H,Use only for this reasoning.
+s04-X50,The other atoms vanished,,,C,Use only for this reasoning.
+s04-X51,Photosynthesis moves leaf carbon into the air,,,F,Use only for this reasoning.
+s04-X51,Only animals can return carbon through respiration,,,E,Use only for this reasoning.
+s04-X52,Sugar making sends carbon out of algae,,,F,Use only for this reasoning.
+s04-X52,New sugar stores no energy from sunlight,,,D,Use only for this reasoning.
+s04-X53,The year’s production tells us the exact mass present during that week,,,H,Use only for this reasoning.
+s04-X53,"Plant photosynthesis adds carbon dioxide, so it could only increase the reading",,,F,Use only for this reasoning.
+s04-X54,Carbon disappears as heat escapes,,,C,Use only for this reasoning.
+s04-X54,Heat cycles back into food,,,G,Use only for this reasoning.
+s04-X55,The heat comes back with the marked atoms,,,G,Use only for this reasoning.
+s04-X55,The percentage must be ten,,,I,Use only for this reasoning.
+s04-E1,Divide by the receiving amount,,,A,Use only for this reasoning.
+s04-E1,Waste is already heat,,,B,Use only for this reasoning.
+s04-E1,Atoms vanish,,,C,Use only for this reasoning.
+s04-E1,Production measures the census,,,H,Use only for this reasoning.
+s04-E1,It has to be a tenth,,,I,Use only for this reasoning.
+s04-E2,Sugar stores no solar energy,,,D,Use only for this reasoning.
+s04-E2,Only animals respire,,,E,Use only for this reasoning.
+s04-E2,Photosynthesis releases the plant’s carbon,,,F,Use only for this reasoning.
+s04-E2,Heat comes back as sunlight,,,G,Use only for this reasoning.
+s04-X57a,Everything left is heat,,,B,Use only for this reasoning.
+s04-X57a,Keep the heat loop,,,G,Use only for this reasoning.
+s04-X57a,Making sugar needs no energy input,,,D,Use only for this reasoning.
+s04-X57b,Divide by 160,,,A,Use only for this reasoning.
+s04-X57b,The stock must halve,,,H,Use only for this reasoning.
+s04-X57b,Always use 10%,,,I,Use only for this reasoning.
+s04-X57c,Three vanish,,,C,Use only for this reasoning.
+s04-X57c,Only animals respire,,,E,Use only for this reasoning.
+s04-X57c,Photosynthesis puts carbon into water,,,F,Use only for this reasoning.
