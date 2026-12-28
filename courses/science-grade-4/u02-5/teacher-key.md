@@ -100,6 +100,6 @@ Keep claims on the strips and these look-fors here. Read the evidence behind eac
 - s02-P38-F. One improvement may leave other effects unchanged.
 - s02-P38-I. Natural origins differ from manufactured energy stores.
 - s02-P38-J. Extracting gas depletes a deposit that forms very slowly.
-- s02-P38-K. Burning coal releases air pollutants.
+- s02-P38-K. Burning fuel releases air pollutants. Some cause acid rain, harming plants and animals living in water.
 
 For s02-P38-1 check both revisions and the evidence behind one change. Return feedback with the repair table on day 39. Keep these formative notes off the point record.

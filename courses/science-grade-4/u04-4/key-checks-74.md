@@ -75,9 +75,9 @@ Wrong: Digits become any voice without a decoding rule. Error U.
 
 ## C-E74-question
 
-Answer: Does rolling the same cylinder faster make the same panel move farther after contact? Keep cylinder, panel and surface unchanged. Other speed questions tied to observable motion or sound count.
+Answer: Does a heavier cylinder at the same speed move the same panel farther? Keep speed, panel and surface unchanged. Accept any one changed condition except speed, tied to motion or sound.
 
-Look for: Look for changed speed and observable collision effect; best or nicest alone is not observable.
+Look for: Look for one changed condition other than speed and an observable collision effect; best or nicest alone is not observable.
 
 Wrong: Which speed is nicest? Error C.
 

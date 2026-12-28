@@ -35,11 +35,11 @@ In shade, did A and B each get eight right? Did each finish within 40 seconds? C
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
-Plan a test of each of your new codes. Tell what you would record in shade and in daylight.
+Plan fair tests of your two new codes. Tell where you would test. Tell what you would record.
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>
-Improve A's light for daylight. Plan a retest in both conditions. What would you record?
+Improve A's light for daylight. Plan a retest. Tell where you would test. What would you record?
 
 <div style="height:.26in;border-bottom:1px solid #999"></div>
 <div style="height:.26in;border-bottom:1px solid #999"></div>

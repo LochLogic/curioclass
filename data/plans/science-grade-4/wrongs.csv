@@ -280,8 +280,8 @@ s03-P49-proposals,Any receiver understands marks without a shared rule.,,,E,"Omi
 s03-P49-proposals,The prettier system performs better.,,,F,Uses appearance instead of the helper's ability to distinguish patterns.
 s03-P50-proposals,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings or endings from the BEND, ROLL and PRESS designs."
 s03-P50-proposals,The prettier system performs better.,,,F,"Substitutes appearance for reception. A reasoned choice to use, adapt or decline a suggestion can meet the task."
-s03-P50-encode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
-s03-P50-decode,Any receiver understands marks without a shared rule.,,,E,"Omits agreed meanings, order or boundaries."
+s03-P50-encode,"011, reading the bottom first.",,,E,"Omits agreed meanings, order or boundaries."
+s03-P50-decode,"Black-white-white, reading the bottom first.",,,E,"Omits agreed meanings, order or boundaries."
 s03-P51-log,Success in one condition proves success everywhere.,,,D,Claims outcomes in another setting without its actual evidence. Keep measured timeouts and unavailable readings distinct.
 s03-P52-log,Success in one condition proves success everywhere.,,,D,Claims outcomes in another setting without its actual evidence. Keep measured timeouts and unavailable readings distinct.
 s03-P53-compare,The fastest code wins even with wrong messages.,,,C,Ignores accuracy while comparing duration.
@@ -370,7 +370,7 @@ C-E74-test,One quiet success proves it works in every condition.,,,T,"Look for b
 C-E74-encode,"0100, using opposite color meanings.",,,U,Look for four digits in stated order; correct digit-labeled cells count.
 C-E74-decode,A black cell can go anywhere because order does not matter.,,,U,"Look for correct cell placement in a two-by-two tile, not only a black-cell count."
 C-E74-voice,Digits become any voice without a decoding rule.,,,U,Look for encoding into digits and decoding into sound. No device or voice recording required.
-C-E74-question,Which speed is nicest?,,,C,Look for changed speed and observable collision effect; best or nicest alone is not observable.
+C-E74-question,Which speed is nicest?,,,C,Look for one changed condition other than speed and an observable collision effect; best or nicest alone is not observable.
 C-E74-predict,Energy disappears when the cylinder slows.,,,B,"Look for both objects before/after, evidence-linked slower prediction and sound/warming destinations. No unsupported sound-volume prediction required."
 C-E75-plan,Changing slope and water together proves water caused the difference.,,,V,"Look for exactly one changed condition, explicit controls and repeated before/after observations."
 C-E75-measure,The distances are 12 and 7 centimeters because end marks are distances.,12-0|7-0,12|7,x,"Look for end minus start, whole centimeters, both observations, carrying evidence and causal limit. Supplied sequence is not a new practical measurement. Day 71 original practical status stays unchanged."

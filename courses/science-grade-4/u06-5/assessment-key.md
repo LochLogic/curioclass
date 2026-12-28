@@ -40,11 +40,11 @@ Confirm or revise to show dependence on illumination: lamp to mirror to tile to 
 
 ## s06-E2-model
 
-Noses receive odor; brains process it with different remembered experiences. Brain-guided responses differ despite same present odor.
+Noses receive odor; P's ears receive the bang. Brains process this information with remembered experiences. Brain-guided approach and retreat differ despite the same odor; P's brain guides freezing after the bang.
 
-**Components:** Information/receiving organs | Brain processing | Different responses | Remembered-experience interpretation. Each: 2 complete, 1 partial, 0 absent/incorrect; eight points. | Shape: same-odor different-history model
+**Components:** Both kinds of information and their receiving organs, odor to noses and sound to P's ears | Brain processing | Different responses | Remembered-experience interpretation. Each: 2 complete, 1 partial, 0 absent/incorrect; eight points. | Shape: same-odor different-history model
 
-**Sample comparison:** Meets: Both noses receive the same odor. Their brains process different remembered experiences and guide approach for P but retreat for Q. | Does not meet: Nose commands legs directly. (error D).
+**Sample comparison:** Meets: Both noses receive the same odor. Their brains process different remembered experiences and guide approach for P but retreat for Q. P's ears receive the bang, and its brain guides freezing. | Does not meet: Nose commands legs directly. (error D).
 
 ## s06-E2-predict
 

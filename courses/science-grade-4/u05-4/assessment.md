@@ -8,7 +8,7 @@ credit: ours
 
 # Unit 5 end-of-unit assessment
 
-<style>body.student{font-size:14pt;line-height:1.1;}body.student h1{font-size:16pt;margin:0 0 .05in;}body.student h2,body.student h3{font-size:14pt;margin:.04in 0;}body.student p{margin:.035in 0;}body.student table{margin:.045in 0;font-size:14pt;line-height:1.1;}body.student th,body.student td{padding:.025in .045in;}body.student td{height:auto;}body.student .map-record{table-layout:fixed;}body.student .map-record th:first-child{width:10%;}body.student .map-record th:nth-child(2){width:54%;}body.student .map-record th:nth-child(3),body.student .map-record th:nth-child(4){width:18%;}body.student .map-record td{height:.37in;}body.student .map-legend{display:grid;grid-template-columns:1fr 1fr;gap:0 .12in;}body.student .reference-pair{display:grid;grid-template-columns:43% 55%;gap:.12in;align-items:start;}body.student .reference-pair table{table-layout:fixed;}body.student .reference-pair th:first-child{width:64%;}body.student .reference-pair > div:nth-child(2) th:first-child{width:44%;}body.student .reference-pair th{overflow-wrap:normal;}body.student .packages{table-layout:fixed;}body.student .packages th:first-child{width:30%;}body.student .packages th:nth-child(2){width:12%;}body.student .packages th:nth-child(3),body.student .packages th:nth-child(4){width:29%;}body.student .packages td{height:.4in;}body.student .answer-space{border:1px solid #777;height:1.4in;margin:.04in 0;}body.student .solution-answer{height:1.6in;}body.student .foot{margin-top:.05in;padding-top:.04in;}body.student .assessment-break{break-before:page;page-break-before:always;}body.student .reference-pair,body.student .map-record,body.student .packages,body.student .answer-space{break-inside:avoid;}</style>
+<style>body.student{font-size:14pt;line-height:1.1;}body.student h1{font-size:16pt;margin:0 0 .05in;}body.student h2,body.student h3{font-size:14pt;margin:.04in 0;}body.student p{margin:.035in 0;}body.student table{margin:.045in 0;font-size:14pt;line-height:1.1;}body.student th,body.student td{padding:.025in .045in;}body.student td{height:auto;}body.student .map-record{table-layout:fixed;}body.student .map-record th:first-child{width:10%;}body.student .map-record th:nth-child(2){width:54%;}body.student .map-record th:nth-child(3),body.student .map-record th:nth-child(4){width:18%;}body.student .map-record td{height:.37in;}body.student .map-legend{display:grid;grid-template-columns:1fr 1fr;gap:0 .12in;}body.student .reference-pair{display:grid;grid-template-columns:36% 62%;gap:.12in;align-items:start;}body.student .reference-pair table{table-layout:fixed;}body.student .reference-pair th:first-child{width:66%;}body.student .reference-pair > div:nth-child(2) th:first-child{width:54%;}body.student .reference-pair th{overflow-wrap:normal;}body.student .packages{table-layout:fixed;}body.student .packages th:first-child{width:30%;}body.student .packages th:nth-child(2){width:12%;}body.student .packages th:nth-child(3),body.student .packages th:nth-child(4){width:29%;}body.student .packages td{height:.3in;}body.student .answer-space{border:1px solid #777;height:1.4in;margin:.04in 0;}body.student .solution-answer{height:1.6in;}body.student .foot{margin-top:.05in;padding-top:.04in;}body.student .assessment-break{break-before:page;page-break-before:always;}body.student .reference-pair,body.student .map-record,body.student .packages,body.student .answer-space{break-inside:avoid;}</style>
 
 Name: ____________________ Date: __________
 
@@ -50,7 +50,7 @@ State one evidence-linked limit of this map model.
 <div class="assessment-break"></div>
 
 Invented for practice. A coastal town has a river, uphill volcano and nearby earthquake belt.
-Goal: less harm to people and buildings.
+Goal: less harm to people and buildings. The trials are matched.
 
 <div class="reference-pair">
 <div>
@@ -63,7 +63,6 @@ Goal: less harm to people and buildings.
 </tbody></table>
 </div>
 <div>
-<p>Matched trials:</p>
 <table><thead><tr><th>Buildings standing /4</th><th>Gentle</th><th>Stronger</th></tr></thead><tbody>
 <tr><td>Braced</td><td>4</td><td>3</td></tr>
 <tr><td>Unbraced</td><td>4</td><td>0</td></tr>
@@ -76,10 +75,11 @@ Goal: less harm to people and buildings.
 </div>
 </div>
 
-Monitoring covers the whole volcano.
-Its town-hall loudspeaker cannot reach far farms.
-The tsunami alert reaches the waterfront.
-Its only inland route crosses the river, which rises in larger flow.
+Monitoring covers the whole volcano. Notices use only the loudspeaker (dotted ring).
+The tsunami alert reaches the waterfront. Thick line: the only inland route.
+River: solid lines, small flow; dashed lines, larger flow.
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 150" width="720" height="150" style="display:block;width:6.5in;max-width:100%;height:auto;margin:.02in auto" role="img" aria-labelledby="town92"><title id="town92">Town map, invented for practice</title><defs><pattern id="hz" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10L10 0" stroke="#777" stroke-width="1.5"/></pattern></defs><g fill="#111" stroke="#111" stroke-width="2" font-family="Arial,sans-serif" font-size="22"><rect x="1" y="1" width="718" height="148" fill="white"/><rect x="60" y="1" width="150" height="148" fill="url(#hz)" stroke="none"/><path d="M60 1v148" fill="none" stroke-width="4"/><text x="10" y="40" stroke="none">Sea</text><rect x="66" y="122" width="138" height="24" fill="white" stroke="none"/><text x="68" y="141" stroke="none">Tsunami zone</text><path d="M60 87H636M60 97H636" fill="none"/><path d="M60 72H640M60 113H636" fill="none" stroke-dasharray="8 6"/><text x="440" y="67" stroke="none">River</text><path d="M636 114L668 62L700 114Z" fill="white"/><text x="628" y="137" stroke="none">Volcano</text><rect x="322" y="28" width="16" height="16"/><circle cx="330" cy="36" r="32" fill="none" stroke-dasharray="2 6" stroke-width="3"/><text x="368" y="28" stroke="none">Town hall</text><path d="M555 28v-12l10 -9l10 9v12zM600 28v-12l10 -9l10 9v12z"/><text x="540" y="52" stroke="none">Far farms</text><path d="M130 45L235 60L320 132" fill="none" stroke-width="5"/><text x="332" y="141" stroke="none">High ground</text></g></svg>
 
 Propose three packages within eight tokens each.
 

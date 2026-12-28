@@ -12,7 +12,7 @@ teacher_note: Give one slip per child with the diagram on the student page. Reve
 
 Name: ____________________ Date: __________
 
-**1.** Invented for practice. Card R shows mountains along a western continental edge. Card S shows mountains inside another continent. Card T shows an offshore trench. Table the cards' locations and features.
+**1.** Invented for practice. Use cards R, S and T. Table each card's location and feature.
 
 | Feature | Location |
 |---|---|
