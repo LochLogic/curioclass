@@ -167,3 +167,29 @@ Station sheet,80,80 81,private folder,student,Keep both sides with numbered grap
 Retry choices,81,81,private folder,student,Keep notebook responses separate from the exit.,no
 Exit slip 81,81,81 82,private folder,student,Return during mixed practice.,no
 Station and retry key,80,80 81,teacher file,room,Keep private through all sittings.,no
+Exit slip 82,82,82 83,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 83,83,83 84,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 84,84,84 85,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 85,85,85 86,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 86,86,86 87,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 87,87,87 88,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 88,88,88 89,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 89,89,89 90,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 90,90,90 91,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 91,91,91 92,private folder,student,Half sheet with blank back. Return privately.,no
+Exit slip 92,92,92 93 95,private folder,student,Half sheet with blank back. Return privately.,no
+Decimal work supplies,82,82 83 84 85 86 87 88 89 90 91 92 93 94 95,private folder,student,"Pencil, notebook, blank paper and folder. Number all loose sheets.",no
+Decimal family note,82,82,private folder,student,Send home once.,no
+Place chart,82,82 84 89 92,private folder,student,One clean copy per student on each listed day. Collect after use.,no
+Exchange records,82,82 83,teacher file,room,Show one incomplete record at a time. Copy onto paper.,no
+Partial product records,84,84 85 87,teacher file,room,Display one row at a time.,no
+Two scaled grids,86,86,private folder,student,One sheet each. Use a ruler or card edge.,no
+Straight edge,86,86 93,private folder,student,Ruler or stiff card for drawing only.,no
+Division rectangles,88,88,private folder,student,Supply both first cuts.,no
+Covered division records,89,89 90 91 92,teacher file,room,Show one record at a time.,no
+Measurement plan,93,93 94 95 96,private folder,student,"Day 93 student page, both sides. Hold during day 94. Write feedback before revision.",yes 95
+Short algorithm paper,94,94 95 96,private folder,student,Day 94 student page. Preserve first steps beside revisions after feedback.,yes 95
+Algorithm record,93,93 94 95 96,teacher file,room,One comment record per student. Keep private.,no
+Short key 94,94,94,teacher file,room,Display after collection only.,no
+Four repair routes,95,95 96,private folder,student,Remove before the retry. Give only the matching contrast on day 96.,no
+Assigned retry,95,95 96,private folder,student,One half slip each from six separate masters. Sort separately.,no
