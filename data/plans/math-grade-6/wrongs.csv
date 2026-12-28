@@ -170,12 +170,16 @@ s02-T19-1,12:8,,,A,Reverses the requested order.
 s02-T19-2,Points to the triangles.,,,A,Follows the old order.
 s02-P19-5,15:10 squares to circles.,,,A,Puts circles first.
 s02-P19-6,A longer row always means more squares altogether.,,,x,Counts one row only.
+s02-P19-7,22:8 leaves to acorns.,,,A,Puts the second name first.
+s02-P19-8,The 5 counts stars.,,,A,Reads the second count with the first name.
 s02-P20-1,Circles.,,,A,Reverses the order.
 s02-P20-2,112 square units.,,,x,Uses both halves.
 s02-K20-1,Three blocks for striped and ten for plain.,,,G,Uses different counts for equal blocks.
 s02-T20-1,The first block holds four and the second holds six.,,,G,Breaks the common scale.
 s02-P20-3,Eight striped and seven plain marks.,,,G,Gives an equal block a different value.
 s02-P20-4,Changing rows creates more pairs.,,,x,Confuses arrangement with count.
+s02-P20-5,Twelve round blocks and nine square blocks marked three.,,,G,Uses one block per bead but labels it three.
+s02-P20-6,20:2,,,G,Counts four in the red blocks and one in the blue.
 s02-P21-1,Six buttons.,,,G,Gives different values to equal lengths.
 s02-P21-2,34 square units.,,,x,Halves a complete rectangle.
 s02-K21-1,Just the second lime strip.,,,C,Leaves out the water.
@@ -183,12 +187,16 @@ s02-T21-1,Zero more water.,,,C,Copies only lime.
 s02-T21-2,Thirteen measures.,,,C,Keeps the original water amount.
 s02-P21-3,Eight lemon and nine water.,,,C,Counts water only once.
 s02-P21-4,One stack has all the water.,,,C,Separates ingredients instead of keeping batches together.
+s02-P21-5,Seven measures of water.,,,C,Keeps the water from one batch.
+s02-P21-6,The card is right because there is more grape juice.,,,C,Accepts one unchanged amount.
 s02-P22-1,Thirteen stays thirteen.,,,C,Holds water fixed.
 s02-P22-2,9 square units.,18*F(1;2),9,x,Omits the triangle half.
 s02-K22-1,Six purple and ten white.,,,C,Repeats just purple.
 s02-T22-1,No gap because each original amount grew by three.,,,B,Assumes equal addition preserves a mixture.
 s02-P22-3,Two copies have four black and seven white.,,,C,Doubles only black.
 s02-P22-4,Compare the darkness of the strips.,,,x,Does not use the counts.
+s02-P22-5,None because both counts grew by three.,,,B,Assumes equal addition keeps the mixture.
+s02-P22-6,Add two black marks.,,,B,Evens the gap by adding to the other color.
 s02-P23-1,None because the black counts agree.,,,x,Checks only the matched color.
 s02-P23-2,6 square units.,,,x,Halves a parallelogram.
 s02-K23-1,6:5,,,C,Scales just the first count.
@@ -197,6 +205,7 @@ s02-T23-1,7:22,,,C,Halves just one count.
 s02-P23-3,12:39,,,C,Leaves out the fourth group of thirteen.
 s02-P23-4,It works because the gap stays the same.,,,B,Confuses a fixed difference with a common factor.
 s02-P23-5,It never works even for equal counts.,,,x,Overgeneralizes the unequal case.
+s02-P23-6,5:10 and 6:11.,,,B,Adds the same number to both counts.
 s02-P24-1,96 pins.,,,x,Treats one ten as one tray.
 s02-P24-2,22 square units.,,,x,Adds lengths.
 s02-K24-1,Ten trays and 24 pins.,,,C,Leaves the pin count unchanged.
@@ -204,54 +213,66 @@ s02-T24-1,Two trays at 36 pins between 24 and 72.,,,D,Splits the numerical inter
 s02-P24-3,"Equally spaced knots read 0, 13, 27, 39.",,,D,Gives unequal increases equal distances.
 s02-P24-4,Equal gaps must mean equal numbers on both lines.,,,x,Ignores separate scales.
 s02-P24-5,Both give equivalent ratios because both counts increase by four.,,,B,Uses addition in place of repeated groups.
+s02-P24-6,72 is wrong because 50 and 18 make 68.,,,D,Continues from the uneven label.
 s02-P25-1,Five.,,,D,Creates jumps of three and one.
 s02-P25-2,48 units.,,,x,Finds perimeter.
 s02-K25-1,Twelve loops and seven knots.,,,C,Doubles just the loops.
 s02-T25-1,"Knots 0, 7, 14, 20, 28 at equal distances.",,,D,Changes the last two steps.
 s02-P25-3,Sixteen trays with eleven stamps at the fourth step.,,,C,Scales only trays.
 s02-P25-4,Halve all the labels.,,,x,Changes values with the drawing size.
+s02-P25-5,The fifth pair is 15 boxes and 7 beads.,,,C,Scales only the boxes.
 s02-P26-1,Twelve loops and seven knots.,,,C,Keeps the knots fixed.
 s02-P26-2,27 square units.,,,x,Uses the full product.
 s02-K26-1,Bring the dollars to one for dollars per tag.,,,H,Finds tags per dollar instead.
 s02-T26-1,One third of a dollar per stamp.,,,H,Reverses the division.
 s02-P26-3,2 1/2 labels per dollar.,,,H,Attaches the reciprocal unit to the number.
 s02-P26-4,Two splits always make tenths.,,,x,Ignores the sizes of the splits.
+s02-P26-5,2/13 inch per ribbon.,,,H,Reverses the division.
 s02-P27-1,Circles one dollar.,,,H,Reverses the rate.
 s02-P27-2,20 square units.,,,x,Adds the sides.
 s02-K27-1,One fifth of a meter.,,,H,Divides seconds by meters.
 s02-T27-1,It should still be twenty meters.,,,C,Changes time only.
 s02-P27-3,One fourth of a meter per second.,,,H,Uses seconds per meter.
 s02-P27-4,Any spacing works if the last pair is right.,,,D,Ignores the scale between the endpoints.
+s02-P27-5,45 should be 55 because the last gap must match 20.,,,D,Trusts the uneven jump.
 s02-P28-1,26:4,,,C,Only the first count doubles.
 s02-P28-2,44 units.,,,x,Finds perimeter instead of area.
 s02-P29-1,Tags per dollar.,,,H,Reverses the requested unit.
 s02-P29-2,90 square units.,,,x,Keeps both copies.
-s02-P29-3,12:5,,,A,Starts with the knots.
+s02-P29-3,Five loops to twelve knots reads 12:5.,,,A,Starts with the knots.
 s02-P29-4,Both match because four was added twice.,,,B,Confuses a common addend with a common factor.
 s02-P29-5,Twelve loops with thirteen knots.,,,C,Leaves two sets of knots out.
 s02-P29-6,"Equal spaces show 0, 14, 30, 42 pins.",,,D,Uses unequal increases.
 s02-P29-7,Four loops with nine knots.,,,C,Keeps the second amount fixed.
 s02-P29-8,"Equal tray jumps give 12, 14 and 16 pins.",,,D,Keeps the total but loses equal steps.
 s02-P29-9,Half a dollar per tag.,,,H,Reverses the division.
+s02-P29-10,"Yes, because both counts went up.",,,B,Trusts an increase instead of scaling.
+s02-P29-11,30:35 matches because both counts grew by 27.,,,B,Adds equally instead of scaling.
+s02-P29-12,Equal spaces show unequal increases on one line.,,,D,Labels equal spaces with unequal steps.
 s02-P30-1,Writes 7.,,,D,Unequal jumps occupy equal spaces.
 s02-P30-2,13 and 19 square units.,7+6|7+12,13|19,x,Adds instead of multiplying.
 s02-K30-1,They tie since the differences are both 3.,9-6,3,J,Uses a common difference.
 s02-P30-3,The first goes 11 meters in six seconds.,,,C,Leaves distance unchanged.
 s02-P30-4,It costs 22 dollars.,7+15,22,B,Adds 15 to both amounts.
 s02-P30-5,The height also doubles.,,,x,Changes both dimensions.
+s02-P30-6,The second has more because 25 is greater than 9.,25-9,16,C,Compares clear counts at different dotted amounts.
+s02-P30-7,No. Cart Q is faster because it rolls 26 more meters.,39-13,26,C,Compares distances at different times.
 s02-P31-1,20 dollars.,,,A,Swaps the quantity names.
 s02-P31-2,60 square units.,20*3,60,x,Omits division by four.
 s02-K31-1,Three batches have 12 loops and 11 knots.,4*3,12,C,Scales only loops.
 s02-P31-3,Only the loop arrow shows ×6.,,,C,Changes just one quantity.
 s02-P31-4,"Returns to (7,65).",35//5,7,C,Divides only the ties.
-s02-P31-5,Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
-s02-P32-1,Only the tags show ÷5.,,,C,Leaves ties unchanged.
+s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
+s02-P31-6,Ten batches have 60 rings and 7 hooks.,6*10,60,C,Scales only rings.
+s02-P32-1,Only the tags show ÷9.,,,C,Leaves ties unchanged.
 s02-P32-2,46 units.,2*(18+5),46,x,Finds the perimeter.
 s02-K32-1,6 bins with 100 spools.,24//4,6,C,Divides just the bins.
 s02-P32-3,Divide bins by 3 and keep 75 spools.,,,C,Changes only bins.
 s02-P32-4,"No, the last count should be 36.",44-8,36,B,Subtracts eight from each count.
 s02-P32-5,Six trays hold 26 pins.,2*13,26,C,Leaves the starting count unchanged.
-s02-P32-6,Double both counts from the middle to get 24 bins and 150 spools.,75*2,150,C,Doubles only the spools correctly.
+s02-P32-6,Yes. Double both counts to get 24 bins and 150 spools.,75*2,150,C,Doubles only the spools correctly.
+s02-P32-7,Six ropes hold 41 beads.,45-4,41,B,Subtracts four from each count.
+s02-P32-8,It is right because both counts were divided.,,,C,Accepts two different divisors.
 s02-P33-1,"Starts with (5,2).",,,E,Reverses pattern order.
 s02-P33-2,104 square units.,13*8,104,x,Uses the full parallelogram.
 s02-K33-1,"Marks (10,4).",,,E,Reverses the two distances.
@@ -259,7 +280,7 @@ s02-K33-2,The second wins because its difference is 8 instead of 7.,11-3|9-2,8|7
 s02-P33-3,Uses fourteen across and six up.,,,E,Reverses coordinates.
 s02-P33-4,Spaces all three points one batch apart.,,,D,Uses equal single steps for skipped rows.
 s02-P33-5,Uses 9 over 4.,,,C,Changes just one count.
-s02-P33-6,The origin stands for the first full group.,,,D,Shifts the starting point by one interval.
+s02-P33-6,Yes. Both counts went up by 3 from 9 and 12.,9+3|12+3,12|15,B,Adds equally to both counts.
 s02-P34-1,"Writes (6,11).",,,E,Starts vertically.
 s02-P34-2,170 square units.,17*10,170,x,Uses the leaning side.
 s02-K34-1,There must be 35 pins.,5*7,35,I,Treats a guess as known.

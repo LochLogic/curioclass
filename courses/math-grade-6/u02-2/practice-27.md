@@ -17,7 +17,7 @@ Meters   0, 10, 20
 
 Test a reading of 30 meters at six seconds.
 
-__________________________________________
+{small}
 
 **Second run**
 
@@ -25,10 +25,18 @@ Seconds   0, 3, 6, 9
 
 Meters   0, 12, 24, 36
 
-Draw both lines. Mark the distance at one second. Describe a recorded interval.
+Draw both lines on the other side. Mark the distance at one second. Describe a recorded interval.
 
 __________________________________________
 
-Use the back for more space.
+**Third run**
+
+Seconds   0, 5, 10, 15
+
+Meters   0, 15, 35, 45
+
+[[s02-P27-5]]
+
+{tall}
 
 __________________________________________

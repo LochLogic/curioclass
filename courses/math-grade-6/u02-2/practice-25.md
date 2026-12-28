@@ -9,14 +9,14 @@ credit: ours
 
 Invented for practice. Name ____________________
 
-Draw six loops for seven knots through four groups. Hide a middle label and recover it.
+[[s02-T25-1]]
 
-__________________________________________
+{tall}
 
-Start again on blank paper. Five equal jumps from zero reach 20 trays and 55 stamps. Find the first and fourth pairs. After feedback, redraw without looking.
+[[s02-P25-3]]
 
-__________________________________________
+{tall}
 
-Use the back for more space.
+[[s02-P25-5]]
 
-__________________________________________
+{tall}

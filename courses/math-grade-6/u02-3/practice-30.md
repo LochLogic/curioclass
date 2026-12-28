@@ -9,22 +9,24 @@ credit: ours
 
 Invented for practice. Name ____________________
 
-Draw your own lines. Bring both mixtures to thirty plain measures.
+**Mixtures.** Draw your own lines on the other side. Bring both to thirty plain measures.
 
 First mixture   9 striped, 6 plain
 
 Second mixture   13 striped, 10 plain
 
-__________________________________________
+**Carts.** One cart covers eleven meters every two seconds. Compare with another covering 31 meters in six seconds.
 
-One cart covers eleven meters every two seconds. Compare with another covering 31 meters in six seconds.
+**On your own**
 
-__________________________________________
+[[s02-P30-4]]
 
-Five labels cost seven dollars. Test a claim of thirty dollars for twenty labels by drawing groups.
+{tall}
 
-__________________________________________
+[[s02-P30-6]]
 
-Use the back for more space.
+{work}
 
-__________________________________________
+[[s02-P30-7]]
+
+{work}
