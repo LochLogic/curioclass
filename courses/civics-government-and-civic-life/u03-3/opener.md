@@ -9,7 +9,7 @@ credit: ours
 
 Days 40 to 42. Does the Constitution keep any one part of government from growing too strong?
 
-Put a separate arrow on paper for each check. Ask whose action starts it and who can stop it. In the comparison, trace authority back to the law or political support it requires. English councils illustrate one setting. Keep the two bank holdings separate for tomorrow.
+Put a separate arrow on paper for each check. Ask whose action starts it and who can stop it. In the comparison, trace authority back to the law or political support it requires. English councils illustrate one setting. Keep the two bank holdings separate for day 43.
 
 Read legal language aloud. Offer large print or a private scribe who records the student's words. Keep work private. Students may pass or exchange writing in pairs. Never ask for personal political views.
 
