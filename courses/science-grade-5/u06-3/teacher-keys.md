@@ -92,7 +92,7 @@ Key: Use the same collection interval for both cloth designs.
 
 ### s06-X108
 
-Key: M1/M3 at 2.5 cups; M2 at 3. N2 at 0.5 cups; N1/N3 at 3.5. Mark above-guide pour at M2 and seam leak at N2; invent no other causes.
+Key: M1/M3 at 1.5 cups; M2 at 2. N2 at 0.5 cups; N1/N3 at 2.5. Mark above-guide pour at M2 and seam leak at N2; invent no other causes.
 
 - Omit N2 to make N consistent. Error G: Retain inconvenient or unresolved trials with notes.
 - N1 alone proves the best liner. Error F: One result does not establish repeated performance.

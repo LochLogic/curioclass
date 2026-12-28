@@ -26,9 +26,9 @@ Teach center and plumb line on 62. Retrieve force arrow: starts on the thing pus
 
 During the Warm-up have everyone retrieve on paper before uncovering earlier work. In Together check every response before the next step. Use a raised sheet for boards. Retrace the relevant evidence and have everyone show again on a miss.
 
-62, raise the gravity label. 63, dot the gap. 64, signal the free cord. 65, classify each fragment by fingers. 66, show the observation words on paper.
+62, raise the gravity label. 63, point into the gap. 64, signal the free cord. 65, classify each fragment by fingers. 66, show the observation words on paper.
 
-Use On your own for individual records. In Share allow up to six voluntary reports of forty-five seconds in five minutes. Each child completes a separate unseen exit alone. Collect all thirty before any clean-up. Rows waiting to view a demonstration sketch on scrap paper, without arrows.
+Use On your own for individual records. In Share allow up to six voluntary reports of forty-five seconds in five minutes. Each child completes a separate unseen exit alone. Collect all thirty before any clean-up.
 
 ## Safety and fallback
 

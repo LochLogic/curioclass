@@ -4,7 +4,6 @@ course: science-grade-4
 unit: 4.2
 version: draft, not yet taught
 credit: ours
-audience: teacher
 ---
 
 # Section 4.2 formative record

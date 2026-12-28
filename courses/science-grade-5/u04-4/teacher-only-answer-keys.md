@@ -34,11 +34,11 @@ Meets: Sixteen patches share the total formerly shared by four; my paths spread 
 
 ## s04-X77
 
-Answer: Fern sees a larger, brighter sun: its image is wider and its reading is higher. Its light arrives in less time, so Fern is nearer the sun. The sun, P and Q are all stars. P and Q are much farther away than the sun. Saying that the sun and the instruments are the same is a welcome extra, not needed. Do not rank unlike stars from distance alone.
+Answer: Fern nearer: shorter travel, wider image, brighter under same-source controlled conditions. Sun is a star; others much farther and differently distant. Do not rank unlike stars from distance alone.
 
-Look-fors: Fern with image and brightness evidence | travel time used to show Fern is nearer | says all three are stars and that P and Q are much farther away than the sun
+Look-fors: Fern with image and brightness evidence | controls and travel | sun category and different star distances
 
-Meets: Fern sees the larger, brighter sun. Its image is eight squares wide and Lake's is four. Its brightness is eight and Lake's is two. Fern's light takes eight minutes, not sixteen, so Fern is nearer. The sun, P and Q are all stars. P and Q are much farther away than the sun. | Not yet: The sun is not a star. (error E)
+Meets: Fern: eight minutes, width eight, brightness eight; Lake sixteen minutes, width four, brightness two. Same sun/instruments isolate distance. Sun is a star; other stars five/nine years away. | Not yet: The sun is not a star. (error E)
 
 ## s04-X78
 

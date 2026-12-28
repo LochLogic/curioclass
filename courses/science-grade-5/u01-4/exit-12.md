@@ -11,7 +11,7 @@ exit: half
 
 Name: __________________ Date: __________
 
-Invented for practice. Both plans repeat three open trials and three balloon trials. Amounts and scale stay the same. Plan A removes the powder holder afterward. Plan B keeps every part on the scale. Lower open readings need checking. Justify the fair plan using complete apparatus, an alternative cause and a controlled check.
+Invented for practice. Both plans repeat three open trials and three balloon trials. Amounts and scale stay the same. Plan A removes the powder holder afterward. Plan B retains every part and checks spills. Lower open readings need checking. Justify the fair plan using complete apparatus, an alternative cause and a controlled check.
 
 ________________________________________________________________
 

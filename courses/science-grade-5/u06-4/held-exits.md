@@ -19,7 +19,7 @@ Reveal the graph with the ticket.
 
 ### s06-X109
 
-Invented for practice. A roof-drain screen has a split seam. Graph: J1, four escaped squares; J2, six; J3, four. Every escape occurred at the split. Goal: no more than one escaped square. Limit: one repair strip and unchanged screen area. Draw one constrained repair, linking your change to the repeated graph evidence. Predict what a retest would show.
+Invented for practice. A roof-drain screen has a split seam. Graph: J1, four escaped squares; J2, six; J3, four. Every escape occurred at the split. Goal: no more than one escaped square. Limit: one repair strip and unchanged screen area. Draw one constrained repair, linking your change to the repeated graph evidence.
 
 ________________________________________
 

@@ -6,7 +6,6 @@ course: science-grade-4
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-audience: teacher
 ---
 
 # Unit 3 readiness

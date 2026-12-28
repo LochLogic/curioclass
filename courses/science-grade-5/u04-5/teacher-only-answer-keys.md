@@ -76,9 +76,9 @@ Meets: Moon circles Earth, changing background position and returning near Kite.
 
 ## s04-R81-light
 
-Answer: The sun is the nearest star, and the other stars are much farther away. The same lamp gives a higher reading when it is nearer, so being nearer makes a source look brighter. Light spreads out as it travels, so less of it reaches the same area farther away.
+Answer: Sun belongs to stars, is much nearer; same-source fixed-patch trial supports distance effect. Spreading delivers less per patch farther away, explaining nearer brightness.
 
-Meets: The sun is the nearest star, and the other stars are much farther away. The same lamp reads 20 up close and 5 farther away, so nearer looks brighter. Light spreads out as it travels. | Not yet: The sun is not a star. (error E)
+Meets: Sun is the nearer star. Spreading gives less per patch farther away, as the unchanged lamp shows. | Not yet: The sun is not a star. (error E)
 
 ## Day 81 exit ticket
 
@@ -88,13 +88,13 @@ Read both marks independently of the retry. Route transport gaps to 85 and map g
 
 Answer: Slope to channel, transport of already loose material, distinct from breakage.
 
-Meets: The arrow goes down the slope into the channel. The rain carries loose grains. | Not yet: Marked evidence does not match the record. (error x)
+Meets: Slope to channel, transport of already loose material, distinct from breakage. | Not yet: Marked evidence does not match the record. (error x)
 
 ## s04-P81-map
 
 Answer: Wavy area ocean, triangle area ice; use key.
 
-Meets: Area 1 is ocean. Area 2 is ice. | Not yet: Marked evidence does not match the record. (error x)
+Meets: Wavy area ocean, triangle area ice; use key. | Not yet: Marked evidence does not match the record. (error x)
 
 ## s04-P81-repairA
 

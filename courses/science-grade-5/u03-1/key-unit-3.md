@@ -66,7 +66,7 @@ Expected wrong answers: L, because shine proves stiffness (A): A: One shared vis
 
 ## s03-X47
 
-Answer: T leaves solid while comparison clears; obtain starting powder weights in grams under matched water, stirring and interval. Accept a further water-volume measurement in mL if clearly tied to fair comparison. No unique identity follows.
+Answer: T leaves solid while comparison clears; obtain starting powder weights in grams under matched water, stirring and interval. No unique identity follows.
 
 Look-fors: contrasting dissolving observations | matched starting powder weights in grams
 
@@ -98,7 +98,7 @@ Expected wrong answers: Its hardness is 4 cm (D): D: A hardness rank is a length
 
 Answer: The first bar warmed more, consistent with greater warmth transfer from the plate under matched conditions. Match bar dimensions, starting temperatures, plate temperature, contact area and interval. The records alone do not identify either material.
 
-Look-fors: greater warming linked to transfer | any three of: bar dimensions, starting or plate temperature, contact area, contact time
+Look-fors: greater warming linked to transfer | matched dimensions, temperatures, contact area and interval
 
 Samples: Meets: The first bar warmed more from the plate. Match dimensions, starting temperatures, contact area and interval. | Not yet: Different plate temperatures still isolate bar material. (I)
 
@@ -256,11 +256,11 @@ Expected wrong answers: Two changes isolate temperature. (I): I: Changing two co
 
 ## s03-E4b
 
-Answer: Four points, one for each step. Mixing X and Y made a lasting solid in all three trials, while the controls stayed clear. The starting powders dissolve, but the collected solid does not. A solid with a different property, made only when X and Y mix, supports a new substance. Any one true limit earns the last point. The solid was not there before mixing; filtering only collected it. The fresh-water portions are equal small portions of each starting powder and the collected solid.
+Answer: Four points: two for accurate repeated treatment/control and changed dissolving interpretation; two for explaining how these support formation, without identifying the solid or claiming it existed before filtering. The fresh-water portions are equal small portions of each starting powder and the collected solid.
 
-Look-fors: says the mixed trials all made a lasting solid while the controls stayed clear /1 | says the starting powders dissolve but the collected solid does not /1 | explains how these results support a new substance forming /1 | names one true limit of the evidence, such as what the solid is, whether it is safe, or what would happen at another temperature /1
+Look-fors: accurate repeated property interpretation /2 | evidence-linked formation account and identity limit /2
 
-Samples: Meets: All three X and Y mixes made a solid that lasted. The controls stayed clear. The powders dissolve, but the solid does not. The solid has a different property, so it supports a new substance. The tests do not tell what the solid is. | Not yet: Filtering proves the solid existed before mixing.
+Samples: Meets: Only mixed X/Y makes lasting solid across repeats. Different dissolving supports new material without identifying it; filtering collected it after mixing. | Not yet: Filtering proves the solid existed before mixing.
 
 Expected wrong answers: Any mixture automatically makes new material. (E): E: Every mixture makes a new substance.; Filtering alone determines whether material is new. (H): H: Reversibility alone determines whether a new substance formed.
 
@@ -316,7 +316,7 @@ Expected wrong answers: It vanished when clear. (F): F: Dissolved material disap
 
 ## s03-R61I
 
-Answer: No. The mixed cups started warmer and held more gel. Match starting temperature or portions, and record starting properties before controlled repeats. One repair does not fix every flaw.
+Answer: No. Match starting temperature or portions, and record starting properties before controlled repeats. One repair does not fix every flaw.
 
 Look-fors: confounding recognized | relevant repair
 
@@ -662,7 +662,7 @@ Samples: Meets: The labeled sample lit the bulb after the checking strip worked.
 
 ## s03-P48s
 
-Answer: Accept actual shine and liquid appearance descriptions under the same light, with sample labels. If supplied, M48 steel is shiny and silver, copper is shiny and reddish, and the liquids are clear water and pale oil; no identity claim requested.
+Answer: Accept actual shine and liquid appearance descriptions under the same light, with sample labels. If supplied, M48 liquids are clear water and pale oil; no identity claim requested.
 
 Look-fors: labeled appearance observations | actual or supplied
 

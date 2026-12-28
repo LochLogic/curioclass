@@ -27,7 +27,7 @@ Copy the family note. Write the class names on the Unit 5 Record a day or more a
 | :-- | :-- | :-- |
 | 57 | How Big Is It? | exit slip, boards, the day 56 exits, the family note |
 | 58 | Match the Parts | exit slip, board pictures, boards, colored pencils, the day 57 slips |
-| 59 | Two Records | exit slip, 90 small cards, boards, colored pencils, the day 58 slips |
+| 59 | Two Records | exit slip, 48 small cards, boards, colored pencils, the day 58 slips |
 
 The letters in this unit are new. They do not mean what they meant in unit 4. Never write an exit’s numbers on the board before its day.
 

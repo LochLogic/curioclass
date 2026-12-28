@@ -60,7 +60,7 @@ Samples: My open bars reach 135 and 134 g; retaining bars reach 137 g. Unseen ga
 
 ## s01-X14
 
-A gas crossed from the bottle into the balloon; B liquid spilled from the cup onto the tray; C zero error; D changed apparatus, the added tray. Use the same complete boundary or a zeroed, checked scale and reweigh, matching the chosen record.
+A gas transfer across bottle boundary; B spilled liquid across cup boundary; C zero error; D changed apparatus. Use unchanged complete boundary or zero/check scale and reweigh, matching chosen row.
 
 Look-fors: matches all four records to supported causes | proposes one relevant controlled remeasurement
 
@@ -76,7 +76,7 @@ Samples: Each boundary keeps unseen parts through change. Sweetener parts remain
 
 ## s01-R17a
 
-The float was sealed in a room, so room air fills it. Unseen air occupies the float. Dots represent parts smaller than visible grains.
+The record states that air was trapped. Unseen air occupies the float. Dots represent parts smaller than visible grains.
 
 Look-fors: shows air occupying float | explains unseen scale
 

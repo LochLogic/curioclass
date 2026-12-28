@@ -21,7 +21,7 @@ Keep one whole in view. If 4 strips of 1 meter are each cut into sixths, each sm
 
 ## Before day 22
 
-Cut 48 equal paper strips for the first small group. Cut 32 more for each of days 23 and 24. Copy Share It, Take It and the exit slip. Send the family note home. Write the class names on the Unit 3 Record a day or more ahead, about 3 minutes.
+Cut 24 equal paper strips for the first small group. Cut 16 more for each of days 23 and 24. Copy Share It, Take It and the exit slip. Send the family note home. Write the class names on the Unit 3 Record a day or more ahead, about 3 minutes.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |

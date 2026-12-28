@@ -64,9 +64,9 @@ Wrong x: Our group succeeded, so no personal evidence is needed.
 
 ## s02-E3
 
-A: sunlight supports water cycling; rain/snow replenish river flow, turning turbine/generator for lighting. B: dams may block fish travel and reservoirs cover habitat. Passage helps upstream travel; flooded land remains. Attribute mechanisms to A/B and facility outcomes to invented record. Accept that the dam may still block some fish. Teacher note, not scored: renewal is not constant availability.
+A: sunlight supports water cycling; rain/snow replenish river flow, turning turbine/generator for lighting. B: dams may block fish travel and reservoirs cover habitat. Passage helps upstream travel; flooded land remains. Attribute mechanisms to A/B and facility outcomes to invented record. Renewal is not constant availability.
 
-Ten points: origin 1; need 1; renewal 1 (rain and snow refill the river; no length of time needed); technology 1; two causal effects 2; changed effect 1; remaining effect 1; accurate identified A contribution 1 and B contribution 1. | Science background: Source U2-hydro-A, Source U2-hydro-B. Original Curio Class question; no source question adapted.
+Ten points: origin 1; need 1; renewal timescale 1; technology 1; two causal effects 2; changed effect 1; remaining effect 1; accurate identified A contribution 1 and B contribution 1. | Science background: Source U2-hydro-A, Source U2-hydro-B. Original Curio Class question; no source question adapted.
 
 Wrong E: Renewable water means the dam changes nothing.
 
@@ -100,6 +100,6 @@ Keep claims on the strips and these look-fors here. Read the evidence behind eac
 - s02-P38-F. One improvement may leave other effects unchanged.
 - s02-P38-I. Natural origins differ from manufactured energy stores.
 - s02-P38-J. Extracting gas depletes a deposit that forms very slowly.
-- s02-P38-K. Burning fuel releases air pollutants. Some cause acid rain, harming plants and animals living in water.
+- s02-P38-K. Burning coal releases air pollutants.
 
 For s02-P38-1 check both revisions and the evidence behind one change. Return feedback with the repair table on day 39. Keep these formative notes off the point record.

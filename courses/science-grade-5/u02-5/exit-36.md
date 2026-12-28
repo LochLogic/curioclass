@@ -13,7 +13,7 @@ Name: ____________________
 
 **s02-X36**
 
-Invented for practice. A dormouse eats hazelnuts. A new shadow record is due. Model where its food began. Show four uses of food energy. Show where the energy starts and ends. Use different arrows for matter and energy. What keeps the new shadow reading comparable to the earlier reading?
+Invented for practice. A dormouse eats hazelnuts. It grows, heals, runs and stays warm. A new shadow record is due. Model food origin, four uses, sunlight and energy leaving, using distinct matter and energy arrows. What keeps the new shadow reading comparable to the earlier reading?
 
 My model:
 

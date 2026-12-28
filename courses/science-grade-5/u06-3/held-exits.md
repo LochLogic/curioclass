@@ -43,7 +43,7 @@ ________________________________________
 
 ### s06-X108
 
-Invented for practice. Storage liners release water through intended spouts. Each receives four cups under matching conditions. Outlet cups: M1 2.5, M2 3, M3 2.5; N1 3.5, N2 0.5, N3 3.5. Values match half-cup marks. N2's seam leaked; M2's pour started above the guide. A draft graph omits N2. Replace it with complete line plots annotated with trial identifiers, units and problems.
+Invented for practice. Storage liners release water through intended spouts. Each receives three cupfuls under matching conditions. Outlet cups: M1 1.5, M2 2, M3 1.5; N1 2.5, N2 0.5, N3 2.5. Values match half-cup marks. N2's seam leaked; M2's pour started above the guide. A draft graph omits N2. Replace it with complete line plots annotated with trial identifiers, units and problems.
 
 ________________________________________
 
