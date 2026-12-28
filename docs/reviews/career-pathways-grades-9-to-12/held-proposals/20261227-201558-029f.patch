@@ -1,0 +1,24 @@
+diff --git a/courses/career-pathways-grades-9-to-12/u04-1/observation.md b/courses/career-pathways-grades-9-to-12/u04-1/observation.md
+index 4372f65f93..ae21ed2d8a 100644
+--- a/courses/career-pathways-grades-9-to-12/u04-1/observation.md
++++ b/courses/career-pathways-grades-9-to-12/u04-1/observation.md
+@@ -4,6 +4,7 @@ course: career-pathways-grades-9-to-12
+ unit: 4.1
+ stretch: 4
+ version: draft 1, not ready, not yet taught
++audience: teacher
+ credit: ours
+ ---
+ 
+diff --git a/courses/career-pathways-grades-9-to-12/u04-1/progress.md b/courses/career-pathways-grades-9-to-12/u04-1/progress.md
+index bd140163de..99557d48af 100644
+--- a/courses/career-pathways-grades-9-to-12/u04-1/progress.md
++++ b/courses/career-pathways-grades-9-to-12/u04-1/progress.md
+@@ -4,6 +4,7 @@ course: career-pathways-grades-9-to-12
+ unit: 4.1
+ stretch: 4
+ version: draft 1, not ready, not yet taught
++audience: teacher
+ credit: ours
+ ---
+ 
