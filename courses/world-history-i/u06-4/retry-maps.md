@@ -25,6 +25,8 @@ Some Italian authorities closed markets and restricted travel. Some leaders left
 
 Rate strip | Borsch and Sabraa report 50 registered deaths from all causes on day 15 in Cairo in 1419.
 
-Agency strip | Local attackers chose to murder Jewish neighbors. Their accusations were false.
+Agency strip | Strasbourg, 1349. Some officials tried to protect Jewish residents. A mob attacked them on false charges. How do these actions test the claim that violence was inevitable?
+
+Labor strip | Invented. After deaths left too few workers, two mills competed to hire. One town enforced a pay ceiling. Another suspended it. How might these decisions alter the effect of scarcity on pay?
 
 Revise the assigned explanation independently. Mark new evidence and explain the change. __________

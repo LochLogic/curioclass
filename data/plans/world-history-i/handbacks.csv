@@ -225,3 +225,9 @@ from_day,to_day,what,where,minutes,error,note
 85,86,s06-X85,On your own,2,H,Separate a fresh infection report from a decision to harm people.
 86,87,s06-X86,Warm-up,5,F,Integrate a condition into the opening map comparison.
 86,87,s06-X86,On your own,5,F,Retry a weak link in the guided opening of drafting.
+87,89,s06-X87,Groups: guided repair,5,G,Test a map location against a travel report. Retry in the last minute on the Cairo departures and missing duration.
+87,89,s06-X87,Groups: guided repair,5,L,"Separate trade, rule and movement. Retry in the last minute on Nile routes, Italian controls and Cairo flight."
+89,90,s06-X89,Preclass clinic campaigns repair,5,B,Supervised before day 90 outside the mid-year sitting for students missing campaigns (everyone above one third). Guided repair on prisoner exchange P89-14.
+89,90,s06-X89,Preclass clinic campaigns retry,5,B,Supervised before day 90 outside the mid-year sitting for students missing campaigns (everyone above one third). Independent second try on joint escort P89-15.
+89,90,s06-X89b,Preclass clinic registration repair,5,E,Supervised before day 90 outside the mid-year sitting for students missing registration (everyone above one third). Guided repair on missing parish P89-16.
+89,90,s06-X89b,Preclass clinic registration retry,5,E,Supervised before day 90 outside the mid-year sitting for students missing registration (everyone above one third). Independent second try on combined weeks P89-17.
