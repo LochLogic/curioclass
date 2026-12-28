@@ -3100,3 +3100,5 @@ Lemay: "please make any improvements needed for what didnt go so well."
   before). If not, the lanes go back to the old path.
 - **Order.** Math grade 6 and biology hold six later courses back, and in-lane reads took most of a lane's time. Those
   two write straight through first; their in-lane reads run after. Nothing of theirs is final without Claude's read.
+- **Brain Breaks tripled** (Lemay, 2026-12-27: "let's triple the count in all areas please"): 180 cards, nine for each kind and
+  grade band. SUPPLY-CLOSET-PLAN.md, Brain Breaks.
