@@ -1,0 +1,11 @@
+day,idea,kind,note
+1,A new seam can leave the same squares covered.,moves,Match the corners before sliding either half.
+2,An enclosing rectangle includes space outside the shape.,hidden,Shade the two spaces that come out of the frame.
+3,A moved wedge exactly fills the gap at the far end.,moves,Match the tilted edges and test the new corners.
+4,The distance across parallel lines stays fixed as the top slides sideways.,picture is enough,Keep one edge of a square corner along the base.
+5,A product can count parts of a square unit.,picture is enough,Mark a fractional strip beside the estimated product.
+6,A half turn reverses the shared endpoints and puts matching edges on parallel lines.,moves,Trace the outside while keeping the join inside.
+7,Either diagonal makes matching halves of a parallelogram.,moves,Rotate one half about the middle of the diagonal and overlay the other.
+8,Halving one factor halves the entire product.,picture is enough,Compare half of the base with half of the full product.
+9,A perpendicular may meet the base line beyond an endpoint.,hidden,Follow the line until the guide reaches the opposite vertex.
+10,Different partitions can cover the same region once.,picture is enough,Point from each term to the part it counts.
