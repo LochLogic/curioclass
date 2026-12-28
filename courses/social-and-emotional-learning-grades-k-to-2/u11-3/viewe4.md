@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 11.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Keep covered until called. Read aloud. Sam promised to return a friend's paper crown. Sam left it out and rain soaked it. A cost here is something hard about telling. Tell Sam's friend the truth, right up to what it cost.
+teacher_note: Keep covered until called. Read aloud. Sam promised to return a friend's paper crown. Sam left it out and rain soaked it. A cost here is something hard about telling. What should Sam say, and what might it cost to tell?
 ---
 # Story E4
 
