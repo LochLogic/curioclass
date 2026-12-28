@@ -75,10 +75,10 @@ from_day,to_day,what,where,minutes,error,note
 38,39,Small group from day 38,own,5,N,Only for a smaller or separate priority. Each reader takes one route. O R N
 39,40,s02-X39,warm-up,5,P,Private return and one common repair. P
 39,40,Small group from day 39,own,5,P,Only for a smaller or separate priority. Each reader takes one route. P
-40,41,s02-X40,warm-up,5,E,Private return and one common repair. E
-40,41,Small group from day 40,own,5,E,Only for a smaller or separate priority. Each reader takes one route. E
-41,42,s02-X41,warm-up,5,P,Private return and one common repair. P
-41,42,Small group from day 41,own,5,P,Only for a smaller or separate priority. Each reader takes one route. P
+40,41,s02-X40,warm-up,5,E,Private return and one common repair. E After the fold return E40 on day 42 and repair the connector in this slot.
+40,41,Small group from day 40,own,5,E,Only for a smaller or separate priority. Each reader takes one route. E After the fold use the first five minutes of day 42 reading instead.
+41,42,s02-X41,warm-up,5,P,Private return and one common repair. P No E41 after the fold. Use this slot for E40.
+41,42,Small group from day 41,own,5,P,Only for a smaller or separate priority. Each reader takes one route. P After the fold use this slot for the day 40 group instead.
 42,44,s02-X42,Groups,0,F,Return with the check. Use the sentence group for the retry. F G
 42,44,Individual discussion cue,Groups,0,Y,Return with the check. Save the written cue for day 52.
 43,44,s02-A1 s02-A2 s02-A3 s02-A4 s02-A5,Groups,5,,Return privately and select one priority for the reading or sentence group.

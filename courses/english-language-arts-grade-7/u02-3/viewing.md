@@ -15,9 +15,11 @@ Name ____________________   Date __________
 | __________ | ___________________ | _____________________ |
 | __________ | ___________________ | _____________________ |
 
-My inference ____________________   History location _______________
+My inference ____________________   A1 __________   A3 __________
 
 A word the reader added on the second viewing ______________________
+
+Film detail ____________________   A3 sentence it clarifies _________
 
 What evidence would test the film’s claim? __________________________
 
