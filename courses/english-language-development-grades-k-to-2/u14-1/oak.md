@@ -1,9 +1,9 @@
 ---
-piece: blank
+piece: story
 course: english-language-development-grades-k-to-2
 unit: 14.1
 stretch: 14
-version: draft 1, not yet taught
+version: draft 3, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Teacher only. Read twice without the title. Number sentences on the second reading.
 ---
