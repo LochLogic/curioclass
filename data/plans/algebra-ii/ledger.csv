@@ -360,3 +360,154 @@ algebra-ii,u02-3,,case,Constant survivor,Day 31. Test the product with divisor x
 algebra-ii,u02-3,,case,M1 and E31 remainder decision,Reserve x³-4x+1 over x-2. Score the final substitution once.,planned,
 algebra-ii,u02-3,,case,M4 signed cubic sketch,Reserve -(x+2)(x-3)² and both ends for day 31.,planned,
 algebra-ii,u02-3,,case,Day 44 polynomial reserves,"Keep the signed track, fractional coefficient pair and separate divisor inputs out of practice.",planned,
+algebra-ii,u02-4,,term,volume,review of math-grade-5 u01-1 [volume]. Trace how base and height determine the space inside on day 32.,planned,no
+algebra-ii,u02-4,,term,prism,review of math-grade-5 u01-1 [prism]. Trace how base and height determine the space inside on day 32.,planned,no
+algebra-ii,u02-4,,term,surface area,review of math-grade-6 u01-3 [surface area]. planned only. Pair opposite faces and total their areas on day 32.,planned,no
+algebra-ii,u02-4,,model,net,review of math-grade-6 u01-3 [net]. planned only. Pair opposite faces and total their areas on day 32.,planned,
+algebra-ii,u02-4,,term,domain,review of algebra-i u04-1 [domain]. planned only. Mark allowed inputs on the graph before interpreting it.,planned,no
+algebra-ii,u02-4,,term,constraint,review of algebra-i u02-1 [constraint]. planned only. Hold volume constant as width changes.,planned,no
+algebra-ii,u02-4,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Recover hours from the distance and the speed on day 36.,planned,no
+algebra-ii,u02-4,,term,inequality,review of math-grade-3 u06-3 [inequality]. Compare times with the allowed upper bound.,planned,no
+algebra-ii,u02-4,,term,coordinate plane,review of math-grade-5 u10-1 [coordinate plane]. Label axes and mark separate quantities on day 34.,planned,no
+algebra-ii,u02-4,,term,ordered pair,review of math-grade-5 u10-1 [ordered pair]. Label axes and mark separate quantities on day 34.,planned,no
+algebra-ii,u02-4,,term,quotient,review of math-grade-3 u04-1 [quotient]. Restore the divisor product before reading the remainder.,planned,no
+algebra-ii,u02-4,,term,remainder,review of math-grade-5 u02-2 [remainder]. Track what is left as a fraction on day 33.,planned,no
+algebra-ii,u02-4,,routine,Partner turns,review of math-grade-3 u08-3 [Partner turns]. Exchange explanations after solo practice.,planned,
+algebra-ii,u02-4,,term,exponential function,review of algebra-i u05-3 [exponential function]. planned only. Retrieve a halving rule at the day 35 opening.,planned,no
+algebra-ii,u02-4,,term,quadratic equation,review of algebra-i u07-1 [quadratic equation]. planned only. Factor and check both solutions in retrieval.,planned,no
+algebra-ii,u02-4,,term,arithmetic sequence,review of algebra-ii u01-2 [arithmetic sequence]. planned only. Retrieve indexed rules and use isolated dots for counts.,planned,no
+algebra-ii,u02-4,,term,geometric sequence,review of algebra-ii u01-2 [geometric sequence]. planned only. Retrieve indexed rules and use isolated dots for counts.,planned,no
+algebra-ii,u02-4,,term,explicit,review of algebra-ii u01-2 [explicit]. planned only. Retrieve indexed rules and use isolated dots for counts.,planned,no
+algebra-ii,u02-4,,term,discrete,review of algebra-ii u01-2 [discrete]. planned only. Retrieve indexed rules and use isolated dots for counts.,planned,no
+algebra-ii,u02-4,,model,"Recurrence, function table and discrete graph","review of algebra-ii u01-2 [Recurrence, function table and discrete graph]. planned only. Retrieve indexed rules and use isolated dots for counts.",planned,
+algebra-ii,u02-4,,case,Unit 2 readiness on day 14,review of algebra-ii u01-3 [Unit 2 readiness on day 14]. planned only. Check dimensions and equality with one cue and a different example.,planned,
+algebra-ii,u02-4,,routine,Private correction and fresh retry,review of algebra-ii u01-3 [Private correction and fresh retry]. planned only. Check dimensions and equality with one cue and a different example.,planned,
+algebra-ii,u02-4,,case,Open box comparison,review of algebra-ii u02-1 [Open box comparison]. planned only. Review the cutout box before a closed prism on day 32.,planned,
+algebra-ii,u02-4,,routine,separate the physical branch from the mathematical graph,review of algebra-ii u02-1 [separate the physical branch from the mathematical graph]. planned only. Review the cutout box before a closed prism on day 32.,planned,
+algebra-ii,u02-4,,term,zero,review of algebra-ii u02-2 [zero]. planned only. Use signs on both sides of the denominator zero on day 34.,planned,no
+algebra-ii,u02-4,,term,end behavior,review of algebra-ii u02-2 [end behavior]. planned only. Use signs on both sides of the denominator zero on day 34.,planned,no
+algebra-ii,u02-4,,routine,Compare both distant inputs,review of algebra-ii u02-2 [Compare both distant inputs]. planned only. Use signs on both sides of the denominator zero on day 34.,planned,
+algebra-ii,u02-4,,model,Sign chart across a zero,review of algebra-ii u02-2 [Sign chart across a zero]. planned only. Use signs on both sides of the denominator zero on day 34.,planned,
+algebra-ii,u02-4,,term,polynomial division,review of algebra-ii u02-3 [polynomial division]. planned only. Connect the multiplication check to a quotient with a correction.,planned,no
+algebra-ii,u02-4,,term,polynomial long division,review of algebra-ii u02-3 [polynomial long division]. planned only. Connect the multiplication check to a quotient with a correction.,planned,no
+algebra-ii,u02-4,,routine,Rebuild every coefficient,review of algebra-ii u02-3 [Rebuild every coefficient]. planned only. Connect the multiplication check to a quotient with a correction.,planned,
+algebra-ii,u02-4,,term,rational function,Day 33. A ratio of polynomial functions where the denominator is nonzero.,planned,yes
+algebra-ii,u02-4,,term,rational expression,Day 33. A polynomial divided by another polynomial that is not identically zero.,planned,yes
+algebra-ii,u02-4,,term,excluded input,Day 33. A value outside the original domain even if a rewritten rule could use it.,planned,yes
+algebra-ii,u02-4,,term,undefined,Day 33. The original expression assigns no value at this input.,planned,yes
+algebra-ii,u02-4,,term,hole,Day 33. A missing point where nearby outputs approach a finite value.,planned,yes
+algebra-ii,u02-4,,term,vertical asymptote,Day 33. A vertical line approached as outputs grow without bound in magnitude from at least one side.,planned,yes
+algebra-ii,u02-4,,term,horizontal asymptote,Day 34. A horizontal line whose height the output approaches at a distant end.,planned,yes
+algebra-ii,u02-4,,term,average cost,Day 34. Total cost divided by a positive count.,planned,yes
+algebra-ii,u02-4,,term,rational equation,"Day 36. An equation involving rational expressions, here with a variable in the denominator.",planned,yes
+algebra-ii,u02-4,,notation,q(x)+r(x)/b(x),Day 33. Keep the original restrictions and a zero or lower degree remainder.,planned,
+algebra-ii,u02-4,,model,Paired faces and a variable height table,Day 32. Link each pair to area with fixed volume before withdrawing the net.,planned,
+algebra-ii,u02-4,,model,Two-sided near and far table,Days 33 and 34. Preserve original exclusions and mark approach separately on each side.,planned,
+algebra-ii,u02-4,,model,Rate table with a positive ray,Day 36. Compare times on either side of a speed boundary.,planned,
+algebra-ii,u02-4,,routine,Restrict before canceling,Day 33. Preserve all denominator zeros in a margin before rewriting.,planned,
+algebra-ii,u02-4,,routine,Recombine the remainder fraction,Day 35. Multiply the divisor by the quotient and restore the remainder.,planned,
+algebra-ii,u02-4,,routine,Test both sides of the time boundary,Day 36. Check allowed rates on either side after solving.,planned,
+algebra-ii,u02-4,,case,Two midpoint return slots,"Days 32 and 33. One selected product, sign, substitution, graph or unit repair per opening.",planned,
+algebra-ii,u02-4,,case,Square bases with fixed volume,Invented for practice. Day 32 uses 96 and 108 cubic centimeters and a separate 150 follow-up.,planned,
+algebra-ii,u02-4,,case,E32 double-width crate,Invented for practice. Reserve volume 162 and the linked dimensions with unlabeled axes.,planned,
+algebra-ii,u02-4,,case,Linear quotient and correction,Day 33. Divide x²+3x+7 by x+1. Check x²+2x+9 over x+2 separately.,planned,
+algebra-ii,u02-4,,case,One canceled factor and a surviving pole,Day 33. Compare behavior at 6 and -4.,planned,
+algebra-ii,u02-4,,case,E33 three reports,Reserve the original restrictions 12 and 17 and the finite approach to 3.6.,planned,
+algebra-ii,u02-4,,case,Badge batch average,Invented for practice. Day 34 uses total cost 42+3n for positive counts.,planned,
+algebra-ii,u02-4,,case,Near and far at a shift of three,Day 34. Tabulate 2+12/(x-3) and mark its zero.,planned,
+algebra-ii,u02-4,,case,E34 shifted branches,Reserve -7+22/(x+13) with both distant ends.,planned,
+algebra-ii,u02-4,,case,Quartic trace prediction and tail pairs,Day 35. Use divisor x²+4 and remainder 2x+15. Check full-column divisions separately.,planned,
+algebra-ii,u02-4,,case,E35 missing power in a cubic,Reserve (-x³+36x+43)/(x+6) and the negative quadratic trend.,planned,
+algebra-ii,u02-4,,case,Positive speed and time cap,Invented for practice. Day 36 uses 72 and 84 km tables and the separate 105/u equation.,planned,
+algebra-ii,u02-4,,case,E36 interrupted pumping,Invented for practice. Reserve 189 liters in 34 minutes with a seven-minute pause.,planned,
+algebra-ii,u02-4,,case,E3a and E3b reserved rewrites,Day 44. Reserve the linear fraction with asymptote at 2 and the quartic over x²+1.,planned,
+algebra-ii,u02-5,,routine,Check in the original equation,review of algebra-i u02-1 [Check in the original equation]. planned only. Verify the solution on the original domain before accepting it.,planned,
+algebra-ii,u02-5,,term,equivalent equations,review of algebra-i u02-2 [equivalent equations]. planned only. Explain the reversible step on a restricted set on day 37.,planned,no
+algebra-ii,u02-5,,term,justify,review of algebra-i u02-2 [justify]. planned only. Explain the reversible step on a restricted set on day 37.,planned,no
+algebra-ii,u02-5,,term,solve,review of math-grade-6 u06-1 [solve]. planned only. Check possible solutions against the restrictions on day 38.,planned,no
+algebra-ii,u02-5,,term,candidate,review of math-grade-6 u06-1 [candidate]. planned only. Check possible solutions against the restrictions on day 38.,planned,no
+algebra-ii,u02-5,,term,check,review of math-grade-3 u05-2 [check]. Test a result in the initial equation.,planned,no
+algebra-ii,u02-5,,term,intersection,review of algebra-i u02-4 [intersection]. planned only. Bracket the shared input on day 37.,planned,no
+algebra-ii,u02-5,,routine,Refine a graphical estimate,review of algebra-i u02-4 [Refine a graphical estimate]. planned only. Bracket the shared input on day 37.,planned,
+algebra-ii,u02-5,,term,difference of squares,review of algebra-i u07-3 [difference of squares]. planned only. Pair opposite terms and use cancellation.,planned,no
+algebra-ii,u02-5,,model,Signed product array,review of algebra-i u06-3 [Signed product array]. planned only. Day 39. Use signed contributions before working without a grid.,planned,
+algebra-ii,u02-5,,term,Pythagorean theorem,review of math-grade-8 u08-2 [Pythagorean theorem]. planned only. Relate leg squares to the hypotenuse with a general argument.,planned,no
+algebra-ii,u02-5,,term,proof,review of math-grade-8 u08-2 [proof]. planned only. Relate leg squares to the hypotenuse with a general argument.,planned,no
+algebra-ii,u02-5,,term,zero product property,review of algebra-i u07-2 [zero product property]. planned only. Generate possible inputs before checking restrictions.,planned,no
+algebra-ii,u02-5,,routine,Choose a form by the question,review of algebra-ii u01-2 [Choose a form by the question]. planned only. Recall indexing and the step between consecutive terms on day 41.,planned,
+algebra-ii,u02-5,,term,common ratio,review of algebra-ii u01-2 [common ratio]. planned only. Recall indexing and the step between consecutive terms on day 41.,planned,no
+algebra-ii,u02-5,,model,Arrows between indexed terms,review of algebra-ii u01-2 [Arrows between indexed terms]. planned only. Recall indexing and the step between consecutive terms on day 41.,planned,
+algebra-ii,u02-5,,case,Festival notice and rehearsal message,review of algebra-ii u01-3 [Festival notice and rehearsal message]. planned only. Separate a new amount from the accumulated result.,planned,
+algebra-ii,u02-5,,term,running total,review of algebra-ii u01-3 [running total]. planned only. Separate a new amount from the accumulated result.,planned,no
+algebra-ii,u02-5,,term,sum,review of algebra-ii u01-3 [sum]. planned only. Separate a new amount from the accumulated result.,planned,no
+algebra-ii,u02-5,,term,rational equation,review of algebra-ii u02-4 [rational equation]. planned only. Review the travel-time relationship on day 37.,planned,no
+algebra-ii,u02-5,,case,Positive speed and time cap,review of algebra-ii u02-4 [Positive speed and time cap]. planned only. Review the travel-time relationship on day 37.,planned,
+algebra-ii,u02-5,,term,extraneous solution,Day 38. A value satisfying a transformed equation that fails the original.,planned,yes
+algebra-ii,u02-5,,term,identity,Day 39. A polynomial equality true for all values of its variables. Distinguish the geometric use for a motion.,planned,yes
+algebra-ii,u02-5,,term,sum of cubes,Day 39. Two cubes added can be expressed as a sum times a quadratic factor.,planned,yes
+algebra-ii,u02-5,,term,Pythagorean triple,Day 40. Three positive integers whose two smaller squares sum to the largest square.,planned,yes
+algebra-ii,u02-5,,term,series,Day 41. A sum of terms in a sequence.,planned,yes
+algebra-ii,u02-5,,term,finite geometric series,Day 41. A sum of a finite number of successive terms related by a common multiplier.,planned,yes
+algebra-ii,u02-5,,term,structure,Days 39 to 41. Use the grouping that exposes a repeat or cancellation.,planned,no
+algebra-ii,u02-5,,term,prove,Day 39. Give a general argument using symbolic products.,planned,no
+algebra-ii,u02-5,,notation,rS-S,Day 41. Subtract the full sum from its shifted multiple.,planned,
+algebra-ii,u02-5,,model,Exclusion margin and candidate list,Day 38. Keep the denominator restrictions visible until the original check.,planned,
+algebra-ii,u02-5,,model,Triangle labeled by two integer parameters,Day 40. Link squared lengths to an identity.,planned,
+algebra-ii,u02-5,,model,Shifted power rows,Day 41. Align equal powers before subtracting and withdraw the supplied layout.,planned,
+algebra-ii,u02-5,,routine,Track the domain through clearing,Days 37 and 38. State when multiplication can be reversed.,planned,
+algebra-ii,u02-5,,routine,Compare symbolic expansions before substitution,Day 39. Account for every term before using numerical values.,planned,
+algebra-ii,u02-5,,routine,Shift and subtract the entire row,Day 41. Match powers and preserve the two exposed ends.,planned,
+algebra-ii,u02-5,,case,Travel boundary and positive crossing,Invented for practice. Day 37 uses 99 km. Refine 31/x=7 separately.,planned,
+algebra-ii,u02-5,,case,E37 half-step crossing,Reserve 5+33/(x-1)=11 and the unmarked crossing.,planned,
+algebra-ii,u02-5,,case,One forbidden root beside a valid root,Day 38. Start with (x²-9)/(x-3)=11 and test original inputs.,planned,
+algebra-ii,u02-5,,case,E38 two exclusions and one added root,Reserve -14 and 19 as exclusions with 8 allowed.,planned,
+algebra-ii,u02-5,,case,Opposite mixed terms and cube cards,Day 39. Compare symbolic products and use 61²-59² separately.,planned,
+algebra-ii,u02-5,,case,E39 symmetric squares,Reserve 12t from the shifted squares and the pair 76 and 70.,planned,
+algebra-ii,u02-5,,case,Integer triangle generator,Day 40. Begin with 5 and 2 before three new parameter pairs.,planned,
+algebra-ii,u02-5,,case,E40 unmarked center,Reserve 113 times 127 and the proof for arbitrary offsets.,planned,
+algebra-ii,u02-5,,case,Equal and unequal shifts,"Day 41. Double from 4, triple from 6, halve from 88 and compare five terms of 12.",planned,
+algebra-ii,u02-5,,case,E41 reversed sum,Reserve the list from 567 down to 7. Accept either index direction.,planned,
+algebra-ii,u02-5,,case,E4a poster target and bound,Invented for practice. Day 44 only. Keep 56 and 2 with target 6 and the four given counts.,planned,
+algebra-ii,u02-5,,case,E4b repeated forbidden candidate,Day 44 only. Reserve the difference of 25 and the excluded root 5.,planned,
+algebra-ii,u02-5,,case,E5 fourth powers,Day 44 only. Reserve the double factorization and numerical fourth powers.,planned,
+algebra-ii,u02-6,,term,integer exponent,review of math-grade-8 u07-1 [integer exponent]. planned only. Use unit 3 readiness item 1 to locate gaps.,planned,no
+algebra-ii,u02-6,,term,negative exponent,review of math-grade-8 u07-1 [negative exponent]. planned only. Use unit 3 readiness item 1 to locate gaps.,planned,no
+algebra-ii,u02-6,,term,irrational,review of math-grade-8 u08-1 [irrational]. planned only. Use the radical argument in readiness item 3.,planned,no
+algebra-ii,u02-6,,term,rational number,review of math-grade-6 u07-1 [rational number]. planned only. Use closure of rational numbers in readiness item 3.,planned,no
+algebra-ii,u02-6,,term,inverse function,review of algebra-i u04-6 [inverse function]. planned only. Check the undoing rule on day 45.,planned,no
+algebra-ii,u02-6,,term,quadratic formula,review of algebra-i u07-5 [quadratic formula]. planned only. Read the whole numerator in readiness item 4.,planned,no
+algebra-ii,u02-6,,term,growth factor,review of algebra-i u05-1 [growth factor]. planned only. Read the multiplier from the rate before timing payments.,planned,no
+algebra-ii,u02-6,,term,recurrence,review of algebra-ii u01-2 [recurrence]. planned only. Count only intervals after the transaction.,planned,no
+algebra-ii,u02-6,,model,Arrows between indexed terms,review of algebra-ii u01-2 [Arrows between indexed terms]. planned only. Count only intervals after the transaction.,planned,
+algebra-ii,u02-6,,term,common ratio,review of algebra-ii u01-2 [common ratio]. planned only. Count only intervals after the transaction.,planned,no
+algebra-ii,u02-6,,term,starting index,review of algebra-ii u01-2 [starting index]. planned only. Count only intervals after the transaction.,planned,no
+algebra-ii,u02-6,,term,contribution,review of algebra-ii u01-3 [contribution]. planned only. Use separate columns on day 42 and a private retry on day 45.,planned,no
+algebra-ii,u02-6,,term,running total,review of algebra-ii u01-3 [running total]. planned only. Use separate columns on day 42 and a private retry on day 45.,planned,no
+algebra-ii,u02-6,,model,One column for each new amount and one for its running total,review of algebra-ii u01-3 [One column for each new amount and one for its running total]. planned only. Use separate columns on day 42 and a private retry on day 45.,planned,
+algebra-ii,u02-6,,routine,Private correction and fresh retry,review of algebra-ii u01-3 [Private correction and fresh retry]. planned only. Use separate columns on day 42 and a private retry on day 45.,planned,
+algebra-ii,u02-6,,case,Two yearly account additions,review of algebra-ii u02-1 [Two yearly account additions]. planned only. Compare two beginning and end schedules.,planned,
+algebra-ii,u02-6,,model,Account timeline,review of algebra-ii u02-1 [Account timeline]. planned only. Compare two beginning and end schedules.,planned,
+algebra-ii,u02-6,,term,multiplicity,review of algebra-ii u02-2 [multiplicity]. planned only. Apply the local sign test on the independent sketch.,planned,no
+algebra-ii,u02-6,,term,rough graph,review of algebra-ii u02-2 [rough graph]. planned only. Apply the local sign test on the independent sketch.,planned,no
+algebra-ii,u02-6,,term,Remainder Theorem,review of algebra-ii u02-3 [Remainder Theorem]. planned only. Day 44. Keep separate divisor inputs.,planned,no
+algebra-ii,u02-6,,term,finite geometric series,review of algebra-ii u02-5 [finite geometric series]. planned only. Day 42. Connect each exponent to its payment date.,planned,no
+algebra-ii,u02-6,,model,Shifted power rows,review of algebra-ii u02-5 [Shifted power rows]. planned only. Day 42. Connect each exponent to its payment date.,planned,
+algebra-ii,u02-6,,term,loan payment,Day 42. The amount subtracted from the balance after that period’s growth in this model.,planned,yes
+algebra-ii,u02-6,,term,balance,Day 42. The amount in the account or still owed at the specified time.,planned,yes
+algebra-ii,u02-6,,term,deposit,Day 42. Money added at a stated time in the fictional model.,planned,yes
+algebra-ii,u02-6,,notation,B(k)=rB(k-1)-M,Day 42. Multiply the previous loan balance before subtracting the fixed payment.,planned,
+algebra-ii,u02-6,,model,Transaction timeline and balance table,Day 42. Connect remaining intervals to powers and remove before the ticket.,planned,
+algebra-ii,u02-6,,routine,Count growth steps after each transaction,Day 42. Distinguish payments at the start from those at the end.,planned,
+algebra-ii,u02-6,,routine,Compare exact and rounded balances,Day 43. Assess the fixed payment against month-by-month rounding.,planned,
+algebra-ii,u02-6,,case,Start and end deposit pairs,Invented for practice. Day 42 uses 50 at factor 1.2 and 40 at factor 1.25.,planned,
+algebra-ii,u02-6,,case,Two-payment rehearsal,Invented for practice. Day 42 uses principal 410 and then 315 with two end payments.,planned,
+algebra-ii,u02-6,,case,E42 year without a deposit,Invented for practice. Reserve four 64 deposits at factor 1.25 followed by one more period of growth.,planned,
+algebra-ii,u02-6,,case,Loan 1 and E43 final adjustment,Invented for practice. Reserve the 1000 principal at one percent monthly and 340 proposal. Score the recommendation once.,planned,
+algebra-ii,u02-6,,case,Loan 2 general derivation,Day 43. Reserve a fully independent shift from the arbitrary finite sum.,planned,
+algebra-ii,u02-6,,case,Loan 3 annual deposits,Invented for practice. Day 43 only. Reserve 24 at ten percent for three end deposits.,planned,
+algebra-ii,u02-6,,case,Loan 4 zero rate,Invented for practice. Day 43 only. Direct addition and the final cent on three installments.,planned,
+algebra-ii,u02-6,,case,E1 signed track and verbal profile,Invented for practice. Reserve both track profiles and collect the sketch before releasing the curve.,planned,
+algebra-ii,u02-6,,case,E2 fractional coefficient pair,Day 44. Reserve 0.5x²-x with x+4 for three operations and closure.,planned,
+algebra-ii,u02-6,,case,E3c separate divisor inputs,Day 44. Reserve x³-7x+6 at 3 and 1 with both factor implications.,planned,
+algebra-ii,u02-6,,case,Four simultaneous unit 2 repair routes,"Day 45. Choose one priority in arithmetic, meaning, graphs or independent work.",planned,
+algebra-ii,u02-6,,case,Unit 3 readiness on day 45,Reserve five prompts from unit 3 field 4 including x²=121 for the last ten minutes.,planned,
