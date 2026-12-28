@@ -1041,3 +1041,61 @@ from_day,to_day,what,where,minutes,error,note
 63,64,s04-P63-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
 64,65,s04-P64-2,Warm-up,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
 65,67,s04-P65-2,Groups,,,Check immediately. Return the practice mark with the opening response and ticket under one cue.
+68,69,s05-X1,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
+69,70,s05-X2,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Point to the feature being judged.
+70,71,s05-X3,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
+71,72,s05-X4,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Recover the learned skill.
+72,73,s05-X5,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Use the supervisor observations.
+73,74,s05-X6,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Match an operation to the job.
+74,75,s05-X7,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Restore the group and date.
+75,76,s05-X8,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
+76,77,s05-X9,On your own,5,,Return at opening. Apply one priority in the shared five-minute repair. Point to the feature being judged.
+77,80,s05-X10,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q1,repair,10,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q2,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q3a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q3b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q4a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q4b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q5a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q5b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q6a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q6b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q7a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q7b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q8a,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q8b,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+78,80,s05-Q8c,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+79,80,s05-Q9,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+80,81,s05-B1,On your own,10,,"One shared second-half block. Model five, try three and verify two."
+80,81,s05-B2,On your own,,,"One shared second-half block. Model five, try three and verify two."
+80,81,s05-B3,On your own,,,"One shared second-half block. Model five, try three and verify two."
+80,81,s05-B4,On your own,,,"One shared second-half block. Model five, try three and verify two."
+68,69,s05-P68-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
+69,70,s05-P69-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
+70,71,s05-P70-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
+71,72,s05-P71-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Recover the learned skill.
+72,73,s05-P72-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Use the supervisor observations.
+73,74,s05-P73-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Compare actions across settings.
+74,75,s05-P74-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Test pay against the priority.
+75,76,s05-P75-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Find a visible action.
+76,77,s05-P76-1,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
+77,80,s05-P77-1,repair,,,Private return and two shared group rounds. Overflow interviews receive an immediate cue on 80.
+69,70,s05-P69-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
+70,71,s05-P70-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
+72,73,s05-P72-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Use the supervisor observations.
+74,75,s05-P74-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Restore the group and date.
+76,77,s05-P76-2,On your own,,,Return at opening. Apply one priority in the shared five-minute repair. Trace each request to its own evidence.
+69,77,resume draft,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+70,77,cover letter,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+70,77,practice application,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+71,77,portfolio entry,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+72,77,week decisions,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+72,77,skills plan,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+73,77,school line,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+73,77,fallback line,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+74,77,independent work decision,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+76,77,interview trail,On your own,,,Written strength and next step returned at setup before independent edits. Preserve original and index the revision.
+72,73,marked week and plan copy,Warm-up,5,,Fix ticked decision or target and keep edit.
+73,74,two-card copy,Warm-up,5,,Repair the ticked link against both cards.
+80,81,s05-X11,Warm-up,1,,Return the two-minute recheck separately before readiness repair. Point to the requested action.

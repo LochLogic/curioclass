@@ -1190,3 +1190,53 @@ s04-P62-2,Checking paper proofs.,,,K,Trace the equipment each task requires.
 s04-P63-2,Become a proofreader.,,,I,Point to an action in the duty list.
 s04-P64-2,A growth rate.,,,E,Read the unit beside the count.
 s04-P65-2,The second mark is neater.,,,J,Match the new need to the lab activity.
+s05-X1,I am helpful.,,,A,Find a visible action.
+s05-X2,My whole resume looks good.,,,C,Point to the feature being judged.
+s05-X3,The first covers everything because it mentions a due date.,,,B,Trace each request to its own evidence.
+s05-X4,Kit went to the exchange and took science.,,,D,Recover the learned skill.
+s05-X5,"I was hired, so I need no practice.",,,G,Use the supervisor observations.
+s05-X5,Practice version labels more.,,,N,Name a result someone can observe.
+s05-X6,"Nothing, because Bo passed drawing.",,,E,Match an operation to the job.
+s05-X7,"Later because hours vary, although 35% of all painters in town work independently.",,,H,Restore the group and date.
+s05-X8,I'm a patient teacher.,,,A,Find a visible action.
+s05-X9,It all sounded great.,,,C,Point to the feature being judged.
+s05-X10,My application because it's good.,,,C,Point to the feature being judged.
+s05-Q1,I work hard is the only evidence.,,,A,Find a visible action.
+s05-Q1,Experience left empty.,,,B,Trace each request to its own evidence.
+s05-Q2,All four are good.,,,C,Point to the feature being judged.
+s05-Q3a,Joined the crew.,,,D,Recover the learned skill.
+s05-Q3b,I also took algebra.,,,D,Recover the learned skill.
+s05-Q4a,I passed math so I qualify for both.,,,E,Match an operation to the job.
+s05-Q4b,Any diploma proves I qualify.,,,E,Match an operation to the job.
+s05-Q5a,Both jobs are indoors.,,,F,Compare actions across settings.
+s05-Q5b,Both are inside so I could do either.,,,F,Compare actions across settings.
+s05-Q6a,Getting hired covers the whole week.,,,G,Use the supervisor observations.
+s05-Q6b,All secure because hired.,,,G,Use the supervisor observations.
+s05-Q6b,Practice often.,,,N,Name a result someone can observe.
+s05-Q7a,The US share is the town share.,,,H,Restore the group and date.
+s05-Q7b,Highest pay settles it.,,,K,Test pay against the priority.
+s05-Q8a,Full match because all 12 are there.,,,B,Trace each request to its own evidence.
+s05-Q8b,I work hard on projects.,,,A,Find a visible action.
+s05-Q8c,25% of all workers work independently.,,,H,Restore the group and date.
+s05-Q8c,400% of surveyed workers work independently.,,,I,Mark the whole first.
+s05-Q9,I know how to check work. I just knew.,,,J,Listen for the new request.
+s05-B1,133.33%,,,I,Mark the whole first.
+s05-B2,2025,,,H,Restore the group and date.
+s05-B3,"Both say 90%, so the ad checks out.",,,H,Restore the group and date.
+s05-B4,"Nothing, the listing looks good.",,,C,Point to the feature being judged.
+s05-P68-1,Jo is helpful.,,,A,Find a visible action.
+s05-P69-1,I am punctual.,,,A,Find a visible action.
+s05-P70-1,The start time alone.,,,B,Trace each request to its own evidence.
+s05-P71-1,The club name.,,,D,Recover the learned skill.
+s05-P72-1,Getting hired.,,,G,Use the supervisor observations.
+s05-P73-1,Being indoors.,,,F,Compare actions across settings.
+s05-P74-1,Only the pay.,,,K,Test pay against the priority.
+s05-P75-1,They are reliable.,,,A,Find a visible action.
+s05-P76-1,Attend orientation.,,,B,Trace each request to its own evidence.
+s05-P77-1,The page looks fine.,,,C,Point to the feature being judged.
+s05-P69-2,Target job.,,,B,Trace each request to its own evidence.
+s05-P70-2,Opening sought.,,,B,Trace each request to its own evidence.
+s05-P72-2,The starter was hired.,,,G,Use the supervisor observations.
+s05-P74-2,Only local photographers.,,,H,Restore the group and date.
+s05-P76-2,Reserve.,,,B,Trace each request to its own evidence.
+s05-X11,Joined the cast.,,,D,Recover the learned skill.
