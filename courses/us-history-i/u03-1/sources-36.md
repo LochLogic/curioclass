@@ -19,8 +19,11 @@ credit: Curio Class originals and summaries. Rights and sources below.
 **South Carolina ordinance, 1832.** A state convention declared the tariff laws void within South Carolina.  
 *The American Yawp, Democracy in America. Paraphrase only.*
 
-**Presidential proclamation, summarized.** Jackson rejected a state’s right to set aside federal law. His enforcement proposal would let federal officials overcome resistance.  
-*The American Yawp, Democracy in America. Paraphrase only.*
+**December 1832 proclamation to South Carolina.** Jackson denied that a state could void federal law.  
+*American Presidency Project, Andrew Jackson Event Timeline. Paraphrase only.*
+
+**January 1833 message to Congress.** Jackson requested more authority to collect duties despite resistance.  
+*American Presidency Project, Andrew Jackson Event Timeline. Paraphrase only.*
 
 **Rate proposal.** Henry Clay offered a gradual reduction.  
 *The American Yawp, Democracy in America. Paraphrase only.*
