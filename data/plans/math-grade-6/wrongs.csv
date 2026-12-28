@@ -909,11 +909,11 @@ s05-P88-5,821 left,851-30,821,I,Subtracts the first width.
 s05-P88-6,831 left,851-20,831,I,Subtracts just twenty.
 s05-P88-7,50 groups,30+20,50,x,Combines first cuts from different rectangles.
 s05-P88-8,Width 20 leaves less.,,,x,Assumes a smaller first cut leaves a smaller area.
-s05-P89-1,33:17,,,x,Changes one entry only.
+s05-P89-1,42:19,,,x,Changes one entry only.
 s05-P89-2,Skip the place.,,,E,Omits the empty place.
 s05-P89-3,50 hundredths,5*10,50,x,Forgets the six hundredths in the dividend.
 s05-P89-4,27,2*10+7,27,E,Drops zero tens.
-s05-P89-5,7 wholes each,,,H,Loses the hundredths unit.
+s05-P89-5,9 wholes each,,,H,Loses the hundredths unit.
 s05-P89-6,4 wholes per share,,,H,Reads hundredths as ones.
 s05-P89-7,23.5,23+F(5;10),23.5,F,Appends the remainder as tenths.
 s05-P90-1,10.75,F(43;4),10.75,x,Takes a quarter of the part.
@@ -946,3 +946,16 @@ s05-P83-9,6.555 is correct.,F(6555;1000),6.555,B,Accepts the distance between di
 s05-P83-10,3.956 + 0.97 = 4.826,F(97;100),0.97,x,Leaves out the traded tenth when finding the missing digit.
 s05-P83-11,0.85,F(48+37;100),0.85,A,Keeps the final digits lined up.
 s05-P83-12,5.564 is correct.,F(5564;1000),5.564,B,Accepts the distance between digits.
+s05-P93-1,38,76//2,38,x,Stops at one half.
+s05-P94-1,38:31,19*2|31,38|31,x,Doubles only the first term.
+s05-P95-1,1/5,F(4;11)/F(20;11),1/5,x,Reverses the two quantities.
+s05-P95-2,Hundredths,,,A,Aligns the last places instead of the tenths.
+s05-P95-3,209,209*1,209,D,Loses the tens shift.
+s05-P95-4,Leave it blank.,,,E,Omits the zero ones place.
+s05-P95-5,0.63,F(63;100),0.63,x,Leaves the divisor unchanged when the dividend changes.
+s05-P95-6,Marks a later result that uses an earlier wrong length.,,,x,Confuses a carried error with the first change.
+s05-P88-9,"1,151 left",1176-25,1151,I,Subtracts the width as an area.
+s05-P88-10,8.37,F(27*31;100),8.37,C,Keeps only the hundredths place of the second factor.
+s05-P89-8,84,8*10+4,84,E,Drops the empty tens place.
+s05-P90-8,35 with 22 left,3*10+5,35,E,Omits zero tens.
+s05-P91-7,36 wholes,792//22,36,H,Reads hundredths as wholes.

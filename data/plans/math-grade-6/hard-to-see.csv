@@ -91,3 +91,6 @@ day,idea,kind,note
 90,A remainder can name loose objects or part of each share.,hidden,Sharing seven remaining units among twelve gives each share seven twelfths more.
 91,A share smaller than one can still contain several tenths.,hidden,An empty ones place and a nonempty tenths place can occur together.
 92,Renaming the unit changes both counts while preserving the number of groups.,moves,Each group and the total acquire the same scale factor.
+93,One remaining length has two uses.,hidden,It is both a rectangle edge and the distance available for repeated intervals.
+94,A remainder can count loose objects or be divided among all the pieces.,hidden,Check the requested unit before deciding what to do with the remainder.
+95,A later calculation can be sound even when its starting value is wrong.,hidden,Trace the first change in value before judging the next operation.
