@@ -9,9 +9,9 @@ credit: ours
 
 Wait for every original. Display with pens down. Cover before revision.
 
-**S1a** 16 triangles for every 28 circles, 16:28. Accept equivalent matching forms such as 4:7.
+**S1a** 16 triangles for every 28 circles, 16:28. Accept equivalent matching forms such as 4:7. Also accept swapping the names instead of the counts, as in circles to triangles is 7:4.
 
-**S1b** 28 circles for every 16 triangles, 28:16. Accept equivalent matching forms such as 7:4.
+**S1b** 28 circles for every 16 triangles, 28:16. Accept equivalent matching forms such as 7:4. Also accept swapping the names instead of the counts, as in triangles to circles is 16:28.
 
 **S2a** Yellow cups and blue cups give (5,3), (10,6), (15,9) and, for example, (20,12). Accept any other distinct positive whole multiple of (5,3).
 

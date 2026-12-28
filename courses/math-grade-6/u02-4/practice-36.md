@@ -28,10 +28,10 @@ Compare these mixtures at twelve blue. Check both tables. Write a reason for you
 | 13 | 6 |
 | 26 | 12 |
 
-Draw your own axes. Plot two pairs from the first table with red horizontal.
+**Cups.** [[s02-P36-7]]
 
-__________________________________________
+{tall}
+
+Draw your own axes on grid paper. Plot two pairs from the first table with red horizontal.
 
 Use the back for more space.
-
-__________________________________________
