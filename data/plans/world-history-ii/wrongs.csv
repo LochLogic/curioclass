@@ -245,7 +245,7 @@ s03-X34,Makers contributed nothing.,,,G,Diagnose this inference once. Accept equ
 s03-X35,Nationality determines each view.,,,AB,Diagnose this inference once. Accept equivalent supported reasoning.
 s03-X35,A novel gives the complete record.,,,I,Diagnose this inference once. Accept equivalent supported reasoning.
 s03-X36,Victims caused the genocide.,,,N,Diagnose this inference once. Accept equivalent supported reasoning.
-s03-X36,Earlier losses cannot matter today.,,,U,Diagnose this inference once. Accept equivalent supported reasoning.
+s03-X36,Earlier losses cannot matter today.,,,U,Ask what might go unheard if affected families were excluded. Accept any specific inference supported by the fictional loss. Repeating the statement is insufficient. Never attribute it to actual descendants.
 s03-X37,The key proves complete obedience.,,,AC,Diagnose this inference once. Accept equivalent supported reasoning.
 s03-X37,Local choices cannot matter.,,,M,Diagnose this inference once. Accept equivalent supported reasoning.
 s03-X39,Negotiation changed nothing.,,,M,Diagnose this inference once. Accept equivalent supported reasoning.
@@ -336,7 +336,7 @@ s03-P35-e,Their dates alone determine their concerns.,,,X,Ground a plausible con
 s03-P36-a,Independence removes every outside obligation.,,,AA,Distinguish the outside claimant’s leverage from formal government.
 s03-P36-b,Defenders could make no decisions.,,,M,Connect a documented action to political capacity.
 s03-P36-c,The people resisting issued the destructive orders against themselves.,,,N,Distinguish Ovaherero and Nama resistance from the German general’s choice to issue destructive orders. Support each side with chronology evidence.
-s03-P36-d,People under pressure simply accepted every demand.,,,W,"Show Ovaherero and Nama resistance and mark negotiation and governing as undocumented in this chronology. Accept question marks or words. Classify Ethiopian resistance, negotiation and governing, link two actions and support one contrast between records."
+s03-P36-d,People under pressure simply accepted every demand.,,,W,"Show Ovaherero and Nama resistance in 1904. Mark negotiations during the uprisings unknown. Credit Ovaherero chiefs with authority over internal disputes under the 1885 treaty only as documented then. Classify Ethiopian resistance, negotiation and governing. Link two Ethiopian actions and contrast the chiefs’ limited jurisdiction with Ethiopian independence using evidence."
 s03-P36-e,Earlier dispossession has no relevance now.,,,U,Connect the recorded loss to a possible purpose without assigning one view to all.
 s03-P36-f,One account must be worthless because its focus differs.,,,I,"Contrast the accounts’ emphasis with an accurate detail about leadership, decisions or military outcomes from each."
 s03-P37-a,Defeat ends every possible response.,,,M,Identify the residents’ market decision and explain why losing the fort did not settle that choice.

@@ -17,6 +17,8 @@ Name ____________________
 
 **Content notice** · Genocide and loss of land.
 
+**Maharero’s treaty with Germany, 1885 · Article IV** · Ovaherero chiefs retained the right to settle disputes among their own people.
+
 **German colonial rule, 1904 to 1908** · German settlers took land. Ovaherero communities rose against colonial rule in January 1904 and Nama communities in October. German General von Trotha issued an extermination order against the Ovaherero in October 1904 and another against the Nama in April 1905. German forces committed genocide against both peoples.
 
 **Namibian remembrance, May 28, 2025** · Namibia marked its first Genocide Remembrance Day. Both peoples continue today. The national notice cannot establish every descendant's view.
