@@ -28,8 +28,10 @@ Callousness means lack of concern. The essay extends the warning to whole people
 
 Mark an image or example in each. Use the writing task on the student page.
 
-First opening ______________________
+First opening __________________________________________________________  
+________________________________________________________________________
 
-Second opening ______________________
+Second opening ________________________________________________________  
+________________________________________________________________________
 
 Public domain texts. Tagore selection ends inside a sentence.
