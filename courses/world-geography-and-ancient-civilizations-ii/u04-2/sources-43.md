@@ -1,0 +1,42 @@
+---
+piece: blank
+course: world-geography-and-ancient-civilizations-ii
+unit: 4.2
+version: draft, not yet taught
+credit: Curio Class
+---
+# Where could a caravan pause?
+
+**Land layer • Han era • north up**
+
+```
+Steppe grassland
+Mountain ridge  ∧ gap ∧
+       Kashgar                 Dunhuang
+          •   Taklamakan          •
+           • Khotan · · · • Miran
+```
+
+Dots on the southern rim show oasis stops. The gap illustrates a pass. Positions are approximate. Trace west from Dunhuang. The route history describes towns along the desert rim. Caravans needed food for animals as well as water.
+
+*Trade Routes, Horses and Camels and Life on the Road. Original schematic and paraphrase.*
+
+Place ______ Resource ______ Effect of a steep climb ______
+
+**Port account • first century CE**
+
+The Periplus lists iron from India among imports at Adulis. It also describes winds that favor sailing from Arabia toward India.
+
+*Anonymous merchant, Periplus 6 and 57. Paraphrase.*
+
+**Sea layer • west at left** Arrows show possible cargo links.
+
+East Africa (Adulis) ← Indian coast
+
+Mediterranean Europe ··· Western Asia (Persian Gulf) ← Indian coast
+
+Dots show onward stages. Seasonal winds can change the departure window.
+
+*Periplus and Rome’s Eastern Trade. Original reconstruction.*
+
+What the map adds ______ Possible delay ______ Unknown cost ______

@@ -30,10 +30,24 @@ from_day,to_day,what,where,minutes,error,note
 6,7,s01-X6j,Warm-up,0,I,One assigned retry. Act on the private cue in the folder.
 6,7,s01-X6k,Warm-up,0,H,One assigned retry. Act on the private cue in the folder.
 7,8,s02-X7,own,5,A,Trace each action back to changed.
+7,8,s02-P7-1 s02-P7-2 s02-P7-3 s02-P7-4,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+7,8,s02-P7-5 s02-P7-6 s02-P7-7,own,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
 8,9,s02-X8,own,5,D,"Independently mark both accounts, give the photo’s unique detail and check the cue."
+8,9,s02-P8-1 s02-P8-2 s02-P8-3,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+8,9,s02-P8-4 s02-P8-5 s02-P8-6 s02-P8-7 s02-P8-8 s02-P8-9,own,0,,Use the returned practice sheet and shared cue during the exit repair.
+8,9,s02-X7,own,1,A,Minute six. Retry the flag changes from the reread paragraph.
 9,10,s02-X9,own,5,H,Last five minutes. Restore the original artist privately.
+9,10,s02-P9-1 s02-P9-2 s02-P9-3,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+9,10,s02-P9-4 s02-P9-5 s02-P9-6 s02-P9-7 s02-P9-8,own,0,,Use the returned practice sheet and shared cue during the exit repair.
+9,10,s02-X8,own,1,D,Minute seven (minute eight if short). Retry the photo obstacle with old answers covered.
 10,11,s02-X10,Warm-up,3,F,Trace the reach of the observation. Continue coaching during the three search minutes after the two retries.
+10,11,s02-P10-1 s02-P10-2 s02-P10-3 s02-P10-4,Warm-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+10,11,s02-P10-5 s02-P10-6 s02-P10-7,Warm-up,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
+10,11,s02-X9,own,1,H,First investigation minute. Retry the tracing label and reason privately.
+10,11,s02-X10,own,1,F,Second investigation minute. Retry witness coverage after the opening repair.
 11,12,s02-X11,Set-up,1,J,Act on the private notebook cue and close it. Return vague changes to day 13 revision.
+11,12,s02-P11-1 s02-P11-2 s02-P11-3 s02-P11-4 s02-P11-5 s02-P11-6 s02-P11-7,Set-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+11,13,s02-X11,revise with a reader,5,J,Apply the specific change to the inquiry first. Assessment exchange follows separately.
 12,13,s02-E1,repair,10,A,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
 12,13,s02-E2,repair,0,C,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
 12,13,s02-E3,repair,0,D,"One packet. Reteach the earliest miss only. Revise during the reader exchange. If folded, send to day 15."
@@ -50,18 +64,57 @@ from_day,to_day,what,where,minutes,error,note
 13,14,s02-X13f,Set-up,0,F,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
 13,14,s02-X13g,Set-up,0,G,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
 13,14,s02-X13h,Set-up,0,H,One assigned slip. Act on the private cue in the folder before the mid-year sitting.
-7,8,s02-P7-1 s02-P7-2 s02-P7-3 s02-P7-4,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
-8,9,s02-P8-1 s02-P8-2 s02-P8-3,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
-9,10,s02-P9-1 s02-P9-2 s02-P9-3,own,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
-10,11,s02-P10-1 s02-P10-2 s02-P10-3 s02-P10-4,Warm-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
-11,12,s02-P11-1 s02-P11-2 s02-P11-3 s02-P11-4 s02-P11-5 s02-P11-6 s02-P11-7,Set-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
 13,14,s02-P13-1 s02-P13-2 s02-P13-3 s02-P13-4,Set-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
-7,8,s02-P7-5 s02-P7-6 s02-P7-7,own,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
-10,11,s02-P10-5 s02-P10-6 s02-P10-7,Warm-up,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
-8,9,s02-P8-4 s02-P8-5 s02-P8-6 s02-P8-7 s02-P8-8 s02-P8-9,own,0,,Use the returned practice sheet and shared cue during the exit repair.
-9,10,s02-P9-4 s02-P9-5 s02-P9-6 s02-P9-7 s02-P9-8,own,0,,Use the returned practice sheet and shared cue during the exit repair.
-8,9,s02-X7,own,1,A,Minute six. Retry the flag changes from the reread paragraph.
-9,10,s02-X8,own,1,D,Minute seven (minute eight if short). Retry the photo obstacle with old answers covered.
-10,11,s02-X9,own,1,H,First investigation minute. Retry the tracing label and reason privately.
-10,11,s02-X10,own,1,F,Second investigation minute. Retry witness coverage after the opening repair.
-11,13,s02-X11,revise with a reader,5,J,Apply the specific change to the inquiry first. Assessment exchange follows separately.
+14,15,sC-E14-1,repair,5,A,One packet. Act on the marked line in the opening and revise in Groups. Ring just one action or time.
+14,15,sC-E14-2,repair,0,B,One packet. Act on the marked line in the opening and revise in Groups. Trace both questions to the chosen part.
+14,15,sC-E14-3,repair,0,C,One packet. Act on the marked line in the opening and revise in Groups. Turn the question into a possible answer.
+14,15,sC-E14-4,repair,0,,One packet. Act on the marked line in the opening and revise in Groups. Compare the detail with the overview alone.
+14,15,sC-E14-5,repair,0,D,One packet. Act on the marked line in the opening and revise in Groups. Separate given details from missing ones.
+14,15,sC-E14-6,repair,0,E,One packet. Act on the marked line in the opening and revise in Groups. Follow the topic label to a source that addresses the gap.
+14,15,sC-E14-7,repair,0,D,One packet. Act on the marked line in the opening and revise in Groups. Point each step at an unknown.
+14,15,sC-E14-8,repair,0,I,One packet. Act on the marked line in the opening and revise in Groups. Keep the same question and terms.
+14,15,sC-E14-9,repair,0,F,One packet. Act on the marked line in the opening and revise in Groups. Start once from each kind.
+14,15,sC-E14-10,repair,0,G,One packet. Act on the marked line in the opening and revise in Groups. Follow the listing through to a specific finding.
+14,15,sC-E14-11,repair,0,H,One packet. Act on the marked line in the opening and revise in Groups. Replace praise with what the route let you do.
+15,16,sC-X15a,Warm-up,2,A,One assigned retry. Use the private cue and change that step. Choose one feature and link both questions to it.
+15,16,sC-X15b,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Offer a possible answer.
+15,16,sC-X15c,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Follow the need to the right source.
+15,16,sC-X15d,Warm-up,0,H,One assigned retry. Use the private cue and change that step. Say what each starting list helped you do.
+15,16,sC-X15e,Warm-up,0,A,One assigned retry. Use the private cue and change that step. Cover the lines and retell just the method.
+15,16,sC-X15f,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Give each box a name that explains the connection.
+15,16,sC-X15g,Warm-up,0,D,One assigned retry. Use the private cue and change that step. Name the detail each maker alone contributes.
+15,16,sC-X15h,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Name the effect on the reader.
+15,16,sC-X15i,Warm-up,0,I,One assigned retry. Use the private cue and change that step. Locate the offer to sell.
+15,16,sC-X15j,Warm-up,0,F,One assigned retry. Use the private cue and change that step. Check which arrival the guard could see.
+15,16,sC-X15k,Warm-up,0,G,One assigned retry. Use the private cue and change that step. Show where Lee’s exact wording starts and ends.
+15,16,sC-X15l,Warm-up,0,H,One assigned retry. Use the private cue and change that step. Name who supplied the idea and why.
+16,17,s03-X16,own,5,A,Trace the claim to the evidence.
+16,17,s03-P16-1 s03-P16-2,own,0,,Check in class as students respond. Return practice with the exit in the same folder. Use one cue on the first missed step during that return.
+17,18,s03-X17,own,5,B,Test whether yes alone would do.
+17,18,s03-P17-1 s03-P17-2 s03-P17-3 s03-P17-4,own,0,,Return the assigned story or schoolyard edits with the other practice and exit. Use one cue on the first missed step.
+18,19,s03-X18,own,5,C,Match the meaning to the speaker.
+18,19,s03-P18-2,own,0,A,Same notebook return as the exit. Repair only the first missed link.
+18,19,s03-P18-1 s03-P18-3 s03-P18-4,own,0,,Check the survey or observation match in class. Return the assigned practice with the notebook. Use one cue on the first missed step.
+19,20,s03-X19,Set-up,1,A,Trace the claim to the evidence.
+19,20,s03-P19-3,Set-up,0,A,Same notebook return as the exit. Repair only the first missed link.
+19,20,s03-P19-1 s03-P19-2,Set-up,0,,Check in class as students respond. Return practice with the notebook in the same folder. Use one cue on the first missed step during that return.
+20,21,s03-E1,repair,10,A,"One packet, first missed step only. Trace the claim to the evidence."
+20,21,s03-E2,repair,0,A,"One packet, first missed step only. Trace the claim to the evidence."
+20,21,s03-E3,repair,0,B,"One packet, first missed step only. Test whether yes alone would do."
+20,21,s03-E4,repair,0,B,"One packet, first missed step only. Test whether yes alone would do."
+20,21,s03-E5,repair,0,C,"One packet, first missed step only. Match the meaning to the speaker."
+20,21,s03-E6,repair,0,D,"One packet, first missed step only. Link the question to a reply detail."
+20,21,s03-E7,repair,0,E,"One packet, first missed step only. Remove names and credit the role."
+21,22,s03-X21a,Warm-up,2,A,One assigned retry shares two minutes with returned practice. Coach repeat misses for five minutes during independent work.
+21,22,s03-X21b,Warm-up,0,A,One assigned retry. Trace the claim to the evidence.
+21,22,s03-X21c,Warm-up,0,A,One assigned retry. Trace the claim to the evidence.
+21,22,s03-X21d,Warm-up,0,B,One assigned retry. Test whether yes alone would do.
+21,22,s03-X21e,Warm-up,0,C,One assigned retry. Match the meaning to the speaker.
+21,22,s03-X21f,Warm-up,0,D,One assigned retry. Link the question to a reply detail.
+21,22,s03-X21g,Warm-up,0,E,One assigned retry. Remove names and credit the role.
+21,22,s03-X21h,Warm-up,0,F,One assigned retry. Wait for the entire answer.
+21,22,s03-P21-1,Warm-up,0,,Check in class as students respond. Return practice with the assigned retry in the same folder. Use one cue on the first missed step during that return.
+16,17,s03-P16-3 s03-P16-4,own,0,,Check in class and return with the other practice in the same folder and time.
+19,20,s03-P19-4 s03-P19-5,Set-up,0,,Check in class and return with the other practice in the same folder and time.
+21,22,s03-P21-2 s03-P21-3 s03-P21-4 s03-P21-5,Warm-up,0,,Return only the practice used for the assigned repair with the retry. Share its two minutes and cue.
+16,17,s03-P16-5,own,0,,Discuss during the sketch model. Return with the other practice.
