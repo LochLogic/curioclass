@@ -106,32 +106,32 @@ retry slips,29,29 30,folder,student,Two blank scraps per writer. Name and fold C
 blank covers,29,29 32,folder,student,"Hide records or earlier writing, including the day 28 reverse."
 clean class copy,32,32,teacher file,room,One unmarked set of the cited records to supply obscured lines.
 correction masters,34,34,teacher file,room,"Display the rows from response.md. Cut assigned cases in stacks from response.md and cases-1.md, cases-2.md, cases-3.md, cases-4.md and cases-5.md. Issue only one per student."
-unit 3 readings 35,35,35 36 37,folder,student,courses/us-history-i/u03-1/sources-35.md
+unit 3 readings 35,35,35 36 37 47,folder,student,courses/us-history-i/u03-1/sources-35.md
 ticket 35 evidence,35,35 36 37,folder,student,courses/us-history-i/u03-1/ticket-35.md Issue only with the half slip.
-unit 3 readings 36,36,36,folder,student,courses/us-history-i/u03-1/sources-36.md
-ticket 36 evidence,36,36 37 38,folder,student,courses/us-history-i/u03-1/ticket-36.md Issue only with the half slip.
+unit 3 readings 36,36,36 47,folder,student,courses/us-history-i/u03-1/sources-36.md
+ticket 36 evidence,36,36 37 38 47,folder,student,courses/us-history-i/u03-1/ticket-36.md Issue only with the half slip.
 unit 3 readings 37,37,37,folder,student,courses/us-history-i/u03-1/sources-37.md
-ticket 37 evidence,37,37 38,folder,student,courses/us-history-i/u03-1/ticket-37.md Issue only with the half slip.
+ticket 37 evidence,37,37 38 47,folder,student,courses/us-history-i/u03-1/ticket-37.md Issue only with the half slip.
 unit 3 readings 38,38,38 47,folder,student,courses/us-history-i/u03-1/sources-38.md
 ticket 38 evidence,38,38 39,folder,student,courses/us-history-i/u03-1/ticket-38.md Issue only with the half slip.
-unit 3 readings 39,39,39 40,folder,student,courses/us-history-i/u03-1/sources-39.md
-ticket 39 evidence,39,39 40,folder,student,courses/us-history-i/u03-1/ticket-39.md Issue only with the half slip.
-unit 3 readings 40,40,40,folder,student,courses/us-history-i/u03-2/sources-40.md
+unit 3 readings 39,39,39 40 47,folder,student,courses/us-history-i/u03-1/sources-39.md
+ticket 39 evidence,39,39 40 47,folder,student,courses/us-history-i/u03-1/ticket-39.md Issue only with the half slip.
+unit 3 readings 40,40,40 47,folder,student,courses/us-history-i/u03-2/sources-40.md
 ticket 40 evidence,40,40 41,folder,student,courses/us-history-i/u03-2/ticket-40.md Issue only with the half slip.
-unit 3 readings 41,41,41,folder,student,courses/us-history-i/u03-2/sources-41.md
-ticket 41 evidence,41,41 42,folder,student,courses/us-history-i/u03-2/ticket-41.md Issue only with the half slip.
-unit 3 readings 42,42,42,folder,student,courses/us-history-i/u03-2/sources-42.md
+unit 3 readings 41,41,41 42 47,folder,student,courses/us-history-i/u03-2/sources-41.md
+ticket 41 evidence,41,41 42 47,folder,student,courses/us-history-i/u03-2/ticket-41.md Issue only with the half slip.
+unit 3 readings 42,42,42 43 47,folder,student,courses/us-history-i/u03-2/sources-42.md
 ticket 42 evidence,42,42 43,folder,student,courses/us-history-i/u03-2/ticket-42.md Issue only with the half slip.
-unit 3 readings 43,43,43,folder,student,courses/us-history-i/u03-2/sources-43.md
-ticket 43 evidence,43,43 44,folder,student,courses/us-history-i/u03-2/ticket-43.md Issue only with the half slip.
-unit 3 readings 44,44,44 47,folder,student,courses/us-history-i/u03-2/sources-44.md
+unit 3 readings 43,43,43 47,folder,student,courses/us-history-i/u03-2/sources-43.md
+ticket 43 evidence,43,43 44 47,folder,student,courses/us-history-i/u03-2/ticket-43.md Issue only with the half slip.
+unit 3 readings 44,44,44 45 47,folder,student,courses/us-history-i/u03-2/sources-44.md
 ticket 44 evidence,44,44 45,folder,student,courses/us-history-i/u03-2/ticket-44.md Issue only with the half slip.
 unit 3 readings 45,45,45,folder,student,courses/us-history-i/u03-2/sources-45.md
-ticket 45 evidence,45,45 47,folder,student,courses/us-history-i/u03-2/ticket-45.md Issue only with the half slip.
-unit 3 assessment,46,46 47,folder,student,"Question booklet with blank matrix and treaty card, plus courses/us-history-i/u03-2/insert-46.md. Return privately."
-unit 3 corrections,47,47 48,folder,student,response.md and one precut case from cases.md per reader. Fold for return.
-unit 3 supplies,35,35 36 37 38 39 40 41 42 43 44 45 47,folder,student,"Numbered folder, notebook, pencil, blank paper to mask later regions. Store notes away for day 46. Without copies precut one blank half sheet per student per exit on days 35 to 39."
-unit 3 teacher set,35,35 36 37 38 39 40 41 42 43 44 45 46 47,teacher file,room,"Record, family master, openers, source masters, private keys, question board, scissors and optional display. Retain ticket evidence masters for no-copier returns and retries. Redisplay through repair, then cover."
+ticket 45 evidence,45,45 46 47,folder,student,courses/us-history-i/u03-2/ticket-45.md Issue only with the half slip.
+unit 3 assessment,46,46 47,folder,student,Single-sided question sheets. Keep question 6 and treaty card with courses/us-history-i/u03-2/insert-46.md at the teacher desk until question 5 closes. Return the complete set privately.
+unit 3 corrections,47,47 48 49,folder,student,"Private sequence on response.md and one panel from cases.md, cases-2.md, cases-3.md, cases-4.md, cases-5.md, cases-6.md or cases-7.md per reader. Fold and return privately. Keep flagged evidence for separate practice after day 49 collection."
+unit 3 supplies,35,35 36 37 38 39 40 41 42 43 44 45 47,folder,student,"Numbered folder, notebook, pencil, blank paper to mask later regions. Store notes away for day 46. Without copies precut one blank half sheet per student per exit on days 35 to 45."
+unit 3 teacher set,35,35 36 37 38 39 40 41 42 43 44 45 46 47,teacher file,room,"Record, family master, openers, source masters, private keys, question board, scissors and optional display. Retain ticket evidence masters for no-copier returns and retries. Redisplay through repair, then cover. Use the sixteen-cell grid in courses/us-history-i/u03-2/key.md for day 46."
 unit 3 review copies,47,47,folder,student,Reissue day 23 and 44 sources for cumulative review.
 unit 3 notebook and pencil,35,35 36 37 38 39 40 41 42 43 44 45 47,folder,student,Students keep practice with the readings.
 unit 3 half slips,35,35 36 37 38 39 40 41 42 43 44 45,covered stack,student,One fresh ticket per reader. Print the evidence on the reverse. Return privately next day. Keep slips 35 and 36 through their retries.

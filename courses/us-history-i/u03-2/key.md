@@ -8,13 +8,13 @@ audience: teacher
 ---
 # Private scoring notes
 
-**Day 46 printing.** Place this context on the question page beside item 6. Credit Curio Class, Articles VIII and IX.
+**Day 46 printing.** Print question 6 and this context together on their own leaf. Release with the maps only after question 5 closes. Credit Curio Class, Articles VIII and IX.
 
 The 1848 treaty changed the international border. Article VIII allowed Mexican residents to remain or move and addressed property and citizenship choices. Article IX promised liberty, property and religious protection.
 
-Give item 5 four blank rows labeled Louisiana Purchase, War of 1812, Manifest Destiny and Texas annexation. Head the columns Cause, Immediate effect and Lasting effect. Give separate blank lines for Oregon, Mexican Cession, Gadsden Purchase and Residents.
+Give item 5 four blank rows labeled Louisiana Purchase, War of 1812, Manifest Destiny and Texas annexation. Head the columns Cause, Immediate effect and Lasting effect. Give separate blank lines for Oregon, Mexican Cession, Gadsden strip and Residents. Keep all four spaces on side 1.
 
-**Factual comparison after writing closes.** Rotation changed officeholders. Jackson vetoed Bank renewal. Van Buren was president at the main Cherokee roundup. South Carolina withdrew its tariff challenge. Louisiana purchase in 1803 preceded the War of 1812. Texas joined in 1845. Britain negotiated the Oregon boundary in 1846. Mexico ceded territory in 1848. The southern purchase was completed in 1854. Compare silently. Mark reasoning privately using record.md.
+**Factual comparison after writing closes.** Rotation changed officeholders. Jackson vetoed Bank renewal. Van Buren was president at the main Cherokee roundup. South Carolina withdrew its tariff challenge. Louisiana purchase in 1803 preceded the War of 1812. Texas joined in 1845. Britain negotiated the Oregon boundary in 1846. Mexico ceded territory in 1848. The Gadsden Purchase was completed in 1854. Compare silently. Mark reasoning privately on the assessment record below.
 
 **s03-X40** Produce could reach seagoing markets through New Orleans. The strip offered a possible rail corridor. Neither line proves residents agreed.
 
@@ -36,9 +36,13 @@ Give item 5 four blank rows labeled Louisiana Purchase, War of 1812, Manifest De
 
 **s03-E4** South Carolina claimed it could void federal duties. Jackson backed collection while compromise reduced rates and the state withdrew its tariff challenge. His defense of federal law contrasts with failure to protect Cherokee authority against Georgia.
 
-**s03-E5** Louisiana Purchase: port access, expanded claims, mounting settlement pressure. War of 1812: impressment, military defeat of Tecumseh’s alliance, weakened resistance to settlement. Manifest Destiny: appetite for land, public support for annexation, continued dispossession. Texas annexation: slaveholding interests, statehood, lasting conflict over slavery in lands gained after war. Oregon agreement with Britain, treaty after war with Mexico, southern rail corridor purchased from Mexico. Mexican residents who stayed could become US citizens without moving.
+**s03-E5** Louisiana Purchase: port access, expanded claims, mounting settlement pressure. War of 1812: impressment, military defeat of Tecumseh’s alliance, weakened resistance to settlement. Manifest Destiny: appetite for land, public support for annexation, continued dispossession. Texas annexation: slaveholding interests, statehood, lasting conflict over slavery in lands gained after war. Oregon agreement with Britain, treaty after war with Mexico, Gadsden Purchase of a southern rail corridor from Mexico. Mexican residents who stayed could become US citizens without moving.
 
 **s03-E6** Mitchell’s Oregon route beside the Platte could guide migrants west along a river. Reynolds places free California beside western territory open to dispute over slavery, making control of neighboring lands politically important. Mexican neighbors in California could stay under new rule and maintain property ties under Article VIII. The maps cannot verify enforcement.
+
+## Day 47 private assignments
+
+Use cases.md for 1 to 4, cases-2.md for 5 to 8, cases-3.md for 9 to 12, cases-4.md for 13 to 16, cases-5.md for 17 to 20, cases-6.md for 21 to 24 and cases-7.md for 25 to 28. Match the priority error to a panel. A 1, B 5, C 2, D 6, E 7, F 8, G 9, H 10, I 11, J 12, K 13, L 14, M 15, N 16, O 17, P 4, Q 18, R 3, S 19. For missing reasoning without a letter use the closest skill. Use 20 for cause and timescales, 21 for transfer methods, 22 for route economics, 23 for representation, 24 for credit and power, 25 for consistency, 26 for turnover and competence, 27 for administrations and removal, 28 for residents and protection. Use 4 for cultural inference or complete work. For a missing map limit choose 10 or 18. Check historical specifics against the saved source during Groups. Score only the reasoned final sentence on the new case.
 
 **s03-P47-1** The mayor rewarded donors, so the replacements cannot show wider public control.
 
@@ -47,3 +51,145 @@ Give item 5 four blank rows labeled Louisiana Purchase, War of 1812, Manifest De
 **s03-P47-3** Despite fixed borders one port may control less because it lost patrol capacity.
 
 **s03-P47-4** The hatch identifies a zone while the notices document different teaching languages.
+
+**s03-P47-13** Three licenses remain valid because the decision concerned only one operator.
+
+**s03-P47-14** The council still governs because it sets water rules after the move.
+
+**s03-P47-15** The district gained a lower rate while regional collectors retained authority to collect.
+
+**s03-P47-16** Merchants sought cheaper transport and the council authorized funds while the editor merely argued for the bridge.
+
+**s03-P47-17** The meadow came by purchase seven years before a truce that restored the line.
+
+**s03-P47-18** The map defines a district but the log supplies collection evidence only for the capital.
+
+**s03-P47-19** Export gains cannot establish equal benefit because fishing families lost their landing.
+
+**s03-P47-20** The May boat journey north and July road journey east took place under different governors.
+
+**s03-P47-21** The visitors lacked the mandate given only to the elected team so their signatures cannot show consent.
+
+**s03-P47-22** The assembly already made laws in 1904 so the later ruling recognized existing authority.
+
+**s03-P47-23** Assigning criminal cases to a court settles who hears them and leaves ownership unresolved.
+
+**s03-P47-24** The mayor challenged privilege but without later bids equal access remains unproved.
+
+**s03-P47-25** The register documents local pupils eight years before the new border so a community existed earlier.
+
+**s03-P47-26** The signatures show official agreement while the valley residents’ own position remains unknown.
+
+**s03-P47-27** The president opposed new bases while the islands retained their governments so the warning conferred no rule.
+
+**s03-P47-28** The board sought lower costs before opening the canal and the mills appeared years later.
+
+**s03-P47-29** Only the strip was bought because negotiation fixed the river line and a peace treaty transferred the plateau.
+
+**s03-P47-30** The pass could connect farms to buyers but a path alone cannot establish sales.
+
+**s03-P47-31** The coast gains a second delegate because its two districts each send one.
+
+**s03-P47-32** The veto shows executive influence but farmers could lose seasonal loans when the charter expires.
+
+**s03-P47-33** Collecting taxes upheld one rule while disbanding protected councils violated the other.
+
+**s03-P47-34** Opening positions can bring new people in but selecting supporters without training requirements risks competence.
+
+**s03-P47-35** The successor enforced the earlier order at the cost of homes while the council continued to govern.
+
+**s03-P47-36** The promised access failed in practice because guards denied villagers water.
+
+## Preparing accessible inserts
+
+Before copying allow ten minutes for a large master. Enlarge both crops with keys and scales together. On clear paper aligned over B, place sparse dots inside free California and Iowa, diagonal strokes inside Missouri and small crosses in the disputed western territory, Kansas and Nebraska. Leave text, borders and scale clear. Attach at the top. Add the same three samples beside the legend for free, slavery permitted and disputed respectively. On A trace no new lines. Enlarge its existing line samples with the routes. Check a grayscale proof against both originals. Keep dates and north up.
+
+For a handwritten set allow fifteen minutes per full set or three per description alone before class. Copy the captions with these spatial descriptions and the scale labels from the originals.
+
+- A. The US proposal follows 49 degrees north. Britain’s follows the Columbia. The Oregon route follows the Platte system. The caravan route leads southwest to Santa Fe.
+- B. Free California borders a western territory open to dispute. Free Iowa lies north of Missouri, which permits slavery. Kansas and Nebraska lie to the west where the slavery question reopened.
+
+## Private day 46 assessment record
+
+<style>body.key th, body.key td {padding:.12em .2em; line-height:1.2}</style>
+
+Use this grid for the assessment. Reserve the earlier unit sheet for daily records. Each numbered row belongs to one folder. Score 0, 1 or 2 per cell, blank for absence. Add error letters beside low scores. Keep ticket letters separate. Ignore optional notes.
+
+1 to 4 follow the four policy judgments above. For each of the first four expansion cells require a cause and both timescales. For each transfer require parties and method. Score the resident effect separately. In the last four cells require located reasoning and a limit. Check off maps A, B and the card in the margin. Charge a missing source only once against an affected relationship.
+
+<div style="break-before:page"></div>
+
+| No. | 1 Jobs | 2 Bank | 3 Removal | 4 Tariff | 5 Louisiana | 5 War | 5 Destiny | 5 Texas |
+|---|---|---|---|---|---|---|---|---|
+| 1 |   |   |   |   |   |   |   |   |
+| 2 |   |   |   |   |   |   |   |   |
+| 3 |   |   |   |   |   |   |   |   |
+| 4 |   |   |   |   |   |   |   |   |
+| 5 |   |   |   |   |   |   |   |   |
+| 6 |   |   |   |   |   |   |   |   |
+| 7 |   |   |   |   |   |   |   |   |
+| 8 |   |   |   |   |   |   |   |   |
+| 9 |   |   |   |   |   |   |   |   |
+| 10 |   |   |   |   |   |   |   |   |
+| 11 |   |   |   |   |   |   |   |   |
+| 12 |   |   |   |   |   |   |   |   |
+| 13 |   |   |   |   |   |   |   |   |
+| 14 |   |   |   |   |   |   |   |   |
+| 15 |   |   |   |   |   |   |   |   |
+
+| No. | 5 Oregon | 5 Cession | 5 Gadsden | 5 Resident | 6 Political | 6 Economic | 6 Cultural | 6 Limit |
+|---|---|---|---|---|---|---|---|---|
+| 1 |   |   |   |   |   |   |   |   |
+| 2 |   |   |   |   |   |   |   |   |
+| 3 |   |   |   |   |   |   |   |   |
+| 4 |   |   |   |   |   |   |   |   |
+| 5 |   |   |   |   |   |   |   |   |
+| 6 |   |   |   |   |   |   |   |   |
+| 7 |   |   |   |   |   |   |   |   |
+| 8 |   |   |   |   |   |   |   |   |
+| 9 |   |   |   |   |   |   |   |   |
+| 10 |   |   |   |   |   |   |   |   |
+| 11 |   |   |   |   |   |   |   |   |
+| 12 |   |   |   |   |   |   |   |   |
+| 13 |   |   |   |   |   |   |   |   |
+| 14 |   |   |   |   |   |   |   |   |
+| 15 |   |   |   |   |   |   |   |   |
+
+<div style="break-before:page"></div>
+
+| No. | 1 Jobs | 2 Bank | 3 Removal | 4 Tariff | 5 Louisiana | 5 War | 5 Destiny | 5 Texas |
+|---|---|---|---|---|---|---|---|---|
+| 16 |   |   |   |   |   |   |   |   |
+| 17 |   |   |   |   |   |   |   |   |
+| 18 |   |   |   |   |   |   |   |   |
+| 19 |   |   |   |   |   |   |   |   |
+| 20 |   |   |   |   |   |   |   |   |
+| 21 |   |   |   |   |   |   |   |   |
+| 22 |   |   |   |   |   |   |   |   |
+| 23 |   |   |   |   |   |   |   |   |
+| 24 |   |   |   |   |   |   |   |   |
+| 25 |   |   |   |   |   |   |   |   |
+| 26 |   |   |   |   |   |   |   |   |
+| 27 |   |   |   |   |   |   |   |   |
+| 28 |   |   |   |   |   |   |   |   |
+| 29 |   |   |   |   |   |   |   |   |
+| 30 |   |   |   |   |   |   |   |   |
+
+| No. | 5 Oregon | 5 Cession | 5 Gadsden | 5 Resident | 6 Political | 6 Economic | 6 Cultural | 6 Limit |
+|---|---|---|---|---|---|---|---|---|
+| 16 |   |   |   |   |   |   |   |   |
+| 17 |   |   |   |   |   |   |   |   |
+| 18 |   |   |   |   |   |   |   |   |
+| 19 |   |   |   |   |   |   |   |   |
+| 20 |   |   |   |   |   |   |   |   |
+| 21 |   |   |   |   |   |   |   |   |
+| 22 |   |   |   |   |   |   |   |   |
+| 23 |   |   |   |   |   |   |   |   |
+| 24 |   |   |   |   |   |   |   |   |
+| 25 |   |   |   |   |   |   |   |   |
+| 26 |   |   |   |   |   |   |   |   |
+| 27 |   |   |   |   |   |   |   |   |
+| 28 |   |   |   |   |   |   |   |   |
+| 29 |   |   |   |   |   |   |   |   |
+| 30 |   |   |   |   |   |   |   |   |
+
