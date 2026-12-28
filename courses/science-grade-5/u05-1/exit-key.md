@@ -12,7 +12,7 @@ audience: teacher
 
 Teacher only. Before class, separate this file from student copies.
 Read each record headed invented aloud as invented for practice.
-Check each child's independent paper. 85 and 87 use the ticket alone. On 86 collect X86-1 with the profile and X86-2 on side 1. On 88 collect X88-1 with X88-2 and X88-3 on side 2.
+Check each child's independent paper. 85 and 87 use the ticket alone. On 86 collect X86-1 with the profile and X86-2 on side 1. On 88 collect the student page first, then give one sheet with X88-1, X88-2 and X88-3.
 
 ## s05-X85
 
@@ -48,24 +48,24 @@ Meets: Land redirects air upward. Clouds and rain form, but air continues across
 
 ## s05-X88-1
 
-Water transports land material.
+Moving ocean water transports land material along the shore.
 
 Look-fors: water-land action
 
-Meets: Moving water carries pebbles along land. | Not yet: Land, water, air. (A)
+Meets: The moving water carried the pebbles along the shore. | Not yet: Land, water, air. (A)
 
 ## s05-X88-2
 
-Water provides habitat for living things.
+Water provides habitat for living things. Alike: one system acts on another in both cases. Different: water gives living things a place to live, while land turns moving air.
 
-Look-fors: water-life action
+Look-fors: water-life action | one likeness and one difference with the mountain case
 
-Meets: Coastal water provides habitat for the animals. | Not yet: Land, water, air. (A)
+Meets: Coastal water gives the animals a place to live. In both cases one system acts on another. Here water acts on life; there land turns air. | Not yet: Land, water, air. (A)
 
 ## s05-X88-3
 
-Ocean water moderates nearby air temperatures.
+Ocean water warms slowly, so it keeps nearby air from getting as hot.
 
 Look-fors: water-air action
 
-Meets: Ocean water moderates air temperature, consistent with the smaller seasonal change. | Not yet: Unseen air cannot act. (C)
+Meets: The ocean warms slowly, so it kept the beach air cooler. | Not yet: Unseen air cannot act. (C)

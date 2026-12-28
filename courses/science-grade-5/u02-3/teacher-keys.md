@@ -22,11 +22,11 @@ Does not yet: Fallen leaves become nothing
 
 ## s02-X28
 
-Environmental water to roots and air to leaves; tree food to caterpillar to bird. Legend: matter passes from food to eater. Invented relationships are not animals observed in jars.
+Environmental water to roots and air to leaves; tree food to caterpillar and to beetle, then each to bird. The tree is the producer; a caterpillar, beetle or bird is a consumer. Legend: matter passes from food to eater. Invented relationships are not animals observed in jars.
 
-Look for: water/air inputs to tree | tree-caterpillar-bird food-to-eater links
+Look for: water/air inputs to tree | four food-to-eater links: tree to caterpillar and beetle, each to bird | tree labeled producer and one animal labeled consumer
 
-Meets: Water and air enter the tree. Tree food passes to caterpillars and then birds.
+Meets: Water and air enter the tree. Tree food passes to caterpillars and beetles, then to birds. The tree is a producer; the bird is a consumer.
 
 Does not yet: Plants exchange no gases with air
 
@@ -36,7 +36,7 @@ Remains/waste to decomposers, outputs to sediment/soil, water and air, then envi
 
 Look for: decomposer/environment returns | plant reuse and gas/water exchanges
 
-Meets: Decomposers use remains and waste. Material returns to environmental pools and can enter plants again.
+Meets: Decomposers use remains and waste. Material returns to soil, water and air. It can enter plants again. Arrows show gas and water exchanges.
 
 Does not yet: Dead matter disappears
 

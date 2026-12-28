@@ -36,7 +36,7 @@ Name: ____
 | 18 | Justified refinement/retest | | |
 | 19 | Natural origin | | |
 | 20 | Human need | | |
-| 21 | Renewal timescale | | |
+| 21 | Renewal | | |
 | 22 | Use technology | | |
 | 23 | Environmental causal link 1 | | |
 | 24 | Environmental causal link 2 | | |
