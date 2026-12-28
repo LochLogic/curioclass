@@ -232,3 +232,62 @@ s02-P29-6,"Equal spaces show 0, 14, 30, 42 pins.",,,D,Uses unequal increases.
 s02-P29-7,Four loops with nine knots.,,,C,Keeps the second amount fixed.
 s02-P29-8,"Equal tray jumps give 12, 14 and 16 pins.",,,D,Keeps the total but loses equal steps.
 s02-P29-9,Half a dollar per tag.,,,H,Reverses the division.
+s02-P30-1,Writes 7.,,,D,Unequal jumps occupy equal spaces.
+s02-P30-2,13 and 19 square units.,7+6|7+12,13|19,x,Adds instead of multiplying.
+s02-K30-1,They tie since the differences are both 3.,9-6,3,J,Uses a common difference.
+s02-P30-3,The first goes 11 meters in six seconds.,,,C,Leaves distance unchanged.
+s02-P30-4,It costs 22 dollars.,7+15,22,B,Adds 15 to both amounts.
+s02-P30-5,The height also doubles.,,,x,Changes both dimensions.
+s02-P31-1,20 dollars.,,,A,Swaps the quantity names.
+s02-P31-2,60 square units.,20*3,60,x,Omits division by four.
+s02-K31-1,Three batches have 12 loops and 11 knots.,4*3,12,C,Scales only loops.
+s02-P31-3,Only the loop arrow shows ×6.,,,C,Changes just one quantity.
+s02-P31-4,"Returns to (7,65).",35//5,7,C,Divides only the ties.
+s02-P31-5,Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
+s02-P32-1,Only the tags show ÷5.,,,C,Leaves ties unchanged.
+s02-P32-2,46 units.,2*(18+5),46,x,Finds the perimeter.
+s02-K32-1,6 bins with 100 spools.,24//4,6,C,Divides just the bins.
+s02-P32-3,Divide bins by 3 and keep 75 spools.,,,C,Changes only bins.
+s02-P32-4,"No, the last count should be 36.",44-8,36,B,Subtracts eight from each count.
+s02-P32-5,Six trays hold 26 pins.,2*13,26,C,Leaves the starting count unchanged.
+s02-P32-6,Double both counts from the middle to get 24 bins and 150 spools.,75*2,150,C,Doubles only the spools correctly.
+s02-P33-1,"Starts with (5,2).",,,E,Reverses pattern order.
+s02-P33-2,104 square units.,13*8,104,x,Uses the full parallelogram.
+s02-K33-1,"Marks (10,4).",,,E,Reverses the two distances.
+s02-K33-2,The second wins because its difference is 8 instead of 7.,11-3|9-2,8|7,J,Compares differences without matching one quantity.
+s02-P33-3,Uses fourteen across and six up.,,,E,Reverses coordinates.
+s02-P33-4,Spaces all three points one batch apart.,,,D,Uses equal single steps for skipped rows.
+s02-P33-5,Uses 9 over 4.,,,C,Changes just one count.
+s02-P33-6,The origin stands for the first full group.,,,D,Shifts the starting point by one interval.
+s02-P34-1,"Writes (6,11).",,,E,Starts vertically.
+s02-P34-2,170 square units.,17*10,170,x,Uses the leaning side.
+s02-K34-1,There must be 35 pins.,5*7,35,I,Treats a guess as known.
+s02-P34-3,Eight bins use 11 labels.,,,C,Leaves the label count unchanged.
+s02-P34-4,Eight bins still take 10 labels.,,,C,Scales only bins.
+s02-P34-5,Only the bin count needs an arrow.,,,C,Omits the second scaling step.
+s02-P35-1,"Writes (13,7).",,,E,Starts with the vertical distance.
+s02-P35-2,136 square units.,17*8,136,x,Uses both copies.
+s02-K35-1,One block holds 10 pins.,30//3,10,F,Shares thirty among plain blocks alone.
+s02-P35-3,Two blocks of 6 and one of 9 give 21.,6+6+9,21,G,Assigns unequal counts to equal lengths.
+s02-P35-4,14 marks and 11 dots.,7*2,14,C,Doubles the marks only.
+s02-P35-5,The striped share is 3/8.,,,F,Counts the plain blocks as the whole.
+s02-P35-6,Stretch just the striped blocks.,,,G,Changes the values of equal parts.
+s02-P36-1,Some hold 4 and some hold 5.,,,G,Changes the value of an equal block.
+s02-P36-2,23 square units.,19+4,23,x,Adds the sides.
+s02-K36-1,14 striped and 7 plain make 21 ties.,14+7,21,C,Keeps the plain count fixed.
+s02-P36-3,4 striped and 7 plain make 11.,4+7,11,C,Leaves the plain count fixed.
+s02-P36-4,They tie because both differences are 7.,11-4,7,J,Compares differences instead of matching the blue amounts.
+s02-P36-5,"Plots (4,11) for the first row.",,,E,Reverses the distances.
+s02-P36-6,Seven plain blocks make the whole.,,,F,Omits the striped blocks.
+s02-P37-1,22:8.,11*2,22,C,Doubles the first count only.
+s02-P37-2,32 square units.,16*2,32,x,Multiplies by two instead of one half.
+s02-P38-1,13:16.,26//2,13,C,Halves the first quantity only.
+s02-P38-2,44 units.,2*(17+5),44,x,Calculates perimeter.
+s02-P39-1,Brackets only the plain blocks.,,,F,Counts one category as the whole.
+s02-P39-2,162 square units.,18*9,162,x,Uses the sloping side.
+s02-P39-3,14:2.,,,A,Reverses the names.
+s02-P39-4,The mixtures match because each difference is 3.,13-10,3,J,Uses equal differences.
+s02-P39-5,"Uses (11,6).",,,E,Swaps directions.
+s02-P39-6,The whole is 21.,3*7,21,F,Counts only the remaining three blocks.
+s02-P39-7,There are definitely 40 pins.,5*8,40,I,Reports an assumption as measured.
+s02-P39-8,Five striped with four plain gives 9 ties.,5+4,9,C,Holds plain fixed.
