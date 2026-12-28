@@ -9,7 +9,7 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 
 Warn about displacement, slavery and death. Keep discussion on records. On day 87 check the six marked choices privately while writers draft. Preserve five minutes for reading feedback, then ten for revision. Allow 70 minutes after class.
 
-On day 88 remove notes and displays. Keep S5 maps folded until A7. Collect before showing anchors. Reserve three 70-minute marking blocks before day 89. Provide missed sittings privately before feedback. Return both records and the practice slip on day 89. Give one retry and one closing slip per learner.
+On day 88 remove notes and displays. Keep S5 maps folded until A7. Collect before showing anchors. That evening allow 60 minutes to read every booklet once and choose one cue. Score ten booklets, 50 minutes, after each of days 89, 90 and 91. Provide missed sittings privately before feedback. Return both records and the practice slip on day 89. Give one retry and one closing slip per learner.
 
 Before day 87 allow two extra hours to prepare private reserves. Lock away 30 comparison sheets with six-box backs and timeline strips, 30 closed booklets with folded maps, one review master, 30 of each of six retry strips and four map versions (plain, rate, agency, labor) with review fronts, and 30 each of E87 and both E89 slips. Mask unused strips before copying. Use these sets if copying fails. Prepare reusable group directions from the master in advance. On squared paper make each timeline strip six squares long from 1200 to 1500, two squares per century. Label ticks every century and lanes for Genoa and Damascus. Attach a tape tab and the day 83 note that ships carried plague to Genoa in 1347.
 
