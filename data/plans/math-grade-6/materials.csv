@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 Paper folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 18,folder,student,Use folded scrap. Put away during assessment.,no
-Blunt scissors,1,1 2 3 6 7 12 13,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
+Blunt scissors,1,1 2 3 6 7 12 13 63,supply bin,room,Demonstrate and supervise. Trace instead of cutting.,no
 Folded paper corner,4,4 5 6 9 10 12 13 15 16 17 18,folder,student,Use as a straightedge or angle guide.,no
 Folding kit,11,11 12 13,tray,pair,15 sets and one model. Trace on paper instead. Put supplied patterns away before day 13.,no
 Paper triangle model,6,6,supply bin,room,Teacher model with three unequal sides. Reuse as a tracing guide.,no
@@ -97,7 +97,7 @@ Rate record,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59,teach
 Family note 3,40,40,folder,student,Send one bilingual copy each.,no
 Length kit,41,41 42,tray,pair,"15 sets. Ruler with inches and centimeters, book, pencil, paper edge for string, three closed clips or traced steps. Use printed outlines if needed.",no
 Track sheet,42,42 43,folder,student,One each with matching torn steps and scale check. Collect with the slip.,no
-Straight paper edge,51,51 57,folder,student,Fold paper if no ruler is available.,no
+Straight paper edge,51,51 57 65,folder,student,Fold paper if no ruler is available.,no
 Grid space,54,54 57,folder,student,Use grid paper or draw square rows on scrap.,no
 Private number strip,49,49 58,folder,student,Separate blank scrap each sitting. Keep covered until collection.,no
 Short key 49,49,49,teacher file,room,Display only after all work is collected.,no
@@ -131,3 +131,33 @@ Paint plan,57,57 59 60,private file,student,Give written feedback before revisio
 Check sheet 58,58,58,folder,student,Fresh student page each. One double-sided copy.,no
 Travel and paper responses,58,58 59 60,private file,student,Give written feedback before revision. Score once afterward.,yes 59
 Exit slip 59,59,59 60,folder,student,Two half slips. Collect the first before releasing the second.,no
+Exit slip 60,60,60 61,private folder,student,Half slip. Return privately.,no
+Exit slip 61,61,61 62,private folder,student,Half slip. Return privately.,no
+Exit slip 62,62,62 63,private folder,student,Half slip. Return privately.,no
+Exit slip 63,63,63 64,private folder,student,Half slip. Return privately.,no
+Exit slip 64,64,64 65,private folder,student,Half slip. Return privately.,no
+Exit slip 65,65,65 66,private folder,student,Half slip. Return privately.,no
+Exit slip 66,66,66 67,private folder,student,Half slip. Return privately.,no
+Exit slip 67,67,67 68,private folder,student,Half slip. Return privately.,no
+Exit slip 68,68,68 69,private folder,student,Half slip. Return privately.,no
+Exit slip 69,69,69 70,private folder,student,Half slip. Return privately.,no
+Exit slip 70,70,70 71 72,private folder,student,Half slip. Return privately.,no
+Exit slip 72,72,72 73,private folder,student,Half slip. Return privately.,no
+Exit slip 73,73,73 74,private folder,student,Half slip. Return privately.,no
+Exit slip 74,74,74 75,private folder,student,Half slip. Return privately.,no
+Exit slip 75,75,75 76,private folder,student,Half slip. Return privately.,no
+Exit slip 76,76,76 77 78 79,private folder,student,"Two separate half slips, share first.",no
+Exit slip 79,79,79 80,private folder,student,Half slip. Return privately.,no
+Sorting cards and retrieval boxes,60,60,private folder,student,Keep unmarked.,no
+Matching strips,63,63 64,private folder,student,Save both eighths strips.,no
+Endpoint line,65,65,teacher file,room,Display for notebook copies. Remove before exit.,no
+Serving sketch,66,66,teacher file,room,Display for notebook copies. Mark the gap.,no
+Panel tape,67,67,teacher file,room,Display for notebook copies. Label endpoints.,no
+Division check,71,71 72 73 74,private folder,student,Written comments before revision.,yes 73
+Tile grids,73,73,private folder,student,One sheet.,no
+Net and layers,74,74 75,private folder,student,Keep the retrieval panel unmarked.,no
+Panel and plot,76,76,private folder,student,Solo practice.,no
+Carton plan,77,77 78 79 80,private folder,student,Retain once. Revise after written feedback.,yes 79
+Short division and volume paper,78,78 79 80,private folder,student,Preserve original beside revisions.,yes 79
+Division repair cues,79,79,private folder,student,Collect before retry.,no
+Short key 71,71,71,teacher file,room,Display only after all independent papers are collected.,no
