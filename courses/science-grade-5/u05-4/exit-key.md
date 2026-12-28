@@ -26,7 +26,7 @@ Meets: Graphs show small surface shares and large ice/groundwater stores. This s
 
 Roots help hold land material. Rooted/bare contrast supports life affecting land; it does not prove every possible cause.
 
-Look-fors: life-land action | contrast cited | inference limited
+Look-fors: life-land action | contrast cited
 
 Meets: Roots help retain sand, consistent with the rooted patch retaining more. | Not yet: Roots and sand are names, so my model is complete. (A)
 
