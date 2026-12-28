@@ -159,7 +159,7 @@ Answer: Both point toward Earth center despite different page directions. Earth'
 
 Look-fors or worked steps: two records | common centerward meaning | noncontact cause
 
-Meets: Upper-left and page-left both lead inward from these sites. Earth pulls toward center.
+Meets: Upper-left and page-left both lead inward from these sites. Earth pulls toward center without touching.
 
 Not yet: Down always points toward the page bottom. (error A)
 

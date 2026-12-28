@@ -78,7 +78,7 @@ Meets: Moon circles Earth, changing background position and returning near Kite.
 
 Answer: Sun belongs to stars, is much nearer; same-source fixed-patch trial supports distance effect. Spreading delivers less per patch farther away, explaining nearer brightness.
 
-Meets: Sun is the nearer star. Spreading gives less per patch farther away, as the unchanged lamp shows. | Not yet: The sun is not a star. (error E)
+Meets: The sun is the nearest star. Spreading gives less per patch farther away, as the unchanged lamp shows. | Not yet: The sun is not a star. (error E)
 
 ## Day 81 exit ticket
 

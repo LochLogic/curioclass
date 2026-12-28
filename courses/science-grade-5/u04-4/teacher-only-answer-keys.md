@@ -38,7 +38,7 @@ Answer: Fern nearer: shorter travel, wider image, brighter under same-source con
 
 Look-fors: Fern with image and brightness evidence | controls and travel | sun category and different star distances
 
-Meets: Fern: eight minutes, width eight, brightness eight; Lake sixteen minutes, width four, brightness two. Same sun/instruments isolate distance. Sun is a star; other stars five/nine years away. | Not yet: The sun is not a star. (error E)
+Meets: Fern: eight minutes, width eight, brightness eight; Lake sixteen minutes, width four, brightness two. Same sun/instruments isolate distance. Sun is a star; other stars, five/nine years away, are much farther. | Not yet: The sun is not a star. (error E)
 
 ## s04-X78
 

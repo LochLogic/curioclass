@@ -22,7 +22,7 @@ Samples: Dots stand for parts smaller than grains. The cushion keeps all its par
 
 The empty scale is zeroed, the whole pouch is weighed, a whole-gram value holds on the second reading, and the comparison says the matter was kept, within the limit of a scale that reads whole grams. 4 points, one for each. Score the child's actual readings and reasoning, not exact agreement.
 
-Look-fors: zeroes the empty scale before weighing | weighs the whole pouch, not only the water | records a stable whole-gram value that holds on a second reading | says what the comparison shows about retained matter, with the limit of the scale
+Look-fors: zeroes the empty scale before weighing | weighs the whole pouch, not only the water | records a stable whole-gram value that holds on a second reading | says what the comparison shows about retained matter
 
 Samples: I zeroed the scale. The whole dry pouch settled at 104 g on two readings, matching the earlier 104 g. No change was detected within the scale's whole-gram limit, so the readings support retained matter through warming. | I weighed only the water.
 

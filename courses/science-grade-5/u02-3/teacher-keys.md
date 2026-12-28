@@ -36,7 +36,7 @@ Remains/waste to decomposers, outputs to sediment/soil, water and air, then envi
 
 Look for: decomposer/environment returns | plant reuse and gas/water exchanges
 
-Meets: Decomposers use remains and waste. Material returns to environmental pools and can enter plants again.
+Meets: Decomposers use remains and waste. Material returns to soil, water and air. It can enter plants again. Arrows show gas and water exchanges.
 
 Does not yet: Dead matter disappears
 

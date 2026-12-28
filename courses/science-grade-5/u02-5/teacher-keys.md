@@ -44,7 +44,7 @@ Does not yet: Sunlight becomes body material
 
 Chiefly air/water inputs with small minerals. Shed leaves retain matter returned through decomposers/environment for possible reuse. Taught evidence supports sources; the short record alone does not establish every input/unseen route.
 
-Look for: chief air/water and small mineral inputs | shed matter through environmental returns and plant reuse
+Look for: chief air/water inputs | shed matter through environmental returns and plant reuse
 
 Meets: Air and water supply most matter. Shed leaves retain matter that decomposers return to environmental pools for plant reuse.
 
