@@ -56,3 +56,7 @@ from_day,to_day,what,where,minutes,error,note
 10,11,s02-P10-1 s02-P10-2 s02-P10-3 s02-P10-4,Warm-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
 11,12,s02-P11-1 s02-P11-2 s02-P11-3 s02-P11-4 s02-P11-5 s02-P11-6 s02-P11-7,Set-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
 13,14,s02-P13-1,Set-up,0,,Return in the same folder with the exit. Follow the shared cue on the matching line during that return.
+7,8,s02-P7-5 s02-P7-6,own,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
+8,9,s02-P8-4,own,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
+9,10,s02-P9-4,own,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
+10,11,s02-P10-5,Warm-up,0,,Use the same returned practice sheet and cue. Review the matching detail during the exit repair.
