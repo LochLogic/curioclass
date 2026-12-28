@@ -7,7 +7,7 @@ credit: ours
 ---
 # Where does a dance begin and end?
 
-Keep the beat going as you settle into a shape. Let children show when they think the dance begins. Say “We made up these practice scenes.” Read pictures aloud. Let anyone pass in public talk.
+Say “We made up these practice scenes.” Read pictures aloud. Anyone may pass in public talk.
 
 ## Before naming a dance
 
@@ -21,11 +21,11 @@ Use shade, water and shorter turns in heat. Move indoors in wet weather. Tap gen
 
 ## Watch first tries
 
-Watch solos before partners. Offer visible beats, seated spot actions, wheeled travel, easy grips and shorter paths. Accept signs, home language and personal communication aids. Follow family, specialist and nurse directions. Stop for symptoms and follow school procedures. Offer rest or a beat role and revisit when cleared. Keep feedback and changing private. Offer a reset and the school counselor. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
+Offer visible beats, seated spot actions, wheeled travel, easy grips and shorter paths. Accept signs, home language and personal communication aids. Follow family, specialist and nurse directions. Stop for symptoms and follow school procedures. Offer rest or a beat role and revisit when cleared. Keep feedback and changing private. Offer resets and the counselor. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
 
-Display cue.md on 219 and 220. Give each pair one on 221 and 222. Hide all pictures for exits and remove before final practice on 222 through 224. Use moves.md only on 220.
+Display cue.md on 219 and 220. Give each pair one on 221 and 222. Hide pictures for exits and from final practice on 222 through 224. Use moves.md only on 220.
 
-On 224 one teacher visits six groups of five for three minutes each. Stagger starts so each dancer plans silently for at least 15 seconds before a 30-second watch. Keep review spots in sight, facing away beyond earshot. Finish all responses before feedback.
+On 224 one teacher visits six groups of five for three minutes each. Stagger starts so each dancer plans silently for at least 15 seconds before a 30-second watch. Use the opening eight for reminders and the others’ next move. Keep review spots in sight, facing away beyond earshot. Finish all responses before feedback.
 
 ## Short periods
 
@@ -43,7 +43,7 @@ At 27 minutes drop only the extra round named on the day. For 20 to 25 minutes u
 
 **219.** Keep 20 seconds for reminders, 15 for the space question, stop and redirect, then 50 per leader. Use 45 for collection and a remembered step. Give the speed question, scan and correction one minute. Keep every first echo. Switch mirror leaders halfway and hide pictures.
 
-**Returns on 220 to 223.** Warm up with one minute for the return and contrast, then one for practice. Keep the sketch trace on 221 and signs only on 223. Coach for one more practice minute and two minutes of changed attempts while other pairs repeat their cue. Scan each five for 20 seconds. Start solo work with a separate minute for persistent misses. Watch each five for ten seconds while others step.
+**Returns on 220 to 223.** Warm up with one minute for the return and contrast, then one for practice. File papers and test the stop and gaps in its first 30 seconds, 15 on 223. Keep the sketch trace on 221 and signs only on 223. Coach for one more practice minute and two minutes of changed attempts while other pairs repeat their cue. Scan each five for 20 seconds. Start solo work with a separate minute for persistent misses. Watch each five for ten seconds while others step.
 
 **220 and 221.** Use 75 seconds to model without extra examples, then 45 for the signal and correction. Watch ten trios start seven seconds apart. Add ten seconds after the first five trios to shift your watch. Waiting dancers step. Everyone repeats independently on separate spots for at least 45 seconds from their start, even during the shift. The last trio starts at second 73 and finishes at 118. On 220 use parallel lanes throughout. Watch each trio travel its curves before spot repeats. Keep both guided leads and the whole sketch routine.
 
@@ -55,6 +55,6 @@ At 27 minutes drop only the extra round named on the day. For 20 to 25 minutes u
 
 **224.** Give spacing, objects and stop 20 seconds, prompts and taps 40, then test lanes for one minute. Keep private recall after each solo.
 
-**225.** Return cues while others retry on spots. Keep one minute for support and two each for the priority and another check cue. Start On your own with one minute of new dances alone. For a remaining 223 cue, retry the original three moves in order and describe each while repairing the cue. Otherwise describe travel, a spot move and a scarf action in one moving sentence, varying pace if secure. Add any extra solo minute here. Allow 30 seconds for water and lane clearance. Everyone continues independently. Hear six messages at 15 seconds each plus five to switch. Scan twelve other pairs for seven seconds each and finish notes in six seconds. Leave unheard messages pending.
+**225.** Test the stop for 15 seconds. Return cues while others retry on spots. Keep one minute for support and two each for the priority and another check cue. Start On your own with one minute of new dances alone. For a remaining 223 cue, retry the original three moves in order and describe each while repairing the cue. Otherwise describe travel, a spot move and a scarf action in one moving sentence, varying pace if secure. Add any extra solo minute here. Allow 30 seconds for water and lane clearance. Everyone continues independently. Hear six messages at 15 seconds each plus five to switch. Scan twelve other pairs for seven seconds each and finish notes in six seconds. Leave unheard messages pending.
 
 **Exits.** Keep the full exit on 219, 222 and 225. On 220 and 223 give directions in 15 seconds and scan everyone answering together for 45. Pair the six together. During two one-minute partner leads hear three messages per minute, 15 seconds each plus five to switch. Slow and store for two minutes. On 221 slow and face back for two minutes. Give directions in 15 seconds, scan everyone for 45, then watch the three focus pairs repeat together for 45 while others continue. Clear in 15.
