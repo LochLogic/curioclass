@@ -3102,3 +3102,24 @@ Lemay: "please make any improvements needed for what didnt go so well."
   two write straight through first; their in-lane reads run after. Nothing of theirs is final without Claude's read.
 - **Brain Breaks tripled** (Lemay, 2026-12-27: "let's triple the count in all areas please"): 180 cards, nine for each kind and
   grade band. SUPPLY-CLOSET-PLAN.md, Brain Breaks.
+- **Three fix rounds stay** (Lemay, 2026-12-27: "Keep the codex three fix rounds"). The lead had thought of cutting them to one
+  because the later rounds clear few faults. Not done.
+
+## 2026-12-27: The three narrow first readers stay (Lemay: "Keep the new checks")
+
+- **What the test showed.** Nine sections, 47 days, went through the narrow readers. Claude's final reads still found 68 serious
+  faults, about 1.4 a day and more than 5 a section, so the pass mark set beforehand was missed.
+- **Why they stay anyway.** The older figure, about 0.9 a day, came from earlier reads that look to have been less strict. One
+  section on the old checks, read the same evening (ELA grade 7 section 2.2, 4 days), had 6, or 1.5 a day. One section is a
+  small sample, so neither way is shown to be better. The new checks use three fix rounds where the old use up to five.
+- **What does not change.** Three fix rounds, and Claude's full final read of every section. Each fix round now also hands Codex
+  the faults the lesson script finds.
+
+## 2026-12-27: A second set for the narrow first readers (Lemay: "lets try another set of the new stuff")
+
+- **The set.** The next four sections that finish their Codex checks with the narrow readers, in a lane that already held the
+  change handing script faults to each fix round before the section's last fix round. PE section 18.1 does not count: its
+  fix rounds ran before that change.
+- **The mark, set beforehand.** Counted per lesson, since sections run from 2 to 12: at most 1.0 serious fault a lesson at
+  Claude's final read (first set 1.4). A result above that means the checks are not improving and the lead proposes the
+  next change. The new checks stay on in either case.

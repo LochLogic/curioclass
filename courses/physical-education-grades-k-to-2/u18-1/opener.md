@@ -23,6 +23,15 @@ Assign six groups of five privately. In each pair or trio one moves, one watches
 
 Show “turn from the wrists, small jumps, soft landing.” Keep wrists moving through touchdown. Count “One, two, through” on long turns. Hide aids for exits and remove the card on 198. Restore it for repair on 200. Circle means singles, chain means links, footprints mean steps with empty wrist turns and arch means long rope. On 196 use chain, footprints and circle in that order. On 197 set out arch, circle, chain, circle, chain and footprints around a loop. Use forward arrows in practice. Keep changed signs hidden until needed.
 
+## Equal cues for every jumper
+
+For a child who uses a wheelchair or walker or cannot jump, agree the match with the specialist before day 191. Teach it, picture it and score it like the other cues. Leave one not yet agreed open.
+
+- **Wrists.** Turn empty handles beside the body, clear of wheels.
+- **Small.** Give one small lift or push on each low pass.
+- **Soft.** Settle quietly on the mark.
+- **Long rope.** It sweeps an empty center. Time the lift from outside.
+
 ## When another try is due
 
 Keep the first return. List every additional or repeated miss privately by child, item, letter and attempt. Keep the original mark. Give the list to the receiving teacher.

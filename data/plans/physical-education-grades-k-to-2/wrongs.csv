@@ -1026,6 +1026,8 @@ s18-P200-6,Picks caffeinated soda.,,,I,Name the drinks on a mixed tray and repla
 s18-P200-7,Wait until play ends.,,,G,Interrupt the moving story for a sip and resume.
 s18-P200-7,Milk alone.,,,L,Move milk to the start and put water at the pause.
 s18-P198-2,Milk alone.,,,L,Move milk to the start and put water at the pause.
+s18-P198-3,Picks caffeinated soda.,,,I,Name the drinks on a mixed tray and replace the soda with water or suitable milk.
+s18-P198-3,No drink until home.,,,F,Pause the picture story before the first step and add a drink.
 sC-E201-1,Cuts out of the lane at the turn.,,,AT,Walk around a new corner before picking up speed.
 sC-E201-2,Faces the wall squarely to start.,,,AX,Aim the free shoulder at the new target before starting.
 sC-E201-2,Steps with the foot on the throwing side.,,,AY,Step with the foot across from the throwing hand.

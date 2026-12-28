@@ -34,12 +34,14 @@ East |#                          44
 West |###                        52
 ```
 
+**55. Device steps.** Type each row under its heading with source and year. Select both jobs and their pay. Insert a bar chart. Start the axis at zero and label it. Save on this device.
+
 **57. Fact matrix fragment**
 
 Source | Fact | Step | Unclear
 ---|---|---|---
 Duty list | Check proofs | Practice finding missing headings | Speed needed
-Order | New booklet | Ask about print load | Staffing
+Order | New booklet | ______ | ______
 
 Spoiled copies fell from 75 to 45.
 
