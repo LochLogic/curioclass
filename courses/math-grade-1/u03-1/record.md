@@ -20,7 +20,7 @@ Mark shown, shown with help or not yet seen. A letter only when the marks or wor
 | 19 to 24 | 43, 48, 53, 58, 63, 68 |
 | 25 to 30 | 44, 49, 54, 59, 64 |
 
-| No. | Child | M1 and M3 half | Heard | Heard | Heard | Heard | Heard | Heard | Next step |
+| No. | Child | M3 half | Heard | Heard | Heard | Heard | Heard | Heard | Next step |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | | A | | | | | | | |
 | 2 | | A | | | | | | | |
@@ -61,8 +61,8 @@ Mark shown, shown with help or not yet seen. A letter only when the marks or wor
 | T53 teen (T53b) | 53 | | | | |
 | P54 swap | 54 | | | | |
 | P55 grouping | 55 | | | | |
-| M1 oral | 53 or 54 | | | | |
-| M1 paper | 53 or 54 | | | | |
+| M1 oral | 53 to 56 | | | | |
+| M1 paper | 56 | | | | |
 | M2 make ten | 57 | | | | |
 | S63 count on | 63 | | | | |
 | S64a and S64b adjust a fact | 64 | | | | |
