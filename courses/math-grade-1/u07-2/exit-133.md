@@ -10,8 +10,8 @@ teacher_note: Print as a half slip. Read the stems and picture labels aloud. Bef
 
 <p style="font-size:18pt;margin:3px 0">Draw a skinny triangle.</p>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 62" role="img" aria-label="Blank drawing area" style="display:block;max-width:100%;height:62px;margin:1px auto"><g fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"><rect x="5" y="4" width="590" height="54" /></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 132" role="img" aria-label="Blank drawing area" style="display:block;max-width:100%;height:132px;margin:1px auto"><g fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"><rect x="5" y="4" width="590" height="124" /></g></svg>
 
 <p style="font-size:18pt;margin:3px 0">Draw a turned triangle.</p>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 62" role="img" aria-label="Blank drawing area" style="display:block;max-width:100%;height:62px;margin:1px auto"><g fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"><rect x="5" y="4" width="590" height="54" /></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 132" role="img" aria-label="Blank drawing area" style="display:block;max-width:100%;height:132px;margin:1px auto"><g fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"><rect x="5" y="4" width="590" height="124" /></g></svg>
