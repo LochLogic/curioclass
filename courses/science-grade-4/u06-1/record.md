@@ -4,7 +4,6 @@ course: science-grade-4
 unit: 6.1
 version: draft, not yet taught
 credit: ours
-audience: teacher
 ---
 
 # Section 6.1 formative record

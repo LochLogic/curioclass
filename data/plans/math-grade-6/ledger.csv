@@ -920,7 +920,7 @@ math-grade-6,u05-3,91,case,Four fixed divisors,"Day 91. Track places in 4.68, 32
 math-grade-6,u05-3,92,case,Four supplied divisors,"Day 92. Transform dividends 9.63, 3.276, 0.945 and 14.49 with the given divisor changes.",written,
 math-grade-6,u05-3,88,case,Fraction groups and changed pairs,"Day 88 to 92. Thirteenths, 11:17, a quarter worth 43, eighths and 17:29.",written,
 math-grade-6,u05-3,92,case,Renaming both counts,Day 92. Use 7.2 ÷ 0.6 and 4.536 ÷ 0.36.,written,
-math-grade-6,u05-3,89,case,Stop or continue,Day 89. Compare 83 ÷ 11 with 189 ÷ 8 and share 9.36 among eight.,written,
+math-grade-6,u05-3,89,case,Stop or continue,Day 89. Compare 83 ÷ 11 with 189 ÷ 8 and share 9.36 among eight. Independently exchange three tenths in 8.76 ÷ 4.,written,
 math-grade-6,u05-3,88,case,Unmarked two-digit divisor,Day 88. Partial quotients and the product check for 672 ÷ 24.,written,
 math-grade-6,u05-3,88,model,"Squares, lines and dots","review of math-grade-5 u07-1 day 91 [Squares, lines and dots]. Review for division and opening comparisons on days 88 to 92.; review of math-grade-5 u07-1 day 91",written,
 math-grade-6,u05-3,88,model,area-model,review of math-grade-5 u05-3 day 66 [area-model]. Review for division and opening comparisons on days 88 to 92.; review of math-grade-5 u05-3 day 66,written,
@@ -953,45 +953,45 @@ math-grade-6,u05-3,88,term,quotient,review of math-grade-5 u05-3 day 66 [quotien
 math-grade-6,u05-3,89,term,remainder,review of math-grade-5 u05-4 day 72 [remainder]. Review for division and opening comparisons on days 88 to 92.; review of math-grade-5 u05-4 day 72,written,no
 math-grade-6,u05-3,92,term,scaling,review of math-grade-6 u02-1 [scaling]. planned only. Review for division and opening comparisons on days 88 to 92.; review of math-grade-6 u02-1,written,no
 math-grade-6,u05-3,89,term,share,review of math-grade-5 u04-1 day 42 [share]. Review for division and opening comparisons on days 88 to 92.; review of math-grade-5 u04-1 day 42,written,no
-math-grade-6,u05-4,,case,E95 Fresh decimal quotient,Day 95. Reserve 26.784 ÷ 0.72.,planned,
-math-grade-6,u05-4,,case,E95 Fresh difference,Day 95. Reserve 10.004 minus 6.587.,planned,
-math-grade-6,u05-4,,case,E95 Fresh exact share,Day 95. Reserve 42773 centimeters among 84 projects. Invented for practice.,planned,
-math-grade-6,u05-4,,case,E95 Fresh product,Day 95. Reserve 4.25 × 1.16.,planned,
-math-grade-6,u05-4,,case,E95 Fresh sum,Day 95. Reserve 4.806 + 3.95.,planned,
-math-grade-6,u05-4,,case,E95 Fresh whole quotient,Day 95. Reserve 42756 ÷ 84.,planned,
-math-grade-6,u05-4,,case,Four partial repair steps,"Day 95. Label a thousandth, restore a tens row, mark zero ones and rename a divisor.",planned,
-math-grade-6,u05-4,,case,P1 Layout dimensions,"Day 93. Combine 7.85 and 6.756, remove 1.166, use width 1.25 and intervals of 0.32. Invented for practice.",planned,
-math-grade-6,u05-4,,case,P2 Layout inventory,Day 93. Use 28518 markers at 125 per case on the same product. Invented for practice.,planned,
-math-grade-6,u05-4,,case,S1 Unequal sum,Day 94. Reserve 47.306 + 8.57.,planned,
-math-grade-6,u05-4,,case,S2 Empty places,Day 94. Reserve 9.002 minus 3.784.,planned,
-math-grade-6,u05-4,,case,S3 Independent rows,Day 94. Reserve 6.24 × 1.35.,planned,
-math-grade-6,u05-4,,case,S4 Independent scaling,Day 94. Reserve 18.144 ÷ 0.48.,planned,
-math-grade-6,u05-4,,case,S5 Verify the placeholder,Day 94. Reserve 64512 ÷ 128.,planned,
-math-grade-6,u05-4,,case,S6 Exact edging,Day 94. Share 5347 millimeters among 26 pieces. Invented for practice.,planned,
-math-grade-6,u05-4,,case,Three opening comparisons,"Day 93 to 95. Find a part of 76, double 19:31 and count groups of four elevenths.",planned,
-math-grade-6,u05-4,,model,area-model,"review of math-grade-6 u04-4 [area-model]. planned only. Review for the openings, independent record and response on days 93 to 95.",planned,
-math-grade-6,u05-4,,routine,Check the missing factor,"review of math-grade-6 u04-3 [Check the missing factor]. planned only. Review for the openings, independent record and response on days 93 to 95.",planned,
-math-grade-6,u05-4,,routine,Four repair routes,Day 95. Use the earliest independent error to select a repair and one changed retry.,planned,
-math-grade-6,u05-4,,routine,Show each answer on paper,"review of math-grade-5 u07-1 day 91 [Show each answer on paper]. Review for the openings, independent record and response on days 93 to 95.",planned,
-math-grade-6,u05-4,,term,benchmark percentage,"review of math-grade-6 u03-3 [benchmark percentage]. planned only. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,centimeter,"review of math-grade-6 u03-1 [centimeter]. planned only. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,difference,"review of math-grade-5 u07-1 day 94 [difference]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,dividend,"review of math-grade-5 u05-3 day 66 [dividend]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,divisor,"review of math-grade-5 u05-3 day 66 [divisor]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,equivalent ratios,"review of math-grade-6 u02-1 [equivalent ratios]. planned only. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,estimate,"review of math-grade-5 u07-2 day 101 [estimate]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,meter,"review of math-grade-6 u03-1 [meter]. planned only. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,millimeter,"review of math-grade-5 u08-1 [millimeter]. planned only. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,pack,"review of math-grade-5 u01-1 day 2 [pack]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,partial product,"review of math-grade-5 u07-2 day 97 [partial product]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,partial quotient,"review of math-grade-5 u05-3 day 66 [partial quotient]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,product,"review of math-grade-5 u07-2 day 97 [product]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,quotient,"review of math-grade-5 u05-3 day 66 [quotient]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,remainder,"review of math-grade-5 u05-4 day 72 [remainder]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,square meter,"review of math-grade-5 u03-5 day 39 [square meter]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,standard algorithm,"review of math-grade-5 u05-2 day 60 [standard algorithm]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,sum,"review of math-grade-5 u07-1 day 91 [sum]. Review for the openings, independent record and response on days 93 to 95.",planned,no
-math-grade-6,u05-4,,term,trade,"review of math-grade-5 u07-1 day 91 [trade]. Review for the openings, independent record and response on days 93 to 95.",planned,no
+math-grade-6,u05-4,95,case,E95 Fresh decimal quotient,Day 95. Reserve 26.784 ÷ 0.72.,written,
+math-grade-6,u05-4,95,case,E95 Fresh difference,Day 95. Reserve 10.004 minus 6.587.,written,
+math-grade-6,u05-4,95,case,E95 Fresh exact share,Day 95. Reserve 42773 centimeters among 84 projects. Invented for practice.,written,
+math-grade-6,u05-4,95,case,E95 Fresh product,Day 95. Reserve 4.25 × 1.16.,written,
+math-grade-6,u05-4,95,case,E95 Fresh sum,Day 95. Reserve 4.806 + 3.95.,written,
+math-grade-6,u05-4,95,case,E95 Fresh whole quotient,Day 95. Reserve 42756 ÷ 84.,written,
+math-grade-6,u05-4,95,case,Four partial repair steps,"Day 95. Label a thousandth, restore a tens row, mark zero ones and rename a divisor.",written,
+math-grade-6,u05-4,93,case,P1 Layout dimensions,"Day 93. Combine 7.85 and 6.756, remove 1.166, use width 1.25 and intervals of 0.32. Invented for practice.",written,
+math-grade-6,u05-4,93,case,P2 Layout inventory,Day 93. Use 28518 markers at 125 per case on the same product. Invented for practice.,written,
+math-grade-6,u05-4,94,case,S1 Unequal sum,Day 94. Reserve 47.306 + 8.57.,written,
+math-grade-6,u05-4,94,case,S2 Empty places,Day 94. Reserve 9.002 minus 3.784.,written,
+math-grade-6,u05-4,94,case,S3 Independent rows,Day 94. Reserve 6.24 × 1.35.,written,
+math-grade-6,u05-4,94,case,S4 Independent scaling,Day 94. Reserve 18.144 ÷ 0.48.,written,
+math-grade-6,u05-4,94,case,S5 Verify the placeholder,Day 94. Reserve 64512 ÷ 128.,written,
+math-grade-6,u05-4,94,case,S6 Exact edging,Day 94. Share 5347 millimeters among 26 pieces. Invented for practice.,written,
+math-grade-6,u05-4,93,case,Three opening comparisons,"Day 93 to 95. Find a part of 76, double 19:31 and count groups of four elevenths.",written,
+math-grade-6,u05-4,93,model,area-model,"review of math-grade-6 u04-4 [area-model]. planned only. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-6 u04-4",written,
+math-grade-6,u05-4,95,routine,Check the missing factor,"review of math-grade-6 u04-3 [Check the missing factor]. planned only. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-6 u04-3",written,
+math-grade-6,u05-4,95,routine,Four repair routes,Day 95. Use the earliest independent error to select a repair and one changed retry.,written,
+math-grade-6,u05-4,93,routine,Show each answer on paper,"review of math-grade-5 u07-1 day 91 [Show each answer on paper]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u07-1 day 91",written,
+math-grade-6,u05-4,93,term,benchmark percentage,"review of math-grade-6 u03-3 [benchmark percentage]. planned only. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-6 u03-3",written,no
+math-grade-6,u05-4,95,term,centimeter,"review of math-grade-6 u03-1 [centimeter]. planned only. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-6 u03-1",written,no
+math-grade-6,u05-4,94,term,difference,"review of math-grade-5 u07-1 day 94 [difference]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u07-1 day 94",written,no
+math-grade-6,u05-4,95,term,dividend,"review of math-grade-5 u05-3 day 66 [dividend]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u05-3 day 66",written,no
+math-grade-6,u05-4,95,term,divisor,"review of math-grade-5 u05-3 day 66 [divisor]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u05-3 day 66",written,no
+math-grade-6,u05-4,94,term,equivalent ratios,"review of math-grade-6 u02-1 [equivalent ratios]. planned only. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-6 u02-1",written,no
+math-grade-6,u05-4,93,term,estimate,"review of math-grade-5 u07-2 day 101 [estimate]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u07-2 day 101",written,no
+math-grade-6,u05-4,93,term,meter,"review of math-grade-6 u03-1 [meter]. planned only. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-6 u03-1",written,no
+math-grade-6,u05-4,94,term,millimeter,"review of math-grade-5 u08-1 [millimeter]. planned only. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u08-1",written,no
+math-grade-6,u05-4,93,term,pack,"review of math-grade-5 u01-1 day 2 [pack]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u01-1 day 2",written,no
+math-grade-6,u05-4,95,term,partial product,"review of math-grade-5 u07-2 day 97 [partial product]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u07-2 day 97",written,no
+math-grade-6,u05-4,95,term,partial quotient,"review of math-grade-5 u05-3 day 66 [partial quotient]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u05-3 day 66",written,no
+math-grade-6,u05-4,94,term,product,"review of math-grade-5 u07-2 day 97 [product]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u07-2 day 97",written,no
+math-grade-6,u05-4,93,term,quotient,"review of math-grade-5 u05-3 day 66 [quotient]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u05-3 day 66",written,no
+math-grade-6,u05-4,93,term,remainder,"review of math-grade-5 u05-4 day 72 [remainder]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u05-4 day 72",written,no
+math-grade-6,u05-4,93,term,square meter,"review of math-grade-5 u03-5 day 39 [square meter]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u03-5 day 39",written,no
+math-grade-6,u05-4,93,term,standard algorithm,"review of math-grade-5 u05-2 day 60 [standard algorithm]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u05-2 day 60",written,no
+math-grade-6,u05-4,94,term,sum,"review of math-grade-5 u07-1 day 91 [sum]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u07-1 day 91",written,no
+math-grade-6,u05-4,95,term,trade,"review of math-grade-5 u07-1 day 91 [trade]. Review for the openings, independent record and response on days 93 to 95.; review of math-grade-5 u07-1 day 91",written,no
 math-grade-6,u06-1,,routine,Show each answer on paper,review of math-grade-5 u07-3 [Show each answer on paper]. Use for every guided attempt. All thirty show their own records.,planned,
 math-grade-6,u06-1,,term,equation,review of math-grade-3 u07-4 [equation]. Day 96. Use equality to record the whole and its parts.,planned,no
 math-grade-6,u06-1,,term,unknown,review of math-grade-4 u03-2 [unknown]. Day 96. Identify the missing quantity before choosing a calculation.,planned,no
@@ -2011,3 +2011,4 @@ math-grade-6,u05-2,86,skill,Pair decimal subareas by multiplier place,Join two r
 math-grade-6,u05-3,89,skill,Continue long division into decimal places,Exchange the remainder and keep the quotient point above the dividend point.,written,
 math-grade-6,u05-3,91,skill,Track decimal shares through an empty place,review of math-grade-6 u05-3 day 89 [Trace the quotient place]. Use multiplication to check a selected place.,written,
 math-grade-6,u05-3,92,skill,Scale both terms before long division,Rename both counts in the same unit and use a whole divisor.,written,
+math-grade-6,u05-3,88,case,Fresh product unit repair,"Day 88. For error C use 2.7 × 0.31 = 837 thousandths, less than one, before correcting E87.",written,

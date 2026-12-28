@@ -344,7 +344,7 @@ sC-E55a,17,8+3+6,17,J,All the edges added.
 sC-E55a,26,8+3*6,26,J,Adds an edge that should multiply.
 sC-E55a,30,8*3+6,30,J,Adds an edge that should multiply.
 sC-E55a,66,(8+3)*6,66,J,Adds an edge that should multiply.
-sC-E55b,"A square, or square units",,,A,Names what covers a face.
+sC-E55b,Square units,,,A,Names what covers a face.
 sC-E55c,"S, and then T",,,D,Names the wrong layer.
 sC-E55c,R in either place,9*3,27,D,One layer only.
 sC-E55d,11 × 3 = 33,11*3,33,D,The 4 is left out.
@@ -400,7 +400,7 @@ sC-X56a,24,6*4,24,D,Two edges only.
 sC-X56a,17,7+6+4,17,J,All the edges added.
 sC-X56a,46,7*6+4,46,J,Adds an edge that should multiply.
 sC-X56a,52,(7+6)*4,52,J,Adds an edge that should multiply.
-sC-X56a,"A square, or square units",,,A,Names what covers a face.
+sC-X56a,Square units,,,A,Names what covers a face.
 sC-X56a,“The cubes I see” for (b),,,C,Counts what shows.
 sC-X56b,111,15+12*8,111,F,The group is left out.
 sC-X56b,132,8*15+12,132,F,The group is left out.
@@ -409,7 +409,6 @@ sC-X56b,8 more,15+12+8,35,H,Reads times as more.
 sC-X56c,11/7,11/7,11/7,K,The people come first.
 sC-X56c,7 ÷ 11 = 7/77,7/77,7/77,L,All the parts of seven strips are counted.
 sC-X56c,1 ÷ 11,1/11,1/11,L,Only one meter is shared.
-sC-X56c,7 meters as the whole for 7/11,,,L,The whole wire is taken for one meter.
 sC-X56d,22,11*2,22,D,Two edges only.
 sC-X56d,4,2*2,4,D,Two edges only.
 sC-X56d,15,11+2+2,15,J,All the edges added.

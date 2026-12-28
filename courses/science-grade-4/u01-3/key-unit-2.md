@@ -68,6 +68,6 @@ Prompt: Invented for practice. A sphere slows but keeps moving after striking a 
 
 Expected response: Before: sphere motion energy. After: remaining sphere motion energy and energy passed to cone motion, sound and slight warming of objects and air. Motion and sound are observed; warming comes from the account.
 
-Look for: Retain motion energy in the slowed sphere that continues moving. Connect initial energy to cone motion, sound and slight warming. The child need not say which parts were observed. Do not accept a claim that warming was measured.
+Look for: Retain motion energy in the slowed sphere that continues moving. Connect initial energy to cone motion, sound and slight warming. Distinguish observed destinations from account-based warming.
 
 Expected wrong responses: Energy disappeared when the sphere slowed. (C); All energy became the click. (D); No warmth was felt, so no warming happened. (E).

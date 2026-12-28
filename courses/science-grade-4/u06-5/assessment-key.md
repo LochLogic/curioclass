@@ -40,11 +40,11 @@ Confirm or revise to show dependence on illumination: lamp to mirror to tile to 
 
 ## s06-E2-model
 
-Noses receive odor; P's ears receive the bang. Brains process this information with remembered experiences. Brain-guided approach and retreat differ despite the same odor; P's brain guides freezing after the bang.
+Noses receive odor; brains process it with different remembered experiences. Brain-guided responses differ despite same present odor.
 
-**Components:** Both kinds of information and their receiving organs, odor to noses and sound to P's ears | Brain processing | Different responses | Remembered-experience interpretation. Each: 2 complete, 1 partial, 0 absent/incorrect; eight points. | Shape: same-odor different-history model
+**Components:** Information/receiving organs | Brain processing | Different responses | Remembered-experience interpretation. Each: 2 complete, 1 partial, 0 absent/incorrect; eight points. | Shape: same-odor different-history model
 
-**Sample comparison:** Meets: Both noses receive the same odor. Their brains process different remembered experiences and guide approach for P but retreat for Q. P's ears receive the bang, and its brain guides freezing. | Does not meet: Nose commands legs directly. (error D).
+**Sample comparison:** Meets: Both noses receive the same odor. Their brains process different remembered experiences and guide approach for P but retreat for Q. | Does not meet: Nose commands legs directly. (error D).
 
 ## s06-E2-predict
 
@@ -64,11 +64,11 @@ Confirm or revise: experience changed learned meaning and response without a cha
 
 ## s06-E3
 
-Roots, inside paths and leaves supply resources supporting survival. Larger leaves support growth. Touch folding is behavior; these records do not establish protection. Flower cooperation and pollen transfer followed by pod support reproduction. Whole pod does not show seeds or every formation step. No guaranteed survival. Limits are not required here.
+Roots, inside paths and leaves supply resources supporting survival. Larger leaves support growth. Touch folding is behavior; these records do not establish protection. Flower cooperation and pollen transfer followed by pod support reproduction. Whole pod does not show seeds or every formation step. No guaranteed survival.
 
 **Components:** Survival | Growth | Behavior | Reproduction | Internal/external interactions. Each: 2 complete, 1 partial, 0 absent/incorrect; ten points. Never require unsupported protection. | Shape: new-plant four-function argument with interactions
 
-**Sample comparison:** Meets: Roots and inside paths supply leaves with water for survival. Larger leaves support growth. Touch folding shows behavior, but not that it protects the plant. Flowers cooperate in reproduction after pollen transfer. (Not required here: the whole pod does not reveal seeds.) | Does not meet: Petals alone make seeds. (error G).
+**Sample comparison:** Meets: Roots and inside paths supply leaves with water for survival. Larger leaves support growth. Touch folding shows behavior, but not that it protects the plant. Flowers cooperate in reproduction after pollen transfer. The whole pod does not reveal seeds, so seed development remains incompletely shown. | Does not meet: Petals alone make seeds. (error G).
 
 ## s06-E3-limit
 
@@ -80,11 +80,11 @@ For example, the whole pod does not show its seeds or every formation step. The 
 
 ## s06-E4
 
-Fur and air retain warmth for survival. Milk and digestion nourish growing young. Senses, brain and paws guide grooming behavior. Uterus supports prenatal development; milk glands nourish young after birth, supporting reproduction and growth. Fur alone does not suffice; records do not guarantee every pup survives. Limits are not required here.
+Fur and air retain warmth for survival. Milk and digestion nourish growing young. Senses, brain and paws guide grooming behavior. Uterus supports prenatal development; milk glands nourish young after birth, supporting reproduction and growth. Fur alone does not suffice; records do not guarantee every pup survives.
 
 **Components:** Survival | Growth | Behavior | Reproduction | Internal/external interactions. Each: 2 complete, 1 partial, 0 absent/incorrect; ten points. | Shape: new-mammal four-function argument with interactions
 
-**Sample comparison:** Meets: Fur traps air for warmth and survival. Milk and digestion nourish growing young. Brain, senses and paws guide grooming. Uterus supports development before birth; milk glands support young afterward. These inside and outside parts cooperate. (Not required here: this does not guarantee every pup survives.) | Does not meet: Only fur matters. (error F).
+**Sample comparison:** Meets: Fur traps air for warmth and survival. Milk and digestion nourish growing young. Brain, senses and paws guide grooming. Uterus supports development before birth; milk glands support young afterward. These inside and outside parts cooperate, but do not guarantee every pup survives. | Does not meet: Only fur matters. (error F).
 
 ## s06-E4-limit
 

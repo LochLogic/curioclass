@@ -12,7 +12,7 @@ teacher_note: Give one slip per child. Allow four minutes alone and one to colle
 
 Name: ____________________ Date: __________
 
-**1.** Invented for practice. Map D shows earthquakes. Map E shows mountains. The supplied model puts every belt at coastlines. Revise that model using evidence from both maps.
+**1.** Invented for practice. Map D shows earthquakes along an ocean ridge. Map E shows an interior mountain belt. The supplied model puts every belt at coastlines. Revise that model using evidence from both maps.
 
 ![Day 81 reserved stimulus](exit-81.svg)
 

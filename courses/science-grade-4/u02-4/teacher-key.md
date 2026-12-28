@@ -34,7 +34,7 @@ Wrong K: Burning fuel releases no air pollutants.
 
 ## s02-X33
 
-A explains wind motion turning a generator to supply electricity for clinic lighting. B identifies blade noise as an environmental effect. In the invented record, noise fell from 9 checks to 3; the land covered stayed at 6 fields. Accept these source contributions and the land still covered as the remaining effect. Component-production effects are also accepted, not required. Noise still heard at 3 of 10 checks also counts as the remaining effect.
+A explains wind motion turning a generator to supply electricity for clinic lighting. B identifies blade noise as an environmental effect. The matched invented trials support reduced noise; bird collisions remain unchanged in that record. Accept these source contributions and the remaining bird effect without requiring component-production effects.
 
 Wrong F: This improvement removes every environmental effect.
 
@@ -68,5 +68,5 @@ In Partners, listen for two positive rows with distinct natural origins. Coal an
 - s02-P31-repair. Accept sunlight, wind, oil or uranium as natural and a battery or wire as made. Give feedback on the spot.
 - s02-P32-repair. Natural gas is nonrenewable. Formation takes much longer than a human lifetime. Give feedback on the spot.
 - s02-P33-repair. Burning fuel can release air pollutants. Accept a supported example from the returned source. Give feedback on the spot.
-- s02-P34-repair. Noise fell while the land covered stayed unchanged in that record. Give feedback on the spot.
+- s02-P34-repair. Noise fell while bird collisions stayed unchanged in that trial. Give feedback on the spot.
 - s02-P35-repair. Wind is replenished. Turbine blades can injure birds or bats. Give feedback on the spot.

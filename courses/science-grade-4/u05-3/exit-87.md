@@ -12,7 +12,7 @@ teacher_note: Give one slip per child. Reveal the covered student-page Exit box 
 
 Name: ____________________ Date: __________
 
-**1.** Invented for practice. Goal: both house clusters stay dry. Small-flow tests count wet houses. Barrier: upstream 0 of 3, downstream 3 of 3. Channel: upstream 0 of 3, downstream 0 of 3. Compare the solutions against the goal.
+**1.** Invented for practice. Goal: both house clusters stay dry. Small flow leaves a barrier's upstream houses dry and downstream houses wet. A channel leaves both clusters dry. Compare the solutions against the goal.
 
 ____________________________________________________
 
