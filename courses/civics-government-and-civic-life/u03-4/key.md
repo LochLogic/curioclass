@@ -9,7 +9,7 @@ credit: ours
 
 Accept equivalent supported answers. Score each error once. Follow consistent reasoning from earlier responses. Read the headings and printed asks aloud. Read the timed directions for day 46 exactly as printed below.
 
-Give only sheet one through 4a. Read the joint 3/5 prompt for E3 and E3b. Read 4a for E4 and 4b for E5. Put folders away. Say “Number sheets alike. Use phrases, initials or arrows. Use extra paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Follow row directions at 6.” Read each ask at its timed start. Read S and N verbatim. Read the role bank aloud. Explain that canvass means ask about support. Read the short printed cues aloud. Only at 3/5 read “Give the branches in actor order. Give jobs in legislative, executive and judicial order.”
+Give only sheet one through 4a. Read the joint 3/5 prompt for E3 and E3b. Read 4a for E4 and 4b for E5. Put folders away. Say “Number sheets alike. Use phrases, initials or arrows. Use extra paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Follow row directions at 6.” Read each ask at its timed start. Read S and N verbatim. Read the role bank aloud. Explain that canvass means ask where people stand. Read the short printed cues aloud. Only at 3/5 read “Give the branches in actor order. Give jobs in legislative, executive and judicial order.”
 
 **1.** Replace the exhibit in phrases. Give the six aims. Give each article’s job. Summarize all ten amendments by group. Why were the first ten amendments added? Give the proposal and adoption dates.
 
@@ -35,7 +35,7 @@ Once everyone closes 4a, release sheet two with S and the bank as you begin read
 
 **s03-X32** The articles organize powers by branch. III.1 places judicial power but gives Congress authority to establish lower courts. I.8 confirms it. Either supporting grant with a structural explanation suffices.
 
-**s03-X33** Only the chosen legislatures count. Their 32 approvals fall short of three fourths of 50, or 38, so it fails.
+**s03-X33** Only the chosen legislatures count. Their 32 approvals fall short of three fourths of 50, which takes at least 38, so it fails.
 
 **s03-X34** The Ninth protects against denying other rights because they are unlisted. The Tenth concerns powers instead. Powers neither delegated to the nation nor prohibited to states remain with states or people. Ratification debates brought demands for explicit protections.
 
@@ -51,7 +51,7 @@ Once everyone closes 4a, release sheet two with S and the bank as you begin read
 
 **s03-X40** Senate advice and consent must precede this ordinary appointment. For removal the House charges and the Senate tries and must convict.
 
-**s03-X41** Government depends politically on Commons support. The state agency is bound by its law and can face legislative oversight or legal challenge.
+**s03-X41** Government depends politically on Commons support. Members can withdraw it. The state agency is bound by its law. State legislators can review its work. A state court can decide a challenge brought by someone the law allows to sue.
 
 **s03-X42** An unnamed sorting method may suitably serve the listed postal power. Means must serve a granted end and respect constitutional prohibitions.
 
@@ -65,7 +65,7 @@ Once everyone closes 4a, release sheet two with S and the bank as you begin read
 
 **s03-P35** States ratified the Articles for joint government and Congress relied on contributions. Legislators sought morning trade and markets opened earlier. Governments arranged shared rescue and crews deployed. Ministers sought public reporting and reports appeared. Governments created an observatory and it opened. The last is both a founding charter and a binding treaty between governments. Accept any supported contrast, such as voluntary reports versus binding rescue.
 
-**s03-P37** C F B E A D. For example, a committee could take no action. Reporting sends a proposal to the chamber. Congress can spend for general welfare within constitutional limits, including no legislative punishment without trial. Accept other actual stops and limits.
+**s03-P37** C F B E A D. For example, a committee could take no action. Reporting sends a proposal to the chamber. Congress can spend for general welfare within constitutional limits, such as the ban on bills of attainder. A writer who uses that ban must say what it forbids, a law that punishes particular people or an identifiable group without a judicial trial. Accept other actual stops and limits.
 
 **s03-P41** State lawmakers authorize inspections. Governor directs and staff inspect under that law. Court hears an authorized challenge. State authority allows the council to assign pickup and staff carry it out. The town record shows no requirement for three separate branches.
 

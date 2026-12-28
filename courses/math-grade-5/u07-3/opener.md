@@ -31,7 +31,7 @@ Use the Unit 7 Record from day 91. Keep Sheet 1 of the unit check in the private
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
-| 102 | Count the Groups | exit slip, Board Drawings, boards, scrap paper, colored pencils, the day 101 slips |
+| 102 | Count the Groups | exit slip, grid paper, Board Drawings, boards, scrap paper, colored pencils, the day 101 slips |
 | 103 | Groups in a Whole | exit slip, Board Drawings, boards, scrap paper, colored pencils, the day 102 slips |
 | 104 | Equal Shares | exit slip, Board Drawings, boards, scrap paper, colored pencils, the day 103 slips |
 | 105 | Unit 7 Check, Sheet 2 | exit slip, Board Drawings, boards, scrap paper, colored pencils, the day 104 slips |

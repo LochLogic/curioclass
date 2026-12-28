@@ -70,3 +70,13 @@ day,idea,kind,note
 69,Multiplying by the denominator counts little parts before they are grouped.,hidden,Look for why the chosen factor leaves the unknown alone.
 70,The reciprocal belongs to the divisor even when the dividend looks easier to invert.,many tries,Look for a reason for each conversion and for the reciprocal.
 71,A path label can measure just the completed part.,hidden,Distinguish the fraction completed from the distance it covers.
+72,Dividing area by length leaves a length.,hidden,A count compares like lengths. A width completes a product in square units.
+73,A row count and a side length need different labels.,picture is enough,One row has a fractional height even when the count of rows is whole.
+74,Each flat grid stands for a layer with a specific thickness.,moves,Folding a side flap connects the grid on top to one step of height.
+75,The base area already counts two directions.,hidden,The two lengths in the base product determine which third length is missing.
+76,A remainder may describe a valid portion but cannot always count as another object.,hidden,A fractional part can count toward a serving even when a gap cannot hold another box.
+77,Empty strips along different edges cannot be collected into a new straight row.,hidden,A gap can extend across the carton yet be too narrow for another row.
+78,Two prisms can share a base without sharing a height.,hidden,One base can support two stacks of different heights.
+79,The base must be measured in square units before the height can be checked in layers.,hidden,The area of the base counts two directions. A layer adds a measure in the third direction.
+80,A reciprocal rate describes the same motion with a different unit on top.,picture is enough,Labels on a pair of aligned scales show what each quotient measures.
+81,The given count can occupy only part of the unknown whole.,hidden,The unlabeled end of a strip stands for full capacity even when the count stops earlier.

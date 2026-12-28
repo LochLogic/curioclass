@@ -24,6 +24,6 @@ Concede a point ______   Explain the result ______
 
 Alone, invented for practice. The constitution lets passenger claims begin in the high court. A statute requires a signed form. A passenger signs and files the form to seek a refund for a disputed fare.
 
-Request ______ → constitutional grant ______ → filing rule ______ → decision still needed ______
+Request ______ → constitutional grant ______ → filing rule ______ → next step ______
 
 Back to Marbury. Add a review arrow. Would a different preference about the appointment change the constitutional limit? Explain. ______________________
