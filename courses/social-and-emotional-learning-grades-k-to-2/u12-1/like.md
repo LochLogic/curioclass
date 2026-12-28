@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Start above. Add below with a reason. A pretend choice is fine. Never collect.
+teacher_note: Start above. Add below with a reason. A pretend choice is fine. Never collect. On the teacher copy draw a pencil above as Ren's drawing.
 ---
 # I like
 
