@@ -5,7 +5,7 @@ unit: 17.1
 stretch: 17
 version: draft 1
 credit: ours
-teacher_note: Teacher only after collection. Model the largest gap first. For a tie or no gaps start with the request. Allow 60 seconds to model, 30 for Nia and the first two contrasts, then three rounds of two 40-second turns with 15 seconds between rounds. Ask again within each speaker turn. For the private retry read the cues in 15 seconds. “Bubble, ask. Two bubbles, repeat. Mat, wait. A question mark beside a bubble or mat means explain why. Line, shift the time. Corner, wait around the corner.” Give five seconds to uncover only the folder cue and 40 to try alone. Keep checks closed.
+teacher_note: Teacher only after collection. Model the largest gap first. For a tie or no gaps start with the request. Allow 30 seconds to model, 30 for Nia and the first two contrasts, then three rounds of two 45-second turns with 15 seconds between rounds. Ask again within each speaker turn. For the private retry read the cues in 15 seconds. “Bubble, ask. Two bubbles, repeat. Mat, wait. A question mark beside a bubble or mat means explain why. Line, shift the time. Corner, wait around the corner.” Give five seconds to uncover only the folder cue and 40 to try alone. Keep checks closed.
 ---
 
 # Costume club
