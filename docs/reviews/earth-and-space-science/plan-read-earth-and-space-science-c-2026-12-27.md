@@ -59,3 +59,22 @@ Counted by finding. Section plans account for 8 FIRM and 6 SOFT. The unit plan a
 - Filtered written ledger matches include grade 6 day 92 (board), grade 8 days 77, 88 and 99 (sky rule, Moon model and inward pull), grade 5 days 72, 75 and 77 (orbit, apparent brightness and light-year), grade 8 day 34 (wavelength) and grade 7 day 17 (qualified claims). The Physics and earlier course links consulted are planned only.
 - Recalculation using the supplied laws reproduces the survey distances, stellar radii, transit answers and all seven rows. The two temperature screens select d and e, then e and f. The class record, viewing controls, paper alternatives and conditional water claim preserve the science task. Fifteen simultaneous pairs can complete the stated speaking turns. Scanning 30 marks at two seconds each takes one minute per display.
 - Source matching was limited to unit field 10 and the section check-before-print notes. Actual source rows, permissions, final charts, combined student word counts and classroom pacing remain unverified. No day files were read.
+
+## Fixes applied (2026-12-27)
+
+- 1 (u09-4.md:274-280, 298-301). Applied. Days 152 and 153 use opening cues and a common index, preserving the full 22/12 and 20/12 product allocations.
+- 2 (u09-4.md:15, 325, 340-346). Applied. Replaced the additional sitting with review of all nine rows, 135 marking minutes across evenings and a private return. Sky views remain separate.
+- 3 (u09-4.md:77-100, 342-343). Applied. Added three two-record comparisons and nine keyed extensions. Everyone retains the new plot and both measured gaps.
+- 4 (u09-2.md:45, 93-96). Applied. Day 141 uses five guided minutes, ten alone and three for discussion. Shorten both reach turns and omit discussion when late.
+- 5 (u09-4.md:109, 195-201). Applied. Aligned all ten temperature minutes with fixed-orbit comparisons and moved the equal-period mass contrast into row setup.
+- 6 (u09-1.md:20-21, 41-43, 69, 88-91). Applied. E138 collects the sketch and actual planned row. Day 139 transfers all four entries from the returned ticket.
+- 7 (u09-1.md:20-24, 30-31, 91 and u09-2.md:33, 67-70). Applied. Added both E138 mechanism and tagging routes and a five-minute phase and position repair for E139.
+- 8 (s09.md:94, 104, 113). Applied. Completed s09 teacher samples with the marked half-baseline angle, logarithmic J/K plot and nested disks at radius ratio 0.08.
+- 9 (u09-1.md:13, 64, 67, 103). Applied. Marked section 8.3 planned only. The lamp sketch selects the energy group if day 137 decisions are absent.
+- 10 (u09-1.md:20, 23 and u09-3.md:23). Applied. Linked E138, E139 and E143 evidence in single products. The sky row remains separate from the dip hypothesis.
+- 11 (u09-2.md:23 and u09-3.md:29, 32 and u09-4.md:23, 26, 29). Applied. Reframed E141 and E145 through E149 as single diagrams, records, labels or supported findings.
+- 12 (u09-4.md:57-63, 68-73, 85-99). Applied. Matched the plot, surface, stage, mass, disk and orbit evidence on original and retry records.
+- 13 (u09-3.md:29-30, 122-127). Applied. Restricted practice to rank release and retained the three-card ordering test on the earlier calendar.
+- 14 (u09-2.md:93, 99, 138). Applied. Observers call both grid positions at each reach. Recorders subtract those positions in class and at home.
+- 15 (u09-3.md:168 and s09.md:207). Applied. Verified the first edition and source map. Day 143 adapts 5.3 for wavelength separation, 17.1 for brightness and 17.2 for temperature.
+- 16 (s09.md:190, 204). Applied. Day 140 adapts 2.2 for a moving viewpoint against background stars, matching the archived first edition, source map and days.csv. Updated s09 and section 9.2.

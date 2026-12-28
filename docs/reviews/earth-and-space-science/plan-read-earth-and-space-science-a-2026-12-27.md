@@ -133,3 +133,60 @@ Filtered science ledger checks also support the contour review (grade 4 day 78),
 Source review covered the named unit references, planned verification and substitutions. I did not inspect source rows, student pages or rendered diagrams. The notes for living nations, private hazard responses and evidence about deep time are explicit. Retain the rule against reconstructing a missing account. Days 52 to 54 and Unit 5 are outside this read. I could check the incoming and outgoing promises in the supplied plans only.
 
 **Browser check.** s01.md:205 and u01-4.md:294 already flag https://pubs.usgs.gov/publication/ds215 for direct inspection of the regional Littleton assignment. Keep the local bed pattern tied to the cited detailed figures and the named fallback.
+
+## Fixes applied (2026-12-27)
+
+- 1. Applied. Day 61 uses empty cups until everyone has checked goggles. Missing protection triggers the record path.
+- 2. Applied. R8 uses frame Z with 5 and 14 east and matching 2 south. Its excess remains 9 east without exposing R7.
+- 3. Applied. Indexed the eight panels by action. Added source limits, rival fits, risk and access, trace picks, curve readings and blank plotting grids.
+- 4. Applied. R2 requires midpoint interpolation. R5 carries rank two into 2/7 and 24/49 with assumptions, short-record uncertainty and follow-through credit.
+- 5. Applied. Day 46 supplies the model. Item 2 now scores how clustering or rate changes affect its use. Updated s03 and the sample.
+- 6. Applied. E41 draws on a depth log and contrasting traps. Students infer the trigger and calendar limits.
+- 7. Applied. Reconciled entrance access, kits, five-minute openings and separate private repair strips with the three field schedules.
+- 8. Applied. Day 16 protects the return, repeat check, legend or scale rehearsal, 26 revision minutes, eight to explain and three to collect.
+- 9. Applied. Restored four interleaved rounds with 5, 9, 9 and 9 individual minutes. Optional comparisons follow secure work only.
+- 10. Applied. Day 4 uses eight minutes to open and fourteen alone. The next correction goes to day 5 solo work.
+- 11. Applied. Protected a ninth opening minute for goggles on days 10 to 14 and supplied the same safeguard on day 9.
+- 12. Applied. Days 59, 61, 65 and 68 use prior models and private applications under silent observation. Kept wash time.
+- 13. Applied. Day 43 guides overlap first and leaves the second case independent. E48 returns for a supervised attempt before day 49.
+- 14. Applied. Return E69 privately in six supervised minutes before the sitting. Refile it for day 71.
+- 15. Applied. Biology 6.3 day 89 has a written interpolation term. Section 1.2 now retrieves it on a fresh edge.
+- 16. Applied. Marked Unit 1 dependencies planned only in sections 2.1, 2.3 and 2.4 and specified local substitute records.
+- 17. Applied. Marked Units 1 and 2 planned only throughout Unit 3 reviews. Supplied the needed strips, views and comments.
+- 18. Applied. Identified written runoff, infiltration, plan table, probability and evidence reviews separately from planned course links.
+- 19. Applied. E21 now requires an annotated history through the common rotation as well as the earlier deformation, truncation and burial.
+- 20. Applied. Field 5 and section 3.5 credit time by action. Full misses may require 48 more supervised minutes before reassessment.
+- 21. Applied. Protected independent card work on days 1, 19, 30 and 31. Kept both day 19 routes and the three-minute consensus.
+- 22. Applied. R5 uses one clock, unpicked traces and matched curves. Lags 3, 3 and 4 still locate (27,27).
+- 23. Applied. Aligned s01 field rotations with entrance access, timed observer changes, individual work, exits and return.
+- 24. Applied. Retrieved rock classes, deposition and cementation from grade 6 day 98. Defined bedrock locally.
+- 25. Applied. Separated the spur operations across displays and reserved the profile with equal-loss comparison for E3.
+- 26. Applied. E9 requires choosing and justifying the first test before opening four observations. Retained all four causes.
+- 27. Applied. E31 uses an in-place fossil bed to exclude an older ash tie before choosing the widest soil bracket.
+- 28. Applied. E34 now contrasts repeated high tides with a harbor pulse. Practice stops at possible sources and a path.
+- 29. Applied. Located the diary at the same roots throughout the ring gap and specified the last dry and first wet limits.
+- 30. Applied. E59 asks for one estimate qualified by the float sampling path. Kept 1.35 m³/s without a correction factor.
+- 31. Applied. Joined the forward fraction and inverse age in one verdict on B’s age in s02 and E26.
+- 32. Applied. Linked the uniform feeder’s 12 m³/day to inward flow in s04 and E68. Kept the gradient outside the drawdown zone.
+- 33. Applied. Unit 3 readiness and section 2.4 now ask for one gauge recommendation justified by both counts and forecast limits.
+- 34. Applied. E5 uses a signed survey row. Each map requirement has its own mark on one scale, with separate pending field evidence.
+- 35. Applied. Linked the required evidence on E2 to E4, E8, E10, E36, E38, E39 and E43 in one annotated response each.
+- 36. Applied. Added matching numbered action boxes to both units’ records and retries, preserving the parent look-fors and record scales.
+- 37. Applied. Separated the terrain and mineral Shape notes. Day 56 closes with filing and routing only.
+- 38. Applied. E10 uses an equation and reaction phrase. E58 withholds the rate and requires two independent methods.
+- 39. Applied. E46 compares two high stores using a flood crossing, access fees and one spending cap.
+- 40. Partly. Day 26 uses a single grid with guided retries before calculation. RC has tables, endpoint slots and a 12-minute paper estimate with continuation. Handwriting time remains untested.
+- 41. Applied. Supplied three Delta peak pairs and resolution. The 13/20 training trace belongs to another event.
+- 42. Applied. Prefile an anonymous bridge question on a map fragment for the day 47 opening.
+- 43. Applied. Added a spare reversed yard arrow and A, B and C cues with corresponding fresh cases on day 57.
+- 44. Applied. One-kit timing now covers three passes. Added three recorded times, a single-pass limit and accessible local stream evidence.
+- 45. Applied. Assigned the watch to the clay recorder and each threshold to its own reader and recorder. Use recorded times for missed calls.
+- 46. Applied. Removed the unsupported historical gas conclusion from s03 and section 3.4. Require the full time window before use and keep the invented contrast separate.
+- 47. Applied. Named watershed-and-flood-frequency in s04 field 8 with its existing status and paper route.
+- 48. Applied. Changed the section 1.2 ledger note through ledger.py to cite the written Biology day 89 review.
+- 49. Applied. Days 33 and 71 start with opening and marking. The scan runs during the first independent contrast.
+- 50. Applied. Separated day 36 routing, day 39 slope work, day 41 vocabulary and day 43 complement examples from full openings.
+- 51. Applied. Distinguished planned course and Chemistry links from written Biology, grade 5 and grade 6 reviews.
+- 52. Applied. Clarified private five-minute second examples across Units 2 and 3. Live modeling precedes release.
+- 53. Applied. Added fresh outward-bearing and weak-plane routes alongside ratio and growth work.
+- 54. Applied. Moved repeat misses to a prefiled independent mark at the start of the next solo block in sections 4.2 to 4.4.

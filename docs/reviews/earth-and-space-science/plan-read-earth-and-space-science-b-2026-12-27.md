@@ -105,3 +105,49 @@ Finding 41 belongs to the unit plan. At `s08.md:47-48,132-137` the two readiness
 ## Browser check
 
 - [Beryl advisory 8](https://www.nhc.noaa.gov/archive/2024/al02/al022024.fstadv.008.shtml), s05.md:100,108-109 and u05-5.md:69,75,79. The archive did not open. Verify the July 4 position, sustained wind and gust, and the separate day-four mean track and intensity errors against the original before printing. I did not use search snippets as verification.
+
+## Fixes applied (2026-12-27)
+
+- 1. Applied. E75 asks for energy change without giving the direction or recipient. The key requires both.
+- 2. Applied. Return E118 in seven supervised minutes before the report. Preserve all five class minutes for distribution, reading and packet order.
+- 3. Applied. Moved G before day 94, kept A and B separate and protected ten minutes alone plus a later recheck.
+- 4. Applied. Day 92 separates B and D, ten minutes of plotting and two follow-ups. The short route moves B and its check before class.
+- 5. Applied. Day 129 puts A before class and reserves one C retry minute and twelve core minutes alone after four guided minutes.
+- 6. Applied. Moved first repairs before the day 125 and 131 practicals. Retained continuing-miss appointments and all ten solo minutes.
+- 7. Applied. Restored three complete five-plus-ten rounds. Students consider rivals only after their required work.
+- 8. Applied. Prefiled the three records, protected five routing minutes, included E72 in A and retained separate log follow-up.
+- 9. Applied. Day 79 rechecks warmth and saturation. Day 85 routes grid, pattern or combined misses to the fresh log.
+- 10. Applied. Retrieved the conditional fraction and introduced the grid orientation locally.
+- 11. Applied. Marked Chemistry 9.2 planned only. Used the supplied chart and grade 7 day 131 for trend review.
+- 12. Applied. Days 82, 84, 91, 96 and 99 have two minutes of guidance and three of private work per correction.
+- 13. Applied. Protected three independent minutes per correction on days 126, 128 and 132 to 134.
+- 14. Applied. Specified two guided minutes and three alone on days 77, 79 to 81, 107, 115, 117 and 120.
+- 15. Applied. Protected independent retries on days 72 and 74 to 76. Day 75 checks both arrows together before handling.
+- 16. Applied. Days 123 and 137 have preplaced folders and a private correction minute. Short paths protect every round and readiness where due.
+- 17. Applied. Use the complete archive when recovery is doubtful. Reissue, comment and verify in order before the day 85 return if needed.
+- 18. Applied. Day 90 uses harbor depth and landings to challenge a causal claim. A new shoaling arrow tests qualification.
+- 19. Applied. Each day 108 extension now supplies its own ten-minute weathering panel with evidence to mark.
+- 20. Applied. Prestage three archive profiles and recover missed reads in supervised fluency before day 78.
+- 21. Applied. Prepare the paired redraw and sounding or complete the Lake Ontario transfer with private feedback before day 86.
+- 22. Applied. Blue Run now supplies monthly readings, normals, centered index, winds and depths. Retained real-record recovery.
+- 23. Applied. Separated teacher interpretations from the raw R1 station readings, R2 speeds and R5 curves.
+- 24. Applied. Matched one earlier storm across both days and limited invented storms to exits and Kite fallback.
+- 25. Applied. Day 124 uses all ten drawing minutes for first routes, revision and the class copy.
+- 26. Applied. A dry bottle models safe hand placement. Predictions precede the first moist cycle.
+- 27. Applied. Kept the tray control and single-cast rate separate before E90.
+- 28. Applied. Restricted rehearsal to concurrent pressures and reserved the split chronology for E97.
+- 29. Applied. Practice repairs a reversed calendar and a shifted scale separately. E112 retains paired reconstructions.
+- 30. Applied. Day 120 tests interrupted seasonal sampling before the marine heat pathway exit.
+- 31. Applied. E133 requires comparing two particle speeds with a threshold and distinguishing buried storage from uncertain loss.
+- 32. Applied. Added R135, a bounded key and Shape note. E135 alone selects the group for a different supervised inference.
+- 33. Applied. Added R124K and R124L with keys, separate reservations and guided alternatives.
+- 34. Applied. R108.2 now derives rate and conditional increments from dated levels on a common datum.
+- 35. Applied. Linked the evidence on E72, E74, E79 and E80 in a single response per case.
+- 36. Applied. Joined the harbor judgment, verification grid, forecast annotation and respective assessment and retry evidence to their claims.
+- 37. Applied. Reframed E91, E93 and E101 as single annotated inferences retaining the data and limits.
+- 38. Applied. Linked calculations to the temperature, pace, forcing and residual inferences and both report arguments.
+- 39. Applied. Moved the planning record to a teacher statement before the four-minute E107.
+- 40. Applied. Item 6 and R6 each ask for one bounded explanation with both water routes.
+- 41. Applied. Added K and L to s08 readiness and the register. Carried both through the day 123 return and day 124 retries.
+- 42. Applied. Specified a common seconds display or team timers with recorded substitutes in both practicals.
+- 43. Applied. Kept private exchanges seated within the five existing roles and four-minute rounds.
