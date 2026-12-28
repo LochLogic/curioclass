@@ -9,7 +9,11 @@ credit: Curio Class
 
 Invented case. Curio Class, 2026.
 
-Pia’s diary says she opened the curtain late. A history explains how curtains were made. What does each add?
+Pia’s diary • I opened the painted curtain late.
+
+Theater history • Workers stitched painted panels together to make the curtain.
+
+What does each source alone tell you?
 
 ___________________________________
 

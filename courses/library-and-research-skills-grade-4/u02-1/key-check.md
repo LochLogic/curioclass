@@ -27,9 +27,9 @@ credit: Curio Class
 
 **X13b** All four sorted with meaningful labels and a matching reason. Accept other defensible groupings.
 
-**X13c** Identify both the late opening and how curtains were made.
+**X13c** Pia gives the late opening. The history gives the construction from stitched panels. Accept equivalent details.
 
-**X13d** Accept persuade or get people to arrive early.
+**X13d** Arrive early or an equivalent request for early arrival.
 
 **X13e** Only B offers a sale.
 

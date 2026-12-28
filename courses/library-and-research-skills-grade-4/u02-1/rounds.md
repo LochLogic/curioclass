@@ -23,16 +23,16 @@ Jot two key-word notes.
 
 Mark the offer. Check your sort together.
 
-## Repair both lines
+## Repair both lines. Keep the exact wording in line 1.
 
 1. Lin wrote a squeak between each word.
-2. A pencil made funny noises. (Retold from the tale without credit.)
+2. Student retelling. A pencil made funny noises.
 
 Match both repairs to their source.
 
 ## Cover and retell
 
-Storms from the Ground, Kit Shah, book. Air rises as a storm forms.
+Storms from the Ground, Kit Shah, book. Air rises as a thunderstorm forms.
 
 ## What did the team add and where?
 

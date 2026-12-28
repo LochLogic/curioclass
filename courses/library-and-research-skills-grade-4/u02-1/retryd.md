@@ -9,7 +9,7 @@ credit: Curio Class
 
 Invented case. Curio Class, 2026.
 
-Come early so everyone can see the stage. What does this writer want?
+Come early so everyone can see the stage. What action does the writer want readers to take?
 
 ___________________________________
 

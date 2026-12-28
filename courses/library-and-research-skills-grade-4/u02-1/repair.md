@@ -30,7 +30,7 @@ I can put the first two under “Saw” and the others under “Explained.” No
 
 Trace the day to Rae’s field log and the cause to Mina’s book. Rae watched the post. Mina read several reports.
 
-“Stay on the path” asks me to act. “Buy a pond print” asks me to pay. Underline the action in each.
+Use all four pages of *Who could know?* Mark and explain each intended action. Compare a request with a sale. Cover your work. Rebuild the sort in your notebook and check each maker’s words.
 
 Cal reports a departure from the stone dock. Gil saw that same departure there. Match the places to see why Gil backs Cal.
 

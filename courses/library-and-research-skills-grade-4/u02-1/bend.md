@@ -27,18 +27,26 @@ Reports from several streams tell us what happens behind a beaver dam. Water can
 
 Short reading • Water can slow down behind the dam. It can spread out.
 
+Which words tell how the water moved?
+
 ## Invented field card
 
 Pond Visit, Len, 2025, note. Our photographer wore a hat. It’s the prettiest pond!
 
-Which words tell how the water moved?
-
 Wider pool → __________
-
-Draw one arrow along the water and one across it on your picture. Add evidence beside each. Cover the book and caption both arrows.
-
-Along → __________     Across → __________
 
 Credit __________
 
-What matters if we ask about the photographer instead?
+Which detail on Len’s field card tells what the photographer wore?
+
+## At Rock Run
+
+Joan, 2025, invented log. What changed along the stream?
+
+I saw the current turn toward the left bank. Farther on, the stream grew narrower. A bird sat on a rock.
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="320" height="88" viewBox="0 0 320 88" role="img" aria-label="A stream between two banks with two numbered arrows for your captions."><path d="M4 8 L88 8 Q125 8 162 25 L315 25 L315 58 L164 58 Q128 80 88 80 L4 80 Z" fill="#eaf4fa" stroke="#274453" stroke-width="2"/><path d="M22 42 L65 42 L96 22 M84 22 L96 22 L92 33 M238 30 L238 53 M231 37 L238 30 L245 37 M231 46 L238 53 L245 46" stroke="#172732" stroke-width="2.5" fill="none"/><g font-size="18" font-family="sans-serif" fill="#172732"><text x="42" y="64">1</text><text x="252" y="49">2</text></g></svg></div>
+
+Cover the log. Caption each arrow in your own words.
+
+1 __________     2 __________

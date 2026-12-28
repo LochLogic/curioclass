@@ -33,15 +33,23 @@ Draw paths from post and spreading water to the makers.
 
 Who can date the sighting? __________
 
+## At the gate
+
+Gate Watch, Sal, log. On Friday I saw a line reach the road.
+
+The Fair, May, book. Reports say the line grew because only one gate opened.
+
+Trace the dated sighting and the explanation to their makers.
+
 ## Four pages
 
-Dock News, Cal, report. The red boat left from the stone dock at dawn.
+Dock News, Cal. The red boat left from the stone dock at dawn.
 
-Bank Walk, Fay, appeal. Stay on the path to protect the bank!
+Bank Walk, Fay. Stay on the path to protect the bank!
 
-Pond Prints, Dan, offer. Buy a pond print here!
+Pond Prints, Dan. Buy a pond print here!
 
-The Sneeze, Miri, tale. The dock sneezed so hard the boats jumped.
+The Sneeze, Miri. The dock sneezed so hard the boats jumped.
 
 Group the pages by what the maker wants you to do. Circle the sales offer.
 
