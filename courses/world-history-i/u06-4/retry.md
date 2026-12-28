@@ -9,7 +9,7 @@ credit: Curio Class. Original summaries and activities. Sources credited in the 
 
 Use only your assigned strip with the original criterion. Revise your weakest explanation independently, marking the new evidence behind your change.
 
-Accounts | Invented. A court messenger writes privately to a commander about a delay. A public celebration notice omits it. How might audience shape emphasis?
+Accounts | Invented. A court messenger writes privately to a commander about a delay. A public celebration notice omits it. For D, how might audience shape emphasis? For K, what could the messenger know, and what remains uncertain?
 
 Rights and coercion (A or J) | Invented. A clerk records receipt of an enslaved worker’s petition for release from forced service. Visiting traders sign a shop lease. Only citizens vote under town law. Do the records establish freedom for the worker and voting rights for the traders? Explain each judgment.
 
