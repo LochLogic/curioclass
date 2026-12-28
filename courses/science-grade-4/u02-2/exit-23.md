@@ -9,7 +9,7 @@ teacher_note: Exit ticket only. One individual response per child. Return on day
 
 # Day 23 exit ticket
 
-Invented for practice. Pedaling turns a generator. Current reaches a lamp and speaker. The beam warms cloth. The warmer casing touches a cooler clip. Sound moves a separate receiver. Revise an energy-path model for these four transfers, including its input.
+Invented for practice. Pedaling turns a generator. Current reaches a lamp and speaker. The beam warms cloth. The warmer casing touches a cooler clip. Sound moves a separate receiver. Draw an energy-path model showing its input and four transfers.
 
 Response: __________________________________
 

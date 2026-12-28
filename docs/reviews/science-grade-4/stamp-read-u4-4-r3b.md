@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+One r3 key change was taken back: the day page does ask for that part. Two end-of-unit questions name every part, and four course check keys no longer score unasked parts.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:science-grade-4:4.4": {"docs/courses/science-grade-4/u04-4.md": "a6a954f0cab5a676", "courses/science-grade-4/u04-4/assessment-71.md": "f43d82ac19bf5790", "courses/science-grade-4/u04-4/assessment-72.md": "60c9ce5c3e59c13b", "courses/science-grade-4/u04-4/assessment-fallback.md": "c6cced8222140e98", "courses/science-grade-4/u04-4/assessment-record.md": "a214cd4b37a30888", "courses/science-grade-4/u04-4/feedback-sheet.md": "8fac830411cb9210", "courses/science-grade-4/u04-4/fresh-case.md": "73fb7e74fcc7281e", "courses/science-grade-4/u04-4/key-checks-74-76.md": "f6fc2cedb6e6e30a", "courses/science-grade-4/u04-4/key-checks-74.md": "a31813508b236097", "courses/science-grade-4/u04-4/key-checks-75.md": "2ec68ff4f4eca40a", "courses/science-grade-4/u04-4/key-checks-76.md": "7aa065aa6ac48085", "courses/science-grade-4/u04-4/opener.md": "300d031e29f58f7d", "courses/science-grade-4/u04-4/practical-sheet.md": "59044dfed2abdb61", "courses/science-grade-4/u04-4/record.md": "0ad6ac5e05ba1729", "courses/science-grade-4/u04-4/repair-cards.md": "c8f92e7644bdcd8d", "courses/science-grade-4/u04-4/teacher-key-2.md": "ce578c28d34db015", "courses/science-grade-4/u04-4/teacher-key.md": "b68b767eba71c675"}} -->
