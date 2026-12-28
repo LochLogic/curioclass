@@ -14,16 +14,16 @@ credit: Curio Class originals and summaries. Sources and rights below.
 
 *Curio Class outline from National Archives, Cartography, Politics and Mischief. Reference only.*
 
-**Trace the outlines in layers.** Start in 1800 with US claims east of the Mississippi and Spanish claims at New Orleans. Skip masked Florida throughout. Letter each added region. P means permitted, B barred and D disputed or open. Leave undocumented places blank.  
+**1800.** The US claims land east of the Mississippi. Spain claims New Orleans. Skip masked Florida. Mark P for permitted, B for barred and D for disputed or open. Leave undocumented places blank.  
 *Office of the Historian, Louisiana Purchase. Paraphrase only.*
 
 - 1803. France sells Louisiana. The 1820 compromise later bars slavery in the purchase north of 36°30′ except Missouri.
 - 1845. The US admits Texas permitting slavery.
 - 1846. An agreement divides Oregon claims. Oregon’s provisional government had banned slavery in 1844 while also excluding Black residents.
 - 1848. Mexico cedes western lands. Congress divides over extending slavery. California enters free in 1850.
-- 1854. The southern purchase adds land. In Kansas and Nebraska Congress reopens the question previously restricted by latitude.
+- 1854. Congress places the purchased southern strip under New Mexico Territory’s laws. The 1850 settlement leaves slavery there for a future state constitution to decide. In Kansas and Nebraska, Congress lifts the 1820 ban.
 
-*Claims from Office of the Historian, Texas, Oregon and Gadsden histories. Laws from National Archives, Kansas-Nebraska Act, National Park Service, Freedom in the West, and The American Yawp, The Sectional Crisis. Paraphrases only.*
+*Claims from Office of the Historian, Texas, Oregon and Gadsden histories. Laws from National Archives, Kansas-Nebraska Act, National Park Service, Freedom in the West, and The American Yawp, The Sectional Crisis. Paraphrases only. Public domain laws summarized from the Compromise of 1850 and the 1854 Southern Boundary of New Mexico Act.*
 
 **Separate record.** Osage history documents connections to Missouri. Cherokee Nation rebuilt constitutional government west of the Mississippi in 1839.  
 *Osage Nation, Cultural History, and Cherokee Nation, History. Paraphrases only.*
@@ -32,4 +32,4 @@ credit: Curio Class originals and summaries. Sources and rights below.
 |---|---|---|
 | ____ | ____ | ____ |
 
-Repeat for each layer.
+Label each layer. For 1854 label the southern strip separately from Kansas and Nebraska.

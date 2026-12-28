@@ -25,7 +25,7 @@ For opening scans allow three seconds per mark and five per short written answer
 
 **Without a printer.** Retain source masters. Before day 47 allow up to three minutes per reader to hand-copy the assigned case and private sequence, plus two per assigned short evidence strip if unavailable on display. Return the loose numbered assessment responses. Display the comparison menu and relevant records side by side or supply those strips. Use only the public part of response.md. Provide the same ten minutes on one private case.
 
-For a 45-minute period on days 46 and 47 reserve a supervised five-minute extension. Retain day 44 on the shorter calendar until a timed replacement exists.
+For a 45-minute period on days 46 and 47 reserve a supervised five-minute extension. The 155-day route is unavailable pending a calendar decision. Folding day 44 into days 40 and 45 would require 135 minutes in 100 even without Partners.
 
 ## Practice and independent checks
 

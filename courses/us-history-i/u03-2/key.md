@@ -84,7 +84,7 @@ Use cases.md for 1 to 4, cases-2.md for 5 to 8, cases-3.md for 9 to 12, cases-4.
 
 **s03-P47-28** The board sought lower costs before opening the canal and the mills appeared years later.
 
-**s03-P47-29** Only the strip was bought because negotiation fixed the river line and a peace treaty transferred the plateau.
+**s03-P47-29** The record documents payment for the strip, a negotiated river boundary and a postwar treaty ceding the plateau but does not show that money secured all three.
 
 **s03-P47-30** The pass could connect farms to buyers but a path alone cannot establish sales.
 
