@@ -46,6 +46,21 @@ Test a link by changing one condition. Separate illness from decisions to harm o
 
 Cover the directions before revision.
 
+## Criteria for retry packets
+
+Before copying each version, place its line under Original assessment and repeat it above the record on the back. Include both choices on shared versions. At marking circle the assigned letter on the front.
+
+- Accounts | D. Connect relationship and audience to emphasis. K. Explain what the writer could know and what remains uncertain.
+- Permissions | A. Assess evidence of equal rights. J. Assess evidence of release from forced service.
+- Birth | C. Compare how birth rules determine status.
+- Trade | I. Test a claim about exchange against dated evidence.
+- Descent | M. Distinguish legal status from ancestry.
+- Campaigns | B. Connect competing aims to a campaign outcome.
+- Maps alone | G. Judge what movement evidence establishes about duration. L. Evaluate trade, political and migration effects separately.
+- Rate | E. Judge the coverage of a death count.
+- Agency | H. Evaluate responsibility for persecution using contrasting actions.
+- Labor | F. Explain how a decision affects a causal link.
+
 Final review | The Song examination system offered a path into government service. A study of scholar-officials reports that most scholars came from landholding families. Whose chances might differ? __________
 
 Proposed label. Sergius certainly translated Galen’s work into Syriac. The team’s preliminary study identified several leaves. Another manuscript preserves part of the text for comparison. Revise the label and justify your degree of certainty. __________

@@ -29,4 +29,4 @@ Agency strip | Strasbourg, 1349. Some officials tried to protect Jewish resident
 
 Labor strip | Invented. After deaths left too few workers, two mills competed to hire. One town enforced a pay ceiling. Another suspended it. How might these decisions alter the effect of scarcity on pay?
 
-Revise the assigned explanation independently. Mark new evidence and explain the change. For movement or consequences, what does the retreat tell you about lasting settlement? For consequences, also explain how the market closure affected trade and what it shows about political power. __________
+Revise the assigned explanation independently. Mark new evidence and explain the change. For movement or consequences, what does the retreat tell you about lasting settlement? For consequences, also explain how the market closure affected trade and what it shows about political power. For the rate strip, explain what this count establishes and what evidence a population rate would require. __________
