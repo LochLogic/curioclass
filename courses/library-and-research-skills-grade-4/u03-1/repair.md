@@ -9,13 +9,13 @@ credit: Curio Class
 
 Number ____
 
-Invented practice. Use only your part. Take five minutes per round.
+Invented practice. Use only your part.
 
-Work alone for two minutes. Compare for one minute each. Revise for one minute.
+Each round, work alone for two minutes. Compare for one minute each. Revise for one.
 
 **Plan**
 
-Spend one draft minute on the question and one on the matching strip test.
+Answer the question for one minute, then fix its strip test.
 With no miss, sketch two possible results instead of fixing strips.
 
 Match each question to votes or dated sketches. What would you do first to get that evidence?
@@ -28,19 +28,21 @@ For overclaims, do only these votes. Two children skipped each vote.
 1. Drums got 4 votes, bells got 3 and flutes got 2.
 2. Drums got 6 votes, bells got 2 and flutes got 1.
 
-A choice can lead without getting most votes. Most means more than half. Drums need more votes than bells and flutes together. For each vote, fix “Everyone chose drums.” Say whether most voters chose drums and whose views are missing.
+A choice can lead without getting most votes. Most means more than half. Drums need more votes than bells and flutes together. For each vote, fix “Everyone chose drums.” Did most voters choose drums? Whose views are missing?
 
-Compare water rising on equal paper strips. Fix each test and explain why.
+Compare water rising on equal paper strips. Fix each test. Explain why.
 
 1. One strip gets a head start.
 2. One finish line is higher.
+
+Then compare. “Which marble rolls faster?” First line both up. Release them together. Use one finish line.
 
 **Questions**
 
 1. “Should I show pictures?” “What could I draw?” Compare “Yes” with “Give each speaker a hat.”
 2. “Should I change voices?” “How could voices help?” Compare “Yes” with “Use a whisper for secrets.”
 
-Write your own opening privately. Speak only the checked pair. Compare what each reply reveals.
+Write your own opening privately. Speak only the checked pair.
 
 **Listening**
 
@@ -51,7 +53,7 @@ Switch readers. Signal when finished. Check your wait, say-back or role note. Ex
 
 **Follow-ups only**
 
-Underline one detail per reply. Privately write an open question about it on scrap before comparing. Compare with the adult’s example and revise privately. Say only the checked question.
+Underline one detail per reply. Privately write an open question about it on scrap before comparing. Compare with the adult’s example. Revise. Say only the checked question.
 
 **Waiting practice only**
 

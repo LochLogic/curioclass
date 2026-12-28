@@ -115,6 +115,6 @@ from_day,to_day,what,where,minutes,error,note
 21,22,s03-X21h,Warm-up,0,F,One assigned retry. Wait for the entire answer.
 21,22,s03-P21-1,Warm-up,0,,Check in class as students respond. Return practice with the assigned retry in the same folder. Use one cue on the first missed step during that return.
 16,17,s03-P16-3 s03-P16-4,own,0,,Check in class and return with the other practice in the same folder and time.
-19,20,s03-P19-4,Set-up,0,,Check in class and return with the other practice in the same folder and time.
+19,20,s03-P19-4 s03-P19-5,Set-up,0,,Check in class and return with the other practice in the same folder and time.
 21,22,s03-P21-2 s03-P21-3 s03-P21-4 s03-P21-5,Warm-up,0,,Return only the practice used for the assigned repair with the retry. Share its two minutes and cue.
 16,17,s03-P16-5,own,0,,Discuss during the sketch model. Return with the other practice.
