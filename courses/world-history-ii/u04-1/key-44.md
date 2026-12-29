@@ -17,7 +17,7 @@ Keep off student desks. Accept other supported answers. Give the cue before revi
 
 **s04-P44p** Accept either ranking with a causal comparison from the strips. For example, alliances might bring distant partners into a crisis while fleet competition could stay between two rivals. Challenge the assumption that partners must fight.
 
-**s04-P44r** The council can send one truck or the whole fleet. The promise sets no quantity. Accept any two feasible council responses with a reason.
+**s04-P44r** The council can send one truck or the whole fleet. The promise sets no quantity. Wary of helping a trade rival recover, it might send only one. Accept any two feasible council responses, a plausible effect of the rivalry on one and a reason the pledge leaves a choice.
 
 **s04-P44s** Connect reciprocal assurances and arms cuts to the strips. Assurances could ease fears about rivals’ intentions. Arms cuts could slow the fleet race. In the new case, fleet competition could remain strongest because both rivals keep adding ships despite their promises. Accept other supported judgments that explain what the assurances alone left unchanged in this case.
 

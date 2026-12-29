@@ -7,7 +7,7 @@ credit: Curio Class with sources identified in the course source list
 ---
 # Timing and reach
 
-<style>body.student, body.student .foot { font-size: 12pt; } .student td { height: 4em; } .student td:nth-child(2) { width: 41%; }</style>
+<style>body.student, body.student .foot { font-size: 12pt; } .student td { height: 6em; } .student td:nth-child(2) { width: 41%; }</style>
 
 Name _____________________ • Write longer answers in your notebook.
 

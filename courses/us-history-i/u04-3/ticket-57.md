@@ -11,5 +11,5 @@ District map invented for practice, based on National Archives cotton gin histor
 
 | Year | West | Center | East |
 |---|---|---|---|
-| 1810 | Uncultivated | Cotton | Uncultivated |
+| 1810 | No cotton | Cotton | No cotton |
 | 1830 | Cotton | Cotton | Cotton |
