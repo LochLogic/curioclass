@@ -726,3 +726,89 @@ health-grades-3-to-5,u09-1,,case,Lou wants fruit,40 retry M. Use a food fact.,pl
 health-grades-3-to-5,u09-1,,case,Mai at the pencil cup,40 retry N. Recognize permission.,planned,
 health-grades-3-to-5,u09-1,,case,Jo and the lawn mower,40 retry O. Predict the effect of distance.,planned,
 health-grades-3-to-5,u09-1,,case,late game break,40 secure transfer. Keep the planned rest break.,planned,
+health-grades-3-to-5,u10-1,,term,stress,40. Pressure a character may feel when something seems hard.,planned,yes
+health-grades-3-to-5,u10-1,,term,worry,review of health-grades-3-to-5 u03-1 (planned only). 40. A concern about what might go wrong.,planned,yes
+health-grades-3-to-5,u10-1,,term,coping,40. Doing something to handle a hard feeling.,planned,yes
+health-grades-3-to-5,u10-1,,term,helper,review of health-grades-3-to-5 u03-1 (planned only). 40. Someone who can give the kind of help needed.,planned,yes
+health-grades-3-to-5,u10-1,,term,request,40. Words telling an adult one thing to do.,planned,yes
+health-grades-3-to-5,u10-1,,term,reply,41. What the listener says back to the speaker.,planned,yes
+health-grades-3-to-5,u10-1,,term,emergency,review of health-grades-3-to-5 u03-1 (planned only). 42. Serious trouble that needs help right away.,planned,yes
+health-grades-3-to-5,u10-1,,term,location,42. Exactly where something is.,planned,yes
+health-grades-3-to-5,u10-1,,term,stomach,review of health-grades-k-to-2 u01-1. 40. A jumpy feeling can be a clue.,planned,no
+health-grades-3-to-5,u10-1,,term,place,review of health-grades-k-to-2 u08-1. 42. Give a site and the spot within it.,planned,no
+health-grades-3-to-5,u10-1,,term,call taker,review of health-grades-k-to-2 u13-1. 42. Person who answers the emergency call.,planned,no
+health-grades-3-to-5,u10-1,,term,tell,review of health-grades-k-to-2 u13-1. 41. Give the event to a helper in words or signs.,planned,no
+health-grades-3-to-5,u10-1,,term,safe,review of health-grades-k-to-2 u13-1. 42. Out of danger while getting help.,planned,no
+health-grades-3-to-5,u10-1,,term,I-statement,review of health-grades-k-to-2 u14-1. 40. Name the message before adding the grade 3 reason.,planned,no
+health-grades-3-to-5,u10-1,,term,feeling,review of health-grades-k-to-2 u14-1. 40. Name the worry in June's words.,planned,no
+health-grades-3-to-5,u10-1,,term,need,review of health-grades-k-to-2 u14-1. 40. Say what would help June.,planned,no
+health-grades-3-to-5,u10-1,,term,calm,review of health-grades-k-to-2 u14-1. 40. Ready to choose words.,planned,no
+health-grades-3-to-5,u10-1,,term,breathe,review of health-grades-k-to-2 u14-1. 40. One slow breath is an option.,planned,no
+health-grades-3-to-5,u10-1,,term,listen,review of health-grades-k-to-2 u14-1. 41. Take in a message before answering.,planned,no
+health-grades-3-to-5,u10-1,,term,say back,review of health-grades-k-to-2 u14-1. 41. Reflect the speaker's meaning.,planned,no
+health-grades-3-to-5,u10-1,,term,attention,review of health-grades-3-to-5 u01-1 (planned only). 41. Hearing through the end can look different across listeners.,planned,no
+health-grades-3-to-5,u10-1,,term,muscles,review of health-grades-3-to-5 u02-1 (planned only). 40. Tension is one possible clue.,planned,no
+health-grades-3-to-5,u10-1,,term,smoke,review of health-grades-3-to-5 u02-1 (planned only). 42. Smoke from a building can signal fire.,planned,no
+health-grades-3-to-5,u10-1,,term,trusted adult,review of health-grades-3-to-5 u03-1 (planned only). 41. A grown-up who can respond to a report.,planned,no
+health-grades-3-to-5,u10-1,,term,teacher,review of health-grades-3-to-5 u03-1 (planned only). 40. The adult who can help with the announcement.,planned,no
+health-grades-3-to-5,u10-1,,term,counselor,review of health-grades-3-to-5 u03-1 (planned only). 41. Another school adult who could act.,planned,no
+health-grades-3-to-5,u10-1,,term,reason,review of health-grades-3-to-5 u04-1 (planned only). 40. Explain what brought on the feeling.,planned,no
+health-grades-3-to-5,u10-1,,term,pause,review of health-grades-3-to-5 u04-1 (planned only). 40. Make room to choose words.,planned,no
+health-grades-3-to-5,u10-1,,term,stop,review of health-grades-3-to-5 u04-1 (planned only). 40. Begin the shared calm sequence.,planned,no
+health-grades-3-to-5,u10-1,,model,emergency call script,"review of health-grades-k-to-2 u13-1. 42. Give the event, larger place and exact spot, adding the caller's invented name.",planned,
+health-grades-3-to-5,u10-1,,routine,paper phone exchange,review of health-grades-k-to-2 u13-1. 42. Take turns asking for the event and the place. No devices.,planned,
+health-grades-3-to-5,u10-1,,material,paper phone,review of health-grades-k-to-2 u13-1. 42. Fold the paper keypad. No working or disconnected device.,planned,
+health-grades-3-to-5,u10-1,,model,calm-down card,"review of health-grades-k-to-2 u14-1. 40. Adapt the pause for the grade 4 worry case. review of health-grades-3-to-5 u04-1 (planned only). 40. Use the shared stop, breathe, name it, choose sequence.",planned,
+health-grades-3-to-5,u10-1,,model,listening steps,review of health-grades-k-to-2 u14-1. 41. Reflect the message and ask about it. review of health-grades-3-to-5 u04-1 (planned only). 41. Use the unit's three moves and add a pause for confirmation.,planned,
+health-grades-3-to-5,u10-1,,model,help steps,review of health-grades-3-to-5 u03-1 (planned only). 40. Match the adult to what the character needs.,planned,
+health-grades-3-to-5,u10-1,,model,decision-steps card,review of health-grades-3-to-5 u09-1 (planned only). 42. Recall how to decide who can act. No ordered aid during asks.,planned,
+health-grades-3-to-5,u10-1,,model,decision step 2,review of health-grades-3-to-5 u09-1 (planned only). 42. Decide whether a helper is needed.,planned,
+health-grades-3-to-5,u10-1,,routine,helper sort,review of health-grades-3-to-5 u03-1 (planned only). 40. Match a school role to a worry or reading task.,planned,
+health-grades-3-to-5,u10-1,,routine,ask a helper,review of health-grades-3-to-5 u03-1 (planned only). 40 and 41. Address a school adult as the character.,planned,
+health-grades-3-to-5,u10-1,,routine,three-part help call,"review of health-grades-3-to-5 u03-1 (planned only). 41. Address the adult, report the friend's words and convey urgency.",planned,
+health-grades-3-to-5,u10-1,,routine,keep telling,review of health-grades-3-to-5 u03-1 (planned only). 41. Seek another adult when the first cannot act.,planned,
+health-grades-3-to-5,u10-1,,routine,paired message,review of health-grades-3-to-5 u03-1 (planned only). 41. Switch roles with feedback on one step.,planned,
+health-grades-3-to-5,u10-1,,routine,private face check,review of health-grades-3-to-5 u03-1 (planned only). 41 and 42. Rate a step and select a next try without sharing.,planned,
+health-grades-3-to-5,u10-1,,routine,choice sort,review of health-grades-3-to-5 u09-1 (planned only). 42. Compare the kind of help each situation needs.,planned,
+health-grades-3-to-5,u10-1,,case,worry before sharing,review of health-grades-3-to-5 u03-1 (planned only). 40. Revisit the counselor for practice only.,planned,
+health-grades-3-to-5,u10-1,,case,missing mitten,review of health-grades-3-to-5 u03-1 (planned only). 42. Listen for the lost item and identify an ordinary helper.,planned,
+health-grades-3-to-5,u10-1,,case,paper phone emergency,review of health-grades-3-to-5 u03-1 (planned only). 42. Revisit the paper exchange with a different sign.,planned,
+health-grades-3-to-5,u10-1,,model,ask card,"40 to 42. Adult, I-statement, one request and thanks. Withdraw before independent asks.",planned,
+health-grades-3-to-5,u10-1,,routine,urgency sort,42. Contrast ordinary help with immediate emergency help.,planned,
+health-grades-3-to-5,u10-1,,routine,independent ask stations,"42 and 43. One teacher hears five pairs then ten, with two different openings per pair.",planned,
+health-grades-3-to-5,u10-1,,material,stress-sign cards,40. Point to possible clues without diagnosing.,planned,
+health-grades-3-to-5,u10-1,,material,club script strips,41. Alternate the visitor and listener on folded panels.,planned,
+health-grades-3-to-5,u10-1,,material,fictional place sign,42. Locate the north door on the posted sign.,planned,
+health-grades-3-to-5,u10-1,,text,club visitor dialogue,41. Split the club exchange for feedback.,planned,
+health-grades-3-to-5,u10-1,,text,friend report strip,41. A child reports a friend's words to a trusted adult immediately.,planned,
+health-grades-3-to-5,u10-1,,text,Oak Pool call,"42. Separate questions for the place, event and invented name.",planned,
+health-grades-3-to-5,u10-1,,case,Kit misses the project directions,40. Retrieval before showing the cards.,planned,
+health-grades-3-to-5,u10-1,,case,June at the microphone,40. Model the calm sequence before an announcement.,planned,
+health-grades-3-to-5,u10-1,,case,Ren at the spelling game,40. Reserve the stomach clue for the exit.,planned,
+health-grades-3-to-5,u10-1,,case,club entrance,41. Practice entering alone and with help.,planned,
+health-grades-3-to-5,u10-1,,case,hurt report,41. Tell only. No reenactment.,planned,
+health-grades-3-to-5,u10-1,,case,class pet moves rooms,41. Reserve the loss for the listening exit.,planned,
+health-grades-3-to-5,u10-1,,case,Oak Pool north door,42. Paper model and guided questions only.,planned,
+health-grades-3-to-5,u10-1,,case,partner changes groups,42. Unaided station conversation about working alone.,planned,
+health-grades-3-to-5,u10-1,,case,missing project,42. Alternate station conversation about finishing.,planned,
+health-grades-3-to-5,u10-1,,case,Lee at skating practice,42. Reserve the skater and nearby coach for the exit.,planned,
+health-grades-3-to-5,u10-1,,case,Robin without a lunch buddy,43. Item 1 and folded alternate reply.,planned,
+health-grades-3-to-5,u10-1,,case,Kai and changed bus lines,43. Alternate item 1 and folded reply.,planned,
+health-grades-3-to-5,u10-1,,case,play tryout,43. Item 2 on the regular check only.,planned,
+health-grades-3-to-5,u10-1,,case,Sal and the team list,43. Item 3 on worry and a body clue.,planned,
+health-grades-3-to-5,u10-1,,case,Bea at the park,43. Item 4 on unnoticed breathing trouble.,planned,
+health-grades-3-to-5,u10-1,,case,Pat at Birch Park,43. Item 5 on a shed fire with no available adult.,planned,
+health-grades-3-to-5,u10-1,,case,Ari and the mural mistake,43. Item 6 on the reason for a choice.,planned,
+health-grades-3-to-5,u10-1,,case,garden booth visitors,43. After collection only. Change adult availability.,planned,
+health-grades-3-to-5,u10-1,,case,Maya and the class flag,44. Reserve for the request retry.,planned,
+health-grades-3-to-5,u10-1,,case,old reading buddy,44. Reserve for the listening retry.,planned,
+health-grades-3-to-5,u10-1,,case,Omar before a drum solo,44. Reserve for the coping retry.,planned,
+health-grades-3-to-5,u10-1,,case,Jo at the book swap,44. Reserve for the urgent choice retry.,planned,
+health-grades-3-to-5,u10-1,,case,Sol outside Pine Hall,44. Reserve for the location retry.,planned,
+health-grades-3-to-5,u10-1,,case,Nia's new class job,44. Reserve for the reason retry.,planned,
+health-grades-3-to-5,u10-1,,case,rain at the garden show,44. Transfer for a child who met every step.,planned,
+health-grades-3-to-5,u10-1,,case,torn map,40. Draft one action for Kit's teacher.,planned,
+health-grades-3-to-5,u10-1,,case,snapped string,41. Find the concern about missing the puppet turn.,planned,
+health-grades-3-to-5,u10-1,,case,broken zipper,42. Repair advice by identifying the new concern.,planned,
+health-grades-3-to-5,u10-1,,case,library sign,42. Identify a particular entrance without writing a call.,planned,
+health-grades-3-to-5,u10-1,,model,I-statement,review of health-grades-3-to-5 u04-1 (planned only). 40. Supply the grade 3 reason and need from the unit frame.,planned,
