@@ -11,7 +11,7 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 
 Invented. A visiting teacher shows a new lettering technique in two towns. Mark the carrier.
 
-Leonardo da Vinci sketched breathing equipment for a diver. A notebook can preserve a proposal. British Library.
+Leonardo da Vinci sketched a diver’s hood. Two tubes run from the hood to a float at the water’s surface. British Library, Arundel MS 263, leaf 24v.
 
 Michelangelo carved David from marble. He also painted the Sistine Chapel ceiling. Florence’s Accademia and the Metropolitan Museum of Art.
 
