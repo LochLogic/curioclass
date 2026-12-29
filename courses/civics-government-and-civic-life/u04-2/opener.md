@@ -20,4 +20,4 @@ On both calendars, book separate supervised classroom retries after the first re
 - Before day 56, use the day 54 key’s court vacancy (error H) or trial vote (error I).
 - Before day 57, use day 55’s key for the party phone bank (error C, s04-P55-8) and the platform vote (error K, s04-P55-9).
 - Before day 58, use day 56’s key for the youth recording (error D, s04-P56-8).
-- Before day 59, use day 57’s key for the exit survey (error L, s04-P57-9) and the archive promise (error M, s04-P57-10).
+- In class on day 58, each writer takes one retry from day 57’s key, the exit survey (error L, s04-P57-9) or the archive promise (error M, s04-P57-10).
