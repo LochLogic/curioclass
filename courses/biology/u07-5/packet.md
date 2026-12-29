@@ -36,7 +36,7 @@ A. Explain all four factors on causal arrows against the wetness claim. B. Trace
 
 ## 3
 
-Invented for practice. Marsh lizards. Matched trials without migration. A variant linked to inherited high ridges starts at 25%. Reproduction records support the link. After several generations:
+Invented for practice. Marsh lizards. Matched trials have no migration. A gene variant linked to inherited high ridges starts at 25% of gene copies in every trial. Reproduction records support the link. After several generations:
 Wet 65% | Dry 15%
 Separate wet trials with gripping predator 30% | Without 65%
 A. Explain the nonliving contrast using the numbers and reproduction. B. Explain the living contrast the same way. C. State the limit of the association.
