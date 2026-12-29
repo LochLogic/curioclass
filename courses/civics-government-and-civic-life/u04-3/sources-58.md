@@ -28,10 +28,8 @@ Underline the payer. Mark a stated detail and an inference.
 | Appeal ___ | ___ | ___ | ___ |
 | Report ___ | ___ | ___ | ___ |
 
-Restore the condition in a neutral sentence. ______
+Use the grid and your notebook. (a) Compare the three records by maker, date, audience, purpose, payer and action sought. Mark unknowns. (b) Use Ames’s words and the appeal to explain what the coalition leaves out and how that changes what voters can conclude. (c) Trace the report to its source. How might placement affect attention? What trial record could test the promise?
 
-How might placement affect attention? What trial record could test the promise? ______
+Repair only • July 8, year R. A radio desk predicts a tie in the harbor vote. July 7 county notice to voters explaining the rules. “Results take effect only under the harbor registrar’s seal. Radio staff may double-check totals if they wish.”
 
-Trace the reporter’s information to its source. ______
-
-Repair only • July forecast from a reporter predicts victory. State notice requires officials to certify. Who has that power? ______
+Does publication settle the result? Who can make it official? Is the second check compulsory? Give a reason from the notice for each.

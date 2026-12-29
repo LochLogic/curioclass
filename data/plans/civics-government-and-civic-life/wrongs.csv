@@ -519,7 +519,7 @@ s04-P57-5,Only voters can supply evidence.,,,D,Separate providing a count from e
 s04-P57-6,A press report makes the election official.,,,L,"For example, the forum host assigns slots, so speakers cannot claim unlimited time. Accept another placement supported by a rule."
 s04-P58-3,The candidate asks for votes.,,,x,The cleanup circle wants volunteers to count litter.
 s04-P58-4,Ames paid for the appeal.,,,x,The neighborhood coalition paid.
-s04-P58-5,The reporter certifies by forecasting.,,,L,The state notice assigns certification to officials.
+s04-P58-5,The forecast makes the tie official.,,,L,The notice reserves the decisive seal to the harbor registrar. A broadcast lacks that seal.
 s04-P58-6,Payment proves the promise came true.,,,E,It identifies the payer. It cannot establish that weekly service is certain.
 s04-P59-3,Everyone there agreed.,,,x,People attended. Their views remain unknown.
 s04-P59-4,Include the room fee as income.,,,R,Include the $75 and $225 received.
@@ -527,7 +527,7 @@ s04-P59-5,The proposal proves installation.,,,E,The April inspection records the
 s04-P59-6,Printing belongs in the receipt base.,,,R,The two gifts from individuals total $240. The shares sum to 100%.
 s04-P60-3,Every resident requested it.,,,x,It documents the request of the signers.
 s04-P60-4,Always use registered voters.,,,N,Use the citizen population in that row.
-s04-P60-5,The gift proves a bargain.,,,O,The bases are $48 and ten visitors. Shares are 25% and 60%. Strike all three claims.
+s04-P60-5,The gift proves a bargain.,,,O,"Keep the visitor majority. No exchange or voting effect is recorded, and visitors alone cannot represent all residents."
 s04-P60-6,Every voter was represented because everyone asked agreed.,,,x,The sample consists only of morning market volunteers.
 s04-P61-3,No one should debate.,,,x,Careful debate can take time.
 s04-P61-4,Both statements are laws.,,,K,Amendment XVII supplies the rule and the Democratic Party makes the proposal.
@@ -553,3 +553,14 @@ s04-P57-9,The survey certifies the result.,,,L,Find the grant of power and compa
 s04-P57-10,Canceling violates the ballot law.,,,M,Underline the act required by law and compare it with the promise.
 s04-P57-11,None of these matters without a penalty.,,,x,"For each duty, consider how ignoring it could affect a voter’s choice or the information readers use."
 s04-P56-5,Campaign staff belong in the legislative branch.,,,C,Separate advocating for a bill from exercising legislative power.
+s04-P58-7,The ad proves the lights work.,,,E,Look for evidence dated when the lights should work.
+s04-P59-7,Receipts are $53.,,,R,Follow each payment from payer to recipient.
+s04-P59-8,The timing proves they made a deal.,,,O,Identify what the record says about an agreement.
+s04-P59-9,Dues were 28%.,,,F,Divide the dues by all receipts and convert to percent.
+s04-P59-10,The photo won votes.,,,P,Distinguish being noticed from changing a choice. Check what else could affect that choice.
+s04-P60-7,The rate was 21%.,,,F,Label the count and divide by everyone surveyed.
+s04-P60-8,Use 72 because turnout always uses registration.,,,N,Match the word all to the group named in the question.
+s04-P60-9,Islanders cared less.,,,Q,Ask what the rate measures and how you could investigate a barrier.
+s04-P58-5,Radio staff must check twice.,,,M,The notice gives staff a choice about checking totals again.
+s04-P59-4,The gift was 75%.,,,F,Use the $300 received as the base. Convert the quotient to a percent.
+s04-P60-5,Rent adds $8 to receipts.,,,R,The gift enters the account. Rent leaves it. Only incoming payments count toward receipts.
