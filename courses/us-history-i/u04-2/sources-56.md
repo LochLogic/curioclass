@@ -9,10 +9,10 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 After recall. Douglass testified. Tubman guided escapes. National Park Service, summarized.
 
-Match purposes. Invented for practice, based on Douglass’s Narrative and the National Park Service’s Tubman history.
+Match purposes. Invented for practice, based on the National Park Service’s histories of Lucy Stone and Charles Mayo Ellis.
 
-1. A speaker recounts enslavement to undecided neighbors.
-2. A guide returns south to lead a family north in secret.
+1. A society pays a lecturer to visit towns that have no antislavery group.
+2. A lawyer defends, without pay, a man seized as a runaway.
 
 Retry. Garrison printed his protest in a newspaper (To the Public, 1831).
 

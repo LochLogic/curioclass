@@ -149,8 +149,8 @@ from_day,to_day,what,where,minutes,error,note
 105,106,Guided contrast F,Together,5,F,Use the final five minutes before independent work. Compare dry and wet settings.
 106,107,s07-X106,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
 107,108,s07-X107,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
-108,109,s07-X108,Warm-up,5,C,Return privately. Locate both forms before the change. On every path retry C alone with s07-P109-4 in minutes 1 and 2 of the silent retry round during On your own. Check and log separately in minute 5.
-108,109,Guided contrast D,Together,5,D,Trace the parental difference under common care. On every path retry D alone with s07-P109-5 in minutes 3 and 4 of the silent retry round during On your own. Check and log separately in minute 5.
+108,109,s07-X108,Warm-up,5,C,Return privately. Locate both forms before the change. On every path a student marked only C retries s07-P109-4 in minutes 1 and 2 of the silent retry round during On your own. Check and log in minute 3. One retry per student.
+108,109,Guided contrast D,Together,5,D,Trace the parental difference under common care. On every path a student marked D or both retries s07-P109-5 in minutes 1 and 2 of the silent retry round during On your own. Check and log in minute 3. C then gets a one-line correction on the slip.
 109,110,s07-X109,Warm-up,5,G,"Return privately. Compare shares with denominators. Retry s07-P110-10 in Partners. When folded, supervise five minutes on day 109 after E109. Give two minutes for private s07-P110-1, one for the covered comparison, 90 seconds for s07-P110-10 alone and 30 to verify. Return marked slips in closed folders before day 111 without using sitting time."
 110,112,s07-X110,Groups,1,,Check privately in the second five minutes on day 110. Return the filed original with the feedback folder in the first minute on day 112.
 103,104,s07-P103-1,Warm-up,1,,Separate minute after the contrast. Return written feedback. Spot graphs. Revise on day 105 for five minutes.
@@ -187,3 +187,4 @@ from_day,to_day,what,where,minutes,error,note
 101,102,Independent retry C,On your own,2,C,"Minutes 8 to 9 on either path. If still due, use s07-P102-7. Mark in 30 seconds and scan for 90 seconds during translation work."
 102,103,Independent retry G,On your own,2,G,"First two minutes of scale preparation on both paths, even with H. Use s07-P103-6. Mark in 30 seconds and scan for 90 as scale work continues."
 105,106,Independent retry H,Launch,2,H,"If still due after Warm-up, open s07-P105-6 from the day 105 folder. Use the first two minutes on both paths in place of tracing report headings. Mark in 30 seconds and scan for 90. Leave the last five minutes of Together for F."
+103,104,Guided contrast H,Partners,5,H,Second look if still due after Warm-up. Compare the zero in run A with the group average. On the short path use the first five minutes of On your own.

@@ -1,0 +1,13 @@
+---
+piece: blank
+course: social-and-emotional-learning-grades-k-to-2
+unit: 12.3
+version: draft 1, not ready, not yet taught
+credit: ours
+teacher_note: Keep closed until called. Read aloud. A new class voted on songs. From left to right the songs are rain, train and moon. Show the class its song choice from the votes.
+---
+# View X124
+
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 66" width="200" height="132" style="width:100%;height:auto"><g stroke="#193951" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="98" height="64" rx="2"/><g transform="translate(4 7) scale(0.25)"><path d="M21 34Q3 15 33 16Q51 -3 62 15Q91 11 81 34ZM30 41l-5 12M51 41l-5 12M72 41l-5 12"/></g><g transform="translate(37 2) scale(0.25)"><path d="M21 34Q3 15 33 16Q51 -3 62 15Q91 11 81 34ZM30 41l-5 12M51 41l-5 12M72 41l-5 12"/></g><g transform="translate(72 12) scale(0.25)"><path d="M21 34Q3 15 33 16Q51 -3 62 15Q91 11 81 34ZM30 41l-5 12M51 41l-5 12M72 41l-5 12"/></g><g transform="translate(13 38) scale(0.25)"><path d="M21 34Q3 15 33 16Q51 -3 62 15Q91 11 81 34ZM30 41l-5 12M51 41l-5 12M72 41l-5 12"/></g><g transform="translate(45 29) scale(0.25)"><path d="M21 34Q3 15 33 16Q51 -3 62 15Q91 11 81 34ZM30 41l-5 12M51 41l-5 12M72 41l-5 12"/></g><g transform="translate(69 45) scale(0.25)"><path d="M21 34Q3 15 33 16Q51 -3 62 15Q91 11 81 34ZM30 41l-5 12M51 41l-5 12M72 41l-5 12"/></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 66" width="200" height="132" style="width:100%;height:auto"><g stroke="#193951" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="98" height="64" rx="2"/><g transform="translate(30 23) scale(0.25)"><rect x="10" y="10" width="28" height="37" rx="2"/><rect x="38" y="26" width="48" height="21" rx="2"/><circle cx="24" cy="51" r="7" fill="white"/><circle cx="70" cy="51" r="7" fill="white"/><path d="M66 26V12H76V26"/></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 66" width="200" height="132" style="width:100%;height:auto"><g stroke="#193951" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="98" height="64" rx="2"/><g transform="translate(8 17) scale(0.25)"><path d="M57 6A27 27 0 1 0 77 47Q38 48 57 6Z"/></g><g transform="translate(49 3) scale(0.25)"><path d="M57 6A27 27 0 1 0 77 47Q38 48 57 6Z"/></g><g transform="translate(30 43) scale(0.25)"><path d="M57 6A27 27 0 1 0 77 47Q38 48 57 6Z"/></g><g transform="translate(71 30) scale(0.25)"><path d="M57 6A27 27 0 1 0 77 47Q38 48 57 6Z"/></g></g></svg></div>
+
+
