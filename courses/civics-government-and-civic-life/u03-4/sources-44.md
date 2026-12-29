@@ -24,13 +24,23 @@ Stevens, majority. The President’s cancellations of parts of a signed law were
 
 Breyer, dissenting on this issue. Defending the President’s choice to cancel individual provisions after signing, he cited “the long history of Presidential discretion in the budgetary context” under authority Congress granted. Discretion means room to choose.
 
+<div style="break-before: page"></div>
+
 | Writer | Action | Reason | Result sought |
 |---|---|---|---|
-| Stevens | ____________ | ____________ | ____________ |
-| Breyer | ____________ | ____________ | ____________ |
+| Stevens | ____________<br>____________<br>____________ | ____________<br>____________<br>____________ | ____________<br>____________<br>____________ |
+| Breyer | ____________<br>____________<br>____________ | ____________<br>____________<br>____________ | ____________<br>____________<br>____________ |
 
-Controlling judgment ______   Brief versus argument __________________
+Controlling judgment ____________________________________
+
+Brief versus argument ____________________________________
+
+____________________________________________________________
 
 Docket, invented for practice. Monday, petition filed after losing an appeal. Friday, Supreme Court denies review.
 
-Petition → ______ → later stages and reason __________________
+Petition → __________________________
+
+→ Later stages and reason ______________________________________
+
+____________________________________________________________
