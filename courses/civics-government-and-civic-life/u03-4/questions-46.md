@@ -12,7 +12,7 @@ teacher_note: Display only the current paragraph. Release sheet two at 4b only a
 body.student p { break-inside: avoid; }
 </style>
 
-Number sheets alike. Use phrases, initials or arrows. Use extra paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Follow row directions at 6.
+Number sheets alike. Use phrases, initials or arrows. Use extra paper as needed. Follow panel order for numbered blanks. Reuse numbers if needed. Blanks are writing space, not a count.
 
 **1.** Replace the exhibit in phrases. Give the six aims. Give each article’s job. Summarize all ten amendments by group. Why were the first ten amendments added? Give the proposal and adoption dates.
 
