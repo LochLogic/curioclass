@@ -208,8 +208,8 @@ Equation rows,99,99,teacher file,room,Display one unfilled master. Each student 
 Fraction bar,100,100 101,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Print jobs,102,102,teacher file,room,Display the unfinished tape. Students copy it on their own paper.,no
 Answer strip,103,103,private folder,student,One per student. For repair and retry give only the assigned letter.,no
-Area records,105,105,private folder,student,One per student. For repair and retry give only the assigned letter.,no
-Shared sides,107,107,private folder,student,One per student. For repair and retry give only the assigned letter.,no
+Area records,105,105,private folder,student,"One per student. Fill both regions and the sum, then record the collection.",no
+Shared sides,107,107,private folder,student,One per student. Uncover one drawing at a time. Hide both before independent factoring.,no
 Dot collections,108,108,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Rate table,112,112,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Cart grids,113,113,private folder,student,One per student. For repair and retry give only the assigned letter.,no

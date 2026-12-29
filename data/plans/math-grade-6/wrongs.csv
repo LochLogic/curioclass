@@ -1128,7 +1128,7 @@ s06-P105-2,"8, p and 180.",,,G,Splits the first term.
 s06-P105-3,1820,,,H,Joins symbols.
 s06-P105-4,102,8*12+6,102,I,Uses a width for the second area.
 s06-P105-5,14,,,K,Drops the variable unit.
-s06-P105-6,18p + 8,,,I,Leaves the second width unchanged.
+s06-P105-6,18p + 7,,,I,Leaves the second width unchanged.
 s06-P105-7,25b,,,K,Combines unlike terms.
 s06-P105-8,Every area counts copies of t.,,,K,Treats a fixed area as a variable one.
 s06-P105-9,They agree everywhere.,,,L,Uses just the match.
@@ -1137,10 +1137,10 @@ s06-P106-2,53.17,F(409*13;100),5317/100,x,Keeps only two decimal places.
 s06-P106-3,174,17*10+4,174,I,Omits the second product.
 s06-P106-4,12h + 13,,,I,Multiplies just the first width.
 s06-P106-5,22s,,,K,Counts the constant as copies of s.
-s06-P106-6,6,,,I,Keeps the width.
+s06-P106-6,7,,,I,Keeps the width.
 s06-P106-7,31b,,,K,Combines unlike terms.
-s06-P106-8,26c + 16,,,I,Leaves the second term alone.
-s06-P106-9,28c + 3,,,I,Drops the second multiplication.
+s06-P106-8,39c + 5,,,I,Leaves the second term alone.
+s06-P106-9,85c + 8,,,I,Drops the second multiplication.
 s06-P106-10,"They agree at one, so they always agree.",,,L,Uses one matching input as proof.
 s06-P107-1,7.75,31/4,31/4,x,Finds a quarter of the part.
 s06-P107-2,0.66,F(3168;4800),33/50,x,Scales only the divisor.
@@ -1162,3 +1162,9 @@ s06-P101-12,"Terms 8, d and 15.",,,G,Splits the product into two terms.
 s06-P101-13,23/r,,,S,Reverses the quotient.
 s06-P101-14,"Nine times c, plus fourteen.",,,G,Leaves the constant outside the product.
 s06-P101-15,"Seven copies of b, then add twelve.",,,G,Counts only b seven times.
+s06-P105-10,4j + 180,,,I,Multiplies only the first term.
+s06-P107-9,17n,,,K,Counts seven fixed units as copies of n.
+s06-P104-13,31 + t,,,K,Drops the common height from each area.
+s06-P104-14,A match elsewhere would prove equivalence.,,,L,Treats one match as proof.
+s06-P105-11,50 + 9,,,I,Uses the second width as an area.
+s06-P105-12,28d,,,K,Adds fixed units to the coefficient.
