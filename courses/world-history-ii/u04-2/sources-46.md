@@ -25,9 +25,9 @@ Equator | ├────┤ | ├────┤ | ├────┤ | ├─�
 
 **Service • Rankin and Weise, chapter 11, and Imperial War Museums.** Indian soldiers joined imperial armies. African troops served competing empires. The Gold Coast Regiment fought in Togoland. Chinese laborers served in France.
 
-**Picquigny, France, 1918 • Australian War Memorial.** A photograph shows Chinese workers loading trunks onto a truck. Retreating German troops had felled trees across the road to slow the Allied advance.
+**Picquigny, France, 1918 • Australian War Memorial.** Chinese workers loaded tree trunks onto a truck on a road near Picquigny. Retreating German troops had felled the trees to slow the Allied advance.
 
-**Decisions • Office of the Historian, Holocaust Encyclopedia, National Archives and US Army.** Germany’s Zimmermann Telegram proposed a Mexican alliance. Submarines threatened shipping. After US entry in April 1917, too few volunteered. Congress authorized compulsory service by draft in May. US troops and equipment reached Europe. Americans attacked Cantigny, France, in May 1918. Russia’s monarchy fell in 1917. Russia made peace separately in March 1918.
+**Decisions • Office of the Historian, Holocaust Encyclopedia, National Archives and US Army.** Germany’s Zimmermann Telegram proposed a Mexican alliance. Submarines threatened shipping. After US entry in April 1917, too few volunteered. Congress authorized the draft in May. Eligible men had to register. Only some were called up for compulsory service. US troops and equipment reached Europe. Americans attacked Cantigny, France, in May 1918. Russia’s monarchy fell in 1917. Russia made peace separately in March 1918.
 
 Lane | 1917 | 1918
 ---|---|---

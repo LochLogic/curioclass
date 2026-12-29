@@ -13,9 +13,9 @@ Name _____________________ • Write longer answers in your notebook.
 
 [[s04-P45w]]
 
-**Somme, France, 1916 • National Army Museum.** Artillery failed to destroy some concrete shelters. Machine guns could sweep ground between trenches. British forces suffered about 57,000 casualties on July 1. Fighting continued into November.
+**Somme, France, 1916 • National Army Museum.** Artillery failed to destroy some concrete shelters. Machine guns could sweep ground between trenches. British forces suffered about 57,000 casualties on July 1. Trenches grew muddy. Fighting continued into November.
 
-**Gallipoli, 1915 • Australian War Memorial.** At Anzac Cove troops landed below steep slopes. Compare that climb with the muddy trench front in France.
+**Gallipoli, 1915 • Australian War Memorial.** At Anzac Cove troops landed below steep slopes.
 
 **Profile • side view, invented for study.**
 
