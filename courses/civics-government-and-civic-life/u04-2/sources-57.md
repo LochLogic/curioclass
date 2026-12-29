@@ -12,7 +12,17 @@ Name ____________________
 
 Invented for practice. Public records for residents in July of year J.
 
-State legislature, July 1, assigning power. The town inspector can issue a stall permit.
+State legislature, July 1, assigning power. A clerk receives applications. Only the town inspector may issue a permit to open a stall.
+
+[[s04-P57-3]]
+
+____________________________________________________
+
+Museum board, July 1, advisory meeting rules. Visitors advise. The board chooses exhibits. Presenters must sign handouts. The art guild promises to translate its handouts.
+
+[[s04-P57-4]]
+
+____________________________________________________
 
 Council, July 2, hearing instructions. The council decides permit fees. Speakers must stop at the time limit. A residents’ association promises accurate evidence.
 
@@ -20,16 +30,25 @@ State legislature, July 3, election law. Eligible voters may vote once. State el
 
 Community host, July 5, forum schedule. The host assigns speaking slots. Speakers must stay in their slots. The forum offers advice.
 
-Circle the permit official and mark the binding hearing step.
+Chart the election, council hearing and forum. Beside citizen write vote or testimony. Consider party outreach, group research and press coverage. For each, write one limit and one duty. Label the duty’s source law, rule or expectation.
 
-Place each action in context. Use vote or testimony, party outreach, group research and press coverage. Give each a limit. Label the source of each duty as law, meeting rule or civic expectation.
+| Setting and actor | Limit | Duty | Source |
+|---|---|---|---|
+| Election citizen ______ | ____________________ | ____________________ | |
+| Election party | ____________________ | ____________________ | |
+| Election group | ____________________ | ____________________ | |
+| Election press | ____________________ | ____________________ | |
+| Hearing citizen ______ | ____________________ | ____________________ | |
+| Hearing party | ____________________ | ____________________ | |
+| Hearing group | ____________________ | ____________________ | |
+| Hearing press | ____________________ | ____________________ | |
+| Forum citizen ______ | ____________________ | ____________________ | |
+| Forum party | ____________________ | ____________________ | |
+| Forum group | ____________________ | ____________________ | |
+| Forum press | ____________________ | ____________________ | |
 
-| Setting | Citizen | Party | Group | Press |
-|---|---|---|---|---|
-| Election | ___ | ___ | ___ | ___ |
-| Hearing | ___ | ___ | ___ | ___ |
-| Forum | ___ | ___ | ___ | ___ |
+[[s04-P57-11]] Write four short reasons in your notebook.
 
-Why respect voter choice, name sponsors, check figures and correct errors even without penalties? ______
+Challenge one label with words from a rule.
 
-Challenge one label with words from a rule. ______
+____________________________________________________

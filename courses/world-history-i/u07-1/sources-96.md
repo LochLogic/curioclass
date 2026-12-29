@@ -25,4 +25,8 @@ A maritime history covering 1660 to 1800 describes ships built at Surat for Euro
 
 The Sikh Coalition describes Guru Nanak as the founder of the Sikh tradition. Sikhs value service to others. A history of his journeys in Sahapedia dates his travels to spread his teachings to around 1500. His birth in 1469 is a different event.
 
-Maker ______ Material ______ Market evidence ______ Unresolved ______
+Maker ______________________ Material ______________________
+
+Market evidence ______________________________________________
+
+Unresolved ____________________________________________________
