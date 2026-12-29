@@ -96,3 +96,29 @@ Kindergarten supplies the plant, small taps, turn exchange and pulse. Day 74 rep
 | 184 | 0 | 2 | 0 |
 | 239 | 3 | 1 | 0 |
 | **All** | **4** | **5** | **0** |
+
+## Fixes applied (2026-12-25)
+
+The runner protects written days, their plans and pieces, and limits new work to days 151 to 240. Each day in that range already has a page. All four FIRM findings stand. No course file changed.
+
+- Day 239, FIRM timing, left. On both 238 and 239, line 76 requires four waves but line 82 advances after two. At most eight of fifteen could finish in two waves. Complete all four before panel 2 as section 22.1 line 350 requires.
+- Day 143, FIRM exit goal, left outside the run. Line 51 and s13-X143 accept two heights anywhere. The days.csv goal says "changing speed and level when the music changes" and unit 13 line 68 requires both "through the changes." A dip within the first phrase fails that goal even with both speed shifts.
+- Day 239, FIRM rule 4, left. Both s22-E238-6 and s22-E239-6 repeat the tired-swimmer problem from s22-X232-3. A different demonstration order leaves the reason question unchanged. Renew the situation for both cohorts together.
+- Day 239, FIRM timing, left. Both check pages at line 52 and section 22.1 line 351 budget 13 of 30 minutes. The PE approach at line 102 requires 15. Line 58 provides four waits but gives no brisk interval. Reserve 30 seconds in each wait and protect 13 route minutes for the other cohort.
+- Day 184, SOFT timing, left. Line 101 requires a second supervised practice before 185 for both short periods. Flag that booking in preparation.
+- Day 239, SOFT records, left. Both days 238 and 239 line 21 point to key-quick.md, whose line 21 skips both checks. Stage the numbered individual records for live marks.
+- Day 74, SOFT rule 4, left outside the run. Lines 54-58 and section 7.1 line 142 give later hosts extra rehearsals. Observe each focal host on the first arrival.
+- Day 184, SOFT handoff, left. Home line 91 lacks the two replies given at line 79. Supply each only after its invitation.
+- Day 36, SOFT words, left outside the run. Line 54 omits a plant ahead of the ball from the partner feedback choices.
+
+### For the lead: sweep
+
+Check data for day 143 scoring and section 13.1 line 51 for the example. Check section 22.1 lines 34 and 74-76 for the reused reason and lines 347-351 for activity time. Reconcile the six short groups in days.csv for 238 and 239 with unit 22 line 95, three groups per day at 5:40 each. Check section 7.1 for first arrivals and the coverage of source rows 17D and 17E for 184. No ledger change or new item read was triggered.
+
+### Key lines
+
+Scanned 238 Markdown pieces across the course, excluding 240 day files and key-* files. No matches for `Key:`, `Answer:` or `Right answer` ignoring case. Zero moved and zero left.
+
+### Course gate counts
+
+Before and after, the verbose course gate reported 0 failing lines and exited 0. No new lines appeared. Both runs recognized an unchanged course and stored its baseline. Of 20 checks, index-reports and plan-links exited nonzero both times. Neither log named this course. Known course debt was 0 fixed and 0 left across all rules.
