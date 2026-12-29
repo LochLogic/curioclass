@@ -1,0 +1,13 @@
+day,idea,kind,note
+1,Longer arms can enclose the same turn.,moves,Move one traced corner onto the other without changing the opening.
+2,Reversing the starting length changes the multiplier.,hidden,Follow one matched pair out and back.
+3,The gap between two points scales even before anyone joins them.,hidden,Mark the midpoints before drawing the gap.
+4,A reduction becomes an enlargement on the return trip.,moves,Track the known quantity before choosing the factor.
+5,One old tile corresponds to a whole block of new unit squares.,hidden,Outline one enlarged tile and count rows and cells per row.
+6,A small square on paper can represent many square meters.,hidden,Follow one row of meters along each edge of the square.
+7,The distance keeps growing when the route turns.,moves,Straighten the three legs end to end on scrap.
+8,More meters per centimeter make the drawing smaller.,hidden,Keep the actual long edge fixed and change the size of each group.
+9,The drawn area changes while the floor stays the same.,hidden,Track the missing corner through both drawings.
+10,A ratio with no printed units still compares counts of the same unit.,hidden,Restore a common unit to both entries before comparing.
+11,The same actual lengths must be recoverable from both drawings.,hidden,Look for the link between measurements only after collection.
+12,One correct side can hide an inconsistent drawing.,hidden,Check both sides against the same scale.
