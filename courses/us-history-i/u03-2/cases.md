@@ -42,8 +42,8 @@ body.student {font-size:12pt; line-height:1.22}
 
 <div class="panel">
 <p><b>R4  Name __________________</b></p>
-<p>Invented case. A district map uses one hatch for a school zone. Two neighborhood papers announce classes in different languages. Caption. The district uses only one language. Replace the caption with one sentence explaining what the hatch shows and what the notices establish.</p>
-<p>Mark unsupported words. Underline contrary evidence. Explain the flaw in your notes. Draft and test each fact. Check your reason. If early, compare versions and defend the stronger one.</p>
+<p>Invented case. A district map uses one hatch for a school zone. Two neighborhood papers announce classes in different languages. Caption. The district uses only one language. Replace the caption with one sentence explaining your correction.</p>
+<p>Mark the unsupported words. Underline the contrary detail. Draft below. Test your draft against each fact. Explain the flaw in your notes. Check that your final sentence gives a reason. If early, try a different wording and defend the stronger one.</p>
 <p>Notes and draft ____________________________________________<br>__________________________________________________________<br>__________________________________________________________<br>Final _____________________________________________________<br>__________________________________________________________<br>__________________________________________________________</p>
 </div>
 

@@ -68,6 +68,4 @@ The diary shows expectation because the event is still ahead. For each group acc
 3. Frederick Douglass used his experience in speeches to persuade people to oppose slavery. Accept a different accurate person and method.
 4. No. Ending enslavement did not itself secure equal rights such as voting rights.
 
-Use the field and mill reminder on day 51. On day 52 give the field group five warm-up and five independent minutes. Use ten independent minutes for supply only with readers who skipped the field retry. Those needing both take the ten-minute supply repair after day 53, pending an instructional slot.
-
-Reask methods and rights for one minute each on day 55. Repair methods on day 56 and rights on day 57. Model for five minutes and practice for three. Allow two for a changed retry. On day 56 use Garrison only without a circled day 55 error. Readers with one start writer links instead and recheck methods in the one-minute exit petition. Teach the class if more than a third missed, otherwise the flagged group.
+Use the field and mill reminder on day 51. On day 52 use five minutes in the warm-up and five during independent work for the field gap. Follow with ten independent minutes for the supply gap. Reask the last two items on day 55 for one minute each. Repair methods on day 56 and rights on day 57. Each repair takes five minutes to model, three to practice and two for a changed retry. Teach the class if more than a third missed, otherwise the flagged group.
