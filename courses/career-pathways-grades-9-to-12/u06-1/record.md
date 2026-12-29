@@ -14,7 +14,7 @@ Assigned repair and gallery IDs __________   Panel card number ______
 
 Name or class number __________________   Date __________
 
-Roster ______   Panel date ______   One judgment per cell, met or not yet. Mark 1 and 9 to 11 during one defense. Read the rest privately. Hold 12 until the fifth note is revised. Mark a carried mistake once. Judge subsequent reasoning on the student's own results. Accept equivalent evidence and justified ties. Score evidence independently of route, personal views or mode of presentation.
+Roster ______   Panel date ______   Data form and date ______   Hold 15 to 17 open until answered.   One judgment per cell, met or not yet. Mark 1 and 9 to 11 during one defense. Read the rest privately. Hold 12 until the fifth note is revised. Mark a carried mistake once. Judge subsequent reasoning on the student's own results. Accept equivalent evidence and justified ties. Score evidence independently of route, personal views or mode of presentation.
 
 Cell | Evidence | Judgment | Error
 ---|---|---|---

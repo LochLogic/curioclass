@@ -5,7 +5,7 @@ unit: 6.1
 stretch: 6
 version: draft 1, not ready, not yet taught
 credit: ours
-rows: 16
+rows: 17
 ---
 
 # Checks after trying
@@ -34,10 +34,12 @@ Team. Hear each reason before comparing arrangements.
 
 Fit. The hours conflict with the goal.
 
-Guide. Oak has three return bins. Birch has four supply bins. Pine has two return bins. Z7 gives fourteen tags and Z3 gives six.
+Guide. Oak has three return bins. Birch has four supply bins. Pine has two return bins. Reroute returns there. Z7 gives fourteen tags and Z3 gives six.
 
 Register. River and Meadow use credential review. Hill and Harbor use task demonstration.
 
 Partner map. Change Oak to Pine using the theater register.
+
+Sorting. Compare discarded sheets for equal batches with each label width.
 
 Depot. Signed count, West, Ledger contradicts the count. The later digest copies Ledger, adding no independent evidence.

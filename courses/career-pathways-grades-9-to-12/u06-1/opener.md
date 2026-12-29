@@ -15,7 +15,9 @@ Keep each job. Give every member an individual decision within the common projec
 
 Collect the field work, job card and private plan each session. Write a strength and next move on work and plan. Return for a five-minute fix next meeting. Comment separately on each rating, attachment and reflection. Keep both versions. Allow two minutes per student per batch plus 20 seconds per ticket. Read next-meeting cues first.
 
-Give each presenter two minutes and two 45-second questions, then 30 seconds to switch. Offer cards, a private turn, a reader or a scribe. Use large print or raised grid lines as needed. Keep closed records private. Release the data key only after all answers close. Return feedback on day 94. At home an adult takes both roles. Use the extra teammate card and judge only observed collaboration.
+Give each presenter two minutes and two 45-second questions, then 30 seconds to switch. Offer cards, a private turn, a reader or a scribe. Use large print or raised grid lines as needed. Keep closed records private. Release each data key only after all writers present for that form close their answers. Return feedback on day 94. At home an adult takes both roles. Use the extra teammate card and judge only observed collaboration.
+
+Absence from the first actual panel leaves cells 15 to 17 open. Reserve makeup.md and makeup-key.md for these students only (s06-Q15m, s06-Q16m, s06-Q17m). Allow two extra preparation minutes per returner for a sealed form, private note and separately sealed key at the station. Replace indexing at the next attended hearing with the first hearing’s extended schedule, including separate note time. After all present answers close, release that form’s key privately in minute 23. Collect both. Record one judgment per original cell. Move the 20-second tally and one-minute note cue to that evening. Revise a late draft for five desk minutes next hearing. For any work still missing, book private completion before response with the same time and key rules.
 
 ## Folded schedules
 
@@ -24,7 +26,7 @@ Use the regular rows unless folded. Build reusable desk files, rubric inserts, r
 | Receiving meeting | Prepare, collect and return |
 |---|---|
 | Nine meetings, both sizes | Complete batch three before meeting 3 in addition to batches one and two. Allow four extra minutes for 15 sets or six for 20. Fold owners separately. In meeting 2 allow five extra minutes for stock, marked boundaries and observer materials. |
-| 81 with formats (nine meetings or ten losses above 30) | Add employer strip, model and rubric. Return examples with cues on 82 and for revision on 90. Return brief, plan, duty, norm, milestones and E81 on 82. |
+| 81 with formats (nine meetings or ten losses above 30) | Add employer strip, model and rubric. On nine meetings only display the route sheet and retain sketches for 82. Return examples with cues on 82 and for revision on 90. Return brief, plan, duty, norm, milestones and E81 on 82. |
 | Nine, 82 | Issue decision sheet, trial log, separate tally leaves, stock, weekly and team records, brief and plan. Above 30 add map, evidence and habits. Collect all with E82. Return choice, trial, plan, team copies and E82 on 84. Hold marked attachments and any habits and evidence for 90. |
 | Nine, 84 | Issue tabs, code folds, log, learning sheets, guide, checks, working records, status and E84. Through 30 add effects map. Return cue and E84 on 88. Above 30 add marked evidence, project and resume, public cover, rubric, panel card and E88. Collect all and hold both tickets for 90. Return log, originals, annotations and reflections for 90. |
 | Nine, 88 through 30 | Issue returned decision and working log, trial, routes, evidence and habits, model, four examples sheet, resume, public choices, rubric and rehearsal card. Collect all with E88 for 90. |

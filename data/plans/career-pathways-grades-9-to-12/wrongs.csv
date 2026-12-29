@@ -1600,3 +1600,12 @@ sC-P96-7,Keep the old line unchanged.,,,J,Change the action the shift affects.
 sC-P96-8,I’ll do better.,,,,Point from the feedback to a concrete action.
 sC-P96-9,A change.,,,,Offer a fictional worker or pass.
 sC-X1,Check things.,,,,Identify one fact to verify and the feedback behind it.
+s06-GuideOak,Three supply bins at Oak.,,,E,Check the letter against the rule after the first attempt.
+s06-GuideFresh,Four return bins at Birch and two supply bins at Pine. Return it to Birch.,,,E,Match each letter to its bin type before routing the exhibit.
+s06-GuideTags,Seven tags.,,,E,Count the tags in seven pairs after studying the rule.
+s06-GuideTagsFresh,Three tags.,,,E,Distinguish three pairs from three individual tags.
+s06-Scraps,Count labels printed.,,,E,Labels printed alone do not measure waste. Compare discards for the same output.
+s06-Show85,The paper supplier.,,,E,The delivery falls outside receiving desk hours.
+s06-Q15m,27%,,,A,Divide the completed count by all scheduled trips before converting.
+s06-Q16m,2026,,,B,Use the observation year of the follow-up.
+s06-Q17m,29 weeks,,,N,Find the interval between the district medians.

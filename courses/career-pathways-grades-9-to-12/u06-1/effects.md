@@ -25,3 +25,11 @@ Keep or change and why | ______ | ______ | ______
 
 
 Continue on a numbered sheet if needed.
+
+## Fold back after one minute on shortened schedules
+
+Invented for practice by Curio Class, 2026. Trace both arrows, then hide this example.
+
+Social. Yard lights at night → workers can see paths better.
+
+Environmental. Yard lights at night → more light reaches a nearby pond.

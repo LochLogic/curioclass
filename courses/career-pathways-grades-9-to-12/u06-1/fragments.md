@@ -19,7 +19,7 @@ Same starting stack and slide. First reading, 3. Second reading, 5 cards. Missin
 
 ## Sorting table
 
-Wider labels lead to more scraps. What could we count? ______
+[[s06-Scraps]] Answer on numbered paper.
 
 ## Type size
 

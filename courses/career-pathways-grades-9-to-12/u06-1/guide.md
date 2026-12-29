@@ -13,26 +13,26 @@ Invented for practice by Curio Class, 2026.
 
 ## Project handoff
 
-Save both readings on numbered paper.
+Open one panel at a time. Save both readings alone on numbered paper before checking.
 
-Map entry, Oak R3. What does the code tell you?
+[[s06-GuideOak]]
 
 ## Open after trying
 
 R gives the number of return bins. S gives the number of supply bins.
 
-## Fresh reading
+## Fresh reading after closing the rule
 
-Oak closes. Read Birch S4 and Pine R2 alone, then check. Reroute your field exhibit for return. On your dated brief name the exhibit, new desk and bin count.
+[[s06-GuideFresh]] Check both attempts. On your dated brief name the exhibit, new desk and bin count.
 
 ## Alternate guide
 
-Know those codes? Try tag order Z7 instead.
+[[s06-GuideTags]]
 
 ## Open after trying
 
 Z gives pairs of tags.
 
-## Revised order
+## Revised order after closing the rule
 
-Read Z3 in individual tags. Check both readings. Update your dated brief’s supplies with the exhibit name and new tag count.
+[[s06-GuideTagsFresh]] Check both readings. Update your dated brief’s supplies with the exhibit name and new tag count.
