@@ -40,3 +40,11 @@ Curio Class invented this honey jar for practice. The label shows a hive.
 Which jar is nicest? What does the label show?
 
 My wonder __________________________________
+
+## Model drawbridge
+
+Curio Class invented these entries for practice.
+
+| Words | Catalog | Encyclopedia |
+|---|---|---|
+| model drawbridge | Moving Bridges, shelf B | A chain lifts one end of this model’s deck. The other end turns on a hinge. |

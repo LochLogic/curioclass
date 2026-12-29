@@ -87,3 +87,4 @@ s01-P3-13,Which top is nicest?,,,A,Give a neutral question and match it to a det
 s01-P6-7,R R R. Which looks best?,,,A,"Record, opinion, new data. Replace taste with a distinct question about the record."
 s01-P6-8,Kite prices to find a store.,,,D,Target the repair and explain why the change helps.
 s01-P6-9,Try patch diagrams.,,,I,Link a specific new action to the missing patch steps.
+s01-P3-14,What lifts the deck? Both sources just give shelf B.,,,x,Separate the book location from the detail that answers the chosen question.
