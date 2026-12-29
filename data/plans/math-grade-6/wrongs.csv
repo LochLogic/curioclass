@@ -1150,3 +1150,8 @@ s06-P107-5,5(2a + 15b),,,J,Leaves the second area undivided.
 s06-P107-6,8(2v + 40),,,J,Keeps the second term unchanged.
 s06-P107-7,18p + 2q,,,I,Omits the second multiplication.
 s06-P107-8,Only the first width changes.,,,J,Leaves the second area with the wrong product.
+s06-P98-10,All three work.,,,A,Accepts every candidate.
+s06-P98-11,"Yes, 23 works.",,,B,Includes equality.
+s06-P98-12,Only 3 gives an output.,,,C,Fixes one input.
+s06-P99-10,10 and 13 work.,,,B,Includes equality.
+s06-P99-11,Only 2 gives an output.,,,C,Fixes one input.
