@@ -21,4 +21,6 @@ Name _____________________ • Write longer answers in your notebook.
 
 [[s04-P45a]]
 
+Rehearse before writing. “This supports ___ but cannot establish ___.”
+
 [[s04-P45b]]

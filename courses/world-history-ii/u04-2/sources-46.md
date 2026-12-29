@@ -7,6 +7,8 @@ credit: Curio Class with sources identified in the course source list
 ---
 # World service grid
 
+<style>body.student {font-size:12pt;line-height:1.12} body.student p {margin:.23em 0} body.student td,body.student th {height:auto;padding:.12em .25em} body.student table {margin:.22em 0}</style>
+
 Name _____________________ • Write longer answers in your notebook.
 
 **Location guide • degree grid, north up.** Use approximate regions, never exact ports. Each column spans 30 degrees. Each equatorial bar spans one column. Compare distances only there.
@@ -21,16 +23,22 @@ Equator | ├────┤ | ├────┤ | ├────┤ | ├─�
 
 [[s04-P46w]]
 
-**Service • Imperial War Museums, Australian War Memorial.** India supplied soldiers to imperial armies. African troops served competing empires. The Gold Coast Regiment fought in Togoland. Chinese laborers served in France. In 1918 a photograph at Picquigny shows men loading timber. A service roll lists duties. A voting law sets eligibility.
+**Service • Rankin and Weise, chapter 11, and Imperial War Museums.** Indian soldiers joined imperial armies. African troops served competing empires. The Gold Coast Regiment fought in Togoland. Chinese laborers served in France.
 
-**Decisions • American diplomatic history and Holocaust Encyclopedia.** Germany proposed an alliance with Mexico in the Zimmermann Telegram. Submarines threatened shipping. The United States entered in April 1917. Troops and equipment arrived in Europe. Russia concluded a separate peace in March 1918.
+**Picquigny, France, 1918 • Australian War Memorial.** A photograph shows Chinese workers loading trunks onto a truck. Retreating German troops had felled trees across the road to slow the Allied advance.
+
+**Decisions • Office of the Historian, Holocaust Encyclopedia and US Army.** Germany proposed an alliance with Mexico in the Zimmermann Telegram. Submarines threatened shipping. The United States entered in April 1917. American troops and equipment reached Europe. In May 1918 American soldiers attacked at Cantigny in France. Russia’s imperial government fell in 1917. Russia made a separate peace in March 1918.
 
 Lane | 1917 | 1918
 ---|---|---
 United States | ___ | ___
 Russia | ___ | ___
 
+**Invented records** • Service roll, Lee drove trucks. Voting law, residents aged 21 or older may vote. Voting register, Lee cast a ballot.
 
+Rehearse before writing. “This supports ___ but cannot establish ___.”
+
+**Extra grid work** • [[s04-P46g]]
 
 [[s04-P46a]]
 
