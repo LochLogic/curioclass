@@ -70,7 +70,7 @@ tools/<tool-id>/
 ## How the site uses it
 
 - Tool page: `/tools/<id>/`, with the tool embedded live, Play full screen, Download, Embed code, teacher notes, standards, sources.
-- Play and download: `/tools/<id>/<id>.html`, the same file.
+- Play and download: `/tools/<id>/<id>.html`, the same file plus what `scripts/tool_share.py` adds at build time (search and share tags, a link back).
 - Unbuilt concepts get `/tools/<id>/` as an "On the bench" page (noindex, left out of the sitemap).
 
 ## Polish
