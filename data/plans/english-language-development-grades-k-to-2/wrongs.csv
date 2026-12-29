@@ -1284,7 +1284,7 @@ s16-I2,This is about clay. People dig clay to make bricks. The hill has a hole.,
 s16-I3b,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See guide.md for all entry points. Count a single omission once."
 s16-I3c,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See guide.md for all entry points. Count a single omission once."
 s16-R378A,The sack gives us strands.,,,A,Identify the middle step.
-s16-R378B,It closed.,,,B,Explain the closure.
+s16-R378B,It closed.,,,B,Link fastening with cord to closure.
 s16-R378E,A zipper.,,,E,Show the heard fastener.
 s16-R378C,First the sack closes.,,,C,Name the common topic.
 s16-R378D,It shuts the sack.,,,D,Add a different fact.
@@ -1318,7 +1318,7 @@ s16-P367-2,Only point to the card.,,,x,Return to the pictured link. Name the top
 s16-P368-1,The saw.,,,x,Return to the pictured link. A wheel.
 s16-P368-2,The river carries the logs.,,,x,Return to the pictured link. A worker saws the logs.
 s16-P369-1,Sawing.,,,x,Return to the pictured link. Turning.
-s16-P369-2,They are at the dock.,,,x,Return to the pictured link. A worker loads a boat that carries them along the river to the dock.
+s16-P369-2,They are at the dock.,,,x,Destination alone misses loading the boat and traveling by river.
 s16-P370-1,A tree.,,,x,Return to the pictured link. A basket.
 s16-P370-2,It is a building.,,,x,Return to the pictured link. Loose fruit is now sealed together.
 s16-P371-1,There.,,,x,Return to the pictured link. Marlow’s dock.
@@ -1327,9 +1327,33 @@ s16-P371-3,Only there.,,,x,Return to the pictured link. To Marlow’s dock.
 s16-P372-1,The boat setting out.,,,x,Return to the pictured link. The baskets reaching the dock.
 s16-P372-2,At the city dock.,,,x,Return to the pictured link. At the cut in the hill.
 s16-P373-1,The mill filled up.,,,x,Return to the pictured link. The basket filled up.
-s16-P373-2,It cuts the logs itself.,,,x,Return to the pictured link. It powers the saw.
+s16-P373-2,It cuts the logs itself.,,,x,The wheel powers the saw.
 s16-P374-1,Leaving the dock.,,,x,Return to the pictured link. Loading the boat.
 s16-P374-2,The mill has logs.,,,x,Return to the pictured link. The baskets fill.
-s16-P375-1,The worker packs fruit.,,,x,Return to the pictured link. The basket fills.
+s16-P375-1,The worker opens the chute.,,,x,The grain falls into the bin.
 s16-P375-2,It has more words.,,,x,Return to the pictured link. The second version explains where the logs come from and how they become boards.
 s16-P378-1,Logs.,,,x,Return to the pictured link. Moving river water.
+s16-X360b,She climbs the hill.,,,G,Use because to explain the clear view of the train or the blocked view below.
+s16-X361b,River.,,,F,Name the enclosed water under the star.
+s16-X362b,People used the trail to reach a cabin.,,,H,Restore order and present use. Accept a fronted purpose.
+s16-X363b,People used the lake to catch fish.,,,H,"Give the present use, lake and purpose."
+s16-X364b,First there is a path. Next people reach the cabin.,,,B,Order the obstacle and removal and connect them to reaching the cabin.
+s16-X367b,They lie on the ground. One trims a hat.,,,C,Dictate a topic before two distinct facts. Then explain the link.
+s16-X367b,It's about feathers. They lie on the ground.,,,D,Dictate a topic before two distinct facts. Then explain the link.
+s16-X368b,Fish lie on ice. The seller weighs them.,,,C,"Topic before any two of ice, weighing or selling tinned fish."
+s16-X368b,It's about fish. The seller weighs them.,,,D,"Topic before any two of ice, weighing or selling tinned fish."
+s16-X370b,It makes hats.,,,J,Link paper to hats.
+s16-X372b,It is shady.,,,B,Use because to link the new cover to shade.
+s16-P362-3,To haul wood.,,,x,"Trace the picture again. To catch fish, starting at to."
+s16-P364-3,Lamps make the path dark.,,,x,"Trace the picture again. Dark path, lamps, then a visible path."
+s16-P365-3,The mat.,,,x,Trace the picture again. Straw.
+s16-P366-6,The pump makes wind.,,,x,Trace the picture again. The blades turn or the pump lifts water.
+s16-P367-3,The seller wraps trees.,,,x,Trace the picture again. Flowers grow in rows and the seller wraps them.
+s16-P368-3,A hen lays eggs. There are eggs.,,,x,Trace the picture again. Egg farm. A hen lays eggs and a worker packs them.
+s16-P369-3,The cart brings grain. Grain arrives.,,,x,Trace the picture again. Flour mill. Grain comes by cart and is ground into flour.
+s16-P370-3,Loose tea.,,,x,Trace the picture again. Tea packed in bags.
+s16-P371-4,It goes there.,,,x,Trace the picture again. People use the river to take flour by boat to the island bakery. Mark the destination or cargo.
+s16-P372-3,The worker drains the pond.,,,x,"Trace the picture again. The bank holds water, forming a pond."
+s16-P373-3,The flowers go to the mill.,,,x,"Trace the picture again. Cut flowers, load the cart, deliver to the shop."
+s16-P375-3,There are tiles.,,,x,Trace the picture again. A worker cuts stone into tiles. Mark cutting.
+s16-P366-5,The logs.,,,x,Trace the picture again. The wheel.
