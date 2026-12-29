@@ -35,13 +35,13 @@ Trace India through Central Asia to China. Measure the direct gap on the inset. 
 
 Mark the crossing from Baekje to Japan.
 
-**Buddhist history** • Teachers traveled from India through Central Asia to China.
+**Society for the Promotion of Buddhism, *The Teaching of Buddha*** • Teachers traveled from India through Central Asia to China.
 
 **History from the Academy of Chinese Studies** • Buddhism reached China around the start of the first century CE.
 
 **Korea chronology** • Goguryeo and Baekje received Buddhist teaching in the fourth century.
 
-**Museum chronology** • In the sixth century Baekje sent Buddhist texts across the sea to Japan’s court.
+**Mission record** • Museum chronology and *The Teaching of Buddha*. In the sixth century Baekje sent Buddhist texts across the sea to Japan’s court.
 
 **Modern museum catalogues** • Gilt bronze Maitreya, China, 486 CE. Amida, Japan, about 1250 CE.
 
@@ -49,6 +49,6 @@ Mark the crossing from Baekje to Japan.
 
 Source log • Maker ______ Date ______ Audience ______ Purpose ______
 
-Use the reverse for both dated events, why they differ and a limit of the sculpture.
+On the back, date the mission and Amida. Explain the gap and what Amida alone can show about first reception in Japan.
 
 Travel question ______ Sea route revision ______

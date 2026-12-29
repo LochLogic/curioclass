@@ -22,15 +22,23 @@ Force → Who gained power? What did the council lose? ______
 
 Maker ______ Likely readers ______ Purpose clue ______
 
-**Political strip** • Baekje chronology. In 660 Silla and Tang China defeated Baekje. In 663 the last fortress of the movement to restore Baekje fell.
+**Museum chronology, Korea**
 
-**Commerce** • Museum chronology. Silla maintained contact with Tang China through commerce and official visits.
+553 • Silla seized the Han River valley from Baekje by force. The river reaches the Yellow Sea.
 
-In pairs sort the mission, commerce and attack by kind of contact. Explain each result.
+Early Goryeo (founded 918) • Korean merchants sent paper to China and brought back silk and books.
+
+In pairs, classify the mission, the valley seizure and the Goryeo exchange. Explain one effect of each using the notes.
 
 The account records ___, so I can infer ___.
 
-Add sea links to China and Japan. Explain Silla’s ties and use both dates for Baekje.
+**On your own**
+
+**Political strip** • Baekje chronology. In 660 Silla and Tang China defeated Baekje. In 663 the last fortress of the movement to restore Baekje fell.
+
+**Commerce** • Museum chronology. Silla and Tang China exchanged goods and official visits.
+
+Add sea links to China and Japan. Explain Silla’s ties and use both political dates for Baekje.
 
 Sending goods → ______ because ______
 

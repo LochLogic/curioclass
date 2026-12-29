@@ -12,15 +12,13 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 
 Made-up receipt. One scroll delivered. Does the receipt show acceptance? ______
 
-**Buddhist history and Kyoto guide**
+**Society for the Promotion of Buddhism, *The Teaching of Buddha***
 
-Sixth century • Baekje’s mission reached Japan’s court.
+Sixth century • Baekje’s mission reached Japan’s court. By the eighth century, great temples stood in Nara.
 
-Early seventh • Prince Shotoku and Empress Suiko founded Horyuji around 607 (Japan Tourism Agency, Shotoku and Horyuji).
+**Japan Tourism Agency, *Shotoku and Horyuji*** • Prince Shotoku and Empress Suiko founded Horyuji around 607.
 
-Eighth • Great temples grew in Nara.
-
-Twelfth and thirteenth • New Pure Land and Zen schools grew around the Kamakura transition.
+**Kyoto museum guide** • New Pure Land and Zen schools grew around the Kamakura transition in the twelfth and thirteenth centuries.
 
 **Soto Zen history** • Dogen studied with a teacher in China and returned to teach in Japan.
 
