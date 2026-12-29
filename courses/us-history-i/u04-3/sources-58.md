@@ -22,7 +22,7 @@ Legal map, 1830. Both shaded states permitted slavery. What cannot this boundary
 <text x="432" y="81">Atlantic</text><text x="574" y="23">N ↑</text>
 </svg>
 
-Sarah Byrd’s Georgia interview, Federal Writers’ Project, summarized. She recalled her father being sold away to Tennessee while she went with her mother to Georgia. Read the arrows below as separations imposed by people using violence and law.
+Sarah Byrd’s Georgia interview, Federal Writers’ Project, summarized. Her father was sold away to Tennessee. An enslaver in Georgia bought her mother and the children. Read the map’s arrows as separations imposed by people using violence and law.
 
 Yale University, National Park Service (p. 82) and US History 12.2. Roughly 1790 to 1860, enslavers forced nearly a million people from the Upper South toward the Deep South. This includes people moved by enslavers as well as sales. Under hereditary slavery, children born to enslaved women were also enslaved.
 
@@ -36,6 +36,6 @@ Movement map at right, early 1800s. Solid arrow for forced domestic moves, dashe
 
 Eltis, National Archives and Fundação Cultural Palmares, summarized.
 
-Two timelines, Duke University and UK Parliament, summarized. In Saint-Domingue a 1791 uprising preceded French abolition in 1794. Haiti declared independence in 1804. British Caribbean legal emancipation in 1834 imposed apprenticeship on many people until 1838.
+Two timelines, Duke University and UK Parliament, summarized. In 1791 enslaved people in Saint-Domingue rose against slavery. France abolished it in 1794. Haiti declared independence in 1804. British Caribbean legal emancipation in 1834 imposed apprenticeship on many people until 1838.
 
 Choose one legal change. Whose power shifted? What restriction continued, or what remains unknown about movement? Cite both readings on loose paper.

@@ -18,7 +18,7 @@ Send the family note on day 113. Ask how the air came to hold oxygen and how Ear
 
 Print and say “invented for practice” with each synthetic record. Offer a public pass and private turns. Give missed checks privately for the full interval before releasing examples.
 
-If day 112 was completed but flags were lost, record the fit and motion separately on fresh Separated coasts before each demonstration. If the sitting is still owed, withhold returns, worked maps and the retry chart. By the end of day 114 supervise 40 response minutes followed by ten uninterrupted map minutes, including six for drawing. With one teacher, schedule separately. During any overlap use a separately supervised room away from examples. After marking, teach any missed day 113 separately for 50 minutes before day 114 work, including map support, repairs, initial model, retry and independent exit.
+If day 112 was completed but flags were lost, preserve numbered unaided attempts drawn from fresh Separated coasts before each demonstration. Log fit and motion separately during initial modeling, then return the attempts. If the sitting is still owed, withhold returns, worked maps and the retry chart. By the end of day 114 supervise 40 response minutes followed by ten uninterrupted map minutes, including six for drawing. With one teacher, schedule separately. During any overlap use a separately supervised room away from examples. After marking, teach any missed day 113 separately for 50 minutes before day 114 work, including map support, repairs, initial model, retry and independent exit.
 
 ## The errors, in plain words
 

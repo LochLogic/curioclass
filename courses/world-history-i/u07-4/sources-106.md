@@ -13,9 +13,11 @@ Invented. A fair closes during a storm. What else could contribute?
 
 ## Inside states
 
-The English crown could enforce religious conformity. Catholics who refused faced penalties. Douai parish history remembers families maintaining private chapels. Later examples cannot prove how everyone lived under Elizabeth.
+Invented household based on the National Archives account of the 1559 law. A Catholic father refuses to attend Church of England services. His family faces a fine.
 
-Mennonite history and an account of the movement beginning in 1525 describe Anabaptist commitments and persecution by both Catholic and Protestant authorities.
+Douai parish history records private chapels in later Catholic homes.
+
+Lutheran and Mennonite historians explain that Anabaptists rejected infant baptism because baptism required personal commitment. Catholic and Protestant authorities persecuted them.
 
 French Wars of Religion, 1562 to 1598. In 1562 the Duke of Guise’s forces attacked Protestants at worship in Wassy. Protestant Museum.
 
