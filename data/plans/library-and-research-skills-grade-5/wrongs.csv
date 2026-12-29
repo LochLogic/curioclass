@@ -1,0 +1,38 @@
+item_id,shown,compute,value,error,note
+s01-X1a,"Researchable, researchable",,,A,"Opinion, researchable. Accept initials throughout."
+s01-X1a,"Opinion, needs new data",,,C,"Opinion, researchable. Accept initials throughout."
+s01-X1b,Which medal looks best?,,,A,"Ask about another recorded feature beyond the dot, even after a labeling miss."
+s01-X1b,Which medal has the dot?,,,J,"Ask about another recorded feature beyond the dot, even after a labeling miss."
+s01-X2,Try bridge pictures for a clearer view.,,,D,A changed query with a reason tied to the target or weakness. A bare query lacks the reason.
+s01-X3a,"R, R, O",,,B,"Needs new data, researchable, opinion. Accept initials."
+s01-X3a,"N, N, O",,,C,"Needs new data, researchable, opinion. Accept initials."
+s01-X3a,"N, R, R",,,A,"Needs new data, researchable, opinion. Accept initials."
+s01-X3b,I would search for purple windows.,,,D,Any plausible revision aimed at hanging a garland.
+s01-X4,I will repeat my failed search unchanged.,,,H,Connect an actual return or miss to a specific new action toward another bat example. Follow the student’s log.
+s01-X4,I’ll look for another kind.,,,I,Connect an actual return or miss to a specific new action toward another bat example. Follow the student’s log.
+s01-E1a,R R N R N O,,,A,"Researchable, opinion, needs new data, researchable, needs new data, opinion. Accept initials."
+s01-E1a,R O R R N O,,,B,"Researchable, opinion, needs new data, researchable, needs new data, opinion. Accept initials."
+s01-E1a,R O N N N O,,,C,"Researchable, opinion, needs new data, researchable, needs new data, opinion. Accept initials."
+s01-E1b,Which folded boat is the nicest to look at?,,,A,"A comparison using a recorded criterion, distinct in meaning from all six. Ignore label errors."
+s01-E1b,Which boat carried more washers?,,,J,"A comparison using a recorded criterion, distinct in meaning from all six. Ignore label errors."
+s01-E2,Will my next boat float for a minute?,,,B,Any answerable boat question distinct from the six and the actual rewrite. Allow a first valid question if the rewrite is missing.
+s01-E2,Which boat held the most washers in the completed test?,,,J,Any answerable boat question distinct from the six and the actual rewrite. Allow a first valid question if the rewrite is missing.
+s01-E3a,Paper again to get better results.,,,D,Plausible revised query and reason tied to the classroom boat test.
+s01-E3b,Paper art for crafts.,,,D,Another plausible revision with a reason for the task. Compare with the actual first try. Credit a valid change if the first is missing.
+s01-E3c,"Drawing on Paper, Buy a Pack of Craft Paper, Classroom Paper Projects",,,E,"Match in order or by hit. Studio Notes, Paper Stall, Paper Workshop."
+s01-E3d,Skip Classroom Paper Projects and use Buy a Pack of Craft Paper.,,,F,"Mark only the Paper Stall offer, regardless of maker transcription."
+s01-E3e,Materials,,,G,Tests to Boat Load on Paper Workshop. Accept a traced route without rewriting the maker.
+s01-E4,Search leaves again.,,,H,Tie the missing pencil comparison or an equivalent result to a specific different action seeking that comparison.
+s01-E4,Try leaf rubbing pencil comparison.,,,I,Tie the missing pencil comparison or an equivalent result to a specific different action seeking that comparison.
+s01-X6a,Needs new data,,,C,researchable. Accept initials.
+s01-X6b,Researchable,,,B,needs new data. Accept initials.
+s01-X6c,Researchable,,,A,opinion. Accept initials.
+s01-X6d,Which hoop looks best?,,,A,Any factual question answered by the rolling result.
+s01-X6e,Which hoop rolled farther?,,,J,Ask a distinct question about the result or schedule.
+s01-X6f,Try metal colors to see shades.,,,D,A targeted change with reason.
+s01-X6g,Buy Clasps and Fasteners,,,E,"Clip Cart then Craft Room, matched to the hits."
+s01-X6h,Skip Fasteners and use Buy Clasps.,,,F,Buy Clasps from Clip Cart. Either identifier works.
+s01-X6i,Colors,,,G,Joining to Fit a Clasp.
+s01-X6j,Repeat doorbells unchanged.,,,H,Tie the unsuccessful return to a new action targeting loudness.
+s01-X6j,Try louder doorbell designs.,,,I,Tie the unsuccessful return to a new action targeting loudness.
+s01-X6k,I changed my words to hunting.,,,I,Connect a hunting log result to a specific changed action. Accept a failed match and new route.
