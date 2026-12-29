@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 pencil,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37,folder,student,Provide blank paper too.,no
-ruler,1,1 2 10 11 26 27 36 37 38 39 40 41 42 43 44 45 46 47 48,folder,student,Or mark a strip from the scale.,no
+ruler,1,1 2 10 11 26 27 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51,folder,student,Or mark a strip from the scale.,no
 notebook,1,1 2 3 4 5 6 7 8 9 11,folder,student,Put away before check.,no
 question board,1,1 3 4 5 8 9 12 14 16 17,wall,room,Keep supporting questions visible during practice.,no
 record sheet,1,1 2 3 4 5 6 7 8 9 10 11,teacher folder,room,Use private notes and a single component scale.,no
@@ -24,7 +24,7 @@ sources-8.md,8,8 9,folder,student,One-sided source sheet. Keep for listed days.,
 evidence-8.md,8,8,folder,student,Cover until exit. Pair with half slip.,no
 sources-9.md,9,9,folder,student,One-sided source sheet. Keep for listed days.,no
 evidence-9.md,9,9 10,folder,student,Print Room inventory on the reverse of the day 9 half slip (s01-X9). Cover until the exit. Return privately on day 10. Keep in the folder as returned work for day 11.,no
-half slip,1,1 2 3 4 5 6 7 8 9 10 26 27 28 29 30 31 32 33 34 35 37 38 39 40 41 42 43 44 45 46 47 48,teacher folder,student,Fresh copies on exit days. Return privately. On day 10 return the marked day 9 slip (s01-X9) and keep it as returned work for day 11.,no
+half slip,1,1 2 3 4 5 6 7 8 9 10 26 27 28 29 30 31 32 33 34 35 37 38 39 40 41 42 43 44 45 46 47 48 49 51,teacher folder,student,Fresh copies on exit days. Return privately. On day 10 return the marked day 9 slip (s01-X9) and keep it as returned work for day 11.,no
 packet.md,10,10 11,teacher folder,student,"Folded assessment evidence. Collect, then return privately.",no
 response sheet,10,10 11,teacher folder,student,Numbered check and room for grid responses.,no
 key-map.md,10,10 11,teacher folder,room,Defer if work is owed.,no
@@ -107,7 +107,7 @@ sources-46.md,46,46 49 51,folder,student,What would a delay change?. ,no
 sources-47.md,47,47,folder,student,Who supplies time?. ,no
 sources-48.md,48,48,folder,student,What does one unit cost?. ,no
 sources-49.md,49,49,folder,student,Who gained and who paid?. ,no
-evidence-51.md,51,51,folder,student,One revision. Fold the transfer area inside. Place the generated E51 prompt there once.,no
+evidence-51.md,51,51,folder,student,One revision. One large duplex sheet per student. Batch-cut the E51 strip and tuck inside the fold. Keep contrasts and recall fields outside. Retain for supervised retries.,no
 evidence-38.md,38,38 39,folder,student,District offices. Print the question once on the front of the numbered half slip and District offices on the reverse. Fold before distribution. Return the marked slip intact in its owner’s private folder on day 39.,no
 evidence-39.md,39,39 40,folder,student,Three entries. Print the question once on the front of the numbered half slip and Three entries on the reverse. Fold before distribution. Return the marked slip intact in its owner’s private folder on day 40.,no
 evidence-40.md,40,40 41,folder,student,Reader note. Print the question once on the front of the numbered half slip and Reader note on the reverse. Fold before distribution. Return the marked slip intact in its owner’s private folder on day 41.,no
@@ -118,10 +118,10 @@ evidence-44.md,44,44,folder,student,Print the item once on the numbered half sli
 evidence-45.md,45,45,folder,student,Print the question once on the front of the numbered half slip and Pottery grid on the reverse. Answer on the reverse only. Fold before distribution.,no
 evidence-48.md,48,48,folder,student,Print the question once on the front of the numbered half slip and Twin grids on the reverse. Answer on the reverse only. Leave a margin for the explanation. Fold before distribution.,no
 evidence-49.md,49,49,folder,student,Clerk record. Reserve for the half slip. Print the item once beside this evidence. Fold before distribution.,no
-appeal-50.md,50,50 51,folder,student,A. First face beside items 1 to 3. Leave margins for annotations.,no
-links-50.md,50,50 51,folder,student,C. Reverse beside items 4 to 6. Allow writing around the map.,no
-markets-50.md,50,50 51,folder,student,B. Second sheet beside items 7 to 9. Keep the table open for writing.,no
-plots-50.md,50,50 51,folder,student,a • Cloth. Enlarge both grids across the reverse of the market sheet.,no
+appeal-50.md,50,50 51,folder,student,A. First face with items 1 to 3 and writing space.,no
+links-50.md,50,50 51,folder,student,C. Back of A with items 4 to 6 and writing space.,no
+markets-50.md,50,50 51,folder,student,B. Second sheet with items 7 to 9 and writing space. Print the grids on the back.,no
+plots-50.md,50,50 51,folder,student,a • Cloth. Both grids on the reverse of the market sheet.,no
 writing supplies,38,38 39 40 41 42 43 44 45 46 47 48 49 50 51,desk,student,"Two pencils, ruler, blank paper and private folder for each student.",no
 unit 4 private record,38,38 39 40 41 42 43 44 45 46 47 48 49 50 51,teacher file,room,Use record.md for thirty students. Keep judgments covered.,no
 unit 4 timeline,38,38 39 40 41 42 43 44 49 51,folder,student,Restore day 37 continuity chart and timeline. Supply grid paper for fresh copies.,no
@@ -130,3 +130,31 @@ unit 4 slips,38,38 39 40 41 42 43 44 45 46 47 48 49,folder,student,One half slip
 response boards,41,41 45 47 48,desk,student,Sleeve over card and erasable marker or hold up paper.,no
 feedback,50,50 51,folder,student,File returned slip. Return both marked sheets with a private component record on day 51.,no
 unit 4 slips,41,41 42,folder,student,The numbered Time strip (evidence-41.md) on the back of s04-X41. Return that same marked slip intact in the private folder on day 42. No extra copy.,no
+check-51.md,51,51,teacher folder,pair,"Check your row. One per pair, face down until the correction signal. Collect before the exit.",no
+"pencil, ruler, paper strip, notebook and folder",52,52 53 54 55 56 57 58 59 60 61 62,private folder,student,One set each. Number loose papers.,no
+question board and component record,52,52 53 54 55 56 57 58 59 60 61 62,teacher file,room,Cover board during checks. One record per student.,no
+teaching map,52,52 53 54 58 60,private folder,student,Keep object notes and add sea crossings on 54.,no
+parallel bands,55,55 60 62,private folder,student,Keep completed bands away on 59 and 61.,no
+boards,55,55,private folder,student,Paper held up.,no
+India draft,56,56 59,private folder,student,Unscored. Write component cues.,no
+China draft,57,57 59,private folder,student,Unscored. Write component cues.,no
+portfolio,59,59 61 62,private folder,student,Day 59 independent I and C grid. Written feedback before revision and scoring on day 61.,yes 61
+clean dossiers,59,59 61,private folder,student,"Unmarked evidence, collect before new check.",no
+assessment sheets,61,61 62,private folder,student,U through X plus student responses. Return privately.,no
+folded practice,62,62,private folder,student,Inventory inside. Keep closed through repairs.,no
+slip 52,52,52 53,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
+slip 53,53,53 54,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
+source sheet 53,53,53,private folder,student,Individual copy for annotations.,no
+slip 54,54,54 55,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
+source sheet 54,54,54 58 60,private folder,student,Individual copy for annotations.,no
+slip 55,55,55 56,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
+slip 56,56,56 57,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
+slip 57,57,57 58,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
+slip 58,58,58 59,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
+source sheet 58,58,58,private folder,student,Individual copy for annotations.,no
+slip 59,59,59 60 61,private folder,student,Return the numbered Work slip for correction on day 60. Refile it closed with the day 61 returns.,no
+slip 60,60,60 61,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
+source sheet 60,60,60,private folder,student,Individual copy for annotations.,no
+family note,52,52,home,student,Send the English and Spanish unit 5 note through the family channel.,no
+half slip,52,52 53 54 55 56 57 58 59 60 61 62,private folder,student,Unit 5 format for each numbered slip. Day 61 uses earlier slips only. On day 62 print inside the fold.,no
+feedback,56,56 57 58 59 60 61 62,private folder,student,"Component cues on the India and China drafts, then on the independent grid and assessment. Keep cues with the owner.",no

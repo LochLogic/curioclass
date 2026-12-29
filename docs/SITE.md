@@ -93,7 +93,8 @@ python scripts/check_site.py               # no broken internal links, nothing l
 | `/tools/<id>/` | Tool page (built) | yes |
 | `/tools/<id>/sub/` | Sub Day packet (Phase B): five Letter pages, shown when `tools/<id>/exit.md` exists; built only with `--closet` | no (noindex; it repeats the plan) |
 | `/tools/<id>/` | On the bench page (unbuilt) | no (noindex) |
-| `/tools/<id>/<id>.html` | The tool file itself: play and download | n/a |
+| `/tools/<id>/<id>.html` | The tool file itself: play and download. The build adds a canonical link to `/tools/<id>/`, share tags, and a "More free tools" link that shows only on curioclass.org, outside embeds, where no control is under it, until the first tap (`scripts/tool_share.py`) | no (canonical) |
+| `/tools/<id>/share.jpg` | 1200x630 link preview, made from `preview.svg` at build time; a tool with drawn card art uses `/assets/share.png` | n/a |
 | `/recess/` | Recess game shelf (docs/GAMES.md); joins the nav and sitemap once a game is live | yes (noindex until one is live) |
 | `/recess/<id>/` | Game page: cover, blurb, Play button, grown-ups' note; built only for a live game | yes |
 | `/recess/<id>/play/` | The game itself, full screen | n/a |

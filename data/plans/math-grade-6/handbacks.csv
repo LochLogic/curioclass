@@ -106,3 +106,27 @@ from_day,to_day,what,where,minutes,error,note
 93,95,s05-P1a s05-P1b s05-P1c s05-P1d s05-P2,Return and repair,2,,Read written plan comments and flag a revision.
 94,95,s05-S1 s05-S2 s05-S3 s05-S4 s05-S5 s05-S6,Return and repair,2,,Read short paper comments and select a repair.
 95,96,s05-X95a s05-X95b s05-X95c s05-X95d s05-X95e s05-X95f,Warm-up,1,,Return revised record and assigned retry together. Flag missed steps for algorithm practice.
+96,97,s06-X96,On your own,5,,Return face down at opening. First five minutes repair the largest group. Every other missed slip carries a one-line correction. At most one retry per student. Move a widespread repair to Warm-up instead.
+97,98,s06-X97,On your own,5,,"Unless the repair opened class, first five minutes for the largest group and its case, P98-10, P98-11 or P98-12. Every other missed slip carries a one-line correction. At most one retry per student."
+98,99,s06-X98,On your own,5,,Return face down at opening. First five minutes repair the largest group. Every other missed slip carries a one-line correction. At most one retry per student. Move a widespread repair to Warm-up instead.
+99,100,s06-X99,On your own,5,,Return face down at opening. First five minutes repair the largest group. Every other missed slip carries a one-line correction. At most one retry per student. Move a widespread repair to Warm-up instead.
+100,101,s06-X100,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+101,102,s06-X101,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+102,104,s06-X102,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently.
+103,104,s06-M1 s06-M2a s06-M2b s06-M3a s06-M3b,Warm-up,5,,Return full diagnostic. Correct one marked equation step and retry.
+103,105,s06-M4a s06-M4b s06-M5,Warm-up,5,,Reopen expression comments for a changed trial.
+104,105,s06-X104,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently.
+105,106,s06-X105,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+106,107,s06-X106,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+107,108,s06-X107,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+108,109,s06-X108,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+109,110,s06-X109,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+110,111,s06-X110,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+111,112,s06-X111,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+112,113,s06-X112,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+113,114,s06-X113,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+114,117,s06-X114,Return and repair,1,,Locate flagged steps in private folders before Groups. Revise assessed work during On your own.
+115,117,s06-P1a s06-P1b s06-P1c s06-P1d s06-P1e s06-P1f s06-P1g s06-P1h s06-P1i,Return and repair,2,,Locate flagged steps in private folders before Groups. Revise assessed work during On your own.
+116,117,s06-S1 s06-S2a s06-S2b s06-S3a s06-S3b s06-S4a s06-S4b s06-S5 s06-S6a s06-S6b s06-S7a s06-S7b s06-S7c s06-S8a s06-S8b s06-S9a s06-S9b s06-S9c,Return and repair,2,,Locate flagged steps in private folders before Groups. Revise assessed work during On your own.
+117,118,s06-X117a s06-X117b s06-X117c s06-X117d s06-X117e s06-X117f s06-X117g s06-X117h s06-X117i s06-X117j s06-X117k s06-X117l s06-X117m s06-X117n s06-X117o s06-X117p s06-X117q s06-X117r s06-X117s s06-X117t s06-X117u s06-X117v,Warm-up,1,,Place the retry face down in the audit folder. Open only after the audit. Carry unresolved needs to day 119.
+97,98,s06-X97,Warm-up,5,,"Return in folders. Only when more than a third missed the same step, everyone takes that repair and tries P98-10, P98-11 or P98-12 in place of mixed practice."

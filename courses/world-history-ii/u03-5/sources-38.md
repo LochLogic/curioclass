@@ -7,6 +7,8 @@ credit: ours
 ---
 # Evidence | 38
 
+**Content notice** · Slavery, racism, genocide and mutilation.
+
 **P1** · E. D. Morel, British reformer, *The Black Man’s Burden*, 1920, chapter 1. Africa.
 
 “the symbol of helplessness in man”
@@ -25,11 +27,13 @@ Manacled = chained. Supplicating = pleading.
 
 **P3** · Congo Free State agents forced rubber collection through killings and mutilation. Belgium took over in 1908. Ethiopia defeated Italy at Adwa. German forces committed genocide against Ovaherero and Nama peoples (1904 to 1908).
 
-**P4** · Invented independent Latin American republic. Elected officials. Faster wheat shipments. Foreign debts due. Two foreign markets dominate. Prices fluctuate.
+**P4** · Invented independent Latin American republic. Elected government, overseas debts. A foreign-financed port speeds wheat shipments. Two foreign markets dominate. Farmers face prices set abroad.
 
-**P5** · Chinese exports for Western orders. Certificate design on porcelain. Reclining armchairs. Indian patterns on embroidered bedcovers.
+**P5** · Chinese porcelain punch bowl for the American market reproducing an American officer’s certificate. Chinese exports for Western buyers · reclining armchairs, embroidered bedcovers with Indian patterns.
 
-Preconquest Mexica cacao drinks. Atlantic trade brought cacao to European and North American homes before 1800. Soconusco paid cacao tribute to Spain (1548).
+Byker · Preconquest Mexica cacao drinks. Soconusco paid cacao tribute to Spain (1548). Atlantic cargo from Veracruz to Seville (1585) · cacao. European households drank chocolate by 1700.
+
+Wees · Chocolate at breakfast in colonial North American homes.
 
 **4** · Invented official. Victory proves inherited superiority. Domination is natural selection. Slavery benefits people.
 

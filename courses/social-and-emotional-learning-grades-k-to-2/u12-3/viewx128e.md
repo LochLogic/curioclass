@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep closed until called. Read aloud. Two helpers will connect pieces of model train track. How could thinking ahead help the team?
+teacher_note: Keep closed until called. Read aloud. Two helpers will connect pieces of model train track. How could thinking ahead help the team? Show what they decide and how it helps.
 ---
 # View X128e
 
