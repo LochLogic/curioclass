@@ -2,7 +2,7 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 13.2
-version: draft 2, not ready, not yet taught
+version: draft 4, not ready, not yet taught
 credit: ours
 teacher_note: One copy for the reader. Read in order beside the covered panels, pausing after each question. Use the two stamp pad prompts only for the remaining talk turns.
 ---
@@ -22,7 +22,9 @@ teacher_note: One copy for the reader. Read in order beside the covered panels, 
 
 ## 4
 
-This person just went through. Show how the entrance looks after the person follows the sign. What do people do here because of the sign?
+*Reader only. Accept a picture, gesture or description of the resulting gate position. An echo alone does not count.*
+
+“This person just went through. Show how the entrance looks after the person follows the sign.”
 
 ## 5
 
@@ -34,7 +36,7 @@ The puppets are telling a story. Ren has two pictures. A visitor needs one and p
 
 ## 7
 
-How could Ren get the visitor's attention? Show what would fit.
+Show what would fit.
 
 ## 8
 

@@ -8,6 +8,8 @@ teacher_note: Print one per child for private marking.
 ---
 # Scene marking grid
 
+Child number ______
+
 Use the three step marks from the record. Work across in prompt order.
 
 1. [     ]   [     ]   [     ]   [     ]   [     ]
