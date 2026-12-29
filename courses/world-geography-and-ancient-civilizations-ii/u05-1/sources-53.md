@@ -8,13 +8,15 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 ---
 # Who speaks for a tradition?
 
+<style>body.student {font-size:12pt;line-height:1.3}</style>
+
 Made-up receipt. One scroll delivered. Does the receipt show acceptance? ______
 
 **Buddhist history and Kyoto guide**
 
 Sixth century • Baekje’s mission reached Japan’s court.
 
-Early seventh • Prince Shotoku supported Buddhist temples.
+Early seventh • Prince Shotoku and Empress Suiko founded Horyuji around 607 (Japan Tourism Agency, Shotoku and Horyuji).
 
 Eighth • Great temples grew in Nara.
 
@@ -22,13 +24,13 @@ Twelfth and thirteenth • New Pure Land and Zen schools grew around the Kamakur
 
 **Soto Zen history** • Dogen studied with a teacher in China and returned to teach in Japan.
 
-Speaker ______ Period ______ Scope ______
+Read the histories and shrine account in pairs. Mark speaker, period and scope. ______
 
 **Jinja Honcho** • People honor kami at Shinto shrines. Kami can include ancestors and spirits of nature.
 
-**Heian court** • Kyoto guide and Princeton chronology. Writers used kana signs for syllables in Japanese poetry. In the early eleventh century Murasaki Shikibu portrayed court life in The Tale of Genji.
+**Heian court** • Kyoto guide and Princeton chronology, with the museum guides *Brush Writing* and *The Tale of Genji*. Court poets used kana, signs for Japanese syllables. In Murasaki Shikibu’s early eleventh-century tale, Genji is an emperor’s son who loses his royal rank.
 
-Museum label • Explain one stage of growth and how writing and literature enriched court culture.
+Museum label • Date the patron’s project and the author’s work. Explain growth, kana’s use and what Genji suggests about court life.
 
 {work}
 
