@@ -1162,3 +1162,6 @@ s06-P101-12,"Terms 8, d and 15.",,,G,Splits the product into two terms.
 s06-P101-13,23/r,,,S,Reverses the quotient.
 s06-P101-14,"Nine times c, plus fourteen.",,,G,Leaves the constant outside the product.
 s06-P101-15,"Seven copies of b, then add twelve.",,,G,Counts only b seven times.
+s06-P100-8,"0.8 ÷ 5.6, because 5.6 is larger.",,,S,Reads the larger denominator as the total.
+s06-P102-8,15x = 27 gives 1.8 menus,F(27;15),1.8,T,Uses 15 as the multiplier.
+s06-P103-3,7.6 × 4.1 = 31.16,F(76*41;100),31.16,x,Puts both large digits in one number.
