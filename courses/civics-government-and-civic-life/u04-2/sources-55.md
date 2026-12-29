@@ -12,6 +12,16 @@ Name ____________________
 
 Invented for practice. April 1, year J. State party to residents. Join our volunteer night!
 
+Invented for practice. April 2, year J. Party platforms urging residents to support public projects.
+
+Ridge Party proposes trail signs.
+
+Pine Party seeks street trees. Lake Party proposes orchard grants.
+
+[[s04-P55-4]]
+
+52V and 52D • US government, February 2026. Public guides explaining presidential nominations. Rules vary. Caucuses (party meetings) can help choose delegates. Delegates select a nominee at a national convention. Public domain, summarized.
+
 55D • Democratic Party, 2024 platform, education. The party proposes recruiting more teachers and other school staff.
 
 55R • Republican Party, 2024 platform, chapter 7. The party proposes universal school choice in every state nationwide.
@@ -24,11 +34,7 @@ All four address the public to promote goals. Original Curio Class summaries, re
 
 52C • US Constitution, Article I (1787), public lawmaking rule. Both chambers pass a bill before presenting it to the President. Public domain, summarized.
 
-Mark each voice. Compare one change from each side of each pair.
-
-Education ______ / ______
-
-Election rules ______ / ______
+In your notebook, compare both proposals in each pair. Education, 55D and 55R. Election rules, 55G and 55L.
 
 Invented for practice. Staff logs for organizers, May of year J, tracking events.
 
@@ -36,6 +42,6 @@ State • Organizers seek a treasurer candidate. Volunteers coordinate calls.
 
 National • Delegates choose a presidential ticket. Campaign staff arrange speeches.
 
-Trace one assigned event to a voter opportunity. ______
+In your notebook, compare both organizing roles. Link your assigned event to voters.
 
-Which verb might wrongly suggest every member agrees? ______
+Partners • [[s04-P55-6]] Use your notebook.
