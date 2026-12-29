@@ -7,6 +7,14 @@ credit: Curio Class
 ---
 # Shells and searches
 
+<style>
+body.student { line-height: 1.19; }
+.student h2 { font-size: 1.03em; margin: .26em 0 .08em; }
+.student p, .student table, .student ol { margin-top: .13em; margin-bottom: .13em; }
+.student td, .student th { height: auto; padding: .1em .24em; }
+.student .foot { margin-top: .25em; }
+</style>
+
 Folder number ______
 
 Research, opinion or needs data. Choose words, try, read the source, skip the ad, log, look back.
@@ -24,7 +32,7 @@ Stencil cutting sale
 
 ## Shell drawing notes
 
-White shell, ridged edge. Brown shell, smooth edge. First drop test tomorrow.
+White shell, ridged edge, two spots. Brown shell, smooth edge, no spots. First drop test tomorrow.
 
 1. Which shell is white with ridges?
 2. Which looks nicer?
@@ -33,14 +41,16 @@ White shell, ridged edge. Brown shell, smooth edge. First drop test tomorrow.
 5. My wonder __________________________
 6. My wonder __________________________
 
-Mark wonders a source could answer. Move six scraps. Replace a taste word aloud.
+Ask two different questions beyond the printed ones. Mark wonders a source could answer. Move six scraps. Replace the preference aloud with another new question the notes answer.
 
 ## Try new words
 
-| Job | First try | Other routes |
+Change each search before hearing the return.
+
+| Job | First try | Result |
 |---|---|---|
-| Find a loom part | part → toys | loom parts → Frame by Loom Desk |
-| Open a latch | latch → prices | latch steps → Hardware by Shed Notes |
-| Tie a tassel | silk tassel knots → nothing | tassel knots → Ties by Fringe Desk |
+| Find a loom part | part | toys |
+| Open a latch | latch | prices |
+| Tie a tassel | silk tassel knots | nothing |
 
 Shed Notes offers Paint or Latches. Latches opens Release. Lift this tab.

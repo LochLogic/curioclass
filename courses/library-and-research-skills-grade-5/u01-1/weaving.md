@@ -27,10 +27,10 @@ Start weaving on a frame loom.
 | 4 | begin frame loom weaving | Frames, weaving directions |
 | 5 | begin "frame loom" weaving | See below |
 
-**Buy Yarn**  
+**5A. Buy Yarn**  
 Thread Stall · Ad
 
-**Starting a Weave**  
+**5B. Starting a Weave**  
 Loom Desk
 
 Loom Desk offers Colors or Methods. Methods opens Starting a Weave. Choose a frame from the tray.

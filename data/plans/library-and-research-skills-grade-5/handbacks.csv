@@ -2,7 +2,7 @@ from_day,to_day,what,where,minutes,error,note
 1,2,s01-X1a,own,5,A,Correct in folders at opening. Use one question sequence with the stencil or leaf record.
 1,2,s01-X1b,own,0,A,Correct in folders at opening. Use one question sequence with the stencil or leaf record.
 2,3,s01-X2,own,5,D,Open in folders. Apply the search cue during the first audit or replay.
-3,4,s01-X3a,Warm-up,3,B,Finish the question correction in the first two minutes of Teach.
+3,4,s01-X3a,Warm-up,3,B,Start the label correction in Warm-up. Finish during the first 90 seconds of Teach.
 3,4,s01-X3b,own,5,D,Correct the query and retry on the index.
 4,5,s01-X4,Set-up,2,H,Act on the circled result in the notebook before closing it. Extend to five by shortening second pass if needed.
 5,6,s01-E1a,repair,15,A,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.

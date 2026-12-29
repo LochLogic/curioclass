@@ -7,7 +7,7 @@ s01-X2,Try bridge pictures for a clearer view.,,,D,A changed query with a reason
 s01-X3a,"R, R, O",,,B,"Needs new data, researchable, opinion. Accept initials."
 s01-X3a,"N, N, O",,,C,"Needs new data, researchable, opinion. Accept initials."
 s01-X3a,"N, R, R",,,A,"Needs new data, researchable, opinion. Accept initials."
-s01-X3b,I would search for purple windows.,,,D,Any plausible revision aimed at hanging a garland.
+s01-X3b,I would search for purple windows.,,,D,A shorter query still aimed at hanging the garland. Accept synonyms or dropped restrictions.
 s01-X4,I will repeat my failed search unchanged.,,,H,Connect an actual return or miss to a specific new action toward another bat example. Follow the student’s log.
 s01-X4,I’ll look for another kind.,,,I,Connect an actual return or miss to a specific new action toward another bat example. Follow the student’s log.
 s01-E1a,R R N R N O,,,A,"Researchable, opinion, needs new data, researchable, needs new data, opinion. Accept initials."
@@ -35,20 +35,20 @@ s01-X6h,Skip Fasteners and use Buy Clasps.,,,F,Buy Clasps from Clip Cart. Either
 s01-X6i,Colors,,,G,Joining to Fit a Clasp.
 s01-X6j,Repeat doorbells unchanged.,,,H,Tie the unsuccessful return to a new action targeting loudness.
 s01-X6j,Try louder doorbell designs.,,,I,Tie the unsuccessful return to a new action targeting loudness.
-s01-X6k,I changed my words to hunting.,,,I,Connect a hunting log result to a specific changed action. Accept a failed match and new route.
+s01-X6k,I changed my words to hunting.,,,I,Use an actual hunting return or miss to justify a new action seeking calls before detection. Exclude actions already logged.
 s01-P1-1,It will return tonight.,,,B,Accept any visible detail or one from the description.
 s01-P1-2,A book can tell tonight’s count.,,,B,"A source on navigation, personal taste and a new count tonight, in order."
-s01-P1-3,Which bat flies best?,,,A,Replace the judgment with an observable way of navigating.
+s01-P1-3,Which bat flies best?,,,A,Ask about a specific sense or observable method of finding the way beyond the general question.
 s01-P1-4,Both are already recorded.,,,B,The next gain needs that trial.
 s01-P1-5,Repeat the test.,,,C,Point to the filled cell or give its recorded gain.
 s01-P1-6,The chart settles elegance.,,,A,"Route to the record, judge, new test and record. Accept equivalent clues."
 s01-P1-7,A smile for my favorite.,,,A,Show a recorded feature that can be checked.
 s01-P1-8,Which is prettier.,,,A,Choose a different observable feature from the chart.
 s01-P2-1,Leaves. Leaves. A book.,,,x,"Accept a focused question, tentative answer and source that could test it."
-s01-P2-2,We got more choices.,,,D,"Adding blue left no matches, so useful directions might be hidden."
-s01-P2-3,Row three.,,,D,Use the row with Starting a Weave.
+s01-P2-2,We got more choices.,,,D,With blue there were no matches. Without it there were unfinished rugs.
+s01-P2-3,Row three.,,,D,"5B, Starting a Weave. Check both row and hit."
 s01-P2-4,The Colors heading sounds useful.,,,G,Read the first action reached through Methods.
-s01-P2-5,Drop blue.,,,I,Connect no matches to removing the color restriction.
+s01-P2-5,Drop tiny.,,,I,Broaden the query and explain how the empty result prompted the change.
 s01-P2-6,Are these the nicest holes?,,,A,Use a recorded detail about the holes.
 s01-P2-7,Try cutting again after prices.,,,H,"Match patterns and sales to narrowing, prices to the swap, and Trim Shapes to a working route."
 s01-P2-8,Gallery.,,,G,Use the other working path.
@@ -56,10 +56,10 @@ s01-P2-9,The prettiest coat wins.,,,A,Accept a prediction and a source on what t
 s01-P2-10,Is it the best leaf? Ask a book.,,,A,Choose a specific feature and a source that could reveal it.
 s01-P3-1,Both give only a title.,,,x,The catalog locates Slow Travelers. The entry explains movement with a muscular foot and mucus. Accept one accurate movement detail.
 s01-P3-2,Cutting.,,,D,Identify sale.
-s01-P3-3,Mark the nicest shell as a fact.,,,A,Accept neutral questions and marks consistent with possible evidence.
+s01-P3-3,Mark the nicest shell as a fact.,,,A,Two distinct neutral questions beyond the printed ones. Mark according to possible evidence.
 s01-P3-4,The drawing shows which shell will break.,,,B,"Printed order is record, taste, new test, record. Match each wonder to its evidence need."
-s01-P3-5,Is white the loveliest?,,,A,Use a checkable feature such as the white shell’s edge.
-s01-P3-6,Keep silk and repeat the empty search.,,,H,"Target the loom for Frame, request steps for Hardware and remove silk for Ties. Verify the latch route."
+s01-P3-5,Is white the loveliest?,,,A,"Ask a new question settled by the record, distinct in meaning from the printed questions."
+s01-P3-6,Keep silk and repeat the empty search.,,,H,"Target loom parts, seek latch instructions and broaden the tassel search. Accept equivalent revisions committed before each return. Verify the latch route and log each try."
 s01-P3-7,Choose Buy Tips.,,,F,Rankings miss. Spinning top tips brings Tip Fitting from Toy Bench. Pass Spin Shop and follow Parts to Tips.
 s01-P3-8,Tools.,,,G,Snacks miss. Paper cone rolling finds Paper Forms from Fold Room. Skip Party Tray. Follow Shapes to Cones.
 s01-P3-9,"Marked corner, Tools.",,,G,Trace back from the action to a matching heading and branch.
@@ -79,3 +79,11 @@ s01-P6-3,Use Finishes.,,,G,Focus on fitting a top handle. Pass Handle Hut and fo
 s01-P6-4,Try the same failed color again.,,,H,Connect removing blue after no matches to finding the loop chart.
 s01-P6-5,The bat stops calling.,,,x,Credit the National Park Service for the calls coming closer together.
 s01-P6-6,A price explains a trick.,,,D,Compare the desired trick with the prices returned.
+s01-P1-9,I picked that one.,,,x,"Identify a record detail, taste word or unrun test clue supporting the chosen route."
+s01-P2-3,5A,,,F,Pass the marked offer at 5A. Hit 5B leads to the first step.
+s01-P3-3,What color is the smooth shell?,,,J,This repeats a printed question. Try a new feature.
+s01-P3-5,What color is the smooth shell?,,,J,This repeats a printed question. Try a new feature.
+s01-P3-13,Which top is nicest?,,,A,Give a neutral question and match it to a detail in the top record.
+s01-P6-7,R R R. Which looks best?,,,A,"Record, opinion, new data. Replace taste with a distinct question about the record."
+s01-P6-8,Kite prices to find a store.,,,D,Target the repair and explain why the change helps.
+s01-P6-9,Try patch diagrams.,,,I,Link a specific new action to the missing patch steps.
