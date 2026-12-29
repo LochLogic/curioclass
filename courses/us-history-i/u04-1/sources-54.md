@@ -17,9 +17,15 @@ B. Who Built America?, Immigration, Urban Life, and Social Reform, describes Ger
 
 C. Illinois History and Lincoln Collections and Western Kentucky University Libraries, I Know Nothing, summarized. In the 1850s American Party campaigners questioned whether Catholic immigrants would put the pope first. They wanted public office reserved for native-born Protestants.
 
+<style>.student table { table-layout: fixed; } .student table th:first-child { width: 14%; }</style>
+
 | Origin | Pressure | Attraction | Industrial effect |
 |---|---|---|---|
-| Ireland | | | |
-| German states | | | |
+| Ireland<br><br><br><br><br> | | | |
+| German states<br><br><br><br> | | | |
 
-Write the obstacle and its source ___. Compare with this earlier row from A. Irish arrivals | canal construction.
+Write the obstacle and its source.
+
+______________________________________________________________________
+
+Compare with this earlier row from A. Irish arrivals | canal construction.
