@@ -7,6 +7,10 @@ say "Cory" up to 2026-11-30 and "Lemay" from 2026-12-01, and both mean the same 
 Working from a GitHub issue labeled `outside-ok`? Follow CONTRIBUTING.md, "Taking an issue", and the rules below
 that bind every job; the rest of this page is for the lead and the course lanes.
 
+**Gemini:** your work is Arts and Music, and only issues labeled `gemini: next`. When asked to "catch up to main and list
+open issues", fetch main and list just those (docs/pipeline/briefs/gemini-arts.md, "How the work runs"). If none is
+open, say so and stop, unless the owner names another job.
+
 ## The gate
 
 One command checks a course: `python -X utf8 scripts/gate.py --course <course>`. It runs the plan, lesson, unit
