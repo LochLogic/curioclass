@@ -7,6 +7,8 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Naming strip
 
+<style>body.student {font-size:12pt;line-height:1.28}</style>
+
 How did Vasari’s use of rebirth differ from Michelet’s later use of Renaissance? Include both periods.
 
 __________________________________________

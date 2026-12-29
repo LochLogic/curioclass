@@ -7,6 +7,8 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Readers and resources
 
+<style>body.student {font-size:12pt;line-height:1.28}</style>
+
 Invented. A monastery holds a copy in 1420 and lends it to a teacher in 1421. Mark its first holder.
 
 ## Two paths

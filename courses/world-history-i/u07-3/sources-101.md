@@ -7,6 +7,8 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Names and access
 
+<style>body.student {font-size:12pt;line-height:1.28}</style>
+
 Invented reviews. One cites an earlier catalog. One relies on a visitor’s memory. Trace the written source.
 
 ## A history of Italy

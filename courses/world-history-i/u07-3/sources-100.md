@@ -7,6 +7,8 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Makers and audiences
 
+<style>body.student {font-size:12pt;line-height:1.28}</style>
+
 Invented. A visiting teacher shows a new lettering technique in two towns. Mark the carrier.
 
 Leonardo da Vinci sketched breathing equipment for a diver. A notebook can preserve a proposal. British Library.
