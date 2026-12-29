@@ -27,7 +27,7 @@ Manacled = chained. Supplicating = pleading.
 
 **P4** · Invented independent Latin American republic. Elected government, overseas debts. A foreign-financed port speeds wheat shipments. Two foreign markets dominate. Farmers face prices set abroad.
 
-**P5** · Chinese exports for Western buyers. Overseas commission for an American officer’s certificate design on a porcelain punch bowl. Reclining armchairs. Indian patterns on embroidered bedcovers.
+**P5** · Chinese porcelain punch bowl for the American market reproducing an American officer’s certificate. Chinese exports for Western buyers · reclining armchairs, embroidered bedcovers with Indian patterns.
 
 Byker · Preconquest Mexica cacao drinks. Soconusco paid cacao tribute to Spain (1548). Atlantic cargo from Veracruz to Seville (1585) · cacao. European households drank chocolate by 1700.
 
