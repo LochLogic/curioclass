@@ -17,7 +17,11 @@ Soil loss 28 mm  |--------------------|
 
 Rate for each strip ___ and ___ millimeters per season.
 
-My amendment to the spoken argument ___
+Read a different time label each. Redraw the longer strip at another scale. Label scale and loss. Swap and check both drawings against the original for duration and loss.
+
+## Private amendment
+
+Write your revision, evidence and test on private paper.
 
 {tall}
 
