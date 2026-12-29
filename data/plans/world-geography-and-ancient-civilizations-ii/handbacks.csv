@@ -91,16 +91,16 @@ from_day,to_day,what,where,minutes,error,note
 50,51,Assessment priority,contrasts,5,,Round two if E49 came first. Otherwise start in round one and use round two for the next need. After class on day 51 reserve a supervised five-minute move per remaining row and five minutes per unsuccessful move for a fresh second test. Allow one minute per private check.
 49,51,Persistent interest repair,own,5,K,Minutes 1 to 5 for the third need. Split 109 repaid on 100. If missed retry with 106 in a separate supervised five minutes after day 51 in the same room. If clear use this turn for another row or second test.
 49,51,Persistent exchange repair,own,5,T,Minutes 6 to 10 for the fourth need. Price one foreign coin from 14 local for two. If missed retry with 32 for four in a separate supervised five minutes after day 51 in the same room. If clear use this turn for another row or second test.
-52,53,s05-X52a s05-X52b,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
-53,54,s05-X53a s05-X53b,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
-54,55,s05-X54a s05-X54b,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
+52,53,s05-X52a s05-X52b,Warm-up,5,,"Private folders. Coach the largest error group on origin, crossing or timing. Guide everyone if more than a third of the class made that error. Write a one-line correction on each slip with other misses. Try before reading corrections."
+53,54,s05-X53a s05-X53b,Warm-up,5,,Private folders. Coach the largest error group on shrine continuity or changed interpretation. Guide everyone if more than a third of the class made that error. Write a one-line correction on each slip with other misses. Try before reading corrections.
+54,55,s05-X54a s05-X54b,Warm-up,5,,Private folders. Coach the largest error group on contact or effect using the sale and control contrast. Guide everyone if more than a third of the class made that error. Write a one-line correction on each slip with other misses. Try before reading corrections.
 55,56,s05-X55,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
 56,57,s05-X56a s05-X56b,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
 57,58,s05-X57a s05-X57b,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
 58,59,s05-X58,Warm-up,3,,Private folder. Finish distinction in Together.
 59,60,s05-EI s05-EC,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
 60,61,s05-X60a s05-X60b,revision,1,,Private folder. File face down while opening portfolio. Hold repair until day 62.
-52,53,Second route need,own,5,,First five minutes while peers annotate.
+52,53,Route retry,own,5,,"If needed, use only the first five minutes for one targeted retry on a different route detail. Peers annotate Heian dates and contributions. Keep thirteen minutes alone."
 55,56,Second date need,own,5,,First five minutes while peers annotate.
 59,60,Second comparison need,own,5,,First five minutes while peers annotate.
 56,59,India draft,Together,1,,Written feedback and revision of one flagged component. Continue in Partners.
@@ -110,5 +110,5 @@ from_day,to_day,what,where,minutes,error,note
 60,62,Design explanation,repairs,5,E,First round if needed. Compare mapped possibility with documented shipment.
 61,62,s05-E1a s05-E1b s05-E1c s05-E1d s05-E1e s05-E2a s05-E2b s05-E2c s05-E2d s05-E2e s05-E2f s05-E2g s05-E3a s05-E3b s05-E3c s05-E3d s05-E3e,Return,5,,Return assessment including revised portfolio with private component record.
 62,62,s05-X62,Exit ticket,5,D,Return each slip at the desk with a private cue in the last five minutes.
-52,53,Maitreya commission and observers,Teach,5,D,"First five, separate from both route turns. Retry privately for five minutes after day 53 if needed."
-53,54,Source scope need,own,5,,"After the opening shrine continuity repair, use the first five minutes of On your own for the reach of the shrine account."
+53,54,Source scope retry,own,5,,"If needed, use only the first five minutes for one targeted retry on whose practice or interpretation the record supports. Peers trace shores and label two crossings with endpoints and sources. Keep thirteen minutes alone."
+54,55,Sale and seizure retry,own,5,,"Full day 55 only, if needed. One targeted retry in the first five minutes using the fort scene while peers align the two longer bands. On the short day finish in Warm-up."

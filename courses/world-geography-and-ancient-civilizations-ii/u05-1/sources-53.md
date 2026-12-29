@@ -20,7 +20,7 @@ Sixth century • Baekje’s mission reached Japan’s court. By the eighth cent
 
 **Kyoto museum guide** • New Pure Land and Zen schools grew around the Kamakura transition in the twelfth and thirteenth centuries.
 
-**Soto Zen history** • Dogen studied with a teacher in China and returned to teach in Japan.
+**Soto Zen history** • Dogen studied in China and returned to Japan in 1227 to teach.
 
 Mark speaker, period and scope. After the class check, reread both histories and the shrine account in pairs. ______
 
@@ -28,8 +28,8 @@ Mark speaker, period and scope. After the class check, reread both histories and
 
 **Heian court** • Kyoto guide and Princeton chronology, with the museum guides *Brush Writing* and *The Tale of Genji*. Court poets used kana, signs for Japanese syllables. In Murasaki Shikibu’s early eleventh-century tale, Genji is an emperor’s son who loses his royal rank.
 
-Museum label • Date the patron’s project and the author’s work. Explain growth, kana’s use and what Genji suggests about court life.
+Museum label • Name the patron and author. Date their works. Explain temple growth, kana’s use in poetry and Genji’s clues to court life. What does the Amida record establish?
 
 {work}
 
-Test the label against the Amida catalogue. What goes beyond the object? ______
+Partners • Which claim goes beyond the Amida record? ______
