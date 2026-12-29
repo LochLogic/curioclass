@@ -19,7 +19,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 **Atlantic chart.** Caribbean · Atlantic · Spain. Spanish rulers backed the 1492 westward voyage. Later expeditions conquered American territories. (The Americans, chapter 1.)
 
-**Pacific sailing.** Legazpi sailed from Mexico with a priest in 1564 and reached Cebu in 1565. Manila became Spain’s colonial capital in 1571. (Putong and Library of Congress.)
+**Pacific sailing.** Legazpi and a priest sailed from Mexico in 1564, reaching Cebu in the Philippines in 1565. Manila became Spain’s colonial capital there in 1571. (Putong and Library of Congress.)
 
 **Mission evidence.** In Manila in 1571 Spanish rulers relied on local leaders and Chinese intermediaries to spread Catholicism and sustain the colony. (Library of Congress.)
 
