@@ -78,3 +78,31 @@ The source check covered the named [health indicators](https://shapeamerica.org/
 
 - s20.md:94 and u20-1.md:147 carry the existing [federal prevention background page](https://www.childwelfare.gov/topics/preventing/) flag for child abuse prevention guidance.
 - The [family guidance](https://www.nctsn.org/sites/default/files/resources/fact-sheet/caring_for_kids_what_parents_need_know_about_sexual_abuse.pdf) at s20.md:92 and [alternate disclosure guidance](https://rainn.org/prevention-tips-for-parents-caregivers/for-parents-safer-summer-camp-tips/) at u20-1.md:147 were unavailable for direct verification of the detailed response to a disclosure. The [CDC background](https://www.cdc.gov/child-abuse-neglect/about/about-child-sexual-abuse.html) supports adult responsibility. It does not establish the full response script.
+
+## Fixes applied (2026-12-28)
+
+1. Applied. Both E70 and 4a versions credit maintained refusal by action with departure and telling.
+2. Applied. Directed privacy duties to staff and preserved the child’s invitation to tell.
+3. Applied. Separated accessible readings, including label, cue and test, with a supervised fallback.
+4. Applied. E73 now gets a fresh comparison on 74. Only the assessment retry goes to 75.
+5. Applied. Counted live marks, individual moves and separate E78 reading on full and reduced schedules.
+6. Applied. Reserved two minutes for item 7 after closing 2 to 6 on both schedules.
+7. Applied. Moved questions ahead of 30-second scans with 30 seconds to correct.
+8. Applied. Short 84 protects five solo minutes, both feedback turns and the tour.
+9. Applied. Moved coaching before individual retries or supplied private written contrasts.
+10. Applied. Dani now requests a window inspection. The study report and friend offer stay separate.
+11. Applied. Jo must keep needed updates when settings cannot change.
+12. Applied. E72 requires identifying the risky option. Prior solo work uses a blocked path.
+13. Applied. Kit’s new camera scene requires finding the missed sign, listener or reason.
+14. Applied. Protected both folded response slots. Retain 76 when more than two steps need work.
+15. Applied. Marked the PE link as planned only and supplied the water example.
+16. Applied. Separated effects and online subitems. E71 uses one combined plan and reason.
+17. Applied. Val now answers the friend about both behaviors.
+18. Applied. Filed day 84 cards, collected Kit and specified both short booklet panels.
+19. Applied. Recast the messages, scripts, revision note and outreach as integrated products.
+20. Applied. Added listener marks and feedback and grounded the caption question in Noor’s words.
+21. Applied. Reserved the blocked aisle and missed cue without excluding the troupe.
+22. Applied. Separated observed handover from later staff confirmation on 83 and 84.
+23. Applied. Added planned-only review tags and the earlier helmet review.
+24. Partly. Separated the cover license and limited use to paraphrased facts. The repository PDF did not open and the publisher page lacked the article notice. Browser check for the exact terms.
+25. Applied. Flagged the separate crisis service description, date and rights before print.

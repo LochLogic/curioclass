@@ -80,3 +80,35 @@ The [activity guideline](https://www.cdc.gov/physical-activity-basics/guidelines
 | Preparation | 0 | 1 | 1 |
 | Sources | 0 | 1 | 1 |
 | **Total** | 19 | 10 | 29 |
+
+## Fixes applied (2026-12-28)
+
+1. Applied. Day 13 now gives seven unmarked action and reason boxes, 12 minutes alone and feedback afterward.
+2. Applied. Item 10 separates posting a list from an unsolicited printing link. E13 retains its bargain.
+3. Applied. E6 credits any supported breakfast food, group and job.
+4. Applied. The strip identifies fruit and vegetable by group and accepts bread fiber.
+5. Applied. E18 and the fresh classroom retry now precede scored listening.
+6. Applied. E3, E8 and E13 come back for private correction before the packet opens.
+7. Applied. E20 requires Finn’s own limit and respect for Sol’s, with both in the retry.
+8. Applied. Day 10 models the badge change before five uninterrupted minutes.
+9. Applied. Day 11 protects six minutes for the list and tab. Day 12 closes the map before revision.
+10. Applied. Day 3 keeps movement, five partner minutes, five solo and full cleanup.
+11. Applied. Day 19 runs five three-minute rounds with clay work in two adjacent waiting rounds.
+12. Applied. Item 13 asks for a way into fully formed pairs with a reason.
+13. Applied. E11 calls for a source about rest before a trip.
+14. Applied. E5 accepts a supported change in either direction.
+15. Applied. Separated curb and road reviews from buckling and modeled the crossing.
+16. Applied. Garden arrows, both reversed label values and the path risk now receive checks and further practice.
+17. Applied. The folded label path separates the survey and doorway from the breakfast retry.
+18. Applied. Persistent misses move forward to the art, classroom and vote opportunities.
+19. Applied. The sixth habit card keeps the activity week, invitation, unaided exchange, ratings and combined exit.
+20. Applied. Added the written K to 2 review links and newcomer cues.
+21. Applied. Days 4 and 14 budget four marking blocks totaling 120 and 140 minutes.
+22. Applied. Named marking days for tabs, exchanges and checks.
+23. Applied. Integrated decisions and reasons and separated skin and eye spaces.
+24. Applied. Item 6 now uses Lee’s rehearsal. Jo’s signs stay in 14.
+25. Applied. E7 presents two equal-serving labels with matching totals.
+26. Applied. Day 5 uses numbered gardening rows keyed to the missed step and returns them on 6.
+27. Applied. Closed panels return on 22. Spoiled exchanges use covered spares and supervised time.
+28. Applied. Added daily demonstration tables in sections 1 and 2.
+29. Applied. Flagged supplementary references for source checks and kept the grade and survey limits.

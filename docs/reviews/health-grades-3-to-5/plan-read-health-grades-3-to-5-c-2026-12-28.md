@@ -76,3 +76,32 @@ Resolve these findings in the unit plan before carrying any revised wording, tim
 ## Browser check
 
 - u10-1.md:161,225 | [County emergency-call guidance](https://pottercountypa.gov/wp-content/uploads/2024/09/911QA.pdf) | Verify the fire example and caller-name guidance. The county file and the [alternate fire department guide](https://www.seattle.gov/documents/Departments/Fire/Safety/DispatchersCalling911.pdf) were inaccessible here. The national page supports immediate contact, location, event and following questions. It does not establish the specific name requirement.
+
+## Fixes applied (2026-12-28)
+
+1. Applied. Seal the ask before unfolding. Late pairs finish listening before delivering unchanged requests.
+2. Applied. Assigned distinct offers and private repeat cues on each station day.
+3. Applied. Ben compares ingredient lists. Only the reason earns credit.
+4. Applied. Val must infer who decides from two open seats and the damaged cord.
+5. Applied. Removed the stated omission and require an equal-serving test for the medal claim.
+6. Applied. Modeled a burning bin and changed the later retry to sudden breathing trouble. Madison Fire & Rescue lesson 3 supports fire calls and name questions.
+7. Applied. Keep a copy of the revised explanation with the routine record for 44.
+8. Applied. Return E38 for a two-option correction before clearing desks on 39.
+9. Applied. Added 20- and 25-minute routes with moves, E53 feedback and collection.
+10. Applied. The short exchange requires asking, protecting a limit and honoring the answer.
+11. Applied. Both sound effects support one seat recommendation.
+12. Applied. Qualified grade 3 assumptions as planned only and supplied prompts.
+13. Applied. Named the second-miss alternatives in both last minutes.
+14. Applied. Separated item 5’s timed demonstration from the participation explanation.
+15. Applied. E35 uses a tissue before handling cups. Item 1A uses a pet before preparing food.
+16. Applied. Retry C uses a chilled dip at the delayed game.
+17. Applied. Added the sleep and attention review and its planned-only link.
+18. Applied. The pool caller now reports a fire. Skating retains the fall.
+19. Applied. Reserved common reading before visits and parallel support on the short route.
+20. Applied. The combined day uses the first library minutes for the lingering coping step.
+21. Applied. Use confirmed registration and a limited shade claim before the conflicting dates and research check.
+22. Applied. Accept a supported decision to wait for the study direction.
+23. Applied. D compares panel lines and G distinguishes a measured serving from the package.
+24. Applied. Ray can refuse or leave without the action named in the question.
+25. Applied. Adopted the kite in the unit and section.
+26. Applied. Preselect the private ending, separate readings and keep the day 54 facts independent.

@@ -67,3 +67,26 @@ I checked source assignments against field 10 and spot-checked public guidance a
 | **All findings** | **9** | **11** | **20** |
 
 Section plans account for 5 FIRM and 10 SOFT. Unit plans account for 4 FIRM and 1 SOFT. Each shared fault counts once.
+
+## Fixes applied (2026-12-28)
+
+1. Applied. The interleaved calendar returns the portfolio on 67 with protected retry time and a marking deadline.
+2. Applied. Thirty dated written exchanges fit the 15-minute check-in circuit on 62.
+3. Applied. Hold both named helpers until 8 and require continued telling after another setback.
+4. Applied. Route B to the missing result, request or agreed action.
+5. Applied. Model equal portions in the search and qualify the earlier review.
+6. Applied. The troupe retry selects the missing source, finding, change, effect or care step at both ends.
+7. Applied. Signal before the full pause and record action and support separately.
+8. Applied. One Wednesday request uses both actual results and the water reason.
+9. Applied. Added timed 20- and 25-minute checks with shared scenes, facts, valuing and every performance.
+10. Applied. H identifies the reportable demand in supplied text.
+11. Applied. Counted single-sided unit 12 slips and separate folders.
+12. Applied. Ari’s message asks for privacy without requiring a named room.
+13. Applied. Museum practice offers delivery of a folded request.
+14. Applied. Day 58 splits opening questions and E57 feedback with a final question and referral route.
+15. Applied. Start with a blank trail and elicit water and pace reasons.
+16. Applied. Secure writers check the original dated result instead of another delay.
+17. Applied. Integrated the source and harm judgment and the care plan.
+18. Applied. Both partners draw both routes and compare access.
+19. Applied. Split the mosaic and camper scenes into short sentences.
+20. Applied. Added review labels for secrets, coping, vaccine, checkup and screening and flagged vaccine sourcing.

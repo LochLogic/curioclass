@@ -66,3 +66,25 @@ All seven exits and 26 assessment entries have Shape notes when counting the cam
 The filtered health and physical education ledger supports the grade 2 goal, safety and friendship returns, including the optional body-safety bridge. The same-course references in field 8 are labeled planned only. I compared the indicator and outcome references with the [2024 standards](https://shapeamerica.org/standards/health/new-he-standards/) and the 2021 modules for [personal health](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_phw.pdf), [violence prevention](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_v.pdf), [relationships](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_sh.pdf) and [activity](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_pa.pdf).
 
 The review covers plans and projected minutes for 30 children. I checked only the questioned days.csv rows for 29, 30 and 35 outside the printed unit tables. Day 29 excludes units 6 and 7. Day 30 has its own year-end response duty, and day 35 has a five-minute retrieval opener. The receiving lesson schedules on 30 and 35, the incoming day 21 papers, final print loads, local supervision and actual classroom timing could not be verified from this set. No day files or source CSVs were opened.
+
+## Fixes applied (2026-12-28)
+
+1. Applied. E23 returns before day 24 directions. Day 25 receives just the assessment.
+2. Applied. Day 25 gives Nell four minutes and the prior assessment five within 30.
+3. Applied. Added a goal and purpose variant to A.
+4. Applied. Day 34 opens with a private E33 correction prioritizing safety.
+5. Applied. Read the cue in the opening. Both ends budget two 45-second turns and 30 seconds for switching and filing.
+6. Applied. Moved the safe list and coaching before the solo draft.
+7. Applied. Trace both ideas during the paired check and protect the entire reading minute.
+8. Applied. Distinguished grade 2 Bea and Kit from the planned Dee variation.
+9. Applied. Timed the supervised unit 4 alternatives on both days.
+10. Applied. The radio revision shows the practice cue and helper for every child.
+11. Applied. The second rhythm now rehearses two further safety choices with partners.
+12. Applied. Gave each camp judgment an ask and shape. Supply Ciel’s initial placement.
+13. Applied. Luz’s map shows who can hear. Reserve the private method for Jo.
+14. Applied. Keep the library open and test the reminder at an earlier stop.
+15. Applied. Integrated decisions and reasons for Dena, Caro, Min, E31 and E32.
+16. Applied. One annotated week carries the resource, dated check and four linked safety reasons.
+17. Applied. Added Utah points 7 and 10 to field 10 for secrets and persistence.
+18. Applied. Added activity examples and hydration references with rights and identified the classroom rule.
+19. Applied. Day 31 names the earlier sequence, helper and check time.

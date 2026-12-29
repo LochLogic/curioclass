@@ -52,3 +52,19 @@ Locations without a directory are in `docs/courses/health-grades-3-to-5/`. Numbe
 - The ledger supports K to 2 sections 14.1, 13.1 and 16.1 for the boundary steps, help routines, paired message and face check. The current-band reviews are planned only as line 159 states. The day 82 notice, day 85 return and day 87 promise match the queried day rows. Day 89’s row names the year-end response only. The four minutes for this unit are specified in s21.md:89. Verify actual receipt when the response is written.
 - Fifteen pairs can work at once. Two 45-second reads and a 30-second return fit the two minutes after reading and writing. No thirty-child spoken round is required. The marking arithmetic gives 15 minutes on 86 and two 30-minute sittings on 87. No standards score is assigned.
 - The indicator and outcome IDs match the health standards text. The [consent reference](https://uwaterloo.ca/engineering-wellness-program/blog/well-being-tip-month-understanding-consent), [development guidance](https://www.healthychildren.org/English/ages-stages/teen/Pages/Stages-of-Adolescence.aspx) and [washing guidance](https://www.healthychildren.org/English/ages-stages/teen/Pages/Body-Odor-in-Teens-video.aspx) support the teaching points. I cross-checked the infection content against [HIV guidance](https://www.who.int/news-room/fact-sheets/detail/hiv-aids), [prevention guidance](https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)), the [infection definition](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/infection) and [acne overview](https://www.nhs.uk/conditions/acne/). This was a plan read. Source-row status, actual note delivery, printed load including tiles and classroom timing remain unverified.
+
+## Fixes applied (2026-12-28)
+
+1. Applied. Short 87 starts its check with facts and a separate photo priority, then one combined performance card.
+2. Applied. Restored six teaching minutes and removed the extra reader.
+3. Applied. Grouped questions on 86 and protected general answers before the check.
+4. Applied. Close the art-show retry on 87. Reserve the single 89 slot for the check.
+5. Applied. Short 86 now protects five uninterrupted solo minutes after the cue.
+6. Applied. Flag timing, washing, treatment or prevention separately and assign one gap.
+7. Applied. Added labeled evidence spaces and distinct shape notes within the four parent items.
+8. Applied. Replaced the location model with a refusal of use and ordered supplied actions.
+9. Applied. Allow the acne gloss and reserve Ren’s comparison.
+10. Applied. The prevention line asks for one message applying to both, without a method.
+11. Applied. Use met, partly and not yet for E86.
+12. Applied. Added the prior meanings and separated written from planned-only links.
+13. Applied. Flagged the separate crisis service purpose, year and rights in field 10 and the home handoff.
