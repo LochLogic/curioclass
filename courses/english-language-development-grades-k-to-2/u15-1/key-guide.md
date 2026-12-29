@@ -3,7 +3,7 @@ piece: blank
 course: english-language-development-grades-k-to-2
 unit: 15.1
 stretch: 15
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Teacher only. Keep away from students. Use the row for the entry point.
 ---
@@ -24,4 +24,4 @@ teacher_note: Teacher only. Keep away from students. Use the row for the entry p
 | 3, shared plan | 3 and 4 | Links what went wrong to the change | “We counted one twice, so we turned each card over when we used it.” | “Then we tried again” (D). |
 | 3, shared plan | 5 and 6 | Explains the change and answers why with two relevant reasons | “We crossed off each pile. Why? We could both see what was left, and neither of us would add the first pile again.” | “Because our plan worked” (D). |
 
-For the 355 and 357 sittings the spoken math examples work the same way with “27, ten more, 37, four more, 41” and “36, ten more, 46, six more, 52.” Use that day's two piles for the plan look-for.
+For beads (355 or deferred to 357, short days 354 and 355) and tickets (357, short days 357 and 358) the spoken math examples work the same way with “27, ten more, 37, four more, 41” and “36, ten more, 46, six more, 52.” Use that day's two piles for the plan look-for.
