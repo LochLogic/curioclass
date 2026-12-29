@@ -1248,28 +1248,28 @@ s06-P111-8,7744 on both sides,(11*8)**2,7744,N,Squares the leading eleven on the
 s06-P112-10,"(16,60) pairs different positions.",,,x,Matches the first new input to the second new output.
 s06-P113-9,The point for 5 seconds goes at 5 meters.,,,x,Counts intervals without their scale.
 s06-P114-10,The upper plot starts at zero.,,,R,Drops the fixed addition at zero.
-s06-P117-4a,"Yes, any input works.",,,A,Same error on the independent practice case.
-s06-P117-4b,"Yes, equal numbers work.",,,B,Same error on the independent practice case.
-s06-P117-4c,Only 5 works.,,,C,Same error on the independent practice case.
-s06-P117-4d,x = 91,,,D,Same error on the independent practice case.
-s06-P117-4e,n + 2/3 = 18,,,E,Same error on the independent practice case.
-s06-P117-4f,Subtract 43 from h.,,,F,Same error on the independent practice case.
-s06-P117-4g,Box only b.,,,G,Same error on the independent practice case.
-s06-P117-4h,17 is joined to the digits of g.,,,H,Same error on the independent practice case.
-s06-P117-4i,13,,,I,Same error on the independent practice case.
-s06-P117-4j,39,,,J,Same error on the independent practice case.
-s06-P117-4k,"Yes, combine 5 and 19.",,,K,Same error on the independent practice case.
-s06-P117-4l,They match at 1 so they always match.,,,L,Same error on the independent practice case.
-s06-P117-4m,46,,,M,Same error on the independent practice case.
-s06-P117-4n,17424,,,N,Same error on the independent practice case.
-s06-P117-4o,71/6,,,O,Same error on the independent practice case.
-s06-P117-4p,52 → 4,,,P,Same error on the independent practice case.
-s06-P117-4q,"(5,12)",,,Q,Same error on the independent practice case.
-s06-P117-4r,0,,,R,Same error on the independent practice case.
-s06-P117-4s,8.25q = 1.5,,,S,Same error on the independent practice case.
-s06-P117-4t,65,,,T,Same error on the independent practice case.
-s06-P117-4u,b = 47,,,U,Same error on the independent practice case.
-s06-P117-4v,12^6,,,V,Same error on the independent practice case.
+s06-P117-4a,"(a) Yes, any input works. (b) All four work in both equations.",,,A,Same error on parts (a) and (b) of independent practice.
+s06-P117-4b,"(a) Yes, equal numbers work. (b) 17 works in both because equality counts.",,,B,Same error on parts (a) and (b) of independent practice.
+s06-P117-4c,(a) Only 5 works. (b) Delete every row except 8 from the table.,,,C,Same error on parts (a) and (b) of independent practice.
+s06-P117-4d,(a) x = 91 (b) x = 92 and y = 207.,,,D,Same error on parts (a) and (b) of independent practice.
+s06-P117-4e,(a) n + 2/3 = 18 (b) x + 3/5 = 39.,,,E,Same error on parts (a) and (b) of independent practice.
+s06-P117-4f,(a) Subtract 43 from h. (b) Subtract 62 from p in the first expression.,,,F,Same error on parts (a) and (b) of independent practice.
+s06-P117-4g,(a) Box only b. (b) Box c alone in both.,,,G,Same error on parts (a) and (b) of independent practice.
+s06-P117-4h,(a) 17 is joined to the digits of g. (b) 13a means attach the digits of a to 13.,,,H,Same error on parts (a) and (b) of independent practice.
+s06-P117-4i,(a) 13 (b) Fill 17 and 14.,13|17|14,13|17|14,I,Same error on parts (a) and (b) of independent practice.
+s06-P117-4j,(a) 39 (b) 12(7m + 60) and 12(8m + 132).,39|60|132,39|60|132,J,Same error on parts (a) and (b) of independent practice.
+s06-P117-4k,"(a) Yes, combine 5 and 19. (b) 43t and 59t.",5+19|8+14+5+16|12+11+9+27,24|43|59,K,Same error on parts (a) and (b) of independent practice.
+s06-P117-4l,(a) They match at 1 so they always match. (b) The match at 1 alone proves equivalence.,,,L,Same error on parts (a) and (b) of independent practice.
+s06-P117-4m,(a) 46 (b) 36 for the first power.,23*2|12*3,46|36,M,Same error on parts (a) and (b) of independent practice.
+s06-P117-4n,(a) 17424 (b) Both expressions give 9216.,(11*12)**2|(8*12)**2,17424|9216,N,Same error on parts (a) and (b) of independent practice.
+s06-P117-4o,(a) 71/6 (b) 516 by adding 37 and 6 first.,F(17+54;6)|(37+6)*12,71/6|516,O,Same error on parts (a) and (b) of independent practice.
+s06-P117-4p,(a) 52 → 4 (b) Draw all arrows toward h.,,,P,Same error on parts (a) and (b) of independent practice.
+s06-P117-4q,"(a) (5,12) (b) (55,5), (77,7), (99,9).",,,Q,Same error on parts (a) and (b) of independent practice.
+s06-P117-4r,(a) 0 (b) Both start at zero.,,,R,Same error on parts (a) and (b) of independent practice.
+s06-P117-4s,(a) 8.25q = 1.5 (b) 9.35q = 1.1 and 14.85q = 1.35.,,,S,Same error on parts (a) and (b) of independent practice.
+s06-P117-4t,(a) 65 (b) 2400 and 5400.,65|32*75|45*120,65|2400|5400,T,Same error on parts (a) and (b) of independent practice.
+s06-P117-4u,(a) b = 47 (b) x = 83 and y = 91.,,,U,Same error on parts (a) and (b) of independent practice.
+s06-P117-4v,(a) 12^6 (b) 15^4 and 14^6.,,,V,Same error on parts (a) and (b) of independent practice.
 s06-P117-3a,All three trials are true.,,,A,Error on the marked contrast.
 s06-P117-3b,The two numbers can be equal.,,,B,Error on the marked contrast.
 s06-P117-3c,"Only n = 2 gets an output, 14.",,,C,Error on the marked contrast.

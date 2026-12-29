@@ -23,6 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
-**On your own. Wait for the signal.** [[s06-P117-4u]]
+**On your own.** Wait for the signal. Use the blank back.
 
-{tall}
+[[s06-P117-4u]]
