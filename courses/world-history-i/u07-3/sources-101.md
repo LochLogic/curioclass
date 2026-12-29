@@ -9,9 +9,9 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 
 Invented reviews. One cites an earlier catalog. One relies on a visitor’s memory. Trace the written source.
 
-## Names
+## A history of Italy
 
-In 1550 Vasari described artistic renewal as rinascita, or rebirth. In 1855 Michelet used Renaissance for a historical period. Burckhardt later developed a broad interpretation of Italian culture. Art history essay from the Getty and A Short History of the Italian Renaissance.
+In 1860 Jacob Burckhardt published a history examining Italian culture of the 1400s and 1500s. A Short History of the Italian Renaissance.
 
 ## Authorship
 

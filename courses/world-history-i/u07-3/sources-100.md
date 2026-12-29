@@ -13,14 +13,16 @@ Leonardo da Vinci sketched breathing equipment for a diver. A notebook can prese
 
 Michelangelo carved David from marble. He also painted the Sistine Chapel ceiling. Florence’s Accademia and the Metropolitan Museum of Art.
 
-Christine de Pizan wrote in France. In The Book of the City of Ladies she imagines a city to defend women’s abilities. King’s College history.
+In France around 1404 to 1405, Christine de Pizan wrote The Book of the City of Ladies. Among the residents of her imagined city are women who ruled kingdoms. King’s College history.
 
-Erasmus used humor to criticize behavior in Praise of Folly. He also compared religious texts in Greek. Stanford philosophy history.
+In Erasmus’s Praise of Folly, Folly jokes that escaping a maze would be easier than following some scholars’ arguments. Erasmus also compared religious texts in Greek. Stanford philosophy history.
 
 Dürer engraved Melencolia I in 1514. A plate could produce many impressions. He traveled to Italy and studied human proportions, the sizes of body parts in relation to one another. Metropolitan Museum of Art.
 
-In your notebook give each maker a line. Link a choice of medium to an audience. Trace one route by travel or print.
+Italian work includes Leonardo’s designs and Michelangelo’s David in Florence. Northern European examples include Christine in France, Erasmus from the Low Countries and Dürer in Nuremberg.
 
-## Last five minutes
+## Open for the model
+
+In 1550 Vasari used rinascita, or rebirth, for artistic renewal. In 1855 Michelet used Renaissance for a historical period. Getty art history essay and A Short History of the Italian Renaissance.
 
 Invented example. Who cares that a second edition exists? A scholar can compare readings. A historian of printing might study demand. Neither knows the number of readers from one copy.

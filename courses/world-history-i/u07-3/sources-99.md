@@ -13,7 +13,7 @@ Invented. A monastery holds a copy in 1420 and lends it to a teacher in 1421. Ma
 
 Medieval translators brought philosophical writing in Arabic into Latin. Scholars writing in Arabic had translated and extended earlier Greek thought. Stanford philosophy history.
 
-In 1397 Manuel Chrysoloras, a Byzantine scholar, began teaching Greek in Florence. History of Greek teaching in Renaissance Italy.
+In 1396 a student studied Greek with Manuel Chrysoloras in Byzantine Constantinople. In 1397 Chrysoloras began teaching Greek in Florence. History of Greek teaching in Renaissance Italy.
 
 ## Who gained access?
 

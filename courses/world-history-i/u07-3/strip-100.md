@@ -7,7 +7,7 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Northern contribution
 
-How did one Northern European maker contribute through a specific work or technique?
+An invented school outside the maker’s city wants to study a work without visiting its maker. Name a Northern European maker and work. How could its form help it reach the school?
 
 __________________________________________
 

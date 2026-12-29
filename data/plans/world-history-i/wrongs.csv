@@ -650,7 +650,7 @@ s07-X98,All routes stopped in 1453.,,,D,Return privately. Revisit keyed movement
 s07-X98,Only farming could fund art.,,,K,Return privately. Revisit keyed movement and finance across both regimes including Asia | payment via profit or credit.
 s07-X99,Faith had to disappear.,,,E,Return privately. Revisit classical study and human capacities | funding | both transmission paths | compatibility with faith.
 s07-X99,There were no earlier scholars.,,,M,Return privately. Revisit classical study and human capacities | funding | both transmission paths | compatibility with faith.
-s07-P100,No one studied texts before Erasmus.,,,M,Return privately. Revisit one maker linked to a supported contribution.
+s07-P100,No one studied texts before Erasmus.,,,M,Return privately. Link an earlier resource to a maker’s work and show how a copy could reach the school.
 s07-X100,The drawing proves Europeans invented knowledge unaided.,,,M,Return privately. Revisit Leonardo | observation linked to design | limit.
 s07-P101,Earlier writers never noticed any renewal.,,,N,Return privately. Revisit two correctly timed meanings.
 s07-X101,Fame settles it.,,,F,Return privately. Revisit own question | both details tied to changing audiences or values | limit.
@@ -711,7 +711,7 @@ s07-P99-2,Both groups only stored books.,,,M,Revisit a scholarly action on each 
 s07-P99-3,Nobody in Florence could study before bankers paid for libraries.,,,M,"Revisit a named resource, dated comparison and supported continuity."
 s07-P100-1,The lettering travels without a carrier.,,,x,Revisit the teacher as carrier.
 s07-P100-2,Both authors merely list titles.,,,x,Revisit a distinct purpose for each author.
-s07-P100-3,All five makers used a single carved statue to reach their readers.,,,x,Revisit five named choices linked to possible effects and one regional connection.
+s07-P100-3,All five makers used a single carved statue to reach their readers.,,,x,Match each maker’s medium to what that particular audience could do. Trace one link across regions.
 s07-P101-1,Lise invented the entire technique and printed every view.,,,M,Revisit the adaptation and a limit on completion.
 s07-P101-2,A visitor’s memory is the written record.,,,x,Revisit the first review or its catalog.
 s07-P101-3,Two headings always mean two independent witnesses.,,,x,Revisit shared origin and its consequence for confirmation.
@@ -738,3 +738,5 @@ s07-P98-13,Both could serve because both live in the republic.,,,L,"Place each h
 s07-P98-14,Florence sent ships from its own harbor.,,,K,Locate the inland city. What could its bankers supply?
 s07-P99-D3,Silk trade ended with the conquest.,,,D,Place both dates relative to the change of rule.
 s07-P99-K3,The advance is a guaranteed gain.,,,K,Trace the debt and what might remain after costs.
+s07-P99-4,Both verbs mean the same thing.,,,x,Test whether someone could stay silent under each wording.
+s07-P100-4,Drawing the device proves it was built.,,,x,Separate the proposed parts from evidence that someone built them.
