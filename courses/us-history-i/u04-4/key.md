@@ -28,12 +28,12 @@ Accept equivalent evidence. Error Y shows this response: Writing automatically e
 
 ## s04-X63
 
-a. Both accounts describe seizing weapons from storage. Neither establishes each person’s intent or independence of the reports. b. Both put abolition into public policy at different stages. Neither proves enforcement in every district. c. Turner links Hark to preparations and the court treats Hark as involved. The conviction alone cannot verify the meal or Hark’s reasons. d. Both locate a safety check at the box by knocking, from inside and outside. They cannot establish what happened at each earlier stop. e. The Maryland gathering was broken up and Virginia law authorized interference with group instruction. Neither demonstrates how often such intervention succeeded.
+a. Both accounts describe seizing weapons from storage. Neither establishes each person’s intent or independence of the reports. b. Article II grants freedom and the history dates abolition in the north to August 1793. Both support a northern emancipation proclamation. How was it enforced locally? c. Turner places Hark firing in the yard and Ridley reports Hark admitting he went with the group. Both place him at Dr. Blunt’s. Did Hark fire for the reason Turner gives? d. Both locate a safety check at the box by knocking, from inside and outside. They cannot establish what happened at each earlier stop. e. Johnson recalls taking her son’s hand to leave and Williamson reports her going ashore despite Wheeler’s appeals. Both describe her refusal to stay aboard. What had she planned before boarding?
 
 Accept equivalent evidence. Error K shows this response: Two accounts prove every motive.
 
 ## s04-X64
 
-The log places both guests there that night. They reached shelter together, without confirmation of every earlier step or motive.
+The May 6 log names both companions arriving together. It supports their joint arrival at that shelter that night. Earlier travel remains unconfirmed.
 
 Accept equivalent evidence. Error V shows this response: There are two papers. Error H shows this response: The log confirms every motive.

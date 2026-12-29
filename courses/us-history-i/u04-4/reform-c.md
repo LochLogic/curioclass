@@ -17,6 +17,6 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 5. Roberts v. Boston, 1850, summarized from the Smithsonian. The court sustained separate schooling after a Black family sought admission to a closer white school.
 
-6. Virginia Commonwealth University, Smithsonian, Illinois and University of Houston histories. Mann promoted public support. Conflict over religious instruction persisted. Protests helped end legal school segregation in Massachusetts in 1855. Literacy widened newspaper readership. American magazines numbered about 100 in 1825 and 600 in 1850. Printing changes also mattered. Can the dates establish Mann’s contribution alone?
+6. Virginia Commonwealth University, Smithsonian, Illinois and University of Houston histories. Mann promoted public support. Conflict over religious instruction persisted. Protests helped end legal school segregation in Massachusetts in 1855. American magazines numbered about 100 in 1825 and 600 in 1850. Steam presses cut printing costs in the 1830s. Historians suggest rising literacy may have expanded newspaper readership. Can the figures isolate Mann’s contribution? Explain using evidence from this file.
 
 Historical quotations are public domain. Other entries summarize the named records. Use the final entry as context.

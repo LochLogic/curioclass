@@ -21,7 +21,7 @@ d. Access, Clerc, 1818
 
 e. Conscience, Fuller, 1845
 
-Trace a demand from a history of Seneca Falls to the 1848 Declaration.
+Which earlier record supports the historian’s statement about schooling in inquiry b? Mark its entry number.
 
 Keep three primary records and scholarly context. Add or substitute a missing voice. Cite maker, title, year and line.
 
@@ -32,6 +32,6 @@ Keep three primary records and scholarly context. Add or substitute a missing vo
 | | | | |
 | | | | |
 
-Gap ___ Next search ___
+On loose paper name a gap and search lead. What finding could change your choice, and how?
 
 Begin 100 words linking evidence to your question.

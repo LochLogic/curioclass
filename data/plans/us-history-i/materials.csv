@@ -190,7 +190,7 @@ research-d 4.4,63,63 64 68,private folder,student,courses/us-history-i/u04-4/res
 ticket-63-d 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticket-63-d.md
 research-e 4.4,63,63 64 68,private folder,student,courses/us-history-i/u04-4/research-e.md
 ticket-63-e 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticket-63-e.md
-sources-64 4.4,64,64 65 68 70 71,private folder,student,courses/us-history-i/u04-4/sources-64.md
+sources-64 4.4,64,64 65 68 70 71,teacher file,room,"courses/us-history-i/u04-4/sources-64.md | One room master. Use it as the reference for feedback labels at return, revision, scoring and results. Each student retains the five fields on the numbered resistance analysis."
 sources-65 4.5,65,65 66 69 71,private folder,student,courses/us-history-i/u04-5/sources-65.md
 sources-66 4.5,66,66 67 69,private folder,student,courses/us-history-i/u04-5/sources-66.md
 sources-67 4.5,67,67 69 71,private folder,student,courses/us-history-i/u04-5/sources-67.md
@@ -204,14 +204,14 @@ key 4.2,55,55 56,teacher file,room,courses/us-history-i/u04-2/key.md | One priva
 opener 4.3,57,57 58 59 60,teacher file,room,courses/us-history-i/u04-3/opener.md
 key 4.3,57,57 58 59,teacher file,room,"courses/us-history-i/u04-3/key.md | One private teacher copy. Keep out of student folders, packets and home sets."
 opener 4.4,60,60 61 62 63 64,teacher file,room,courses/us-history-i/u04-4/opener.md
-key 4.4,60,60 61 62 63 64,private folder,student,courses/us-history-i/u04-4/key.md
+key 4.4,60,60 61 62 63 64,teacher file,room,courses/us-history-i/u04-4/key.md | One private copy. Exclude from student and home packets.
 opener 4.5,65,65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-5/opener.md
 key 4.5,65,65 66 67 68 69 70 71,private folder,student,courses/us-history-i/u04-5/key.md
 record 4.1,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-1/record.md
 unit 4 paper supplies,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 71,desk,student,"Pencil, loose paper, strip, timeline, private folder and half slips."
 unit 4 question board,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69,wall,room,Cover prompts before assessment. Use hand copies without a projector.
 unit 4 family note,51,51,home,student,English and Spanish.
-resistance analysis,63,63 64 65 68 70 71,private folder,student,"Written feedback day 65, revision day 68, scored day 70."
+resistance analysis,63,63 64 65 68 70 71,private folder,student,"Keep the numbered draft with its copied sources-64 feedback area and priority. Return written feedback day 65, revise day 68, score day 70 and return day 71."
 reform paper,56,56 57 61 65 66 67 68 69 70 71,private folder,student,"Feedback day 67, revision day 69. Score on 71 or after writing day 75."
 assessment paper,70,70 71,teacher file,student,Fresh student page plus separate unseen insert.
 process cue,69,69 70 71,private folder,student,"Folded process note, no content before the assessment."

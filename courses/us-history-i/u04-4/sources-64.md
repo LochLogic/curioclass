@@ -11,9 +11,9 @@ Invented for practice. A class gave the archive three notebooks. A caption says 
 
 On separate paper complete your 300 to 450 word investigation. State your question. Situate a claim about a condition of enslavement and how people acted. Use two primary records and the context account. Cite specific lines. Explain the agreement and whether one depends on the other. Identify a limit on your conclusion.
 
-Mark your strongest detail and bracket the claim it supports. Hand in this practice version.
+Mark your strongest detail and bracket the narrowest conclusion it warrants. Hand in this practice version.
 
-Written feedback for return on day 65
+Copy these labels into a numbered space on your draft for day 65 feedback.
 
 Claim ___
 

@@ -13,8 +13,8 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 3. Bridgman’s own pencil journals and letters, nineteenth century, described in the same archive. Her square handwriting documents a means of communicating beyond spoken language.
 
-4. Dorothea Dix, Massachusetts memorial, 1843. “I come to present the strong claims of suffering humanity.” She challenged authorities who held people in jails in poor conditions. Compare her description of custody with her request for intervention.
+4. Dorothea Dix, Massachusetts memorial, 1843. “I come to present the strong claims of suffering humanity.” She described poor jail conditions and asked legislators to investigate unjust confinement. How does her request address her complaint? Whose account could test her description of custody, and how?
 
-5. National Park Service, Gallaudet University and University of Pennsylvania histories. Clerc spread signed instruction. Howe promoted raised letters for blind students and founded a school for intellectual disabilities in 1848. Reformers challenged neglect. Custodial practices could restrict choice even where care expanded. Compare access with the schooling demands at Seneca Falls. The reports cannot establish residents’ consent. Where is the voice of an official defending existing practice?
+5. National Park Service, Gallaudet University and University of Pennsylvania histories. Clerc spread signed instruction. Howe promoted raised letters for blind students and founded a school for intellectual disabilities in 1848. Reformers challenged neglect. Custody could restrict choice. These reports cannot establish residents’ consent. Compare one educational opportunity here with the Seneca Falls Declaration of Sentiments (1848), which protested barriers to thorough education for women.
 
 Historical quotations are public domain. Other entries summarize the named records. Use the final entry as context.
