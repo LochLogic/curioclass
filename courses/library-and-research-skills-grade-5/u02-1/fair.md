@@ -2,15 +2,15 @@
 piece: blank
 course: library-and-research-skills-grade-5
 unit: 2.1
-version: draft 2
+version: draft 3
 credit: Curio Class
 ---
 # Harbor fair
 
 <style>
-body.student { line-height: 1.15; }
-.student h2 { margin: .32em 0 .12em; }
-.student p, .student table { margin: .2em 0; }
+body.student { line-height: 1.12; }
+.student h2 { margin: .24em 0 .08em; }
+.student p, .student table { margin: .13em 0; }
 .student th, .student td { height: auto; padding: .08em .3em; }
 .student table:nth-of-type(2) td { height: 1.8em; }
 .student .foot { margin-top: .35em; }

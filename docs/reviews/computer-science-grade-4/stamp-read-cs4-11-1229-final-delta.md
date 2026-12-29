@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Final signature after the fold-in wording change.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:computer-science-grade-4:1.1": {"docs/courses/computer-science-grade-4/u01-1.md": "a0c121914e49d7a3", "courses/computer-science-grade-4/u01-1/cart.md": "e051e5eae628824b", "courses/computer-science-grade-4/u01-1/check.md": "8434e90144a34d43", "courses/computer-science-grade-4/u01-1/club.md": "a12f668cfb5f65f5", "courses/computer-science-grade-4/u01-1/family.md": "27b05fca6a0322e5", "courses/computer-science-grade-4/u01-1/fresh.md": "beb534016db664e1", "courses/computer-science-grade-4/u01-1/key-practice.md": "1a5003bdfdb73bfa", "courses/computer-science-grade-4/u01-1/life.md": "6d6936ad6f95766f", "courses/computer-science-grade-4/u01-1/monitor.md": "8af0aa4f86d0f791", "courses/computer-science-grade-4/u01-1/opener.md": "73dbded2618dfd8f", "courses/computer-science-grade-4/u01-1/pad.md": "a4062dd5c8a577da", "courses/computer-science-grade-4/u01-1/record.md": "1fee9bc6d3eff541", "courses/computer-science-grade-4/u01-1/repair.md": "9c5557b2f064af19", "courses/computer-science-grade-4/u01-1/results.md": "a67c89c25ecafc5a", "courses/computer-science-grade-4/u01-1/retry-states.md": "6c070b729f619960", "courses/computer-science-grade-4/u01-1/station.md": "970e6c2afa2bf6be", "courses/computer-science-grade-4/u01-1/studio.md": "b766efe9172c83cd"}, "day:computer-science-grade-4:6": {"courses/computer-science-grade-4/u01-1/d006.md": "b1541ce590ed1e86"}} -->

@@ -7,7 +7,7 @@ credit: Curio Class
 ---
 # Harbor records
 
-Invented for practice.
+Folder number ______ • Invented for practice.
 
 Search result for harbor • boats only
 
@@ -60,7 +60,9 @@ Scenic view • bell tower beside a pier
 
 Keeper’s tally • noon signal II
 
-What each reveals __________________
+What each reveals ____________________________________________
+
+________________________________________________________
 
 ### Outside record
 
@@ -74,8 +76,8 @@ Noon signal • two rings
 
 Listener’s sheet • same noon signal II
 
-Mark ______ Evidence __________________
+Mark ______ Evidence ____________________________________
 
 Suppose the listener counted only the next signal instead.
 
-New mark ______ Why? __________________
+New mark ______ Why? ____________________________________

@@ -41,8 +41,8 @@ Keep every flag. Count exit errors in the lower two piles. Teach the largest gro
 **Day 57 handoff.** Keep the choice and complete menu with the question for day 61. Use the ticket for G or V. Include J and U from the strip regardless of ticket pile.
 
 - G. For a missing setting or clue, connect raised letters with vision education. Invented for practice, based on the institutional histories in sources-56. A teacher explains a written passage in sign language. Which access need does this lesson suggest? How does the explanation help? Accept hearing access because pupils can follow the explanation visually without hearing speech.
-- J. For overlooking the locked ward, mark restricted departure. Residents need the director’s permission to visit home. Who controls leave? The director does.
-- U. For a missing judgment and action link, trace tax refusal to opposition to state violence. A clerk refuses an unjust order on principle. How did judgment affect action? Conscience prompted resistance.
+- J. For overlooking the locked ward, mark restricted departure. Use the case on day 57.
+- U. For a missing judgment and action link, trace tax refusal to opposition to state violence. Use the case on day 57.
 - V. For a missing link or unused lead, trace the lead to another reform. A meeting report lists speakers from abolition and suffrage campaigns. Ask a question linking the campaigns that this report could answer. Accept, for example, which speakers represented both campaigns at the meeting.
 
 Recheck methods individually at day 56’s exit with the petition. For misses write “Link method to aim” for day 65’s regional chart. If using the case, read its credit. “Invented for practice, based on City Newspapers. A reformer buys advertising space against slavery. What could the purchase accomplish?” Accept reaching new readers to persuade them. On day 57 during exit distribution ask independently whether a free child barred from a local school had equal access and why. Expect freedom alongside exclusion. For misses write “Freedom could coexist with exclusion.” Apply this to control over movement after emancipation in day 58’s chart.

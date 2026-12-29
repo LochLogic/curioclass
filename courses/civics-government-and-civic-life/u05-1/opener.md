@@ -7,6 +7,6 @@ credit: ours
 ---
 # Section 5.1 • Who can take part?
 
-Send the family note on day 64. Keep the corrected participation work handy. Run the private retry while classmates consider the claim about voters. Invite the returning group into that question before modeling. Legal membership says nothing about worth. Never ask for anyone’s status or simulate an application. Use only supplied conditions. Mark when a rule takes effect, then ask when proof arrives.
+Send the family note on day 64. Keep the corrected participation work handy. Run the private retry while classmates consider the claim about voters. Invite the returning group into that question before modeling. Legal membership says nothing about worth. Never ask for anyone’s status or simulate an application. If a student brings up a family’s situation, listen kindly, ask nothing further and return to the invented case. Use only supplied conditions. Mark when a rule takes effect, then ask when proof arrives.
 
 Say that fictional records are invented for practice. Students may pass in public talk. If more than a third miss, teach the contrast to everyone. Otherwise meet the largest group and write a short cue for each other miss. One adult can take the partner turn.

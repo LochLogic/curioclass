@@ -1214,7 +1214,7 @@ math-grade-6,u06-5,113,case,Cart readings,review of math-grade-6 u02-2 [Cart rea
 math-grade-6,u06-5,113,term,constant speed,review of math-grade-6 u02-2 [constant speed]. planned only. Day 113. Connect meters in a second to a multiplier.; review of math-grade-6 u03-4,written,no
 math-grade-6,u06-5,113,term,rate,review of math-grade-6 u02-2 [rate]. planned only. Day 113. Connect meters in a second to a multiplier.; review of math-grade-6 u03-2,written,no
 math-grade-6,u06-5,113,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Day 113. Connect meters in a second to a multiplier.; review of math-grade-6 u06-4,written,no
-math-grade-6,u06-5,114,term,percent,review of math-grade-6 u03-3 [percent]. planned only. Day 114. Retrieve one quarter of 92.; review of math-grade-6 u06-4,written,no
+math-grade-6,u06-5,114,term,percent,review of math-grade-6 u03-3 [percent]. planned only. Day 114. Retrieve one quarter of 164.; review of math-grade-6 u06-4,written,no
 math-grade-6,u06-5,112,term,standard algorithm,review of math-grade-6 u05-1 [standard algorithm]. planned only. Days 112 to 114. Divide and add decimals.; review of math-grade-6 u06-4,written,no
 math-grade-6,u06-5,112,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Days 112 to 114. Divide and add decimals.; review of math-grade-6 u06-4,written,no
 math-grade-6,u06-5,113,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Day 113. Divide 1932 by 28.; review of math-grade-6 u06-4,written,no
@@ -1230,8 +1230,8 @@ math-grade-6,u06-5,113,routine,Trace a row to its point,Day 113. Follow the hori
 math-grade-6,u06-5,113,routine,Compare the start and one step,Day 113. Interpret the output at zero separately from the change per unit.,written,
 math-grade-6,u06-5,112,case,Three mixed relationship openings,"Days 112 to 114. Scale 13 to 17, read a cart rate and find a quarter before algorithm feedback.",written,
 math-grade-6,u06-5,112,case,Cold-cup observation,Day 112. Read a dated time and temperature pair only if the science day 19 record is available. Do not fit a rule.,written,
-math-grade-6,u06-5,112,case,Eight dollars per hour,Day 112. Fallback and equation work for zero through three hours. Invented for practice.,written,
-math-grade-6,u06-5,112,case,Three times and six more,Days 112 and 113. Contrast multiplication with a fixed addition and link to separate plots.,written,
+math-grade-6,u06-5,112,case,Eight dollars per hour,Day 112. Model zero through three hours. Recover the missing entries at five hours and 56 dollars. Invented for practice.,written,
+math-grade-6,u06-5,112,case,Three times and six more,"Day 112 retrieves three times, derives four times independently and compares with six more. Day 113 links separate plots to rules.",written,
 math-grade-6,u06-5,113,case,Two speed matches,Day 113. Sort rows for five and seven meters per second. Invented for practice.,written,
 math-grade-6,u06-5,114,case,Torn table and hidden start,Day 114. Restore the row before four and a vertical start of eleven.,written,
 math-grade-6,u06-5,114,case,Two ways to reach twelve,Day 114. Six times two and eight more than four.,written,
@@ -2029,3 +2029,4 @@ math-grade-6,u06-6,117,none,Unit 6 feedback and individual retry,Return the grap
 math-grade-6,u06-4,108,case,Nine dots per row,Invented for practice. Check a nine-by-nine dot square and nine layers by division during the day 107 repair.,written,
 math-grade-6,u06-4,109,case,Grouping two fractional cubes,Group the first or last pair for the cubes of 2/7 and 4/7 during the day 108 repair.,written,
 math-grade-6,u06-4,111,case,A shortcut with eleven and eight,Compare 11 × 8^2 with (11 × 8)^2 and justify a valid regrouping during the day 110 repair.,written,
+math-grade-6,u06-5,112,case,Six-seat tables,Invented for practice. Recover seats for four tables and tables for thirty seats without changing the input.,written,
