@@ -42,7 +42,7 @@ Approved by Cory 2026-12-21, after the cleanroom review. The working plan, job q
 | Phase | What | Ends when |
 |---|---|---|
 | 1. Repair the base | Lesson publishing, public facts, checks, the lane pull requests, wrong facts, better writing rules, a planted-fault test | The queue's J1 to J7 are done and live |
-| 2. New days and course fixes | Science 7, World Geography I, ELA 6 and math 4, one pilot section each before going wide; the backlog's course fixes beside them | Runs on; about half of every pool |
+| 2. New days and course fixes | New lessons through the lanes, lowest grade first; the backlog's course fixes beside them | Runs on; about half of every pool |
 | 3. Tools study and site | A full study of what needs a tool, how tools teach, and how they are organized and built; search, link previews, sample packets | Cory approves a tool design |
 | 4. Regular work | Close open work first, then lessons, the approved tools and the site at a steady weekly pace | Standing |
 
@@ -60,8 +60,8 @@ align up (AGENTS.md).
 2. **Section plans and days, a grade at a time**, with the key loop from the start (COURSE-RUN stages 5 and 6).
 3. **Each course's finish** (stage 7): one assessment plan, a coherence pass, art and voice, the tools its sections
    name, the final reads, the owner's sign-off. Before any course goes live: later.csv L101.
-4. **The other subjects' layers** from the kit, serially by grade band: unit plans are written; sections now; days
-   once the owner lifts the hold.
+4. **The other subjects' layers** from the kit, serially by grade band: unit plans are written;
+   sections and days are under way (the day hold ended 2026-12-15).
 
 | Subject | Done | Next |
 |---|---|---|
@@ -79,7 +79,7 @@ align up (AGENTS.md).
 |---|---|---|
 | 1. Foundation | What Curio Class is for, the promises, the bar | docs/FOUNDATION.md |
 | 2. Standards | What must be learned; not ours to change | data/standards/ |
-| 3. Approach to teaching | How students learn here and why | docs/APPROACH.md and a page per subject (science and social studies owed, later.csv L27) |
+| 3. Approach to teaching | How students learn here and why | docs/APPROACH.md and a page per subject  |
 | 4. Progressions | What each grade owns, assumes and hands on | data/progressions/ |
 | 5. Frame, scope and sequence | What a course is; every day of its year in order | docs/courses/<course>/, data/plans/<course>/days.csv |
 | 6. Unit and section plans | The checks written first, what each day is for | docs/courses/UNIT-PLAN.md; docs/courses/<course>/ |
@@ -172,8 +172,8 @@ curriculum is written and at least 75 percent of the instruments the written day
 
 - **First course live:** science K to 3, on Cory's word, noindex until all curriculum is written.
 - **Any time:** dark mode, a request page for teachers.
-- **Before launch:** the credits and attribution wording, with one full credits list in one place (later.csv L21;
-  Lemay asked for a recommendation across the structure), the Front Office banner and noindex (L70), and whether to
+- **Before launch:** the credits and attribution wording, with one full credits list in one place (Lemay asked for a
+  recommendation across the structure), the Front Office banner and noindex (L70), and whether to
   publish a year-at-a-glance page per grade (L18).
 - **Front Office readability, held** (Lemay, 2026-12-12: "lets hold B and C for a while"). Done the same day: the
   Front Office splits each unit's "What students learn" cell into labelled parts (how it is checked, materials, not in

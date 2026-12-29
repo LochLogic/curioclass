@@ -1,5 +1,8 @@
 # How a course gets made: the path as it stands, last changed 2026-11-22
 
+> **Record, not current (2026-12-29):** why the core was planned top down. docs/COURSE-RUN.md is how a course runs now, and
+> docs/HANDOFF.md holds the current state.
+
 The path is judged against the end goal, FOUNDATION 1 (a teacher can run any course from the first day to the last,
 free, and it would stand up to a state adoption review), and the bar (quality over speed and over saved work).
 Changes to existing work are allowed where they teach better. The decisions behind it are in

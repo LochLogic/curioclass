@@ -25,24 +25,24 @@ written: every core course from kindergarten to grade 5, ELA 6, science 6 and 7,
 | Part written | Lessons | Next |
 |---|---|---|
 | Science 8 | 159 of 160 | day 122, the strawberry lab: goggles or the paper version (later.csv L297) |
-| Health K to 2 | 82 of 84 | its last two days |
+| Health K to 2 | 82 of 84 | days 83 and 84 |
 | Career 9 to 12 | 94 of 96 | days 44 and 66; what each must do is in the whole-plan read of 2026-12-29 |
 | ELD K to 2 | 378 of 480 | units 17 to 20 |
-| SEL K to 2 | 136 of 192 | section 14.2 (day 140); held out of pull requests until 14.2 and 14.3 are signed |
-| Biology | 121 of 160 | section 8.3; section 7.1 waits for days 97 and 98 |
+| SEL K to 2 | 136 of 192, and 11 unsigned drafts | section 14.2 (day 140); held out of pull requests until 14.2 and 14.3 are signed |
+| Biology | 121 of 160 | section 8.3; days 97 and 98 (7.1); days 124 on |
 | World History I | 121 of 160 | section 8.1 |
 | Math 6 | 117 of 160 | section 6.6, then unit 7, which opens math 7 unit 2 and math 8 |
 | US History I | 92 of 160 | section 4.5 |
 | Civics | 76 of 160 | sections 5.3 and 5.4 |
 | World Geography II | 62 of 160 | unit 6 |
 | World History II | 53 of 160 | section 4.3 |
-| ELA 7 | 30 of 160 | day 57, then section 3.1 |
+| ELA 7 | 30 of 160 here, 68 on lane/ela | day 57 (its story is written), then the reads of days 58 on |
 | Chemistry | 16 of 160 | unit 2 |
-| Math 7, library 5, computer science 4 | 12, 12 and 10 | sections 1.2; 3.1; 3.1 |
+| Math 7, library 5, computer science 4 | 12, 12 and 10 | section 1.2; check days 13 and 14, then 3.1; check days 11 and 12, then 3.1 |
 | Algebra II, ELA 11 | 5 each | probe sections only; they wait for earlier courses |
 
-**Answer keys:** every written unit with a finished set of pages has a passed blind read, except units still being
-written. `python -X utf8 scripts/keyread.py count` gives the live list, course check questions included.
+**Answer keys:** of 374 written units, 353 have a passed blind read and none has failed; the other 21 are still being
+written or read. `python -X utf8 scripts/keyread.py count` gives the live list, course check questions included.
 
 **Whole-plan reads (one cold read of a finished course's plans):** PE K to 2, library 4, career 9 to 12 and computer
 science 3 passed on 2026-12-29; computer science 2 had two faults, fixed the same day. The other finished courses have
@@ -129,8 +129,8 @@ The folders (the truth is the GitHub repository, branch `main`):
 
 | Folder | Branch | Who works there |
 |---|---|---|
-| `S:\CurioClass` | `main` | The owner's PC checkout (Lemay-PC): the Codex readers read it, so it stays on main and is never edited while they run |
-| `S:\CurioClass\_work\` | none (git-ignored) | The PC's working files: lane worktrees (`_work\lanes\`), the job Python (`_work\tools\`). Moved here on 2026-12-12 from `S:\CurioClass-lanes` and `S:\CurioClass-tools`; an older note may still name those. Lane scripts and the lane runbook: `_scratch\sd-lanes\README.md` |
+| `S:\CurioClass` | `main` | The owner's PC checkout : the Codex readers read it, so it stays on main and is never edited while they run |
+| `S:\CurioClass\_work\` | none (git-ignored) | The PC's working files: lane worktrees (`_work\lanes\`), the job Python (`_work\tools\`). Moved here on 2026-12-12 from `S:\CurioClass-lanes` and `S:\CurioClass-tools`; an older note may still name those. Lane runbook: docs/pipeline/shared/pc-sd-lanes/README.md |
 | `S:\CurioClass-sources` | none | Base texts and references (AGENTS.md); stays where it is |
 | `S:\CurioClass-archive` | none | Set-aside files; anything needing deletion moves to `<what>-<date>\` here |
 
@@ -142,7 +142,7 @@ sessions work in their own clone; lanes on the PC use their own clone roots. Com
 Each rule lives in one doc. Dated reports go in docs/reviews/. Retired docs leave the repository for S:\CurioClass-archive
 (INDEX.csv); docs/archive/ holds only the old roadmap histories. A doc kept for its links but no longer followed
 carries a "Record" banner at its top (2026-12-21: BUILD-PLAN, BUILD-BOARD, CONSOLIDATION-PLAN, GREEN-PLAN,
-PRODUCTION-PATH and the pre-lane pipeline notes).
+PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH had theirs added 2026-12-29).
 
 | Doc | Owns |
 |---|---|
@@ -164,6 +164,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes).
 | docs/COURSES-STATUS.md | Generated course status (course_status.py); never edit by hand |
 | docs/BUILD-BOARD.md | Generated board of the retired tool waves (board.py): a record until tool work resumes |
 | docs/SITE.md, docs/SITE-DESIGN.md | How today's site is built; where the site design is going |
+| docs/TEST-PREP-PLAN.md | The test prep idea (GED, ACT, SAT and others), saved for later |
 | docs/SUPPLY-CLOSET-PLAN.md | The Supply Closet shelves, Break Box included |
 | docs/WORKSHEETS-PLAN.md, docs/LIBRARY-PLAN.md, docs/GAMES.md | Worksheets; the Reading Room; Recess |
 | docs/ECOSYSTEM.md | How the shelves hang together |
@@ -175,11 +176,17 @@ PRODUCTION-PATH and the pre-lane pipeline notes).
 | docs/agents/*.md | Briefs for each agent role (SPEC, BUILD, REFINE, CODEX-*, DAY-WRITER and others) |
 | docs/CONSOLIDATION-PLAN.md, docs/GREEN-PLAN.md | Records: the consolidation (its open step 5 items are later.csv L131) and the green plan (read stamps replaced it) |
 | data/plans/course-list.csv | The 120 courses: id (the frame slug), subject, grade, core, term, status (data/plans/README.md) |
-| data/plans/math-4/, docs/courses/math-4/ | The grade 4 math pilot, kept blind, reconciled under later.csv L13; not a course id |
+| data/plans/math-4/, docs/courses/math-4/ | The grade 4 math pilot, kept blind, not a course id |
 
 ## Standing facts
 
-- 120 courses (118 active, 2 world languages shelved; the list is data/plans/course-list.csv); 58 in the four core subjects (52 flagged core plus 6
+- **Work kept off main on purpose:** `hold/eld-3-to-5-uncut-2026-12-22` (later.csv L267), `hold/ela-uncut-2026-12-21` and
+  `hold/math-uncut-2026-12-21` (L223), and `lane/statistics` (days 1 to 17, a one-time size test, L319).
+- **A subject held out of a combined pull request** is restored from the lead's own copy after main is merged back, or its
+  signed work is lost. Main reaches the lanes only through the lead branch.
+- **After a question is added to a day in a closed grade,** renew that day's mark.
+
+- 120 rows in data/plans/course-list.csv: 117 active courses, 2 world languages shelved, 1 folded into Economics; 58 in the four core subjects (52 flagged core plus 6
   electives), and 8 health and PE courses flagged core, so 60 flagged core in all. World languages stay in the course counts as a reminder. Every course is finished to the adoption bar;
   never call that unrealistic.
 - The blind rule: writers and first readers never open a subject's earlier planning (each brief lists the paths),
@@ -189,7 +196,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes).
   places (settled 2026-11-14, see DESK-ANSWERS). Nothing here has been tried with a student or read by a working
   teacher, and the source search, the bar drafts and the standards check rest on agent reports.
 - Codex runs by script, with no clicks: the read runner night_reads.py (docs/pipeline/shared/curriculum/codex-night/), the lanes
-  (codex_lane.py, section_run.py). Usage runs out at times; every runner stops softly and resumes where it left off.
+  (codex_lane.py). Usage runs out at times; every runner stops softly and resumes where it left off.
 - Questions for Cory go on the Review Desk (address in docs/agents/RUNBOOK.md) as question cards with a pick, and
   are said in chat too. A card's status goes from `question` to `answered`; Cory answers in a comment. Sara's
   session cannot open the Desk, so the main session places her cards. Cory wants pushback and welcomes questions
