@@ -14,7 +14,11 @@ Aluminum
 
 [unfilled place]
 
-My prediction for the missing member ____________
+My prediction for the missing member
+
+___________________________________________________________________________
+
+___________________________________________________________________________
 
 ## Forecast fold
 
@@ -24,6 +28,22 @@ The predicted density was 5.9 grams per cubic centimeter. Density compares mass 
 
 Gallium filled the gap below aluminum. Its recorded density is 5.91 grams per cubic centimeter.
 
-One match ____________   One remaining uncertainty ____________
+Forecast and density facts from the Royal Society of Chemistry’s gallium page, in our words.
 
-Claim ____________   Observation ____________   Link ____________
+One match ____________________________________________________
+
+One remaining uncertainty ____________________________________________________
+
+Claim
+
+___________________________________________________________________________
+
+Observation
+
+___________________________________________________________________________
+
+Link
+
+___________________________________________________________________________
+
+___________________________________________________________________________

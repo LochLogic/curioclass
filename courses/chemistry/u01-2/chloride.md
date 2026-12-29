@@ -12,12 +12,16 @@ credit: ours
 
 Sodium and chlorine
 
-Forecast ____________   Reason ____________
+Forecast and electron arrow
+
+{small}
+
+Reason
+
+___________________________________________________________________________
 
 ## Product fold
 
 Invented for practice. Heated sodium in chlorine produced a crystalline solid identified as NaCl with Na⁺ and Cl⁻ ions.
 
-Trace two sodium atoms and one chlorine pair into the solid. ____________
-
-How does your forecast compare? ____________
+Trace two sodium atoms and one chlorine pair into the solid in your notebook. Then compare your forecast there.

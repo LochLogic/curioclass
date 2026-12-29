@@ -30,10 +30,10 @@ Trace here. ~ water • measurement inset only
 
 Sixth century • Baekje envoys brought Buddhist texts to court.
 
-Early seventh • Shotoku sponsored temples.
+Around 607 • Suiko and Shotoku sponsored Horyuji Temple.
 
 Eighth • Nara’s great temples.
 
-Heian • Kana recorded Japanese syllables. Court poetry flourished. Murasaki Shikibu’s Tale of Genji depicted court life around the early eleventh century.
+Heian • Poets wrote Japanese court verse in kana. In Murasaki Shikibu’s Tale of Genji (early 11th century), an emperor’s son loses rank.
 
 Twelfth and thirteenth • New Pure Land and Zen schools. Shinto shrines continued interacting with Buddhist institutions.

@@ -1,3 +1,21 @@
 when,course,job,node,file,patch
 2026-12-26 03:44:50,computer-science-grade-3,013f,day:computer-science-grade-3:4,courses/computer-science-grade-3/u01-1/d004.md,docs/reviews/computer-science-grade-3/held-proposals/20261226-034500-013f.patch
 2026-12-27 03:53:31,computer-science-grade-3,022f,day:computer-science-grade-3:16,courses/computer-science-grade-3/u03-1/d016.md,docs/reviews/computer-science-grade-3/held-proposals/20261227-035333-022f.patch
+2026-12-28 03:54:30,computer-science-grade-3,036,ss:computer-science-grade-3,docs/courses/computer-science-grade-3/scope-and-sequence.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:30,computer-science-grade-3,036,unit:computer-science-grade-3:3,docs/courses/computer-science-grade-3/s03.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:30,computer-science-grade-3,036,unit:computer-science-grade-3:4,docs/courses/computer-science-grade-3/s04.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:30,computer-science-grade-3,036,section:computer-science-grade-3:1.1,courses/computer-science-grade-3/u01-1/fresh.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:30,computer-science-grade-3,036,section:computer-science-grade-3:1.1,courses/computer-science-grade-3/u01-1/profile.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:31,computer-science-grade-3,036,section:computer-science-grade-3:1.1,courses/computer-science-grade-3/u01-1/stations.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:31,computer-science-grade-3,036,section:computer-science-grade-3:1.1,docs/courses/computer-science-grade-3/u01-1.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:32,computer-science-grade-3,036,section:computer-science-grade-3:3.1,courses/computer-science-grade-3/u03-1/opener.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:32,computer-science-grade-3,036,section:computer-science-grade-3:3.1,courses/computer-science-grade-3/u03-1/shuffle.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:33,computer-science-grade-3,036,section:computer-science-grade-3:3.1,docs/courses/computer-science-grade-3/u03-1.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:34,computer-science-grade-3,036,section:computer-science-grade-3:4.1,courses/computer-science-grade-3/u04-1/record.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:34,computer-science-grade-3,036,section:computer-science-grade-3:4.1,docs/courses/computer-science-grade-3/u04-1.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:34,computer-science-grade-3,036,day:computer-science-grade-3:3,courses/computer-science-grade-3/u01-1/d003.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:34,computer-science-grade-3,036,day:computer-science-grade-3:6,courses/computer-science-grade-3/u01-1/d006.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:35,computer-science-grade-3,036,day:computer-science-grade-3:13,courses/computer-science-grade-3/u03-1/d013.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:35,computer-science-grade-3,036,day:computer-science-grade-3:20,courses/computer-science-grade-3/u03-1/d020.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:35,computer-science-grade-3,036,day:computer-science-grade-3:21,courses/computer-science-grade-3/u03-1/d021.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch
+2026-12-28 03:54:35,computer-science-grade-3,036,day:computer-science-grade-3:25,courses/computer-science-grade-3/u04-1/d025.md,docs/reviews/computer-science-grade-3/held-proposals/20261228-035524-036.patch

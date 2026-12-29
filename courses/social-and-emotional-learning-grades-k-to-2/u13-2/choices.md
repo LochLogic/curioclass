@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 13.2
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Cut each view apart. Friend looks at a clue early then guesses. Friend cuts the trail then finishes first. Choose reporting to a judge or continuing. Keep the second row covered until the first trail case. Reuse it for the optional shortcut replay.
+teacher_note: Cut each view apart. Friend looks at a clue early then guesses. Friend cuts the trail then finishes first. Choose reporting to a judge or continuing. Keep the second row covered until the first trail case.
 ---
 # Two choices
 
