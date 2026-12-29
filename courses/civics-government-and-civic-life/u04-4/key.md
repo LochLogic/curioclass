@@ -69,9 +69,9 @@ Assign by letter. Use J 1, K 2, P 3, N 4, A 8, G 9, H 10, B 11, I 12, C 13, D 14
 
 **s04-P63-5.** A matching recount weakens the claim of error by confirming the total despite the delay. A repeated mistake remains possible.
 
-**s04-P63-6.** Use the assigned part only. For a sourcing gap pair the relevant E, P or R contrast with the new campaign message. For a claim use P and the two records.
+**s04-P63-6.** Use the assigned part only. For B, assign the missed office or cap in the directory, then give 11 for transfer. Accept short labels in calendar order. For a sourcing gap pair the relevant E, P or R contrast with the new campaign message. For a claim use P and the two records.
 
-**Selection.** A needs a general election. B gives the House two years. G has Congress count separate majority votes for President and Vice President. H needs presidential nomination, Senate consent and appointment by the President. I permits life during good behavior with removal by House impeachment and Senate conviction. J leaves two elections because 19 months falls below two years.
+**Selection.** A needs a general election. B corrects the assigned entry. House 2 years, Senate 6, President and Vice President 4 each. A Cabinet secretary has no fixed constitutional term. Neither chamber has a federal constitutional term cap. G has Congress count separate majority votes for President and Vice President. H needs presidential nomination, Senate consent and appointment by the President. I permits life during good behavior with removal by House impeachment and Senate conviction. J leaves two elections because 19 months falls below two years.
 
 **Participation.** C volunteers reach voters for a party outside government. K a platform needs lawful action. D the teen’s evidence may influence officials without deciding. L the registrar alone has the stated legal grant. M fairness is a voluntary commitment here.
 
@@ -99,7 +99,7 @@ Neither endorsement appoints. For both the President nominates, the Senate conse
 
 **11** [[s04-P63-11]]
 
-One term lasts two, six and four years respectively. Neither chamber has a federal constitutional term cap.
+House 2 years, Senate 6, President 4, Vice President 4. A Cabinet secretary has no fixed constitutional term. Neither chamber has a federal constitutional term cap.
 
 **12** [[s04-P63-12]]
 

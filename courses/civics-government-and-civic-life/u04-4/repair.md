@@ -10,6 +10,11 @@ credit: ours
 <style>
 body.student:not(.large) { font-size: 12pt; line-height: 1.15; }
 body.student td, body.student th { height: auto; padding: .12em .25em; }
+body.student:not(.large) table:first-of-type { table-layout: fixed; }
+body.student:not(.large) table:first-of-type th { box-sizing: border-box; }
+body.student:not(.large) table:first-of-type th:nth-child(1) { width: 7%; }
+body.student:not(.large) table:first-of-type th:nth-child(2) { width: 29%; }
+body.student:not(.large) table:first-of-type th:nth-child(3) { width: 40%; }
 body.student h2 { break-before: page; }
 </style>
 
@@ -22,7 +27,7 @@ Invented for practice. A critic says a slow count proves error. (1) Counting end
 | A | Primary fills office. | It helps choose a nominee. | Add election. |
 | G | Congress always chooses. | Congress counts separate electoral votes. | Mark majority or fallback. |
 | H | Voters appoint judges. | President nominates, Senate consents, President appoints. | Trace both appointments. |
-| B | All serve four years. | House 2, Senate 6, President 4. | Mark terms. |
+| B | All serve four years. | House 2, Senate 6, neither with a constitutional term cap. President and Vice President 4 each. Cabinet secretaries have no fixed constitutional term. | Mark years or write “no fixed term” beside the strip. |
 | I | Judges cannot lose office. | Good behavior allows life service. | Add impeachment and conviction. |
 | J | Always two elections. | Over two inherited years allow one. | Mark boundary. |
 | C | Parties govern as branches. | They organize campaigns. | Identify outreach. |
@@ -49,7 +54,7 @@ For I, write the condition beside the strip.
 
 Close all feedback. Use your notebook. [[s04-P63-6]]
 
-**Selection.** A House primary winner claims six years. Electors give both national winners majorities. Voters endorse an Article III judge for life. A first successor acts for 19 inherited months. Correct your assigned claim or draw its route.
+**Selection.** A House primary winner claims six years. A directory lists three-year terms for every office and a two-term cap for Congress. For B, correct only the entry you missed. Electors give both national winners majorities. Voters endorse an Article III judge for life. A first successor acts for 19 inherited months. Correct your assigned claim or draw its route.
 
 **Participation.** A state party recruits volunteers for a national clean-air platform. A teen sends air data. Law assigns certification to a registrar. A reporter promises fairness. Explain the power or duty at your step.
 

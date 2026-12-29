@@ -29,7 +29,7 @@ Name ______   Invented for practice. Read your record only. Answer on the back.
 
 **10.** Voters endorse two nominees, an Article III judge and a Cabinet secretary. What puts each in office?
 
-**11.** A calendar gives a representative, senator and President six years each. Correct it and explain the congressional cap.
+**11.** A calendar gives a representative, senator, President, Vice President and Cabinet secretary six years each. Correct it and explain the congressional cap.
 
 **12.** An Article III judge claims permanent immunity after House impeachment. What could end service?
 
