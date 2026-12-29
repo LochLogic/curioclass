@@ -1213,7 +1213,9 @@ LABELS = {'chain': ('5319e7', 'Course chain: a course layer (every subject outsi
           'chain: open': ('fbca04', 'The highest layer that is not green: work and reads happen here'),
           'chain: final read': ('1d76db', 'Contributor reads passed: waits for the trusted final read'),
           'chain: blocked': ('d4d4d4', 'Waits for a layer above to turn green'),
-          'chain: queued': ('c5def5', 'Workable, but waits for the grade below to finish this layer first')}
+          'chain: queued': ('c5def5', 'Workable, but waits for the grade below to finish this layer first'),
+          'arts': ('d93f0b', 'Arts and Music courses'),
+          'gemini: next': ('e99695', 'The next Arts and Music job for Gemini: take only issues with this label')}
 # The open issue workflow (Lemay, 2026-12-08). A layer issue is outside work (label outside-ok) only while it is the
 # course's open layer, the grade below in its family has finished that layer, and the kit is ready for it: the
 # subject's profile in data/kits/subjects.csv passes scripts/kit.py's checks for that layer and the subject's pilot
@@ -1316,6 +1318,33 @@ def outside_ok(course, k, st, cache=None):
     return p is None or (p[0] == course and (_kit_subject(course), k) in kit.OUTSIDE_PILOTS)
 
 
+def gemini_job(course, k, st, ns, cache=None):
+    """The one next job Gemini takes on an Arts and Music layer issue (Lemay, 2026-12-28): (what, the command that
+    prints its brief), or None when there is nothing for it to do now. Units go in order, so it is the unit of the
+    first section or day that is not green; one that waits for Claude's final read holds the units after it."""
+    if k not in ('section', 'day') or _kit_subject(course) != 'arts' or not outside_ok(course, k, st, cache):
+        return None
+    n, s = next(((n, s) for n, s, _ in ns if s != 'green'), (None, None))
+    if s != 'open':
+        return None
+    num = n.split(':')[2]
+    if k == 'section':
+        unit, what = num.split('.')[0], 'section %s (unit %s)' % (num, num.split('.')[0])
+    else:
+        rows = csv.DictReader((stamp.ROOT / 'data/plans' / course / 'days.csv').open(encoding='utf-8'))
+        unit = next(r['stretch'] for r in rows if r['day'] == num)
+        what = 'every lesson of unit %s' % unit
+    role = 'read' if next_line(n) else 'write'
+    return '%s %s' % (role, what), 'python -X utf8 scripts/kit.py brief %s %s %s %s' % (k, role, course, unit)
+
+
+def issue_labels(course, k, st, ns, cache=None):
+    """Every label an issue carries; issues() removes any other, so a label added by hand never lasts."""
+    return (['chain', 'chain: ' + st] + (['outside-ok'] if outside_ok(course, k, st, cache) else [])
+            + (['arts'] if _kit_subject(course) == 'arts' else [])
+            + (['gemini: next'] if gemini_job(course, k, st, ns, cache) else []))
+
+
 def _gh(*a, data=None):
     import time
     if '-X' in a and a[a.index('-X') + 1] != 'GET':
@@ -1341,6 +1370,10 @@ def _body(course, title, ln, row=None, cache=None):
             lines.append('| %s | %s | %d | %d |' % (n2, s2, sum(1 for x in ns2 if x[1] == 'green'), len(ns2)))
         return '\n'.join(lines + ['', mark])
     lines = ['%s of **%s**: **%s**.' % (name, title, st), '']
+    job = gemini_job(course, k, st, ns, cache)
+    if job:
+        lines += ['**Next job for Gemini: %s.** Print its brief with `%s`. Do only this job, then stop. A read is done '
+                  'in a new chat, never by the chat that wrote the section.' % job, '']
     if st == 'blocked':
         lines.append('Waits for the layer above to turn green.')
     elif st == 'queued':
@@ -1351,7 +1384,8 @@ def _body(course, title, ln, row=None, cache=None):
                      '"Course chain work"); nothing to do on this issue until then.')
     pilot = pilot_pending(course, k, cache) if st == 'open' and kit_brief(course, k) else None
     if st == 'open' and outside_ok(course, k, st, cache):
-        lines += ['**Outside work.** Take it by CONTRIBUTING.md, "Taking an issue" and "Course chain work". The brief '
+        lines += ['Take it by CONTRIBUTING.md, "Taking an issue" and "Course chain work".', ''] if job else [
+                  '**Outside work.** Take it by CONTRIBUTING.md, "Taking an issue" and "Course chain work". The brief '
                   'prints with `%s` (one unit or a few of this course).' % kit_brief(course, k), '']
     elif pilot and pilot[0] == course:
         lines += ['**Pilot.** This course proves the kit\'s %s brief for its subjects%s; the lead runs it, and the '
@@ -1416,12 +1450,13 @@ def issues(apply=False):
         ln = issue_layers(c, cache)
         live = any(x[2] in ('open', 'final read') for x in ln)
         want = [('%s:course' % c, 'Course chain: %s' % title, _body(c, title, ln),
-                 'green' if all(x[2] == 'green' for x in ln) else 'open' if live else 'queued')]
+                 'green' if all(x[2] == 'green' for x in ln) else 'open' if live else 'queued', [])]
         for row in ln:
-            want.append(('%s:%s' % (c, row[0]), '%s: %s' % (title, row[1].lower()), _body(c, title, ln, row, cache), row[2]))
+            want.append(('%s:%s' % (c, row[0]), '%s: %s' % (title, row[1].lower()), _body(c, title, ln, row, cache), row[2],
+                         row[3]))
         made = {}
-        for key, ttl, body, st in want:
-            labels = ['chain', 'chain: ' + st] + (['outside-ok'] if outside_ok(c, key.split(':')[1], st, cache) else [])
+        for key, ttl, body, st, ns in want:
+            labels = issue_labels(c, key.split(':')[1], st, ns, cache)
             i = have.get(key)
             lazy = not live if key.endswith(':course') else st in ('blocked', 'queued', 'green')
             if not i and lazy:
