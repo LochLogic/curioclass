@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft 3, not yet taught
+version: draft 4, not yet taught
 credit: ours
 ---
 # Club cards
@@ -66,4 +66,4 @@ Both links are confirmed. Circle each faster time. Use both rows to replace “C
 
 Only the staff link reaches the meeting room. An open lobby offer has no owner listed. What will you do?
 
-Desk test · staff wireless 32 seconds · school cable 27 seconds · unknown offer. Mark the faster school link. Cross out any unconfirmed offer.
+Desk test · staff wireless 27 seconds · school cable 32 seconds · unknown offer. Mark the faster school link. What will you do about the unknown offer?

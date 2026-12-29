@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft 3, not yet taught
+version: draft 4, not yet taught
 credit: ours
 teacher_note: US Environmental Protection Agency, Electronics Donation and Recycling, read 2026-12-10. Rechecked 2026-12-28. Back with retry-states.md. Hide the reverse until revision ends.
 ---
@@ -27,18 +27,16 @@ Sort adult and student jobs. Make one change. How will you know it worked?
 
 Pick the faster link at each spot. An unknown network appears. What now?
 
-Try an eight-tile cord at seven tiles and eleven tiles. Sketch two more moves across its limit.
+Try an eight-tile cord at seven and eleven tiles. Sketch two more moves across its limit.
 
-Second cord · Draw spots nine and eleven tiles away. Compare eight and twelve tiles of cord. Explain both changes.
+Second cord · Draw spots nine and eleven tiles away. Compare cords of eight and twelve. Explain.
 
 **3. Team sheet** · Person → key → score
 
-Coach and player both sign in. Coach key [ edit ] · Player key [ read only ]. Who can change a score?
+Both sign in. Coach key [ edit ] · Player key [ read only ]. Who can change a score?
 
-**4. Phone** · Start at the mine.
-
-Mine → metal → phone → truck → dump
+**4. Phone** · Mine → metal → phone → truck → dump
 
 Draw what happens to the waste after pickup. Show the effect on metal supplies. How could you delay disposal?
 
-{small}
+{sketch}
