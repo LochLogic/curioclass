@@ -34,9 +34,13 @@ After 660    Tang ~ occupied territory | Silla
 North up • ^ mountains • ~ sea
 
 ```
-Han 206 BCE–220 CE         Heian 794–1185 CE
-road → loess fields        ~ ^^^ islands ^^^ ~
-Huang He ~ floods          ~ small plains ~ crossings
+Northern China, Han 206 BCE–220 CE    Japan, Heian 794–1185 CE
+road → loess fields                   ~ ^^^ islands ^^^ ~
+Huang He: flood risk                  ~ small plains ~ crossings
 ```
 
-Loess means windblown soil. Farmers managed water in each region. Han scribes used Chinese characters. Japanese courts adapted Chinese writing and institutions and developed kana literature. Evidence includes court writing.
+Loess means windblown soil.
+
+Han • Yellow River irrigation networks supplied fields. Scribes kept records in Chinese characters.
+
+Heian • Farm estates drew irrigation water from reservoirs. Courts borrowed Chinese writing and institutions. See V for court literature.

@@ -1,0 +1,11 @@
+---
+piece: blank
+course: social-and-emotional-learning-grades-k-to-2
+unit: 13.2
+version: draft 1, not ready, not yet taught
+credit: ours
+teacher_note: Only for the assigned retry. Leaves at a drinking fountain and a worker clearing them.
+---
+# Retry 2
+
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:6px"><svg xmlns="http://www.w3.org/2000/svg" width="172" height="92" viewBox="0 0 86 46" style="width:100%;height:auto"><g stroke="#18374d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="84" height="44" rx="1" fill="white"/><g transform="translate(23 3) scale(1)"><path d="M9 17H31Q30 25 23 26V37H17V26Q10 25 9 17Z" fill="#7cd4c6"/><path d="M27 17V11H23M23 11Q15 7 14 17" fill="none"/><g transform="translate(8 9) scale(0.22)"><path d="M6 32Q-1 8 35 4Q34 40 6 32L28 12M6 32L2 37" fill="#ffcd65" stroke-width="5"/></g><g transform="translate(16 10) scale(0.22)"><path d="M6 32Q-1 8 35 4Q34 40 6 32L28 12M6 32L2 37" fill="#ffcd65" stroke-width="5"/></g><g transform="translate(1 29) scale(0.22)"><path d="M6 32Q-1 8 35 4Q34 40 6 32L28 12M6 32L2 37" fill="#ffcd65" stroke-width="5"/></g><g transform="translate(29 28) scale(0.22)"><path d="M6 32Q-1 8 35 4Q34 40 6 32L28 12M6 32L2 37" fill="#ffcd65" stroke-width="5"/></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="172" height="92" viewBox="0 0 86 46" style="width:100%;height:auto"><g stroke="#18374d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="84" height="44" rx="1" fill="white"/><g transform="translate(3 3) scale(1)"><circle cx="20" cy="10" r="6" fill="#ffcd65"/><path d="M12 29L14 17H26L28 29Z" fill="#adbfe9"/><path d="M14 18L6 25M26 18L41 16M16 29L14 37M24 29L26 37" fill="none"/><circle cx="18" cy="10" r="0.5" fill="white"/><circle cx="22" cy="10" r="0.5" fill="white"/></g><path d="M4 27H14L16 40H3Z" fill="white"/><g transform="translate(5 22) scale(0.2)"><path d="M6 32Q-1 8 35 4Q34 40 6 32L28 12M6 32L2 37" fill="#ffcd65" stroke-width="5"/></g><g transform="translate(43 3) scale(1)"><path d="M9 17H31Q30 25 23 26V37H17V26Q10 25 9 17Z" fill="#7cd4c6"/><path d="M27 17V11H23M23 11Q15 7 14 17" fill="none"/></g><g transform="translate(40 13) scale(0.24)"><path d="M6 32Q-1 8 35 4Q34 40 6 32L28 12M6 32L2 37" fill="#ffcd65" stroke-width="5"/></g></g></svg></div>
