@@ -799,8 +799,8 @@ s12-P124-7,Only the collector gains.,,,x,Give one plausible gain per partner for
 s12-P124-8,One mark for each kind.,,,x,Show one mark per shape vote in its own group.
 s12-P124-9,A child asking only for rectangles.,,,x,"Indicate a plausible user of the stars, which have three votes against one circle and two rectangles."
 s12-P125-3,Only the helper handing it out.,,,x,Identify a plausible user beyond the desk.
-s13-X129,Two unchanged piles. Why bother if nothing can change?,,,C,Contrast the old placement with the proposed one in a question about the change. A questioning gesture or a question about space works. Check talk separately in rehearsal.
-s13-X129,Old heap and new pots with only a statement.,,,J,Contrast the old placement with the proposed one in a question about the change. A questioning gesture or a question about space works. Check talk separately in rehearsal.
+s13-X129,Two unchanged piles. Why bother if nothing can change?,,,C,Show the old placement and the proposed change. Ask about a plausible problem the change could prevent. A questioning gesture over a pictured problem and change works. Placement alone misses the problem.
+s13-X129,"Puddle then dry floor with pots, but only a statement.",,,J,Show the old placement and the proposed change. Ask about a plausible problem the change could prevent. A questioning gesture over a pictured problem and change works. Placement alone misses the problem.
 s13-X130,Just stay quiet. There is no way to help.,,,D,Use the opening to welcome Ana without covering the calls. A whispered invitation works.
 s13-X130,Yell for Ana to sit down.,,,L,Use the opening to welcome Ana without covering the calls. A whispered invitation works.
 s13-X131,Why match? My shoes are new.,,,A,Question the point and connect a different proposal with a reason to the idea. Pictures can carry both moves.
@@ -857,8 +857,8 @@ s13-P129-1,Shout.,,,x,Show quiet reading.
 s13-P129-2,Only the driver.,,,x,Point to the walker.
 s13-P129-3,No one needs a card.,,,x,Recognize the barrier in this story.
 s13-P129-4,I like soup.,,,A,Stay on the kite topic.
-s13-P130-1,A new hat.,,,A,Stay with clouds.
-s13-P130-2,Everyone in town.,,,x,Use the stated reach of the rule.
+s13-P130-1,A new hat.,,,A,Respond to the low clouds with a related comment or question. Accept a gesture that communicates a reply. Repeating the topic alone is insufficient.
+s13-P130-2,Everyone in town.,,,x,Identify the puppet rule as applying only to Room 4.
 s13-P131-1,Call across the room.,,,L,Signal quietly.
 s13-P131-2,I like soup.,,,A,Link the reason to having a fixed seat.
 s13-P132-1,The regular players.,,,x,Identify a new player.
@@ -871,3 +871,12 @@ s13-P133-1,The chosen friends.,,,x,Identify the waiting nonfriend.
 s13-P133-2,So nobody finds out.,,,x,Give a reason connected to a true result.
 s13-P134-1,The full trail to protect the win.,,,H,Show the route actually taken.
 s13-P136-1,In the middle of the idea.,,,x,Wait for the whole point.
+s13-X129,Floor then pots. Can pots go by the doors?,,,C,Show the old placement and the proposed change. Ask about a plausible problem the change could prevent. A questioning gesture over a pictured problem and change works. Placement alone misses the problem.
+s13-P129-5,All three to school.,,,x,Match all three actions to the groups in the spoken rules. Lines to the place pictures work.
+s13-P129-6,Nothing could change.,,,C,"Show a plausible loss linked to one action, such as litter on paths, dried markers or too few trays."
+s13-P130-3,My hat is new.,,,A,Add a related comment or question about the farm fence in words or gestures.
+s13-P130-4,Draw it behind the house because there is space. No question.,,,J,"Ask about the proposed position, hear the reason and build on it with a reasoned idea. Either position works."
+s13-P130-4,"Why beside it? After the answer, I like my hat.",,,A,"Ask about the proposed position, hear the reason and build on it with a reasoned idea. Either position works."
+s13-P130-4,"Why beside it? After the answer, put it behind.",,,K,"Ask about the proposed position, hear the reason and build on it with a reasoned idea. Either position works."
+s13-P130-5,Only watch the newcomer.,,,D,Make a helpful gesture directing the newcomer to the available place.
+s13-P130-6,Just one class.,,,x,Indicate the school because the rule covers every classroom.

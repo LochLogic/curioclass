@@ -7,7 +7,7 @@ credit: ours
 ---
 # Rules and places
 
-Show the guard and then the borrower. Who can cross now? Who could miss out without a card? A town (pueblo) reaches beyond school. Place a rule and trace what changes. Slide a figure away from the display. That opening is a chance (oportunidad) to help.
+Show the guard and then the borrower. Who can cross now? Who might miss out on borrowing? A town (pueblo) reaches beyond school. Say the practice frames aloud. “It goes with ___.” “Without it ___.” Slide a figure away from the display. That opening is a chance (oportunidad) to help. “Here I can ___.” “I could help by ___.” Hide all four frames before solo work.
 
 “Ask, then add.” Listen for the reason (razón), the why behind the idea. Model the kite exchange. Pass the talk turn card and separate frame to pairs. Hide them for solo work. Restore both for planned talk. Keep using the cue in class discussions.
 
