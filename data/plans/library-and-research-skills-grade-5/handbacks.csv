@@ -25,3 +25,28 @@ from_day,to_day,what,where,minutes,error,note
 6,7,s01-X6i,Warm-up,0,G,One assigned line only. Use the folder cue before opening previews.
 6,7,s01-X6j,Warm-up,0,H,One assigned line only. Use the folder cue before opening previews.
 6,7,s01-X6k,Warm-up,0,I,Return the numbered hunting log with the retry. Use the folder cue on the independent line before opening previews.
+7,8,s02-X7,own,3,A,Two minutes together first. Correct the reason and test the bell cue.
+7,8,s02-P7-1 s02-P7-2 s02-P7-3 s02-P7-4 s02-P7-5 s02-P7-6 s02-P7-7 s02-P7-8 s02-P7-9 s02-P7-10 s02-P7-11 s02-P7-12,own,0,,Return the harbor sheet with E7. Use its reverse for the same three-minute bell correction after checking routes in class on day 7.
+8,9,s02-X8,own,5,B,Trace the outside clue before revising.
+8,9,s02-P8-1 s02-P8-2 s02-P8-3 s02-P8-4 s02-P8-5 s02-P8-6 s02-P8-7,own,0,,Return the bell or dock practice with E8. Use its outside clue in the same five-minute duty and display repair. Give sort feedback on day 8.
+9,10,s02-X9a,own,5,B,Two minutes in Warm-up first. One shared five-minute comparison during inquiry.
+9,10,s02-X9b,own,0,D,Two minutes in Warm-up first. One shared five-minute comparison during inquiry.
+9,10,s02-P9-1 s02-P9-2 s02-P9-3 s02-P9-4 s02-P9-5 s02-P9-6 s02-P9-7 s02-P9-8,Warm-up,2,,Return the practice marks with E9. Use one cue across both in the opening two minutes. Check pair rounds immediately and give strip feedback before the day 9 exit.
+10,11,s02-X10,Set-up,2,F,Restore a title or narrow the claim. Close notebook before assessment.
+10,11,s02-P10-1 s02-P10-2 s02-P10-3 s02-P10-4 s02-P10-5 s02-P10-6 s02-P10-7,Set-up,0,,Return working notes with the original answer. Use the same two-minute credit correction before closing the notebook. Give search feedback during inquiry.
+11,12,s02-E1,repair,17,A,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E2a,repair,0,B,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E2b,repair,0,B,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E3a,repair,0,C,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E3b,repair,0,C,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E4,repair,0,D,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E5,repair,0,E,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+12,13,s02-X12a,Set-up,0,A,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12b,Set-up,0,C,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12c,Set-up,0,C,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12d,Set-up,0,B,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12e,Set-up,0,D,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12f,Set-up,0,F,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12g,Set-up,0,E,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12h,Set-up,0,F,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-P12-1 s02-P12-2 s02-P12-3 s02-P12-4 s02-P12-5,Set-up,0,,Return the fair practice with the retry in the closed day 13 folder. Verify fair corrections during day 12 rounds. Revisit the same cue on day 14.
