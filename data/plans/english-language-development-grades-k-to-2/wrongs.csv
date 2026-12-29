@@ -1257,10 +1257,10 @@ s15-P358-C2,"I opened it, so…",,,C,"Give a consequence of opening the book, su
 s15-P346-2,It worked.,,,D,Identify the change from a flat sheet to a folder and explain how it kept scraps from sliding off.
 s15-P347-2,We drew a line.,,,D,"Identify the blunt tip, the line wider than the gap and the switch to a pointed tip."
 s16-X359,River on the left.,,,F,Mark only the dry-side lake.
-s16-X360,She climbs the hill.,,,G,Use because to explain the view or avoid the trees.
+s16-X360,Because she wants to watch boats.,,,G,Use because to explain the blocked view below or the clear view above. Accept equivalents.
 s16-X361,Lake.,,,F,Name the flowing feature.
 s16-X362,People used the trail to reach a cave.,,,H,Restore the pieces in order with present use. Accept fronted purpose.
-s16-X363,People used the shore to collect shells.,,,H,Give a usual use in present language with place and purpose.
+s16-X363,People used the shore to collect shells.,,,H,"Give a present-tense use with place and purpose. Accept equivalent pictured names, including beach for shore."
 s16-X364,First there is a path. Next people can reach the market.,,,B,Sequence the obstacle and crossing and link the effect.
 s16-X365,Pressing hands.,,,I,Identify the flowing juice at the jug.
 s16-X366,A tree growing on the cloth.,,,E,Join the dot to a drawn impression on fabric.
@@ -1277,18 +1277,18 @@ s16-X374,"I said so, so I'm done. Ring at join.",,,K,Match a keep or fix mark to
 s16-X375,First there is a grass roof. Next it gives the worker grass to tie.,,,A,Connect grass through bundling to covering in sentences. Accept exact dictation.
 s16-I1aa,"Making bricks, digging clay, clay in the hill.",,,A,Restore the three scenes from left to right.
 s16-I1ba,A road.,,,E,Indicate a pit or equivalent on the outline.
-s16-I3a,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See guide.md for all entry points. Count a single omission once."
+s16-I3a,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See key-guide.md for all entry points. Count a single omission once."
 s16-I1ab,"Making bricks, digging clay, clay in the hill.",,,A,Restore the three scenes from left to right.
 s16-I1bb,A road.,,,E,Indicate a pit or equivalent on the outline.
-s16-I2,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See guide.md for all entry points. Count a single omission once."
-s16-I3b,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See guide.md for all entry points. Count a single omission once."
-s16-I3c,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See guide.md for all entry points. Count a single omission once."
+s16-I2,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See key-guide.md for all entry points. Count a single omission once."
+s16-I3b,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See key-guide.md for all entry points. Count a single omission once."
+s16-I3c,This is about clay. People dig clay to make bricks. The hill has a hole.,,,B,"Topic first, two different source facts, ordered clay use and a change linked to digging. Facts may serve both. See key-guide.md for all entry points. Count a single omission once."
 s16-R378A,The sack gives us strands.,,,A,Identify the middle step.
 s16-R378B,It closed.,,,B,Link fastening with cord to closure.
 s16-R378E,A zipper.,,,E,Show the heard fastener.
 s16-R378C,First the sack closes.,,,C,Name the common topic.
 s16-R378D,It shuts the sack.,,,D,Add a different fact.
-s16-R378K,It joins words.,,,K,State the result relation.
+s16-R378K,It joins words.,,,K,Link rolling to fitting in the bag. Accept equivalent descriptions. Judge only observed language.
 s16-I2topic,First workers dig. They take clay to make bricks. Digging leaves a pit.,,,C,Topic before two different facts. Use the same evidence once.
 s16-I2topic,This is about clay. People make bricks from clay. They make bricks.,,,D,Topic before two different facts. Use the same evidence once.
 s16-I3topic,First workers dig. They take clay to make bricks. Digging leaves a pit.,,,C,Topic before two different facts. Use the same evidence once.
@@ -1316,14 +1316,14 @@ s16-P366-4,The wheel.,,,x,Return to the pictured link. Logs.
 s16-P367-1,Game.,,,x,Return to the pictured link. Mill.
 s16-P367-2,Only point to the card.,,,x,Return to the pictured link. Name the topic and share facts.
 s16-P368-1,The saw.,,,x,Return to the pictured link. A wheel.
-s16-P368-2,The river carries the logs.,,,x,Return to the pictured link. A worker saws the logs.
+s16-P368-2,Someone folds paper.,,,x,The boat floats on water. Accept equivalent descriptions or gestures.
 s16-P369-1,Sawing.,,,x,Return to the pictured link. Turning.
 s16-P369-2,They are at the dock.,,,x,Destination alone misses loading the boat and traveling by river.
 s16-P370-1,A tree.,,,x,Return to the pictured link. A basket.
 s16-P370-2,It is a building.,,,x,Return to the pictured link. Loose fruit is now sealed together.
 s16-P371-1,There.,,,x,Return to the pictured link. Marlow’s dock.
 s16-P371-2,Nothing was missing.,,,x,Return to the pictured link. The boat or its destination.
-s16-P371-3,Only there.,,,x,Return to the pictured link. To Marlow’s dock.
+s16-P371-3,Along the river.,,,x,"The dock, city dock or Marlow’s dock. Accept a matching indication."
 s16-P372-1,The boat setting out.,,,x,Return to the pictured link. The baskets reaching the dock.
 s16-P372-2,At the city dock.,,,x,Return to the pictured link. At the cut in the hill.
 s16-P373-1,The mill filled up.,,,x,Return to the pictured link. The basket filled up.
@@ -1333,10 +1333,10 @@ s16-P374-2,The mill has logs.,,,x,Return to the pictured link. The baskets fill.
 s16-P375-1,The worker opens the chute.,,,x,The grain falls into the bin.
 s16-P375-2,It has more words.,,,x,Return to the pictured link. The second version explains where the logs come from and how they become boards.
 s16-P378-1,Logs.,,,x,Return to the pictured link. Moving river water.
-s16-X360b,She climbs the hill.,,,G,Use because to explain the clear view of the train or the blocked view below.
+s16-X360b,Because she wants to see the train.,,,G,Use because to explain the blocked view below or the clear view above. Accept equivalents.
 s16-X361b,River.,,,F,Name the enclosed water under the star.
 s16-X362b,People used the trail to reach a cabin.,,,H,Restore order and present use. Accept a fronted purpose.
-s16-X363b,People used the lake to catch fish.,,,H,"Give the present use, lake and purpose."
+s16-X363b,People used the lake to catch fish.,,,H,Give a present-tense use with place and purpose. Accept equivalent pictured names for lake.
 s16-X364b,First there is a path. Next people reach the cabin.,,,B,Order the obstacle and removal and connect them to reaching the cabin.
 s16-X367b,They lie on the ground. One trims a hat.,,,C,Dictate a topic before two distinct facts.
 s16-X367b,It's about feathers. They lie on the ground.,,,D,Dictate a topic before two distinct facts.
@@ -1345,17 +1345,32 @@ s16-X368b,It's about fish. The seller weighs them.,,,D,"Topic before any two of 
 s16-X370b,It makes hats.,,,J,Link paper to hats.
 s16-X372b,It is shady.,,,B,Use because to link the new cover to shade.
 s16-P362-3,To haul wood.,,,x,"Trace the picture again. To catch fish, starting at to."
-s16-P364-3,Lamps make the path dark.,,,x,"Trace the picture again. Dark path, lamps, then a visible path."
+s16-P364-3,Lamps make the path dark.,,,x,"Dark path, adding lamps, visible path. Arrow from adding lamps to seeing the path, labeled with light or a clear view."
 s16-P365-3,The mat.,,,x,Trace the picture again. Straw.
 s16-P366-6,The pump makes wind.,,,x,Trace the picture again. The blades turn or the pump lifts water.
 s16-P367-3,The seller wraps trees.,,,x,Trace the picture again. Flowers grow in rows and the seller wraps them.
 s16-P368-3,A hen lays eggs. There are eggs.,,,x,Trace the picture again. Egg farm. A hen lays eggs and a worker packs them.
 s16-P369-3,The cart brings grain. Grain arrives.,,,x,Trace the picture again. Flour mill. Grain comes by cart and is ground into flour.
 s16-P370-3,Loose tea.,,,x,Trace the picture again. Tea packed in bags.
-s16-P371-4,It goes there.,,,x,Trace the picture again. People use the river to take flour by boat to the island bakery. Mark the destination or cargo.
+s16-P371-4,It goes there.,,,x,"Explain the river use and mark any accurate replacement for the gesture, including boat, cargo or destination."
 s16-P372-3,The worker drains the pond.,,,x,"Trace the picture again. The bank holds water, forming a pond."
 s16-P373-3,The flowers go to the mill.,,,x,"Trace the picture again. Cut flowers, load the cart, deliver to the shop."
 s16-P375-3,There are tiles.,,,x,Trace the picture again. A worker cuts stone into tiles. Mark cutting.
 s16-P366-5,The logs.,,,x,Trace the picture again. The wheel.
-s16-P368-4,A worker saws the logs.,,,x,Repeats the supplied sawing fact instead of restoring the missing travel fact.
+s16-P368-4,Corn grows on a stalk.,,,x,A bird eats corn. Accept equivalent descriptions or gestures.
 s16-P375-4,Water turns into boards.,,,x,Trace the power row and the wood row separately. The saw cuts logs into boards.
+s16-P360-5,A path alone.,,,x,"Check against the practice picture. Shelter to stay dry, or another reason supported by the picture."
+s16-P362-4,A net for the wood.,,,x,Check against the practice picture. Choose “to haul wood” with the pointer at to. Show wood traveling on the river.
+s16-P364-4,The lamps still light the path.,,,x,Check against the practice picture. Without the lamps the path is dark again.
+s16-P365-4,The basket makes straw.,,,x,Check against the practice picture. Straw goes into a woven basket instead of a mat.
+s16-P366-7,The pump keeps lifting water.,,,x,Check against the practice picture. The pump stops lifting water.
+s16-P367-4,The flowers grow in a vase.,,,x,Check against the practice picture. Flowers grow in rows. The seller puts them in a vase.
+s16-P370-4,Empty tins alone.,,,x,Check against the practice picture. Loose tea goes into tins.
+s16-P372-4,The gap keeps water in.,,,x,Check against the practice picture. Water flows out through the gap in the bank.
+s16-P373-4,The cart ends at the shop.,,,x,Check against the practice picture. Cut flowers go by cart to school.
+s16-P378-2,Boards to trees.,,,x,"Check against the practice picture. Trees to logs to boards, then water to wheel to saw."
+s16-P378-3,A cart.,,,x,"Check against the practice picture. Boards, then the saw."
+s16-P378-4,Boards alone.,,,x,Check against the practice picture. Sawing produces boards. The turning wheel drives the saw.
+s16-P378-5,It joins words.,,,x,Check against the practice picture. Logs become boards. On the second path the saw runs.
+s16-P378-6,One detail alone.,,,x,"Check against the practice picture. Making boards, then powering a saw."
+s16-P378-7,Trees are cut.,,,x,Check against the practice picture. The worker saws the logs into boards. The wheel drives the saw.
