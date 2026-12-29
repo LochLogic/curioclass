@@ -12,7 +12,7 @@ Federal rules in brief
 
 Voting in federal elections requires citizenship and other qualifications. Eligible voters choose whether to vote.
 
-A qualified citizen summoned for federal jury service must respond. A trial juror weighs evidence if selected.
+Federal jurors must be US citizens and meet other qualifications. Those summoned must respond unless excused. Selected trial jurors weigh evidence.
 
 Congress has age and citizenship requirements. The House minimum age is 25 and the Senate minimum is 30. The presidency requires natural born citizenship, age 35 and fourteen years of US residence.
 

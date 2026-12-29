@@ -53,7 +53,15 @@ For a missing card, cover the matching cue on the board before class. Release it
 - After 65 • 1. Check House and Senate. 2. Even two correct chambers do not prove residence or other requirements.
 - After 66 • 1. Check protection for persons. 2. Check conditional enlistment, without a promise of acceptance.
 
-Day 66 • For error A, contrast a finished test with an application still awaiting approval. For error H, contrast the claim that all overseas births require adult application with a qualifying birth under federal law. On the fresh timeline check approval then oath after the interview, and the qualifying April birth before August proof. For chamber gaps check the House brings charges and the Senate tries them. Give the matching reason after the attempt.
+Day 66 • Contrast the two chambers needed to pass a bill with an applicant naming just one. Knowing how a bill passes cannot establish good moral character. For error A, contrast a finished test with an application still awaiting approval. For error H, contrast the claim that all overseas births require adult application with a qualifying birth under federal law.
+
+**Questions only, day 66** • In class or at home give three minutes for one response in short phrases. Use only flagged parts, including unresolved stages or dates from day 65. Allow a minute per part and use spare time to verify reasons.
+
+- Chambers or eligibility • [[s05-P66-13]]
+- Adult stages • [[s05-P66-4]]
+- Birth • [[s05-P66-8]]
+
+**Two minutes for feedback.** The House brings charges and the Senate tries them. Knowing those jobs gives no evidence of where the applicant lived. After the interview, approval must still come before the oath, when citizenship ordinarily begins. Under federal law the child acquires citizenship at the qualifying April birth. August proof records it. Give the matching reason after the attempt.
 
 ## Handoff from day 66
 

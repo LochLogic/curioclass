@@ -680,7 +680,7 @@ s05-P65-8,The purpose is to prevent all disagreement.,,,x,Establishing justice l
 s05-P66-1,Only voters can publish.,,,B,Freedom of the press or speech.
 s05-P66-2,Citizenship alone suffices.,,,I,Residence requirement of fourteen years and a two-year shortfall.
 s05-P66-3,Voting triggers the tax.,,,S,Identify the income and show it exceeds the invented threshold.
-s05-P66-4,The interview ends the process.,,,A,Approval and the oath still follow.
+s05-P66-4,The interview ends the process.,,,A,The interview leaves approval and the oath ahead. Citizenship ordinarily begins at the oath.
 s05-P66-5,A summons guarantees trial selection and age bars running for Senate.,,,I,"Seven conditions, types and purposes, including voluntary federal voting without an abstention penalty, required response distinct from selection, and age 30 to take the Senate oath. Accept a distinction between running and serving. Require a shared duty supported by its condition and facts, plus a way to influence officials."
 s05-P66-6,Everyone must appear without a summons.,,,O,There is no summons to answer. Eligibility can remain.
 s05-P67-1,Both carry legal force.,,,x,Filing the form is required. Courtesy is requested.
@@ -746,3 +746,4 @@ s05-P66-12,The city owes no process to a noncitizen.,,,B,The resident is a perso
 s05-P66-12,Any citizen can serve as President at 32.,,,I,The minimum age is 35.
 s05-P66-12,The resident owes nothing without citizenship.,,,S,The resident’s taxable income exceeds the invented threshold.
 s05-P66-12,Neither role is open to this resident.,,,T,Enlistment may be possible if other requirements hold. The federal ballot has a citizenship condition.
+s05-P66-13,The Senate brings charges and the House tries them.,,,x,The House brings impeachment charges. The Senate holds the trial.
