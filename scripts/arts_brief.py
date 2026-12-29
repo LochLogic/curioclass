@@ -1,5 +1,5 @@
 """The Arts and Music section and day briefs, filled for one unit from the kit the core lanes use (coursegen.py,
-docs/pipeline/kit/). Printed by `kit.py brief <section|day> <write|read> <course> <unit>`, the command a layer's issue
+docs/pipeline/kit/). Printed by `kit.py brief <section|day> <write|read|fix> <course> <unit>`, the command a layer's issue
 names (chain.py). The rules that hold over every job are docs/pipeline/briefs/gemini-arts.md, printed first.
 """
 import csv
@@ -42,6 +42,31 @@ File it with `python -X utf8 scripts/stamp.py accept <report> --reader <your mod
 A failed read is fixed, then read again in another new chat.
 '''
 
+FIX = '''
+# The job: fix what the last read found
+
+The last read of this unit failed. Its report: {REPORTS}. Read it whole, then the section plan and the unit plan.
+
+1. Fix every FIRM finding, and each SOFT one you agree with, only in the issue's "Files in scope". Go to the cause: when
+   one fault has several places, fix them all. A reader can be wrong. If a finding is wrong, change nothing for it and say
+   why in the pull request.
+2. A fix must not make a new fault. After each one, add up that day's minutes again on both paths. Check that every
+   hand-back names the same day at both ends, that no answer is said or shown before its question, and that each question
+   asks for one thing.
+3. A finding "For the layer above" is Claude's. Never edit those files. Make the section work under the unit plan as it
+   stands and list the point in the pull request.
+4. Run `python -X utf8 scripts/gate.py --course {COURSE}` and `python -X utf8 scripts/unitplan.py check {COURSE}`.
+5. Open one pull request with a table: finding, what you changed, or why not. Then stop. File no read: a new chat reads it.
+'''
+
+
+def failed_reports(layer, course, secs):
+    """The reports of this unit's failed reads, still about the text that is there now."""
+    import stamp
+    nodes = (['section:%s:%s' % (course, s) for s, _ in secs] if layer == 'section' else
+             ['day:%s:%d' % (course, d) for _, ds in secs for d in ds])
+    return list(dict.fromkeys(stamp.latest()[n]['report'] for n in nodes if stamp.state(n) == 'failed' and n in stamp.latest()))
+
 
 def missing(course=None):
     """What keeps these briefs from being ready, as readable lines."""
@@ -55,8 +80,8 @@ def brief(layer, role, course, units):
         raise SystemExit('kit: %s is not an Arts and Music course' % course)
     if len(units) != 1 or not str(units[0]).isdigit():
         raise SystemExit('kit: name one unit')
-    if role not in ('write', 'read'):
-        raise SystemExit('kit: role is write or read for this layer')
+    if role not in ('write', 'read', 'fix'):
+        raise SystemExit('kit: role is write, read or fix for this layer')
     if not (ROOT / 'docs' / 'courses' / course / 'DEFAULTS.md').exists():
         raise SystemExit('kit: %s has no DEFAULTS.md yet; ask on the issue (the lead runs scripts/defaults.py)' % course)
     unit = int(units[0])
@@ -69,6 +94,12 @@ def brief(layer, role, course, units):
     days = [d for _, ds in secs for d in ds]
     base = {'UNIT': str(unit), 'UU': uu}
     parts = [cg.read(RULES)]
+    if role == 'fix':
+        reports = failed_reports(layer, course, secs)
+        if not reports:
+            raise SystemExit('kit: no failed read of %s unit %d waits for a fix' % (course, unit))
+        parts.append(cg.fill(FIX, {'REPORTS': ', '.join(reports), 'COURSE': course}, 'fix'))
+        return rooted('\n\n'.join(p.strip() for p in parts) + '\n')
     with tempfile.TemporaryDirectory() as t:
         q = cg.Queue(Path(t), 'arts', cg.kit_version(), dt.date.today().isoformat())
 
