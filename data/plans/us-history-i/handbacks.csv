@@ -121,7 +121,47 @@ from_day,to_day,what,where,minutes,error,note
 43,44,s03-X43,warm-up,5,O,"Return privately at opening. Use both dates and limit what the promise and filing prove. Use one annotated record for O, I."
 44,45,s03-X44,warm-up,5,P,"Return privately at opening. Connect state membership to political influence and identify an omitted community. Use one annotated record for P, H."
 45,46,s03-X45,set-up,1,I,Return privately at opening. Qualify a judgment with a detail and address the strongest national gain. Defer repair to day 47 Groups.
-46,47,s03-E1 s03-E2 s03-E3 s03-E4 s03-E5 s03-E6,warm-up,5,,Return with one priority comment. Match lowest component to group. Include E45 in Groups.
-47,48,s03-P47-1 s03-P47-2 s03-P47-3 s03-P47-4,set-up,1,,Return private comment on assigned correction before materials open. Use written cue after check.
+46,47,s03-E1 s03-E2 s03-E3 s03-E4 s03-E5 s03-E6,Groups,10,,Two five-minute contrasts for the priority component and next persistent letter. Include unresolved day 40 to 45 retries from response.md across rows. Without I use the spare round too. Carry overflow to the post-check sequence.
+47,48,s03-P47-1 s03-P47-2 s03-P47-3 s03-P47-4 s03-P47-13 s03-P47-14 s03-P47-15 s03-P47-16 s03-P47-17 s03-P47-18 s03-P47-19 s03-P47-20 s03-P47-21 s03-P47-22 s03-P47-23 s03-P47-24 s03-P47-25 s03-P47-26 s03-P47-27 s03-P47-28 s03-P47-29 s03-P47-30 s03-P47-31 s03-P47-32 s03-P47-33 s03-P47-34 s03-P47-35 s03-P47-36,set-up,1,,Return the assigned panel privately before the check. Keep it closed for both check days. Use the response sheet for the scheduled retry after day 49.
 35,37,s03-X35,own,1,A,"Minute 11. Retry lingering selector, charter or outcome cues on reading and slip 35 for A, B or N."
 36,38,s03-X36,own,1,E,Minute 6 after K. Use ticket 36 to distinguish the rate change from authority to collect. Check during table work.
+45,47,s03-X45,Groups,5,I,"Use ticket 45 for every gain and cost miss. First round for all if widespread, otherwise assign individually."
+46,47,s03-E1 s03-E2 s03-E3 s03-E4 s03-E5 s03-E6,warm-up,5,,Return with one priority comment. Match lowest component to group. Include E45 in Groups.
+47,49,s03-P47-1 s03-P47-2 s03-P47-3 s03-P47-4 s03-P47-13 s03-P47-14 s03-P47-15 s03-P47-16 s03-P47-17 s03-P47-18 s03-P47-19 s03-P47-20 s03-P47-21 s03-P47-22 s03-P47-23 s03-P47-24 s03-P47-25 s03-P47-26 s03-P47-27 s03-P47-28 s03-P47-29 s03-P47-30 s03-P47-31 s03-P47-32 s03-P47-33 s03-P47-34 s03-P47-35 s03-P47-36,after check,5,,Separate practice after day 49 collection on response.md. Use the marked panel and a new reason. Follow with one five-minute round per outstanding letter in date order and three minutes of verification per round. Never shorten the check.
+48,50,C1-E1 C1-E2 C1-E3 C1-E4 C1-E5 C1-E6 C1-E7,warm-up,1,,Return both sides and responses privately. Act on the priority cue in Groups.
+49,50,C1-E8 C1-E9,warm-up,1,,"Return records, notes and argument privately. Use the cue in Groups."
+50,51,C1-X50,On your own,1,,Open the numbered correction slip privately for one minute. Retain it and day 50 evidence with C1-P50-10 for five supervised minutes after day 51 and five after day 52 for persistent misses.
+50,51,s04-R1 s04-R2 s04-R3 s04-R4,On your own,1,,Return privately with the field and mill reminder after the hook. Use the cue for a separate ticket retry after day 51 or the appropriate readiness repair.
+50,52,s04-R1,warm-up,5,,"Model for five minutes, then use three minutes for practice and two for a changed retry across the assigned slots."
+50,52,s04-R1,On your own,5,,"Model for five minutes, then use three minutes for practice and two for a changed retry across the assigned slots."
+50,52,s04-R2,On your own,10,,"Trace cotton to a different destination. Model five, practice three and retry two."
+50,55,s04-R3,warm-up,1,,Reask before repair.
+50,55,s04-R4,warm-up,1,,Reask before repair.
+50,56,s04-R3,warm-up,5,,"Model for five minutes, then use three minutes for practice and two for a changed retry across the assigned slots."
+50,56,s04-R3,On your own,5,,"Model for five minutes, then use three minutes for practice and two for a changed retry across the assigned slots."
+50,57,s04-R4,warm-up,5,,"Model for five minutes, then use three minutes for practice and two for a changed retry across the assigned slots."
+50,57,s04-R4,On your own,5,,"Model for five minutes, then use three minutes for practice and two for a changed retry across the assigned slots."
+51,52,s04-X51,On your own,5,A,"Return both sides privately at opening. A in minutes 6 to 10. Contrast Pine and Oak for one minute, revise the sales inference for two and retry with a completed Oak road for two. Guide everyone above a third per point, otherwise the flagged group while others annotate."
+52,53,s04-X52,Warm-up,5,M,"Return both sides privately at opening. Five minutes on the shaft. M spending authority for two, Z shop to freight for two, AC input for one. Retry each outstanding link on the belt in the first five On your own, same split. Guide everyone above a third per point, otherwise the flagged group while others annotate."
+53,54,s04-X53,Warm-up,5,R,"Return both sides privately at opening. Five minutes on the magazine. R selection for two and W February action for three. Retry R with two letters for two and W with October for three in the first five On your own. Guide everyone above a third per point, otherwise the flagged group while others annotate."
+54,55,s04-X54,Warm-up,5,E,"Return both sides privately at opening. Three minutes distinguishing pressures (E) and labeling the accuser (P), two for guidance. First five of independent work in On your own revisit E with the histories for two and P with speaker, target and proof for three. Guide everyone above a third per point, otherwise the flagged group while others annotate."
+55,56,s04-X55,On your own,5,Q,Return privately at opening. Use one contrast for related errors. The committee could recruit school supporters through existing contacts while women lacked a vote on plans.
+56,57,s04-X56,On your own,5,G,Return privately at opening. Use one contrast for related errors. Raised lettering suggests vision education.
+57,58,s04-X57,Warm-up,5,L,Return privately at opening. Use one contrast for related errors. West and east joined the center.
+58,59,s04-X58,Warm-up,5,I,Return privately at opening. Use one contrast for related errors. Demand led enslavers to expand cotton through domestic transfers after the 1808 import ban while Cuban sugar and Brazilian coffee drew continued overseas trafficking.
+59,60,s04-X59,Warm-up,5,N,Return privately at opening. Use one contrast for related errors. Interest pays the bank.
+60,61,s04-X60,Warm-up,5,H,Return privately at opening. Use one contrast for related errors. The account recalls carrying wood before table service.
+61,62,s04-X61,Warm-up,5,H,Return privately at opening. Use one contrast for related errors. The diary records transport arrangements.
+62,63,s04-X62,Warm-up,5,Y,Return privately at opening. Use one contrast for related errors. In line 1 he copied shipyard letters to teach himself writing despite controls.
+63,64,s04-X63,Warm-up,5,K,Return privately at opening. Use one contrast for related errors. a.
+64,65,s04-X64,On your own,5,V,Return privately at opening. Use one contrast for related errors. The log places both guests there that night.
+65,66,s04-X65,Warm-up,5,S,Return privately. Separate the argument against misconceptions from the reported equality claim. Contrast responses within each region.
+66,67,s04-X66,Warm-up,5,V,Return privately at opening. Use one contrast for related errors. A marked or new claim about outreach distinguishes an open invitation as a method from refusals limiting reach.
+67,68,s04-X67,Warm-up,5,F,"Return privately at opening. Use one contrast for related errors. Shared members could transfer experience, but teaching reading and petitioning against slavery had distinct aims."
+68,69,s04-X68,Warm-up,5,B,Return privately at opening. Use one contrast for related errors. She could leave and earn pay unlike someone legally held in slavery.
+69,70,s04-X69,Set-up,1,V,Folded process cue only. Hold content for day 71.
+64,65,resistance draft,Warm-up,2,,"Return written claim, agency, corroboration and limit feedback with E64."
+64,68,resistance draft,On your own,8,,Revise before scoring on day 70.
+69,71,s04-X69,Warm-up,1,V,Return with paper feedback and the check.
+70,71,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6 s04-E7 s04-E8 s04-E9 s04-E10 s04-E11 s04-E12 s04-E13 s04-E14 s04-E15 s04-E16 s04-E17 s04-E18,Groups,15,,Return privately in opening. Run three parallel contrasts by priority. Paper result pending until final reading.
+71,72,s04-X71,Warm-up,0,AD,"Return privately before the day 72 warm-up begins, after marking day 71. Include a written prompt for missing evidence."

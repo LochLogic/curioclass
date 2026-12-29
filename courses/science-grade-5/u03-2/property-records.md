@@ -11,10 +11,10 @@ credit: All ours.
 
 Invented for practice. Show the checked bulb results first. Record individual properties in separate columns.
 
-| Known sample | Magnet | Checked complete circuit |
-| --- | --- | --- |
-| Steel | Pulled | Bulb lights |
-| Copper | Not pulled | Bulb lights |
+| Known sample | Shine | Magnet | Checked complete circuit |
+| --- | --- | --- | --- |
+| Steel | Shiny, silver | Pulled | Bulb lights |
+| Copper | Shiny, reddish | Not pulled | Bulb lights |
 
 M48 is a supplied record, never a personal test.
 

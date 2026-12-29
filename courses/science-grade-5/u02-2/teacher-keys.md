@@ -44,7 +44,7 @@ Does not yet: Supports the claim that water supplied everything
 
 Plant gain 30 g greatly exceeds soil loss 2 g. Matched air groups differ by 10 g, supporting air contribution. With water uptake, argue chiefly air/water and small mineral inputs. Fractions and mineral necessity remain untested.
 
-Look for: uses 30 g gain versus 2 g soil loss | uses equal-water air evidence, retaining limits
+Look for: uses 30 g gain versus 2 g soil loss | uses equal-water air evidence
 
 Meets: A 2 g soil loss cannot supply most of 30 g growth. Equal-water air groups differ by 10 g. Air and water supply most matter; minerals remain inputs.
 

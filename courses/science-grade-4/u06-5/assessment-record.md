@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.5
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 
 # Unit 6 assessment component record
@@ -21,7 +22,7 @@ The data splits these two asks so the evidence reveal follows the prediction.
 | 1 | Reflection explanation | ___ |
 | 1 | Blocked-source prediction | ___ |
 | 1 | Evidence-linked test | ___ |
-| 2 | Information and receiving organ | ___ |
+| 2 | Both kinds of information and receiving organs | ___ |
 | 2 | Brain-processing link | ___ |
 | 2 | Different response links | ___ |
 | 2 | Remembered experience | ___ |

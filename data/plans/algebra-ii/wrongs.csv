@@ -87,3 +87,20 @@ s01-P5-6,The inputs are all integers from 0 up,,,x,ignores that the books run ou
 s01-P5-6,"The last day is day 7, with -1 books left",20-3*7,-1,x,carries the rule past the last day that makes sense; no register letter
 s01-K5-3,"w is not a function, because the rule needs two earlier terms",,,I,treats needing earlier terms as having more than one output
 s01-K5-3,"w(2) = 6, w(3) = 9, w(4) = 12",3*4,12,x,adds 3 each time and ignores the second earlier term; no register letter
+s01-X6,Replace 36 with 20.,12+8,20,B,Repeats the first increase.
+s01-X6,"Plot (4, 108).",,,C,Counts positions from one.
+s01-X7,r(n) = r(n-1) + 3 alone.,,,D,No initial value.
+s01-X7,Apply the update at week 1.,,,A,Uses an undefined week zero.
+s01-X8,d(n) = 9(9)^(n-1).,,,J,Uses the two-step factor.
+s01-X8,e(n) = 9(3)^(n-1).,,,C,Keeps the old exponent.
+s01-X9,Only t(n) = t(n-1) - 6.,,,D,Omits seed.
+s01-X9,t(20) = 30.,150-6*20,30,C,Counts twenty jumps.
+s01-X10,b(n) = 13 + 4n.,,,C,Adds at the first tray.
+s01-X10,27 cm makes 4.5 valid.,13+4*F(7;2),27,A,Accepts part of a tray.
+s01-X11,37 prints altogether.,296/8,37,F,Uses only Thursday.
+s01-X11,518 prints.,296+148+74,518,C,Starts halving late.
+s01-X12,212 new readers.,53*4,212,C,Stops after two doublings.
+s01-X12,Round 3 fits because 424 is below 613.,,,F,Uses one term for the cumulative count.
+s01-W10-1,Allow the extra count.,,,A,Exceeds supply.
+s01-W10-2,Allow the extra count.,,,A,Exceeds supply.
+s01-W12,Keep tripling because it worked twice.,,,E,Ignores the later observation.

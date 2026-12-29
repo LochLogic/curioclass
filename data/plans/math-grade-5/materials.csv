@@ -55,7 +55,7 @@ Colored pencils,12,12 14 15,pencil bin,student,"For changes on days 12 and 14, a
 Unit 1 Record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14,teacher folder,teacher,Private. courses/math-grade-5/u01-1/record.md,no
 Unit 2 Record,15,15 16 17 18 19 20 21,teacher folder,teacher,Private. courses/math-grade-5/u02-1/record.md,no
 Boards,15,15 16 17 18 19,board bin,student,A sheet protector over card with a dry-erase marker. No kit: a sheet of paper held up.,no
-Paper strips,15,15 16 17 18 19 21,math shelf,class,"Eight equal strips for the teacher on day 15, and about 40 for the small groups. No kit: strips torn from scrap paper.",no
+Paper strips,15,15 16 17 18 19 21,math shelf,class,"Eight equal strips for the teacher on day 15, and 80 for the small groups: up to 30 on day 17, 30 on day 18, 10 on day 19 and the rest on day 21. No kit: strips torn from scrap paper.",no
 Counters,15,15,math shelf,class,6 tens and 9 ones for the small group. No kit: drawn tens and ones.,no
 "Board Picture, Day 15",15,15,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u02-1/board-day-15.md",no
 "Board Pictures, Day 16",16,16,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u02-1/board-day-16.md",no
@@ -81,8 +81,8 @@ Unit 2 folder,20,20 21,teacher desk,student,One private folder each. It holds bo
 Repair Boxes,21,21,unit folder,student,"30 copies, two sides. courses/math-grade-5/u02-2/repair-boxes.md",no
 "Exit sheet, day 21",21,21 22,class folder,student,"30 copies, one page each. courses/math-grade-5/u02-2/exit-21.md",no
 "Boards, days 32 to 41",32,32 33 34 35 36 37 38 39 41,board bin,student,A sheet protector over card with a dry-erase marker. No kit: a sheet of paper held up.,no
-"Paper strips, days 32 to 41",32,32 33 36 41,math shelf,class,"35 equal strips, all cut on day 32. Two are for the teacher that day. The small groups use 16 on day 33, about 8 on day 36, and the rest on day 41. No kit: strips torn from scrap paper.",no
-"Paper squares, days 33 to 37",33,33 34 37,math shelf,class,"32 equal squares on day 33, one for each student and two for the teacher. About 10 for each small group on days 34 and 37. No kit: squares torn from scrap paper.",no
+"Paper strips, days 32 to 41",32,32 33 36 41,math shelf,class,"64 equal strips, all cut on day 32. Two are for the teacher that day. The small groups use up to 30 on day 33, up to 15 on day 36, and the rest on day 41. No kit: strips torn from scrap paper.",no
+"Paper squares, days 33 to 37",33,33 34 37,math shelf,class,"32 equal squares on day 33, one for each student and two for the teacher. 30 more on day 34, 15 for each small group on days 34 and 37. No kit: squares torn from scrap paper.",no
 "Scrap paper, days 39 and 41",39,39 41,math shelf,class,For the second garden and for the three problems on the board. No kit: the back of a used page.,no
 "Grid paper, day 41",41,41,math shelf,class,About 15 sheets for the groups. No kit: a hand-drawn grid.,no
 "Board Pictures, Day 32",32,32,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u03-4/board-day-32.md",no
@@ -122,7 +122,7 @@ Unit 3 folder,40,40 41,teacher desk,student,One private folder each. It holds bo
 "Exit sheet, day 41",41,41 42,class folder,student,"30 copies, one page each. courses/math-grade-5/u03-5/exit-41.md",no
 Unit 3 Record,22,22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41,teacher folder,teacher,Private. courses/math-grade-5/u03-1/record.md,no
 Boards,22,22 23 24 25 26 27 28 29 30 31,board bin,student,A sheet protector over card with a dry-erase marker. No kit: a sheet of paper held up.,no
-Paper strips,22,22 23 24 25,math shelf,class,"Equal strips for the small groups: 24 on day 22, and 16 on each of days 23, 24 and 25. No kit: strips torn from scrap paper.",no
+Paper strips,22,22 23 24 25,math shelf,class,"Equal strips for the small groups: 48 on day 22, and 32 on each of days 23, 24 and 25. No kit: strips torn from scrap paper.",no
 Grid paper,26,26 27 28 29 30 31,paper shelf,class,"For the small groups, one sheet each. No kit: squares drawn by hand.",no
 "Colored pencils, unit 3",22,22 26 27 31,pencil bin,student,"Day 22 is for fixing the exit. Days 26, 27 and 31 are for the small groups. No kit: any second color, or crayons.",no
 Two colors of marker,25,25 26 30 31,teacher desk,teacher,"For the teacher, to trace an edge and shade an inside. No kit: a solid line and light shading.",no
@@ -161,7 +161,7 @@ Garden Plans,30,30,math folder,student,"30 copies, two sides. courses/math-grade
 Side Cards,31,31,math folder,student,"30 copies, two sides. courses/math-grade-5/u03-3/side-cards.md",no
 Unit 4 Record,42,42 43 44 45 46 47 48 49 50 51 52 53 54,teacher folder,teacher,Private. It serves days 42 to 54. courses/math-grade-5/u04-1/record.md,no
 "Boards, unit 4",42,42 43 44 45 46 47 48 49 50 51 52 54,board bin,student,A sheet protector over card with a dry-erase marker. No kit: a sheet of paper held up.,no
-"Paper strips, unit 4",42,42 43 44 45 46 47 48 49 50 52 54,math shelf,class,"Equal strips for the small groups: 16 on day 42, 8 on each of days 43, 44 and 45, 16 on each of days 46 and 47, 24 on day 48, 8 on day 49, 24 on day 50, 12 on day 52 and about 30 on day 54. No kit: strips torn from scrap paper.",no
+"Paper strips, unit 4",42,42 43 44 45 46 47 48 49 50 52 54,math shelf,class,"Equal strips for the small groups: 32 on day 42, 16 on each of days 43, 44 and 45, 32 on each of days 46 and 47, 48 on day 48, 16 on day 49, 48 on day 50, 24 on day 52 and about 30 on day 54. No kit: strips torn from scrap paper.",no
 "Folded sheets of paper, day 42",42,42,teacher desk,teacher,"Three sheets of plain paper, each folded into fourths. No kit: any three equal sheets of scrap paper.",no
 "Colored pencils, unit 4",42,42 52 54,pencil bin,student,"For fixing the day 41 exit, for the changes on day 52, and for marking and the rewritten part on day 54. Day 54 takes another color than day 52. No kit: any second color, or a crayon.",no
 "Exit slip, day 42, large print",42,42 43,class folder,student,For the students who use large print. courses/math-grade-5/u04-1/exit-42-large.md,no
@@ -205,7 +205,7 @@ Unit 5 Record,57,57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 
 "Grid paper, unit 5",57,57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 74 75 76 78,math shelf,class,"About 5 sheets a day, for students who want help to keep columns straight. No kit: squares drawn by hand.",no
 "Colored pencils, unit 5",58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78,pencil bin,student,"One for fixing the exit on day 58 and on days 60 to 75, and two on day 59. For improving the check, one color on days 76 and 77, and another color on day 78. No kit: any second color, or a crayon.",no
 "Board Pictures, Day 58",58,58,teacher folder,teacher,"Two pages, one copy, to show or to copy on the board. courses/math-grade-5/u05-1/board-day-58.md",no
-"Small cards, day 59",59,59,math shelf,class,"48 small cards for the small group, 6 for each of 8 students. No kit: pieces torn from scrap paper.",no
+"Small cards, day 59",59,59,math shelf,class,"90 small cards for the small group, 6 for each student or pair, up to 15 sets. No kit: pieces torn from scrap paper.",no
 "Exit slip, day 57",57,57 58,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u05-1/exit-57.md",no
 How Big Is It?,57,57,math folder,student,"30 copies, two sides. courses/math-grade-5/u05-1/how-big-is-it.md",no
 "Exit slip, day 58",58,58 59,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u05-1/exit-58.md",no
@@ -350,6 +350,7 @@ Parts of a Product,99,99,math folder,student,"30 copies, two sides. courses/math
 "Exit slip, day 100, large print",100,100,class folder,class,"2 copies, one side, for students who use large print. courses/math-grade-5/u07-2/exit-100-large.md",no
 "Board Drawings, Section 7.3",102,102 103 104 105,teacher folder,teacher,"1 copy, two sides. The finished drawings for Teach on days 102 to 105, to copy onto the board step by step. courses/math-grade-5/u07-3/board-drawings.md",no
 "Scrap paper, days 102 to 107",102,102 103 104 105 107,math shelf,class,"For the warm-ups, the partner work and the new problems, one or two sheets each a day. No kit: the back of a used page.",no
+"Grid paper, day 102",102,102,math shelf,student,"30 pieces, each with a square of 10 by 10 outlined. No kit: squares drawn by hand.",no
 Count the Groups,102,102,math folder,student,"30 copies, two sides. courses/math-grade-5/u07-3/count-the-groups.md",no
 Groups in a Whole,103,103,math folder,student,"30 copies, two sides. courses/math-grade-5/u07-3/groups-in-a-whole.md",no
 "Exit slip, day 102",102,102 103,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u07-3/exit-102.md",no
@@ -438,16 +439,17 @@ Rectangle grid,147,147 148 149,private folder,student,Give only with the matchin
 Pattern graph,147,147 148 149 154,private folder,student,Print on both sides. Cover the back for sixteen minutes. Fold the front under before revealing the back. Reopen the graph without changing it. Use another color or underline changes. Score only the numerical work. courses/math-grade-5/u10-4/patterns.md,yes 148
 Axes and points,148,148 149 150,private folder,student,Read the printed prompts exactly. Keep original work and revisions together. courses/math-grade-5/u10-4/axes.md,yes 149
 Cart readings,148,148 149 150,private folder,student,"Fold the question below the grid under before handing out the sheet. After plotting, cover the data, keep the graph visible and unfold the question. Keep original work and revisions together. courses/math-grade-5/u10-4/cart.md",yes 149
-Crossing grid,149,149,private folder,student,Give only with question 4. courses/math-grade-5/u10-4/crossing.md,no
+Crossing grid,149,149 150,private folder,student,Give only with question 4. courses/math-grade-5/u10-4/crossing.md,no
 One more try,149,149 150,board folder,room,Display the menu. Assign one number privately. Take one notebook response. Give the Crossing grid with question 4 only. courses/math-grade-5/u10-4/menu.md,no
+Repair cards,149,149 150,board folder,room,"Five one-sided sets, cut apart and stacked by number. Pairs share the card for their need. Collect every card before the exit. courses/math-grade-5/u10-4/repair-cards.md",no
 Numbered scrap edges,135,135 136 137 149,math folder,student,Use pencil marks on notebook paper.,no
 Marked side strips,142,142 143 149,board folder,room,"One large set, 4, 5, 5, 5 and 6 units long, on scrap paper. Pencil marks on notebook paper also work.",no
 Paper counters,143,143 144 145 149,math folder,student,Use pencil marks on notebook paper.,no
 Shape links,142,142 143 144 145 148 149,private folder,student,Read the printed prompts exactly. Keep original work and revisions together. Give after clearing triangle drawings. courses/math-grade-5/u10-2/links.md,yes 148
 Green and Gold,143,143 144,private folder,student,Give only with the matching slip. courses/math-grade-5/u10-3/table.md,no
 Growing rows,143,143 144,board folder,room,Copy the headings and rules for solo practice. Cover one heading for partners. courses/math-grade-5/u10-3/rules.md,no
-Stripe workshop,153,153 154 155,private folder,student,Keep both sides together and return privately. courses/math-grade-5/u10-4/stripes.md,no
-Fraction decisions,153,153 154 155,private folder,student,Keep both sides together and return privately. courses/math-grade-5/u10-4/decisions.md,no
+Stripe workshop,153,153 154 155 156,private folder,student,Keep both sides together and return privately. courses/math-grade-5/u10-4/stripes.md,no
+Fraction decisions,153,153 154 155 156,private folder,student,Keep both sides together and return privately. courses/math-grade-5/u10-4/decisions.md,no
 Four products,154,154 156,private folder,student,Keep both sides together and return privately. courses/math-grade-5/u10-4/four-products.md,no
 Supply report,154,154 155 156,private folder,student,Keep both sides together and return privately. courses/math-grade-5/u10-4/audit.md,no
 Year review key,150,150 151 152 153 154 155 156 157 158 159 160,private folder,room,Teacher only. courses/math-grade-5/u10-4/key-year-review.md,no
