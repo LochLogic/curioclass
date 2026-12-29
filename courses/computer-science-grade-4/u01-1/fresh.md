@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 teacher_note: US Environmental Protection Agency, Electronics Donation and Recycling, read 2026-12-10. Rechecked 2026-12-28. Use with the retry prompts after revision.
 ---
@@ -32,7 +32,7 @@ Folder __________     Invented for practice.
 
 | Device | Link | Compare links | Unknown offer |
 |---|---|---|---|
-| Desk | ____ | __________ | ______ |
+| Cart | ____ | __________ | ______ |
 | Scanner | ____ | __________ | ______ |
 
 Login ___ ___ ___ ___ ___ ___
