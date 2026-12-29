@@ -16,7 +16,9 @@ Name ____________________
 **Two routes** · Trace payments separately from shipments.
 
 - Plantation cotton → ship → British mill. Merchant payment → seller. Shipping fee → shipowner.
-- Another planter's cotton → merchant's warehouse → overseas mill. Buyer → ______ → ______
+- Another planter's cotton → merchant's warehouse → overseas mill. Buyer → ______ → ______   End code ____
+
+**Payment codes** · A lender, B planter, C field worker, D merchant, E shipowner.
 
 An investor might lend to a mill or buy equipment with proceeds. Historians debate how much this wealth contributed. What records would distinguish available funds from actual spending?
 
@@ -31,7 +33,11 @@ Difference between the gains ______
 
 **Spanish rule** · California missions pursued Catholic conversion and compelled labor. A royal order pressed for schools and Spanish in New Mexico. Elsewhere, Nahua people of Huexotzinco joined a legal challenge over excessive taxes in 1531.
 
-**Portuguese rule** · In Brazil, colonial authorities used mission villages for conversion and forced labor. In 1757 officials imposed Portuguese in settlements in Pará and Maranhão. These policies arose at different times. Orders alone cannot show consent.
+**Portuguese rule** · In Brazil, colonial authorities used mission villages for conversion and forced labor. In 1757 officials imposed Portuguese in settlements in Pará and Maranhão. These policies arose at different times.
+
+**Communities today** · In 2024 the Nahua community of Santa María Ostula reported challenging a land ruling in court. Ecuador’s Kichwa people of Sarayaku describe their seven community centers and their goal of protecting local resources.
+
+**Invented order** · An official sends a mission settlement instructions requiring households to supply workers.
 
 Power ______ → belief ______ → work ______
 
