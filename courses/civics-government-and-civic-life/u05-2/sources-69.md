@@ -8,6 +8,13 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # When can a limit be justified?
 
+<style>
+body.student table { break-inside: avoid; }
+body.student td { height: auto; line-height: 1.6; }
+body.student:not(.large) table { table-layout: fixed; }
+body.student:not(.large) table { width: 100%; }
+</style>
+
 Invented for practice. Evacuation means leaving danger. An appeal asks for review.
 
 A city permit uses one published standard. An applicant receives reasons and can challenge a denial. Mark the protection at each stage.
@@ -20,9 +27,11 @@ Mark both claims. Wait for the check before taking turns defending them.
 
 | Case | One claim | Other claim | Unanswered question |
 |---|---|---|---|
-| A | ________ | ________ | ________ |
-| B | ________ | ________ | ________ |
+| A | ____________<br>____________<br>____________<br>____________ | ____________<br>____________<br>____________<br>____________ | ____________<br>____________<br>____________<br>____________ |
+| B | ____________<br>____________<br>____________<br>____________ | ____________<br>____________<br>____________<br>____________ | ____________<br>____________<br>____________<br>____________ |
 
+
+<div style="break-before: page"></div>
 
 Town shelter desk • April 3 • Rule for arrivals
 
@@ -40,7 +49,7 @@ Mark who was affected. Distinguish what the rule required from what the witness 
 
 | Record | Supports | Cannot show |
 |---|---|---|
-| Rule | ________ | ________ |
-| Report | ________ | ________ |
+| Rule | ________________<br>________________<br>________________<br>________________ | ________________<br>________________<br>________________<br>________________ |
+| Report | ________________<br>________________<br>________________<br>________________ | ________________<br>________________<br>________________<br>________________ |
 
 This action serves ___ but risks ___. Source ___ supports ___ because ___.

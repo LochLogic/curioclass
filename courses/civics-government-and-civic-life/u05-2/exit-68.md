@@ -17,3 +17,7 @@ Use exit card 68. What replacement rule would protect both equality and due proc
 ______________________________
 
 ______________________________
+
+______________________________
+
+______________________________
