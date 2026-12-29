@@ -101,7 +101,7 @@ from_day,to_day,what,where,minutes,error,note
 89,90,s05-X89,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
 90,91,s05-X90a,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
 90,91,s05-X90b,On your own,5,,Return face down at opening. Second five-minute round for a small group. Move one widespread repair to Warm-up instead.
-91,92,s05-X91,On your own,5,,Return face down at opening. First five-minute round for a small group. Move one widespread repair to Warm-up instead.
+91,92,s05-X91,On your own,5,,Return face down at opening. Third five-minute round for a small group. Move one widespread repair to Warm-up instead.
 92,95,s05-X92,Return and repair,1,,File face down on day 93. Identify unmatched scaling before Groups.
 93,95,s05-P1a s05-P1b s05-P1c s05-P1d s05-P2,Return and repair,2,,Read written plan comments and flag a revision.
 94,95,s05-S1 s05-S2 s05-S3 s05-S4 s05-S5 s05-S6,Return and repair,2,,Read short paper comments and select a repair.

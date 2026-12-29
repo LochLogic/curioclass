@@ -389,8 +389,8 @@ s04-P44-3,Every action requires military conquest.,,,F,Use the practice cue at t
 s04-P44-5,Hearing another language establishes a border.,,,x,Separate evidence of language contact from evidence of political authority.
 s04-P45-1,Water always improves access.,,,x,Use the practice cue at the desk. Accept equivalent wording.
 s04-P45-2,The cost is every possible trip combined.,,,x,Use the practice cue at the desk. Accept equivalent wording.
-s04-P45-3,Seven bundles at three coins each.,,,J,Use the practice cue at the desk. Accept equivalent wording.
-s04-P45-4,The price alone gives the whole crossing.,,,J,Use the practice cue at the desk. Accept equivalent wording.
+s04-P45-3,Seven bundles at three coins each.,,,x,"Read quantity first and price second, with both units."
+s04-P45-4,The price alone gives the whole crossing.,,,x,Project the crossing to both axes.
 s04-P45-5,The lamp price alone shifts supply.,,,S,Use the practice cue at the desk. Accept equivalent wording.
 s04-P45-6,Only the fee changes.,,,J,Use the practice cue at the desk. Accept equivalent wording.
 s04-P45-7,Competition must make every price rise.,,,I,Use the practice cue at the desk. Accept equivalent wording.
@@ -403,15 +403,43 @@ s04-P46-6,Six coins means six percent.,,,L,Use the practice cue at the desk. Acc
 s04-P46-7,Divide by sixty-nine.,,,L,Use the practice cue at the desk. Accept equivalent wording.
 s04-P46-8,A price rise shifts demand.,,,S,Use the practice cue at the desk. Accept equivalent wording.
 s04-P46-9,The coins paid are the next best voyage.,,,x,Use the practice cue at the desk. Accept equivalent wording.
-s04-P47-1,Every crossing guarantees a profit.,,,H,Use the practice cue at the desk. Accept equivalent wording.
-s04-P47-2,Hiring falls but wages must rise.,,,I,Use the practice cue at the desk. Accept equivalent wording.
-s04-P47-3,Only sales change.,,,J,Use the practice cue at the desk. Accept equivalent wording.
+s04-P47-1,Every crossing guarantees a profit.,,,x,A crossing may improve access. Profit also depends on receipts and costs.
+s04-P47-2,Hiring falls but wages must rise.,,,x,Trace the lower demand crossing to the wage axis as well as the hiring axis.
+s04-P47-3,Only sales change.,,,x,Trace the new crossing to the price axis.
 s04-P47-4,The guide supplies money and hires the employer.,,,x,Use the practice cue at the desk. Accept equivalent wording.
 s04-P47-5,Competition always lowers wages.,,,I,Use the practice cue at the desk. Accept equivalent wording.
 s04-P48-1,The three keeps its value.,,,x,Use the practice cue at the desk. Accept equivalent wording.
-s04-P48-2,Only the amount borrowed changes.,,,J,Use the practice cue at the desk. Accept equivalent wording.
-s04-P48-3,One local coin costs five foreign coins.,,,T,Use the practice cue at the desk. Accept equivalent wording.
+s04-P48-2,Only the amount borrowed changes.,,,x,Read the annual interest rate as well as the amount lent.
+s04-P48-3,One local coin costs five foreign coins.,,,x,Identify the coin being bought. Divide local coins paid by foreign coins received.
 s04-P48-4,The exchange rate is just a number.,,,T,Use the practice cue at the desk. Accept equivalent wording.
 s04-P48-5,Interest is the amount lent.,,,K,Use the practice cue at the desk. Accept equivalent wording.
-s04-P48-6,The loans differ by three coins of principal.,,,K,Use the practice cue at the desk. Accept equivalent wording.
+s04-P48-6,The loans differ by three coins of principal.,,,x,Both borrowers receive the same principal. Compare the charges for its use.
 s04-P44-6,A pass removes every travel cost.,,,x,A crossing can still involve a steep climb.
+s04-P45-9,A higher lamp price shifts demand.,,,S,Use the practice cue at the desk. Accept equivalent wording.
+s04-P45-10,The amount borrowed is the price of credit.,,,K,Use the practice cue at the desk. Accept equivalent wording.
+s04-P46-10,All twelve coins are profit.,,,H,Use the practice cue at the desk. Accept equivalent wording.
+s04-P46-11,Every basket sells for nine.,,,R,Use the practice cue at the desk. Accept equivalent wording.
+s04-P46-12,A higher price alone shifts demand.,,,S,Use the practice cue at the desk. Accept equivalent wording.
+s04-P47-6,The guide hires the employer.,,,x,Use the practice cue at the desk. Accept equivalent wording.
+s04-P47-7,Only the price changes.,,,J,Use the practice cue at the desk. Accept equivalent wording.
+s04-P48-7,More coins raise their price.,,,x,Follow the increased supply crossing to the price axis at fixed demand.
+s04-P46-13,Four bundles per day at six coins per bundle.,,,x,Trace down to the quantity axis and left to the price axis. Read each unit again.
+s04-P49-2,The title alone proves obedience.,,,x,Use the evidence in the prompt to revisit the distinction.
+s04-P49-3,Han came first.,,,x,Use the evidence in the prompt to revisit the distinction.
+s04-P49-4,The adviser speaks for the whole population.,,,C,
+s04-P49-5,The map proves the iron came from Adulis.,,,x,Use the evidence in the prompt to revisit the distinction.
+s04-P49-6,The interest is 100.,,,K,
+s04-P49-6,"The exchange rate is 4, with no units.",,,T,
+s04-P49-7,The interest is 100.,,,K,
+s04-P49-7,"The exchange rate is 6, with no units.",,,T,
+s04-P49-8,An order tells us what everyone thought.,,,C,
+s04-P49-1,Everyone gained because there were routes.,,,O,
+s04-P51-1,A visit proves conversion.,,,x,Use the evidence in the prompt to revisit the distinction.
+s04-P51-2,The proposal proves everyone welcomed the calendar.,,,C,
+s04-P51-3,The farmers decided to volunteer.,,,B,
+s04-P51-4,The messenger must have reached the city because the parcel did.,,,G,
+s04-P51-5,A higher fee always attracts more trade.,,,U,
+s04-P51-6,Only pay changes.,,,J,
+s04-P51-7,I changed my answer because it was marked.,,,x,Use the evidence in the prompt to revisit the distinction.
+s04-P51-8,I just chose the longer explanation.,,,x,Use the evidence in the prompt to revisit the distinction.
+s04-P51-9,Buddhism began under Qin.,,,Z,

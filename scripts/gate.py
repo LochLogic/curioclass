@@ -69,7 +69,7 @@ SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
              'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits',
              'skills', 'instruments', 'kit21', 'check_safety', 'gate', 'plan', 'proposals', 'practice_label', 'library_sw',
-             'front_office', 'publish_check', 'gate_reuse', 'sync_media')
+             'front_office', 'publish_check', 'gate_reuse', 'sync_media', 'tool_share')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
