@@ -1,0 +1,34 @@
+---
+piece: blank
+course: world-history-ii
+unit: 4.5
+version: draft
+credit: Curio Class with sources identified in the course source list
+---
+# Whose authority?
+
+Name _____________________ • Write longer answers in your notebook.
+
+**Invented titles.** A collector’s treasure / A weaver’s design.
+
+[[s04-P55w]]
+
+**Curio Class interpretation.** Under article 22, some former Ottoman communities were expected to govern themselves eventually. The mandate system held out that prospect while placing power elsewhere.
+
+**Curio Class display • Who held power?** Outside authority continued.
+
+Panel A • Covenant, article 22, 1919. Some communities could receive provisional recognition as independent nations while receiving advice and assistance.
+
+Panel B • 1920 allocation. France was designated for Syria. Britain was designated for Palestine and Mesopotamia.
+
+**Display key.** Syria F / Palestine B / Mesopotamia B. F France. B Britain.
+
+**Invented appraisal.** A map historian compared the key with the allocation and found matching jurisdictions. Jurisdiction means an area of authority.
+
+[[s04-P55a]]
+
+[[s04-P55b]]
+
+Written cue • Name the maker or date. / Connect a detail to your inference.
+
+Revision _________________________________________________
