@@ -82,6 +82,7 @@ from_day,to_day,what,where,minutes,error,note
 26,27,s04-E4,repair,1,F,Private return. Use panel 4 for all its flags before the fresh form.
 26,27,s04-E5,repair,1,G,Carry the current score through the gain in panel 5.
 26,27,s04-E6,repair,1,H,Try the new choice both ways in panel 6.
+26,27,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6,repair,0,,A gap without a letter gets a written cue and joins the panel for its task.
 27,28,s04-P1 s04-P2 s04-P3 s04-P4 s04-P5 s04-P6,Warm-up,1,,Return assigned papers privately in folders. Read the cue and point to the change before retrieval.
 28,29,s05-X28,Warm-up,1,,Open coded folder privately. Point to marked link. Close before new evidence.
 28,29,s05-X28,own,3,A,First round. Restore route action.
