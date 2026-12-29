@@ -1,0 +1,28 @@
+---
+piece: blank
+course: physical-education-grades-3-to-5
+unit: 1.1
+version: draft, not yet taught
+credit: ours
+---
+# My private skill sheet
+
+My number ______
+
+My marks are met, partly or not yet.
+
+My first turn ____________    My later turn ____________
+
+My move word ____________
+
+My entry ______  My marker ______  My stop ______
+
+My warm-up time ______  My warm-up move ______
+
+My cool-down time ______  My cool-down move ______
+
+## My next turn
+
+Look for room     /     Slow into the turn     /     Keep my balance
+
+My own cue ___________________________________
