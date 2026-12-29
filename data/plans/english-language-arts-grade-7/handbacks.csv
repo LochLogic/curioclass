@@ -92,8 +92,8 @@ from_day,to_day,what,where,minutes,error,note
 47,48,s02-X47,own,5,I,"Return at opening. Use the first five drafting minutes for one priority. If more than a third miss a move, transfer those minutes to the opening for that move. Reserve the next five drafting minutes for a separate need. I H"
 48,49,s02-X48,own,5,J,"Return at opening. One five-minute slot at the start of drafting serves both needs, half for each. If more than a third miss the same move, three of those minutes join the opening for that repair. J K"
 48,49,Small group from day 48,own,5,K,Only after a longer opening. The smaller group meets in the first five minutes of finishing the draft. Others work independently. J K
-49,50,s02-X49,warm-up,5,L,One priority with the private cue. L M
-49,50,Small group from day 49,own,5,M,Separate need only. Others work independently. L M
+49,50,s02-X49,warm-up,5,L,"Read the six comments first, then repair one priority in the last two and a half minutes. L M"
+49,50,Small group from day 49,own,5,M,Second try for either need while everyone writes a new ending. L M
 50,51,s02-X50,own,5,H,"Return at opening. One five-minute slot at the start of editing serves both needs, half for each. If more than a third miss the same move, two of those minutes join the opening for that repair. H S"
 50,51,Small group from day 50,own,5,S,Only after a longer opening. The smaller group meets in the next five editing minutes. Others work independently. H S
 51,52,s02-X51,Partners,5,D,One priority with the private cue. D E F G

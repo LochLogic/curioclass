@@ -11,7 +11,7 @@ Name __________ Date __________
 
 Keep your plan, both readers’ notes, your trial, the edited version and the final pages. Explain how a change helps a new reader.
 
-**Day 49.** Number one place in the draft for each guide row. Gaps __________
+**Day 49.** Number a place for each guide row. Gaps ______________________
 
 | Day 50 trial | My notes |
 |---|---|
@@ -20,7 +20,7 @@ Keep your plan, both readers’ notes, your trial, the edited version and the fi
 | Another order to try | <div style="width:4.4in;height:.31in"></div> |
 | My choice and why it helps | <div style="width:4.4in;height:.48in"></div> |
 
-| Day 50 new work | Location | Written feedback |
+| New work, scored day 53 | Location | Written feedback |
 |---|---|---|
 | Details and sources | <div style="width:1.3in;height:.22in"></div> | <div style="width:2.8in;height:.22in"></div> |
 | Connections | <div style="width:1.3in;height:.22in"></div> | <div style="width:2.8in;height:.22in"></div> |
