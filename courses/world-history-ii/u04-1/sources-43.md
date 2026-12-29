@@ -17,16 +17,12 @@ Britain E | Germany A | Russia E
 France E | Austria-Hungary A |
  | Italy A | 
 
-**Wilson, January 1918, point IV.** Reduce arms to the lowest level consistent with domestic safety.
+**Wilson to Congress, January 1918, point IV.** Reduce arms to the lowest level consistent with domestic safety.
 
-**Opening thought.** [[s04-P43w]] ____________________
+**Opening thought.** Save both phrases here for day 56.
 
-**Earlier chain.** Ships connected trading ports. Infected hosts could move. Fleas could change hosts. Swedish History Museum.
+__________________________ / __________________________
 
 **Power after 1871.** A unified Germany altered the balance of power. British and German fleet building sharpened rivalry. Nationalist groups sought political power across existing frontiers. Competition for empire raised the stakes of disputes. Governments planned for military threats and sought allies. Imperial War Museums.
 
-Parallel timeline • Mark 1871 and 1914 at matching ends of two equal lines. Use one for power and one for arms.
-
-[[s04-P43a]]
-
-[[s04-P43b]]
+Parallel timeline • Draw equal lanes for Britain and Germany on one scale from 1871 to 1914. Align both endpoints. Place changes in power and fleet building in each country’s lane. Fork one link to show a choice.
