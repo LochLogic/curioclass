@@ -7,6 +7,8 @@ credit: ours
 ---
 # Evidence | 38
 
+**Content notice** · Slavery, racism, genocide and mutilation.
+
 **P1** · E. D. Morel, British reformer, *The Black Man’s Burden*, 1920, chapter 1. Africa.
 
 “the symbol of helplessness in man”

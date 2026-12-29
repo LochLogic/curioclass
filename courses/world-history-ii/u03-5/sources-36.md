@@ -25,7 +25,11 @@ Name ____________________
 
 People | Resisting | Negotiating | Governing
 ---|---|---|---
-Ethiopia | ______ | ______ | ______
-Ovaherero and Nama | ______ | ______ | ______
+Ethiopia<br><br><br><br><br><br><br> | | |
+Ovaherero and Nama<br><br><br><br><br><br><br> | | |
 
-What might a public day of remembrance preserve? ____________________
+What might a public day of remembrance preserve?
+
+______________________________________________________________________________
+
+______________________________________________________________________________

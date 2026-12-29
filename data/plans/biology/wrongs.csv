@@ -265,6 +265,7 @@ c1-E45b,Breaking sugar bonds supplies the energy for repair.,,,E,Use only for th
 c1-P46-1,"No, only the shell maker inherits them.",,,D,Use only for this response.
 c1-P46-2,One ordinary sugar value proves recovery.,,,F,Use only for this response.
 c1-P46-3,Only the last value matters.,,,F,Use only for this response.
+c1-P46-4,The last reading of 43 is enough to show amplification.,,,F,Use only for this response.
 c1-X46,The intestine delivers dye directly to the sac.,,,B,Use only for this response.
 c1-P46-X2,The 40 establishes lasting recovery.,,,F,Use only for this response.
 c1-P46-X3,The gripping cell inherited different genes.,,,D,Use only for this response.
@@ -845,3 +846,5 @@ s07-P107-5,An unrelated fish count overturns the P and Q branch.,,,x,Accept a pl
 s07-P109-4,The June shortage produced the March spots.,,,C,Reject the proposed cause using the order of the two dates.
 s07-P109-5,Both features must pass to the young.,,,D,Contrast family resemblance under common care with the absent injury.
 s07-P110-10,"Seven is more than five, so the share grew.",,,G,Compare each count with its own total and identify the decline.
+s07-P102-9,The longest share grew by three because three more buds are long.,,,G,Label all three percents and compare the longest share in both displays.
+s07-P104-7,Early flowering rose in all four groups.,,,F,Compare each rise with its flat reference and name early parents as leaving more young.

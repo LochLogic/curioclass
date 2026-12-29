@@ -621,7 +621,7 @@ sC-A90c,The sultan made all the carvings by himself.,,,G,Use the matching cue in
 sC-A90d,Every scholar copied the original without changing anything.,,,H,Use the matching cue in the private mid-year key.
 sC-A90e,Having two old books proves there was a university.,,,,Separate possession from organized teaching.
 sC-A90f,A random draw tests the strongest scholars.,,,,Distinguish selection by lot from selection by examination.
-sC-A90g,The blank boxes prove nobody else fell ill.,,,,Identify whom the observer could see.
+sC-A90g,"No villager is on the list, so nobody there fell ill.",,,,Identify whom the observer could see.
 sC-A91,"The saga gives an exact offer, so we know exactly why he fought.",,,J,Use the matching cue in the private mid-year key.
 sC-A92,People began reading everywhere because printing came first.,,,,Ask for the missing step between format and access.
 sC-P93a,Full proves every order came in.,,,R,Use the matching cue in the private mid-year key.
@@ -701,11 +701,11 @@ s07-P96-3,Every ship built at Surat was exported in the sixteenth century.,,,x,R
 s07-P97-1,The envoy heard the private discussion.,,,T,Revisit the public appointment.
 s07-P97-2,A promotion means the family chose entry.,,,B,Revisit promotion distinguished from recruitment and why it cannot establish consent.
 s07-P97-3,"The museum says Hindu officials held high posts, stronger evidence of central power than local rule. I trust it because it is a museum and it tells us everything.",,,I,Revisit attributed policy detail and both rows compared for central authority | reason to trust this detail and a relevant limit.
-s07-P98-1,A visiting merchant sets the rules.,,,x,Revisit the local council.
-s07-P98-2,All residents governed.,,,L,Revisit restricted access to council membership.
-s07-P98-3,The captives chose to move.,,,x,Revisit captives and the merchants responsible for forced sale or service.
-s07-P98-4,A busy harbor proves universal political power.,,,L,Revisit a named city and a decision limiting office despite trade.
-s07-P98-5,The loan itself was pure profit.,,,K,Revisit the missing evidence needed to judge profit.
+s07-P98-1,A visiting merchant sets the rules.,,,x,Which action can put the fee into effect?
+s07-P98-2,All residents qualify.,,,L,Compare Rina's address with the rule.
+s07-P98-3,The captives chose to move.,,,x,Who controlled movement after the merchants sold people?
+s07-P98-4,A busy harbor proves universal political power.,,,L,Connect the council's decision to a trader outside the eligible families.
+s07-P98-5,The merchant made 24 coins of profit.,,,K,Separate sales receipts from profit. Compare receipts with all costs.
 s07-P99-1,The teacher held it first in 1421.,,,x,Revisit the monastery in 1420.
 s07-P99-2,Both groups only stored books.,,,M,Revisit a scholarly action on each path.
 s07-P99-3,Nobody in Florence could study before bankers paid for libraries.,,,M,"Revisit a named resource, dated comparison and supported continuity."
@@ -731,3 +731,10 @@ s07-P97-S2,The book needed only one artist and no patron.,,,S,Use the account da
 s07-P97-U2,Paintings alone brought wealth. Gujarat sold no goods abroad.,,,U,Check the destination of the goods in the separate trade record.
 s07-P98-I2,The two permissions guarantee everyone equal rights.,,,I,Match each act to its effect and check whose rights remain unknown.
 s07-P98-T2,The clerk and artist knew how every household felt.,,,T,Name each observer and who was beyond both accounts.
+s07-P98-6,Every resident could meet freely.,,,x,Check which group and occasion the official actually named.
+s07-P98-10,The bank cannot lose.,,,K,Trace repayment if the ship never arrives.
+s07-P98-11,Everyone absent from the list agreed with the council.,,,L,Distinguish a name on a list from a resident's own account.
+s07-P98-13,Both could serve because both live in the republic.,,,L,"Place each home relative to the walls, then find a voice for each resident."
+s07-P98-14,Florence sent ships from its own harbor.,,,K,Locate the inland city. What could its bankers supply?
+s07-P99-D3,Silk trade ended with the conquest.,,,D,Place both dates relative to the change of rule.
+s07-P99-K3,The advance is a guaranteed gain.,,,K,Trace the debt and what might remain after costs.
