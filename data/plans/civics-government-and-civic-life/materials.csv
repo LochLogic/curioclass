@@ -101,7 +101,7 @@ source sheet 43,43,43,private folder,student,Uncut panels. Keep numbered. Use a 
 half slip 43,43,43 44,private folder,student,Print the matching evidence on the reverse. Keep the slip face down until the exit ticket.,no
 source sheet 44,44,44 45,private folder,student,Uncut panels. Keep numbered. Use a clean copy for new work.,no
 half slip 44,44,44 45,private folder,student,Print the matching evidence on the reverse. Keep the slip face down until the exit ticket.,no
-source sheet 45,45,45 47,private folder,student,Keep numbered and sealed with the writing through assessment. Reopen privately for evidence repair.,no
+source sheet 45,45,45 46 47,private folder,student,Keep numbered and sealed with the writing through assessment. Reopen privately for evidence repair.,no
 half slip 45,45,45 46 47,private folder,student,Print the matching evidence on the reverse. Keep the slip face down until the exit ticket.,no
 evidence 31,31,31,private folder,student,Print on the back of the half slip. Turn over only at the exit.,no
 evidence 32,32,32,private folder,student,Print on the back of the half slip. Turn over only at the exit.,no
@@ -122,7 +122,7 @@ unit 3 closing argument,45,45 46 47,private folder,student,Return face down on d
 Questions 46,46,46,teacher file,student,Prompts only. Display one paragraph at each timed start. Provide a masked close copy per student as needed. Keep the key private.,no
 teacher key for course-level check 1,48,48 49 50 51,teacher file,room,Keep private for cues and scoring.,no
 convention sheet,48,48 50,private folder,student,Collect with numbered leaves. Return privately on day 50.,no
-ink sheet,49,49 50 51,private folder,student,One two-sided sheet. Return with work on day 50 and reopen on day 51.,no
+ink sheet,49,49 51,private folder,student,One two-sided sheet. Return with the marked work on day 51.,no
 proposal page,50,50,private folder,student,Give the fresh source after both sittings.,no
 rescue page,51,51,private folder,student,Each student completes the common purchase and an assigned route.,no
 half slip 50,50,50 51,private folder,student,Return the appeal with a cue.,no
@@ -145,8 +145,8 @@ calculator,59,59 60 62 63,private folder,student,Allow long division.,no
 selection grid,62,62 63,private folder,student,Packet sheet one. Return on day 63.,no
 election cards,62,62 63,private folder,student,Packet sheet two with response matrix.,no
 election continuation paper,62,62 63,private folder,student,Number each page.,no
-repair key,63,63,private folder,student,Release after makeups only.,no
-transfer sheet,63,63,private folder,student,Release after revision.,no
+repair key,63,63,private folder,student,"Release after makeups only. Lettered contrasts and aligned scales on front, independent cases on back.",no
+transfer sheet,63,63,private folder,student,Release after revision. Assign one numbered record by distinction. Use the back for the reply and reflection.,no
 sealed envelope,61,61 62 63,private folder,student,Keep feedback private.,no
 election family note,52,52,take-home folder,student,Its own page. Send home at the end of day 52.,no
 component record,62,62 63,teacher file,room,One class sheet.,no
