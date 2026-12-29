@@ -8,6 +8,8 @@ teacher_note: Use as the whole half slip. Say the record is invented for practic
 ---
 # Exit card 69
 
+Private folder number __________
+
 Invented for practice. In a city vote most voters want to exclude an unpopular speaker from every public forum.
 
 Use exit card 69. How should the city weigh that vote against minority rights?

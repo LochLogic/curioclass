@@ -173,10 +173,10 @@ exit card 61,61,61,private folder,student,Separate panel on reverse of half slip
 exit card 64,64,64 65 66,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately day 65. For late originals only, return inside the private folder with an individual note on day 66.",no
 exit card 65,65,65 66,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately day 66. For late originals only, return inside the private folder with an individual note on day 67.",no
 exit card 66,66,66 67,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately day 67. For late originals only, return inside the private folder with an individual note on day 68.",no
-exit card 67,67,67 68,private folder,student,Half slip. Return privately.,no
-exit card 68,68,68 69,private folder,student,Half slip. Return privately.,no
-exit card 69,69,69 70,private folder,student,Half slip. Return privately.,no
-exit card 70,70,70 71,private folder,student,Half slip. Return privately.,no
+exit card 67,67,67 68 69,private folder,student,Copy half slips with private folder number line. Enter before collection. Return privately day 68. Keep spares for supervised makeup. Return marked late originals with a cue day 69.,no
+exit card 68,68,68 69 70,private folder,student,Copy half slips with private folder number line. Enter before collection. Return privately day 69. Keep spares for supervised makeup. Return marked late originals with a cue day 70.,no
+exit card 69,69,69 70,private folder,student,Copy half slips with private folder number line. Enter before collection. Return privately day 70. Keep spares for supervised makeup. Mark late originals during the response and chart and return during chart work.,no
+exit card 70,70,70 71,private folder,student,Copy half slips with private folder number line. Enter before collection. Return privately day 71. Keep spares for supervised makeup and return late originals marked during individual record comparison that day.,no
 exit card 71,71,71 72,private folder,student,Half slip. Return privately.,no
 exit card 72,72,72 73,private folder,student,Half slip. Return privately.,no
 exit card 73,73,73 74,private folder,student,Half slip. Return privately.,no
@@ -184,10 +184,10 @@ exit card 74,74,74 75 76,private folder,student,Half slip. Return privately.,no
 sources 64,64,64 65,private folder,student,One folded duplex sheet. Keep the complete source half in the classroom folder through day 65.,no
 sources 65,65,65,private folder,student,One copy per student.,no
 sources 66,66,66 67,private folder,student,One copy per student.,no
-sources 67,67,67 68,private folder,student,One copy per student.,no
-sources 68,68,68,private folder,student,One copy per student.,no
-sources 69,69,69,private folder,student,One copy per student.,no
-sources 70,70,70 71,private folder,student,One copy per student.,no
+sources 67,67,67 68,private folder,student,One per student. Seal interrupted calendars in numbered folders for the 15-minute supervised completion before feedback.,no
+sources 68,68,68,private folder,student,One per student. Keep the reading request and federal summons unseen until after the grant and form model.,no
+sources 69,69,69,private folder,student,"One per student. Include the two shelter lines and appeal, both source records and the evidence frame.",no
+sources 70,70,70 71,private folder,student,One per student. Release the independent fictional log and library club minutes separately after guided work. Save the numbered chart for day 71.,no
 sources 71,71,71,private folder,student,One copy per student.,no
 sources 72,72,72 73,private folder,student,One copy per student.,no
 sources 73,73,73,private folder,student,One copy per student.,no
@@ -205,3 +205,4 @@ readiness sheet,76,76 77,private folder,student,One copy per student.,no
 paper window,65,65,teacher file,room,Slide two blank covers on one enlarged teacher guide. Reveal each matching excerpt and gloss only after the response.,no
 transfer sheet,64,64,private folder,student,Day 64 return only. Reopen the retained day 63 sheet with the marked flyer reflection on the back and its private reminder in minute one. No new copy.,no
 participation corrections,64,64,private folder,student,Day 64 opening only. Reopen the corrected day 63 participation work to compare asking with deciding. No new copy.,no
+section guide,67,67 68 69 70,private folder,room,Teacher only. Use courses/civics-government-and-civic-life/u05-2/opener.md with the practice key. On day 70 file the onward instructions with the private practice key.,no

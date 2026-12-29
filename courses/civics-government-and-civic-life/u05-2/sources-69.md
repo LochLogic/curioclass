@@ -8,7 +8,7 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # When can a limit be justified?
 
-Invented for practice.
+Invented for practice. Evacuation means leaving danger. An appeal asks for review.
 
 A city permit uses one published standard. An applicant receives reasons and can challenge a denial. Mark the protection at each stage.
 
@@ -28,9 +28,13 @@ Town shelter desk • April 3 • Rule for arrivals
 
 Use the east entrance only. Staff must keep the west door clear for emergency crews.
 
+Two lines form. Staff admit displaced households in one and only friends in the other. Refusals are final.
+
 Resident • April 4 • Damage report to the town
 
 I found water across the east ramp yesterday. I saw two people turn back. I could not see the west door.
+
+Set one admission test for both lines and give a rejected arrival a fair appeal.
 
 Mark who was affected. Distinguish what the rule required from what the witness saw. Defend one limit and identify evidence you still need.
 
@@ -38,3 +42,5 @@ Mark who was affected. Distinguish what the rule required from what the witness 
 |---|---|---|
 | Rule | ________ | ________ |
 | Report | ________ | ________ |
+
+This action serves ___ but risks ___. Source ___ supports ___ because ___.

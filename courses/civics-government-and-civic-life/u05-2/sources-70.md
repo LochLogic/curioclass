@@ -14,20 +14,32 @@ Majority • On this record, fear of disruption alone could not justify suppress
 
 Dissent • The armbands distracted learners. School officials needed room to maintain order.
 
-Curio Class summary of one federal account. Public domain source.
+Ruling means court decision. Dissent explains disagreement.
+
+Curio Class, from one public domain account.
 
 Invented for practice. An independent student group discusses armbands. One member wants a silent way to object. Another recalls lessons stopping to discuss symbols. They agree to hear quieter members before recommending a response.
 
-Mark a claim worth testing. Annotate the court account and discussion separately. Why does evidence matter in each? Explain how their powers differ.
+Mark a claim worth testing.
+
+Try again • An assembly takes written comments only. Pat cannot attend. Jo wants to question speakers on the spot. How might their interests differ? Most favor publishing every attendee’s private messages. What limits should they consider?
+
+Private folder number __________
+
+**Independent records • Invented for practice, separate from Tinker**
+
+School log, May 6 to 9 • Armbands worn daily. Three lessons began normally. One lost eight minutes to debate.
+
+Voluntary library club minutes, May 10 • Proposed silent period. A wants remote members heard by speakerphone. B reports complaints from readers.
+
+Test both court arguments against the log. Compare them with both club views.
 
 | View | Interest | Principle | Evidence to seek |
 |---|---|---|---|
 | Majority | ________ | ________ | ________ |
 | Dissent | ________ | ________ | ________ |
-| First member | ________ | ________ | ________ |
-| Second member | ________ | ________ | ________ |
+| A | ________ | ________ | ________ |
+| B | ________ | ________ | ________ |
 
 
-How could listening change each discussion? Who might go unheard?
-
-Try again • Some favor shorter assembly speeches for speed. Others want time for objections. Most now favor publishing every attendee’s private messages. What limits should they consider?
+Why check evidence and listen in each setting? Who might go unheard? Compare authority and equal voice.

@@ -10,6 +10,8 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 
 The Preamble connects the people with establishing justice and promoting general welfare.
 
+General welfare means public well-being. A hearing lets a person answer a claim.
+
 National Archives • Constitution, public domain summary.
 
 Invented for practice. Student council members choose their officers. Mark the source of authority.
@@ -35,4 +37,4 @@ Link each idea to a clause and explain the fit. Which best protects choice?
 | Popular sovereignty | ________ | ________ |
 
 
-Try again • Volunteer readers ask officials for longer reading hours. Who benefits and who decides? Compare a jury summons with a choice to vote.
+Try again • Volunteer readers ask officials for longer reading hours. Who benefits and who decides? A qualified citizen receives a federal jury summons and information about a federal election. What does each require? What could change the duty?
