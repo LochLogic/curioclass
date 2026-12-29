@@ -7,14 +7,13 @@ version: draft 1, not ready, not yet taught
 credit: ours
 check: readiness
 day: 44
-room: line
 ---
 
 # Before Unit 3
 
 ## Student
 
-Curio Class, invented for practice. Work alone. Wait for the signal to start each question.
+Curio Class, invented for practice. Work alone. Write in the box. Wait for the signal to start each question.
 
 ## Items
 

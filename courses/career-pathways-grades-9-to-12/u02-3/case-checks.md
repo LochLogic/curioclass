@@ -11,7 +11,7 @@ credit: ours
 
 # Fresh case checks
 
-Curio Class, 2026, invented for practice. Open one half at a time, after everyone has written. Other wording is fine when the reason uses a fact from the case.
+Curio Class, 2026, invented for practice. Turn over your half only after everyone has written. Other wording is fine when the reason uses a fact from the case.
 
 ## Case 1
 
@@ -25,7 +25,7 @@ Curio Class, 2026, invented for practice. Open one half at a time, after everyon
 
 **No misses.** Your reason should join the new purpose to one fact on your card.
 
-<div style="border-top:1px dashed #000; margin:24pt 0">Fold here</div>
+<div style="border-top:1px dashed #000; margin:24pt 0">Cut here</div>
 
 ## Case 2
 
