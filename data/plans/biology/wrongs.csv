@@ -687,9 +687,9 @@ s07-P105-1,The highest reading settles every habitat,,,F,Written feedback only. 
 s07-E7,The highest reading settles every habitat,,,F,One point for all six paired comparisons including the unchanged baseline. One for revising the universal claim through unequal reproduction and inheritance across generations. Avoid inferring output in the stable row. Score only once on day 111.
 s07-X112a,One living swimmer produced the other,,,A,Link fossil timing and repeated evidence to shared descent.
 s07-X112a,Repeated tests leave only a guess,,,B,Link fossil timing and repeated evidence to shared descent.
-s07-X112b,Need produced the calls,,,C,Link competition and existing inherited differences to output despite survival.
-s07-X112b,Practiced calls must pass on,,,D,Link competition and existing inherited differences to output despite survival.
-s07-X112b,Short callers succeed most because they live longer,,,E,Link competition and existing inherited differences to output despite survival.
+s07-X112b,Need produced the calls,,,C,Link competition and existing inherited differences to unequal reproduction despite the survival contrast. Explain how long calls could become more common over generations as more offspring inherit them. Accept equivalent conditional predictions.
+s07-X112b,Practiced calls must pass on,,,D,Link competition and existing inherited differences to unequal reproduction despite the survival contrast. Explain how long calls could become more common over generations as more offspring inherit them. Accept equivalent conditional predictions.
+s07-X112b,Short callers succeed most because they live longer,,,E,Link competition and existing inherited differences to unequal reproduction despite the survival contrast. Explain how long calls could become more common over generations as more offspring inherit them. Accept equivalent conditional predictions.
 s07-X112c,Deep cups always win,,,F,Predict the direction in wind through inherited reproductive differences.
 s07-X112d,Higher counts mean a higher share,,,G,Compare both shares and separate group change from individual fate.
 s07-X112d,Every unmarked adult reproduced,,,H,Compare both shares and separate group change from individual fate.
@@ -760,7 +760,7 @@ s07-P110-4,Two lakes prove temperature caused the pattern.,,,x,Cite the cross fo
 s07-P110-5,All three increases guarantee success for each individual.,,,H,"Justify the closer fork, competition and a tendency without certainty from the respective records."
 s07-P110-6,Both percentages use 50 plants.,,,x,Give both totals with units and distinguish counting organisms from counting gene copies.
 s07-P112-1,No test could take a theory beyond a guess.,,,B,Suggest an independent test with a supporting result.
-s07-P112-2,Fourteen is larger so the second share is greater.,,,G,Use only the assigned contrast and connect the observation to the claim. For G shade both shares on equal bars and explain the comparison using the totals.
+s07-P112-2,Fourteen is larger so the second share is greater.,,,G,Use only the assigned contrast and connect the observation to the claim. For B identify the better-supported proposal and cite both findings. For E compare the two survivors’ contributions. For G shade both shares on equal bars and explain the comparison using the totals. For H relate the exception to the mean.
 s07-P112-3,Survival settles reproductive success without offspring evidence.,,,E,"Cite the relevant record, explain the change or qualification and give one observation that would weaken the revised inference."
 s07-P110-7,The first living tip came before the second.,,,A,Choose the common fork on the twig comparison.
 s07-P110-8,Both survived so they contribute equally.,,,E,Compare the two offspring counts.
@@ -857,3 +857,8 @@ s07-P112-9,The bird that lived longer must have contributed more young.,,,E,Comp
 s07-P112-10,Pale beetles always do better because they lead on sand.,,,F,Compare reproductive output in both habitats.
 s07-P112-11,Twenty-one means the second share is larger.,,,G,Compare both proportions using their own totals.
 s07-P112-12,Every striped adult must reproduce.,,,H,Distinguish a group average from an individual guarantee.
+s07-P112-13,Either living swimmer must be the ancestor regardless of the tests.,,,A,Label fossil order and sequence support. Explain how a different sequence result could weaken the inference.
+s07-P112-14,Longer life alone decides which call spreads.,,,E,"Link inherited variation, competition and both outcomes to the forecast. Reconsider it under a changed offspring comparison."
+s07-P112-15,Deep cups must spread in both settings.,,,F,Show the two reproductive contrasts. Explain how a different wind comparison changes support for the forecast.
+s07-P112-16,A larger count proves a larger share whatever the total.,,,G,Calculate both changes. Use a possible new total and the same marked count to show how the conclusion would change.
+s07-P112-17,Needing less armor made the inherited change.,,,C,"Mark a revised or qualified link with evidence. Where a related question remains open, give its status or the evidence still needed."

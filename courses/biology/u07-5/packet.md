@@ -60,8 +60,14 @@ Later   2   █
 
 Each block spans 10%.
 
+## 5
+
 Scored from the day 109 portfolio and listening record. Write nothing here.
 
+## 6
+
 Scored from the day 103 comparison revised on day 105. Write nothing here.
+
+## 7
 
 Scored from the day 105 account revised on day 108. Write nothing here.

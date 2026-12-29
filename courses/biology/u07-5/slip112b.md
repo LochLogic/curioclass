@@ -15,3 +15,5 @@ Invented for practice. Nesting runners have inherited differences in call length
 Individual evidence ____________________________________
 
 ___________________________________________________
+
+After answering, use loose paper. Diagram how competition, inheritance and both outcomes shape your forecast for the two calls. What offspring result would challenge it? Explain and revise.

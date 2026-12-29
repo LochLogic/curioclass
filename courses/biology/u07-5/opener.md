@@ -24,8 +24,8 @@ Return all components privately. Use five minutes to choose one link, fifteen fo
 
 ## Supplies for the section
 
-Use 30 duplex packets, working paper, calculators, ten repair sets and separate maps. Provide numbered folders, pencils and loose paper.
+Use 30 duplex packets, 30 component grids, working paper, calculators, ten repair sets, four ticket masters, both maps and a 30-row observation sheet. Provide numbered folders, pencils and loose paper.
 
 ## A room with nothing
 
-Budget 15 hours before day 111 to hand-copy and check 30 identical packets if needed. Store them securely. Draw blank frames on reused paper. Give only the assigned case. Show maps after repair.
+Before first use, hand-copy and verify the materials on reused paper. Before day 111 allow 15 hours for 30 identical packets and another 60 minutes for 30 grids. Store them securely. Before day 112 allow 130 minutes for ten reusable repair sets with bars and 30 minutes for four covered ticket masters, both maps and the observation sheet. Save the sets, masters and maps. Keep the daily ten and eight minutes for checking and staging. Give only the assigned case. Show maps after repair.
