@@ -2,7 +2,7 @@
 piece: blank
 course: library-and-research-skills-grade-5
 unit: 2.1
-version: draft 2
+version: draft 3
 credit: Curio Class
 ---
 # Return inquiry
@@ -13,7 +13,9 @@ How might grown sea turtles find their hatching beach again?
 
 Index • Turtles → shells. Beach → 1, 4. Return → 2, 3. Hatchlings → 5. Measurements → 6.
 
-Search log • Words ______ Result ______ Next action ______
+Search log • Words ________________ Result ____________________
+
+Next action __________________________________________________
 
 1. Nesting Map (2022). Nest observers’ print map with a key to sites.
 2. Coming Ashore (2025). A video narrator names the beach where adults land.
@@ -34,27 +36,25 @@ Choose first. Open those readings before writing reasons.
 
 Families can explore nest surveys on the speaker’s illustrated page, Back to the Beach.
 
-Maker, aim and clue __________________
+Maker, aim and clue __________________________________________
+
+________________________________________________________
 
 <div style="break-before:page"></div>
 
 ## Shore notes
 
-1. Nesting Map | Loggerhead nests per equal stretch
+**1. Nesting Map** | Loggerhead nests per equal stretch. Earlier • North 3, South 9. Later • North 8, South 4. Magnetic patterns drew closer together in the north. They spread apart in the south.
 
-   Earlier • North 3, South 9. Later • North 8, South 4.
+**2. Coming Ashore** | The narrator names North Beach. Adults return there from the sea.
 
-   Magnetic patterns drew closer together in the north. They spread apart in the south.
+**3. Magnetic Clues** | Each area has its own pattern in Earth’s magnetic field. Young turtles might learn it. Adults might recognize it along the coast.
 
-2. Coming Ashore | The narrator names North Beach. Adults return there from the sea.
+**4. Beach Guide** | For nest locations see Nesting Map. For shell shapes see Shell Guide.
 
-3. Magnetic Clues | Each area has its own pattern in Earth’s magnetic field. Young turtles might learn it. Adults might recognize it along the coast.
+**5. Beach Album** | Tiny hatchlings head down the sand.
 
-4. Beach Guide | For nest locations see Nesting Map. For shell shapes see Shell Guide.
-
-5. Beach Album | Tiny hatchlings head down the sand.
-
-6. Field Tables | YK 3.7, LS 8.1.
+**6. Field Tables** | YK 3.7, LS 8.1.
 
 ## Uncover after the program
 
@@ -62,8 +62,14 @@ Back to the Beach | Each turtle returned to its own hatch site.
 
 Independent survey | North Beach, eight nests. South Beach, four nests.
 
-Verdict and evidence __________________
+Verdict and evidence __________________________________________
+
+________________________________________________________
 
 Use your notebook for longer reasons and your answer.
 
-After sharing • Step ratings ______ Learned ______ Evidence clarity ______ Change ______
+After sharing • Step ratings ______ Evidence clarity ______
+
+Learned __________________________________________________
+
+Change __________________________________________________

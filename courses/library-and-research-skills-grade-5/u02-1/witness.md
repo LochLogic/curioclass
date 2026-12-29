@@ -2,10 +2,17 @@
 piece: blank
 course: library-and-research-skills-grade-5
 unit: 2.1
-version: draft 3
+version: draft 4
 credit: Curio Class
 ---
 # Witness strips
+
+<style>
+body.student { line-height: 1.15; }
+.student h2 { margin: .4em 0 .15em; }
+.student p, .student table, .student ol { margin-top: .22em; margin-bottom: .15em; }
+.student td, .student th { padding: .1em .3em; }
+</style>
 
 Invented for practice.
 
@@ -28,13 +35,13 @@ A page asks for your name and a photo. Act out your response.
 
 | Outside clue | Maker | Aim |
 |---|---|---|
-| 1. Art lesson • Tutor’s poster page with tracing paper | ___ | ______ |
-| 2. Order form • Vendor’s east stretch page with nest flag prices | ___ | ______ |
-| 3. Swim practice plan • Coach’s routes page with drills | ___ | ______ |
+| 1. Art lesson • Tutor’s poster page with tracing paper | ___ | __________ |
+| 2. Order form • Vendor’s east stretch page with nest flag prices | ___ | __________ |
+| 3. Swim practice plan • Coach’s routes page with drills | ___ | __________ |
 
 Final east stretch log this morning • three nests and one empty hole.
 
-Claim 2 verdict ______ Evidence ______
+Claim 2 verdict _________ Evidence __________________________
 
 What would settle the crossing? ______________________________
 
@@ -45,8 +52,8 @@ What would settle the crossing? ______________________________
 
 3 | Use the separate record after predicting.
 
-| Claim | New decision | Change from original |
+| Claim | New decision | Change from original and record needed |
 |---|---|---|
-| 1 | ___ | __________ |
-| 2 | ___ | __________ |
-| 3 | ___ | __________ |
+| 1 | ___ | ______________________________ |
+| 2 | ___ | ______________________________ |
+| 3 | ___ | ______________________________ |
