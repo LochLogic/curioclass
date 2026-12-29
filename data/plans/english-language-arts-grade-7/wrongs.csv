@@ -419,3 +419,94 @@ sC-X59,"clear, useful. The claim is true because it says “river ecosystems.”
 sC-X59,"clear, usefull. It will guide future projects.",,,O,A spelling is guessed without checking.
 sC-X59,clear useful. It will guide future projects.,,,x,Misses the needed comma between equals. Retest both orders.
 sC-X60,They were much cooler.,,,L,Spelling correction is offered as revision of meaning.
+s03-X61,I like the second ending.,,,C,An assertion replaces located evidence.
+s03-X62,Different dates mean they contradict each other.,,,U,Different emphasis is treated as factual contradiction.
+s03-X62,Both are interesting.,,,C,An assertion replaces located evidence.
+s03-X63,The editors used rope.,,,A,A figurative expression is read literally.
+s03-X63,Lavish sounds neutral.,,,B,Connotation is treated as neutral.
+s03-X63,The entry means cooling. That is my whole note.,,,W,A collected definition is detached from comprehension.
+s03-X64,One protected child means worldwide eradication.,,,E,Immunity is confused with global eradication.
+s03-X64,It took a while.,,,C,An assertion replaces located evidence.
+s03-X65,Pan tells me the entire definition.,,,V,One word part is treated as a complete definition.
+s03-X65,Pan means a cooking dish here.,,,D,The first familiar meaning overrides context.
+s03-X66,Writing the letter proves she invented it.,,,C,An assertion replaces located evidence.
+s03-X67,Onesimus signed this letter.,,,C,An assertion replaces located evidence.
+s03-X68,He proved it everywhere.,,,C,An assertion replaces located evidence.
+s03-X69,I skipped the entries because I knew the sound.,,,F,A reference result is guessed rather than consulted.
+s03-X69,I kept my guess without comparing.,,,G,A preliminary inference is never checked.
+s03-X69,Contact and transmission always mean the same.,,,H,Related words are assumed to be synonyms.
+s03-X70,What are all diseases?,,,I,A research question is too broad to answer.
+s03-X70,Health news for a question about measles spread.,,,J,Search terms do not express the question.
+s03-X71,The agency is right just because it is official.,,,K,Institutional authority is treated as proof of every claim.
+s03-X71,It is wrong.,,,C,An assertion replaces located evidence.
+s03-X72,"It spreads through contact with the feces or sneeze/cough droplets of an infected person, even if they don’t have visible symptoms.",,,L,Copied language is presented as paraphrase.
+s03-X72,Source for both is a polio website.,,,M,A citation cannot lead back to its source.
+s03-X74,Everything about illness?,,,I,A research question is too broad to answer.
+s03-P74,Distance measures miles here.,,,A,A figurative expression is read literally.
+s03-P74,Pause adds no doubt.,,,B,Connotation is treated as neutral.
+s03-P74,Pause stops a recording.,,,D,The first familiar meaning overrides context.
+s03-P74,Epi defines the whole word.,,,V,One word part is treated as a complete definition.
+s03-P74,I guessed the sound without looking.,,,F,A reference result is guessed rather than consulted.
+s03-P74,I kept my guess without checking.,,,G,A preliminary inference is never checked.
+s03-A1,A bridge crosses water.,,,A,A figurative expression is read literally.
+s03-A1,Boast just means statement.,,,B,Connotation is treated as neutral.
+s03-A1,Immunized means excused from a rule.,,,D,The first familiar meaning overrides context.
+s03-A2,Booked ahead.,,,D,The first familiar meaning overrides context.
+s03-A3,Pan gives the complete definition.,,,V,One word part is treated as a complete definition.
+s03-A4,I guessed the sound and skipped the entries.,,,F,A reference result is guessed rather than consulted.
+s03-A5,I kept it because my first answer is always right.,,,G,A preliminary inference is never checked.
+s03-A6,Here are unrelated facts about four diseases.,,,R,A presentation has no salient finding.
+s03-A7,My picture fills the empty corner.,,,S,A display decorates without clarifying.
+s03-A8,I read the same unexplained jargon twice.,,,T,Speech ignores the audience's knowledge.
+s03-A9,They contradict each other about the counts.,,,U,Different emphasis is treated as factual contradiction.
+s03-A9,Both discuss disease.,,,C,An assertion replaces located evidence.
+s03-A10,Hinge is door hardware.,,,A,A figurative expression is read literally.
+s03-A10,Commanding just means ordinary.,,,B,Connotation is treated as neutral.
+s03-A10,"Recall means calling something back, unrelated to the results.",,,W,A collected definition is detached from comprehension.
+s03-A11,A musical device.,,,D,The first familiar meaning overrides context.
+s03-A12,Epi tells me the whole definition.,,,V,One word part is treated as a complete definition.
+s03-A13,I skipped the cards and guessed the sound.,,,F,A reference result is guessed rather than consulted.
+s03-A14,I kept it without checking.,,,G,A preliminary inference is never checked.
+s03-A15,Both pairs are synonyms.,,,H,Related words are assumed to be synonyms.
+s03-A16,I copied a definition without connecting it to my reading.,,,W,A collected definition is detached from comprehension.
+s03-A17,Everything about diseases.,,,I,A research question is too broad to answer.
+s03-A18,I used no search terms.,,,J,Search terms do not express the question.
+s03-A18,The official seal proves every claim.,,,K,Institutional authority is treated as proof of every claim.
+s03-A18,I copied the page as my own paraphrase.,,,L,Copied language is presented as paraphrase.
+s03-A18,My citation is health.,,,M,A citation cannot lead back to its source.
+s03-A19,A list of facts in random order.,,,O,Facts are listed without explanatory organization.
+s03-A20,I wrote the address on paper so it works.,,,N,A written address is treated as a functioning link.
+s03-A21,Both discuss a trial.,,,C,An assertion replaces located evidence.
+s03-A22,A random list without a preview.,,,O,Facts are listed without explanatory organization.
+s03-A23,A quotation dropped in without explanation.,,,AA,A quotation is placed with no explanation.
+s03-A24,"Every transition is also, even for contrasts.",,,AB,Transitions list ideas but state no relationship.
+s03-A25,Prevention means cure.,,,Q,A domain word is used with the wrong meaning.
+s03-A26,I only changed the font.,,,P,Cosmetic editing is treated as revision of meaning.
+s03-A27,I agree without evidence.,,,C,An assertion replaces located evidence.
+s03-A28,We will talk later.,,,X,A discussion runs with no named role or deadline.
+s03-A29,Yes?,,,Y,A question closes the topic instead of drawing out more.
+s03-A30,I ignored the new limit.,,,Z,New information is ignored.
+s03-X75,What else about diseases?,,,I,A research question is too broad to answer.
+s03-X75,My answer is right because everybody knows it.,,,C,An assertion replaces located evidence.
+s03-X76,Water is bad.,,,C,An assertion replaces located evidence.
+s03-X77,Everyone knows this.,,,C,An assertion replaces located evidence.
+s03-X77,I ignored the new limit and kept my absolute claim.,,,Z,New information is ignored.
+s03-X77,Someone will check later.,,,X,A discussion runs with no named role or deadline.
+s03-X78,A pile of facts without an order.,,,O,Facts are listed without explanatory organization.
+s03-X78,I typed an address without opening it.,,,N,A written address is treated as a functioning link.
+s03-X79,Transmission means treatment.,,,Q,A domain word is used with the wrong meaning.
+s03-X79,I pasted the source as my own paragraph.,,,L,Copied language is presented as paraphrase.
+s03-X79,My only credit is cholera.,,,M,A citation cannot lead back to its source.
+s03-X80,Also just adds another point.,,,AB,Transitions list ideas but state no relationship.
+s03-X80,I changed only the font.,,,P,Cosmetic editing is treated as revision of meaning.
+s03-X80,I entered the address without opening it.,,,N,A written address is treated as a functioning link.
+s03-X81,Conversation always spreads cholera.,,,C,An assertion replaces located evidence.
+s03-X81,I added colored bubbles with no route.,,,S,A display decorates without clarifying.
+s03-X82,I listed unrelated facts.,,,R,A presentation has no salient finding.
+s03-X82,My picture only decorates the page.,,,S,A display decorates without clarifying.
+s03-X82,I repeated unexplained terms for both listeners.,,,T,Speech ignores the audience's knowledge.
+s03-X86,I made an unsupported assertion.,,,C,An assertion replaces located evidence.
+s03-X86,I replaced the missing citation with a topic.,,,M,A citation cannot lead back to its source.
+s03-X86,I copied an address without testing it.,,,N,A written address is treated as a functioning link.
+s03-X86,I never checked my first meaning.,,,G,A preliminary inference is never checked.
+s03-X86,I added unrelated facts.,,,R,A presentation has no salient finding.

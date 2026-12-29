@@ -109,3 +109,41 @@ from_day,to_day,what,where,minutes,error,note
 58,59,sC-A58a sC-A58b sC-A58c,Groups,5,,"Return proofs and paragraph in the same folder as the literary check. Try one cue, then use the largest group for one common repair."
 59,60,sC-X59,Groups,5,,Return the edited report claim and apply the cue to the path prediction.
 60,61,sC-X60 sC-P60-4 sC-P60-5 sC-P60-6 sC-P60-7 sC-P60-8 sC-P60-9,Warm-up,1,,"Return the slip and unscored sheet together. Apply the cue to a lead detail. Use the five-minute reading group for follow-up. Keep other notes for days 63, 65, 70, 76 and 82."
+61,62,s03-X61,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+62,63,s03-X62,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+63,64,s03-X63,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+64,65,s03-X64,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+65,66,s03-X65,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+66,67,s03-X66,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+67,68,s03-X67,Together,5,,Return privately. Use five minutes in Together for attribution.
+68,69,s03-X68,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+69,70,s03-X69,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+70,71,s03-X70,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+71,72,s03-X71,Warm-up,5,,Return privately. Correct both claims immediately after collection on day 71.
+72,74,s03-X72,Groups,1,,Return privately. Use the separate five-minute E72 group.
+73,74,s03-A1 s03-A2 s03-A3 s03-A4 s03-A5,Groups,2,,Return privately. Assign one priority after two 75-minute marking sessions.
+74,75,s03-P74 s03-X74,Warm-up,5,,Return privately. Keep the repair separate from the question review.
+83,86,s03-A6 s03-A7 s03-A8,Groups,1,,Return privately. Return all three records together.
+84,86,s03-A9 s03-A10 s03-A11 s03-A12 s03-A13 s03-A14 s03-A15 s03-A16 s03-A21,Groups,1,,Return privately. Carry the citation result once.
+85,86,s03-A17 s03-A18 s03-A19 s03-A20 s03-A22 s03-A23 s03-A24 s03-A25 s03-A26 s03-A27 s03-A28 s03-A29 s03-A30,Groups,1,,Return privately. No second performance.
+61,62,Small group 1 from day 61,own,5,,Separate roster for one remaining priority. C
+62,63,Small group 1 from day 62,own,5,,Separate roster for one remaining priority. C U
+63,64,Small group 1 from day 63,own,5,,Separate roster for one remaining priority. A B W
+63,64,Small group 2 from day 63,own,5,,Separate roster for one remaining priority. A B W
+64,65,Small group 1 from day 64,own,5,,Separate roster for one remaining priority. E C
+65,66,Small group 1 from day 65,own,5,,Separate roster for one remaining priority. D V
+68,69,Small group 1 from day 68,own,5,,Separate roster for one remaining priority. C X
+69,70,Small group 1 from day 69,own,5,,Separate roster for one remaining priority. F G H
+69,70,Small group 2 from day 69,own,5,,Separate roster for one remaining priority. F G H
+70,71,Small group 1 from day 70,own,5,,Separate roster for one remaining priority. I J
+71,72,Small group 1 from day 71,own,5,,Separate roster for one remaining priority. K C
+74,75,Small group 1 from day 74,own,5,,Separate roster for one remaining priority. A B D V F G
+75,76,s03-X75,Warm-up,1,,Return privately before discussion of the cue.
+76,77,s03-X76,Warm-up,1,,Return privately before discussion of the cue.
+77,78,s03-X77,Warm-up,1,,Return privately before discussion of the cue.
+78,79,s03-X78,Warm-up,1,,Return privately before discussion of the cue.
+79,80,s03-X79,Warm-up,1,,Return privately before discussion of the cue.
+80,81,s03-X80,Warm-up,1,,Return privately before discussion of the cue.
+81,82,s03-X81,Warm-up,1,,Return privately before discussion of the cue.
+82,83,s03-X82,Set-up,1,,Return the unscored practice cue with the rehearsal record before the formal talk.
+86,87,s03-X86,Warm-up,1,,Keep the day 86 private self-check after the inked response. Return the filed correction with the record after the day 87 hook. No new score.
