@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 teacher_note: US Environmental Protection Agency, Electronics Donation and Recycling, read 2026-12-10. Rechecked 2026-12-28. Back with retry-states.md. Hide the reverse until revision ends.
 ---
@@ -39,6 +39,6 @@ Coach and player both sign in. Coach key [ edit ] · Player key [ read only ]. W
 
 Mine → metal → phone → truck → dump
 
-Add what happens to the metal supply and the waste. What could delay the truck trip?
+Draw what happens to the waste after pickup. Show the effect on metal supplies. How could you delay disposal?
 
 {small}

@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # Club cards
@@ -51,11 +51,13 @@ Wrong locks · Baker ______ Guard ______ Clerk ______
 
 Go back to Start. Trade the guard's and clerk's keys. Who can enter each place now?
 
+**Long lesson only.** Trade back. List the three rooms in your notebook. What happened to one worker’s identity? Explain why.
+
 Partner cards · River [ gate ] and Sky [ office ]. Change one room without changing who entered.
 
 **Repair**
 
-Staff confirmed both links below. Circle the faster time in each row.
+Both links are confirmed. Circle each faster time. Use both rows to replace “Cable always wins” in your notebook.
 
 | Place | Cable | Wireless |
 |---|---|---|

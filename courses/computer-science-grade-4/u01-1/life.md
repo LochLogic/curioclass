@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 teacher_note: US Environmental Protection Agency, Electronics Donation and Recycling, read 2026-12-10. Rechecked 2026-12-28. Keep the chart for day 10.
 ---
@@ -50,7 +50,7 @@ Challenge this claim with a card. “Pickup solves the whole waste problem.”
 
 **Door repair**
 
-Both visitors signed in. Try each key at both doors. Why can't Fern enter music?
+Both visitors signed in. Try each key at both doors. Explain Fern's results. What did signing in establish?
 
 | Visitor | Key | Supply room [ ◆ ] | Music room [ ● ] |
 |---|---|---|---|

@@ -57,7 +57,7 @@ s01-P4-6,Making more needs no energy.,,,x,Check the intended action before treat
 s01-P4-7,Recycling makes all waste vanish.,,,x,Check the intended action before treating a label as a misconception.
 s01-P4-8,"Yes, signing in opens it.",,,D,Check the intended action before treating a label as a misconception.
 s01-P4-9,Collection ends the waste.,,,E,Check the intended action before treating a label as a misconception.
-s01-P4-10,It never becomes waste.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-10,Keeping the old laptop means the new one uses no materials.,,,x,Check the intended action before treating a label as a misconception.
 s01-P6-1,Signing in opens every room.,,,D,Check the intended action before treating a label as a misconception.
 s01-P6-2,Open the case first.,,,A,Check the intended action before treating a label as a misconception.
 s01-P6-3,Use cable everywhere because it always wins.,,,C,Check the intended action before treating a label as a misconception.
@@ -69,3 +69,5 @@ s01-P6-8,Cable must always win.,,,C,Check the intended action before treating a 
 s01-P2-11,The desk still fits.,,,x,Check the intended action before treating a label as a misconception.
 s01-P3-12,The second keys open every room.,,,D,Check the intended action before treating a label as a misconception.
 s01-P6-9,Eleven still lies beyond both cords.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-12,The old reports prove what the signal will be on each side now.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-13,Trading back makes the guard a different person.,,,x,Check the intended action before treating a label as a misconception.

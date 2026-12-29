@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # Studio mat
@@ -26,6 +26,8 @@ Mark cable reach.
 **Second cord.** Redraw reach for two tiles in your notebook. Explain two changes.
 
 Return to six tiles. Add signals at the desk, shelf and nook in order. Reports in order are strong, weak and none. Add a wall between desk and shelf. Circle spots with both links. Mark two test points across the wall.
+
+**Long lesson only.** In your notebook move the wall between shelf and nook. Mark two new test points. What can’t the old reports prove?
 
 Staff confirmed both studio links. At the desk a file takes 11 seconds wired and 19 wireless.
 
