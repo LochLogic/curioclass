@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Private day 3 card. Read behind a screen only to the assigned child.
+teacher_note: Day 3. One sheet for the assigned child in each pair. Read it aloud. The child draws alone. The sheet is the scored record.
 ---
 # What changed?
 
@@ -13,3 +13,5 @@ teacher_note: Private day 3 card. Read behind a screen only to the assigned chil
 A mouse clicks. A lamp lights on the screen.
 
 How did the parts work together to light the lamp picture?
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 390" width="100%" role="img" aria-label="Open space for drawing"><g fill="none" stroke="#17364a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="650" height="380" rx="5" fill="white"/></g></svg>

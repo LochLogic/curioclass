@@ -1,5 +1,9 @@
 # Codex push with Claude's final reads beside it (from 2026-12-25)
 
+> **Now (2026-12-29):** the Codex pool refills daily at 16:00 MST through 2026-12-31. Three fix rounds, then one last fix.
+> Claude's normal soft stop is 98 percent: start no new reads, finish the running ones, merge, sign and hand over. Lanes and
+> next sections are in docs/HANDOFF.md. The rest of this page is the start plan.
+
 Lemay, 2026-12-24: Codex writes, and Claude keeps up with the final reads until its own weekly pool reaches 92 percent, so
 Codex works from the final reads as it goes.
 
