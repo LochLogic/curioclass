@@ -551,7 +551,7 @@ s05-E2b,The mission seized Japan.,,,C,
 s05-E2c,The alliance only traded.,,,C,
 s05-E2d,An ancient eyewitness reported personal experience.,,,N,
 s05-E2e,A Silla soldier recorded the attack firsthand.,,,N,
-s05-E2f,Both only discuss conquest.,,,C,
+s05-E2f,Both only discuss conquest.,,,D,D-text for emphasis.
 s05-E2g,Everyone welcomed the invasion.,,,D,
 s05-E3a,Both regions were identical plains.,,,E,
 s05-E3b,Water made every practice identical.,,,E,
@@ -694,3 +694,4 @@ s05-P62-65,The seals name a king.,,,W,
 s05-P62-66,The other tablets must name a council.,,,W,
 s05-P62-67,Every school adopted the books.,,,Y,
 s05-P62-68,Every district enrolled everyone.,,,Y,
+s05-E3d,I chose contact so I can ignore the environmental explanation.,,,C,Use E-cause for the unweighed alternative.

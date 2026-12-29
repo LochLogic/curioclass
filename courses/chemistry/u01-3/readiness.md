@@ -10,8 +10,20 @@ credit: ours
 
 Draw the same water particles before and after evaporation with labels for what changes and what stays the same.
 
-Liquid ____________   Vapor ____________
+Before, liquid
+
+{tall}
+
+After, vapor
+
+{tall}
 
 Invented for practice. A factory chemically changes plant cellulose into a new fiber. Judge whether the starting material rules out a synthetic fiber, citing evidence you would seek for a new material.
 
-_______________________________
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+___________________________________________________________________________

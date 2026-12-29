@@ -8,6 +8,16 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # When does the rule take effect?
 
+<style>
+body.student table { break-inside: avoid; }
+body.student td { height: auto; line-height: 1.6; }
+body.student:not(.large) table { table-layout: fixed; }
+body.student:not(.large) th:nth-child(1) { width: 9%; }
+body.student:not(.large) th:nth-child(2) { width: 25%; }
+body.student:not(.large) th:nth-child(3) { width: 33%; }
+body.student:not(.large) th:nth-child(4) { width: 33%; }
+</style>
+
 “Only voters can help govern.” Invented for practice.
 
 The First Amendment protects asking government to address a grievance, a complaint about a wrong.
@@ -32,9 +42,9 @@ Invented for practice. Mark the event that changes membership, if shown. Underli
 
 | File | Date or unknown | Condition | Possible proof |
 |---|---|---|---|
-| 1 | ________ | ________ | ________ |
-| 2 | ________ | ________ | ________ |
-| 3 | ________ | ________ | ________ |
+| 1 | ____________<br>____________ | _________________<br>_________________ | _________________<br>_________________ |
+| 2 | ____________<br>____________ | _________________<br>_________________ | _________________<br>_________________ |
+| 3 | ____________<br>____________ | _________________<br>_________________ | _________________<br>_________________ |
 
 Try “The rule applies when ___.”
 
