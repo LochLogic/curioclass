@@ -959,3 +959,8 @@ s05-P88-10,8.37,F(27*31;100),8.37,C,Keeps only the hundredths place of the secon
 s05-P89-8,84,8*10+4,84,E,Drops the empty tens place.
 s05-P90-8,35 with 22 left,3*10+5,35,E,Omits zero tens.
 s05-P91-7,36 wholes,792//22,36,H,Reads hundredths as wholes.
+s05-P95-7,3 thousandths,3,3,B,Keeps the original digit without trading through the zeros.
+s05-P95-8,Hundredths,F(1;100),0.01,C,Keeps the smaller factor unit instead of multiplying both units.
+s05-P95-9,0.4 meter,F(4;10),0.4,F,Appends the remainder as tenths instead of sharing it among nine teams.
+s05-P95-10,33,33,33,H,Treats hundredths as ones.
+s05-P95-11,30,30,30,I,Subtracts the group count instead of the amount removed.
