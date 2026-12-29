@@ -1178,7 +1178,7 @@ s06-P108-4,12 and 18,6*2|6*3,12|18,M,Multiplies six by the exponent.
 s06-P108-5,6 dots,4+2,6,x,Adds another pair to four.
 s06-P108-6,10 for the last picture,2*5,10,M,Multiplies two by five.
 s06-P108-7,3^4,,,x,Leaves the missing factor out of the count.
-s06-P108-8,1,,,x,Reads the count as the value.
+s06-P108-8,"One factor, so the value is 1.",,,x,Reads the count as the value.
 s06-P108-9,Two new dots,,,x,Adds two instead of doubling.
 s06-P109-1,75/10,F(75;10),15/2,x,Uses tenths instead of hundredths.
 s06-P109-2,3.742,(837+2905)/1000,3.742,x,Aligns final figures instead of decimal points.
