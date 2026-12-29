@@ -8,6 +8,8 @@ teacher_note: Use as the whole half slip. Say the record is invented for practic
 ---
 # Exit card 64
 
+Private folder number __________
+
 Invented for practice. An invented adult claims a civics pass makes someone a citizen.
 
 Use exit card 64. How would you correct that claim using the usual adult route and one other route?

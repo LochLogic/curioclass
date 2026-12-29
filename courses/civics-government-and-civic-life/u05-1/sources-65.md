@@ -15,19 +15,22 @@ Use the Constitution. Give a reason for each answer. Write before sharing.
 3. Which branch decides cases?
 4. Which chamber alone can impeach?
 5. Which chamber tries impeachments?
-6. What purpose concerning justice appears in the Preamble?
+6. Invented for practice. A judge gives both sides equal time to present evidence. Which Preamble purpose fits, and what detail supports it?
 
 Impeach means bring formal charges here.
 
-Check against the Preamble and Articles I, II and III. National Archives, Constitution, public domain.
+After answering, check the matching excerpt with your partner. National Archives, Constitution, public domain.
 
-Invented for practice. Put the events on a timeline. For an ordinary adult, arrange approval, application, oath and interview. Add screening and the two tests. Mark when membership begins.
+Invented for practice. Order each record. Add both tests at the correct stage. Mark when citizenship begins and explain why. Contrast the later child change with the adult route.
 
-A qualifying birth takes place in February. Proof arrives in October. A different child meets the last legal condition for automatic acquisition in July. Mark each effective date. Contrast the later change with an adult’s route.
+1. Qualifying birth abroad in February. Proof in October.
+2. All conditions for acquisition through a parent first met in July. Proof in December.
+3. Ordinary adult file in one year. November oath, April screening, September approval, January application, June interview.
 
 | Route | Earlier | Later | Effective date |
 |---|---|---|---|
-| Adult | ________ | ________ | ________ |
-| Birth | ________ | ________ | ________ |
-| Child | ________ | ________ | ________ |
+| 1 Birth | ________ | ________ | ________ |
+| 2 Child | ________ | ________ | ________ |
+| 3 Adult | ________ | ________ | ________ |
 
+Use notebook space for the sequence. Try “The rule applies when ___.”

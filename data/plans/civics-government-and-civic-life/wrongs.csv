@@ -665,23 +665,23 @@ s06-N2,15 gave everyone the vote.,,,x,"three correct matches including the punis
 s06-N3,"A name alone, Rosa Parks.",,,x,a named historical action linked to its actual goal.
 s05-P64-1,Only voters can make requests.,,,x,A resident can petition the government to address a grievance.
 s05-P64-2,Athenian rules govern here today.,,,x,"Adult male citizens voted. Women, enslaved people and resident foreigners were excluded. US law governs here."
-s05-P64-3,Proof sets the date.,,,x,Birth sets the date.
-s05-P64-4,Only the proof date matters.,,,x,The after-birth rule requires all conditions before eighteen.
+s05-P64-3,November proof starts citizenship.,,,x,May and a distinction between qualifying birth and later evidence.
+s05-P64-4,Both qualify because the conditions come together in June.,,,x,"First timeline only, applying the before-eighteen limit to the two dates."
 s05-P64-5,June interview proves membership.,,,A,"March birth abroad qualifies, confirmed in September. In August all child conditions hold, which a dated residence and custody record could support. The adult date is unknown without evidence such as an oath record."
-s05-P64-6,The document has to arrive the same day.,,,x,A later record of the qualifying March birth could confirm the earlier event.
+s05-P64-6,Citizenship began when the record was issued in June.,,,x,Birth date and why the issue date describes the record rather than acquisition.
 s05-P65-1,The executive branch decides the case.,,,x,"The judicial branch resolves cases, helping establish justice."
 s05-P65-2,Courts.,,,x,Congress holds legislative power under Article I.
 s05-P65-3,Congress.,,,x,The President under Article II.
 s05-P65-4,The legislative branch.,,,x,The judicial branch under Article III.
 s05-P65-5,The Senate brings the charges.,,,x,"The House under Article I, section 2."
-s05-P65-6,The October proof begins citizenship.,,,H,"Application, screening, interview with English and civics, approval, then usually the oath. February birth and July completion of child conditions take effect by law. Adults usually apply and take the oath."
+s05-P65-6,The October proof begins citizenship.,,,H,"Two child dates distinguished from proof, ordered adult dates with both tests at interview, and how automatic acquisition differs from the usual adult application and oath."
 s05-P65-7,The House holds the trial.,,,x,"The Senate under Article I, section 3."
-s05-P65-8,It promises that nobody will disagree.,,,x,Establishing justice.
+s05-P65-8,The purpose is to prevent all disagreement.,,,x,Establishing justice linked to impartial treatment through equal time.
 s05-P66-1,Only voters can publish.,,,B,Freedom of the press or speech.
-s05-P66-2,Citizenship alone suffices.,,,I,The President must be at least 35 or have fourteen years of US residence. Accept natural born citizenship.
-s05-P66-3,Voting triggers the tax.,,,S,Taxable income triggers the stated liability.
+s05-P66-2,Citizenship alone suffices.,,,I,Residence requirement of fourteen years and a two-year shortfall.
+s05-P66-3,Voting triggers the tax.,,,S,Identify the income and show it exceeds the invented threshold.
 s05-P66-4,The interview ends the process.,,,A,Approval and the oath still follow.
-s05-P66-5,A citizen of any age can serve in the Senate.,,,I,Voting is optional for eligible citizens. Summoned qualified citizens must respond. Taxes owed support services regardless of citizenship. Age blocks the Senate bid. Enlistment depends on further conditions. Speech and procedures protect residents. Requests or public objections can alert officials.
+s05-P66-5,A summons guarantees trial selection and age bars running for Senate.,,,I,"Seven conditions, types and purposes, including voluntary federal voting without an abstention penalty, required response distinct from selection, and age 30 to take the Senate oath. Accept a distinction between running and serving. Require a shared duty supported by its condition and facts, plus a way to influence officials."
 s05-P66-6,Everyone must appear without a summons.,,,O,There is no summons to answer. Eligibility can remain.
 s05-P67-1,Both carry legal force.,,,x,Filing the form is required. Courtesy is requested.
 s05-P67-2,The protesters make the appointment.,,,x,The mayor holds the granted power.
@@ -736,3 +736,6 @@ s05-P76-10,Only the paid job serves the public.,,,J,The gardener and unpaid help
 s05-P76-11,The complaints establish both results.,,,L,Compare customer counts and waiting times across comparable market days. The board can change the schedule.
 s05-P76-12,Risk proves publication continued.,,,M,A threatened loss for defending expression supports courage. Later issues could show continued publication.
 s05-P76-13,A title settles the judgment.,,,F,"Connect a corrected step to the record or limit a sound conclusion. For example, later comparable bids could qualify a judgment based on one exception."
+s05-P64-7,Assembly eligibility decides both dates.,,,x,Federal birth and later acquisition rules matched to their files and why the assembly cannot decide either.
+s05-P66-7,The voting fact creates a duty to pay.,,,S,Point to the binding tax rule and connect its threshold to the worker.
+s05-P66-8,All children born abroad must apply as adults.,,,H,"April and qualifying birth abroad under law, distinguished from later proof."

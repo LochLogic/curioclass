@@ -24,18 +24,26 @@ Residents can speak, petition for action and protest peacefully. Government must
 
 US Constitution, Articles I and II and Amendments I, V and XIV • US Courts • 28 USC 1866 • 10 USC 504 • 18 USC 611 • Publication 519 • Bridges v. Wixon. Federal texts summarized, public domain.
 
-Invented for practice. A notice says a worker owes tax because taxable income triggered liability. Underline the trigger.
+Invented for practice. This classroom tax is due on taxable income above $800. A worker cannot vote and has $950 in taxable income. Underline the fact that makes payment due and explain why.
 
-Other files • An eligible voter stays home. A juror receives a summons. A worker owes tax. A citizen aged 28 seeks a Senate seat. A recruit asks about language requirements. A columnist criticizes policy. An owner contests a government seizure.
+1. An eligible voter fears a fine for skipping a federal election.
+2. A qualified citizen thinks a federal summons means selection for trial.
+3. A permanent resident owes tax under the same rule on $900 taxable income.
+4. A citizen aged 28 asks to take the Senate oath today.
+5. A recruit asks about language requirements.
+6. A columnist criticizes policy.
+7. An owner contests a government seizure.
 
-Mark each condition and distinguish choices, protections and duties. Support a claim about a shared duty. How might a petition or protest influence an official?
+Correct claims 1 and 2 in the chart. Give each condition, type and purpose. Support a shared duty with its rule and facts. How could a petition or protest influence an official?
+
+Try “The rule applies when ___.”
 
 | File | Condition | Type | Purpose |
 |---|---|---|---|
-| Ballot | ________ | ________ | ________ |
-| Summons | ________ | ________ | ________ |
-| Tax | ________ | ________ | ________ |
-| Office | ________ | ________ | ________ |
-| Service | ________ | ________ | ________ |
-| Column | ________ | ________ | ________ |
-| Seizure | ________ | ________ | ________ |
+| 1 Ballot | ________ | ________ | ________ |
+| 2 Summons | ________ | ________ | ________ |
+| 3 Tax | ________ | ________ | ________ |
+| 4 Office | ________ | ________ | ________ |
+| 5 Service | ________ | ________ | ________ |
+| 6 Column | ________ | ________ | ________ |
+| 7 Seizure | ________ | ________ | ________ |

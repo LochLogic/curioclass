@@ -14,24 +14,26 @@ The First Amendment protects asking government to address a grievance, a complai
 
 National Archives • Bill of Rights, public domain summary.
 
-The Fourteenth Amendment covers birth in the United States under US jurisdiction, meaning legal authority here. Federal law also covers some births abroad. A citizen parent alone does not settle every case.
+The Fourteenth Amendment covers birth in the United States under US jurisdiction, meaning subject to US law. Court jurisdiction concerns which cases a court may hear. Federal law also covers some births abroad. A citizen parent alone does not settle every case.
 
-Under one law a child born abroad can acquire citizenship automatically before eighteen. The child must live in the United States after lawful admission for permanent residence, in a citizen parent’s legal and physical custody. All required conditions must hold.
+Under one law a child born abroad can acquire citizenship automatically before eighteen. Under the general rule used here, the child must live in the United States after lawful admission for permanent residence, in a citizen parent’s legal and physical custody. All required conditions must hold.
 
 The usual adult route includes permanent residence, residence and physical presence requirements and good moral character. Applicants file, undergo screening and attend an interview with English and civics tests. Approval and an oath, a formal promise, normally follow. Exceptions and communication aids exist.
 
-National Archives, Amendment XIV • 8 USC 1401, 1409, 1431, 1423, 1427, 1446, 1448 • 6 CFR 15.60. Federal texts summarized, public domain.
+National Archives, Amendment XIV • 8 USC 1401, 1409, 1431, 1423, 1427, 1446, 1448 • 6 CFR 15.60 • 8 CFR 335.2, 337.9. Federal texts summarized, public domain.
 
 Invented for practice. Mark the event that changes membership, if shown. Underline later proof.
 
-A • March birth abroad with every birth condition met. September paperwork confirms it.
+1 • March birth abroad with every birth condition met. September paperwork confirms it.
 
-B • April move into a citizen parent’s custody abroad. In August the child moves to the US as a lawful permanent resident. All conditions first hold then.
+2 • April move into a citizen parent’s custody abroad. In August the child moves to the US as a lawful permanent resident. All conditions first hold then.
 
-C • January application. June interview. No later record.
+3 • January application. June interview. No later record.
 
 | File | Date or unknown | Condition | Possible proof |
 |---|---|---|---|
-| A | ________ | ________ | ________ |
-| B | ________ | ________ | ________ |
-| C | ________ | ________ | ________ |
+| 1 | ________ | ________ | ________ |
+| 2 | ________ | ________ | ________ |
+| 3 | ________ | ________ | ________ |
+
+Try “The rule applies when ___.”
