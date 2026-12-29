@@ -8,6 +8,8 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 ---
 # Which route was possible?
 
+<style>body.student {font-size:12pt;line-height:1.25} .student p {margin:.3em 0}</style>
+
 Made-up ridge and towns • A funds a beacon. B hires guides. A third proposal adds harbor markers.
 
 ```
@@ -16,7 +18,19 @@ Made-up ridge and towns • A funds a beacon. B hires guides. A third proposal a
  ~~~~~~~~ sea ~~~~~~~~~~
 ```
 
-Compare navigation choices without ranking residents. ______
+Compare navigation choices without ranking residents.
+
+Both __________, but __________ because ____________________________.
+
+**Together • made-up harbor**
+
+Chart • A deep channel runs from Pine Harbor to Oak Island.
+
+Harbor clerk’s log • May 8, a boat left with a letter. May 9, the island clerk signed for it.
+
+[[s05-P58-4]]
+
+**On your own**
 
 Relief sketch • north up • ^ hills • ~ sea
 
@@ -26,10 +40,14 @@ Relief sketch • north up • ^ hills • ~ sea
             ~~~~~~~~~~~~~~       ~~~~~ Japan
 ```
 
-Baekje World Heritage Center describes exchange with China and Japan near the Yellow Sea. Use the day 54 account and revised map.
+Use the Sabi and King Seong notes in Decisions at sea with your revised day 54 map.
 
-Mark the evidence of contact. Challenge the claim that geography dictated the court’s choice. Give a reason, alternative and limit.
+Challenge the claim that geography dictated the court’s choice. Give a reason, alternative and limit.
 
-{work}
+{tall}
 
-Test the third proposal using the same criterion. ______
+Test the third proposal using the same criterion.
+
+Benefit ____________________________________________________________
+
+Limit ______________________________________________________________
