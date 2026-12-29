@@ -19,7 +19,7 @@ Name ____________________
 | 2016 | 65 to 74 | 27,839 | 21,908 | 20,219 | 72.6% |
 | 2020 | 65 to 74 | 31,649 | 25,027 | 24,050 | 76% |
 
-60M • Bureau survey guide, undated, explaining methods to readers. The Current Population Survey asks about voting.
+60M (undated) and 60S (revised June 2024) • Census Bureau guides explain methods to readers. The Current Population Survey asks about voting. It uses probability sampling to select households.
 
 60C • Census Bureau, January 2022, P20-585, page 2, comparing records for readers. Survey estimates can differ from official counts.
 
@@ -29,7 +29,7 @@ Federal data and summary • public domain.
 
 Mark the base for the published rate in the first age row. What would a registered base measure? “The heading tells me to divide by ___.”
 
-Invented for practice. Market organizers, July of year Q, public poll. All 22 morning market volunteers support a proposal.
+Invented for practice. Public poll, July of year Q. Market organizers asked only the 22 volunteers working there that morning. All supported the proposal.
 
 Use your notebook. (a) Mark the publisher, release dates, readers, purpose and payer for both tables. Mark unknowns. Compare reported voting within each age band in writing. Cite years, rates and changes in percentage points. Give one check against the originals. (b) Can the market poll represent all voters? Explain. Suggest a voting barrier and evidence to test it.
 
