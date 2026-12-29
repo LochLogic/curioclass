@@ -1271,7 +1271,7 @@ s16-X368,It's about wool. They weigh it. They weigh the wool.,,,D,"Topic first a
 s16-X369,Now there's a seat.,,,B,Connect the work with bamboo to the seat. Allow a labeled drawing or dictation.
 s16-X370,It makes buttons.,,,J,Link shells to buttons.
 s16-X371,The field gets water.,,,B,Connect raising the gate to the flow. Accept attached drawing with dictated link.
-s16-X372,It's closed in now.,,,B,Link building the barrier to enclosure with because.
+s16-X372,It's closed in now.,,,B,Use because with the new fence or a sensible reason for it.
 s16-X373,Oil comes out. (After hearing that pressing released it.),,,B,"Relay the actual first action and result heard. Log source slips separately. If no link was given, repeat with a clear report before judging."
 s16-X374,"I said so, so I'm done. Ring at join.",,,K,Match a keep or fix mark to the actual function of so. Accept noticing a missing result.
 s16-X375,First there is a grass roof. Next it gives the worker grass to tie.,,,A,Connect grass through bundling to covering in sentences. Accept exact dictation.
@@ -1343,7 +1343,7 @@ s16-X367b,It's about feathers. They lie on the ground.,,,D,Dictate a topic befor
 s16-X368b,Fish lie on ice. The seller weighs them.,,,C,"Topic before any two of ice, weighing or selling tinned fish."
 s16-X368b,It's about fish. The seller weighs them.,,,D,"Topic before any two of ice, weighing or selling tinned fish."
 s16-X370b,It makes hats.,,,J,Link paper to hats.
-s16-X372b,It is shady.,,,B,Use because to link the new cover to shade.
+s16-X372b,It is shady.,,,B,Use because with the new cover or a sensible reason for it.
 s16-P362-3,To haul wood.,,,x,"Trace the picture again. To catch fish, starting at to."
 s16-P364-3,Lamps make the path dark.,,,x,"Dark path, adding lamps, visible path. Arrow from adding lamps to seeing the path, labeled with light or a clear view."
 s16-P365-3,The mat.,,,x,Trace the picture again. Straw.
