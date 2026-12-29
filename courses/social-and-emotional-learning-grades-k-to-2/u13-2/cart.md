@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 13.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Show the worker taking a returned book from the cart and placing it on the shelves. Use a separate blank fold for the message. On the day 135 page print “Scored from Town helper card. Write nothing here.”
+teacher_note: Show the worker taking a returned book from the cart and placing it on the shelves. Use a separate blank fold for the message. The day 135 page says the card is done and points to the boxes.
 ---
 # View P1
 

@@ -7,6 +7,8 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Authority and conflict
 
+<style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot {font-size:12pt;line-height:1.25} body.student p {margin:.22em 0} body.student h2 {margin:.4em 0 .2em} body.student .foot {margin-top:.25em;padding-top:.15em} body.student svg {display:block;margin:0 auto} body.student p {break-inside:avoid}</style>
+
 Invented. A fair closes during a storm. What else could contribute?
 
 ## Inside states
@@ -15,7 +17,9 @@ The English crown could enforce religious conformity. Catholics who refused face
 
 Mennonite history and an account of the movement beginning in 1525 describe Anabaptist commitments and persecution by both Catholic and Protestant authorities.
 
-French Wars of Religion, 1562 to 1598. In 1562 the Duke of Guise’s forces attacked Protestants at worship in Wassy. Conflict between Catholic and Huguenot nobles also involved influence over the monarchy. Huguenots were French Protestants. Protestant Museum.
+French Wars of Religion, 1562 to 1598. In 1562 the Duke of Guise’s forces attacked Protestants at worship in Wassy. Protestant Museum.
+
+Court rivalry. Catholic and Huguenot nobles competed for influence over the monarchy. Protestant Museum.
 
 ## Between states, 1588
 

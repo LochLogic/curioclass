@@ -669,9 +669,9 @@ s07-A1,All communities had equal rights.,,,I,Return privately. Revisit two locat
 s07-A2,Only painting generated wealth.,,,U,Return privately. Revisit producers and three evidence judgments | patron and artists | qualified comparison.
 s07-A2,Artists needed no patrons.,,,S,Return privately. Revisit producers and three evidence judgments | patron and artists | qualified comparison.
 s07-A2,Both guaranteed equal rights.,,,I,Return privately. Revisit producers and three evidence judgments | patron and artists | qualified comparison.
-s07-A3,Farming alone paid for art.,,,K,Return privately. Revisit all cities and links across regimes | investment and art | restricted government | forced sale by merchants.
-s07-A3,Everyone voted.,,,L,Return privately. Revisit all cities and links across regimes | investment and art | restricted government | forced sale by merchants.
-s07-A3,Trade ended in 1453.,,,D,Return privately. Revisit all cities and links across regimes | investment and art | restricted government | forced sale by merchants.
+s07-A3,Farming alone paid for art.,,,K,Revisit all cities and links across regimes | investment and art | restricted government | merchants’ actions and loss of captives’ choices.
+s07-A3,Everyone voted.,,,L,Revisit all cities and links across regimes | investment and art | restricted government | merchants’ actions and loss of captives’ choices.
+s07-A3,Trade ended in 1453.,,,D,Revisit all cities and links across regimes | investment and art | restricted government | merchants’ actions and loss of captives’ choices.
 s07-A4,Faith had to disappear.,,,E,Return privately. Revisit classical inheritance and capacities | funding and faith | specific transmission mechanism.
 s07-A4,Learning began from nothing.,,,M,Return privately. Revisit classical inheritance and capacities | funding and faith | specific transmission mechanism.
 s07-A4b,One person invented all five without predecessors.,,,M,Return privately. Revisit each maker matched independently in order.
@@ -753,7 +753,7 @@ s07-P102-2,The museum discovered a work nobody had seen.,,,N,The assigned distin
 s07-P102-3,The press supplied the complaint.,,,R,A link from copies to potential readers.
 s07-P102-4,The publication was harmless because Luther sought reform.,,,Q,What each account documents about the hostility.
 s07-P103-1,Each chapter began alone.,,,x,One shared association.
-s07-P103-2,Exposing the fee excuses the attacks.,,,Q,The editor’s responsibility for both choices despite wider distribution.
+s07-P103-2,Exposing the fee excuses the attacks.,,,Q,Editor’s two choices | copier’s role | why wider distribution and exposing the fee do not excuse urging harm.
 s07-P103-3,All reformers enforced one common rule.,,,G,A responsible church authority.
 s07-P103-4,Henry restored Catholic rule in 1553.,,,A,Two dated decisions and a bounded claim about power.
 s07-P104-1,The scholars supply it.,,,x,The person who offers support.
@@ -762,21 +762,41 @@ s07-P104-3,Every young person mastered the teaching.,,,x,One supported change in
 s07-P104-4,A list of school buildings proves learning.,,,x,Evidence of a learner using the teaching.
 s07-P105-1,The notice proves everyone attended.,,,x,A plausible response to the offer.
 s07-P105-2,A funny character proves the opponents lied.,,,H,An effect of reusing the insult.
-s07-P105-3,Travel proves the donor copied rival teaching.,,,O,A purpose linked to travel.
+s07-P105-3,Evening hours prove everyone learned.,,,O,Schedule linked to access | limit on learning.
 s07-P105-4,The two statements prove the pope took those coins.,,,H,What the independent texts establish and what remains unverified.
 s07-P106-1,A storm makes every fair close automatically.,,,P,A distinct possible contributing cause.
 s07-P106-2,A copy of the drawing proves obedience.,,,H,An independent record of conduct.
-s07-P106-3,Religion alone forced every noble to fight.,,,P,A political stake linked to rivalry.
+s07-P106-3,Religion alone forced every noble to fight.,,,P,A faction’s possible mobilization | how it could shift political influence.
 s07-P106-4,It must explain both sides equally.,,,x,A plausible omission.
 s07-P106-5,Belief alone made invasion unavoidable.,,,P,A mechanism tied to the fleet and evidence of the political stakes from both accounts.
-s07-P107-1,Wealth always explains every decision.,,,P,A plausible alternative purpose tied to guarding the pass.
+s07-P107-1,Wealth always explains every decision.,,,P,Plausible alternative grounded in guarding the pass | limit of spending evidence.
 s07-P107-2,Difference alone guarantees violence.,,,P,An enforcement choice and a possible consequence.
 s07-P107-3,All four changes belong in the same decade.,,,A,A dated entry in each appropriate lane on one scale.
-s07-P109-1,The clerk knew every voter’s motives.,,,T,Direct access to the count.
-s07-P109-2,The founder made every later rule.,,,A,The successor’s decision.
-s07-P109-3,The loan itself was profit.,,,K,A distinction between borrowed funds and proceeds.
-s07-P109-4,The later praise proves nobody knew the work.,,,N,Use of earlier learning.
-s07-P109-5,The circulated accusation makes the ban law.,,,H,The court’s binding decision.
+s07-P109-1,The clerk knew every voter’s motives.,,,T,Clerk’s opportunity to see the vote | motives unrecorded.
+s07-P109-2,Lin imposed the land rule.,,,A,Rey and the restriction | Sol and the expansion.
+s07-P109-3,The loan itself was profit.,,,K,Credit versus income | possible surplus linked to patronage and missing figures.
+s07-P109-4,The editor began with no earlier learning.,,,M,Earlier resource and later use in each case.
+s07-P109-5,A cartoon establishes guilt.,,,H,Binding decision | independent test of charge | independent test of enforcement.
 s07-P102-5,Only the author was at risk.,,,x,The people targeted by the demands.
-s07-P104-5,The council simply copied all Protestant teaching.,,,O,The teaching on faith and works.
+s07-P104-5,The council simply copied all Protestant teaching.,,,O,Both actions classified | teaching contrasted with supervision and why.
 s07-P105-5,The pictures establish that the accusations happened.,,,H,A different emphasis and plausible audience for each.
+s07-P105-6,Two pictures prove it happened.,,,H,Unverified event | dependence on first print.
+s07-P105-7,The picture proves bribery.,,,H,Visible action | plausible inference distinguished.
+s07-P106-6,A change of ruler automatically changed everyone’s beliefs.,,,P,Transfer of authority | enforcement decision | effect on a named minority.
+s07-P109-6,A promotion proves the family chose recruitment.,,,B,Decision and loss of family choice | later advancement cannot show consent.
+s07-P109-7,The court started the teaching.,,,C,Dated sequence | community evidence against court origin.
+s07-P109-8,Meeting rights prove equality.,,,I,Power to revoke | unequal burdens despite access.
+s07-P109-9,The visitor alone defines the tradition.,,,J,Community attribution and founder | distinct identity supported by its leadership history.
+s07-P109-10,Every resident governs.,,,L,Apply both eligibility rules.
+s07-P109-11,Conquest ended eastern trade.,,,D,Evidence on both sides of 1453 | second port and change of rule.
+s07-P109-12,Books need no workers.,,,S,Patron and producer in both cases.
+s07-P109-13,Paintings alone bring wealth.,,,U,Two producers beyond painting | limits of sales evidence.
+s07-P109-14,Language study requires abandoning faith.,,,E,Scholarship linked to religious purpose in each case.
+s07-P109-15,All three discuss the same requirement.,,,G,Attribute both initial concerns | contrast the third teaching with Calvin’s.
+s07-P109-16,The award proves nobody knew the work.,,,N,Dated early audience | dedication and limit of later recognition.
+s07-P109-17,Every change copied opponents.,,,O,Discipline linked to renewal | schools linked to Catholic service.
+s07-P109-18,Popularity explains every use.,,,F,Changed purpose for both audiences in both cases.
+s07-P109-19,Religious difference forced both wars.,,,P,Political interest and alternative decision in each religious dispute.
+s07-P109-20,Good policies cancel persecution.,,,Q,Attribute each demand and explain why achievement cannot excuse harm.
+s07-P109-21,A printer creates every grievance.,,,R,Grievance versus distribution | second grievance versus political protection.
+s07-P109-22,An official knows every household.,,,T,Official claim bounded by independent family evidence in each case.
