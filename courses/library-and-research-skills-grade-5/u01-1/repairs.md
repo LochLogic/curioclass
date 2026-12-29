@@ -69,6 +69,10 @@ Index · hunting, insect, calls → Hunting
 
 From National Park Service, Echolocation.
 
-Words ______ Return ______ Action ______
+Words ________________________________________________
+
+Return ________________________________________________
+
+Action ________________________________________________
 
 Evidence and maker ______________________________

@@ -7,6 +7,15 @@ credit: Curio Class
 ---
 # Night questions
 
+<style>
+body.student { line-height: 1.19; }
+.student h2 { font-size: 1.03em; margin: .26em 0 .08em; }
+.student p, .student table, .student ol { margin-top: .13em; margin-bottom: .13em; }
+.student td, .student th { height: auto; padding: .1em .24em; }
+.student td:empty { height: 2.1em; }
+.student .foot { margin-top: .25em; }
+</style>
+
 Folder number ______
 
 1. How do bats find their way in the dark?
@@ -37,6 +46,8 @@ How much will our ball gain in the next air trial?
 We test both seals for cracks tomorrow.
 
 Draw routes to the record, a judge or a new test. Underline your clues.
+
+Record · Judge · New test
 
 1. Which seal uses white wax?
 2. Which shape looks more elegant?
