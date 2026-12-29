@@ -7,50 +7,68 @@ credit: Curio Class
 ---
 # Harbor fair
 
+<style>
+body.student { line-height: 1.15; }
+.student h2 { margin: .32em 0 .12em; }
+.student p, .student table { margin: .2em 0; }
+.student th, .student td { height: auto; padding: .08em .3em; }
+.student table:nth-of-type(2) td { height: 1.8em; }
+.student .foot { margin-top: .35em; }
+</style>
+
 Invented for practice.
 
-## 1. Fair guide, 2025
+**1. Fair guide, 2025** • Times → Program. Places → Tent drawing.
 
-See the program for opening times and the tent drawing for places.
+**2. Program, 2025** • The fair opens in the afternoon. The tent crew posted the setup diagram for helpers.
 
-## 2. Program, 2025
-
-The fair opens in the afternoon.
-
-The tent crew posted the setup diagram for helpers.
-
-## 3. Tent drawing, 2025
-
-Planned row from left to right
+**3. Tent drawing, 2025** • Plan, left to right
 
 | Entrance | Games | Food |
 |---|---|---|
 
-## 4. Independent inspection
+**4. Independent inspection** • I checked only Entrance, at the left end.
 
-I checked only the entrance tent. It stood at the left end.
+## Three rounds
 
-| Route | Detail | What remains open |
+Record each decision, clue and limit. Verify or correct the numbered answers.
+
+**1, 3** • Follow both references. When does the fair open? Where does one tent go?
+
+| Route | Detail | Limit |
 |---|---|---|
 | ______ | __________ | __________ |
 | ______ | __________ | __________ |
 
-Follow both references. Write one detail you find at each destination.
-
-Who posted the diagram? Who uses it? What does it help them do?
+**2a, 2b** • Who posted the diagram? Who uses it? What does it help them do?
 
 Job ______ Reader ______ Purpose ____________________________
 
-What the inspection covers __________________
+**4** • Test the plan. Inspection covers __________________
 
-## Three rounds
+## Monarch evidence
 
-Use one notebook row per round. Record your decision, evidence and a limit. Check the matching answer on your returned papers. Keep or correct it and explain why.
+**1. Fall travel** • Where and when?
 
-1. Follow both routes. Check answers 1 and 3.
-2. Trace the diagram to its maker. Check both answers to 2.
-3. Test the planned row. Check answer 4 and any notebook credit.
+| Source | Preview |
+|---|---|
+| Route Notebook 2025 | Dated map dots |
+| Following a Tag 2024 | One tag, two dated locations |
+| Flight Notes 2025 | Birch Field sightings calendar |
+| Wing Atlas 2025 | Maps and references |
+| Season Log 2024 | Keyed fall counts at 6 stops |
+| Wing Close-Up 2025 | Drawing dates |
 
-Only if you need no repairs, uncover the next line and test the row again.
+**3. Wing Atlas** • Route Notebook, page 4, “Tagged sightings” · Wing Close-Up, plate 2, “Stripes”
 
-**Second inspection** | I saw Food on the left and Entrance on the right.
+**2a. Schedule** • Flight Notes walk guides include booking slips with calendars.
+
+**2b. Deposit** • Wing Atlas volunteer editors list field record locations.
+
+**4. Flight Notes** • First fall 2025 tag at Birch Field on October 12.
+
+**Complete log there that fall** • Tag 17 on October 9 · Tag 31 on October 12
+
+**No repairs?** Retest the plan.
+
+**Second inspection** • I saw Food on the left and Entrance on the right.
