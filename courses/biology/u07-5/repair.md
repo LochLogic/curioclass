@@ -15,16 +15,26 @@ Name __________ Invented for practice. Use your assigned row. Mark which record 
 | A | A living group produced the other. | Trace two living tips back to a shared fork. |
 | B | Both ideas are guesses. | Compare a new idea with one confirmed by separate tests. |
 | C | The shortage made a useful form. | Put two early forms and a later shortage on a timeline. |
-| D | Both changes pass to offspring. | Trace an adult scar and a color seen in parents and young raised alike. |
+| D | Both changes pass to offspring. | Under identical care, young share their parents' color. None has the scar that one parent acquired as an adult. |
 | E | Survival settles success. | Compare surviving parents with zero and five young. |
-| F | Long tongues always help. | Compare long and short flowers with different reproductive results. |
-| G | Eight must be a larger share. | Shade five of ten and eight of forty on equal bars. |
+| F | Long tongues always help. | Equal groups of long- and short-tongued parents leave 27 and 9 surviving young in deep flowers, respectively, and 12 and 12 in short flowers. |
+| G | Fourteen must be a larger share. | Copy and shade the two blank bars. Which share is larger? Explain why. |
 | H | Every parent succeeds. | Compare a group average of three with one parent’s zero. |
+
+~~~
+Example
+ 5 of 10  [##########          ] 50%
+ 8 of 40  [####                ] 20%
+
+Your comparison
+11 of 20  [                    ]
+14 of 35  [                    ]
+~~~
 
 Group evidence ___________________________________
 
 My own revision ___________________________________
 
-After your separate slip, explain how the evidence changed your inference.
+After your slip, cite the record, explain your change and name an observation that would weaken your inference.
 
 _________________________________________________

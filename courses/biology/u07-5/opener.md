@@ -14,7 +14,7 @@ Transfer and repair evidence links. Ask about evidence only.
 
 ## How the days run
 
-Clear models and notes. Give 10, 25, 5 and 5 minutes in order and five to check. Secure missing sittings before sharing answers. Allow a supervised 50 minutes for absences. Restore original feedback and revision intervals for missing earlier work. Allow 90 minutes after class for 30 folders. Score portfolio, graphs and wax revision once before the packet.
+Clear models and notes. Give 10, 25, 5 and 5 minutes in order and five to check. Secure missing sittings before sharing answers. Allow a supervised 50 minutes for absences. Restore original feedback and revision intervals for missing earlier work. For missing wax work, supervise three minutes for the reasoned day 104 first claim before showing beetle results. Attach it to the 15-minute account, give written feedback and allow five minutes for revision. Restore only missing stages. Allow 90 minutes after class for 30 folders. Score portfolio, graphs and wax revision once before the packet.
 
 Print and say “invented for practice” with each constructed record. Offer a public pass. Keep later records covered. Give missed checks privately for the full interval before feedback.
 
@@ -28,4 +28,4 @@ Use 30 duplex packets, working paper, calculators, ten repair sets and separate 
 
 ## A room with nothing
 
-Draw blank frames on reused paper. Give only the assigned case. Show maps after repair.
+Budget 15 hours before day 111 to hand-copy and check 30 identical packets if needed. Store them securely. Draw blank frames on reused paper. Give only the assigned case. Show maps after repair.
