@@ -1,0 +1,63 @@
+STATUS: FAIL
+Line: section world-history-ii 3.5
+
+I read the complete section plan, all ten non-day pieces, the unit plan, the relevant course rules and data, and earlier teaching needed to establish the assessment ladder. The historical comparisons, separation of responsibility for genocide from resistance, and distinction between geographic feedback and scored work are sound. One discrepancy in the allocation of day 37's product time needs resolution before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u03-5.md:218-223 | FIRM | timing | Unit plan `s03.md:106` allocates 27 minutes to the argument including Asia and map evidence, then six to C37. The section gives the argument 4 + 5 + 12 = 21 minutes and puts C37 inside the same 27. The remaining six minutes are a separate fort exercise, orientation and guided source challenge. The unit allocation is 5 + 27 + 6 + 4 + 4 + 4 = 50. Keeping those six additional minutes as separate work would require 56. | Make the six minutes after E36 the opening stage of the actual argument. Have students record a provisional claim and counterexample during the last Warm-up minute, locate the source panels in Teach, and produce an attributed objection in Together. Carry those notes into the paragraph instead of turning to clean pages. Specify 6 minutes of argument preparation + 4 map + 5 Asia + 12 drafting = 27, followed by 6 C37. Apply the same allocation to the day, short route and makeup instructions. |
+| u03-5.md:222 | SOFT | timing | The ordinary Partners block gives 4 + 4 = 8 minutes of work with no explicit exchange time. The short route allows 30 seconds each way, making the equivalent sequence nine minutes before collection. Simultaneous desk exchanges could work, but the transition is unspecified. | Arrange adjacent partners before class. Have writers place their complete sets at the shared desk edge as C37 ends. Specify simultaneous handover and return, with the comments already attached. |
+| argument.md:18,26 and sources-39.md:22 | SOFT | content | The printed questions extend or shorten the stems in `items.csv:245-246,253`. In particular, the 5A row omits the direction to use both dated details and annotate the responses and Japan, although its key requires them. The printed sheet does supply them. | Synchronize the three stems with the complete printed directions and retain the existing look-fors. |
+| u03-5.md:297 | SOFT | content | The planned day 37 question asks which source “most limits” an explanation. `s03-P37-b` asks which source “could challenge” the first explanation. The former calls for a comparative judgment absent from the row. | Use the exact `s03-P37-b` wording in field 7, or explicitly reserve the stronger comparison for extension. |
+| opener.md:10-12 | SOFT | other | The opener gives useful precautions and routines but little of the adult explanation, error register or supply guidance described in `LESSON-DAY.md:32-34`. Teachers must reconstruct the section's main distinctions from several files. | Add a short explanation of authority versus enforcement, responsibility versus resistance, and evidence versus inference. Name the principal error families and the papers retained through day 39. |
+
+Counts: 1 FIRM, 4 SOFT.
+
+Data fixes for the lead:
+
+- `items.csv`, `s03-P37-d`, replace `stem` with “How do economic constraints change your political comparison of India and China? Use both dated details. Annotate one response in each and Japan’s limiting case.”
+- `items.csv`, `s03-P37-e`, replace `stem` with “Mark both cells with arrows and values. Explain what the world summaries hide about language and rainfall. Can either pattern alone explain control?”
+- `items.csv`, `s03-P39-e`, use the sheet's “Who decides and benefits?” following the separate compulsory-order record, or add “under the separate order” to the sheet to match the existing row. The latter avoids a row change.
+- Raise the versions of changed items under `LESSON-DAY.md:320`. No change to the assessed historical demands, minutes in `days.csv`, or error letters is needed.
+
+For the layer above: none. The 50-minute allocation in `s03.md:106` can be preserved by making the opening argument work part of the product.
+
+For the layers below: carry the day 37 timing correction into `d037.md:35-54,75,82-84,94`. The section finding is counted once above. See the days report for separate day-level observations.
+
+Checked / not checked:
+
+- Read `lessons.txt` first, then the section and pieces, complete `s03.md`, relevant frame and scope lines, defaults, engine and lesson rules, and applicable CSV rows. Checked the three exit rows, all 15 end-item rows, practice rows, wrong-answer letters, supplies, returns, ledger and source records.
+- Both requested `dayshape.py report` commands completed with no finding for section 3.5. The eight reported plan faults concern later units. `frame.py check world-history-ii` returned zero failures.
+- `lesson.py check` stopped because the sandbox had no writable temporary directory. The in-memory `check_piece`, `check_day` and `new_day_gates` functions returned no local failures. Printed fit remains unverified.
+- Checked the assessment ladder and answer exposure item by item:
+
+| Item | Teaching evidence | Where I looked for an answer |
+|---|---|---|
+| 1 | `d027.md:43-61`, `sources-27.md:16-22` | Sitting packet and oral introduction contain no completed unification comparison. |
+| 2 | `sources-28.md:20-24`, `u03-2.md:99-101`, `d029.md:36` | `maps-38.md:8-16` has no target names or rulers. The labeled overlay is private. Day 28's actual day file is absent. |
+| 3 | `d029.md:46-48`, `d030.md:41-45,61-67` | The official's statement supplies evidence to classify. It does not classify it for the writer. |
+| 3a | `sources-29.md:12`, `d029.md:46-48`, `d030.md:35` | The sitting preserves the unprofitable-port question. Earlier teaching supplies strategic reasoning without the completed answer. |
+| 3b | `sources-29.md:14-30`, `d029.md:56-66` | No worked calculation, investment chain or aggregate conclusion in the packet. |
+| 3c | `sources-29.md:32-36`, `d029.md:50-52`, `d033.md:41-45` | The factual repair extract in `key-guide.md:27-29` is private until marking. |
+| 4 | `d030.md:41-45,53-63` | `sources-38.md:36` provides the false claim to diagnose. Neither required rejection is supplied. |
+| 5 | `d032.md:41-61`, `d033.md:39-57`, `d036.md:45-63` | P3 and P4 provide the evidence. Students must construct the political and economic comparison and explain a limit. |
+| 5A | `sources-31.md:12-26`, `d031.md:40-58` | `argument.md:16-20` supplies new dated evidence. The fiscal and commercial comparison remains to be made. |
+| 6, including 6a and 6b | `sources-34.md:12-14`, `d034.md:40-42` | P5 gives new examples and dates. Students must connect the adaptations to household use, reconstruct the route and explain inequality. |
+| 6c | `sources-34.md:16-20`, `d034.md:46-50` | C1 and C2 give acquisition and access facts. Students supply their consequences for the two fields. |
+| 6d | `d034.md:46-50`, `sources-34.md:16-24` | C2 identifies the catalog and purchase. It leaves audience, interpretive authority and consent to the writer. |
+| 6e | `sources-34.md:29-31`, `d034.md:56-58`, `d035.md:35` | C3 describes formal features but withholds both movement names. |
+| 7 | `d033.md:41-55`, `d035.md:41-57`, `d036.md:49-63` | P1 to P3 and `key-guide.md:40` establish context. The two explanatory links and scope limit remain independent. |
+| 8 | `d027.md:39-41`, `d033.md:49-55`, `d035.md:41-61` | Compared P1 and P2 with the oral introduction and private key. Students still have to interpret selection, explain Morel's intervention and identify an independent check. |
+| 9, feedback only | `sources-28.md:26-30`, `d029.md:36,64` | Recalculated the two means and both deviations in `argument.md:22-26`. The numbers support the key. No causal answer is printed. |
+
+- Day 38 totals 4 + 36 + 5 + 5 = 50 minutes. The first pass totals 36, and the five second-reading minutes restore the unit allocation of 41. The shorter sitting preserves all 41 and moves revision to supervised support. Marking is disclosed as 30 × 8 = 240 minutes. The packet count reproduces as 196 source words + 19 map words + 206 stem words = 421. I did not observe a live sitting or marking session.
+- Checked the SVG content and labels against the geographic tasks and teacher overlays. No conflicting target or key found. Visual quality was outside this read.
+- Historical checks included [Kordas and colleagues on Adwa](https://openstax.org/books/world-history-volume-2/pages/9-3-colonial-empires), [the Open University account](https://www.open.edu/openlearn/mod/oucontent/view.php?id=142149&section=2), [Colgate's painting record](https://emuseum.colgate.edu/objects/20438/battle-of-adwa), [German government commemoration](https://www.bundesregierung.de/breg-en/federal-government/commemoration-herero-and-nama-2350762), [Namibia's remembrance statement](https://estatements.un.org/estatements/10.0010/20251209100000000/_Cnk-QGjTW/TeUkFJ_ne_nyc_en.pdf#page=2), [Hansard's receipts comparison](https://hansard.parliament.uk/Commons/1880-07-26/debates/1fb067f5-05a1-43bd-b46e-8101acf22aae/IndianFinance%E2%80%94TaxationFrom1858To1879), [the Wangxia account](https://history.state.gov/milestones/1830-1860/china-1) and [Gupta's investment analysis](https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/news/uw_cage_mag_spr_18_gupta.pdf).
+- Checked the bounded fragments against [Morel, chapter 1](https://en.wikisource.org/wiki/The_Black_Man%27s_Burden/Chapter_1) and the [Nama Traditional Leaders Association statement](https://dialogue-on-namibias-past.org/ntla-22-04-2025-press-statement-120-years-since-the-extermination-order/). The association's final fragment preserves its lowercase opening.
+- Cultural checks included the [porcelain bowl](https://www.metmuseum.org/art/collection/search/6799), [embroidered bedcover](https://www.metmuseum.org/art/collection/search/854573), [Byker's cacao history](https://bpb-us-w2.wpmucdn.com/sites.brown.edu/dist/e/716/files/2025/08/2009-_-BJH-1.pdf), [Wees on colonial drinks](https://www.metmuseum.org/essays/coffee-tea-and-chocolate-in-early-colonial-america), [Japanese print influence](https://www.metmuseum.org/essays/japonisme) and [African sculptural influence](https://www.metmuseum.org/essays/african-influences-in-modern-art).
+- Browser checks remain for the exact [1885 treaty edition](https://sammlungen.ub.uni-frankfurt.de/dsdk/download/pdf/9021165#page=19), [Cambridge casts account](https://specialcollections-blog.lib.cam.ac.uk/?p=23794), [plaque 4393 acquisition record](https://www.horniman.ac.uk/object/4393/) and [reclining chairs](https://www.ngv.vic.gov.au/explore/collection/work/117007/). A [University of Minnesota study](https://conservancy.umn.edu/server/api/core/bitstreams/cc7b7bc7-602e-4769-8a18-8cae1aa20a1b/content#page=189) supports Article IV jurisdiction but gives October 23 against R84's October 21. Verify the edition before changing the source row. The student sheet gives only 1885. The [British Museum guide](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=25) independently supports circulation of casts for decipherment. I could not independently confirm every object-level detail.
+- No historical finding rests on memory. Anticipated student errors remain the unit's expressly memory-based predictions. Timing judgments are estimates, untested with students. This was not the separate sensitivity or blind key read.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:world-history-ii:3.5": {"courses/world-history-ii/u03-5/argument.md": "4d0a95bacd258d3c", "courses/world-history-ii/u03-5/e36.md": "473d54d6f4d957f6", "courses/world-history-ii/u03-5/e37.md": "0304df13130bd833", "courses/world-history-ii/u03-5/e39.md": "41ecce36734de7e4", "courses/world-history-ii/u03-5/key-guide.md": "4663e6d56fbdeca7", "courses/world-history-ii/u03-5/key-maps.md": "ca1e2ec8980aa37b", "courses/world-history-ii/u03-5/maps-38.md": "7c830381c758c327", "courses/world-history-ii/u03-5/opener.md": "c40f37bdf03b02fe", "courses/world-history-ii/u03-5/sources-36.md": "8f881a21f2c4ca7a", "courses/world-history-ii/u03-5/sources-38.md": "81f28e2f973511e6", "courses/world-history-ii/u03-5/sources-39.md": "eaac0d24ce0f0619", "docs/courses/world-history-ii/u03-5.md": "0f2e65b63af45ad4"}} -->

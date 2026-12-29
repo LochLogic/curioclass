@@ -24,11 +24,11 @@ Return E97 with Observer notes on the back in numbered folders (one minute). Use
 - First minute, uncover and read the lines aloud. Writers with open 96 I put two labels side by side in notebooks, one religious decision a community could make and the separate poll tax non-Muslim subjects owed. Guide the largest E97 group with its line. For I contrast protection and debate using the details. For T attribute the guards to Busbecq and debate to Narsingh and give a shared limit.
 - Next three minutes, everyone with a letter corrects their own slip privately from the posted lines. Allow half this time for corrections and half for the permit. Secure writers justify another witness. As writers work, check and log each 96 I pair separately, six seconds each.
 
-Read just the largest group's invented case from the section 7.1 opener, I2 for port entry or T2 for the shipping clerk. Above one third of the class use the first five minutes of Teach with everyone. Otherwise coach that group in minutes six to ten of independent work after eligibility. Give two minutes alone and three to check. No second retry. Log unresolved letters privately for day 109.
+Read just the largest group's invented case from the section 7.1 opener, I2 for port entry or T2 for the shipping clerk. Above one third of the class use the first five minutes of Teach with everyone. Otherwise coach that group in the first five minutes of independent work. Eligibility (error L) follows in the next five, so the two never share minutes. Give two minutes alone and three to check. No second retry. Log unresolved letters privately for day 109.
 
 ## Office and trade
 
-- L, day 98. A republic could restrict office. Use the invented wall rule for five minutes. Mark one eligible and one excluded address, explain both and identify a voice missing from the roster. Leave Venice for independent work.
+- L, day 98. A republic could restrict office. Use the invented wall rule for five independent minutes, after any E97 retry. Mark one eligible and one excluded address, explain both and identify a voice missing from the roster. Leave Venice for independent work.
 - D, day 99. A change of ruler did not end all trade. Mark an exchange on each side of 1453.
 - K, day 99. One activity alone cannot explain city wealth. Distinguish a loan, the risk of loss and a possible return.
 
