@@ -1200,3 +1200,10 @@ from_day,to_day,what,where,minutes,error,note
 87,88,s06-Retry88 Dependency retry,learning evidence and decision,2,I,One minute each for attempt and separate check starting at minute 6. On folds use free collection minutes or a separate appointment before scoring.
 88,89,s06-Retry89 Evidence retry,employer file,2,E,One minute each for attempt and separate check starting at minute 1. On folds use free collection minutes or a separate appointment before scoring.
 89,90,s06-Retry90 Decision retry,locate the change,2,D,One minute each for attempt and separate check starting after 30 seconds during the visible code scan. On folds use free collection minutes or a separate appointment before scoring.
+95,96,sC-Q9,Groups,5,,One shared five-minute private return of the six responses with the assigned posting. Read the cue and start a correction. Then use the corresponding new case.
+95,96,sC-Q10,Groups,,,One shared five-minute private return of the six responses with the assigned posting. Read the cue and start a correction. Then use the corresponding new case.
+95,96,sC-Q11,Groups,,,One shared five-minute private return of the six responses with the assigned posting. Read the cue and start a correction. Then use the corresponding new case.
+95,96,sC-Q12,Groups,,,One shared five-minute private return of the six responses with the assigned posting. Read the cue and start a correction. Then use the corresponding new case.
+95,96,sC-Q13,Groups,,,One shared five-minute private return of the six responses with the assigned posting. Read the cue and start a correction. Then use the corresponding new case.
+95,96,sC-Q14,Groups,,,One shared five-minute private return of the six responses with the assigned posting. Read the cue and start a correction. Then use the corresponding new case.
+96,96,sC-X1,Exit ticket,6,,Check each slip privately and return it immediately to go into the revised plan.
