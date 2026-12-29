@@ -10,13 +10,15 @@ teacher_note: Read headings and hard words aloud. Say that all invented records 
 
 Name ____________________
 
-Federal Election Commission, undated public guides for campaigns, 5914 to 5916. Contributions can include money or donated services. Receipts include contributions and other support. A payment goes out. Federal guidance, public domain, summarized.
+Federal Election Commission, undated public guides for campaigns. Contributions can include money or donated services. Receipts include contributions and other support. A payment goes out. Federal guidance, public domain, summarized.
 
 Invented for practice. Housing campaign, year H. Treasurer’s public cash reports.
 
 July model • $75 gift plus $225 other receipts. Room fee paid $55. A tenant group paid separately for its own message.
 
-(a) Bracket July receipts. Draw the fee arrow and explain how to treat the tenant payment. (b) What percent of receipts was the gift?
+(a) Bracket July receipts. Draw the fee arrow and explain how to treat the tenant payment. (b) What percent of receipts was the gift? Write in your notebook.
+
+<div style="page-break-before:always"></div>
 
 August log, issued September 1
 

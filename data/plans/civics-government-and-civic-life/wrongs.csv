@@ -558,9 +558,9 @@ s04-P59-7,Receipts are $53.,,,R,Follow each payment from payer to recipient.
 s04-P59-8,The timing proves they made a deal.,,,O,Identify what the record says about an agreement.
 s04-P59-9,Dues were 28%.,,,F,Divide the dues by all receipts and convert to percent.
 s04-P59-10,The photo won votes.,,,P,Distinguish being noticed from changing a choice. Check what else could affect that choice.
-s04-P60-7,The rate was 21%.,,,F,Label the count and divide by everyone surveyed.
 s04-P60-8,Use 72 because turnout always uses registration.,,,N,Match the word all to the group named in the question.
 s04-P60-9,Islanders cared less.,,,Q,Ask what the rate measures and how you could investigate a barrier.
 s04-P58-5,Radio staff must check twice.,,,M,The notice gives staff a choice about checking totals again.
 s04-P59-4,The gift was 75%.,,,F,Use the $300 received as the base. Convert the quotient to a percent.
 s04-P60-5,Rent adds $8 to receipts.,,,R,The gift enters the account. Rent leaves it. Only incoming payments count toward receipts.
+s04-P60-7,The rate was 26%.,,,F,Label the count and divide by everyone surveyed.

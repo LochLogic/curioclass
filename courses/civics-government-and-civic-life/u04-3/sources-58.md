@@ -22,14 +22,19 @@ May 5 • Town reporter, informing voters. Front page lead. Ames says weekly ser
 
 Underline the payer. Mark a stated detail and an inference.
 
-| Voice and date | Audience and purpose | Payer if known | Action sought |
+| | Statement | Appeal | Report |
 |---|---|---|---|
-| Statement ___ | ___ | ___ | ___ |
-| Appeal ___ | ___ | ___ | ___ |
-| Report ___ | ___ | ___ | ___ |
+| Maker | ______________ | ______________ | ______________ |
+| Date | ______________ | ______________ | ______________ |
+| Audience | ______________ | ______________ | ______________ |
+| Purpose | ______________ | ______________ | ______________ |
+| Payer if known | ______________ | ______________ | ______________ |
+| Action sought | ______________ | ______________ | ______________ |
 
-Use the grid and your notebook. (a) Compare the three records by maker, date, audience, purpose, payer and action sought. Mark unknowns. (b) Use Ames’s words and the appeal to explain what the coalition leaves out and how that changes what voters can conclude. (c) Trace the report to its source. How might placement affect attention? What trial record could test the promise?
+Put short phrases in the grid. Write sentences in your notebook. (a) Compare the three records by maker, date, audience, purpose, payer and action sought. Mark unknowns. (b) Use Ames’s words and the appeal to explain what the coalition leaves out and how that changes what voters can conclude. (c) Trace the report to its source. How might placement affect attention? What trial record could test the promise?
+
+<div style="page-break-before:always"></div>
 
 Repair only • July 8, year R. A radio desk predicts a tie in the harbor vote. July 7 county notice to voters explaining the rules. “Results take effect only under the harbor registrar’s seal. Radio staff may double-check totals if they wish.”
 
-Does publication settle the result? Who can make it official? Is the second check compulsory? Give a reason from the notice for each.
+Does publication settle the result? Who can make it official? Is the second check compulsory? Give a reason from the notice for each. Answer in your notebook.
