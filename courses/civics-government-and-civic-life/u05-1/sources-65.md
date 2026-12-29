@@ -8,6 +8,16 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # Government questions written by us
 
+<style>
+body.student table { break-inside: avoid; }
+body.student td { height: auto; line-height: 1.3; padding: .2em .35em; }
+body.student:not(.large) table { table-layout: fixed; }
+body.student:not(.large) th:nth-child(1) { width: 16%; }
+body.student:not(.large) th:nth-child(2) { width: 28%; }
+body.student:not(.large) th:nth-child(3) { width: 28%; }
+body.student:not(.large) th:nth-child(4) { width: 28%; }
+</style>
+
 Use the Constitution. Give a reason for each answer. Write before sharing.
 
 1. Who makes federal laws?
@@ -19,7 +29,7 @@ Use the Constitution. Give a reason for each answer. Write before sharing.
 
 Impeach means bring formal charges here.
 
-After answering, check the matching excerpt with your partner. National Archives, Constitution, public domain.
+After answering, check the matching excerpt. Work alone when the partner exchange is skipped. National Archives, Constitution, public domain.
 
 Invented for practice. Order each record. Add both tests at the correct stage. Mark when citizenship begins and explain why. Contrast the later child change with the adult route.
 
@@ -29,8 +39,8 @@ Invented for practice. Order each record. Add both tests at the correct stage. M
 
 | Route | Earlier | Later | Effective date |
 |---|---|---|---|
-| 1 Birth | ________ | ________ | ________ |
-| 2 Child | ________ | ________ | ________ |
-| 3 Adult | ________ | ________ | ________ |
+| 1 Birth | ______________<br>______________ | ______________<br>______________ | ______________<br>______________ |
+| 2 Child | ______________<br>______________ | ______________<br>______________ | ______________<br>______________ |
+| 3 Adult | ______________<br>______________ | ______________<br>______________ | ______________<br>______________ |
 
 Use notebook space for the sequence. Try “The rule applies when ___.”

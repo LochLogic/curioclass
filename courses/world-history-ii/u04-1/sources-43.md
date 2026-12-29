@@ -7,6 +7,8 @@ credit: Curio Class with sources identified in the course source list
 ---
 # Pressures across Europe
 
+<style>body.student, body.student .foot { font-size: 12pt; }</style>
+
 Name _____________________ • Write longer answers in your notebook.
 
 **Europe before June 1914** • Selected alignments, west to east by column, north at top. A Triple Alliance. E Triple Entente. Groupings only. Canadian government and Imperial War Museums.
@@ -17,16 +19,18 @@ Britain E | Germany A | Russia E
 France E | Austria-Hungary A |
  | Italy A | 
 
-**Wilson, January 1918, point IV.** Reduce arms to the lowest level consistent with domestic safety.
+**Wilson to Congress, January 1918, point IV.** Reduce arms to the lowest level consistent with domestic safety.
 
-**Opening thought.** [[s04-P43w]] ____________________
+**Opening thought.** Save both phrases here for day 56.
 
-**Earlier chain.** Ships connected trading ports. Infected hosts could move. Fleas could change hosts. Swedish History Museum.
+__________________________ / __________________________
 
-**Power after 1871.** A unified Germany altered the balance of power. British and German fleet building sharpened rivalry. Nationalist groups sought political power across existing frontiers. Competition for empire raised the stakes of disputes. Governments planned for military threats and sought allies. Imperial War Museums.
+**Power after 1871.** Curio Class adapted this account for grade 10 from Rankin and Weise, *World History Since 1500* (2022), chapter 11, p. 141, CC BY 4.0. European leaders hoped alliances would keep the peace. A government might hesitate to start a local conflict if other powers could join it.
 
-Parallel timeline • Mark 1871 and 1914 at matching ends of two equal lines. Use one for power and one for arms.
+**Imperial War Museums, undated public account.** German unification in 1871 shifted the balance of power. Nationalists challenged empires. Governments competed for territory and prepared for military threats.
 
-[[s04-P43a]]
+**Stephan Huck, *High Seas Fleet* (2019).** Germany began expanding its battle fleet in 1898. Britain launched HMS Dreadnought in 1906.
 
-[[s04-P43b]]
+[[s04-P43m]]
+
+**Parallel timeline.** [[s04-P43t]]

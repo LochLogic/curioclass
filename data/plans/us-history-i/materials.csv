@@ -150,48 +150,48 @@ ticket-56 4.2,56,56,private folder,student,courses/us-history-i/u04-2/ticket-56.
 ticket-57 4.3,57,57 58,private folder,student,courses/us-history-i/u04-3/ticket-57.md | Return completed numbered s04-X57 with this evidence back privately next day. No new copy.
 ticket-58 4.3,58,58 59,private folder,student,courses/us-history-i/u04-3/ticket-58.md | Return completed numbered s04-X58 with this evidence back privately next day. No new copy.
 ticket-59 4.3,59,59 60,private folder,student,courses/us-history-i/u04-3/ticket-59.md | Return completed numbered s04-X59 with this evidence back privately next day. No new copy.
-ticket-60 4.4,60,60,private folder,student,courses/us-history-i/u04-4/ticket-60.md
-ticket-61 4.4,61,61,private folder,student,courses/us-history-i/u04-4/ticket-61.md
-ticket-62 4.4,62,62,private folder,student,courses/us-history-i/u04-4/ticket-62.md
-ticket-64 4.4,64,64,private folder,student,courses/us-history-i/u04-4/ticket-64.md
-ticket-65 4.5,65,65,private folder,student,courses/us-history-i/u04-5/ticket-65.md
-ticket-66 4.5,66,66,private folder,student,courses/us-history-i/u04-5/ticket-66.md
-ticket-67 4.5,67,67,private folder,student,courses/us-history-i/u04-5/ticket-67.md
-ticket-68 4.5,68,68,private folder,student,courses/us-history-i/u04-5/ticket-68.md
-ticket-69 4.5,69,69,private folder,student,courses/us-history-i/u04-5/ticket-69.md
+ticket-60 4.4,60,60 61,private folder,student,courses/us-history-i/u04-4/ticket-60.md
+ticket-61 4.4,61,61 62,private folder,student,courses/us-history-i/u04-4/ticket-61.md
+ticket-62 4.4,62,62 63,private folder,student,courses/us-history-i/u04-4/ticket-62.md
+ticket-64 4.4,64,64 65,private folder,student,courses/us-history-i/u04-4/ticket-64.md
+ticket-65 4.5,65,65 66,private folder,student,courses/us-history-i/u04-5/ticket-65.md
+ticket-66 4.5,66,66 67,private folder,student,courses/us-history-i/u04-5/ticket-66.md
+ticket-67 4.5,67,67 68,private folder,student,courses/us-history-i/u04-5/ticket-67.md
+ticket-68 4.5,68,68 69,private folder,student,courses/us-history-i/u04-5/ticket-68.md
+ticket-69 4.5,69,69 71,private folder,student,courses/us-history-i/u04-5/ticket-69.md
 ticket-71 4.5,71,71,private folder,student,courses/us-history-i/u04-5/ticket-71.md
 insert-70 4.5,70,70,private folder,student,courses/us-history-i/u04-5/insert-70.md
 sources-51 4.1,51,51 52 53 68,private folder,student,courses/us-history-i/u04-1/sources-51.md
-sources-52 4.1,52,52 53 57,private folder,student,courses/us-history-i/u04-1/sources-52.md
+sources-52 4.1,52,52 53 57 71,private folder,student,courses/us-history-i/u04-1/sources-52.md
 sources-53 4.1,53,53 54 58 63 68,private folder,student,courses/us-history-i/u04-1/sources-53.md | Day 58 uses the saved workers’ chart with a numbered movement continuation. Retain together for day 68.
-sources-54 4.1,54,54 55,private folder,student,courses/us-history-i/u04-1/sources-54.md
-sources-55 4.2,55,55 56 61 65,private folder,student,courses/us-history-i/u04-2/sources-55.md
+sources-54 4.1,54,54 55 71,private folder,student,courses/us-history-i/u04-1/sources-54.md
+sources-55 4.2,55,55 56 61 65 71,private folder,student,courses/us-history-i/u04-2/sources-55.md
 menu 4.2,56,56 57 61 65 66 67 68 69 71,private folder,student,courses/us-history-i/u04-2/menu.md
-sources-56 4.2,56,56 57 61,private folder,student,courses/us-history-i/u04-2/sources-56.md
+sources-56 4.2,56,56 57 61 71,private folder,student,courses/us-history-i/u04-2/sources-56.md
 sources-57 4.3,57,57 58 59 68,private folder,student,courses/us-history-i/u04-3/sources-57.md
 sources-58 4.3,58,58 59 68 71,private folder,student,courses/us-history-i/u04-3/sources-58.md
-sources-59 4.3,59,59 60 68,private folder,student,courses/us-history-i/u04-3/sources-59.md
+sources-59 4.3,59,59 60 68 71,private folder,student,courses/us-history-i/u04-3/sources-59.md
 sources-60 4.4,60,60,private folder,student,courses/us-history-i/u04-4/sources-60.md
 sources-61 4.4,61,61 65 66 67 69,private folder,student,courses/us-history-i/u04-4/sources-61.md
-reform-a 4.4,61,61 65 66 67 69,private folder,student,courses/us-history-i/u04-4/reform-a.md
-reform-b 4.4,61,61 65 66 67 69,private folder,student,courses/us-history-i/u04-4/reform-b.md
-reform-c 4.4,61,61 65 66 67 69,private folder,student,courses/us-history-i/u04-4/reform-c.md
-reform-d 4.4,61,61 65 66 67 69,private folder,student,courses/us-history-i/u04-4/reform-d.md
-reform-e 4.4,61,61 65 66 67 69,private folder,student,courses/us-history-i/u04-4/reform-e.md
+reform-a 4.4,61,61 65 66 67 69 71,private folder,student,courses/us-history-i/u04-4/reform-a.md
+reform-b 4.4,61,61 65 66 67 69 71,private folder,student,courses/us-history-i/u04-4/reform-b.md
+reform-c 4.4,61,61 65 66 67 69 71,private folder,student,courses/us-history-i/u04-4/reform-c.md
+reform-d 4.4,61,61 65 66 67 69 71,private folder,student,courses/us-history-i/u04-4/reform-d.md
+reform-e 4.4,61,61 65 66 67 69 71,private folder,student,courses/us-history-i/u04-4/reform-e.md
 sources-62 4.4,62,62 63 68,private folder,student,courses/us-history-i/u04-4/sources-62.md
 sources-63 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/sources-63.md
 research-a 4.4,63,63 64 68,private folder,student,courses/us-history-i/u04-4/research-a.md
-ticket-63-a 4.4,63,63,private folder,student,courses/us-history-i/u04-4/ticket-63-a.md
+ticket-63-a 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticket-63-a.md | Keep one spare set beyond provisional choices. Pair every file including spares with a matching folded ticket. Keep tickets in the teacher file until exit. Issue only the final choices.
 research-b 4.4,63,63 64 68,private folder,student,courses/us-history-i/u04-4/research-b.md
-ticket-63-b 4.4,63,63,private folder,student,courses/us-history-i/u04-4/ticket-63-b.md
+ticket-63-b 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticket-63-b.md | Keep one spare set beyond provisional choices. Pair every file including spares with a matching folded ticket. Keep tickets in the teacher file until exit. Issue only the final choices.
 research-c 4.4,63,63 64 68,private folder,student,courses/us-history-i/u04-4/research-c.md
-ticket-63-c 4.4,63,63,private folder,student,courses/us-history-i/u04-4/ticket-63-c.md
+ticket-63-c 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticket-63-c.md | Keep one spare set beyond provisional choices. Pair every file including spares with a matching folded ticket. Keep tickets in the teacher file until exit. Issue only the final choices.
 research-d 4.4,63,63 64 68,private folder,student,courses/us-history-i/u04-4/research-d.md
-ticket-63-d 4.4,63,63,private folder,student,courses/us-history-i/u04-4/ticket-63-d.md
+ticket-63-d 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticket-63-d.md | Keep one spare set beyond provisional choices. Pair every file including spares with a matching folded ticket. Keep tickets in the teacher file until exit. Issue only the final choices.
 research-e 4.4,63,63 64 68,private folder,student,courses/us-history-i/u04-4/research-e.md
-ticket-63-e 4.4,63,63,private folder,student,courses/us-history-i/u04-4/ticket-63-e.md
-sources-64 4.4,64,64 65 68 70 71,private folder,student,courses/us-history-i/u04-4/sources-64.md
-sources-65 4.5,65,65 66 69,private folder,student,courses/us-history-i/u04-5/sources-65.md
+ticket-63-e 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticket-63-e.md | Prepare 30 learning sets in all so anyone can switch. Pair every file including spares with a matching folded ticket. Keep tickets in the teacher file until exit. Issue only the final choices.
+sources-64 4.4,64,64 65 68 70 71,teacher file,room,"courses/us-history-i/u04-4/sources-64.md | One room master. Use it as the reference for feedback labels at return, revision, scoring and results. Each student retains the five fields on the numbered resistance analysis."
+sources-65 4.5,65,65 66 69 71,private folder,student,courses/us-history-i/u04-5/sources-65.md
 sources-66 4.5,66,66 67 69,private folder,student,courses/us-history-i/u04-5/sources-66.md
 sources-67 4.5,67,67 69 71,private folder,student,courses/us-history-i/u04-5/sources-67.md
 sources-68 4.5,68,68,private folder,student,courses/us-history-i/u04-5/sources-68.md
@@ -201,17 +201,17 @@ opener 4.1,51,51 52 53 54,teacher file,room,courses/us-history-i/u04-1/opener.md
 key 4.1,51,51 52 53 54,teacher file,room,courses/us-history-i/u04-1/key.md
 opener 4.2,55,55 56 57,teacher file,room,"courses/us-history-i/u04-2/opener.md | Use the day 57 cases, including s04-P56-16, and the school-access recheck."
 key 4.2,55,55 56,teacher file,room,courses/us-history-i/u04-2/key.md | One private teacher copy.
-opener 4.3,57,57 58 59,teacher file,room,courses/us-history-i/u04-3/opener.md
+opener 4.3,57,57 58 59 60,teacher file,room,courses/us-history-i/u04-3/opener.md
 key 4.3,57,57 58 59,teacher file,room,"courses/us-history-i/u04-3/key.md | One private teacher copy. Keep out of student folders, packets and home sets."
 opener 4.4,60,60 61 62 63 64,teacher file,room,courses/us-history-i/u04-4/opener.md
-key 4.4,60,60 61 62 63 64,private folder,student,courses/us-history-i/u04-4/key.md
+key 4.4,60,60 61 62 63 64,teacher file,room,courses/us-history-i/u04-4/key.md | One private copy. Exclude from student and home packets.
 opener 4.5,65,65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-5/opener.md
 key 4.5,65,65 66 67 68 69 70 71,private folder,student,courses/us-history-i/u04-5/key.md
 record 4.1,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-1/record.md
-unit 4 paper supplies,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71,desk,student,"Pencil, loose paper, strip, timeline, private folder and half slips."
+unit 4 paper supplies,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 71,desk,student,"Pencil, loose paper, strip, timeline, private folder and half slips."
 unit 4 question board,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69,wall,room,Cover prompts before assessment. Use hand copies without a projector.
 unit 4 family note,51,51,home,student,English and Spanish.
-resistance analysis,63,63 64 65 68 70 71,private folder,student,"Written feedback day 65, revision day 68, scored day 70."
+resistance analysis,63,63 64 65 68 70 71,private folder,student,"Keep the numbered draft with its copied sources-64 feedback area and priority. Return written feedback day 65, revise day 68, score day 70 and return day 71."
 reform paper,56,56 57 61 65 66 67 68 69 70 71,private folder,student,"Feedback day 67, revision day 69. Score on 71 or after writing day 75."
 assessment paper,70,70 71,teacher file,student,Fresh student page plus separate unseen insert.
 process cue,69,69 70 71,private folder,student,"Folded process note, no content before the assessment."

@@ -17,21 +17,19 @@ Invented for practice. Use the same task for each row.
 | 1 | 8 |
 | 2 | 16 |
 | 3 | 24 |
+| 5 |     |
+|   | 56  |
 
-Label the input and output. Write a rule.
-
-______________________________________________
-
-For b = 3a, make rows for a = 8, 12 and 16.
+Label the input and output. Write the rule and fill the two blanks.
 
 ______________________________________________
 
+Start a and b at zero. Add 5 to a and 20 to b each time.
 
+Write your rule. ___________________________________
 
-______________________________________________
-
-
-
-______________________________________________
-
-
+| a | b |
+|---|---|
+| 10 |   |
+| 15 |   |
+| 20 |   |
