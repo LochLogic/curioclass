@@ -35,8 +35,12 @@ Storage note. Grain waited under cover at the river transfer until vessels arriv
 
 Sarah Bagley, Lowell Offering, 1840. “Pleasures there are, even in factory life; and we have many, known only to those of like employment.” Public domain.
 
-After retrieval, uncover the reminder. A steam engine needs fuel. Investors must pay for equipment, people supply skills, producers need materials and sellers need customers.
+After retrieval, uncover the reminder. A steam engine needs fuel. Investors must pay for equipment, people supply skills, producers need materials and factories need buyers.
 
-Seller ___ | Access in 1817 ___ | Access in 1825 ___ | What stayed the same ___ | Evidence of trade ___
+<style>.student table { table-layout: fixed; } .student table th:first-child { width: 14%; }</style>
+
+| Seller | Access in 1817 | Access in 1825 | What stayed the same | Evidence of trade |
+|---|---|---|---|---|
+| <br><br><br><br><br> | | | | |
 
 Cotton reminder. Separate a grower forcing people to cultivate cotton from a mill buying the fiber. National Park Service, Southern Ties, summarized.

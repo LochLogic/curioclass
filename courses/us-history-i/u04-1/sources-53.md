@@ -7,7 +7,7 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # Who chose the words?
 
-Spinning circular, invented for practice, based on US History 9.1. To those seeking work, apply at the gate before starting time. Label the intended reader ___.
+Spinning circular, invented for practice, based on US History 9.1. To those seeking work, apply at the gate before starting time. Label the intended reader ______________________.
 
 Sarah Bagley, Lowell Offering, 1840. Public domain. An operative runs machinery. Contemplation means sustained thought. Measurably means to some extent.
 
@@ -17,11 +17,13 @@ Sarah Bagley, Lowell Offering, 1840. Public domain. An operative runs machinery.
 
 Editorial context, National Park Service biography. Bagley later criticized how editor Harriet Farley represented mill interests. US History 9.1 describes young women as the main workforce in early New England textile mills.
 
-Early Strikes in Lowell, National Park Service, summarized. February 1834. Women walked out over a proposed wage-rate cut. The cut stood. October 1836. Mills deducted more for boarding, prompting another turnout.
+Early Strikes in Lowell, National Park Service, summarized. February 1834. Women walked out over a proposed wage-rate cut. The cut stood. October 1836. Mills deducted more for boarding, prompting another turnout. Some companies reversed the increase.
 
 Timeline entry, invented for practice, based on Early Strikes in Lowell. October 1836, turnout against the same cut in posted wage rates proposed in February 1834.
 
+<style>.student table { table-layout: fixed; } .student table th:first-child { width: 14%; }</style>
+
 | Mill position | Before the February walkout | Afterward | Still unresolved |
 |---|---|---|---|
-| Owners | | | |
-| Wage earners | | | |
+| Owners<br><br><br><br><br> | | | |
+| Wage earners<br><br><br><br> | | | |
