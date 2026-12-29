@@ -5,8 +5,10 @@ written and passed. This covers what comes after them. `scripts/kit.py brief` pr
 
 ## How the work runs
 
-1. **"Catch up to main and list open issues":** `git fetch origin main`, then list the open `outside-ok` issues with one
-   plain line each on what is ready to do: write, or read. Wait for the owner to pick one.
+1. **"Catch up to main and list open issues":** `git fetch origin main`, then run
+   `gh issue list --repo LochLogic/curioclass --label "gemini: next" --state open`. **Those are the only issues you may
+   take.** Say each one's "Next job for Gemini" line in plain words and wait for the owner's yes. If the list is empty,
+   say "Nothing is ready for me; Claude has a final read to do" and stop. Never pick another issue instead.
 2. Branch from `origin/main` as CONTRIBUTING.md says, then print the brief the issue names, for one unit:
    - to write: `python -X utf8 scripts/kit.py brief section write <course> <unit>` (or `day`)
    - to read: the same with `read` for `write`, when the issue lists that unit under "Next reads"
