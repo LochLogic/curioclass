@@ -7,7 +7,7 @@ version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Fold between the questions. Keep the new line inside. Use a clean copy for finishing.
 ---
-# My self-check
+# My folded page
 
 Name ________________________
 
