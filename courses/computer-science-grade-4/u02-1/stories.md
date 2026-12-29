@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 2.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Two more stories
@@ -31,4 +31,4 @@ Dots ______________________
 5. Clip the ends and stop.
 6. Tie the ends and stop.
 
-Fill both gaps.
+Fill both gaps. Circle both stops.
