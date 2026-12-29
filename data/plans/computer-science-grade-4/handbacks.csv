@@ -1,0 +1,23 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,Warm-up,3,,Open folders and act on the marked pad face with its prompt attached. Then retrieve.
+1,2,s01-X1,own,5,A,Combine safety sort and headphone replay.
+5,6,s01-E1,repair,1,A,"Pool eight parallel minutes. Combine day 2 to 4 flags and day 5 misses. All waste misses, unresolved X4 or new E4, start with five minutes to draw and explain phone waste. Others start with their first flag. Give one minute per remaining panel. Revise day 5 work separately."
+1,2,s01-X1,own,0,B,Combine safety sort and headphone replay.
+5,6,s01-E1,repair,0,B,"Pool eight parallel minutes. Combine day 2 to 4 flags and day 5 misses. All waste misses, unresolved X4 or new E4, start with five minutes to draw and explain phone waste. Others start with their first flag. Give one minute per remaining panel. Revise day 5 work separately."
+2,3,s01-X2,Warm-up,3,,Open folders and act on a private cue. Then retrieve.
+2,3,s01-X2,own,5,C,Use both times to replace the always-cable claim in two minutes. Keep three minutes for the lobby offer.
+5,6,s01-E2,repair,1,C,"Pool eight parallel minutes. Combine day 2 to 4 flags and day 5 misses. All waste misses, unresolved X4 or new E4, start with five minutes to draw and explain phone waste. Others start with their first flag. Give one minute per remaining panel. Revise day 5 work separately."
+2,3,s01-X2,own,0,F,Compare times and reject the lobby offer together.
+5,6,s01-E2,repair,0,F,"Pool eight parallel minutes. Combine day 2 to 4 flags and day 5 misses. All waste misses, unresolved X4 or new E4, start with five minutes to draw and explain phone waste. Others start with their first flag. Give one minute per remaining panel. Revise day 5 work separately."
+3,4,s01-X3,Warm-up,3,,Open folders and act on a private cue. Then retrieve.
+3,4,s01-X3,own,5,D,Try two keys after entry.
+5,6,s01-E3,repair,1,D,"Pool eight parallel minutes. Combine day 2 to 4 flags and day 5 misses. All waste misses, unresolved X4 or new E4, start with five minutes to draw and explain phone waste. Others start with their first flag. Give one minute per remaining panel. Revise day 5 work separately."
+4,5,s01-X4,Set-up,2,E,Trace arrow privately. Carry unresolved waste to day 6.
+5,6,s01-E4,repair,5,E,"Pool eight parallel minutes. Combine day 2 to 4 flags and day 5 misses. All waste misses, unresolved X4 or new E4, start with five minutes to draw and explain phone waste. Others start with their first flag. Give one minute per remaining panel. Revise day 5 work separately."
+6,7,s01-R1 s01-R2 s01-R3 s01-R4 s01-R5,Warm-up,1,,Return privately after the kite trace. Allow one minute to correct or verify one result before scoring. For speed use the returned cart or pottery comparison. Route every persistent flag separately.
+6,8,s01-R2 s01-R5,Warm-up,1,C,"Request one minute from the first paired rewrite test on both routes. Keep E7 feedback and retrieval. Both confirmed links reach a stand. Replace always cable with wireless here, 15 seconds against 26. If only day 8 folds, request minute 4 on day 9 from Share. Without Share the short schedule needs a reservation."
+6,7,s01-R1,On your own,1,A,Request minute 1 of one drawing pad decision on both routes. Pen leaves no line. Choose checking the marked pen plug over opening the case.
+6,7,s01-R1,On your own,1,B,"Request minute 2 of the same decision. After an adult fixes the plug, repeat a pen stroke and check for a line."
+6,8,s01-R2,Warm-up,1,F,"Request one minute from the second paired rewrite test on both routes. Respond to an unknown open offer at the stand. Expect refusal and an adult check. If only day 8 folds, request minute 5 on day 9 from Share. Without Share the short schedule needs a reservation."
+6,9,s01-R3,Warm-up,1,D,Use the library check minute on both routes. Distinguish the secret check from the helper’s right to renew. Use that contrast for correction instead of the door cue.
+6,7,s01-R4,On your own,1,E,Request minute 3 of the drawing pad decision. Draw the effect of disposing of a worn pad beyond pickup. Keep three minutes for ink and four for beads.

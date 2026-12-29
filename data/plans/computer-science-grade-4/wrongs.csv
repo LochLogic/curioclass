@@ -1,0 +1,73 @@
+item_id,shown,compute,value,error,note
+s01-X1,I opened the case to check the pad.,,,A,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X1,I turned it on and finished.,,,B,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X2,"Cable always wins, even for this book.",,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X2,Use the other network because open means safe.,,,F,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X3,They are all login. Signing in opens the draft too.,,,D,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X4,After pickup there's no waste left.,,,E,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E1,I opened the case to check inside.,,,A,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E1,I seated the loose cable and went on without typing again.,,,B,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E2,Cable for both because a cable always makes a connection faster.,,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E2,Choose the unfamiliar network because it is open.,,,F,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E3,Card 6 is login. Signing in lets me change everything.,,,D,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E4,The tablet stops being waste once the truck takes it.,,,E,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R1,Open the microphone case.,,,A,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R1,I turned the page and stopped without looking again.,,,B,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R2,"Cable is always faster, even at the order desk.",,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R2,Take the unknown link since it is open.,,,F,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R3,Every reader who signs in can see all loans.,,,D,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R4,The printer vanished at pickup.,,,E,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R5,Cable always wins at both spots.,,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-P1-1,Open the case.,,,A,Check the intended action before treating a label as a misconception.
+s01-P1-2,The timer app is hardware.,,,x,Check the intended action before treating a label as a misconception.
+s01-P1-3,The sound is fixed.,,,B,Check the intended action before treating a label as a misconception.
+s01-P1-4,Open the case.,,,A,Check the intended action before treating a label as a misconception.
+s01-P1-5,The window moved so the job is done.,,,B,Check the intended action before treating a label as a misconception.
+s01-P1-6,I pushed in the plug and stopped.,,,B,Check the intended action before treating a label as a misconception.
+s01-P1-7,I changed the caption size.,,,x,Check the intended action before treating a label as a misconception.
+s01-P1-8,The size number is enough.,,,B,Check the intended action before treating a label as a misconception.
+s01-P1-9,Both settings changed. That proves both jobs work.,,,B,Check the intended action before treating a label as a misconception.
+s01-P2-1,Skip the router on this diagram.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-2,Join because it is open.,,,F,Check the intended action before treating a label as a misconception.
+s01-P2-3,Cable always wins.,,,C,Check the intended action before treating a label as a misconception.
+s01-P2-4,The path has to follow the cord.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-5,Open the case.,,,A,Check the intended action before treating a label as a misconception.
+s01-P2-6,It reaches the nook.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-7,The wall must explain every difference.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-8,The repair proves it works.,,,B,Check the intended action before treating a label as a misconception.
+s01-P2-9,Wireless is always steady.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-10,Carry a trailing cord.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-1,Only the address gives a clue.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-2,Both are hardware.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-3,Both rooms open after signing in.,,,D,Check the intended action before treating a label as a misconception.
+s01-P3-4,Every card checks identity.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-5,Every lock means a login.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-6,Cable always wins.,,,C,Check the intended action before treating a label as a misconception.
+s01-P3-7,Choose the open offer because it needs no password.,,,F,Check the intended action before treating a label as a misconception.
+s01-P3-8,All workers can enter the kitchen.,,,D,Check the intended action before treating a label as a misconception.
+s01-P3-9,The guard becomes the clerk.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-10,The unknown offer is safe because it appears.,,,F,Check the intended action before treating a label as a misconception.
+s01-P3-11,Change River into Sky.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-1,Everyone saves time and nobody faces any risk.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-2,The map itself does.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-3,More laptops use no more resources.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-4,The truck makes the metal disappear.,,,E,Check the intended action before treating a label as a misconception.
+s01-P4-5,Each visitor can open both doors.,,,D,Check the intended action before treating a label as a misconception.
+s01-P4-6,Making more needs no energy.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-7,Recycling makes all waste vanish.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-8,"Yes, signing in opens it.",,,D,Check the intended action before treating a label as a misconception.
+s01-P4-9,Collection ends the waste.,,,E,Check the intended action before treating a label as a misconception.
+s01-P4-10,Keeping the old laptop means the new one uses no materials.,,,x,Check the intended action before treating a label as a misconception.
+s01-P6-1,Signing in opens every room.,,,D,Check the intended action before treating a label as a misconception.
+s01-P6-2,Open the case first.,,,A,Check the intended action before treating a label as a misconception.
+s01-P6-3,Use cable everywhere because it always wins.,,,C,Check the intended action before treating a label as a misconception.
+s01-P6-4,Either person can edit after signing in.,,,D,Check the intended action before treating a label as a misconception.
+s01-P6-5,Pickup ends all waste.,,,E,Check the intended action before treating a label as a misconception.
+s01-P6-6,Both distances fit.,,,x,Check the intended action before treating a label as a misconception.
+s01-P6-7,Any cable reaches every station.,,,x,Check the intended action before treating a label as a misconception.
+s01-P6-8,Cable must always win.,,,C,Check the intended action before treating a label as a misconception.
+s01-P2-11,The desk still fits.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-12,The second keys open every room.,,,D,Check the intended action before treating a label as a misconception.
+s01-P6-9,Eleven still lies beyond both cords.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-12,The old reports prove what the signal will be on each side now.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-13,Trading back makes the guard a different person.,,,x,Check the intended action before treating a label as a misconception.
