@@ -147,3 +147,11 @@ from_day,to_day,what,where,minutes,error,note
 81,82,s03-X81,Warm-up,1,,Return privately before discussion of the cue.
 82,83,s03-X82,Set-up,1,,Return the unscored practice cue with the rehearsal record before the formal talk.
 86,87,s03-X86,Warm-up,1,,Keep the day 86 private self-check after the inked response. Return the filed correction with the record after the day 87 hook. No new score.
+75,76,Source group,own,5,,Trace the missing location or narrow the scope during notes.
+76,77,Evidence group,Together,5,,Match a reason to its phrase in pairs.
+78,79,Heading group,own,5,,Reorder under the preview at the keyboard.
+78,79,Link group,own,5,,Second five minutes. Open the cited title.
+79,80,Draft group,own,5,,One assigned need in revision. Check meaning or citation.
+80,81,Meaning group,own,5,,First five minutes of revision. Identify the relationship.
+80,81,Access group,own,5,,First five minutes of reading. Test the link.
+81,82,Display group,own,5,,Check labels or source support during reading.

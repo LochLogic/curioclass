@@ -84,3 +84,26 @@ citation strip,72,72,teacher file,student,Give I8 and numbered strip only at the
 sealed word check,73,73 74,teacher file,student,"Passage, two response leaves and separate general and medical entries. Return privately.",no
 word repair,74,74,folder,student,One assigned line and cue. Withhold folded entry until needed.,no
 question list,74,74 75,folder,student,Choose one question. Close before the exit.,no
+filtered trios,75,75 76 77 78 79 80 81 82 83 85 86,folder,student,Use only released strips with dates. Keep future lines out of search and previews.,no
+restricted search,75,75,room,pair,Fifteen devices. Switch at three minutes. Retain paper index if offline.,no
+research log,75,75 76 77 78 79 80 81 85 86,folder,student,One leaf per source. Give written cues after day 76. Revise on days 77 and 78.,yes 85
+return readings,75,75 76 78 80 81 82 86,folder,student,"Reuse numbered anchors, history and chart. Close before checks.",no
+private book log,76,76 77 81 82 86,folder,student,"Choice book, date, purpose and detail.",no
+research tickets,75,75 76 77 78 79 80 81 82 86,teacher file,student,Release matching extracts only at exit. Separate local copies for publication.,no
+revision choices,76,76,folder,student,Two versions and one reader note. Use with the word and source strips.,no
+word references,76,76 81 86,shelf,pair,Use the print dictionary and glossary for released words only.,no
+discussion drafts,77,77 78 81,folder,student,Keep individual exchange and class cue for revision.,no
+article outline,78,78 79 80 81,folder,student,Keep the plan unjudged. Save the audience decision.,no
+publication stations,78,78 79 80 81 85 86,room,student,Individual local editor and restricted reader. Flag unavailable functions.,no
+article versions,79,79 80 81 82 83 85 86,private file,student,"Keep the original, written comments, revised publication, replies, reason and tested links.",yes 85
+revised discussion,81,81 85 86,folder,student,Use day 77 feedback and retain only the revised exchange for scoring.,yes 85
+speaker notes,81,81 82 83,folder,student,"Keep the finding, example and proposed relationship for rehearsal.",no
+audience sheet,82,82 83,folder,student,Return rehearsal cue before performance. No rehearsal score.,no
+playback stations,82,82 83,room,room,Fifteen paired stations then six group recorders with separate clip playback.,no
+presentation media,82,82 83,folder,student,Sketch and original clip. Judge use during the actual talk only.,no
+performance log,83,83 85 86,teacher file,group,File private recordings with timestamps and individual reflections.,no
+trial accounts,84,84,teacher file,student,Issue registered A and B with fiction notice. Collect both.,no
+word panels,84,84,teacher file,room,Release general print and medical display after both inked decisions.,no
+publication index,85,85,folder,student,Locate frozen records without editing.,no
+response routes,86,86,folder,student,Issue one cue before the fresh selection.,no
+council card,86,86,folder,student,Release only for final retrieval.,no
