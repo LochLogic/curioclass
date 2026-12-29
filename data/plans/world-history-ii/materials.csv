@@ -110,9 +110,9 @@ Loomsong maps,41,41 42,numbered folder,student,Return the student map with the m
 course check folders,40,40 41 42,teacher file,student,"Return completion status only during the second sitting. Release all records, evidence and marked answers together on day 42.",no
 E43 | Evidence,43,43 44,numbered folder,student,"courses/world-history-ii/u04-1/e43.md Without a printer, separately handwrite and fold 30 reusable prompts with evidence in advance (8 minutes each, 4 hours). Store covered in teacher file. Return with individual answer slips.",no
 E44 | Evidence,44,44 45,numbered folder,student,"courses/world-history-ii/u04-1/e44.md Without a printer, separately handwrite and fold 30 reusable prompts with evidence in advance (14 minutes each, 7 hours). Store covered in teacher file. Return with individual answer slips.",no
-E45 | Evidence,45,45,numbered folder,student,courses/world-history-ii/u04-2/e45.md,no
-E46 | Evidence,46,46,numbered folder,student,courses/world-history-ii/u04-2/e46.md,no
-E47 | Evidence,47,47,numbered folder,student,courses/world-history-ii/u04-2/e47.md,no
+E45 | Evidence,45,45 46,numbered folder,student,"courses/world-history-ii/u04-2/e45.md Without a printer, handwrite 30 reusable folded prompts with evidence in advance (8 minutes each, 4 hours once). Store separately in private teacher file. Issue at exit with blank answer slips.",no
+E46 | Evidence,46,46 47,numbered folder,student,"courses/world-history-ii/u04-2/e46.md Without a printer, handwrite 30 reusable folded prompts with evidence in advance (12 minutes each, 6 hours once). Store separately in private teacher file. Issue at exit with blank answer slips.",no
+E47 | Evidence,47,47 48,numbered folder,student,"courses/world-history-ii/u04-2/e47.md Without a printer, handwrite 30 reusable folded prompts with evidence in advance (24 minutes each, 12 hours once). Store separately in private teacher file. Issue at exit with blank answer slips. Trace the poster and plot.",no
 E48 | Evidence,48,48,numbered folder,student,courses/world-history-ii/u04-3/e48.md,no
 E49 | Evidence,49,49,numbered folder,student,courses/world-history-ii/u04-3/e49.md,no
 E50 | Evidence,50,50,numbered folder,student,courses/world-history-ii/u04-4/e50.md,no
@@ -127,11 +127,11 @@ Pressures across Europe,43,43 44 56,numbered folder,student,"courses/world-histo
 Teacher key | 43,43,43,teacher file,room,courses/world-history-ii/u04-1/key-43.md,no
 Timing and reach,44,44 45,numbered folder,student,"courses/world-history-ii/u04-1/sources-44.md Without a printer, handwrite 30 reusable work pages backed with sources in advance (36 minutes each, 18 hours). Store in teacher file. Students mark notebooks. Daily setup stays ten minutes.",no
 Teacher key | 44,44,44,teacher file,room,courses/world-history-ii/u04-1/key-44.md,no
-Cover and exposure,45,45,numbered folder,student,courses/world-history-ii/u04-2/sources-45.md,no
+Cover and exposure,45,45 46,numbered folder,student,"courses/world-history-ii/u04-2/sources-45.md Without a printer, handwrite 30 reusable work pages with sources in advance (24 minutes each, 12 hours once). Store separately in private teacher file. Use notebooks.",no
 Teacher key | 45,45,45,teacher file,room,courses/world-history-ii/u04-2/key-45.md,no
-World service grid,46,46,numbered folder,student,courses/world-history-ii/u04-2/sources-46.md,no
+World service grid,46,46 47,numbered folder,student,"courses/world-history-ii/u04-2/sources-46.md Without a printer, handwrite 30 reusable work pages with sources in advance (42 minutes each, 21 hours once). Store separately in private teacher file. Use notebooks.",no
 Teacher key | 46,46,46,teacher file,room,courses/world-history-ii/u04-2/key-46.md,no
-Orders and appeals,47,47,numbered folder,student,courses/world-history-ii/u04-2/sources-47.md,no
+Orders and appeals,47,47 48,numbered folder,student,"courses/world-history-ii/u04-2/sources-47.md Without a printer, handwrite 30 reusable work pages with sources in advance (48 minutes each, 24 hours once). Store separately in private teacher file. Use notebooks. Trace the poster and plot.",no
 Teacher key | 47,47,47,teacher file,room,courses/world-history-ii/u04-2/key-47.md,no
 Whose observation?,48,48 49,numbered folder,student,courses/world-history-ii/u04-3/sources-48.md,no
 Teacher key | 48,48,48,teacher file,room,courses/world-history-ii/u04-3/key-48.md,no
@@ -163,7 +163,7 @@ Evidence record | Unit 4,43,43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58,teac
 Teacher guide | Evidence release,56,56 57 58,teacher file,room,courses/world-history-ii/u04-5/guide.md,no
 Teacher comparison | 56,56,56 57 58,teacher file,room,courses/world-history-ii/u04-5/criteria-56.md,no
 Teacher comparison | 57,57,57 58,teacher file,room,courses/world-history-ii/u04-5/criteria-57.md,no
-Pencils and notebooks,43,43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58,class tray,student,One per student on each listed day. Keep returns private.,no
+Pencils and notebooks,43,43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58,class tray,student,"One per student on each listed day. Keep returns private. On day 46 supply one squared notebook per student with two clear plotting areas, each extending at least four squares right and six squares up from the origin.",no
 Numbered privacy folders,43,43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58,class tray,student,One per student on each listed day. Keep returns private.,no
 Half slips,43,43 44 45 46 47 48 49 50 51 52 53 54 55 56 58,class tray,student,One per student on each listed day. Keep returns private.,no
 Personal response sheets,57,57 58,class tray,student,One per student on each listed day. Keep returns private.,no

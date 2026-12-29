@@ -1,11 +1,14 @@
 item_id,task,key,run,date,pages
+s01-E1,7ed4e026c14c537d,351f3676c11331f3,computer-science-grade-4-u01-20261229-1,2026-12-29,courses/computer-science-grade-4/u01-1/check.md=be3b0c44298fc1c14.8dc9482b5792869d; courses/computer-science-grade-4/u01-1/d005.md=be3b0c44298fc1c14.4a1f3107ca26eb6c; courses/computer-science-grade-4/u01-1/results.md=be3b0c44298fc1c14.f2760dc1c1399562
 s01-E2,ca7d00dfd865047b,d8b3f17528fcda8a,computer-science-grade-4-u01-20261228-1,2026-12-28,courses/computer-science-grade-4/u01-1/check.md=be3b0c44298fc1c14.8dc9482b5792869d; courses/computer-science-grade-4/u01-1/d005.md=be3b0c44298fc1c14.4a1f3107ca26eb6c
 s01-E3,673917cb12f303b4,76267538830c8741,computer-science-grade-4-u01-20261228-1,2026-12-28,courses/computer-science-grade-4/u01-1/check.md=be3b0c44298fc1c14.8dc9482b5792869d; courses/computer-science-grade-4/u01-1/d005.md=be3b0c44298fc1c14.4a1f3107ca26eb6c
 s01-E4,6cceed6bcf697e22,581b96df290d521d,computer-science-grade-4-u01-20261228-1,2026-12-28,courses/computer-science-grade-4/u01-1/check.md=be3b0c44298fc1c14.8dc9482b5792869d; courses/computer-science-grade-4/u01-1/d005.md=be3b0c44298fc1c14.4a1f3107ca26eb6c
+s01-R1,ac4df4976caedfc7,be5eedf14ed22ab8,computer-science-grade-4-u01-20261229-1,2026-12-29,courses/computer-science-grade-4/u01-1/d006.md=be3b0c44298fc1c14.d9113f4865866628; courses/computer-science-grade-4/u01-1/fresh.md=be3b0c44298fc1c14.a8cce51ec707110a; courses/computer-science-grade-4/u01-1/retry-states.md=be3b0c44298fc1c14.31f50110c51a0412
 s01-R2,bea2d25ed5bf1dde,49ee149502a70ad8,computer-science-grade-4-u01-20261228-1,2026-12-28,courses/computer-science-grade-4/u01-1/d006.md=be3b0c44298fc1c14.d9113f4865866628; courses/computer-science-grade-4/u01-1/fresh.md=be3b0c44298fc1c14.a8cce51ec707110a
 s01-R3,c8316ebe82975255,50f858ec7db343c0,computer-science-grade-4-u01-20261228-1,2026-12-28,courses/computer-science-grade-4/u01-1/d006.md=be3b0c44298fc1c14.d9113f4865866628; courses/computer-science-grade-4/u01-1/fresh.md=be3b0c44298fc1c14.a8cce51ec707110a
 s01-R4,5927247f01239ee9,56cb77575462cfe6,computer-science-grade-4-u01-20261228-1,2026-12-28,courses/computer-science-grade-4/u01-1/d006.md=be3b0c44298fc1c14.d9113f4865866628; courses/computer-science-grade-4/u01-1/fresh.md=be3b0c44298fc1c14.a8cce51ec707110a
 s01-R5,9d4d933e2212d741,a6a2a370a97cbfa5,computer-science-grade-4-u01-20261228-1,2026-12-28,courses/computer-science-grade-4/u01-1/fresh.md=be3b0c44298fc1c14.a8cce51ec707110a
+s01-X1,7f25894117b2a41c,c88919e05cc84891,computer-science-grade-4-u01-20261229-1,2026-12-29,courses/computer-science-grade-4/u01-1/pad.md=be3b0c44298fc1c14.e23b4f9af8f75775
 s01-X2,f6d6cd59f75b0480,5a19a1d17103e150,computer-science-grade-4-u01-20261228-1,2026-12-28,courses/computer-science-grade-4/u01-1/cart.md=be3b0c44298fc1c14.c3b4914f456ae132
 s01-X3,3e1f9c9caaaf0d3f,13309fd10607a907,computer-science-grade-4-u01-20261228-1,2026-12-28,
 s01-X4,0ad76babcfe5d587,dc5938eacd92ff0f,computer-science-grade-4-u01-20261228-1,2026-12-28,courses/computer-science-grade-4/u01-1/monitor.md=be3b0c44298fc1c14.0c859ea0bc6739b6
@@ -18,3 +21,7 @@ s02-X10,9d1253bf61f41dfc,3743efe3ee820558,computer-science-grade-4-u02-20261229-
 s02-X7,64dd2105119360e4,fa78a029f27be691,computer-science-grade-4-u02-20261229-1,2026-12-29,
 s02-X8,152236c86f25b536,d63823bbb34e97d0,computer-science-grade-4-u02-20261229-1,2026-12-29,courses/computer-science-grade-4/u02-1/ticket-pictures.md=be3b0c44298fc1c14.66c2ec6199049927
 s02-X9,47f6af9349493969,11900c80e91cf319,computer-science-grade-4-u02-20261229-1,2026-12-29,courses/computer-science-grade-4/u02-1/signal-pictures.md=be3b0c44298fc1c14.d5209dbed6d9e5f4
+s02-X10,9d1253bf61f41dfc,93ddc0dabf828e6e,computer-science-grade-4-u02-20261229-1,2026-12-29,
+s02-X7,64dd2105119360e4,fa78a029f27be691,computer-science-grade-4-u02-20261229-1,2026-12-29,
+s02-X8,152236c86f25b536,d63823bbb34e97d0,computer-science-grade-4-u02-20261229-1,2026-12-29,courses/computer-science-grade-4/u02-1/ticket-pictures.md=be3b0c44298fc1c14.66c2ec6199049927
+s02-X9,65653fc050cb72a6,11900c80e91cf319,computer-science-grade-4-u02-20261229-1,2026-12-29,courses/computer-science-grade-4/u02-1/signal-pictures.md=be3b0c44298fc1c14.d5209dbed6d9e5f4; courses/computer-science-grade-4/u02-1/ticket-pictures.md=be3b0c44298fc1c14.66c2ec6199049927
