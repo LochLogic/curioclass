@@ -18,7 +18,7 @@ The Fourteenth Amendment covers birth in the United States under US jurisdiction
 
 Under one law a child born abroad can acquire citizenship automatically before eighteen. Under the general rule used here, the child must live in the United States after lawful admission for permanent residence, in a citizen parent’s legal and physical custody. All required conditions must hold.
 
-The usual adult route includes permanent residence, residence and physical presence requirements and good moral character. Applicants file, undergo screening and attend an interview with English and civics tests. Approval and an oath, a formal promise, normally follow. Exceptions and communication aids exist.
+The usual adult route includes permanent residence, residence and physical presence requirements and good moral character. Applicants file, undergo screening and attend an interview with English and civics tests. After approval, citizenship usually begins when the applicant takes the oath, a formal promise. Exceptions and communication aids exist.
 
 National Archives, Amendment XIV • 8 USC 1401, 1409, 1431, 1423, 1427, 1446, 1448 • 6 CFR 15.60 • 8 CFR 335.2, 337.9. Federal texts summarized, public domain.
 
@@ -37,3 +37,5 @@ Invented for practice. Mark the event that changes membership, if shown. Underli
 | 3 | ________ | ________ | ________ |
 
 Try “The rule applies when ___.”
+
+Partners • Invented for practice. An ordinary adult takes the required oath on October 8 after approval. A copy of the oath record is issued December 3. Mark when citizenship begins and when proof is issued. Explain which event governs and why.

@@ -28,9 +28,9 @@ Invented for practice. This classroom tax is due on taxable income above $800. A
 
 1. An eligible voter fears a fine for skipping a federal election.
 2. A qualified citizen thinks a federal summons means selection for trial.
-3. A permanent resident owes tax under the same rule on $900 taxable income.
+3. A permanent resident has $900 in taxable income under the same classroom rule and cannot vote.
 4. A citizen aged 28 asks to take the Senate oath today.
-5. A recruit asks about language requirements.
+5. A lawful permanent resident who is not a citizen wants to volunteer for military service. Other qualifications have not been checked.
 6. A columnist criticizes policy.
 7. An owner contests a government seizure.
 

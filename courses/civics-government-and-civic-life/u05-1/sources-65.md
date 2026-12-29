@@ -19,7 +19,7 @@ Use the Constitution. Give a reason for each answer. Write before sharing.
 
 Impeach means bring formal charges here.
 
-After answering, check the matching excerpt with your partner. National Archives, Constitution, public domain.
+After answering, check the matching excerpt. Work alone when the partner exchange is skipped. National Archives, Constitution, public domain.
 
 Invented for practice. Order each record. Add both tests at the correct stage. Mark when citizenship begins and explain why. Contrast the later child change with the adult route.
 

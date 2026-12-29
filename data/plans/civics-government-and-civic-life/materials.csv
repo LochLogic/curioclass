@@ -170,9 +170,9 @@ exit card 58,58,58,private folder,student,Separate panel on reverse of half slip
 exit card 59,59,59,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
 exit card 60,60,60,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
 exit card 61,61,61,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
-exit card 64,64,64 65,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately.",no
-exit card 65,65,65 66,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately.",no
-exit card 66,66,66 67,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately.",no
+exit card 64,64,64 65 66,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately day 65. For late originals only, return inside the private folder with an individual note on day 66.",no
+exit card 65,65,65 66,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately day 66. For late originals only, return inside the private folder with an individual note on day 67.",no
+exit card 66,66,66 67,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately day 67. For late originals only, return inside the private folder with an individual note on day 68.",no
 exit card 67,67,67 68,private folder,student,Half slip. Return privately.,no
 exit card 68,68,68 69,private folder,student,Half slip. Return privately.,no
 exit card 69,69,69 70,private folder,student,Half slip. Return privately.,no
@@ -193,7 +193,7 @@ sources 72,72,72 73,private folder,student,One copy per student.,no
 sources 73,73,73,private folder,student,One copy per student.,no
 sources 74,74,74,private folder,student,One copy per student.,no
 pencil and numbered continuation paper,64,64 65 66 67 68 69 70 71 72 73 74 75 76,private folder,student,One copy per student.,no
-private folder,64,64 65 66 67 68 69 70 71 72 73 74 75 76,private folder,student,One copy per student.,no
+private folder,64,64 65 66 67 68 69 70 71 72 73 74 75 76,private folder,student,"One per student. Include marked late originals and individual notes on day 66 for exit 64, day 67 for exit 65 and day 68 for exit 66. Keep closed until correction.",no
 blank source log and claim sheet,64,64 65 66 67 68 69 70 71 72 73 74 76,private folder,student,"Use blank copies from unit 4 or label notebook columns maker, date, audience, purpose, claim, details and limit.",no
 unit 5 family note,64,64,take-home folder,student,Detach the bilingual right panel of the folded source sheet at the start of Teach and send it home.,no
 practice key and check key,64,64 65 66 67 68 69 70 71 72 73 74 75 76,private folder,room,Before class keep courses/civics-government-and-civic-life/u05-1/practice-key.md and courses/civics-government-and-civic-life/u05-4/key.md private.,no
@@ -203,3 +203,4 @@ component record,75,75 76,private folder,student,One copy per student.,no
 day 76 repair and transfer sheet,76,76,private folder,student,One copy per student.,no
 readiness sheet,76,76 77,private folder,student,One copy per student.,no
 paper window,65,65,teacher file,room,Slide two blank covers on one enlarged teacher guide. Reveal each matching excerpt and gloss only after the response.,no
+transfer sheet,64,64,private folder,student,Day 64 return only. Reopen the retained day 63 sheet with the marked flyer reflection on the back and its private reminder in minute one. No new copy.,no
