@@ -35,13 +35,17 @@ Trace India through Central Asia to China. Measure the direct gap on the inset. 
 
 Mark the crossing from Baekje to Japan.
 
-**Buddhist history** • Teachers traveled from India across Central Asia. Buddhism reached China around the first century CE.
+**Buddhist history** • Teachers traveled from India through Central Asia to China.
+
+**History from the Academy of Chinese Studies** • Buddhism reached China around the start of the first century CE.
 
 **Korea chronology** • Goguryeo and Baekje received Buddhist teaching in the fourth century.
 
 **Museum chronology** • In the sixth century Baekje sent Buddhist texts across the sea to Japan’s court.
 
-**Modern museum catalogues** • The inscription dates China’s gilt bronze Maitreya sculpture to 486. It says the work was commissioned in honor of Empress Dowager Wenming. Japan’s Amida dates to about 1250.
+**Modern museum catalogues** • Gilt bronze Maitreya, China, 486 CE. Amida, Japan, about 1250 CE.
+
+**Dedication on Maitreya’s base** • Inscription summarized from the catalogue. Year 486 CE. Commissioned in honor of Empress Dowager Wenming.
 
 Source log • Maker ______ Date ______ Audience ______ Purpose ______
 

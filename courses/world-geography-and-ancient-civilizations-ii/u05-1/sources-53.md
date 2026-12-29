@@ -24,7 +24,7 @@ Twelfth and thirteenth • New Pure Land and Zen schools grew around the Kamakur
 
 **Soto Zen history** • Dogen studied with a teacher in China and returned to teach in Japan.
 
-Read the histories and shrine account in pairs. Mark speaker, period and scope. ______
+Mark speaker, period and scope. After the class check, reread both histories and the shrine account in pairs. ______
 
 **Jinja Honcho** • People honor kami at Shinto shrines. Kami can include ancestors and spirits of nature.
 
