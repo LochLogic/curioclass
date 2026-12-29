@@ -8,6 +8,10 @@ teacher_note: Face X. Keep questions on the student page. Marks represent region
 ---
 # U • CE
 
+<style>
+.student pre:last-of-type { font-size: 17pt !important; line-height: 1.4 !important; }
+</style>
+
 North up • ~ sea • centuries
 
 ```
