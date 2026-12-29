@@ -17,12 +17,14 @@ Keep the section 7.1 opener, daily key and Private unit 7 records in the teacher
 
 ## Day 98 returns
 
-Open yesterday's folder for one minute. For four, use the meeting permit to guide the largest group, counting omissions in each relevant group. Break ties I before T. Secure writers justify a different witness, such as a weaver who attended. With no gaps, all try the permit and explain a second witness.
+While copies run, post and cover the section 7.1 opener's correction lines for 96 I and 98 I and T. Find open community records separately. Count E97 omissions with each relevant group, ties I before T.
 
-- I. Protection does not guarantee equal rights. Contrast the use of guards with access to court debate. Support each inference. Use the port entry and tax case next.
-- T. An observer cannot speak for every family. Attribute the guards to Busbecq and the debate to Narsingh. Explain whose experience neither reports. Use the shipping clerk and artist case next.
+Return E97 with Observer notes on the back in numbered folders (one minute). Use four minutes as follows.
 
-Use the section 7.1 opener's last two rows. Above one third of the class, teach the priority group's second case to all for five minutes. Otherwise coach that group during minutes six to ten of independent work. After class here give the other group five minutes for its own correction, plus five for its second case above one third. Then give persistent I and T groups separate five-minute retries in that order, including both for anyone needing both. In each five allow two minutes for the case and three to check and log privately. Read only the case due. On the escort retry accept protection, supervision or uncertainty if justified, with the advisory invitation and a specific gap in legal evidence.
+- First minute, uncover and read the lines aloud. Writers with open 96 I put two labels side by side in notebooks, one religious decision a community could make and the separate poll tax non-Muslim subjects owed. Guide the largest E97 group with its line. For I contrast protection and debate using the details. For T attribute the guards to Busbecq and debate to Narsingh and give a shared limit.
+- Next three minutes, everyone with a letter corrects their own slip privately from the posted lines. Allow half this time for corrections and half for the permit. Secure writers justify another witness. As writers work, check and log each 96 I pair separately, six seconds each.
+
+Read just the largest group's invented case from the section 7.1 opener, I2 for port entry or T2 for the shipping clerk. Above one third of the class use the first five minutes of Teach with everyone. Otherwise coach that group in minutes six to ten of independent work after eligibility. Give two minutes alone and three to check. No second retry. Log unresolved letters privately for day 109.
 
 ## Office and trade
 
@@ -30,9 +32,8 @@ Use the section 7.1 opener's last two rows. Above one third of the class, teach 
 - D, day 99. A change of ruler did not end all trade. Mark an exchange on each side of 1453.
 - K, day 99. One activity alone cannot explain city wealth. Distinguish a loan, the risk of loss and a possible return.
 
-Return the map on day 99. Use one dated transaction in the five-minute opening. Above one third give a second example in the first five teaching minutes. Otherwise coach the smaller group for five while others annotate.
+Return the map on day 99. In five minutes use Venice and the timeline to trace continuing exchange and a loan for a later voyage. Identify who risks loss.
 
-After class here on day 99, use fresh invented cases privately. Give five minutes per persistent gap, both in order if needed. Log each result separately.
+Give one five-minute retry. If more than a third of the class missed the links, use the first five minutes of Teach with everyone. Otherwise coach that group in the first five minutes of On your own while others annotate. Use this invented case in place of the undated example.
 
-1. D. [[s07-P99-D3]] Look for Byzantine then Ottoman rule with trade on both sides.
-2. K. [[s07-P99-K3]] Look for the bank, possible loss on unsold cloth and payment from credit or gains after costs.
+Combine the silk dates from s07-P99-D3 and the banker's advance from s07-P99-K3. Genoese merchants bought silk through Constantinople in 1448 and 1462. A banker financed the second purchase. The dealer wants a painted copy of a shop sign. Give two minutes to mark both exchanges by ruler and trace the loan through a sale or loss to a possible commission. Take three to check. Look for trade under Byzantine then Ottoman rule, repayment and a painter paid from profit or credit. Unsold silk could leave the debt unpaid. Record remaining D or K separately for day 109.
