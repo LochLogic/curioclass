@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Allowing only 2 in 7n excludes 1 and 4. All three inputs are allowed. Find 7n for each label. n = 1 ___, n = 2 ___, n = 4 ___.
+Allowing only 2 in 7n excludes 1 and 4. All three inputs are allowed. [[s06-P117-3c]] n = 1 ___, n = 2 ___, n = 4 ___.
 
 ______________________________________________
 

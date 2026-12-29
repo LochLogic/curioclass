@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Squaring both factors in 3 × 2^2 gives 36. Only 2 repeats, giving 12. Circle the base above. Draw a line to each copy below.
+Squaring both factors in 3 × 2^2 gives 36. Only 2 repeats, giving 12. [[s06-P117-3n]]
 
 ______________________________________________
 

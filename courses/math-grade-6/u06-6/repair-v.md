@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Giving 256 for 4^2 + 4^2 adds exponents. Two copies of 16 give 32. Box each equal group below. Write the product using the repeated addend as a power.
+Giving 256 for 4^2 + 4^2 adds exponents. Two copies of 16 give 32. [[s06-P117-3v]]
 
 ______________________________________________
 

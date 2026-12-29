@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Splitting 2(k + 6) + 8 into four outer terms breaks a product. There are two. Hide the parentheses and everything inside them. Circle the sign separating the two addends.
+Splitting 2(k + 6) + 8 into four outer terms breaks a product. There are two. [[s06-P117-3g]]
 
 ______________________________________________
 

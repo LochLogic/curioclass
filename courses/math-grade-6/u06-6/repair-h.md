@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Reading 3z at 7 as 37 joins symbols. The product is 21. Rewrite 3z with the missing operation sign.
+Reading 3z at 7 as 37 joins symbols. The product is 21. [[s06-P117-3h]]
 
 ______________________________________________
 

@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Subtracting w from 16 as w − 16 reverses 16 − w. Point to the amount you start with. Circle it in the correct expression.
+Subtracting w from 16 as w − 16 reverses 16 − w. [[s06-P117-3f]]
 
 ______________________________________________
 

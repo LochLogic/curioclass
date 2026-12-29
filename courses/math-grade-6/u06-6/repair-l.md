@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-One match at 1 cannot establish equivalence of 2a + 6 and 6a + 2. Zero gives 6 and 2. Mark the test that rules out a match. Show why the equality below works for any input.
+One match at 1 cannot establish equivalence of 2a + 6 and 6a + 2. Zero gives 6 and 2. [[s06-P117-3l]]
 
 ______________________________________________
 

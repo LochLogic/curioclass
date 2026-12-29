@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Leaving 21 for x in x + 8 = 21 changes one side. Subtracting on both gives 13. Underline what changed on each side of the equation below.
+Leaving 21 for x in x + 8 = 21 changes one side. Subtracting on both gives 13. [[s06-P117-3d]]
 
 ______________________________________________
 

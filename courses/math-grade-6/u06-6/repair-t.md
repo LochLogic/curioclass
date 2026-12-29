@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Using 40x = 12 for 40% gives 0.3. Use 0.4x = 12 to get 30. Write the multiplier as a fraction with denominator 100.
+Using 40x = 12 for 40% gives 0.3. Use 0.4x = 12 to get 30. [[s06-P117-3t]]
 
 ______________________________________________
 

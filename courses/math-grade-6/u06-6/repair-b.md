@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Accepting 4 > 4 includes equality. Four is equal to four. Circle the sign. Write what it requires of the number on the left.
+Accepting 4 > 4 includes equality. Four is equal to four. [[s06-P117-3b]]
 
 ______________________________________________
 

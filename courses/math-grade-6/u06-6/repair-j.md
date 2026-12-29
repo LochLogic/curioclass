@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-For 15r + 35, keeping 35 inside 5(3r + 35) skips division. Use 5(3r + 7). Show how to find each width from its area and the shared side.
+For 15r + 35, keeping 35 inside 5(3r + 35) skips division. Use 5(3r + 7). [[s06-P117-3j]]
 
 ______________________________________________
 

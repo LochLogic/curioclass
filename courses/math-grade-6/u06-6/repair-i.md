@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Giving 4w + 8 for 4(w + 8) misses a product. The sum is 4w + 32. Write an area inside each part of the rectangle.
+Giving 4w + 8 for 4(w + 8) misses a product. The sum is 4w + 32. [[s06-P117-3i]]
 
 ______________________________________________
 

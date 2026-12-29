@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Invented for practice. On time-then-distance axes, reversing 3 and 18 gives (18,3). Use (3,18). Draw the two moves from the origin to the dot. Label each move.
+Invented for practice. On time-then-distance axes, reversing 3 and 18 gives (18,3). Use (3,18). [[s06-P117-3q]]
 
 ______________________________________________
 

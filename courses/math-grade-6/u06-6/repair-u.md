@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Invented for practice. Calling the unknown 20 when the whole is 20 and one part is 8 loses that part. The rest is 12. Cover the part marked 8. Label the remaining length on the tape.
+Invented for practice. Calling the unknown 20 when the whole is 20 and one part is 8 loses that part. The rest is 12. [[s06-P117-3u]]
 
 ______________________________________________
 

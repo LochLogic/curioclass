@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Multiplying 5 by 3 gives 15 for 5^3. Three factors give 125. Write the equal factors for the cube. How does 11^0 differ?
+Multiplying 5 by 3 gives 15 for 5^3. Three factors give 125. [[s06-P117-3m]]
 
 ______________________________________________
 
