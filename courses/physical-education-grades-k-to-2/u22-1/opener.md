@@ -21,25 +21,29 @@ Offer a neutral picture or helper role for fear or loss without asking why. Anyo
 
 ## Private visits
 
-Withdraw cards before independent turns. Keep assessment scenes apart. Give the same check to three groups each day. Hold feedback until both cohorts finish. Clarify before coaching. Print one water class list for quick marks on 229 through 240. Keep it locked with the individual guides for detailed notes. Sort daily records in five minutes. On each check day allow 23 minutes in two sittings for 90 responses at 15 seconds each. Review water first and linked accounts second. Add five minutes after 239 for folded cues. Return privately on 240.
+Withdraw cards before independent turns. Keep assessment scenes apart. Give the same check to three groups each day. Hold feedback until both cohorts finish. Clarify before coaching. Print one water class list for quick marks on 229 through 240. Keep it locked with the individual guides for detailed notes. Sort daily records in five minutes. After 229 through 235 take five more to sketch corrections on folder slips. On each check day allow 23 minutes in two sittings for 90 responses at 15 seconds each. Review water first and linked accounts second. Add five minutes after 239 for folded cues. Return privately on 240.
 
 ## Periods of 20 to 25 minutes
 
-Choose the smallest column holding the whole class. Times are minutes and seconds with full equipment. Numbers separated by slashes follow the same three columns. Keep the original turn lengths. For odd numbers let a partner return for the last exchange. Drop the named extra practice. Keep every other part as printed except for these changes. Warm up during the first two minutes, finish retrieval and repairs in order and keep the two-minute cool-down and closing watch. Fill spare time before closing with brisk steps. Aim for movement half the period.
+For thirty, omit extra practice, warm up moving for two minutes and cool down during the closing watch. For short equipment waves use five clear lanes, five long aids and five matched jackets as needed. Verify each fit before removal. Time below is in minutes unless marked in seconds (s). Keep unmentioned steps. For intermediate periods add brisk steps before closing. Keep all first watches, repairs and exits. Report shortages to the planner before assessment. No extra meetings are scheduled. See section 22.1 for detailed timing.
 
-| Day | 10 | 20 | 30 | Changes in column order |
-|---|---|---|---|---|
-|229|17:42|24:36|27:00|Use 1/2/2 baseline waves per bay and 4/7/10 wall waves.|
-|230|18:00|22:30|27:00|Give 4/7/10 waves twice. Keep both fetches.|
-|231|16:48|22:42|27:00|Give 2/4/5 partner visits and 4/7/10 solo waves.|
-|232|20:00|24:15|25:00|Use the schedule below.|
-|233|21:45|23:15|27:00|Rotate groups of 4+4+2, 8+6+6 or 10+10+10. Give 2+2+1, 3+2+2 or 4+4+4 rescue waves across rounds.|
-|234 and 235|24:00|24:00|24:00|Omit the three-minute march after retrieval.|
-|240|19:00|23:00|25:00|Watch 5/10/15 pairs. For thirty allow 2, 2½, 3¼ or 4 opening minutes for 1 to 4 clarifications. The total assumes up to one clarification for thirty. Add the difference for more. Keep balance last.|
+|Day|20 minutes|25 minutes|
+|---|---|---|
+|229|Blocked. Only two minutes remain for six wall waves.|Open 7, baseline 9, six wall waves of five at 60s including exchange, close 3.|
+|230|Open 8. At each set give six waves of five at 45s and fetch for 30s. Close 2.|Open 8. Give eight waves of four or fewer at 48s and fetch for 36s per set. Close 3.|
+|231|Open 6. Visit five pairs at a time for 96s, three times. Clear in 12s. Give six solo waves of five at 70s. Close 2.|Open 7, partners 8, same solo waves, close 3.|
+|232|Open 5, model 1, Together 1. Give three groups of ten 45s each for first turns. Keep all times from picture practice through questions. Hide practice pictures before the exit. Close in 135s for signs, one clarification and storage equally. Add 45s per further clarification.|Open 9. Same turns with 15s more for changes. Close 5.|
+|233|Open 6. Partners show cues together for 45s at first station only. Give three rounds of 225s. Close 2.|Open 7. Add 45s of partner cues and 30s of clearance per round. Close 3.|
+|234|Gate 3, model 2, Together 1, return 5, scarf 90s. At personal spots give 100s per balance prompt including 90s scanning held signs, one focal child per five. Close in 150s.|Omit march. Keep all else.|
+|235|Keep card and carry, teach, Together and repair. Sample one station for 60s per ten simultaneously. Keep fresh spot. Close in 150s.|Omit march. Give three samples of 70s including changes.|
+|236|Visits alone take 23.|Minimum 29.|
+|237|Only if conduct recorded on 231. Open 7. Each half gives 45s to prepare, toss and fetch, 60s for five linked turns together and 5s to change. Close 2.|Open 7. Each half gives 45s to helpers including throw preparation, 30s to toss and fetch, 60s to five linked turns and 15s to change. Close 3.|
+|238 and 239|Hold for revised unit timing.|Even 30 minutes falls short.|
+|240|Replace pairs with six fives at 50s including change.|Use ten threes at 60s.|
 
-On 232 start with two waves of five, four of five or five of six on the marked mats. Give each wave 45 seconds. For thirty add 15 seconds for changes. Keep both scenes. Draw for 45 seconds, inspect for 3 per child and return in 15. Give 1/2/3 floor exit waves. Keep settling and both questions. Allow 1/3/1 private follow-ups. Add 45 seconds per additional follow-up.
+With ten on 229 use 7 minutes to open, six 45s baseline waves, four 48s wall waves and 3 minutes to close. Add 2:18 of brisk steps for 20.
 
-Request longer supervised periods wherever needed, including 236 (29 minutes) and 237 (27 minutes with the class check before pairs). Days 238 and 239 need revised timing even at 30 minutes. No extra meetings are scheduled. The 64-session course still omits 231 and 233.
+At 20 minutes on 231 to 233 combine the contrast (15s) and retrieval (45s) in minute one. On 230 and 231 at 20 minutes use one minute apiece for the closing watch and storage. On 233 watch floor and gate separately for 45s each, two rescue waves of five for 45s each and changes for 45s. On 234 at 20 minutes use one high miss with the calm choices, then all goal steps with the lower toss, one minute each. Omit the march on 234 and 235. At 20 minutes on 234 and 235 keep a 30s closing watch, two 45s clarifications and 30s storage. At 25 minutes keep both full five-minute endings. On 237 stage closed sets. Keep a focal watch each half. Within 60s allow 30s to fasten and check each fit, 10s to remove and 20s to call and reach. On 240 keep all four clarifications, both sheet changes and all three closing accounts. The 64-session course omits 231 and 233 and needs 27 minutes on 237.
 
 ## Missed check before day 240
 
@@ -47,22 +51,6 @@ Request 15 supervised minutes per absent child after 239 before feedback. Give t
 
 Allow 2 more minutes to mark six answers at 15 seconds each and fold the cue. Book 45 seconds per further clarification. If unavailable, follow day 240 to defer feedback and transfer closed work for the same check at the receiving PE teacher’s first supervised assessment visit. After clearance book 12 minutes for day 240’s repair (5), opening sheets, retry and clearing (30, 60 and 30 seconds) and close (5).
 
-## Separate supervised retries
+## One scheduled return
 
-Record each missing part separately, including two misses under one letter. Give the first priority its regular return. For each other part book a separate five-minute supervised block after the receiving lesson, before the next check. For a failed regular retry book another five minutes that day. For a failed additional attempt use the next five-minute block. Change the start again. Use this same schedule after 240 for an unchanged exit (M), starting with a fresh beat and a change of step. These blocks require extra supervised time. If unavailable, keep the need open for scheduling and pass pending names and cues privately at band transfer.
-
-| From | Return day | Parts to check separately |
-|---|---|---|
-|229|230|A closure, I fit, D adult|
-|230|231 or 232 if omitted|B call, C low reach, J line, K span|
-|231|232|A, I, H help, B, J, K|
-|232|233 or 234 if omitted|L rest or kick, D rule, E purpose|
-|233|234|L rest or kick, D, B, C, J, K|
-|234|235|F difficulty, M reset or changed step|
-|235|236|G event or reason|
-|236|237|F difficulty or help, G event or reason|
-|237|240|A, I, B, C, J, H if observed here, K distance|
-|238 and 239|240|A, I, B, C, J, D, L rest or kick, E, F difficulty or help, G event or reason, separate recall|
-|240|240 follow-up|M or any remaining part|
-
-Use one minute to contrast the missed part, two to practice and two for a new start. Give a fresh picture or facing, different beat or new tape mark. Keep all safety and fit checks. For signs scan six fives for 20 seconds each. For real gear or private accounts take at most two children per block, one at a time for 50 seconds each plus 20 seconds to change in each two-minute round. Repeat the block for the next two. Others move in view on separate spots. Note the result during the turn. Never replace independent evidence with rehearsal.
+Give the largest group one contrast. Others check a private picture correction in their folder during that time. Allow one retry per child. Log each missing part separately. Check up to six jackets in 230 practice. Use regular turns for pending gear checks on 231 (jacket and throw), 233 (both rescues) and 237 (all gear and helping). Each serves thirty with full gear. Use the longer 237 route for pending conduct. On 240 watch one priority per child across both checks and 237. Report remaining needs to the planner. Keep unavailable turns separate.
