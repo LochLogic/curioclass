@@ -6,14 +6,14 @@ version: draft
 credit: ours
 ---
 
-# After handing in the model
+# After submission
 
-One folded copy per person. Submit your original before opening. Use separate numbered paper for corrections. Invented for practice.
+Invented for practice. Write separately.
 
-| Compare | Check on separate paper |
+| Compare | Check |
 |---|---|
-| Two living twigs and the fork below them | Which point represents the earlier population? |
-| Two survivors with zero and five offspring | Which contributes more descendants? |
-| A nectar advantage tested only in deep flowers | Where would you need another comparison? |
+| A. Two living twigs and the fork below them | Which point represents the earlier population? |
+| E. Two survivors with zero and five offspring | Which contributes more descendants? |
+| F. A nectar advantage tested only in deep flowers | Where would you need another comparison? |
 
-My correction __________________________________
+Combined days. Check all three. Correct the first unsupported link. If all hold, justify one. Record its letter. Refold.
