@@ -618,8 +618,8 @@ s11-X110b,I'll say it blew away so you won't worry.,,,D,Owns use plus a reaction
 s11-X110b,I used it.,,,J,Owns use plus a reaction to hearing or responsibility accepted by telling. Score independently of repair.
 s11-X111,Put them there.,,,F,Invites a different placement or way to free space. No reply required.
 s11-X112,Another rock hand.,,,L,"Any one point up, down, left or right, including an arrow or equivalent sign."
-s11-ET,Orders the partner to build without asking.,,,F,"Genuine question and trial of a distinct suggestion against that partner's record. Accept a fallen trial and any equivalent sketch. If no different suggestion comes, arrange a new turn. Leave unclear requests blank."
-s11-ET,Hears two stacks and builds only the original one.,,,H,"Genuine question and trial of a distinct suggestion against that partner's record. Accept a fallen trial and any equivalent sketch. If no different suggestion comes, arrange a new turn. Leave unclear requests blank."
+s11-ET,Orders the partner to build without asking.,,,F,"Genuine invitation and trial of a distinct suggestion against that partner's record. Accept a fallen trial and any equivalent sketch. If no different suggestion comes, arrange a new turn. Leave unclear requests blank."
+s11-ET,Hears two stacks and builds only the original one.,,,H,"Genuine invitation and trial of a distinct suggestion against that partner's record. Accept a fallen trial and any equivalent sketch. If no different suggestion comes, arrange a new turn. Leave unclear requests blank."
 s11-E3a,"Sorry, then leaves.",,,C,Regret plus useful restoration or offer of fresh chalk to redraw. Direct a puppet privately on the screened board.
 s11-E3a,Redraws without apology.,,,K,Regret plus useful restoration or offer of fresh chalk to redraw. Direct a puppet privately on the screened board.
 s11-EF,Cal can watch while yesterday's players take turns.,,,G,Cal barred by past attendance and an effective rule opening participation. Accept an equivalent pictured explanation. Count once before class discussion.
@@ -698,3 +698,176 @@ s11-P115-9,Let Ray watch.,,,x,Barrier and open turn.
 s11-P115-10,Orders a line.,,,x,Genuine invitation and matching change.
 s11-P111-9,Leaves it on the side.,,,x,Flag moves to the suggested base.
 s11-P115-11,Orders a change.,,,x,An invitation and a gap between the rugs.
+sC-E1161,Small.,,,,Treats a hazard as a job for one child.
+sC-E1162,I can sweep it up alone.,,,J,Chooses no helper for a hazardous job.
+sC-E1163,Happy because jellyfish are pretty.,,,N,The object supplies neither observation about Paz.
+sC-E1163,Excited from the grin.,,,,Only one observed detail. Reteach finding another distinct clue.
+sC-E1164,Walks past Tess to sing.,,,O,Passes by the exclusion without helping.
+sC-E1164,"Stands beside the figure and objects, then stops.",,,,Leaves out the report to a grown-up. Practice passing on what happened.
+sC-E1165,What color are the skates?,,,,Keeps the conversation going.
+sC-E1166,I need that triangle!,,,,The need alone leaves out the feeling and shared event.
+sC-X117a,Medium.,,,,A pair of children cannot safely fix it.
+sC-X117b,The rider will fix it alone.,,,J,The character gets no helper.
+sC-X117c,Happy because I like snow.,,,N,Personal preference supplies no clue about Nell.
+sC-X117c,Surprised by the wide eyes.,,,,Only one observed detail. Reteach finding another distinct clue.
+sC-X117d,Walks by Sol and joins the team.,,,O,Overlooks the exclusion.
+sC-X117d,"Stands beside the figure and objects, then stops.",,,,Leaves out the report to a grown-up. Practice passing on what happened.
+sC-X117e,Tell me the riddle!,,,,Continues the distraction.
+sC-X117f,You always go first!,,,,Blames the friend and leaves out the feeling and need.
+s12-X118,Make it flat with the builder.,,,A,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks. Also accept sliding a board underneath and tying it with a builder to ask.
+s12-X118,Pull and clip alone.,,,B,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks. Also accept sliding a board underneath and tying it with a builder to ask.
+s12-X119,A mark and a wish.,,,C,A record of the attempt and a doable change. A copy of the try and a sketch of joining the ends work too.
+s12-X119,Advice without a try.,,,K,A record of the attempt and a doable change. A copy of the try and a sketch of joining the ends work too.
+s12-X120,Get it fixed with the teacher.,,,A,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks. Moving counters to a tray then folding the tear with teacher help also works.
+s12-X120,Patch and tape alone.,,,B,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks. Moving counters to a tray then folding the tear with teacher help also works.
+s12-X121,Start painting again.,,,E,Compare every easel to the target. Accept matching brushes to stands in a sketch of an inspection.
+s12-X122,Cups for all. Count seats and put cups out with Jo. Done.,,,E,"Shared target, two doable ordered actions, helper and comparison. A stack for all, finding the number, counting cups with a teacher and comparing totals also works."
+s12-X122,Get it ready with Jo and check for a cup per seat.,,,A,"Shared target, two doable ordered actions, helper and comparison. A stack for all, finding the number, counting cups with a teacher and comparing totals also works."
+s12-X122,"Cups for all. Count seats, set cups out and compare, alone.",,,B,"Shared target, two doable ordered actions, helper and comparison. A stack for all, finding the number, counting cups with a teacher and comparing totals also works."
+s12-X123,Thinking is a rule.,,,F,An advance decision linked to a plausible group benefit. A lift signal to avoid tearing also works.
+s12-X124,Moon is my favorite.,,,J,Mark or draw rain. Six votes beat one and four. Diagnose a counting error only from a recount.
+s12-X124,Train after counting its picture repeatedly.,,,L,Mark or draw rain. Six votes beat one and four. Diagnose a counting error only from a recount.
+s12-X125,Only the helper has fun.,,,G,Show a plausible gain for each side. Matching practice and complete sets also work.
+s12-EO1,Only the stocking class.,,,H,Include someone doing the work in class and someone plausibly affected outside it. Office staff looking after games also count.
+s12-EO2,Make signs because Sol likes drawing.,,,G,Show a plausible gain for each side. Include a fitting job. Illustrated wrappers give drawing practice and help readers recognize stories.
+s12-EO3,Finish it with the maker.,,,A,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks.
+s12-EO3,Fit and cap alone.,,,B,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks.
+s12-E1,Stand it up with a friend.,,,A,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks. A clay base then insertion with a builder works.
+s12-E1,Make a clay base and press the sign in alone.,,,B,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks. A clay base then insertion with a builder works.
+s12-E2,Paz wished hard.,,,C,Link repeated attempts and the tip to a possible change such as adjusting force. No hit required.
+s12-E3,"Top left, no reason.",,,D,Only the third page keeps the topic and gives a purpose. Diagnose replacement first on the fourth.
+s12-E3,"Top right or bottom right, lost original.",,,I,Only the third page keeps the topic and gives a purpose. Diagnose replacement first on the fourth.
+s12-E4,Give out pencils again.,,,E,Identify the empty table as short of the goal. The extra at the first cannot cover it.
+s12-E5,They must stop because it is a rule.,,,F,An advance decision linked to a plausible group benefit. Turning the roll end first to clear the sides works too.
+s12-E6,Badges are my favorite.,,,J,Indicate flags and their tally group or a count of seven. Seven exceeds three and five.
+s12-E6,Five flags after skipping marks.,,,L,Indicate flags and their tally group or a count of seven. Seven exceeds three and five.
+s12-E7,Act because Kim enjoys it.,,,G,Show a plausible gain for each side. A job must be evident. Making sounds for acting practice so listeners can follow also works.
+s12-E8,Only the label makers.,,,H,Include someone doing the work in class and someone plausibly affected outside it. Staff directing visitors also count.
+s12-X128a,Fix it with the maker.,,,A,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks.
+s12-X128a,Insert and fasten alone.,,,B,Two distinct feasible actions in order and someone who can help. Accept other workable sequences. Keep only step ticks.
+s12-X128b,Wish harder.,,,C,Record an attempt and indicate the slower pace.
+s12-X128b,Advice alone.,,,K,Record an attempt and indicate the slower pace.
+s12-X128c,Shells and swimming alone.,,,D,Retain shells and add a topic with its purpose.
+s12-X128c,Replace shells with swimming for a race.,,,I,Retain shells and add a topic with its purpose.
+s12-X128d,Fill the rack again.,,,E,Compare the floor with the goal of none left.
+s12-X128e,It is a rule.,,,F,An advance decision linked to a plausible group benefit.
+s12-X128f,Stars are pretty.,,,J,Spots lead with ten against eight and nine. Diagnose errors only from observed strategy.
+s12-X128f,Stripes after counting one mark several times.,,,L,Spots lead with ten against eight and nine. Diagnose errors only from observed strategy.
+s12-X128g,The guide enjoys explaining.,,,G,Show a plausible gain for each side.
+s12-X128h,Helpers only.,,,H,Include someone doing the work in class and someone plausibly affected outside it.
+s12-P118-1,Just finish the fan.,,,x,Show a feasible first action.
+s12-P118-2,Nobody can help.,,,x,Identify a possible helper.
+s12-P118-3,Wish for the job to finish.,,,x,Offer a possible class approach. Revisit during the vote.
+s12-P118-4,The helper comes next on this card.,,,x,Identify the second action in this sequence.
+s12-P118-5,Wish harder.,,,x,Suggest a change Lee can use.
+s12-P118-6,Kit cannot choose a picture.,,,x,Choose any available topic for Kit.
+s12-P119-1,Add the top row in empty space.,,,x,Indicate a workable first action.
+s12-P119-2,Just a cup.,,,x,Identify a person to ask.
+s12-P119-3,Beyond the row.,,,x,Indicate support beneath the cup.
+s12-P120-1,Kit must erase everything first.,,,x,Choose a topic from the pictures.
+s12-P120-2,Make it stay.,,,A,Show a feasible first action toward securing the photo. Accept another workable start.
+s12-P121-1,Just want a tidy shelf.,,,x,Show one action toward tidying.
+s12-P121-2,Push harder right away.,,,x,"Show a way to check whether the piece fits before pushing. Accept comparing edges, turning the piece to compare, or asking for help checking the fit."
+s12-P121-3,Leave napkins in the wet spot.,,,x,Identify something to move to keep dry.
+s12-P122-1,Only after finishing.,,,x,Signal before the sort starts.
+s12-P122-2,The empty bin.,,,x,Pick the bin that falls short.
+s12-P122-3,Check before tucking.,,,x,Indicate the second action.
+s12-P123-1,Say it is done without looking.,,,x,Show an action toward clearing.
+s12-P123-2,The one both reach for.,,,x,Indicate the untouched pile.
+s12-P123-3,Because it was a rule.,,,x,Connect a choice with the result.
+s12-P124-1,Hoops.,,,x,Choose the larger group.
+s12-P124-2,Only the new player gains.,,,x,Name a gain for each.
+s12-P124-3,Nobody playing.,,,x,Identify a person affected.
+s12-P124-4,Only the organizer.,,,x,Identify a user from beyond the class.
+s12-P125-1,Mix counted votes back in.,,,x,Separate counted and waiting votes.
+s12-P125-2,Greeting.,,,x,Select the pile with a missed ballot.
+s12-P126-1,Interrupt the speaker.,,,x,Wait for the end of the message.
+s12-P126-2,Back into the waiting tray.,,,x,Point to the tray separate from the waiting supplies. Accept either position when the trays are reversed.
+s12-P128-1,Signal in the middle.,,,x,Signal after the whole message.
+s12-P118-7,Beyond the bottom row.,,,x,Show support beneath the next row. Accept pointing across two supporting cups.
+s12-P119-4,I wished harder.,,,C,"Compare attempts in light of the adjustment tried. Accept “I tried starting higher, but the strokes still look alike.”"
+s12-P121-4,Tuck the strips back in.,,,E,Check the result against the new reading goal.
+s12-P121-5,An empty pocket means the whole bin is ready.,,,E,Compare the whole bin with the target.
+s12-P122-4,Stack them faster.,,,F,Connect a choice made first to all three papers showing.
+s12-P123-4,Close it faster.,,,F,Connect a choice to getting the note inside.
+s12-P123-5,"We did the steps, so it must be done.",,,E,Check the actual result against the goal.
+s12-P123-6,The napkins left under the wet cloth.,,,x,Distinguish the napkins moved aside from those left in the wet spot.
+s12-P123-7,Points to a corner sticking out.,,,x,Identify a corner kept inside the stack by aligning the mat edges.
+s12-P124-5,Because I like books.,,,x,Connect the result to reading leading with five against two and three. Accept saying it got the most.
+s12-P124-6,Read because the first class chose reading.,,,x,"Tally four paper, two reading and one shelf ballot. Use the largest count to explain the choice."
+s12-P124-7,Only the collector gains.,,,x,Give one plausible gain per partner for the collector who likes scraps and the class reading on the floor.
+s12-P124-8,One mark for each kind.,,,x,Show one mark per shape vote in its own group.
+s12-P124-9,A child asking only for rectangles.,,,x,"Indicate a plausible user of the stars, which have three votes against one circle and two rectangles."
+s12-P125-3,Only the helper handing it out.,,,x,Identify a plausible user beyond the desk.
+s13-X129,Two unchanged piles. Why bother if nothing can change?,,,C,Contrast the old placement with the proposed one in a question about the change. A questioning gesture or a question about space works. Check talk separately in rehearsal.
+s13-X129,Old heap and new pots with only a statement.,,,J,Contrast the old placement with the proposed one in a question about the change. A questioning gesture or a question about space works. Check talk separately in rehearsal.
+s13-X130,Just stay quiet. There is no way to help.,,,D,Use the opening to welcome Ana without covering the calls. A whispered invitation works.
+s13-X130,Yell for Ana to sit down.,,,L,Use the opening to welcome Ana without covering the calls. A whispered invitation works.
+s13-X131,Why match? My shoes are new.,,,A,Question the point and connect a different proposal with a reason to the idea. Pictures can carry both moves.
+s13-X131,Draw any pet because we like different pets.,,,J,Question the point and connect a different proposal with a reason to the idea. Pictures can carry both moves.
+s13-X131,Why cats? I want other pets.,,,K,Question the point and connect a different proposal with a reason to the idea. Pictures can carry both moves.
+s13-X132,"Square leads just because it led once, star waits.",,,E,"Project both roles from repeated turns. Accept another forecast grounded in the run, including a supported exception."
+s13-X133,Say through to keep the ride.,,,H,Connect the actual route with loss of eligibility. A traced bypass linked to a canceled repeat counts.
+s13-X133,Only show the route around.,,,I,Connect the actual route with loss of eligibility. A traced bypass linked to a canceled repeat counts.
+s13-ETrial,Pick friends again and skip the arrival.,,,G,Propose a change and test two turns with the arrival included. Any working change counts. Keep rehearsal notes separate from individual evidence.
+s13-X134,Brighter lights with the same two playing again while the new player waits.,,,G,Justify a place by the actual class revision. A path from the only waiting player to the screen can show queue order.
+s13-ET1a1,Give own limit immediately without a question.,,,J,Wait for the assigned point and ask a related question before adding. Any position can be questioned.
+s13-ET1a2,I wear a red hat.,,,A,Wait for the actual reply and link a different assigned choice with a reason to it. Accept a visual link. Do not charge a missing question again.
+s13-ET1a2,I hear you. My different limit is better. No reason given.,,,K,Wait for the actual reply and link a different assigned choice with a reason to it. Accept a visual link. Do not charge a missing question again.
+s13-ET1b1,Give own limit immediately without a question.,,,J,Wait for the assigned point and ask a related question before adding. Any position can be questioned.
+s13-ET1b2,I wear a red hat.,,,A,Wait for the actual reply and link a different assigned choice with a reason to it. Accept a visual link. Do not charge a missing question again.
+s13-ET1b2,I hear you. My different limit is better. No reason given.,,,K,Wait for the actual reply and link a different assigned choice with a reason to it. Accept a visual link. Do not charge a missing question again.
+s13-EP1,Thanks for putting books back.,,,B,"Score the revised card for thanks tied to reshelving and a plausible shared gain, including more choices for borrowers."
+s13-E1a,Town only.,,,x,Match the pictured scope. Accept equivalent groups or pointing to their symbols.
+s13-E1b,Class only.,,,x,Match the pictured scope. Accept equivalent groups or pointing to their symbols.
+s13-E1c,Class only.,,,x,Match the pictured scope. Accept equivalent groups or pointing to their symbols.
+s13-E1d,Leave it open.,,,x,Indicate closing or keeping the entrance shut.
+s13-E1e,Nothing could change.,,,C,"Give a possible loss from an open gate, including stray animals entering."
+s13-E2a,Talk over the show.,,,x,Identify an expectation consistent with hearing the story.
+s13-E2b,Shout an offer.,,,L,Show a fitting action such as listening or signing quietly.
+s13-E2c,Always make the story easier to hear.,,,x,A plausible disruption or lost chance to hear.
+s13-E2d,No help is possible.,,,D,Show useful help with the shortage that fits the performance. Sharing a view also works.
+s13-E2d,Call out over the show to offer a picture.,,,L,Show useful help with the shortage that fits the performance. Sharing a view also works.
+s13-E3a,Only the first toss happens.,,,E,Trace successive front players.
+s13-E3b,Only the first child ever plays because that child went first.,,,E,Infer a consistent turn rule from the observed sequence.
+s13-E3c,Friends only.,,,x,Include all who advance in line.
+s13-E3d,Min passes just once and play stops.,,,E,Trace repeated exchanges.
+s13-E3e,Only Min gets to play because Min started.,,,E,Infer preference for friends or the same pair.
+s13-E3f,All waiting players.,,,x,Identify both repeat players.
+s13-E3g,Both repeat players.,,,x,Identify the waiting outsider.
+s13-E3h,Just the name Lou.,,,F,Give a lost opportunity for the player just named. Judge the loss separately from identity.
+s13-E3i,Repaint the ring but keep passing between friends.,,,G,Change access so waiting players get turns. Passing down the line works.
+s13-E4a,It was put away clean so let my friend play.,,,H,Report where it went and its unrinsed condition truthfully. No names needed.
+s13-E4b,Hide it to protect the turn.,,,H,Show an honest helpful action such as fetching it or asking for cleanup help.
+s13-E4c,Repeat what happened without a cost.,,,I,Identify possible lost play or time.
+s13-E4d,So the paint can stay hidden.,,,x,Give a plausible reason for disclosure such as cleaning it in time or keeping trust.
+s13-X136a,Why slow? I like soup.,,,A,"Question the tempo, hear the response and connect a different proposal with a reason to that reply."
+s13-X136a,"Fast with pauses so we can wave, without asking.",,,J,"Question the tempo, hear the response and connect a different proposal with a reason to that reply."
+s13-X136a,Why slow? I prefer fast.,,,K,"Question the tempo, hear the response and connect a different proposal with a reason to that reply."
+s13-X136b,Thanks for clearing leaves.,,,B,Thank the worker for the act with a benefit reaching many.
+s13-X136c,Nothing could go wrong.,,,C,Predict a plausible loss without rack returns.
+s13-X136d,Only listen.,,,D,Help locate the group without interrupting the guide.
+s13-X136d,Yell over the guide.,,,L,Help locate the group without interrupting the guide.
+s13-X136e,"New music, same leaders.",,,G,Change who leads to include the waiting dancer.
+s13-X136f,Only one turn lost because only the first choice counts.,,,E,Link repeated exclusion to lost leading time.
+s13-X136f,The newcomer.,,,F,Link repeated exclusion to lost leading time.
+s13-X136g,Say it stayed to keep the prize.,,,H,Connect moving the clue to possible prize loss.
+s13-X136g,Only report the move.,,,I,Connect moving the clue to possible prize loss.
+s13-P129-1,Shout.,,,x,Show quiet reading.
+s13-P129-2,Only the driver.,,,x,Point to the walker.
+s13-P129-3,No one needs a card.,,,x,Recognize the barrier in this story.
+s13-P129-4,I like soup.,,,A,Stay on the kite topic.
+s13-P130-1,A new hat.,,,A,Stay with clouds.
+s13-P130-2,Everyone in town.,,,x,Use the stated reach of the rule.
+s13-P131-1,Call across the room.,,,L,Signal quietly.
+s13-P131-2,I like soup.,,,A,Link the reason to having a fixed seat.
+s13-P132-1,The regular players.,,,x,Identify a new player.
+s13-P132-2,Change the puzzle color.,,,G,Open a turn to new players.
+s13-P132-3,The square player.,,,x,Track the waiting player in the second game.
+s13-P132-4,Nobody spilled them.,,,x,Report the spill.
+s13-P132-5,Crayons have colors.,,,x,Give a plausible difficulty for Lee.
+s13-P132-6,Thanks for getting my papers.,,,B,Thank the helper for the act and its benefit.
+s13-P133-1,The chosen friends.,,,x,Identify the waiting nonfriend.
+s13-P133-2,So nobody finds out.,,,x,Give a reason connected to a true result.
+s13-P134-1,The full trail to protect the win.,,,H,Show the route actually taken.
+s13-P136-1,In the middle of the idea.,,,x,Wait for the whole point.
