@@ -13,7 +13,7 @@ Keep this key private. Give the check without notes, models, definitions or card
 
 Use the eleven columns in question order. The planning test is “The plan names what I still do not know, and each step fills one of those.”
 
-**1 • 1a.** A narrower aspect of chick care that the story pages address. Example: Where the parents call their chicks.
+**1 • 1a.** A narrower aspect of chick care that the story pages address, in the child’s own words. Needed words such as chick can repeat. A list heading copied alone is nearly. Example: Where the parents call their chicks.
 
 **2 • 1b.** Two distinct questions on the chosen focus that both routes can address. Example: Where did the parents call at dawn? Where did they call at dusk?
 
@@ -42,7 +42,7 @@ For calls, accept the catalog to Kit’s *Echo at the Arch*, page 8, and the res
 Use the first missed line. Write the group number, letter and one action privately. For a gap in the original class totals, check the individual day 12 record. If the day 13 retry left a gap, give that writer the matching unit 2 task instead. Do the same for another unresolved step. Keep the day 14 revision for everyone.
 
 - Group 1 gets *Paper chains*. Give a for repeating the topic (error A) or straying from it (error B). Give b for echoing a question instead of guessing (error C). Give c for a missing known detail, confusing known with missing (error D), a source mismatch (error E) or missing order or job.
-- Group 2 gets *Banner hunt*, d. Use it for repeating a kind (error F), an untraceable result (error G), vague praise (error H), changing the search (error I) or no miss.
+- Group 2 gets *Banner hunt*, d. Use it for repeating a kind (error F), an untraceable result (error G), vague praise (error H), changing the search (error I) or no miss. A writer with no miss makes a search set during practice, then tries d.
 - Group 3 gets *Paper mosaic*. Give e for unrelated notes (error A) or copying (error B). Give f for meaningless labels (error C) or missing reasoning.
 - Group 4 gets *Parade desk*. Give g for naming kinds alone (error D), h for naming a topic (error E), i for mistaking a request for a sale (error I), j for overclaiming (error F), k for unmarked words (error G) or l for taking credit for an idea (error H).
 
