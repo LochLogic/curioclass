@@ -119,3 +119,23 @@ from_day,to_day,what,where,minutes,error,note
 65,66,sc1-X65,Warm-up,5,,Ramp order with a written cue. Persistent need gets one two-minute ford retry at the start of On your own.
 66,66,sc1-X66,Exit ticket,7,,After four minutes alone return each slip at desks. Revise with a cue and try the evening notices.
 65,66,sc1-X65 retry,On your own,2,,One conditional retry on the ford order. Use the first two minutes of revision.
+67,68,s06-X67,Warm-up,5,,Return privately. One contrast.
+67,68,s06-X67 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
+68,69,s06-X68,Warm-up,5,,Return privately. One contrast.
+68,69,s06-X68 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
+69,70,s06-X69,Warm-up,5,,Return privately. One contrast.
+69,70,s06-X69 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
+70,71,s06-X70,Warm-up,5,,Return privately. One contrast.
+70,71,s06-X70 retry,Teach,5,,One comparison retry.
+71,72,s06-X71,Warm-up,5,,Return privately. One contrast.
+71,72,s06-X71 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
+72,73,s06-X72,Warm-up,5,,Return privately. One contrast.
+72,73,s06-X72 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
+73,74,s06-X73,Warm-up,5,,Return privately. One contrast.
+73,74,s06-X73 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
+74,75,s06-X74,Warm-up,5,,Return privately. One contrast.
+74,75,s06-X74 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
+75,76,s06-X75,Share,1,,Return privately face down and put away.
+75,77,Harbor reasoning,Groups,5,,"If no assessment priority, retry the missed reason in round one."
+76,77,s06-E1a s06-E1b s06-E1c s06-E1d s06-E1e s06-E2a s06-E2d s06-E2f s06-E2g s06-E3a s06-E3b s06-E3c s06-E3d s06-E3e s06-E4a s06-E4b s06-E5a1 s06-E5a2 s06-E5bU1 s06-E5bU2 s06-E5bU3 s06-E5bU4 s06-E5bU5 s06-E5bV1 s06-E5bV2 s06-E5bV3 s06-E5bV4 s06-E5bV5,Return,5,,Return both sheets privately. Choose one priority and retain all original marks.
+77,77,s06-X77a s06-X77b s06-X77c s06-X77d s06-X77e s06-X77f s06-X77g s06-X77h s06-X77i s06-X77j s06-X77k s06-X77l s06-X77m s06-X77n s06-X77o s06-X77p s06-X77q,Exit ticket,5,,Scan one assigned response per student and return privately during filing. No score.
