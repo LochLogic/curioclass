@@ -11,7 +11,7 @@ credit: ours
 
 Teacher only. Name __________ Group ____ Position ____ Date ________
 
-Mark each cue separately as shown, shown with help or not yet seen. Track each additional miss and failed retry by day, letter and part. Record the matching watch in the opener or flag a separate time request. Leave unallocated tries pending. Keep missed opportunities separate. Record only what you observe. Compare with this child's own start.
+Mark each cue separately as shown, shown with help or not yet seen. Track each additional miss and failed retry by day, letter and part. Note the later watch in the opener where you will look again. Keep missed opportunities separate. Record only what you observe. Compare with this child's own start.
 
 | Day | Watched or heard | Cue and observation | Support, open parts and next try |
 |---|---|---|---|
