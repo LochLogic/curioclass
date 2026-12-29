@@ -8,9 +8,9 @@ teacher_note: One per student. Fold between panels and separate before class. Ke
 ---
 # China • practice
 
-<style>@page {size:17in 11in;margin:.5in} body.student {font-size:12pt;line-height:1.14;margin:0;width:7.3in} .student p {margin:.26em 0} .response {position:absolute;top:0;left:8.5in;width:7.25in;height:9.6in;border:1px solid;padding:.12in;box-sizing:border-box}</style>
+<style>@page {size:17in 11in;margin:.5in} body.student {font:12pt/1.12 'Times New Roman',serif;margin:0;width:7.3in} .student p {margin:.18em 0} .response {position:absolute;top:0;left:8.5in;width:7.25in;height:9.6in;border:1px solid;padding:.12in;box-sizing:border-box}</style>
 
-<div class="response">Number __________ &nbsp; China • Draft &nbsp; a–f, dated arrow and judgment</div>
+<div class="response">Number __________ &nbsp; China • Draft &nbsp; e, b, a, d, c, f, dated arrow and judgment</div>
 
 Made-up signs • O+ means sun, read “mi.” In Y+, Y means plant. ______
 
@@ -30,21 +30,21 @@ Old Kingdom Egypt 2650–2130 • mature Indus 2600–1900 • Shang 1600–1046
 
 Buddhism’s origin • India, sixth to fourth centuries BCE • Chinese reception of Buddhist texts and teachers, around first century CE
 
-Date each link. Compare both records.
+Use e, b, a, d, c, f. Mark one detail per society here before writing each dated comparison on the draft.
 
 a Shang royal diviners recorded questions. Zhou schools trained students. Zhou kings lost power. Egyptian scribes preserved royal decrees.
 
-b Living teachings • Confucian Academy • parents and children owe each other different kinds of care. Taoist Federation • harmony with nature. Confucian ethics guide rulers and social conduct. Taoism cautions against forcing things. Hindu karma concerns consequences of actions. Buddhist practice includes right speech on the path beyond suffering.
+**b** Living teachings • Confucian Academy • parents and children owe each other different kinds of care. Taoist Federation • harmony with nature. Confucian ethics guide rulers and social conduct. Taoism cautions against forcing things. Hindu karma concerns consequences of actions. Buddhist practice includes right speech on the path beyond suffering. [[s05-P57-5]]
 
-c Qin conquest united rival states under one emperor with appointed officials, strict laws and common measures. Rulers forced people to build roads and walls. Some died building the wall. Mauryan Ashoka addressed orders to distant officials.
+c Qin conquest united rival states under one emperor with appointed officials, strict laws and common measures. Rulers forced people to build roads and walls. Some workers did not survive wall construction. Mauryan Ashoka addressed orders to distant officials.
 
-d Chinese characters usually write meaningful syllables. Egyptian signs conveyed sounds and meanings. Indus signs remain unread.
+d Shang diviners wrote on bones. Qin officials set common written forms. Chinese characters usually write meaningful syllables. Egyptian signs conveyed sounds and meanings. Indus signs remain unread.
 
 Invented character • water clue plus a component read “lin.” Invented alphabet • LIN, with L for /l/, I for /i/, N for /n/.
 
-e Ninth century CE • gunpowder recorded, later fireworks and weapons. Zhou • woven silk. India • iron pillar praising a king in fifth-century CE script, cotton cloth traded in early CE centuries. Han • paper report, 105 CE. Shang • cast bronze weapons.
+**e** Ninth century CE • gunpowder recorded, later fireworks and weapons. Zhou • woven silk. India • iron pillar praising a king in fifth-century CE script, cotton cloth traded in early CE centuries. Han • paper report, 105 CE. Shang • cast bronze weapons. [[s05-P57-8]]
 
-f Han trade • China sought horses. India’s ports served merchants. Relays by land and sea linked Asia, Africa and Europe. Silk went west, horses and glass east.
+f Han envoy Zhang Qian sought allies in Central Asia. Later trade • China sought horses. Indian ports handled cargo transfers. Merchant relays by land and sea linked Asia, Africa and Europe. Silk went west, horses and glass east.
 
 Judgment • two or three sentences. Box your draft.
 
