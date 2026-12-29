@@ -7,7 +7,7 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # Choose one inquiry
 
-a. How did Douglass and Truth build opposition to slavery? Include both motives and tactics, supporters and opponents in both regions and women’s rights.
+a. How did Douglass and Truth build opposition to slavery, and why did people respond differently? Explain both figures’ motives and tactics, why Northerners and Southerners supported or resisted them, and a connection to women’s rights.
 
 b. How did education and abolitionist organizing shape women’s rights demands? Include wider schooling, suffrage, Seneca Falls in 1848 and another reform.
 
