@@ -16,7 +16,7 @@ Keep this copy away during all checks. Read labels aloud. Check for a language b
 
 **s05-X28c** Pool staff. Sketch a user of the running count before telling. Accept any plausible person.
 
-**s05-X29a** Frame open at left through 1946 to today. Separate Wari about 600 to 1000, Inka period and Tupicocha evidence in 2019. Braille from the 1820s to today. Check all five bands. Look for braille above, three separate bands with gaps in the Andes lane and the abacus below. Accept open margins for uncertain limits. Reject joined cord periods or a fixed frame start.
+**s05-X29a** Abacus band open at left through 1946 to today. Braille band from the 1820s to today. Check the two drawn bands, braille above and the abacus below. The three Andes bands are printed. Accept an open margin for the unknown start. Reject a closed abacus start or a lone starting mark.
 
 **s05-X29b** The seller added orders. The reader read the poem by touch. Or the specialist kept records. Compare the keeper with either other person. Use two icons before partner talk. Accept any supported pair of purposes.
 
