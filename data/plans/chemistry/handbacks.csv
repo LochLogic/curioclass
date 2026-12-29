@@ -3,10 +3,10 @@ from_day,to_day,what,where,minutes,error,note
 2,3,s01-X2,Warm-up,5,,Private cue. Use the matching contrast before independent work.
 3,4,s01-X3,Warm-up,5,,Place both nuclei on one square. Explain the row break for copied addresses.
 4,5,s01-X4,Warm-up,5,,Private cue. Use the matching contrast before independent work.
-5,6,s01-X5,Warm-up,5,,Return the marked influences separately from L. Restore missing influences and rank the records in Share for L.
-6,7,s01-X6a,Share,5,,Private cue. Repair shielding after the opening return.
+5,6,s01-X5,Warm-up,5,,Return the marked influences separately from L. Restore missing influences and rank the records in Partners for L.
+6,7,s01-X6a,Partners,5,D,Private cue. Repair shielding after the opening return.
 6,7,s01-X6b,Warm-up,5,,Private cue. Use the matching contrast before independent work.
-7,8,s01-X7,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+7,8,s01-X7,Warm-up,5,M,Return both predictions. Separate outer dots from shared pairs.
 8,10,s01-P8,Together,7,,Review the private cue and mark the revision site.
 10,13,sulfur record,Partners,5,,Conference before eight minutes of independent revision.
 8,9,s01-X8,Warm-up,5,,Private cue. Use the matching contrast before independent work.
@@ -30,3 +30,6 @@ from_day,to_day,what,where,minutes,error,note
 15,16,transfer packet,Groups,2,,Return written feedback. Revise both in the independent revision block.
 16,17,s01-X16a s01-X16b s01-X16c s01-X16d s01-X16e s01-X16f s01-X16g,Warm-up,1,,Return only the assigned response in the private folder with readiness on the reverse.
 3,4,day 3 placement or row explanation retry,On your own,2,,Use the first two minutes for s01-P4-5 or s01-P4-6 according to the remaining miss on s01-X3.
+6,7,s01-X6a retry,On your own,2,D,Day 7 minutes three and four. Use s01-P7-6 after the two-minute charge check.
+7,8,s01-X7 array,Partners,5,E,Extend the ionic row beyond one pair before writing.
+7,8,s01-X7 retry,On your own,2,E,Day 8 minutes three and four. Use s01-P8-6 before the ten-minute model record.
