@@ -15,11 +15,6 @@ Assigned fresh retry only. This record is invented for practice.
 
 [[s05-R99-systems]]
 
-| Model |
-| --- |
-| &nbsp; |
-| &nbsp; |
-| &nbsp; |
-| &nbsp; |
-| &nbsp; |
-| &nbsp; |
+Model:
+
+<div class="sketch" style="height:1.8in"></div>

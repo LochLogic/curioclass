@@ -13,9 +13,9 @@ Invented for practice. Work the marked line on paper. Compare with a partner. Ci
 
 ## Group size
 
-A. Mark sixths across three units. Compare 3 ÷ (1/6) with three.
+A. Mark eighths across four units. Compare 4 ÷ (1/8) with four.
 
-D. Group 7/4 into lengths of 3/4. Compare the leftover with one group.
+D. Group 9/5 into lengths of 4/5. Compare the leftover with one group.
 
 L. Mark complete boxes of length 3/7 on an eleven-unit shelf. Label the gap.
 
@@ -23,22 +23,22 @@ L. Mark complete boxes of length 3/7 on an eleven-unit shelf. Label the gap.
 
 B. Mark the total for five meters in 2/5-meter lengths. Find the number of lengths.
 
-C. Compare 5/8 with groups of 3/7 using fifty-sixths. Check by multiplication.
+C. Compare 3/4 with groups of 2/5 using twentieths. Check by multiplication.
 
-E. Test your quotient for (5/12) ÷ (3/8) by multiplying back.
+E. Test your quotient for (5/9) ÷ (3/4) by multiplying back.
 
-F. Draw 5 2/9 in ninths. Count all parts.
+F. Draw 4 2/7 in sevenths. Count all parts.
 
-K. Label the count for three liters in 2/7-liter portions.
+K. Label the count for four liters in 3/5-liter portions.
 
 ## Triangles
 
-G. Join two triangles, each with area 11/12 and base 5/6. Find the perpendicular height.
+G. Join two triangles, each with area 9/10 and base 3/4. Find the perpendicular height.
 
 ## Volume
 
-H. Show how cubes of edge 1/5 fill a unit cube. Label one small volume.
+H. Show how cubes of edge 1/6 fill a unit cube. Label one small volume.
 
-I. Find volume for a base of 3/8 by 5/7 and height 7/3. Label the base first.
+I. Find volume for a base of 4/9 by 3/5 and height 5/2. Label the base first.
 
-J. Find height for volume 17/9 and base edges 5/4 and 2/3. Mark both base factors.
+J. Find height for volume 11/8 and base edges 3/4 and 5/6. Mark both base factors.

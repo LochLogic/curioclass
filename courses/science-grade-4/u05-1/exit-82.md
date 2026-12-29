@@ -12,7 +12,7 @@ teacher_note: Give one slip per child with the diagram on the student page. Reve
 
 Name: ____________________ Date: __________
 
-**1.** Invented for practice. Older map N shows an interior earthquake belt. A dated new earthquake lies inside that belt. Compare the new event's location with the longer record.
+**1.** Invented for practice. Map N shows older earthquakes and one dated new earthquake. Compare the new event's location with the longer record.
 
 ____________________________________________________
 

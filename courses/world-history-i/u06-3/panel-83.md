@@ -21,4 +21,4 @@ Europe                         Black Sea
 
 Wheelis dates the siege outbreak at Caffa. World History, chapter 16, dates Messina. Lotfy dates Alexandria and the spread toward Acre. The order within a year is uncertain.
 
-World History reports heavy losses in western Asia and Egypt. Some Italian cities closed markets. Sorensen estimates about a third of Europeans died. Europe, A Concise History gives higher estimates too.
+World History reports heavy losses in western Asia and Egypt. Some cities closed markets. Sorensen estimates about a third of Europeans died. Europe, A Concise History gives higher estimates too.

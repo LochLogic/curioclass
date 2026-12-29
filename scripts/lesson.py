@@ -1405,6 +1405,11 @@ def piece_questions(body, items, student):
     return REF.sub(sub, body)
 
 
+# A line that opens with a year ("1845. Texas joined.") is a dated note, not item 1845 of a list: markdown made it a
+# list, and the page printed "1." and lost the year (US History I sources-40, 2026-12-28).
+YEAR_LINE = re.compile(r'(?m)^([ \t]*(?:[-*+][ \t]+)?\d{4})\.[ \t]+(?=\S)')
+
+
 def md(text, items, teacher=False):
     """Day-file markdown to HTML. [[id]] prints the question, upright (and on the teacher page its answer; on a
     student page its fractions stacked); [[steps:id]] prints the worked steps from the row, the same cell the
@@ -1412,6 +1417,7 @@ def md(text, items, teacher=False):
     byid = {i['item_id']: i for i in items}
     named = set()
     text = one_stop(text, byid)
+    text = YEAR_LINE.sub(r'\1\\. ', text)
     if teacher:
         text = id_lists(text)
 
@@ -4154,6 +4160,9 @@ def write_known(a):
 
 def self_test():
     """words(): style and script blocks, comments and tags are not words (later.csv L173); prose and markup words are."""
+    for line in ('1845. Texas joined.', '- 1845. Texas joined.\n- 1846. Oregon settled.'):   # a year opening a line keeps printing
+        assert '1845. Texas' in md(line, []) and '<ol' not in md(line, []), md(line, [])
+    assert '<ol' in md('1. Fold it.\n2. Cut it.', []) and '\\' not in md('1845. Texas joined.', [])
     nm = {'A': 'Adds the sides.', 'B': 'Skips zero'}   # C2: a letter carries its meaning, once a part, never a guess
     ne = lambda s, first=False: name_errors(s, nm, '2', 20, first)
     assert ne('For error A model it. Then error A.') == 'For error A (adds the sides) model it. Then error A.'
