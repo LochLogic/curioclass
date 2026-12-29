@@ -71,3 +71,19 @@ s01-P3-12,The second keys open every room.,,,D,Check the intended action before 
 s01-P6-9,Eleven still lies beyond both cords.,,,x,Check the intended action before treating a label as a misconception.
 s01-P2-12,The old reports prove what the signal will be on each side now.,,,x,Check the intended action before treating a label as a misconception.
 s01-P3-13,Trading back makes the guard a different person.,,,x,Check the intended action before treating a label as a misconception.
+s02-X7,"1, 2, 3, 5. Ring, delivery.",,,B,Use only for this reasoning. Check omissions privately.
+s02-X7,"1, 2, 3, 4, 5. Ring, ring, welcome, delivery.",,,C,Use only for this reasoning. Check omissions privately.
+s02-X8,Wave once. Bow for stripes. Lower either flag.,,,B,Use only for this reasoning. Check omissions privately.
+s02-X8,For each flag do the bow route and then the plain route.,,,C,Use only for this reasoning. Check omissions privately.
+s02-X9,Flash before the card turns up.,,,A,Use only for this reasoning. Check omissions privately.
+s02-X9,Flash once for each card.,,,B,Use only for this reasoning. Check omissions privately.
+s02-X9,Sun says day and continues to say night too.,,,C,Use only for this reasoning. Check omissions privately.
+s02-X10,Elm both times because it comes first on the list.,,,D,Use only for this reasoning. Check omissions privately.
+s02-X10,One is fair and one is unfair.,,,E,Use only for this reasoning. Check omissions privately.
+s02-E1,Start placing prints before the star turns.,,,A,Use only for this reasoning. Check omissions privately.
+s02-E1,Place one print once and go straight to the choice.,,,B,Use only for this reasoning. Check omissions privately.
+s02-E1,Water goes through bridge and then tunnel.,,,C,Use only for this reasoning. Check omissions privately.
+s02-E2,"Ping, river.",,,B,Use only for this reasoning. Check omissions privately.
+s02-E2,"Ping, ping, hill, river.",,,C,Use only for this reasoning. Check omissions privately.
+s02-E3,Finch and Lark get both turns under each rule because they arrived first.,,,D,Use only for this reasoning. Check omissions privately.
+s02-E3,Both rules seem fair.,,,E,Use only for this reasoning. Check omissions privately.

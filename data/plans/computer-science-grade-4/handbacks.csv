@@ -21,3 +21,25 @@ from_day,to_day,what,where,minutes,error,note
 6,8,s01-R2,Warm-up,1,F,"Request one minute from the second paired rewrite test on both routes. Respond to an unknown open offer at the stand. Expect refusal and an adult check. If only day 8 folds, request minute 5 on day 9 from Share. Without Share the short schedule needs a reservation."
 6,9,s01-R3,Warm-up,1,D,Use the library check minute on both routes. Distinguish the secret check from the helper’s right to renew. Use that contrast for correction instead of the door cue.
 6,7,s01-R4,On your own,1,E,Request minute 3 of the drawing pad decision. Draw the effect of disposing of a worn pad beyond pickup. Keep three minutes for ink and four for beads.
+7,8,s02-X7,Warm-up,2,,Restore a move or check a stop.
+7,8,s02-X7,own,5,B,First round. Tally and change the count.
+7,8,s02-X7,own,5,C,Second round. Cover the unused route and retry.
+8,9,s02-X8,Warm-up,1,,Open the marked slip and locate the correction during retrieval.
+8,9,s02-X8,own,5,B,First round. Tally and change the count.
+8,9,s02-X8,own,5,C,Second round. Cover the unused route and retry.
+9,10,s02-X9,Warm-up,5,A,Check the start cue and retry with a later opening.
+9,10,s02-X9,own,5,B,Count each pass and separate paths together in round one.
+9,10,s02-X9,own,0,C,Count each pass and separate paths together in round one.
+9,11,route draft,Set-up,0,,Read the note during the same private return as X10. Remove before scoring.
+10,11,s02-X10,Set-up,2,,Fix a row or check a reason and clear all work.
+10,12,s02-X10,repair,5,D,Shared parallel block with check repairs. Reset for the second rule.
+10,12,s02-X10,repair,5,E,Shared parallel block with check repairs. Explain a lost turn.
+11,12,s02-E1,repair,0,A,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
+11,12,s02-E1,repair,0,B,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
+11,12,s02-E1,repair,0,C,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
+11,12,s02-E2,repair,0,B,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
+11,12,s02-E2,repair,0,C,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
+11,12,s02-E3,repair,0,D,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
+11,12,s02-E3,repair,0,E,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
+11,12,s02-E4,repair,1,,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
+11,12,s02-E5,repair,1,,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
