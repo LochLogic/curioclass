@@ -37,6 +37,6 @@ Sarah Bagley, Lowell Offering, 1840. “Pleasures there are, even in factory lif
 
 After retrieval, uncover the reminder. A steam engine needs fuel. Investors must pay for equipment, people supply skills, producers need materials and sellers need customers.
 
-After the hook, trace what one group could reach. On separate paper record earlier access ___, later access ___, what stayed ___ and evidence still needed ___. Compare the road lines with the count.
+Seller ___ | Access in 1817 ___ | Access in 1825 ___ | What stayed the same ___ | Evidence of trade ___
 
 Cotton reminder. Separate a grower forcing people to cultivate cotton from a mill buying the fiber. National Park Service, Southern Ties, summarized.

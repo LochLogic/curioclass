@@ -21,4 +21,7 @@ Early Strikes in Lowell, National Park Service, summarized. In February 1834 wom
 
 Timeline entry to check, invented for practice, based on Early Strikes in Lowell. October 1836, turnout against a wage cut.
 
-Compare voice ___, conditions ___ and who controlled the decision ___. In the continuity-change chart give owners and wage earners separate rows. Check the second date.
+| Mill position | Before the February walkout | Afterward | Still unresolved |
+|---|---|---|---|
+| Owners | | | |
+| Wage earners | | | |

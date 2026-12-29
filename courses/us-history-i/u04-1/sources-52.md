@@ -23,7 +23,7 @@ Delay. Yarn is ready. A broken loom awaits a gear from the shop.
 
 A power loom interlaces threads to weave cloth. A merchant buys to resell. Capital includes funds invested in production. Profit remains after costs.
 
-Field reminder, National Archives cotton gin history, summarized. Circle the gin’s task among planting, picking and seed removal.
+Field reminder, National Archives cotton gin history, summarized. Gin’s task ___
 
 Second farm claim, invented for practice, based on that history. With faster cleaning we can double the acreage without more field work.
 
