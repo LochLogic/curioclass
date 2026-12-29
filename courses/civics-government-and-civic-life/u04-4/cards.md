@@ -13,6 +13,7 @@ body.student:not(.large) { font-size: 12pt; line-height: 1.15; }
 body.student td, body.student th { height: auto; padding: .24em .3em; }
 body.student p { margin: .55em 0; }
 body.student h2 { break-before: page; }
+body.student:not(.large) table:last-of-type td { line-height: 1.6; }
 </style>
 
 Name ______
@@ -40,18 +41,34 @@ Mark each maker, date and audience.
 
 | # | Feature / purpose it suggests | Support / limit | Verification step |
 |---|---|---|---|
-| 20 | ___ / ___ | ___ / ___ | ___ |
-| 21 | ___ / ___ | ___ / ___ | ___ |
-| 22 | ___ / ___ | ___ / ___ | ___ |
-| 23 | ___ / ___ | ___ / ___ | ___ |
-| 24 | ___ / ___ | ___ / ___ | ___ |
+| 20 | ________________________<br>________________________ | ____________________<br>____________________ | ________________<br>________________ |
+| 21 | ________________________<br>________________________ | ____________________<br>____________________ | ________________<br>________________ |
+| 22 | ________________________<br>________________________ | ____________________<br>____________________ | ________________<br>________________ |
+| 23 | ________________________<br>________________________ | ____________________<br>____________________ | ________________<br>________________ |
+| 24 | ________________________<br>________________________ | ____________________<br>____________________ | ________________<br>________________ |
 
-Compare S and A including omissions ___
+Compare S and A including omissions
 
-21 Largest receipt category ___ Share ___
+________________________________________________________________
 
-23 Explain possible coverage effect and evidence limit ___
+________________________________________________________________
 
-24 Turnout rates to one decimal ___ / ___ Subtract rounded rates in percentage points ___
+21 Largest receipt category ____________________ Share ______________
 
-25 Do elections give citizens real power? Cite two cards ___ / ___ Qualified answer ___
+23 Explain possible coverage effect and evidence limit
+
+________________________________________________________________
+
+________________________________________________________________
+
+24 Turnout rates to one decimal ____________ / ____________
+
+Subtract rounded rates in percentage points ______________
+
+25 Do elections give citizens real power? Cite two cards ____ / ____ Qualified answer
+
+________________________________________________________________
+
+________________________________________________________________
+
+________________________________________________________________
