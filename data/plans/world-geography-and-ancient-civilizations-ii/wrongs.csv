@@ -498,3 +498,6 @@ s04-P51-61,An order to count carts proves everyone gained.,,,O,
 s04-P51-62,A receipt proves rule just as well.,,,Q,
 s04-P51-63,The full 21 are profit.,,,H,
 s04-P51-64,The adviser’s proposal proves everyone willingly hauled.,,,C,
+s04-P51-65,My answers were right so there is no other side.,,,x,Ask what someone who disagreed would point to.
+s04-E8a,More cloth workshops move supply left.,,,W,Supply moved the wrong way. Use row W.
+s04-E8a,More requests for guides move demand left.,,,J,Demand moved the wrong way. Use row J.
