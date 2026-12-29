@@ -10,9 +10,17 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 
 Place 1200 BCE, 600 BCE and 200 CE on one scale. Mark the closer pair.
 
-Can a society with oral records have government and specialized work? ______
+<style>body.student {font-size:12pt;line-height:1.18} .student p {margin:.3em 0} .student pre.typed:first-of-type {padding-top:.24in}</style>
 
-Can a trait list establish superiority? ______
+One century per space. Label three ticks. Write Y or N for each question.
+
+```
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|    ___  ___
+```
+
+Can a society with oral records have government and specialized work?
+
+Can a trait list establish superiority?
 
 Made-up settlements • Reed stores extra grain and names judges in oral accounts. Clay has workshops and a monument.
 

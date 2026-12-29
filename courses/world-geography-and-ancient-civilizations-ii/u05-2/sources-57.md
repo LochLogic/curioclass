@@ -4,9 +4,13 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 5.2
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: One per student. Use the reverse for writing. Reveal records after retrieval.
+teacher_note: One per student. Fold between panels and separate before class. Keep dated evidence beside the numbered draft. Collect only the draft before discussion.
 ---
 # China • practice
+
+<style>@page {size:17in 11in;margin:.5in} body.student {font-size:12pt;line-height:1.14;margin:0;width:7.3in} .student p {margin:.26em 0} .response {position:absolute;top:0;left:8.5in;width:7.25in;height:9.6in;border:1px solid;padding:.12in;box-sizing:border-box}</style>
+
+<div class="response">Number __________ &nbsp; China • Draft &nbsp; a–f, dated arrow and judgment</div>
 
 Made-up signs • O+ means sun, read “mi.” In Y+, Y means plant. ______
 
@@ -32,7 +36,7 @@ a Shang royal diviners recorded questions. Zhou schools trained students. Zhou k
 
 b Living teachings • Confucian Academy • parents and children owe each other different kinds of care. Taoist Federation • harmony with nature. Confucian ethics guide rulers and social conduct. Taoism cautions against forcing things. Hindu karma concerns consequences of actions. Buddhist practice includes right speech on the path beyond suffering.
 
-c Qin conquest brought appointed officials, strict laws and common measures. Rulers forced people to build roads and walls. Some died building the wall. Mauryan Ashoka addressed orders to distant officials.
+c Qin conquest united rival states under one emperor with appointed officials, strict laws and common measures. Rulers forced people to build roads and walls. Some died building the wall. Mauryan Ashoka addressed orders to distant officials.
 
 d Chinese characters usually write meaningful syllables. Egyptian signs conveyed sounds and meanings. Indus signs remain unread.
 
@@ -44,4 +48,4 @@ f Han trade • China sought horses. India’s ports served merchants. Relays by
 
 Judgment • two or three sentences. Box your draft.
 
-{work}
+**Reference** • a • Egyptian kingship lasted across dynasties. After the Old Kingdom, rival dynasties ruled north and south. c • Ashoka urged restraint. e • Shang metalworkers cast vessels. Silk from cocoons supplied cloth for trade.
