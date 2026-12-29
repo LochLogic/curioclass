@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 5.2
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: One per student. Use the reverse for writing. Reveal records after retrieval.
+teacher_note: One per student, two sides. The reverse holds the draft. Reveal records after retrieval.
 ---
 # India • practice
 
@@ -33,7 +33,7 @@ b Living Hindu traditions • centuries of Vedic roots, Vedas and Upanishads. BA
 
 c Living Buddhist teaching links suffering to craving and offers the Eightfold Path to end suffering. Egyptian kings were expected to keep peace.
 
-d After Kalinga, Ashoka urged restraint and backed Buddhist teaching. Edict XIII claims moral influence toward Mediterranean Europe and North Africa. The later Sri Lankan Mahavamsa credits Moggaliputta with sending teachers, including to Lanka. Locate those regions, Central Asia and Southeast Asia. Gupta rulers supported literature and art. Sanskrit literature and sculpture flourished under them. Fifth-century Ajanta paintings had Vakataka patrons. Egypt carved royal decrees.
+d After Kalinga, Ashoka urged restraint and backed Buddhist teaching. Edict XIII claims moral influence toward Mediterranean Europe and North Africa. The later Sri Lankan Mahavamsa credits Moggaliputta with sending teachers, including to Lanka. On the map find Mediterranean Europe, North Africa, Central Asia and Southeast Asia. Gupta rulers supported literature and art. Sanskrit literature and sculpture flourished under them. Fifth-century Ajanta paintings had Vakataka patrons. Egypt carved royal decrees.
 
 e Texts rank groups by varna. Changing birth groups (jatis) restricted occupations. India abolished untouchability in 1950. The National Campaign on Dalit Human Rights describes organizing against continuing caste discrimination. Egypt employed scribes and overseers.
 
@@ -41,6 +41,40 @@ f Sanchi mound enlarged before 1 CE • Ajanta paintings, fifth century CE • D
 
 **g** Early CE trade • Seasonal winds, Indian ports, East Africa, Western Asia and onward to Mediterranean Europe. Overland to China via passes and oases. Caravan animals grazed on pasture. Deserts and mountains raised costs. Demand affected profits. Mesopotamian farmers used river water. [[s05-P56-10]]
 
-Judgment • two or three sentences. Box your draft.
-
 **Reference** • Old Kingdom Egypt (b–e) • Egyptians saw the office of king as divine and believed in renewed life after death. Kings sponsored religious monuments and art. Scribes and overseers ranked above farmers. Mesopotamia (g) • Riverboats carried cargo between settlements.
+
+<div style="break-before:page"></div>
+
+Number __________ India • Draft. Each prompt is read aloud in turn.
+
+**a** Water projects
+
+<div style="height:.66in"></div>
+
+**g** Trade losses
+
+<div style="height:.66in"></div>
+
+**e** [[s05-P56-8]]
+
+<div style="height:.66in"></div>
+
+**b** [[s05-P56-5]]
+
+<div style="height:.66in"></div>
+
+**c** [[s05-P56-6]]
+
+<div style="height:.66in"></div>
+
+**d** [[s05-P56-7]]
+
+<div style="height:.66in"></div>
+
+**f** [[s05-P56-9]]
+
+<div style="height:.66in"></div>
+
+**Judgment** [[s05-P56-11]] Write two or three sentences. Box your draft.
+
+<div style="height:.9in"></div>

@@ -10,7 +10,7 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 
 Place 1200 BCE, 600 BCE and 200 CE on one scale. Mark the closer pair.
 
-<style>body.student {font-size:12pt;line-height:1.18} .student p {margin:.3em 0} .student pre.typed:first-of-type {padding-top:.24in}</style>
+<style>body.student {font-size:12pt;line-height:1.18} .student p {margin:.3em 0} .student pre.typed:first-of-type {padding-top:.24in} .student table {width:100%} .student td {height:.23in;padding:0 .06in} .student th:first-child {width:26%}</style>
 
 One century per space. Label three ticks. Write Y or N for each question.
 
@@ -24,11 +24,21 @@ Can a trait list establish superiority?
 
 Made-up settlements • Reed stores extra grain and names judges in oral accounts. Clay has workshops and a monument.
 
-Record evidence or ? for each settlement. Keep separate details within each heading.
+Record evidence or ? for each settlement. Use one row at a time.
 
-Surplus ___ Cities ___ Social classes ___ Specialized work ___
-
-Government / religion / learning ___ Technology / monuments / art ___ Written or oral records ___
+| Trait | Reed | Clay |
+|---|---|---|
+| Surplus |  |  |
+| Cities |  |  |
+| Social classes |  |  |
+| Specialized work |  |  |
+| Government |  |  |
+| Religion |  |  |
+| Learning |  |  |
+| Technology |  |  |
+| Monuments |  |  |
+| Art |  |  |
+| Written or oral records |  |  |
 
 BCE • Each interval is 100 years. Align rows from the left.
 
@@ -50,4 +60,6 @@ India      |.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
 China      |.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
 ```
 
-Overlap ______
+Overlap year and places ______________________________
+
+Ashoka and Qin ______________________________
