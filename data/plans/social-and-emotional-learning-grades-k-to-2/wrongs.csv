@@ -866,7 +866,7 @@ s13-P132-2,Change the puzzle color.,,,G,Open a turn to new players.
 s13-P132-3,The square player.,,,x,Track the waiting player in the second game.
 s13-P132-4,Nobody spilled them.,,,x,Report the spill.
 s13-P132-5,Crayons have colors.,,,x,Give a plausible difficulty for Lee.
-s13-P132-6,Thanks for getting my papers.,,,B,Thank the helper for the act and its benefit.
+s13-P132-6,Thanks for getting my papers.,,,B,Thank the classmate for the act and give any plausible benefit to Pat.
 s13-P133-1,The chosen friends.,,,x,Identify the waiting nonfriend.
 s13-P133-2,So nobody finds out.,,,x,Give a reason connected to a true result.
 s13-P134-1,The full trail to protect the win.,,,H,Show the route actually taken.
@@ -882,3 +882,10 @@ s13-P130-5,Only watch the newcomer.,,,D,"Direct the newcomer to the available pu
 s13-P130-6,Just one class.,,,x,Indicate the school because the rule covers every classroom.
 s13-P131-3,I want that seat.,,,K,The child repeats the choice without explaining why it would help.
 s13-P129-7,Shout a greeting in the library and on the bus.,,,x,Give a fitting greeting in each setting. Accept equivalent gestures or signs.
+s13-P132-7,Only show the broom.,,,B,Link clearing to a benefit for two users.
+s13-P132-8,Only name the boat.,,,F,Show both the unchosen player and the lost kick.
+s13-P133-3,The player with the sun.,,,x,Follow the bag through all four throws.
+s13-P133-4,Let the extra jump stand without telling.,,,H,Choose an action that reveals the extra move. A truthful correction counts.
+s13-X136h,Why fast? I like soup.,,,A,"Ask about the fast beat, hear the reply and link a different proposal and reason to it."
+s13-X136h,Start by proposing a slower steady beat without asking.,,,J,"Ask about the fast beat, hear the reply and link a different proposal and reason to it."
+s13-X136h,Why fast? I prefer slow.,,,K,"Ask about the fast beat, hear the reply and link a different proposal and reason to it."
