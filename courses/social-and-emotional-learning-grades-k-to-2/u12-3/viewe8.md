@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep closed until called. Read aloud. A class puts picture labels on shared coat hooks. Use the circle. Show people in this class and beyond it touched by this choice.
+teacher_note: Keep closed until called. Read aloud. A class puts picture labels on shared coat hooks. On the circle, show who in this class put up labels and who outside this class the choice affects.
 ---
 # View E8
 

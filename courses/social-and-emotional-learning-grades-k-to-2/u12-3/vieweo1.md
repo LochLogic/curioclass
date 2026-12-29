@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep closed until called. Read aloud. A class puts a game basket by the office for rainy recess. Show who this touches in the class and beyond on the circle.
+teacher_note: Keep closed until called. Read aloud. A class puts a game basket by the office for rainy recess. On the circle, show someone in this class who did the work and someone outside the class the choice affects.
 ---
 # View EO1
 
