@@ -851,3 +851,51 @@ s08-A5,The captain speaks for everyone.,,,G,specific detail testing I | trader a
 s08-A6,All gained equally.,,,C,two transfers | named costs and gains on both shores | land to market | map and prose references | dated data | source limit
 s08-A6,A line proves a land change.,,,P,two transfers | named costs and gains on both shores | land to market | map and prose references | dated data | source limit
 s08-X125,The arrow alone proves planting changed.,,,P,Require a reason tied to the selected evidence.
+s08-P110-1,A line tells every island community’s story.,,,G,A missing voice and a plausible commercial link.
+s08-P110-2,Both groups agree by boarding.,,,I,Atlantic location and evidence of choice.
+s08-P110-3,No trade could follow the conquest.,,,A,Negotiations after the change of rule.
+s08-P110-4,The longest line must give its trader control.,,,x,Bar comparison and dependence explained through a trader chain.
+s08-P111-1,They share all political rights.,,,x,A political restriction despite residence.
+s08-P111-2,Replacement of a governor stopped all traffic.,,,A,New control alongside continuing traffic.
+s08-P111-3,The writer personally watched every departure.,,,G,A deadline and uncertainty about witnessing it.
+s08-P111-4,The writer objected to the Valencia expulsion in his memorial.,,,B,Attributed objection and later removal with their different dates.
+s08-P112-1,The line proves everyone could travel freely.,,,x,Two regions and an unknown.
+s08-P112-2,Baptized people could never face the court.,,,Q,Jurisdiction and removal distinguished.
+s08-P112-3,Only the sailors had a stake.,,,S,Royal sponsorship and possible use of power.
+s08-P112-4,The capital shows that faith had no role.,,,T,Rule and conversion from both notes and a limit.
+s08-P113-1,The dots show the volume of trade.,,,P,Western atlantic location and relative spans.
+s08-P113-2,Everyone must have welcomed the mission.,,,J,Royal force and a religious aim without assuming agreement.
+s08-P113-3,Every transfer follows the same arrow.,,,x,Correct directions and a distinct disease symbol.
+s08-P113-4,An ocean line alone shows the number of fields.,,,P,Pasture and planting connected to decisions about land.
+s08-P114-1,The smaller kingdom freely offers a gift.,,,I,Who can impose payment.
+s08-P114-2,The canal benefited every user equally.,,,C,A field decision and unequal effects.
+s08-P114-3,Taking turns made the work voluntary.,,,I,Colonial compulsion in both and rotation in the draft.
+s08-P114-4,The two notes are independent eyewitness reports.,,,G,One reconstruction and distinct actors.
+s08-P115-1,The visitor knew every speaker’s motives.,,,G,An observed event bounded by arrival.
+s08-P115-2,Fever alone matters and everyone chose the lessons.,,,D,Two interacting pressures and a limit on consent.
+s08-P115-3,The museum speaks for all Caribbean peoples.,,,G,A community voice distinguished from museum framing.
+s08-P115-4,Both organizations replaced their languages with Spanish.,,,K,Two attributed choices and the continuity each supports.
+s08-P116-1,Every traveler went the entire distance.,,,x,A genuine gap in route evidence.
+s08-P116-2,It speaks for all councils everywhere.,,,G,A limit by maker and time.
+s08-P116-3,Both places are the same mine in Mexico.,,,E,Andean location and chronological limit.
+s08-P116-4,Every shipment first had to cross Spain.,,,L,Intermediaries and both exchange directions with a cargo limit.
+s08-P117-1,The mine was in Mexico and all trade crossed Spain.,,,E,Distinct locations and a possible field decision with the pacific link.
+s08-P117-2,Both counts end with this unit.,,,F,Extended time span and an exclusion before boarding.
+s08-P117-3,Afonso opposed all enslavement and everyone else freely joined.,,,I,Caribbean branch and organized force tied to demand with distinct kongo roles.
+s08-P118-1,The gate’s presence is the interpretation.,,,x,Purpose distinguished from observation.
+s08-P118-2,Start with the 68 that remained.,,,M,Starting population and a limit on gains.
+s08-P118-3,An order proves what everyone did.,,,G,Writer interests linked to audiences.
+s08-P118-4,Two letters prove independently that the king lost all control.,,,G,Complaint and rule weighed against the claim with a common-author limit.
+s08-P119-1,The committee writes for every town resident equally.,,,G,A persuasive purpose tied to the recipient.
+s08-P119-2,The ruler could copy the order twice.,,,G,A separate observer with relevant access.
+s08-P119-3,Publication belongs inside the unit dates.,,,U,The later century and publication distinguished from the unit.
+s08-P119-4,The history proves exactly what happened on his ship.,,,G,An attributed phrase and condition with a reason for an independent check.
+s08-P120-1,All children automatically inherit it.,,,x,A limit on what the adult rule establishes.
+s08-P120-2,Publication proves everyone shared that memory.,,,G,One writer’s reach and the time between events.
+s08-P120-3,Nature determined the child’s rights.,,,O,Lawmaking linked to enforcement and status.
+s08-P120-4,Dividing the tasks means people chose them.,,,I,A specific imposed task in each region linked to expansion.
+s08-P121-1,The line reveals every traveler’s identity.,,,x,A gap about people behind a route.
+s08-P121-2,Household service means freedom and safety.,,,H,Coercive authority and need for evidence about children.
+s08-P121-3,The mountains alone organized the settlements.,,,x,A human choice and its possible effect.
+s08-P121-4,Every signal described today was used exactly that way in 1650.,,,U,A historical link and a present account with a limit on dating.
+s08-P121-5,Remaining aboard proves that everyone agreed to sail.,,,I,Collective opposition aboard under confinement.
