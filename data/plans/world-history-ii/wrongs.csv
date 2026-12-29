@@ -520,3 +520,5 @@ s04-P44p,Alliances rank first because they automatically force everyone to fight
 s04-P43t,The German fleet forced Britain to launch the ship. There was no other choice.,,,A,Only for this misconception. Record a carried error once.
 s04-P44f,The pledge automatically sends supplies.,,,A,Only for this misconception. Record a carried error once.
 s04-P44s,Alliances would still automatically send every country to war.,,,A,Only for this misconception. Record a carried error once.
+s04-P43h,The first outbreak still explains every case.,,,x,Trace the missing route.
+s04-P43m,I marked Britain because it was a country.,,,x,Connect an action to a possible rival response.

@@ -7,6 +7,8 @@ credit: Curio Class with sources identified in the course source list
 ---
 # Timing and reach
 
+<style>body.student, body.student .foot { font-size: 12pt; } .student td { height: 4em; } .student td:nth-child(2) { width: 41%; }</style>
+
 Name _____________________ • Write longer answers in your notebook.
 
 **Invented pledge.** Two towns have promised mutual aid since 2010. On May 6, 2015, one requests help after a fire. [[s04-P44f]]
@@ -21,7 +23,7 @@ Name _____________________ • Write longer answers in your notebook.
 
 **Routes**
 
-Starting point | Decision | Possible effect
+Starting point | Government decision | Possible effect
 ---|---|---
 Military planning | ________ | ________
 National claims | ________ | ________

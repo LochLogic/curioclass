@@ -19,8 +19,8 @@ Keep off student desks. Accept other supported answers. Give the cue before revi
 
 **s04-P44r** The council can send one truck or the whole fleet. The promise sets no quantity. Accept any two feasible council responses with a reason.
 
-**s04-P44s** Look for reciprocal assurances and arms cuts, each linked to a strip, plus a reason one pressure might remain. For example, mutual assurances could ease rivals’ fears of secret fleet growth. Arms cuts could slow the fleet race. National claims could persist because neither action settles who governs a territory.
+**s04-P44s** Connect reciprocal assurances and arms cuts to the strips. Assurances could ease fears about rivals’ intentions. Arms cuts could slow the fleet race. In the new case, fleet competition could remain strongest because both rivals keep adding ships despite their promises. Accept other supported judgments that explain what the assurances alone left unchanged in this case.
 
-**s04-P44c** Look for an actor, action and consequence on one arrow. Ministers could press a claim and provoke resistance.
+**s04-P44c** Look for an official or governing body, an action and a consequence on one arrow. Ministers could press a claim and provoke resistance.
 
-**s04-P44b** Accept any plausible decision and consequence on each route, then removal of any one link with a reasoned effect on risk. Deployment could hurry a rival. Delay could lower risk by allowing talks. Enforcing national claims could provoke resistance. Alternatively, dropping enforcement could reduce resistance and the risk of fighting.
+**s04-P44b** Require an official or governing body, a plausible action and a possible effect on each route. Accept removal of any one link with a reasoned effect on risk. A cabinet deploying troops could hurry a rival. Delay could lower risk by allowing talks. Ministers enforcing a national claim could provoke resistance. Alternatively, dropping enforcement could reduce resistance and the risk of fighting.
