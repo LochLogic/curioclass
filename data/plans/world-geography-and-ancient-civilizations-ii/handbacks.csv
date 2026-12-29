@@ -114,3 +114,8 @@ from_day,to_day,what,where,minutes,error,note
 54,55,Sale and seizure retry,own,5,,"Full day 55 only, if needed. One targeted retry in the first five minutes using the fort scene while peers align the two longer bands. On the short day finish in Warm-up."
 56,57,Date separation or purpose retry,own,5,F,First five minutes. Separate periods on the first dated band or use this single slot for purpose if still the priority. Peers annotate their own dated evidence.
 57,58,Contrast retry,own,5,E,Full day only. One contrast retry in the first five minutes while peers mark possible passages and documented contacts. Finish in Warm-up on short days.
+63,65,sc1-E1a sc1-E1b sc1-E1c sc1-E2a sc1-E2b sc1-E2c sc1-E2d,Warm-up,3,,Open first sheet and locate one private cue. Use in the two repair rounds.
+64,65,sc1-E3a sc1-E3b sc1-E3c sc1-E4a sc1-E4b sc1-E4c,Warm-up,2,,Return the second sheet and mark the priority to revisit on day 66. Keep in folder.
+65,66,sc1-X65,Warm-up,5,,Ramp order with a written cue. Persistent need gets one two-minute ford retry at the start of On your own.
+66,66,sc1-X66,Exit ticket,7,,After four minutes alone return each slip at desks. Revise with a cue and try the evening notices.
+65,66,sc1-X65 retry,On your own,2,,One conditional retry on the ford order. Use the first two minutes of revision.
