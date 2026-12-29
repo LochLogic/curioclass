@@ -22,14 +22,22 @@ Sixth century • Baekje’s mission reached Japan’s court. By the eighth cent
 
 **Soto Zen history** • Dogen studied in China and returned to Japan in 1227 to teach.
 
-Mark speaker, period and scope. After the class check, reread both histories and the shrine account in pairs. ______
+Which account follows one teacher? Mark its title, period, people and scope.
 
 **Jinja Honcho** • People honor kami at Shinto shrines. Kami can include ancestors and spirits of nature.
+
+In pairs • After the class check, reread the Soto Zen and shrine accounts. What does each leave unknown about other people?
+
+______________________________________________________________________________
 
 **Heian court** • Kyoto guide and Princeton chronology, with the museum guides *Brush Writing* and *The Tale of Genji*. Court poets used kana, signs for Japanese syllables. In Murasaki Shikibu’s early eleventh-century tale, Genji is an emperor’s son who loses his royal rank.
 
 Museum label • Name the patron and author. Date their works. Explain temple growth, kana’s use in poetry and Genji’s clues to court life. What does the Amida record establish?
 
-{work}
+{tall}
 
-Partners • Which claim goes beyond the Amida record? ______
+Continue on the back.
+
+Partners • Which claim goes beyond the Amida record?
+
+______________________________________________________________________________
