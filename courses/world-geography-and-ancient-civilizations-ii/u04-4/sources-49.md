@@ -13,4 +13,6 @@ Consider rulers, traders and people forced to work. Weigh gains and costs in two
 
 **Sources** • Orders and reach | Who controls the decision? | Port account | Route map
 
-Partner’s question ______ Evidence checked ______
+Partner’s question ______________________________
+
+Evidence checked ______________________________

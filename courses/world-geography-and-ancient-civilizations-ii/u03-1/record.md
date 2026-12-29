@@ -12,7 +12,7 @@ rows: 30
 
 Keep one line per student. For each slip record a repair letter and return date. Leave owed work blank. Use one scale for day 36 only. Mark each component 0 for absent or contradicted, 1 for partial or 2 for accurate and supported. Follow through from the student’s own reading and count an error once. Accept equivalent evidence.
 
-1. World position ___ / Six labels ___ / Scaled comparison ___ / Climate contrast ___
+1. World position ___ / Six labels ___ / Scaled comparison ___ / Thematic pattern ___
 
 2. Categories ___ / Coordinates ___ / Direction ___ / Additional detail ___
 

@@ -15,7 +15,7 @@ body.student {font-size:12pt; line-height:1.22}
 
 <div class="panel">
 <p><b>R21  Name __________________</b></p>
-<p>Invented case. Two states settle a river line by agreement. Elsewhere one pays a neighbor for a strip. After war a third yields a plateau by treaty. Caption. Money secured all three claims. Replace the caption with one sentence explaining your correction.</p>
+<p>Invented case. Two states settle a river line by agreement. Elsewhere one pays a neighbor for a strip. After war a third yields a plateau by treaty. Caption. Money secured all three claims. Replace the caption with one sentence explaining how each claim was settled and where the record shows payment.</p>
 <p>Mark the unsupported words. Underline the contrary detail. Draft below. Test your draft against each fact. Explain the flaw in your notes. Check that your final sentence gives a reason. If early, try a different wording and defend the stronger one.</p>
 <p>Notes and draft ____________________________________________<br>__________________________________________________________<br>__________________________________________________________<br>Final _____________________________________________________<br>__________________________________________________________<br>__________________________________________________________</p>
 </div>
