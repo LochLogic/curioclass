@@ -7,7 +7,7 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Dated strips
 
-<style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot { font-size: 12pt; line-height: 1.25; } body.student p { margin: .22em 0; } body.student h2 { margin: .4em 0 .2em; } body.student .foot { margin-top: .25em; padding-top: .15em; } body.student svg { display: block; margin: 0 auto; }</style>
+<style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot { font-size: 12pt; line-height: 1.25; } body.student p { margin: .22em 0; } body.student h2 { margin: 2.7in 0 .2em; } body.student .foot { margin-top: .25em; padding-top: .15em; } body.student svg { display: block; margin: 0 auto; }</style>
 
 Ottoman expansion, about 1299 to 1453. North up. Shading marks water. White marks land. Natural Earth.
 
@@ -18,14 +18,16 @@ Ortelius, 1570, Ottoman map. A cartographer in Europe presents lands under Ottom
 
 Attributed to Basawan, Mughal manuscript. Alexander visits Plato in a mountain cave in an illustrated story. [[s07-P94-7]]
 
+World History, volume 2, chapter 4. Alliance and crossing from Dimitri Kastritsis, p. 151. Assault from Mark Cartwright, The Fall of Constantinople.
+
+Place ________________________________________________________
+
+Change of control ______________________________________________
+
 ## Cut on the spaces
 
 About 1299, traditional starting date. Osman’s forces took neighboring Byzantine territory in Anatolia.
 
-1354. Allied with one side in a Byzantine civil war, Ottoman forces crossed into the Balkans and took Gallipoli by that year.
+By 1354, allied with one side in a Byzantine civil war, Ottoman forces had crossed into the Balkans and taken Gallipoli.
 
-1453. Mehmed II surrounded Constantinople. His army broke through the city’s defenses.
-
-World History, volume 2, chapter 4. Alliance and crossing from Dimitri Kastritsis, p. 151. Assault from Mark Cartwright, The Fall of Constantinople.
-
-Place __________  Change of control __________________________
+In 1453, Mehmed II surrounded Constantinople. His army broke through the city’s defenses.
