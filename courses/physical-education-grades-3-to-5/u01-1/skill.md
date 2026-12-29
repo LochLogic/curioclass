@@ -5,11 +5,11 @@ unit: 1.1
 version: draft, not yet taught
 credit: ours
 ---
-# My private skill sheet
+# My skill sheet
 
 My number ______
 
-My marks are met, partly or not yet.
+My marks are met, partly or not yet. I keep my marks private.
 
 | My turns | Space | Control | Turn |
 | --- | --- | --- | --- |
