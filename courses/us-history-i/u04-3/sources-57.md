@@ -17,9 +17,9 @@ Grade 5 reminder. Abolition ends legal enslavement. Equal rights concern what fr
 
 Access check. Free Black communities built schools and convened to defend rights. In parts of the South laws restricted where free Black people could seek employment. Some Black property owners voted in particular times and places. Library of Congress and US History 12.2, summarized. Which statement bears on choosing a job? Would freedom alone establish a vote elsewhere? Why?
 
-Solomon Northup, Twelve Years a Slave, 1853, chapter XII, public domain. On enforced picking quotas, the amounts demanded.
+Solomon Northup, Twelve Years a Slave, 1853, chapter XII, p. 165, public domain. Enslavers forced people to pick cotton. “Capability” means how much a person could pick.
 
-“At night it is weighed, so that his capability in cotton picking is known. He must bring in the same weight each night following.”
+“In the latter part of August begins the cotton picking season. At this time each slave is presented with a sack. A strap is fastened to it, which goes over the neck, holding the mouth of the sack breast high, while the bottom reaches nearly to the ground. Each one is also presented with a large basket that will hold about two barrels. This is to put the cotton in when the sack is filled. The baskets are carried to the field and placed at the beginning of the rows. […] At night it is weighed, so that his capability in cotton picking is known. He must bring in the same weight each night following.”
 
 Cultivation schematic, around 1850. National Archives, US History 12.1 and National Park Service, summarized.
 

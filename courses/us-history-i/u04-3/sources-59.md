@@ -9,7 +9,9 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 Renewal papers invented for practice, based on the Stafford case, 53 U.S. 327. “Please allow another month.” Signed by the planter. Bank rule. Any new due date requires the directors’ approval.
 
-Solomon Northup, Twelve Years a Slave, chapter XII, 1853, public domain. “An ordinary day's work is two hundred pounds.” Northup describes a demand enforced through punishment on the plantation where he was enslaved.
+Solomon Northup, Twelve Years a Slave, 1853, chapter XII, p. 166, public domain. Enslavers enforced picking quotas through punishment. “Celerity” means speed. “Such hands” means those enslaved workers. “Tasked” means assigned a quota.
+
+“An ordinary day's work is two hundred pounds. […] There is a great difference among them as regards this kind of labor. Some of them seem to have a natural knack, or quickness, which enables them to pick with great celerity, and with both hands, while others, with whatever practice or industry, are utterly unable to come up to the ordinary standard. Such hands are taken from the cotton field and employed in other business. Patsey, of whom I shall have more to say, was known as the most remarkable cotton picker on Bayou Bœuf. She picked with both hands and with such surprising rapidity, that five hundred pounds a day was not unusual for her. Each one is tasked, therefore, according to his picking abilities, none, however, to come short of two hundred weight.”
 
 Mill figures. Michel Chevalier, 1833 Lowell schedule reproduced in US History 9.1. Weekly spinning pay was $3.00. Weaving pay was $3.10 to $3.12. Cotton grown under force entered Northern production. National Park Service, Southern Ties, summarized.
 
