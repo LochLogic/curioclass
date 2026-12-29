@@ -964,3 +964,85 @@ s05-P95-8,Hundredths,F(1;100),0.01,C,Keeps the smaller factor unit instead of mu
 s05-P95-9,0.4 meter,F(4;10),0.4,F,Appends the remainder as tenths instead of sharing it among nine teams.
 s05-P95-10,33,33,33,H,Treats hundredths as ones.
 s05-P95-11,30,30,30,I,Subtracts the group count instead of the amount removed.
+s06-X96,9.75 liters,,,U,Uses the whole tape length as the unknown part.
+s06-X97,All three solve the equation.,,,A,Treats an equation as true for every candidate.
+s06-X97,3 also satisfies the inequality.,,,B,Includes the boundary value in a strict inequality.
+s06-X97,Only 3 is allowed in the expression.,,,C,Treats a variable in a general expression as one fixed unknown.
+s06-X98,x = 11,,,D,Changes only one side while solving an equation.
+s06-X99,x = 6/7,,,D,Changes only one side while solving an equation.
+s06-X99,y + 0.6 = 5.1 gives 4.5,F(51-6;10),4.5,E,Represents a multiplicative relationship with addition.
+s06-X100,1.4 ÷ 3.5 = 0.4,F(14;35),0.4,S,Reverses dividend and divisor in a fraction-bar expression.
+s06-X101,"Outer terms 4, n, 2, q, 5.",,,G,"Treats every number or letter as a separate outer term, regardless of operation or grouping."
+s06-X102,35x = 7.7 gives 0.22 meter,F(77;350),0.22,T,Uses a whole-number percent as the multiplier.
+s06-X104,Equivalent because both give 11 at 1.,,,L,Uses one agreeing value as proof of equivalence.
+s06-X105,3r + 11,,,I,Distributes the outside factor to only the first term.
+s06-X106,11x + 9,,,I,Distributes the outside factor to only the first term.
+s06-X106,29x,,,K,Combines unlike terms as though they share a variable.
+s06-X107,7(3r + 28),,,J,Leaves a term undivided when taking out a common factor.
+s06-X108,28,7*4,28,M,Multiplies the base by its exponent.
+s06-X109,Both give 0.36,F(6*6;100),0.36,N,Applies an exponent to a preceding coefficient outside its base.
+s06-X109,0.4 for 0.2^2,F(2*2;10),0.4,M,Multiplies the base by its exponent.
+s06-X110,12.96,F(36*36;100),12.96,N,Applies an exponent to a preceding coefficient outside its base.
+s06-X110,98/3,F((25+24)*2;3),98/3,O,"After powers, calculates remaining operations left to right without respecting multiplication and division precedence."
+s06-X111,625 on both sides,5*5*5*5,625,V,Adds exponents when adding equal powers.
+s06-X112,Pages are independent when time is the input.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-X113,"(4.8,2) on time-then-distance axes.",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-X114,"Second starts at (0,0).",,,R,Forces an additive relationship through the origin.
+s06-M1,All three solve the equation.,,,A,Treats an equation as true for every candidate.
+s06-S1,All solve the equation.,,,A,Treats an equation as true for every candidate.
+s06-S1,1 satisfies the inequality.,,,B,Includes the boundary value in a strict inequality.
+s06-M2a,Only 3 is allowed.,,,C,Treats a variable in a general expression as one fixed unknown.
+s06-M2b,All three work.,,,A,Treats an equation as true for every candidate.
+s06-M3a,x = 8.9,,,D,Changes only one side while solving an equation.
+s06-M3b,x + 3/4 = 4.5 gives 3.75,F(450-75;100),3.75,E,Represents a multiplicative relationship with addition.
+s06-M4a,z − 19,,,F,"Reverses the order named by ""subtract from""."
+s06-M4b,6v + 11,,,I,Distributes the outside factor to only the first term.
+s06-S2a,Only 4 is allowed.,,,C,Treats a variable in a general expression as one fixed unknown.
+s06-S2b,All three work.,,,A,Treats an equation as true for every candidate.
+s06-S3a,x = 6.125,,,D,Changes only one side while solving an equation.
+s06-S3b,x + 2/5 = 3.6 gives 3.2,F(36-4;10),3.2,E,Represents a multiplicative relationship with addition.
+s06-S4a,b − 23,,,F,"Reverses the order named by ""subtract from""."
+s06-S4b,3a + 17,,,I,Distributes the outside factor to only the first term.
+s06-M5,"Terms 4, r, 9, 3, w, s, 7.",,,G,"Treats every number or letter as a separate outer term, regardless of operation or grouping."
+s06-S5,"Terms 5, t, 13, u, 9.",,,G,"Treats every number or letter as a separate outer term, regardless of operation or grouping."
+s06-S6a,A = 81 square centimeters,9*9,81,N,Applies an exponent to a preceding coefficient outside its base.
+s06-S6b,14,(18-8)//2+9,14,O,"After powers, calculates remaining operations left to right without respecting multiplication and division precedence."
+s06-S7a,14 + a,,,I,Distributes the outside factor to only the first term.
+s06-S7b,6(3x + 24),,,J,Leaves a term undivided when taking out a common factor.
+s06-S7c,12v,,,K,Combines unlike terms as though they share a variable.
+s06-S8a,Yes because both give 36 at zero.,,,L,Uses one agreeing value as proof of equivalence.
+s06-S8b,Yes because both give 12 at one.,,,L,Uses one agreeing value as proof of equivalence.
+s06-S9a,0,7*0,0,M,Multiplies the base by its exponent.
+s06-S9b,4/5,F(2*2;5),4/5,M,Multiplies the base by its exponent.
+s06-S9c,0.9,F(3*3;10),0.9,M,Multiplies the base by its exponent.
+s06-P1a,Pay is independent with hours chosen as input.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-P1b,p = h + 13.50,,,E,Represents a multiplicative relationship with addition.
+s06-P1d,Uses 2 dollars as input instead of 2 hours.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-P1c,q = h + 12,,,E,Represents a multiplicative relationship with addition.
+s06-P1e,Uses 2 dollars as input instead of 2 hours.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-P1f,"(27,2) for two hours.",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-P1g,"(24,2) for two hours.",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-P1h,"(27,2) means two hours and $27 on these axes.",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-P1i,Adds 3 to each hourly rate.,,,E,Represents a multiplicative relationship with addition.
+s06-X117a,Both,,,A,Treats an equation as true for every candidate.
+s06-X117b,Yes,,,B,Includes the boundary value in a strict inequality.
+s06-X117c,Only 2 is allowed.,,,C,Treats a variable in a general expression as one fixed unknown.
+s06-X117d,9.6,,,D,Changes only one side while solving an equation.
+s06-X117e,x + 1/4 = 2.75,,,E,Represents a multiplicative relationship with addition.
+s06-X117f,g − 31,,,F,"Reverses the order named by ""subtract from""."
+s06-X117g,"6, z, 4, 2",,,G,"Treats every number or letter as a separate outer term, regardless of operation or grouping."
+s06-X117h,83,,,H,Reads a coefficient beside a variable as concatenated digits.
+s06-X117i,9t + 2,,,I,Distributes the outside factor to only the first term.
+s06-X117j,14(2z + 42),,,J,Leaves a term undivided when taking out a common factor.
+s06-X117k,9v,,,K,Combines unlike terms as though they share a variable.
+s06-X117l,Yes because 1 works.,,,L,Uses one agreeing value as proof of equivalence.
+s06-X117m,1.2,F(4*3;10),1.2,M,Multiplies the base by its exponent.
+s06-X117n,400,20*20,400,N,Applies an exponent to a preceding coefficient outside its base.
+s06-X117o,216,(30-3)*8,216,O,"After powers, calculates remaining operations left to right without respecting multiplication and division precedence."
+s06-X117p,Time depends on distance.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-X117q,"(26,4)",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-X117r,"(0,0)",,,R,Forces an additive relationship through the origin.
+s06-X117s,1/3,F(9;27),1/3,S,Reverses dividend and divisor in a fraction-bar expression.
+s06-X117t,15x = 6,,,T,Uses a whole-number percent as the multiplier.
+s06-X117u,25 centimeters,,,U,Uses the whole tape length as the unknown part.
+s06-X117v,Both are 81,3*3*3*3,81,V,Adds exponents when adding equal powers.
