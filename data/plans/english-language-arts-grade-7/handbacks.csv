@@ -96,7 +96,7 @@ from_day,to_day,what,where,minutes,error,note
 49,50,Small group from day 49,own,5,M,Second try for either need while everyone writes a new ending. L M
 50,51,s02-X50,own,5,H,"Return at opening. One five-minute slot at the start of editing serves both needs, half for each. If more than a third miss the same move, two of those minutes join the opening for that repair. H S"
 50,51,Small group from day 50,own,5,S,Only after a longer opening. The smaller group meets in the next five editing minutes. Others work independently. H S
-51,52,s02-X51,Partners,5,D,One priority with the private cue. D E F G
+51,52,s02-X51,Warm-up,5,D,One private priority (D E F G) in partner practice with drought evidence. Model for all if more than a third miss. Otherwise coach the group while others prepare evidence.
 45,47,Scene draft,own,0,,"Write one cue on each map, 15 scenes after day 45 and 15 after day 46. Return all of them for the five-minute revision on day 47."
 49,50,Draft and guide,warm-up,0,,All six rows now hold comments. Read them with the slip.
 50,51,Flagged passages,warm-up,0,,Two passages with written cues and three with a tick or short cue. Return with the slip before editing.
