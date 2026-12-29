@@ -34,11 +34,7 @@ All four address the public to promote goals. Original Curio Class summaries, re
 
 52C • US Constitution, Article I (1787), public lawmaking rule. Both chambers pass a bill before presenting it to the President. Public domain, summarized.
 
-Mark each voice. Compare both proposals per pair.
-
-Education ______ / ______
-
-Election rules ______ / ______
+In your notebook, compare both proposals in each pair. Education, 55D and 55R. Election rules, 55G and 55L.
 
 Invented for practice. Staff logs for organizers, May of year J, tracking events.
 

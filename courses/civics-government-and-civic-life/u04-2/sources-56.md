@@ -24,14 +24,14 @@ Local editor, June 8, informing readers. First report covers repair costs. Secon
 
 56V • American Association of People with Disabilities, About REV UP, undated. Public invitation to advocacy. Local coalitions work toward accessible elections and greater participation by people with disabilities. Curio Class summary, reference only.
 
-[[s04-P56-4]] __________________________
+[[s04-P56-4]]
 
-Trace the vote and the calls separately to the resurfacing decision. ______
+____________________________________________________
 
-Association aim ______   Story audience ______
+Draw your map in your notebook. Trace the vote and the calls separately to the resurfacing decision. Note the association’s aim and a story audience.
 
-Explain how a young observer could help and why adoption remains uncertain. ______
+Explain how a young observer could help and why adoption remains uncertain.
 
-Test the travel assumption against the access account. ______
+Test the travel assumption against the access account.
 
 Partners • [[s04-P56-6]] Use your notebook.
