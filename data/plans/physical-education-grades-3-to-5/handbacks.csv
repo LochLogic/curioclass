@@ -9,4 +9,4 @@ from_day,to_day,what,where,minutes,error,note
 8,9,s01-X8-1,Instant,1,,Read folded cue and walk round a spot. Revisit remaining misses at Map on day 11.
 9,11,s01-E9-1 s01-E9-2 s01-E9-3 s01-E9-4 s01-E9-5,Return,2,,"All checks together. Route privately to Map, Entry or Routine for six minutes in Groups."
 10,11,s01-E10-1 s01-E10-2 s01-E10-3 s01-E10-4 s01-E10-5 s01-E10-6,Return,0,,Same two minutes as day 9 returns. Hand back picture work and retry one priority cue.
-11,22,s01-X11-1,Return and sort,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+11,11,s01-X11-1,Exit ticket,1,,Return the existing cue slip with immediate private feedback during the final pointing round.
