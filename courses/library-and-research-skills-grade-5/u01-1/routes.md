@@ -7,6 +7,15 @@ credit: Curio Class
 ---
 # Trace each route
 
+<style>
+body.student { line-height: 1.19; }
+.student h2 { font-size: 1.03em; margin: .26em 0 .08em; }
+.student p, .student table, .student ol { margin-top: .13em; margin-bottom: .13em; }
+.student td, .student th { height: auto; padding: .1em .24em; }
+.student td:empty { height: 2.1em; }
+.student .foot { margin-top: .25em; }
+</style>
+
 Folder number ______
 
 Curio Class invented these pages.
