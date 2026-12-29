@@ -29,4 +29,5 @@ Florentine patronage study. The Medici made money in banking and supported art a
 
 Draw trade connections east from Venice and Genoa toward the map edge. Show possible financing from inland Florence differently. Mark money and spending in the accounts. Use ? for unknowns.
 
-Invented voyage record. A bank advances funds. At 2 coins per roll, a merchant orders 4 rolls of cloth, then 7.
+Invented voyage. A bank finances orders for 4 rolls of cloth, then 7, at 2 coins each.<br>
+Invented sales record. Another merchant received 24 coins for cloth.
