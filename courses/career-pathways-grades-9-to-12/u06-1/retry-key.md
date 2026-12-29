@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 6.1
 stretch: 6
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -19,7 +19,7 @@ Open only the matching check after trying.
 
 **86** A matching south count.
 
-**87** The route adds 7 km near school.
+**87** Travel near school increases by 7 km, from 11 to 18 km.
 
 **88** Start painting after noon once dry.
 

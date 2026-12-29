@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 6.1
 stretch: 6
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -31,7 +31,7 @@ Release only the matching check after the response closes.
 
 **J** County records for that service and period.
 
-**K** Saturday fits both timing needs despite lower pay.
+**K** The lower-paid route starts in May and meets only on weekends. Accept equivalent reasoning.
 
 **L** Assistant accepts that certificate. Lead requires a degree.
 
