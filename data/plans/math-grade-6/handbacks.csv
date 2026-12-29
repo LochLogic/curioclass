@@ -115,10 +115,10 @@ from_day,to_day,what,where,minutes,error,note
 102,104,s06-X102,On your own,5,,Return face down at opening. First five minutes repair the largest group. Every other missed slip carries a one-line correction. At most one retry per student.
 103,104,s06-M1 s06-M2a s06-M2b s06-M3a s06-M3b,Warm-up,5,,Return full diagnostic. Correct one marked equation step and retry.
 103,105,s06-M4a s06-M4b s06-M5,Warm-up,5,,Reopen expression comments for one changed trial. Flag 6v + 11 on M4b as error I for the grouped product retry.
-104,105,s06-X104,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently.
-105,106,s06-X105,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
-106,107,s06-X106,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
-107,108,s06-X107,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
+104,105,s06-X104,On your own,5,,Return face down at opening. First five minutes repair the largest group. Every other missed slip carries a one-line correction. At most one retry per student.
+105,106,s06-X105,On your own,5,,Return face down at opening. First five minutes repair the largest group. Every other missed slip carries a one-line correction. At most one retry per student. Move a widespread repair to Warm-up instead.
+106,107,s06-X106,On your own,5,,Return face down at opening. First five minutes repair the largest group. Every other missed slip carries a one-line correction. At most one retry per student. Move a widespread repair to Warm-up instead.
+107,108,s06-X107,On your own,5,,Return face down at opening. First five minutes repair the largest group. Every other missed slip carries a one-line correction. At most one retry per student. Move a widespread repair to Warm-up instead.
 108,109,s06-X108,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
 109,110,s06-X109,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.
 110,111,s06-X110,On your own,5,,Return face down at opening. First five minutes for one priority repair per student. Other routes run independently. Move a widespread repair to Warm-up instead.

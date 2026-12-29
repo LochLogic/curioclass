@@ -1128,7 +1128,7 @@ s06-P105-2,"8, p and 180.",,,G,Splits the first term.
 s06-P105-3,1820,,,H,Joins symbols.
 s06-P105-4,102,8*12+6,102,I,Uses a width for the second area.
 s06-P105-5,14,,,K,Drops the variable unit.
-s06-P105-6,18p + 8,,,I,Leaves the second width unchanged.
+s06-P105-6,18p + 7,,,I,Leaves the second width unchanged.
 s06-P105-7,25b,,,K,Combines unlike terms.
 s06-P105-8,Every area counts copies of t.,,,K,Treats a fixed area as a variable one.
 s06-P105-9,They agree everywhere.,,,L,Uses just the match.
@@ -1137,10 +1137,10 @@ s06-P106-2,53.17,F(409*13;100),5317/100,x,Keeps only two decimal places.
 s06-P106-3,174,17*10+4,174,I,Omits the second product.
 s06-P106-4,12h + 13,,,I,Multiplies just the first width.
 s06-P106-5,22s,,,K,Counts the constant as copies of s.
-s06-P106-6,6,,,I,Keeps the width.
+s06-P106-6,7,,,I,Keeps the width.
 s06-P106-7,31b,,,K,Combines unlike terms.
-s06-P106-8,26c + 16,,,I,Leaves the second term alone.
-s06-P106-9,28c + 3,,,I,Drops the second multiplication.
+s06-P106-8,39c + 5,,,I,Leaves the second term alone.
+s06-P106-9,85c + 8,,,I,Drops the second multiplication.
 s06-P106-10,"They agree at one, so they always agree.",,,L,Uses one matching input as proof.
 s06-P107-1,7.75,31/4,31/4,x,Finds a quarter of the part.
 s06-P107-2,0.66,F(3168;4800),33/50,x,Scales only the divisor.
@@ -1165,3 +1165,79 @@ s06-P101-15,"Seven copies of b, then add twelve.",,,G,Counts only b seven times.
 s06-P100-8,"0.8 ÷ 5.6, because 5.6 is larger.",,,S,Reads the larger denominator as the total.
 s06-P102-8,15x = 27 gives 1.8 menus,F(27;15),1.8,T,Uses 15 as the multiplier.
 s06-P103-3,7.6 × 4.1 = 31.16,F(76*41;100),31.16,x,Puts both large digits in one number.
+s06-P105-10,4j + 180,,,I,Multiplies only the first term.
+s06-P107-9,17n,,,K,Counts seven fixed units as copies of n.
+s06-P104-13,31 + t,,,K,Drops the common height from each area.
+s06-P104-14,A match elsewhere would prove equivalence.,,,L,Treats one match as proof.
+s06-P105-11,50 + 9,,,I,Uses the second width as an area.
+s06-P105-12,28d,,,K,Adds fixed units to the coefficient.
+s06-P108-1,35,13+22,35,x,Adds 22 to both entries.
+s06-P108-2,60,24*60/24,60,x,Omits the last partial quotient.
+s06-P108-3,40 and 53,10*4,40,M,Multiplies ten by the exponent.
+s06-P108-4,12 and 18,6*2|6*3,12|18,M,Multiplies six by the exponent.
+s06-P108-5,6 dots,4+2,6,x,Adds another pair to four.
+s06-P108-6,10 for the last picture,2*5,10,M,Multiplies two by five.
+s06-P108-7,3^4,,,x,Leaves the missing factor out of the count.
+s06-P108-8,1,,,x,Reads the count as the value.
+s06-P108-9,Two new dots,,,x,Adds two instead of doubling.
+s06-P109-1,75/10,F(75;10),15/2,x,Uses tenths instead of hundredths.
+s06-P109-2,3.742,(837+2905)/1000,3.742,x,Aligns final figures instead of decimal points.
+s06-P109-3,2,F(2;3)*3,2,M,Multiplies the fraction by three.
+s06-P109-4,8/11 for the first,96/(12*11),8/11,x,Multiplies the divisor by eleven before dividing.
+s06-P109-5,324 square centimeters,18*18,324,N,Squares the face count too.
+s06-P109-6,31.36 for the power,F(56;10)**2,784/25,N,Includes eight in the base.
+s06-P109-7,242,2*11*11,242,x,Repeats only the last factor.
+s06-P109-8,9/5,F(3;5)*3,9/5,M,Multiplies the base by three.
+s06-P109-9,1 as the exponent,,,x,Copies the target as the exponent.
+s06-P109-10,3/2,F(3;4)*2,3/2,M,Doubles the base.
+s06-P109-11,8,19-(7+4),8,x,Groups the addition first.
+s06-P109-12,Six centimeters per edge,,,x,Treats the count as a measurement.
+s06-P110-1,27/100,F(9;10)*F(3;10),27/100,x,Multiplies by the divisor.
+s06-P110-2,9.816,,,x,"Subtracts 3 from 12, then takes the larger digit minus the smaller in each decimal place without regrouping."
+s06-P110-3,2.4 cubic centimeters,3*F(8;10),12/5,M,Multiplies by the exponent.
+s06-P110-4,9/4 square centimeters,F(6;4)**2,9/4,N,Squares the product with six.
+s06-P110-5,9/4 cubic centimeters,3*F(3;4),9/4,M,Multiplies the edge by three.
+s06-P110-6,9 square centimeters,(6*F(5;10))**2,9,N,Squares the whole product.
+s06-P110-7,9.5,(6+32)/4,19/2,O,Adds before dividing.
+s06-P110-8,3 square centimeters,6/2,3,x,Uses half for the face area.
+s06-P111-1,1/7,13/91,1/7,x,Reverses the division.
+s06-P111-2,42.3,235*18/100,42.3,x,Places the decimal one place too far right.
+s06-P111-3,144 on both sides,(3*4)**2,144,N,Includes three in the first base.
+s06-P111-4,One six on the right,,,x,Matches one occurrence twice.
+s06-P111-5,324 both times,18*18,324,N,Repeats the six even outside the base.
+s06-P111-6,16,2*8,16,x,Leaves out one eight.
+s06-P111-7,One matching input proves the rule.,,,L,Generalizes from one agreement.
+s06-P112-1,43,17+26,43,x,Adds the increase of 26 instead of scaling.
+s06-P112-2,0.39,1404/3600,39/100,x,Scales only the divisor.
+s06-P112-3,"(12,4) for the second pair",,,Q,Reads the second column horizontally.
+s06-P112-4,The time itself,,,P,Reports the input as the result.
+s06-P112-5,h = 8p,,,P,Reverses the direction and keeps the multiplier.
+s06-P112-6,The covered letter is always the output.,,,P,Lets the blank determine dependence.
+s06-P112-7,a = 3b,,,P,Swaps the input and output.
+s06-P112-8,"7, 14, 21",,,x,Uses the first output as a multiplier.
+s06-P112-9,Dollars become independent.,,,P,Changes the input based on what is visible.
+s06-P113-1,110 meters,10*11,110,x,Uses the two-second distance as the unit rate.
+s06-P113-2,60,,,x,Stops after the tens.
+s06-P113-3,"(10,2)",,,Q,Places meters on the horizontal time axis.
+s06-P113-4,"(0,0)",,,R,Drops the fixed addition at zero.
+s06-P113-5,4 meters,,,x,Counts intervals without their scale.
+s06-P113-6,Both rows with input six go together.,,,x,Sorts by time instead of rate.
+s06-P113-7,"(40,8)",,,Q,Reverses the coordinates of the first point.
+s06-P113-8,Eight spaces means eight meters.,,,x,Does not apply the vertical scale.
+s06-P114-1,"2,300",25*92,2300,T,Uses 25 as the multiplier.
+s06-P114-2,4.965,(4608+357)/1000,993/200,x,Aligns last figures rather than place values.
+s06-P114-3,"(3,15)",,,x,Decreases the output by one instead of four.
+s06-P114-4,0,,,R,Forces a fixed addition through the origin.
+s06-P114-5,24 for the plot,13+11,24,x,Adds the fixed starting amount on each step.
+s06-P114-6,"(2,2), (3,3), (4,4)",,,x,Reads each vertical interval as one.
+s06-P114-7,"(7,22)",14+8,22,x,Adds eight to the last output.
+s06-P114-8,Both start at zero.,,,R,Ignores the fixed addition.
+s06-P114-9,The last rises by eight.,,,x,Confuses the start with the change.
+s06-P115-1,1/7,17/119,1/7,x,Divides in reverse order.
+s06-P115-2,27.716,,,x,Takes each column difference in whichever order avoids regrouping.
+s06-P116-1,"3,700",370*10,3700,T,Uses ten as the multiplier.
+s06-P116-2,28.98,126*23/100,1449/50,x,Uses two decimal places in the product.
+s06-P117-1,7/64,F(7;8)*F(1;8),7/64,x,Multiplies by one eighth instead of its reciprocal.
+s06-P117-2,2.52,4536/1800,63/25,x,Scales only the divisor.
+s06-P117-3,The start is always zero.,,,R,Loses the fixed addition on the starting-point route.
+s06-P107-10,4(6n + 36),,,J,Leaves the second term undivided.
