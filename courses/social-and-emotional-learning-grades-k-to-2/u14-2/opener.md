@@ -2,7 +2,7 @@
 piece: opener
 course: social-and-emotional-learning-grades-k-to-2
 unit: 14.2
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 # Steady me
@@ -21,7 +21,7 @@ Instead of the marble ticket, prepare the Spill fold and View X142 as day 140 di
 
 Open for four minutes. Use the first minute for Min’s private return. Follow the thought cue and retry before Tia. Use the other three for Tia. Model the four tools in one minute and spend three on Kit including the check. Give five minutes to the test, pictured bump in line and wait in a roomy corner. Voice each scene in ten seconds. One child points to the card while the other pauses and uses a fitting tool. Switch after 45 seconds in each scene.
 
-With the bridge, replace those thirteen minutes. Keep the first ten on the cue, returning Min in place of Sal and Ren. Voice Kit’s loss and demonstrate four choices and both endings in one minute. Use the two-minute paired turns from the bridge.
+With the bridge, replace those thirteen minutes. Use day 140’s first ten minutes for “stop, breathe.” Signal Min’s private return with the cue. Model it with Tia, retry on another fallen row and practice stopping before replying. Keep the checked demonstration and paired tries. In one minute show the four tools and voice Kit’s loss. Model pausing, counting and resetting. Scattering pieces would cost play time. Use two minutes for coached practice. Introduce the test, pictured bump and roomy wait in 15 seconds. Give each player 45 seconds, 15 per picture, to pause and use a fitting tool chosen anew each time. The coach points silently. Allow 15 seconds to switch.
 
 On either path use day 142’s fold and sticker directions. Hide cards. Allow three minutes including the spill story. “My drink spilled in front of the class. It’s spreading toward the lunch line!” Each child works alone. On the front, “Draw the ending the character chooses.” On the back, “Draw how the other ending could turn out.”
 
@@ -29,4 +29,4 @@ Show both sticker pieces. “Oh! The stickers I borrowed tore!” Explain that a
 
 ## Weekly follow-up to keep with the Strong feelings step record
 
-Use the first minute of the combined 143 and 144 opening to return both papers privately. Have children use the picture cue to add a missing cost to their advice. Keep open costs separately on the step record through weekly 146 marking. At supervised work time then, apart from the observation retry, give each outstanding cost a guided minute comparing moves. Hide cues. Give a private minute to show a move and another move’s cost when a kite catches in a tree. Check each response and give another guided minute for a miss before clearing that entry. Others read in sight.
+Use the first minute of the combined 143 and 144 opening to return both papers privately. Have children use the picture cue to add a missing cost to their advice. Keep open costs separately on the step record through weekly 146 marking. At supervised work time then, apart from the observation retry, give each outstanding cost a guided minute comparing moves. Hide cues. Give one private minute for the kite retry. [[s14-P140-6]] Check for a workable move and a specific cost of another choice. Give another guided minute for a miss before clearing the entry. Others read in sight.
