@@ -79,7 +79,7 @@ from_day,to_day,what,where,minutes,error,note
 47,48,s04-X47,Warm-up,1,,Return privately in folders and begin a correction. Finish during On your own.
 47,48,E47 contrast,own,5,,Trace both coordinates after supply changes.
 48,49,s04-X48,Warm-up,1,,Return privately in folders and begin a correction. Finish during On your own.
-48,49,E48 contrast,own,5,,Separate principal from interest and label both currencies. For two misses use two minutes each and one minute for a fresh retry.
+48,49,E48 contrast,own,5,,Separate principal from interest and label both currencies. Redraw a curve moved the wrong way in a turn not needed for those. For two misses use two minutes each and one minute for a fresh retry.
 49,50,s04-X49,Set-up,1,,Private return and file immediately. No content review.
 49,51,E49 repair,contrasts,5,,Round one. Compare convenience with required service and proposal with outcome. Revise the slip with a source limit. After day 51 in the same room allow a separate supervised five-minute cart-order retry if missed.
 50,51,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6 s04-E7 s04-E8a s04-E8b s04-E9,Groups,5,,Return both sheets and private component record. Mark a priority.
@@ -91,3 +91,26 @@ from_day,to_day,what,where,minutes,error,note
 50,51,Assessment priority,contrasts,5,,Round two if E49 came first. Otherwise start in round one and use round two for the next need. After class on day 51 reserve a supervised five-minute move per remaining row and five minutes per unsuccessful move for a fresh second test. Allow one minute per private check.
 49,51,Persistent interest repair,own,5,K,Minutes 1 to 5 for the third need. Split 109 repaid on 100. If missed retry with 106 in a separate supervised five minutes after day 51 in the same room. If clear use this turn for another row or second test.
 49,51,Persistent exchange repair,own,5,T,Minutes 6 to 10 for the fourth need. Price one foreign coin from 14 local for two. If missed retry with 32 for four in a separate supervised five minutes after day 51 in the same room. If clear use this turn for another row or second test.
+52,53,s05-X52a s05-X52b,Warm-up,5,,"Private folders. Coach the largest error group on origin, crossing or timing. Guide everyone if more than a third of the class made that error. Write a one-line correction on each slip with other misses. Try before reading corrections."
+53,54,s05-X53a s05-X53b,Warm-up,5,,Private folders. Coach the largest error group on shrine continuity or changed interpretation. Guide everyone if more than a third of the class made that error. Write a one-line correction on each slip with other misses. Try before reading corrections.
+54,55,s05-X54a s05-X54b,Warm-up,5,,Private folders. Coach the largest error group on contact or effect using the sale and control contrast. Guide everyone if more than a third of the class made that error. Write a one-line correction on each slip with other misses. Try before reading corrections.
+55,56,s05-X55,Warm-up,5,F,Private folders. Repair the largest need on spacing or limits of dates. Write a line on other misses.
+56,57,s05-X56a s05-X56b,Warm-up,5,G,"Private folders. Use the canal model to repair purpose or map limits, or lead with periods (F) if largest. Write a line on other misses."
+57,58,s05-X57a s05-X57b,Warm-up,5,E,"Private folders. Coach the largest gap in activity, material, environment or reach of evidence. Write a line on other misses."
+58,59,s05-X58,Warm-up,3,,Private folder. Begin the distinction here. Continue for two minutes in Partners. Use the full day 59 when owed.
+59,60,s05-X59a s05-X59b,Warm-up,5,,"Private Work slip. Choose shared skill versus organization, missing pay evidence or periods. Write a correction on each other miss. Correct and close, then try the potter register."
+60,61,s05-X60a s05-X60b,revision,1,,Private folder. File face down while opening portfolio. Hold repair until day 62.
+52,53,Route retry,own,5,,"If needed, use only the first five minutes for one targeted retry on a different route detail. Peers annotate Heian dates and contributions. Keep thirteen minutes alone."
+55,56,Second date need,own,5,F,Retry endpoints once in the first five minutes on the first dated pair while peers annotate.
+59,60,Work priority retry,own,5,,First five minutes only. Retry one persistent priority with the new weaver and dyer entry while peers test alternative evidence. Other needs get written corrections.
+56,59,India draft,Together,1,,Written feedback and revision of one flagged component. Continue in Partners.
+57,59,China draft,Together,1,,Written feedback and revision of one flagged component. Continue in Partners.
+58,59,Remaining distinction,Partners,2,E,Use the first two minutes of Partners on day 59 to test a physical condition against a choice. Keep the full lesson when owed.
+59,61,s05-EIa s05-EIb s05-EIc s05-EId s05-EIe s05-EIf s05-EIg s05-ECa s05-ECb s05-ECc s05-ECd s05-ECe s05-ECf s05-EI s05-EC,revision,4,,Four independent revision minutes after the separate minute opening folders for Pattern. Work stays closed. Return all rows and both judgments with written feedback.
+60,62,Design explanation,repairs,5,E,Round one if owed. Compare a possible pass with the shipment. One persistent design retry alone in round three using the tile delivery. Send the displaced route its written contrast.
+61,62,s05-E1a s05-E1b s05-E1c s05-E1d s05-E1e s05-E2a s05-E2b s05-E2c s05-E2d s05-E2e s05-E2f s05-E2g s05-E3a s05-E3b s05-E3c s05-E3d s05-E3e,Return,5,,Return assessment including revised portfolio with private component record.
+62,62,s05-X62,Exit ticket,5,D,"After five minutes alone, return feedback at desks. Use 150 seconds to scan, 30 for cues, 90 for the fresh lamp inventory, 30 for a private check and recording. No carry to day 63."
+53,54,Source scope retry,own,5,,"If needed, use only the first five minutes for one targeted retry on whose practice or interpretation the record supports. Peers trace shores and label two crossings with endpoints and sources. Keep thirteen minutes alone."
+54,55,Sale and seizure retry,own,5,,"Full day 55 only, if needed. One targeted retry in the first five minutes using the fort scene while peers align the two longer bands. On the short day finish in Warm-up."
+56,57,Date separation or purpose retry,own,5,F,First five minutes. Separate periods on the first dated band or use this single slot for purpose if still the priority. Peers annotate their own dated evidence.
+57,58,Contrast retry,own,5,E,Full day only. One contrast retry in the first five minutes while peers mark possible passages and documented contacts. Finish in Warm-up on short days.

@@ -48,3 +48,72 @@ s01-X16e,Four hydrogen atoms must attach regardless of the ring bonds.,,,F,Only 
 s01-X16f,One O3 forms and the other three atoms disappear.,,,G,Only for the assigned response. No assessment points.
 s01-X16f,The trusted report must stand without qualification.,,,H,Only for the assigned response. No assessment points.
 s01-X16g,The nuclei touch and push each other directly.,,,K,Only for the assigned response. No assessment points.
+s01-P1-1,An observer saw why the atoms changed.,,,x,Describe the gap without an error group.
+s01-P1-2,Only two CO groups remain and the other oxygen atoms vanish.,,,G,Check the specific reasoning in this response.
+s01-P1-3,Two hydrogen atoms disappear.,,,G,Check the specific reasoning in this response.
+s01-P1-4,This proves the environment caused the change.,,,x,Describe the gap without an error group.
+s01-P1-5,I put two together because I like their names.,,,x,Describe the gap without an error group.
+s01-P1-6,What color is my folder?,,,x,Describe the gap without an error group.
+s01-P1-7,I copied the bubbles without a possible atom feature.,,,x,Describe the gap without an error group.
+s01-P2-1,Both water molecules leave only one hydrogen pair and an oxygen pair.,,,G,Check the specific reasoning in this response.
+s01-P2-2,Two positive charges cancel.,,,x,Describe the gap without an error group.
+s01-P2-3,The center has seven positive particles.,,,x,Describe the gap without an error group.
+s01-P2-4,Both electrons sit in the nucleus.,,,A,Check the specific reasoning in this response.
+s01-P2-5,The two oxygens disappear when separated.,,,G,Check the specific reasoning in this response.
+s01-P2-6,The center has zero charge because the atom is neutral.,,,x,Describe the gap without an error group.
+s01-P2-7,A neutron adds one positive charge.,,,x,Describe the gap without an error group.
+s01-P3-1,The negative charge goes inside the nucleus.,,,A,Check the specific reasoning in this response.
+s01-P3-2,The neutron count identifies it.,,,B,Check the specific reasoning in this response.
+s01-P3-3,"The order is N, B, O, C.",,,x,Describe the gap without an error group.
+s01-P3-4,Different neutron counts require different squares.,,,B,Check the specific reasoning in this response.
+s01-P3-5,Both have three electrons because they share a column.,,,C,Check the specific reasoning in this response.
+s01-P4-1,Four neutrons set the position.,,,B,Check the specific reasoning in this response.
+s01-P4-2,Every place in the period holds equally tightly.,,,N,Check the specific reasoning in this response.
+s01-P4-3,All three metals have the same total electrons.,,,C,Check the specific reasoning in this response.
+s01-P4-4,One row means exactly the same pull everywhere.,,,N,Check the specific reasoning in this response.
+s01-P5-1,The centers exert the same pull because the atoms share a row.,,,N,Check the specific reasoning in this response.
+s01-P5-2,Both arrows point toward the center.,,,x,Describe the gap without an error group.
+s01-P5-3,All three metals must react equally readily.,,,L,Check the specific reasoning in this response.
+s01-P5-4,Extra protons always make removal harder.,,,D,Check the specific reasoning in this response.
+s01-P6-1,Only the number of protons matters.,,,D,Check the specific reasoning in this response.
+s01-P6-2,One column means identical reactivity.,,,L,Check the specific reasoning in this response.
+s01-P6-3,LiO works because the names occur once each.,,,x,Describe the gap without an error group.
+s01-P6-4,One Li⁺ balances one O²⁻.,,,x,Describe the gap without an error group.
+s01-P6-5,Only the number of lithium ions doubles.,,,x,Describe the gap without an error group.
+s01-P6-6,It proves what every metal forms in oxygen.,,,x,Describe the gap without an error group.
+s01-P7-1,One oxygen nucleus disappears when charges balance.,,,G,Check the specific reasoning in this response.
+s01-P7-2,Each pair forms its own separate shared molecule.,,,E,Check the specific reasoning in this response.
+s01-P7-3,Each nitrogen needs five lines because it starts with five outer electrons.,,,M,Check the specific reasoning in this response.
+s01-P7-4,Each line represents only one electron.,,,x,Describe the gap without an error group.
+s01-P7-5,The crop shows separate molecules made of pairs of ions.,,,E,Check the specific reasoning in this response.
+s01-P8-1,The nucleus shields the outer electron from itself.,,,x,Describe the gap without an error group.
+s01-P8-2,Six outer electrons mean six bonds.,,,M,Check the specific reasoning in this response.
+s01-P8-3,The two have equal shielding because each has one outer electron.,,,x,Describe the gap without an error group.
+s01-P8-4,It shows two different pairs because there are two atoms.,,,x,Describe the gap without an error group.
+s01-P8-5,Sharing a column guarantees equally vigorous reactions.,,,L,Check the specific reasoning in this response.
+s01-P9-1,Every question is already settled.,,,x,Describe the gap without an error group.
+s01-P9-2,The name should rhyme with aluminum.,,,x,Describe the gap without an error group.
+s01-P9-3,A trusted prediction cannot fail.,,,H,Check the specific reasoning in this response.
+s01-P9-4,They differ by a whole gram per cubic centimeter.,,,x,Describe the gap without an error group.
+s01-P9-5,This one match guarantees every other property.,,,x,Describe the gap without an error group.
+s01-P10-1,The early table must be right regardless of measurements.,,,H,Check the specific reasoning in this response.
+s01-P10-2,Chlorine needs seven sodium atoms because it has seven outer electrons.,,,x,Describe the gap without an error group.
+s01-P10-3,I will copy the entire drawing without checking my cue.,,,x,Describe the gap without an error group.
+s01-P10-4,The chlorine pair loses a nucleus during transfer.,,,G,Check the specific reasoning in this response.
+s01-P10-5,The ions confirm that separate covalent molecules formed.,,,E,Check the specific reasoning in this response.
+s01-X6b,Three aluminum ions for two oxide ions.,,,x,The ratio is reversed. Nine positive units and four negative units do not balance. Compare the charge totals in the assigned day 7 repair.
+s01-P1-8,"Potassium bubbled the most, so my explanation must be right.",,,x,The original order alone cannot distinguish the causes.
+s01-P2-8,Can we see more dots?,,,x,Both accounts predict more visible dots.
+s01-P2-9,Six atoms prove someone paired them by hand.,,,x,The count alone cannot establish the cause.
+s01-P4-5,The second belongs at nitrogen because it has seven neutrons.,,,x,Check which count fixes the square.
+s01-P4-6,A row ends whenever there are two outer electrons.,,,x,Distinguish filling the first level from occupying a new level.
+s01-P2-10,"Yes, because every atom is neutral.",,,x,Describe the gap without an error group.
+s01-P7-6,More protons alone make magnesium hold tighter.,,,D,Check the specific reasoning in this response.
+s01-P8-6,Each pair stops at its own molecule.,,,E,Check the specific reasoning in this response.
+s01-P6-7,Three lithium ions balance three oxide ions.,,,x,Describe the gap without an error group.
+s01-P7-7,Stop at the last separate molecule.,,,E,Check the specific reasoning in this response.
+s01-P10-6,A lithium nucleus moves to chlorine.,,,G,Check the specific reasoning in this response.
+s01-P7-8,One A⁺ and three B³⁻ balance.,,,x,Describe the gap without an error group.
+s01-P8-7,The second nucleus moves one square because it has another neutron.,,,B,Check the specific reasoning in this response.
+s01-P10-7,Keep the rule because the guide is trusted.,,,H,Check the specific reasoning in this response.
+s01-P10-8,The trusted chart must stand despite the test.,,,H,Check the specific reasoning in this response.

@@ -265,6 +265,7 @@ c1-E45b,Breaking sugar bonds supplies the energy for repair.,,,E,Use only for th
 c1-P46-1,"No, only the shell maker inherits them.",,,D,Use only for this response.
 c1-P46-2,One ordinary sugar value proves recovery.,,,F,Use only for this response.
 c1-P46-3,Only the last value matters.,,,F,Use only for this response.
+c1-P46-4,The last reading of 43 is enough to show amplification.,,,F,Use only for this response.
 c1-X46,The intestine delivers dye directly to the sac.,,,B,Use only for this response.
 c1-P46-X2,The 40 establishes lasting recovery.,,,F,Use only for this response.
 c1-P46-X3,The gripping cell inherited different genes.,,,D,Use only for this response.
@@ -673,7 +674,7 @@ s07-E1,A theory is a guess,,,B,"12 points. Two for the closer fork with living t
 s07-E2,Wetness supplied needed ridges,,,C,"16 points. Two each for growth beyond replacement, inherited variation, competition over limited prey and unequal reproduction shifting contributions. Within variation count both sources together for one and prior inheritance for one. One each for grip, capture, matched offspring evidence and rebutting directed change. Two for lost transmission and consequence. Two for a measurable contrast and controls. Accept equivalent tests."
 s07-E2,Use passes automatically to young,,,D,"16 points. Two each for growth beyond replacement, inherited variation, competition over limited prey and unequal reproduction shifting contributions. Within variation count both sources together for one and prior inheritance for one. One each for grip, capture, matched offspring evidence and rebutting directed change. Two for lost transmission and consequence. Two for a measurable contrast and controls. Accept equivalent tests."
 s07-E2,Survival alone settles success,,,E,"16 points. Two each for growth beyond replacement, inherited variation, competition over limited prey and unequal reproduction shifting contributions. Within variation count both sources together for one and prior inheritance for one. One each for grip, capture, matched offspring evidence and rebutting directed change. Two for lost transmission and consequence. Two for a measurable contrast and controls. Accept equivalent tests."
-s07-E3,The variant always helps,,,F,Six points. For each contrast give one for numerical comparison and one for interpreting reproductive differences. One for conditional inherited adaptation and one for the causal limit.
+s07-E3,The variant always helps,,,F,Six points. For each contrast give one for numerical comparison and one for interpreting reproductive differences. For C give one for an inherited advantage that depends on conditions and one for the causal limit.
 s07-E4,The larger count proves a larger share,,,G,"Six points. One each for plotting both values on the labeled scale, the two correct shares, median comparison, range comparison, five increases with mean and a qualified inference. Accept consistent plotting of own shares. Count each error once."
 s07-E4,Every high-ridge adult will reproduce,,,H,"Six points. One each for plotting both values on the labeled scale, the two correct shares, median comparison, range comparison, five increases with mean and a qualified inference. Accept consistent plotting of own shares. Count each error once."
 s07-P107-1,My figure shows living P giving rise to Q,,,A,"Written feedback only. Check a coherent written, labeled graphic, numerical and spoken explanation using the assigned records at their own scales. Check explaining the mapping limit and proposing a matched pressure test in the talk."
@@ -686,9 +687,9 @@ s07-P105-1,The highest reading settles every habitat,,,F,Written feedback only. 
 s07-E7,The highest reading settles every habitat,,,F,One point for all six paired comparisons including the unchanged baseline. One for revising the universal claim through unequal reproduction and inheritance across generations. Avoid inferring output in the stable row. Score only once on day 111.
 s07-X112a,One living swimmer produced the other,,,A,Link fossil timing and repeated evidence to shared descent.
 s07-X112a,Repeated tests leave only a guess,,,B,Link fossil timing and repeated evidence to shared descent.
-s07-X112b,Need produced the calls,,,C,Link competition and existing inherited differences to output despite survival.
-s07-X112b,Practiced calls must pass on,,,D,Link competition and existing inherited differences to output despite survival.
-s07-X112b,Short callers succeed most because they live longer,,,E,Link competition and existing inherited differences to output despite survival.
+s07-X112b,Need produced the calls,,,C,Link competition and existing inherited differences to unequal reproduction despite the survival contrast. Explain how long calls could become more common over generations as more offspring inherit them. Accept equivalent conditional predictions.
+s07-X112b,Practiced calls must pass on,,,D,Link competition and existing inherited differences to unequal reproduction despite the survival contrast. Explain how long calls could become more common over generations as more offspring inherit them. Accept equivalent conditional predictions.
+s07-X112b,Short callers succeed most because they live longer,,,E,Link competition and existing inherited differences to unequal reproduction despite the survival contrast. Explain how long calls could become more common over generations as more offspring inherit them. Accept equivalent conditional predictions.
 s07-X112c,Deep cups always win,,,F,Predict the direction in wind through inherited reproductive differences.
 s07-X112d,Higher counts mean a higher share,,,G,Compare both shares and separate group change from individual fate.
 s07-X112d,Every unmarked adult reproduced,,,H,Compare both shares and separate group change from individual fate.
@@ -736,31 +737,31 @@ s07-P105-2,The rise to 37% proves an advantage everywhere.,,,F,Match both increa
 s07-P105-3,Exactly seven must occur in every set.,,,x,Multiply 28 by one quarter or give seven as an expectation.
 s07-P105-4,The offspring automatically inherit the bend.,,,D,Identify the short time span or missing inheritance evidence.
 s07-P105-5,Early flowering wins in all settings.,,,F,Compare both outputs within each setting and correct forecasts as needed.
-s07-P106-1,Every long-plumed adult must leave young.,,,H,Identify the zero as an exception to guaranteed reproduction.
+s07-P106-1,Each parent must leave five young.,,,H,Identify the zero among the four outcomes.
 s07-P106-2,Wind is the only difference.,,,x,Identify moisture as an alternative cause.
 s07-P106-3,A flower border would look attractive.,,,x,Name a comparison visible in the figure.
 s07-P106-4,An arrow from one living form to the other shows the ancestor.,,,A,Trace both groups to a common point.
-s07-P106-5,Early flowering always helps.,,,F,Connect the contrasting outcomes to the two settings.
+s07-P106-5,Early flowering helps in both plots.,,,F,Link the reversal in offspring counts to dry and wet conditions.
 s07-P106-6,The largest result proves the trait helps in all conditions.,,,F,Give a reason for the order and link the labeled comparisons to a limited conclusion.
 s07-P107-2,The left living tip is the earlier population.,,,A,Show the shared point earlier than either living tip.
 s07-P107-3,Leu differs at position two.,,,x,Identify the third position or both different units.
 s07-P107-4,"The fish and the alignment both describe P, Q and R.",,,x,Match a structural record and a molecular record for the same groups.
-s07-P108-1,The first living tip is the point of origin.,,,A,Mark the shared fork.
+s07-P108-1,Living D is the fork that gave rise to F.,,,A,Draw three living tips and mark the more recent D and F fork.
 s07-P108-2,Grouping is the only possible reason.,,,x,Identify unequal food supply.
-s07-P108-3,A large association identifies the cause by itself.,,,x,Distinguish a measured association from an untested cause.
+s07-P108-3,A larger brood proves temperature caused the change.,,,x,Hold shade constant and explain why it could account for the observed difference.
 s07-P108-4,The plume increase guarantees young for each carrier.,,,H,Name a relevant observation and a limit on what follows.
 s07-P109-1,The shortage produced the stripe because it was needed.,,,C,Locate both forms before the shortage and identify the third site.
 s07-P109-2,A decorative title identifies the comparison.,,,x,Identify a label that gives meaning to the number.
 s07-P109-3,The parents practiced walking so their young must inherit the markings.,,,D,Connect early family resemblance under common care to evidence for inheritance.
 s07-P110-1,Six gives the same share in each group.,,,G,Compare both fractions using their own totals.
 s07-P110-2,The bar at nine is tallest.,,,x,Place all three counts at their measured lengths.
-s07-P110-3,An increasing mean proves every adult succeeded.,,,H,Identify the individual exception.
-s07-P110-4,A marker association establishes the predator.,,,x,Tie the first claim to the cross and identify the missing pressure test for the second.
-s07-P110-5,The plume runs guarantee success for each adult.,,,H,Match each observation to the inference it supports.
-s07-P110-6,Both percentages count whole organisms.,,,x,Distinguish organisms from copies of the gene.
+s07-P110-3,The higher mean guarantees young for all four.,,,H,Identify the zero in the higher-mean group.
+s07-P110-4,Two lakes prove temperature caused the pattern.,,,x,Cite the cross for A. For B identify the open cause and compare reproductive output by armor form across temperatures with other conditions matched.
+s07-P110-5,All three increases guarantee success for each individual.,,,H,"Justify the closer fork, competition and a tendency without certainty from the respective records."
+s07-P110-6,Both percentages use 50 plants.,,,x,Give both totals with units and distinguish counting organisms from counting gene copies.
 s07-P112-1,No test could take a theory beyond a guess.,,,B,Suggest an independent test with a supporting result.
-s07-P112-2,Eight is larger so the second share is greater.,,,G,Use only the assigned contrast and connect the observation to the claim. Accept any sound reading of that row.
-s07-P112-3,Survival settles reproductive success without offspring evidence.,,,E,Name the relevant observation and explain the revision or qualification it supports.
+s07-P112-2,Fourteen is larger so the second share is greater.,,,G,Use only the assigned contrast and connect the observation to the claim. For B identify the better-supported proposal and cite both findings. For E compare the two survivors’ contributions. For G shade both shares on equal bars and explain the comparison using the totals. For H relate the exception to the mean.
+s07-P112-3,Survival settles reproductive success without offspring evidence.,,,E,"Cite the relevant record, explain the change or qualification and give one observation that would weaken the revised inference."
 s07-P110-7,The first living tip came before the second.,,,A,Choose the common fork on the twig comparison.
 s07-P110-8,Both survived so they contribute equally.,,,E,Compare the two offspring counts.
 s07-P110-9,A deep flower result settles every other setting.,,,F,Name a different setting that could test the limit.
@@ -841,3 +842,23 @@ s07-P102-8,It counts twelve buds.,,,x,Give the count at the longest length.
 s07-P103-6,Nine is more so the second share is larger.,,,G,Choose the first share.
 s07-P104-6,Both denominators count individual organisms.,,,x,Distinguish all organisms from all copies of the gene.
 s07-P105-6,"No, five young are guaranteed.",,,H,Choose yes.
+s07-P107-5,An unrelated fish count overturns the P and Q branch.,,,x,Accept a plausible independent conflicting observation tied to the branch it would challenge.
+s07-P109-4,The June shortage produced the March spots.,,,C,Reject the proposed cause using the order of the two dates.
+s07-P109-5,Both features must pass to the young.,,,D,Contrast family resemblance under common care with the absent injury.
+s07-P110-10,"Seven is more than five, so the share grew.",,,G,Compare each count with its own total and identify the decline.
+s07-P102-9,The longest share grew by three because three more buds are long.,,,G,Label all three percents and compare the longest share in both displays.
+s07-P104-7,Early flowering rose in all four groups.,,,F,Compare each rise with its flat reference and name early parents as leaving more young.
+s07-P112-4,I can still rank the shares by count alone after covering one total.,,,G,"Name the removed evidence, a claim still supported and a limit caused by the loss. Accept any defensible card example."
+s07-P112-5,One living moth species must have produced the other.,,,A,Reject direct descent as proven and give the shared ancestor alternative.
+s07-P112-6,Even tested theories are only guesses.,,,B,Connect agreement across tests to support beyond a guess.
+s07-P112-7,Plants needed longer roots so the drought produced them.,,,C,Use the earlier observation to reject creation by the drought.
+s07-P112-8,The parent's injury must pass to young.,,,D,Contrast the acquired injury with the offspring record.
+s07-P112-9,The bird that lived longer must have contributed more young.,,,E,Compare the offspring totals despite different lifespans.
+s07-P112-10,Pale beetles always do better because they lead on sand.,,,F,Compare reproductive output in both habitats.
+s07-P112-11,Twenty-one means the second share is larger.,,,G,Compare both proportions using their own totals.
+s07-P112-12,Every striped adult must reproduce.,,,H,Distinguish a group average from an individual guarantee.
+s07-P112-13,Either living swimmer must be the ancestor regardless of the tests.,,,A,Label fossil order and sequence support. Explain how a different sequence result could weaken the inference.
+s07-P112-14,Longer life alone decides which call spreads.,,,E,"Link inherited variation, competition and both outcomes to the forecast. Reconsider it under a changed offspring comparison."
+s07-P112-15,Deep cups must spread in both settings.,,,F,Show the two reproductive contrasts. Explain how a different wind comparison changes support for the forecast.
+s07-P112-16,A larger count proves a larger share whatever the total.,,,G,Calculate both changes. Use a possible new total and the same marked count to show how the conclusion would change.
+s07-P112-17,Needing less armor made the inherited change.,,,C,"Mark a revised or qualified link with evidence. Where a related question remains open, give its status or the evidence still needed."

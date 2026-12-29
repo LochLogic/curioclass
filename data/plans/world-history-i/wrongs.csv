@@ -621,7 +621,7 @@ sC-A90c,The sultan made all the carvings by himself.,,,G,Use the matching cue in
 sC-A90d,Every scholar copied the original without changing anything.,,,H,Use the matching cue in the private mid-year key.
 sC-A90e,Having two old books proves there was a university.,,,,Separate possession from organized teaching.
 sC-A90f,A random draw tests the strongest scholars.,,,,Distinguish selection by lot from selection by examination.
-sC-A90g,The blank boxes prove nobody else fell ill.,,,,Identify whom the observer could see.
+sC-A90g,"No villager is on the list, so nobody there fell ill.",,,,Identify whom the observer could see.
 sC-A91,"The saga gives an exact offer, so we know exactly why he fought.",,,J,Use the matching cue in the private mid-year key.
 sC-A92,People began reading everywhere because printing came first.,,,,Ask for the missing step between format and access.
 sC-P93a,Full proves every order came in.,,,R,Use the matching cue in the private mid-year key.
@@ -636,21 +636,21 @@ sC-P93i,Everything that came afterward had one cause.,,,,Trace one path through 
 sC-X93,More carts prove the builder is right.,,,J,Use the matching cue in the private mid-year key.
 sC-P93j,The log proves supplies met demand.,,,J,Use the matching cue in the private mid-year key.
 sC-P93k,Buying lamps proves nobody fell.,,,J,Use the matching cue in the private mid-year key.
-s07-X94,Osman took Constantinople in 1453.,,,A,Return privately. Revisit both regions for practice only | dated actions in order.
+s07-X94,Osman took Constantinople in 1453.,,,A,"Return privately. Revisit order, dates, actions and the gain in control for each ruler. Give separate location feedback."
 s07-P95,One ruler headed both empires.,,,A,Revisit both affiliations linked to territorial rivalry.
 s07-X95,Promotion proves consent.,,,B,"Return privately. Revisit forced removal, conversion and training with service example | limited autonomy and inequality."
 s07-X95,Local control guaranteed equal rights.,,,I,"Return privately. Revisit forced removal, conversion and training with service example | limited autonomy and inequality."
 s07-P96,Babur started Sikhism.,,,C,Return privately. Revisit sequence and distinct identity with a community detail.
 s07-P96,It is only a mixture of neighboring traditions.,,,J,Return privately. Revisit sequence and distinct identity with a community detail.
-s07-X96,The artist needed no backer.,,,S,Return privately. Revisit date and funded workshop | documented textile export.
-s07-X96,Painting alone sustained the empire.,,,U,Return privately. Revisit date and funded workshop | documented textile export.
+s07-X96,The artist needed no backer.,,,S,Return privately. Revisit date with royal support and makers working together | documented textile export.
+s07-X96,Painting alone sustained the empire.,,,U,Return privately. Revisit date with royal support and makers working together | documented textile export.
 s07-X97,Protection and debate prove equal rights.,,,I,Return privately. Revisit one policy inference per attributed detail | shared limit.
 s07-X97,Each observer knew every family’s experience.,,,T,Return privately. Revisit one policy inference per attributed detail | shared limit.
 s07-X98,All routes stopped in 1453.,,,D,Return privately. Revisit keyed movement and finance across both regimes including Asia | payment via profit or credit.
 s07-X98,Only farming could fund art.,,,K,Return privately. Revisit keyed movement and finance across both regimes including Asia | payment via profit or credit.
 s07-X99,Faith had to disappear.,,,E,Return privately. Revisit classical study and human capacities | funding | both transmission paths | compatibility with faith.
 s07-X99,There were no earlier scholars.,,,M,Return privately. Revisit classical study and human capacities | funding | both transmission paths | compatibility with faith.
-s07-P100,No one studied texts before Erasmus.,,,M,Return privately. Revisit one maker linked to a supported contribution.
+s07-P100,No one studied texts before Erasmus.,,,M,Return privately. Link an earlier resource to a maker’s work and show how a copy could reach the school.
 s07-X100,The drawing proves Europeans invented knowledge unaided.,,,M,Return privately. Revisit Leonardo | observation linked to design | limit.
 s07-P101,Earlier writers never noticed any renewal.,,,N,Return privately. Revisit two correctly timed meanings.
 s07-X101,Fame settles it.,,,F,Return privately. Revisit own question | both details tied to changing audiences or values | limit.
@@ -701,17 +701,17 @@ s07-P96-3,Every ship built at Surat was exported in the sixteenth century.,,,x,R
 s07-P97-1,The envoy heard the private discussion.,,,T,Revisit the public appointment.
 s07-P97-2,A promotion means the family chose entry.,,,B,Revisit promotion distinguished from recruitment and why it cannot establish consent.
 s07-P97-3,"The museum says Hindu officials held high posts, stronger evidence of central power than local rule. I trust it because it is a museum and it tells us everything.",,,I,Revisit attributed policy detail and both rows compared for central authority | reason to trust this detail and a relevant limit.
-s07-P98-1,A visiting merchant sets the rules.,,,x,Revisit the local council.
-s07-P98-2,All residents governed.,,,L,Revisit restricted access to council membership.
-s07-P98-3,The captives chose to move.,,,x,Revisit captives and the merchants responsible for forced sale or service.
-s07-P98-4,A busy harbor proves universal political power.,,,L,Revisit a named city and a decision limiting office despite trade.
-s07-P98-5,The loan itself was pure profit.,,,K,Revisit the missing evidence needed to judge profit.
+s07-P98-1,A visiting merchant sets the rules.,,,x,Which action can put the fee into effect?
+s07-P98-2,All residents qualify.,,,L,Compare Rina's address with the rule.
+s07-P98-3,The captives chose to move.,,,x,Who controlled movement after the merchants sold people?
+s07-P98-4,A busy harbor proves universal political power.,,,L,Connect the council's decision to a trader outside the eligible families.
+s07-P98-5,The merchant made 24 coins of profit.,,,K,Separate sales receipts from profit. Compare receipts with all costs.
 s07-P99-1,The teacher held it first in 1421.,,,x,Revisit the monastery in 1420.
 s07-P99-2,Both groups only stored books.,,,M,Revisit a scholarly action on each path.
 s07-P99-3,Nobody in Florence could study before bankers paid for libraries.,,,M,"Revisit a named resource, dated comparison and supported continuity."
 s07-P100-1,The lettering travels without a carrier.,,,x,Revisit the teacher as carrier.
 s07-P100-2,Both authors merely list titles.,,,x,Revisit a distinct purpose for each author.
-s07-P100-3,All five makers used a single carved statue to reach their readers.,,,x,Revisit five named choices linked to possible effects and one regional connection.
+s07-P100-3,All five makers used a single carved statue to reach their readers.,,,x,Match each maker’s medium to a specific audience effect. For Leonardo explain how a joint or spring helps the maker solve the tube problem. Trace one link across regions.
 s07-P101-1,Lise invented the entire technique and printed every view.,,,M,Revisit the adaptation and a limit on completion.
 s07-P101-2,A visitor’s memory is the written record.,,,x,Revisit the first review or its catalog.
 s07-P101-3,Two headings always mean two independent witnesses.,,,x,Revisit shared origin and its consequence for confirmation.
@@ -719,5 +719,64 @@ s07-P101-4,Every woman at court had identical opportunities.,,,T,Revisit a suppo
 s07-P94-5,It is at the western mouth of the smaller sea.,,,x,Revisit the strait beside the capital.
 s07-P94-6,The empire began in 1570.,,,x,Revisit date tied to the map.
 s07-P94-7,The artist witnessed the meeting.,,,x,Revisit a plausible imagined feature of the scene.
-s07-P94-8,It brings the founding around 1299 into that century.,,,x,Revisit an earlier stage visible before the capture.
+s07-P94-8,It brings the founding around 1299 into that century.,,,x,Compare a start in 1353 with the full timeline or with an account beginning at the siege. Check which earlier events remain visible.
 s07-P97-4,Another visitor could tell us everything.,,,x,Revisit missing witness and evidence that could change the judgment.
+s07-P95-A2,Osman won both the frontier and the capital.,,,A,Match each gain to its own reign.
+s07-P96-B2,"Choosing colors proves free hiring, just as promotion proves voluntary recruitment.",,,B,Trace the initial decision before the later opportunity.
+s07-P96-I2,Choice of colors makes the artists equal to the court. Local powers meant equal rights too.,,,I,Contrast what was allowed with what remained unequal.
+s07-P96-A2,The same ruler commissioned both histories and held both sides.,,,A,Distinguish the two courts and connect each to the disputed land.
+s07-P97-C2,Babur conquered first and began the Sikh tradition.,,,C,Distinguish evidence of teaching from a birth date.
+s07-P97-J2,The visitor is right. Sikhism is only a blend.,,,J,Use the community’s own account of identity and practice.
+s07-P97-S2,The book needed only one artist and no patron.,,,S,Use the account date and connect the payment to both producers.
+s07-P97-U2,Paintings alone brought wealth. Gujarat sold no goods abroad.,,,U,Check the destination of the goods in the separate trade record.
+s07-P98-I2,The two permissions guarantee everyone equal rights.,,,I,Match each act to its effect and check whose rights remain unknown.
+s07-P98-T2,The clerk and artist knew how every household felt.,,,T,Name each observer and who was beyond both accounts.
+s07-P98-6,Every resident could meet freely.,,,x,Check which group and occasion the official actually named.
+s07-P98-10,The bank cannot lose.,,,K,Trace repayment if the ship never arrives.
+s07-P98-11,Everyone absent from the list agreed with the council.,,,L,Distinguish a name on a list from a resident's own account.
+s07-P98-13,Both could serve because both live in the republic.,,,L,"Place each home relative to the walls, then find a voice for each resident."
+s07-P98-14,Florence sent ships from its own harbor.,,,K,Locate the inland city. What could its bankers supply?
+s07-P99-D3,Silk trade ended with the conquest.,,,D,Place both dates relative to the change of rule.
+s07-P99-K3,The advance is a guaranteed gain.,,,K,Trace the debt and what might remain after costs.
+s07-P99-4,Both verbs mean the same thing.,,,x,Test whether someone could stay silent under each wording.
+s07-P100-4,Drawing the device proves it was built.,,,x,Separate the proposed parts from evidence that someone built them.
+s07-P100-5,Both objects were finished because both appear in records.,,,x,Distinguish a proposed design from a record of installation.
+s07-P100-6,Greek study requires the editor to abandon Christianity.,,,E,Explain how language study could help someone prepare a Gospel text.
+s07-P100-6,The editor can recover the missing line without any earlier work.,,,M,Connect the requested manuscript to the missing line.
+s07-P99-5,A profit proves the artist got paid.,,,x,Distinguish available funds from an actual payment.
+s07-P100-7,Everyone who could borrow a book read it.,,,x,Look for evidence of what the reader did with the text.
+s07-P101-5,Mira invented the border from scratch.,,,M,Trace the older pattern into the plan. For circulation follow a copy to the learner.
+s07-P101-5,The frame receipt proves the mural was finished.,,,x,Check what the receipt actually names.
+s07-P101-6,Lise invented the pattern and the school had to visit her.,,,M,Trace the pattern to the plate and follow one possible impression to the school.
+s07-P102-1,The divisions came before Jesus.,,,x,Shared Jewish setting and later divisions.
+s07-P102-2,The museum discovered a work nobody had seen.,,,N,The assigned distinction with its dated evidence.
+s07-P102-3,The press supplied the complaint.,,,R,A link from copies to potential readers.
+s07-P102-4,The publication was harmless because Luther sought reform.,,,Q,What each account documents about the hostility.
+s07-P103-1,Each chapter began alone.,,,x,One shared association.
+s07-P103-2,Exposing the fee excuses the attacks.,,,Q,The editor’s responsibility for both choices despite wider distribution.
+s07-P103-3,All reformers enforced one common rule.,,,G,A responsible church authority.
+s07-P103-4,Henry restored Catholic rule in 1553.,,,A,Two dated decisions and a bounded claim about power.
+s07-P104-1,The scholars supply it.,,,x,The person who offers support.
+s07-P104-2,One council made both decisions and taught the belief.,,,A,The teaching distinguished from two successive legal acts.
+s07-P104-3,Every young person mastered the teaching.,,,x,One supported change in access and a limit.
+s07-P104-4,A list of school buildings proves learning.,,,x,Evidence of a learner using the teaching.
+s07-P105-1,The notice proves everyone attended.,,,x,A plausible response to the offer.
+s07-P105-2,A funny character proves the opponents lied.,,,H,An effect of reusing the insult.
+s07-P105-3,Travel proves the donor copied rival teaching.,,,O,A purpose linked to travel.
+s07-P105-4,The two statements prove the pope took those coins.,,,H,What the independent texts establish and what remains unverified.
+s07-P106-1,A storm makes every fair close automatically.,,,P,A distinct possible contributing cause.
+s07-P106-2,A copy of the drawing proves obedience.,,,H,An independent record of conduct.
+s07-P106-3,Religion alone forced every noble to fight.,,,P,A political stake linked to rivalry.
+s07-P106-4,It must explain both sides equally.,,,x,A plausible omission.
+s07-P106-5,Belief alone made invasion unavoidable.,,,P,A mechanism tied to the fleet and evidence of the political stakes from both accounts.
+s07-P107-1,Wealth always explains every decision.,,,P,A plausible alternative purpose tied to guarding the pass.
+s07-P107-2,Difference alone guarantees violence.,,,P,An enforcement choice and a possible consequence.
+s07-P107-3,All four changes belong in the same decade.,,,A,A dated entry in each appropriate lane on one scale.
+s07-P109-1,The clerk knew every voter’s motives.,,,T,Direct access to the count.
+s07-P109-2,The founder made every later rule.,,,A,The successor’s decision.
+s07-P109-3,The loan itself was profit.,,,K,A distinction between borrowed funds and proceeds.
+s07-P109-4,The later praise proves nobody knew the work.,,,N,Use of earlier learning.
+s07-P109-5,The circulated accusation makes the ban law.,,,H,The court’s binding decision.
+s07-P102-5,Only the author was at risk.,,,x,The people targeted by the demands.
+s07-P104-5,The council simply copied all Protestant teaching.,,,O,The teaching on faith and works.
+s07-P105-5,The pictures establish that the accusations happened.,,,H,A different emphasis and plausible audience for each.

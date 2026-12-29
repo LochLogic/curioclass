@@ -7,6 +7,8 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Queen notes
 
+<style>body.student {font-size:12pt;line-height:1.28}</style>
+
 Paris manuscript workshop, about 1410 to 1414. A miniature depicts Christine presenting her collection to Queen Isabeau. Harley MS 4431, leaf 3r.
 
 Reveal after your first inference.

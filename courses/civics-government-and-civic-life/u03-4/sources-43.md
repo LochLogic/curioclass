@@ -18,12 +18,34 @@ Jurisdiction means authority to hear a case. Original means it can start there.
 
 Judicial review tests government action against the Constitution.
 
-Together, trace Marbury. Request ______ → statutory authority as read ______ → higher limit ______
+**Together, trace Marbury.**
 
-Concede a point ______   Explain the result ______
+Request ____________________________________________
 
-Alone, invented for practice. The constitution lets passenger claims begin in the high court. A statute requires a signed form. A passenger signs and files the form to seek a refund for a disputed fare.
+→ Statutory authority as read __________________________________
 
-Request ______ → constitutional grant ______ → filing rule ______ → next step ______
+→ Higher limit ____________________________________________
 
-Back to Marbury. Add a review arrow. Would a different preference about the appointment change the constitutional limit? Explain. ______________________
+Concede a point ____________________________________________
+
+Explain the result ____________________________________________
+
+<div style="break-before: page"></div>
+
+**Alone,** invented for practice. The constitution lets passenger claims begin in the high court. A statute requires a signed form. A passenger signs and files the form to seek a refund for a disputed fare.
+
+Request ____________________________________________
+
+→ Constitutional grant ____________________________________
+
+→ Filing rule ____________________________________________
+
+→ Next step ____________________________________________
+
+____________________________________________________________
+
+**Back to Marbury.** Add a review arrow. Would a different preference about the appointment change the constitutional limit? Explain.
+
+____________________________________________________________
+
+____________________________________________________________

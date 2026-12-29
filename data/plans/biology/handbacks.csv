@@ -67,7 +67,7 @@ from_day,to_day,what,where,minutes,error,note
 43,43,s03-X43h s03-X43e s03-X43m s03-X43l s03-X43a s03-X43c s03-X43b s03-X43f s03-X43g s03-X43d s03-X43i s03-X43j s03-X43k,Exit ticket,5,,One assigned strip each. Return in place during the private scan and separate corrections.
 44,46,c1-E44a c1-E44b c1-E44c,Warm-up,2,,Trace the marked gap or compare the two sets of readings.
 45,46,c1-E45a c1-E45b,Warm-up,2,,Use the marked card to locate a missing substance or energy transfer.
-46,46,c1-X46 c1-P46-X2 c1-P46-X3 c1-P46-X4 c1-P46-X5,Exit ticket,5,,Each student answers one route on a slip. Return it privately at the desk.
+46,46,c1-X46 c1-P46-X2 c1-P46-X3 c1-P46-X4 c1-P46-X5,Exit ticket,5,,Each student answers one route on a slip. Return it at the desk. Nearly and not yet explain the link again on the back in the same part.
 46,47,c1-R1 c1-R2,Warm-up,1,,Return the numbered page privately. Use the two ten-minute Together blocks after the hook.
 47,48,s04-X47,On your own,5,,Return privately in Warm-up. Separate detritus from heat and open the loop.
 48,49,s04-X48,On your own,5,,Return privately in Warm-up. Circle each whole and contrast two percentages.
@@ -146,18 +146,18 @@ from_day,to_day,what,where,minutes,error,note
 103,104,s07-X103,Warm-up,5,H,Return privately. Compare the group with an individual exception.
 104,105,s07-X104,Warm-up,5,F,Return privately. Attach the setting to the advantage.
 105,106,s07-X105,Warm-up,5,H,Return privately. Compare the group with an individual exception.
-105,106,Guided contrast F,Share,5,F,Check the limits of the habitat claim.
+105,106,Guided contrast F,Together,5,F,Use the final five minutes before independent work. Compare dry and wet settings.
 106,107,s07-X106,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
 107,108,s07-X107,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
-108,109,s07-X108,Warm-up,5,C,Return privately. Locate both forms before the change.
-108,109,Guided contrast D,Together,5,D,Trace the parental difference under common care.
-109,110,s07-X109,Warm-up,5,G,Return privately. Compare shares with denominators.
+108,109,s07-X108,Warm-up,5,C,Return privately. Locate both forms before the change. On every path a student marked only C retries s07-P109-4 in minutes 1 and 2 of the silent retry round during On your own. Check and log in minute 3. One retry per student.
+108,109,Guided contrast D,Together,5,D,Trace the parental difference under common care. On every path a student marked D or both retries s07-P109-5 in minutes 1 and 2 of the silent retry round during On your own. Check and log in minute 3. C then gets a one-line correction on the slip.
+109,110,s07-X109,Warm-up,5,G,"Return privately. Compare shares with denominators. Retry s07-P110-10 in Partners. When folded, supervise five minutes on day 109 after E109. Give two minutes for private s07-P110-1, one for the covered comparison, 90 seconds for s07-P110-10 alone and 30 to verify. Return marked slips in closed folders before day 111 without using sitting time."
 110,112,s07-X110,Groups,1,,Check privately in the second five minutes on day 110. Return the filed original with the feedback folder in the first minute on day 112.
 103,104,s07-P103-1,Warm-up,1,,Separate minute after the contrast. Return written feedback. Spot graphs. Revise on day 105 for five minutes.
 105,106,s07-P105-1,Warm-up,1,,Separate minute after the contrast. Return written feedback. Wax account. Revise on day 108 for five minutes.
 107,108,s07-P107-1,Warm-up,1,,Separate minute after the contrast. Return written feedback. Portfolio. Revise before the talk on day 109.
 111,112,s07-E1 s07-E2 s07-E3 s07-E4 s07-E5 s07-E6 s07-E7,Groups,4,,"After the first minute with the filed slip, review all component cues in the folder and choose one priority."
-112,113,s07-X112a s07-X112b s07-X112c s07-X112d,Warm-up,1,,Students use their assigned slip through the day 112 explanation. Return it in the map folder during the first minute on day 113.
+112,113,s07-X112a s07-X112b s07-X112c s07-X112d,Warm-up,1,,Return both boxes and the assigned ticket in the map folder during minute one. Mark one unresolved letter privately with a written correction. Reserve one matching retry from s07-P112-5 through s07-P112-12 separately from the maps.
 112,113,s07-R1,Launch,10,,Return maps at opening. Work alignment and motion for five minutes each. Retain flags through day 117.
 113,114,s08-X113,Warm-up,5,E,Trace the living cause.
 114,115,s08-X114,Warm-up,5,F,Cancel equal flows.
@@ -186,4 +186,6 @@ from_day,to_day,what,where,minutes,error,note
 101,102,Independent retry D,On your own,2,D,"Minutes 6 to 7 on either path. If still due, use s07-P102-6. Mark in 30 seconds and scan for 90 seconds during translation work."
 101,102,Independent retry C,On your own,2,C,"Minutes 8 to 9 on either path. If still due, use s07-P102-7. Mark in 30 seconds and scan for 90 seconds during translation work."
 102,103,Independent retry G,On your own,2,G,"First two minutes of scale preparation on both paths, even with H. Use s07-P103-6. Mark in 30 seconds and scan for 90 as scale work continues."
-105,106,Independent retry H,Launch,2,H,"If still due after Warm-up, open s07-P105-6 from the day 105 folder. Use the first two minutes on both paths in place of tracing report headings. Mark in 30 seconds and scan for 90. Leave Share for F."
+105,106,Independent retry H,Launch,2,H,"If still due after Warm-up, open s07-P105-6 from the day 105 folder. Use the first two minutes on both paths in place of tracing report headings. Mark in 30 seconds and scan for 90. Leave the last five minutes of Together for F."
+103,104,Guided contrast H,Partners,5,H,Second look if still due after Warm-up. Compare the zero in run A with the group average. On the short path use the first five minutes of On your own.
+112,113,Guided retry of one unresolved day 112 letter,Share,5,,"Use one matching item from s07-P112-5 through s07-P112-12. One minute guidance, two independent, two checking. Protect on both routes."

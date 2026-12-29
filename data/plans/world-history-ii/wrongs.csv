@@ -245,7 +245,7 @@ s03-X34,Makers contributed nothing.,,,G,Diagnose this inference once. Accept equ
 s03-X35,Nationality determines each view.,,,AB,Diagnose this inference once. Accept equivalent supported reasoning.
 s03-X35,A novel gives the complete record.,,,I,Diagnose this inference once. Accept equivalent supported reasoning.
 s03-X36,Victims caused the genocide.,,,N,Diagnose this inference once. Accept equivalent supported reasoning.
-s03-X36,Earlier losses cannot matter today.,,,U,Diagnose this inference once. Accept equivalent supported reasoning.
+s03-X36,Earlier losses cannot matter today.,,,U,Ask what might go unheard if affected families were excluded. Accept any specific inference supported by the fictional loss. Repeating the statement is insufficient. Never attribute it to actual descendants.
 s03-X37,The key proves complete obedience.,,,AC,Diagnose this inference once. Accept equivalent supported reasoning.
 s03-X37,Local choices cannot matter.,,,M,Diagnose this inference once. Accept equivalent supported reasoning.
 s03-X39,Negotiation changed nothing.,,,M,Diagnose this inference once. Accept equivalent supported reasoning.
@@ -294,16 +294,16 @@ s03-P27-d,The same factories meant France faced exactly the same rival.,,,AE,Use
 s03-P27-e,Both regions united peacefully through language alone.,,,A,Use both sets of dates to distinguish campaigning in southern Italy from wartime alignment in southern Germany.
 s03-P27-f,The cartoon settles what every nationalist wanted.,,,I,Distinguish a claim about one nation from evidence of its treatment of others.
 s03-P29-a,The enslaved people received the sales money as wages.,,,R,"Connect forced production to shipping and payment to an owner, trader or financier."
-s03-P29-b,Extra ships must be the buyers’ aim.,,,AF,Identify increased quantity demanded relative to the amount offered.
-s03-P29-c,One ship’s receipts reveal all industrial spending.,,,C,Name evidence tracking the use of proceeds.
-s03-P29-d,"Everyone chose this transaction, including the people forced to grow cotton.",,,AD,Route money from the mill through an intermediary to a seller.
+s03-P29-b,The gap stays the same because sellers offer 15 both days.,,,x,The student ignores orders when comparing them with offers. This retrieval error has no unit letter. Compare direction as well as size.
+s03-P29-c,Local mill growth tells us exactly how much of Britain’s industrial investment came from slavery.,,,C,Explain how comparing slave-trade profits with Britain's whole economy can suggest a small role while studying wider slaveholding wealth and local industry can show strong effects. Identify records linking proceeds to actual investment.
+s03-P29-d,"Everyone chose this transaction, including the people forced to grow cotton.",,,AD,Distinguish payment to the planter through the merchant from consent by people forced to grow the cotton.
 s03-P29-e,The difference is 6 because only receipts matter.,,,S,Subtract each cost from its receipts and compare the results.
-s03-P29-f,Missions could have no effect on work.,,,J,Connect a documented settlement policy to power over work or instruction.
+s03-P29-f,"The mission could only teach religion, so it could never organize work.",,,J,"Explain a way to enforce the order using a historical detail and identify testimony, reports or other evidence of residents’ responses."
 s03-P30-a,Everyone freely chose the restriction so nobody is excluded.,,,D,Identify those barred by the restriction.
 s03-P30-b,Each group must have an inherited rank.,,,E,Identify overlap as inconsistent with rigid divisions.
 s03-P30-c,Political winners inherit superior worth.,,,E,Explain a difference in control without treating it as a biological rank.
-s03-P30-d,Ships are the motive for acquiring supplies.,,,AF,Distinguish the desired outcome from an enabling resource and an argument offered in defense.
-s03-P30-e,A natural process gives the fleet permission to rule.,,,K,Name a record bearing on capacity in the chosen case.
+s03-P30-d,Ships are the motive for acquiring supplies.,,,AF,"Separate the desired outcome, an action, method or resource that could advance it, and an argument offered in defense."
+s03-P30-e,A natural process gives the fleet permission to rule.,,,K,"Name evidence that could test whether the proposed action occurred, the method was used or the capacity existed."
 s03-P31-a,Government action could never change capacity.,,,M,Connect sponsorship to a possible change in capacity.
 s03-P31-b,Both addressed the same company administration.,,,F,Distinguish resistance to company rule from criticism under the Crown.
 s03-P31-c,All domestic law disappeared.,,,F,Identify a case involving a covered foreign defendant and a plausible retained domestic decision.
@@ -334,30 +334,181 @@ s03-P35-c,The emphasis changed because the opening changed.,,,AH,Give two openin
 s03-P35-d,The essay alone proves what all organizations did.,,,I,Identify evidence from a separate source bearing on the chosen claim.
 s03-P35-e,Their dates alone determine their concerns.,,,X,Ground a plausible contrast in the two readings.
 s03-P36-a,Independence removes every outside obligation.,,,AA,Distinguish the outside claimant’s leverage from formal government.
-s03-P36-b,Defenders could make no decisions.,,,M,Connect a documented action to political capacity.
-s03-P36-c,The people resisting issued the destructive orders against themselves.,,,N,Identify the people who issued the orders.
-s03-P36-d,People under pressure simply accepted every demand.,,,W,"Distinguish resistance, seeking terms and exercising authority with a supported link."
+s03-P36-b,Defenders could make no decisions.,,,M,Explain how authority to represent Ethiopia enabled Menelik to challenge another government’s treaty interpretation.
+s03-P36-c,The people resisting issued the destructive orders against themselves.,,,N,Distinguish Ovaherero and Nama resistance from the German general’s choice to issue destructive orders. Support each side with chronology evidence.
+s03-P36-d,People under pressure simply accepted every demand.,,,W,"Show Ovaherero and Nama resistance in 1904. Mark negotiations during the uprisings unknown. Credit Ovaherero chiefs with authority over internal disputes under the 1885 treaty only as documented then. Classify Ethiopian resistance, negotiation and governing. Link two Ethiopian actions and contrast the chiefs’ limited jurisdiction with Ethiopian independence using evidence."
 s03-P36-e,Earlier dispossession has no relevance now.,,,U,Connect the recorded loss to a possible purpose without assigning one view to all.
-s03-P36-f,One account must be worthless because its focus differs.,,,I,Contrast the treaty dispute with evidence about leadership connections.
-s03-P37-a,Defeat ends every possible response.,,,M,Give a specific action showing that even people facing loss could make decisions.
+s03-P36-f,One account must be worthless because its focus differs.,,,I,"Contrast the accounts’ emphasis with an accurate detail about leadership, decisions or military outcomes from each."
+s03-P37-a,Defeat ends every possible response.,,,M,Identify the residents’ market decision and explain why losing the fort did not settle that choice.
 s03-P37-b,History challenges history.,,,AH,Identify a relevant source with a specific counterexample to the initial claim.
-s03-P37-c,Weapons made resistance pointless.,,,M,"Use dated maps, accounts and both writers to connect causes, compare responses and address an objection."
+s03-P37-c,Weapons made resistance pointless.,,,M,"Explain how a motive, a means and a public justification interacted. Defend a claim with evidence from both dated maps, historical accounts, Kipling and Tagore. Compare regional responses and answer a counterclaim."
 s03-P37-d,Both governments were replaced by identical colonial administrations.,,,F,Use both dated records to connect authority to fiscal or commercial constraints. Include both responses and Japan’s limiting case.
 s03-P37-e,Naming India is enough.,,,Q,Compare the two cells against both means with data and qualify causation.
-s03-P37-f,The two traditions supplied identical techniques.,,,P,"Connect casts and classification to scholarship, looting and display to authority, and both traditions to distinct changes in painting."
+s03-P37-f,The two traditions supplied identical techniques.,,,P,"Link access to both objects to archaeological interpretation and anthropological classification. Explain the catalog’s audience, interpretive authority and an acquisition problem. Connect each tradition to a named movement and a distinct painting choice."
 s03-P37-g,Just restate the conclusion.,,,AH,Ask about specific missing evidence or reasoning without supplying a solution.
 s03-P39-a,Receiving an order is the same as having the means to fill it.,,,AF,Identify a step that requires financing.
 s03-P39-b,The pact left the two governments separate forever.,,,AE,Show the combined territory and explain a change in bargaining power or another supported effect.
 s03-P39-c,Both valleys have exactly the average conditions.,,,Q,Compare rain and language in both valleys with the combined values. Separate variation from authority.
 s03-P39-d,Transport proves inherited rank.,,,E,Relate a means to an aim and limit the inference with evidence.
 s03-P39-e,Everyone chose the lessons freely.,,,D,"Identify compulsion, authority and a plausible beneficiary."
-s03-P39-f,The growers won nothing.,,,M,Distinguish the exemption from wider changes in government or trade.
+s03-P39-f,The growers won nothing.,,,M,"Distinguish foreign control of export purchase prices from exempt local sales. The local price setter is unknown. Local courts continue, but wider government control is unspecified."
 s03-P39-g,A named donor proves consent.,,,O,Distinguish donation from design and identify the gap in permission.
-s03-P39-h,Placement and form are identical.,,,P,Describe one difference between placement and form.
-s03-P39-i,The square proves every order was obeyed.,,,AC,Limit each conclusion to its evidence.
+s03-P39-h,Placement and form are identical.,,,P,Identify the three stars along the left edge and the shift from a round base to six flat faces. Use both to limit the copying claim.
+s03-P39-i,The square proves every order was obeyed.,,,AC,"List only claim 2. Everyone can petition but only owners vote. Output doubled at unchanged pay, leaving purchasing power unknown. Direct rule on a map cannot establish compliance."
 s03-P39-j,Production proves better lives because output grew.,,,AH,Name a record relevant to the chosen distinction.
 s03-P27-g,No ally was needed because everyone spoke Italian.,,,A,Identify France as the ally.
 s03-P27-h,A shared language already gave them one government.,,,A,Identify shared customs or trade rules.
 s03-P27-i,In 1848 shared language united both countries peacefully.,,,A,"Match the Italian revolts of 1848, Lombardy in 1859, the southern campaign in 1860 and the kingdom in 1861. Match Prussia’s victory over Austria in 1866 and German union in 1871. Accept short labels and empty cells where evidence is absent."
 s03-P31-g,Both the Taiping conflict and self-strengthening began after 1895.,,,x,"Draw the 1850 to 1864 span across 1857. Place the start of self-strengthening in the 1860s, before Japan acquired Taiwan in 1895."
 s03-P35-f,I would lead with wealth because it is about wealth.,,,AH,Select a detail from the essay and explain how it helps a reader investigate wealth.
+s03-P39-k,My original claim still stands because I already wrote it.,,,AH,"Support a retained claim, a complete replacement or a first defensible explanation after a blank with a relevant detail."
+s03-P28-a,The old color must stay forever.,,,B,Replace the old ruler’s symbol with an independent status for 1832.
+s03-P28-b,The land grows when the map grows.,,,H,Match both dated symbols and plot the crossing in southeastern Brazil. Distinguish increased detail from unchanged territory.
+s03-P28-c,The point changed countries when the map got larger.,,,H,Locate the crossing in Brazil and describe a visible detail in the closer view. Accept finer placement against the labeled grid than on the world map.
+s03-P28-d,The Cuban route ends in Europe.,,,AG,"Accept schematic links to Cuba in the Caribbean, India in South Asia and the southern Vietnamese provinces and Cambodia in Southeast Asia. No exact shipping lane is required."
+s03-P28-e,The island name explains both patterns.,,,Q,Compare East with West or Center on both tree cover and language share. Explain which local differences the world ranges hide.
+s03-P28-f,The 1810 map settles every later claim.,,,B,Relate the later political purpose and approximate date to the claim and distinguish the earlier geographic reference.
+s03-P28-g,The empire must decide every dispute because it has one symbol.,,,AC,Use the northern order as evidence of direct outside rule and the southern decision as evidence of retained local authority.
+s03-P28-h,Brazil was still Portuguese at the later date.,,,B,Place independence in 1822 between 1810 and about 1890.
+s03-P28-i,Why does the map prove the whole area obeys one order?,,,AC,Accept a question that asks what the broad map could conceal within one area.
+s03-P29-g,Brazil kept the same ruler throughout.,,,B,Distinguish Portuguese rule in 1810 from independence in 1822 and by the later date.
+s03-P29-h,The larger view adds land.,,,H,Use both bars to distinguish unequal drawn lengths from the same ground distance.
+s03-P29-i,Both islands belong in Europe.,,,AG,"Find Cuba in the Caribbean, then mark northern Algeria under France on the Mediterranean."
+s03-P29-j,Both places must equal the average.,,,Q,"Compare each cell with both means. The coast is 140 mm and 12 percentage points above, the interior that far below."
+s03-P29-k,The symbol already proves everyone complied.,,,AC,Identify evidence of how an order was enforced or resisted in a particular place.
+s03-P30-f,The voyage accounts for all industrial funds.,,,C,Name two distinct plausible sources without assuming their contributions.
+s03-P30-g,It must still earn a profit.,,,V,Find the original gain and revised loss.
+s03-P30-h,Competition began in 1890.,,,T,Date the earlier competition for Atlantic harbors and later competition for coal access.
+s03-P30-i,How many ships were there?,,,AF,Frame a question about motives for expansion.
+s03-P30-j,All 740 units are profit.,,,S,Explain that only 230 units remain as net gain because the 510 in expenses must come out of the 740 in receipts.
+s03-P29-d,"The mill pays the merchant, who pays the planter. The whole payment is profit.",,,S,Trace payment from the mill through the merchant to the planter selling the cotton. Explain that payment alone cannot establish profit because receipts must exceed costs.
+s03-P29-l,Having ships was the goal of expansion.,,,AF,Name a desired gain and explain how an action or resource could help obtain it.
+s03-P30-k,Public support proves that conquest was right.,,,K,"Explain how support could help a ruler carry out or defend expansion. Accept plausible links to acceptance, cooperation, resources or reduced opposition."
+sC-E40a,"The American and French revolutions came first, so those two belong together.",,,A,"Compare all three on a cause, a goal and a result each. Use the comparisons to justify any pair."
+sC-E40b,The canal was authorized in 1759 and 1760. Those dates settle the ranking.,,,A,Rank the leading cause against alternatives with reasons. Connect all four kinds of cause and farming to growth. Use specific evidence from both named records in two linked paragraphs. Accept any supported ranking.
+sC-E40c,I disagree because my source is right.,,,A,"State a competing ranking, support it with relevant evidence and answer it by reasoning about relative weight. Accept a justified revision."
+sC-E40d,Every coin from selling sugar paid for spinning equipment.,,,S,"Connect forced production, sale receipts less costs and possible investment in textile capacity. Limit the claim to what C can establish. No exact sum required."
+sC-E41a,"England is between the other dots, so I have explained both patterns.",,,Q,Use numbers to rank the three districts for each measure and compare all zones with the English summary. Identify a concealed difference and explain why a cause is or is not established.
+sC-E41b,More mills prove that all new residents came for factory jobs.,,,K,Compare both flows or their net balances in both years. Judge the change with figures. Accept either interpretation of attraction if qualified.
+sC-E41c,Only mill growth could have created these jobs.,,,K,Compare middle-class occupations against all jobs in both years and limit what employment figures show. Exact percentages are optional.
+sC-E41d,The mills alone caused both gaps to widen.,,,K,Use both dates for each absolute difference and compare directions. Accept equivalent calculations.
+sC-E41e,More smoke proves that the mills caused every smoky day.,,,K,Relate mill counts to smoke measurements across dates and explain why attribution is limited.
+sC-E41f,More mills automatically gave all poor households better housing.,,,K,Judge change for poor households using both housing indicators and both dates. Allow different weights.
+sC-P42a,Population growth proves that migrants came for jobs.,,,K,Give the direction and size of the balance or an equivalent statement.
+sC-P42b,The names Ash and Elm sound alike.,,,A,"Use the three records to compare a trigger, an aim and a result for each. Justify any pair."
+sC-P42c,All 158 coins were profit.,,,S,"Rank a cause using all four factors, reply to an evidenced alternative and link forced production to sales, costs and possible investment with a limit."
+sC-P42d,Naming Ridge and Bay tells us the pattern.,,,Q,Compare the two measures across regions and inside Ridge with figures. Explain a causal limit.
+sC-P42e,Kilns alone caused every change.,,,K,Interpret both dates for all six measures and justify a mixed or weighted conclusion. Identify a reason why attribution is uncertain.
+sC-P42f,A second copy of my opinion settles it.,,,A,Name relevant new evidence and explain its effect on the conclusion.
+sC-X42,The district pattern proves flooding caused every absence.,,,K,Identify shared interpretation and competing explanations. Compare attendance and flooding between districts and within Dock. Use the pattern to assess either proposed cause through a plausible mechanism with an evidence limit.
+sC-X42,"The districts are called Dock and Hill, which explains the contrast.",,,Q,Compare both values on both maps before drawing a conclusion.
+sC-X42,I agree with the first historian because an expert said it.,,,A,Identify what both accept and what each thinks caused the difference.
+sC-P42g,They must both blame the toll because both saw the decline.,,,K,Mark the decline in crossings and distinguish the fee explanation from the route explanation.
+s04-X43,Dates forced every choice.,,,A,Only for this misconception. Record a carried error once.
+s04-X44,Alliances declared war immediately.,,,A,Only for this misconception. Record a carried error once.
+s04-X45,Trenches prevented all casualties.,,,B,Only for this misconception. Record a carried error once.
+s04-X46,Only Europeans served.,,,C,Only for this misconception. Record a carried error once.
+s04-X46,Service guaranteed political equality.,,,S,Only for this misconception. Record a carried error once.
+s04-X47,Printing proves obedience.,,,K,Only for this misconception. Record a carried error once.
+s04-X47,The rise proves the appeal worked.,,,H,Only for this misconception. Record a carried error once.
+s04-X48,No count means no evidence.,,,H,Only for this misconception. Record a carried error once.
+s04-X49,The denial cancels the testimony.,,,D,Only for this misconception. Record a carried error once.
+s04-X50,Versailles ended all three,,,E,Only for this misconception. Record a carried error once.
+s04-X50,Nobody survived,,,F,Only for this misconception. Record a carried error once.
+s04-X51,The proposal fixed today's borders,,,O,Only for this misconception. Record a carried error once.
+s04-X51,All reforms happened in 1919,,,V,Only for this misconception. Record a carried error once.
+s04-X51,The boundary repaired the land,,,P,Only for this misconception. Record a carried error once.
+s04-X52,All governments drafted equally,,,U,Only for this misconception. Record a carried error once.
+s04-X52,Signing guaranteed membership,,,G,Only for this misconception. Record a carried error once.
+s04-X53,Only Spain was affected,,,N,Only for this misconception. Record a carried error once.
+s04-X53,The treaty created modernism,,,M,Only for this misconception. Record a carried error once.
+s04-X54,The most famous author settles it,,,H,Only for this misconception. Record a carried error once.
+s04-X55,Verification proves every conclusion,,,H,Only for this misconception. Record a carried error once.
+s04-X55,Displays cannot be wrong,,,I,Only for this misconception. Record a carried error once.
+s04-X56,One harsh term guarantees war,,,Q,Only for this misconception. Record a carried error once.
+s04-X56,The rule proves environmental recovery,,,P,Only for this misconception. Record a carried error once.
+s04-X58,Competition forced a boycott,,,A,Only for this misconception. Record a carried error once.
+s04-X58,Copying the correction is enough,,,H,Only for this misconception. Record a carried error once.
+s04-E1,Alliances compelled war.,,,A,Only for this misconception. Record a carried error once.
+s04-E2a,Trenches prevented every death.,,,B,Only for this misconception. Record a carried error once.
+s04-E2b,Only European soldiers served.,,,C,Only for this misconception. Record a carried error once.
+s04-E2b,Service conferred equal rights.,,,S,Only for this misconception. Record a carried error once.
+s04-E2b,America entered because troops had already arrived.,,,H,Only for this misconception. Record a carried error once.
+s04-E2c,Every service was voluntary.,,,Y,Only for this misconception. Record a carried error once.
+s04-E2c,Posters prove consent.,,,K,Only for this misconception. Record a carried error once.
+s04-E2c,Rations sent civilians into combat.,,,J,Only for this misconception. Record a carried error once.
+s04-E2,Everyone fought in trenches.,,,J,Only for this misconception. Record a carried error once.
+s04-E3,One treaty ended all empires.,,,E,Only for this misconception. Record a carried error once.
+s04-E3,Terms restored production instantly.,,,P,Only for this misconception. Record a carried error once.
+s04-E3,No writers survived.,,,F,Only for this misconception. Record a carried error once.
+s04-E3,Versailles invented modernism.,,,M,Only for this misconception. Record a carried error once.
+s04-E3,Every later change was inevitable.,,,Q,Only for this misconception. Record a carried error once.
+s04-E3a,Signing repaired every factory.,,,P,Only for this misconception. Record a carried error once.
+s04-E3b,Nobody of that age survived.,,,F,Only for this misconception. Record a carried error once.
+s04-E3c,Versailles ended all three in 1919.,,,E,Only for this misconception. Record a carried error once.
+s04-E3d,All reforms came in 1919.,,,V,Only for this misconception. Record a carried error once.
+s04-E3d,New letters gave everyone equal rights.,,,W,Only for this misconception. Record a carried error once.
+s04-E3e,All territories governed themselves immediately.,,,U,Only for this misconception. Record a carried error once.
+s04-E3e,The 1916 proposal fixed every border.,,,O,Only for this misconception. Record a carried error once.
+s04-E3f,Descendants share guilt.,,,L,Only for this misconception. Record a carried error once.
+s04-E3f,Denial cancels the evidence.,,,D,Only for this misconception. Record a carried error once.
+s04-E3f,One witness speaks for every group.,,,H,Only for this misconception. Record a carried error once.
+s04-E3f,No Armenian community survived.,,,T,Only for this misconception. Record a carried error once.
+s04-E3g,All governments negotiated equally.,,,U,Only for this misconception. Record a carried error once.
+s04-E3g,Versailles covered every defeated power.,,,X,Only for this misconception. Record a carried error once.
+s04-E3h,Only Spain experienced influenza.,,,N,Only for this misconception. Record a carried error once.
+s04-E3h,Illness affected armies alone.,,,J,Only for this misconception. Record a carried error once.
+s04-E3i,Versailles created modernism.,,,M,Only for this misconception. Record a carried error once.
+s04-E4,Germany drafted equally.,,,U,Only for this misconception. Record a carried error once.
+s04-E4,Harsh terms guaranteed war.,,,Q,Only for this misconception. Record a carried error once.
+s04-E4a,Signing bound America automatically.,,,G,Only for this misconception. Record a carried error once.
+s04-E4b,New authority healed the landscape.,,,P,Only for this misconception. Record a carried error once.
+s04-E4b,A photograph proves future pollution.,,,H,Only for this misconception. Record a carried error once.
+s04-E5a,The printed argument proves itself.,,,H,Only for this misconception. Record a carried error once.
+s04-E5b,Every original record proves every burden.,,,H,Only for this misconception. Record a carried error once.
+s04-E5c,Displays always beat prose.,,,I,Only for this misconception. Record a carried error once.
+s04-E5d,Experts guarantee complete accuracy.,,,H,Only for this misconception. Record a carried error once.
+s04-E1a,The alliance itself was the assassination.,,,A,Only for this misconception. Record a carried error once.
+s04-P43w,Officials had no choice.,,,A,Only for this misconception. Record a carried error once.
+s04-P43a,One starting event explains every later case.,,,A,Only for this misconception. Record a carried error once.
+s04-P43b,Joining a group forced a declaration.,,,A,Only for this misconception. Record a carried error once.
+s04-P44w,One missing link prevents every alternative.,,,A,Only for this misconception. Record a carried error once.
+s04-P44a,An alliance itself triggered war automatically.,,,A,Only for this misconception. Record a carried error once.
+s04-P44b,Governments had no choices.,,,A,Only for this misconception. Record a carried error once.
+s04-P45w,An extra machine proves higher output.,,,H,Only for this misconception. Record a carried error once.
+s04-P45a,All fronts had identical terrain.,,,R,Only for this misconception. Record a carried error once.
+s04-P45b,A trench made movement harmless.,,,B,Only for this misconception. Record a carried error once.
+s04-P46w,Equal distances always need identical square counts.,,,H,Only for this misconception. Record a carried error once.
+s04-P46a,No Asian groups served.,,,C,Only for this misconception. Record a carried error once.
+s04-P46b,Uniforms guaranteed voting rights.,,,S,Only for this misconception. Record a carried error once.
+s04-P47w,The unchanged value is the steepest rise.,,,H,Only for this misconception. Record a carried error once.
+s04-P47a,An appeal records consent.,,,K,Only for this misconception. Record a carried error once.
+s04-P47b,An upward line identifies the cause.,,,H,Only for this misconception. Record a carried error once.
+s04-P48w,The clerk made an independent observation.,,,H,Only for this misconception. Record a carried error once.
+s04-P48a,The publisher witnessed the departure.,,,H,Only for this misconception. Record a carried error once.
+s04-P49w,A title proves impartiality.,,,H,Only for this misconception. Record a carried error once.
+s04-P49a,Denial makes history unknowable.,,,D,Only for this misconception. Record a carried error once.
+s04-P49b,No community survived.,,,T,Only for this misconception. Record a carried error once.
+s04-P50w,Changing rulers changes every rule.,,,E,Only for this misconception. Record a carried error once.
+s04-P50a,A single treaty ended all empires.,,,E,Only for this misconception. Record a carried error once.
+s04-P50b,The settlement immediately cleared the streets.,,,P,Only for this misconception. Record a carried error once.
+s04-P51w,A boundary fixes every language area.,,,O,Only for this misconception. Record a carried error once.
+s04-P51a,The secret plan fixed every border.,,,O,Only for this misconception. Record a carried error once.
+s04-P51b,New lines prove environmental improvement.,,,P,Only for this misconception. Record a carried error once.
+s04-P52w,The governor alone can bind the council.,,,G,Only for this misconception. Record a carried error once.
+s04-P52a,Signature guarantees participation.,,,G,Only for this misconception. Record a carried error once.
+s04-P52b,Every signed rule enforces itself.,,,G,Only for this misconception. Record a carried error once.
+s04-P53w,The outer frame proves identical arrangements.,,,H,Only for this misconception. Record a carried error once.
+s04-P53a,Only Spain was affected.,,,N,Only for this misconception. Record a carried error once.
+s04-P53b,All experiments came after Versailles.,,,M,Only for this misconception. Record a carried error once.
+s04-P54a,A ruler's stated reason proves the only motive.,,,H,Only for this misconception. Record a carried error once.
+s04-P54b,Missing direct evidence proves the conversation never happened.,,,H,Only for this misconception. Record a carried error once.
+s04-P55w,A title guarantees a true account.,,,I,Only for this misconception. Record a carried error once.
+s04-P55a,The display must be right because it has panels.,,,I,Only for this misconception. Record a carried error once.
+s04-P55b,Expert verification proves everyone consented.,,,H,Only for this misconception. Record a carried error once.
+s04-P58w,The order proves obedience.,,,H,Only for this misconception. Record a carried error once.
+s04-P58a,Competition alone fixed the date.,,,A,Only for this misconception. Record a carried error once.
+s04-P58b,A leaflet proves consent.,,,K,Only for this misconception. Record a carried error once.
+s04-P58c,Authorization completed the repairs.,,,P,Only for this misconception. Record a carried error once.
+s04-P58d,One log proves all roads reopened.,,,H,Only for this misconception. Record a carried error once.
+s04-P56a,Any harsh term guaranteed war.,,,Q,Only for this misconception. Record a carried error once.

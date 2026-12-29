@@ -94,3 +94,25 @@ day,idea,kind,note
 93,One remaining length has two uses.,hidden,It is both a rectangle edge and the distance available for repeated intervals.
 94,A remainder can count loose objects or be divided among all the pieces.,hidden,Check the requested unit before deciding what to do with the remainder.
 95,A later calculation can be sound even when its starting value is wrong.,hidden,Trace the first change in value before judging the next operation.
+96,Six as a length or a count,hidden,Equal totals can hide different jobs for the same numeral.
+97,Allowed inputs and successful trials,hidden,Permission to try a value does not guarantee a true statement.
+98,Two changes that preserve balance,moves,Both pans lose the same amount or split into equally many shares.
+99,Dividing by a number below one,hidden,The original amount includes more fifths than the given part.
+100,Counting part of a group,hidden,The leftover amount is compared with one full group.
+101,A grouped sum as one factor,hidden,The inner plus joins terms inside a single factor.
+102,The printed part and the whole order,hidden,The only count given can describe a fraction of the order.
+103,One letter in two roles,hidden,An allowed range in a rule can narrow to one solution.
+104,One matching pair of results,hidden,An untested value may still separate the expressions.
+105,Moving a partition,moves,Each area changes while the outside rectangle stays fixed.
+106,Matching terms separated by a constant,hidden,Reordering preserves each term and exposes the matching variable units.
+107,A common side in both areas,hidden,Both terms must be divided by the common side to recover the widths.
+108,Copying an entire collection,moves,Each copy contains all the dots from the preceding step.
+109,An outside multiplier and a grouped base,hidden,A factor outside the base appears only once.
+110,Counting square and cubic units,hidden,The exponent controls the units as well as the number.
+111,An extra copy of a factor,hidden,Grouping changes how often a factor occurs.
+112,Two roles in a single row,hidden,The same row holds a chosen input and a resulting output.
+113,Reading two different interval sizes,moves,One row becomes a point by two moves on different scales.
+114,A positive height at input zero,picture is enough,A graph can start above zero even when the input is zero.
+115,How the gap in pay builds over time,picture is enough,A difference between two hourly changes accumulates across the same number of hours.
+116,One letter with two different jobs,hidden,An equation can restrict a letter that was free to take several values in an expression.
+117,Whether a changed method survives a fresh example,hidden,A changed answer may hide an unchanged method.

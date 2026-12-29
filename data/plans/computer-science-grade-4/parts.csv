@@ -1,0 +1,5 @@
+code,part,verb,text,stretch,unit
+E4-SYS-HW-12,repair,apply,"Find a fault, make a safe change and repeat the test",1,1.1
+E4-SYS-NT-14,compare,compare,Compare wired and wireless links and justify a choice,1,1.1
+E4-SYS-SE-13,protect,distinguish,Separate identity checks from permissions and explain protection,1,1.1
+E4-SYS-IM-15,trace,explain,"Trace device life, explain resource and waste effects and link an action",1,1.1

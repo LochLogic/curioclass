@@ -7,9 +7,9 @@ credit: ours
 ---
 # Teacher key for course-level check 1 and its response days
 
-Keep this guide private. Students work without earlier notes, models or keys during both sittings. Release feedback after makeups. Use the same three judgments throughout. Mark has it for the evidence described, nearly for a sound but incomplete link and not yet for an absent or mistaken link. Judge reasoning, including accurate alternatives in other words. A carried mistake counts once. Each numbered entry gives a sample, the evidence needed and a short cue to write beside a gap.
+Keep this guide private. Students work without earlier notes, models or keys during both sittings. Give feedback out of the hearing of anyone still making up a sitting. Use the same three judgments throughout. Mark has it for the evidence described, nearly for a sound but incomplete link and not yet for an absent or mistaken link. Judge reasoning, including accurate alternatives in other words. A carried mistake counts once. Each numbered entry gives a sample, the evidence needed and a short cue to write beside a gap.
 
-For day 48, group by the first missing link in origin, causes and principles, or competing explanations. For day 49, group by the first gap in branch duties and checks (1, 2, 7, 8), lawmaking and parties (3 to 6) or levels and countries (9 and 10). Mark further gaps in the margin too. Give sound writers a cue to qualify a claim.
+For day 48, group by the first missing link in origin, causes and principles, or competing explanations. For day 49, group by the first gap in branch duties and checks (1, 2, 7, 8), lawmaking and parties (3 to 6) or levels and countries (9 and 10). Mark further gaps in the margin too. Give sound writers a cue to qualify a claim. For exit ticket 50, group by the missing link, the appeal’s purpose or the competing detail.
 
 ## Day 48
 
@@ -133,6 +133,6 @@ For day 48, group by the first missing link in origin, causes and principles, or
 
 ## Source notes
 
-The first sitting uses the Virginia Convention’s May resolution. The Lee resolution is for day 50 only. See the Declaration of Independence for the principles and grievances. Accept the common good and limited government as interpretations supported by the argument.
+The first sitting uses the Virginia Convention’s May resolution. Its complaint about the royal governor is the enslavers’ view. Accept it as evidence of the danger the writers stressed, or as a limit, since they spoke of protection while holding people in slavery. The Lee resolution is for day 50 only. See the Declaration of Independence for the principles and grievances. Accept the common good and limited government as interpretations supported by the argument.
 
 For the ink plan use the separation argument discussed in Federalist 47, Articles I to III of the US Constitution and the account of judicial review in Marbury. For parties and procedure use the House leadership and legislative guides, the Senate committee guide and the congressional reports on floor leaders and amendments between houses. For administration use the executive and state and local guides. For Britain use Parliament’s accounts of government, confidence and sovereignty and the English council service list. All local grants and disputes described on the sheets are made up.

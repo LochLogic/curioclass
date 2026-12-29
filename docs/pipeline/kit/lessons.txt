@@ -55,6 +55,7 @@ Keys
 7. A key in one section never contradicts a key in an earlier one. Search items.csv for the same place, person or idea.
 41. Work each question on the printed page, with its picture, grid and lines: the answer fits the space, the picture shows what the key says, and the direction names every blank. The key asks for nothing the prompt does not ask, and accepts other true reasons.
 58. When a question asks for a drawing, table or model, leave open space for it: put {tall} or a blank box or grid under the question, big enough for every part asked. Ruled lines alone are a hard fault. A slip or sheet that goes back to its student has a name line.
+66. You cannot see the printed sheet, so type only what prints as typed. A line that starts with a plus sign or a dash and a space becomes a bullet: put plus and minus signs, card faces and element squares in a table. Anything students cut out has its own sheet with one item to a cell, and cutting time in the preparation minutes.
 64. Sizes that worked in print: a grid students plot on is about 3 inches wide, a long division has a box at least 2 inches tall, and an answer in words gets full-width lines, never a blank under 3 inches. Two long divisions with three or more digits need 8 minutes on an exit.
 57. In items.csv the steps cell says "Needed for has it:" and lists only what the question asks for. Anything true but unasked goes after "| Extra, never required:". A copy of the model answer is not a key.
 
@@ -77,3 +78,4 @@ Files
 17. Before using a script from an earlier job, read what it writes. Your last message lists every file you changed, and any outside your job is named first.
 51. Search the files you saved for garbled marks (an a with a hat where a quotation mark should be) and mend them. They print.
 32. In sources.csv the rights cell starts with one of these, spelled this way: public domain, CC BY, CC0, ours, paraphrase only. The detail follows ("public domain in the US, published 1911"; "paraphrase only. Reference page, no text copied"). use is teach, exit, reserved, packet or background; a page only the teacher checks is background.
+65. After a missed exit the next day holds one repair, five minutes, for the largest group. Everyone else gets a one-line correction written on their own slip. A student gets at most one retry, inside a named part of the next day. Never plan before-class or after-class sessions as the way a miss is repaired, and never list more than two handback slots for one exit.
