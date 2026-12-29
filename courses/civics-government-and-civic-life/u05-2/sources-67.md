@@ -16,6 +16,8 @@ Sort by purpose. A sketch stays in a drawer. A volunteer tutors at a community c
 
 A grant provides funds. A charter sets rules for governing.
 
+Notebook • For each case, identify who benefits, who decides and a detail supporting your classification. Change one aim. Defend a different classification. Check each reason against the facts.
+
 Calendar • Name each role and explain its contribution. Underline a choice and box a conditional duty.
 
 | Entry | Role | Contribution |

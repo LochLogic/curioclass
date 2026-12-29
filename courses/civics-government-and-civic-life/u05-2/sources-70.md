@@ -22,7 +22,9 @@ Invented for practice. An independent student group discusses armbands. One memb
 
 Mark a claim worth testing.
 
-Try again • An assembly takes written comments only. Pat cannot attend. Jo wants to question speakers on the spot. How might their interests differ? Most favor publishing every attendee’s private messages. What limits should they consider?
+Notebook • Explain each speaker’s interest. Propose and justify a different evidence test for each. Explain what neither account establishes.
+
+Try again • An assembly accepts written comments only, including letters sent by mail before the meeting. Pat cannot attend. Jo wants to question speakers on the spot. How might their interests differ? Most favor publishing every attendee’s private messages. What limits should they consider?
 
 Private folder number __________
 

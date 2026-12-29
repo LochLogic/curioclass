@@ -27,6 +27,8 @@ F. Members elect the studio board.
 
 Link each idea to a clause and explain the fit. Which best protects choice?
 
+This clause protects ____________________ because ______________________________.
+
 | Value | Clause | Reason |
 |---|---|---|
 | Liberty | ________ | ________ |
