@@ -7,8 +7,8 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # Evidence 63 b
 
-French civil commissioners, 1793, Michigan timeline. Colonial emancipation measures sought insurgent support.
+Sonthonax, proclamation, northern Saint-Domingue, August 29, 1793. Article II declares enslaved people free with French citizenship rights.
 
-Saint-Domingue constitution, 1801, article 3. The text rules out slavery permanently in the territory.
+Duke University history, drawing on historian David Geggus. In August 1793 the commissioner abolished slavery in the north. Other regions followed.
 
-Original summaries of historical records.
+Summaries.

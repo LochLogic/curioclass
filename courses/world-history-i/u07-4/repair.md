@@ -11,7 +11,9 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 
 ## Rule and time
 
-**A** [[s07-P109-2]]
+**A chronology** [[s07-P109-2]]
+
+**A frontier** [[s07-P109-23]]
 
 **B** [[s07-P109-6]]
 

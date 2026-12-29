@@ -5,7 +5,7 @@ unit: 16.1
 stretch: 16
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Send home on day 359.
+teacher_note: Send home on day 359. The Spanish is unchecked. Ask a Spanish reader to check it first.
 ---
 # Using the land
 
