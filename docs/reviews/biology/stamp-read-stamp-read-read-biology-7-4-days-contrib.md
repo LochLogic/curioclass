@@ -3,15 +3,15 @@ Line: days biology 106-110
 
 Claude contributor read, 2026-12-28, not a final read. Days 106 to 110, the five pieces, the plan and the rows were read cold and every question was worked against its key before the Codex reports were opened. The same reader made the fixes and re-read the changed text.
 
-Count as first found, section and days together: 5 FIRM, all fixed. Named by the last check and still there, 0. Made by a fix, 2. Never named, 3.
+Count as first found, section and days together: 5 FIRM, all fixed. Named by the last check and still there, 0. Made by a fix, 3. Never named, 2.
 
 | file | FIRM or SOFT | kind | what was wrong | the fix |
 |---|---|---|---|---|
 | `d107.md` to `d110.md`, `portfolio.md`, plan, `s07-P107-1`, `sources.csv`, `ledger.csv` | FIRM, fixed | facts | Used the human, roe deer and lizard figures first and the invented series only as a fallback. No one has opened those figures. Made by the round 1 fix | Amber and Blue, invented for practice, everywhere |
-| `d109.md`, plan, `handbacks.csv` | FIRM, fixed | promises | Every student did two returned retries, C and D, in one silent round. Made by the round 1 fix | One each, by the letter on the ticket. Both marked takes D, with a one-line correction for C. The last two minutes go to the student's own account |
+| `d109.md`, plan, `handbacks.csv` | FIRM, fixed | promises | Every student did two returned retries, C and D, in one silent round. Made by the round 2 fix | One each, by the letter on the ticket. Both marked takes D, with a one-line correction for C. The last two minutes go to the student's own account |
 | `d107.md`, plan | FIRM, fixed | clock | Thirty seconds to read a full account with a figure, write a cue and log it. Not honest. Never named | One minute each, 40 minutes printed. The page names what is read closely and what is glanced at |
 | `d109.md`, plan | FIRM, fixed | clock | Four listeners in each group had no task for four of their five minutes. Never named | They note one record each speaker used and what it showed |
-| `d110.md`, plan | FIRM, fixed | promises | Teach and home read a "table" or "saved model table" that no page or earlier day makes. Never named | The class model saved on day 108. Day 108 now says to save it |
+| `d110.md`, plan | FIRM, fixed | promises | Teach and home read a "table" or "saved model table" that no page or earlier day makes. Made by the round 1 and 2 fixes | The class model saved on day 108. Day 108 now says to save it |
 | `d107.md`, `d108.md` | SOFT, fixed | other | Partners gave feedback with no model of a good cue or answer | One modeled cue and one modeled answer, on the nectar report |
 | `d106.md`, `d110.md` | SOFT, fixed | clock | Thin work for the rest of the class during a five-minute group | Named written tasks |
 | `d108.md` | SOFT, fixed | other | The clip was not in materials | Added |
