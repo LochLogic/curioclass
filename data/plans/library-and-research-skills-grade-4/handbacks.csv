@@ -76,6 +76,7 @@ from_day,to_day,what,where,minutes,error,note
 14,15,sC-E14-9,repair,0,F,One packet. Act on the marked line in the opening and revise in Groups. Start once from each kind.
 14,15,sC-E14-10,repair,0,G,One packet. Act on the marked line in the opening and revise in Groups. Follow the listing through to a specific finding.
 14,15,sC-E14-11,repair,0,H,One packet. Act on the marked line in the opening and revise in Groups. Replace praise with what the route let you do.
+12,15,s02-E1 s02-E2 s02-E3 s02-E4 s02-E5 s02-E6 s02-E7 s02-E8,fresh try,3,,Groups 3 and 4 only. Revise the flagged line beside the first marks before the retry opens.
 15,16,sC-X15a,Warm-up,2,A,One assigned retry. Use the private cue and change that step. Choose one feature and link both questions to it.
 15,16,sC-X15b,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Offer a possible answer.
 15,16,sC-X15c,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Follow the need to the right source.

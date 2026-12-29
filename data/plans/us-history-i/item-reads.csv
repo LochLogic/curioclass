@@ -1,4 +1,14 @@
 item_id,task,key,run,date,pages
+C1-E1,2bded13f1250bc9f,552b5fde8670ff0b,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d048.md=be3b0c44298fc1c14.ddcfcce42653c6d3
+C1-E2,a23c36b917331317,701d36dfaa773072,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d048.md=be3b0c44298fc1c14.ddcfcce42653c6d3
+C1-E3,1ede1a6ddbafb1ab,c4069f33660baaa3,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d048.md=be3b0c44298fc1c14.ddcfcce42653c6d3
+C1-E4,c09fed93c84036c4,b561dfcb14dc22de,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d048.md=be3b0c44298fc1c14.ddcfcce42653c6d3
+C1-E5,0c00180cff107ce6,879e61c6cd2945be,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d048.md=be3b0c44298fc1c14.ddcfcce42653c6d3
+C1-E6,f437cd9093fbcebe,a0d4ec865b3a7031,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d048.md=be3b0c44298fc1c14.ddcfcce42653c6d3
+C1-E7,b10d9bfe669097e2,40e3e7dda654e7ec,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d048.md=be3b0c44298fc1c14.ddcfcce42653c6d3
+C1-E8,d5fefa44e07f10ad,4150348806cc84b6,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d049.md=be3b0c44298fc1c14.fd0aca4ace71289c
+C1-E9,9ddac5860245ac77,15c1f3759dd8c66e,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d049.md=be3b0c44298fc1c14.fd0aca4ace71289c
+C1-X50,1072eef6edc39bfa,f3e67eb9610cfc52,us-history-i-uc-20261228-1,2026-12-28,
 s01-E1,16832f25903b5d54,d48368838fcc6948,us-history-i-u01-20261226-1,2026-12-26,courses/us-history-i/u01-4/d018.md=be3b0c44298fc1c14.fd8dcbe9258cc127
 s01-E10,f68343311e3f17c9,db79bb0762f57feb,us-history-i-u01-20261226-1,2026-12-26,courses/us-history-i/u01-1/sources-2.md=be3b0c44298fc1c14.01626ad3c55e43ef; courses/us-history-i/u01-4/d017.md=be3b0c44298fc1c14.d30aa2082ad97574; courses/us-history-i/u01-4/d018.md=be3b0c44298fc1c14.fd8dcbe9258cc127; courses/us-history-i/u01-4/sources-17.md=be3b0c44298fc1c14.7e037485a759a6da
 s01-E11,1f01e1b92b114d10,01d05447fd535fea,us-history-i-u01-20261226-1,2026-12-26,courses/us-history-i/u01-1/sources-2.md=be3b0c44298fc1c14.01626ad3c55e43ef; courses/us-history-i/u01-1/sources-3.md=be3b0c44298fc1c14.f914a326831f17e3; courses/us-history-i/u01-4/d017.md=be3b0c44298fc1c14.d30aa2082ad97574; courses/us-history-i/u01-4/d018.md=be3b0c44298fc1c14.fd8dcbe9258cc127; courses/us-history-i/u01-4/sources-17.md=be3b0c44298fc1c14.7e037485a759a6da
@@ -139,6 +149,10 @@ s03-X42,690ac14fb442d0b4,17b2b93d7f535fa1,us-history-i-u03-20261228-1,2026-12-28
 s03-X43,fd66d1caf57f20d6,cc2153c77a7215c8,us-history-i-u03-20261228-1,2026-12-28,courses/us-history-i/u03-2/ticket-43.md=be3b0c44298fc1c14.c997c904b46594fc
 s03-X44,4a68bf237e4e841a,e86b099f80029166,us-history-i-u03-20261228-1,2026-12-28,courses/us-history-i/u03-2/ticket-44.md=be3b0c44298fc1c14.65ccfbd2c8269a21
 s03-X45,172d5a3aa17accad,981e98838c2c40e6,us-history-i-u03-20261228-1,2026-12-28,courses/us-history-i/u03-2/sources-45.md=be3b0c44298fc1c14.fe02e09154afec41; courses/us-history-i/u03-2/ticket-45.md=be3b0c44298fc1c14.d86c1b6c3c510e35
+s04-R1,083998e23a89abfd,1430546992602df3,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d050.md=be3b0c44298fc1c14.6558bfee0a69a099
+s04-R2,93b99dd701e95ef3,fc2fda4c00974e9c,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d050.md=be3b0c44298fc1c14.6558bfee0a69a099
+s04-R3,4d32d1afcdda2556,1b0efe3d57aadf19,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d050.md=be3b0c44298fc1c14.6558bfee0a69a099
+s04-R4,789a83fab0d95955,c93b7df07a7da8b7,us-history-i-uc-20261228-1,2026-12-28,courses/us-history-i/u03-2/d050.md=be3b0c44298fc1c14.6558bfee0a69a099
 s05-E1,4897eca6fc3dc389,d1a9e45313c6af05,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e
 s05-E10,3936b88938c22733,6ef3ba38a11be2bc,us-history-i-u05-20261223-8,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.49b92727b6eea268
 s05-E11,8e821dcec1d7e547,66deab7e98f71738,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.e1f592f27e3eecec
