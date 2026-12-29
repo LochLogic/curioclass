@@ -10,7 +10,7 @@ teacher_note: Read headings and hard words aloud. Say that all invented records 
 
 Name ____________________
 
-60T2016 and 60T2020 • US Census Bureau, Table 2, November surveys released May 2017 and April 2021. National estimates for the public and researchers. Counts in thousands. Rates use citizen population.
+US Census Bureau, Table 2, November surveys released May 2017 and April 2021. National estimates for the public and researchers. Counts in thousands. Rates use citizen population.
 
 | Year | Age | Citizens | Registered | Reported voting | Rate |
 |---|---|---:|---:|---:|---:|
@@ -19,9 +19,9 @@ Name ____________________
 | 2016 | 65 to 74 | 27,839 | 21,908 | 20,219 | 72.6% |
 | 2020 | 65 to 74 | 31,649 | 25,027 | 24,050 | 76% |
 
-60M (undated) and 60S (revised June 2024) • Census Bureau guides explain methods to readers. The Current Population Survey asks about voting. It uses probability sampling to select households.
+Census Bureau guides, one undated and one revised June 2024, explain methods to readers. The Current Population Survey asks about voting. It uses probability sampling to select households.
 
-60C • Census Bureau, January 2022, P20-585, page 2, comparing records for readers. Survey estimates can differ from official counts.
+Census Bureau, January 2022, P20-585, page 2, comparing records for readers. Survey estimates can differ from official counts.
 
 Math note • Rounded numbers can affect calculations.
 
@@ -33,8 +33,10 @@ Invented for practice. Public poll, July of year Q. Market organizers asked only
 
 Use your notebook. (a) Mark the publisher, release dates, readers, purpose and payer for both tables. Mark unknowns. Compare reported voting within each age band in writing. Cite years, rates and changes in percentage points. Give one check against the originals. (b) Can the market poll represent all voters? Explain. Suggest a voting barrier and evidence to test it.
 
-Repair strip • Invented for practice. Staff log for organizers, June Q. A $12 gift is part of $48 received. Rent paid was $8. Six of ten visitors liked the lead headline.
+<div style="page-break-before:always"></div>
+
+Repair strip • Invented for practice. Staff log for organizers, June Q. A $12 gift is part of $48 received. Rent paid was $8. Of 20 visitors, 11 liked the lead headline.
 
 Claims • The gift bought a favor. Most visitors polled liked the headline. The headline changed votes. All residents liked it.
 
-(a) Mark the direction of the gift and rent. Find both bases and the gift and visitor shares. (b) Which claims does the record support? Cross out the others and explain what evidence is missing for each.
+(a) Mark the direction of the gift and rent. Find both bases and the gift and visitor shares. (b) Which claims does the record support? Cross out the others and explain what evidence is missing for each. Use your notebook.
