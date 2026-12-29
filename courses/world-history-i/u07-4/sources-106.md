@@ -15,7 +15,7 @@ Invented. A fair closes during a storm. What else could contribute?
 
 The English crown could enforce religious conformity. Catholics who refused faced penalties. Douai parish history remembers families maintaining private chapels. Later examples cannot prove how everyone lived under Elizabeth.
 
-Mennonite history and an account of the movement beginning in 1525 describe Anabaptist commitments and persecution by both Catholic and Protestant authorities.
+Lutheran and Mennonite historians explain that Anabaptists rejected infant baptism because baptism required personal commitment. Catholic and Protestant authorities persecuted them.
 
 French Wars of Religion, 1562 to 1598. In 1562 the Duke of Guise’s forces attacked Protestants at worship in Wassy. Protestant Museum.
 
