@@ -27,7 +27,7 @@ _____________________________________________
 
 _____________________________________________
 
-An exhibit ends Taíno history at European contact. What evidence would show whether Taíno communities continue today? Whose published accounts should the exhibit include, and why?
+An exhibit ends Taíno history at European contact. Whose published accounts should it add to show whether Taíno communities continue today?
 
 _____________________________________________
 
@@ -35,7 +35,7 @@ _____________________________________________
 
 _____________________________________________
 
-Invented hiring note. Paid to Hale, six shillings, for one week of Thomas’s carpentry. A reader says Thomas was free because the work was paid. Who received the payment? How could an enslaver receive it and control Thomas’s work? What other explanation remains possible? What can this note alone establish about Thomas’s legal status?
+Invented hiring note. Paid to Hale, six shillings, for one week of Thomas’s carpentry. A reader says Thomas was free because the work was paid. What in the note questions that claim, and what can the note not settle?
 
 _____________________________________________
 
