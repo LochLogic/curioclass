@@ -21,6 +21,6 @@ New York Public Library records, summarized by Thomas Lannon. After the 1837 cri
 
 Separate Southern practice. Sharon Murphy describes Southern banks taking mortgages that put enslaved people at risk of forced sale on default.
 
-In its account of a New York insurer, the California Department of Insurance describes a $550 policy issued to a slaveholder on the life of Charles. Coverage is the amount at risk. A premium buys protection. Use this account alone for the registry questions on the student page.
+The California Department of Insurance describes a replica of a $550 policy issued to a slaveholder on the life of a man named Charles. It does not say which company sold it. Coverage is the amount at risk. A premium buys protection. Use this account alone for the registry questions on the student page.
 
 Separate New York ledger, summarized in a 2002 letter to California. On policies covering enslaved people the insurer collected $7,485.24 and paid $7,474 in claims before operating expenses.

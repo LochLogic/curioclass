@@ -17,7 +17,9 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 
 **M** [[s07-P109-4]]
 
-**N** [[s07-P109-16]]
+**N recognition** [[s07-P109-16]]
+
+**N naming** [[s07-P109-24]]
 
 **O** [[s07-P109-17]]
 

@@ -36,3 +36,12 @@ In equal periods the partners supplied six food units in bright light and two in
 |---|---|---|---|
 | Land | ___ | ___ | ___ |
 | Shore | ___ | ___ | ___ |
+
+## Second shore comparison
+
+Invented for practice. Two more matched shores received equal waves for one season.
+
+| Reef | Shore lost behind the reef |
+|---|---|
+| Intact | 4 meters |
+| Broken | 2 meters |

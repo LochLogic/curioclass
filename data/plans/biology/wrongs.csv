@@ -798,30 +798,30 @@ s08-P114-4,Release alone made oxygen accumulate even when all of it reacted.,,,F
 s08-P115-1,Both transfers are just the flow of water.,,,x,Identify decay as biological.
 s08-P115-2,The intact shore lost three meters.,,,x,Identify brighter light and compare losses with the prediction.
 s08-P115-3,Roots kept more soil because four exceeds two.,,,x,Compare predicted retention with observed loss in the opposite direction.
-s08-P115-4,Living structures cannot affect either surface.,,,E,Trace a living and physical link in both settings and compare one prediction with a named result.
+s08-P115-4,Living structures cannot affect either surface.,,,E,"Link soil formation, plants and possible retention to the land result. Link light, coral partners and reef protection. Use both new losses to judge the prediction. Allow a possible mechanism despite conflicting evidence."
 s08-P116-1,Both fall because there are fewer striped adults.,,,x,Distinguish falling number from rising proportion.
 s08-P116-2,Only ground foragers rely on the holes.,,,x,Identify the decline in cavity nesters.
 s08-P116-3,Equal effort proves the disturbance was the sole cause.,,,x,Offer a plausible alternative for a named change.
 s08-P116-4,A local decline proves the entire species has declined everywhere.,,,x,Compare both directions per season in all five places and bound one claim to its evidence.
 s08-P117-1,ATGA matches the two middle bases.,,,x,Compare corresponding positions and select GCTA.
 s08-P117-2,The two ends close while the middle stays open.,,,x,Show where the cross-bay path would stop.
-s08-P117-3,The divided map proves two species developed.,,,B,Identify the matched breeding comparison.
+s08-P117-3,The divided map proves two species developed.,,,B,Identify burrowers and contrast fertile young within groups with no young in repeated mixed pairings.
 s08-P117-4,The bridge alone proves every pair became separate species.,,,B,Connect limited contact to possible divergence and distinguish timing evidence from a needed reproductive comparison.
 s08-P118-1,A need for speed will give all offspring long legs.,,,A,Identify relative reproductive success.
-s08-P118-2,The faster movement gives more generations.,,,x,Choose by elapsed time at a fixed breeding interval.
-s08-P118-3,Years alone prove that new species formed at the ridge.,,,B,Locate one relevant observation on each strip.
-s08-P118-4,An empty pool proves extinction.,,,C,"Distinguish the measured increase, untested isolation and incomplete search using each generation window."
+s08-P118-2,The faster movement gives more generations.,,,x,Choose by elapsed time at a fixed generation length.
+s08-P118-3,Years alone prove that new species formed across the sandbar.,,,B,"Identify the stem increase, shell contrast and local track result."
+s08-P118-4,An empty pool proves extinction.,,,C,"Use all three generation windows to distinguish measured increase, untested reproductive isolation and incomplete search. Mark drying as possibly too fast for selection."
 s08-P119-1,Count the same teeth twice.,,,x,Identify an independent comparison relevant to ancestry.
 s08-P119-2,The color record covers the entire planet.,,,x,Use both durations and limit the color observation to the valley.
 s08-P119-3,A local change settles conditions everywhere because laws are universal.,,,x,"Compare reasoning, explain the assumption of consistent laws and seek independent records from matching times."
 s08-P120-1,The oldest find must be the first individual.,,,x,Identify possible earlier life and the unsupported origin date.
 s08-P120-2,No living thing can change conditions.,,,E,Identify a comparison relevant to the direction of an effect.
-s08-P120-3,Reefs have no effect on the shore.,,,E,Link a reciprocal claim to one record and weigh the objection with a limit. Keep actual speech for later scoring with the amendment.
+s08-P120-3,Reefs have no effect on the shore.,,,E,Link a reciprocal claim to the assigned record and weigh the objection with a limit. Keep actual speech for later scoring with the amendment.
 s08-P120-4,Physical changes act on life but organisms never affect their surroundings.,,,E,"Explain oxygen balance and timing. Use soil, reef and species evidence in an objective argument with a fair objection and a limited conclusion."
-s08-P121-1,Pale must spread everywhere.,,,x,Match each advantage to its conditions.
+s08-P121-1,Pale must spread everywhere.,,,x,"Compare surviving offspring on each ground, identify each favored coat and link inheritance and reproductive success to possible spread."
 s08-P121-2,Both rates are equal because both losses are 28 millimeters.,,,D,Divide each loss by its own duration and give comparable units.
-s08-P121-3,Plants cannot change soil loss.,,,E,Show a possible reduction in loss due to roots.
-s08-P121-4,I would remove all living effects because only physical conditions matter.,,,E,Tie an individual change or qualification to a specific record from the talk.
+s08-P121-3,Plants cannot change soil loss.,,,E,"Give the predicted reduction, four versus two scoops lost and the conflict. Accept equivalent labeled arrows."
+s08-P121-4,I would remove all living effects because only physical conditions matter.,,,E,Tie an individual revision to a specific observation from the talk. Weigh an alternative or limitation and state what the evidence still supports.
 s08-P123-1,Cold creates the needed inherited coat.,,,A,Place variation before the change.
 s08-P123-2,One empty roost proves extinction.,,,C,Use the assigned contrast to support a corrected or limited claim. Accept any assigned pathway.
 s08-P123-3,Only the ground affects nests.,,,E,Use the new observation or comparable rates to correct or qualify the assigned inference. Accept any assigned pathway.
@@ -865,3 +865,8 @@ s07-P112-17,Needing less armor made the inherited change.,,,C,"Mark a revised or
 s08-P113-5,The shape alone proves a join and the shells prove that P became Q.,,,x,Use both matches for one fit and distinguish mineral evidence from local fossil order.
 s08-P113-6,The shell count tells us how fast the grain traveled.,,,x,Give a plausible event during transport linked to a grain observation.
 s08-P115-5,Less loss behind the intact reef would contradict the prediction.,,,x,Give a hypothetical loss comparison that challenges the prediction.
+s08-P115-6,L and K came together when oxygen release began.,,,G,"Order L, J, K and identify J as evidence of a delay in this model."
+s08-P119-4,Dark gravel made beetles develop the inherited color they needed.,,,A,Place inherited variation before the environmental change.
+s08-P119-5,The wall proves the crabs are different species.,,,B,Select the offspring comparison.
+s08-P120-5,"R and F together, then J, O and K. Oxygen release immediately produced animals.",,,G,Order the three events and both ash beds correctly. Identify K as the intervening ash.
+s08-P120-6,Finding none at B and E proves the species is extinct.,,,C,Mark B and E and explain why incomplete coverage cannot establish extinction.
