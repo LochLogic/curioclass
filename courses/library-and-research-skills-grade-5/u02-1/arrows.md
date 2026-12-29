@@ -2,7 +2,7 @@
 piece: story
 course: library-and-research-skills-grade-5
 unit: 2.1
-version: draft 1
+version: draft 2
 credit: Curio Class
 ---
 # Two arrows on the sand
@@ -17,7 +17,7 @@ Years pass. Imagine a grown turtle swimming toward that same stretch of coast. T
 
 The two drawings tell a story about a trip in two directions. A reader can follow either arrow with a finger. But the turtle out at sea has no drawing to follow. How might a grown turtle find the beach where it hatched?
 
-The student visits a library with her notebook. She finds a record of a nest near the rocky point. The observer who wrote the record marked the spot on a map. Now the student can add a dot to her second drawing. She still has empty space between the dot and the distant sea. She wants to find evidence that could help her explain the journey home.
+The student visits a library with her notebook. She finds a record of a nest near the rocky point. The observer who wrote the record described the spot in a short letter. Now the student can sketch a nest in her second drawing. Empty space still stretches from the nest to the distant sea. She wants to find evidence that could help her explain the journey home.
 
 ## Short reading
 
@@ -25,4 +25,4 @@ Imagine a beach between a rocky point and a bend in the shore. A girl draws tiny
 
 Years later, imagine a grown turtle swimming back. The girl draws a second arrow. It points toward the beach this time.
 
-A map marks a nest near the point. She adds a dot there. Now she knows where someone found a nest. She still wonders how a turtle could find its way home.
+A letter describes a nest near the point. She sketches it there. Now she knows where someone found a nest. She still wonders how a turtle could find its way home.

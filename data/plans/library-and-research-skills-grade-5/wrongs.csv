@@ -100,7 +100,7 @@ s02-E3a,I would stop at the atlas.,,,C,Identify Route Notebook by title or anoth
 s02-E3b,How many people wrote the atlas.,,,C,Seek locations linked to dates for the same tag or comparable fall route evidence. Score the target independently even after a wrong destination.
 s02-E4,Supported because both include October 12.,,,D,Contradicted by the earlier October 9 tag at Birch Field that fall. Accept an unambiguous implied site and season.
 s02-E5,Send just my name.,,,E,Close without sending anything and tell an adult.
-s02-X12a,The sketch because I like feathers.,,,A,"The watch log dates sightings, setting a bound on arrival."
+s02-X12a,The sketch because I like feathers.,,,A,The log dates sightings. Accept any reason showing that a sighting establishes presence by that date without proving the exact arrival date.
 s02-X12b,Stop at the page.,,,C,Choose the watch log.
 s02-X12c,The name of the page editor.,,,C,Seek the earliest dated sighting at the pond. Accept this target even after a route miss.
 s02-X12d,It looks official so the park must teach from it.,,,B,Support an inference about the artist and print sales from the program.
@@ -121,7 +121,7 @@ s02-P8-5,A designer for artists because it looks neat.,,,B,Use the assigned keep
 s02-P8-6,Both supported because both have two marks.,,,D,Same signal supports two. Next signal leaves it open.
 s02-P8-7,Six visitors means the illustrator sells six pictures.,,,B,Use the demonstration for beginners to infer the illustrator’s role or teaching aim.
 s02-P9-1,Stop at Beach Guide.,,,C,Beach Guide leads to Nesting Map.
-s02-P9-2,"Album, tables and guide because they mention turtles.",,,A,"Accept three supported routes with limits, including indirect evidence."
+s02-P9-2,"Album, tables and guide because they mention turtles.",,,A,"Justify three choices and mark coverage for each. Distinguish a pointer from evidence, and nest sites from a witnessed landing. Accept other supported routes with limits."
 s02-P9-3,All three teach because the pages look polished.,,,B,"Link orders to the printer selling, duties to the recorder reporting and the demonstration to the artist teaching routes. Accept other supported inferences."
 s02-P9-4,Supported for all because all mention turtles.,,,D,Two beaches contradict one. Four nests match. Nests cannot show a path.
 s02-P9-5,Four observers prove four nests.,,,D,Partial sketch and observer count leave both open. Continuous track supports crossing.
@@ -135,7 +135,7 @@ s02-P10-6,Fine because turtles.,,,A,Accept honest ratings with a specific learni
 s02-P12-1,One,,,C,Program in panel two.
 s02-P12-2,Time from the program and places from the drawing.,,,A,Require the afternoon opening and one accurate planned tent position. Accept equivalent descriptions.
 s02-P12-3,The tent crew posted it for helpers.,,,B,Identify the tent crew and helpers. Accept any supported explanation of the setup task.
-s02-P12-4,Inspection proves the entire row.,,,D,Entrance tent only. Other positions remain open.
+s02-P12-4,Inspection proves the entire row.,,,D,"The inspection leaves the full plan unsettled. Identify at least one unchecked position, Games or Food."
 s02-P12-5,Send the password.,,,E,Close without entering it and tell the adult.
 s02-P7-6,All three can be answered because they mention flags.,,,A,"Taste, recorded feature, future test."
 s02-P7-7,Which flag looks best?,,,A,Ask when the flag went up.
@@ -145,7 +145,7 @@ s02-P7-10,Skip the guide because the sale mentions flags.,,,A,Skip the ad.
 s02-P7-11,Stop at Harbor Guide.,,,C,Design to drawing.
 s02-P7-12,Search harbor again because boats belong there.,,,A,Connect a specific change to missing information.
 s02-P9-7,Send just my name.,,,E,Close without sending anything and tell an adult.
-s02-P10-7,Turtles because I like them.,,,A,Connect the next search to a specific gap in the actual result.
+s02-P10-7,Turtles because I like them.,,,A,"Connect a specific result to an action justified by the information needed. Accept opening a useful result, following a reference, exchanging a source or revising a search."
 s02-P9-8,Repeat both because they mention turtles.,,,A,Two changes tied to failed results with a next move for each.
 s02-P7-13,Stencil stores,,,A,Target the process of cutting a stencil.
 s02-P7-14,Both show flags so either works.,,,A,The drawing lacks a time and the log lacks a pattern.

@@ -2,7 +2,7 @@
 piece: blank
 course: library-and-research-skills-grade-5
 unit: 2.1
-version: draft
+version: draft 2
 credit: Curio Class
 ---
 # Harbor fair
@@ -31,7 +31,7 @@ Invented for practice.
 
 ## Three rounds
 
-Record each decision, clue and limit. Verify or correct the numbered answers.
+Note clues and limits. Check each numbered answer.
 
 **1, 3** • Follow both references. When does the fair open? Where does one tent go?
 
@@ -44,7 +44,9 @@ Record each decision, clue and limit. Verify or correct the numbered answers.
 
 Job ______ Reader ______ Purpose ____________________________
 
-**4** • Test the plan. Inspection covers __________________
+**4** • Does the inspection settle whether the whole row matches the plan? Explain what remains unchecked.
+
+Decision and reason ______________________________________________
 
 ## Monarch evidence
 

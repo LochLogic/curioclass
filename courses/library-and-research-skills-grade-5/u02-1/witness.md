@@ -2,7 +2,7 @@
 piece: blank
 course: library-and-research-skills-grade-5
 unit: 2.1
-version: draft 2
+version: draft 3
 credit: Curio Class
 ---
 # Witness strips
@@ -43,9 +43,7 @@ What would settle the crossing? ______________________________
 1. Sketch of North Beach alone • one nest.
 2. East stretch log this morning • four observers.
 
-### Uncover after predicting
-
-3 | Continuous track for Turtle K on trip J • west shore across bay to east shore.
+3 | Use the separate record after predicting.
 
 | Claim | New decision | Change from original |
 |---|---|---|
