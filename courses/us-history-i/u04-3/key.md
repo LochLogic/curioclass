@@ -22,6 +22,6 @@ Accept equivalent evidence. Error I shows this response: The import ban freed ev
 
 ## s04-X59
 
-Interest pays the bank. Under slave law it could claim enslaved people as collateral on default, yet still lose money. Premiums pay the insurer, which risks paying a claim to the policyholder. Enslavers forced people to produce cotton.
+The bank earns interest. Under slave law it could seek forced sale of the person pledged as collateral on default and still fall short. Forced cotton production helped repay the loan. The planter paid premiums to protect against losing that labor. The insurer risked owing the planter a death benefit.
 
 Accept equivalent evidence. Error N shows this response: The insured person received the proceeds. Error D shows this response: Northern finance had no involvement.

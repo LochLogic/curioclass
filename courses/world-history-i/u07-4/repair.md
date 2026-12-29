@@ -7,28 +7,28 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Repair panels
 
-Invented cases. Work on the panel marked for you. Underline the contrast. Explain the link, then try the last detail.
+<style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot {font-size:12pt;line-height:1.25} body.student p {margin:.22em 0} body.student h2 {margin:.4em 0 .2em} body.student .foot {margin-top:.25em;padding-top:.15em} body.student svg {display:block;margin:0 auto} body.student p {break-inside:avoid}</style>
 
 ## Rule and time
 
-One leader starts a council. A successor limits membership. Who made the limit? Try a later order permitting only some residents to appeal.
+**A** [[s07-P109-2]]
+
+**B** [[s07-P109-6]]
+
+**C** [[s07-P109-7]]
+
+**I** [[s07-P109-8]]
+
+**J** [[s07-P109-9]]
+
+**L** [[s07-P109-10]]
 
 ## Money and work
 
-A lender advances funds. A buyer commissions a carving. What separates credit from earnings? Try a cloth maker who sells abroad but records no costs.
+**D** [[s07-P109-11]]
 
-## Reading and recognition
+**K** [[s07-P109-3]]
 
-An editor checks an older translation. A later reader praises the new edition. What continued? Try an early dedication followed by a later award.
+**S** [[s07-P109-12]]
 
-## Claims and power
-
-A printed accusation circulates widely. A court separately orders a ban. Which record changes legal authority? Try a town that declines to enforce it.
-
-Link ________________________ Retry ________________________
-
-## Private revision
-
-Use another detail from your original sources. Revise your weakest explanation with a note showing how new evidence changes your reasoning.
-
-________________________________________________________
+**U** [[s07-P109-13]]
