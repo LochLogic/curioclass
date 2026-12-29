@@ -14,7 +14,7 @@ Interpret distributions and conditional adaptation. Ask about evidence only.
 
 ## How the days run
 
-Translate both ways on day 102. Give twelve minutes for each subsequent prediction and reveal. Return written graph cues on day 104 for revision on day 105. Keep the initial wax claim before showing beetle data. Return written wax cues on day 106 for revision on day 108.
+Translate both ways on day 102. On days 103 to 105 give twelve minutes to the whole investigation, with every prediction, reveal and filing inside it. Return written graph cues on day 104 for revision on day 105. Keep the initial wax claim before showing beetle data. Return written wax cues on day 106 for revision on day 108.
 
 Print and say “invented for practice” with each constructed record. Offer a public pass. Keep later records covered. Give missed checks privately for the full interval before feedback.
 
