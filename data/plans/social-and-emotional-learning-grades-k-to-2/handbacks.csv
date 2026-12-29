@@ -148,4 +148,4 @@ from_day,to_day,what,where,minutes,error,note
 145,147,s14-E145p1 s14-E145p2 s14-E145p3 s14-E145p4,Groups,2,,First two minutes of packet review. Include watched turn. Preplace privately. Complete owed turns before feedback. 
 146,147,s14-E146p1 s14-E146p2 s14-E146p3 s14-E146p4 s14-E146p5 s14-E146p6 s14-E146p7 s14-E146p8 s14-E146p9 s14-E146p10,Groups,2,,Next two minutes of packet review. Include watched turn and tent. Preplace privately. Complete owed turns before feedback. 
 147,147,s14-X147a s14-X147b s14-X147c s14-X147d s14-X147e s14-X147f s14-X147g s14-X147h s14-X147i,Work time after marking,1,,Private retry feedback at supervised work time after marking today. Preplace privately. Complete owed turns before feedback. 
-137,138,s14-X137,On your own,1,H,First minute after the second stand appears. Check a changed thought before acting. Follow up on 147.
+137,138,s14-X137,On your own,3,H,"Begin with 30 seconds for a changed thought. Check before each child acts. Continue individual checks during independent tracing and revision, reserving the last 20 seconds for everyone to show the changed move. Follow up on 147."
