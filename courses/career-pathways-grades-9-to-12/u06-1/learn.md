@@ -11,7 +11,7 @@ credit: ours
 
 Name or class number __________________   Date __________
 
-Keep these notes private. Attach your first attempt and independent check. Keep search terms, results and both versions of the changed work.
+Keep private. Attach your first reading, fresh independent reading and check. Keep search terms, results and both work versions.
 
 
 Entry | Draft | Revision
@@ -20,7 +20,7 @@ Source and search trace | ______ | ______
 Log entry and project change | ______ | ______
 How well finding and using worked with an example | ______ | ______
 Specific search improvement | ______ | ______
-Skill learned alone | ______ | ______
+Skill learned alone and resulting change to my brief or source log | ______ | ______
 How well I learned it with check evidence | ______ | ______
 
 

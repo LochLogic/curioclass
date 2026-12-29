@@ -11,6 +11,4 @@ credit: ours
 
 Invented for practice by Curio Class, 2026.
 
-Fall 2026.
-
-The neighborhood paper quotes $140 from the 2026 ad.
+The neighborhood paper examined a September 2026 fee statement listing $140 as the fall course total.

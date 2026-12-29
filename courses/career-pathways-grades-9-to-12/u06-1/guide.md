@@ -11,9 +11,11 @@ credit: ours
 
 Invented for practice by Curio Class, 2026.
 
-## First reading
+## Project handoff
 
-Map entry, Oak R3. What does the code tell you? __________
+Save both readings on numbered paper.
+
+Map entry, Oak R3. What does the code tell you?
 
 ## Open after trying
 
@@ -21,8 +23,16 @@ R gives the number of return bins. S gives the number of supply bins.
 
 ## Fresh reading
 
-Birch S4 __________   Pine R2 __________
+Oak closes. Read Birch S4 and Pine R2 alone, then check. Reroute your field exhibit for return. On your dated brief name the exhibit, new desk and bin count.
 
 ## Alternate guide
 
-Read Z7 first. __________ Then uncover the rule. Z gives pairs of tags. Read Z3 in individual tags. __________
+Know those codes? Try tag order Z7 instead.
+
+## Open after trying
+
+Z gives pairs of tags.
+
+## Revised order
+
+Read Z3 in individual tags. Check both readings. Update your dated brief’s supplies with the exhibit name and new tag count.

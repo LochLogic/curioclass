@@ -11,6 +11,4 @@ credit: ours
 
 Invented for practice by Curio Class, 2026.
 
-Fall 2026.
-
-A trade column found a certificate requirement at the river branch.
+A trade columnist called every branch and reports that all require certificates from every fall 2026 applicant.
