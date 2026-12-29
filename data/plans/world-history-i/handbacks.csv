@@ -281,3 +281,7 @@ from_day,to_day,what,where,minutes,error,note
 97,98,s07-X97,After class 1 repeat,5,,"Only above one third for that additional letter. Use its own second case. Include incomplete answers in group counts. Use s07-P98-I2, s07-P98-T2 as applicable."
 97,98,s07-X97,After class retry I,5,I,Retry only persistent gaps after corrections. Use s07-P98-I3 for the missed criterion and log separately.
 97,98,s07-X97,After class retry T,5,T,Retry only persistent gaps after corrections. Use s07-P98-T3 for the missed criterion and log separately.
+98,99,s07-X98,Teach,5,,Only above one third of the class. Use a second transaction to trace repayment and a possible commission.
+98,99,s07-X98,On your own,5,,Otherwise coach a smaller group on financing and risk while others annotate.
+98,99,s07-X98,After class retry D,5,D,Fresh exchange before and after the change of rule. Log separately.
+98,99,s07-X98,After class retry K,5,K,"Fresh financing case. Identify lender, risk and possible payment from profit or credit. Log separately. Give both retries if needed."
