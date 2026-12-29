@@ -9,16 +9,25 @@ teacher_note: Issue only this assigned branch. Print readiness on the reverse an
 
 # Bonding
 
-K⁺   F⁻   ____________
+Name ______________________________   Date ____________________
 
-The sheet shows one small piece of solid potassium fluoride. Continue the drawing to show how the ions are arranged in the rest of the solid.
+A piece of solid potassium fluoride has two aligned rows. The top reads (K⁺, F⁻, blank). The bottom reads (blank, K⁺, F⁻). Complete both gaps. Extend the drawing with labels explaining how neighbors continue beyond the edges. Include the repeating ion ratio.
 
-My independent response
+| Left | Middle | Right |
+|---|---|---|
+| K⁺ | F⁻ | ______ |
+| ______ | K⁺ | F⁻ |
 
-_______________________________
+My model
 
-_______________________________
+{tall}
 
-_______________________________
+My explanation
 
-_______________________________
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+___________________________________________________________________________
