@@ -22,7 +22,7 @@ teacher_note: One copy for the reader. Read in order beside the covered panels, 
 
 ## 4
 
-*Reader only. For “What do people do here because of the sign?” read only the line below. Accept a picture, gesture or description of the resulting gate position. An echo alone does not count.*
+*Reader only. Accept a picture, gesture or description of the resulting gate position. An echo alone does not count.*
 
 “This person just went through. Show how the entrance looks after the person follows the sign.”
 
