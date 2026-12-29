@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 2.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # Teacher only. Check after each try
@@ -13,7 +13,7 @@ Day 7. Show the separate strip on the board.
 2. Tap once.
 3. Stop.
 
-Expect two taps. Kite ends at 3. Reeds visits 1, 2, 3, 4, 7, 8, 5, 6. Rocks visits 1, 2, 3, 4, 9, 5, 6. Each taps twice, says pond or lookout respectively and closes the gate. On the rearranged trail only, rocks jump to 7 and reeds to 5. Both close at 8 and stop at 9. Ink starts at the lift. Count six dots and cross out folding. On the second run, wait for the light, count four dots and fold only. Beads line 4 reads “For a knot go to 6. For a clip go to 5.”
+Expect two taps. Kite ends at 3. Reeds visits 1, 2, 3, 4, 7, 8, 5, 6. Rocks visits 1, 2, 3, 4, 9, 5, 6. Each taps twice, says pond or lookout respectively and closes the gate. On the rearranged trail only, rocks jump to 7 and reeds to 5. Both close at 8 and stop at 9. Ink starts at the lift. Count six dots and cross out folding. On the second run, wait for the light, count four dots and fold only. Beads line 4 reads “For a knot go to 6. For a clip go to 5.” Each reached ending stops. The knot jump skips clipping. On the folded solo trial, 13 becomes 17, then 21. Expect 21 + 4 = 25, then stop.
 
 For “parcel” show just this sketch, or draw the taped box on the board.
 
@@ -23,4 +23,4 @@ Day 8. Left to right, enter 4, 5, 2, 1, 3. Wired wins at the sign, 18 seconds ag
 
 Day 9. Login then permission. Match each reader’s path to the intended destination after revision.
 
-Day 10. On the three gate histories, move second, third, then never because no opening occurs. The hold helps Kit and excludes Ren. Captains give teams 1 to 4 to Bea and Hal, Cal and Ada, Dot and Eve, Gus and Fay. Ada misses the early game. Counting gives Ada and Eve, Bea and Fay, Cal and Gus, Dot and Hal. Bea misses it. At noon arrival favors Fern and booking favors Moss. Pine returns either way. Alone, arrival admits Moss with nobody later. Booking admits Pine then Moss. With no returns the noon choices stay Moss and Pine respectively. Both later spaces stay empty, costing Moss the later visit under booking.
+Day 10. On the three gate histories, move second, third, then never because no opening occurs. The hold helps Kit and excludes Ren. Captains give teams 1 to 4 to Bea and Hal, Cal and Ada, Dot and Eve, Gus and Fay. Ada misses the early game. Counting gives Ada and Eve, Bea and Fay, Cal and Gus, Dot and Hal. Bea misses it. At noon arrival favors Fern and booking favors Moss. Pine returns either way. Alone, arrival admits Moss with nobody later. Booking admits Pine then Moss. Pine cannot return and visits only under booking. Fern never enters under either rule. With no returns the noon choices stay Moss and Pine respectively. Both later spaces stay empty, costing Moss the later visit under booking. In Share only Fern can return. Under booking Pine enters at noon and Fern later. Moss cannot return.

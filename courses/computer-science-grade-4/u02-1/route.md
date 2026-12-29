@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 2.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Our tabletop journey
@@ -15,7 +15,15 @@ Name ____________________     Invented for practice.
 |---|---|
 | The library checks the account’s secret. | The helper may renew a loan. |
 
-Login or permission?   A ___   B ___
+Login or permission?   A ___   B ___   Code ___
+
+Only for the stand. Keep your first marks.
+
+Link and times _________________________________
+
+Offer _________________________________________
+
+Corrections ____________________________________
 
 ## Fold the top back before trading.
 
