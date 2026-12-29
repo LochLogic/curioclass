@@ -21,7 +21,7 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-X133c.** Mark what both triangles need. Marks the closed joins and the three straight sides of both drawings. Read the paired paper marks or record an exact pointing response on that paper. Marks along all three sides that run to the corners show the joins too.
 
-**s07-X133d.** Show something that can change. Indicates a different turn, size or color. Accept a small sketch or a one-word label. Both remain triangles. Error A: Crosses out the turned drawing because it cannot be a triangle.
+**s07-X133d.** A triangle can be skinny or turned. Show one more way it can change. A new size, a color or a wider shape, with three straight sides still closed. Accept a small sketch or a one-word label. Skinny and turned are in the question, so either one alone earns nothing. Error A: Crosses out the turned drawing, or says a triangle must always look one way. Error B: Draws a change that leaves a corner open.
 
 **s07-X134a.** Mark every rectangle. Marks the first four drawings and omits the slanted fifth. Each chosen drawing has four straight sides and four square corners. Error A: Leaves out the recolored rectangle because of its color. Error J: Marks the slanted figure because it has four sides.
 

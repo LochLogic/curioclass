@@ -1,0 +1,6 @@
+STATUS: PASS
+RIPPLE: none
+
+Final read of section 5.1 and days 68 to 80 by two readers: passed after fixes, unit 5 keys pass.
+
+<!-- read-hashes {"day:career-pathways-grades-9-to-12:69": {"courses/career-pathways-grades-9-to-12/u05-1/d069.md": "c9fb91d60d73e02f"}, "day:career-pathways-grades-9-to-12:70": {"courses/career-pathways-grades-9-to-12/u05-1/d070.md": "8c9322b98d787997"}, "day:career-pathways-grades-9-to-12:71": {"courses/career-pathways-grades-9-to-12/u05-1/d071.md": "0eeb2f0ae15b6655"}, "day:career-pathways-grades-9-to-12:72": {"courses/career-pathways-grades-9-to-12/u05-1/d072.md": "56d7d21ff3a672c7"}, "day:career-pathways-grades-9-to-12:73": {"courses/career-pathways-grades-9-to-12/u05-1/d073.md": "e82624e7e9415bef"}, "day:career-pathways-grades-9-to-12:74": {"courses/career-pathways-grades-9-to-12/u05-1/d074.md": "4f430335c25dd56b"}, "day:career-pathways-grades-9-to-12:75": {"courses/career-pathways-grades-9-to-12/u05-1/d075.md": "3f49be3727ad71f2"}, "day:career-pathways-grades-9-to-12:76": {"courses/career-pathways-grades-9-to-12/u05-1/d076.md": "9080c74f3ebdb0ed"}, "day:career-pathways-grades-9-to-12:77": {"courses/career-pathways-grades-9-to-12/u05-1/d077.md": "8cfbb294860b7cd4"}, "day:career-pathways-grades-9-to-12:79": {"courses/career-pathways-grades-9-to-12/u05-1/d079.md": "01a841a57ca86ebb"}} -->

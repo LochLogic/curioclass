@@ -1,7 +1,7 @@
 """Build the Curio Class static site into dist/ from the catalog data and tools/.
 
 Run from the repo root:  python scripts/build_site.py
-Needs Jinja2 and Markdown (pip install jinja2 markdown). No other dependencies.
+Needs Jinja2, Markdown and Pillow (pip install -r requirements.txt).
 """
 import base64, csv, json, random, re, shutil, sys
 from collections import defaultdict
@@ -32,6 +32,7 @@ import gen_links  # noqa: E402
 import ws_generated  # noqa: E402
 import charts as chart_svg  # noqa: E402
 import teaching_map as tmap  # noqa: E402
+import tool_share  # noqa: E402
 
 bundle_all()  # tools with src.html get their art inlined first
 
@@ -565,9 +566,16 @@ for t in tools:
     if t['built']:
         dest = DIST / 'tools' / t['tool_id']
         dest.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(TOOLS / t['tool_id'] / t['file'], dest / t['file'])
+        t['share_title'] = f"{t['title']}: free interactive {t['format_info']['label'].lower()}, {t['meta']['grades_label'].lower()} · Curio Class"
+        t['share_words'] = f"{t['meta']['hook']} Free, no sign-up, works offline."
+        t['share_image'], t['share_alt'] = '/assets/share.png', 'Curio Class: free classroom tools, worksheets and printables'
         if t['preview']:
             shutil.copy2(TOOLS / t['tool_id'] / 'preview.svg', dest / 'preview.svg')
+            if tool_share.picture((dest / 'preview.svg').read_text(encoding='utf-8'), dest / 'share.jpg'):
+                t['share_image'], t['share_alt'] = t['url'] + 'share.jpg', f"{t['title']}, a free Curio Class tool, on screen"
+        # the served page also names its main page for search engines and links back to it (scripts/tool_share.py)
+        (dest / t['file']).write_text(tool_share.page((TOOLS / t['tool_id'] / t['file']).read_text(encoding='utf-8'), BASE_URL, t['url'],
+                                                      t['share_title'], t['share_words'], t['share_image'], t['share_alt']), encoding='utf-8')
         render('tool.html', t['url'], t=t, related=related, collection=collection,
                home=games_by_module.get(t['module']['module_id'], []), cards=words.get(t['module']['module_id'], []))
         if t['plan']:
