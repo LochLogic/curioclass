@@ -3,14 +3,14 @@ PG 1.1,What is geology,what geology studies,none (the book names no standards),1
 PG 1.2,Why study Earth,why Earth matters to people,none (the book names no standards),1,1,merge,,,
 PG 1.3,What geologists do,the work of geologists,none (the book names no standards),1,1,merge,,,
 PG 1.4,Minerals and rocks,minerals and rocks defined,none (the book names no standards),1,8,merge,,,
-PG 1.5,Fundamentals of plate tectonics,plates and boundaries in brief,none (the book names no standards),3,39,merge,,"Ours uses it in unit 3 as retrieval, not as the opening",no: plates are retrieval of grade 6 and Physics unit 9
-PG 1.6,Geological time,the scale of geological time,none (the book names no standards),2,25,keep,,Ours places it in unit 2,no: unit 1 needs no time scale
+PG 1.5,Fundamentals of plate tectonics,plates and boundaries in brief,none (the book names no standards),3,39,merge,,"Ours uses it in unit 3 as retrieval, not as the opening (Learning impact: no: plates are retrieval of grade 6 and Physics unit 9)",no
+PG 1.6,Geological time,the scale of geological time,none (the book names no standards),2,25,keep,,Ours places it in unit 2 (Learning impact: no: unit 1 needs no time scale),no
 PG 2.1,"Electrons, protons, neutrons and atoms",atomic structure,none (the book names no standards),,,cut,Taught in Chemistry; unit 1 recalls it in one line,,
 PG 2.2,Bonding and lattices,bonds and crystal lattices,none (the book names no standards),,,cut,Taught in Chemistry; unit 1 recalls it in one line,,
 PG 2.3,Mineral groups,how minerals are grouped,none (the book names no standards),1,8,merge,,,
 PG 2.4,Silicate minerals,silicate structures,none (the book names no standards),1,8,merge,,,
 PG 2.5,Formation of minerals,how minerals form,none (the book names no standards),1,8,merge,,,
-PG 2.6,Mineral properties,the tests that identify a mineral,none (the book names no standards),1,9-10,split,,,
+PG 2.6,Mineral properties,the tests that identify a mineral,none (the book names no standards),1,9 10,split,,,
 PG 3.1,The rock cycle,the rock cycle,none (the book names no standards),1,11,merge,,,
 PG 3.2,Magma and magma formation,how rock melts,none (the book names no standards),,,cut,Teacher background only: melting is taught in Chemistry unit 3 and Physics unit 9,,
 PG 3.3,Crystallization of magma,the order minerals crystallize,none (the book names no standards),,,cut,Teacher background only: past the row's boundary for student reading,,
@@ -19,19 +19,19 @@ PG 3.5,Intrusive igneous bodies,"dykes, sills and plutons",none (the book names 
 PG 4.1,Plate tectonics and volcanism,where volcanoes form,none (the book names no standards),1,11,merge,,,
 PG 4.2,Magma composition and eruption style,why eruptions differ,none (the book names no standards),1,11,merge,,,
 PG 4.3,Types of volcanoes,volcano shapes,none (the book names no standards),1,11,merge,,,
-PG 4.4,Volcanic hazards,"ash, flows and mudflows",none (the book names no standards),3,44,merge,,"Ours places it in unit 3, after chapters 8 to 12",no: the hazard needs the plate and dating units first
-PG 4.5,Monitoring volcanoes and predicting eruptions,"earthquakes, swelling and gas as warnings",none (the book names no standards),3,44,merge,,Ours places it in unit 3,no: same reason as 4.4
+PG 4.4,Volcanic hazards,"ash, flows and mudflows",none (the book names no standards),3,44,merge,,"Ours places it in unit 3, after chapters 8 to 12 (Learning impact: no: the hazard needs the plate and dating units first)",no
+PG 4.5,Monitoring volcanoes and predicting eruptions,"earthquakes, swelling and gas as warnings",none (the book names no standards),3,44,merge,,Ours places it in unit 3 (Learning impact: no: same reason as 4.4),no
 PG 4.6,Volcanoes in British Columbia,a regional tour,none (the book names no standards),,,cut,Regional,,
 PG 5.1,Mechanical weathering,rock broken apart,none (the book names no standards),1,12,merge,,,
 PG 5.2,Chemical weathering,rock changed by water and air,none (the book names no standards),1,12,merge,,,
 PG 5.3,The products of weathering and erosion,the sediments rocks are made of,none (the book names no standards),1,12,merge,,,
 PG 5.4,Weathering and the formation of soil,soil formation,none (the book names no standards),,,cut,"Soil is Environmental Science's (its unit 2), not an outcome here",,
 PG 5.5,The soils of Canada,regional soils,none (the book names no standards),,,cut,Regional,,
-PG 5.6,Weathering and climate change,weathering as a slow climate control,none (the book names no standards),7,114,merge,,Ours places it in unit 7,no: it is a retrieval reading of Chemistry unit 9
+PG 5.6,Weathering and climate change,weathering as a slow climate control,none (the book names no standards),7,114,merge,,Ours places it in unit 7 (Learning impact: no: it is a retrieval reading of Chemistry unit 9),no
 PG 6.1,Clastic sedimentary rocks,grain size and clastic rock,none (the book names no standards),1,12,merge,,,
 PG 6.2,Chemical sedimentary rocks,rock from dissolved material,none (the book names no standards),1,12,merge,,,
 PG 6.3,Depositional environments and sedimentary basins,where sediment settles,none (the book names no standards),2,23,merge,,,
-PG 6.4,Sedimentary structures and fossils,what layers and fossils record,none (the book names no standards),2,23; 24,split,,,
+PG 6.4,Sedimentary structures and fossils,what layers and fossils record,none (the book names no standards),2,23 24,split,,,
 PG 6.5,"Groups, formations and members",naming rock units on a map,none (the book names no standards),2,23,merge,,,
 PG 7.1,Controls over metamorphic processes,"heat, pressure and fluids",none (the book names no standards),1,13,merge,,,
 PG 7.2,Classification of metamorphic rocks,foliated and non-foliated rock,none (the book names no standards),1,13,merge,,,
@@ -39,11 +39,11 @@ PG 7.3,Plate tectonics and metamorphism,where metamorphism happens,none (the boo
 PG 7.4,Regional metamorphism,mountain-belt metamorphism,none (the book names no standards),1,13,merge,,,
 PG 7.5,Contact metamorphism and hydrothermal processes,baking beside magma,none (the book names no standards),1,13,merge,,,
 PG Interlude,Review of minerals and rocks,a review of chapters 2 to 7,none (the book names no standards),1,14,keep,,,
-PG 8.1,The geological time scale,eons to epochs,none (the book names no standards),2,30,keep,,Ours reads the scale after the principles and the numbers,no: the scale reads better once ages mean something
-PG 8.2,Relative dating methods,superposition and the other principles,none (the book names no standards),2,20-21,split,,,
+PG 8.1,The geological time scale,eons to epochs,none (the book names no standards),2,30,keep,,Ours reads the scale after the principles and the numbers (Learning impact: no: the scale reads better once ages mean something),no
+PG 8.2,Relative dating methods,superposition and the other principles,none (the book names no standards),2,20 21,split,,,
 PG 8.3,Dating rocks using fossils,index fossils and correlation,none (the book names no standards),2,24,keep,,,
-PG 8.4,Isotopic dating methods,decay and radiometric ages,none (the book names no standards),2,26-27,split,,,
-PG 8.5,Other dating methods,tree rings and annual layers,none (the book names no standards),3,41; 109,split,,Ours uses its tree rings in unit 3 and its annual layers in unit 7,no: each method is used where its record is read
+PG 8.4,Isotopic dating methods,decay and radiometric ages,none (the book names no standards),2,26 27,split,,,
+PG 8.5,Other dating methods,tree rings and annual layers,none (the book names no standards),3,41 109,split,,Ours uses its tree rings in unit 3 and its annual layers in unit 7 (Learning impact: no: each method is used where its record is read),no
 PG 8.6,Understanding geological time,how long Earth's history is,none (the book names no standards),2,29,keep,,,
 PG 9.1,Understanding Earth through seismology,seismic waves,none (the book names no standards),3,36,merge,,,
 PG 9.2,The temperature of Earth's interior,interior heat,none (the book names no standards),,,cut,Taught in Physics unit 9; not an outcome here,,
@@ -56,20 +56,20 @@ PG 10.4,"Plates, plate motions and plate boundary processes",boundaries and moti
 PG 10.5,Mechanisms for plate motion,what drives plates,none (the book names no standards),3,39,merge,,,
 PG 11.1,What is an earthquake,elastic rebound,none (the book names no standards),3,36,merge,,,
 PG 11.2,Earthquakes and plate tectonics,where earthquakes happen,none (the book names no standards),3,39,merge,,,
-PG 11.3,Measuring earthquakes,location and magnitude,none (the book names no standards),3,37-38,split,,,
+PG 11.3,Measuring earthquakes,location and magnitude,none (the book names no standards),3,37 38,split,,,
 PG 11.4,The impacts of earthquakes,"shaking, ground failure and tsunamis",none (the book names no standards),3,46,keep,,,
 PG 11.5,Forecasting earthquakes and minimizing damage,forecasts and their chances,none (the book names no standards),3,43,keep,,,
 PG 12.1,Stress and strain,stored strain at a locked boundary,none (the book names no standards),3,40,keep,,,
-PG 12.2,Folding,simple folds,none (the book names no standards),2,21,merge,,"Ours reads folds in unit 2, before chapters 9 to 11",no: sections need folds and faults first
-PG 12.3,Fracturing and faulting,simple faults,none (the book names no standards),2,21,merge,,Ours reads faults in unit 2,no: same reason as 12.2
+PG 12.2,Folding,simple folds,none (the book names no standards),2,21,merge,,"Ours reads folds in unit 2, before chapters 9 to 11 (Learning impact: no: sections need folds and faults first)",no
+PG 12.3,Fracturing and faulting,simple faults,none (the book names no standards),2,21,merge,,Ours reads faults in unit 2 (Learning impact: no: same reason as 12.2),no
 PG 12.4,Measuring geological structures,strike and dip,none (the book names no standards),,,cut,Needs an instrument the course does not use; field mapping keeps to pacing and bearings,,
 PG 13.1,The hydrological cycle,the water cycle,none (the book names no standards),4,56,keep,,,
 PG 13.2,Drainage basins,watersheds and divides,none (the book names no standards),4,57,keep,,,
 PG 13.3,Stream erosion and deposition,what streams carry,none (the book names no standards),4,60,merge,,,
 PG 13.4,Stream types,stream shapes,none (the book names no standards),4,60,merge,,,
-PG 13.5,Flooding,floods and recurrence,none (the book names no standards),4,62; 64,split,,,
+PG 13.5,Flooding,floods and recurrence,none (the book names no standards),4,62 64,split,,,
 PG 14.1,Groundwater and aquifers,"porosity, permeability, aquifers",none (the book names no standards),4,65,keep,,,
-PG 14.2,Groundwater flow,head and flow direction,none (the book names no standards),4,66-67,split,,,
+PG 14.2,Groundwater flow,head and flow direction,none (the book names no standards),4,66 67,split,,,
 PG 14.3,Groundwater extraction,pumping and drawdown,none (the book names no standards),4,68,keep,,,
 PG 14.4,Groundwater quality,contaminants,none (the book names no standards),,,cut,Contaminant movement is Environmental Science unit 5's,,
 PG 15.1,Factors that control slope stability,slope stability,none (the book names no standards),,,cut,Slope failure is not an outcome; a school in landslide country may use it as unit 1's local slope,,
@@ -82,7 +82,7 @@ PG 16.4,Glacial deposition,what ice leaves,none (the book names no standards),,,
 PG 17.1,Waves,wave behavior at a shore,none (the book names no standards),,,cut,Wave math is Physics unit 6,,
 PG 17.2,Landforms and coastal erosion,erosional coasts,none (the book names no standards),,,cut,Not an outcome,,
 PG 17.3,Landforms and coastal deposition,depositional coasts,none (the book names no standards),,,cut,Not an outcome,,
-PG 17.4,Sea-level change,land and sea rising and falling,none (the book names no standards),3,40; 118,split,,Ours uses it in units 3 and 7,no: each use reads its own record
+PG 17.4,Sea-level change,land and sea rising and falling,none (the book names no standards),3,40 118,split,,Ours uses it in units 3 and 7 (Learning impact: no: each use reads its own record),no
 PG 17.5,Human interference with shorelines,shoreline engineering,none (the book names no standards),,,cut,Not an outcome,,
 PG 18.1,The topography of the sea floor,ridges and trenches,none (the book names no standards),,,cut,The sea floor is Physics unit 9's anchor; not reused,,
 PG 18.2,The geology of the oceanic crust,oceanic crust,none (the book names no standards),,,cut,Physics unit 9,,
@@ -104,32 +104,32 @@ PG App 3,Answers to exercises,answers,none (the book names no standards),,,cut,C
 OSA 1.1,The nature of astronomy,the nature of astronomy,none (the book names no standards),,,cut,"The nature of science is taught on purpose in the core courses and in units 2, 3 and 7",,
 OSA 1.2,The nature of science,the nature of science,none (the book names no standards),,,cut,Same reason as 1.1,,
 OSA 1.3,The laws of nature,the laws of nature,none (the book names no standards),,,cut,Same reason as 1.1,,
-OSA 1.4,Numbers in astronomy,numbers in astronomy,none (the book names no standards),8,124; 141,split,,,
+OSA 1.4,Numbers in astronomy,numbers in astronomy,none (the book names no standards),8,124 141,split,,,
 OSA 1.5,Consequences of light travel time,consequences of light travel time,none (the book names no standards),,,cut,Physics unit 8,,
 OSA 1.6,A tour of the universe,a tour of the universe,none (the book names no standards),,,cut,Physics unit 8,,
 OSA 1.7,The universe on the large scale,the universe on the large scale,none (the book names no standards),,,cut,Physics unit 8,,
 OSA 1.8,The universe of the very small,the universe of the very small,none (the book names no standards),,,cut,Physics unit 8,,
 OSA 1.9,A conclusion and a beginning,a conclusion and a beginning,none (the book names no standards),,,cut,Physics unit 8,,
-OSA 2.1,The sky above,the sky above,none (the book names no standards),9,140,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 2.2,Ancient astronomy,ancient astronomy,none (the book names no standards),9,140,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
+OSA 2.1,The sky above,the sky above,none (the book names no standards),9,140,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 2.2,Ancient astronomy,ancient astronomy,none (the book names no standards),9,140,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
 OSA 2.3,Astrology and astronomy,astrology and astronomy,none (the book names no standards),,,cut,Testing claims is taught in the core courses,,
 OSA 2.4,The birth of modern astronomy,the birth of modern astronomy,none (the book names no standards),,,cut,Physics unit 3 and World History I,,
-OSA 3.1,The laws of planetary motion,the laws of planetary motion,none (the book names no standards),9,148,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 3.2,Newton's great synthesis,newton's great synthesis,none (the book names no standards),9,148,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 3.3,Newton's universal law of gravitation,newton's universal law of gravitation,none (the book names no standards),9,148,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
+OSA 3.1,The laws of planetary motion,the laws of planetary motion,none (the book names no standards),9,148,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 3.2,Newton's great synthesis,newton's great synthesis,none (the book names no standards),9,148,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 3.3,Newton's universal law of gravitation,newton's universal law of gravitation,none (the book names no standards),9,148,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
 OSA 3.4,Orbits in the solar system,orbits in the solar system,none (the book names no standards),8,130,merge,,,
 OSA 3.5,Motions of satellites and spacecraft,motions of satellites and spacecraft,none (the book names no standards),,,cut,Not an outcome,,
 OSA 3.6,Gravity with more than two bodies,gravity with more than two bodies,none (the book names no standards),,,cut,Not an outcome,,
-OSA 4.1,Earth and sky,earth and sky,none (the book names no standards),9,140,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 4.2,The seasons,the seasons,none (the book names no standards),9,139,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
+OSA 4.1,Earth and sky,earth and sky,none (the book names no standards),9,140,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 4.2,The seasons,the seasons,none (the book names no standards),9,139,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
 OSA 4.3,Keeping time,keeping time,none (the book names no standards),,,cut,Not an outcome,,
 OSA 4.4,The calendar,the calendar,none (the book names no standards),,,cut,Not an outcome,,
-OSA 4.5,Phases and motions of the Moon,phases and motions of the moon,none (the book names no standards),9,139; 140,split,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
+OSA 4.5,Phases and motions of the Moon,phases and motions of the moon,none (the book names no standards),9,139 140,split,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
 OSA 4.6,Ocean tides and the Moon,ocean tides and the moon,none (the book names no standards),,,cut,Grade 8,,
-OSA 4.7,Eclipses of the Sun and Moon,eclipses of the sun and moon,none (the book names no standards),9,140,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
+OSA 4.7,Eclipses of the Sun and Moon,eclipses of the sun and moon,none (the book names no standards),9,140,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
 OSA 5.1,The behavior of light,the behavior of light,none (the book names no standards),8,125,merge,,,
 OSA 5.2,The electromagnetic spectrum,the electromagnetic spectrum,none (the book names no standards),8,125,merge,,,
-OSA 5.3,Spectroscopy in astronomy,spectroscopy in astronomy,none (the book names no standards),9,143,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
+OSA 5.3,Spectroscopy in astronomy,spectroscopy in astronomy,none (the book names no standards),9,143,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
 OSA 5.4,The structure of the atom,the structure of the atom,none (the book names no standards),,,cut,Chemistry unit 8 and Physics units 7 and 8,,
 OSA 5.5,Formation of spectral lines,formation of spectral lines,none (the book names no standards),,,cut,Chemistry unit 8 and Physics units 7 and 8,,
 OSA 5.6,The Doppler effect,the doppler effect,none (the book names no standards),,,cut,Unit 9 uses the transit method only,,
@@ -137,7 +137,7 @@ OSA 6.1,Telescopes,telescopes,none (the book names no standards),,,cut,Instrumen
 OSA 6.2,Telescopes today,telescopes today,none (the book names no standards),,,cut,Instruments are not an outcome,,
 OSA 6.3,Visible-light detectors and instruments,visible-light detectors and instruments,none (the book names no standards),,,cut,Instruments are not an outcome,,
 OSA 6.4,Radio telescopes,radio telescopes,none (the book names no standards),,,cut,Instruments are not an outcome,,
-OSA 6.5,Observations outside Earth's atmosphere,observations outside earth's atmosphere,none (the book names no standards),9,147,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
+OSA 6.5,Observations outside Earth's atmosphere,observations outside earth's atmosphere,none (the book names no standards),9,147,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
 OSA 6.6,The future of large telescopes,the future of large telescopes,none (the book names no standards),,,cut,Instruments are not an outcome,,
 OSA 7.1,Overview of our planetary system,overview of our planetary system,none (the book names no standards),8,124,merge,,,
 OSA 7.2,Composition and structure of planets,composition and structure of planets,none (the book names no standards),8,124,merge,,,
@@ -155,9 +155,9 @@ OSA 9.4,The origin of the Moon,the origin of the moon,none (the book names no st
 OSA 9.5,Mercury,mercury,none (the book names no standards),,,cut,Not an outcome,,
 OSA 10.1,The nearest planets: an overview,the nearest planets: an overview,none (the book names no standards),8,124,merge,,,
 OSA 10.2,The geology of Venus,the geology of venus,none (the book names no standards),8,127,merge,,,
-OSA 10.3,The massive atmosphere of Venus,the massive atmosphere of venus,none (the book names no standards),8,127-128,split,,,
+OSA 10.3,The massive atmosphere of Venus,the massive atmosphere of venus,none (the book names no standards),8,127 128,split,,,
 OSA 10.4,The geology of Mars,the geology of mars,none (the book names no standards),8,131,keep,,,
-OSA 10.5,Water and life on Mars,water and life on mars,none (the book names no standards),8,132-133,split,,,
+OSA 10.5,Water and life on Mars,water and life on mars,none (the book names no standards),8,132 133,split,,,
 OSA 10.6,Divergent planetary evolution,divergent planetary evolution,none (the book names no standards),8,133,merge,,,
 OSA 11,The giant planets (chapter),the giant planets (chapter),none (the book names no standards),,,cut,The outcomes are about rocky planets,,
 OSA 12.1,Ring and moon systems introduced,ring and moon systems introduced,none (the book names no standards),,,cut,Not an outcome,,
@@ -176,27 +176,27 @@ OSA 15.2,The solar cycle,the solar cycle,none (the book names no standards),,,cu
 OSA 15.3,Solar activity above the photosphere,solar activity above the photosphere,none (the book names no standards),,,cut,Not an outcome,,
 OSA 15.4,Space weather,space weather,none (the book names no standards),,,cut,Not an outcome,,
 OSA 16,The Sun: a nuclear powerhouse (chapter),the sun: a nuclear powerhouse (chapter),none (the book names no standards),,,cut,Fusion is owned by Physics unit 8,,
-OSA 17.1,The brightness of stars,the brightness of stars,none (the book names no standards),9,143,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 17.2,Colors of stars,colors of stars,none (the book names no standards),9,143,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 17.3,The spectra of stars,the spectra of stars,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 17.4,"Using spectra to measure radius, composition and motion","using spectra to measure radius, composition and motion",none (the book names no standards),9,145,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 18.1,A stellar census,a stellar census,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 18.2,Measuring stellar masses,measuring stellar masses,none (the book names no standards),9,145,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 18.3,Diameters of stars,diameters of stars,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 18.4,The brightness-temperature diagram,the brightness-temperature diagram,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 19.1,Fundamental units of distance,fundamental units of distance,none (the book names no standards),9,141,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 19.2,Surveying the stars,surveying the stars,none (the book names no standards),9,142,keep,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
+OSA 17.1,The brightness of stars,the brightness of stars,none (the book names no standards),9,143,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 17.2,Colors of stars,colors of stars,none (the book names no standards),9,143,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 17.3,The spectra of stars,the spectra of stars,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 17.4,"Using spectra to measure radius, composition and motion","using spectra to measure radius, composition and motion",none (the book names no standards),9,145,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 18.1,A stellar census,a stellar census,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 18.2,Measuring stellar masses,measuring stellar masses,none (the book names no standards),9,145,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 18.3,Diameters of stars,diameters of stars,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 18.4,The brightness-temperature diagram,the brightness-temperature diagram,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 19.1,Fundamental units of distance,fundamental units of distance,none (the book names no standards),9,141,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 19.2,Surveying the stars,surveying the stars,none (the book names no standards),9,142,keep,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
 OSA 19.3,Variable stars,variable stars,none (the book names no standards),,,cut,Past the outcomes,,
 OSA 19.4,The diagram and cosmic distances,the diagram and cosmic distances,none (the book names no standards),,,cut,Past the outcomes,,
 OSA 20,Between the stars (chapter),between the stars (chapter),none (the book names no standards),,,cut,Not an outcome; Physics unit 8 covers the life cycle of stellar material,,
 OSA 21.1,Star formation,star formation,none (the book names no standards),,,cut,Physics unit 8,,
-OSA 21.2,The diagram and the study of stellar evolution,the diagram and the study of stellar evolution,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 21.3,Evidence that planets form around other stars,evidence that planets form around other stars,none (the book names no standards),9,147,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 21.4,Planets beyond the solar system: search and discovery,planets beyond the solar system: search and discovery,none (the book names no standards),9,147-148,split,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 21.5,Exoplanets everywhere,exoplanets everywhere,none (the book names no standards),9,149,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 21.6,New perspectives on planet formation,new perspectives on planet formation,none (the book names no standards),9,149,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 22.1,Evolution from the main sequence to red giants,evolution from the main sequence to red giants,none (the book names no standards),9,145,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
-OSA 22.2,Star clusters,star clusters,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9","no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8"
+OSA 21.2,The diagram and the study of stellar evolution,the diagram and the study of stellar evolution,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 21.3,Evidence that planets form around other stars,evidence that planets form around other stars,none (the book names no standards),9,147,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 21.4,Planets beyond the solar system: search and discovery,planets beyond the solar system: search and discovery,none (the book names no standards),9,147 148,split,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 21.5,Exoplanets everywhere,exoplanets everywhere,none (the book names no standards),9,149,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 21.6,New perspectives on planet formation,new perspectives on planet formation,none (the book names no standards),9,149,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 22.1,Evolution from the main sequence to red giants,evolution from the main sequence to red giants,none (the book names no standards),9,145,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
+OSA 22.2,Star clusters,star clusters,none (the book names no standards),9,144,merge,,"Ours teaches the planets (book chapters 7 to 10) in unit 8 before the sky and the stars (chapters 2 to 5, 17 to 22) in unit 9 (Learning impact: no: the energy balance built on Earth carries straight to the planets, and the sky log has run since unit 8)",no
 OSA 22.3,Checking out the theory,checking out the theory,none (the book names no standards),,,cut,Stellar evolution is owned by Physics unit 8,,
 OSA 22.4,Further evolution of stars,further evolution of stars,none (the book names no standards),,,cut,Owned by Physics unit 8,,
 OSA 22.5,The evolution of more massive stars,the evolution of more massive stars,none (the book names no standards),,,cut,Owned by Physics unit 8,,
@@ -205,17 +205,17 @@ OSA 30.1,The cosmic context for life,the cosmic context for life,none (the book 
 OSA 30.2,Astrobiology,astrobiology,none (the book names no standards),9,149,merge,,,
 OSA 30.3,Searching for life beyond Earth,searching for life beyond earth,none (the book names no standards),8,132,merge,,,
 OSA 30.4,The search for intelligence,the search for intelligence,none (the book names no standards),,,cut,Not an outcome,,
-OSA App,"Planet data, nearest and brightest stars","planet data, nearest and brightest stars",none (the book names no standards),8,128; 144,split,,,
+OSA App,"Planet data, nearest and brightest stars","planet data, nearest and brightest stars",none (the book names no standards),8,128 144,split,,,
 JS Atmosphere: Layers,Layers,the layers of the atmosphere,none (the book names no standards),5,73,keep,,,
 JS Atmosphere: Air pressure,Air pressure,what air pressure is,none (the book names no standards),5,79,merge,,,
 JS Atmosphere: Transfer of heat energy,Transfer of heat energy,"conduction, convection and radiation",none (the book names no standards),5,75,merge,,,
 JS Atmosphere: Precipitation,Precipitation,how precipitation forms,none (the book names no standards),5,78,merge,,,
 JS Atmosphere: Hydrologic cycle,Hydrologic cycle,the water cycle,none (the book names no standards),4,56,merge,,,
-JS Atmosphere: Energy balance,Energy balance,Earth's energy budget,none (the book names no standards),7,114,merge,,"Ours uses it in unit 7, after the ocean unit",no: the climate unit is where the budget is modeled
+JS Atmosphere: Energy balance,Energy balance,Earth's energy budget,none (the book names no standards),7,114,merge,,"Ours uses it in unit 7, after the ocean unit (Learning impact: no: the climate unit is where the budget is modeled)",no
 JS Ocean: Layers of the ocean,Layers of the ocean,ocean layers,none (the book names no standards),6,90,merge,,,
 JS Ocean: Sea water,Sea water,salinity and density,none (the book names no standards),6,90,merge,,,
-JS Ocean: Circulations,Circulations,currents and overturning,none (the book names no standards),6,91-92,split,,,
-JS Ocean: Sea breeze,Sea breeze,local circulation,none (the book names no standards),5,80,merge,,"Ours uses it in unit 5, before the ocean section",no: it is a local air circulation
+JS Ocean: Circulations,Circulations,currents and overturning,none (the book names no standards),6,91 92,split,,,
+JS Ocean: Sea breeze,Sea breeze,local circulation,none (the book names no standards),5,80,merge,,"Ours uses it in unit 5, before the ocean section (Learning impact: no: it is a local air circulation)",no
 JS Ocean: Marine layer,Marine layer,a cool layer over the sea,none (the book names no standards),5,80,merge,,Same as the sea breeze,no
 JS Ocean: Waves,Waves,ocean waves,none (the book names no standards),,,cut,Waves are Physics unit 6,,
 JS Ocean: Tides,Tides,tides,none (the book names no standards),,,cut,Grade 8,,
@@ -259,15 +259,15 @@ JS Tsunamis: Historical context,Historical context,past tsunamis,none (the book 
 JS National Weather Service section,National Weather Service section,about the agency,none (the book names no standards),,,cut,"About the agency, not the science; nothing implies its endorsement",,
 JS Appendix: Weather glossary,Weather glossary,terms,none (the book names no standards),5,74,merge,,,
 JS Appendix: Acronyms and downloads,Acronyms and downloads,reference,none (the book names no standards),,,cut,Reference only,,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,1,2-7; 15-18,ours,"Map reading and practice, field mapping, the model revised, the scored field map, end-of-unit assessment and respond day.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,2,19; 22; 28; 31-33,ours,"Anchor, practice sections and decay practice, the peer-feedback section, end-of-unit assessment and respond day.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,3,34-35; 45; 47-51,ours,"Anchor and reteach, practice, the town hazard argument drafted and revised, the model revised, end-of-unit assessment and respond day.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,4,55; 58-59; 61; 63; 69-71,ours,"Anchor, discharge and the stream field day, stream-table trials, practice, the class system model revised, end-of-unit assessment and respond day.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,5,72; 77; 84-88,ours,"Anchor and weather log, practice, forecasts scored, the model revised, the forecast discussion revised, end-of-unit assessment and respond day.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,6,89; 93; 95; 97-103,ours,"Anchor, practice, El Niño called from the buoy array, the collapse argument defended and revised, the model revised, a transfer task, end-of-unit assessment and respond day.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,7,107-108; 110; 112-113; 115-117; 119-123,ours,"Anchor and reteach, tree rings, practice, the records joined, the energy-balance model built and tested, the model report, end-of-unit assessment and respond day.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,8,126; 129; 135-137,ours,"Effective temperature, practice, the Jezero argument for peer feedback, end-of-unit assessment and respond day.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,9,138; 146; 150-155,ours,"Anchor and sky log, practice, the class model revised, the sky log summary drafted and revised, end-of-unit assessment and respond day.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,3,52-54,ours,"Course-level check 1 and its respond day, after unit 3.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,6,104-106,ours,"Course-level check 2 and its respond day, after unit 6.",,
-ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,9,156-160,ours,"Course-level check 3 and its respond days, after unit 9.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,1,2 3 4 5 6 7 15 16 17 18,ours,"Map reading and practice, field mapping, the model revised, the scored field map, end-of-unit assessment and respond day.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,2,19 22 28 31 32 33,ours,"Anchor, practice sections and decay practice, the peer-feedback section, end-of-unit assessment and respond day.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,3,34 35 45 47 48 49 50 51,ours,"Anchor and reteach, practice, the town hazard argument drafted and revised, the model revised, end-of-unit assessment and respond day.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,4,55 58 59 61 63 69 70 71,ours,"Anchor, discharge and the stream field day, stream-table trials, practice, the class system model revised, end-of-unit assessment and respond day.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,5,72 77 84 85 86 87 88,ours,"Anchor and weather log, practice, forecasts scored, the model revised, the forecast discussion revised, end-of-unit assessment and respond day.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,6,89 93 95 97 98 99 100 101 102 103,ours,"Anchor, practice, El Niño called from the buoy array, the collapse argument defended and revised, the model revised, a transfer task, end-of-unit assessment and respond day.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,7,107 108 110 112 113 115 116 117 119 120 121 122 123,ours,"Anchor and reteach, tree rings, practice, the records joined, the energy-balance model built and tested, the model report, end-of-unit assessment and respond day.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,8,126 129 135 136 137,ours,"Effective temperature, practice, the Jezero argument for peer feedback, end-of-unit assessment and respond day.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,9,138 146 150 151 152 153 154 155,ours,"Anchor and sky log, practice, the class model revised, the sky log summary drafted and revised, end-of-unit assessment and respond day.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,3,52 53 54,ours,"Course-level check 1 and its respond day, after unit 3.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,6,104 105 106,ours,"Course-level check 2 and its respond day, after unit 6.",,
+ours,Curio Class days,"Days with no base lesson, written by Curio Class.",,9,156 157 158 159 160,ours,"Course-level check 3 and its respond days, after unit 9.",,

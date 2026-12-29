@@ -1,0 +1,27 @@
+code,part,verb,text,stretch,unit
+CUR-ESS.2,measure,map,"personal calibration and counts, converted and checked distances, outward bearings and height observations for both routes including the intermediate check",1,1.2
+CUR-ESS.2,rise,map,one signed height calculation with consistent units using the student’s readings,1,1.2
+CUR-ESS.2,plot,turn,"north, one scale, key, station positions checked against recorded lengths and directions, and consistent estimated contours. Use own notes without charging the same error twice.",1,1.2
+CUR-ESS.1,line,read,constant elevation,1,1.1
+CUR-ESS.1,interval,read,vertical step between consecutive lines,1,1.1
+CUR-ESS.1,levels,read,two successive levels consistent with the interval,1,1.1
+CUR-ESS.1,relief,read,difference between extreme heights,1,1.1
+CUR-ESS.1,runs,read,both scaled horizontal distances,1,1.1
+CUR-ESS.1,rates,read,both average ratios consistent with prior results,1,1.1
+CUR-ESS.1,profile,read,labeled axes with units and joined heights at scaled crossing distances,1,1.1
+CUR-ESS.1,compare,read,comparison consistent with rates,1,1.1
+CUR-ESS.1,segment,read,steepest stretch located,1,1.1
+CUR-ESS.3,observe,identify,one matching observation with letter,1,1.3
+CUR-ESS.3,identify,identify,"three identities, each supported within the given set. Allow elimination with evidence.",1,1.3
+CUR-ESS.3,confirm,identify,useful test and matching prediction,1,1.3
+CUR-ESS.3,density,identify,mass per displaced volume with units,1,1.3
+CUR-ESS.3,cause-hardness,explain,a material or structural cause tied to the observed hardness,1,1.3
+CUR-ESS.3,cause-cleavage,explain,a material or structural cause tied to the observed cleavage,1,1.3
+CUR-ESS.3,cause-streak,explain,a material or structural cause tied to the observed streak,1,1.3
+CUR-ESS.3,cause-luster,explain,a material or structural cause tied to the observed luster,1,1.3
+CUR-ESS.3,cause-density,explain,a material or structural cause tied to the observed density,1,1.3
+CUR-ESS.3,cause-vinegar,explain,a material or structural cause tied to the observed vinegar response,1,1.3
+CUR-ESS.4,observe,classify,one matching observation with letter,1,1.4
+CUR-ESS.4,history-x,classify,"texture, constituents, family, likely name, process and supported setting for X. Accept other defensible accounts and carry consistent prior interpretations.",1,1.4
+CUR-ESS.4,history-y,classify,"texture, constituents, family, likely name, process and supported setting for Y. Accept other defensible accounts and carry consistent prior interpretations.",1,1.4
+CUR-ESS.4,history-z,classify,"texture, constituents, family, likely name, process and supported setting for Z. Accept other defensible accounts and carry consistent prior interpretations.",1,1.4

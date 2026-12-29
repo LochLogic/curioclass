@@ -1,0 +1,75 @@
+STATUS: FAIL  
+Line: section world-geography-and-ancient-civilizations-ii 4.4
+
+I read the complete section plan, all eight non-day pieces, the unit plan, the applicable course rules and ledger rows, and the teaching and assessment passages needed to trace the checks. The section preserves the inquiry, the independent assessment and the response sequence. Two FIRM findings remain. Item 1 requires an interpretation its printed question does not explicitly request, and several day 51 repair questions lack corresponding item records and keys. The section needs a fix round before Claude's final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u04-4.md:27`, `items.csv:264` | FIRM | key | The plan requires separate evidence of the adviser's perspective, audience, recommendation and aim, recorder and limit. The printed `s04-E1` asks how the audience shaped the adviser's aim and how the recorder limits A. A student can explain that the king could authorize conquest, that Li Si urged conquest to unify the realm, and that later preservation limits certainty, yet lose the separate adviser-perspective mark. The stem never asks whose interests Li Si represents. This breaks the prompt-to-key agreement in `lessons.txt:56`. | Replace the final sentence of `s04-E1` with “Explain A’s advice and aim, adviser’s viewpoint, audience influence and limits of later recording.” Retain all five interpretation marks and the existing historical requirements. This replacement keeps the complete stem at 33 words by `lesson.words()`. |
+| `evidence-51.md:31-57`, `opener.md:18-24`, `items.csv:350-358` | FIRM | lost | The revision menu contains actual questions and fresh tests that have no corresponding item and key. For example, D asks students to test a claim about river signs and compare *ch* in *chop*. H, K, L and T supply independent numerical problems and retries. `s04-P51-7` only asks for a supported revision and a different detail. Its key cannot check these particular answers. The opener supplies some answers in prose, but `LESSON-DAY.md:53-56,291-294` requires every question to have a data row. | Give each distinct first contrast and second test its own keyed practice row, retaining existing rows for cases they actually cover. Reference those rows from the menu and teacher instructions. Keep the cases assigned by need, preserve the separate K and T turns and withhold each second test until its retry. |
+| `appeal-50.md:15-21`, `markets-50.md:11-17` | SOFT | content | Both excerpts have bibliographic credits, but neither identifies the rights status of its translation beneath the excerpt, as `LESSON-DAY.md:441-444` specifies. The rights records in `sources.csv:97-98` distinguish these translations from original curriculum prose. | Add a concise copyright designation to each existing credit. Retain the edition and locator, distinguish the web alteration of B, and shorten equivalent nonessential wording elsewhere on the same faces to preserve the packet cap. |
+| `u04-4.md:33` | SOFT | other | The shape description says to date the writing reform. The actual item, its key and unit field 5 require distinguishing reform of an existing script from invention. They do not require a separate date response. | Replace “date the reform” with “distinguish Qin reform from invention.” |
+| `u04-4.md:177`, `opener.md:28` | SOFT | timing | The additional response provision is named and supervised, but the required time can grow substantially. Thirty students each needing one common outstanding move require 5 minutes for the move plus 30 × 1 minute for private checks, or 35 minutes after class. If all require its retry and recheck, that becomes 70 minutes. Different repair groups can require further rounds. The opener appropriately requires advance reservation and escalation, so this is a scheduling risk rather than an arithmetic failure inside the lesson. | Add the calculation to the opener's scheduling instruction. Record the number of outstanding rows, distinct five-minute rounds and individual checks before reserving the interval. Flag the actual required minutes to the lead whenever the interval is unavailable. |
+
+Counts: 2 FIRM, 3 SOFT
+
+**Data fixes for the lead**
+
+- `items.csv:264`, `s04-E1`. Retain the first two sentences. Replace the last sentence with the wording in finding 1. Raise `version` from `3` to `4`. Keep the existing answer, steps, samples and stable ID.
+- `items.csv`, day 51. Append distinct practice records for the unrepresented first contrasts and second tests in `evidence-51.md:31-57`. Use the next unused `s04-P51-*` IDs, stretch `4`, unit `4.4`, day `51`, `check=practice`, `judged=teacher`, the actual standard and part for each question, and the appropriate practice part. Preserve `s04-P51-7` for the general independent revision.
+- In particular, key D's second test to the shared water meaning component, distinct historical pronunciation clues and the alphabetic sound represented by *ch*. Key H to 5 then 6 remaining, K to 100 principal and 9 then 6 interest, L to 25% then 30%, and T to 7 then 8 local coins per foreign coin. Give each new record its own look-fors, contrasting samples and matching `wrongs.csv` row. Retain the existing repair letters.
+- No change to the goals, assessment coverage, handback minutes or instrument list.
+
+**For the layer above**
+
+- `s04.md:82`. The item 1 Meets sample omits the emperor's actual death year and the book policy, although the unit's full answer at line 68 includes them. Add “The emperor died in 210 BCE. Book restrictions limited dissent.” Retain the distinction between the emperor and the dynasty.
+- `s04.md:90`. The item 9 Meets sample omits explicit trader and buyer effects required by lines 76 and 221. Add “Traders may lose sales and buyers may pay more or switch suppliers.” These are sample corrections against the unit's own requirements.
+
+**For the layers below**
+
+- `d050.md:74` requires the five source-interpretation components separately. Carry the corrected `s04-E1` wording into every generated assessment and home copy, and refresh the day version.
+- `d051.md:38-53` depends on the revision menu. Connect the new question records to the assigned contrast and retry paths without printing every question for every student.
+- `d051.md:95` promises that day 52 will revisit the port report, political authority, Buddhist origins and timeline scale. Day 52 is unwritten. Preserve that incoming handoff when it is written. No finding is charged for the unwritten page.
+- No additional independent day fault established.
+
+**Checked / not checked**
+
+- **Mechanical checks.** `dayshape.py shape` confirmed the 50-minute course and 13-minute independent floor. Both requested verbose reports returned zero days and plans off their engines. `frame.py check` returned zero failures.
+- **Sandbox limitation.** The filtered `lesson.py check` stopped with `FileNotFoundError: No usable temporary directory found`. I separately ran its read-only day, piece and additional content-check functions on the three days and eight pieces. They returned no FAILs. Rendered side counts and physical slip fit remain unverified.
+- **Day 49.** Retrieval, guided source marking, teacher correction, individual writing and the exit are present. The full path is 5 + 7 + 20 + 5 + 13 = 50 minutes. Dropping Partners gives 45. The 20-minute block preserves 2 + 2 + 1 minutes for the preceding exit and 15 for drafting. The exit scan is 30 × 6 seconds = 3 minutes, inside 5 + 3 + 4 + 1 = 13. Marking is 30 × 20 seconds = 10 minutes.
+- **Day 50.** Check-engine exemptions apply. The item budgets sum to 40 minutes. The full path is 5 + 40 + 5 = 50, and the short path is 4 + 40 + 1 = 45. Marking is 30 × 8 = 240 minutes, explicitly scheduled across four sittings. Using `lesson.words()`, the four pieces and their assigned stems total 130 + 129 + 133 + 4 = 396 words before the two name labels and two lettered item labels, giving the stated 400.
+- **Day 51.** The full path is 5 + 10 + 15 + 5 + 15 = 50 minutes. Dropping Partners gives 45. Fourteen individual working minutes remain before record closure. The opening scan takes 30 × 3 seconds = 90 seconds. The exit scan takes 30 × 10 seconds = 5 minutes during timeline work. The selected-row instruction avoids assigning the entire 396-word revision menu to each student.
+- **Handbacks.** Checked `handbacks.csv:81-85,90-93` against the plan and receiving instructions. E48, E49, the assessment, persistent K and T, the unscored transfer and the timeline have identifiable destinations. The after-class provision is subject to the scheduling concern above.
+- **Safety and access.** No compelled family, financial or religious disclosure, coercion role play or unsafe student handling was found. The paper paths, private records, enlarged materials and neutral reading provisions are present.
+- **Not checked.** No physical print trial, live slow-writer trial, classroom observation, independent legal determination of quotation rights or separate sensitivity study was performed. No files were changed.
+
+**Question-by-question teaching and answer-exposure check**
+
+| Question | Teaching evidence | Where I looked for the answer and result |
+|---|---|---|
+| E49 | `d039.md:35-39,53`, `d046.md:42,62`, `d049.md:35-45` | `sources-49.md`, `evidence-49.md`, the four retained teaching sources and the spoken model. The new clerk record requires a qualification and a supported source limit. No completed answer to that record is supplied. |
+| 1 | `d038.md:37-41`, `d039.md:35-39`, `d049.md:35` | A, its caption, the map, the assessment directions and the earlier book proposal. The source is fresh and its audience is identified for interpretation. The separate viewpoint requirement causes finding 1. |
+| 2 | `d040.md:35-37,47-57` | The marked character and translation on A. The supplied components are evidence for the comparison. The explanation of meaningful syllables, alphabetic writing and reform remains the student's work. |
+| 3 | `d040.md:43`, `d041.md:35-37,51` | The catalogue contains the erroneous claims only. Earlier technology panels and timeline are put away. |
+| 4 | `d044.md:35-43,55`, `sources-44.md:12-36` | C's notes, map and legend. Students must connect the actions to effects, distinguish mechanisms, develop three explanations and give a limitation. The assessment settlement case is separate from the teaching case. |
+| 5 | `d043.md:35-43,53` | C and the geographical cues in the stem. Water, grazing, passes and ports are named, but their causal effects and the profit judgment require explanation. |
+| 6 | `d042.md:35-39,53`, `sources-42.md:12-26`, `d043.md:53` | C's embassy, transfer and translated-text clues. No completed cargo itinerary, transmission conclusion or arrival date is printed. |
+| 7 | `d045.md:44`, `d047.md:35-37,55` | The two matched market changes on B. Neither price direction nor the bargaining explanation is given. |
+| 8a | `d045.md:40-48,56`, `d047.md:35-45,51`, `d048.md:35-55` | The four market changes, paired unit choices and both blank grids. Checked all four shift directions, price and quantity predictions and graph directions. The conclusions are withheld. |
+| 8b | `d043.md:39`, `d045.md:62`, `d046.md:40` | B and its glosses. The reported multiple is the evidence students must read. Its significance for net profit is not supplied. |
+| 9 | `d046.md:42,48-52,62`, `d047.md:49` | The delivered costs and alternatives on B. The increase is (50 − 40) ÷ 40 = 25%. The distribution, shipment and terrain implications remain open. |
+| E51 | `d044.md:35-39,55`, `d045.md:60`, `d051.md:30-40` | The visitor-list task, selected revision rows, returned sources and folded port slip. The languages-and-authority inference is new. The preceding visitor example addresses adoption, while this transfer asks about political control. |
+
+**Outside sources checked**
+
+- The [Li Si memorials preserved by Sima Qian](https://afe.easia.columbia.edu/main_pop/ps/ps_china-lisi-legalist-memorials.htm) support the distinction between the teaching memorial and the reserved annexation appeal. [Pliny, Natural History 6.101](https://www.attalus.org/translate/pliny_hn6b.html) supports the selling-price multiple.
+- The [Metropolitan Museum's Qin history](https://www.metmuseum.org/essays/qin-dynasty-221-206-b-c) supports the six rivals and eastward expansion. [Making Use of the Land](https://www.cambridge.org/core/journals/journal-of-chinese-history/article/making-use-of-the-land-the-political-ecology-of-chinas-first-empire/5C80E8CC40548B2953F72246C49A6CF7) supports the distinction between compulsory and penal labor at the walls.
+- [Princeton's character entry](https://commons.princeton.edu/chinesecharacters/%E5%A6%88/) confirms the reading, meaning and components of 妈.
+- [Encyclopaedia Iranica, section 7.3](https://www.iranicaonline.org/articles/achaemenid-satrapies/), [Strabo 11.11](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-eng4%3A11.11/) and the [Ashmolean's Bactria and Gandhara account](https://jameelcentre.ashmolean.org/collection/4/6739/6745) support C's foundation, governor, naming and artistic-contact evidence.
+- The [Periplus](https://depts.washington.edu/silkroad/texts/periplus/periplus.html) supports the Indian iron, Socotra residents and Persian Gulf connections. [Silk Road Trade Routes](https://depts.washington.edu/silkroad/exhibit/trade/essay.html) supports the desert detours and oasis network.
+- [The Spread of Buddhism to the East](https://chiculture.org.hk/en/china-five-thousand-years/2011) and [Buddhism on the Silk Routes](https://depts.washington.edu/silkroad/exhibit/religion/buddhism/buddhism_silkroad.html) support the approximate arrival period, transmission and translation evidence.
+- The predicted student errors remain judgments from memory, as the plan identifies them. The workload estimates are planning assumptions, not measured classroom results. No FIRM historical finding rests on memory.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-ii:4.4": {"courses/world-geography-and-ancient-civilizations-ii/u04-4/appeal-50.md": "62100d79c20b45e3", "courses/world-geography-and-ancient-civilizations-ii/u04-4/evidence-49.md": "1f1dd45f5e1e54fe", "courses/world-geography-and-ancient-civilizations-ii/u04-4/evidence-51.md": "b96cd04d546178d6", "courses/world-geography-and-ancient-civilizations-ii/u04-4/links-50.md": "1c5f000b87dc87ef", "courses/world-geography-and-ancient-civilizations-ii/u04-4/markets-50.md": "14b9cfa18fc49d05", "courses/world-geography-and-ancient-civilizations-ii/u04-4/opener.md": "a67cd39092761fd0", "courses/world-geography-and-ancient-civilizations-ii/u04-4/plots-50.md": "9f014a5f483ea409", "courses/world-geography-and-ancient-civilizations-ii/u04-4/sources-49.md": "6e4449b9d5abc9af", "docs/courses/world-geography-and-ancient-civilizations-ii/u04-4.md": "4678432215f38496"}} -->
