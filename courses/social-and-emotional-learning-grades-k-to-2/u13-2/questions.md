@@ -2,7 +2,7 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 13.2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 teacher_note: One copy for the reader. Read in order beside the covered panels, pausing after each question. Use the two stamp pad prompts only for the remaining talk turns.
 ---
@@ -34,7 +34,7 @@ The puppets are telling a story. Ren has two pictures. A visitor needs one and p
 
 ## 7
 
-Ren needs to get the visitor's attention. Show what would fit.
+How could Ren get the visitor's attention? Show what would fit.
 
 ## 8
 

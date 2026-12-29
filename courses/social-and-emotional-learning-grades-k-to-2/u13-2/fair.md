@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 13.2
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
-teacher_note: Cut four foldouts. Keep the three middle pairs of place pictures together. Fold the right side back until the attempt. Compare flags, then trace a booth to sellers, two carts with and without one-way travel and a silent point to a free seat during a talk. Check wheel turns and the early start below.
+teacher_note: After grouping, copy the matching foldout for each pair and each child rehearsing alone. For 30 children allow 15 copies in pairs, up to 17 with odd groups, plus extras for private practice. Keep the three middle pairs of place pictures together. Fold the right side back until the attempt. Compare flags, then trace a booth to sellers, two carts with and without one-way travel and a silent point to a free seat during a talk. Check wheel turns and the early start below.
 ---
 # School fair foldouts
 
