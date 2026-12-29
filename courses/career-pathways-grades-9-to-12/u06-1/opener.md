@@ -13,7 +13,7 @@ Send the completed family note on day 80. Before military and national security,
 
 Keep each job. Give every member an individual decision within the common project. Use the dated unit 4 card and its duplicate, or the matching extract in jobs.md. Check these figures this school year. Read public givens aloud. Hide each demonstration before independent work. Keep the practice tabs separate from sealed tickets. Check every seated setup before release, including simulations.
 
-Collect the field work, job card and private plan each session. Write a strength and next move on work and plan. Return for a five-minute fix next meeting. Comment separately on each rating, attachment and reflection. Keep both versions. Allow two minutes per student per batch plus 20 seconds per ticket. Read next-meeting cues first.
+Collect the field work, job card and private plan each session. Write one strength or next move on the line you mark. Return for a five-minute fix next meeting. Comment on each reflection. Keep both versions. Mark as After class below says. Read next-meeting cues first.
 
 Give each presenter two minutes and two 45-second questions, then 30 seconds to switch. Offer cards, a private turn, a reader or a scribe. Use large print or raised grid lines as needed. Keep closed records private. Release each data key only after all writers present for that form close their answers. Return feedback on day 94. At home an adult takes both roles. Use the extra teammate card and judge only observed collaboration.
 
