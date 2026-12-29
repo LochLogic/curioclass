@@ -29,9 +29,9 @@ Cape | 42 | 40 | ____
 
 Difference ______
 
-**Spanish rule** · California missions sought Catholic converts and compelled labor. A royal order promoted Spanish schooling in New Mexico. Huexotzinco Nahua contested excessive taxes in court (1531).
+**Spanish rule** · California missions sought Catholic converts and compelled labor. An 1803 royal order required Spanish, not Indigenous languages, in New Mexico’s pueblo schools. Huexotzinco Nahua contested excessive taxes in court (1531).
 
-**Portuguese rule** · Brazil’s colonial officials used mission villages for conversion and forced labor. Officials imposed Portuguese in Pará and Maranhão settlements (1757).
+**Portuguese rule** · In Brazil, Jesuit missionaries ran villages for conversion and forced labor. Officials imposed Portuguese in Pará and Maranhão (1757).
 
 **Communities today** · Santa María Ostula’s Nahua report challenging a land ruling in court (2024). Ecuador’s Sarayaku Kichwa seek to protect local resources.
 
