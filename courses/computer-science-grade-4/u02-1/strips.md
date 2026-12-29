@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 2.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # What changes?
@@ -17,7 +17,7 @@ The remote leaves slide 1 on screen. Number the checks.
 |---|---|---|---|---|
 | Try one slide. | Ask an adult if still stuck. | Check the marked receiver. | Name the fault. | Restart the practice slides. |
 
-The fixed sign can use either trusted link. Cable reaches and tested faster here.
+Both trusted links reach the fixed sign. Wired took 18 seconds. Wireless took 27 seconds.
 
 Circle the faster link.   Wireless    Wired
 

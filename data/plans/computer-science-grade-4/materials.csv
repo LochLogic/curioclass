@@ -20,11 +20,13 @@ monitor picture,4,4 5,numbered folder,student,Issue with X4 only. Return with th
 algorithm folder,7,7 8 9 10 11,numbered folder,student,"Numbered folder, notebook, pencil, scrap covers, paper boards, sleeve and marker.",no
 algorithm record,7,7 8 9 10 11 12,locked cabinet,room,"Opener, record, practice key and repair strips. Keep keys private.",no
 algorithm family note,7,7,numbered folder,student,Send home.,no
-trail sheet,7,7 9,numbered folder,student,"Trail and kite front, stories back. Separate repeat on board.",no
-algorithm slips,7,7 8 9 10 11,numbered folder,student,Half slips with flag pictures on day 8 and signal pictures on day 9. Return next meeting.,no
-pattern strips,8,8,numbered folder,student,Remote and sign panel with strips. Include on day 7 when folded.,no
+trail sheet,7,7 8 9,numbered folder,student,"One folded double-sided 11 by 17 inch sheet. Trail and kite on panel 1, rearranged trail and student directions on 2, stories on 3. Reserve 4 for the folded pattern. Keep for day 8 kite or bead work and day 9 model or folded bead comparison.",no
+algorithm slips,7,7 8 9 10 11,numbered folder,student,Half slips with flag pictures on day 8 and signal pictures on day 9. Show the package alone from key-practice.md or draw it before E7. Return next meeting.,no
+pattern strips,7,7 8 9,numbered folder,student,"Ordinarily issue on day 8. When day 8 folds, print the partner strip on panel 4 of each of the 30 day 7 trail sheets. Cover the clap row. Keep sheets intact for day 9 and close the panel after retrieval.",no
 route draft,9,9 11,numbered folder,student,"Library cards and coded route. Return with reader note before check, then retain unscored.",no
-rule cards,10,10,table envelope,pair,15 sets of eight blank scraps. Prelabel initials for shortened lesson.,no
-rule sheet,10,10,numbered folder,student,Rules front and charts back.,no
+rule cards,10,10,table envelope,pair,15 envelopes of eight precut scraps. Blank for full day. Label A through H before the short lesson.,no
+rule sheet,10,10,numbered folder,student,"Rules front, blank chart panels and student directions back. Face rules beside charts. Use notebooks without copies.",no
 midyear pictures,11,11,numbered folder,student,Fresh plotter and poem panels. Cover result rows separately.,no
-midyear responses,11,11 12,numbered folder,student,Fresh check papers for revision after feedback.,no
+midyear responses,11,11 12,numbered folder,student,"Check papers for revision. Only if day 6 folds include item 6, the fixed printer, for two minutes.",no
+returned assessment booklet,7,7,numbered folder,student,Marked day 5 booklet. Assemble the day 7 return only when day 6 folds. Close after private correction.,no
+returned check pictures,7,7,numbered folder,student,Completed day 5 Picture trials inside the booklet. Assemble the day 7 return only when day 6 folds. Close after private correction.,no

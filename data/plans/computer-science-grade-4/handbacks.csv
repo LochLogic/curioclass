@@ -21,19 +21,19 @@ from_day,to_day,what,where,minutes,error,note
 6,8,s01-R2,Warm-up,1,F,"Request one minute from the second paired rewrite test on both routes. Respond to an unknown open offer at the stand. Expect refusal and an adult check. If only day 8 folds, request minute 5 on day 9 from Share. Without Share the short schedule needs a reservation."
 6,9,s01-R3,Warm-up,1,D,Use the library check minute on both routes. Distinguish the secret check from the helper’s right to renew. Use that contrast for correction instead of the door cue.
 6,7,s01-R4,On your own,1,E,Request minute 3 of the drawing pad decision. Draw the effect of disposing of a worn pad beyond pickup. Keep three minutes for ink and four for beads.
-7,8,s02-X7,Warm-up,2,,Restore a move or check a stop.
-7,8,s02-X7,own,5,B,First round. Tally and change the count.
-7,8,s02-X7,own,5,C,Second round. Cover the unused route and retry.
-8,9,s02-X8,Warm-up,1,,Open the marked slip and locate the correction during retrieval.
-8,9,s02-X8,own,5,B,First round. Tally and change the count.
-8,9,s02-X8,own,5,C,Second round. Cover the unused route and retry.
+7,8,s02-X7,Warm-up,2,,"Two minutes even on short days. Correct or verify. Compare deferred bead stops. Folded return shares the first minute of each day 9 writing round. If day 8 folds, use day 9 writing instead of day 8. Replace X8 in both rounds."
+7,8,s02-X7,own,5,B,"First round. Tally, hide and recover count. Change count. If day 8 folds, use day 9 writing instead of day 8. Replace X8 in both rounds. On short day 9 use four writing minutes plus revision minute 1."
+7,8,s02-X7,own,5,C,"Second round. Include open kite flags. Cover unused path, restore destination or stop, reset and try other path. If day 8 folds, use day 9 writing instead of day 8. Replace X8 in both rounds. On short day 9 use four writing minutes plus revision minute 2."
+8,9,s02-X8,Warm-up,1,,Locate and mark correction during the library check. Verify during writing. Omit when day 8 folds.
+8,9,s02-X8,own,5,B,"First round. Tally, hide and recover count. Change count. Omit when day 8 folds. On short day 9 use four writing minutes plus revision minute 1."
+8,9,s02-X8,own,5,C,"Second round. Include open kite flags. Cover unused path, restore destination or stop, reset and try other path. Omit when day 8 folds. On short day 9 use four writing minutes plus revision minute 2."
 9,10,s02-X9,Warm-up,5,A,Check the start cue and retry with a later opening.
-9,10,s02-X9,own,5,B,Count each pass and separate paths together in round one.
-9,10,s02-X9,own,0,C,Count each pass and separate paths together in round one.
-9,11,route draft,Set-up,0,,Read the note during the same private return as X10. Remove before scoring.
-10,11,s02-X10,Set-up,2,,Fix a row or check a reason and clear all work.
-10,12,s02-X10,repair,5,D,Shared parallel block with check repairs. Reset for the second rule.
-10,12,s02-X10,repair,5,E,Shared parallel block with check repairs. Explain a lost turn.
+9,10,s02-X9,own,5,B,"First round. Count, hide and reconstruct. Run both changed cards in minute 4. Inspect or self-check in minute 5."
+9,10,s02-X9,own,5,C,Second round. Restore a missing stop in the park directions. Cover unused rule and reset for the second test. Check both results and the claim.
+9,11,route draft,Set-up,0,,Read note with X10. Share two minutes normally or the one direction minute under the short unit schedule. Clear both before scoring.
+10,11,s02-X10,Set-up,2,,"Two minutes with the draft. Short unit setup allows only one shared minute with folders preplaced. Act on circled cue, read note and clear. Full return needs one more minute on that path."
+10,12,s02-X10,repair,5,D,"Reset and rerun in minutes 1 to 5, short 1 to 3. With both flags use both rounds. Single flag gets five minutes. Reserve final two for changed inputs."
+10,12,s02-X10,repair,5,E,"Explain lost turn in minutes 6 to 10, short 4 to 6. Replace final examples with one minute for fault and access and, if folded, one for link and life when flagged. With both flags use both rounds. Single flag gets five minutes. Reserve final two for changed inputs."
 11,12,s02-E1,repair,0,A,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
 11,12,s02-E1,repair,0,B,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
 11,12,s02-E1,repair,0,C,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
@@ -41,5 +41,8 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s02-E2,repair,0,C,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
 11,12,s02-E3,repair,0,D,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
 11,12,s02-E3,repair,0,E,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
-11,12,s02-E4,repair,1,,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
-11,12,s02-E5,repair,1,,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
+11,12,s02-E4,repair,1,,First 30 seconds of one shared minute. Retest fault. Use the parallel repair card before the final two minutes on either schedule.
+11,12,s02-E5,repair,0,,Second 30 seconds of E4 minute. Check access. Use the parallel repair card before the final two minutes on either schedule.
+5,7,s01-E1 s01-E2 s01-E3 s01-E4,Warm-up,2,,Only when day 6 folds. Replace retry return with anonymous example and private correction. Close booklet and Picture trials.
+11,12,s02-E6,repair,1,,Only if day 6 folds. First 30 seconds of another shared minute. Compare link reach. Use the parallel repair card before the final two minutes on either schedule.
+9,12,s02-P9-7,repair,0,,Only if day 6 folds. Second 30 seconds of E6 minute. Trace resource to waste. Use the parallel repair card before the final two minutes on either schedule.
