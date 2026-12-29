@@ -38,19 +38,19 @@ Use the regular rows unless folded. Build reusable desk files, rubric inserts, r
 
 For one owed retry clip the next numbered strip and its sealed check. Allow a minute each for the attempt and check, separate from the current repair. On a fold use the first two free minutes after passing folders during collection. Others use the notebook log throughout. Carry retry 83 from the handoff repair, 84 from the requirement, 85 from the trial, 86 from coverage, 87 from effects, 88 from dependency, 89 from evidence and 90 from the studio decision. Follow the actual meetings. For two outstanding corrections, a displaced retry or a last repair before assessment, reserve separate two-minute individual appointments before the next scored turn. Keep checks closed until attempted.
 
-**After class.** Each actual batch costs two minutes per student. Sort each ticket or data sheet in 20 seconds. Divide work into one sitting per batch plus a sorting pass before the next promised return. Read next-meeting cues first. Complete deferred revision comments between meetings before plan day. Times below are minutes and seconds for 30 and 40, using the applicable enrollment only.
+**After class.** Mark each listed line closely in 30 seconds per student. Sort each ticket in 20 seconds and allow 10 more for a one-line correction outside the largest missed group. At each work meeting read a different fifth of the folders in full, two minutes each. Students check the other lines against the work rule. Read next-meeting cues first. Complete deferred revision comments between meetings before plan day. Times below are minutes and seconds for 30 and 40, using the applicable enrollment only.
 
-| Work meeting | Batches and tickets | 30 | 40 |
+| Work meeting | Lines marked closely, and tickets | 30 | 40 |
 |---|---|---|---|
-| 81 with formats | Launch and employer, one ticket | 130 | 173:20 |
-| Nine, 82 through 30 | Choice, trial, attachments, one ticket | 190 | |
-| Nine, 82 above 30 | Choice, trial, attachments, map, evidence, habits, one ticket | | 493:20 |
-| Nine, 84 through 30 | Two ratings batches, map, reflections with annotation, one ticket | 250 | |
-| Nine, 84 above 30 | Two ratings batches, reflections with annotation, exhibits with rehearsal, two tickets | | 346:40 |
-| Nine, 88 through 30 | Evidence with redesign, habits, examples with choices and rehearsal, one ticket | 190 | |
-| Combined 83/85 | Trial and map, two tickets | 140 | 186:40 |
-| Combined 86/87 | Handoff, attachments, annotated log with reflections, two tickets | 200 | 266:40 |
-| Ten losses above 30, 88 | Evidence, habits, choices with rehearsal, two tickets | | 266:40 |
+| 81 with formats | Success measure, one employer example, one ticket | 57 | 76 |
+| Nine, 82 through 30 | Choice, changed plan, handoff, one ticket | 72 | |
+| Nine, 82 above 30 | Choice, changed plan, handoff, effects decision, evidence, habits, one ticket | | 156 |
+| Nine, 84 through 30 | Decision cue, posting accuracy, effects decision, two reflections, one ticket | 102 | |
+| Nine, 84 above 30 | Decision cue, posting accuracy, two reflections, exhibit reason, two tickets | | 156 |
+| Nine, 88 through 30 | Evidence, habits, one employer example, one ticket | 72 | |
+| Combined 83/85 | Changed feature, effects decision, two tickets | 72 | 96 |
+| Combined 86/87 | Handoff, two reflections, two tickets | 87 | 116 |
+| Ten losses above 30, 88 | Evidence, habits, exhibit reason, two tickets | | 116 |
 | 90 or 94 | No batch, one ticket | 10 | 13:20 |
 
 On the first actual panel mark six minutes per speaker plus 80 seconds per student for week five and data. At 40 with ten speakers allow 113 minutes 20 seconds. After the second hearing confirm notes for those already heard at 30 seconds each, up to ten minutes beyond the hour for folders. Read later revisions with their folders. Sort all records after the last panel.

@@ -5,7 +5,7 @@ unit: 6.1
 stretch: 6
 version: draft 1, not ready, not yet taught
 credit: ours
-rows: 17
+rows: 19
 ---
 
 # Checks after trying
@@ -41,5 +41,9 @@ Register. River and Meadow use credential review. Hill and Harbor use task demon
 Partner map. Change Oak to Pine using the theater register.
 
 Sorting. Compare discarded sheets for equal batches with each label width.
+
+Band log. The missing unit is cards. Both stacks start at six. The log omits the slide, which must also match.
+
+Type size. Codes must be legible from the chair. Read a sample from there, then see whether it fits one line.
 
 Depot. Signed count, West, Ledger contradicts the count. The later digest copies Ledger, adding no independent evidence.

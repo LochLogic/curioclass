@@ -15,7 +15,9 @@ Name or class number ______
 
 ## Band log
 
-Same starting stack and slide. First reading, 3. Second reading, 5 cards. Missing label ______
+First reading, 3, from a stack of six. Second reading, 5 cards, from a stack of six.
+
+[[s06-Band]] Answer on numbered paper.
 
 ## Sorting table
 
@@ -23,7 +25,9 @@ Same starting stack and slide. First reading, 3. Second reading, 5 cards. Missin
 
 ## Type size
 
-The sorter wants bigger letters to read from the chair. The designer wants the whole code on one line. Requirement to check ______
+The sorter wants bigger letters to read from the chair. The designer wants the whole code on one line.
+
+[[s06-TypeSize]] Answer on numbered paper.
 
 ## Jo's map
 

@@ -11,7 +11,7 @@ credit: ours
 
 Name or class number __________________   Date __________
 
-Stop. Check the owner. Trace the claim. Weigh both reports’ coverage and reliability against the original. Rate each column (+ strong, − weak, ? uncertain). Cite evidence per rating (tab and detail or record line). Revise on a fresh copy.
+Stop. Check the owner. Trace the claim. Weigh both reports’ coverage and reliability against the original. Rate each column (+ strong, − weak, ? uncertain). For the ad, posting and summary cite a tab and detail per rating. For the job card and trial log cite one record line per row. Revise on a fresh copy.
 
 
 Source | Accuracy | Fairness | Date | Completeness

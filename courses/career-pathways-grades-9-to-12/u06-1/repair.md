@@ -11,7 +11,7 @@ credit: ours
 
 Invented for practice by Curio Class, 2026.
 
-**Print desk** [[s06-Repair1]] ______
+**Print desk** [[s06-Repair1]] Answer all four parts on numbered paper.
 
 **Input** [[s06-Repair2]] ______
 

@@ -1609,3 +1609,10 @@ s06-Show85,The paper supplier.,,,E,The delivery falls outside receiving desk hou
 s06-Q15m,27%,,,A,Divide the completed count by all scheduled trips before converting.
 s06-Q16m,2026,,,B,Use the observation year of the follow-up.
 s06-Q17m,29 weeks,,,N,Find the interval between the district medians.
+s06-Show81,Proofreader to typist.,,,I,The proofreader waits for the script.
+s06-Show82,Price.,,,O,"The need is holding all day, and price does not test it."
+s06-Show83,Warning people.,,,O,The strap must be out of the aisle. A warning leaves it there.
+s06-Show86,Voting.,,,H,Hear the reason and check it before settling the time.
+s06-Show87,A friend’s guess.,,,E,The key is evidence that can be checked.
+s06-Band,Nothing. Five is better.,,,F,Cards. The log does not show that both trials used the same slide.
+s06-TypeSize,Vote for one line.,,,H,Codes must be legible from the chair. Test a sample there.
