@@ -2,14 +2,21 @@
 piece: record
 course: world-history-ii
 unit: 4.1
+stretch: 4
 version: draft
 credit: ours
 ---
 # Evidence record | Unit 4
 
+<style>
+/* Keep the individual grids. The separate class list supplies the generated exit grid. */
+.record p:has(> b), .record table:has(colgroup) { display: none; }
+.record table:first-of-type { page-break-before: auto; }
+</style>
+
 Student number ____________   Date ____________
 
-Use one scale throughout. Mark + for a feature present or ○ for missing. Record each distinct error letter once. Practice and tickets guide feedback only. Check the revised portfolio and first sitting responses separately. No weights.
+Use the quick class record for routine exits or this sheet for individual notes and assessment details. Mark + for a feature present or ○ for missing. Record each distinct error letter once. Practice and tickets guide feedback only. Check the revised portfolio and first sitting responses separately. No weights.
 
 
 

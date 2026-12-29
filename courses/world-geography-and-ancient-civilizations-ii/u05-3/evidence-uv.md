@@ -8,6 +8,10 @@ teacher_note: Face X. Keep questions on the student page. Marks represent region
 ---
 # U • CE
 
+<style>
+.student pre:last-of-type { font-size: 17pt !important; line-height: 1.4 !important; }
+</style>
+
 North up • ~ sea • centuries
 
 ```
@@ -36,4 +40,6 @@ Eighth • Nara’s great temples.
 
 Heian • Courtiers exchanged 31-syllable poems in kana, signs for Japanese sounds. In Murasaki Shikibu’s Tale of Genji (early 11th century), the emperor’s son becomes a commoner, barred from the throne.
 
-Twelfth and thirteenth • New Pure Land and Zen schools. Shinto shrines continued interacting with Buddhist institutions.
+Twelfth and thirteenth • New Pure Land and Zen schools.
+
+Kasuga Shrine, Nara • Five beings honored there have both Shinto and Buddhist identities.
