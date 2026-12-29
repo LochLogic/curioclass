@@ -7,7 +7,7 @@ health-grades-3-to-5,u01-1,1,term,social,1. How people get along and make room f
 health-grades-3-to-5,u01-1,2,term,habit,review of health-grades-k-to-2 u12-1. 2. A regular action examined for timing and effects.; review of health-grades-k-to-2 u12-1,written,yes
 health-grades-3-to-5,u01-1,3,term,aerobic,3. Movement that keeps the heart beating faster.,written,yes
 health-grades-3-to-5,u01-1,3,term,cool-down,review of physical-education-grades-k-to-2 u15-1. 3. Gradually ease the pace after activity.; review of physical-education-grades-k-to-2 u15-1,written,yes
-health-grades-3-to-5,u01-1,1,term,rest,review of health-grades-k-to-2 u12-1. 1. Consider the effect of a pause for tired Maya.; review of health-grades-k-to-2 u12-1,written,no
+health-grades-3-to-5,u01-1,1,term,rest,review of health-grades-k-to-2 u12-1. 1. Consider how enough sleep might help Maya at school.; review of health-grades-k-to-2 u12-1,written,no
 health-grades-3-to-5,u01-1,1,term,sleep,review of health-grades-k-to-2 u12-1. 1 and 2. Enough sleep can support focus.; review of health-grades-k-to-2 u12-1,written,no
 health-grades-3-to-5,u01-1,1,term,attention,review of health-grades-k-to-2 u09-1. 1 and 2. Following what a speaker says.; review of health-grades-k-to-2 u09-1,written,no
 health-grades-3-to-5,u01-1,1,term,wash,review of health-grades-k-to-2 u12-1. 1 and 2. Remove germs with soap and water.; review of health-grades-k-to-2 u12-1,written,no
@@ -33,30 +33,30 @@ health-grades-3-to-5,u01-1,3,term,bone strengthening,3. Show jumping in the week
 health-grades-3-to-5,u01-1,3,term,warm up,review of health-grades-k-to-2 u09-1. 3. Gradually increase the pace at the start.; review of health-grades-k-to-2 u09-1,written,no
 health-grades-3-to-5,u01-1,3,term,water break,review of health-grades-k-to-2 u02-1. 3. Make time for drinking during a shared activity.; review of health-grades-k-to-2 u02-1,written,no
 health-grades-3-to-5,u01-1,1,model,"body, mind and friends",review of health-grades-k-to-2 u01-1. 1. Connect familiar parts with three new spoke labels.; review of health-grades-k-to-2 u01-1,written,
-health-grades-3-to-5,u01-1,1,model,wellness wheel,1. Link pictured actions to labeled spokes with reasons.,written,
+health-grades-3-to-5,u01-1,1,model,wellness wheel,1. Link three new playground pictures to labeled spokes with benefits.,written,
 health-grades-3-to-5,u01-1,2,model,puzzle contact path,review of health-grades-k-to-2 u12-1. 2. Adapt the transfer idea to hands passing a marker.; review of health-grades-k-to-2 u12-1,written,
 health-grades-3-to-5,u01-1,2,model,habit step card,"2. Teacher then pairs name the action, when it fits and who benefits with reasons. Collect before E2.",written,
-health-grades-3-to-5,u01-1,3,model,invite line card,review of health-grades-k-to-2 u15-1. 3. Show a possible role and accept watching. Put away after retrieval.; review of health-grades-k-to-2 u15-1,written,
+health-grades-3-to-5,u01-1,3,model,invite line card,review of health-grades-k-to-2 u15-1. 3. Show after both prompts. Reuse for a missed invitation before independent water work.; review of health-grades-k-to-2 u15-1,written,
 health-grades-3-to-5,u01-1,3,model,weekly activity picture,"3. A complete week shows daily time, aerobic share and three weekly minimums.",written,
 health-grades-3-to-5,u01-1,1,routine,habit match,review of health-grades-k-to-2 u12-1. 1. Reconnect rest to a possible effect at school.; review of health-grades-k-to-2 u12-1,written,
 health-grades-3-to-5,u01-1,1,routine,wellness picture sort,review of health-grades-k-to-2 u06-1. 1. Connect actions to spokes and consider overlap.; review of health-grades-k-to-2 u06-1,written,
-health-grades-3-to-5,u01-1,2,routine,habit picture sort,2. Group five habits by who benefits directly.,written,
+health-grades-3-to-5,u01-1,2,routine,habit picture sort,2. Sort five habits. Apply the idea to Kai and Ren with different beneficiaries.,written,
 health-grades-3-to-5,u01-1,2,routine,look closely at a habit,"2 and 3. Apply the steps to a recording, sleep and a play break. Fade the card.",written,
 health-grades-3-to-5,u01-1,2,routine,paired message,"review of health-grades-k-to-2 u15-1. 2 and 3. Alternate a try and a specific cue, then revise.; review of health-grades-k-to-2 u15-1",written,
 health-grades-3-to-5,u01-1,2,routine,private face check,review of health-grades-k-to-2 u15-1. 2 and 3. Mark each skill step privately and choose one for further work.; review of health-grades-k-to-2 u15-1,written,
 health-grades-3-to-5,u01-1,3,routine,copy-the-move game,review of health-grades-k-to-2 u15-1. 3. Follow gentle motions or direct from a seat.; review of health-grades-k-to-2 u15-1,written,
 health-grades-3-to-5,u01-1,3,routine,pause for water,review of health-grades-k-to-2 u09-1. 3. Individual drinks offered throughout movement.; review of health-grades-k-to-2 u09-1,written,
-health-grades-3-to-5,u01-1,3,routine,activity and water timeline,3. Place a single pause and explain how it helps the players without the step card.,written,
+health-grades-3-to-5,u01-1,3,routine,activity and water timeline,3. Place and explain a shared pause without a card. Revise alone for two alternating teams.,written,
 health-grades-3-to-5,u01-1,1,material,wellness wheel sheet,1. Blank spokes and mixed pictures for linking actions.,written,
 health-grades-3-to-5,u01-1,2,material,habit picture cards,"2. Sleep, sun protection, sound, handwashing and tooth care.",written,
 health-grades-3-to-5,u01-1,2,material,step rating slip,2 and 3. Private marks and next step stay with the learner.,written,
-health-grades-3-to-5,u01-1,3,material,activity strip,3. One blank strip per pair for a play sequence.,written,
+health-grades-3-to-5,u01-1,3,material,activity strip,3. Shared scrap strip for pairs. Solo strip for Reds and Blues.,written,
 health-grades-3-to-5,u01-1,1,case,Maya's recess,"1. Tired after sharing a marker, about to eat and looking for a partner.",written,
 health-grades-3-to-5,u01-1,1,case,Maya at the library,E1 only. Friends want the same book the next day.,written,
 health-grades-3-to-5,u01-1,2,case,hand to marker,2. Retrieval only. Trace a cough on a hand through a shared object.,written,
-health-grades-3-to-5,u01-1,2,case,Noor's school day,2. A class recording models who benefits. Try a different habit in pairs.,written,
+health-grades-3-to-5,u01-1,2,case,Noor's school day,"2. Model shared sound. Check headphones, then a speaker. Try sleep in pairs.",written,
 health-grades-3-to-5,u01-1,2,case,Noor at pickup,E2 only. Write a waiting spot recommendation for two in sunshine.,written,
-health-grades-3-to-5,u01-1,3,case,Eli's move-and-copy game,"3. Offer a role, accept watching and place a water break.",written,
+health-grades-3-to-5,u01-1,3,case,Eli's move-and-copy game,"3. Mirror a partner, offer a role, accept a choice and revise after feedback. Plan water for alternating teams.",written,
 health-grades-3-to-5,u01-1,3,case,Eli leads the return,E3 only. Set the pace back to seats when fast play ends early.,written,
 health-grades-3-to-5,u01-1,4,case,Sam's activity fair,"4. New check setting for wellness, shared habits, protective choices, movement and an offer.",written,
 health-grades-3-to-5,u01-1,4,case,Jo finishes signs,4. Fair item 14 only. Lost sleep and the reason for a priority. Lee has the separate rehearsal in item 6.,written,
@@ -260,9 +260,9 @@ health-grades-3-to-5,u03-1,,text,alcohol label,14 item 6 only. Original statemen
 health-grades-3-to-5,u03-1,,text,where to go talk,11 and 14. English and Spanish invitation to use a fictional child with a chosen home or school adult.,planned,
 health-grades-3-to-5,u03-1,,case,fictional address,12. Blank field for privacy repair only.,planned,
 health-grades-3-to-5,u03-1,,case,closed office,10 stretch. Find a different route to the same help.,planned,
-health-grades-3-to-5,u01-1,2,case,Kai before a busy morning,2. Fresh matches. Link enough sleep to attention for Kai.,written,
-health-grades-3-to-5,u01-1,2,case,Ren and the loud story,2. Fresh matches. Ren lowers the volume for both listeners.,written,
-health-grades-3-to-5,u01-1,2,case,Two artists at one mural,2. E1 repair only. Show how sliding over makes room for another artist.,written,
+health-grades-3-to-5,u01-1,2,case,Kai before a busy morning,2. Fresh matches. Only Kai wears UV-blocking sunglasses while waiting outside with Pat.,written,
+health-grades-3-to-5,u01-1,2,case,Ren and the loud story,2. Fresh matches. Ren and Bo hear the change. Kit is out of earshot.,written,
+health-grades-3-to-5,u01-1,2,case,Two artists at one mural,2. E1 repair. Choose a way to make room or explain the effect of moving over.,written,
 health-grades-3-to-5,u01-1,3,case,The open garden cover,3. E2 repair only. Trace what the cover blocks and what can still get through.,written,
 health-grades-3-to-5,u02-1,,term,include,review of health-grades-k-to-2 u11-1. 5. Make room for both reactions to music.,planned,no
 health-grades-3-to-5,u02-1,,term,clean air,review of health-grades-k-to-2 u08-1. 8. Support keeping the club room free of smoke and vaping.,planned,no

@@ -1,8 +1,8 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,On your own,2,A,E1 A/O. Private cue at opening. Reconnect the mural action to belonging. Whole class at 11 of 30.
-1,2,s01-X1r,On your own,,O,E1 A/O. Private cue at opening. Reconnect the mural action to belonging. Whole class at 11 of 30.
-2,3,s01-X2,On your own,1,C,E2 C/O. Private cue at opening. Garden cover reduces exposure. Give a benefit. Whole class at 11 of 30.
-3,4,s01-X3,Launch,1,L,E3 L/O. Open the folder and act on the pace or benefit cue. Allow another 30 seconds to finish and close before the new cases.
+1,2,s01-X1,On your own,2,A,Private cue at opening. Mural action for A or effect for O. Retry at the other end. Include everyone if more than a third missed.
+1,2,s01-X1r,On your own,,O,Private cue at opening. Mural action for A or effect for O. Retry at the other end. Include everyone if more than a third missed.
+2,3,s01-X2,On your own,1,C,Show blocked and entering rays for C or benefit for O. Above a third scan during water revision. Allow 20 seconds of revision after the scan for a canopy retry.
+3,4,s01-X3,Launch,1,L,"Ordinary E3 L/O. 35 seconds to revise, 15 to check the cue. Use the remaining ten and 30 additional seconds for a new group retry and closure."
 4,5,s01-E1,Exit ticket,3,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
 4,5,s01-E2,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
 4,5,s01-E3,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
@@ -44,3 +44,5 @@ from_day,to_day,what,where,minutes,error,note
 9,10,s02-E6,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
 9,10,s02-E7,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
 9,10,s02-E8,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
+2,4,s01-X23,Launch,1,,"Short year only. Replaces E3 with C/L/O. 35 seconds to revise, 15 to check the cue. Use the remaining ten and 30 additional seconds for a new group retry and closure."
+5,6,s01-G1 s01-G2 s01-G3 s01-G4 s01-G5 s01-G6 s01-G7 s01-G8 s01-G9 s01-G10 s01-G11 s01-G12a s01-G12b s01-G13 s01-G14 s01-GT,Warm-up,1,,"One garden response returned with E5. Open for 15 seconds, correct for 45 without scoring. Keep four minutes for snack retrieval and the separate path repair."

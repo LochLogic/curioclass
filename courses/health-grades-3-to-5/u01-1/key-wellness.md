@@ -9,7 +9,7 @@ credit: ours
 
 # Parts of wellness · Private scoring guide
 
-Read each row from left to right. Accept equivalent words, gestures, pictures and languages. A sample shows one possible response. Record each component independently. An error letter identifies an idea to revisit only when the response shows it. Leave missing evidence without a guessed cause. Return E3 privately at launch. Close folders before the fair.
+Read each row from left to right. Accept equivalent words, gestures, pictures and languages. A sample shows one possible response. Record each component independently. An error letter identifies an idea to revisit only when the response shows it. Leave missing evidence without a guessed cause. Return E3 or the combined slip privately at launch. Close folders before the fair.
 
 | Item | Look for | Meets | Miss and possible code |
 |---|---|---|---|
@@ -33,3 +33,28 @@ Read each row from left to right. Accept equivalent words, gestures, pictures an
 | 14 | Any priority can earn credit with a reason. Credit any true link from sleep or rest to attention, energy or feelings. “Because Jo is tired” only repeats the story. | Ask for help with signs so Jo can rest and focus tomorrow. | Pick the most fun thing. (O) |
 
 For all checks use met for complete, partly for relevant but incomplete and not yet for absent or incorrect evidence. For example, washing without naming soap and water is partly for method. Judge timing and both effects separately. Give feedback on the offer and its occasion separately in 13. Keep those marks separate from the two grade 3 standards. On 14 leave the preference unrated.
+
+## Combined exit and garden guide
+
+On the short year use the combined exit instead of E2 and E3. Record the two links separately in the day 2 spaces. Look for less sun under cover and gradual slowing to let hearts settle. Circle the sun, pace or effect picture for the missing link. Use the empty box for incomplete evidence without a clear error. Use the check for complete work.
+
+For day 5 circle one row matching a missing step, otherwise a partial one. In 1 underline the needed part. In longer answers judge the selected component independently. Use the same scale as above. Mark only the selected retry in the last column. A complete record gets T. Use the letters only for errors actually shown.
+
+| Row | Cue | Look for |
+|---|---|---|
+| 1 | A | Use the marked physical, mental and emotional or social part. |
+| 2 | B | Wash with soap and water before lunch. Explain reduced transfer to self and others. |
+| 3 | C | Add sunscreen or equivalent skin protection and UV-blocking glasses or equivalent. |
+| 4 | D | Lower the volume or switch it off. |
+| 5 | E | Use floss or equivalent to reach the gap. |
+| 6 | F | Get enough sleep to help attention. |
+| 7 | G | At least an hour of moderate to vigorous activity today. |
+| 8 | H | Walk briskly to keep the heart pumping for most of the time. |
+| 9 | I | Add at least one vigorous day to reach three. |
+| 10 | J | Add at least one day of climbing and one of jumping. Days may overlap. |
+| 11 | K | Start gently so breathing speeds up gradually. |
+| 12a | L | Ease down to let breathing settle. |
+| 12b | M | Before, during and after, to replace water lost in sweat. |
+| 13 | N | Offer a way into a full team without pressure and explain inclusion. |
+| 14 | O | Accept any priority. Judge only the link from rest to attention, energy or mood. |
+| T | Transfer | Connect lower volume with less loud sound or hearing protection for the new group. |
