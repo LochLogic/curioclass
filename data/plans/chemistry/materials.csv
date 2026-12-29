@@ -16,9 +16,9 @@ bond cards,7,7 8,folder,student,Use the dated paper copy.,no
 comparison folds,8,8 9,folder,student,Keep later evidence covered until the independent prediction.,no
 gap record,9,9 10,folder,student,Keep later evidence covered until the independent prediction.,no
 chloride record,10,10 11,folder,student,Keep later evidence covered until the independent prediction.,no
-carbon record,11,11,folder,student,Keep later evidence covered until the independent prediction.,no
-ethene sheet,12,12,folder,student,Keep later evidence covered until the independent prediction.,no
-gas reports,13,13,folder,student,Keep later evidence covered until the independent prediction.,no
+carbon record,11,11 12,folder,student,Keep later evidence covered until the independent prediction. Return with the intact ticket fold.,no
+ethene sheet,12,12 13,folder,student,Keep later evidence covered until the independent prediction. Return with the intact ticket fold.,no
+gas reports,13,13 14,folder,student,Keep later evidence covered until the independent prediction. Return with the intact ticket fold.,no
 consensus sheet,14,14 15 16,folder,student,Use the dated paper copy.,no
 report panels,15,15 16,folder,student,Keep later evidence covered until the independent prediction.,no
 response sheet,16,16,folder,student,Use the dated paper copy.,no
@@ -27,7 +27,7 @@ row positions,4,4,folder,student,Issue only with the exit ticket.,no
 metal sketches,5,5,folder,student,Issue only with the exit ticket.,no
 layouts,9,9 10,folder,student,Issue only with the exit ticket.,no
 folded reaction record,10,10 11,folder,student,Issue only with the exit ticket.,no
-propane,12,12,folder,student,Issue only with the exit ticket.,no
+propane,12,12 13,folder,student,Issue only with the exit ticket. Return with the intact ticket fold.,no
 repair cards,16,16,folder,group,One assigned contrast per group.,no
 readiness sheet,16,16,folder,student,Reverse of assigned response branch.,no
 question sheets,1,1,question board,pair,One loose sheet per pair for the question board.,no
