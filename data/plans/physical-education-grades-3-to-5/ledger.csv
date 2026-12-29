@@ -64,7 +64,7 @@ physical-education-grades-3-to-5,u01-1,,material,three-move card,Day 7. Each dra
 physical-education-grades-3-to-5,u01-1,,case,walk and freeze,Day 1. Spoken freeze tag in fixed strips before the full moving routine.,planned,
 physical-education-grades-3-to-5,u01-1,,case,parade hands,E1. Mime a changing pace behind the parade curtain.,planned,
 physical-education-grades-3-to-5,u01-1,,case,first scan,"Day 2. Solo baseline past staggered marks, then partner pace changes.",planned,
-physical-education-grades-3-to-5,u01-1,,case,museum turn,E2. Trace and label a turn clear of the statue and visitors.,planned,
+physical-education-grades-3-to-5,u01-1,,case,museum turn,E2. Draw a turn clear of the statue and visitors. Check naming in the live lane.,planned,
 physical-education-grades-3-to-5,u01-1,,case,moving sort,"Day 3. Pair supplied sequences with a run, a large ball throw and a turning dance.",planned,
 physical-education-grades-3-to-5,u01-1,,case,last skip,E3. Name the phase after a final skipping round.,planned,
 physical-education-grades-3-to-5,u01-1,,case,three stations,"Day 4. Weave, mirror and play shadow tag with feedback on eyes up.",planned,
@@ -72,9 +72,9 @@ physical-education-grades-3-to-5,u01-1,,case,loop to dock,E4. Turn inward from a
 physical-education-grades-3-to-5,u01-1,,case,signals game,Day 5. Familiar starts and boundary markers. Dry-land water reminder.,planned,
 physical-education-grades-3-to-5,u01-1,,case,end island,E5. Enter and use a new island with an end stripe through the shared stop.,planned,
 physical-education-grades-3-to-5,u01-1,,case,tag and signals,Day 6. Rotate taggers in separated lanes and rejoin after a reset.,planned,
-physical-education-grades-3-to-5,u01-1,,case,busy middle,E6. Mark a path past two clusters and halt on the live signal.,planned,
+physical-education-grades-3-to-5,u01-1,,case,busy middle,E6. Mark a path past two clusters. Observe the halt separately at the end of play.,planned,
 physical-education-grades-3-to-5,u01-1,,case,changing court,"Day 7. Alter the court, then trade cards for a walking path.",planned,
-physical-education-grades-3-to-5,u01-1,,case,short practice strip,E7. New group fills the walking path. Explain and draw a warm-up revision.,planned,
+physical-education-grades-3-to-5,u01-1,,case,short practice strip,E7. Draw a revised moving start around a group on an overhead sketch.,planned,
 physical-education-grades-3-to-5,u01-1,,case,leading from memory,"Day 8. Group cards, changed widths and unscored paired order notes.",planned,
 physical-education-grades-3-to-5,u01-1,,case,inside merge,E8. Enter the return strip away from parked equipment.,planned,
 physical-education-grades-3-to-5,u01-1,,case,closing gate,Day 9 items 1 and 2. Parallel tagger approaches one opening. Watch conduct for everyone.,planned,
@@ -436,9 +436,9 @@ physical-education-grades-3-to-5,u05-1,,case,spare spot,49. Offer an invented pl
 physical-education-grades-3-to-5,u05-1,,case,rolling start,49. A partner feeds a slow roll from beside the mark for a wall kick.,planned,
 physical-education-grades-3-to-5,u05-1,,case,water break arrival,E49. Invite the returning player into a running game in a speech bubble.,planned,
 physical-education-grades-3-to-5,u05-1,,case,three ball stations,"50. Wall sends, curved foot carries and hand pushes with a real tally.",planned,
-physical-education-grades-3-to-5,u05-1,,case,color record,E50. Compare four shirt colors against mixed repeats. Green is missing.,planned,
+physical-education-grades-3-to-5,u05-1,,case,color record,E50. Record the first touch number by color. Leave Green blank.,planned,
 physical-education-grades-3-to-5,u05-1,,case,two pairs at one gate,R51. Test an agreement after two ends become one. Keep a brief record.,planned,
-physical-education-grades-3-to-5,u05-1,,case,shared start mark,E51. Give a safe release rule for groups with one starting place.,planned,
+physical-education-grades-3-to-5,u05-1,,case,shared start mark,E51. Decide who starts when a repeat would displace a first turn.,planned,
 physical-education-grades-3-to-5,u05-1,,case,two hand lanes,E52 and 3a and 3b. Separate five pushes per hand from ten steps per hand in fresh lanes.,planned,
 physical-education-grades-3-to-5,u05-1,,case,narrow wall panel,53 item 1a. Kick from rest toward a narrow panel.,planned,
 physical-education-grades-3-to-5,u05-1,,case,rolling gate feed,53 item 1b. Step alongside a slow feed and send through an empty gate for later collection.,planned,
@@ -698,7 +698,7 @@ physical-education-grades-3-to-5,u07-1,,case,week card,E67. Name a free activity
 physical-education-grades-3-to-5,u07-1,,case,side by side,68. Practice paired jumps on a spoken count and steps over a flat rope.,planned,
 physical-education-grades-3-to-5,u07-1,,case,silent ready,"E68. Agree silently, then land together twice.",planned,
 physical-education-grades-3-to-5,u07-1,,case,rope and beat,"69. Five tasks with private counts and feedback, then move to the class rhyme.",planned,
-physical-education-grades-3-to-5,u07-1,,case,beat break,E69. Compare the reserved pair and catch a strong beat after a rest.,planned,
+physical-education-grades-3-to-5,u07-1,,case,beat break,E69. Compare two runs capped at ten. Watch the accent jump separately.,planned,
 physical-education-grades-3-to-5,u07-1,,case,fresh mark,E70. Show an unaided choice at a fresh mark. Allow shared choices at their station.,planned,
 physical-education-grades-3-to-5,u07-1,,case,step change,E70. Report progress and privately change the next step.,planned,
 physical-education-grades-3-to-5,u07-1,,case,ten forward,71 item 1a. Produce the target run at the new assessment bay.,planned,
@@ -1142,11 +1142,11 @@ physical-education-grades-3-to-5,u11-1,,term,reset,review of physical-education-
 physical-education-grades-3-to-5,u11-1,,routine,kind restart,review of physical-education-grades-k-to-2 u10-1 [kind restart].,planned,
 physical-education-grades-3-to-5,u11-1,,term,leader,review of physical-education-grades-k-to-2 u13-1 [leader].,planned,no
 physical-education-grades-3-to-5,u11-1,,term,signal,review of physical-education-grades-k-to-2 u13-1 [signal].,planned,no
-physical-education-grades-3-to-5,u11-1,,model,team-talk,review of physical-education-grades-k-to-2 u17-1 [team-talk]. planned only.,planned,
+physical-education-grades-3-to-5,u11-1,,model,team-talk,review of physical-education-grades-k-to-2 u17-1 [team-talk]. Written origin. Reuse here is planned only.,planned,
 physical-education-grades-3-to-5,u11-1,,term,fix,review of physical-education-grades-k-to-2 u17-1 [fix]. planned only.,planned,no
 physical-education-grades-3-to-5,u11-1,,term,turn token,review of physical-education-grades-k-to-2 u19-1 [turn token]. planned only.,planned,yes
 physical-education-grades-3-to-5,u11-1,,material,turn token,review of physical-education-grades-k-to-2 u19-1 [turn token]. planned only.,planned,
-physical-education-grades-3-to-5,u11-1,,model,conflict steps,review of health-grades-k-to-2 u14-1 [conflict steps]. planned only.,planned,
+physical-education-grades-3-to-5,u11-1,,model,conflict steps,review of health-grades-k-to-2 u14-1 [conflict steps]. Written origin. Reuse here is planned only.,planned,
 physical-education-grades-3-to-5,u11-1,,term,scan,review of physical-education-grades-3-to-5 u01-1 [scan]. planned only.,planned,yes
 physical-education-grades-3-to-5,u11-1,,term,open space,review of physical-education-grades-3-to-5 u01-1 [open space]. planned only.,planned,no
 physical-education-grades-3-to-5,u11-1,,term,mirror,review of physical-education-grades-3-to-5 u01-1 [mirror]. planned only.,planned,no
@@ -1547,8 +1547,8 @@ physical-education-grades-3-to-5,u14-1,,term,low,review of physical-education-gr
 physical-education-grades-3-to-5,u14-1,,term,level,review of physical-education-grades-k-to-2 u02-1 [level].,planned,no
 physical-education-grades-3-to-5,u14-1,,term,chain,review of physical-education-grades-k-to-2 u09-1 [chain].,planned,no
 physical-education-grades-3-to-5,u14-1,,term,shape,review of physical-education-grades-k-to-2 u13-1 [shape].,planned,no
-physical-education-grades-3-to-5,u14-1,,term,start shape,review of physical-education-grades-k-to-2 u21-1 [start shape]. planned only. 135. Stay still before beginning the actions.,planned,yes
-physical-education-grades-3-to-5,u14-1,,term,end shape,review of physical-education-grades-k-to-2 u21-1 [end shape]. planned only. 135. Keep the last pose still after moving.,planned,yes
+physical-education-grades-3-to-5,u14-1,,term,start shape,review of physical-education-grades-k-to-2 u21-1 [start shape]. Written origin. Reuse here is planned only. 135. Stay still before beginning the actions.,planned,yes
+physical-education-grades-3-to-5,u14-1,,term,end shape,review of physical-education-grades-k-to-2 u21-1 [end shape]. Written origin. Reuse here is planned only. 135. Keep the last pose still after moving.,planned,yes
 physical-education-grades-3-to-5,u14-1,,term,cue,review of physical-education-grades-k-to-2 u01-1 [cue].,planned,no
 physical-education-grades-3-to-5,u14-1,,term,partner,review of physical-education-grades-k-to-2 u03-1 [partner].,planned,no
 physical-education-grades-3-to-5,u14-1,,term,signal,review of physical-education-grades-k-to-2 u13-1 [signal].,planned,no
@@ -1815,12 +1815,12 @@ physical-education-grades-3-to-5,u15-1,,case,first five,review of physical-educa
 physical-education-grades-3-to-5,u15-1,,case,rope and beat,review of physical-education-grades-3-to-5 u07-1 [rope and beat]. planned only.,planned,
 physical-education-grades-3-to-5,u15-1,,case,land like a cat,review of physical-education-grades-3-to-5 u03-1 [land like a cat]. planned only.,planned,
 physical-education-grades-3-to-5,u15-1,,case,two heights in line,"146. Opening, diagonal steps, sweep in place and hold at two levels.",planned,
-physical-education-grades-3-to-5,u15-1,,case,roof release,E147 only. Transform the roof and name the feature.,planned,
+physical-education-grades-3-to-5,u15-1,,case,roof release,Day 147. Watch the roof change before E147 names it.,planned,
 physical-education-grades-3-to-5,u15-1,,case,palm stop,E146 only. Turn palms and settle on the next beat.,planned,
 physical-education-grades-3-to-5,u15-1,,case,outward greeting,E148 only. Lead outward from an edge into a partner-facing finish.,planned,
 physical-education-grades-3-to-5,u15-1,,case,two shadow beats,E149 only. Contrast successive turns on steady claps.,planned,
-physical-education-grades-3-to-5,u15-1,,case,another solo ending,E150 only. Change the saved ending and name the difference.,planned,
-physical-education-grades-3-to-5,u15-1,,case,hand beat levels,E151 only. Identify the movement idea from high and low hand beats.,planned,
+physical-education-grades-3-to-5,u15-1,,case,another solo ending,Day 150. Save the original and new finishes. E150 names the observed change.,planned,
+physical-education-grades-3-to-5,u15-1,,case,hand beat levels,E151. Identify the drop in level over the final two beats of a continuous phrase.,planned,
 physical-education-grades-3-to-5,u15-1,,case,fixed partner mirror,148. Mirror in separate spots with no exchange where needed.,planned,
 physical-education-grades-3-to-5,u15-1,,case,new line cue watch,152 item 1a. New row and facing.,planned,
 physical-education-grades-3-to-5,u15-1,,case,new second style watch,151 closure for 152 item 1b. Fresh place and audience for the other dance.,planned,
@@ -1939,7 +1939,7 @@ physical-education-grades-3-to-5,u16-1,,routine,rotating caller,review of physic
 physical-education-grades-3-to-5,u16-1,,model,safe-space,review of physical-education-grades-k-to-2 u01-1 [safe-space].,planned,
 physical-education-grades-3-to-5,u16-1,,model,cue-words,review of physical-education-grades-k-to-2 u01-1 [cue-words].,planned,
 physical-education-grades-3-to-5,u16-1,,model,kick card,review of physical-education-grades-k-to-2 u04-1 [kick card].,planned,
-physical-education-grades-3-to-5,u16-1,,model,caller rule picture,review of physical-education-grades-k-to-2 u14-1 [caller rule picture]. planned only.,planned,
+physical-education-grades-3-to-5,u16-1,,model,caller rule picture,review of physical-education-grades-k-to-2 u14-1 [caller rule picture]. Written origin. Reuse here is planned only.,planned,
 physical-education-grades-3-to-5,u16-1,,case,first scan,review of physical-education-grades-3-to-5 u01-1 [first scan]. planned only.,planned,
 physical-education-grades-3-to-5,u16-1,,case,spare spot,review of physical-education-grades-3-to-5 u05-1 [spare spot]. planned only.,planned,
 physical-education-grades-3-to-5,u16-1,,case,playground map entry,review of physical-education-grades-3-to-5 u15-1 [playground map entry]. planned only.,planned,
@@ -2105,11 +2105,11 @@ physical-education-grades-3-to-5,u17-1,,case,step display,166. Sort a detected c
 physical-education-grades-3-to-5,u17-1,,case,arm replay,E166. Select a device and name a limit.,planned,
 physical-education-grades-3-to-5,u17-1,,case,new mark,167. Repeat a finish at another spot.,planned,
 physical-education-grades-3-to-5,u17-1,,case,week three strip,E167. Label four steady finishes on a scale of two.,planned,
-physical-education-grades-3-to-5,u17-1,,case,single change note,E168. Justify the one underlined feature privately.,planned,
+physical-education-grades-3-to-5,u17-1,,case,single change note,E168. Explain why the one changed feature fits.,planned,
 physical-education-grades-3-to-5,u17-1,,case,walk and seated reach,E169. Identify which work a step count misses.,planned,
 physical-education-grades-3-to-5,u17-1,,case,trio leaders,170. Build and lead three activity plans.,planned,
 physical-education-grades-3-to-5,u17-1,,case,visiting trio,E170. Adapt a march plan for balance.,planned,
-physical-education-grades-3-to-5,u17-1,,case,covered check,E171. Trace personal steps and locate the next check.,planned,
+physical-education-grades-3-to-5,u17-1,,case,covered check,E171. Tell the steps in order with a private indication of the check. Record no values.,planned,
 physical-education-grades-3-to-5,u17-1,,case,goal station return,"172 item 1. Repeat baseline conditions, recall and show a revised aim.",planned,
 physical-education-grades-3-to-5,u17-1,,case,private tracking window,172 item 2. Present tracking structure without values.,planned,
 physical-education-grades-3-to-5,u17-1,,case,silent helper,172 item 3. Signal and shield a record.,planned,
@@ -2416,15 +2416,15 @@ physical-education-grades-3-to-5,u19-1,,term,effort face,review of physical-educ
 physical-education-grades-3-to-5,u19-1,,term,starter,review of physical-education-grades-3-to-5 u11-1 [starter]. planned only.,planned,no
 physical-education-grades-3-to-5,u19-1,,model,safe-space,review of physical-education-grades-k-to-2 u01-1 [safe-space].,planned,
 physical-education-grades-3-to-5,u19-1,,model,cue-words,review of physical-education-grades-k-to-2 u01-1 [cue-words].,planned,
-physical-education-grades-3-to-5,u19-1,,model,tactics-question,review of physical-education-grades-k-to-2 u20-1 [tactics-question]. planned only.,planned,
-physical-education-grades-3-to-5,u19-1,,model,team-talk,review of physical-education-grades-k-to-2 u17-1 [team-talk]. planned only.,planned,
-physical-education-grades-3-to-5,u19-1,,model,conflict steps,review of health-grades-k-to-2 u14-1 [conflict steps]. planned only.,planned,
+physical-education-grades-3-to-5,u19-1,,model,tactics-question,review of physical-education-grades-k-to-2 u20-1 [tactics-question]. Written origin. Reuse here is planned only.,planned,
+physical-education-grades-3-to-5,u19-1,,model,team-talk,review of physical-education-grades-k-to-2 u17-1 [team-talk]. Written origin. Reuse here is planned only.,planned,
+physical-education-grades-3-to-5,u19-1,,model,conflict steps,review of health-grades-k-to-2 u14-1 [conflict steps]. Written origin. Reuse here is planned only.,planned,
 physical-education-grades-3-to-5,u19-1,,model,set card,review of physical-education-grades-3-to-5 u12-1 [set card]. planned only.,planned,
 physical-education-grades-3-to-5,u19-1,,model,bump card,review of physical-education-grades-3-to-5 u12-1 [bump card]. planned only.,planned,
 physical-education-grades-3-to-5,u19-1,,model,serve card,review of physical-education-grades-3-to-5 u12-1 [serve card]. planned only.,planned,
 physical-education-grades-3-to-5,u19-1,,model,paddle card,review of physical-education-grades-k-to-2 u05-1 [paddle card].,planned,
 physical-education-grades-3-to-5,u19-1,,model,effort-scale,review of physical-education-grades-k-to-2 u06-1 [effort-scale].,planned,
-physical-education-grades-3-to-5,u19-1,,model,before and during,review of physical-education-grades-k-to-2 u18-1 [before and during]. planned only.,planned,
+physical-education-grades-3-to-5,u19-1,,model,before and during,review of physical-education-grades-k-to-2 u18-1 [before and during]. Written origin. Reuse here is planned only.,planned,
 physical-education-grades-3-to-5,u19-1,,routine,one-cue feedback,review of physical-education-grades-k-to-2 u01-1 [one-cue feedback].,planned,
 physical-education-grades-3-to-5,u19-1,,routine,go and freeze,review of physical-education-grades-k-to-2 u01-1 [go and freeze].,planned,
 physical-education-grades-3-to-5,u19-1,,routine,space check,review of physical-education-grades-k-to-2 u08-1 [space check].,planned,
@@ -2528,7 +2528,7 @@ physical-education-grades-3-to-5,u20-1,,term,before,review of physical-education
 physical-education-grades-3-to-5,u20-1,,term,during,review of physical-education-grades-k-to-2 u18-1 [during]. planned only.,planned,yes
 physical-education-grades-3-to-5,u20-1,,term,drink,review of physical-education-grades-k-to-2 u18-1 [drink]. planned only.,planned,no
 physical-education-grades-3-to-5,u20-1,,term,water,review of physical-education-grades-k-to-2 u18-1 [water]. planned only.,planned,yes
-physical-education-grades-3-to-5,u20-1,,model,before and during,review of physical-education-grades-k-to-2 u18-1 [before and during]. planned only.,planned,
+physical-education-grades-3-to-5,u20-1,,model,before and during,review of physical-education-grades-k-to-2 u18-1 [before and during]. Written origin. Reuse here is planned only.,planned,
 physical-education-grades-3-to-5,u20-1,,term,energy,review of health-grades-k-to-2 u02-1 [energy].,planned,yes
 physical-education-grades-3-to-5,u20-1,,term,fruit,review of health-grades-k-to-2 u02-1 [fruit].,planned,yes
 physical-education-grades-3-to-5,u20-1,,term,snack,review of health-grades-k-to-2 u08-1 [snack].,planned,yes
@@ -2561,10 +2561,10 @@ physical-education-grades-3-to-5,u20-1,,case,class walk,E197 only. Add water mar
 physical-education-grades-3-to-5,u20-1,,case,snack sort,198. Show how one food can help either side of activity.,planned,
 physical-education-grades-3-to-5,u20-1,,case,long climb,"E198 only. Judge pita and pear, water and oatcake, apple and water independently.",planned,
 physical-education-grades-3-to-5,u20-1,,case,changed start,199. Change the first movement and give feedback on a timing decision.,planned,
-physical-education-grades-3-to-5,u20-1,,case,three-loop route,E199 only. Choose water stops including either pause or both.,planned,
+physical-education-grades-3-to-5,u20-1,,case,three-loop route,"E199. Select start, either or both pauses and finish. Exclude the walking flag.",planned,
 physical-education-grades-3-to-5,u20-1,,case,longer circuit,200. Use the extra working time and plan privately from memory.,planned,
 physical-education-grades-3-to-5,u20-1,,text,what helps me play,200 or short path 201. Private family card for a class circuit.,planned,
-physical-education-grades-3-to-5,u20-1,,case,playground leader,E200 only. Revise the message for a second round.,planned,
+physical-education-grades-3-to-5,u20-1,,case,playground leader,E200. Make the old bell a break and plan for a later finish.,planned,
 physical-education-grades-3-to-5,u20-1,,case,side steps first,"201 item 1 only. Lead side steps, heel taps and marching in that order.",planned,
 physical-education-grades-3-to-5,u20-1,,case,long relay,201 item 2 only. Explain timing and purpose for two classes with a gap between rounds.,planned,
 physical-education-grades-3-to-5,u20-1,,case,station break,201 item 3 only. Observe the water pause and independent return of an individual picture.,planned,
@@ -2729,7 +2729,7 @@ physical-education-grades-3-to-5,u21-1,,case,stalled tee play,206. Both sides wa
 physical-education-grades-3-to-5,u21-1,,case,short relay trial,206. Demonstrate the short connection to the mark.,planned,
 physical-education-grades-3-to-5,u21-1,,case,swing repair,"206. Track, set sideways or finish through contact.",planned,
 physical-education-grades-3-to-5,u21-1,,case,marked throw baseline,206. Record the throw and easy return without a runner.,planned,
-physical-education-grades-3-to-5,u21-1,,case,side gate diagram,E206. Trace two plays on a fresh left-strip diagram.,planned,
+physical-education-grades-3-to-5,u21-1,,case,side gate diagram,E206. Draw one play with action evidence for both roles.,planned,
 physical-education-grades-3-to-5,u21-1,,case,foam ring dispute,207. Disagree about a brush on a boundary and agree who watches.,planned,
 physical-education-grades-3-to-5,u21-1,,case,clear runner lead,207. Teach with the runner ahead at the strip.,planned,
 physical-education-grades-3-to-5,u21-1,,case,hidden ball landing,207. Cover the landing and pause.,planned,
@@ -2741,7 +2741,7 @@ physical-education-grades-3-to-5,u21-1,,case,angled pocket,E208. Gather a still 
 physical-education-grades-3-to-5,u21-1,,case,watcher choice,209. Two players want the first watch.,planned,
 physical-education-grades-3-to-5,u21-1,,case,tee agreement,209. Act out entries and agree on one team card.,planned,
 physical-education-grades-3-to-5,u21-1,,case,straight base game,209. Play to a straight base with fixed starting sides.,planned,
-physical-education-grades-3-to-5,u21-1,,case,switched starts,E209. Reverse starting sides and hide one arrival for a teammate's play.,planned,
+physical-education-grades-3-to-5,u21-1,,case,switched starts,E209. Reverse starts and show the arrival. Hide only when possession begins.,planned,
 physical-education-grades-3-to-5,u21-1,,case,bent sideline,210. Report a landing beyond a bent edge.,planned,
 physical-education-grades-3-to-5,u21-1,,case,gentle inning,210. Select a tee or a protected easy pitch after the prior watch.,planned,
 physical-education-grades-3-to-5,u21-1,,case,inning memory,E210. Write one custom with the time it was used.,planned,
@@ -2832,7 +2832,7 @@ physical-education-grades-3-to-5,u22-1,,case,broken middle,219. Find a hesitatio
 physical-education-grades-3-to-5,u22-1,,case,coach at the join,219. A partner offers another try after comparing the interrupted runs.,planned,
 physical-education-grades-3-to-5,u22-1,,case,link for a new watcher,E219 only. Transfer the repaired pair to another watcher.,planned,
 physical-education-grades-3-to-5,u22-1,,case,double transition,220. Alternate two joins and mime placement for the shift.,planned,
-physical-education-grades-3-to-5,u22-1,,case,single performance circle,E220 only. One uninterrupted performance at the side mark with Cedar watched.,planned,
+physical-education-grades-3-to-5,u22-1,,case,single performance circle,E220. One uninterrupted run from the side mark. Watch upright movers before the supervised pair.,planned,
 physical-education-grades-3-to-5,u22-1,,case,near end double run,221 item 1. Perform twice from the near end of the lane. Compare with 216.,planned,
 physical-education-grades-3-to-5,u22-1,,case,corners to curves,221 item 2. Name shape from the silent march and describe the change in the arms.,planned,
 physical-education-grades-3-to-5,u22-1,,case,occupied start,221 item 3. A new partner holds a finish before the incoming mover takes the station.,planned,
@@ -2923,13 +2923,13 @@ physical-education-grades-3-to-5,u23-1,,term,reach rescue,review of physical-edu
 physical-education-grades-3-to-5,u23-1,,term,throw rescue,review of physical-education-grades-k-to-2 u22-1 [throw rescue]. planned only.,planned,no
 physical-education-grades-3-to-5,u23-1,,term,floor model,review of physical-education-grades-k-to-2 u22-1 [floor model]. planned only.,planned,no
 physical-education-grades-3-to-5,u23-1,,term,buoyant,review of physical-education-grades-k-to-2 u22-1 [buoyant]. planned only.,planned,no
-physical-education-grades-3-to-5,u23-1,,routine,jacket fit check,review of physical-education-grades-k-to-2 u22-1 [jacket fit check]. planned only.,planned,
-physical-education-grades-3-to-5,u23-1,,routine,dry reach,review of physical-education-grades-k-to-2 u22-1 [dry reach]. planned only.,planned,
-physical-education-grades-3-to-5,u23-1,,routine,dry throw,review of physical-education-grades-k-to-2 u22-1 [dry throw]. planned only.,planned,
-physical-education-grades-3-to-5,u23-1,,routine,jacket coaching,review of physical-education-grades-k-to-2 u22-1 [jacket coaching]. planned only.,planned,
-physical-education-grades-3-to-5,u23-1,,routine,water stations,review of physical-education-grades-k-to-2 u22-1 [water stations]. planned only.,planned,
-physical-education-grades-3-to-5,u23-1,,model,jacket card,review of physical-education-grades-k-to-2 u22-1 [jacket card]. planned only.,planned,
-physical-education-grades-3-to-5,u23-1,,model,rescue card,review of physical-education-grades-k-to-2 u22-1 [rescue card]. planned only.,planned,
+physical-education-grades-3-to-5,u23-1,,routine,jacket fit check,review of physical-education-grades-k-to-2 u22-1 [jacket fit check]. Written origin. Reuse here is planned only.,planned,
+physical-education-grades-3-to-5,u23-1,,routine,dry reach,review of physical-education-grades-k-to-2 u22-1 [dry reach]. Written origin. Reuse here is planned only.,planned,
+physical-education-grades-3-to-5,u23-1,,routine,dry throw,review of physical-education-grades-k-to-2 u22-1 [dry throw]. Written origin. Reuse here is planned only.,planned,
+physical-education-grades-3-to-5,u23-1,,routine,jacket coaching,review of physical-education-grades-k-to-2 u22-1 [jacket coaching]. Written origin. Reuse here is planned only.,planned,
+physical-education-grades-3-to-5,u23-1,,routine,water stations,review of physical-education-grades-k-to-2 u22-1 [water stations]. Written origin. Reuse here is planned only.,planned,
+physical-education-grades-3-to-5,u23-1,,model,jacket card,review of physical-education-grades-k-to-2 u22-1 [jacket card]. Written origin. Reuse here is planned only.,planned,
+physical-education-grades-3-to-5,u23-1,,model,rescue card,review of physical-education-grades-k-to-2 u22-1 [rescue card]. Written origin. Reuse here is planned only.,planned,
 physical-education-grades-3-to-5,u23-1,,model,water rule pictures,review of physical-education-grades-k-to-2 u22-1 [water rule pictures]. planned only.,planned,
 physical-education-grades-3-to-5,u23-1,,model,floor model card,review of physical-education-grades-k-to-2 u22-1 [floor model card]. planned only.,planned,
 physical-education-grades-3-to-5,u23-1,,case,lake opening,review of physical-education-grades-k-to-2 u22-1 [lake opening]. planned only.,planned,
@@ -3087,3 +3087,7 @@ physical-education-grades-3-to-5,u24-1,,case,band map,237 exit only. Locate a pl
 physical-education-grades-3-to-5,u24-1,,case,free start,238 exit only. Interpret one independent start after the leader stops.,planned,
 physical-education-grades-3-to-5,u24-1,,case,second signal,"239 only. The square starts two attempts. Recall, support a new mover, connect the turn to PE and choose an action.",planned,
 physical-education-grades-3-to-5,u24-1,,case,last play,240 only. Follow an opening between two clear spots after private feedback.,planned,
+physical-education-grades-3-to-5,u04-1,,model,fitness-parts,"Day 33. Build the picture chart for heart and lung endurance, muscle strength, muscle endurance and flexibility.",planned,
+physical-education-grades-3-to-5,u04-1,,case,quick breath and calendar,"Day 34. Distinguish faster breathing during activity from a possible benefit of moving regularly, such as better sleep.",planned,
+physical-education-grades-3-to-5,u04-1,,case,effort at changing stations,"Day 35. Notice effort privately as landings, controlled throws and changes of direction rotate. Review the heart, count and face sequence without requesting totals.",planned,
+physical-education-grades-3-to-5,u04-1,,case,favorite station variations,Day 36. Change speed or shape at a favorite station to show an invented feeling or idea.,planned,

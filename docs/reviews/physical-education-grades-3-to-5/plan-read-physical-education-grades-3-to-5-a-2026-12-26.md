@@ -78,3 +78,35 @@ The following findings belong to the unit plans. Resolve them there before passi
 ## Read limits
 
 I compared the written plans, defaults, relevant frame and scope passages, PE guidance, questioned day goals and filtered ledger entries. I checked source coverage against field 10. The underlying external guides, local room and equipment, individual permissions, printed materials and actual turn speeds remain unverified. No day pages were opened. The time findings use the plans’ own rates and the brief’s 45 seconds per spoken ask.
+
+## Fixes applied (2026-12-26)
+
+1. Applied. Aligned the egg start to day 25 and kept incline instruction separate.
+2. Applied. Split compact visits across qualified lanes and completed item 7 before response.
+3. Applied. Counted four active and six drawing minutes for the card.
+4. Applied. Counted single-lane sends, fetches and shadows by round.
+5. Applied. Moved bounce watches and closer retries on one lane.
+6. Applied. Modeled handling before six carries and prioritized nine pairs on day 27.
+7. Applied. Budgeted alternating holds and protected the compact route.
+8. Applied. Replaced the oral queue with parallel sketches and counted dictation.
+9. Applied. Replaced the stated obstacle with an unmarked view.
+10. Applied. Returned E8 on day 9 and routed residuals to Map.
+11. Applied. Returned E40 before item 5 and kept Time for residuals.
+12. Applied. Distinguished written K to 2 origins from planned reuse.
+13. Applied. Qualified the throwing and cue reviews.
+14. Applied. Qualified the landing and carry reviews.
+15. Applied. Qualified the fitness and Health links.
+16. Applied. Separated direction, stop and tactics evidence from drawings.
+17. Applied. Separated identification and recall from holds and rolls.
+18. Applied. Made E38 one complete pair choice.
+19. Applied. Assessed place in play and named the move separately.
+20. Applied. Staggered approaches and reserved detailed observation for the focus group.
+21. Applied. Reserved the solo transition for E15.
+22. Applied. Added new patches to the proposer switch.
+23. Applied. Counted short day 7 and day 41 tasks.
+24. Applied. Budgeted the first watches and retrieval on short days.
+25. Applied. Joined private slips to each group's visit with overlap and access time.
+26. Applied. Split marking into two named passes.
+27. Applied. Removed the unsupported minimum and flagged cue verification.
+28. Applied. Separated filing from private cue evidence in all four responses.
+29. Applied. Protected handling and named six minutes of supervised mat access before day 64.

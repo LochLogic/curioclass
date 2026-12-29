@@ -84,3 +84,36 @@ The lower-band water rows are already written. Finding 14 changes the section's 
 - Filtered health-pe lookups also support the written K to 2 safe-space, go and freeze, one-cue feedback, one-way exchange, rope lane change and kind restart routines. The earlier plans in this band, including moving gather, role huddle, honest call, rope and beat, boundary watch and private goal visit, appear as planned. The course rows for 223 to 225 support the carry and readiness handoffs.
 - The source check was against unit field 10 and the section source notes. Unit 23 already flags the instructor manual, chapter 9, for the two strokes (u23-1.md:302) and a prior refusal for the supplementary rescue lesson (s23.md:123,183). The unit also names the county rescue source. No refused page was retried. No sources.csv rows, day pages or rendered materials were opened. Actual clearance, jacket fit, individual adaptations, finished pictures and classroom timing remain unverified.
 - The course baseline gate exited 0 and printed zero course failing lines and no new lines. Two underlying checks exited nonzero, `index-reports` and `plan-links`. The runner handles the post-write gate.
+
+## Fixes applied (2026-12-26)
+
+1. Applied. Reordered warmed live and written makeup.
+2. Applied. Bounded exchanges and fielding to clear lanes.
+3. Applied. Separated upright and supervised signals.
+4. Applied. Scheduled six supervised turns and recorded compact alternatives.
+5. Applied. Counted paired turns and assigned standing alternatives.
+6. Applied. Moved the dispute into guided time with a shorter route.
+7. Applied. Separated jacket waves and post-card scan.
+8. Applied. Replaced the missing return and specified folded rehearsal.
+9. Applied. Completed second-cue work before upright waves.
+10. Applied. Budgeted private sorting of up to five late slips.
+11. Applied. Protected the full moving repair before rotation.
+12. Applied. Sequenced both missing tasks before feedback.
+13. Applied. Protected all ten wall minutes.
+14. Applied. Distinguished written water routines from planned returns.
+15. Applied. Located the year-end check after unit 22.
+16. Applied. Required a named description of the change.
+17. Applied. Required readable action evidence or recorded narration.
+18. Applied. Moved meaning repair ahead of assessment.
+19. Applied. Restored the full matched baseline.
+20. Applied. Moved easing down after both active watches.
+21. Applied. Separated cue recalls and linked the call to its custom.
+22. Applied. Combined both routes on one trace and observed the whole watcher turn.
+23. Applied. Separated distances and strokes and linked narration to action.
+24. Applied. Matched the signed or spoken change to the link.
+25. Applied. Hid possession only after visible arrival.
+26. Applied. Reserved the uninterrupted run.
+27. Applied. Linked whole-course meaning to the observed station.
+28. Applied. Applied proportional repair triggers.
+29. Applied. Registered both sets of proposed errors.
+30. Applied. Pre-tabbed years and assigned extra reading time.

@@ -71,3 +71,29 @@ I checked the named plans, defaults, subject guidance, filtered ledger terms and
 | Grouping | 0 | 1 |
 | Source | 0 | 1 |
 | **Total** | **14** | **9** |
+
+## Fixes applied (2026-12-26)
+
+1. Applied. Restricted jumps to watched cleared zones and used standing alternatives.
+2. Applied. Scheduled warmed style makeups and private naming before feedback.
+3. Applied. Protected six replacement counts on day 157.
+4. Applied. Counted live and written completion before repair.
+5. Applied. Allocated warmed transfer and visit makeups.
+6. Applied. Replaced conflicting allocations with one folded sequence.
+7. Applied. Protected uninterrupted restart work and every bridge turn.
+8. Applied. Aligned parallel guides, dictation and marking with section visits.
+9. Applied. Set a shared clock for one-area turns.
+10. Applied. Removed the hold direction from item 1 and kept its criterion.
+11. Applied. Made the earlier cue conditional and regrouped from the current scan.
+12. Applied. Corrected written boundary and caller origins in the ledger and plans.
+13. Applied. Moved extra time to the hook and recap.
+14. Applied. Added recall-only practice and recheck.
+15. Applied. Saved the first and revised finishes separately.
+16. Applied. Added a private correction after collecting the labels.
+17. Applied. Separated handover observations and recall from closure.
+18. Applied. Moved performance before both naming exits.
+19. Applied. Separated action, place, invitations and counts.
+20. Applied. Used one continuous phrase for E151.
+21. Applied. Split both heavy marking windows by roster.
+22. Applied. Changed the recap threshold to a proportion.
+23. Applied. Aligned the manual edition and flagged page verification.

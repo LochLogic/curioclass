@@ -85,3 +85,38 @@ Filtered health-pe lookups supported the K to 2 pulse check (u12-1 day 126), eff
 The [heart institute's wrist guidance](https://www.nhlbi.nih.gov/health/heart/heart-beats) supports the light two-finger wrist placement. The [Nova Scotia safety guide](https://curriculum.novascotia.ca/sites/default/files/documents/resource-files/Physical%20Education%20Safety%20Guidelines%20%282021%29%20EN.pdf) covers obstacle clearance and supervision on printed pages 252 to 253 and room boundaries on 296. Use the section's clear surrounds and checked low net or floor line. The reference does not establish that a particular room or improvised support is safe.
 
 This is a plan read. Actual room capacity, school medical permissions, equipment condition, live transition speeds and the eventual pictures and printed pages could not be judged. Unit 10's access review and unit 12's equipment checks remain open as their field 10 notes specify.
+
+## Fixes applied (2026-12-26)
+
+1. Applied. Separated serves and returns with a common stop.
+2. Applied. Counted first tries and unseen contacts in one-lane visits.
+3. Applied. Aligned simultaneous watches and funded both E95 turns.
+4. Applied. Counted both 25-minute check days.
+5. Applied. Separated paired sends and private reasons.
+6. Applied. Counted short checks, baseline and one-bay use.
+7. Applied. Sequenced both debts before models and retries.
+8. Applied. Allocated all fifteen pair changes.
+9. Applied. Funded questions and first demonstration.
+10. Applied. Held the paired example until response.
+11. Applied. Restored E83, J and H when days drop.
+12. Applied. Budgeted helper rehearsal before the relay.
+13. Applied. Taught the opening before day 107 play and counted the fold on 109.
+14. Applied. Added the distinct 117 to 120 fold.
+15. Applied. Added secondary corrections and named retries.
+16. Applied. Finished height repair before the watch.
+17. Applied. Distinguished written conflict steps and planned grade 3 reuse.
+18. Applied. Verified the day 33 to 36 activities against the plan, added four planned u04-1 origins through the ledger script and qualified all four look-backs.
+19. Applied. Qualified the prior-year references.
+20. Applied. Separated movement, comparison, naming and justification evidence.
+21. Applied. Separated individual responses across the goal map and checks.
+22. Applied. Moved cue recall before the gate changes.
+23. Applied. Changed the sight line for the angle explanation.
+24. Applied. Changed picture order and identified keys by scene.
+25. Applied. Budgeted two marking passes.
+26. Applied. Added loop check, adjacent lanes and interrupted visits.
+27. Applied. Stopped wall retrieval and protected matching windows.
+28. Applied. Listed materials, boundaries and outstanding checks.
+29. Applied. Distinguished written vocabulary and new applications.
+30. Applied. Restored private pulse and practice chart retrieval.
+31. Applied. Timed card feedback before withdrawal.
+32. Applied. Protected individual shadow gathers.

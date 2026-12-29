@@ -94,3 +94,46 @@ Every named teaching exit and numbered end item has a Shape note, sometimes shar
 Filtered health-pe lookups support K to 2 PE days 173 (goals), 181 (stations), 183 (team talk), 191 (fixed rope), 204 (long tee), 219 and 223 (dance), and Health days 72 and 75 (conflict steps and invitation). The grade 3 pace build, catch card, balance, shadow dribble, partner start and rope and beat matches are planned. A day listed in the calendar establishes intended order only. The filtered ledger cannot establish the completion dates of the separate SEL or Dance courses.
 
 I checked the cited [bat instructions](https://myspheres.ca/en/curricular-activities/tee-ball/) and [Nova Scotia guidelines](https://curriculum.novascotia.ca/sites/default/files/documents/resource-files/Physical%20Education%20Safety%20Guidelines%20%282021%29%20EN.pdf) for the stated controls on handling, clearance and supervision (printed pages 43, 197 and 211 to 212). The [daily activity guidance](https://www.cdc.gov/physical-activity-basics/guidelines/children.html) supports the time used on day 67. The plans flag local side-feed and shared-rope arrangements for checking. I could not verify actual room capacity, equipment, child-specific restrictions, physical turn times or cultural permission for the proposed dance excerpts. This read did not inspect day files, source tables or rendered pages.
+
+## Fixes applied (2026-12-26)
+
+1. Applied. Moved side feeds after the warm-up.
+2. Applied. Funded modeling from the extra round.
+3. Applied. Scheduled two closure waves after all first watches.
+4. Applied. Protected seven station minutes and moved repair to entry.
+5. Applied. Funded clearance and release checks from the extra bend.
+6. Applied. Counted simultaneous signs and two spoken checks.
+7. Applied. Capped comparable runs at ten and preserved open counts.
+8. Applied. Protected invitation time and integrated tallying with stations.
+9. Applied. Extended both repairs through active waiting turns.
+10. Applied. Scheduled completion before models on both paths.
+11. Applied. Moved private comparisons ahead of feedback.
+12. Applied. Scheduled folder delivery, recess retry and entry receipt.
+13. Applied. Used the full rhyme for mutual readiness.
+14. Applied. Protected two sets of bounce makeup watches.
+15. Applied. Withdrew the model after a whole phrase.
+16. Applied. Qualified Health and restored the written short goal cycle.
+17. Applied. Used written invitation and conflict origins and qualified grade 3 links.
+18. Applied. Provided fresh cues and local models for planned handoffs.
+19. Applied. Qualified grade 3 returns and demonstrated missing actions.
+20. Applied. Separated written station origins from planned grade 3 reuse.
+21. Applied. Distinguished written dance reviews and planned reuse.
+22. Partly. Specified practice and deferral. Documented cultural swaps still require source and sensitivity review.
+23. Applied. Split the introduction around the two figures.
+24. Applied. Replaced two products with one numbered coverage record.
+25. Applied. Separated the two bounce settings and marks.
+26. Applied. Linked need and solution in one record.
+27. Applied. Separated name and performance in one pause.
+28. Applied. Separated three live watches from private responses.
+29. Applied. Separated the occasion and outcome prompts.
+30. Applied. Added a repeat turn competing with a first turn.
+31. Applied. Reserved the held reversal for the exit.
+32. Applied. Required comparison of the new performances.
+33. Applied. Separated gaze from distance feedback.
+34. Applied. Scheduled four close marks and live gap scan.
+35. Applied. Placed the beat question in each exchange.
+36. Applied. Booked safe space for all three exits.
+37. Applied. Allowed 15 minutes for six boxes.
+38. Applied. Registered E in unit 6.
+39. Applied. Registered G through I in unit 7.
+40. Applied. Registered E through G in unit 8.

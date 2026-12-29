@@ -78,3 +78,39 @@ I checked the goal maps, assessment prompts, private records, cue withdrawal, re
 Filtered health-pe lookups distinguish dated source rows from this course’s planned reuse rows. Math and SEL are external connections outside that ledger. I did not infer that their lessons had been delivered. The local PE indicator paraphrases and the unit field 10 records were the references for standards, activity credits and safety. Unit 20 explicitly leaves the food, fluid and local safety sources to check (u20-1.md:238). No new external fact was added.
 
 This is a plan read. Actual room clearances, equipment, individual supports, movement intensity, marking speed and printed materials have not been tested. No day files or source CSVs were opened.
+
+## Fixes applied (2026-12-26)
+
+1. Applied. Timed the final feeds in the observer's view.
+2. Applied. Matched all thirty leadership turns to the unit clock.
+3. Applied. Separated the two graph calendars and moved missing returns.
+4. Applied. Moved omitted practices and feedback to attended days.
+5. Applied. Specified simultaneous capacity and the supervised overflow requirement.
+6. Applied. Counted single-court starts and staggered passes.
+7. Applied. Allocated four paddle rotations with equipment and changes.
+8. Applied. Protected all necessary movement on both assessment days.
+9. Applied. Prioritized one opening repair and bounded secondary retries.
+10. Applied. Recorded all FITT choices before revision.
+11. Applied. Reserved the hand-path contrast until after E169.
+12. Applied. Added listener evidence, sorting and a private recheck.
+13. Applied. Distinguished four written origins from planned reuse.
+14. Applied. Qualified the water and log links.
+15. Applied. Capped additional time in adjacent windows.
+16. Applied. Allocated private hearings before coaching.
+17. Applied. Added spare balls or rotating mirrors.
+18. Applied. Separated cue, plan and knowledge evidence.
+19. Applied. Used single explanations and pointing within the sequence.
+20. Applied. Separated rally, recall and rule observations.
+21. Applied. Specified independent shapes for problem solving.
+22. Applied. Reserved the second-possession dispute for assessment.
+23. Applied. Counted tactics talk inside games.
+24. Applied. Identified written tactics and conflict origins.
+25. Applied. Distinguished the short cycle from the longer extension.
+26. Applied. Budgeted both marking passes and priorities.
+27. Applied. Added cold sort before recap for absentees.
+28. Applied. Protected matched replays and withheld interpretation.
+29. Applied. Required evidence before assigning cause.
+30. Applied. Added a passing point to the three loops.
+31. Applied. Established the old finish and new break.
+32. Applied. Kept evidence in the live retry.
+33. Applied. Changed both repair thresholds to proportions.
