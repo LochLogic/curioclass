@@ -36,7 +36,7 @@ Leave the page. Who is behind it? Why was it made? Does a second source back it?
 
 1. Sales listing. Order polished poster copies from the printer’s poster page.
 2. Duty sheet. The recorder posts nest totals for the east stretch each morning.
-3. Display credit. The artist made this page for a lesson on swimming routes.
+3. Display program. Swimming routes, room 4. Bring the artist’s page to follow the demonstration.
 
 ### Uncover one claim at a time
 

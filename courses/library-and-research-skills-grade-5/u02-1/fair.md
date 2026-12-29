@@ -35,8 +35,22 @@ I checked only the entrance tent. It stood at the left end.
 | ______ | __________ | __________ |
 | ______ | __________ | __________ |
 
-Job ______ Reader ______
+Follow both references. Write one detail you find at each destination.
+
+Who posted the diagram? Who uses it? What does it help them do?
+
+Job ______ Reader ______ Purpose ____________________________
 
 What the inspection covers __________________
 
-Correction to check __________________
+## Three rounds
+
+Use one notebook row per round. Record your decision, evidence and a limit. Check the matching answer on your returned papers. Keep or correct it and explain why.
+
+1. Follow both routes. Check answers 1 and 3.
+2. Trace the diagram to its maker. Check both answers to 2.
+3. Test the planned row. Check answer 4 and any notebook credit.
+
+Only if you need no repairs, uncover the next line and test the row again.
+
+**Second inspection** | I saw Food on the left and Entrance on the right.

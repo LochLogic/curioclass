@@ -22,7 +22,9 @@ Search log • Words ______ Result ______ Next action ______
 5. Beach Album (2025). A photographer’s hatchling pictures.
 6. Field Tables (2021). Measurements in unexplained codes.
 
-| Choice | Reason | Whole or part |
+Choose first. Open those readings before writing reasons.
+
+| Choice | New detail and reason | Whole or part |
 |---|---|---|
 | ___ | ______________ | ___ |
 | ___ | ______________ | ___ |
@@ -62,6 +64,6 @@ Independent survey | North Beach, eight nests. South Beach, four nests.
 
 Verdict and evidence __________________
 
-Use your notebook for your answer.
+Use your notebook for longer reasons and your answer.
 
 After sharing • Step ratings ______ Learned ______ Evidence clarity ______ Change ______

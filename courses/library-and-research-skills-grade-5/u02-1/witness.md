@@ -24,13 +24,28 @@ A page asks for your name and a photo. Act out your response.
 2. Complete east stretch log this morning • four nests.
 3. Nesting log • Turtle K nested at Bay Point.
 
-## Replace each record
+## Check the originals
+
+| Claim | Maker and aim | Outside clue | Verdict and evidence |
+|---|---|---|---|
+| 1 | ______ | ______ | ______ |
+| 2 | ______ | ______ | ______ |
+| 3 | ______ | ______ | ______ |
+
+Check against feedback. Star a correction. Continue in your notebook.
+
+What would settle the crossing? ______________________________
+
+## Replace the assigned records
 
 1. Sketch of North Beach alone • one nest.
 2. East stretch log this morning • four observers.
-3. Continuous track for Turtle K on trip J • west shore across bay to east shore.
 
-| Claim | New decision | Decisive detail |
+### Uncover after predicting
+
+3 | Continuous track for Turtle K on trip J • west shore across bay to east shore.
+
+| Claim | New decision | Change from original |
 |---|---|---|
 | 1 | ___ | __________ |
 | 2 | ___ | __________ |

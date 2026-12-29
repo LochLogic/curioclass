@@ -26,6 +26,10 @@ Which tells when the flag went up? ______
 
 Who raised it? ______
 
+In your notebook, explain why each reversed match fails.
+
+What record could identify the person who raised the flag?
+
 ### Use your folder cue
 
 Are the stripes lovely? ______
