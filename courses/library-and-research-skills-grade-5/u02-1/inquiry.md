@@ -2,7 +2,7 @@
 piece: blank
 course: library-and-research-skills-grade-5
 unit: 2.1
-version: draft
+version: draft 2
 credit: Curio Class
 ---
 # Return inquiry
@@ -38,17 +38,17 @@ Maker, aim and clue __________________
 
 <div style="break-before:page"></div>
 
-## Open chosen entries
+## Shore notes
 
 1. Nesting Map | Loggerhead nests per equal stretch
 
    Earlier • North 3, South 9. Later • North 8, South 4.
 
-   Magnetic patterns moved closer together in the north and farther apart in the south.
+   Magnetic patterns drew closer together in the north. They spread apart in the south.
 
-2. Coming Ashore | The narrator describes adult turtles returning from sea onto North Beach.
+2. Coming Ashore | The narrator names North Beach. Adults return there from the sea.
 
-3. Magnetic Clues | Each area has a pattern in Earth’s magnetic field. Young turtles might learn the local pattern. Adults might recognize it along the coast.
+3. Magnetic Clues | Each area has its own pattern in Earth’s magnetic field. Young turtles might learn it. Adults might recognize it along the coast.
 
 4. Beach Guide | For nest locations see Nesting Map. For shell shapes see Shell Guide.
 

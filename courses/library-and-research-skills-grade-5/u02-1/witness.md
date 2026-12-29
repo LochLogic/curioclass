@@ -2,7 +2,7 @@
 piece: blank
 course: library-and-research-skills-grade-5
 unit: 2.1
-version: draft
+version: draft 2
 credit: Curio Class
 ---
 # Witness strips
@@ -24,15 +24,17 @@ A page asks for your name and a photo. Act out your response.
 2. Complete east stretch log this morning • four nests.
 3. Nesting log • Turtle K nested at Bay Point.
 
-## Check the originals
+## New editions
 
-| Claim | Maker and aim | Outside clue | Verdict and evidence |
-|---|---|---|---|
-| 1 | ______ | ______ | ______ |
-| 2 | ______ | ______ | ______ |
-| 3 | ______ | ______ | ______ |
+| Outside clue | Maker | Aim |
+|---|---|---|
+| 1. Art lesson • Tutor’s poster page with tracing paper | ___ | ______ |
+| 2. Order form • Vendor’s east stretch page with nest flag prices | ___ | ______ |
+| 3. Swim practice plan • Coach’s routes page with drills | ___ | ______ |
 
-Check against feedback. Star a correction. Continue in your notebook.
+Final east stretch log this morning • three nests and one empty hole.
+
+Claim 2 verdict ______ Evidence ______
 
 What would settle the crossing? ______________________________
 
