@@ -84,3 +84,34 @@ I treated a trace with multiple cells or a tested program as one product. Separa
 Days 11, 12, 24 and 25 are separate course sessions in the filtered day rows. Check the receiving pages for the day 11 return of E10 and the paired draft, day 12 repair and retry, day 24 receipt of the revised quiz record, and day 25 response. The plans alone cannot establish delivery. No day pages were opened.
 
 Verify final reading totals across all sheets, the visibility of picture outcomes, actual classroom timings and tool behavior when materials exist. Keep the report view and editor on their named paper paths until available. No conclusion about finished pages or live equipment is implied.
+
+## Fixes applied (2026-12-28)
+
+1. Applied. Replaced round-one seating with resumable strips and a common six minutes. Day 21 combines the scorer check with cumulative testing once.
+2. Applied. Changed the shop decision to counter cleaning in s03 and u03-1. Only the pool shifts staff between hours.
+3. Applied. Kept the four practice bugs. E21 now removes an overlapping trigger. Both day 24 forms remove an extra output. Day 25 restores a missing output. Updated s04, u04-1 and the ledger.
+4. Applied. Replaced the supplied brush and tile answers with visual evidence and report spaces in s03 and u03-1.
+5. Applied. Separated badges, tallies and changed schedules or orders for the pool, crew and fair in both plans.
+6. Applied. Budgeted the eight short repair minutes across parallel panels, including 3 + 3 + 2 for D and E. Kept revision and retries separate.
+7. Applied. Combined A/B and C/F in one round each. Embedded earlier diagrams in the current task and kept the final two minutes for a new trial.
+8. Applied. Combined flash counts and paths in five minutes, then reserved five for both changed park runs and the claim.
+9. Applied. Changed R2 to faster confirmed wireless at a fixed desk and cable beyond coverage. Kept refusal and adult help.
+10. Applied. Made E19 conditional in both plans and the ledger. The trace is 2, 5, 5, display 5. Separated resetting from adding on a miss.
+11. Applied. Required a recommendation based on both button results and a reading aid, with a correctness row per program.
+12. Applied. Removed the intact bead line from the student task. Reveal knot to 6 and clip to 5 only after both attempts.
+13. Applied. Added four 30-minute paper paths with the final comparisons in subsequent private returns, including E4 at day 5 setup.
+14. Applied. Combined A and B on a five-minute button panel with three minutes for label correction. Preserved retrieval and station turns.
+15. Applied. Reconciled s04 and u04-1 project budgets. Kept eight individual minutes on both dates, shorter author turns and separate repair arrangements.
+16. Applied. Protected ten solo minutes on short day 13, with twelve entries, both drivers and the last card check in day 14 retrieval.
+17. Applied. Returned E7 during the appropriate day 9 writing round when day 8 folds. The correction replaces extra scrap practice.
+18. Applied. Recast the four checks and retries as one log, plan, annotated sort or labeled life strip each, retaining all criteria.
+19. Applied. Used one decision map with collection, purpose and both reasoned effects for each case.
+20. Applied. Joined E7 through E9 and E20 through E23 into individual traces, tested products, a recommendation or a submission checklist.
+21. Applied. Changed rehearsal card 6 and its key to read versus edit access to the same notes. Updated both plans and the ledger.
+22. Applied. Reserved the day 11 fault, access and conditional link samples with separate Shape lines and exclusions.
+23. Applied. Changed the loose mouse to a failed click on a highlighted tile. Only E1 uses a stationary pointer and substitute.
+24. Applied. Retrieved the missing invitation first, then contrasted an invited character without a fitting choice.
+25. Applied. Named reviewed algorithm and data words and separated the new jump, numbered line and record sense from prior teaching.
+26. Applied. Specified a single partition and keyed a comparison of spots across it without assuming the cause.
+27. Applied. Added evening totals, close reading and quick checks for days 5, 6, 17, 18 and 23, including delayed cases.
+28. Partly. Verified the conflict and referred it to the lead. The frame and scope require device days 13 and 19 to 23. Day 16 is Application. Kept the unit counts pending a ruling on mixed Understanding days under STANDARD.md lines 208 to 214.

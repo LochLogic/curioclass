@@ -61,3 +61,18 @@ Unit field 10 names sources for the historical evidence and workplace background
 | **Total** | **6** | **6** |
 
 Section plan 4 FIRM and 4 SOFT. Unit plan 2 FIRM and 2 SOFT.
+
+## Fixes applied (2026-12-28)
+
+1. Applied. Scheduled repeat panels inside independent work, both workshop repairs in one slot, both cutter checks on day 30, E30 return after the sitting and private retry checks during day 32. Carry unresolved needs to grade 5.
+2. Applied. Changed the fourth practice to one wrong blue tag. Square wins 2 to 1 then 3 to 0. E26 reserves the reversal and its unannounced vote.
+3. Applied. Kept the initial signal and repeat. Pairs commit privately on prepared panels with 60, 60, 30 and 90 seconds when four minutes remain.
+4. Applied. Required the sensitivity read before either day's cards, including alternate office materials, in fields 1, 6 and 11.
+5. Applied. Replaced the blanket s05 times with budgets for each day and path. Protected solo work, private amendments and closing. Added deferred comparisons to days 27 and 28.
+6. Applied. Restored 3 + 8 + 19 + 6 + 4 and kept 3 + 6 + 14 + 4 + 3. Removed the extra comparison and distinguished teaching repairs from response rounds.
+7. Applied. Specified the key drawing for D alone, the rolling control for C or both, and the control for everyone on the short path.
+8. Applied. Kept E27. Changed 31.2 to matching boxes under load and R2 to a changed label on the same picture. Updated both plans and the ledger.
+9. Applied. Joined each split prompt into one record, caption, warning or practice plan while retaining both criteria.
+10. Applied. Shortened 31.1 and 31.3 through 31.5 in unit field 5, retaining the evidence and keys.
+11. Applied. Scheduled three evenings each for the 90-minute sitting review and 60-minute retry review. Specified close reading, blank sorting and challenge spot checks.
+12. Applied. Identified all four reviewed terms by grade 3 section and day and separated contribution and the new sense of limit.
