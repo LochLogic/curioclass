@@ -1213,18 +1213,18 @@ s06-P112-3,"(12,4) for the second pair",,,Q,Reads the second column horizontally
 s06-P112-4,The time itself,,,P,Reports the input as the result.
 s06-P112-5,h = 8p,,,P,Reverses the direction and keeps the multiplier.
 s06-P112-6,The covered letter is always the output.,,,P,Lets the blank determine dependence.
-s06-P112-7,a = 3b,,,P,Swaps the input and output.
+s06-P112-7,a = 4b,,,P,Swaps the input and output.
 s06-P112-8,"7, 14, 21",,,x,Uses the first output as a multiplier.
-s06-P112-9,Dollars become independent.,,,P,Changes the input based on what is visible.
+s06-P112-9,Seats become independent.,,,P,Changes the input based on what is visible.
 s06-P113-1,110 meters,10*11,110,x,Uses the two-second distance as the unit rate.
 s06-P113-2,60,,,x,Stops after the tens.
 s06-P113-3,"(10,2)",,,Q,Places meters on the horizontal time axis.
 s06-P113-4,"(0,0)",,,R,Drops the fixed addition at zero.
 s06-P113-5,4 meters,,,x,Counts intervals without their scale.
-s06-P113-6,Both rows with input six go together.,,,x,Sorts by time instead of rate.
+s06-P113-6,Both rows with input seven go together.,,,x,Sorts by time instead of rate.
 s06-P113-7,"(40,8)",,,Q,Reverses the coordinates of the first point.
 s06-P113-8,Eight spaces means eight meters.,,,x,Does not apply the vertical scale.
-s06-P114-1,"2,300",25*92,2300,T,Uses 25 as the multiplier.
+s06-P114-1,"4,100",25*164,4100,T,Uses 25 as the multiplier.
 s06-P114-2,4.965,(4608+357)/1000,993/200,x,Aligns last figures rather than place values.
 s06-P114-3,"(3,15)",,,x,Decreases the output by one instead of four.
 s06-P114-4,0,,,R,Forces a fixed addition through the origin.
@@ -1245,3 +1245,6 @@ s06-P110-9,0.38 exactly,F(38;100),0.38,x,Rounds to hundredths without checking t
 s06-P108-10,18 and 27 dots,9*2|9*3,18|27,M,Multiplies nine by the number of factors.
 s06-P109-13,12/7 for (b),F(4;7)*3,12/7,M,Multiplies four sevenths by the factor count.
 s06-P111-8,7744 on both sides,(11*8)**2,7744,N,Squares the leading eleven on the left too.
+s06-P112-10,"(16,60) pairs different positions.",,,x,Matches the first new input to the second new output.
+s06-P113-9,The point for 5 seconds goes at 5 meters.,,,x,Counts intervals without their scale.
+s06-P114-10,The upper plot starts at zero.,,,R,Drops the fixed addition at zero.
