@@ -15,6 +15,8 @@ Invented notice. A ruler’s daughter claims the throne by descent. A general cl
 
 Religious communities could settle some affairs under their own rules. The scope varied over time. Ottoman tax records show a separate poll tax on non-Muslim subjects. A poll tax is charged per person. World History, chapter 4, and Ottoman taxation research.
 
+The Chaldiran study identifies the Ottoman rulers as Sunni Muslims.
+
 ## State service
 
 World History, chapter 4. Officials recruited Christian boys by force through the devshirme. They separated children from families, converted them to Islam and trained them. Some became janissaries, infantry soldiers.
@@ -23,6 +25,6 @@ Ottoman history study in Belleten. Some boys taken in the Balkans rose to powerf
 
 ## Frontier
 
-In the west, Ottoman rulers upheld Sunni religious authority. To the east, Safavid rulers upheld Shia religious authority. Their armies contested frontier lands. Both traditions continue today. See the study of Chaldiran.
+The Chaldiran study describes Safavid ruler Shah Ismail’s support for Shia Islam. Safavid lands lay east of Ottoman lands. Both Muslim traditions continue today.
 
 Decision __________ Family consequence __________ Evidence __________

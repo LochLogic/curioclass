@@ -13,7 +13,7 @@ Invented. A court official pays a copyist to complete a book. Circle the patron.
 
 ## Court record
 
-Babur established Mughal rule in northern India in 1526. The Victoria and Albert Museum describes Akbar’s order for an illustrated Book of Hamza. A writer prepared the stories, calligraphers copied them and court artists painted on cotton backed with paper.
+Babur established Mughal rule in northern India in 1526. His grandson, Mughal emperor Akbar, ordered the illustrated Book of Hamza. A writer prepared stories, calligraphers copied them and court artists painted on paper-backed cotton. Akbar’s court organized translations and illustrated books. Account from the Victoria and Albert Museum.
 
 ## Production file
 
