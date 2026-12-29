@@ -11,11 +11,13 @@ written and passed. This covers what comes after them. `scripts/kit.py brief` pr
    say "Nothing is ready for me; Claude has a final read to do" and stop. Never pick another issue instead.
 2. Branch from `origin/main` as CONTRIBUTING.md says, then print the brief the issue names, for one unit:
    - to write: `python -X utf8 scripts/kit.py brief section write <course> <unit>` (or `day`)
-   - to read: the same with `read` for `write`, when the issue lists that unit under "Next reads"
+   - to read: the same with `read` for `write`
+   - to fix what a failed read found: the same with `fix` for `write`
 3. Read `docs/pipeline/kit/lessons.txt`, then the whole brief. Before you change anything, run
    `python -X utf8 scripts/gate.py --course <course>` once, so later runs can tell new failures from old ones.
 4. Do that job, run its checks, open one pull request for the unit and turn on auto-merge.
-5. Tell the owner what you did and stop. **A read is always done in a new chat.** Never read what this chat wrote.
+5. Tell the owner what you did and stop. **A read is always done in a new chat.** Never read what this chat wrote or fixed.
+   The chat that filed a failed read may fix it.
 
 **Unit 1 goes first, alone.** Write and read unit 1 of visual arts, grades K to 2. Don't start unit 2 until Claude's
 final read has turned `section:visual-arts-grades-k-to-2:1.1` green in the issue's table. After that, units go in order,
