@@ -44,3 +44,5 @@ s01-P7-2,I wait for my name.,,,F,Give a brief cue and watch the next try.
 s01-P7-3,I turn into a crowded strip.,,,B,Give a brief cue and watch the next try.
 s01-P8-1,I hold a stretch first.,,,A,Give a brief cue and watch the next try.
 s01-P11-1,I hold a reach before moving.,,,A,Give a brief cue and watch the next try.
+s01-P8-2,Gives the last move instead.,,,x,Review the observed order privately. No score.
+s01-P8-3,Gives the first move instead.,,,x,Review the observed order privately. No score.

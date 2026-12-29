@@ -11,7 +11,10 @@ My number ______
 
 My marks are met, partly or not yet.
 
-My first turn ____________    My later turn ____________
+| My turns | Space | Control | Turn |
+| --- | --- | --- | --- |
+| First | ____ | ____ | ____ |
+| Later | ____ | ____ | ____ |
 
 My move word ____________
 
