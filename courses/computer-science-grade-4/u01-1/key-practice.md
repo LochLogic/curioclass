@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # Practice key
@@ -25,7 +25,7 @@ Only the marked plug and button are student jobs. Adults handle power and cases.
 
 Leave out address and badge. Screen is hardware. App is software. Match at entry. Room and cupboard keys govern permission. Start with baker in kitchen, guard at gate and clerk in office. Reject any mismatch. Second keys give gate, office and kitchen respectively. After the starting keys change hands, guard gains office, clerk gains gate. Baker keeps kitchen. Hall and last desk favor cable, loft wireless. Decline the unknown offer and ask an adult.
 
-Travelers may save time but neighbors may face more traffic. Accept other plausible effects. Making uses material. Sharing helps readers. More cameras for class photos cost metal, plastic and energy. A keeps taking photos and delays waste. Fixing B may save the class a replacement. Recycling C may supply metal to makers. Fern enters supplies only. Signing in gives no music key. Moss enters music only. The cook cannot enter the office.
+Travelers may save time but neighbors may face more traffic. Accept other plausible effects. The clock still holds its metal at the waste site. Accept other plausible stops beyond pickup. Making uses material. Sharing helps readers. More cameras for class photos cost metal, plastic and energy. A keeps taking photos and delays waste. Fixing B may save the class a replacement. Recycling C may supply metal to makers. Fern enters supplies only. Signing in gives no music key. Moss enters music only. The cook cannot enter the office.
 
 Keep four practice results hidden until attempts. Show only the matching state on each signal. Use explanations privately. Have later groups point to evidence for their own choices.
 
