@@ -8,7 +8,9 @@ credit: ours
 
 # Mineral pair
 
-Two rock views on land. The drawings show grains at different ages. They do not show elapsed time to scale.
+**About 4.54 billion years ago.** Earth formed. Scientists estimate its age by dating meteorites from the same early solar system.
+
+**Around 2.4 billion years ago.** A long rise in atmospheric oxygen began. The rock views on land span this change. Time is not to scale.
 
 ~~~
 Ancient sandstone          Younger red sandstone
