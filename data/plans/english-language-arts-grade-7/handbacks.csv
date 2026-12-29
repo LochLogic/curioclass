@@ -90,18 +90,19 @@ from_day,to_day,what,where,minutes,error,note
 45,46,Small group from day 45,own,5,V,Coach one remaining priority group. Other writers needing repair apply their own written cues independently and mark the changes. All repairing writers skip the model annotation. Secure writers annotate. N T U V
 46,47,s02-X46,warm-up,5,H,"Return the private cue. Only if more than a third miss H, use the whole opening to match the new preview to headings. Otherwise use the evidence slot. H"
 47,48,s02-X47,own,5,I,"Return at opening. Use the first five drafting minutes for one priority. If more than a third miss a move, transfer those minutes to the opening for that move. Reserve the next five drafting minutes for a separate need. I H"
-48,49,s02-X48,warm-up,5,J,"For a common miss, move three minutes of applying feedback to the draft into the two-minute opening. Otherwise coach the priority during drafting. Keep five separate minutes for the other need. J K"
-48,49,Small group from day 48,own,5,K,Separate need only. Others work independently. J K
-49,50,s02-X49,warm-up,5,L,One priority with the private cue. L M
-49,50,Small group from day 49,own,5,M,Separate need only. Others work independently. L M
-50,51,s02-X50,warm-up,5,H,"For a common miss, move two minutes of applying feedback to the revision into the three-minute opening. Otherwise coach the priority during editing. Keep five separate minutes for the other need. H S"
-50,51,Small group from day 50,own,5,S,Separate need only. Others work independently. H S
+48,49,s02-X48,own,5,J,"Return at opening. One five-minute slot at the start of drafting serves both needs, half for each. If more than a third miss the same move, three of those minutes join the opening for that repair. J K"
+48,49,Small group from day 48,own,5,K,Only after a longer opening. The smaller group meets in the first five minutes of finishing the draft. Others work independently. J K
+49,50,s02-X49,warm-up,5,L,"Read the six comments first, then repair one priority in the last two and a half minutes. L M"
+49,50,Small group from day 49,own,5,M,Second try for either need while everyone writes a new ending. L M
+50,51,s02-X50,own,5,H,"Return at opening. One five-minute slot at the start of editing serves both needs, half for each. If more than a third miss the same move, two of those minutes join the opening for that repair. H S"
+50,51,Small group from day 50,own,5,S,Only after a longer opening. The smaller group meets in the next five editing minutes. Others work independently. H S
 51,52,s02-X51,Partners,5,D,One priority with the private cue. D E F G
 45,47,Scene draft,own,0,,"Write one cue on each map, 15 scenes after day 45 and 15 after day 46. Return all of them for the five-minute revision on day 47."
-49,50,Draft and guide,warm-up,0,,Read both comments per row with the slip.
-50,51,Flagged passages,warm-up,0,,Return with the slip before editing.
+49,50,Draft and guide,warm-up,0,,All six rows now hold comments. Read them with the slip.
+50,51,Flagged passages,warm-up,0,,Two passages with written cues and three with a tick or short cue. Return with the slip before editing.
 52,56,s02-X52,Groups,0,,Include with the single portfolio return. P
 56,57,s02-X56,Check,0,,Private folder pickup after the check. No class repair.
 32,33,s02-P32-3,own,5,Z,"When the other two routes are occupied, use five separate annotation minutes for a written repair of whichever need remains, including a reader's second. Z goes first at opening when more than ten rely on authority."
 47,48,Small group from day 47,own,5,H,Use the next five drafting minutes only for a different need. Locate and explain evidence or match preview to heading order. Others draft. I H
 46,47,Small group from day 46,own,5,H,"Only if a third or fewer miss H, coach them during the first five evidence minutes instead of the opening. Match preview to headings while placing evidence. Others tag evidence independently. H"
+48,49,Draft and guide rows 1 and 2,warm-up,0,,Return in the folder. Row 2 guides the expanded detail. Row 1 waits for the day 50 trial.

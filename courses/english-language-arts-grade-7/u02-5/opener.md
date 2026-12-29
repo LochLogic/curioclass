@@ -13,7 +13,7 @@ Where might a reader lose the thread? Ask writers to point to a link, a term or 
 
 ## How the days run
 
-Keep the plan beside loose pages. Save a dated copy before each change. On day 49 give a strength and a next step for each guide row. Return them before revision. On day 50 ask partners to leave one reader question each. Give fresh written feedback on the new passages before day 51. Replace changed lines or leaves. Save the two clean pages and the trail for day 53.
+Keep the plan beside loose pages. Save a dated copy before each change. Write a strength and a next step for guide rows 1 and 2 after day 48 and for rows 3 to 6 after day 49. All six are back before the day 50 revision. On day 50 ask partners to leave one reader question each. After day 50 read two starred passages closely and check the rest quickly. Marking runs about 55, 70, 55 and 15 minutes over the four days. Replace changed lines or leaves. Save the two clean pages and the trail for day 53.
 
 ## The ideas and errors
 
