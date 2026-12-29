@@ -17,7 +17,7 @@ Collect the field work, job card and private plan each session. Write a strength
 
 Give each presenter two minutes and two 45-second questions, then 30 seconds to switch. Offer cards, a private turn, a reader or a scribe. Use large print or raised grid lines as needed. Keep closed records private. Release each data key only after all writers present for that form close their answers. Return feedback on day 94. At home an adult takes both roles. Use the extra teammate card and judge only observed collaboration.
 
-Absence from the first actual panel leaves cells 15 to 17 open. Reserve makeup.md and makeup-key.md for these students only (s06-Q15m, s06-Q16m, s06-Q17m). Allow two extra preparation minutes per returner for a sealed form, private note and separately sealed key at the station. Replace indexing at the next attended hearing with the first hearing’s extended schedule, including separate note time. After all present answers close, release that form’s key privately in minute 23. Collect both. Record one judgment per original cell. Move the 20-second tally and one-minute note cue to that evening. Revise a late draft for five desk minutes next hearing. For any work still missing, book private completion before response with the same time and key rules.
+Absence from the first actual panel leaves cells 15 to 17 open. Reserve makeup.md and makeup-key.md for these students only (s06-Q15m, s06-Q16m, s06-Q17m). Allow two extra preparation minutes per returner for a sealed form, private note and separately sealed key at the station. Replace indexing at the next attended hearing with the first hearing’s extended schedule, including separate note time. After all present answers close, release that form’s key privately in minute 23. Collect both. Record one judgment per original cell. Move the 20-second tally and 20-second note cue to that evening. Revise a late draft for five desk minutes next hearing. For any work still missing, book private completion before response with the same time and key rules.
 
 ## Folded schedules
 
@@ -53,5 +53,5 @@ For one owed retry clip the next numbered strip and its sealed check. Allow a mi
 | Ten losses above 30, 88 | Evidence, habits, choices with rehearsal, two tickets | | 266:40 |
 | 90 or 94 | No batch, one ticket | 10 | 13:20 |
 
-On the first actual panel mark six minutes per speaker plus 80 seconds per student for week five and data. At 40 with ten speakers allow 113 minutes 20 seconds. After the second hearing confirm notes for those already heard at 30 seconds each, up to ten minutes beyond the hour for folders. Read later revisions with their folders. Sort all records after the last panel.
+On the first actual panel mark six minutes per speaker plus 40 seconds per student for week five and data. At 40 with ten speakers allow 86 minutes 40 seconds. After the second hearing confirm notes for those already heard at 30 seconds each, up to ten minutes beyond the hour for folders. Read later revisions with their folders. Sort all records after the last panel.
 

@@ -27,7 +27,7 @@ Release only the matching check after the response closes.
 
 **H** Hear each, then try bold compact type against both needs.
 
-**I** Review Wednesday before Thursday release.
+**I** Review Thursday before Friday release.
 
 **J** A town wage record for the same job and period.
 
