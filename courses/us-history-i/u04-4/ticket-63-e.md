@@ -7,8 +7,8 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # Evidence 63 e
 
-Douglass, Narrative X, 1845. A group meeting for instruction was driven apart by men carrying sticks.
+Jane Johnson, testimony in the Still trial, Philadelphia, 1855. She took her older son’s hand and left the boat willingly despite her enslaver Wheeler’s attempt to stop her.
 
-Virginia education act of 1831, enforcement provision. Officials could intervene against meetings for instruction.
+Passmore Williamson, separate federal hearing, 1855. He recalled helping Johnson rise. Wheeler urged her to stay with him, but she and her children went ashore.
 
-Original summaries of historical records.
+Summaries.
