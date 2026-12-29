@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: One per child per account. Mark key words or gestures while listening. Keep covered.
+teacher_note: One per child for each press or boat sheet. Fill the top box only for a child heard privately. Keep covered.
 ---
 # My first try and my changes
 

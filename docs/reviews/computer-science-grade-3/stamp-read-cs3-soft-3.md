@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Read against the plan-read notes of 2026-12-29. Marking minutes, one-screen turn counts (4, 3, 4, 4 and three supervised), the four-card draft and the subtracting trace agree across scope, unit, section, day page and item rows. Sums re-added. No child task is lost.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"unit:computer-science-grade-3:3": {"docs/courses/computer-science-grade-3/s03.md": "213f643c4dc4b6ce"}} -->
