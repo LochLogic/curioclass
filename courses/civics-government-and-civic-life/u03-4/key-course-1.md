@@ -77,7 +77,7 @@ For day 48, group by the first missing link in origin, causes and principles, or
 
 **10.** Parliament legislates. Ministers and department staff implement laws. Government depends on Commons confidence. An English county council can provide libraries within its powers. British courts interpret Acts but generally cannot overrule them. US courts can refuse to apply unconstitutional legislation in a proper case.
 
-**Look for.** Parliament, ministers and staff, Commons confidence, one valid English council function and a qualified comparison of judicial power. Accept other taught services. **Cue.** Check what sustains a government and what a court can do to primary law.
+**Look for.** Parliament, ministers and staff, Commons confidence, one valid English council function and a comparison of judicial power. Accept other taught services. Accept that UK courts cannot overrule an Act of Parliament. **Cue.** Check what sustains a government and what a court can do to primary law.
 
 ## Day 50
 
