@@ -23,6 +23,10 @@ Luther, thesis 36, 1517. He argued that a truly repentant Christian could receiv
 
 World History Encyclopedia. Printers multiplied copies of arguments. Frederick protected Luther when he faced punishment. Separate the maker of an idea from people who helped it travel.
 
-Leo Baeck Institute records a hostile publication by Luther in 1543. A separate account from Columbia University describes his demands that year for attacks on Jewish homes and synagogues. The Holocaust Memorial Museum documents the harm of false accusations. Reject them without repeating them.
+Leo Baeck Institute, title page. Martin Luther, *Von Schem Hamphoras*, 1543. Woodcut columns frame the title.
+
+Columbia University, account of *On the Jews and Their Lies* (1543). Luther urged the destruction of Jewish homes and synagogues.
+
+The Holocaust Memorial Museum documents the harm of false accusations. Reject them without repeating them.
 
 Action ______ Carrier ______ Who was endangered? __________________

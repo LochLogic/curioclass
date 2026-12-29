@@ -250,16 +250,16 @@ from_day,to_day,what,where,minutes,error,note
 105,106,s07-X105,Warm-up,5,,Return privately. Repair one priority. Give individual cues for other gaps. Choose at most one follow-up below.
 106,107,s07-X106,Warm-up,1,,Private return only. Use the first five drafting minutes for the policy repair.
 107,109,s07-X107 s07-P107,Groups,0,,Preplace with booklet. No feedback during day 108.
-108,109,s07-A1 s07-A2 s07-A3 s07-A4 s07-A4b s07-A5 s07-A6 s07-A7 s07-A8,Groups,5,,Return privately with the claim and ticket. Mark one priority.
-109,110,s07-X109 s07-P109 s08-R1 s08-R2 s08-R3 s08-R4,Warm-up,5,,Return all before repair. Combine map and agency. Save R3 for 113 and R4 for 117.
+108,109,s07-A1 s07-A2 s07-A3 s07-A4 s07-A4b s07-A5 s07-A6 s07-A7 s07-A8,Groups,5,,"Return privately with the claim and ticket. Prewrite corrections, distinguishing A chronology from A frontier and N recognition from N naming. Return flagged earlier letters except B with it. Star one priority for one matching panel and retry."
+109,110,s07-X109 s07-P109 s08-R1 s08-R2 s08-R3 s08-R4,Warm-up,1,,Private return only. Write one cue for open T on the revision and for open P on the claim. Writers answer beside it in day 110 On your own. Send the printed R3 to 113 and R4 to 117.
 94,95,s07-X94,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P95-A2. An open A joins the day 109 return."
-94,95,s07-X94,Partners,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P95-A2. An open A joins the day 109 return."
+94,95,s07-X94,Partners,5,,The largest group's one retry when it is a third of the class or less. Use s07-P95-A2. An open A joins the day 109 return.
 95,96,s07-P95 s07-X95,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P96-B2, s07-P96-I2 or s07-P96-A2. An open B returns in Together on day 97, I at the day 98 return and A at the day 109 return."
 95,96,s07-P95 s07-X95,Partners,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P96-B2, s07-P96-I2 or s07-P96-A2. An open B returns in Together on day 97, I at the day 98 return and A at the day 109 return."
 96,97,s07-P96 s07-X96,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P97-C2, s07-P97-J2, s07-P97-S2 or s07-P97-U2. An open letter joins the day 109 return."
 96,97,s07-P96 s07-X96,Partners,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P97-C2, s07-P97-J2, s07-P97-S2 or s07-P97-U2. An open letter joins the day 109 return."
 97,98,s07-X97,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P98-I2 or s07-P98-T2. An open letter joins the day 109 return."
-97,98,s07-X97,On your own,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P98-I2 or s07-P98-T2. An open letter joins the day 109 return."
+97,98,s07-X97,On your own,5,,The largest group's one retry when it is a third of the class or less. Use s07-P98-I2 or s07-P98-T2. An open letter joins the day 109 return.
 98,99,s07-X98,Teach,5,,"Only above one third of the class. First five minutes, one retry with the dated silk case from the section 7.2 opener. Trace continuing trade, the loan, repayment, possible loss and a commission for a painter. Log remaining D or K for day 109."
 98,99,s07-X98,On your own,5,,"Only for a group of one third or less. First five minutes while others annotate, one retry with the dated silk case from the section 7.2 opener. Trace continuing trade, the loan, repayment, possible loss and a commission for a painter. Log remaining D or K for day 109."
 99,100,s07-X99,Teach,5,,"First five minutes above one third of the class. On short days also use this slot for a smaller group with everyone. Give s07-P100-6 once. Link funding, the earlier manuscript and possible Christian use. Two minutes to try and three to check the priority link. Log unresolved letters for day 109."
@@ -276,3 +276,38 @@ from_day,to_day,what,where,minutes,error,note
 104,105,s07-X104,On your own,5,,First five at or below one third of the class. Coach on evening classes while others frame a payment question. One retry only. Log remaining gaps for day 109.
 105,106,s07-X105,Teach,5,,First five above one third of the class or on short days with any misses. One retry only. Test the cart ban against independent evidence.
 105,106,s07-X105,Partners,5,,"Full day only, at or below one third of the class. Coach while others compare. Test the cart ban against independent evidence. One retry only. Log remaining gaps for day 109."
+109,110,s08-R1 s08-R2,Warm-up,5,,"After hook and private return. Crossing and refusal. Combine related gaps. Guide the largest need here above one third, with two distinct groups or on a short day. Otherwise practice independently. One guided turn per writer."
+109,110,s08-R1 s08-R2,Partners,5,,Full day only. Guide the distinct second group or a lone group at or below one third on crossing and refusal. On a short day move a lone group to Warm-up or the second group to the first five minutes of On your own. Use each route once.
+110,111,s08-X110,Warm-up,5,,"Return privately in minute one. Atlantic alternative and evidence of continuing eastern access. Combine related gaps. Guide the largest need here above one third, with two distinct groups or on a short day. Otherwise practice independently. One guided turn per writer."
+110,111,s08-X110,Partners,5,,Full day only. Guide the distinct second group or a lone group at or below one third on Atlantic alternative and evidence of continuing eastern access. On a short day move a lone group to Warm-up or the second group to the first five minutes of On your own. Use each route once.
+111,112,s08-X111,Warm-up,5,,"Return privately in minute one. Decree sequence and court jurisdiction. Combine related gaps. Guide the largest need here above one third, with two distinct groups or on a short day. Otherwise practice independently. One guided turn per writer."
+111,112,s08-X111,Partners,5,,Full day only. Guide the distinct second group or a lone group at or below one third on decree sequence and court jurisdiction. On a short day move a lone group to Warm-up or the second group to the first five minutes of On your own. Use each route once.
+112,113,s08-X112,Partners,5,,"Return privately at opening. After the independent exhibit response, use this slot only if R3 uses Warm-up (above one third). One expedition repair only."
+113,114,s08-X113,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
+113,114,s08-X113,Partners,5,,Alternative small group only. Keep repair if talk drops.
+114,115,s08-X114 s08-P114,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
+114,115,s08-X114 s08-P114,Partners,5,,Alternative small group only. Keep repair if talk drops.
+115,116,s08-X115,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
+115,116,s08-X115,Partners,5,,Alternative small group only. Keep repair if talk drops.
+116,117,s08-X116,Partners,5,,Return privately at opening. One combined repair. Protect this group while readiness takes the opening.
+117,118,s08-X117 s08-P117,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
+117,118,s08-X117 s08-P117,Partners,5,,Alternative small group only. Keep repair if talk drops.
+118,119,s08-X118,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
+118,119,s08-X118,Partners,5,,Alternative small group only. Keep repair if talk drops.
+119,120,s08-X119,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
+119,120,s08-X119,Partners,5,,Alternative small group only. Keep repair if talk drops.
+120,121,s08-X120,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
+120,121,s08-X120,Partners,5,,Alternative small group only. Keep repair if talk drops.
+121,122,s08-X121,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
+121,122,s08-X121,Partners,5,,Alternative small group only. Keep repair if talk drops.
+122,123,s08-X122,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
+122,123,s08-X122,Partners,5,,Alternative small group only. Keep repair if talk drops.
+109,113,s08-R3,Warm-up,5,,Recheck independently at opening before showing the account. Repair once here only above one third. E112 takes Partners. Record closure.
+109,117,s08-R4,Warm-up,5,,"Recheck before instruction. Repair above one third, otherwise use Partners and swap prior slip to opening. Record closure."
+122,123,Comparison table draft,Warm-up,0,,Return written comments with E122. Share its five minutes for reading before revision.
+123,125,s08-X123,Groups,0,,Return with booklet after sitting. Use the written move in group 4 as needed.
+123,125,s08-P123,Groups,0,,Students keep the scanned claim on day 123. Return any private note with the slip after the sitting.
+124,125,s08-A1 s08-A2 s08-A3 s08-A4 s08-A5 s08-A6,Groups,5,,Return with E123 privately. Star one priority for the four rounds.
+125,126,s08-X125,Warm-up,0,,Check during the last four minutes of day 125. Students retain the response in the folder for day 126. No new score.
+112,113,s08-X112,Warm-up,5,,"Return privately at opening. After the independent exhibit response, use this slot only if R3 uses Partners (at or below one third). One expedition repair only."
+109,113,s08-R3,Partners,5,,Recheck independently at opening before showing the account. Repair once here only at or below one third. E112 takes Warm-up. Record closure.

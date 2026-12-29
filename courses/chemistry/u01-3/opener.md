@@ -14,7 +14,7 @@ Track the destination of every atom. A double line contributes two shared pairs 
 
 Prepare paper counters, report folds and dated models. Return the private drawing cues for revision. Keep the final models sealed. Give only the clean class model and plain table during transfer. Cover later reports until predictions are dated. Give no coaching during the check. Reserve a supervised full period for an absence before revealing feedback, then a separate forty minutes for response. Keep next unit readiness on schedule.
 
-Allow 45 minutes after the check for scoring the saved record and writing two cues per student. After response allow 15 minutes each for scoring revisions and checking readiness.
+Allow 45 minutes after the check for scoring the saved record and writing two cues per student. After response allow 45 minutes for scoring revisions and 15 for checking readiness.
 
 ## Paper route
 
