@@ -9,13 +9,13 @@ credit: Curio Class
 
 Folder number ______
 
-Curio Class invented these practice pages.
+Curio Class invented these pages.
 
 ## Fit a spinning top tip
 
 Top → rankings
 
-Spinning top tips → these hits
+Spinning top tips
 
 **Buy Tips**  
 Spin Shop · Ad
@@ -23,7 +23,11 @@ Spin Shop · Ad
 **Tip Fitting**  
 Toy Bench
 
-Toy Bench offers Decorations or Parts. Parts opens Tips. Match the tip to the slot.
+Decorations → Paint / Stickers  
+Parts → Tips / Axles
+
+Axles · Center rod. Paint · Mix colors.  
+Tips · Match the tip to the slot. Stickers · Peel backing.
 
 ## Roll a paper cone
 
@@ -33,7 +37,7 @@ Paper cone rolling
 
 Catalog → Paper Forms, shelf P
 
-Encyclopedia → For this cone, roll from the marked corner.
+Encyclopedia → Roll from the marked corner.
 
 **Cone Packs**  
 Party Tray · Ad
@@ -41,9 +45,13 @@ Party Tray · Ad
 **Paper Forms**  
 Fold Room
 
-Fold Room offers Shapes or Tools. Shapes opens Cones. Start at the marked corner.
+Shapes → Tubes / Cones  
+Tools → Scissors / Rulers
 
-Connect each maker to its heading. Cross out offers. Trace the branches. Fill the gaps.
+Rulers · Measure edges. Tubes · Join edges.  
+Scissors · Cut outlines. Cones · Start at the marked corner.
+
+Link makers to hits. Cross out ads. Trace paths. Fill gaps.
 
 | Words | Return | Action |
 |---|---|---|

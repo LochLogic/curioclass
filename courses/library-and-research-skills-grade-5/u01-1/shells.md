@@ -41,16 +41,14 @@ White shell, ridged edge, two spots. Brown shell, smooth edge, no spots. First d
 5. My wonder __________________________
 6. My wonder __________________________
 
-Ask two different questions beyond the printed ones. Mark wonders a source could answer. Move six scraps. Replace the preference aloud with another new question the notes answer.
+Ask two new questions. Mark those a source could answer. Sort six scraps. Replace taste aloud with another new record question.
 
 ## Try new words
 
-Change each search before hearing the return.
+Change the first two searches. Broaden the third. Commit before each return.
 
 | Job | First try | Result |
 |---|---|---|
 | Find a loom part | part | toys |
 | Open a latch | latch | prices |
 | Tie a tassel | silk tassel knots | nothing |
-
-Shed Notes offers Paint or Latches. Latches opens Release. Lift this tab.

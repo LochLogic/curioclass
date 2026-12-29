@@ -45,8 +45,11 @@ Stencil cutting → prices
 
 Stencil trimming → Trim Shapes by Pattern Room
 
-Pattern Room offers Gallery, Techniques or Index.
+**Pattern Room**
 
-Techniques → Trim Shapes. Start at the notch.
+Gallery → Prints / Photos  
+Techniques → Trim Shapes / Cut Lines  
+Index → Tools / Shapes
 
-Index → Shapes → Trim Shapes.
+Tools · Blade sizes. Photos · Finished cards. Shapes · See Trim Shapes.  
+Cut Lines · Follow the ruler. Trim Shapes · Start at the notch. Prints · Samples.

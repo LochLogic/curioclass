@@ -53,7 +53,7 @@ s01-P2-6,Are these the nicest holes?,,,A,Use a recorded detail about the holes.
 s01-P2-7,Try cutting again after prices.,,,H,"Match patterns and sales to narrowing, prices to the swap, and Trim Shapes to a working route."
 s01-P2-8,Gallery.,,,G,Use the other working path.
 s01-P2-9,The prettiest coat wins.,,,A,Accept a prediction and a source on what the coat does.
-s01-P2-10,Is it the best leaf? Ask a book.,,,A,Choose a specific feature and a source that could reveal it.
+s01-P2-10,Is it the best leaf? Ask a book.,,,A,"Give a focused question about another leaf feature, a tentative answer and a source that could test it."
 s01-P3-1,Both give only a title.,,,x,The catalog locates Slow Travelers. The entry explains movement with a muscular foot and mucus. Accept one accurate movement detail.
 s01-P3-2,Cutting.,,,D,Identify sale.
 s01-P3-3,Mark the nicest shell as a fact.,,,A,Two distinct neutral questions beyond the printed ones. Mark according to possible evidence.
@@ -67,7 +67,7 @@ s01-P3-10,The shelf letter explains warmth.,,,x,The encyclopedia gives protectio
 s01-P3-11,Which jar is nicest?,,,A,Choose what the label shows.
 s01-P3-12,Both just give a shelf.,,,x,Separate the book location from the instruction.
 s01-P4-1,"Tomorrow, five.",,,B,Only yesterday’s count is recorded.
-s01-P4-2,I know everything because I saw the bat.,,,x,Credit a clear gap about navigation and a reasoned scope judgment. Allow uncertainty.
+s01-P4-2,I know everything because I saw the bat.,,,x,"Give a known detail, a gap about navigation and a scope judgment with a brief reason. Accept explained uncertainty."
 s01-P4-3,I found the word steering in the index.,,,x,Log actual matches or misses and what followed. Navigation leads to both texts.
 s01-P4-4,Smell guides all bats in flight.,,,x,Distinguish echoes for most bats and sight in flying foxes. Allow a supported limit for each.
 s01-P4-5,All bats use sound.,,,x,Limit the sound claim to most bats and link flying fox navigation to sight. Name the makers.

@@ -21,9 +21,11 @@ Curio Class invented this display tally for practice.
 
 Yesterday ||||| · Tomorrow ?
 
-How do bats find their way in the dark?
+How do **(1) bats (2) find their way** in the dark?
 
 Known ______ Missing ______ Small enough? ______
+
+Why? ________________________________________
 
 Key words ______________________________
 

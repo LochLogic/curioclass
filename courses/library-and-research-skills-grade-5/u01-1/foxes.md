@@ -15,7 +15,7 @@ From above, a river can look like a winding line. A road can make another line a
 
 Memory helps too. Flying foxes can return to places where they have eaten before. They can even find a familiar branch where they rested among other flying foxes.
 
-Now picture the trees at the bend. A flying fox looking for a meal has another useful sense. It can use its sense of smell to find food. Flying foxes feed on fruit and nectar. Nectar is the sweet liquid in flowers.
+Now picture the trees at the bend. A flying fox looking for a meal has another useful sense. It can use its sense of smell to find food. Flying foxes feed on fruit and nectar.
 
 A visitor to a flower may carry something away besides a meal. Pollen can stick to the animal’s fur. Some rubs off on other flowers as the flying fox moves among the trees.
 

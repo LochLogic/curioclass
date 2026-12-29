@@ -35,7 +35,11 @@ Top handle fitting → two results
 
 **Top Parts** · Turn Table
 
-Turn Table offers Finishes or Assembly. Assembly opens Handles. Align these marks.
+Finishes → Wax / Paint  
+Assembly → Handles / Disks
+
+Disks · Fit the rim. Wax · Buff lightly.  
+Handles · Align the marks. Paint · Choose a color.
 
 ## Find a lanyard pattern
 
