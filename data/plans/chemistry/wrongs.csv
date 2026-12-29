@@ -85,7 +85,7 @@ s01-P7-1,One oxygen nucleus disappears when charges balance.,,,G,Check the speci
 s01-P7-2,Each pair forms its own separate shared molecule.,,,E,Check the specific reasoning in this response.
 s01-P7-3,Each nitrogen needs five lines because it starts with five outer electrons.,,,M,Check the specific reasoning in this response.
 s01-P7-4,Each line represents only one electron.,,,x,Describe the gap without an error group.
-s01-P7-5,The window shows separate lithium chloride molecules.,,,E,Check the specific reasoning in this response.
+s01-P7-5,The crop shows separate molecules made of pairs of ions.,,,E,Check the specific reasoning in this response.
 s01-P8-1,The nucleus shields the outer electron from itself.,,,x,Describe the gap without an error group.
 s01-P8-2,Six outer electrons mean six bonds.,,,M,Check the specific reasoning in this response.
 s01-P8-3,The two have equal shielding because each has one outer electron.,,,x,Describe the gap without an error group.
@@ -101,10 +101,19 @@ s01-P10-2,Chlorine needs seven sodium atoms because it has seven outer electrons
 s01-P10-3,I will copy the entire drawing without checking my cue.,,,x,Describe the gap without an error group.
 s01-P10-4,The chlorine pair loses a nucleus during transfer.,,,G,Check the specific reasoning in this response.
 s01-P10-5,The ions confirm that separate covalent molecules formed.,,,E,Check the specific reasoning in this response.
-s01-X6b,Three aluminum ions for two oxide ions.,,,x,The ratio is reversed. Nine positive units and four negative units do not balance. Compare the charge totals in the next opening.
+s01-X6b,Three aluminum ions for two oxide ions.,,,x,The ratio is reversed. Nine positive units and four negative units do not balance. Compare the charge totals in the assigned day 7 repair.
 s01-P1-8,"Potassium bubbled the most, so my explanation must be right.",,,x,The original order alone cannot distinguish the causes.
 s01-P2-8,Can we see more dots?,,,x,Both accounts predict more visible dots.
 s01-P2-9,Six atoms prove someone paired them by hand.,,,x,The count alone cannot establish the cause.
 s01-P4-5,The second belongs at nitrogen because it has seven neutrons.,,,x,Check which count fixes the square.
 s01-P4-6,A row ends whenever there are two outer electrons.,,,x,Distinguish filling the first level from occupying a new level.
 s01-P2-10,"Yes, because every atom is neutral.",,,x,Describe the gap without an error group.
+s01-P7-6,More protons alone make magnesium hold tighter.,,,D,Check the specific reasoning in this response.
+s01-P8-6,Each pair stops at its own molecule.,,,E,Check the specific reasoning in this response.
+s01-P6-7,Three lithium ions balance three oxide ions.,,,x,Describe the gap without an error group.
+s01-P7-7,Stop at the last separate molecule.,,,E,Check the specific reasoning in this response.
+s01-P10-6,A lithium nucleus moves to chlorine.,,,G,Check the specific reasoning in this response.
+s01-P7-8,One A⁺ and three B³⁻ balance.,,,x,Describe the gap without an error group.
+s01-P8-7,The second nucleus moves one square because it has another neutron.,,,B,Check the specific reasoning in this response.
+s01-P10-7,Keep the rule because the guide is trusted.,,,H,Check the specific reasoning in this response.
+s01-P10-8,The trusted chart must stand despite the test.,,,H,Check the specific reasoning in this response.

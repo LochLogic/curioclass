@@ -7,6 +7,10 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Claim and feedback
 
+<style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot {font-size:12pt;line-height:1.25} body.student p {margin:.22em 0} body.student h2 {margin:.4em 0 .2em} body.student .foot {margin-top:.25em;padding-top:.15em} body.student svg {display:block;margin:0 auto} body.student p {break-inside:avoid}</style>
+
+Folder number ____________________
+
 Was the age of 1300 to 1600 a rebirth, or a story told about it later? Follow the claim sheet.
 
 Use your folder. Draft on lined paper. Explain an attributed detail for each strand.

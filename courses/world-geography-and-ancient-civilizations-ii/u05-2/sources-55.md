@@ -10,17 +10,35 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 
 Place 1200 BCE, 600 BCE and 200 CE on one scale. Mark the closer pair.
 
-Can a society with oral records have government and specialized work? ______
+<style>body.student {font-size:12pt;line-height:1.18} .student p {margin:.3em 0} .student pre.typed:first-of-type {padding-top:.24in} .student table {width:100%} .student td {height:.23in;padding:0 .06in} .student th:first-child {width:26%}</style>
 
-Can a trait list establish superiority? ______
+One century per space. Label three ticks. Write Y or N for each question.
+
+```
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|    ___  ___
+```
+
+Can a society with oral records have government and specialized work?
+
+Can a trait list establish superiority?
 
 Made-up settlements • Reed stores extra grain and names judges in oral accounts. Clay has workshops and a monument.
 
-Record evidence or ? for each settlement. Keep separate details within each heading.
+Record evidence or ? for each settlement. Use one row at a time.
 
-Surplus ___ Cities ___ Social classes ___ Specialized work ___
-
-Government / religion / learning ___ Technology / monuments / art ___ Written or oral records ___
+| Trait | Reed | Clay |
+|---|---|---|
+| Surplus |  |  |
+| Cities |  |  |
+| Social classes |  |  |
+| Specialized work |  |  |
+| Government |  |  |
+| Religion |  |  |
+| Learning |  |  |
+| Technology |  |  |
+| Monuments |  |  |
+| Art |  |  |
+| Written or oral records |  |  |
 
 BCE • Each interval is 100 years. Align rows from the left.
 
@@ -32,7 +50,7 @@ India      |.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
 China      |.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
 ```
 
-Shade approximate bands. Old Kingdom 2650 to 2130. Mesopotamian cities sampled from 2600 to 1800. Mark Ashoka within the third century. Qin 221 to 206. Enlarge the last two centuries equally below. Each interval is ten years.
+Shade approximate bands. Old Kingdom 2650 to 2130. Mesopotamian cities sampled from 2600 to 1800. Ashoka ruled about 273 to 232 BCE. Qin 221 to 206. Enlarge the last two centuries equally below. Each interval is ten years.
 
 ```
            300                 200                 100
@@ -42,4 +60,6 @@ India      |.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
 China      |.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
 ```
 
-Overlap ______
+Overlap year and places ______________________________
+
+Ashoka and Qin ______________________________

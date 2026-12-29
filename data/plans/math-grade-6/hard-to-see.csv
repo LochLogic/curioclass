@@ -106,3 +106,13 @@ day,idea,kind,note
 105,Moving a partition,moves,Each area changes while the outside rectangle stays fixed.
 106,Matching terms separated by a constant,hidden,Reordering preserves each term and exposes the matching variable units.
 107,A common side in both areas,hidden,Both terms must be divided by the common side to recover the widths.
+108,Copying an entire collection,moves,Each copy contains all the dots from the preceding step.
+109,An outside multiplier and a grouped base,hidden,A factor outside the base appears only once.
+110,Counting square and cubic units,hidden,The exponent controls the units as well as the number.
+111,An extra copy of a factor,hidden,Grouping changes how often a factor occurs.
+112,Two roles in a single row,hidden,The same row holds a chosen input and a resulting output.
+113,Reading two different interval sizes,moves,One row becomes a point by two moves on different scales.
+114,A positive height at input zero,picture is enough,A graph can start above zero even when the input is zero.
+115,How the gap in pay builds over time,picture is enough,A difference between two hourly changes accumulates across the same number of hours.
+116,One letter with two different jobs,hidden,An equation can restrict a letter that was free to take several values in an expression.
+117,Whether a changed method survives a fresh example,hidden,A changed answer may hide an unchanged method.
