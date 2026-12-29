@@ -1318,10 +1318,14 @@ def outside_ok(course, k, st, cache=None):
     return p is None or (p[0] == course and (_kit_subject(course), k) in kit.OUTSIDE_PILOTS)
 
 
+GEMINI_TRIES = 3      # failed reads in a row before a unit goes back to Claude
+
+
 def gemini_job(course, k, st, ns, cache=None):
     """The one next job Gemini takes on an Arts and Music layer issue (Lemay, 2026-12-28): (what, the command that
     prints its brief), or None when there is nothing for it to do now. Units go in order, so it is the unit of the
-    first section or day that is not green; one that waits for Claude's final read holds the units after it."""
+    first section or day that is not green; one that waits for Claude's final read holds the units after it. A failed
+    read is fixed before it is read again; after GEMINI_TRIES failed reads in a row the unit waits for Claude."""
     if k not in ('section', 'day') or _kit_subject(course) != 'arts' or not outside_ok(course, k, st, cache):
         return None
     n, s = next(((n, s) for n, s, _ in ns if s != 'green'), (None, None))
@@ -1334,7 +1338,14 @@ def gemini_job(course, k, st, ns, cache=None):
         rows = csv.DictReader((stamp.ROOT / 'data/plans' / course / 'days.csv').open(encoding='utf-8'))
         unit = next(r['stretch'] for r in rows if r['day'] == num)
         what = 'every lesson of unit %s' % unit
-    role = 'read' if next_line(n) else 'write'
+    if stamp.state(n) == 'failed':
+        mine = [r for r in stamp.rows() if r['node'] == n]
+        fails = next((i for i, r in enumerate(reversed(mine)) if (r.get('result') or 'pass') != 'fail'), len(mine))
+        if fails >= GEMINI_TRIES:
+            return None
+        role = 'fix'
+    else:
+        role = 'read' if next_line(n) else 'write'
     return '%s %s' % (role, what), 'python -X utf8 scripts/kit.py brief %s %s %s %s' % (k, role, course, unit)
 
 
@@ -1373,7 +1384,7 @@ def _body(course, title, ln, row=None, cache=None):
     job = gemini_job(course, k, st, ns, cache)
     if job:
         lines += ['**Next job for Gemini: %s.** Print its brief with `%s`. Do only this job, then stop. A read is done '
-                  'in a new chat, never by the chat that wrote the section.' % job, '']
+                  'in a new chat, never by the chat that wrote or fixed the section.' % job, '']
     if st == 'blocked':
         lines.append('Waits for the layer above to turn green.')
     elif st == 'queued':
