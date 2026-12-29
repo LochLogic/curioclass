@@ -24,3 +24,21 @@ s01-E2,55 m²,F(55;4)*4,55,C,Multiplies area by the length factor once
 s01-E2,220 m,22*10,220,H,Labels an area with linear units
 s01-E3,4.32 by 2.88 cm,F(72;10)*F(3;5)|F(48;10)*F(3;5),4.32|2.88,F,Uses the factor for the opposite direction
 s01-E3,12 by 4.8 cm,72/6|48/10,12|4.8,D,Changes only one dimension
+s01-P2-4,9⅓ and 10⅔ cm,14*2/3|16*2/3,28/3|32/3,F,Used the return factor going forward.
+s01-P2-2,110 degrees,180-70,110,G,Read from the opposite zero.
+s01-P2-3,Forward 2/3,8/12,2/3,F,Reversed the arrow.
+s01-P3-4,6 by 8,3+3|5+3,6|8,A,Added three to each length.
+s01-P3-4,6 by 5,3*2|5,6|5,D,Changed only the first span.
+s01-P3-5,160 degrees after doubling only the drawn arm lengths of the first angle.,80*2,160,B,Multiplied the opening by the length factor.
+s01-P4-4,5 cm for doubling 10 cm,10/2,5,F,Applied the reverse factor to the original.
+s01-P5-4,45 square units,15*3,45,C,Tripled only the row count.
+s01-P6-5,12 cm,2*6,12,E,Kept the paper unit.
+s01-P6-6,48 meters,8*6,48,H,Used a length label for coverage.
+s01-P7-5,30 m²,1*30,30,C,Changed only one dimension.
+s01-P7-5,900 m,30*30,900,H,Used a linear unit for area.
+s01-P7-4,150 cm on the last leg,5*30,150,E,Kept the paper unit on the actual distance.
+s01-P7-4,"4,500 cm on the return check",150*30,4500,F,Multiplied to return to the map.
+s01-P8-3,6 by 35 cm,42/7|35,6|35,D,Converted only the long dimension.
+s01-P9-5,It shrinks by a factor of 3/4.,9/12,3/4,F,Reversed the old and new rates.
+s01-P10-5,1 cm for 300 m,300,300,I,Dropped mismatched units.
+s01-P12-8,Kept 13 m per cm,26/2,13,x,Reused the given key instead of choosing another.

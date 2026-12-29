@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:computer-science-grade-3:1,docs/courses/computer-science-grade-3/s01.md,f45edffc7ce22316,2026-12-29,docs/reviews/computer-science-grade-3/stamp-read-cs3-sf2-final-delta.md,Claude final read,pass,delta,docs/courses/computer-science-grade-3/s01.md@611559cf0fde0f5f,ss:computer-science-grade-3=docs/courses/computer-science-grade-3/scope-and-sequence.md@f1ed180a8f3e0deb; data/plans/computer-science-grade-3/days.csv@7ecb39cc77078a28,,final

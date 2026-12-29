@@ -12,7 +12,11 @@ Private folder number __________
 
 Invented for practice. An invented adult claims a civics pass makes someone a citizen.
 
-Use exit card 64. How would you correct that claim using the usual adult route and one other route?
+Use exit card 64. How would you correct that claim? Tell the requirements and steps of the usual adult route up to the moment citizenship begins. Then tell about one other route.
+
+______________________________
+
+______________________________
 
 ______________________________
 

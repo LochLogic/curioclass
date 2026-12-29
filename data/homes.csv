@@ -69,7 +69,7 @@ data/plans/*/words.csv,source,course runs,lesson.py check,banned word patterns f
 data/plans/*/wordlist.csv,source,course runs,,their fate is decided in 4.I
 data/ids-retired.csv,source,lead,ids.py check,append-only: retired and merged ids
 data/homes.csv,source,lead,homes.py check,this file
-data/bands.csv,source,lead,,grade bands; read through scripts/bands.py
+data/bands.csv,source,lead,,grade bands
 data/standards/**,source,lead,,standards and their codes
 data/progressions/**,source,lead,progression checks,skills; handoffs; planned words
 data/subjects.csv,source,lead,,

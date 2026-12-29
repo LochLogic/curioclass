@@ -511,76 +511,76 @@ us-history-i,u04-3,59,case,"Northern mills, plantation lending, insurance regist
 us-history-i,u04-3,57,case,older cotton district and newly planted tracts as a challenge to a labor-saving inference,Reserved fresh paper ticket only. Verify any historical material at data entry.; Use only on this exit.,written,
 us-history-i,u04-3,58,case,forced arrival evidence row with separate timelines of emancipation,Reserved fresh paper ticket only. Verify any historical material at data entry.; Use only on this exit.,written,
 us-history-i,u04-3,59,case,plantation security clause and contingent policy payment,Reserved fresh paper ticket only. Verify any historical material at data entry.; Use only on this exit.,written,
-us-history-i,u04-4,,routine,retrieve outside sponsorship evidence and test a historian’s reach,review of us-history-i u01-1 (planned only). Supply independent evidence and directions.,planned,
-us-history-i,u04-4,,routine,"separate the narrator’s action, evidence and intended readership",review of us-history-i u01-3 (planned only). Supply independent evidence and directions.,planned,
-us-history-i,u04-4,,routine,write a judgment from located evidence,review of us-history-i u01-4 (planned only). Supply independent evidence and directions.,planned,
-us-history-i,u04-4,,term,interpretation (what a historian decides that the sources mean),review of world-history-i u03-2 day 35,planned,no
-us-history-i,u04-4,,model,"five source checks: origin, authority, structure, context and support, each with the question of who is left out",review of world-history-i u01-3 day 11,planned,
-us-history-i,u04-4,,term,"support, or corroboration (what else agrees or disagrees with a source)",review of world-history-i u01-3 day 11,planned,no
-us-history-i,u04-4,,term,"corroboration: two tellers who each saw it agree, a copy adds nothing",review of social-studies-grade-5 u03-3 day 35,planned,no
-us-history-i,u04-4,,routine,"source plan: question, kind of source, whose view, what it may leave out",review of world-history-i u01-1 day 4,planned,
-us-history-i,u04-4,,term,provenance: where a record comes from,review of world-geography-and-ancient-civilizations-i u05-3 day 65,planned,no
-us-history-i,u04-4,,term,testimony: an account given as evidence,review of world-geography-and-ancient-civilizations-i u04-3 day 47,planned,no
-us-history-i,u04-4,,term,segregation: imposed racial separation,review of social-studies-grade-5 u09-3 day 133,planned,no
-us-history-i,u04-4,,term,agency: people acting to make something happen,review of social-studies-grade-5 u08-3 day 121,planned,no
-us-history-i,u04-4,,term,"resistance: action against denied freedom, including escape, requests and revolt",review of social-studies-grade-5 u02-3 day 21,planned,no
-us-history-i,u04-4,,term,"primary source and secondary source, for one question",review of world-geography-and-ancient-civilizations-i u02-1 day 12,planned,no
-us-history-i,u04-4,,routine,"question choice, detail notes and citation",review of social-studies-grade-5 u01-3 day 7,planned,
-us-history-i,u04-4,,case,"Stono reminder only, exclude the earlier route and inherited family account",review of social-studies-grade-5 u02-2 day 20,planned,
-us-history-i,u04-4,,case,"Douglass and barriers to literacy, no reuse of chapter VI",review of social-studies-grade-5 u07-4 day 108,planned,
-us-history-i,u04-4,,term,mediation: how a recorder’s choices shape what reaches the reader,Unit 4 teaching. Source to check at data entry.,planned,yes
-us-history-i,u04-4,,term,retrospective testimony and conditions of interviewing,Unit 4 teaching. Source to check at data entry.,planned,no
-us-history-i,u04-4,,model,"remembered event, interview and publication on separate dates",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,model,check the independence of accounts of one strike,Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,text,1930s interviews with formerly enslaved people and collection guidance,Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,text,"Frederick Douglass, Narrative chapter VII, obstacles to reading and help from boys",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,routine,"paper index search and citation by author, work, date and line",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,routine,assign evidence roles to at least three primary sources and a scholarly account,Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,investigation,"agency and conditions in one aspect of resistance, followed by feedback and revision",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,case,Stono and Turner through separately attributed contemporary and official accounts,Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,case,Haitian revolutionary proclamation and opposing colonial record,Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,case,Underground Railroad escape narrative and aid record,Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,case,everyday resistance through testimony and an enslaver’s record,Unit 4 teaching. Source to check at data entry.,planned,
+us-history-i,u04-4,61,routine,retrieve outside sponsorship evidence and test a historian’s reach,review of us-history-i u01-1 (planned only). Supply independent evidence and directions.; review of us-history-i u01-1 day 4,written,
+us-history-i,u04-4,62,routine,"separate the narrator’s action, evidence and intended readership",review of us-history-i u01-3 (planned only). Supply independent evidence and directions.; review of us-history-i u01-3 day 13,written,
+us-history-i,u04-4,64,routine,write a judgment from located evidence,review of us-history-i u01-4 (planned only). Supply independent evidence and directions.; review of us-history-i u01-4 day 17,written,
+us-history-i,u04-4,60,term,interpretation (what a historian decides that the sources mean),review of world-history-i u03-2 day 35,written,no
+us-history-i,u04-4,60,model,"five source checks: origin, authority, structure, context and support, each with the question of who is left out",review of world-history-i u01-3 day 11,written,
+us-history-i,u04-4,63,term,"support, or corroboration (what else agrees or disagrees with a source)",review of world-history-i u01-3 day 11,written,no
+us-history-i,u04-4,63,term,"corroboration: two tellers who each saw it agree, a copy adds nothing",review of social-studies-grade-5 u03-3 day 35,written,no
+us-history-i,u04-4,61,routine,"source plan: question, kind of source, whose view, what it may leave out",review of world-history-i u01-1 day 4,written,
+us-history-i,u04-4,61,term,provenance: where a record comes from,review of world-geography-and-ancient-civilizations-i u05-3 day 65,written,no
+us-history-i,u04-4,60,term,testimony: an account given as evidence,review of world-geography-and-ancient-civilizations-i u04-3 day 47,written,no
+us-history-i,u04-4,60,term,segregation: imposed racial separation,review of social-studies-grade-5 u09-3 day 133,written,no
+us-history-i,u04-4,64,term,agency: people acting to make something happen,review of social-studies-grade-5 u08-3 day 121,written,no
+us-history-i,u04-4,62,term,"resistance: action against denied freedom, including escape, requests and revolt",review of social-studies-grade-5 u02-3 day 21,written,no
+us-history-i,u04-4,61,term,"primary source and secondary source, for one question",review of world-geography-and-ancient-civilizations-i u02-1 day 12,written,no
+us-history-i,u04-4,63,routine,"question choice, detail notes and citation",review of social-studies-grade-5 u01-3 day 7,written,
+us-history-i,u04-4,63,case,"Stono reminder only, exclude the earlier route and inherited family account",review of social-studies-grade-5 u02-2 day 20,written,
+us-history-i,u04-4,62,case,"Douglass and barriers to literacy, no reuse of chapter VI",review of social-studies-grade-5 u07-4 day 108,written,
+us-history-i,u04-4,60,term,mediation: how a recorder’s choices shape what reaches the reader,Unit 4 teaching. Source to check at data entry.; review of world-history-i u04-3 day 58,written,yes
+us-history-i,u04-4,60,term,retrospective testimony and conditions of interviewing,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 60.,written,no
+us-history-i,u04-4,60,model,"remembered event, interview and publication on separate dates",Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 60.,written,
+us-history-i,u04-4,63,model,check the independence of accounts of one strike,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 63.,written,
+us-history-i,u04-4,60,text,1930s interviews with formerly enslaved people and collection guidance,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 60.,written,
+us-history-i,u04-4,62,text,"Frederick Douglass, Narrative chapter VII, obstacles to reading and help from boys",Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 62.,written,
+us-history-i,u04-4,61,routine,"paper index search and citation by author, work, date and line",Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 61.,written,
+us-history-i,u04-4,61,routine,assign evidence roles to at least three primary sources and a scholarly account,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 61.,written,
+us-history-i,u04-4,63,investigation,"agency and conditions in one aspect of resistance, followed by feedback and revision",Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 63.,written,
+us-history-i,u04-4,63,case,Stono and Turner through separately attributed contemporary and official accounts,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 63.,written,
+us-history-i,u04-4,63,case,Haitian revolutionary proclamation and opposing colonial record,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 63.,written,
+us-history-i,u04-4,63,case,Underground Railroad escape narrative and aid record,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 63.,written,
+us-history-i,u04-4,63,case,everyday resistance through testimony and an enslaver’s record,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 63.,written,
 us-history-i,u04-4,,case,"attendance note, reading society circular, circulation argument, exhibition appeal and archive donation",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-4,,case,fresh interview heading and recollection of an imposed task,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-4,,case,committee reprints and participant travel arrangements,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-4,,case,Douglass chapter VII copying letters from marked timber,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-4,,case,"five independent fragment pairs on collective movement, proclamation, gathering, stop or refusal",Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-4,,case,escape with a companion and independent safe-house log,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-5,,routine,judge how readers received a lecture from a separate letter,review of us-history-i u02-2 (planned only). Supply independent evidence and directions.,planned,
-us-history-i,u04-5,,model,restore a cause in a lecture tour explanation,review of us-history-i u01-2 (planned only). Supply independent evidence and directions.,planned,
-us-history-i,u04-5,,routine,answer a challenge to the presumed reach of pamphlets,review of us-history-i u02-3 (planned only). Supply independent evidence and directions.,planned,
-us-history-i,u04-5,,model,assess unequal costs and the limits of a boundary key,review of us-history-i u03-2 (planned only). Supply independent evidence and directions.,planned,
-us-history-i,u04-5,,routine,weigh an objection when qualifying a sourced judgment,review of us-history-i u01-4 (planned only). Supply independent evidence and directions.,planned,
-us-history-i,u04-5,,term,counterclaim: position challenging a claim,review of world-geography-and-ancient-civilizations-i u04-3 day 50,planned,no
-us-history-i,u04-5,,routine,"paired source trace, one written cue each and silent revision",review of social-studies-grade-5 u04-4 day 57,planned,
-us-history-i,u04-5,,routine,"respond day: feedback note, four groups by component, a fresh weak-line repair",review of social-studies-grade-5 u10-4 day 160,planned,
-us-history-i,u04-5,,case,"Civil War and slavery as central cause, readiness only",review of social-studies-grade-5 u08-1 day 113,planned,
-us-history-i,u04-5,,term,amendment: a change to constitutional words,review of social-studies-grade-5 u08-2 day 119,planned,no
-us-history-i,u04-5,,term,piece rate: pay per piece,Unit 4 teaching. Source to check at data entry.,planned,yes
-us-history-i,u04-5,,term,calking: sealing ship seams,Unit 4 teaching. Source to check at data entry.,planned,no
-us-history-i,u04-5,,text,"Douglass antislavery argument, Robinson’s 1851 report of Truth and separate opponents",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-5,,case,organized opposition and support within both regions,Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-5,,case,canceled exhibition and changed date for a revision model,Unit 4 teaching. Source to check at data entry.,planned,
+us-history-i,u04-4,60,case,fresh interview heading and recollection of an imposed task,Reserved fresh paper ticket only. Verify any historical material at data entry.; Ticket only.,written,
+us-history-i,u04-4,61,case,committee reprints and participant travel arrangements,Reserved fresh paper ticket only. Verify any historical material at data entry.; Ticket only.,written,
+us-history-i,u04-4,62,case,Douglass chapter VII copying letters from marked timber,Reserved fresh paper ticket only. Verify any historical material at data entry.; Ticket only.,written,
+us-history-i,u04-4,,case,"five independent same-action pairs on taking arms, a northern proclamation, a group at Dr. Blunt’s, knocking or refusal to stay aboard",Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
+us-history-i,u04-4,64,case,escape with a companion and independent safe-house log,Reserved fresh paper ticket only. Verify any historical material at data entry.; Ticket only.,written,
+us-history-i,u04-5,65,routine,judge how readers received a lecture from a separate letter,review of us-history-i u02-2 (planned only). Supply independent evidence and directions.; review of us-history-i u02-2 day 28,written,
+us-history-i,u04-5,66,model,restore a cause in a lecture tour explanation,review of us-history-i u01-2 (planned only). Supply independent evidence and directions.; review of us-history-i u01-2 day 10,written,
+us-history-i,u04-5,67,routine,answer a challenge to the presumed reach of pamphlets,review of us-history-i u02-3 (planned only). Supply independent evidence and directions.; review of us-history-i u02-3 day 32,written,
+us-history-i,u04-5,68,model,assess unequal costs and the limits of a boundary key,review of us-history-i u03-2 (planned only). Supply independent evidence and directions.; review of us-history-i u03-2 day 45,written,
+us-history-i,u04-5,69,routine,weigh an objection when qualifying a sourced judgment,review of us-history-i u01-4 (planned only). Supply independent evidence and directions.; review of us-history-i u01-4 day 17,written,
+us-history-i,u04-5,69,term,counterclaim: position challenging a claim,review of world-geography-and-ancient-civilizations-i u04-3 day 50,written,no
+us-history-i,u04-5,67,routine,"paired source trace, one written cue each and silent revision",review of social-studies-grade-5 u04-4 day 57,written,
+us-history-i,u04-5,71,routine,"respond day: feedback note, four groups by component, a fresh weak-line repair",review of social-studies-grade-5 u10-4 day 160,written,
+us-history-i,u04-5,71,case,"Civil War and slavery as central cause, readiness only",review of social-studies-grade-5 u08-1 day 113,written,
+us-history-i,u04-5,71,term,amendment: a change to constitutional words,review of social-studies-grade-5 u08-2 day 119,written,no
+us-history-i,u04-5,68,term,piece rate: pay per piece,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 68.,written,yes
+us-history-i,u04-5,70,term,calking: sealing ship seams,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 70.,written,no
+us-history-i,u04-5,65,text,"Douglass antislavery argument, Robinson’s 1851 report of Truth and separate opponents",Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 65.,written,
+us-history-i,u04-5,65,case,organized opposition and support within both regions,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 65.,written,
+us-history-i,u04-5,66,case,canceled exhibition and changed date for a revision model,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 66.,written,
 us-history-i,u04-5,,case,"lecture letter, tour cancellation, pamphlet objection, displaced stalls and rented stall",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-5,,model,revisit continuity and change with legal status and practical control separated,Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-5,,routine,"written feedback tied to a location, a question and a documented change",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-5,,routine,maintain one paper for history and the paired writing course,Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-5,,investigation,"closing judgment using Bagley, Douglass chapter VII, cultivation and financial evidence",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-5,,case,separate speaker passages and regional dissent against a single regional description,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-5,,case,public lecture invitation and refusals in an attendance record,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-5,,case,two committee names with adult teaching and antislavery petition minutes,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-5,,case,piece agreement and boarding ledger with owner control of charges,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-5,,case,literacy campaign and abolition newspaper readership,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-5,,case,transport mechanisms and trade and city effects,Assessment only. Keep separate from practice.,planned,
-us-history-i,u04-5,,case,"New England industrial connections and invention, gin expansion, migration and class power",Assessment only. Keep separate from practice.,planned,
-us-history-i,u04-5,,case,"Southern states, Cuba, Brazil and Haiti comparison with financial gains",Assessment only. Keep separate from practice.,planned,
-us-history-i,u04-5,,case,"awakenings, Republican Motherhood and anti-Catholic nativism",Assessment only. Keep separate from practice.,planned,
-us-history-i,u04-5,,case,five one-sentence reform surveys including the selected research strand,Assessment only. Keep separate from practice.,planned,
-us-history-i,u04-5,,text,"Douglass Narrative chapter XI, earnings and exclusion in New Bedford, reserve both parts for item 6",Unit 4 teaching. Source to check at data entry.,planned,
-us-history-i,u04-5,,case,revised resistance analysis and the single reform paper on separate scoring schedules,Assessment only. Keep separate from practice.,planned,
-us-history-i,u04-5,,case,port silence and domestic sales or one edited interview overgeneralized,Reserved fresh paper ticket only. Verify any historical material at data entry.,planned,
-us-history-i,u04-5,,case,"unit 5 readiness on new states, a convention’s reach, amendments and enforcement",Assessment only. Keep separate from practice.,planned,
+us-history-i,u04-5,68,model,revisit continuity and change with legal status and practical control separated,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 68.,written,
+us-history-i,u04-5,67,routine,"written feedback tied to a location, a question and a documented change",Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 67.,written,
+us-history-i,u04-5,66,routine,maintain one paper for history and the paired writing course,Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 66.,written,
+us-history-i,u04-5,68,investigation,"closing judgment using Bagley, Douglass chapter VII, cultivation and financial evidence",Unit 4 teaching. Source to check at data entry.; Use the attributed reading and directions on day 68.,written,
+us-history-i,u04-5,65,case,separate speaker passages and regional dissent against a single regional description,Reserved fresh paper ticket only. Verify any historical material at data entry.; Ticket only.,written,
+us-history-i,u04-5,66,case,public lecture invitation and refusals in an attendance record,Reserved fresh paper ticket only. Verify any historical material at data entry.; Ticket only.,written,
+us-history-i,u04-5,67,case,two committee names with adult teaching and antislavery petition minutes,Reserved fresh paper ticket only. Verify any historical material at data entry.; Ticket only.,written,
+us-history-i,u04-5,68,case,piece agreement and boarding ledger with owner control of charges,Reserved fresh paper ticket only. Verify any historical material at data entry.; Ticket only.,written,
+us-history-i,u04-5,69,case,literacy campaign and abolition newspaper readership,Reserved fresh paper ticket only. Verify any historical material at data entry.; Ticket only.,written,
+us-history-i,u04-5,70,case,transport mechanisms and trade and city effects,Assessment only. Keep separate from practice.; Reserved assessment evidence.,written,
+us-history-i,u04-5,70,case,"New England industrial connections and invention, gin expansion, migration and class power",Assessment only. Keep separate from practice.; Reserved assessment evidence.,written,
+us-history-i,u04-5,70,case,"Southern states, Cuba, Brazil and Haiti comparison with financial gains",Assessment only. Keep separate from practice.; Reserved assessment evidence.,written,
+us-history-i,u04-5,70,case,"awakenings, Republican Motherhood and anti-Catholic nativism",Assessment only. Keep separate from practice.; Reserved assessment evidence.,written,
+us-history-i,u04-5,70,case,five one-sentence reform surveys including the selected research strand,Assessment only. Keep separate from practice.; Reserved assessment evidence.,written,
+us-history-i,u04-5,70,text,"Douglass Narrative chapter XI, earnings and exclusion in New Bedford, reserve both parts for item 6",Unit 4 teaching. Source to check at data entry.; Reserved assessment evidence.,written,
+us-history-i,u04-5,70,case,revised resistance analysis and the single reform paper on separate scoring schedules,Assessment only. Keep separate from practice.; Reserved assessment evidence.,written,
+us-history-i,u04-5,71,case,port silence and domestic sales or one edited interview overgeneralized,Reserved fresh paper ticket only. Verify any historical material at data entry.; Reserved assessment evidence.,written,
+us-history-i,u04-5,71,case,"unit 5 readiness on new states, a convention’s reach, amendments and enforcement",Assessment only. Keep separate from practice.; Reserved assessment evidence.,written,
 us-history-i,u06-1,,term,Jim Crow: laws and practices imposing racial separation and denying equal rights,review of social-studies-grade-5 u09-1 day 128,planned,no
 us-history-i,u06-1,,term,segregation: imposed racial separation,review of social-studies-grade-5 u09-1 day 128,planned,no
 us-history-i,u06-1,,term,discrimination: unfair exclusion or treatment,review of social-studies-grade-5 u09-1 day 128,planned,no
@@ -1280,3 +1280,25 @@ us-history-i,u04-3,59,term,profit as what remains after costs,review of us-histo
 us-history-i,u04-2,55,case,"school appropriation, statute and Monday roll","Independent invented record based on the common-school campaign and Massachusetts attendance law. Compare funding, duty and actual presence.",written,
 us-history-i,u04-2,56,case,"classify four unfamiliar institutional clues and interpret imitation, ship command and prison","Independent setting cases from the histories and Dix, theme web from Emerson, Fuller and Thoreau. Distinguish evidence of choice from silence.",written,
 us-history-i,u04-2,56,case,"undecided listeners and a family journey, then antislavery signatures to Congress","Practice purposes after the readiness model, then recheck on petitioning at exit.",written,
+us-history-i,u04-4,60,case,attendance note and universal attendance inference,Invented for practice.,written,
+us-history-i,u04-4,60,model,"source-sourcing: maker, date, audience, purpose",review of us-history-i u04-1 day 53,written,
+us-history-i,u04-4,60,model,trace the premium and the possible claim payment,review of us-history-i u04-3 day 59,written,
+us-history-i,u04-4,61,case,reading society circular,Invented for practice.,written,
+us-history-i,u04-4,61,text,five indexed reform files with period evidence and historical context,Use one file with the day 56 menu.,written,
+us-history-i,u04-4,62,case,circulation argument,Invented for practice.,written,
+us-history-i,u04-4,62,model,"claim, evidence and reasoning",review of us-history-i u01-3 day 11,written,
+us-history-i,u04-4,63,case,museum exhibition appeal,Invented for practice.,written,
+us-history-i,u04-4,63,case,"five pairs on taking weapons, Sonthonax’s northern proclamation, Hark at Dr. Blunt’s, knocking or Johnson refusing to stay aboard",Ticket only. Independence and scope differ by path.,written,
+us-history-i,u04-4,63,text,"Harriet Hanson Robinson’s strike recollection and the Lowell mill agent’s October 14, 1836 letter",Compare the teaching summaries only.,written,
+us-history-i,u04-4,64,case,notebook donation and attributed motive,Invented for practice.,written,
+us-history-i,u04-4,64,routine,draft an analysis with a bounded claim and evidence of agency,Use the selected pair and scholarly context.,written,
+us-history-i,u04-5,65,case,lecture letter requesting another meeting,Invented for practice.,written,
+us-history-i,u04-5,65,term,abolition as ending slavery,review of us-history-i u04-2 day 55,written,no
+us-history-i,u04-5,66,case,abandoned lecture tour with an unexplained interruption,Invented for practice.,written,
+us-history-i,u04-5,67,case,cheap pamphlet objection,Invented for practice.,written,
+us-history-i,u04-5,68,case,displaced stalls and wider dock,Invented for practice.,written,
+us-history-i,u04-5,68,routine,revise resistance analysis using written priority,review of us-history-i u04-4 day 64,written,
+us-history-i,u04-5,68,model,continuity and change,review of us-history-i u04-3 day 58,written,
+us-history-i,u04-5,69,case,renter and market rules,Invented for practice.,written,
+us-history-i,u04-5,69,routine,use a reader’s request to document revision,review of us-history-i u04-5 day 67,written,
+us-history-i,u04-5,71,model,boundary evidence and residents’ conditions,review of us-history-i u03-2 day 44,written,
