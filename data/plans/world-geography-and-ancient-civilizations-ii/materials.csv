@@ -152,6 +152,9 @@ slip 56,56,56 57,private folder,student,Numbered half slip. Print evidence on re
 slip 57,57,57 58,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
 slip 58,58,58 59,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
 source sheet 58,58,58,private folder,student,Individual copy for annotations.,no
-slip 59,59,59 60,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
+slip 59,59,59 60 61,private folder,student,Return the numbered Work slip for correction on day 60. Refile it closed with the day 61 returns.,no
 slip 60,60,60 61,private folder,student,Numbered half slip. Print evidence on reverse and prompts once on face.,no
 source sheet 60,60,60,private folder,student,Individual copy for annotations.,no
+family note,52,52,home,student,Send the English and Spanish unit 5 note through the family channel.,no
+half slip,52,52 53 54 55 56 57 58 59 60 61 62,private folder,student,Unit 5 format for each numbered slip. Day 61 uses earlier slips only. On day 62 print inside the fold.,no
+feedback,56,56 57 58 59 60 61 62,private folder,student,"Component cues on the India and China drafts, then on the independent grid and assessment. Keep cues with the owner.",no

@@ -109,3 +109,4 @@ from_day,to_day,what,where,minutes,error,note
 59,61,s05-X59a s05-X59b s05-EIa s05-EIb s05-EIc s05-EId s05-EIe s05-EIf s05-EIg s05-ECa s05-ECb s05-ECc s05-ECd s05-ECe s05-ECf,revision,4,,Return portfolio with written feedback. Revise independently before scoring. First minute includes opening and slip return.
 60,62,Design explanation,repairs,5,E,First round if needed. Compare mapped possibility with documented shipment.
 61,62,s05-E1a s05-E1b s05-E1c s05-E1d s05-E1e s05-E2a s05-E2b s05-E2c s05-E2d s05-E2e s05-E2f s05-E2g s05-E3a s05-E3b s05-E3c s05-E3d s05-E3e,Return,5,,Return assessment including revised portfolio with private component record.
+62,62,s05-X62,Exit ticket,5,D,Return each slip at the desk with a private cue in the last five minutes.
