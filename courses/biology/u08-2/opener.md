@@ -14,9 +14,11 @@ Separate evidence of a barrier from evidence of reproductive isolation. Teach fr
 
 ## How the days run
 
-Return pond work and revisit maps on day 117. Count generations on day 118. Test the reach of arguments on day 119. On day 120 hear six groups of five for five minutes each. Allow 50 seconds per speaker and 50 seconds per group to check notes and move. Others write independently. Give private written cues for day 121. Keep each amendment with the speech. File the new ending separately.
+On day 116 allow four minutes if needed to enlarge or raise the passage views for tomorrow. Keep later panels separate. Return pond work and revisit maps on day 117. Count generations on day 118 and test the reach of arguments on day 119.
 
-Print and say “invented for practice” with each synthetic record. Offer a public pass and private turns. Give missed checks privately for the full interval before releasing examples.
+Hold day 120 and the combined calendar option for the lead’s schedule decision. The proposed full meeting gives six tables five minutes each. Allow 50 seconds per speaker with a different numbered case and 50 seconds per table to verify and move. During private turns others there silently trace both directions in their own notes, match observations and flag limits. Other tables write independently. Keep each case, contribution and amendment together. File the ending separately.
+
+Print and say “invented for practice” with each synthetic record. Offer a public pass and private turns. For absences book a separate supervised classroom sitting with the original materials before feedback. Allow five minutes per missed exit or 46 minutes for all day 120 work including amendment (Private listening grid). Withhold examples and leave missing records open. If no sitting is available, refer timing to the lead.
 
 ## The errors, in plain words
 
