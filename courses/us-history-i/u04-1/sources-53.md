@@ -17,9 +17,9 @@ Sarah Bagley, Lowell Offering, 1840. Public domain. An operative runs machinery.
 
 Editorial context, National Park Service biography. Bagley later criticized how editor Harriet Farley represented mill interests. US History 9.1 describes young women as the main workforce in early New England textile mills.
 
-Early Strikes in Lowell, National Park Service, summarized. In February 1834 women left work over a proposed pay cut. The walkout did not secure their demand. In October 1836 higher boarding expenses prompted another turnout.
+Early Strikes in Lowell, National Park Service, summarized. February 1834. Women walked out over a proposed wage-rate cut. The cut stood. October 1836. Mills deducted more for boarding, prompting another turnout.
 
-Timeline entry to check, invented for practice, based on Early Strikes in Lowell. October 1836, turnout against a wage cut.
+Timeline entry, invented for practice, based on Early Strikes in Lowell. October 1836, turnout against the same cut in posted wage rates proposed in February 1834.
 
 | Mill position | Before the February walkout | Afterward | Still unresolved |
 |---|---|---|---|
