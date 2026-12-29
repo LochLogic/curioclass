@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 teacher_note: US Environmental Protection Agency, Electronics Donation and Recycling, read 2026-12-10. Rechecked 2026-12-28. Use with the retry prompts after revision.
 ---
@@ -54,4 +54,4 @@ Action and reason __________________________________
 
 Bench __________ because __________________________
 
-Beyond the wall __________ because __________________
+Beyond the wall (second spot) ______ because __________________

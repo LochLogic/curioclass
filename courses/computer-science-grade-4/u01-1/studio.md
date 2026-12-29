@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Studio mat
@@ -21,9 +21,19 @@ Trace from the router. Each space measures one tile. The cord spans six tiles.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 99" role="img" aria-label="Router at zero, desk at three, shelf at six, nook at nine"><g stroke="#183e55" stroke-width="2.5" stroke-linejoin="round" fill="#e1f3ef"><text x="3" y="22" font-family="Arial" font-size="20" stroke="none" fill="#163448">Router</text><text x="186" y="22" font-family="Arial" font-size="20" stroke="none" fill="#163448">Desk</text><text x="370" y="22" font-family="Arial" font-size="20" stroke="none" fill="#163448">Shelf</text><text x="552" y="22" font-family="Arial" font-size="20" stroke="none" fill="#163448">Nook</text><path d="M26 47H584" fill="none"/><path d="M26 36v22" fill="none"/><text x="20" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">0</text><path d="M88 36v22" fill="none"/><text x="82" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">1</text><path d="M150 36v22" fill="none"/><text x="144" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">2</text><path d="M212 36v22" fill="none"/><text x="206" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">3</text><path d="M274 36v22" fill="none"/><text x="268" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">4</text><path d="M336 36v22" fill="none"/><text x="330" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">5</text><path d="M398 36v22" fill="none"/><text x="392" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">6</text><path d="M460 36v22" fill="none"/><text x="454" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">7</text><path d="M522 36v22" fill="none"/><text x="516" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">8</text><path d="M584 36v22" fill="none"/><text x="578" y="85" font-family="Arial" font-size="20" stroke="none" fill="#163448">9</text></g></svg>
 
-Mark cable reach. Add signals at the desk, shelf and nook in order. Reports in order are strong, weak and none. Add a wall between desk and shelf. Circle spots with both links. Mark two test points across the wall.
+Mark cable reach.
 
-Staff confirmed both studio links. At the desk a file takes 11 seconds wired and 19 wireless. For sound, cable stays steady but wireless cuts out. Defend a link for steady sound there. Now defend a link for reading while walking to the shelf.
+**Second cord.** Redraw reach for two tiles in your notebook. Explain two changes.
+
+Return to six tiles. Add signals at the desk, shelf and nook in order. Reports in order are strong, weak and none. Add a wall between desk and shelf. Circle spots with both links. Mark two test points across the wall.
+
+Staff confirmed both studio links. At the desk a file takes 11 seconds wired and 19 wireless.
+
+Desk playback · + sound · 0 silence
+
+Cable [ + + + + ]   Wireless [ + 0 + 0 ]
+
+Which link suits steady sound? Use the marks. Now defend a link for reading while walking to the shelf.
 
 **Repair**
 

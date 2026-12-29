@@ -66,3 +66,6 @@ s01-P6-5,Pickup ends all waste.,,,E,Check the intended action before treating a 
 s01-P6-6,Both distances fit.,,,x,Check the intended action before treating a label as a misconception.
 s01-P6-7,Any cable reaches every station.,,,x,Check the intended action before treating a label as a misconception.
 s01-P6-8,Cable must always win.,,,C,Check the intended action before treating a label as a misconception.
+s01-P2-11,The desk still fits.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-12,The second keys open every room.,,,D,Check the intended action before treating a label as a misconception.
+s01-P6-9,Eleven still lies beyond both cords.,,,x,Check the intended action before treating a label as a misconception.

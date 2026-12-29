@@ -2,9 +2,9 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
-teacher_note: US Environmental Protection Agency, Electronics Donation and Recycling, read 2026-12-10. Rechecked 2026-12-28. Pair with the four student page prompts. Keep the observations on the reverse under a cover.
+teacher_note: US Environmental Protection Agency, Electronics Donation and Recycling, read 2026-12-10. Rechecked 2026-12-28. Pair with the four student page prompts. Give each child a separate covered copy of Picture trials. Keep it beside the booklet.
 ---
 # Exhibit and rehearsal cards
 

@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Club cards
@@ -35,13 +35,21 @@ Visitor [ ◆ ] · Music [ ◆ ] · Supplies [ ★ ]
 
 Cupboard [ + ] · Key [ + ]
 
-| Visitor | First key | After the trade |
-|---|---|---|
-| Baker | Kitchen | ______ |
-| Guard | Gate | ______ |
-| Clerk | Office | ______ |
+Locks · Office [ + ] · Kitchen [ ▲ ] · Gate [ ● ]
 
-Trade the guard's and clerk's keys. Who can enter each place now?
+| Worker | Start | Room | Second key | Room | After trade |
+|---|---|---|---|---|---|
+| Baker | ▲ | ____ | ● | ____ | ____ |
+| Guard | ● | ____ | + | ____ | ____ |
+| Clerk | + | ____ | ▲ | ____ | ____ |
+
+Show one lock a starting key cannot open. ______
+
+Second round only · Test each second key. Record each room and one wrong lock per worker.
+
+Wrong locks · Baker ______ Guard ______ Clerk ______
+
+Go back to Start. Trade the guard's and clerk's keys. Who can enter each place now?
 
 Partner cards · River [ gate ] and Sky [ office ]. Change one room without changing who entered.
 

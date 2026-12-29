@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 1.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 teacher_note: Hide the weather symbol until the cover rehearsal. Give results from the practice key after each move. Back with pad.md.
 ---
@@ -38,7 +38,10 @@ Chime · sound switch or calendar. Mouse · marked plug or sound. Puzzle · fron
 
 **Find the first mismatch**
 
-Listen for a clip. It stays silent. The student changes the window and waits. Mark the first step to change.
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 86" role="img" aria-label="Listener wearing headphones. Intact marked plug, position hidden. Separate window control and clip."><g transform="translate(0 0)"><rect x="4" y="3" width="152" height="78" rx="6" fill="#e1f3ef" stroke="#183e55"/><g fill="none" stroke="#183e55" stroke-width="2.5"><circle cx="80" cy="29" r="15"/><path d="M59 33V27A21 21 0 0 1 101 27V33 M55 26H63V39H55ZM97 26H105V39H97Z"/></g><text x="80" y="70" text-anchor="middle" font-family="Arial" font-size="18" fill="#163448">Listener</text></g><g transform="translate(160 0)"><rect x="4" y="3" width="152" height="78" rx="6" fill="#e1f3ef" stroke="#183e55"/><g fill="none" stroke="#183e55" stroke-width="2.5"><rect x="38" y="12" width="84" height="31" rx="4"/><path d="M73 23 C73 12 90 13 87 23 L80 29 V32 M80 35 V39"/></g><text x="80" y="70" text-anchor="middle" font-family="Arial" font-size="18" fill="#163448">Marked plug</text></g><g transform="translate(320 0)"><rect x="4" y="3" width="152" height="78" rx="6" fill="#e1f3ef" stroke="#183e55"/><g fill="none" stroke="#183e55" stroke-width="2.5"><path d="M43 10H107V33H43ZM62 20H121V43H62Z"/></g><text x="80" y="70" text-anchor="middle" font-family="Arial" font-size="18" fill="#163448">Window</text></g><g transform="translate(480 0)"><rect x="4" y="3" width="152" height="78" rx="6" fill="#e1f3ef" stroke="#183e55"/><g fill="none" stroke="#183e55" stroke-width="2.5"><path d="M65 11L95 27L65 43Z"/></g><text x="80" y="70" text-anchor="middle" font-family="Arial" font-size="18" fill="#163448">Clip</text></g></svg>
+
+The clip is silent in the headphones. Sound is on. The marked plug is undamaged.
+The listener changes the window and waits. Mark the first wrong move.
 
 Message stuck · airplane mode on · marked mode switch or caption size. Trace your choices on paper.
 
