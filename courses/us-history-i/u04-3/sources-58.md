@@ -38,4 +38,4 @@ Eltis, National Archives and Fundação Cultural Palmares, summarized.
 
 Two timelines, Duke University and UK Parliament, summarized. In Saint-Domingue a 1791 uprising preceded French abolition in 1794. Haiti declared independence in 1804. British Caribbean legal emancipation in 1834 imposed apprenticeship on many people until 1838.
 
-Choose one legal change. Record whose power shifted ___, movement still constrained ___ and evidence from each reading ___.
+Choose one legal change. Whose power shifted? What restriction continued, or what remains unknown about movement? Cite both readings on loose paper.

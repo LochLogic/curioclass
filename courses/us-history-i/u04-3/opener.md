@@ -7,7 +7,7 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # Who profited from cotton, and whose freedom was denied?
 
-On day 57 return both ticket sides, strip and menu. Use opener 4.2 for the day 56 flags. Model freedom and job access for five minutes, match for three and retry with voting for two. During exit distribution recheck school access on numbered strips. Allow twenty minutes after class, ten for cotton tickets, three for reading strips and seven for written cues and grouping. Return the strips for the day 58 chart. Begin each investigation with testimony before interpreting business records.
+On day 57 return both ticket sides, strip and menu. Use opener 4.2 for priority, timing and the G and V cases. For J and U use only the cases and answers on day 57, including at home. Model freedom and job access for five minutes, match for three and retry with voting for two. During exit distribution recheck school access on numbered strips. Allow twenty minutes after class, ten for cotton tickets, three for reading strips and seven for written cues and grouping. Return corrected strips privately for the day 58 chart in independent minutes 6 to 8. Begin each investigation with testimony before interpreting business records. Read Northup’s opening sentence before the day 59 renewal and the full passage in Teach.
 
 Use roughly 1790 to 1860 for Yale’s estimate of nearly a million forced moves. Avoid attributing every journey to sale. Distinguish a ban on imports from enforcement and from emancipation. Name family separation and violence without reenactment. Never present enslavers’ legal claims as a measure of human worth. Trace receipts, costs and exposure to loss separately. Keep the readings for day 68.
 
@@ -23,8 +23,12 @@ For individual screens test files ten minutes ahead. Each day queue only today�
 
 ## Returns on days 58 to 60
 
-Return both sides privately in the opening minute. Teach the largest error group in the last five Warm-up minutes, everyone if more than a third of the class missed that point. Break ties in the order below. Give individual written cues for other misses. Circle one changed retry per flagged student, priority group first. Give answers for private comparison at the end of the interval. Others continue the day’s independent annotations.
+Return both sides privately in the opening minute. Teach the largest error group in the last five Warm-up minutes, everyone if more than a third of the class missed that point. Break ties in the order below. Give individual written cues for other misses. Circle one changed retry per flagged student, priority group first. Give answers for private comparison at the end of the interval. On days 58 and 59, readers start the same annotations as their peers as soon as they finish their one retry.
 
-- Day 58, minutes 1 to 5. L or D from ticket 57. Separate planting from cleaning or trace a missing shipment to the mill.
-- Day 59, minutes 2 to 6. I or C from ticket 58. Test a later domestic sale or use the other emancipation history.
-- Day 60, minutes 1 to 5. N or D from ticket 59. Use sources-59. For N trace who pays whom when coverage begins. For D explain how trouble with Louisiana cotton could reach a New York lender. Check for the holder paying the insurer or threatened repayment on Southern loans.
+- Day 58, minutes 1 to 5. L or D from ticket 57. Separate planting from cleaning or trace a missing shipment to the mill. Annotate the dated transitions until the minute 5 check.
+- Day 59, minutes 2 to 6. I or C from ticket 58. Test a later domestic sale or use the other emancipation history. Trace the financing links and explain the risk to the New York lender if repayment fails. Check in minute 6. Everyone completes or verifies this trace in minute 7.
+- Day 60, minutes 1 to 5. N or D from ticket 59. Use sources-59. In Warm-up trace the premium to the insurer and the possible claim payment under B. For D explain how a Louisiana crop failure could affect a New York lender. Look for threatened repayment. For N give only the following case.
+
+Invented for practice, based on California’s Slavery Era Insurance Registry Report. Certificate 8 covers the life of an enslaved carpenter. On a covered death the insurer pays the registered holder. The register lists a shipbuilder for 8 and a farmer for 9. Whose life did the policy cover, and who could collect? Explain using both records.
+
+Check privately in minute 5. The carpenter’s life was covered. The shipbuilder could collect because the payment rule points to the holder registered for 8.
