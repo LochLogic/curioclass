@@ -12,7 +12,7 @@ credit: ours
 
 Use the chosen job on the unit 4 plan. Assign Clay (Arts, Entertainment, & Design) for an Agriculture job. Assign Seed (Agriculture) for any other cluster. Verify the mismatch privately. Keep notes, models, definitions and earlier work away. Both versions use the same two requirements.
 
-On the back of each existing panel record draw six numbered spaces. Enter met or not yet once per question, then write one cue on the paper. Preserve the panel result. Accept equivalent calculations and evidence. Count a carried error once. Judge reasoning independently of language or path.
+On the back of each existing panel record write the question number with met or not yet as you mark, then write one cue on the paper. Preserve the panel result. Accept equivalent calculations and evidence. Count a carried error once. Judge reasoning independently of language or path.
 
 **1. Search.** Scouts gain 39 on 325, or 12%. Graders gain 54 on 540, or 10%. Look for both calculations and a revised search line explained by the comparison. “I’ll look at scouting first because its projected rate is higher.” Using the future count as the base (error I) changes both rates.
 
@@ -25,7 +25,7 @@ On the back of each existing panel record draw six numbered spaces. Enter met or
 
 **4. Update.** “The 2026 Bay bulletin projects 28 printer jobs for 2036, so I’ll add printing practice.” Accept another changed step supported by either updated figure with source and date. Recopying the old line (error J) misses the change.
 
-**5. Program.** “Bridge teaches raised printing for a stronger printer outlook. Its map certificate comes in June, in time to apply.” Require both the course link to the shift and the credential link to the goal. Accept a qualified judgment.
+**5. Program.** “Bridge teaches raised printing for a stronger printer outlook. Its map certificate comes in June, in time to apply.” Require the course link to the shift, then the certificate and its June timing linked to the goal. Accept a qualified judgment.
 
 **6. Trade-off.** “Pine saves $260 but finishes too late. Switch to Bridge to meet the June deadline.” Look for the gain, sacrifice, judgment and workable change. Accept delaying an application if the missed intake is explicit. Choosing by fee alone (error M) ignores timing.
 

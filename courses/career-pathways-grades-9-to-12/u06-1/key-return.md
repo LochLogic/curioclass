@@ -12,7 +12,7 @@ credit: ours
 
 **Recall.** The original count was 640. If needed, put a finger over the projection and mark what remains.
 
-**Flag workshop.** Read these brief comparisons after everyone writes. Accept equivalent evidence. Students need only their matching number.
+**Flag workshop.** After everyone writes, read only the numbers in use. Accept equivalent evidence. Students need only their matching number.
 
 1. 44 out of 55 is 80%.
 2. Use 2021, the poll year.

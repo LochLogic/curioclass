@@ -1213,3 +1213,6 @@ from_day,to_day,what,where,minutes,error,note
 91,92,sealed makeup sheet,Rotation,17,,"Only if absent from the first actual hearing and still owed. Use once, including on 91 after an extra panel. Replace indexing for 6 minutes alone, 6 extra if needed and 5 marking after closure. Same private appointment before response if both missed."
 91,93,sealed makeup sheet,Rotation,17,,"Only if absent from the first actual hearing and still owed. Use once, including on 91 after an extra panel. Replace indexing for 6 minutes alone, 6 extra if needed and 5 marking after closure. Same private appointment before response if both missed."
 92,93,final status strip,Rotation,5,,"Conditional late draft or revision only. Reserve the note window apart from makeup work. If still open, finish privately before 94 with written feedback between draft and revision."
+94,96,portfolio choices,Groups,,,"Stacked by seat before class with the plan. The portfolio goes home at the exit, revised first in the On your own part by anyone absent on day 94."
+94,96,private plan line,Groups,,,Stacked by seat before class. The student edits it in the On your own part and takes it home. Both versions stay together.
+94,96,s06-X11,Groups,,,"Only for anyone absent on day 94. Blank slip and folded check in the closed record, used in the five minutes of the other-route part."
