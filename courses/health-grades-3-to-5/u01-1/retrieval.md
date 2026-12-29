@@ -5,7 +5,7 @@ unit: 1.1
 stretch: 1
 version: draft 1
 credit: ours
-teacher_note: Cut into three day strips. Give one at a time. Use the tired and rested faces, contact path or separate invitation card for a retry.
+teacher_note: Show just the current strip after the first try. Use the tired and rested faces, contact path or separate invitation card for a retry.
 ---
 
 # Three stories

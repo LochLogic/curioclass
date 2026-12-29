@@ -5,7 +5,7 @@ unit: 1.1
 stretch: 1
 version: draft 1
 credit: ours
-teacher_note: E2 only. Cut into tiles before use. Mix the choices for the current question. Keep every other set covered. Read labels evenly.
+teacher_note: E2 only. Mask unused tiles or cut apart before use. Mix the choices for the current question. Keep every other set covered. Read labels evenly.
 ---
 
 # Show a place · E2

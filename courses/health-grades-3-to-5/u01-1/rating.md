@@ -5,7 +5,7 @@ unit: 1.1
 stretch: 1
 version: draft 1
 credit: ours
-teacher_note: Print two slips per child. Give one after rehearsal on each of days 2 and 3. Put away before each exit.
+teacher_note: Display after rehearsal on days 2 and 3. Copy marks privately into notebooks. Put away before each exit.
 ---
 
 # My private check

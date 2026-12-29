@@ -12,4 +12,4 @@ teacher_note: Cut off unused space for a half slip. Give only after practice mat
 
 Name _______________________
 
-<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>E1.</b> The next day at the library, Maya and a friend want the same book. What could Maya do for social wellness? How would that help?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
+<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>E1.</b> The next day at the library, Maya and a friend want the same book. How could Maya share this book? How would that help both friends?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>

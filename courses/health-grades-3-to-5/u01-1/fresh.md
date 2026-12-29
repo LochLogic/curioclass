@@ -16,11 +16,11 @@ Kai gets enough sleep before a busy morning. Ren and a classmate hear a loud sto
 
 Circle who benefits directly in each picture.
 
-Kai alone    /    Kai and a classmate
+Draw a dot for each person.
 
-Ren alone    /    Ren and a classmate
+Use your notebook.
 
-Explain a benefit. Add another if you can.
+Explain a benefit.
 
 <div style="height:.6in;border-bottom:1px solid"></div>
 
