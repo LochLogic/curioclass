@@ -2,7 +2,7 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 4.4
-version: draft 4, not yet taught
+version: draft 5, not yet taught
 credit: Curio Class
 teacher_note: Print 11 × 17 inches, duplex, long-edge turn. Put the generated E51 half slip once below the cut line. Cut first, then fold the slip inside.
 ---
@@ -56,6 +56,7 @@ Use your row only. Invented cases. Other market conditions stay fixed.
 | Z | [[s04-P51-57]] | 58 |
 | AA | [[s04-P51-59]] | 60 |
 | E49 | [[s04-P51-2]] | 61 |
+| None | [[s04-P51-65]] | |
 
 <div class="revision-back">
 <h2>My revision</h2>
