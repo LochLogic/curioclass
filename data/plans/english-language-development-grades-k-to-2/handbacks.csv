@@ -385,24 +385,27 @@ from_day,to_day,what,where,minutes,error,note
 333,334,Second tries GB,Partners,1,,"After a missed repair, split the last required minute in order. Name the room for an outsider, verify the pad location, then compare a spoken and revised tool line. Verify against the source."
 334,335,Second tries A,Partners,1,,"After a missed repair use one minute in place of both starts, or in the first short partner minute before both rounds. Respond simultaneously on individual boards. Test a broad cart opener against lid and wheels. Verify against the source."
 335,336,Second tries CD,Partners,1,,"After a missed repair use one minute at the start of the second report, or the first minute of the short cart round. Respond simultaneously on individual boards. Link two cart facts, then close about carrying lunch. Verify against the source."
-340,341,s15-X340,own,5,D,Use the print picture. Return privately. Replay the first try and change one action. Point to the difference and have partners give a reason to someone who missed the try.
+340,341,s15-X340,own,5,D,Private cue at opening. Give the two-minute contrast in Partners. Use the five solo minutes for a new print and effect.
 341,342,s15-X341,Warm-up,5,E,"Return privately. Freeze the hands at the pause. Name what is there now, then finish. Move the pause and have a partner show that moment."
 342,343,s15-X342,Warm-up,5,C,Return privately. Trace a move between full and empty tray positions. Stop after the link. Have the other voice supply the consequence. Change the move.
 343,344,s15-X343,Warm-up,5,F,Return privately. On the practice strips separate a group from loose units. Use the 54 arrangement. Cover just the exchange. Partners point to what stayed and name it.
-344,345,s15-X344,Warm-up,5,A,Return privately. Hide the strip drawing from one listener. Replace each point with an action word. Reopen and compare. Split the sample between voices.
+344,345,s15-X344,Warm-up,4,A,Return privately. Hide the strip drawing from one listener. Replace each point with an action word. Reopen and compare. Split the sample between voices.
 345,346,s15-X345,Warm-up,5,A,Return privately. Hide the strip drawing from one listener. Replace each point with an action word. Reopen and compare. Split the sample between voices.
 346,347,s15-X346,Warm-up,5,D,Return privately. Replay the first try and change one action. Point to the difference and have partners give a reason to someone who missed the try.
 347,348,s15-X347,Warm-up,5,D,Return privately. Replay the first try and change one action. Point to the difference and have partners give a reason to someone who missed the try.
 348,349,s15-X348,Warm-up,5,A,Return privately. Hide the strip drawing from one listener. Replace each point with an action word. Reopen and compare. Split the sample between voices.
 349,350,s15-X349,Warm-up,5,D,Return privately. Replay the first try and change one action. Point to the difference and have partners give a reason to someone who missed the try.
-350,351,s15-X350,Warm-up,5,A,Return privately. Hide the strip drawing from one listener. Replace each point with an action word. Reopen and compare. Split the sample between voices.
-351,352,s15-X351,Warm-up,5,C,Return privately. Trace a move between full and empty tray positions. Stop after the link. Have the other voice supply the consequence. Change the move.
+350,351,s15-X350,Warm-up,5,A,Return the note privately and replace pointing with the removal. In the shorter year use the first three minutes of 352 before the two-move card round.
+351,352,s15-X351,Warm-up,5,C,"Contrast a stopped link and a result, then move the tray back. In Partners remove pencils and add paper for two independent consequences before the fold. In the shorter year use evidence from the folded dictation immediately."
 352,353,s15-X352,Warm-up,5,G,Return privately. Read a teacher line ending in the link and another with a consequence. Touch the result only when heard. Have pairs test a changed teacher line. Child keeps the fold.
 353,354,s15-X353,Warm-up,5,B,Return privately. Move a marker on each heard change in a complete telling. Compare a repeated marker with the next move. Switch the order for a retry.
-354,355,s15-X354,Warm-up,1,A,Give private cues only. Repair on 358.
+354,355,s15-X354,Warm-up,2,A,Give private cues only. Repair on 358.
 355,356,s15-X355,Warm-up,1,A,Give private cues only. Repair on 358.
 356,357,s15-I2,Warm-up,2,,Return untouched for completion. No feedback.
-354,358,s15-X354,repair,4,,Pool private returns in the four five-minute rounds. Include both oral cells for each visit. Assign one priority retry. Give feedback only after all responses.
-355,358,s15-X355 s15-I3a,repair,4,,Pool private returns in the four five-minute rounds. Include both oral cells for each visit. Assign one priority retry. Give feedback only after all responses.
-356,358,s15-I1 s15-I2 s15-I3b s15-I3plan,repair,4,,Pool private returns in the four five-minute rounds. Include both oral cells for each visit. Assign one priority retry. Give feedback only after all responses.
-357,358,s15-I3c,repair,4,,Pool private returns in the four five-minute rounds. Include both oral cells for each visit. Assign one priority retry. Give feedback only after all responses.
+354,358,s15-X354 s15-I3a s15-I3plan,repair,4,,Recorded exit A. Minutes 1 to 4 of A. Pool by letter across all four sources. Give two changed tries per indicated letter. Short period uses four 90-second rounds. Short calendar adds bead steps A and plan D here.
+355,358,s15-X355 s15-I3a,repair,5,,"Exit and spoken steps A, shared plan D. Last half minute of A then all 4½ minutes of D. Pool by letter across all four sources. Give two changed tries per indicated letter. Short period uses four 90-second rounds."
+356,358,s15-I1 s15-I2 s15-I3b s15-I3plan,repair,5,,"Listening A or B, note A or C, star steps A and shared plan D. All 4½ minutes of B then first half minute of C. Pool by letter across all four sources. Give two changed tries per indicated letter. Short period uses four 90-second rounds."
+357,358,s15-I3c,repair,4,,"Ticket steps A and shared plan D, including deferred bead visits. Last four minutes of C. Pool by letter across all four sources. Give two changed tries per indicated letter. Short period uses four 90-second rounds."
+356,358,s15-I1 s15-I2 s15-I3a s15-I3b s15-I3c s15-I3plan,Warm-up,2,,Return both papers and both oral cues from the actual sitting privately before repairs. On short periods finish the last three ticket visits first. Delay sealed folders through supervised makeups and repeat this return.
+340,341,s15-X340,Partners,2,D,Replace the verdict with a change on the shared print. The individual changed case follows.
+351,352,s15-X351,Partners,5,C,"Before the fold give the changed moves separately, then inspect both consequences. In short periods use the three-minute repair."

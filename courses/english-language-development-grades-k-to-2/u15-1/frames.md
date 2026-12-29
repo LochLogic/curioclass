@@ -25,4 +25,4 @@ First I added the tens. Next ___, so ___.
 
 ---
 
-First I take away ___.
+First I take away ___. Next ___, so ___.
