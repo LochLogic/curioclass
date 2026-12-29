@@ -7,16 +7,16 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # Evidence 56
 
-Invented for practice. Pupils trace the raised letters of each line with their fingertips. They read the next line without a spoken cue.
+Invented for practice, based on the National Park Service’s Samuel Gridley Howe history. Pupils trace the raised letters of each line with their fingertips. They read the next line without a spoken cue.
 
-New leads, also invented for practice. Use only your strand.
+Leads invented for practice, based respectively on the sources in parentheses. Use only your strand.
 
-a. A speaker’s itinerary lists joint rallies.
+a. A speaker’s itinerary lists joint rallies (Places of Lucy Stone).
 
-b. A convention agenda lists guest teachers.
+b. A convention agenda lists guest teachers (Declaration of Sentiments).
 
-c. A circulation ledger identifies subscribers by organization.
+c. A circulation ledger identifies subscribers by organization (Illinois, City Newspapers).
 
-d. A pupil’s letter reports a visitor’s lecture.
+d. A pupil’s letter reports a visitor’s lecture (Clerc’s Hartford address).
 
-e. An essay disputes a reformer’s argument.
+e. An essay disputes a reformer’s argument (Civil Disobedience).

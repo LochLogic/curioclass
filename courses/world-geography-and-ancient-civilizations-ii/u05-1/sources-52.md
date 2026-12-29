@@ -10,7 +10,9 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 
 <style>body.student {font-size:12pt;line-height:1.3}</style>
 
-Made-up port report. Sailors used two languages. Does that show who ruled? ______
+Made-up port report. Sailors used two languages. Does that show who ruled?
+
+______________________________________________________________________________
 
 Origin ______ Two bar lengths ______ km
 
@@ -47,8 +49,12 @@ Mark the crossing from Baekje to Japan.
 
 **Dedication on Maitreya’s base** • Inscription summarized from the catalogue. Year 486 CE. Commissioned in honor of Empress Dowager Wenming.
 
-Source log • Maker ______ Date ______ Audience ______ Purpose ______
+Source log • Maker ______________ Date __________ Audience ______________
+
+Purpose __________________________________________________________
 
 On the back, date the mission and Amida. Explain the gap and what Amida alone can show about first reception in Japan.
 
-Travel question ______ Sea route revision ______
+Travel question ______________________________________________________
+
+Sea route revision __________________________________________________

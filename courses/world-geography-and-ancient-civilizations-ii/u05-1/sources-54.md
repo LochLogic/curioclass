@@ -8,11 +8,13 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 ---
 # Decisions at sea
 
-<style>body.student {font-size:12pt;line-height:1.3}</style>
+<style>body.student {font-size:12pt;line-height:1.25} .student p {margin:.05in 0}</style>
 
 Made-up district. Before the attack the council chose officials. Afterward the victorious army ordered the council to submit nominees to its commander for approval.
 
-Force → Who gained power? What did the council lose? ______
+Force → Who gained power? What did the council lose?
+
+______________________________________________________________________________
 
 **Baekje World Heritage Center** • The court at Sabi could use the nearby Yellow Sea for exchanges with China and Japan.
 
@@ -20,7 +22,9 @@ Force → Who gained power? What did the council lose? ______
 
 **Nara excavation report** • Records describe craftspeople from Baekje guiding construction at Asukadera in Japan beginning in 588.
 
-Maker ______ Likely readers ______ Purpose clue ______
+Maker ____________________ Likely readers ____________________
+
+Purpose clue ______________________________________________________
 
 **Museum chronology, Korea**
 
@@ -38,12 +42,18 @@ The account records ___, so I can infer ___.
 
 **Commerce** • Museum chronology. Silla and Tang China exchanged goods and official visits.
 
-Add sea links to China and Japan. Explain Silla’s ties and use both political dates for Baekje.
+On your saved map, add sea links to China and Japan. Below, explain Silla’s ties and use both political dates for Baekje.
 
-Sending goods → ______ because ______
+Sending goods → ____________________________________________________
 
-Taking territory → ______ because ______
+because __________________________________________________________
+
+Taking territory → __________________________________________________
+
+because __________________________________________________________
 
 Test another explanation. Revise one arrow on the back and show why.
 
-What evidence beyond a sea route would show an alliance? ______
+What evidence beyond a sea route would show an alliance?
+
+______________________________________________________________________________
