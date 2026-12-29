@@ -15,3 +15,6 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s01-E1,Groups,1,,Return all components together with private written feedback during the opening.
 11,12,s01-E2,Groups,1,,Return all components together with private written feedback during the opening.
 11,12,s01-E3,Groups,1,,Return all components together with private written feedback during the opening.
+3,4,s01-X3,On your own,1,,"Minute 6 replaces a repeated check if the correction still misses. Use s01-P4-5 for A or D, s01-P4-6 for B. Follow the private cue for one retry. Check during minutes 7 to 9."
+4,5,s01-X4,On your own,1,,Minute 6 replaces a repeated check if the correction still misses. Use s01-P5-5 for F. Follow the private cue for one retry. Check during minutes 7 to 9.
+5,6,s01-X5,On your own,1,,Minute 6 replaces a repeated check if the correction still misses. Use s01-P6-7 for C or H. Follow the private cue for one retry. Check during minutes 7 to 9.
