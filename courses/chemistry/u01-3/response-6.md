@@ -9,14 +9,20 @@ teacher_note: Issue only this assigned branch. Print readiness on the reverse an
 
 # Evidence
 
-Invented for practice. A report says that three O2 molecules all turned into O3 molecules. A sensor detected O3 but could not count it. How many O3 molecules could there be? Explain your count, and say what the sensor can and cannot show.
+Name ______________________________   Date ____________________
 
-My independent response
+Invented for practice. A report says three O₂ molecules all became O₃. A sensor stays dark without O₃ and glows equally brightly with one or several O₃ molecules. In this run it glowed. Use an atom count to predict how many O₃ molecules the report implies. Explain what the light alone establishes about that prediction and what remains uncertain.
 
-_______________________________
+My model
 
-_______________________________
+{tall}
 
-_______________________________
+My explanation
 
-_______________________________
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+___________________________________________________________________________
