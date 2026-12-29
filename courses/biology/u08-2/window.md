@@ -15,6 +15,10 @@ Invented for practice. Slide a paper frame around the part searched. Each circle
 [ O    O   O   O   O   O ]     All sites searched
 ~~~
 
+## Shared observation
+
+Invented for practice. During one sampled century, rocks in one valley changed color. Place that century on a timeline. Mark where the record stops.
+
 ## Argument A
 
 Invented for practice. All mineral change proves global oxygenation. One valley’s rocks changed color, so the whole atmosphere must have changed at once.
@@ -27,4 +31,15 @@ Invented for practice. A local mineral record requires independent checks before
 
 Invented for practice. One mineral band spread 56 meters in 14 years. Another spread 630 meters in 21,000 years.
 
+Underline the shared observation once in your notes. Mark each inference and B’s alternative.
+
 Area covered ___   Record still needed ___
+
+## Day 120 survey
+
+Invented for practice. Copy the sites in your notes.
+
+~~~
+ O   O   O   O   O   O
+ A   B   C   D   E   F
+~~~
