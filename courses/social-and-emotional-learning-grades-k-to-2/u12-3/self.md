@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Read across. Plan, practice, interest, goal, think first, count, both benefits, people reached. Put a square by steps done alone and circle one next step. Keep private.
+teacher_note: Read across. Plan, practice, interest, goal, think first, count, both benefits, people reached. Put a square by steps done alone and circle one next step. The child keeps the page and may show any grown-up.
 ---
 # My next try
 
