@@ -21,7 +21,7 @@ Christine’s Book of the City of Ladies uses an imagined city to challenge atta
 
 ## Access
 
-Christine’s father worked at the French royal court. She had opportunities to study. Both notes draw on the same King’s College biography. Consider what a second independent source could add.
+Christine’s father worked at the French royal court. She had opportunities to study. Both notes draw on the same King’s College biography.
 
 Maker ______ Date ______ Audience ______ Purpose ______ Access ______
 

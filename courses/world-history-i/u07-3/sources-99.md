@@ -25,5 +25,5 @@ In the 1500s Erasmus studied Greek wording to prepare an edition of a Christian 
 
 | Resource | What continued? | What changed for a reader? |
 |---|---|---|
-| ______ | ______ | ______ |
-| ______ | ______ | ______ |
+| <br><br><br><br> | <br><br><br><br> | <br><br><br><br> |
+| <br><br><br><br> | <br><br><br><br> | <br><br><br><br> |
