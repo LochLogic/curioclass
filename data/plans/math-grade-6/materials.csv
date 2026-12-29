@@ -213,9 +213,9 @@ Shared sides,107,107,private folder,student,One per student. Uncover one drawing
 Dot collections,108,108,private folder,student,Display one master in stages. Each student makes the drawings and completes the missing product on folder paper.,no
 Rate table,112,112,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Cart grids,113,113,private folder,student,One per student. For repair and retry give only the assigned letter.,no
-Grid 113,113,113,private folder,student,One per student. For repair and retry give only the assigned letter.,no
+Grid 113,113,113 114,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Two records,114,114,private folder,student,One per student. For repair and retry give only the assigned letter.,no
-Grid 114,114,114,private folder,student,One per student. For repair and retry give only the assigned letter.,no
+Grid 114,114,114,private folder,student,"Blank exit face on the reverse of Two records. Once marked, keep it with the day 114 slip for day 117.",no
 Comparison grid,115,115,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Unit 6 short paper,116,116,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Repair sheet,117,117,private folder,student,One per student. For repair and retry give only the assigned letter.,no
@@ -231,3 +231,4 @@ Unit 6 colored pencils,113,113,private folder,student,Optional. Use different li
 contrast,97,97 98 99 100 101 102 104 105 106 107 108 109 110 111 112 113 114,teacher file,room,Show just the relevant worked example after an attempt.,no
 Short key 103,103,103,teacher file,room,Display only after all attempts are complete and collected.,no
 Paper contrast,110,110 111,private folder,student,Keep the teacher master. Put one matching example on the back of each independent repair student’s returned slip. Use M or N on day 110 and N or O on day 111. Turn it over after an attempt.,no
+day 114 slip with its grid,114,114 117,private folder,student,Original s06-X114 slip and completed Grid 114. File the numbered pair through the assessments. Return both on day 117 for correction without new copies.,no

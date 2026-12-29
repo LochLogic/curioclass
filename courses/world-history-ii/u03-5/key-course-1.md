@@ -15,7 +15,7 @@ On each writer’s record, use one row per numbered question. Record 2 for a sup
 
 **1.** Compare all three on a cause, a goal and a result each. Use the comparisons to justify any pair.
 
-I pair the American and Haitian revolutions because both won independence. American opposition to taxation without representation fed a push for self-rule, but slavery survived. People in Haiti fought French attempts to restore slavery, defending freedom and winning independence with abolition. In France, anger over privilege drove demands for equal rights and the dismantling of legal privileges within the country.
+I pair the American and Haitian revolutions because both won independence. American opposition to taxation without representation fed a push for self-rule, but slavery survived. In Saint-Domingue, enslaved people rose against the French planters who enslaved them. They fought for freedom, forced abolition and defeated the French army sent to restore slavery. Haiti became independent without slavery. In France, anger over privilege drove demands for equal rights and the dismantling of legal privileges within the country.
 
 **2.** Rank the leading cause against alternatives with reasons. Connect all four kinds of cause and farming to growth. Use specific evidence from both named records in two linked paragraphs. Accept any supported ranking.
 

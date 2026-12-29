@@ -7,23 +7,23 @@ credit: Curio Class with sources identified in the course source list
 ---
 # Timing and reach
 
+<style>body.student, body.student .foot { font-size: 12pt; } .student td { height: 6em; } .student td:nth-child(2) { width: 41%; }</style>
+
 Name _____________________ • Write longer answers in your notebook.
 
-[[s04-P44w]]
+**Invented pledge.** Two towns have promised mutual aid since 2010. On May 6, 2015, one requests help after a fire. [[s04-P44f]]
 
-**Pressure strips • Imperial War Museums.** Rival fleets expanded before 1914. Nationalists challenged imperial authority. Governments developed plans to deploy forces quickly. The assassination of an archduke at Sarajevo in June 1914 shook officials. Alliances had developed over decades.
+**Pressure strips • Imperial War Museums, undated summary for public readers.** Rival fleets expanded before 1914. Nationalists challenged imperial authority. Governments developed plans to deploy forces quickly. Alliances had developed over decades.
 
-**Arms proposal • Wilson, 1918, point IV.** Governments should exchange assurances that they will reduce national armaments.
+**Proposal check.** Mark speaker, date and audience before reading. Then flag a question about the crisis.
+
+**Arms proposal • Wilson to Congress, 1918, point IV.** Governments should exchange assurances that they will reduce national armaments.
+
+[[s04-P44s]]
 
 **Routes**
 
-Starting point | Decision | Possible effect
+Starting point | Government decision | Possible effect
 ---|---|---
 Military planning | ________ | ________
 National claims | ________ | ________
-
-
-
-[[s04-P44a]]
-
-[[s04-P44b]]
