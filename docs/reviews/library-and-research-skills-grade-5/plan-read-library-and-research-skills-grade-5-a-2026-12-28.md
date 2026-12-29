@@ -96,3 +96,35 @@ All file references below are relative to `docs/courses/library-and-research-ski
 The day 6 to 7 and day 20 to 21 returns have named destinations. For days 13, 14, 28 and 29 the available rows establish the count and response purposes only. Carry the repaired routes into those pages, including the short year. Verify the full 350-word reading load, 525-word teacher limit, folded evidence, actual answer spaces and timing when the packets exist. This read did not inspect day files or final artwork.
 
 The pre-write course gate exited 0 with zero failing course lines and no new lines. Two component checks, `index-reports` and `plan-links`, returned nonzero. The runner handles the post-write gate.
+
+## Fixes applied (2026-12-28)
+
+1. Applied. E1 requires a different recorded feature and rejects repeats of either printed question.
+2. Applied. Unit 1 item 1b excludes all six printed questions, with the float comparison confined to the key.
+3. Applied. Unit 2 and E8 use an independent volunteer shift list against a competing contest clue. Updated both ledger entries.
+4. Applied. The practice diagram has a misplaced kind. Pairs trace the complete book imprint before E17 tests the missing publisher.
+5. Applied. The day 19 passages, notes, comparison marks, samples and marking directions now pair A with C for Moss and B with C for Reed.
+6. Applied. The day 10 inquiry has its own supervised sitting. A shortened year reserves a separate day 11 makeup before day 13.
+7. Applied. Supervised inquiry makeup includes an adult listener. Day 20 stays available for coaching or the day 19 sitting with day 21 return.
+8. Applied. Late writers use ten minutes for winch and lily and one for their wetland question. Day 22 separates lily correction from five minutes of E21 work on both paths.
+9. Applied. Trios use the card to propose and divide the work, correct overlap and return cards before E21.
+10. Applied. Section 2.1 identifies planned-only returns and supplies fresh flag or stencil results and a blank log.
+11. Applied. Units 2 to 4 qualify grade 5 links as planned only and name replacements for missing materials.
+12. Applied. Both day 2 openings allow one minute to correct, two to write and two to scan the three boxes.
+13. Applied. Pretabbed day 9 packets allow a recheck and three 100-second rounds with feedback and switching.
+14. Applied. Days 10, 18 and 23 move scans into teaching, preserving correction time and a check before release.
+15. Applied. The normal day 13 return leads to day 14 use. The shortened year returns work on day 14 and sends the shared try to the day 15 lantern task.
+16. Applied. The clasp retry requires a reason for a query change. Day 7 checks just the missed move with a marked offer and branching flag menu.
+17. Applied. The Lantern Watch observation and copied draft require a credited retelling or quotation and a field check before the streamer trace.
+18. Applied. Day 29 retains regular visits or uses three shorter visits and two changes. In the shortened year the log reflection supplies the try.
+19. Applied. Missing E7 to E9 slips get separate supervised writing time before feedback and private cues in folders.
+20. Applied. Day 3 allows two minutes of replay and one for scanning, then eight independent replay minutes and one verification minute.
+21. Applied. E1 and E3 each have two separate prompts, spaces and shapes on one ticket.
+22. Applied. Item 3 keeps ten minutes and separates both justified revisions, makers, ad and menu with individual shapes and cues.
+23. Applied. Units 2 to 4 distinguish supported judgments, evidence predictions, caption repairs, credits and layout explanations. Logs and panel numbers stay with the work. The visitor item asks for one justified form.
+24. Applied. E20 gives each of six routes its own operation and evidence shape. Each student receives one.
+25. Applied. Field 8 names the day 9 and 22 searches, day 22 survey decision and day 13 and 28 classifications.
+26. Applied. Days 5 and 11 split marking across two school days and distinguish close reading from fixed checks.
+27. Applied. Day 19 collects the three entries before revealing 2b, within the original twelve minutes.
+28. Applied. The teaching adult can use the display at school. Screened questions stay unseen and the next seated team gets ready during each turn.
+29. Applied. Unit 2 to 4 source records separate estimated timing and predicted errors from source content and retain the reading limits and voices.
