@@ -8,7 +8,7 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 ---
 # China • practice
 
-Made-up sign • ◇ sounds like “la.” Sound clue? ______
+Made-up signs • O+ means sun, read “mi.” In Y+, Y means plant. ______
 
 Curio Class reconstructions • north up • ^ highlands • ~ sea
 
@@ -18,26 +18,30 @@ valley   rivers             ^ ^ ^ ^       plains
          ~ Gulf ~          India          ~ coast
 ```
 
-Mark a feature. Add each relevant date beside your comparisons.
+Map note • West of China, desert routes linked oases. Mark a feature.
 
-BCE • Shang and Zhou about 1600 to 256 • Qin 221 to 206
+Approximate dates • BCE unless marked CE
 
-CE • first century • ninth century
+Old Kingdom Egypt 2650–2130 • mature Indus 2600–1900 • Shang 1600–1046 • Zhou 1046–256 • Maurya 323–185 • Qin 221–206 • Han 206 BCE to 220 CE, with a break
 
-Start with a material or teaching where possible. Write one comparison per pair with details from both sides.
+Buddhism’s origin • India, sixth to fourth centuries BCE • Chinese reception of Buddhist texts and teachers, around first century CE
 
-a Shang diviners recorded questions. Zhou schools trained students. Egyptian officials kept written records. ______
+Date each link. Compare both records.
 
-b The Confucian Academy stresses mutual obligations. The Taoist Federation describes harmony with nature. Hindu teachings include karma. Buddhist teachings address craving. ______
+a Shang royal diviners recorded questions. Zhou schools trained students. Zhou kings lost power. Egyptian scribes preserved royal decrees.
 
-c Qin officials enforced common measures after conquest. Forced construction cost lives. Mauryan orders addressed officials across distant lands. ______
+b Living teachings • Confucian Academy • parents and children owe each other different kinds of care. Taoist Federation • harmony with nature. Confucian ethics guide rulers and social conduct. Taoism cautions against forcing things. Hindu karma concerns consequences of actions. Buddhist practice includes right speech on the path beyond suffering.
 
-d Many characters give pronunciation clues. Alphabet letters represent sounds. ______
+c Qin conquest brought appointed officials, strict laws and common measures. Rulers forced people to build roads and walls. Some died building the wall. Mauryan Ashoka addressed orders to distant officials.
 
-e Bronze weapons and silk cloth preceded Qin. Han writers used paper. Gunpowder appears much later in ninth-century records. Indian artisans made iron pillars. ______
+d Chinese characters usually write meaningful syllables. Egyptian signs conveyed sounds and meanings. Indus signs remain unread.
 
-f Chinese traders sought horses. India’s ports served merchants. Buddhist teaching traveled from India to China around the first century CE. ______
+Invented character • water clue plus a component read “lin.” Invented alphabet • LIN, with L for /l/, I for /i/, N for /n/.
 
-Judge economic, political and religious life in two or three sentences. Cite two cards, distinguish periods and explain one limit. Box your draft.
+e Ninth century CE • gunpowder recorded, later fireworks and weapons. Zhou • woven silk. India • iron pillar praising a king in fifth-century CE script, cotton cloth traded in early CE centuries. Han • paper report, 105 CE. Shang • cast bronze weapons.
+
+f Han trade • China sought horses. India’s ports served merchants. Relays by land and sea linked Asia, Africa and Europe. Silk went west, horses and glass east.
+
+Judgment • two or three sentences. Box your draft.
 
 {work}

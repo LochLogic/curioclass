@@ -94,14 +94,14 @@ from_day,to_day,what,where,minutes,error,note
 52,53,s05-X52a s05-X52b,Warm-up,5,,"Private folders. Coach the largest error group on origin, crossing or timing. Guide everyone if more than a third of the class made that error. Write a one-line correction on each slip with other misses. Try before reading corrections."
 53,54,s05-X53a s05-X53b,Warm-up,5,,Private folders. Coach the largest error group on shrine continuity or changed interpretation. Guide everyone if more than a third of the class made that error. Write a one-line correction on each slip with other misses. Try before reading corrections.
 54,55,s05-X54a s05-X54b,Warm-up,5,,Private folders. Coach the largest error group on contact or effect using the sale and control contrast. Guide everyone if more than a third of the class made that error. Write a one-line correction on each slip with other misses. Try before reading corrections.
-55,56,s05-X55,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
-56,57,s05-X56a s05-X56b,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
-57,58,s05-X57a s05-X57b,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
+55,56,s05-X55,Warm-up,5,F,Private folders. Repair the largest need on spacing or limits of dates. Write a line on other misses.
+56,57,s05-X56a s05-X56b,Warm-up,5,G,"Private folders. Use the canal model to repair purpose or map limits, or lead with periods (F) if largest. Write a line on other misses."
+57,58,s05-X57a s05-X57b,Warm-up,5,E,"Private folders. Coach the largest gap in activity, material, environment or reach of evidence. Write a line on other misses."
 58,59,s05-X58,Warm-up,3,,Private folder. Finish distinction in Together.
 59,60,s05-EI s05-EC,Warm-up,5,,Private folder. Repair the priority privately or together when more than a third miss.
 60,61,s05-X60a s05-X60b,revision,1,,Private folder. File face down while opening portfolio. Hold repair until day 62.
 52,53,Route retry,own,5,,"If needed, use only the first five minutes for one targeted retry on a different route detail. Peers annotate Heian dates and contributions. Keep thirteen minutes alone."
-55,56,Second date need,own,5,,First five minutes while peers annotate.
+55,56,Second date need,own,5,F,Retry endpoints once in the first five minutes on the first dated pair while peers annotate.
 59,60,Second comparison need,own,5,,First five minutes while peers annotate.
 56,59,India draft,Together,1,,Written feedback and revision of one flagged component. Continue in Partners.
 57,59,China draft,Together,1,,Written feedback and revision of one flagged component. Continue in Partners.
@@ -112,3 +112,5 @@ from_day,to_day,what,where,minutes,error,note
 62,62,s05-X62,Exit ticket,5,D,Return each slip at the desk with a private cue in the last five minutes.
 53,54,Source scope retry,own,5,,"If needed, use only the first five minutes for one targeted retry on whose practice or interpretation the record supports. Peers trace shores and label two crossings with endpoints and sources. Keep thirteen minutes alone."
 54,55,Sale and seizure retry,own,5,,"Full day 55 only, if needed. One targeted retry in the first five minutes using the fort scene while peers align the two longer bands. On the short day finish in Warm-up."
+56,57,Date separation or purpose retry,own,5,F,First five minutes. Separate periods on the first dated band or use this single slot for purpose if still the priority. Peers annotate their own dated evidence.
+57,58,Contrast retry,own,5,E,Full day only. One contrast retry in the first five minutes while peers mark possible passages and documented contacts. Finish in Warm-up on short days.

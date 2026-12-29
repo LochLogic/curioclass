@@ -16,7 +16,9 @@ Made-up ridge and towns • A funds a beacon. B hires guides. A third proposal a
  ~~~~~~~~ sea ~~~~~~~~~~
 ```
 
-Compare navigation choices without ranking residents. ______
+Compare navigation choices without ranking residents.
+
+Both __________, but __________ because ____________________________.
 
 Relief sketch • north up • ^ hills • ~ sea
 

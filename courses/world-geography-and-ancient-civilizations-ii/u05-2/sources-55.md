@@ -32,7 +32,7 @@ India      |.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
 China      |.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
 ```
 
-Shade approximate bands. Old Kingdom 2650 to 2130. Mesopotamian cities sampled from 2600 to 1800. Mark Ashoka within the third century. Qin 221 to 206. Enlarge the last two centuries equally below. Each interval is ten years.
+Shade approximate bands. Old Kingdom 2650 to 2130. Mesopotamian cities sampled from 2600 to 1800. Ashoka ruled about 273 to 232 BCE. Qin 221 to 206. Enlarge the last two centuries equally below. Each interval is ten years.
 
 ```
            300                 200                 100
