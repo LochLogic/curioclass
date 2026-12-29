@@ -27,6 +27,8 @@ G. Splitting 2(k + 6) + 8 into four outer terms breaks a product. There are two.
 
 H. Reading 3z at 7 as 37 joins symbols. The product is 21. Insert the multiplication sign.
 
+I. Four copies of the sum of j and 9 give 4(j + 9). Writing 4j + 9 counts 9 only once. Box the sum.
+
 ______________________________________________
 
 <div style="break-before:page"></div>
