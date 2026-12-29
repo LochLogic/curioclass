@@ -16,7 +16,7 @@ check week 31; both are unit assessments, not course-level checks.
 grade 2 retrieval); device sessions keep their last four minutes to save or print, shut devices and collect papers,
 and carry the frame's safety line (two hands, cords behind the table). Every device day has its paper path named in its
 note; the three editor modes queued in later.csv L148 are not needed in grade 3, where the paper path meets every id
-but E3-PRO-PD-04 in full (frame Devices).
+but E3-PRO-PD-04 in full (frame Devices). Until the block editor is built, every class records E3-PRO-PD-04 as part met.
 
 **Day kinds** follow docs/GLOSSARY.md: a standard's first day in the course, or the first teaching of a method, is
 Understanding, even where it designs or weighs a case (days 4, 10, 16, 19, 24, 28, 29 and 30); a modify day on a
@@ -96,7 +96,7 @@ days); the other three rows take one each.
   Curio Class supplies none, since E3-PRO-PD-04 says student-created. The day 16 line and the pair program are
   supporting evidence. With few devices the solo turns run at stations through day 20 and the first half of day 21;
   on one screen one child at a time through days 20 and 21, and the turns left during the paper work of unit 4's
-  days 22 to 25 (frame).
+  days 22 to 25 (4, 3, 4 and 4), then three more in separate supervised time (frame).
   Response time: day 21, at the device.
 - **Pairs:** driver and navigator switch at the halfway signal on every pair device day (day 20's solo turns
   excepted). Each device day names its paper path: paper block cards with if and else cards, the printed
