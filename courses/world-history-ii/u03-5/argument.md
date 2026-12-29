@@ -11,13 +11,23 @@ Name ____________________
 
 Why did a few states come to rule most of the world by 1914, and how did the people they ruled answer? Defend your claim with both dated maps, historical accounts, Kipling and Tagore. Explain how a motive, a means and a public justification worked together. Compare regional responses and answer a counterclaim.
 
-{tall}
+{sketch}
 
 **5A** · Crown India · Naoroji criticized taxes. Gupta finds inadequate agricultural investment. Parliament reported higher land receipts over 21 years from 1858 than over the preceding 21. Qing China · Wangxia (1844) opened five ports to American trade and generally exempted US traders from Chinese criminal courts. Technical reform followed. Japan gained Taiwan and Korea.
 
 How do economic constraints change your political comparison of India and China? Use both dated details. Annotate one response in each and Japan’s limiting case.
 
-India ______  China ______  Japan ______
+India ________________________________________________________
+
+______________________________________________________________________________
+
+China ________________________________________________________
+
+______________________________________________________________________________
+
+Japan ________________________________________________________
+
+______________________________________________________________________________
 
 **9** · India, about 1890 (1892 map). Invented yearly rain and L3 shares. Equal areas and populations. World 1,000 mm, 50%. N 500 mm, 80%. S 1,500 mm, 20%.
 
@@ -25,7 +35,11 @@ India ______  China ______  Japan ______
 
 Mark both cells with arrows and values. Explain what the world summaries hide about language and rainfall. Can either pattern alone explain control?
 
-______________________
+______________________________________________________________________________
+
+______________________________________________________________________________
+
+<div style="page-break-before:always"></div>
 
 **C37**
 
@@ -35,10 +49,38 @@ C2 · The museum’s public online catalog shows plaque 4393. Igun Eronmwon make
 
 C3 · Art histories. Degas studied Japanese prints and placed figures off center. After studying African sculpture, Picasso experimented with angular planes and simplified forms.
 
-6c. How did access to C1 and C2 shape archaeological interpretation and anthropological classification? ______
+6c. How did access to C1 and C2 shape archaeological interpretation and anthropological classification?
 
-6d. How did C2’s online presentation change audience and interpretive authority? Explain one acquisition problem. ______
+______________________________________________________________________________
 
-6e. How did each C3 tradition influence a different painting movement? Name both movements. ______
+______________________________________________________________________________
 
-Peer question ______  Revision ______
+______________________________________________________________________________
+
+______________________________________________________________________________
+
+6d. How did C2’s online presentation change audience and interpretive authority? Explain one acquisition problem.
+
+______________________________________________________________________________
+
+______________________________________________________________________________
+
+______________________________________________________________________________
+
+______________________________________________________________________________
+
+6e. How did each C3 tradition influence a different painting movement? Name both movements.
+
+______________________________________________________________________________
+
+______________________________________________________________________________
+
+______________________________________________________________________________
+
+______________________________________________________________________________
+
+Peer question ______________________________________________________________
+
+Revision __________________________________________________________________
+
+______________________________________________________________________________
