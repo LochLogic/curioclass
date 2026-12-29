@@ -9,9 +9,11 @@ credit: ours
 
 # Private listening grid
 
+<style>h2:nth-of-type(4) { break-before: page; }</style>
+
 Use one block per table. Rows 1 to 5 match the cases on One objection. Record actual words, give a private written cue and attach the numbered amendment to that row.
 
-For absence, book a supervised classroom sitting with the original records, grid and covered ending. Allow one minute privately to speak, 22 to write, three to revise links, five for the ending, two for review and a written cue, then 13 to amend. Keep missing evidence open and withhold feedback until the relevant attempt. If unavailable, refer timing to the lead.
+Follow “Supervised sittings” in the section opener for dictation (30 minutes), missed day 120 work (46 including amendment) or day 121 after speech (20). Count the amendment once. Never repeat speech.
 
 ## Group 1
 

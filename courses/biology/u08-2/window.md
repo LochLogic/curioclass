@@ -34,3 +34,12 @@ Invented for practice. One mineral band spread 56 meters in 14 years. Another sp
 Underline the shared observation once in your notes. Mark each inference and B’s alternative.
 
 Area covered ___   Record still needed ___
+
+## Day 120 survey
+
+Invented for practice. Copy the sites in your notes.
+
+~~~
+ O   O   O   O   O   O
+ A   B   C   D   E   F
+~~~

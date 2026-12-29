@@ -14,7 +14,7 @@ Invented for practice. Mark the generations and find an observation on each stri
 
 | Record | Duration | Years per generation | Survey |
 |---|---|---|---|
-| Reed bed | 15 years | 3 | Stems rose from 31 to 47 |
+| Reed bed | 65 years | 13 | Stems rose from 31 to 47 |
 | Sandbar separates bays | 48 years | 6 | Shell colors differ across bays |
 | Marsh drains | 2 years | 5 | No tracks on the east bank |
 

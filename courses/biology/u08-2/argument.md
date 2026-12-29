@@ -20,6 +20,20 @@ Use the case beside your number. Answer the objection in one turn. Explain both 
 4. Second shore pair. Explain how it changes the case from the first pair. Include the living partners.
 5. Oxygen strip. Account for the gap between early release and animal evidence.
 
+## Saved observations
+
+| Record | Evidence |
+|---|---|
+| Older transported pyrite | Younger red oxides |
+| Microbial oxygen, little retained | Buildup, then animal fossils |
+| Microbes release nutrients | Soil supports plants |
+| Soil losses | Rooted 4, bare 2 scoops |
+| Partner food units | Bright 6, dim 2 |
+| Equal waves, shore loss | Intact, broken (meters) |
+| 1 | 1, 3 |
+| 2 | 4, 2 |
+| Tree removal | Cavity nesters 48 → 27 |
+
 ## Independent writing
 
 Explain the rock contrast and timing of animal evidence. Use oxygen release and removal, soil, reef and species records. State a precise claim. Develop a fair objection and weigh it against evidence at the right scale. Conclude in an objective voice.
