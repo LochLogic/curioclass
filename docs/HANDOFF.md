@@ -40,7 +40,7 @@ written: every core course from kindergarten to grade 5, ELA 6, science 6 and 7,
 | Math 7, library 5, computer science 4 | 12, 12 and 10 | section 1.2; check days 13 and 14, then 3.1; check days 11 and 12, then 3.1 |
 | Algebra II, ELA 11 | 5 each | probe sections only; they wait for earlier courses |
 
-**Answer keys:** of 374 written units, 353 have a passed blind read and none has failed; the other 21 are still being
+**Answer keys:** of 374 written units, 355 have a passed blind read and none has failed; the other 19 are still being
 written or read. `python -X utf8 scripts/keyread.py count` gives the live list, course check questions included.
 
 **Whole-plan reads (one cold read of a finished course's plans):** PE K to 2, library 4, career 9 to 12 and computer
