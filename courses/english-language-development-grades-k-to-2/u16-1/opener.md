@@ -3,7 +3,7 @@ piece: opener
 course: english-language-development-grades-k-to-2
 unit: 16.1
 stretch: 16
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Teacher copy. Arrange Spanish and sensitivity reads before use.
 ---
@@ -20,7 +20,7 @@ Hide models before evidence. Remove frames after 366 at 5 and 6, the summary str
 
 **Private reports on 374.** Use the original reporter’s strip out of sight. Say “I press seeds. Oil runs out. I bottle it,” “I fold paper. A crease forms. I cut there,” or “I pull a cart. It rolls to the stall. I unload it.” Tap twice and hear the relay to a third child. Keep uncertain cases sealed. Use 90 seconds apiece during the four quiet drafting minutes for up to two more, then the record’s completion queue. Take dictation in different slots.
 
-**Different views.** Hand out one set per speaker, hidden until the exit. For six dictations use three successive 90-second pair slots. In one slot each pair gives its two independent 45-second turns. Unsampled pairs speak first, echo each other exactly in the second slot and trace each clue against the listener’s match in the third. Sampled pairs use the two free slots to trace their own clues and test a second detail, before or after the teacher takes their words. No help before a first answer. On 361 hear three in practice and three at exit. On 374 hear two in practice and four at exit. On ordinary days 367 and 369 rotate twice over two days. On short days carry the three summary voices across 367 to 369. Then use the three speakers in order for the flour link, factory sort and Marlow destination. Everyone gets each job.
+**Different views.** Hand out one set per speaker, hidden until the exit. For six dictations use three successive 90-second pair slots. In one slot each pair gives its two independent 45-second turns. Unsampled pairs speak first, echo each other exactly in the second slot and trace each clue against the listener’s match in the third. Sampled pairs use the two free slots to trace their own clues and test a second detail, before or after the teacher takes their words. No help before a first answer. On 361 hear three in practice and three at exit. On 374 hear two in practice and four at exit. On ordinary days 367 and 369 rotate twice over two days. On short days carry the three summary voices across 367 to 369. Then rotate the speakers through the Marlow link, factory sort and Marlow destination. Everyone gets each job.
 
 
 **Twenty minutes.** Use the short line on the day in place of ordinary parts. In a three-minute Together use 60 seconds for the model, 15 for echo, 90 to see all responses and 15 for a retrace. For four minutes use the extra minute for source reading. Keep any five-minute repair intact. In brief partner slots accept simultaneous matches and signals. Keep full 45-second turns for spoken answers. Hear only turns that fit. Carry any unfinished evidence privately to the next independent start before feedback.

@@ -1338,8 +1338,8 @@ s16-X361b,River.,,,F,Name the enclosed water under the star.
 s16-X362b,People used the trail to reach a cabin.,,,H,Restore order and present use. Accept a fronted purpose.
 s16-X363b,People used the lake to catch fish.,,,H,"Give the present use, lake and purpose."
 s16-X364b,First there is a path. Next people reach the cabin.,,,B,Order the obstacle and removal and connect them to reaching the cabin.
-s16-X367b,They lie on the ground. One trims a hat.,,,C,Dictate a topic before two distinct facts. Then explain the link.
-s16-X367b,It's about feathers. They lie on the ground.,,,D,Dictate a topic before two distinct facts. Then explain the link.
+s16-X367b,They lie on the ground. One trims a hat.,,,C,Dictate a topic before two distinct facts.
+s16-X367b,It's about feathers. They lie on the ground.,,,D,Dictate a topic before two distinct facts.
 s16-X368b,Fish lie on ice. The seller weighs them.,,,C,"Topic before any two of ice, weighing or selling tinned fish."
 s16-X368b,It's about fish. The seller weighs them.,,,D,"Topic before any two of ice, weighing or selling tinned fish."
 s16-X370b,It makes hats.,,,J,Link paper to hats.
@@ -1357,3 +1357,4 @@ s16-P372-3,The worker drains the pond.,,,x,"Trace the picture again. The bank ho
 s16-P373-3,The flowers go to the mill.,,,x,"Trace the picture again. Cut flowers, load the cart, deliver to the shop."
 s16-P375-3,There are tiles.,,,x,Trace the picture again. A worker cuts stone into tiles. Mark cutting.
 s16-P366-5,The logs.,,,x,Trace the picture again. The wheel.
+s16-P368-4,A worker saws the logs.,,,x,Repeats the supplied sawing fact instead of restoring the missing travel fact.
