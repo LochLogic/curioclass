@@ -21,7 +21,7 @@ Width    Before       After
 3        ██           █
 6        ████         ██
 9        ██           █████
-         12345       12345
+         12345        12345
 ~~~
 
 Describe the change in median, shape and share of the widest leaves.

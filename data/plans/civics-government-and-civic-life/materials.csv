@@ -62,9 +62,9 @@ repair sheet,30,30,private folder,student,One copy of the repair master per writ
 assessment charts,27,29,teacher file,room,Without copies prepare once by day 27 in six ten-minute unit preparation blocks. Use large paper and dark marker. Store privately under blank covers. Reveal each prompt in turn with all row labels and the complete panels P at question 2 and F and R at question 5. Cover at collection.,no
 repair chart,27,30,teacher file,room,Without copies prepare once by day 27 in three ten-minute unit preparation blocks. Include all cases and the seat table. Store privately under cover. Show from round one through revision and again for assigned follow-up.,no
 transfer chart,27,30,teacher file,room,Without copies prepare all four records once by day 27 in two ten-minute unit preparation blocks. Store privately. Keep covered separately until repairs and revision are put away. Cover after use.,no
-pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47,private folder,student,One per student. Put notes away for checks.,no
-notebook,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47,private folder,student,One per student. Put notes away for checks.,no
-folder,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47,private folder,student,One per student. Put notes away for checks.,no
+pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51,private folder,student,One per student. Put notes away for checks.,no
+notebook,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51,private folder,student,One per student. Put notes away for checks.,no
+folder,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51,private folder,student,One per student. Put notes away for checks.,no
 unit 3 record,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47,teacher file,room,Class list and private cues.,no
 unit 3 family note,31,31,private folder,student,Send both languages together.,no
 unit 3 teacher key,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47,teacher file,room,Section 3.4. Keep sealed from students.,no
@@ -120,3 +120,53 @@ evidence 44,44,44,private folder,student,Print on the back of the half slip. Tur
 evidence 45,45,45,private folder,student,Print on the back of the half slip. Turn over only at the exit.,no
 unit 3 closing argument,45,45 46 47,private folder,student,Return face down on day 46 and reopen for evidence repair on day 47.,no
 Questions 46,46,46,teacher file,student,Prompts only. Display one paragraph at each timed start. Provide a masked close copy per student as needed. Keep the key private.,no
+teacher key for course-level check 1,48,48 49 50 51,teacher file,room,Keep private for cues and scoring.,no
+convention sheet,48,48 50,private folder,student,Collect with numbered leaves. Return privately on day 50.,no
+ink sheet,49,49 50 51,private folder,student,One two-sided sheet. Return with work on day 50 and reopen on day 51.,no
+proposal page,50,50,private folder,student,Give the fresh source after both sittings.,no
+rescue page,51,51,private folder,student,Each student completes the common purchase and an assigned route.,no
+half slip 50,50,50 51,private folder,student,Return the appeal with a cue.,no
+half slip 51,51,51,private folder,student,Mark and return in class.,no
+half slip 52,52,52 53,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+half slip 53,53,53 54,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+half slip 54,54,54 55,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+half slip 55,55,55 56,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+half slip 56,56,56 57,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+half slip 57,57,57 58,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+half slip 58,58,58 59,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+half slip 59,59,59 60,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+half slip 60,60,60 61,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+half slip 61,61,61 62 63,private folder,student,Private return. Keep day 61 sealed until day 63.,no
+pencil and notebook,52,52 53 54 55 56 57 58 59 60 61 62 63,private folder,student,Use blank paper only during the assessment. Store notes away.,no
+numbered folder,52,52 53 54 55 56 57 58 59 60 61 62 63,private folder,student,Private returns. Close before checks.,no
+blank branch diagram,52,52 53 54 55 56,private folder,student,"Write three notebook headings on day 52, Congress, President and courts, or reopen section 3.2.",no
+blank claim organizer,61,61,private folder,student,Section 3.4 or the fresh writing sheet.,no
+calculator,59,59 60 62 63,private folder,student,Allow long division.,no
+selection grid,62,62 63,private folder,student,Packet sheet one. Return on day 63.,no
+election cards,62,62 63,private folder,student,Packet sheet two with response matrix.,no
+election continuation paper,62,62 63,private folder,student,Number each page.,no
+repair key,63,63,private folder,student,Release after makeups only.,no
+transfer sheet,63,63,private folder,student,Release after revision.,no
+sealed envelope,61,61 62 63,private folder,student,Keep feedback private.,no
+election family note,52,52,take-home folder,student,Its own page. Send home at the end of day 52.,no
+component record,62,62 63,teacher file,room,One class sheet.,no
+source sheet 52,52,52,private folder,student,Close before slip.,no
+source sheet 53,53,53 54,private folder,student,Close before slip. Reopen the term strips for day 54’s repair.,no
+source sheet 54,54,54,private folder,student,Close before slip.,no
+source sheet 55,55,55,private folder,student,Close before slip.,no
+source sheet 56,56,56,private folder,student,Close before slip.,no
+source sheet 57,57,57,private folder,student,Close before slip.,no
+source sheet 58,58,58,private folder,student,Close before slip.,no
+source sheet 59,59,59,private folder,student,Close before slip.,no
+source sheet 60,60,60 61,private folder,student,Close before slip.,no
+source sheet 61,61,61,private folder,student,Close before slip.,no
+exit card 52,52,52,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 53,53,53,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 54,54,54,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 55,55,55,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 56,56,56,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 57,57,57,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 58,58,58,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 59,59,59,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 60,60,60,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 61,61,61,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
