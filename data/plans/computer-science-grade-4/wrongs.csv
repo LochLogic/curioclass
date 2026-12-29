@@ -160,3 +160,23 @@ s02-R4,I lifted the flap and stopped.,,,,Check for a reading slip first. Track t
 s02-R5,Both are permission.,,,,Check for a reading slip first. Track the missed feature directly on the record.
 s02-R6,Use cable the whole way.,,,,Check for a reading slip first. Track the missed feature directly on the record.
 s02-R7,Nothing remains after pickup.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s03-X13,"Zippers, 3.",,,A,Check vocabulary and reading first. Mark only this missed feature.
+s03-X13,"Label and Length (inches). P 5, R 16, Q 20.",,,B,Check vocabulary and reading first. Mark only this missed feature.
+s03-X14,"Kind and Count by twos. Round 4 spaces, Star 10 spaces, Square 6 spaces. Star has 20.",,,C,Check vocabulary and reading first. Mark only this missed feature.
+s03-X15,Which kind led? Rowboats led with eight. Speed is unknown.,,,D,Check vocabulary and reading first. Mark only this missed feature.
+s03-X15,"Which kind led? We sorted by kind, counted and entered totals. Rowboats led with eight. Rowboats are fastest.",,,E,Check vocabulary and reading first. Mark only this missed feature.
+s03-X16,Desk staff count visits by hour to schedule helpers. Someone benefits. Early visitors may wait longer with one fewer helper.,,,F,Check vocabulary and reading first. Mark only this missed feature.
+s03-X16,Desk staff count visits by hour to schedule helpers. A noon visitor might get faster help with another helper. A second noon visitor may also get faster help.,,,G,Check vocabulary and reading first. Mark only this missed feature.
+s03-X16,Visitors count visits by hour to schedule helpers. A noon visitor might get faster help with another helper. Early visitors may wait longer with one fewer helper.,,,H,Check vocabulary and reading first. Mark only this missed feature.
+s03-E1,"Label and Folds. A 3, B 6, C 9, D 12, E 15, F 18.",,,B,Check vocabulary and reading first. Mark only this missed feature.
+s03-E2,"Brush width and Number of brushes, by ones. Narrow 7, Medium 4, Wide 2. Which width was most common? We grouped by width, counted each pile and entered the totals. Everyone likes Narrow best.",,,E,Check vocabulary and reading first. Mark only this missed feature.
+s03-E2,"Brush width and Number of brushes, by ones. Narrow 7, Medium 4, Wide 2. Which width was most common? We made a chart. Narrow was most common.",,,D,Check vocabulary and reading first. Mark only this missed feature.
+s03-R2,"Tile shape and Number of tiles, by ones. Round 2, Square 6. Which shape was most common? We grouped by shape, counted each pile and entered the totals. Everyone likes Square best.",,,E,Check vocabulary and reading first. Mark only this missed feature.
+s03-R2,"Tile shape and Number of tiles, by ones. Round 2, Square 6. Which shape was most common? We made a chart. Square was most common.",,,D,Check vocabulary and reading first. Mark only this missed feature.
+s03-E3,The repair crew counts requests by object to plan parts. Someone benefits. People bringing clocks may wait longer with fewer clock parts.,,,F,Check vocabulary and reading first. Mark only this missed feature.
+s03-E3,The repair crew counts requests by object to plan parts. A visitor might get a toy fixed sooner with more toy parts. Another visitor might get a toy fixed sooner too.,,,G,Check vocabulary and reading first. Mark only this missed feature.
+s03-E3,Visitors count requests by object to plan parts. A visitor might get a toy fixed sooner with more toy parts. People bringing clocks may wait longer with fewer clock parts.,,,H,Check vocabulary and reading first. Mark only this missed feature.
+s03-R1,"Label and Length (cm). J 11, K 14.",,,B,Check vocabulary and reading first. Mark only this missed feature.
+s03-R3,Fair desk staff count requests by map type to plan supplies. Someone benefits. People needing pocket maps may run out of copies because fewer are ordered.,,,F,Check vocabulary and reading first. Mark only this missed feature.
+s03-R3,Fair desk staff count requests by map type to plan supplies. A new visitor may spot directions sooner with more wall maps. Another visitor may also see a wall map sooner.,,,G,Check vocabulary and reading first. Mark only this missed feature.
+s03-R3,Visitors count requests by map type to plan supplies. A new visitor may spot directions sooner with more wall maps. People needing pocket maps may run out of copies because fewer are ordered.,,,H,Check vocabulary and reading first. Mark only this missed feature.
