@@ -27,7 +27,7 @@ Approximate dates • BCE unless marked CE
 
 Old Kingdom Egypt 2650–2130 • Mesopotamian cities 2600–1800 • Indus 3000–1300, mature 2600–1900 • Buddha in India, sixth to fourth centuries • Maurya 323–185, Ashoka 273–232 • Gupta dynasty 320–550 CE
 
-a Mature Indus towns had planned drains, standard weights, trade and undeciphered signs. Mesopotamian temples managed canals. Their texts name kings.
+a Mature Indus towns had planned drains, standard weights, trade and undeciphered signs. Mesopotamian cities had temples. Mesopotamian rulers were responsible for maintaining irrigation canals. Texts name kings.
 
 b Living Hindu traditions • centuries of Vedic roots, Vedas and Upanishads. BAPS links personal duty (dharma) with actions and consequences (karma). Views on rebirth and liberation vary. Egyptian kings owed rituals to gods.
 
