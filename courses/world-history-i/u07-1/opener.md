@@ -22,7 +22,7 @@ Use the same chart question for two decisions so the ruler's authority stays sep
 Use a board, marker, copier and adult-operated cutter. Keep daily keys and 30 Private unit 7 records separate. Send New powers and new ideas to each household. Give each writer a numbered folder, notebook, lined paper, pencil, student directions and a numbered folded exit ticket. Prepare enlarged copies as needed.
 
 - Day 94. Capital inset, Parallel timeline and Dated strips. Keep three cut sentences in a closed pocket until independent work. Save the timeline through 107, the map and cave for 107 and the cave for 96. Hold Outline West until the exit.
-- Day 95. Power and choice, also for 97 and 107. Cut and number the Frontier strip for the last four independent minutes. Hold Promotion caption for the exit.
+- Day 95. Power and choice, also for 97 and 107. Cut and number the strip. Reserve the last 4½ independent minutes for Frontier. Hold Promotion caption for the exit.
 - Day 96. Workshops and journeys, also for 107. Cut and number the Origins strip for the last three independent minutes. Hold Reception page for the exit.
 - Day 97. Policy comparison with blank chart, also for 107. Hold Observer notes for the exit. Keep every numbered response private until its return.
 

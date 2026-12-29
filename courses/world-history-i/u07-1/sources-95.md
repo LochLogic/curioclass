@@ -25,6 +25,6 @@ Ottoman history study in Belleten. Some boys taken in the Balkans rose to powerf
 
 ## Frontier
 
-The Chaldiran study describes Safavid ruler Shah Ismail’s support for Shia Islam. Safavid lands lay east of Ottoman lands. Both Muslim traditions continue today.
+East of Ottoman lands, Safavid ruler Shah Ismail promoted Shia Islam. Some Ottoman subjects followed him as a religious leader. Ottoman rulers feared losing their loyalty. Before Suleiman’s reign, Ottoman sultan Selim I defeated Ismail at Chaldiran in 1514. The rivalry continued under Suleiman. Both traditions live on. (Chaldiran study and Encyclopaedia Iranica.)
 
 Decision __________ Family consequence __________ Evidence __________
