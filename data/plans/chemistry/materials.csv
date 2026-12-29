@@ -5,7 +5,7 @@ plain table,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,folder,student,Issue folded. 
 paper counters,2,2 6 7 10 11 16,envelope,pair,Cut from the paper counters sheet on day 2. Kept for the unit.,no
 model sheets,2,2 3 4 5 6 7 8 9 10 11 12 13 14,folder,pair,Two reusable sheets and pencils per pair.,no
 sulfur record,8,8 10 13 14 15 16,folder,student,"Written cue day 10, revise day 13, seal day 14.",yes 15
-transfer packet,15,15 16,folder,student,Fresh folded check. Return both transfers with written feedback before revision.,yes 16
+transfer packet,15,15 16 17,folder,student,Fresh folded check. Return both transfers with written feedback before revision.,yes 16
 observation cards,1,1 4 5 6 8 14,folder,student,Use the dated paper copy.,no
 charge clues,2,2 3,folder,student,Use the dated paper copy.,no
 table strips,3,3,folder,student,Use the dated paper copy.,no
@@ -20,8 +20,8 @@ carbon record,11,11 12,folder,student,Keep later evidence covered until the inde
 ethene sheet,12,12 13,folder,student,Keep later evidence covered until the independent prediction. Return with the intact ticket fold.,no
 gas reports,13,13 14,folder,student,Keep later evidence covered until the independent prediction. Return with the intact ticket fold.,no
 consensus sheet,14,14 15 16,folder,student,Use the dated paper copy.,no
-report panels,15,15 16,folder,student,Keep later evidence covered until the independent prediction.,no
-response sheet,16,16,folder,student,Use the dated paper copy.,no
+report panels,15,15 16 17,folder,student,Keep later evidence covered until the independent prediction.,no
+response sheet,16,16 17,folder,student,Use the dated paper copy.,no
 row ends,3,3,folder,student,Issue only with the exit ticket.,no
 row positions,4,4,folder,student,Issue only with the exit ticket.,no
 metal sketches,5,5,folder,student,Issue only with the exit ticket.,no
@@ -29,8 +29,9 @@ layouts,9,9 10,folder,student,Issue only with the exit ticket.,no
 folded reaction record,10,10 11,folder,student,Issue only with the exit ticket.,no
 propane,12,12 13,folder,student,Issue only with the exit ticket. Return with the intact ticket fold.,no
 repair cards,16,16,folder,group,One assigned contrast per group.,no
-readiness sheet,16,16,folder,student,Reverse of assigned response branch.,no
+readiness sheet,16,16 17 18,folder,student,Reverse of assigned response branch.,no
 question sheets,1,1,question board,pair,One loose sheet per pair for the question board.,no
 board counters,1,1 2,evidence envelope,room,One large labeled set prepared on day 1 for the day 2 regrouping repair.,no
 evidence envelopes,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14,class file,room,Two. One holds the next reveal and one a duplicate panel.,no
 returned Force sheet with Metal sketches and ticket,6,6,folder,student,Return the intact day 5 packet with a private cue. No new printing.,no
+response prompt masters,16,16,class file,room,One reusable covered prompt per assigned branch without copies.,no
