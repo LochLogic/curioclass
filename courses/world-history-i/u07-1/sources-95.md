@@ -13,7 +13,7 @@ Invented notice. A ruler’s daughter claims the throne by descent. A general cl
 
 ## Suleiman, 1520 to 1566
 
-Religious communities could settle some affairs under their own rules. The scope varied over time. Ottoman tax records show a separate poll tax on non-Muslim subjects. A poll tax is charged per person. World History, chapter 4, and Ottoman taxation research.
+Religious communities could settle some affairs under their own rules. The scope varied over time. Ottoman tax records show a separate poll tax on non-Muslim subjects. A poll tax is charged on people, not land or goods. World History, chapter 4, and Ottoman taxation research.
 
 The Chaldiran study identifies the Ottoman rulers as Sunni Muslims.
 
@@ -27,4 +27,8 @@ Ottoman history study in Belleten. Some boys taken in the Balkans rose to powerf
 
 East of Ottoman lands, Safavid ruler Shah Ismail promoted Shia Islam. Some Ottoman subjects followed him as a religious leader. Ottoman rulers feared losing their loyalty. Before Suleiman’s reign, Ottoman sultan Selim I defeated Ismail at Chaldiran in 1514. The rivalry continued under Suleiman. Both traditions live on. (Chaldiran study and Encyclopaedia Iranica.)
 
-Decision __________ Family consequence __________ Evidence __________
+Decision ____________________________________________________
+
+Family consequence ____________________________________________
+
+Evidence ____________________________________________________

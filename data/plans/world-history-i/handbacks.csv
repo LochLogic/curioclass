@@ -235,10 +235,10 @@ from_day,to_day,what,where,minutes,error,note
 91,93,sC-A91,Warm-up,1,,Return the numbered questions and responses privately with one cue. No key goes home.
 92,93,sC-A92,Warm-up,1,,Return the numbered questions and responses privately with one cue. No key goes home.
 93,93,sC-X93,Exit ticket,1,,Return each slip privately in class after sorting. Follow up on counts with two supervised cases before day 94.
-94,95,s07-X94,Warm-up,5,A,"Private return. Correct the largest group first. Tie order A. Use the opener cases separately. Include each writer in every group needed. A for either ruler, order, date, action or gain. Map placement stays feedback only. Record omissions by criterion, reserving letters for actual misconceptions."
-95,96,s07-P95 s07-X95,Warm-up,5,,"Private return. Correct the largest group first. Tie order B, I, A. Use the opener cases separately. Include each writer in every group needed. B for any recruitment or service gap, I for community power or inequality, A for either affiliation or the frontier link. Record omissions by criterion, reserving letters for actual misconceptions."
-96,97,s07-P96 s07-X96,Warm-up,5,,"Private return. Correct the largest group first. Tie order C, J, S, U. Use the opener cases separately. Include each writer in every group needed. C for chronology, J for founder, identity or community evidence, S for date, royal support or cooperating makers, U for separate textile export evidence. Record omissions by criterion, reserving letters for actual misconceptions."
-97,98,s07-X97,Warm-up,5,,"Private return. Correct the largest group first. Tie order I, T. Use the opener cases separately. Include each writer in every group needed. I for a missing comparison or unsupported policy detail, T for attribution or a shared limit. Record omissions by criterion, reserving letters for actual misconceptions."
+94,95,s07-X94,Warm-up,5,A,"Private return in one minute. Four minutes repair the largest group. Everyone else with a letter corrects the slip from the posted line in the section 7.1 opener. A for either ruler, order, date, action or gain. Map placement stays feedback only. Record omissions in words."
+95,96,s07-P95 s07-X95,Warm-up,5,,"Private return in one minute. Four minutes repair the largest group. Everyone else with a letter corrects the slip from the posted line in the section 7.1 opener. Tie order B, I, A. B for any recruitment or service gap, I for community power or inequality, A for either affiliation or the frontier link. Record omissions in words."
+96,97,s07-P96 s07-X96,Warm-up,5,,"Private return in one minute. Four minutes repair the largest group. Everyone else with a letter corrects the slip from the posted line in the section 7.1 opener. Tie order C, J, S, U. C for chronology, J for founder, identity or community evidence, S for date, royal support or cooperating makers, U for separate textile export evidence. Record omissions in words."
+97,98,s07-X97,Warm-up,5,,"Private return in one minute. Four minutes repair the largest group. Everyone else with a letter corrects the slip from the posted line in the section 7.1 opener. Tie order I, T. I for a missing comparison or unsupported policy detail, T for attribution or a shared limit. Record omissions in words."
 98,99,s07-X98,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
 99,100,s07-X99,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
 100,101,s07-P100 s07-X100,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
@@ -251,33 +251,11 @@ from_day,to_day,what,where,minutes,error,note
 107,109,s07-X107 s07-P107,Groups,0,,Preplace with booklet. No feedback during day 108.
 108,109,s07-A1 s07-A2 s07-A3 s07-A4 s07-A4b s07-A5 s07-A6 s07-A7 s07-A8,Groups,5,,Return privately with the claim and ticket. Mark one priority.
 109,110,s07-X109 s07-P109 s08-R1 s08-R2 s08-R3 s08-R4,Warm-up,5,,Return all before repair. Combine map and agency. Save R3 for 113 and R4 for 117.
-94,95,s07-X94,Teach,5,,Second case for the priority letter only if more than a third of the class missed it. Include incomplete answers in group counts. Use s07-P95-A2 as applicable.
-94,95,s07-X94,Partners,5,,Small group only. Coach the priority letter on its second case instead of whole-class teaching. Include incomplete answers in group counts. Use s07-P95-A2 as applicable.
-94,95,s07-X94,After class retry A,5,A,Retry only persistent gaps after corrections. Use s07-P95-A3 for the missed criterion and log separately.
-95,96,s07-P95 s07-X95,Teach,5,,"Second case for the priority letter only if more than a third of the class missed it. Include incomplete answers in group counts. Use s07-P96-B2, s07-P96-I2, s07-P96-A2 as applicable."
-95,96,s07-P95 s07-X95,Partners,5,,"Small group only. Coach the priority letter on its second case instead of whole-class teaching. Include incomplete answers in group counts. Use s07-P96-B2, s07-P96-I2, s07-P96-A2 as applicable."
-95,96,s07-P95 s07-X95,After class 1,5,,"Take the next group in tie order, including omissions assigned at return. Correct its missing evidence using the section 7.1 opener."
-95,96,s07-P95 s07-X95,After class 1 repeat,5,,"Only above one third for that additional letter. Use its own second case. Include incomplete answers in group counts. Use s07-P96-B2, s07-P96-I2, s07-P96-A2 as applicable."
-95,96,s07-P95 s07-X95,After class 2,5,,"Take the next group in tie order, including omissions assigned at return. Correct its missing evidence using the section 7.1 opener."
-95,96,s07-P95 s07-X95,After class 2 repeat,5,,"Only above one third for that additional letter. Use its own second case. Include incomplete answers in group counts. Use s07-P96-B2, s07-P96-I2, s07-P96-A2 as applicable."
-95,96,s07-X95,After class retry B,5,B,Retry only persistent gaps after corrections. Use s07-P96-B3 for the missed criterion and log separately.
-95,96,s07-X95,After class retry I,5,I,Retry only persistent gaps after corrections. Use s07-P96-I3 for the missed criterion and log separately.
-95,96,s07-P95,After class retry A,5,A,Retry only persistent gaps after corrections. Use s07-P96-A3 for the missed criterion and log separately.
-96,97,s07-P96 s07-X96,Teach,5,,"Second case for the priority letter only if more than a third of the class missed it. Include incomplete answers in group counts. Use s07-P97-C2, s07-P97-J2, s07-P97-S2, s07-P97-U2 as applicable."
-96,97,s07-P96 s07-X96,Partners,5,,"Small group only. Coach the priority letter on its second case instead of whole-class teaching. Include incomplete answers in group counts. Use s07-P97-C2, s07-P97-J2, s07-P97-S2, s07-P97-U2 as applicable."
-96,97,s07-P96 s07-X96,After class 1,5,,"Take the next group in tie order, including omissions assigned at return. Correct its missing evidence using the section 7.1 opener."
-96,97,s07-P96 s07-X96,After class 1 repeat,5,,"Only above one third for that additional letter. Use its own second case. Include incomplete answers in group counts. Use s07-P97-C2, s07-P97-J2, s07-P97-S2, s07-P97-U2 as applicable."
-96,97,s07-P96 s07-X96,After class 2,5,,"Take the next group in tie order, including omissions assigned at return. Correct its missing evidence using the section 7.1 opener."
-96,97,s07-P96 s07-X96,After class 2 repeat,5,,"Only above one third for that additional letter. Use its own second case. Include incomplete answers in group counts. Use s07-P97-C2, s07-P97-J2, s07-P97-S2, s07-P97-U2 as applicable."
-96,97,s07-P96 s07-X96,After class 3,5,,"Take the next group in tie order, including omissions assigned at return. Correct its missing evidence using the section 7.1 opener."
-96,97,s07-P96 s07-X96,After class 3 repeat,5,,"Only above one third for that additional letter. Use its own second case. Include incomplete answers in group counts. Use s07-P97-C2, s07-P97-J2, s07-P97-S2, s07-P97-U2 as applicable."
-96,97,s07-P96,After class retry C,5,C,Retry only persistent gaps after corrections. Use s07-P97-C3 for the missed criterion and log separately.
-96,97,s07-P96,After class retry J,5,J,Retry only persistent gaps after corrections. Use s07-P97-J3 for the missed criterion and log separately.
-96,97,s07-X96,After class retry S,5,S,Retry only persistent gaps after corrections. Use s07-P97-S3 for the missed criterion and log separately.
-96,97,s07-X96,After class retry U,5,U,Retry only persistent gaps after corrections. Use s07-P97-U3 for the missed criterion and log separately.
-97,98,s07-X97,Teach,5,,"Second case for the priority letter only if more than a third of the class missed it. Include incomplete answers in group counts. Use s07-P98-I2, s07-P98-T2 as applicable."
-97,98,s07-X97,On your own,5,,"Small group only. Coach the priority letter on its second case instead of whole-class teaching. Include incomplete answers in group counts. Use s07-P98-I2, s07-P98-T2 as applicable."
-97,98,s07-X97,After class 1,5,,"Take the next group in tie order, including omissions assigned at return. Correct its missing evidence using the section 7.1 opener."
-97,98,s07-X97,After class 1 repeat,5,,"Only above one third for that additional letter. Use its own second case. Include incomplete answers in group counts. Use s07-P98-I2, s07-P98-T2 as applicable."
-97,98,s07-X97,After class retry I,5,I,Retry only persistent gaps after corrections. Use s07-P98-I3 for the missed criterion and log separately.
-97,98,s07-X97,After class retry T,5,T,Retry only persistent gaps after corrections. Use s07-P98-T3 for the missed criterion and log separately.
+94,95,s07-X94,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P95-A2. An open A joins the day 109 return."
+94,95,s07-X94,Partners,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P95-A2. An open A joins the day 109 return."
+95,96,s07-P95 s07-X95,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P96-B2, s07-P96-I2 or s07-P96-A2. An open B returns in Together on day 97, I at the day 98 return and A at the day 109 return."
+95,96,s07-P95 s07-X95,Partners,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P96-B2, s07-P96-I2 or s07-P96-A2. An open B returns in Together on day 97, I at the day 98 return and A at the day 109 return."
+96,97,s07-P96 s07-X96,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P97-C2, s07-P97-J2, s07-P97-S2 or s07-P97-U2. An open letter joins the day 109 return."
+96,97,s07-P96 s07-X96,Partners,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P97-C2, s07-P97-J2, s07-P97-S2 or s07-P97-U2. An open letter joins the day 109 return."
+97,98,s07-X97,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P98-I2 or s07-P98-T2. An open letter joins the day 109 return."
+97,98,s07-X97,On your own,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P98-I2 or s07-P98-T2. An open letter joins the day 109 return."
