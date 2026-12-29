@@ -12,14 +12,16 @@ credit: ours
 
 Positive center   [2]   [8]   [1]
 
-Mark the inward pull, repulsion, distance and shielding. ____________
+Redraw it in the box. Mark the inward pull, repulsion, distance and shielding.
+
+{tall}
 
 ## Where sheets meet
 
-Upper page ____________
+Draw the upper page and the lower page. Enlarge one region of contact.
 
-Lower page ____________
+{tall}
 
-Enlarge one region of contact. ____________
+One observation my revised drawing explains
 
-One observation my revised drawing explains ____________
+___________________________________________________________________________

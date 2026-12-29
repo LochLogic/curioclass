@@ -10,7 +10,7 @@ credit: ours
 
 Name __________
 
-Use the alignment and layers (invented for practice), the developmental series, the fish outlines and the cross. If using substitute records, identify them as invented for practice.
+Use the alignment, the layers and the Amber and Blue series (all invented for practice), the fish outlines and the cross.
 
 Explain shared ancestry and population change with a written account, labeled branching figure and numerical comparison. Use both molecular records, joints, development, fossils and fish research. Mark which records are invented. Connect resource limits to possible reproductive differences. Give your evidence account in one minute, including your answer to this question. Propose a comparison testing a lake pressure, explaining why mapping an armor-associated region alone cannot settle the question.
 

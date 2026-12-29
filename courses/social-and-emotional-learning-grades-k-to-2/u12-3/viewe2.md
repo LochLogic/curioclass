@@ -1,0 +1,13 @@
+---
+piece: blank
+course: social-and-emotional-learning-grades-k-to-2
+unit: 12.3
+version: draft 1, not ready, not yet taught
+credit: ours
+teacher_note: Keep closed until called. Read aloud. Paz misses the basket on different days. A friend shows an underhand toss. Paz tries again. How could the tries and tip help Paz?
+---
+# View E2
+
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 66" width="200" height="132" style="width:100%;height:auto"><g stroke="#193951" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="98" height="64" rx="2"/><circle cx="20" cy="18" r="10" fill="#fbd395"/><path d="M7 55V40Q20 20 33 40V55ZM16 17h1m6 0h1M17 22q3 3 6 0"/><path d="M30 36Q39 51 56 32M70 28H94L90 56H74Z"/><rect x="57" y="49" width="8" height="8" rx="2"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 66" width="200" height="132" style="width:100%;height:auto"><g stroke="#193951" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="98" height="64" rx="2"/><circle cx="20" cy="18" r="10" fill="#fbd395"/><path d="M7 55V40Q20 20 33 40V55ZM16 17h1m6 0h1M17 22q3 3 6 0"/><path d="M30 36Q39 51 56 32M70 28H94L90 56H74Z"/><rect x="48" y="52" width="8" height="8" rx="2"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 66" width="200" height="132" style="width:100%;height:auto"><g stroke="#193951" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="98" height="64" rx="2"/><circle cx="20" cy="18" r="10" fill="#fbd395"/><path d="M7 55V40Q20 20 33 40V55ZM16 17h1m6 0h1M17 22q3 3 6 0"/><path d="M29 37Q42 64 69 21L59 24M69 21V32"/><rect x="72" y="8" width="9" height="9" rx="2"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 66" width="200" height="132" style="width:100%;height:auto"><g stroke="#193951" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="98" height="64" rx="2"/><circle cx="20" cy="18" r="10" fill="#fbd395"/><path d="M7 55V40Q20 20 33 40V55ZM16 17h1m6 0h1M17 22q3 3 6 0"/><path d="M30 36Q39 51 56 32M70 28H94L90 56H74Z"/><rect x="61" y="19" width="8" height="8" rx="2"/></g></svg></div>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 76" width="360" height="152" style="width:100%;height:auto"><g stroke="#193951" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="1" y="1" width="178" height="74" rx="2"/></g></svg>

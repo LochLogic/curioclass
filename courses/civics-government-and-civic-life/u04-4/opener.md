@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 4.4 • How much power does a vote give citizens?
 
-Do elections give citizens real power? File annotated readings after the opening repair. Return day 61 slips sealed on day 62. Reopen during day 63 contrasts only. Keep two double-sided masters and spares. Use the teacher key privately. Read directions within each timed task. Reserve two 94-minute blocks before return. Allow a supervised 45-minute makeup or the unused portion before sharing feedback.
+Do elections give citizens real power? File annotated readings after the opening repair. Return day 61 slips sealed on day 62. Reopen during day 63 contrasts only. Keep two double-sided masters and spares. Use the teacher key privately. Read directions within each timed task. Reserve two 94-minute blocks before return. Allow a supervised 45-minute makeup or the unused portion before sharing feedback. If someone still owes the assessment on day 63, use another supervised room during that lesson.
 
 Say which records are invented for practice. Ask only about documents. Keep views, money, eligibility, voting and family experience private. Allow a written exchange or a pass. Offer large print, neutral reading or a scribe. Read difficult words aloud. Clear examples before independent checks.
 
