@@ -11,7 +11,7 @@ credit: Curio Class with sources identified in the course source list
 
 Name _____________________ • Write longer answers in your notebook.
 
-**Location guide • degree grid, north up.** Use approximate regions, never exact ports. Each column spans 30 degrees. Each equatorial bar spans one column. Compare distances only there.
+**Location guide • degree grid, north up.** Each column spans 30 degrees. Compare distances only at the equator.
 
 Latitude | 0 to 30°E | 30 to 60°E | 60 to 90°E | 90 to 120°E
 ---|---|---|---|---
@@ -27,7 +27,7 @@ Equator | ├────┤ | ├────┤ | ├────┤ | ├─�
 
 **Picquigny, France, 1918 • Australian War Memorial.** A photograph shows Chinese workers loading trunks onto a truck. Retreating German troops had felled trees across the road to slow the Allied advance.
 
-**Decisions • Office of the Historian, Holocaust Encyclopedia and US Army.** Germany proposed an alliance with Mexico in the Zimmermann Telegram. Submarines threatened shipping. The United States entered in April 1917. American troops and equipment reached Europe. In May 1918 American soldiers attacked at Cantigny in France. Russia’s imperial government fell in 1917. Russia made a separate peace in March 1918.
+**Decisions • Office of the Historian, Holocaust Encyclopedia, National Archives and US Army.** Germany’s Zimmermann Telegram proposed a Mexican alliance. Submarines threatened shipping. After US entry in April 1917, too few volunteered. Congress authorized compulsory service by draft in May. US troops and equipment reached Europe. Americans attacked Cantigny, France, in May 1918. Russia’s monarchy fell in 1917. Russia made peace separately in March 1918.
 
 Lane | 1917 | 1918
 ---|---|---

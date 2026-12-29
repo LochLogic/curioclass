@@ -7,6 +7,8 @@ credit: Curio Class with sources identified in the course source list
 ---
 # Cover and exposure
 
+<style>body.student {font-size:12pt;line-height:1.15} body.student p {margin:.25em 0}</style>
+
 Name _____________________ • Write longer answers in your notebook.
 
 [[s04-P45w]]
