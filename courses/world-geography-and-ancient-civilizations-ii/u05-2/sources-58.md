@@ -44,6 +44,10 @@ Use the Sabi and King Seong notes in Decisions at sea with your revised day 54 m
 
 Challenge the claim that geography dictated the court’s choice. Give a reason, alternative and limit.
 
-{work}
+{tall}
 
-Test the third proposal using the same criterion. ______
+Test the third proposal using the same criterion.
+
+Benefit ____________________________________________________________
+
+Limit ______________________________________________________________

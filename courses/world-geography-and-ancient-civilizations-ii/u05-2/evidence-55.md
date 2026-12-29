@@ -8,7 +8,7 @@ teacher_note: Reverse of the numbered half slip. Print the item prompts once on 
 ---
 # Beginnings
 
-BCE • earlier at left
+BCE
 
 ```
 2600                       1600
