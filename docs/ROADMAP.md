@@ -20,7 +20,7 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
 
 - **Planning is written and read from the top down** in every active subject: progressions, frames, scopes and unit
   plans. World languages stay shelved.
-- **Lessons: 6,058 of 20,119 written (30 percent),** 39 courses in full, among them every core course from kindergarten
+- **Lessons: 6,060 of 20,119 written (30 percent),** 40 courses in full, among them every core course from kindergarten
   to grade 5. Another 19 are part written.
 - **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The Codex
   push that began 2026-12-25 runs daily through 2026-12-31. Claude's final reads are the limit on speed.
@@ -71,7 +71,7 @@ align up (AGENTS.md).
 | Math | Days K to 5; part of grades 6 and 7 | Grade 6 units 6 to 8, which open grades 7 and 8 and algebra I |
 | Core electives | Unit plans | Sections, after the core courses they build on |
 | Arts and Music | Frames, scopes and unit plans | Visual arts K to 2 days, then the rest with Gemini |
-| CS, health, PE, library, SEL, ELD, career | Days: CS K to 3, library K to 4, PE K to 2, career 6 to 8; nearly done: health K to 2, career 9 to 12; part: SEL and ELD K to 2, CS 4, library 5 | Finish the part-written courses, then the next grade band |
+| CS, health, PE, library, SEL, ELD, career | Days: CS K to 3, library K to 4, PE K to 2, career 6 to 12; nearly done: health K to 2; part: SEL and ELD K to 2, CS 4, library 5 | Finish the part-written courses, then the next grade band |
 
 ## The layers
 
