@@ -17,7 +17,11 @@ Michelangelo carved David from marble. He also painted the Sistine Chapel ceilin
 
 In France around 1404 to 1405, Christine de Pizan wrote The Book of the City of Ladies. Among the residents of her imagined city are women who ruled kingdoms. King’s College history.
 
-In Erasmus’s Praise of Folly, Folly jokes that escaping a maze would be easier than following some scholars’ arguments. Erasmus also compared religious texts in Greek. Stanford philosophy history.
+In Erasmus’s Praise of Folly, Folly jokes that escaping a maze would be easier than following some scholars’ arguments. Erasmus compared Greek texts to prepare a Christian edition of the New Testament. Stanford philosophy history.
+
+## Work alone
+
+Leonardo’s tubes had leather joints between reeds and steel springs inside the reeds. Museo Leonardiano di Vinci.
 
 Dürer engraved Melencolia I in 1514. A plate could produce many impressions. He traveled to Italy and studied human proportions, the sizes of body parts in relation to one another. Metropolitan Museum of Art.
 
@@ -27,4 +31,6 @@ Italian work includes Leonardo’s designs and Michelangelo’s David in Florenc
 
 In 1550 Vasari used rinascita, or rebirth, for artistic renewal. In 1855 Michelet used Renaissance for a historical period. Getty art history essay and A Short History of the Italian Renaissance.
 
-Invented example. Who cares that a second edition exists? A scholar can compare readings. A historian of printing might study demand. Neither knows the number of readers from one copy.
+Invented example. Who cares about a second edition? A scholar can compare readings. A later historian might study demand.
+
+Its significance changed because ___; this source cannot establish ___.

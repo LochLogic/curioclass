@@ -711,7 +711,7 @@ s07-P99-2,Both groups only stored books.,,,M,Revisit a scholarly action on each 
 s07-P99-3,Nobody in Florence could study before bankers paid for libraries.,,,M,"Revisit a named resource, dated comparison and supported continuity."
 s07-P100-1,The lettering travels without a carrier.,,,x,Revisit the teacher as carrier.
 s07-P100-2,Both authors merely list titles.,,,x,Revisit a distinct purpose for each author.
-s07-P100-3,All five makers used a single carved statue to reach their readers.,,,x,Match each maker’s medium to what that particular audience could do. Trace one link across regions.
+s07-P100-3,All five makers used a single carved statue to reach their readers.,,,x,Match each maker’s medium to a specific audience effect. For Leonardo explain how a joint or spring helps the maker solve the tube problem. Trace one link across regions.
 s07-P101-1,Lise invented the entire technique and printed every view.,,,M,Revisit the adaptation and a limit on completion.
 s07-P101-2,A visitor’s memory is the written record.,,,x,Revisit the first review or its catalog.
 s07-P101-3,Two headings always mean two independent witnesses.,,,x,Revisit shared origin and its consequence for confirmation.
@@ -740,3 +740,11 @@ s07-P99-D3,Silk trade ended with the conquest.,,,D,Place both dates relative to 
 s07-P99-K3,The advance is a guaranteed gain.,,,K,Trace the debt and what might remain after costs.
 s07-P99-4,Both verbs mean the same thing.,,,x,Test whether someone could stay silent under each wording.
 s07-P100-4,Drawing the device proves it was built.,,,x,Separate the proposed parts from evidence that someone built them.
+s07-P100-5,Both objects were finished because both appear in records.,,,x,Distinguish a proposed design from a record of installation.
+s07-P100-6,Greek study requires the editor to abandon Christianity.,,,E,Explain how language study could help someone prepare a Gospel text.
+s07-P100-6,The editor can recover the missing line without any earlier work.,,,M,Connect the requested manuscript to the missing line.
+s07-P99-5,A profit proves the artist got paid.,,,x,Distinguish available funds from an actual payment.
+s07-P100-7,Everyone who could borrow a book read it.,,,x,Look for evidence of what the reader did with the text.
+s07-P101-5,Mira invented the border from scratch.,,,M,Trace the older pattern into the plan. For circulation follow a copy to the learner.
+s07-P101-5,The frame receipt proves the mural was finished.,,,x,Check what the receipt actually names.
+s07-P101-6,Lise invented the pattern and the school had to visit her.,,,M,Trace the pattern to the plate and follow one possible impression to the school.
