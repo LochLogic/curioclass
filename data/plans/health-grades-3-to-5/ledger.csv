@@ -595,3 +595,134 @@ health-grades-3-to-5,u08-1,,case,Pat and the heavy jug,35 retry only. Work aroun
 health-grades-3-to-5,u08-1,,case,Pat at shadow dance,35 retry only. Match one safety moment or change the space.,planned,
 health-grades-3-to-5,u08-1,,case,Pat's short walks,35 retry only. Build an hour in parts.,planned,
 health-grades-3-to-5,u08-1,,case,water stop for dancers,35 retry only. Give a reason grounded in the dancers' need.,planned,
+health-grades-3-to-5,u09-1,,term,germs,review of health-grades-k-to-2 u12-1. 35. Some germs are tiny things that can make us sick. Use germ for one.,planned,yes
+health-grades-3-to-5,u09-1,,term,vaccine,review of health-grades-k-to-2 u12-1. 35. Helps the body learn to fight a particular germ.,planned,yes
+health-grades-3-to-5,u09-1,,term,safe drinking water,review of health-grades-k-to-2 u08-1. 35. Water checked for drinking in the story.,planned,no
+health-grades-3-to-5,u09-1,,term,helmet,review of health-grades-k-to-2 u13-1. 35. A covering that helps protect a rider's head in a fall. Check fit and fastening.,planned,no
+health-grades-3-to-5,u09-1,,term,option,review of health-grades-k-to-2 u08-1. 38. One thing you could pick.,planned,yes
+health-grades-3-to-5,u09-1,,term,result,review of health-grades-k-to-2 u08-1. 38. What might happen after a choice.,planned,yes
+health-grades-3-to-5,u09-1,,term,habit,review of health-grades-3-to-5 u01-1 (planned only). 35. Link a repeated precaution to the person it helps.,planned,no
+health-grades-3-to-5,u09-1,,term,spread,"review of health-grades-3-to-5 u01-1 (planned only). 35. Compare routes through touch, air, food and water.",planned,no
+health-grades-3-to-5,u09-1,,term,sleep,review of health-grades-3-to-5 u01-1 (planned only). 35. Link enough sleep to following a task.,planned,no
+health-grades-3-to-5,u09-1,,term,attention,review of health-grades-3-to-5 u01-1 (planned only). 35. Stay with what someone is saying or doing.,planned,no
+health-grades-3-to-5,u09-1,,term,wash,review of health-grades-3-to-5 u01-1 (planned only). 35 and 36. Remove germs picked up from shared things.,planned,no
+health-grades-3-to-5,u09-1,,term,soap,review of health-grades-3-to-5 u01-1 (planned only). 35 and 36. Use with clean running water.,planned,no
+health-grades-3-to-5,u09-1,,term,shared,review of health-grades-3-to-5 u01-1 (planned only). 35. Many people handle the same supplies.,planned,no
+health-grades-3-to-5,u09-1,,term,strap,review of health-grades-3-to-5 u03-1 (planned only). 35. Fit and fasten the helmet so it stays on.,planned,no
+health-grades-3-to-5,u09-1,,term,clean air,review of health-grades-3-to-5 u02-1 (planned only). 35. Connect outdoor air to less buildup of airborne germs.,planned,no
+health-grades-3-to-5,u09-1,,term,prevent,35. Help keep something from happening.,planned,yes
+health-grades-3-to-5,u09-1,,term,perishable,35. Food that needs cold storage here.,planned,yes
+health-grades-3-to-5,u09-1,,term,screening,35. A check that can flag a possible difficulty.,planned,yes
+health-grades-3-to-5,u09-1,,term,resource,review of health-grades-3-to-5 u03-1 (planned only). 36. Choose a person or service for a hearing question.,planned,no
+health-grades-3-to-5,u09-1,,term,nurse,review of health-grades-3-to-5 u03-1 (planned only). 36 and 37. A school contact for a health question.,planned,no
+health-grades-3-to-5,u09-1,,term,clinic,review of health-grades-3-to-5 u03-1 (planned only). 36. A place where an adult can ask about arranging a check.,planned,no
+health-grades-3-to-5,u09-1,,term,support,review of health-grades-3-to-5 u08-1 (planned only). 36. Help that lets someone take part.,planned,yes
+health-grades-3-to-5,u09-1,,term,routine,36. A set of steps we repeat.,planned,yes
+health-grades-3-to-5,u09-1,,term,condition,36. A health issue that can last over time.,planned,yes
+health-grades-3-to-5,u09-1,,term,asthma,36. Sana has a trained adult available at play.,planned,no
+health-grades-3-to-5,u09-1,,term,food allergy,36. A designated adult checks ingredients in this case.,planned,no
+health-grades-3-to-5,u09-1,,term,diabetes,36. A trained adult helps with the planned blood sugar check.,planned,no
+health-grades-3-to-5,u09-1,,term,blood sugar,36. Name what the agreed check is for. Leave care to the team.,planned,no
+health-grades-3-to-5,u09-1,,term,careful choice,review of health-grades-3-to-5 u03-1 (planned only). 37. Pause before acting when a decision could matter for safety.,planned,no
+health-grades-3-to-5,u09-1,,term,risk,review of health-grades-3-to-5 u03-1 (planned only). 37. Notice a possible danger before choosing.,planned,no
+health-grades-3-to-5,u09-1,,term,medicine,review of health-grades-3-to-5 u03-1 (planned only). 37. Seek adult guidance before acting.,planned,no
+health-grades-3-to-5,u09-1,,term,trusted adult,review of health-grades-3-to-5 u03-1 (planned only). 37. Someone a child can turn to for help.,planned,no
+health-grades-3-to-5,u09-1,,term,helper,review of health-grades-3-to-5 u03-1 (planned only). 37. Identify someone able to act on the need.,planned,no
+health-grades-3-to-5,u09-1,,term,pressure,review of health-grades-3-to-5 u03-1 (planned only). 37. Notice a friend's push to hurry.,planned,no
+health-grades-3-to-5,u09-1,,term,water break,review of health-grades-3-to-5 u01-1 (planned only). 37. An ordinary permitted choice in this case.,planned,no
+health-grades-3-to-5,u09-1,,term,choice,review of health-grades-3-to-5 u03-1 (planned only). 37. Check who can decide.,planned,no
+health-grades-3-to-5,u09-1,,term,alone,review of health-grades-3-to-5 u08-1 (planned only). 37. Decide without additional help when permission is clear.,planned,no
+health-grades-3-to-5,u09-1,,term,team,review of health-grades-3-to-5 u08-1 (planned only). 37. People can work together to get help.,planned,no
+health-grades-3-to-5,u09-1,,term,added sugars,review of health-grades-3-to-5 u02-1 (planned only). 38. Compare sugars put in during preparation.,planned,yes
+health-grades-3-to-5,u09-1,,term,snack,review of health-grades-3-to-5 u02-1 (planned only). 38. Compare recipes that fit the club budget.,planned,no
+health-grades-3-to-5,u09-1,,term,fruit,review of health-grades-3-to-5 u02-1 (planned only). 38. Both options include mango.,planned,no
+health-grades-3-to-5,u09-1,,term,action,review of health-grades-3-to-5 u08-1 (planned only). 38. The first column says what someone could do.,planned,no
+health-grades-3-to-5,u09-1,,term,likely,38. Expected but uncertain.,planned,yes
+health-grades-3-to-5,u09-1,,model,habit step card,"review of health-grades-3-to-5 u01-1 (planned only). 35. Recall the action, timing and people it helps.",planned,
+health-grades-3-to-5,u09-1,,model,goal steps card,review of health-grades-3-to-5 u08-1 (planned only). 35. Revisit when to act.,planned,
+health-grades-3-to-5,u09-1,,model,help steps,"review of health-grades-3-to-5 u03-1 (planned only). 36 and 37. Pick an adult, explain the need and persist. Cover for exits.",planned,
+health-grades-3-to-5,u09-1,,model,decision-steps card,"review of health-grades-3-to-5 u03-1 (planned only). 37 and 38. Teacher models, then pairs compare. Withdraw before the last comparison.",planned,
+health-grades-3-to-5,u09-1,,model,decision step 1,review of health-grades-3-to-5 u03-1 (planned only). 37. Notice a choice that needs thought.,planned,
+health-grades-3-to-5,u09-1,,model,decision step 2,review of health-grades-3-to-5 u03-1 (planned only). 37. Check whether to bring in an adult.,planned,
+health-grades-3-to-5,u09-1,,model,decision step 3,review of health-grades-3-to-5 u03-1 (planned only). 38. Link each possibility to what may follow.,planned,
+health-grades-3-to-5,u09-1,,model,decision step 4,review of health-grades-3-to-5 u03-1 (planned only). 37. Model waiting for adult guidance.,planned,
+health-grades-3-to-5,u09-1,,model,decision step 5,review of health-grades-3-to-5 u03-1 (planned only). 37. Check that help arrived.,planned,
+health-grades-3-to-5,u09-1,,model,contact path,35 and 36. Trace transfer through an object and where washing interrupts it.,planned,
+health-grades-3-to-5,u09-1,,model,Sana and friends,36. Three intact care arrangements support participation.,planned,
+health-grades-3-to-5,u09-1,,model,if-then chart,38. Actions are supplied. Place a possible effect beside each.,planned,
+health-grades-3-to-5,u09-1,,routine,look closely at a habit,review of health-grades-3-to-5 u01-1 (planned only). 35. Match the action to a time and a beneficiary.,planned,
+health-grades-3-to-5,u09-1,,routine,habit match,review of health-grades-3-to-5 u01-1 (planned only). 35. Connect precautions to their purposes.,planned,
+health-grades-3-to-5,u09-1,,routine,workshop sort,35. Group eight pictures by purpose and justify overlaps.,planned,
+health-grades-3-to-5,u09-1,,routine,five-step handwashing,review of health-grades-k-to-2 u12-1. 36. Rebuild and mime the full sequence. Indicate scrub time in the independent drawing.,planned,
+health-grades-3-to-5,u09-1,,routine,keep telling,review of health-grades-3-to-5 u03-1 (planned only). 37. Seek another trusted adult when help has not arrived.,planned,
+health-grades-3-to-5,u09-1,,routine,choice sort,review of health-grades-3-to-5 u03-1 (planned only). 37. Sort requests by the person who can act.,planned,
+health-grades-3-to-5,u09-1,,routine,private face check,review of health-grades-3-to-5 u03-1 (planned only). 37 and 38. Rate a decision step and name a next try.,planned,
+health-grades-3-to-5,u09-1,,routine,sugar comparison,review of health-grades-3-to-5 u02-1 (planned only). 38. Compare equal servings of two recipes.,planned,
+health-grades-3-to-5,u09-1,,routine,compare likely results,38. Require a second prediction before feedback.,planned,
+health-grades-3-to-5,u09-1,,material,where to go sheet,review of health-grades-3-to-5 u03-1 (planned only). 36. Trace a fictional route to an adult or service.,planned,
+health-grades-3-to-5,u09-1,,material,workshop picture cards,35. Eight protections and purposes per pair.,planned,
+health-grades-3-to-5,u09-1,,material,drawn sink,36. A blank drawing for a dry rehearsal and separate independent record.,planned,
+health-grades-3-to-5,u09-1,,material,school day panels,36. Show three adults supporting different children.,planned,
+health-grades-3-to-5,u09-1,,material,decide-with-help cards,37. Place requests by role.,planned,
+health-grades-3-to-5,u09-1,,material,paired comparison charts,38. Record both links in each of two charts.,planned,
+health-grades-3-to-5,u09-1,,text,hurry card,37. The teacher alone reads the friend's push.,planned,
+health-grades-3-to-5,u09-1,,text,stencil club recipes,38. Both have mango. One contains added sugar.,planned,
+health-grades-3-to-5,u09-1,,text,safety talk,39. Bilingual invitation to discuss an invented choice with a trusted adult.,planned,
+health-grades-3-to-5,u09-1,,case,hand to marker,review of health-grades-3-to-5 u01-1 (planned only). 35. Trace a shared object in the model only.,planned,
+health-grades-3-to-5,u09-1,,case,wall dare,review of health-grades-3-to-5 u03-1 (planned only). 37. Review the reason for a pause before the shelf retry.,planned,
+health-grades-3-to-5,u09-1,,case,Jo at the quilt display,35. Retrieve who benefits from a clear aisle.,planned,
+health-grades-3-to-5,u09-1,,case,bags at the doorway,35. Retry the link to someone passing through.,planned,
+health-grades-3-to-5,u09-1,,case,Noor's kite workshop,35. Shared glue bottles and snacks needing cold storage.,planned,
+health-grades-3-to-5,u09-1,,case,cut melon at home,35. Match chilling to slowing growth.,planned,
+health-grades-3-to-5,u09-1,,case,bike trip with milk,35. Link helmet fit and cold storage to different moments.,planned,
+health-grades-3-to-5,u09-1,,case,map club handles,E35 only. Stamps are put away. Compare three hand habits and explain transfer through shared handles.,planned,
+health-grades-3-to-5,u09-1,,case,hearing check request,36. Find a starting service with an adult.,planned,
+health-grades-3-to-5,u09-1,,case,vision question,36. Retry using a second service request.,planned,
+health-grades-3-to-5,u09-1,,case,paint jar before lunch,36. Model handwashing and correct the contact path.,planned,
+health-grades-3-to-5,u09-1,,case,Sana at play,36. An adult is available under the asthma plan.,planned,
+health-grades-3-to-5,u09-1,,case,ingredient check at snack,36. A designated adult checks for a child with a food allergy.,planned,
+health-grades-3-to-5,u09-1,,case,scheduled blood sugar check,36. A trained adult and child meet as planned.,planned,
+health-grades-3-to-5,u09-1,,case,shared glue cap,36. Trace removal before closing the reminders.,planned,
+health-grades-3-to-5,u09-1,,case,Eli in the broadcast studio,E36 and item 5. Keep the planned check during a longer show. Revise on 37.,planned,
+health-grades-3-to-5,u09-1,,case,Niko at ceramics,E36 alternate. Move support with the club.,planned,
+health-grades-3-to-5,u09-1,,case,Lian at choir,E36 alternate. Keep the ingredient check at a different table.,planned,
+health-grades-3-to-5,u09-1,,case,Remy at robot club,37. Compare a sticker choice with a reach behind a heavy cabinet.,planned,
+health-grades-3-to-5,u09-1,,case,piece above a high shelf,37. Retry noticing a risk.,planned,
+health-grades-3-to-5,u09-1,,case,medicine question at school,37. Model asking the nurse through a teacher.,planned,
+health-grades-3-to-5,u09-1,,case,drink claim on a printed screen,37. Seek adult help to check the claim.,planned,
+health-grades-3-to-5,u09-1,,case,friend behind a stuck gate,37. Get supervising staff.,planned,
+health-grades-3-to-5,u09-1,,case,usual water break,37. Permission is in place.,planned,
+health-grades-3-to-5,u09-1,,case,Val at the planetarium,E37 only. Open seats and a damaged cord require separate judgments.,planned,
+health-grades-3-to-5,u09-1,,case,mango at stencil club,38. Compare two affordable recipes and their added sugars.,planned,
+health-grades-3-to-5,u09-1,,case,assembly entrance,38. Compare waiting and following a friend through a staff-only door.,planned,
+health-grades-3-to-5,u09-1,,case,art cart permission,38. Contrast taking paper with asking again.,planned,
+health-grades-3-to-5,u09-1,,case,jammed paint drawer,38. Compare forcing the drawer and leaving it for staff.,planned,
+health-grades-3-to-5,u09-1,,case,Dani and the drums,E38 only. Predict sound at two seats and recommend for comfort.,planned,
+health-grades-3-to-5,u09-1,,case,nature center binoculars,39 item 1A. Supply a change before eating and a reason.,planned,
+health-grades-3-to-5,u09-1,,case,still air at the exhibit,39 item 1B. Consider an outdoor alternative.,planned,
+health-grades-3-to-5,u09-1,,case,Kai packs yogurt,39 item 1C. Protect food overnight.,planned,
+health-grades-3-to-5,u09-1,,case,clear creek by a fountain,39 item 1D. Explain the source choice.,planned,
+health-grades-3-to-5,u09-1,,case,roller rink protection,"39 item 2. Supply gear, fit and purpose.",planned,
+health-grades-3-to-5,u09-1,,case,Kai reads a vaccine notice,39 item 3. Explain preparation for a later encounter.,planned,
+health-grades-3-to-5,u09-1,,case,Tavi at rehearsal,39 item 4. Connect hearing and vision clues to follow-up.,planned,
+health-grades-3-to-5,u09-1,,case,Jun at the model boat display,39 item 6A. Decide whether adult help is needed at the sink.,planned,
+health-grades-3-to-5,u09-1,,case,Mika's check-in,39 item 6B. Coordinate when the group moves.,planned,
+health-grades-3-to-5,u09-1,,case,Leena at the chalk show,39 item 7. Generate two actions and results around a rolled mat.,planned,
+health-grades-3-to-5,u09-1,,case,Mara explains displays,39 item 8. Connect sleep to attention.,planned,
+health-grades-3-to-5,u09-1,,case,Ben at a comics fair,39 item 9. Justify a choice with a fact that fits Ben.,planned,
+health-grades-3-to-5,u09-1,,case,costume clips,40 retry A. Explain germ removal.,planned,
+health-grades-3-to-5,u09-1,,case,crowded word game,40 retry B. Explain cleaner air.,planned,
+health-grades-3-to-5,u09-1,,case,melon before a board game,40 retry C. Explain cold storage.,planned,
+health-grades-3-to-5,u09-1,,case,picnic water supply,40 retry D. Use a known drinking source.,planned,
+health-grades-3-to-5,u09-1,,case,skateboard helmet,"40 retry E. Check kind, fit and fastening.",planned,
+health-grades-3-to-5,u09-1,,case,puppet vaccine question,40 retry F. Explain what the body learns.,planned,
+health-grades-3-to-5,u09-1,,case,school hearing checks,40 retry G. Explain possible difficulty and follow-up.,planned,
+health-grades-3-to-5,u09-1,,case,shared clay tray,40 retry H. Show the complete wash.,planned,
+health-grades-3-to-5,u09-1,,case,outdoor check-in,40 retry I. Keep planned support.,planned,
+health-grades-3-to-5,u09-1,,case,tilting closet shelf,40 retry J. Involve staff.,planned,
+health-grades-3-to-5,u09-1,,case,flooded sidewalk,40 retry K. Compare two likely results.,planned,
+health-grades-3-to-5,u09-1,,case,early museum trip,40 retry L. Connect rest to attention.,planned,
+health-grades-3-to-5,u09-1,,case,Lou wants fruit,40 retry M. Use a food fact.,planned,
+health-grades-3-to-5,u09-1,,case,Mai at the pencil cup,40 retry N. Recognize permission.,planned,
+health-grades-3-to-5,u09-1,,case,Jo and the lawn mower,40 retry O. Predict the effect of distance.,planned,
+health-grades-3-to-5,u09-1,,case,late game break,40 secure transfer. Keep the planned rest break.,planned,
