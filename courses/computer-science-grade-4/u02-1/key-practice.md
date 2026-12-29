@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 2.1
-version: draft 3, not yet taught
+version: draft 4, not yet taught
 credit: ours
 ---
 # Teacher only. Check after each try
@@ -19,7 +19,7 @@ For “parcel” show just this sketch, or draw the taped box on the board.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="120" height="100" viewBox="0 0 120 100" role="img" aria-label="A closed package"><g stroke="#163448" stroke-width="2.5" stroke-linejoin="round" fill="#fff"><path d="M9 24L53 7L111 24V73L67 93L9 74Z"/><path d="M9 24L67 42L111 24M67 42V93" fill="none"/><path d="M27 17L86 34V51L95 47V30L36 14Z" fill="#d9e5ea"/></g></svg>
 
-Day 8. Left to right, enter 4, 5, 2, 1, 3. Wired wins at the sign, 18 seconds against 27. At the stand wireless wins, 15 seconds against 26 for cable. From 1 add three seven times. Reach 4, 7, 10, 13, 16, 19, 22. Clap at 4, 10, 16 and 22. From 2 add three six times. Reach 5, 8, 11, 14, 17, 20. Mark 5, 11 and 17. One fewer addition gives 19 or 17.
+Day 8. Left to right, enter 4, 5, 2, 1, 3. Wired wins at the sign, 18 seconds against 27. At the stand wireless wins, 15 seconds against 26 for cable. From 1 add three seven times. Reach 4, 7, 10, 13, 16, 19, 22. Clap at 4, 10, 16 and 22. From 2 add three six times. Reach 5, 8, 11, 14, 17, 20. Mark 5, 11 and 17. One fewer addition gives 19 or 17. For Partners, four additions from 1 reach 13 with no clap. Seven from 2 reach 23 with a mark.
 
 Day 9. Login then permission. Match each reader’s path to the intended destination after revision.
 

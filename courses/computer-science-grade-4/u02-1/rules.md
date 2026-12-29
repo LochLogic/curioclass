@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 2.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Who gets a turn?
@@ -13,7 +13,7 @@ Name ____________________     Invented for practice.
 
 Ren arrives at opening. Kit can only come at noon. The loan lasts all day.
 
-First arrival or a noon hold for Kit? Mark the rule that helps Kit.
+First arrival or a noon hold? Mark the rule that helps Kit.
 
 ## Team cards
 
@@ -39,5 +39,3 @@ Reset before each rule.
 |---|---|---|---|---|
 | Together | Fern | Moss, booked | Pine | Pine |
 | Alone | Moss | Pine, booked | Fern | Moss |
-
-Only the marked car has a booking.

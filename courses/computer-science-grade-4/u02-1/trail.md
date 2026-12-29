@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 2.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # Pond or Lookout?
@@ -28,6 +28,8 @@ Name ____________________     Invented for practice.
 | Start on the signal. | Tail? Go to 4. Otherwise go to 3. | Add a tail and stop. | Say “ready” and stop. |
 
 End card ____
+
+<div style="break-before:page"></div>
 
 ## Rearranged trail
 
