@@ -1,0 +1,44 @@
+STATUS: FAIL
+Line: section civics-government-and-civic-life 4.4
+
+I read the section plan, all eight non-day pieces, the unit plan, the relevant course rules and data, and the teaching and hand-off lines on either side. The assessment preserves all five unit items and their component structure. One repair needs correction before the final read. The written route for error G cannot support the independent correction the plan promises.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `repair.md:28,57`, `key.md:74,94` | FIRM | handoff | `s04.md:84,108` requires repair of the distinction between counting and contingent selection. `u04-4.md:86,159` requires rebuilding the route and checking the deciding actor. A student who reversed the two fallback chambers and whose group works away from the teacher gets only “Congress counts separate electoral votes” and “Mark majority or fallback.” The revision case gives both winners majorities. Neither supplies the missing fallback distinction before transfer 9 requires both. | Expand row G to identify the majority of appointed electors, the House choosing President by state from up to three leaders and the Senate choosing Vice President from the top two. Have the writer trace the missed branch on the returned guide before turning the repair sheet over. Keep transfer 9 unseen. |
+| `u04-4.md:9` | SOFT | content | “Tell apart” is the local paraphrase in `data/standards/c3-indicators.txt:33`. `UNIT-PLAN.md:137` asks for the actual verb. The [C3 Framework, printed page 31](https://www.socialstudies.org/sites/default/files/c3/c3-framework-for-social-studies-rev0617.pdf) uses “Distinguish,” as does unit field 2. The intended skill is intact. | Replace the quoted “Tell apart” with “Distinguish.” |
+| `key.md:40` | SOFT | key | The private guide gives only 35.7 percentage points. Unit field 5, `u04-4.md:55` and `items.csv:508` also accept an explained subtraction before rounding. The record's generated look-fors preserve the allowance, but the home marker is directed to this guide. | Add “Accept 35.8 percentage points when the writer explains subtracting before rounding. Follow the writer’s rates for the subtraction.” |
+| `transfer.md:58`, `key.md:150` | SOFT | content | Record 23 says to check the claim. The writer has the reporter's sentence but neither speech. The key asks for a proposed check. | Change the last sentence to “Judge the source. How would you check the claim?” Carry the wording into the matching item and ledger row. |
+| `transfer.md:62`, `key.md:158` | SOFT | content | Record 25 does not identify who controls the land. The key assumes officials decide planting. A private owner could reasonably decide under the printed facts. | Begin “An adult wants trees in a town park managed by the council.” Accept the council or its authorized officials as the decision makers. Carry the context into the matching item and ledger row. |
+| `transfer.md:72-74` | SOFT | other | The grade 8 reflection asks for a test but supplies only one ruled line. `LESSON-DAY.md:222-226` calls for three lines for this kind of response. The notebook provides an available continuation. | Give the flyer response three full-width lines, or direct writers explicitly to the numbered notebook space for the complete response. |
+
+Counts: 1 FIRM, 5 SOFT.
+
+Data fixes for the lead:
+
+- `items.csv`, `s04-P63-23`, stem. Replace “Judge the source and check the claim.” with “Judge the source. How would you check the claim?” Preserve the common conclusion and limit directions. Update `ledger.csv` entry 1973 accordingly.
+- `items.csv`, `s04-P63-25`, stem. Replace “An adult wants trees.” with “An adult wants trees in a town park managed by the council.” In answer, steps and meeting sample, identify the council or its authorized officials. Update `wrongs.csv:591` explanatory note and `ledger.csv:1975` accordingly.
+- Preserve the item IDs and increment changed item versions. The G repair can be fixed on the printed contrast row without changing the transfer item.
+
+For the layer above:
+
+- `handbacks.csv:97`, `s05.md:197` and `u05-1.md:76` do not yet agree. The handback reserves day 64's first six minutes for a reminder and the reflection repair. The receiving plan already allocates six minutes to the participation hook and four to Athens, with no reflection branch. Sequential delivery would require 6 + 5 + 4 = 15 minutes even if the private reminder overlaps the hook, against ten available. Amend the receiving plan to give everyone the participation prompt in minute 1, let the remaining students continue the participation comparison independently in minutes 2 to 6 while the teacher runs the reflection repair, and retain four minutes for Athens. Make the same allocation explicit in unit 5. The actual day 64 file does not yet exist.
+- `days.csv:62`, `shows`. Add `s04-E5` after `s04-X61` in both goal phrases. The full compelling-question argument is practiced in `s04-P61-1` and assessed directly by E5 decision 25. X61 alone checks the narrower equality inference.
+
+For the layers below: No separate day FIRM. Carry the corrected G row into the day 63 materials and retain its independent transfer. The day-level SOFTs follow.
+
+Checked / not checked:
+
+- Read `u04-4.md`, `cards.md`, `exit-61.md`, `key.md`, `opener.md`, `packet.md`, `repair.md`, `sources-61.md` and `transfer.md` in full. Checked the relevant days, items, wrongs, parts, errors, materials, handbacks, ledger, source-map, sources and hard-to-see rows.
+- Checked the standards against the [Massachusetts grade 8 civics assessment expectations](https://www.doe.mass.edu/mcas/tdd/g8-civics-assessment.pdf) and [C3 Framework](https://www.socialstudies.org/sites/default/files/c3/c3-framework-for-social-studies-rev0617.pdf).
+- Checked selection, appointment, tenure and succession against the National Archives [Constitution](https://www.archives.gov/founding-docs/constitution-transcript) and [Amendments XI to XXVII](https://www.archives.gov/founding-docs/amendments-11-27). Checked the educator recruitment summary against the [2024 party platform, page 28](https://democrats.org/wp-content/uploads/2025/07/2024-Democratic-Party-Platform.pdf).
+- Verified the Census Bureau [2018 release](https://www.census.gov/data/tables/time-series/demo/voting-and-registration/p20-583.html), [2020 release](https://www.census.gov/data/tables/time-series/demo/voting-and-registration/p20-585.html) and [survey description](https://www.census.gov/topics/public-sector/voting/about.html). Browser check remains for the original [2018 Table 2 workbook](https://www2.census.gov/programs-surveys/cps/tables/p20/583/table02_1.xlsx) and [2020 Table 2 workbook](https://www2.census.gov/programs-surveys/cps/tables/p20/585/table02_1.xlsx). Neither workbook opened through the web tool. The printed figures agree with the unit and prior source sheet. I independently recalculated the rates from those figures.
+- Verified 3,600 ÷ 4,500 = 80%. The printed national counts yield 32.3785% and 68.1452%, hence 32.4% and 68.1%, a 35.7-point difference, or 35.8 before intermediate rounding.
+- The written assessment uses 219 + 180 = 399 independent words by `lesson.words()`. The repair and transfer sheets exceed 400 words if read completely, but the printed instructions assign individual rows and records. The assigned routes fit.
+- Both day-shape reports produced no finding for this section. The sole plan finding was day 151.
+- The full filtered lesson check stopped because the sandbox lacked a writable temporary directory. `frame.py check` returned zero failures. The scoped lesson check with printing disabled returned zero failures across all three days and eight pieces. Printed pagination and slip fit remain unverified.
+- No rendered art issue arose. Timing estimates and anticipated classroom errors remain untested. The plan attributes anticipated errors to memory. No factual finding here rests solely on memory.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:civics-government-and-civic-life:4.4": {"courses/civics-government-and-civic-life/u04-4/cards.md": "ba146af50a7a3ecf", "courses/civics-government-and-civic-life/u04-4/exit-61.md": "88205c3445704186", "courses/civics-government-and-civic-life/u04-4/key.md": "1fdc1f63a962b49d", "courses/civics-government-and-civic-life/u04-4/opener.md": "c1e418ef52362929", "courses/civics-government-and-civic-life/u04-4/packet.md": "2a8b3fe77e9d6c31", "courses/civics-government-and-civic-life/u04-4/repair.md": "2479c1cd1958afe8", "courses/civics-government-and-civic-life/u04-4/sources-61.md": "a15c630765498f2a", "courses/civics-government-and-civic-life/u04-4/transfer.md": "e75478acf0140a8d", "docs/courses/civics-government-and-civic-life/u04-4.md": "d222aa89c4af80c6"}} -->

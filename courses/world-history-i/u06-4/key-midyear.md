@@ -12,7 +12,7 @@ Keep all notes, displays, models, definitions and feedback away during the three
 
 ## Record on a class list
 
-Use one scale throughout. Mark has it for all requested evidence, nearly for a sound but incomplete link and not yet for missing or contradictory reasoning. Record the original judgment once. Keep practice and the exit separate. Accept equivalent evidence and reasoning. Leave absent work blank until the supervised sitting. Do not score penmanship or length.
+Use one scale throughout. Mark has it for all requested evidence, nearly for a sound but incomplete link and not yet for missing or contradictory reasoning. Mark days 90 and 92 in full before day 93. Read each day 91 argument once for a cue, then score it in full on the evenings of days 93 and 94. Record the original judgment once. Keep practice and the exit separate. Accept equivalent evidence and reasoning. Leave absent work blank until the supervised sitting. Do not score penmanship or length.
 
 | Writer | Inlet | Timeline | Palace | Texts | Study | Office | Ferry |
 |---|---|---|---|---|---|---|---|
@@ -26,7 +26,7 @@ For the inlet, flag missed report numbers. For the timeline, flag the missing pe
 
 ## Choosing a group
 
-Choose the weakest result across the three days. Break ties by the most frequent missing step for that writer, then by the latest day. Circle the group number on the folder. Give everyone with secure work group three to test the strongest competing reading or group four to defend a different condition.
+Choose the weakest result across the day 90 marks, the day 92 marks and the first reading of day 91. Break ties by the most frequent missing step for that writer, then by the latest day. Circle the group number on the folder. Give everyone with secure work group three to test the strongest competing reading or group four to defend a different condition.
 
 1. Contact and rule covers inlet, palace and office. Read, “Distinguish who moved, who made decisions and what the evidence lets you connect.”
 2. Time and learning covers timeline, texts and study. Read, “Place the people in time and space before comparing their teachings or work.”
@@ -65,7 +65,7 @@ Needed for has it: judgment grounded in the growth, organizers and fields of bot
 
 Needed for has it: judgment of the draw based on a Song selection practice.
 
-**Ferry.** The reports cover sick passengers seen on inspection days only. Stopping inspections means later empty boxes cannot establish that illness stopped or that inland residents were unaffected. Accept another specific coverage limit.
+**Ferry.** The list shows that some passengers were sick on market days. The inspector saw only people at the landing. Villagers who stayed home were never looked at, so the list cannot support the notice. Accept another specific coverage limit.
 
 Needed for has it: a bounded conclusion tied to the observation method.
 
