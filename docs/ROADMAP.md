@@ -21,7 +21,7 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
 - **Planning is written and read from the top down** in every active subject: progressions, frames, scopes and unit
   plans. World languages stay shelved.
 - **Lessons: 6,060 of 20,119 written (30 percent),** 40 courses in full, among them every core course from kindergarten
-  to grade 5. Another 19 are part written.
+  to grade 5. Another 18 are part written.
 - **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The Codex
   push that began 2026-12-25 runs daily through 2026-12-31. Claude's final reads are the limit on speed.
 - **Every subject outside the core four runs as a course chain** built from the kit (AGENTS.md, "Course chain"). Arts
