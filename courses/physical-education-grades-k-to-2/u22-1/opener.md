@@ -25,25 +25,27 @@ Withdraw cards before independent turns. Keep assessment scenes apart. Give the 
 
 ## Periods of 20 to 25 minutes
 
-A first cut alone leaves 27 minutes, or 29 on 236, 238 and 239. Use this split only with two supervised meetings authorized for the same lesson. Never count an extra meeting as available without scheduling it. Keep the 64-session omissions separate.
+Choose the smallest column holding the whole class. Times are minutes and seconds with full equipment. Numbers separated by slashes follow the same three columns. Keep the original turn lengths. For odd numbers let a partner return for the last exchange. Drop the named extra practice. Keep every other part as printed except for these changes. Warm up during the first two minutes, finish retrieval and repairs in order and keep the two-minute cool-down and closing watch. Fill spare time before closing with brisk steps. Aim for movement half the period.
 
-Use the shorter sequence in order. The table gives minutes of that sequence before and after the break. In each 20-minute meeting reserve two minutes to warm up on clear spots. In the first, reserve two more to slow down, drink and secure gear. In the second, use the original closing watch and cool-down. Use the spare minutes shown for brisk steps or arm patterns before the work, adding one minute for each minute over 20. Keep the opening retrieval before any hints. Recheck space and reset gear before restarting. Give no assessment feedback between meetings.
+| Day | 10 | 20 | 30 | Changes in column order |
+|---|---|---|---|---|
+|229|17:42|24:36|27:00|Use 1/2/2 baseline waves per bay and 4/7/10 wall waves.|
+|230|18:00|22:30|27:00|Give 4/7/10 waves twice. Keep both fetches.|
+|231|16:48|22:42|27:00|Give 2/4/5 partner visits and 4/7/10 solo waves.|
+|232|20:00|24:15|25:00|Use the schedule below.|
+|233|21:45|23:15|27:00|Rotate groups of 4+4+2, 8+6+6 or 10+10+10. Give 2+2+1, 3+2+2 or 4+4+4 rescue waves across rounds.|
+|234 and 235|24:00|24:00|24:00|Omit the three-minute march after retrieval.|
+|240|19:00|23:00|25:00|Watch 5/10/15 pairs. For thirty allow 2, 2½, 3¼ or 4 opening minutes for 1 to 4 clarifications. The total assumes up to one clarification for thirty. Add the difference for more. Keep balance last.|
 
-| Day | Stop the first meeting after | First work + spare | Second work + spare |
-|---|---|---|---|
-|229|Unscored baseline|16 + 0|11 + 7|
-|230|Fixed rescues and fetch|16 + 0|11 + 7|
-|231|Partner visits|15 + 1|12 + 6|
-|232|Canal and launch|15½ + ½|11½ + 6½|
-|233|First full rotation|12 + 4|15 + 3|
-|234|Water repair|15 + 1|12 + 6|
-|235|Hand pattern repair|14 + 2|13 + 5|
-|236|Third private bay|15½ + ½|13½ + 4½|
-|237|First full rotation|13 + 3|14 + 4|
-|238 and 239|Three skill visits|13 + 3|16 + 2|
-|240|Groups repair|9 + 7|18 + 0|
+On 232 start with two waves of five, four of five or five of six on the marked mats. Give each wave 45 seconds. For thirty add 15 seconds for changes. Keep both scenes. Draw for 45 seconds, inspect for 3 per child and return in 15. Give 1/2/3 floor exit waves. Keep settling and both questions. Allow 1/3/1 private follow-ups. Add 45 seconds per additional follow-up.
 
-Keep choices, positions and observations by number across the break. On 236 reopen no cards. On 237 finish the remaining four linked watches. On each check day count three brisk opening minutes and six outside the skill visits in the first meeting, then six outside the knowledge visit in the second. Keep review movements familiar.
+Request longer supervised periods wherever needed, including 236 (29 minutes) and 237 (27 minutes with the class check before pairs). Days 238 and 239 need revised timing even at 30 minutes. No extra meetings are scheduled. The 64-session course still omits 231 and 233.
+
+## Missed check before day 240
+
+Request 15 supervised minutes per absent child after 239 before feedback. Give the original prompts unaided. Warm up for 2 minutes. In the dry lane give 60 seconds for fastening, fit verification and removal, 45 for the reach, 45 immediately for recall of both routines scored separately from action and 30 to move. Keep the six-minute knowledge visit at a private spot. Walk for 2 minutes. Allow two 45-second clarifications and 30 seconds for storage.
+
+Allow 2 more minutes to mark six answers at 15 seconds each and fold the cue. Book 45 seconds per further clarification. If unavailable, follow day 240 to defer feedback and transfer closed work for the same check at the receiving PE teacher’s first supervised assessment visit. After clearance book 12 minutes for day 240’s repair (5), opening sheets, retry and clearing (30, 60 and 30 seconds) and close (5).
 
 ## Separate supervised retries
 
