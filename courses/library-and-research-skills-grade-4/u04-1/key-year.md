@@ -54,9 +54,9 @@ Read the first choice as one and the second as two. Help students connect their 
 
 **Opening.** Two. Find the action the crew took.
 
-**Row 1.** One, map. Match the source to the missing place.
+**Row 1.** One, map for where. The case already says it landed. Match the source to the missing place.
 
-**Row 2.** Two, knot. Keep the cause.
+**Row 2.** Two, knot held it. Keep the cause in a few of your own words.
 
 **Row 3.** One, clay and wood. Test what each label names.
 
