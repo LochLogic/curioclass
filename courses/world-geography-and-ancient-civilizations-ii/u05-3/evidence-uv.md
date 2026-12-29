@@ -36,4 +36,6 @@ Eighth • Nara’s great temples.
 
 Heian • Courtiers exchanged 31-syllable poems in kana, signs for Japanese sounds. In Murasaki Shikibu’s Tale of Genji (early 11th century), the emperor’s son becomes a commoner, barred from the throne.
 
-Twelfth and thirteenth • New Pure Land and Zen schools. Shinto shrines continued interacting with Buddhist institutions.
+Twelfth and thirteenth • New Pure Land and Zen schools.
+
+Kasuga Shrine, Nara • Five beings honored there have both Shinto and Buddhist identities.
