@@ -1221,7 +1221,7 @@ s06-P113-2,60,,,x,Stops after the tens.
 s06-P113-3,"(10,2)",,,Q,Places meters on the horizontal time axis.
 s06-P113-4,"(0,0)",,,R,Drops the fixed addition at zero.
 s06-P113-5,4 meters,,,x,Counts intervals without their scale.
-s06-P113-6,Both rows with input six go together.,,,x,Sorts by time instead of rate.
+s06-P113-6,Both rows with input seven go together.,,,x,Sorts by time instead of rate.
 s06-P113-7,"(40,8)",,,Q,Reverses the coordinates of the first point.
 s06-P113-8,Eight spaces means eight meters.,,,x,Does not apply the vertical scale.
 s06-P114-1,"4,100",25*164,4100,T,Uses 25 as the multiplier.
