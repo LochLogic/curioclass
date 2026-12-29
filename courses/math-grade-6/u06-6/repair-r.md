@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Putting y = x + 9 through (0,0) loses nine. Use (0,9). Match the zero substitution to the marked point.
+Putting y = x + 9 through (0,0) loses nine. Use (0,9). Write the substitution for x = 0 and ring its point. Work alone first. For x = 13, what does the fixed amount do to the output? Show why.
 
 ______________________________________________
 
@@ -23,4 +23,10 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own. Wait for the signal.** [[s06-P117-4r]]
 
+______________________________________________
+
+
+
+______________________________________________

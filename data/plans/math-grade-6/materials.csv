@@ -219,7 +219,7 @@ Grid 114,114,114,private folder,student,"Blank exit face on the reverse of Two r
 Comparison grid,115,115,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Unit 6 short paper,116,116,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Repair sheet,117,117,private folder,student,One per student. For repair and retry give only the assigned letter.,no
-Retry sheet,117,117,private folder,student,One per student. For repair and retry give only the assigned letter.,no
+Retry sheet,117,117 118 119,private folder,student,"One assigned letter per student. Prefile face down, release privately after the audit and read the cue during day 119 response.",no
 Feedback sheet,104,104 105,private folder,student,Grid on reverse.,no
 diagnostic,103,103 104 105,private folder,student,Collect first sheet before releasing second. Unscored.,no
 comparison record,115,115 116 117,private folder,student,Keep filed on day 116. Written comments before revision. Score once after revision.,yes 117

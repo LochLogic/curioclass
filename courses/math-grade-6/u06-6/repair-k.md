@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Combining 2z + 5 into 7z loses five fixed units. Keep 2z + 5. Distinguish variable and fixed lengths.
+Combining 2z + 5 into 7z loses five fixed units. Keep 2z + 5. Label the length that varies and the length that stays fixed in 2z + 5.
 
 ______________________________________________
 
@@ -21,4 +21,10 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own. Wait for the signal.** [[s06-P117-4k]]
 
+______________________________________________
+
+
+
+______________________________________________

@@ -9,11 +9,11 @@ credit: ours
 
 Name ______________________
 
-Reading 1.2 over 0.4 backwards gives 1/3. The quotient is 3. Mark 0.4 × 3 = 1.2.
+Reading 1.2 over 0.4 backwards gives 1/3. The quotient is 3. Complete the multiplication check below using the fraction and its quotient.
 
 ______________________________________________
 
-0.4 × 3 = 1.2
+______ × ______ = ______
 
 Mark the change. Explain why it matters.
 
@@ -23,4 +23,10 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own. Wait for the signal.** [[s06-P117-4s]]
 
+______________________________________________
+
+
+
+______________________________________________

@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Giving 256 for 4^2 + 4^2 adds exponents. Two copies of 16 give 32. Match expanded factors to the common addend.
+Giving 256 for 4^2 + 4^2 adds exponents. Two copies of 16 give 32. Box each equal group below. Write the product using the repeated addend as a power.
 
 ______________________________________________
 
@@ -23,4 +23,10 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own. Wait for the signal.** [[s06-P117-4v]]
 
+______________________________________________
+
+
+
+______________________________________________

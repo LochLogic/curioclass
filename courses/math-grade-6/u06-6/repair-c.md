@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Allowing only 2 in 7n excludes 1 and 4. All three inputs are allowed. Link 1, 2 and 4 to 7, 14 and 28.
+Allowing only 2 in 7n excludes 1 and 4. All three inputs are allowed. Find 7n for each label. n = 1 ___, n = 2 ___, n = 4 ___.
 
 ______________________________________________
 
@@ -21,4 +21,10 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own. Wait for the signal.** [[s06-P117-4c]]
 
+______________________________________________
+
+
+
+______________________________________________
