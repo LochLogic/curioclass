@@ -18,11 +18,11 @@ exit slips,1,1 2,private folder,student,Day 1 ticket and return.,no
 click slip,2,2 3,private folder,student,Day 2 ticket and return.,no
 artist chart,3,3 4,private folder,student,Day 3 ticket and return.,no
 invitation,4,4 6,private folder,student,Private day 4 prompt and feedback.,no
-check packet,5,5,private folder,student,"Fresh pages, loose pieces, removable adhesive and story strip.",no
-lamp account,3,3 6,private folder,student,Private day 3 words. Keep first response and revised evidence separately. Use accounts.md.,yes 6
-music account,4,4 6,private folder,student,Private day 4 words. Keep first response and revised evidence separately. Use accounts.md.,yes 6
+check packet,5,5,private folder,student,"Fresh pages, loose pieces and removable adhesive.",no
+lamp account,3,3 6,private folder,student,"Day 3 drawn answer for one child per pair. lamp.md. Keep first response and revised evidence separately, with accounts.md.",yes 6
+music account,4,4 6,private folder,student,"Day 4 drawn answer for the other child in each pair. music.md. Keep first response and revised evidence separately, with accounts.md.",yes 6
 paper answers,5,5 6,private folder,student,"Completed day 5 grids, fixed path and chart. Keep first response and revised evidence separately.",yes 6
-boat account,5,5 6,private folder,student,Private day 5 words. Keep first response and revised evidence separately. Use accounts.md.,yes 6
+boat account,5,5 6,private folder,student,"Day 5 drawn answers. boat.md. Keep first response and revised evidence separately, with accounts.md.",yes 6
 fresh panels,6,6 8,private folder,student,"Day 6 retry packet. Return privately. kiosk.md, tags.md, guide.md and ribbon.md.",no
 desk supplies,7,7 8 9 10 11 12,private folder,student,"Pencil, scraps, covers, privacy shields and glue stick.",no
 unit record,7,7 8 9 10 11 12,unit envelope,room,record.md. Private first and later marks.,no
@@ -96,7 +96,7 @@ desk kit,28,28 29 30 31 32,private folder,student,"Folder, broad paper tabs, pen
 crossing mat,28,28 29,private folder,student,"School crossing, including action and user banks. Reuse the loan scene for repair.",no
 pool panels,28,28 29,private folder,student,Gate face folded over choices. File with slip.,no
 history bands,29,29 30 32,private folder,student,Messages and Periods. Save the unscored strip. Use reference again for repair.,no
-exhibit strip,29,29 30,private folder,student,Lanes with Visitors on reverse. Return both faces.,no
+exhibit strip,29,29 30,private folder,student,Lanes with the three Andes bands printed and Visitors on reverse. Return both faces.,no
 work chains,30,30 32,private folder,student,Stop and Chains. Keep scorekeeper for repair.,no
 work choices,30,30 31 32,private folder,student,Pick with exit boxes and sketch slip. Return in private folders before the day 31 check. Reopen for day 32 repair.,no
 building sheet,31,31 32,private folder,student,Building with Workers on reverse. Include loose Dates card.,no
