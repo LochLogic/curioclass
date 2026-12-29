@@ -9,30 +9,32 @@ credit: ours
 
 Name ____________________
 
-**Atlantic interests** · Portuguese voyages in the 1400s sought trade and new routes. Later industrial powers competed for raw materials and naval access.
+**Atlantic interests** · Portugal sought trade routes (1400s). Industrial rivals sought resources and naval access.
 
-**Forced movement** · Traders forced captive Africans across the Atlantic and sold them. Enslavers forced people to grow crops and took income from their labor.
+**Forced movement** · Traders forced captive Africans across the Atlantic and sold them. Enslavers forced people to grow crops and took earnings.
 
-**Two routes** · Trace payments separately from shipments.
+- Cotton → ship → British mill. Merchant → seller. Freight fee → shipowner.
+- Planter’s cotton → merchant’s warehouse → overseas mill. Mill → ____ → ____   Profit established? Y / N
 
-- Plantation cotton → ship → British mill. Merchant payment → seller. Shipping fee → shipowner.
-- Another planter's cotton → merchant's warehouse → overseas mill. Buyer → ______ → ______
+**Investment** · Profits could fund mill loans. Engerman judged slave-trade profits small beside Britain’s economy. Mapping enslavers’ wealth through compensation claims, Heblich, Redding and Voth found more mills nearby and estimated strong local effects.
 
-An investor might lend to a mill or buy equipment with proceeds. Historians debate how much this wealth contributed. What records would distinguish available funds from actual spending?
+Why can historians reach different estimates of slavery's contribution to industry? What records would distinguish available funds from actual spending?
 
-**Invented freight accounts** · Units of money
+**Invented freight accounts**
 
 Route | Receipts | Costs | Net
 ---|---|---|---
 Bay | 48 | 35 | ____
 Cape | 42 | 40 | ____
 
-Difference between the gains ______
+Difference ______
 
-**Spanish rule** · California missions pursued Catholic conversion and compelled labor. A royal order pressed for schools and Spanish in New Mexico. Elsewhere, Nahua people of Huexotzinco joined a legal challenge over excessive taxes in 1531.
+**Spanish rule** · California missions sought Catholic converts and compelled labor. An 1803 royal order required Spanish, not Indigenous languages, in New Mexico’s pueblo schools. Huexotzinco Nahua contested excessive taxes in court (1531).
 
-**Portuguese rule** · In Brazil, colonial authorities used mission villages for conversion and forced labor. In 1757 officials imposed Portuguese in settlements in Pará and Maranhão. These policies arose at different times. Orders alone cannot show consent.
+**Portuguese rule** · In Brazil, Jesuit missionaries ran villages for conversion and forced labor. Officials imposed Portuguese in Pará and Maranhão (1757).
+
+**Communities today** · Santa María Ostula’s Nahua report challenging a land ruling in court (2024). Ecuador’s Sarayaku Kichwa seek to protect local resources.
+
+**Invented order** · An official orders a mission to obtain workers from households.
 
 Power ______ → belief ______ → work ______
-
-Sources include the Huexotzinco Codex account, colonial orders, histories of missions and research on slavery and industrialization.
