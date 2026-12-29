@@ -1,0 +1,36 @@
+STATUS: PASS
+Line: section world-history-ii 3.2
+
+I read the complete section plan, opener, three source sheets and three exit evidence sheets against the unit plan, relevant course rules, planning records and lesson engines. The section covers its assigned geography, imperialism and scientific racism goals. The historical comparisons, invented datasets and reserved exit situations support those goals. No section-level FIRM stands. The day pages need a fix round before final review.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u03-2.md:19, 143 | SOFT | other | “Use retrieval only on days 28 and 29” appears to exclude day 30's required rights retrieval. Unit field 4 identifies specifically the grade 9 retrieval tasks. | Write “Retrieve the grade 9 empire and Atlantic trade rows on days 28 and 29. Day 30 recalls day 7's rights inquiry.” |
+| u03-2.md:27, 99 | SOFT | content | The instruction to reveal control orally only after collection is ambiguous beside the earlier teaching of French Algeria. Students need the historical fact before attempting the new locator. | Specify “Teach French rule in Algeria without identifying the exit location. Confirm the identity and ruler of the marked E28 territory only after collection.” |
+| u03-2.md:53–73, 98, 101 | SOFT | handoff | The expected-error table omits the incoming A and AE examples, although day 28 reserves two separate E27 repairs. Section 3.1 and handbacks.csv:48 supply the missing detail. | Add A and AE rows identifying the five-minute opening diplomacy and force comparison and the first five independent minutes comparing Austria's former chairmanship with its subsequent exclusion. |
+| u03-2.md:158 | SOFT | ladder | The statement that all three earlier lessons are planned only is outdated. Days 7, 10 and 16 have written pages with the relevant prior instruction. | Replace “All three are planned only” with references to d007.md:38–40, d010.md:42 and d016.md:45. Retain the self-contained grade 9 retrieval materials. |
+| opener.md:8–12 | SOFT | other | The opener provides useful safeguards and return routines but gives little of the adult explanation, expected errors or supply summary described in LESSON-DAY.md:32–34. The day pages and keys contain enough information to teach the sequence. | Add a short explanation of the two-scale comparison, the distinction between receipts and investment, and why biological variation cannot establish political entitlement. Name the six student pieces and the corresponding repair cues. |
+
+Counts: 0 FIRM, 5 SOFT.
+
+Data fixes for the lead: none.
+
+For the layer above: none.
+
+For the layers below: Day 29's geography retries and day 30's net-gain retry can reproduce answers supplied during correction. See the days report.
+
+Checked / not checked:
+
+- Read `lessons.txt` first, the complete section and unit plans, all seven section pieces, the applicable course and engine rules, and relevant CSV records. Checked the neighboring handoffs and the earlier lessons named in the section.
+- The two dayshape reports found no fault in section 3.2. Eight plan findings concern other sections. `frame.py check world-history-ii` returned zero failures.
+- The full lesson check encountered a sandbox temporary-directory error. The scoped check with printing disabled returned zero failures for all three days and seven pieces. The full nonprinting rerun had not finished at the reporting cutoff.
+- Checked the SVG coordinates, map labels, relative scales and inset values without evaluating artwork quality. Both Brazil scale bars represent approximately 1,050 km at 20° S. The invented E28 regions have equal drawn areas. Their rainfall and language means are correct.
+- Historical map checks included [Knight's 1810 map](https://commons.wikimedia.org/wiki/File:Map_of_the_world_LOC_2017585820.jpg), the [1892 encyclopedia map](https://commons.wikimedia.org/wiki/File:Europe-sees-the-world-as-colonies-in-1890.png), [Spanish Florida](https://www.nps.gov/casa/learn/the-founding-of-castillo-de-san-marcos.htm), [Salvador de Bahia](https://whc.unesco.org/en/list/309/), [Brazilian independence](https://openstax.org/books/world-history-volume-2/pages/8-4-portuguese-south-america), [colonial territories and protectorates](https://openstax.org/books/world-history-volume-2/pages/9-3-colonial-empires) and [British India's princely states](https://anderson-review.ucla.edu/wp-content/uploads/2025/03/The_Geography_of_Corporate_Investment_KV.pdf).
+- Checked the [Huexotzinco Codex](https://www.loc.gov/exhibits/treasures/tr00.html), [New Mexico language order](https://uamr.lib.arizona.edu/item/210776), [Brazilian mission settlements](https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-2/the-jesuits/), [Santa María Ostula's own account](https://www.congresonacionalindigena.org/2024/11/26/momentos-decisivo-para-la-defensa-de-las-tierras-y-los-territorios-comunales-la-comunidad-nahua-de-santa-maria-ostula/) and [Sarayaku's own account](https://sarayaku.org/). The student sheet preserves the communities' distinct identities and limits its claims.
+- Three cited PDFs were inaccessible through the web tool. Alternative evidence supports the relevant claims about [California mission labor](https://www.nps.gov/articles/ohlones-and-coast-miwoks.htm), [the Portuguese language directive](https://biblioteca.ibge.gov.br/visualizacao/livros/liv6687.pdf#page=53) and [the industrial investment debate](https://cepr.org/voxeu/columns/slavery-and-british-industrial-revolution). The original [Smithsonian](https://americanindian.si.edu/nk360/california-missions/assets/documents/Missions_Intro_with_Notes.pdf), [Florida](https://ufdcimages.uflib.ufl.edu/AA/00/06/19/88/00001/9781947372740_Hower.pdf) and [Princeton](https://www.princeton.edu/~reddings/papers/SBIR_Paper.pdf) PDFs remain independently unverified.
+- Checked the [base text's license](https://dc.etsu.edu/etsu-oer/13/), [scientific racism history](https://www.genome.gov/about-genomics/fact-sheets/Eugenics-and-Scientific-Racism), [Social Darwinism](https://openstax.org/books/world-history-volume-2/pages/9-2-motives-and-means-of-imperialism), [biological anthropology statement](https://bioanth.org/about/aaba-statement-on-race-racism/) and [natural selection explanation](https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution).
+- The precise classroom pacing and anticipated student mistakes remain professional judgments from memory, untested. No earlier reviews, rendered builds or history were consulted.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs).
+
+<!-- read-hashes {"section:world-history-ii:3.2": {"courses/world-history-ii/u03-2/e28.md": "f8bfd755332ddee5", "courses/world-history-ii/u03-2/e29.md": "d2ef494f637c1330", "courses/world-history-ii/u03-2/e30.md": "3a9801efa79f9d99", "courses/world-history-ii/u03-2/opener.md": "80da5604c47daedd", "courses/world-history-ii/u03-2/sources-28.md": "789dcf599b0f0d6b", "courses/world-history-ii/u03-2/sources-29.md": "6e4321eabbb5ccec", "courses/world-history-ii/u03-2/sources-30.md": "87a6c22b96344578", "docs/courses/world-history-ii/u03-2.md": "e35868bb917080f8"}} -->

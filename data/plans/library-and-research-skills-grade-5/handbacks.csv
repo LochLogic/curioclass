@@ -1,0 +1,27 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,own,5,A,Correct in folders at opening. Use one question sequence with the stencil or leaf record.
+1,2,s01-X1b,own,0,A,Correct in folders at opening. Use one question sequence with the stencil or leaf record.
+2,3,s01-X2,own,5,D,Open in folders. Apply the search cue during the first audit or replay.
+3,4,s01-X3a,Warm-up,1,B,"Start label correction in Warm-up, during the scan on the short path. Finish in the first 15 seconds of Teach. Writers with a flagged day 3 note fix it during the scan, or before searching on the short path. Screen sequences at exit. Check each position after collection and carry unresolved repeats by feature to day 6."
+3,4,s01-X3b,own,5,D,Correct the query and retry on the index.
+4,5,s01-X4,Set-up,2,H,"Use two minutes for the result cue or five for demonstration and repair, using all three of the second pass with the exchange taken from clean-up. Keep one minute to close notebooks and open sheet one on the full path. In 30 minutes correct and close in two. Mark deferred demonstrations with L for the day 6 five-minute log visit regardless of assessment group."
+5,6,s01-E1a,repair,15,A,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E1b,repair,0,A,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E2,repair,0,B,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3a,repair,0,D,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3b,repair,0,D,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3c,repair,0,E,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3d,repair,0,F,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3e,repair,0,G,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E4,repair,0,H,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+6,7,s01-X6a,Warm-up,1,C,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6b,Warm-up,0,B,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6c,Warm-up,0,A,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6d,Warm-up,0,A,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6e,Warm-up,0,J,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6f,Warm-up,0,D,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6g,Warm-up,0,E,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6h,Warm-up,0,F,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6i,Warm-up,0,G,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6j,Warm-up,0,H,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6k,Warm-up,0,I,Return the numbered hunting log with the retry. Use the folder cue on the independent line before opening previews.

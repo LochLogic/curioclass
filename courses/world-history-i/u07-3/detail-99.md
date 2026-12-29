@@ -7,4 +7,6 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # City label
 
+<style>body.student {font-size:12pt;line-height:1.28}</style>
+
 Invented. A rich city could start learning from scratch once its scholars left Christianity.
