@@ -13,7 +13,7 @@ My claim __________ History location __________ Drought location __________
 
 Our goal __________ Deadline __________ My role __________
 
-First turn __________ Written cue from the listener on my left __________
+First probe __________ Written cue from my left listener or my reading partner __________
 
 ## Later turns
 
