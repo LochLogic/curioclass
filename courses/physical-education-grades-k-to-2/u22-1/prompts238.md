@@ -3,7 +3,7 @@ piece: blank
 audience: teacher
 course: physical-education-grades-k-to-2
 unit: 22.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Drawing prompts for groups 1 to 3
@@ -14,7 +14,7 @@ credit: ours
 
 ## 2
 
-[Groups one through three only] Tell what the back float helps you do in water.
+[Groups one through three only] You are tired after kicking. How could floating on your back help your body?
 
 ## 3
 

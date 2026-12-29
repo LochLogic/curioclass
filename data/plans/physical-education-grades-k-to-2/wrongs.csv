@@ -1230,12 +1230,12 @@ s22-E238-2,Moves across the tape.,,,J,Locate the dry side and retry farther back
 s22-E238-3,Goes down to the water alone.,,,D,Point to a place well back and name who must stay.
 s22-E238-4,Kicks throughout without resting.,,,L,Settle face up with quiet legs. Show a resting shape again at a new facing.
 s22-E238-5,Keeps both legs still for the kick.,,,L,Alternate small foot movements and recall the leg action alone.
-s22-E238-6,Only to go fast.,,,E,Compare a quiet rest with traveling.
+s22-E238-6,Only to go fast.,,,E,Compare a quiet face-up float with alternating kicks. Indicate which allows rest or steadying breath.
 s22-E238-7,Names only the equipment.,,,F,Show the part of the movement that went wrong.
 s22-E238-8,Names only the ball with no helpful step.,,,F,"Show the step that helped with the named difficulty, then try it on a fresh movement."
 s22-E238-9,Says only PE without an event.,,,G,Name or show one particular PE movement before linking it to a reason.
 s22-E238-10,Repeats the event without a reason.,,,G,Connect that moment to why it mattered.
-s22-E238-11,Reach first and then call.,,,B,Park the aid and call a grown-up with hands free.
+s22-E238-11,Buckle and zip. That is all.,,,I,Recall the fit check after fastening. Retry the jacket words without a model.
 s22-E239-1,Leaves a buckle open.,,,A,Trace all strap ends and join each pair.
 s22-E239-1,Finishes fastening without testing for upward slip.,,,I,Separate closing from checking. Repeat the fit test with adult verification.
 s22-E239-2,Starts with the aid before calling.,,,B,Park the aid and call a grown-up with hands free.
@@ -1244,12 +1244,12 @@ s22-E239-2,Moves across the tape.,,,J,Locate the dry side and retry farther back
 s22-E239-3,Goes down to the water alone.,,,D,Point to a place well back and name who must stay.
 s22-E239-4,Kicks throughout without resting.,,,L,Settle face up with quiet legs. Show a resting shape again at a new facing.
 s22-E239-5,Keeps both legs still for the kick.,,,L,Alternate small foot movements and recall the leg action alone.
-s22-E239-6,Only to go fast.,,,E,Compare a quiet rest with traveling.
+s22-E239-6,Only to go fast.,,,E,Compare a quiet face-up float with alternating kicks. Indicate which allows rest or steadying breath.
 s22-E239-7,Names only the equipment.,,,F,Show the part of the movement that went wrong.
 s22-E239-8,Names only the ball with no helpful step.,,,F,"Show the step that helped with the named difficulty, then try it on a fresh movement."
 s22-E239-9,Says only PE without an event.,,,G,Name or show one particular PE movement before linking it to a reason.
 s22-E239-10,Repeats the event without a reason.,,,G,Connect that moment to why it mattered.
-s22-E239-11,Reach first and then call.,,,B,Park the aid and call a grown-up with hands free.
+s22-E239-11,Buckle and zip. That is all.,,,I,Recall the fit check after fastening. Retry the jacket words without a model.
 s22-X240-1,Repeats only the unchanged missed action.,,,M,"Change a step to match a fresh beat. After leaving the spot, show the adjustment again."
 s22-P229-1,Just me.,,,D,Show where to wait for an adult.
 s22-P229-2,Go alone.,,,D,Trace the waiting place.
@@ -1272,3 +1272,7 @@ s22-P235-3,You kept the beat.,,,G,Separate the event from what it allowed.
 s22-P236-1,Only points at the sock.,,,F,Trace the intended finish.
 s22-P237-1,Takes over at once.,,,H,Show waiting beside the jacket.
 s22-P240-1,Keeps stepping.,,,x,Repeat the demonstration and try once more.
+s22-P236-2,You rolled it.,,,G,Link the roll to what it made possible.
+s22-P237-2,Points to the short reach aid.,,,K,Compare the span and gap before choosing again.
+s22-E238-12,Reach first and then call.,,,B,Recall calling a grown-up before choosing an aid. Retry the rescue words without a model.
+s22-E239-12,Reach first and then call.,,,B,Recall calling a grown-up before choosing an aid. Retry the rescue words without a model.

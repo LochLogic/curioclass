@@ -4,14 +4,14 @@ stretch: 22
 rows: 30
 course: physical-education-grades-k-to-2
 unit: 22.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # My PE record for one child
 
 Teacher only. Name __________ Group ____ Position ____ Date ________
 
-Mark each cue separately as shown, shown with help or not yet seen. Track each additional miss and failed retry by day, letter and part. Use the opener’s supervised retry schedule. Keep missed opportunities separate. Record only what you observe. Compare with this child's own start.
+Mark each cue separately as shown, shown with help or not yet seen. Track each additional miss and failed retry by day, letter and part. Record the matching watch in the opener or flag a separate time request. Leave unallocated tries pending. Keep missed opportunities separate. Record only what you observe. Compare with this child's own start.
 
 | Day | Watched or heard | Cue and observation | Support, open parts and next try |
 |---|---|---|---|
@@ -42,11 +42,12 @@ Mark each cue separately as shown, shown with help or not yet seen. Track each a
 | Rule | Waits back, adult stays if approaching | ____ |
 | Float | Rests face up | ____ |
 | Learned swimming kick | Small alternating actions | ____ |
-| Purpose | Rest or breathing | ____ |
+| Purpose | Rest, saving energy or steadying breath | ____ |
 | Difficulty | Specific movement snag | ____ |
 | Help | Related useful change | ____ |
 | Experience | Particular PE action | ____ |
 | Meaning | Reason linked to it | ____ |
-| Recall apart | Jacket sequence ____ Adult first, aid and stay out ____ | ____ |
+| Jacket recall | Buckles, zipper and fit check | ____ |
+| Helping recall | Adult first, reach or throw and stay out | ____ |
 
-Pair slips 3 and 4, then 5 and 6. Resolve unclear drawings before feedback. Give fresh credit for a link clarified privately. Compare baseline __________. Send useful adaptations __________ and pending opportunities __________ securely to grades 3 to 5.
+After the reach ask about jacket words, pause, then helping words. Score both apart from performance. For another float benefit ask privately “How would that help your tired body?” before judging. Pair slips 3 and 4, then 5 and 6. Resolve unclear drawings before feedback. Give fresh credit for a link clarified privately. Compare baseline __________. Send useful adaptations __________ and pending opportunities __________ securely to grades 3 to 5.
