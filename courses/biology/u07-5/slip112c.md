@@ -15,3 +15,5 @@ Invented for practice. Inherited deep cups leave more young in still air. Shallo
 Individual evidence ____________________________________
 
 ___________________________________________________
+
+After answering, use loose paper. Diagram both cup types in each setting. Label the offspring comparisons. What wind result would weaken your forecast? Explain and revise.

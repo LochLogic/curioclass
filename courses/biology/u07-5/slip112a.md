@@ -15,3 +15,5 @@ Invented for practice. Two living swimmers share an unusual jaw socket. Older fo
 Individual evidence ____________________________________
 
 ___________________________________________________
+
+After answering, use loose paper. Sketch a timeline linking the jaw and sequence records to your inference. What different sequence result would weaken it? Explain and revise.

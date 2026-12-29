@@ -4,11 +4,23 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 5.2
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: One per student. Use the reverse for writing. Reveal records after retrieval.
+teacher_note: One per student. Fold between panels and separate before class. Keep dated evidence beside the numbered draft. Collect only the draft before discussion.
 ---
 # China • practice
 
-Made-up sign • ◇ sounds like “la.” Sound clue? ______
+<style>@page {size:17in 11in;margin:.5in} body.student {font:12pt/1.12 'Times New Roman',serif;margin:0;width:7.3in} .student p {margin:.18em 0} .response {position:absolute;top:0;left:8.5in;width:7.25in;height:9.6in;border:1px solid;padding:.12in;box-sizing:border-box}</style>
+
+<div class="response">Number __________ &nbsp; China • Draft. Each prompt is read aloud in turn. Continue on the back.
+<p><b>e</b> Materials</p><div style="height:.86in"></div>
+<p><b>b</b> Teaching</p><div style="height:.86in"></div>
+<p><b>a</b> [[s05-P57-4]]</p><div style="height:.86in"></div>
+<p><b>d</b> [[s05-P57-7]]</p><div style="height:.86in"></div>
+<p><b>c</b> [[s05-P57-6]]</p><div style="height:.86in"></div>
+<p><b>f</b> [[s05-P57-9]]</p><div style="height:1.0in"></div>
+<p><b>Judgment</b> [[s05-P57-10]] Write two or three sentences. Box your draft.</p><div style="height:0.9in"></div>
+</div>
+
+Made-up signs • O+ means sun, read “mi.” In Y+, Y means plant. ______
 
 Curio Class reconstructions • north up • ^ highlands • ~ sea
 
@@ -18,26 +30,28 @@ valley   rivers             ^ ^ ^ ^       plains
          ~ Gulf ~          India          ~ coast
 ```
 
-Mark a feature. Add each relevant date beside your comparisons.
+Map note • West of China, desert routes linked oases. Mark a feature.
 
-BCE • Shang and Zhou about 1600 to 256 • Qin 221 to 206
+Approximate dates • BCE unless marked CE
 
-CE • first century • ninth century
+Old Kingdom Egypt 2650–2130 • mature Indus 2600–1900 • Shang 1600–1046 • Zhou 1046–256 • Maurya 323–185 • Qin 221–206 • Han 206 BCE to 220 CE, with a break
 
-Start with a material or teaching where possible. Write one comparison per pair with details from both sides.
+Buddhism’s origin • India, sixth to fourth centuries BCE • Chinese reception of Buddhist texts and teachers, around first century CE
 
-a Shang diviners recorded questions. Zhou schools trained students. Egyptian officials kept written records. ______
+Use e, b, a, d, c, f. Mark one detail per society here before writing each dated comparison on the draft.
 
-b The Confucian Academy stresses mutual obligations. The Taoist Federation describes harmony with nature. Hindu teachings include karma. Buddhist teachings address craving. ______
+a Shang royal diviners recorded questions. Zhou schools trained students. Zhou kings lost power. Egyptian scribes preserved royal decrees.
 
-c Qin officials enforced common measures after conquest. Forced construction cost lives. Mauryan orders addressed officials across distant lands. ______
+**b** Living teachings • Confucian Academy • love family, honor parents and teachers, care for friends and help others reach goals. Taoist Federation • harmony with nature. Confucian ethics guide rulers and social conduct. Taoism cautions against forcing things. Hindu karma concerns consequences of actions. Buddhist practice includes right speech on the path beyond suffering. [[s05-P57-5]]
 
-d Many characters give pronunciation clues. Alphabet letters represent sounds. ______
+c Qin conquest united rival states under one emperor with appointed officials, strict laws and common measures. Rulers forced people to build roads and walls. Some workers died during wall construction. Mauryan Ashoka addressed orders to distant officials.
 
-e Bronze weapons and silk cloth preceded Qin. Han writers used paper. Gunpowder appears much later in ninth-century records. Indian artisans made iron pillars. ______
+d Shang diviners wrote on bones. Qin officials set common written forms. Chinese characters usually write meaningful syllables. Egyptian signs conveyed sounds and meanings. Indus signs remain unread.
 
-f Chinese traders sought horses. India’s ports served merchants. Buddhist teaching traveled from India to China around the first century CE. ______
+Invented character • water clue plus a component read “lin.” Invented alphabet • LIN, with L for /l/, I for /i/, N for /n/.
 
-Judge economic, political and religious life in two or three sentences. Cite two cards, distinguish periods and explain one limit. Box your draft.
+**e** Ninth century CE • gunpowder recorded, later fireworks and weapons. Zhou • woven silk. India • iron pillar praising a king in fifth-century CE script, cotton cloth traded in early CE centuries. Han • paper report, 105 CE. Shang • cast bronze weapons. [[s05-P57-8]]
 
-{work}
+f Han envoy Zhang Qian sought allies in Central Asia. Later trade • China sought horses. Indian ports handled cargo transfers. Merchant relays by land and sea linked Asia, Africa and Europe. Silk went west, horses and glass east.
+
+**Reference** • a • Egyptian kingship lasted across dynasties. After the Old Kingdom, rival dynasties ruled north and south. c • Ashoka urged restraint. e • Shang metalworkers cast vessels. Silk from cocoons supplied cloth for trade.
