@@ -1408,6 +1408,8 @@ def piece_questions(body, items, student):
 # A line that opens with a year ("1845. Texas joined.") is a dated note, not item 1845 of a list: markdown made it a
 # list, and the page printed "1." and lost the year (US History I sources-40, 2026-12-28).
 YEAR_LINE = re.compile(r'(?m)^([ \t]*(?:[-*+][ \t]+)?\d{4})\.[ \t]+(?=\S)')
+# The same on a separate sheet (sources, timelines, keys), where a day or item number ("117. Scan") also printed as "1."
+NUMBER_LINE = re.compile(r'(?m)^([ \t]*(?:[-*+][ \t]+)?\d{3,4})\.[ \t]+(?=\S)')
 
 
 def md(text, items, teacher=False):
@@ -3692,7 +3694,7 @@ def build_piece(p, items, wrongs, errors):
     # a blank, "__", is a line to write on, never markdown's bold: "It must keep going because __." read as
     # "__ ... __" in bold across a sentence (unit 3 openers), as md() already does for a day page
     mdh = lambda t, *more: fenced(t, lambda f: keep_drawings(typed_lines(boxes(f)), lambda x: markdown.markdown(
-        x, extensions=['tables', *more])))
+        NUMBER_LINE.sub(r'\1\\. ', x), extensions=['tables', *more])))
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
     if kind in ('opener', 'family', 'story', 'blank'):
@@ -4193,6 +4195,8 @@ def self_test():
     plain = lambda x: markdown.markdown(x, extensions=['tables'])
     assert shapes_in(keep_drawings(svg, plain)) == 2          # a drawing set against other content keeps its shapes
     assert keep_drawings('One\n\nTwo', plain) == plain('One\n\nTwo')
+    dated = plain(NUMBER_LINE.sub(r'\1\\. ', '1. One.\n2. Two.\n\n1973. A law.\n\n- 117. Scan.'))   # years and day numbers print as typed
+    assert '1973. A law.' in dated and '117. Scan.' in dated and dated.count('<ol>') == 1, dated
     typed = fenced('See:\n```text\n a  <b\n   |\n```\nThen on.', plain)   # a typed drawing keeps its lines and spaces
     assert ' a  &lt;b\n   |</pre>' in typed and '```' not in typed and '<p>Then on.</p>' in typed
     assert fenced('One\n\nTwo', plain) == plain('One\n\nTwo')

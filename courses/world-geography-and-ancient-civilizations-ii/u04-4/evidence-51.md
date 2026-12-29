@@ -2,7 +2,7 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 4.4
-version: draft 3, not yet taught
+version: draft 5, not yet taught
 credit: Curio Class
 teacher_note: Print 11 × 17 inches, duplex, long-edge turn. Put the generated E51 half slip once below the cut line. Cut first, then fold the slip inside.
 ---
@@ -14,7 +14,7 @@ body.student { max-width: 9.9in; font-size: 12pt; line-height: 1.23; }
 .student table { table-layout: fixed; }
 .student th, .student td { height: auto; padding: 2pt 3pt; }
 .student th:first-child { width: 7.5%; }
-.student th:nth-child(2) { width: 53%; }
+.student th:nth-child(2) { width: 82%; }
 .student tr { break-inside: avoid; }
 .revision-back { break-before: page; min-height: 10.75in; }
 .revision-back h2 { margin: 0 0 .15in; }
@@ -24,37 +24,39 @@ body.student { max-width: 9.9in; font-size: 12pt; line-height: 1.23; }
 
 **Visitor list and belief** ____________________
 
-Use your assigned row. Practice scenarios are invented. Keep other conditions fixed in markets.
+Use your row only. Invented cases. Other market conditions stay fixed.
 
-| Move | First contrast | Second test |
+| Move | First contrast | Retry |
 |---|---|---|
-| A | Separate death in 210 BCE from collapse in 206 BCE. | Measure rule after death. |
-| B | Compare compulsory cart unloading with volunteering. | Test refusal on roads. |
-| C | Separate proposed hauling from actual work. | Check book surrender evidence. |
-| D | Mark river sound and meaning clues. | Compare letters in fish. |
-| E | Order silk and Han paper with uses. | Add bronze and gunpowder. |
-| F | Compare buying grain and seizing land. | Test a cloth sale for force. |
-| G | Trace a parcel by foot to dock, then boat to island. Separate carrier paths. | Switch carriers at a port. |
-| H | Subtract 8 purchase and 3 freight from 16. | Try 19 with costs 9 and 4. |
-| I | More bidders for workers. Trace workers’ options. | Add rival sellers instead. |
-| J | Trace pay and hiring as crews lose customers at every wage. | Restore orders and retrace. |
-| K | Split 109 repaid on 100 after one year. | Try 106 on 100. |
-| L | Express 6 on 24 in hundredths. | Try 9 on 30. |
-| M | Trace dock fees for collector, trader, buyer. | Divert half the ships. |
-| N | Compare a ruler’s storekeeper appointment with a vote. | Identify who appoints governors. |
-| O | Weigh easier counting against compulsory unloading. | Test uniform measures against forced building. |
-| P | Place a Shang oracle bone inscription before Qin reform. | Test a claim that Qin invented script. |
-| Q | Compare cargo receipts with tax orders. | Test jurisdiction with a shipment alone. |
-| R | Bound Pliny’s report by goods and audience. | Test whether it establishes all silk prices. |
-| S | Compare higher price with extra orders at every price. | Add sellers instead. |
-| T | Price one foreign coin. Two cost 14 local. | Four cost 32 local. |
-| U | Trace switching after landing fees. | Remove the alternative. |
-| V | Compare dry shortcut and longer oasis path. | Close the well. |
-| W | Plot less grain offered after fire. Trace both outcomes. | Restore grain stocks. |
-| X | Compare diplomatic mission and religious founding. | Test an alliance report for origin. |
-| Y | Join pass and port by stages. | Trace another sea link. |
-| Z | Separate founding from transmission using community history. | Check Qin against both periods. |
-| AA | Stop the envoy before tracing cargo onward. | Trace a relay through Parthia. |
+| A | [[s04-P51-10]] | 11 |
+| B | [[s04-P51-12]] | 13 |
+| C | [[s04-P51-64]] | 14 |
+| D | [[s04-P51-15]] | 16 |
+| E | [[s04-P51-17]] | 18 |
+| F | [[s04-P51-19]] | 20 |
+| G | [[s04-P51-21]] | 22 |
+| H | [[s04-P51-23]] | 24 |
+| I | [[s04-P51-25]] | 26 |
+| J | [[s04-P51-6]] | 27 |
+| K | [[s04-P51-28]] | 29 |
+| L | [[s04-P51-30]] | 31 |
+| M | [[s04-P51-32]] | 33 |
+| N | [[s04-P51-34]] | 35 |
+| O | [[s04-P51-36]] | 37 |
+| P | [[s04-P51-38]] | 39 |
+| Q | [[s04-P51-40]] | 41 |
+| R | [[s04-P51-42]] | 43 |
+| S | [[s04-P51-44]] | 45 |
+| T | [[s04-P51-46]] | 47 |
+| U | [[s04-P51-5]] | 48 |
+| V | [[s04-P51-49]] | 50 |
+| W | [[s04-P51-51]] | 52 |
+| X | [[s04-P51-53]] | 54 |
+| Y | [[s04-P51-55]] | 56 |
+| Z | [[s04-P51-57]] | 58 |
+| AA | [[s04-P51-59]] | 60 |
+| E49 | [[s04-P51-2]] | 61 |
+| None | [[s04-P51-65]] | |
 
 <div class="revision-back">
 <h2>My revision</h2>
