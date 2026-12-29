@@ -526,7 +526,7 @@ What each card or record shows, and how the task differs from practice. These ar
 
 - s03-map: Plan of Boston; Thomas Hyde Page; 1770s; Historic map image and calibration. [Plan of Boston](https://www.loc.gov/item/gm71000620/). Rights: public domain. Status: browser check. 403 on 2026-11-24. One alternate government source also returned 403. No blocked image downloaded. Text schematic fallback does not establish historic-map reading.
 
-- s03-map-alt: Boston map figure 10; US Geological Survey; Bulletin 1476; Alternate historic map reproduction. [Boston map figure 10](https://pubs.usgs.gov/bul/1476/report.pdf). Rights: public domain. Status: browser check. 403 on 2026-11-24. One alternate government source also returned 403. No blocked image downloaded. Text schematic fallback does not establish historic-map reading.
+- s03-map-alt: Boston map figure 10; US Geological Survey; Bulletin 1476; Alternate historic map reproduction. [Boston map figure 10](https://pubs.usgs.gov/bul/1476/report.pdf). Rights: public domain. Status: checked 2026-12-28. Lieutenant Page, 1775, printed page 46, continued on the next page. No image downloaded. Text schematic fallback does not establish historic-map reading.
 
 ## Review points
 

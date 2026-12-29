@@ -31,3 +31,34 @@ when,course,day,column,scope_value,proposed
 2026-12-26 21:51:16,english-language-development-grades-k-to-2,295,retrieves,,g1-ss-inform
 2026-12-26 22:31:57,english-language-development-grades-k-to-2,292,assess,,end
 2026-12-27 00:53:18,english-language-development-grades-k-to-2,292,assess,,observe
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,299,retrieves,,g1-sc-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,301,retrieves,,k-ma-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,302,retrieves,,k-ma-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,303,retrieves,,k-ma-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,304,retrieves,,g1-ss-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,305,retrieves,,k-ma-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,306,retrieves,,g1-ss-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,307,skills,g1-ma-inform,g1-ma-inform; g1-si-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,308,skills,g1-ma-inform,g1-ma-inform; g1-si-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,308,retrieves,,g1-si-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,309,retrieves,,g1-ss-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,310,retrieves,,g1-sc-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,311,skills,g1-ma-inform,g1-ma-inform; g1-si-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,311,retrieves,,g1-ss-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,312,retrieves,,g1-ss-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,313,retrieves,,g1-sc-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,314,retrieves,,k-ma-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,315,retrieves,,g1-ss-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,316,retrieves,,k-ma-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,317,skills,g1-ma-inform,g1-ma-inform; g1-si-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,317,codes,WIDA.ELD-MA.1.Inform.Interpretive; WIDA.ELD-MA.1.Inform.Expressive,WIDA.ELD-MA.1.Inform.Interpretive; WIDA.ELD-MA.1.Inform.Expressive; ~WIDA.ELD-SI.K-3.Argue; ~WIDA.ELD-SI.K-3.Argue; ~WIDA.ELD-SI.K-3.Argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,317,assess,,observe
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,317,retrieves,,g1-ss-inform
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,318,skills,g1-ma-inform,g1-ma-inform; g1-si-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,319,skills,g1-ma-inform,g1-ma-inform; g1-si-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,320,skills,g1-ma-inform,g1-ma-inform; g1-si-argue
+2026-12-27 18:11:20,english-language-development-grades-k-to-2,320,retrieves,,g1-ss-argue
+2026-12-27 18:47:21,english-language-development-grades-k-to-2,317,codes,WIDA.ELD-MA.1.Inform.Interpretive; WIDA.ELD-MA.1.Inform.Expressive,WIDA.ELD-MA.1.Inform.Expressive; ~WIDA.ELD-SI.K-3.Argue
+2026-12-27 18:47:21,english-language-development-grades-k-to-2,317,assess,,end
+2026-12-28 02:21:49,english-language-development-grades-k-to-2,336,assess,,observe
+2026-12-28 02:51:21,english-language-development-grades-k-to-2,336,assess,,end

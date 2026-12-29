@@ -10,15 +10,15 @@ teacher_note: Read legal passages and glosses aloud. Say that invented events ar
 
 Student number ______
 
-**Convention plan for the public, 1787.** I assigns federal lawmaking powers granted here to Congress. Both chambers pass a bill before presenting it to the President. II gives the President executive power and requires faithful execution. III gives judicial power to federal courts and limits which cases start in the Supreme Court.
+**Convention, 1787. Plan for the public. Curio Class paraphrases of public domain texts.** I assigns Congress specified legislative powers. Both chambers pass a bill before presenting it to the President. II grants presidential executive power and requires faithful execution. III gives judicial power to federal courts and limits which cases start in the Supreme Court.
 
-**Marshall for the Supreme Court, Marbury v. Madison, 1803.** Explaining the judgment, the Court recognized a right to the commission. It refused to apply a statute as extending original jurisdiction beyond Article III.
+**Marshall for the Supreme Court, Marbury v. Madison, 1803.** Explaining its judgment to the parties, the Court recognized a right to the commission. It refused to apply a statute as extending original jurisdiction beyond Article III.
 
-**Clinton v. City of New York, 1998.** Supreme Court opinions for the parties and public on presidential cancellation of parts of a signed law. Public domain excerpts.
+**Clinton v. City of New York, 1998.** Justices explain presidential cancellation to parties and public. Quoted excerpts are public domain.
 
-Stevens, majority. The cancellations were the “functional equivalent of partial repeals of Acts of Congress” outside the required lawmaking process. Repeal means undo a law.
+Stevens, majority. Canceling parts of a signed law was the “functional equivalent of partial repeals of Acts of Congress” outside the required lawmaking process. Repeal means undo a law.
 
-Breyer, dissenting on this issue. He cited “the long history of Presidential discretion in the budgetary context” in defending authority Congress had granted. Discretion means room to choose.
+Breyer, dissenting on this issue. He cited “the long history of Presidential discretion in the budgetary context” to defend Congress’s grant. Discretion means room to choose.
 
 | Source | Maker and aim | Detail | Link to claim |
 |---|---|---|---|
@@ -28,6 +28,8 @@ Breyer, dissenting on this issue. He cited “the long history of Presidential d
 | Clinton dissent | __________ | __________ | __________ |
 
 Claim ______   Check ______   Strong objection ______
+
+Practice only. What can you grant? What still needs evidence?
 
 Concession ______   Answer ______   Limit on conclusion ______
 
