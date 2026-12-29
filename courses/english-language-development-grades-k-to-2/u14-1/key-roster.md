@@ -40,7 +40,7 @@ For each missed letter model the contrast, then give a changed try and a differe
 
 ## Visits in short periods
 
-Keep the library map, raised mat, loose arrow, record and roster private. Before visits, keep the map hidden. Say “Start with the topic. Link three different facts about what you see.” At 5 and 6 add “Make one an example. Check my answer back before moving.” Keep only the bank at 1 and 2. Stage the next speaker out of earshot with a clear route. Hear each child once for 105 seconds. Swap absences with later bookings. Keep answers private until all visits finish.
+Keep the library map, raised mat, loose arrow, record and roster private. Before visits, keep the map hidden. Say “Start with the topic. Link three different facts, one from each picture.” At 5 and 6 add “Make one an example. Check my answer back before moving.” Keep only the bank at 1 and 2. Stage the next speaker out of earshot with a clear route. Hear each child once for 105 seconds. Swap absences with later bookings. Keep answers private until all visits finish.
 
 Book separate private appointments immediately after the short classes on 335 and 336. Confirm these blocks before scheduling or refer the calendar to the lead. On 335 hear names 1 to 6 in 12 minutes and on 336 names 7 to 13 in 14 minutes. Use the first 15 seconds for common directions and 15 between visits. Call one child at a time. On 337 hear 14 to 18 in ten writing minutes and on 338 hear 19 to 27 in seventeen. Allow 15 seconds between visits on 337 and nine on 338. Pause writing only for the visit. Hear 28 to 30 on 339. Use the separate makeup appointment for overflow.
 

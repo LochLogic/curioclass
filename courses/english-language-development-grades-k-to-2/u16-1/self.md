@@ -3,9 +3,9 @@ piece: blank
 course: english-language-development-grades-k-to-2
 unit: 16.1
 stretch: 16
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Read all labels. Use a ring to keep or a dot to fix. Keep the marked copy at home and supply a clean one on 377.
+teacher_note: Read the labels. Ring to keep or dot to fix. Keep marked copies at home. Use clean icons on 377 and for makeup on 378.
 ---
 # My check
 

@@ -15,6 +15,6 @@ Frederick Douglass, Narrative, chapter VII, 1845. Public domain. He recalls chil
 
 2. “The plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street. As many of these as I could, I converted into teachers. With their kindly aid, obtained at different times and in different places, I finally succeeded in learning to read. When I was sent of errands, I always took my book with me, and by going one part of my errand quickly, I found time to get a lesson before my return.”
 
-Mark the obstacle and a verb showing initiative. How does one phrase change the meaning of the whole account? Write your claim ___.
+Mark the obstacle and a verb showing initiative. Connect a phrase about the errand to the restriction in passage 1. Write your claim ___.
 
 For tomorrow choose Stono, Haiti, Turner, the Underground Railroad or everyday resistance ___.

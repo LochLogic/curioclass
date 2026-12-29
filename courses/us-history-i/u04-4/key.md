@@ -28,12 +28,12 @@ Accept equivalent evidence. Error Y shows this response: Writing automatically e
 
 ## s04-X63
 
-a. Both accounts describe seizing weapons from storage. Neither establishes each person’s intent or independence of the reports. b. Both put abolition into public policy at different stages. Neither proves enforcement in every district. c. Turner links Hark to preparations and the court treats Hark as involved. The conviction alone cannot verify the meal or Hark’s reasons. d. Both locate a safety check at the box by knocking, from inside and outside. They cannot establish what happened at each earlier stop. e. The Maryland gathering was broken up and Virginia law authorized interference with group instruction. Neither demonstrates how often such intervention succeeded.
+a. Both report taking weapons from storage. Lieutenant Governor Bull reports a store break-in to British authorities. An unidentified official mentions warehouse powder. Did they share informants? b. Both date northern emancipation to August 1793. Sonthonax grants freedom in Article II. The later history traces abolition from the north to other regions. How was the decree enforced locally? c. Both place Hark at Dr. Blunt’s. Turner, through Gray, describes Hark firing in the yard. Prosecution witness Ridley reports Hark’s admission of going there. Was Hark really testing whether anyone was home? d. Both describe a knock on the box. Brown heard it from inside. Still’s aid account describes McKim tapping the lid from outside. Where, if anywhere, had the box stopped earlier? e. Both describe Johnson leaving despite Wheeler’s objections. Johnson recalls choosing to leave with her son. Williamson recalls helping her rise and seeing her go ashore. What had she planned before boarding?
 
-Accept equivalent evidence. Error K shows this response: Two accounts prove every motive.
+Require a precise agreement with a detail from each record, a supported contrast in perspective or access to information and a specific open question. Accept equivalent evidence. On a, do not assume either official saw the seizure or had independent informants. Error K shows this response: Two accounts prove every motive.
 
 ## s04-X64
 
-The log places both guests there that night. They reached shelter together, without confirmation of every earlier step or motive.
+The May 6 log lists Ruth and Eli in one arriving party. That supports their reaching the safe house together that evening. It cannot confirm earlier travel together or either person’s motive.
 
 Accept equivalent evidence. Error V shows this response: There are two papers. Error H shows this response: The log confirms every motive.

@@ -1716,6 +1716,7 @@ computer-science-grade-3,4,key,2026-12-28,pass,yes,docs/reviews/computer-science
 us-history-i,C,key,2026-12-28,pass,yes,docs/reviews/us-history-i/key-read-uC-20261228-a.md,us-history-i-uc-20261228-1,
 social-and-emotional-learning-grades-k-to-2,C,key,2026-12-28,fail,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-uC-20261228-a.md,social-and-emotional-learning-grades-k-to-2-uc-20261228-1,not settled: sC-E1162
 social-and-emotional-learning-grades-k-to-2,11,key,2026-12-28,incomplete,no,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u11-20261228-b.md,social-and-emotional-learning-grades-k-to-2-u11-20261228-1,answer seen before reveal: s11-ET
+social-and-emotional-learning-grades-k-to-2,13,key,2026-12-28,fail,partial,docs/reviews/social-and-emotional-learning-grades-k-to-2/answer-key-social-and-emotional-learning-grades-k-to-2-u13-2026-12-25.md,social-and-emotional-learning-grades-k-to-2-u13-20261228-1,"not settled: s13-E1b; answer seen before reveal: s13-E3a, s13-E3d, s13-X132; not solved: s13-ET1a1, s13-ET1a2, s13-ET1b1, s13-ET1b2, s13-ETrial, s13-X134, s13-X136h"
 social-and-emotional-learning-grades-k-to-2,11,key,2026-12-28,pass,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u11-20261228-c.md,social-and-emotional-learning-grades-k-to-2-u11-20261228-1,
 library-and-research-skills-grade-4,C,key,2026-12-28,pass,yes,docs/reviews/library-and-research-skills-grade-4/key-read-uC-20261228-b.md,library-and-research-skills-grade-4-uc-20261228-1,
 computer-science-grade-3,4,key,2026-12-28,pass,yes,docs/reviews/computer-science-grade-3/key-read-u4-20261228-b.md,computer-science-grade-3-u04-20261228-1,
@@ -1724,6 +1725,7 @@ physical-education-grades-k-to-2,22,key,2026-12-28,incomplete,yes,docs/reviews/p
 civics-government-and-civic-life,4,key,2026-12-28,pass,yes,docs/reviews/civics-government-and-civic-life/answer-key-civics-government-and-civic-life-u04-2026-12-25.md,civics-government-and-civic-life-u04-20261228-1,
 world-geography-and-ancient-civilizations-ii,5,key,2026-12-29,fail,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/answer-key-world-geography-and-ancient-civilizations-ii-u05-2026-12-25.md,world-geography-and-ancient-civilizations-ii-u05-20261229-1,"not settled: s05-E2b, s05-E2g, s05-ECa, s05-EIa, s05-EIb"
 computer-science-grade-4,1,key,2026-12-28,incomplete,yes,docs/reviews/computer-science-grade-4/answer-key-computer-science-grade-4-u01-2026-12-28.md,computer-science-grade-4-u01-20261228-1,"not solved: s01-E1, s01-R1, s01-X1"
+library-and-research-skills-grade-5,1,key,2026-12-28,incomplete,partial,docs/reviews/library-and-research-skills-grade-5/answer-key-library-and-research-skills-grade-5-u01-2026-12-28.md,library-and-research-skills-grade-5-u01-20261228-1,answer seen before reveal: s01-X6d
 world-history-ii,3,key,2026-12-28,fail,partial,docs/reviews/world-history-ii/answer-key-world-history-ii-u03-2026-12-25.md,world-history-ii-u03-20261228-1,"not settled: s03-E3c; answer seen before reveal: s03-E6e, s03-E7, s03-X31, s03-X34, s03-X36"
 social-and-emotional-learning-grades-k-to-2,C,key,2026-12-28,pass,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-uC-20261228-b.md,social-and-emotional-learning-grades-k-to-2-uc-20261228-1,
 world-history-i,7,key,2026-12-29,fail,partial,docs/reviews/world-history-i/answer-key-world-history-i-u07-2026-12-25.md,world-history-i-u07-20261229-1,"not settled: s07-A3, s07-A5; answer seen before reveal: s07-A1, s07-A2, s07-A3, s07-A4, s07-A4b, s07-A5, s07-A6, s07-A7, s07-A8, s07-P100, s07-X102, s07-X103, s07-X104, s07-X106, s07-X94, s07-X95, s07-X96, s07-X98, s07-X99; not solved: s07-X109"
@@ -1735,3 +1737,74 @@ world-history-i,7,key,2026-12-29,incomplete,yes,docs/reviews/world-history-i/key
 world-history-i,7,key,2026-12-29,pass,yes,docs/reviews/world-history-i/key-read-u7-20261229-b.md,world-history-i-u07-20261229-3,
 world-history-ii,3,key,2026-12-29,pass,yes,docs/reviews/world-history-ii/key-read-u3-20261229-b.md,world-history-ii-u03-20261229-2,
 world-geography-and-ancient-civilizations-ii,5,key,2026-12-29,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u5-20261229-b.md,world-geography-and-ancient-civilizations-ii-u05-20261229-2,
+civics-government-and-civic-life,4,key,2026-12-29,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-u4-20261229-a.md,civics-government-and-civic-life-u04-20261229-1,
+computer-science-grade-4,1,key,2026-12-29,pass,yes,docs/reviews/computer-science-grade-4/key-read-u1-20261229-a.md,computer-science-grade-4-u01-20261229-1,
+english-language-development-grades-k-to-2,15,key,2026-12-29,pass,yes,docs/reviews/english-language-development-grades-k-to-2/key-read-u15-20261229-a.md,english-language-development-grades-k-to-2-u15-20261229-1,
+social-and-emotional-learning-grades-k-to-2,13,key,2026-12-29,incomplete,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u13-20261229-a.md,social-and-emotional-learning-grades-k-to-2-u13-20261229-1,
+social-and-emotional-learning-grades-k-to-2,13,key,2026-12-29,fail,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u13-20261229-b.md,social-and-emotional-learning-grades-k-to-2-u13-20261229-2,"not settled: s13-ET1a2, s13-ET1b2"
+social-and-emotional-learning-grades-k-to-2,13,key,2026-12-29,incomplete,no,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u13-20261229-c.md,social-and-emotional-learning-grades-k-to-2-u13-20261229-3,answer seen before reveal: s13-X134
+social-and-emotional-learning-grades-k-to-2,13,key,2026-12-29,fail,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u13-20261229-e.md,social-and-emotional-learning-grades-k-to-2-u13-20261229-4,not settled: s13-X134
+social-and-emotional-learning-grades-k-to-2,13,key,2026-12-29,incomplete,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u13-20261229-d.md,social-and-emotional-learning-grades-k-to-2-u13-20261229-5,
+world-history-i,7,key,2026-12-29,pass,yes,docs/reviews/world-history-i/key-read-u7-20261229-e.md,world-history-i-u07-20261229-1,
+social-and-emotional-learning-grades-k-to-2,13,key,2026-12-29,incomplete,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u13-20261229-f.md,social-and-emotional-learning-grades-k-to-2-u13-20261229-6,
+social-and-emotional-learning-grades-k-to-2,13,key,2026-12-29,pass,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u13-20261229-g.md,social-and-emotional-learning-grades-k-to-2-u13-20261229-7,
+english-language-development-grades-k-to-2,16,key,2026-12-29,fail,yes,docs/reviews/english-language-development-grades-k-to-2/key-read-u16-20261229-a.md,english-language-development-grades-k-to-2-u16-20261229-1,not settled: s16-X372
+english-language-development-grades-k-to-2,16,key,2026-12-29,incomplete,yes,docs/reviews/english-language-development-grades-k-to-2/key-read-u16-20261229-d.md,english-language-development-grades-k-to-2-u16-20261229-2,
+english-language-development-grades-k-to-2,16,key,2026-12-29,incomplete,yes,docs/reviews/english-language-development-grades-k-to-2/key-read-u16-20261229-c.md,english-language-development-grades-k-to-2-u16-20261229-3,
+english-language-development-grades-k-to-2,16,key,2026-12-29,pass,yes,docs/reviews/english-language-development-grades-k-to-2/key-read-u16-20261229-b.md,english-language-development-grades-k-to-2-u16-20261229-4,
+social-and-emotional-learning-grades-k-to-2,13,key,2026-12-29,pass,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u13-20261229-h.md,social-and-emotional-learning-grades-k-to-2-u13-20261229-8,
+chemistry,1,key,2026-12-29,fail,yes,docs/reviews/chemistry/key-read-u1-20261229-a.md,chemistry-u01-20261229-1,not settled: s01-E3
+chemistry,1,key,2026-12-29,pass,yes,docs/reviews/chemistry/key-read-u1-20261229-b.md,chemistry-u01-20261229-2,
+world-history-i,6,key,2026-12-29,fail,yes,docs/reviews/world-history-i/key-read-u6-20261229-a.md,world-history-i-u06-20261229-1,not settled: s06-R1
+world-history-i,6,key,2026-12-29,pass,yes,docs/reviews/world-history-i/key-read-u6-20261229-b.md,world-history-i-u06-20261229-2,
+library-and-research-skills-grade-4,C,key,2026-12-29,fail,yes,docs/reviews/library-and-research-skills-grade-4/key-read-uC-20261229-a.md,library-and-research-skills-grade-4-uc-20261229-1,"not settled: sC-E29-2, sC-X30a, sC-X30e"
+library-and-research-skills-grade-4,C,key,2026-12-29,pass,yes,docs/reviews/library-and-research-skills-grade-4/key-read-uC-20261229-b.md,library-and-research-skills-grade-4-uc-20261229-2,
+english-language-development-grades-k-to-2,14,key,2026-12-29,incomplete,yes,docs/reviews/english-language-development-grades-k-to-2/key-read-u14-20261229-a.md,english-language-development-grades-k-to-2-u14-20261229-1,
+english-language-development-grades-k-to-2,14,key,2026-12-29,fail,yes,docs/reviews/english-language-development-grades-k-to-2/key-read-u14-20261229-b.md,english-language-development-grades-k-to-2-u14-20261229-2,not settled: s14-X336c
+english-language-development-grades-k-to-2,14,key,2026-12-29,pass,yes,docs/reviews/english-language-development-grades-k-to-2/key-read-u14-20261229-c.md,english-language-development-grades-k-to-2-u14-20261229-3,
+world-history-i,C,key,2026-12-29,pass,yes,docs/reviews/world-history-i/key-read-uC-20261229-a.md,world-history-i-uc-20261229-1,
+civics-government-and-civic-life,3,key,2026-12-29,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-u3-20261229-a.md,civics-government-and-civic-life-u03-20261229-1,
+civics-government-and-civic-life,C,key,2026-12-29,fail,yes,docs/reviews/civics-government-and-civic-life/key-read-uC-20261229-a.md,civics-government-and-civic-life-uc-20261229-1,not settled: sC-E49-10
+civics-government-and-civic-life,C,key,2026-12-29,incomplete,yes,docs/reviews/civics-government-and-civic-life/key-read-uC-20261229-c.md,civics-government-and-civic-life-uc-20261229-2,
+civics-government-and-civic-life,C,key,2026-12-29,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-uC-20261229-b.md,civics-government-and-civic-life-uc-20261229-3,
+biology,C,key,2026-12-29,fail,yes,docs/reviews/biology/key-read-uC-20261229-a.md,biology-uc-20261229-1,"not settled: c1-E45b, c1-R1"
+biology,C,key,2026-12-29,incomplete,yes,docs/reviews/biology/key-read-uC-20261229-b.md,biology-uc-20261229-2,
+biology,C,key,2026-12-29,pass,yes,docs/reviews/biology/key-read-uC-20261229-c.md,biology-uc-20261229-3,
+physical-education-grades-k-to-2,C,key,2026-12-29,incomplete,yes,docs/reviews/physical-education-grades-k-to-2/key-read-uC-20261229-a.md,physical-education-grades-k-to-2-uc-20261229-1,
+physical-education-grades-k-to-2,C,key,2026-12-29,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-uC-20261229-b.md,physical-education-grades-k-to-2-uc-20261229-2,
+physical-education-grades-k-to-2,C,key,2026-12-29,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-uC-20261229-c.md,physical-education-grades-k-to-2-uc-20261229-3,
+physical-education-grades-k-to-2,19,key,2026-12-29,fail,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u19-20261229-a.md,physical-education-grades-k-to-2-u19-20261229-1,not settled: s19-E3
+physical-education-grades-k-to-2,21,key,2026-12-29,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u21-20261229-a.md,physical-education-grades-k-to-2-u21-20261229-1,
+physical-education-grades-k-to-2,22,key,2026-12-29,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u22-20261229-a.md,physical-education-grades-k-to-2-u22-20261229-1,
+physical-education-grades-k-to-2,19,key,2026-12-29,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u19-20261229-b.md,physical-education-grades-k-to-2-u19-20261229-2,
+career-pathways-grades-9-to-12,3,key,2026-12-29,incomplete,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u3-20261229-a.md,career-pathways-grades-9-to-12-u03-20261229-1,
+career-pathways-grades-9-to-12,3,key,2026-12-29,fail,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u3-20261229-b.md,career-pathways-grades-9-to-12-u03-20261229-2,not settled: s03-Q4
+career-pathways-grades-9-to-12,3,key,2026-12-29,incomplete,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u3-20261229-c.md,career-pathways-grades-9-to-12-u03-20261229-3,
+career-pathways-grades-9-to-12,C,key,2026-12-29,fail,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-uC-20261229-a.md,career-pathways-grades-9-to-12-uc-20261229-1,not settled: sC-Q14
+career-pathways-grades-9-to-12,3,key,2026-12-29,pass,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u3-20261229-d.md,career-pathways-grades-9-to-12-u03-20261229-4,
+career-pathways-grades-9-to-12,C,key,2026-12-29,pass,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-uC-20261229-b.md,career-pathways-grades-9-to-12-uc-20261229-2,
+career-pathways-grades-9-to-12,4,key,2026-12-29,incomplete,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u4-20261229-a.md,career-pathways-grades-9-to-12-u04-20261229-1,
+career-pathways-grades-9-to-12,4,key,2026-12-29,incomplete,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u4-20261229-b.md,career-pathways-grades-9-to-12-u04-20261229-2,
+career-pathways-grades-9-to-12,6,key,2026-12-29,incomplete,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u6-20261229-a.md,career-pathways-grades-9-to-12-u06-20261229-1,
+career-pathways-grades-9-to-12,6,key,2026-12-29,incomplete,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u6-20261229-b.md,career-pathways-grades-9-to-12-u06-20261229-2,
+career-pathways-grades-9-to-12,6,key,2026-12-29,pass,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u6-20261229-c.md,career-pathways-grades-9-to-12-u06-20261229-3,
+world-history-ii,C,key,2026-12-29,pass,yes,docs/reviews/world-history-ii/key-read-uC-20261229-a.md,world-history-ii-uc-20261229-1,
+math-grade-6,C,key,2026-12-29,fail,yes,docs/reviews/math-grade-6/key-read-uC-20261229-a.md,math-grade-6-uc-20261229-1,not settled: sC-C80b
+math-grade-6,C,key,2026-12-29,pass,yes,docs/reviews/math-grade-6/key-read-uC-20261229-b.md,math-grade-6-uc-20261229-2,
+computer-science-grade-4,2,key,2026-12-29,incomplete,yes,docs/reviews/computer-science-grade-4/key-read-u2-20261229-a.md,computer-science-grade-4-u02-20261229-1,
+us-history-i,4,key,2026-12-29,incomplete,yes,docs/reviews/us-history-i/key-read-u4-20261229-a.md,us-history-i-u04-20261229-1,
+biology,7,key,2026-12-29,pass,yes,docs/reviews/biology/key-read-u7-20261229-a.md,biology-u07-20261229-1,
+biology,8,key,2026-12-29,incomplete,yes,docs/reviews/biology/key-read-u8-20261229-a.md,biology-u08-20261229-1,
+library-and-research-skills-grade-5,1,key,2026-12-29,pass,yes,docs/reviews/library-and-research-skills-grade-5/key-read-u1-20261229-z.md,library-and-research-skills-grade-5-u01-20261229-1,
+library-and-research-skills-grade-5,2,key,2026-12-29,pass,yes,docs/reviews/library-and-research-skills-grade-5/key-read-u2-20261229-a.md,library-and-research-skills-grade-5-u02-20261229-1,
+math-grade-6,6,key,2026-12-29,incomplete,yes,docs/reviews/math-grade-6/key-read-u6-20261229-a.md,math-grade-6-u06-20261229-1,
+math-grade-6,6,key,2026-12-29,incomplete,yes,docs/reviews/math-grade-6/key-read-u6-20261229-b.md,math-grade-6-u06-20261229-2,
+civics-government-and-civic-life,5,key,2026-12-29,incomplete,yes,docs/reviews/civics-government-and-civic-life/key-read-u5-20261229-a.md,civics-government-and-civic-life-u05-20261229-1,
+world-history-ii,4,key,2026-12-29,incomplete,yes,docs/reviews/world-history-ii/key-read-u4-20261229-a.md,world-history-ii-u04-20261229-1,
+physical-education-grades-k-to-2,a,plan,2026-12-29,pass,yes,docs/reviews/physical-education-grades-k-to-2/plan-read-physical-education-grades-k-to-2-a-2026-12-29.md,,
+math-grade-7,1,key,2026-12-29,fail,yes,docs/reviews/math-grade-7/key-read-u1-20261229-a.md,math-grade-7-u01-20261229-1,not settled: s01-X2
+social-and-emotional-learning-grades-k-to-2,14,key,2026-12-29,incomplete,yes,docs/reviews/social-and-emotional-learning-grades-k-to-2/key-read-u14-20261229-a.md,social-and-emotional-learning-grades-k-to-2-u14-20261229-1,
+math-grade-7,1,key,2026-12-29,incomplete,yes,docs/reviews/math-grade-7/key-read-u1-20261229-b.md,math-grade-7-u01-20261229-2,
+library-and-research-skills-grade-4,a,plan,2026-12-29,pass,yes,docs/reviews/library-and-research-skills-grade-4/plan-read-library-and-research-skills-grade-4-a-2026-12-29.md,,
+career-pathways-grades-9-to-12,a,plan,2026-12-29,pass,yes,docs/reviews/career-pathways-grades-9-to-12/plan-read-career-pathways-grades-9-to-12-a-2026-12-29.md,,
+computer-science-grade-3,a,plan,2026-12-29,pass,yes,docs/reviews/computer-science-grade-3/plan-read-computer-science-grade-3-a-2026-12-29.md,,

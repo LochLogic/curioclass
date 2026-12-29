@@ -3,7 +3,7 @@ piece: blank
 course: english-language-development-grades-k-to-2
 unit: 16.1
 stretch: 16
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Teacher key only. Keep out of sight.
 ---
@@ -19,4 +19,4 @@ For item 1 all entry points reconstruct the resource, action and use in order an
 
 For D, “This card is about clay. People use clay to make bricks. They make bricks” repeats one fact. After hearing the student, ask for another fact during response.
 
-Accommodations: repeat the same words, offer large print and accessible pictures or labels, and provide the student's usual communication support. Take down the student's words as said for the written response when a scribe is needed.
+Accommodations: repeat the same words, offer large print and accessible pictures or labels, and provide the student's usual communication support. Take down the student's words as said for the written response in a numbered teacher appointment outside talk visits. Follow Language record.

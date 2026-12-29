@@ -9,9 +9,9 @@ credit: ours
 
 s05-X64. A score alone cannot confer citizenship. The usual adult needs residence and other qualifications, application approval and an oath. A qualifying child can acquire citizenship at birth.
 
-s05-X65. Congress includes the House and Senate. Even a complete answer shows knowledge alone. Residence and other conditions still matter.
+s05-X65. Congress includes the House and Senate. Naming only the House leaves out a chamber. Even a complete answer shows knowledge alone. Residence and other conditions still matter.
 
-s05-X66. Due process protects this person. A lawful permanent resident may enlist if other requirements are met.
+s05-X66. Due process protects this person even without citizenship. A lawful permanent resident may enlist if other requirements are met.
 
 s05-X67. Before, civic. After, civic and political together.
 
@@ -19,7 +19,7 @@ s05-X68. Use the same published criteria for everyone. Before removal give reaso
 
 s05-X69. The vote shows public preference. It cannot erase protected expression. The city needs a lawful basis beyond dislike.
 
-s05-X70. The majority permits expression while limiting crowds for safe passage. Check pedestrian counts to justify the limit.
+s05-X70. The majority permits expression while limiting crowds for safe passage. Counts showing that crowds block the path could justify the limit.
 
 s05-X71. The order favors equal access and some deliveries occurred. Without eligible districts and needs we cannot judge equal reach.
 
