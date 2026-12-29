@@ -23,7 +23,15 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 
 **A4.** Readers and resources describes humanists studying classical texts and human abilities. Medici money sustained libraries. Chrysoloras taught Greek in Florence in 1397. Erasmus compared Greek texts for a Christian edition. Makers and audiences traces Dürer’s journeys from northern Europe to Italy.
 
-**A4b.** Makers and audiences. Study the clue for your missed work. Close this strip before recalling the maker. Dürer engraved Melencolia I. Christine’s city includes women rulers. Leonardo drew breathing tubes. Erasmus wrote in Folly’s voice. Michelangelo carved David.
+**A4b.** A plate engraved in 1514 could produce many copies of *Melencolia I*.
+
+**A4b.** Women who ruled kingdoms appear as residents of an imagined community in a book written in France around 1405.
+
+**A4b.** Two tubes connect a diver’s hood to a float at the surface in a notebook sketch.
+
+**A4b.** In *Praise of Folly*, the speaker mocks scholars whose arguments are harder to follow than a maze.
+
+**A4b.** The artist carved *David* in Florence and worked in the Sistine Chapel in Rome.
 
 **A5, ideas.** Claims and circulation and Beliefs and jurisdiction. Luther emphasized faith and scripture and questioned promises about indulgence letters. Calvin emphasized God’s prior choice concerning salvation. Geneva regulated conduct.
 
@@ -31,6 +39,6 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 
 **A6.** Policy and purpose and Trent, session 23. Trent affirmed faith and works and required support for students under bishops. Loyola emphasized disciplined reflection. His companions offered service wherever the pope sent them. Jesuits taught in schools and missions.
 
-**A7.** Authority and conflict, Dated cases and Parliament. The crown gained church authority in 1534. English recusants faced penalties. Speyer prescribed death for adult baptism. Guise’s forces attacked worshippers amid noble rivalry. Philip sent his fleet amid disputes over English aid to Spain’s opponents and religious divisions.
+**A7.** Authority and conflict, Dated cases and Parliament. In 1534 England’s crown gained church authority. Recusants faced penalties. In 1529 the imperial assembly at Speyer prescribed death for giving or receiving what authorities called a second baptism. Guise’s forces attacked worshippers amid noble rivalry. Philip sent his fleet amid religious disputes and English aid to Spain’s opponents.
 
 **A8.** Luther’s 1517 letter appeals to a bishop’s duty to teach the Gospel. The 1994 council declaration recalls that even some of Luther’s contemporaries rejected his attacks on Jews. Its authors describe the responsibility of bearing his name.
