@@ -23,7 +23,7 @@ e. Conscience, Fuller, 1845
 
 Which earlier record supports the historian’s statement about schooling in inquiry b? Mark its entry number.
 
-Keep three primary records and scholarly context. Add or substitute a missing voice. Cite maker, title, year and line.
+Keep three primary records and scholarly context. Add or substitute a missing voice. Cite maker, title, year and entry.
 
 | Origin | Purpose | Use | Limit |
 |---|---|---|---|

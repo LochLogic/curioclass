@@ -17,6 +17,6 @@ Harriet Hanson Robinson, Loom and Spindle, 1898. She recalls Lowell workers walk
 * Underground Railroad. People seeking freedom arranged escapes, sometimes with organized help.
 * Everyday resistance. Enslaved people challenged controls on learning.
 
-Read one file. Write a question, locate two details, and begin a claim about action under constraint. Cite maker, date and line. Keep the context for tomorrow.
+Read one file. Write a question, locate two details, and begin a claim about action under constraint. Cite maker, date and letter. Keep the context for tomorrow.
 
 Optional frame for overlapping evidence. Both record ___. Only ___ could observe ___. Use only what the sources support.

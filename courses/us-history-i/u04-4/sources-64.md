@@ -9,7 +9,7 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 Invented for practice. A class gave the archive three notebooks. A caption says the class wanted fame. Cross out anything unsupported.
 
-On separate paper complete your 300 to 450 word investigation. State your question. Situate a claim about a condition of enslavement and how people acted. Use two primary records and the context account. Cite specific lines. Explain the agreement and whether one depends on the other. Identify a limit on your conclusion.
+On separate paper complete your 300 to 450 word investigation. State your question. Situate a claim about a condition of enslavement and how people acted. Use two primary records and the context account. Cite maker, work, date and letter. Explain the agreement and whether one depends on the other. Identify a limit on your conclusion.
 
 Mark your strongest detail and bracket the narrowest conclusion it warrants. Hand in this practice version.
 
