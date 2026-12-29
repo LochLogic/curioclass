@@ -8,11 +8,21 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # Which condition matters?
 
+<style>
+body.student table { break-inside: avoid; }
+body.student td { height: auto; line-height: 1.6; }
+body.student:not(.large) table { table-layout: fixed; }
+body.student:not(.large) th:nth-child(1) { width: 16%; }
+body.student:not(.large) th:nth-child(2) { width: 37%; }
+body.student:not(.large) th:nth-child(3) { width: 10%; }
+body.student:not(.large) th:nth-child(4) { width: 37%; }
+</style>
+
 Federal rules in brief
 
 Voting in federal elections requires citizenship and other qualifications. Eligible voters choose whether to vote.
 
-A qualified citizen summoned for federal jury service must respond. A trial juror weighs evidence if selected.
+Federal jurors must be US citizens and meet other qualifications. Those summoned must respond unless excused. Selected trial jurors weigh evidence.
 
 Congress has age and citizenship requirements. The House minimum age is 25 and the Senate minimum is 30. The presidency requires natural born citizenship, age 35 and fourteen years of US residence.
 
@@ -28,22 +38,32 @@ Invented for practice. This classroom tax is due on taxable income above $800. A
 
 1. An eligible voter fears a fine for skipping a federal election.
 2. A qualified citizen thinks a federal summons means selection for trial.
-3. A permanent resident owes tax under the same rule on $900 taxable income.
+3. A permanent resident has $900 in taxable income under the same classroom rule and cannot vote.
 4. A citizen aged 28 asks to take the Senate oath today.
-5. A recruit asks about language requirements.
+5. A lawful permanent resident who is not a citizen wants to volunteer for military service. Other qualifications have not been checked.
 6. A columnist criticizes policy.
 7. An owner contests a government seizure.
 
-Correct claims 1 and 2 in the chart. Give each condition, type and purpose. Support a shared duty with its rule and facts. How could a petition or protest influence an official?
+Correct claims 1 and 2 in the chart. Give each condition, type and purpose. For type write R (right), C (choice), D (duty) or Q (qualification). Support a shared duty with its rule and facts. How could a petition or protest influence an official?
 
 Try “The rule applies when ___.”
 
 | File | Condition | Type | Purpose |
 |---|---|---|---|
-| 1 Ballot | ________ | ________ | ________ |
-| 2 Summons | ________ | ________ | ________ |
-| 3 Tax | ________ | ________ | ________ |
-| 4 Office | ________ | ________ | ________ |
-| 5 Service | ________ | ________ | ________ |
-| 6 Column | ________ | ________ | ________ |
-| 7 Seizure | ________ | ________ | ________ |
+| 1 Ballot | ___________________<br>___________________<br>___________________ | ___ | ___________________<br>___________________<br>___________________ |
+| 2 Summons | ___________________<br>___________________<br>___________________ | ___ | ___________________<br>___________________<br>___________________ |
+| 3 Tax | ___________________<br>___________________ | ___ | ___________________<br>___________________ |
+| 4 Office | ___________________<br>___________________ | ___ | ___________________<br>___________________ |
+| 5 Service | ___________________<br>___________________ | ___ | ___________________<br>___________________ |
+| 6 Column | ___________________<br>___________________ | ___ | ___________________<br>___________________ |
+| 7 Seizure | ___________________<br>___________________ | ___ | ___________________<br>___________________ |
+
+Shared duty and influence
+
+________________________________________________________________
+
+________________________________________________________________
+
+________________________________________________________________
+
+________________________________________________________________
