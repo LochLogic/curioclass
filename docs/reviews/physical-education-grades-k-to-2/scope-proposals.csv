@@ -50,3 +50,13 @@ when,course,day,column,scope_value,proposed
 2026-12-28 00:21:50,physical-education-grades-k-to-2,217,assess,,observe
 2026-12-28 03:06:27,physical-education-grades-k-to-2,223,assess,,observe
 2026-12-28 03:28:19,physical-education-grades-k-to-2,223,assess,,observe
+2026-12-28 18:04:05,physical-education-grades-k-to-2,229,retrieves,,k-own-space
+2026-12-28 18:04:05,physical-education-grades-k-to-2,230,retrieves,,k-equipment-safe
+2026-12-28 18:04:05,physical-education-grades-k-to-2,231,assess,,observe
+2026-12-28 18:04:05,physical-education-grades-k-to-2,231,retrieves,,k-share-space
+2026-12-28 18:04:05,physical-education-grades-k-to-2,232,retrieves,,k-in-place
+2026-12-28 18:04:05,physical-education-grades-k-to-2,233,retrieves,,k-own-space
+2026-12-28 18:04:05,physical-education-grades-k-to-2,236,retrieves,,g2-goals
+2026-12-28 18:04:05,physical-education-grades-k-to-2,237,retrieves,,k-share-space
+2026-12-28 18:04:05,physical-education-grades-k-to-2,240,retrieves,,k-balance
+2026-12-28 18:33:00,physical-education-grades-k-to-2,231,assess,,observe

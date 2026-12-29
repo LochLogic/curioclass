@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 5.3
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Clean copy for days 59 and 61. Read credits neutrally. Keep unmarked.
+teacher_note: Clean copy for days 59, 61 and 62. Read credits neutrally. Keep unmarked.
 ---
 # Curio Class reconstructions
 
@@ -36,7 +36,7 @@ d Mauryan Ashoka, third century BCE. Post-Kalinga restraint, Buddhist teachers. 
 
 e Varna ideals, changing birth groups (jatis), occupational exclusion. Untouchability banned 1950. Dalit resistance continues. Egypt, ranked occupations.
 
-f Sanchi mound before CE, Ajanta paintings across eras, iron pillar, Aryabhata astronomy around 500 CE, evolving decimal zero. Babylonian sky observations, base-sixty positions.
+f Sanchi mound before 1 CE. CE dates • 5th-century Ajanta paintings, iron-pillar inscription script. Aryabhata astronomy 499. Decimal places, zero arithmetic by 7th century. Babylonia • base-sixty place markers around 400 BCE, astronomical diary 323 BCE.
 
 g Oases, passes, desert costs, demand. Seasonal winds, ports, East Africa, Western Asia, Mediterranean links. Explain profit. Mesopotamian riverboats.
 

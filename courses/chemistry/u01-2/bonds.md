@@ -26,8 +26,12 @@ CH₄ has one carbon sharing one pair with each of four hydrogens. Combustion me
 
 ## Pair counts
 
-N and N, five outer electrons each ____________
+N and N, five outer electrons each
 
-O and O, six outer electrons each ____________
+{small}
 
-Replace the lines in H–O–H with paired dots. ____________
+O and O, six outer electrons each
+
+{small}
+
+H–O–H. Draw this one in your notebook.

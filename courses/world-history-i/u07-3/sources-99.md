@@ -7,13 +7,15 @@ credit: Curio Class. Original text. See the credited sources in the unit registe
 ---
 # Readers and resources
 
+<style>body.student {font-size:12pt;line-height:1.28}</style>
+
 Invented. A monastery holds a copy in 1420 and lends it to a teacher in 1421. Mark its first holder.
 
 ## Two paths
 
 Medieval translators brought philosophical writing in Arabic into Latin. Scholars writing in Arabic had translated and extended earlier Greek thought. Stanford philosophy history.
 
-In 1397 Manuel Chrysoloras, a Byzantine scholar, began teaching Greek in Florence. History of Greek teaching in Renaissance Italy.
+In 1396 a student studied Greek with Manuel Chrysoloras in Byzantine Constantinople. In 1397 Chrysoloras began teaching Greek in Florence. History of Greek teaching in Renaissance Italy.
 
 ## Who gained access?
 
@@ -23,5 +25,5 @@ In the 1500s Erasmus studied Greek wording to prepare an edition of a Christian 
 
 | Resource | What continued? | What changed for a reader? |
 |---|---|---|
-| ______ | ______ | ______ |
-| ______ | ______ | ______ |
+| <br><br><br><br> | <br><br><br><br> | <br><br><br><br> |
+| <br><br><br><br> | <br><br><br><br> | <br><br><br><br> |
