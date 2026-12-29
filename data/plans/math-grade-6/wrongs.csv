@@ -1183,7 +1183,7 @@ s06-P108-9,Two new dots,,,x,Adds two instead of doubling.
 s06-P109-1,75/10,F(75;10),15/2,x,Uses tenths instead of hundredths.
 s06-P109-2,3.742,(837+2905)/1000,3.742,x,Aligns final figures instead of decimal points.
 s06-P109-3,2,F(2;3)*3,2,M,Multiplies the fraction by three.
-s06-P109-4,8/11 for the first,96/(12*11),8/11,x,Multiplies the divisor by three first.
+s06-P109-4,8/11 for the first,96/(12*11),8/11,x,Multiplies the divisor by eleven before dividing.
 s06-P109-5,324 square centimeters,18*18,324,N,Squares the face count too.
 s06-P109-6,31.36 for the power,F(56;10)**2,784/25,N,Includes eight in the base.
 s06-P109-7,242,2*11*11,242,x,Repeats only the last factor.
@@ -1193,7 +1193,7 @@ s06-P109-10,3/2,F(3;4)*2,3/2,M,Doubles the base.
 s06-P109-11,8,19-(7+4),8,x,Groups the addition first.
 s06-P109-12,Six centimeters per edge,,,x,Treats the count as a measurement.
 s06-P110-1,27/100,F(9;10)*F(3;10),27/100,x,Multiplies by the divisor.
-s06-P110-2,9.816,,,x,Subtracts the smaller figure from the larger in each place.
+s06-P110-2,9.816,,,x,"Subtracts 3 from 12, then takes the larger digit minus the smaller in each decimal place without regrouping."
 s06-P110-3,2.4 cubic centimeters,3*F(8;10),12/5,M,Multiplies by the exponent.
 s06-P110-4,9/4 square centimeters,F(6;4)**2,9/4,N,Squares the product with six.
 s06-P110-5,9/4 cubic centimeters,3*F(3;4),9/4,M,Multiplies the edge by three.
