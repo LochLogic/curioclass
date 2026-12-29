@@ -159,8 +159,8 @@ ticket-66 4.5,66,66 67,private folder,student,courses/us-history-i/u04-5/ticket-
 ticket-67 4.5,67,67 68,private folder,student,courses/us-history-i/u04-5/ticket-67.md
 ticket-68 4.5,68,68 69,private folder,student,courses/us-history-i/u04-5/ticket-68.md
 ticket-69 4.5,69,69 71,private folder,student,courses/us-history-i/u04-5/ticket-69.md
-ticket-71 4.5,71,71,private folder,student,courses/us-history-i/u04-5/ticket-71.md
-insert-70 4.5,70,70,private folder,student,courses/us-history-i/u04-5/insert-70.md
+ticket-71 4.5,71,71,private folder,student,courses/us-history-i/u04-5/ticket-71.md | Stage with a written evidence prompt for private return on 72. Keep for a checked correction.
+insert-70 4.5,70,70 71,private folder,student,courses/us-history-i/u04-5/insert-70.md | Return both parts with the assessment.
 sources-51 4.1,51,51 52 53 68,private folder,student,courses/us-history-i/u04-1/sources-51.md
 sources-52 4.1,52,52 53 57 71,private folder,student,courses/us-history-i/u04-1/sources-52.md
 sources-53 4.1,53,53 54 58 63 68,private folder,student,courses/us-history-i/u04-1/sources-53.md | Day 58 uses the saved workers’ chart with a numbered movement continuation. Retain together for day 68.
@@ -192,11 +192,11 @@ research-e 4.4,63,63 64 68,private folder,student,courses/us-history-i/u04-4/res
 ticket-63-e 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticket-63-e.md | Prepare 30 learning sets in all so anyone can switch. Pair every file including spares with a matching folded ticket. Keep tickets in the teacher file until exit. Issue only the final choices.
 sources-64 4.4,64,64 65 68 70 71,teacher file,room,"courses/us-history-i/u04-4/sources-64.md | One room master. Use it as the reference for feedback labels at return, revision, scoring and results. Each student retains the five fields on the numbered resistance analysis."
 sources-65 4.5,65,65 66 69 71,private folder,student,courses/us-history-i/u04-5/sources-65.md
-sources-66 4.5,66,66 67 69,private folder,student,courses/us-history-i/u04-5/sources-66.md
-sources-67 4.5,67,67 69 71,private folder,student,courses/us-history-i/u04-5/sources-67.md
-sources-68 4.5,68,68,private folder,student,courses/us-history-i/u04-5/sources-68.md
-sources-69 4.5,69,69 71,private folder,student,courses/us-history-i/u04-5/sources-69.md
-sources-71 4.5,71,71,private folder,student,courses/us-history-i/u04-5/sources-71.md
+sources-66 4.5,66,66 67 69,teacher file,room,"courses/us-history-i/u04-5/sources-66.md | One room master. Retain numbered student work in folders, tour test, context locator and draft. Individual home and accessible copies."
+sources-67 4.5,67,67 69 71,teacher file,room,"courses/us-history-i/u04-5/sources-67.md | One room master. Retain numbered student work in folders, reader note, response and reform link. Individual home and accessible copies."
+sources-68 4.5,68,68,teacher file,room,"courses/us-history-i/u04-5/sources-68.md | One room master. Retain numbered student work in folders, comparison and closing judgment. Individual home and accessible copies."
+sources-69 4.5,69,69 71,teacher file,room,"courses/us-history-i/u04-5/sources-69.md | One room master. Retain numbered student work in folders, revision note and paper. Individual home and accessible copies."
+sources-71 4.5,71,71,teacher file,room,"courses/us-history-i/u04-5/sources-71.md | One room master. Retain numbered student work in folders, priority route notes. Individual home and accessible copies."
 opener 4.1,51,51 52 53 54,teacher file,room,courses/us-history-i/u04-1/opener.md
 key 4.1,51,51 52 53 54,teacher file,room,courses/us-history-i/u04-1/key.md
 opener 4.2,55,55 56 57,teacher file,room,"courses/us-history-i/u04-2/opener.md | Use the day 57 cases, including s04-P56-16, and the school-access recheck."
@@ -206,7 +206,7 @@ key 4.3,57,57 58 59,teacher file,room,"courses/us-history-i/u04-3/key.md | One p
 opener 4.4,60,60 61 62 63 64,teacher file,room,courses/us-history-i/u04-4/opener.md
 key 4.4,60,60 61 62 63 64,teacher file,room,courses/us-history-i/u04-4/key.md | One private copy. Exclude from student and home packets.
 opener 4.5,65,65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-5/opener.md
-key 4.5,65,65 66 67 68 69 70 71,private folder,student,courses/us-history-i/u04-5/key.md
+key 4.5,65,65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-5/key.md | One private teacher copy only. Exclude from student folders and home student packets.
 record 4.1,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-1/record.md
 unit 4 paper supplies,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 71,desk,student,"Pencil, loose paper, strip, timeline, private folder and half slips."
 unit 4 question board,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69,wall,room,Cover prompts before assessment. Use hand copies without a projector.
@@ -222,3 +222,12 @@ day 55 return,55,55 56,private folder,student,Return completed numbered s04-X55 
 returned day 56 slip,56,56 57,private folder,student,Return completed numbered s04-X56 with ticket-56 4.2 privately. No new copy. File the question with menu 4.2.
 day 56 survey strip,56,57,private folder,student,Completed strip from day 56 unit 4 paper supplies. Return privately with both ticket sides and menu. Include J and U even with a sound ticket.
 day 57 rights recheck strip,57,57 58,private folder,student,Numbered school-access answer collected with X57. Return written corrections for the movement row beside the saved workers’ chart.
+methods cue 4.5,65,65,private folder,student,Retrieve the retained day 56 survey strip marked Link method to aim. Use on the regional chart after any lodging retry.
+adult retry list 4.5,65,65,teacher file,room,"courses/us-history-i/u04-4/d064.md, courses/us-history-i/u04-4/opener.md, courses/us-history-i/u04-2/opener.md. Room request or wet coats. Keep the credited advertising prompt for the chart."
+unseen record 4.5,70,70 71,teacher file,room,courses/us-history-i/u04-5/key.md | Private supplement beside cell 16. Copy the five spaces on the teacher record for each writer.
+readiness key 4.5,71,71,teacher file,room,courses/us-history-i/u05-1/key.md | Private scoring and miss definitions for the four readiness questions.
+readiness record 4.5,71,71,teacher file,room,courses/us-history-i/u05-2/record.md | Use the existing unit 5 record sheet privately. One judgment per question.
+chosen resistance file 4.5,71,71,private folder,student,"Return only the matching retained file from courses/us-history-i/u04-4/research-a.md, courses/us-history-i/u04-4/research-b.md, courses/us-history-i/u04-4/research-c.md, courses/us-history-i/u04-4/research-d.md, courses/us-history-i/u04-4/research-e.md."
+route excerpts 4.5,71,71,private folder,student,"Retain selected lines only as assigned. February strike in courses/us-history-i/u04-1/sources-53.md, cultivation in courses/us-history-i/u04-3/sources-57.md, restriction and response in courses/us-history-i/u04-4/sources-62.md."
+outcomes pair 4.5,71,71,private folder,student,"For every outcomes reader, retain courses/us-history-i/u04-2/sources-55.md B and supply courses/us-history-i/u04-4/reform-b.md entry 5 regardless of research choice."
+paper returns 4.5,71,71,private folder,student,"Prepare private day 72 results for history alone. Paired schools return comments after three evenings following writing day 75, normally on 78. One submission only."

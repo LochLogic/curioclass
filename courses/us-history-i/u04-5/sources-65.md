@@ -9,13 +9,13 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 Invented letter for practice. We heard the lecture and requested another meeting. Mark the response.
 
-1. Frederick Douglass, Narrative, 1845, public domain. On addressing an antislavery convention, “The truth was, I felt myself a slave, and the idea of speaking to white people weighed me down.”
+1. Frederick Douglass, Rochester address, July 5, 1852, public domain. Speaking against slavery, he describes his position as “identified with the American bondman, making his wrongs mine” […] Bondman here means an enslaved man.
 
 2. Sojourner Truth, Akron convention, 1851, public domain, reported by Marius Robinson. “I am as strong as any man that is now.” She challenges limits placed on women. Robinson’s early report differs from a much later rendering. Keep the recorder visible. Library of Congress, summarized.
 
 3. National Women’s History Museum and National Park Service, summarized. Both speakers knew slavery through their own lives and addressed public audiences after gaining freedom.
 
-4. William Lloyd Garrison, To the Public, 1831. He committed his Boston paper to abolition despite calls to moderate his language. Southern slaveholding advocates opposed emancipation. US History 13.4, summarized.
+4. Garrison, To the Public, 1831, urged abolition in Boston despite calls for moderation. South Carolina’s James Hammond defended slavery and moved to block antislavery petitions. In 1836 the House voted to set such petitions aside. US House history, summarized.
 
 5. Free Black activists organized conventions. In Virginia Turner and others rose against slavery in 1831. In Lowell a church hosted activists while mill investors sometimes funded proslavery causes. Library of Congress, Encyclopedia Virginia and National Park Service, summarized.
 
@@ -24,4 +24,6 @@ Invented letter for practice. We heard the lecture and requested another meeting
 | North | | |
 | South | | |
 
-Use your own inquiry records to develop about 150 words on a supporter or opponent. Include the location of your evidence.
+6. Inquiry d supplement. The National Park Service’s account of Samuel Gridley Howe says he opposed signed communication and favored teaching speech and lipreading. Compare Clerc in Inquiry d, entry 5.
+
+Use your inquiry records for about 150 words. Describe an audience or opponent in a paragraph. Cite a detail by location and explain how the response shaped your reform or its reach. Identify any uncertainty about the position.
