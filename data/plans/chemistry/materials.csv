@@ -16,10 +16,10 @@ bond cards,7,7 8,folder,student,Use the dated paper copy.,no
 comparison folds,8,8 9,folder,student,Keep later evidence covered until the independent prediction.,no
 gap record,9,9 10,folder,student,Keep later evidence covered until the independent prediction.,no
 chloride record,10,10 11,folder,student,Keep later evidence covered until the independent prediction.,no
-carbon record,11,11 12,folder,student,Keep later evidence covered until the independent prediction. Return with the intact ticket fold.,no
+carbon record,11,11 12 16,folder,student,Keep evidence covered until prediction. File the returned fold intact on day 12 for the day 16 evidence group.,no
 ethene sheet,12,12 13,folder,student,Keep later evidence covered until the independent prediction. Return with the intact ticket fold.,no
 gas reports,13,13 14,folder,student,Keep later evidence covered until the independent prediction. Return with the intact ticket fold.,no
-consensus sheet,14,14 15 16,folder,student,Use the dated paper copy.,no
+consensus sheet,14,14 15 16 17 18,folder,student,Return the clean model with the day 17 folder and keep it for day 18.,no
 report panels,15,15 16 17,folder,student,Keep later evidence covered until the independent prediction.,no
 response sheet,16,16 17,folder,student,Use the dated paper copy.,no
 row ends,3,3,folder,student,Issue only with the exit ticket.,no
