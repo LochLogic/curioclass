@@ -5,7 +5,7 @@ unit: 3.5
 version: draft
 credit: ours
 ---
-# 1810 / About 1890 (1892 atlas)
+# 1810 / About 1890 (1892 encyclopedia)
 
 North up. Negative west/south. Approximate boundaries. Solid = direct rule. Hollow = protectorate.
 
