@@ -9,7 +9,7 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 1. Horace Mann, Twelfth Report, 1848, describes education as an “equalizer of the conditions of men”. A claim about social effects needs testing.
 
-2. Massachusetts attendance law, 1852, summarized from Dickinson College. The state made attendance compulsory. Distinguish this rule from who pays.
+2. Massachusetts General Court, 1852 attendance act, section 1. The rule required “at least twelve weeks” of attendance annually where schools ran that long.
 
 3. Seventh Census, 1850, table 12. The national return counts newspapers and periodicals. A publication count cannot reveal who could read a page.
 
