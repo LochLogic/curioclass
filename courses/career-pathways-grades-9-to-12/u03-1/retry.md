@@ -7,7 +7,7 @@ version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
-# Private retry
+# Retry sheet
 
 Curio Class, invented for practice. Answer only your assigned letter on the private retry sheet.
 

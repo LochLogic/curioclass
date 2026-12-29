@@ -13,11 +13,11 @@ credit: ours
 
 ___________________________________________________________
 
-2. Curio Class, invented for practice, 2026. A practice card headed “US, 2025” gives 240 projected openings in 2027. Write a caption that preserves date and place.
+2. Curio Class, invented for practice, 2026. A practice card headed “US, 2025” gives 240 projected openings in 2027. Write a caption that preserves both years and the place.
 
 ___________________________________________________________
 
-3. Curio Class, invented for practice, 2026. You found an inventory job lead. In a school project you counted and labeled 18 supplies. What next step would you enter on your search strip using a resume line from that project?
+3. Curio Class, invented for practice, 2026. You found an inventory job lead. In a school project you counted and labeled 18 supplies. What next step in your job search would use a resume line from that project? Write the line too.
 
 ___________________________________________________________
 

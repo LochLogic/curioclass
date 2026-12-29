@@ -65,8 +65,8 @@ courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, an
   the older `scripts/section_run.py` (retired) to `lane/sections-<subject>`, each after merging origin/main in; how the lanes trail each other is COURSE-RUN.md, "The
   waterfall"; `codex_lane.py lead-commit` pushes to
   `lead/lane-commits`. Nothing pushes to main. A lane is one agent working its units in order: before each job it
-  waits while the job's unit is claimed by a `unit/` branch. The lead opens and merges the lane's pull request once
-  its gate check is green.
+  waits while the job's unit is claimed by a `unit/` branch. Lanes open no pull requests:
+  the lead merges finished sections into one combined pull request about every three hours (Lemay, 2026-12-26).
 
 Agents may work side by side when each works in a different course. Two workers never write the same course, or
 the same file, at once. Ledgers are per course and written through locked writes (scripts/rows.py), so separate
@@ -139,6 +139,7 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   units to a key pass before it starts another. A unit is started once it has a day page, or a writer on one.
   `scripts/keyread.py count` lists the written units by key status. A grade may land with keys still open, but nobody
   calls a unit, grade or course done or finished until its keys pass; the pull request names the ones that do not.
+  Exception: in the push that began 2026-12-25 lanes write ahead and the keys follow (docs/HANDOFF.md).
 - **Before a train opens** (the lead, 2026-12-22): a key fix is finished only when each page it edited has its small-change
   read filed, and every written day in the train has its own read on file (a section's read does not count for its days).
   Rewording a question also makes its day's read mark out of date: check that the picture notes still match the question, have
@@ -176,11 +177,10 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   Claude's final reads on file are then carried as final (`chain.py carry`). A frame or scope
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
   for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
-  In the side subjects (computer science, health and PE, library, SEL, ELD, CTE; not arts) a Codex pass counts as
-  final for landing, and only a key pass makes the unit done (Lemay, 2026-12-22): `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
+  Since the push of 2026-12-25 every section in every subject gets Claude's final read before it is signed. Before it,
+  in the side subjects (not arts), a Codex pass was accepted for landing (Lemay, 2026-12-22): `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
   "Codex pass counted as final, not a Claude read", so it is never shown as Claude's; a Claude read on file that was
-  never marked final is carried the same way as kind `carried`. Claude sample-reads each side subject later
-  (later.csv L220).
+  never marked final is carried the same way as kind `carried`. 
 - **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
   against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
   that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's
@@ -204,7 +204,7 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   sessions), or a commit signed with a key in data/trust/allowed_signers as that file stands on the base (Claude on
   the owner's PC). Cloud or PC makes no difference (Cory, 2026-12-16): on the PC, Claude files final reads from the
   `S:\CurioClass\_work\claude` worktree, whose per-worktree git config signs every commit with
-  `C:\Users\Cory\.ssh\curio_claude_sign`. Only that worktree signs; the lanes and the main checkout never do.
+  the signing key kept on the owner's PC. Only that worktree signs; the lanes and the main checkout never do.
   A mechanical `regreen` of a final read keeps it final, and stamp rows on file are never edited or removed.
   `chain.py queue --final` lists the final reads that are ready. A final read that fails is filed with `--final` too:
   the node shows red, its layer issue reopens with the report linked, and the next final read waits until the

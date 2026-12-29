@@ -9,7 +9,7 @@ credit: Curio Class. Original activities and summaries. Source credits follow in
 
 1. At a Roman port, enslavers sell a war captive to a household. A free foreign merchant sells grain.
 
-What can each transaction at the Roman port establish about the two people’s status and rights?
+What can each transaction at the Roman port establish about the two people’s status and rights, and what can it not establish?
 
 ________________________________________
 

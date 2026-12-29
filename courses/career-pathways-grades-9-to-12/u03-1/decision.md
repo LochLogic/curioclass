@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# 4. My private decision
+# 4. My own decision
 
 Attach your chosen worker account, access notes and dated share.
 
