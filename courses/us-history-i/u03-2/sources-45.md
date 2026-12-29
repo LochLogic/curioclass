@@ -28,4 +28,6 @@ credit: Curio Class originals and summaries. Sources and rights below.
 **Additional evidence.** Jackson backed removal. As the US acquired western lands, Congress disputed whether enslavers could extend the forced labor of enslaved people into them.  
 *Jackson’s removal message, public domain summary. The American Yawp, The Sectional Crisis, paraphrase only.*
 
-Who paid for the growth of the United States? Use A through D in a paragraph judging Jackson’s policy. Distinguish public spending, dispossession, deaths and coerced labor. Answer a national-gain counterclaim. Revise one cost to make its bearer clear.
+**During the scan.** Explain your detail’s relevance in writing. Distinguish the speaker in Georgia’s notice from those reporting it.
+
+**Paragraph.** Who paid for US growth? Judge Jackson’s policy using A through D. Include Georgia’s notice and the delegation’s protest. Explain what the Choctaw Nation rebuilt after the deaths. Distinguish public spending, dispossession, deaths and coerced labor. Answer a national-gain counterclaim. Revise to show who bore one cost.

@@ -24,8 +24,8 @@ body.student {font-size:12pt; line-height:1.22}
 
 <div class="panel">
 <p><b>R22  Name __________________</b></p>
-<p>Invented case. On a sketch a path runs from farms through a pass to a market. No sales totals appear. Caption. The pass proves every farm sold crops. Replace the caption with one sentence explaining your correction.</p>
-<p>Mark the unsupported words. Underline the contrary detail. Draft below. Test your draft against each fact. Explain the flaw in your notes. Check that your final sentence gives a reason. If early, try a different wording and defend the stronger one.</p>
+<p>Invented case. On a sketch a path runs from farms through a pass to a market. No sales totals appear. Caption. The pass proves every farm sold crops. Replace the caption with one sentence explaining what opportunity the pass creates and what the sketch cannot prove about sales.</p>
+<p>Mark unsupported words. Underline contrary evidence. Explain the flaw in your notes. Draft and test each fact. Check your reason. If early, compare versions and defend the stronger one.</p>
 <p>Notes and draft ____________________________________________<br>__________________________________________________________<br>__________________________________________________________<br>Final _____________________________________________________<br>__________________________________________________________<br>__________________________________________________________</p>
 </div>
 

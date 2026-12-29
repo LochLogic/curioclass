@@ -33,8 +33,8 @@ body.student {font-size:12pt; line-height:1.22}
 
 <div class="panel">
 <p><b>R7  Name __________________</b></p>
-<p>Invented case. A district refuses a regional fee. The region lowers the fee and sends collectors with legal authority. Caption. The district won a permanent right to cancel fees. Replace the caption with one sentence explaining your correction.</p>
-<p>Mark the unsupported words. Underline the contrary detail. Draft below. Test your draft against each fact. Explain the flaw in your notes. Check that your final sentence gives a reason. If early, try a different wording and defend the stronger one.</p>
+<p>Invented case. Regional fee schedules list $8 last year and $5 now. A court permits regional collection over the district’s objection. Caption. The district won a permanent right to cancel fees. Use both records in one sentence correcting the caption. What changed and what power did the district fail to gain?</p>
+<p>Mark unsupported words. Underline contrary evidence. Explain the flaw in your notes. Draft and test each fact. Check your reason. If early, compare versions and defend the stronger one.</p>
 <p>Notes and draft ____________________________________________<br>__________________________________________________________<br>__________________________________________________________<br>Final _____________________________________________________<br>__________________________________________________________<br>__________________________________________________________</p>
 </div>
 

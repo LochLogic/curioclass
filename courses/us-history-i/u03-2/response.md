@@ -15,7 +15,7 @@ Numbers name readings. T means ticket. Use only marked map details.
 
 | Group | Choice | Evidence | What to check |
 |---|---|---|---|
-| 1 | A | 35 Appointments | Who chooses and who gains access? |
+| 1 | A | 35 Appointments and Selection below | Who chooses and who gains access? |
 | 1 | B, N | 35 Veto | Box the charter. What could test the claimed benefit? |
 | 1 | E | 36 Ordinance and T36 | Compare the rate with collection power. |
 | 2 | C | 38 Worcester and Cherokee | Separate ruling and enforcement. |
@@ -24,6 +24,7 @@ Numbers name readings. T means ticket. Use only marked map details.
 | 2 | D | 38 Cherokee and 39 Cherokee | Trace government after removal. |
 | 2 | L, M | 39 Court record and T39 McGirt | Date the earlier promise. Distinguish prosecution from title. |
 | 3 | F | 42 Magazine, House speech and Entry | Test inevitability against political interests. |
+| 3 | Destiny effects | Expansion below | Link an interest to an immediate and a lasting effect. |
 | 3 | G | 40 sale sentence and T41 Ghent | Date sale and restoration. |
 | 3 | R | T41 Ghent and final war sentence | Compare restoration with military capacity. |
 | 3 | S | 41 both Monroe passages | What would prove control? |
@@ -34,8 +35,12 @@ Numbers name readings. T means ticket. Use only marked map details.
 | 4 | O | 43 Los Angeles and card | Test a claim about earlier community ties. |
 | 4 | P | 44 Texas and Separate record | Compare legal categories and community evidence. |
 
-**Later review.** Recall a Declaration argument. Compare reasons. Mark a federal action on the counting record and a limit on the teaching map. Connect either to the argument.
+**Selection.** Jackson chose replacements from candidates his political allies recommended. *Daniel Feller, Andrew Jackson, Domestic Affairs. Paraphrase.*
 
-**After day 49 collection.** Reopen your panel and comment. For a missed correction, take five minutes. Mark an overlooked fact, explain why the caption fails and write a fresh replacement. Check your reason.
+**Expansion.** Many settlers sought farmland. In 1845 John O’Sullivan invoked national destiny to defend annexing Texas. As settlement spread west, settlers and US forces drove Native peoples from their lands. *The American Yawp, Manifest Destiny. Paraphrase.*
 
-Give each remaining comparison five minutes in the assigned order. Keep each I with its ticket. Mark evidence, revise the historical answer and check the reason. Show it privately.
+**Later review.** Test radical change with the Declaration, union costs with the count and growth costs with the map.
+
+**Day 49 Review.** After collection, reopen your panel and comment. For a miss, mark an overlooked fact, explain the flaw and write a new caption with a reason. Check it.
+
+**Pending comparisons.** Keep your sequence and evidence together, each I with its ticket. In each assigned class round, mark evidence, revise and show your reason privately.

@@ -46,11 +46,11 @@ Use cases.md for 1 to 4, cases-2.md for 5 to 8, cases-3.md for 9 to 12, cases-4.
 
 **Flagging for Groups.** During feedback give one priority cue of up to eight words. Mark three choices on response.md with a code or two words each. Keep both I entries separate, including in the later list. Carry the ticket number and source through day 49. Keep panel numbers private. Mark only the relevant phrase of each old answer (up to six words, none for a blank). Students need no other feedback text.
 
-Flag one row per round by its printed headings, at most 60 words of evidence total. Use the named paragraphs only, without assigning credit lines or old questions. T36, T37 and T45 mean the full evidence paragraph. For G include 1803 with the first sale sentence. For R pair all of Ghent on ticket 41 with the last sentence of War account. For J use both full journey paragraphs. For L and M use Court record with the McGirt paragraph on ticket 39. For map work flag one location and its key or route, up to ten label words, with the treaty card. Use the card text alone with Los Angeles for O. Leave source credits attached.
+Flag one row per round by its printed headings, at most 60 words of evidence total. Use the named paragraphs only, without assigning credit lines or old questions. For A flag 35 Appointments and Selection on response.md, including for competence. T36, T37 and T45 mean the full evidence paragraph. For G include 1803 with the first sale sentence. For R pair all of Ghent on ticket 41 with the last sentence of War account. For J use both full journey paragraphs. For L and M use Court record with the McGirt paragraph on ticket 39. For map work flag one location and its key or route, up to ten label words, with the treaty card. Use the card text alone with Los Angeles for O. Leave source credits attached.
 
 For a missing skill write a short cue such as “Texas effects” in place of the letter. Use these selections within the same limit.
 
-- **Cause and effects.** For Louisiana use 40’s 1803 paragraph and 44’s 1803 entry. For war use 41 Commerce and Inland. For Manifest Destiny use F. For Texas use 42 Entry and Border.
+- **Cause and effects.** For Louisiana use 40’s 1803 paragraph and 44’s 1803 entry. For war use 41 Commerce and Inland. For a missing Manifest Destiny chain mark “Destiny effects” and flag Expansion on response.md. Look for land demand, an immediate justification for annexation and lasting dispossession as settlement spread. Keep F for confusing advocacy with legal compulsion. For Texas use 42 Entry and Border.
 - **Transfers.** Use 40’s 1846, 1848 and 1853 to 1854 entries. For a resident consequence use the card and 43 California record.
 - **Trade, representation or community.** Use a route on A, a state and adjacent territory on B or California on B, respectively, with the card. For Texas statehood use 44’s Texas entry and the 42 Congress forecast.
 - **Credit and power.** Use 35 Veto and Senate defense. For consistency use 36 Proclamation, 38 Worcester and the sentence beginning “Under Van Buren.” For competence use A. For removal use 38 Cherokee Nation and 35 Cherokee Nation history. Cue Jackson’s policy in the priority comment.
@@ -68,7 +68,7 @@ For a missing skill write a short cue such as “Texas effects” in place of th
 
 **s03-P47-14** The council still governs because it sets water rules after the move.
 
-**s03-P47-15** The district gained a lower rate while regional collectors retained authority to collect.
+**s03-P47-15** The fee fell from $8 to $5, but the court let the region collect despite the district’s objection.
 
 **s03-P47-16** Merchants sought cheaper transport and the council authorized funds while the editor merely argued for the bridge.
 
