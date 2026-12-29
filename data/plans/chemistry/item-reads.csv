@@ -1,6 +1,7 @@
 item_id,task,key,run,date,pages
 s01-E1,d05ac75a31b43d09,a00995929ac75df0,chemistry-u01-20261229-1,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-2/sulfur.md=be3b0c44298fc1c14.97349ee5a37edf0a; courses/chemistry/u01-3/d015.md=be3b0c44298fc1c14.af740db6e604f348
-s01-E2,29d0d41cfe275d07,e98bee4d9bde86b9,chemistry-u01-20261229-1,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-3/consensus.md=be3b0c44298fc1c14.8ea29b029a80c793; courses/chemistry/u01-3/d015.md=be3b0c44298fc1c14.af740db6e604f348
+s01-E2,29d0d41cfe275d07,24cb5085d604078f,chemistry-u01-20261229-2,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-3/consensus.md=be3b0c44298fc1c14.8ea29b029a80c793; courses/chemistry/u01-3/d015.md=be3b0c44298fc1c14.af740db6e604f348
+s01-E3,beda7730fb9d7c2c,5e4a2bdc2aae19ab,chemistry-u01-20261229-2,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-3/consensus.md=be3b0c44298fc1c14.8ea29b029a80c793; courses/chemistry/u01-3/d015.md=be3b0c44298fc1c14.af740db6e604f348
 s01-E4,a933b7fc3cf5c180,9aab2ae9ddedc583,chemistry-u01-20261229-1,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-3/consensus.md=be3b0c44298fc1c14.8ea29b029a80c793; courses/chemistry/u01-3/d015.md=be3b0c44298fc1c14.af740db6e604f348
 s01-E5,5e9a830aa7f3fb13,b774a23779f27fe6,chemistry-u01-20261229-1,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-3/consensus.md=be3b0c44298fc1c14.8ea29b029a80c793; courses/chemistry/u01-3/d015.md=be3b0c44298fc1c14.af740db6e604f348
 s01-E6,47f33385c5643c65,e886253ba7473975,chemistry-u01-20261229-1,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-3/consensus.md=be3b0c44298fc1c14.8ea29b029a80c793; courses/chemistry/u01-3/d015.md=be3b0c44298fc1c14.af740db6e604f348; courses/chemistry/u01-3/panels.md=be3b0c44298fc1c14.2af095563dd99c2c
@@ -10,7 +11,7 @@ s01-X10,e29f485d1c4d9408,a312022f1887bdc6,chemistry-u01-20261229-1,2026-12-29,co
 s01-X11,8dcbbadb244d4458,dcc78ddbbfec7059,chemistry-u01-20261229-1,2026-12-29,
 s01-X12,226acd03e29a78fc,91141b50fa81b96a,chemistry-u01-20261229-1,2026-12-29,courses/chemistry/u01-3/case-12.md=be3b0c44298fc1c14.2215d5333dbd247a
 s01-X13,68e17244e7ef2ac4,084a0663d27e6d7d,chemistry-u01-20261229-1,2026-12-29,
-s01-X14,3c3a33ca6e95f8f8,3151a5c84e8e930b,chemistry-u01-20261229-1,2026-12-29,
+s01-X14,3c3a33ca6e95f8f8,b0bb3ceb9c71582f,chemistry-u01-20261229-2,2026-12-29,
 s01-X16a,467f31b7059be1d3,6f0d0a1cde35f141,chemistry-u01-20261229-1,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-3/response-1.md=be3b0c44298fc1c14.0ab67d1f2613e546
 s01-X16b,283c20ee9785cbfa,6b3457d9edc0a858,chemistry-u01-20261229-1,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-3/response-2.md=be3b0c44298fc1c14.946f9f0321bc5f46
 s01-X16c,7445d5708b48892b,3c3851e397f10bac,chemistry-u01-20261229-1,2026-12-29,courses/chemistry/u01-1/table.md=be3b0c44298fc1c14.3cac379dfc6410f1; courses/chemistry/u01-3/response-3.md=be3b0c44298fc1c14.5780bb5a8539e927
