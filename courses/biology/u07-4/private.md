@@ -8,7 +8,7 @@ credit: ours
 
 # After handing in the model
 
-Open only after submitting the original. Invented for practice.
+One folded copy per person. Submit your original before opening. Use separate numbered paper for corrections. Invented for practice.
 
 | Compare | Check on separate paper |
 |---|---|
