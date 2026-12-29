@@ -25,7 +25,7 @@ Invented for practice. A critic says a slow count proves error. (1) Counting end
 | Gap | Mistake | Correction | Mark your work |
 |---|---|---|---|
 | A | Primary fills office. | It helps choose a nominee. | Add election. |
-| G | Congress always chooses. | Congress counts separate electoral votes. | Mark majority or fallback. |
+| G | Congress always chooses. | Each office needs a majority of appointed electors. No presidential majority? The House chooses from up to three leaders, one vote per state. No vice-presidential majority? The Senate chooses from the top two. | Congress counts electoral votes by office. Before you flip this sheet, trace the missed route on your returned grid to show who decides. |
 | H | Voters appoint judges. | President nominates, Senate consents, President appoints. | Trace both appointments. |
 | B | All serve four years. | House 2, Senate 6, neither with a constitutional term cap. President and Vice President 4 each. Cabinet secretaries have no fixed constitutional term. | Mark years or write “no fixed term” beside the strip. |
 | I | Judges cannot lose office. | Good behavior allows life service. | Add impeachment and conviction. |
