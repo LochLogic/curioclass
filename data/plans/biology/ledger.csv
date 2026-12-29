@@ -1105,7 +1105,7 @@ biology,u07-5,111,case,hatchling ceiling and separate toe ridge trials,Day 111 a
 biology,u07-5,111,case,wet and dry rocks with a nested predator comparison,Day 111 assessment only. Invented for practice.,written,
 biology,u07-5,111,case,ridge distributions and five repeats,Day 111 assessment only. Invented for practice.,written,
 biology,u07-5,112,case,fossil prediction and independent testing,Day 112 repair. Invented for practice.,written,
-biology,u07-5,112,case,"scar, offspring, habitat and equal bar contrasts",Day 112 repair. Invented for practice.,written,
+biology,u07-5,112,case,"scar, offspring, habitat and equal bar contrasts","Day 112 repair. Invented for practice. Untested track prediction versus leaves at the predicted depth in two valleys. Surviving birds leave zero versus eight surviving young. Six parents leave 2, 5, 8, 0, 4 and 5 surviving young, averaging four.",written,
 biology,u07-5,112,case,swimmer jaw socket history,E112 only. Invented for practice.,written,
 biology,u07-5,112,case,nesting runners and call length,E112 only. Invented for practice.,written,
 biology,u07-5,112,case,wind and cup depth,E112 only. Invented for practice.,written,
@@ -1148,8 +1148,8 @@ biology,u08-1,115,term,soil formation,Days 115 and 116. Link each to a change in
 biology,u08-1,115,term,reef,Days 115 and 116. Link each to a change in the record.; Day 115. See the evidence record.,written,yes
 biology,u08-1,116,term,rate of change,Days 115 and 116. Link each to a change in the record.; Day 116. See the evidence record.,written,yes
 biology,u08-1,113,model,Earth and life system with reciprocal evidence arrows,Days 113 to 116. Keep for argument.; Day 113. See the evidence record.,written,
-biology,u08-1,114,model,"oxygen sources, sinks and delayed accumulation",Days 113 to 116. Keep for argument.; Day 114. See the evidence record.,written,
-biology,u08-1,115,model,soil retention and reef protection with return effects,Days 113 to 116. Keep for argument.; Day 115. See the evidence record.,written,
+biology,u08-1,114,model,"oxygen sources, sinks and delayed accumulation",Days 113 to 116. Keep for argument. Day 114. Oxidative weathering consumes oxygen and can accelerate as oxygen rises. Oxygen availability enabled oxygen-dependent animals to evolve over time. B8-1 and B8-7.,written,
+biology,u08-1,115,model,soil retention and reef protection with return effects,Days 113 to 116. Keep for argument. Day 115. Microbes helped form soils that supported plant colonization of land and diversification. The plot losses challenge predicted retention. B8-3 and B8-7.,written,
 biology,u08-1,116,model,cause-effect and data-graph for species under disturbance,Days 113 to 116. Keep for argument.; Day 116. See the evidence record.,written,
 biology,u08-1,113,routine,"group questions into minerals, living causes and species outcomes",Days 113 to 116.; Day 113. See the evidence record.,written,
 biology,u08-1,113,routine,distinguish past position and motion,Days 113 to 116.; Day 113. See the evidence record.,written,
@@ -1175,7 +1175,7 @@ biology,u08-1,115,text,physical breakdown and living contributions to soil,Day 1
 biology,u08-1,115,text,"reef structure, light and shore protection",Day 115 original accounts. Unit field 10.; Day 115. See the evidence record.,written,
 biology,u08-1,113,case,E113 mineral shelves and attached feeders,Invented for practice. Exit only.; Day 113. See the evidence record.,written,
 biology,u08-1,114,case,E114 sand burial weakens the only oxygen sink,Invented for practice. Exit only.; Day 114. See the evidence record.,written,
-biology,u08-1,115,case,E115 fungal threads and ash clumps,Invented for practice. Exit only.; Day 115. See the evidence record.,written,
+biology,u08-1,115,case,E115 fungal threads and ash clumps,Invented for practice. Exit only. Equal wind on loose plots with and without fungal threads. Ash cohesion differs and 14 versus 4 of 20 shoots root.,written,
 biology,u08-1,116,case,E116 fertilized ponds and nighttime oxygen,Invented for practice. Exit only.; Day 116. See the evidence record.,written,
 biology,u08-2,117,model,plate-model,review of science-grade-7 u06-4 day 145,written,
 biology,u08-2,121,term,transpiration: water taken up by plants returns to the air as vapor,review of science-grade-6 u03-3 day 64,written,no
@@ -1737,7 +1737,7 @@ biology,u07-4,107,model,aligned DNA and translated chains at two scales,review o
 biology,u07-4,107,case,Amber and Blue bud and joint series,Invented for practice. Compare order only within these series.,written,
 biology,u07-4,107,case,general limb plan and later distinctive joint,Invented for practice. Supply both layers here.,written,
 biology,u07-4,107,text,plate counts and marker evidence from the fish cross,review of biology u07-2 day 101,written,
-biology,u07-4,107,routine,align by visible limb buds before comparing developmental order,"Match the buds in the invented Amber and Blue series through day 110.",written,
+biology,u07-4,107,routine,align by visible limb buds before comparing developmental order,Match the buds in the invented Amber and Blue series through day 110.,written,
 biology,u07-4,108,term,fair test,review of biology u07-2 day 100,written,no
 biology,u07-4,108,term,adaptation,review of biology u07-3 day 104,written,no
 biology,u07-4,108,model,"four interacting factors linking growth, inherited variation, competition and reproductive output",review of biology u07-2 day 99,written,
@@ -1750,7 +1750,7 @@ biology,u07-4,110,case,six among twelve and six among thirty,Invented for practi
 biology,u07-4,110,none,review day for unit 7 before transfer,Audit the existing links separately.,written,
 biology,u07-5,111,none,unit 7 independent end-of-unit assessment,Use saved work and unseen transfer once.,written,
 biology,u07-5,112,term,scientific theory,review of science-grade-8 u06-1 day 132,written,no
-biology,u07-5,112,case,equal surviving offspring in short flowers,Invented for practice. Compare with the separate nectar record.,written,
+biology,u07-5,112,case,equal surviving offspring of whiskered parents in open grass,Day 112 repair. Invented for practice.,written,
 biology,u07-4,106,case,distinctive tooth shape in the closer pair,Invented for practice. An observation independent of the alignment.,written,
 biology,u07-4,110,case,two survivors with zero and several young,review of biology u07-2 day 100,written,
 biology,u07-4,110,case,two living twigs and a shared fork,Invented for practice. Private recheck.,written,
@@ -1782,3 +1782,5 @@ biology,u07-4,110,case,84 young and 28 feeding sites,Invented for practice. Each
 biology,u07-4,110,case,three shifts from 40 percent,"Invented for practice. Final shares 43, 47 and 45 percent.",written,
 biology,u07-4,110,case,striped leaves and supplied gene copies,Invented for practice. 20 of 50 plants and 30 of 100 copies.,written,
 biology,u07-4,110,case,marked share retry after a denominator contrast,Invented for practice. 5 of 15 to 7 of 28. Also used on day 109 when folded.,written,
+biology,u08-1,116,case,beetles falling from 39 to 29 over five seasons,Invented for practice. Model signed change on a separate count before the five comparisons.,written,
+biology,u08-1,113,case,"Earth formed approximately 4.54 billion years ago, before sustained atmospheric oxygenation around 2.4 billion years ago","Meteorite dating, B8-8. Oxygen transition, B8-1.",written,
