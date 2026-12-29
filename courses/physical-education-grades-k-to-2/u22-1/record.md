@@ -1,5 +1,7 @@
 ---
 piece: record
+stretch: 22
+rows: 30
 course: physical-education-grades-k-to-2
 unit: 22.1
 version: draft, not yet taught
@@ -9,9 +11,9 @@ credit: ours
 
 Teacher only. Name __________ Group ____ Position ____ Date ________
 
-Mark each cue separately as shown, shown with help or not yet seen. Note a missed opportunity separately and schedule a supervised turn. Record only what you observe. Compare with this child's own start.
+Mark each cue separately as shown, shown with help or not yet seen. Track each additional miss and failed retry by day, letter and part. Use the opener’s supervised retry schedule. Keep missed opportunities separate. Record only what you observe. Compare with this child's own start.
 
-| Day | Watched or heard | Cue and observation | Support and next try |
+| Day | Watched or heard | Cue and observation | Support, open parts and next try |
 |---|---|---|---|
 |229 unscored| Closures ____ Fit ____ | ________ | ________ |
 |229| ____ | __________ | __________ |
@@ -39,7 +41,7 @@ Mark each cue separately as shown, shown with help or not yet seen. Note a misse
 | Reach | Belly down, behind tape, extends toward mark | ____ |
 | Rule | Waits back, adult stays if approaching | ____ |
 | Float | Rests face up | ____ |
-| Kick | Small alternating actions | ____ |
+| Learned swimming kick | Small alternating actions | ____ |
 | Purpose | Rest or breathing | ____ |
 | Difficulty | Specific movement snag | ____ |
 | Help | Related useful change | ____ |

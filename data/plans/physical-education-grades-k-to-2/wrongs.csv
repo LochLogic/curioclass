@@ -1199,10 +1199,10 @@ s22-X231-2,Moves across the tape.,,,J,Locate the dry side and retry farther back
 s22-X231-2,Extends a short aid toward a distant mark.,,,K,Compare span and gap and choose again.
 s22-P232-1,A flat line showing no leg movement.,,,L,Alternate small foot movements and recall the leg action alone.
 s22-X232-1,Keeps both legs still for the kick.,,,L,Alternate small foot movements and recall the leg action alone.
-s22-X232-2,Continues kicking without showing rest.,,,L,Alternate small foot movements and recall the leg action alone.
+s22-X232-2,Continues kicking without showing rest.,,,L,Settle face up with quiet legs. Show a resting shape again at a new facing.
 s22-X232-3,Only to go fast.,,,E,Compare a quiet rest with traveling.
 s22-X232-4,Goes down to the water alone.,,,D,Point to a place well back and name who must stay.
-s22-X233-1,Shows only moving legs without a rest.,,,L,Alternate small foot movements and recall the leg action alone.
+s22-X233-1,Shows only moving legs without a rest.,,,L,Settle face up with quiet legs. Show a resting shape again at a new facing.
 s22-X233-2,Keeps both legs still for the kick.,,,L,Alternate small foot movements and recall the leg action alone.
 s22-X233-3,Goes down to the water alone.,,,D,Point to a place well back and name who must stay.
 s22-X233-4,Starts with the aid before calling.,,,B,Park the aid and call a grown-up with hands free.
@@ -1228,12 +1228,12 @@ s22-E238-2,Starts with the aid before calling.,,,B,Park the aid and call a grown
 s22-E238-2,Reaches standing up.,,,C,Settle belly down behind the line before extending.
 s22-E238-2,Moves across the tape.,,,J,Locate the dry side and retry farther back. Stop any crossing.
 s22-E238-3,Goes down to the water alone.,,,D,Point to a place well back and name who must stay.
-s22-E238-4,Kicks throughout without resting.,,,L,Alternate small foot movements and recall the leg action alone.
+s22-E238-4,Kicks throughout without resting.,,,L,Settle face up with quiet legs. Show a resting shape again at a new facing.
 s22-E238-5,Keeps both legs still for the kick.,,,L,Alternate small foot movements and recall the leg action alone.
 s22-E238-6,Only to go fast.,,,E,Compare a quiet rest with traveling.
 s22-E238-7,Names only the equipment.,,,F,Show the part of the movement that went wrong.
-s22-E238-8,Names only the ball with no helpful step.,,,F,Show the part of the movement that went wrong.
-s22-E238-9,Says only PE without an event.,,,G,Connect that moment to why it mattered.
+s22-E238-8,Names only the ball with no helpful step.,,,F,"Show the step that helped with the named difficulty, then try it on a fresh movement."
+s22-E238-9,Says only PE without an event.,,,G,Name or show one particular PE movement before linking it to a reason.
 s22-E238-10,Repeats the event without a reason.,,,G,Connect that moment to why it mattered.
 s22-E238-11,Reach first and then call.,,,B,Park the aid and call a grown-up with hands free.
 s22-E239-1,Leaves a buckle open.,,,A,Trace all strap ends and join each pair.
@@ -1242,15 +1242,15 @@ s22-E239-2,Starts with the aid before calling.,,,B,Park the aid and call a grown
 s22-E239-2,Reaches standing up.,,,C,Settle belly down behind the line before extending.
 s22-E239-2,Moves across the tape.,,,J,Locate the dry side and retry farther back. Stop any crossing.
 s22-E239-3,Goes down to the water alone.,,,D,Point to a place well back and name who must stay.
-s22-E239-4,Kicks throughout without resting.,,,L,Alternate small foot movements and recall the leg action alone.
+s22-E239-4,Kicks throughout without resting.,,,L,Settle face up with quiet legs. Show a resting shape again at a new facing.
 s22-E239-5,Keeps both legs still for the kick.,,,L,Alternate small foot movements and recall the leg action alone.
 s22-E239-6,Only to go fast.,,,E,Compare a quiet rest with traveling.
 s22-E239-7,Names only the equipment.,,,F,Show the part of the movement that went wrong.
-s22-E239-8,Names only the ball with no helpful step.,,,F,Show the part of the movement that went wrong.
-s22-E239-9,Says only PE without an event.,,,G,Connect that moment to why it mattered.
+s22-E239-8,Names only the ball with no helpful step.,,,F,"Show the step that helped with the named difficulty, then try it on a fresh movement."
+s22-E239-9,Says only PE without an event.,,,G,Name or show one particular PE movement before linking it to a reason.
 s22-E239-10,Repeats the event without a reason.,,,G,Connect that moment to why it mattered.
 s22-E239-11,Reach first and then call.,,,B,Park the aid and call a grown-up with hands free.
-s22-X240-1,Repeats only the unchanged missed action.,,,M,Invite a gesture for the adjustment.
+s22-X240-1,Repeats only the unchanged missed action.,,,M,"Change a step to match a fresh beat. After leaving the spot, show the adjustment again."
 s22-P229-1,Just me.,,,D,Show where to wait for an adult.
 s22-P229-2,Go alone.,,,D,Trace the waiting place.
 s22-P229-3,A cap.,,,x,Repeat the demonstration and try once more.
