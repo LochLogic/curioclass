@@ -20,7 +20,7 @@ Rule a line per student on the class list. Give each cell 2 for complete and sup
 
 **Day 48.** Read for the following decisions.
 
-1. A Crown attempt to curb fraudulent sales kept control over purchases. A colonial buyer might resent losing direct access. Protection against deception might interest Odawa communities, who could also contest the Crown’s authority. Identify the last as an inference. Accept other grounded interests.
+1. The Crown wanted control over who bought land. Its order also complained of fraudulent sales. Accept either purpose. A colonial buyer might resent losing direct access. Protection against deception might interest Odawa communities, who could also contest the Crown’s authority. Identify the last as an inference. Accept other grounded interests.
 2. Parliament sought revenue. Opponents challenged taxation without elected representation there. A named Odawa speaker addressing this duty could supply evidence within the limits of that speaker’s authority.
 3. People equally hold natural rights including liberty. Government depends on consent to protect rights under law. A distant trial on false charges threatens that protection. Repeated abuses could justify replacing government through separation.
 4. Washington presided. Madison helped frame proposals. Either another distinct contribution or an accurate alternative pairing with Washington can challenge the exhibit.
@@ -36,13 +36,13 @@ Rule a line per student on the class list. Give each cell 2 for complete and sup
 - The unidentified correspondent’s public appeal immediately after the absence shows a majority argument. It supports the sequence in the letter but cannot prove intent or establish independent knowledge.
 - The center’s later synthesis draws together public and private records and continues the sequence through the forced return. It can place the criticism in context but adds no independent eyewitness and cannot establish every participant’s views.
 
-For question nine require a reasoned judgment, all three records, two relevant historical facts, a reply to an objection and a limit. A possible answer follows.
+For question nine require a stated meaning of fair, a reasoned judgment, all three records, two relevant historical facts, a reply to an objection and a limit. A possible answer follows.
 
 If fair procedures allow opposition without coercion, Pennsylvania’s start fell short. The Constitutional Convention proposed replacement instead of revision. Nine state conventions could establish that plan among ratifiers, so the process of choosing delegates mattered. Coxe reports attendance below the minimum. The correspondent reasonably worries that a minority could stop the majority. Yet the force described by the center compromised participation when the election was scheduled. That evidence cannot settle the later vote or other states’ experience.
 
 ## Prepare day 50
 
-Choose the lowest cell first, using earlier questions to break ties. Mark a second distinct need next. With only one need use choice nine next. With none, use nine twice with different objections. Flag up to forty words from the paper or a record for each round. Write the matching cue. For a blank answer flag the relevant prompt instead. Give the factual correction privately before students try a new question. For more than two gaps, add separate seven-minute rounds after class on day 50 in question order. Review revisions privately, allowing one minute apiece.
+Choose the lowest cell first, using earlier questions to break ties. For questions eight and nine use the weakest link found in the first reading, before full scores. Mark a second distinct need next. With only one need use choice nine next. With none, use nine twice with different objections. Flag up to forty words from the paper or a record for each round. Write the matching cue. For a blank answer flag the relevant prompt instead. Give the factual correction privately before students try a new question. For more than two gaps, write a one-line correction beside each remaining one.
 
 | Check question | Choice | Cue and sample response |
 |---|---|---|
@@ -51,11 +51,11 @@ Choose the lowest cell first, using earlier questions to break ties. Mark a seco
 | 4 or 5 | 4 | Identify who gains power. House counting increased enslavers’ representation without granting a vote to the people they enslaved. |
 | 6 | 5 | Separate power and result. The embargo restricted trade even though other governments resisted pressure. |
 | 7 | 6 | Check whose votes appear. Local ballots could reveal division that a state convention total cannot establish. |
-| 8 | 7 | Check access. The later account reconstructs the incident. Neither earlier selection reports seeing the forced return. |
+| 8 | 7 | Check access. The later account reconstructs the incident. Neither earlier selection reports seeing the forced return. A stops at the roll call and a suspicion, and B condemns the absence. |
 | 9 | 8 | Separate the meetings. The Assembly set dates. A state convention later decided ratification. |
 | Complete | 9 | Test independence. Even if the report of absence came from the letter, the later account still raises a question about coercion. |
 
-The diary shows expectation because the event is still ahead. For each group accept a different reason that resolves the indicated gap. If the new reason fails, repeat the comparison with a second flagged line in a separate seven-minute round after day 50. Check the revision in one further minute.
+The diary shows expectation because the event is still ahead. For each group accept a different reason that resolves the indicated gap. If the new reason still fails, write a one-line correction on it.
 
 ## Separate return records
 
