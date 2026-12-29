@@ -23,6 +23,6 @@ France E | Austria-Hungary A |
 
 __________________________ / __________________________
 
-**Power after 1871.** A unified Germany altered the balance of power. British and German fleet building sharpened rivalry. Nationalist groups sought political power across existing frontiers. Competition for empire raised the stakes of disputes. Governments planned for military threats and sought allies. Imperial War Museums.
+**Power after 1871.** German unification in 1871 shifted the balance of power. Germany began expanding its battle fleet in 1898. Britain launched HMS Dreadnought in 1906. Fleet building sharpened rivalry. Nationalists sought power across borders. Imperial competition raised the stakes. Governments planned for military threats and sought allies. Imperial War Museums and Stephan Huck, *High Seas Fleet* (2019).
 
-Parallel timeline • Draw equal lanes for Britain and Germany on one scale from 1871 to 1914. Align both endpoints. Place changes in power and fleet building in each country’s lane. Fork one link to show a choice.
+**Parallel timeline.** [[s04-P43t]]
