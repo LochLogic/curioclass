@@ -823,9 +823,9 @@ s08-P121-2,Both rates are equal because both losses are 28 millimeters.,,,D,Divi
 s08-P121-3,Plants cannot change soil loss.,,,E,"Give the predicted reduction, four versus two scoops lost and the conflict. Accept equivalent labeled arrows."
 s08-P121-4,I would remove all living effects because only physical conditions matter.,,,E,Tie an individual revision to a specific observation from the talk. Weigh an alternative or limitation and state what the evidence still supports.
 s08-P123-1,Cold creates the needed inherited coat.,,,A,Place variation before the change.
-s08-P123-2,One empty roost proves extinction.,,,C,Use the assigned contrast to support a corrected or limited claim. Accept any assigned pathway.
-s08-P123-3,Only the ground affects nests.,,,E,Use the new observation or comparable rates to correct or qualify the assigned inference. Accept any assigned pathway.
-s08-P123-4,I ignored both time intervals.,,,x,Explain how evidence or elapsed time affects the individual inference.
+s08-P123-2,One empty roost proves extinction.,,,C,"Use the assigned contrast to support a corrected or limited claim. For C outline all three roosts, shade only 1 and limit the conclusion to the search. Accept any assigned pathway."
+s08-P123-3,Only the ground affects nests.,,,E,"Use both comparisons to revise or defend the assigned inference. Look for A, prior variation and a soil-dependent advantage. B, failed mixed crosses despite fertile within-colony crosses versus no mixed test. C, uncertain range loss then confirmed survival. D, 63/9 versus 55/11 gives 7 versus 5 meters per week. With 72/12 versus 64/8 the order reverses to 6 versus 8. E, builders create dry nesting ground and flattened wet mounds have fewer nests. F, 9 minus 7 gives a gain of two while 9 minus 11 gives a loss of two. G, production at 2,700 then buildup at 2,350 then fossils at 650 million years ago. Compare the 1,700-million-year gap with 2,300 minus 680 or 1,620 million years. Neither supports immediate animal evidence. Accept equivalent reasoning."
+s08-P123-4,I ignored both time intervals.,,,x,Explain how a specific observation changes or sharpens the claim. For time evidence give the interval for each change.
 s07-P100-7,Only access changed.,,,x,Identify both changes and the difficulty separating their effects.
 s07-P99-6,A living tip.,,,A,Select the earlier junction.
 s07-P99-7,A repeat of the match.,,,B,Choose the conflicting tests.
@@ -870,3 +870,4 @@ s08-P119-4,Dark gravel made beetles develop the inherited color they needed.,,,A
 s08-P119-5,The wall proves the crabs are different species.,,,B,Select the offspring comparison.
 s08-P120-5,"R and F together, then J, O and K. Oxygen release immediately produced animals.",,,G,Order the three events and both ash beds correctly. Identify K as the intervening ash.
 s08-P120-6,Finding none at B and E proves the species is extinct.,,,C,Mark B and E and explain why incomplete coverage cannot establish extinction.
+s08-P123-5,I would visit once a year again.,,,x,Justify a shorter sampling interval with an event it could detect between annual visits.
