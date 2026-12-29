@@ -244,10 +244,10 @@ from_day,to_day,what,where,minutes,error,note
 99,100,s07-X99,Warm-up,5,,"Return privately. Guide the largest gap on Erasmus. For E mark Greek study and Christian purpose. For M draw an arrow from earlier text to new use. Give other writers private cues on human abilities, funding, transmission or faith."
 100,101,s07-P100 s07-X100,Warm-up,5,,Return both privately. Guide the largest need with Lise. For s07-P100 trace pattern to plate and explain how an impression could reach a distant school (s07-P101-6). For the mirror focus on predecessors or completion. Give individual cues for other misses including attribution.
 101,102,s07-P101 s07-X101,Warm-up,5,,"Return both privately. Guide one priority. Write separate cues for naming N (date both meanings), recognition N (earlier court) and F (effect on an audience). Protect origins retrieval."
-102,103,s07-X102,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-103,104,s07-X103,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-104,105,s07-X104,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-105,106,s07-X105,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
+102,103,s07-X102,Warm-up,5,,Return privately. Repair one priority. Give individual cues for other gaps. Choose at most one follow-up below.
+103,104,s07-X103,Warm-up,5,,Return privately. Repair one priority. Give individual cues for other gaps. Choose at most one follow-up below.
+104,105,s07-X104,Warm-up,5,,Return privately. Repair one priority. Give individual cues for other gaps. Choose at most one follow-up below.
+105,106,s07-X105,Warm-up,5,,Return privately. Repair one priority. Give individual cues for other gaps. Choose at most one follow-up below.
 106,107,s07-X106,Warm-up,1,,Private return only. Use the first five drafting minutes for the policy repair.
 107,109,s07-X107 s07-P107,Groups,0,,Preplace with booklet. No feedback during day 108.
 108,109,s07-A1 s07-A2 s07-A3 s07-A4 s07-A4b s07-A5 s07-A6 s07-A7 s07-A8,Groups,5,,Return privately with the claim and ticket. Mark one priority.
@@ -266,5 +266,13 @@ from_day,to_day,what,where,minutes,error,note
 99,100,s07-X99,On your own,5,,"First five minutes on full days only. At one third or less coach the group while others write. Give s07-P100-6 once. Link funding, the earlier manuscript and possible Christian use. Two minutes to try and three to check the priority link. Log unresolved letters for day 109."
 100,101,s07-P100 s07-X100,Together,5,,"First five minutes above one third of the class. Give one Mira retry (s07-P101-5). Select earlier pattern to new use, frame versus mural completion, or for s07-P100 the route from an adapted border through a print to a distant learner. Two minutes to try and three to check. Log unresolved letters for day 109."
 100,101,s07-P100 s07-X100,On your own,5,,"First five minutes at one third or less. Coach while others write. Give one Mira retry (s07-P101-5). Select earlier pattern to new use, frame versus mural completion, or for s07-P100 the route from an adapted border through a print to a distant learner. Two minutes to try and three to check. Log unresolved letters for day 109."
-101,102,s07-P101 s07-X101,Teach,5,,First five minutes above one third of the class. One retry only. Use the dated exhibit for naming N or compare its audiences for recognition N or F. Keep the origins repair separate. Protect this slot if talk drops. Two minutes to try and three to check. Log unresolved letters for day 109.
-101,102,s07-P101 s07-X101,Partners,5,,One third or less only. Coach while others write. One retry only. Use the dated exhibit for naming N or compare its audiences for recognition N or F. Keep the origins repair separate. Protect this slot if talk drops. Two minutes to try and three to check. Log unresolved letters for day 109.
+101,102,s07-P101 s07-X101,Teach,5,,"First five above one third of the class or on short days with any misses. One retry only. Use the dated exhibit for naming, early recognition or audience effects. Keep origins separate."
+101,102,s07-P101 s07-X101,Partners,5,,"Full day only, at or below one third of the class. Coach while others compare. Use the dated exhibit for naming, early recognition or audience effects. Keep origins separate. One retry only. Log remaining gaps for day 109."
+102,103,s07-X102,Teach,5,,First five above one third of the class or on short days with any misses. One retry only. Check the editor’s responsibility.
+102,103,s07-X102,Partners,5,,"Full day only, at or below one third of the class. Coach while others compare. Check the editor’s responsibility. One retry only. Log remaining gaps for day 109."
+103,104,s07-X103,Teach,5,,First five above one third of the class or on short days with any misses. One retry only. Sort teaching and successive legal acts.
+103,104,s07-X103,Partners,5,,"Full day only, at or below one third of the class. Coach while others compare. Sort teaching and successive legal acts. One retry only. Log remaining gaps for day 109."
+104,105,s07-X104,Together,5,,"First five above one third of the class only. One retry only. Model purpose for three minutes, then try and check the evening class for two."
+104,105,s07-X104,On your own,5,,First five at or below one third of the class. Coach on evening classes while others frame a payment question. One retry only. Log remaining gaps for day 109.
+105,106,s07-X105,Teach,5,,First five above one third of the class or on short days with any misses. One retry only. Test the cart ban against independent evidence.
+105,106,s07-X105,Partners,5,,"Full day only, at or below one third of the class. Coach while others compare. Test the cart ban against independent evidence. One retry only. Log remaining gaps for day 109."
