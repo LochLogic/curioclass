@@ -243,7 +243,9 @@ AHEAD_GREEN_PARENT = os.environ.get('CURIO_AHEAD_GREEN_PARENT', '').strip() not 
 AHEAD_DAYS = os.environ.get('CURIO_AHEAD_DAYS', '').strip() not in ('', '0')   # only DAY jobs wait, only written days count
 # CURIO_NARROW_READS=1 or a comma list of lanes (2026-12-27): the first contributor read of a section is three readers of
 # the same text at once, each on one kind of fault with its own working table (lane-reads/FOCUS.md: the clock, the questions, the promises
-# between pages); their reports are joined, PASS only when all three pass. The reads after a fix stay one general reader.
+# between pages); their reports are joined, PASS only when all three pass. The reads after a fix stay one general reader, but the read
+# after the last round is the three again (2026-12-28): Claude's reads kept finding faults the fixes had made, and the last fix
+# should work from the fullest list.
 # Why: in the push of 2026-12-26 one general reader passed 12 of 80 sections in up to six rounds, and Claude still found
 # faults. On World Geography II 2.2, passed in round 5, the three found 7 of the 8 faults Claude's read had found.
 NARROW_READS = os.environ.get('CURIO_NARROW_READS', '').strip()
@@ -1405,7 +1407,7 @@ class Lane:
         self.acted += 1
         self.log('start contributor read %s %s round %d: %s' % (course, sec, rnd, '; '.join(lines)))
         self.reader = None
-        narrow = rnd == 1 and switch_on(NARROW_READS, self.subj)
+        narrow = narrow_round(rnd) and switch_on(NARROW_READS, self.subj)
         if narrow:
             ok, limit, text = self.narrow_read(brief, name, course, list(parts))
         else:
@@ -2555,6 +2557,12 @@ def split_reports(text, parts):
     return {p: out[p] for p in parts}
 
 
+def narrow_round(rnd, most=None):
+    """The three narrow readers take the first read of a section and the read after its last fix round."""
+    most = FIX_ROUNDS if most is None else most
+    return rnd == 1 or rnd == most + 1
+
+
 FOCUS_HEAD = '\n\n## Your part of this read (it narrows everything above)\n\n'
 FOCUS_TAIL = ('\n\nKeep your table in your working notes, not in the report. List every FIRM fault you can prove, and stop only '
               'when every line of the table is done.\n')
@@ -3366,6 +3374,7 @@ def _self_test_lane(R, stamp, chain):
     assert len(fix) == 1 and 'docs/courses/demo-core/u01-1.md' in fix[0][3] and 'courses/demo-core/u01-1/card.md' \
         in fix[0][3], fix[0][3][:600]
 
+    assert [narrow_round(r, 3) for r in (1, 2, 3, 4)] == [True, False, False, True]
     # 10b. three narrow readers on one text: joined, FAIL when one fails, a usage limit holds, a lost part is no report
     _w(R / 'docs' / 'FOCUS.md', '===FOCUS a===\nlook at a\n===FOCUS b===\nlook at b\n')
     real_dir, g['READ_DIR'] = READ_DIR, R / 'docs'
