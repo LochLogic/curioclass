@@ -11,13 +11,11 @@ credit: ours
 Invented for practice. North is up. R marks rock and F marks fossils.
 
 ~~~
-West    East      Earlier fit      Floor ages in order
-|FR|    |RF|        |FRRF|         west    ridge    east
-|RR|    |RR|        |RRRR|           8  5    2   5   8
-|FF|    |FF|        |FFFF|           <-------|------->
+West    East       Floor ages in millions of years
+|FR|    |RF|       west       ridge       east
+|RR|    |RR|         8    5     2     5     8
+|FF|    |FF|
 ~~~
-
-The facing rock and fossil bands meet. The youngest floor lies at the ridge. Ages in millions of years increase outward.
 
 ## Shells
 
