@@ -206,7 +206,7 @@ Tape sketches,96,96,teacher file,room,Display one unfilled master. Each student 
 Level hanger,98,98 99,private folder,student,Print with the day 98 exit prompt on one half sheet. Return the marked drawing on day 99.,no
 Equation rows,99,99,teacher file,room,Display one unfilled master. Each student copies the diagram and work lines on Unit 6 paper.,no
 Fraction bar,100,100 101,private folder,student,One per student. For repair and retry give only the assigned letter.,no
-Print jobs,102,102,private folder,student,One per student. For repair and retry give only the assigned letter.,no
+Print jobs,102,102,teacher file,room,Display the unfinished tape. Students copy it on their own paper.,no
 Answer strip,103,103,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Area records,105,105,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Shared sides,107,107,private folder,student,One per student. For repair and retry give only the assigned letter.,no
@@ -224,8 +224,9 @@ Feedback sheet,104,104 105,private folder,student,Grid on reverse.,no
 diagnostic,103,103 104 105,private folder,student,Collect first sheet before releasing second. Unscored.,no
 comparison record,115,115 116 117,private folder,student,Keep filed on day 116. Written comments before revision. Score once after revision.,yes 117
 short record,116,116 117,private folder,student,Return with comments and allow revision before scoring.,yes 117
-short key,103,103 116,private folder,student,Use the corresponding key after completion only. Fold individual copies on day 116.,no
+short key,116,116,private folder,student,Fold individual copies on day 116. Use only after completion.,no
 Unit 6 ruler,113,113 114 115,private folder,student,A straight card edge works.,no
 cold-cup record,112,112,teacher file,room,Optional dated science day 19 record. If absent use the invented Rate table.,no
 Unit 6 colored pencils,113,113,private folder,student,Optional. Use different line patterns instead.,no
 contrast,97,97 98 99 100 101 102 104 105 106 107 108 109 110 111 112 113 114,teacher file,room,Show just the relevant worked example after an attempt.,no
+Short key 103,103,103,teacher file,room,Display only after all attempts are complete and collected.,no
