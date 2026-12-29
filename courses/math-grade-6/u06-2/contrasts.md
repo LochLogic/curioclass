@@ -9,7 +9,7 @@ credit: ours
 
 Show just the assigned comparison after the attempt.
 
-D. Leaving 21 for x in x + 8 = 21 changes one side. Subtracting on both gives 13. Match both subtractions.
+D. Leaving 29 for x in x + 11 = 29 changes one side. Subtracting 11 from both gives 18. Match both subtractions.
 
 E. Invented for practice. Adding half to a length to get 7 suggests 6.5. Half of 14 is 7. Partition the tape into halves.
 

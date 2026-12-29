@@ -282,7 +282,7 @@ chemistry,u01-2,10,case,magnesium chloride correction of MgCl,Invented for pract
 chemistry,u01-2,,case,"magnesium and calcium water comparison, calcium oxide, HBr and SiH4",T1 only on day 15. Exclude from every example.,planned,
 chemistry,u01-3,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60. Apply the counting routine to a different reacting system.,planned,
 chemistry,u01-3,,term,credible source,review of science-grade-7 u04-4 day 89. One we have good reason to trust.,planned,no
-chemistry,u01-3,,term,reliability,review of biology s09 [reliability]. planned only. Check methods and independent observations.,planned,no
+chemistry,u01-3,,term,credible source,"review of english-language-arts-grade-6 u03-1 day 67 [credibility check by author, purpose, evidence and limits]. Check methods and independent observations.",planned,no
 chemistry,u01-3,,term,state change,review of science-grade-7 u01-3 day 16. Day 16 readiness only.,planned,no
 chemistry,u01-3,,term,evaporation,review of science-grade-7 u01-4 day 21. Day 16 readiness only.,planned,no
 chemistry,u01-3,,routine,trace water particles through evaporation and condensation,review of science-grade-7 u01-3 day 16. Readiness uses the evaporation direction.,planned,
@@ -1704,7 +1704,12 @@ chemistry,u01-2,8,routine,commit both comparisons before their separate feedback
 chemistry,u01-2,9,term,density,review of science-grade-7 u01-2 day 7,written,no
 chemistry,u01-2,9,notation,grams per cubic centimeter,Mass per unit volume in the gap comparison.,written,
 chemistry,u01-2,9,model,periodic-table,review of chemistry u01-1 day 3,written,
-chemistry,u01-2,9,case,invented backup gap density values,A fictional forecast of 4.2 compared with 4.21 only if both printed copies fail.,written,
+chemistry,u01-2,9,case,historical density panels for a print failure,Read or copy the forecast of 5.9 and the later gallium density of 5.91 grams per cubic centimeter in sequence. Save both for day 10.,written,
 chemistry,u01-2,10,term,formula unit,The simplest whole number ratio represented in an ionic formula.,written,yes
 chemistry,u01-2,10,skill,test a reaction forecast against supplied ion evidence,Compare the written prediction with the record while tracking all nuclei.,written,
 chemistry,u01-2,7,term,compound,"In the simple examples, atoms of different elements joined chemically in a fixed ratio.",written,yes
+chemistry,u01-2,7,case,beryllium and magnesium first removal,Retry D with group 2 distance and shielding. No water comparison.,written,
+chemistry,u01-2,7,case,three rows of two ions,Extend below the crop independently.,written,
+chemistry,u01-2,8,case,two rows of three ions,Retry E at the left edge.,written,
+chemistry,u01-2,8,case,bubbling order as a claim about outer counts,Test the claim against the observed order and the table.,written,
+chemistry,u01-2,9,case,density evidence and a melting temperature claim,Identify the separate measurement needed.,written,

@@ -12,12 +12,14 @@ credit: ours
 
 Lithium and oxygen in dry oxygen conditions
 
-My product prediction and reason ____________
+My product prediction and reason
+
+___________________________________________________________________________
+
+___________________________________________________________________________
 
 ## Evidence
 
 Invented for practice. In dry oxygen the recorded lithium product was Li₂O. The ion labels are Li⁺ and O²⁻.
 
-One batch ____________   Twice as much ____________
-
-Which part of the prediction can this record test? ____________
+Draw the larger batch and answer both questions in your notebook.
