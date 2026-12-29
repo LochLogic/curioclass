@@ -57,15 +57,39 @@ Day 66 • For error A, contrast a finished test with an application still await
 
 ## Handoff from day 66
 
-Send the teacher the chart flags with the exit groups. Plan one comparison per writer, combining only flagged rows. Keep the calendar’s fifteen minutes intact. During the first ten minutes of day 67 independent work, the largest group uses the chart with the teacher, everyone if more than a third missed. Others with flags use private cues on their own. Unflagged writers annotate the sort for beneficiaries, decision makers and evidence.
+Send the chart flags and slips together. Use these replacements on both calendars and at home. Keep this guide private. Read only the assigned prompts aloud or display just the question block. Use notebooks. Reserve each block until its named day.
 
-Use five minutes for the missed contrasts on the existing notices. Then give one minute per row below, using spare rows for verification, and one minute for feedback. Use invented examples only.
+### Day 67 before returning slips
 
-- Error B • A town would bar a nonvoting resident from criticizing its budget solely for lacking a vote. Check the person against the speech protection. It covers that resident.
-- Error I • Compare taking a House seat at 24 and 26. Underline the age test. Only 26 meets the minimum of 25. Check other qualifications separately.
-- Error S • An invented levy applies above $600 taxable income. A nonvoter earns $720 taxable income. Identify the trigger. Income above $600 makes it due.
-- Error T • Compare a noncitizen permanent resident’s enlistment and federal jury service. Explain the difference. Enlistment can be open with other conditions, without guaranteed acceptance. Federal jury service requires citizenship.
+If anyone owes exit 66, replace the five-minute opening with eight minutes. Keep folders, charts and cues closed. Supervise original cards at screened desks for five minutes while peers silently label the town form and courtesy request and justify both. Turn cards down. Give everyone one minute to write or refine the labels, then two for the private corrections above. Scan 30 displayed initials for 90 seconds as writers correct. Confirm the binding rule in 30 seconds.
 
-Flag any remaining gaps separately from exit 67. For day 68 send the flags with this second example, invented for practice. Use the last five minutes of the ten-minute retry block in place of extra clause annotations. For a writer also repairing roles, make this one combined request and duty comparison with the reading request, never a second retry. Give four minutes for short labels and one for feedback. Unflagged students keep their usual work.
+On the full day keep one minute per partner and omit the three-minute sketch review. On the short day omit Partners. Give Together 30 seconds to mark the science tutor’s aims, 60 to scan 30 counts and 30 to trace who benefits and who decides, individually or together if more than a third miss. Keep all 25 minutes of On your own.
 
-A volunteer reading group keeps tutoring while asking officials to reconsider a property penalty. A permanent resident without citizenship faces the penalty, considers enlistment and wants a federal ballot. A citizen aged 32 wants the presidency. A practice tax is due above $500 on taxable income of $550. For overlapping roles, check continuing civic work plus political advocacy. For compulsory roles, contrast voluntary advocacy with the tax due. Check only missed conditions against this record. Look for procedures protecting the resident (B), age below 35 (I), $550 above $500 (S), and possible enlistment subject to requirements versus a citizenship requirement for the federal ballot (T). Explain each difference from the applicable rule.
+### Day 67 comparison
+
+Use exit and chart flags, including chart misses after a complete exit. Replace the age-only retry. Meet the largest group, everyone if more than a third missed. Other flagged writers use their private cues. Unflagged writers annotate the sort for beneficiaries, decision makers and evidence for ten minutes.
+
+In minutes 1 to 5 match the four notices to the chart and revisit the missed contrasts. Save the change of age for the independent attempt. In minutes 6 to 9 give one comparison with only the flagged rows, a minute per row including reading. Use spare minutes to verify reasons. Keep the last fifteen minutes for the calendar.
+
+**Questions only, day 67**
+
+- B • [[s05-P66-9]]
+- I • Use the House question on sheet 67. Compare 24 and 26 and underline the age test.
+- S • [[s05-P66-10]]
+- T • [[s05-P66-11]]
+
+**Minute 10, private guide.** Give the matching reasons. Speech protects the resident without a vote. Only 26 meets the House minimum of 25, with other qualifications still to check. The levy applies because $720 exceeds $600. Some permanent residents can enlist subject to further requirements, without guaranteed acceptance. Federal jurors must be citizens. Have writers circle unresolved rows inside their folders. Send these flags to day 68 separately from exit 67 and the calendar.
+
+### Day 68 comparison
+
+Keep the first five minutes of On your own for modeling purposes and duties with the day 67 group. Writers with only older flags annotate clauses then. In minutes 6 to 9 replace further annotations or the separate role retry with one independent response. Use the reading request and summons comparison on sheet 68 for C or O. For overlapping flags, the volunteer readers keep tutoring and request longer hours to help the resident below prepare a reply. Add just the assigned parts to that same response. Writers without flags keep annotating.
+
+**Questions only, day 68**
+
+[[s05-P66-12]]
+
+**Minute 10, private guide.** Check only assigned parts. Readers benefit and officials decide. Civic service continues alongside political advocacy. A qualified citizen must respond to a federal summons unless excused. Voting is voluntary. B • The resident is a person protected by due process, with notice and a chance to reply. I • 32 falls short of 35. S • $550 exceeds $500, so payment is due. T • Enlistment depends on further qualifications. The federal ballot requires citizenship under the rule studied. Keep ten minutes for the value chart.
+
+### At home
+
+On day 67, if the slip is missing, supervise it for five minutes before feedback. Give one minute for recall and two for correction with the chart. This takes eight minutes instead of five, bringing the lesson to 38. Use five minutes of Together for appointment power, purposes and matching notices. Replace the remaining review with four minutes for the assigned comparison and one for feedback. Keep the fifteen-minute calendar. Carry unresolved rows separately to day 68. Use the last five minutes of Together for the role model when needed. Replace the first five minutes of Alone with the combined response and feedback above. Keep ten for the value chart.
