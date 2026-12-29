@@ -33,7 +33,7 @@ Use the first 30 seconds of the two return minutes for folder delivery, the next
 - After 69 check what the vote shows and what it cannot justify.
 - After 70 check the order in force, a stake, safety and a test of danger.
 
-For late 67 and 68 allow 20 seconds per original after class including a cue, up to ten minutes besides the new exit. Return privately on days 69 and 70 respectively. For late 69 and 70 mark at 20 seconds each during individual work on the receiving day. For 69 use four minutes while writers answer the assembly and privacy questions and six during chart work. Display the private check after the response. Return face down at each desk. For 69 mark “vote”, “right” or a check to direct private review. For 70 mark the order, stake or evidence to revisit. At home follow the same routes without peers.
+For late 67 and 68 allow 20 seconds per original after class including a cue, up to ten minutes besides the new exit. Return privately on days 69 and 70 respectively. Allow 20 seconds per late 69 or 70. Mark late 69 “vote”, “right” or a check during repair minute five (annotation), three silent response minutes and six chart minutes. Display feedback after responses. Return face down during continued writing in chart minute seven. Replace final review with one private correction minute. During day 71 record comparison mark late 70 for order, stake or evidence and return face down. At home follow the same routes without peers.
 
 ### Interrupted calendars
 
@@ -48,7 +48,7 @@ After completion compare the seven functions from the practice guide. Accept oth
 Have writers circle unresolved parts inside folders at each check. Include them even after a correct current exit. Read just assigned questions. Give these checks after writing.
 
 - Day 69, shelter • Use displacement in both lines. Explain a refusal and hear a challenge before making it final. Check the independent report for what the witness could see. For continuing C or O use the last two of the five application minutes instead of extra annotation. [[s05-P69-8]]
-- Day 70, assembly • Compare access from afar with live questioning. A majority cannot settle privacy by itself. For continuing D or B use minutes eight and nine of the repair instead of a longer privacy explanation. [[s05-P70-11]]
+- Day 70, assembly • Model for three minutes and annotate alone for two (two and three on short makeup days). In minutes six and seven read for 20 seconds and give 100 to respond. In eight and nine allow 40 seconds for assigned D/B readings and transition, 80 for answers instead of longer justification. In minute ten check access from afar against live questioning. A majority cannot settle privacy by itself. [[s05-P70-11]]
 
 Check C for service continuing alongside political action and O for voluntary voting versus a required response. Check D for equal weights despite unequal totals and B for a reply as well as reasons. Have writers mark each correction privately. Use the same combined response at home.
 
@@ -64,6 +64,6 @@ Check for preference limited by privacy protections. For R add this part to the 
 
 Use the two guided minutes for one response, 90 seconds on decision, prediction, log and omitted stake with a test in phrases and 30 for feedback. Badges allowed, Monday quiet, future uncertain. A wish to find club members could be tested with anonymous reasons for wearing badges. Preserve the 13 independent minutes.
 
-Day 76 • Carry persistent L, Q and R to Values. Keep the market comparison and dissent review. Use three of the eight revision minutes in place of further polishing. Answer flagged parts in two minutes, then check for one. [[s05-P70-15]]
+Day 76 • Carry persistent L, Q and R to Values. Keep the market comparison and dissent review. Replace the last three of eight revision minutes with the leaflet case. Answer flagged parts in two minutes, then self-check privately for one while the teacher finishes the revision scan. [[s05-P70-15]]
 
 Permission governs. Check readers’ needs with anonymous accounts and compare litter counts before and after distribution. Keep the remaining five minutes for the first assessment gap. At home use three of five revision minutes before the two-minute correction.

@@ -16,7 +16,7 @@ A • A town orders evacuation as floodwater rises. A resident wants to stay to 
 
 B • A landowner wants to drain part of a wetland for a shed. Neighbors want to preserve shared habitat.
 
-Take turns defending the competing claims.
+Mark both claims. Wait for the check before taking turns defending them.
 
 | Case | One claim | Other claim | Unanswered question |
 |---|---|---|---|
