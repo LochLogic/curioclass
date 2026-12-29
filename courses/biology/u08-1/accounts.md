@@ -10,7 +10,7 @@ credit: ours
 
 ## Land
 
-Physical weathering breaks rock into pieces. Microbes help release nutrients from minerals. Developing soil can support plants. Roots could hold particles in place, reducing soil loss.
+Physical weathering breaks rock into pieces. Microbes help soil form by releasing nutrients from minerals. Such soils helped plants colonize land and diversify over time. Roots could hold particles in place, reducing soil loss.
 
 Invented for practice. Equal slopes and rain, same starting soil depth. Each square represents one scoop lost.
 
