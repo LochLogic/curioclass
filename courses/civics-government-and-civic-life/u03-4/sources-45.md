@@ -20,17 +20,27 @@ Stevens, majority. Canceling parts of a signed law was the “functional equival
 
 Breyer, dissenting on this issue. He cited “the long history of Presidential discretion in the budgetary context” to defend Congress’s grant. Discretion means room to choose.
 
+<div style="break-before: page"></div>
+
 | Source | Maker and aim | Detail | Link to claim |
 |---|---|---|---|
-| Articles | __________ | __________ | __________ |
-| Marbury | __________ | __________ | __________ |
-| Clinton majority | __________ | __________ | __________ |
-| Clinton dissent | __________ | __________ | __________ |
+| Articles | __________<br>__________ | __________<br>__________ | __________<br>__________ |
+| Marbury | __________<br>__________ | __________<br>__________ | __________<br>__________ |
+| Clinton majority | __________<br>__________ | __________<br>__________ | __________<br>__________ |
+| Clinton dissent | __________<br>__________ | __________<br>__________ | __________<br>__________ |
 
-Claim ______   Check ______   Strong objection ______
+Claim ____________________________________________
+
+Check ____________________________________________
+
+Strong objection ____________________________________________
 
 Practice only. What can you grant? What still needs evidence?
 
-Concession ______   Answer ______   Limit on conclusion ______
+Concession ____________________________________________
+
+Answer ____________________________________________
+
+Limit on conclusion ____________________________________________
 
 Use all four rows in two paragraphs on notebook paper. Underline one link between evidence and your claim.

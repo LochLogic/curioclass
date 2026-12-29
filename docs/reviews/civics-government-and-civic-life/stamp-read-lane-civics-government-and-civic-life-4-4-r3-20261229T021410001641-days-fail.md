@@ -1,0 +1,52 @@
+STATUS: FAIL
+Line: days civics-government-and-civic-life 61-63
+
+I read days 61, 62 and 63 in full and in order, including their home paths, supplies, student prompts, short versions and Tomorrow instructions. The sources, check and respond engines are recognizable in substance. The independent assessment has a defensible teaching trail. The day pages need a repair to the home feedback path, alongside the section-level corrections already counted above.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d061.md:71-79` | FIRM | handoff | The parent is told to give one matching retry “as in class,” but receives neither the retry prompts nor directions for selecting one. `d060.md:75-83` names only `s04-P60-1` and `s04-X60` in its home block. Day 61's home block names none of `s04-P60-7`, `8` or `9`. The generated home view supplies only the items named there (`lesson.py:2545-2549`). The required retry in `handbacks.csv:94` therefore cannot run from the supplied home instructions. | Link the parent directly to the private day 60 key. Name the neighborhood rate for a count-as-rate mistake, the poll base for a registration mistake and island turnout for assumed indifference. Give one prompt only, with one minute to read, two to answer and two to check. Keep the existing 25-minute block and the remaining 20 minutes for writing. |
+| `d061.md:39-43` | SOFT | engine | Writers make two marks in the first minute. The following 210-second scan has no continuing work for students already finished. It is a real check with a teacher response, but the idle time is avoidable. | Have writers begin a claim and one counterclaim in their notebooks during the scan, keeping the marks visible. This also helps restore the writing allocation identified in the section report. |
+| `d062.md:64-68` | SOFT | timing | The stated marking total is accurate, but the heavy-day rule asks the teacher to identify priority questions and how the remaining work is handled. The page gives every decision the same 15 seconds despite the substantially different evidence in, for example, decision 14 and decision 24. | Name the decisions requiring the closest reading, particularly the selection exceptions, authority explanations, source judgments and qualified argument. Explain how short labels are checked while retaining separate component decisions. Keep the honest total or revise it after a timed trial. |
+| `d063.md:56-58,78` | SOFT | content | Every assigned transfer also asks what evidence would change the answer. The only guide example concerns a corrected vote total. A student assigned a constitutional rule or fixed arithmetic expression needs to distinguish a changed premise from evidence challenging an empirical claim. | Give a brief general direction for both settings. For a rule or calculation, name a changed fact or corrected input and its consequence. For an empirical claim, name an observable result and its consequence. Keep the assigned answer undisclosed. |
+| `d063.md:90` | SOFT | handoff | The day gives the reflection repair a precise slot, but the receiving section plan does not currently acknowledge it. Day 64 has no written day file yet. This is a receiving-layer risk, not a missing Tomorrow instruction on day 63. | Retain the outgoing instructions and reconcile the receiving opening as specified in the section report before writing day 64. |
+
+**Counts: 1 FIRM, 4 SOFT.**
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 61 | 1 | 1 |
+| 62 | 0 | 1 |
+| 63 | 0 | 2 |
+
+The section-originating faults are counted only in the section report.
+
+**Data fixes for the lead:** none additional. The existing day 60 retry rows already supply the necessary questions and answers.
+
+**For the layer above:** the day 61 writing allocation and day 63 term-error routing require the section corrections already identified. The day 64 receiving plan needs the reflection repair incorporated into its opening.
+
+**Checked / not checked**
+
+- **Day 61, sources.** Retrieval is visible in `d061.md:31-35`. The attribution check at lines 39-43 has a valid Show move and responses for few and many misses. The independent block exceeds the 13-minute engine floor even after the maximum intervention. Lines 61-63 and 89-91 supply an individual exit and the sealed return. The full and short totals are 5 + 5 + 30 + 5 + 5 = 50 and 5 + 5 + 30 + 5 = 45. The home total is 40.
+- **Day 61, one adult.** Opening scan takes 20 + 90 + 10 = 120 seconds. Together takes 60 + 180 + 30 + 30 = 300 seconds. The writing circuit takes 30 × 25 + 150 = 900 seconds. These fit arithmetically. The circuit requires the organizer to be complete before the teacher reaches the first writer. Marking takes 30 × 20 = 600 seconds.
+- **Day 62, check.** The check engine exempts ordinary retrieval and Show requirements. Five minutes of directions precede 22 + 23 independent minutes. Item allowances are 8 + 4 + 4 + 6 + 23 = 45. Item 4 uses 30 + 4 × 60 + 90 = 360 seconds. Item 5 uses 4 + 9 + 6 + 4 = 23 minutes. The short and home routes retain the 45-minute assessment. Marking takes 30 × 25 × 15 = 11,250 seconds, or 187.5 minutes. Two 94-minute blocks cover it. Actual completion by slower writers has not been trialed.
+- **Day 63, respond.** The feedback opening, first-gap groups and recount Show at `d063.md:28-42` fit the respond exception. The independent portions retain seven minutes of revision and ten of transfer, exceeding the 13-minute floor. The full total is 5 + 13 + 5 + 12 + 10 + 5 = 50. Dropping the extra comparison gives 45. The home total is 40. The first scan takes 30 × 4 = 120 seconds, revision 30 × 10 = 300 seconds, transfer 30 × 12 + 60 = 420 seconds, and reflection 30 × 6 = 180 seconds. The revision and reflection scans have no separately stated movement reserve. They require brief checks at seats.
+- **Reading load.** Using `lesson.words()`, day 61's student page, clean readings, exit card and question total 130 + 153 + 31 + 12 = 326 words before the limited saved-table review. Day 62's actual written packet totals 219 + 180 = 399 words. The separate student page must remain undistributed. Day 63's full repair and transfer masters exceed 400 words individually once expanded, but the assigned-row and assigned-record directions limit what one student must read. I did not count all alternative records as required reading.
+- **Safety and access.** No required disclosure of personal politics, household money, family voting history or citizenship status. The work uses paper, writing supplies and calculators. No physical safety finding. Large print and neutral reading are offered.
+- **Mechanical checks.** Both shape reports and the course shape were run. No named day failed. The frame check passed. The filtered lesson check without browser printing returned zero failures on all three days. The ordinary print check was blocked by the temporary-directory restriction. The day 64 warning is a NOTE.
+
+**Exit and assessment evidence**
+
+| Question | Teaching located | Answer exposure checked |
+|---|---|---|
+| `s04-X61` | `d052.md:39-53` teaches the electoral choice. `d059.md:45,55-57` separates evidence from influence. `d060.md:45,55-57` and `d061.md:47-55` teach participation limits and qualified claims. | Checked the student page, clean readings, returned survey, concession prompt and `exit-61.md:11-13`. The local margin and district participation are fresh. The critic's statement supplies the claim to evaluate. No worked answer is printed. |
+| `s04-E1`, decisions 1-7 | `d052.md:39-53` covers nomination and election. `d053.md:36-56` and `sources-53.md:21-29` cover separate ballots, majority, contingencies, terms and succession. `d054.md:31-53` covers nomination, consent, appointment, tenure and removal. | Checked `packet.md:18-37`, the spoken directions and earlier examples. The two completed congressional rows are the expressly permitted models. The four required routes and successor judgment remain unanswered. |
+| `s04-E2`, decisions 8-10 | `d055.md:35-55` and `sources-55.md:23,35,39-45` teach recruitment, conventions, outreach and lawful enactment. | Checked `packet.md:41-47` and the private guide's spoken prompt. The new actions are supplied as evidence. Their connection to voters and limits still require explanation. |
+| `s04-E3`, decisions 11-14 | `d056.md:35-53` and `sources-56.md:17-33` teach election, party and group channels, nonvoting participation and the limits of influence. | Checked `packet.md:49-53` and earlier playground and petition cases. The crossings and shelter situations are new. No specific response is supplied. |
+| `s04-E4`, decisions 15-19 | `d057.md:35-53` and `sources-57.md:15-33` teach powers, legal duties, organizational rules, expectations and certification. `d058.md:45-47` reinforces the distinction. | Checked `packet.md:55-68`. The fictional grants are evidence students must interpret. The completed eight-cell comparison and explanations for rejecting the rival claims are absent. |
+| `s04-E5`, decisions 20-25 | `d058.md:37-59` teaches sourcing, purpose and omitted conditions. `d059.md:37-59` teaches financial shares, verification and attention versus persuasion. `d060.md:39-57` teaches survey rates and point gaps. `d061.md:51-55` teaches the qualified argument. | Checked both sheets, the spoken instructions, earlier source sheets and unit practice rows. No earlier use of the reserved Chen records or 2018 figures was found. The cards omit purpose labels and published turnout rates. The qualification, comparisons, calculations and verification steps remain student work. |
+| `s04-X63` | `d060.md:57`, `d061.md:47` and `d063.md:42,52-58` teach testing possible causes and identifying evidence that could change a conclusion. | Checked the returned packet, repair contrasts, new cases, transfer sheet and student prompts. The rain claim is fresh. The precise test is confined to the private key. |
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs).
+
+<!-- read-hashes {"day:civics-government-and-civic-life:61": {"courses/civics-government-and-civic-life/u04-4/d061.md": "f4c54798ac351092"}, "day:civics-government-and-civic-life:62": {"courses/civics-government-and-civic-life/u04-4/d062.md": "2938476cb02cc37b"}, "day:civics-government-and-civic-life:63": {"courses/civics-government-and-civic-life/u04-4/d063.md": "5634533591b5b102"}} -->
