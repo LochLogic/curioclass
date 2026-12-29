@@ -11,4 +11,4 @@ The Plough and the Wind, 45.
 
 Invented for practice.
 
-“As chair I use both turns myself.”
+“As recorder I wait until time runs out to check our progress.”

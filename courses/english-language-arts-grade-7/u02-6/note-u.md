@@ -11,4 +11,6 @@ The Plough and the Wind, 45.
 
 Invented for practice.
 
-“I pay today. I planted last spring. I count today’s bills.”
+“I counted the bills. I planted the wheat. I put down the pencil.”
+
+Planting was months before the count. The pencil belongs to the counting scene.

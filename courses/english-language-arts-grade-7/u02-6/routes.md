@@ -57,7 +57,8 @@ Invented for practice. Check your change together or alone. Mark and explain the
 | L | Replace “So cool!” with a formal observation about machinery. | 13, capacity |
 | M | Replace a flood forecast with a closing thought about equipment. | 14, bill |
 | S | Instead of bolding “it helped,” name what helped and how. | 13, machinery |
-| T | Replace “Hello” with a request. Show how it changes the trip. | 15, tool to fetch |
+| T (A17) | Replace “Hello” with a request. Show how it changes the trip. | 15, tool to fetch |
+| T (A19) | Replace “The tool made a noise” with a precise sound, sight or touch that shows movement. | 15, plow action |
 | U | Signal the flashback in “We arrive. We packed. We unload.” | 15, time signal |
 | V | End a trip to see new fields with reflection instead of tomorrow’s plans. | 15, lost cover |
 
