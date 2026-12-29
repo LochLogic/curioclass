@@ -506,20 +506,20 @@ s04-P54-3,The Senate appoints the secretary.,,,x,The President can appoint the s
 s04-P54-4,Both chambers have four-year terms.,,,B,Electors cast separate ballots and Congress counts. House terms last two years and Senate terms six. The acting period allows one election. Accept the assigned correction alone.
 s04-P54-5,The charge alone removes the judge.,,,x,The Senate still has to try the case.
 s04-P55-3,The legislature wants a vote on a bill.,,,C,A state party wants to recruit volunteers.
-s04-P55-4,Both are enacted statutes.,,,K,Recruitment is the Democratic proposal and universal school choice is the Republican proposal.
+s04-P55-4,Both are enacted statutes.,,,K,Follow each proposal verb back to its party.
 s04-P55-5,A lifetime position cannot end this way.,,,I,"Presidential nomination, Senate consent and presidential appointment precede removal on conviction after House impeachment."
-s04-P55-6,The party name proves agreement by every member.,,,x,A phrase like “all members demand” assumes agreement.
-s04-P56-3,It enacts the limit.,,,x,It could supply evidence such as measured noise levels.
-s04-P56-4,The technician.,,,x,The council.
+s04-P55-6,The party name proves agreement by every member.,,,x,Keep the goal and attribute it to the platform.
+s04-P56-3,Speaking at the hearing means agreeing to the limit.,,,x,A witness can offer evidence while opposing the limit. Consent means agreement.
+s04-P56-4,"Yes, the technician calculated it.",,,x,Compare the power to estimate with the power to set a fee.
 s04-P56-5,The staff enact it by publishing the platform.,,,K,The staff advocate. Both chambers must pass identical text before presentation.
-s04-P56-6,Everyone would support the repair.,,,P,The rough patches might draw attention before costs.
-s04-P57-3,The forum host.,,,x,The town inspector.
-s04-P57-4,The association’s pledge is a law.,,,M,Speakers must stop at the time limit.
-s04-P57-5,Only voters can supply evidence.,,,D,The observer supplies evidence to the hearing. The council decides the fee.
+s04-P56-6,Everyone would support the repair.,,,P,Link the new lead to a voter’s choice or the volunteer calls. Avoid assuming a result.
+s04-P57-3,"Yes, the clerk accepted the form.",,,x,Compare what the clerk receives with what the inspector issues.
+s04-P57-4,The guild must translate by law.,,,M,Find the board’s command and the guild’s own words.
+s04-P57-5,Only voters can supply evidence.,,,D,Separate providing a count from exercising the council’s power.
 s04-P57-6,A press report makes the election official.,,,L,"For example, the forum host assigns slots, so speakers cannot claim unlimited time. Accept another placement supported by a rule."
 s04-P58-3,The candidate asks for votes.,,,x,The cleanup circle wants volunteers to count litter.
 s04-P58-4,Ames paid for the appeal.,,,x,The neighborhood coalition paid.
-s04-P58-5,The reporter certifies by forecasting.,,,L,The state notice assigns certification to officials.
+s04-P58-5,The forecast makes the tie official.,,,L,The notice reserves the decisive seal to the harbor registrar. A broadcast lacks that seal.
 s04-P58-6,Payment proves the promise came true.,,,E,It identifies the payer. It cannot establish that weekly service is certain.
 s04-P59-3,Everyone there agreed.,,,x,People attended. Their views remain unknown.
 s04-P59-4,Include the room fee as income.,,,R,Include the $75 and $225 received.
@@ -527,7 +527,7 @@ s04-P59-5,The proposal proves installation.,,,E,The April inspection records the
 s04-P59-6,Printing belongs in the receipt base.,,,R,The two gifts from individuals total $240. The shares sum to 100%.
 s04-P60-3,Every resident requested it.,,,x,It documents the request of the signers.
 s04-P60-4,Always use registered voters.,,,N,Use the citizen population in that row.
-s04-P60-5,The gift proves a bargain.,,,O,The bases are $48 and ten visitors. Shares are 25% and 60%. Strike all three claims.
+s04-P60-5,The gift proves a bargain.,,,O,"Keep the visitor majority. No exchange or voting effect is recorded, and visitors alone cannot represent all residents."
 s04-P60-6,Every voter was represented because everyone asked agreed.,,,x,The sample consists only of morning market volunteers.
 s04-P61-3,No one should debate.,,,x,Careful debate can take time.
 s04-P61-4,Both statements are laws.,,,K,Amendment XVII supplies the rule and the Democratic Party makes the proposal.
@@ -542,3 +542,25 @@ s04-P54-8,I. The justice stays for life.,,,I,"H. The President nominates, the Se
 s04-P54-7,B. Both terms start again in year 5.,,,B,Count two and six years from year 1.
 s04-P54-7,J. Acting never counts.,,,J,27 months acting exceeds two years.
 s04-P54-8,H. Voters choose the next justice.,,,H,The President nominates and appoints with Senate consent.
+s04-P55-7,Every candidate agrees with every proposal.,,,x,Check who issued the platform and whose own words are missing.
+s04-P55-8,Calling voters makes it part of the executive branch.,,,C,Separate recruiting helpers from carrying out laws.
+s04-P55-9,The party vote creates the grant.,,,K,Compare a delegate vote with a vote on a bill in Congress.
+s04-P56-7,Music group membership gives a council vote.,,,x,Identify which body votes and which can submit evidence.
+s04-P56-8,The teenager cannot participate.,,,D,Follow the recording to the board and locate the final choice.
+s04-P57-7,The board can compel translation.,,,M,Check which action the meeting rule actually requires.
+s04-P57-8,A prediction makes the result official.,,,L,Compare the forecast with the state officials’ power to certify. Check the vote limit. The law says nothing about corrections. Classify the duty to report accurately separately.
+s04-P57-9,The survey certifies the result.,,,L,Find the grant of power and compare it with collecting opinions.
+s04-P57-10,Canceling violates the ballot law.,,,M,Underline the act required by law and compare it with the promise.
+s04-P57-11,None of these matters without a penalty.,,,x,"For each duty, consider how ignoring it could affect a voter’s choice or the information readers use."
+s04-P56-5,Campaign staff belong in the legislative branch.,,,C,Separate advocating for a bill from exercising legislative power.
+s04-P58-7,The ad proves the lights work.,,,E,Look for evidence dated when the lights should work.
+s04-P59-7,Receipts are $53.,,,R,Follow each payment from payer to recipient.
+s04-P59-8,The timing proves they made a deal.,,,O,Identify what the record says about an agreement.
+s04-P59-9,Dues were 28%.,,,F,Divide the dues by all receipts and convert to percent.
+s04-P59-10,The photo won votes.,,,P,Distinguish being noticed from changing a choice. Check what else could affect that choice.
+s04-P60-8,Use 72 because turnout always uses registration.,,,N,Match the word all to the group named in the question.
+s04-P60-9,Islanders cared less.,,,Q,Ask what the rate measures and how you could investigate a barrier.
+s04-P58-5,Radio staff must check twice.,,,M,The notice gives staff a choice about checking totals again.
+s04-P59-4,The gift was 75%.,,,F,Use the $300 received as the base. Convert the quotient to a percent.
+s04-P60-5,Rent adds $8 to receipts.,,,R,The gift enters the account. Rent leaves it. Only incoming payments count toward receipts.
+s04-P60-7,The rate was 26%.,,,F,Label the count and divide by everyone surveyed.
