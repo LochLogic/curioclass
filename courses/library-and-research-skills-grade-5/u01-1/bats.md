@@ -23,9 +23,9 @@ Yesterday ||||| · Tomorrow ?
 
 How do **(1) bats (2) find their way** in the dark?
 
-Known ______ Missing ______ Small enough? ______
+Known ______________________ Missing ______________________
 
-Why? ________________________________________
+Small enough? Why? ________________________________________
 
 Key words ______________________________
 
