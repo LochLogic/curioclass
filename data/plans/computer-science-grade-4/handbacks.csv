@@ -32,8 +32,8 @@ from_day,to_day,what,where,minutes,error,note
 9,10,s02-X9,own,5,C,Second round. Restore a missing stop in the park directions. Cover unused rule and reset for the second test. Check both results and the claim.
 9,11,route draft,Set-up,0,,Read note with X10. Share two minutes normally or the one direction minute under the short unit schedule. Clear both before scoring.
 10,11,s02-X10,Set-up,2,,"Two minutes with the draft. Short unit setup allows only one shared minute with folders preplaced. Act on circled cue, read note and clear. Full return needs one more minute on that path."
-10,12,s02-X10,repair,5,D,"Reset and rerun in minutes 1 to 5, short 1 to 3. With both flags use both rounds. Single flag gets five minutes. Reserve final two for changed inputs."
-10,12,s02-X10,repair,5,E,"Explain lost turn in minutes 6 to 10, short 4 to 6. Replace final examples with one minute for fault and access and, if folded, one for link and life when flagged. With both flags use both rounds. Single flag gets five minutes. Reserve final two for changed inputs."
+10,12,s02-X10,tray,3,D,First three minutes to reset and run. Extend by the first two extra minutes when available. Finish with changed inputs in the final two repair minutes.
+10,12,s02-X10,repair,3,E,"Begin reasons in the last two extra minutes when available. Continue for three minutes here, replacing final examples with the sample checks when needed. Test changed inputs in the last two minutes. A lone gap gets five minutes across both rounds."
 11,12,s02-E1,repair,0,A,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
 11,12,s02-E1,repair,0,B,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
 11,12,s02-E1,repair,0,C,Share the parallel repair block with X10. Combine all flags on one card. Revise after feedback.
@@ -47,3 +47,4 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s02-E6,repair,1,,Only if day 6 folds. First 30 seconds of another shared minute. Compare link reach. Use the parallel repair card before the final two minutes on either schedule.
 9,12,s02-P9-7,repair,0,,Only if day 6 folds. Preplace the intact marked strip in the folder with panel 4 facing up. In the second 30 seconds of the shared Link and Life minute use the circled cue to correct or verify a radio label from resource to waste. Keep the final two minutes for changed inputs.
 7,9,pattern strips,Warm-up,1,,Only when day 8 folds. Return the intact marked sheet in the folder and use its last-pass cue during the clap change on the original strip.
+12,13,s02-R1 s02-R2 s02-R3 s02-R4 s02-R5 s02-R6 s02-R7,Warm-up,1,,"Return day 12 slips and assigned Exit box work privately in folders. After envelope retrieval, correct or verify one circled move. Short day uses the first minute of Teach instead. Include Link and Life only when day 6 folded."
