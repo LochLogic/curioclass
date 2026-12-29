@@ -16,16 +16,14 @@ credit: ours
 
 ## Center card
 
-Draw just the nucleus with three protons and four neutrons. ____________
+The nucleus has three protons and four neutrons. Draw it on the Center side of your model sheet.
 
 ## Outside card
 
-A neutral atom has two positive charges in its center. Mark the missing negative region and explain the balance. ____________
+A neutral atom has two positive charges in its center. Use the Outside side of your model sheet. Mark the missing negative region and explain the balance.
 
-## Paper counters
+## Count record
 
-C   C   O   O   O   O   H   H   H   H   H   H
+Observed count ____________________________________________________
 
-+   +   +   +   −   −   −   −
-
-Observed count ____________   Possible explanation ____________
+Possible explanation ____________________________________________________

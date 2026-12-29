@@ -259,3 +259,5 @@ from_day,to_day,what,where,minutes,error,note
 96,97,s07-P96 s07-X96,Partners,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P97-C2, s07-P97-J2, s07-P97-S2 or s07-P97-U2. An open letter joins the day 109 return."
 97,98,s07-X97,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P98-I2 or s07-P98-T2. An open letter joins the day 109 return."
 97,98,s07-X97,On your own,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P98-I2 or s07-P98-T2. An open letter joins the day 109 return."
+98,99,s07-X98,Teach,5,,"Only above one third of the class. First five minutes, one retry with the dated silk case from the section 7.2 opener. Trace continuing trade, the loan, repayment, possible loss and a commission for a painter. Log remaining D or K for day 109."
+98,99,s07-X98,On your own,5,,"Only for a group of one third or less. First five minutes while others annotate, one retry with the dated silk case from the section 7.2 opener. Trace continuing trade, the loan, repayment, possible loss and a commission for a painter. Log remaining D or K for day 109."

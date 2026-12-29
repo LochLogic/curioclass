@@ -55,6 +55,7 @@ Keys
 7. A key in one section never contradicts a key in an earlier one. Search items.csv for the same place, person or idea.
 41. Work each question on the printed page, with its picture, grid and lines: the answer fits the space, the picture shows what the key says, and the direction names every blank. The key asks for nothing the prompt does not ask, and accepts other true reasons.
 58. When a question asks for a drawing, table or model, leave open space for it: put {tall} or a blank box or grid under the question, big enough for every part asked. Ruled lines alone are a hard fault. A slip or sheet that goes back to its student has a name line.
+66. You cannot see the printed sheet, so type only what prints as typed. A line that starts with a plus sign or a dash and a space becomes a bullet: put plus and minus signs, card faces and element squares in a table. Anything students cut out has its own sheet with one item to a cell, and cutting time in the preparation minutes.
 64. Sizes that worked in print: a grid students plot on is about 3 inches wide, a long division has a box at least 2 inches tall, and an answer in words gets full-width lines, never a blank under 3 inches. Two long divisions with three or more digits need 8 minutes on an exit.
 57. In items.csv the steps cell says "Needed for has it:" and lists only what the question asks for. Anything true but unasked goes after "| Extra, never required:". A copy of the model answer is not a key.
 
