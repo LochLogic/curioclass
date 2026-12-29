@@ -1,0 +1,49 @@
+---
+piece: blank
+course: computer-science-grade-4
+unit: 1.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Hide the weather symbol until the cover rehearsal. Give results from the practice key after each move. Back with pad.md.
+---
+# Station panels
+
+Folder __________     Invented for practice.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 94" role="img" aria-label="Three separate faults and a weather cover"><g stroke="#183e55" stroke-width="2.5" stroke-linejoin="round" fill="#e1f3ef"><g transform="translate(0 0)"><rect x="46" y="4" width="45" height="59" rx="4"/><circle cx="68" cy="42" r="13"/><circle cx="68" cy="16" r="6"/><path d="M100 22L127 49M127 22L100 49" fill="none"/><text x="10" y="87" font-family="Arial" font-size="20" stroke="none" fill="#163448">Silent</text></g><g transform="translate(160 0)"><rect x="12" y="6" width="110" height="52" rx="4"/><rect x="21" y="13" width="40" height="38" rx="4"/><path d="M48 33L75 45L60 48L54 60Z" fill="none"/><text x="10" y="87" font-family="Arial" font-size="20" stroke="none" fill="#163448">Click fails</text></g><g transform="translate(320 0)"><rect x="8" y="5" width="86" height="45" rx="4"/><rect x="32" y="15" width="96" height="48" rx="4"/><text x="39" y="45" font-family="Arial" font-size="20" stroke="none" fill="#163448">Calendar</text><text x="10" y="87" font-family="Arial" font-size="20" stroke="none" fill="#163448">Puzzle hidden</text></g><g transform="translate(480 0)"><circle cx="66" cy="34" r="16"/><path d="M66 4V12M66 56V64M36 34H44M88 34H96" fill="none"/><text x="10" y="87" font-family="Arial" font-size="20" stroke="none" fill="#163448">Weather</text></g></g></svg>
+
+Sort into hardware and software. Mark input, process and output on each system diagram.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 94" role="img" aria-label="Four things to sort"><g stroke="#183e55" stroke-width="2.5" stroke-linejoin="round" fill="#e1f3ef"><g transform="translate(0 0)"><rect x="16" y="8" width="104" height="54" rx="4"/><path d="M16 47H120M68 47V62" fill="none"/><text x="10" y="87" font-family="Arial" font-size="20" stroke="none" fill="#163448">Touchpad</text></g><g transform="translate(160 0)"><rect x="46" y="4" width="45" height="59" rx="4"/><circle cx="68" cy="42" r="13"/><circle cx="68" cy="16" r="6"/><text x="10" y="87" font-family="Arial" font-size="20" stroke="none" fill="#163448">Speaker</text></g><g transform="translate(320 0)"><rect x="12" y="6" width="112" height="54" rx="4"/><text x="41" y="42" font-family="Arial" font-size="20" stroke="none" fill="#163448">0:05</text><text x="10" y="87" font-family="Arial" font-size="20" stroke="none" fill="#163448">Timer app</text></g><g transform="translate(480 0)"><rect x="12" y="6" width="112" height="54" rx="4"/><path d="M22 50L55 20L72 42L88 24L116 50" fill="none"/><text x="10" y="87" font-family="Arial" font-size="20" stroke="none" fill="#163448">Drawing app</text></g></g></svg>
+
+| Calculator | Bus display |
+|---|---|
+| Keys ___ | Bus location ___ |
+| Add ___ | Estimate arrival ___ |
+| Total ___ | Arrival time ___ |
+
+**Troubleshooting card**
+
+1. Name the failed job.
+2. Check the marked plug or setting.
+3. Restart if needed.
+4. Try a simpler task.
+5. Still stuck? Ask an adult.
+
+Change one thing at a time. Repeat the failed job after each change. Stop when it works.
+
+**Station choices**
+
+Chime · sound switch or calendar. Mouse · marked plug or sound. Puzzle · front window or sound.
+
+**Find the first mismatch**
+
+Listen for a clip. It stays silent. The student changes the window and waits. Mark the first step to change.
+
+Message stuck · airplane mode on · marked mode switch or caption size. Trace your choices on paper.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 52" role="img" aria-label="Caption samples at two sizes"><g stroke="#183e55" stroke-width="2.5" stroke-linejoin="round" fill="#e1f3ef"><text x="5" y="34" font-family="Arial" font-size="20" stroke="none" fill="#163448">Size 12</text><text x="100" y="34" font-size="14" stroke="none" fill="black">Rain</text><text x="255" y="34" font-family="Arial" font-size="20" stroke="none" fill="#163448">Size 24</text><text x="350" y="34" font-size="28" stroke="none" fill="black">Rain</text></g></svg>
+
+A reader enlarges tiny words and closes the page. What test is missing?
+
+Swap stories. A chime switch changed. A puzzle came forward. What evidence is missing from each?

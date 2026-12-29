@@ -1,0 +1,20 @@
+item_id,shown,compute,value,error,note
+s01-X1,I opened the case to check the pad.,,,A,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X1,I turned it on and finished.,,,B,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X2,"Cable always wins, even for this book.",,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X2,Use the other network because open means safe.,,,F,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X3,They are all login. Signing in opens the draft too.,,,D,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X4,After pickup there's no waste left.,,,E,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E1,I opened the case to check inside.,,,A,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E1,I seated the loose cable and went on without typing again.,,,B,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E2,Cable for both because a cable always makes a connection faster.,,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E2,Choose the unfamiliar network because it is open.,,,F,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E3,Card 6 is login. Signing in lets me change everything.,,,D,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E4,The tablet stops being waste once the truck takes it.,,,E,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R1,Open the microphone case.,,,A,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R1,I turned the page and stopped without looking again.,,,B,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R2,"Cable is always faster, even at the order desk.",,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R2,Take the unknown link since it is open.,,,F,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R3,Every reader who signs in can see all loans.,,,D,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R4,The printer vanished at pickup.,,,E,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R5,Cable always wins at both spots.,,,C,Use only for the stated reasoning. Clarify unclear language privately.

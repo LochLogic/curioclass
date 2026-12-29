@@ -1,0 +1,59 @@
+---
+piece: blank
+course: computer-science-grade-4
+unit: 1.1
+version: draft, not yet taught
+credit: ours
+---
+# Club cards
+
+Folder __________     Invented for practice.
+
+Circle what to leave off a pretend public profile.
+
+Home address · school badge photo · favorite season
+
+Hardware or software? Screen ______ App ______
+
+**Club entrance**
+
+Covered secret [ ■ ]   Account [ ■ ]   Door ______
+
+| Login | Permission |
+|---|---|
+| __________ | __________ |
+
+**Cards to place**
+
+| Match the covered secret | Unlock the library | Open the studio |
+|---|---|---|
+| Door [ ■ ] | Library [ ▲ ] | Studio [ ● ] |
+
+**Try the keys**
+
+Visitor [ ◆ ] · Music [ ◆ ] · Supplies [ ★ ]
+
+Cupboard [ + ] · Key [ + ]
+
+| Visitor | First key | After the trade |
+|---|---|---|
+| Baker | Kitchen | ______ |
+| Guard | Gate | ______ |
+| Clerk | Office | ______ |
+
+Trade the guard's and clerk's keys. Who can enter each place now?
+
+Partner cards · River [ gate ] and Sky [ office ]. Change one room without changing who entered.
+
+**Repair**
+
+Staff confirmed both links below. Circle the faster time in each row.
+
+| Place | Cable | Wireless |
+|---|---|---|
+| Hall | 16 seconds | 23 seconds |
+| Loft | 31 seconds | 24 seconds |
+
+Only the staff link reaches the meeting room. An open lobby offer has no owner listed. What will you do?
+
+Desk test · staff wireless 32 seconds · school cable 27 seconds · unknown offer. Mark the faster school link. Cross out any unconfirmed offer.
