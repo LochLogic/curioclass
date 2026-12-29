@@ -199,7 +199,7 @@ s03-P18-3,Use the same cup for both labels.,,,K,Read the complete name on each c
 s03-P18-4,One and one.,,,E,Start with eight and add one on each pass.
 s03-P18-5,Open opens the roof.,,,D,Follow the balloon beyond the roof.
 s03-P18-6,"First run 3, 5, 5, 1.",,,E,Carry the previous value through the pause and add to it on a gain.
-s03-P18-7,"First run 3, 4, 4, 1.",,,E,Change only the first gain and keep the position of each pause.
+s03-P18-7,"3, 5, 5, 1.",,,E,Change only the last step. Take one away from the eight the box holds.
 s03-P19-1,Remove the drawing action.,,,B,Use one side per pass.
 s03-P19-2,The first read is wrong.,,,x,Separate reading the tile from giving the point.
 s03-P19-3,Keep testing smooth.,,,C,Carry each value through Read and Test. Change it only on Add.

@@ -12,7 +12,7 @@ Private folder number __________
 
 Invented for practice. A made-up city program lets each supervisor decide eligibility and remove participants without warning.
 
-Use exit card 68. What replacement rule would protect both equality and due process?
+Use exit card 68. What replacement rule would protect both equality and due process? Tell what it says about eligibility and about removal.
 
 ______________________________
 
