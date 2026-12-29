@@ -11,6 +11,7 @@ teacher_note: Class and home master. Print one numbered fold per writer. Cover a
 <style>
 @page { size: 11in 17in; }
 body.student { max-width: 10in; font-size: 12pt; line-height: 1.15; }
+.student .sketch.work { height: 1.6in; } .student .sketch.tall { height: 2.4in; }
 .pairs { break-before: page; column-count: 2; column-gap: .3in; }
 .pairs div { break-inside: avoid; border-bottom: 1px solid; padding: .22em 0; }
 </style>

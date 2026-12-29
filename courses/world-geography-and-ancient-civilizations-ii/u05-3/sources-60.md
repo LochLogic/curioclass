@@ -8,6 +8,10 @@ teacher_note: One per student. Use the reverse for writing. Reveal records after
 ---
 # A claim across sources
 
+<style>
+.student .sketch.tall { height: 2.3in; }
+</style>
+
 Made-up pass • The steep trail adds a day. What cost might rise and why? ______
 
 Mark evidence of exchange on the saved map, bands, Amida note and Baekje account.
