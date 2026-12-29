@@ -15,6 +15,6 @@ Use school devices only, with single letters, no network or accounts and cameras
 
 On day 3 compare the start and end of one game. On day 4 take away a paper post. Who still has a copy? Cover the model before the sort. Read all words aloud. Offer raised outlines, signed turns, pointing, a scribe and the visible sound mark. At home trade roles with the child.
 
-Keep checks covered until each turn. Hear one child per pair on day 3 and the other on day 4. Hold feedback until all linked answers are in. On day 6 return written cues privately and let children revise before scoring.
+Keep checks covered until each turn. One child per pair draws a press sheet on day 3 and the other on day 4. Every child draws the boat story on day 5. Hear only children whose sheet is unclear, 60 seconds each, 45 to speak and 15 to mark and move. Start with anyone who answers by speech, sign or pointing. Repeat the question without hints. The sheet is the scored record. A partner’s report is never a score. After day 3 or 4, hear anyone still unclear at a quiet time before day 6. Hold feedback until all linked answers are in. On day 6 return written cues privately and let children revise before scoring.
 
 **If a student tells you something.** Listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is. At home, do not handle a child’s disclosure alone. The national child abuse hotline offers help with suspected abuse. The 988 crisis line offers help in a mental health crisis.

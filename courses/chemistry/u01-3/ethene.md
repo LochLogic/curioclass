@@ -10,7 +10,11 @@ credit: ours
 
 ## First idea
 
-Must every substance containing only carbon and hydrogen follow the methane pattern? ____________
+Must every substance containing only carbon and hydrogen follow the methane pattern?
+
+___________________________________________________________________________
+
+___________________________________________________________________________
 
 ## Structure fold
 
@@ -20,4 +24,8 @@ Each H belongs to the adjacent carbon. Trace both lines between the carbons.
 
 Pairs counted at the left carbon ____________   At the right ____________
 
-My revised explanation ____________
+My revised explanation
+
+___________________________________________________________________________
+
+___________________________________________________________________________

@@ -3141,3 +3141,14 @@ Lemay: "please make any improvements needed for what didnt go so well."
 - **The decision.** Keep the student work. The teacher marks only the key questions closely, sorts or spot-checks the rest,
   spreads it over several days, and the page prints the honest time. End-of-unit check questions stay marked in full.
 - **Where.** docs/pipeline/kit/voice.txt point 6 and AGENTS.md. Days already written come over at their next pass (later.csv L317).
+
+## 2026-12-29: records settled at the reset (lead, from what happened)
+
+- **Final reads in the side subjects.** Since the push of 2026-12-25 every section in every subject gets Claude's final read.
+  This ends the 2026-12-21 and 12-22 practice of landing side subjects on a Codex pass.
+- **Keys and new units.** During the push, lanes write ahead and the key reads follow. No unit is called done until they pass.
+- **The 2026-12-21 picks** (marking in ELA 5 unit 4 and social studies 5, Respond and rehearsal days) now live in
+  docs/COURSE-RUN.md, stage 6.
+- **The daily pool** (Lemay, 2026-12-28): Codex refills at 16:00 MST each day through 2026-12-31, and each day's pool is used
+  by then. At the end of a pool, one job at a time, picked by hand for its value.
+- **The reset** (Lemay, 2026-12-29): after a long stretch, run docs/RESET-CHECKLIST.md.

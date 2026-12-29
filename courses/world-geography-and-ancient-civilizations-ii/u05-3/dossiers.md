@@ -38,13 +38,13 @@ b (1) Centuries of Vedic roots (2) Vedas (3) Upanishads. Diverse Hindu teachings
 
 c Buddha, sixth–fourth centuries BCE (1) suffering (2) craving (3) cessation (4) Eightfold Path. @8 (5) renewed life after death.
 
-d Mauryan Ashoka, third century BCE (1) post-Kalinga restraint (2) Buddhist teacher support (3) Edict XIII claims influence toward Mediterranean Europe and North Africa. (4) Later Mahavamsa reports Moggaliputta sending teachers including to Lanka. Gupta +320 to +550 patronage (5) Sanskrit literature (6) sculpture (7) painting. @8 (8) royal religious art.
+d Mauryan Ashoka, third century BCE (1) post-Kalinga restraint (2) Buddhist teacher support (3) Edict XIII claims influence toward Mediterranean Europe and North Africa. (4) Later Mahavamsa reports Moggaliputta sending teachers including to Lanka. Gupta patrons +320 to +550 (5) Sanskrit literature (6) sculpture. (7) Vakataka patrons, fifth-century CE Ajanta paintings. @8 (8) royal religious art.
 
-e (1) Textual varna ideals (2) changing birth groups (jatis) (3) occupational exclusion (4) untouchability banned +1950 (5) continued discrimination and Dalit resistance. @8 (6) ranked occupations.
+e (1) Textual varna ideals (2) changing birth groups (jatis) (3) occupational exclusion (4) Article 17, +1950, banned untouchability and made imposing such restrictions punishable. (5) Dalit rights campaign seeks government accountability for continuing discrimination. @8 (6) ranked occupations.
 
 f (1) Sanchi mound before 1 CE. Fifth century CE (2) Ajanta paintings (3) iron-pillar inscription script. (4) Aryabhata astronomy +499 (5) decimal places (6) zero arithmetic by seventh century CE. Babylonia @2 (7) base-sixty place markers around −400 (8) astronomical diary −323.
 
-g (1) Oases (2) passes toward @4 (3) desert costs (4) demand (5) seasonal winds (6) ports linking @9, Western Asia and @1. Explain profit. @2 (7) riverboats.
+g (1) Oases (2) mountain passes toward @4 (3) desert costs (4) demand (5) seasonal winds (6) ports linking @9, Western Asia and @1. @2 (7) riverboats. (8) Caravan horses graze between stops.
 
 C • China @4
 
@@ -52,10 +52,10 @@ a Shang–Zhou −1600 to −256 (1) kings (2) scribes (3) divination (4) school
 
 b Confucius (1) ethical government (2) conduct (3) unequal mutual family/social duties. Taoism (4) natural harmony (5) non-forcing. @6 (6) I-b (7) I-c.
 
-c Qin −221 to −206 (1) conquest (2) officials (3) strict laws (4) common measures (5) forced walls/roads (6) deaths. @6 (7) Mauryan empire (8) I-d(1).
+c Qin −221 to −206 (1) conquest (2) officials (3) strict laws (4) common measures (5) Qin rulers forced wall and road labor. (6) Some workers died building the wall. @6 (7) Mauryan empire (8) I-d(1).
 
-d Characters (1) meaningful syllables (2) sound clues (3) meaning clues. @8 (4) sound/meaning signs. (5) Alphabet letters chiefly sounds. @6 (6) Indus I-a(5).
+d Characters (1) meaningful syllables (2) sound clues (3) meaning clues. @8 (4) sound/meaning signs. (5) Alphabet letters chiefly sounds. @6 (6) Indus I-a(5). @4 (7) Shang bone inscriptions before −1000 (8) Qin prescribed common written forms −221 to −206.
 
 e Pre-Qin (1) cast bronze vessels/weapons (2) silk clothing/exports. (3) Han writing paper. (4) Ninth-century CE gunpowder, later fireworks/weapons. @6 (5) ironwork I-f(3) (6) textiles.
 
-f (1) Silk west (2) horses/glass east (3) relays across Asia/Africa/Europe via @6 (4) Buddhism from @6 around first century CE.
+f (1) Silk west (2) horses/glass east (3) merchant relays across Asia/Africa/Europe via @6 ports (4) Buddhism from @6 around first century CE. (5) Han envoy Zhang Qian sought allies in @3, second century BCE.
