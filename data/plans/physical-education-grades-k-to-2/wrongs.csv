@@ -1150,7 +1150,7 @@ s21-X225,Travels on an assigned stationary action.,,,I,Check the requested movem
 sC-E226-1,Follows straight ahead after the turn.,,,BN,Trace the bend from a safe distance.
 sC-E226-2,Runs out of bounds to escape.,,,BO,Find room inside the boundary.
 sC-E226-3,Picks water alone as the snack.,,,BP,Choose food for energy before the next round.
-sC-E226-4,Chooses caffeinated soda before play.,,,BQ,Compare drink pictures and choose water or suitable plain milk.
+sC-E226-4,Chooses a drink with caffeine before play.,,,BQ,Compare drink pictures and choose water or suitable plain milk.
 sC-E226-5,Repeats the ticket rule without a reason.,,,BM,Contrast endless tries with a turn for the next player.
 sC-E226-6,Says only that the throws should be better.,,,BR,Choose one action to count.
 sC-E226-6,Plans four hits in three throws.,,,BS,Fit the aim to the throws available.
@@ -1167,7 +1167,7 @@ sC-E226-11,Swings past without contact.,,,X,Track the ball on a stable tee.
 sC-E227-1,Follows straight ahead after the turn.,,,BN,Trace the bend from a safe distance.
 sC-E227-2,Runs out of bounds to escape.,,,BO,Find room inside the boundary.
 sC-E227-3,Picks water alone as the snack.,,,BP,Choose food for energy before the next round.
-sC-E227-4,Chooses caffeinated soda before play.,,,BQ,Compare drink pictures and choose water or suitable plain milk.
+sC-E227-4,Chooses a drink with caffeine before play.,,,BQ,Compare drink pictures and choose water or suitable plain milk.
 sC-E227-5,Repeats the ticket rule without a reason.,,,BM,Contrast endless tries with a turn for the next player.
 sC-E227-6,Says only that the throws should be better.,,,BR,Choose one action to count.
 sC-E227-6,Plans four hits in three throws.,,,BS,Fit the aim to the throws available.
