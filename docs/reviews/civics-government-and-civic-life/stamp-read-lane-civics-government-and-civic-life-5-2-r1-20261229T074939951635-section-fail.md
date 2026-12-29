@@ -1,0 +1,124 @@
+STATUS: FAIL
+Line: section civics-government-and-civic-life 5.2
+
+## Reader: clock (its own verdict: fail)
+
+I read the section plan, all nine non-day pieces, the unit plan, the relevant course rules and data rows, and the private practice guide that supplies replacement schedules for days 67 and 68. The ordinary parts total 50 minutes, or 45 without Partners. Three timing faults remain on the repair and completion paths. The section is not ready for final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u05-2.md:47,53,123-126` | FIRM | timing | Day 69 gives the linked equality and procedure repair two minutes in Warm-up and three in Together. That is five minutes against the promised five-minute model **and** five-minute fresh application. The unit requires ten minutes at `s05.md:109,189`. The other 12 Together minutes belong to the two cases, and all 13 independent minutes are expressly protected after the repair. Adding the missing five makes 55 minutes full or 50 short. | Keep the existing two plus three minutes for modeling. Add a fresh common-standard and appeal decision to the independent shelter records. Devote the first five independent minutes to applying both tests to those records and the remaining eight to completing the comparison and justified limit. Revise the protection sentence to describe all 13 minutes as independent source work, including that application. Update the sheet, practice row and guide together. |
+| `u05-2.md:65,102-107,123-128,144-149` | FIRM | one-adult | The five supervised minutes for a missing slip have no replacement schedule on days 68, 69 or 70. All three openings already have five minutes of work. The missing-slip branch therefore costs 55 minutes full or 50 short. Even one missing slip leaves 29 classmates without named work for those five minutes. The day 67 replacement in `u05-1/practice-key.md:88-92` resolves that earlier branch, but line 113 only directs the teacher to hold day 68 returns. | Give each receiving day an explicit makeup opening with preplaced closed folders, five supervised minutes and a silent five-minute notebook task for peers. Identify the minutes replaced on both calendars. Preserve the private corrections, current retrieval, individual source work and exit. Add equivalent home schedules, including day 68's older return. |
+| `u05-2.md:85-86,102` | FIRM | timing | The promised fifteen supervised minutes for an interrupted calendar have no assigned place before day 68 feedback. Day 67 already uses all 50 or 45 minutes. Running the completion at the next opening would require 65 or 60 minutes, even without a missing exit. Neither the supervising adult's time nor the other students' work is allocated. | Name a real fifteen-minute supervised recovery period and its paper route before calendar feedback. If no such period exists, supply a revised receiving-day schedule that reserves all fifteen minutes and gives completed writers a corresponding independent task. Keep the seven-role practice and its feedback intact. |
+
+Counts: 3 FIRM, 0 SOFT.
+
+Data fixes for the lead: Update `handbacks.csv` rows `s05-X67`, `s05-X68` and `s05-X69` with the actual makeup opening, peer task, late marking and return arrangements. Update `s05-X68` to identify the five-minute independent application completing its ten-minute repair. Extend `items.csv` row `s05-P69-5` and its supporting records to include that application if the proposed repair is adopted.
+
+For the layer above:
+
+- `s05.md:197` assigns day 69 ten minutes of modeling and fifteen minutes of paired analysis. The section allocates seven and twelve respectively. Even before a separate repair, the unit's five-minute opening, ten-minute model, fifteen-minute paired analysis, thirteen-minute independent floor and five-minute exit total 48 minutes. Specify a worked 45-minute allocation in the unit plan, including where the linked repair fits without cutting the worked example.
+- `scope-and-sequence.md:130-135` calls for folding day 70 into day 69 on the approximately 150-day route and expressly says the route is unproved. The two current shortened lessons total 90 minutes. Supply a combined 50-minute plan identifying the retained cases, perspective model, independent work, repairs and evidence. The existing two separate 45-minute schedules do not establish that route.
+- If the calendar recovery requires a separate school period, confirm where that period exists before relying on it.
+
+For the layers below: Correct the scan allocations on days 67-70 and provide the missing day 70 extension record. The days report gives the arithmetic. Carry the three section findings into the affected day pages without counting them again.
+
+Checked / not checked:
+
+- Checked one adult, 30 students, 15 seated pairs, full and short periods, individual and whole-class repair branches, missing work, prior returns, preparation, marking, paper availability and home alternatives.
+- Checked the replacement instructions in `u05-1/practice-key.md:82-131`. Day 67's makeup schedules total 50 and 45 minutes. Its revised home schedules total 37 and 40 minutes.
+- The course meets daily. No once-a-week schedule is specified.
+- No safety fault found in the assigned activities.
+- Ran the read-only course shape command. Mechanical reports, item validity and general handoff review were outside this reader's narrowed assignment.
+- Timing estimates use the brief's allowances and the supplied pages. No outside sources or memory-derived factual claims were needed. Classroom performance remains untested.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: questions (its own verdict: fail)
+
+I read the complete section plan, opener, four source sheets and four exit cards against the unit plan, course rules, question records, keys and source rows. The four exits require distinct applications. The section nevertheless needs another round before the final read. Several practice questions disclose their answers, the day 70 independent task repeats the modeled cases, and one legal conclusion needs a supporting source in the ledger.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u05-2.md:82`, `items.csv:688` | FIRM | key | **S1. Appointment power.** `s05-P67-2` says “A mayor has appointment power” and immediately asks who can appoint the clerk. The intended board answer is already stated. The plan also models the appointment before checking that very appointment. This breaks lessons 1 and 29. | Model a different use of an officeholder's authority. Give the clerk case a short charter provision describing who fills a vacant town post. Ask which action actually fills the vacancy and why the residents' request or protest cannot do so. Require application of the grant. |
+| `sources-67.md:15-25`, `items.csv:691` | FIRM | key | **S2. Calendar answers in the entries.** The independent task requires naming each role and identifying a conditional duty. Tuesday explicitly names the juror, Wednesday explicitly labels the tax required, and Sunday supplies the officeholder's title. A student can fill the Tuesday role cell and box Wednesday without making either judgment. This breaks lessons 38 and 55 and the independent seven-role requirement in `s05.md:204`. | Replace Tuesday with “After selection for a trial, Sam compares two photographs.” Give Wednesday an invented liability rule and facts that satisfy it, without labeling it required. Replace Sunday with an actor exercising a power granted by a town charter. Retain all seven roles and require a contribution for each. |
+| `sources-67.md:24`, `items.csv:691`, `wrongs.csv:690` | FIRM | key | **S3. The demonstration does not establish opposition.** A silent demonstration can express support. The required answer says the protester signals opposition, while `u05-1/practice-key.md:16` correctly allows expression of a position. The same item requires optional voting even though the prompt permits underlining any choice. A student could correctly underline the ramp request. | Give the demonstration a stated cause if opposition is essential. Otherwise accept public expression of a position. Accept any correctly identified voluntary entry and any supported conditional duty. Keep the supplied ballot and tax as examples. |
+| `sources-67.md:28`, `items.csv:690` | SOFT | content | **S4. Notices leave conditions implicit.** Loss of property need not involve government, and asking about service could mean military or jury service. The earlier sheet helps disambiguate these, but the fresh notices are unnecessarily vague. | Specify a government seizure and an inquiry about military enlistment. Ask what additional information determines tax liability. Say explicitly that the age comparison concerns taking a House seat. |
+| `sources-68.md:38`, `items.csv:695` | FIRM | key | **S5. The duty comparison supplies one answer.** The prompt calls voting a “choice” while the key requires recognizing that voting is voluntary. It also asks about a generic jury summons while the required answer specifies the federal rule and its excuse condition. | Ask “A qualified citizen receives a federal jury summons and information about an upcoming federal election. What does each require? What could change the duty?” Keep the reading request separate and unmarked. |
+| `sources-68.md:19-35` | SOFT | key | **S6. The six matches arrive in answer order.** A through F correspond exactly to the six value rows from top to bottom. A student can complete the matching column mechanically, although the explanations still require understanding. | Reorder the clauses independently of the value rows. Update the private guide's letters and continue accepting justified alternative links. |
+| `u05-2.md:33-37`, `sources.csv:174-176`, `items.csv:640` | FIRM | content | **S7. The city speech rule exceeds the cited source rows.** The conclusion is correct. Row `64U1` gives the First Amendment's text, which addresses Congress. The day 69 rows do not establish the specific principle that a city cannot suppress protected speech merely because a majority dislikes it. The section claims that legal limit as the required answer. Lessons 13 requires a source supporting the claim. | Add teacher-background source rows for [West Virginia State Board of Education v. Barnette](https://www.law.cornell.edu/supremecourt/text/319/624), on fundamental rights and voting, and [Forsyth County v. Nationalist Movement](https://www.law.cornell.edu/supremecourt/text/505/123), on restrictions based on audience hostility. Retain the unseen speaker case and the existing qualified conclusion. |
+| `u05-2.md:145`, `sources-70.md:11-15`, `items.csv:706` | FIRM | key | **S8. The attribution check is answered by its heading.** The teacher reads the account aloud. The line headed “Dissent” expressly identifies distraction. The entire required answer to `s05-P70-3` is “The dissent.” The heading and read-aloud supply it before the board check. | Keep accurate attribution in the historical source. Give a new, explicitly hypothetical observation after reading it. Ask which position the observation would support and why. Require the link between the observation and the position's reasoning. |
+| `u05-2.md:145-147`, `sources-70.md:11-31`, `items.csv:709` | FIRM | key | **S9. Independent work repeats the modeled and guided cases.** The teacher models the majority and dissent on the same account, then guides students through the same two group members and interruption claim. The solo chart asks for those four speakers again. Its key expressly awards the positions just modeled. This breaks lesson 46 and the brief's new-case requirement. | Keep the historical comparison. Reserve an additional, separately printed evidence record and a fresh voluntary discussion for independent application. Have students use that evidence to test the court arguments and compare them with the new group's interests, principles, evidence and authority. Keep the historical record distinct from invented evidence. Update the chart and key accordingly. |
+
+Counts: 7 FIRM, 2 SOFT
+
+Data fixes for the lead:
+
+- `items.csv`, `s05-P67-2`: replace the supplied appointment answer with the application question in S1. Update `answer`, `steps` and `samples` to require the authorized action and the limit on influence.
+- `items.csv`, `s05-P67-5`: change `steps` to require seven correctly explained functions, any supported voluntary entry and a supported conditional duty. Accept a demonstrated position without assuming opposition. Update `answer`, `samples` and `wrongs.csv` row 690 accordingly.
+- `items.csv`, `s05-P67-4`: clarify the conditions in S4 alongside the sheet.
+- `items.csv`, `s05-P68-4`: replace the duty comparison with S5's wording. Keep the federal response requirement, excuse condition and voluntary vote in the private key.
+- `sources.csv`: add `69U48` for *Barnette*, 319 U.S. 624 (1943), and `69U49` for *Forsyth County*, 505 U.S. 123 (1992). Use the linked opinions, `kind=public record`, `author=US Supreme Court`, `rights=public domain. US government text only.`, `days=69`, `use=background`, `status=checked: 2026-12-29`. Record the respective limits on majority power and audience hostility in `why`.
+- `items.csv`, `s05-P70-3` and `s05-P70-6`: revise `stem`, `answer`, `steps` and `samples` for S8 and S9. Change the corresponding `wrongs.csv` notes to require evidence-linked reasoning. Add the new independent records to `ledger.csv` under `u05-2,70` and update the `sources 70` materials note.
+
+For the layer above: none. The unit requires the historical comparison and all seven civic roles. Those requirements can remain intact.
+
+For the layers below: Day 67 gives away the count of purposes and omits the appointment case at home. Day 68 needs a matching response format, a separate repair example and a qualified due process definition. Day 69 needs a genuine retrieval question and a usable alternative-explanation key. Day 70 needs a fresh repair comparison. See the days report.
+
+Checked / not checked:
+
+- Checked every section piece, all four exit cases, their required answers, the corresponding unit assessment shapes, the relevant ledger entries and earlier instruction.
+- Verified the [Constitution and Preamble](https://www.archives.gov/founding-docs/constitution-transcript), [Bill of Rights](https://www.archives.gov/founding-docs/bill-of-rights-transcript), [Fourteenth Amendment](https://www.archives.gov/founding-docs/amendments-11-27), [US Courts Tinker summary](https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/first-amendment-activities/tinker-v-des-moines/facts-and-case-summary-tinker-v-des-moines) and [Tinker opinion](https://www.law.cornell.edu/supremecourt/text/393/503). The historical summary accurately represents the educational account.
+- All four source sheets use text and tables. No drawing or embedded figure required inspection.
+- The plan's predicted errors are marked from memory. I did not treat those predictions as observed student behavior. No factual finding here rests solely on memory.
+- Mechanical checks, timing and handoffs were outside this reader's assignment.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: promises (its own verdict: fail)
+
+I read the complete section plan, all nine pieces, the unit plan, the relevant course rules and ledger rows, and the preceding and receiving pages. The four exit cases and the main teaching sequence are present. The section is not ready for the final read. Its repair instructions conflict with the preceding section's detailed handoff, and several promises have no receiving instruction.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u05-2.md:65,85,105 | FIRM | handoff | `u05-1.md:56`, `practice-key.md:84-123` and `handbacks.csv:98-99` reserve specific minutes on days 67 and 68 for unresolved eligibility, protection, office, tax, service and jury-selection errors. Section 5.2 instead assigns day 67's fresh application to changing the House age and day 68's entire repair to C and O. A student with a correct current exit can lose an older assigned repair entirely. | Adopt the guide's replacement schedules explicitly. Day 67 uses three minutes for contrasts, six for the assigned B, I, S, T, selection and eligibility rows, and one for feedback. Day 68 uses two for modeling, two for C/O, five for unresolved B, I, S, T and selection, and one for feedback. Preserve the calendar and value-chart minutes. Name the guide and carry flags independently of the current exit. |
+| u05-2.md:47,53,123-126 | FIRM | handoff | The unit requires ten work minutes for the next-day repair (`s05.md:109,189`). The section promises five minutes of modeling and five of fresh application. Day 69 instead gives the permit repair two opening minutes and three Together minutes, then protects all thirteen independent minutes from it. `handbacks.csv:101` also promises a retry during independent work. The five-minute application has no place. The equal-vote contrast in `errors.csv:91` is assigned to other writers on `d069.md:31`, potentially excluding the D group itself. | Give the D group the ballot-weight and unequal-total contrast, the B group notice and reply, and combined misses both distinctions. Reserve five minutes for the guided comparison and five for a fresh independent application with feedback. Reconcile the day 69 allocation with the lead before reducing any protected work. Make the plan, day and handback row describe that same allocation. |
+| u05-2.md:47-57 | FIRM | handoff | `lessons.txt:26` requires a named second opportunity with minutes after an unsuccessful repair. C/O end on day 68, D/B on day 69 and K on day 70. No instruction sends persistent misses to another assigned attempt. The later unit response addresses assessment results and explicitly carries Q (`s05.md:122`, `d076.md:42`), but it does not route these earlier unsuccessful retries. | Add a second-attempt schedule for persistent C/O on day 69, D/B on day 70 and K on day 71. Specify the fresh question, allotted minutes, feedback and the work replaced. Combine overlapping assignments into one response with distinct parts. Carry persistent L/Q/R into named, timed response work as well, retaining the existing Q route. |
+| exit-67.md:9-17, exit-68.md:9-17, exit-69.md:9-17, exit-70.md:9-17 | FIRM | handoff | Each day collects named slips and returns individual written cues. None of the four standalone masters provides a name or private folder number. `lessons.txt:28,57` requires an identifier. These are `piece: blank` masters, printed as written by `lesson.py:3722-3728`. The automatic name line on a generated day ticket does not reach the card the teacher is told to use alone. | Add `Private folder number __________` to each master, following `u05-1/exit-66.md:11`. Require students to enter it before collection and include it in the copying directions. |
+| u05-2.md:161,169 | FIRM | lost | The unit supplies the two-part evidence frame at `s05.md:225`. The section drops the source-support clause and promises printed glosses that none of the four source sheets supplies. The day 69 teacher frame also stops after the risk, and none of the student pages carries the promised frame (`LESSON-DAY.md:207-208`). | Restore the complete frame with a source and supporting detail. Print it alongside the relevant comparison task. Add concise printed glosses beside the difficult source language, including the hearing, ruling and dissent terms, and identify the clauses the adult reads aloud. |
+| u05-2.md:123,144-147 | FIRM | lost | `s05.md:14` calls for students to write the supporting question about conflicting values together on days 69 and 70. The plan tells the teacher to post it on day 69. Day 70 never returns to that question. `s05.md:221` also requires retrieval of source purpose on day 70, while the plan proceeds directly to teacher sourcing. | On day 69 have students formulate and record the supporting question before posting it. On day 70 explicitly reopen it and have every student retrieve the purpose question before the teacher supplies the educational account's purpose. Add those moves to the corresponding day blocks. |
+| u05-2.md:82-85 | SOFT | engine | Day 67 puts Partners before On your own. `ENGINES.md:72` permits this with an explanation. The plan describes the optional comparison but does not explain the reversal. | State that the charity interpretation completes the guided purpose sort before the protected independent calendar task. |
+
+Counts: 6 FIRM, 1 SOFT
+
+Data fixes for the lead:
+
+- `materials.csv:174`, exit card 65, change `used_days` from `65 66` to `65 66 67`.
+- `materials.csv:175`, exit card 66, change `used_days` from `66 67` to `66 67 68`. Both notes already promise those late returns.
+- `materials.csv:176-179`, add the private folder number requirement to each exit card's `note`.
+- `handbacks.csv:100-103`, add the missing-card procedure and persistent-error destinations with the agreed minutes. Preserve the existing two-minute ordinary returns. On row 101 resolve the contradictory independent retry and split permit instructions.
+- Add item and wrong-answer rows for the new independent applications and second attempts, retaining existing published IDs.
+
+For the layer above:
+
+- `s05.md:197` gives day 69 ten minutes for the worked conflict and fifteen for paired analysis. `days.csv:70` instead fixes Teach at seven and Together at fifteen, including three minutes of permit repair on the section plan. The unit's ten-minute repair requirement also remains in force at `s05.md:109,189`. Reconcile the worked-example, paired-analysis and repair allocations in the authoritative schedule. The current day supplies seven minutes of modeling and twelve of paired analysis.
+- `scope-and-sequence.md:132-135` names a proposed 150-day route folding day 70 into 69. `s05.md` supplies no combined schedule, source list, exit arrangement or receiving repair day for that route. Supply an explicit combined route preserving both goals and checks before representing it as available. The scope itself says that fit remains unproved.
+
+For the layers below:
+
+- Restore the incoming makeup and late-paper arrangements, the interrupted calendar completion, the missing home materials, the planned extension and the complete day 71 repair of the overlooked interest. Details follow in the days report.
+- Carry the section-level repair, identification, support and inquiry corrections through the affected days and pieces.
+
+Checked / not checked:
+
+- Read the section plan and pieces in full, including all four exit masters and source sheets. Traced the four exit stems through `items.csv:638-641`, the section plan and `u05-4/key.md:16-22`.
+- Checked the unit plan, relevant frame and scope lines, defaults, lesson rules, engines, error register, handbacks, materials, source records and ledger entries.
+- Both dayshape reports named no fault in section 5.2. Their sole reported plan issue was day 151 in section 10.1. The frame check returned zero failures.
+- The full lesson check stopped with a traceback. The read-only course-range check with print rendering disabled returned zero failures for all four days and nine pieces. The full non-rendering rerun also reported zero failures for the four days before the report was prepared. Printed page fit remains unverified.
+- This was the assigned promises and mechanical read. I did not independently adjudicate content accuracy, blind-solve the keys or perform the separate classroom timing review. No finding rests on outside facts or memory.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:civics-government-and-civic-life:5.2": {"courses/civics-government-and-civic-life/u05-2/exit-67.md": "d390f611312f88e1", "courses/civics-government-and-civic-life/u05-2/exit-68.md": "044c7e3296513112", "courses/civics-government-and-civic-life/u05-2/exit-69.md": "676e15dc8bfcbe18", "courses/civics-government-and-civic-life/u05-2/exit-70.md": "500762053f353ae0", "courses/civics-government-and-civic-life/u05-2/opener.md": "76e5c1b1f46d079b", "courses/civics-government-and-civic-life/u05-2/sources-67.md": "bed73dceb2352c15", "courses/civics-government-and-civic-life/u05-2/sources-68.md": "41c1aff369a4f495", "courses/civics-government-and-civic-life/u05-2/sources-69.md": "cec8838137f643fe", "courses/civics-government-and-civic-life/u05-2/sources-70.md": "22661df546f70430", "docs/courses/civics-government-and-civic-life/u05-2.md": "3de340923aefa05f"}} -->

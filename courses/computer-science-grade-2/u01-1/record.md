@@ -12,7 +12,7 @@ lookfors: 1=3;2=3
 ---
 # Unit 1. First tries and changes
 
-Keep a private row per child. Use S for shown, H for shown with help and N for not yet seen. Leave unheard turns blank. Record the day and prompt heard. Keep first words on the account strips. Use a new copy for revisions and another for fresh panels. Note one letter per error, even when it carries into another answer.
+Keep a private row per child. Use S for shown, H for shown with help and N for not yet seen. Mark the press and boat answers from each child’s own sheet. Leave Heard blank unless the child had a private turn. Record the day and prompt heard. Keep first words on the account strips. Use a new copy for revisions and another for fresh panels. Note one letter per error, even when it carries into another answer.
 
 For exits follow name and job, drawing and account, help and harm and action, then route and both people. For the private trace record the first part’s job, the computer link and the last part’s job. Use only the assigned day. For day 5 alternate name and job from top to bottom, then path, chart and story in prompt order. Keep the three story marks separate.
 

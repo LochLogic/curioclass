@@ -46,7 +46,7 @@ Require a judgment, evidence attributed to both sources, reasoning that distingu
 2. Pine’s quay spans 862 to 882. Reed’s storehouse spans 874 to 894. On one even scale shade 874 to 882 in both lanes.
 3. With six boats per square from zero, Pine has six squares and Reed four. Pine has twelve more arrivals. Accept another even labeled scale.
 4. The mapped route could bring ships from Pine. The 24 arrivals at Reed give no origins. Accept another sound test using two displays.
-5. The sailcloth is for sale, so this is trade. Troops enter another state to take a port, an invasion. Success is unknown.
+5. The sailcloth is for sale, so this is trade. Troops enter another state to take a port, an invasion. Accept conquest tied to that aim. Success is unknown.
 6. Buddhist teachers traveled with merchant caravans along the Silk Road into China. Stops could bring them into contact with new listeners. Require a historical carrier and a mechanism.
 7. As emperor, Musa encouraged trade. Gold figured in long-distance exchange, and he carried gold to Cairo. Access to wealth could support building. His sponsorship of mosques helped shape religious architecture. Accept other accurate links. Require political, economic and cultural details with two explained connections.
 

@@ -23,13 +23,10 @@ Read the quoted lines. Keep the sources on your copy. Source checks dated Decemb
 
 ## Exhibit strip
 
-Read one label at a time at the day 29 exit. Keep the worked strip covered.
+Read one label at a time at the day 29 exit. Keep the worked strip covered. The three cord bands are printed on the exit strip.
 
-1. “Braille. From the 1820s to today.”
-2. “Wari cords. About 600 to 1000.”
-3. “Tupicocha cords. A report from 2019.”
-4. “Abacus. We do not know when its use began. It was used in 1946 and is used today.”
-5. “Inka cords. The Inka period.”
+1. “Abacus. We do not know when its use began. It was used in 1946 and is used today.”
+2. “Braille. From the 1820s to today.”
 
 ## Clinic
 

@@ -12,7 +12,7 @@ Private folder number __________
 
 Invented for practice. An editor reports that an applicant proved eligibility by naming only the House when asked which chambers make up Congress.
 
-Use exit card 65. How should the editor correct both the answer and the claim about eligibility?
+Use exit card 65. How should the editor correct both the answer and the claim about eligibility? Explain the reason for each correction.
 
 ______________________________
 
