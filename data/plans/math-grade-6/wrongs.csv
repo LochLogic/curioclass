@@ -1153,5 +1153,7 @@ s06-P107-8,Only the first width changes.,,,J,Leaves the second area with the wro
 s06-P98-10,All three work.,,,A,Accepts every candidate.
 s06-P98-11,"Yes, 23 works.",,,B,Includes equality.
 s06-P98-12,Only 3 gives an output.,,,C,Fixes one input.
-s06-P99-10,10 and 13 work.,,,B,Includes equality.
-s06-P99-11,Only 2 gives an output.,,,C,Fixes one input.
+s06-P96-15,A story with 46 pages on Monday and 14 more on Tuesday.,,,x,Uses the whole as one of the parts.
+s06-P97-8,31 in the second list.,,,x,Includes a number greater than 30.
+s06-P98-13,x + 7 = 7,,,x,Puts the solution in as a part. The solution here is 0.
+s06-P99-10,w is 0.4 more than 6.8.,,,E,Represents a multiplicative relationship with addition.
