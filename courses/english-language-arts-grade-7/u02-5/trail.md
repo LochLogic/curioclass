@@ -11,30 +11,27 @@ Name __________ Date __________
 
 Keep your plan, both readers’ notes, your trial, the edited version and the final pages. Explain how a change helps a new reader.
 
-Day 49. Mark each guide row beside the draft. Attach the guide.
+**Day 49.** Number one place in the draft for each guide row. Gaps __________
 
-Day 50. Reader’s question __________
+| Day 50 trial | My notes |
+|---|---|
+| Reader’s question | <div style="width:4.4in;height:.31in"></div> |
+| Teacher’s cue | <div style="width:4.4in;height:.31in"></div> |
+| Another order to try | <div style="width:4.4in;height:.31in"></div> |
+| My choice and why it helps | <div style="width:4.4in;height:.48in"></div> |
 
-Teacher’s cue __________
-
-Another order to try __________
-
-My choice and why it helps __________
-
-Mark the new passages on the draft. Check the chart against its sources.
-
-| New work | Location | Written feedback |
+| Day 50 new work | Location | Written feedback |
 |---|---|---|
-| Details and sources | ____ | ____ |
-| Connections | ____ | ____ |
-| Exact terms | ____ | ____ |
-| Voice | ____ | ____ |
-| Ending | ____ | ____ |
+| Details and sources | <div style="width:1.3in;height:.22in"></div> | <div style="width:2.8in;height:.22in"></div> |
+| Connections | <div style="width:1.3in;height:.22in"></div> | <div style="width:2.8in;height:.22in"></div> |
+| Exact terms | <div style="width:1.3in;height:.22in"></div> | <div style="width:2.8in;height:.22in"></div> |
+| Voice | <div style="width:1.3in;height:.22in"></div> | <div style="width:2.8in;height:.22in"></div> |
+| Ending | <div style="width:1.3in;height:.22in"></div> | <div style="width:2.8in;height:.22in"></div> |
 
-Day 51. Change after feedback __________
-
-Sentence choice and effect __________
-
-Edit and location __________
+| Day 51 edits | My notes |
+|---|---|
+| Change after feedback | <div style="width:4.4in;height:.31in"></div> |
+| Sentence choice and its effect | <div style="width:4.4in;height:.31in"></div> |
+| Edit and location | <div style="width:4.4in;height:.31in"></div> |
 
 Attach the dated versions. Keep the two clean pages together.
