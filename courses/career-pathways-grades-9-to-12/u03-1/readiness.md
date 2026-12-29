@@ -13,7 +13,7 @@ credit: ours
 
 ____________________________________________
 
-2. Curio Class, invented for practice. A table headed “US, 2025” gives 140 openings. Write a caption that could travel with the number.
+2. Curio Class, invented for practice. A table headed “US, 2025” gives 140 openings. Write a caption that would still make sense if the number were copied to another page.
 
 ____________________________________________
 

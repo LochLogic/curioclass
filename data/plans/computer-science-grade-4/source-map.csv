@@ -6,3 +6,7 @@ ours,Separate identity checks from permissions and explain protection,Separate i
 ours,"Trace device life, explain resource and waste effects and link an action","Trace device life, explain resource and waste effects and link an action",E4-SYS-IM-15,1.1,4,ours,Original paper cases with invented observations.,,
 ours,Check four systems ideas,Check four systems ideas,E4-SYS-HW-12; E4-SYS-NT-14; E4-SYS-SE-13; E4-SYS-IM-15,1.1,5,ours,Original paper cases with invented observations.,,
 ours,Repair and retry,Repair and retry,E4-SYS-HW-12; E4-SYS-NT-14; E4-SYS-SE-13; E4-SYS-IM-15,1.1,6,ours,Original paper cases with invented observations.,,
+ours,Trace a numbered jump,Trace a numbered jump,E4-ALG-PS-01,2.1,7,ours,Original paper simulations.,,
+ours,Shorten and change a repeat,Shorten and change a repeat,E4-ALG-PS-01,2.1,8,ours,Original paper simulations.,,
+ours,Write and repair a route,Write and repair a route,E4-ALG-PS-01,2.1,9,ours,Original paper simulations.,,
+ours,Compare two rules against different needs,Compare two rules against different needs,E4-ALG-IM-03,2.1,10,ours,Original paper simulations.,,

@@ -39,7 +39,7 @@ because they had gone stale.
 |---|---|---|
 | Standards spine: national frameworks, leaf standards, a state crosswalk, prerequisite maps | Tools track and the Teaching map (hidden now) | The state crosswalk and leaf expansion come after the curriculum ladder starts (one state outside the Common Core first); prerequisite maps feed The Map |
 | Curriculum scope and sequence | Curriculum track: a scope and sequence, then units, then Tracks, then the Binder export | Every scope and sequence and unit plan written and read; section plans and days under way (docs/HANDOFF.md) |
-| Universal shell and Projector Mode | Kit, grown from finished tools; Projector slides become part of a unit day | With the tool work (ROADMAP Track 1), once the unit plans are all written |
+| Universal shell and Projector Mode | Kit, grown from finished tools; Projector slides become part of a unit day | With the tool work (ROADMAP Track 1), once Lemay approves a tool design |
 | Teacher desk utilities (timers, noise meter, group maker, chimes) | Supply Closet: Teacher Desk shelf, with classroom music and a sound board | After the closet's current items |
 | Live class sync (Class Cast) | Parked | Only with funding and someone to keep a server running |
 | Adaptive practice and mastery receipts | Score codes (a code and QR a student shows; scanned locally), later | After the units (the probe and guard, docs/PRODUCTION-PATH.md) |

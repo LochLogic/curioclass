@@ -12,7 +12,11 @@ Private folder number __________
 
 Invented for practice. An invented lawful permanent resident says citizenship is required for both due process and enlistment.
 
-Use exit card 66. How does the citizenship condition actually differ across those two examples?
+Use exit card 66. Is citizenship required for each of the two? Explain the rule for each one and name any condition that still applies.
+
+______________________________
+
+______________________________
 
 ______________________________
 

@@ -1,0 +1,7 @@
+STATUS: PASS
+Line: section math-grade-7 1.1
+RIPPLE: none
+
+Claude contributor read, 2026-12-29. The section held its read of 2026-12-26 with no change to the plan or its pieces when this read began. This read changed the plan only, to match the day pages: the order of day 2, the minutes of day 3, the marking and preparation minutes, the wording of readiness 2 and the home minutes of day 1. The whole plan and all nine pieces were read again with the days. Every figure was checked from its coordinates: angles of 65, 70, 40, 80 and 160 degrees, path arms of 4, 8, 10 and 6, 12, 15 cm, and all loops and outlines. The three exits and both readiness items match their rows. No serious fault is left. The faults found are listed in the read of days 1 to 3 of the same date.
+
+<!-- read-hashes {"section:math-grade-7:1.1": {"courses/math-grade-7/u01-1/copy-grid.md": "65fc94f86435e42c", "courses/math-grade-7/u01-1/distance-tests.md": "8c812468602ef566", "courses/math-grade-7/u01-1/family.md": "5c353f1cfd1d69ad", "courses/math-grade-7/u01-1/measuring-kit.md": "9c57ffa547bcc1b8", "courses/math-grade-7/u01-1/opener.md": "c4aa1e8da3c268cf", "courses/math-grade-7/u01-1/paired-paths.md": "cbd1408de0a2e60f", "courses/math-grade-7/u01-1/park-loops.md": "22333f830a410359", "courses/math-grade-7/u01-1/readiness.md": "0cf4e5bda87e3287", "courses/math-grade-7/u01-1/record.md": "99d5d8498afedced", "docs/courses/math-grade-7/u01-1.md": "fbb929c3c200ba98"}} -->

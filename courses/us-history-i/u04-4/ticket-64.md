@@ -7,4 +7,10 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 ---
 # Evidence 64
 
-Invented for practice. A later account recalls escaping with a companion and reaching a safe house. An independent aid log records lodging for those same two people that night.
+Invented for practice. Ruth later recalled, “Eli and I traveled together every step of our escape from slavery.”
+
+Independent safe-house lodging log, May 6, evening
+
+Rain began at dusk. Six blankets delivered.
+
+Arriving party 3 | Ruth, Eli

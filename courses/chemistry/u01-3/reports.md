@@ -22,8 +22,14 @@ Invented for practice. Same method and detection limit, three independent burns.
 
 Restricted oxygen. Carbon dioxide 6, 5, 6. Carbon monoxide 4, 5, 4.
 
-Mark the signals above the limit. Revise the claim. ____________
+Mark the signals above the limit. Revise the claim.
+
+___________________________________________________________________________
+
+___________________________________________________________________________
 
 ## Bond contrast
 
-Compare one line with two lines between carbon sites. Mark each shared pair at both ends. ____________
+Compare one line with two lines between carbon sites. Mark each shared pair at both ends.
+
+{small}

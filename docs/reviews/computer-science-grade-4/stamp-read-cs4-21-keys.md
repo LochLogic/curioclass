@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Two plan rows matched to their answer keys: the day 9 question now names the start cue its key scores, and the day 10 sample says Elm misses out. No day page changed.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:computer-science-grade-4:2.1": {"docs/courses/computer-science-grade-4/u02-1.md": "3165b3dbfdaeeed6", "courses/computer-science-grade-4/u02-1/charts.md": "d384e1e25346212f", "courses/computer-science-grade-4/u02-1/check-pictures.md": "1827cf9d53bbf9a3", "courses/computer-science-grade-4/u02-1/family.md": "c79bba4fa9197d52", "courses/computer-science-grade-4/u02-1/key-plotter.md": "1b9b0ea46cdb1377", "courses/computer-science-grade-4/u02-1/key-practice.md": "2cbdaa79b772400e", "courses/computer-science-grade-4/u02-1/opener.md": "b7fe2c05b870c4c6", "courses/computer-science-grade-4/u02-1/plotter-results.md": "778770f75e2ddd2a", "courses/computer-science-grade-4/u02-1/record.md": "76c04c56b8ea9660", "courses/computer-science-grade-4/u02-1/route.md": "c5e243d5637293f7", "courses/computer-science-grade-4/u02-1/rules.md": "83d93283ea57b773", "courses/computer-science-grade-4/u02-1/signal-pictures.md": "b12100ede6326624", "courses/computer-science-grade-4/u02-1/stories.md": "9c61793a1c60bbdd", "courses/computer-science-grade-4/u02-1/strips.md": "4dd1d5143b5af88e", "courses/computer-science-grade-4/u02-1/ticket-pictures.md": "4227557f638a2abe", "courses/computer-science-grade-4/u02-1/trail.md": "b83bab1192663a7c"}} -->

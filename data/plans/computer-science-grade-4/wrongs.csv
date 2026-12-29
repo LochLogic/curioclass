@@ -71,3 +71,65 @@ s01-P3-12,The second keys open every room.,,,D,Check the intended action before 
 s01-P6-9,Eleven still lies beyond both cords.,,,x,Check the intended action before treating a label as a misconception.
 s01-P2-12,The old reports prove what the signal will be on each side now.,,,x,Check the intended action before treating a label as a misconception.
 s01-P3-13,Trading back makes the guard a different person.,,,x,Check the intended action before treating a label as a misconception.
+s02-X7,"1, 2, 3, 5. Ring, delivery.",,,B,Use only for this reasoning. Check omissions privately.
+s02-X7,"1, 2, 3, 4, 5. Ring, ring, welcome, delivery.",,,C,Use only for this reasoning. Check omissions privately.
+s02-X8,Wave once. Bow for stripes. Lower either flag.,,,B,Use only for this reasoning. Check omissions privately.
+s02-X8,For each flag do the bow route and then the plain route.,,,C,Use only for this reasoning. Check omissions privately.
+s02-X9,Flash before the card turns up.,,,A,Use only for this reasoning. Check omissions privately.
+s02-X9,Flash once for each card.,,,B,Use only for this reasoning. Check omissions privately.
+s02-X9,Sun says day and continues to say night too.,,,C,Use only for this reasoning. Check omissions privately.
+s02-X10,Elm both times because it comes first on the list.,,,D,Use only for this reasoning. Check omissions privately.
+s02-X10,One is fair and one is unfair.,,,E,Use only for this reasoning. Check omissions privately.
+s02-E1,Start placing prints before the star turns.,,,A,Use only for this reasoning. Check omissions privately.
+s02-E1,Place one print once and go straight to the choice.,,,B,Use only for this reasoning. Check omissions privately.
+s02-E1,Water goes through bridge and then tunnel.,,,C,Use only for this reasoning. Check omissions privately.
+s02-E2,"Ping, river.",,,B,Use only for this reasoning. Check omissions privately.
+s02-E2,"Ping, ping, hill, river.",,,C,Use only for this reasoning. Check omissions privately.
+s02-E3,Finch and Lark get both turns under each rule because they arrived first.,,,D,Use only for this reasoning. Check omissions privately.
+s02-E3,Both rules seem fair.,,,E,Use only for this reasoning. Check omissions privately.
+s02-P7-1,Stop on line 9.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-2,Card 4. Say ready.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-3,Only drivers could save time.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-4,Line 9.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-5,Line 7.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-6,Open the case.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-7,"The plug looks right, so stop.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-8,Waste vanishes at pickup.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-9,Mark one dot and cross out folding.,,,B,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-10,Both choices visit 5 and 6.,,,C,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-11,Say pond once and close the gate.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-1,Both actions happen before stopping.,,,C,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-2,Restart before finding out what failed.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-3,Wireless is always faster.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-4,Cable always wins.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-5,Use the unknown offer.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-6,19.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-7,Add 3 once and stop.,,,B,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-8,Stop at 22 without testing it.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-9,"Start at 2, add 3 once and stop at 5.",,,B,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-10,Mark every result.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-11,Both end at 19.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-12,"Yes, check the starting number first.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-13,Clap at both numbers.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-1,A gives permission and B checks a login.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-2,Both choices jump to the same destination and reach the same place.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-3,Start sliding before the tap.,,,A,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-4,I guessed the next line and marked it clear.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-5,Change the blue line without testing again.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-6,The first is better.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-7,No material remains after pickup.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-8,I can guess and move on.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-1,Move at the first shut gate.,,,A,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-2,Ren gets it both times by arriving first.,,,D,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-3,Team 2 because the captains put Ada there.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-4,Both early teams include Bea and Hal.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-5,Fern goes first each time because Fern arrived first.,,,D,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-6,Moss enters twice under arrival.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-7,Each rule fills both spaces.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-8,The booking is fair.,,,E,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-9,"Yes, anyone can take it.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-10,Both cards take both endings.,,,C,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-12,"Lift the handle, make six dots and stack.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-11,Move on the last shut gate.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-E6,Use wireless because the printer stays still.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-13,"17 + 4 = 21, then stop.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
