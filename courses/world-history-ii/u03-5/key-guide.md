@@ -24,7 +24,7 @@ Keep private. Use the record for the revised work. Return each slip with one spe
 - 38. Private scoring for 7. Accept any supported limit students derive, including that Morel was not reporting on this genocide.
 - 39. Union permits joint bargaining without control of the pass. Means of 500 and 20 hide both valley differences. Credit enables carts for copper. Six left over proves no human rank. Accept any supported limit. Threats deny choice. The monopoly sets export purchase prices. Local sales are exempt, so the local price setter is unknown. Local courts remain. Wider government control is unspecified. A donor record omits design credit and cannot prove permission. The three stars stay along the left edge, but six flat faces replace the round base. Only the layout supports the copying claim. Credit a retained claim, a complete replacement or a first explanation after a blank when supported by a relevant detail. Only claim 2 belongs on the list. Everyone can petition but only owners vote. Doubled output with unchanged pay leaves purchasing power unknown. A rule cannot establish compliance.
 
-**Day 39 private cues.** During marking, use a short factual extract from the relevant lesson as the feedback cue for each missing recall component, including blanks. Label it by item on the returned answer paper. Give facts only. Mark one priority and save the rest for separate support.
+**Day 39 private cues.** During marking, use a short factual extract from the relevant lesson as the feedback cue for each missing recall component, including blanks. Label it by item on the returned answer paper. Give facts only. Mark one priority. The other cues serve as written corrections.
 
 For 3c select missing facts from the Spanish and Portuguese rule paragraphs in sources-29.md. For a blank use this summary of both. “California and Brazil missions · conversion, forced labor. Officials pressed Spanish (New Mexico), Portuguese (Brazil). Huexotzinco Nahua challenged taxes in court (1531).”
 
@@ -33,7 +33,7 @@ For 3c select missing facts from the Spanish and Portuguese rule paragraphs in s
 - Causes, error R. Name the enslaved people forced to produce goods and the enslavers who took the receipts. Distinguish receipts from wages.
 - Interpretation, error AB. Contrast Kipling’s warning about fading imperial power with Morel’s reform appeal against imperial suffering.
 
-Restore original minutes in supervised support before feedback. Before day 40 class in supervised support, return E39 privately. Give five minutes for one retry, five separately for a second error and five more per failed retry for another attempt. For error M compare lost fees with retained road control. For error AF contrast the timber aim with the fleet as a means. Keep all attempts outside the sitting.
+Restore original minutes in supervised support before feedback. Before day 40 class in supervised support, return E39 privately with a one-line correction on every miss. Use one five-minute repair for the largest group while others correct from the line. Allow no further retry. For error M compare lost fees with retained road control. For error AF contrast the timber aim with the fleet as a means. Keep this outside the sitting.
 
 ## Before the sitting | Read aloud
 
