@@ -4,7 +4,7 @@ from_day,to_day,what,where,minutes,error,note
 2,3,s01-X2,own,5,D,Open in folders. Apply the search cue during the first audit or replay.
 3,4,s01-X3a,Warm-up,3,B,Start the label correction in Warm-up. Finish during the first 90 seconds of Teach.
 3,4,s01-X3b,own,5,D,Correct the query and retry on the index.
-4,5,s01-X4,Set-up,2,H,Act on the circled result in the notebook before closing it. Extend to five by shortening second pass if needed.
+4,5,s01-X4,Set-up,2,H,Act on the circled result in the notebook before closing it. Extend to five by shortening second pass if needed. On the 30-minute path mark deferred demonstrations separately with L. Include every L in the day 6 five-minute log visit regardless of assessment group.
 5,6,s01-E1a,repair,15,A,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
 5,6,s01-E1b,repair,0,A,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
 5,6,s01-E2,repair,0,B,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
@@ -24,4 +24,4 @@ from_day,to_day,what,where,minutes,error,note
 6,7,s01-X6h,Warm-up,0,F,One assigned line only. Use the folder cue before opening previews.
 6,7,s01-X6i,Warm-up,0,G,One assigned line only. Use the folder cue before opening previews.
 6,7,s01-X6j,Warm-up,0,H,One assigned line only. Use the folder cue before opening previews.
-6,7,s01-X6k,Warm-up,0,I,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6k,Warm-up,0,I,Return the numbered hunting log with the retry. Use the folder cue on the independent line before opening previews.
