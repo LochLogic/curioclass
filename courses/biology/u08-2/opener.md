@@ -16,7 +16,7 @@ Separate evidence of a barrier from evidence of reproductive isolation. Teach fr
 
 On day 116 allow four minutes if needed to enlarge or raise the passage views for tomorrow. Keep later panels separate. Return pond work and revisit maps on day 117. Count generations on day 118 and test the reach of arguments on day 119.
 
-Hold both day 120 schedules and the combined calendar for the lead. Keep days 120 and 121 separate for written feedback. The proposal gives five minutes for retrieval, two for the frame, five for survey coverage, 26 for writing and speech, five for Share and seven for the ending and collection. Drop only Share for 45 minutes.
+Keep days 120 and 121 separate, even on a short calendar, so written feedback can reach students. Day 120 gives five minutes for retrieval, two for the frame, five for survey coverage, 26 for writing and speech, five for Share and seven for the ending and collection. Drop only Share for 45 minutes.
 
 Use Saved observations on One objection for speech and writing. Each table gets 260 seconds. Send its five cases in order at 50-second intervals. Only the speaker pauses writing for one minute including 45 seconds of private speech. Keep each contribution with its amendment and the ending separate.
 
@@ -24,7 +24,7 @@ Print and say “invented for practice” with each synthetic record. Offer a pu
 
 ## Supervised sittings
 
-Book separate teacher-supervised classroom time before feedback. Use the original materials, numbered paper and covered exits. Allow five minutes for each missed exit alone. Keep missing evidence open and refer unavailable time to the lead.
+Book separate teacher-supervised classroom time before feedback. Use the original materials, numbered paper and covered exits. Allow five minutes for each missed exit alone. If no time is free, leave the missing evidence open.
 
 **Dictation.** Keep the regular spoken turn. Before day 121 feedback the teacher records the learner’s words verbatim without hints. Book 30 minutes per writer with Saved observations on One objection and the original diagrams. Allow 22 minutes to construct, three to revise links and five for the fresh ending.
 

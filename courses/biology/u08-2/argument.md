@@ -20,6 +20,8 @@ Use the case beside your number. Answer the objection in one turn. Explain both 
 4. Second shore pair. Explain how it changes the case from the first pair. Include the living partners.
 5. Oxygen strip. Account for the gap between early release and animal evidence.
 
+In the table below, the soil, food, shore and nesting numbers are invented for practice.
+
 ## Saved observations
 
 | Record | Evidence |
