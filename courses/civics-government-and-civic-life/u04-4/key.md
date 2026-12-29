@@ -77,7 +77,7 @@ Assign by letter. Use J 1, K 2, P 3, N 4, A 8, G 9, H 10, B 11, I 12, C 13, D 14
 
 **Sources.** E the campaign’s July 6 command seeks votes and shows advocacy. Check meal records for delivery. P prominence may draw attention without proving changed votes. R $160 came in and $40 went out. O the club gift proves no exchange. F $88/$160 gives 55% of receipts. For a claim use both the appeal and its coverage to qualify electoral influence.
 
-**Turnout.** F and N use 34/85 or 40% of citizen adults. Q the survey establishes no motive. Ask about travel barriers.
+**Turnout.** F and N use 34/85 or 40% of citizen adults. Q the survey establishes no motive. Ask about travel barriers. For a gap, 34/85 gives 40% and 27/45 gives 60%. Subtract 40 from 60 for 20 percentage points. The difference alone shows no cause.
 
 **s04-P63-7.** Require an observable result and its effect. A corrected tally reversing the lead would change who appears to have won.
 
@@ -161,9 +161,15 @@ Vote for a supporter, organize party outreach and send group evidence to officia
 
 18/40 gives 45% and 48/64 gives 75%. The second rate exceeds the first by 30 percentage points.
 
-## Supervised retries • Invented for practice
+## s04-X63
 
-Read only the fresh question. After the attempt use the answer for feedback. Give each unresolved step its own appointment. For a transfer that also leaves the original step open, log that step once. Use the original gap for a failed transfer. For channels use 35 and for a rate or point gap use 42. Use 45 for receipt shares, 46 for sourcing, 47 for a two-record claim, 48 for a check or change of evidence and 49 for the count objection.
+A flyer blames low turnout on rain. What would you check to test that claim?
+
+Ask nonvoters in that election whether rain kept them from reaching the polls. Accept another specific check linking weather to participation.
+
+## Follow-up cases • Invented for practice
+
+Use revision and transfer for the first gap. Log other gaps for later instruction, counting a failed step once. Reserve 48 for day 64. On both calendars use day 64’s first participation minute for a private reminder. In minutes 2 to 6 repair a missed reflection. Spend one minute contrasting a claim with a way to test it. Read retry 48 in one minute, give two alone and one for feedback. Others review participation. No second retry. For later teaching use the matching letter, 35 for channels, 42 for a point gap, 45 for receipt shares, 46 for sourcing, 47 for a claim or 49 for the count objection. Keep answers private until after each attempt.
 
 **27 A.** [[s04-P63-27]]
 

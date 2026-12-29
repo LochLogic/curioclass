@@ -13,7 +13,7 @@ body.student p { margin: .4em 0; }
 body.student h2 { break-before: page; }
 </style>
 
-Name ______   Invented for practice. Read only your assigned record. Use the response space on the back. Skip unassigned choices.
+Name ______   Invented for practice. Read your record only. Answer on the back.
 
 1. A first-time successor acted as President for 26 months of a predecessor’s term. How many presidential elections remain possible?
 
@@ -43,7 +43,7 @@ Name ______   Invented for practice. Read only your assigned record. Use the res
 
 **16.** A club requires speakers to sign in. A journalist volunteers to share notes. Which duty binds and why?
 
-**17.** May 8, gardeners to voters. “Elect Fay for gardens now!” Fay requires a permit. What does the ad omit and prove?
+**17.** May 8, gardeners to voters. “Elect Fay for gardens now!” Fay requires a permit. What does the ad omit and prove? What would you check to verify delivery?
 
 **18.** A treasurer logs $63 in gifts and a $28 printing payment. Classify each and explain the difference.
 
@@ -69,6 +69,6 @@ _________________________________________________________
 
 _________________________________________________________
 
-What will you check next to test the conclusion in your assigned record?
+**Exit ticket.** A flyer blames low turnout on rain. What would you check to test that claim?
 
 _________________________________________________________

@@ -6,11 +6,18 @@ version: draft
 credit: ours
 teacher_note: Sheet two. Keep cards on the front and matrix on the back. Release only for item 5.
 ---
-# Decisions 20 to 25
+# 20–24
+
+<style>
+body.student:not(.large) { font-size: 12pt; line-height: 1.15; }
+body.student td, body.student th { height: auto; padding: .24em .3em; }
+body.student p { margin: .55em 0; }
+body.student h2 { break-before: page; }
+</style>
 
 Name ______
 
-S, F, A, N • Invented for practice, year X, October
+20–23 • Invented for practice, October, year X
 
 20 S • Mira Chen, state legislature candidate, 3rd, district voters. “I propose state grants for evening buses. The legislature must approve funding.”
 
@@ -27,14 +34,24 @@ S, F, A, N • Invented for practice, year X, October
 | 18 to 24 | 26,950 | 8,726 |
 | 65 to 74 | 29,534 | 20,126 |
 
-| Card | Feature / purpose | Support / limit | Check |
+## 20–25
+
+Mark each maker, date and audience.
+
+| # | Feature / purpose it suggests | Support / limit | Verification step |
 |---|---|---|---|
-| S | ___ / ___ | ___ / ___ | ___ |
-| F | ___ / ___ | ___ / ___ | ___ |
-| A | ___ / ___ | ___ / ___ | ___ |
-| N | ___ / ___ | ___ / ___ | ___ |
-| T | ___ / ___ | ___ / ___ | ___ |
+| 20 | ___ / ___ | ___ / ___ | ___ |
+| 21 | ___ / ___ | ___ / ___ | ___ |
+| 22 | ___ / ___ | ___ / ___ | ___ |
+| 23 | ___ / ___ | ___ / ___ | ___ |
+| 24 | ___ / ___ | ___ / ___ | ___ |
 
-S/A ___ F ___ / ___ N ___ T ___ / ___ / ___
+Compare S and A including omissions ___
 
-25 Claim ___ Evidence ___ / ___ Qualification ___
+21 Largest receipt category ___ Share ___
+
+23 Explain possible coverage effect and evidence limit ___
+
+24 Turnout rates to one decimal ___ / ___ Subtract rounded rates in percentage points ___
+
+25 Do elections give citizens real power? Cite two cards ___ / ___ Qualified answer ___

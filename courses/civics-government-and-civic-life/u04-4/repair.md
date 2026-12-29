@@ -55,4 +55,4 @@ Close all feedback. Use your notebook. [[s04-P63-6]]
 
 **Sources.** July 6, campaign to voters. “Vote for free meals now!” A lead story quotes it. The campaign received $160 including $88 from a club and paid $40. Judge the message, coverage or money at your step.
 
-**Turnout.** Of 85 citizen adults, 68 registered and 34 reported voting. Calculate citizen turnout and test a possible explanation.
+**Turnout.** Of 85 citizen adults, 68 registered and 34 reported voting. Find citizen turnout and test a possible explanation. For a gap instead, compare with a second sample where 27 of 45 citizen adults reported voting. Give both rates and the gap in percentage points.
