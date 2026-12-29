@@ -9,36 +9,30 @@ credit: ours
 
 Name ____________________
 
-**Atlantic interests** · Portuguese voyages in the 1400s sought trade and new routes. Later industrial powers competed for raw materials and naval access.
+**Atlantic interests** · Portugal sought trade routes in the 1400s. Industrial rivals later sought resources and naval access.
 
-**Forced movement** · Traders forced captive Africans across the Atlantic and sold them. Enslavers forced people to grow crops and took income from their labor.
-
-**Two routes** · Trace payments separately from shipments.
+**Forced movement** · Traders forced captive Africans across the Atlantic and sold them. Enslavers forced people to grow crops and took the income.
 
 - Plantation cotton → ship → British mill. Merchant payment → seller. Shipping fee → shipowner.
 - Another planter's cotton → merchant's warehouse → overseas mill. Buyer → ______ → ______   End code ____
 
-**Payment codes** · A lender, B planter, C field worker, D merchant, E shipowner.
+Proceeds could fund mill loans or equipment. Historians debate slavery’s contribution. What records would distinguish available funds from actual spending?
 
-An investor might lend to a mill or buy equipment with proceeds. Historians debate how much this wealth contributed. What records would distinguish available funds from actual spending?
-
-**Invented freight accounts** · Units of money
+**Invented freight accounts**
 
 Route | Receipts | Costs | Net
 ---|---|---|---
 Bay | 48 | 35 | ____
 Cape | 42 | 40 | ____
 
-Difference between the gains ______
+Difference ______
 
-**Spanish rule** · California missions pursued Catholic conversion and compelled labor. A royal order pressed for schools and Spanish in New Mexico. Elsewhere, Nahua people of Huexotzinco joined a legal challenge over excessive taxes in 1531.
+**Spanish rule** · California missions sought Catholic converts and compelled labor. A royal order promoted Spanish schooling in New Mexico. Huexotzinco Nahua challenged excessive taxes in court (1531).
 
-**Portuguese rule** · In Brazil, colonial authorities used mission villages for conversion and forced labor. In 1757 officials imposed Portuguese in settlements in Pará and Maranhão. These policies arose at different times.
+**Portuguese rule** · Brazil’s colonial authorities used mission villages for conversion and forced labor. In 1757 officials imposed Portuguese in Pará and Maranhão settlements.
 
-**Communities today** · In 2024 the Nahua community of Santa María Ostula reported challenging a land ruling in court. Ecuador’s Kichwa people of Sarayaku describe their seven community centers and their goal of protecting local resources.
+**Communities today** · Santa María Ostula’s Nahua community reported a court challenge to a land ruling (2024). Ecuador’s Sarayaku Kichwa describe seven centers and their goal of protecting local resources.
 
-**Invented order** · An official sends a mission settlement instructions requiring households to supply workers.
+**Invented order** · An official orders a mission to obtain workers from households.
 
 Power ______ → belief ______ → work ______
-
-Sources include the Huexotzinco Codex account, colonial orders, histories of missions and research on slavery and industrialization.
