@@ -11,9 +11,9 @@ credit: ours
 
 Curio Class, invented for practice.
 
-You enjoyed tracking down duplicate entries in a school inventory. You added stock control to your list. A friend liked the title.
+You checked a school inventory and tracked down duplicate entries. Later you added stock control to your list. A friend liked the title.
 
-How much did the experience influence the choice? Include the experience, choice, link and reason for its weight.
+How much did the experience influence the choice? Include the experience, choice, link and reason for its weight. For the link, decide what you liked or noticed in the task.
 
 __________________________________________________
 

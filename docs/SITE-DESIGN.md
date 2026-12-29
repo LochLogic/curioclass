@@ -146,11 +146,11 @@ then topics by grade.
 
 The course and unit pages are built now, for all 52 core courses, and stay hidden from the live site until Cory says:
 only `python scripts/build_site.py --courses` (or `python -X utf8 scripts/course_pages.py build <dir>`) builds them;
-the deploy command has no `--courses`, and `--preview` does not build them either. While `SHOWN = False` in
-scripts/course_pages.py they carry `noindex, nofollow`, an `X-Robots-Tag` header, no sitemap, search, menu or find
-page entry, and `courses/*` in dist/.assetsignore, so even a deploy of a `--courses` build uploads none of them;
-check_site.py fails if any other page, the sitemap or the search index points into /courses/. To show them: set
-`SHOWN = True`, add `--courses` to the deploy command, rebuild, check.
+CI builds them with `--courses` and uploads only the courses listed in
+`SHOWN_COURSES` in scripts/course_pages.py (empty now). A course not listed stays noindex and out of the upload, sitemap,
+search and menus;
+check_site.py fails if any other page, the sitemap or the search index points into /courses/. To show a
+course: add its slug to `SHOWN_COURSES`, rebuild, check.
 
 ### The Front Office: `/front-office/` and Show Your Work: `/front-office/show-your-work/` (Cory, 2026-11-17)
 

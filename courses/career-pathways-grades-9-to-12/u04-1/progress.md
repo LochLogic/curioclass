@@ -5,9 +5,10 @@ unit: 4.1
 stretch: 4
 version: draft 1, not ready, not yet taught
 credit: ours
+audience: teacher
 ---
 
-# Private desk check
+# Desk check record
 
 Teacher only. File the corrected evidence for item 6. Do not ask again.
 

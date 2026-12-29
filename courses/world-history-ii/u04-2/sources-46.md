@@ -7,9 +7,11 @@ credit: Curio Class with sources identified in the course source list
 ---
 # World service grid
 
-Name _____________________ • Write longer answers in your notebook.
+<style>body.student {font-size:12pt;line-height:1.12} body.student p {margin:.23em 0} body.student td,body.student th {height:auto;padding:.12em .25em} body.student table {margin:.22em 0}</style>
 
-**Location guide • degree grid, north up.** Use approximate regions, never exact ports. Each column spans 30 degrees. Each equatorial bar spans one column. Compare distances only there.
+Name _____________________ • Use your notebook too.
+
+**Location guide • degree grid, north up.** Each column spans 30 degrees. Compare distances only at the equator.
 
 Latitude | 0 to 30°E | 30 to 60°E | 60 to 90°E | 90 to 120°E
 ---|---|---|---|---
@@ -17,20 +19,26 @@ Latitude | 0 to 30°E | 30 to 60°E | 60 to 90°E | 90 to 120°E
 0–30°N | Africa | Asia | India | Asia
 Equator | ├────┤ | ├────┤ | ├────┤ | ├────┤
 
-**Invented coast.** A coast crosses (2, 3) on a grid with one kilometer per square. The second grid has the same origin and half a kilometer per square. Each bar stands for two kilometers.
+**Invented coast.** It crosses (2, 3) on a grid with one kilometer per square. The second grid has the same origin and half a kilometer per square. Each bar shows two kilometers.
 
 [[s04-P46w]]
 
-**Service • Imperial War Museums, Australian War Memorial.** India supplied soldiers to imperial armies. African troops served competing empires. The Gold Coast Regiment fought in Togoland. Chinese laborers served in France. In 1918 a photograph at Picquigny shows men loading timber. A service roll lists duties. A voting law sets eligibility.
+**Service • Rankin and Weise, chapter 11, and Imperial War Museums.** Indian soldiers joined imperial armies. African troops served competing empires. The Gold Coast Regiment fought in Togoland. Chinese laborers served in France.
 
-**Decisions • American diplomatic history and Holocaust Encyclopedia.** Germany proposed an alliance with Mexico in the Zimmermann Telegram. Submarines threatened shipping. The United States entered in April 1917. Troops and equipment arrived in Europe. Russia concluded a separate peace in March 1918.
+**Picquigny, France, 1918 • Australian War Memorial.** Chinese workers loaded tree trunks onto a truck on a road. Retreating German troops had felled them to slow the Allied advance.
+
+**Decisions • Office of the Historian, Holocaust Encyclopedia, National Archives and US Army.** Germany’s Zimmermann Telegram proposed a Mexican alliance. Submarines threatened shipping. After US entry in April 1917, too few volunteered. Congress authorized the draft in May. Eligible men had to register. Only some were called up for compulsory service. US troops and equipment reached Europe. Americans attacked Cantigny, France, in May 1918. Russia’s monarchy fell in 1917. Russia made peace separately in March 1918.
 
 Lane | 1917 | 1918
 ---|---|---
 United States | ___ | ___
 Russia | ___ | ___
 
+**Invented records** • Service roll, Lee drove trucks. Voting law, residents aged 21 or older may vote. Voting register, Lee cast a ballot.
 
+Rehearse. “This supports ___ but cannot establish ___.”
+
+**Extra grid work** • [[s04-P46g]]
 
 [[s04-P46a]]
 
