@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 14.2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Tia loses a block row. Kit waits, then loses on the last move in front of friends. Test, shoulder bump and long wait are separate views. Reserve the drink spill for 142.
+teacher_note: Tia loses a block row. Kit waits, then loses on the last move in front of friends. Test, shoulder bump and long wait are separate views. Reserve the drink spill for 142 or the weekly solo turn on 140.
 ---
 # Steady Me moments
 

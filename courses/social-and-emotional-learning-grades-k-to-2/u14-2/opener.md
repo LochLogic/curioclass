@@ -2,15 +2,31 @@
 piece: opener
 course: social-and-emotional-learning-grades-k-to-2
 unit: 14.2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Steady me
 
 Steady (sereno) means ready to choose. A break (pausa) is a short rest before returning. A pause gives time to choose a tool. If the figure rushes, interrupt the reach. If it freezes, finish the tool. Trace both endings to see what the other choice costs. “Here ___ can ___.” “Doing ___ might cost ___.” Carry the pause into transitions.
 
-Use the calm-down step card, game pieces, scene views, figures, pencils, folded scraps and slips. Show contact and spills only in pictures. Never require breathing or stretching. If both earlier calm units were skipped, spend ten minutes teaching and trying “stop, breathe” first, seven on choices and practice and three on the exit.
+Use the calm-down step card, game pieces, scene views, figures, pencils, folded scraps and slips. Show contact and spills only in pictures. Never require breathing or stretching. If both earlier calm units were skipped, spend ten minutes teaching and trying “stop, breathe” first, then use the remaining ten minutes as day 140 directs for your calendar.
 
 Say “These stories are made up.” Only adults voice pressure or upset. Ask about characters alone. Never rate feelings or conduct or ask about home or culture. Children may pass, point, sign, use any language or direct a figure privately. Offer seated counting and clear space. For harm or risk, listen privately without probing or promising secrecy. Say who helps next. Follow the school reporting route and involve the counselor. At home use local protection or emergency help as needed.
 
-Read aloud. Pause before replying to a mix-up yourself. Model, trade roles in 15 pairs, then hide models for individual work. Allow 45 seconds per contribution. Use the talk turn card during coached practice only. At home trade roles with one child and ask aloud. Project practice only. Before class allow eight minutes for sets and cutting, ten on 145 to 147. Set out numbered folders face down. Give unfinished work its full time privately at the next work period before feedback. Allow 45 seconds per unclear mark then while others work in sight.
+Read aloud. Pause before replying to a mix-up yourself. Model, trade roles in 15 pairs, then hide models for individual work. Allow 45 seconds per contribution. Use the talk turn card during coached practice only. At home trade roles with one child and ask aloud. Project practice only. Before class allow eight minutes for sets and cutting, ten on weekly 140 and on 145 to 147. Set out numbered folders face down. Give unfinished work its full time privately at the next work period before feedback. Allow 45 seconds per unclear mark then while others work in sight.
+
+## Once a week on day 140
+
+Instead of the marble ticket, prepare the Spill fold and View X142 as day 140 directs. Keep the spill out of sight until the solo turn.
+
+Open for four minutes. Use the first minute for Min’s private return. Follow the thought cue and retry before Tia. Use the other three for Tia. Model the four tools in one minute and spend three on Kit including the check. Give five minutes to the test, pictured bump in line and wait in a roomy corner. Voice each scene in ten seconds. One child points to the card while the other pauses and uses a fitting tool. Switch after 45 seconds in each scene.
+
+With the bridge, replace those thirteen minutes. Keep the first ten on the cue, returning Min in place of Sal and Ren. Voice Kit’s loss and demonstrate four choices and both endings in one minute. Use the two-minute paired turns from the bridge.
+
+On either path use day 142’s fold and sticker directions. Hide cards. Allow three minutes including the spill story. “My drink spilled in front of the class. It’s spreading toward the lunch line!” Each child works alone. On the front, “Draw the ending the character chooses.” On the back, “Draw how the other ending could turn out.”
+
+Show both sticker pieces. “Oh! The stickers I borrowed tore!” Explain that advice includes what another choice could cost. “What advice would you send?” Give three minutes including reading to draw a workable move and the consequence of a different move. Collect both papers and clear in one minute.
+
+## Weekly follow-up to keep with the Strong feelings step record
+
+Use the first minute of the combined 143 and 144 opening to return both papers privately. Have children use the picture cue to add a missing cost to their advice. Keep open costs separately on the step record through weekly 146 marking. At supervised work time then, apart from the observation retry, give each outstanding cost a guided minute comparing moves. Hide cues. Give a private minute to show a move and another move’s cost when a kite catches in a tree. Check each response and give another guided minute for a miss before clearing that entry. Others read in sight.

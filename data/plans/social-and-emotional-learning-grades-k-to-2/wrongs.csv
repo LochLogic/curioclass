@@ -956,7 +956,7 @@ s14-P140-2,Take the piece.,,,x,Leave the current turn to its player.
 s14-P140-3,Reach across the players.,,,x,Choose a tool that fits at the board.
 s14-P140-4,Just start again.,,,E,Name the effect of the unused choice.
 s14-P140-5,In the middle.,,,x,Wait through the last word.
-s14-P141-1,Kit wants to play.,,,E,Show how the search takes play time.
+s14-P141-1,Kit wants to play.,,,E,"Show a plausible way scattering the pieces delays, interrupts or prevents play. Accept any fitting consequence."
 s14-P141-2,Stretch across the next desk.,,,x,Choose a tool usable inside the desk edges.
 s14-P141-3,Stand still with no tool.,,,I,Use a fitting tool after a pause.
 s14-P142-1,Only stop.,,,I,Show a pause followed by a usable tool.
