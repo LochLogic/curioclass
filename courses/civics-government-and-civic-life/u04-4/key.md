@@ -29,9 +29,9 @@ Vote for a crossings supporter who could lose. Help a party promote safer crossi
 
 ## s04-E4
 
-Show each actor’s action, limit and duty in each vote. Distinguish binding rules from expectations, including fair advocacy. Identify who declares each result and what grants that authority.
+Show each actor’s action, limit and duty in each vote. Distinguish binding rules from expectations, including fair advocacy. Correct both claims. Name each officer and grant. Explain why each rival lacks authority.
 
-Eligible citizens vote in the county, only members vote on money. Respecting others’ choices is expected. A party may nominate for county office and advocate at the meeting, respecting choices in both. The group can campaign and speak, disclosing donors by law in the county and registering under meeting rules. Fair evidence is expected in both. Newsrooms may report both and should check facts. All meeting speakers must register. None of these roles alone declares either result. County law empowers the clerk to certify. Meeting rules let the chair announce the fund result.
+Eligible citizens vote in the county, only members vote on money. Respecting others’ choices is expected. A party may nominate for county office and advocate at the meeting, respecting choices in both. The group can campaign and speak, disclosing donors by law in the county and registering under meeting rules. Fair evidence is expected in both. Newsrooms may report both and should check facts. All meeting speakers must register. None of these roles alone declares either result. County law empowers the clerk to certify. Reporting confers no public power. Fund rules empower the chair to announce. The clerk’s county authority stops at the election.
 
 ## s04-E5
 
@@ -62,3 +62,197 @@ Attention is documented. Changed votes are unmeasured.
 In a civic survey, 39 of 65 citizen adults reported voting. Fifty were registered. Give turnout among citizen adults. Underline your conclusion. Show the step that limits it.
 
 39 divided by 65 gives 60%. Fifty would measure a different population.
+
+## Day 63 • Private assignment guide
+
+Assign by letter. Use J 1, K 2, P 3, N 4, A 8, G 9, H 10, B 11, I 12, C 13, D 14, L 15, M 16, E 17, R 18, O 19, F 20 and Q 21. Use 22 for receipt shares, 23 for sourcing, 24 for a qualified claim, 25 for channels and 26 for a point gap. Use the same assignments at home. Choose Selection for A, G, H, B, I or J. Choose Participation for C, K, D, L or M. Choose Sources for E, P, R, O, receipt shares, sourcing or a two-record claim. Choose Turnout for rates, gaps, N or Q. For a sound claim use the objection’s topic. Keep the next cases private until their turn.
+
+**s04-P63-5.** A matching recount weakens the claim of error by confirming the total despite the delay. A repeated mistake remains possible.
+
+**s04-P63-6.** Use the assigned part only. For a sourcing gap pair the relevant E, P or R contrast with the new campaign message. For a claim use P and the two records.
+
+**Selection.** A needs a general election. B gives the House two years. G has Congress count separate majority votes for President and Vice President. H needs presidential nomination, Senate consent and appointment by the President. I permits life during good behavior with removal by House impeachment and Senate conviction. J leaves two elections because 19 months falls below two years.
+
+**Participation.** C volunteers reach voters for a party outside government. K a platform needs lawful action. D the teen’s evidence may influence officials without deciding. L the registrar alone has the stated legal grant. M fairness is a voluntary commitment here.
+
+**Sources.** E the campaign’s July 6 command seeks votes and shows advocacy. Check meal records for delivery. P prominence may draw attention without proving changed votes. R $160 came in and $40 went out. O the club gift proves no exchange. F $88/$160 gives 55% of receipts. For a claim use both the appeal and its coverage to qualify electoral influence.
+
+**Turnout.** F and N use 34/85 or 40% of citizen adults. Q the survey establishes no motive. Ask about travel barriers.
+
+**s04-P63-7.** Require an observable result and its effect. A corrected tally reversing the lead would change who appears to have won.
+
+## Additional transfers
+
+Each writer uses one record. Require the conclusion and limiting step.
+
+**8** [[s04-P63-8]]
+
+Lin has a nomination. District voters still decide the election.
+
+**9** [[s04-P63-9]]
+
+Sol has a majority so Congress counts. Without majorities the House chooses President by state from up to three leaders and the Senate chooses Vice President from the top two.
+
+**10** [[s04-P63-10]]
+
+Neither endorsement appoints. For both the President nominates, the Senate consents and the President appoints.
+
+**11** [[s04-P63-11]]
+
+One term lasts two, six and four years respectively. Neither chamber has a federal constitutional term cap.
+
+**12** [[s04-P63-12]]
+
+Good behavior permits life service but Senate conviction after impeachment removes the judge.
+
+**13** [[s04-P63-13]]
+
+Neither is a branch. State volunteers can introduce recruits to voters and delegates can promote the national nominee.
+
+**14** [[s04-P63-14]]
+
+The teen could gather trail counts for the group to publish. Voters still decide.
+
+**15** [[s04-P63-15]]
+
+Reporting grants neither power. Law gives the board public certification and club rules give the secretary the private announcement.
+
+**16** [[s04-P63-16]]
+
+The club rule binds speakers there. Voluntary sharing creates no legal duty.
+
+**17** [[s04-P63-17]]
+
+The appeal seeks votes and omits Fay’s permit condition. It shows advocacy. Check permits and garden inspections for delivery.
+
+**18** [[s04-P63-18]]
+
+Gifts bring $63 in as receipts. Printing sends $28 out as spending.
+
+**19** [[s04-P63-19]]
+
+The gift and victory show no exchange for votes. Evidence of an agreement would be needed.
+
+**20** [[s04-P63-20]]
+
+42 divided by 75 gives 56% reported voting among those surveyed. It cannot establish motives.
+
+**21** [[s04-P63-21]]
+
+The rate gives no reasons. Work hours could interfere. Ask about scheduling conflicts.
+
+**22** [[s04-P63-22]]
+
+Members supplied 98 divided by 140 or 70% of receipts. Spending is outgoing.
+
+**23** [[s04-P63-23]]
+
+The reporter informs residents on June 4 by comparing positions. This documents a report. Check both speeches before attributing positions.
+
+**24** [[s04-P63-24]]
+
+A few votes could affect selection. Uneven participation limits an equality claim and neither record establishes policy delivery.
+
+**25** [[s04-P63-25]]
+
+Vote for a supporter, organize party outreach and send group evidence to officials. Each can influence officials who still decide.
+
+**26** [[s04-P63-26]]
+
+18/40 gives 45% and 48/64 gives 75%. The second rate exceeds the first by 30 percentage points.
+
+## Supervised retries • Invented for practice
+
+Read only the fresh question. After the attempt use the answer for feedback. Give each unresolved step its own appointment. For a transfer that also leaves the original step open, log that step once. Use the original gap for a failed transfer. For channels use 35 and for a rate or point gap use 42. Use 45 for receipt shares, 46 for sourcing, 47 for a two-record claim, 48 for a check or change of evidence and 49 for the count objection.
+
+**27 A.** [[s04-P63-27]]
+
+The primary helps choose a nominee. Voters still elect a senator.
+
+**28 G.** [[s04-P63-28]]
+
+Congress counts separate ballots. Neither tie yields a majority of appointed electors. The House chooses President by state and Senate chooses Vice President between the two.
+
+**29 H.** [[s04-P63-29]]
+
+Presidential nomination and Senate consent still need presidential appointment for each.
+
+**30 B.** [[s04-P63-30]]
+
+Two years, six, four and no fixed constitutional Cabinet term. No federal constitutional cap stops the representative.
+
+**31 I.** [[s04-P63-31]]
+
+No. Good behavior service may continue for life. Removal requires Senate conviction.
+
+**32 J.** [[s04-P63-32]]
+
+Over two inherited years allows only one election.
+
+**33 C.** [[s04-P63-33]]
+
+Recruitment gives voters a local option and funds support national outreach. Neither is a government branch.
+
+**34 K.** [[s04-P63-34]]
+
+The party chose a goal. Lawmakers still have to authorize action.
+
+**35 D.** [[s04-P63-35]]
+
+Vote for a supporter, campaign through a party and petition with a group. A minor could gather river data. None can guarantee official action.
+
+**36 L.** [[s04-P63-36]]
+
+Publishing grants neither. The panel certifies under law and the host announces under lodge rules.
+
+**37 M.** [[s04-P63-37]]
+
+The filing has a legal mandate. The request alone sets an expectation.
+
+**38 E.** [[s04-P63-38]]
+
+The ad omits the grant condition. Inspect installation records before claiming delivery.
+
+**39 P.** [[s04-P63-39]]
+
+Views show attention. A voting effect needs independent evidence.
+
+**40 R.** [[s04-P63-40]]
+
+Dues are receipts of $56 and rent is $15 spending.
+
+**41 O.** [[s04-P63-41]]
+
+The timing establishes a sequence. It supplies no evidence of a bargain for votes.
+
+**42 F.** [[s04-P63-42]]
+
+21/60 is 35% and 52/80 is 65%. The gap is 30 percentage points.
+
+**43 N.** [[s04-P63-43]]
+
+57/95 is 60% reported voting. Registration names a different base and motives remain unknown.
+
+**44 Q.** [[s04-P63-44]]
+
+Two votes could matter. Uneven participation measures neither equal power nor attitudes. Survey residents about travel barriers.
+
+**45 F.** [[s04-P63-45]]
+
+117/180 is 65% of receipts.
+
+**46.** [[s04-P63-46]]
+
+The union urges members to elect Jo on April 2. The command seeks votes. Check Jo’s statement and workplace records before assuming delivery.
+
+**47.** [[s04-P63-47]]
+
+Voters chose an advocate. Postponement leaves funding unresolved.
+
+**48.** [[s04-P63-48]]
+
+Compare the signed attendance list. A complete total of 120 would weaken the host’s figure.
+
+**49.** [[s04-P63-49]]
+
+Agreement gives independent support despite the late release.

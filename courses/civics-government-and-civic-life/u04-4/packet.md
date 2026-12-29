@@ -39,12 +39,12 @@ Eligible adult seeks safer crossings.
 
 14 A fifteen-year-old wants to help with a bus-stop shelter petition. ___
 
-Invented county election and parents’ fund vote. Citizens, party, issue association and newsroom attend both. County law requires association donor disclosure. Meeting rules require speakers to register. Only members vote on the fund. Law names a county clerk to certify. Meeting rules name a chair to announce results.
+County election and parents’ fund vote. All four actors attend both. County law requires association donor disclosure. Only the county clerk may certify by law. Fund rules require speaker registration, members-only voting and announcement by the chair. The newsroom claims it can certify. The clerk claims authority to announce the fund result.
 
 | Action / limit / duty | County | Fund |
 |---|---|---|
 | 15 Citizens | ___ / ___ / ___ | ___ / ___ / ___ |
 | 16 Party | ___ / ___ / ___ | ___ / ___ / ___ |
-| 17 Association | ___ / ___ / ___ | ___ / ___ / ___ |
+| 17 Issue association | ___ / ___ / ___ | ___ / ___ / ___ |
 | 18 Newsroom | ___ / ___ / ___ | ___ / ___ / ___ |
 | 19 Authority | ___ | ___ |

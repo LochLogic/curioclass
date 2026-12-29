@@ -7,18 +7,52 @@ credit: ours
 ---
 # After the return
 
-Name ______   Read only after all packets are complete.
+<style>
+body.student:not(.large) { font-size: 12pt; line-height: 1.15; }
+body.student td, body.student th { height: auto; padding: .12em .25em; }
+body.student h2 { break-before: page; }
+</style>
 
-1 to 7 • A nomination settles a party choice. The election still follows. Voters choose representatives for two years and senators for six without a constitutional term cap. Electors vote separately for President and Vice President for four years. Congress counts. Without a majority of appointed electors, the House chooses among up to three presidential leaders by state. The Senate chooses between two vice-presidential leaders if needed. Over two years holding or acting in another’s term cuts two elections to one. A President nominates and appoints judges and secretaries with Senate consent. Secretaries lack fixed constitutional terms. Judicial good behavior permits life service. House impeachment and Senate conviction remove.
+Name ______   Open after all packets are complete. Use your row only.
 
-8 to 14 • Does a party decision bind lawmakers? Recruiting, naming nominees and reaching voters shape choices. Bills still require government action. Voting, organizing and giving evidence can influence decisions. A young observer can gather public facts.
+Invented for practice. A critic says a slow count proves error. (1) Counting ended late. (2) A recount matched the first total.
 
-15 to 19 • A report alone cannot certify. Law empowers the clerk and requires donor disclosure here. Meeting rules empower the chair and bind speakers. Only members vote there. Check facts and argue fairly even without a penalty.
+| Gap | Mistake | Correction | Mark your work |
+|---|---|---|---|
+| A | Primary fills office. | It helps choose a nominee. | Add election. |
+| G | Congress always chooses. | Congress counts separate electoral votes. | Mark majority or fallback. |
+| H | Voters appoint judges. | President nominates, Senate consents, President appoints. | Trace both appointments. |
+| B | All serve four years. | House 2, Senate 6, President 4. | Mark terms. |
+| I | Judges cannot lose office. | Good behavior allows life service. | Add impeachment and conviction. |
+| J | Always two elections. | Over two inherited years allow one. | Mark boundary. |
+| C | Parties govern as branches. | They organize campaigns. | Identify outreach. |
+| K | Platform makes law. | Government must act. | Add enactment. |
+| D | Only voters participate. | Groups can petition. | Trace influence. |
+| L | Reporting certifies. | Law empowers clerk, fund rules empower chair. | Underline grants. |
+| M | Fairness binds legally. | Disclosure and registration bind here. | Circle expectation. |
+| E | Promises prove delivery. | Service needs evidence. | Name record. |
+| P | Placement proves persuasion. | Attention may change. | Identify missing study. |
+| O | Gifts buy votes. | No deal shown. | Strike inference. |
+| R | Spending equals receipts. | Payments leave, receipts enter. | Draw arrows. |
+| F | Count equals percent. | Divide by total, multiply by 100. | Label units. |
+| N | Always divide by registrations. | Use named population. | Circle base. |
+| Q | Nonvoters lack interest. | Motives remain unknown. | Test another cause. |
 
-20 to 23 • Immediate service? Funding still needs approval. Receipts come in, spending goes out. Individuals supplied 80%. No bargain follows from a gift alone. More space may draw attention. A voting effect needs other evidence.
+| Years | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|
+| Term | ___ | ___ | ___ | ___ | ___ | ___ | ___ |
+| Inherited service | ___ | ___ | ___ | ___ | ___ | ___ | ___ |
 
-24 and 25 • A count alone gives no rate. Use citizen bases here. The national estimates give 32.4% and 68.1%, a 35.7 point gap. A smaller share cannot prove indifference or equal power. What other explanation could you test?
+For I, write the condition beside the strip.
 
-Invented for practice. A critic says a slow count proves error. A second count matches the first. The match counters that concern but cannot rule out a repeated mistake.
+## New cases • Invented for practice
 
-My first gap ______ New evidence or step ______
+Close all feedback. Use your notebook. [[s04-P63-6]]
+
+**Selection.** A House primary winner claims six years. Electors give both national winners majorities. Voters endorse an Article III judge for life. A first successor acts for 19 inherited months. Correct your assigned claim or draw its route.
+
+**Participation.** A state party recruits volunteers for a national clean-air platform. A teen sends air data. Law assigns certification to a registrar. A reporter promises fairness. Explain the power or duty at your step.
+
+**Sources.** July 6, campaign to voters. “Vote for free meals now!” A lead story quotes it. The campaign received $160 including $88 from a club and paid $40. Judge the message, coverage or money at your step.
+
+**Turnout.** Of 85 citizen adults, 68 registered and 34 reported voting. Calculate citizen turnout and test a possible explanation.
