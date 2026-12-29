@@ -768,7 +768,7 @@ s07-P110-9,A deep flower result settles every other setting.,,,F,Name a differen
 s08-X113,The mats could never affect the deposits.,,,E,Link trapping to a changed deposit and that habitat to feeder evidence. Allow uncertainty about preservation.
 s08-X114,Air oxygen had to rise as soon as production started.,,,F,Connect reduced removal at steady production to accumulation and conditional suitability.
 s08-X114,Animals appeared with the first oxygen.,,,G,Connect reduced removal at steady production to accumulation and conditional suitability.
-s08-X115,Only wind can change the ground.,,,E,Account for both surfaces and link binding to greater rooting.
+s08-X115,Only wind can change the ground.,,,E,Keep the loose-ash path and infer how threads could hold ash together and improve rooting. Accept equivalent supported mechanisms.
 s08-X116,Life cannot change the water.,,,E,Show both relative directions and connect daylight supply and continuing use to possible nighttime stress. No measured animal loss is implied.
 s08-X116,Release guarantees a gain even overnight.,,,F,Show both relative directions and connect daylight supply and continuing use to possible nighttime stress. No measured animal loss is implied.
 s08-X117,The lava alone proves two species formed.,,,B,Weigh successful reproduction after reunion against the split claim.
@@ -862,3 +862,6 @@ s07-P112-14,Longer life alone decides which call spreads.,,,E,"Link inherited va
 s07-P112-15,Deep cups must spread in both settings.,,,F,Show the two reproductive contrasts. Explain how a different wind comparison changes support for the forecast.
 s07-P112-16,A larger count proves a larger share whatever the total.,,,G,Calculate both changes. Use a possible new total and the same marked count to show how the conclusion would change.
 s07-P112-17,Needing less armor made the inherited change.,,,C,"Mark a revised or qualified link with evidence. Where a related question remains open, give its status or the evidence still needed."
+s08-P113-5,The shape alone proves a join and the shells prove that P became Q.,,,x,Use both matches for one fit and distinguish mineral evidence from local fossil order.
+s08-P113-6,The shell count tells us how fast the grain traveled.,,,x,Give a plausible event during transport linked to a grain observation.
+s08-P115-5,Less loss behind the intact reef would contradict the prediction.,,,x,Give a hypothetical loss comparison that challenges the prediction.
