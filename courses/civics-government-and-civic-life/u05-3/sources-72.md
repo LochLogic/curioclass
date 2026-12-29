@@ -8,22 +8,32 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # Who makes the science program possible?
 
-Invented for practice. Draw a branch from each public sponsor to paid and unpaid work. Add who benefits.
+Invented for practice.
 
-City • educator and demonstration helper
+**Library purchases** • April 6, counts for the elected board in books
 
-State • scientist and sample recorder
+Inventory clerk’s list • A 16, B 23, C 14
 
-National • researcher and data volunteer
+Board’s draft count • A 16, C 14
 
-Public purpose __________
+**Science programs** • April 9, funding notices for residents
 
-City → __________ and __________ → __________
+A. A federal office commissions a research database.
 
-State → __________ and __________ → __________
+B. City council funds live demonstrations.
 
-National → __________ and __________ → __________
+C. The state funds tests of soil samples.
 
-Try again • A director promises emergency supplies on March 2. A receipt shows one crate arrived March 8. Cover the title. What changed between records?
+For each numbered pair, add the sponsor, funding clue and a beneficiary. Mark the clue for row 2.
 
-Archive bulletin • Public archives at all three levels want more readers to use their records. In your notebook write how paid and unpaid work could help. Invent one career and one volunteer assignment per level. Explain why access matters. These are possibilities only.
+| Row | Paid career | Volunteer task | Sponsor | Clue | Who benefits? |
+|---|---|---|---|---|---|
+| 1 | Educator | Help demonstrate | ____ | ____ | ____ |
+| 2 | Scientist | Record samples | ____ | ____ | ____ |
+| 3 | Researcher | Enter data | ____ | ____ | ____ |
+
+**Supplies** • Director to shelters, March 2. “We will send emergency supplies.” Shelter receipt to director, March 8. “One crate arrived today.”
+
+Cover the title. What changed between the two dates? What remains unknown about delivery?
+
+**Archive bulletin** • Public archives at all three levels want more readers to use their records. In your notebook write how paid and unpaid work could help. Invent one career and one volunteer assignment per level. Explain why access matters. These are possibilities only.

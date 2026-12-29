@@ -22,12 +22,19 @@ The Republican senator challenged unsupported accusations after requests for evi
 
 US Senate • Speech selections and summarized Senate history. Federal text, public domain.
 
-Mark an act bearing on free expression in each reading. Compare acts against the ideal. What evidence of political risk do you have or lack?
+Mark one action by Adams and one by Smith that affected free expression. Compare both acts against free expression. What evidence of political risk do you have or lack?
+
+Private folder number __________
 
 | Leader | Act | Ideal | Risk or gap |
 |---|---|---|---|
-| Adams | ________ | ________ | ________ |
-| Smith | ________ | ________ | ________ |
+| 1 Adams | ________ | ________ | ________ |
+| 2 Smith | ________ | ________ | ________ |
 
+Use numbered paper for longer answers.
 
-Invented for practice. A market critic has empty-stall counts. What could the critic share? Identify the public purpose of city nurses and clinic helpers, state foresters and tree counters, national archivists and volunteer readers.
+**Market** • Invented for practice. A critic objects to building stalls because some go unused. Observer’s log for council • April 11, 12 of 18 available stalls occupied. April 18, all 18 occupied.
+
+Which dated evidence would you send and why? How can you help while still objecting?
+
+Give each pair’s public purpose. 1 City nurses and clinic helpers. 2 State foresters and tree counters. 3 National archivists and volunteer readers.
