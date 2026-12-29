@@ -25,7 +25,7 @@ US Bureau of Labor Statistics, 2025 table 11. Eleven months without October. Wom
 
 Prepared for the 2026–27 school year. Please check these figures this school year.
 
-Write an annotated ad that welcomes all qualified applicants. Keep the training and tasks. Label the stereotype, lost option and evidence. Defend the edit with the dated workforce figure and its meaning. Add an evidence check for your next choice.
+Write an annotated ad that welcomes all qualified applicants. Keep the training and tasks. Label the stereotype, lost option and evidence. Defend the edit with the dated workforce figure and its meaning. Name a choice you will make later. Name an assumption that could affect it and the evidence you will check first.
 
 __________________________________________________
 
