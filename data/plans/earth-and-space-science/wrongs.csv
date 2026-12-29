@@ -1,0 +1,57 @@
+item_id,shown,compute,value,error,note
+s01-X1,One bump proves only the center rose.,,,S,Check against the given evidence and any consistent earlier work.
+s01-X2,20 m per interval.,,,G,Check against the given evidence and any consistent earlier work.
+s01-X2,615 m relief.,,,H,Check against the given evidence and any consistent earlier work.
+s01-X2,3.5 m across.,,,I,Check against the given evidence and any consistent earlier work.
+s01-X3,All four points are equally spaced.,,,J,Check against the given evidence and any consistent earlier work.
+s01-X3,Both lose 55 m so they tie.,,,K,Check against the given evidence and any consistent earlier work.
+s01-X4,The middle point stays halfway across.,,,J,Check against the given evidence and any consistent earlier work.
+s01-X5,Ten paces always mean ten meters.,,,A,Check against the given evidence and any consistent earlier work.
+s01-X5,The angle +4° gives +4 m.,,,C,Check against the given evidence and any consistent earlier work.
+s01-X6,From 270° I went east.,,,B,Check against the given evidence and any consistent earlier work.
+s01-X6,For this point alone I used 2 m per centimeter.,,,D,Check against the given evidence and any consistent earlier work.
+s01-X7,The +3 m line runs through +5 m.,,,F,Check against the given evidence and any consistent earlier work.
+s01-X8,It splits there because it breaks.,,,N,Check against the given evidence and any consistent earlier work.
+s01-X9,It looks glassy because it shines.,,,N,Check against the given evidence and any consistent earlier work.
+s01-X9,Shine alone proves quartz.,,,L,Check against the given evidence and any consistent earlier work.
+s01-X10,24.3/15 = 1.62 g/mL.,,,M,Check against the given evidence and any consistent earlier work.
+s01-X10,The sustained bubbles are trapped air.,,,O,Check against the given evidence and any consistent earlier work.
+s01-X11,Sudden chilling at the surface made the large crystals.,,,P,Check against the given evidence and any consistent earlier work.
+s01-X12,Still water carried the gravel to the wall.,,,Q,Check against the given evidence and any consistent earlier work.
+s01-X13,The flakes settled as vertical beds.,,,R,Check against the given evidence and any consistent earlier work.
+s01-X14,Sparkle alone proves diamond in marble.,,,L,Check against the given evidence and any consistent earlier work.
+s01-X15,The nail proves the rate of erosion.,,,T,Check against the given evidence and any consistent earlier work.
+s01-X16,I drew my +2 m contour through the repeated +1 m mark.,,,F,Check against the given evidence and any consistent earlier work.
+s01-E1,Each pace is a meter.,,,A,Check against the given evidence and any consistent earlier work.
+s01-E1,I entered the return bearing as outward.,,,B,Check against the given evidence and any consistent earlier work.
+s01-E2,My +6° sight gives +6 m.,,,C,Check against the given evidence and any consistent earlier work.
+s01-E3,The second route has a different scale.,,,D,Check against the given evidence and any consistent earlier work.
+s01-E3,The square needs no key.,,,E,Check against the given evidence and any consistent earlier work.
+s01-E3,My zero line crosses a measured rise.,,,F,Check against the given evidence and any consistent earlier work.
+s01-E4,Only the height above the lowest nearby point stays fixed.,,,H,Check against the given evidence and any consistent earlier work.
+s01-E5,Four lines mean 12 m steps.,,,G,Check against the given evidence and any consistent earlier work.
+s01-E6,372 m and 360 m from counting four gaps.,,,G,Check against the given evidence and any consistent earlier work.
+s01-E7,384 m.,,,H,Check against the given evidence and any consistent earlier work.
+s01-E8,PQ is 6 m and UV is 5 m.,,,I,Check against the given evidence and any consistent earlier work.
+s01-E9,Both rates are 48 because the drop is the same.,,,K,Check against the given evidence and any consistent earlier work.
+s01-E10,I spaced every crossing equally.,,,J,Check against the given evidence and any consistent earlier work.
+s01-E11,Same total drop guarantees a tie.,,,K,Check against the given evidence and any consistent earlier work.
+s01-E12,All stretches are equal because crossings must be equally spaced.,,,J,Check against the given evidence and any consistent earlier work.
+s01-E13,"It sparkles so I know its name, but I did not record which chip.",,,L,Check against the given evidence and any consistent earlier work.
+s01-E14,Metallic shine alone settles R.,,,L,Check against the given evidence and any consistent earlier work.
+s01-E15,Checking shine alone will confirm it.,,,L,Check against the given evidence and any consistent earlier work.
+s01-E16,21.6/19 g/mL.,,,M,Check against the given evidence and any consistent earlier work.
+s01-E17,It is hard because it is hard.,,,N,Check against the given evidence and any consistent earlier work.
+s01-E18,It splits because it has splits.,,,N,Check against the given evidence and any consistent earlier work.
+s01-E19,White powder means a white streak.,,,N,Check against the given evidence and any consistent earlier work.
+s01-E20,It shines because it is shiny.,,,N,Check against the given evidence and any consistent earlier work.
+s01-E21,Density comes from being dense.,,,N,Check against the given evidence and any consistent earlier work.
+s01-E22,The sustained bubbles are trapped air.,,,O,Check against the given evidence and any consistent earlier work.
+s01-E23,Z shows settled mud layers.,,,R,Check against the given evidence and any consistent earlier work.
+s01-E24,Instant chilling grew the large crystals.,,,P,Check against the given evidence and any consistent earlier work.
+s01-E25,Still water carried the pebbles.,,,Q,Check against the given evidence and any consistent earlier work.
+s01-E26,The mica settled as bedding.,,,R,Check against the given evidence and any consistent earlier work.
+s01-X18,Both lose 87 m so the rates tie.,,,K,Compare horizontal distances. For other boxes follow the original topic letter.
+s01-X18b,Each pace is 1 m.,,,A,Use the original topic repair on new evidence.
+s01-X18c,The tab occupies 17 mL.,,,M,Use the original topic repair on new evidence.
+s01-X18d,The fine crystals needed very slow cooling.,,,P,Use the original topic repair on new evidence.

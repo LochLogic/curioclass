@@ -32,7 +32,7 @@ End 1 to 4 match A1 to A4. End 5 is A4b. End 6 to 9 match A5 to A8 in order.
 
 Day 97, record each inference and its source separately. Ottoman rule (MA.WHI.T3.2e) ____ Mughal rule (MA.WHI.T3.2g) ____ Shared limit ____
 
-Daily item ______ Evidence ______ Letter ______ Return ______ Retry ______
+Daily item ______ Evidence ______ Letter ______ Return ______ One retry ______ Open until ______
 
 Copy the daily line as needed. Keep the original marks when recording the separate revision reason. ___________________
 
