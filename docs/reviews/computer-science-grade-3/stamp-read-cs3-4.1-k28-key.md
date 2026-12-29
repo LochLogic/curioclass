@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+The section plan's check and retry shapes now carry the same question wording as the unit plan and the printed pages. No case, count, time or scored part changed.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:computer-science-grade-3:4.1": {"docs/courses/computer-science-grade-3/u04-1.md": "2dde7bb88b92599a", "courses/computer-science-grade-3/u04-1/display.md": "aa0bd9bcacc5e141", "courses/computer-science-grade-3/u04-1/evidence.md": "f5a0f1adab559c4b", "courses/computer-science-grade-3/u04-1/family.md": "760f05640233eef5", "courses/computer-science-grade-3/u04-1/flags.md": "bedef927cb2af438", "courses/computer-science-grade-3/u04-1/garden.md": "08dff3fcb9a1bc7e", "courses/computer-science-grade-3/u04-1/guesses.md": "c6744c3e34cf457f", "courses/computer-science-grade-3/u04-1/key-labels.md": "8ece382f01f20c00", "courses/computer-science-grade-3/u04-1/log.md": "8f8ac9a9548a315d", "courses/computer-science-grade-3/u04-1/opener.md": "f092b89cd09db0d9", "courses/computer-science-grade-3/u04-1/record.md": "321a0b83796d9ccd", "courses/computer-science-grade-3/u04-1/runs.md": "ae7c99ad285fce8f", "courses/computer-science-grade-3/u04-1/sorter.md": "b97e24e45f39159e", "courses/computer-science-grade-3/u04-1/spots.md": "cc1718fb2318f6a5", "courses/computer-science-grade-3/u04-1/stock.md": "9625bd5ebd55171e", "courses/computer-science-grade-3/u04-1/weather.md": "2d6109de581eadb8"}} -->

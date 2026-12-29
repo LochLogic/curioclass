@@ -12,7 +12,9 @@ credit: ours
 
 Li   Be   B   C   N   O   F   Ne
 
-Draw a general trend arrow for nuclear pull. ____________
+Draw a general trend arrow for nuclear pull.
+
+{small}
 
 ## First fold
 
@@ -22,4 +24,8 @@ Each inner level here holds two electrons.
 
 Outer counts in order are 1, 2, 3, 4, 5, 6, 7, 8.
 
-Mark where the positive charge grows. Explain the direction of your arrow. ____________
+Mark where the positive charge grows. Explain the direction of your arrow.
+
+___________________________________________________________________________
+
+___________________________________________________________________________
