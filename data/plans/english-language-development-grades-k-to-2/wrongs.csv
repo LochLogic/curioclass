@@ -1213,3 +1213,24 @@ s15-R358a,86.,,,A,Give the changes through the result.
 s15-R358b,Take two from 94.,,,B,Recover the remaining move.
 s15-R358c,So…,,,C,Give the consequence.
 s15-R358d,It worked.,,,D,Connect the tested fix to its effect.
+s15-P340-1,Points to the final amount.,,,E,"Compare with the practice action. Point to the starting amount, such as 76 in the strip example."
+s15-P340-2,Just the answer.,,,A,"Compare with the practice action. For the strip sum, add two tens to 76, then two ones to reach 98. Accept the actual steps on the class drawing."
+s15-P341-1,We take turns.,,,D,Compare with the practice action. Passing the die gives everyone a chance to roll.
+s15-P341-2,I like circles.,,,x,Compare with the practice action. Circles have the most. Accept any accurate fact about the shape columns.
+s15-P341-3,Only 98.,,,A,"Compare with the practice action. Two tens and two ones went in, in the order the speaker used."
+s15-P342-1,Lifts the print first.,,,x,Compare with the practice action. Touches the tray before lifting the print.
+s15-P343-1,Moving the tray.,,,x,Compare with the practice action. Clearing the shelf.
+s15-P344-1,One single square.,,,x,Compare with the practice action. A strip representing ten ones.
+s15-P345-1,The singles moved.,,,x,Compare with the practice action. The strips moved.
+s15-P346-1,A gesture for passing.,,,x,"Compare with the practice action. A pencil, paper or another supply at the table."
+s15-P347-1,Puts it down anywhere.,,,x,"Compare with the practice action. Before putting the pencil down, ask where it belongs."
+s15-P348-1,The one pencil picture.,,,x,Compare with the practice action. The picture with several pencils.
+s15-P349-1,The same painter keeps going.,,,x,Compare with the practice action. The partner who just received the brush.
+s15-P350-1,The pencil.,,,x,"Compare with the practice action. The exact place, such as beside the tray."
+s15-P350-2,Only the result.,,,x,Compare with the practice action. Which pieces the pointing hand meant.
+s15-P351-1,Slides before pointing.,,,x,"Compare with the practice action. Points first, then slides that strip."
+s15-P352-1,Yes.,,,x,Compare with the practice action. No. It leaves out paper.
+s15-P353-1,Putting away the strips.,,,x,Compare with the practice action. Stacking the trays.
+s15-P354-1,The tens moved.,,,x,Compare with the practice action. The ones moved.
+s15-P355-1,Touches it again.,,,B,Compare with the practice action. Slides the strip.
+s15-P358-1,Putting away pencils.,,,x,Compare with the practice action. Carrying the tray.
