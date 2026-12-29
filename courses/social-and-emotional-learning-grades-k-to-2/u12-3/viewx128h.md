@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep closed until called. Read aloud. A class lays a welcome mat in the hall. Show who this touches in class and beyond.
+teacher_note: Keep closed until called. Read aloud. A class lays a welcome mat in the hall. Show someone in this class who did the work and someone outside the class the choice affects.
 ---
 # View X128h
 

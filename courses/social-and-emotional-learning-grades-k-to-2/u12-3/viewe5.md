@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 12.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep closed until called. Read aloud. At a pretend home two helpers pause before carrying a long rolled mat through a doorway together. How could thinking first help them here?
+teacher_note: Keep closed until called. Read aloud. At a pretend home two helpers pause before carrying a long rolled mat through a doorway together. How could thinking first help them here? Show what they decide and how it helps.
 ---
 # View E5
 
