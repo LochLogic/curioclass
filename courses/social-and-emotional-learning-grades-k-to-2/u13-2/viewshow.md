@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 13.2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Only at the check. Listening audience, Ren with two puppet pictures, visitor pointing at an empty tray.
+teacher_note: Only at the check. Puppets tell a story. Ren has two pictures. A visitor points to the empty tray.
 ---
 # View 2
 
