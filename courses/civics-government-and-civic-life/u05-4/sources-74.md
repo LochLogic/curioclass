@@ -8,6 +8,13 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # What does a good citizen owe, and to whom?
 
+<style>
+body.student table { break-inside: avoid; }
+body.student td { height: auto; line-height: 1.7; }
+body.student:not(.large) table { table-layout: fixed; }
+body.student:not(.large) th:first-child { width: 17%; }
+</style>
+
 First Amendment • People may ask government to remedy wrongs. National Archives, Bill of Rights. Public domain summary.
 
 US Courts • Educational account for learners, publication date unstated. Decision in 1969. Students wore black armbands at school to oppose the Vietnam War. School officials suspended them.
@@ -28,14 +35,31 @@ The Republican senator challenged unsupported accusations after requests for evi
 
 US Senate • Speech selections and summarized Senate history. Federal text, public domain.
 
-File your paired notes. In two paragraphs defend your answer and name a way to work with elected leaders. Define and illustrate a civic value. Explain why interests, perspectives, civic habits and principles matter in government and voluntary groups. Use the Constitution, both court positions and Smith. Link each detail to your reasons. Answer a fair counterclaim and identify a source limit. Underline one evidence link.
+File your paired notes. Plan on the back. On numbered paper, in two paragraphs defend your answer and name a way to work with elected leaders. Define and illustrate a civic value. Explain why interests, perspectives, civic habits and principles matter in government and voluntary groups. Use the Constitution, both court positions and Smith. Link each detail to your reasons. Answer a fair counterclaim and identify a source limit. Underline one evidence link.
+
+<h2 style="break-before:page">Plan with evidence</h2>
 
 | Reading | Maker | Detail | Link or limit |
 |---|---|---|---|
-| Constitution | ________ | ________ | ________ |
-| Majority | ________ | ________ | ________ |
-| Dissent | ________ | ________ | ________ |
-| Smith | ________ | ________ | ________ |
+| Constitution | ______________<br>______________<br>______________ | ______________<br>______________<br>______________ | ______________<br>______________<br>______________ |
+| Majority | ______________<br>______________<br>______________ | ______________<br>______________<br>______________ | ______________<br>______________<br>______________ |
+| Dissent | ______________<br>______________<br>______________ | ______________<br>______________<br>______________ | ______________<br>______________<br>______________ |
+| Smith | ______________<br>______________<br>______________ | ______________<br>______________<br>______________ | ______________<br>______________<br>______________ |
 
+Claim
 
-Claim __________ Counterclaim __________ Reply __________
+______________________________________________________________
+
+______________________________________________________________
+
+Counterclaim
+
+______________________________________________________________
+
+______________________________________________________________
+
+Reply
+
+______________________________________________________________
+
+______________________________________________________________

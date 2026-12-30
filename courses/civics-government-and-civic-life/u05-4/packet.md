@@ -10,7 +10,11 @@ teacher_note: Day 75 only. Use the guide for spoken or signed cues, one per spac
 
 <style>
 body.student:not(.large) {font-size:12pt;line-height:1.13}
-body.student td,body.student th {height:auto;padding:.25em}
+body.student td,body.student th {padding:.25em;vertical-align:top;text-align:left}
+body.student:not(.large) table {table-layout:fixed}
+body.student td,body.student th {height:.6in}
+body.student h2 ~ table td,body.student h2 ~ table th {height:.47in}
+body.student h2 + table td,body.student h2 + table th {height:.34in}
 body.student p {margin:.45em 0}
 body.student h2 {break-before:page}
 </style>
@@ -54,7 +58,9 @@ Q 6/5 Brook pool clerk notice • Every resident pays the same fee. The pool ope
 | 4f Peaceful march | ______________ |
 | 4g Official signature | ______________ |
 
-4h ______________ 4i ______________
+| 4h __________ |
+| --- |
+| 4i __________ |
 
 | 5a __________ | 5b __________ | 5c __________ |
 | --- | --- | --- |
