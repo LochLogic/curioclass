@@ -109,7 +109,7 @@ day,idea,kind,note
 108,Copying an entire collection,moves,Each copy contains all the dots from the preceding step.
 109,An outside multiplier and a grouped base,hidden,A factor outside the base appears only once.
 110,Counting square and cubic units,hidden,The exponent controls the units as well as the number.
-111,An extra copy of a factor,hidden,Grouping changes how often a factor occurs.
+111,An extra copy of a factor,hidden,Putting a factor inside a squared base makes that factor repeat.
 112,Two roles in a single row,hidden,The same row holds a chosen input and a resulting output.
 113,Reading two different interval sizes,moves,One row becomes a point by two moves on different scales.
 114,A positive height at input zero,picture is enough,A graph can start above zero even when the input is zero.
