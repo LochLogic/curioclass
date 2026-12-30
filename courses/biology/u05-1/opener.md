@@ -14,7 +14,7 @@ Carry food arrows from food to eater. A winter estimate counts animals within a 
 
 ## How the days run
 
-Send the family note on day 58. Start with the island outline and both winter traces. Ask what kept the moose from eating the island bare and what changed when wolves nearly disappeared. Keep three board columns for limits, survey reach and causes. Rebuild the light input and outward heat arrow first. Compare boundaries before modeling rates. Keep hunting descriptive. Ask for no personal stance. Allow a written turn or a pass in public talk.
+Send the family note on day 58. Start with the island outline and both winter traces. Name the island’s people too. Isle Royale is Minong, a Traditional Cultural Property of the Grand Portage Band of Lake Superior Chippewa. The Band kept treaty rights there and its ties continue today. Ask what kept the moose from eating the island bare and what changed when wolves nearly disappeared. Keep three board columns for limits, survey reach and causes. Rebuild the light input and outward heat arrow first. Compare boundaries before modeling rates. Keep hunting descriptive. Ask for no personal stance. Allow a written turn or a pass in public talk.
 
 ## The errors, in plain words
 
