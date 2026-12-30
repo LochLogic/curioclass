@@ -377,6 +377,29 @@ def self_test():
             hit = (got != 0) == bool(want) and (words is None or words in said.getvalue()) and 'GATE GONE' not in said.getvalue()
             ok = ok and hit
             print('%s %s' % ('ok    ' if hit else 'FAILED', label))
+    with tempfile.TemporaryDirectory() as t:
+        plans = Path(t) / 'data' / 'plans'
+        plans.mkdir(parents=True)
+        (plans / 'retired-courses.csv').write_text('id,title,date,replaced_by,kept_on\nold-a,A,2026-01-01,new-a,b\n'
+                                                   'old-b,B,2026-01-01,new-a,b\n', encoding='utf-8')
+        (plans / 'course-list.csv').write_text('id,subject\nnew-a,arts\nalgebra-i,math\n', encoding='utf-8')
+        (plans / 'old-b').mkdir()
+        got = retired_gates({'retired-check': '0'}, plans)
+        for label, hit in [
+                ('a retired course ends its own gates', got.get('plan-old-a') == 'old-a' and 'lesson-old-a' in got),
+                ('a retired course with a folder left does not', 'plan-old-b' not in got),
+                ('a course that is not retired does not', 'plan-algebra-i' not in got and 'ledger-math' not in got),
+                ('a shared gate never does', 'rows-check' not in got),
+                ('the ledger gate ends while no new course has a ledger', 'ledger-arts' in got),
+                ('no gate ends when the retired check failed', not retired_gates({'retired-check': '1'}, plans)),
+                ('no gate ends when the retired check never ran', not retired_gates({}, plans))]:
+            ok = ok and hit
+            print('%s %s' % ('ok    ' if hit else 'FAILED', label))
+        (plans / 'new-a').mkdir()
+        (plans / 'new-a' / 'ledger.csv').write_text('x\n', encoding='utf-8')
+        hit = 'ledger-arts' not in retired_gates({'retired-check': '0'}, plans)
+        ok = ok and hit
+        print('%s %s' % ('ok    ' if hit else 'FAILED', 'the ledger gate must run once a new course has a ledger'))
     print('gate self-test: %s' % ('all passed' if ok else 'FAILED'))
     return 0 if ok else 1
 
@@ -488,11 +511,41 @@ def exits(d):
     return {r['gate']: r['exit'] for r in csv.DictReader(open(p, encoding='utf-8'))}
 
 
+def retired_gates(eb, plans=None):
+    """{gate: retired course id} for the gates that end when a course is retired on purpose. A gate counts only when its
+    course is in data/plans/retired-courses.csv, no folder of that course is left, and the retired-check gate ran clean
+    in the new run. A subject's ledger gate counts only when no course of the subject on the plan has a ledger file. Any
+    other gate that vanishes is still a failure."""
+    import retired
+    plans = plans or ROOT / 'data' / 'plans'
+    if eb.get('retired-check') != '0':
+        return {}
+    root = plans.parent.parent
+    gone = [r['id'] for r in retired.read(plans / 'retired-courses.csv')[0]
+            if r['id'] and not any((root / h / r['id']).exists() for h in retired.HOMES)]
+    out = {'%s-%s' % (p, c): c for c in gone
+           for p in ('plan', 'lesson', 'unitplan', 'lint', 'kit21', 'publish', 'printday', 'keyprep', 'skills')}
+    listed = retired.read(plans / 'course-list.csv')[0]
+    for s in {r['subject'] for r in listed if r.get('subject')}:
+        new = {c for r in listed if r['subject'] == s for c in [r['id']]}
+        old = {n.strip() for r in retired.read(plans / 'retired-courses.csv')[0] if r['id'] in gone
+               for n in (r.get('replaced_by') or '').split(';')}
+        if new & old and not any((plans / c / 'ledger.csv').exists() for c in new):
+            out['ledger-' + s] = s
+    return out
+
+
 def compare_dirs(da, db, label, out_file=None, show=40):
     """Print what is new in run db against run da; return the number of failing findings."""
     out, fails, notes, orphans = [], 0, 0, 0
     ea, eb = exits(da), exits(db)
-    for g in sorted(set(ea) - set(eb)):
+    off = retired_gates(eb) if set(ea) - set(eb) else {}
+    ended = sorted(g for g in set(ea) - set(eb) if g in off)
+    if ended:
+        notes += len(ended)
+        out.append('== %d gate(s) ended with their retired courses (data/plans/retired-courses.csv): %s'
+                   % (len(ended), ', '.join(sorted({off[g] for g in ended}))))
+    for g in sorted(set(ea) - set(eb) - set(ended)):
         out.append('== %s: GATE GONE (it ran in the baseline, not now)' % g)
         fails += 1
     for g in sorted(set(ea) & set(eb)):
