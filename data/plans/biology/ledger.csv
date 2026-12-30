@@ -953,52 +953,52 @@ biology,u06-4,94,case,bristle length sample with eight long observations,"E94 on
 biology,u06-4,94,case,windy fences and sheltered vine beds,"E94 only, invented for practice.",written,
 biology,u07-1,95,term,inherited,review of biology u02-1 day 14,written,no
 biology,u07-1,95,term,variation,review of biology u06-1 day 79,written,no
-biology,u07-1,,term,"fossil, layer, older, younger, undisturbed",review of science-grade-4 u04-3 day 68,planned,no
+biology,u07-1,97,term,"fossil, layer, older, younger, undisturbed",review of science-grade-4 u04-3 day 68,written,no
 biology,u07-1,96,term,amino acid: a small unit that protein chains are built from,review of biology u02-1 day 16,written,no
 biology,u07-1,95,term,common ancestry,review of science-grade-8 u06-1 day 132,written,yes
 biology,u07-1,95,term,ancestor,review of science-grade-8 u06-1 day 132,written,yes
 biology,u07-1,95,term,anatomy,review of science-grade-8 u06-1 day 132,written,yes
 biology,u07-1,95,term,embryo,review of science-grade-8 u06-5 day 155,written,yes
-biology,u07-1,,term,fossil record,"review of science-grade-8 s06, planned only. Provide the record and rebuild the link here.",planned,yes
-biology,u07-1,,term,homologous structure,"review of science-grade-8 s06, planned only. Provide the record and rebuild the link here.",planned,yes
-biology,u07-1,,model,patterns in the order structures appear,"review of science-grade-8 s06, planned only. Provide the record and rebuild the link here.",planned,
+biology,u07-1,97,term,fossil record,review of science-grade-8 u06-2 day 138,written,yes
+biology,u07-1,97,term,homologous structure,review of science-grade-8 u06-3 day 140,written,yes
+biology,u07-1,97,model,patterns in the order structures appear,review of science-grade-8 u06-5 day 155,written,
 biology,u07-1,95,routine,question board: notices become questions,review of biology u01-1 day 1,written,
-biology,u07-1,,routine,"ask a source three questions, and join two sources in one explanation",review of science-grade-8 u02-4 day 42,planned,
-biology,u07-1,,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,planned,
+biology,u07-1,97,routine,"ask a source three questions, and join two sources in one explanation",review of science-grade-8 u02-4 day 42,written,
+biology,u07-1,97,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,written,
 biology,u07-1,95,case,"two black Labrador parents with black, chocolate and yellow puppies",review of biology u06-1 day 79,written,
 biology,u07-1,95,model,growth held down by limited resources,review of biology u05-1 day 62,written,
 biology,u07-1,95,model,inheritance in the corrected litter model,review of biology u06-1 day 79,written,
 biology,u07-1,96,term,protein,review of biology u02-1 day 14,written,no
 biology,u07-1,96,term,base sequence,review of biology u02-1 day 16,written,no
-biology,u07-1,,routine,checking rival explanations,"review of biology u05-3, planned only. Provide the record and rebuild the link here.",planned,
-biology,u07-1,,routine,a question and a comparison to test a model link,"review of biology u06-1, planned only. Provide the record and rebuild the link here.",planned,
+biology,u07-1,97,routine,checking rival explanations,review of biology u05-3 day 66,written,
+biology,u07-1,98,routine,a question and a comparison to test a model link,review of biology u06-1 day 81,written,
 biology,u07-1,95,term,evolution,review of science-grade-8 u06-1 day 132,written,yes
 biology,u07-1,96,term,DNA sequence,review of biology u02-1 day 16,written,yes
 biology,u07-1,96,term,line of evidence,Days 95 to 98. Use the term to explain an inference.,written,yes
-biology,u07-1,,term,scientific theory,Days 95 to 98. Use the term to explain an inference.,planned,yes
+biology,u07-1,98,term,scientific theory,review of science-grade-8 u06-1 day 132. Extend to repeated tests and revisable branches.,written,yes
 biology,u07-1,95,term,lineage,Days 95 to 98. Use the term to explain an inference.,written,yes
 biology,u07-1,95,model,branching ancestry and a separate population timeline,Unit 7. Keep separate from the transfer packet.,written,
 biology,u07-1,96,model,aligned DNA and translated chains at two scales,Unit 7. Keep separate from the transfer packet.,written,
-biology,u07-1,,model,agreement across independent records with a revisable branch,Unit 7. Keep separate from the transfer packet.,planned,
+biology,u07-1,98,model,agreement across independent records with a revisable branch,Independent tests may support common ancestry while the branching details change.,written,
 biology,u07-1,95,routine,"sort questions by relatedness, inheritance and changing shares",Unit 7. Keep separate from the transfer packet.,written,
-biology,u07-1,,routine,align by visible limb buds before comparing developmental order,Unit 7. Keep separate from the transfer packet.,planned,
-biology,u07-1,,routine,check whether records refer to the same lineages,Unit 7. Keep separate from the transfer packet.,planned,
-biology,u07-1,,investigation,"test the branching inference against molecular, structural, developmental and fossil patterns",Days 95 to 98. Separate the real and invented comparisons.,planned,
+biology,u07-1,97,routine,align by visible limb buds before comparing developmental order,Match the bumps before tracing joint development within each series.,written,
+biology,u07-1,97,routine,check whether records refer to the same lineages,Use the subjects in the table to test a caption.,written,
+biology,u07-1,97,investigation,"test the branching inference against molecular, structural, developmental and fossil patterns","Only the joint and sequence records name P, Q and R.",written,
 biology,u07-1,95,case,marine and Paxton Lake stickleback plate patterns,review of science-grade-8 u06-4 day 145,written,
 biology,u07-1,95,text,published armor and inheritance records,Unit field 10. Credit the selected records and any changes.,written,
-biology,u07-1,,text,human series and matched roe deer and lizard views,Unit field 10. Credit the selected records and any changes.,planned,
+biology,u07-1,97,text,Amber and Blue developmental series and observation sheet,Invented for practice. Compare visible stages only.,written,
 biology,u07-1,95,case,nest holes and colony growth,Day 95 retrieval. Invented for practice.,written,
 biology,u07-1,95,case,"limb bones, early buds and runner shares from 6 to 15 of 30",Day 95 retrieval. Invented for practice.,written,
 biology,u07-1,95,case,cave fish jaw hinge and family armor differences,E95. Invented for practice.,written,
 biology,u07-1,96,case,P Q R coding fragments and translated chains,Days 96 to 98. Invented for practice.,written,
-biology,u07-1,,case,general limb plan and later distinctive joint,Days 96 to 98. Invented for practice.,planned,
+biology,u07-1,97,case,general limb plan and later distinctive joint,"Invented for practice. Compare the two layers to P, Q and R.",written,
 biology,u07-1,96,case,Ala-Gly and Ala-Val,Days 96 to 98. Invented for practice.,written,
-biology,u07-1,,case,gardens varying in watering and soil,Days 96 to 98. Invented for practice.,planned,
-biology,u07-1,,case,gene and pigment comparison,Days 96 to 98. Invented for practice.,planned,
-biology,u07-1,,case,fallback bud and joint series,Days 96 to 98. Invented for practice.,planned,
+biology,u07-1,97,case,gardens varying in watering and soil,Invented for practice.,written,
+biology,u07-1,98,case,gene and pigment comparison,Petal pigment under matched conditions. Invented for practice.,written,
+biology,u07-1,97,case,fallback bud and joint series,"Amber and Blue, invented for practice.",written,
 biology,u07-1,96,case,GGA TCA missing tip,E96 to E98 respectively. Invented for practice.,written,
-biology,u07-1,,case,L N M split shoulder and later fossil gap,E96 to E98 respectively. Invented for practice.,planned,
-biology,u07-1,,case,V W X conflicting wrists and eye pigment,E96 to E98 respectively. Invented for practice.,planned,
+biology,u07-1,97,case,L N M split shoulder and later fossil gap,Exit only. Invented for practice.,written,
+biology,u07-1,98,case,V W X conflicting wrists and eye pigment,Exit only. Invented for practice.,written,
 biology,u07-2,99,term,natural selection,review of biology u05-3 day 69,written,yes
 biology,u07-2,99,term,generation,review of biology u05-3 day 69,written,yes
 biology,u07-2,99,term,competition: two populations use the same scarce resource,review of biology u05-1 day 58,written,no
@@ -1795,3 +1795,9 @@ biology,u08-2,119,case,inherited beetle colors before gravel darkens,Invented fo
 biology,u08-2,119,case,storm wall crab survey versus offspring comparison,Invented for practice. Teaching only.,written,
 biology,u08-2,120,case,oxygen and fossil order around ash beds J and K,Invented for practice. Teaching only. Place both beds and identify the ash between sustained buildup and animal evidence.,written,
 biology,u08-2,120,case,two searches at pools B and E in a six-pool range,Invented for practice. Teaching only. Mark searched sites and judge the extinction claim.,written,
+biology,u07-1,97,case,notched lines and a changed base with matching chains,"Separate retries, invented for practice.",written,
+biology,u07-1,97,skill,compare a caption with records from different groups,Separate what the observations show from which fork they can test.,written,
+biology,u07-1,98,case,double tooth rows and a separate DNA comparison for D F H,Independent practice. Invented for practice.,written,
+biology,u07-1,98,case,"paired pits, footprints and grooved fins","Separate retries, invented for practice.",written,
+biology,u07-1,98,skill,apply the assumption of consistent natural laws to past events,Use present observations to interpret older layers.,written,
+biology,u07-1,98,routine,sort records by the branch they can test,review of biology u07-1 day 97,written,
