@@ -109,8 +109,9 @@ and art in grade 6, then any two arts through grades 7 and 8.
   That person needs no training.
 - **The Portfolio Year** adds no steps. To enter, a student has two finished high school arts courses, first or second
   courses. At least one is a first course in the student's art. A Studio 3 graduate in that art may use any two instead; a
-  dancer may not, and always takes Making Dances. The short add-on and the companion strand do not count. Everyone also has
-  a short look at three pieces of work. It needs making time outside lessons, by our estimate one to two hours a week, and an open room
+  dancer may not, and always takes Making Dances. The short add-on and the companion strand do not count.
+  The first courses by art: visual art (Art 1, Drawing and Painting, Design, Sculpture and Mixed Media, Looking at Art); media (Photography, Short Film, Animation); music (Play an Instrument, Songwriting, Music Production, How Music Works); theater (Acting, Putting On a Show); dance (Making Dances). The teacher and student look at three pieces together in lesson 1. It helps plan the work and never keeps a student out. A student may come back for a second year.
+  The course needs making time outside lessons, by our estimate one to two hours a week, and an open room
   for students whose home will not do.
 - **Sing Together** is a short add-on. It is not choir, and it says so.
 - **A full credit** in one art is a first course and the second course, or two first courses. Say "in many places;

@@ -27,7 +27,7 @@ No one has taught these lessons, so every "fits" is our judgment.
 
 ## Kindergarten to grade 5: Music (32 lessons a grade, 40 minutes)
 
-Each grade assumes the leads and checks of the grade before. Singing is in every year. Each lesson opens with a known song and gives the responding slot about 6 minutes (APPROACH.md, "What returns in every lesson"). Recordings are needed in every grade: each song in three versions, beat tracks with a visual pulse, listening pieces with a map. In the short year music has 24 lessons: no lead is dropped to nothing. Where a year has three making leads, one becomes a check; kindergarten and grade 4 have two and keep both.
+Each grade assumes the leads and checks of the grade before. Singing is in every year. Each lesson opens with a known song and gives the responding slot about 6 minutes (APPROACH.md, "What returns in every lesson"). Recordings are needed in every grade: each song in three versions, beat tracks with a visual pulse, listening pieces with a map. In the short year music has 24 lessons: no lead is dropped to nothing. Where a year has three making leads, one becomes a check; kindergarten and grade 4 have two and keep both; in grade 5 one of two becomes a check.
 
 ### Music K
 
@@ -195,7 +195,7 @@ Each grade assumes the leads and checks of the grade before. The media steps (st
 - **Short year:** 24 lessons. Leads `va-g4-build-hollow`, `va-g4-look-with-a-fact`, `ma-g4-stop-motion`; checks `va-g4-design`, `va-g4-light-and-dark`, `va-g4-dull-and-bright`, `ma-g4-plan-in-boxes`, `ma-g4-what-made-it-funny`. Design and reading an animation become checks.
 - **Assumes:** Grade 3 plans and near and far. Air-dry clay or card. One shared device, or flip books.
 - **Leaves out:** Kiln work, one-point perspective, weaving as a step, photo stories.
-- **One child at home:** `va-g4-design`: Tries it with someone at home.
+- **One child at home:** `va-g4-design`: Tries it with someone at home. Met in part at home unless another child takes part.
 - **Page limits:** `va-g4-build-hollow`: Kiln work needs a trained adult. We plan for air-dry clay or card, and air-dry clay does not hold food or water.
 
 ### Visual Art Grade 5
@@ -902,7 +902,7 @@ The Portfolio Year is a course of 48 lessons. Sing Together and the companion st
 - **Ends at (lead steps):** none. This course adds no steps and claims none.
 - **Checks:** none.
 - **Fit:** Adds no steps. The student's plan names the second-level steps aimed at; the course claims none in full, because the steps differ by student.
-- **Assumes:** Two finished high school arts courses, first or second courses. At least one is a first course in the student's art. A Studio 3 graduate in that art may use any two instead; a dancer may not, and always takes Making Dances. The short add-on and the companion strand do not count. Everyone also has a short look at three pieces of work. The second course in the art is the better door where it is offered.
+- **Assumes:** Two finished high school arts courses, first or second courses. At least one is a first course in the student's art. A Studio 3 graduate in that art may use any two instead; a dancer may not, and always takes Making Dances. The short add-on and the companion strand do not count. The first courses by art: visual art (Art 1, Drawing and Painting, Design, Sculpture and Mixed Media, Looking at Art); media (Photography, Short Film, Animation); music (Play an Instrument, Songwriting, Music Production, How Music Works); theater (Acting, Putting On a Show); dance (Making Dances). The teacher and student look at three pieces together in lesson 1. It helps plan the work and never keeps a student out. A student may come back for a second year. The second course in the art is the better door where it is offered.
 - **Leaves out:** Taught technique; any claim in full.
 - **Time and people:** Making time outside lessons, by our estimate one to two hours a week. The school keeps a room open, with an adult in it, for every student whose home will not do. One outside adult serves four to seven students.
 - **One child at home:** Works as written. The outside person answers by message, and the showing is to family.
