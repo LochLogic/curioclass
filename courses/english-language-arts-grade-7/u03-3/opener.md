@@ -21,6 +21,12 @@ Two pages from the same agency can agree without offering independent confirmati
 
 ## Content notes
 
-Preview disability, death and references to waste. Leave out personal health questions. If the display fails, keep digital work open. Protect a separate sitting for missed linked tasks.
+Preview disability, death and references to waste. Leave out personal health questions and never ask who is vaccinated.
+
+Someone in the room may be disabled or love someone who is. Polio is the illness to prevent. A disabled person is never a warning. Say “had polio,” not “victim” or “suffered from.” Many people who had polio are alive today ([Post-Polio Health International](https://post-polio.org/)). Judy Heumann, named on day 70, led work for disability rights ([National Park Service](https://www.nps.gov/people/judy-heumann.htm)).
+
+Families differ about vaccines, and some people cannot have one. Keep the facts exactly as the pages state them. If a family’s choice comes up, say, “We are checking sources, not judging families.” Stop any teasing. Never look to a student to speak for a people, a family or disabled people.
+
+If the display fails, keep digital work open. Protect a separate sitting for missed linked tasks.
 
 Allow a public pass, enlarged text and a scribe. Record assistance affecting independent reading. Keep feedback private.
