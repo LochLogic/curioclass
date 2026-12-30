@@ -2,7 +2,7 @@
 piece: opener
 course: social-and-emotional-learning-grades-k-to-2
 unit: 14.2
-version: draft 3, not ready, not yet taught
+version: draft 4, not ready, not yet taught
 credit: ours
 ---
 # Steady me
@@ -19,9 +19,13 @@ Read aloud. Pause before replying to a mix-up yourself. Model, trade roles in 15
 
 Instead of the marble ticket, prepare the Spill fold and View X142 as day 140 directs. Keep the spill out of sight until the solo turn.
 
-Open for four minutes. Use the first minute for Min’s private return. Follow the thought cue and retry before Tia. Use the other three for Tia. Model the four tools in one minute and spend three on Kit including the check. Give five minutes to the test, pictured bump in line and wait in a roomy corner. Voice each scene in ten seconds. One child points to the card while the other pauses and uses a fitting tool. Switch after 45 seconds in each scene.
+Open for four minutes. Use the first minute for Min’s private return. Follow the thought cue and retry before Tia. Use the other three for Tia. Use 45 seconds to model the four tools and 15 for the frustrated player. “I’m still waiting!” Ask “Show a next move that leaves room for the other player.” Model a pause and “Can I go next?” only after replies if needed. Use the first two and a half minutes of Kit’s check, including the scan and retry.
 
-With the bridge, replace those thirteen minutes. Use day 140’s first ten minutes for “stop, breathe.” Signal Min’s private return with the cue. Model it with Tia, retry on another fallen row and practice stopping before replying. Keep the checked demonstration and paired tries. In one minute show the four tools and voice Kit’s loss. Model pausing, counting and resetting. Scattering pieces would cost play time. Use two minutes for coached practice. Introduce the test, pictured bump and roomy wait in 15 seconds. Give each player 45 seconds, 15 per picture, to pause and use a fitting tool chosen anew each time. The coach points silently. Allow 15 seconds to switch.
+With the bridge, replace the first eight minutes. Use day 140’s first ten minutes for “stop, breathe.” Signal Min’s private return with the cue. Model it with Tia, retry on another fallen row and practice stopping before replying. In the first reply trial voice the frustrated player. “I’m still waiting!” Ask “Show a next move that leaves room for the other player.” Let everyone respond before modeling a move. Keep the checked demonstration and paired tries. In the next minute review the four tools for 15 seconds. Take 15 seconds to voice Kit’s loss in front of friends and invite a choice and cost.
+
+On both weekly routes use Kit’s last 30 seconds this way. Give 20 seconds for everyone at once to pause, use a fitting tool, act a choice and say or show what the unused ending would cost. Then take ten seconds to contrast counting and resetting with losing play time searching for scattered pieces.
+
+Without the bridge, give five minutes to the test, pictured bump in line and wait in a roomy corner. Voice each scene in ten seconds. One child points to the card while the other pauses and uses a fitting tool. Switch after 45 seconds in each scene. With the bridge, use two minutes for coached practice. Introduce the test, pictured bump and roomy wait in 15 seconds. Give each player 45 seconds, 15 per picture, to pause and use a fitting tool chosen anew each time. The coach points silently. Allow 15 seconds to switch.
 
 On either path use day 142’s fold and sticker directions. Hide cards. Allow three minutes including the spill story. “My drink spilled in front of the class. It’s spreading toward the lunch line!” Each child works alone. On the front, “Draw the ending the character chooses.” On the back, “Draw how the other ending could turn out.”
 
