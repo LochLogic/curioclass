@@ -17,4 +17,4 @@ credit: ours
 
 <div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28">A school broadcast says, “Wash before lunch.”<div style="height:.38in;border-bottom:1px solid #576976"></div></div>
 
-<div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28"><b>Alone</b> A coach rings a bell for water breaks. Draw the push. Explain what it might change. Now use a silent clock instead. Revise your arrow.<div style="height:.38in;border-bottom:1px solid #576976"></div></div>
+<div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28"><b>Alone</b> A coach rings a bell for water breaks. Draw the push. Explain what it might change. Now use a silent clock instead. Revise your arrow.<div style="height:1.6in"></div></div>
