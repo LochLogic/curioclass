@@ -11,7 +11,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 **Overview.** Colonial owners could profit from exports produced through force. (Curio Class summary of Strayer.)
 
-**Afonso, 1526.** The king reports kidnappings despite his officials’ efforts.
+**Afonso, 1526.** Afonso reports kidnappings and says he ordered officials to investigate whether people offered for sale were free.
 
 **Equiano, 1789.** The memoir recalls confinement aboard ship in the eighteenth century.
 

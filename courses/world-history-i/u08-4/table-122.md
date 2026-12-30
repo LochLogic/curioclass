@@ -13,9 +13,9 @@ Who paid the costs of the Columbian Exchange, and who gained from it? Build a co
 
 **Map.** W · Americas ← sheep ← Europe. E · Americas → tomatoes → Europe.
 
-**Pasture.** Butzer traces Spanish livestock to Mexico. Consider a colonial rancher seeking grazing space beside food plots used by Nahua growers.
+**Pasture.** Mexico City’s council licensed sheep sites in 1526. Some grants allowed grazing without ownership (K. and E. Butzer). What if ranchers displaced Nahua food plots?
 
-**Planting.** Nunn and Qian trace American tomatoes into Mediterranean food. Consider European growers deciding whether to plant for sale on existing fields.
+**Planting.** Suppliers sold tomatoes to a Seville hospital in 1608. By the late 1600s growers often raised them in southern Spain (Martínez Moreno and colleagues). Later comparison only: near Madrid, gardeners sold tomatoes to mountain towns (Molina and colleagues). Consider a switch from staples.
 
 **Mining.** Colonial authorities compelled Andean communities to supply miners. (Bolivia country study.)
 
