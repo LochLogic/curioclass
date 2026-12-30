@@ -15,9 +15,9 @@ Old sources use words that we do not use, such as "colored" and "slave." We prin
 
 **Source A. The Supreme Court, March 6, 1857.** The Court ruled against them. It claimed that Black Americans, enslaved or free, were not citizens and could not sue. It then made a second claim, about the law of 1820:
 
-> The act of Congress, therefore, prohibiting a citizen of the United States from taking with him his slaves when he removes to the Territory in question to reside, is an exercise of authority over private property which is not warranted by the Constitution
+> the act of Congress which prohibited a citizen from holding and owning property of this kind in the territory of the United States north of the line therein mentioned, is not warranted by the Constitution, and is therefore void
 
-*Removes to*, moves to. *Not warranted*, not allowed. The Court was calling people property. The Scotts were freed that May, when a new enslaver signed the papers.
+*Property of this kind* means enslaved people. *The line therein mentioned* is the line of 1820. *Not warranted*, not allowed. *Void*, no longer law. The Court was calling people property. The Scotts were freed that May, when a new enslaver signed the papers.
 
 **Source B. Frederick Douglass, May 14, 1857.** He looked back at the laws of 1820, 1850 and 1854.
 
