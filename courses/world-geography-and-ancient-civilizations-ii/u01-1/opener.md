@@ -13,6 +13,12 @@ Post “What can a city tell us when we cannot read its writing?” Keep a quest
 
 Give one source sheet and a covered exit card with its half slip. Keep the relief map for days 2 and 3 and the world trend for day 4. Use a ruler or a marked paper strip. Broken lines show disputed claims. Maps select features and do not settle borders. Discuss only the supplied routes, never personal moves.
 
+## Content notes
+
+Day 2 maps borders that governments dispute. Day 4 is about people who move. Use only the supplied cases and never ask where a family came from or why. Anyone may pause or answer in writing later that day.
+
+Never ask or look to an Indian, Pakistani, immigrant or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Working together
 
 Say which cases are made up before reading. Students may pass in public. Use fifteen seated pairs for thirty students. Give each speaker at least a minute. With one student, take the other turn. At home, uncover one source at a time and leave independent decisions to the student.

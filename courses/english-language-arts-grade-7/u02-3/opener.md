@@ -13,7 +13,7 @@ What does a camera leave outside the frame? Compare what viewers notice with the
 
 ## How the days run
 
-Mute all film sound. Stop at 20:43 on day 39. With stills use 15:00 through 20:00 in order and save the final frame for the slip. On day 41 use both complete clips with N1 and N2 only. Keep the diagram apart from the practice graph. Use a private cue on each discussion record. On day 43 put earlier work away. Return one priority with the papers on day 44.
+Mute all film sound. Stop at 20:43 on day 39. With stills use 15:00 through 19:00 in order and save 20:00 for the slip. Leave out 21:00 that day because it is nearly blank. On day 41 use both complete clips with N1 and N2 only. Keep the diagram apart from the practice graph. Use a private cue on each discussion record. On day 43 put earlier work away. Return one priority with the papers on day 44.
 
 Continue private reading conferences with eight readers and then seven. Log common reading separately. Offer enlarged print, voice beside the text and exact dictation. Record support.
 
