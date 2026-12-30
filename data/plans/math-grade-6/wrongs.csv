@@ -1292,3 +1292,16 @@ s06-P117-3s,1.2 × 3 = 0.4.,,,S,Error on the marked contrast.
 s06-P117-3t,"4000/100, using 40 as the multiplier.",F(4000;100),40,T,Error on the marked contrast.
 s06-P117-3u,Label the remaining part 20.,20,20,U,Error on the marked contrast.
 s06-P117-3v,Box all four factors together and write 4^4.,,,V,Error on the marked contrast.
+sC-F118a,2 and 1/15 batches,2+F(1;15),31/15,M,Uses the leftover in liters as a fraction of a batch (unit 4 error D).
+sC-F118b,11/18 m,F(11;12)*F(2;3),11/18,N,Multiplies area by width (unit 4 error C).
+sC-F118c,L = area × width,,,N,Multiplies by the given width without undoing it (unit 4 error C).
+sC-L118,26,2*10+6,26,O,Skips the empty tens place (unit 5 error E).
+sC-D118a,7.127,F(2368;1000)+F(4759;1000),7.127,P,Aligns the rightmost figures instead of matching units (unit 5 error A).
+sC-D118b,46.644,40+6+F(644;1000),46.644,Q,Takes the smaller from the larger in each column (unit 5 error B).
+sC-D118c,55.42,326*17/100,55.42,R,Uses only the larger count of decimal places (unit 5 error C).
+sC-D118d,0.84,F(1932;100)/23,0.84,S,Scales only the divisor (unit 5 error G).
+sC-R118a,Elm at 1/16 m/s beats Oak at 1/17 m/s.,13/208|11/187,1/16|1/17,A,Computes seconds per meter but labels them as meters per second.
+sC-R118b,Small because $14.34 is less than $20.52.,,,K,Compares the pack prices without matching amounts.
+sC-R118c,Dock 2 with 21 small packs because the pack price is lower.,126/6,21,K,Disregards unit cost and switches to the cheaper pack after correctly comparing the unit costs.
+sC-X119,25.257,F(26043;1000)-F(786;1000),25.257,P,"Aligns final figures, shifting 7.86 to 0.786 (unit 5 error A)."
+sC-X119,21.823,20+1+F(823;1000),21.823,Q,Takes the larger minus the smaller in each column (unit 5 error B).
