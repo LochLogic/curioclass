@@ -912,7 +912,7 @@ s08-P123-3,A new customer guarantees everyone gains.,,,C,possible sales linked t
 s08-P123-4,One speaker settles everything.,,,G,one source and its effect on the judgment
 s08-P125-1,Every clerk knows every decision.,,,G,clerk and access to result | visitor and access to arguments only
 s08-P125-2,All three remove people.,,,B,removal and investigation distinguished | compulsory conversion identified
-s08-P125-3,The saving helps everyone.,,,C,different outcomes at port | shipper saves time | explain how fewer or unchanged paid hours affect carrier income
+s08-P125-3,The saving helps everyone.,,,C,different outcomes at port | shipper saves time | fewer hours may reduce carrier income
 s08-P125-4,The boats prove who drained the fields.,,,P,access distinguished from land use | new boat route interpreted
 s08-P125-5,The visitor must remember how the order began.,,,U,order and enforcement distinguished | time limit for visitor
 s08-P125-6,The map proves the building was busy.,,,x,map location | dated limit from the diary
@@ -982,7 +982,6 @@ s08-P125-41,The foreman speaks for the whole crew.,,,G,missing affected voice | 
 s08-P125-42,Portugal bought every base peacefully.,,,R,six accurate restatements with dated policy order and evidence of coercion | court jurisdiction and sponsorship | both Portuguese conflicts and both Spanish aims in each region
 s08-P125-43,The arrows prove everyone gained equally.,,,C,sugar exports | potato introduction and circulation | cultivation in Spain | limits on acreage and equal gains
 s08-P123-5,The growers get their land back at once.,,,P,a group that could lose sales | lost orders alone do not restore the growers’ access
-s08-P125-44,Baptism kept them safe from any later order.,,,B,compulsory baptism came first | a separate departure order followed despite baptism
+s08-P125-44,Baptism kept them safe from any later order.,,,B,baptism gave no protection | conversion first and removal later as separate acts
 s08-P125-45,Selling abroad helps the whole village.,,,C,soap maker’s gain | villagers’ loss tied to the closed well
 s08-P125-46,The pier proves why farmers planted hops.,,,P,chart matched to access | ledger matched to changed planting
-s08-P125-47,Loading proves agreement.,,,I,threat of confinement for refusing | loading cannot establish consent
