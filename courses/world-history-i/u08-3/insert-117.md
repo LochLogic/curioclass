@@ -15,13 +15,13 @@ Name __________________ Number ______ North is up.
 
 *Natural Earth, public domain. Simplified coasts.*
 
-Afonso enslaved people and appealed to Portugal over kidnappings. Portuguese merchants kidnapped free people. Some Kongo nobles were implicated in unauthorized trade in freeborn people.
+Along the Atlantic coast from north to south lay Kongo, Luanda and Benguela.
 
-*South African History Online, Kingdom of Kongo. Paraphrase only.*
+*Heywood and Thornton, West Central Africa, figure 3. Paraphrase only.*
 
-Brazil and Caribbean islands were major destinations for forced Atlantic crossings.
+Portugal controlled the Angolan port of Benguela. There traders forced enslaved Africans aboard ships bound for cities in Brazil.
 
-*Strayer, chapter 14. Paraphrase only.*
+*Stephen Behrendt, Seasonality in the Trans-Atlantic Slave Trade. Paraphrase only.*
 
 Estimates in millions, all routes: 10.7 · 12.5
 

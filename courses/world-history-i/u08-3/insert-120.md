@@ -7,7 +7,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 ---
 # Mill and law
 
-<style>body.student > h1 {display:none} body.student, body.student p, body.student th, body.student td, body.student .foot {font-size:12pt; line-height:1.18} body.student p {margin:.3em 0} body.student table {margin:.3em 0} body.student th, body.student td {padding:.13em .3em} .reverse {box-sizing:border-box; height:4.9in; padding:.2in; break-inside:avoid} .reverse + .reverse {height:auto}</style>
+<style>body.student > h1 {display:none} body.student, body.student p, body.student th, body.student td, body.student .foot {font-size:12pt; line-height:1.18} body.student p {margin:.3em 0} body.student table {margin:.3em 0} body.student th, body.student td {height:auto; padding:.13em .3em} .reverse {box-sizing:border-box; height:4.9in; padding:.2in; break-inside:avoid} .reverse + .reverse {height:auto}</style>
 
 <div class="reverse">
 <strong>Mill and law</strong>
@@ -18,25 +18,30 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 <table>
 <thead>
 <tr>
-<th>Earlier evidence</th>
-<th>Status</th>
-<th>Possible change</th>
+<th>Earlier case</th>
+<th>Status or service</th>
+<th>Birth or release</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Justinian, sixth century</td>
+<td>Justinian, 533</td>
 <td>Capture or birth to an enslaved mother</td>
-<td>Legal release</td>
+<td>Born free if she was ever free during pregnancy</td>
 </tr>
 <tr>
-<td>Medieval military service, Lewis</td>
+<td>Mexica debt</td>
+<td>Enslavement for debt</td>
+<td>Children born free</td>
+</tr>
+<tr>
+<td>Medieval soldiers</td>
 <td>Enforced service</td>
 <td>Some gained freedom</td>
 </tr>
 </tbody>
 </table>
-<p><em>Justinian, Institutes, and Bernard Lewis. Paraphrases only.</em></p>
+<p><em>Justinian, Institutes, Trigger and Lewis. Paraphrases only.</em></p>
 </div>
 
 <div class="reverse">
@@ -48,23 +53,28 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 <table>
 <thead>
 <tr>
-<th>Earlier evidence</th>
-<th>Status</th>
-<th>Possible change</th>
+<th>Earlier case</th>
+<th>Status or service</th>
+<th>Birth or release</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Justinian, sixth century</td>
+<td>Justinian, 533</td>
 <td>Capture or birth to an enslaved mother</td>
-<td>Legal release</td>
+<td>Born free if she was ever free during pregnancy</td>
 </tr>
 <tr>
-<td>Medieval military service, Lewis</td>
+<td>Mexica debt</td>
+<td>Enslavement for debt</td>
+<td>Children born free</td>
+</tr>
+<tr>
+<td>Medieval soldiers</td>
 <td>Enforced service</td>
 <td>Some gained freedom</td>
 </tr>
 </tbody>
 </table>
-<p><em>Justinian, Institutes, and Bernard Lewis. Paraphrases only.</em></p>
+<p><em>Justinian, Institutes, Trigger and Lewis. Paraphrases only.</em></p>
 </div>

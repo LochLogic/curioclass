@@ -821,8 +821,8 @@ s08-X116,This mine was in Mexico.,,,E,mine location | compulsory draft and plaus
 s08-X116,Every shipment went through Spain.,,,L,mine location | compulsory draft and plausible land mechanism | intermediaries and Pacific exchange
 s08-X116,A route creates farmland.,,,P,mine location | compulsory draft and plausible land mechanism | intermediaries and Pacific exchange
 s08-P117,About 17.6 percent using arrivals.,,,M,15 percent or equivalent
-s08-X117,Both totals stop in 1700.,,,F,regional location and route | differing Kongo roles and traders | dated estimates with meanings | evidence limit
-s08-X117,All port communities shared the profits equally.,,,C,regional location and route | differing Kongo roles and traders | dated estimates with meanings | evidence limit
+s08-X117,Both totals stop in 1700.,,,F,Benguela south of Kongo in West Central Africa and forced route to Brazil | differing Kongo roles and Portuguese traders | dated estimates with meanings | why aggregate counts cannot establish an individual fate
+s08-X117,All port communities shared the profits equally.,,,C,Benguela south of Kongo in West Central Africa and forced route to Brazil | differing Kongo roles and Portuguese traders | dated estimates with meanings | why aggregate counts cannot establish an individual fate
 s08-X118,The gifts prove the whole region gained power.,,,G,coastal inference from supplies | omitted perspective and constraint
 s08-X119,All captives felt relief.,,,G,recognition and relief amid coercion | date-based limit
 s08-X119,He witnessed a crossing in the 1600s.,,,U,recognition and relief amid coercion | date-based limit
@@ -884,7 +884,7 @@ s08-P117-2,Both counts end with this unit.,,,F,Extended time span and an exclusi
 s08-P117-3,Afonso opposed all enslavement and everyone else freely joined.,,,I,Caribbean branch and organized force tied to demand with distinct kongo roles.
 s08-P118-1,The gate’s presence is the interpretation.,,,x,Purpose distinguished from observation.
 s08-P118-2,Start with the 68 that remained.,,,M,Starting population and a limit on gains.
-s08-P118-3,An order proves what everyone did.,,,G,Writer interests linked to audiences.
+s08-P118-3,"The overseer received the order, so the workers must have cleared the field willingly.",,,G,Link both interests to audiences. Distinguish the reported order from evidence of completion and workers’ experience.
 s08-P118-4,Two letters prove independently that the king lost all control.,,,G,Purpose and reach of each letter. judgment about Kongo’s control. shared authorship limits independent confirmation.
 s08-P119-1,The committee just wants to count classes for the whole town.,,,G,Plausible intended result. detail linked to the treasurer’s role.
 s08-P119-2,The ruler could copy the order twice.,,,G,A separate observer with relevant access.
