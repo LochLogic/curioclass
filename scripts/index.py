@@ -156,7 +156,7 @@ def _build(ix, u):
         ix.node('course:' + c, 'course', c, c, 'data/plans/course-list.csv')
     # progressions
     for p in sorted((ROOT / 'data' / 'progressions').glob('*.csv')):
-        if p.stem.endswith('-excluded'):
+        if p.stem.endswith('-excluded') or p.stem == 'arts-courses':     # which course teaches which step
             continue
         for i, r in enumerate(rows_of(p), 2):
             if r.get('skill_id'):

@@ -102,8 +102,9 @@ def progressions(subject):
     strands = defaultdict(Counter)
     for r in rows:
         strands[r['strand']][r['grade']] += 1
+    name = {'mu': 'Music', 'va': 'Visual art', 'th': 'Theater', 'da': 'Dance', 'ma': 'Media arts'} if subject == 'arts' else {}
     return dict(skills=len(rows), grades=grades,
-                strands=[dict(name=k.replace('-', ' ').capitalize(), by_grade=[v.get(g, 0) for g in grades])
+                strands=[dict(name=name.get(k) or k.replace('-', ' ').capitalize(), by_grade=[v.get(g, 0) for g in grades])
                          for k, v in sorted(strands.items(), key=lambda kv: -sum(kv[1].values()))])
 
 
@@ -267,6 +268,9 @@ def build_data(docdir=None, only=None):
                 fod.ladder(rows, cp.GRADE_ORDER), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         totals['skills'] += prog['skills']
         out[subj] = dict(subject=subj, label=label, color=color, progressions=prog, courses=cs)
+    if only is None:         # "of N courses" counts every active course, so one with no frame yet is not left out of N
+        with open(ROOT / 'data' / 'plans' / 'course-list.csv', encoding='utf-8', newline='') as f:
+            totals['courses'] = sum(r['status'] == 'active' for r in csv.DictReader(f))
     return out, totals
 
 
