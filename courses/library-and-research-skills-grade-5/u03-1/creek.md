@@ -17,11 +17,11 @@ Height → 1, 2, 3, 4
 Age → 1, 2, 3, 4  
 Bark → 4
 
-Words tried ______ Result ______ Next step ______
+Words tried __________ Result __________ Next step ___________
 
 Mark three choices. Link each sample to what you need. Consider fit, date and readability.
 
-| Preview | Sample | My reason |
+| Preview | Sample | My reason (brief) |
 |---|---|---|
 | 1. Creek Tree Survey · 2025 | Height (ft) &nbsp; 252 | ______________ |
 | 2. Measuring Creek Tree · 2025 | “I read 252 feet.” | ______________ |
@@ -33,9 +33,11 @@ Mark three choices. Link each sample to what you need. Consider fit, date and re
 Volunteer editor, survey totals · Bo Kim  
 Trail photographs · Ana Bell
 
-Who likely prepared Creek Tree Record? ______ Which program role supports your choice? ______
+Who likely prepared Creek Tree Record? __________________________  
+Which program role supports your choice? __________________________
 
-Open the page. Which book records the survey height? Compare it with the page’s height. Result ______
+Open the page. Which book records the survey height? __________________  
+Compare it with the page’s height. Result __________________________
 
 ## Book
 

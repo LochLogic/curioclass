@@ -15,9 +15,9 @@ How did the stream change?
 
 Behind the dam the stream moved more slowly. Water spread over more ground. The photographer wore a hat.
 
-Speed ______________
+Speed ______________________________
 
-Space ______________
+Space ______________________________
 
 ## One lift
 
@@ -47,4 +47,4 @@ Write the field number beside each detail.
 
 Reel Notes | Booklet | Hal Wu | Reel Room | 2018
 
-Who prepared it? ______ When? ______ Who issued it? ______
+Who prepared it? __________ When? ______ Who issued it? __________
