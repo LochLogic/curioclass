@@ -37,11 +37,11 @@ A • French influence. Red • British control. Brown • International adminis
 North | 1 • Lebanon F | 2 • Syria F | 3 • Iraq T
 South | 4 • Palestine P | 5 • Transjordan J |
 
-F • France. P • Britain. J • Separate administration under British oversight. T • Iraq’s own government linked to Britain by treaty.
+F • France. P • Britain. J • Separate administration under British oversight. T • Iraqi government under British influence. Britain and Iraq signed an alliance in 1922 and ratified it in 1924.
 
 2 Damascus, 3 Baghdad, 4 Jerusalem. The map shows ___ at this date.
 
-Curio Class keys from Sykes-Picot and published mandate notes (US public domain). Locations paraphrased from *Colonial Mapping*, Geography 126.
+Curio Class keys from Sykes-Picot and mandate notes (US public domain). Locations and dates paraphrased from *Colonial Mapping* and the Anglo-Iraqi treaty.
 
 **Invented decisions.** A mandate administration proposes a road through orchards to a neighboring district’s local-language schools. Its railway to another town’s cultural center could cross village pasture or detour around it.
 
