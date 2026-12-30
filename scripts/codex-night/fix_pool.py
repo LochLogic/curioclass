@@ -48,7 +48,12 @@ PY = sys.executable
 ATTR = ('<!-- claude-projects-attribution: {"github_login":"LochLogic"} -->\n'
         '_Requested by **Lemay** · [project thread](https://claude.ai/code/project/chan_013YavbowNTiiy77YnsPD5po'
         '?thread=cmsg_013YavbowNTiiy77YnsPD5po8YtqnMxJ5Bdh1hJYzmqHo1)_\n\n')
-FORBIDDEN = re.compile(r'(^|/)(arts|dance-[^/]*|music-[^/]*|visual-arts-[^/]*|theat(re|er)-[^/]*|media-arts-[^/]*)(/|\.|$)'
+sys.path.insert(0, str(ROOT / 'scripts'))
+import subjects  # noqa: E402
+# Arts and Music, by the course list's subject column: its course homes and read folders, and the arts folder itself
+ARTS = (r'(?:^|/)arts(?:/|\.|$)|(?:^|/)(?:courses|data/plans|docs/reviews)/(?:%s)(?:/|$)'
+        % '|'.join(sorted(map(re.escape, subjects.arts_courses()))))
+FORBIDDEN = re.compile(ARTS +
                        r'|^docs/reviews/|^data/plans/stamps\.csv$|^data/plans/stamps\.d/|^data/plans/[^/]+/day-marks\.csv$|^data/progressions/arts'
                        # section_run's NEVER list, and decision records
                        r'|math-4|ela-6|^\.claude/|^docs/Return/|Gemini|closet/words/|^data/media-manifest\.txt$'
@@ -177,9 +182,7 @@ def refresh_open_prs():
 
 
 COURSE_OF = re.compile(r'^(?:courses|docs/courses|data/plans)/([^/]+)/')
-NOT_REPAIRABLE = re.compile(r'signed|stamp|day-marks|changed upstream|never-touch|orphan|'
-                            r'(^|/)(arts|dance-[^/]*|music-[^/]*|visual-arts-[^/]*|theat(re|er)-[^/]*|media-arts-[^/]*)/',
-                            re.I)
+NOT_REPAIRABLE = re.compile(r'signed|stamp|day-marks|changed upstream|never-touch|orphan|' + ARTS, re.I)
 
 
 class _Rep:                                      # every FAIL-NEW line is repairable unless NOT_REPAIRABLE matches
@@ -568,7 +571,7 @@ earlier readers wrote; you judge nothing new and add nothing of your own.
 Rules, all of them hard:
 - Never run git. Never touch any file except: the files named in the Edit lines below, the files named in the Ripple
   lines of those same findings, and your output file {out}. Never touch Arts and Music files: a path with a folder
-  named exactly "arts", or a folder whose name starts with dance-, music-, visual-arts-, theatre- or media-arts-, or
+  named exactly "arts", the folders of a course whose subject is arts in data/plans/course-list.csv, or
   data/progressions/arts*. English language arts is NOT Arts and Music: english-language-arts-* folders, ela.csv and
   every other ELA path are allowed and must be edited like any other subject. Never touch anything under
   docs/reviews/ or docs/agents/decisions/ (those are records of what was said), data/plans/stamps.csv, any
