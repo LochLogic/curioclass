@@ -12,15 +12,17 @@ Name __________________________   Date __________
 
 Invented for practice.
 
-Flexible contact. Equal strips, temperature, electrode attachments, applied influence and bending load. Each metal particle contains mobile electrons. The flexible matrix insulates. A test camera can image contacts during bending. Electrical attractions hold the material together. Repulsion opposes close approach.
+Flexible contact. Equal strips, temperature, electrode attachments, applied influence and bending load. Metal particles sit in a flexible insulating matrix. A camera can image contacts during bending.
 
 
 ~~~
 Electrodes |    lobed {e}    smooth (e)    space = gap
 e = mobile electrons inside each particle
-Each row follows the strip between electrodes.
+Dots mark neighboring regions for your arrows.
                    Flat                  Bent
+                ·  ·                    ·  ·
 P              |{e}{e}{e}{e}{e}|      |{e}{e}{e}{e}{e}|
+                ·  ·                    ·  ·
 Q              |(e)(e)(e)(e)(e)|      |(e)(e)  (e)(e)(e)|
 
              Flat ohms     Bent ohms     Deflection mm
