@@ -13,7 +13,7 @@ Trace down from the deck to B. Check its sign.
 
 [[s07-P121-4]]
 
-_________________________________________________________
+{tall}
 
 What changed?
 
