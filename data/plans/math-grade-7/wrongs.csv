@@ -42,3 +42,138 @@ s01-P8-3,6 by 35 cm,42/7|35,6|35,D,Converted only the long dimension.
 s01-P9-5,It shrinks by a factor of 3/4.,9/12,3/4,F,Reversed the old and new rates.
 s01-P10-5,1 cm for 300 m,300,300,I,Dropped mismatched units.
 s01-P12-8,Kept 13 m per cm,26/2,13,x,Reused the given key instead of choosing another.
+s02-X13,"The first pair works, so keep 56.",,,C,Stops after one matching pair.
+s02-X13,The speed is 6/27 meters per second.,F(6;27),2/9,B,Uses the rate in the other direction.
+s02-X13,"4.5, 4.5, 4⅔.",,,H,Leaves quantities or units unnamed.
+s02-X14,Yes because 18/4 works.,,,C,Stops after one matching pair.
+s02-X14,All equal 4.5.,,,H,Leaves quantities or units unnamed.
+s02-X15,"Yes, each output is 6 more.",9-3,6,A,Uses addition instead of a common multiplier.
+s02-X16,8/28 meters per second.,,,B,Uses the rate in the other direction.
+s02-X16,270 and 3.5.,,,H,Leaves quantities or units unnamed.
+s02-X17,v = t + 13.,15-2,13,A,Uses addition instead of a common multiplier.
+s02-X17,Only check 7.5 × 2 = 15.,,,C,Stops after one matching pair.
+s02-X18,d = 7t and t = 7d.,,,B,Uses the rate in the other direction.
+s02-X19,n = t + 44.,48-4,44,A,Uses addition instead of a common multiplier.
+s02-X19,n = t/12.,,,B,Uses the rate in the other direction.
+s02-X20,Both work because 12/3 = 4.,,,C,Stops after one matching pair.
+s02-X20,Every unlisted A pair must fit.,,,F,Extends limited evidence to every input.
+s02-X22,Keep v = t/9.,,,B,Uses the rate in the other direction.
+s02-X23,Both work because adding 2 is fixed.,,,A,Uses addition instead of a common multiplier.
+s02-X24a,No further measurement is needed because 12/3 = 4.,,,C,Stops after one matching pair.
+s02-X24b,"Yes, equal time steps add equal volumes.",,,A,Uses addition instead of a common multiplier.
+s02-X24b,Yes because 12/3 = 4.,,,C,Stops after one matching pair.
+s02-X25a,40 m² from one factor.,2*5*4,40,I,Scales area by only one length factor.
+s02-X25a,8 m by 5 m.,,,J,Changes just one dimension.
+s02-X25b,d = t + 36.,39-3,36,A,Uses addition instead of a common multiplier.
+s02-X25b,3/39 meters per minute.,,,B,Uses the rate in the other direction.
+s02-X26,Any straight line works.,,,D,Ignores the nonzero start or fails to test the start.
+s02-X26,Starting at zero alone proves it.,,,E,Fails to test straightness.
+s02-X26,"Plot (5,2) for two minutes.",,,G,Interchanges the axis meanings.
+s02-X27,5 meters after 12 minutes.,,,G,Interchanges the axis meanings.
+s02-X27,"5, 12 and 2.4.",,,H,Leaves quantities or units unnamed.
+s02-X28,A travels 3/16.5 meters per minute.,,,B,Uses the rate in the other direction.
+s02-X28,A took 16.5 minutes.,,,G,Interchanges the axis meanings.
+s02-X29,t = 8v.,,,B,Uses the rate in the other direction.
+s02-X29,"Keep (3,24).",,,G,Interchanges the axis meanings.
+s02-X30,Keep the equation because it works at 3.,,,C,Stops after one matching pair.
+s02-X30,Keep adding 25.5.,,,A,Uses addition instead of a common multiplier.
+s02-X30,One meter after 9.5 minutes.,,,G,Interchanges the axis meanings.
+s02-X31,B fits because 9/3 = 3.,,,C,Stops after one matching pair.
+s02-X31,A takes 30 minutes to use 6 liters.,,,G,Interchanges the axis meanings.
+s02-X31,30 and 33.,,,H,Leaves quantities or units unnamed.
+s02-X33,Yes because equal steps add equal amounts.,,,A,Uses addition instead of a common multiplier.
+s02-X33,Yes because the graph is straight.,,,D,Ignores the nonzero start or fails to test the start.
+s02-M1a,v = (2/7)t.,,,B,Uses the rate in the other direction.
+s02-M1a,v = t + 15.,21-6,15,A,Uses addition instead of a common multiplier.
+s02-M1b,t = 3.5v.,,,B,Uses the rate in the other direction.
+s02-M1b,2/7 alone.,,,H,Leaves quantities or units unnamed.
+s02-M1c,171.5 minutes from multiplying by the forward rate.,49*21/6,171.5,B,Uses the rate in the other direction.
+s02-M2a,Yes because 9/2 works.,,,C,Stops after one matching pair.
+s02-M2a,Every future pair must fit.,,,F,Extends limited evidence to every input.
+s02-M2b,Yes because 9/2 works.,,,C,Stops after one matching pair.
+s02-M3a,1/4 dollar per meter.,F(3;12),1/4,B,Uses the rate in the other direction.
+s02-M3a,4 alone.,,,H,Leaves quantities or units unnamed.
+s02-M3b,1/5 counter per bag.,F(3;15),1/5,B,Uses the rate in the other direction.
+s02-M3b,5 alone.,,,H,Leaves quantities or units unnamed.
+s02-E1a,Yes because 11/2 works.,,,C,Stops after one matching pair.
+s02-E1a,Every later pair is guaranteed to fit.,,,F,Extends limited evidence to every input.
+s02-E1b,Yes because 11/2 works.,,,C,Stops after one matching pair.
+s02-E1c,Yes just because it starts at zero.,,,E,Fails to test straightness.
+s02-E1d,Yes because it is straight.,,,D,Ignores the nonzero start or fails to test the start.
+s02-E1e,Yes because it starts at zero.,,,E,Fails to test straightness.
+s02-E2a,2/13 grams per meter.,F(2;13),2/13,B,Uses the rate in the other direction.
+s02-E2a,6.5 alone.,,,H,Leaves quantities or units unnamed.
+s02-E2b,2/9 liters per minute.,F(4;18),2/9,B,Uses the rate in the other direction.
+s02-E2b,4.5 alone.,,,H,Leaves quantities or units unnamed.
+s02-E2c,5/14 meters per minute.,F(5;14),5/14,B,Uses the rate in the other direction.
+s02-E2c,2.8 alone.,,,H,Leaves quantities or units unnamed.
+s02-E2d,1/6 seeds per packet.,F(4;24),1/6,B,Uses the rate in the other direction.
+s02-E2d,6 alone.,,,H,Leaves quantities or units unnamed.
+s02-E2e,4/7 dollars per meter.,F(4;7),4/7,B,Uses the rate in the other direction.
+s02-E2e,1.75 alone.,,,H,Leaves quantities or units unnamed.
+s02-E3a,v = t + 18.,26-8,18,A,Uses addition instead of a common multiplier.
+s02-E3a,v = (8/26)t.,,,B,Uses the rate in the other direction.
+s02-E3b,56/13 liters by multiplying by the reverse rate.,F(14*8;26),56/13,B,Uses the rate in the other direction.
+s02-E4a,Keep s meters after d seconds.,,,G,Interchanges the axis meanings.
+s02-E4b,Just two zeros.,,,H,Leaves quantities or units unnamed.
+s02-E4c,Keep one meter after 1.6 seconds.,,,G,Interchanges the axis meanings.
+s02-E4d,7 meters in 11.2 seconds.,,,G,Interchanges the axis meanings.
+s02-E4d,7 and 11.2.,,,H,Leaves quantities or units unnamed.
+s02-P13-1,They both go up by one.,,,A,Matching additions alone do not establish a common rate.
+s02-P13-2,4/10 cups per scoop,,,B,Divides scoops by cups.
+s02-P13-3,Both match because the first two agree.,,,C,Skips the last comparison.
+s02-P13-4,8.5 mm,,,B,Halves instead of doubling.
+s02-P13-5,Only the first arms.,,,C,Leaves the second pair unchecked.
+s02-P13-6,2 and 2,,,H,Omits the quantities and their connection.
+s02-P14-1,7/2 alone,,,C,Skips two lengths.
+s02-P14-2,28 and 32,,,A,Adds the increase in bunches directly to stems.
+s02-P14-3,Stems,,,B,Reverses the quotient.
+s02-P14-4,59 and 64,,,A,Keeps the gap of 50.
+s02-P14-5,11,,,H,Leaves out what is counted.
+s02-P14-6,8.5 cm,,,B,Uses the reverse factor.
+s02-P15-1,66/11 alone,,,C,Omits the second pair.
+s02-P15-2,42 with no label,,,H,Drops the tile unit.
+s02-P15-3,"Yes, both add 5.",,,A,Treats a gap as a common ratio.
+s02-P15-4,70 alone,,,H,Omits the group label.
+s02-P15-5,"16, 20, 23 and 27",,,A,Adds 14 instead of multiplying.
+s02-P15-6,All fit 7 because 2 × 7 = 14.,,,C,Stops at one row.
+s02-P15-7,325 cm,,,B,Uses the forward factor.
+s02-P16-1,77 and 82 m,,,A,Adds the drawing increase to the actual length.
+s02-P16-2,"130,000 m for 1,300 cm",,,B,Applies the opposite conversion.
+s02-P16-3,867 minutes for 51 m,,,B,Multiplies the distance by the speed.
+s02-P16-4,51 and 136,,,H,Leaves out what the products measure.
+s02-P16-5,0.8 m,,,B,Divides when finding actual distance.
+s02-P17-1,t = 18d,,,B,Attaches the multiplier to distance.
+s02-P17-2,19 cm,,,A,Adds three.
+s02-P17-3,"11, 14 and 16",,,A,Adds ten to each group count.
+s02-P17-4,y = x + 10,,,A,Keeps the first gap.
+s02-P17-5,w = 7s,,,B,Exchanges the counts.
+s02-P17-6,s = b + 24,,,A,Keeps the first gap.
+s02-P17-7,Only 16 × 2 = 32,,,C,Checks one row.
+s02-P17-8,24 cm,,,A,Adds three.
+s02-P18-1,Reverse by 9,,,B,Repeats the forward factor.
+s02-P18-2,1/6 liter is correct.,,,B,Uses the reverse rate.
+s02-P18-3,9 seams per stitch,,,B,Multiplies in both directions.
+s02-P18-4,15 and 1/15,,,H,Omits both units.
+s02-P18-5,r = 15p,,,B,Uses points per round as rounds per point.
+s02-P18-6,"1,620 cm",,,B,Multiplies by the forward rate.
+s02-P19-1,"156 × 12 = 1,872 cm",,,B,Repeats the forward multiplier.
+s02-P19-2,"1,372 minutes",,,B,Multiplies the row count by the forward rate.
+s02-P19-3,"2,156 minutes for 154 rows",,,B,Multiplies rows by 14.
+s02-P19-4,7 + 4 and 7 + 6 with no units,,,H,Leaves off the quantities in the check.
+s02-P19-5,23 cm,,,A,Adds the factor.
+s02-P20-1,7 and 77,,,H,Leaves the measures unnamed.
+s02-P20-2,3 works because 3 × 3 = 9.,,,C,Ignores the added row.
+s02-P20-3,The next output must be 110.,,,F,Extends a sample with certainty.
+s02-P20-4,The first three still prove the pattern.,,,C,Ignores the fourth row.
+s02-P20-5,68 and 71,,,A,Adds the same gap to each input.
+s02-P20-6,Only 195 is possible.,,,F,Assumes an unstated rule.
+s02-P20-7,832 cm,,,B,Reverses the scale.
+s02-P21-1,46 by 31 cm,,,J,Changes only the first side.
+s02-P22-1,5 and 5,,,B,Uses the forward factor twice.
+s02-P22-2,Only 48 can follow.,,,F,Treats the observed pattern as guaranteed.
+s02-P22-3,"2,116 borders",,,B,Multiplies dots by dots per border.
+s02-P22-4,79 and 82,,,A,Adds the first gap to each input.
+s02-P22-5,r = 17b,,,B,Reverses the rate.
+s02-P22-6,Any two matches are enough.,,,C,Skips the final row.
+s02-P18-7,Multiply by 5/2 again.,,,B,Repeats the forward factor.

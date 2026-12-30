@@ -36,4 +36,60 @@ evidence envelopes,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14,class file,room,Two. One h
 returned Force sheet with Metal sketches and ticket,6,6,folder,student,Return the intact day 5 packet with a private cue. No new printing.,no
 response prompt masters,16,16,class file,room,One reusable covered prompt per assigned branch without copies.,no
 sealing label,14,14,folder,student,Seal the finished sulfur record on day 14. Leave it closed through day 15.,no
-opaque covers,15,15 16,class file,room,Hide the board and any report or prompt not yet released.,no
+opaque covers,15,15 16 17 18 19 20 21 22 23 24 25 26 27,class file,room,Hide the board and any report or prompt not yet released.,no
+investigation account,24,24 25 29 30 31,folder,student,"Include revised plan, repeats and graphs. Written feedback day 25, revision day 29.",yes 30
+conductor draft,26,26 27 28,sealed folder,student,Written cue day 27. Revise orally once on day 28.,yes 30
+communication packet,28,28 29 30 31,folder,student,Written feedback before day 29 revision. Attach oral record unchanged.,yes 30
+oral record,28,28 30 31,private file,room,Teacher notes of individual revisions of the conductor draft.,no
+liquid portfolio,19,19 20 21 22 23 24 25 29 30 31,folder,student,Preserve failed observations and unscored originals. Attach evidence to the account.,no
+drop board,17,17 18 19 20 21 22 23 24 29,wall,room,Save questions and class sketches.,no
+station kit,20,20 21,tray,group,Six dry writing places and sinks. Day 21 water only. See opener for quantities.,no
+protective gear,20,20 21,safety station,student,"Splash goggles, compatible nitrile gloves and nonlatex apron.",no
+cleaning supplies,20,20 21,sink,group,"Soap, towels, surface wipes, goggle cleaner and waste and return trays.",no
+model notebook,17,17 18 19 20 21 22 23 24 25 26 27 28 29 31,folder,student,"Pencil, dated models, paper boards and folded tickets.",no
+class results,20,20 21 22 23 24 29,chart,room,"Preserve group, conditions and origin.",no
+coin sequence,17,17 18 29,folder,student,coins.md. Issue only at the named task.,no
+charge and trial axes,17,17 18,folder,student,inset.md. Issue only at the named task.,no
+intact particle cards,18,18 19,folder,student,states.md. Issue only at the named task.,no
+resource cards,18,18 19 26,folder,student,process.md. Issue only at the named task.,no
+coin overlay,18,18,folder,student,overlay.md. Show only a graph extract during the Together vessel scan. Release individual overlays after both pulls and uncertainty are marked. Remove before the tile attempt.,no
+comparable liquids,18,18 22 23 24 29,folder,student,liquids.md. Issue only at the named task.,no
+station decisions,19,19 20 21,class file,group,choices.md. Issue only at the named task.,no
+station grid,19,19 20 21,class file,group,station.md. Issue only at the named task.,no
+coin watch,20,20 22 24 29,folder,student,watch.md. Issue only at the named task.,no
+overflow log,21,21 22 24,folder,student,overflow.md. Issue only at the named task.,no
+individual trial log,20,20 21 22 24,folder,student,personal.md. Issue only at the named task.,no
+property cards,22,22 23 24 29,folder,student,properties.md. Issue only at the named task.,no
+trial graphs,22,22 24 29,folder,student,graphs.md. Issue only at the named task.,no
+five solid cards,23,23 24 25,class file,group,solids.md. Issue only at the named task.,no
+layer frames,23,23 24,folder,student,layers.md. Issue only at the named task.,no
+investigation headings,24,24 25 29 30,folder,student,account.md. Issue only at the named task.,no
+copper frames,25,25 26 27,folder,student,copper.md. Issue only at the named task.,no
+chain overlays,26,26 27 29,folder,student,chains.md. Issue only at the named task.,no
+private conductor cue,26,26 27 28,folder,student,draft.md. Issue only at the named task.,no
+round pocket overlays,27,27,folder,student,round.md. Issue only at the named task.,no
+lamp model,28,28,folder,student,loop.md. Issue only at the named task.,no
+three structures,28,28 29 30,folder,student,packet.md. Issue only at the named task.,no
+private speaking notes,28,28 30,class file,group,key-notes.md. One confidential sheet per table. Teacher only.,no
+private feedback slip,28,28 29 30 31,folder,student,cues.md. Issue only at the named task.,no
+what drop observations can tell us,29,29,folder,student,reading.md. Issue only at the named task.,no
+clean consensus model,29,29 30,folder,student,model.md. Issue only at the named task.,no
+repair contrasts,31,31,folder,student,contrasts.md. Issue only at the named task.,no
+cooling panel,18,18,folder,student,panel-18.md. Issue only at the named task.,no
+property grids,22,22,folder,student,panel-22.md. Issue only at the named task.,no
+solids panel,23,23,folder,student,panel-23.md. Issue only at the named task.,no
+wire panel,25,25,folder,student,panel-25.md. Issue only at the named task.,no
+load panel,26,26,folder,student,panel-26.md. Issue only at the named task.,no
+forked pocket,27,27,folder,student,panel-27.md. Issue only at the named task.,no
+tensile panel,28,28,folder,student,panel-28.md. Issue only at the named task.,no
+report b sketch,29,29,folder,student,panel-29.md. Issue only at the named task.,no
+sheet one,30,30 31,folder,student,one.md. Issue only at the named task.,no
+sheet two,30,30 31,folder,student,two.md. Issue only at the named task.,no
+response panel 1,31,31 32,folder,student,parallel-1.md. Issue only at the named task.,no
+response panel 2,31,31 32,folder,student,parallel-2.md. Issue only at the named task.,no
+response panel 3,31,31 32,folder,student,parallel-3.md. Issue only at the named task.,no
+response panel 4,31,31 32,folder,student,parallel-4.md. Issue only at the named task.,no
+lake and rock drawings,31,31 32 33,folder,student,readiness.md. Issue only at the named task.,no
+comparison strips,19,19 20 21 22 23 24 25 26 27,folder,student,Issue only assigned strip during repair. Teacher keeps key-support.md separately.,no
+day 16 folder insert,17,17 18,folder,student,readiness.md. Teacher uses key-readiness.md.,no
+day 18 student page,18,18 19,folder,student,Keep the Exit box covered until the second four minutes. Return it with the cooling slip.,no

@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-One match at 1 cannot establish equivalence of 2a + 6 and 6a + 2. Zero gives 6 and 2. Contrast this failure with distribution for all inputs.
+One match at 1 cannot establish equivalence of 2a + 6 and 6a + 2. Zero gives 6 and 2. [[s06-P117-3l]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4l]]

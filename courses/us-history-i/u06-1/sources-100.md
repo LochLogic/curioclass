@@ -1,0 +1,30 @@
+---
+piece: blank
+course: us-history-i
+unit: 6.1
+version: draft
+credit: Curio Class. Sources credited in the text and course source list.
+---
+# Black colleges and writers
+
+**Fisk University history.** Historically Black colleges expanded education for Black students. In 1871 students left Nashville to raise money through singing. The Jubilee Singers helped keep Fisk open and paid toward a permanent building. A normal school prepares teachers.
+
+**Paul Laurence Dunbar, “We Wear the Mask,” excerpt**
+
+We wear the mask that grins and lies,  
+It hides our cheeks and shades our eyes, […]  
+This debt we pay to human guile;  
+With torn and bleeding hearts we smile  
+And mouth with myriad subtleties, […]
+
+Guile means deception. Myriad means many. Subtleties are fine shades of meaning. Trace what “we” lets the world see.
+
+**Charles W. Chesnutt, “The Wife of His Youth” (1898), opening**
+
+Members of a Black social circle face an accusation of favoring lighter skin. Colorism is discrimination by skin shade. The story later turns on whether a man will publicly recognize his wife from the years of slavery.
+
+“The Blue Veins did not allow that any such requirement existed for admission to their circle, but, on the contrary, declared that character and culture were the only things considered; and that if most of their members were light-colored, it was because such persons, as a rule, had had better opportunities to qualify themselves for membership. Opinions differed, too, as to the usefulness of the society.”
+
+Allow here means admit. Distinguish the club’s explanation from the storyteller’s wording.
+
+Voice ___ Word or phrase ___ Second reading ___

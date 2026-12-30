@@ -23,4 +23,4 @@ R    ATG GAT TAT GAA   Met Asp Tyr Glu
 | P and R | ____ | ____ |
 | Q and R | ____ | ____ |
 
-What does each scale let you see? ____________________
+[[s07-P96-6]] ____________________

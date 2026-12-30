@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Putting y = x + 9 through (0,0) loses nine. Use (0,9). Match the zero substitution to the marked point.
+Putting y = x + 9 through (0,0) loses nine. Use (0,9). [[s06-P117-3r]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4r]]
