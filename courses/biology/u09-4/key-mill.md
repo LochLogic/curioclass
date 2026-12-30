@@ -14,6 +14,18 @@ B. Compare distinct native species.
 
 C. Compare the change with a similar unchanged mill.
 
-D. Increased vibration loosens mounts, which increases vibration further.
+D. More vibration loosens the mounts. Looser mounts increase vibration, reinforcing the original increase.
 
 E. Keep the route open even during cleaning or reject the wheel.
+
+## Try again | Adult reference only
+
+A. Require shade over half the creek by July.
+
+B. Compare the number of distinct frog species before and after.
+
+C. Compare changes over the same period at a similar unfenced site.
+
+D. The drain lowers the water level, counteracting the rise.
+
+E. Reject it because rescue access is mandatory.
