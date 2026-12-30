@@ -29,6 +29,7 @@ Letters mark sites. Each + is a positive core. Each numbered e is an electron ma
 ## Loop observations
 
 ~~~
+                First view        Under influence
 Other sample    [+−] [+−] [+−]    [+−] [+−] [+−]
 Loop            ┌──sample──joint──┐
                 └─────source──────┘

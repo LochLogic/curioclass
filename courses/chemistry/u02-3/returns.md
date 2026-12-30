@@ -38,6 +38,17 @@ Before        +       +  e3   +  e4
 Applied       +  e3   +  e4   +
 ~~~
 
+## Day 27, sliding
+
+The lower chains are held. The arrow pulls each upper chain. Two dots mark a strong pull between chains and one dot a weak pull.
+
+~~~
+C                     D
+o-o-o-o-o-o →         o-o-o-o-o-o →
+: : : : : :           ·         ·
+o-o-o-o-o-o           o-o-o-o-o-o
+~~~
+
 ## Day 27, same pull
 
 Vertical strokes join the chains.

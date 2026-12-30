@@ -260,7 +260,7 @@ s02-P27-1,Like charges attract.,,,G,Use this description only for the stated res
 s02-P27-2,Every long chain springs back fully.,,,E,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P27-3,A match guarantees attachment.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P27-4,The two negatives attract.,,,G,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-F27-5,The bend requires a broken join.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F27-5,The chains slide equally because their lengths match.,,,x,Check the specific reasoning in this response.
 s02-P27-6,The first encounter proves it always stays.,,,x,Check the specific reasoning in this response.
 s02-P27-7,Name the metal without connecting a feature to a result.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P18-8,Each row on the left forms a separate group.,,,x,Follow the vertical links between rows.
@@ -302,3 +302,4 @@ s02-F26-8,The cores move right through the sample.,,,x,Check the specific reason
 s02-F26-9,Core V travels to U.,,,x,Check the specific reasoning in this response.
 s02-F27-8,Long chains always recover fully.,,,E,Check the specific reasoning in this response.
 s02-F27-9,Any long chain will spring back fully.,,,E,Check the specific reasoning in this response.
+s02-F27-10,The chains slide as before because their length has not changed.,,,x,Check the specific reasoning in this response.
