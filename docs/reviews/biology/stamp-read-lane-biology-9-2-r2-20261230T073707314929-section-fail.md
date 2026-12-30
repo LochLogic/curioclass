@@ -1,0 +1,40 @@
+STATUS: FAIL  
+Line: section biology 9.2
+
+I read the complete section plan, all seven pieces, the unit plan, the applicable course rules and data rows, and days 128 through 132. The investigation has a coherent progression from interpreting impact evidence to testing a recorded prediction. The numerical records agree across the teaching materials, and both design branches preserve genuine failures for refinement. One recurring problem with the five-minute repair routine needs correction before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/biology/u09-2.md:70 | FIRM | one-adult | On the few-misses path, students without a correction are told to strengthen their original answer. Kit lessons 25 and 70 explicitly require substantive independent work for that interval and reject explaining an already correct answer as the task. With one student receiving coaching, 29 others need work for five minutes, or four minutes after the stated distribution minute. The same unsupported direction recurs on all five days. Dropping Share leaves this problem unchanged. | Assign everyone the fresh first practice item of the day. Allow one minute for folders, two for an independent response, one to annotate the evidence or applicable rule, and one to check against a revealed contrast. Coach the affected group during the independent minutes. Specify the contrast for each day using the existing keys for P128-1, P129-1, P130-1, P131-1 and P132-1. Carry the routine into each Warm-up. |
+| docs/courses/biology/u09-2.md:115–116 | SOFT | content | The shop ranking and the ocean monitoring priorities are separate decisions. The supplied iron-fertilization proposal receives less direct comparison with the three local approaches than the goal in days.csv:130 warrants. The exit does require a combined ranking, but with a different ocean intervention. | End the independent comparison by asking which local approach has a more readily measurable benefit than iron fertilization and what uncertainty makes the comparison difficult. Retain the separate carbon pathway and monitoring priorities. |
+| docs/courses/biology/u09-2.md:70,92 | SOFT | handoff | The day 127 pressure maps have two handback entries, one for three minutes and one for one minute. The plan has one minute to inspect the maps and two to compare federal evidence. The map does return, but the ledger can be read as promising four minutes. | Consolidate the two entries into one three-minute Together entry explicitly dividing the interval into one minute of map inspection and two minutes of comparison. |
+| docs/courses/biology/u09-2.md:70 | SOFT | handoff | The threshold for whole-class repair does not explicitly say whether nearly and not yet are counted together. Kit lesson 76 identifies the resulting risk when many partial answers exhibit the same misconception. | Say to count both piles together for the named error, then apply the more-than-a-third threshold. Keep direct cues for unrelated misses. |
+| docs/courses/biology/u09-2.md:206 | SOFT | other | The reading allowance is stated without identifying which passages adults read aloud on the longest home paths. That omission contributes to the two day-level reading findings below. The access provision also leaves folding the prediction unexplained for a student unable to fold it. | Identify the adult-read passages by day and provide an opaque folder or a helper who covers the dated prediction without reading it. |
+
+Counts: 1 FIRM, 4 SOFT
+
+Data fixes for the lead:
+
+- `data/plans/biology/handbacks.csv:196,220` — consolidate the two `127,128,River maps,Together` rows into `127,128,River maps,Together,3,,Return checked maps and inspect both mechanisms for one minute. Compare habitat and sediment evidence for two minutes.`
+- `data/plans/biology/errors.csv:94` — fill the empty `if_many` cell for unit 9 error D with `Trace each arrow and identify the missing return to an earlier variable. Label an open chain when no return is supported.`
+- If adopting the comparison improvement, extend `s09-P129-6` in items.csv and its corresponding wrongs.csv note to include the comparison with one local route. Retain the current monitoring requirements.
+
+For the layer above: none. Unit field 5 supplies usable monitoring records, thresholds, prediction requirements and portfolio handoffs. The common year-one benchmark and separate concealed feature trials are compatible with those requirements.
+
+For the layers below: Correct the day 128 and 130 reading loads and the day 131 exit scoring mismatch. Implement the common repair correction on all five days. The days report identifies the affected lines.
+
+Checked / not checked:
+
+- Read `lessons.txt` first, then the complete section plan, `opener.md`, `gate.md`, `log.md`, `plots.md`, `readings.md`, `routes.md` and `tests.md`, the five day files, the complete `s09.md`, relevant frame and scope lines, defaults, engine and lesson rules, and applicable CSV rows.
+- Checked the five series against `s09.md:93–94`. The three observations, units and unequal time intervals agree. The gate states are open, closed, closed, open. A previously closed gate remains closed at 85 mg/L.
+- Checked the feature results independently. Controlled release fails species and pollutant. Capture fails species and sediment. Both cost 31 credits. The common passage fails all three limits.
+- The passages in Federal readings agree with [NOAA Fisheries, Dam Removals on the Elwha River](https://www.fisheries.noaa.gov/west-coast/science-data/dam-removals-elwha-river) and [EPA, Recycling Basics and Benefits](https://www.epa.gov/recycle/recycling-basics-and-benefits).
+- Checked the ocean mechanisms against [Woods Hole Oceanographic Institution, Iron fertilization](https://www.whoi.edu/ocean-learning-hub/ocean-topics/climate-weather/ocean-based-climate-solutions/iron-fertilization/), [Twilight Zone EXplorer](https://cafethorium.whoi.edu/projects/tzex-2/) and [Mission to the Ocean Twilight Zone](https://www.whoi.edu/oceanus/feature/mission-to-the-ocean-s-twilight-zone/). The distinction between uptake and durable storage is supported.
+- The cited [USGS shoreline image](https://www.usgs.gov/media/images/evolution-shoreline-around-elwha-river-mouth) and [Turbidity and Water](https://www.usgs.gov/water-science-school/science/turbidity-and-water) were inaccessible through the web tool. The sediment-release claim is independently supported by [USGS, Elwha River coastal ecosystems](https://www.usgs.gov/centers/pcmsc/news/elwha-river-new-study-examines-effects-dam-removals-coastal-ecosystems). The need for calibrated relationships between turbidity and sediment concentration is supported by [USGS, Guidelines for computing suspended-sediment concentrations](https://pubs.usgs.gov/tm/tm3c4/). The original image itself remains unchecked.
+- The error hypotheses are marked from memory in the unit and section plans. I did not treat them as empirically established prevalence estimates. No substantive external finding in this report rests on memory alone.
+- Both verbose day-shape reports passed without a finding in scope. The full lesson check stopped because the sandbox provided no writable temporary directory. The rendering-disabled course checker reported zero failures across the seven pieces and five days. `frame.py check biology` reported zero failures.
+- No rendered page, physical classroom trial or functioning simulation was inspected.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:biology:9.2": {"courses/biology/u09-2/gate.md": "f3cba5b937c942f5", "courses/biology/u09-2/log.md": "4513ed48c328556b", "courses/biology/u09-2/opener.md": "3748f510340523df", "courses/biology/u09-2/plots.md": "3d321397647279b1", "courses/biology/u09-2/readings.md": "782da08151f3a03d", "courses/biology/u09-2/routes.md": "5c113b4e4076d24d", "courses/biology/u09-2/tests.md": "e3a5ba86db89870c", "docs/courses/biology/u09-2.md": "357af270fd9f856d"}} -->

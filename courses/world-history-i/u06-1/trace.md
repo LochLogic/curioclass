@@ -19,7 +19,7 @@ Rhineland 1096
 
 1096 | Crusaders massacred Jewish communities in the Rhineland. Solomon remembers resistance at Mainz.
 
-1099 | Crusaders captured Jerusalem and killed inhabitants.
+1099 | Crusaders captured Jerusalem and killed Muslim and Jewish inhabitants.
 
 1168 | King Amalric of Jerusalem allied with Byzantium against Egypt.
 
