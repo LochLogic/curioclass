@@ -10,12 +10,13 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. A factory chemically changes a tree resin into a new long-chain solid with dense links. What can you infer about its origin and recovery?
+Invented for practice. A factory chemically converts beet sugar into a new long-chain foam with dense links. A seller says it must be natural and spring back fully after squeezing. Evaluate both claims.
 
 ~~~
-resin → reaction → o-o-o-o
-                   | | | |
-                   o-o-o-o
+beet sugar → reaction → foam
+                        o-o-o-o-o
+                        | | | | |
+                        o-o-o-o-o
 ~~~
 
 

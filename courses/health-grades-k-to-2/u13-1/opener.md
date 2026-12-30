@@ -44,7 +44,7 @@ Keep this guide private. These are possible first ideas from memory. If more tha
 
 ## Set out for 30 children
 
-Use 15 pairs. Keep a pencil, scrap covers, a numbered folder and a private *Helpers and emergencies* record for each child. Keep one adult copy of *Read aloud in order* and the keys at your desk. Match private numbers on all saved papers and folds. Allow 20 minutes of preparation on 62 through 65 and 30 on 66, including numbering.
+Use 15 pairs. Keep a pencil, scrap covers, a numbered folder and a private *Helpers and emergencies* record for each child. Keep one adult copy of *Read aloud in order* and the keys at your desk. Allow ten minutes of preparation each day. In the folder routine before class children copy their folder number onto all covered papers and folds, one minute on 62 through 65 and two on 66. Write it for any child who needs that.
 
 - **62.** Return day 61 work in folders before class. Per pair, one *Who helps?* set. Per child, *Help steps*, a scrap copy of *My helper map*, *The concert* with directory cut off and the bilingual Ari invitation. Save maps for 79. Return tickets on 63.
 - **63.** Reuse the walk. Add 15 sets of *Two play areas*. Sketch the two teachers once on scrap during kit setup. Per child, one numbered listener scrap, *Paper phone exchange*, *Elm Field* and two private *My next try* strips. Save keypads and the second strip. Return calls on 64.
