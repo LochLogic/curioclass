@@ -15,7 +15,7 @@ Warn before military violence and forced removal. Name who attacked whom. No ree
 
 **Two readings.** Preserve the two periods of Since Time Immemorial. In the first compare assumptions, using the printed search in place of live searching. Selecting within a policy need not mean approving the policy (K). In the second remove worked models, discuss results and check one paragraph link for prediction, result and reasoning. Individual title, practical use and collective decision making can change differently.
 
-Give notice of boarding school abuse, child deaths and religious coercion before reading. After the warning uncover only Civic record. In Teach open Shared record and offer the policy passage or Zitkala-Sa’s own published account privately. Never invite a student to speak for a nation or family. Allow silent switching. Never read the memoir aloud. Restrict claims to the record’s scope (N).
+Give notice of boarding school abuse, child deaths and religious coercion before reading. After the warning uncover only Civic record. In Teach open Shared record and offer the policy passage or Zitkala-Sa’s own published account privately. Never invite a student to speak for a nation or family. If anyone tells you of abuse, follow the school’s reporting rules that day. Never read the memoir aloud. Restrict claims to the record’s scope (N).
 
 **Legal comparison.** Remove sentence prompts on 107. Track who was born under which authority (O), separate the child from parents (J) and distinguish the governments determining membership (M). Trace state duties to persons (G). Ask what rule would settle an election question (H). Teach the historical law in its own time. Never ask anyone’s status.
 
