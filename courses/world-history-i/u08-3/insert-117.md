@@ -15,13 +15,15 @@ Name __________________ Number ______ North is up.
 
 *Natural Earth, public domain. Simplified coasts.*
 
-Along the Atlantic coast from north to south lay Kongo, Luanda and Benguela.
+From north to south lay Kongo, Luanda and Benguela. The Portuguese established their settlement at Benguela in the early 1600s.
 
-*Heywood and Thornton, West Central Africa, figure 3. Paraphrase only.*
+*Heywood and Thornton, West Central Africa, p. 9 and figure 3. Paraphrase only.*
 
-Portugal controlled the Angolan port of Benguela. There traders forced enslaved Africans aboard ships bound for cities in Brazil.
+At Benguela, traders forced enslaved Africans aboard ships bound for Brazil.
 
 *Stephen Behrendt, Seasonality in the Trans-Atlantic Slave Trade. Paraphrase only.*
+
+Label the 1526 roles beside Kongo, separate from the departure arrow.
 
 Estimates in millions, all routes: 10.7 · 12.5
 

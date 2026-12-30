@@ -18,7 +18,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 *Curio Class schematic. Geography from Strayer, chapter 14, paraphrase only.*
 
-**Kongo.** Portuguese merchants kidnapped freeborn people. Some nobles were implicated in the unauthorized trade in freeborn people. Afonso I kept people enslaved. He appealed to Portugal about the kidnappings.
+**Kongo, 1526.** Portuguese merchants kidnapped freeborn people. Some nobles were implicated in the unauthorized trade in freeborn people. Afonso I enslaved people but appealed to Portugal against the kidnappings.
 
 *South African History Online, Kingdom of Kongo. Paraphrase only.*
 
