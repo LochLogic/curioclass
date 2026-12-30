@@ -35,7 +35,7 @@ Trail photographs · Ana Bell
 
 Who likely prepared Creek Tree Record? ______ Which program role supports your choice? ______
 
-Open the page. Compare its height with the survey. Result ______
+Open the page. Which book records the survey height? Compare it with the page’s height. Result ______
 
 ## Book
 

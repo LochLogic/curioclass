@@ -68,3 +68,23 @@ Which record identifies the keeper? Which checks a count?
 ## Mast
 
 Which gives the height, a paint sample or a measuring log?
+
+## Cart run
+
+Invented for practice. How far did the cart roll? All three reports cover one run.
+
+**Web page** · Track Desk · 2012  
+*Cart Log*  
+The red cart rolled 41 inches.
+
+**Tape reading** · 43 inches  
+**Track sketch** · 41 inches
+
+Use only your assigned line. Check your revision against the records.
+
+- Notes. Make brief notes in your own words from all three reports.
+- Layout. Arrange the distances by source in an outline or map. Explain your choice.
+- Comparison. Mark which reports agree and which differ.
+- Entry. Write the web page entry.
+- Judgment. What does the missing name keep you from checking about the distance?
+- Uncertainty. Use all three reports to explain why the distance is unsettled.

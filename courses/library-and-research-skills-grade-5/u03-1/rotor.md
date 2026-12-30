@@ -40,3 +40,25 @@ Jo Gray, Rotor Parts, 2025, diagram, Kite Shed.
 ## Many sources card
 
 Answer only. Three sources. Agree or differ. Pick a layout. Who, what, when, where from, what kind.
+
+<div style="break-before: page"></div>
+
+## Work alone
+
+Repair both drafts in your notebook. Then check each field against its source.
+
+**Video credits**  
+Bay Studio · 2013  
+Wing Test by Eva Sun
+
+Fix the Wing Test entry.
+
+Eva Sun, Wing Test, Bay Studio, video.
+
+**Diagram label**  
+Dune Lab · 2011  
+Fin Plan by Roy Lim
+
+Fix the Fin Plan entry.
+
+Roy Lim, Fin Plan, 2011, diagram, Dune Lab.

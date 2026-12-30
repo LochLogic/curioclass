@@ -255,7 +255,7 @@ s03-P17-9,Use prettier lettering.,,,D,Point to a change that helps locate suppor
 s03-P18-2,The duty list verifies both.,,,x,Separate the job assignment from evidence about signals.
 s03-P18-3,Tree color under Bark.,,,A,Point back to what the question asks.
 s03-P18-4,Bark Patterns because it shows the tree.,,,A,Check whether the source can answer a measurement question.
-s03-P18-5,The page alone confirms its maker and measurement.,,,x,Use the outside role to identify the maker. Check the specified fact separately against an independent source.
+s03-P18-5,The page alone confirms its maker and measurement.,,,x,Use the outside role to identify the maker. Compare the page with the separate survey record. Agreement alone cannot establish a second measurement. For rainforest use the independent source in the host key.
 s03-P18-6,The marker shows the age.,,,x,Locate the reading behind the claim.
 s03-P18-7,Done.,,,x,Name a specific step and a change.
 s03-P20-1,The paint sample.,,,A,Match the source to the measurement.
@@ -270,3 +270,11 @@ s03-P15-18,Which lantern is nicest?,,,x,Look for a detail the keeper recorded.
 s03-P16-11,"Mia Day, Lift Test, Stage Desk, log.",,,E,Trace the date.
 s03-P16-12,"Reel Room, Reel Notes, 2018, Hal Wu, booklet.",,,x,Separate maker and outlet.
 s03-P17-10,9.,,,x,Trace each count to its title and find the count reported twice.
+s03-P17-11,"Eva Sun, Wing Test, Bay Studio, video.",,,E,Trace 2013 from the credits to the spot after the title.
+s03-P17-12,"Roy Lim, Fin Plan, 2011, diagram, Dune Lab.",,,x,Find Dune Lab on the label. Put the outlet fourth and the kind last.
+s03-P20-6,"Inches. Cart Log 41, red cart, tape 43, sketch 41.",,,A,Keep only what answers how far.
+s03-P20-7,"Map. Inches branches to Cart Log 41, tape 43 and sketch 41. I like branches.",,,D,Show how the arrangement helps a reader find or compare distances.
+s03-P20-8,All three agree at 41 inches.,,,C,Follow each distance back to the report of that run.
+s03-P20-9,"Track Desk, Cart Log, 2012, Track Desk, web page.",,,F,Check whether the site names a maker.
+s03-P20-10,The year proves the distance.,,,G,Cover the year and look for the person behind the report.
+s03-P20-11,The log and sketch prove 41 inches even though the tape says 43.,,,I,Keep both readings without settling the difference by vote.
