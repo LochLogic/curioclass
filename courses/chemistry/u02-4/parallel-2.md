@@ -10,7 +10,7 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Two equal pools under different fans lose their edges on different ticks of a clock marked every two seconds. What claim could the record support?
+Invented for practice. Two equal pools under different fans lose their edges on different ticks of a clock marked every two seconds. Explain what this clock record supports about the timing of edge loss and the liquids’ relative attractions.
 
 ~~~
 Fan A     Fan B     seconds

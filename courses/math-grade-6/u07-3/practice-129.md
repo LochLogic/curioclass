@@ -2,21 +2,29 @@
 piece: blank
 course: math-grade-6
 unit: 7.3
-version: draft
+version: draft 3
 credit: ours
 ---
 # Counts and measurements
 
 Name __________________________   Date __________
 
-Invented for practice. Sketch the first three allowed counts for at least 17 whole tokens. Continue the pattern on scrap paper.
+Use blank scrap for drawings, decisions and explanations. Try the second case before the last five minutes if time allows.
 
-_________________________________________________________
+[[s07-P129-3]]
 
-Draw your own scale for t ≤ -11.4 in degrees Celsius. Explain how the possible marks differ from token counts.
+**Next on scrap.** [[s07-P129-13]]
 
-_________________________________________________________
+**No repair.** [[s07-P129-6]]
 
-My reason
+**Everyone.** [[s07-P129-7]]
 
-_________________________________________________________
+At ___ the statement is ___ because ___.
+
+**Second case if time allows.** [[s07-P129-10]]
+
+**Last five minutes. Return to temperature and tokens.** [[s07-P129-8]]
+
+__________________________________________________________
+
+__________________________________________________________

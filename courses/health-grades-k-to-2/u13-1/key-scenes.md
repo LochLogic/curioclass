@@ -16,7 +16,17 @@ Read aloud. “We made up these stories and places for practice. Draw or use sym
 
 
 
+“When you finish, cover your map. Draw a pretend audience on the back of your cover until I collect the maps.”
+
 **X62** The puppet feels worried before the concert. From left to right, the visitor is singing on stage, a child rehearses in the hall, the teacher is at the classroom door, the counselor is in the office and the gym is empty. Put a person's mark on the matching place. Show where the puppet could ask someone to listen.
+
+## Day 63 / partners
+
+Model “We're at Kite Yard, by the slide.” Before the partners swap, ask aloud once. [[s13-P63-9]] Accept the missing event, yard or spot, or “Nothing” if the message was complete. Hide the exchange before the playground and Pine Garden tasks.
+
+## Day 63 / listener retry
+
+For A show two separate sketches prepared on scrap, a teacher with music notes and one beside a playhouse. Cover the concert example. “A child worries about joining a game. This trusted teacher is leading a song and can't stop. This trusted teacher is free by the playhouse.” [[s13-P63-10]] Take one symbol on a numbered scrap. Check for the available teacher by the playhouse.
 
 ## Day 63 / field
 
@@ -25,6 +35,18 @@ Read aloud. “We made up these stories and places for practice. Draw or use sym
 **X63** At Elm Field a runner fell down and won't answer. You're in a safe spot. No grown-up can help. Record each key in order and draw your message. Show the whole call for help on this paper phone.
 
 After all calls are secure, show just the responder at the end of *Two play areas*. “Help has arrived.” Cover the picture.
+
+## Day 64 / canal
+
+After the watcher match ask [[s13-P64-8]] Accept a gesture, drawing or explanation showing both noticing trouble and getting help.
+
+## Day 64 / Reed Zoo retry
+
+Read only the assigned question after this scene. “Reed Zoo, seal tank. A visitor won’t wake up. You’re safe. No adult can help.”
+
+**E** [[s13-P64-7]] Listen for Reed Zoo and the seal tank. Accept equivalent signs or drawings.
+
+**D** [[s13-P64-6]] Look for an immediate 911 call from safety. Tapping the paper keys in order counts.
 
 ## Day 64 / party
 
