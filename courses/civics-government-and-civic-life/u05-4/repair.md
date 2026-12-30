@@ -35,10 +35,10 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 
 **19** Only elected leaders serve. → Check the public benefit. A county gardener leads unpaid helpers teaching seed saving. Trace both jobs to a public purpose.
 
-**21** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
+**Market, everyone** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
 
 
-Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap or develop your reasoning. Check your work.
+Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap. No gap left? Answer a new row. Then check.
 
 ## Find your next move • B
 
@@ -51,7 +51,9 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 
 **20** Votes erase rights. → Check minority protections. Most want to stop a few residents from petitioning. What limits that demand?
 
-**21** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
+**Market, everyone** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
+
+**21** Reports prove effects. → Seek comparable records. A school serves lunch earlier. Cooks report more leftover food. How could records test the cooks’ report?
 
 **24** Only officials count. → Consider affected people. A city moves a dock. Whose work might change and how?
 
@@ -64,4 +66,4 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 **23** Opposition proves courage. → Seek principle and risk. Use the chair case above.
 
 
-Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap or develop your reasoning. Check your work.
+Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap. No gap left? Answer a new row. Then check.

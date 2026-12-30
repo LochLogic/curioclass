@@ -10,18 +10,22 @@ teacher_note: Separate half sheet. Keep face down until the last ten minutes. No
 
 Folder number __________
 
-1. What central conflict led to the Civil War?
+**1.** What central conflict led to the Civil War?
 
 ____________________________
 
-2. Match Amendments 13, 14 and 15 to their main changes.
+**2.** Match Amendments 13, 14 and 15 to their main changes.
 
-13 _____________
+13 __________________________________________________
 
-14 _____________
+14 __________________________________________________
 
-15 _____________
+_____________________________________________________
 
-3. What change did one named civil rights action seek?
+15 __________________________________________________
+
+_____________________________________________________
+
+**3.** What change did one named civil rights action seek?
 
 ____________________________

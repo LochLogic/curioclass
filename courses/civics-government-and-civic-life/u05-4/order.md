@@ -10,7 +10,10 @@ teacher_note: Day 75 only. Use the guide for spoken or signed cues, one per spac
 
 <style>
 body.student:not(.large) {font-size:12pt;line-height:1.13}
-body.student td,body.student th {height:auto;padding:.25em}
+body.student td,body.student th {padding:.25em;vertical-align:top;text-align:left}
+body.student:not(.large) table {table-layout:fixed}
+body.student td,body.student th {height:.6in}
+body.student h2 ~ table td,body.student h2 ~ table th {height:.66in}
 body.student p {margin:.45em 0}
 body.student h2 {break-before:page}
 </style>
@@ -44,6 +47,8 @@ Black service members challenged segregation. A. Philip Randolph also pressed fo
 Invented for practice.
 
 10a _____________________________
+
+______________________________________________________________
 
 | Local water-system operator | 10b __________ | 10c __________ |
 |---|---|---|

@@ -28,7 +28,7 @@ Use Find your next move by row. Start with the earliest marked gap in packet ord
 - Values, items 5, 6, 7, 9. D 3, E 16, K 20, L 21, R 24.
 - Leadership, items 8, 11. F 17, G 6, M 4, P 23.
 
-Read market row 21 first. Withhold the board’s role until the attempts. Partners propose a test apiece and decide who can act. Solo writers contrast a mistaken claim with a supported correction. Contrast the board’s authority with the vendors’ and buyers’ stakes. A dissent gives another view while the decision governs. For a second pass on 21, answer its authority question and justify both comparisons. Check the chair’s principle and political cost for P, later publication for M and the continuing speech limit for N. Test secure revisions against two details, accepting a justified qualification or a supported rival reading with distinguishing evidence.
+Read the market case first, with everyone. Withhold the board’s role until the attempts. Partners propose a test apiece and decide who can act. Solo writers contrast a mistaken claim with a supported correction. Contrast the board’s authority with the vendors’ and buyers’ stakes. A dissent gives another view while the decision governs. Row 21 is a new school lunch case for writers who missed L. Check the chair’s principle and political cost for P, later publication for M and the continuing speech limit for N. Test secure revisions against two details, accepting a justified qualification or a supported rival reading with distinguishing evidence.
 
 ### Guided cases and private checks
 
@@ -58,7 +58,9 @@ Row 16. [[s05-P76-33]]
 
 Row 20. [[s05-P76-34]]
 
-Row 21. A board cuts market days. Vendors report lost customers and buyers report shorter waits. [[s05-P76-11]]
+Row 21. [[s05-P76-39]]
+
+Market, everyone. A board cuts market days. Vendors report lost customers and buyers report shorter waits. [[s05-P76-11]]
 
 Row 24. [[s05-P76-35]]
 
@@ -74,13 +76,13 @@ From the [section 5.2 guide](../u05-2/opener.html) copy only the leaflet prompt 
 
 ### Day 76 timing and checks
 
-At home use 30 seconds to find the return and 90 for the recount and reply. In Together take two minutes on the market, two to identify both bus interests and supply a test for each, one to compare with the slip cue. Keep the next five for the train as in class. Then take 45 seconds to compare mistake and rule, 90 for the assigned application and 45 to show its check and correct privately.
+At home use 30 seconds to find the return and 90 for the recount and reply. In Together take two minutes on the market, two to identify both bus interests and supply a test for each, one to compare with the slip cue. A writer whose slip was confirmed looks for another cause instead. For example, low pay could explain staffing gaps, so check job offers and pay records. Clinic delays could explain missed visits, so check clinic schedules. Accept other causes a record could reveal. Keep the next five for the train as in class. Then take 45 seconds to compare mistake and rule, 90 for the assigned application and 45 to show its check and correct privately.
 
 Train retry for both rooms. Read the case, then keep this guide private until everyone answers. [[s05-P76-38]]
 
 Give 30 seconds to read, three minutes for independent pairs of interests and tests, 30 seconds for this check and one minute to correct or strengthen the comparisons. Riders need punctual travel and neighbors need rest. Compare arrival logs and sleep diaries for similar evenings before and after the train began. Accept other relevant comparisons. Check both interests separately from the two tests.
 
-During revision keep the first five working minutes for the first gap (two at home). In the last three minutes the leaflet takes priority. Without a leaflet take the next distinct flagged problem in packet order. Use two minutes to write its case number and corrected assessment reasoning with a packet detail, then one to compare the rule with that row of Guided checks and correct privately. For example, after 14 for a test score, use 16 for cooperation despite disagreement. Revise the answer about park bookings, using the crowd example only to check the principle. Without another gap develop and check the evidence that could change the judgment. Keep all remaining component numbers for the lead to schedule separately. Never mark a flag repaired just because it was listed.
+During revision keep the first five working minutes for the first gap (two at home). In the last three minutes the leaflet takes priority. Without a leaflet take the next distinct flagged problem in packet order. Use two minutes to write its case number and corrected assessment reasoning with a packet detail, then one to compare the rule with that row of Guided checks and correct privately. For example, after 14 for a test score, use 16 for cooperation despite disagreement. Revise the answer about park bookings, using the crowd example only to check the principle. Without another gap answer an unused row on the same sheet with the checks folded, then compare. During transfer, from minute six, writers without folded representation parts do one more unused row and check it at minute nine. Keep all remaining component numbers for the lead to schedule separately. Never mark a flag repaired just because it was listed.
 
 <h2 style="break-before:page">Guided checks</h2>
 
@@ -98,7 +100,8 @@ During revision keep the first five working minutes for the first gap (two at ho
 | 3 | No. Different times can occur under the same finish rule. |
 | 16 | The host can check capacity even while the critic disagrees. |
 | 20 | The right to petition still protects the few. |
-| 21 | Compare customer counts and waiting times across comparable market days. The board can change the schedule. |
+| 21 | Compare leftover weights on days with similar menus before and after the change. |
+| Market | Compare customer counts and waiting times across comparable market days. The board can change the schedule. |
 | 24 | Fishers may travel farther to unload. |
 | 17 | Publishing details lets others check spending. |
 | 6 | Delegate because the member follows voter preference. |

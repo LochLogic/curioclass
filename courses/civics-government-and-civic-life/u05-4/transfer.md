@@ -34,7 +34,7 @@ Folder number __________ • Invented for practice. Answer only your number on n
 
 **19** Unpaid volunteers catalog state fossils. What makes that public service even without election?
 
-Note what to check next. Try a rival explanation or a different outcome. Name evidence that would distinguish the two. Revise your reason. From minute six, develop that comparison in detail unless assigned folded parts replace it. Check those parts at minute nine.
+Note what to check next. Try a rival explanation or a different outcome. Name evidence that would distinguish the two. Revise your reason. At minute six open your folded parts. If you have none, turn over and answer a new row on numbered paper. Check at minute nine.
 
 ## Try one new record • B
 
@@ -58,4 +58,4 @@ Folder number __________ • Invented for practice. Answer only your number on n
 
 **23** A councilor loses applause for changing a logo. Does that establish courage? Explain what evidence matters.
 
-Note what to check next. Try a rival explanation or a different outcome. Name evidence that would distinguish the two. Revise your reason. From minute six, develop that comparison in detail unless assigned folded parts replace it. Check those parts at minute nine.
+Note what to check next. Try a rival explanation or a different outcome. Name evidence that would distinguish the two. Revise your reason. At minute six open your folded parts. If you have none, turn over and answer a new row on numbered paper. Check at minute nine.
