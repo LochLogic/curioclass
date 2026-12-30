@@ -9,7 +9,7 @@ credit: ours
 
 # Parts of wellness · Private scoring guide
 
-Read each row from left to right. Accept equivalent words, gestures, pictures and languages. A sample shows one possible response. Record each component independently. An error letter identifies an idea to revisit only when the response shows it. Leave missing evidence without a guessed cause. Return E3 or the combined slip privately at launch. Close folders before the fair.
+Read each row from left to right. Accept equivalent words, gestures, pictures and languages. A sample shows one possible response. Record each component independently. An error letter identifies an idea to revisit only when the response shows it. For gaps without a clear error, label the empty box with one missing part instead of circling an error cue. Use the corresponding repair and retry. Return E3 or the combined slip privately at launch. Close folders before the fair.
 
 | Item | Look for | Meets | Miss and possible code |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Read each row from left to right. Accept equivalent words, gestures, pictures an
 | 3 | Sunscreen or equivalent protection on bare skin. Sunglasses that block UV rays. Accept equivalent UV eye protection. | Sunscreen and sunglasses that block UV. | Shade keeps all sun away so nothing else is needed. (C) |
 | 4 | Reduce the loud sound reaching listeners. Accept turning it down or off. No reason required. | Turn down the music. | Keep it loud. It cannot hurt ears. (D) |
 | 5 | Floss or another appropriate way to clean between teeth. Explain reaching plaque in the gap. Repeating that plaque is there is not enough. | Floss to get between teeth where the brush missed. | Brush the outside again. That cleans the gaps too. (E) |
-| 6 | Get enough sleep. Accept a practical change that allows more sleep. Link sleep to attention, focus or listening. Repeating the situation is insufficient. Credit the link independently. | Enough sleep helps Lee pay attention. | Rehearse longer instead. Sleep makes no difference to attention. (F) |
+| 6 | Get enough sleep. Accept a practical change that allows more sleep. Independently credit a link from sleep to focusing on, following or remembering directions. A repeat of the scene is insufficient. | Go to bed earlier so Lee can focus on the new directions. | Rehearse longer instead. Sleep makes no difference to attention. (F) |
 | 7 | Plan at least an hour tomorrow, possibly in parts. Specify moderate to vigorous effort, in words or through a clear example. | Plan an hour of brisk play tomorrow too. | No change. Today counts for tomorrow. (G) |
 | 8 | Brisk dance over climbing with long breaks. Most time should sustain heart-pumping activity. Climbing can also raise heart rate. | Dance briskly to keep the heart pumping most of the hour. | Climb with long breaks. Muscle work should take most of the hour. (H) |
 | 9 | Two more to reach the minimum of three vigorous days. Accept a larger feasible addition if the minimum is clear. | Two more days. | None. One is enough. (I) |
@@ -36,7 +36,7 @@ For all checks use met for complete, partly for relevant but incomplete and not 
 
 ## Combined exit and garden guide
 
-On the short year use the combined exit instead of E2 and E3. Record the two links separately in the day 2 spaces. Look for less sun under cover and gradual slowing to let hearts settle. Circle the sun, pace or effect picture for the missing link. Use the empty box for incomplete evidence without a clear error. Use the check for complete work.
+On the short year use the combined exit instead of E2 and E3. Record the two links separately in the day 2 spaces. Look for less sun under cover and gradual slowing to let breathing or heartbeat settle. Circle sun, pace or effect for a clear error. Otherwise label the box with the missing route, sun effect, pace or recovery. Use the check for complete work.
 
 For day 5 circle one row matching a missing step, otherwise a partial one. In 1 underline the needed part. In longer answers judge the selected component independently. Use the same scale as above. Mark only the selected retry in the last column. A complete record gets T. Use the letters only for errors actually shown.
 
@@ -47,7 +47,7 @@ For day 5 circle one row matching a missing step, otherwise a partial one. In 1 
 | 3 | C | Add sunscreen or equivalent skin protection and UV-blocking glasses or equivalent. |
 | 4 | D | Lower the volume or switch it off. |
 | 5 | E | Use floss or equivalent to reach the gap. |
-| 6 | F | Get enough sleep to help attention. |
+| 6 | F | Get enough sleep to help Kim focus on, follow or remember directions. |
 | 7 | G | At least an hour of moderate to vigorous activity today. |
 | 8 | H | Walk briskly to keep the heart pumping for most of the time. |
 | 9 | I | Add at least one vigorous day to reach three. |

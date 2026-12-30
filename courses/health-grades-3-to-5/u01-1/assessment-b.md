@@ -18,4 +18,4 @@ Name _______________________
 
 <div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>5.</b> After brushing, sticky plaque stays between Sam's teeth. What would help there? How would it clean the gap?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
 
-<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>6.</b> Lee loses track of the rehearsal after several short nights. What could Lee change tonight? How could that help at rehearsal?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
+<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>6.</b> Lee loses track of the rehearsal after several short nights. What could Lee change tonight? How could that help Lee when the director gives new directions?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>

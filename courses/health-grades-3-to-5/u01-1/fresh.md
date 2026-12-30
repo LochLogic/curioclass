@@ -16,4 +16,4 @@ Kai and Pat wait outside. Kai alone wears UV-blocking sunglasses. Ren turns down
 
 Use your notebook. Draw a dot for each person.
 
-Circle who benefits directly in each picture. Explain one difference.
+Circle who benefits directly in each picture. In one picture, explain why someone else does not get that benefit.

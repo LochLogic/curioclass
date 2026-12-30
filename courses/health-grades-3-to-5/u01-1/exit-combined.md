@@ -5,14 +5,14 @@ unit: 1.1
 stretch: 1
 version: draft 1
 credit: ours
-teacher_note: Short year only. Use instead of both ordinary slips. Cut off and withhold the lower band. Circle one cue after collection and file behind the slip or mat.
+teacher_note: Short year only. Use instead of both ordinary slips. Cut off and withhold the lower band. After collection circle one cue or label the empty box with one missing part (route, sun effect, pace or recovery). File behind the slip or mat.
 ---
 
 # Combined exit · Eli’s group
 
 Name _______________________   Folder ______
 
-Eli's group finishes early in the sun. Explain how Eli could lead everyone back under cover at a helpful pace.
+Eli's group ends fast play early in the sun. Choose a route and pace back. Explain their effects on sun exposure and breathing or heartbeat.
 
 <div style="height:1.85in;border:1px solid #41546a"></div>
 

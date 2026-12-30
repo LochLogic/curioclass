@@ -5,7 +5,7 @@ unit: 1.1
 stretch: 1
 version: draft 1
 credit: ours
-teacher_note: Trim the half slip. Give only after practice materials are closed. Cut off and withhold the lower band. Circle one cue after collection and file behind the slip or mat.
+teacher_note: Trim the half slip. Give only after practice materials are closed. Cut off and withhold the lower band. After collection circle one cue or label the empty box with one missing part (action or benefit). File behind the slip or mat.
 ---
 
 # Exit ticket 1
