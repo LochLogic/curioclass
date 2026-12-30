@@ -1541,3 +1541,104 @@ s07-P134-42,The 47-dollar debt is larger.,,,E,Separate position from debt size.
 s07-P134-43,Close 25.8.,,,F,Substitute the boundary.
 s07-P134-44,Shade right.,,,G,Test one value on each side.
 s07-P134-45,Only integer dots work.,,,H,Insert a fractional solution.
+s07-P131-1,Go two right and three up.,,,I,Trace horizontally first.
+s07-P131-2,Go one right and five up.,,,I,Trace horizontally first.
+s07-P131-3,"(3, -4) in IV.",,,I,Trace horizontally first.
+s07-P131-4,Exclude 12.6.,,,R,Test equality.
+s07-P131-5,"Yes, since -3 is below capacity.",,,S,Name the possible values first.
+s07-P131-6,"(6, 0).",,,I,Trace horizontally first.
+s07-P131-7,"Place the flag at (-5, 6).",,,I,Trace horizontally first.
+s07-P131-8,The point belongs to both neighboring quadrants.,,,x,Trace each step against the given quantities.
+s07-P131-9,"Record (-7, 2) for two right and seven down.",,,I,Trace horizontally first.
+s07-P131-10,Left on a standard horizontal line.,,,x,Trace each step against the given quantities.
+s07-P132-1,Nine more units to the right.,,,x,Trace each step against the given quantities.
+s07-P132-3,"(2.25, -3).",,,J,Follow a perpendicular path across the mirror.
+s07-P132-4,Three left and six up.,,,I,Trace horizontally first.
+s07-P132-5,Reach 2 in six gaps.,,,L,Repeat one fixed interval.
+s07-P132-6,"First (3.75, 1).",,,J,Follow a perpendicular path across the mirror.
+s07-P132-7,Both change the first coordinate.,,,J,Follow a perpendicular path across the mirror.
+s07-P132-8,The last fold cancels the first.,,,J,Follow a perpendicular path across the mirror.
+s07-P133-1,21 and 16.,,,x,Trace each step against the given quantities.
+s07-P133-2,44.556.,,,x,Trace each step against the given quantities.
+s07-P133-3,"(-4, 8).",,,I,Trace horizontally first.
+s07-P133-4,"(7, 4).",,,J,Follow a perpendicular path across the mirror.
+s07-P133-5,"Mark 0, 1, 2, 3, 4 for quarter steps.",,,L,Repeat one fixed interval.
+s07-P133-6,Return north and west.,,,x,Trace each step against the given quantities.
+s07-P133-7,"The drum still reads (-5, 2).",,,x,Trace each step against the given quantities.
+s07-P133-8,Move the drum three units too.,,,x,Trace each step against the given quantities.
+s07-P133-9,Go west again.,,,x,Trace each step against the given quantities.
+s07-P134-1,304 tags.,,,x,Trace each step against the given quantities.
+s07-P134-2,55.224.,,,x,Trace each step against the given quantities.
+s07-P134-3,Highlight from 2 to 8.,,,x,Trace each step against the given quantities.
+s07-P134-4,Five east and seven south.,,,I,Trace horizontally first.
+s07-P134-5,Both second coordinates equal -4.,,,I,Trace horizontally first.
+s07-P134-6,Draw the second strip at x = 1.,,,x,Trace each step against the given quantities.
+s07-P134-7,Add the lengths for 6 units.,,,Q,Cover the shorter shared stretch.
+s07-P134-8,The distance becomes negative.,,,x,Trace each step against the given quantities.
+s07-P135-1,44 and 17.,,,x,Trace each step against the given quantities.
+s07-P135-2,85.86.,,,x,Trace each step against the given quantities.
+s07-P135-3,x = 4.,,,I,Trace horizontally first.
+s07-P135-4,5 units.,,,K,Join both distances to zero.
+s07-P135-5,17 units.,,,Q,Cover the shorter shared stretch.
+s07-P135-6,"Join (-8, 5) to (4, 6).",,,x,Trace each step against the given quantities.
+s07-P135-7,The side is 4 units.,,,K,Join both distances to zero.
+s07-P135-8,Both measurements use square units.,,,O,Trace the boundary in linear units.
+s07-P135-9,The bottom grows when the triangle grows.,,,x,Trace each step against the given quantities.
+s07-P135-10,Leave the final gap open.,,,x,Trace each step against the given quantities.
+s07-P136-1,464 tags.,,,x,Trace each step against the given quantities.
+s07-P136-2,3.78.,,,x,Trace each step against the given quantities.
+s07-P136-3,"List only 1, 2, 3 and 6.",,,x,Trace each step against the given quantities.
+s07-P136-4,5 units.,,,K,Join both distances to zero.
+s07-P136-5,"Mark (-6, 7).",,,I,Trace horizontally first.
+s07-P136-6,18 square units.,,,O,Trace the boundary in linear units.
+s07-P136-7,Record 4 by 6.,,,x,Trace each step against the given quantities.
+s07-P136-8,Miss 14 in both lists.,,,M,Check all common factors.
+s07-P136-9,Stop at 7.,,,M,Check all common factors.
+s07-P136-10,Count the square twice.,,,x,Trace each step against the given quantities.
+s07-P136-11,Miss 3 by 6 and call 19 composite.,,,x,Trace each step against the given quantities.
+s07-P137-1,65 and 16.,,,x,Trace each step against the given quantities.
+s07-P137-2,804.,,,x,Trace each step against the given quantities.
+s07-P137-3,Circle 50.,,,N,Look for the first positive match.
+s07-P137-4,Circle 3.,,,M,Check all common factors.
+s07-P137-5,Circle only 40.,,,x,Trace each step against the given quantities.
+s07-P137-6,Circle only 36.,,,x,Trace each step against the given quantities.
+s07-P137-7,Both first matches must be products.,,,N,Look for the first positive match.
+s07-P137-8,Add just four to get 40.,,,x,Trace each step against the given quantities.
+s07-P138-1,34 and 26.,,,x,Trace each step against the given quantities.
+s07-P138-2,46.122.,,,x,Trace each step against the given quantities.
+s07-P138-3,One minute because 1 divides both.,,,T,Compare the repeating times.
+s07-P138-4,Ring 40.,,,N,Look for the first positive match.
+s07-P138-5,Both answers divide the inputs.,,,T,Compare the repeating times.
+s07-P138-6,Use 11 dots per row for both.,,,x,Trace each step against the given quantities.
+s07-P138-7,2(8 + 20) gives 16 + 20.,,,x,Trace each step against the given quantities.
+s07-P138-8,Stop at 2(8 + 20) because it gives the right sum.,,,M,Check all common factors.
+s07-P138-9,The waiting time must divide both intervals.,,,T,Compare the repeating times.
+s07-P138-10,3 × 8 and 12 give both areas.,,,x,Trace each step against the given quantities.
+s07-P139-1,496 tags.,,,x,Trace each step against the given quantities.
+s07-P139-2,74.835.,,,x,Trace each step against the given quantities.
+s07-P140-1,42 and 23.,,,x,Trace each step against the given quantities.
+s07-P140-2,132.37.,,,x,Trace each step against the given quantities.
+s07-P141-1,2 and 12.,,,x,Trace each step against the given quantities.
+s07-P141-2,The first true equality is enough.,,,M,Check all common factors.
+s07-P141-3,Subtract across the axis.,,,K,Join both distances to zero.
+s07-P141-4,"Both are divisible by 12, so stop.",,,M,Check all common factors.
+s07-P141-5,Keep +15 meters.,,,A,Trace each step against the given quantities.
+s07-P141-6,Keep +6.5.,,,B,Trace each step against the given quantities.
+s07-P141-7,Keep the downward arrow.,,,C,Trace each step against the given quantities.
+s07-P141-8,Leave -14 units.,,,D,Trace each step against the given quantities.
+s07-P141-9,Keep -18 as nearer.,,,E,Trace each step against the given quantities.
+s07-P141-10,Leave it filled.,,,F,Trace each step against the given quantities.
+s07-P141-11,Keep the left ray.,,,G,Trace each step against the given quantities.
+s07-P141-12,Keep only dots.,,,H,Trace each step against the given quantities.
+s07-P141-13,Move it to another point.,,,P,Trace each step against the given quantities.
+s07-P141-14,Leave the end open.,,,R,Test equality.
+s07-P141-15,Keep -1.,,,S,Name the possible values first.
+s07-P141-16,Go three right and four down.,,,I,Trace horizontally first.
+s07-P141-17,"Keep (4, 3).",,,J,Follow a perpendicular path across the mirror.
+s07-P141-18,Keep 3 units.,,,K,Join both distances to zero.
+s07-P141-19,Keep 3.,,,L,Repeat one fixed interval.
+s07-P141-20,Keep square meters.,,,O,Trace the boundary in linear units.
+s07-P141-21,Keep 11 units.,,,Q,Cover the shorter shared stretch.
+s07-P141-22,Keep 7.,,,M,Check all common factors.
+s07-P141-23,Keep 54.,,,N,Look for the first positive match.
+s07-P141-24,Keep the divisor.,,,T,Compare the repeating times.
