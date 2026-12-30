@@ -12,6 +12,14 @@ teacher_note: Reverse of the half slip. Print the matching question once on the 
 
 Corrected observation. Local solar noon on the ship. Accurate Greenwich clock 10:00 that same day.
 
-Position and reasoning ____________________
+Position and reasoning
 
-Separate eastward crossing • calendar change __________
+______________________________
+
+______________________________
+
+______________________________
+
+Separate eastward crossing • calendar change
+
+______________________________

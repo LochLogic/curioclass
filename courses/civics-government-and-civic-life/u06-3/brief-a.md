@@ -7,7 +7,7 @@ credit: ours
 ---
 # Report 5a
 
-How did the school setting affect students’ freedom to speak across Tinker and Hazelwood?
+School expression in Tinker and Hazelwood.
 
 Include a grid defining religion (both protections), assembly, press, petition and speech.
 
