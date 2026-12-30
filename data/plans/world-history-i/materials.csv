@@ -1,12 +1,12 @@
 material,made_day,used_days,kept_in,per,note
-parallel timeline,5,5 9 15 30 43 46 48,classroom wall,class,"the year's spine from day 5: a long strip, 350 BCE to 1800 CE, with new strips added as later units need them; on day 5 only 300 BCE to 600 CE is used; each lane card says who chose or who was forced, where our sheets tell us; units 1 and 2 added on days 15 and 30; Mali and the Yuan added as separate bands on day 43; reviewed on days 46 and 48"
+parallel timeline,5,5 9 15 30 43 45 46 48,classroom wall,class,"the year's spine from day 5: a long strip, 350 BCE to 1800 CE, with new strips added as later units need them; on day 5 only 300 BCE to 600 CE is used; each lane card says who chose or who was forced, where our sheets tell us; units 1 and 2 added on days 15 and 30; Mali and the Yuan added as separate bands on day 43; covered on day 45; reviewed on days 46 and 48"
 map-and-explain folder,42,42 43 44 45,folder,student,"the map on squared paper, its first version, the written feedback and the revision; collected after day 43, and after day 44 it stays with the teacher, scored as A2 after class on day 45"
-day 42 option sheets,42,42 43 44 46,folder,student,"courses/world-history-i/u03-4/sources-42a.md, 42b.md, 42d.md: Sources A to E, H and I, the option fact cards and locator lines, one sheet an option; kept to day 46"
+day 42 option sheets,42,42 43 44 46,folder,student,"courses/world-history-i/u03-4/sources-42a.md, 42b.md, 42d.md: Sources A to E and H to L, the option fact cards and locator lines, one sheet an option; kept to day 46"
 day 44 source sheet,44,44,folder,student,courses/world-history-i/u03-4/sources-44.md: Sources F and G for the discussion and claim
 day 45 source packet,45,45 46,teacher,student,"courses/world-history-i/u03-4/sources-45.md: reserved P1, P2, S and the goods cards on one sheet, F1 and F2 on separate cut-and-fold cards; collected at the end of day 45 and returned, open, on day 46"
 outline maps,42,45,teacher,student,"the A2b inset (East Africa and the Red Sea) and the A3 route map on the day 45 paper; printable outlines of West Africa, East Africa and the Indian Ocean, and Eurasia are still to draw (later.csv L55); days 42 to 44 use squared paper and the locator lines"
 Five words for power,31,31 32,folder,student,courses/world-history-i/u03-1/power-words.md In the section 3.1 pack.
-"Gold, salt and people",32,32 33,folder,student,courses/world-history-i/u03-1/gold-salt-people.md In the section 3.1 pack.
+"Gold, salt and people",32,32,folder,student,courses/world-history-i/u03-1/gold-salt-people.md In the section 3.1 pack.
 "Timbuktu: trade, rulers and books",33,33 34,folder,student,courses/world-history-i/u03-1/timbuktu.md In the section 3.1 pack.
 "Two coasts, two times",34,34,folder,student,courses/world-history-i/u03-1/two-coasts.md In the section 3.1 pack.
 Readiness cards 31,31,31,teacher,room,courses/world-history-i/u03-1/readiness-31.md Eight copies for the small group.
@@ -55,7 +55,7 @@ card of the five checks,11,11 12 13 14,classroom wall,class,"Origin, authority, 
 Four sources,12,12,folder,student,"A text, a map, an object and a building, two boxes on a side. Three checks are filled in for each and two are left. All pictures are our own drawings. The building box has a model and a diagram, the measured plan of a tower"
 Evidence packet,13,13,folder,student,"Six short sources with different views, A to F; F is the student's own map of day 10"
 Claim sheet,13,13 15,teacher,student,Side 1: the opening and the claim. Side 2: the list to check it against. Collected; back on day 15
-Unit 1 source sheet,14,14 15,teacher,student,"courses/world-history-i/u01-3/source-sheet.md U1 to U4, lines a to g and Model M. Reserved until day 14; one in large print"
+Unit 1 source sheet,14,14 15,teacher,student,"courses/world-history-i/u01-3/source-sheet.md U1 to U4 and lines a to g. Reserved until day 14; one in large print"
 Papers 1 to 4,14,14 15 18,teacher,student,"The unit check, each paper one sheet. Papers 1 and 2 go back on day 15, and Papers 3 and 4 on day 18"
 Second try 15 cards,15,15,teacher,small group,Four half sheets: checks on a source; keys for a map; lanes on a timeline; a question of your own. Twelve copies of each
 wall cards for the Maurya and the Ptolemies,15,15,classroom wall,class,Two cards for the parallel timeline. The Maurya card names Kalinga
@@ -98,7 +98,7 @@ unit 4 records,50,50 51 52 53 54 55 56 57 58 59 60 61 62 63,teacher file,room,Re
 sources 50,50,50 51 52 56 63,folder,student,The readings printed on the day 50 student page. Source sheet 50 is for display or enlarged text.
 sources 51,51,51 52 56 63,folder,student,The readings printed on the day 51 student page. Source sheet 51 is for display or enlarged text.
 sources 52,52,52 56 63,folder,student,The readings printed on the day 52 student page. Source sheet 52 is for display or enlarged text.
-sources 53,53,53 54 56 63,folder,student,The readings printed on the day 53 student page. Source sheet 53 is for display or enlarged text.
+sources 53,53,53 54 63,folder,student,The readings printed on the day 53 student page. Source sheet 53 is for display or enlarged text.
 sources 54,54,54 55 56 63,folder,student,The readings printed on the day 54 student page. Source sheet 54 is for display or enlarged text.
 sources 55,55,55 63,folder,student,The readings printed on the day 55 student page. Source sheet 55 is for display or enlarged text.
 sources 56,56,56 57 58 63,folder,student,The four readings on the back of the day 56 student page. Source sheet 56 is for display or enlarged text.
@@ -108,7 +108,7 @@ sources 59,59,59 60 63,folder,student,The readings printed on the day 59 student
 sources 60,60,60 63,folder,student,The readings printed on the day 60 student page. Source sheet 60 is for display or enlarged text.
 sources 61,61,61 63,folder,student,Use the source sheet on the day 61 student page. Keep the merchant clause on the separate master out of practice for the day 63 retry.
 locator 53,53,53 54,folder,student,Included on the two-sided student sheet. Do not duplicate.
-comparison 56,56,56 57 58 61 62,folder,student,"Side one of the day 56 student page. Written feedback day 57, revise day 58, return day 61, carry scores day 62."
+comparison 56,56,56 57 58 61 62,folder,student,"The day 56 student page, questions 1 to 4 on side one and 5 and 6 under the readings. Written feedback day 57, revise day 58, return day 61, carry scores day 62."
 repair-map 57,57,57,folder,student,Included on the two-sided student sheet. Do not duplicate.
 locator 57,57,57 59,folder,student,Included on the two-sided student sheet. Do not duplicate.
 timeline 57,57,57 59 61,folder,student,Use the unit timeline on the board. Each student copies the bands on answer paper and keeps them.
@@ -261,7 +261,7 @@ Unit 8 writing kit,110,110 111 112 113 114 115 116 117 118 119 120 121 122 123 1
 Unit 8 record,110,110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125,numbered folder,room,"Private record.md, class list and written feedback cues."
 Unit 8 family note,110,110,numbered folder,student,Print two per separate sheet. Cut before class and send one loose bilingual note home per student.
 Opening repairs,110,110 113 117,numbered folder,student,Use the returned readiness work from day 109. Recheck R3 and R4 before teaching.
-Unit 8 half slips,110,110 111 112 113 114 115 116 117 118 119 120 121 122 123,numbered folder,student,Pre-fold by number. Return each next day except E123 on day 125.
+Unit 8 half slips,110,110 111 112 113 114 115 116 117 118 119 120 121 122 123 125,numbered folder,student,Pre-fold by number. Return each next day except E123 on day 125. Preplace a fresh folded numbered slip on day 125.
 Unit 8 sources-110,110,110 113,numbered folder,student,courses/world-history-i/u08-1/sources-110.md. Keep folded until use.
 Unit 8 insert-110,110,110,numbered folder,student,courses/world-history-i/u08-1/insert-110.md. Keep folded until use.
 Unit 8 sources-111,111,111,numbered folder,student,courses/world-history-i/u08-1/sources-111.md. Keep folded until use.
@@ -285,13 +285,14 @@ Unit 8 insert-119,119,119,numbered folder,student,courses/world-history-i/u08-3/
 Unit 8 sources-120,120,120,numbered folder,student,courses/world-history-i/u08-3/sources-120.md. Keep folded until use.
 Unit 8 insert-120,120,120 121,numbered folder,student,"courses/world-history-i/u08-3/insert-120.md. Print two complete reverse panels per pair of slips. Check both before copying and fold closed. Return the marked original privately on day 121 for the comparison repair, then file it before retries."
 Unit 8 sources-121,121,121,numbered folder,student,courses/world-history-i/u08-3/sources-121.md. Keep folded until use.
-Unit 8 insert-121,121,121,numbered folder,student,courses/world-history-i/u08-3/insert-121.md. Print two complete reverse panels per pair of slips. Check both before copying and fold closed.
+Unit 8 insert-121,121,121 122,numbered folder,student,courses/world-history-i/u08-3/insert-121.md. Print two complete reverse panels per pair of slips. Check both before copying and fold closed. Return the saved numbered original privately on day 122.
 Revised comparison table,122,122 123 124 125,numbered folder,student,courses/world-history-i/u08-4/table-122.md. Written feedback day 123 before revision. Score revised work only on day 124.
-Unit 8 insert-122,122,122,numbered folder,student,courses/world-history-i/u08-4/insert-122.md. Keep folded until use.
-Unit 8 sources-123,123,123,numbered folder,student,courses/world-history-i/u08-4/sources-123.md. Keep folded until use.
-Unit 8 insert-123,123,123,numbered folder,student,courses/world-history-i/u08-4/insert-123.md. Keep folded until use.
-Unit 8 booklet-124,124,124 125,numbered folder,student,courses/world-history-i/u08-4/booklet-124.md. Keep folded until use.
-Unit 8 retry-125,125,125,numbered folder,student,courses/world-history-i/u08-4/retry-125.md. Keep folded until use.
+Unit 8 insert-122,122,122 123,numbered folder,student,"courses/world-history-i/u08-4/insert-122.md. Print two complete reverse panels per pair, long-edge duplex. Check both halves before copying and fold closed. Return the saved numbered original privately on day 123."
+Unit 8 sources-123,123,123,numbered folder,student,"courses/world-history-i/u08-4/sources-123.md. Keep folded until use. Reserve 30 Claim sheets backed with student pages in one ten-minute pre-unit session. With charts, keep all five selections and I in view during writing and retain individual dated notes for the timeline."
+Unit 8 insert-123,123,123 125,numbered folder,student,"courses/world-history-i/u08-4/insert-123.md. Print two complete reverse panels per pair, long-edge duplex. Check both halves before copying and fold closed. Return the saved numbered original privately on day 125."
+Unit 8 booklet-124,124,124 125,numbered folder,student,"courses/world-history-i/u08-4/booklet-124.md. Keep folded until use. Reserve 30 staged packets in two ten-minute pre-unit sessions with questions, individual blank covers, numbered paper and separate numbered Consequences sheets. Alternatively reveal five covered charts in stages with the same separate answers."
+Unit 8 retry-125,125,125,numbered folder,student,courses/world-history-i/u08-4/retry-125.md. Reserve 30 Repair rounds sets with student pages and individual opaque covers in one ten-minute pre-unit session. Cover both sides below the contrasts until independent work. Use one credited note and matching test by starred component and error. Mask foreman and market separately. Keep the silver sketch separate. On charts conceal Markets at different scales until the final silver minute.
 Revision feedback,123,123 125,numbered folder,student,Return privately with the comparison. Keep the claim with its writer.
-Unit 8 original responses,124,124 125,numbered folder,student,"Closed booklets, loose answer pages and returned evidence for individual revision."
-Unit 8 insert-116,117,117,numbered folder,student,"Day 117 corrections on the returned Silver network original from courses/world-history-i/u08-2/insert-116.md. No new copy. Keep map and feedback closed until sketch collection. Return the separate sketch on day 118. Retain the numbered original and unresolved E, P and L flags for day 125, round 3."
+Unit 8 original responses,124,124 125,numbered folder,student,Use separate numbered Consequences sheets. Collect before Shores and keep with closed packets for day 125.
+Unit 8 insert-116,117,117 125,numbered folder,student,"Day 117 corrections on the returned Silver network original from courses/world-history-i/u08-2/insert-116.md. No new copy. Keep map and feedback closed until sketch collection. Return the separate sketch on day 118. Retain the numbered original and unresolved E, P and L flags for day 125, round 3."
+Unit 8 section 8.4 room supplies,122,122 123 124 125,teacher cabinet,room,"Board and marker on 122, 123 and 125. Collating copier on 122 to 125 and adult stack cutter on 122, 123 and 125, or use the six-session reserve. Closed collection box on 124. Without copies or reserve, prepare paper charts, opaque covers and numbered writing sets over 36 ten-minute sessions before unit 8 as in the opener."
