@@ -9,7 +9,7 @@ credit: Curio Class. Sources credited in the text and course source list.
 
 Name ____________________
 
-Use Evidence. Write labeled notes on lined paper for 1 through 3 and a paragraph for 4.
+Use Evidence. On lined paper, label notes (1–3) and paragraph (4).
 
 **1.** [[s06-E1]]
 

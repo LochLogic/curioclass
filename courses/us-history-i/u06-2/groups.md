@@ -11,15 +11,17 @@ Invented for practice except the credited sources. Mark the key fact in the firs
 
 **School**
 
-**A** (1) A free academy enrolls residents only. (2) A public lab admits seniors only. *Check.* Compare the label with the entry rule.
+**School 1 (A, B and C).** [[s06-P109-25]]
+
+**A** (2) A public lab admits seniors only. *Check.* Compare the label with the entry rule.
 
 **Retry A.** [[s06-P109-5]]
 
-**B** (1) A May order expands admission. The register ends in April. (2) A funding decree has no payment record. *Check.* Separate legal change from measured recovery.
+**B** (2) A funding decree has no payment record. *Check.* Separate legal change from measured recovery.
 
 **Retry B.** [[s06-P109-6]]
 
-**C** (1) Two classes had unequal laboratory hours. (2) Only one section had tutors. *Check.* Examine preparation before inferring ability.
+**C** (2) Only one section had tutors. *Check.* Examine preparation before inferring ability.
 
 **Retry C.** [[s06-P109-7]]
 

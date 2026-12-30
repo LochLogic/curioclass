@@ -35,4 +35,4 @@ Use your three case notes and returned Evidence.
 
 **Retry O.** [[s06-P109-20]]
 
-**Citizenship fresh.** An adult applicant from France classified as white files a petition in 1895. The racial eligibility rule then included white applicants. (National Archives, Race, Nationality, and Reality.)
+**Citizenship fresh.** An eligible Danish-born man’s file holds only his 1894 declaration of intention to become a citizen. Consider which step is documented and whether final admission follows. (National Archives, Naturalization Records.)

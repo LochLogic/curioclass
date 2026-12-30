@@ -26,6 +26,8 @@ audience: teacher
 
 **P104-3.** Section 1 prioritizes presidential judgment about farming and grazing. Section 2 assumes individual selection with assigned substitutes. Together they favor federal ideas about individual agriculture. (K)
 
+**P104-4.** The offices support continuing administration at Rosebud, South Dakota. The listing establishes no particular vote or policy. (L)
+
 **P105-1.** Output rose. The claim that machines caused it needs evidence because longer hours could also raise output. (K)
 
 **P105-2.** Federal examples include the Bureau of Indian Affairs estimate of over 90 million acres lost from Native control or its report of divided ownership interests. Tribal examples include imposed parcel assignment or continuing treaty rights in the Nez Perce Tribe’s account. Accept one documented result with its source. Exclude predictions. (L)
@@ -44,9 +46,23 @@ audience: teacher
 
 **P107-3.** Elk’s tribal allegiance at birth failed the Court’s jurisdiction test. Treaty or statute offered other routes compatible with tribal membership. Wong’s US birth to settled nondiplomats conferred citizenship only on him. Unequal permit denials in Yick Wo violated protection for noncitizens. In 1890 the eligible European man could apply, women’s routes could depend on marriage and Chinese immigrant men and women faced the 1882 naturalization bar, separate from entry limits. For all these residents, including Mexican and Native residents, states owe lawful process before deprivation and equal protection. Citizenship alone cannot settle voting. (G, H, J, M, O)
 
+**P107-6.** Only that dormitory scheduled drills. Other schools’ practices are unknown. (N)
+
+**P107-7.** Leaving later could not change Elk’s tribal allegiance at birth under the Court’s jurisdiction test. (O)
+
+**P107-8.** Wong qualified at birth. His parents needed their own citizenship route. (J)
+
+**P107-9.** Each Native nation sets its membership rules. US citizenship can coexist with tribal citizenship. (M)
+
+**P107-10.** Noncitizens are persons. Loss of liberty requires due process and selective enforcement raises equal protection. (G)
+
+**P107-11.** Citizenship alone leaves the age requirement unproved. Citizens under 21 fall short. (H)
+
 **P109-1.** The three visitors praised the festival. Other opinions are unknown. (E)
 
 **P109-2.** Use the assigned letter’s key below. Credit its distinction with evidence from that retry only.
+
+**P109-25.** The charter establishes public status. The register restricts entry to residents. Eleven of seventeen entrants graduated three years later. (A)
 
 **P109-5.** No. The audition restricts entry despite free tuition. (A)
 
@@ -82,7 +98,7 @@ audience: teacher
 
 **P109-3.** Correct the selected link using an accurate detail and limit the inference to what it supports. For example, the comparison of signatures with the treaty requirement establishes a shortfall. (A, B, D, E, K, L, H)
 
-**P109-4.** Four working microscopes for ten pairs would prevent simultaneous use by every pair. Actual use is unknown. Three shows were scheduled, with completion unknown, or one spectator praised a scene without establishing consensus. A transfer was proposed. Approval and execution are unknown. The petitioner met the racial condition, but naturalization is unproved. Accept any supported inference and explicit limit for the assigned panel. (A, E, K, H)
+**P109-4.** Four working microscopes for ten pairs would prevent simultaneous use by every pair. Actual use is unknown. Three shows were scheduled, with completion unknown, or one spectator praised a scene without establishing consensus. A transfer was proposed. Approval and execution are unknown. The 1894 declaration records the applicant’s intention to become a citizen. The file cannot establish whether he completed naturalization. Accept any supported inference and explicit limit for the assigned panel. (A, E, K, H)
 
 **P103-5.** Miles questioned troop placement. Horn Cloud recalled capture near a ravine. Neither establishes that placement alone explains the killings. Using only Miles misses a survivor’s evidence. (N)
 

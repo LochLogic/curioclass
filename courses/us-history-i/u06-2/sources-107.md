@@ -35,4 +35,16 @@ California’s 1851 claims process cost some successful claimants land in legal 
 | Yick Wo | ___ | ___ | ___ |
 | Wong | ___ | ___ | ___ |
 
-**Correct one.** Narrow scope, check jurisdiction, identify whose birth, separate governments, trace duties or check voting rules.
+**Invented for practice.** Correct only your assigned claim in writing. Give a reason from the evidence.
+
+**N** [[s06-P107-6]]
+
+**O** [[s06-P107-7]]
+
+**J** [[s06-P107-8]]
+
+**M** [[s06-P107-9]]
+
+**G** [[s06-P107-10]]
+
+**H** [[s06-P107-11]]
