@@ -8,11 +8,11 @@ credit: ours
 
 # Two changing landscapes
 
-Name ___   Use separate paper for longer answers.
+Name ___   Continue on separate paper.
 
 ## Island
 
-Invented for practice. Clearing opens sunny ground. Grass P rises from 75 to 225 plants in six generations. Matched uncleared plots stay near 75. Inherited sun tolerance leads to more surviving offspring in cleared plots.
+Invented for practice. Clearing opens sunny ground. Grass P rises from 75 to 225 plants in six generations. Matched uncleared plots stay near 75. Sun tolerance is inherited. In cleared plots, sun-tolerant plants leave more surviving offspring than other plants.
 
 A sea channel closes over 600,000 years, separating shallow marine fish. Descendants differ genetically. Repeated controlled crosses produce fertile offspring within groups but never between groups.
 
@@ -30,27 +30,32 @@ Use three evidence rows. A. Judge whether clearing increased P. B. Judge whether
 
 D ___   E ___   F ___
 
+Private scores. Island ___/12   Valley ___/12   Speech ___/2   Total ___/26
+
+Priority ___   Private cue ____________________________
+
 ---
 
 ## Valley
 
 Invented for practice. Use your clean diagram here.
 
-Year 0. A stream stays in its channel. Trees grow on a dry terrace.
+Water levels and seedling counts were recorded once each year. Blank cells mean no report.
 
-Year 1. Beavers build a dam.
+| Year | Stream and terrace water | Terrace surface | Vegetation |
+|---|---|---|---|
+| 0 | Stream confined to channel | Dry ground | Living trees |
+| 1 | Beavers build a dam | | |
+| 2 | Slower flow, deep water at site T | New sediment at T | Dead trees at T |
+| 4 | High flow breaks dam open, water recedes | Bare deposits at T | |
+| 5 | | | Willow seedlings at T, none on old dry ground |
+| 8 | | | Young trees in patches at T |
 
-Year 2. Slower water floods the terrace. Sediment collects. Deeply flooded trees die. A nearby undammed reach gets similar rain without terrace flooding or new deposits.
-
-Year 4. High flow breaches the dam, breaking it open. Floodwater drains and exposes sediment.
-
-Year 5. Willow seedlings appear on new deposits instead of the old dry terrace.
-
-Year 8. Young trees form patches there. Water levels and seedling counts were recorded once each year.
+In year 2 a nearby undammed reach gets similar rain without terrace flooding or new deposits.
 
 **Channel test.** A barrier raises upstream water, slows flow and promotes sediment deposition.
 
-A. Challenge the claim that life never changes river conditions with a reciprocal model. B. Trace dam effects in time using field and channel evidence. C. Trace the effects back on trees and seedlings. D. Weigh rainfall alone against the comparison reach, allowing for site differences. E. Justify one evidence limit. F. Suggest a further test. G. Explain the natural-law assumption behind the channel comparison.
+A. Challenge the claim that life never changes river conditions with a reciprocal model. B. Trace dam effects in time using field and channel evidence. C. Explain how water changes could account for tree deaths and exposed deposits, and how those deposits could affect seedlings. D. Weigh rainfall alone against the comparison reach, allowing for site differences. E. Justify one evidence limit. F. Suggest a further test. G. Explain the natural-law assumption behind the channel comparison.
 
 {tall}
 
