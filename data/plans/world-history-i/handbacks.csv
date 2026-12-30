@@ -136,10 +136,10 @@ from_day,to_day,what,where,minutes,error,note
 46,49,s03-P46-1-v2 s03-P46-2-v2,feedback,0,,Return both written tasks with the day 46 exit in the opening packet.
 50,51,s04-X50a s04-X50b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
 51,52,s04-X51a s04-X51b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-52,53,s04-X52a s04-X52b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-53,54,s04-X53a s04-X53b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-54,55,s04-X54a s04-X54b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-55,56,s04-X55,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
+52,53,s04-X52a s04-X52b,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
+53,54,s04-X53a s04-X53b,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
+54,55,s04-X54a s04-X54b,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
+55,56,s04-X55,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
 56,57,s04-X56a s04-X56b,On your own,5,,"Private return and one contrast. Return at opening, repair during individual work."
 57,58,s04-X57a s04-X57b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
 58,59,s04-X58a s04-X58b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
