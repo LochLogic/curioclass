@@ -171,7 +171,7 @@ s03-X16,Visitors count visits by hour to schedule helpers. A noon visitor might 
 s03-E1,"Label and Folds. A 3, B 6, C 9, D 12, E 15, F 18.",,,B,Check vocabulary and reading first. Mark only this missed feature.
 s03-E2,"Brush width and Number of brushes, by ones. Narrow 7, Medium 4, Wide 2. Which width was most common? We grouped by width, counted each pile and entered the totals. Everyone likes Narrow best.",,,E,Check vocabulary and reading first. Mark only this missed feature.
 s03-E2,"Brush width and Number of brushes, by ones. Narrow 7, Medium 4, Wide 2. Which width was most common? We made a chart. Narrow was most common.",,,D,Check vocabulary and reading first. Mark only this missed feature.
-s03-R2,"Tile shape and Number of tiles, by ones. Round 2, Square 6. Which shape was most common? We grouped by shape, counted each pile and entered the totals. Everyone likes Square best.",,,E,Check vocabulary and reading first. Mark only this missed feature.
+s03-R2,"Tile shape and Number of tiles, by ones. Round 2, Square 6. Which shape was most common? We grouped and counted by shape, entered Round 2 and still need to enter Square 6. Everyone likes Square best.",,,E,Check vocabulary and reading first. Mark only this missed feature.
 s03-R2,"Tile shape and Number of tiles, by ones. Round 2, Square 6. Which shape was most common? We made a chart. Square was most common.",,,D,Check vocabulary and reading first. Mark only this missed feature.
 s03-E3,The repair crew counts requests by object to plan parts. Someone benefits. People bringing clocks may wait longer with fewer clock parts.,,,F,Check vocabulary and reading first. Mark only this missed feature.
 s03-E3,The repair crew counts requests by object to plan parts. A visitor might get a toy fixed sooner with more toy parts. Another visitor might get a toy fixed sooner too.,,,G,Check vocabulary and reading first. Mark only this missed feature.
@@ -202,7 +202,7 @@ s03-P14-9,Its count doubles when each space stands for two.,,,C,Check the readin
 s03-P15-1,Nothing remains.,,,,Check the reading first. Use the practice cue and retest the missed step.
 s03-P15-2,Say tray.,,,,Check the reading first. Use the practice cue and retest the missed step.
 s03-P15-3,Pages.,,,E,Check the reading first. Use the practice cue and retest the missed step.
-s03-P15-4,Three and then five.,,,C,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-4,Three and then nine.,,,C,Check the reading first. Use the practice cue and retest the missed step.
 s03-P15-5,Which kind leads? Stories lead with five. Likes are unknown.,,,D,Check the reading first. Use the practice cue and retest the missed step.
 s03-P15-6,Stories cost most because we have more of them.,,,E,Check the reading first. Use the practice cue and retest the missed step.
 s03-P15-7,Good job.,,,,Check the reading first. Use the practice cue and retest the missed step.
@@ -221,7 +221,7 @@ s03-P16-10,The gate serves only the busiest path.,,,E,Check the reading first. U
 s03-P16-11,Just say which kind led.,,,D,Check the reading first. Use the practice cue and retest the missed step.
 s03-P16-12,The leading kind is the favorite.,,,E,Check the reading first. Use the practice cue and retest the missed step.
 s03-P18-1,A line.,,,,Check the reading first. Use the practice cue and retest the missed step.
-s03-P18-2,"41 leaf 34, then 43 leaf 38.",,,B,Check the reading first. Use the practice cue and retest the missed step.
+s03-P18-2,"41 leaf 37, then 43 leaf 33.",,,B,Check the reading first. Use the practice cue and retest the missed step.
 s03-P18-3,Blue ends at seven.,,,C,Check the reading first. Use the practice cue and retest the missed step.
 s03-P18-4,The leading color is the favorite.,,,E,Check the reading first. Use the practice cue and retest the missed step.
 s03-P18-5,People benefit.,,,F,Check the reading first. Use the practice cue and retest the missed step.

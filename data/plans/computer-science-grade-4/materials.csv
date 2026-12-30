@@ -33,11 +33,11 @@ returned check pictures,7,7,numbered folder,student,Completed day 5 Picture tria
 tray card,12,12 13,numbered folder,student,Put the repair card on the front and the covered Exit box on the back. Return privately with the slip.,no
 retry slip,12,12 13,numbered folder,student,Half slip for the weaving comparison. Give back with the Exit box in the day 13 return minute.,no
 data folder,13,13 14 15 16 17 18,coded folder,student,"Work code, pencil, notebook, scraps and graph paper. Give large print or tactile strips as needed.",no
-data record,13,13 14 15 16 17 18,teacher file,room,Keep keys separate. Carry results privately to day 24.,no
+data record,13,13 14 15 16 17 18 24,teacher file,room,"Keep keys separate. Read privately beside day 24 work, unscored.",no
 library note,13,13,coded folder,student,Send both languages.,no
 table station,13,13 14 15 17 18,classroom,pair,Stage separate local files. Use ruled paper if unavailable.,no
-book cards,13,13 14 15 18,table tray,pair,Use a shared twelve-row paper table for actual or invented books. Stage a covered sorted copy at each short station. Save cards and sorted rows.,no
-rack sheet,13,13 18,coded folder,student,Save the leaf records for repair.,no
+book cards,13,13 14 15 18,table tray,pair,Make a shared paper table. Stage a covered sorted copy at each station. Save cards and sorted rows. Show changed editions separately on days 15 and 18.,no
+rack sheet,13,13 18,coded folder,student,Keep Print rack for coaching only. Cover it for the new leaf cards on My repair trail.,no
 data models,13,13 14 15 18,display folder,room,Reveal one example at a time. Cover before individual work.,no
 data slips,13,13 14 15 16 17 18,coded folder,student,Issue only today’s half slip and matching evidence. Return privately.,no
 button sheet,14,14,coded folder,student,List and swapped labels.,no
@@ -46,6 +46,6 @@ library report,15,15 17 18,coded folder,student,Retain revised copy for unscored
 case panels,16,16 18,coded folder,student,Pass seated. Reuse school and park for repairs.,no
 case table,16,16,coded folder,student,Use both voices. Include the notice board.,no
 check sheets,17,17 18,coded folder,student,Two sides for table and report. Keep the separate case sealed if deferred.,no
-repair trail,18,18,coded folder,student,Use the checklist only after collection. Clear before retries.,no
-retry panels,18,18 19,coded folder,student,"Give only assigned features. Use the blank Tile count grid for chart work or the labeled chart without a finding for words alone. Without copies stage all three unkeyed sources together, keeping the finished chart private. Return before day 19.",no
+repair trail,18,18,coded folder,student,Use the checklist after collection. Each circle assigns a Park repair and the matching Fair desk field. Clear practice before retries.,no
+retry panels,18,18 19,coded folder,student,"Give only assigned features. Use the blank Tile count grid for chart work or the labeled chart without a finding for words alone. Without copies stage all three unkeyed sources together, keeping the finished chart private. Return in day 19 practice.",no
 book repair panel,16,16,display folder,room,"Teacher display of book headings, mixed step cards and claims for the two repair rounds.",no
