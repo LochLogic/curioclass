@@ -14,7 +14,7 @@ credit: Curio Class. Sources credited in the text and course source list.
 *Curio Class summary of public-domain opinions (National Archives, no editorial notes) and paraphrase of Library of Virginia.*
 
 **Chain.** Wealth is the value of what someone owns minus debts at a particular time. Earnings are a flow of income.  
-*Curio Class paraphrase of federal tax statistics.*
+*Curio Class paraphrases of federal tax statistics on net worth and the Federal Reserve Bank of St. Louis on income.*
 
 Crowded rooms → less individual instruction
 

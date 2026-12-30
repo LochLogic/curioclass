@@ -18,25 +18,31 @@ audience: teacher
 
 **P98-2.** Twelve Southern states, 1877 to 1950. (Q)
 
+**P98-9.** Only 1880 fits the period from 1877 to 1950. The 1960 event comes later. (Q)
+
 **P98-3.** The study documents regional intimidation. Hill separately reports pressure to abandon public activity. His earlier experience illustrates a mechanism outside the study period and cannot represent every case. (Q)
+
+**P99-6.** US Supreme Court, 1954, public schools. (B)
 
 **P99-1.** Flooding could have blocked deliveries. Timing alone leaves other causes open. Accept any plausible link, including effects on customers or production. (B)
 
 **P99-2.** Crowded rooms. Less individual attention is inferred. (C)
 
-**P99-3.** Some pupils lacked books. Less practice could weaken preparation and narrow job choices. Lower pay could leave less to save for a child’s school supplies. Only the shortage is documented. Accept another plausible link to the next generation’s schooling. (C)
+**P99-3.** Some pupils lacked books. Less practice could weaken preparation and narrow job choices. Lower pay could leave less to save for a child’s school supplies. Only the shortage is documented. Start with a shortage or secondhand books. Justify the links through preparation, jobs and savings to the next generation’s schooling. Mark all effects as inferences, including any claim that used books might be outdated. (C)
 
-**P100-1.** Former pupils gave money to the school fund. (D)
+**P100-1.** Former pupils gave $12 for books, so the school drew on private support beyond official funding. Accept the repair gift too. (D)
 
-**P100-2.** The speaker describes smiling while feeling pain. (E)
+**P100-2.** The speaker describes smiling while feeling pain. Another contrast is the mask’s grin and its deception. Accept any supported contrast between appearance and hidden experience or intent. (E)
 
-**P100-3.** The storyteller reports a social circle’s defense of its membership, exposing disagreement over skin shade. Dunbar’s collective speaker reveals concealed pain from inside the group. (E)
+**P100-3.** The storyteller reports the club’s defense of its membership rules, exposing disagreement over skin shade. Dunbar’s collective speaker reveals concealed pain from within. Another reading contrasts the distance in “declared” with the direct admission of concealment in “we.” Accept any supported comparison that identifies an experience, a narrative choice and the collective voice. (E)
 
 **P101-1.** Strike “everyone agreed.” Publication alone cannot document agreement. (E)
 
 **P101-2.** April 4, 1885. It disputed the extent of library rejection. (E)
 
 **P101-3.** Huck destroys a letter that could betray Jim. Hartford questioned widespread library rejection. In 2000 critics opposed required reading because of harmful language. The story records neither library decisions nor readers’ responses, so it cannot settle either dispute. (I)
+
+**P98-5.** They can pool resources to help each other but lack permission to hold the meeting. (A)
 
 **P98-6.** No. Without an invitation the trainee fails the workshop’s admission rule. Accept equivalent reasoning. (A)
 
@@ -48,15 +54,15 @@ audience: teacher
 
 Read only the assigned invented case. Keep P101-9 and P101-10 for the day 102 handback. Accept equivalent reasoning.
 
-**P97-6.** The mill limits access to skilled work even after emancipation. (A)
+**P97-6.** The manager blocks freed workers from operating looms by denying the training required for that job. (A)
 
-**P98-7.** They have a clinic but still lack town water. (A)
+**P98-7.** They built a clinic. That does not establish equal access because the town still denies them water service. (A)
 
 **P98-8.** No. The visitor fails the residency rule. (A)
 
 **P99-5.** People might avoid jury service. Repeated threats or official tolerance across counties suggest a pattern. (Q)
 
-**P100-8.** Later enrollment rolls could show who attended or registered. (B)
+**P100-8.** Dated enrollment rolls could show whether women registered after the rule changed. Attendance would require a separate record. (B)
 
 **P100-9.** No. The walk-in fails the appointment requirement. (A)
 
@@ -82,6 +88,6 @@ Read each first case aloud. Give feedback before reading its retry.
 
 **Key.** One. All three papers reprint the same writer’s judgment.
 
-**P101-10 (E), retry.** Invented for practice. Four catalogs quote one buyer’s praise. How many independent buyers praised the work in this evidence? Why?
+**P101-10 (E), retry.** Invented for practice. Four catalogs cite praise for a book. A cites buyer Ada Bell’s May 3 letter. B cites A. C cites buyer Ada Bell’s May 3 letter. D cites C. How many independent buyer responses does this establish? Which attribution details show that?
 
-**Key.** One buyer supplied all four quotations.
+**Key.** One. Both pairs of citations lead to Ada Bell’s May 3 letter.
