@@ -8,7 +8,7 @@ credit: ours
 
 # Section 2.2. Which measurements tell us about attraction?
 
-Before day 19 prepare six sets of decision cards. Check every proposed method. On the preceding day verify stock sheets, glove compatibility, allergies including foods and latex, ventilation, eyewash, disposal and calibrated volumes. Test the cleanup schedule. If any check fails use Coin watch or Overflow log. Keep supplied records separate. Leave collection credit open until supervised work occurs.
+Before day 19 prepare six sets of decision cards. Check every proposed method. On the preceding day verify stock sheets, glove compatibility, allergies including foods and latex, ventilation, eyewash, disposal and calibrated volumes. Test the cleanup schedule. If a check fails or a 45-minute day needs repair, use Coin watch or Overflow log only. Keep supplied records separate. Schedule owed collection at the next approved supervised practical sitting.
 
 ## Wet work
 
@@ -20,7 +20,14 @@ Secure waste first. Clean surfaces and gear with approved supplies and use a ret
 
 ## Evidence
 
-Surface tension tends to shrink the surface. Counts also depend on delivery and the coin. Mark missed starts and failed resets. Preserve unfinished watches. Compare only matched rows. Use the layered sequence for eight minutes on day 23. For day 24 copy a reference insert into every folder before class. Include labeled class rows and flags, bottle composition, the dated change and reason, the solid chart and frames, property records and account headings. A substitute opens this pocket first. Keep individual work closed until sorting and exits concealed until release. Give each account a written cue before day 25.
+Before the section allow two minutes to rule these private columns on the class roster.
+
+| Student ID | Station and trial ID | Action observed | Owed collection by day |
+|---|---|---|---|
+
+Record each student once. On day 20 note live edge judgments as time permits. On each day 21 run visit six stations for 15 seconds each including logging, leaving 30 seconds to move. Watch the rotating dispenser control height. Skip recorded students. Safety comes first. Flag failed or missed turns for supervised replacement. Never display or distribute this roster.
+
+Surface tension tends to shrink the surface. Delivery and coin affect counts. Flag missed starts and failed resets, retain unfinished watches and compare matched rows. Use the layered sequence for eight minutes on day 23. For day 24 copy a reference insert into every folder before class. Include labeled class rows and flags, bottle composition, the dated change and reason, the solid chart and frames, property records and account headings. A substitute opens this pocket first. Keep individual work closed until sorting and exits concealed until release. Give each account a written cue before day 25.
 
 ## Access and return
 
