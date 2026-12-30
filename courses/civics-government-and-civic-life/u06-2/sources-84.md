@@ -19,9 +19,17 @@ C • The 1965 Voting Rights Act authorized federal action against discriminator
 
 *Curio Class summary • Congress, Voting Rights Act, public domain, via National Archives.*
 
+D • In a 1966 opinion, the Supreme Court reported that South Carolina had asked it to block enforcement of parts of the Voting Rights Act.
+
+*Curio Class summary • US Supreme Court, South Carolina v. Katzenbach, p. 307, public domain.*
+
+Use short notes and source letters. Mark what remains unknown.
+
 | Date or period | Law | Expressed view | Implementation | Source |
 | --- | --- | --- | --- | --- |
 | Earlier | ____ | ____ | ____ | ____ |
 | Later | ____ | ____ | ____ | ____ |
 
 Change ______ Possible cause ______ Continuity ______ Rival explanation ______
+
+In your notebook, compare B and C with D. Cite dates and explain the limits of your evidence.

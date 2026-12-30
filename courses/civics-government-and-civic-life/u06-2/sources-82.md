@@ -19,9 +19,9 @@ In 1963 Birmingham protesters boycotted downtown stores and held lunch-counter s
 
 *Curio Class paraphrase • National Park Service, Birmingham Civil Rights National Monument.*
 
-Civil Rights Act (1964). Title II barred racial segregation at covered public accommodations such as restaurants. Title VII barred discrimination in covered employment, including discrimination based on race or sex.
+Civil Rights Act (1964). Title II barred racial segregation at covered public accommodations, including restaurants. Title VII barred race and sex discrimination in covered employment.
 
-*Curio Class paraphrase • National Archives, Civil Rights Act history.*
+*Curio Class paraphrases • National Archives history, Justice Department (Title II), EEOC timeline (1964, Title VII).*
 
 Amzie Moore wanted Black voters to elect responsive officials. Organizers worked on voter registration in rural communities.
 
