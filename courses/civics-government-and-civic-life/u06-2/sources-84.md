@@ -7,17 +7,27 @@ credit: ours
 ---
 # Whose view can we trace?
 
-A • Movement history. Amzie Moore argued for Black voting power to elect responsive representatives. The Student Nonviolent Coordinating Committee describes registration work with rural communities. This retrospective account gives an organizing aim.
+A • Amzie Moore argued for Black voting power to elect responsive representatives. Organizers worked on voter registration with rural communities.
 
-B • National Archives historical account. The Fifteenth Amendment barred racial denial in 1870. Registration barriers continued. In 1965 state troopers attacked peaceful marchers at Selma. National attention helped move the President and Congress toward stronger voting legislation. The account links pressure to a public response.
+*Curio Class paraphrase • Student Nonviolent Coordinating Committee history project, Voting Rights.*
 
-C • The 1965 Voting Rights Act authorized federal action against discriminatory voting barriers. The enacted law records an institutional commitment. It does not record a survey.
+B • The Fifteenth Amendment barred racial voting denial in 1870. Many southern states later used discriminatory rules to block Black voters. In 1965 state troopers attacked peaceful marchers at Selma. National attention helped move the President and Congress toward stronger voting legislation.
 
-Curio Class summaries. Trace the campaign, historical explanation and statute separately.
+*Curio Class paraphrases • National Archives, Voting Rights Act history and Congress and the Voting Rights Act of 1965 (attack date).*
+
+C • The 1965 Voting Rights Act authorized federal action against discriminatory voting barriers.
+
+*Curio Class summary • Congress, Voting Rights Act, public domain, via National Archives.*
+
+D • In a 1966 opinion, the Supreme Court reported that South Carolina had asked it to block enforcement of parts of the Voting Rights Act.
+
+*Curio Class summary • US Supreme Court, South Carolina v. Katzenbach, p. 307, public domain.*
+
+Use short notes and source letters. Mark what remains unknown.
 
 | Date or period | Law | Expressed view | Implementation | Source |
 | --- | --- | --- | --- | --- |
-| Earlier | ____ | ____ | ____ | ____ |
-| Later | ____ | ____ | ____ | ____ |
+| Earlier | ____________<br>____________ | ____________<br>____________ | ____________<br>____________ | ____ |
+| Later | ____________<br>____________ | ____________<br>____________ | ____________<br>____________ | ____ |
 
-Change ______ Possible cause ______ Continuity ______ Rival explanation ______
+In your notebook, name a change, a possible cause, a continuity and a rival explanation. Compare B and C with D by date.

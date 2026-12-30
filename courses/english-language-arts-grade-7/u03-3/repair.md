@@ -7,26 +7,76 @@ credit: ours
 ---
 # Use one assigned strip
 
-**A** Rowan 8, last sentence. Explain distance here.
+**A**   Folder number ________
 
-My decision and reason __________________________________
+Rowan 8, last sentence. Explain distance here.
 
-**B** Arden 8, sentence 3. Explain the effect of pause.
+My decision and reason
 
-My decision and reason __________________________________
+_____________________________________________
 
-**D** Arden 8, sentence 3. Use the role of pause.
+_____________________________________________
 
-My decision and reason __________________________________
+---
 
-**V** Rowan 8, sentence 3. How far does the part in epidemic help?
+**B**   Folder number ________
 
-My decision and reason __________________________________
+Arden 8, sentence 3. Explain the effect of pause.
 
-**F** Rowan 8, last sentence. Locate immense in the entry. Give its sound, class and sense.
+My decision and reason
 
-My decision and reason __________________________________
+_____________________________________________
 
-**G** Rowan 8, last sentence. Record a guess for immense before opening the fold. Then check it against the entry and sentence.
+_____________________________________________
 
-My decision and reason __________________________________
+---
+
+**D**   Folder number ________
+
+Arden 8, sentence 3. Use the role of pause.
+
+My decision and reason
+
+_____________________________________________
+
+_____________________________________________
+
+<div style="break-before: page"></div>
+
+**V**   Folder number ________
+
+Rowan 8, sentence 3. How far does the part in epidemic help?
+
+My decision and reason
+
+_____________________________________________
+
+_____________________________________________
+
+---
+
+**F**   Folder number ________
+
+Rowan 8, last sentence. Locate immense in the entry. Give its sound, class and sense.
+
+My decision and reason
+
+_____________________________________________
+
+_____________________________________________
+
+---
+
+**G**   Folder number ________
+
+Rowan 8, last sentence. Record a guess for immense before opening the fold. Then check it against the entry and sentence.
+
+First guess in ink
+
+_____________________________________________
+
+My decision and reason
+
+_____________________________________________
+
+_____________________________________________

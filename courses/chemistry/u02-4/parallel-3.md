@@ -10,7 +10,7 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Two positive beads are trapped at separate sites inside a rigid cage. What can these two charges do when the cage is squeezed?
+Invented for practice. Two positive beads are trapped at separate sites inside a rigid cage. Explain how the beads interact as the cage is squeezed, including whether their nuclei must touch and whether either bead can carry charge across the cage.
 
 ~~~
 → | [+]     [+] | ←
