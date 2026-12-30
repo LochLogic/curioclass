@@ -32,7 +32,7 @@ Group 1 sheet,90,90,folder,room,"courses/us-history-i/u05-4/group-1.md; the caus
 Group 2 sheet,90,90,folder,room,"courses/us-history-i/u05-4/group-2.md; emancipation; group work on side 1, second try on side 2; one a student in the group"
 Group 3 sheet,90,90,folder,room,"courses/us-history-i/u05-4/group-3.md; how Reconstruction ended; group work on side 1, second try on side 2; one a student in the group"
 Group 4 sheet,90,90,folder,room,"courses/us-history-i/u05-4/group-4.md; for students with no letter; group work on side 1, second try on side 2; one a student in the group"
-unit 5 readiness check,71,71,teacher,student,"courses/us-history-i/u05-1/readiness.md; one sheet, ten minutes"
+unit 5 readiness check,71,71 78,teacher,student,"courses/us-history-i/u05-1/readiness.md; one sheet, ten minutes"
 day 72 sources,72,72 76,folder,student,courses/us-history-i/u05-1/sources-72.md; section 5.1 pack
 day 73 sources,73,73 76,folder,student,courses/us-history-i/u05-1/sources-73.md; section 5.1 pack
 day 74 sources,74,74 76,folder,student,courses/us-history-i/u05-1/sources-74.md; section 5.1 pack
@@ -212,7 +212,7 @@ unit 4 paper supplies,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 6
 unit 4 question board,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69,wall,room,Cover prompts before assessment. Use hand copies without a projector.
 unit 4 family note,51,51,home,student,English and Spanish.
 resistance analysis,63,63 64 65 68 70 71,private folder,student,"Keep the numbered draft with its copied sources-64 feedback area and priority. Return written feedback day 65, revise day 68, score day 70 and return day 71."
-reform paper,56,56 57 61 65 66 67 68 69 70 71,private folder,student,"Feedback on 67, revision on 69. Paired writers keep the full draft for ELA day 70. History holds only the numbered note with excerpts for private return on 71. Score the one final submission after ELA day 75 and return comments on 78. History alone submits on 69 for results on 72."
+reform paper,56,56 57 61 65 66 67 68 69 70 71 78,private folder,student,"Feedback on 67, revision on 69. Paired writers keep the full draft for ELA day 70. History holds only the numbered note with excerpts for private return on 71. Score the one final submission after ELA day 75 and return comments on 78. History alone submits on 69 for results on 72."
 assessment paper,70,70 71,teacher file,student,Fresh student page plus separate unseen insert. Stage fresh reflection paper for the four minutes after collection if the display stays covered.
 process cue,69,69 70 71,private folder,student,"Folded process note, no content before the assessment."
 day 54 return,54,54 55,private folder,student,The completed numbered s04-X54 with ticket-54 4.1 on the back. Return this same slip for the pressure and accusation repair on day 55. No new copy.

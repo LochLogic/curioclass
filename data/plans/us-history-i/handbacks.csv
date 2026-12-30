@@ -1,7 +1,7 @@
 from_day,to_day,what,where,minutes,error,note
 71,72,s05-R1,own,5,A,"readiness gap 1: case A on Second try 72 in the small group; for more than eight, the warm-up does it with the class"
-71,73,s05-R2,own,5,B,readiness gap 2: case B on Second try 73 in the small group
-71,78,s05-R1 s05-R2,warm-up,5,C,the ss5-civil-war retrieval task opened at the readiness check
+71,73,s05-R2,own,5,B,"readiness gap 2: case B on Second try 73 in the small group; for more than eight, the warm-up does it with the class"
+71,78,s05-R1 s05-R2,warm-up,5,C,questions 1 and 2 rechecked for two minutes before s05-P78-1
 71,85,s05-R3,teach,5,F,"readiness gap 3, reasked on day 83: the three amendments in their own words, then Second try 85"
 71,86,s05-R4,own,0,Z,"readiness gap 4, reasked on day 83: case Z on Second try 86, a right and its enforcement"
 78,79,s05-X78,warm-up,5,C,"if more than a third miss the Proclamation's reach, the warm-up and first five minutes repair it"
@@ -165,7 +165,7 @@ from_day,to_day,what,where,minutes,error,note
 64,68,resistance draft,On your own,8,,Revise before scoring on day 70.
 69,71,s04-X69,Warm-up,1,V,Return with paper feedback and the check.
 70,71,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6 s04-E7 s04-E8 s04-E9 s04-E10 s04-E11 s04-E12 s04-E13 s04-E14 s04-E15 s04-E16 s04-E17 s04-E18,Groups,15,,Return privately in opening. Run three five-minute rounds in four parallel groups by priority. Paper result pending until final reading.
-71,72,s04-X71,Together,2,AD,Requested sentence comparison minutes two and three. Return the actual correction and evidence with prompt. Cite a detail and justify the correction. Check privately after readiness practice during circulation. Keep hook and cotton retrieval. Receiving page needs alignment.
+71,72,s04-X71,Together,2,AD,Requested sentence comparison minutes two and three. Return the actual correction and evidence with prompt. Cite a detail and justify the correction. Check privately after readiness practice during circulation. Keep hook and cotton retrieval.
 57,58,s04-X57,On your own,5,D,"L or D. Minutes 1 to 5. One changed retry per flagged reader, priority first. L separate planting from cleaning. D explain what a missing shipment costs a mill. Join dated annotations immediately afterward. Compare privately in minute 5."
 58,59,s04-X58,On your own,5,C,"I or C. Minutes 2 to 6. One changed retry per flagged reader, priority first. I test a later sale inside Georgia. C use the other emancipation chronology to challenge universal growth. Join financing and repayment annotations immediately afterward. Compare privately in minute 6. Everyone completes or checks the loan trace in minute 7."
 59,60,s04-X59,On your own,5,D,"N or D. Minutes 1 to 5. One changed retry per flagged reader, priority first. N use certificate 8 in opener 4.3 to distinguish whose life is insured from which holder could collect after a covered death. D trace how a Louisiana crop failure could threaten Northern repayment. End with private comparison."
@@ -180,8 +180,8 @@ from_day,to_day,what,where,minutes,error,note
 67,68,s04-X67,On your own,5,F,Minutes 10 to 14 after revision and collection. F identifies the signed requests as petitions and tests whether they prove shared aims using both demands. One changed retry per flagged writer. Check privately and carry unresolved letters to day 71.
 68,69,s04-X68,On your own,5,B,Minutes 1 to 5 of finishing. B compares quitting with compelled labor or X tests equal opportunity against training exclusion. One changed retry per flagged writer. Check privately and carry unresolved letters to day 71.
 69,71,s04-X69,On your own,5,V,"Paper feedback, minutes 11 to 15, any route. Identify a detail and explain how it changes or supports the reform connection. Check privately."
-71,72,s04-E18 history-only result,Together,1,,History alone. Request minute four of sentence comparison for private reading of the result from the folder. No resubmission. Receiving page needs alignment.
-71,78,s04-E18 paired final comments,Pairs,2,,Paired calendar only. Replace two minutes of paired timeline practice with private reading after three marking evenings following writing day 75. No resubmission. Receiving page needs alignment.
+71,72,s04-E18 history-only result,Together,1,,History alone. Request minute four of sentence comparison for private reading of the result from the folder. No resubmission.
+71,78,s04-E18 paired final comments,Pairs,2,,Paired calendar only. Replace two minutes of paired timeline practice with private reading after three marking evenings following writing day 75. No resubmission.
 93,96,C2-E1 C2-E2 C2-E3 C2-E4 C2-E5,warm-up,1,,Return the sheet with the five short responses in the numbered folder. Use the priority cue in Groups.
 94,96,C2-E6,warm-up,1,,Return the sheet with the plan and argument in the numbered folder. Use the priority cue in Groups.
 95,96,C2-E7 C2-E8,warm-up,1,,"Return the sheet with the questions, notes and critique in the numbered folder. Use the priority cue in Groups."
@@ -204,6 +204,6 @@ from_day,to_day,what,where,minutes,error,note
 109,110,s06-X109,Warm-up,1,,Return at opening. Return with a private five-minute folder retry on day-school entry for repeat misses. Preserve the opening retrieval.
 108,109,s06-E1 s06-E2 s06-E3 s06-E4 s06-E5,Groups,10,,Return in first five opening minutes. Repair one priority in parallel. Include outstanding G or H from 107.
 107,109,s06-X107,Warm-up,1,,Assign unresolved voting or protection needs to the citizenship group with the paper.
-71,72,s04-X69 follow-up,Together,1,V,"Requested sentence comparison minute one, separate from AD and results. Return a different marked inquiry detail privately. Explain its effect on the reform link. Check privately during circulation after readiness practice. Receiving page needs alignment."
+71,72,s04-X69 follow-up,Together,1,V,"Requested sentence comparison minute one, separate from AD and results. Return a different marked inquiry detail privately. Explain its effect on the reform link. Check privately during circulation after readiness practice."
 97,102,s06-P97-1,Warm-up,5,,"Return Rules and participation with the removal map and marked explanations. If deferred, use the preceding three minutes for retrieval. Check explanations and repair the boundary and governing nation (Cherokee Nation) before the treaty. Keep for 104."
 98,99,s06-X98,On your own,2,,Weak prediction group in minutes 4 to 5 or 9 to 10 with late tickets. Test a further change beyond attendance. Give Q writers only a written prediction cue.
