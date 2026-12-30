@@ -1398,13 +1398,13 @@ s17-X396,A dent.,,,A,Connect the dent to yielding under the puppet.
 s17-X397,I want that one.,,,C,Left with relevant position evidence.
 s17-X385,No result marked. Pip said so.,,,B,"Cover the choice, check wood and uncover. Switch to rubber."
 s17-X389,"Yes, I trust Pip.",,,B,"Cover the choice, check wood and uncover. Switch to rubber."
-s17-I3a,ridged only.,,,A,Link short travel to keeping the box near its place. Accept comparison or clear gesture with words. At 5 and 6 use both tries.
+s17-I3a,ridged only.,,,A,Link the observed travel to how well the liner keeps the box in place. Accept reduced movement or failure to stop movement completely when supported by the record. Accept comparison or clear gesture with words. At 5 and 6 use both tries.
 s17-I4a,I like the strap.,,,C,"Choice of strap supported by load evidence. Accept a clear implied choice. Separately observe SI Argue in this same reply, stance with reason even if a data error cost the science mark. No second penalty for one missing reason. At 5 and 6 use two details."
 s17-I4a,You picked string.,,,D,Reply before the relay. Switch speakers on rubber.
-s17-I3b,dotted only.,,,A,Link short travel to keeping the box near its place. Accept comparison or clear gesture with words. At 5 and 6 use both tries.
+s17-I3b,dotted only.,,,A,Link the observed travel to how well the liner keeps the box in place. Accept reduced movement or failure to stop movement completely when supported by the record. Accept comparison or clear gesture with words. At 5 and 6 use both tries.
 s17-I4b,I like the cord.,,,C,"Choice of cord supported by load evidence. Accept a clear implied choice. Separately observe SI Argue in this same reply, stance with reason even if a data error cost the science mark. No second penalty for one missing reason. At 5 and 6 use two details."
 s17-I4b,You picked tape.,,,D,Reply before the relay. Switch speakers on rubber.
-s17-I3c,checked only.,,,A,Link short travel to keeping the box near its place. Accept comparison or clear gesture with words. At 5 and 6 use both tries.
+s17-I3c,checked only.,,,A,Link the observed travel to how well the liner keeps the box in place. Accept reduced movement or failure to stop movement completely when supported by the record. Accept comparison or clear gesture with words. At 5 and 6 use both tries.
 s17-I4c,I like the broad band.,,,C,"Choice of broad band supported by load evidence. Accept a clear implied choice. Separately observe SI Argue in this same reply, stance with reason even if a data error cost the science mark. No second penalty for one missing reason. At 5 and 6 use two details."
 s17-I4c,You picked broad band.,,,D,Reply before the relay. Switch speakers on rubber.
 s17-I1,Tan.,,,A,Connect bending intact to fitting the handle. Accept a wrapping gesture with a meaningful word. At 5 and 6 contrast the results.
@@ -1458,16 +1458,18 @@ s17-P379-4,The ends move up.,,,x,Check the picture against the job. The middle d
 s17-P381-2,It is a sign.,,,x,"Check the picture against the job. It stays straight, so it can support the straight edge."
 s17-P382-2,Both are hard.,,,x,Check the picture against the job. Stone resists the press and rubber dents.
 s17-P384-2,It is rubber.,,,x,"Check the picture against the job. The rubber dents, so the bead has a hollow to sit in."
-s17-P385-3,Both curve.,,,x,Check the picture against the job. Bend follows trim. The straight piece holds its line.
+s17-P385-3,Both curve.,,,x,Check the record and the job. One curves to follow the trim. Two stays straight for the rail.
 s17-P386-2,Both tabs got wet.,,,x,Check the picture against the job. Water climbed farther in the towel than in cotton.
 s17-P387-2,I like stone.,,,x,Check the picture against the job. Stone has no dent but rubber does.
 s17-P388-3,Pip chose it.,,,x,Check the picture against the job. Disagree. It stayed straight instead of curving.
 s17-P389-3,Wool beats foil so it wins.,,,x,Check the picture against the job. Cotton beats wool though wool beats foil. Reject the choice.
 s17-P390-3,Both bend.,,,x,Check the picture against the job. One strip curves. The other stays straight.
-s17-P391-3,It still flows.,,,x,"Check the picture against the job. Solid again, with a different outline."
-s17-P392-2,It cooled so it was soft.,,,x,"Check the picture against the job. It stayed firm after cooling, so softness did not return."
+s17-P391-3,It still flows.,,,x,Check the record and the job. Hardness returned after cooling.
+s17-P392-2,Cooling made a kernel again.,,,x,Check the record and the job. The cooled corn stayed popped. It did not go back to a kernel.
 s17-P393-3,This one works.,,,x,Check the picture against the job. Identify plastic for the crossing and its smaller dip.
 s17-P395-2,Plastic climbed higher.,,,x,Check the picture against the job. Water climbed in wool but not plastic.
 s17-P396-2,It is long.,,,x,"Check the picture against the job. It stayed straight in the test, so the pole can stand straight."
-s17-P397-2,I like the long one.,,,x,Check the picture against the job. Choose the bending strip because it curved.
-s17-P394-4,The hollow under the hand and rubber under the eye.,,,x,Check the icons against the job. Rubber for the stamp pad under the hand and its hollow under the eye.
+s17-P397-2,I like the long one.,,,x,Check the record and the job. Choose the stiff strip because it stayed straight in the test.
+s17-P394-4,The curve under the hand and the strip under the eye.,,,x,Check the record and the job. Left strip under the hand and its curve under the eye.
+s17-P380-4,Both changed slowly.,,,x,Check the record and the job. Creek quick from the one-night loss. River slow from small seasonal losses. For E require only the creek.
+s17-P394-5,I think card is best.,,,x,Check the record and the job. A test result supporting the card choice.
