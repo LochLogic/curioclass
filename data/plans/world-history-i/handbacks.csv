@@ -8,9 +8,11 @@ from_day,to_day,what,where,minutes,error,note
 43,44,s03-X43-v2,read feedback,0,K,"day 43 exit: a miss on K is answered in the map feedback (made here, brought here)"
 44,45,s03-W44,claim revision,5,,"the closing claim with written feedback, marked after day 44; revised before the assessment and scored in A2d (K2)"
 44,45,s03-P44-1 s03-P44-2 s03-P44-3,assessment,0,,"the revised map with its feedback note and discussion detail, kept in the folder by the teacher and scored as A2 after class on day 45 (K2)"
+45,46,s03-P45-1,feedback,0,,"the revised claim returned with the marked assessment that scores it as A2d"
 44,46,s03-X44-v2,feedback,0,P,day 44 exit returned with the assessment; a P miss joins the P response group
 45,46,s03-A1-v2 s03-A2-v2 s03-A2a s03-A2b-v2 s03-A2d s03-A3-v2 s03-A4 s03-A5a s03-A5b s03-A6,feedback,10,,"the marked assessment, by component; the A2a, A2b and A2d key read aloud first; response groups from the marks"
 46,49,s03-X46-v2,feedback,0,H,"day 46 exit returned on day 49, the respond day after course-level check 1; an H miss joins the timeline group"
+46,49,s03-P46-1-v2 s03-P46-2-v2,feedback,0,,"the lined paper with both written tasks, collected with the day 46 exit and returned on day 49"
 30,31,s03-R1,own,10,B,"readiness check: salt, gold and where ancient Ghana was, with Readiness cards 31"
 30,31,s03-R2,own,0,H,"readiness check: Axum and the Swahili coast, on the same cards"
 31,32,s03-X31,own,5,,a missed word: the Words case on Second try 32
@@ -123,7 +125,7 @@ from_day,to_day,what,where,minutes,error,note
 30,34,s02-X30b,papers back,0,Q,"day 30 exit, on the same slip"
 47,49,sC-A47a sC-A47b sC-A47c,warm-up,1,,Return day 47 with the first missed check flagged. Keep the packet closed through day 48.
 48,49,sC-A481 sC-A482 sC-A483 sC-A484 sC-A485 sC-A486 sC-A487,warm-up,1,,Return the displays and knowledge responses with the timeline cue. Route chronology misses to the timeline group.
-49,49,sC-X49,exit ticket,2,S,Return each slip after sorting. Correct the interval and the source limit before readiness. Use piles for the next source check.
+49,49,sC-X49,exit ticket,3,S,Give back each slip for a correction in color against the interval and the source limit. Collect it and sort after class by the first answer. Use piles for the next source check.
 49,50,s04-R1,warm-up,5,,Return day 49 research results after the hook. Contrast commission with household evidence. Unit 4 error B.
 49,50,s04-R1,research repair,1,,Check the marks at the start of the research repair.
 49,50,s04-R1,On your own,4,,Test a fresh household claim independently.
