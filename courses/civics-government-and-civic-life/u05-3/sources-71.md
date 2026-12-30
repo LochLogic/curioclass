@@ -8,6 +8,17 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # What did the purchase records show?
 
+<style>
+body.student table { break-inside: avoid; }
+body.student td { height: auto; line-height: 1.7; }
+body.student:not(.large) table { table-layout: fixed; }
+body.student:not(.large) th:nth-child(1) { width: 16%; }
+body.student:not(.large) th:nth-child(2) { width: 21%; }
+body.student:not(.large) th:nth-child(3) { width: 21%; }
+body.student:not(.large) th:nth-child(4) { width: 21%; }
+body.student:not(.large) th:nth-child(5) { width: 21%; }
+</style>
+
 Invented for practice. All dates are in the same year.
 
 Chair to council • February 20 • Purchase report. “We paid $84 for six lamps.”
@@ -32,6 +43,10 @@ Teacher to panel • Monday class log. Interruptions recorded, 0.
 
 Which badge decision governs? Separate prediction from record. What can’t Monday’s log establish about later lessons? Give a possible student interest.
 
+**Pins, when assigned** • A panel permits club pins. A dissent predicts delays. Tuesday’s register shows one late start.
+
+What controls? What can the record prove? Name a student interest and a test.
+
 <div style="page-break-before:always"></div>
 
 **Follow-ups for individual work**
@@ -52,6 +67,6 @@ The record shows ___ but leaves ___ open.
 
 | Level | Act | Standard | Result | Missing evidence |
 |---|---|---|---|---|
-| 1 Town | ________ | ________ | ________ | ________ |
-| 2 State | ________ | ________ | ________ | ________ |
-| 3 National | ________ | ________ | ________ | ________ |
+| 1 Town | ___________<br>___________<br>___________ | ___________<br>___________<br>___________ | ___________<br>___________<br>___________ | ___________<br>___________<br>___________ |
+| 2 State | ___________<br>___________<br>___________ | ___________<br>___________<br>___________ | ___________<br>___________<br>___________ | ___________<br>___________<br>___________ |
+| 3 National | ___________<br>___________<br>___________ | ___________<br>___________<br>___________ | ___________<br>___________<br>___________ | ___________<br>___________<br>___________ |
