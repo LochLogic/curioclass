@@ -9,7 +9,7 @@ credit: ours
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-Late 1925. Two leaders broke with Stalin and could have rallied opposition. Also accept January and Trotsky’s remaining party influence or any plausible dated alternative grounded in the strip.
+Late 1925. Two leaders broke with Stalin and could have rallied opposition. Also accept January and Trotsky’s remaining party influence or May, when three leaders had to combine against Trotsky. Any plausible dated alternative grounded in the strip counts.
 
 Possible errors
 

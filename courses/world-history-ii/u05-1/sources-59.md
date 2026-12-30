@@ -17,16 +17,20 @@ Britain, 1931 • Britain leaves the gold standard.
 
 Germany, 1933 • Hitler appointed chancellor.
 
-Does economic crisis alone explain the differences? Save your first thought. __________________
+Does economic crisis alone explain the differences? Save your first thought in your notebook.
 
-**Russia | Rankin and Weise, 2022, chapter 11, CC BY 4.0.** Curio Class shortened this history of changing governments and corrected the sequence using Professor Evans’s undated course notes. Dates follow Russia’s calendar then.
+**Russia | Rankin and Weise, 2022, chapter 11, CC BY 4.0.** Curio Class shortened this history of changing governments and corrected the sequence using Professor Evans’s undated course notes. Details of 1905 come from Christopher Brooks’s history. Lewis Siegelbaum’s undated essays supply the women’s march, land and Ukraine. Dates follow Russia’s calendar then.
 
-In 1905 Nicholas II faced mass unrest. Repression and frustrated hopes for reform left deep divisions. World War I strained food supplies and cost lives. Mutiny weakened the monarchy. The February Revolution forced Nicholas II to abdicate on March 2, 1917. The Provisional Government continued the war. Councils of delegates called soviets also claimed authority. In October Lenin’s Bolsheviks seized power from the ministers.
+In 1905 troops fired on unarmed workers bringing Nicholas II a petition. Strikes and revolts spread. He allowed an elected assembly but kept most of his power. Repression and frustrated hopes for reform left deep divisions.
+
+World War I strained food supplies and cost lives. In February 1917 women marched in Petrograd over food shortages and bread prices. Workers joined them. Mutiny weakened the monarchy. The February Revolution forced Nicholas II to abdicate on March 2, 1917.
+
+The Provisional Government continued the war. Peasants wanted land and began seizing it from landlords. Ukrainian leaders demanded more self-rule. Councils of delegates called soviets also claimed authority. In October Lenin’s Bolsheviks seized power from the ministers.
 
 **Vladimir Lenin | April Theses, April 1917.** Curio Class summary of point 3, written to influence party policy.
 
 Lenin urged his listeners to withhold support from the Provisional Government.
 
-Whose support could each author know? __________________
+Whose support could each author know? Answer in your notebook.
 
 **Preview | Curio Class, 2026.** Overview from Rankin and Weise and Lewis Siegelbaum’s undated history of the succession. Civil war hardened party power. Limited trade returned and a union formed. Artists tried new forms. The leadership struggle began before Lenin died in 1924 and continued afterward.

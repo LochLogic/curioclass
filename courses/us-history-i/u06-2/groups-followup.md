@@ -5,7 +5,7 @@ unit: 6.2
 version: draft
 credit: Curio Class. Sources credited in the text and course source list.
 ---
-# Private follow-up
+# Individual follow-up
 
 **Scope.** [[s06-P109-22]]
 

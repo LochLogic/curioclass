@@ -13,9 +13,13 @@ credit: Curio Class summaries and credits on sheet
 
 **Curio Class summaries, 2026 | How did power change?** Dates below the source labels refer to events.
 
-**War and trade** • Rankin and Weise’s history (2022), Lenin’s case for exchange (1921) and Peter Roudik’s account of the union treaty (January 8, 2013).
+**War and trade** • Rankin and Weise’s history (2022), Lenin’s case for exchange (1921) Peter Roudik’s account of the union treaty (January 8, 2013) and a Library of Congress exhibit on Soviet archives. Lewis Siegelbaum’s undated essays cover the terror and famine. Nokhem Shtif’s book (English edition, 2019) records the massacres of Jewish civilians.
 
-Civil war followed the seizure of power. Bolshevik authorities used force to obtain supplies and suppress rivals. The New Economic Policy allowed limited private trade in 1921. In 1922 the Union of Soviet Socialist Republics formed. The party retained political control.
+Civil war lasted from 1918 to 1921 between the Bolsheviks and opponents that included the White armies. Bolshevik authorities took grain from peasants by force and suppressed rivals.
+
+**Hard passage. Read silently or skip it.** The Bolshevik secret police executed thousands of people in the Red Terror. White troops massacred Jewish civilians. Seized grain and failed harvests led to a famine that began in 1921 and killed an estimated five million people.
+
+The New Economic Policy allowed limited private trade in 1921. In 1922 Russia, Ukraine, Belarus and the republics of the South Caucasus formed the Union of Soviet Socialist Republics. The party retained political control.
 
 **Stage design** • Mario Kramp’s undated account of experimental theater.
 
