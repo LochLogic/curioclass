@@ -17,26 +17,24 @@ not do (day 78); what Davis, Lee and Grant decided and what Antietam, Gettysburg
 cartoon, with Spotswood Rice's letter on the exit (day 80). Day 81 is a writing day: essay 1, draft 2. Day 82 tests a Lost Cause claim against the record
 of 1861 and asks what question follows.
 
-The unit's question frames every day: why did the Civil War come, and did Reconstruction fail or was it overthrown?
-This section supplies evidence for the first half and the method students need for both: who made a source, when,
-for whom and why, and what it cannot show.
-
 ## How the days run
 
 Every day is 50 minutes: a five-minute warm-up that returns earlier work, teaching or a worked example, practice,
 and an exit ticket judged against its look-fors.
 Mark exits the same evening; more than a third missing one look-for means the next warm-up repairs it.
 
-Each teaching day prints a source sheet beside the student page. Sources are short (100 to 200 words), glossed, and
-read aloud once before students work alone.
-
 ## The sources, and how to handle them
-
-Every source is named on its sheet with who made it, when, and its rights line. The full list, with citations and
-what is still to check, is data/plans/us-history-i/sources.csv.
 
 - **Slavery and violence are named plainly.** Say "enslaved people", not "slaves", in your own words; a source keeps
   its own words. Say that the Confederacy was founded to protect slavery, because its founders said so.
+- **Old words.** Sources keep words such as "negro," "colored" and "slave." When you read aloud, say "Black" and
+  "enslaved people," except in names and in a Black speaker's own words. No student has to read aloud.
+- **If someone says a slur,** stop it at once, say that it is not used here and go on. Check privately with anyone it
+  hurt. Never ask or look to a Black student to speak for Black people or to react for the class.
+- **A way out.** On days 79, 80 and 82 say to everyone, "Anyone may skip a part or step out, and nobody has to say why."
+- **Family.** Ask nobody for family stories. If a student names an ancestor who was an enslaver or a Confederate
+  soldier, say, "You are not to blame for what they did." If a student says that ancestors were enslaved, say, "Thank
+  you for telling us." Ask nothing more of either.
 - **Racist language inside a source.** Day 82's Source B, Stephens's Cornerstone speech, states white supremacy as
   the new government's foundation. Read it as evidence of what the founders said, once, without dramatic reading.
   Say before it: "This is a hateful claim. We read it because it tells us, in a founder's own words, why the
@@ -50,7 +48,7 @@ what is still to check, is data/plans/us-history-i/sources.csv.
   among them the Cheyenne and Arapaho on the Platte and the Shoshone farther west, and promised in section 2 that the
   United States would extinguish "the Indian titles". The Homestead Act gave out land the United States had already
   taken by treaty cession, often under pressure, or by force. The Lakota and Arapaho fought the line; in the 1868 Fort
-  Laramie treaty they agreed to withdraw opposition to it. Read section 2 and Source H with students. Some students'
+  Laramie treaty they agreed to withdraw opposition to it. Some students'
   families are citizens of the nations named; do not ask any student to speak for a nation, and run no land-claim
   game or simulation.
 
@@ -66,7 +64,6 @@ what is still to check, is data/plans/us-history-i/sources.csv.
 
 - Read the four source sheets, the day 79 organizer, the day 81 model draft pair, the day 82 exit-source slip and
   the essay 1 packet.
-- Print the source sheets once per student; they are kept in the folder.
 - Mark essay 1, draft 1 with written feedback on four things, one line each: the claim, the counterclaim, the
   inconsistency to deal with, and why the claim matters to the question.
 - Send the family note home on day 78.
@@ -96,10 +93,8 @@ what is still to check, is data/plans/us-history-i/sources.csv.
   about 180,000 served in the United States Colored Troops.
 - In August 1862 Lincoln wrote publicly that his aim was the Union. He had already shown his cabinet a draft
   emancipation order in July and waited for a Union victory; Antietam gave it.
-- Davis was the Confederate president; Lee commanded the Army of Northern Virginia; Grant led Union armies in the
-  West and from 1864 all Union armies. No single battle ended the war.
 - Harriet Tubman guided the June 1863 Combahee River raid; in her own letter she counts 756 people brought to
-  freedom. Black soldiers were paid less than white soldiers until 1864, and captured Black soldiers faced death or
-  enslavement.
+  freedom. Black soldiers were paid less than white soldiers until 1864, and Confederate forces killed
+  or enslaved some they captured.
 - After the war, Davis and others wrote that slavery was not the cause. The 1861 record, including the Confederate
   constitution and Stephens's speech, says it was. Historians call the later story the Lost Cause.
