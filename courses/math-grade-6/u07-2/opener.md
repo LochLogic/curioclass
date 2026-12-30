@@ -23,14 +23,14 @@ Without a repair start immediately and keep going. After a repair join the commo
 
 | Error | What happened | First repair and changed try |
 |---|---|---|
-| A | A minus sign on a 24-dollar credit reverses direction. It belongs at +24. | Day 125. Label the point with neither credit nor debt. Move toward credit for +29 dollars. |
-| C | Calling -11/5 greater than -2.1 ignores position. It equals -2.2 and lies left. | Day 125. Follow increasing values upward. Of -6.7 and -6.9, the higher point is -6.7. |
+| A | A minus sign on a 24-dollar credit reverses direction. It belongs at +24. A missing zero label goes here too. | Day 125. Say what zero means, neither credit nor debt. Move toward credit for +29 dollars. |
+| C | Calling -11/5 greater than -2.1 ignores position. It equals -2.2 and lies left. On day 124 model with -7/5 and -1.1 and show this pair only after its retry. | Day 125. Follow increasing values upward. Of -6.7 and -6.9, the higher point is -6.7. |
 | D | Giving -14 as a distance copies the direction of the point. The length is 14. | Day 126. Count positive spaces from zero to -11.5 for 11.5 units. For a new miss on day 126, model -19.5 on day 127, then measure to -24.5 for 24.5 units. |
 | E | Saying the -18 stall owes less than the -7 stall confuses the columns. It owes 18 dollars versus 7. | Day 127. Separate position from span with -22 and +17. Retry with -32 and +30. The left point is farther, 32 units versus 30. |
 
 ## Carry forward in class and at home
 
-Keep this page, **Which side of zero?** and the day 123 questions and key. For one private star substitute the last two minutes of Teach (Together at home). Give one minute to reconstruct on scrap and one to compare with the key and revise. Others continue the scheduled work. Preserve the newer five-minute repair. No extra slip returns.
+Keep this page, **Which side of zero?** and the day 123 questions and key. For one private star substitute the last two minutes of Teach (Together at home). Its question is printed on **Second try 124**, **Second try 125** or day 126’s side 1. Give one minute to reconstruct on that page or scrap, then show the answer privately for one minute of checking and revising. Others continue the scheduled work. Preserve the newer five-minute repair. No extra slip returns.
 
 - Day 124. Underline the negatives on day 123’s slip. For a star from day 122 replace repeated pencil movement with [[s07-P123-14]] Check six tenths left.
 - Combined calendar. Return both slips together in that first minute with day 122’s thermometer and insert behind day 123. Follow one cue. Use the thermometer first if both missed. In Teach replace the ordinary star above with the assigned day 123 task for error B, P or L. For two reflections use [[s07-P123-11]] Check +5.3 then -5.3. For the crease use [[s07-P123-12]] Check zero halfway. For equal units use [[s07-P123-13]] Check midway between steps seven and eight. In the five-minute repair check both slips against one cue and use just the fraction retry.

@@ -21,7 +21,7 @@ Label zero on the stall strip. The balance is ___ dollars. The amount owed is __
 
 **On your own.** [[s07-P124-6]]
 
-[[s07-P124-7]]
+**Warmer reading.** [[s07-P124-7]]
 
 <svg xmlns="http://www.w3.org/2000/svg" width="478" height="62" viewBox="0 0 478 62"><line x1="25.0" y1="26" x2="445.0" y2="26" stroke="#222" stroke-width="2"/><line x1="25.0" y1="17" x2="25.0" y2="35" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="12.0" y="54">-14</text><line x1="39.0" y1="21" x2="39.0" y2="31" stroke="#222" stroke-width="1"/><line x1="53.0" y1="21" x2="53.0" y2="31" stroke="#222" stroke-width="1"/><line x1="67.0" y1="21" x2="67.0" y2="31" stroke="#222" stroke-width="1"/><line x1="81.0" y1="21" x2="81.0" y2="31" stroke="#222" stroke-width="1"/><line x1="95.0" y1="21" x2="95.0" y2="31" stroke="#222" stroke-width="1"/><line x1="109.0" y1="21" x2="109.0" y2="31" stroke="#222" stroke-width="1"/><line x1="123.0" y1="21" x2="123.0" y2="31" stroke="#222" stroke-width="1"/><line x1="137.0" y1="21" x2="137.0" y2="31" stroke="#222" stroke-width="1"/><line x1="151.0" y1="21" x2="151.0" y2="31" stroke="#222" stroke-width="1"/><line x1="165.0" y1="21" x2="165.0" y2="31" stroke="#222" stroke-width="1"/><line x1="179.0" y1="21" x2="179.0" y2="31" stroke="#222" stroke-width="1"/><line x1="193.0" y1="21" x2="193.0" y2="31" stroke="#222" stroke-width="1"/><line x1="207.0" y1="21" x2="207.0" y2="31" stroke="#222" stroke-width="1"/><line x1="221.0" y1="21" x2="221.0" y2="31" stroke="#222" stroke-width="1"/><line x1="235.0" y1="17" x2="235.0" y2="35" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="222.0" y="54">-12.5</text><line x1="249.0" y1="21" x2="249.0" y2="31" stroke="#222" stroke-width="1"/><line x1="263.0" y1="21" x2="263.0" y2="31" stroke="#222" stroke-width="1"/><line x1="277.0" y1="21" x2="277.0" y2="31" stroke="#222" stroke-width="1"/><line x1="291.0" y1="21" x2="291.0" y2="31" stroke="#222" stroke-width="1"/><line x1="305.0" y1="21" x2="305.0" y2="31" stroke="#222" stroke-width="1"/><line x1="319.0" y1="21" x2="319.0" y2="31" stroke="#222" stroke-width="1"/><line x1="333.0" y1="21" x2="333.0" y2="31" stroke="#222" stroke-width="1"/><line x1="347.0" y1="21" x2="347.0" y2="31" stroke="#222" stroke-width="1"/><line x1="361.0" y1="21" x2="361.0" y2="31" stroke="#222" stroke-width="1"/><line x1="375.0" y1="21" x2="375.0" y2="31" stroke="#222" stroke-width="1"/><line x1="389.0" y1="21" x2="389.0" y2="31" stroke="#222" stroke-width="1"/><line x1="403.0" y1="21" x2="403.0" y2="31" stroke="#222" stroke-width="1"/><line x1="417.0" y1="21" x2="417.0" y2="31" stroke="#222" stroke-width="1"/><line x1="431.0" y1="21" x2="431.0" y2="31" stroke="#222" stroke-width="1"/><line x1="445.0" y1="17" x2="445.0" y2="35" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="432.0" y="54">-11</text><circle cx="235.0" cy="26" r="4" fill="#111"/></svg>
 
@@ -32,5 +32,7 @@ Label zero on the stall strip. The balance is ___ dollars. The amount owed is __
 [[s07-P124-12]]
 
 **Last five minutes.** [[s07-P124-8]]
+
+{tall}
 
 **Partners.** [[s07-P124-9]]
