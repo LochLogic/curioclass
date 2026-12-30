@@ -11,9 +11,13 @@ My number ______ Group ______ Day ______
 
 My practice cue _____________________ Next try _____________________
 
-Teacher marks only. Use met, partly or not yet. Leave unseen work blank.
+My check cue _____________________ Circle its mark below.
+
+Met     Partly     Not yet     Open (no mark yet)
 
 ## Folded return
+
+Teacher marks only. Use met, partly or not yet. Leave unseen work blank.
 
 | Throw | Day 12 | Check day ___ |
 | --- | --- | --- |
