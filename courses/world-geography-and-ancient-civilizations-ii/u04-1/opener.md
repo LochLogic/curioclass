@@ -13,6 +13,12 @@ Stack copies by row. Use fifteen seated pairs for thirty students. Allow one min
 
 Return slips privately in folders. Give anyone owing a slip its full time before feedback. If more than a third miss, lead the contrast for everyone. Otherwise meet that group while peers annotate. When coaching leaves fewer than thirteen independent minutes, use Partners for the same check alone. In 45 minutes keep that check within the thirteen minutes alone.
 
+## Content notes
+
+Days 38 to 40 tell of conquest, book burning and people forced to work. Warn students before they read. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Chinese or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Supplies
 
 Keep a question board and a private record. Each student needs two pencils, a ruler, blank paper for notes, covers and boards, a folder, the saved timeline and chart, and grid paper for replacements. Give each a fresh practice sheet and numbered half slip each day. Return each marked slip intact the next day, including the Time strip on day 42.

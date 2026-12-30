@@ -14,3 +14,9 @@ Return maps privately. Keep them through revision. Read the neutral cloth descri
 Collect the field strip before partners. Write questions on the market ticket about supply, cost and certainty. Allow one minute per student. Only the revised market answer contributes to the assessment.
 
 Preplace personal sheets and separate tickets. Close practice before checks. Offer large print, independent dictation or written exchange. Public talk is optional. In pairs allow one minute each. At home an adult handles papers privately. Give absent writers the full time under supervision before feedback. For more than a third missing a point, guide everyone. Otherwise guide those writers, even one.
+
+## Content notes
+
+African, Asian and Muslim growers and makers are the experts here. Do not let a joke about food, clothing or a trade pass. Anyone may pause or answer in writing later that day.
+
+Never ask or look to an African, Black, Indian or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.

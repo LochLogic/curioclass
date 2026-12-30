@@ -22,7 +22,7 @@ Mark each component 1 if present or 0 if missing. Accept equivalent evidence. Re
 | A3 | Production, growth and roles, authority, mortality, missions and hierarchy | _____ | ___ |
 | A4 | American mechanism, European mechanism, limit | ___ | ___ |
 | A5 | Detail, represented, absent, consequence, further evidence | _____ | ___ |
-| A6 | Transfers, distribution, land link, citations, dated count, limit | ______ | ___ |
+| A6 | Transfers, distribution, land link, citations, dated data, limit | ______ | ___ |
 
 Group 1 A1 · Group 2 A2/A3/A6 · Group 3 A4 · Group 4 A5
 
