@@ -996,7 +996,7 @@ s06-P88-2,Everyone in town spoke.,,,O,"Two residents spoke for different blocks,
 s06-P88-3,The dissent blocks rejection.,,,E,The second majority expressly rejects the old test and controls that judgment. A new route alone changes facts.
 s06-P88-4,Three quotations make the links obvious.,,,K,State a defensible claim. Use an accurate detail and locator from each source and explain how each supports the claim within its reach.
 s06-P88-5,The citation alone explains it.,,,K,Connect a specific detail to a supported conclusion and correct any overstatement.
-s06-P89-1,The survey tells us nothing at all.,,,G,Only fairgoers were surveyed. Their answers cannot represent everyone by themselves.
+s06-P89-1,The survey tells us nothing at all.,,,G,"The survey omitted residents who stayed away, so it cannot establish everyone’s views. It still records the views of those who answered."
 s06-P89-2,The letters need no explanation.,,,K,Only winners wrote these letters. Other entrants may have had different experiences.
 s06-P89-3,The rule proves everyone used it.,,,O,The writer reports using the shed on that date. The rule alone could not show that anyone used it.
 s06-P89-4,If I concede anything I lose.,,,G,"Present a genuine challenge, grant a supported point and explain why a further cited detail sustains or narrows the claim."
@@ -1029,3 +1029,10 @@ s06-P95-16,The results must always be identical.,,,x,Both applications deserve e
 s06-P95-17,I copied the comment.,,,K,Repair the identified step and verify the correction with a different relevant detail.
 s06-P95-18,The passage speaks for itself.,,,K,Explain the changed step another way and connect it to the relevant passage.
 s06-P95-19,Acknowledging a boundary ruins the conclusion.,,,G,Give a supported correction or a narrower inference checked against a second detail.
+s06-P89-7,Which ruling came first?,,,N,How did students’ freedom to protest through clothing differ between the badge and patch rulings?
+s06-P89-8,There are two counts.,,,F,One. The radio used the log’s count.
+s06-P89-9,The order proves nightly service.,,,O,The order requires service. The stub documents one boarding.
+s06-P89-10,The later ruling erased the earlier one.,,,J,No. The setting changed and the court did not reject the outdoor rule.
+s06-P89-11,Flood concerns keep the gate shut.,,,E,Open the gate. The five form the majority.
+s06-P89-12,Every weekly visit happened.,,,O,The order alone shows no visits. The log confirms one visit only.
+s06-P89-13,We should discard the entire list.,,,G,"We cannot locate the borrowers by neighborhood, but the list records twelve borrowers."
