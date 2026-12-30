@@ -11,7 +11,7 @@ Name, date and question
 _________________________________________________
 _________________________________________________
 
-For each entry record the page letter, search terms and refinement, location, useful evidence and relevance, expertise and limit, other page checked and agreement or uncertainty. Include a numbered quotation in marks and a numbered paraphrase across the set. Match each printed credit to its entry by letter. Check agency, title, date and full address. Add the access date.
+Each entry needs terms and refinement, location, evidence, relevance, expertise, limit, comparison page and agreement or uncertainty. Number quotations and paraphrases. Match agency, title, date and full address by letter. Add access date.
 
 **1**
 _________________________________________________

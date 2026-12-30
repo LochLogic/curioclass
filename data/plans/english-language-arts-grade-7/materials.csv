@@ -87,7 +87,7 @@ word repair,74,74,folder,student,One assigned line and cue. Withhold folded entr
 question list,74,74 75,folder,student,Choose one question. Close before the exit.,no
 filtered trios,75,75 76 77 78 79 80 81 82 83 85 86,folder,student,Use only released strips with dates. Keep future lines out of search and previews.,no
 restricted search,75,75,room,pair,Fifteen devices. Switch at three minutes or after 90 seconds in a 40-minute period. Retain paper index if offline.,no
-research log,75,75 76 77 78 79 80 81 85 86,folder,student,One guide and three numbered source entries. Keep the tentative answer and gap. Give written cues after day 76. Revise on days 77 and 78.,yes 85
+research log,75,75 76 77 78 79 80 81 85 86,folder,student,One guide and three numbered source entries. Log the day 75 page count against the three-page pledge and recheck it on day 77. Keep the tentative answer and gap. Give written cues after day 76. Revise on days 77 and 78.,yes 85
 return readings,75,75 76 78 80 81 82 86,folder,student,"Reuse numbered anchors, history and chart. Close before checks.",no
 private book log,76,76 77 81 82 86,folder,student,"Choice book, date, purpose and detail.",no
 research tickets,75,75 76 77 78 79 80 81 82 86,teacher file,student,Release matching extracts only at exit. Separate local copies for publication.,no
