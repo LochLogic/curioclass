@@ -1393,7 +1393,7 @@ s17-X393b,The water rose.,,,C,"Preserve the child's choice, job and evidence in 
 s17-X393c,Points without identifying a change.,,,J,"Identify a real helpful change including layout, symbol or wording against the child's own talk. Leave blank if unobserved."
 s17-X394,It's good because it's long.,,,K,"Accurate judgment of own choice and support, including identifying missing or mistaken parts. Student keeps it."
 s17-X395a,The tab was dry.,,,A,Connect either tab result with protection or failure to protect.
-s17-X395b,I like M.,,,C,"M supported by the tab comparison. If a reversed the tabs, judge consistency with that reading without charging the reversal twice."
+s17-X395b,I like M.,,,C,"Choose M with its dry tab, the wet tab under N or a relevant comparison. At levels 5 and 6 use two relevant details. If a reversed the tabs, judge consistency with that reading without charging the reversal twice."
 s17-X396,A dent.,,,A,Connect the dent to yielding under the puppet.
 s17-X397,I want that one.,,,C,Left with relevant position evidence.
 s17-X385,No result marked. Pip said so.,,,B,"Cover the choice, check wood and uncover. Switch to rubber."
@@ -1410,7 +1410,7 @@ s17-I4c,You picked broad band.,,,D,Reply before the relay. Switch speakers on ru
 s17-I1,Tan.,,,A,Connect bending intact to fitting the handle. Accept a wrapping gesture with a meaningful word. At 5 and 6 contrast the results.
 s17-I2,"Yes, the speaker said N.",,,B,Reject with relevant drop evidence. Accept marks linking a negative verdict to a higher N count. Use two details at 5 and 6.
 s17-I5,S looks good.,,,C,"S with a relevant loss result, including linked drawing or exact dictation. Use two details at 5 and 6."
-s17-R400A,A ramp.,,,A,"It dips less, so it stays nearer the line."
+s17-R400A,A ramp.,,,A,Link the smaller dip under load to staying closer to the original height line.
 s17-R400B,True because you said it.,,,B,It does not. One dipped farther.
 s17-R400C,My favorite.,,,C,"Left, because the dip is smaller."
 s17-R400D,Pip chose that one.,,,D,I disagree because that one dipped farther.
@@ -1453,3 +1453,20 @@ s17-P400-2,A strip.,,,x,Trace the relevant part again. It bends so it can follow
 s17-P400-3,Pip said it.,,,x,Trace the relevant part again. It supports the choice because the wood did not dent.
 s17-P400-4,I like card.,,,x,Trace the relevant part again. Card dipped least.
 s17-P400-5,Pip chose rubber.,,,x,Trace the relevant part again. I disagree because the rubber dented.
+s17-P385-2,I like plastic.,,,x,Check the picture against the job. Plastic dipped less than fabric under the same block. Accept a relevant comparison for the level bridge.
+s17-P379-4,The ends move up.,,,x,Check the picture against the job. The middle dips below its starting height.
+s17-P381-2,It is a sign.,,,x,"Check the picture against the job. It stays straight, so it can support the straight edge."
+s17-P382-2,Both are hard.,,,x,Check the picture against the job. Stone resists the press and rubber dents.
+s17-P384-2,It is rubber.,,,x,"Check the picture against the job. The rubber dents, so the bead has a hollow to sit in."
+s17-P385-3,Both curve.,,,x,Check the picture against the job. Bend follows trim. The straight piece holds its line.
+s17-P386-2,Both tabs got wet.,,,x,Check the picture against the job. Water climbed farther in the towel than in cotton.
+s17-P387-2,I like stone.,,,x,Check the picture against the job. Stone has no dent but rubber does.
+s17-P388-3,Pip chose it.,,,x,Check the picture against the job. Disagree. It stayed straight instead of curving.
+s17-P389-3,Wool beats foil so it wins.,,,x,Check the picture against the job. Cotton beats wool though wool beats foil. Reject the choice.
+s17-P390-3,Both bend.,,,x,Check the picture against the job. One strip curves. The other stays straight.
+s17-P391-3,It still flows.,,,x,"Check the picture against the job. Solid again, with a different outline."
+s17-P392-2,It cooled so it was soft.,,,x,"Check the picture against the job. It stayed firm after cooling, so softness did not return."
+s17-P393-3,This one works.,,,x,Check the picture against the job. Identify plastic for the crossing and its smaller dip.
+s17-P395-2,Plastic climbed higher.,,,x,Check the picture against the job. Water climbed in wool but not plastic.
+s17-P396-2,It is long.,,,x,"Check the picture against the job. It stayed straight in the test, so the pole can stand straight."
+s17-P397-2,I like the long one.,,,x,Check the picture against the job. Choose the bending strip because it curved.

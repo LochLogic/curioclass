@@ -3,9 +3,9 @@ piece: blank
 course: english-language-development-grades-k-to-2
 unit: 17.1
 stretch: 17
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Keep unfinished work unchanged. Reissue only to finish on 399.
+teacher_note: On 399 reissue all unchanged. Finish incomplete labels. Review completed labels silently without changes.
 ---
 # Record 5
 
