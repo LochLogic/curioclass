@@ -963,10 +963,10 @@ s09-P127-7,Mark the unknown amount as measured.,,,x,Represent an unresolved reso
 s09-P128-1,The larger shoal has more species.,,,B,Separate the individual count from richness.
 s09-P128-2,The timing proves the closure worked.,,,C,Name a plausible alternative to trail closure.
 s09-P128-3,Equal slopes make the predictions equally precise.,,,x,Choose the line with more scatter and explain the larger typical misses at comparable inputs.
-s09-P128-4,The author counted every recovered population.,,,x,Identify a reported return to formerly empty habitat.
+s09-P128-4,The 70 miles measure sediment released.,,,x,Match each measurement and its unit to the correct change.
 s09-P128-5,Each column represents one year.,,,x,Locate the sampled peak and both intervals.
 s09-P128-6,Improve conditions somehow.,,,A,Explain a visible change using the mapped problem.
-s09-P128-7,More returning adults prove the treatment caused recovery.,,,C,"Plot five series with units and actual intervals. Identify first observed changes at years 1 and 3 and uncertainty across unsampled year 2. Distinguish the federal return finding from the invented verdict. Weigh timing, a possible lag, a rival and the missing control."
+s09-P128-7,More returning adults prove the treatment caused recovery.,,,C,"Plot five series with units and actual intervals. Identify first observed changes at years 1 and 3 and uncertainty across unsampled year 2. Distinguish the federal return finding from the invented verdict. Weigh timing, a possible lag, a possible effect of the recorded land-use change as a rival explanation and the missing control."
 s09-P128-8,One later visit will prove the cause.,,,x,Name a change or persistence a new visit could detect.
 s09-P129-1,The timing proves the channel caused the rise.,,,C,Limit the causal claim using the rain record.
 s09-P129-2,The cover kept falling.,,,x,Show the dip and recovery.
@@ -999,5 +999,5 @@ s09-P125-8,Any drop proves the trap worked.,,,C,Check the treated result against
 s09-P127-9,Matching totals mean equal richness.,,,B,Count species separately from individuals and compare the water service.
 s09-P127-10,Any drop proves the trap worked.,,,C,Check the treated result against the cutoff and compare both changes.
 s09-P127-8,Popularity makes up for Sunday closures.,,,E,Apply the daily access requirement before weighing popularity.
-s09-P128-9,Eighteen extra adults mean eighteen extra species.,,,B,Compare both changes and explain why more individuals need not add species.
+s09-P128-9,Fourteen extra adults mean fourteen extra species.,,,B,Compare both changes and explain why more individuals need not add species.
 s09-P131-7,The change in light makes this chain a loop by itself.,,,D,Trace the open chain and propose a plausible effect back on an earlier variable.
