@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Creek Tree sheet prints a blank byline. Opener carries the late-writer steps. Days 18 and 20 follow.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:library-and-research-skills-grade-5:3.1": {"docs/courses/library-and-research-skills-grade-5/u03-1.md": "be051a0319cca705", "courses/library-and-research-skills-grade-5/u03-1/bloom.md": "24884498521b6cec", "courses/library-and-research-skills-grade-5/u03-1/board.md": "72db8a88fed69034", "courses/library-and-research-skills-grade-5/u03-1/bridge.md": "5594d3e73734bbb2", "courses/library-and-research-skills-grade-5/u03-1/card.md": "6bcf15b2d22dd49d", "courses/library-and-research-skills-grade-5/u03-1/clock.md": "d83fe907c9aab814", "courses/library-and-research-skills-grade-5/u03-1/creek.md": "7adcb1bec5aef543", "courses/library-and-research-skills-grade-5/u03-1/family.md": "638fb174427f751b", "courses/library-and-research-skills-grade-5/u03-1/flight.md": "9f6d1f7ab80716ba", "courses/library-and-research-skills-grade-5/u03-1/lives.md": "31256e92b3729db1", "courses/library-and-research-skills-grade-5/u03-1/north.md": "951c6b63bfe20251", "courses/library-and-research-skills-grade-5/u03-1/opener.md": "0ccc46ea417e7655", "courses/library-and-research-skills-grade-5/u03-1/record.md": "92dcad581b3072bd", "courses/library-and-research-skills-grade-5/u03-1/rotor.md": "b08666187e18be9a", "courses/library-and-research-skills-grade-5/u03-1/winch.md": "824a05e4699374bb", "courses/library-and-research-skills-grade-5/u03-1/works.md": "27bdbad1de07ecd2"}} -->

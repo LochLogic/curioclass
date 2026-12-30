@@ -1,0 +1,39 @@
+STATUS: FAIL  
+Line: section english-language-arts-grade-7 3.3
+
+I read the complete section plan, all 22 non-day pieces, the unit plan, the applicable course rules and data rows, and the source texts. The research sequence and the protected mid-unit assessment are substantially sound. One conflicting instruction about which group the teacher must guide prevents a pass. The receiving section also needs a promised citation repair restored.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u03-3.md:201-202 | FIRM | one-adult | The opening directs the teacher to guide the image whenever more than a third miss it. The next part directs the teacher to work with the largest group, as ENGINES.md:108 requires. With 11 image misses and 19 reference misses, those are different groups. The opening scan consumes 30 × 2 seconds = 60 seconds. The following 15 minutes already contain 5 + 5 + 3 + 2 minutes. There is no additional guided contrast slot on either schedule. | Use the scan to adjust individual assignments. Guide the largest resulting group for the first five minutes. Give every other group its written contrast, including the image contrast when another group is larger. Match d074.md:32-36. |
+| u03-3.md:24-36, 46 | SOFT | content | Several quoted prompts differ from their actual item rows. For example, E72 omits the explicit access-date and repeated-number directions in `s03-X72`, and 73.3 uses different wording from `s03-A3`. The underlying tasks remain substantially equivalent. | Replace the quoted stems with the exact `items.csv` wording. Keep the explanatory teaching and scoring notes separate. |
+| u03-3.md:77 | SOFT | handoff | “More than ten of thirty” works for the example class but does not state the general threshold or how partial responses count. UNIT-PLAN.md:114 and lessons.txt:27,32 give the general rule. | Write “Count nearly and not yet together. If more than a third of the class missed a component, use the opening repair for the largest need.” |
+| u03-3.md:97 | SOFT | other | The instrument is correctly identified as light and spec only, but the plan never explicitly judges how well its specification fits the desired restricted search and staged consultation. UNIT-PLAN.md:121-126 asks for that judgment. | Add a one-sentence fit judgment identifying which search and release functions the local alternative supplies and which digital work remains outstanding. |
+
+Counts: **1 FIRM, 3 SOFT**
+
+Data fixes for the lead: none for the section finding. Preserve the existing `handbacks.csv` row 159 for the E72 coaching obligation.
+
+For the layer above:
+
+- **s03.md:59-67 and days.csv:74.** The unit plan's printed version of *The Label Committee* contains 263 prose words by `lesson.words()`. The registered version contains 250, as required by `ela-texts.csv:702` and the assessment row. Replace the unit plan's four draft paragraphs with the registered paragraphs from `texts/g7-u3-label.md:21-27`. The section correctly specifies the registered text.
+- **s03.md:86-93,348 and scope-and-sequence.md:255.** The protected assessment requires 18 + 6 + 6 + 10 + 5 + 5 = 50 minutes. A school with 40-minute periods needs a specified additional supervised ten-minute sitting or an approved alternative allocation. The section cannot independently shorten the prescribed components. Keep the first responses secured throughout any interruption.
+
+For the layers below:
+
+- Day 70 loses the specified shortage substitution and the home research question. Day 74 has an unregistered parallel question. See the days report.
+- **u03-4.md:92 and u03-4/d075.md:47-55.** The receiving plan and page omit the E72 coaching group promised by u03-3.md:206, d074.md:91 and `handbacks.csv:159`. Both schedule the word group in minutes 1 to 5. Insert a separate L/M group in research minutes 6 to 10 on both schedules. Have those students close and restate their first source note or trace its full dated credit while everyone else continues notes. Retain the existing word group. This is a fault of the receiving section, counted outside this section's verdict.
+
+Checked / not checked:
+
+- Read the prescribed kit lessons first, the specified engine and page rules, the complete unit and section plans, all 22 pieces, the named course rules, and the relevant assessment, error, material, source, ledger and handback rows.
+- Compared all 16 numbered federal excerpts on the pieces with the registered research bank. All matched.
+- Verified the relevant public-source claims against [Cholera](https://www.cdc.gov/cholera/about/), [About Yellow Fever Virus](https://www.cdc.gov/yellow-fever/about/index.html), [Yellow Fever transmission](https://www.cdc.gov/yellow-fever/causes-and-spread/index.html), [About Polio in the United States](https://www.cdc.gov/polio/about/), [Polio Vaccination](https://www.cdc.gov/polio/vaccines/index.html), [Learn About Polio Factsheet](https://www.cdc.gov/polio/factsheet/index.html), [About Measles](https://www.cdc.gov/measles/about/index.html) and [How Measles Spreads](https://www.cdc.gov/measles/causes/index.html).
+- Verified the historical loss statement with [What Happened to the Earthlodge Builders?](https://www.nps.gov/places/what-happened-to-the-earthlodge-builders.htm) and the protection terminology with the [Vaccine Glossary](https://www.cdc.gov/vaccines/glossary/).
+- Both verbose shape reports ran. Neither identified section 3.3 or days 70-74. Other sections had findings.
+- The filtered repository-wide lesson check did not finish and was stopped. Direct in-memory `check_piece` and `new_piece_gates` checks returned no failures for all 22 pieces. The structural frame check returned zero failures.
+- Physical print fit, device operation and classroom timing were not field-tested. Timing judgments use the supplied schedules. The plan labels its anticipated errors as memory-derived. No earlier review or private memory informed this verdict.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:english-language-arts-grade-7:3.3": {"courses/english-language-arts-grade-7/u03-3/audit-notes.md": "1e24cfdb89346e4f", "courses/english-language-arts-grade-7/u03-3/audit.md": "bb173f34a4acc2be", "courses/english-language-arts-grade-7/u03-3/cross-check.md": "22dbf5b269b42193", "courses/english-language-arts-grade-7/u03-3/e70.md": "c6bb339ce9c89637", "courses/english-language-arts-grade-7/u03-3/e71.md": "30e73d02dc9b8a48", "courses/english-language-arts-grade-7/u03-3/e72.md": "a62b586bc828b0bc", "courses/english-language-arts-grade-7/u03-3/e74-a.md": "6901586b77857d76", "courses/english-language-arts-grade-7/u03-3/e74-d.md": "303863b8f7bd2d30", "courses/english-language-arts-grade-7/u03-3/e74-g.md": "08dd53256a2a729d", "courses/english-language-arts-grade-7/u03-3/e74-j.md": "f4068f35afcd3357", "courses/english-language-arts-grade-7/u03-3/entry.md": "42b52ceb57ae6f5e", "courses/english-language-arts-grade-7/u03-3/leaf-1.md": "cd9ca59fddf8b881", "courses/english-language-arts-grade-7/u03-3/leaf-2.md": "fd6db8f0b2278250", "courses/english-language-arts-grade-7/u03-3/makeup.md": "a093bd6e6ed189ff", "courses/english-language-arts-grade-7/u03-3/opener.md": "1a6ff8f9eadb2734", "courses/english-language-arts-grade-7/u03-3/panel-general.md": "95f6b1088d26f13c", "courses/english-language-arts-grade-7/u03-3/panel-medical.md": "1b91d264eae1e5cc", "courses/english-language-arts-grade-7/u03-3/practice.md": "2da90187171d386d", "courses/english-language-arts-grade-7/u03-3/questions.md": "2426d342182d5b92", "courses/english-language-arts-grade-7/u03-3/repair.md": "16c473e37fd43d01", "courses/english-language-arts-grade-7/u03-3/retrieval.md": "d298a49964a3104f", "courses/english-language-arts-grade-7/u03-3/search.md": "1fa0adb5672c65f3", "docs/courses/english-language-arts-grade-7/u03-3.md": "67ad4511cd4df693"}} -->

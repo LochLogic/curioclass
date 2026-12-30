@@ -5,10 +5,10 @@ unit: 13.1
 stretch: 13
 version: draft 1
 credit: ours
-teacher_note: Copy on scrap. Draw person, place and job. Save for day 79.
+teacher_note: After pairs, hide the walk. Read one need per half. A scraped knee needs checking at school. A child needs help crossing a busy street nearby. Map a new person, place and job for each. File for day 79.
 ---
 
-# My helper map
+# My helper map   No. ______
 
 School
 
