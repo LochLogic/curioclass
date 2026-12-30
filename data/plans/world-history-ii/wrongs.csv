@@ -492,7 +492,7 @@ s04-P49b,No community survived.,,,T,Only for this misconception. Record a carrie
 s04-P50w,Changing rulers changes every rule.,,,E,Only for this misconception. Record a carried error once.
 s04-P50a,A single treaty ended all empires.,,,E,Only for this misconception. Record a carried error once.
 s04-P50b,The settlement immediately cleared the streets.,,,P,Only for this misconception. Record a carried error once.
-s04-P51w,A boundary fixes every language area.,,,O,Only for this misconception. Record a carried error once.
+s04-P51w,A boundary fixes every vegetation region.,,,O,Only for this misconception. Record a carried error once.
 s04-P51a,The secret plan fixed every border.,,,O,Only for this misconception. Record a carried error once.
 s04-P51b,New lines prove environmental improvement.,,,P,Only for this misconception. Record a carried error once.
 s04-P52w,The governor alone can bind the council.,,,G,Only for this misconception. Record a carried error once.
@@ -525,3 +525,12 @@ s04-P43m,I marked Britain because it was a country.,,,x,Connect an action to a p
 s04-P46g,The center must be the port.,,,H,Only for this misconception. Record a carried error once.
 s04-P47m,Everyone fought in battle.,,,J,Only for this misconception. Record a carried error once.
 s04-P47x,The total fell because the second addition was smaller.,,,H,Only for this misconception. Record a carried error once.
+s04-W48,The gate stayed locked all week.,,,H,Only for this misconception. Record a carried error once.
+s04-P48q,The paper heard the bell.,,,H,Only for this misconception. Record a carried error once.
+s04-P49q,Recognition alone proves every detail.,,,H,Only for this misconception. Record a carried error once.
+s04-P48k,The notice proves borrowers returned the books.,,,K,Only for this misconception. Record a carried error once.
+s04-P50q,The treaty itself opens the shops.,,,P,Only for this misconception. Record a carried error once.
+s04-P51q,A road guarantees attendance everywhere.,,,P,Only for this misconception. Record a carried error once.
+s04-P52q,The signature enforces the decision.,,,G,Only for this misconception. Record a carried error once.
+s04-P50g,He thought no writers survived.,,,F,Only for this misconception. Record a carried error once.
+s04-P51g,Drawing the road proves it improved the land.,,,P,Only for this misconception. Record a carried error once.

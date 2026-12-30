@@ -17,9 +17,9 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="210" viewBox="0 0 600 210" role="img" aria-label="Africa to India practice sketch. North up. No scale."><g fill="#e1e7e9" stroke="#506472" stroke-width="1.5"><path d="M86 10 H175 L160 29 L112 28 L94 26 Z"/><path d="M83 53 L120 35 L185 42 L204 48 L247 49 L284 87 L312 85 L295 104 L268 120 L256 145 L225 166 L200 184 L174 184 L153 150 L158 130 L144 104 L110 103 L82 100 L62 75 Z"/><path d="M293 9 H571 L537 47 L498 60 L485 82 L478 101 L464 88 L457 77 L450 65 L438 57 L426 49 L407 45 L370 44 L360 56 L349 66 L304 78 L276 46 Z"/></g><g fill="#17262b"><circle cx="96" cy="21" r="4"/><circle cx="457" cy="77" r="4"/><circle cx="464" cy="88" r="4"/></g><g font-size="17" font-family="Arial" fill="#17262b"><text x="12" y="20">Portugal</text><text x="158" y="91">Africa</text><text x="464" y="37">India</text><text x="484" y="75">Goa</text><text x="494" y="104">Calicut</text><text x="327" y="159">Indian Ocean</text></g><path d="M462 76 L481 70 M469 89 L491 98" fill="none" stroke="#17262b"/></svg>
 
-**Atlantic chart.** Caribbean · Atlantic · Spain. Spanish rulers backed the 1492 westward voyage. Later expeditions conquered American territories. (The Americans, chapter 1.)
+**Atlantic chart.** Caribbean · Atlantic · Spain. Spanish rulers backed the 1492 westward voyage. Later expeditions conquered the Mexica and Inca empires. (The Americans, chapter 1.)
 
-**Pacific sailing.** Legazpi sailed from Mexico with a priest in 1564 and reached Cebu in 1565. Manila became Spain’s colonial capital in 1571. (Putong and Library of Congress.)
+**Pacific sailing.** Legazpi and a priest sailed from Mexico in 1564, reaching Cebu in the Philippines in 1565. In 1570 an armed force of 90 Spaniards and 300 Visayan allies set out to take Manila. It came under Spanish rule in 1571 and became the colonial capital. (Putong and Library of Congress.)
 
 **Mission evidence.** In Manila in 1571 Spanish rulers relied on local leaders and Chinese intermediaries to spread Catholicism and sustain the colony. (Library of Congress.)
 

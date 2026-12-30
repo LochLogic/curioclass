@@ -693,16 +693,16 @@ s07-X112b,Short callers succeed most because they live longer,,,E,Link competiti
 s07-X112c,Deep cups always win,,,F,Predict the direction in wind through inherited reproductive differences.
 s07-X112d,Higher counts mean a higher share,,,G,Compare both shares and separate group change from individual fate.
 s07-X112d,Every unmarked adult reproduced,,,H,Compare both shares and separate group change from individual fate.
-s07-P95-1,The new angle must pass on.,,,D,Distinguish transmitted instructions from an observed response.
+s07-P95-1,The new angle must pass on.,,,D,Link parent and pup versions and distinguish the light response from evidence across generations.
 s07-P95-2,The colony can expand without any more sites because every adult survives.,,,E,Link occupied holes to a limit on recruitment.
 s07-P95-3,The lake fish must have shed plates because they needed to.,,,C,Use the observed contrast to make a testable prediction. Accept a justified alternative.
-s07-P95-4,One living group turned into the other.,,,A,Link all three clues to branching and unequal reproduction to the change in proportions.
-s07-P95-5,The marine fish living today were the ancestors of the lake fish living today.,,,A,Distinguish a shared feature from a proposed population change and name an uncertainty.
+s07-P95-4,One living group turned into the other.,,,A,Link all three clues to branching. Give 20% and 50% and explain the rise through unequal reproduction.
+s07-P95-5,The marine fish living today were the ancestors of the lake fish living today.,,,A,Support a fork with a shared feature. Distinguish an observed armor difference from a proposed cause and name an uncertainty.
 s07-P96-1,One living group must be the parent of the other.,,,A,Place both living groups at tips with an earlier shared fork.
 s07-P96-2,The first units differ.,,,x,Mark the second unit.
 s07-P96-3,Every change must alter the chain.,,,x,Predict whether a change is required.
 s07-P96-4,Q and R differ at only two bases.,,,x,Compare each corresponding position once at each scale.
-s07-P96-5,The matching chain proves one living group produced the other.,,,A,Use both scales to relate the closer pair to a fork and explain the dependence.
+s07-P96-5,The matching chain proves one living group produced the other.,,,A,Support a J and L fork with counts at both scales against K and explain why the translation depends on the DNA.
 s07-P99-1,One tip belongs at the base of the other.,,,A,Locate the shared point before both living lines.
 s07-P99-2,JJ,,,x,Take one version from each choice.
 s07-P99-3,Count only the adults still alive.,,,E,Count descendants from each group.
@@ -781,11 +781,11 @@ s08-X121,The rates match because the totals match.,,,D,"Give both rates, an adap
 s08-X121,Trees cannot affect atmospheric water.,,,E,"Give both rates, an adaptation constraint and a plausible two-way water link under common laws. Accept equivalent units."
 s08-X123,Only the water affects life.,,,E,Predict a change in loss rate and explain kelp response and effect on waves. No monitoring design required.
 s08-X123,Need supplies inherited tolerance.,,,A,Predict a change in loss rate and explain kelp response and effect on waves. No monitoring design required.
-s08-E1,Plants acquired inherited tolerance because they needed it.,,,A,"12 points. Each judgment earns one each for evidence comparison, mechanism and limit. One for both rates in comparable units, one for factor using own rates and one for inherited change over generations. Carry slips forward once."
-s08-E1,The closed channel proves speciation on its own.,,,B,"12 points. Each judgment earns one each for evidence comparison, mechanism and limit. One for both rates in comparable units, one for factor using own rates and one for inherited change over generations. Carry slips forward once."
-s08-E1,One empty site proves extinction.,,,C,"12 points. Each judgment earns one each for evidence comparison, mechanism and limit. One for both rates in comparable units, one for factor using own rates and one for inherited change over generations. Carry slips forward once."
-s08-E1,Equal loss means equal rates.,,,D,"12 points. Each judgment earns one each for evidence comparison, mechanism and limit. One for both rates in comparable units, one for factor using own rates and one for inherited change over generations. Carry slips forward once."
-s08-E2,Beavers cannot change a channel.,,,E,"12 points. One for supported reciprocal claim. Using field and test, one each for dam links to flooding, slower flow and deposition. One each for flooded tree death, exposure after breach and establishment there. One each for rainfall comparison, possible site difference, justified limit, relevant test and shared laws."
+s08-E1,Plants acquired inherited tolerance because they needed it.,,,A,"12 points. Each judgment earns one each for evidence comparison, mechanism and limit. For A link the reproductive advantage of tolerant plants to growth of P across generations. One for both rates in comparable units, one for factor using own rates and one for inherited change over generations. Carry slips forward once."
+s08-E1,The closed channel proves speciation on its own.,,,B,"12 points. Each judgment earns one each for evidence comparison, mechanism and limit. For A link the reproductive advantage of tolerant plants to growth of P across generations. One for both rates in comparable units, one for factor using own rates and one for inherited change over generations. Carry slips forward once."
+s08-E1,One empty site proves extinction.,,,C,"12 points. Each judgment earns one each for evidence comparison, mechanism and limit. For A link the reproductive advantage of tolerant plants to growth of P across generations. One for both rates in comparable units, one for factor using own rates and one for inherited change over generations. Carry slips forward once."
+s08-E1,Equal loss means equal rates.,,,D,"12 points. Each judgment earns one each for evidence comparison, mechanism and limit. For A link the reproductive advantage of tolerant plants to growth of P across generations. One for both rates in comparable units, one for factor using own rates and one for inherited change over generations. Carry slips forward once."
+s08-E2,Beavers cannot change a channel.,,,E,"12 points. One for supported reciprocal claim. Using field and test, one each for dam links to flooding, slower flow and deposition. One per explained link from deep flooding to tree death, drainage to exposed deposits and new ground to willow establishment. Order alone is insufficient. One each for rainfall comparison, possible site difference, justified limit, relevant test and shared laws."
 s08-E3,Reefs cannot affect shore loss.,,,E,Two points from individual speech read with amendment. One for a supported reciprocal claim and one for evaluating the objection with a limit. Accept any supported record. Missing speech stays open. Exclude the plateau ending.
 s08-P113-1,The water made the shells grow the inherited thickness they needed.,,,A,Distinguish local fossil order from unequal reproduction of existing variants.
 s08-P113-2,Both sides move toward the youngest rock.,,,x,Point outward on both sides.
@@ -823,9 +823,9 @@ s08-P121-2,Both rates are equal because both losses are 28 millimeters.,,,D,Divi
 s08-P121-3,Plants cannot change soil loss.,,,E,"Give the predicted reduction, four versus two scoops lost and the conflict. Accept equivalent labeled arrows."
 s08-P121-4,I would remove all living effects because only physical conditions matter.,,,E,Tie an individual revision to a specific observation from the talk. Weigh an alternative or limitation and state what the evidence still supports.
 s08-P123-1,Cold creates the needed inherited coat.,,,A,Place variation before the change.
-s08-P123-2,One empty roost proves extinction.,,,C,Use the assigned contrast to support a corrected or limited claim. Accept any assigned pathway.
-s08-P123-3,Only the ground affects nests.,,,E,Use the new observation or comparable rates to correct or qualify the assigned inference. Accept any assigned pathway.
-s08-P123-4,I ignored both time intervals.,,,x,Explain how evidence or elapsed time affects the individual inference.
+s08-P123-2,One empty roost proves extinction.,,,C,"Use the assigned contrast to support a corrected or limited claim. For C outline all three roosts, shade only 1 and limit the conclusion to the search. Accept any assigned pathway."
+s08-P123-3,Only the ground affects nests.,,,E,"Use both comparisons to revise or defend the assigned inference. Look for A, prior variation and a soil-dependent advantage. B, failed mixed crosses despite fertile within-colony crosses versus no mixed test. C, uncertain range loss then confirmed survival. D, 63/9 versus 55/11 gives 7 versus 5 meters per week. With 72/12 versus 64/8 the order reverses to 6 versus 8. E, builders create dry nesting ground and flattened wet mounds have fewer nests. F, 9 minus 7 gives a gain of two while 9 minus 11 gives a loss of two. G, production at 2,700 then buildup at 2,350 then fossils at 650 million years ago. Compare the 1,700-million-year gap with 2,300 minus 680 or 1,620 million years. Neither supports immediate animal evidence. Accept equivalent reasoning."
+s08-P123-4,I ignored both time intervals.,,,x,Explain how a specific observation changes or sharpens the claim. For time evidence give the interval for each change.
 s07-P100-7,Only access changed.,,,x,Identify both changes and the difficulty separating their effects.
 s07-P99-6,A living tip.,,,A,Select the earlier junction.
 s07-P99-7,A repeat of the match.,,,B,Choose the conflicting tests.
@@ -870,3 +870,132 @@ s08-P119-4,Dark gravel made beetles develop the inherited color they needed.,,,A
 s08-P119-5,The wall proves the crabs are different species.,,,B,Select the offspring comparison.
 s08-P120-5,"R and F together, then J, O and K. Oxygen release immediately produced animals.",,,G,Order the three events and both ash beds correctly. Identify K as the intervening ash.
 s08-P120-6,Finding none at B and E proves the species is extinct.,,,C,Mark B and E and explain why incomplete coverage cannot establish extinction.
+s08-P123-5,I would visit once a year again.,,,x,Justify a shorter sampling interval with an event it could detect between annual visits.
+s07-P97-1,The matching chain makes GGT the ancestor.,,,A,Place the fork before the closest tips and correct both comparisons.
+s07-P97-2,Only watering differs.,,,x,Identify soil depth as a competing explanation and explain why the effect of watering is uncertain.
+s07-P97-3,Match the first columns.,,,x,Choose a comparable visible limb feature. Accept another sensible landmark.
+s07-P97-4,The lake fish has no plates.,,,x,Locate the common coverage and compare how far each row extends.
+s07-P97-5,The middle columns match because both are in the middle.,,,x,Pair the two bud views and show the next joint in both. Accept equivalent labeled outlines.
+s07-P97-6,Both kinds first appear in the younger layer.,,,x,Match each joint to its first preserved layer and living groups.
+s07-P97-7,The tail spines prove B and C are closest.,,,x,Connect the B and C sequence advantage to the hooked joint and younger layer. Use one observation per other record to explain why neither tests that fork.
+s07-P97-8,The lower living line is the ancestor.,,,A,Place both living lines beyond the shared fork.
+s07-P97-9,Both counts are two.,,,x,Give 2 then 1.
+s07-P98-1,Living N gave rise to L.,,,A,Place L and N beyond their shared fork. Give one accurate correction or justification from the case.
+s07-P98-2,Grow only one version in brighter light.,,,x,"Vary gene version, match other conditions and compare petal pigment. Accept equivalent controlled comparisons."
+s07-P98-3,The bud series identifies P.,,,x,Choose both records for the fork and one supported pattern each for the fish and developmental series.
+s07-P98-4,P is the ancestor because Q has the same chain.,,,A,Group P with Q. Cite one supporting pattern and one limit for each test.
+s07-P98-5,"The teeth disagree with the DNA, so the theory is just a guess.",,,B,Support a closer D and H fork with both records and a limit for each. Address the D and F tooth conflict with a credible investigation and possible branch revision. Explain how repeated independent tests support a theory beyond a guess and how consistent natural laws let us infer past descent here.
+s07-P98-6,One living group must precede the other.,,,A,Mark the shared fork earlier than both living groups.
+s07-P98-7,A crest was absent.,,,x,Mark unknown.
+s07-P98-8,Only the fin shape counts.,,,x,Count both patterns.
+s07-P95-6,The drawings settle every question.,,,x,Link a question to a fish observation and a fitting heading. Accept other relevant questions.
+s07-P95-7,Every carrier must reproduce.,,,H,Link the rise to a possible reproductive difference and give one supported limit of the counts.
+s07-P96-6,Both count individual DNA letters.,,,x,Distinguish base differences from differences in the translated chain.
+s07-P96-7,The first living moth group became the second.,,,A,Show both living groups beyond the shared fork.
+s07-P96-8,"Yes, the seeds needed a darker coat.",,,C,Mark no.
+s07-P96-9,Three changed bases must change three amino acids.,,,x,Connect changed bases to chain positions for all three pairs.
+s07-P97-10,The older fossils have their own sequence row.,,,x,"Identify P, Q and R as the shared groups."
+s07-P97-11,All four records settle the same fork.,,,x,Give a supported pattern and a valid limit for each of the four records.
+s07-P98-9,A feature shared by all three favors D and H.,,,x,Give a discriminating observation and link it to the pair it favors. Accept either fork with relevant support.
+s07-P98-10,The younger layer gives the exact date of the split.,,,x,Name one observation and one valid limit per layer.
+s07-P96-10,Need created the useful armor.,,,C,Place variation before a possible reproductive advantage and reject the claim that need had to produce it.
+s09-X124,Timing proves paving drove fish away.,,,C,"Connect paving, muddy water and possible habitat change to a design question. Accept plausible alternatives."
+s09-X125,Keep everything healthy.,,,A,Link fragmentation to breeding and give a check for each need.
+s09-X126,Looks earn enough points to offset the price.,,,E,"Label area and use all seven considerations, including unknowns. Accept equivalent priorities protecting limits."
+s09-X127,Any rise in total fish proves greater diversity.,,,B,Test a solution linked to two mechanisms using a diversity measure and fair comparison. Accept fertilizer control to reduce oxygen loss during decay.
+s09-X128,The increase after installation proves the screen worked.,,,C,Judge generalization using matched changes and their limits. No specific follow-up required.
+s09-X129,More seaweed alongside falling carbon dioxide proves permanent storage from sinking.,,,C,Explain mechanisms and defend priorities using benefits and uncertain risk. Accept other justified orders.
+s09-X130,A chain ending at habitat loss is already a loop.,,,D,Complete both signed returns and interpret the timed observations without assuming causality. Equivalent arrow conventions count.
+s09-X131,Savings excuse interrupted supply.,,,E,"Screen service first, include maintenance and show conditional margins. Do not require comparing unlike units."
+s09-X132,A large reduction excuses missing the limit.,,,E,Identify only litter as failed and cite both masses against the limit.
+s09-X133,The increase proves planting was the only cause.,,,C,"Use the change and threshold, possible mechanism and land demand in a defensible next test."
+s09-X134,More individual fish alone prove greater diversity.,,,B,Address seven categories including gaps. Accept A first with supported priorities.
+s09-X135,Upstream success excuses drying the downstream habitat.,,,E,"Propose a plausible change, matched checks at both sites and a remaining uncertainty."
+s09-X136,The downstream increase alone proves passage.,,,C,Identify A and relevant movement to breeding grounds with a test link.
+s09-X137,Two counts prove removal caused the difference.,,,C,"Link the cited access mechanism, species comparison and cost objection to a qualified recommendation. Accept other supported conclusions and consistent citations."
+s09-X138,Savings always excuse breaking an access requirement.,,,E,Use comparable lifetime costs and establish the access condition before ranking.
+s09-X140,Better is measurable.,,,A,Self-check only the assigned correction. No points.
+s09-X140,More individuals prove diversity.,,,B,Self-check only the assigned correction. No points.
+s09-X140,Timing proves causation.,,,C,Self-check only the assigned correction. No points.
+s09-X140,Vibration loosens mounts and that alone closes the loop.,,,D,Self-check only the assigned correction. No points.
+s09-X140,Quiet operation excuses closure.,,,E,Self-check only the assigned correction. No points.
+s09-E1,Make the river nicer is a measurable test.,,,A,"Score global mechanism, measured target, descriptive condition and protected need. D earns 3/2/1/0 for complete/incomplete/unsupported/absent reasoning. Other boxes earn 5/3/1/0 for complete evidence/sound but partial support/relevant assertion/no relevant reasoning. Accept supported alternatives. Carry errors once."
+s09-E5,Trying harder is a measurable service test.,,,A,"Add to transfer 1 for 2 explained, 1 correct without support, 0 otherwise."
+s09-E9,Improve passage is measurable.,,,A,"One each for accurate mechanism, relevant evidence, checkable criterion, evidence-linked revision and limitation. Use own records. Keep missing evidence open."
+s09-E2,More individuals guarantee more species.,,,B,"Score sealed forecast, dry failures, revision audit and uncertainty. C earns 3/2/1/0 for complete/incomplete/unsupported/absent reasoning. Other boxes earn 5/3/1/0 for complete evidence/sound but partial support/relevant assertion/no relevant reasoning. Accept supported alternatives. Carry errors once."
+s09-E6,Total fish alone measure native richness.,,,B,"Add to transfer 2 for 2 explained, 1 correct without support, 0 otherwise."
+s09-E10,More adults prove more species.,,,B,"One each for accurate mechanism, relevant evidence, checkable criterion, evidence-linked revision and limitation. Use own records. Keep missing evidence open."
+s09-E3,Both changed so treatment caused everything.,,,C,"Score dissolved comparison, richness comparison, directed plant return and evidence limit. C earns 3/2/1/0 for complete/incomplete/unsupported/absent reasoning. Other boxes earn 5/3/1/0 for complete evidence/sound but partial support/relevant assertion/no relevant reasoning. Accept supported alternatives. Carry errors once."
+s09-E3,Plants slow erosion so the loop is closed.,,,D,"Score dissolved comparison, richness comparison, directed plant return and evidence limit. C earns 3/2/1/0 for complete/incomplete/unsupported/absent reasoning. Other boxes earn 5/3/1/0 for complete evidence/sound but partial support/relevant assertion/no relevant reasoning. Accept supported alternatives. Carry errors once."
+s09-E7,The chain ending at less food closes the loop.,,,D,"Add to transfer 3 for 2 explained, 1 correct without support, 0 otherwise."
+s09-E11,A single arrow is feedback.,,,D,"One each for accurate mechanism, relevant evidence, checkable criterion, evidence-linked revision and limitation. Use own records. Keep missing evidence open."
+s09-E4,The highest fish score excuses lost power.,,,E,"Score four-way screen, priorities, seven categories and sacrifice. A earns 3/2/1/0 for complete/incomplete/unsupported/absent reasoning. Other boxes earn 5/3/1/0 for complete evidence/sound but partial support/relevant assertion/no relevant reasoning. Accept supported alternatives. Carry errors once."
+s09-E8,Savings override access.,,,E,"Add to transfer 4 for 2 explained, 1 correct without support, 0 otherwise."
+s09-E12,Savings excuse unsafe gates.,,,E,"One each for accurate mechanism, relevant evidence, checkable criterion, evidence-linked revision and limitation. Use own records. Keep missing evidence open."
+s09-P124-1,The input cannot change the speed of loss.,,,x,"Link the change to clarity, kelp or waves as assigned."
+s09-P124-2,The need makes toes longer.,,,x,Put variation before selection.
+s09-P124-3,Survival made all beaks grow larger.,,,x,Identify inherited variation in beak size already present when selection acted.
+s09-P124-4,All the sediment moves upstream.,,,x,"Mark a puzzle, draw the direction of transport and predict an outline change linked to a plausible deposit location."
+s09-P124-5,Nine fish in each proves equal diversity.,,,B,Distinguish the species measure from the equal totals and service.
+s09-P124-6,Any fall after installation proves the trap caused it.,,,C,Check the cutoff and compare both changes in this setting.
+s09-P124-7,Test the seal without a load.,,,x,Combine the two tested strengths and check both together.
+s09-P124-8,The outlines prove sediment alone shaped the shore.,,,C,Trace both directions and qualify an inferred link.
+s09-P124-9,The diagram gives exact distances.,,,x,Offer a plausible second influence.
+s09-P125-1,The increase after fencing proves it worked.,,,C,"Use the unfenced result to limit the claim. The second part, without a cue, names a smaller or no rise nearby."
+s09-P125-2,Every ledge gained two.,,,x,Separate the local loss from the combined gain.
+s09-P125-3,The lower beds are blocked.,,,x,Locate the break relative to the starting point.
+s09-P125-4,Require clean power with no test.,,,A,Name an observable limit and the consequence of breaking it.
+s09-P125-5,Make passage nice.,,,A,Identify needs and wants with one test and a plausible consequence.
+s09-P125-6,A good view excuses unsafe access.,,,E,Give a reason for a preference within the limits.
+s09-P126-1,Promise better service.,,,A,"Set a checkable cutoff against demand. The second part, without a cue, applies the check day by day."
+s09-P126-2,Equal counts give equal shares.,,,x,Use each total as its own base.
+s09-P126-3,"The area is 2,500 square meters.",,,x,Show the equivalent area in square meters.
+s09-P126-4,The open view cancels a missed delivery.,,,E,Screen each log before weighing the view.
+s09-P126-5,Ask for healthier habitat without a test.,,,A,"Link map evidence to the wider problem. Give seven tests or inspections with limits or priorities. Tie a need to its test, name a binding limit, justify the sacrifice and state an unknown."
+s09-P126-6,A quieter pump may miss deliveries.,,,E,Choose a preference and explain why both deliveries remain required. In the extension rank qualifying pumps by evidence or identify missing evidence for the preference.
+s09-P127-1,An excellent view makes up for the missing guard.,,,E,"Apply the safety requirement first. The second part, without a cue, lets the guarded design be ranked."
+s09-P127-2,All larvae must disappear.,,,x,Link exposure to possible survival change.
+s09-P127-3,A single empty pool proves extinction.,,,x,Distinguish local loss from loss throughout the range.
+s09-P127-4,More fish downstream must mean more species.,,,B,Connect lost access to reproduction or persistence.
+s09-P127-5,Extra flow below always opens the upstream route.,,,x,Trace one effect at a time with a service consequence.
+s09-P127-6,A large catch proves all species are protected.,,,B,Connect all six pressures to consequences. Justify one fitting change per reach and identify a harm that clear passage leaves unresolved. Accept other supported solutions.
+s09-P127-7,Mark the unknown amount as measured.,,,x,Represent an unresolved resource question.
+s09-P128-1,The larger shoal has more species.,,,B,Separate the individual count from richness.
+s09-P128-2,The timing proves the closure worked.,,,C,Name a plausible alternative to trail closure.
+s09-P128-3,Equal slopes make the predictions equally precise.,,,x,Relate scatter to prediction precision.
+s09-P128-4,The author counted every recovered population.,,,x,Identify a reported return to formerly empty habitat.
+s09-P128-5,Each column represents one year.,,,x,Locate the sampled peak and both intervals.
+s09-P128-6,Improve conditions somehow.,,,A,Explain a visible change using the mapped problem.
+s09-P128-7,More returning adults prove the treatment caused recovery.,,,C,Plot all measures with units and actual time gaps. Use their timing and limits to judge the claim.
+s09-P128-8,One later visit will prove the cause.,,,x,Name a change or persistence a new visit could detect.
+s09-P129-1,The timing proves the channel caused the rise.,,,C,Limit the causal claim using the rain record.
+s09-P129-2,The cover kept falling.,,,x,Show the dip and recovery.
+s09-P129-3,All growth guarantees long storage.,,,x,Separate uptake from lasting storage.
+s09-P129-4,Twice the trips must exactly double every cost.,,,x,Trace both burdens without assuming amounts.
+s09-P129-5,All routes eliminate every cost.,,,x,Compare three mechanisms and costs using a stated priority and one missing measure per route. Accept other supported orders.
+s09-P129-6,Simultaneous growth and falling carbon dioxide prove permanent storage.,,,C,Show a possible path and justify a priority covering storage and feeding effects.
+s09-P129-7,Every return trip is free.,,,x,Identify a possible additional travel burden.
+s09-P130-1,The shared timing proves storage.,,,C,Trace a plausible return of carbon.
+s09-P130-2,"Reeds trap silt, so the chain already closes.",,,D,Return to the reed population in the correct direction.
+s09-P130-3,The sediment necessarily increases all prey.,,,x,Locate the affected prey and connect to feeding.
+s09-P130-4,The gate reopens at 92.,,,x,Keep the previous position between trigger levels.
+s09-P130-5,A chain from nutrients to prey is already a loop.,,,D,"Show both directed loops, a delay, timed habitat evidence, an observable recovery test and an uncertain link."
+s09-P130-6,An adult response must be immediate.,,,x,Shift the dependent effect with the delay.
+s09-P131-1,Any sequence of impacts is feedback.,,,D,Check whether an effect returns to an earlier condition.
+s09-P131-2,Grazing must stop first.,,,x,Forecast a decline with grazing held constant.
+s09-P131-3,Dissolved pollutant must settle too.,,,x,Identify the directly affected measure.
+s09-P131-4,Start the second trial where the first ended.,,,x,Hold initial conditions and measurement procedure fixed.
+s09-P131-5,One strong result excuses the other limits.,,,E,"Show one feature and sequence, a protection mechanism, priorities, three forecasts against limits, possible cost and uncertainty. Accept justified alternatives."
+s09-P131-6,The result is already certain.,,,x,Name a relevant unmeasured condition.
+s09-P132-1,An average of ten clears both visits.,,,E,Check the individual minimum before using the average.
+s09-P132-2,One spring visit covers every season.,,,x,Limit the conclusion to the sampled interval.
+s09-P132-3,All three must rise.,,,x,Include equality in all three directions.
+s09-P132-4,More adults make all other results acceptable.,,,E,Compare the three common readings to the respective limits.
+s09-P132-5,One passing measure makes the version acceptable.,,,E,Keep all failures and use units. Compare the selected results with the saved forecast and justify one priority. Accept a correct forecast with no discrepancy.
+s09-P132-6,One trial settles every season.,,,x,Connect a possible change to a reading.
+s09-P124-10,The shore advanced exactly 50 meters.,,,x,Identify a visible change in the two outlines without assigning a distance.
+s09-P125-7,Matching totals mean equal richness.,,,B,Count species separately from individuals and compare the water service.
+s09-P125-8,Any drop proves the trap worked.,,,C,Check the treated result against the cutoff and compare both changes.
+s09-P127-9,Matching totals mean equal richness.,,,B,Count species separately from individuals and compare the water service.
+s09-P127-10,Any drop proves the trap worked.,,,C,Check the treated result against the cutoff and compare both changes.
+s09-P127-8,Popularity makes up for Sunday closures.,,,E,Apply the daily access requirement before weighing popularity.

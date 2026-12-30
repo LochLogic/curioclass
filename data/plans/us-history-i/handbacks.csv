@@ -155,17 +155,17 @@ from_day,to_day,what,where,minutes,error,note
 62,63,s04-X62,Warm-up,5,Y,"Y contrasts skill with legal status. T contrasts armed action and literacy resistance. Teach the largest group, everyone if more than a third of the class missed it. Give written cues for other errors."
 63,64,s04-X63,Warm-up,5,K,"K contrasts the action supported by both assigned fragments with an unsupported motive. Include the caption task. Teach the largest group, everyone if more than a third of the class missed it. Give written cues for other errors."
 64,65,s04-X64,On your own,5,V,Minutes 1 to 5 of chart work. Use one changed log detail for the lodging retry. V explains agency from a room request. H rejects a motive inferred from wet coats. Check one assigned retry privately per flagged reader.
-65,66,s04-X65,Warm-up,5,S,Return privately. Separate the argument against misconceptions from the reported equality claim. Contrast responses within each region.
-66,67,s04-X66,Warm-up,5,V,Return privately at opening. Use one contrast for related errors. A marked or new claim about outreach distinguishes an open invitation as a method from refusals limiting reach.
-67,68,s04-X67,Warm-up,5,F,"Return privately at opening. Use one contrast for related errors. Shared members could transfer experience, but teaching reading and petitioning against slavery had distinct aims."
-68,69,s04-X68,Warm-up,5,B,Return privately at opening. Use one contrast for related errors. She could leave and earn pay unlike someone legally held in slavery.
+65,66,s04-X65,Warm-up,5,S,"Return privately. Last five minutes, largest group only, whole class above one third. Give other misses written corrections. S, regional positions, or H, speaker and reporter."
+66,67,s04-X66,Warm-up,5,V,"Return privately. Last five minutes, largest group only, whole class above one third. Give other misses written corrections. V, connect one cited outreach detail to a requirement."
+67,68,s04-X67,Warm-up,5,F,"Return privately. Last five minutes, largest group only, whole class above one third. Give other misses written corrections. F, shared means versus distinct immediate ends."
+68,69,s04-X68,Warm-up,5,B,"Return privately. Last five minutes, largest group only, whole class above one third. Give other misses written corrections. B, right to leave, or X, power over terms despite pay."
 69,70,s04-X69,Set-up,1,V,Folded process cue only. Hold content for day 71.
 63,64,resistance opening,On your own,2,,"Return the claim cue in the folder. Writers act on it as they set the claim in context, inside the first five drafting minutes."
 64,65,resistance draft,Warm-up,2,,"Return written claim, agency, corroboration and limit feedback with E64."
 64,68,resistance draft,On your own,8,,Revise before scoring on day 70.
 69,71,s04-X69,Warm-up,1,V,Return with paper feedback and the check.
-70,71,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6 s04-E7 s04-E8 s04-E9 s04-E10 s04-E11 s04-E12 s04-E13 s04-E14 s04-E15 s04-E16 s04-E17 s04-E18,Groups,15,,Return privately in opening. Run three parallel contrasts by priority. Paper result pending until final reading.
-71,72,s04-X71,Warm-up,0,AD,"Return privately before the day 72 warm-up begins, after marking day 71. Include a written prompt for missing evidence."
+70,71,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6 s04-E7 s04-E8 s04-E9 s04-E10 s04-E11 s04-E12 s04-E13 s04-E14 s04-E15 s04-E16 s04-E17 s04-E18,Groups,15,,Return privately in opening. Run three five-minute rounds in four parallel groups by priority. Paper result pending until final reading.
+71,72,s04-X71,Together,2,AD,Requested sentence comparison minutes two and three. Return the actual correction and evidence with prompt. Cite a detail and justify the correction. Check privately after readiness practice during circulation. Keep hook and cotton retrieval. Receiving page needs alignment.
 57,58,s04-X57,On your own,5,D,"L or D. Minutes 1 to 5. One changed retry per flagged reader, priority first. L separate planting from cleaning. D explain what a missing shipment costs a mill. Join dated annotations immediately afterward. Compare privately in minute 5."
 58,59,s04-X58,On your own,5,C,"I or C. Minutes 2 to 6. One changed retry per flagged reader, priority first. I test a later sale inside Georgia. C use the other emancipation chronology to challenge universal growth. Join financing and repayment annotations immediately afterward. Compare privately in minute 6. Everyone completes or checks the loan trace in minute 7."
 59,60,s04-X59,On your own,5,D,"N or D. Minutes 1 to 5. One changed retry per flagged reader, priority first. N use certificate 8 in opener 4.3 to distinguish whose life is insured from which holder could collect after a covered death. D trace how a Louisiana crop failure could threaten Northern repayment. End with private comparison."
@@ -175,3 +175,35 @@ from_day,to_day,what,where,minutes,error,note
 62,63,s04-X62,On your own,5,T,First five reading minutes. Y tests alphabet learning against legal release. T tests informal teachers against the restriction. Check one assigned retry privately per flagged reader.
 63,64,s04-X63,On your own,5,K,First five drafting minutes. K bounds an agreement or shared pattern in the research pair and rejects an unsupported motive. Check one assigned retry privately per flagged reader.
 64,65,s04-X64,Warm-up,5,H,"After the two-minute paper return use the draft exercise. V links an actor to a reason. H removes an unsupported motive. V first in ties. Teach the largest group, everyone if more than a third of the class missed it. Give written cues for other errors."
+65,66,s04-X65,On your own,5,S,Minutes 1 to 5 of drafting. S compares hosting abolitionists with blocking their talks in an invented Southern county. H separates Bell from Lee. One changed retry per flagged writer. Check privately and carry unresolved letters to day 71.
+66,67,s04-X66,On your own,5,V,Minutes 1 to 5 of response. V links a marked historical detail to a requirement with a reason. One changed retry per flagged writer. Check privately and carry unresolved letters to day 71.
+67,68,s04-X67,On your own,5,F,Minutes 10 to 14 after revision and collection. F identifies the signed requests as petitions and tests whether they prove shared aims using both demands. One changed retry per flagged writer. Check privately and carry unresolved letters to day 71.
+68,69,s04-X68,On your own,5,B,Minutes 1 to 5 of finishing. B compares quitting with compelled labor or X tests equal opportunity against training exclusion. One changed retry per flagged writer. Check privately and carry unresolved letters to day 71.
+69,71,s04-X69,On your own,5,V,"Paper feedback, minutes 11 to 15, any route. Identify a detail and explain how it changes or supports the reform connection. Check privately."
+71,72,s04-E18 history-only result,Together,1,,History alone. Request minute four of sentence comparison for private reading of the result from the folder. No resubmission. Receiving page needs alignment.
+71,78,s04-E18 paired final comments,Pairs,2,,Paired calendar only. Replace two minutes of paired timeline practice with private reading after three marking evenings following writing day 75. No resubmission. Receiving page needs alignment.
+93,96,C2-E1 C2-E2 C2-E3 C2-E4 C2-E5,warm-up,1,,Return the sheet with the five short responses in the numbered folder. Use the priority cue in Groups.
+94,96,C2-E6,warm-up,1,,Return the sheet with the plan and argument in the numbered folder. Use the priority cue in Groups.
+95,96,C2-E7 C2-E8,warm-up,1,,"Return the sheet with the questions, notes and critique in the numbered folder. Use the priority cue in Groups."
+96,96,C2-X96,exit,1,,Return each slip during the exit ticket before a different two-minute retry.
+96,97,s06-R1 s06-R2,warm-up,4,,"Return both marks. For many misses, open in minutes 1 to 3 and repair R1 in 4 to 7 including feedback and mill. For few misses, repair in independent minutes 2 to 5."
+96,98,s06-R2,warm-up,4,,"Use four warm-up minutes for the library and independent fund response, including overlap with A. Retry with the clinic. Recheck both readiness gaps on 99."
+97,98,s06-X97,On your own,5,A,"Return at opening. Workshop and dock in minutes 1 to 5. With late slips, mark during reading and drafting, then use minutes 5 to 9."
+98,99,s06-X98,Warm-up,5,Q,"Return at opening. Minutes 4 to 8 for pattern, council and jury. Late writers join independently. Return cues by independent minute 5 for jury review. One priority per student."
+99,100,s06-X99,Warm-up,5,B,Return at opening. Minutes 4 to 8 for decree and enrollment. Late writers join independently. Return cues by independent minute 3 for enrollment review.
+99,100,s06-X99,On your own,10,A,"Return at opening. One priority per student. Separate groups even when both are large. Use minutes 1 to 5 for A (lab then archive), 6 to 10 for C (hours then tutors). With late slips, mark first and use 3 to 7 then 8 to 12."
+100,101,s06-X100,Warm-up,5,D,Return at opening. Minutes 4 to 8 for journal and theater. Late writers join independently. Return cues by independent minute 8 for theater review.
+100,101,s06-X100,On your own,5,E,"Return at opening. Copied letters and listener in minutes 1 to 5. With late slips, mark first and use minutes 9 to 13."
+101,102,s06-X101,On your own,10,I,"Return at opening. One priority per student. Separate turns even if both large. Minutes 1 to 5 for I (P101-11 then P101-9), 6 to 10 for E (P101-12 then P101-10). Read from the section 6.1 practice key. Carry unresolved letters to 103."
+102,103,s06-X102,Warm-up,5,P,Return at opening. Witness or delegate.
+103,104,s06-X103,On your own,5,L,Return at opening. Find a current act of government.
+104,105,s06-X104,Warm-up,5,K,Return at opening. Policy versus choice within it.
+105,106,s06-X105,Warm-up,5,L,Return at opening. Locate a fresh civic decision.
+106,107,s06-X106,Warm-up,5,N,Return at opening. Narrow a generalization.
+107,108,s06-X107,Set-up,1,,"Return at opening. Return a private process cue, then put away. Defer teaching until 109."
+109,110,s06-X109,Warm-up,1,,Return at opening. Return with a private five-minute folder retry on day-school entry for repeat misses. Preserve the opening retrieval.
+108,109,s06-E1 s06-E2 s06-E3 s06-E4 s06-E5,Groups,10,,Return in first five opening minutes. Repair one priority in parallel. Include outstanding G or H from 107.
+107,109,s06-X107,Warm-up,1,,Assign unresolved voting or protection needs to the citizenship group with the paper.
+71,72,s04-X69 follow-up,Together,1,V,"Requested sentence comparison minute one, separate from AD and results. Return a different marked inquiry detail privately. Explain its effect on the reform link. Check privately during circulation after readiness practice. Receiving page needs alignment."
+97,102,s06-P97-1,Warm-up,5,,"Return Rules and participation with the removal map and marked explanations. If deferred, use the preceding three minutes for retrieval. Check explanations and repair the boundary and governing nation (Cherokee Nation) before the treaty. Keep for 104."
+98,99,s06-X98,On your own,2,,Weak prediction group in minutes 4 to 5 or 9 to 10 with late tickets. Test a further change beyond attendance. Give Q writers only a written prediction cue.

@@ -157,10 +157,10 @@ ticket-64 4.4,64,64 65,private folder,student,courses/us-history-i/u04-4/ticket-
 ticket-65 4.5,65,65 66,private folder,student,courses/us-history-i/u04-5/ticket-65.md
 ticket-66 4.5,66,66 67,private folder,student,courses/us-history-i/u04-5/ticket-66.md
 ticket-67 4.5,67,67 68,private folder,student,courses/us-history-i/u04-5/ticket-67.md
-ticket-68 4.5,68,68 69,private folder,student,courses/us-history-i/u04-5/ticket-68.md
+ticket-68 4.5,68,68 69 71,private folder,student,"courses/us-history-i/u04-5/ticket-68.md | Keep the returned agreement for Status on day 71, including at home."
 ticket-69 4.5,69,69 71,private folder,student,courses/us-history-i/u04-5/ticket-69.md
-ticket-71 4.5,71,71,private folder,student,courses/us-history-i/u04-5/ticket-71.md
-insert-70 4.5,70,70,private folder,student,courses/us-history-i/u04-5/insert-70.md
+ticket-71 4.5,71,71,private folder,student,courses/us-history-i/u04-5/ticket-71.md | Stage both sides in the private day 72 folder with the evidence prompt for a checked correction.
+insert-70 4.5,70,70 71,private folder,student,courses/us-history-i/u04-5/insert-70.md | Return both parts with the assessment.
 sources-51 4.1,51,51 52 53 68,private folder,student,courses/us-history-i/u04-1/sources-51.md
 sources-52 4.1,52,52 53 57 71,private folder,student,courses/us-history-i/u04-1/sources-52.md
 sources-53 4.1,53,53 54 58 63 68,private folder,student,courses/us-history-i/u04-1/sources-53.md | Day 58 uses the saved workers’ chart with a numbered movement continuation. Retain together for day 68.
@@ -191,12 +191,12 @@ ticket-63-d 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticke
 research-e 4.4,63,63 64 68,private folder,student,courses/us-history-i/u04-4/research-e.md
 ticket-63-e 4.4,63,63 64,private folder,student,courses/us-history-i/u04-4/ticket-63-e.md | Prepare 30 learning sets in all so anyone can switch. Pair every file including spares with a matching folded ticket. Keep tickets in the teacher file until exit. Issue only the final choices.
 sources-64 4.4,64,64 65 68 70 71,teacher file,room,"courses/us-history-i/u04-4/sources-64.md | One room master. Use it as the reference for feedback labels at return, revision, scoring and results. Each student retains the five fields on the numbered resistance analysis."
-sources-65 4.5,65,65 66 69 71,private folder,student,courses/us-history-i/u04-5/sources-65.md
-sources-66 4.5,66,66 67 69,private folder,student,courses/us-history-i/u04-5/sources-66.md
-sources-67 4.5,67,67 69 71,private folder,student,courses/us-history-i/u04-5/sources-67.md
-sources-68 4.5,68,68,private folder,student,courses/us-history-i/u04-5/sources-68.md
-sources-69 4.5,69,69 71,private folder,student,courses/us-history-i/u04-5/sources-69.md
-sources-71 4.5,71,71,private folder,student,courses/us-history-i/u04-5/sources-71.md
+sources-65 4.5,65,65 66 67 69 71,private folder,student,courses/us-history-i/u04-5/sources-65.md
+sources-66 4.5,66,66 67 69,teacher file,room,"courses/us-history-i/u04-5/sources-66.md | One room master. Retain numbered student work in folders, tour test, context locator and draft. Individual home and accessible copies."
+sources-67 4.5,67,67 69 71,teacher file,room,"courses/us-history-i/u04-5/sources-67.md | One room master. Retain numbered student work in folders, reader note, response and reform link. Individual home and accessible copies."
+sources-68 4.5,68,68,teacher file,room,"courses/us-history-i/u04-5/sources-68.md | One room master. Retain numbered student work in folders, comparison and closing judgment. Individual home and accessible copies."
+sources-69 4.5,69,69 71,teacher file,room,"courses/us-history-i/u04-5/sources-69.md | One room master. Retain numbered student work in folders, revision note and paper. Individual home and accessible copies."
+sources-71 4.5,71,71,teacher file,room,"courses/us-history-i/u04-5/sources-71.md | One room master. Retain numbered student work in folders, priority route notes. Individual home and accessible copies."
 opener 4.1,51,51 52 53 54,teacher file,room,courses/us-history-i/u04-1/opener.md
 key 4.1,51,51 52 53 54,teacher file,room,courses/us-history-i/u04-1/key.md
 opener 4.2,55,55 56 57,teacher file,room,"courses/us-history-i/u04-2/opener.md | Use the day 57 cases, including s04-P56-16, and the school-access recheck."
@@ -206,14 +206,14 @@ key 4.3,57,57 58 59,teacher file,room,"courses/us-history-i/u04-3/key.md | One p
 opener 4.4,60,60 61 62 63 64,teacher file,room,courses/us-history-i/u04-4/opener.md
 key 4.4,60,60 61 62 63 64,teacher file,room,courses/us-history-i/u04-4/key.md | One private copy. Exclude from student and home packets.
 opener 4.5,65,65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-5/opener.md
-key 4.5,65,65 66 67 68 69 70 71,private folder,student,courses/us-history-i/u04-5/key.md
+key 4.5,65,65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-5/key.md | One private teacher copy only. Exclude from student folders and home student packets.
 record 4.1,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71,teacher file,room,courses/us-history-i/u04-1/record.md
 unit 4 paper supplies,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 71,desk,student,"Pencil, loose paper, strip, timeline, private folder and half slips."
 unit 4 question board,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69,wall,room,Cover prompts before assessment. Use hand copies without a projector.
 unit 4 family note,51,51,home,student,English and Spanish.
 resistance analysis,63,63 64 65 68 70 71,private folder,student,"Keep the numbered draft with its copied sources-64 feedback area and priority. Return written feedback day 65, revise day 68, score day 70 and return day 71."
-reform paper,56,56 57 61 65 66 67 68 69 70 71,private folder,student,"Feedback day 67, revision day 69. Score on 71 or after writing day 75."
-assessment paper,70,70 71,teacher file,student,Fresh student page plus separate unseen insert.
+reform paper,56,56 57 61 65 66 67 68 69 70 71,private folder,student,"Feedback on 67, revision on 69. Paired writers keep the full draft for ELA day 70. History holds only the numbered note with excerpts for private return on 71. Score the one final submission after ELA day 75 and return comments on 78. History alone submits on 69 for results on 72."
+assessment paper,70,70 71,teacher file,student,Fresh student page plus separate unseen insert. Stage fresh reflection paper for the four minutes after collection if the display stays covered.
 process cue,69,69 70 71,private folder,student,"Folded process note, no content before the assessment."
 day 54 return,54,54 55,private folder,student,The completed numbered s04-X54 with ticket-54 4.1 on the back. Return this same slip for the pressure and accusation repair on day 55. No new copy.
 unit 4 reading packet,51,51 52 53 54 55 56 57 58 59,private folder,student,"Order or borrow 30 reusable sets before unit 4. Issue sources-51 through sources-55 with student pages on reverse by day and sources-56 with menu 4.2. Keep 30 clean two-sided tickets per day separate until exit. Retain numbered work and individual sources for the later days in their rows. See openers 4.1 and 4.2 for timing and individual screen alternative. | Extend through day 59 per opener 4.3. Include individual readings with directions, earlier maps and chart, numbered paper and thirty withheld two-sided tickets per day."
@@ -222,3 +222,38 @@ day 55 return,55,55 56,private folder,student,Return completed numbered s04-X55 
 returned day 56 slip,56,56 57,private folder,student,Return completed numbered s04-X56 with ticket-56 4.2 privately. No new copy. File the question with menu 4.2.
 day 56 survey strip,56,57,private folder,student,Completed strip from day 56 unit 4 paper supplies. Return privately with both ticket sides and menu. Include J and U even with a sound ticket.
 day 57 rights recheck strip,57,57 58,private folder,student,Numbered school-access answer collected with X57. Return written corrections for the movement row beside the saved workers’ chart.
+methods cue 4.5,65,65,private folder,student,Retrieve the retained day 56 survey strip marked Link method to aim. Use on the regional chart after any lodging retry.
+adult retry list 4.5,65,65,teacher file,room,"courses/us-history-i/u04-4/d064.md, courses/us-history-i/u04-4/opener.md, courses/us-history-i/u04-2/opener.md. Room request or wet coats. Keep the credited advertising prompt for the chart."
+unseen record 4.5,70,70 71,teacher file,room,courses/us-history-i/u04-5/key.md | Private supplement beside cell 16. Copy the five spaces on the teacher record for each writer.
+readiness key 4.5,71,71,teacher file,room,courses/us-history-i/u05-1/key.md | Private scoring and miss definitions for the four readiness questions.
+readiness record 4.5,71,71,teacher file,room,courses/us-history-i/u05-2/record.md | Use the existing unit 5 record sheet privately. One judgment per question.
+chosen resistance file 4.5,71,71,private folder,student,"Return only the matching retained file from courses/us-history-i/u04-4/research-a.md, courses/us-history-i/u04-4/research-b.md, courses/us-history-i/u04-4/research-c.md, courses/us-history-i/u04-4/research-d.md, courses/us-history-i/u04-4/research-e.md."
+route excerpts 4.5,71,71,private folder,student,"Retain selected lines only as assigned. February strike in courses/us-history-i/u04-1/sources-53.md, cultivation in courses/us-history-i/u04-3/sources-57.md, restriction and response in courses/us-history-i/u04-4/sources-62.md."
+outcomes pair 4.5,71,71,private folder,student,"For every outcomes reader, retain courses/us-history-i/u04-2/sources-55.md B and supply courses/us-history-i/u04-4/reform-b.md entry 5 regardless of research choice."
+paper returns 4.5,71,71,private folder,student,Day 71 annotated note and private follow-up cue if needed. Stage the marked inquiry detail for unresolved V on 72. History alone receives results on 72. Paired writers receive comments on 78 after three evenings following ELA day 75. No resubmission.
+five decisions,93,93 96,numbered folder,student,Keep the student sheet with the five short responses.
+independence records,94,94 96,numbered folder,student,Keep the student sheet with the plan and argument.
+removal account,95,95 96,numbered folder,student,"Keep the student sheet with the questions, notes and critique."
+mid-year key,93,93 94 95 96,teacher folder,room,Record and cues stay private.
+repair choices,96,96,numbered folder,student,Copy with school access on the reverse.
+school access,96,96 97 98 99,numbered folder,student,Return on day 97. Retain for separate repairs and the recheck.
+Rules and participation,97,97 102 104,numbered folder,student,Folded reading and organizer. Retain the keyed removal map and marks in numbered folders for days 102 and 104.
+Racial terror and enforcement,98,98 99,numbered folder,student,Day 98 folded reading and organizer. On day 99 the teacher reads the quiet summary from a retained copy.
+Schooling and wealth,99,99,numbered folder,student,Folded reading and organizer.
+Black colleges and writers,100,100,numbered folder,student,Folded reading and organizer.
+Reading a disputed novel,101,101,numbered folder,student,Folded reading and organizer.
+Treaty and land control,102,102 104,numbered folder,student,Folded reading and organizer.
+Plains wars and military violence,103,103,numbered folder,student,Folded reading and organizer.
+Reading Between the Lines,104,104 105,numbered folder,student,Folded reading and organizer.
+What Were the Results of Allotment?,105,105,numbered folder,student,Folded reading and organizer.
+Boarding schools and survival,106,106,numbered folder,student,Folded reading and organizer.
+Rights and citizenship,107,107,numbered folder,student,Folded reading and organizer.
+Freedom after 1877,108,108 109,secure assessment file,student,Issue at the named sitting only. Collect both pieces.
+Revision and transfer,109,109,numbered folder,student,One group panel per writer.
+Unit 6 question board,97,97 98 99 100 101 102 103 104 105 106 107,wall,room,Cover for assessment.
+Unit 6 source notes,97,97 98 99 100 101 102 103 104 105 106 107,folder,student,"Timeline, scale and blank organizers. The removal key stays on Rules and participation."
+Unit 6 writing supplies,97,97 98 99 100 101 102 103 104 105 106 107 108 109,desk,student,Pencil and lined paper.
+Unit 6 tickets,97,97 98 99 100 101 102 103 104 105 106 107 109 110,dated packets,student,Half slips. Return privately next class.
+Unit 6 evidence record,97,97 98 99 100 101 102 103 104 105 106 107 108 109,teacher file,room,"Private keys, groups and record."
+lodging return 4.5,65,65 71,private folder,student,"Retain the numbered day 64 ticket from courses/us-history-i/u04-4/ticket-64.md after an unresolved lodging retry on day 65. Use its log for the written move on day 71, including at home."
+Unit 6 teacher set,97,97 98 99 100 101,teacher file,room,"Board marker, scissors, section opener and family note master. Student folders are numbered, one each."

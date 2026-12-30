@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Read the changed marking lines: day 43's scoring is 90 minutes that night and 45 each after days 44 and 47, and those two days now print 55 minutes with the reason. Nothing else changed.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:english-language-arts-grade-7:2.3": {"docs/courses/english-language-arts-grade-7/u02-3.md": "2da846f7b30aabd9", "courses/english-language-arts-grade-7/u02-3/choices.md": "baacb6641addbd62", "courses/english-language-arts-grade-7/u02-3/cover-graph.md": "9790672de9966ad3", "courses/english-language-arts-grade-7/u02-3/note-1.md": "3a8afe3a22513e67", "courses/english-language-arts-grade-7/u02-3/note-2.md": "bc09902c3f72725d", "courses/english-language-arts-grade-7/u02-3/note-3.md": "51abecc5f081243a", "courses/english-language-arts-grade-7/u02-3/note-4.md": "85a7a287cd20e42c", "courses/english-language-arts-grade-7/u02-3/note-5.md": "e37ff0ec100074df", "courses/english-language-arts-grade-7/u02-3/note-6.md": "d38effcd8dd800c3", "courses/english-language-arts-grade-7/u02-3/note-7.md": "282a70803925805d", "courses/english-language-arts-grade-7/u02-3/note-8.md": "266d8f3e3b837808", "courses/english-language-arts-grade-7/u02-3/note-9.md": "97ecb3f198d6fd7e", "courses/english-language-arts-grade-7/u02-3/opener.md": "b677b1dc72fc1672", "courses/english-language-arts-grade-7/u02-3/two-fields.md": "e28089b5447cec12", "courses/english-language-arts-grade-7/u02-3/viewing.md": "7e98712d47a22b74"}} -->

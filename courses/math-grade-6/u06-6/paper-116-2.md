@@ -7,6 +7,8 @@ credit: ours
 ---
 # Short paper 2
 
+<style>body.student:not(.large) {font-size:12pt;line-height:1.28} body.student:not(.large) p {margin:0.3em 0}</style>
+
 Name ______________________
 
 S2b. [[s06-S2b]]
@@ -33,9 +35,13 @@ S5. [[s06-S5]]
 
 <div style="height:32px;border-bottom:1px solid #888"></div>
 
-| Sum | Terms | Product | Factors | Coefficient | Quotient |
-|---|---|---|---|---|---|
-| ____ | ____ | ____ | ____ | ____ | ____ |
+| Sum | Terms | Product |
+|---|---|---|
+| ______________ | ______________ | ______________ |
+
+| Factors | Coefficient | Quotient |
+|---|---|---|
+| ______________ | ______________ | ______________ |
 
 <div style="break-before:page"></div>
 
@@ -61,7 +67,10 @@ S8b. [[s06-S8b]]
 
 S6a. [[s06-S6a]]
 
-<div style="height:32px;border-bottom:1px solid #888"></div>
+| Formula | Substitution | Result | Unit |
+|---|---|---|---|
+| V = s^3 | ______________ | ______ | __________ |
+| A = 6s^2 | ______________ | ______ | __________ |
 
 S6b. [[s06-S6b]]
 

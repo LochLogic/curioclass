@@ -65,6 +65,19 @@ def ladders(subjects=CORE):
     return out
 
 
+def arts_courses():
+    """Every Arts and Music course id, from the subject column of course-list.csv, and the retired ones
+    (retired-courses.csv, whose reports and branches may still be about). Never told from a name's first word: the
+    courses are called acting, design, short-film (2026-12-29)."""
+    out = set()
+    for name, keep in (('course-list.csv', lambda r: r['subject'] == 'arts'), ('retired-courses.csv', lambda r: True)):
+        p = PLANS / name
+        if p.exists():
+            with open(p, encoding='utf-8', newline='') as f:
+                out |= {r['id'] for r in csv.DictReader(f) if keep(r)}
+    return out
+
+
 @lru_cache(None)
 def bands():
     """band_id -> list of grades (k, 1 ... 12), from data/bands.csv."""

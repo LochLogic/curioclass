@@ -9,11 +9,13 @@ credit: ours
 
 Name ______________________
 
-Squaring both factors in 3 × 2^2 gives 36. Only 2 repeats, giving 12. Ring the base in the worked expansion.
+Squaring both factors in 3 × 2^2 gives 36. Only 2 repeats, giving 12.
+
+[[s06-P117-3n]]
 
 ______________________________________________
 
-3 × 2^2 = 3 × 2 × 2
+4 × 3² = 4 × 3 × 3
 
 Mark the change. Explain why it matters.
 
@@ -23,4 +25,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4n]]
