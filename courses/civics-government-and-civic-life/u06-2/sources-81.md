@@ -7,7 +7,7 @@ credit: ours
 ---
 # Two voting campaigns
 
-Women organized for suffrage, the right to vote. Ida B. Wells founded the Alpha Suffrage Club in Chicago in 1913. State restrictions still obstructed Black women after ratification.
+Women organized for suffrage, the right to vote. Ida B. Wells founded the Alpha Suffrage Club in Chicago in 1913 for Black women seeking the vote. After ratification many states used racist laws to block Black voters. Black women kept organizing.
 
 *Curio Class paraphrase • National Park Service, Between Two Worlds.*
 
