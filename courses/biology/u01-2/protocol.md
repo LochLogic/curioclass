@@ -8,7 +8,7 @@ credit: ours
 
 # One comparison at a time
 
-Read the steps before proposing changes. Rotate jobs each day. Stop for discomfort. No one has to move, explain a choice, share a count or touch another person.
+Read the steps before proposing changes. Rotate jobs each day. If you feel dizzy, breathless or unwell, or your chest hurts, stop, sit down and tell the teacher. No one has to move, explain a choice, share a count or touch another person.
 
 ## Pulse
 
