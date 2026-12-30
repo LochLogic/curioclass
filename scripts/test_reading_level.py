@@ -99,7 +99,7 @@ class ReadingLevelTests(unittest.TestCase):
         self.assertEqual(rl.course_band('science-grade-5')[1:], ('3-5', 5.0))
         self.assertEqual(rl.course_band('science-grade-7')[1:], ('6-8', 8.0))
         self.assertEqual(rl.course_band('us-history-i')[1:], ('9-12', 12.0))
-        self.assertEqual(rl.course_band('dance-grades-k-to-2')[1:], ('K-2', 2.0))
+        self.assertEqual(rl.course_band('drama-and-dance-grades-k-to-2')[1:], ('K-2', 2.0))
 
     def test_cli_exits_zero(self):
         self.assertEqual(rl.main(['--course', 'us-history-i']), 0)
