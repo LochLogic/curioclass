@@ -10,18 +10,22 @@ teacher_note: Day 75 only. Use the guide for spoken or signed cues, one per spac
 
 <style>
 body.student:not(.large) {font-size:12pt;line-height:1.13}
-body.student td,body.student th {height:auto;padding:.25em}
+body.student td,body.student th {padding:.25em;vertical-align:top;text-align:left}
+body.student:not(.large) table {table-layout:fixed}
+body.student td,body.student th {height:.6in}
+body.student h2 ~ table td,body.student h2 ~ table th {height:.47in}
+body.student h2 + table td,body.student h2 + table th {height:.34in}
 body.student p {margin:.45em 0}
 body.student h2 {break-before:page}
 </style>
 
-Invented for practice. Year X. Public records for residents.
+Folder number __________ • Invented for practice. Year X. Public records for residents.
 
 P 5/8 Brook council clerk minutes • A majority petitions to reserve every evening park meeting slot for its group. A smaller group asks for equal access. A resident wants amplified speeches after midnight; nearby residents ask for quiet. The elected council member says, 'Most constituents support exclusive bookings, but I will oppose them because equal access matters.'
 
-L 5/15 Brook clerk report • The mayor disclosed a booking error, published the waiting list and opened a hearing. No later results are available.
+L 5/15 Brook clerk report • The mayor disclosed a booking error, published the waiting list and opened a hearing.
 
-S 6/2 State audit findings • The governor promised equal access to public offices, but the administration withheld its access review. The audit cannot establish the governor's motive.
+S 6/2 State audit findings • The governor promised equal access to public offices, but the administration withheld its access review.
 
 Q 6/5 Brook pool clerk notice • Every resident pays the same fee. The pool opens only after the water passes a safety test. Before any penalty, the clerk sends notice and holds a hearing on June 20, where residents may speak. A resident who thinks a fee was unfair may ask the clerk for a review. The elected town board set these rules.
 
@@ -54,7 +58,9 @@ Q 6/5 Brook pool clerk notice • Every resident pays the same fee. The pool ope
 | 4f Peaceful march | ______________ |
 | 4g Official signature | ______________ |
 
-4h ______________ 4i ______________
+| 4h __________ |
+| --- |
+| 4i __________ |
 
 | 5a __________ | 5b __________ | 5c __________ |
 | --- | --- | --- |

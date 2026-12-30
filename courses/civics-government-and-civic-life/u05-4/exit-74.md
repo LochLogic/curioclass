@@ -8,9 +8,15 @@ teacher_note: Use as the whole half slip. Say the record is invented for practic
 ---
 # Exit card 74
 
+Folder number __________
+
 Invented for practice. An elected board weighs a bus closure. A shop reports staffing trouble. Residents report missed appointments.
 
 Use exit card 74. What does a citizen owe both groups, including a way to test each claim?
+
+______________________________
+
+______________________________
 
 ______________________________
 

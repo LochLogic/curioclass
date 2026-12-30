@@ -17,6 +17,12 @@ Compare retained state powers with national taxation. Have each student mark wha
 
 Give notice before reading about enslavement. Explain forced transportation and return directly. Never assign roles or bargain over rights. Use both nations’ own accounts of continuing government. On day 25 discuss salmon and justice, read for twelve minutes and allow twelve for the document cartoon. Use the printed accounts if offline.
 
+## Content notes
+
+Use these notes all through unit 2. Warn students before day 23, which names forced captivity, transport and return, and before day 25, which tells of arrests and of officers attacking Native fishers. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Black or Native student to speak for a people or to react for the class. If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Before class
 
 Set out folders, pencils, notebooks, printed records, the private key in key.md and half slips for daily exits. Use the unit record. Read difficult wording aloud and offer enlarged print or a scribe. Give no personal examples. Pair fifteen teams simultaneously for one minute each way or allow private writing. Protect makeup time before sharing feedback. On days 23 and 25 use the five-minute opening repairs as printed. Keep all scores private.
