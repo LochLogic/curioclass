@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Leaving 21 for x in x + 8 = 21 changes one side. Subtracting on both gives 13. Match both subtractions.
+Leaving 21 for x in x + 8 = 21 changes one side. Subtracting on both gives 13. [[s06-P117-3d]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4d]]

@@ -9,11 +9,11 @@ credit: ours
 
 Name ______________________
 
-Splitting 2(k + 6) + 8 into four outer terms breaks a product. There are two. Cover the grouped sum and mark the outer plus.
+Splitting 2(k + 6) + 8 into four outer terms breaks a product. There are two. [[s06-P117-3g]]
 
 ______________________________________________
 
-2(k + 6) and 8
+2(k + 6) + 8
 
 Mark the change. Explain why it matters.
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4g]]

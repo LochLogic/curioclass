@@ -9,6 +9,6 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 Invented for practice. Read only the assigned branch.
 
-A. A port lists no overseas arrivals. A court records forced sales between districts that year. An editor declares slavery over.
+A. A port lists no overseas arrivals. A court file records enslavers selling enslaved people between districts that year. An editor declares slavery over.
 
 B. A journalist publishes part of one interview. An editor claims everyone remembered the same thing.
