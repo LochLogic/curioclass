@@ -30,6 +30,7 @@ weeks or numbers these 32 is not settled yet (continuity review 2026-11-14, E5).
 | Science and social studies K to 2 | Fewer than five days a week, as their frames set | Science K 29, grade 1 29, grade 2 28; social studies K 30, grade 1 31, grade 2 31 (the `WEEKS` table in `scripts/frame.py`), so their year-end checks come before ELA's and math's |
 | US Government and Politics | Every school day, fall half | 16, school days 1 to 80 |
 | Economics | Every school day, spring half | 16, school days 81 to 160 |
+| Arts and Music | As docs/courses/arts/STANDARD.md, section 3.4 sets: once a week in K to 5; every school day in the studios and in most high school courses | Music and Visual Art K to 5: 32 each. Studios: 8. 80-lesson high school courses: 16. The optional drama and dance sets have no place in the year |
 
 A course with D course days spread over W weeks puts course day n on school day `start + ceil(n x 5W / D)`, so its days fall evenly across its weeks. Once a scope and sequence is written, its `data/plans/<course>/days.csv` may give each day a `school_day` column, and that column wins. From 2026-11-14 `scripts/frame.py` builds that course's rows of `data/plans/calendar.csv` from its days.csv (`days_calendar`): each day on its `school_day` where filled and on the even spread otherwise, a unit's or a check's days cut into separate rows wherever another day falls between, so a held day (a look-back taught weeks later, an on-the-day holiday lesson) shows in its own week. A course with no days.csv, or one whose check days do not match its frame's Course-level checks table, is still read from its frame. Inside a week, the weekday a `school_day` names is a placeholder: two band courses may place a twice-a-week course on different weekdays (school days 2 and 4, or 3 and 5), and a school sets its own meeting days. Only the week is a promise (group reads 2026-11-26).
 
@@ -37,10 +38,10 @@ A course with D course days spread over W weeks puts course day n on school day 
 
 A course-level check is a check that sits outside every unit and covers several units (GLOSSARY). Each one is followed by its respond day or days.
 
-1. **K to 5, one classroom teacher.** No school week holds the course-level check days of two of the classroom teacher's courses: the four core subjects, health and SEL. Specials (arts, physical education, computer science, library, English language development) have their own teacher and slot and do not count (`classroom_course` in scripts/frame.py; lead calendar pass 2026-11-26). A grade's year-end checks fall in four different weeks: science and social studies first (weeks 28 to 30), math in week 31, ELA in week 32.
+1. **K to 5, one classroom teacher.** No school week holds the course-level check days of two of the classroom teacher's courses: the four core subjects, health and SEL. Specials (music, visual art, physical education, computer science, library, English language development) have their own teacher and slot and do not count (`classroom_course` in scripts/frame.py; lead calendar pass 2026-11-26). An optional drama or dance unit has no course-level check and never counts, whoever teaches it (Lemay, 2026-12-29). A grade's year-end checks fall in four different weeks: science and social studies first (weeks 28 to 30), math in week 31, ELA in week 32.
 2. **K to 2.** The ELA and math one-to-one checks fall in different weeks and at least five school days apart, because one adult hears every child alone.
-3. **6 to 8, a teacher per subject.** No school day holds two subjects' mid-year check days. Every course counts, except that the arts electives count as one, since a student takes one arts elective at a time (lead calendar pass 2026-11-26). Week 32 is a finals week, as in high school, and may hold every subject's year-end check.
-4. **9 to 12.** Week 32 (and week 16 for a half-year course) is a finals week. No other rule.
+3. **6 to 8, a teacher per subject.** No school day holds two subjects' mid-year check days. Every course counts, except that the arts electives count as one, since a student takes one arts studio at a time (lead calendar pass 2026-11-26). A studio runs 8 weeks and its one course-level check is at its own end, so a school that runs four in a year has four such checks; each keeps off the other subjects' mid-year check days (Lemay, 2026-12-29). Week 32 is a finals week, as in high school, and may hold every subject's year-end check.
+4. **9 to 12.** Week 32 (and week 16 for a half-year course) is a finals week. No other rule. An 80-lesson arts course is a half-year course. A shorter arts course ends on its own last lesson.
 5. **The tools, in this order.** (a) A course that meets fewer than five days a week chooses its weeks. (b) Review days split around a check. (c) A check moves to the other side of the unit next to it, and its "What it checks" cell changes with it. A unit never moves to make room for a check.
 
 The frame-side moves that bring every K to 8 grade inside the rule are listed per frame in `docs/reviews/baseline-1-structure-fixes-2026-11-14.md`. They were applied on 2026-11-14 (docs/reviews/baseline-1-cleanup-2026-11-14.md), and `frame.py calendar` shows no break. Tool (a) is written as a pin in `PINS` in scripts/frame.py: a course day placed on a chosen school day, with the days before and after it spread evenly. Three core courses use one (science grade 2, social studies grade 2, science grade 5), each named in its frame's Days bullet. Since 2026-11-26 pins live in the `pins` column of data/plans/course-list.csv; the lead calendar pass added three after-core pins (physical education 6 to 8, computer science grade 6, health 3 to 5), each named in its frame's Course-level checks text.
@@ -54,7 +55,8 @@ courses, and picks its own electives. `python -X utf8 scripts/school_year.py che
 published at curioclass.org/ops/year/ with the work board.
 
 - **Day budget.** `data/plans/day-budget.csv` names each grade's default course load: one course per `slot` (one
-  arts discipline at a time from grade 6, two in K to 5; one grade 12 math and science; government and economics as
+  arts course at a time from grade 6, and Music and Visual Art in K to 5, with the optional drama and dance sets never in the
+  default load; one grade 12 math and science; government and economics as
   the grade 12 social studies), with the rest as `option` swaps and English language development as `el`, shown
   apart. Minutes a week are lessons a week times minutes a lesson from data/plans/frames.csv, counted only in the
   weeks the course meets under that grade on this calendar. A grade whose default load passes 360 teaching minutes a
@@ -87,11 +89,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 <!-- gen:calendar -->
 | Grade | Course | Course-level check days (weeks) | Units end (week) |
 |---|---|---|---|
-| K | dance-grades-k-to-2 | Year K mid-year (week 18 week 18, Year K year-end (week 26 week 26 | 32 |
-| K | media-arts-grades-k-to-2 | Year K mid-year (week 21 week 21, Year K year-end (week 32 week 32 | 31 |
-| K | music-grades-k-to-2 | Year K mid-year (week 19 week 19, Year K year-end (week 25 week 25 | 32 |
-| K | theater-grades-k-to-2 | Year K mid-year (week 19 week 19, Year K year-end (week 27 week 27 | 32 |
-| K | visual-arts-grades-k-to-2 | Year K mid-year (week 18 week 18, Year K year-end (week 26 week 26 | 32 |
 | K | computer-science-kindergarten | Course-level check, mid- week 12, Course-level check, year week 27 | 32 |
 | K | english-language-arts-kindergarten | Check 1 week 16, Check 2 week 32 | 32 |
 | K | english-language-development-grades-k-to-2 | Kindergarten mid-year (w week 18, Kindergarten year-end (w week 28 | 32 |
@@ -102,11 +99,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | K | science-kindergarten | Course-level check, mid- week 14, Course-level check, year week 29 | 28 |
 | K | social-and-emotional-learning-grades-k-to-2 | Kindergarten mid-year ch week 11, Kindergarten year-end ch week 26 | 32 |
 | K | social-studies-kindergarten | 1, mid-year week 15, 2, year-end week 30 | 29 |
-| 1 | dance-grades-k-to-2 | Year 1 mid-year (week 17 week 17, Year 1 year-end (week 25 week 25 | 32 |
-| 1 | media-arts-grades-k-to-2 | Year 1 mid-year (week 21 week 21, Year 1 year-end (week 32 week 32 | 31 |
-| 1 | music-grades-k-to-2 | Year 1 mid-year (week 17 week 17, Year 1 year-end (week 25 week 25 | 32 |
-| 1 | theater-grades-k-to-2 | Year 1 mid-year (week 20 week 20, Year 1 year-end (week 27 week 27 | 32 |
-| 1 | visual-arts-grades-k-to-2 | Year 1 mid-year (week 18 week 18, Year 1 year-end (week 26 week 26 | 32 |
 | 1 | computer-science-grade-1 | Course-level check, mid- week 13, Course-level check, year week 27 | 32 |
 | 1 | english-language-arts-grade-1 | Check 1 week 16, Check 2 week 32 | 32 |
 | 1 | english-language-development-grades-k-to-2 | Grade 1 mid-year (week 1 week 18, Grade 1 year-end (week 2 week 28 | 32 |
@@ -117,11 +109,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 1 | science-grade-1 | Course-level check, mid- week 15, Course-level check, year week 29 | 28 |
 | 1 | social-and-emotional-learning-grades-k-to-2 | Grade 1 mid-year check ( week 9, Grade 1 year-end check ( week 26 | 32 |
 | 1 | social-studies-grade-1 | 1, mid-year week 14, 2, year-end week 31 | 31 |
-| 2 | dance-grades-k-to-2 | Year 2 mid-year (week 17 week 17, Year 2 year-end (week 25 week 25 | 32 |
-| 2 | media-arts-grades-k-to-2 | Year 2 mid-year (week 21 week 21, Year 2 year-end (week 32 week 32 | 31 |
-| 2 | music-grades-k-to-2 | Year 2 mid-year (week 17 week 17, Year 2 year-end (week 25 week 25 | 32 |
-| 2 | theater-grades-k-to-2 | Year 2 mid-year (week 17 week 17, Year 2 year-end (week 27 week 27 | 32 |
-| 2 | visual-arts-grades-k-to-2 | Year 2 mid-year (week 17 week 17, Year 2 year-end (week 26 week 26 | 32 |
 | 2 | computer-science-grade-2 | Course-level check, mid- week 11, Course-level check, year week 26 | 32 |
 | 2 | english-language-arts-grade-2 | Check 1 weeks 15 to 16, Check 2 week 32 | 32 |
 | 2 | english-language-development-grades-k-to-2 | Grade 2 mid-year (week 1 week 17, Grade 2 year-end (week 2 week 27 | 32 |
@@ -132,11 +119,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 2 | science-grade-2 | Course-level check, mid- week 20, Course-level check, year week 28 | 27 |
 | 2 | social-and-emotional-learning-grades-k-to-2 | Grade 2 mid-year check ( week 10, Grade 2 year-end check ( week 26 | 32 |
 | 2 | social-studies-grade-2 | 1, mid-year (week 14) week 14, 2, year-end week 31 | 30 |
-| 3 | dance-grades-3-to-5 | Year 3 mid-year (week 17 week 17, Year 3 year-end (week 26 week 26 | 32 |
-| 3 | media-arts-grades-3-to-5 | Year 3 mid-year (week 17 week 17, Year 3 year-end (week 32 week 32 | 31 |
-| 3 | music-grades-3-to-5 | Year 3 mid-year (week 15 week 15, Year 3 year-end (week 24 week 24 | 32 |
-| 3 | theater-grades-3-to-5 | Year 3 mid-year (week 17 week 17, Year 3 year-end (week 27 week 27 | 32 |
-| 3 | visual-arts-grades-3-to-5 | Year 3 mid-year (week 18 week 18, Year 3 year-end (week 26 week 26 | 32 |
 | 3 | computer-science-grade-3 | Course-level check, mid- week 11, Course-level check, year week 26 | 32 |
 | 3 | english-language-arts-grade-3 | Check 1 week 16, Check 2 week 32 | 32 |
 | 3 | english-language-development-grades-3-to-5 | Grade 3 mid-year (week 1 week 19, Grade 3 year-end (week 2 week 27 | 32 |
@@ -147,11 +129,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 3 | science-grade-3 | Course-level check 1 week 9, Course-level check 2 week 20, Course-level check 3 week 30 | 30 |
 | 3 | social-and-emotional-learning-grades-3-to-5 | Grade 3 mid-year check ( week 10, Grade 3 year-end check ( week 26 | 32 |
 | 3 | social-studies-grade-3 | 1 week 14, 2, mid-year week 25, 3, year-end (week 28, be week 28 | 32 |
-| 4 | dance-grades-3-to-5 | Year 4 mid-year (week 17 week 17, Year 4 year-end (week 26 week 26 | 32 |
-| 4 | media-arts-grades-3-to-5 | Year 4 mid-year (week 17 week 17, Year 4 year-end (week 32 week 32 | 31 |
-| 4 | music-grades-3-to-5 | Year 4 mid-year (week 15 week 15, Year 4 year-end (week 24 week 24 | 32 |
-| 4 | theater-grades-3-to-5 | Year 4 mid-year (week 17 week 17, Year 4 year-end (week 26 week 26 | 32 |
-| 4 | visual-arts-grades-3-to-5 | Year 4 mid-year (week 17 week 17, Year 4 year-end (week 25 week 25 | 32 |
 | 4 | computer-science-grade-4 | Course-level check, mid- week 11, Course-level check, year week 24 | 32 |
 | 4 | english-language-arts-grade-4 | Check 1 week 16, Check 2 week 32 | 32 |
 | 4 | english-language-development-grades-3-to-5 | Grade 4 mid-year (week 1 week 15, Grade 4 year-end (week 2 week 29 | 32 |
@@ -162,11 +139,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 4 | science-grade-4 | Course-level check 1 week 10, Course-level check 2 week 19, Course-level check 3 week 30 | 30 |
 | 4 | social-and-emotional-learning-grades-3-to-5 | Grade 4 mid-year check ( week 15, Grade 4 year-end check ( week 26 | 32 |
 | 4 | social-studies-grade-4 | 1 (week 8, after unit 2) week 8, 2, mid-year week 21, 3, year-end (week 27, be week 27 | 32 |
-| 5 | dance-grades-3-to-5 | Year 5 mid-year (week 18 week 18, Year 5 year-end (week 26 week 26 | 32 |
-| 5 | media-arts-grades-3-to-5 | Year 5 mid-year (week 18 week 18, Year 5 year-end (week 32 week 32 | 31 |
-| 5 | music-grades-3-to-5 | Year 5 mid-year (week 15 week 15, Year 5 year-end (week 24 week 24 | 32 |
-| 5 | theater-grades-3-to-5 | Year 5 mid-year (week 18 week 18, Year 5 year-end (week 27 week 27 | 32 |
-| 5 | visual-arts-grades-3-to-5 | Year 5 mid-year (week 18 week 18, Year 5 year-end (week 26 week 26 | 32 |
 | 5 | computer-science-grade-5 | Course-level check, mid- week 18, Course-level check, year week 25 | 32 |
 | 5 | english-language-arts-grade-5 | Check 1 week 17, Check 2 week 32 | 32 |
 | 5 | english-language-development-grades-3-to-5 | Grade 5 mid-year (week 1 week 18, Grade 5 year-end (week 2 week 28 | 32 |
@@ -177,11 +149,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 5 | science-grade-5 | Course-level check 1 (we week 10, Course-level check 2 week 21, Course-level check 3 week 30 | 30 |
 | 5 | social-and-emotional-learning-grades-3-to-5 | Grade 5 mid-year check ( week 15, Grade 5 year-end check ( week 26 | 32 |
 | 5 | social-studies-grade-5 | 1, mid-year week 16, 2, year-end week 29 | 32 |
-| 6 | dance-grades-6-to-8 | Year 6 mid-year (week 17 week 17, Year 6 year-end (week 32 week 32 | 31 |
-| 6 | media-arts-grades-6-to-8 | Year 6 mid-year (week 17 week 17, Year 6 year-end (week 32 week 32 | 31 |
-| 6 | music-grades-6-to-8 | Year 6 mid-year (week 19 week 19, Year 6 year-end (week 32 week 32 | 31 |
-| 6 | theater-grades-6-to-8 | Year 6 mid-year (week 17 week 17, Year 6 year-end (week 32 week 32 | 31 |
-| 6 | visual-arts-grades-6-to-8 | Year 6 mid-year (week 17 week 17, Year 6 year-end (week 32 week 32 | 31 |
 | 6 | computer-science-grade-6 | Course-level check, mid- week 18, Course-level check, year weeks 31 to 32 | 31 |
 | 6 | english-language-arts-grade-6 | Check 1 week 12, Check 2 week 22, Check 3 week 32 | 32 |
 | 6 | english-language-development-grades-6-to-8 | Grade 6 mid-year (week 1 week 17, Grade 6 year-end (week 3 week 32 | 32 |
@@ -192,11 +159,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 6 | science-grade-6 | Course-level check 1, mi week 18, Course-level check 2, ye week 32 | 32 |
 | 6 | social-and-emotional-learning-grades-6-to-8 | Grade 6 mid-year check ( week 15, Grade 6 year-end check ( week 32 | 31 |
 | 6 | world-geography-and-ancient-civilizations-i | 1 (mid-year) week 15, 2 (mid-year) week 23, 3 (year-end) week 32 | 32 |
-| 7 | dance-grades-6-to-8 | Year 7 mid-year (week 17 week 17, Year 7 year-end (week 32 week 32 | 31 |
-| 7 | media-arts-grades-6-to-8 | Year 7 mid-year (week 17 week 17, Year 7 year-end (week 32 week 32 | 31 |
-| 7 | music-grades-6-to-8 | Year 7 mid-year (week 19 week 19, Year 7 year-end (week 32 week 32 | 31 |
-| 7 | theater-grades-6-to-8 | Year 7 mid-year (week 17 week 17, Year 7 year-end (week 32 week 32 | 31 |
-| 7 | visual-arts-grades-6-to-8 | Year 7 mid-year (week 17 week 17, Year 7 year-end (week 32 week 32 | 31 |
 | 7 | computer-science-grade-7 | Course-level check, mid- week 16, Course-level check, year weeks 31 to 32 | 31 |
 | 7 | english-language-arts-grade-7 | Check 1 week 12, Check 2 week 22, Check 3 week 32 | 32 |
 | 7 | english-language-development-grades-6-to-8 | Grade 7 mid-year (weeks  weeks 17 to 18, Grade 7 year-end (week 3 week 32 | 32 |
@@ -207,11 +169,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 7 | science-grade-7 | Course-level check 1, mi week 14, Course-level check 2, ye week 32 | 32 |
 | 7 | social-and-emotional-learning-grades-6-to-8 | Grade 7 mid-year check ( week 15, Grade 7 year-end check ( week 32 | 31 |
 | 7 | world-geography-and-ancient-civilizations-ii | 1 (mid-year) week 13, 2 (mid-year) week 24, 3 (year-end) week 32 | 32 |
-| 8 | dance-grades-6-to-8 | Year 8 mid-year (week 17 week 17, Year 8 year-end (week 32 week 32 | 31 |
-| 8 | media-arts-grades-6-to-8 | Year 8 mid-year (week 17 week 17, Year 8 year-end (week 32 week 32 | 31 |
-| 8 | music-grades-6-to-8 | Year 8 mid-year (week 19 week 19, Year 8 year-end (week 32 week 32 | 31 |
-| 8 | theater-grades-6-to-8 | Year 8 mid-year (week 17 week 17, Year 8 year-end (week 32 week 32 | 31 |
-| 8 | visual-arts-grades-6-to-8 | Year 8 mid-year (week 17 week 17, Year 8 year-end (week 32 week 32 | 31 |
 | 8 | computer-science-grade-8 | Course-level check, mid- weeks 13 to 14, Course-level check, year weeks 31 to 32 | 31 |
 | 8 | career-exploration-grades-6-to-8 | Course-level check 1, mi week 16, Course-level check 2, ye week 32 | 32 |
 | 8 | english-language-arts-grade-8 | Check 1 week 18, Check 2 weeks 25 to 26, Check 3 week 32 | 32 |
@@ -267,26 +224,6 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 12 | psychology | 1, mid-year week 17, 2, year-end week 32 | 32 |
 | 12 | us-government-and-politics | 1, midpoint week 8, 2, final week 15 | 16 |
 | 12 | us-history-ii | 1 week 8, 2, mid-year (days 84 and week 17, 3, year-end week 30 | 32 |
-| 9-12 Level 1 | dance-grades-9-to-12 | Level 1 mid-year (week 1 week 17, Level 1 year-end (week 3 week 32 | 32 |
-| 9-12 Level 2 | dance-grades-9-to-12 | Level 2 mid-year (week 1 week 17, Level 2 year-end (week 3 week 32 | 32 |
-| 9-12 Level 3 | dance-grades-9-to-12 | Level 3 mid-year (week 1 week 17, Level 3 year-end (week 3 week 32 | 32 |
-| 9-12 Level 4 | dance-grades-9-to-12 | Level 4 checkpoint 1, mi week 15, Level 4 checkpoint 2, ye week 28 | 32 |
-| 9-12 Level 1 | media-arts-grades-9-to-12 | Level 1 mid-year (week 1 week 16, Level 1 year-end (week 3 week 32 | 32 |
-| 9-12 Level 2 | media-arts-grades-9-to-12 | Level 2 mid-year (week 1 week 16, Level 2 year-end (week 3 week 32 | 32 |
-| 9-12 Level 3 | media-arts-grades-9-to-12 | Level 3 mid-year (week 1 week 16, Level 3 year-end (week 3 week 32 | 32 |
-| 9-12 Level 4 | media-arts-grades-9-to-12 | Level 4 mid-year checkpo week 16, Level 4 year-end (week 3 week 32 | 32 |
-| 9-12 Level 1 | music-grades-9-to-12 | Level 1 mid-year (week 1 week 16, Level 1 year-end (week 3 week 32 | 32 |
-| 9-12 Level 2 | music-grades-9-to-12 | Level 2 mid-year (week 1 week 16, Level 2 year-end (week 3 week 32 | 32 |
-| 9-12 Level 3 | music-grades-9-to-12 | Level 3 mid-year (week 1 week 16, Level 3 year-end (week 3 week 32 | 32 |
-| 9-12 Level 4 | music-grades-9-to-12 | Level 4 mid-year (week 1 week 16, Level 4 year-end (week 3 week 32 | 32 |
-| 9-12 Level 1 | theater-grades-9-to-12 | Level 1 mid-year (week 1 week 17, Level 1 year-end (week 3 week 32 | 32 |
-| 9-12 Level 2 | theater-grades-9-to-12 | Level 2 mid-year (week 1 week 16, Level 2 year-end (week 3 week 32 | 32 |
-| 9-12 Level 3 | theater-grades-9-to-12 | Level 3 mid-year (week 1 week 16, Level 3 year-end (week 3 week 32 | 32 |
-| 9-12 Level 4 | theater-grades-9-to-12 | Level 4 mid-year (week 1 week 16, Level 4 year-end (week 3 week 32 | 32 |
-| 9-12 Level 1 | visual-arts-grades-9-to-12 | Level 1 mid-year week 16, Level 1 year-end week 32 | 32 |
-| 9-12 Level 2 | visual-arts-grades-9-to-12 | Level 2 mid-year week 16, Level 2 year-end week 32 | 32 |
-| 9-12 Level 3 | visual-arts-grades-9-to-12 | Level 3 mid-year week 16, Level 3 year-end week 32 | 32 |
-| 9-12 Level 4 | visual-arts-grades-9-to-12 | Level 4 mid-year week 16, Level 4 year-end week 32 | 32 |
 
 Stagger rule breaks (K to 5 by week, 6 to 8 by school day before the finals week): none.
 <!-- /gen -->

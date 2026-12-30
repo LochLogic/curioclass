@@ -419,7 +419,7 @@ def load(every=False):
     courses.sort(key=lambda c: ([s for s, _, _ in subs].index(c['subject']), order[c['grade']], c['term'] != 'year',
                                 c['term'] == 'spring', c['slug']))
     by_subject = defaultdict(list)
-    line = lambda c: c['slug'].split('-grades-')[0] if c['subject'] == 'arts' else c['subject']   # an arts form
+    line = lambda c: ARTS_LINE.get(c['slug'], c['slug']) if c['subject'] == 'arts' else c['subject']
     for c in courses:
         by_subject[line(c)].append(c)
     for c in courses:
@@ -432,6 +432,21 @@ def load(every=False):
         c['lede'] = lede(c)
         c['shape'] = shape(c)
     return courses
+
+
+def arts_lines():
+    """{arts course id: the line it sits in, for "before" and "after"}: a strand's K to 8 courses follow one another
+    (music, visual art, and the studios of each art). A high school course, an optional set and an add-on stand alone:
+    order there is a choice (docs/courses/arts/PROGRAM.md)."""
+    out = {}
+    with open(os.path.join(ROOT, 'data', 'plans', 'course-list.csv'), encoding='utf-8', newline='') as f:
+        for r in csv.DictReader(f):
+            if r['subject'] == 'arts' and not r['offer'] and r['grade'] in 'K12345678':
+                out[r['id']] = 'arts:' + r['strand'].split('|')[0]
+    return out
+
+
+ARTS_LINE = arts_lines()
 
 
 def lede(c):

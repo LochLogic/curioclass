@@ -69,7 +69,8 @@ SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
              'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits',
              'skills', 'instruments', 'kit21', 'check_safety', 'gate', 'plan', 'proposals', 'practice_label', 'library_sw',
-             'front_office', 'publish_check', 'gate_reuse', 'sync_media', 'tool_share')
+             'front_office', 'publish_check', 'gate_reuse', 'sync_media', 'tool_share', 'retired',
+             'arts_rules')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -116,7 +117,10 @@ def course_gates(c):
 def shared():
     return [('frame', ['scripts/frame.py', 'check']), ('index-reports', ['scripts/index.py', '--reports']),
             ('rows-check', ['scripts/rows.py', 'check']), ('skel-guard', ['scripts/skel_strip.py', '--guard']),
-            ('ids-check', ['scripts/ids.py', 'check']), ('vocabulary-check', ['scripts/vocabulary.py', 'check']),
+            ('ids-check', ['scripts/ids.py', 'check']),
+            ('retired-check', ['scripts/retired.py', 'check']),          # a retired course id is never used again
+            ('progression-arts', ['scripts/progression.py', 'check', 'arts']),   # states, owners and course placements
+            ('vocabulary-check', ['scripts/vocabulary.py', 'check']),
             ('keypages-check', ['scripts/keypages.py', 'check']),
             ('example-days', ['scripts/example_days.py', 'check']),       # 12 frozen days publish as they were read
             ('example-faults', ['scripts/example_days.py', 'faults']),
@@ -139,7 +143,7 @@ def changed():
 # A pull request whose every file matches SCOPED runs the scoped gates (pr_plan); RECORDS never reach the Front Office.
 SCOPED = re.compile(r'^(?:courses/[a-z0-9-]+/|docs/courses/[a-z0-9-]+/|data/plans/[a-z0-9-]+/|docs/reviews/|'
                     r'data/plans/stamps\.csv$|data/plans/stamps\.d/[^/]+\.csv$|data/progressions/)')
-PROG_SUBJECT = {'health': 'health-pe', 'physical-education': 'health-pe', 'spanish': 'world-languages'}
+PROG_SUBJECT = {'arts-courses': 'arts', 'health': 'health-pe', 'physical-education': 'health-pe', 'spanish': 'world-languages'}
 RECORDS = re.compile(r'^(?:courses/[a-z0-9-]+/|docs/reviews/|data/plans/stamps\.csv$|data/plans/stamps\.d/[^/]+\.csv$)')
 SCOPED_GLOBAL = ('lint-changed', 'sequence', 'ledger-files', 'course_status')
 

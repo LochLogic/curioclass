@@ -79,13 +79,17 @@ spent, account settings.
   need Claude's final signature, which works only from `S:\CurioClass\_work\claude`.
 - **An answer given away is a hard fault** only when the child can copy the answer to that same question or was just told
   it. Passed lessons are not reopened for this rule.
-- **Every progression, frame, scope and unit plan of every active course is written and read.** World languages stay
-  shelved. Every subject outside math, science, ELA and social studies runs as a course chain with issues made one layer
+- **Outside Arts and Music, every progression, frame, scope and unit plan of every active course is written and read.**
+  World languages stay shelved. Every subject outside math, science, ELA and social studies runs as a course chain with issues made one layer
   at a time (AGENTS.md, "Course chain").
-- **Arts and Music is written by an outside Gemini helper** from issues labelled `gemini: next` (the label is set by
-  `scripts/chain.py`, never by hand); open `S:\CurioClass\_work\gemini-arts` and say "please catch up to main and list
-  open issues". Visual arts K to 2 section 1.1 is first: its fixes, a second read in a new chat, then Claude's final
-  read. Keep arts out of Codex queues.
+- **Arts and Music was rebuilt from the top** (Lemay, 2026-12-29): 51 courses replace the 20 band courses. K to 5 is
+  music and visual art, 64 lessons a year, with two optional drama and dance sets; grades 6 to 8 have 15 studios; high
+  school has 22 courses. The program and its rules: [courses/arts/PROGRAM.md](courses/arts/PROGRAM.md). Order of work:
+  progressions, frames, scopes, unit plans, sections, lessons, each finished before the next. The lead writes them for
+  now; the Gemini helper has no arts work until an issue is labeled for it. Keep arts out of Codex queues.
+- **Old arts plans are scrap** (Lemay, 2026-12-29): kept whole on the git branch
+  `archive/arts-20-courses-2026-12-29`, off the live path. Nothing in them counts as done, and anything reused is new
+  text that needs a complete new read in its new course.
 - **Lane mechanics:** `scripts/codex_lane.py` on the owner's PC, one scheduled task (`CurioSD-<lane>`) and one worktree
   (`_work\lanes\sd-<lane>`) per lane. A STOP file in `build\lanes\<subject>\` ends a lane after its job. Costs and PC
   gotchas: [pipeline/LANE-NOTES.md](pipeline/LANE-NOTES.md).
@@ -174,7 +178,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
 | docs/BUILD-PLAN.md, docs/TOOL-BINS.md | Old tool build waves and bins: the catalog, now a parts bin (DESK-ANSWERS 2026-12-09) |
 | docs/agents/*.md | Briefs for each agent role (SPEC, BUILD, REFINE, CODEX-*, DAY-WRITER and others) |
 | docs/CONSOLIDATION-PLAN.md, docs/GREEN-PLAN.md | Records: the consolidation (its open step 5 items are later.csv L131) and the green plan (read stamps replaced it) |
-| data/plans/course-list.csv | The 120 courses: id (the frame slug), subject, grade, core, term, status (data/plans/README.md) |
+| data/plans/course-list.csv | The 151 courses: id (the frame slug), subject, grade, core, term, status (data/plans/README.md) |
 | data/plans/math-4/, docs/courses/math-4/ | The grade 4 math pilot, kept blind, not a course id |
 
 ## Standing facts
