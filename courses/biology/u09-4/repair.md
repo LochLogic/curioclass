@@ -15,7 +15,7 @@ Study one pair. Then try the new case on blank paper.
 **Wrong.** “Help fish” gives us a test.  
 **Correction.** We can check whether six native species remain in June.
 
-Can an inspector check “restore habitat”? Compare a measured area by a deadline. Write your own test ___ .
+Can an inspector check “clean up the beach”? Say what to count, the limit and the deadline. Write your own test ___ .
 
 ## B
 

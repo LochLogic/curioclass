@@ -14,7 +14,7 @@ A forecast is conditional. Later evidence may change a ranking. Judge each claim
 
 ## How the days run
 
-Collect folders on entry. Only the clean model accompanies transfer. Display just Public needs and item 1. Keep both packet sides covered until students put away their definitions. Reveal the front for item 2. Close forecasts before showing the dry trials alone. Uncover plant observations and item 3 after item 2 closes, then item 4 after item 3 closes. Remove diagrams before short responses. Retain the Short panel for day 140 revision only. Secure incomplete work before return. Give absent students the full missing interval privately before feedback. Preserve missing portfolio stages, written advice and revision before scoring.
+Collect folders on entry. While marking, take the reusable Passage index sheets out of the folders and store the set. Only the clean model accompanies transfer. Display just Public needs and item 1. Keep both packet sides covered until students put away their definitions. Reveal the front for item 2. Close forecasts before showing the dry trials alone. Uncover plant observations and item 3 after item 2 closes, then item 4 after item 3 closes. Remove diagrams before short responses. Retain the Short panel for day 140 revision only. Secure incomplete work before return. Give absent students the full missing interval privately before feedback. Preserve missing portfolio stages, written advice and revision before scoring.
 
 ## The errors, in plain words
 
