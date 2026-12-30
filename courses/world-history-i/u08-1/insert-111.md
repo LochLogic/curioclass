@@ -11,4 +11,4 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 Made-up display of historical orders.
 
-Spain, 1609, removal of Moriscos. Portugal, 1496, Jews ordered out. Spain, 1492, Jews ordered out.
+Spain, 1609, removal of Moriscos. Portugal, 1496, Jews ordered to leave unless they accepted baptism. Spain, 1492, Jews ordered out.

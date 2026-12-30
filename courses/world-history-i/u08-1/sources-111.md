@@ -21,4 +21,4 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 **Crown.** In 1609 royal officials ordered Moriscos out of Valencia. Spanish expulsions continued through 1614. (Royal edict and historical introduction.)
 
-Speaker __________ Audience __________ Demand __________ Response __________
+Notebook rows: Memorial and Crown.
