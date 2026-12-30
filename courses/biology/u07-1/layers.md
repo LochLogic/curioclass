@@ -19,7 +19,7 @@ Older          --o--           --o--
 ==========================================
 ~~~
 
-Read from the bottom up. Trace the shared plan and locate the first preserved example of each joint.
+Read from the bottom up.
 
 [[s07-P97-10]]
 
