@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Accepting 4 > 4 includes equality. Four is equal to four. Trace the strict sign.
+Accepting 4 > 4 includes equality. Four is equal to four. [[s06-P117-3b]]
 
 ______________________________________________
 
@@ -21,4 +21,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4b]]

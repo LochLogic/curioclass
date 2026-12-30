@@ -7,15 +7,27 @@ credit: Curio Class with sources identified in the course source list
 ---
 # Evidence and state positions
 
-Name _____________________ • Write longer answers in your notebook.
+<style>body.student {font-size:12pt;line-height:1.2} body.student p {margin:.3em 0} body.student .foot {font-size:12pt;line-height:1.15;margin-top:.4em}</style>
+
+Name ________________________
 
 [[s04-P49w]]
 
-**Official statements.** The US House recognized the Armenian genocide on October 29, 2019, and the Senate on December 12. A presidential statement commemorated it on April 24, 2021. On April 24, 2025 the Turkish foreign ministry rejected recognition statements.
+**US statements.** The House recognized the Armenian genocide on October 29, 2019, and the Senate on December 12, 2019. A presidential statement commemorated it on April 24, 2021.
 
-**Community record • Armenian Museum of America, history consulted December 2026.** Community members gathered Armenian books and objects. The museum opened to the public in 1985.
+Curio Class paraphrases of H.Res.296, S.Res.150 and the Armenian Remembrance Day statement.
 
-Return to A and B on yesterday’s page. Keep government statements separate from historical evidence.
+**Turkish Ministry of Foreign Affairs.** On April 24, 2025, it rejected foreign statements about the events of 1915. Separately, its undated answers reject describing those events as genocide. This is state denial.
+
+Curio Class paraphrases of statement 91 and *Questions*, respectively.
+
+[[s04-P49q]]
+
+**Community record • Armenian Museum of America.** Community members collected Armenian books and objects. The museum opened to the public in 1985. Today its gallery explores Armenian life in the United States.
+
+Curio Class paraphrase of *History*, consulted December 2026.
+
+Distinguish official positions from historical evidence.
 
 [[s04-P49a]]
 
@@ -24,3 +36,11 @@ Return to A and B on yesterday’s page. Keep government statements separate fro
 Written cue • Name the maker or date. / Connect a detail to your inference.
 
 Revision _________________________________________________
+
+**On return • Day 50.** Keep the marked ticket and both source pages together. Use cue 1 at opening. Retry cue 2 if marked, otherwise cue 1. Check the evidence and revise.
+
+___ D • Trace A and B separately to the same action.
+
+___ T • Reread the community record. Name who acted and one action.
+
+___ L • Replace inherited blame with the authorities responsible for persecution.
