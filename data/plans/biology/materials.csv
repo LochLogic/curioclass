@@ -193,9 +193,9 @@ Feature tests,132,132 133,covered display,room,Reveal after dated predictions.,n
 Schedule trials,133,133 134 135,covered display,room,Reveal a row only after each forecast.,no
 Community accounts,134,134 137,covered display,room,Two attributed summaries and one fictional notice.,no
 Ranked comparison,134,134 135 137 139,private folder,student,Written cue day 135 and revision day 137.,yes 139
-Offline collection,136,136 137 138,covered display,room,Index and searchable passages.,no
+Offline collection,136,136 137 138,covered display,room,"Full searchable records H, P, F, S and R with separate short classroom display. Use the numbered lines for lookup. The day 137 excerpt is omitted.",no
 Search trace,136,136 137 138 139,private folder,student,Close at minute 20. Keep outline and citations.,no
-Crossing notes,136,136,covered display,room,Exit only.,no
+Crossing notes,136,136 137,covered display,room,Day 136 exit only. Redisplay both unmarked passages after the day 137 departure judgment for repair.,no
 Report,137,137 138 139 140,private folder,student,Return written advice before editing. Keep literacy separate.,no
 Habitat excerpt,137,137,covered display,room,Exit only.,no
 Clean diagram,138,138 139,private folder,student,Personal model without prompts. Remove before short responses.,no
@@ -204,3 +204,6 @@ River packet,139,139 140,private folder,student,One duplex sheet. Collect with s
 Short panel,139,139,covered display,room,Keep covered until transfer closes.,no
 Component grid,139,139 140,covered display,room,Private scoring master.,no
 Repair strips,140,140,covered display,room,One contrast each. Keep mill and resident records covered separately.,no
+Passage index,136,136 137 138,private folder,student,One reusable index per student. Match keys to citations and numbered lines in Offline collection. Use the separate classroom selections on the index sheet for short readings.,no
+Outlet record,133,133,covered display,room,Unmarked s09-X132 stimulus reproduced on Schedule trials for day 133 repair.,no
+Combined packet,137,137,private folder,student,"Only when day 138 folds into 137. Stage River maps, Clean diagram, two Bid leaves and the paragraph slip. Display day 138 panels separately with both corrections covered.",no

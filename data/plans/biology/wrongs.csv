@@ -1001,10 +1001,10 @@ s09-P127-10,Any drop proves the trap worked.,,,C,Check the treated result agains
 s09-P127-8,Popularity makes up for Sunday closures.,,,E,Apply the daily access requirement before weighing popularity.
 s09-P128-9,Fourteen extra adults mean fourteen extra species.,,,B,Compare both changes and explain why more individuals need not add species.
 s09-P131-7,The change in light makes this chain a loop by itself.,,,D,Trace the open chain and propose a plausible effect back on an earlier variable.
-s09-P133-1,The reduction excuses the remaining litter.,,,E,Check the two observed masses against the limit.
+s09-P133-1,The promised reduction excuses excess litter.,,,E,Separate the promise and compare both measured masses and times with their limits.
 s09-P133-2,Several generations pass before the next breeding season.,,,x,Compare the loss with the time needed for several generations.
 s09-P133-3,Release captures dissolved pollutant by settling particles.,,,x,Link the missing feature to its reading and predict a direction before testing.
-s09-P133-4,A joint change proves timing caused all three results.,,,C,Match each measurement to a limit and suggest a pathway for each.
+s09-P133-4,The joint change proves passage caused all three results.,,,C,Match each calibration result to its limit and suggest a pathway for each.
 s09-P133-5,Two linked effects always form a loop.,,,D,Trace an effect back to an earlier quantity and distinguish evidence from inference. Accept a supported controller repair.
 s09-P133-6,The higher species count proves one control caused the improvement.,,,C,Show both controls and a plausible mechanism. Compare the selected path with the new results and limits. Identify the cost change and a limit on the inference.
 s09-P133-7,The shared change proves the new control alone did it.,,,C,Vary only the proposed alternative in a matched comparison.
@@ -1012,7 +1012,7 @@ s09-P134-1,The gain proves the planting worked even if flow changed.,,,C,Address
 s09-P134-2,Different addresses establish separate species.,,,x,Identify missing evidence about reproductive isolation.
 s09-P134-3,The city selected a fictional schedule.,,,x,Match all three accounts and respect their limits.
 s09-P134-4,Meeting the daily minimum proves every delivery arrived on time.,,,x,Keep the forecast and distinguish a missed delivery time from total supply.
-s09-P134-5,Saving credits cancels a failed species requirement.,,,E,"Use the three source limits and seven categories. Defend a feasible order with a binding condition, trade-off and gap. Accept a supported preference for the longer hold."
+s09-P134-5,Saving credits cancels a failed species requirement.,,,E,"Use three sources within their limits and seven categories. Defend a feasible order with a binding condition, trade-off and gap. Connect a shared need to another fragmented river and identify a local evidence need. Accept a supported preference for the longer hold."
 s09-P134-6,One delivery settles future reliability.,,,x,Connect a specific source with a gap in the decision.
 s09-P135-1,Equal fish totals establish equal diversity.,,,B,Separate total individuals from species and address the cue on the slip.
 s09-P135-2,The second is faster because it moved farther.,,,x,Show equal average rates with units.
@@ -1021,10 +1021,10 @@ s09-P135-4,Both drops prove that extra capture caused all improvement.,,,C,Predi
 s09-P135-5,An extra species excuses any pollution excess.,,,E,"Retain a dated design with both pathways, results against limits, shifted costs, a tight margin, uncertainty and a comparable repeat."
 s09-P135-6,Less noise makes a failed water test acceptable.,,,E,Relate a preference to a possible change while preserving requirements.
 s09-P136-1,The local gain excuses a dry downstream reach.,,,E,Repair the named gap and check for a displaced burden.
-s09-P136-2,Accurate rainfall proves fish survived.,,,x,Distinguish authority from relevance by naming the missing outcome.
+s09-P136-2,Accurate rainfall proves fish survived.,,,x,Describe a later observation of the tagged fish that tests the claim and explain why rainfall alone cannot. Accept equivalent evidence.
 s09-P136-3,Adding a required word always adds entries.,,,x,Explain how requiring all terms limits the set. Accept either possible outcome with its condition.
 s09-P136-4,A respected agency settles any river question.,,,x,"Record the question, scope change, both searches and matches. Identify two useful authoritative passages and one rejection with distinct reasons and traceable citations."
-s09-P136-5,The two reports prove the local schedule caused recovery.,,,C,"Link two findings to the trial with a limit, a ranked trade-off and a fair objection."
+s09-P136-5,The two reports prove the local schedule caused recovery.,,,C,"Link two keyed findings to a trial, ranked trade-off and fair objection. Distinguish any keyed quotations from closed-text paraphrases and a labeled inference. Give a local limit per source."
 s09-P136-6,A stronger title makes the trial conclusive.,,,x,Connect a heading to an emphasis supported by the record.
 s09-P137-1,More departure calls prove more arrivals.,,,C,Separate the measured event from the heading and address the returned cue.
 s09-P137-2,A deeper den is deeper.,,,x,Supply a plausible link between depth and exposure.
@@ -1043,3 +1043,4 @@ s09-P138-7,A bargain excuses a rating below the minimum.,,,E,Reject the undersiz
 s09-P140-1,The rise after installation proves cause.,,,C,Identify a matched comparison without the change.
 s09-P140-2,The strongest fish score excuses the excess cost.,,,E,"Check only the assigned contrast. Accept another supported test, mixture, comparison, return or feasible order."
 s09-P140-3,I kept the highest score even though a service failed.,,,E,"Identify the original link, relevant evidence and justified correction or supported limitation. Accept any assigned focus."
+s09-P138-8,The higher final count proves restoration worked.,,,C,Compare both gains and qualify the claim using the initial difference.
