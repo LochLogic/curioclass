@@ -2,7 +2,7 @@
 piece: opener
 course: social-and-emotional-learning-grades-k-to-2
 unit: 14.2
-version: draft 4, not ready, not yet taught
+version: draft 5, not ready, not yet taught
 credit: ours
 ---
 # Steady me
@@ -27,10 +27,10 @@ On both weekly routes use Kit’s last 30 seconds this way. Give 20 seconds for 
 
 Without the bridge, give five minutes to the test, pictured bump in line and wait in a roomy corner. Voice each scene in ten seconds. One child points to the card while the other pauses and uses a fitting tool. Switch after 45 seconds in each scene. With the bridge, use two minutes for coached practice. Introduce the test, pictured bump and roomy wait in 15 seconds. Give each player 45 seconds, 15 per picture, to pause and use a fitting tool chosen anew each time. The coach points silently. Allow 15 seconds to switch.
 
-On either path use day 142’s fold and sticker directions. Hide cards. Allow three minutes including the spill story. “My drink spilled in front of the class. It’s spreading toward the lunch line!” Each child works alone. On the front, “Draw the ending the character chooses.” On the back, “Draw how the other ending could turn out.”
+On either path use day 142’s fold and sticker directions. Hide cards. Allow three minutes including the spill story. “My drink spilled in front of the class. It’s spreading toward the lunch line!” Each child works alone. On the front, “Draw what the character could do to help with the spill.” On the back, “Draw what could happen if the character made a different choice.”
 
 Show both sticker pieces. “Oh! The stickers I borrowed tore!” Explain that advice includes what another choice could cost. “What advice would you send?” Give three minutes including reading to draw a workable move and the consequence of a different move. Collect both papers and clear in one minute.
 
 ## Weekly follow-up to keep with the Strong feelings step record
 
-Use the first minute of the combined 143 and 144 opening to return both papers privately. Have children use the picture cue to add a missing cost to their advice. Keep open costs separately on the step record through weekly 146 marking. At supervised work time then, apart from the observation retry, give each outstanding cost a guided minute comparing moves. Hide cues. Give one private minute for the kite retry. [[s14-P140-6]] Check for a workable move and a specific cost of another choice. Give another guided minute for a miss before clearing the entry. Others read in sight.
+Use minute one of the four-minute opening on combined 143 and 144 for the prefiled fold and advice from weekly 140. Return them privately. Have children follow the picture cue and add any missing cost on the advice slip. Leave three minutes for Cal. Keep open costs separately on the step record through weekly 146 marking. After marking weekly 146, use supervised work time separate from the observation retry and Min’s follow-up. Give each open cost a guided minute comparing moves. Hide cues. Give one private minute for the kite retry. [[s14-P140-6]] Check for a workable move and a specific cost of another choice. Give another guided minute for a miss before clearing the entry. Others read in sight.
