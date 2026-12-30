@@ -8,7 +8,7 @@ credit: ours
 
 # Section 2.3. What can move inside a material?
 
-Use paper only. Align the copper frames for eight minutes. Positive cores stay near lattice sites while the electron population can drift. A joint in a rigid loop can carry current through clean metal contacts. At the same applied influence higher resistance means less current.
+Use paper only. Align copper frames for eight minutes. Positive cores stay near sites while electrons drift. At the joint, approaching outer electron regions repel and resist compression before nuclei touch. Trace charge across the clean metal contact in the rigid loop. At the same applied influence higher resistance means less current.
 
 On day 26 separate bending under load from energy absorbed before breaking. Thermal motion favors many coiled arrangements. Links restrict sliding. Save eight uninterrupted minutes for the copper draft. Return a written cue on day 27 before the four-minute rehearsal.
 
