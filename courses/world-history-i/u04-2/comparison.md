@@ -7,40 +7,90 @@ credit: Curio Class. Original tasks and summaries. See the course source registe
 ---
 # Relationships to higher authority
 
-Read the four accounts on the reverse. Cite a different reading in each of the first four responses. Use answer paper if needed.
+<style>body.student:not(.large) {font-size:12pt;line-height:1.25} body.student:not(.large) p {margin:.42em 0} body.student:not(.large) .blank[style*="24.3em"] {width:100% !important}</style>
+
+Read the four accounts for day 56. Credit a different reading in each of the first four answers.
 
 **1** How did Song officials relate to higher authority? Support the link with a source detail.
 
-Evidence and explanation __________________________________________________
+______________________________________________________
 
-Written feedback ____________________ Revision ____________________
+______________________________________________________
+
+______________________________________________________
+
+Feedback ______________________________________________
+
+Revision ______________________________________________
+
+______________________________________________________
 
 **2** How did Kamakura samurai relate to higher authority? Support the link with a source detail.
 
-Evidence and explanation __________________________________________________
+______________________________________________________
 
-Written feedback ____________________ Revision ____________________
+______________________________________________________
+
+______________________________________________________
+
+Feedback ______________________________________________
+
+Revision ______________________________________________
+
+______________________________________________________
 
 **3** How did European vassals relate to higher authority? Support the link with a source detail.
 
-Evidence and explanation __________________________________________________
+______________________________________________________
 
-Written feedback ____________________ Revision ____________________
+______________________________________________________
+
+______________________________________________________
+
+Feedback ______________________________________________
+
+Revision ______________________________________________
+
+______________________________________________________
 
 **4** How did Rus princes relate to higher authority? Support the link with a source detail.
 
-Evidence and explanation __________________________________________________
+______________________________________________________
 
-Written feedback ____________________ Revision ____________________
+______________________________________________________
+
+______________________________________________________
+
+Feedback ______________________________________________
+
+Revision ______________________________________________
+
+______________________________________________________
 
 **5** Explain one supported similarity between two cases.
 
-Evidence and explanation __________________________________________________
+______________________________________________________
 
-Written feedback ____________________ Revision ____________________
+______________________________________________________
+
+______________________________________________________
+
+Feedback ______________________________________________
+
+Revision ______________________________________________
+
+______________________________________________________
 
 **6** Explain one supported difference between two cases.
 
-Evidence and explanation __________________________________________________
+______________________________________________________
 
-Written feedback ____________________ Revision ____________________
+______________________________________________________
+
+______________________________________________________
+
+Feedback ______________________________________________
+
+Revision ______________________________________________
+
+______________________________________________________
