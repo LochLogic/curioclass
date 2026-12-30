@@ -1,0 +1,25 @@
+STATUS: PASS
+Line: section math-grade-6 6.6
+
+Claude contributor read, not a final sign. Read cold with every item, piece, handback, materials and wrong answer row, and days 114 and 120, before opening the lane's checks. The same reader made the fixes below, so those lines need the hardest look.
+
+| file | FIRM or SOFT | kind | what was wrong | the fix | source |
+|---|---|---|---|---|---|
+| ledger.csv, E117 S | FIRM, fixed | key | The ledger reserved 2.7 over 0.9, which is 3. The section, sheet and item use 4.14 over 0.9, which is 4.6. | The ledger row matches the sheet. | Last check, still there |
+| plan field 6, opener | FIRM, fixed | clock | Day 114 marking of 10 minutes, now 14, with 74 and 326. Counted in the days report. | As there. | Never named |
+| plan field 6, day 117 | FIRM, fixed | questions | Secure students defended a step for seven minutes. Counted in the days report. | The new question is described. | Never named |
+| plan field 10 | FIRM, fixed | clock | Five extra home minutes on day 115. Counted in the days report. | Removed. | Made by the last fix |
+| `key-116.md` | SOFT, fixed | key | The short key left out two of the six labels in S5. | Sum and Product added. | Last check, SOFT |
+
+Counts: 0 FIRM left in the section, 0 SOFT open.
+
+**For the layer above.** The unit plan `s06.md` was not edited.
+
+- Line 212 still gives E117 S as 2.7 over 0.9. The section uses 4.14 over 0.9 so that the retry does not repeat the taught answer.
+- Line 144 gives other marking minutes than the section's 60, 120 and 132.
+- Line 145 gives twenty minutes to revision. The section uses seven, then 13 on the Repair sheet. It also sends error N from exit tickets only, and the section takes it from S6a too.
+- The day 115 row says P1 takes 45 minutes. At home it now takes 40.
+
+Mechanical checks and what was not checked: as in the days report.
+
+<!-- read-hashes {"section:math-grade-6:6.6": {"courses/math-grade-6/u06-6/comparison.md": "0f9f8d480f2a8796", "courses/math-grade-6/u06-6/key-116.md": "a26774f5e538fb02", "courses/math-grade-6/u06-6/key-118-119.md": "2f733761ab390230", "courses/math-grade-6/u06-6/key-repair.md": "70e8a6efd3b2adf6", "courses/math-grade-6/u06-6/opener.md": "b2f36cafe86cda74", "courses/math-grade-6/u06-6/paper-116-1.md": "639c9533bc9ef7be", "courses/math-grade-6/u06-6/paper-116-2.md": "6e92270c186c6d96", "courses/math-grade-6/u06-6/repair-a.md": "4096e728a60c3d4d", "courses/math-grade-6/u06-6/repair-b.md": "1fe3fd0964618ab9", "courses/math-grade-6/u06-6/repair-c.md": "750ce729997603bd", "courses/math-grade-6/u06-6/repair-d.md": "88582bc348c50876", "courses/math-grade-6/u06-6/repair-e.md": "4d71c5bc116db073", "courses/math-grade-6/u06-6/repair-f.md": "a026d12890501e68", "courses/math-grade-6/u06-6/repair-g.md": "6bed1d30ca3a983c", "courses/math-grade-6/u06-6/repair-h.md": "d376aed1f0c36f25", "courses/math-grade-6/u06-6/repair-i.md": "5bf5c4716749b3cf", "courses/math-grade-6/u06-6/repair-j.md": "6487f3e0af74a551", "courses/math-grade-6/u06-6/repair-k.md": "69d55c7bed1823a5", "courses/math-grade-6/u06-6/repair-l.md": "2b7b0fe943763eaa", "courses/math-grade-6/u06-6/repair-m.md": "d359c1373a7ed386", "courses/math-grade-6/u06-6/repair-n.md": "86fa84522a899b2c", "courses/math-grade-6/u06-6/repair-o.md": "7fceab4cf1d3b66e", "courses/math-grade-6/u06-6/repair-p.md": "eaaf901d7e31239d", "courses/math-grade-6/u06-6/repair-q.md": "0801d6d6613a6a84", "courses/math-grade-6/u06-6/repair-r.md": "548f236cb6cef670", "courses/math-grade-6/u06-6/repair-s.md": "963f6a895c2419e6", "courses/math-grade-6/u06-6/repair-t.md": "193de258c5a8f78c", "courses/math-grade-6/u06-6/repair-u.md": "aa990c6cea3d7fb8", "courses/math-grade-6/u06-6/repair-v.md": "089b9fa531af2cd0", "courses/math-grade-6/u06-6/retry-a.md": "fcd5f125f48f7801", "courses/math-grade-6/u06-6/retry-b.md": "3c268783c07c8b97", "courses/math-grade-6/u06-6/retry-c.md": "7f2db289ac80663e", "courses/math-grade-6/u06-6/retry-d.md": "d236e713b39b3621", "courses/math-grade-6/u06-6/retry-e.md": "315b7414e03fc561", "courses/math-grade-6/u06-6/retry-f.md": "361f7c715f32a8bf", "courses/math-grade-6/u06-6/retry-g.md": "139d445b52364039", "courses/math-grade-6/u06-6/retry-h.md": "e7283533150d7b5e", "courses/math-grade-6/u06-6/retry-i.md": "5fa09d0b4ade58ab", "courses/math-grade-6/u06-6/retry-j.md": "b23ad363bc527d89", "courses/math-grade-6/u06-6/retry-k.md": "522d0eee26be48e7", "courses/math-grade-6/u06-6/retry-l.md": "502dd33c3c2969af", "courses/math-grade-6/u06-6/retry-m.md": "1d39548135b3a14f", "courses/math-grade-6/u06-6/retry-n.md": "df0be2835844d92a", "courses/math-grade-6/u06-6/retry-o.md": "672c55d4dc4ce19d", "courses/math-grade-6/u06-6/retry-p.md": "260122c150979fec", "courses/math-grade-6/u06-6/retry-q.md": "82bef49d42b082d8", "courses/math-grade-6/u06-6/retry-r.md": "fcd13625d0d02b93", "courses/math-grade-6/u06-6/retry-s.md": "dd6591fed2bac0ae", "courses/math-grade-6/u06-6/retry-t.md": "2eb8044408ea76d2", "courses/math-grade-6/u06-6/retry-u.md": "375a8e7d43afc8bd", "courses/math-grade-6/u06-6/retry-v.md": "fe57d7c25122a86a", "docs/courses/math-grade-6/u06-6.md": "0dbecc681d024f2e"}} -->
