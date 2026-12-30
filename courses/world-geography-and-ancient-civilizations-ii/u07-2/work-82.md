@@ -14,11 +14,15 @@ teacher_note: Practice only. Print duplex. Keep separate from the exit.
 
 Made-up civil choice. Two adjacent strips share a clock. Trace the remaining edge. Monday 08:30, station three hours ahead.
 
-British delegate Evans, Washington proceedings, 1884. He told delegates that an earlier meeting identified Paris, Berlin, Greenwich and Washington as possible observatories.
+British delegate Evans told Washington delegates an earlier meeting proposed Paris, Berlin, Greenwich and Washington as possible observatories.
 
-French mapping institute, public history. French military maps once used Paris as their reference. Transport increased the need for coordination.
+1884 English proceedings, pp. 36–37. Public domain. Paraphrased.
+
+French mapping institute, public history. Military maps in France once used Paris as zero. Transport called for coordination.
 
 Greenwich museum, public account. Star observations helped sailors find positions before the conference.
+
+Institute and museum accounts are original Curio Class summaries. No wording copied.
 
 Claim sheet • possible starting point ______
 

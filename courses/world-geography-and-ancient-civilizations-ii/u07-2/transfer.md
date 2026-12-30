@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 7.2
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Fold Fresh evidence and one assigned question inward together beside the response space. Only the name and revision page face out.
+teacher_note: Fold Fresh evidence and one assigned question inward together beside the response space. Name and revision page face out. Display a separate enlarged copy from Start through Retry in stages.
 ---
 # Fresh evidence
 
@@ -25,6 +25,8 @@ Pacific westbound ← | date line | ←
 Separate instant signal Friday 21:30. Station four hours ahead.
 
 The port committee recommends one clock for all ferries. Its notice lists missed connections between boats. Inland towns object. An island adopts one clock across two ideal strips.
+
+Ferry chart • One line at 90° E labeled “Greenwich meridian and International Date Line.”
 
 Response
 

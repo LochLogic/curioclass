@@ -7,11 +7,13 @@ credit: Curio Class
 ---
 # Who chooses a starting line?
 
-Read directions aloud without interpreting evidence, including exit directions. With owed slips read contrasts privately after collection. Label all models and fictional cases as made up. No personal histories or national spokespeople. Offer raised lines, large copies, neutral reading or a scribe. Fifteen pairs speak simultaneously for one minute each way or exchange notes. Everyone writes. Log maker, date, audience and purpose. Curio Class made the 2026 practice models for students. Add supporting questions and answer days to the question board.
+Read directions aloud without interpreting evidence, including exit directions. Label all models and fictional cases as made up. No personal histories or national spokespeople. Offer raised lines, large copies, neutral reading or a scribe. Fifteen pairs speak simultaneously for one minute each way or exchange notes. Everyone writes. Log maker, date, audience and purpose. Curio Class made the 2026 practice models for students. Add supporting questions and answer days to the question board.
 
-Stack by row, question on front, case on back. Close practice. Withhold answers until makeups finish. On 82 to 84 give owed slips behind folders for five opening minutes. Hide feedback and keep contrasts silent. Follow with retrieval, then private comparison and retry in the first five minutes of On your own. For an owed 84 slip provide five supervised minutes before assessment directions. Mark each evening in desk order. Sort supported answers, one missing link and missing methods into has it, nearly and not yet. Check all evidence links and add a private cue. For thirty allow 40 seconds each on 82 (20 minutes), 20 seconds each on 83 and 84 (10 minutes). Spot-check practice in class.
+Stack by row, question front, case back. Close practice. Withhold answers until makeups finish. On 82 to 84 return privately and contrast one error for five minutes. Above one third missing (nearly plus not yet), retry in Teach’s first five minutes. Otherwise meet the group in the first five minutes of On your own while peers annotate. Use parallel written contrasts for unrelated misses.
 
-Return privately. Use five opening minutes on one contrast. Above one third of the class (nearly plus not yet), repeat with fresh evidence in the first five Teach minutes. Otherwise meet the group in the first five independent minutes while others annotate. Keep thirteen minutes alone. Give parallel written contrasts for unrelated misses. Recheck a persistent error during the next independent annotation period or in Groups on 86.
+Owed slips take the opening five minutes behind folders. Hide feedback through retrieval. During silent class retries these writers annotate workshops facing away from the board, printed retries covered. Hide checks before they rejoin. On either path privately read their contrast, then reveal and check one unseen retry in the first five On your own minutes. Preserve thirteen minutes alone. Recheck persistent errors during the next annotation or Groups on 86. Supervise owed E84 separately for five minutes before assessment directions.
+
+Mark nightly in desk order. Sort supported answers, one missing link and missing methods into has it, nearly and not yet. Check evidence links and add a private cue. For thirty allow 40 seconds each on 82 (20 minutes), 20 each on 83 and 84 (10 minutes). Spot-check practice in class.
 
 Repair 81 before rolling the strip. Compare British observatory proposals, American chart testimony and French map use. Ask whose interests each account records. Neither national rank nor consent follows from a map. Distinguish sky observations, a retained clock and legal time. Remove examples on 84. Protect five minutes in Share for filing 84 face down, issue and directions before 45 alone. Carry misses to Groups on 86.
 
@@ -21,7 +23,7 @@ On 86 probe before grouping. Allow 30 seconds for directions and 30 after contra
 
 ## Return choices for days 83 and 84
 
-Post the two attempts separately. Keep checks covered until each attempt ends. Use the moving observatory for natural zero.
+Post attempts separately. Screen checks from owed-slip writers. Reveal silently after writing. Use the moving observatory for natural zero.
 
 Day and error | Contrast and retry | Check
 ---|---|---

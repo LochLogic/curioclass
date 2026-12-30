@@ -14,4 +14,6 @@ teacher_note: Reverse of the half slip. Print the matching question once on the 
 
 Models of one invented district. Solid lines divide zones.
 
-US delegate Sampson, 1884 proceedings, pp. 40–41, paraphrased. Most shipping used Greenwich. Its charts covered navigable waters worldwide. Charts are navigation maps.
+US delegate Sampson reported most shipping used Greenwich. Its charts (navigation maps) covered navigable waters worldwide.
+
+1884 English proceedings, pp. 40–41. Public domain. Paraphrased.
