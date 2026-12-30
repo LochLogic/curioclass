@@ -32,12 +32,12 @@ E. Reject it because rescue access is mandatory.
 
 ## Changed cases | Adult reference only
 
-A. For example, require at most 12 meters of bare soil by May. Fourteen fails and nine passes. Accept other consistent tests.
+A. By May, allow at most 12 meters bare. Fourteen fails by 2 meters and 9 passes by 3. In August, 9 fails by 1 meter and 6 passes by 2. Accept other consistent targets in range.
 
-B. Three native bee species (J, K, L) fell to two (J, M) despite more bees of species J.
+B. No. Richness fell from three species to two despite more bees of species J. The third survey has four species. Compared with the first, it has 4 fewer bees and 1 more species. Compared with the second, it has 14 fewer bees and 2 more species.
 
-C. The gains were 11 and 9. The difference of two cannot establish that dimming caused the whole gain.
+C. The dimmed street gained 11 and the unchanged street gained 9, a difference of 2. Shared changes could explain much of the rise. With the correction, the unchanged street gained 14, exceeding 11 by 3. Even the relative advantage disappears. Neither record establishes that dimming caused the whole gain.
 
-D. Higher humidity starts the fan. Drier air enters and humidity falls, counteracting the rise. A jam breaks the return by stopping that air exchange.
+D. Humidity rises → fan starts → dry air enters → humidity falls, counteracting the rise. A jam prevents the fan from starting. With the vent sealed, humidity rises → fan starts, but dry air cannot enter. Both break the drying return at different links.
 
-E. At 42, reject 45 despite its score. Rank 41 ahead of 38 by 84 points to 79. At 40 only 38 qualifies.
+E. At 42, reject 45 despite 98 points. Rank 41 above 38 by 84 to 79. At 40 only 38 qualifies. With both limits, 45 passes water but fails load, 41 passes load but exceeds 6 liters, and 38 alone passes both at exactly 6 liters.

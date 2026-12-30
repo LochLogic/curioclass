@@ -8,7 +8,7 @@ credit: ours
 
 # Changed cases | Invented for practice
 
-Work alone on your letter. Show your reasoning on notebook paper.
+Work alone on your letter on notebook paper. Take three minutes for the first decision and four for the changed condition. Spend two minutes checking both. Underline the evidence for each decision and retrace your comparisons or arrows.
 
 A. [[s09-P140-12]]
 

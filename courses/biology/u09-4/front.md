@@ -32,3 +32,7 @@ Use the fixed requirements below.
 Ordinary-year predictions. All preserve mandatory flood setbacks and documented fishing-place access. Passage keeps a visible structure. Phasing changes the skyline and brings one noisy construction season. Removal alone opens the skyline.
 
 Among feasible choices prioritize biodiversity, reliability, then cost. Justify any different order.
+
+## Item 2
+
+[[s09-E2]]

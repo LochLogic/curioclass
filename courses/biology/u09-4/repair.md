@@ -22,7 +22,7 @@ Can an inspector check “restore habitat”? Compare a measured area by a deadl
 **Wrong.** Both pools hold eight fish, so richness matches.  
 **Correction.** One pool has one species and the other has two. Equal totals can hide that difference.
 
-Draw two catches of twelve fish, one with two native species and one with five. Circle each kind. What did a total hide? ___
+Draw two catches of twelve fish with two and five native species respectively. Circle each species separately. Use your groups to explain what the totals hide.
 
 ## C
 

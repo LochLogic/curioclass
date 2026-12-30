@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Dry trials | Invented for practice
+# Dry trials after forecast closure | Invented for practice
 
 | Measure | Phased | Phased with bank planting and shaded tributary refuge |
 |---|---|---|
@@ -19,6 +19,12 @@ credit: ours
 
 Both retain setbacks, fishing access, skyline change and noise. Treatment targets dissolved material.
 
-## After the revision decision
+## Item 3. Uncover after item 2 closes
 
 Established bank plants slow erosion. Less erosion clears the water. Clearer water favors aquatic plant establishment. More plants further reduce erosion.
+
+[[s09-E3]]
+
+## Item 4. Uncover after item 3 closes
+
+[[s09-E4]]
