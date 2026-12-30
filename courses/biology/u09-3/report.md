@@ -16,7 +16,7 @@ Priority and sacrifice ___ . Fair counterclaim ___ . Reply ___ .
 
 ## Draft
 
-Label both selections Keep. Link each to tests. Explain fish passage, sediment movement and possible recovery delays. Label extra food web or shoreline evidence Supplement. Cite all sources consistently. Credited paraphrases can replace planning quotes. Separate quotations, paraphrases and inferences. Compare failure and both revisions. Answer a fair alternative with evidence. What could change your choice? Conclude with a remaining cost.
+Start with a source link. Label both selections Keep and link each to tests. Explain fish passage, sediment movement and possible recovery delays. Label extra evidence Supplement. Cite consistently. Distinguish quotes, paraphrases and inferences. Credited paraphrases can replace planning quotes. Compare failure and both revisions. Answer a fair alternative with evidence. What could change your choice? Conclude with a remaining cost.
 
 ## Edit
 

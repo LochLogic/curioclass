@@ -12,10 +12,10 @@ Sediment question ___ . First multi-term query ___ . Matches ___ .
 
 Changed scope ___ . Revised query ___ . Matches ___ .
 
-| Decision | Citation key | Who knows this? | Specific words or finding | Why useful or limited here? |
-|---|---|---|---|---|
-| Keep | ___ | ___ | ___ | ___ |
-| Keep | ___ | ___ | ___ | ___ |
-| Reject | ___ | ___ | ___ | ___ |
+| Decision | Citation key | Who knows this? | Give one short reason using a passage detail to show usefulness or a limit. |
+|---|---|---|---|
+| Keep | ___ | ___ | ___ |
+| Keep | ___ | ___ | ___ |
+| Reject | ___ | ___ | ___ |
 
 Use keys for agency, title, date and passage. Copy both Keep keys onto your outline, then seal the trace.

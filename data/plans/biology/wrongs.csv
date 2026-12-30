@@ -912,7 +912,7 @@ s09-X133,The increase proves planting was the only cause.,,,C,"Use the change an
 s09-X134,More individual fish alone prove greater diversity.,,,B,Address seven categories including gaps. Accept A first with supported priorities.
 s09-X135,Upstream success excuses drying the downstream habitat.,,,E,"Propose a plausible change, matched checks at both sites and a remaining uncertainty."
 s09-X136,The downstream increase alone proves passage.,,,C,Identify A and relevant movement to breeding grounds with a test link.
-s09-X137,Two counts prove removal caused the difference.,,,C,"Link the cited access mechanism, species comparison and cost objection to a qualified recommendation. Accept other supported conclusions and consistent citations."
+s09-X137,Two counts prove removal caused the difference.,,,C,"Link an accurately cited paraphrase of the access mechanism, the species comparison, the cost objection and a causal limit to a qualified recommendation. Accept other supported conclusions and consistent citation formats."
 s09-X138,Savings always excuse breaking an access requirement.,,,E,Compare construction and maintenance over the same period. Establish whether fishing access is required and preserved before ranking feasible bids.
 s09-X140,Better is measurable.,,,A,Self-check only the assigned correction. No points.
 s09-X140,More individuals prove diversity.,,,B,Self-check only the assigned correction. No points.
@@ -1007,7 +1007,7 @@ s09-P133-3,Release captures dissolved pollutant by settling particles.,,,x,Link 
 s09-P133-4,The joint change proves passage caused all three results.,,,C,Match each calibration result to its limit and suggest a pathway for each.
 s09-P133-5,Two linked effects always form a loop.,,,D,Trace an effect back to an earlier quantity and distinguish evidence from inference. Accept a supported controller repair.
 s09-P133-6,The higher species count proves one control caused the improvement.,,,C,Show both controls and a plausible mechanism. Compare the selected path with the new results and limits. Identify the cost change and a limit on the inference.
-s09-P133-7,The shared change proves the new control alone did it.,,,C,Vary only the proposed alternative in a matched comparison.
+s09-P133-7,The shared change proves the new control alone did it.,,,C,Identify an alternative explanation. Show how a matched test isolates either the alternative or the added control by varying it alone and holding the other fixed. Accept separate matched tests of both.
 s09-P134-1,The gain proves the planting worked even if flow changed.,,,C,Address the cue and match flow while changing planting.
 s09-P134-2,Different addresses establish separate species.,,,x,Identify missing evidence about reproductive isolation.
 s09-P134-3,The city selected a fictional schedule.,,,x,Match all three accounts and respect their limits.
@@ -1044,3 +1044,4 @@ s09-P140-1,The rise after installation proves cause.,,,C,Identify a matched comp
 s09-P140-2,The strongest fish score excuses the excess cost.,,,E,"Check only the assigned contrast. Accept another supported test, mixture, comparison, return or feasible order."
 s09-P140-3,I kept the highest score even though a service failed.,,,E,"Identify the original link, relevant evidence and justified correction or supported limitation. Accept any assigned focus."
 s09-P138-8,The higher final count proves restoration worked.,,,C,Compare both gains and qualify the claim using the initial difference.
+s09-P135-7,Equal numbers of fish mean equal species richness.,,,B,Count individuals and distinct species in each sample. Identify equal abundance and greater richness in the second.
