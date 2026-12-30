@@ -62,7 +62,7 @@ repair sheet,30,30,private folder,student,One copy of the repair master per writ
 assessment charts,27,29,teacher file,room,Without copies prepare once by day 27 in six ten-minute unit preparation blocks. Use large paper and dark marker. Store privately under blank covers. Reveal each prompt in turn with all row labels and the complete panels P at question 2 and F and R at question 5. Cover at collection.,no
 repair chart,27,30,teacher file,room,Without copies prepare once by day 27 in three ten-minute unit preparation blocks. Include all cases and the seat table. Store privately under cover. Show from round one through revision and again for assigned follow-up.,no
 transfer chart,27,30,teacher file,room,Without copies prepare all four records once by day 27 in two ten-minute unit preparation blocks. Store privately. Keep covered separately until repairs and revision are put away. Cover after use.,no
-pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 77 78 79 80 81 82 83 84,private folder,student,One per student. Put notes away for checks.,no
+pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95,private folder,student,One per student. Put notes away for checks.,no
 notebook,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51 77 78 79 80 81 82 83 84,private folder,student,One per student. Put notes away for checks.,no
 folder,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51,private folder,student,One per student. Put notes away for checks.,no
 unit 3 record,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47,teacher file,room,Class list and private cues.,no
@@ -138,7 +138,7 @@ half slip 59,59,59 60,private folder,student,Private return. Keep day 61 sealed 
 half slip 60,60,60 61,private folder,student,Private return. Keep day 61 sealed until day 63.,no
 half slip 61,61,61 62 63,private folder,student,Private return. Keep day 61 sealed until day 63.,no
 pencil and notebook,52,52 53 54 55 56 57 58 59 60 61 62 63,private folder,student,Use blank paper only during the assessment. Store notes away.,no
-numbered folder,52,52 53 54 55 56 57 58 59 60 61 62 63 77 78 79 80 81 82 83 84,private folder,student,Private returns. Close before checks.,no
+numbered folder,52,52 53 54 55 56 57 58 59 60 61 62 63 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95,private folder,student,Private returns. Close before checks.,no
 blank branch diagram,52,52 53 54 55 56,private folder,student,"Write three notebook headings on day 52, Congress, President and courts, or reopen section 3.2.",no
 blank claim organizer,61,61,private folder,student,Section 3.4 or the fresh writing sheet.,no
 calculator,59,59 60 62 63,private folder,student,Allow long division.,no
@@ -236,7 +236,7 @@ Rights slip 89,89,89 90,private folder,student,Give one half slip. Use exit-89.m
 Rights slip 90,90,90 91,private folder,student,Give one half slip. Use exit-90.md.,no
 Rights slip 91,91,91 92,private folder,student,Give one half slip. Use exit-91.md.,no
 Rights slip 92,92,92 93,private folder,student,Give one half slip. Use exit-92.md.,no
-Rights slip 93,93,93 94,private folder,student,Give one half slip. Use exit-93.md.,no
+Rights slip 93,93,93 94 95,private folder,student,Give one half slip. Use exit-93.md.,no
 Rights slip 95,95,95 96,private folder,student,Give one half slip. Use reflection with marked transfer.,no
 Rights supplies,77,77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95,private folder,student,"Numbered folders, pencils, lined paper and spare copies. Clear all aids on day 94.",no
 Rights family note,77,77,private folder,student,Send family.md home electronically or on the back of each reading in the numbered folder. Return the reading tomorrow.,no
@@ -245,7 +245,7 @@ Rights timeline and arrows,77,77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93
 Research choice,85,85 86 87 88 89 90 91 92 93,private folder,student,guide.md and one brief by area. Optional extension.md. Read brief aloud on day 85.,no
 Research index and notes,86,86 87 88 89 90 91 92 93,private folder,student,"index.md, notes.md, lined paper. Retain the citations.",no
 Judicial readings,87,87 88 89 90 91 92 93,private folder,student,"One opinions sheet matching a, b or c. Read difficult sections aloud.",no
-Individual report,90,90 91 92 93,private folder,student,Practice draft plus feedback.md and speaking.md if needed. Written comments returned on day 91. Revise on day 92. Score only the revised report or oral record.,yes 93
+Individual report,90,90 91 92 93 95,private folder,student,Practice draft plus feedback.md and speaking.md if needed. Written comments returned on day 91. Revise on day 92. Score only the revised report or oral record.,yes 93
 Listening and closure,93,93,private folder,student,"listen.md, summaries.md for uncovered areas and saved chart. Pace cue for simultaneous circles.",no
 Report record,93,93 94 95,private folder,student,"report-record.md, one private copy per writer.",no
 Rights check packet,94,94 95,private folder,student,"pq.md and one matching r-a.md, r-b.md or r-c.md. Use numbered student response cues with notebook paper. Seal before return.",no
