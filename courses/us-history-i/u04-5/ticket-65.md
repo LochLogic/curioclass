@@ -13,4 +13,6 @@ Frederick Douglass, letter to Thurlow Weed, 1845, on speaking aboard ship. “My
 
 Sojourner Truth, Akron, 1851, as reported by Marius Robinson. “I have plowed and reaped and husked and chopped and mowed, and can any man do more than that?”
 
-Regional evidence, summaries. In 1837 South Carolina senator Calhoun defended slavery as beneficial. Virginia’s Henry Brown escaped in 1849 and made his story public. Some Northern mill investors opposed abolition while an antislavery newspaper circulated in Boston from 1831. Sources include Encyclopedia Virginia, the National Park Service and The Liberator.
+North, 1835. Boston women circulated antislavery pamphlets. A mob disrupted their society’s meeting. National Park Service, summarized.
+
+South, 1845. In Lexington, Kentucky, Cassius Clay edited an antislavery newspaper. A mob seized its printing equipment. University of Kentucky Libraries, summarized.

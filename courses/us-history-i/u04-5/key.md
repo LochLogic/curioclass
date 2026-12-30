@@ -10,9 +10,9 @@ audience: teacher
 
 ## s04-X65
 
-Douglass spoke to challenge misconceptions and objections to emancipation, drawing on his experience of slavery. Truth’s labor claim supports equality from experience, an inference beyond her immediate women’s rights argument. Boston advocacy contrasts with investor opposition and Brown’s defiance with Calhoun’s defense.
+Douglass knew slavery and challenged passengers’ objections to emancipation. Truth’s fieldwork suggests that belief in equal ability could fuel her opposition to slavery. Robinson’s selection leaves her exact words uncertain. In Boston a mob disrupted the meeting of women distributing antislavery pamphlets. In Kentucky Clay edited an antislavery paper, but a mob seized its press.
 
-Accept equivalent evidence. Error S shows this response: Everyone in the North opposed slavery. Error H shows this response: Robinson recorded every word exactly.
+Require one justified limit. Also accept that Robinson reports an argument about women’s abilities, so Truth’s antislavery motive must be inferred. Accept equivalent evidence. Error S shows this response: Everyone in the North opposed slavery. Error H shows this response: Robinson recorded every word exactly.
 
 ## s04-X66
 
