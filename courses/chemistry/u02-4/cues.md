@@ -10,12 +10,12 @@ credit: ours
 
 Name __________________________   Date __________
 
-Account row or diagram mark __________
+| Comparison | Teacher tick or cue | My change, where it is and its date |
+|---|---|---|
+| Metal and fixed solid <br><br><br> | | |
+| Polyethylene <br><br><br> | | |
+| Binding <br><br><br> | | |
 
-Teacher question ______________________________________
+Spoken account, teacher’s copy after scoring
 
-Evidence to revisit ___________________________________
-
-My revision and its location __________________________
-
-Date checked __________
+{tall}

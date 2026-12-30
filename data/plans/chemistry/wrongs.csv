@@ -322,3 +322,4 @@ s02-F31-H,Nuclei must touch first.,,,H,Check the corrected front against the fre
 s02-F31-I,The melt splits UVW into atoms.,,,I,Check the corrected front against the fresh retry in the day 32 return minute.
 s02-F31-J,Condensation splits RS into atoms.,,,J,Check the corrected front against the fresh retry in the day 32 return minute.
 s02-C29,The higher boiling temperature settles it. We can ignore vapor pressure.,,,x,Ask which inference each matched pattern supports before ranking.
+s02-C31,Both melt at high temperatures so both have the same structure.,,,x,Ask which observation the two drawings would have to explain differently.
