@@ -188,3 +188,7 @@ s02-P16-7,180.,,,H,Omits the units and rate meaning.
 s02-P13-7,The first two pairs double. I chose 12 mm and 24 mm without testing them.,,,C,Skips checking the third pair. It still doubles.
 s02-P15-9,"18, 21 and 25 with no differences.",,,A,Adds 12 instead of using the first multiplier.
 s02-P16-8,An unlabeled column of totals with 51 and 136 circled.,,,H,Leaves the time and distance units off the table.
+s02-P14-8,"90, 135 and 26.",,,H,Leaves meters and seconds off the answers.
+s02-P14-9,91 panels,,,A,Subtracts the 140 gap between tiles and panels instead of dividing by 11.
+s02-P15-10,445.5 minutes for 99 meters,,,B,Multiplies the distance by the rate.
+s02-P16-9,"14 and 26, since each output is 6 more.",,,A,Keeps the fixed gap instead of the multiplier.
