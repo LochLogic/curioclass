@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 3.1
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # A report for a reader
@@ -19,7 +19,9 @@ Result and count ______________________________________
 
 Limit ______________________________________
 
-Reader note on steps, chart and result, or limit _____________________
+Reader note on steps, chart and result, or limit
+
+______________________________________
 
 My revision ______________________________________
 

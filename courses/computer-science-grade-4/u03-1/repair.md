@@ -2,22 +2,12 @@
 piece: blank
 course: computer-science-grade-4
 unit: 3.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # My repair trail
 
 Work code __________    Invented for practice.
-
-For a delayed case, check what you remember after handing it in.
-Circle anything missing or uncertain. Each circle assigns both tasks below.
-Use the last two columns for one person and one group, with reasons.
-
-| Case | Who | What | Why | Person + why | Group + why |
-| --- | --- | --- | --- | --- | --- |
-| My check | □ | □ | □ | □ | □ |
-| Repair ↓ | Who | What | Why | Person | Group |
-| Fair desk ↓ | Collector | Count | Decision and purpose | One visitor | Group |
 
 My cue __________
 
@@ -25,7 +15,7 @@ My cue __________
 
 43 leaf 37 pages     41 leaf 33 pages
 
-Follow the arrows during the scan. Keep your mark in view.
+Follow the arrows during the scan.
 
 **1** Trace each card → number → picture → pages. Check each detail again.
 
@@ -53,7 +43,20 @@ Steps in order ______________________________________
 
 Evidence ______________________________________
 
-| Case | Who | What | Why | Person | Group |
+<table style="table-layout: fixed">
+<tr><th style="width: 18%">Case</th><th>Who</th><th>What</th><th>Why</th><th>Person</th><th>Group</th></tr>
+<tr><td style="height: 0.6in">School</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td style="height: 0.6in">Park with sign moved</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+## Delayed case checklist
+
+For a delayed case, check what you remember after handing it in.
+Circle anything missing or uncertain. Each circle assigns both tasks below.
+Use the last two columns for one person and one group, with reasons.
+
+| Case | Who | What | Why | Person + why | Group + why |
 | --- | --- | --- | --- | --- | --- |
-| School |  |  |  |  |  |
-| Park with sign moved |  |  |  |  |  |
+| My check | □ | □ | □ | □ | □ |
+| Repair ↓ | Who | What | Why | Person | Group |
+| Fair desk ↓ | Collector | Count | Decision and purpose | One visitor | Group |
