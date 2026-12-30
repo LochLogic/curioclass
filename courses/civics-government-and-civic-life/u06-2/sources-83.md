@@ -7,14 +7,24 @@ credit: ours
 ---
 # What happened after passage?
 
-1973 • Section 504 of the Rehabilitation Act barred disability discrimination in programs receiving federal assistance. Regulations tell people how to put a law into effect.
+1973 • Congress barred disability discrimination in federally assisted programs through Section 504 of the Rehabilitation Act. Regulations explain how to carry out a law.
 
-1977 • Disability activists held sit-ins to demand the regulations. At the San Francisco protest, Kitty Cone helped organize supplies. In her victory speech she credited persistence and collective support for winning the fight. The rules were signed.
+*Curio Class paraphrase • National Park Service, 504 Protest.*
 
-1990 • Disability activists again demonstrated for access. The Americans with Disabilities Act extended duties to state and local services, including programs without federal assistance.
+1977 • Disability activists held sit-ins to demand regulations. Kitty Cone helped organize supplies in San Francisco. Federal secretary Joseph Califano signed the rules.
 
-2015 • In Obergefell v. Hodges the Court relied on liberty under due process and equal protection. States must license marriages between two people of the same sex and recognize such marriages lawfully performed in other states.
+*Curio Class paraphrase • National Park Service, 504 Protest.*
+
+In her victory speech, Cone credited persistence and collective support for winning the fight.
+
+*Curio Class paraphrase • Kitty Cone, 1977 speech recorded in 504 Protest.*
+
+1990 • Disability activists again demonstrated for access. Congress enacted the Americans with Disabilities Act. Its duties reach state and local services even without federal assistance.
+
+*Curio Class paraphrases • National Park Service, Disability Rights Movement (protests). Department of Justice, Introduction to the ADA (coverage).*
+
+2015 • In Obergefell v. Hodges the US Supreme Court relied on liberty under due process and equal protection. States must license marriages between two people of the same sex and recognize such marriages lawfully performed in other states.
+
+*Curio Class summary • Supreme Court, Obergefell, public domain.*
 
 Date ______ Authority ______ Duty ______ Evidence of action ______
-
-Curio Class summaries from Kitty Cone’s 1977 speech as reported by the National Park Service, its disability history, federal disability law guidance and the Supreme Court.

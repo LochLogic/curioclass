@@ -8,7 +8,9 @@ teacher_note: Half slip. Give only the matching version at the exit.
 ---
 # Exit card 83
 
-Invented for practice. Card 1. Congress passes a measure requiring accessible ballots. Card 2. A court finds a state’s piano tuner licensing rule violates equal protection.
+Folder number ______
+
+Invented for practice. Card 1. Congress passes a bill requiring accessible ballots. The President signs it. Card 2. A court finds a state’s piano tuner licensing rule violates equal protection.
 
 Use exit card 83. Distinguish the maker and legal job of each result on the two cards.
 
