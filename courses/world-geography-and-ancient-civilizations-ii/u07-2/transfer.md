@@ -26,4 +26,10 @@ Separate instant signal Friday 21:30. Station four hours ahead.
 
 The port committee recommends one clock for all ferries. Its notice lists missed connections between boats. Inland towns object. An island adopts one clock across two ideal strips.
 
-Response _____________________________
+Response
+
+______________________________
+
+______________________________
+
+______________________________

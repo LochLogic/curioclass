@@ -1080,7 +1080,7 @@ s07-P84-10,Local noon suffices.,,,O,Check the assigned clue against the matching
 s07-P84-11,Latitude.,,,E,Check the assigned clue against the matching correction.
 s07-P84-12,Tuesday 00:50.,,,M,Check the assigned clue against the matching correction.
 s07-P83-16,15° east.,,,P,Check the assigned clue against the matching correction.
-s07-P84-13,"Mill, seven hours ahead.",,,G,Check the assigned clue against the matching correction.
+s07-P84-13,"Lake, three hours behind.",,,G,Check the assigned clue against the matching correction.
 s07-P86-12,Both show water.,,,A,Check the assigned clue against the matching correction.
 s07-P86-13,Size decides.,,,B,Check the assigned clue against the matching correction.
 s07-P86-14,The star is a country.,,,S,Check the assigned clue against the matching correction.

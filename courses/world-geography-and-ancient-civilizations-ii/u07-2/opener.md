@@ -9,7 +9,7 @@ credit: Curio Class
 
 Read directions aloud without interpreting evidence, including exit directions. With owed slips read contrasts privately after collection. Label all models and fictional cases as made up. No personal histories or national spokespeople. Offer raised lines, large copies, neutral reading or a scribe. Fifteen pairs speak simultaneously for one minute each way or exchange notes. Everyone writes. Log maker, date, audience and purpose. Curio Class made the 2026 practice models for students. Add supporting questions and answer days to the question board.
 
-Stack by row, question on front, case on back. Close practice. Withhold answers until makeups finish. On 82 to 84 give owed slips behind folders for five opening minutes. Hide feedback and keep contrasts silent. Follow with retrieval, then private comparison and retry in the first five minutes of On your own. For an owed 84 slip provide five supervised minutes before assessment directions. Mark each evening in desk order. Sort supported answers, one missing link and missing methods into has it, nearly and not yet. Check all evidence links and add a private cue. For thirty allow 40 seconds each on 80 to 82 (20 minutes), 20 seconds on 83 and 84 (10 minutes). Spot-check practice in class.
+Stack by row, question on front, case on back. Close practice. Withhold answers until makeups finish. On 82 to 84 give owed slips behind folders for five opening minutes. Hide feedback and keep contrasts silent. Follow with retrieval, then private comparison and retry in the first five minutes of On your own. For an owed 84 slip provide five supervised minutes before assessment directions. Mark each evening in desk order. Sort supported answers, one missing link and missing methods into has it, nearly and not yet. Check all evidence links and add a private cue. For thirty allow 40 seconds each on 82 (20 minutes), 20 seconds each on 83 and 84 (10 minutes). Spot-check practice in class.
 
 Return privately. Use five opening minutes on one contrast. Above one third of the class (nearly plus not yet), repeat with fresh evidence in the first five Teach minutes. Otherwise meet the group in the first five independent minutes while others annotate. Keep thirteen minutes alone. Give parallel written contrasts for unrelated misses. Recheck a persistent error during the next independent annotation period or in Groups on 86.
 
@@ -17,7 +17,7 @@ Repair 81 before rolling the strip. Compare British observatory proposals, Ameri
 
 Reserve 50 minutes each for 85 and 86, plus nine one-hour evenings between. Mark all 55 decisions closely at fifteen seconds each plus four minutes fifteen seconds per paper for reasons and cues. Total 540 minutes for thirty. Allow extra time for makeups. Use large duplex sheets, P and Q opposite response spaces, R with 3 and S and T with remaining prompts. Let students turn back freely. Read full directions once, accepting recorded answers with the same evidence. Allow blank clock faces only as aids. Give absentees the same five plus forty-five minutes under supervision before releasing feedback.
 
-On 86 probe before grouping. Allow 30 seconds for directions and 30 after contrast to regroup pairs. For contrast, correction and retry give 60 seconds each way and 160 writing including 30 checking. Keep held misses on Clocks throughout. Revise for twenty minutes including five for a second pass. Assign p for secure writers. After five alone, close responses. During five scanning minutes everyone records the revision, corrects and retries by letter below. Keep scores separate.
+On 86 probe before grouping. Allow 30 seconds for directions and 30 after contrast to regroup pairs. For contrast, correction and retry give 60 seconds each way and 160 writing including 30 checking. Recheck E83 on its clock row unless E84 is held. Held E84 takes all three depot rounds. Revise alone for 7 minutes. With both misses, spend the first 2 on the matching E83 clock retry, then 5 revising the assessment. Everyone tests a parallel case alone for 8 minutes and a second for 5. Assign p if secure. Close exits after 5 minutes alone. During the 5-minute scan everyone records the revision, corrects and retries by letter below. Keep scores separate.
 
 ## Return choices for days 83 and 84
 
@@ -71,7 +71,7 @@ N | [[s07-P86-35]] | Runners want longer hours. Refusal shows a decision, neithe
 
 ## Independent checks and second tests
 
-Uncover both checks at Partners.
+Reveal the second test after 8 minutes. Uncover both checks in its final minute after writing.
 
 Route | First check | Second test | Check
 ---|---|---|---
