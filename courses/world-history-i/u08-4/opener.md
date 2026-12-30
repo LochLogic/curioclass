@@ -14,6 +14,14 @@ Prepare one numbered folder, notebook, pencil, source set and folded check per s
 
 Warn before accounts of persecution, coercion, forced transportation and death. No simulations, sacred practices or requests for personal experience. Offer non-graphic summaries, private writing, a scribe and large print. Read dense text aloud. Anyone may pass in discussion.
 
+## Rooms without daily copying
+
+Choose one route before unit 8. Store materials privately. Use the daily preparation minutes for checking covers, setting out the day’s materials and placing numbered folders.
+
+- With advance copying, allow six ten-minute sessions. Copy 30 student pages backed with Claim in one. Copy and collate 30 complete assessment packets in two, including questions, Evidence booklet, blank covers, numbered answer paper and separate numbered Consequences sheets. Close each stage separately. In one, make 30 covered Repair rounds sets with student pages. In two, prepare day 122 pages and tables and all three days’ folded slips as directed. Reuse clean source sets with fresh answer paper. Send Claim home and recover it after the timeline.
+- Without copies or reserves, allow 36 ten-minute sessions before the unit. In 28 sessions make reusable, legible paper charts for all student prompts and source sheets, including diagrams, credits and exit stimuli (about 100 words per session). Use one chart per assessment stage and group the 31 labeled tests under four covers, with historical notes and invented tests in separate columns. Include the silver check from Markets at different scales. In five sessions prepare 30 numbered writing sets with blank grids, separate assessment sheets, covers and folded slips with room for the dye row. In three, fit opaque flaps, check sight lines from every desk and rehearse reveals. Use separate panels for the guided cases, voice retry, wool order and market retry.
+- Hang only the day’s charts. Lift covers at the printed times. Let each writer consult the sources directly and keep personal notes outside the assessment. On day 123, use the two dated source references in the argument plan as take-home notes, including the event, year and attribution for each timeline lane. On day 125, put back the unmarked historical charts with the returned answers. Keep tests hidden until independent work. Uncover the labeled banks together so each writer can use the assigned panel from the desk. Cover the invented tests before the exit, leaving the historical notes visible. For individual access, prepare a close-up set of the needed charts at the same rate in advance.
+
 ## Watch for these errors
 
 A. Replaces continuing networks with one event. Compare dated routes.

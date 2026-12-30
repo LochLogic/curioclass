@@ -24,11 +24,11 @@ Extra contrast. A map marks a warehouse. A diary reports that it stood empty.
 
 **1 Dates.** Spain expelled Jews in 1492 (Jewish witness, 1495). Portugal ordered departure or baptism in 1496 (Vanderbilt, chapter 28) and forced baptisms in 1497 (Center for Online Judaic Studies). ♦ An order signed in spring takes effect in winter. Does it prove officials forced a summer departure? Explain.
 
-**1 Sequence.** Spain compelled Muslim conversions before expelling Moriscos in 1609 to 1614 (Vanderbilt, Valencia decree). ♦ A removal list names people baptized as children. Which happened first? Explain why the acts differ.
+**1 Sequence.** Spain compelled Muslim conversions before expelling Moriscos in 1609 to 1614 (Vanderbilt, Valencia decree). ♦ A register records a child’s baptism in 1580. A port log records the same person’s forced departure in 1610. Which came first? How did the acts differ?
 
 **1 Court.** The Spanish Inquisition investigated baptized converts suspected of heresy (Vanderbilt). ♦ A baptized resident faces a charge about worship. Another receives orders to leave. Which suggests a trial and why?
 
-**1 Rivalry.** Spain backed western voyages while Portugal pursued Asian trade around Africa (Strayer). ♦ Two rulers fund fleets for one spice market. Why might one pay for armed escorts?
+**1 Rivalry.** Spain backed western voyages while Portugal pursued Asian trade around Africa (Strayer). ♦ Two rulers fund rival fleets. How could paying for armed escorts help one compete with the other for the spice market?
 
 **1 Wars.** Portugal fought Muslim powers at Ceuta in North Africa and Goa in India (Portugal history, Biedermann). ♦ A fort fell after a siege. A later receipt lists repairs. Does it prove purchase? Why?
 
@@ -44,19 +44,19 @@ Extra contrast. A map marks a warehouse. A diary reports that it stood empty.
 
 **2 Authority.** Colonial officials imposed rotating mining drafts in the Andes (Bolivia country study). ♦ A governor sets village quotas. Who controls labor allocation, and how?
 
-**2 Mortality.** Spanish conquest included the siege of Tenochtitlán. Forced mining and disease hit Caribbean communities (Library of Congress). ♦ Fighting destroys stores during an epidemic while forced work continues. How could these pressures interact?
+**2 Mortality.** Spanish conquest included the siege of Tenochtitlán. Forced mining and disease hit Caribbean communities (Library of Congress). ♦ Fighting destroys food stores during an epidemic. How could fighting and forced work together make the epidemic more deadly?
 
 <div style="break-before:page"></div>
 
 **2 Missions.** Spanish authorities suppressed religious practices at Taos. Pueblo communities resisted in 1680 (National Park Service). ♦ Officials require worship. Families petition against penalties. What do both actions suggest about rank, belief and resistance?
 
-**2 Persistence.** The United Confederation of Taíno People publishes community history today. ♦ Descendants reopen a language school. Which claim about their community must change? Why?
+**2 Persistence.** The United Confederation of Taíno People publishes community history today. ♦ “This community no longer exists.” Descendants reopen its language school. How does this affect the claim? Why?
 
-**2 Shares.** Comparison pairs sheep with licensed grazing and tomatoes with Spanish markets (Butzer, Martínez Moreno). ♦ Orchards replace gardens. Dealers gain buyers. Who could lose what, and why?
+**2 Shares.** Comparison pairs sheep with licensed grazing and tomatoes with Spanish markets (Butzer, Martínez Moreno). ♦ Orchards replace vegetable gardens. A fruit dealer receives orders from two new towns. Who could gain, who could lose, and how does the land change explain both?
 
 **2 Transfers.** Comparison maps sheep west and tomatoes east (Butzer, Nunn and Qian). ♦ Island seed reaches a coast. Coastal animals reach the island. Sketch both flows and explain what one arrow misses.
 
-**2 Citations.** Comparison maps sheep (W) and documents licenses (Pasture, Butzer). ♦ A chart locates Port R. A letter reports wool sales at Port R. Which supports each part of “wool sold here”?
+**2 Citations.** Comparison maps sheep (W) and documents licenses (Pasture, Butzer). ♦ A chart locates Port R. A letter reports wool sales at Port R. Which supports each part of “wool sold here”? What detail connects the records?
 
 **2 Count.** Clemson’s estimates cover forced crossings from 1525 to 1866 (Comparison). ♦ A total covers 150 years. Can it establish first-decade traffic? Explain.
 

@@ -13,7 +13,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 **Pasture.** Mexico City’s council licensed sheep sites in 1526. Some grants allowed grazing without ownership (K. and E. Butzer). What if ranchers displaced Nahua food plots?
 
-**Planting.** Suppliers sold tomatoes to a Seville hospital in 1608. By the late 1600s growers often raised them in southern Spain (Martínez Moreno and colleagues). Later comparison only: near Madrid, gardeners sold tomatoes to mountain towns (Molina and colleagues). Consider a switch from staples.
+**Planting.** A Seville hospital’s 1608 shopping lists included tomatoes. By the late 1600s growers often raised them in southern Spain (Martínez Moreno and colleagues). Later comparison only: near Madrid, gardeners sold tomatoes to mountain towns (Molina and colleagues). Consider a switch from staples.
 
 **Mining.** Colonial authorities compelled Andean communities to supply miners. (Bolivia country study.)
 
