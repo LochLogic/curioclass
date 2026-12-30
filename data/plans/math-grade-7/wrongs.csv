@@ -122,7 +122,7 @@ s02-E4d,7 and 11.2.,,,H,Leaves quantities or units unnamed.
 s02-P13-1,They both go up by one.,,,A,Matching additions alone do not establish a common rate.
 s02-P13-2,4/10 cups per scoop,,,B,Divides scoops by cups.
 s02-P13-3,Both match because the first two agree.,,,C,Skips the last comparison.
-s02-P13-4,8.5 mm,,,B,Halves instead of doubling.
+s02-P13-4,9.5 mm,,,B,Halves instead of doubling.
 s02-P13-5,Only the first arms.,,,C,Leaves the second pair unchecked.
 s02-P13-6,2 and 2,,,H,Omits the quantities and their connection.
 s02-P14-1,7/2 alone,,,C,Skips two lengths.
@@ -130,7 +130,7 @@ s02-P14-2,28 and 32,,,A,Adds the increase in bunches directly to stems.
 s02-P14-3,Stems,,,B,Reverses the quotient.
 s02-P14-4,59 and 64,,,A,Keeps the gap of 50.
 s02-P14-5,11,,,H,Leaves out what is counted.
-s02-P14-6,8.5 cm,,,B,Uses the reverse factor.
+s02-P14-6,14.5 cm,,,B,Uses the reverse factor.
 s02-P15-1,66/11 alone,,,C,Omits the second pair.
 s02-P15-2,42 with no label,,,H,Drops the tile unit.
 s02-P15-3,"Yes, both add 5.",,,A,Treats a gap as a common ratio.
@@ -177,3 +177,11 @@ s02-P22-4,79 and 82,,,A,Adds the first gap to each input.
 s02-P22-5,r = 17b,,,B,Reverses the rate.
 s02-P22-6,Any two matches are enough.,,,C,Skips the final row.
 s02-P18-7,Multiply by 5/2 again.,,,B,Repeats the forward factor.
+s02-P14-7,"30/2 works, so keep all three.",,,C,Skips later rows.
+s02-P14-7,2/30 meters per second.,,,B,Reverses distance and time.
+s02-P14-7,15.,,,H,Omits the rate meaning.
+s02-P15-8,"Yes, since 60/5 is 12.",,,C,Tests one row only.
+s02-P15-8,12.,,,H,Leaves both quantities unnamed.
+s02-P16-6,"Yes, both outputs are 14 more.",,,A,Confuses a fixed difference with a fixed ratio.
+s02-P16-7,4/38 meters per second.,,,B,Reverses the quotient.
+s02-P16-7,180.,,,H,Omits the units and rate meaning.
