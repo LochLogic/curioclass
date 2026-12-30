@@ -13,7 +13,7 @@ Read this once before day 89. Four days, 89 to 92. Students take the unit check 
 
 - Print the sources sheet on both sides, one a student. Print the test, which is the day 89 student page with Part B stapled behind it. Print eight copies of [Item 7, another way](item-7b.md).
 - Keep all of these out of sight. No source on them has been used in the unit.
-- Print the [group sheets](group-1.md) after you mark on the evening of day 89, when you know how many you need. Print [Four things your essays must do](criteria.md), one a student, for day 90.
+- Print the [group sheets](group-1.md) after you mark on the evening of day 89, when you know how many you need. Copy the side 1 answers for groups 1 to 3 from the [key](key.md), and cut them into strips. Print [Four things your essays must do](criteria.md), one a student, for day 90.
 - Send the [family note](family.md) home on day 88, or on day 89 at the latest.
 
 ## Care for students
@@ -23,21 +23,22 @@ Read this once before day 89. Four days, 89 to 92. Students take the unit check 
 - Read any line aloud to one student, in a plain voice, if asked. Do not read the notes on Colfax to the whole room.
 - Black people act throughout this check: they escape, serve, vote, write and sue for their rights. Say "enslaved people" and "white supremacists." Do not say "riot."
 - Never use the number of dead as a trick. Any number inside the range, with its source, is right. So is “up to about 150,” if the student calls it another estimate.
+- Group 3's second try is about an armed attack on the government of Louisiana in 1874. It names no killing.
 - On day 90 two Black senators from Mississippi seem to disagree. Neither one speaks for all Black people. Ask what each man could see.
 
 ## Marking, for 28 students
 
-The counts are planned and not yet tried. The check takes about 65 minutes in all, so it does not fit in one evening. You mark the parts that choose the groups first.
+The counts are planned and not yet tried. The check takes about 84 minutes in all, three minutes a paper, so it does not fit in one evening. You score the items that choose the groups first. For 30 students, add about three minutes an evening.
 
 | Day | In class, while students work | After class: pieces times seconds | Minutes after class |
 |---|---|---|---|
-| 89 | 9 essay 2 drafts and the last 2 essay 1 finals, 33 minutes | 28 papers x 50, items 2, 3 and 7 only; 2 minutes for the group list | 25 |
-| 90 | second tries at the desks, 28 x 20; students mark items 1 and 6 | 8 essay 2 drafts x 180 | 24 |
+| 89 | 9 essay 2 drafts and the last 2 essay 1 finals, 33 minutes | 28 papers x 90, items 2, 3 and 7, scored in full; 2 minutes for the group list | 44 |
+| 90 | about 20 second tries at the desks x 20; students mark items 1 and 6 | 8 second tries x 20; 8 essay 2 drafts x 180 | 27 |
 | 91 | 28 day 90 exits x 20; 4 check papers x 90; 10 second drafts x 60 | 18 second drafts x 60, each with its exit; 10 exits x 20 | 22 |
 | 92 | 14 check papers x 90 | 10 check papers x 90 | 15 |
 | 93 to 95 | 28 day 92 exits x 20 on day 93; 28 essay 2 finals x 180, about nine a day | none of the essays | 0 |
 
-Every evening is at 25 minutes or less, but four in a row is a lot, and day 91 leaves you little time to walk the room. If you run over, do this.
+Day 89 is the long evening, and the next three are at 27 minutes or less. Four in a row is a lot, and day 91 leaves you little time to walk the room. If you run over, do this.
 
 - **Leave out first:** the four check papers in class on day 91. Mark them on day 93, while students take the mid-year check.
 - **Next:** the ten exits on the evening of day 91. Read only the drafts.

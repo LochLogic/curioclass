@@ -7,11 +7,23 @@ credit: ours
 ---
 # Choose one research question
 
+Folder number ________
+
 - How does safe water interrupt cholera transmission?
 - How do mosquito precautions and vaccination address yellow fever?
 - How has vaccination helped prevent polio?
 - How does vaccination reduce measles spread?
 
-My choice and the relationship I will investigate ______________________
+My choice and the relationship I will investigate
 
-Three headings to check __________________________________________
+_____________________________________________
+
+_____________________________________________
+
+Three headings to check
+
+_____________________________________________
+
+_____________________________________________
+
+_____________________________________________

@@ -7,8 +7,6 @@ credit: Adapted from Since Time Immemorial, Washington OSPI, CC BY 4.0; content 
 ---
 # Reading Between the Lines
 
-**Return to the maps.** Compare the 1830s removal key with the two Black Hills strips. Notice what each key measures.
-
 **Policy setting.** Senator Henry Dawes championed the 1887 act. Reformers calling themselves Friends of the Indians advocated changing landholding. Industrial expansion increased pressure to use western land. Supporters expected individual farms to encourage assimilation, pressure to adopt another society’s ways. (Washington Office of Superintendent of Public Instruction and Indian Land Tenure Foundation.)
 
 **Quotation search**
@@ -19,10 +17,16 @@ B. Same act, §2. “all allotments set apart under the provisions of this act s
 
 C. Fort Laramie Treaty, 1868, article II. The parties used the words “absolute and undisturbed use and occupation”. (National Archives.)
 
+**Presidential messages to Congress**
+
+Grover Cleveland, 1886, urging adequate allotments for Native families. “homesteads of sufficient size to meet their present and future needs”
+
+Benjamin Harrison, 1892, describing federal goals alongside allotment. “the cession to the United States of the surplus lands” (Cession means transfer. “Surplus” was a federal judgment.)
+
 **Assumption chart**
 
 Source and section ___ Words ___ Whose decision ___ Assumption about land use ___
 
 Source and section ___ Words ___ Whose decision ___ Assumption about land use ___
 
-Purpose ___ Evidence needed for results ___
+Cleveland ___ Harrison ___ Household benefit, land acquisition or both? ___ Evidence needed ___

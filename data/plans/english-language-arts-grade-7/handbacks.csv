@@ -118,10 +118,10 @@ from_day,to_day,what,where,minutes,error,note
 67,68,s03-X67,Warm-up,5,,Return privately. Use five minutes in Warm-up for attribution.
 68,69,s03-X68,Warm-up,5,,Return privately. Use five minutes in Warm-up for the leading priority even for a few readers. Keep role practice separate from the ticket.
 69,70,s03-X69,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group. Use silent written repairs while E69 is owed. Withhold transmission review and feedback from returning readers until the six-minute attempt ends.
-70,71,s03-X70,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
-71,72,s03-X71,Warm-up,5,,Return privately. Correct both claims immediately after collection on day 71.
-72,74,s03-X72,Groups,1,,Return privately. Use the separate five-minute E72 group.
-73,74,s03-A1 s03-A2 s03-A3 s03-A4 s03-A5,Groups,2,,Return privately. Assign one priority after two 75-minute marking sessions.
+70,71,s03-X70,Warm-up,5,,"Return privately. Use one priority in the opening or a separate five-minute group. If E70 is owed, model on A3 only and keep K3 corrections silent and private. Collect the unused K3 slip after independent reading minutes 1 to 4 before releasing cues."
+71,72,s03-X71,Warm-up,5,,Return completed work privately. Correct both claims after collection on day 71. If owed keep repairs silent. Use day 72 independent minutes 1 to 4 instead of choice reading for the sealed original with K5 or alternate with K4 after disclosure. Collect at four and correct privately in minute 6.
+72,74,s03-X72,Groups,1,,Return privately with a written cue only. If owed give a separate supervised five-minute silent attempt with I8 and strip 1 before feedback.
+73,74,s03-A1 s03-A2 s03-A3 s03-A4 s03-A5,Groups,2,,Return privately. Assign one priority after two 75-minute marking sessions. Use separate supervised sittings for omissions before feedback. Keep first responses ahead of references.
 74,75,s03-P74 s03-X74,Warm-up,5,,Return privately. Keep the repair separate from the question review.
 83,86,s03-A6 s03-A7 s03-A8,Groups,1,,Return privately. Return all three records together.
 84,86,s03-A9 s03-A10 s03-A11 s03-A12 s03-A13 s03-A14 s03-A15 s03-A16 s03-A21,Groups,1,,Return privately. Carry the citation result once.
@@ -156,3 +156,4 @@ from_day,to_day,what,where,minutes,error,note
 80,81,Access group,own,5,,First five minutes of reading. Test the link.
 81,82,Display group,own,5,,Check labels or source support during reading.
 57,59,sC-A57a sC-A57b sC-A57c sC-A57d sC-A57e sC-A57f,Groups,0,,"Return the story, questions and analysis with the day 58 work. Use one priority and the single five-minute group already counted for both checks."
+74,75,Day 74 written cue for s03-X72,own,5,L M,Minutes 6 to 10 after the word group. Coach a separate group during first source notes. Close and restate or trace the complete credit.

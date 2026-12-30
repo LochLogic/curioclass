@@ -9,7 +9,7 @@ credit: Curio Class. Original tasks and summaries. See the course source registe
 
 **Object log** · Maker ____ Date ____ Audience ____ Setting ____ Detail for my question ____ Inference ____ Unknown ____
 
-Ma Yuan, *Scholar Viewing a Waterfall*, early 1200s, 1973.120.9. A scholar pauses near falling water. Japanese armor, maker unknown, early 1300s, 14.100.121b to e. Notice the separate sections protecting the wearer. Both descriptions follow museum records. What can an image reveal about authority?
+Ma Yuan, *Scholar Viewing a Waterfall*, early 1200s, 1973.120.9. A scholar pauses near falling water. Japanese armor, maker unknown, early 1300s, 14.100.121b to e. It is made in separate sections. Both descriptions follow museum records. What can an image reveal about authority?
 
 **Repair cards** · Invented. A patron orders a picture of full grain jars. A household records two empty jars. Underline the closer evidence about those jars. Two students each copy one armor caption. Draw lines to the original. Independent accounts ____
 

@@ -551,18 +551,18 @@ sC-A57e,The theme is family.,,,C,A topic word is offered as a theme.
 sC-A57f,Theo wrote (2). Nell took a screwdriver (4). She took the pencil back (6).,,,F,Quotations are listed without reasoning.
 s03-P70-1,Everything about disease.,,,I,Check the reasoning against the practice example.
 s03-P70-2,A date proves the page is right.,,,K,Check the reasoning against the practice example.
-s03-P70-3,Disease is specific enough.,,,J,Check the reasoning against the practice example.
+s03-P70-3,Polio.,,,J,The topic alone does not target a physical effect.
 s03-P70-4,Everything about polio explains protection.,,,C,Check the reasoning against the practice example.
 s03-P70-5,What about everything else?,,,I,Check the reasoning against the practice example.
 s03-P71-1,It proves all buyers approve.,,,K,Check the reasoning against the practice example.
-s03-P71-2,Outside researchers did.,,,K,Check the reasoning against the practice example.
+s03-P71-2,It was given at an independent researchers’ meeting.,,,K,Assumes independent authority without checking whose meeting the ad names.
 s03-P71-3,E6 rules out mosquitoes.,,,C,Check the reasoning against the practice example.
 s03-P71-4,We know everyone liked it.,,,K,Check the reasoning against the practice example.
 s03-P71-5,The seller must know.,,,K,Check the reasoning against the practice example.
 s03-P72-1,The quotation includes the United States.,,,L,Check the reasoning against the practice example.
 s03-P72-2,The title is missing.,,,M,Check the reasoning against the practice example.
 s03-P72-3,The version about a cure keeps the meaning.,,,Q,Check the reasoning against the practice example.
-s03-P72-4,A topic alone identifies the page.,,,M,Check the reasoning against the practice example.
+s03-P72-4,“safe and effective vaccination” [2] Polio website.,,,M,Trace the number to the full dated page credit.
 s03-P74-1,The doctor ran a current.,,,A,Check the reasoning against the practice example.
 s03-P74-2,All four diseases and every remedy.,,,I,Check the reasoning against the practice example.
 s03-P75-1,The title promises everything about disease.,,,I,Check the reasoning against the practice example.
@@ -596,3 +596,6 @@ s03-P81-3,I agreed without listening to the evidence.,,,Z,Check the reasoning ag
 s03-P81-4,I changed the type size only.,,,P,Check the reasoning against the practice example.
 s03-P81-5,I will show an unrelated picture.,,,S,Check the reasoning against the practice example.
 s03-P69-5,An oak means the same thing as a tree.,,,H,Related words are assumed to be synonyms.
+s03-P72-5,The best way to keep people safe is through vaccination. This maintains a high level of protection (also called immunity) in the population. [3],,,L,Close the source and rebuild the idea before checking it against G5.
+s03-P70-6,Abundant keeps the shortage.,,,H,Related words are assumed to be synonyms.
+s03-P74-3,Pan tells me the complete meaning.,,,V,One word part is treated as a complete definition.

@@ -8,7 +8,7 @@ credit: ours
 teacher_note: Keep each question and picture covered until read. Use loose leaves for 3 through 6. Name the role signs on the separate strips. Keep the bench picture visible for 6. Read the park sign separately and name both gates evenly.
 ---
 
-# 1 to 6
+# 1 to 6   No. ______
 
 <style>
 body.student { font-size:18pt; line-height:1.15; }
