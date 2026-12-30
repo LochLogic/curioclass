@@ -411,7 +411,7 @@ def load(every=False):
                             subject_label=labels[r['subject']], color=colors[r['subject']],
                             units=units, checks=checks, year=year, days=int(r['days']), n_units=int(r['units']),
                             minutes=(int(r['minutes_min']), int(r['minutes_max'])), per_week=float(r['per_week']) if '.' in r['per_week'] else int(r['per_week']),
-                            weeks=int(r['weeks']), term=r['term'], adapted=not re.match(r'None\b', base),
+                            weeks=int(r['weeks'] or 0), term=r['term'], adapted=not re.match(r'None\b', base),
                             url='/courses/%s/' % slug, placed=bool(cal), shown=slug in SHOWN_COURSES))
     order = {g: i for i, g in enumerate(GRADE_ORDER)}
     if every:
@@ -461,9 +461,10 @@ def lede(c):
 def shape(c):
     lo, hi = c['minutes']
     mins = '%d to %d minutes' % (lo, hi) if lo != hi else '%d minutes' % lo
-    term = {'year': 'the whole school year' if c['weeks'] >= 32 else 'weeks 1 to %d of the school year' % c['weeks'],
+    # an optional set of units (course-list.csv `offer`) has no weeks of its own: a teacher drops one in at any time
+    term = {'year': 'any time in the school year' if not c['weeks'] else 'the whole school year' if c['weeks'] >= 32 else 'weeks 1 to %d of the school year' % c['weeks'],
             'fall': 'the fall half of the year', 'spring': 'the spring half of the year'}
-    pw = 'every school day' if c['per_week'] == 5 else 'every other week' if c['per_week'] == 0.5 else '%s days a week' % WORDS.get(c['per_week'], c['per_week'])
+    pw = 'every school day' if c['per_week'] == 5 else 'every other week' if c['per_week'] == 0.5 else 'one day a week' if c['per_week'] == 1 else '%s days a week' % WORDS.get(c['per_week'], c['per_week'])
     return dict(minutes=mins, per_week=pw, days=c['days'], weeks=c['weeks'], term=term[c['term']])
 
 
