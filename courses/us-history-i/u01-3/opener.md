@@ -21,7 +21,7 @@ The Onondaga, Seneca and the other Haudenosaunee nations govern today. Name the 
 
 Say who acted. Enslavers held people in bondage in every colony. On day 12 the ticket tells how an American army, on Washington's orders, attacked Onondaga, burned homes and killed or captured people. Warn students before they read it. Anyone may answer in writing later that day.
 
-No student speaks for a nation or a race. Ask nobody to imagine being enslaved or attacked.
+No student speaks for a nation or a race. If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. Ask nobody to imagine being enslaved or attacked.
 
 ## Before class
 

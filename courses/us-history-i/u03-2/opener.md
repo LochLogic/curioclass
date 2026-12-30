@@ -17,7 +17,7 @@ On day 47 use response.md across groups. Read the private routing list in key.md
 
 Give each reader a pencil, notebook, numbered folder and today’s source sheet. Keep a clean master. Precut half slips. Give the separate numbered ticket evidence only with the exit. Print the question once on the slip from the item row. Put away practice first. Keep key.md private. Provide large print, descriptions of symbols, neutral reading, a scribe or documented extra time as needed.
 
-Give advance notice of forced removal, deaths and slavery. Use non-graphic summaries. No reenactments, personal histories or assigned identities. Students can always write privately. Let partners exchange evidence for one minute each, then check for three minutes.
+Give advance notice of forced removal, deaths and slavery. Use non-graphic summaries. No reenactments, personal histories or assigned identities. Students can always write privately. If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. Never ask or look to a Native, Black or Mexican American student to speak for others or to react for the class. Never ask about anyone’s family history or immigration status. Let partners exchange evidence for one minute each, then check for three minutes.
 
 For opening scans allow three seconds per mark and five per short written answer. Model again for more than a third missing. Otherwise meet the group while others use their records. Sort tickets privately at twenty seconds each. Give absentees the full supervised interval before answers.
 
