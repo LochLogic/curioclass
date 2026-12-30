@@ -2,7 +2,7 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
 teacher_note: Fold behind revision. Keep closed until old work is away. Give only the assigned cue.
 ---
@@ -34,8 +34,6 @@ Central Land Council · paraphrase only.
 
 Evidence • Workshop staff circular, 1986. Imported spindle from an earlier layer. A worn groove holds fibers. Its wood grows in several valleys. No journey recorded. “Please send drawings and measurements of similar finds.” A spindle is a narrow rod that turns.
 
-**Second try.** Cover your first answer. Start again from the evidence. Mark the clue, explain why it supports your new answer and check what it leaves open. Keep both attempts.
+Number your loose leaf and write there. For the wave, align its edge with the second cut and label latitudes.
 
-Student number ______
-
-Response ______________________________________
+**Second try.** Leave your flagged answer face up beyond a standing folder. Without looking back, retry from evidence in your notebook. Mark the clue, explain why and give a limit.

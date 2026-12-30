@@ -2,12 +2,12 @@
 piece: opener
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
 ---
 # What travels across the sea?
 
-Ask who passes on knowledge and who makes decisions today. Separate sites, periods and issuers. Withdraw models on day 75 and all aids on day 76. Return the last slip face down during Share. Issue two folded sheets with maps and sources opposite the corresponding numbered student spaces. Offer full remaining time privately for makeups before releasing feedback. Reserve ten 63-minute evening blocks between days 76 and 77, three papers each. Flag an insufficient interval before scheduling. Mark all 69 cells closely, especially causal links and source limits. Allow 17 minutes 15 seconds per paper plus 3 minutes 45 seconds for cues, 630 minutes total. Check day 75 claims separately as practice. On day 77 keep the original marks. Keep all fifty minutes on both calendars for 76 and 77. Use the final five minutes for a second attempt with evidence. Visit desks for six seconds of reading, one tick in two seconds and two seconds to point to a cue. Leave work there until filing at the signal.
+Ask who passes on knowledge and who makes decisions today. Separate sites, periods and issuers. Withdraw models on day 75 and all aids on day 76. Return the last slip face down during Share. Issue two folded sheets with maps and sources opposite the corresponding numbered student spaces. Offer full remaining time privately for makeups before releasing feedback. Reserve ten 63-minute evening blocks between days 76 and 77, three papers each. Flag an insufficient interval before scheduling. Mark all 69 cells closely, especially causal links and source limits. Allow 17 minutes 15 seconds per paper plus 3 minutes 45 seconds for cues, 630 minutes total. Check day 75 claims separately as practice. On day 77 keep the original marks. Keep all fifty minutes on both calendars for 76 and 77. Use the final five minutes for a second attempt with evidence. Allow 30 × 8 = 240 seconds for visits, 29 between desks and 31 for the signal and filing. Leave the first response face up beyond a standing folder while students retry from evidence without consulting it.
 
 Label invented tasks as made up. Use only the printed text about communities. No personal questions, reenactments, restricted knowledge, designs, people pictures or remains. Anyone may pass in public talk. Offer neutral reading, raised lines, large print or a scribe. An adult may question practice at home.
 
@@ -77,12 +77,12 @@ Item 5bV5–6 Purpose with underlined words?
 
 ## Private day 77 assignments
 
-Use the Oceania evidence record in printed order. Select one missed cell, including a blank, without changing the score. Write its number, operation and transfer cue on the return. Mark a blank by operation alone. Use the second clue for the same operation in Groups. For an omitted link on days 73 to 75 first restore the missing detail from the returned evidence, then assign the closest retry. For widespread misses lead the contrast. A secure writer gets the evidence extension, cue 17.
+Use the Oceania evidence record in printed order. Select one missed cell, including a blank, without changing the score. During the private cue allocation, put the cell, route, operation and cue number on the return. Mark the folder tab with one reminder from the list below. Enter the route and number in desk order on the evidence record. For blanks omit the error letter. Display Maps, Settlement and comparison, Community and Evidence. Match the initial and number shown to the record before Groups. Correct the returned answer in round two. Check the first clue before uncovering the second for round three. For an omitted link on days 73 to 75 first restore the missing detail from the returned evidence, then assign the closest retry. For widespread misses lead the contrast. A secure writer gets the evidence extension, cue 17.
 
 | Cells in record order | Group focus | Fresh attempts cue |
 |---|---|---|
 | 1a 1–7, 1b 1–5 | Locate, match by key, or align cut | 20 place, 21 feature, 1 edge |
-| 1c, 1d, 1e | Reference, repeated lengths, panels | 3, 5, 18 |
+| 1c, 1d, 1e | Round 2: Oak from Ash, span A or panels A. Round 3: reverse bearing, span B or panels B. | 3, 5, 18 |
 | 2a–c, 2d–e, 2f, 2g–h | Symbol, axes, bearing, new fact | 2, 4, 3, 6 |
 | 3a–c 1–7 | Basins, link each physical clue to an outcome | 22. Assign dry upland, river valley or island respectively. Write the factor or outcome from the matching numbered space. |
 | 3d, 3e | Counts or another influence | 7 for totals or missing dryland residents, 23 for other causes |
@@ -94,6 +94,6 @@ Use the Oceania evidence record in printed order. Select one missed cell, includ
 | V3 | Vessel or itinerary | 13 or 19 respectively. Use 19 for a blank. |
 | U4 or V4, U5–6 or V5–6 | Issuer, aim and words | 14, 15 |
 
-Point privately to one prepared reminder on the return during the last walk. Use “trace,” “count,” “link,” “cite,” “who,” or “limit.” Have everyone redo the assigned operation from its clue, even if still waiting for a visit.
+Have writers flag the assigned operation. At each desk read only that target for five seconds, tick the desk-order record for one and point privately to a prepared reminder on the folder tab for two. Use “trace,” “count,” “link,” “cite,” “who,” or “limit.” Have everyone redo the assigned operation from its clue, even if still waiting for a visit.
 
 At home give the adult this table, the private keys and both openers. In school and at home, read shared prompts and credits aloud during the corresponding guided text. For late or repeated misses use the same short cases and order. On 77 replace two start minutes with the handle case, then use cold storage and ferry in place of two extra revision minutes. Check each with the key.
