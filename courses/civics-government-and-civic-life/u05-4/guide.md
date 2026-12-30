@@ -10,7 +10,7 @@ credit: ours
 Invented for practice except N and its historical context. Use short phrases and arrows. Work alone.
 
 **1a** A child is born in Ohio in 2011 to two US citizens. Explain this route.  
-**1b** An eligible adult’s citizenship application is approved. The adult takes the required oath. Explain this route.  
+**1b** An eligible adult born abroad takes the usual adult route. Name this route and say when citizenship begins.  
 **1c** A child born abroad without citizenship is under eighteen and lawfully admitted for permanent residence. The child lives in the United States in a citizen parent’s legal and physical custody. All statutory conditions are met. Explain this route.  
 **1d** Outline the usual adult process from qualifications through completion.  
 **1e** An adult passed civics. A further eligibility check is pending. Use a step beyond that check to explain whether passing alone makes this adult a citizen.
