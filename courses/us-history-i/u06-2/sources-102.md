@@ -13,7 +13,7 @@ A. Before 1868. H marks the Black Hills region.
 
 105° W | 104° W | H | 103° W | 102° W
 
-The National Park Service traces Cheyenne history here and Lakota control by the late 1700s. The Oglala Sioux Tribe counts the Black Hills among lands it lost. Shared history does not imply identical borders.
+Lakota oral history places the people’s origin in these Hills. The National Park Service traces Cheyenne history here and Lakota control by the late 1700s. The Oglala Sioux Tribe counts the Black Hills among lands it lost. Shared history does not imply identical borders.
 
 B. Article II, 1868. R marks the reservation side of the western boundary.
 

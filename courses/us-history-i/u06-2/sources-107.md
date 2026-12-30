@@ -11,7 +11,7 @@ credit: Curio Class. Sources credited in the text and course source list.
 
 **Supreme Court files**
 
-Elk v. Wilkins (1884). Leaving his tribal community did not change Elk’s birth under tribal allegiance. His claim failed the Court’s jurisdiction test. Treaties or statutes could confer citizenship before 1924. Nations set membership rules. Tribal and US citizenship can coexist. (Bureau of Indian Affairs, citizenship FAQ and tribal enrollment guide.)
+Elk v. Wilkins (1884). Leaving his tribal community did not change Elk’s birth under tribal allegiance. His claim failed the Court’s jurisdiction test. Treaties or statutes could confer citizenship before 1924. That year Congress made all other Native people born in the United States citizens. Many states still found ways to deny them the vote. Nations set membership rules. Tribal and US citizenship can coexist. (Bureau of Indian Affairs, citizenship FAQ and tribal enrollment guide, and Native American Rights Fund.)
 
 Yick Wo v. Hopkins (1886). San Francisco denied Chinese laundry operators permits while granting nearly all others. Unequal enforcement against noncitizens was unconstitutional.
 

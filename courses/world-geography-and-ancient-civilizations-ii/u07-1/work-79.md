@@ -20,9 +20,19 @@ Draft to repair • Hill is the capital at 13° N, 33° W.
 
 Survey marker 32° N, 14° W. Hill from marker __________
 
-The road leaves the hill town. _____________________
+The road leaves the hill town.
 
-Rotated arrow __________
+______________________________________________________________________
+
+It is a town.
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Rotated arrow
+
+{small}
 
 Made-up repair maps and routes
 

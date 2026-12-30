@@ -131,3 +131,10 @@ day,idea,kind,note
 130,A change must reach an earlier variable to affect it again.,moves,Trace a delayed feeding response and an opposing gate response separately.
 131,Comparing versions depends on restoring the same starting conditions.,many tries,Reset the beginning of the season before each single change.
 132,Improvement can still leave a result outside its limit.,picture is enough,Compare the measured value with both the starting point and the target.
+133,Two controls can affect different readings in a single trial.,moves,Trace each control to its target before changing the schedule.
+134,A schedule can supply enough water and still disrupt work.,hidden,Separate daily volume from the time each delivery reaches the workshop.
+135,A dry period can erase the margin seen at ordinary flow.,many tries,Replay both schedules at comparable low flow before judging reliability.
+136,A reliable source can measure the wrong outcome for a claim.,hidden,Match the proposed outcome to a specific passage before accepting it.
+137,A measured change on one river can support a mechanism without proving a local forecast.,hidden,Separate the source observation from the inference about the trial.
+138,A shared model can show which links remain uncertain.,picture is enough,Trace the supported pathway and mark the disputed prediction separately.
+140,The number of users and the amount each uses can rise together.,hidden,Separate both changes before interpreting the total withdrawal.

@@ -19,5 +19,3 @@ The city uses the Elwha for drinking water. Low river levels reduce flow from it
 ## Workshop notice | Invented for practice
 
 “Keep the meeting path open. We need the daily minimum and safe gates. Late deliveries shorten workshop hours. We prefer equipment out of sight.”
-
-Neither real account judges these fictional schedules.
