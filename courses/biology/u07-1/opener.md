@@ -18,6 +18,12 @@ Send the family note on day 95. Compare outlines before the six-minute retrieval
 
 Print and say “invented for practice” with each constructed record. Offer a public pass. Keep later records covered. Give missed checks privately for the full interval before feedback.
 
+## If beliefs or people come up
+
+Teach evolution as well-tested science. Never ask about a belief, debate it or grade it. If a student objects, say, “People bring different ideas. In science class we look at what the evidence shows.” Many religious people accept evolution. A student can explain the evidence without giving up a faith.
+
+If a student asks about people, say that humans share ancestors with other living things too. No living group is more primitive or higher than another. If a student uses selection to rank people, say, “Leaving more young in one setting does not make anyone better.” Then use the note about people in the section 6.1 opener.
+
 ## The errors, in plain words
 
 Trace tips back. Mark when variation appears. Compare a hunch with a prediction tested in several ways.
