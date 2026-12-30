@@ -38,6 +38,10 @@ T • Corrected local solar noon. Greenwich clock 16:00, same day.
 
 London, Sunday January 12, 2025, 22:00. Hours ahead (+), behind (−).
 
-Tokyo +9 ______   Cairo +2 ______   Mexico City −6 ______
+Tokyo +9 ______________________________
+
+Cairo +2 ______________________________
+
+Mexico City −6 ______________________________
 
 Public-domain offsets (<a href="https://data.iana.org/time-zones/releases/tzdata2025b.tar.gz">2025b</a>).

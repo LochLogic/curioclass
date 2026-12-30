@@ -13,7 +13,7 @@ Stack slips by row, question front, case back. On days 82–84 return privately 
 
 Owed slips take five opening minutes behind folders. Hide feedback through retrieval. During silent retries, these writers annotate workshops facing away, retries and checks screened. Cover the board before they rejoin. Give a private contrast, unseen retry and check in the first five On your own minutes. Keep thirteen alone. Recheck persistent errors during annotation or Groups. Supervise owed day 84 slips separately before assessment directions for five minutes.
 
-Mark in desk order. Sort complete reasoning, one gap and missing methods into has it, nearly and not yet. Include a private cue. Allow 40 seconds per slip on 82 (20 minutes), 20 on 83 and 84 (10 minutes each). Spot-check practice.
+Mark in desk order. Sort complete reasoning, one gap and missing methods into has it, nearly and not yet. Include a private cue. Allow 40 seconds per slip on 82 (20 minutes), 30 on 83 and 84 (15 minutes each). Spot-check practice.
 
 Repair maps before rolling the strip. Compare Evans’s possible observatories with French map use. Whose interests does each record? Save Sampson’s testimony for the exit. A map proves neither rank nor consent. Separate sky observations, retained time and law. Remove examples on 84.
 

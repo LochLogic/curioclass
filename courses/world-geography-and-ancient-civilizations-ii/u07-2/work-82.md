@@ -24,8 +24,26 @@ Greenwich museum, public account. Star observations helped sailors find position
 
 Institute and museum accounts are original Curio Class summaries. No wording copied.
 
-Claim sheet • possible starting point ______
+Claim sheet • possible starting point ______________________________
 
-Maker and detail ______   Second maker and detail ______
+Maker and detail
 
-Reason ______   Missing voice ______   Unchanged feature ______
+______________________________________________________________________
+
+Second maker and detail
+
+______________________________________________________________________
+
+Reason
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Missing voice
+
+______________________________________________________________________
+
+Unchanged feature
+
+______________________________________________________________________
