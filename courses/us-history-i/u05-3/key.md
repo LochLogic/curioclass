@@ -200,10 +200,12 @@ A good answer: “The draft says that Reconstruction was overthrown but not eras
 
 A good answer: “The Klan’s threats made it dangerous to vote. White attackers at Colfax took the parish by force, and 62 to 80 Black men were killed, by the count of two historians. Hayes moved the troops to barracks, so nobody guarded the government. His order says nothing about a deal.”
 
-**Second try 83.** A: No. A state could not keep slaveholders from bringing in the people they enslaved, so the claim breaks. The pamphlet leaves out slavery. H: The constitution was, by the men who made the Confederacy, in 1861. The pamphlet came more than forty years later, so the two are not equal evidence.
+**Second try 83.** A: The slaveholding states of the South. The pamphlet leaves out slavery, which the convention itself named as what those states shared. H: The 1861 vote was, by the men who left the Union, as they left. The pamphlet came more than forty years later, so the two are not equal evidence.
 
-**Second try 85.** Three: the fourteenth, by “equal protection of the laws.” AL: Georgia’s cotton fell by about 228,000 bales, while Pennsylvania’s factory work grew by about 97,000 people.
+**Second try 85.** Three: the fourteenth, by “equal protection of the laws.” The sheriff protects white shopkeepers and not Black ones. AL: Georgia’s cotton fell by about 228,000 bales, while Pennsylvania’s factory work grew by about 97,000 people.
 
-**Second try 86.** F: the fourteenth for the woman’s citizenship, and the fifteenth for the man’s vote. AF: freedpeople in Florida built the schoolhouses, and the Bureau wrote it down. Z: He has the legal right. He needs officers, troops or a court to clear the road and punish the men.
+**Second try 86.** F: the fourteenth for the longer prison term, by “equal protection of the laws,” and the fifteenth for the vote. AF: freedpeople in Florida built the schoolhouses, and the Bureau wrote it down. Z: He has the legal right. He needs officers, troops or a court to clear the road and punish the men.
 
 **Second try 87.** U: the attackers had rifles and a cannon. At most three of them died, and about 62 to 80 Black men did. That was a massacre, not a riot. R: any two before 1877, such as the attack on Hill (1871), Colfax (1873) and the Court’s ruling (1876). W: troops left two statehouses for camps and barracks nearby, and the amendments stayed law.
+
+**Day 88, the question for error H.** No. Age does not settle it. Ask whose words each book used. The older book uses one mill owner, who may not have known the families or been fair to them. The newer book uses the school’s own lists and its teachers’ letters, from people who were there. Those have limits too.

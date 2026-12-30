@@ -7,7 +7,7 @@ credit: The Florida line is from a public domain federal report; the rest is our
 ---
 # Second try 86
 
-**F.** These cases are made up. In one state, a clerk says that a Black woman born there is not a citizen. In another, a clerk sends a Black man away from the polls because of his race. Which amendment answers each one?
+**F.** These cases are made up. In one state, the law gives a Black person more years in prison than a white person for the same crime. In another, the law lets only white men vote for governor. Which amendment answers each one?
 
 **AF.** A Bureau report of 1868 says that freedpeople in Florida were "in several instances constructing school-houses at their own expense, unaided from any source." Who acted, and who only wrote it down?
 
