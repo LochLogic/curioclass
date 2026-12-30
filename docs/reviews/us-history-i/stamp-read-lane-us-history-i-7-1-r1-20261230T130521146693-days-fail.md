@@ -1,0 +1,153 @@
+STATUS: FAIL
+Line: days us-history-i 110-115
+
+## Reader: clock (its own verdict: fail)
+
+I read each day in order, resolved its activity references against the item rows, and traced the work of the teacher, the repair groups and the remaining students. I included the two day 110 access branches, the later error groups, owed tickets, simultaneous pairs, individual home schedules and the 45-minute versions. Four additional hard faults remain after counting the common section findings only once.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d111.md:51-53, d113.md:51-53, d114.md:51-53, d115.md:51-53, items.csv:930,939-941,945,951-952 | FIRM | one-adult | The second 300 seconds of repair assigns one very short retry and a cue check. The pump, shoe bill, filing, cutter, furnace and membership answers involve roughly six to ten words each. Allowing 45 seconds to read, 60 to answer and 45 to check leaves 150 of 300 seconds without a further task for a quick student. On 113 and 115 the teacher is also committed to the largest branch. The other branches have a marked link and a retry, with no printed five-minute contrast exercise matching the teacher's model. This breaks lessons.txt rules 25 and 59 and the parallel-work requirement in u07-1.md:38. | Give every branch a written five-minute comparison of the two explanations, followed by a five-minute retry that asks students to apply the distinction, cite the deciding detail and test a changed condition. Include a check against the cue and a further source comparison for early finishers. On 113 print separate directions for C, F and L, and on 115 for E and J. Keep one assigned branch per student. Use the same revised tasks at home. |
+| d112.md:53,71-79, sources-112.md:8-18, items.csv:935 | FIRM | lost | The classroom teacher draws the fresh graph. The home adult is told to give `s07-P112-3`, which asks the student to label that graph. Neither the home directions nor the supplied sheet provides it. The assigned five-minute retry therefore has no graph to work on. | In the home block direct the adult to draw labeled price and quantity axes, one falling curve and two rising curves with the second farther right. Leave the curve names for the student. Use the last minute of the preceding five-minute correction slot to prepare it, preserving the five-minute independent retry. |
+| d114.md:55-57, sources-114.md:33-35 | FIRM | timing | The promised 13 minutes alone are divided into 240 + 360 + 180 = 780 seconds. The last 180 include the teacher reading the 31-word Safety passage aloud and students filing papers. Even a 15-second reading and 10-second filing routine leave at most 755 seconds of independent work. The perspective review could reduce this further. This breaks u07-1.md:61 and lessons.txt rule 19 on both classroom paths. | Give the perspective explanation, boycott definition and warning during Teach or Together. Read Safety before the uninterrupted 13 minutes begin, preserving the independent safety question at the end. Use the separate closing transition proposed in the section report to file the papers. |
+| d115.md:53-55, u07-1.md:190 | FIRM | timing | The teacher must inspect every paragraph for four features during the final 300 seconds. Thirty times the stated ten seconds is already 300 seconds, with nothing for moving between papers. At the brief's three seconds per marked feature, 30 × 4 × 3 = 360 seconds before movement. Even accepting ten seconds per paragraph and only one second between desks gives 300 + 29 = 329 seconds. Students are also expected to underline the four features during this scan. Dropping Partners provides no relief. | Start the inspection earlier and make the writing visible in stages. Allow five minutes for the initial chain and judgment, then eight minutes for the inspection while students develop and revise their evidence and limits. At 15 seconds per student, including movement, 30 × 15 = 450 seconds, leaving 30 seconds to revisit incomplete work. Give students a continuing source check and revision task until the signal. Preserve all four criteria. |
+| d110.md:37-39, d111.md:37, d113.md:37, d114.md:37, d115.md:37 | SOFT | timing | The specified three-second scan works for a single visible mark. Several retrieval items ask for a written explanation or two linked elements. Reading one written response from each student costs at least 30 × 5 = 150 seconds instead of 90. On 110 that leaves 180 − 150 = 30 seconds of teacher time during the freight retry, assuming the scan overlaps the students' route work. On subsequent days the return, three-minute recall, written scan and final retry consume 60 + 180 + 150 + 60 = 450 of 480 seconds. Late recall can overlap the early scans, so an overrun is avoidable. | Name the single visible feature to scan on each day. Have students mark the financing link, price arrow, pollution process, responsible actor or causal verb prominently while retaining the written response. Scan early finishers first and check late writers last. |
+| d110.md:31,65, d111.md:31,63, d112.md:31,63, d113.md:31,63, d114.md:31,65, d115.md:31,63 | SOFT | other | Each slip carries evidence on one side and the question on the other. A face-down slip alone cannot hide both sides. The existing numbered folders make concealment feasible, but the release procedure needs to be explicit. | Place the slip inside a closed rear folder pocket or between two opaque sheets already in the folder. Specify that students withdraw it only at the exit signal. Use the same arrangement for unused slips owed the next morning. |
+
+**Counts:** 4 FIRM, 2 SOFT, with recurring findings counted once. The section report's findings are excluded from these totals.
+
+| Day | FIRM affecting day | SOFT affecting day |
+|---|---:|---:|
+| 110 | 0 | 2 |
+| 111 | 1 | 2 |
+| 112 | 1 | 1 |
+| 113 | 1 | 2 |
+| 114 | 2 | 2 |
+| 115 | 2 | 2 |
+
+**Data fixes for the lead:**
+
+- Extend the practice `stem`, `answer`, `steps` and `samples` cells for `s07-P111-3`, `s07-P113-3`, `s07-P113-5`, `s07-P113-6`, `s07-P114-3`, `s07-P115-3` and `s07-P115-5` to carry the longer independent retry and check described above. Preserve the existing error letters and identifiers.
+- No change to the `handbacks.csv` durations on the ordinary schedule. The home graph can be drawn in the existing notebook.
+
+**For the layer above:** Apply the common section timing and materials corrections in the section report. No additional change to the unit's ordinary day allocations or goals is needed.
+
+**Checked / not checked:**
+
+- Each classroom schedule totals 8 + 6 + 5 + 23 + 5 + 3 = 50 minutes. Removing Partners gives 45. Every home schedule totals 40 minutes.
+- Checked preparation, private returns, owed responses, retrieval, teaching, marking demonstrations, small-group branches, work for the rest of the class, partner turns, closing, collection and subsequent marking.
+- The ordinary Together scan fits. Two minutes to mark and 30 × 3 seconds to inspect leave 90 seconds for directions and response. A further 10 × 3-second check leaves 60 seconds. Fifteen simultaneous pairs also fit the stated five minutes.
+- Verified that the named source pieces, cases, day 109 follow-up sheet and retained day 114 chronology exist. Checked the photograph and the safety instructions for the workplace deaths. No additional safety fault found.
+- Mechanical gates and general content, key and hand-off judgments were excluded by the assigned division of work. No printed render or classroom trial was performed. Student-time estimates are my own, untested.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: questions (its own verdict: fail)
+
+I solved all 38 section items, the assigned day 109 retry, the additional oral and partner questions, the independent alternatives and the home versions. I compared each with its teaching evidence, available answers and required key. The days need revision. The strongest faults are an untaught step in the price prediction, independent tasks that reproduce guided answers, and home instructions that omit evidence or teaching essential to the question. The section-origin faults are excluded from these counts.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d110.md:53`, `sources-110.md:22`, `items.csv:925` | FIRM | key | P110-4 asks how far admission ensures training. The invented passage already supplies both components of the required answer, admission for everyone and controls beyond the trainee's reach. The key awards those two facts without requiring a conclusion about actual participation. This breaks `lessons.txt:43,58`. | Give a workshop notice admitting everyone and a separate equipment diagram or description showing where controls are located relative to the trainee's reach. Ask whether the trainee can complete the training task and what change would provide access. Require the inference and a workable change. |
+| `d110.md:39`, `items.csv:923` | SOFT | key | P110-2 asks for a likely effect of army purchases. The example key names equipment finance alone. An order could also increase shifts or hiring at a workshop with spare equipment. The general instruction accepting supported reasoning helps, but the required field is narrower than the question. | In `steps`, accept any supported workshop response to extra demand, including expanded shifts, hiring or equipment purchases. Keep equipment finance as the sample. |
+| `d111.md:41-55,76-80`, `case-111.md:12`, `items.csv:889` | FIRM | ladder | The lesson models an increase in offers and the resulting lower crossing. It never explains why lower production costs could increase offers at a given price. E111 supplies a cost reduction and requires students to infer the supply shift. The missing link is expressly required in `u07-1.md:12`. It is absent from the home teaching too. | Before the invented graph, explain that a seller can profitably offer additional units at the same price when the cost of producing those units falls. Illustrate that link with a different production improvement, without drawing the glass case. Include the explanation in home Teach. |
+| `d111.md:53`, `items.csv:930` | FIRM | key | P111-3 tells students that a lender funds the maker after growers order pumps. Its required answer merely renames the lender as financier and the growers as the market. The teacher has just supplied those roles too. The student can repeat the information without explaining what the machine cannot accomplish. This breaks `lessons.txt:43,55,58`. | Present a pump workshop with a working machine, requests from growers and no money for materials. Ask what still prevents the first delivery and how financing would change that. Require a causal explanation linking the funding gap, production and buyers. |
+| `d111.md:55`, `items.csv:931` | FIRM | key | P111-4 asks students to finish both models and explain the price declines. `Needed for has it` additionally requires the particular numerical comparison at price three. Correct completed curves and a correct explanation using the excess offers at price four meet the question. `lessons.txt:62,70` prohibits making this unasked choice compulsory. | Keep both correct crossings and the price-pressure explanation required. Move the price-three comparison into `Extra, never required`, or explicitly ask for the comparison at the original equilibrium price. |
+| `d111.md:75-79` | SOFT | ladder | The home route asks about market power in P111-5 without the definition provided to the class at line 43. A parent receives an answer but little guidance for teaching the distinction. | Add “Explain that a seller with market power can influence price. A price record alone cannot show how much power a seller had.” |
+| `d112.md:53,79`, `sources-112.md:8-18`, `items.csv:935` | FIRM | ladder | P112-3 requires a fresh graph. The classroom teacher draws it at line 53. The home block assigns the same question with no drawing directions, and the home source sheet contains no graph. The student cannot inspect or label the required crossings on that path. | In home Teach or immediately before the retry, direct the adult to draw labeled price and quantity axes, one downward curve and two upward curves with the later one farther right. Leave the curve names and the price comparison for the student. |
+| `d112.md:43,55`, `sources-112.md:10`, `items.csv:936` | FIRM | key | The teacher traces the very three-factory arrangement used in independent work and gives its competition conclusion. The first required component of P112-4 is that common appointments could weaken competition. Students have just been told that answer about the same factories. The court history supplies a new element, but the first scored inference is already solved. This breaks `lessons.txt:47,49`. | Teach consolidation using a separate invented pair of producers sharing a sales office. Reserve the three signs and appointment of all three boards for independent work. Retain the statute and court-history comparison. |
+| `d112.md:53`, `items.csv:935` | SOFT | key | The classroom retry changes the drawing but reproduces the immediately modeled rightward supply shift and lower price. With no different values or context, a student can repeat the modeled direction. | Give the fresh graph distinct labeled price levels and ask students to identify the two crossing prices as well as the fixed curve. Keep the curve names unprinted. |
+| `d113.md:75-80`, `sources-113.md:16`, `items.csv:891` | FIRM | ladder | The home route teaches lodging after a fire. It never introduces the political exchange that E113 requires. The source describes a service and public improvements, but supplies no explanation of the expected political support. The classroom explanation appears at line 47. `s07.md:80` requires the patronage cost. | After the home student's ward mark, explain that a party network could provide help in hope of later votes or loyalty and that favored access could disadvantage others. Leave the fuel exchange for the ticket. |
+| `d113.md:55`, `items.csv:942` | SOFT | key | P113-4 asks for a pressure and someone able to respond in each record. Its key lists responders and actions while leaving the three pressures largely implicit. A student can match the sample without clearly naming the problems. | Require a supported pressure and a plausible responder for each record. Give examples of competing uses of living space, coal residue and displacement after fire. Accept either supported council decision and effect. |
+| `d114.md:37`, `items.csv:943` | FIRM | key | P114-1 names both the manager and the request to post regular payday notices. The complete required response is that the manager could post regular payday notices. The stem supplies every scored word and relationship. This breaks `lessons.txt:43,55`. | Give two short workers' statements about being unable to plan around surprise paydays and a separate indication that the manager sets the calendar. Ask students to formulate a shared demand and identify who can grant it. |
+| `d114.md:43,47,55`, `sources-114.md:12-15`, `items.csv:947` | FIRM | key | P114-5 asks students to compare demands and tactics. The successful answer reproduces the chronology's four entries, including the rally distinction the teacher has already supplied. It requires no actual comparison, so transcribing the supplied list earns full credit. This breaks `lessons.txt:58,60` and loses the change comparison required by `u07-1.md:152`. | Require one explicit similarity and one difference across the three strikes, distinguishing employer lockout from worker stoppage and supporting boycott. Require an explanation of why the rally belongs separately. Keep the dated facts as evidence for the comparison. |
+| `d114.md:55`, `items.csv:946` | SOFT | key | “Carnegie recalled pressure on contracts from abroad” can suggest that the contracts came from abroad. The supplied account says Carnegie was abroad. His memoir identifies domestic contracts. | Write “Carnegie was abroad during the dispute. He later described workers using urgent orders to press their demands.” Retain the comparison of omissions. |
+| `d115.md:55,79`, `sources-114.md:10-15`, `sources-115.md:10-22`, `items.csv:953` | FIRM | content | The home direction says to complete P115-4 “using the chronology only.” That chronology contains neither interpretation A nor B, the machinery increase, the tonnage agreement or the rail-wear evidence. The student cannot judge the interpretations with the permitted evidence. The classroom line is also open to this reading. This contradicts `u07-1.md:171`. | In both versions say “Use Who could bargain? and the dated chronology from Stoppages and a rally. Leave yesterday's other accounts covered. Recall the wartime capacity link from day 110.” Keep both interpretations available until the response is complete. |
+
+Counts: 9 FIRM, 5 SOFT.
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 110 | 1 | 1 |
+| 111 | 3 | 1 |
+| 112 | 2 | 1 |
+| 113 | 1 | 1 |
+| 114 | 2 | 1 |
+| 115 | 1 | 0 |
+| **Total** | **10** | **5** |
+
+**Corrected counts: 10 FIRM, 5 SOFT.**
+
+**Data fixes for the lead:**
+
+- `items.csv:925`, `s07-P110-4` — revise the stem to ask whether the trainee can complete the task and what change would permit participation. Require the access inference and supported change in `answer`, `steps` and `samples`. Update `wrongs.csv:1014`.
+- `items.csv:930`, `s07-P111-3` — use the unfunded materials case and require the mechanism connecting finance, production and orders. Update `wrongs.csv:1019`.
+- `items.csv:931`, `s07-P111-4` — set `steps` to “Needed for has it: Both models show the crossing moving from quantity 2 at price 3 to quantity 3 at price 2. Explain how greater offers at unchanged demand can lower price. Accept equivalent supported reasoning. | Extra, never required: At price 3, offers rise from 2 to 4 against 2 orders.”
+- `items.csv:943`, `s07-P114-1` — replace the opening case with the two workers' concerns and the manager's authority to set the calendar. Accept a supported request for a predictable posted payday schedule. Update `wrongs.csv:1032`.
+- `items.csv:947`, `s07-P114-5` — require the explicit comparison and rally distinction described above in `answer`, `steps` and the successful sample. Update `wrongs.csv:1036`.
+- For the SOFT key clarifications, revise `items.csv:923,935,942,946` and their corresponding `wrongs.csv` notes. Keep the historical details as examples where several supported answers are possible.
+
+**For the layer above:** none beyond the findings counted in the section report. The existing `days.csv` goals and unit-plan minimums support these fixes.
+
+**Checked / not checked:**
+
+- Checked the warm-ups, guided questions, repair branches, independent work, partner checks, exit tickets, longer-day questions and home prompts in order. Included `s06-P109-21` and the family conversation question.
+- Checked the six exits against prior instruction and visible materials. The class closures protect the separate cases. The unresolved issues concern the questions, the teaching needed to answer them and the scoring criteria.
+- Recomputed both model intersections and all month-to-month oil increases. The numerical crossings and the three rising intervals in `key.md:13` are correct.
+- Checked the cited historical evidence as listed in the section report. No additional factual judgment rests on memory alone.
+- Mechanical checks, timing, workload and handoffs were left to the assigned readers. No files were changed.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: promises (its own verdict: fail)
+
+I read days 110 through 115 in order, including the teacher, student and home directions, the incoming day 109 commitment, the receiving day 116 lesson and the subsequent retry openings. The regular classroom sequence preserves the six exits, first returns, independent repair blocks and optional Partners cuts. The days still lose several explicit promises, particularly the separate evidence needed to administer the home exits and the fresh graph required for the day 112 repair.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d110.md:73-82`, `d111.md:71-80`, `d112.md:71-80`, `d113.md:71-80`, `d114.md:73-82`, `d115.md:71-80` | FIRM | handoff | All six home versions name an exit question and tell the adult to hide the slip, but omit the separate case that makes the question answerable. `u07-1.md:21`, the classroom print lines at `d110.md` through `d115.md:20`, and `materials.csv:263,265,267,269,271,273` require the case on the reverse. The generated home print instruction lists the student page and ticket, and the ticket generator prints the item stem (`lesson.py:2301-2307,2573-2577`). None of the six stems contains the case. | In each home Swap line name the separate case and direct the adult to put it behind the ticket and reveal both together. Use **Pail orders**, **Glass scraps**, **The warehouse**, **Street view**, **Two demands** and **The new kiln**, respectively. Preserve all six exit IDs and their three-minute slots. |
+| `d110.md:67-69`, `d111.md:65-67`, `d112.md:65-67`, `d113.md:65-67`, `d114.md:67-69`, `d115.md:65-67` | FIRM | lost | `u07-1.md:55,59,202` promises a board-copy route without copies, two minutes inside Teach, a covered ticket and a source-link check at one table. `LESSON-DAY.md:136-140,313-314` places these differences on the runnable teacher page. Every Other rooms block tells the teacher to use a personal copy. Neither those blocks nor the opener supplies the promised route when copies are unavailable. | Add a shared no-printer procedure to the opener and the specific source selections, axes or chart headings to each day. Identify what students copy during the two Teach minutes, how the unseen case and question are revealed, and how answers are collected. At one table, have the adult check the source link after the independent response. |
+| `d110.md:39` | FIRM | lost | `s07.md:39` and `u07-1.md:73` require the British transport, energy and investment retrieval. A student completing an owed slip in those three minutes is told to give only the army link next. The army link is the separate second demand of `s07-P110-2` (`items.csv:923`). That student never supplies the British retrieval evidence. | In the next-minute retrieval direction require a brief British transport, energy and financing chain as well as the army-purchase link. Scan that response before assigning the freight repair. |
+| `d110.md:90,100-118` | FIRM | lost | `u07-1.md:198` promises the causal sentence frame. The teacher page offers it, but the student page omits it. `LESSON-DAY.md:207-213` explicitly requires a teacher-page sentence frame to print under its student question. | Print “When ___ changed, ___ could ___ because ___.” under `[[s07-P110-6]]`. Keep the source and exit requirements unchanged. |
+| `d112.md:71-80` | FIRM | handoff | The home repair assigns `s07-P112-3`, whose first instruction is “On the fresh graph label the fixed curve” (`items.csv:935`). The classroom teacher draws that graph at `d112.md:53`. Neither **Who can act?** nor the home instructions provide it. The parent is asked to administer a repair without its required figure. | In the home repair give the adult the classroom drawing instructions for fresh labeled axes, one falling curve and two rising curves with the second farther right. Leave the series names for the student. Preserve five minutes for the fresh try. |
+| `d113.md:55,118` | FIRM | lost | `u07-1.md:133` requires students to cite the source supporting the link between a pressure and an official decision. `s07-P113-4` (`items.csv:942`) asks for three entries and an effect of the council decision. Neither that question nor the day’s look-for requires the student to identify the supporting evidence. A student can complete the assigned work without making the promised citation. | Require students to identify the account or invented decision record supporting their explanation and cite a relevant detail. Check the link against that record. Carry the requirement into the item and its key. |
+| `d114.md:55,114` | FIRM | lost | `u07-1.md:190` explicitly asks “Which demand does this account leave out?” The actual comparison `s07-P114-4` (`items.csv:946`) requests any omission. Its sample accepts omission of a call for order or the owner’s full reasoning. Neither direction requires the missing demand specified in the plan. | Add the planned question to the comparison of the two accounts. Identify which account is being examined and require a demand supported by the other account or chronology. Preserve the speaker, grievance and omission comparison. Align the item’s answer and look-fors. |
+| `d115.md:71,79` | FIRM | handoff | The home independent task directs the student to complete `s07-P115-4` “using the chronology only.” `u07-1.md:171` requires the fresh steel account and chronology. The two interpretations that the question asks the student to judge appear only on **Who could bargain?** (`sources-115.md:16-22`). A literal reading excludes the evidence needed for the judgment. | Specify that the student uses **Who could bargain?** and only the chronology portion of **Stoppages and a rally**. Make the same distinction explicit at `d115.md:55`. |
+| `d110.md:43`, `sources-110.md:24` | SOFT | handoff | The teacher reviews maker, date, audience and purpose, but `u07-1.md:53` says to keep those four entries on students’ sheets. The printed organizer labels only cause, effect, evidence and limit. The notebook offers a workable place for the entries. | Direct students to record the four sourcing labels beside the account in their notebooks or add a compact sourcing line to the sheet. |
+| `d112.md:43,55` | SOFT | content | The day traces the appointment of the three boards and asks students to identify who could decide. This substantially covers the planned talk question at `u07-1.md:190`, but the actual question is never put to the class in the specified form. | Ask “Who makes the decision after control changes hands?” while using the decision-maker entry on **Who can act?** |
+| `d113.md:71-79` | SOFT | handoff | The day 112 home exit places a cue in the folder. Day 113’s home warm-up omits the explicit return that the other receiving home lessons name. Its independent block does use the slip and cue, so a repair remains available. | Begin the home warm-up by returning **The warehouse** with its cue. Retain the later trust repair. |
+| `d111.md:37`, `d112.md:37`, `d113.md:37`, `d114.md:37`, `d115.md:37`, `d116.md:38`, `d117.md:38` | SOFT | handoff | The receiving warm-ups reserve a final minute for students still unsure about the previous repair. This supplies a second place, but “a changed example” leaves the actual example and the distinction between the older repair and yesterday’s new exit to the teacher. | Identify the older repair by day or letter and give one short changed example for each applicable branch. Keep its minute separate from the new exit’s ten-minute repair. |
+
+Counts: 8 FIRM, 4 SOFT. Repeated patterns are counted once, on their first affected day.
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 110 | 4 | 1 |
+| 111 | 0 | 1 |
+| 112 | 1 | 1 |
+| 113 | 1 | 1 |
+| 114 | 1 | 0 |
+| 115 | 1 | 0 |
+| **Total** | **8** | **4** |
+
+Data fixes for the lead:
+- `items.csv:942`, `s07-P113-4`. Append “Cite the record and detail that support your explanation.” Add the same evidence requirement to the answer, steps and meeting sample. Update the supporting explanation in `wrongs.csv:1031`.
+- `items.csv:946`, `s07-P114-4`. Add the planned missing-demand question with its account identified. Add a supported demand comparison to the answer, steps and meeting sample. Update `wrongs.csv:1035` consistently.
+- The continuity-chart change to `s07-P114-5` is recorded in the section report. Keep existing item IDs. No changes to `handbacks.csv` are required for the ordinary calendar.
+
+For the layer above: The day 110 section-plan repair conflict and the shorter-calendar allocation are recorded in the section report. The regular day 110 classroom access repair already follows day 109 and the handback ledger. Preserve that sequence when correcting the plan.
+
+Checked / not checked:
+- Checked all six days against the section blocks, `days.csv:111-116`, the six exit rows, 32 section practice rows, corresponding wrong-answer rows, materials and return records. The additional incoming day-school item is present at `items.csv:854`.
+- Confirmed the regular return sequence from day 109 through day 116. Each of E110 through E115 has a next-day opening return and a ten-minute independent repair allocation in `handbacks.csv:221-232`.
+- Traced A to day 111, B to 112, C/F/L to 113, D to 114, E/J to 115 and A/C to 116. Separate practice IDs exist for the parallel branches. The following warm-ups through day 117 provide a second attempt.
+- Confirmed the saved day 114 chronology reaches day 115 and that `materials.csv:270` also lists day 124. The receiving unit 8 plan protects the recall, but its day page was unavailable.
+- All six regular lessons retain the planned 8, 6, 5, 23, 5 and 3 minute parts. All six 45-minute versions drop Partners. All home blocks retain their exit IDs. These are cross-page checks of the stated allocations.
+- Both dayshape reports returned no findings for these days. The full lesson check encountered the sandbox temporary-directory failure. The scoped check with rendering disabled returned zero failures, and the frame check returned zero failures. Printed sides and ticket fit remain unverified.
+- Independent timing observations, blind question solving and external historical verification were outside this assigned read. No finding rests on memory. No files were changed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:us-history-i:110": {"courses/us-history-i/u07-1/d110.md": "100970eff0e6bf06"}, "day:us-history-i:111": {"courses/us-history-i/u07-1/d111.md": "8407c73cb3a472d7"}, "day:us-history-i:112": {"courses/us-history-i/u07-1/d112.md": "b811e49d0aabd46c"}, "day:us-history-i:113": {"courses/us-history-i/u07-1/d113.md": "faa74cfeab0df119"}, "day:us-history-i:114": {"courses/us-history-i/u07-1/d114.md": "b778b2be92c9b466"}, "day:us-history-i:115": {"courses/us-history-i/u07-1/d115.md": "180cafa11dd81953"}} -->

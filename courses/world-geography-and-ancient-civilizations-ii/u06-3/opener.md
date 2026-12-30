@@ -25,7 +25,7 @@ Never ask or look to a Māori, Pacific Islander, Aboriginal, Torres Strait Islan
 
 ## Assessment directions for the teacher
 
-Day 76. Allow one minute for the private cues and one to open and number both sheets. In three minutes read every direction printed on the response sheet aloud once, exactly as printed. Keep sources visible. Add no hints.
+Day 76. Allow one minute for the private cues and one to number both sheets. In three minutes read every direction printed on the response sheet aloud once, exactly as printed. Keep the source sheet folded with only P showing until item 1 is done, then keep all sources visible. Add no hints.
 
 ## Private day 77 assignments
 
