@@ -7,7 +7,7 @@ credit: All ours. Primary sources are public domain or United States government 
 ---
 # Section 5.2 opener: the war, its leaders and its memory
 
-Read this once before day 78. It holds what every day of the section assumes, so the day pages stay short.
+Read this once before day 78.
 
 ## What the section does
 
@@ -21,12 +21,13 @@ of 1861 and asks what question follows.
 
 Every day is 50 minutes: a five-minute warm-up that returns earlier work, teaching or a worked example, practice,
 and an exit ticket judged against its look-fors.
-Mark exits the same evening; more than a third missing one look-for means the next warm-up repairs it.
+Mark exits the same evening, by the tables in the section 5.1 and 5.3 openers; day 81's page counts its own evening. A
+look-for only partly met gets no tick. If more than a third miss one, the next warm-up repairs it.
 
 ## The sources, and how to handle them
 
 - **Slavery and violence are named plainly.** Say "enslaved people", not "slaves", in your own words; a source keeps
-  its own words. Say that the Confederacy was founded to protect slavery, because its founders said so.
+  its own words. Say that the Confederacy was founded to protect slavery: its founders said so.
 - **Old words.** Sources keep words such as "negro," "colored" and "slave." When you read aloud, say "Black" and
   "enslaved people," except in names and in a Black speaker's own words. No student has to read aloud.
 - **If someone says a slur,** stop it at once, say that it is not used here and go on. Check privately with anyone it
@@ -58,15 +59,15 @@ Mark exits the same evening; more than a third missing one look-for means the ne
   stays in the room from day 77 to day 84. Draft 1 comes back with feedback in day 81's warm-up.
 - The day 79 organizer is practice: collected, commented on, and back in the folder in day 82's warm-up.
 - The day 80 four-source organizer is collected and returned in day 82's warm-up. Day 81 keeps its full writing
-  time, so only draft 1 and day 77's exit go back that day.
+  time, so only draft 1 and day 77's exit go back.
 
 ## Before the section
 
-- Read the four source sheets, the day 79 organizer, the day 81 model draft pair, the day 82 exit-source slip and
-  the essay 1 packet.
+- Read the four source sheets, the day 79 organizer, the exit-source slips for days 79 and 82, the day 81 model pair
+  and the essay 1 packet.
 - Mark essay 1, draft 1 with written feedback on four things, one line each: the claim, the counterclaim, the
   inconsistency to deal with, and why the claim matters to the question.
-- Send the family note home on day 78.
+- Family note: day 78.
 
 ## The errors to expect
 
