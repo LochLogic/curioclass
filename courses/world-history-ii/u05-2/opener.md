@@ -11,6 +11,8 @@ Start with one printer’s choice. Follow an order across markets before turning
 
 Ask who made each source, when and why. Revise a supporting question after reading. Label invented cases as made up. Offer private writing, large print, neutral reading and a scribe. Anyone may pass in public. No personal disclosures, reenactments or graphic detail. Use records to answer denial.
 
+**Care.** Some students may be living with job loss or money trouble. Never ask about it. Say that a slump, not a personal failing, cost people work and savings. Name the governments, parties, banks and lenders that made choices, never a people, and never ask a student to speak for a people or country. Stop any slur or joke about Jews and money at once. Say that this old lie was used to blame Jews for hard times, then check privately with anyone it hurt.
+
 **Preparation.** Keep keys private. Check that both halves of each duplex master have matching evidence before cutting. Without a printer allow these advance minutes per day.
 
 - Privately hand-copy 30 reusable numbered question fronts with the matching evidence behind each. Allow 150 minutes at 15 words per minute for up to 75 words each, plus 15 to check, fold and file.
