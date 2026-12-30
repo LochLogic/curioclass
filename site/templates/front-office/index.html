@@ -508,6 +508,7 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
           ' skills, by strand and grade. Darker means more skills taught that year.</p>' + heat(d.progressions, s.color) +
           '<a class="fo-read" style="--c: var(--' + s.color + ')" href="#' + id + '/ladder">Read the full skill ladder</a></div>';
       }
+      if (!d.courses.length) h += '<p class="fo-hint">No course plan in this subject is written yet. Each one shows here when its frame is done.</p>';
       var groups = {}, keys = [];
       d.courses.forEach(function (c) { if (!groups[c.g]) { groups[c.g] = []; keys.push(c.g); } groups[c.g].push(c); });
       keys.sort(function (a, b) { return gradeKey(a) - gradeKey(b); });
@@ -850,7 +851,7 @@ a.fo-day .dn::after { content: " \203A"; color: var(--c); }
     var cur = null;
     var fillUnits = function (pickU) {
       var slug = $('pb-c').value; return load($('pb-s').value).then(function (d) {
-        cur = find(d, slug); if (!cur) return;
+        cur = find(d, slug); if (!cur) { $('pb-u').innerHTML = ''; return; }
         $('pb-u').innerHTML = cur.units.map(function (u) { return '<label><input type="checkbox" class="pb-uu" value="' + u.n + '"' + (!pickU || pickU === u.n ? ' checked' : '') + '> ' + u.n + '. ' + esc(u.t) + '</label>'; }).join('');
       });
     };

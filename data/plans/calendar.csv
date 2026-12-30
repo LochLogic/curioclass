@@ -1,4 +1,15 @@
 course,grade,subject,kind,unit,label,first_day,last_day,first_school_day,last_school_day,first_week,last_week
+acting,9,arts,unit,1,Before We Begin. What do strangers need to agree before they can act together?,1,6,1,6,1,2
+acting,9,arts,unit,2,"Same Words, Different Facts. If the lines never change, how can the story?",7,14,7,14,2,3
+acting,9,arts,unit,3,What Happens to Them. What do I miss if I only read my own scene?,15,20,15,20,3,4
+acting,9,arts,unit,4,New Scene Night. How do I write two people who want different things?,21,28,21,28,5,6
+acting,9,arts,unit,5,What Did It Do to You? How do I judge a whole performance so that someone else c,29,34,29,34,6,7
+acting,9,arts,check,5,Mid-course check,35,35,35,35,7,7
+acting,9,arts,respond,5,Mid-course check,36,36,36,36,8,8
+acting,9,arts,unit,6,"Two People, One Room. How do I stay someone else for three whole minutes, and le",37,56,37,56,8,12
+acting,9,arts,unit,7,"One Voice, Near and Far. What must get smaller when the audience comes close?",57,76,57,76,12,16
+acting,9,arts,check,7,End check,77,78,77,78,16,16
+acting,9,arts,respond,7,End check,79,80,79,80,16,16
 algebra-i,9,math,unit,1,"One-variable statistics: What is typical of our class, and how much do we differ",1,17,1,17,1,4
 algebra-i,9,math,unit,2,"Linear equations, inequalities and systems: How can a few equations show every p",18,46,18,46,4,10
 algebra-i,9,math,unit,3,Two-variable statistics: When does knowing one quantity help us predict another?,47,59,47,59,10,12
@@ -25,6 +36,57 @@ algebra-ii,11,math,unit,6,Trigonometric functions: How can a function describe s
 algebra-ii,11,math,unit,7,Statistical inferences: How sure can we be about a whole population from one sam,137,157,137,157,28,32
 algebra-ii,11,math,check,7,Check 3 (week 32),158,159,158,159,32,32
 algebra-ii,11,math,respond,7,Check 3 (week 32),160,160,160,160,32,32
+animation,9,arts,unit,1,"Who Made This? If I use it, whose is it, and what do I owe them?",1,4,1,4,1,1
+animation,9,arts,unit,2,Heavy or Light? How do I make a drawing of a box look as if it hurts to push?,5,15,5,15,1,3
+animation,9,arts,unit,3,Cut It to Fit. How do I get from no idea to one I can finish?,16,20,16,20,4,4
+animation,9,arts,unit,4,What Did It Do to Me? How did a few minutes of drawings make a room go quiet?,21,26,21,26,5,6
+animation,9,arts,check,4,Mid-course check,27,27,27,27,6,6
+animation,9,arts,respond,4,Mid-course check,28,28,28,28,6,6
+animation,9,arts,unit,5,The Moment It Changes. Can you see it hear the news?,29,40,29,40,6,8
+animation,9,arts,unit,6,Make an Idea Move. Can a nine-year-old get it without a word from me?,41,54,41,54,9,11
+animation,9,arts,unit,7,Ten to Thirty Seconds. What is the smallest thing I can finish that still makes ,55,76,55,76,11,16
+animation,9,arts,check,7,End check,77,78,77,78,16,16
+animation,9,arts,respond,7,End check,79,80,79,80,16,16
+art-1,9,arts,unit,1,Portrait of a Working Place. What does a room look like when you measure it inst,1,14,1,14,1,3
+art-1,9,arts,unit,2,A Picture for the Waiting Room. How do I judge a picture without only saying I l,15,21,15,21,3,5
+art-1,9,arts,unit,3,A Meal in a Few Colors. Can the light tell the story if the colors are few?,22,34,22,34,5,7
+art-1,9,arts,check,3,Mid-course check,35,35,35,35,7,7
+art-1,9,arts,respond,3,Mid-course check,36,36,36,36,8,8
+art-1,9,arts,unit,4,The Exchange Box. How do I make the last print match the first?,37,44,37,44,8,9
+art-1,9,arts,unit,5,Pick Me Up. What makes a hand want to hold something?,45,51,45,51,9,11
+art-1,9,arts,unit,6,Somebody Asked for This. How do I make the first thing read first?,52,62,52,62,11,13
+art-1,9,arts,unit,7,My Own Answer. How does an idea change when I stay with it?,63,76,63,76,13,16
+art-1,9,arts,check,7,End check,77,78,77,78,16,16
+art-1,9,arts,respond,7,End check,79,80,79,80,16,16
+art-2,10,arts,unit,1,Three Ways Out of One Word. What do you make when the first idea is everybody's ,1,12,81,92,17,19
+art-2,10,arts,unit,2,On Your Own Terms. How will you know it is finished if nobody tells you?,13,26,93,106,19,22
+art-2,10,arts,unit,3,Someone Disagrees. What if the person you are arguing with has a point?,27,40,107,120,22,24
+art-2,10,arts,check,3,Mid-course check,41,41,121,121,25,25
+art-2,10,arts,respond,3,Mid-course check,42,42,122,122,25,25
+art-2,10,arts,unit,4,"The Question That Keeps Coming Back. What are you really asking, piece after pie",43,64,123,144,25,29
+art-2,10,arts,unit,5,People Are Coming. What will a stranger do when they walk in?,65,76,145,156,29,32
+art-2,10,arts,check,5,End check,77,78,157,158,32,32
+art-2,10,arts,respond,5,End check,79,80,159,160,32,32
+art-studio-1,6,arts,unit,1,Whose Bag Is This? How much can a few things say about a person?,1,9,1,9,1,2
+art-studio-1,6,arts,unit,2,Across the Hall. Can it still be read when the color is gone?,10,17,10,17,2,4
+art-studio-1,6,arts,unit,3,"What Does This Picture Want from Me? What is it asking you to feel, think or do?",18,22,18,22,4,5
+art-studio-1,6,arts,unit,4,Three Seconds. What will they see first?,23,30,23,30,5,6
+art-studio-1,6,arts,unit,5,An Award Nobody Gives. What does this material want to do?,31,38,31,38,7,8
+art-studio-1,6,arts,check,5,End check,39,39,39,39,8,8
+art-studio-1,6,arts,respond,5,End check,40,40,40,40,8,8
+art-studio-2,7,arts,unit,1,"One Chair, Four Ways. What can you find out about a chair that you will never si",1,8,1,8,1,2
+art-studio-2,7,arts,unit,2,"A Room Nobody Has Built. Where does the viewer stand, and why there?",9,16,9,16,2,4
+art-studio-2,7,arts,unit,3,Weather on Its Way. What has to go down first?,17,24,17,24,4,5
+art-studio-2,7,arts,unit,4,"Can You Follow This? If you are not there to explain it, will it still work?",25,32,25,32,5,7
+art-studio-2,7,arts,unit,5,"Which Reading Is Stronger? Which facts help, and which only decorate?",33,38,33,38,7,8
+art-studio-2,7,arts,check,5,End check,39,39,39,39,8,8
+art-studio-2,7,arts,respond,5,End check,40,40,40,40,8,8
+art-studio-3,8,arts,unit,1,One Small Thing. What does it mean if it is made of something else?,1,7,1,7,1,2
+art-studio-3,8,arts,unit,2,What If I Try It Again? What can making find out that thinking cannot?,8,16,8,16,2,4
+art-studio-3,8,arts,unit,3,A Portrait with Nobody in It. Can things and spaces stand in for a person?,17,25,17,25,4,5
+art-studio-3,8,arts,unit,4,"Printed in Answer. What in our own time needs an answer, and whose images may I ",26,38,26,38,6,8
+art-studio-3,8,arts,check,4,End check,39,39,39,39,8,8
+art-studio-3,8,arts,respond,4,End check,40,40,40,40,8,8
 biology,9,science,unit,1,Steady inside (weeks 1 to 3). Anchor: a runner's heart rate climbs in a race and,1,13,1,13,1,3
 biology,9,science,unit,2,"One cell, many kinds (weeks 3 to 5). Anchor: an axolotl that loses a leg grows b",14,25,14,25,3,5
 biology,9,science,unit,3,Where the mass goes (weeks 6 to 9). Anchor: short-grown bean seedlings in the da,26,43,26,43,6,9
@@ -96,6 +158,12 @@ chemistry,10,science,unit,10,Following the carbon (weeks 27 to 29). Anchor: Over
 chemistry,10,science,unit,11,"Where people live, and why (weeks 29 to 31). Anchor: large cities and fertile fa",144,155,144,155,29,31
 chemistry,10,science,check,11,"Course-level check 3, year-end",156,158,156,158,32,32
 chemistry,10,science,respond,11,"Course-level check 3, year-end",159,160,159,160,32,32
+choreography,10,arts,unit,1,Safe to Ask. What do I owe people before I ask them to move for me?,1,3,81,83,17,17
+choreography,10,arts,unit,2,With and Without. What does a sound add that the dance does not already say?,4,7,84,87,17,18
+choreography,10,arts,unit,3,For These Two People. How do I make a dance that belongs to the people in it?,8,22,88,102,18,21
+choreography,10,arts,unit,4,I Went and Found Out. What do I want to know badly enough to dance about it?,23,37,103,117,21,24
+choreography,10,arts,check,4,End check,38,39,118,119,24,24
+choreography,10,arts,respond,4,End check,40,40,120,120,24,24
 civics-government-and-civic-life,8,social-studies,unit,1,"Roots of self-government. Which traditions most shaped the founders' plan, and w",1,15,1,15,1,3
 civics-government-and-civic-life,8,social-studies,unit,2,The founding documents. Did the founders' documents live up to their own words?,16,30,16,30,4,6
 civics-government-and-civic-life,8,social-studies,unit,3,The Constitution and the three branches. Does the Constitution keep any one part,31,47,31,47,7,10
@@ -234,113 +302,44 @@ computer-science-kindergarten,K,computer-science,unit,4,"Ask, count and decide. 
 computer-science-kindergarten,K,computer-science,check,4,"Course-level check, year-end (week 27; it stands for unit 4's end-of-unit assess",27,27,135,135,27,27
 computer-science-kindergarten,K,computer-science,respond,4,"Course-level check, year-end (week 27; it stands for unit 4's end-of-unit assess",28,28,140,140,28,28
 computer-science-kindergarten,K,computer-science,unit,5,"Computers around us, then and now. Where do people use computers, and how have t",29,32,145,160,29,32
-dance-grades-3-to-5,3,arts,unit,1,"Space, time and energy. How do dancers use space, time and energy, and how do pa",1,16,2,39,1,8
-dance-grades-3-to-5,3,arts,unit,2,"Where dances come from. Where do dancers find ideas, and what can a dance tell u",17,32,42,79,9,16
-dance-grades-3-to-5,3,arts,check,2,"Year 3 mid-year (week 17, days 33 and 34)",33,33,82,82,17,17
-dance-grades-3-to-5,3,arts,respond,2,"Year 3 mid-year (week 17, days 33 and 34)",34,34,84,84,17,17
-dance-grades-3-to-5,3,arts,unit,3,"Patterns, forms and styles. How do repeated and reversed moves give a dance its ",35,50,87,124,18,25
-dance-grades-3-to-5,3,arts,check,3,"Year 3 year-end (week 26, days 51 and 52)",51,51,127,127,26,26
-dance-grades-3-to-5,3,arts,respond,3,"Year 3 year-end (week 26, days 51 and 52)",52,52,129,129,26,26
-dance-grades-3-to-5,3,arts,unit,4,"Our dance on a stage. How do dancers change a dance after feedback, and how do s",53,64,132,159,27,32
-dance-grades-3-to-5,4,arts,unit,5,"Rhythm, balance and cues. How do dancers balance, move together on a cue and ans",65,80,2,39,1,8
-dance-grades-3-to-5,4,arts,unit,6,Dances from facts and places. How can facts from a school subject become a dance,81,96,42,79,9,16
-dance-grades-3-to-5,4,arts,check,6,"Year 4 mid-year (week 17, days 97 and 98)",97,97,82,82,17,17
-dance-grades-3-to-5,4,arts,respond,6,"Year 4 mid-year (week 17, days 97 and 98)",98,98,84,84,17,17
-dance-grades-3-to-5,4,arts,unit,7,"Styles inside one genre. How do patterns shape a style or a theme across dances,",99,114,87,124,18,25
-dance-grades-3-to-5,4,arts,check,7,"Year 4 year-end (week 26, days 115 and 116)",115,115,127,127,26,26
-dance-grades-3-to-5,4,arts,respond,7,"Year 4 year-end (week 26, days 115 and 116)",116,116,129,129,26,26
-dance-grades-3-to-5,4,arts,unit,8,"Making a room a stage. How do dancers rework a dance from comments, and how can ",117,128,132,159,27,32
-dance-grades-3-to-5,5,arts,unit,9,Rhythm from the body and the world. How do dancers make rhythm with their bodies,129,145,2,42,1,9
-dance-grades-3-to-5,5,arts,unit,10,"Many sources, opposing themes. How do dancers build material from many sources, ",146,162,44,84,9,17
-dance-grades-3-to-5,5,arts,check,10,"Year 5 mid-year (week 18, days 163 and 164)",163,163,87,87,18,18
-dance-grades-3-to-5,5,arts,respond,10,"Year 5 mid-year (week 18, days 163 and 164)",164,164,89,89,18,18
-dance-grades-3-to-5,5,arts,unit,11,How dance speaks without words. How do dancers shape a study so it speaks withou,165,178,92,124,19,25
-dance-grades-3-to-5,5,arts,check,11,"Year 5 year-end (week 26, days 179 and 180)",179,179,127,127,26,26
-dance-grades-3-to-5,5,arts,respond,11,"Year 5 year-end (week 26, days 179 and 180)",180,180,129,129,26,26
-dance-grades-3-to-5,5,arts,unit,12,"One dance, two spaces. How do dancers refine a dance from peer suggestions, and ",181,192,132,159,27,32
-dance-grades-6-to-8,6,arts,unit,1,"Together in space and time. How do dancers share space, hit the beat in threes a",1,18,3,45,1,9
-dance-grades-6-to-8,6,arts,unit,2,"Ideas that agree and ideas that clash. How can two ideas that agree or clash, tr",19,32,48,80,10,16
-dance-grades-6-to-8,6,arts,check,2,"Year 6 mid-year (week 17, days 33 and 34)",33,33,83,83,17,17
-dance-grades-6-to-8,6,arts,respond,2,"Year 6 mid-year (week 17, days 33 and 34)",34,34,85,85,17,17
-dance-grades-6-to-8,6,arts,unit,3,"Criteria and critique. What makes a dance work, judged by criteria we write ours",35,48,88,120,18,24
-dance-grades-6-to-8,6,arts,unit,4,"Dance with a point of view. How can a dance take a stand on an issue, and what d",49,62,123,155,25,31
-dance-grades-6-to-8,6,arts,check,4,"Year 6 year-end (week 32, days 63 and 64)",63,63,158,158,32,32
-dance-grades-6-to-8,6,arts,respond,4,"Year 6 year-end (week 32, days 63 and 64)",64,64,160,160,32,32
-dance-grades-6-to-8,7,arts,unit,5,Borrowed shapes and growing bodies. What can dancers borrow from other styles' s,65,82,3,45,1,9
-dance-grades-6-to-8,7,arts,unit,6,Choosing what inspires. Which sources and styles best serve what a dance means t,83,96,48,80,10,16
-dance-grades-6-to-8,7,arts,check,6,"Year 7 mid-year (week 17, days 97 and 98)",97,97,83,83,17,17
-dance-grades-6-to-8,7,arts,respond,6,"Year 7 mid-year (week 17, days 97 and 98)",98,98,85,85,17,17
-dance-grades-6-to-8,7,arts,unit,7,"Weighing changes, comparing meanings. How do dancers judge which change makes a ",99,112,88,120,18,24
-dance-grades-6-to-8,7,arts,unit,8,Where styles come from. What does a dance style's history tell us about its spir,113,126,123,155,25,31
-dance-grades-6-to-8,7,arts,check,8,"Year 7 year-end (week 32, days 127 and 128)",127,127,158,158,32,32
-dance-grades-6-to-8,7,arts,respond,8,"Year 7 year-end (week 32, days 127 and 128)",128,128,160,160,32,32
-dance-grades-6-to-8,8,arts,unit,9,"Shaping space, layering time. How do dancers shape space around people, props an",129,146,3,45,1,9
-dance-grades-6-to-8,8,arts,unit,10,"Making it together. How does a group turn many sources into an original dance, a",147,160,48,80,10,16
-dance-grades-6-to-8,8,arts,check,10,"Year 8 mid-year (week 17, days 161 and 162)",161,161,83,83,17,17
-dance-grades-6-to-8,8,arts,respond,10,"Year 8 mid-year (week 17, days 161 and 162)",162,162,85,85,17,17
-dance-grades-6-to-8,8,arts,unit,11,"Evidence for a judgment. What makes a performance effective, and what in the dan",163,176,88,120,18,24
-dance-grades-6-to-8,8,arts,unit,12,"Dances across eras, staged for two places. What do dances from many cultures and",177,190,123,155,25,31
-dance-grades-6-to-8,8,arts,check,12,"Year 8 year-end (week 32, days 191 and 192)",191,191,158,158,32,32
-dance-grades-6-to-8,8,arts,respond,12,"Year 8 year-end (week 32, days 191 and 192)",192,192,160,160,32,32
-dance-grades-9-to-12,9-12 Level 1,arts,unit,1,The dancer's toolkit (bridge). What do dancers need to know and do before they c,1,12,1,12,1,3
-dance-grades-9-to-12,9-12 Level 1,arts,unit,2,"Body, rhythm and rehearsal. How do dancers make a phrase clear, alive and repeat",13,50,13,50,3,10
-dance-grades-9-to-12,9-12 Level 1,arts,unit,3,"Making a dance. How does a source become a dance, and how does a dance's shape s",51,84,51,84,11,17
-dance-grades-9-to-12,9-12 Level 1,arts,check,3,"Level 1 mid-year (week 17, days 85 and 86 of the level)",85,85,85,85,17,17
-dance-grades-9-to-12,9-12 Level 1,arts,respond,3,"Level 1 mid-year (week 17, days 85 and 86 of the level)",86,86,86,86,18,18
-dance-grades-9-to-12,9-12 Level 1,arts,unit,4,"Seeing patterns, changing a dance. How do patterns carry a dance's purpose in it",87,124,87,124,18,25
-dance-grades-9-to-12,9-12 Level 1,arts,unit,5,The concert and the question. How do research and design shape a dance for an au,125,158,125,158,25,32
-dance-grades-9-to-12,9-12 Level 1,arts,check,5,"Level 1 year-end (week 32, finals week, days 159 and 160)",159,159,159,159,32,32
-dance-grades-9-to-12,9-12 Level 1,arts,respond,5,"Level 1 year-end (week 32, finals week, days 159 and 160)",160,160,160,160,32,32
-dance-grades-9-to-12,9-12 Level 2,arts,unit,6,"Back on the floor (review and placement). What does a Level 1 dancer bring, and ",161,166,1,6,1,2
-dance-grades-9-to-12,9-12 Level 2,arts,unit,7,"Space, time and the body's care. How do dancers use space and time on purpose, a",167,206,7,46,2,10
-dance-grades-9-to-12,9-12 Level 2,arts,unit,8,Blending styles. How do choreographers blend their own movement with established,207,240,47,80,10,16
-dance-grades-9-to-12,9-12 Level 2,arts,check,8,"Level 2 mid-year (week 17, days 81 and 82)",241,241,81,81,17,17
-dance-grades-9-to-12,9-12 Level 2,arts,respond,8,"Level 2 mid-year (week 17, days 81 and 82)",242,242,82,82,17,17
-dance-grades-9-to-12,9-12 Level 2,arts,unit,9,"One dance, three times. How do the values of a society shape how a dance is made",243,282,83,122,17,25
-dance-grades-9-to-12,9-12 Level 2,arts,unit,10,"Light, motion and the whole concert. What can a dance share with another subject",283,318,123,158,25,32
-dance-grades-9-to-12,9-12 Level 2,arts,check,10,"Level 2 year-end (week 32, finals week, days 159 and 160)",319,319,159,159,32,32
-dance-grades-9-to-12,9-12 Level 2,arts,respond,10,"Level 2 year-end (week 32, finals week, days 159 and 160)",320,320,160,160,32,32
-dance-grades-9-to-12,9-12 Level 3,arts,unit,11,"The Advanced dancer (review and placement). What do I bring to Advanced work, an",321,326,1,6,1,2
-dance-grades-9-to-12,9-12 Level 3,arts,unit,12,"Body, mind and the audience. How does a dancer reach an audience with the full r",327,366,7,46,2,10
-dance-grades-9-to-12,9-12 Level 3,arts,unit,13,A voice of one's own. How does a choreographer take risks to find a personal voi,367,400,47,80,10,16
-dance-grades-9-to-12,9-12 Level 3,arts,check,13,"Level 3 mid-year (week 17, days 81 and 82)",401,401,81,81,17,17
-dance-grades-9-to-12,9-12 Level 3,arts,respond,13,"Level 3 mid-year (week 17, days 81 and 82)",402,402,82,82,17,17
-dance-grades-9-to-12,9-12 Level 3,arts,unit,14,"Beauty, belief and taste. How do dances carry ideas of beauty and belief, and ho",403,442,83,122,17,25
-dance-grades-9-to-12,9-12 Level 3,arts,unit,15,Two stages and a life in dance. How does a dance change from one place to anothe,443,478,123,158,25,32
-dance-grades-9-to-12,9-12 Level 3,arts,check,15,"Level 3 year-end (week 32, finals week, days 159 and 160)",479,479,159,159,32,32
-dance-grades-9-to-12,9-12 Level 3,arts,respond,15,"Level 3 year-end (week 32, finals week, days 159 and 160)",480,480,160,160,32,32
-dance-grades-9-to-12,9-12 Level 4,arts,unit,16,"The proposal and the series. What series of dances do I want to make, and how wi",481,550,1,70,1,14
-dance-grades-9-to-12,9-12 Level 4,arts,check,16,"Level 4 checkpoint 1, mid-year (week 15, days 71 and 72)",551,551,71,71,15,15
-dance-grades-9-to-12,9-12 Level 4,arts,respond,16,"Level 4 checkpoint 1, mid-year (week 15, days 71 and 72)",552,552,72,72,15,15
-dance-grades-9-to-12,9-12 Level 4,arts,unit,17,"The critic's year. What makes a critique fair and strong, and can I critique my ",553,576,73,96,15,20
-dance-grades-9-to-12,9-12 Level 4,arts,unit,18,Leading the showing. How does a choreographer lead a cast and a production to an,577,616,97,136,20,28
-dance-grades-9-to-12,9-12 Level 4,arts,check,18,"Level 4 checkpoint 2, year-end (week 28, days 137 and 138)",617,617,137,137,28,28
-dance-grades-9-to-12,9-12 Level 4,arts,respond,18,"Level 4 checkpoint 2, year-end (week 28, days 137 and 138)",618,618,138,138,28,28
-dance-grades-9-to-12,9-12 Level 4,arts,unit,19,"The capstone. Where does my work sit in dance's history, and where will I take i",619,640,139,160,28,32
-dance-grades-k-to-2,K,arts,unit,1,"My body, our space. How do dancers move safely together, and what shapes, speeds",1,20,2,49,1,10
-dance-grades-k-to-2,K,arts,unit,2,"Dances from ideas. Where can a dance idea come from, and how does a dance start,",21,34,52,84,11,17
-dance-grades-k-to-2,K,arts,check,2,"Year K mid-year (week 18, days 35 and 36)",35,35,87,87,18,18
-dance-grades-k-to-2,K,arts,respond,2,"Year K mid-year (week 18, days 35 and 36)",36,36,89,89,18,18
-dance-grades-k-to-2,K,arts,unit,3,"Watch, tell and change. What do we notice when we watch a dance, and how can a d",37,50,92,124,19,25
-dance-grades-k-to-2,K,arts,check,3,"Year K year-end (week 26, days 51 and 52)",51,51,127,127,26,26
-dance-grades-k-to-2,K,arts,respond,3,"Year K year-end (week 26, days 51 and 52)",52,52,129,129,26,26
-dance-grades-k-to-2,K,arts,unit,4,"Our dance for families. How do we share a dance with others, and what can a danc",53,64,132,159,27,32
-dance-grades-k-to-2,1,arts,unit,5,"Lines, circles and paths. How do dancers travel together in lines and circles, a",65,82,2,44,1,9
-dance-grades-k-to-2,1,arts,unit,6,"Where dances begin. What can spark a dance, and how do dancers pick moves that s",83,96,47,79,10,16
-dance-grades-k-to-2,1,arts,check,6,"Year 1 mid-year (week 17, days 97 and 98)",97,97,82,82,17,17
-dance-grades-k-to-2,1,arts,respond,6,"Year 1 mid-year (week 17, days 97 and 98)",98,98,84,84,17,17
-dance-grades-k-to-2,1,arts,unit,7,"Patterns and meanings. How do moves make patterns and stand for ideas, and how c",99,112,87,119,18,24
-dance-grades-k-to-2,1,arts,check,7,"Year 1 year-end (week 25, days 113 and 114)",113,113,122,122,25,25
-dance-grades-k-to-2,1,arts,respond,7,"Year 1 year-end (week 25, days 113 and 114)",114,114,124,124,25,25
-dance-grades-k-to-2,1,arts,unit,8,"Dancing a story for an audience. How do dancers tell a story for an audience, an",115,128,127,159,26,32
-dance-grades-k-to-2,2,arts,unit,9,Pathways and strong beats. How do dancers keep their own space while traveling p,129,146,2,44,1,9
-dance-grades-k-to-2,2,arts,unit,10,The heart of a dance. How do dancers gather ideas and link moves so that the mid,147,160,47,79,10,16
-dance-grades-k-to-2,2,arts,check,10,"Year 2 mid-year (week 17, days 161 and 162)",161,161,82,82,17,17
-dance-grades-k-to-2,2,arts,respond,10,"Year 2 mid-year (week 17, days 161 and 162)",162,162,84,84,17,17
-dance-grades-k-to-2,2,arts,unit,11,"Styles, clues and choices. How do different styles build patterns, what clues te",163,176,87,119,18,24
-dance-grades-k-to-2,2,arts,check,11,"Year 2 year-end (week 25, days 177 and 178)",177,177,122,122,25,25
-dance-grades-k-to-2,2,arts,respond,11,"Year 2 year-end (week 25, days 177 and 178)",178,178,124,124,25,25
-dance-grades-k-to-2,2,arts,unit,12,Where dances come from. How is a dance tied to the people and the place it comes,179,192,127,159,26,32
+dance-studio-1,6,arts,unit,1,"Radio at Eight. What does a body need before it dances, and how would I know it ",1,5,1,5,1,1
+dance-studio-1,6,arts,unit,2,Only Curves. How can a rule give me more ideas instead of fewer?,6,13,6,13,2,3
+dance-studio-1,6,arts,unit,3,Pass It On. How does a dance stay the same when it goes from one body to the nex,14,21,14,21,3,5
+dance-studio-1,6,arts,unit,4,What Is It Doing? How do I say what a dance means without just guessing?,22,28,22,28,5,6
+dance-studio-1,6,arts,unit,5,Sixteen Counts of Mine. How do I turn a few seconds I like into something worth ,29,38,29,38,6,8
+dance-studio-1,6,arts,check,5,End check,39,39,39,39,8,8
+dance-studio-1,6,arts,respond,5,End check,40,40,40,40,8,8
+dance-studio-2,7,arts,unit,1,Anyone Can Do the Next One. What makes a room full of different people look like,1,9,1,9,1,2
+dance-studio-2,7,arts,unit,2,Two Who Agree. How can a watcher tell that two dancers belong together if they n,10,17,10,17,2,4
+dance-studio-2,7,arts,unit,3,"A Dance and Its Time. What was going on when people made this, and how can I see",18,25,18,25,4,5
+dance-studio-2,7,arts,unit,4,"Build, Break, End. How can four people make one dance that goes somewhere?",26,38,26,38,6,8
+dance-studio-2,7,arts,check,4,End check,39,39,39,39,8,8
+dance-studio-2,7,arts,respond,4,End check,40,40,40,40,8,8
+dance-studio-3,8,arts,unit,1,Our Own Dragon. How does one strong bit of movement grow into a dance many peopl,1,10,1,10,1,2
+dance-studio-3,8,arts,unit,2,"The Same Dance, Said Differently. What happens when I change only how I do it, n",11,19,11,19,3,4
+dance-studio-3,8,arts,unit,3,The Camera Dances Too. What does a film do to a dance that a stage cannot?,20,26,20,26,4,6
+dance-studio-3,8,arts,unit,4,Until We Match. How does a group get from nearly together to together?,27,38,27,38,6,8
+dance-studio-3,8,arts,check,4,End check,39,39,39,39,8,8
+dance-studio-3,8,arts,respond,4,End check,40,40,40,40,8,8
+design,9,arts,unit,1,"First, Second, Third. How do I decide what a stranger sees first?",1,14,1,14,1,3
+design,9,arts,unit,2,Did It Work? How do I judge a design made for people I will never meet?,15,20,15,20,3,4
+design,9,arts,unit,3,Not the First Idea. Where does a better idea come from?,21,28,21,28,5,6
+design,9,arts,unit,4,Three That Match. How do three different things look like one family?,29,42,29,42,6,9
+design,9,arts,check,4,Mid-course check,43,43,43,43,9,9
+design,9,arts,respond,4,Mid-course check,44,44,44,44,9,9
+design,9,arts,unit,5,For Someone Outside. What do they need that they did not ask for?,45,62,45,62,9,13
+design,9,arts,unit,6,Who Does This Leave Out? What would have to change for one more person to use it,63,76,63,76,13,16
+design,9,arts,check,6,End check,77,78,77,78,16,16
+design,9,arts,respond,6,End check,79,80,79,80,16,16
+drawing-and-painting,9,arts,unit,1,Draw What Is There. Why does my drawing look wrong when I know what a cup looks ,1,15,1,15,1,3
+drawing-and-painting,9,arts,unit,2,"Paint the Light. How do I paint what the light is doing, not just what color the",16,28,16,28,4,6
+drawing-and-painting,9,arts,unit,3,Say What You See. How do I say what is working in a picture without just saying ,29,34,29,34,6,7
+drawing-and-painting,9,arts,check,3,Mid-course check,35,35,35,35,7,7
+drawing-and-painting,9,arts,respond,3,Mid-course check,36,36,36,36,8,8
+drawing-and-painting,9,arts,unit,4,"One Drawing, Nine Lessons. What do I want this drawing to say, and what kind of ",37,56,37,56,8,12
+drawing-and-painting,9,arts,unit,5,A Painting That Fits. How should the paint go on for this subject?,57,76,57,76,12,16
+drawing-and-painting,9,arts,check,5,End check,77,78,77,78,16,16
+drawing-and-painting,9,arts,respond,5,End check,79,80,79,80,16,16
 earth-and-space-science,12,science,unit,1,Reading a landscape (weeks 1 to 4). Anchor: Mount Monadnock in New Hampshire sta,1,18,1,18,1,4
 earth-and-space-science,12,science,unit,2,The rock record (weeks 4 to 7). Anchor: at Siccar Point on the coast of Scotland,19,33,19,33,4,7
 earth-and-space-science,12,science,unit,3,"Cascadia's hidden earthquake (weeks 7 to 11). Anchor: along the Copalis River, i",34,51,34,51,7,11
@@ -825,6 +824,15 @@ health-grades-k-to-2,2,health,unit,16,"Who to tell (sensitive, removable). Who c
 health-grades-k-to-2,2,health,unit,17,"Growing bodies, respectful friends (sensitive, removable). How do bodies grow, a",81,82,123,128,25,26
 health-grades-k-to-2,2,health,check,17,Grade 2 year-end check (week 27; respond week 28),83,83,133,133,27,27
 health-grades-k-to-2,2,health,respond,17,Grade 2 year-end check (week 27; respond week 28),84,84,138,138,28,28
+how-music-works,9,arts,unit,1,A Chart a Stranger Can Follow. How do you write down a song without writing the ,1,11,1,11,1,3
+how-music-works,9,arts,unit,2,A Guide for Other Ears. What would you point out to someone hearing this for the,12,19,12,19,3,4
+how-music-works,9,arts,unit,3,Who Does This Belong To? What do you hear once you know who made it?,20,30,20,30,4,6
+how-music-works,9,arts,check,3,Mid-course check,31,31,31,31,7,7
+how-music-works,9,arts,respond,3,Mid-course check,32,32,32,32,7,7
+how-music-works,9,arts,unit,4,A Field Guide to Four Chords. How do so many songs run on the same few chords?,33,54,33,54,7,11
+how-music-works,9,arts,unit,5,The Case. What would you say to someone who thinks this piece is nothing special,55,76,55,76,11,16
+how-music-works,9,arts,check,5,End check,77,78,77,78,16,16
+how-music-works,9,arts,respond,5,End check,79,80,79,80,16,16
 library-and-research-skills-grade-1,1,library,unit,1,"What we know, and which book. What do we already know about a topic, and which b",1,6,3,28,1,6
 library-and-research-skills-grade-1,1,library,unit,2,"Finding the page. Where in a book, or on the page our teacher opened, is the ans",7,12,33,58,7,12
 library-and-research-skills-grade-1,1,library,check,2,"1, mid-year",13,13,63,63,13,13
@@ -918,6 +926,26 @@ library-and-research-skills-kindergarten,K,library,unit,3,Listening for the answ
 library-and-research-skills-kindergarten,K,library,unit,4,"Sharing what we found. What lives in and around a tree, and who told us?",20,26,100,130,20,26
 library-and-research-skills-kindergarten,K,library,check,4,"2, year-end",27,28,135,140,27,28
 library-and-research-skills-kindergarten,K,library,respond,4,"2, year-end",29,30,145,150,29,30
+looking-at-art,9,arts,unit,1,Say It So They Can See It. How much of a picture can words carry?,1,10,1,10,1,2
+looking-at-art,9,arts,unit,2,Two Visits. What changes when I learn who made it?,11,22,11,22,3,5
+looking-at-art,9,arts,unit,3,Answer Back. What would I say to this work if it could hear me?,23,34,23,34,5,7
+looking-at-art,9,arts,check,3,Mid-course check,35,35,35,35,7,7
+looking-at-art,9,arts,respond,3,Mid-course check,36,36,36,36,8,8
+looking-at-art,9,arts,unit,4,"One Work, Two Readings. Can two readings both be fair, and one still be stronger",37,58,37,58,8,12
+looking-at-art,9,arts,unit,5,"The Doubters' Table. Can I change a mind, or have mine changed?",59,76,59,76,12,16
+looking-at-art,9,arts,check,5,End check,77,78,77,78,16,16
+looking-at-art,9,arts,respond,5,End check,79,80,79,80,16,16
+making-dances,9,arts,unit,1,"The Body I Have Today. How do I get ready to dance in the body I have, not the o",1,5,1,5,1,1
+making-dances,9,arts,unit,2,Three Doors In. Where does a movement come from when nobody shows me one?,6,18,6,18,2,4
+making-dances,9,arts,unit,3,"Draw the Music. What shape does a piece of music have, and how can a body show i",19,24,19,24,4,5
+making-dances,9,arts,unit,4,Keep It for a Week. How does a dance stay in the body when nobody writes it down,25,30,25,30,5,6
+making-dances,9,arts,unit,5,What Comes Back. How does a dance tell you what it is about without a word?,31,38,31,38,7,8
+making-dances,9,arts,check,5,Mid-course check,39,39,39,39,8,8
+making-dances,9,arts,respond,5,Mid-course check,40,40,40,40,8,8
+making-dances,9,arts,unit,6,"Before You Knew. What changes in a dance once you know who made it, and why?",41,52,41,52,9,11
+making-dances,9,arts,unit,7,One Dance From All of Us. How do twenty-eight small dances become one?,53,76,53,76,11,16
+making-dances,9,arts,check,7,End check,77,78,77,78,16,16
+making-dances,9,arts,respond,7,End check,79,80,79,80,16,16
 math-grade-1,1,math,unit,1,"Adding, subtracting and working with data. What can counting tell us about addin",1,16,1,16,1,4
 math-grade-1,1,math,unit,2,Story problems. How can we show what is happening in a story and find what is mi,17,39,17,39,4,8
 math-grade-1,1,math,unit,3,Adding and subtracting within 20. What makes a sum easy to find?,40,68,40,68,8,14
@@ -1049,220 +1077,122 @@ math-kindergarten,K,math,unit,8,"Putting it all together. What can we count, add
 math-kindergarten,K,math,check,8,"Year-end course-level check (week 31, inside unit 8; it stands for unit 8's own ",152,153,152,153,31,31
 math-kindergarten,K,math,respond,8,"Year-end course-level check (week 31, inside unit 8; it stands for unit 8's own ",154,155,154,155,31,31
 math-kindergarten,K,math,review,8,"Unit 8, its last 5 days: review after the year-end check",156,160,156,160,32,32
-media-arts-grades-3-to-5,3,arts,unit,1,"How media works on us. How do the parts of a media piece build its message, and ",1,14,2,34,1,7
-media-arts-grades-3-to-5,3,arts,unit,2,"Ideas in motion. How do media makers test an idea before they make it, and how d",15,32,37,79,8,16
-media-arts-grades-3-to-5,3,arts,check,2,"Year 3 mid-year (week 17, days 33 and 34)",33,33,82,82,17,17
-media-arts-grades-3-to-5,3,arts,respond,2,"Year 3 mid-year (week 17, days 33 and 34)",34,34,84,84,17,17
-media-arts-grades-3-to-5,3,arts,unit,3,Order and stress. How do the order of a piece and one stressed part change what ,35,50,87,124,18,25
-media-arts-grades-3-to-5,3,arts,unit,4,"Our class screening. How do we blend forms into one piece and share it, and how ",51,62,127,154,26,31
-media-arts-grades-3-to-5,3,arts,check,4,"Year 3 year-end (week 32, days 63 and 64)",63,63,157,157,32,32
-media-arts-grades-3-to-5,3,arts,respond,4,"Year 3 year-end (week 32, days 63 and 64)",64,64,159,159,32,32
-media-arts-grades-3-to-5,4,arts,unit,5,"Real or made? How do media makers steer an audience, and how can we tell fantasy",65,78,2,34,1,7
-media-arts-grades-3-to-5,4,arts,unit,6,"Design it, test it. How does a crew turn a goal into a working plan, and how can",79,96,37,79,8,16
-media-arts-grades-3-to-5,4,arts,check,6,"Year 4 mid-year (week 17, days 97 and 98)",97,97,82,82,17,17
-media-arts-grades-3-to-5,4,arts,respond,6,"Year 4 mid-year (week 17, days 97 and 98)",98,98,84,84,17,17
-media-arts-grades-3-to-5,4,arts,unit,7,"Balance and contrast. How do makers arrange a piece for the effect they want, an",99,112,87,119,18,24
-media-arts-grades-3-to-5,4,arts,unit,8,"Show it to the school. How do we join a school subject, an art form and media in",113,126,122,154,25,31
-media-arts-grades-3-to-5,4,arts,check,8,"Year 4 year-end (week 32, days 127 and 128)",127,127,157,157,32,32
-media-arts-grades-3-to-5,4,arts,respond,8,"Year 4 year-end (week 32, days 127 and 128)",128,128,159,159,32,32
-media-arts-grades-3-to-5,5,arts,unit,9,"Selling and telling. How do two pieces steer us differently, and how has adverti",129,144,2,39,1,8
-media-arts-grades-3-to-5,5,arts,unit,10,"Bend the rules. How do makers draw ideas from other artists' work, and what happ",145,162,42,84,9,17
-media-arts-grades-3-to-5,5,arts,check,10,"Year 5 mid-year (week 18, days 163 and 164)",163,163,87,87,18,18
-media-arts-grades-3-to-5,5,arts,respond,10,"Year 5 mid-year (week 18, days 163 and 164)",164,164,89,89,18,18
-media-arts-grades-3-to-5,5,arts,unit,11,"Make it clear. How does emphasis make a meaning clear, and how do my reading and",165,176,92,119,19,24
-media-arts-grades-3-to-5,5,arts,unit,12,"Our newscast. How do news and community events shape what people remember, and w",177,190,122,154,25,31
-media-arts-grades-3-to-5,5,arts,check,12,"Year 5 year-end (week 32, days 191 and 192)",191,191,157,157,32,32
-media-arts-grades-3-to-5,5,arts,respond,12,"Year 5 year-end (week 32, days 191 and 192)",192,192,159,159,32,32
-media-arts-grades-6-to-8,6,arts,unit,1,"Reading the frame. How do the parts of a media piece build its meaning, and how ",1,14,3,35,1,7
-media-arts-grades-6-to-8,6,arts,unit,2,"Plan, test, produce. How do media makers plan and test a piece, and what does ea",15,32,38,80,8,16
-media-arts-grades-6-to-8,6,arts,check,2,"Year 6 mid-year (week 17, days 33 and 34)",33,33,83,83,17,17
-media-arts-grades-6-to-8,6,arts,respond,2,"Year 6 mid-year (week 17, days 33 and 34)",34,34,85,85,17,17
-media-arts-grades-6-to-8,6,arts,unit,3,"Point of view. How does where the camera stands change what a viewer feels, and ",35,48,88,120,18,24
-media-arts-grades-6-to-8,6,arts,unit,4,Then and now: our screening. How can media give an event from the past a new mea,49,62,123,155,25,31
-media-arts-grades-6-to-8,6,arts,check,4,"Year 6 year-end (week 32, days 63 and 64)",63,63,158,158,32,32
-media-arts-grades-6-to-8,6,arts,respond,4,"Year 6 year-end (week 32, days 63 and 64)",64,64,160,160,32,32
-media-arts-grades-6-to-8,7,arts,unit,5,Taste and technique. How do technique and taste shape what we feel about a piece,65,78,3,35,1,7
-media-arts-grades-6-to-8,7,arts,unit,6,Prototype it. How does a prototype show a team whether a plan will work with wha,79,96,38,80,8,16
-media-arts-grades-6-to-8,7,arts,check,6,"Year 7 mid-year (week 17, days 97 and 98)",97,97,83,83,17,17
-media-arts-grades-6-to-8,7,arts,respond,6,"Year 7 mid-year (week 17, days 97 and 98)",98,98,85,85,17,17
-media-arts-grades-6-to-8,7,arts,unit,7,"A story in shots. How do the steps of production turn content into a story, and ",99,112,88,120,18,24
-media-arts-grades-6-to-8,7,arts,unit,8,"Media that teaches. How has media made new knowledge, and how do we choose the b",113,126,123,155,25,31
-media-arts-grades-6-to-8,7,arts,check,8,"Year 7 year-end (week 32, days 127 and 128)",127,127,158,158,32,32
-media-arts-grades-6-to-8,7,arts,respond,8,"Year 7 year-end (week 32, days 127 and 128)",128,128,160,160,32,32
-media-arts-grades-6-to-8,8,arts,unit,9,"Media and the values we share. How do different styles make an audience feel, an",129,142,3,35,1,7
-media-arts-grades-6-to-8,8,arts,unit,10,Workflow. How does a team plan a whole workflow and bend a rule on purpose to sa,143,160,38,80,8,16
-media-arts-grades-6-to-8,8,arts,check,10,"Year 8 mid-year (week 17, days 161 and 162)",161,161,83,83,17,17
-media-arts-grades-6-to-8,8,arts,respond,10,"Year 8 mid-year (week 17, days 161 and 162)",162,162,85,85,17,17
-media-arts-grades-6-to-8,8,arts,unit,11,"Style and unity. How do makers blend the conventions of a style into one whole, ",163,176,88,120,18,24
-media-arts-grades-6-to-8,8,arts,unit,12,"From here to the world. How does media widen what people know, from a local even",177,190,123,155,25,31
-media-arts-grades-6-to-8,8,arts,check,12,"Year 8 year-end (week 32, days 191 and 192)",191,191,158,158,32,32
-media-arts-grades-6-to-8,8,arts,respond,12,"Year 8 year-end (week 32, days 191 and 192)",192,192,160,160,32,32
-media-arts-grades-9-to-12,9-12 Level 1,arts,unit,1,"The bridge: frames, shots and a crew. What does a media maker need to know befor",1,12,1,12,1,3
-media-arts-grades-9-to-12,9-12 Level 1,arts,unit,2,"Who gets shown, and how. How do media makers' choices give or take power, and wh",13,42,13,42,3,9
-media-arts-grades-9-to-12,9-12 Level 1,arts,unit,3,Moon shots: ideas and a crew. How do media makers find an idea and a way to make,43,76,43,76,9,16
-media-arts-grades-9-to-12,9-12 Level 1,arts,check,3,"Level 1 mid-year (week 16, days 77 and 78)",77,77,77,77,16,16
-media-arts-grades-9-to-12,9-12 Level 1,arts,respond,3,"Level 1 mid-year (week 16, days 77 and 78)",78,78,78,78,16,16
-media-arts-grades-9-to-12,9-12 Level 1,arts,unit,4,"Tone and emphasis. How does a maker make a piece feel the way they mean it to, a",79,116,79,116,16,24
-media-arts-grades-9-to-12,9-12 Level 1,arts,unit,5,A collection for two audiences. How can media weave many sources and forms into ,117,156,117,156,24,32
-media-arts-grades-9-to-12,9-12 Level 1,arts,check,5,"Level 1 year-end (week 32, days 157 to 160)",157,158,157,158,32,32
-media-arts-grades-9-to-12,9-12 Level 1,arts,respond,5,"Level 1 year-end (week 32, days 157 to 160)",159,160,159,160,32,32
-media-arts-grades-9-to-12,9-12 Level 2,arts,unit,6,"Review and placement: back in the edit. What do we carry from Level 1, and where",161,166,1,6,1,2
-media-arts-grades-9-to-12,9-12 Level 2,arts,unit,7,"Persuasion and truth. How does media sell, rally and persuade, and how can it te",167,198,7,38,2,8
-media-arts-grades-9-to-12,9-12 Level 2,arts,unit,8,"Fail, try again: making it interactive. How does a team keep exploring after a t",199,236,39,76,8,16
-media-arts-grades-9-to-12,9-12 Level 2,arts,check,8,"Level 2 mid-year (week 16, days 237 and 238)",237,237,77,77,16,16
-media-arts-grades-9-to-12,9-12 Level 2,arts,respond,8,"Level 2 mid-year (week 16, days 237 and 238)",238,238,78,78,16,16
-media-arts-grades-9-to-12,9-12 Level 2,arts,unit,9,"Cut and contrast. How do continuity and collision between shots make meaning, an",239,276,79,116,16,24
-media-arts-grades-9-to-12,9-12 Level 2,arts,unit,10,A curated channel. How do we curate a collection under one theme for an audience,277,316,117,156,24,32
-media-arts-grades-9-to-12,9-12 Level 2,arts,check,10,"Level 2 year-end (week 32, days 317 to 320)",317,318,157,158,32,32
-media-arts-grades-9-to-12,9-12 Level 2,arts,respond,10,"Level 2 year-end (week 32, days 317 to 320)",319,320,159,160,32,32
-media-arts-grades-9-to-12,9-12 Level 3,arts,unit,11,"Review and placement: the systems we work in. What do we carry from Level 2, and",321,326,1,6,1,2
-media-arts-grades-9-to-12,9-12 Level 3,arts,unit,12,"Many media, one world. How do the best media works reach across systems and bord",327,358,7,38,2,8
-media-arts-grades-9-to-12,9-12 Level 3,arts,unit,13,Systems and rules. How can a set of rules or a system become the idea of a piece,359,396,39,76,8,16
-media-arts-grades-9-to-12,9-12 Level 3,arts,check,13,"Level 3 mid-year (week 16, days 397 and 398)",397,397,77,77,16,16
-media-arts-grades-9-to-12,9-12 Level 3,arts,respond,13,"Level 3 mid-year (week 16, days 397 and 398)",398,398,78,78,16,16
-media-arts-grades-9-to-12,9-12 Level 3,arts,unit,14,"Hybrids. What happens when a piece joins forms that are not meant to meet, and h",399,436,79,116,16,24
-media-arts-grades-9-to-12,9-12 Level 3,arts,unit,15,"Across platforms, for real. How do we make and promote a showing that changes so",437,476,117,156,24,32
-media-arts-grades-9-to-12,9-12 Level 3,arts,check,15,"Level 3 year-end (week 32, days 477 to 480)",477,478,157,158,32,32
-media-arts-grades-9-to-12,9-12 Level 3,arts,respond,15,"Level 3 year-end (week 32, days 477 to 480)",479,480,159,160,32,32
-media-arts-grades-9-to-12,9-12 Level 4,arts,unit,16,"The proposal and the series. What series will I make, and how will I plan, make ",481,528,1,48,1,10
-media-arts-grades-9-to-12,9-12 Level 4,arts,unit,17,"Reading the field. Which reading of a set of works is the most believable, and h",529,556,49,76,10,16
-media-arts-grades-9-to-12,9-12 Level 4,arts,check,17,"Level 4 mid-year checkpoint (week 16, days 557 and 558)",557,557,77,77,16,16
-media-arts-grades-9-to-12,9-12 Level 4,arts,respond,17,"Level 4 mid-year checkpoint (week 16, days 557 and 558)",558,558,78,78,16,16
-media-arts-grades-9-to-12,9-12 Level 4,arts,unit,18,"Work for a real audience. How can my series speak to a real audience, and what d",559,598,79,118,16,24
-media-arts-grades-9-to-12,9-12 Level 4,arts,unit,19,"The series showing. How do I show my series so its audience meets it as I mean, ",599,636,119,156,24,32
-media-arts-grades-9-to-12,9-12 Level 4,arts,check,19,"Level 4 year-end (week 32, days 637 to 640)",637,638,157,158,32,32
-media-arts-grades-9-to-12,9-12 Level 4,arts,respond,19,"Level 4 year-end (week 32, days 637 to 640)",639,640,159,160,32,32
-media-arts-grades-k-to-2,K,arts,unit,1,"Media all around us. Where do we meet media in our day, and what do its parts te",1,18,2,44,1,9
-media-arts-grades-k-to-2,K,arts,unit,2,"Playing with light and shadow. How do media makers find an idea, and what can a ",19,40,47,99,10,20
-media-arts-grades-k-to-2,K,arts,check,2,"Year K mid-year (week 21, days 41 and 42)",41,41,102,102,21,21
-media-arts-grades-k-to-2,K,arts,respond,2,"Year K mid-year (week 21, days 41 and 42)",42,42,104,104,21,21
-media-arts-grades-k-to-2,K,arts,unit,3,"Make it, change it. What can our picture-card story say, and what happens when w",43,52,107,129,22,26
-media-arts-grades-k-to-2,K,arts,unit,4,"Our class screening. How can we join pictures and a dance into one show, and how",53,62,132,154,27,31
-media-arts-grades-k-to-2,K,arts,check,4,"Year K year-end (week 32, days 63 and 64)",63,63,157,157,32,32
-media-arts-grades-k-to-2,K,arts,respond,4,"Year K year-end (week 32, days 63 and 64)",64,64,159,159,32,32
-media-arts-grades-k-to-2,1,arts,unit,5,"Media that links people. How do pictures and films link us to people we know, an",65,82,2,44,1,9
-media-arts-grades-k-to-2,1,arts,unit,6,"Pictures in order. How do media makers plan a piece in pictures, and what jobs d",83,104,47,99,10,20
-media-arts-grades-k-to-2,1,arts,check,6,"Year 1 mid-year (week 21, days 105 and 106)",105,105,102,102,21,21
-media-arts-grades-k-to-2,1,arts,respond,6,"Year 1 mid-year (week 21, days 105 and 106)",106,106,104,104,21,21
-media-arts-grades-k-to-2,1,arts,unit,7,"Patterns that repeat. How do patterns and repeats help a media piece, and which ",107,116,107,129,22,26
-media-arts-grades-k-to-2,1,arts,unit,8,"A picture-book tale. How can we mix a story, pictures and sound into one piece, ",117,126,132,154,27,31
-media-arts-grades-k-to-2,1,arts,check,8,"Year 1 year-end (week 32, days 127 and 128)",127,127,157,157,32,32
-media-arts-grades-k-to-2,1,arts,respond,8,"Year 1 year-end (week 32, days 127 and 128)",128,128,159,159,32,32
-media-arts-grades-k-to-2,2,arts,unit,9,"Media messages. What messages do media pieces carry, and how do they fit the lif",129,146,2,44,1,9
-media-arts-grades-k-to-2,2,arts,unit,10,"Many ideas, one piece. How many ideas can a team find for one piece, and how do ",147,168,47,99,10,20
-media-arts-grades-k-to-2,2,arts,check,10,"Year 2 mid-year (week 21, days 169 and 170)",169,169,102,102,21,21
-media-arts-grades-k-to-2,2,arts,respond,10,"Year 2 mid-year (week 21, days 169 and 170)",170,170,104,104,21,21
-media-arts-grades-k-to-2,2,arts,unit,11,"Putting it together. How do we put many parts into one whole piece, and how well",171,180,107,129,22,26
-media-arts-grades-k-to-2,2,arts,unit,12,"Our narrated picture scroll. How do we blend a story, art and sound into one sho",181,190,132,154,27,31
-media-arts-grades-k-to-2,2,arts,check,12,"Year 2 year-end (week 32, days 191 and 192)",191,191,157,157,32,32
-media-arts-grades-k-to-2,2,arts,respond,12,"Year 2 year-end (week 32, days 191 and 192)",192,192,159,159,32,32
-music-grades-3-to-5,3,arts,unit,1,"Music for a reason. Why do people choose the music they do, and what in a piece ",1,16,3,40,1,8
-music-grades-3-to-5,3,arts,unit,2,Two ways to play it. How do performers use loudness and speed to show what a pie,17,28,43,70,9,14
-music-grades-3-to-5,3,arts,check,2,"Year 3 mid-year (week 15, days 29 and 30)",29,29,73,73,15,15
-music-grades-3-to-5,3,arts,respond,2,"Year 3 mid-year (week 15, days 29 and 30)",30,30,75,75,15,15
-music-grades-3-to-5,3,arts,unit,3,"Songs with a job. How do composers write down a piece made for a purpose, and ho",31,46,78,115,16,23
-music-grades-3-to-5,3,arts,check,3,"Year 3 year-end (week 24, days 47 and 48)",47,47,118,118,24,24
-music-grades-3-to-5,3,arts,respond,3,"Year 3 year-end (week 24, days 47 and 48)",48,48,120,120,24,24
-music-grades-3-to-5,3,arts,unit,4,"Our class concert. How do we read, rehearse and perform a song so it fits where ",49,64,123,160,25,32
-music-grades-3-to-5,4,arts,unit,5,Music in its setting. How does where and why music is made change how we hear it,65,80,3,40,1,8
-music-grades-3-to-5,4,arts,unit,6,Over the drone. How do harmony and tone color change what a song tells us?,81,92,43,70,9,14
-music-grades-3-to-5,4,arts,check,6,"Year 4 mid-year (week 15, days 93 and 94)",93,93,73,73,15,15
-music-grades-3-to-5,4,arts,respond,6,"Year 4 mid-year (week 15, days 93 and 94)",94,94,75,75,15,15
-music-grades-3-to-5,4,arts,unit,7,"Composer's log. How do composers organize and write down ideas, and how does a p",95,110,78,115,16,23
-music-grades-3-to-5,4,arts,check,7,"Year 4 year-end (week 24, days 111 and 112)",111,111,118,118,24,24
-music-grades-3-to-5,4,arts,respond,7,"Year 4 year-end (week 24, days 111 and 112)",112,112,120,120,24,24
-music-grades-3-to-5,4,arts,unit,8,Fit for the genre. How do we read a piece and perform it the way its genre and s,113,128,123,160,25,32
-music-grades-3-to-5,5,arts,unit,9,Music and history. How do history and culture shape the way music is performed a,129,144,3,40,1,8
-music-grades-3-to-5,5,arts,unit,10,"Chords and character. How do chords, articulation and a piece's history shape th",145,156,43,70,9,14
-music-grades-3-to-5,5,arts,check,10,"Year 5 mid-year (week 15, days 157 and 158)",157,157,73,73,15,15
-music-grades-3-to-5,5,arts,respond,10,"Year 5 mid-year (week 15, days 157 and 158)",158,158,75,75,15,15
-music-grades-3-to-5,5,arts,unit,11,"Well-crafted. How do composers develop an idea and a two-chord harmony, and why ",159,174,78,115,16,23
-music-grades-3-to-5,5,arts,check,11,"Year 5 year-end (week 24, days 175 and 176)",175,175,118,118,24,24
-music-grades-3-to-5,5,arts,respond,11,"Year 5 year-end (week 24, days 175 and 176)",176,176,120,120,24,24
-music-grades-3-to-5,5,arts,unit,12,Our band-year concert. How do we read a piece in standard notation and grow it o,177,192,123,160,25,32
-music-grades-6-to-8,6,arts,unit,1,"How a piece works. How is a piece of music built, and how do its setting and his",1,18,2,44,1,9
-music-grades-6-to-8,6,arts,unit,2,"Our interpretation. How do performers make a piece say what they mean, and how d",19,36,47,89,10,18
-music-grades-6-to-8,6,arts,check,2,"Year 6 mid-year (week 19, days 37 and 38)",37,37,92,92,19,19
-music-grades-6-to-8,6,arts,respond,2,"Year 6 mid-year (week 19, days 37 and 38)",38,38,94,94,19,19
-music-grades-6-to-8,6,arts,unit,3,"AB and ABA. How do composers shape a short piece from start to finish, and how d",39,50,97,124,20,25
-music-grades-6-to-8,6,arts,unit,4,"Ready for the stage. How do we know when our music is ready, and how do performe",51,62,127,154,26,31
-music-grades-6-to-8,6,arts,check,4,"Year 6 year-end (week 32, days 63 and 64)",63,63,157,157,32,32
-music-grades-6-to-8,6,arts,respond,4,"Year 6 year-end (week 32, days 63 and 64)",64,64,159,159,32,32
-music-grades-6-to-8,7,arts,unit,5,"Two pieces, two worlds. How are two contrasting pieces built, and why do musicia",65,82,2,44,1,9
-music-grades-6-to-8,7,arts,unit,6,Two ways to tell it. How do performers give two contrasting pieces their own rea,83,100,47,89,10,18
-music-grades-6-to-8,7,arts,check,6,"Year 7 mid-year (week 19, days 101 and 102)",101,101,92,92,19,19
-music-grades-6-to-8,7,arts,respond,6,"Year 7 mid-year (week 19, days 101 and 102)",102,102,94,94,19,19
-music-grades-6-to-8,7,arts,unit,7,"Theme and variations. How can one idea grow into many over a chord pattern, and ",103,114,97,124,20,25
-music-grades-6-to-8,7,arts,unit,8,"In style. How does a class decide when its music is ready, and what does it mean",115,126,127,154,26,31
-music-grades-6-to-8,7,arts,check,8,"Year 7 year-end (week 32, days 127 and 128)",127,127,157,157,32,32
-music-grades-6-to-8,7,arts,respond,8,"Year 7 year-end (week 32, days 127 and 128)",128,128,159,159,32,32
-music-grades-6-to-8,8,arts,unit,9,"Whole programs. How are contrasting pieces built, how do we read new music at si",129,146,2,44,1,9
-music-grades-6-to-8,8,arts,unit,10,"What a program says. How do performers carry a music's intent, and how can a who",147,164,47,89,10,18
-music-grades-6-to-8,8,arts,check,10,"Year 8 mid-year (week 19, days 165 and 166)",165,165,92,92,19,19
-music-grades-6-to-8,8,arts,respond,10,"Year 8 mid-year (week 19, days 165 and 166)",166,166,94,94,19,19
-music-grades-6-to-8,8,arts,unit,11,"Intro to coda. How do composers build a longer piece with tension and release, a",167,178,97,124,20,25
-music-grades-6-to-8,8,arts,unit,12,"Our closing concert. How do we justify our final choices, and how do we perform ",179,190,127,154,26,31
-music-grades-6-to-8,8,arts,check,12,"Year 8 year-end (week 32, days 191 and 192)",191,191,157,157,32,32
-music-grades-6-to-8,8,arts,respond,12,"Year 8 year-end (week 32, days 191 and 192)",192,192,159,159,32,32
-music-grades-9-to-12,9-12 Level 1,arts,unit,1,"Bridge: reading and writing music. What do we need to read, sing and write music",1,12,1,12,1,3
-music-grades-9-to-12,9-12 Level 1,arts,unit,2,"Sound for a picture or a story. How can a few sounds stand for a mood, an image ",13,48,13,48,3,10
-music-grades-9-to-12,9-12 Level 1,arts,unit,3,How a piece is built. How does a short idea grow into a whole piece in a simple ,49,78,49,78,10,16
-music-grades-9-to-12,9-12 Level 1,arts,check,3,"Level 1 mid-year (week 16, days 79 and 80)",79,79,79,79,16,16
-music-grades-9-to-12,9-12 Level 1,arts,respond,3,"Level 1 mid-year (week 16, days 79 and 80)",80,80,80,80,16,16
-music-grades-9-to-12,9-12 Level 1,arts,unit,4,"What the composer meant. How do a composer's choices carry an aim, and how do we",81,116,81,116,17,24
-music-grades-9-to-12,9-12 Level 1,arts,unit,5,Our first concert. How do we rehearse and share music so it carries its aim to a,117,158,117,158,24,32
-music-grades-9-to-12,9-12 Level 1,arts,check,5,"Level 1 year-end (week 32, days 159 and 160)",159,159,159,159,32,32
-music-grades-9-to-12,9-12 Level 1,arts,respond,5,"Level 1 year-end (week 32, days 159 and 160)",160,160,160,160,32,32
-music-grades-9-to-12,9-12 Level 2,arts,unit,6,"Review and placement. What do we bring from Level 1, and where does each of us s",161,166,1,6,1,2
-music-grades-9-to-12,9-12 Level 2,arts,unit,7,"From a memory, a text or a sound. How can music stand for a memory, a text or a ",167,202,7,42,2,9
-music-grades-9-to-12,9-12 Level 2,arts,unit,8,"Rondo, ternary and the score. How do composers bring an idea back, and what does",203,238,43,78,9,16
-music-grades-9-to-12,9-12 Level 2,arts,check,8,"Level 2 mid-year (week 16, days 239 and 240)",239,239,79,79,16,16
-music-grades-9-to-12,9-12 Level 2,arts,respond,8,"Level 2 mid-year (week 16, days 239 and 240)",240,240,80,80,16,16
-music-grades-9-to-12,9-12 Level 2,arts,unit,9,Function and setting. How do a work's function and setting support what it means,241,276,81,116,17,24
-music-grades-9-to-12,9-12 Level 2,arts,unit,10,"Rehearse for an audience. How do style and history shape a rehearsal, and how ha",277,318,117,158,24,32
-music-grades-9-to-12,9-12 Level 2,arts,check,10,"Level 2 year-end (week 32, days 319 and 320)",319,319,159,159,32,32
-music-grades-9-to-12,9-12 Level 2,arts,respond,10,"Level 2 year-end (week 32, days 319 and 320)",320,320,160,160,32,32
-music-grades-9-to-12,9-12 Level 3,arts,unit,11,"Review and placement. What do we bring from Level 2, and where does each of us s",321,326,1,6,1,2
-music-grades-9-to-12,9-12 Level 3,arts,unit,12,"An abstract idea in sound. How can music stand for an idea that has no picture, ",327,362,7,42,2,9
-music-grades-9-to-12,9-12 Level 3,arts,unit,13,"Complex forms. How do composers build a long piece, and how does our own extende",363,398,43,78,9,16
-music-grades-9-to-12,9-12 Level 3,arts,check,13,"Level 3 mid-year (week 16, days 399 and 400)",399,399,79,79,16,16
-music-grades-9-to-12,9-12 Level 3,arts,respond,13,"Level 3 mid-year (week 16, days 399 and 400)",400,400,80,80,16,16
-music-grades-9-to-12,9-12 Level 3,arts,unit,14,"Two readings of one work. When two people hear a work differently, how do we def",401,436,81,116,17,24
-music-grades-9-to-12,9-12 Level 3,arts,unit,15,"Music for many audiences. How does one piece come across to different audiences,",437,478,117,158,24,32
-music-grades-9-to-12,9-12 Level 3,arts,check,15,"Level 3 year-end (week 32, days 479 and 480)",479,479,159,159,32,32
-music-grades-9-to-12,9-12 Level 3,arts,respond,15,"Level 3 year-end (week 32, days 479 and 480)",480,480,160,160,32,32
-music-grades-9-to-12,9-12 Level 4,arts,unit,16,"The portfolio. What do I want to compose, and how will I know it is finished?",481,536,1,56,1,12
-music-grades-9-to-12,9-12 Level 4,arts,unit,17,The critic's notebook. How do we write about music so a reader hears what we hea,537,558,57,78,12,16
-music-grades-9-to-12,9-12 Level 4,arts,check,17,"Level 4 mid-year (week 16, days 559 and 560)",559,559,79,79,16,16
-music-grades-9-to-12,9-12 Level 4,arts,respond,17,"Level 4 mid-year (week 16, days 559 and 560)",560,560,80,80,16,16
-music-grades-9-to-12,9-12 Level 4,arts,unit,18,"Capstone: music and the world. How does my music connect to another art, another",561,592,81,112,17,23
-music-grades-9-to-12,9-12 Level 4,arts,unit,19,"The program. How do I plan, rehearse and share a program that carries my music t",593,638,113,158,23,32
-music-grades-9-to-12,9-12 Level 4,arts,check,19,"Level 4 year-end (week 32, days 639 and 640)",639,639,159,159,32,32
-music-grades-9-to-12,9-12 Level 4,arts,respond,19,"Level 4 year-end (week 32, days 639 and 640)",640,640,160,160,32,32
-music-grades-k-to-2,K,arts,unit,1,"Beat, high and low. What can we hear in music, and what does music go with?",1,18,3,45,1,9
-music-grades-k-to-2,K,arts,unit,2,"Loud and soft, fast and slow. How do singers and players show what a song means,",19,36,48,90,10,18
-music-grades-k-to-2,K,arts,check,2,"Year K mid-year (week 19, days 37 and 38)",37,37,93,93,19,19
-music-grades-k-to-2,K,arts,respond,2,"Year K mid-year (week 19, days 37 and 38)",38,38,95,95,19,19
-music-grades-k-to-2,K,arts,unit,3,"Making up music. How do musicians make up a new idea, and how can we keep it?",39,48,98,120,20,24
-music-grades-k-to-2,K,arts,check,3,"Year K year-end (week 25, days 49 and 50)",49,49,123,123,25,25
-music-grades-k-to-2,K,arts,respond,3,"Year K year-end (week 25, days 49 and 50)",50,50,125,125,25,25
-music-grades-k-to-2,K,arts,unit,4,"Our first concert. How do musicians make their music better, and how do we play ",51,64,128,160,26,32
-music-grades-k-to-2,1,arts,unit,5,Beat and tune around the world. What jobs do beat and tune do in music from diff,65,80,3,40,1,8
-music-grades-k-to-2,1,arts,unit,6,"Two ways to sing it. How do loudness and speed change what a song means, and how",81,96,43,80,9,16
-music-grades-k-to-2,1,arts,check,6,"Year 1 mid-year (week 17, days 97 and 98)",97,97,83,83,17,17
-music-grades-k-to-2,1,arts,respond,6,"Year 1 mid-year (week 17, days 97 and 98)",98,98,85,85,17,17
-music-grades-k-to-2,1,arts,unit,7,"Reply phrases. How do musicians answer a musical question, and how can we write ",99,112,88,120,18,24
-music-grades-k-to-2,1,arts,check,7,"Year 1 year-end (week 25, days 113 and 114)",113,113,123,123,25,25
-music-grades-k-to-2,1,arts,respond,7,"Year 1 year-end (week 25, days 113 and 114)",114,114,125,125,25,25
-music-grades-k-to-2,1,arts,unit,8,"Songs for the day. How do musicians practice a hard part, and how do we fit a so",115,128,128,160,26,32
-music-grades-k-to-2,2,arts,unit,9,"Major or minor, twos or threes. How can we tell a song's tonality and its meter,",129,144,3,40,1,8
-music-grades-k-to-2,2,arts,unit,10,How performers show meaning. How do music makers plan sounds to show what they m,145,160,43,80,9,16
-music-grades-k-to-2,2,arts,check,10,"Year 2 mid-year (week 17, days 161 and 162)",161,161,83,83,17,17
-music-grades-k-to-2,2,arts,respond,10,"Year 2 mid-year (week 17, days 161 and 162)",162,162,85,85,17,17
-music-grades-k-to-2,2,arts,unit,11,"Patterns into a piece. How do musicians build a piece from patterns, and how do ",163,176,88,120,18,24
-music-grades-k-to-2,2,arts,check,11,"Year 2 year-end (week 25, days 177 and 178)",177,177,123,123,25,25
-music-grades-k-to-2,2,arts,respond,11,"Year 2 year-end (week 25, days 177 and 178)",178,178,125,125,25,25
-music-grades-k-to-2,2,arts,unit,12,"Our morning concert. How do we judge a performance and make it better, and how d",179,192,128,160,26,32
+media-2,10,arts,unit,1,One True Minute. What is the difference between true and fair?,1,14,81,94,17,19
+media-2,10,arts,unit,2,Someone Else's Story. Who gets to say what this story means?,15,31,95,111,19,23
+media-2,10,arts,check,2,Mid-course check,32,32,112,112,23,23
+media-2,10,arts,respond,2,Mid-course check,33,33,113,113,23,23
+media-2,10,arts,unit,3,Where Are We? Can I build a place you can walk through with your eyes shut?,34,48,114,128,23,26
+media-2,10,arts,unit,4,"An Answer. What has already been said about this, and what is missing?",49,60,129,140,26,28
+media-2,10,arts,unit,5,Deliver It. Does it still work when I am not in the room?,61,76,141,156,29,32
+media-2,10,arts,check,5,End check,77,78,157,158,32,32
+media-2,10,arts,respond,5,End check,79,80,159,160,32,32
+media-studio-1,6,arts,unit,1,"Ask, Then Aim. Whose picture is it, and how do I get the one I planned?",1,9,1,9,1,2
+media-studio-1,6,arts,unit,2,Take It Apart. How did that clip make me feel something?,10,15,10,15,2,3
+media-studio-1,6,arts,unit,3,"One Action, No Words. Can a new student who shares no language with us follow ou",16,24,16,24,4,5
+media-studio-1,6,arts,unit,4,"Slow, Fast, Hold. How does a coin look as if it is in a hurry?",25,28,25,28,5,6
+media-studio-1,6,arts,unit,5,A Minute About a Place. What would the person who knows this place say we got wr,29,38,29,38,6,8
+media-studio-1,6,arts,check,5,End check,39,39,39,39,8,8
+media-studio-1,6,arts,respond,5,End check,40,40,40,40,8,8
+media-studio-2,7,arts,unit,1,"A Thing This School Keeps. What is that object by the office, and who knows why ",1,12,1,12,1,3
+media-studio-2,7,arts,unit,2,Hold Your Breath. How do you make people lean forward when nothing dangerous hap,13,20,13,20,3,4
+media-studio-2,7,arts,unit,3,Fair or Not? When does changing a picture turn into telling a lie?,21,26,21,26,5,6
+media-studio-2,7,arts,unit,4,Made With. What would someone who lives it want this film to say?,27,38,27,38,6,8
+media-studio-2,7,arts,check,4,End check,39,39,39,39,8,8
+media-studio-2,7,arts,respond,4,End check,40,40,40,40,8,8
+media-studio-3,8,arts,unit,1,Lost and Found. Can a glove from the lost box find its own way home?,1,10,1,10,1,2
+media-studio-3,8,arts,unit,2,Where Did This Come From? How would I know if this picture is what it says it is,11,16,11,16,3,4
+media-studio-3,8,arts,unit,3,"What You Can't See. What is behind the door, if all we have is its sound?",17,23,17,23,4,5
+media-studio-3,8,arts,unit,4,It Changed Its Mind. How can a paper bag look as if it is thinking?,24,30,24,30,5,6
+media-studio-3,8,arts,unit,5,You Choose. Can I let you steer my story and still finish it?,31,38,31,38,7,8
+media-studio-3,8,arts,check,5,End check,39,39,39,39,8,8
+media-studio-3,8,arts,respond,5,End check,40,40,40,40,8,8
+music-2,10,arts,unit,1,Speak the Same Language. How do four people who learned music four different way,1,14,81,94,17,19
+music-2,10,arts,unit,2,Ten Minutes and One Spot. Why did an hour of practice change nothing?,15,22,95,102,19,21
+music-2,10,arts,unit,3,A Lead Sheet a Stranger Can Play. Could someone play this if I never said a word,23,36,103,116,21,24
+music-2,10,arts,check,3,Mid-course check,37,37,117,117,24,24
+music-2,10,arts,respond,3,Mid-course check,38,38,118,118,24,24
+music-2,10,arts,unit,4,Who Plays When. What happens when you take the best player out for eight bars?,39,56,119,136,24,28
+music-2,10,arts,unit,5,"For These People, in This Place. Who is coming, and what do they need from us?",57,76,137,156,28,32
+music-2,10,arts,check,5,End check,77,78,157,158,32,32
+music-2,10,arts,respond,5,End check,79,80,159,160,32,32
+music-grade-1,1,arts,unit,1,Slow and Quick. How should our class travel down the hall?,1,6,5,30,1,6
+music-grade-1,1,arts,unit,2,A Songbook in Our Heads. How many songs can we carry with no book?,7,13,35,65,7,13
+music-grade-1,1,arts,unit,3,What Is This Song For? Which song fits this moment?,14,19,70,95,14,19
+music-grade-1,1,arts,unit,4,Write It So a Friend Can Play It. Can my marks make someone else play my idea?,20,26,100,130,20,26
+music-grade-1,1,arts,unit,5,Everybody's Marks. What if our friend has never met us?,27,30,135,150,27,30
+music-grade-1,1,arts,check,5,Year-end check,31,31,155,155,31,31
+music-grade-1,1,arts,respond,5,Year-end check,32,32,160,160,32,32
+music-grade-2,2,arts,unit,1,Beat Keepers and Word Clappers. Can our class do two things at once and stay tog,1,7,5,35,1,7
+music-grade-2,2,arts,unit,2,Secret Messages in Rhythm. Can we send a message with no words and no sound?,8,15,40,75,8,15
+music-grade-2,2,arts,unit,3,What Comes Back? How do you know when to join in?,16,22,80,110,16,22
+music-grade-2,2,arts,unit,4,The Same Way Twice. Can our class have a signal nobody else has?,23,30,115,150,23,30
+music-grade-2,2,arts,check,4,Year-end check,31,31,155,155,31,31
+music-grade-2,2,arts,respond,4,Year-end check,32,32,160,160,32,32
+music-grade-3,3,arts,unit,1,Hold On to Your Part. How do you keep your part when the person next to you has ,1,8,5,40,1,8
+music-grade-3,3,arts,unit,2,How Did They Do That? How does a player make you feel something without telling ,9,14,45,70,9,14
+music-grade-3,3,arts,unit,3,Three Notes on a Page. Can someone who was not here play our song?,15,22,75,110,15,22
+music-grade-3,3,arts,unit,4,A Tune That Is Mine. What should this place sound like?,23,30,115,150,23,30
+music-grade-3,3,arts,check,4,Year-end check,31,31,155,155,31,31
+music-grade-3,3,arts,respond,4,Year-end check,32,32,160,160,32,32
+music-grade-4,4,arts,unit,1,"One Finger, One Song. How little do you need to know to play a whole song?",1,10,5,50,1,10
+music-grade-4,4,arts,unit,2,Whose Music Is This? What changes when you know who made it?,11,16,55,80,11,16
+music-grade-4,4,arts,unit,3,Round and Round. How can one song keep itself company?,17,23,85,115,17,23
+music-grade-4,4,arts,unit,4,"Read It, Then Make It Up. What does the page tell you, and what does it leave to",24,30,120,150,24,30
+music-grade-4,4,arts,check,4,Year-end check,31,31,155,155,31,31
+music-grade-4,4,arts,respond,4,Year-end check,32,32,160,160,32,32
+music-grade-5,5,arts,unit,1,The Strum That Never Stops. What do you do when your fingers are late?,1,8,5,40,1,8
+music-grade-5,5,arts,unit,2,"Good, or Just My Favorite? Which piece should open our school's big day?",9,14,45,70,9,14
+music-grade-5,5,arts,unit,3,Two Songs at Once. How can two songs both be heard?,15,21,75,105,15,21
+music-grade-5,5,arts,unit,4,A Song for Somebody Younger. What would you sing to a child on the first day?,22,30,110,150,22,30
+music-grade-5,5,arts,check,4,Year-end check,31,31,155,155,31,31
+music-grade-5,5,arts,respond,4,Year-end check,32,32,160,160,32,32
+music-kindergarten,K,arts,unit,1,The Class Beat. How can a whole room move together?,1,7,5,35,1,7
+music-kindergarten,K,arts,unit,2,My Singing Voice. What can my voice do?,8,15,40,75,8,15
+music-kindergarten,K,arts,unit,3,"Loud, Quiet, Fast, Slow. What music does this moment need?",16,23,80,115,16,23
+music-kindergarten,K,arts,unit,4,Sound Pictures. Can a picture tell us what to sing?,24,30,120,150,24,30
+music-kindergarten,K,arts,check,4,Year-end check,31,31,155,155,31,31
+music-kindergarten,K,arts,respond,4,Year-end check,32,32,160,160,32,32
+music-production,9,arts,unit,1,Three Things at Once. How many sounds does it take before it feels like music?,1,13,1,13,1,3
+music-production,9,arts,unit,2,How Did They Do That? What are you hearing that you never noticed?,14,21,14,21,3,5
+music-production,9,arts,unit,3,Whose Bass Line Is It? When does borrowing need a yes?,22,30,22,30,5,6
+music-production,9,arts,check,3,Mid-course check,31,31,31,31,7,7
+music-production,9,arts,respond,3,Mid-course check,32,32,32,32,7,7
+music-production,9,arts,unit,4,Take Things Out. Why does it get bigger when I remove something?,33,44,33,44,7,9
+music-production,9,arts,unit,5,The Whole Thing. Can a stranger hear every part I put in?,45,62,45,62,9,13
+music-production,9,arts,unit,6,"Same Track, Two Rooms. Why does it sound fine here and wrong over there?",63,76,63,76,13,16
+music-production,9,arts,check,6,End check,77,78,77,78,16,16
+music-production,9,arts,respond,6,End check,79,80,79,80,16,16
+music-studio-1,6,arts,unit,1,Start the Band. Can three people sound like a band with no instruments?,1,9,1,9,1,2
+music-studio-1,6,arts,unit,2,"Inside a Song. Whose song is this, and how is it built?",10,16,10,16,2,4
+music-studio-1,6,arts,unit,3,"One Song, Everybody In. What does your part add that no one else's does?",17,28,17,28,4,6
+music-studio-1,6,arts,unit,4,Hold Music. Could you make something a stranger would not mind hearing twenty ti,29,38,29,38,6,8
+music-studio-1,6,arts,check,4,End check,39,39,39,39,8,8
+music-studio-1,6,arts,respond,4,End check,40,40,40,40,8,8
+music-studio-2,7,arts,unit,1,Back in the Band. How do you make room for new players and still sound like us?,1,8,1,8,1,2
+music-studio-2,7,arts,unit,2,The Off-Beat. Why does your body move when the note is not on the beat?,9,17,9,17,2,4
+music-studio-2,7,arts,unit,3,How a Style Moved. What does a sound carry when people move?,18,23,18,23,4,5
+music-studio-2,7,arts,unit,4,Can Someone Else Play It? What has to be on the page when you are not in the roo,24,30,24,30,5,6
+music-studio-2,7,arts,unit,5,"Verse, Then Chorus. How do you make people wait for the good part?",31,38,31,38,7,8
+music-studio-2,7,arts,check,5,End check,39,39,39,39,8,8
+music-studio-2,7,arts,respond,5,End check,40,40,40,40,8,8
+music-studio-3,8,arts,unit,1,Everyone Gets a Part. How can a hard part and an easy part belong to the same so,1,8,1,8,1,2
+music-studio-3,8,arts,unit,2,Two Big Beats. Can one song dance two different ways?,9,16,9,16,2,4
+music-studio-3,8,arts,unit,3,What Is the Music Doing to This Scene? Would you believe this scene with the sou,17,22,17,22,4,5
+music-studio-3,8,arts,unit,4,Tune on Top. How do you play so someone else sounds good?,23,29,23,29,5,6
+music-studio-3,8,arts,unit,5,A Tune People Remember. What will someone still be humming tomorrow?,30,38,30,38,6,8
+music-studio-3,8,arts,check,5,End check,39,39,39,39,8,8
+music-studio-3,8,arts,respond,5,End check,40,40,40,40,8,8
+photography,9,arts,unit,1,Before the Camera. When has someone really said yes?,1,5,1,5,1,1
+photography,9,arts,unit,2,Make Them Look There. Why does everyone look at the wrong thing in my picture?,6,15,6,15,2,3
+photography,9,arts,unit,3,Read a Picture Story. What do these pictures say that no single one says?,16,21,16,21,4,5
+photography,9,arts,unit,4,For Someone Who Was Not There. Can one person I name understand this without me ,22,28,22,28,5,6
+photography,9,arts,check,4,Mid-course check,29,29,29,29,6,6
+photography,9,arts,respond,4,Mid-course check,30,30,30,30,6,6
+photography,9,arts,unit,5,"Five Pictures, One Idea. What makes five pictures belong together?",31,44,31,44,7,9
+photography,9,arts,unit,6,Where It Changes. When should a pattern break?,45,64,45,64,9,13
+photography,9,arts,unit,7,A Book You Can Hold. What happens to my pictures when someone turns the pages?,65,76,65,76,13,16
+photography,9,arts,check,7,End check,77,78,77,78,16,16
+photography,9,arts,respond,7,End check,79,80,79,80,16,16
 physical-education-grades-3-to-5,3,physical-education,unit,1,"Warm up, move safe. How do I get my body ready, stay safe when the game keeps ch",1,11,2,22,1,5
 physical-education-grades-3-to-5,3,physical-education,unit,2,"Throw, roll, catch. What are the key parts of a good throw, and how do I use the",12,22,24,44,5,9
 physical-education-grades-3-to-5,3,physical-education,unit,3,"Jump, land, balance, roll. How do I land softly, hold a balance on different bod",23,32,46,64,10,13
@@ -1424,6 +1354,24 @@ physics,11,science,unit,9,The restless Earth (weeks 26 to 29). Anchor: the floor
 physics,11,science,unit,10,"Older than Earth (weeks 30 to 31). Anchor: a selected, sourced age table of anci",146,155,146,155,30,31
 physics,11,science,check,10,"Course-level check 3, year-end",156,158,156,158,32,32
 physics,11,science,respond,10,"Course-level check 3, year-end",159,160,159,160,32,32
+play-an-instrument,9,arts,unit,1,The First Whole Song. How soon can you play something from start to end?,1,15,1,15,1,3
+play-an-instrument,9,arts,unit,2,The Page and the Plan. Why does an hour of practice sometimes do nothing?,16,27,16,27,4,6
+play-an-instrument,9,arts,unit,3,Eight Bars of My Own. What do you play when nobody has told you what to play?,28,33,28,33,6,7
+play-an-instrument,9,arts,unit,4,One Player Who Sounds Like Two. How can two hands sound like three people?,34,42,34,42,7,9
+play-an-instrument,9,arts,check,4,Mid-course check,43,43,43,43,9,9
+play-an-instrument,9,arts,respond,4,Mid-course check,44,44,44,44,9,9
+play-an-instrument,9,arts,unit,5,A Set of Three. What three songs would you play for someone you care about?,45,76,45,76,9,16
+play-an-instrument,9,arts,check,5,End check,77,78,77,78,16,16
+play-an-instrument,9,arts,respond,5,End check,79,80,79,80,16,16
+portfolio-year,10-12,arts,unit,1,What Do I Keep Coming Back To? What am I curious enough about to stay with for h,1,8,3,20,1,4
+portfolio-year,10-12,arts,unit,2,The First Half. What does the work teach me that the plan did not know?,9,22,23,55,5,11
+portfolio-year,10-12,arts,check,2,Middle check,23,23,58,58,12,12
+portfolio-year,10-12,arts,respond,2,Middle check,24,24,60,60,12,12
+portfolio-year,10-12,arts,unit,3,"The Second Half. Do I go further in, or turn?",25,37,63,93,13,19
+portfolio-year,10-12,arts,unit,4,"Keep, Change, Cut. What does the work say when I take away the piece I love most",38,42,95,105,19,21
+portfolio-year,10-12,arts,unit,5,The Doors Open. What do I want people to do when they meet this?,43,46,108,115,22,23
+portfolio-year,10-12,arts,check,5,End check,47,47,118,118,24,24
+portfolio-year,10-12,arts,respond,5,End check,48,48,120,120,24,24
 precalculus,12,math,unit,1,Functions as one toolkit: Can one set of questions describe every function we ha,1,16,1,16,1,4
 precalculus,12,math,unit,2,"Polynomial and rational functions, all their zeros: How can we be sure we have f",17,32,17,32,4,7
 precalculus,12,math,unit,3,"Logarithms as inverses, and growth models: Which model fits a set of growth data",33,46,33,46,7,10
@@ -1460,6 +1408,16 @@ psychology,12,social-studies,unit,15,Psychological disorders. How do psychologis
 psychology,12,social-studies,unit,16,"Treatment and getting help. What treatments work, and how does a person find hel",151,158,151,158,31,32
 psychology,12,social-studies,check,16,"2, year-end",159,159,159,159,32,32
 psychology,12,social-studies,respond,16,"2, year-end",160,160,160,160,32,32
+putting-on-a-show,9,arts,unit,1,Company Rules. What does a company agree before anyone learns a line?,1,4,1,4,1,1
+putting-on-a-show,9,arts,unit,2,A Rumor at the Fair. How does a small remark become a murder by the end of the p,5,10,5,10,1,2
+putting-on-a-show,9,arts,unit,3,The Worst Seat in the House. How do I make sure the person in the worst seat see,11,18,11,18,3,4
+putting-on-a-show,9,arts,unit,4,"Why This Play, Why Then? What did this play mean to the first people who saw it,",19,26,19,26,4,6
+putting-on-a-show,9,arts,check,4,Mid-course check,27,27,27,27,6,6
+putting-on-a-show,9,arts,respond,4,Mid-course check,28,28,28,28,6,6
+putting-on-a-show,9,arts,unit,5,"Building It Together. What does your job need from mine, and by when?",29,51,29,51,6,11
+putting-on-a-show,9,arts,unit,6,Opening Night. How do we keep it alive after we know it by heart?,52,74,52,74,11,15
+putting-on-a-show,9,arts,check,6,End check,75,78,75,78,15,16
+putting-on-a-show,9,arts,respond,6,End check,79,80,79,80,16,16
 science-grade-1,1,science,unit,1,"Sun, moon and stars. Why is our shadow stick's shadow on one side in the morning",1,8,3,18,1,4
 science-grade-1,1,science,unit,8,"Daylight and the seasons. Is it light or dark at 5:30 in the evening, and will s",9,9,19,19,4,4
 science-grade-1,1,science,unit,2,"Parts that help. How does a tree stay standing in a storm, and can we copy it to",10,21,20,43,4,9
@@ -1560,6 +1518,30 @@ science-kindergarten,K,science,unit,5,Sunlight warms. Why is the slide in the su
 science-kindergarten,K,science,unit,6,"Caring for our place. Where does the litter in our schoolyard come from, and wha",55,61,125,139,25,28
 science-kindergarten,K,science,check,6,"Course-level check, year-end",62,63,141,143,29,29
 science-kindergarten,K,science,respond,6,"Course-level check, year-end",64,64,145,145,29,29
+sculpture-and-mixed-media,9,arts,unit,1,"Add, Take Away, Join. What changes when I build by adding, by removing or by joi",1,16,1,16,1,4
+sculpture-and-mixed-media,9,arts,unit,2,Walk Around It. How do I judge a form that has no front?,17,22,17,22,4,5
+sculpture-and-mixed-media,9,arts,unit,3,What the Pile Suggests. Can the material have the idea first?,23,30,23,30,5,6
+sculpture-and-mixed-media,9,arts,check,3,Mid-course check,31,31,31,31,7,7
+sculpture-and-mixed-media,9,arts,respond,3,Mid-course check,32,32,32,32,7,7
+sculpture-and-mixed-media,9,arts,unit,4,Made for Right Here. What does this place need that would fit nowhere else?,33,52,33,52,7,11
+sculpture-and-mixed-media,9,arts,unit,5,Please Touch. What happens to it when I am not there?,53,76,53,76,11,16
+sculpture-and-mixed-media,9,arts,check,5,End check,77,78,77,78,16,16
+sculpture-and-mixed-media,9,arts,respond,5,End check,79,80,79,80,16,16
+short-film,9,arts,unit,1,Five Still Shots. What does a place tell you when nobody explains it?,1,10,1,10,1,2
+short-film,9,arts,unit,2,A Scene a Stranger Can Follow. Can someone who was not there tell me what happen,11,22,11,22,3,5
+short-film,9,arts,unit,3,Close Your Eyes. Can you follow my scene with your eyes shut?,23,29,23,29,5,6
+short-film,9,arts,unit,4,Finished by the Bell. What can we really make with who and what is here today?,30,36,30,36,6,8
+short-film,9,arts,check,4,Mid-course check,37,37,37,37,8,8
+short-film,9,arts,respond,4,Mid-course check,38,38,38,38,8,8
+short-film,9,arts,unit,5,Cut It by a Third. What is left when I take out everything I say twice?,39,51,39,51,8,11
+short-film,9,arts,unit,6,The Film. What do we want them to feel in the last ten seconds?,52,76,52,76,11,16
+short-film,9,arts,check,6,End check,77,78,77,78,16,16
+short-film,9,arts,respond,6,End check,79,80,79,80,16,16
+sing-together,9,arts,unit,1,"A Voice That Fits Today. What if you were never a bad singer, only singing in th",1,6,5,30,1,6
+sing-together,9,arts,unit,2,"One Song, One Breath. Who decides when a group begins?",7,12,35,60,7,12
+sing-together,9,arts,unit,3,Hold Your Own. Can you stay yourself while someone else sings something differen,13,18,65,90,13,18
+sing-together,9,arts,check,3,End check,19,19,95,95,19,19
+sing-together,9,arts,respond,3,End check,20,20,100,100,20,20
 social-and-emotional-learning-grades-3-to-5,3,sel,unit,1,"Think, feel, do. What can I do between a big feeling and what I do next?",1,11,2,27,1,6
 social-and-emotional-learning-grades-3-to-5,3,sel,unit,2,"Who I am and what I bring. What makes up who a person is, and what does each per",12,19,29,47,6,10
 social-and-emotional-learning-grades-3-to-5,3,sel,check,2,"Grade 3 mid-year check (session 20, week 10; respond session 21, week 11)",20,20,49,49,10,10
@@ -1769,6 +1751,16 @@ social-studies-kindergarten,K,social-studies,unit,5,Days we remember. Why do we 
 social-studies-kindergarten,K,social-studies,unit,6,Work and trade. Why do people work?,52,61,122,145,25,29
 social-studies-kindergarten,K,social-studies,check,6,"2, year-end",62,63,146,148,30,30
 social-studies-kindergarten,K,social-studies,respond,6,"2, year-end",64,64,150,150,30,30
+songwriting,9,arts,unit,1,"Finished by Friday Week. What if it only has to be finished, not good?",1,12,1,12,1,3
+songwriting,9,arts,unit,2,What Most People Miss. How does a cheerful tune carry a sad fact?,13,21,13,21,3,5
+songwriting,9,arts,unit,3,Answer Back. How do you argue with a song by writing one?,22,30,22,30,5,6
+songwriting,9,arts,check,3,Mid-course check,31,31,31,31,7,7
+songwriting,9,arts,respond,3,Mid-course check,32,32,32,32,7,7
+songwriting,9,arts,unit,4,Three Rough Songs. Which one do they still hum on Monday?,33,46,33,46,7,10
+songwriting,9,arts,unit,5,Make the Strongest One Work. What is the song still not doing?,47,64,47,64,10,13
+songwriting,9,arts,unit,6,A Song Someone Needs. What would this song be for?,65,76,65,76,13,16
+songwriting,9,arts,check,6,End check,77,78,77,78,16,16
+songwriting,9,arts,respond,6,End check,79,80,79,80,16,16
 statistics,12,math,unit,1,"Describing one variable: What does a whole set of data look like, and where does",1,17,1,17,1,4
 statistics,12,math,unit,2,"Two quantitative variables: When one quantity changes with another, how well can",18,30,18,30,4,6
 statistics,12,math,unit,3,Producing data: samples and experiments: How do the ways we gather data decide w,31,43,31,43,7,9
@@ -1788,114 +1780,33 @@ statistics,12,math,unit,9,Counts in categories and regression slopes: Are two ca
 statistics,12,math,check,9,Check 3 (weeks 30 to 31),149,150,149,150,30,30
 statistics,12,math,respond,9,Check 3 (weeks 30 to 31),151,151,151,151,31,31
 statistics,12,math,unit,10,"The investigation: Can we answer a question of our own with data, and say how su",152,160,152,160,31,32
-theater-grades-3-to-5,3,arts,unit,1,"Characters out of nothing. How do actors invent a whole scene with no script, an",1,16,3,40,1,8
-theater-grades-3-to-5,3,arts,unit,2,"The actor's tools. How do actors use body, voice and mind to make a character, a",17,32,43,80,9,16
-theater-grades-3-to-5,3,arts,check,2,"Year 3 mid-year (week 17, days 33 and 34)",33,33,83,83,17,17
-theater-grades-3-to-5,3,arts,respond,2,"Year 3 mid-year (week 17, days 33 and 34)",34,34,85,85,17,17
-theater-grades-3-to-5,3,arts,unit,3,"Dressing the story. How do costumes, props and sets fit a story's world, and how",35,52,88,130,18,26
-theater-grades-3-to-5,3,arts,check,3,"Year 3 year-end (week 27, days 53 and 54)",53,53,133,133,27,27
-theater-grades-3-to-5,3,arts,respond,3,"Year 3 year-end (week 27, days 53 and 54)",54,54,135,135,27,27
-theater-grades-3-to-5,3,arts,unit,4,"From page to stage. How does a written story become a play, and how does an audi",55,64,138,160,28,32
-theater-grades-3-to-5,4,arts,unit,5,"Who, where, when. How do the given circumstances change every idea, and what job",65,80,3,40,1,8
-theater-grades-3-to-5,4,arts,unit,6,"Walks and faces. How does a character's walk tell us who they are, and what do f",81,96,43,80,9,16
-theater-grades-3-to-5,4,arts,check,6,"Year 4 mid-year (week 17, days 97 and 98)",97,97,83,83,17,17
-theater-grades-3-to-5,4,arts,respond,6,"Year 4 mid-year (week 17, days 97 and 98)",98,98,85,85,17,17
-theater-grades-3-to-5,4,arts,unit,7,"Light, sound and point of view. How do lights and sound serve a story, and whose",99,114,88,125,18,25
-theater-grades-3-to-5,4,arts,check,7,"Year 4 year-end (week 26, days 115 and 116)",115,115,128,128,26,26
-theater-grades-3-to-5,4,arts,respond,7,"Year 4 year-end (week 26, days 115 and 116)",116,116,130,130,26,26
-theater-grades-3-to-5,4,arts,unit,8,"Endings and eras. How does changing a choice change the ending, and how have peo",117,128,133,160,27,32
-theater-grades-3-to-5,5,arts,unit,9,Inside the character. How does what a character thinks inside change what they d,129,144,3,40,1,8
-theater-grades-3-to-5,5,arts,unit,10,"Breath, stance and meaning. How does the body carry meaning, and how do we back ",145,162,43,85,9,17
-theater-grades-3-to-5,5,arts,check,10,"Year 5 mid-year (week 18, days 163 and 164)",163,163,88,88,18,18
-theater-grades-3-to-5,5,arts,respond,10,"Year 5 mid-year (week 18, days 163 and 164)",164,164,90,90,18,18
-theater-grades-3-to-5,5,arts,unit,11,"Theater for a cause. How do people make theater about the problems they face, an",165,180,93,130,19,26
-theater-grades-3-to-5,5,arts,check,11,"Year 5 year-end (week 27, days 181 and 182)",181,181,133,133,27,27
-theater-grades-3-to-5,5,arts,respond,11,"Year 5 year-end (week 27, days 181 and 182)",182,182,135,135,27,27
-theater-grades-3-to-5,5,arts,unit,12,"Same story, new eyes. How do different cultures tell the same story, and how do ",183,192,138,160,28,32
-theater-grades-6-to-8,6,arts,unit,1,"Who is this character? How do actors build a character from a scene's clues, and",1,18,3,45,1,9
-theater-grades-6-to-8,6,arts,unit,2,"One servant, two masters. How can a company solve a staging problem, and what ch",19,32,48,80,10,16
-theater-grades-6-to-8,6,arts,check,2,"Year 6 mid-year (week 17, days 33 and 34)",33,33,83,83,17,17
-theater-grades-6-to-8,6,arts,respond,2,"Year 6 mid-year (week 17, days 33 and 34)",34,34,85,85,17,17
-theater-grades-6-to-8,6,arts,unit,3,"Designing the scene. How do light, sound, set and costume help tell a story, and",35,48,88,120,18,24
-theater-grades-6-to-8,6,arts,unit,4,"Our shared story. How can a devised scene voice a problem many people share, and",49,62,123,155,25,31
-theater-grades-6-to-8,6,arts,check,4,"Year 6 year-end (week 32, days 63 and 64)",63,63,158,158,32,32
-theater-grades-6-to-8,6,arts,respond,4,"Year 6 year-end (week 32, days 63 and 64)",64,64,160,160,32,32
-theater-grades-6-to-8,7,arts,unit,5,What does the character want? How does a character's goal change the way an acto,65,82,3,45,1,9
-theater-grades-6-to-8,7,arts,unit,6,"The lost ring. How might a playwright have pictured his play's first staging, an",83,96,48,80,10,16
-theater-grades-6-to-8,7,arts,check,6,"Year 7 mid-year (week 17, days 97 and 98)",97,97,83,83,17,17
-theater-grades-6-to-8,7,arts,respond,6,"Year 7 mid-year (week 17, days 97 and 98)",98,98,85,85,17,17
-theater-grades-6-to-8,7,arts,unit,7,"Stage magic. How do set, light, sound and costume work together on an audience's",99,112,88,120,18,24
-theater-grades-6-to-8,7,arts,unit,8,"Weaving our voices. How can one piece hold many voices from a community, and how",113,126,123,155,25,31
-theater-grades-6-to-8,7,arts,check,8,"Year 7 year-end (week 32, days 127 and 128)",127,127,158,158,32,32
-theater-grades-6-to-8,7,arts,respond,8,"Year 7 year-end (week 32, days 127 and 128)",128,128,160,160,32,32
-theater-grades-6-to-8,8,arts,unit,9,"Tactics. How does a character get past an obstacle, and how do we judge an actor",129,146,3,45,1,9
-theater-grades-6-to-8,8,arts,unit,10,"The chalk circle. How does one story change from one production to another, and ",147,160,48,80,10,16
-theater-grades-6-to-8,8,arts,check,10,"Year 8 mid-year (week 17, days 161 and 162)",161,161,83,83,17,17
-theater-grades-6-to-8,8,arts,respond,10,"Year 8 mid-year (week 17, days 161 and 162)",162,162,85,85,17,17
-theater-grades-6-to-8,8,arts,unit,11,"The room is the stage. How does the place where a show happens shape its design,",163,176,88,120,18,24
-theater-grades-6-to-8,8,arts,unit,12,Theater for a change. How can different kinds of drama look at an issue facing o,177,190,123,155,25,31
-theater-grades-6-to-8,8,arts,check,12,"Year 8 year-end (week 32, days 191 and 192)",191,191,158,158,32,32
-theater-grades-6-to-8,8,arts,respond,12,"Year 8 year-end (week 32, days 191 and 192)",192,192,160,160,32,32
-theater-grades-9-to-12,9-12 Level 1,arts,unit,1,Bridge: back to the stage. What does a company need to know before it can rehear,1,12,1,12,1,3
-theater-grades-9-to-12,9-12 Level 1,arts,unit,2,"Where a play comes from. How do relationships between characters drive a play, a",13,46,13,46,3,10
-theater-grades-9-to-12,9-12 Level 1,arts,unit,3,Inside a character. How does an actor build a believable person from what the sc,47,80,47,80,10,16
-theater-grades-9-to-12,9-12 Level 1,arts,check,3,"Level 1 mid-year (week 17, days 81 and 82)",81,81,81,81,17,17
-theater-grades-9-to-12,9-12 Level 1,arts,respond,3,"Level 1 mid-year (week 17, days 81 and 82)",82,82,82,82,17,17
-theater-grades-9-to-12,9-12 Level 1,arts,unit,4,"Design and the critic. How does a technology change what a designer can do, and ",83,116,83,116,17,24
-theater-grades-9-to-12,9-12 Level 1,arts,unit,5,"The company and its town. How do the beliefs of a time and place shape a play, a",117,158,117,158,24,32
-theater-grades-9-to-12,9-12 Level 1,arts,check,5,"Level 1 year-end (week 32, days 159 and 160)",159,159,159,159,32,32
-theater-grades-9-to-12,9-12 Level 1,arts,respond,5,"Level 1 year-end (week 32, days 159 and 160)",160,160,160,160,32,32
-theater-grades-9-to-12,9-12 Level 2,arts,unit,6,Review and placement. What does a Level 1 company already know how to do?,161,166,1,6,1,2
-theater-grades-9-to-12,9-12 Level 2,arts,unit,7,"Customs and sustained choices. Why do some plays last for centuries, which choic",167,201,7,41,2,9
-theater-grades-9-to-12,9-12 Level 2,arts,unit,8,"The actor's file. How do script clues, research and a director's vision shape a ",202,236,42,76,9,16
-theater-grades-9-to-12,9-12 Level 2,arts,check,8,"Level 2 mid-year (week 16, band days 237 and 238)",237,237,77,77,16,16
-theater-grades-9-to-12,9-12 Level 2,arts,respond,8,"Level 2 mid-year (week 16, band days 237 and 238)",238,238,78,78,16,16
-theater-grades-9-to-12,9-12 Level 2,arts,unit,9,"A design with a concept. How can a design carry a production's idea, and how wel",239,273,79,113,16,23
-theater-grades-9-to-12,9-12 Level 2,arts,unit,10,A play that mirrors or challenges. How can a company blend arts and traditions i,274,318,114,158,23,32
-theater-grades-9-to-12,9-12 Level 2,arts,check,10,"Level 2 year-end (week 32, band days 319 and 320)",319,319,159,159,32,32
-theater-grades-9-to-12,9-12 Level 2,arts,respond,10,"Level 2 year-end (week 32, band days 319 and 320)",320,320,160,160,32,32
-theater-grades-9-to-12,9-12 Level 3,arts,unit,11,Review and placement. What does an Accomplished company bring to Advanced work?,321,326,1,6,1,2
-theater-grades-9-to-12,9-12 Level 3,arts,unit,12,"The director's concept. How do directors build a concept, and when does borrowin",327,361,7,41,2,9
-theater-grades-9-to-12,9-12 Level 3,arts,unit,13,"Technique and sources. Which acting techniques serve a role, and how do we know ",362,396,42,76,9,16
-theater-grades-9-to-12,9-12 Level 3,arts,check,13,"Level 3 mid-year (week 16, band days 397 and 398)",397,397,77,77,16,16
-theater-grades-9-to-12,9-12 Level 3,arts,respond,13,"Level 3 mid-year (week 16, band days 397 and 398)",398,398,78,78,16,16
-theater-grades-9-to-12,9-12 Level 3,arts,unit,14,The full design and the current issue. How does every element of a design serve ,399,433,79,113,16,23
-theater-grades-9-to-12,9-12 Level 3,arts,unit,15,A play on a global issue. How can an ensemble devise a play that questions the b,434,478,114,158,23,32
-theater-grades-9-to-12,9-12 Level 3,arts,check,15,"Level 3 year-end (week 32, band days 479 and 480)",479,479,159,159,32,32
-theater-grades-9-to-12,9-12 Level 3,arts,respond,15,"Level 3 year-end (week 32, band days 479 and 480)",480,480,160,160,32,32
-theater-grades-9-to-12,9-12 Level 4,arts,unit,16,"The student's question. What global issue will my play take on, and what does so",481,518,1,38,1,8
-theater-grades-9-to-12,9-12 Level 4,arts,unit,17,"The student's concept. What production concept will carry my play, and how do re",519,556,39,76,8,16
-theater-grades-9-to-12,9-12 Level 4,arts,check,17,"Level 4 mid-year (week 16, band days 557 and 558)",557,557,77,77,16,16
-theater-grades-9-to-12,9-12 Level 4,arts,respond,17,"Level 4 mid-year (week 16, band days 557 and 558)",558,558,78,78,16,16
-theater-grades-9-to-12,9-12 Level 4,arts,unit,18,"The student's role. Which techniques, from which sources, will make this role be",559,583,79,103,16,21
-theater-grades-9-to-12,9-12 Level 4,arts,unit,19,The student as critic. What does a researched critique of a play I choose show m,584,605,104,125,21,25
-theater-grades-9-to-12,9-12 Level 4,arts,unit,20,"The student's production. How do I bring my production to the audience I choose,",606,638,126,158,26,32
-theater-grades-9-to-12,9-12 Level 4,arts,check,20,"Level 4 year-end (week 32, band days 639 and 640)",639,639,159,159,32,32
-theater-grades-9-to-12,9-12 Level 4,arts,respond,20,"Level 4 year-end (week 32, band days 639 and 640)",640,640,160,160,32,32
-theater-grades-k-to-2,K,arts,unit,1,"Let's pretend together. How do we go into a make-believe place together, and how",1,18,2,44,1,9
-theater-grades-k-to-2,K,arts,unit,2,"Voices and sounds. How do our voices and sounds tell a story, and how do we feel",19,36,47,89,10,18
-theater-grades-k-to-2,K,arts,check,2,"Year K mid-year (week 19, days 37 and 38)",37,37,92,92,19,19
-theater-grades-k-to-2,K,arts,respond,2,"Year K mid-year (week 19, days 37 and 38)",38,38,94,94,19,19
-theater-grades-k-to-2,K,arts,unit,3,"Puppets and props. How can a paper bag become a character, and how is a characte",39,52,97,129,20,26
-theater-grades-k-to-2,K,arts,check,3,"Year K year-end (week 27, days 53 and 54)",53,53,132,132,27,27
-theater-grades-k-to-2,K,arts,respond,3,"Year K year-end (week 27, days 53 and 54)",54,54,134,134,27,27
-theater-grades-k-to-2,K,arts,unit,4,"Acting out a tale. Who is in a story and where does it happen, and how is one ta",55,64,137,159,28,32
-theater-grades-k-to-2,1,arts,unit,5,"Building a story together. How do we build a story one step at a time, and who d",65,80,2,39,1,8
-theater-grades-k-to-2,1,arts,unit,6,"Face, body, voice. How can we show what a character feels without saying it, and",81,102,42,94,9,19
-theater-grades-k-to-2,1,arts,check,6,"Year 1 mid-year (week 20, days 103 and 104)",103,103,97,97,20,20
-theater-grades-k-to-2,1,arts,respond,6,"Year 1 mid-year (week 20, days 103 and 104)",104,104,99,99,20,20
-theater-grades-k-to-2,1,arts,unit,7,"One thing, many things. How can a scarf become a river or a cape, and what do we",105,116,102,129,21,26
-theater-grades-k-to-2,1,arts,check,7,"Year 1 year-end (week 27, days 117 and 118)",117,117,132,132,27,27
-theater-grades-k-to-2,1,arts,respond,7,"Year 1 year-end (week 27, days 117 and 118)",118,118,134,134,27,27
-theater-grades-k-to-2,1,arts,unit,8,"Stories from our community. Why do characters do what they do, and how are the s",119,128,137,159,28,32
-theater-grades-k-to-2,2,arts,unit,9,"Words for the characters. How do we make up what characters say, and how do we d",129,144,2,39,1,8
-theater-grades-k-to-2,2,arts,unit,10,"Small changes, big differences. How do small changes in voice and movement show ",145,160,42,79,9,16
-theater-grades-k-to-2,2,arts,check,10,"Year 2 mid-year (week 17, days 161 and 162)",161,161,82,82,17,17
-theater-grades-k-to-2,2,arts,respond,10,"Year 2 mid-year (week 17, days 161 and 162)",162,162,84,84,17,17
-theater-grades-k-to-2,2,arts,unit,11,"Setting the scene. How can a sheet, a light and a box make a whole place, and wh",163,180,87,129,18,26
-theater-grades-k-to-2,2,arts,check,11,"Year 2 year-end (week 27, days 181 and 182)",181,181,132,132,27,27
-theater-grades-k-to-2,2,arts,respond,11,"Year 2 year-end (week 27, days 181 and 182)",182,182,134,134,27,27
-theater-grades-k-to-2,2,arts,unit,12,"One story, many tellings. How do people in different places tell the same kind o",183,192,137,159,28,32
+theater-2,10,arts,unit,1,Teach Me What You Know. How do two half-trained groups make one trained company?,1,16,81,96,17,20
+theater-2,10,arts,unit,2,Say It in Verse. How do I say something large and old and still be believed?,17,30,97,110,20,22
+theater-2,10,arts,check,2,Mid-course check,31,31,111,111,23,23
+theater-2,10,arts,respond,2,Mid-course check,32,32,112,112,23,23
+theater-2,10,arts,unit,3,"One Idea, Seen and Heard. How do acting, light, sound and space all say the same",33,52,113,132,23,27
+theater-2,10,arts,unit,4,Who Did You Ask? How can we take a side honestly about something that happens to,53,76,133,156,27,32
+theater-2,10,arts,check,4,End check,77,78,157,158,32,32
+theater-2,10,arts,respond,4,End check,79,80,159,160,32,32
+theater-studio-1,6,arts,unit,1,Ready in Five Minutes. What does a group need before it can play safely and be h,1,5,1,5,1,1
+theater-studio-1,6,arts,unit,2,The Person Waiting. How do I become someone else without a costume?,6,13,6,13,2,3
+theater-studio-1,6,arts,unit,3,Lost and Found. How does a minute we made up become a scene we can play again?,14,23,14,23,3,5
+theater-studio-1,6,arts,unit,4,An Honest Review. How can I judge a scene fairly when I already know I liked it?,24,30,24,30,5,6
+theater-studio-1,6,arts,unit,5,"A Person, Not a Type. What could an audience come to believe from the way we pla",31,38,31,38,7,8
+theater-studio-1,6,arts,check,5,End check,39,39,39,39,8,8
+theater-studio-1,6,arts,respond,5,End check,40,40,40,40,8,8
+theater-studio-2,7,arts,unit,1,The Wrong Parcel. How much can an audience learn about two people in one minute?,1,10,1,10,1,2
+theater-studio-2,7,arts,unit,2,What Else Can I Try? What do you do when the first way of asking does not work?,11,18,11,18,3,4
+theater-studio-2,7,arts,unit,3,"Same Scene, Two Worlds. If the words stay the same, what else can change what a ",19,24,19,24,4,5
+theater-studio-2,7,arts,unit,4,A Scene for Guests. How does a group get a scene ready without a director tellin,25,38,25,38,5,8
+theater-studio-2,7,arts,check,4,End check,39,39,39,39,8,8
+theater-studio-2,7,arts,respond,4,End check,40,40,40,40,8,8
+theater-studio-3,8,arts,unit,1,"The Neighbors. Who lives on this street, and what would a stranger get wrong abo",1,9,1,9,1,2
+theater-studio-3,8,arts,unit,2,Whose Theater Is This? What do I need to know before I can say a play or a form ,10,16,10,16,2,4
+theater-studio-3,8,arts,unit,3,"Design It for This Room. How can one lamp, one sound or one box tell an audience",17,25,17,25,4,5
+theater-studio-3,8,arts,unit,4,What the Photograph Leaves Out. How do seven people make a play when nobody has ,26,38,26,38,6,8
+theater-studio-3,8,arts,check,4,End check,39,39,39,39,8,8
+theater-studio-3,8,arts,respond,4,End check,40,40,40,40,8,8
 us-government-and-politics,12,social-studies,unit,1,"Why government, and what kind? Who really takes part in American democracy?",1,6,1,6,1,2
 us-government-and-politics,12,social-studies,unit,2,Founding ideals and the gap. How close has the country come to its founding idea,7,15,7,15,2,3
 us-government-and-politics,12,social-studies,unit,3,"Federalism and sovereignty. Who should decide: the nation, the state, the town o",16,22,16,22,4,5
@@ -1942,113 +1853,45 @@ us-history-ii,12,social-studies,unit,11,The United States since 1990. How well h
 us-history-ii,12,social-studies,check,11,"3, year-end",146,146,146,146,30,30
 us-history-ii,12,social-studies,respond,11,"3, year-end",147,147,147,147,30,30
 us-history-ii,12,social-studies,unit,12,Capstone: a researched argument. What question from the past century still needs,148,160,148,160,30,32
-visual-arts-grades-3-to-5,3,arts,unit,1,Art detectives in the studio. How can clues in a work tell us how it was made an,1,18,2,44,1,9
-visual-arts-grades-3-to-5,3,arts,unit,2,"Growing an idea. How do artists make an invented idea richer, and how does a par",19,34,47,84,10,17
-visual-arts-grades-3-to-5,3,arts,check,2,"Year 3 mid-year (week 18, days 35 and 36)",35,35,87,87,18,18
-visual-arts-grades-3-to-5,3,arts,respond,2,"Year 3 mid-year (week 18, days 35 and 36)",36,36,89,89,18,18
-visual-arts-grades-3-to-5,3,arts,unit,3,"Maps, models and mood. How can a map or model show a place we know, and how do a",37,50,92,124,19,25
-visual-arts-grades-3-to-5,3,arts,check,3,"Year 3 year-end (week 26, days 51 and 52)",51,51,127,127,26,26
-visual-arts-grades-3-to-5,3,arts,respond,3,"Year 3 year-end (week 26, days 51 and 52)",52,52,129,129,26,26
-visual-arts-grades-3-to-5,3,arts,unit,4,Stories and history in art. How have people used art to tell stories and keep hi,53,64,132,159,27,32
-visual-arts-grades-3-to-5,4,arts,unit,5,Marks and messages. How does making a piece like an artist's change what we see ,65,80,2,39,1,8
-visual-arts-grades-3-to-5,4,arts,unit,6,"Making it together. How does a group of artists set a goal that matters to them,",81,96,42,79,9,16
-visual-arts-grades-3-to-5,4,arts,check,6,"Year 4 mid-year (week 17, days 97 and 98)",97,97,82,82,17,17
-visual-arts-grades-3-to-5,4,arts,respond,6,"Year 4 mid-year (week 17, days 97 and 98)",98,98,84,84,17,17
-visual-arts-grades-3-to-5,4,arts,unit,7,"Built places, two cities. How do artists record the buildings of a place, and ho",99,112,87,119,18,24
-visual-arts-grades-3-to-5,4,arts,check,7,"Year 4 year-end (week 25, days 113 and 114)",113,113,122,122,25,25
-visual-arts-grades-3-to-5,4,arts,respond,7,"Year 4 year-end (week 25, days 113 and 114)",114,114,124,124,25,25
-visual-arts-grades-3-to-5,4,arts,unit,8,"Keeping art, sharing traditions. How have people kept and shown art across time ",115,128,127,159,26,32
-visual-arts-grades-3-to-5,5,arts,unit,9,"Many readings. Why do people read the same picture in different ways, and what c",129,144,2,39,1,8
-visual-arts-grades-3-to-5,5,arts,unit,10,"Two ideas, one new work. How do artists research and merge ideas into something ",145,162,42,84,9,17
-visual-arts-grades-3-to-5,5,arts,check,10,"Year 5 mid-year (week 18, days 163 and 164)",163,163,87,87,18,18
-visual-arts-grades-3-to-5,5,arts,respond,10,"Year 5 mid-year (week 18, days 163 and 164)",164,164,89,89,18,18
-visual-arts-grades-3-to-5,5,arts,unit,11,"Places that matter, eyes that judge. How can art and design words help us see ou",165,178,92,124,19,25
-visual-arts-grades-3-to-5,5,arts,check,11,"Year 5 year-end (week 26, days 179 and 180)",179,179,127,127,26,26
-visual-arts-grades-3-to-5,5,arts,respond,11,"Year 5 year-end (week 26, days 179 and 180)",180,180,129,129,26,26
-visual-arts-grades-3-to-5,5,arts,unit,12,"Curators and change. What does a curator do, how does an exhibit teach about a t",181,192,132,159,27,32
-visual-arts-grades-6-to-8,6,arts,unit,1,"How people live, what pictures push. What can artworks tell us about how people ",1,16,3,40,1,8
-visual-arts-grades-6-to-8,6,arts,unit,2,An inquiry of my own. How do artists turn a question they care about into a work,17,32,43,80,9,16
-visual-arts-grades-6-to-8,6,arts,check,2,"Year 6 mid-year (week 17, days 33 and 34)",33,33,83,83,17,17
-visual-arts-grades-6-to-8,6,arts,respond,2,"Year 6 mid-year (week 17, days 33 and 34)",34,34,85,85,17,17
-visual-arts-grades-6-to-8,6,arts,unit,3,Designed for someone. How do designers meet the needs of the people who will use,35,48,88,120,18,24
-visual-arts-grades-6-to-8,6,arts,unit,4,Museums and the first art. How does a museum show a community's history and valu,49,62,123,155,25,31
-visual-arts-grades-6-to-8,6,arts,check,4,"Year 6 year-end (week 32, days 63 and 64)",63,63,158,158,32,32
-visual-arts-grades-6-to-8,6,arts,respond,4,"Year 6 year-end (week 32, days 63 and 64)",64,64,160,160,32,32
-visual-arts-grades-6-to-8,7,arts,unit,5,"Seen, shown, shared. How do where and how we see a work change its value, and wh",65,82,3,45,1,9
-visual-arts-grades-6-to-8,7,arts,unit,6,"Getting unstuck. What do artists do when they get stuck, and how can criteria we",83,96,48,80,10,16
-visual-arts-grades-6-to-8,7,arts,check,6,"Year 7 mid-year (week 17, days 97 and 98)",97,97,83,83,17,17
-visual-arts-grades-6-to-8,7,arts,respond,6,"Year 7 mid-year (week 17, days 97 and 98)",98,98,85,85,17,17
-visual-arts-grades-6-to-8,7,arts,unit,7,"Maps, layouts and gatherings. How do artists and designers organize a work so vi",99,112,88,120,18,24
-visual-arts-grades-6-to-8,7,arts,unit,8,"Venues and versions. How has technology changed the way art is kept and seen, an",113,126,123,155,25,31
-visual-arts-grades-6-to-8,7,arts,check,8,"Year 7 year-end (week 32, days 127 and 128)",127,127,158,158,32,32
-visual-arts-grades-6-to-8,7,arts,respond,8,"Year 7 year-end (week 32, days 127 and 128)",128,128,160,160,32,32
-visual-arts-grades-6-to-8,8,arts,unit,9,"Taste, image and borrowing. How do culture and surroundings shape the image a pe",129,146,3,45,1,9
-visual-arts-grades-6-to-8,8,arts,unit,10,"Art of everyday life now. How do artists today look into everyday life, and how ",147,160,48,80,10,16
-visual-arts-grades-6-to-8,8,arts,check,10,"Year 8 mid-year (week 17, days 161 and 162)",161,161,83,83,17,17
-visual-arts-grades-6-to-8,8,arts,respond,10,"Year 8 mid-year (week 17, days 161 and 162)",162,162,85,85,17,17
-visual-arts-grades-6-to-8,8,arts,unit,11,"Words, pictures and us. How do pictures and words work together to carry a messa",163,178,88,125,18,25
-visual-arts-grades-6-to-8,8,arts,unit,12,"The show and the group. How can a show change what visitors think, and how does ",179,190,128,155,26,31
-visual-arts-grades-6-to-8,8,arts,check,12,"Year 8 year-end (week 32, days 191 and 192)",191,191,158,158,32,32
-visual-arts-grades-6-to-8,8,arts,respond,12,"Year 8 year-end (week 32, days 191 and 192)",192,192,160,160,32,32
-visual-arts-grades-9-to-12,9-12 Level 1,arts,unit,1,The bridge: tools of seeing. What does an artist need to know before the work be,1,12,1,12,1,3
-visual-arts-grades-9-to-12,9-12 Level 1,arts,unit,2,How images shape us. How do the images we see shape how we understand people and,13,44,13,44,3,9
-visual-arts-grades-9-to-12,9-12 Level 1,arts,unit,3,"Starting points. How do artists start, and whose standards should we use to judg",45,78,45,78,9,16
-visual-arts-grades-9-to-12,9-12 Level 1,arts,check,3,Level 1 mid-year,79,79,79,79,16,16
-visual-arts-grades-9-to-12,9-12 Level 1,arts,respond,3,Level 1 mid-year,80,80,80,80,16,16
-visual-arts-grades-9-to-12,9-12 Level 1,arts,unit,4,Changing a place. How can a design change the way people move and feel in one pl,81,120,81,120,17,24
-visual-arts-grades-9-to-12,9-12 Level 1,arts,unit,5,The curator's eye. How does the way a show is laid out shape what visitors belie,121,158,121,158,25,32
-visual-arts-grades-9-to-12,9-12 Level 1,arts,check,5,Level 1 year-end,159,159,159,159,32,32
-visual-arts-grades-9-to-12,9-12 Level 1,arts,respond,5,Level 1 year-end,160,160,160,160,32,32
-visual-arts-grades-9-to-12,9-12 Level 2,arts,unit,6,"Review and placement. What do I already know how to do, and where does Level 2 s",161,166,1,6,1,2
-visual-arts-grades-9-to-12,9-12 Level 2,arts,unit,7,"Images that move people. How well do images sway what an audience thinks, feels ",167,200,7,40,2,8
-visual-arts-grades-9-to-12,9-12 Level 2,arts,unit,8,"Problems from my own work. What problem did my last work leave open, and which m",201,236,41,76,9,16
-visual-arts-grades-9-to-12,9-12 Level 2,arts,check,8,Level 2 mid-year,237,237,77,77,16,16
-visual-arts-grades-9-to-12,9-12 Level 2,arts,respond,8,Level 2 mid-year,238,238,78,78,16,16
-visual-arts-grades-9-to-12,9-12 Level 2,arts,unit,9,"Redesign for now. How can a redesign answer an issue of today, and what do we ne",239,278,79,118,16,24
-visual-arts-grades-9-to-12,9-12 Level 2,arts,unit,10,"Art, power and place. How has art served power in past societies and here today,",279,318,119,158,24,32
-visual-arts-grades-9-to-12,9-12 Level 2,arts,check,10,Level 2 year-end,319,319,159,159,32,32
-visual-arts-grades-9-to-12,9-12 Level 2,arts,respond,10,Level 2 year-end,320,320,160,160,32,32
-visual-arts-grades-9-to-12,9-12 Level 3,arts,unit,11,"Review and placement. What can I already do at Level 2, and what will Level 3 as",321,326,1,6,1,2
-visual-arts-grades-9-to-12,9-12 Level 3,arts,unit,12,"Seeing again. How does what we know change what we see, and what do the artists ",327,360,7,40,2,8
-visual-arts-grades-9-to-12,9-12 Level 3,arts,unit,13,"Art for change. How might a series of works help a community toward a change, an",361,396,41,76,9,16
-visual-arts-grades-9-to-12,9-12 Level 3,arts,check,13,Level 3 mid-year,397,397,77,77,16,16
-visual-arts-grades-9-to-12,9-12 Level 3,arts,respond,13,Level 3 mid-year,398,398,78,78,16,16
-visual-arts-grades-9-to-12,9-12 Level 3,arts,unit,14,Images that help or hinder. How do a culture's images and objects shape people's,399,438,79,118,16,24
-visual-arts-grades-9-to-12,9-12 Level 3,arts,unit,15,"Keeping and changing. How should art be shown and protected, and how have artist",439,478,119,158,24,32
-visual-arts-grades-9-to-12,9-12 Level 3,arts,check,15,Level 3 year-end,479,479,159,159,32,32
-visual-arts-grades-9-to-12,9-12 Level 3,arts,respond,15,Level 3 year-end,480,480,160,160,32,32
-visual-arts-grades-9-to-12,9-12 Level 4,arts,unit,16,"The proposal and the series. What body of work do I want to make, and how will I",481,530,1,50,1,10
-visual-arts-grades-9-to-12,9-12 Level 4,arts,unit,17,"Criticism. Which reading of a work holds up best, and by whose standards?",531,558,51,78,11,16
-visual-arts-grades-9-to-12,9-12 Level 4,arts,check,17,Level 4 mid-year,559,559,79,79,16,16
-visual-arts-grades-9-to-12,9-12 Level 4,arts,respond,17,Level 4 mid-year,560,560,80,80,16,16
-visual-arts-grades-9-to-12,9-12 Level 4,arts,unit,18,"Art with a purpose. How can one project speak to a real audience, and what do I ",561,600,81,120,17,24
-visual-arts-grades-9-to-12,9-12 Level 4,arts,unit,19,"The exhibit. How do I show a year's work to the public, and how will it be kept?",601,638,121,158,25,32
-visual-arts-grades-9-to-12,9-12 Level 4,arts,check,19,Level 4 year-end,639,639,159,159,32,32
-visual-arts-grades-9-to-12,9-12 Level 4,arts,respond,19,Level 4 year-end,640,640,160,160,32,32
-visual-arts-grades-k-to-2,K,arts,unit,1,"Art all around us. What is the art around us for, and what can paint, clay, cray",1,18,3,45,1,9
-visual-arts-grades-k-to-2,K,arts,unit,2,"Playing for ideas. How do artists find an idea, and how can we tell what we did?",19,34,48,85,10,17
-visual-arts-grades-k-to-2,K,arts,check,2,"Year K mid-year (week 18, days 35 and 36)",35,35,88,88,18,18
-visual-arts-grades-k-to-2,K,arts,respond,2,"Year K mid-year (week 18, days 35 and 36)",36,36,90,90,18,18
-visual-arts-grades-k-to-2,K,arts,unit,3,"Pictures of my places. What places and stories can a picture show, and why do we",37,50,93,125,19,25
-visual-arts-grades-k-to-2,K,arts,check,3,"Year K year-end (week 26, days 51 and 52)",51,51,128,128,26,26
-visual-arts-grades-k-to-2,K,arts,respond,3,"Year K year-end (week 26, days 51 and 52)",52,52,130,130,26,26
-visual-arts-grades-k-to-2,K,arts,unit,4,"Our class collection. Why do people keep art, and what is a museum for?",53,64,133,160,27,32
-visual-arts-grades-k-to-2,1,arts,unit,5,"Same subject, two pictures. How can two artists show the same thing in different",65,82,3,45,1,9
-visual-arts-grades-k-to-2,1,arts,unit,6,Looking closely for ideas. How does looking closely at a real thing give an arti,83,98,48,85,10,17
-visual-arts-grades-k-to-2,1,arts,check,6,"Year 1 mid-year (week 18, days 99 and 100)",99,99,88,88,18,18
-visual-arts-grades-k-to-2,1,arts,respond,6,"Year 1 mid-year (week 18, days 99 and 100)",100,100,90,90,18,18
-visual-arts-grades-k-to-2,1,arts,unit,7,"Things we use, art we make. Why do people make useful things and art, and what d",101,114,93,125,19,25
-visual-arts-grades-k-to-2,1,arts,check,7,"Year 1 year-end (week 26, days 115 and 116)",115,115,128,128,26,26
-visual-arts-grades-k-to-2,1,arts,respond,7,"Year 1 year-end (week 26, days 115 and 116)",116,116,130,130,26,26
-visual-arts-grades-k-to-2,1,arts,unit,8,"At the museum. What do people do at a museum, and why did people in other times ",117,128,133,160,27,32
-visual-arts-grades-k-to-2,2,arts,unit,9,"How places feel. How do places and pictures make us feel, and how do we take car",129,144,3,40,1,8
-visual-arts-grades-k-to-2,2,arts,unit,10,"Many ways to solve it. How many ways can artists solve one problem, and what do ",145,160,43,80,9,16
-visual-arts-grades-k-to-2,2,arts,check,10,"Year 2 mid-year (week 17, days 161 and 162)",161,161,83,83,17,17
-visual-arts-grades-k-to-2,2,arts,respond,10,"Year 2 mid-year (week 17, days 161 and 162)",162,162,85,85,17,17
-visual-arts-grades-k-to-2,2,arts,unit,11,"New from old. How can an old object get a new use, and how do we find what a wor",163,178,88,125,18,25
-visual-arts-grades-k-to-2,2,arts,check,11,"Year 2 year-end (week 26, days 179 and 180)",179,179,128,128,26,26
-visual-arts-grades-k-to-2,2,arts,respond,11,"Year 2 year-end (week 26, days 179 and 180)",180,180,130,130,26,26
-visual-arts-grades-k-to-2,2,arts,unit,12,"Art for our community. How does art help a community, and how have two cultures ",181,192,133,160,27,32
+visual-art-grade-1,1,arts,unit,1,Lines and Shapes Show the Parts. How can I draw a shoe so you can pick it out of,1,7,5,35,1,7
+visual-art-grade-1,1,arts,unit,2,Mixing on Purpose. Can I make the exact color I want?,8,14,40,70,8,14
+visual-art-grade-1,1,arts,unit,3,Make It Stand. How do I make something stand up by itself?,15,20,75,100,15,20
+visual-art-grade-1,1,arts,unit,4,"Who Made This? Who made this, what is it for, and what did they choose?",21,26,105,130,21,26
+visual-art-grade-1,1,arts,unit,5,"Our Gallery. What does this picture make you feel, and what makes you say so?",27,30,135,150,27,30
+visual-art-grade-1,1,arts,check,5,Year-end check,31,31,155,155,31,31
+visual-art-grade-1,1,arts,respond,5,Year-end check,32,32,160,160,32,32
+visual-art-grade-2,2,arts,unit,1,Hide and Peek. How do I draw something that is hiding behind something else?,1,8,5,40,1,8
+visual-art-grade-2,2,arts,unit,2,The Shake Test. Will it still hold together tomorrow?,9,15,45,75,9,15
+visual-art-grade-2,2,arts,unit,3,Draw a Sound. How could a sound look?,16,19,80,95,16,19
+visual-art-grade-2,2,arts,unit,4,"What Time Is It Here? How can one color show morning, or night?",20,24,100,120,20,24
+visual-art-grade-2,2,arts,unit,5,"Two Cats. How was each one made, and what mood does that give?",25,30,125,150,25,30
+visual-art-grade-2,2,arts,check,5,Year-end check,31,31,155,155,31,31
+visual-art-grade-2,2,arts,respond,5,Year-end check,32,32,160,160,32,32
+visual-art-grade-3,3,arts,unit,1,A View for a Room with No Window. How can a flat page go a long way back?,1,7,5,35,1,7
+visual-art-grade-3,3,arts,unit,2,"Three of a Kind. Can I make my idea three times, and have all three match?",8,14,40,70,8,14
+visual-art-grade-3,3,arts,unit,3,The New Kid's Guide. What would someone need to see on their first day here?,15,22,75,110,15,22
+visual-art-grade-3,3,arts,unit,4,A Marker for My Place. What would tell a stranger that this place matters?,23,30,115,150,23,30
+visual-art-grade-3,3,arts,check,4,Year-end check,31,31,155,155,31,31
+visual-art-grade-3,3,arts,respond,4,Year-end check,32,32,160,160,32,32
+visual-art-grade-4,4,arts,unit,1,"Lift the Flap. What do you see before you know, and after?",1,8,5,40,1,8
+visual-art-grade-4,4,arts,unit,2,A Home for a Thing. Can something hollow stand up and do a job?,9,15,45,75,9,15
+visual-art-grade-4,4,arts,unit,3,Five Pictures a Second. What makes a small movement funny?,16,23,80,115,16,23
+visual-art-grade-4,4,arts,unit,4,Made for One Person. What does it take to make one small thing easier for someon,24,30,120,150,24,30
+visual-art-grade-4,4,arts,check,4,Year-end check,31,31,155,155,31,31
+visual-art-grade-4,4,arts,respond,4,Year-end check,32,32,160,160,32,32
+visual-art-grade-5,5,arts,unit,1,A Field Guide to Useful Things. How do I know that part is too big?,1,7,5,35,1,7
+visual-art-grade-5,5,arts,unit,2,"Same Window, Two Moods. How few colors can make a feeling?",8,15,40,75,8,15
+visual-art-grade-5,5,arts,unit,3,"Two People, One Picture. Can we both be right?",16,22,80,110,16,22
+visual-art-grade-5,5,arts,unit,4,You Had to Be There. How could someone who was not there follow it?,23,30,115,150,23,30
+visual-art-grade-5,5,arts,check,4,Year-end check,31,31,155,155,31,31
+visual-art-grade-5,5,arts,respond,4,Year-end check,32,32,160,160,32,32
+visual-art-kindergarten,K,arts,unit,1,Look Again. What did I miss the first time?,1,7,5,35,1,7
+visual-art-kindergarten,K,arts,unit,2,Two Paints Make a Surprise. What will these two turn into?,8,14,40,70,8,14
+visual-art-kindergarten,K,arts,unit,3,"A Garden for a Windowsill. What can paper, glue and clay do?",15,21,75,105,15,21
+visual-art-kindergarten,K,arts,unit,4,"I Notice. What is happening in this picture, and where do you see it?",22,26,110,130,22,26
+visual-art-kindergarten,K,arts,unit,5,What Did People Make Here? Someone made this. What is it for?,27,30,135,150,27,30
+visual-art-kindergarten,K,arts,check,5,Year-end check,31,31,155,155,31,31
+visual-art-kindergarten,K,arts,respond,5,Year-end check,32,32,160,160,32,32
 world-geography-and-ancient-civilizations-i,6,social-studies,unit,1,How we study the past. How can we know anything about people who lived thousands,1,10,1,10,1,2
 world-geography-and-ancient-civilizations-i,6,social-studies,unit,2,Early humans and the first farmers. Did the turn to farming make life better?,11,25,11,25,3,5
 world-geography-and-ancient-civilizations-i,6,social-studies,unit,3,"The land and peoples of Western Asia, the Middle East and North Africa today. Wh",26,38,26,38,6,8
