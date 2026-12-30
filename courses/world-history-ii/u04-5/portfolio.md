@@ -17,7 +17,7 @@ body.student svg {display:block}
 body.student hr.write {margin:.24in 0 .04in}
 </style>
 
-Name ____________
+Folder number ____________
 
 **3a** Invented, 1919 • smashed machinery, severed railway.
 
@@ -31,7 +31,7 @@ ___________________________________________________
 
 ___________________________________________________
 
-**3c** Russia, 1917 • two revolutions (Holocaust Encyclopedia). Vienna, November 1918 • armistice (US Office of the Historian). Ankara, November 1922 • assembly separates crown and caliphate (Turkish Culture Ministry).
+**3c** Russia, 1917 • two revolutions (Holocaust Encyclopedia). Austria-Hungary, November 1918 • armistice (US Office of the Historian). Ankara, November 1922 • assembly separates crown and caliphate (Turkish Culture Ministry).
 
 [[s04-P56-3c]]
 
@@ -53,7 +53,7 @@ Meaning _____________ Effect ______________________
 
 <div style="break-before:page"></div>
 
-**3f** Terzian interview • Sisters and aunt deported. In 1922 her family accompanied orphans from Kharpert on a relief journey. Morgenthau telegram, July 10, 1915 • Armenian populations expelled across districts.
+**3f • Cover for peer feedback.** Terzian interview • Sisters and aunt deported. In 1922 her family accompanied orphans from Kharpert on a relief journey. Morgenthau telegram, July 10, 1915 • Armenian populations expelled across districts.
 
 [[s04-P56-3f]]
 
@@ -83,7 +83,7 @@ Kandinsky, 1913. GMS 375, Lenbachhaus, CC0. Broken ink arcs.
 
 ___________________________________________________
 
-**5b** Invented claim • Reparations raised taxes for every German household. Article 232 requires compensation. Invented local tax register and negotiation diary.
+**5b** Invented claim • Reparations raised taxes for every German household. Article 232 requires compensation. Invented anonymous local household tax register. Invented negotiating secretary's diary.
 
 [[s04-P56-5b]]
 
