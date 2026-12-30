@@ -32,6 +32,8 @@ Use Harbor routes and cotton reminders.
 2. Fill change and evidence rows for the Southern states, Cuba, Brazil and Haiti.
 3. Identify one beneficiary of forced production.
 
+Marked moves, only if assigned.
+
 * Exception. Contrast the Haiti timeline with sugar expansion.
 * Purchase. Trace cotton to a Northern buyer on Supply map.
 * Ban. Compare the US row with emancipation on the timeline.
@@ -43,6 +45,8 @@ Use Harbor routes and cotton reminders.
 1. Name a maker and purpose in your chosen file.
 2. Trace a claim to an independent detail in a second record.
 3. Turn a list into a question. Defend an answer. What remains uncertain?
+
+Marked moves, only if assigned.
 
 * Report. Separate speaker from recorder in Speakers and audiences 2.
 * Scope. Use the bindery record below or the marked investigation account. [[s04-P71-11]]
@@ -56,9 +60,11 @@ Use Harbor routes and cotton reminders.
 
 ## Outcomes
 
-1. A historian says the Declaration proves women could vote in the next election. What did women demand in Networks of reform B?
+1. Claim invented for practice. A historian says the Declaration proves women could vote in the next election. What did women demand in Networks of reform B?
 2. Compare Inquiry b 5. Which record best shows the result and whose rights remained limited? Why?
 3. Judge the historian’s claim. What other record could settle eligibility?
+
+Marked moves, only if assigned.
 
 * Goals. Compare demands in your numbered link.
 * Settings. Access and conscience. Match signs and raised print to learners.
