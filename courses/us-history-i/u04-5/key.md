@@ -10,9 +10,9 @@ audience: teacher
 
 ## s04-X65
 
-Douglass knew slavery and challenged passengers’ objections to emancipation. Truth’s fieldwork suggests that belief in equal ability could fuel her opposition to slavery. Robinson’s selection leaves her exact words uncertain. Boston women circulated antislavery pamphlets. The handbill presented opposition to abolition as loyalty to the Union. A mob disrupted the women’s meeting. In Kentucky Clay edited an antislavery paper, but a mob seized its press.
+Both knew enslavement. Douglass spoke to counter passengers’ objections to emancipation. In Robinson’s report, “plowed and reaped” supports Truth’s claim to equal ability through field labor. That belief could inspire opposition to slavery, but the phrase names no such motive and Robinson selected the wording. Boston women circulated antislavery pamphlets. The handbill presented opposition to abolition as loyalty to the Union. A mob disrupted the women’s meeting. In Kentucky Clay edited an antislavery paper, but a mob seized its press.
 
-Require one justified limit. Also accept that Robinson reports an argument about women’s abilities, so Truth’s antislavery motive must be inferred. Accept equivalent evidence. Error S shows this response: Everyone in the North opposed slavery. Error H shows this response: Robinson recorded every word exactly.
+Require a phrase in Robinson’s report, its direct meaning and a reason the motive remains an inference. Accept another grounded reading, including a challenge to the inference. Accept equivalent evidence. Error S shows this response: Everyone in the North opposed slavery. Error H shows this response: Robinson recorded every word exactly.
 
 ## s04-X66
 
@@ -23,6 +23,8 @@ Accept equivalent evidence. Error V shows this response: Copying the notice alon
 ## s04-X67
 
 The minutes show different immediate goals, adult literacy and ending slavery. Shared members suggest a possible link, but prove neither contact nor transfer. I withdraw the claim of identical goals because wider aims remain unknown.
+
+Check each point separately. Look for a revision grounded in both immediate aims, a possible link without proof of contact, no established transfer of methods and uncertainty about shared wider aims.
 
 Accept equivalent evidence. Error F shows this response: Having two members in common proves identical goals.
 
@@ -154,7 +156,7 @@ Use the student’s selected file only. Check the following evidence against the
 * Haiti. Leclerc’s proposed violence helps explain why independence advocates doubted security under France. The two texts cannot establish all residents’ preferences.
 * Turner. Turner through Gray places the planned first attack at the Travis home. Moses places Jack there and describes his forced departure with the attackers. Presence alone cannot establish planning or willing agreement.
 * Escape. Brown heard the arrival announcement. The recipient reports delivery in Philadelphia. Neither could see the entire trip from both positions.
-* Daily resistance. Douglass’s teaching and the manager’s report of Caesar reading to others show shared literacy under constraint. The notice cannot supply Caesar’s intentions.
+* Daily resistance. Douglass describes teaching others. Anderson attributes literacy to Caesar and reports reading or preaching to others. Credit corroboration of literacy under enslavement while distinguishing the accounts. The notice establishes neither the activity on a particular occasion nor Caesar’s purpose.
 
 ## s04-E17
 
@@ -184,8 +186,8 @@ On the private return write one move title and its paragraph. Use the saved day 
 
 * Industry. A Access, a bypassed shop lacks direct service. AC Input, a missing gear stalls weaving. Z Link, the shop shapes a mill shaft. L Field, people pick before the gin cleans. M Profit, wages confer no right to reinvest profits. W Action, women struck against a proposed wage cut.
 * Regions. C Exception, Haiti broke with slavery. D Purchase, enslaved labor supplied Lowell. I Ban, domestic sales continued after 1808. E Migration, Irish hunger or German political flight. N Policy, the slaveholder held coverage on Charles. Seek beneficiary terms and a separate record of any payment.
-* Sources. H Report, Robinson chose wording for Truth’s speech. AB Observation, retain a supported observation. K Copies, common origins weaken independence. R Reach, require a specific missing voice. T Refusal, Douglass found teachers despite surveillance. Y Literacy, reading did not end his enslavement. V Reason, connect a decision to evidence of constraints. AD Correction, require evidence for the change.
-* Outcomes. Q use the three voting steps. F Goals, distinguish demands despite a shared method. G Settings, signs for deaf learners and raised print for blind readers. J Custody, a locked ward limits leaving without showing consent. O Faith, credit people who already had ministers. The traveling preachers’ appeal cannot establish how many changed congregations or whether everyone agreed. P Accusation, campaigners’ suspicion cannot prove disloyalty. S Region, Lowell hosting versus investor resistance. U Conscience, tax refusal challenged support for war and slavery. AA Funding, public funding for existing schooling. B Status, Douglass could keep his earnings. X Opportunity, white calkers blocked work in his trade.
+* Sources. H on X65 uses Report. Robinson chose wording for Truth’s speech. H on E16 uses Scope with the bindery record. The binder reports her own contract terms. Her account alone leaves other workers’ experiences unrecorded. H on E17 uses Scope with the marked investigation account. Require the documented perspective, a voice it cannot represent and why. For example, Bull’s official report of the alarm cannot establish the rebels’ intentions. AB Observation, retain a supported observation. K Copies, common origins weaken independence. R Reach, require a specific missing voice. T Refusal, Douglass found teachers despite surveillance. Y Literacy, reading did not end his enslavement. V Reason, connect a decision to evidence of constraints. AD Correction, require evidence for the change.
+* Outcomes. Q. No. The Declaration challenges denial of women’s voting rights. Inquiry b 5 describes what the meeting accomplished, public attention without granting women the vote. A demand cannot change election rules by itself. Check the voting qualifications in force there at the next election. F Goals, distinguish demands despite a shared method. G Settings, signs for deaf learners and raised print for blind readers. J Custody, a locked ward limits leaving without showing consent. O Faith, credit people who already had ministers. The traveling preachers’ appeal cannot establish how many changed congregations or whether everyone agreed. P Accusation, campaigners’ suspicion cannot prove disloyalty. S Region, Lowell hosting versus investor resistance. U Conscience, tax refusal challenged support for war and slavery. AA Funding, public funding for existing schooling. B Status. The day 68 mill agreement allows quitting where an enslaver could compel labor. Keeping earnings at the bindery contrasts with forced surrender, yet the press job is closed to women. X Opportunity. The binder controls her earnings from one job. The hiring rule excludes her from the other. Use the returned insert only to locate the original error.
 
 For a second daily flag use the same guide with the writer’s marked passage. For a missed lodging inference use Reason or Report on the returned log, distinguishing an action from an unknown motive. For a missed paper link use the numbered exchange and an actual citation. Keep the correction branches unseen.
 

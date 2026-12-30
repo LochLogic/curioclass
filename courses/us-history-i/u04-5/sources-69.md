@@ -15,8 +15,8 @@ Revision note
 
 Feedback location ___
 
-Passage revised ___
+Passage revised (if paired, quote short phrases from your revision and reform link) ___
 
 Reason ___
 
-Keep this with the same paper. In history alone submit today. In paired classes give the draft for comments and submit the one final paper on writing day 75.
+History alone submits paper and note today. If paired, give only this numbered note for comments. Keep the full draft for writing day 70. Use the returned note on day 71. Submit one final paper on writing day 75.

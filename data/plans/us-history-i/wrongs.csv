@@ -712,7 +712,7 @@ s04-P64-3,The records can simply be listed.,,,V,"Check the evidence again. Ask a
 s04-P64-4,Publication and event always share a date.,,,H,"Check the evidence again. Verify or correct the work, date or attribution from the chosen file. Indicate any missing date honestly."
 s04-P65-1,Publishing a lecture proves persuasion.,,,H,Check the evidence again. Listeners requested another meeting.
 s04-P65-2,The file contains two records.,,,V,"Check the evidence again. Name the actor, constraint and response with a cited detail. For example, enslaved learners sought books despite control over instruction."
-s04-P65-3,A region acted with one voice.,,,S,Check the evidence again. Free Black activists organized conventions. Also accept another attributed collective action there.
+s04-P65-3,A region acted with one voice.,,,S,The lecture committee rented a barn so the talk could go ahead.
 s04-P65-4,All Northerners agreed.,,,S,"Check the evidence again. Boston advocacy or Lowell hosting contrasts with investor opposition. In the South, Turner and others resisted slavery in Virginia while South Carolina’s Hammond moved to block antislavery petitions (entry 4)."
 s04-P65-5,A list of names suffices.,,,V,Check the evidence again. Use a located detail and explain how a response shaped the reform or limited its reach. Identify uncertainty when inferring a position.
 s04-P65-6,Both guests gave identical reasons.,,,H,Check the evidence again. Two people reached shelter together. Registration does not reveal each reason for leaving.
@@ -743,7 +743,7 @@ s04-P71-1,Everyone inside received equal schooling.,,,Q,Check the evidence again
 s04-P71-2,All wage earners controlled investment.,,,M,Check the evidence again. Shops could supply machinery and ships could carry cloth to buyers. Owners could reinvest while workers organized for better terms. Accept other supported chains.
 s04-P71-3,The same change occurred everywhere.,,,C,"Check the evidence again. Spain’s 1820 deadline failed to stop trafficking to Cuban sugar plantations, while Haiti gained independence in 1804 after emancipation. Southern cotton expansion drew on forced domestic sales and Brazilian coffee on overseas trafficking. Northern mills benefited from cotton grown under force."
 s04-P71-4,Two copies settle every question.,,,K,"Check the evidence again. Identify the maker and purpose. Check independence and answer with an appropriate detail and limit. For example, a demand documents an aim while its outcome needs other evidence."
-s04-P71-5,The demand for voting rights gave women the vote at the convention.,,,Q,"Check the evidence again. Advocates at Seneca Falls sought voting rights in 1848 (Networks of reform, B). The convention drew attention to suffrage without granting it (Inquiry b, 5). Women still lacked that vote. Accept other documented aim, outcome and remaining restriction pairs."
+s04-P71-5,The demand alone proves women could vote at the next election.,,,Q,"No. The Declaration challenges denial of women’s voting rights. Inquiry b 5 describes what the meeting accomplished, public attention without granting women the vote. A demand cannot change election rules by itself. Check the voting qualifications in force there at the next election."
 s04-P71-6,One detail proves every possible explanation.,,,H,"Check the evidence again. Name a second plausible reason or unknown and identify what the record supports. For example, a difference in timing alone cannot establish a cause."
 s04-P71-7,A new title addresses any criticism.,,,V,Check the evidence again. Locate a passage and justify a revision or reflection by connecting the comment to evidence.
 s04-P71-8,Every arrival fled Ireland.,,,E,"Check the evidence again. Irish hunger or German political flight fits the relevant account. Alternatively, a slaveholder held the policy covering Charles. Beneficiary terms could show eligibility. A payment record for this policy would show collection. Aggregate claims cannot."
@@ -760,7 +760,7 @@ s04-P71-8,Charles received the money because the policy covered him.,,,N,Separat
 s04-P66-7,Everyone in the county welcomed abolitionists.,,,S,No. Hosting abolitionists helped them speak while blocking their talks opposed that effort.
 s04-P66-8,Bell chose every printed word.,,,H,Lee chose the wording. Attribute the summary to Lee and the speech to Bell.
 s04-P67-6,The date proves every result.,,,V,"Name the detail and explain its role. For example, a request for votes documents a goal because it specifies the desired right."
-s04-P68-7,The petitions have the same goal.,,,F,"Petitioning is common, but the requests seek schooling and reduced hours respectively."
+s04-P68-7,Using the same method proves both groups wanted the same change.,,,F,"No. Both petition officials, but opening a school and reducing work hours are different demands."
 s04-P69-6,Neither could leave.,,,B,The clerk can end the job. An enslaver could compel continued labor.
 s04-P69-7,All paid workers have equal opportunities.,,,X,No. Exclusion from training limits advancement despite pay.
 C2-E1,"The license was free, so the Seneca Nation approved it.",,,,No course error register. Separate the issuing government’s rule from evidence about the nation’s position.
@@ -886,3 +886,6 @@ s06-P101-5,Two copies establish two independent reactions.,,,E,One writer suppli
 s06-P101-6,The decision of one library is enough.,,,E,A record of decisions covering every library in the stated group.
 s06-P97-5,The wording alone always guarantees access.,,,A,An official applying the rule can allow or block access. Accept another supported actor.
 s06-P100-7,The mask shows what every reader feels.,,,E,The speaker exposes pain that outward smiles conceal. Accept a supported contrast.
+s04-P71-9,Getting any wages makes both workers free to quit.,,,B,"The mill worker could quit while an enslaver could compel labor. The binder controls her wages, another distinction from forced surrender. She can still be barred from press work."
+s04-P71-10,Keeping wages guarantees every job is open.,,,X,No. Keeping pay for binding gives no right to another job. The hiring rule bars women from press work.
+s04-P71-11,One record speaks for everyone.,,,H,Identify the maker or subject and a missing perspective. A rule for one binder cannot establish every worker’s experience. An official’s account alone cannot establish participants’ intentions. Accept a supported limit from the chosen file.
