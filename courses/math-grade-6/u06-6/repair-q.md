@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Invented for practice. On time-then-distance axes, reversing 3 and 18 gives (18,3). Use (3,18). Trace the marked point across then up.
+Invented for practice. On time-then-distance axes, reversing 3 and 18 gives (18,3). Use (3,18). [[s06-P117-3q]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4q]]

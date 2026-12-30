@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Giving 256 for 4^2 + 4^2 adds exponents. Two copies of 16 give 32. Match expanded factors to the common addend.
+Giving 256 for 4^2 + 4^2 adds exponents. Two copies of 16 give 32. [[s06-P117-3v]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4v]]
