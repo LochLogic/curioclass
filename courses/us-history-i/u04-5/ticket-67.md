@@ -9,4 +9,4 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 Invented for practice. Comment on the claim of identical goals: Two names appear on both committees. Does that prove they wanted the same change?
 
-Minutes assign the first group adult reading lessons and the second circulation of antislavery petitions.
+Minutes. The first committee aims to improve adult literacy through lessons. The second seeks to end slavery by circulating petitions.

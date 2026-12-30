@@ -3,18 +3,18 @@ piece: blank
 course: world-history-i
 unit: 8.2
 version: draft
-credit: Curio Class. Original sheets and summaries. See unit 8 source register.
+credit: Adapted from Weise and Rankin, World History Since 1500, p. 9, CC BY 4.0, https://dc.etsu.edu/etsu-oer/13/ (corrected).
 ---
 # School and community
 
 <style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot { font-size:12pt; line-height:1.2 } body.student p {margin:.35em 0} body.student svg {display:block; margin:auto}</style>
 
-**Jamaica.** Spanish colonizers compelled Taíno people to provide labor under encomienda. The grant entitled recipients to demand tribute or labor. It did not itself convey land. (Caribbean archaeology study and colonial labor study.)
+**Jamaica.** Spanish colonizers forced Taíno people to work. An encomienda let a grantee demand goods or labor. Land ownership came separately, if at all. Disease and overwork contributed to population loss. (Weise and Rankin, chapter 1, corrected with Caribbean archaeology and colonial labor studies.)
 
 **Andes.** Under colonial mita, authorities required communities to supply people in turns for mining. (Bolivia country study.)
 
-**School.** Kayla Aletha Welch reports that priests established a school at Tlatelolco for sons of Nahua nobles. Sahagún taught Christian philosophy and languages. The school sought to change students’ ways of thinking.
+**School.** Kayla Aletha Welch reports that priests founded a school at Tlatelolco, Mexico, for sons of Nahua nobles. Sahagún taught Christian philosophy and languages. Welch also describes Nahua graduates collecting community accounts of life before conquest for the Florentine Codex.
 
-**Community.** Nahua graduates gathered accounts from their communities about life before Spanish conquest. Their work helped produce the Florentine Codex. Welch describes the collaboration. These are separate details from one reconstruction.
+**Community knowledge.** In his 1552 book at Tlatelolco, Nahua physician Martín de la Cruz recorded the uses of medicinal plants. Juan Badiano of Xochimilco translated the work into Latin. (De la Cruz-Badiano Codex, summarized from the National Autonomous University of Mexico.)
 
-Speaker or actor __________ Pressure __________ Possible response __________
+Maker and actor __________ Evidence __________ Limit __________
