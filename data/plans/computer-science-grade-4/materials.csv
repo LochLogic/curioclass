@@ -1,8 +1,8 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6,numbered folder,student,"Include notebook, scrap token, opaque cover and sleeve with blank backing.",no
+pencil,1,1 2 3 4 5 6 19 20 21 22,numbered folder,student,"Include notebook, scrap token, opaque cover and sleeve with blank backing.",no
 numbered folder,1,1 2 3 4 5 6,numbered folder,student,One private folder per child.,no
 class record,1,1 2 3 4 5 6,class cabinet,room,Keep locked with opener and practice key.,no
-family note,1,1 6,numbered folder,student,Send home at launch and again for practice.,no
+family note,1,1 6 19,numbered folder,student,Send the first note at launch and again for practice. Send the quiz note on day 19.,no
 show sheet,1,1 2 3 4,numbered folder,student,Hold up a paper response or use a board and marker.,no
 exit slips,1,1 2 3 4 5,numbered folder,student,Half slips X1 to X4. Return in folders next meeting.,no
 offline station,1,1 5 6,class cabinet,pair,Optional. Mark intact accessories and controls. Use pictures for missing equipment.,no

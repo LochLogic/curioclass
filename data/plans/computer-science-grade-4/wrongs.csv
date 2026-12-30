@@ -262,3 +262,7 @@ s04-P22-3,One unnamed team task.,,,,Point to the missed instruction and repeat w
 s04-P23-1,"Dot, ring, line.",,,,Point to the missed instruction and repeat with a changed input.
 s04-P23-2,Block 1.,,,,Point to the missed instruction and repeat with a changed input.
 s04-P23-3,Nice job.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P19-7,47.,,,,Trace the Pages heading down to its cell.
+s04-P20-6,The box holds 2 and the display shows 3.,,,,Follow the update before reading the box.
+s04-P20-7,The first display still shows 1.,,,,Trace the name in the display block.
+s04-P22-4,The tree and bird.,,,,Separate the two event blocks.

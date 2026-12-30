@@ -17,3 +17,7 @@ day,idea,kind,note
 16,A route can disappear from a count even when everyone is invited.,hidden,Follow a walker whose route has no box from the form to the crossing decision.
 17,Ordered numbers can hide a broken match with a label.,hidden,Compare each saved pair with the original card as well as checking the order.
 18,A correct finding can still leave the way the counts were collected unexplained.,hidden,"Ask a reader to recover the group, count and entry steps from the revised account."
+19,An answer can change while the score stays put.,hidden,Keep the score counter still through a miss and track the new answer separately.
+20,Different instructions can produce matching outputs.,hidden,Mark the tested strips separately from the block that helps the reader.
+21,The eighth comparison reads the seventh answer.,hidden,Pause at the comparison and follow the last value actually stored.
+22,Two right answers leave both hints untested.,many tries,Try two matches and two misses while keeping earlier answers correct.
