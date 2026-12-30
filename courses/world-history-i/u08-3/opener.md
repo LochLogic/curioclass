@@ -18,7 +18,7 @@ Warn before accounts of persecution, coercion, forced transportation and death. 
 
 M. Uses the wrong denominator. Start with embarked people.
 
-C. Erases unequal costs. Compare affected groups.
+C. Assumes shared gains or infers one person’s fate from totals. Check who received payment or whether the record tracks that person.
 
 F. Uses the wrong span. Read the estimate's dates.
 
