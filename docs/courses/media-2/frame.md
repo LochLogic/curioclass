@@ -67,4 +67,4 @@ None in the rows.
 
 - **Supplied list, to make or pick.** Five consent and story cases, one kept for the mid-course check; a short film clip of ours for unit 3; a list of earlier works for unit 4; setback cards; a one-minute scene and a short work for the end check.
 - **Works.** A place outside the United Kingdom, with rights shown, to watch A Colour Box and Night Mail.
-- **Unit 1 is tight.** Five opening steps in 14 lessons. Each student from a first course has at least one already, so the class splits into two or three tables; a Media Studio 3 graduate may have none.
+- **Unit 1 is tight.** Five opening steps in 14 lessons. Each student from a first course has at least one already, so the class splits into three tables; a Media Studio 3 graduate may have none.
