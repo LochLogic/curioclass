@@ -7,9 +7,13 @@ credit: ours
 ---
 # Who could claim power in Russia?
 
-Show the three opening cards together. Save first answers about economic crisis. Let them guide the comparison in Teach. For a cause inferred from dates, contrast the 1922 appointment with the later 1929 crash. For a supposed election, contrast appointment by an authority with voters choosing. On a parallel timeline put decisions above the line and pressures below. Distinguish a proposal from an action. Keep the Lenin note.
+Day 59 traces how two governments fell in 1917. Day 60 follows civil war, limited trade and the contest after Lenin through 1928.
+
+On day 59 show the three opening cards together. Save first answers about economic crisis. Let them guide the comparison in Teach. For a cause inferred from dates, contrast the 1922 appointment with the later 1929 crash. For a supposed election, contrast appointment by an authority with voters choosing. On a parallel timeline put decisions above the line and pressures below. Distinguish a proposal from an action. Keep the Lenin note.
 
 Ask who made each source, when and why. Revise a supporting question after reading. Label invented cases as made up. Offer private writing, large print, neutral reading and a scribe. Anyone may pass in public. No personal disclosures, reenactments or graphic detail. Use records to answer denial.
+
+Before the day 60 reading say that it names executions, massacres and famine. Leave the marked passage for silent reading. Anyone may pause or skip it. The grain seizures in the paragraph above it are enough for the timeline and full credit. Name the governments, police and armies that chose these acts. Never blame Russians, Ukrainians, Jews or any other people, and never ask a student to speak for a group. Stop a slur at once and check privately with anyone it hurt.
 
 At a table ask the reader to reread one date and explain its link. Project only the scale.
 
