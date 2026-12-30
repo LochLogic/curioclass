@@ -2,7 +2,7 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 14.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 teacher_note: Use a single copy for the adult reader. Reveal the matching picture as you read each scene. For Paz show the two groups separately. Pause between the two links for Dee.
 ---
@@ -41,6 +41,8 @@ Show the same Paz with a different feeling in each group circle.
 “My model tipped over just before the exhibit!” Noa pauses. The response includes the other choice’s cost.
 
 What could Noa do to avoid trouble another move might cause?
+
+<div style="break-before:page"></div>
 
 ## 6. Cleanup
 
