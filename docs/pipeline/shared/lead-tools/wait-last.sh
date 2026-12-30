@@ -1,0 +1,2 @@
+# wait-last.sh "<since>" [minutes]: ends when a section is ready for the final read (last fix made, or clean after rounds) since the given time
+cd /s/CurioClass/_work/lanes; for i in $(seq 1 $((${2:-60}*2))); do o=$(grep -hE "last fix made|clean after|last fix .*no file" sd-*/build/lanes/*/run.log | awk -v s="$1" '($1" "$2)>s'); [ -n "$o" ] && { echo "$o" | cut -c1-140; exit; }; sleep 30; done; echo "none in ${2:-60} minutes"
