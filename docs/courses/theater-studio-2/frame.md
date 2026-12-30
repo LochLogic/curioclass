@@ -55,7 +55,7 @@ The theater rows carry no models. Five routines return: **ready in five**, led b
 
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
-| End check | 4 | 1 | 1 | Lessons 39 and 40. Samples units 2 and 4 on a new eight-line scene for two with an obstacle. A student leads the warm-up, 5 minutes. Each pair marks the want and the obstacle and rehearses, 10. Fourteen pairs play once, 45 seconds each with 40 to change over, 20. Each student writes the two tactics they used, what set off the change, and one move with the line that caused it, 5. That is 40 of 45. The rehearsal plan is not sampled, because it was scored in unit 4. The two versions are not sampled, because the once-a-week plan leaves that unit out. The respond lesson is a second try at the part marked "not yet" |
+| End check | 4 | 1 | 1 | Lessons 39 and 40. Samples units 2 and 4 on a new eight-line scene for two with an obstacle. A student leads the warm-up, 5 minutes. Each pair marks the want and the obstacle and rehearses, 10. Fourteen pairs play once, 45 seconds each with 40 to change over, 20. Each student writes the two tactics they used, what set off the change, one move with the line that caused it, and one choice another pair made and what it did, 8. That is 43 of 45. The rehearsal plan is not sampled, because it was scored in unit 4. The two versions are not sampled, because the once-a-week plan leaves that unit out. The respond lesson is a second try at the part marked "not yet", then today's two tactics set beside the unit 2 log line: what changed? |
 
 ## Cross-subject
 

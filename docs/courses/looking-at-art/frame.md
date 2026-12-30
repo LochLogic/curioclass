@@ -35,7 +35,7 @@ Handed on to Art 2 and the Portfolio Year
 | What this course hands on | What the next course does with it |
 |---|---|
 | Two readings weighed on one work (`va-h1-look-end`) | An argument from several works and sources, one of which disagrees (`va-h2-argument`) |
-| Own ideas, with a record (`va-h1-ideas`) | Own goals and criteria (`va-h2-self-direct`) |
+| Own ideas, with a record (`va-h1-ideas`) | A body of related work (`va-h2-body-of-work`) |
 
 ## Models carried
 

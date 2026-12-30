@@ -39,6 +39,7 @@ Handed on to Visual Art, Grade 5
 |---|---|
 | A second reading with a fact (`va-g4-look-with-a-fact`) | Two people's readings side by side (`va-g5-two-readings`) |
 | Dull against bright (`va-g4-dull-and-bright`) | A planned set of colors (`va-g5-color-plan`) |
+| Light and dark on a form (`va-g4-light-and-dark`) | A drawing in three grays (`va-g5-proportion`) |
 | Boxes first; a still camera (`ma-g4-plan-in-boxes`, `ma-g4-stop-motion`) | A planned sequence (`ma-g5-planned-sequence`) |
 | Which choice made it funny (`ma-g4-what-made-it-funny`) | Who it is for and what it leaves out (`ma-g5-who-is-it-for`) |
 

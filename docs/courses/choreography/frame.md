@@ -11,7 +11,7 @@ Course `choreography`, grades 9 to 12, a second course in dance. Draft frame, 20
 - **Cut short.** The lowest count is 25 lessons: units 1 to 3 and the end check (3 + 4 + 15 + 3). Unit 4 is left out and not claimed.
 - **Standard.** National Core Arts Standards, 2014, dance, the second high school level. Checked ids are the only claims.
 - **Standards list.** Checked in full: DA:Cr3.1.IIb, DA:Cr3.1.IIa, DA:Cr1.1.IIa. Met in part, not claimed: DA:Cn10.1.IIb, DA:Cr2.1.IIa, DA:Pr4.1.Ib, DA:Pr5.1.Ib, DA:Re7.1.Ib, DA:Re9.1.Ia. Every other id of these grades is listed with its reason in `data/progressions/arts-excluded.csv`.
-- **Four processes.** Creating: the dance for others in unit 3. Performing: dancing in each other's work in units 3 and 4. Responding: criteria used with viewers in unit 3. Connecting: the researched dance in unit 4.
+- **Four processes.** Creating: the dance for others in unit 3. Performing: dancing in each other's work in units 3 and 4. Responding: criteria used with viewers in unit 3. Connecting: whose dance the Ying is, in unit 1, with no id claimed; the researched dance in unit 4.
 - **Unit rhythm and day kinds.** A strong work and a first step; practice; making; critique and revision; the showing, which is the check; a respond lesson with the second try. Unit 1 is a three-lesson reset: its showing opens lesson 3 and the second try closes it.
 - **The opening steps.** Six steps from Making Dances are placed here as openings. They were taught in full there; here each is recalled inside new work, and a student who cannot show one yet is given its row's first task.
 - **The outside person.** One person from outside the class, with no training, watches a full run of each dance in unit 3 and says what does not come across. The page gives the three questions.
@@ -59,7 +59,7 @@ The dance rows carry no models. Five routines return: the **full warm-up** and t
 
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
-| End check | 4 | 2 | 1 | Lessons 38 to 40. Samples units 1, 2 and 3 and not unit 4, which the cut-short plan leaves out. First check lesson: warm-up led in pairs, 7; an intention from a card, one criterion, and thirty seconds set on one partner, 18; record it by map and counts, 5; cool-down, 4; then name the sound it needs and why, 5. That is 39 of 45. Second: warm-up, 7; another pair rebuilds it from the record, 10; four pairs at a time dance both versions, 9; a two-minute clip, with two choices linked to its intent, 12; cool-down, 4. That is 42. The respond lesson is a second try at the part marked "not yet", and each student's note on what to make next |
+| End check | 4 | 2 | 1 | Lessons 38 to 40. Samples units 1, 2 and 3 and not unit 4, which the cut-short plan leaves out. First check lesson: warm-up led in pairs, 7; an intention from a card, one criterion, and thirty seconds set on one partner, 18; record it by map and counts, 5; cool-down, 4; then name the sound it needs and why, 5. That is 39 of 45. Second: warm-up, 7; another pair rebuilds it from the record, 10; four pairs at a time dance both versions, 9; a two-minute clip, with two choices linked to its intent, 12; cool-down, 4. That is 42. The respond lesson is a second try at the part marked "not yet", and each student sets the unit 1 statement beside today's intention and says what changed |
 
 ## Cross-subject
 

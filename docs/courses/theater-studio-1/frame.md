@@ -56,7 +56,7 @@ The theater rows carry no models. Five routines return in every unit: **ready in
 
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
-| End check | 5 | 1 | 1 | Lessons 39 and 40. Samples units 1, 2 and 3 on a new eight-line scene for two. Warm-up led by students from the card, 5 minutes. In pairs: ask and agree limits, mark who, where, want and the turn, and choose one body choice and one voice choice, 12. Fourteen pairs play, 40 seconds each with 40 to change over, 19. Each student writes what they chose, what a partner added and one move that shows the want, 6. That is 42 of 45. Every student is seen once and writes once. The respond lesson is a second try at the part marked "not yet", then a journal line on what to work on next |
+| End check | 5 | 1 | 1 | Lessons 39 and 40. Samples units 1, 2 and 3 on a new eight-line scene for two. Warm-up led by students from the card, 5 minutes. In pairs: ask and agree limits, mark who, where, want and the turn, and choose one body choice and one voice choice, 12. Fourteen pairs play, 40 seconds each with 40 to change over, 19. Each student writes what they chose, what a partner added, one move that shows the want, and one choice another pair made and what it did, 8. That is 44 of 45. Every student is seen once and writes once. The respond lesson is a second try at the part marked "not yet", then a journal line: what changed since the first? |
 
 ## Cross-subject
 

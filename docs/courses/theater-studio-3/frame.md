@@ -55,7 +55,7 @@ The theater rows carry no models. Five routines return: **ready in five**; **ask
 
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
-| End check | 4 | 1 | 1 | Lessons 39 and 40. Samples units 3 and 4 on a new source, one photograph not seen before. Warm-up and limits, 5 minutes. Seven groups of four: choose a form and make a 40-second piece, with one sound, light or object planned for this room, 13. Seven showings, 40 seconds each with 50 to change over, 11. Each student writes the form and why it suits the source, one thing cut and why, what this room made hard, and one choice another group made and what it did, 9. Clear up, 3. That is 41 of 45. Theater in its place is not sampled, because the once-a-week plan leaves that unit out. The respond lesson is a second try at the part marked "not yet" |
+| End check | 4 | 1 | 1 | Lessons 39 and 40. Samples units 3 and 4 on a new source, one photograph not seen before. Warm-up and limits, 5 minutes. Seven groups of four: choose a form and make a 40-second piece, with one sound, light or object planned for this room, 13. Seven showings, 40 seconds each with 50 to change over, 11. Each student writes the form and why it suits the source, one thing cut and why, what this room made hard, and one choice another group made and what it did, 9. Clear up, 3. That is 41 of 45. Theater in its place is not sampled, because the once-a-week plan leaves that unit out. The respond lesson is a second try at the part marked "not yet", then a log line beside the first one: what changed? |
 
 ## Cross-subject
 

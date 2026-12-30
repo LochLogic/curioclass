@@ -8,7 +8,6 @@ Course `drawing-and-painting`, grades 9 to 12, a first course in visual art. Dra
 - **Units.** 5: three opening units (drawing from life, painting from life, critique), then one sustained drawing and one finished painting.
 - **Days.** 80 lessons: 74 in units (34 opening, 40 on the two pieces) and 6 for course-level checks (1 check and 1 respond near the middle; 2 and 2 at the end). Five lessons a week, 45 minutes each, for 16 weeks. Drawing days hold 3 minutes of set-up and 3 of clean-up; paint days 4 and 6. Each unit's days include its end-of-unit assessment, which is its showing. Planned as 60 hours, a half credit in many places; check yours.
 - **Routes.** After Art 1, units 1 to 3 take about 12 lessons and the 22 freed go to a second sustained piece (`va-h2-self-direct`). After Design, Sculpture and Mixed Media or Looking at Art, unit 3's 6 lessons go to a prompt taken to an own idea (`va-h1-ideas`). The returning student joins each look and critique, does the harder way in, and works on the second piece while beginners do the studies. For `va-h2-self-direct` they ask one outside person for critique. A step skipped here is not claimed here; it stays on the record of the course that taught it. An Art Studio graduate skips nothing, takes the harder ways in, and begins `va-h1-draw-end` early: the corridor of unit 1, lessons 9 to 11, seen at its corner with two vanishing points.
-- **Cut
 - **Cut short.** The lowest count is 60 lessons: units 1 to 3, the mid-course check, unit 4 or 5 whole, and the end check. Without unit 4, `va-h1-habits` is checked on the unit 5 painting, with the same three notes in lessons 8, 12 and 16; the end-check drawing uses one vanishing point and the baseline is set beside the unit 5 studies. Without unit 5, the source statement moves to unit 4, lesson 18. The unit left out is not claimed, and 60 lessons is not called a half credit.
 - **Standard.** National Core Arts Standards, 2014, visual arts, the first high school level. Checked ids are the only claims. Finishing is not called Proficient.
 - **Standards list.** Checked in full: VA:Re9.1.Ia, VA:Cn10.1.Ia, VA:Cr3.1.Ia. Met in part, not claimed: none. Every other id of these grades is listed with its reason in `data/progressions/arts-excluded.csv`.
@@ -56,7 +55,7 @@ The visual art rows carry `value-scale` (unit 2), `two-criteria-check` (the proc
 
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
-| Mid-course check | 3 | 1 | 1 | Lessons 35 and 36. Samples units 1 and 2 on a new task: a one-color painting from a still life not seen before, 35 minutes of work after set-up and clean-up: ten for a drawing with three sighted measures marked, the rest for a clear light side and dark side and planned edges. Each student writes one sentence reading a small work not studied. The respond lesson is a second try at the part marked "not yet" |
+| Mid-course check | 3 | 1 | 1 | Lessons 35 and 36. Samples units 1 and 2 on a new task: a one-color painting from a still life not seen before, 35 minutes of work after set-up and clean-up: ten for a drawing with three sighted measures marked, the rest for a clear light side and dark side and planned edges. The respond lesson opens with one sentence reading a small work not studied, then a second try at the part marked "not yet" |
 | End check | 5 | 2 | 2 | Lessons 77 to 80. Samples units 1, 3 and 4. Two check lessons: a one-lesson drawing from life of a corner with two vanishing points and one object, in a chosen way with a one-line reason (39 minutes after set-up and clean-up); then a written, spoken or signed critique of a work not studied, and the unit 1 baseline set beside the unit 4 drawing against one shared look-for. Two respond lessons: a second try at one marked part, and each student's note on what to work on next |
 
 ## Cross-subject
@@ -66,3 +65,4 @@ The row for `va-h1-look` leans on English language arts, grades 9 and 10 (`W.9-1
 ## For the lead
 
 - **One point or not.** Lay a ruler on the Masanobu before use: a like print is labeled "modified" one-point perspective.
+- **Materials list.** New works for the unit 3 critique and both course checks.

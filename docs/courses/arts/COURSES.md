@@ -327,7 +327,7 @@ Studio 1 is the way in and assumes nothing. Outside music, Studios 2 and 3 come 
 - **Ends at (lead steps):** `mu-s1-groove`, `mu-s1-play-a-part`, `mu-s1-build-a-piece`, `mu-s1-map-a-song`
 - **Checks:** `mu-s1-sing-range`, `mu-s1-read-chart`, `mu-s1-improvise`, `mu-s1-rehearse`, `mu-s1-trace-and-credit`
 - **Fit:** Four leads and five checks. Four checks happen inside a lead: plain rhythm notes and the chart (`mu-s1-read-chart`) inside the groove and the group song; improvising (`mu-s1-improvise`) over the class groove; the rehearsal with one change (`mu-s1-rehearse`) inside the group song; tracing a song (`mu-s1-trace-and-credit`) on the song that is mapped. Singing in today's range (`mu-s1-sing-range`) cannot sit inside a lead, because it is done in private or in a small group by choice; it takes two lessons of its own from the layered piece. If the studio runs over, the layered piece (`mu-s1-build-a-piece`) becomes a check.
-- **From grade 5:** Grade 5 checks two chords changed without stopping the strum; a third is only for those who were ready. A graduate starts on the two-chord part, adds the third chord if ready, or takes the tune. The three-layer groove and the layered piece are new. Reading starts at the chart, not at the note values.
+- **From grade 5:** Grade 5 checks two chords changed without stopping the strum; a third is only for those who were ready. A graduate starts on the two-chord part, adds the third chord if ready, or takes the tune. The three-layer groove and the layered piece are new. Reading starts with four note signs, then the chart.
 - **Assumes:** Nothing. An ensemble student may play their own instrument; each wind and string instrument needs its own written part, and a student without one plays the class instrument. A class needs an instrument for each student, or one between two. One student with none can earn every step but two with voice, body rhythm or a homemade beat; `mu-s1-play-a-part` and `mu-s1-read-chart` also need a free on-screen keyboard on a shared device.
 - **Leaves out:** Wind and bowed tone, band and orchestra technique, harmony singing.
 - **One child at home:** `mu-s1-groove`: Records one layer, then plays the next against it. `mu-s1-play-a-part`: Plays own part with a recording of the other parts. `mu-s1-sing-range`: Sings in private or records it. `mu-s1-improvise`: Improvises over a recorded groove. `mu-s1-rehearse`: Rehearses alone with a recording and gets one outside listener. Working in a group with a job is not claimed.
@@ -781,7 +781,7 @@ Every first course stands alone for a beginner. Opening steps are entry steps th
 - **Opening steps:** `ma-h1-pose-test`, `ma-h1-break-it-down`
 - **Lessons (of 80):** opening and entry steps 26; further or second-level leads 48; showing and second tries 6.
 - **Fit:** One further lead.
-- **If you have had another course in this art:** After Photography or Short Film, skip the consent, planning and analysis lessons already led there (about 9 after Photography, 8 after Short Film) and add sound planning (`ma-h1-plan-and-mix-sound`) to the finished piece.
+- **If you have had another course in this art:** After Photography or Short Film, skip the consent, planning and analysis lessons already led there (about 9 after Photography, 8 after Short Film) and add sound planning (`ma-h1-plan-and-mix-sound`), or after Short Film a named audience (`ma-h1-intent-and-audience`), to the finished piece.
 - **Assumes:** Nothing. One device a group; flip books for the opening step.
 - **Leaves out:** 3D, paid software, public release, any student's recorded voice as a requirement.
 - **One child at home:** No step here needs a group.
@@ -867,7 +867,7 @@ A second course starts where the first courses end. Its door names one first cou
 - **Opening steps:** `ma-h1-consent-and-disclosure`, `ma-h1-intent-and-audience`, `ma-h1-plan-and-mix-sound`, `ma-h1-break-it-down`, `ma-h1-analyze-a-short-work`
 - **Lessons (of 80):** opening and entry steps 14; further or second-level leads 60; showing and second tries 6.
 - **Fit:** Three making leads and a meaning lead. The opening is counted at 14 lessons: after Photography, planning and sound; after Short Film, intent and analysis; after Animation, intent and sound. Consent (`ma-h1-consent-and-disclosure`) is re-set first. If it runs over, the sound world (`ma-h2-design-a-sound-world`) becomes a check.
-- **If you have had another course in this art:** After two first media courses the opening shrinks to the consent reset (2 lessons).
+- **If you have had another course in this art:** After two first media courses the opening shrinks to the consent reset (2 lessons) and any opening step neither course taught: sound after Photography and Animation, intent after Short Film and Animation.
 - **Assumes:** One first media course, or Media Studio 3 (who then needs all five opening steps).
 - **Leaves out:** Public release, a vulnerable person's story, stunts, drones.
 - **One child at home:** `ma-h2-another-persons-story`: Tells the story of one willing relative or neighbor, who sees it first. `ma-h2-lead-a-project`: Leads a one-person project. Leading a team is not claimed. `ma-h1-intent-and-audience`: One named person outside the home can be the audience, by private link or in person.

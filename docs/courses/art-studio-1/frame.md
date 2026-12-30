@@ -67,4 +67,4 @@ One link is named in the rows: unit 3 shares claim and evidence with grade 6 rea
 
 - **Unit 1 is tight.** The sketchbook's four pages are spread over lessons 1 to 6 so that no lesson holds two new things to show.
 - **Rights.** Every record was read in the holder's own open data on 2026-12-29. Needed before the unit plans: each object page opened once.
-- **For the materials list.** Everyday images for units 3 and 4, one new image for unit 3, lesson 5, and one for the year-end check.
+- **For the materials list.** Everyday images for units 3 and 4, one new image for unit 3, lesson 5, and one for the end check.

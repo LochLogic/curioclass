@@ -56,7 +56,7 @@ The dance rows carry no models. Five routines return: the **warm-up with a reaso
 
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
-| End check | 4 | 1 | 1 | Lessons 39 and 40. Samples units 2 and 4 on a new eight counts taught by the teacher or a recording. Warm-up, 6 minutes. Learn the eight, 7. In fours: choose one quality for a purpose given on a card, add one pause or off-beat accent, agree two points and rehearse, 11. Seven groups dance twice, 20 seconds a time with 30 to change over, 9. Each student writes the quality, where the pause or accent falls, and one note the group used, 5. Cool-down, 4. That is 42 of 45. The film is not sampled, because the once-a-week plan leaves that unit out. The respond lesson is a second try at the part marked "not yet" |
+| End check | 4 | 1 | 1 | Lessons 39 and 40. Samples units 2 and 4 on a new eight counts taught by the teacher or a recording. Warm-up, 6 minutes. Learn the eight, 7. In fours: choose one quality for a purpose given on a card, add one pause or off-beat accent, agree two points and rehearse, 11. Seven groups dance twice, 20 seconds a time with 30 to change over, 9. Each student writes the quality, where the pause or accent falls, one note the group used, and one choice another group made and what it did, 7. Cool-down, 4. That is 44 of 45. The film is not sampled, because the once-a-week plan leaves that unit out. The respond lesson is a second try at the part marked "not yet", then a log line beside the first one: what changed? |
 
 ## Cross-subject
 

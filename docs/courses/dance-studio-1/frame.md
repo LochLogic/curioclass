@@ -56,7 +56,7 @@ The dance rows carry no models. Five routines return: the **warm-up with a reaso
 
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
-| End check | 5 | 1 | 1 | Lessons 39 and 40. Samples units 1, 2, 4 and 5 on a new limit and an unseen clip. Warm-up, 6 minutes, each student adding one move and its reason to a partner. A one-minute clip played twice, and one sentence that describes and one that interprets, 7. Alone: eight counts from a limit on the board, with one device, 9. Seven dance at a time, twice each, four turns, 12. Each student writes the device and what the phrase was meant to do, 3. Cool-down, 4. That is 41 of 45. The learned phrase is not sampled, because the once-a-week plan leaves that unit out. The respond lesson is a second try at the part marked "not yet" |
+| End check | 5 | 1 | 1 | Lessons 39 and 40. Samples units 1, 2, 4 and 5 on a new limit and an unseen clip. Warm-up, 6 minutes, each student adding one move and its reason to a partner. A one-minute clip played twice, and one sentence that describes and one that interprets, 7. Alone: eight counts from a limit on the board, with one device, 9. Seven dance at a time, twice each, four turns, 12. Each student writes the device and what the phrase was meant to do, 3. Cool-down, 4. That is 41 of 45. The learned phrase is not sampled: the weekly plan omits it. The respond lesson is a second try at the part marked "not yet", then unit 2's limit and today's: what changed? |
 
 ## Cross-subject
 
