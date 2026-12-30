@@ -310,7 +310,7 @@ from_day,to_day,what,where,minutes,error,note
 112,113,s08-X112,Warm-up,5,,"Return privately at opening. After the independent exhibit response, use this slot only if R3 uses Partners (at or below one third). One expedition repair only."
 109,113,s08-R3,Partners,5,,Recheck independently at opening before showing the account. Repair once here only at or below one third. E112 takes Warm-up. Record closure.
 114,115,s08-X114,Warm-up,5,,"Return both privately at opening. D, interacting pressures. Only if both needs arise and at least as many as J, or sole need above one third or at 45 minutes."
-114,115,s08-P114,Warm-up,5,,"Return both privately at opening. J, attendance and choice. Only if both needs arise and more than D, or sole need above one third or at 45 minutes."
+114,115,s08-P114,Warm-up,5,,"Return both privately at opening. J, attendance and choice plus cued revision on teaching, community evidence or consent. Only if both needs arise and more than D, or sole need above one third or at 45 minutes."
 116,117,s08-X116,Warm-up,5,,"Return privately at opening. Recheck R4 independently and record closure. Repair E, L and P here only if at most one third missed R4 and hiring takes Partners."
 114,115,s08-X114,Partners,5,,"Return both privately at opening. D, interacting pressures. Only if the other need takes Warm-up (keep at 45), or sole need at or below one third on a full day."
-114,115,s08-P114,Partners,5,,"Return both privately at opening. J, attendance and choice. Only if the other need takes Warm-up (keep at 45), or sole need at or below one third on a full day."
+114,115,s08-P114,Partners,5,,"Return both privately at opening. J, attendance and choice plus cued revision on teaching, community evidence or consent. Only if the other need takes Warm-up (keep at 45), or sole need at or below one third on a full day."
