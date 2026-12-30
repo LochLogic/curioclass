@@ -5,7 +5,7 @@ unit: 2.1
 version: draft, not yet taught
 credit: ours
 ---
-# Key parts of an overhand throw
+# Parts of an overhand throw
 
 Watch one part at a time. Check only what you see.
 
