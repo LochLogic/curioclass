@@ -19,4 +19,4 @@ credit: ours
 
 <div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28"><b>Dairy and fortified soy swaps</b> • Calcium for bones<div style="height:.38in;border-bottom:1px solid #576976"></div></div>
 
-Lay the cards beside each strip. Some foods can do several jobs.
+Turn back to the pictures to check your match. Some foods can do several jobs.

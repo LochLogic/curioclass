@@ -9,7 +9,7 @@ credit: ours
 
 # More words
 
-Circle words from either board. Draw lines to join them into your idea. Add numbers to show the order.
+Point to words on either board in the order you want. Pause between ideas.
 
 <div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28">Protein foods • Fruit • Grains • Dairy • Vegetables</div>
 
