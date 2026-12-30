@@ -7,7 +7,7 @@ credit: Curio Class. Sources credited in the text and course source list.
 ---
 # Schooling and wealth
 
-**A record of classroom conditions.** America’s Black Holocaust Museum describes unequal schooling in the Jim Crow South. Black classrooms were often crowded. Some lacked desks for all pupils. A single teacher might be responsible for several age groups at once. Some pupils had no books. Others often had used books from white schools. Rural school calendars followed the cotton season, which shortened the year for pupils of either race. Most Black Southerners lived in rural areas then.  
+**A record of classroom conditions.** America’s Black Holocaust Museum describes unequal schooling in the Jim Crow South. White schools received more public money. Black classrooms were often crowded. Some lacked desks for all pupils. A single teacher might be responsible for several age groups at once. Some pupils had no books. Others often had used books from white schools. Rural school calendars followed the cotton season, which shortened the year for pupils of either race. Most Black Southerners lived in rural areas then.  
 *Curio Class paraphrase of the museum account.*
 
 **Survey.** Louisiana required separate railway accommodations. In 1896 the Supreme Court sustained the law in Plessy. A different legal barrier, Virginia’s 1902 voting tax, concerned participation in elections. In 1954 the Court held in Brown that segregation in public education violated equal protection.  
