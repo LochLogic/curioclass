@@ -22,6 +22,12 @@ First group ____________________________________________
 
 Second group __________________________________________
 
-Compare the long edges on your two workshop drawings.
+These labels agree because ________________________________
 
 ________________________________________________________
+
+**Second sort.** Do this after both groups above.
+
+[[s01-P10-8]]
+
+<div style="height:75mm;border:1px dashed black"></div>
