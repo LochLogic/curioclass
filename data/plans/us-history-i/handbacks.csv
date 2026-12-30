@@ -203,7 +203,7 @@ from_day,to_day,what,where,minutes,error,note
 107,108,s06-X107,Set-up,1,,"Return at opening. Return a private process cue, then put away. Defer teaching until 109."
 109,110,s06-X109,Warm-up,1,,Return at opening. Preserve retrieval. Attach s06-P109-21 for the first five independent minutes after a repeated access miss. Use the workshop only in the next five for many misses.
 108,109,s06-E1 s06-E2 s06-E3 s06-E4 s06-E5,Groups,6,,Return all three papers privately at opening. Assign one letter by lowest component. Move for one minute and contrast records for five. School writers start with s06-P109-25.
-107,109,s06-X107,Share,4,,"Return at opening. If protection or voting is outside the primary letter, use Share minutes 2 to 5 for a private correction and fresh retry, two minutes each if both."
+107,109,s06-X107 s06-P107-10 s06-P107-11,Share,4,,"Return privately. Carry unresolved practice even after a correct X107. One correction per distinction. For protection or voting outside the primary letter use Share minutes 2 to 5 for a private correction and fresh retry, two minutes each if both."
 97,102,s06-P97-1,Warm-up,5,,"Return Rules and participation with the removal map and marked explanations. If deferred, use the preceding three minutes for retrieval. Check explanations and repair the boundary and governing nation (Cherokee Nation) before the treaty. Keep for 104."
 98,99,s06-X98,On your own,2,,Weak prediction group in minutes 4 to 5 or 9 to 10 with late tickets. Test a further change beyond attendance. Give Q writers only a written prediction cue.
 103,104,s06-P103-4,Warm-up,1,P,Return separately by date and letter even after a correct exit. Written correction in minute six.
@@ -216,3 +216,4 @@ from_day,to_day,what,where,minutes,error,note
 101,102,s06-P101-7 s06-P101-8,Warm-up,1,,"Return the outstanding D or E retry separately, even after a correct X101. Correct its marked line during the explanation scan."
 107,109,s06-P107-7 s06-P107-8 s06-P107-9,On your own: revision and application,1,,"First revision minute. Correct the one outstanding jurisdiction, parents or membership line outside the primary assignment from the marked case and private cue."
 71,72,s04-X69 follow-up,Together,1,V,"Requested sentence comparison minute one, separate from AD and results. Return a different marked inquiry detail privately. Explain its effect on the reform link. Check privately during circulation after readiness practice."
+102,103,s06-P101-9 s06-P101-10,Warm-up,1,,Return the unresolved voice or readership retry separately even after a correct X102. Correct the marked line in minute six.

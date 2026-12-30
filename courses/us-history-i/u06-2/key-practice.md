@@ -38,7 +38,7 @@ audience: teacher
 
 **P106-2.** The National Native American Boarding School Healing Coalition seeks survivors’ own accounts. (N)
 
-**P106-3.** Renaming could disrupt family identity or drills could displace familiar routines. Voluntary interviews preserve perspectives missing from lists or schedules. Findings do not describe every child. (N)
+**P106-3.** Renaming could disrupt family identity or school bells could replace home routines. Interviews preserve memories missing from official records. Neither path establishes every child’s experience. (N)
 
 **P107-1.** County clerks. (G)
 
@@ -46,13 +46,13 @@ audience: teacher
 
 **P107-3.** Elk’s tribal allegiance at birth failed the Court’s jurisdiction test. Treaty or statute offered other routes compatible with tribal membership. Wong’s US birth to settled nondiplomats conferred citizenship only on him. Unequal permit denials in Yick Wo violated protection for noncitizens. In 1890 the eligible European man could apply, women’s routes could depend on marriage and Chinese immigrant men and women faced the 1882 naturalization bar, separate from entry limits. For all these residents, including Mexican and Native residents, states owe lawful process before deprivation and equal protection. Citizenship alone cannot settle voting. (G, H, J, M, O)
 
-**P107-6.** Only that dormitory scheduled drills. Other schools’ practices are unknown. (N)
+**P107-6.** This schedule documents drills at one dormitory. It does not establish whether other dormitories scheduled drills or whether any planned drill occurred. (N)
 
-**P107-7.** Leaving later could not change Elk’s tribal allegiance at birth under the Court’s jurisdiction test. (O)
+**P107-7.** A later address cannot establish US birthplace or allegiance under US jurisdiction at birth. Elk’s move did not change his birth allegiance. (O)
 
 **P107-8.** Wong qualified at birth. His parents needed their own citizenship route. (J)
 
-**P107-9.** Each Native nation sets its membership rules. US citizenship can coexist with tribal citizenship. (M)
+**P107-9.** The certificate documents US citizenship. Only the nation decides enrollment. A pending application leaves membership unproved but compatible with US citizenship. (M)
 
 **P107-10.** Noncitizens are persons. Loss of liberty requires due process and selective enforcement raises equal protection. (G)
 
@@ -62,7 +62,7 @@ audience: teacher
 
 **P109-2.** Use the assigned letter’s key below. Credit its distinction with evidence from that retry only.
 
-**P109-25.** The charter establishes public status. The register restricts entry to residents. Eleven of seventeen entrants graduated three years later. (A)
+**P109-25.** Actual access: the register excludes nonresidents. Later outcome: 11 of 17 graduated. Legal status: the charter makes the school public. (A)
 
 **P109-5.** No. The audition restricts entry despite free tuition. (A)
 
@@ -70,9 +70,9 @@ audience: teacher
 
 **P109-7.** Extra practice could explain the difference. Talent alone cannot be inferred. (C)
 
-**P109-8.** Publication gave these writers an audience without proving an end to discrimination. (D)
+**P109-8.** Acceptance opened a path to publication. It establishes neither actual readership nor an end to discrimination. (D)
 
-**P109-9.** One critic. The copies cannot establish wider reader opinion. (E)
+**P109-9.** One judgment from the columnist. Reprinting the same column reveals no other readers’ reactions. (E)
 
 **P109-10.** The fictional captain approves. The author could disagree. (I)
 
@@ -88,13 +88,13 @@ audience: teacher
 
 **P109-16.** No. The citizen falls short of the separate residence requirement. (H)
 
-**P109-17.** The birth establishes the child’s status only. Parents needed their own route and faced the bar. (J)
+**P109-17.** The Boston birth supports the child’s citizenship in 1892 under Wong’s rule. Only the separate court record supports the father’s naturalization in 1897. (J)
 
-**P109-18.** No. Both memberships can coexist. The nation determines its own citizenship. (M)
+**P109-18.** The nation approved enrollment in 1994. The federal certificate documents US citizenship in 2002. It shows no cancellation because the two memberships can coexist. (M)
 
 **P109-19.** Both have person protections. The French applicant met the racial condition while the Chinese immigrant faced the statutory bar. (N)
 
-**P109-20.** Elk’s birth failed the Court’s jurisdiction test. A treaty or statute could confer citizenship separately. (O)
+**P109-20.** The 1924 statute granted citizenship to the group it covered. A move alone shows neither a legal grant nor US jurisdiction at birth under Elk. (O)
 
 **P109-3.** Correct the selected link using an accurate detail and limit the inference to what it supports. For example, the comparison of signatures with the treaty requirement establishes a shortfall. (A, B, D, E, K, L, H)
 
@@ -119,3 +119,13 @@ audience: teacher
 **P109-24.** No. Citizenship establishes status. The separate registration condition remains unverified. (H)
 
 **P105-5.** Farm costs weaken Cleveland’s household benefit claim. Loss of over 90 million acres from Native control fits Harrison’s acquisition aim. Outcomes alone cannot establish intent. (K)
+
+**P103-6.** The proposal shows an intended route. The survey documents occupancy on its date. Neither proves construction. (F)
+
+**P106-5.** The witness can report the second and third speeches firsthand. The first speech needs another source because the witness arrived after it ended. (N)
+
+**P107-12.** Redirect the reminder to judges because they must send the notices. Clerks are responsible for receiving them. (G)
+
+**P105-6.** Cleveland’s words state his household aim, or Harrison’s state his acquisition aim. Neither establishes what Native recipients wanted. (K)
+
+**P105-7.** The federal total measures land loss. The Tribe’s elected committee protects treaty rights, showing continued government beyond what the total can establish. (L)

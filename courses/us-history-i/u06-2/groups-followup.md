@@ -15,10 +15,10 @@ credit: Curio Class. Sources credited in the text and course source list.
 
 **First revision minute.** Correct your marked line from Rights and citizenship using the assigned cue.
 
-**Jurisdiction.** Compare Elk’s allegiance at birth with his later move.
+**Jurisdiction.** Check which birth facts the moving record supplies.
 
 **Parents.** Trace Wong’s citizenship and his parents’ eligibility separately.
 
-**Membership.** Check who sets each membership rule and whether both memberships can coexist.
+**Membership.** Check what each document proves and who decides the pending application.
 
 **Day school.** [[s06-P109-21]]

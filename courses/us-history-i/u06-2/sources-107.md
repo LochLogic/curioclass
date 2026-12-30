@@ -11,7 +11,7 @@ credit: Curio Class. Sources credited in the text and course source list.
 
 **Supreme Court files**
 
-Elk v. Wilkins (1884). Leaving his tribal community did not change Elk’s birth under tribal allegiance. His claim failed the Court’s jurisdiction test. Treaties or statutes could confer citizenship before 1924. Nations set membership rules. Tribal and US citizenship can coexist. (Bureau of Indian Affairs.)
+Elk v. Wilkins (1884). Leaving his tribal community did not change Elk’s birth under tribal allegiance. His claim failed the Court’s jurisdiction test. Treaties or statutes could confer citizenship before 1924. Nations set membership rules. Tribal and US citizenship can coexist. (Bureau of Indian Affairs, citizenship FAQ and tribal enrollment guide.)
 
 Yick Wo v. Hopkins (1886). San Francisco denied Chinese laundry operators permits while granting nearly all others. Unequal enforcement against noncitizens was unconstitutional.
 
@@ -35,7 +35,7 @@ California’s 1851 claims process cost some successful claimants land in legal 
 | Yick Wo | ___ | ___ | ___ |
 | Wong | ___ | ___ | ___ |
 
-**Invented for practice.** Correct only your assigned claim in writing. Give a reason from the evidence.
+**Invented for practice.** Correct your claim or judge your file in writing. Give a reason.
 
 **N** [[s06-P107-6]]
 

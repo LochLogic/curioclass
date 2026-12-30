@@ -28,7 +28,7 @@ E3 and E4 print as 3a and 3b. E5 prints as 4. Apply the record criteria separate
 
 **E1.** Losing secondary access at Ware despite primary provision could narrow training, jobs and savings for children’s education. Brown rejected separate schooling but neither decision measures later attendance or wealth. (A, B, C)
 
-**E2.** Howard authorized preparation for teaching and professions without establishing placements. The Cambridge reviewer saw Dunbar and Chesnutt each replacing stereotypes with Black inner lives. Springfield condemned Twain while Saturday praised his moral conflict. Reviews reveal particular responses, not universal effects. (D, E, I)
+**E2.** Howard authorized preparation for teaching and professions without establishing placements. The Cambridge reviewer saw Dunbar and Chesnutt each replacing stereotypes with Black inner lives. Springfield supported rejecting the novel on moral grounds. The Saturday Review praised its humor and Huck’s struggle over betraying Jim. Reviews reveal particular responses, not universal effects. (D, E, I)
 
 **E3.** The 10% in W2 fell below W1’s three-fourths. Compensation addressed a taking. Under W3 negotiated and ratified sales after individual division could move farmland to settlers. Pressure toward individual tenure could reduce shared authority without proving governments vanished. (F, K, L, P)
 
