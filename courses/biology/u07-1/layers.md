@@ -19,6 +19,8 @@ Older          --o--           --o--
 ==========================================
 ~~~
 
-Read from the bottom up. Trace the shared plan and locate the first preserved example of each joint. Which groups can you compare with the sequence record?
+Read from the bottom up. Trace the shared plan and locate the first preserved example of each joint.
+
+[[s07-P97-10]]
 
 Claim __________ Evidence __________ Reasoning __________
