@@ -18,3 +18,5 @@ Keep off student desks. Accept other supported answers. Give the cue before revi
 **s04-P50q** Workers could clear debris so deliveries can reach shops, or repair damaged shops so merchants can store goods.
 
 **s04-P50g** He expected to defend people and free them. By 1917 he saw a campaign for conquest.
+
+**Second tries for day 49.** D • B establishes that Ottoman authorities organized deportation and mass murder. A reports one family’s escape. T • Collecting books keeps Armenian writing in use, or the gallery shares today’s Armenian life with visitors. L • Ottoman authorities organized the deportations. The main campaign was in 1915 and 1916.
