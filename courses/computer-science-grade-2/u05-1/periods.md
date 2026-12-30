@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 5.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Use the reference face for checking. Cover bands with broad tabs for fitting. Fit by label, not length. Spacing shows order only. Say "People used the abacus before 1946. We leave the space to the left blank because we do not know how far back its use goes."
+teacher_note: Use the reference face for checking. Cover bands with broad tabs for fitting. Fit by label, not length. Spacing shows order only. Say "People used the abacus before 1946. We leave that end open because we do not know how far back its use goes."
 ---
 # Periods
 
