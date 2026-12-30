@@ -24,3 +24,7 @@ V means still visible at the stop. Water beads. Rubbing alcohol and cooking oil 
 | Gray | 310 | 190 | V | draft at water coin |
 
 Mark matched sets. Keep flagged rows visible.
+
+## Full paper audit
+
+After checking conditions and flags, draw a line for each matched water and rubbing alcohol pair in your notebook. Label each end with a time or status. Mark which edge went first. Explain where a time difference cannot be calculated and why.

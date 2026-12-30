@@ -10,21 +10,23 @@ credit: ours
 
 Day 19. All three m=n pairs remain intact, move closer and keep moving. Look for motion arrows. Start with plant extract, then reaction and sealant.
 
-Day 20. Nine seconds.
+Day 20. Nine seconds. For the full Coin watch audit exclude Gray because of the draft. Alcohol goes first in Red (214 s versus V), Blue (228 versus 399 s) and Gold (207 s versus V). Only Blue gives a measured gap, 171 s. Red and Gold have no observed water loss by 420 s.
 
-Day 21. A time when the edge disappears, or a later bound if still visible.
+Day 21. Choose the second liquid in the outdoor case. Lower vapor pressure (7 kPa) at equal temperature supports stronger attraction. Faster outdoor drying cannot prove it. A time when the edge disappears, or a later bound if still visible.
 
-Day 22. Noon and one place separate drops. The other times record observations.
+Day 22. Choose the first liquid in the outdoor case. Lower vapor pressure (8 kPa) at equal temperature supports stronger attraction. Faster outdoor drying cannot prove it. Noon and one place separate drops. The other times record observations.
 
 Day 23. The lower value, 11 kPa, supports stronger pulls. The three r=s links survive as neighbors change.
 
-Day 24. Negative regions repel, with outward arrows and distinct centers. At contact outer electron regions resist approach before nuclei touch. The t=u links survive melting with changed neighbors. The v=w pairs move farther apart intact on boiling.
+Day 24. Negative regions repel, with outward arrows and distinct centers. B and C have the smaller gap. Their outer electron regions resist closer approach, pushing B left and C right while their nuclei remain apart. The t=u links survive melting with changed neighbors. The v=w pairs move farther apart intact on boiling.
 
-Day 25. Match pressure.
+Day 25. Choose the second liquid in the outdoor case. Lower vapor pressure (5 kPa) at equal temperature supports stronger attraction. Faster outdoor drying cannot prove it. Match pressure.
 
 Day 26. The trapped charge stays at its site.
 
 Day 27. Accept turns preserving chain connections and both links.
+
+<div style="break-before:page"></div>
 
 ## Second tries
 
@@ -41,6 +43,9 @@ Read only the assigned case aloud as invented for practice. Give the check after
 | F23-8 | A solid of k:l pairs melts without reaction. Sketch the particles afterward. | Intact k:l pairs change arrangement. |
 | F24-7 | Show forces on two nearby positive regions. | Arrows point apart. |
 | F24-8 | A stamp presses paper. Sketch where resistance begins and locate the nuclei. | Outer electron regions resist closer approach with nuclei apart. |
-| F24-9 | Molecular rings melt. Sketch two rings afterward. | Both rings remain closed and change neighbors. |
+| F24-9 | Molecular rings start in two rows. <br> `(a) (b)` <br> `(c) (d)` <br> Sketch the particles after melting. Explain changes in links and neighbors. | Keep all four rings closed. Show rearrangement and identify a changed neighbor, for example a beside d instead of b. Accept any defensible rearrangement. |
 | F24-10 | A liquid of linked triples evaporates. Draw two vapor particles. | Two intact triples are far apart. |
 | F24-11 | For two comparable pure liquids, boiling was measured in a valley and on a peak. What condition needs checking? Why? | Check external pressure. A mismatch could shift boiling independently of attraction. |
+| F21-8 | Comparable pure liquids at 26 °C have equilibrium vapor pressures of 4 and 15 kPa. The second dries faster outside. Which has stronger evidence of greater attraction? Why? | The first. Lower vapor pressure (4 kPa) at equal temperature supports stronger attraction. Faster outdoor drying cannot prove it. |
+| F22-12 | Comparable pure liquids at 22 °C have equilibrium vapor pressures of 18 and 10 kPa. The first dries faster outside. Which has stronger evidence of greater attraction? Why? | The second. Lower vapor pressure (10 kPa) at equal temperature supports stronger attraction. Faster outdoor drying cannot prove it. |
+| F24-14 | Comparable pure liquids at 29 °C have equilibrium vapor pressures of 7 and 22 kPa. The second dries faster outside. Which has stronger evidence of greater attraction? Why? | The first. Lower vapor pressure (7 kPa) at equal temperature supports stronger attraction. Faster outdoor drying cannot prove it. |

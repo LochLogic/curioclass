@@ -30,7 +30,7 @@ Clock step ______ seconds   Stop rule ______
 
 ## Water only
 
-Date ______   Change and reason ______  Height ______   Drop size ______
+Date ______   Change and observation ______  Height ______   Drop size ______
 
 Count through first overflow. Mark incomplete resets.
 

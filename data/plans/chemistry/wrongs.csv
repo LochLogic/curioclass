@@ -222,7 +222,7 @@ s02-P20-2,Move paper to the edge of the tray.,,,x,Use this description only for 
 s02-P20-3,A broad patch is a finished drying event.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P20-4,Include Gray as a matched pair.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F20-5,Recording 8.700 adds precision.,,,C,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P20-6,Enter the stop time as the actual loss time.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P20-6,Both edges disappeared together at 360 s.,,,x,Record only this claim. Describe other gaps separately.
 s02-P21-1,Use 16 neutrons.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P21-2,Vary the height to keep delivery constant.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P21-3,Replace E with the nearest complete count.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
@@ -240,7 +240,7 @@ s02-P23-2,Split a connected sheet at every mark.,,,x,Use this description only f
 s02-P23-3,Argon atoms split when the solid melts.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F23-4,The higher pressure means stronger attraction.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F23-5,Melting separates the atoms.,,,I,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P23-6,The argon melting entry also gives its hardness.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P23-6,The squeezed argon sketch proves its thickness fell by half.,,,x,Record only this claim. Describe other gaps separately.
 s02-P24-1,Glass proves it will spread on waxed paper.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P24-2,Any pair of points can be compared without checking the rows.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F24-3,The same charges pull together.,,,G,Use this description only for the stated response. Check the marked feature against the evidence.
@@ -286,7 +286,14 @@ s02-F23-7,The fastest loss proves the strongest pulls.,,,B,Record only this resp
 s02-F23-8,Each k separates from l.,,,I,Record only this response. Describe other gaps separately.
 s02-F24-7,Positive regions attract.,,,G,Record only this response. Describe other gaps separately.
 s02-F24-8,Nuclei collide first.,,,H,Record only this response. Describe other gaps separately.
-s02-F24-9,Rings break into atoms.,,,I,Record only this response. Describe other gaps separately.
+s02-F24-9,The four rings split into separate atoms on melting.,,,I,Record only this claim. Describe other gaps separately.
 s02-F24-10,Six separate atoms form.,,,A,Record only this response. Describe other gaps separately.
 s02-F24-11,Altitude never matters.,,,x,Record only this response. Describe other gaps separately.
 s02-P23-9,The mark proves that graphite melted.,,,x,Ask what evidence shows a change of state. Return to the observation.
+s02-P19-12,Count all five drops through E.,,,x,Record only this claim. Describe other gaps separately.
+s02-F21-7,"The first dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F21-8,"The second dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F22-11,"The second dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F22-12,"The first dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F24-13,"The first dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F24-14,"The second dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
