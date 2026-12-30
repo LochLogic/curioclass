@@ -8,6 +8,8 @@ teacher_note: Use as the whole half slip. Say the record is invented for practic
 ---
 # Exit card 71
 
+Private folder number __________
+
 Invented for practice. A twice-elected official ordered equal aid access. Independent records show deliveries in only two districts.
 
 Use exit card 71. How well does that act meet an equal treatment standard?

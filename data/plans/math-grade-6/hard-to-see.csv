@@ -109,10 +109,23 @@ day,idea,kind,note
 108,Copying an entire collection,moves,Each copy contains all the dots from the preceding step.
 109,An outside multiplier and a grouped base,hidden,A factor outside the base appears only once.
 110,Counting square and cubic units,hidden,The exponent controls the units as well as the number.
-111,An extra copy of a factor,hidden,Grouping changes how often a factor occurs.
+111,An extra copy of a factor,hidden,Putting a factor inside a squared base makes that factor repeat.
 112,Two roles in a single row,hidden,The same row holds a chosen input and a resulting output.
 113,Reading two different interval sizes,moves,One row becomes a point by two moves on different scales.
 114,A positive height at input zero,picture is enough,A graph can start above zero even when the input is zero.
 115,How the gap in pay builds over time,picture is enough,A difference between two hourly changes accumulates across the same number of hours.
 116,One letter with two different jobs,hidden,An equation can restrict a letter that was free to take several values in an expression.
 117,Whether a changed method survives a fresh example,hidden,A changed answer may hide an unchanged method.
+118,The last part of a batch must be measured against a full batch.,picture is enough,Equal intervals make the leftover visible inside a group of six parts.
+119,A missing place in a decimal sum still represents a specific unit.,hidden,An empty column can hide the zero that connects a trade to the next place.
+120,A zero can name a chosen level even when something is there.,hidden,Two marks can share a count and still require different direction signs.
+121,Reflecting twice brings the starting point back.,moves,Tracing the second trip distinguishes reflection from simply removing a sign.
+122,Up on the upright scale becomes right when the paper turns clockwise.,moves,Tracking one end through a turn preserves which way the values increase.
+123,Two negative labels may sit very close together despite different forms.,picture is enough,Matching fifths to tenths reveals which card belongs just left of the fixed point.
+124,The greater underwater elevation describes a shallower position.,picture is enough,Moving toward the surface raises the elevation while reducing depth.
+125,A point can be negative even though its distance is positive.,moves,A copied length can be turned around without changing its measure.
+126,Farther left can mean more owed.,hidden,A long segment extending left ends at a smaller balance.
+127,The boundary and the direction answer different questions.,hidden,Equality decides the circle while the order of the points decides the shading.
+128,Splitting a gap again always gives another point.,many tries,Every new gap has room for another rational solution even after the ticks crowd together.
+129,The same comparison can allow a continuous stretch or only separate dots.,picture is enough,Equal signs admit an endpoint but the quantity determines whether points between ticks qualify.
+130,A correct graph can conceal an incorrect reason for the endpoint.,hidden,A correct arrow can accompany a mistaken decision about equality. Check the trials independently.

@@ -1,0 +1,22 @@
+---
+piece: blank
+course: us-history-i
+unit: 6.1
+version: draft
+credit: Curio Class. Sources credited in the text and course source list.
+---
+# Racial terror and enforcement
+
+Notice of racist threats and killing. Either reading may be used silently.
+
+**Regional investigation.** The Equal Justice Initiative documented white mob violence against Black people in twelve Southern states from 1877 to 1950. Its report also discusses states outside this count. Mobs used lynching, killing without lawful trial, to enforce racial hierarchy. Public killings sent warnings to people beyond the immediate targets. Failure to hold perpetrators accountable helped sustain the threat.
+
+**Earlier testimony.** In South Carolina, Black teacher and preacher Elias Hill gave sworn testimony to Congress on July 25, 1871. He recounted demands from masked attackers. They wanted him to stop preaching and publicly renounce his political affiliation. They threatened his life. (Joint Select Committee, volume 5, page 1408.)
+
+**Quiet alternative to both paragraphs.** The Equal Justice Initiative studied enforcement of white supremacy in twelve Southern states, 1877 to 1950. The study traces how intimidation limited Black public life across communities. The regional series has a defined boundary. Separately, in 1871, Elias Hill reported political pressure to Congress. In South Carolina, people demanded that he give up preaching and publish a statement rejecting his political affiliation.
+
+Record | Maker and date | Target | Reach | Silence or omission
+
+Study ___ / ___ / ___ / ___
+
+Testimony ___ / ___ / ___ / ___

@@ -411,7 +411,7 @@ def load(every=False):
                             subject_label=labels[r['subject']], color=colors[r['subject']],
                             units=units, checks=checks, year=year, days=int(r['days']), n_units=int(r['units']),
                             minutes=(int(r['minutes_min']), int(r['minutes_max'])), per_week=float(r['per_week']) if '.' in r['per_week'] else int(r['per_week']),
-                            weeks=int(r['weeks']), term=r['term'], adapted=not re.match(r'None\b', base),
+                            weeks=int(r['weeks'] or 0), term=r['term'], adapted=not re.match(r'None\b', base),
                             url='/courses/%s/' % slug, placed=bool(cal), shown=slug in SHOWN_COURSES))
     order = {g: i for i, g in enumerate(GRADE_ORDER)}
     if every:
@@ -419,7 +419,7 @@ def load(every=False):
     courses.sort(key=lambda c: ([s for s, _, _ in subs].index(c['subject']), order[c['grade']], c['term'] != 'year',
                                 c['term'] == 'spring', c['slug']))
     by_subject = defaultdict(list)
-    line = lambda c: c['slug'].split('-grades-')[0] if c['subject'] == 'arts' else c['subject']   # an arts form
+    line = lambda c: ARTS_LINE.get(c['slug'], c['slug']) if c['subject'] == 'arts' else c['subject']
     for c in courses:
         by_subject[line(c)].append(c)
     for c in courses:
@@ -434,6 +434,21 @@ def load(every=False):
     return courses
 
 
+def arts_lines():
+    """{arts course id: the line it sits in, for "before" and "after"}: a strand's K to 8 courses follow one another
+    (music, visual art, and the studios of each art). A high school course, an optional set and an add-on stand alone:
+    order there is a choice (docs/courses/arts/PROGRAM.md)."""
+    out = {}
+    with open(os.path.join(ROOT, 'data', 'plans', 'course-list.csv'), encoding='utf-8', newline='') as f:
+        for r in csv.DictReader(f):
+            if r['subject'] == 'arts' and not r['offer'] and r['grade'] in 'K12345678':
+                out[r['id']] = 'arts:' + r['strand'].split('|')[0]
+    return out
+
+
+ARTS_LINE = arts_lines()
+
+
 def lede(c):
     if c['subject'] not in SUBJECT_LABEL:      # an after-core course (Front Office only): its own title says it all
         return '%s: %d units over %d days, from "%s" to "%s".' % (
@@ -446,9 +461,10 @@ def lede(c):
 def shape(c):
     lo, hi = c['minutes']
     mins = '%d to %d minutes' % (lo, hi) if lo != hi else '%d minutes' % lo
-    term = {'year': 'the whole school year' if c['weeks'] >= 32 else 'weeks 1 to %d of the school year' % c['weeks'],
+    # an optional set of units (course-list.csv `offer`) has no weeks of its own: a teacher drops one in at any time
+    term = {'year': 'any time in the school year' if not c['weeks'] else 'the whole school year' if c['weeks'] >= 32 else 'weeks 1 to %d of the school year' % c['weeks'],
             'fall': 'the fall half of the year', 'spring': 'the spring half of the year'}
-    pw = 'every school day' if c['per_week'] == 5 else 'every other week' if c['per_week'] == 0.5 else '%s days a week' % WORDS.get(c['per_week'], c['per_week'])
+    pw = 'every school day' if c['per_week'] == 5 else 'every other week' if c['per_week'] == 0.5 else 'one day a week' if c['per_week'] == 1 else '%s days a week' % WORDS.get(c['per_week'], c['per_week'])
     return dict(minutes=mins, per_week=pw, days=c['days'], weeks=c['weeks'], term=term[c['term']])
 
 

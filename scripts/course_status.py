@@ -94,19 +94,31 @@ for t in tools:
 # The courses are data/plans/course-list.csv (consolidation step 4.C): its id is the frame slug, and its catalog_key
 # joins the placement above only to attach topic and tool counts. Shared topic sets stay from the placement.
 COURSE_LIST = rows('data/plans/course-list.csv')
-_listed = {r['catalog_key'] for r in COURSE_LIST}
+# A catalog_key cell may name several placements (`a|b`: visual art 3 to 5 also holds media arts), and one placement may
+# belong to several courses (every arts one since 2026-12-29). Its topics and tools then count once, for the subject
+# ("several" below), and never under one of those courses.
+_keys = lambda r: [k for k in r['catalog_key'].split('|') if k]
+_users = collections.Counter(k for r in COURSE_LIST for k in set(_keys(r)))
+_listed = set(_users)
 for key in [k for k, d in info.items() if d['kind'] == 'course']:
     assert key in _listed, 'course %s is placed from the catalogue but has no row in data/plans/course-list.csv' % key
     del_ = info.pop(key)
     info['_cat:' + key] = del_
+for key in [k for k in _listed if _users[k] > 1 and '_cat:' + k in info]:
+    info['several:' + key] = dict(info.pop('_cat:' + key), kind='several')
 _folded = []   # status folded:<course id>: taught inside that course (Personal Finance in Economics, Cory 2026-11-26)
 for i, r in enumerate(COURSE_LIST):
-    cat = info.pop('_cat:' + r['catalog_key'], None) or dict(mods=0, tools=collections.Counter())
+    cat = dict(mods=0, tools=collections.Counter())
+    for got in [info.pop('_cat:' + k, None) for k in _keys(r)]:
+        if got:
+            cat['mods'] += got['mods']
+            cat['tools'].update(got['tools'])
     if r['status'].startswith('folded:'):
         _folded.append((r['status'].split(':', 1)[1], cat))
         continue
     info[r['id']] = dict(kind='course', title=r['title'], subject=r['subject'], sort=(i,), mods=cat['mods'],
-                         tools=cat['tools'], core=r['core'] == 'yes', fid='', status=r['status'])
+                         tools=cat['tools'], core=r['core'] == 'yes', fid='', status=r['status'],
+                         offer=r.get('offer') or '', grade=r['grade'], lessons=r.get('lessons') or '')
 for into, cat in _folded:   # its topics and tools count under the course that teaches it
     assert into in info, 'folded into %s, which is not in data/plans/course-list.csv' % into
     info[into]['mods'] += cat['mods']
@@ -123,7 +135,7 @@ for k, d in info.items():
 
 # progression rows by subject and grade (data/progressions/<subject>.csv)
 PROG = {}
-for s_ in sorted(f[:-4] for f in os.listdir('data/progressions') if f.endswith('.csv') and not f.endswith('-excluded.csv')):
+for s_ in sorted(f[:-4] for f in os.listdir('data/progressions') if f.endswith('.csv') and not f.endswith('-excluded.csv') and f != 'arts-courses.csv'):
     if has(f'data/progressions/{s_}.csv'):
         PROG[s_] = {r['grade'].strip().upper() for r in rows(f'data/progressions/{s_}.csv')}
 
@@ -226,8 +238,9 @@ A('**What this is.** A status table, not a plan. It shows the gap between what e
   'Every course on it is to be finished to the bar (Cory, 2026-11-11). The build order is docs/ROADMAP.md; '
   'the current state is docs/HANDOFF.md.\n')
 A('**How courses are counted.** As a school would schedule them: math, English language arts, science and '
-  'social studies by grade and then by named high school course; every other subject by discipline and grade '
-  'band, except computer science (one per grade K to 12) and library (one per grade K to 5, then one '
+  'social studies by grade and then by named high school course; music and visual art by grade to grade 5, then arts '
+  'studios in grades 6 to 8 and named high school courses, with two optional drama and dance sets; every other '
+  'subject by discipline and grade band, except computer science (one per grade K to 12) and library (one per grade K to 5, then one '
   'each for middle and high school); world languages by language. The catalog has 93 pages (a subject at a grade or band), which is a '
   'different count: some pages hold several courses and some hold none.\n')
 A('**The layers** (docs/ROADMAP.md, "The layers"). Standards are loaded for every subject, the shared approach '
@@ -264,10 +277,12 @@ for s, label in groups:
     cells = [layer_cells(k, d) for k, d in ds]
     tc = collections.Counter()
     for _, d in ds: tc.update(d['tools'])
+    several = [d for d in info.values() if d['kind'] == 'several' and d['subject'] == s]
+    for d in several: tc.update(d['tools'])
     lad = collections.Counter()
     for k, d_ in ds: lad.update(ladder(k, d_['fid'])[0])
     r = dict(n=len(ds), core=sum(d['core'] for _, d in ds), spine=sum(c[3] != 'no' for c in cells),
-             plans=sum(c[4] != 'no' for c in cells), mods=sum(d['mods'] for _, d in ds),
+             plans=sum(c[4] != 'no' for c in cells), mods=sum(d['mods'] for d in [d for _, d in ds] + several),
              spec=tc['spec'] + tc['idea'], built=tc['built'], live=tc['live'],
              units=lad['units'], sections=lad['sections'], written=lad['written'], cheap=lad['cheap'],
              read=lad['read'], taught=lad['taught'])
@@ -294,12 +309,22 @@ for s, label in groups:
         ru, ap, pr, sp, pl = layer_cells(k, d)
         t = d['tools']
         lad, strip = ladder(k, d['fid'])
-        js['courses'].append(dict(title=d['title'], course=k, status=d['status'], core=d['core'], rubric=ru, approach=ap, prog=pr, spine=sp, plans=pl,
+        js['courses'].append(dict(title=d['title'], course=k, status=d['status'], offer=d['offer'], grade=d['grade'], lessons=d['lessons'], core=d['core'], rubric=ru, approach=ap, prog=pr, spine=sp, plans=pl,
                                   mods=d['mods'], spec=t['spec'] + t['idea'], built=t['built'], live=t['live'], **lad))
         if strip: J['strips'].append(dict(title=d['title'], **lad, **strip))
-        A(f"| {d['title']} | {'yes' if d['core'] else ''} | {ru} | {ap} | {pr} | {sp} | {pl} | {d['mods']} | "
+        A(f"| {d['title']}{' (add-on)' if d['offer'] == 'add-on' else ''} | {'yes' if d['core'] else ''} | {ru} | {ap} | {pr} | {sp} | {pl} | {d['mods']} | "
           f"{t['spec'] + t['idea']} / {t['built']} / {t['live']} |")
     A('')
+    several = sorted([d for d in info.values() if d['kind'] == 'several' and d['subject'] == s], key=lambda d: d['sort'])
+    if several:
+        A('Topics and tools that serve several of these courses. They are counted once, in the summary above, not in '
+          'the course rows.\n')
+        A('| Topic set | Topics | Tools: spec / built / live |')
+        A('|---|---|---|')
+        for d in several:
+            t = d['tools']
+            A(f"| {d['title']} | {d['mods']} | {t['spec'] + t['idea']} / {t['built']} / {t['live']} |")
+        A('')
 
 sh = sorted([(k, d) for k, d in info.items() if d['kind'] == 'shared'], key=lambda kd: (kd[1]['subject'], kd[1]['sort']))
 A('## Topics that belong to no single course\n')

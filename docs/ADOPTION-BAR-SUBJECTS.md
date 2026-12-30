@@ -9,7 +9,7 @@ Work on the subjects on this page waits behind math, English language arts, scie
 is complementary, such as a shared rule or a standards fix that serves both. Social studies is core. Every course
 is still finished to the bar; this sets the order, not the scope.
 
-**What this page is for.** Every one of the 120 courses (118 active, 2 world languages shelved) is to be finished to the adoption bar (docs/FOUNDATION.md,
+**What this page is for.** Every one of the 150 courses (148 active, 2 world languages shelved) is to be finished to the adoption bar (docs/FOUNDATION.md,
 section 4; docs/ADOPTION-BAR.md). Math has a rubric file; English language arts and science rubrics are drafted
 separately. This page writes the bar for every other subject: one shared core, then a short part per subject.
 
@@ -211,7 +211,9 @@ reasons and rights; the sensitive topics and their teacher notes. **Confidence:*
 
 ### 2. Arts: visual arts, music, theater, dance, media arts
 
-Twenty courses: five disciplines, four bands.
+Fifty-one courses in five disciplines (docs/courses/arts/PROGRAM.md; Lemay, 2026-12-29). The nine criteria below hold for
+every one. For criterion 1, a "course" is also the short year of a K to 5 course; an optional drama and dance set meets it
+across its eight units; the Portfolio Year meets it through each student's plan.
 
 **Rests on.** Texas fine arts rubric (2025) and California's five categories, read in full by the writer;
 Oklahoma's rubric (2024; four gateways, the fourth on state law), read in full by the expert.
@@ -234,10 +236,15 @@ discipline's words; one culture's canon; a plan that needs a daily period.
 performing art, so the performing is in the room.
 
 **Standards.** data/standards/ncas-performance-standards.txt (2014; a national revision is under way, no date). The
-standards are by grade to grade 8; our courses are bands.
+standards are by grade to grade 8 and by three levels in high school. An arts course does not teach every standard of its
+grade. Each id of a taught grade is checked, taught in part, or not taught with a stated reason, and none is silent
+(docs/courses/arts/STANDARD.md, section 3.1; Lemay, 2026-12-29). Where the core bar or this page asks for every standard of
+a course, an arts course is held to every id it claims, with every part taught and checked, and to a reason for each id it
+does not claim. This holds for the arts only.
 
-**Scope and sequence states:** which grade's standards fall in which year of the band. **Unit plan fills (field 2):** the
-technique, the works studied and the showing. **Confidence:** likely for the instruments, thin for the evidence.
+**Scope and sequence states:** the ids checked, taught in part and not taught, the unit and day that checks each, and what
+the short plan keeps. **Unit plan fills (field 2):** the steps, the ids and their parts, the technique, the works studied,
+the showing and the two ways in. **Confidence:** likely for the instruments, thin for the evidence.
 
 ### 3. Health
 
@@ -565,7 +572,7 @@ every row but social studies waits behind the core work unless it is complementa
 | All ten active subjects | An approach page per subject (layer 3) that fills the section plan's subject slots: the kinds of day and the form of daily evidence | Agent drafts, Cory's yes |
 | Social studies (16) | Done 2026-11-13: the standard chosen (option d) and loaded (data/standards/ma-hss-2018.txt), the course list redrawn, the check states named, economics and geography references named (STANDARD.md). Edition confirmed: C3 Framework, 2013, June 2017 revised PDF, matching data/standards/c3-indicators.txt. The psychology standard (APA 2022) is loaded as data/standards/apa-hs-psych-2022.txt. Still owed: plan informed action once a year per course, up to three times if the evidence shows a need | Agent |
 | AP and psychology topics (26), in whichever subject they sit | The AP topics have no standards file; psychology's standard is data/standards/apa-hs-psych-2022.txt. Mark them now as not yet standards-checked. **Do not lose this note (Cory): the course framework is loaded when that course's scope and sequence is written** | Agent |
-| Arts (20) | Done 2026-11-16 (docs/courses/arts/STANDARD.md): the band-year rule (K to 8 by grade; high school levels I to III by what a student has done), reuse terms read at source, revision watch set (May and November). Lens, base-text scout and APPROACH draft written. Music strand (a full composition and theory course plus an ensemble companion page, docs/reviews/arts-hs-music-and-levels-2026-11-16.md), pacing and the levels rule settled 2026-11-16 (Desk cards q-later-*); music strand ids now pass scripts/standards.py. Full music course confirmed (Desk card q-later-followups-1). Read cold and fixed 2026-11-19 (docs/reviews/prework-arts-read-2026-11-19.md). Approach yes, own-words file, high school short path and leave-out note decided 2026-11-20 (Desk q-prework-arts-1). Own-words file written and read 2026-11-20 (data/standards/ncas-performance-standards-words.txt). Progression data/progressions/arts.csv drafted, read cold and fixed 2026-11-20. NCAS id-membership checking (later.csv L83) and the 63 high school music composition and theory strand ids were completed 2026-11-21. Stage 1 second-model read and fix pass 2026-11-21 (docs/reviews/prework-arts-fixes-2026-11-20.md) | Agent |
+| Arts (51) | Rebuilt 2026-12-29 (Lemay): 51 courses replace the 20 band courses, whose work and reads no longer count. Standard, claims rule, time and short plans: docs/courses/arts/STANDARD.md. Program and page test: PROGRAM.md. Scopes: COURSES.md. Approach: APPROACH.md (all in docs/courses/arts/). Still holds from 2026-11: reuse terms read at source, the own-words file (data/standards/ncas-performance-standards-words.txt), the revision watch (May and November) and the id check in scripts/standards.py. Owed: the new data/progressions/arts.csv, arts-courses.csv and arts-excluded.csv, read cold; then a frame for each course. Open with the owner: PROGRAM.md, section 8 | Lead |
 | Health (4) | Done 2026-11-16 (docs/courses/health/STANDARD.md): one topic module read in part, band coverage map drafted, sensitive-unit removal rule, 2007 to 2024 note and header (2026-11-11). Lens, scout and APPROACH draft written. Pacing settled 2026-11-16 (Desk card q-later-arts-health-pe). Read cold and fixed 2026-11-19; own words for NHES and HECAT; progression data/progressions/health.csv read and fixed 2026-11-19. Cory's eight calls applied 2026-11-20 (Desk q-prework-health-pe-1 and -2). Owed: each band's planner reads its modules; the body-names sensitivity read (later.csv L85). Approach page approved 2026-11-21 (Desk q-prework-open-1); stage 1 second-model read and fix pass 2026-11-20 (docs/reviews/prework-health-fixes-2026-11-20.md) | Agent |
 | Physical education (4) | Done 2026-11-16 (docs/courses/physical-education/STANDARD.md): the five-to-four map (2026-11-11), appropriate practice read in part, grade-outcome rule, review tool's K to 5 tables read in part. Lens, scout and APPROACH draft written. Pacing (elementary 2 to 3 sessions a week) settled 2026-11-16 (Desk cards q-later-*). Review tool's tables all read 2026-11-19 (L46). Read cold and fixed 2026-11-19; progression data/progressions/physical-education.csv read and fixed 2026-11-19. Cory's calls applied 2026-11-20 (two required years plus two electives, water safety, sacred dances). Approach page approved 2026-11-21 (Desk q-prework-open-1); stage 1 second-model read and fix pass 2026-11-20 (docs/reviews/prework-physical-education-fixes-2026-11-20.md) | Agent |
 | Computer science (13) | Done 2026-11-16: header and the 135 Specialty ids (2026-11-11); all 331 statements under the standards' own licence (data/standards/csta-2026-statements.txt, CC BY-NC-SA, planning only, LICENSE-CONTENT). STANDARD, lens, scout and APPROACH draft in docs/courses/computer-science/. One course per grade K to 12 and the UK partial base (checked unit by unit, rephrased for an American audience) settled 2026-11-16 (Desk cards q-later-*). Minutes (one a week K to 5, two to three 6 to 12) settled (Desk card q-later-followups-1). Read cold and fixed 2026-11-19 (docs/reviews/prework-computer-science-read-2026-11-19.md); progression data/progressions/computer-science.csv read and fixed 2026-11-19. Approach yes and the calls decided 2026-11-20 (Desk q-prework-cs-1). Specialty level 1 list done 2026-11-20 (eight S1 ids, later.csv L84); our own editor decided (Desk q-prework-open-1). Stage 1 second-model read and fix pass 2026-11-21 (docs/reviews/prework-computer-science-fixes-2026-11-20.md). From the standards PDF, read 2026-11-21 (Desk q-fix-downloads-1): the sub-concept key and the practices table are in STANDARD.md, and every owner row was checked against its boundary statement; the boundary text is not stored, its depth lives in each owner row's notes (Desk q-fix-cs-2) | Agent |
