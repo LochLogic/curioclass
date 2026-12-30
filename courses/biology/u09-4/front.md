@@ -8,7 +8,17 @@ credit: ours
 
 # River packet | Invented for practice
 
-Worldwide, barriers fragment fish habitat. This dam blocks breeding routes and traps sediment. The town needs treated water and electricity.
+## Public needs
+
+Tagged adult fish gather below a dam. None reach upstream breeding grounds. Sediment accumulates behind the dam. The river supplies treated water and electricity. Townspeople fish here.
+
+Propose your own conditions.
+
+[[s09-E1]]
+
+## After item 1 closes
+
+Use the fixed requirements below.
 
 | Measure | Baseline | Requirement | Passage | Phased removal with treatment and replacement power | Removal alone |
 |---|---|---|---|---|---|
