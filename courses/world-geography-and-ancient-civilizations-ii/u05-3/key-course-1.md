@@ -59,7 +59,7 @@ Look for this evidence. Identify intermediaries serving the ruler using the assi
 
 **3a.** In 1950 India’s Constitution abolished untouchability and forbade its practice in any form.
 
-Look for this evidence. Name the national ban on untouchability in India and 1950. Accept an accurate description of the practice.
+Look for this evidence. Name the ban on untouchability, the date 1950 and its scope, either all of India or every form of the practice. Accept an accurate description of the practice.
 
 **3b.** Caste exclusion persisted in some places. People blocked Dalits at a public tank before the ban and later at shared pumps despite it. The records do not measure every community.
 
