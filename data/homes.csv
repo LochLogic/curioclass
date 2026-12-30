@@ -34,6 +34,7 @@ data/index-baseline.csv,generated-committed,scripts/index.py --baseline,index.py
 data/plans/goal-tests.csv,generated-committed,scripts/goal_tests.py --write,,the 16 end-goal tests as counts by date; gate.py --all --save writes it; SCALE.md and the Desk read it
 docs/COURSE-RUN.pdf,generated-committed,docs/COURSE-RUN.md,,print copy of COURSE-RUN.md
 data/plans/course-list.csv,source,lead,rows.py check,which courses exist
+data/plans/retired-courses.csv,source,lead,retired.py check,course ids never used again and the branch that keeps their work
 data/plans/later.csv,source,lead,rows.py check,parked work; the Desk Dashboard reads it
 data/plans/flow-status.csv,source,lead,index.py --status,"only what no file can show; the done rows stay: plan_flow reads them as done to the stage 4 bar, which the plan file alone does not show"
 data/plans/debt.csv,source,gate.py --course <course> --record,rows.py check,known failing lines per course at each grade close (4.L)

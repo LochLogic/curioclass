@@ -45,6 +45,8 @@ GAP = '-'
 def progression():
     out = {}
     for f in sorted(glob.glob(str(ROOT / 'data' / 'progressions' / '*.csv'))):
+        if Path(f).stem == 'arts-courses':        # which course teaches which step, not steps
+            continue
         with io.open(f, encoding='utf-8', newline='') as fh:
             for r in csv.DictReader(fh):
                 if (r.get('skill_id') or '').strip():

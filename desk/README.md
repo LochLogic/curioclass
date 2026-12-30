@@ -37,7 +37,7 @@ since the failed read, so a fix landed: waiting for a re-read). The pace strip a
 and fix PRs merged per day.
 
 One cell is what one read stamps (2026-12-02): a core progression grade, a non-core course's progression slice (Arts
-and Music: band x art form, the chain's slice node; Health and PE: one band covers both files), a frame, a scope, a
+and Music: one art form, every grade, the chain's strand node; Health and PE: one band covers both files), a frame, a scope, a
 unit, a section, a day. Any node with a read on record shows that read's state whatever its flow-status row says.
 Day strips take their length from data/plans/<course>/days.csv, then frames.csv, then an estimate drawn dashed.
 

@@ -206,8 +206,28 @@ use this brief with these changes. Their own pages outrank the core lessons abov
 - **The rows:** the course's `rows` cell in data/plans/course-list.csv selects them (`file:` the progression file,
   `grade:` the grades, `strand:` the strand, `|` between values). `python -X utf8 scripts/frame.py check <slug>`
   checks every one is placed once.
-- **Band courses** (one course for several grade years, or the high school arts levels): one frame file for the
-  band. The Units table gains a `Year` column right after `#` (`K`, `1`, `2`, or `Level 1` and so on), units are
+- **Arts and Music** (Lemay, 2026-12-29): one frame for each course in docs/courses/arts/COURSES.md, never a band frame. The
+  "Band courses" bullet and the bridge units below do not apply. Read docs/courses/arts/PROGRAM.md, STANDARD.md,
+  APPROACH.md, FRAME-SHAPE.md and the course's block in COURSES.md first. FRAME-SHAPE.md holds the section order,
+  the length and the parser words, and it wins over this part. Do not open an old arts frame.
+  - **Rows:** the course's `rows` cell reads `placed:<course id>`. Its steps are its rows in
+    data/progressions/arts-courses.csv, with their role (lead, check, opening). Place each step in one unit, the unit that
+    first teaches it. Where a later unit uses it again, say so in that unit's text. A safe-start step that every unit of an
+    optional set checks sits in the first unit of its art and is named in each of the others.
+  - **Size and order:** units and lessons follow the block's lead, check and opening steps and the unit layouts in
+    APPROACH.md, "The shape of a unit". If they do not fit, a lead becomes a check in the order the block's Fit line gives.
+  - **Owned standards:** only the ids the placed steps own (`CODE`, never `~CODE`). A unit that owns none says `None`. An
+    optional set owns none.
+  - **The course in brief** also has these bullets: the page test level and its limits, word for word; what is left out; the
+    free path, or that there is none; the item that marks each artistic process; the ids checked (planned), taught in part
+    and not taught; the short plan (short year, weekly studio or lowest lesson count) with the units left out and the ids
+    that change state; one child at home; and who may enter.
+  - **Course-level checks:** the number and lessons in STANDARD.md, section 3.4, inside the course's total. An optional set has
+    none. In its Course-level checks section write "None: each unit ends in its own check."
+  - **Optional sets:** every unit is whole on its own, with its safe start, easier and harder way in, and whose time it
+    suits. Say "optional" in the first line.
+- **Band courses** (one course for several grade years, such as health or SEL): one frame file for the
+  band. The Units table gains a `Year` column right after `#` (`K`, `1`, `2` and so on), units are
   numbered through the band (unit 1 of year 2 follows the last unit of year 1), and each year is whole on its own:
   its own units, its own end-of-unit assessments and its own mid-year and year-end course-level checks. The
   **Days.** bullet gives the band's total first, then the days a year ("192: 64 a year for three years").
@@ -225,15 +245,14 @@ use this brief with these changes. Their own pages outrank the core lessons abov
   science "Practices and concept areas", career education "Practices", ELD "Host unit and key language uses", library
   "Inquiry phases".
 - **Owned standards cell:** a unit that owns no code (a carry-only or removable sensitive unit) says `None`; the
-  check reads `None` and an empty cell alike. A bridge or review unit that owns no row (the high school arts Level 1
-  bridge and Level 2 and 3 reviews, arts STANDARD.md 3.2) leaves Skills empty and says `None` in Owned standards
-  (lead 2026-11-26, from the media arts 9 to 12 frame).
+  check reads `None` and an empty cell alike. A bridge or review unit that owns no row leaves Skills empty and says
+  `None` in Owned standards (lead 2026-11-26).
 - **A course-level check right after a unit** is that unit's end-of-unit assessment when it covers the unit, as in
   the core frames; say so in the unit's row and the check's "What it checks" cell. Units not followed by a check end
   in their own end-of-unit assessment.
 - **Grades 6 to 12:** the year-end check may sit in week 32, the finals week (CALENDAR.md stagger rules 3 and 4).
-- **After-core stagger:** each after-core course counts on its own in `frame.py calendar` (the five arts courses of a
-  band are five checks, not one). Writers keep checks off core check weeks; the lead runs one calendar pass across
+- **After-core stagger:** each after-core course counts on its own in `frame.py calendar` (in grades 6 to 8 the arts
+  studios count as one, since a student takes one at a time). Writers keep checks off core check weeks; the lead runs one calendar pass across
   the after-core frames for clashes among them.
 - **Gates the subject sets:** a subject page that holds building until a condition is met (ELD: C11 proven in the
   core courses) still gets its frame now (Cory 2026-11-25: "please see if you can get them all completed"); the
