@@ -20,7 +20,7 @@ Mark What do you remember? Three maps in about 13 minutes, at about 25 seconds a
 
 **s03-R3** (a) Route A. It is longer, but it passes oasis towns, where people and animals can get water, food and rest. Accept Route B only if the student says that it has no water or towns, and tells how the caravan would manage, such as by carrying water. Shorter alone is not enough. (b) No. Merchants sold the silk on, one to the next, and each went part of the way. No alone is not enough. One merchant for the whole way is a miss. (O)
 
-**What each miss leads to.** A miss on Map 1 goes to Cards 1 of Readiness cards 31, in the small group on day 31. A miss on Map 2 goes to Cards 2, in the same group. If more than a third of the class missed either one, day 31 tells you how to use the cards with everyone. For Map 3, the day 37 warm-up asks about water and merchants again, with a new route, for the whole class. Students who sent one merchant the whole way also do Case O of Second try 37 that day. Keep their names for it.
+**What each miss leads to.** A miss on Map 1 goes to Cards 1 of Readiness cards 31, in the small group on day 31. A miss on Map 2 goes to Cards 2, in the same group. If more than a third of the class are nearly or not yet on either one, counted together, day 31 tells you how to use the cards with everyone. For Map 3, the day 37 warm-up asks about water and merchants again, with a new route, for the whole class. Students who sent one merchant the whole way also do Case O of Second try 37 that day. Keep their names for it.
 
 **About Route B.** We drew it as a straight line to compare. Some rivers run into the sand for part of the year. Faxian, a Chinese monk, went to Khotan by about this way in about the year 400. His starting town may have been near Karashahr, north of Korla. He met no towns on the way, and he wrote that nobody had suffered more.
 
@@ -50,7 +50,7 @@ Mark What do you remember? Three maps in about 13 minutes, at about 25 seconds a
 
 **s03-P32-4** Two sentences with the girls and women as the subject and the force named. For example: About six hundred girls and women were forced to cross the desert. They had no freedom to leave. Accept any detail that the sheet gives. Details that the sheet does not give, such as a sale price, do not count. (J)
 
-**s03-P32-5** He leaves out their names, their homes, how they lost their freedom, what they said or what happened to them later. Any question that asks for something missing.
+**s03-P32-5** He leaves out their homes, how they lost their freedom, what they said or what happened to them later. Names alone are not enough, since the question gives that. Then any question that asks for something missing.
 
 ## Day 33
 
@@ -94,10 +94,10 @@ Mark What do you remember? Three maps in about 13 minutes, at about 25 seconds a
 
 **Two coasts, two times.** The bowls are B. The stone walls and the earth mosques are M.
 
-**Readiness cards 31.** Salt goes south, and gold comes north. Traders crossed because each side had what the other needed. Axum goes with the Red Sea and about 200 to 600. The Swahili towns go with the Indian Ocean and about 1000 to 1500. Axum is earlier. A port lets the farmer sell cotton to far places, or buy goods from them.
+**Readiness cards 31.** Salt goes south, and gold comes north. Traders crossed because each side had what the other needed. Axum goes with the Red Sea and about 200 to 600. The Swahili towns go with the Indian Ocean and about 900 to 1500. Axum is earlier. A port lets the farmer sell cotton to far places, or buy goods from them.
 
-**Second try 32.** A: The Tomas are a dynasty, and Vey is an empire. Words: The valley shows feudal society, and the niece shows hereditary rule.
+**Second try 32.** Case A is for a miss on dynasty, kingdom or empire. Words is for a miss on hereditary rule or feudal society. A: The Tomas are a dynasty, and Vey is an empire. Words: The valley shows feudal society, and the niece shows hereditary rule.
 
-**Second try 33.** I: The sign should name miners, carriers or the tax. J: They were captured, or lost their freedom, and were taken to be sold. Two empires: trading towns, a capital near a goldfield, or gold sent by producers who partly ruled themselves.
+**Second try 33.** I: The sign should name miners, carriers or the tax. J: They were captured, or lost their freedom, and were taken to be sold. One more way: he guards the road for pay, buys the goods and sells them for more, or takes fees at a market. A tax alone repeats the case.
 
-**Second try 34.** N: The sign should name at least one other group. H: Mali in 1400, and Songhai in 1500.
+**Second try 34.** N: The sign should name at least one other group. Trade could bring money for paper and copying, or bring people and books to the town. H: Mali held the town in 1350, the Tuareg in 1450 and Songhai in 1580. The sign should name the Tuareg and Songhai.

@@ -210,6 +210,6 @@ The cases on the cards are invented.
 
 **Second try 26.** X: the way with grass and a well, because the horses can eat and drink. F: people who liked the singing, or wanted to join it, came to live near the hall. Any sensible reason for a move to that place counts. Q: “There was a well, so the carters came that way.”
 
-**Second try 27.** S and C: Brock’s mill stands in Brock, on the river, and not in Cann. Brock began first, in 1250, and the mill was built later, in 1400. Q: “The mayor paid, so a mill was built.” People in Brock could then grind grain in their own town. Another sensible use of a mill counts.
+**Second try 27.** S and C: Brock’s mill stands in Brock, on the river, and not in Cann. Brock began first, in 1250, and the mill was built later, in 1400. Q: “The mayor paid, so a mill was built.” People in Brock could then grind grain in their own town. Another sensible use of a mill counts. G: bakers and fishers, or others who would be needed, such as farmers or cooks. “Alda may have planned the feast, and many people made it.”
 
 **Second try 28.** Z: near, a ship had brought a sickness to the town. Wide, other ports had closed their markets too. L: no, because the council chose the picture. Ask the traders, “What did you lose that month?” or, “Did anyone ask you first?” Any fair question to them counts.

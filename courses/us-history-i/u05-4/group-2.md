@@ -11,7 +11,7 @@ Name ______________________ Date __________
 
 Work with your group, but write your own answers.
 
-**1. Seven minutes.** It is January 1, 1863. Think of a person held in slavery in each place. Fill in the table.
+**1. Six minutes.** It is January 1, 1863. Think of a person held in slavery in each place. Fill in the table.
 
 <style>body.student table { table-layout: fixed; width: 100%; } body.student table th:nth-child(1) { width: 16%; } body.student table th:nth-child(2) { width: 24%; } body.student table th:nth-child(3) { width: 28%; } body.student table th:nth-child(4) { width: 32%; }</style>
 
