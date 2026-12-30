@@ -14,7 +14,7 @@ Folder number __________
 
 ____________________________
 
-**2.** Match Amendments 13, 14 and 15 to their main changes.
+**2.** Match Amendments 13, 14 and 15 to all their main changes. Include any exception.
 
 13 __________________________________________________
 
