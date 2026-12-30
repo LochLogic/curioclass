@@ -34,7 +34,7 @@ Dry district, airstrip [4][4][4][4][4][4]
 
 Wet district, riverside workshop [11][11][11]
 
-Test 24 against 33. Why could the smaller district support more people? Include another influence.
+Total each district. How might access help explain the difference? Include another influence.
 
 Notes ____________________________________________________
 

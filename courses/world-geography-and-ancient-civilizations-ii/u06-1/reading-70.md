@@ -8,7 +8,7 @@ teacher_note: Print for each student. Use the back for longer notes.
 ---
 # Two uphill routes
 
-<style>body.student {font-size:12pt;line-height:1.22} .student p {margin:.22em 0} .student svg {display:block} .student .foot {margin-top:.35em}</style>
+<style>body.student {font-size:12pt;line-height:1.22} .student p {margin:.22em 0} .student svg {display:block} .student .foot {margin-top:.35em} .student th:first-child,.student td:first-child {width:26%}</style>
 
 Made up. Each block covers equal ground. North ↑. Numbers count homes. Closely spaced height lines show steep ground.
 
