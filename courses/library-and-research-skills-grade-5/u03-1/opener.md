@@ -27,7 +27,7 @@ Prepare 30 numbered folders with notebooks, pencils, scrap boards, cover paper a
 - Days 15 to 17. Attach the fresh source panel to its half slip at release. Keep each panel with its response.
 - Day 18. Use a neutral open question from the class rainforest notes only with three checked fresh readings. Verify rights, makers, dates, readability, shared and differing evidence, outside maker evidence and an independent key first. Otherwise use the folded paper inquiry, also at home. Fold the final panel inward before copying sets for 30. Retain notebooks for days 22 to 24. Reuse the method later for the science water question.
 - Day 19. Prepare two sheets per reader. Remove the loose entry panel before class. Keep the reverse hidden until all panels are in. Put cards, definitions and models away. Keep keys private through makeups.
-- Day 20. Return work privately. Coach the first flagged step. Give one fresh paper per reader with only the assigned prompt. Hold absent students’ copies for their own turn.
+- Day 20. Return work privately. Coach the first flagged step. Give one fresh paper per reader with only the assigned prompt. Hold absent students’ copies for their own turn. Late writers: before the sitting give two extra minutes to act on the day 18 notebook cue and close the notebook. If certainty was flagged, use the maker minute after the sitting (one link minute on the short path) to restore both estimates.
 
 ## Keep the room safe
 

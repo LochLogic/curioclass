@@ -39,6 +39,7 @@ Required resistance at most 10 ohms in each state. Required deflection at least 
 |---|---|---|---|---|
 |     |     |     |     |     |
 |     |     |     |     |     |
+|     |     |     |     |     |
 
 
 {tall}
