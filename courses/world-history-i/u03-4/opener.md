@@ -17,7 +17,7 @@ and reviews units 1 to 3 for course-level check 1.
 
 ## How the days run
 
-Every day is 50 minutes. Days 42 and 43 open with a warm-up that repairs the last exit; days 42, 43, 44 and 46
+Days 42 and 43 open with a warm-up that repairs the last exit; days 42, 43, 44 and 46
 close with an exit ticket judged against its look-fors. If more than a third miss one, the next warm-up repairs it.
 
 ## Feedback before scoring
@@ -60,7 +60,7 @@ data/plans/world-history-i/sources.csv. The day 45 packet is reserved: do not sh
   with Ibn Battuta’s report of the poets (Source H).
   The sheets name the Tarikh al-Sudan, the Kilwa Chronicle and Ezana’s inscriptions as background. The Secret History of
   the Mongols has a free translation; option d quotes it as Source K.
-- **Translators' words.** Use the edited excerpts and credited paraphrases on the sheets.
+- **Translators' words.**
   Identify the peoples and places in each account by name where the evidence permits.
   Use “enslaved people” in course prose and explain that “Tartars” was an outsider’s name for the Mongols.
 - **Slavery named plainly.** Sources A, P1 and F2 show enslaved people: armed men and singing girls at court, salt
@@ -70,6 +70,9 @@ data/plans/world-history-i/sources.csv. The day 45 packet is reserved: do not sh
   dramatic reading, and give no death total the sources do not support.
 - **No role play.** No one plays a ruler, conqueror, trader or enslaved person; argue from sources, never in
   character.
+- **Notice first.** Before Sources A and E, say that they tell of slavery and killing. Any student may pass or write.
+- **Slurs.** Stop a slur or cruel joke at once, say that it is not used here and go on. Check privately with anyone it
+  hurt.
 - **Living peoples.** Mali, Timbuktu's manuscript families, Swahili speakers, the Shona and the people of Mongolia
   are present today. Do not ask any student to speak for them.
 
@@ -77,15 +80,12 @@ data/plans/world-history-i/sources.csv. The day 45 packet is reserved: do not sh
 
 - The map-and-explain folder holds the option, the map, parts 1 and 2, your feedback and the revision, from day 42
   to day 44; then it stays with you for scoring.
-- The closing claim goes from day 44 to day 45 with your feedback.
 - The class parallel timeline (from day 5) gains Mali and the Yuan on day 43 and is reviewed on day 46.
 
 ## Before the section
 
 - Read the option sheets, the day 44 and day 45 sheets, and the goods cards.
-- Print all three option sheets once per student; they stay in the folder to day 46.
 - Prepare squared paper; our outline maps are still to draw (later.csv L55).
-- Send the family note home on day 42.
 
 ## The errors to expect
 

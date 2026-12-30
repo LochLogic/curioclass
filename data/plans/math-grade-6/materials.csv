@@ -238,8 +238,8 @@ Repair choices,119,119,private folder,student,Two sides including two uncut card
 Exit slip 119,119,119 120,private folder,student,Return privately in the next opening.,no
 Exit slip 120,120,120 121,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
 Exit slip 121,121,121 122,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
-Exit slip 122,122,122 123,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
-Exit slip 123,123,123 124,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 122,122,122 123,private folder,student,Number the slip and keep its drawing attached. Return privately on day 123. On the combined calendar file it behind Exit slip 123 for their joint return on day 124.,no
+Exit slip 123,122,122 123 124,private folder,student,"Number the half slip and return privately on day 124. On the combined calendar prepare both slips on day 122. After separate marking, file Exit slip 122 with its insert behind this slip. Return both together with one cue, thermometer first if both missed.",no
 Exit slip 124,124,124 125,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
 Exit slip 125,125,125 126,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
 Exit slip 126,126,126 127,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
@@ -258,11 +258,11 @@ Courtyard plan,139,139 140 141,private folder,student,"Keep filed on 140. Give w
 Short responses F1 to F9,140,140 141,private folder,student,Write feedback before return. Revise for 25 minutes including priority repair and score once afterward.,yes 141
 Mid-unit packet,130,130 131 132,private folder,student,One two-sided student page. Return with private cues and reopen for the second response.,no
 Pencil and scrap paper,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,private folder,student,Fold a straight edge for a ruler. Use thin scraps for tracing and labels for colors.,no
-Number cards,123,123,private folder,student,Write two labels on torn scraps.,no
+Number cards,123,123,private folder,student,Write three labels on torn scraps.,no
 Private feedback folder,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,private folder,student,File each paper by student number. Fold a sheet around work if needed.,no
 Changed card,141,141 142,private folder,student,Give only the assigned slip. Return with final packets.,no
 Graph sheet,141,141 143,private folder,student,Keep both readiness graphs for the scale rebuild.,no
-Component record,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,teacher file,room,Keep a private copy for each student.,no
+Component record,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,teacher file,student,Keep 30 private component records for 30 students and one separate class register.,no
 Covered short keys,130,130 140,teacher file,room,Show the matching key only after all work is complete.,no
 Reading a level,120,120,private folder,student,One practice sheet. Put away before the exit.,no
 Folds and equal steps,121,121,private folder,student,One practice sheet. Put away before the exit.,no
@@ -305,7 +305,7 @@ Opening 132,130,130 132,private folder,student,File the assigned response strip 
 My revision record,141,141,private folder,student,Copy the attempted step under a fold before return.,no
 Exit ticket 120 insert,120,120 121,private folder,student,Attach to the half slip before class. Use only during the exit.,no
 Exit ticket 121 insert,121,121 122,private folder,student,Attach to the half slip before class. Use only during the exit.,no
-Exit ticket 122 insert,122,122 123,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 122 insert,122,122 123,private folder,student,Attach before class and cover until the exit. Keep attached for the day 123 return or the combined return with Exit slip 123 on day 124.,no
 Exit ticket 126 insert,126,126 127,private folder,student,Attach to the half slip before class. Use only during the exit.,no
 Exit ticket 127 insert,127,127 128,private folder,student,Attach to the half slip before class. Use only during the exit.,no
 Exit ticket 128 insert,128,128 129,private folder,student,Attach to the half slip before class. Use only during the exit.,no

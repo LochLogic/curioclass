@@ -14,3 +14,9 @@ Give each reader a paper edge and a personal map. Keep a scale with its drawing 
 In class and at home, read the goal aloud at the start. Read practice prompts, sheet directions and credits aloud as they come up. Give directions for independent work before releasing students. Read each exit part aloud only when it opens. Use a neutral voice. Students read the evidence and interpret the symbols themselves. Allow 80 to 160 words of independent reading each day.
 
 Give each student a personal copy. Offer large print or a scribe. Students may write privately instead of speaking. Say which situations are made up. Keep check evidence out of practice. Give anyone who owes time a private sitting before feedback. Return slips in folders with a cue. Lead one five-minute contrast when more than a third miss. Otherwise meet the group while peers write. With one learner, exchange roles during practice and step back for checks.
+
+## Content notes
+
+Day 27 maps disputed borders and notes China’s claim to Taiwan. Read the note as printed and do not debate it. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Chinese, Taiwanese, Korean, Japanese, Mongolian or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.

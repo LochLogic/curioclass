@@ -1387,7 +1387,7 @@ s07-R1,"Draw 8, 12 and 20 symbols with a four-shape key.",,,L,Use the matching r
 s07-R2,Use one paper per interval.,,,L,Rebuild groups of four.
 s07-R2a,Count 4 intervals as 4 papers.,7-3,4,L,Use the matching repair on the first missed step.
 s07-R2b,Count 5 intervals as 5 papers.,3+7-5,5,L,Use the matching repair on the first missed step.
-s07-P120-1,15 to 17.,,,x,Check the given units and repeat the step independently.
+s07-P120-1,15 measures of lime and 17 of water.,,,x,Check the given units and repeat the step independently.
 s07-P120-2,503.,,,x,Check the given units and repeat the step independently.
 s07-P120-3,It always means nothing.,,,A,Trace the direction from the reference before signing.
 s07-P120-4,Both marks above zero.,,,A,Trace the direction from the reference before signing.
@@ -1410,12 +1410,12 @@ s07-P122-1,48 tags.,,,x,Check the given units and repeat the step independently.
 s07-P122-2,28.823.,,,x,Check the given units and repeat the step independently.
 s07-P122-3,-2.6°C.,,,C,Read the positions in increasing order.
 s07-P122-4,Stop at -7.4.,,,B,Trace both reflections.
-s07-P122-5,No point stays.,,,P,Follow the crease through zero.
+s07-P122-5,No point stays.,,,P,Compare each mark with its image under the fold or flipped tracing.
 s07-P122-6,Eight spaces.,,,L,Copy one fixed interval.
 s07-P122-7,Keep the claim because 2.4 is greater.,,,C,Read the positions in increasing order.
 s07-P122-8,One tick right.,,,C,Read the positions in increasing order.
 s07-P122-9,The top becomes the left end.,,,C,Read the positions in increasing order.
-s07-P123-1,22 to 17.,,,x,Check the given units and repeat the step independently.
+s07-P123-1,22 measures of the first color and 17 of the second.,,,x,Check the given units and repeat the step independently.
 s07-P123-2,90.48.,,,x,Check the given units and repeat the step independently.
 s07-P123-3,Put -7/5 on the right.,,,C,Read the positions in increasing order.
 s07-P123-4,+3/5.,,,C,Read the positions in increasing order.
@@ -1482,3 +1482,18 @@ s07-P129-9,Both must advance by whole units.,,,S,Name the possible quantities fi
 s07-P130-1,67.,,,x,Check the given units and repeat the step independently.
 s07-P130-2,905.,,,x,Check the given units and repeat the step independently.
 s06-P117-5,"(b) 17.5 hours, from 2.50 + h = 20. (c) Above D because 21 is more than 17.50.",F(35;2),35/2,x,Adds the hourly difference to the hours and reads $21 as an hourly rate.
+s07-P121-10,None.,,,P,Check which mark lies on the crease.
+s07-P122-10,Start with -0.1.,,,C,Read the positions in increasing order.
+s07-P122-11,The first tick above -2 is greater than -0.6.,,,C,Read the positions in increasing order.
+s07-P123-10,Put -2/5 left of -4/5.,,,C,Read the positions in increasing order.
+s07-P122-12,+23 m.,,,A,Trace from the chosen zero.
+s07-P123-11,Stop at +5.3.,,,B,Trace both reflections.
+s07-P123-12,No fixed mark.,,,P,Check which mark lies on the crease.
+s07-P123-13,Give the second unit four spaces.,,,L,Repeat the same unit.
+s07-P123-14,Six tenths to the right.,,,C,Read the positions in increasing order.
+s07-P123-15,One tick left.,,,C,Read the positions in increasing order.
+s07-P120-11,Both dots go up.,,,A,Trace from the chosen zero.
+s07-P121-11,Eight tenths left.,,,L,Repeat the same unit.
+s07-P122-13,Down becomes right.,,,C,Read the positions in increasing order.
+s07-P123-16,Double the steps but keep their size.,,,L,Repeat the same unit.
+s07-P123-17,-3/2 lies right of -7/5.,,,C,Read the positions in increasing order.
