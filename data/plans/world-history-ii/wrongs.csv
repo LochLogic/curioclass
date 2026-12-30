@@ -629,7 +629,7 @@ s05-E4d,Democratic responses were uniform across places and dates.,,,Q,Only for 
 s05-E2df,All four economists proposed identical remedies.,,,D,Only for this misconception. Count a carried error once.
 s05-E2df,Later economic interpretations directly guided 1930s policy.,,,S,Only for this misconception. Count a carried error once.
 s05-P59h,The same crash chose both leaders.,,,E,Use only for this misconception.
-s05-P59r,The invitation proves a boycott.,,,X,Use only for this misconception.
+s05-P59r,The invitation proves a boycott.,,,x,"Carried unit 4 error H. Contrast the invitation with the signed decision in the minutes, then test the notice."
 s05-P59w,Closure was the condition and shortage the trigger.,,,x,Other error. Give a private cue.
 s05-P59g,The ministers continued the war.,,,x,Other error. Give a private cue.
 s05-P59a,Lenin removed Nicholas in October.,,,A,Use only for this misconception.
