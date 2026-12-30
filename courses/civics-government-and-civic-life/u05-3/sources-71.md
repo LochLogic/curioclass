@@ -22,22 +22,6 @@ State auditor • March 4 • Report to residents. A commissioner waived the dea
 
 National director • March 6 • Memo to staff. Starting tomorrow we will reject every late bid.
 
-**Follow-ups for individual work**
-
-Town reviewer • March 7 • Notice to bidders. The chair left the restored bid off the final comparison.
-
-State clerk • March 8 • Update to applicants. The commissioner reopened applications for everyone for two days.
-
-Independent observer • March 9 • Log for bidders. At yesterday’s review two bids arrived one hour late under the same rule. One entered review and the other did not.
-
-Log the memo’s maker, date, audience and purpose. Contrast the observer’s audience and purpose. Use each update to judge the act. Compare review and start dates. Give a limit for each judgment.
-
-| Level | Act | Standard | Result | Missing evidence |
-|---|---|---|---|---|
-| 1 Town | ________ | ________ | ________ | ________ |
-| 2 State | ________ | ________ | ________ | ________ |
-| 3 National | ________ | ________ | ________ | ________ |
-
 **Badges**
 
 School panel to classes • Friday order. “Students may wear badges.”
@@ -47,3 +31,25 @@ Dissent to panel • Friday objection. “Lessons will be interrupted.”
 Teacher to panel • Monday class log. Interruptions recorded, 0.
 
 Which decision governs? Separate prediction from record. What can’t the log establish? Give a possible student interest.
+
+<div style="page-break-before:always"></div>
+
+**Follow-ups for individual work**
+
+Town reviewer • March 7 • Notice to bidders. The chair left the restored bid off the final comparison.
+
+State clerk • March 8 • Update to applicants. The commissioner reopened applications for everyone for two days.
+
+Independent observer • March 9 • Log for bidders. At yesterday’s review two bids arrived one hour late under the same rule. One entered review and the other did not.
+
+Log memo maker, date, audience and purpose. Contrast the observer’s audience and purpose. Add assigned parts.
+
+A. Which instruction governs? B. Compare predicted and observed handling. C. Name a bidder’s interest and a record to test it.
+
+Judge each act using its update. Compare review and start dates.
+
+| Level | Act | Standard | Result | Missing evidence |
+|---|---|---|---|---|
+| 1 Town | ________ | ________ | ________ | ________ |
+| 2 State | ________ | ________ | ________ | ________ |
+| 3 National | ________ | ________ | ________ | ________ |

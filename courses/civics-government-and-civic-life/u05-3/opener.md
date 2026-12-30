@@ -13,7 +13,7 @@ Say that fictional records are invented for practice. Students may pass in publi
 
 ## Private guide for both calendars and home
 
-File this insert with the practice key through day 76. Put day 73 returns inside private folders for day 74. Read only the current prompt aloud. Give checks after attempts. Use row numbers aloud and in written feedback. Use phrases, with numbered paper for overflow. Follow these checks for revised tasks, including the badge log. Give the adult this guide at home.
+Keep with the practice key through day 76 in both rooms. Read current prompts aloud except independent day 71 pins and log and day 76 transfer. Check after attempts. Use row numbers aloud and in writing. Use phrases and numbered overflow paper. Follow these checks for revised tasks.
 
 ### Missing originals
 
@@ -35,11 +35,11 @@ Trade Partners for the sitting. At 45 minutes also shorten Teach on days 71 to 7
 - 72 • Career evidence, useful action and continuing disagreement.
 - 73 • Independent judgment, principle, political cost and rights.
 
-Mark late originals with one cue each at 20 seconds apiece. Follow day 71 for late 70. For late 71 and 72 add up to ten minutes after the receiving lesson and return privately on days 73 and 74 respectively in the older slot. Day 74 preplace the numbered comparison with E73. Replace reopening the question board with one minute to revise its flagged row, then file it. Mark late 73 during the first ten silent writing minutes. Return face down by row during minute eleven. In minute twelve apply the cue while composing the Smith evidence link. Keep the final eight for the usual writing and teacher scan. At home mark each original immediately after collection and return with the current cue.
+Mark late originals with one cue each at 20 seconds apiece. Follow day 71 for late 70. Late 71 and 72 take up to ten extra minutes after class. Return in the older slot on days 73 and 74 respectively. Day 74 pack late E72, E73 and numbered comparisons together. After the two return minutes give one for retrieval, one to scan and one to revise and file comparisons instead of reopening the board. Read the question from the clean sheet. Mark late 73 during ten silent writing minutes. Return face down by row in minute eleven. Apply cues on the Smith link in minute twelve. Keep eight for writing and scanning. At home mark after collection and return with the current cue.
 
 **Short makeup lessons**
 
-- 71 • Use the section 5.2 guide. Move K to Together.
+- 71 • Use section 5.2 for K. Follow day 71 for timing. Check dates before paired turns.
 - 72 • Teach five. Two for the lists, attempt and correction. Give 45 seconds for paid and unpaid service and a beneficiary attempt, 90 to scan and 45 to correct and preview the two views and courage. Omit extended modeling.
 - 73 • Teach six. Two for meanings and roof labels, three to scan, one to correct. Together nine. Read for three, mark for one, scan for three, distinguish and discuss for two. Omit repeated readings.
 
@@ -51,11 +51,15 @@ Seal the original on day 72. Before day 73 feedback confirm ten separate supervi
 
 Track each gap inside the folder, even after a successful new exit or assessment. Include every flagged part. Use unused time to justify answers. Check privately, circle continuing gaps and keep the guide separate from student papers.
 
-**Day 71** • Use the earlier guide for K and the additional R test. For badges, permission governs. The dissent predicts interruptions. None were recorded Monday. This cannot settle other days. Accept plausible interests. For R require a further stake and a test. For independent work give [[s05-P71-7]]
+**Day 71** • Use section 5.2 for K and R. Guide badges for two minutes. Permission governs. The dissent predicts interruptions. Monday’s log lists none. Later days remain uncertain. Accept plausible interests. Require another stake and test for R. Give two alone on pins. [[s05-P71-7]]
 
-For pins, permission governs. The late start cannot establish cause. Ask anonymously about belonging. Preserve day 76’s separate leaflet revision for persistent L, Q or R.
+Give six alone on the bid log. Write for five. In the sixth uncover pin and assigned log checks. Circle persistent gaps for day 76 leaflets.
 
-For private revision check March 6, director instructing staff to reject late bids from March 7. The observer reports March 8 handling to bidders on March 9. Check town exclusion, state reopening and uneven national review without guessing motives.
+**Pin check** • Pins are allowed. Tuesday’s late start cannot establish cause. Ask anonymously about belonging.
+
+**Log check** • March 6 director instructs staff. March 9 observer reports to bidders. A (Q) reject late bids from March 7. B (L) expect both rejected, but one entered review March 8. C (R) a bidder might want equal review. Check comparable intake logs. Accept equivalent interests and tests.
+
+After judgments check town exclusion, state reopening and uneven review without inferring motives.
 
 **Day 72** • After attempts check city demonstrations for learners, state samples for growers and national data for researchers. After the supply contrast give [[s05-P72-8]] Check F by posting rather than rank and M by one set posted after the pledge with three unconfirmed.
 
@@ -63,4 +67,6 @@ For private revision check March 6, director instructing staff to reject late bi
 
 **Day 74** • In each five-minute repair half keep three for the assigned representation or rights comparison and replace further explanation with two for continuing errors. [[s05-P72-10]] Use part A first, B second. Give 90 seconds per part and 30 to check. Flood records help despite opposition (E). Both roles protect swimmers (J). Record G, P and N separately from the instructions, committee threat and rights test. At home allow two minutes for sorting and three for roles, risk and rights. For ongoing E or J include the two brief oral checks during those three minutes instead of further explanation.
 
-**Day 76** • Preserve the E74 contrast, first assessment gap and leaflet revision. During transfer give six minutes to answer and underline the assigned case. Replace extra elaboration with minutes seven through nine for persistent parts, one minute each including reading. [[s05-P73-8]] Continue the usual teacher scan from minute three. Reveal checks for 30 seconds before the final 30 for filing. Independent cost judgment fits a trustee (G). Petitioning risks recall (P). Risk cannot erase rights (N). At home use the same ten minutes. Keep readiness intact.
+**Day 76** • Retain E74 and use [section 5.2](../u05-2/opener.html) for leaflet revision before transfer, including at home. Preplace folded prompts by folder number with assigned parts marked and separate covered self-checks. [[s05-P73-8]] Writers open prompts themselves at 6:00 after answering and underlining the assigned transfer. Allow one minute per part instead of elaboration. Offer a neutral advance reading during the first 30 seconds of transfer if needed. Scan without interruption from 2:00 to 9:30. Writers uncover checks at 9:00 and correct privately. File at 9:30. Keep ten minutes each for transfer and readiness in both rooms.
+
+**Separate check** • A (G) independent cost judgment fits a trustee. B (P) defending petitioning risks recall. C (N) risk cannot erase speech rights.
