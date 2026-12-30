@@ -57,7 +57,7 @@ Invented for practice except N and its historical context. Use short phrases and
 **6c** Majority rule against minority rights  
 **6d** Justify a response addressing all three.
 
-**7** Why does each factor matter in P’s dispute as the council makes policy and a voluntary neighborhood association discusses it?  
+**7** Explain why each factor matters to the council and a voluntary neighborhood association considering P.  
 **7a** Interests in the council  
 **7b** Interests in the association  
 **7c** Perspectives in the council  
@@ -66,7 +66,7 @@ Invented for practice except N and its historical context. Use short phrases and
 **7f** Civic virtues in the association  
 **7g** Democratic principles in the council  
 **7h** Democratic principles in the association  
-**7i** How do their powers differ?
+**7i** Include which body can enact the rule and how the other can influence it.
 
 Opening of Executive Order 9981 from the National Archives.
 

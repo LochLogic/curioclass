@@ -20,13 +20,13 @@ Folder number __________ • Invented for practice. Answer only your number on n
 
 **15** A permanent resident cannot vote federally. Does that settle whether the resident may criticize Congress peacefully? Explain.
 
-**5** A child aged 14 already lives in the United States as a permanent resident. In May a citizen parent gains legal and physical custody. All other conditions now hold. When does automatic citizenship take effect? Give a reason.
+**5** A foreign-born child, 13, lives in the US as a lawful permanent resident in one parent’s legal and physical custody. That parent naturalizes in October. All other conditions already hold. Use the facts to justify the month the child automatically acquires citizenship.
 
-**18** A citizen aged twenty-four wins a US House race. Can the winner take a seat today? Apply the age rule.
+**18** A US House winner turns 25 in December between November’s election and January’s oath. Which date controls the age test? Explain whether the winner passes.
 
 **22** A qualified citizen gets a federal jury summons and an invitation to march. Explain which notice requires a response.
 
-**1** Town rule: every resident owning a boat owes a tax. A resident boat owner lacks US citizenship. Decide the tax and federal vote separately. Which fact decides each?
+**1** Town law taxes owners of occupied rentals. A resident without US citizenship owns a house with tenants. Decide tax and federal voting eligibility. Which fact decides each?
 
 **7** An enlistment letter confirms lawful permanent residence and requests a fitness exam. Explain whether the letter shows possible eligibility or final acceptance, citing any missing proof.
 

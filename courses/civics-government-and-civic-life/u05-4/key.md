@@ -51,7 +51,7 @@ s05-E10. Public service meets shared needs. Local water operators maintain suppl
 
 s05-E11. A delegate follows constituents toward exclusive use. A trustee weighs evidence independently as the member does by favoring equal access. Both must respect expression by protecting the smaller group’s opportunity to speak. Truman advanced equality against segregation. Declaring that policy amid threatened obstruction and military resistance supports courage despite political risk. The order cannot establish personal motive.
 
-s05-P76-1. Boat ownership triggers the resident tax. Without citizenship this resident cannot vote federally.
+s05-P76-1. The owner owes the tax because tenants occupy the rental. Without US citizenship the owner cannot vote federally.
 
 s05-P76-2. The volunteer serves and can influence hours by advocating. Officials still decide.
 
@@ -59,7 +59,7 @@ s05-P76-3. Yes. Oak met the permit rule and Pine did not, so both decisions foll
 
 s05-P76-4. Neither completion nor recovery follows from the instruction.
 
-s05-P76-5. In May when the final condition holds.
+s05-P76-5. In October. The parent’s naturalization satisfies the last condition because residence and custody already qualify.
 
 s05-P76-6. Trustee because independent evaluation outweighs constituent preference.
 
@@ -91,7 +91,7 @@ s05-P76-16. Yes. Samples can help the sponsor assess rock conditions despite opp
 
 s05-P76-17. Hiding receipts prevents scrutiny. Reelection gives no equivalent evidence of openness.
 
-s05-P76-18. No. Twenty-four falls short of the House minimum of twenty-five.
+s05-P76-18. The January oath controls. The winner reaches the House minimum of 25 in December, in time to take the seat despite being younger at election.
 
 s05-P76-19. They preserve a state collection for public study without holding office.
 

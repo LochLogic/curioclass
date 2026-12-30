@@ -23,7 +23,7 @@ N • Truman EO 9981 • 7/26/1948 • Folder number __________
 
 National Archives • Public domain
 
-Black troops served under segregation. A. Philip Randolph pressed for change. Southern senators threatened a filibuster against Truman’s February 1948 civil rights proposals. Military leaders resisted. Nearly all forces integrated by the Korean War’s end.
+Black service members challenged segregation. A. Philip Randolph also pressed for change. Southern senators threatened a filibuster against Truman’s February 1948 civil rights proposals. Military leaders resisted. Nearly all forces integrated by the Korean War’s end.
 
 | 8a __________ | 8b __________ | 8c __________ |
 | --- | --- | --- |
