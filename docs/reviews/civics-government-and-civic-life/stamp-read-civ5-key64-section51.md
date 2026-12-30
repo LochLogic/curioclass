@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Exit 64's key now names the steps of the usual adult route that the question already asks for, in the order day 64 teaches them, and says how much is enough. The question, the slip and the wrong answers are unchanged. The same wording was brought into line in the item row, both wrong-answer notes, the unit plan's exit row, the private answers page and the practice key's cue for the day after. I read each changed line against sources 64, day 64 and the four minutes the slip allows. Not read again: the unchanged parts.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:civics-government-and-civic-life:5.1": {"docs/courses/civics-government-and-civic-life/u05-1.md": "600a693ad232462a", "courses/civics-government-and-civic-life/u05-1/exit-64.md": "ac63110154422903", "courses/civics-government-and-civic-life/u05-1/exit-65.md": "74278d9e0a57eab3", "courses/civics-government-and-civic-life/u05-1/exit-66.md": "471567eec2a1e68e", "courses/civics-government-and-civic-life/u05-1/family.md": "785cedb8bde9cca2", "courses/civics-government-and-civic-life/u05-1/opener.md": "52dc856da2f9445f", "courses/civics-government-and-civic-life/u05-1/practice-key.md": "ae358d259767c304", "courses/civics-government-and-civic-life/u05-1/record.md": "361220f999b69583", "courses/civics-government-and-civic-life/u05-1/sources-64.md": "dd0681fffe2bf8f2", "courses/civics-government-and-civic-life/u05-1/sources-65.md": "a5fee50fca0c6edf", "courses/civics-government-and-civic-life/u05-1/sources-66.md": "ba9cf36fae6ef91e"}} -->

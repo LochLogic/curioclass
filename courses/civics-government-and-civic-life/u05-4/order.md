@@ -10,12 +10,15 @@ teacher_note: Day 75 only. Use the guide for spoken or signed cues, one per spac
 
 <style>
 body.student:not(.large) {font-size:12pt;line-height:1.13}
-body.student td,body.student th {height:auto;padding:.25em}
+body.student td,body.student th {padding:.25em;vertical-align:top;text-align:left}
+body.student:not(.large) table {table-layout:fixed}
+body.student td,body.student th {height:.6in}
+body.student h2 ~ table td,body.student h2 ~ table th {height:.66in}
 body.student p {margin:.45em 0}
 body.student h2 {break-before:page}
 </style>
 
-N • Truman EO 9981 • 7/26/1948 • Officials and public
+N • Truman EO 9981 • 7/26/1948 • Folder number __________
 
 1. It is hereby declared to be the policy of the President that there shall be equality of treatment and opportunity for all persons in the armed services without regard to race, color, religion or national origin. This policy shall be put into effect as rapidly as possible, having due regard to the time required to effectuate any necessary changes without impairing efficiency or morale.
 
@@ -23,7 +26,7 @@ N • Truman EO 9981 • 7/26/1948 • Officials and public
 
 National Archives • Public domain
 
-Black troops served under segregation. A. Philip Randolph pressed for change. Southern senators threatened a filibuster against Truman’s February 1948 civil rights proposals. Military leaders resisted. Nearly all forces integrated by the Korean War’s end.
+Black service members challenged segregation. A. Philip Randolph also pressed for change. Southern senators threatened a filibuster against Truman’s February 1948 civil rights proposals. Military leaders resisted. Nearly all forces integrated by the Korean War’s end.
 
 | 8a __________ | 8b __________ | 8c __________ |
 | --- | --- | --- |
@@ -44,6 +47,8 @@ Black troops served under segregation. A. Philip Randolph pressed for change. So
 Invented for practice.
 
 10a _____________________________
+
+______________________________________________________________
 
 | Local water-system operator | 10b __________ | 10c __________ |
 |---|---|---|

@@ -10,7 +10,7 @@ teacher_note: Day 76 only. Face the matching student response spaces. Read direc
 
 Janet Davidson¹, Amy Findlater², Roger Fyfe², Judith MacDonald³ and Bruce Marshall¹ (2011), 93–94. ¹Te Papa ²Canterbury Museum ³Rangitāne o Wairau
 
-E199.1245 • tropical shell absent locally. Similar tools, tropical East Polynesia.
+E199.1245 • tropical shell not native to New Zealand. Similar tools, tropical East Polynesia.
 
 “The tool was made by working a cutting edge” … “there is no way of identifying a specific island source with confidence”
 

@@ -9,7 +9,7 @@ rows: 30
 ---
 # Unit 6 evidence record
 
-Keep thirty private rows. Enter one digit per criterion, 0 missing or contradicted, 1 accurate without support, 2 accurate with a named detail. Leave pending work blank. Record daily priorities by day and letter separately. Use R for the two day 96 gaps and recheck on 99.
+Keep thirty private rows. Enter one digit per criterion, 0 missing or contradicted, 1 accurate without support, 2 accurate with a named detail. Leave pending work blank. Record daily priorities by day and letter separately. Use R1 and R2 for day 96 and recheck on 99. In Group / cue keep unresolved repair letters and their dates separate from daily priorities. Return each outstanding cue next class even after a correct exit.
 
 1. T5.7. Barrier, economic chain, evidence limit.
 2. T5.8. College, Dunbar, Chesnutt, Twain, limits.

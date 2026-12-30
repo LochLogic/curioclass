@@ -13,7 +13,7 @@ In 1763 Britain and France settled imperial claims in a treaty that also involve
 Curio Class summary of the Office of the Historian, National Park Service and The American Yawp.
 
 **Royal Proclamation, October 1763**  
-The Crown barred settlement on reserved lands without royal permission. This limited movement west of the Appalachians. Some colonists wanted access to western lands. Consider Odawa and Haudenosaunee interests separately. Which claims about them would require their own accounts?
+The Crown barred settlement, without royal permission, on lands it reserved for Native nations. This limited movement west of the Appalachians. Some colonists wanted access to western lands. Consider Odawa and Haudenosaunee interests separately. Which claims about them would require their own accounts?
 
 Curio Class summary of George III’s proclamation and The American Yawp.
 
