@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 3.1
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Compare the choices
@@ -19,9 +19,17 @@ Wait evidence ______________________________________
 
 ## Notice board
 
-Library staff tally questions by topic to choose one notice. Room questions lead. The notice shows room locations.
+Staff post one notice about the topic with the most questions.
 
-“Room questions led.”     “Every visitor found a room.”
+| Topic | Questions at the library desk |
+| --- | --- |
+| Room locations | ⅠⅠⅠⅠ |
+| Hours | ⅠⅠ |
+| Borrowing | ⅠⅠⅠ |
+
+Posted notice     Room locations
+
+“The notice lists room locations.”     “Every visitor found a room.”
 
 How they chose ______________________________________
 
@@ -31,4 +39,4 @@ My claim ______________________________________
 
 If hours led ______________________________________
 
-Missing route → ______________________________________
+New form → ______________________________________

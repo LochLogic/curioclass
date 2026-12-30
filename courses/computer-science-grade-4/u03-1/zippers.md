@@ -2,10 +2,10 @@
 piece: blank
 course: computer-science-grade-4
 unit: 3.1
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
-# Zipper cards
+# Ribbon cards
 
 Work code __________    Invented for practice.
 

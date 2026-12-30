@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 3.1
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Button jar
@@ -23,7 +23,7 @@ Chart to check
 
 My correction ______________________________________
 
-First two records ______________________________________
+First three records ______________________________________
 
 Line first ______________________________________
 

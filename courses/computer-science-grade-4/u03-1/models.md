@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 3.1
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Cover each panel until its turn
@@ -27,7 +27,9 @@ After sorting by Pages
 | 27 | story | 50 |
 
 
-New card     Book 31 · Poem · 44 pages
+Three book cards
+
+27 · Story · 50 pages     28 · Poem · 30 pages     31 · Poem · 44 pages
 
 ## Caps
 
@@ -47,3 +49,16 @@ Red     ○ ○ ○ ○ ○
 ## Report to show on day 15
 
 Which color led? We grouped caps by color, counted and entered totals. Blue led with fourteen. We cannot tell which color people like.
+
+## Book repair panel
+
+| Kind | Book count |
+| --- | --- |
+| Story | 5 |
+| Facts | 4 |
+| Poem | 3 |
+
+| Enter totals | Group by kind | Count each group |
+| --- | --- | --- |
+
+“Stories lead.”     “Stories are favorites.”     “Stories cost most.”
