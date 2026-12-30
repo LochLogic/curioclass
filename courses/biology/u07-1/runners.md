@@ -18,6 +18,6 @@ Invented for practice.
 
 In one population food cannot support all the young. Some runners already have an inherited difference that improves food access. They leave more young. Their share changes from 6 of 30 to 15 of 30 over generations.
 
-Sketch a fork with the three clues. Explain the change in shares.
+[[s07-P95-4]]
 
 {tall}

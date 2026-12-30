@@ -1,0 +1,26 @@
+---
+piece: blank
+course: english-language-arts-grade-7
+unit: 3.6
+version: draft, not yet taught
+credit: ours
+---
+# Youth council
+
+Invented for practice. Curio Class, 2026.
+
+Some residents want the youth council chosen by speeches. I propose drawing names from volunteers because quiet residents deserve a chance too. Everyone selected would receive training.
+
+Purpose  
+_________________________________________________
+
+Proposal and support  
+_________________________________________________
+
+Argument outline  
+_________________________________________________
+
+_________________________________________________
+
+Reading and hearing  
+_________________________________________________

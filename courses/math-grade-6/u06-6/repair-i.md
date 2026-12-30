@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Giving 4w + 8 for 4(w + 8) misses a product. The sum is 4w + 32. Label both subareas.
+Giving 4w + 8 for 4(w + 8) misses a product. The sum is 4w + 32. [[s06-P117-3i]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4i]]

@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Starting with 8 + 3 after squaring in 8 + 3 × 2^2 gives 44. The sum is 20. Underline the product before adding.
+Starting with 8 + 3 after squaring in 8 + 3 × 2^2 gives 44. The sum is 20. [[s06-P117-3o]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4o]]
