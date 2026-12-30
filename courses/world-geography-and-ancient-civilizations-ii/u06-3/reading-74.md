@@ -2,13 +2,13 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
 teacher_note: Print for each student. Use the back for longer notes.
 ---
 # A find and a decision
 
-Made up. An imported brick matches clay from two pits. What remains unknown about its source and carrier?
+Made up. An imported brick matches clay from pits A and B. [[s06-P74-1]]<br>Possible pits ___ Carrier ___ Stops ___
 
 At Te Pokohiwi o Kupe, Wairau Bar, separate areas held earth ovens and stone workshops. Local argillite rock appears in adzes, tools for cutting wood.<br>
 Marlborough Museum · paraphrase only.

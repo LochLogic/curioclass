@@ -2,13 +2,13 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: Curio Class
 teacher_note: Fold behind revision. Keep closed until old work is away. Give only the assigned cue.
 ---
 # Fresh attempts
 
-Made up except community notes. Open only your assigned case.
+Invented except community notes. Read your case only.
 
 Maps • bold outline = national boundary · ▲ capital · ● town · gray = wet slopes · tree symbol = trees · lower panels share north ↑ · dot = home
 
@@ -26,14 +26,14 @@ Torres Strait Regional Authority · paraphrase only.
 A series records knowledge for future generations.<br>
 Ngāi Tahu · paraphrase only.
 
-Support • Related households help each other within a local descent group.<br>
+Support • In Taonui’s historical account, Māori households pooled their labor to build canoes.<br>
 Rāwiri Taonui · paraphrase only.
 
 Central Australia • Some in-laws keep a social distance, even traveling separately.<br>
 Central Land Council · paraphrase only.
 
-Evidence • Workshop staff circular, 1986. Imported spindle from an earlier layer. A worn groove holds fibers. Its wood grows in several valleys. No journey recorded. “Please send drawings and measurements of similar finds.” A spindle is a narrow rod that turns.
+Evidence • Circular. We recovered an imported spindle from a layer sealed before our workshop opened. A worn groove holds fibers. Its wood grows in several valleys. No journey recorded. “Please send drawings and measurements of similar finds.” Signed, Workshop staff, 1986. A spindle is a narrow rod that turns.
 
-Number your loose leaf and write there. For the wave, align its edge with the second cut and label latitudes.
+Flag your answer on numbered paper. For waves, align paper with the cut and label latitudes. Finished early? Trace or quote a clue below. Explain why a rival fails.
 
-**Second try.** Leave your flagged answer face up beyond a standing folder. Without looking back, retry from evidence in your notebook. Mark the clue, explain why and give a limit.
+**Second try.** Leave it face up beyond a standing folder. Retry independently in your notebook without looking back. Justify with evidence and give a limit.
