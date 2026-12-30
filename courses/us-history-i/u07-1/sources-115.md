@@ -7,18 +7,24 @@ credit: Curio Class. Sources credited in the text and course source list.
 ---
 # Who could bargain?
 
-**Rail wear.** Carnegie, autobiography, chapter XIII, 1920. He recalled some iron rails needing replacement after weeks on tight curves. Demand for durable track gave steel producers a potential market.
+**Rail wear.** Carnegie, autobiography, published 1920, XIII. Some iron rails lasted weeks on tight curves. Replacements offered steelmakers a market.
 
-**Plant record.** Chapter XVII, summarized. Carnegie reported about sixty percent more steel from new machinery at Homestead. Some employees were paid by the ton. The contract came up for renewal after output rose. Management sought to change the rate.
+US public domain memoir, summarized.
 
-**Hours.** In his discussion of labor, Carnegie predicted that eight hours would become the rule. A forecast is different from a time sheet.
+**Plant record.** Chapter XVII. New machinery raised Homestead steel output about 60%. Some earned pay by the ton. At contract renewal after the increase, management sought a rate change.
 
-**Two readings of the dispute.** Curio Class interpretations.
+US public domain memoir, summarized.
+
+**Hours.** Carnegie predicted eight-hour days would become standard. A forecast differs from a time sheet.
+
+US public domain memoir, summarized.
+
+**Curio Class interpretations.**
 
 A. More tons meant higher earnings under the old agreement. Greater output gave skilled crews a reason to defend its terms.
 
 B. The employer could block entry to the plant. That power could outweigh gains under a contract about to expire.
 
-Use the strike chronology. Build one sequence in your notebook. Compare what the two interpretations explain about bargaining power.
+Use both readings and the 1892 chronology entry.
 
 Claim ____ Evidence ____ Reasoning ____ Limit ____

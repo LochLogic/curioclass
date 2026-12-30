@@ -965,8 +965,8 @@ s07-X112,Everyone gains equally from cheap notebooks.,,,C,Blocked rivals could m
 s07-X112,The law automatically opens the warehouse.,,,F,Blocked rivals could mean fewer choices or higher prices later. The law allows action against certain restraints but guarantees no remedy here.
 s07-X112,Trusts explain every low price.,,,L,Blocked rivals could mean fewer choices or higher prices later. The law allows action against certain restraints but guarantees no remedy here.
 s07-X113,The origins of new residents produce smoke.,,,D,"Hiring can attract people faster than rooms appear, causing crowding. More furnace use can increase smoke. Organizers may offer fuel in exchange for political loyalty."
-s07-X114,Both groups struck over pay.,,,E,Joint signatures pressure managers for belt guards. Only spinners may join. Stopping trains disrupts service to press for shorter shifts.
-s07-X114,All mill employees belong.,,,J,Joint signatures pressure managers for belt guards. Only spinners may join. Stopping trains disrupts service to press for shorter shifts.
+s07-X114,Both groups struck over pay.,,,E,Joint signatures pressure managers for belt guards. Stopping trains disrupts service to press for shorter shifts. Only the spinner qualifies. Signing shows support without proving enrollment.
+s07-X114,All mill employees belong.,,,J,Joint signatures pressure managers for belt guards. Stopping trains disrupts service to press for shorter shifts. Only the spinner qualifies. Signing shows support without proving enrollment.
 s07-X115,Invention alone explains expansion.,,,A,"A second kiln needs hands, so arrivals can strain housing. Extra burning spreads smoke indoors. By reach, smoke can affect even people already housed."
 s07-X115,Cheaper bricks mean equal gains.,,,C,"A second kiln needs hands, so arrivals can strain housing. Extra burning spreads smoke indoors. By reach, smoke can affect even people already housed."
 s07-X116,All came only for money.,,,G,"German brother offers housing, enabling the bookbinder to join him. Irish pipe layer expected steady pay. Italian stonecutter wanted savings for land. Eastern European coat maker sought safety after attacks."
@@ -1011,13 +1011,13 @@ s08-R2,Every woman could immediately vote.,,,,Unit 8 error F. Revisit effective 
 s07-P110-1,Josephine appears in both records.,,,I,Josephine helps in the household account only. Accept a distinct role from Expansion.
 s07-P110-2,A lone invention explains both changes.,,,A,"Investment paid for machinery, energy powered it and transport widened markets. Orders could finance more equipment."
 s07-P110-3,Edison installed every line alone.,,,A,Accept a supported component or connection of the system.
-s07-P110-4,Entry guarantees training.,,,x,The trainee can enter but cannot reach the controls to practice.
+s07-P110-4,Entry guarantees training.,,,x,"Entry allows no practice here. The switch is above reach. Lower it to 100 cm, within the 120 cm reach."
 s07-P110-5,The machinery needs no funding or buyers.,,,A,A loan funds machinery and shipment through the landing reaches inland shops.
 s07-P110-6,Edison alone built industrial America.,,,A,Wartime techniques supported mass production. Rail wear encouraged Carnegie and partners to invest in steel while railroads widened markets. Installers connected users to Edison’s lighting system.
 s07-P111-1,Buyers must have lost interest.,,,B,The route reaches inland buyers. In competition extra offers put downward pressure on price.
-s07-P111-2,Orders shift with offers.,,,B,Mark D for orders in both periods.
-s07-P111-3,The pump creates its own buyers.,,,A,The lender finances production and growers provide a market.
-s07-P111-4,Lower prices prove demand fell.,,,B,"At price three, offers rise from two to four against two orders. Both crossings move from quantity two at three to three at two. Extra supply could depress prices."
+s07-P111-2,Orders shift with offers.,,,B,"Mark orders. For example, at price 4 buyers order 1 in each period."
+s07-P111-3,The pump creates its own buyers.,,,A,A motor alone guarantees no sales. A funded mill can supply shops. Without materials the maker cannot fill growers’ orders. A loan can buy inputs but cannot ensure buyers if orders vanish.
+s07-P111-4,Lower prices prove demand fell.,,,B,Both crossings move from quantity 2 at price 3 to quantity 3 at price 2. More offers with unchanged demand can push prices down in both markets.
 s07-P111-5,Only a trust could lower prices.,,,L,"The price fell from 1.058 to .672 dollars per barrel. It rose into May, June or August. The series cannot isolate buyer behavior or seller control."
 s07-P112-1,The bidders have to publish them.,,,x,The county purchasing office must publish bids.
 s07-P112-2,The law targets size alone.,,,x,Mark the restriction on trade among states or with foreign nations.
@@ -1025,20 +1025,20 @@ s07-P112-3,The falling price proves demand shifted.,,,B,Demand stays fixed. Grea
 s07-P112-4,The act dissolved all trusts immediately.,,,F,Common appointments could weaken competition. Section 1 targeted restraints on trade. In 1895 the manufacturing distinction limited federal success.
 s07-P113-1,Newcomers cause dirty air by their identity.,,,D,Mechanics could repair equipment. Jobs can attract residents faster than rooms become available and fuel use can add smoke.
 s07-P113-2,The organizer put out the fire.,,,x,The organizer found lodging after a fire.
-s07-P113-3,Both gain equally.,,,C,Customers save even as pay falls.
-s07-P113-5,Filing guarantees a breakup.,,,F,The court has yet to decide on a remedy.
-s07-P113-6,A trust must have taken control.,,,L,The log gives no evidence of an ownership change.
-s07-P113-4,The photograph proves who polluted the river.,,,I,"Owners can affect room supply, mills can change fuel use and the organizer could find lodging. Upstream discharge could expose downstream residents to waste."
-s07-P114-1,They struck for higher wages.,,,E,The manager could post regular payday notices.
+s07-P113-3,Both gain equally.,,,C,Cheaper coats can help buyers while stitchers lose income. Lower bills save customers money while repairers earn less. Flat pay removes that wage loss without proving equal gains.
+s07-P113-5,Filing guarantees a breakup.,,,F,A law permits action. A court still decides the case. Filing alone leaves any remedy unknown. Dismissal gives no breakup order here.
+s07-P113-6,A trust must have taken control.,,,L,Control can influence prices and faster cutting could lower costs. Output alone leaves ownership open. Common ownership establishes a link but cannot alone explain a price change.
+s07-P113-4,The photograph proves who polluted the river.,,,I,"Owners can ease competition for room between work and sleep. Mills can curb coal residue. Organizers can find lodging for fire victims. The invented council record permits discharge upstream, exposing downstream residents to waste."
+s07-P114-1,They struck for higher wages.,,,E,Workers could ask the manager to announce a regular pay schedule.
 s07-P114-2,Workers locked themselves out.,,,x,Management imposed the lockout.
-s07-P114-3,The residents still produce the same smoke.,,,D,Smoke from that furnace should stop once it goes cold.
-s07-P114-4,Both accounts directly record every worker’s view.,,,I,Carnegie recalled pressure on contracts from abroad and omits the committee’s call for order. The reporter presents workers contesting pay decisions without Carnegie’s full reasoning.
-s07-P114-5,All four events were identical pay strikes.,,,E,Wage cuts preceded the 1877 stoppage. Pay and union power mattered in the 1892 lockout and dispute. Workers facing wage cuts with fixed rents gained boycott support in 1894. The 1886 rally was a protest gathering.
+s07-P114-3,The residents still produce the same smoke.,,,D,Burning fuel produces smoke regardless of residents’ origins. That furnace stops emitting once cold even with residents present. Restarting coal fires can restore emissions.
+s07-P114-4,Both accounts directly record every worker’s view.,,,I,"Carnegie objected to pressure over contracts. He omits workers’ demand for a voice in setting pay, supported by B’s pay dispute. The reporter conveys workers’ grievance over pay control but omits the owner’s contract concerns."
+s07-P114-5,All four events were identical pay strikes.,,,E,"Pay linked the 1877 rail walkout, 1892 Homestead wage and union struggle and 1894 Pullman strike over cuts with fixed rents. Unlike the 1877 worker stoppage, management barred workers in 1892. In 1894 other crews also refused cars in support. The 1886 protest after police killings during the eight-hour campaign was a gathering rather than a work stoppage."
 s07-P114-6,The record proves all exits worked.,,,x,Accept a question about ensuring that workers can leave safely.
 s07-P115-1,One event always causes the next.,,,x,"A depot may need extra lines for loading trains, creating orders for track."
 s07-P115-2,The prediction proves everyone worked eight hours.,,,I,Some received pay by the ton.
-s07-P115-3,All walkouts demand higher pay.,,,E,Recognition is the demand and walking out is the tactic.
-s07-P115-5,All new hires qualify.,,,J,Only the two certified fitters qualify.
+s07-P115-3,All walkouts demand higher pay.,,,E,Raises change pay while representation changes who bargains. Recognition is the demand and walking out the tactic. A walkout over hours keeps the tactic but changes the demand.
+s07-P115-5,All new hires qualify.,,,J,"Open membership can include all hires. This craft rule admits only the two certified fitters initially. After certification all three qualify, without proving enrollment."
 s07-P115-4,Higher output guaranteed equal gains indefinitely.,,,C,"War orders built capacity. Replacement demand supported larger plants. Machinery raised output and put rates at issue. By duration the lockout could interrupt gains as contracts expired, supporting B. The memoir cannot establish everyone’s earnings. Accept either supported reading."
 s07-P116-5,Only earnings matter to every migrant.,,,G,"The 1840s. Conflict could threaten livelihoods while relatives, study or jobs could also influence decisions."
 s07-P116-6,The 1840s famine account supplies the report.,,,x,"John Hall, September 14, 1889."
@@ -1066,3 +1066,9 @@ s07-P120-5,All docks paid regularly every week.,,,I,It concerns one dock and one
 s07-P122-2,Every tenant paid less.,,,I,The receipt shows a decrease for one tenant in May only.
 s07-P122-3,One receipt establishes every rent.,,,I,"Accept a specific limit such as the loan cannot establish profits, exposure cannot show illness rates, later work cannot prove earlier employment or one receipt cannot represent all tenants."
 s07-P122-4,The notice proves the inspector laid the original track.,,,K,Lower loading costs could expand supply at fixed demand. Moving an outlet could expose water users. The bridge notice offers inspection work only. One quiet shift cannot establish usual conditions. Accept the assigned link.
+s07-P110-7,Any lower switch works.,,,x,Both original and 130 cm exceed 120 cm. A switch at 100 cm would work. Compare labeled heights in all three layouts.
+s07-P110-8,A new lamp fixes both.,,,A,A broken line cuts power to lamps. Reconnect the line. Without financing the workshop may lack machinery to supply shops. Restore the loan. Trace both routes.
+s07-P111-6,Both series measure dollars per barrel.,,,x,"Steel falls 26.25 then 25.50 dollars per 2,240 pounds annually. January through June oil changes in dollars per barrel are −.007, −.151, −.074, +.063 and +.003. Adding each to its starting price restores the next."
+s07-P111-7,Annual averages rule out monthly increases.,,,x,"June through December changes are −.001, +.001, −.073, −.018, −.077 and −.052 per barrel. Net oil change is −.386 and steel −51.75. Both decline overall. Annual steel averages cannot reveal monthly reversals like oil’s."
+s07-P115-6,Production rose in 1920.,,,x,Output rose before renewal was at issue in Plant record. The chronology dates the lockout after failed talks to 1892. The memoir appeared in 1920. Exact production and discussion dates are missing.
+s07-P115-7,Both sequences follow the printed order.,,,x,Plant record puts the increase before the contract came up for renewal. Rail wear has no exact date on this sheet. Either order relative to the 1892 lockout fits the excerpts.

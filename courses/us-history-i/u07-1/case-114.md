@@ -13,6 +13,8 @@ Ribbon mill petition
 
 “We sign together for guards on the drive belts. Only spinners may join our union.”
 
+Signed by Lee, spinner, and Pat, loom mechanic.
+
 Rail strike note
 
 “Our crews have stopped the trains until double shifts end.”

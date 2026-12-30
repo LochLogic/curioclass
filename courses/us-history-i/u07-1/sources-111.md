@@ -13,6 +13,8 @@ US Statistical Abstract, 1893, table 251. Annual average steel rail price in dol
 |---|---|---|---|
 |Price|120.50|94.25|68.75|
 
+Federal original, public domain.
+
 Pennsylvania crude oil at wells, wholesale dollars per barrel, 1890. Economic research series M04079US000PAM053NNBR.
 
 |Month|Jan|Feb|Mar|Apr|May|Jun|
@@ -23,19 +25,21 @@ Pennsylvania crude oil at wells, wholesale dollars per barrel, 1890. Economic re
 |---|---|---|---|---|---|---|
 |Price|.891|.892|.819|.801|.724|.672|
 
-**Invented for practice.** Both models use quantity across and price up in index units. These are possible mechanisms, not measured quantities. Connect each series through its points in your notebook.
+Data only. Headings paraphrased.
 
-|Price ↑|Orders in both periods|Earlier offers|Later offers|
-|---|---|---|---|
-|4|1|3|5|
-|3|2|2|4|
-|2|3|1|3|
-|1|4|0|2|
+**Invented for practice.** Model units only. Plot each series in your notebook.
 
-Steel and oil each use this grid. D marks orders, S earlier offers and T later offers.
+|Price ↑|Earlier orders|Later orders|Earlier offers|Later offers|
+|---|---|---|---|---|
+|4|1|1|3|5|
+|3|2|2|2|4|
+|2|3|3|1|3|
+|1|4|4|0|2|
+
+Use the table twice. Label the series yourself.
 
     Price      Steel                Oil
-      4 |   D     S     T     |   D     S     T
+      4 |   •     •     •     |   •     •     •
       3 |                     |
       2 |                     |
       1 |                     |

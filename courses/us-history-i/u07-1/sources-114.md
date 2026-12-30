@@ -16,20 +16,26 @@ credit: Curio Class. Sources credited in the text and course source list.
 
 Membership varied. The Knights of Labor barred bankers from membership.
 
-**Homestead.** Two public accounts, summarized.
+**Homestead.**
 
-A. Carnegie recalled in 1920 that leaders used urgent contracts to press demands he considered excessive. He was abroad during the conflict.
+A. In his autobiography, published in 1920 after his death, Carnegie recalled leaders using urgent contracts to press demands he considered excessive. He was abroad.
 
-B. A July 16, 1892 illustrated press report depicted locked-out workers’ committee members calling for order. The account presents a dispute over who would set pay. A reporter selected the workers’ words.
+US public domain memoir, summarized.
 
-For each account record speaker, grievance and omission. Compare the three strikes on the same chart.
+B. An illustrated press report, July 16, 1892, depicted the locked-out workers’ committee calling for order amid conflict over who set pay.
 
-|Event|Demand|Tactic|Change from earlier action|
-|---|---|---|---|
-|1877|____|____|____|
-|1892|____|____|____|
-|1894|____|____|____|
+Press account paraphrased.
+
+Use notebook space for evidence of continuity and change.
+
+|Event|Demand|Tactic|Same as earlier|Changed|
+|---|---|---|---|---|
+|1877|____|____|Baseline|Baseline|
+|1892|____|____|____|____|
+|1894|____|____|____|____|
 
 **Safety.** Triangle fire archive and The Progressive Era. Anna Altman and Anna Cohen were among the workers who died in the 1911 Triangle Shirtwaist fire in New York. Workers faced blocked escape routes.
+
+Memorials and history paraphrased.
 
 Safety question for day 124 ____

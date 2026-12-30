@@ -11,9 +11,13 @@ credit: Curio Class. Sources credited in the text and course source list.
 
 Lewis Hine for the National Child Labor Committee. Mrs. Palontona and her daughter making pillow lace in a New York tenement, December 22, 1911.
 
+US public domain photograph. Caption paraphrased.
+
 **Exposure.** US State Department history of Pittsburgh, summarized. Steel mills along the rivers burned coal. The air carried residue beyond the workplace. People could arrive at work with dirty clothing.
 
 **Ward account.** In a 1903 account, journalist William Riordon described a New York party organizer finding lodging for families displaced by fire. The historical account in Industrial America also describes corruption and public improvements. A ward is a city district.
+
+Ward account paraphrased.
 
 **Invented for practice.** Factory → drain → river. A council allows discharge upstream from rental housing instead of requiring treatment. The owner divides four apartments into eight. The council adds no drains.
 

@@ -20,6 +20,6 @@ On the model the first intersection is quantity 2 at price 3 and the second is q
 
 **s07-X113** Hiring can attract people faster than rooms appear, causing crowding. More furnace use can increase smoke. Organizers may offer fuel in exchange for political loyalty.
 
-**s07-X114** Joint signatures pressure managers for belt guards. Only spinners may join. Stopping trains disrupts service to press for shorter shifts.
+**s07-X114** Joint signatures pressure managers for belt guards. Stopping trains disrupts service to press for shorter shifts. Only Lee, the spinner, qualifies. Pat is a mechanic. Signing shows support without proving enrollment.
 
 **s07-X115** A second kiln needs hands, so arrivals can strain housing. Extra burning spreads smoke indoors. By reach, smoke can affect even people already housed.
