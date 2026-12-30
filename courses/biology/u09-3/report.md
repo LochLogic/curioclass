@@ -10,13 +10,13 @@ credit: ours
 
 ## Plan after closing the trace
 
-Claim ___ . Source finding ___ . Test evidence ___ . How they connect ___ . Limit ___ .
+Keep keys ___ and ___ . Claim ___ . For each Keep passage, give one short quote with its key ___ . Close the passage and paraphrase ___ . Local test ___ . My inference ___ . Limit here ___ .
 
 Priority and sacrifice ___ . Fair counterclaim ___ . Reply ___ .
 
 ## Draft
 
-Explain passage, moving sediment and a possible delay in fish recovery. Compare the failed run with both revisions. Cite both sources consistently. Distinguish quoted words, paraphrase and your own reasoning. Conclude with a remaining cost.
+Start with a source link. Label both selections Keep and link each to tests. Explain fish passage, sediment movement and possible recovery delays. Label extra evidence Supplement. Cite consistently. Distinguish quotes, paraphrases and inferences. Credited paraphrases can replace planning quotes. Compare failure and both revisions. Answer a fair alternative with evidence. What could change your choice? Conclude with a remaining cost.
 
 ## Edit
 
