@@ -2,7 +2,7 @@
 piece: opener
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: Curio Class
 ---
 # What travels across the sea?
@@ -81,7 +81,7 @@ Use the Oceania evidence record in printed order. Select one missed cell, includ
 
 | Cells in record order | Group focus | Fresh attempts cue |
 |---|---|---|
-| 1a 1–7, 1b 1–5 | Locate, match by key, or align cut | 20 place, 21 feature, 1 edge |
+| 1a 1–7, 1b 1–5 | Locate Oak then Ash. For feature or cut use Channel A in round two, then B in round three after checking A. | 20 place, 21 feature, 1 edge |
 | 1c, 1d, 1e | Round 2: Oak from Ash, span A or panels A. Round 3: reverse bearing, span B or panels B. | 3, 5, 18 |
 | 2a–c, 2d–e, 2f, 2g–h | Symbol, axes, bearing, new fact | 2, 4, 3, 6 |
 | 3a–c 1–7 | Basins, link each physical clue to an outcome | 22. Assign dry upland, river valley or island respectively. Write the factor or outcome from the matching numbered space. |
