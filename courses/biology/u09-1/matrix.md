@@ -22,6 +22,10 @@ Problem ___ . Connection to other rivers ___ . Map evidence ___ .
 | Historic mill | ___ | ___ |
 | Habitat | ___ | ___ |
 
-Give a measurable cutoff and a descriptive condition. Trade-off ___ . Unknown ___ .
+Give a measurable cutoff and a descriptive condition. Binding limit ___ .
+
+What benefit would you give up, and why is that acceptable? ___
+
+Unknown ___ .
 
 Written advice ___ . Day 128 change and evidence ___ .

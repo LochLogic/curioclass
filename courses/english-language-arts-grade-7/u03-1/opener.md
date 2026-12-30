@@ -21,6 +21,6 @@ Choosing different details can change a reader’s judgment even when writers ag
 
 ## Content notes
 
-Preview deaths, deliberate exposure of a child, losses in Native nations and enslavement. Offer supported private reading. Verify separate authors before drawing a two-author conclusion.
+Preview deaths, deliberate exposure of a child, losses in Native nations and enslavement. Offer supported private reading. If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. Never ask or look to a student to speak for a people. Verify separate authors before drawing a two-author conclusion.
 
 Allow a public pass, enlarged text and a scribe. Record assistance affecting independent reading. Keep feedback private.

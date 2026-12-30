@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:chemistry:2,docs/courses/chemistry/s02.md,ad4cafa14364ea28,2026-12-30,docs/reviews/chemistry/stamp-read-lead-chem2-unit-contributor-2026-12-30.md,Claude contributor read,pass,,,"ss:chemistry=docs/courses/chemistry/scope-and-sequence.md@1896faaf9f0de106; data/plans/chemistry/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@2fb5ef7eaacd543e",,
