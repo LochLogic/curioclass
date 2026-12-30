@@ -23,4 +23,4 @@ At the same price sellers offer 40 bundles of paper. One printer orders 15 with 
 
 Mark the buyer most likely to reconsider. Where might a postponed purchase matter next? Explain the connection. __________________
 
-What can neither reading tell you about these printers? __________________
+Can either national history establish whether a printer actually canceled this order? Explain. __________________

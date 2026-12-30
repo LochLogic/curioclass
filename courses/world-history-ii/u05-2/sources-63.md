@@ -30,10 +30,12 @@ Friedman and Schwartz, 1963 study • Bank failures and shrinking money deepened
 
 Weimar Germany faced severe unemployment. Emergency government weakened parliamentary bargaining. Conservative leaders negotiated over executive power. In Britain Parliament continued to operate through economic distress.
 
-**British decisions | 1931 monetary and budget history**
+**British decisions | Curio Class, 2026, comparing policy choices. Summary from Bernanke’s 2013 lecture and parliamentary debates on spending (1931) and distressed areas (1932).**
 
-Leaving gold in September gave authorities more freedom to ease credit. The government also cut spending, including unemployment benefits. Recovery began while many remained unemployed.
+Britain left the gold standard in September 1931. The government also cut spending, including unemployment benefits. Recovery began while many remained unemployed.
 
-Mark the monetary choice. What evidence would test whether it worked? __________________
+Mark the monetary choice.
+
+**After the mark** | What would you measure before and after Britain left gold? What comparison would strengthen the test, and what other policy might affect the result? Write in your notebook.
 
 Written next step __________________
