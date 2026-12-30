@@ -10,13 +10,13 @@ credit: ours
 
 ## Plan after closing the trace
 
-Keep keys ___ and ___ . Claim ___ . For each source, quote and key exact words ___ . Close it and paraphrase ___ . Local test ___ . My inference ___ . Limit here ___ .
+Keep keys ___ and ___ . Claim ___ . For each Keep passage, give one short quote with its key ___ . Close the passage and paraphrase ___ . Local test ___ . My inference ___ . Limit here ___ .
 
 Priority and sacrifice ___ . Fair counterclaim ___ . Reply ___ .
 
 ## Draft
 
-Label both selected findings Keep and link each to your tests. Explain fish passage, sediment movement and possible recovery delays. Fill gaps with food web or shoreline evidence labeled Supplement. Cite all sources consistently. Separate quotations, paraphrases and inferences. Compare the failure and both revisions. Answer a fair alternative with evidence. What could change your choice? Conclude with a remaining cost.
+Label both selections Keep. Link each to tests. Explain fish passage, sediment movement and possible recovery delays. Label extra food web or shoreline evidence Supplement. Cite all sources consistently. Credited paraphrases can replace planning quotes. Separate quotations, paraphrases and inferences. Compare failure and both revisions. Answer a fair alternative with evidence. What could change your choice? Conclude with a remaining cost.
 
 ## Edit
 
