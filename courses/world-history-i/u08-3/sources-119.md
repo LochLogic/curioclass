@@ -9,7 +9,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 <style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot { font-size:12pt; line-height:1.2 } body.student p {margin:.35em 0} body.student svg {display:block; margin:auto}</style>
 
-Olaudah Equiano published his memoir in 1789 to oppose slavery. It recalls the eighteenth century. Scholars dispute his birthplace.
+Olaudah Equiano, who had been enslaved and bought his freedom, published his memoir in 1789 to oppose slavery. It recalls the eighteenth century. Scholars dispute his birthplace.
 
 *The Problem of Identity. Paraphrase only.*
 
