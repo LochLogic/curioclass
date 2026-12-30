@@ -1481,3 +1481,4 @@ s07-P129-8,Both graphs need only whole numbers.,,,H,Find a fractional point in a
 s07-P129-9,Both must advance by whole units.,,,S,Name the possible quantities first.
 s07-P130-1,67.,,,x,Check the given units and repeat the step independently.
 s07-P130-2,905.,,,x,Check the given units and repeat the step independently.
+s06-P117-5,"(b) 17.5 hours, from 2.50 + h = 20. (c) Above D because 21 is more than 17.50.",F(35;2),35/2,x,Adds the hourly difference to the hours and reads $21 as an hourly rate.
