@@ -23,11 +23,11 @@ Curio Class paraphrases of statement 91 and *Questions*, respectively.
 
 [[s04-P49q]]
 
-**Community record • Armenian Museum of America.** Community members gathered Armenian books and objects. The museum opened to the public in 1985.
+**Community record • Armenian Museum of America.** Community members collected Armenian books and objects. The museum opened to the public in 1985. Today its gallery explores Armenian life in the United States.
 
 Curio Class paraphrase of *History*, consulted December 2026.
 
-Return to A and B on yesterday’s page. Keep government statements separate from historical evidence.
+Revisit A and B. Distinguish official positions from historical evidence.
 
 [[s04-P49a]]
 
@@ -41,6 +41,6 @@ Revision _________________________________________________
 
 ___ D • Trace A and B separately to the same action.
 
-___ T • Connect the 1985 opening to the community’s collecting work.
+___ T • Link community collecting, the 1985 opening and today’s gallery.
 
 ___ L • Replace inherited blame with the authorities responsible for persecution.
