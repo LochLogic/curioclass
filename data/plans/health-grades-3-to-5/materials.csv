@@ -1,23 +1,23 @@
 material,made_day,used_days,kept_in,per,note,scored
-retrieval strips,1,1 2 3,Day folders,student,Cut apart retrieval and hold each day's scene.,no
-action cards,1,1,Day folders,student,Cut actions apart. Mix six actions below three spoke cards.,no
-wellness wheel,1,1,Day folders,student,Individual wheel with three writing spaces.,no
-habit pictures,2,2,Day folders,pair,Use habits with both sun tiles together.,no
+retrieval strips,1,1 2 3,Day folders,room,Show only the current strip after the first try.,no
+action cards,1,1,Day folders,student,Six rehearsal actions only. Keep the wheel side hidden until solo work.,no
+wellness wheel,1,1,Day folders,student,Three different playground actions and space for three labeled links with reasons.,no
+habit pictures,2,2,Day folders,pair,Use intact with both sun pictures together. One extra teacher set.,no
 habit card,2,2,Day folders,pair,One extra for modeling. Withdraw before solo work.,no
-fresh matches,2,2,Day folders,student,Use fresh for independent choices.,no
-repair pictures,2,2 3,Day folders,student,Separate mural and garden.,no
-invite card,3,3,Day folders,pair,Remove invite after the first minute of On your own.,no
-weekly activity picture,3,3,Day folders,student,Week with complete activity pattern.,no
-activity strip,3,3,Day folders,student,Extra per pair. Cut out move and water tiles and paper player.,no
-private rating,2,2 3,Private student folder,student,Two copies of rating. Children keep both.,no
+fresh matches,2,2,Day folders,room,Display after the mural. Kai alone wears UV glasses. Two hear the story and one is out of range. Use notebooks on either calendar.,no
+repair pictures,2,2 3,Day folders,room,Display only the mural during both groups’ drawing. Cover the move until action attempts are in. Day 3 uses the garden.,no
+invite card,3,3,Day folders,room,Show the full card only for modeling after both opening answers. For the solo retry show just the first drawing and retry prompt. Mask all picture dialogue and both later panels. Hide before water revision.,no
+weekly activity picture,2,2 3,Day folders,student,Complete week. Day 2 only on the combined calendar.,no
+activity strip,2,2 3,Day folders,student,On reverse of week. Sketch shared strips for pairs. Reserve two-team revision for solo work. Day 2 only when combined.,no
+private rating,2,2 3,Private student folder,room,Display for private notebook marks on days 2 and 3.,no
 individual cup,3,3,Water station,student,"School drinking water before, during and after.",no
 towels and bins,3,3,Table stations,room,One bin per table. Guard spills and dry them.,no
 pencil and scrap paper,1,1 2 3 4,Day folders,student,Use paper covers. Draw copies as needed.,no
-pointing tiles,1,1 2 3 4,Day folders,student,"Print point sets 1 to 8 including b sheets as needed, with two copies of 7 and 7b. Sort into one envelope per question. Keep unseen tiles covered.",no
-pointing record mats,1,1 2 3 4,Day folders,student,"Print the mat for each exit and for A to E, one set per child who points. Put tape in each space. Chosen tiles stay on the mat for private scoring after class.",no
-exit slips,1,1 2 3,Day folders,student,One fresh half slip for each lesson. Hold E3 until all checks are in.,no
-assessment panels,4,4,Day folders,student,Fold assessment A to E. Reveal only the current question.,no
-feedback strip,4,4,Day folders,student,Circle one cue for private return on day 5.,no
+pointing tiles,1,1 2 3 4,Day folders,student,Numbered envelopes by item. For the combined exit mix route and effect options from set 2 with pace and effect options from set 3. For assessment use two sets of 7 and 7b.,no
+pointing record mats,1,1 2 3 4,Day folders,student,Number each cut row before use. File intact position records or attached choices with matching slip and cue band in numbered envelope. Replace rows 2 and 3 with mat-combined on the short calendar.,no
+exit slips,1,1 2 3 4,Day folders,student,Detach and withhold cue bands. Circle and file behind each slip and any pointing record. Replace E2 and E3 with exit-combined in short year. Return E3 or combined slip at day 4 launch.,no
+assessment panels,4,4 5,Day folders,student,Covered A to E. Return privately at day 5 opening.,no
+feedback strip,4,4 5,Day folders,student,Return one cue with the assessment on day 5.,no
 record sheet,1,1 2 3 4,Teacher folder,room,Record for 30. Print two copies of the 15-name notes grid.,no
 scoring guide,1,1 2 3 4,Teacher folder,room,Keep key-wellness out of view.,no
 family note,4,4,Day folders,student,Send family in English and Spanish.,no
@@ -47,3 +47,5 @@ choice assessment,9,9,Private folder,student,assessment.md. Give the generated s
 single food pictures,6,6,Day folders,pair,foods.md. Cut apart and mix. Hold bean and yogurt for Together. Use peas for the display.,no
 scene pictures,5,5 8,Day folders,student,"scenes.md. Cut by row. Supply only the relevant pictures. Offer a cigarette, then a vape, in the story only.",no
 air scene,8,8,Day folders,student,air.md. Use individually first. Trace smoke in pairs. Clear before the ad.,no
+numbered folder and notebook,1,1 2 3 4,Classroom,student,"Private returns, independent matches and ratings.",no
+garden retry,4,4 5 6,Day folders,student,"Day 4 prints 30 My own idea • 5 fronts from section 2.1. Group by row during marking. Copy only the assigned Garden break prompt and box on each reverse, using T alone for complete records. Circle the row. File by number. Distribute the same slips on day 5 and return them on day 6.",yes 5
