@@ -7,13 +7,13 @@ credit: ours
 ---
 # Find a source for your question
 
-The US Supreme Court publishes opinions to explain its judgments to the public. US Reports volume and opening page come first, then writers and passage pages.
+The US Supreme Court publishes opinions to explain its judgments to the public. US Reports volume and opening page precede writers and passage pages.
 
 A • Tinker v. Des Moines (1969) 393 US 503. Fortas, majority 509. Harlan, dissent 526. Hazelwood v. Kuhlmeier (1988) 484 US 260. White, majority 273. Brennan, dissent 289.
 
 Dena Lombardo, National Archives, Student Journalists Advocate for Press Freedom on Campus, January 31, 2020, panel discussion. Reporting the event for the public, she describes students objecting to Hazelwood restrictions after a moderator raised the case.
 
-B • Plessy v. Ferguson (1896) 163 US 537. Brown, majority 551. Harlan, dissent 559. Brown v. Board of Education (1954) 347 US 483. Warren, unanimous 486–488 and 495. Obergefell v. Hodges (2015) 576 US 644. Kennedy, majority 675–681. Roberts, dissent 686–688.
+B • Plessy v. Ferguson (1896) 163 US 537. Brown, majority 540, 544 and 551. Harlan, dissent 559. Brown v. Board of Education (1954) 347 US 483. Warren, unanimous 486–488 and 495. Obergefell v. Hodges (2015) 576 US 644. Kennedy, majority 675–681. Roberts, dissent 686–688.
 
 National Archives, Brown v. Board of Education, reviewed March 18, 2024, historical introduction for the public. Segregationists resisted. Some critics also challenged the Court’s use of social research. Compare this history of reactions with the judicial text.
 

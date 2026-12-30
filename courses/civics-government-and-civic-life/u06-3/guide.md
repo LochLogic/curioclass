@@ -7,7 +7,7 @@ credit: ours
 ---
 # Choose one investigation
 
-A • School expression. Tinker protected students wearing protest armbands without disruption. Hazelwood allowed school officials to edit content in a class paper for valid educational reasons. Religion protects free exercise and limits government establishment. Assembly protects peaceful gathering. Press protects publication. Petition protects requests for government redress. Speech protects expression.
+A • School expression. Tinker protected students wearing protest armbands without disruption. Hazelwood allowed school officials to edit content in a class paper for valid educational reasons.
 
 B • Equal protection and liberty. Plessy upheld racial segregation on trains. Brown rejected segregation in public schools. Obergefell required states to license and recognize same-sex marriages. Use Dred Scott for background.
 

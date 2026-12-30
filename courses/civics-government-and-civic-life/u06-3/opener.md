@@ -13,6 +13,10 @@ Say that examples labeled invented for practice are made up. Offer private writi
 
 Give only the matching half slip at the exit. Sort thirty in ten minutes. Return privately with one cue. Give missing slips five supervised minutes before feedback. Meet those needing help during the named repair. If more than a third miss, include everyone.
 
+## Five freedoms for the adult
+
+On day 85, teach these aloud in class and at home. The First Amendment protects the free exercise of religion and bars government establishment of religion. Assembly protects peaceful gathering. Press protects publication. Petition protects asking the government to correct a wrong. Speech protects expression.
+
 ## Report questions for the adult
 
 After each writer has recorded a question and justified both choices on day 85, read the matching question for the day 93 report. Keep this page with the adult. Preserve the writer’s own question.
