@@ -12,9 +12,9 @@ from_day,to_day,what,where,minutes,error,note
 12,13,s01-X12,Warm-up,5,,Return privately. Embed one common repair in retrieval.
 1,2,s01-R1,Together: angle refresher,5,,Return with E1. Pool both slots for the ten-minute refresher. Use all ten for a single need.
 1,2,s01-R2,Together: angle refresher,5,,Return with E1. Pool both slots for the ten-minute refresher. Use all ten for a single need.
-11,12,s01-E1,Groups,1,,Return all components together with private written feedback during the opening.
-11,12,s01-E2,Groups,1,,Return all components together with private written feedback during the opening.
-11,12,s01-E3,Groups,1,,Return all components together with private written feedback during the opening.
+11,12,s01-E1,Groups,1,,Return all components with private written feedback and matching numbered scratch work during the opening.
+11,12,s01-E2,Groups,1,,Return all components with private written feedback and matching numbered scratch work during the opening.
+11,12,s01-E3,Groups,1,,Return all components with private written feedback and matching numbered scratch work during the opening.
 3,4,s01-X3,On your own,1,,"Minute 6 replaces a repeated check if the correction still misses. Use s01-P4-5 for A or D, s01-P4-6 for B. Follow the private cue for one retry. Check during minutes 7 to 9."
 4,5,s01-X4,On your own,1,,Minute 6 replaces a repeated check if the correction still misses. Use s01-P5-5 for F. Follow the private cue for one retry. Check during minutes 7 to 9.
 5,6,s01-X5,On your own,1,,Minute 6 replaces a repeated check if the correction still misses. Use s01-P6-7 for C or H. Follow the private cue for one retry. Check during minutes 7 to 9.
@@ -68,3 +68,5 @@ from_day,to_day,what,where,minutes,error,note
 32,33,s02-E4c,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
 32,33,s02-E4d,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
 9,10,workshop plan and both outlines,On your own,5,,Return in folders. Compare actual long edges using s01-P10-4.
+9,10,s01-X9,On your own,1,F,If reversal persists replace a chart recheck in minute 6 with s01-P10-6. Check in minutes 7 to 9.
+11,12,s01-P11-1 s01-P11-2,Groups,1,,Return the numbered retrieval scrap in the assessment folder. Use the flagged feature in opening minute 5.
