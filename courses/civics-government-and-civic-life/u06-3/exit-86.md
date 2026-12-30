@@ -12,7 +12,7 @@ Folder number ______
 
 Invented for practice. Two unsigned summaries copy a court opinion. A historian names the local files used to document later resistance.
 
-Use exit card 86. Which source trail would distinguish the holding from actual effects? Explain how to check independence and scope.
+Use exit card 86. Which sources would you trace to tell the holding from the actual effects? Explain how to check whether the accounts are independent and how much the evidence covers.
 
 ____________________________________________________________
 
