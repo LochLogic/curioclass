@@ -47,7 +47,7 @@ station kit,20,20 21,tray,group,Six dry writing places and sinks. Day 21 water o
 protective gear,20,20 21,safety station,student,"Splash goggles, compatible nitrile gloves and nonlatex apron.",no
 cleaning supplies,20,20 21,sink,group,"Soap, towels, surface wipes, goggle cleaner and waste and return trays.",no
 model notebook,17,17 18 19 20 21 22 23 24 25 26 27 28 29 31,folder,student,"Pencil, dated models, paper boards and folded tickets.",no
-class results,20,20 21 22 23 24 29,chart,room,"Preserve group, conditions and origin.",no
+class results,20,20 21 22 23 24 29,chart,room,"Preserve group, conditions, origin, dated change, reason, IDs and flags. Put copies with composition and structure evidence in day 24 folder inserts.",no
 coin sequence,17,17 18 29,folder,student,coins.md. Issue only at the named task.,no
 charge and trial axes,17,17 18,folder,student,inset.md. Issue only at the named task.,no
 intact particle cards,18,18 19,folder,student,states.md. Issue only at the named task.,no
@@ -55,10 +55,10 @@ resource cards,18,18 19 26,folder,student,process.md. Issue only at the named ta
 coin overlay,18,18,folder,student,overlay.md. Show only a graph extract during the Together vessel scan. Release individual overlays after both pulls and uncertainty are marked. Remove before the tile attempt.,no
 comparable liquids,18,18 22 23 24 29,folder,student,liquids.md. Issue only at the named task.,no
 station decisions,19,19 20 21,class file,group,choices.md. Issue only at the named task.,no
-station grid,19,19 20 21,class file,group,station.md. Issue only at the named task.,no
+station grid,19,19 20 21,class file,group,station.md. Six water starts including any retry. Retain failures and the dated change.,no
 coin watch,20,20 22 24 29,folder,student,watch.md. Issue only at the named task.,no
 overflow log,21,21 22 24,folder,student,overflow.md. Issue only at the named task.,no
-individual trial log,20,20 21 22 24,folder,student,personal.md. Issue only at the named task.,no
+individual trial log,20,20 21 22 24,folder,student,personal.md. Six water starts including any retry. Retain failures and the dated change.,no
 property cards,22,22 23 24 29,folder,student,properties.md. Issue only at the named task.,no
 trial graphs,22,22 24 29,folder,student,graphs.md. Issue only at the named task.,no
 five solid cards,23,23 24 25,class file,group,solids.md. Issue only at the named task.,no
