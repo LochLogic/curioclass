@@ -22,7 +22,7 @@ Made-up island inset and survey.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="550" height="160" viewBox="0 0 550 160" role="img" aria-label="Island and survey"><path d="M30 60L90 18 184 44 245 26 226 52 178 68 139 97 73 87Z" stroke="#243c49" stroke-width="2" fill="none" /><path d="M87 25L134 51 170 71" stroke="#126085" stroke-width="3" fill="none" /><text x="278" y="36" font-family="Arial" font-size="17">↑ N     line inside = stream</text><text x="278" y="75" font-family="Arial" font-size="17">Survey bar 15 km</text><path d="M280 85h50M280 120h200M280 110v20m50 -20v20m50 -20v20m50 -20v20m50 -20v20" stroke="#243c49" stroke-width="2" fill="none" /></svg>
 
-Subject ______ Legend ______ Directions ______
+Subject ______ Inside mark ______ Directions ______
 
 Practice window
 

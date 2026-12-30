@@ -14,7 +14,7 @@ European Environment Agency, 1999 mountain review for policymakers. Farmers incr
 
 Rhine commission, 2024 freight report. Water levels can affect how much a vessel carries. Navigable means boats can pass. A pass is a crossing through mountains. A harbor shelters ships.
 
-Made-up panels. Match A and B across each pair. Equal squares.
+Made-up panels for equal squares.
 
 Relief   A level valley beside water   |   B steep bench farther south
 
@@ -22,13 +22,13 @@ Climate   A mild   |   B cold at high elevation
 
 Residents   A 46   |   B 13
 
+**Made-up land use survey.** The valley has crop fields and pasture. Sheep graze on the bench.
+
 Count check   ●●●●●●●●●●●●   versus   ●● | ●● | ●● | ●● | ●● | ●●
 
 Loading site on the map card ______   Sun angle sketch ______
 
-Water and land → ______ → homes and work ______
-
-Food and population size ______   Road change ______
+Road change ______
 
 Made-up repair grids
 
