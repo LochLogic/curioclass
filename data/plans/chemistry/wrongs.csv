@@ -267,3 +267,4 @@ s02-P18-8,Each row on the left forms a separate group.,,,x,Follow the vertical l
 s02-P18-9,The right pairs are bonded across the row gap too.,,,x,Check for a drawn link across each gap.
 s02-P18-10,Both row cuts break four links.,,,x,Count only links actually drawn across each cut.
 s02-P18-11,I marked two pulls between liquid neighbors.,,,x,Check the endpoints. One interaction must reach the tile.
+s02-P17-8,The oil is strongest.,,,x,Turn the claim into a question tied to the visible mark.

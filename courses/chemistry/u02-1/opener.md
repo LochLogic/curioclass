@@ -8,11 +8,11 @@ credit: ours
 
 # Section 2.1. Where did the drop go?
 
-Send the family note on day 17. Place the revised transfer packet, assigned response and two readiness cues in private folders with report panels and the consensus sheet. Allow one minute per return. Use the other four opening minutes for the charge mark and paused sequence. Cover outcomes until students predict shape, spread and disappearance separately. Use a labeled class recording if available. Otherwise use Coin sequence. Leave unreadable observations missing.
+Send the family note on day 17. Place the revised transfer packet, assigned response and two readiness cues in private folders with report panels and the consensus sheet. Allow one minute per return. Use the same four minutes for a labeled recording or Coin sequence. Pause and read labels for 25 seconds, draw arrows for 35, correct and explain for 30 and ask the compelling question for 15. Give 90 seconds for nine predictions, then 45 to reveal and compare. Leave unreadable observations missing. For Groups, label the question board “Shape,” “Disappearance” and “What remains.” Give pairs one minute to write, one to post and two to compare.
 
 A drop boundary tells us where liquid is visible. A proposed pull is an explanation. Keep both columns on the board. In a closed vessel escape and return can balance while molecules continue moving. Use the same temperature for vapor comparisons and the same pressure for boiling comparisons.
 
-On day 18 use the teacher readiness key, Day 16 folder insert and Intact particle cards. Show just the trial graph during Warm-up. Withhold the solved coin until everyone has marked two pulls and an uncertainty. Use the final five independent minutes to check and retry.
+On day 18 use the teacher readiness key, Day 16 folder insert and Intact particle cards. Spend five minutes tracing and restoring the water account, then five on A, B and C. Check every boundary and address splits before releasing the solid comparison. During the vessel scan allow one minute for inset corrections, one for the trial graph alone and 30 seconds for the wall example. Students open their folders for the day 17 cue in the first independent minute. Withhold the solved coin until everyone has marked two pulls and an uncertainty. Use the final five independent minutes to check and retry.
 
 ## Paper masters
 
