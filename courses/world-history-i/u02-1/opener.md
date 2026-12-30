@@ -51,17 +51,17 @@ Six traditions began in different lands and centuries, and people live by all of
 
 ## Marking, for 28 students
 
-The counts are planned and not yet tried. If you run over, stop until the next evening. Practice is checked with the [teacher key](key.md) and is not collected.
+The counts are planned and not yet tried. If you run over, stop until the next evening. Practice is not collected. You look at the bars on day 16. On days 17 to 19, students check their tables with the [teacher key](key.md) in Partners.
 
 | Day | After class | Minutes |
 |---|---|---|
 | 16 | 28 exits x 25 seconds, 12; unit 1’s A4c and A5b, 12 | 24 |
 | 17 | 28 exits x 25 seconds, 12; unit 1’s A5c and A6, 13 | 25 |
-| 18 | 28 exits x 30 seconds | 14 |
-| 19 | 28 exits x 30 seconds | 14 |
-| 20 | 28 exits x 35 seconds | 17 |
+| 18 | 28 exits x 45 seconds | 21 |
+| 19 | 28 exits x 45 seconds | 21 |
+| 20 | 28 exits x 45 seconds | 21 |
 
-Papers 3 and 4 of unit 1 go back on day 18. If more than a third of the class missed an exit, do the Second try case with everyone, and leave out the part that the day names under Shorter or longer.
+Papers 3 and 4 of unit 1 go back on day 18. If more than a third of the class are nearly or not yet on an exit, counted together, do the Second try case with everyone. The day page says how, and what to leave out. If a student misses a Second try case too, go to that student first as you walk the room on day 20. That walk comes after day 20’s small group, so it meets a miss there too.
 
 ## The errors to expect
 
