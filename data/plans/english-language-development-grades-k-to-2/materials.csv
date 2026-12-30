@@ -859,7 +859,7 @@ test chart,386,386 387 388 389 390 391 392 393 394 395 400,picture folder,studen
 test chunks,381,381 384 385,picture folder,pair,courses/english-language-development-grades-k-to-2/u17-1/chunks.md. Cut at borders before class. Read each strip aloud.,no
 test models,385,385 386 387 388 389 390 393 394 395,picture folder,student,courses/english-language-development-grades-k-to-2/u17-1/models.md. Separate rows and columns before use. Show only the current line. Clear before exits.,no
 test frames,380,380 381 382 383 384 385 386 387 388 389 390 391 392 393 394 395 400,picture folder,student,courses/english-language-development-grades-k-to-2/u17-1/frames.md. Cut and give only the current form. Follow withdrawal dates in the opener.,no
-test label,393,393,picture folder,student,courses/english-language-development-grades-k-to-2/u17-1/label.md. Shared practice only. Pass the pen.,no
+test label,393,393,picture folder,group,courses/english-language-development-grades-k-to-2/u17-1/label.md. Shared practice only. Pass the pen.,no
 test self,394,394 399,picture folder,student,courses/english-language-development-grades-k-to-2/u17-1/self.md. Use a clean icon strip alone on 399. No answers or drafts. On 394 keep both boxes for the jobs of explanation and claim.,no
 test turns,397,397,picture folder,student,"courses/english-language-development-grades-k-to-2/u17-1/turns.md. Point in order for tell, answer, retell and draw. Show seated pairs their start before visits.",no
 test family,379,379,picture folder,student,courses/english-language-development-grades-k-to-2/u17-1/family.md. Arrange Spanish and sensitivity reads before sending.,no
