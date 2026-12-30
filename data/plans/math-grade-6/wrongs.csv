@@ -1387,3 +1387,97 @@ s07-R1,"Draw 8, 12 and 20 symbols with a four-shape key.",,,L,Use the matching r
 s07-R2,Use one paper per interval.,,,L,Rebuild groups of four.
 s07-R2a,Count 4 intervals as 4 papers.,7-3,4,L,Use the matching repair on the first missed step.
 s07-R2b,Count 5 intervals as 5 papers.,3+7-5,5,L,Use the matching repair on the first missed step.
+s07-P120-1,15 to 17.,,,x,Check the given units and repeat the step independently.
+s07-P120-2,503.,,,x,Check the given units and repeat the step independently.
+s07-P120-3,It always means nothing.,,,A,Trace the direction from the reference before signing.
+s07-P120-4,Both marks above zero.,,,A,Trace the direction from the reference before signing.
+s07-P120-5,0.407 > 0.47.,,,x,Check the given units and repeat the step independently.
+s07-P120-6,6.39.,,,x,Check the given units and repeat the step independently.
+s07-P120-7,Downward arrow.,,,A,Trace the direction from the reference before signing.
+s07-P120-8,7.385.,,,x,Check the given units and repeat the step independently.
+s07-P120-9,Twenty-seven meters above sea level.,,,A,Trace the direction from the reference before signing.
+s07-P120-10,There is no position.,,,A,Trace the direction from the reference before signing.
+s07-P121-1,40.,,,x,Check the given units and repeat the step independently.
+s07-P121-2,3.825.,,,x,Check the given units and repeat the step independently.
+s07-P121-3,-3.05.,,,L,Copy one fixed interval.
+s07-P121-4,-19 meters.,,,A,Trace the direction from the reference before signing.
+s07-P121-5,Use two ticks for the next unit.,,,L,Copy one fixed interval.
+s07-P121-6,Eight fifths to the right.,,,A,Trace the direction from the reference before signing.
+s07-P121-7,1.09.,,,L,Copy one fixed interval.
+s07-P121-8,Finish at +6.5.,,,B,Trace both reflections.
+s07-P121-9,Both must be positive.,,,B,Trace both reflections.
+s07-P122-1,48 tags.,,,x,Check the given units and repeat the step independently.
+s07-P122-2,28.823.,,,x,Check the given units and repeat the step independently.
+s07-P122-3,-2.6°C.,,,C,Read the positions in increasing order.
+s07-P122-4,Stop at -7.4.,,,B,Trace both reflections.
+s07-P122-5,No point stays.,,,P,Follow the crease through zero.
+s07-P122-6,Eight spaces.,,,L,Copy one fixed interval.
+s07-P122-7,Keep the claim because 2.4 is greater.,,,C,Read the positions in increasing order.
+s07-P122-8,One tick right.,,,C,Read the positions in increasing order.
+s07-P122-9,The top becomes the left end.,,,C,Read the positions in increasing order.
+s07-P123-1,22 to 17.,,,x,Check the given units and repeat the step independently.
+s07-P123-2,90.48.,,,x,Check the given units and repeat the step independently.
+s07-P123-3,Put -7/5 on the right.,,,C,Read the positions in increasing order.
+s07-P123-4,+3/5.,,,C,Read the positions in increasing order.
+s07-P123-5,To the right.,,,C,Read the positions in increasing order.
+s07-P123-6,One eighth right of -1.,,,C,Read the positions in increasing order.
+s07-P123-7,Left of 3/2.,,,C,Read the positions in increasing order.
+s07-P123-8,To the left of both.,,,C,Read the positions in increasing order.
+s07-P123-9,Use a different unit at the end.,,,L,Copy one fixed interval.
+s07-P124-1,13 to 85.,,,x,Check the given units and repeat the step independently.
+s07-P124-2,3.06.,,,x,Check the given units and repeat the step independently.
+s07-P124-3,The shallower dot is -26 m.,,,C,Read the positions in increasing order.
+s07-P124-4,-11/5 > -2.1.,,,C,Read the positions in increasing order.
+s07-P124-5,Both decrease.,,,A,Trace the direction from the reference before signing.
+s07-P124-6,The stall has 34 dollars in credit.,,,A,Trace the direction from the reference before signing.
+s07-P124-7,-13.5°C.,,,C,Read the positions in increasing order.
+s07-P124-8,Higher underwater means deeper.,,,C,Read the positions in increasing order.
+s07-P124-9,An increase always means a positive balance.,,,A,Trace the direction from the reference before signing.
+s07-P125-1,64 tags per sheet.,,,x,Check the given units and repeat the step independently.
+s07-P125-2,504.,,,x,Check the given units and repeat the step independently.
+s07-P125-3,7 spaces.,,,L,Copy one fixed interval.
+s07-P125-4,-6.9.,,,C,Read the positions in increasing order.
+s07-P125-5,-29 dollars.,,,A,Trace the direction from the reference before signing.
+s07-P125-6,Put the start at one end.,,,L,Copy one fixed interval.
+s07-P125-7,Only the positive position can be that distance away.,,,D,Measure the segment in positive units.
+s07-P125-8,The length is -14.,,,D,Measure the segment in positive units.
+s07-P125-9,A negative length identifies the left side.,,,D,Measure the segment in positive units.
+s07-P126-1,39 to 27.,,,x,Check the given units and repeat the step independently.
+s07-P126-2,26.461.,,,x,Check the given units and repeat the step independently.
+s07-P126-3,A balance of +33 dollars.,,,A,Trace the direction from the reference before signing.
+s07-P126-4,-11.5 units.,,,D,Measure the segment in positive units.
+s07-P126-5,|-18| = -18.,,,D,Measure the segment in positive units.
+s07-P126-6,The second debt is -25 dollars.,,,D,Measure the segment in positive units.
+s07-P126-7,A lower balance means less owed.,,,E,Separate order from distance.
+s07-P126-8,Zero has no opposite.,,,P,Follow the crease through zero.
+s07-P127-1,The second entry is 68.,,,x,Check the given units and repeat the step independently.
+s07-P127-2,49.612.,,,x,Check the given units and repeat the step independently.
+s07-P127-3,p > 14.5.,,,G,Test one value on each side.
+s07-P127-4,-24.5 units.,,,D,Measure the segment in positive units.
+s07-P127-5,The negative point is nearer because it is smaller.,,,E,Separate order from distance.
+s07-P127-6,It fails because it is left of the boundary.,,,G,Test one value on each side.
+s07-P127-7,A filled circle at -8.2.,,,F,Test the boundary for equality.
+s07-P127-8,p < 26.,,,G,Test one value on each side.
+s07-P127-9,Equality satisfies either rule.,,,F,Test the boundary for equality.
+s07-P127-10,Choose the left side because 27 works.,,,G,Test one value on each side.
+s07-P128-1,88 tags.,,,x,Check the given units and repeat the step independently.
+s07-P128-2,88.92.,,,x,Check the given units and repeat the step independently.
+s07-P128-3,Both candidates work.,,,x,Check the given units and repeat the step independently.
+s07-P128-4,None because there is no integer inside.,,,H,Find a fractional point in a gap.
+s07-P128-5,Include 11.2.,,,F,Test the boundary for equality.
+s07-P128-6,Right toward zero.,,,G,Test one value on each side.
+s07-P128-7,Keep only the integer dots.,,,H,Find a fractional point in a gap.
+s07-P128-8,Choose -6 as a solution.,,,G,Test one value on each side.
+s07-P128-9,No point fits between consecutive integers.,,,H,Find a fractional point in a gap.
+s07-P128-10,Consecutive integers have no other solution between them.,,,H,Find a fractional point in a gap.
+s07-P129-1,55 to 19.,,,x,Check the given units and repeat the step independently.
+s07-P129-2,264.,,,x,Check the given units and repeat the step independently.
+s07-P129-3,Begin at 18.,,,R,Check whether equality works.
+s07-P129-4,Include the endpoint.,,,F,Test the boundary for equality.
+s07-P129-5,"No whole number fits, so there is no solution.",,,H,Find a fractional point in a gap.
+s07-P129-6,Allow 17.5 tokens.,,,S,Name the possible quantities first.
+s07-P129-7,Leave -11.4 open.,,,R,Check whether equality works.
+s07-P129-8,Both graphs need only whole numbers.,,,H,Find a fractional point in a gap.
+s07-P129-9,Both must advance by whole units.,,,S,Name the possible quantities first.
+s07-P130-1,67.,,,x,Check the given units and repeat the step independently.
+s07-P130-2,905.,,,x,Check the given units and repeat the step independently.
