@@ -9,7 +9,7 @@ credit: ours
 
 Day 56. Read the argument prompt aloud. [[s04-P56a]]
 
-Select only these fragments from the marked work. Wilson on reducing arms. The teaching map’s Syria and Lebanon row. The Covenant’s arbitration sentence. Rankin and Weise on prevention. MacMillan’s caution about the Mosul conversation. Keep to 45 words including dates. Read all five aloud. Close the folder after the argument.
+Read only five marked fragments aloud, at most 45 words including dates. Use Wilson on reducing arms, the teaching map’s Syria and Lebanon row, the Covenant’s arbitration sentence, Rankin and Weise on prevention and MacMillan’s caution about Mosul. Ask [[s04-P56s]] Check for C. Point back to article 12 for any correction. Ask [[s04-P56q]] Look for a decision and effect. File the numbered argument leaf and close the folder before the portfolio.
 
 At school and home allow ten seconds to open and fifty for this reading. Read the printed evidence labels for 3c and 3d aloud, then say “Use linked phrases. Revise beside your first work. Spanish flu was the nickname. The register is anonymous. University of Toronto historian Margaret MacMillan spoke December 29, 2002. Frances Stevenson, Lloyd George’s secretary, kept a diary and organized his papers from about 1916. The transcript spells her name Stephenson.”
 

@@ -25,7 +25,7 @@ Name ____________
 
 ___________________________________________________
 
-**3b** Invented, 1921 • Writers mourn wartime losses.
+**3b** Invented literary circle notice, 1921 • At our meeting we’ll remember friends lost in war.
 
 [[s04-P56-3b]]
 
