@@ -8,7 +8,7 @@ credit: ours
 
 # Chain overlays
 
-Invented for practice.
+Drawings and test records invented for practice.
 
 ~~~
 Linear polyethylene     Branched polyethylene
@@ -20,9 +20,13 @@ o-o-o-o-o-o                 o   o
                              o
 ~~~
 
-A dot marks a close neighboring pull. At equal size and load the linear strip bends less than the branched strip.
+Dots mark close pulls between chains.
 
-## Separate tests
+**Published observation.** More branched, low-density polyethylene generally bends more easily than high-density polyethylene with few branches (*Soft Materials*, p. 45).
+
+**Bend test, invented for practice.** At equal size and load the linear strip bends less.
+
+## Tear tests, invented for practice
 
 Both equal-volume sheets bend easily. Birch has few links between chains. In the tear test, the pull stays low and the chains separate after a short movement. Elm’s loose loops catch around neighboring chains and tighten. The pull stays high over a longer movement before tearing.
 
