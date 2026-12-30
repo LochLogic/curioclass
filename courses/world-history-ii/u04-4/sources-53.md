@@ -11,13 +11,13 @@ credit: Curio Class with sources identified in the course source list
 
 Name ________________________
 
-**Influenza, 1918 to 1920.** March 1918 • Camp Funston, Kansas, reported illness. Troops carried infection through ports and across the Atlantic. By April it spread on Europe’s western front. Hospitals struggled. October • Chicago closed theaters and night schools. November • Wellington, New Zealand, opened emergency hospitals.
+**Influenza, 1918–1920.** March 1918 • Camp Funston, Kansas, reported illness. Troops spread infection through ports across the Atlantic. By April • Europe’s western front. Hospitals struggled. October • Chicago closed theaters and night schools. November • Wellington, New Zealand, opened emergency hospitals.
 
-**Separate record.** In September 1918 over 14,000 soldiers fell ill at Camp Devens, Massachusetts.
+**September 1918** • Camp Devens (Massachusetts) • Over 14,000 soldiers ill.
 
-Curio Class paraphrases of US Census Bureau, CDC (Chicago) and NZ History (Wellington, facts only).
+Curio Class paraphrases • US Census Bureau, CDC (Chicago), NZ History (Wellington facts).
 
-**VirginiaWoolf, Kew Gardens, 1921 collection.** Voluminous means full. Intricate means complex.
+**VirginiaWoolf, Kew Gardens, 1921 collection.** Voluminous = full. Intricate = complex.
 
 “From the oval-shaped flower-bed there rose perhaps a hundred stalks spreading into heart-shaped or tongue-shaped leaves half way up and unfurling at the tip red or blue or yellow petals marked with spots of colour raised upon the surface; and from the red, blue or yellow gloom of the throat emerged a straight bar, rough with gold dust and slightly clubbed at the end. The petals were voluminous enough to be stirred by the summer breeze, and when they moved, the red, blue and yellow lights passed one over the other, staining an inch of the brown earth beneath with a spot of the most intricate colour.”
 
@@ -27,4 +27,6 @@ Woolf, *Monday or Tuesday*, US public domain.
 
 Wassily Kandinsky, Study 2 for Composition VII, 1913. GMS 64, Lenbachhaus, CC0. Dark arcs cross patches of blue, yellow and red.
 
-**On return.** ___ N • Trace two dated reports on the locator. ___ M • Order painting, treaty and collection. Test the origin claim against dates.
+---
+
+■ **On return.** ___ N • Trace two dated reports on the locator. ___ M • Order painting, treaty and collection. Test the origin claim against dates.

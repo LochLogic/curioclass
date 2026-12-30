@@ -23,26 +23,28 @@ Balfour, 1917 • Britain supported a Jewish national home in Palestine while st
 
 Curio Class summaries of Sykes-Picot and Balfour (US public domain). Turkish entries paraphrase Hacettepe’s alphabet study and the Turkish cultural ministry’s Atatürk biography.
 
-**Regional keys.** North up. Match numbered places across dates. Grid lines show relative location.
+**Keys.** North up. Match numbers across dates. Relative locations.
 
 1916 proposal | West | Inland | East
 ---|---|---|---
 North | 1 • omitted | 2 • A | 3 • Red
 South | 4 • Brown | 5 • omitted |
 
-A • French influence. Red • British control. Brown • International administration. Only selected zones appear.
+A • French influence. Red • British control. Brown • International administration. Selected zones only.
 
 1922 authority | West | Inland | East
 ---|---|---|---
 North | 1 • Lebanon F | 2 • Syria F | 3 • Iraq T
 South | 4 • Palestine P | 5 • Transjordan J |
 
-F • France. P • Britain. J • Separate administration under British oversight. T • Iraqi government under British influence. Britain and Iraq signed an alliance in 1922 and ratified it in 1924.
+F • France. P • Britain. J • Separate administration under British oversight. T • Iraqi government under British influence. Anglo-Iraqi alliance signed in 1922, ratified in 1924.
 
 2 Damascus, 3 Baghdad, 4 Jerusalem. The map shows ___ at this date.
 
 Curio Class keys from Sykes-Picot and mandate notes (US public domain). Locations and dates paraphrased from *Colonial Mapping* and the Anglo-Iraqi treaty.
 
-**Invented decisions.** A mandate administration proposes a road through orchards to a neighboring district’s local-language schools. Its railway to another town’s cultural center could cross village pasture or detour around it.
+**Invented.** A mandate administration proposes a road through orchards to a neighboring district’s local-language schools. Its railway to another town’s cultural center could cross or bypass village pasture.
 
-**On return.** ___ O • Compare Jerusalem keys. ___ V • Count years between reforms. ___ W • Identify evidence of voting access. ___ P • Test a proposal against the later field report.
+---
+
+■ **On return.** ___ O • Compare Jerusalem keys. ___ V • Count years between reforms. ___ W • Identify evidence of voting access. ___ P • Test a proposal against the later field report.

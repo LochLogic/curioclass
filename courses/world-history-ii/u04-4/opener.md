@@ -38,4 +38,10 @@ Place papers in numbered folders at desks. Keep both exit sides hidden until rel
 
 In the next five-minute Warm-up repair use minute one to find cue 1. If more than a third miss, model the largest contrast while others use their own written cue. Otherwise guide that group later. Spend the other four minutes testing a correction against evidence. During the first five minutes of On your own guide one retry privately. Read cue 2 if present, otherwise 1, for one minute. Write alone for three. Check evidence and revise a persistent miss in the fifth. Never stack retries. If discussion cuts time alone below thirteen minutes, convert Partners to individual revision and written comparison. On short days use written guidance only.
 
-Read dated strips and map keys aloud on 51 and the teaching chronology and Woolf opening aloud on 53, including credits. At home an adult can read these aloud during the reading block. When working solo read them in that block before starting independent work. Keep interpretations with the writer.
+Read dated strips and map keys aloud on 51 and the teaching chronology and Woolf opening aloud on 53, including credits. A home helper can read these in the reading block. Keep interpretations with the writer.
+
+## Working solo at home
+
+Send the same work sheet and one folded ticket. Keep keys and the helper’s answers separate. On 50 send just the four activity lines from At home, omitting Say and its answer. On 51 to 53 the Solo line replaces the helper’s directions. Keep the home minutes. Students read the back themselves in the reading block. End each reading before On return. On 51 and 53 stop at the squares on both sides. The feedback area and return cues are for later.
+
+For solo returns box cue 1 and the needed words of evidence as you mark them. Keep cue 2 for retry and the packet intact. Use the first six home minutes for that correction from memory and the opening question. Box at most 50 words for 50, 16 for 51, 26 for 52 and 8 for 53. For example, pair the clearance cue with Kennedy’s sentence about temporary buildings. On 53 use only the marked contrast, such as “G • Name actors for signing, ratification and implementation.” For secure work box one detail to check.
