@@ -956,7 +956,7 @@ s14-P140-2,Take the piece.,,,x,Leave the current turn to its player.
 s14-P140-3,Reach across the players.,,,x,Choose a tool that fits at the board.
 s14-P140-4,Just start again.,,,E,Name the effect of the unused choice.
 s14-P140-5,In the middle.,,,x,Wait through the last word.
-s14-P141-1,Kit wants to play.,,,E,Show how the search takes play time.
+s14-P141-1,Kit wants to play.,,,E,"Show a plausible way scattering the pieces delays, interrupts or prevents play. Accept any fitting consequence."
 s14-P141-2,Stretch across the next desk.,,,x,Choose a tool usable inside the desk edges.
 s14-P141-3,Stand still with no tool.,,,I,Use a fitting tool after a pause.
 s14-P142-1,Only stop.,,,I,Show a pause followed by a usable tool.
@@ -976,3 +976,8 @@ s14-P145-1,While the speaker is talking.,,,x,Indicate the end of the turn.
 s14-P145-2,Show an earlier event instead.,,,x,Follow the recorded sequence for this trial.
 s14-P147-1,During the announcement.,,,x,Wait until the guide finishes speaking.
 s14-P137-7,Ari watches rehearsal. Another child shows the tower.,,,C,Keep the same Ari in both groups with a different plausible feeling in each.
+s14-P140-6,Ask for help because it's good.,,,E,A workable choice and a specific consequence of a different choice. Accept any fitting contrast.
+s14-P142-5,Reach straight for the cup.,,,D,Show a pause before reaching or acting.
+s14-P140-7,Reach for the drawing at once.,,,D,Show a pause and a tool that fits at the crowded table.
+s14-P142-6,"Pause, count five and call for help because it is good.",,,E,"Show a pause, a fitting tool and a helpful move. Give a concrete effect of another choice on the book. Accept any fitting contrast."
+s14-P142-7,"Pause, breathe and ask for towels because it is good.",,,E,"Show a pause, a fitting tool and a helpful move. Give a concrete effect of another choice on the class. Accept any fitting contrast."

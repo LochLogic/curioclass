@@ -2,9 +2,9 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 14.2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Only at the exit. Use the matching half slip for marks. Copy the blank bubble outline onto the slip where shown.
+teacher_note: Only at the exit. Use the matching half slip for marks. Leave open drawing space beside the picture on the back of the slip.
 ---
 # View X142
 
