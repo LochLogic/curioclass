@@ -1,0 +1,42 @@
+STATUS: FAIL
+Line: days english-language-arts-grade-7 75-76
+
+I read both day files in full and in order, their student materials, their item and repair records, the relevant earlier teaching and the receiving handoffs. Both full-length days contain substantive retrieval, an individual response before release, independent work and a collected exit. Day 76 loses the specific repair for a broad follow-up question on E75. The missing day 75 opening material is counted once in the section report.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d076.md:34,50-54,82; u03-4.md:23,61 | FIRM | handoff | Error I on s03-X75 is an overly broad further question. The section specifically promises to cross out what the pages cannot answer. Day 76 models trimming a claim, checks three notes and marks a limit or location on the first note. Its small-group directions also work on the notes. A writer with three sound citations and the follow-up “What else about diseases?” can complete every stated repair without changing that question. The named repair has been lost. | For I, reopen the returned E75 question, cross out the unbounded topic and write a narrower related question prompted by the late paragraph. Use the existing one-minute model and final one-minute amendment around the three one-minute source checks. Use the same question repair in the few-miss group, the separate roster when applicable and the home coaching slot. Preserve the distinct support repair and uncued makeup. |
+| d075.md:56-60,85; u03-4.md:161 | SOFT | ladder | All writers owe an independent paraphrase, but only the coached L group receives the explicit close, restate and compare routine. The plan promises that cue here. Day 72 already taught it, so this is a missing reminder rather than an untaught skill. | Add “Everyone closes the source to paraphrase and reopens it to check.” Keep the separate coached group. Carry the reminder into home instructions by shortening the existing coaching sentence. |
+| d075.md:70,102; d076.md:64,95 | SOFT | handoff | Neither day's Tomorrow explicitly combines nearly and not yet for the repair threshold. Day 74 does so at line 92. The omission can change which group receives the opening repair. | Add “Count nearly and not yet together for each missed component” to both sorts. |
+| d075.md:70; d076.md:64; materials.csv:87,91 | SOFT | content | Day 75 names the permitted draft and two sources but leaves the question list and return readings unspecified. Day 76 does not close the source displays, notebook or common strip explicitly. No completed answer to either new ticket was found on those materials. | Day 75, close the list, repair sheet, search screen and return readings, leaving the specified draft, two selections and new paragraph. Day 76, clear the displays and close the remaining practice materials before releasing B1. |
+| d076.md:42-46,50; u03-4.md:162 | SOFT | content | The four returning words are introduced, but the page does not explicitly reuse all four in deciding what a source note can establish, as field 8 promises. | During the existing comparison, distinguish surveillance from prevention and have students verify one precise statement against a named phrase. Keep B1 sealed. |
+
+Counts: 1 FIRM, 4 SOFT.
+
+- Day 75: 0 FIRM, 3 SOFT.
+- Day 76: 1 FIRM, 1 SOFT.
+- The two shared SOFT findings are counted at their first occurrence.
+
+Data fixes for the lead:
+
+- `handbacks.csv:141,150,160`, retain the existing days, locations and five-minute allocations. In the notes, distinguish narrowing an overbroad E75 follow-up question from locating missing support for the answer. Preserve the separate rosters and makeup restrictions.
+- `items.csv:374`, s03-X75, align the `steps` cell with the day and section by requiring a new or refined, narrower related inquiry prompted by the late detail. The existing phrase “a narrower related inquiry” does not make that connection explicit.
+
+For the layer above: The two source-selection conflicts and the short-route writing share are recorded in the section report. No additional change.
+
+Checked / not checked:
+
+- **Day 75 engine and timing.** Retrieval at lines 34-40, `Show: jot` and the teacher's response at line 46, solo work and distinct groups at lines 54-62, exit and handoff at lines 68-70 and 100-104. The ordinary opening is 15 + 45 + 30 + 30 + 60 + 15 + 75 + 30 = 300 seconds. The 40-minute opening is 10 + 40 + 10 + 30 + 30 + 60 + 120 = 300 seconds. The whole-class scan is 30 × 2 seconds for headings and 30 × 1 second for search words. Fifteen pairs work simultaneously. The two three-minute turns cost six minutes, and partner rereading costs 2 × (1 + 1) = 4 minutes.
+- **Day 75 routes.** Full, 45-minute and 40-minute routes total 50, 45 and 40 minutes. The three E74 makeup routes also total correctly. Home totals 40 minutes. Preparation is 8 + 2 + 3 + 2 = 15 minutes. Marking is 30 × 20 seconds = 10 minutes. The longest stated independent-reading allowance is 170 + 21 + 57 + 87 + 49 + 15 = 399 words, using `lesson.words()` and the stated read-aloud exclusions.
+- **Day 76 engine and timing.** Retrieval at line 32, source teaching and `Show: mark the page` at lines 38-46, independent checking, tagging and conferences at lines 48-56, exit and handoff at lines 62-64 and 93-95. Opening is 9 + 51 + 60 + 60 = 180 seconds. Both choice and evidence scans allow 30 × 2 seconds. The full route is 3 + 3 + 9 + 26 + 5 + 4 = 50. Dropping Partners gives 45. The short route is 3 + 3 + 5 + 10 + 15 + 4 = 40. Moving five source minutes into Warm-up preserves the total. Eight one-minute conferences fit inside fifteen reading minutes. Home totals 40 minutes.
+- **Day 76 workload.** Preparation is 6 + 2 = 8 minutes. Thirty slips at 20 seconds and thirty logs at 30 seconds give 10 + 15 = 25 minutes, explicitly spread across after class and evening. The longest stated reading allowance is 100 + 90 + 83 + 111 = 384 words. The teacher prose counts of 1,189 and 971 are within Kit 21's 1,200-word ceiling under `voice.txt:1-4`.
+- **E75, revised answer and locations.** Days 70:45-59, 71:45-47 and 72:39-49 teach search, corroboration, source boundaries and location. Day 75:44-62 applies these to the log and tentative two-source answer. I checked all four trios, the earlier practice selections, source log, question sheet, partner work and the released A6, E5, G6 and L4 passages. None supplies a completed three-location revision.
+- **E75, further question.** Day 70:47-49,65-69 models narrowing and generating another inquiry. Day 74:53-61 and day 75:62 practice focused questioning. Day 75:70 requires the late paragraph to prompt the new or refined question. The prior question remains available, but the new evidence requirement prevents simple copying when applied as written.
+- **E76, correction.** Day 71:47 and day 76:38-50 teach checking wording against another passage and preserving limits. I checked Mira's versions, the common polio strip, earlier cholera selections, returned notes, displays and B1. The earlier material contains related facts. The invented absolute and its required correction are reserved for the exit.
+- **E76, selection and reason.** Day 70:31,39 and day 76:42-50,58-60 teach relevance, verification and selection for a reader. The B1 key accepts supported water and food explanations. The student materials do not print the completed prevention rationale.
+- **Handoffs and safety.** Checked day 60's publication flags, E72 cues, day 74's word repair and pledge, the day 75 count, day 76 written feedback and day 77 receipt. Checked private responses, absence routes, retained source credits, restrictions on medical advice and family disclosures. No factual picture fault was present.
+- **Mechanical checks.** Both verbose dayshape reports contain no finding for either day. `frame.py check` returned zero failures. The normal lesson check could not create its temporary print files. The nonprinting rerun reported zero failures for days 75 and 76. Physical print fit and actual classroom timing remain untested. No finding rests on memory.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:english-language-arts-grade-7:75": {"courses/english-language-arts-grade-7/u03-4/d075.md": "1f3a27a30a855c7a"}, "day:english-language-arts-grade-7:76": {"courses/english-language-arts-grade-7/u03-4/d076.md": "07263fd9f2a3ebc3"}} -->

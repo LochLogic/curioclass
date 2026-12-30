@@ -14,6 +14,8 @@ days: 84
 Print the title, fiction notice and numbered text only. Keep sources and rights off student copies.
 -->
 
+<!-- reading-text:start -->
+
 # B. Listening for an Explanation
 
 **Invented for practice. Both accounts describe the same fictional exhibit trial. Visitor counts, remarks and editorial decisions are fictional.**
@@ -23,6 +25,8 @@ Print the title, fiction notice and numbered text only. Keep sources and rights 
 **2** We used the same evaluation instrument but gave explanation greater weight than recall. A cautious account distinguishes remembering a date from understanding a process. A reckless account calls any remembered detail full understanding. The visitors' difficulty was not evidence of carelessness. It was evidence that our labels needed to make their explanation easier to follow.
 
 **3** We credit the visitors' questions for identifying the next editorial task. We propose adding a report diagram and testing whether readers can explain its steps. We still have to find out whether the diagram helps. For us the trial ends with a question. Can a visitor follow a report from the person who filed it to the person who acted on it?
+
+<!-- reading-text:end -->
 
 ## Sources and rights
 

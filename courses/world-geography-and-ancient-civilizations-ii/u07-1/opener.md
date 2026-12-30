@@ -22,3 +22,9 @@ When opening unit 7, leave the unit 6 practice maps in the Oceania section of ea
 Return privately. Use five opening minutes on one contrast. Above one third of the class, repeat with fresh evidence in the first five Teach minutes. Otherwise meet the group in the first five independent minutes while others annotate. Keep thirteen minutes alone. Give parallel written contrasts for unrelated misses. Recheck a persistent error during the next independent annotation period or in Groups on 86.
 
 Keep the four-part map card through 81. Use scrap edges to move the scale. Turn the grid on 79. On 79 link a symbol repair with an outlet trace. On 80 link grid reading with capital status. Check each separately. Contrast equal counts in unequal areas. Compare the older slope account with modern layers without claiming proof of past causes. Keep the perspective prompts for unit 8 and the market model for unit 11.
+
+## Content notes
+
+Day 78 names Sámi and Roma people. Use those names and the present tense. “Lapp” and “Gypsy” are insults to many Sámi and Roma people. The maps of Europe draw coasts, not national borders. If a war or a disputed border comes up, in Ukraine, Kosovo or Cyprus for example, say that these maps do not settle it and go on. Never ask where a family came from or why. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Roma, Sámi, Ukrainian, Russian, immigrant or any other student to speak for a people or a country, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.

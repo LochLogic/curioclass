@@ -7,7 +7,7 @@ credit: ours
 ---
 # Optional • Liberty and contracts
 
-Lochner v. New York (1905), 198 US 45. The majority rejected a limit on bakers’ hours as an unjustified interference with freedom to contract.
+Lochner v. New York (1905), 198 US 45, 58. New York defended its limit on bakers’ hours as a health measure. The majority found too little health justification to restrict freedom of contract.
 
 West Coast Hotel v. Parrish (1937), 300 US 379. The majority upheld a minimum wage for women. It considered protection against exploitation a legitimate public purpose.
 
