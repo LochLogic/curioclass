@@ -8,7 +8,7 @@ teacher_note: Print for each student. Use the back for longer notes.
 ---
 # Oceania • Pacific view
 
-<style>@page {size:legal} body.student {font-size:12pt;line-height:1.22} .student p {margin:.22em 0} .student svg {display:block} .student .foot {margin-top:.35em}</style>
+<style>@page {size:letter} body.student {font-size:12pt;line-height:1.18} .student p {margin:.15em 0} .student svg {display:block;width:6in;max-width:100%;margin:auto} .student .foot {margin-top:.35em}</style>
 
 Made up. Relief strip ▲ ▲ ≈ ▲. Peaks ▲ and water ≈. Inlet 1 ▲≈▲ becomes 2 ▲≈≈▲.
 

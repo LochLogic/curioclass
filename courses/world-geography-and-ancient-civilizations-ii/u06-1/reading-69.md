@@ -8,7 +8,7 @@ teacher_note: Print for each student. Use the back for longer notes.
 ---
 # Water and access
 
-<style>@page {size:legal} body.student {font-size:12pt;line-height:1.22} .student p {margin:.22em 0} .student svg {display:block} .student .foot {margin-top:.35em}</style>
+<style>@page {size:letter} body.student {font-size:12pt;line-height:1.18} .student p {margin:.15em 0} .student svg {display:block;width:6.5in;max-width:100%;margin:auto} .student .foot {margin-top:.35em}</style>
 
 Made-up equal blocks. Homes [5] [8]. A steep pass adds travel time.
 
@@ -28,7 +28,7 @@ Upper key • F floodplain, S shore, branches river channels, I narrow island. C
 
 Lower key • D dry, W wetter coast, M monsoon rains, R wet season. Curio Class climate sketches paraphrase Australian Government, Bureau of Meteorology and Ho Chi Minh City trade center facts.
 
-Invented residents per equal cell
+Invented census, June 1, 2025 • residents per equal-area cell
 
 Dry district, airstrip [4][4][4][4][4][4]
 
