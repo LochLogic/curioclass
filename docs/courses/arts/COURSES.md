@@ -109,7 +109,7 @@ Each grade assumes the leads and checks of the grade before. Singing is in every
 - **Course id:** `music-grade-5`
 - **Stage:** 5. 32 lessons.
 - **Page test:** Level 2, full course with stated limits. A page cannot hear pitch, cannot hear a ukulele out of tune, and cannot see a bent wrist. A tuner and photographs are given; the fine correction is not claimed.
-- **Purpose:** Change between two chords without stopping, and add a third if ready; write a short tune or lyric over two chords; keep a song going in partner songs; and judge music by criteria.
+- **Purpose:** Change between two chords without stopping, and add a third if ready; write a short song over two chords; keep a song going in partner songs; and judge music by criteria.
 - **Ends at (lead steps):** `mu-g5-chord-changes`, `mu-g5-write-song`, `mu-g5-judge`
 - **Checks:** `mu-g5-partner-songs`, `mu-g5-one-change`
 - **Fit:** Two chords; a third if ready. If the year runs over, the third chord is the first thing to become a check. Singing does not give way: partner songs are checked, and harmony is not claimed. Critique is checked once: two criteria, one change, before and after.
