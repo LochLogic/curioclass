@@ -33,7 +33,7 @@ Turn the sheet over.
 | Picture | Look for | Shown | Not yet seen |
 |---|---|---|---|
 | 1 | One offered choice. Accept either food. Credit a clear selection even without a reason. | Circle the peaches. | Pick a food that isn’t there. |
-| 2 | A short written or dictated reason linking the choice to energy, easing hunger or another fitting benefit. Credit a clear link even if the first mark is missing. | The peaches could give her energy to keep filling bags. | It matches the bag. |
+| 2 | A short written or dictated reason linking the choice to energy, easing hunger or another fitting benefit. Credit a clear link even if the first mark is missing. | The peaches could give her energy to keep filling packets. | It matches the packet. |
 | 3 | Connect feeling well to attention, readiness or taking part. A picture of Oren noticing a bird works. A bird alone doesn’t show the link. | It could help Oren notice a quiet chirp. | Oren slept. |
 | 4 | Recognize the continuing hurt as a reason to tell a trusted adult now about seeing a doctor or nurse. No diagnosis. | Tell now. It still hurts. | Wait for a mark to show. |
 | 5 | Recognize routine care while well. Credit any true way a visit helps a child who feels fine, such as checking growth, seeing how the child is doing or giving a vaccine. | The nurse can see how Arielle is growing. | Only sick people go. |

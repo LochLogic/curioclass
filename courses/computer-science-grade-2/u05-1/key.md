@@ -10,13 +10,13 @@ audience: teacher
 
 Keep this copy away during all checks. Read labels aloud. Check for a language barrier before recording a miss. Accept equivalent sketches, words, signs or directed placements. Use each child's first independent response. Record assistance separately.
 
-**s05-P28-X1** Fourteen have come in so far. Two more came in. Exit box. Interpret two pool entries before choices. Accept an equivalent entry count meaning.
+**s05-P28-X1** Fourteen have come in so far. Two more came in. Exit box. Interpret two pool entries before choices. Accept an equivalent entry count meaning. Also accept 14 people are in the pool now because no one is shown leaving. Either sentence is enough.
 
-**s05-X28b** Know how many came in. Match the gate change to a need. Read with the first response as one judgment. Require entry meaning there.
+**s05-X28b** Know how many came in. Match the gate change to a need. Read with the first response as one judgment. Require a count of people there.
 
 **s05-X28c** Pool staff. Sketch a user of the running count before telling. Accept any plausible person.
 
-**s05-X29a** Abacus band open at left through 1946 to today. Braille band from the 1820s to today. Check the two drawn bands, braille above and the abacus below. The three Andes bands are printed. Accept an open margin for the unknown start. Reject a closed abacus start or a lone starting mark.
+**s05-X29a** Abacus band open at left through 1946 to today. Braille band from the 1820s to today. Check the two drawn bands, braille above and the abacus below. The three Andes bands are printed. The abacus band has no closing line at its left end, because its start is not known. Reject a closed abacus start or a lone starting mark.
 
 **s05-X29b** The seller added orders. The reader read the poem by touch. Or the specialist kept records. Compare the keeper with either other person. Use two icons before partner talk. Accept any supported pair of purposes.
 
