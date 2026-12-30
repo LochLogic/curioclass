@@ -8,11 +8,11 @@ credit: ours
 
 # River contrasts
 
-## Day 124 | Keep the water service equal
+## Day 124 | Two catches
 
 **Invented for practice.**
 
-Nine native fish in each catch. Each letter stands for a different species.
+Each letter is one native fish of that species. Both places supply the same amount of water.
 
     North    A A A A A A A A A
     South    A B C A B C A B C

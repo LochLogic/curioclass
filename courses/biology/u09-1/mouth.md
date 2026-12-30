@@ -23,9 +23,10 @@ Shoreline outlines, simplified and unscaled. Sea above, land below. The gap is t
 2017            ____       _____
              __/    |     |     \___
         ____/       |     |         \___
+        The outer ends sit at the 2011 shoreline.
 ~~~
 
-The dams blocked migrating fish from over 90% of the watershed. Removal from 2011 to 2014 reopened more than 70 miles of salmon habitat. Over 20 million tons of sediment moved downstream.
+The dams blocked migrating fish from over 90% of the watershed. Removal from 2011 to 2014 reopened more than 70 miles of salmon habitat. It released over 20 million tons of sediment that the dams had held.
 
 Mark a puzzle. Draw a sediment arrow and predict where sediment might settle and how the outline might change.
 
