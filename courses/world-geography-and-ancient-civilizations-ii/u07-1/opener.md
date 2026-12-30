@@ -1,0 +1,18 @@
+---
+piece: opener
+course: world-geography-and-ancient-civilizations-ii
+unit: 7.1
+version: draft, not yet taught
+credit: Curio Class
+---
+# What can a symbol tell us?
+
+Send the family note on 78. Ask why Europe looks the way it does on a map and why the world sets its clocks there. Distinguish a physical ridge from an agreed zero. Europe includes many cultures and its boundaries differ from membership in a political union.
+
+Label all models and fictional cases as made up. No personal histories or national spokespeople. Offer raised lines, large copies, neutral reading or a scribe. Fifteen pairs speak simultaneously for one minute each way or exchange notes. Everyone writes. Log maker, date, audience and purpose. The practice diagrams are Curio Class classroom models from 2026 for students. Add supporting questions and answer days to the question board.
+
+Stack work by row. Put the case on the back of a half slip and the matching question once on the front. Close all practice first. Keep answers private until makeups finish. Supervise owed slips for five minutes before feedback, before class if needed. Mark each evening in desk order. Sort supported answers, one missing link and missing methods into has it, nearly and not yet. Allow ten minutes for thirty at twenty seconds each. Add ten minutes for dense explanations on 80, 81 and 82 to check each evidence link. Spot-check practice in class.
+
+Return privately. Use five opening minutes on one contrast. Above one third of the class, repeat with fresh evidence in the first five Teach minutes. Otherwise meet the group in the first five independent minutes while others annotate. Keep thirteen minutes alone. Give parallel written contrasts for unrelated misses. Recheck a persistent error during the next independent annotation period or in Groups on 86.
+
+Keep the four-part map card through 81. Use scrap edges to move the scale. Turn the grid on 79. On 79 link a symbol repair with an outlet trace. On 80 link grid reading with capital status. Check each separately. Contrast equal counts in unequal areas. Compare the older slope account with modern layers without claiming proof of past causes. Keep the perspective prompts for unit 8 and the market model for unit 11.
