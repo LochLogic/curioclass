@@ -15,7 +15,7 @@ US public domain photograph. Caption paraphrased.
 
 **Exposure.** US State Department history of Pittsburgh, summarized. Steel mills along the rivers burned coal. The air carried residue beyond the workplace. People could arrive at work with dirty clothing.
 
-**Ward account.** In a 1903 account, journalist William Riordon described a New York party organizer finding lodging for families displaced by fire. The historical account in Industrial America also describes corruption and public improvements. A ward is a city district.
+**Ward account.** In his book published in 1905, journalist William Riordon described a New York party organizer finding lodging for families displaced by fire. Industrial America also describes corruption and public improvements. A ward is a city district.
 
 Ward account paraphrased.
 

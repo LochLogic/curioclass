@@ -7,11 +7,11 @@ credit: Curio Class. Sources credited in the text and course source list.
 ---
 # Stoppages and a rally
 
-**Chronology.** Cleveland local history, Illinois labor history and Capital and Labor, summarized.
+**Chronology.** Cleveland and Illinois histories, AFL-CIO and Capital and Labor, summarized.
 
 - 1877. Railroad employees stopped work in Cleveland after a wage cut.
 - 1886. During Chicago’s eight-hour campaign, police killed strikers on May 3. Protesters gathered at Haymarket on May 4. A bomb exploded at the rally.
-- 1892. After failed negotiations over wages, management locked out Homestead steelworkers. Union power was at stake.
+- 1892. After talks failed, management locked out Homestead steelworkers. Workers struck and picketed to resist pay cuts and defend their union.
 - 1894. Pullman workers struck after wages fell while rents stayed fixed. Other rail workers supported them by refusing to handle certain cars.
 
 Membership varied. The Knights of Labor barred bankers from membership.
