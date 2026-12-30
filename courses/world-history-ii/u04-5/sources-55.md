@@ -7,6 +7,14 @@ credit: Curio Class with sources identified in the course source list
 ---
 # Whose authority?
 
+<style>
+body.student {font-size:12pt;line-height:1.14}
+body.student h1, body.student h2 {font-size:14pt;margin:0 0 .25em}
+body.student p, body.student blockquote {margin:.32em 0}
+body.student .foot {font-size:12pt;line-height:1.1;margin-top:.4em}
+body.student svg {display:block}
+</style>
+
 Name _____________________ • Write longer answers in your notebook.
 
 **Invented titles.** A collector’s treasure / A weaver’s design.

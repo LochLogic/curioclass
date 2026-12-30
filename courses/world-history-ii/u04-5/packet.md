@@ -7,6 +7,14 @@ credit: Rankin and Weise, CC BY 4.0. Kennedy and treaty texts, public domain. Di
 ---
 # Peace evidence
 
+<style>
+body.student {font-size:12pt;line-height:1.14}
+body.student h1, body.student h2 {font-size:14pt;margin:0 0 .25em}
+body.student p, body.student blockquote {margin:.32em 0}
+body.student .foot {font-size:12pt;line-height:1.1;margin-top:.4em}
+body.student svg {display:block}
+</style>
+
 **P1** • Rankin and Weise, *World History Since 1500* (2022), p. 145, CC BY 4.0.
 
 “saddling millions of Germans with high taxes to pay for reparations ... helped set the stage for World War II.”

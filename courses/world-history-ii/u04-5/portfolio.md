@@ -7,43 +7,55 @@ credit: Curio Class. Woolf, Kew Gardens, public domain. Kandinsky, Lenbachhaus C
 ---
 # Portfolio | P3 and P5
 
+<style>
+body.student {font-size:12pt;line-height:1.14}
+body.student h1, body.student h2 {font-size:14pt;margin:0 0 .25em}
+body.student p, body.student blockquote {margin:.32em 0}
+body.student .foot {font-size:12pt;line-height:1.1;margin-top:.4em}
+body.student p {margin:.2em 0}
+body.student svg {display:block}
+body.student hr.write {margin:.24in 0 .04in}
+</style>
+
 Name ____________
 
 **3a** Invented, 1919 • smashed machinery, severed railway.
 
-Describe two kinds of economic damage and one obstacle to recovery.
+[[s04-P56-3a]]
 
 ___________________________________________________
 
 **3b** Invented, 1921 • Writers mourn wartime losses.
 
-What did Lost Generation mean in Europe? Explain why the label arose.
+[[s04-P56-3b]]
 
 ___________________________________________________
 
-**3c** 
+**3c** Russia, 1917 • two revolutions (Holocaust Encyclopedia). Vienna, November 1918 • armistice (US Office of the Historian). Ankara, November 1922 • assembly separates crown and caliphate (Turkish Culture Ministry).
 
-Describe how and when Russian, Austrian and Ottoman imperial rule ended.
+[[s04-P56-3c]]
 
 ____________ / ____________ / ____________
 
-**3d** Invented school notice • New lettering required.
+**3d** October 1923 • first presidential election (Turkish Culture Ministry). November 1928 • alphabet law published (Hacettepe study). Invented school notice • New lettering required.
 
-Date the republic and one later reform under Atatürk. Explain the reform's purpose.
+[[s04-P56-3d]]
 
 ___________________________________________________
 
-**3e** P5 • League. North up. Schematic.
+**3e** P5 • League notes. North up. Schematic. B Britain, F France, J separate British oversight, I local government under British influence.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 146" width="100%" role="img" aria-label="Administration outlines"><title>Administration outlines</title><path d="M8 30 H177 V140 H8 Z M213 30 H585 V140 H213 Z M213 78 H458 M288 30 V78 M310 78 V140 M458 30 V140" fill="none" stroke="#21435a" stroke-width="2"/><text x="9" y="20" font-size="17" font-family="sans-serif">1914</text><text x="212" y="20" font-size="17" font-family="sans-serif">1922</text><text x="24" y="79" font-size="17" font-family="sans-serif">Ottoman rule</text><text x="219" y="52" font-size="17" font-family="sans-serif">Lebanon</text><text x="322" y="52" font-size="17" font-family="sans-serif">Syria</text><text x="484" y="80" font-size="17" font-family="sans-serif">Iraq</text><text x="217" y="102" font-size="17" font-family="sans-serif">Palestine</text><text x="321" y="102" font-size="17" font-family="sans-serif">Transjordan</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 146" width="100%" role="img" aria-label="1914 Ottoman rule. Mark each 1922 blank. Lebanon and Syria above Palestine and Transjordan. Iraq east of both rows."><title>Administration outlines</title><path d="M5 29 H155 V143 H5 Z M169 29 H596 V143 H169 Z M169 84 H467 M293 29 V84 M293 84 V143 M467 29 V143" fill="none" stroke="#21435a" stroke-width="2"/><g font-size="17" font-family="Arial"><text x="8" y="20">1914</text><text x="169" y="20">1922</text><text x="20" y="85">Ottoman rule</text><text x="179" y="51">Lebanon</text><text x="303" y="51">Syria</text><text x="479" y="76">Iraq</text><text x="179" y="106">Palestine</text><text x="303" y="106">Transjordan</text></g><path d="M179 77h48 M303 77h48 M479 106h48 M179 135h48 M303 135h48" stroke="black" fill="none"/></svg>
 
-What was a mandate? On the map, mark which territories Britain and France controlled, and show Transjordan separately. Then explain one effect the mandates had on later states.
+[[s04-P56-3e]]
 
 Meaning _____________ Effect ______________________
 
-**3f** Terzian, interview • 1922, family leaves Kharpert with orphans. Morgenthau, 1915 • arrests.
+<div style="break-before:page"></div>
 
-Describe the Armenian genocide, who organized it and who was targeted. Include the persecution of Assyrians and Greeks. Use two independent sources to support one claim. Then give one example of survival or community continuity.
+**3f** Terzian interview • Sisters and aunt deported. In 1922 her family accompanied orphans from Kharpert on a relief journey. Morgenthau telegram, July 10, 1915 • Armenian populations expelled across districts.
+
+[[s04-P56-3f]]
 
 Who and what ____________________
 
@@ -51,13 +63,13 @@ Evidence _____________________ Survival _______________
 
 **3g** Paris, 1919.
 
-Describe the conference. Distinguish Versailles from the wider settlement.
+[[s04-P56-3g]]
 
 Talks __________ Germany _________ Other __________
 
-**3h** Influenza, 1918 • China, June. Australia, July. Census Bureau.
+**3h** Influenza reports, 1918. Japan in May. Australia by July. US Census Bureau.
 
-Describe the pandemic's reach and social toll. Why can its nickname mislead?
+[[s04-P56-3h]]
 
 ___________________________________________________
 
@@ -67,19 +79,19 @@ ___________________________________________________
 
 Kandinsky, 1913. GMS 375, Lenbachhaus, CC0. Broken ink arcs.
 
-Explain modernism through the two works. Place the experiments relative to the war.
+[[s04-P56-3i]]
 
 ___________________________________________________
 
 **5b** Invented claim • Reparations raised taxes for every German household. Article 232 requires compensation. Invented local tax register and negotiation diary.
 
-Which record best tests the claim? Give each record's use and a limit.
+[[s04-P56-5b]]
 
 Treaty __________ Register __________ Diary __________
 
 **5d** P3 • MacMillan, 2002, on Stevenson organizing papers: “the record gets a lot better after that”.
 
-Use the historian's appraisal to evaluate the diary for studying negotiations. What limits its use for household taxes?
+[[s04-P56-5d]]
 
 ___________________________________________________
 

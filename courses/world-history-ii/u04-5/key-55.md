@@ -9,7 +9,7 @@ credit: ours
 
 Keep off student desks. Accept other supported answers. Give the cue before revision.
 
-**s04-P55w** The first names the collector and describes the object as treasure.
+**s04-P55w** Choose the first title and cite one telling word or phrase, such as “collector’s.” Mentioning treasure is optional.
 
 **s04-P55a** A supports eventual independence while B supports continuing outside authority. The different emphases are compatible.
 

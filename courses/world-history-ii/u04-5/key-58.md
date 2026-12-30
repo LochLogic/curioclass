@@ -9,11 +9,11 @@ credit: ours
 
 Keep off student desks. Accept other supported answers. Give the cue before revision.
 
-**s04-P58w** Independent action records covering each dock could test compliance.
+**s04-P58w** Accept independent records of actual conduct covering every dock to support the claim, or one reliable instance of disobedience to refute it. An order alone shows intent.
 
 **s04-P58a** Rivalry endured and the cancellation prompted the cut. A dated order could check timing.
 
-**s04-P58b** A quota compels and a request invites. Delivery records could test responses.
+**s04-P58b** The ministry requires delivery. The leaflet invites donations. Accept delivery logs or other suitable evidence of responses.
 
 **s04-P58c** Authorization allowed work, but the roof remained incomplete. Seek a later inspection.
 
