@@ -23,8 +23,6 @@ The speaker estimates 920 years and points to a height of 270 feet.
 
 ## The lantern
 
-Under which arch did the lantern hang, and when did it light?
-
 Index
 
 - Location → sketch and crew log
@@ -33,7 +31,7 @@ Index
 - Crew → duty list
 
 Duty list. Lamp keeper, enter each lighting time in the crew log.
-Send it to the stage crew with their schedule for comparison.
+Send the crew log and the schedule to the stage crew.
 
 Crew log. At dusk the lantern lit on a brass hook under the west arch.
 

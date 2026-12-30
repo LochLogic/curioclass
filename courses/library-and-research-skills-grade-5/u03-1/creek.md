@@ -54,6 +54,8 @@ The trail marker was striped.
 
 Field Film Desk presents *Measuring Creek Tree* · 2025
 
+A video by Kai Rao
+
 Kai Rao demonstrates the survey method and reads 252 feet. The age estimate is 860 years.
 
 ## Inside the fold

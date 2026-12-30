@@ -45,7 +45,11 @@ Answer only. Three sources. Agree or differ. Pick a layout. Who, what, when, whe
 
 ## Work alone
 
-Repair both drafts in your notebook. Then check each field against its source.
+One windup test. A counted 16 turns. B counted 18. C counted 16.
+
+Mark matches and differences in a different layout. Give one reason it helps.
+
+Use your notebook. Check repairs against sources.
 
 **Video credits**  
 Bay Studio · 2013  

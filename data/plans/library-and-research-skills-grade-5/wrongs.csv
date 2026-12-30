@@ -219,7 +219,7 @@ s03-X20d,"Sol Lee, Lily Watch, 2025, video.",,,H,Keep the outlet.
 s03-X20d,"Pond Notes, First Bloom, 2025, Pond Notes, web page.",,,F,Distinguish site from maker.
 s03-X20e,The year proves the report.,,,G,Identify the missing observer or inability to check their basis for the claim.
 s03-X20f,Pond Log and Lily Watch prove May 6 despite First Bloom saying May 8.,,,I,Attribute both reported dates and keep the conflict open.
-s03-P15-1,All three.,,,x,Separate observations from preferences and future tests.
+s03-P15-1,"Location recorded, appearance needs data, wick life opinion.",,,x,The log records the location. Best-looking asks for a preference. Wick life needs a test.
 s03-P15-2,Lights again.,,,x,Look for the action.
 s03-P15-3,Colors again.,,,x,Use the link under Lighting.
 s03-P15-4,The log alone.,,,x,Use separate evidence for each job.
@@ -227,7 +227,7 @@ s03-P15-5,The lantern always lit at dusk.,,,x,Name the log and stay with one obs
 s03-P15-6,Upload a photo.,,,x,Practice closing and telling privately.
 s03-P15-7,"Yes, just count people.",,,x,Look for a measured height.
 s03-P15-8,A color sample. Green.,,,x,Look for a term naming one requested detail.
-s03-P15-9,Red flag.,,,A,Keep only a detail that answers.
+s03-P15-9,Red flag.,,,A,The flag answers neither height nor age. Point to the part answered by the note.
 s03-P15-10,It looks pretty.,,,D,Name what a reader can find.
 s03-P15-11,Three.,,,x,Count repeated measurements once.
 s03-P15-12,"Place, west arch and brass hook.",,,A,The hook answers neither part.
@@ -278,3 +278,4 @@ s03-P20-8,All three agree at 41 inches.,,,C,Follow each distance back to the rep
 s03-P20-9,"Track Desk, Cart Log, 2012, Track Desk, web page.",,,F,Check whether the site names a maker.
 s03-P20-10,The year proves the distance.,,,G,Cover the year and look for the person behind the report.
 s03-P20-11,The log and sketch prove 41 inches even though the tape says 43.,,,I,Keep both readings without settling the difference by vote.
+s03-P17-13,All three report 16 turns.,,,C,Trace each count back to its report. Check B against A and C.
