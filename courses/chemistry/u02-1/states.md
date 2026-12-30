@@ -12,7 +12,13 @@ Name ______________________
 
 Invented for practice.
 
+~~~
+Liquid                 Vapor
+p–q–p  p–q–p           p–q–p              p–q–p
+ p–q–p                          p–q–p
+~~~
 
+Trace a joined p–q–p group from liquid to vapor. Mark its boundary.
 
 ~~~
 A   o=o→ o=o↑      B   o=o→         ↑o=o
@@ -41,9 +47,10 @@ Trace each connected group in both solids. Where does each group end?
 
 Mark and count the links that must break to separate the rows in each solid. Explain your counts.
 
-## Two cuts
+<h2 style="break-before: page">Two cuts</h2>
 
 ~~~
+Pair 1
 o-o-o-o       o-o-o-o
 | | | |
 o-o-o-o       o-o-o-o
@@ -52,6 +59,17 @@ o-o-o-o       o-o-o-o
 ~~~
 
 On each new solid draw a cut below row one and another after column two. Mark and count the links each cut alone breaks. Which cut breaks fewer links in each solid? Justify your choices.
+
+~~~
+Pair 2
+o-o-o-o-o     o o o o o
+| | | | |     | | | | |
+o-o-o-o-o     o o o o o
+| | | | |     | | | | |
+o-o-o-o-o     o o o o o
+~~~
+
+Draw the same two cuts on each solid in pair 2. Mark and count the links each cut alone breaks. Use your counts to defend a cut for each solid that breaks fewer links.
 
 ## A drop on a tile
 

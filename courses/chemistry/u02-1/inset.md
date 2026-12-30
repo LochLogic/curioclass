@@ -40,7 +40,7 @@ After    6 carbon dioxide CO₂ + 6 water H₂O
 
 Count each atom kind before and after. How could rearranging the same food atoms change a property?
 
-Three trials lasted 40, 60 and 50 seconds in order. Plot each by trial and add the time unit. Label what varied. Does this plot tell you why the times varied? Explain.
+Three trials lasted 40, 60 and 50 seconds in order. Plot each by trial and add the time unit. What varied from trial to trial? Label it on your graph. Can you tell what caused the difference from this graph alone? Explain.
 
 ~~~
 ________

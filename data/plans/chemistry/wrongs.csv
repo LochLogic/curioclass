@@ -154,7 +154,7 @@ s01-P16-5,Salt forms separate covalent molecules.,,,E,Use only for this reasonin
 s01-P16-6,A trustworthy record holds at every oxygen supply.,,,H,Use only for this reasoning.
 s01-P16-7,A second presence signal alone gives the number.,,,x,Describe this miss without assigning a group.
 s01-P11-8,Nitrogen B disappears when the pair breaks.,,,G,Use only for a lost atom.
-s02-X17,The bead proves stronger pulls inside that liquid.,,,x,Describe the claim in words. On day 18 distinguish a neighbor pull from a pull toward the support.
+s02-X17,The bead proves stronger pulls inside that liquid.,,,,"Record in words because this claim falls outside A through J. Route it to the first five minutes of day 18 independent work. Mark neighbor and support pulls separately. If still confused, retry on the tile after the overlay check."
 s02-X18a,Cooling leaves eight loose atoms.,,,J,Use only for this claim. Note other gaps in words.
 s02-X18b,Natural oil rules out a synthetic coating.,,,F,Use only for this claim. Note other gaps in words.
 s02-X19,Write 15.000 seconds to make the clock more precise.,,,C,Use only for this claim. Note other gaps in words.
@@ -268,3 +268,4 @@ s02-P18-9,The right pairs are bonded across the row gap too.,,,x,Check for a dra
 s02-P18-10,Both row cuts break four links.,,,x,Count only links actually drawn across each cut.
 s02-P18-11,I marked two pulls between liquid neighbors.,,,x,Check the endpoints. One interaction must reach the tile.
 s02-P17-8,The oil is strongest.,,,x,Turn the claim into a question tied to the visible mark.
+s02-P18-12,The row cut on the right breaks no links.,,,x,Trace the five vertical links crossing the row cut on the right. The column cut passes between the groups.
