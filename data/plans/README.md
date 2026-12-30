@@ -187,20 +187,26 @@ no for a writer's term row without the flag, blank for not judged yet (seeded ro
 Row order within a subject is teaching order (grade, then the order the courses are taken): ledger.py builds each
 subject's ladder from it (consolidation 4.E2), so a new course goes in at its place, not at the end.
 
-The one hand-kept list of the 120 courses. Every other course list (docs/COURSES-STATUS.md, the Desk, `frames.csv`)
+The one hand-kept list of the courses. Every other course list (docs/COURSES-STATUS.md, the Desk, `frames.csv`)
 is built from it. Columns:
 
 | Column | Holds |
 |---|---|
-| `id` | the course id, the frame slug (`science-grade-4`, `algebra-i`, `art-grades-k-to-2`); never renamed once a course has plan files |
+| `id` | the course id, the frame slug (`science-grade-4`, `algebra-i`, `music-grade-4`); never renamed once a course has plan files, and never an id in `retired-courses.csv` |
 | `title`, `subject` | the title as shown; the subject id from data/subjects.csv (`ela`, never `english-language-arts`) |
 | `grade` | `K` or `1` to `12` for a one-grade course; a band (`k-2`, `3-5`, `6-8`, `9-12`) for a band course; blank for a world language |
 | `core` | `yes` for a core course |
-| `catalog_id`, `catalog_key` | the tool catalog's row (data/courses.csv) and its placement key; used only to attach topic and tool counts |
-| `rows` | which progression rows the course owns, `grade:K` or `prefix:bio-`; filled when its frame is written |
+| `catalog_id`, `catalog_key` | the tool catalog's row (data/courses.csv) and its placement key; used only to attach topic and tool counts. A key cell may hold several (`theater-k-2\|dance-k-2`), and several courses may name one key: its counts then show once for the subject |
+| `rows` | which progression rows the course owns, `grade:K` or `prefix:bio-`, or in arts `placed:<course id>` (the steps `data/progressions/arts-courses.csv` places in it); filled when its frame is written |
 | `term`, `weeks`, `pins` | `year`, `fall` or `spring`; weeks a short-week course spreads over; pinned days as `course day:school day` (CALENDAR.md stagger rule) |
 | `legacy_plan_id` | an old plan folder name for the course (`math-4`, the pilot, kept blind) |
 | `status` | `active` or `shelved` |
+| `strand` | arts only: the progression strands the course reads (`mu`, `va`, `th`, `da`, `ma`; two or more with `\|`) |
+| `offer` | blank for a course of the program; `optional` for a set that nothing else leans on and no school has to teach (K to 5 drama and dance); `add-on` for a course taken beside another (Sing Together) |
+| `lessons` | arts only: the lesson count the owner set (docs/courses/arts/PROGRAM.md). The dashboard uses it until the frame has days |
+
+`retired-courses.csv` (`id`, `title`, `date`, `replaced_by`, `kept_on`) lists course ids that are never used again and the
+branch that keeps their work; `python -X utf8 scripts/retired.py check` fails if one comes back.
 
 A new course is a new row; its frame fills `rows`. `scripts/frame.py` and `scripts/course_status.py` read it.
 

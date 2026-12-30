@@ -144,7 +144,8 @@ sets is given).
     every part of each standard it claims, in both directions where the standard has two, even where a scope and sequence
     title names only one part. Example: 4.NF.A.1 is taught and checked by multiplying both numbers and by
     dividing both numbers. Rule 5 says the same of the end-of-unit assessment; this rule says it of the teaching days and
-    the exit questions too.
+    the exit questions too. In the arts, a standard taught in part is listed as part and never claimed
+    (docs/courses/arts/STANDARD.md, section 3.1); this rule holds for every standard an arts course claims.
 
 ## The unit plan: fields, in order
 
