@@ -21,6 +21,10 @@ Name ____________________
 
 *Naoroji on British rule. Paraphrase only.*
 
+**Indian cloth, 1800s** · Britain sold cheap machine-made cloth in India while taxing Indian cloth. Many Indian spinners and weavers lost their work. Other weavers kept their looms going.
+
+*Victoria and Albert Museum and an Indian national school history. Paraphrase only.*
+
 **Qing China** · After the Opium Wars, treaties forced market access. Some foreign defendants came under foreign courts. Population growth strained farmland. During the Taiping conflict (1850 to 1864), rebels challenged Qing rule and proposed land reform. In the 1860s, self-strengthening reformers began seeking technical and military knowledge.
 
 **Japan** · The settlement after war with Qing China brought Taiwan under Japanese rule in 1895. Japan annexed Korea in 1910.

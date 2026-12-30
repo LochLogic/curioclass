@@ -110,8 +110,8 @@ On the land roads, no line joins Dunhuang to Kashgar. The camp of the Turks has 
 
 **Second try 7.** B: the ice stopped the boats, so goods could not cross in winter. The towns could store goods before winter, or build a road round the shore. I: the village took the water away and made fields. The families who caught birds pay, because the birds lose the marsh.
 
-**Second try 8.** M: 500 + 40 - 30 + 20 - 10 = 520. L: two bars with the names village and next village, at 540 and 400, on an even scale from zero, with the unit people.
+**Second try 8.** M: 500 + 45 - 25 + 15 - 60 = 475. A total of 535 leaves out the 60 who left. L: two bars with the names village and next village, at 540 and 400, on an even scale from zero, with the unit people. Work: broken boats wait or are not mended, so fewer goods are carried or sold. Accept “others had to learn the work”.
 
-**Second try 9.** D: two different marks, both in the key, and the road crosses the edge at the ford. The road shows where people go, and the edge shows who rules.
+**Second try 9.** D: three different marks, all in the key. The road and the army’s arrow cross the edge at the ford, and the arrow points south. The road shows where people go, and the edge shows who rules.
 
-**Second try 10.** B: the river made people cross at the town, so travelers came to the ferry. People chose to build a second boat, to put up an inn, or to keep the price low. Any two choices.
+**Second try 10.** B: the river made people cross at the town, so travelers came to the ferry. People chose to build a second boat, to put up an inn, or to keep the price low. Any two choices, and how one of them helped, such as more travelers could cross, or the inn was paid.

@@ -1431,7 +1431,7 @@ s07-P124-4,-11/5 > -2.1.,,,C,Read the positions in increasing order.
 s07-P124-5,Both decrease.,,,A,Trace the direction from the reference before signing.
 s07-P124-6,The stall has 34 dollars in credit.,,,A,Trace the direction from the reference before signing.
 s07-P124-7,-13.5°C.,,,C,Read the positions in increasing order.
-s07-P124-8,Higher underwater means deeper.,,,C,Read the positions in increasing order.
+s07-P124-8,-18.8 degrees Celsius is two tenths to the right.,,,C,Read the positions in increasing order.
 s07-P124-9,An increase always means a positive balance.,,,A,Trace the direction from the reference before signing.
 s07-P125-1,64 tags per sheet.,,,x,Check the given units and repeat the step independently.
 s07-P125-2,504.,,,x,Check the given units and repeat the step independently.
@@ -1440,13 +1440,13 @@ s07-P125-4,-6.9.,,,C,Read the positions in increasing order.
 s07-P125-5,-29 dollars.,,,A,Trace the direction from the reference before signing.
 s07-P125-6,Put the start at one end.,,,L,Copy one fixed interval.
 s07-P125-7,Only the positive position can be that distance away.,,,D,Measure the segment in positive units.
-s07-P125-8,The length is -14.,,,D,Measure the segment in positive units.
+s07-P125-8,The length is -17.5.,,,D,Measure the segment in positive units.
 s07-P125-9,A negative length identifies the left side.,,,D,Measure the segment in positive units.
-s07-P126-1,39 to 27.,,,x,Check the given units and repeat the step independently.
+s07-P126-1,39 measures and 27 measures.,,,x,Check the given units and repeat the step independently.
 s07-P126-2,26.461.,,,x,Check the given units and repeat the step independently.
 s07-P126-3,A balance of +33 dollars.,,,A,Trace the direction from the reference before signing.
 s07-P126-4,-11.5 units.,,,D,Measure the segment in positive units.
-s07-P126-5,|-18| = -18.,,,D,Measure the segment in positive units.
+s07-P126-5,|-35| = -35 dollars.,,,D,Measure the segment in positive units.
 s07-P126-6,The second debt is -25 dollars.,,,D,Measure the segment in positive units.
 s07-P126-7,A lower balance means less owed.,,,E,Separate order from distance.
 s07-P126-8,Zero has no opposite.,,,P,Follow the crease through zero.
@@ -1497,3 +1497,16 @@ s07-P121-11,Eight tenths left.,,,L,Repeat the same unit.
 s07-P122-13,Down becomes right.,,,C,Read the positions in increasing order.
 s07-P123-16,Double the steps but keep their size.,,,L,Repeat the same unit.
 s07-P123-17,-3/2 lies right of -7/5.,,,C,Read the positions in increasing order.
+s07-P124-10,-5.7 is warmer.,,,C,Read the positions in increasing order.
+s07-P124-11,-12 m is deeper.,,,C,Read the positions in increasing order.
+s07-P124-12,-29.8°C is warmer.,,,C,Read the positions in increasing order.
+s07-P125-10,Zero has a different partner on the left.,,,D,Measure the segment in positive units.
+s07-P125-11,Only +3.75 works.,,,D,Measure the segment in positive units.
+s07-P125-12,The length on the left is -2.25.,,,D,Measure the segment in positive units.
+s07-P126-9,The smaller balance means less owed.,,,E,Separate order from distance.
+s07-P126-10,The first debt is larger.,,,E,Separate order from distance.
+s07-P126-11,-4.4°C is warmer.,,,C,Read the positions in increasing order.
+s07-P126-12,Mark -41 dollars.,,,A,Trace the direction from the reference before signing.
+s07-P125-13,-12.75 units.,,,D,Measure the segment in positive units.
+s07-P126-13,-26.5 units.,,,D,Measure the segment in positive units.
+s07-P126-14,The left point has the shorter span.,,,E,Separate order from distance.

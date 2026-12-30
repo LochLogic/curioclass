@@ -168,6 +168,6 @@ The letters here are unit 2’s own.
 
 **Second try 12.** J: any check, used. Structure: the notebook lists weather and boats. It can tell us how many boats went out in each kind of weather, but not why the travelers came, because the owner did not write that down. Then the five names, each with its question.
 
-**Second try 13.** C: it is still good evidence for how the baker wants people to see her bread, because she painted it herself, for buyers. J: a question such as, “Who painted it, and why?” or, “What do the people who ate the bread say?”
+**Second try 13.** C: it is still good evidence for how the messenger wants the queen to see the ride, because the messenger wrote it, for the queen. J: a question such as, “Who wrote it, and why?” or, “What does the innkeeper’s list say?”
 
 **Second try 15.** The four cases are under s01-P15-1 to s01-P15-4.

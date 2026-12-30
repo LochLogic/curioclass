@@ -14,8 +14,7 @@ Read this once before day 82, since the marking starts that day. Six days, 83 to
 - Make the section 5.3 pack for each student: the sheets for days 83, 85, 86 and 87, each printed on both sides. Hand out one a day. It stays in the folder.
 - Print the essay 2 packet, both sides, for day 87.
 - Print eight copies of each Second try sheet (83, 85, 86 and 87), and four copies of [Exit 86, another way](exit-86b.md).
-- Each exit ticket on days 83, 85, 86 and 87 has an exit slip. Print the slip on the back of the ticket, so each student has one piece of paper.
-- Send the family note home on day 83.
+- Each exit ticket on days 83, 85, 86 and 87 has an exit slip. Print the slip on the back of the ticket.
 
 ## The story in one minute
 
@@ -43,9 +42,11 @@ Slavery caused the war, and the end of slavery is the center of these days. Blac
 
 ## Marking, for 28 students
 
-Read this part on day 82, before class. Two essays and a unit check meet in these days, so the reading is spread. The counts are planned and not yet tried. If you run over, read fewer finals that night and tell students a later day.
+Two essays and a unit check meet in these days, so the reading is spread. The counts are planned and not yet tried. If you run over, read fewer finals that night and tell students a later day.
 
 - **Exits.** Sort them into three piles: has it, nearly, not yet. Put one mark on the record and one error letter on the ticket.
+- **When more than eight miss an exit,** the next day's warm-up says what to do.
+- **The day 81 exit.** Tick its four look-fors as you read each draft 2.
 - **Feedback on a draft.** Write the numbers in the margin, beside the place: 1 the claim and its support, 2 the counterclaim, 3 sources that do not agree, 4 why the claim matters and what the evidence cannot show. Tick a strong one and circle one that needs work. Then write one full line on the circled number that matters most.
 - **Finals.** Read only the new sections and the revision note, then tick the look-fors.
 

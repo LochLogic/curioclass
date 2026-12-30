@@ -6,6 +6,7 @@ stretch: 2
 version: draft 1
 credit: ours
 check: exit
+room: tall
 ---
 
 # My own idea • 8
