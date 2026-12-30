@@ -42,4 +42,4 @@ Banks lend much of the money deposited with them. When crowds demand cash togeth
 
 During US banking panics, savers rushed to take out cash. Thousands of banks never reopened. Families lost savings when failed banks could not repay uninsured deposits.
 
-What could the president’s explanation establish about a particular bank’s ability to repay? __________________
+A bank’s valuable loans come due next spring. Why might it run short of cash today? Can the address establish whether this bank could repay? Explain in your notebook.

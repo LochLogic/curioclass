@@ -19,7 +19,7 @@ Hayek, 1931 lectures, revised 1935 • Renewed cheap credit could again distort 
 
 Friedman and Schwartz, 1963 • Authorities could have limited the slump by stopping bank failures from shrinking the money supply. Critics cited by Bernanke (2004) argued that falling output itself reduced the need for money.
 
-| Author | Problem | Proposed action | Possible objection |
+| Author | Problem | Proposed action | Your own objection |
 |---|---|---|---|
 | Keynes | ____ | ____ | ____ |
 | Von Mises | ____ | ____ | ____ |
