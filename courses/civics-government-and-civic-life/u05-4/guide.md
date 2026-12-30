@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 75 • Directions for the reader
 
-Invented for practice except N and its historical context. Use short phrases and arrows. Put your folder number on both sheets and any extra pages. Work alone.
+Invented for practice except N and its historical context. Use short phrases and arrows. Work alone.
 
 **1a** A child is born in Ohio in 2011 to two US citizens. Explain this route.  
 **1b** An eligible adult’s citizenship application is approved. The adult takes the required oath. Explain this route.  
