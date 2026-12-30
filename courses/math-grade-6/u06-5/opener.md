@@ -7,7 +7,11 @@ credit: ours
 ---
 # Which quantity do we choose?
 
-Use one dated science day 19 cold-cup trial with conditions, units and a nonnegative point. Read one observation without fitting a rule. If missing, start with Rate table. Always use that invented table for the equation. Ask nothing about earnings. The input determines the output in our rule. This alone does not prove cause. On Cart grids trace across before going up. Use equal intervals on each axis and different line patterns instead of colors. A card edge replaces a ruler. On Two records substitute zero to separate a fixed start from an increase. Reserve both numbered grids for exits. Hold day 114 slips until day 117.
+Use one dated science day 19 cold-cup trial with conditions, units and a nonnegative point. Read one observation without fitting a rule. If missing, start with Rate table. Always use that invented table for the equation. Ask nothing about earnings. The input determines the output in our rule. This alone does not prove cause. On Two records substitute zero to separate a fixed start from an increase. Reserve both numbered grids for exits. Hold day 114 slips until day 117.
+
+During Teach on day 113, in class or at home, spend five minutes on the top of Cart grids. Trace across then up using equal intervals on each axis. Use line patterns instead of colors.
+
+Take two minutes to show what happens between 2 and 3 seconds. At 2.5 seconds the cart has traveled 5 × 2.5 = 12.5 meters. Every time in between is possible, and steady speed means equal distances in equal times. Have students draw the straight segment from (2,10) through (2.5,12.5) to (3,15) with a card or folded edge. Leave points separate when the input counts whole tables. Use the last three minutes for the comparison on separate axes.
 
 Give each student paper, a pencil and a private folder. Use Show each answer on paper. Scan one mark for two seconds per student. Anyone may pass in public. Offer enlarged copies or a scribe without hints.
 
