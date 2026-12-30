@@ -18,7 +18,7 @@ Send the family note on day 124. Return coast work first. Pause after the hook f
 
 ## The errors, in plain words
 
-Distinguish association from cause. Screen binding limits before preferences. Count kinds separately from individuals.
+Distinguish association from cause. A wish such as “good service” needs a measure and a cutoff someone can check. Screen binding limits before preferences. Count kinds separately from individuals.
 
 ## Supplies for the section
 
