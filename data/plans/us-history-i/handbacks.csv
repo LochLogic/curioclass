@@ -188,3 +188,19 @@ from_day,to_day,what,where,minutes,error,note
 96,96,C2-X96,exit,1,,Return each slip during the exit ticket before a different two-minute retry.
 96,97,s06-R1 s06-R2,warm-up,4,,Return both marks and repair the school gap in the first four minutes. For few misses use the first four minutes of independent work instead.
 96,98,s06-R2,warm-up,4,,Repair the achievement and barrier gap. For few misses use the second small group during independent work instead. Recheck both on day 99.
+97,98,s06-X97,On your own,5,A,Return at opening. Public workshop entry. Use the first group before the second readiness repair.
+98,99,s06-X98,Warm-up,5,Q,Return at opening. Connect patterns to conduct. Meet a small group during independent work if few.
+99,100,s06-X99,Warm-up,5,B,Return at opening. Date the ruling and seek outcomes. Route A and C separately during independent work.
+99,100,s06-X99,On your own,5,A,"Return at opening. Lab access first, unequal study hours second for a separate group. If both are widespread take access in Teach."
+100,101,s06-X100,Warm-up,5,D,Return at opening. Publication and change.
+100,101,s06-X100,On your own,5,E,Return at opening. Trace copied letters.
+101,102,s06-X101,On your own,5,I,Return at opening. Diary voice first. Reprints second for a different group. Shift reprints into Teach for concurrent whole-class needs.
+102,103,s06-X102,Warm-up,5,P,Return at opening. Witness or delegate.
+103,104,s06-X103,On your own,5,L,Return at opening. Find a current act of government.
+104,105,s06-X104,Warm-up,5,K,Return at opening. Policy versus choice within it.
+105,106,s06-X105,Warm-up,5,L,Return at opening. Locate a fresh civic decision.
+106,107,s06-X106,Warm-up,5,N,Return at opening. Narrow a generalization.
+107,108,s06-X107,Set-up,1,,"Return at opening. Return a private process cue, then put away. Defer teaching until 109."
+109,110,s06-X109,Warm-up,1,,Return at opening. Return with a private five-minute folder retry on day-school entry for repeat misses. Preserve the opening retrieval.
+108,109,s06-E1 s06-E2 s06-E3 s06-E4 s06-E5,Groups,10,,Return in first five opening minutes. Repair one priority in parallel. Include outstanding G or H from 107.
+107,109,s06-X107,Warm-up,1,,Assign unresolved voting or protection needs to the citizenship group with the paper.
