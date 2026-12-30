@@ -128,12 +128,12 @@ from_day,to_day,what,where,minutes,error,note
 91,94,s06-X91,Groups,1,,Self-check and correct privately in the last five minutes on day 91. Return the filed slip with day 94 feedback to identify a remaining need.
 92,94,s06-E1,Groups,2,,Return in folders. Locate the weakest question or evidence.
 93,94,s06-E2 s06-E3 s06-E4,Groups,2,,Read the remaining component cues together and flag one weak link.
-94,95,s06-X94a s06-X94b s06-X94c s06-X94d,Warm-up,5,,Give a private cue on day 94 before the eight-minute explanation. Return the completed assigned slip on day 95 for the weakest link contrast. Check transmission in Share if needed.
-95,96,s07-X95,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
-95,96,Guided contrast C,Share,5,C,Order variation before environmental change.
-96,97,s07-X96,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
-97,98,s07-X97,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
-98,99,s07-X98,Warm-up,5,A,Return privately. Trace the two tips to their shared fork.
+94,95,s06-X94a s06-X94b s06-X94c s06-X94d,Warm-up,5,,"Give a private cue on day 94 before the eight-minute explanation. Return the assigned slip and corrected model. Recheck transmission for five minutes in Share or, on the short path, minutes 1 to 5 of On your own instead of annotation."
+95,96,s07-X95,Warm-up,5,A,"Return privately. Trace both tips to their shared fork. Others mend the line written on a slip that missed without A or C. If C is clear, guide unresolved A again in the contrast slot."
+95,96,Guided contrast C,On your own,5,C,"Minutes 1 to 5 on either path instead of site annotation. Use s07-P96-10 for variation before advantage. Guide the class if more than a third need it. If clear, revisit unresolved A."
+96,97,s07-X96,Warm-up,5,A,Redisplay the original unkeyed fragments with private returns. Guide the largest need and act on individual cues. Retry once in minutes 1 to 2 of On your own. Recheck corrected forks in Share or separately in minute 3 on the short path (minutes 3 and 4 for over ten).
+97,98,s07-X97,Warm-up,5,A,Redisplay the original unkeyed case. Draw or correct the fork and act on cues. Retry once in minutes 1 to 2 of On your own (through minute 3 for over ten). Check the older layer in Partners or separately in minute 3 on the short path (minutes 4 and 5 if either group exceeds ten).
+98,99,s07-X98,Warm-up,5,A,Return privately with the unkeyed E98 display. Trace both tips for A. Students with written cues correct their flagged evidence label or revision condition. Check one correction per student.
 98,99,Guided contrast B,Groups,5,B,"Final five minutes. Check prediction, two tests and challenge. If clear, guide A again. On a short day use the first five of On your own instead of annotation."
 99,100,s07-X99,Warm-up,5,C,Return privately. Locate both forms before the change.
 99,100,Guided contrast E,On your own,5,E,"First five minutes. Compare survivors with different offspring totals. If clear, guide C again."
@@ -174,8 +174,8 @@ from_day,to_day,what,where,minutes,error,note
 119,120,Guided contrast C,Together,5,C,"Keep Together before listening on both proposed routes. Guide for two minutes, mark the fresh six-site survey alone for one, scan for 90 seconds during justifications and correct for 30. Schedules await the lead."
 120,121,Guided contrast D,Together,5,D,Compare equal losses.
 121,122,s08-X121,Together,1,,Private written cue before preview. Close folders before distributing packets. Repair persistent gaps on day 123.
-122,123,s08-E1 s08-E2 s08-E3,Groups,5,,Review all three in one private folder. Pick one repair.
-123,124,s08-X123,Warm-up,5,,Trace rate or return arrow.
+122,123,s08-E1 s08-E2 s08-E3,Groups,5,,"Use private packet scores and cues. Reopen flagged records. Assign the assessment priority first and a distinct woodland gap second. If both persist after round one, take D second and check E in supported revision. Require separate corrections. Keep both independent comparisons on the assessment priority."
+123,124,s08-X123,Warm-up,5,,"Cue slower loss, the effect of kelp on waves (E) or inherited variation before change (A). Return the slip for five minutes. Route A to the toe-length probe and recheck with inherited beak sizes before drought versus survival afterward in the remaining two Warm-up minutes. Route persistent E to the three-minute coast group during On your own."
 123,124,s08-R1 s08-R2,Together,10,,Five minutes each for diversity and sediment monitoring.
 98,99,Independent retry A,On your own,2,A,"Minutes 6 to 7 on either path. If still due, s07-P99-6. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
 98,99,Independent retry B,On your own,2,B,"Minutes 8 to 9 on either path. If still due, s07-P99-7. One mark in 30 seconds. Teacher scans for 90 seconds during independent work."
@@ -189,3 +189,5 @@ from_day,to_day,what,where,minutes,error,note
 105,106,Independent retry H,Launch,2,H,"If still due after Warm-up, open s07-P105-6 from the day 105 folder. Use the first two minutes on both paths in place of tracing report headings. Mark in 30 seconds and scan for 90. Leave the last five minutes of Together for F."
 103,104,Guided contrast H,Partners,5,H,Second look if still due after Warm-up. Compare the zero in run A with the group average. On the short path use the first five minutes of On your own.
 112,113,Guided retry of one unresolved day 112 letter,Share,5,,"Use one matching item from s07-P112-5 through s07-P112-12. One minute guidance, two independent, two checking. Protect on both routes."
+95,96,Independent retry A,On your own,2,A,Minutes 6 to 7 on either path. Show s07-P96-7 if still due. One retry per student. Mark for 30 seconds and resume alignment during the 90-second scan.
+95,96,Independent retry C,On your own,2,C,Minutes 8 to 9 on either path. Show s07-P96-8 if still due. One retry per student. Mark for 30 seconds and resume alignment during the 90-second scan.
