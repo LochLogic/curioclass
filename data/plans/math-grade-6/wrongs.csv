@@ -1522,8 +1522,8 @@ s07-P131-34,-8.1 is higher.,,,C,Read positions in increasing order.
 s07-P131-35,-5.8 > -5.65.,,,C,Read positions in increasing order.
 s07-P132-31,-38.5 units.,,,D,Count positive lengths from zero.
 s07-P132-32,The -39 balance means more debt.,,,E,Separate position from debt size.
-s07-P132-33,16.2 qualifies.,,,F,Substitute the boundary.
-s07-P132-34,Only -15 works.,,,G,Test one value on each side.
+s07-P132-33,16.2 qualifies.,,,F,Test equality and mark the endpoint.
+s07-P132-34,Only -15 works.,,,G,Test one value on each side and draw the ray toward the solution.
 s07-P132-35,Show only integers.,,,H,Insert a fractional solution.
 s07-P132-36,Shade left from 9.35.,,,G,Test one value on each side.
 s07-P129-11,Fill 18.75.,,,F,Substitute the boundary.

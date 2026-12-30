@@ -2,7 +2,7 @@
 piece: opener
 course: math-grade-6
 unit: 7.3
-version: draft 3
+version: draft 4
 credit: ours
 ---
 # Where does the ray begin?
@@ -13,20 +13,26 @@ On days 127 to 129 review “Show each answer on paper.” Return slips privatel
 
 On days 127 and 129 allow 75 seconds to write and 90 to scan one large mark per child, three seconds each. If more than a third miss, model and have all revise in 45 seconds. Otherwise prompt the few for that same interval. Allow 90 seconds to recheck all who corrected. During scans students label a supporting trial, then verify it against their marks.
 
-Without a printer, use the five copying minutes to prepare three board columns. In each of the first two put one worked contrast and its changed prompt from Try again, including all givens. In the third put the no-repair task, its display if any and the common work through the second case. Use short cues and symbols. Show all three columns together for On your own. Students follow their slip privately on scrap.
+Without copies prepare three board columns in five minutes. Show both Try again contrasts and retries with all givens, including E’s columns on 127. Beside them show the no-repair task, its display and common work through the second case. Use short cues and symbols. In On your own everyone follows their slip privately on scrap.
 
 Guide the largest group, or everyone if more than a third missed (nearly plus not yet). Both routes run together on paper or board. Give two minutes for one contrast and two for one changed attempt. Uncover both retry answers in minute five for checking and revision. Without a repair start the fresh task and move straight into common work. After a repair join common work and skip the second case if needed. Keep practice answers hidden until the check in minute 15. Keep minutes 16 to 20 for the explanation and its check.
 
-Give partners a minute each to speak or write. Drop Partners first. Clear practice before the half slips. Attach each matching exit insert. Allow five supervised minutes for unfinished slips before feedback. Mark day 127 in 10 minutes, day 128 in 20 and day 129 in 15. On day 128 allow 40 seconds per slip for three tests and decisions, the infinitude argument, turning, sorting and a retry cue. Hold the day 129 slip through the check.
+Give partners a minute each to speak or write. Drop Partners first. Clear practice before the half slips. Attach each matching exit insert. Allow five supervised minutes for unfinished slips before feedback. Mark day 127 in 10 minutes, day 128 in 20 and day 129 in 15. Include turning, sorting and a retry cue. Has it requires complete, correct work. On 127 check definition with units, strict inequality and open ray. On 128 check all three tests and decisions plus infinitude reasoning. On 129 check upper inequality, three decisions and the segment with both endpoints included. Use nearly for a slip, not yet for missing evidence. Hold the day 129 slip through the check.
 
 ## Day 130 and the next two openings
 
-In 14 minutes prepare thirty packets, thirty separate sheets with Opening 131 and Opening 132 back-to-back, the covered key and the desks. File response sheets privately. Clear notes, examples and definitions. At 45 minutes omit Mixed practice. Keep 40 minutes alone and five for private comparison and collection. If anyone needs more time, keep the key hidden and immediately secure all packets and numbered sheets. Students then draw silently on blank scrap until dismissal. Leave drawings unscored. Before day 131 read thirty packets in three 35-minute batches of ten, 105 minutes total. Allow 210 seconds each. Judge all 37 components in 135 seconds, record in 40, mark one cue per side in 20 and handle and file in 15.
+In 14 minutes prepare thirty packets, thirty separate sheets with Opening 131 and Opening 132 back-to-back, the covered key and the desks. File response sheets privately. Clear notes, examples and definitions. At 45 minutes omit Mixed practice. Keep 40 minutes alone and five for private comparison and collection. If anyone needs more time, keep the key hidden and immediately secure all packets and numbered sheets. Students then draw silently on blank scrap until dismissal. Leave drawings unscored.
 
-On days 131 and 132 return or reopen the packet privately in the first minute. Read the cue and locate the step. In minute two guide the largest group through its contrast, or model for all if more than a third missed. Other routes use their own printed contrast. Allow two minutes for one independent retry. Secure students start the new case immediately and work through minute four. In minute five reveal the matching keys for self-check and revision. Use the same schedule at home without scoring. Keep day 131’s first five minutes of On your own separate for the day 129 exit.
+Before day 131 mark 30 packets in three 40-minute batches (120 minutes). Per packet allow 240 seconds. Judge all 37 components in 165, record in 40, cue both openings in 20 and handle and file in 15.
+
+Without copies allow 28 minutes instead of 14. Prepare covered prompts and key (20), numbered packets and two-sided response paper (four), desks and opening (four). During marking put both dated letters or N for a new case on each packet privately. File with numbered response paper.
+
+Keep both masters. Before each opening allow 20 minutes without copies. Post all lettered contrasts, retries and case N together, including E’s columns (12 minutes). Prepare separate dated Teach panels and keys (eight). Keep covered until use. Reveal opening keys in minute five. Students use opposite sides of numbered paper. File through day 134. Save Teach panels. Reveal starred prompts in the first replacement minute, keys in the second.
+
+On 131 and 132 return or reopen packets privately. In minute one read the cue and locate the step. In minute two guide the largest group through its contrast, or everyone if more than a third missed. Other letters follow paper or board contrasts. Retry alone for two minutes. Secure students work on the new case throughout minutes one to four. Reveal keys for self-check and revision in minute five. Repeat at home without scoring. Reserve day 131’s first five On your own minutes for day 129’s exit.
 
 - Opening 131. A gives -35 m. B goes to +9.6 then -9.6. P stays at zero. C puts -7.8 higher.
-- Opening 132. D measures 38.5 units. E gives the larger debt for -41, since 41 > 39. F rejects equality at 16.2. G accepts only -14. H shades continuously left from open 21 with any noninteger solution such as 20.6.
+- Opening 132. D measures 38.5 units. E’s columns pair -41 with the larger debt 41, -39 with 39. F rejects 16.2 < 16.2 and marks 16.2 open. G rejects -15, accepts -14 and shades right from open -14.1. H shades continuously left from open 21 with any noninteger solution such as 20.6.
 - Day 129 exit only, in day 131’s separate group. For R show that 5 satisfies x ≤ 5, then check inclusion of 12.6 for v ≥ 12.6. For S use the zero minimum of a ribbon length, then reject -3 liters because a fill cannot be negative. Use **Try again 131**.
 
 Opening 131, new case. On an equal scale -5.65 lies three twentieths right of -5.8, so -5.65 > -5.8. Its reflection is +5.65 at equal distance across zero. Opening 132, new case. Shade right from open 9.35. The trial 9.3 fails and 9.7 works. Accept any rational insertion strictly between 9.35 and 9.7, such as 9.4.

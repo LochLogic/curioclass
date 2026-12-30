@@ -2,10 +2,19 @@
 piece: blank
 course: math-grade-6
 unit: 7.3
-version: draft 2
+version: draft 3
 credit: ours
 ---
 # Opening 132
+
+<style>
+@media print {
+ body.student:not(.large) {font-size:12pt; line-height:1.2}
+ body.student:not(.large) p {margin:.28em 0}
+ body.student:not(.large) td, body.student:not(.large) th {height:auto; padding:.15em .4em}
+ body.student table {break-inside:avoid}
+}
+</style>
 
 Name __________________________   Date __________
 
@@ -13,7 +22,14 @@ Invented for practice. Do only your marked opening on scrap. Compare with the ke
 
 **D.** From zero to -13 the span measures 13 units. **Try.** [[s07-P132-31]]
 
-**E.** A -42 balance means 42 dollars owed, more than 16 for -16. **Try.** [[s07-P132-32]]
+**E.** The -42 balance means more owed than -16 because 42 > 16. Complete the debt column on scrap. **Try.** [[s07-P132-32]]
+
+| Balance in dollars | Debt in dollars |
+|---|---|
+| -42 | 42 |
+| -16 | 16 |
+| -41 | ______ |
+| -39 | ______ |
 
 **F.** For t > -1.75, equality fails. Leave the end open. **Try.** [[s07-P132-33]]
 
