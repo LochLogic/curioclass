@@ -43,6 +43,14 @@ leaning row's grade, meaning the named skill id's grade, or for a code the earli
 subject that owns it or ~ contributes to it (high school by course grade: 9 Biology and Algebra I, 10 Chemistry and
 Geometry, 11 Physics and Algebra II). A forward lean FAILs unless the row's notes carry an explicit
 "Just in time:" teach that names the same id or code; then it is a note.
+Arts (rebuilt 2026-12-29; docs/courses/arts/STANDARD.md): the shared columns, then ARTS_COLS. A standard is in one of
+three states: CODE is taught and checked in full, ~CODE is taught in part and never claimed (it needs no owner), and
+every other id of a taught grade is in arts-excluded.csv with a reason. An id in none of the three FAILs, and so does
+an excluded id a row names. The taught grades are ARTS_TAUGHT (STANDARD.md 3.1), asked of a strand once it has rows; no row may name an Advanced (III) id or sit
+in grade 11 or 12, and pre-K ids are never asked for. One row owns a code, and a row holds only its own strand's ids. A
+step may name no id. A step of an optional set (stage "K to 2" or "3 to 5") and a step that rides along own nothing, and
+no step outside the sets assumes a set's step. arts-courses.csv (course, skill_id, role) places each step in one or more
+courses (check_arts_courses); a step that rides along is met inside other work and is not placed.
 Stale notes (added 2026-11-13): scripts/stale.py runs on every progression; see its docstring.
 note (exit 0): a handoff that skips one or more grades; a C3 indicator named in more than one grade (depth must
 differ, and the notes must say how); a C3 indicator of a grade band named by no grade in that band; grade row counts.
@@ -55,6 +63,14 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLS = ['strand', 'grade', 'skill_id', 'standard', 'assumes', 'hands_on', 'model_in', 'model_out', 'words',
         'cross_subject', 'notes']
+# arts rows carry what a course needs to be built from them (2026-12-29); no other subject's file may have these
+ARTS_COLS = ['stage', 'role', 'can_do', 'common_difficulty', 'late_entry', 'other_ways', 'one_child', 'page_limit',
+             'basis', 'source']
+ARTS_OPTIONAL = {'K to 2': '2', '3 to 5': '5'}    # an optional set's stage -> the one grade its rows and ids sit in
+ARTS_TAUGHT = {s: ['K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10'] for s in ('mu', 'va')}
+ARTS_TAUGHT.update({s: ['2', '5', '6', '7', '8', '9', '10'] for s in ('th', 'da')}, ma=['3', '4', '5', '6', '7', '8', '9', '10'])
+ARTS_ROLES = ('lead', 'check', 'rides along')     # a row's role in its stage
+PLACE_ROLES = ('lead', 'check', 'opening')        # a step's role in one course (arts-courses.csv)
 GRADES = ['K'] + [str(g) for g in range(1, 13)]
 GI = {g: i for i, g in enumerate(GRADES)}
 # level-keyed subjects (added 2026-11-22): a level list replaces the grade list (world-languages STANDARD.md 6)
@@ -109,8 +125,9 @@ ELD_CLUSTER = {'K': ('K', ['K']), '1': ('1', ['1']), '2-3': ('3', ['2', '3']), '
                '6-8': ('8', ['6', '7', '8']), '9-12': ('12', ['9', '10', '11', '12'])}
 ELD_SI = {'K-3': ('3', ['K', '1', '2', '3']), '4-12': ('4', ['4', '5', '6', '7', '8', '9', '10', '11', '12'])}
 # anchor codes no row is asked to own: arts pre-K ids (no pre-K course; arts STANDARD.md section 3)
-ANCHOR_SKIP = {'arts': re.compile(r'\.PK[a-z]?$')}  # media arts ids may carry no letter
-LEVEL = {'I': '9', 'II': '10', 'III': '11'}
+# and the Advanced (III) ids: no course is above the second high school one (2026-12-29)
+ANCHOR_SKIP = {'arts': re.compile(r'\.(?:PK|(?:C\.)?III)[a-z]?$')}  # media arts ids may carry no letter
+LEVEL = {'I': '9', 'II': '10'}   # first courses, second courses; III (Advanced) is not taught (2026-12-29)
 SPAN = {'2': ['K', '1', '2'], '5': ['3', '4', '5'], '8': ['6', '7', '8'], '12': ['9', '10', '11', '12']}
 
 
@@ -179,14 +196,15 @@ def code_grades(subject, code):
             return band, band
         return None
     if subject == 'arts':
-        # VA:Cr2.3.4a sits in grade 4 (Ka in K). High school levels (arts STANDARD.md 3.2): Level 1 = grade 9 (.Ia),
-        # Level 2 = 10 (.IIa), Level 3 = 11 (.IIIa); grade 12 is the optional Level 4 and may only contribute (~)
+        # VA:Cr2.3.4a sits in grade 4 (Ka in K). High school: .Ia in a first course (grade 9), .IIa in a second (10);
+        # an Advanced id (.IIIa) belongs to no row
         m = re.match(r'^(?:VA|MU|TH|DA|MA):[A-Za-z]+\d+\.\d+\.(?:C\.)?(K|[1-8]|I|II|III)[a-z]?$', code)
         if not m:
             return None
         g = m.group(1)
-        if g in LEVEL:
-            return [LEVEL[g]], [LEVEL[g]] + (['12'] if g == 'III' else [])
+        if g == 'III':
+            return [], []
+        g = LEVEL.get(g, g)
         return [g], [g]
     if subject != 'ela':
         return None
@@ -260,13 +278,116 @@ def other_grade(other, ref):
     return best
 
 
+def arts_rows(by_id):
+    """The FAIL lines of the arts-only rules on the rows themselves (module docstring, Arts)."""
+    fails, owner = [], {}
+    for sid, r in by_id.items():
+        g, stage = (r['grade'] or '').strip(), (r['stage'] or '').strip()
+        for c in ('stage', 'can_do', 'basis'):
+            if not (r[c] or '').strip():
+                fails.append('%s: blank %s' % (sid, c))
+        if r['role'] not in ARTS_ROLES:
+            fails.append('%s: role %r is not one of %s' % (sid, r['role'], ', '.join(ARTS_ROLES)))
+        if g in ('11', '12'):
+            fails.append('%s (grade %s): no arts course sits above the second high school one (grade 10)' % (sid, g))
+        for code in split(r['standard']):
+            if code.startswith('~'):
+                continue
+            if stage in ARTS_OPTIONAL or r['role'] == 'rides along':
+                fails.append('%s owns %s: a step %s claims no standard (write ~%s)' % (
+                    sid, code, 'of an optional set' if stage in ARTS_OPTIONAL else 'that rides along', code))
+            if code in owner:
+                fails.append('%s is owned by two rows (%s, %s)' % (code, owner[code], sid))
+            owner.setdefault(code, sid)
+        for code in split(r['standard']):
+            if code.lstrip('~').split(':')[0].lower() != (r['strand'] or '').strip():
+                fails.append('%s names %s: not an id of its strand (%s)' % (sid, code, r['strand']))
+        if stage in ARTS_OPTIONAL and g != ARTS_OPTIONAL[stage]:
+            fails.append('%s: stage %s sits in grade %s, not %s' % (sid, stage, ARTS_OPTIONAL[stage], g))
+        for a in split(r['assumes']):
+            if a in by_id and by_id[a]['role'] == 'rides along':
+                fails.append('%s assumes %s, which rides along: nothing may rest on it' % (sid, a))
+            if a in by_id and stage not in ARTS_OPTIONAL and (by_id[a]['stage'] or '').strip() in ARTS_OPTIONAL:
+                fails.append('%s assumes %s: nothing outside an optional set may depend on one' % (sid, a))
+    return fails
+
+
+def arts_states(by_id, excl, anchor):
+    """The FAIL lines of the three states: every id of a taught grade is owned, begun (~) or excluded, and no id is
+    excluded and named. A strand with no rows yet is not asked."""
+    cells = {c for r in by_id.values() for c in split(r['standard'])}
+    named = {c.lstrip('~') for c in cells}
+    begun = {(r['strand'] or '').strip() for r in by_id.values()}
+    taught = {(s, g) for s in begun for g in ARTS_TAUGHT.get(s, ())}
+    fails = ['%s is excluded and named by a row' % c for c in sorted(set(excl) & named)]
+    fails += ['%s is both checked and in part: an id is in one state (drop the ~ and say it in notes)' % c
+              for c in sorted(cells) if '~' + c in cells]
+    fails += ['arts-excluded.csv: %s is not in the standards files' % c for c in sorted(set(excl) - set(anchor))]
+    for code in anchor:
+        cg = code_grades('arts', code)
+        if not cg or not cg[0] or code in named or code in excl:
+            continue
+        if (code.split(':')[0].lower(), cg[0][0]) in taught:
+            fails.append('%s is in none of the three states: no row names it and arts-excluded.csv has no reason' % code)
+    return fails
+
+
+def check_arts_courses(by_id):
+    """The FAIL lines of data/progressions/arts-courses.csv (course, skill_id, role): every course is an active arts
+    course, every step is a row and (unless it rides along) sits in at least one course, once each, and a course below high school teaches
+    (lead, check) only its own grade's steps; an optional set holds only its own."""
+    p = os.path.join(ROOT, 'data', 'progressions', 'arts-courses.csv')
+    if not os.path.exists(p):
+        return ['no file data/progressions/arts-courses.csv'] if by_id else []
+    with open(os.path.join(ROOT, 'data', 'plans', 'course-list.csv'), encoding='utf-8', newline='') as f:
+        meta = {r['id']: r for r in csv.DictReader(f)}
+    with open(p, encoding='utf-8', newline='') as f:
+        rd = csv.DictReader(f)
+        if rd.fieldnames != ['course', 'skill_id', 'role']:
+            return ['arts-courses.csv: columns must be: course, skill_id, role']
+        placed = list(rd)
+    fails, seen = [], set()
+    band = {'k-2': '2', '3-5': '5'}
+    for n, r in enumerate(placed, 2):
+        c, sid = r['course'], r['skill_id']
+        where = 'arts-courses.csv line %d (%s, %s)' % (n, c, sid)
+        m = meta.get(c)
+        if not m or m['subject'] != 'arts' or m.get('status', 'active') != 'active':
+            fails.append(where + ': not an active arts course')
+            continue
+        if sid not in by_id:
+            fails.append(where + ': not an arts skill id')
+            continue
+        if r['role'] not in PLACE_ROLES:
+            fails.append(where + ': role %r is not one of %s' % (r['role'], ', '.join(PLACE_ROLES)))
+        if (c, sid) in seen:
+            fails.append(where + ': placed twice')
+        seen.add((c, sid))
+        row = by_id[sid]
+        if row['strand'] not in (m.get('strand') or '').split('|'):
+            fails.append(where + ': a %s step in a course of %s' % (row['strand'], m.get('strand') or 'no strand'))
+        if (m.get('offer') == 'optional') != (row['stage'] in ARTS_OPTIONAL):
+            fails.append(where + ': a step of the optional sets sits in an optional set, and no other step does')
+        if row['role'] == 'rides along':
+            fails.append(where + ': a step that rides along is not placed')
+        g = band.get(m['grade'], m['grade'])
+        if g in GI and r['role'] != 'opening' and row['grade'] != g:
+            fails.append(where + ': a grade %s step taught in a grade %s course' % (row['grade'], g))
+        elif g in GI and GI.get(row['grade'], 99) > GI[g]:
+            fails.append(where + ': a grade %s step opens a grade %s course' % (row['grade'], g))
+    fails += ['%s is in no course (arts-courses.csv)' % s for s, r in by_id.items()
+              if r['role'] != 'rides along' and s not in {x for _, x in seen}]
+    return fails
+
+
 def check(subject):
     fails, notes = [], []
     rows = load(subject)
     if rows is None:
         return ['no file data/progressions/%s.csv' % subject], notes, 0
-    if rows and list(rows[0].keys()) != COLS:
-        fails.append('columns must be: ' + ', '.join(COLS))
+    cols = COLS + ARTS_COLS if subject == 'arts' else COLS
+    if rows and list(rows[0].keys()) != cols:
+        fails.append('columns must be: ' + ', '.join(cols))
         return fails, notes, len(rows)
     lvl = subject in LEVEL_KEYED
     G, OI, unit = (LEVELS, LI, 'level') if lvl else (GRADES, GI, 'grade')
@@ -294,6 +415,9 @@ def check(subject):
         grade_of[sid] = g
         for c in ('standard', 'notes', 'strand'):
             if not (r[c] or '').strip():
+                if subject == 'arts' and c == 'standard':
+                    notes.append('%s names no standard (a step may claim none)' % sid)
+                    continue
                 fails.append(where + ': blank ' + c)
         for code in split(r['standard']):
             code = code.lstrip('~')
@@ -314,7 +438,9 @@ def check(subject):
                 continue
             allowed = cg[1] if raw.startswith('~') else cg[0]
             if not allowed:
-                if raw.lstrip('~').startswith('S1-'):
+                if subject == 'arts':
+                    fails.append('%s names %s: Advanced ids are not taught (Lemay, 2026-12-29)' % (sid, raw.lstrip('~')))
+                elif raw.lstrip('~').startswith('S1-'):
                     fails.append('%s names %s: not one of the eight listed Specialty I ids (computer science '
                                  'STANDARD.md, Specialty standards)' % (sid, raw.lstrip('~')))
                 else:
@@ -325,7 +451,7 @@ def check(subject):
                     sid, unit, grade_of[sid], 'contributes to' if raw.startswith('~') else 'owns', raw.lstrip('~'), unit,
                     ', '.join(allowed)))
     for sid, code in contrib:
-        if code not in owners:
+        if code not in owners and subject != 'arts':     # arts: ~ alone is a state of its own (arts_states)
             fails.append('%s contributes to %s, which no row owns' % (sid, code))
     if subject in ANCHOR:
         excl = {}
@@ -342,6 +468,9 @@ def check(subject):
             for line in open(os.path.join(ROOT, 'data', 'standards', f), encoding='utf-8'):
                 if not line.startswith('#') and '(+)' in line:
                     plus_codes.add(line.split('	')[0].strip())
+        if subject == 'arts':
+            fails += arts_rows(by_id) + arts_states(by_id, excl, anchor) + check_arts_courses(by_id)
+            anchor = []                      # its three states replace "an owner for every id" below
         kids = {}
         for code in anchor:
             if parent(code):

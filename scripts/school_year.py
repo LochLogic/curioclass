@@ -11,7 +11,7 @@ What it reads (it writes no data):
   with band courses already cut into their years' grades;
 - data/plans/frames.csv: each course's minutes a lesson (a range) and lessons a week;
 - data/plans/day-budget.csv: the reference load, one row per grade and course. `slot` groups courses a school picks
-  between (one arts discipline, one grade 12 math); `load` is default (in the reference day), option (a swap for the
+  between (one arts studio, one grade 12 math); `load` is default (in the reference day), option (a swap for the
   slot's default, not counted) or el (added for English learners, shown apart). `year` names the calendar grade a
   band course's year sits under when it is not the grade itself (high school arts levels).
 - every frame's Units table (scripts/frame.py) and the progressions' cross_subject column.
@@ -79,12 +79,15 @@ def budget():
     cal = read(PLANS / 'calendar.csv')
     fr = {r['course']: r for r in read(PLANS / 'frames.csv')}
     load = read(PLANS / 'day-budget.csv')
+    title = {r['id']: r['title'] for r in read(PLANS / 'course-list.csv')}
     out = {}
     for g in GRADES:
         rows = [r for r in load if r['grade'] == g]
-        b = dict(courses=[], el=[], week_lo=[0] * WEEKS, week_hi=[0] * WEEKS)
+        b = dict(courses=[], el=[], later=[], week_lo=[0] * WEEKS, week_hi=[0] * WEEKS)
         for r in rows:
             f = fr.get(r['course'])
+            if not f and r['load'] == 'default':
+                b['later'].append(title.get(r['course'], r['course']))      # no frame yet: no minutes to count
             if not f or r['load'] not in ('default', 'el'):
                 continue
             pw = num(f['per_week'])
@@ -118,7 +121,8 @@ def budget_lines(b):
             out.append('note day-budget: grade %s default load reaches up to %d minutes a day at the high end of its '
                        'ranges (over %d)' % (g, hi / 5, DAY_LIMIT))
         out.append('note grade %s: %d to %d minutes a day in its busiest week, %d on average over the year; '
-                   '+%d for English learners' % (g, lo / 5, hi / 5, avg / 5, sum(c['lo'] for c in x['el']) / 5))
+                   '+%d for English learners' % (g, lo / 5, hi / 5, avg / 5, sum(c['lo'] for c in x['el']) / 5)
+                   + ('; not counted, no frame yet: %s' % '; '.join(x['later']) if x['later'] else ''))
     return out
 
 
@@ -322,6 +326,8 @@ def page(dist):
             opt = (' <small>or ' + ', '.join(e(o.replace('-', ' ')) for o in c['options']) + '</small>') if c['options'] else ''
             cells.append('<tr><td>%s%s</td><td>%s</td><td>%s</td><td class="wk">%s</td></tr>' % (
                 e(c['title']), opt, e(perweek(c)), rng(c['lo'], c['hi']), bar))
+        for t in x['later']:
+            cells.append('<tr><td>%s</td><td colspan="3">not planned yet, so its minutes are not counted above</td></tr>' % e(t))
         for c in x['el']:
             cells.append('<tr class="el"><td>%s <small>for English learners</small></td><td>%s</td><td>%s</td>'
                          '<td></td></tr>' % (e(c['title']), e(perweek(c)), rng(c['lo'], c['hi'])))
@@ -391,7 +397,7 @@ time not counted). Where a course gives a range, both ends are shown. Rows over 
 only at the high end, yellow.</p>
 <table><tr><th>Grade</th><th>Minutes a day, busiest week</th><th>Year average</th><th>Busiest, as time</th><th>Added for English learners</th></tr>%(rows)s</table>
 <h2>What fills each week</h2>
-<p class="key">Open a grade to see its courses and the weeks each one meets. The strip beside each grade shades each of the 32 weeks by its load, darker as it nears %(limith)s. In grades K to 5 a school may swap either arts discipline for another.</p>
+<p class="key">Open a grade to see its courses and the weeks each one meets. The strip beside each grade shades each of the 32 weeks by its load, darker as it nears %(limith)s. Grades K to 5 count music and visual art; the drama and dance sets are optional and are not counted. In grades 6 to 12 a school may swap the arts course shown for another.</p>
 %(grids)s
 <h2>Cross-subject links that come early</h2>
 <p class="key">A course may point to another subject's lesson ("nice if they've had it"). These are links where, on the

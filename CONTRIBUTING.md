@@ -74,7 +74,7 @@ found, and file your own passing read again before the next final read.
 Filing a read:
 
 1. `python -X utf8 scripts/stamp.py line "<line>"` (the line comes from the issue or `scripts/chain.py queue`, for
-   example `unit music-grades-k-to-2 1`) prints the nodes and file hashes. The report starts `STATUS: PASS` or
+   example `unit visual-art-grade-1 1`) prints the nodes and file hashes. The report starts `STATUS: PASS` or
    `STATUS: FAIL` and ends with `<!-- read-hashes <that nodes JSON> -->`. A small-change read (`delta <node>`) also
    says `RIPPLE: none` or `RIPPLE: yes` and ends with `<!-- read-kind delta -->`.
 2. `python -X utf8 scripts/stamp.py accept <report> --reader "<who read it>"` copies the report to docs/reviews/
