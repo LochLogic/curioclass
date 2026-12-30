@@ -39,7 +39,7 @@ teacher_note: After completion only. Cover the flower stall until the change. Fo
 
 **H.** Card says “Try a vape.” A trusted florist is across the aisle. [[s13-P66-7]]
 
-**I.** A new card says “Most US adults vape.” [[s13-P66-8]]
+**I.** Two cards say “Most US adults vape” and “Most US adults don’t smoke.” [[s13-P66-8]]
 
 **J.** A cyclist picks a fitted helmet over a bright cap. [[s13-P66-9]]
 
@@ -53,7 +53,7 @@ teacher_note: After completion only. Cover the flower stall until the change. Fo
 
 **O.** Cleaner spills on a peach. A child leaves it for an adult. [[s13-P66-14]]
 
-**P.** A car goes just to the next stall. [[s13-P66-15]]
+**P.** Before a short ride an adult finds loose straps on the child’s seat. [[s13-P66-15]]
 
 **Q.** The doctor leaves the flower stall for the bread stall. [[s13-P66-16]]
 

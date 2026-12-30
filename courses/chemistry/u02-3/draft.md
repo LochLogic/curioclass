@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Private conductor cue
+# Conductor speaking cue
 
 Name __________________________   Date __________
 

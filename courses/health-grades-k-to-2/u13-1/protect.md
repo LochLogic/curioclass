@@ -8,7 +8,7 @@ credit: ours
 teacher_note: Reveal one question at a time. For 9 show the paths and blank strip. Conceal before 10. For 11 cover the entire placement picture before revealing the reason box below.
 ---
 
-# 7 to 11
+# 7 to 11   No. ______
 
 <style>
 body.student { font-size:18pt; line-height:1.15; }

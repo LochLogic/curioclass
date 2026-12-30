@@ -14,6 +14,10 @@ Invented for practice. In 1950 an organization campaigns for women to serve on j
 
 Use exit card 84. How far did the campaign change views on jury service? Support your judgment with evidence of whose position shifted, how the campaign influenced that shift and where a claim of agreement goes too far.
 
-____________________________
+____________________________________________________________
 
-____________________________
+____________________________________________________________
+
+____________________________________________________________
+
+Continue on the back if needed.
