@@ -24,7 +24,7 @@ Your sheet for day 32.
 | Gold | Bought gold from the south and sold salt there. Local rulers near the mines held the goldfields. | Had its capital near a new goldfield. Let the gold producers partly rule themselves if they sent gold. |
 | Trade | Taxed goods, such as copper, that crossed its land. | Took trading towns, such as Timbuktu, Gao and Jenne. |
 
-**Tribute** is goods or money that a weaker people must send to a stronger ruler. A **caravan** is a group that crosses the desert together.
+**Tribute** is a payment that one ruler or people makes to a stronger ruler. A **caravan** is a group that crosses the desert together.
 
 *Table by Curio Class from World History, Volume 1, OpenStax, 2022.*
 

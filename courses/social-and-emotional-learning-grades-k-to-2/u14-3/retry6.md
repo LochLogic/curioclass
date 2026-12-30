@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 14.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Assigned retry only. Give a numbered blank scrap. For attempt only cut disk and tab separately and place touching.
+teacher_note: Assigned retry only. Give a numbered blank scrap. For attempt only cut disk and tab separately and place touching. Have children keep resetting and trying. Watch each live attempt and tick it immediately, even if the disk catches again. Write picture feedback later.
 ---
 # Fresh view 6
 

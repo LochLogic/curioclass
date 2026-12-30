@@ -55,7 +55,7 @@ Kushan kings ruled where trade roads met, and artists there carved the Buddha in
 - **Learning in Baghdad** came from Muslims, Christians, Jews, Sabians and others, who wrote in Arabic, Syriac, Greek and Persian. Name them. Do not say that they saved it for Europe: they used it, mended it and added to it.
 - **People in Gandhara and Mathura** made these statues. They chose what to take from Greek and Roman carving. It was not a gift from Greece.
 - **Constantinople’s emperor** backed one church. Say who was pressed: people who kept the old gods, Jews, and Christians who disagreed.
-- **Slavery** is on several pages. Read those lines in a level voice, and stop for a moment. Ask nobody for a family story.
+- **Slavery** is on several pages. Read those lines in a level voice, and stop for a moment. Ask nobody for a family story. Anyone may skip a part or step out.
 - **Pictures.** We print no picture of the Prophet Muhammad. If it comes up, say that many Muslims do not picture him, out of respect.
 - **A way to say a name.** We found no page that tells how to say Hagia Sophia, Kanishka, Constantinople, caliph, Syriac, Hunayn, Thabit or al-Ma’mun. Say that you are not sure, and ask no student to supply it.
 
@@ -67,7 +67,7 @@ Kushan kings ruled where trade roads met, and artists there carved the Buddha in
 
 ## Marking, for 28 students
 
-The counts are planned and not yet tried. If you run over, stop until the next evening. Practice of day 26 is checked with the key, and is not collected.
+The counts are not yet tried. If you run over, stop until the next evening. Practice of day 26 is checked with the key, and is not collected.
 
 | Day | After class | Minutes |
 |---|---|---|
@@ -75,7 +75,7 @@ The counts are planned and not yet tried. If you run over, stop until the next e
 | 27 | 28 exits x 25 seconds, 12; student pages x 25 seconds, 12 | 24 |
 | 28 | 28 exits x 25 seconds, 12; look-fors 1 to 4 of the claim x 25 seconds, 12 | 24 |
 
-If more than a third of the class missed an exit, do the Second try case with everyone, and leave out Partners.
+If more than eight are nearly or not yet, counted together, no group meets. Everyone does the Second try case, as the day page tells.
 
 ## The errors to expect
 

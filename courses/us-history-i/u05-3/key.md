@@ -90,7 +90,7 @@ Look for: Moore and the freedpeople named as the builders and payers; one thing 
 
 A good answer: “Edward Moore built it and taught, and freedpeople paid. The Bureau paid teachers' travel, but it had only about 900 agents.”
 
-**s05-P85-4.** Two people with their offices, from the table. A limit from the sheet: almost nowhere did Black people hold office in proportion to their numbers, land was taken back, schoolhouses were burned, or women still could not vote.
+**s05-P85-4.** Two people with their offices, from the table. Any limit from the sheet, such as: almost nowhere did Black people hold office in proportion to their numbers, land was taken back, schoolhouses were burned, people were leased out from prison, or women still could not vote.
 
 Look for: two people with their offices; a limit, from the sheet.
 

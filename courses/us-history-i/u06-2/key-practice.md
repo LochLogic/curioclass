@@ -34,13 +34,13 @@ audience: teacher
 
 **P105-3.** Supporters expected farming, yet tools could be unaffordable. Large losses accompanied the policy. The Tribe describes imposed surveys, challenging claims of local direction. Accept another supported evaluation. (K)
 
-**P106-1.** Only the remarks actually heard. (N)
+**P106-1.** Firsthand, the clerk can report that the doors were closed and what the summary says. The speakers’ actual words must come from someone who heard them. (N)
 
 **P106-2.** The National Native American Boarding School Healing Coalition seeks survivors’ own accounts. (N)
 
 **P106-3.** Renaming could disrupt family identity or school bells could replace home routines. Interviews preserve memories missing from official records. Neither path establishes every child’s experience. (N)
 
-**P107-1.** County clerks. (G)
+**P107-1.** County clerks owe notice to every resident. If the rule said voters, residents who cannot vote would lose that notice. (G)
 
 **P107-2.** City officials denied permission to Chinese laundry operators, who could claim equal protection. (G)
 

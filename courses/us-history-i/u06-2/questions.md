@@ -35,4 +35,7 @@ Use lined paper too.
 | US-born Wong and Chinese immigrant parents | {sketch} | {sketch} | {sketch} | {sketch} |
 | Eligible European men and eligible German-born woman marrying a citizen in Missouri, 1890 | {sketch} | {sketch} | {sketch} | {sketch} |
 
+| Tribal membership: who decides, and what the US grant alone cannot show | {sketch} |
+|---|---|
+
 **4.** [[s06-E5]]
