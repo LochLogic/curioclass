@@ -290,3 +290,45 @@ s04-E6,Remove the original event as well as the extra picture.,,,D,Retain the pa
 s04-R4,Remove V while adding the lid.,,,D,Keep the passing event.
 s04-R8,The comment promises a point for every answer.,,,G,Run both inputs against the note.
 s04-R8,Only the first test rows are filled.,,,E,Match each original test to a rerun.
+s05-X26,Kite both times because it has a kite shape.,,,A,Count only matching labels.
+s05-X27,They both ask what steep means.,,,B,Separate questions from counting.
+s05-X28,After 1955. They made programs fit in memory.,,,C,Read years from left to right.
+s05-X28,Between the marks. They built the whole computer.,,,D,Follow the action in the evidence.
+s05-X29,The panel is newer. It might break.,,,E,Connect the old difficulty to the change.
+s05-X30,Learn to find a vent time just once. Then stop practicing.,,,F,Try again after an update.
+s05-X30,Keep tallying by hand. Practice with sample logs after updates.,,,G,Find the new action.
+s05-E1,Leaf both times because the picture is a leaf.,,,A,Count only matching labels.
+s05-E2,The sorter asks what sturdy means too.,,,B,Separate questions from counting.
+s05-E3,After 1976. Their software kept the most important jobs running.,,,C,Read years from left to right.
+s05-E3,Between the marks. They built the spacecraft.,,,D,Follow the action in the evidence.
+s05-E4,The board is newer.,,,E,Connect the old difficulty to the change.
+s05-E5,Learn the warning once. Never practice again.,,,F,Try again after an update.
+s05-E5,Keep counting by hand. Try updates with sample tickets.,,,G,Find the new action.
+s05-R1,Mountain stays because the shape stays.,,,A,Count only matching labels.
+s05-R2,Both ask what fragile means.,,,B,Separate questions from counting.
+s05-R3,After 1900. She published steps.,,,C,Read years from left to right.
+s05-R3,Between the marks. She built the machine.,,,D,Follow the action in the evidence.
+s05-R4,The relay came later.,,,E,Connect the old difficulty to the change.
+s05-R5,Learn entry once and stop.,,,F,Try again after an update.
+s05-R5,Keep paper tallies. Practice after each update.,,,G,Find the new action.
+s05-P26-1,Circle because it is round.,,,A,Check the matching cue in the private practice key.
+s05-P26-2,The third gives square from the outline.,,,A,Check the matching cue in the private practice key.
+s05-P26-3,Drum still wins because the test is a drum.,,,A,Check the matching cue in the private practice key.
+s05-P26-4,The test sun always gets sun.,,,A,Check the matching cue in the private practice key.
+s05-P27-1,The sorter asks for help.,,,B,Check the matching cue in the private practice key.
+s05-P27-2,The sorter asks what damp means.,,,B,Check the matching cue in the private practice key.
+s05-P27-3,The rule asks what faint means.,,,B,Check the matching cue in the private practice key.
+s05-P27-4,The sorter asks what striped means.,,,B,Check the matching cue in the private practice key.
+s05-P28-1,"1955, when Easley started.",,,C,Check the matching cue in the private practice key.
+s05-P28-2,"2, 1, 4, 3.",,,C,Check the matching cue in the private practice key.
+s05-P28-3,They built the entire case.,,,D,Check the matching cue in the private practice key.
+s05-P28-4,One crew did both.,,,D,Check the matching cue in the private practice key.
+s05-P29-1,It came later.,,,E,Check the matching cue in the private practice key.
+s05-P29-2,Both tools are newer.,,,E,Check the matching cue in the private practice key.
+s05-P29-3,A replacement is newer.,,,E,Check the matching cue in the private practice key.
+s05-P29-4,My design came later.,,,E,Check the matching cue in the private practice key.
+s05-P30-1,Keep adding everything by hand.,,,G,Check the matching cue in the private practice key.
+s05-P30-2,No further training after the first lesson.,,,F,Check the matching cue in the private practice key.
+s05-P30-3,Keep measuring by hand.,,,G,Check the matching cue in the private practice key.
+s05-P30-4,One lesson is enough.,,,F,Check the matching cue in the private practice key.
+s05-P30-5,Practice with scissors.,,,G,Check the matching cue in the private practice key.

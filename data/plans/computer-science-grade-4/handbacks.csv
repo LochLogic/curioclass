@@ -114,3 +114,15 @@ from_day,to_day,what,where,minutes,error,note
 24,25,s04-E7 s04-E8 s04-E9,Warm-up,0,,"Return the three slip panels with the marked program sheet in the shared three minutes. Check the jump, access or coverage."
 25,26,s04-R1 s04-R2 s04-R3 s04-R4 s04-R5 s04-R6 s04-R7 s04-R8,Warm-up,1,,"Return marked slip, sheet and project privately in folders. Correct or verify the circled step while opening folders before the hook. On the short path use the first minute of solo practice within the trace task instead."
 25,26,s04-P25-1 s04-P25-2 s04-P25-3 s04-P25-4 s04-P25-5 s04-P25-6 s04-P25-7 s04-P25-8,Warm-up,0,,Practice checked in the opening and repair groups. Return notebooks with the same folder in the shared minute for the slip and retries. Check one cue across the set.
+26,27,s05-X26,Warm-up,1,,Return privately. Point to the winning votes.
+27,28,s05-X27,Warm-up,1,,Point to who could ask.
+28,29,s05-X28,Warm-up,1,,Check year and credit separately.
+29,30,s05-X29,Warm-up,1,,Point from problem to change.
+30,31,s05-X30,desks,1,,"After collecting all papers and scrap, mark the skill or practice cue privately."
+31,32,s05-E1 s05-E2 s05-E3 s05-E4 s05-E5,Groups,3,,Open the whole set privately. Follow the circled cue into the repair rounds.
+32,32,s05-R1 s05-R2 s05-R3 s05-R4 s05-R5,Exit,4,,In-class private return against the original cue before collection. Add omissions alongside. Record gains after class for grade 5.
+26,27,s05-P26-1 s05-P26-2 s05-P26-3 s05-P26-4,Warm-up,0,,Check in class after each attempt. Return practice with the ticket in the same private minute.
+27,28,s05-P27-1 s05-P27-2 s05-P27-3 s05-P27-4,Warm-up,0,,Check in class after each attempt. Return practice with the ticket in the same private minute.
+28,29,s05-P28-1 s05-P28-2 s05-P28-3 s05-P28-4,Warm-up,0,,Check in class after each attempt. Return practice with the ticket in the same private minute.
+29,30,s05-P29-1 s05-P29-2 s05-P29-3 s05-P29-4,Warm-up,0,,Check in class after each attempt. Return practice with the ticket in the same private minute.
+30,31,s05-P30-1 s05-P30-2 s05-P30-3 s05-P30-4 s05-P30-5,desks,0,,Check in class after each attempt. Return practice with the ticket in the same private minute. Only after the sitting and scrap collection.

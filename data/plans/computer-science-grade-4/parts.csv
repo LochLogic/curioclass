@@ -20,3 +20,8 @@ E4-PRO-RD-07,comment,document,Explain the behavior of the contributed code,4,4.1
 E4-ALG-PS-01,trace,trace,Trace the numbered path and ending for a plain ticket,4,4.1
 E4-DAT-IM-11,effects,investigate,Explain the effect of a seating decision on one visitor and one group,4,4.1
 E4-SYS-NT-14,compare,compare,Choose a trusted connection that covers the whole trip and explain why,4,4.1
+E4-ALG-ML-02,vote,explain,Explain a new output after a change to examples,5,5.1
+E4-SOC-HU-18,contrast,compare,Compare asking about meaning with matching labeled examples,5,5.1
+E4-SOC-HI-16,credit,place,Place a dated event and explain a contribution,5,5.1
+E4-SOC-ET-17,design,explain,Explain how a limit prompted a design,5,5.1
+E4-SOC-CE-19,learn,explain,Explain a new skill and continued practice,5,5.1
