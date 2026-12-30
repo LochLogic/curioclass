@@ -11,11 +11,13 @@ Name __________________________   Date __________
 
 Use scrap for drawings and reasons. Invented for practice.
 
-**Starred only.** For order use [[s07-P126-11]]
+**Starred only.** Do your marked one on scrap.
 
-For direction use [[s07-P126-12]]
+**Order.** [[s07-P126-11]]
 
-Invented for practice. Negative balances mean money owed.
+**Direction.** [[s07-P126-12]]
+
+Negative balances mean money owed.
 
 The balance is ___ dollars. The amount owed is ___ dollars.
 
@@ -31,7 +33,7 @@ The balance is ___ dollars. The amount owed is ___ dollars.
 
 **Without repair.** [[s07-P126-5]]
 
-**On your own.** [[s07-P126-6]] Which is longer?
+**On your own.** [[s07-P126-6]]
 
 Continue on scrap. [[s07-P126-9]]
 
@@ -39,8 +41,6 @@ Continue on scrap. [[s07-P126-9]]
 
 **Last five minutes.** Use the original table. [[s07-P126-7]]
 
-______________________________________________________
-
-______________________________________________________
+{tall}
 
 **Partners.** [[s07-P126-8]]
