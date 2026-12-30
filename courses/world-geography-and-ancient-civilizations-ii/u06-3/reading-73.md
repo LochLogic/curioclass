@@ -8,19 +8,23 @@ teacher_note: Print for each student. Use the back for longer notes.
 ---
 # Crossings and belonging
 
-Made up. Crossing 1610. Written account 1680.
+Made up. Written account 1680. Crossing 1610.
 
 Earlier ______ → ______ Later
 
-Te Ara. Ancestors of Māori reached Aotearoa New Zealand from East Polynesia around 1300 CE.
+Māori ancestors reached Aotearoa New Zealand from East Polynesia around 1300 CE.<br>
+Te Ara · paraphrase only.
 
-Pacific wayfinding means finding a course at sea. A University of Hawaiʻi explanation describes using the sun. It records no particular crossing here.
+Wayfinding at sea can involve watching the sun’s position.<br>
+Polynesian Voyaging Society · paraphrase only.
 
-Rāwiri Taonui describes whānau, extended families, within hapū, groups linked by descent from ancestors. An iwi is a wider people. A marae is a community gathering place.
+Whānau, extended families, belong to hapū, groups linked by descent from ancestors. An iwi is a wider people. A marae is a community gathering place.<br>
+Rāwiri Taonui and Te Ara · paraphrase only.
 
-Ngāi Tahu, The Ninth Tree. At Koukourārata four generations of the Croft family gather cockles, a shellfish. The account also describes how the Crown failed to keep promised food places accessible after land sales.
+At Koukourārata four generations of the Croft family gather cockles, a shellfish. After land sales the Crown failed to keep promised food places accessible.<br>
+Ngāi Tahu, The Ninth Tree · paraphrase only.
 
-Describe how belonging can connect households today. Which account covers more groups? Check your timeline against each speaker’s subject.
+Optional start. This account helps answer ___ because ___.
 
 Notes ____________________________________________________
 

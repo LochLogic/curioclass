@@ -10,22 +10,31 @@ teacher_note: Print for each student. Use the back for longer notes.
 
 Made up. An imported brick matches clay from two pits. What remains unknown about its source and carrier?
 
-Marlborough Museum. At Te Pokohiwi o Kupe, Wairau Bar, records describe cooking areas and production of adzes, cutting tools for shaping wood.
+At Te Pokohiwi o Kupe, Wairau Bar, separate areas held earth ovens and stone workshops. Local argillite rock appears in adzes, tools for cutting wood.<br>
+Marlborough Museum · paraphrase only.
 
-Separate ornament note from Te Ara. Māori makers shaped moa bone into necklace pendants. What skill might that require?
+Separate record. These necklace pendants are moa bone.<br>
+Te Ara · paraphrase only.
 
-Department of Conservation, T28/36. North of Okoropunga a later headland pā, a defended settlement, had a bank.
+A review of dates places fortified pā (defended settlements) later than initial settlement.<br>
+Department of Conservation, Ōtātara study · paraphrase only.
 
-Schematic plan, no scale. Approach → || bank || → headland above sea
+Separate plan. T28/36, headland pā north of Okoropunga. Construction date unknown here.
 
-Rangitāne meeting update, 2025. Rangitāne reports seeking management responsibility for more of Te Pokohiwi o Kupe.
+Approach → || bank || → headland above sea<br>
+Department of Conservation, Wairarapa survey · paraphrase only. Schematic.
+
+Rangitāne reports seeking management responsibility for more of Te Pokohiwi o Kupe.<br>
+Rangitāne, 2025 meeting update · paraphrase only.
+
+Optional start. This account helps answer ___ because ___.
 
 | Maker | Date | Audience | Purpose | Access and limit |
 |---|---|---|---|---|
 | ___ | ___ | ___ | ___ | ___ |
 | ___ | ___ | ___ | ___ | ___ |
 
-Revise your source log. Whose evidence answers a craft question? Whose account addresses care today? Support one purpose. What voice is missing?
+Revise the log. Who can speak about care today?
 
 Notes ____________________________________________________
 

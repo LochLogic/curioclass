@@ -14,15 +14,19 @@ Climate strip across Australia • west to east
 
 West coast | dry interior | wetter eastern coast
 
-Australian climate summaries. Conditions vary within each band.
+Conditions vary within each band.<br>
+Bureau of Meteorology · paraphrase only.
 
-Central Land Council. Relationship categories differ among Central Australian groups.
+Relationship categories differ among Central Australian groups.<br>
+Central Land Council · paraphrase only.
 
-Gundjeihmi Aboriginal Corporation. Researchers report early seed grinding equipment on Mirarr Country at Madjedbebe.
+Researchers report early seed grinding equipment on Mirarr Country at Madjedbebe.<br>
+Gundjeihmi Aboriginal Corporation · paraphrase only.
 
-Ngāi Tahu. Four generations gather shellfish at Koukourārata.
+Four generations gather shellfish at Koukourārata.<br>
+Ngāi Tahu · paraphrase only.
 
-Write two short paragraphs. Compare two places through conditions and practices. Connect periods without assuming a single local sequence. Use all four sources. Underline a causal link. Test a competing explanation and identify an evidence limit.
+Write two short paragraphs. Show how conditions and practices make two places alike and different. Connect past and present without assuming a single local sequence. Credit one detail from each source. Underline a causal link. Test a rival reason and state an evidence limit.
 
 Notes ____________________________________________________
 
