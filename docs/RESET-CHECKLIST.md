@@ -71,7 +71,7 @@ Look before removing. Anything that holds work found nowhere else stays, and goe
       ignored files without a word.
 - [ ] Main checkout: brought up to date with GitHub.
 - [ ] Disk: at least 10 percent free.
-- [ ] Scratch files older than 14 days.
+- [ ] Scratch files older than 14 days. First copy any script or brief still in use to `docs/pipeline/shared/lead-tools/`.
 - [ ] Browser tabs, background programs and wake-up timers started during the work. Settings changed for a push are put
       back.
 
