@@ -214,3 +214,5 @@ from_day,to_day,what,where,minutes,error,note
 107,109,s06-P107-4 s06-P107-6,Share,1,N,Return privately after assessment. Narrow the interview claim in the first minute.
 109,110,s06-P109-21,On your own,5,A,"Private day-school retry from section 6.2. First five minutes, before any widespread workshop extension."
 108,109,s06-E1 s06-E2 s06-E3 s06-E4 s06-E5,On your own: parallel retry,4,,"Immediately after Groups, complete the assigned new case alone with s06-P109-2 before Share."
+101,102,s06-P101-7 s06-P101-8,Warm-up,1,,"Return the outstanding D or E retry separately, even after a correct X101. Correct its marked line during the explanation scan."
+107,109,s06-P107-7 s06-P107-8 s06-P107-9,On your own: revision and application,1,,"First revision minute. Correct the one outstanding jurisdiction, parents or membership line outside the primary assignment from the marked case and private cue."
