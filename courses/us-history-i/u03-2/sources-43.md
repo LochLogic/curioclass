@@ -10,7 +10,7 @@ credit: Curio Class originals and summaries. Sources and rights below.
 **Invented water agreement.** East City and West City sign. Lake City observes. Mark the parties bound.  
 *Curio Class original.*
 
-**War.** After rival Texas border claims, US troops crossed into disputed territory. Fighting followed in 1846. The 1848 Treaty of Guadalupe Hidalgo ended the war. US lawmakers disputed whether enslavers could force enslaved people to labor in the acquired lands.  
+**War.** After rival Texas border claims, US troops crossed into disputed territory. Fighting followed in 1846. US forces captured Mexico City in 1847. The 1848 Treaty of Guadalupe Hidalgo ended the war. US lawmakers disputed whether enslavers could force enslaved people to labor in the acquired lands.  
 *Office of the Historian, Texas, and The American Yawp, The Sectional Crisis. Paraphrases only.*
 
 **Article VIII.** Residents staying could “either retain the title and rights of Mexican citizens or acquire those of citizens of the United States.” They had one year from exchange of ratifications (formal approvals). Silence while staying counted as choosing US citizenship.  

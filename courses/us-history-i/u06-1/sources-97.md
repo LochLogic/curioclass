@@ -8,7 +8,7 @@ credit: Curio Class. Sources credited in the text and course source list.
 # Rules and participation
 
 **Grade 5 reminder.** Emancipation ended slavery. Jim Crow laws and practices denied equal rights. Segregation means imposed racial separation. A rule can restrict a person who is legally free.  
-*Curio Class summary of public-domain amendments and paraphrase of National Archives voting history.*
+*Curio Class summary of the amendments and National Archives voting history.*
 
 **Removal key, a map for 1838 to 1839.** West is left. No scale.
 
@@ -27,13 +27,13 @@ Brackets mark where the Cherokee Nation governed. Georgia also claimed authority
 
 **Survey**
 
-Transportation. A passenger who rejected the assigned place faced a penalty under the Louisiana rule.  
-*Curio Class summary of the public-domain law in Plessy.*
+Transportation. A passenger who rejected the assigned place faced a penalty. In 1892 Homer Plessy refused on purpose, working with a Black citizens’ committee to test the law in court.  
+*Curio Class summary of the law in Plessy and National Archives case history.*
 
 Schools. Black children in the Jim Crow South often received books discarded by white schools.  
 *Curio Class paraphrase of America’s Black Holocaust Museum.*
 
-Voting. Virginia’s 1902 constitution used a poll tax. Its delegates openly meant to keep Black men from voting. A voter had to pay for three years at a time. Registering means signing up to vote. Disfranchisement means blocking the vote.  
+Voting. Virginia’s 1902 constitution used a poll tax. Its delegates openly meant to keep Black men from voting. A voter had to pay for three years at a time. Disfranchisement means blocking the vote.  
 *Curio Class paraphrase of Library of Virginia.*
 
 Restriction ___ Actor ___ Source words ___ What remains unknown ___

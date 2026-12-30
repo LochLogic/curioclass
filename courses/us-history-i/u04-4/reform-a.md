@@ -13,7 +13,7 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 3. William Lloyd Garrison, To the Public, Boston, 1831. “I WILL BE HEARD.” A newspaper editor pledges public advocacy.
 
-4. John Calhoun, Senate speech, 1837. He defended slavery as good for both groups. This is advocacy by a slaveholding interest.
+4. John Calhoun, Senate speech, 1837. A South Carolina enslaver, he claimed slavery was good for Black and white people alike. This is advocacy by a slaveholding interest.
 
 5. Henry Brown, Narrative, 1851. Brown recounts arranging an escape from Virginia and hearing that he had reached Philadelphia.
 

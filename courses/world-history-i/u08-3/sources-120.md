@@ -26,7 +26,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 *Jennifer Morgan, Partus sequitur ventrem. Paraphrase only.*
 
-**Brazil.** Estate owners forced people to plant and cut cane for sugar.
+**Brazil.** Estate owners forced enslaved Africans to plant and cut cane for sugar.
 
 **Caribbean.** In the French West Indies, enslavers divided sugar production into field tasks and processing.
 

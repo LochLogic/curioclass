@@ -19,7 +19,7 @@ Sykes-Picot, 1916 • Britain and France secretly proposed zones of influence.
 
 Turkish republic, 1923 • Atatürk became president.
 
-Balfour, 1917 • Britain supported a Jewish national home in Palestine and safeguards for existing non-Jewish communities’ civil and religious rights.
+Balfour, 1917 • Britain supported a Jewish national home in Palestine and safeguards for existing non-Jewish communities’ civil and religious rights. It did not name Palestinian Arabs, the majority.
 
 Curio Class summaries • Sykes-Picot and Balfour (US public domain). Paraphrases • Hacettepe alphabet study, Turkish cultural ministry’s Atatürk biography.
 
