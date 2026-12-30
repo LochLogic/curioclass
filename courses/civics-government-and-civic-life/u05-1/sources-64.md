@@ -24,7 +24,7 @@ The First Amendment protects asking government to address a grievance, a complai
 
 National Archives • Bill of Rights, public domain summary.
 
-The Fourteenth Amendment covers birth in the United States under US jurisdiction, meaning subject to US law. Court jurisdiction concerns which cases a court may hear. Federal law also covers some births abroad. A citizen parent alone does not settle every case.
+The Fourteenth Amendment covers birth in the United States under US jurisdiction, meaning subject to US law. Court jurisdiction concerns which cases a court may hear. Federal law also covers some births abroad. A citizen parent alone does not settle every case. Native nations also have citizens of their own.
 
 Under one law a child born abroad can acquire citizenship automatically before eighteen. Under the general rule used here, the child must live in the United States after lawful admission for permanent residence, in a citizen parent’s legal and physical custody. All required conditions must hold.
 

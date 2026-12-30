@@ -26,7 +26,7 @@ credit: ours
 | Place | Sea | Time |
 |---|---|---|
 | Axum | Indian Ocean | about 200 to 600 |
-| Swahili towns | Red Sea | about 1000 to 1500 |
+| Swahili towns | Red Sea | about 900 to 1500 |
 
 4. Which one is earlier?
 5. A farmer far from the sea grows cotton. How can a port help the farmer?

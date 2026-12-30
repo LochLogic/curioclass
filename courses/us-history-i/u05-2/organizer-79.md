@@ -10,13 +10,13 @@ credit: All ours.
 Work alone. Use Sources A, B, C and F. Name the source letter with each piece of evidence. Hand this in at the end
 of the part; it is practice, and it comes back with written comments.
 
-| Leader | One decision | Its result | Why it mattered, and the source |
+| Leader | One decision | Its result | Source |
 |---|---|---|---|
 | Davis<br><br><br> | | | |
 | Lee<br><br><br> | | | |
 | Grant<br><br><br> | | | |
 
-| Battle | At once (that month) | Lasting (to the war's end) | Why it mattered, and the source |
+| Battle | At once (that month) | Lasting (to the war's end) | Source |
 |---|---|---|---|
 | Antietam<br><br><br> | | | |
 | Gettysburg<br><br><br> | | | |

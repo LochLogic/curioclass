@@ -1,0 +1,9 @@
+STATUS: PASS
+
+# Biology units 6 and 7, contributor read, 2026-12-30
+
+A read of every line changed by the sensitivity read of units 6 and 7, by the reader who made those changes. The section 6.1 titles, the two teacher notes, the pointers on days 79 and 95 and the new source row agree with their sources and with the plans. No question or key changed.
+
+Not checked: a second reader, a community reader, a class trial.
+
+<!-- read-hashes {"unit:biology:6": {"docs/courses/biology/s06.md": "f44b2563d6df1d19"}, "section:biology:6.1": {"courses/biology/u06-1/chromosomes.md": "1050c66b936c8491", "courses/biology/u06-1/family.md": "9a63f3a165408f48", "courses/biology/u06-1/history.md": "67a4d9e93e452d34", "courses/biology/u06-1/labels.md": "a2c51f12a429c8ba", "courses/biology/u06-1/litter.md": "3c060802ca2eaa7f", "courses/biology/u06-1/opener.md": "ed5bfddfe759d4c4", "courses/biology/u06-1/pods.md": "bdbe9fd9959ed0a6", "courses/biology/u06-1/record.md": "fad0bde0c333dc4f", "courses/biology/u06-1/slip79.md": "4cf30122fabf3f35", "courses/biology/u06-1/slip80.md": "71d77f69b751dfed", "courses/biology/u06-1/slip81.md": "5045c9189ecd068a", "docs/courses/biology/u06-1.md": "9834908c5ff0b90d"}, "section:biology:7.1": {"courses/biology/u07-1/alignment.md": "ad88d5218706af90", "courses/biology/u07-1/family.md": "c771f55bb606d716", "courses/biology/u07-1/fish.md": "7b7a41c4867058ad", "courses/biology/u07-1/layers.md": "764a6b8773871501", "courses/biology/u07-1/opener.md": "070da4c67b30539f", "courses/biology/u07-1/record.md": "a025d0997f321d75", "courses/biology/u07-1/runners.md": "30ae0d1067b84239", "courses/biology/u07-1/stages.md": "79bc47d1709f4f92", "courses/biology/u07-1/substitute.md": "614f89e7f7e3d19e", "docs/courses/biology/u07-1.md": "35ecfe54cc6aad36"}, "day:biology:79": {"courses/biology/u06-1/d079.md": "c2a11d157da8809d"}, "day:biology:95": {"courses/biology/u07-1/d095.md": "389ab6fb1aef642d"}} -->

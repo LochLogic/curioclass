@@ -12,6 +12,8 @@ days: 46 and 56
 
 <!-- Count the two subheadings and chart cells with the prose. Leave out the title and credits. Print with the informative guide. Keep the model away during cold checks. -->
 
+<!-- reading-text:start -->
+
 # How can soil travel?
 
 The size of a grain helps explain its path. Consider movement near the ground and travel through the air.
@@ -31,6 +33,8 @@ Finer particles can remain aloft. As a result, they can travel far.
 | Floating in the air | It may travel far before it lands. |
 
 A cloud reveals only part of the movement.
+
+<!-- reading-text:end -->
 
 ## Sources and rights
 

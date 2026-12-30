@@ -1,13 +1,13 @@
 material,made_day,used_days,kept_in,per,note
 essay 1 folder,76,76 77 81 83 84 85 87 88 90,folder,student,"the P1 packet, every draft, the feedback and the revision notes; kept until both essays are scored, days 93 to 95; on days 83, 85, 87 and 88 only the teacher uses it, to read drafts and finals"
 essay 2 folder,88,88 91 92,folder,student,"the P2 packet, every draft, the feedback and the revision notes"
-day 78 source sheet,78,78,folder,student,courses/us-history-i/u05-2/sources-78.md
+day 78 source sheet,78,78 79,folder,student,courses/us-history-i/u05-2/sources-78.md
 day 79 source sheet,79,79 80,folder,student,"courses/us-history-i/u05-2/sources-79.md; Sources D, E and H covered until used; no map until ours is drawn"
 day 80 source sheet,80,80,folder,student,courses/us-history-i/u05-2/sources-80.md; images print in black and white; Source F folded until the exit
 day 82 source sheet,82,82,folder,student,courses/us-history-i/u05-2/sources-82.md; Sources A to D
 day 79 exit-source slip,79,79,teacher,student,"courses/us-history-i/u05-2/exit-79.md: Source I, a clause of the Pacific Railway Act, handed out only at the exit"
 exit-source slip,82,82,teacher,student,"courses/us-history-i/u05-2/exit-82.md: Source E, the claim card and Source F, handed out only at the exit"
-leaders and battles organizer,79,79 82,teacher,student,"courses/us-history-i/u05-2/organizer-79.md, its own half-sheet; practice, collected at the end of day 79 for written comments, back in the folder on day 82; not scored"
+leaders and battles organizer,79,79 82,teacher,student,"courses/us-history-i/u05-2/organizer-79.md, its own sheet; practice, collected at the end of day 79 for written comments, back in the folder on day 82; not scored"
 four-source organizer,80,80 82,teacher,student,"collected on day 80, returned in day 82's warm-up"
 model draft pair,81,81,teacher,class,"courses/us-history-i/u05-2/model-81.md; on the day 75 practice question, not on P1"
 day 83 sources,83,83 88,folder,student,courses/us-history-i/u05-3/sources-83.md; section 5.3 pack
@@ -28,11 +28,11 @@ day 89 sources,89,89 90 96,teacher,student,courses/us-history-i/u05-4/sources-89
 "day 89 test, Part B",89,89 90 91 92 96,teacher,student,courses/us-history-i/u05-4/part-b-89.md; stapled behind the student page
 Item 7 another way,89,89 90,teacher,room,"courses/us-history-i/u05-4/item-7b.md; eight copies; same look-fors as s05-E7, key in key.md; holds Source R1 and Source M; day 90 group 3 may use Source M in place of the day 86 sources"
 Four things your essays must do,90,90 91 92,folder,student,courses/us-history-i/u05-4/criteria.md; one side
-Group 1 sheet,90,90,folder,room,"courses/us-history-i/u05-4/group-1.md; the causes of the war; group work on side 1, second try on side 2; one a student in the group"
-Group 2 sheet,90,90,folder,room,"courses/us-history-i/u05-4/group-2.md; emancipation; group work on side 1, second try on side 2; one a student in the group"
-Group 3 sheet,90,90,folder,room,"courses/us-history-i/u05-4/group-3.md; how Reconstruction ended; group work on side 1, second try on side 2; one a student in the group"
-Group 4 sheet,90,90,folder,room,"courses/us-history-i/u05-4/group-4.md; for students with no letter; group work on side 1, second try on side 2; one a student in the group"
-unit 5 readiness check,71,71,teacher,student,"courses/us-history-i/u05-1/readiness.md; one sheet, ten minutes"
+Group 1 sheet,90,90,teacher,room,"courses/us-history-i/u05-4/group-1.md; the causes of the war; group work on side 1, second try on side 2; one a student in the group"
+Group 2 sheet,90,90,teacher,room,"courses/us-history-i/u05-4/group-2.md; emancipation; group work on side 1, second try on side 2; one a student in the group"
+Group 3 sheet,90,90,teacher,room,"courses/us-history-i/u05-4/group-3.md; how Reconstruction ended; group work on side 1, second try on side 2; one a student in the group"
+Group 4 sheet,90,90,teacher,room,"courses/us-history-i/u05-4/group-4.md; for students with no letter; group work on side 1, second try on side 2; one a student in the group"
+unit 5 readiness check,71,71 78,teacher,student,"courses/us-history-i/u05-1/readiness.md; one sheet, ten minutes"
 day 72 sources,72,72 76,folder,student,courses/us-history-i/u05-1/sources-72.md; section 5.1 pack
 day 73 sources,73,73 76,folder,student,courses/us-history-i/u05-1/sources-73.md; section 5.1 pack
 day 74 sources,74,74 76,folder,student,courses/us-history-i/u05-1/sources-74.md; section 5.1 pack
@@ -212,7 +212,7 @@ unit 4 paper supplies,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 6
 unit 4 question board,51,51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69,wall,room,Cover prompts before assessment. Use hand copies without a projector.
 unit 4 family note,51,51,home,student,English and Spanish.
 resistance analysis,63,63 64 65 68 70 71,private folder,student,"Keep the numbered draft with its copied sources-64 feedback area and priority. Return written feedback day 65, revise day 68, score day 70 and return day 71."
-reform paper,56,56 57 61 65 66 67 68 69 70 71,private folder,student,"Feedback on 67, revision on 69. Paired writers keep the full draft for ELA day 70. History holds only the numbered note with excerpts for private return on 71. Score the one final submission after ELA day 75 and return comments on 78. History alone submits on 69 for results on 72."
+reform paper,56,56 57 61 65 66 67 68 69 70 71 78,private folder,student,"Feedback on 67, revision on 69. Paired writers keep the full draft for ELA day 70. History holds only the numbered note with excerpts for private return on 71. Score the one final submission after ELA day 75 and return comments on 78. History alone submits on 69 for results on 72."
 assessment paper,70,70 71,teacher file,student,Fresh student page plus separate unseen insert. Stage fresh reflection paper for the four minutes after collection if the display stays covered.
 process cue,69,69 70 71,private folder,student,"Folded process note, no content before the assessment."
 day 54 return,54,54 55,private folder,student,The completed numbered s04-X54 with ticket-54 4.1 on the back. Return this same slip for the pressure and accusation repair on day 55. No new copy.
@@ -235,7 +235,7 @@ five decisions,93,93 96,numbered folder,student,Keep the student sheet with the 
 independence records,94,94 96,numbered folder,student,Keep the student sheet with the plan and argument.
 removal account,95,95 96,numbered folder,student,"Keep the student sheet with the questions, notes and critique."
 mid-year key,93,93 94 95 96,teacher folder,room,Record and cues stay private.
-repair choices,96,96,numbered folder,student,Copy with school access on the reverse.
+repair choices,96,96,numbered folder,student,One-sided. School access is a separate sheet held until the readiness check.
 school access,96,96 97 98 99,numbered folder,student,Return on day 97. Retain for separate repairs and the recheck.
 Rules and participation,97,97 102 104,numbered folder,student,Folded reading and organizer. Retain the keyed removal map and marks in numbered folders for days 102 and 104.
 Racial terror and enforcement,98,98 99,numbered folder,student,Day 98 folded reading and organizer. On day 99 the teacher reads the quiet summary from a retained copy.
@@ -247,13 +247,15 @@ Plains wars and military violence,103,103,numbered folder,student,Folded reading
 Reading Between the Lines,104,104 105,numbered folder,student,Folded reading and organizer.
 What Were the Results of Allotment?,105,105,numbered folder,student,Folded reading and organizer.
 Boarding schools and survival,106,106,numbered folder,student,Folded reading and organizer.
-Rights and citizenship,107,107,numbered folder,student,Folded reading and organizer.
-Freedom after 1877,108,108 109,secure assessment file,student,Issue at the named sitting only. Collect both pieces.
-Revision and transfer,109,109,numbered folder,student,One group panel per writer.
+Rights and citizenship,107,107 109,numbered folder,student,Folded reading and organizer with six alternative corrections. Read them aloud. Each writer answers one. Retain the marked case correction and membership note in the numbered folder for 109.
+Freedom after 1877,108,108 109,secure assessment file,student,"Issue the two-sided question sheet with its response spaces, lined paper and Evidence at the supervised sitting. Keep the question sheet, booklet and written work together for private return on 109."
+Revision and transfer,109,109,numbered folder,student,"Use groups.md, groups-land.md or groups-citizenship.md. Copy directions, assigned letter and matching fresh line. Include School 1 for A, B and C. Add assigned private follow-up from groups-followup.md."
 Unit 6 question board,97,97 98 99 100 101 102 103 104 105 106 107,wall,room,Cover for assessment.
 Unit 6 source notes,97,97 98 99 100 101 102 103 104 105 106 107,folder,student,"Timeline, scale and blank organizers. The removal key stays on Rules and participation."
 Unit 6 writing supplies,97,97 98 99 100 101 102 103 104 105 106 107 108 109,desk,student,Pencil and lined paper.
-Unit 6 tickets,97,97 98 99 100 101 102 103 104 105 106 107 109 110,dated packets,student,Half slips. Return privately next class.
+Unit 6 tickets,97,97 98 99 100 101 102 103 104 105 106 107 108 109 110,dated packets,student,Half slips. Return privately next class. Day 108 only returns s06-X107 privately before assessment. No new ticket.
 Unit 6 evidence record,97,97 98 99 100 101 102 103 104 105 106 107 108 109,teacher file,room,"Private keys, groups and record."
 lodging return 4.5,65,65 71,private folder,student,"Retain the numbered day 64 ticket from courses/us-history-i/u04-4/ticket-64.md after an unresolved lodging retry on day 65. Use its log for the written move on day 71, including at home."
-Unit 6 teacher set,97,97 98 99 100 101,teacher file,room,"Board marker, scissors, section opener and family note master. Student folders are numbered, one each."
+Unit 6 teacher set,97,97 98 99 100 101 102 103 104 105 106 107 108 109,teacher file,room,"Board marker, scissors, section openers and family note master. Student folders are numbered, one each. Retain the Section 6.1 key for practice for the day 102 voice and readership cases and retries, including at home."
+Evidence booklet,108,108 109,secure assessment file,student,Evidence booklet paired with Freedom after 1877. Collect and return together.
+Private follow-up,109,109 110,numbered folder,student,Use only assigned lines. Attach day school to repeated access misses for day 110.

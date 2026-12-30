@@ -21,7 +21,7 @@ D. 1832. Rochester petitioners press for shorter hours for children.
 
 E. 1871. Parliament recognizes unions and protects their funds. Restrictions remain on picketing, gathering to persuade others during a dispute.
 
-F. 1838. Chartists demand votes for all men and a secret ballot.
+F. 1838. Chartists demand votes for men of legal age, with some exceptions, and a secret ballot.
 
 G. 1867. More urban working men who meet property requirements can vote.
 
