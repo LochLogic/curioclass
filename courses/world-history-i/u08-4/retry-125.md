@@ -13,7 +13,7 @@ Invented contrasts. Mark a difference, explain it and try the parallel case.
 
 1. A ruler orders departure. A court investigates a charge. Try a ruler imposing baptism.
 2. A port collects fees. Growers lose fields. A machine halves loading time for a shipper. Carriers earn hourly wages. Who could gain or lose, and why?
-3. A channel opens. Growers drain fields for an export crop. Try traders redirecting boats to those fields.
+3. A channel opens. Growers drain fields for an export crop. Which changes access and which changes land use? Try traders redirecting boats to those fields.
 4. A clerk records an order. A resident describes enforcement. Try a visitor writing fifty years later.
 
 Extra contrast. A map marks a warehouse. A diary reports that it stood empty.
@@ -56,7 +56,7 @@ Extra contrast. A map marks a warehouse. A diary reports that it stood empty.
 
 **2 Transfers.** Comparison maps sheep west and tomatoes east (Butzer, Nunn and Qian). ♦ Island seed reaches a coast. Coastal animals reach the island. Sketch both flows and explain what one arrow misses.
 
-**2 Citations.** Comparison shows sheep on W and licenses in Pasture (Butzer). ♦ A chart locates a port. A letter reports wool sales. Which supports each part of “wool sold here”?
+**2 Citations.** Comparison maps sheep (W) and documents licenses (Pasture, Butzer). ♦ A chart locates Port R. A letter reports wool sales at Port R. Which supports each part of “wool sold here”?
 
 **2 Count.** Clemson’s estimates cover forced crossings from 1525 to 1866 (Comparison). ♦ A total covers 150 years. Can it establish first-decade traffic? Explain.
 

@@ -947,9 +947,9 @@ s08-P121-10,Two wells prove the water carriers maintained the path.,,,G,Two plau
 s08-X117,Everyone leaving Benguela survived because millions arrived.,,,C,Totals do not identify individual survivors. Use the named traveler register.
 s08-P122-6,All growers gain from a new market.,,,C,possible beneficiary | different group losing land | relevant evidence
 s08-P122-7,The route proves everyone could board.,,,x,link | two distinct barriers | a record and use for each
-s08-P125-12,Potosí is in Mexico.,,,E,E Potosí in Bolivia | P planting choice tied to miners’ demand | L Pacific to Manila and exchange for Chinese goods
-s08-P125-12,The mine arrow proves planting.,,,P,E Potosí in Bolivia | P planting choice tied to miners’ demand | L Pacific to Manila and exchange for Chinese goods
-s08-P125-12,All silver went through Spain.,,,L,E Potosí in Bolivia | P planting choice tied to miners’ demand | L Pacific to Manila and exchange for Chinese goods
+s08-P125-12,Potosí is in Mexico.,,,E,E Potosí in Bolivia | P planting choice tied to miners’ demand and why access alone cannot prove cultivation | L Pacific to Manila and exchange for Chinese goods
+s08-P125-12,The mine arrow proves planting.,,,P,E Potosí in Bolivia | P planting choice tied to miners’ demand and why access alone cannot prove cultivation | L Pacific to Manila and exchange for Chinese goods
+s08-P125-12,All silver went through Spain.,,,L,E Potosí in Bolivia | P planting choice tied to miners’ demand and why access alone cannot prove cultivation | L Pacific to Manila and exchange for Chinese goods
 s08-P125-13,An order proves what happened.,,,P,delivery uncertain | apply the gap between intent and result to the original evidence or explain why it is different
 s08-P125-14,Removal was baptism.,,,B,order and different actions
 s08-P125-15,The departure order proves a trial.,,,Q,religious charge and jurisdiction contrasted with removal
@@ -966,7 +966,7 @@ s08-P125-25,The petition proves agreement.,,,I,hierarchy and religious pressure 
 s08-P125-26,No community remains.,,,K,present agency refutes disappearance
 s08-P125-27,Customers mean everyone gains.,,,C,distinct groups and unequal consequences linked to land
 s08-P125-28,Both went inland.,,,P,opposite directions with distinct cargo
-s08-P125-29,The chart proves sales.,,,P,two media matched to different claims
+s08-P125-29,The chart proves sales.,,,P,two media matched to different claims | shared port name connects sales to location
 s08-P125-30,The total applies to any decade.,,,C,interval mismatch and missing breakdown
 s08-P125-38,Finishing proves consent.,,,I,threat limits inference of consent
 s08-P125-39,More arrivals mean happier travelers.,,,G,measure distinguished from missing testimony
