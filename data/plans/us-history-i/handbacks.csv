@@ -16,7 +16,7 @@ from_day,to_day,what,where,minutes,error,note
 81,84,essay 1 draft 2 and revision note s05-W81 s05-X81,warm-up,2,I,"feedback written during days 82 and 83, 14 drafts a day by the count in the section 5.3 opener, returned in day 84's warm-up"
 82,83,s05-X82,own,5,H,Second try 83 in a small group for errors A and H; the warm-up holds the amendments question
 82,87,s05-X82,teach,0,H,the question-and-investigate move returns for historians' accounts
-88,91,essay 2 draft 1 with written feedback,warm-up,5,I,two school days later; read on days 88 to 90 by the table in s05.md
+88,91,essay 2 draft 1 with written feedback,warm-up,3,I,two school days later; read on days 88 to 90 by the table in s05.md
 89,90,day 89 items,opening,5,,"one letter from items 2, 3 and 7 sets the group; students mark items 1 and 6 with the class key; collected again at the end"
 91,92,"essay 2 draft 2, one-criterion feedback",warm-up,3,I,"written feedback on one criterion, ten drafts read in class and 18 that evening; the final carries over the unchanged parts of draft 2"
 83,84,s05-X83,warm-up,0,AL,"handed back with its letter; the small group waits for day 85, since day 84 is writing time"
@@ -30,7 +30,8 @@ from_day,to_day,what,where,minutes,error,note
 88,91,s05-W88 s05-X88,warm-up,0,G,"returned with draft 1 and its written feedback, since day 89 is the unit check"
 86,88,"Exit 86, another way",warm-up,0,U,for a student who passed or stepped out on day 86; scored with the look-fors of s05-X86
 89,96,"day 89 items, whole paper",opening,0,,"items 4, 5 and 8 and the rest are scored on days 91 and 92; back with the essay 2 final"
-90,91,s05-X90,own,0,AG,sorted in class on day 91 and handed back in the same part
+90,91,s05-X90,own,2,AG,"sorted in class on day 91 and handed back in the last two minutes of the same part; a miss answers one question on the ticket"
+90,96,day 90 group sheets with the second try,warm-up,0,,kept with the unit check and returned with it
 91,92,s05-X91,warm-up,0,I,read with draft 2
 92,96,s05-X92 s05-W92,opening,0,AD,exits sorted in class on day 93; finals read on days 93 to 95 while students take the mid-year check
 72,73,s05-X72,warm-up,2,A,"slips back with a letter; case A, or case B for error B, on Second try 73 in the small group; for more than eight, the whole class in the warm-up"
