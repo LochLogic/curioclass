@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 14.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut both rectangles along their inner lines. Turn one half away before trading. Last panel is the one more try card. Hide before independent work.
+teacher_note: Cut both rectangles along their inner lines. On 143 trade only the first puzzle with one half turned away. Keep the second hidden for the solo try. Change orientations on 144. Last panel is the one more try card. Hide before independent work.
 ---
 # Steady Me puzzle
 
