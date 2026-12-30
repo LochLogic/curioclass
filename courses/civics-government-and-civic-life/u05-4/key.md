@@ -29,7 +29,7 @@ s05-X73. Independent evaluation fits a trustee. We lack evidence of a principle 
 
 s05-X74. Hear both fairly. Compare shift gaps with bus schedules and missed visits with route and appointment records.
 
-s05-E1. Birth in the US under its jurisdiction. Adult naturalization on taking the oath. Automatic acquisition after birth when the last statutory condition holds. Usually permanent residence, residence and physical presence, good moral character, application, screening, interview, English and civics, approval and oath. Screening remains open and approval and oath still lie ahead.
+s05-E1. Birth in the US under its jurisdiction. Adult naturalization on taking the oath. Automatic acquisition after birth when the last statutory condition holds. Usually permanent residence, residence and physical presence, good moral character, application, screening, interview, English and civics, approval and oath. Passing shows knowledge alone. Even after further review the applicant needs approval and ordinarily must take the oath.
 
 s05-E2. Federal voting is voluntary for eligible citizens only. Federal jurors must be citizens and comply with summons unless excused. Federal elective offices require citizenship and further qualifications such as age. President requires natural born citizenship. Both owe applicable taxes and have speech and due process protections. Seeking office is optional.
 
@@ -43,30 +43,64 @@ s05-E6. Amplification freedom strains public authority over noise. Late expressi
 
 s05-E7. The council needs interests to identify costs, perspectives to uncover overlooked uses, honest listening to test evidence and equal voice to avoid exclusion. The association needs interests to set priorities, perspectives to see competing needs, honest listening to check claims and equal voice to include smaller groups. It can petition while the council sets policy.
 
-s05-E8. Truman, July 26, 1948, executive officials and public, to direct equal treatment in military service. L discloses error and invites scrutiny, opening review to others but leaving fair outcomes unknown. S withholds review despite a promise, weakening accountability and leaving equality unverified, motive unknown. N publicly commits to equality and creates an advisory committee, without showing immediate compliance.
+s05-E8. Truman invokes presidential authority as Commander in Chief over the services. July 26, 1948 follows his February proposals. The call for rapid implementation addresses military officials. The declaration also announces policy to the public. Committee recommendations could guide officials in changing military practices to give everyone equal treatment and opportunity. L admits error and opens a hearing, but the hearing gives no later allocations to compare. S withholds scrutiny despite the promise, so access is unverified and the audit gives no reason for withholding. N publicly commits to equality and creates an advisory committee, but a directive without day-one records cannot establish immediate compliance.
 
 s05-E9. Residents can improve decisions and hold the member accountable. Submit unmet requests to document demand and seek reasons for the allocation. This cannot guarantee a vote.
 
 s05-E10. Public service meets shared needs. Local water operators maintain supply and volunteers advise parks. State inspectors identify bridge hazards and volunteers tend trails. National interpreters explain historic sites and volunteers guide visitors.
 
-s05-E11. A delegate follows constituents toward exclusive use. A trustee weighs evidence independently as the member does by favoring equal access. Both must respect rights. Truman advanced equality against segregation. Declaring that policy amid threatened obstruction of civil rights measures and military resistance supports courage despite political risk. We cannot establish personal motive.
+s05-E11. A delegate follows constituents toward exclusive use. A trustee weighs evidence independently as the member does by favoring equal access. Both must respect expression by protecting the smaller group’s opportunity to speak. Truman advanced equality against segregation. Declaring that policy amid threatened obstruction and military resistance supports courage despite political risk. The order cannot establish personal motive.
 
-s05-P76-1. Tax obligations can apply independently of federal voting eligibility.
+s05-P76-1. The owner owes the tax because tenants occupy the rental. Without US citizenship the owner cannot vote federally.
 
 s05-P76-2. The volunteer serves and can influence hours by advocating. Officials still decide.
 
-s05-P76-3. Equal standing in review permits different results.
+s05-P76-3. Yes. Oak met the permit rule and Pine did not, so both decisions follow the same rule.
 
 s05-P76-4. Neither completion nor recovery follows from the instruction.
 
-s05-P76-5. In May when the final condition holds.
+s05-P76-5. In October. The parent’s naturalization satisfies the last condition because residence and custody already qualify.
 
 s05-P76-6. Trustee because independent evaluation outweighs constituent preference.
 
-s05-P76-7. Other requirements and acceptance remain open.
+s05-P76-7. The letter recognizes a possible path through residency. A request to check fitness leaves the result and final acceptance unconfirmed.
 
 s06-N1. Slavery, especially its protection and expansion.
 
 s06-N2. 13 abolished slavery except as punishment for crime after lawful conviction. 14 protects citizenship, due process and equal protection. 15 bars denial of citizens’ voting rights based on race, color or previous servitude.
 
 s06-N3. The Montgomery bus boycott sought an end to racial segregation on buses.
+
+## Practice checks for this section
+
+Use these criteria for the full argument and county roles in place of the earlier brief examples.
+
+s05-P74-5. Credit any supported obligation naming recipients and cooperation with elected leaders. Look for a value defined and illustrated, reasons for all four factors in both settings, four attributed evidence links, an answered counterclaim and a source limit.
+
+Citizens owe speakers and learners a fair hearing. Liberty means freedom to act, such as using the First Amendment right to petition an elected board for a review. I would send the board classroom reports. The Tinker dissent has a point that distraction can cost learning, but the majority shows why fear alone cannot justify silencing a protest. Smith’s defense of criticism supports hearing opponents, though her speech cannot measure classroom disruption. The board needs both interests to weigh costs, student and teacher views to spot overlooked effects, honesty to check reports and equal voice to avoid excluding critics when it sets policy. A voluntary club needs those interests to choose a request, different views to find missing testimony, careful listening to correct errors and equal voice so dissenters can shape its petition.
+
+s05-P76-10. The gardener organizes instruction. Volunteers teach. Residents gain skills for future planting. Accept another supported benefit with both contributions. The gardener need not teach directly.
+
+## Additional private transfer checks
+
+s05-P76-14. Use the June oath. The pass shows knowledge and approval still preceded the required oath.
+
+s05-P76-15. No. Speech protection extends to this resident despite the federal voting restriction.
+
+s05-P76-16. Yes. Samples can help the sponsor assess rock conditions despite opposition.
+
+s05-P76-17. Hiding receipts prevents scrutiny. Reelection gives no equivalent evidence of openness.
+
+s05-P76-18. The January oath controls. The winner reaches the House minimum of 25 in December, in time to take the seat despite being younger at election.
+
+s05-P76-19. They preserve a state collection for public study without holding office.
+
+s05-P76-20. No. Majority support cannot by itself cancel critics’ freedom of speech.
+
+s05-P76-21. Compare order counts on similar days before and after installation to check whether business declined.
+
+s05-P76-22. The summons triggers a legal duty to respond. A protest invitation leaves participation voluntary.
+
+s05-P76-23. No. Disapproval alone shows neither a principle defended nor a concrete political risk.
+
+s05-P76-24. Night workers need visibility because dimmer lighting could affect their walk home.
