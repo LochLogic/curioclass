@@ -183,9 +183,9 @@ Oceania slip 69,69,69 70,folder,student,"Private return on 70. For a makeup writ
 Reading 70,70,70,folder,student,Reference only.,no
 Oceania slip 70,70,70 71,folder,student,"Private return on 71. For a makeup written on 71, put the marked slip in the numbered folder for day 72. Follow the Oceania evidence record.",no
 Reading 71,71,71 72 74 75,folder,student,Reference only.,no
-Oceania slip 71,71,71 72,folder,student,Private return.,no
+Oceania slip 71,71,71 72,folder,student,"Private return on 72. For a makeup written on 72, send the marked slip in the numbered folder for private release on 73. Use the matching case in the section 6.2 opener.",no
 Reading 72,72,72 74 75,folder,student,Reference only.,no
-Oceania slip 72,72,72 73,folder,student,Private return.,no
+Oceania slip 72,72,72 73,folder,student,"Private return on 73. For a makeup written on 73, send the marked slip in the numbered folder for private release on 74. Use the matching case in the section 6.2 opener.",no
 Reading 73,73,73 74 75,folder,student,Reference only.,no
 Oceania slip 73,73,73 74,folder,student,Private return.,no
 Reading 74,74,74 75,folder,student,Reference only.,no
@@ -193,3 +193,5 @@ Oceania slip 74,74,74 75,folder,student,Private return.,no
 Reading 75,75,75,folder,student,Reference only.,no
 Oceania slip 75,75,75 76 77,folder,student,Private return.,no
 Folded routes,77,77,folder,student,Reference only.,no
+Late Oceania slip 69,71,71,numbered folder,student,Marked return only. File the makeup written on 70 for private release on 71. No new copy. Use the section 6.1 opener with the record.,no
+Late Oceania slip 70,72,72,numbered folder,student,Marked return only. File the makeup written on 71 for private release on 72. No new copy. Use the section 6.1 opener with the record.,no
