@@ -24,7 +24,7 @@ A dot marks a close neighboring pull. At equal size and load the linear strip be
 
 ## Separate tests
 
-Both equal-volume sheets bend easily. In the tear test, Birch has few links between chains. Its chains slip apart after little work. Elm has many loose loops caught around neighboring chains. The loops tighten and pull against neighbors over a long distance before tearing. Elm absorbs much more energy.
+Both equal-volume sheets bend easily. Birch has few links between chains. In the tear test, the pull stays low and the chains separate after a short movement. Elm’s loose loops catch around neighboring chains and tighten. The pull stays high over a longer movement before tearing.
 
 Which sheet is tougher? What makes the comparison fair? Explain how chain movement affects the work absorbed and why bending cannot decide this.
 
