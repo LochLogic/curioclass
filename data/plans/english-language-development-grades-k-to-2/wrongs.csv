@@ -1374,3 +1374,46 @@ s16-P378-4,Boards alone.,,,x,Check against the practice picture. Sawing produces
 s16-P378-5,It joins words.,,,x,Check against the practice picture. Logs become boards. On the second path the saw runs.
 s16-P378-6,One detail alone.,,,x,"Check against the practice picture. Making boards, then powering a saw."
 s16-P378-7,Trees are cut.,,,x,Check against the practice picture. The worker saws the logs into boards. The wheel drives the saw.
+s17-X379,Which sheet is bigger?,,,E,Any testable choice question tied to the screen job.
+s17-X380,The edge moved.,,,F,Connect gradual loss over seasons to a slow change.
+s17-X381,It blocks light.,,,A,Connect blocked light to darkness behind the piece.
+s17-X382,It's brown.,,,G,"Bends, curves or equivalent."
+s17-X383,It's cloth.,,,A,Connect flexibility with fitting the shoulders.
+s17-X384,No dent.,,,A,Connect no dent to staying flat. Note so separately.
+s17-X385,The rough feel alone.,,,H,"Single mark on the crack, upper right."
+s17-X386,Left because I like it.,,,C,Right choice with relevant press evidence. Equal roughness cannot decide.
+s17-X387,A is prettier.,,,C,B supported by the dry box or failure under A.
+s17-X388,You chose that one.,,,D,Reject the straight ribbon using the required droop. A reasoned alternative can imply disagreement.
+s17-X389,You said V.,,,D,Counter V using the climb result for T or V.
+s17-X390,I like Q.,,,C,P with evidence about bending.
+s17-X391,Frozen joined only to final.,,,I,Join only the starting and final views in either direction.
+s17-X392,"Yes, it warmed up.",,,I,No recovery of firmness with evidence of limpness.
+s17-X393a,Water climbed.,,,C,Recommend L for upward travel using the wet mark. Accept clear pointing with words.
+s17-X393b,The water rose.,,,C,"Preserve the child's choice, job and evidence in words or linked marks. Count prior factual error once."
+s17-X393c,Points without identifying a change.,,,J,"Identify a real helpful change including layout, symbol or wording against the child's own talk. Leave blank if unobserved."
+s17-X394,It's good because it's long.,,,K,"Accurate judgment of own choice and support, including identifying missing or mistaken parts. Student keeps it."
+s17-X395a,The tab was dry.,,,A,Connect either tab result with protection or failure to protect.
+s17-X395b,I like M.,,,C,"M supported by the tab comparison. If a reversed the tabs, judge consistency with that reading without charging the reversal twice."
+s17-X396,A dent.,,,A,Connect the dent to yielding under the puppet.
+s17-X397,I want that one.,,,C,Left with relevant position evidence.
+s17-X385,No result marked. Pip said so.,,,B,"Cover the choice, check wood and uncover. Switch to rubber."
+s17-X389,"Yes, I trust Pip.",,,B,"Cover the choice, check wood and uncover. Switch to rubber."
+s17-I3a,ridged only.,,,A,Link short travel to keeping the box near its place. Accept comparison or clear gesture with words. At 5 and 6 use both tries.
+s17-I4a,I like the strap.,,,C,"Choice of strap supported by load evidence. Accept a clear implied choice. Separately observe SI Argue in this same reply, stance with reason even if a data error cost the science mark. No second penalty for one missing reason. At 5 and 6 use two details."
+s17-I4a,You picked string.,,,D,Reply before the relay. Switch speakers on rubber.
+s17-I3b,dotted only.,,,A,Link short travel to keeping the box near its place. Accept comparison or clear gesture with words. At 5 and 6 use both tries.
+s17-I4b,I like the cord.,,,C,"Choice of cord supported by load evidence. Accept a clear implied choice. Separately observe SI Argue in this same reply, stance with reason even if a data error cost the science mark. No second penalty for one missing reason. At 5 and 6 use two details."
+s17-I4b,You picked tape.,,,D,Reply before the relay. Switch speakers on rubber.
+s17-I3c,checked only.,,,A,Link short travel to keeping the box near its place. Accept comparison or clear gesture with words. At 5 and 6 use both tries.
+s17-I4c,I like the broad band.,,,C,"Choice of broad band supported by load evidence. Accept a clear implied choice. Separately observe SI Argue in this same reply, stance with reason even if a data error cost the science mark. No second penalty for one missing reason. At 5 and 6 use two details."
+s17-I4c,You picked broad band.,,,D,Reply before the relay. Switch speakers on rubber.
+s17-I1,Tan.,,,A,Connect bending intact to fitting the handle. Accept a wrapping gesture with a meaningful word. At 5 and 6 contrast the results.
+s17-I2,"Yes, the speaker said N.",,,B,Reject with relevant drop evidence. Accept marks linking a negative verdict to a higher N count. Use two details at 5 and 6.
+s17-I5,S looks good.,,,C,"S with a relevant loss result, including linked drawing or exact dictation. Use two details at 5 and 6."
+s17-R400A,A ramp.,,,A,"It dips less, so it stays nearer the line."
+s17-R400B,True because you said it.,,,B,It does not. One dipped farther.
+s17-R400C,My favorite.,,,C,"Left, because the dip is smaller."
+s17-R400D,Pip chose that one.,,,D,I disagree because that one dipped farther.
+s17-I4replya,You said string.,,,D,Retell alone gives no reasoned stance.
+s17-I4replyb,You said tape.,,,D,Retell alone gives no reasoned stance.
+s17-I4replyc,You said broad band.,,,D,Retell alone gives no reasoned stance.
