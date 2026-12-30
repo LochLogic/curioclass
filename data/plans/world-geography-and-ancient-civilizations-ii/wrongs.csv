@@ -1042,7 +1042,7 @@ s07-P84-8,Keep 16:40.,,,G,Use the practice contrast before trying again.
 s07-P86-1,Storms are the only cause.,,,C,Use the practice contrast before trying again.
 s07-P86-2,The dotted line is water.,,,A,Use the practice contrast before trying again.
 s07-P86-3,The pump guarantees a larger population.,,,C,Use the practice contrast before trying again.
-s07-P86-4,Two ahead gives 21:25.,,,G,Use the practice contrast before trying again.
+s07-P86-4,Three behind gives 19:48.,,,G,Use the practice contrast before trying again.
 s07-P86-5,All residents agreed.,,,N,Use the practice contrast before trying again.
 s07-P86-6,A changed label moves a landmark.,,,R,Use the practice contrast before trying again.
 s07-P86-7,Southwest.,,,U,Use the practice contrast before trying again.
@@ -1131,7 +1131,7 @@ s07-P86-44,Second has more people.,,,J,Check the assigned clue against the match
 s07-P86-45,Local noon suffices.,,,O,Check the assigned clue against the matching correction.
 s07-P86-46,Friday.,,,L,Check the assigned clue against the matching correction.
 s07-P86-47,Monday 22:45.,,,M,Check the assigned clue against the matching correction.
-s07-P86-48,1884 meeting.,,,x,Check the assigned clue against the matching correction.
+s07-P86-48,Reset it daily to keep the reference.,,,O,Compare retained reference time with local noon.
 s07-P86-49,Edges must be straight.,,,D,Check the assigned clue against the matching correction.
 s07-P86-50,Zero changes dates.,,,F,Check the assigned clue against the matching correction.
 s07-P86-51,Everyone agreed.,,,N,Check the assigned clue against the matching correction.
@@ -1141,3 +1141,34 @@ s07-P86-54,The bearings swap.,,,U,Check the assigned clue against the matching c
 s07-P86-55,Free heat guarantees profit.,,,C,Check the assigned clue against the matching correction.
 s07-P86-56,Sunday 00.,,,M,Check the assigned clue against the matching correction.
 s07-P86-57,Two speak for all.,,,N,Check the assigned clue against the matching correction.
+s07-P83-17,Shift the meridian itself.,,,D,Use the matching clue and check.
+s07-P83-18,05:18.,,,G,Use the matching clue and check.
+s07-P83-19,All workers signed.,,,N,Use the matching clue and check.
+s07-P83-20,Both requests and laws bind.,,,K,Use the matching clue and check.
+s07-P83-21,Farmers now outrank others.,,,H,Use the matching clue and check.
+s07-P83-22,Nature fixes the origin.,,,R,Use the matching clue and check.
+s07-P83-23,The old zero stays at 0°.,,,R,Use the matching clue and check.
+s07-P83-24,09:40 on the slow clock.,,,x,Use the matching clue and check.
+s07-P84-14,Both at the center.,,,F,Use the matching clue and check.
+s07-P84-15,Both retain port time.,,,O,Use the matching clue and check.
+s07-P84-16,Latitude must match.,,,E,Use the matching clue and check.
+s07-P84-17,Thursday 23:47.,,,M,Use the matching clue and check.
+s07-P84-18,18:00.,,,P,Use the matching clue and check.
+s07-P84-19,Tuesday.,,,L,Use the matching clue and check.
+s07-X86s,The observatory alone supplies it.,,,K,
+s07-X86t,Nature fixes one zero.,,,R,
+s07-X86u,Bayport’s culture is superior.,,,H,
+s07-P86-58,19:48 then 18:05.,,,G,Use the matching clue and check.
+s07-P86-59,"Yes, only one laboratory supplies it.",,,K,Use the matching clue and check.
+s07-P86-60,"No, the fort is the natural zero.",,,R,Use the matching clue and check.
+s07-P86-61,The village is superior.,,,H,Use the matching clue and check.
+s07-P86-62,Thursday 23.,,,M,Use the matching clue and check.
+s07-P86-63,Elm is first.,,,P,Use the matching clue and check.
+s07-P86-64,All sellers agree.,,,N,Use the matching clue and check.
+s07-P86-65,Heat assures sales.,,,C,Use the matching clue and check.
+s07-P86-66,75° E.,,,P,Use the matching clue and check.
+s07-P86-67,Local noon suffices.,,,O,Use the matching clue and check.
+s07-P86-68,Latitude.,,,E,Use the matching clue and check.
+s07-P86-69,Both belong at Greenwich.,,,F,Use the matching clue and check.
+s07-P86-70,Wednesday.,,,L,Use the matching clue and check.
+s07-P86-71,Friday 23:10.,,,M,Use the matching clue and check.
