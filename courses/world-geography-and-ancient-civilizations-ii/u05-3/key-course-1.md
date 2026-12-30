@@ -35,7 +35,7 @@ Look for this evidence. Both regions and six features in position. Accept equiva
 
 Look for this evidence. Connect the dry year, a mapped location, terrain or water access and the diversion to residence, numbers supported and work. Accept a justified alternative.
 
-**1c.** Monsoon rain and river water support crops on fertile flat delta land, feeding many people nearby. High water can flood fields so some might build on higher spots.
+**1c.** Near the delta, monsoon rain and river water support farming on fertile flat land, feeding many people nearby. High water can flood fields so some might build on higher spots.
 
 Look for this evidence. Link location, terrain, seasonal weather and a resource to work and support for many residents despite flood danger.
 
@@ -43,7 +43,7 @@ Look for this evidence. Link location, terrain, seasonal weather and a resource 
 
 Look for this evidence. Plausible issuer with a message clue and outside evidence. Accept a Mauryan royal office acting for Ashoka. A stonecutter’s identity is unknown.
 
-**2b.** Likely after the conquest about 261 BCE and before Ashoka’s death around 232 BCE. His rule and control here overlap then.
+**2b.** Likely after the conquest about 261 BCE and before Ashoka’s reign ended around 232 BCE. His rule and control here overlap then.
 
 Look for this evidence. An approximate period justified by rule and local control. Accept mid-third century BCE with reasoning. No exact year required.
 
@@ -53,7 +53,7 @@ Look for this evidence. Likely local origin with two relevant clues such as fixe
 
 **2d.** Royal officials would hear the order and pass reassurance to people across the border. The officials had duties to carry out for the king.
 
-Look for this evidence. Identify intermediaries serving the ruler using the assigned duties and the distinction between receiving orders and receiving reassurance.
+Look for this evidence. Name officials or other people with duties to the ruler. Support that with their duties and one detail of the message. Accept but do not require the contrast with the people who receive reassurance.
 
 ## Day 64
 
@@ -99,7 +99,7 @@ Look for this evidence. Judge the inference with a Qin detail, relative dates of
 
 **Exit ticket.** The gatekeeper at the west tunnel controls the bar. The eastern route is blocked, so carts must use the open way of the two.
 
-Look for this evidence. Identify a person controlling passage from the action and link the checkpoint to the blocked alternative.
+Look for this evidence. Name a job that controls passage, such as gatekeeper or guard. Give a reason it belongs at the west tunnel. Accept the blocked east trail or the bar and carts being at the tunnel.
 
 ## Day 66
 
