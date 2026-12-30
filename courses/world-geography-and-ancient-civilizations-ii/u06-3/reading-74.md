@@ -2,31 +2,40 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft, not yet taught
+version: draft 3, not yet taught
 credit: Curio Class
-teacher_note: Print for each student. Use the back for longer notes.
+teacher_note: Print for each student. Notes and evidence go in the notebook.
 ---
 # A find and a decision
 
-Made up. An imported brick matches clay from two pits. What remains unknown about its source and carrier?
+<style>body.student {font-size:12pt;line-height:1.25} .student p {margin:.3em 0} .student td {height:1.2in} .student th {width:20%} .student .foot {margin-top:.35em}</style>
 
-Marlborough Museum. At Te Pokohiwi o Kupe, Wairau Bar, records describe cooking areas and production of adzes, cutting tools for shaping wood.
+Made up. An imported brick matches clay from pits A and B. [[s06-P74-1]]<br>Possible pits ___ Carrier ___ Stops ___
 
-Separate ornament note from Te Ara. Māori makers shaped moa bone into necklace pendants. What skill might that require?
+At Te Pokohiwi o Kupe, Wairau Bar, separate areas held earth ovens and stone workshops. Local argillite rock appears in adzes, tools for cutting wood.<br>
+Marlborough Museum · paraphrase only.
 
-Department of Conservation, T28/36. North of Okoropunga a later headland pā, a defended settlement, had a bank.
+Separate record. These necklace pendants are moa bone.<br>
+Te Ara · paraphrase only.
 
-Schematic plan, no scale. Approach → || bank || → headland above sea
+A review of dates places fortified pā (defended settlements) later than initial settlement.<br>
+Department of Conservation, Ōtātara study · paraphrase only.
 
-Rangitāne meeting update, 2025. Rangitāne reports seeking management responsibility for more of Te Pokohiwi o Kupe.
+Separate plan. T28/36, headland pā north of Okoropunga. Construction date unknown here.
+
+Approach → || bank || → headland above sea<br>
+Department of Conservation, Wairarapa survey · paraphrase only. Schematic.
+
+Rangitāne reports seeking management responsibility for more of Te Pokohiwi o Kupe.<br>
+Rangitāne, 2025 meeting update · paraphrase only.
+
+Optional start. This account helps answer ___ because ___.
 
 | Maker | Date | Audience | Purpose | Access and limit |
 |---|---|---|---|---|
 | ___ | ___ | ___ | ___ | ___ |
 | ___ | ___ | ___ | ___ | ___ |
 
-Revise your source log. Whose evidence answers a craft question? Whose account addresses care today? Support one purpose. What voice is missing?
+Revise the log. Who can speak about care today?
 
-Notes ____________________________________________________
-
-Evidence ____________________________________________________
+Notes go in your notebook.

@@ -112,12 +112,12 @@ from_day,to_day,what,where,minutes,error,note
 61,62,s03-X61,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
 62,63,s03-X62,Warm-up,5,,Return private cues. Guide the largest C or U group over a third of the class. If neither qualifies the smaller group uses its written contrast here. C goes first on ties.
 63,64,s03-X63,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
-64,65,s03-X64,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
-65,66,s03-X65,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+64,65,s03-X64,Warm-up,5,,Return privately. On the folded calendar use the day 66 opening instead of the day 65 opening.
+65,66,s03-X65,Warm-up,5,,Return privately. On the folded calendar check word clues on day 64 and use this opening for the day 64 return.
 66,67,s03-X66,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
-67,68,s03-X67,Together,5,,Return privately. Use five minutes in Together for attribution.
-68,69,s03-X68,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
-69,70,s03-X69,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+67,68,s03-X67,Warm-up,5,,Return privately. Use five minutes in Warm-up for attribution.
+68,69,s03-X68,Warm-up,5,,Return privately. Use five minutes in Warm-up for the leading priority even for a few readers. Keep role practice separate from the ticket.
+69,70,s03-X69,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group. Use silent written repairs while E69 is owed. Withhold transmission review and feedback from returning readers until the six-minute attempt ends.
 70,71,s03-X70,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
 71,72,s03-X71,Warm-up,5,,Return privately. Correct both claims immediately after collection on day 71.
 72,74,s03-X72,Groups,1,,Return privately. Use the separate five-minute E72 group.
@@ -130,8 +130,8 @@ from_day,to_day,what,where,minutes,error,note
 62,63,Small group 1 from day 62,own,5,,Guide one C or U group. Take the second priority after an opening group or the larger group if neither qualified. Favor C on ties when both are small.
 63,64,Small group 1 from day 63,own,5,,Separate roster for one remaining priority. A B W
 63,64,Small group 2 from day 63,own,5,,Separate roster for one remaining priority. A B W
-64,65,Small group 1 from day 64,own,5,,Separate roster for one remaining priority. E C
-65,66,Small group 1 from day 65,own,5,,Separate roster for one remaining priority. D V
+64,65,Small group 1 from day 64,own,5,,Separate roster for one remaining priority. E C. On the folded calendar use the day 66 group instead.
+65,66,Small group 1 from day 65,own,5,,Separate roster for one remaining priority. D V. On the folded calendar this slot goes to the remaining day 64 group.
 68,69,Small group 1 from day 68,own,5,,Separate roster for one remaining priority. C X
 69,70,Small group 1 from day 69,own,5,,Separate roster for one remaining priority. F G H
 69,70,Small group 2 from day 69,own,5,,Separate roster for one remaining priority. F G H

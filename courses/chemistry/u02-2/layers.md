@@ -8,6 +8,8 @@ credit: ours
 
 # Layer frames
 
+Graphite can leave a mark on paper yet remain solid. What does your liquid drawing leave unexplained?
+
 Invented for practice.
 
 
@@ -22,4 +24,4 @@ Invented for practice.
        center                    centers
 ~~~
 
-Cover the second frame. Predict a possible shift. Trace one connected sheet through both views. Compare frames 3 and 4. Add arrows to show how a further squeeze would be opposed.
+Predict a possible shift using frame one alone. Trace one connected sheet through both views. Compare frames 3 and 4. Add arrows to show how a further squeeze would be opposed.
