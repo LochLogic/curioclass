@@ -31,7 +31,7 @@ Progression reads (v4, 2026-12-01): progression-reads.txt (lines v1, v2, ...) ru
 every other read, since a progression fault ripples into scopes, unit plans and days. Its kinds: "progx <subject>"
 (a cross-grade read of the whole subject, PROG_X; advisory, it stamps nothing: its footer is context-hashes, which
 `stamp.py accept` refuses) and "prog <subject> <grade>" or "prog <subject> K,1,2" (a grade or grade band, PROG_GRADE;
-a PASS stamps each grade's node). prog lines left in golive-reads.txt and plan-reads.txt are skipped (their numbers
+a PASS stamps each grade's node), or "prog arts-and-music mu" (one arts strand, every stage). prog lines left in golive-reads.txt and plan-reads.txt are skipped (their numbers
 stay put). --only progression starts instances that take only progression lines; --only other, every line but those.
 Auto re-read (2026-12-03): a progression pool queues the re-read of every merged fix PR its checkout holds (rereads.py,
 beside this file; never a line that passed on the same text), and --loop HOURS keeps it syncing and reading such
@@ -388,6 +388,12 @@ def stamp_line(line):
     return json.loads(p.stdout)
 
 
+def slice_words(row):
+    """What a prog line reads, for the prompt's "grade ... rows": its grades, or in arts a whole strand."""
+    g = row[2].replace(',', ', ')
+    return 'K to high school, strand %s,' % g if row[1] == 'arts-and-music' else g
+
+
 def prog_prompt(row, line, report, before, files):
     subj = row[1]
     stems = [Path(f).stem for f in files]
@@ -395,7 +401,7 @@ def prog_prompt(row, line, report, before, files):
                       if (ROOT / 'data' / 'progressions' / (st + x)).exists()) or 'none beside it'
     lens = PROG_LENS.get(subj, subj)
     ctx = dict(lens=lens, notes=notes, files_arg=' '.join(stems), subject=subj,
-               grades='all' if row[0] == 'progx' else row[2].replace(',', ', '))
+               grades='all' if row[0] == 'progx' else slice_words(row))
     checks = (PROG_X if row[0] == 'progx' else PROG_GRADE).format(**ctx)
     tail = PROG_TAIL.format(report=report.relative_to(ROOT), line=line)
     return PLAN_PROMPT.format(root=ROOT, report=report.relative_to(ROOT), line=line,
@@ -448,7 +454,7 @@ def run_plan(n, row):
                 notes = ', '.join('data/progressions/%s%s' % (st, x) for st in stems for x in ('-edges.md', '-excluded.csv')
                                   if (ROOT / 'data' / 'progressions' / (st + x)).exists()) or 'none beside it'
                 checks = DELTA.format(lens=PROG_LENS.get(subj, subj), notes=notes, files_arg=' '.join(stems), subject=subj,
-                                      grades=row[2].replace(',', ', '), changed=d['changed'], hop=d['hop'],
+                                      grades=slice_words(row), changed=d['changed'], hop=d['hop'],
                                       findings=d['findings'].replace('{', '{{').replace('}', '}}'))
                 checks = checks.replace('{{', '{').replace('}}', '}')
                 prompt = PLAN_PROMPT.format(root=ROOT, report=report.relative_to(ROOT), line=line,
@@ -795,7 +801,10 @@ def main():
         hf = HERE / 'hold.txt'
         held = set(t for ln in hf.read_text(encoding='utf-8-sig').splitlines()
                    for t in ln.split('#')[0].split()) if hf.exists() else set()
-        return [(n, r) for n, r in lines if n not in held]
+        # a line that names a retired course (data/plans/retired-courses.csv) has no files left to read
+        rf = ROOT / 'data' / 'plans' / 'retired-courses.csv'
+        gone = {r.split(',')[0] for r in rf.read_text(encoding='utf-8').splitlines()[1:]} if rf.exists() else set()
+        return [(n, r) for n, r in lines if n not in held and not gone & set(r)]
 
     while True:
         if (HERE / 'STOP').exists() or (HERE / 'STOPPED.txt').exists():
