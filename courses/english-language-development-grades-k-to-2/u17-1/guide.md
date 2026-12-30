@@ -3,7 +3,7 @@ piece: record
 course: english-language-development-grades-k-to-2
 unit: 17.1
 stretch: 17
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Teacher only. Hide examples. Mark reply and choice from the same turn.
 ---
@@ -27,7 +27,7 @@ Use the day's exact directions. Mark clear meaning and form. At 1 and 2 take wor
 
 Keep the quiet table in sight. Seat one child at a time out of earshot. Use the same spoken directions at home and on restart. At levels 5 and 6 say “Compare the two strips” before 1, “Use both tries” before 3 and “Use two test details” before 2, 4 and 5. No added reply question.
 
-Prepare one familiar picture set and blank paper per folder on 397. Model the switch to silent drawing in place of the extra partner exchange, or in the last rehearsal turn if short. On 398 and 399 remind children during distribution. Finish or check the label first. Cover it. Take one picture at a time for five minutes each. Spend two drawing both observations, two drawing the link and one tracing back to check. On 398 draw the two bridge dips for a flat crossing, wood and rubber for a hard surface, two strips for a round edge, then the floating bag and reach. On 399 draw fabric and plastic for less sag, stone and rubber for a hollow, the straight strip for a rail and the drum motion for sound. Check with the picture. Reverse the order and draw the competing choice with the detail against it if time remains. Keep assessment papers closed. Resume where interrupted.
+On 379 model and practice the silent drawing routine with Bridge. Before 397 place the familiar pictures and blank paper in each folder. On 398 and 399 remind children during distribution. Finish or check the label first. Cover it. Take one picture at a time for five minutes each. Spend two drawing both observations, two drawing the link and one tracing back to check. On 398 draw the two bridge dips for a flat crossing, wood and rubber for a hard surface, two strips for a round edge, then the floating bag and reach. On 399 draw fabric and plastic for less sag, stone and rubber for a hollow, the straight strip for a rail and the drum motion for sound. Check with the picture. Reverse the order and draw the competing choice with the detail against it if time remains. Keep assessment papers closed. Resume where interrupted.
 
 Use drawing, signing or independent communication boards where suitable. For exact dictation, a repeat or extra time reserve individual two-minute units in advance. On 397 to 399 each extra two minutes displaces one visit. Book that visit with its original record in the 399 reserve. For dictation on 1 or 2 let that child hear the common text, then go directly to the screened seat before partner sharing. Defer all paired verdicts until secure. Others start silent work. Take each response verbatim in a separate two-minute unit, rereading the record as needed. Until secure keep that pair out of the verdict exchange. Use the deferred 90 seconds for both voices after the last owed verdict is covered. Start 5 after this exchange. Move one visit per two minutes used to the reserve. Take 5 separately during label work. For ordinary paper exits use the separate reservations in Language record.
 

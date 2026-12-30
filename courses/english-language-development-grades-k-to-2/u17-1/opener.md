@@ -3,7 +3,7 @@ piece: opener
 course: english-language-development-grades-k-to-2
 unit: 17.1
 stretch: 17
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Teacher copy. Allow eight minutes for daily preparation.
 ---
@@ -19,28 +19,26 @@ In ten trios rotate tell, answer, retell. Give each voice 45 seconds and allow 4
 
 At home take the other turns and write the child's words. At school screen the next record until its turn. Share no feedback until linked work is complete.
 
-**Evidence.** Hear six different children for 45 seconds each during Partners through 396. On 387 take six exact orders instead. On 393 hear two practice voices and four edits. On 394 hear six judgments instead. On 397 to 399 log private visits. Leave unheard speech blank.
+**Evidence.** Hear six different children for 45 seconds each during Partners through 396, including the retry or parallel exchange. On 380 split six between retrieval and practice. On 387 take six exact orders instead. On 393 hear two practice voices and four edits. On 394 hear six judgments instead. Short clocks override samples. On 397 to 399 log private visits. Leave unheard speech blank.
 
 Before a partner speaks, each child whispers an answer alone behind a folder and locks the whole meaning with marks or a communication board, including the link or reason. Hold or cover the original unchanged. Use only that evidence and privately heard first answers for individual judgments. All subsequent exchanges on the same case are rehearsal. Scan each class signal for 90 seconds, three seconds each. On ordinary spoken exits use one minute for prompt and private answer, 90 seconds to scan and 90 for paired telling. Spend spare time on echoes or filing. See the exceptions below. Collect paper exits except the child's self-check.
 
-Use the first minute for the return and recall, two to model and two for a changed try. Take the class above a third, otherwise a small group in the same slot. On 380 use On your own. On 381 to 396 keep the first repair in Warm-up even for a few. After 385, 389, 393 and 395 keep two slots. On 386, 390, 394 and 396 take B, D, J and A respectively at opening and only H, B, C and C respectively during independent work. The opening model and retry carry the three-minute return. Other pairs retrieve the opening picture, trade the two forms or answer with a result, switch pictures and repeat, checking against the raw record in the final 30 seconds. On 397 cue before visits and keep full repair for 400. Use Language record for dictation and the Conference key for visits.
+For a first repair use one minute for the return and recall, two to model and two for a changed try. Keep it in Warm-up on 381 to 396 even for a few. On 386, 390, 394 and 396 this is B, D, J and A respectively. The model and retry carry the opening return. Other pairs trade the two opening forms or reply with a result, switch pictures and repeat, checking the record in the last 30 seconds. Take the class above a third. Otherwise take a small group in the same slot.
+
+For E on 380 and the separate H, B, C and C on 386, 390, 394 and 396, use three guided minutes in Partners and two alone. Take the guided turn after the retry and before new talk, except on 380 after land and on short 396 before visits. Pairs show the cue for one minute. Model for 30 seconds and coach two 45-second turns. Without a miss trade the same picture links. During those three minutes other trios name the job, give a result and relay it on the practice picture, then switch and check. In the first two minutes alone draw the changed answer privately on the board back. Others start the day’s drawing. Everyone then works alone on the new case. On 397 cue before visits and keep full repair for 400. Use Language record for dictation and the Conference key for visits.
 
 For second tries and calendar changes see Language record. Copy its roster three times and its teaching notes once.
 
 ## Twenty-minute periods
 
-Use these replacement clocks. Put folders and covered views in place beforehand. Count passing and covering in the transitions. Keep all dated withdrawals. Omit Another try, extra echoes and duplicate demonstrations. In five-minute openings use one minute for folder and question, two for modeling and two for response and change of picture. The last three include the return. For a 90-second second try use its case in place of the first exchange. In Together use the first minute for the essential contrast, 90 seconds for all 30 boards and the balance for correction. In shorter blocks use the stated split. In Partners count second tries inside the exchange. Use three 45-second voices, then switch or check. In 90-second exchanges use two turns and relay during the opening retry instead. Hear only the turns that fit. In five minutes alone do the new drawing, or the booked repair instead. On short spoken exits have everyone speak softly alone behind folders and lock meaning in marks before any rehearsal. Leave unheard language blank. Always scan for 90 seconds.
+Use the short-clock rules in Language record. Check extra time before booking a repair.
 
 | Days | Replacement minutes in order |
 |---|---|
-| 379 | 4 opening including folder, 5 Together including property preview, 3 Partners, 5 alone, 3 exit (1 case and private question, 1½ scan, ½ file). |
-| 380 | 10 retrieval unchanged with the trio relay in the last round, 2½ land chain (45 seconds contrast, 90 boards, 15 replay), 5 alone including E, 2½ cliff exit (1 prompt and private telling, 1½ scan). Replace the separate land exchange with tracing the shared chain during the contrast. |
-| 381 to 384, 388, 389, 392 | 5 opening, 3 Together (one take-apart and rebuild on 381), 3 Partners, 5 alone, 4 exit (1 record and answer, 1½ scan, 1½ paired rehearsal). On 388 put the vote in the first 90 seconds and the test in the second. On Fluency days take two rounds of 90 seconds, exchanging roles at the midpoint. |
-| 385, 386, 391 | 5 opening, 4 Together with one rebuild, 3 Partners, 5 alone, 3 paper exit (45 seconds to give record, 1¾ minutes to mark or sketch, 30 seconds to stack). |
-| 387 | 5 opening including relay, 2½ Together (45 seconds model, 90 boards, 15 correction), 1½ Partners (two 45-second card rounds), 5 alone, 6 exit. After four minutes on the floor drawing, give the case and take a private mark in the last solo minute. Count the first silent wet or dry comparison during rotation as the last 45 seconds alone for everyone. Keep all six dictations and the separate scan. |
-| 390 | 5 opening including relay, 2½ Together (45 seconds contrast, 90 boards, 15 correction), 1½ partner argument, 8 alone including the three-minute cover chart, 3 exit (1 private response, 1½ scan, ½ file). |
-| 393 | 5 opening, 2½ Together (45 seconds point and hide, 90 boards, 15 correction), 2½ shared label with relay, 5 alone, 5 exit. Use 30 seconds for the job, 45 for independent commitment, 90 for both voices, 90 for the label, 30 to mark and explain the edit privately and 15 to stack. Check both marks on the collected work. Hear one short edit only. |
-| 394 | 5 opening, 2½ Together (45 seconds contrast, 90 boards, 15 correction), 2½ Partners including 30 seconds for icons and paper after two voices with relay, 5 alone, 5 exit. Give 30 seconds for the job, 75 for a private claim, 15 to judge, 90 for two explanations and 90 to scan. Keep slips. |
-| 395 | 5 opening, 2 Together (20 seconds to trace the two heights, 90 boards, 10 correction), 3 Partners, 10 exit unchanged. Use the eight minutes of individual writing as the independent block. Omit the extra practice sketch. |
+| 379 | 4 opening, 5 Together (2 for vocabulary and example, 1½ boards, ½ correction, 1 silent routine), 3 Partners, 5 alone rehearsing the routine, 3 exit (1 private question, 1½ scan, ½ file). |
+| 380 | 10 retrieval unchanged including relay, 2 Together on hill and step, 1½ in pairs after the scan (one explains each event with pace and clue), 4 alone on the practice strip, 1 to hear the cliff record and lock the private answer, 1½ to scan all 30 answers propped behind folders while children independently sketch the cliff sequence on separate paper. Keep original answers unchanged. With E protect 3 extra guided minutes after the land exchange. Use two of the four practice minutes for the cover job and two for land. Drawing alone totals 5½ minutes. |
+| 381 to 384, 389, 392 | 5 opening, 3 Together (one take-apart and rebuild on 381), 1½ retry, 3 Partners, 5 alone, 2½ exit. Use two 90-second rounds on Fluency days, a trio and 45 seconds to check otherwise. |
+| 388 | 5 opening, 2½ Together, 1½ towel retry, 1½ vote, ½ model and switch, 1½ test reply, 5 alone, 2½ exit. |
+| 385, 386, 391 | 5 opening, 3 Together with one rebuild, 1½ retry, 2½ Partners (trio and 15 seconds to check), 5 alone, 3 paper exit (45 seconds to read, 105 to draw, 30 to stack). On 386 with H use 3 opening if B is clear, insert 3 guided minutes after the retry and use 2½ Together and 2½ exit (45 read, 90 draw, 15 stack). If B also needs repair protect 2 extra minutes for the full opening, or ½ extra without the retry. |
 
-For 396 to 400, the short year and late science see the continuation in Language record.
+Continue with 387, 390 and 393 to 400 in Language record. See its short year and late science routes.
