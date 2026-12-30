@@ -688,3 +688,7 @@ s05-P59d,The invitation approved a boycott.,,,x,Other error. Give a private cue.
 s05-P60b,The 1929 crash caused the revolutions.,,,AB,Use only for this misconception.
 s05-P60d,The request proves fighting stopped.,,,x,Other error. Give a private cue.
 s05-P60e,The 1922 union triggered the 1917 mutiny.,,,x,Other error. Give a private cue.
+s05-P61b,Private selling ended one-party rule.,,,B,Use only for this misconception.
+s05-P61i,The union already existed because it formed in 1917.,,,I,Use only for this misconception.
+s05-P62t,The decline proves people stopped buying.,,,x,Other error. Give a private cue.
+s05-P63ad,Falling prices mean nobody lost income.,,,AD,Use only for this misconception.
