@@ -40,11 +40,12 @@ People met by trade, by moving, by learning and by force. Silk went from Han Chi
 - **Living peoples.** The San, Khoekhoe and Twa live today, and so do the Uyghur people. Use the present tense. The Twa also call themselves Batwa.
 - **“Bantu”** names a family of languages. Say “people who spoke Bantu languages.” South Africa’s apartheid government used the word as a label for Black people, and it can hurt.
 - **If a moment is hard.** To a joke about people who were sold, say, “These were people. We do not joke about it,” and go on. To a remark about a people or newcomers, say, “We do not say that about anyone here.” A student who is upset may stop, or step out.
+- **A way out.** On days 2 and 3, say first that anyone may skip a part or step out.
 - **We do not add it up.** A gain for one person does not cancel what was done to another.
 
 ## What to know
 
-- **Begram, the day 1 opening.** A French team found the two walled-up rooms in 1937 and 1939. Most of the objects were probably made from the first century to the early second. Scholars disagree about when the doors were closed. The guesses run from about 100 to the early 300s. They also disagree about the owner, and about where some of the ivory was carved. The finds were shared between a museum in Paris and the National Museum of Afghanistan in Kabul. Most of Kabul’s Begram ivories were stolen during the war of 1992 to 1994. Twenty carvings went back in 2012. Some students may know Afghanistan.
+- **Begram, the day 1 opening.** A French team found the two walled-up rooms in 1937 and 1939. Scholars disagree about when the doors were closed. They also disagree about the owner, and about where some of the ivory was carved. The finds were shared between a museum in Paris and the National Museum of Afghanistan in Kabul. Most of Kabul’s Begram ivories were stolen during the war of 1992 to 1994. Twenty carvings went back in 2012. Some students may know Afghanistan.
 - **Palmyra** is called Tadmur in Syria. Tens of thousands of people lived in the town in 2015. That year the armed group ISIS murdered Khaled al-Asaad, who had cared for the ruins for forty years, and destroyed temples. Many families were forced out. A student may know this. Ask nothing.
 - **Who is writing.** Most of what we read about the Xiongnu was written by the Han, who were often at war with them. Say “the Han history says” that Parthia blocked the road. We have read no Parthian answer.
 - **The envoys of 166** were said to be from Rome. Nobody can prove it.
@@ -61,7 +62,7 @@ The counts are planned and not yet tried. If you run over, stop until the next e
 - Sort exits into three piles: has it, nearly, not yet. Put one error letter on the ticket when the key gives one.
 - Keep a class list with a column for each day. Write a tick, a dot or the letter.
 - Exits go back the next day. The first half of the readiness check goes back on day 2. Questions 3 and 4 are taught on day 6, so note those names before you hand it back.
-- Practice pages stay with students. Read the answers aloud from the [teacher key](key.md) when most have finished.
+- Practice pages stay with students. Say the answers aloud from the [teacher key](key.md) when most have finished.
 
 | Day | In class | After class: tickets times seconds | Minutes after class |
 |---|---|---|---|
@@ -71,7 +72,7 @@ The counts are planned and not yet tried. If you run over, stop until the next e
 | 4 | a tick for each question started | 28 exits x 30 | 14 |
 | 5 | none | 28 exits x 25 | 12 |
 
-If more than a third of the class missed an item, do the Second try case with everyone, and leave out the part named in drop_first.
+If more than eight students are nearly or not yet, counted together, do the Second try case with everyone in the group’s five minutes. Everyone then does the group’s shorter work.
 
 ## The errors to expect
 
