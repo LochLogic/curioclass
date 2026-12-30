@@ -15,6 +15,12 @@ Pass papers by row. Fifteen pairs work at once, one minute each way or exchange 
 
 On 68 use item 2 for a broken seam or bearing and item 8 for scale. For an omitted label match the place on Pacific view during the contrast and assign item 2. On 69 use item 2 for the government symbol, direction or grid and item 7 for political categories. For missing text additions give the item 2 locations in a sentence. On 70 use item 2 for totals, item 6 for dryland water or item 7 for a missing cause or a claim that land decides everything. Keep thirteen independent minutes. Hold the day 75 retry for Groups on day 77.
 
+## Content notes
+
+Day 67 uses words from a Torres Strait Islander authority. Speak of Aboriginal, Torres Strait Islander and Pacific peoples in the present tense. Anyone may pause or answer in writing later that day.
+
+Never ask or look to an Aboriginal, Torres Strait Islander, Pacific Islander or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## One older cue, days 69 to 72
 
 Keep this page with the private Oceania evidence record through day 72. A second miss or a marked makeup gets one fresh case by letter. The two routes concern the same older slip, so give only one case. For a complete makeup have the writer confirm a strength on the corresponding case. For a missing place name use the first thirty seconds to restore it from Pacific view, then one minute for A. Use G for missing text or direction. At home give the adult this page through 72. After a second miss use two minutes of the eight-minute review for the matching case and its check. Keep six minutes for the current cue, retrieval and retry.

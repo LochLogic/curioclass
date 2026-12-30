@@ -11,7 +11,9 @@ credit: ours
 
 **11B • Jack Rakove, 2005.** Rakove asks what the constitutional debates record. He reports no significant references there to the Confederacy. He also points to European examples available to the founders.
 
-Curio Class summaries of two interpretations. Reference only.
+**11C • Haudenosaunee Confederacy, Influence on Democracy.** The Confederacy holds that its example influenced the Constitution. It points to Franklin’s time at treaty councils and to the 1754 Albany plan. It notes that many debate the claim.
+
+Curio Class summaries. Reference only.
 
 | Account | Observed detail and interpretation |
 |---|---|

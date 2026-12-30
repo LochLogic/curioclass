@@ -15,7 +15,7 @@ Choose the higher point from -6.7 and -6.9.
 
 _________________________________________________________
 
-Mark a 29-dollar credit.
+Say what zero means on a balance strip. Then mark a 29-dollar credit.
 
 _________________________________________________________
 

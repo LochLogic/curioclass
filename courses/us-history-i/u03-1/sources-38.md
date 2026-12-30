@@ -28,11 +28,11 @@ credit: Curio Class originals and summaries. Rights and sources below.
 **Overlapping account.** Another wave of forced removal from Mississippi to Indian Territory came in 1845 to 1854. Some families remained in Mississippi.  
 *Oklahoma education department, Choctaw tribal guide. Paraphrase only.*
 
-**Chickasaw Nation.** In 1837 the Nation secured settlement rights in a district within Choctaw territory. Most Chickasaw people moved to Indian Territory between 1837 and 1851.  
+**Chickasaw Nation.** Under the US Removal Act, the Nation was forced from its homeland. In 1837 it secured settlement rights in a district within Choctaw territory. Most Chickasaw people moved to Indian Territory between 1837 and 1851.  
 *Chickasaw Nation, Removal. Paraphrase only.*
 
-**Seminole Nation of Oklahoma.** Removal from Florida to Indian Territory followed the 1832 treaty.  
-*Seminole Nation of Oklahoma, Our Story. Paraphrase only.*
+**Seminole Nation of Oklahoma.** After the 1832 treaty, the US military forced many Seminole people from Florida to Indian Territory. Some fought and stayed. The Seminole Tribe of Florida governs there today.  
+*Seminole Nation of Oklahoma, Our Story, and Seminole Tribe of Florida, Introduction. Paraphrases only.*
 
 During armed resistance, Black Seminole leader John Horse negotiated with US forces. He moved west in 1842.  
 *Oklahoma Historical Society, John Horse. Paraphrase only.*

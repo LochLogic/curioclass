@@ -13,7 +13,7 @@ Match one strip to the missed step. Accept equivalent reasons. Use the same met,
 
 - 1 or 2. The class put the jug in sight. Gardeners might remember to drink. Accept a plausible change tied to the placement.
 - 3. Corn tortillas are grains and can supply energy.
-- 4. B has two grams added per cup compared with six in A.
+- 4. B has three grams added per cup compared with nine in A, so B has less.
 - 5. Nicotine can make Sam want another cigarette and make it hard to stop.
 - 6. Ask an adult to move the group away from the smoke so people breathe less of it.
 - 7. Any supported choice works. A pear can supply fiber for digestion. Judge the reason only.

@@ -16,6 +16,8 @@ teacher_note: Read the historical lines and glosses aloud. Keep source copies av
 
 **Oneida Indian Nation • About Us.** The Nation supported the Americans during the Revolution. It governs itself today. Sovereignty means a nation’s right to govern itself. Original summary of the Nation’s account. No nation speaks for another.
 
+**National Park Service • The Six Nations.** Haudenosaunee nations chose different sides. Most backed Britain, partly because they hoped to keep their lands. Public domain, summarized.
+
 **Jefferson’s draft and Congress’s final text • 1776.** Jefferson blamed the king for keeping the slave trade open. That passage disappeared. Public domain, paraphrased.
 
 **Context.** Colonists participated in the slave trade. Most women lacked voting rights. In New Jersey some women who owned property could vote. Marriage could put a woman’s property under her husband’s control. Original summary from Colonial Society and When Women Lost the Vote.

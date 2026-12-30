@@ -106,7 +106,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Second try sheets
 
-**Second try 2.** A: the dance is exchange of ideas, because a skill passed on; the captain’s rule is conquest, because control was taken by force. Moving: Group 1 is migration, and the council of Marn is still in control. Group 2 is colonization, and the queen claims control.
+**Second try 2.** A: the medicine is exchange of ideas, because a skill passed on; the riders’ attack is conquest, because control was taken by force. Moving: Group 1 is migration, and the villages of Marn are still in control. Group 2 is colonization, and Dray is in control; the people of Marn lost their fields.
 
 **Second try 3.** A: trade. The farmer gives olives and gets lamps, and both agree. The fee is not conquest, because no one took control by force. H: the ferry owner gained coins, or the traders got over the river. The rower lost his sleep or his pay.
 

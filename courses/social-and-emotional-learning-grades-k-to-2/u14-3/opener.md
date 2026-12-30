@@ -2,7 +2,7 @@
 piece: opener
 course: social-and-emotional-learning-grades-k-to-2
 unit: 14.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Keep going and have a say
@@ -11,7 +11,7 @@ Use the notched puzzle, shell and vote pictures, trial chart, pencils and slips.
 
 Screen the watched cards. Give pairs different views in two silent 45-second windows per round. Observe two pairs together per round for six rounds on 145, then three pairs in one round on 146. Wait for all related responses before feedback. Supply two slips, then a two-sided page and scrap. On 147 use the booth foldouts, retry slips, self-check and note. Restore only the missed step before a fresh private try. Each opening starts with the familiar calm pause and a tool chosen privately during settling. Keep assessment cards and models hidden.
 
-Say “These stories are made up.” Only adults voice pressure or upset. Ask about characters alone. Never rate feelings or conduct or ask about home or culture. Children may pass, point, sign, use any language or direct a figure privately. Offer seated counting and clear space. For harm or risk, listen privately without probing or promising secrecy. Say who helps next. Follow the school reporting route and involve the counselor. At home use local protection or emergency help as needed.
+Say “These stories are made up. You can always tell a grown-up you trust.” Only adults voice pressure or upset. Ask about characters alone. Never rate feelings or conduct or ask about home or culture. Children may pass, point, sign, use any language or direct a figure privately. Offer seated counting and clear space. For harm or risk, listen privately without probing or promising secrecy. Say who helps next. Follow the school reporting route and involve the counselor. At home use local protection or emergency help as needed.
 
 Read aloud. Pause before replying to a mix-up yourself. Model, trade roles in 15 pairs, then hide models for individual work. Allow 45 seconds per contribution. Use the talk turn card during coached practice only. At home trade roles with one child and ask aloud. Project practice only. Allow ten minutes before 143, eight before 144 and ten each before 145 to 147. Weekly 146 needs 15 before class and ten more after marking to prepare supervised returns. Set out numbered folders face down. Give unfinished work its full time privately at the next work period before feedback. Allow 45 seconds per unclear mark then while others work in sight.
 

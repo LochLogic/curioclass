@@ -19,9 +19,24 @@ Proposed paraphrase for checking. Vaccination cures polio. Check the distinction
 
 ## Partners
 
-Use the source page to locate the problem in one practice note.
+Write both notes. Put the matching number beside each. Complete both credits with the actual access date.
 
-1. H1 quotation to check. “There is no cure for polio but it can be prevented.”
-2. G5 citation to check. Centers for Disease Control and Prevention, About Polio in the United States, May 9, 2024, accessed today.
+H1 ____________________________________________________
 
-Correction and location ____________________________________
+________________________________________________________
+
+[2] Centers for Disease Control and Prevention, __________________________,
+
+July 9, 2024, https://www.cdc.gov/polio/vaccines/index.html, accessed __________.
+
+G5 ____________________________________________________
+
+________________________________________________________
+
+________________________________________________________
+
+[3] Centers for Disease Control and Prevention, About Polio in the United States,
+
+May 9, 2024, ________________________________________, accessed __________.
+
+Check your partner’s words, numbers and credits against both sources.

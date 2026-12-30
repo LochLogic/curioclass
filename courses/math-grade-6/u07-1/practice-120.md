@@ -9,11 +9,15 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Mark four degrees above and below zero on this Celsius thermometer.
+[[s07-P120-4]] During the scan, write why and redraw with labels on scrap. Lift only when called.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="225" viewBox="0 0 100 225"><line x1="65" y1="200.0" x2="65" y2="20.0" stroke="#222" stroke-width="2"/><line x1="60" y1="200.0" x2="70" y2="200.0" stroke="#222" stroke-width="1"/><line x1="60" y1="182.0" x2="70" y2="182.0" stroke="#222" stroke-width="1"/><line x1="60" y1="164.0" x2="70" y2="164.0" stroke="#222" stroke-width="1"/><line x1="60" y1="146.0" x2="70" y2="146.0" stroke="#222" stroke-width="1"/><line x1="60" y1="128.0" x2="70" y2="128.0" stroke="#222" stroke-width="1"/><line x1="56" y1="110.0" x2="74" y2="110.0" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="5" y="115.0">0</text><line x1="56" y1="92.0" x2="74" y2="92.0" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="5" y="97.0">1</text><line x1="60" y1="74.0" x2="70" y2="74.0" stroke="#222" stroke-width="1"/><line x1="60" y1="56.0" x2="70" y2="56.0" stroke="#222" stroke-width="1"/><line x1="60" y1="38.0" x2="70" y2="38.0" stroke="#222" stroke-width="1"/><line x1="60" y1="20.0" x2="70" y2="20.0" stroke="#222" stroke-width="1"/></svg>
 
-Read each dot. Label units and explain what each zero means.
+Invented for practice. Without a repair, label units and count spaces from zero, then continue.
+
+[[s07-P120-9]]
+
+From ___ I go ___ units toward ___.
 
 Degrees Celsius
 
@@ -30,3 +34,5 @@ _________________________________________________________
 My reason
 
 _________________________________________________________
+
+**Finished?** Use scrap. [[s07-P120-11]]

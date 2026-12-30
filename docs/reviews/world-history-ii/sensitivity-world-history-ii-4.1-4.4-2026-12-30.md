@@ -47,7 +47,7 @@ one side of a debate. Survivors with no life before. Colonial service told as if
 6. **d046.md Teach, African carriers and force.** African service was told through soldiers alone, with no hint that anyone was compelled. Added: "Say that armies in East Africa relied on African carriers, some of them forced to serve. About 100,000 carriers and camp followers died on both sides."
 7. **sources-51.md, Balfour strip.** "Non-Jewish communities" never said who they were. The day's teacher line does, but the home route does not carry it. Added: "It did not name Palestinian Arabs, the majority."
 
-Sources added: 46H, 46I, 48H, 48I, 48J, 48K, 51H. No stem, key, code or minute changed, so no blind key read is owed.
+Sources added: 46H, 46I, 48I, 48J, 48K, 48L, 51I. No stem, key, code or minute changed, so no blind key read is owed.
 
 ## SOFT, not changed
 
