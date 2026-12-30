@@ -7,23 +7,25 @@ credit: ours
 ---
 # My discussion record
 
-My prepared claim and location  
+Prepared claim and location  
 ______________________________________________
 
-Listening rule, role and deadline  
+Listening rule, role, deadline  
 ______________________________________________
 
-My question for more detail  
+Question inviting detail  
 ______________________________________________
 
-My reply to a partner  
+Reply to partner  
 ______________________________________________
 
-New evidence and its location  
+New evidence and location  
 ______________________________________________
 
-My decision and reason  
+Decision and reason  
 ______________________________________________
 
-Progress at the deadline  
+Deadline progress  
 ______________________________________________
+
+**Day 77.** Revisit your role, deadline and decision. Choose one improvement.
