@@ -19,7 +19,9 @@ Name _____________________ • Write longer answers in your notebook.
 
 **Invented letter.** A ruler writes, “I closed the gate for safety.” A later log records the closure. A historian attributes the decision entirely to fear.
 
-**Margaret MacMillan • interview, December 29, 2002.** French and British accounts differ on whether a conversation about Mosul took place. Of the conversation she says “there's no direct record of it.” Mosul was among the places under dispute.
+**Invented agreement.** “Both towns shall send well inspectors each spring.” A reporter claims the towns planned inspections and made the wells safer.
+
+**Margaret MacMillan • interview broadcast December 29, 2002.** French and British accounts differ on whether a conversation about Mosul took place. Of the conversation she says “there's no direct record of it.” Mosul was among the places under dispute.
 
 **Rankin and Weise • World History Since 1500, 2022, League discussion, CC BY 4.0, adapted.** The League was intended to help prevent war through cooperation.
 

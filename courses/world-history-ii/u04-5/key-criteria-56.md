@@ -11,7 +11,7 @@ Private until all work is collected. Mark each feature separately.
 
 **3a** Describe two losses and connect them to a recovery problem.
 
-Broken machinery cut output and rail gaps blocked deliveries. Repairs needed capital while sales were falling.
+Broken machinery cut output and rail gaps blocked deliveries. Repairing machinery and track required money while interrupted production could reduce income.
 
 **3b** Explain the label through wartime losses and surviving writers’ disillusionment.
 

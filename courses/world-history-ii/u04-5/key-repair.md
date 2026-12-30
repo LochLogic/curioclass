@@ -7,7 +7,13 @@ credit: ours
 ---
 # Repair bank | 58
 
-Teacher copy. During day 57 marking, copy just one assigned line with its evidence onto the private return or attach a cut copy. Select the matching branch. Keep other entries private. Use the original question and records beside it. For secure work, test a tentative judgment with the matching line. Preserve the score.
+Teacher copy. During day 57 marking, copy one priority line with its evidence onto the private return or attach a cut copy. Select the matching branch. Keep other entries private. Use the original question and records beside it. For secure work, test a tentative judgment with the matching line. Preserve the score.
+
+Also attach each applicable E56 contrast below, even with a different priority. Substitute this one private retry for tracing another original detail in the second comparison. Give two minutes per cue, or four for one, then one to verify. Recheck any persistent gap in the five individual correction minutes.
+
+**E56 Q.** Against inevitable conflict, contrast carrying out a board decision with ignoring it. Link a possible choice to risk.
+
+**E56 P.** Contrast permission to extract with evidence of recovery. Name a downstream measurement and what change would count as evidence.
 
 **A • Causes.** Test automatic war. Mark armed rivalry, the Sarajevo assassination and a government’s decision to mobilize. Separate pressure, trigger and choice.
 
@@ -51,9 +57,9 @@ Teacher copy. During day 57 marking, copy just one assigned line with its eviden
 
 **O • Boundaries.** Compare Jerusalem in two keys. In 1916 brown meant proposed international administration. In 1922 P meant British administration of Palestine. Distinguish the 1917 Balfour declaration about a Jewish national home and safeguards from a border decision.
 
-**P • Damage.** Compare compensation under article 45 with Kennedy’s evidence of rebuilding by spring 1920. Use later land surveys to test recovery. For E56 seek downstream measurements before inferring repair.
+**P • Damage.** Compare compensation under article 45 with Kennedy’s evidence of rebuilding by spring 1920. Use later land surveys to test recovery.
 
-**Q • Choices.** Challenge inevitable war. Contrast submitting a dispute to arbitration with refusing to cooperate. For E56 compare acting on a water board decision with ignoring it.
+**Q • Choices.** Challenge inevitable war. Contrast submitting a dispute to arbitration with refusing to cooperate.
 
 **R • Terrain.** Compare steep slopes above the landing at Gallipoli in 1915 with muddy Somme trenches in 1916. Explain how exposure could differ.
 

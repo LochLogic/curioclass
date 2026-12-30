@@ -37,7 +37,7 @@ ___________________________________________________
 
 ____________ / ____________ / ____________
 
-**3d** October 1923 • first presidential election (Turkish Culture Ministry). November 1928 • alphabet law published (Hacettepe study). Invented school notice • New lettering required.
+**3d** October 1923 • first presidential election (Turkish Culture Ministry). Invented school notice • New lettering required.
 
 [[s04-P56-3d]]
 
@@ -89,7 +89,7 @@ ___________________________________________________
 
 Treaty __________ Register __________ Diary __________
 
-**5d** P3 • MacMillan, 2002, on Stevenson organizing papers: “the record gets a lot better after that”.
+**5d** P3 • In an interview broadcast December 29, 2002, MacMillan said of Stevenson’s work organizing papers, “the record gets a lot better after that”.
 
 [[s04-P56-5d]]
 
