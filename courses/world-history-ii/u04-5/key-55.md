@@ -19,4 +19,4 @@ Keep off student desks. Accept other supported answers. Give the cue before revi
 
 **s04-P55a** A supports eventual independence while B supports continuing outside authority. The different emphases are compatible.
 
-**s04-P55b** Checking each assignment supports the key for intended authority. It gives no evidence of residents’ views.
+**s04-P55b** Checking each assignment supports the key for intended authority. It gives no evidence of residents’ views. Missing voices include Palestinian Arabs and Jews in Palestine. Naming them is extra, never required.
