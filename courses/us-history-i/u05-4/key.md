@@ -13,9 +13,9 @@ Teacher only. Score every part that the item asks for, and nothing more. Give cr
 ## How to mark the unit check
 
 - **2, right.** Every look-for is there. **1, partly right.** One look-for is missing or wrong. **0, not yet.** More are missing.
-- **The evening of day 89.** Read only three places on each paper, about 50 seconds in all. Item 2: are the four events linked, and is slavery the cause, with the election as the trigger? Item 3: is it right about whom the Proclamation reached and left out, and about what Black people did? Item 7: do violence and a federal choice work together?
+- **The evening of day 89.** Score items 2, 3 and 7 in full, 2, 1 or 0, about 90 seconds a paper. For the letter, ask three things. Item 2: are the four events linked, and is slavery the cause, with the election as the trigger? Item 3: is it right about whom the Proclamation reached and left out, and about what Black people did? Item 7: do violence and a federal choice work together?
 - **One letter for the group.** If one place is not right, circle its letter there and write it inside, at the top of side 2. If more than one is not right, take item 7 first, then item 2, then item 3. Essay 2 rests on item 7. If a miss fits no letter, use AD for item 2, C for item 3 and R for item 7. If nothing is wrong, write a dash.
-- **Days 91 and 92.** Mark the rest, about 90 seconds a paper. Look again at the marks that students gave themselves on items 1 and 6.
+- **Days 91 and 92.** Score items 4, 5 and 8, about 90 seconds a paper. Look again at the marks that students gave themselves on items 1 and 6.
 - **Pass mark (our rule, not yet tried).** Items 1 to 8 are worth 16. Ready is 12 or more, with no 0 on items 2, 3 or 7.
 
 | Score | What happens |
@@ -199,7 +199,9 @@ A wrong answer: “I copied the answer from the board.” (error AG)
 
 **Group 1.** The order is Missouri Compromise, 1820; Fugitive Slave Act, 1850; Kansas-Nebraska Act, 1854; fighting in Kansas, from 1855; Dred Scott, 1857; the election of 1860. The trigger is the election. The question that runs through is whether slavery would spread and be protected. A link: “The law of 1854 let settlers vote, so people on both sides rushed to Kansas and fought.”
 
-**Second try 1.** The pledge is the Missouri Compromise. The bill of 1854, the Kansas-Nebraska Act, let settlers vote on slavery where it had been barred. Next came fighting in Kansas, the new Republican Party, or Dred Scott. Look for: the Missouri Compromise; what the bill changed; three events linked; slavery as the cause and the election as the trigger. Good: “The Missouri Compromise had closed that land to slavery. The bill opened it to a vote, so both sides sent settlers, and they fought. The election only set off a conflict that was already 40 years old.” Wrong: “The pledge was to end slavery.”
+**Second try 1.** They feared losing slavery, or its spread into new land. The plan promised that Congress would leave slavery alone south of the line. Accept any true earlier fight over the West, such as Missouri, the law of 1854 and Kansas, or Dred Scott. Look for: the fear for slavery, with words from the plan; the earlier fight, the election and secession linked; slavery as the cause and the election as the trigger. Good: “They were afraid of losing slavery, because the plan says that it ‘shall not be interfered with by Congress.’ The law of 1854 let settlers vote on slavery, so people fought over it in Kansas. Lincoln was against its spread, so when he won, leaders of slave states feared for slavery and left. The election set the time. The fight over slavery was much older.” Wrong: “Lincoln won, so the states left.” (error A)
+
+For you: Crittenden wanted to hold the Union together, and he stayed loyal to it. His plan would have kept millions of people enslaved to do that. Lincoln wrote, “Let there be no compromise on the question of extending slavery,” on December 10, 1860.
 
 **Group 2.** Kentucky, no; a state law or an amendment. Central Georgia, yes; an army, or an escape. New Orleans, no; a state law or an amendment. Near Vicksburg, yes; the army arriving, or an escape. The order is the escape to the fort (1861), Lincoln's letter (1862), then Black men in the army (1863). The people who escaped acted first. A blockade stops cotton going out and supplies coming in. Emancipation takes away workers and gives the other side soldiers.
 
@@ -207,7 +209,9 @@ A wrong answer: “I copied the answer from the board.” (error AG)
 
 **Group 3.** 1873: white supremacists killed Black men at Colfax to take over the parish; the federal government won three convictions. 1876: threats to voters; the Supreme Court threw out the convictions. 1877: the governments of two states were still under threat; Hayes moved the troops from the statehouses. With Source M: 1873, no violence is named, so that box is empty, and Republicans got 2,427 votes in Yazoo County; the notes name no federal choice that year either; 1875, threats and violence kept Black voters away, and no troops came to protect them; 1877, no violence is named, and Hayes moved the troops. An empty box with that reason is right. Changed: troops at the two statehouses, and who governed there. Stayed: the amendments, and some troops at other places.
 
-**Second try 3.** The violence was meant to keep people from their rights, such as voting. In 1871 the president ordered the groups to break up and sent troops. In 1877 the president moved troops away from the statehouse. Violence could be stopped when the federal government acted, and it won when the government stepped back. It cannot show whether the order was obeyed, or how the people under threat saw it. Look for: the purpose of the violence and the choice of 1871; the comparison with 1877; how the two worked together; a limit. Good: “The Klan wanted to scare Black people out of their rights. Grant used his power to stop it. Six years later Hayes took the troops from the statehouse, so the same kind of threat could win. This source does not say if the Klan obeyed.” Wrong: “Grant ended the Klan for good, and then a deal ended Reconstruction.” (error R)
+**Second try 3.** The violence was meant to drive out the elected Republican government and put white supremacists in power. In 1874 the president ordered the men to go home and sent troops, and the governor came back. In 1877 the president moved the troops away from the statehouse, and the Republican government fell. Force failed when the federal government acted, and it won when the government stepped back. The source cannot show what Black voters in Louisiana saw or wanted, or what the men said for themselves. Look for: the purpose of the violence and the choice of 1874; the comparison with 1877; how the two worked together; a limit. Good: “The White League wanted to throw out the Republican government. Grant sent troops, so the governor came back. Three years later Hayes moved the troops away, so the same kind of force could win. This source does not tell what Black voters went through.” Wrong: “Grant ended the violence for good, and then a deal ended Reconstruction.” (error R)
+
+For you: more than 30 people died in the fighting in New Orleans on September 14, 1874. The sheet does not say so, because this second try names no killing.
 
 **Group 4.** Answers come from the student's own essay. Look for a real disagreement, a reason for it, and a claim that says who, where and how far.
 
@@ -245,11 +249,11 @@ A wrong answer: “I added three quotations.” (error I)
 
 ## Day 92
 
-**s05-P92-1.** Records from the time, such as the declarations that seceding states wrote. They give the leaders' own reasons at the moment of choosing, before anyone had lost a war to explain.
+**s05-P92-1.** Records from the time, such as the speech by the Confederate vice president or the Confederate constitution, both from March 1861. They give the leaders' own reasons at the moment of choosing, before anyone had lost a war to explain.
 
 Look for: a record from the time of secession; why it counts for more.
 
-A good answer: “We used what the states wrote in 1861. They said slavery themselves, before they lost and wanted a better story.”
+A good answer: “We used the Confederate constitution from 1861. Its writers protected slavery in it themselves, before they lost and wanted a better story.”
 
 A wrong answer: “The older one is always true.”
 

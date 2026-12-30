@@ -114,4 +114,4 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **Second try 19.** N: “All three keep the promise, and each keeps it in its own way.” C: ask where the dish comes from. Check with a cook from the coast, or an older menu or cookbook.
 
-**Second try 20.** V: the creed opens with one God. Father, Son and Holy Spirit are names within it, and most Christians call this one God, and not three. W: “The people obey the king. They honor the herald, who brings the king’s words.”
+**Second try 20.** V: the visitor missed “we believe in one God”. A fair line: “Many Christians believe in one God, who is Father, Son and Holy Spirit.” W: “The people obey the king. They honor the herald, who brings the king’s words.”

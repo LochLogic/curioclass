@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 1.2 opener: what did the land allow, and what did people choose?
 
-Read this once before day 6. Five days, 6 to 10. Students pair land with choice (6), read and draw a chart of people (7), read a map of a war and start a map file (8), study the Indian Ocean and Srivijaya (9), and finish the map with one network (10).
+Read this before day 6. Five days, 6 to 10. Students pair land with choice (6), read and draw a chart of people (7), read a map of a war and start a map file (8), study the Indian Ocean and Srivijaya (9), and finish the map with one network (10).
 
 ## Before day 6
 
@@ -36,7 +36,7 @@ Read this once before day 6. Five days, 6 to 10. Students pair land with choice 
 - Away on day 8, with a device each: on day 10 the student opens a file, draws the 13 points and then adds the route, in place of the claim and the small group. The two areas are made in the first five minutes of day 13.
 - Away on day 10: the student makes one route in the first five minutes of day 13. The rest is still to make.
 
-The minutes for the map were counted step by step on paper. No class has tried them. If your class runs out of time on day 8, one area is enough, and the second one is made on day 10.
+The minutes for the map were counted on paper. No class has tried them. If your class runs out of time on day 8, one area is enough, and the second one is made on day 10.
 
 ## The story in one minute
 
@@ -48,7 +48,7 @@ Seas, deserts, steppe and winds made some meetings easy and others hard. People 
 - **Numbers are people.** On day 7 anyone may read the ticket alone, and may write about the people who left in place of the people who died. Do not ask why.
 - **People who move.** Never say “burden”, “flood” or “wave”. Ask no one about their own family’s moves, faith or origins.
 - **Living peoples.** Mongols, Kazakhs, Tuareg, Toubou, Arab and Amazigh people, and the people of Palembang, live today. Do not look to one student when a people or a country is named. Some students may know war in Syria, Iraq or Libya.
-- **If a moment is hard.** To a joke about people who were sold, say, “These were people. We do not joke about it,” and go on.
+- **If a moment is hard.** A student may stop, or read alone, and need not say why. To a joke about people who were sold, say, “These were people. We do not joke about it,” and go on.
 
 ## What to know
 
@@ -63,7 +63,7 @@ Seas, deserts, steppe and winds made some meetings easy and others hard. People 
 
 ## Marking, for 28 students
 
-The counts are planned and not yet tried. If you run over, stop until the next evening.
+The counts are not yet tried. If you run over, stop until the next evening.
 
 - Sort exits into three piles: has it, nearly, not yet. Put one error letter on the ticket when the key gives one. Keep the class list of section 1.1.
 - Exits go back the next day. Day 10’s go back on day 11.
@@ -77,7 +77,7 @@ The counts are planned and not yet tried. If you run over, stop until the next e
 | 9 | none | 28 exits x 25 | 12 |
 | 10 | 14 maps x 40, from minute 23 of On your own | 28 exits x 20; 14 maps x 40 | 19 |
 
-If more than a third of the class missed an item, do the Second try case with everyone, and leave out the part named in drop_first.
+If more than a third of the class are nearly or not yet, counted together, do the Second try case with everyone in place of Together.
 
 ## The errors to expect
 

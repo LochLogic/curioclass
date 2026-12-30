@@ -18,22 +18,22 @@ and reviews units 1 to 3 for course-level check 1.
 ## How the days run
 
 Days 42 and 43 open with a warm-up that repairs the last exit; days 42, 43, 44 and 46
-close with an exit ticket judged against its look-fors. If more than a third miss one, the next warm-up repairs it.
+close with an exit ticket. If more than a third are nearly or not yet, counted together, the next day names what to leave out.
 
 ## Feedback before scoring
 
 Nothing in this section is scored before a student has read your written feedback and revised.
 
-- **The map.** Collect the folders after day 43. In short phrases, about 5 minutes a map, write on dated
-  geography, politics, economy, culture, every link (trade, alliance, war, exchange) and the limit of a source used.
+- **The map.** After day 43, number your notes, about 2 minutes a map: 1 dated geography, 2 politics, 3 economy,
+  4 culture, 5 the links (trade, alliance, war, exchange), 6 two named sources, 7 a source's limit.
   A dated note that no source records an alliance scores 2; an invented alliance scores 0. Day 44 gives five minutes
   to read and eight to revise; the folders then stay with you, and you score A2 from them after class on day 45.
-- **The claim.** Collect the closing claims after day 44. Write six lines: the weighing, two explained details, the
+- **The claim.** After day 44, write six lines, about 2 minutes a claim: the weighing, two explained details, the
   counterclaim, the limit, Chinggis to Khubilai, and the Silk Roads consequence with harms kept. Day 45's first five
-  minutes revise it; the revised claim is scored in A2d.
+  minutes revise it; A2d scores it.
 - **Day 45.** Score every item, one record-sheet cell a component, 2, 1 or 0: about 3 hours for 30, an untested
-  estimate. Groups for day 46 come from this table, at most four; others work in pairs from the written move. Give
-  groups on slips; marks stay private.
+  estimate. Groups for day 46 come from this table, at most four; others work in pairs from the written move. Slips carry
+  a group letter; marks stay private.
 
 | Missed | Error and move |
 |---|---|
@@ -70,7 +70,8 @@ data/plans/world-history-i/sources.csv. The day 45 packet is reserved: do not sh
   dramatic reading, and give no death total the sources do not support.
 - **No role play.** No one plays a ruler, conqueror, trader or enslaved person; argue from sources, never in
   character.
-- **Notice first.** Before Sources A and E, say that they tell of slavery and killing. Any student may pass or write.
+- **Notice first.** Give notice of slavery and killing at the start of day 42 and before the day 45 packet. Any student
+  may pass or write.
 - **Slurs.** Stop a slur or cruel joke at once, say that it is not used here and go on. Check privately with anyone it
   hurt.
 - **Living peoples.** Mali, Timbuktu's manuscript families, Swahili speakers, the Shona and the people of Mongolia

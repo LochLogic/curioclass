@@ -41,6 +41,7 @@ Monks, nuns, merchants, envoys and rulers carried three faiths across Asia, Euro
 
 - **Read the teacher lines first.** Each day page has six lines to keep every day, and the day’s own lines under them. On day 24 they are the heart of the lesson.
 - **Six cases are not a count.** Give each case the same time and the same voice.
+- **A way out of a hard case.** Day 24 tells of killing, and of people made to change their faith. A student may leave a case out, with no reason asked, and still answer the exit from its two notes.
 - **Refugees.** The day 25 exit is about people who fled. It is invented. A student who finds it hard may do it later, or tell it to you alone.
 - **A way to say a name.** We found no page that tells how to say Baekje, Goguryeo, Xuanzang, Sanghamitta, Devasara, Jambukola, Somport, Ich’adon, Ishoyahb, Anula or Wu Zetian. A page gives Silla as another word. Say that you are not sure, and ask no student to supply it.
 
@@ -60,7 +61,7 @@ The counts are planned and not yet tried. If you run over, stop until the next e
 | 24 | 28 exits x 50 seconds | 24 |
 | 25 | 28 exits x 45 seconds | 21 |
 
-If more than a third of the class missed an exit, do the Second try case with everyone, and leave out Partners.
+If more than a third of the class missed an exit, Nearly and Not yet counted together, do the Second try case with everyone for four minutes, and leave out Partners, except its last minute.
 
 ## The errors to expect
 
