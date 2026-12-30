@@ -9,7 +9,7 @@ credit: Curio Class
 
 On day 59 return both practice drafts with cues. Revise and close them. Hand out clean evidence and a separate grid. Collect before the slip. Mark every component of the grid once with written feedback, the India side after day 59 and the China side after day 60. Each evening takes 180 minutes for thirty grids plus fifteen for slips. At home, or in a 45-minute class, day 59 says how to fit a missed Valleys. On day 60 use the saved map, bands and contact notes without frames.
 
-On day 61 return the last slip without discussion. Return the portfolio for five minutes including distribution. Print "Scored from the revised day 59 portfolio. Write nothing here." on the assessment beside the portfolio reference. Collect before issuing the facing evidence and response sheets. Read credits and directions neutrally. Keep every other aid closed. Writers circle the label of each entry they change. Mark both new sheets in full and update only the circled entries, ten minutes a writer and 300 for thirty, before day 62. Day 61 gives a shorter first evening if that will not fit. Reserve private supervised makeup time before releasing answers, 35 minutes for the grid, five for revision and forty for the pack.
+On day 61 return the last slip without discussion. Return the portfolio for five minutes including distribution. Print "Scored from the revised day 59 portfolio. Write nothing here." on the assessment beside the portfolio reference. Collect before issuing the facing evidence and response sheets. Read credits and directions neutrally. Keep every other aid closed. Writers circle the label of each entry they change. Mark both new sheets in full and update only the circled entries, ten minutes a writer and 300 for thirty, before day 62. If that will not fit, mark Side 2 and the changed entries first (195 minutes) and Side 1 the evening after day 62 (105 minutes). Reserve private supervised makeup time before releasing answers, 35 minutes for the grid, five for revision and forty for the pack.
 
 Return results privately on day 62. After class allow three minutes to transfer private flags and file records. Lead three five-minute rounds with the fourth route in writing. Include the deferred design repair. Completions are practice. Challenge generalizations about living communities. Never enact conquest or ask for testimony.
 
@@ -40,6 +40,8 @@ Compare the revised grid with the day 59 keys and both sheets with the day 61 ke
 | Grid comparisons and judgments | E-site for overlooked differences, 4 for shared government, J for ranking, R for missing domains, D for evidence or limits, 3 for periods, S for unsupported edits |
 | 3a to 3e and Pattern | E-site for settings or an identity claim, 4 for shared government. For 3d error C or a Pattern cause miss use E-cause to weigh rivals. Use D for limits and 3 for periods. |
 | Secure | E-cause with a rival defense |
+
+In the repair, a scale miss marks all three bars on U and multiplies 300 by three. Mixed periods line up the two date bands. An unsupported edit gets the changed words underlined beside the detail that supports them. A pair Q writer who finishes early finds the receipts that would leave a profit of 10 coins in each case (28, then 39).
 
 For Pattern, assign E for identical cultures or Cause for competing explanations. Use that same question on the tile retry if needed. Keep this correction separate from the assessment priority.
 
