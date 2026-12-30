@@ -22,7 +22,7 @@ Mark What do you remember? in about 12 minutes, at about 25 seconds a sheet. It 
 
 **s05-R4.** No. Threats, violence, unfair rules or officers who do nothing can still stop people, so someone has to enforce the right. No alone is nearly. A yes is a miss. (error Z)
 
-**What each miss leads to.** A miss on question 1 goes to Second try 72, in the small group on day 72. A miss on question 2 goes to case B of Second try 73, in the small group on day 73. If more than eight students miss one of these, that day's warm-up does the card with the whole class. Day 78 asks about both again. Day 83 asks about questions 3 and 4 again. A miss on question 3 is taught again on day 85, with Second try 85. A miss on question 4 uses case Z of Second try 86 on day 86.
+**What each miss leads to.** A miss on question 1 goes to Second try 72, in the small group on day 72. A miss on question 2 goes to case B of Second try 73, in the small group on day 73. For these two, count nearly and not yet together. If that is more than eight students, that day's warm-up does the card with the whole class. Day 78 asks about both again. Day 83 asks about questions 3 and 4 again. A miss on question 3 is taught again on day 85, with Second try 85. A miss on question 4 uses case Z of Second try 86 on day 86.
 
 ## Day 72
 
@@ -228,7 +228,7 @@ A good answer: “The Court said that Congress could not keep slavery out of a t
 
 **Second try 72.** Westland as a slave state gives that side 22 senators and leaves the other with 20. That side could pass or stop laws, such as laws about slavery in the next territory. Enslavers could gain land and votes. Free farmers could lose the land, and their side could lose votes.
 
-**Second try 73.** A: Missouri would have made 12 slave states and 11 free states, so 24 senators to 22. Each side wanted new land under its own rules, and the votes to protect them. The cause was the quarrel over whether slavery would spread. B: The paper speaks for the 80 men who signed it. It leaves out Ruth and the farmer.
+**Second try 73.** A: Lakeland would make 15 free states and 14 slave states, so 30 senators to 28. Each side wanted new land under its own rules, and the votes to protect them. The cause was the quarrel over whether slavery would spread. B: The paper speaks for the 80 men who signed it. It leaves out Ruth and the farmer.
 
 **Second try 74.** No for both. The family could be seized under the new law, and the enslaver still wanted slavery in the West. In 1854 Congress threw out the line of 1820. The bargain did not settle the question, because people were still in danger and the West was still to be decided.
 
@@ -236,4 +236,4 @@ A good answer: “The Court said that Congress could not keep slavery out of a t
 
 **Second try 76.** B: The letter speaks for the eight who signed it. You would need to ask the other students, by a vote or a survey. H: Sentences 1 and 3 can be counted. Sentence 2 is a fear. It can show what its writer believed, and why the writer acted.
 
-**Second try 77.** One sentence such as this: “Because the law of 1850 let slave catchers seize people even in New York, Black New Yorkers formed vigilance committees to warn and hide each other.” Then two events of the student's own, joined by a reason.
+**Second try 77.** One sentence such as this: “Because closing the only bridge kept the mill workers from their jobs and their pay, they marched to the town hall.” Then two events of the student's own, joined by a reason.
