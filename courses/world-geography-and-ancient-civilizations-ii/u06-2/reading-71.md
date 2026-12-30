@@ -4,9 +4,11 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 6.2
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Print for each student. Use the back for longer notes.
+teacher_note: Print for each student. Use the notebook for longer notes.
 ---
 # Who speaks here?
+
+<style>body.student {font-size:12pt;line-height:1.25} .student p {margin:.3em 0} .student td {height:.8in} .student th {width:25%} .student .foot {margin-top:.35em}</style>
 
 Made-up notice. “Boat crews, report delays.” Signed, Harbor Office.
 
@@ -18,15 +20,15 @@ Many Central Australian language groups use four to eight named kinship categori
 
 *Central Land Council, Kinship systems. Paraphrase only.*
 
-Justin O’Brien, then head of Gundjeihmi Aboriginal Corporation, describes an agreement allowing research on Mirarr Country.
+Justin O’Brien of Gundjeihmi Aboriginal Corporation, which represents the Mirarr, describes an agreement allowing research on Mirarr Country.
 
 *University of Queensland, 2017. Paraphrase only.*
 
-Erub Rangers helped establish a nursery for local planting.
+Erub Rangers helped establish an island nursery for local planting.
 
 *Torres Strait Regional Authority, Erub report, December 9, 2019. Paraphrase only.*
 
-Regional land and sea care draws on Ailan Kastom and Aboriginal law.
+Regional land and sea care draws on Ailan Kastom (Torres Strait Islander custom) and Aboriginal law.
 
 *Torres Strait Regional Authority, regional overview. Paraphrase only.*
 
