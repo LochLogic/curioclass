@@ -24,17 +24,17 @@ E3 and E4 print as 3a and 3b. E5 prints as 4. Apply the record criteria separate
 
 **X107.** The state owes lawful process before deprivation and equal protection. Citizenship is unknown. A ballot was refused, but suffrage has separate rules and the basis for refusal is unknown. (G, H)
 
-**X109.** Everyone may apply, but anyone dependent on that bus could miss instruction. (A)
+**X109.** Applications are accepted from every district. Riders could miss instruction to catch the only bus, so equal practical access is uncertain. (A)
 
 **E1.** Losing secondary access at Ware despite primary provision could narrow training, jobs and savings for children’s education. Brown rejected separate schooling but neither decision measures later attendance or wealth. (A, B, C)
 
-**E2.** Howard authorized preparation for teaching and professions without establishing placements. The Cambridge reviewer saw Dunbar and Chesnutt each replacing stereotypes with Black inner lives. Springfield condemned Twain while Saturday praised his moral conflict. Reviews reveal particular responses, not universal effects. (D, E, I)
+**E2.** Howard authorized preparation for teaching and professions without establishing placements. The Cambridge reviewer saw Dunbar and Chesnutt each replacing stereotypes with Black inner lives. Springfield supported rejecting the novel on moral grounds. The Saturday Review praised its humor and Huck’s struggle over betraying Jim. Reviews reveal particular responses, not universal effects. (D, E, I)
 
 **E3.** The 10% in W2 fell below W1’s three-fourths. Compensation addressed a taking. Under W3 negotiated and ratified sales after individual division could move farmland to settlers. Pressure toward individual tenure could reduce shared authority without proving governments vanished. (F, K, L, P)
 
-**E4.** Elk’s departure did not meet the Court’s jurisdiction test. Treaties and statutes could confer citizenship alongside tribal membership. Wong qualified at US birth while his parents remained barred from naturalization. Eligible European men could apply. The eligible wife gained citizenship by marriage under the 1855 law. For all, even noncitizens, states owe lawful procedures before deprivation and equal treatment under law. Citizenship alone gives none an automatic vote under Minor. (O, G, H, J, M, N)
+**E4.** Elk’s departure did not meet the Court’s jurisdiction test. Treaties and statutes could confer citizenship. The Native nation decides whether membership continues. A US grant alone neither ends nor proves it. Wong qualified at US birth while his parents remained barred from naturalization. Eligible European men could apply. The eligible wife gained citizenship by marriage under the 1855 law. For all, even noncitizens, states owe lawful procedures before deprivation and equal treatment under law. Citizenship alone gives none an automatic vote under Minor. (O, G, H, J, M, N)
 
 **E5.** Freedom allowed challenges but citizenship could leave power unequal. Black taxpayers pressed for access in S1 but failed to secure relief. Though W2 awarded compensation, it records a taking despite inadequate consent. A remedy mattered but did not ensure control. These records cannot establish every community’s experience. (D, N)
 
-**Folder retry after 109.** Copy only the question. Invented for practice. A day school welcomes every applicant but requires a permit available only to residents. Who can actually enter? Allow five minutes. Residents with permits can enter. A general welcome does not remove the restriction.
+**Folder retry after 109 (P109-21).** Copy only the question. Invented for practice. A day school welcomes every applicant but requires a permit available only to residents. Who can actually enter? Allow five minutes. Residents with permits can enter. A general welcome does not remove the restriction.
 
