@@ -2,6 +2,15 @@ Lessons from the final reads. Read this file at the start of every job: it chang
 
 What it is: the faults Claude's final reads keep finding, newest run first. Writers rule each one out before they stop. Contributor readers look here first. The lead adds a line when the same fault turns up in two sections, and lanes get it when they pull main. It is the one part of the kit that may change within a grade. It adds no new rule of its own: where it seems to differ from ENGINES.md, LESSON-DAY.md or voice.txt, follow those and say so in your last message.
 
+Do these seven last, on every job (most faults the final reads found on 2026-12-29 and 30 were one of these, already ruled out below and still on the page). For each day, find the line that answers it. If you cannot point to the line, the fault is there.
+a. Opening. List each action in the first five minutes with its seconds. Does the sum fit, on the short version too? (34, 24)
+b. Everyone else. While the teacher coaches a few, hears one child or scans the room, what does every other student do, minute by minute, and can they see it? (25, 59, 62)
+c. Second tries. Put the retry, the pair task, the solo task and the exit side by side. Is each a different case? (39, 46, 61)
+d. More than a third. Does the page count nearly and not yet together, and say what to do if many miss and if few miss? (35, 76)
+e. Exit. Which papers, models, notebooks and boards are still open? Name each one that closes. (71)
+f. Marking and preparation. Seconds for each student times 30, with writing the cue and checking the repair slips. Does that match mark_min and prep_min, the plan and the unit plan? (10, 73, 77)
+g. Space. Write the key's answer on the printed line or cell at a student's hand size. (72)
+
 The shape of the day (where the readers' own checks fail most)
 18. Before the children work alone, the teacher checks one try from every child, and the page says what the teacher does if many miss it. Walk each day through ENGINES.md for its kind and point to the line that meets each part.
 19. Time alone is time alone. Listening to a partner, a class decision, marking and clean-up do not count toward it.
@@ -38,6 +47,8 @@ The shape of the day (where the readers' own checks fail most)
 54. When a pair or group activity needs cards, count the sets. One teacher set for fifteen pairs is a hard fault.
 56. Before you write a day, open the days before it and list every promise they make to it: a return, a missing part, a second try, a letter of error. Tick each one off on the finished page. A promise nobody receives is a hard fault.
 60. A short day must save the minutes it claims even when a student still owes a retry or a repair. Add up the short version with the retry in it. If the part you drop also held the retry, move the retry to the start of On your own and say so on the page and in the section plan. The part named first to drop is the same in both.
+80. When groups work by error letter, print or display one row per letter with what to try first and what to try next. A group without the teacher cannot follow a cue only the teacher holds.
+81. Numbering, labeling and sorting papers for thirty is preparation time. Let students copy their own folder number onto the sheet when they can.
 
 Answers given away
 1. It is a hard fault only when the student can copy the answer to that same question: it was just said, or it is printed in the stem, the scene line or something the student holds.
@@ -67,6 +78,7 @@ Keys
 68. Partners who check each other's work get the right answers at a named minute, on the short day too, and only after both have written. A page calls a sheet by its printed title, never by its file name.
 69. Add up the home bullets in full: reading, making, each separate check and the talk after. Give measuring, tracing, cutting and writing their own minutes, in class and at home. Card making and setup count as prep, not as part of a one-minute step.
 72. Every written answer has room for the answer in the key. Write that answer on the printed line or box at a child's hand size. A one-line space for an "explain" question, or a table cell too narrow for its key, is a hard fault.
+82. Every mark a student can earn has a route for a student who cannot do that action: wet work, running, speaking aloud. Name it in the key, or leave that point out of the total for that student.
 57. In items.csv the steps cell says "Needed for has it:" and lists only what the question asks for. Anything true but unasked goes after "| Extra, never required:". A copy of the model answer is not a key.
 
 Minutes and marking
@@ -84,10 +96,11 @@ Facts and people
 15. A faith or people is spoken of as living today, in words its members would accept. Nothing sacred is acted out, copied as a craft or left out of the teacher's hands unread.
 16. A sensitive choice the plan does not settle goes to the lead, with the safer option on the page.
 62. Never tell a child to keep a story, worry, feeling or experience private or to themselves, on a page, in a spoken line or in a family note. Say they do not have to tell it here and can always tell a grown-up they trust. When the teacher stops to hear one child alone, name the work the rest of the class does within sight.
-78. A section on slavery, killing, persecution or conquest has content notes in its opener: warn before the reading, let anyone pause or write later, never look to a student to speak for a people, and stop a slur at once and check privately with anyone it hurt. Name who did the harm, and let the people harmed speak in the sources.
+78. A section on slavery, killing, persecution, racist laws, epidemics or conquest has content notes in its opener: warn before the reading, let anyone pause or write later, never look to a student to speak for a people, and stop a slur at once and check privately with anyone it hurt. Name who did the harm, and let the people harmed speak in the sources.
 79. Every PE day says what to do if a child is hurt, dizzy or breathless: stop everyone, stay close, send for the nurse, follow the child's plan. It gives a rolling or seated version for the same marks and a named task for children who wait.
 
 Files
+83. Never put private, teacher, key or scoring in the title of a page a student holds. The tools hide such a page from the key readers.
 17. Before using a script from an earlier job, read what it writes. Your last message lists every file you changed, and any outside your job is named first.
 51. Search the files you saved for garbled marks (an a with a hat where a quotation mark should be) and mend them. They print.
 32. In sources.csv the rights cell starts with one of these, spelled this way: public domain, CC BY, CC0, ours, paraphrase only. The detail follows ("public domain in the US, published 1911"; "paraphrase only. Reference page, no text copied"). use is teach, exit, reserved, packet or background; a page only the teacher checks is background.

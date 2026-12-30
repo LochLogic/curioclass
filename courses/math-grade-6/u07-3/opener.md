@@ -2,22 +2,22 @@
 piece: opener
 course: math-grade-6
 unit: 7.3
-version: draft 4
+version: draft 5
 credit: ours
 ---
 # Where does the ray begin?
 
 Test a boundary separately from direction. Replace marked scales with blank paper on day 129. Give each student paper and a pencil. Use folded paper for a ruler, thin scrap for tracing, dots for counters and shape labels for colors. Offer enlarged sheets or a neutral scribe. Students choose every mark and may pass in public.
 
-On days 127 to 129 review “Show each answer on paper.” Return slips privately in folders. In the first mixed minute give 15 seconds to open and act on the cue and 45 to solve. Model for 30 seconds and allow 30 to revise. Give 90 seconds for the standard algorithm, 60 to model and 30 to correct. Everyone shows both answers and self-checks. Save individual scans and correction checks for Together.
+On days 127 to 129 review “Show each answer on paper.” Return slips privately in folders. In the first mixed minute give 15 seconds to open and act on the cue and 45 to solve. Model for 30 seconds and allow 30 to revise. Give 90 seconds for the standard algorithm, 60 to model and 30 to correct. All show both answers and self-check. Save individual scans and correction checks for Together.
 
-On days 127 and 129 allow 75 seconds to write and 90 to scan one large mark per child, three seconds each. If more than a third miss, model and have all revise in 45 seconds. Otherwise prompt the few for that same interval. Allow 90 seconds to recheck all who corrected. During scans students label a supporting trial, then verify it against their marks.
+On days 127 and 129 allow 75 seconds to write and 90 to scan one large mark per child, three seconds each. If more than a third miss, model and have all revise in 45 seconds. Otherwise prompt the few for that same interval. Allow 90 seconds to recheck all who corrected. During the scan everyone starts a second case on scrap, and students who are right keep going. Uncover its check with the recheck.
 
 Without copies prepare three board columns in five minutes. Show both Try again contrasts and retries with all givens, including E’s columns on 127. Beside them show the no-repair task, its display and common work through the second case. Use short cues and symbols. In On your own everyone follows their slip privately on scrap.
 
 Guide the largest group, or everyone if more than a third missed (nearly plus not yet). Both routes run together on paper or board. Give two minutes for one contrast and two for one changed attempt. Uncover both retry answers in minute five for checking and revision. Without a repair start the fresh task and move straight into common work. After a repair join common work and skip the second case if needed. Keep practice answers hidden until the check in minute 15. Keep minutes 16 to 20 for the explanation and its check.
 
-Give partners a minute each to speak or write. Drop Partners first. Clear practice before the half slips. Attach each matching exit insert. Allow five supervised minutes for unfinished slips before feedback. Mark day 127 in 10 minutes, day 128 in 20 and day 129 in 15. Include turning, sorting and a retry cue. Has it requires complete, correct work. On 127 check definition with units, strict inequality and open ray. On 128 check all three tests and decisions plus infinitude reasoning. On 129 check upper inequality, three decisions and the segment with both endpoints included. Use nearly for a slip, not yet for missing evidence. Hold the day 129 slip through the check.
+Give partners a minute each to speak or write. Drop Partners first. Clear practice before the half slips. Attach each matching exit insert. Allow five supervised minutes for unfinished slips before feedback. Mark day 127 in 15 minutes, day 128 in 20 and day 129 in 15. Include turning, sorting and a retry cue. Has it requires complete, correct work. On 127 check definition with units, strict inequality and open ray. On 128 check all three tests and decisions plus infinitude reasoning. On 129 check upper inequality, three decisions and the segment with both endpoints included. Use nearly for a slip, not yet for missing evidence. Hold the day 129 slip through the check.
 
 ## Day 130 and the next two openings
 
@@ -39,10 +39,10 @@ Opening 131, new case. On an equal scale -5.65 lies three twentieths right of -5
 
 ## Second attempts
 
-In class and at home privately star a failed repair by letter during its check, including work outside the guided group. Keep the star even after a correct newer exit. For that student only replace the last two minutes of Teach (Together at home) as listed. Others continue the named repetition. Allow one minute to reconstruct on scrap and one to compare with the revealed key and revise. Protect every newer repair and all five coordinate retrieval minutes. Carry **Which is farther?**, the earlier questions and keys, then the starred sheet in the private folder. No extra slip return.
+In class and at home privately star a failed repair by letter during its check, including work outside the guided group. Keep the star even after a correct newer exit. For that student only replace the last two minutes of Teach (Together at home) as listed. Others continue the named repetition. Allow one minute to reconstruct on scrap and one to compare with the revealed key and revise. Protect every newer repair and all five coordinate retrieval minutes. Print star prompts on **Second try 127** and **Second try 128** for starred students only, on side 1 of day 129, then on Openings 131 and 132. Show each check privately in the second minute. No extra slip return.
 
 - Day 127. Replace retracing the shaded ray for a day 125 star. Use [[s07-P125-13]] Check a span left of zero measuring 12.75 units.
-- Day 128. Replace the repeated smaller split for a day 126 star. D. [[s07-P126-13]] Check a left span and |-26.5| = 26.5. E. [[s07-P126-14]] Check -21 farther left with 21 > 16.
+- Day 128. Replace the repeated split between 6.5 and 7 for a day 126 star. D. [[s07-P126-13]] Check a left span and |-26.5| = 26.5. E. [[s07-P126-14]] Check -21 farther left with 21 > 16.
 - Day 129. For the day 127 exit replace retracing the counter dots. Use Try again 129. Leave 18.75 open or shade left from open -15.8 because -16 alone works.
 - Day 131. For the day 128 exit replace repeated quadrant naming after retrieval and the first four labels. Use Opening 131. Leave 11.7 open or split at 5.85 then 5.835.
 - Day 132. For the day 129 exit replace repeated quarter counting after comparing the scales. Use Opening 132. Fill 22.6 or reject 17.4 pens because counts are whole.

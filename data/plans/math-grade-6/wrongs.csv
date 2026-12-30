@@ -1528,6 +1528,8 @@ s07-P132-35,Show only integers.,,,H,Insert a fractional solution.
 s07-P132-36,Shade left from 9.35.,,,G,Test one value on each side.
 s07-P129-11,Fill 18.75.,,,F,Substitute the boundary.
 s07-P129-12,Shade right.,,,G,Test one value on each side.
+s07-P127-13,Shade left from 11.5.,,,G,Test one value on each side.
+s07-P129-13,"Draw dots at 0, 1, 2 and 3 only.",,,R,Substitute the boundary.
 s07-P131-41,Include 11.7.,,,F,Substitute the boundary.
 s07-P131-42,Only whole numbers work.,,,H,Insert a fractional solution.
 s07-P132-41,Leave 22.6 open.,,,R,Test equality at the stated limit.
