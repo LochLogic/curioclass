@@ -57,7 +57,7 @@ The theater rows carry no models. Five routines return: **ask, warm up, work, st
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
 | Mid-course check | 2 | 1 | 1 | Lessons 31 and 32. Samples unit 1 on a new half page, in fours. The cycle, 5 minutes. A fact sheet, and one choice defended with a line, 8. Marks and two cues, 12. Seven groups play, 45 seconds each with 45 to change over, 11. Each student writes what the worst seat missed and one change, 5. That is 41 of 45. The respond lesson is a second try at the part marked "not yet" |
-| End check | 4 | 2 | 2 | Lessons 77 to 80. Samples units 2 and 4. First check lesson: eight unseen lines of verse with a recording: own words, 6; rehearse on three named points, 12; pairs play to each other and mark the points, 8; write the comparison, 8. Second: three short sources on one new question: a view in a sentence, one limit, and a one-page plan for a five-minute piece with two choices traced to the sources and one cut explained, 36. Two respond lessons: a second try at one marked part, and unit 2's comparison beside today's: what changed?. Unit 3 is not sampled |
+| End check | 4 | 2 | 2 | Lessons 77 to 80. Samples units 2 and 4. First check lesson: eight unseen lines of verse with a recording: own words, 6; rehearse on three named points, 12; pairs play to each other and mark the points, 8; write the comparison, 8. Second: three short sources on one new question: a view in a sentence, one limit, and a one-page plan for a five-minute piece with two choices traced to the sources and one cut explained, 36. Two respond lessons: a second try at one marked part, and unit 2's comparison beside today's: what changed? Unit 3 is not sampled |
 
 ## Cross-subject
 
