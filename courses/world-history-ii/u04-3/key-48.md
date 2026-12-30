@@ -18,3 +18,9 @@ Keep off student desks. Accept other supported answers. Give the cue before revi
 **s04-P48q** The porter described the sound. The town paper published the interview. A second printing adds no witness.
 
 **s04-P48a** Terzian, whose interview the Genocide Education Project presents, describes her mother escaping removal. This family experience fits the wider deportation policy.
+
+**Neutral readings.** On request read these privately or copy them for the student.
+
+A • In an undated interview Hayastan Maghakian Terzian said that Terzian’s mother escaped from the deportation.
+
+E48 • In an undated interview Bedros Bahadourian recalled being deported with a group and going from Albistan to Zeitun. Bahadourian did not know how many hundreds of people were in it. Read the Morgenthau summary as printed.

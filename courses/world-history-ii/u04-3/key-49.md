@@ -17,6 +17,14 @@ Keep off student desks. Accept other supported answers. Give the cue before revi
 
 **s04-P49b** Collecting books preserves Armenian writing. Today’s gallery shares the community’s stories with visitors. Accept any explained link from collecting, public access or the gallery to Armenian cultural continuity. Transmission to later generations is optional.
 
+**Partners** B describes a government campaign across the empire in 1915 and 1916. A describes one family, and the interview is undated.
+
+**Neutral readings.** On request read these privately or copy them for the student. Point to the invented claim on E49 without voicing it.
+
+A • In an undated interview Hayastan Maghakian Terzian said that Terzian’s mother escaped from the deportation.
+
+E49 • In an undated interview Arpiar Massikian recalled that people deported from Kessab began the journey under armed guard.
+
 **Return folder • Evidence and state positions.** Include Whose observation? and the marked E49 with its evidence. Number the needed contrasts on the practice sheet in marking time. For hand copies put the numbers on the response leaf. Give different errors separate numbers. With one error, reuse its cue. Keep the sources accessible through the first five independent minutes on day 50.
 
 **D** Terzian reports escape from deportation. The museum independently describes organized removal. Denial cannot cancel that evidence.

@@ -27,7 +27,7 @@ Curio Class paraphrases of statement 91 and *Questions*, respectively.
 
 Curio Class paraphrase of *History*, consulted December 2026.
 
-Revisit A and B. Distinguish official positions from historical evidence.
+Distinguish official positions from historical evidence.
 
 [[s04-P49a]]
 
@@ -41,6 +41,6 @@ Revision _________________________________________________
 
 ___ D • Trace A and B separately to the same action.
 
-___ T • Link community collecting, the 1985 opening and today’s gallery.
+___ T • Reread the community record. Name who acted and one action.
 
 ___ L • Replace inherited blame with the authorities responsible for persecution.

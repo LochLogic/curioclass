@@ -17,7 +17,7 @@ Name ________________________
 
 *Survivor Accounts*, Genocide Education Project, undated interview, paragraph 2. Brief critical quotation, copyright retained.
 
-**B • United States Holocaust Memorial Museum, Holocaust Encyclopedia.** Ottoman authorities organized the deportation and mass murder of Armenians. The main killing campaign occurred in 1915 and 1916 within a wider period of violence.
+**B • United States Holocaust Memorial Museum, Holocaust Encyclopedia.** Ottoman authorities organized the deportation and mass murder of Armenians. The main killing campaign occurred in 1915 and 1916 within a wider period of violence. The museum estimates that at least 664,000 Armenians died, possibly as many as 1.2 million.
 
 Curio Class paraphrase of *The Armenian Genocide in Depth*.
 
@@ -27,6 +27,8 @@ Curio Class paraphrases of the three institutions’ accounts.
 
 A • Speaker and experience | B • Institution, policy and actors
 ---|---
+________________ | _________________
+________________ | _________________
 ________________ | _________________
 
 [[s04-P48a]]
