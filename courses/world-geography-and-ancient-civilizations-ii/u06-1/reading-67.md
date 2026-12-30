@@ -2,7 +2,7 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
 teacher_note: Print for each student. Use the back for longer notes.
 ---
@@ -24,12 +24,8 @@ Gray land · diamond small island · PNG Papua New Guinea · SE Southeast
 
 Trace a shore on both views. Follow water across a paper edge. Which water links two coasts?
 
-Regional key • north up. Measure only this model segment.
+Made-up Pacific island group. Scale applies only to the model line.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 38" width="100%" role="img"><rect width="600" height="38" fill="white"/><text x="5" y="25" font-size="17" font-family="Arial" fill="black">60 km</text><path d="M86 21L146 21" stroke="black" fill="none"/><path d="M86 13L86 29" stroke="black" fill="none"/><path d="M146 13L146 29" stroke="black" fill="none"/><text x="198" y="25" font-size="17" font-family="Arial" fill="black">F</text><path d="M217 21L397 21" stroke="black" fill="none"/><text x="397" y="25" font-size="17" font-family="Arial" fill="black">F</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 87" width="100%" role="img" aria-label="Pacific island group, schematic inset"><rect x="1" y="1" width="598" height="85" fill="white" stroke="black"/><g font-family="Arial" font-size="17"><text x="10" y="20" font-weight="bold">Pacific islands • model inset</text><text x="10" y="43">Gray land · white water</text><text x="10" y="70">60 km</text><path d="M74 64H134 M74 55V73 M134 55V73" stroke="black" stroke-width="2"/><text x="160" y="70">N ↑</text><path d="M296 22L315 14L337 21L329 38L345 52L321 72L294 58L307 44Z M532 13L553 22L544 41L564 53L550 75L524 66L515 45Z M435 55L460 60L446 76L425 68Z" fill="#bbb" stroke="#333"/><path d="M330 40H510 M330 31V49 M510 31V49" stroke="black" stroke-width="2"/><text x="359" y="28">Model line</text></g></svg>
 
 Natural Earth public domain outlines. Curio Class projections, labels and models. Desert, reef and atoll facts paraphrased from Geoscience Australia, Queensland Museum and National Geographic Education.
-
-Notes ____________________________________________________
-
-Evidence ____________________________________________________

@@ -2,7 +2,7 @@
 piece: record
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
 stretch: 6
 rows: 30
@@ -34,3 +34,9 @@ U _ _ _ _ _ _ / V _ _ _ _ _ _
 F for unsupported readings, N for dates, O for roles, P for vessel, Q for stops, R for attribution or purpose.
 
 Daily notes by day and next move __________________________
+
+**Private returns on days 71 and 72.** Keep the section 6.1 opener here. Use its last two sets of board cases and private keys even on short days. Before day 70 write the prompts for both mornings on separate covered portions of the question board. Reveal only today’s prompts after any makeup collection. Put late E69 in the numbered folder for 71 and late E70 for 72. Release with the ordinary return in minute one or just after minute five when folders are held. A second miss or late slip gets one matching case, separate from the new repair.
+
+**71.** For E70 makeups keep folders closed and the harbor example folded. Peers mark the notice and locate street conditions silently. Collect at minute five. During Teach check the street decisions after attempts and flag any continuing comparison miss for 72. For older E69 work, date the visitor and community records during the first two minutes of Together. During the next ninety seconds leave the claim visible. Instead of dating again, answer H, C or K in the notebook by cue. As students read alone later, use the first three minutes of those five to check answers against the opener and point to any missing link (six seconds each). Keep the actor scan for log writing.
+
+**72.** For older E70 use D. If the class retries yesterday’s scope claim in Teach, replace the first two minutes of research annotation in On your own. Omit maker and evidence date for those writers. Otherwise replace repeated scope checks in Teach minutes two and three. Give ninety seconds to answer and thirty to check with the spoken key. Keep all five minutes for yesterday’s retry on either route.
