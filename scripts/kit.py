@@ -39,10 +39,9 @@ ROOT = subjects.ROOT
 KITS = ROOT / 'docs' / 'pipeline' / 'kits'
 LAYERS = ('unit',)                     # layers the kit renders briefs for (sections, days, keys: after the SS kit lock)
 ARTS_LAYERS = ('section', 'day')        # Arts and Music only, from the core kit (arts_brief.py, 2026-12-24)
-# (subject, layer) -> (pilot course, its layer issue): a pilot that is open to outside work, not the lead's. Arts
-# sections and days are Gemini's, proved on visual arts first (Lemay, 2026-12-24).
-OUTSIDE_PILOTS = {('arts', 'section'): ('visual-arts-grades-k-to-2', '176'),
-                  ('arts', 'day'): ('visual-arts-grades-k-to-2', '177')}
+# (subject, layer) -> (pilot course, its layer issue): a pilot that is open to outside work, not the lead's. None now:
+# the arts one retired with its course on 2026-12-29, and the new arts courses have no unit plans to prove one on yet.
+OUTSIDE_PILOTS = {}
 ROLES = {'write': 'unit-write.md', 'read': 'unit-read.md', 'final': 'unit-read.md'}
 NEED = ('subject', 'words', 'family', 'adapter', 'progression', 'lens', 'rubric', 'controls', 'arc', 'facts')
 NEED_GENERIC = ('approach', 'standard', 'standards', 'hook', 'supq', 'claim', 'carried', 'sources', 'reads', 'checks',
@@ -170,7 +169,7 @@ def problems(subject, build=False):
             out.append('check %r is not a rule in unitplan.py RULES' % name)
     cs = courses_of(subject)
     if not cs:
-        out.append('no course of this subject in data/plans/frames.csv')
+        out.append(NO_COURSE)
     if cs:
         for role in ROLES:
             try:
@@ -208,6 +207,17 @@ def ready(subject, layer):
     return (not p), ('; '.join(p) if p else 'profile complete, files present, briefs render')
 
 
+NO_COURSE = 'no course of this subject in data/plans/frames.csv'
+
+
+def no_frame_yet(subject):
+    """True when the subject has active courses in course-list.csv and not one of their frames is written (Arts and Music
+    from 2026-12-29 until its first frame). The profile stays not ready for unit work; it is just not a fault."""
+    with open(ROOT / 'data' / 'plans' / 'course-list.csv', encoding='utf-8', newline='') as f:
+        cs = [r['id'] for r in csv.DictReader(f) if r['subject'] == subject and r['status'] == 'active']
+    return bool(cs) and not any((ROOT / 'docs' / 'courses' / c / 'frame.md').exists() for c in cs)
+
+
 def pilot_course(subject):
     return profiles()[subject].get('pilot_course', '')
 
@@ -239,7 +249,7 @@ def self_test():
         pass
     for s, p in pr.items():
         assert p['adapter'] in ('core', 'arts', 'generic'), s
-    bad = [(s, x) for s in pr for x in problems(s)]
+    bad = [(s, x) for s in pr for x in problems(s) if not (x == NO_COURSE and no_frame_yet(s))]
     assert not bad, bad
     # the core section kit (docs/pipeline/kit/notes, read by coursegen.py) has a grade note for every core course's grade
     # and a subject note for each core subject (science grade 7 had none, PR 692)
@@ -251,10 +261,13 @@ def self_test():
     assert not missing, 'section kit grade notes missing: %s' % missing
     import unit_skeleton as u
     assert u.SUBJECTS[:4] == ['social-studies', 'math', 'ela', 'science'] and u.PLAN_ONLY == ['arts']
+    # the arts briefs render on the first arts course whose units, sections and defaults are written (none at first)
+    ready_courses = [c for c in subjects.ladder('arts') if (ROOT / 'docs' / 'courses' / c / 'DEFAULTS.md').exists()
+                     and (ROOT / 'docs' / 'courses' / c / 's01.md').exists()]
     for la in ARTS_LAYERS:
-        pc = OUTSIDE_PILOTS['arts', la][0]
-        assert ready('arts', la)[0] and not ready('library', la)[0]
-        for role in ('write', 'read'):
+        ok, why = ready('arts', la)
+        assert (ok or (why == NO_COURSE and no_frame_yet('arts'))) and not ready('library', la)[0], why
+        for role, pc in ((r, c) for r in ('write', 'read') for c in ready_courses[:1]):
             assert '{COURSE}' not in brief(la, role, pc, ['1']) and pc in brief(la, role, pc, ['1'])
     print('kit.py self-test: ok (%d profiles)' % len(pr))
     return 0
