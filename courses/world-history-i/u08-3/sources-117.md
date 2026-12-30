@@ -22,7 +22,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 *South African History Online, Kingdom of Kongo. Paraphrase only.*
 
-**Plantations.** Caribbean planters expanded sugar cultivation for profit. They forced people to plant and cut cane. European traders bought captives from African rulers and merchants and forced them aboard ships.
+**Plantations.** Caribbean planters expanded sugar cultivation for profit. They forced enslaved Africans to plant and cut cane. European traders bought captives from African rulers and merchants and forced them aboard ships. England, France and the Netherlands backed trading companies. Private firms financed and insured ships.
 
 *Strayer, chapter 14, and Slavery and Remembrance, Transatlantic Slave Trade. Paraphrases only.*
 
