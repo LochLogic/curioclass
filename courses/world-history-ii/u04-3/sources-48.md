@@ -21,7 +21,7 @@ Name ________________________
 
 Curio Class paraphrase of *The Armenian Genocide in Depth*.
 
-**Separate histories.** The Armenian Genocide Museum-Institute records attacks on Assyrians and Greeks too. The Seyfo Center preserves Assyrian accounts of the 1915 genocide. The Greek Genocide Resource Center documents persecution of Greeks.
+**Separate histories.** The Armenian Genocide Museum-Institute records that Ottoman authorities targeted Assyrians and Greeks too. The Seyfo Center preserves Assyrian accounts of the genocide. The Greek Genocide Resource Center dates the genocide of Greeks from 1914 to 1923. Assyrian and Greek communities keep these histories today.
 
 Curio Class paraphrases of the three institutions’ accounts.
 

@@ -4,12 +4,15 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Reserved reverse of half slip. Print item once on face. Reveal panels in order.
+teacher_note: Reserved reverse of half slip. Print item once on face.
 ---
 # Learning together
 
-University of Hawaiʻi. Star positions and swells, or rolling waves, can guide navigators.
+Star positions and swells, or rolling waves, can guide navigators.<br>
+Polynesian Voyaging Society · paraphrase only.
 
-Ngāi Tahu, The Ninth Tree. A contributor learned a skill from his grandmother and passed it on within his whānau.
+A contributor learned a skill from his grandmother and passed it on within his whānau.<br>
+Ngāi Tahu, The Ninth Tree · paraphrase only.
 
-Te Ara and Tūhono whenua. Related groups meet at a marae.
+Related groups meet at a marae.<br>
+Te Ara and Tūhono whenua · paraphrase only.

@@ -1270,7 +1270,7 @@ s06-P117-4s,(a) 8.25q = 1.5 (b) 9.35q = 1.1 and 14.85q = 1.35.,,,S,Same error on
 s06-P117-4t,(a) 65 (b) 2400 and 5400.,65|32*75|45*120,65|2400|5400,T,Same error on parts (a) and (b) of independent practice.
 s06-P117-4u,(a) b = 47 (b) x = 83 and y = 91.,,,U,Same error on parts (a) and (b) of independent practice.
 s06-P117-4v,(a) 12^6 (b) 15^4 and 14^6.,,,V,Same error on parts (a) and (b) of independent practice.
-s06-P117-3a,All three trials are true.,,,A,Error on the marked contrast.
+s06-P117-3a,"All of 6, 9 and 12 work.",,,A,Error on the marked contrast.
 s06-P117-3b,The two numbers can be equal.,,,B,Error on the marked contrast.
 s06-P117-3c,"Only n = 2 gets an output, 14.",,,C,Error on the marked contrast.
 s06-P117-3d,Underline only the subtraction on the left.,,,D,Error on the marked contrast.
@@ -1278,19 +1278,19 @@ s06-P117-3e,Draw parts of 6.5 and 0.5 units.,,,E,Error on the marked contrast.
 s06-P117-3f,Circle w as the starting amount.,,,F,Error on the marked contrast.
 s06-P117-3g,Circle the plus inside the parentheses.,,,G,Error on the marked contrast.
 s06-P117-3h,Write 37 by joining 3 and 7.,,,H,Error on the marked contrast.
-s06-P117-3i,Label the regions 4w and 8.,,,I,Error on the marked contrast.
+s06-P117-3i,Label the regions 5w and 9.,,,I,Error on the marked contrast.
 s06-P117-3j,Divide 15r by 5 but keep 35 as the other width.,,,J,Error on the marked contrast.
-s06-P117-3k,Label all seven units as variable.,,,K,Error on the marked contrast.
+s06-P117-3k,Label all sixteen units as variable.,,,K,Error on the marked contrast.
 s06-P117-3l,Mark the match at 1 and use one matching value as proof.,,,L,Error on the marked contrast.
 s06-P117-3m,5 × 3 and 11 × 0 = 0.,5*3|11*0,15|0,M,Error on the marked contrast.
-s06-P117-3n,Circle the whole product 3 × 2.,,,N,Error on the marked contrast.
+s06-P117-3n,Circle the whole product 4 × 3.,,,N,Error on the marked contrast.
 s06-P117-3o,Underline 8 + 3.,,,O,Error on the marked contrast.
 s06-P117-3p,Trace from d to t and say t depends on d.,,,P,Error on the marked contrast.
 s06-P117-3q,Move 18 across and 3 up.,,,Q,Error on the marked contrast.
 s06-P117-3r,"Ring (0,0) and give 13 at input 13.",,,R,Error on the marked contrast.
 s06-P117-3s,1.2 × 3 = 0.4.,,,S,Error on the marked contrast.
 s06-P117-3t,"4000/100, using 40 as the multiplier.",F(4000;100),40,T,Error on the marked contrast.
-s06-P117-3u,Label the remaining part 20.,20,20,U,Error on the marked contrast.
+s06-P117-3u,Label the remaining part 23.,23,23,U,Error on the marked contrast.
 s06-P117-3v,Box all four factors together and write 4^4.,,,V,Error on the marked contrast.
 sC-F118a,2 and 1/15 batches,2+F(1;15),31/15,M,Uses the leftover in liters as a fraction of a batch (unit 4 error D).
 sC-F118b,11/18 m,F(11;12)*F(2;3),11/18,N,Multiplies area by width (unit 4 error C).
@@ -1387,7 +1387,7 @@ s07-R1,"Draw 8, 12 and 20 symbols with a four-shape key.",,,L,Use the matching r
 s07-R2,Use one paper per interval.,,,L,Rebuild groups of four.
 s07-R2a,Count 4 intervals as 4 papers.,7-3,4,L,Use the matching repair on the first missed step.
 s07-R2b,Count 5 intervals as 5 papers.,3+7-5,5,L,Use the matching repair on the first missed step.
-s07-P120-1,15 to 17.,,,x,Check the given units and repeat the step independently.
+s07-P120-1,15 measures of lime and 17 of water.,,,x,Check the given units and repeat the step independently.
 s07-P120-2,503.,,,x,Check the given units and repeat the step independently.
 s07-P120-3,It always means nothing.,,,A,Trace the direction from the reference before signing.
 s07-P120-4,Both marks above zero.,,,A,Trace the direction from the reference before signing.
@@ -1410,12 +1410,12 @@ s07-P122-1,48 tags.,,,x,Check the given units and repeat the step independently.
 s07-P122-2,28.823.,,,x,Check the given units and repeat the step independently.
 s07-P122-3,-2.6°C.,,,C,Read the positions in increasing order.
 s07-P122-4,Stop at -7.4.,,,B,Trace both reflections.
-s07-P122-5,No point stays.,,,P,Follow the crease through zero.
+s07-P122-5,No point stays.,,,P,Compare each mark with its image under the fold or flipped tracing.
 s07-P122-6,Eight spaces.,,,L,Copy one fixed interval.
 s07-P122-7,Keep the claim because 2.4 is greater.,,,C,Read the positions in increasing order.
 s07-P122-8,One tick right.,,,C,Read the positions in increasing order.
 s07-P122-9,The top becomes the left end.,,,C,Read the positions in increasing order.
-s07-P123-1,22 to 17.,,,x,Check the given units and repeat the step independently.
+s07-P123-1,22 measures of the first color and 17 of the second.,,,x,Check the given units and repeat the step independently.
 s07-P123-2,90.48.,,,x,Check the given units and repeat the step independently.
 s07-P123-3,Put -7/5 on the right.,,,C,Read the positions in increasing order.
 s07-P123-4,+3/5.,,,C,Read the positions in increasing order.
@@ -1481,3 +1481,19 @@ s07-P129-8,Both graphs need only whole numbers.,,,H,Find a fractional point in a
 s07-P129-9,Both must advance by whole units.,,,S,Name the possible quantities first.
 s07-P130-1,67.,,,x,Check the given units and repeat the step independently.
 s07-P130-2,905.,,,x,Check the given units and repeat the step independently.
+s06-P117-5,"(b) 17.5 hours, from 2.50 + h = 20. (c) Above D because 21 is more than 17.50.",F(35;2),35/2,x,Adds the hourly difference to the hours and reads $21 as an hourly rate.
+s07-P121-10,None.,,,P,Check which mark lies on the crease.
+s07-P122-10,Start with -0.1.,,,C,Read the positions in increasing order.
+s07-P122-11,The first tick above -2 is greater than -0.6.,,,C,Read the positions in increasing order.
+s07-P123-10,Put -2/5 left of -4/5.,,,C,Read the positions in increasing order.
+s07-P122-12,+23 m.,,,A,Trace from the chosen zero.
+s07-P123-11,Stop at +5.3.,,,B,Trace both reflections.
+s07-P123-12,No fixed mark.,,,P,Check which mark lies on the crease.
+s07-P123-13,Give the second unit four spaces.,,,L,Repeat the same unit.
+s07-P123-14,Six tenths to the right.,,,C,Read the positions in increasing order.
+s07-P123-15,One tick left.,,,C,Read the positions in increasing order.
+s07-P120-11,Both dots go up.,,,A,Trace from the chosen zero.
+s07-P121-11,Eight tenths left.,,,L,Repeat the same unit.
+s07-P122-13,Down becomes right.,,,C,Read the positions in increasing order.
+s07-P123-16,Double the steps but keep their size.,,,L,Repeat the same unit.
+s07-P123-17,-3/2 lies right of -7/5.,,,C,Read the positions in increasing order.
