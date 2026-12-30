@@ -18,15 +18,14 @@ The Codex pool refills daily at 16:00 MST and should be used up by the next 16:0
 2026-12-29 at 13:00 MST. Claude's final reads are the bottleneck: nearly finished sections, and lessons that open other
 courses, come first.
 
-**Written so far:** 6,058 of 20,119 lessons (30 percent); 4,733 of them in the four core subjects. 39 courses are fully
+**Written so far:** 6,060 of 20,119 lessons (30 percent); 4,733 of them in the four core subjects. 40 courses are fully
 written: every core course from kindergarten to grade 5, ELA 6, science 6 and 7, World Geography I, computer science K to
-3, library K to 4, PE K to 2, and Career Exploration 6 to 8. Live counts are on curioclass.org/ops, not here.
+3, library K to 4, PE K to 2, Career Exploration 6 to 8 and Career Pathways 9 to 12. Live counts are on curioclass.org/ops, not here.
 
 | Part written | Lessons | Next |
 |---|---|---|
 | Science 8 | 159 of 160 | day 122, the strawberry lab: goggles or the paper version (later.csv L297) |
 | Health K to 2 | 82 of 84 | days 83 and 84 |
-| Career 9 to 12 | 94 of 96 | days 44 and 66; what each must do is in the whole-plan read of 2026-12-29 |
 | ELD K to 2 | 378 of 480 | units 17 to 20 |
 | SEL K to 2 | 136 of 192, and 11 unsigned drafts | section 14.2 (day 140); held out of pull requests until 14.2 and 14.3 are signed |
 | Biology | 121 of 160 | section 8.3; days 97 and 98 (7.1); days 124 on |
@@ -41,11 +40,11 @@ written: every core course from kindergarten to grade 5, ELA 6, science 6 and 7,
 | Math 7, library 5, computer science 4 | 12, 12 and 10 | section 1.2; check days 13 and 14, then 3.1; check days 11 and 12, then 3.1 |
 | Algebra II, ELA 11 | 5 each | probe sections only; they wait for earlier courses |
 
-**Answer keys:** of 374 written units, 353 have a passed blind read and none has failed; the other 21 are still being
+**Answer keys:** of 374 written units, 355 have a passed blind read and none has failed; the other 19 are still being
 written or read. `python -X utf8 scripts/keyread.py count` gives the live list, course check questions included.
 
 **Whole-plan reads (one cold read of a finished course's plans):** PE K to 2, library 4, career 9 to 12 and computer
-science 3 passed on 2026-12-29; computer science 2 had two faults, fixed the same day. The other finished courses have
+science 2 and 3 passed on 2026-12-29. The other finished courses have
 none yet.
 
 **Lanes waiting for another course** (their ledger gate stays shut until the words and skills they need are taught):
@@ -106,7 +105,7 @@ spent, account settings.
    three hours, each pool used by its reset.
 2. **At the end of the push:** the closeout above, then one result page: lessons written, faults per lesson, what the
    push cost.
-3. **Finish the nearly finished courses:** science 8, health K to 2, career 9 to 12, SEL and ELD K to 2, then their
+3. **Finish the nearly finished courses:** science 8, health K to 2, SEL and ELD K to 2, then their
    whole-plan reads and course finishes (COURSE-RUN.md, stage 7).
 4. **Up through the grades,** lowest first: math 6 and 7, ELA 7, then the high school courses as their gates open.
 5. **Whole-plan reads** for the other finished courses.

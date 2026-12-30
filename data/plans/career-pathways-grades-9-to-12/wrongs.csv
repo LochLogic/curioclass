@@ -1616,3 +1616,20 @@ s06-Show86,Voting.,,,H,Hear the reason and check it before settling the time.
 s06-Show87,A friend’s guess.,,,E,The key is evidence that can be checked.
 s06-Band,Nothing. Five is better.,,,F,Cards. The log does not show that both trials used the same slide.
 s06-TypeSize,Vote for one line.,,,H,Codes must be legible from the chair. Test a sample there.
+sC-P44-1,Homes for all three. The setting is best.,,,E,The reason is missing and one label is used three times. Ask what Lin wants from each day.
+sC-P44-2,"The field, because ovens are useful.",,,E,The reason does not touch what Ode wants. Underline the goal first.
+sC-P44-3,"Sign painters make $41,300 and jobs will grow.",,,,"The source, entry and years are missing. Box each year in the case."
+sC-P44-4,"Yes, new operators start at $37,900.",,,O,Mark the middle of a short list of wages and ask where a new worker might fall.
+sC-P44-5,450 per hour and 162%.,,,S,"A count is not a percent. Mark the whole, 450, then divide."
+sC-P44-6,65 candles per hour and 182%.,,,S,"A count is not a percent. Mark the whole, 520, then divide."
+sC-P44-7,"East 7, West 5, so East.",,,P,Adding the ratings alone skips the weights. Write 3 beside each trip rating and multiply.
+sC-P44-7,"East 11, West 13. West wins, so Ana is done.",,,Q,The choice has no later check. Ask what Ana could count after a month.
+sC-P44-8,"The table, because it has numbers.",,,L,Only one method is used. Ask what the steps gave Kofi that the table left out.
+sC-P44-9,"The field, because it is the best one.",,,E,The reason leaves out the new purpose. Ask what the worker needs to find.
+sC-P44-10,It helps with everything.,,,,No limit is named. Ask what the grouping leaves out.
+sC-P44-11,"Task, A, B, D and E. Condition, C and F.",,,,Training written as an action is filed as a task. Ask whether the worker is learning or doing the job.
+sC-X2,I fixed my plan because of the check.,,,,The reason names no finding. Point to the question number and ask what it showed.
+sC-B1,20%,20,20,S,The count was written as a percent. Mark the whole of 80.
+sC-B2,The 2025 survey.,,,,The year does not match the $24 row. Trace the figure to its own year.
+sC-B3,"Only 8% are women, so Jo should pick another job.",,,,A share of workers is read as a limit on one person. Separate who held the job from what Jo can do.
+sC-B4,Local jobs will grow 6%.,,,,A national estimate is read as a local promise. Box the area and the years.
