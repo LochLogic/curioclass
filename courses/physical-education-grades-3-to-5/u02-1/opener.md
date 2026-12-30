@@ -7,7 +7,7 @@ credit: ours
 ---
 # What changes when the target moves?
 
-Ask “What parts of a good throw help me hit a target? How can I catch what comes back?” Say “We made up these games and cases for practice.” Send the family note. Read cards aloud.
+After the day 12 demonstration ask “What parts of a good throw help me hit a target? How can I catch what comes back?” Say “We made up these games and cases for practice.” Send the family note. Read cards aloud.
 
 ## One clear direction
 
@@ -17,11 +17,17 @@ Set pairs privately. Keep feeders offset and out of swings. Toss gently into spa
 
 ## From practice to a fresh try
 
-Watch all six groups of five on day 12. Compare each child's start, step and finish with the later check. Move from solo hoop throws to paired feedback and a game with changing targets. Change marks only while stopped. Keep waiting groups stepping in view behind the line. Aim for 18 moderate minutes as tolerated. Ease down at the end.
+Watch all six groups of five on day 12. Compare each child's start, step and finish with the later check. Move from solo hoop throws to paired feedback and a game with changing targets. Change marks only while stopped. Keep waiting groups moving in view behind the line.
+
+On days 12 to 14, change jobs with each practice visit. March with easy throwing swings, lift heels while drawing in a pretend catch, side-step and freeze on the opposite foot, lift knees with low underhand swings, tap toes with a shadow roll, then show a favorite to a neighbor. Substitute brisk footwork for any untaught movement. Repeat in order. During exits use only the footwork, slowing down.
+
+On days 20 and 21 change with each visit through marching, heel lifts, toe taps, side steps, knee lifts and choice. Use feet only, without throwing patterns. Aim for 18 moderate minutes as tolerated. Ease down at the end.
+
+On short teaching days, count time beyond 25 minutes toward the listed extensions first. Book any balance under supervision before the exit. For each four-minute movement check, model for 30 seconds. Scan six groups of five for 15 seconds each as everyone repeats on the signal. Model the correction for 30 seconds, then check all six again at the same rate. Coach individual misses or reteach everyone if more than a third miss. Keep stepping between tries. If a check still needs work, pause object turns and repeat the correction and scan in two additional supervised minutes before proceeding.
 
 Watch Brook, Hill, Pine, Pond, Reed and Sky in turn on days 12 to 17, Brook on 18 and Hill and Pine on 19. Read all papers. Use the next opening for a private cue and retry. If more than a third show partly or not yet, reteach together. Otherwise coach those children while others repeat. Hide cues before evidence and collect all cards before the day 19 exit.
 
-Allow 15 minutes after days 16 and 18 for papers. After day 21 allow 15 for both cards together and ten more for folded returns. Arrange supervised makeups before feedback. For 25-minute checks use two qualified adults with separate clear lanes or arrange extra supervised time.
+Allow 15 minutes after days 16 and 18 for papers. After day 20 allow ten for file review. After day 21 allow 15 for both cards together, one for late comparisons and 15 for folded returns. Arrange supervised makeups before feedback. For 25-minute checks use two qualified adults with separate clear lanes or arrange extra supervised time.
 
 ## The same marks from first try to retry
 

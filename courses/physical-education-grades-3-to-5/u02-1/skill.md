@@ -11,13 +11,15 @@ My number ______ Group ______ Day ______
 
 My practice cue _____________________ Next try _____________________
 
-My check cue _____________________ Circle its mark below.
+Check cue from my teacher _____________________
+
+My check entry. Find that cue and circle its mark.
 
 Met     Partly     Not yet     Open (no mark yet)
 
 ## Folded return
 
-Teacher marks only. Use met, partly or not yet. Leave unseen work blank.
+Only the teacher fills these tables. Use met, partly or not yet. Leave unseen work blank.
 
 | Throw | Day 12 | Check day ___ |
 | --- | --- | --- |
@@ -35,12 +37,12 @@ Teacher marks only. Use met, partly or not yet. Leave unseen work blank.
 | Name | ____ | Start ___ Step ___ Finish ___ |
 | Watch | ____ | Detail ___ |
 
-My next cue _____________________
+My next cue after my retry _____________________
 
-Point privately.   = Lane     ↑ Send     + Receive     O Observe
+Point before lifting the flap.   = Lane     ↑ Send     + Receive     O Observe
 
 Fold this edge over the line below.
 
 Teacher symbol ______ Partner ______ Spot ______
 
-Day 22 retry ______ Next cue _____________________
+Teacher’s day 22 retry mark ______
