@@ -725,13 +725,13 @@ world-history-i,u08-3,120,model,"read work, legal status and evidence of agency 
 world-history-i,u08-3,120,case,"Black Death reports in Europe, western Asia and North Africa from 1347 to 1351",review of world-history-i u06-3 day 83,written,
 world-history-i,u08-3,121,term,"resistance: action against denied freedom, including escape, requests and revolt",review of social-studies-grade-5 u02-2 day 20. Recall only.,written,no
 world-history-i,u08-3,121,routine,"the maker's check: position, purpose, limits",review of world-history-i u02-2 day 21. Recall only.,written,
-world-history-i,u08-4,,model,"two network questions: which regions does it join, and what does our map leave out",review of world-history-i u03-3 day 38. Recall only.,planned,
-world-history-i,u08-4,,term,counterclaim (a claim that goes against yours),review of world-history-i u03-2 day 36. Recall only.,planned,no
-world-history-i,u08-4,,term,"claim, evidence and reasoning",review of world-geography-and-ancient-civilizations-i u01-3 day 8. Recall only.,planned,no
-world-history-i,u08-4,,term,petition: a written request to officials,review of social-studies-grade-3 u05-6 day 112. Recall only.,planned,no
-world-history-i,u08-4,,model,"parallel timeline: one scale, one lane for each place",review of world-history-i u01-1 day 5. Recall only.,planned,
-world-history-i,u08-4,,term,authority (how the maker of a source could know),review of world-history-i u01-3 day 11. Recall only.,planned,no
-world-history-i,u08-4,,routine,"written peer feedback, private teacher cues and independent revision of the effects claim","review of world-history-i u07-4, planned only. Supply fresh context independently.",planned,
+world-history-i,u08-4,122,model,"two network questions: which regions does it join, and what does our map leave out",review of world-history-i u03-3 day 38. Recall only.; review of world-history-i u03-3 day 38,written,
+world-history-i,u08-4,123,term,counterclaim (a claim that goes against yours),review of world-history-i u03-2 day 36. Recall only.; review of world-history-i u03-2 day 36,written,no
+world-history-i,u08-4,123,term,"claim, evidence and reasoning",review of world-geography-and-ancient-civilizations-i u01-3 day 8. Recall only.; review of world-geography-and-ancient-civilizations-i u01-3 day 8,written,no
+world-history-i,u08-4,123,term,petition: a written request to officials,review of social-studies-grade-3 u05-6 day 112. Recall only.; review of social-studies-grade-3 u05-6 day 112,written,no
+world-history-i,u08-4,123,model,"parallel timeline: one scale, one lane for each place",review of world-history-i u01-1 day 5. Recall only.; review of world-history-i u01-1 day 5,written,
+world-history-i,u08-4,125,term,authority (how the maker of a source could know),review of world-history-i u01-3 day 11. Recall only.; review of world-history-i u01-3 day 11,written,no
+world-history-i,u08-4,123,routine,"written peer feedback, private teacher cues and independent revision of the effects claim","review of world-history-i u07-4, planned only. Supply fresh context independently.; review of world-history-i u07-4 day 107",written,
 world-history-i,u08-1,110,term,crown: the ruler and government in this account,Define and use in context.,written,yes
 world-history-i,u08-1,110,term,intermediary: someone between sellers and buyers,review of world-geography-and-ancient-civilizations-ii u04-2 day 42,written,yes
 world-history-i,u08-1,111,term,decree: an official order,review of world-geography-and-ancient-civilizations-ii u04-1 day 38,written,yes
@@ -786,21 +786,21 @@ world-history-i,u08-3,118,case,E118 invented mission account of cloth and musket
 world-history-i,u08-3,119,text,E119 recognition of others in chains in Equiano's chapter 2,Reserve for independent evidence only. No earlier practice.,written,
 world-history-i,u08-3,120,case,E120 Pernambuco carrying task at a sugar estate and a French Caribbean status provision,Reserve for independent evidence only. No earlier practice.,written,
 world-history-i,u08-3,121,case,E121 invented patrol account of a settlement beyond reach,Reserve for independent evidence only. No earlier practice.,written,
-world-history-i,u08-4,,term,qualify a claim: limit it to what evidence supports,New. Use the section source notes and verify details before print.,planned,no
-world-history-i,u08-4,,case,invented seasonal road and winter closure note,New. Use the section source notes and verify details before print.,planned,
-world-history-i,u08-4,,model,"two-way exchange table with group costs, gains, spatial link, media and source limit",New. Use the section source notes and verify details before print.,planned,
-world-history-i,u08-4,,routine,"written cues beside the comparison, private revision and separate claim",New. Use the section source notes and verify details before print.,planned,
-world-history-i,u08-4,,case,E122 invented dye plot and cloth market across the ocean,Reserve for independent evidence only. No earlier practice.,planned,
-world-history-i,u08-4,,case,closing argument with five sources and a qualified judgment of interpretation I,New. Use the section source notes and verify details before print.,planned,
-world-history-i,u08-4,,case,E123 invented tax increase and inland petition about kidnapping,Reserve for independent evidence only. No earlier practice.,planned,
-world-history-i,u08-4,,case,"A1 six reserved corrections of Iberian chronology, jurisdiction and expansion",Reserve for independent evidence only. No earlier practice.,planned,
-world-history-i,u08-4,,case,A2 simultaneous three-route funding schematic,Reserve for independent evidence only. No earlier practice.,planned,
-world-history-i,u08-4,,case,A3 four consequence boxes with missions and growth of the trade,Reserve for independent evidence only. No earlier practice.,planned,
-world-history-i,u08-4,,case,"A4 sugar production, potato cultivation and a two-region schematic",Reserve for independent evidence only. No earlier practice.,planned,
-world-history-i,u08-4,,text,A5 Phillips on Whydah in 1694 beside interpretation I,Reserve for independent evidence only. No earlier practice.,planned,
-world-history-i,u08-4,,routine,four response groups with separate independent retry evidence,New. Use the section source notes and verify details before print.,planned,
+world-history-i,u08-4,122,term,qualify a claim: limit it to what evidence supports,New. Use the section source notes and verify details before print.; Limit the claim to the evidence in this task.,written,yes
+world-history-i,u08-4,122,case,invented seasonal road and winter closure note,New. Use the section source notes and verify details before print.; Use the section materials.,written,
+world-history-i,u08-4,122,model,"two-way exchange table with group costs, gains, spatial link, media and source limit",New. Use the section source notes and verify details before print.; Use the section materials.,written,
+world-history-i,u08-4,123,routine,"written cues beside the comparison, private revision and separate claim",New. Use the section source notes and verify details before print.; Use the section materials.,written,
+world-history-i,u08-4,122,case,E122 invented dye plot and cloth market across the ocean,Reserve for independent evidence only. No earlier practice.; Use only in the assigned independent task.,written,
+world-history-i,u08-4,123,case,closing argument with five sources and a qualified judgment of interpretation I,New. Use the section source notes and verify details before print.; Use the section materials.,written,
+world-history-i,u08-4,123,case,E123 invented tax increase and inland petition about kidnapping,Reserve for independent evidence only. No earlier practice.; Use only in the assigned independent task.,written,
+world-history-i,u08-4,124,case,"A1 six reserved corrections of Iberian chronology, jurisdiction and expansion",Reserve for independent evidence only. No earlier practice.; Use only in the assigned independent task.,written,
+world-history-i,u08-4,124,case,A2 simultaneous three-route funding schematic,Reserve for independent evidence only. No earlier practice.; Use only in the assigned independent task.,written,
+world-history-i,u08-4,124,case,A3 four consequence boxes with missions and growth of the trade,Reserve for independent evidence only. No earlier practice.; Use only in the assigned independent task.,written,
+world-history-i,u08-4,124,case,"A4 sugar production, potato cultivation and a two-region schematic",Reserve for independent evidence only. No earlier practice.; Use only in the assigned independent task.,written,
+world-history-i,u08-4,124,text,A5 Phillips on Whydah in 1694 beside interpretation I,Reserve for independent evidence only. No earlier practice.; Use only in the assigned independent task.,written,
+world-history-i,u08-4,125,routine,four response groups with separate independent retry evidence,New. Use the section source notes and verify details before print.; Use the section materials.,written,
 world-history-i,u08-2,115,text,148 ONAMIAP Quechua and Aymara entries and separate Aymara public detail,review of world-history-i u04-3 day 59,written,
-world-history-i,u08-4,,case,sheep and tomatoes moving in opposite directions across the Atlantic,Reserve for the comparison table. Check regional effects separately.,planned,
+world-history-i,u08-4,122,case,sheep and tomatoes moving in opposite directions across the Atlantic,Reserve for the comparison table. Check regional effects separately.; Use only in the assigned independent task.,written,
 world-history-i,u08-3,,text,Candomblé and Lukumí public community descriptions as present-day connections,Source to check. Use public communication and kinship accounts if unavailable.,planned,
 world-history-i,u09-1,,model,"two network questions: which regions does it join, and what does our map leave out",review of world-history-i u03-3 day 38. Recall in context.,planned,
 world-history-i,u09-1,,term,supporting question (a smaller question that helps answer the big one),review of world-history-i u01-1 day 4. Recall in context.,planned,no
@@ -1300,3 +1300,23 @@ world-history-i,u08-3,119,term,mortality: here deaths relative to a specified po
 world-history-i,u08-3,120,case,invented adult movement restriction and a 1912 memoir about 1898,Invented for this day only.,written,
 world-history-i,u08-3,120,term,plantation: a large farm,review of world-history-i u08-3 day 117,written,no
 world-history-i,u08-3,121,case,invented Ridge Path wells and an imposed household movement restriction,Invented for this day only.,written,
+world-history-i,u08-4,122,term,"Columbian Exchange: transfers of plants, animals and diseases between the Americas and other regions after Atlantic contact",review of world-history-i u08-2 day 113,written,no
+world-history-i,u08-4,122,term,pasture: land where animals graze,review of world-history-i u08-2 day 113,written,no
+world-history-i,u08-4,122,term,maroon communities: settlements formed by people who escaped enslavement and their descendants,review of world-history-i u08-3 day 121,written,no
+world-history-i,u08-4,122,case,Invented ferry plan between island farms and mainland docks,Apply the network questions to access.,written,
+world-history-i,u08-4,122,case,Invented patrol post and escape beyond its reach,review of world-history-i u08-3 day 121,written,
+world-history-i,u08-4,122,skill,"Combine a map, named accounts and dated data to explain who could gain or lose access to land",Distinguish possible effects from measured outcomes.,written,
+world-history-i,u08-4,123,text,Afonso I of Kongo's 1526 letters on seizures and royal control,review of world-history-i u08-3 day 118,written,
+world-history-i,u08-4,123,text,interpretation I on coastal rulers and Kongo,review of world-history-i u08-3 day 118,written,
+world-history-i,u08-4,123,text,Equiano on crowding and lack of fresh air in chapter 2,review of world-history-i u08-3 day 119,written,
+world-history-i,u08-4,123,case,Pueblo Revolt of 1680 and coordination at Taos Pueblo,review of world-history-i u08-2 day 115,written,
+world-history-i,u08-4,123,text,UCTP Taíno history introduction and separate continuity selection,review of world-history-i u08-1 day 110,written,
+world-history-i,u08-4,123,term,perspective (where a speaker stands),review of world-history-i u08-3 day 118,written,no
+world-history-i,u08-4,123,case,Invented bridge saving time and change from vegetables to flax,Separate counterclaim practice from the smaller repair.,written,
+world-history-i,u08-4,123,skill,"Weigh five attributed selections, answer an objection and bound a current interpretation",Use the revised evidence independently.,written,
+world-history-i,u08-4,124,none,Unit 8 assessment only,No new teaching. Use the revised comparison once.,written,
+world-history-i,u08-4,125,routine,revise the weakest explanation using parallel evidence and identify the change,review of world-history-i u07-4 day 109,written,
+world-history-i,u08-4,125,case,Invented vote count at a dock meeting and four guided contrasts with an extra warehouse diary,"Keep evidence about access, losses, changed land and enforcement distinct.",written,
+world-history-i,u08-4,125,case,"Independent tests of order dates, fees, orchard chronology and the limits of a collector’s account",Reveal only after guided work.,written,
+world-history-i,u08-4,125,skill,Choose a priority from written feedback and apply it to unfamiliar evidence,Keep the historical revision separate from the parallel test.,written,
+world-history-i,u08-1,111,text,Isaac Abravanel recalls his expulsion from Spain and completing his commentary on Kings in exile,U8-abravanel. Compare with the Italian Jewish writer's report of the announcement.,written,
