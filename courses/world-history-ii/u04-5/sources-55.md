@@ -39,7 +39,7 @@ S • February 2 ticket book. South line sold 40 tickets.
 
 Panel A • Covenant, article 22, 1919. Some communities could receive provisional recognition as independent nations while receiving advice and assistance.
 
-Panel B • 1920 allocation. France was designated for Syria. Britain was designated for Palestine and Mesopotamia.
+Panel B • 1920 allocation. France was designated for Syria. Britain was designated for Palestine and Mesopotamia. (Palestinian Arabs, the majority, and Jews lived in Palestine.)
 
 **Display key.** Syria F / Palestine B / Mesopotamia B. F France. B Britain.
 

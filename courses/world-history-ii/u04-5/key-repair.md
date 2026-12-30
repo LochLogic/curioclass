@@ -19,7 +19,7 @@ Also attach each applicable E56 contrast below, even with a different priority. 
 
 **B • Combat.** Test complete safety. Trace a soldier’s exposure on leaving cover under machine-gun fire. Connect repeated attacks to cumulative losses.
 
-**C • Participation.** Test Europe alone. Trace Indian troops to Belgium, African soldiers in Togoland and Chinese workers in France. Label distinct roles.
+**C • Participation.** Test Europe alone. Trace Indian troops to Belgium, African soldiers in Togoland, African carriers in East Africa, some forced to serve, and Chinese workers in France. Label distinct roles.
 
 **D • Evidence.** Test denial against 3f. Connect the relatives’ deportation to the separate diplomatic report of expulsions across districts. Explain what the two accounts establish together.
 
@@ -31,7 +31,7 @@ Also attach each applicable E56 contrast below, even with a different priority. 
 
 **H • 2b.** Test an entry claim. Connect renewed submarine attacks to US entry and distinguish this cause from later American reinforcements.
 
-**H • 3f.** Compare the family’s Armenian testimony with the wider historical record. Assyrians and Greeks also suffered persecution. Keep the witness’s reach distinct from the wider finding.
+**H • 3f.** Compare the family’s Armenian testimony with the wider historical record. The Ottoman campaign was also a genocide of Assyrians and Greeks. Keep the witness’s reach distinct from the wider finding.
 
 **H • 4b or 5a.** Match the crater to one damaged site, the treaty to obligations and the timeline to sequence. Identify missing land surveys or household tax data before inferring effects.
 
@@ -49,13 +49,13 @@ Also attach each applicable E56 contrast below, even with a different priority. 
 
 **K • Appeals.** A recruitment poster asks readers to enlist. Compare its aim with independent enlistment records and reports of motives. Separate action from consent.
 
-**L • Responsibility.** Replace collective blame with Ottoman authorities organizing deportation and mass killing of Armenians. Separate those decisions from descendants living today.
+**L • Responsibility.** Replace collective blame with Ottoman authorities organizing the genocide of Armenians, Assyrians and Greeks. Separate those decisions from descendants living today.
 
 **M • Art.** Test treaty origin against Kandinsky’s 1913 ink drawing and Woolf’s 1921 collection. Order both around 1919 and name an experiment in each.
 
 **N • Spread.** Trace 1918 reports from Japan in May to Australia by July. Test the national nickname against both locations without assuming a route or origin.
 
-**O • Boundaries.** Compare Jerusalem in two keys. In 1916 brown meant proposed international administration. In 1922 P meant British administration of Palestine. Distinguish the 1917 Balfour declaration about a Jewish national home and safeguards from a border decision.
+**O • Boundaries.** Compare Jerusalem in two keys. In 1916 brown meant proposed international administration. In 1922 P meant British administration of Palestine. The 1917 Balfour declaration favored a Jewish national home and did not name Palestinian Arabs, the majority. Distinguish it from a border decision.
 
 **P • Damage.** Compare compensation under article 45 with Kennedy’s evidence of rebuilding by spring 1920. Use later land surveys to test recovery.
 

@@ -25,13 +25,13 @@ Russia’s monarchy fell in 1917, Austria-Hungary fragmented in 1918 and the Tur
 
 The republic began in 1923. The state adopted Latin-based letters in 1928 to make literacy easier and promote a shared national culture through education.
 
-**3e** Explain supervised outside administration. Mark French Syria and Lebanon, British Palestine, separate Transjordan under British oversight and Iraqi government under British influence in 1922. Infer a later state effect. Treaty dates clarify the distinction and are optional.
+**3e** Explain supervised outside administration. Mark French Syria and Lebanon, British Palestine, separate Transjordan under British oversight and Iraqi government under British influence in 1922. Infer a later state effect. Treaty dates clarify the distinction and are optional. Accept effects on named peoples, such as Palestinian Arabs, the majority in Palestine, and Jews.
 
 The League entrusted outside powers with administration toward self-rule. France administered Syria and Lebanon. Britain administered Palestine and oversaw a separate Transjordan administration. Iraq had its own government under British influence. The alliance signed in 1922 took effect after ratification in 1924. Administrative divisions influenced later borders.
 
-**3f** Identify Ottoman responsibility, Armenian deportation and mass murder and persecution of Assyrians and Greeks. Connect both independent details to forced removal. Explain survival from the journey or recall a separate example and connect it to community continuity. The relief journey shows the family lived to help other survivors. It does not establish coercion in 1922.
+**3f** Identify Ottoman authorities as organizers, the deportation and mass murder of Armenians and the genocide of Assyrians and Greeks. Accept a clear account of what was done even if the word genocide is missing. Connect both independent details to forced removal. Explain survival from the journey or recall a separate example and connect it to community continuity. The relief journey shows the family lived to help other survivors. It does not establish coercion in 1922.
 
-Ottoman authorities deported and murdered Armenians on a mass scale. Assyrians and Greeks also faced targeted violence. Terzian’s relatives were deported and Morgenthau reported expulsions across districts. Both support organized forced removal. Collecting Armenian books for a museum kept community history alive.
+Ottoman authorities deported and murdered Armenians on a mass scale. Their campaign was also a genocide of Assyrians and Greeks. Terzian’s relatives were deported and Morgenthau reported expulsions across districts. Both support organized forced removal. Collecting Armenian books for a museum kept community history alive.
 
 **3g** Describe Allied dominance in Paris and distinguish the treaty with Germany from other settlements.
 

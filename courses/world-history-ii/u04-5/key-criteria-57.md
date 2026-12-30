@@ -17,7 +17,7 @@ German unification shifted power. National ambitions deepened imperial rivalry, 
 
 Entrenched defenders could hold ground with machine guns. Attackers crossing open ground repeatedly faced concentrated fire, adding casualties over months.
 
-**2b** Distinguish Indian and African troops from Chinese support labor. Explain an entry pressure and a supported consequence.
+**2b** Distinguish Indian and African troops from Chinese support labor. Accept African carriers, some forced to serve, as well as soldiers. Explain an entry pressure and a supported consequence.
 
 Empires deployed Indian and African troops while Chinese laborers moved supplies. Renewed submarine warfare threatened shipping, helping bring America in and reinforcing Allied armies.
 
