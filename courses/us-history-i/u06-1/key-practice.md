@@ -40,7 +40,13 @@ audience: teacher
 
 **P101-2.** April 4, 1885. It disputed the extent of library rejection. (E)
 
-**P101-3.** Huck destroys a letter that could betray Jim. Hartford questioned widespread library rejection. In 2000 critics opposed required reading because of harmful language. The story records neither library decisions nor readers’ responses, so it cannot settle either dispute. (I)
+**P101-3.** Huck destroys a letter that could betray Jim. In 1885 Hartford questioned widespread library rejection. In 2000 critics opposed required reading because of harmful language. The story records neither library decisions nor readers’ responses, so it cannot settle either dispute. Accept Concord’s objection to coarseness as the 1885 ground. (I)
+
+**P97-4.** The academy blocks schooling. The trade blocks access to training despite legal freedom. (A)
+
+**P97-5.** An official applying the rule can allow or block access. Accept another supported actor. (A)
+
+**P98-4.** They made books available while the museum still excluded them. (A)
 
 **P98-5.** They can pool resources to help each other but lack permission to hold the meeting. (A)
 
@@ -49,6 +55,18 @@ audience: teacher
 **P100-5.** No. Without a permit the visitor fails the laboratory’s admission rule. Accept equivalent reasoning. (A)
 
 **P99-4.** Residents could avoid council meetings. Repeated targeting across towns and official inaction could sustain the threat. Accept repetition or official tolerance as evidence of a pattern. (Q)
+
+**P100-4.** Hiring records after June could identify appointees. (B)
+
+**P100-6.** Unequal study time could affect scores, so the comparison cannot establish greater talent. (C)
+
+**P100-7.** The speaker exposes pain that outward smiles conceal. Accept a supported contrast. (E)
+
+**P101-4.** One essay found a route to publication. Other barriers may remain. (D)
+
+**P101-5.** One writer supplies one response. (E)
+
+**P101-6.** A record of decisions covering every library in the stated group. (E)
 
 ## Second tries
 
