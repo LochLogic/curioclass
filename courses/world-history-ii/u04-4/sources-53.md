@@ -11,11 +11,11 @@ credit: Curio Class with sources identified in the course source list
 
 Name ________________________
 
-**Influenza, 1918–1920.** March 1918 • Camp Funston, Kansas, reported illness. Troops spread infection through ports across the Atlantic. By April • Europe’s western front. Hospitals struggled. October • Chicago closed theaters and night schools. November • Wellington, New Zealand, opened emergency hospitals.
+**Influenza, 1918–1920.** 1918 • March • Camp Funston, Kansas, reported illness. Troops spread infection through ports. By April • Europe’s western front. Hospitals struggled. October • Chicago closed theaters and night schools. November • Wellington, NZ, opened emergency hospitals.
 
 **September 1918** • Camp Devens (Massachusetts) • Over 14,000 soldiers ill.
 
-Curio Class paraphrases • US Census Bureau, CDC (Chicago), NZ History (Wellington facts).
+Curio Class paraphrases • US Census Bureau, CDC (Chicago), NZ History (Wellington).
 
 **VirginiaWoolf, Kew Gardens, 1921 collection.** Voluminous = full. Intricate = complex.
 

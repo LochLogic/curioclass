@@ -13,24 +13,24 @@ Name ________________________
 
 **Source strips**
 
-Turkish law, 1928 • A Latin-based alphabet replaced the earlier script for Turkish.
+Turkish law, 1928 • Turkish switched to a Latin-based alphabet.
 
 Sykes-Picot, 1916 • Britain and France secretly proposed zones of influence.
 
-Turkish assembly, 1923 • Atatürk became president of the republic.
+Turkish republic, 1923 • Atatürk became president.
 
-Balfour, 1917 • Britain supported a Jewish national home in Palestine while stating protection for existing non-Jewish communities’ civil and religious rights.
+Balfour, 1917 • Britain supported a Jewish national home in Palestine and safeguards for existing non-Jewish communities’ civil and religious rights.
 
-Curio Class summaries of Sykes-Picot and Balfour (US public domain). Turkish entries paraphrase Hacettepe’s alphabet study and the Turkish cultural ministry’s Atatürk biography.
+Curio Class summaries • Sykes-Picot and Balfour (US public domain). Paraphrases • Hacettepe alphabet study, Turkish cultural ministry’s Atatürk biography.
 
-**Keys.** North up. Match numbers across dates. Relative locations.
+**Keys.** North up. Approximate. Match numbers.
 
 1916 proposal | West | Inland | East
 ---|---|---|---
 North | 1 • omitted | 2 • A | 3 • Red
 South | 4 • Brown | 5 • omitted |
 
-A • French influence. Red • British control. Brown • International administration. Selected zones only.
+A • French influence. Red • British control. Brown • International administration. Selected zones.
 
 1922 authority | West | Inland | East
 ---|---|---|---
@@ -41,9 +41,9 @@ F • France. P • Britain. J • Separate administration under British oversig
 
 2 Damascus, 3 Baghdad, 4 Jerusalem. The map shows ___ at this date.
 
-Curio Class keys from Sykes-Picot and mandate notes (US public domain). Locations and dates paraphrased from *Colonial Mapping* and the Anglo-Iraqi treaty.
+Curio Class keys • Sykes-Picot and mandate notes (US public domain). Paraphrases • *Colonial Mapping*, Anglo-Iraqi treaty.
 
-**Invented.** A mandate administration proposes a road through orchards to a neighboring district’s local-language schools. Its railway to another town’s cultural center could cross or bypass village pasture.
+**Invented.** A mandate administration proposes a road through orchards to another district’s local-language schools. Its railway to another town’s cultural center could cross or bypass village pasture.
 
 ---
 
