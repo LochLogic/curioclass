@@ -74,3 +74,5 @@ girls sent it on to a Union general.
 > want to see you as bad as ever now my Dear Children I want you to be contented with whatever may be your lots be
 > assured that I will have you if it cost me my life ... If Diggs dont give you up this Government will and I feel
 > confident that I will get you
+
+Gloss: *Diggs*, the family that still held one of his daughters in slavery.

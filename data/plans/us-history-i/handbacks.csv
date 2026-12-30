@@ -1,18 +1,18 @@
 from_day,to_day,what,where,minutes,error,note
 71,72,s05-R1,own,5,A,"readiness gap 1: case A on Second try 72 in the small group; for more than eight, the warm-up does it with the class"
 71,73,s05-R2,own,5,B,"readiness gap 2: case B on Second try 73 in the small group; for more than eight, the warm-up does it with the class"
-71,78,s05-R1 s05-R2,warm-up,5,C,questions 1 and 2 rechecked for two minutes before s05-P78-1
+71,78,s05-R1 s05-R2,warm-up,2,C,questions 1 and 2 rechecked for two minutes before s05-P78-1
 71,85,s05-R3,teach,5,F,"readiness gap 3, reasked on day 83: the three amendments in their own words, then Second try 85"
 71,86,s05-R4,own,0,Z,"readiness gap 4, reasked on day 83: case Z on Second try 86, a right and its enforcement"
-78,79,s05-X78,warm-up,5,C,"if more than a third miss the Proclamation's reach, the warm-up and first five minutes repair it"
-78,79,s05-P78-1 s05-P78-2,warm-up,3,J,"students correct their own timelines as the order is read, then keep them in folders for day 89"
-79,80,s05-X79,warm-up,5,D,battle effects and roles; the land question goes to the small group
-79,80,s05-P79-1,warm-up,2,C,answers read aloud and judged in class
+78,79,s05-X78,warm-up,3,C,"a new place, s05-P79-1; if more than a third miss the Proclamation's reach, the gloss list is read first"
+78,79,s05-X78,Alone,4,L,"small group: error L, and error C when the warm-up did not repair it; they may leave out the Gettysburg row"
+78,79,s05-P78-1 s05-P78-2,warm-up,2,J,"students correct their own timelines as the order is read, then keep them in folders for day 89"
+79,80,s05-X79,warm-up,3,D,"errors D, M and N; for a third or fewer, the correction is written on the ticket"
+79,80,s05-X79,Pairs,4,K,"small group once pairs are writing: day 79 Sources E and H"
 79,82,s05-P79-2,warm-up,0,D,"practice: written comments on the organizer, back in the folder with day 80's organizer on day 82, for day 89 study; not scored"
-80,82,s05-X80 s05-P80-2,warm-up,5,O,"day 81 is a writing day, so the day 80 repair (errors O, E or H) and the organizer return wait for day 82's warm-up"
-80,82,s05-X80,warm-up,0,E,women's service left out: students add Cumming's nursing from day 80's Source B in day 82's warm-up
-80,81,s05-P80-1,warm-up,2,N,judged aloud before writing starts
-81,82,s05-P81-1,warm-up,0,I,stays in the essay folder with draft 2
+80,82,s05-X80 s05-P80-1 s05-P80-2,warm-up,5,O,"day 81 is a writing day, so the day 80 repair (errors O, E or H) and the organizer return wait for day 82's warm-up"
+80,82,s05-X80,warm-up,0,E,women's service left out: instead of s05-P82-1 the student rereads day 80 Sources B and C and writes one thing each woman did
+81,84,s05-P81-1,warm-up,0,I,"on the student page, back with draft 2"
 81,84,essay 1 draft 2 and revision note s05-W81 s05-X81,warm-up,2,I,"feedback written during days 82 and 83, 14 drafts a day by the count in the section 5.3 opener, returned in day 84's warm-up"
 82,83,s05-X82,own,5,H,Second try 83 in a small group for errors A and H; the warm-up holds the amendments question
 82,87,s05-X82,teach,0,H,the question-and-investigate move returns for historians' accounts
