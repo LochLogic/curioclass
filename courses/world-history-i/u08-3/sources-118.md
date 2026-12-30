@@ -21,8 +21,8 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 **Letter one.** Afonso blamed merchants for disorder and loss of population. He asked Portugal to stop sending traders and to help end the trade out of his kingdom.
 
-**Letter two.** Afonso described kidnappings of free people, including relatives of nobles. He reported a rule requiring officials to investigate whether people facing sale were free.
+**Letter two.** Afonso wrote that some of his own people seized free people, including relatives of nobles, and sold them to Portuguese buyers. He reported a rule requiring officials to investigate whether people facing sale were free.
 
 *Both letters from the Pohlman Pavilion teaching handout, document 3. Paraphrases only. Translation rights unverified.*
 
-Writer __________ Audience __________ Request __________ Independent check __________
+Copy these headings into your notebook for each letter. Writer, audience, request, independent check.
