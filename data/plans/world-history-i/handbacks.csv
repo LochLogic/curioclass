@@ -24,6 +24,7 @@ from_day,to_day,what,where,minutes,error,note
 35,36,s03-X35b,own,0,F,on the same slip: what a book adds to a witness
 36,37,s03-X36,own,5,G,section 3.3 writes the repair: turn the name of a source into a question
 36,37,s03-X36b,own,0,P,"on the same slip: name who gained and who paid, with a detail"
+36,37,s03-P36-4,warm-up,0,,"ten paragraphs go back, each with one line about the answer to the counterclaim"
 37,38,s03-X37,own,5,D,Second try 38: a market does not cancel a burned town
 37,38,s03-X37b,own,0,E,on the same slip: a number from a late writer
 38,39,s03-X38,own,5,C,Second try 39: a map with one arrow
