@@ -10,6 +10,8 @@ The shape of the day (where the readers' own checks fail most)
 22. When children take turns or the class rotates, multiply it out for the largest class, on every path, with the change time. If it does not fit, change the plan, not the sum.
 23. A fix goes everywhere the old wording stood: day page, student page, home page, key, section plan and ledger rows. Search for the old words, then read the fixed days once more from the top.
 73. A changed number or minute is changed in every layer at once: day, home bullets, prep_min or mark_min and its why, opener, section plan, ledger, key. Then add each total up again. Extensions the plan promises stand on the day with their own minutes.
+74. The 45 minute version cuts blocks, so it also says which steps go. Add the timed steps inside every shortened block and make them fit it. A line drawn before class or copied from the board often saves the two minutes.
+75. A page is for a teacher in a school. Never write "ask the lead" or "confirm with the lead" on a day, opener or plan. Say what to arrange, or settle it in the unit plan first.
 47. Before you move or cut a line, ask what it carried: feedback a child was promised, a repair, a sheet, a check. Give each one a new place with its own minutes, or keep the line. Most new faults in a second read come from an edit that dropped a promise made on another day.
 42. Mend the piece itself. A new direction that works around a faulty sheet, map or question is not a fix.
 24. The short lesson is a real plan. When it gives a part fewer minutes, it says what is left out inside that part and how the minutes that remain are split. "Eight minutes together" with ten minutes of steps still in it is a hard fault. Never cut the check of every child, the time alone or the return of a paper.
@@ -27,6 +29,7 @@ The shape of the day (where the readers' own checks fail most)
 71. Before every exit, name what is closed or covered: notebooks, folders, the class chart, the board, the posted procedure. If an open page holds what the ticket asks for, the ticket shows nothing.
 43. Say how the teacher sees every paper, with seconds for each look and time for students to write first. Reading full answers from thirty students in one minute is a hard fault. Ask for one large word or mark to hold up, or walk the rows and look for one thing.
 44. A repair covers every kind of miss the exit can show, in every lettered part. A student who misses the repair too gets a second try on a named day with its own minutes.
+76. When a repair says "if more than a third missed it, stop the class", count nearly and not yet together, and say so on the page. Otherwise a class that is half nearly never gets the repair.
 36. Practice for the whole class at once uses only moves that are safe on every child's spot. A jump, a throw or a mat move needs its own landing, space or mat for each child doing it at that moment, at the exit too.
 37. List every paper and supply the day touches: a sheet from an earlier day, what attaches it, what it goes into. One per child when each child needs it. A paper that changes hands carries its owner's number.
 45. Anything that must be grown, dried, ordered or set out ahead has a line on the day the teacher starts it. A note on the day it is used comes too late.
