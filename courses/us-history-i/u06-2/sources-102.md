@@ -21,7 +21,7 @@ B. Article II, 1868. R marks the reservation side of the western boundary.
 
 The treaty follows 104° west northward from Nebraska to 46° north. It promises “absolute and undisturbed use and occupation” within the described area. (Fort Laramie Treaty, National Archives.)
 
-**Changes.** Gold seekers entered in violation of the treaty after the 1874 discovery. Lakota and Northern Cheyenne resisted. Congress took the Black Hills in 1877. The Supreme Court in 1980 upheld a monetary award with interest. The remedy did not transfer the Hills back. (National Park Service and United States v. Sioux Nation.)
+**Changes.** Gold seekers entered in violation of the treaty after the 1874 discovery. Lakota and Northern Cheyenne resisted. Congress took the Black Hills in 1877. The Supreme Court in 1980 upheld a monetary award with interest. The remedy did not transfer the Hills back. Lakota nations have refused the money and say the land was never for sale. (National Park Service, United States v. Sioux Nation and Simple Civics.)
 
 **Governments today.** The Oglala Sioux Tribe identifies an elected council at Pine Ridge. The Rosebud Sioux Tribe lists its offices at Rosebud, South Dakota. These Lakota governments have separate public records. (Each government’s own site.)
 
