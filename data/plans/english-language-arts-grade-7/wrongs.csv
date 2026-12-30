@@ -171,3 +171,427 @@ s01-P26-4,Moved.,,,M,Prefer the verb conveying the path.
 s01-P30-1,Removed proves the plan was done then.,,,U,Locate a forecast word in its dated context.
 s01-P30-3,It has causes. List the title and the date.,,,F,Show development in a connected explanatory outline and make the reference clear.
 s01-P30-2,Mom’s question proves what happened to the whole river.,,,X,"Distinguish the genres, state a supported main point and add the caption’s place and time."
+s02-X31,Farming.,,,A,Topics substitute for developing central ideas.
+s02-X31,Someone changed something.,,,AA,Details are named without locating them in the text.
+s02-X32,Dust and stems.,,,A,Topics substitute for developing central ideas.
+s02-X32,Farmers stupidly ruined everything.,,,B,Opinion enters an objective summary.
+s02-X33,"Prices fell first, so they caused drought.",,,C,Sequence is treated as causation.
+s02-X33,Three things went wrong.,,,AA,Details are named without locating them in the text.
+s02-X34,Both are clauses because both have several words.,,,D,A clause is classified without checking subject and predicate.
+s02-X35,He spoke and then a law passed.,,,C,Sequence is treated as causation.
+s02-X35,He did it all himself.,,,P,A source's evidence is extended beyond its scope.
+s02-X36,My group agrees about strips.,,,Q,Social agreement substitutes for evidence.
+s02-X36,Strips always stop erosion.,,,P,A source's evidence is extended beyond its scope.
+s02-X37,The observer recorded what Nell sent.,,,N,Fictional detail is treated as historical evidence.
+s02-X38,I like the story better.,,,O,Preference substitutes for a text-supported comparison.
+s02-X38,The times differ.,,,R,Historical accuracy substitutes for explaining a fictional choice's effect.
+s02-X38,The family clock corrects the official record.,,,N,Fictional detail is treated as historical evidence.
+s02-X39,This proves every farm was destroyed.,,,P,A source's evidence is extended beyond its scope.
+s02-X40,"Farmers planted grass on the slope, and runoff slowed. Compound means two.",,,E,Sentence labels substitute for explaining relationships.
+s02-X41,Two rows saved 45 yards of soil on real farms.,,,P,A source's evidence is extended beyond its scope.
+s02-X42,Yesterday Jo told Lee the harvest ended.,,,F,A modifier attaches to the wrong noun.
+s02-X42,"Looking across the field, the stalks caught Jo’s eye.",,,G,An opening modifier has no logical actor.
+s02-A1,Dust and Bennett.,,,A,Topics substitute for developing central ideas.
+s02-A1,Farmers deserved the damage.,,,B,Opinion enters an objective summary.
+s02-A2,Roosevelt acted first and crews worked later.,,,C,Sequence is treated as causation.
+s02-A2,People worked on the project somewhere.,,,AA,Details are named without locating them in the text.
+s02-A3,"Both groups have several words, so both are clauses.",,,D,A clause is classified without checking subject and predicate.
+s02-A4,"Simple, compound, complex, compound-complex. No relationships given.",,,E,Sentence labels substitute for explaining relationships.
+s02-A5,Bennett showed a field to dusty lawmakers.,,,F,A modifier attaches to the wrong noun.
+s02-A5,"Walking across the field, soil flew into my eyes.",,,G,An opening modifier has no logical actor.
+s02-X44,Topic note left unchanged.,,,A,Topics substitute for developing central ideas.
+s02-X44,Opinion note left unchanged.,,,B,Opinion enters an objective summary.
+s02-X44,Order note left unchanged.,,,C,Sequence is treated as causation.
+s02-X44,Evidence note left unchanged.,,,AA,Details are named without locating them in the text.
+s02-X44,Function note left unchanged.,,,D,A clause is classified without checking subject and predicate.
+s02-X44,Relationship note left unchanged.,,,E,Sentence labels substitute for explaining relationships.
+s02-X44,Attachment note left unchanged.,,,F,A modifier attaches to the wrong noun.
+s02-X44,Actor note left unchanged.,,,G,An opening modifier has no logical actor.
+s02-X44,Scope note left unchanged.,,,P,A source's evidence is extended beyond its scope.
+s02-A6,A random list of facts with no preview.,,,H,An explanation lacks an organizing preview.
+s02-A7,Everyone knows it was bad.,,,I,Unsupported assertion substitutes for source development.
+s02-A8,Also there was soil. Also people acted. Also there was wind.,,,J,Repeated connectors substitute for cohesion.
+s02-A9,Drought means wind.,,,K,A domain term receives an inaccurate meaning.
+s02-A10,"So, yeah, the whole thing was super awful.",,,L,Casual commentary disrupts formal style.
+s02-A11,Next I will predict earthquakes.,,,M,A conclusion introduces an unrelated claim.
+s02-A12,I agree with the group.,,,Q,Social agreement substitutes for evidence.
+s02-A13,I took every turn and changed the task.,,,W,Turns or the agreed task are ignored in discussion.
+s02-A14,What did you eat today?,,,X,A discussion question does not ask for elaboration on the topic.
+s02-A15,I repeat my claim without considering your evidence.,,,Y,A claim is repeated after new evidence is given.
+s02-A16,This is the observer’s exact record of Grandpa’s thoughts.,,,N,Fictional detail is treated as historical evidence.
+s02-A17,A list of objects and a greeting change nothing.,,,T,Dialogue or description does not develop the events.
+s02-A18,The scene jumps backward and forward without warning.,,,U,A time shift has no signal.
+s02-A19,A list of colors gives no sense of the action.,,,T,Dialogue or description does not develop the events.
+s02-A20,Next winter we will have a different fence.,,,V,A conclusion does not follow from the narrated events.
+s02-A21,I recopied it neatly.,,,S,"Revision changes appearance, not what confused the reader."
+s02-A22,This proves what all families believed.,,,N,Fictional detail is treated as historical evidence.
+s02-A22,The accounts differ in dialogue.,,,R,Historical accuracy substitutes for explaining a fictional choice's effect.
+s02-A23,"First came 1935, then 1937.",,,C,Sequence is treated as causation.
+s02-A24,The law was sent. It was sent. They sent it.,,,AA,Details are named without locating them in the text.
+s02-A25,I prefer the new word.,,,O,Preference substitutes for a text-supported comparison.
+s02-A26,It must be true because the government says so.,,,Z,A claim is accepted because a government text states it.
+s02-A26,Ada proves everyone agreed.,,,N,Fictional detail is treated as historical evidence.
+s02-A27,Money and laws.,,,A,Topics substitute for developing central ideas.
+s02-A27,The agency was wonderful.,,,B,Opinion enters an objective summary.
+s02-A28,The bars prove national recovery.,,,P,A source's evidence is extended beyond its scope.
+s02-A29,The longer group must be a clause.,,,D,A clause is classified without checking subject and predicate.
+s02-A30,Four labels alone without notes on meaning.,,,E,Sentence labels substitute for explaining relationships.
+s02-A31,The agency sent seeds to selected farmers.,,,F,A modifier attaches to the wrong noun.
+s02-A31,"Surveying the watershed, a plan took shape.",,,G,An opening modifier has no logical actor.
+s02-X45,The weather log records Gran’s words.,,,N,Fictional detail is treated as historical evidence.
+s02-X45,"“Hello,” I said. Nothing changed.",,,T,Dialogue or description does not develop the events.
+s02-X45,I am outside. I was at breakfast. I am outside.,,,U,A time shift has no signal.
+s02-X45,Next year I will buy a bicycle.,,,V,A conclusion does not follow from the narrated events.
+s02-X46,"Farms, government, grass.",,,H,An explanation lacks an organizing preview.
+s02-X47,He was obviously the best scientist.,,,I,Unsupported assertion substitutes for source development.
+s02-X47,1903. Chemistry. Office. No plan.,,,H,An explanation lacks an organizing preview.
+s02-X48,"Also, a tool passes. Also, stalks.",,,J,Repeated connectors substitute for cohesion.
+s02-X48,Stubble is loose soil.,,,K,A domain term receives an inaccurate meaning.
+s02-X49,His idea was pretty cool.,,,L,Casual commentary disrupts formal style.
+s02-X49,Every landowner adopted his plan.,,,M,A conclusion introduces an unrelated claim.
+s02-X50,My heading is Information. Any order works.,,,H,An explanation lacks an organizing preview.
+s02-X50,I copied it in ink to make it neat.,,,S,"Revision changes appearance, not what confused the reader."
+s02-X51,Only “but” is underlined.,,,D,A clause is classified without checking subject and predicate.
+s02-X51,Rain fell and the fields stayed bare.,,,E,Sentence labels substitute for explaining relationships.
+s02-X51,The rows wore boots.,,,F,A modifier attaches to the wrong noun.
+s02-X51,"Examining the soil, the plan made sense.",,,G,An opening modifier has no logical actor.
+s02-X52,Wind erosion proves all types of drought.,,,P,A source's evidence is extended beyond its scope.
+s02-X56,Topic note left unchanged.,,,A,Topics substitute for developing central ideas.
+s02-X56,Opinion note left unchanged.,,,B,Opinion enters an objective summary.
+s02-X56,Influence note left unchanged.,,,C,Sequence is treated as causation.
+s02-X56,Citation note left unchanged.,,,AA,Details are named without locating them in the text.
+s02-X56,Function note left unchanged.,,,D,A clause is classified without checking subject and predicate.
+s02-X56,Form note left unchanged.,,,E,Sentence labels substitute for explaining relationships.
+s02-X56,Placement note left unchanged.,,,F,A modifier attaches to the wrong noun.
+s02-X56,Actor note left unchanged.,,,G,An opening modifier has no logical actor.
+s02-X56,Preview note left unchanged.,,,H,An explanation lacks an organizing preview.
+s02-X56,Support note left unchanged.,,,I,Unsupported assertion substitutes for source development.
+s02-X56,Link note left unchanged.,,,J,Repeated connectors substitute for cohesion.
+s02-X56,Meaning note left unchanged.,,,K,A domain term receives an inaccurate meaning.
+s02-X56,Style note left unchanged.,,,L,Casual commentary disrupts formal style.
+s02-X56,Close note left unchanged.,,,M,A conclusion introduces an unrelated claim.
+s02-X56,Invention note left unchanged.,,,N,Fictional detail is treated as historical evidence.
+s02-X56,Preference note left unchanged.,,,O,Preference substitutes for a text-supported comparison.
+s02-X56,Scope note left unchanged.,,,P,A source's evidence is extended beyond its scope.
+s02-X56,Agreement note left unchanged.,,,Q,Social agreement substitutes for evidence.
+s02-X56,Effect note left unchanged.,,,R,Historical accuracy substitutes for explaining a fictional choice's effect.
+s02-X56,Revision note left unchanged.,,,S,"Revision changes appearance, not what confused the reader."
+s02-X56,Dialogue (A17) or sensory detail (A19) note left unchanged.,,,T,Dialogue or description does not develop the events.
+s02-X56,Shift note left unchanged.,,,U,A time shift has no signal.
+s02-X56,Reflection note left unchanged.,,,V,A conclusion does not follow from the narrated events.
+s02-X56,Role note left unchanged.,,,W,Turns or the agreed task are ignored in discussion.
+s02-X56,Probe note left unchanged.,,,X,A discussion question does not ask for elaboration on the topic.
+s02-X56,Response note left unchanged.,,,Y,A claim is repeated after new evidence is given.
+s02-X56,Authority note left unchanged.,,,Z,A claim is accepted because a government text states it.
+s02-P31-1,The town lost its street.,,,x,Distinguish the deposit from the loss.
+s02-P31-2,A grain.,,,A,Trace the opening image into an action.
+s02-P31-3,Both are Mae’s memories.,,,x,Match motion and verb and distinguish the tellers.
+s02-P31-4,The street.,,,x,Locate a barrier in the paragraph.
+s02-P31-5,Dirt and stems.,,,A,File actions beneath distinct headings.
+s02-P31-6,A foot across the whole street.,,,P,Match a depth to its location.
+s02-P32-1,Cross out inventor.,,,B,Remove praise and keep the reported action.
+s02-P32-2,The far fence moves closer.,,,x,Distinguish the barrier from the boundary.
+s02-P32-3,"A federal agency ran it, so it must work.",,,Z,"Locate a demonstration detail, explain its limit for next season’s affordability and name a specific missing fact."
+s02-P32-4,A big field.,,,A,Connect the new detail to earlier thinking.
+s02-P32-5,Great inventions!,,,B,Fit the heading to a reported change.
+s02-P33-1,An inference that the window was open.,,,x,Separate sight from an explanation added by the reader.
+s02-P33-2,September 1933.,,,C,Identify an action made possible by funds.
+s02-P33-3,April 12.,,,x,Distinguish the later storm from cleanup.
+s02-P33-4,They both mention Bennett.,,,AA,Locate the match and the language of influence.
+s02-P33-5,The election caused every project because it came first.,,,C,Distinguish an inferred link from the writer’s stated links.
+s02-P33-6,1929 comes before 1928.,,,x,Keep order and intervals when changing scale.
+s02-P34-1,Before harvest the stalks remain.,,,x,Keep the timing and identify what stands out.
+s02-P34-2,The field’s work.,,,x,Test the pronoun in context.
+s02-P34-3,A faster way and turning.,,,D,Identify who did the main action and the verb.
+s02-P34-4,The farmer disappears.,,,D,Identify what the removed clause adds to seeing.
+s02-P34-5,"A clause, because it has four words.",,,D,Identify the information supplied by the smaller group.
+s02-P34-6,I spoke faster both times.,,,x,Distinguish a shift of emphasis from speed.
+s02-P35-1,“On the Plains” is a clause because it has three words.,,,D,"For a, identify subject and predicate, the general function of a clause and the reason given here. For b, bracket the place phrase and explain its general function and what it locates."
+s02-P35-2,"The dust came first, so it must have started the hearings.",,,C,Restore the drought and exposure link with located wording. Identify the source and use specific evidence to explain how the crisis highlighted the need for public action. Timing alone cannot prove the storms caused the hearings.
+s02-P35-3,Being a visionary.,,,x,Identify the work rather than praise.
+s02-P35-4,He was born and later worked outdoors.,,,C,Cite the language that supports a change in thinking.
+s02-P35-5,Every family lost its income.,,,P,Limit the inference to what the tribute supports.
+s02-P35-6,Replace “tireless” with “amazing.”,,,B,Keep the reported effort without adding praise.
+s02-P36-1,Everyone likes the project.,,,Q,Prepare a claim with two source locations.
+s02-P36-2,Do you agree with me?,,,X,Ask for more detail on the point at hand.
+s02-P36-3,The tribute.,,,AA,Locate the cost in the feature.
+s02-P36-4,Everyone likes demonstrations.,,,Q,Record a specific unresolved question grounded in the exchange.
+s02-P36-5,Dust and protection. Your turn.,,,A,Develop both ideas and invite a specific contribution.
+s02-P36-6,I want to talk about my weekend.,,,X,Respond to the specific point with a located detail.
+s02-P36-7,It solved every bill.,,,P,Compare greater capacity with possible debt.
+s02-P36-8,I kept my view because I liked it.,,,Y,Consider another contribution and give a reasoned decision.
+s02-P37-1,We know the brother forgot.,,,x,Limit direct knowledge to the speaker.
+s02-P37-2,Dad.,,,x,Distinguish the speaker of the joke from the speaker of the reply.
+s02-P37-3,The weather report records the words Will used.,,,N,Locate a bird observation in the weather record and a family voice in 22 to 35. Name the source of each.
+s02-P37-4,Everyone forgot to speak.,,,x,Say what the silence shows and connect it to a located line from 5 to 12.
+s02-P37-5,The chair moves across the floor.,,,x,Locate a change in time rather than movement.
+s02-P38-1,The rainfall total proves the wish.,,,N,Identify a source with access to private thoughts.
+s02-P38-2,The observers were Nell’s family.,,,N,Keep fictional witnesses distinct from observers.
+s02-P38-3,The hearings must have been during the April storm.,,,C,Distinguish March hearings from the later local storm.
+s02-P38-4,I like the family better.,,,O,"Distinguish the invented interruption from the record, locate corresponding story and weather evidence and explain the effect on the reader. Connect the father’s response to the storm context with locations in the story and A3."
+s02-P38-5,The report proves the observers knew Bess.,,,N,Flag the attribution and locate the observation.
+s02-P38-6,Both texts have the same speaker.,,,N,Make the source of a detail clear.
+s02-P39-1,The speaker never came back.,,,P,Connect the suggested motive to the choice.
+s02-P39-2,A sale went through.,,,P,Report an observable feature.
+s02-P39-3,Everyone bought land.,,,P,Identify a possible decision maker.
+s02-P39-4,The film shows what every farmer decided.,,,P,Separate selection from omission and locate the history.
+s02-P39-5,Every Farm Failed describes the whole country.,,,P,Name a focus and an omission.
+s02-P40-1,It is a clause because it is long.,,,D,A clause is classified without checking subject and predicate.
+s02-P40-2,Three because the opening has a verb.,,,D,Count only independent clauses.
+s02-P40-3,"The lines are complex, compound, simple and compound-complex. That is enough.",,,E,Explain each relationship beside its line number.
+s02-P40-4,It is complex.,,,E,Trace the emphasis and the changed relationship.
+s02-P40-5,Every pause adds a clause.,,,D,Distinguish a pause from a new clause.
+s02-P41-1,The whole building is full.,,,P,Limit the observation to the picture.
+s02-P41-2,The original soundtrack said it.,,,x,Identify a word from the added voice.
+s02-P41-3,The images prove the policy worked everywhere.,,,P,Link a visible detail to the history and test relevance and sufficiency.
+s02-P41-4,Five more cells mean five fewer pounds of lost soil.,,,P,Match counts and distinguish coverage from loss.
+s02-P41-5,How Much Soil Farms Lost.,,,P,Identify the invented comparison.
+s02-P42-1,Do you enjoy drawing?,,,X,Request detail about the claim.
+s02-P42-2,Lower describes harvest.,,,F,Locate the target and sentence.
+s02-P42-3,My view is right because I already said so.,,,Y,"Cite, request detail and respond with a reason for changing or keeping a view."
+s02-P42-4,The plant leaned against the pot with a bent stem.,,,F,Keep the description beside the plant.
+s02-P42-5,"Inspecting the leaves, a spot caught my attention.",,,G,Supply a subject that can inspect.
+s02-P44-1,Street dirt.,,,A,State one accurate idea about the street from paragraph 1. A topic alone is insufficient.
+s02-P44-2,Every buyer had to plant more because the next paragraph says so.,,,C,Locate the pressure and preserve the possibility.
+s02-P44-3,Buying is the main verb.,,,D,Find the subject group and what it did.
+s02-P44-4,Paragraph 6 is about grains.,,,A,Explain what the comparison develops.
+s02-P45-1,The word just adds conversation.,,,T,Name the change in action.
+s02-P45-2,She can see exactly what Grandpa thinks about Will.,,,N,Distinguish observable detail from a guess.
+s02-P45-3,The observer recorded the family’s exact conversation.,,,N,"Use an older viewpoint, purposeful speech and pacing, signaled action, sensory detail and reflection. Distinguish invention and effect."
+s02-P46-1,Every reader already knows all the words.,,,x,Choose a word for a particular reader.
+s02-P46-2,All movement happens in the cloud.,,,P,Identify movement left out of the distant view.
+s02-P46-3,Only grain size matters.,,,x,Identify the feature named in both headings.
+s02-P46-4,The sentence comes from somewhere in the feature.,,,AA,Connect a particular sentence to a numbered detail and its purpose.
+s02-P46-5,Only the Cloud.,,,H,Signal the full scope of the explanation.
+s02-P47-1,Tools covers every promise.,,,H,Check both parts of a promise.
+s02-P47-2,B. / Bennett spoke about erosion. Listeners may have worried.,,,I,B treats a paraphrase as a quotation. A line before Bennett treats the reported action as an inference. Check the wording in sentence 5 and the action in sentence 4 separately.
+s02-P47-3,I copied everything more neatly.,,,S,Record a revision tied to the cue and retain both versions.
+s02-P47-4,Everyone knew what to do.,,,I,"Check the preview, headings, three locations, definition, quotation and action chart against the reader’s question."
+s02-P35-7,The lower ends of the stalks can remain standing after a grain harvest.,,,x,The facts are intact. Explain what the reader notices first in the new order.
+s02-P40-6,Although is the whole clause.,,,D,Find the subject and verb within the group.
+s02-P40-6,"Although I see one place, this proves every town went dark.",,,P,Limit the inference to the shot.
+s02-P42-6,The drawing measures how much soil real farms lost.,,,P,Separate model distances and historical claims.
+s02-P42-6,Both connectors have the same job.,,,E,Explain which connector names a cause.
+s02-P42-7,I explained how wind in class crossed the model fields.,,,F,Place the phrase with the explanation.
+s02-P42-1,How many cells are in B with cover?,,,F,Move the phrase to make its target clear.
+s02-P44-4,The wicked wind attacked.,,,B,Remove judgment.
+s02-P44-4,The plant gets hurt because it comes last.,,,C,Explain the physical link.
+s02-P44-4,The example is somewhere in the book.,,,AA,Locate the evidence by sentence.
+s02-P44-4,It is a clause because it is long.,,,D,Test for a subject and predicate.
+s02-P44-4,Compound.,,,E,Show and explain the contrast.
+s02-P44-4,The rock has torn leaves.,,,F,Attach the description to the plant.
+s02-P44-4,"Counting grains, a handful hit me.",,,G,Supply the counter.
+s02-P44-4,Every plant dies.,,,P,Respect the possibility in can.
+s02-P44-5,Farms.,,,A,Say what can change.
+s02-P44-5,Brilliant farmers saved the land.,,,B,Remove praise and preserve uncertainty.
+s02-P44-5,It worked because the action came second.,,,C,Explain how separating the measures helps.
+s02-P44-5,It says distance somewhere.,,,AA,Locate both the reference and its meaning.
+s02-P44-5,Even if is a complete thought.,,,D,Locate the subject and predicate and explain dependency.
+s02-P44-5,Complex.,,,E,Explain how the ideas fit.
+s02-P44-5,We studied a farm from a hill with bare soil.,,,F,Move the phrase to the farm.
+s02-P44-5,"Measuring exposed soil, the distance was surprising.",,,G,Name who measures.
+s02-P44-5,They saved every acre.,,,P,Separate opportunity from outcome.
+s02-P46-6,Both paragraphs are about wind.,,,H,"Needed for has it: grouping rule, order of both paragraphs and how that order helps a reader."
+s02-P48-1,Thing.,,,K,Name a specific machine that fits the clue.
+s02-P48-2,"Afterward, because the sentence comes last.",,,J,Choose For instance and mark words about pressure or the payment.
+s02-P48-3,People must have done something.,,,I,"Check development from all three sources, a sourced chart and a marked relationship."
+s02-P49-1,“The name suggests a place.”,,,I,Select words locating dust over water.
+s02-P49-2,“Plains” sounds excited.,,,L,Copy the reaction word and describe its effect on voice.
+s02-P49-3,The ending introduces a new prediction about the next storm.,,,M,"Check for a supported close, formal voice and six marked locations or gaps."
+s02-P50-1,Can the letters be darker?,,,S,Identify the missing location.
+s02-P50-2,Can you use nicer paper?,,,S,Tie a question to a specific reader need.
+s02-P50-3,I copied the same order in darker ink.,,,S,"Check for a genuine trial, response to both notes and a dated reason tied to meaning."
+s02-P51-1,Long describes narrow.,,,D,Identify the noun both adjectives describe.
+s02-P51-2,It times only the nearer action because Jo comes first.,,,E,Identify the actors and the scope of the opening time clause.
+s02-P51-3,I used a complex sentence.,,,E,"Check the changed passage, the edit and the relationship the writer explains."
+s02-P52-1,Do you like your group?,,,X,Ask for a relevant detail or reason.
+s02-P52-2,Our group knows it was dry.,,,Q,Connect a located historical effect with a located definition.
+s02-P52-3,I still think the same thing because I said so.,,,Y,"Look for prepared citations, role and progress, a connected question and reply, and a reasoned response to a peer."
+s02-P56-1,Can you copy more neatly?,,,S,Identify the missing speaker.
+s02-P56-2,The date alone proves the reason.,,,C,"A date gives order alone. For the assigned contrast, explain the change using the marked passage clue."
+s02-P56-3,I will just make the page neater.,,,S,Connect a new clue and a specific next step to the individual need.
+s02-P52-4,The wind blew across the Plains.,,,x,Names an event without identifying an action addressed to an audience.
+sC-A58a,"The cheerful, energetic guide lifted a dented, copper kettle. Both pairs need commas.",,,N,Every pair of adjectives receives a comma.
+sC-A58b,"smilling, wraped",,,O,A spelling is guessed without checking.
+sC-A58c,S2 mentions salmon and S3 says October.,,,F,Quotations are listed without reasoning.
+sC-A58c,"Yes. Scientists expected it quickly, so it had happened when the last dam came down.",,,U,A proposed method is treated as a completed result.
+sC-X59,"clear, useful. The claim is true because it says “river ecosystems.”",,,F,Quotations are listed without reasoning.
+sC-X59,"clear, usefull. It will guide future projects.",,,O,A spelling is guessed without checking.
+sC-X59,clear useful. It will guide future projects.,,,x,Misses the needed comma between equals. Retest both orders.
+sC-X60,They were much cooler.,,,L,Spelling correction is offered as revision of meaning.
+s03-X61,I like the second ending.,,,C,An assertion replaces located evidence.
+s03-X62,Different dates mean they contradict each other.,,,U,Different emphasis is treated as factual contradiction.
+s03-X62,Both are interesting.,,,C,An assertion replaces located evidence.
+s03-X63,The editors used rope.,,,A,A figurative expression is read literally.
+s03-X63,Lavish sounds neutral.,,,B,Connotation is treated as neutral.
+s03-X63,The entry means cooling. That is my whole note.,,,W,A collected definition is detached from comprehension.
+s03-X64,One protected child means worldwide eradication.,,,E,Immunity is confused with global eradication.
+s03-X64,It took a while.,,,C,An assertion replaces located evidence.
+s03-X65,Pan tells me the entire definition.,,,V,One word part is treated as a complete definition.
+s03-X65,Pan means a cooking dish here.,,,D,The first familiar meaning overrides context.
+s03-X66,Writing the letter proves she invented it.,,,C,An assertion replaces located evidence.
+s03-X67,Onesimus signed this letter.,,,C,An assertion replaces located evidence.
+s03-X68,He proved it everywhere.,,,C,An assertion replaces located evidence.
+s03-X69,I skipped the entries because I knew the sound.,,,F,A reference result is guessed rather than consulted.
+s03-X69,I kept my guess without comparing.,,,G,A preliminary inference is never checked.
+s03-X69,Contact and transmission always mean the same.,,,H,Related words are assumed to be synonyms.
+s03-X70,What are all diseases?,,,I,A research question is too broad to answer.
+s03-X70,Health news for a question about measles spread.,,,J,Search terms do not express the question.
+s03-X71,The agency is right just because it is official.,,,K,Institutional authority is treated as proof of every claim.
+s03-X71,It is wrong.,,,C,An assertion replaces located evidence.
+s03-X72,"It spreads through contact with the feces or sneeze/cough droplets of an infected person, even if they don’t have visible symptoms.",,,L,Copied language is presented as paraphrase.
+s03-X72,Source for both is a polio website.,,,M,A citation cannot lead back to its source.
+s03-X74,Everything about illness?,,,I,A research question is too broad to answer.
+s03-P74,Distance measures miles here.,,,A,A figurative expression is read literally.
+s03-P74,Pause adds no doubt.,,,B,Connotation is treated as neutral.
+s03-P74,Pause stops a recording.,,,D,The first familiar meaning overrides context.
+s03-P74,Epi defines the whole word.,,,V,One word part is treated as a complete definition.
+s03-P74,I guessed the sound without looking.,,,F,A reference result is guessed rather than consulted.
+s03-P74,I kept my guess without checking.,,,G,A preliminary inference is never checked.
+s03-A1,A bridge crosses water.,,,A,A figurative expression is read literally.
+s03-A1,Boast just means statement.,,,B,Connotation is treated as neutral.
+s03-A1,Immunized means excused from a rule.,,,D,The first familiar meaning overrides context.
+s03-A2,Booked ahead.,,,D,The first familiar meaning overrides context.
+s03-A3,Pan gives the complete definition.,,,V,One word part is treated as a complete definition.
+s03-A4,I guessed the sound and skipped the entries.,,,F,A reference result is guessed rather than consulted.
+s03-A5,I kept it because my first answer is always right.,,,G,A preliminary inference is never checked.
+s03-A6,Here are unrelated facts about four diseases.,,,R,A presentation has no salient finding.
+s03-A7,My picture fills the empty corner.,,,S,A display decorates without clarifying.
+s03-A8,I read the same unexplained jargon twice.,,,T,Speech ignores the audience's knowledge.
+s03-A9,They contradict each other about the counts.,,,U,Different emphasis is treated as factual contradiction.
+s03-A9,Both discuss disease.,,,C,An assertion replaces located evidence.
+s03-A10,Hinge is door hardware.,,,A,A figurative expression is read literally.
+s03-A10,Commanding just means ordinary.,,,B,Connotation is treated as neutral.
+s03-A10,"Recall means calling something back, unrelated to the results.",,,W,A collected definition is detached from comprehension.
+s03-A11,A musical device.,,,D,The first familiar meaning overrides context.
+s03-A12,Epi tells me the whole definition.,,,V,One word part is treated as a complete definition.
+s03-A13,I skipped the cards and guessed the sound.,,,F,A reference result is guessed rather than consulted.
+s03-A14,I kept it without checking.,,,G,A preliminary inference is never checked.
+s03-A15,Both pairs are synonyms.,,,H,Related words are assumed to be synonyms.
+s03-A16,I copied a definition without connecting it to my reading.,,,W,A collected definition is detached from comprehension.
+s03-A17,Everything about diseases.,,,I,A research question is too broad to answer.
+s03-A18,I used no search terms.,,,J,Search terms do not express the question.
+s03-A18,The official seal proves every claim.,,,K,Institutional authority is treated as proof of every claim.
+s03-A18,I copied the page as my own paraphrase.,,,L,Copied language is presented as paraphrase.
+s03-A18,My citation is health.,,,M,A citation cannot lead back to its source.
+s03-A19,A list of facts in random order.,,,O,Facts are listed without explanatory organization.
+s03-A20,I wrote the address on paper so it works.,,,N,A written address is treated as a functioning link.
+s03-A21,Both discuss a trial.,,,C,An assertion replaces located evidence.
+s03-A22,A random list without a preview.,,,O,Facts are listed without explanatory organization.
+s03-A23,A quotation dropped in without explanation.,,,AA,A quotation is placed with no explanation.
+s03-A24,"Every transition is also, even for contrasts.",,,AB,Transitions list ideas but state no relationship.
+s03-A25,Prevention means cure.,,,Q,A domain word is used with the wrong meaning.
+s03-A26,I only changed the font.,,,P,Cosmetic editing is treated as revision of meaning.
+s03-A27,I agree without evidence.,,,C,An assertion replaces located evidence.
+s03-A28,We will talk later.,,,X,A discussion runs with no named role or deadline.
+s03-A29,Yes?,,,Y,A question closes the topic instead of drawing out more.
+s03-A30,I ignored the new limit.,,,Z,New information is ignored.
+s03-X75,What else about diseases?,,,I,A research question is too broad to answer.
+s03-X75,My answer is right because everybody knows it.,,,C,An assertion replaces located evidence.
+s03-X76,Water is bad.,,,C,An assertion replaces located evidence.
+s03-X77,Everyone knows this.,,,C,An assertion replaces located evidence.
+s03-X77,I ignored the new limit and kept my absolute claim.,,,Z,New information is ignored.
+s03-X77,Someone will check later.,,,X,A discussion runs with no named role or deadline.
+s03-X78,A pile of facts without an order.,,,O,Facts are listed without explanatory organization.
+s03-X78,I typed an address without opening it.,,,N,A written address is treated as a functioning link.
+s03-X79,Transmission means treatment.,,,Q,A domain word is used with the wrong meaning.
+s03-X79,I pasted the source as my own paragraph.,,,L,Copied language is presented as paraphrase.
+s03-X79,My only credit is cholera.,,,M,A citation cannot lead back to its source.
+s03-X80,Also just adds another point.,,,AB,Transitions list ideas but state no relationship.
+s03-X80,I changed only the font.,,,P,Cosmetic editing is treated as revision of meaning.
+s03-X80,I entered the address without opening it.,,,N,A written address is treated as a functioning link.
+s03-X81,Conversation always spreads cholera.,,,C,An assertion replaces located evidence.
+s03-X81,I added colored bubbles with no route.,,,S,A display decorates without clarifying.
+s03-X82,I listed unrelated facts.,,,R,A presentation has no salient finding.
+s03-X82,My picture only decorates the page.,,,S,A display decorates without clarifying.
+s03-X82,I repeated unexplained terms for both listeners.,,,T,Speech ignores the audience's knowledge.
+s03-X86,I made an unsupported assertion.,,,C,An assertion replaces located evidence.
+s03-X86,I replaced the missing citation with a topic.,,,M,A citation cannot lead back to its source.
+s03-X86,I copied an address without testing it.,,,N,A written address is treated as a functioning link.
+s03-X86,I never checked my first meaning.,,,G,A preliminary inference is never checked.
+s03-X86,I added unrelated facts.,,,R,A presentation has no salient finding.
+s03-P61-1,I like the first one.,,,C,Check the specific clue in this practice response.
+s03-P61-2,The reader tells it.,,,C,Check the specific clue in this practice response.
+s03-P61-3,Both articles explain it.,,,C,Check the specific clue in this practice response.
+s03-P62-1,Both are observations.,,,x,Check the specific clue in this practice response.
+s03-P62-2,We would lose the month of May.,,,C,Check the specific clue in this practice response.
+s03-P62-3,Different people mean their facts conflict.,,,U,Check the specific clue in this practice response.
+s03-P63-1,It means different versions.,,,D,Check the specific clue in this practice response.
+s03-P63-2,The doctor needs a power line.,,,A,Check the specific clue in this practice response.
+s03-P63-3,I copied a definition and stopped.,,,W,Check the specific clue in this practice response.
+s03-P63-4,Cowpox replaced vaccinia.,,,Q,Check the specific clue in this practice response.
+s03-P64-1,The experiments came first.,,,x,Check the specific clue in this practice response.
+s03-P64-2,The whole world.,,,E,Check the specific clue in this practice response.
+s03-P64-3,Everywhere was free in 1971.,,,E,Check the specific clue in this practice response.
+s03-P64-4,Everything changed. I copied a definition.,,,W,Check the specific clue in this practice response.
+s03-P65-1,It describes the virus.,,,D,Check the specific clue in this practice response.
+s03-P65-2,All three mean sound.,,,x,Check the specific clue in this practice response.
+s03-P65-3,It describes waits.,,,D,Check the specific clue in this practice response.
+s03-P65-4,Regular means the standard size here.,,,D,Check the specific clue in this practice response.
+s03-P66-1,The recipient reports her visit.,,,C,Check the specific clue in this practice response.
+s03-P66-2,April 1.,,,C,Check the specific clue in this practice response.
+s03-P66-3,All three tell us the month.,,,C,Check the specific clue in this practice response.
+s03-P66-4,He issues a medical recommendation.,,,B,Check the specific clue in this practice response.
+s03-P67-1,Woodward certainly replied the same day.,,,C,Check the specific clue in this practice response.
+s03-P67-2,The answer starts at the letter’s greeting.,,,C,Check the specific clue in this practice response.
+s03-P67-3,Rowan 5 describes the scar.,,,C,Check the specific clue in this practice response.
+s03-P68-1,Everyone can do everything later.,,,X,Check the specific clue in this practice response.
+s03-P68-2,Everyone already agreed.,,,C,Check the specific clue in this practice response.
+s03-P68-3,Do you agree? Yes.,,,Y,Check the specific clue in this practice response.
+s03-P68-4,I kept my view because it was mine.,,,Z,Check the specific clue in this practice response.
+s03-P69-1,It must mean a personal possession.,,,D,Check the specific clue in this practice response.
+s03-P69-2,Both words mean the same thing.,,,H,Check the specific clue in this practice response.
+s03-P69-3,A word near it in the book must fit.,,,G,Check the specific clue in this practice response.
+s03-P69-4,Every recurring outbreak automatically exceeds expectations.,,,F,Check the specific clue in this practice response.
+sC-A57a,The selfish children should have taken the nets before the shed fell.,,,B,A summary includes personal judgment.
+sC-A57b,"Grandpa asks about the motor (5). Nell means his eyesight, since he asks about the motor (5).",,,A,One line is treated as several pieces.
+sC-A57c,The shed is beside the river (1).,,,D,Setting is named without an effect.
+sC-A57d,Theo is kind and Nell is bossy.,,,E,A fixed label replaces analysis of viewpoint.
+sC-A57e,The theme is family.,,,C,A topic word is offered as a theme.
+sC-A57f,Theo wrote (2). Nell took a screwdriver (4). She took the pencil back (6).,,,F,Quotations are listed without reasoning.
+s03-P70-1,Everything about disease.,,,I,Check the reasoning against the practice example.
+s03-P70-2,A date proves the page is right.,,,K,Check the reasoning against the practice example.
+s03-P70-3,Disease is specific enough.,,,J,Check the reasoning against the practice example.
+s03-P70-4,Everything about polio explains protection.,,,C,Check the reasoning against the practice example.
+s03-P70-5,What about everything else?,,,I,Check the reasoning against the practice example.
+s03-P71-1,It proves all buyers approve.,,,K,Check the reasoning against the practice example.
+s03-P71-2,Outside researchers did.,,,K,Check the reasoning against the practice example.
+s03-P71-3,E6 rules out mosquitoes.,,,C,Check the reasoning against the practice example.
+s03-P71-4,We know everyone liked it.,,,K,Check the reasoning against the practice example.
+s03-P71-5,The seller must know.,,,K,Check the reasoning against the practice example.
+s03-P72-1,The quotation includes the United States.,,,L,Check the reasoning against the practice example.
+s03-P72-2,The title is missing.,,,M,Check the reasoning against the practice example.
+s03-P72-3,The version about a cure keeps the meaning.,,,Q,Check the reasoning against the practice example.
+s03-P72-4,A topic alone identifies the page.,,,M,Check the reasoning against the practice example.
+s03-P74-1,The doctor ran a current.,,,A,Check the reasoning against the practice example.
+s03-P74-2,All four diseases and every remedy.,,,I,Check the reasoning against the practice example.
+s03-P75-1,The title promises everything about disease.,,,I,Check the reasoning against the practice example.
+s03-P75-2,Disease covers everything.,,,J,Check the reasoning against the practice example.
+s03-P75-3,I copied three sentences and called them my own.,,,L,Check the reasoning against the practice example.
+s03-P75-4,What about all health problems?,,,I,Check the reasoning against the practice example.
+s03-P76-1,Bold type settles the reference.,,,P,Check the reasoning against the practice example.
+s03-P76-2,Vaccination cures polio.,,,Q,Check the reasoning against the practice example.
+s03-P76-3,Three titles prove three independent checks.,,,K,Check the reasoning against the practice example.
+s03-P76-4,I will list every detail in page order.,,,O,Check the reasoning against the practice example.
+s03-P77-1,My source is a website.,,,C,Check the reasoning against the practice example.
+s03-P77-2,Is that right?,,,Y,Check the reasoning against the practice example.
+s03-P77-3,I ignored my partner’s evidence.,,,Z,Check the reasoning against the practice example.
+s03-P77-4,I need to find out everything.,,,I,Check the reasoning against the practice example.
+s03-P78-1,Lunch.,,,O,Check the reasoning against the practice example.
+s03-P78-2,The topic alone identifies it.,,,N,Check the reasoning against the practice example.
+s03-P78-3,No need to read the order.,,,C,Check the reasoning against the practice example.
+s03-P78-4,Start with whatever fact is shortest.,,,O,Check the reasoning against the practice example.
+s03-P78-5,Travel explains everything.,,,O,Check the reasoning against the practice example.
+s03-P79-1,The writer’s name explains the point.,,,AA,Check the reasoning against the practice example.
+s03-P79-2,The final comment belongs inside the marks.,,,L,Check the reasoning against the practice example.
+s03-P79-3,My draft lists the titles without an explanation.,,,O,Check the reasoning against the practice example.
+s03-P80-1,Bigger letters identify the speaker.,,,P,Check the reasoning against the practice example.
+s03-P80-2,Even means a new century.,,,D,Check the reasoning against the practice example.
+s03-P80-3,It just introduces another unrelated detail.,,,AB,Check the reasoning against the practice example.
+s03-P80-4,I changed the color.,,,P,Check the reasoning against the practice example.
+s03-P80-5,I pasted addresses and assumed they worked.,,,N,Check the reasoning against the practice example.
+s03-P81-1,The opening word part proves worldwide spread.,,,V,Check the reasoning against the practice example.
+s03-P81-2,Every contribution was Jenner’s.,,,C,Check the reasoning against the practice example.
+s03-P81-3,I agreed without listening to the evidence.,,,Z,Check the reasoning against the practice example.
+s03-P81-4,I changed the type size only.,,,P,Check the reasoning against the practice example.
+s03-P81-5,I will show an unrelated picture.,,,S,Check the reasoning against the practice example.
