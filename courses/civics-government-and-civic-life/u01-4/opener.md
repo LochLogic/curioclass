@@ -9,6 +9,8 @@ credit: ours
 
 Start with the Haudenosaunee Confederacy and Onondaga Nation public accounts. Use the present tense. Distinguish the Chiefs Council from elected councils. Use only public responsibilities. Avoid ceremonies, simulation and personal questions. Hold the separate exit passage until the exit.
 
+Say Haudenosaunee, the Confederacy’s own name. No student speaks for a Nation. Franklin’s letter on day 10 insults the Six Nations while pointing to their union. The sheet leaves the slur out. If a student finds the letter, say plainly that he insulted them, do not repeat the word and return to the sheet.
+
 Compare a letter urging action with a later public acknowledgment. Ask what each writer could observe. Carry the chart into day 11.
 
 ## In the room
