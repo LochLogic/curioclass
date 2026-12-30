@@ -28,7 +28,7 @@ s01-P10-1,1,1.4,10,practice,1,6.RP.A.3a,,Unmarked warm-up,key,Invented for pract
 s01-P10-2,1,1.4,10,practice,2,6.G.A.1,,Unmarked warm-up,key,Invented for practice. Find the area of a 4 by 7 unit rectangle.,28 square units.,4*7,28,,,,,,,m6-polygon-area
 s01-P11-1,1,1.4,11,practice,1,6.RP.A.3a,,Unmarked warm-up,key,Invented for practice. Complete 3:8 = 12:___.,32,12*8/3,32,,,,,,,m6-equivalent-ratios
 s01-P11-2,1,1.4,11,practice,2,6.G.A.1,,Unmarked warm-up,key,Invented for practice. Find the area of a 3 by 8 unit rectangle.,24 square units.,3*8,24,,,,,,,m6-polygon-area
-s01-P12-1,1,1.4,12,practice,1,6.RP.A.3a,,Unmarked warm-up,key,Invented for practice. Complete 5:9 = 30:___.,54,30*9/5,54,,,,,,2,m6-equivalent-ratios
+s01-P12-1,1,1.4,12,practice,1,6.RP.A.3a,,Unmarked warm-up,key,Invented for practice. Complete 5:9 = 10:___.,18,10*9/5,18,,,,,,3,m6-equivalent-ratios
 s01-P12-2,1,1.4,12,practice,2,6.G.A.1,,Unmarked warm-up,key,Invented for practice. Find the area of a 5 by 9 unit rectangle.,45 square units.,5*9,45,,,,,,,m6-polygon-area
 s01-P1-2,1,1.1,1,practice,2,6.RP.A.1,,Unmarked warm-up,key,Invented for practice. Read 2 to 3 using “for every.”,For every 2 of the first kind there are 3 of the second.,2|3,2|3,,,,,,,m6-ratio-language
 s01-P2-1,1,1.1,2,practice,1,6.NS.B.3,,Unmarked warm-up,key,Invented for practice. Find 1.6 × 3.,4.8,F(16;10)*3,4.8,,,,,,,m6-decimal-operations
@@ -37,7 +37,7 @@ s01-P5-1,1,1.2,5,practice,1,6.G.A.1,,Unmarked warm-up,key,Invented for practice.
 s01-P5-2,1,1.2,5,practice,2,6.EE.A.1,,Unmarked warm-up,key,Invented for practice. Evaluate 3².,9,3*3,9,,,,,,,m6-exponents
 s01-P7-1,1,1.3,7,practice,1,6.RP.A.3d,,Unmarked warm-up,key,Invented for practice. A park key pairs 1 cm with 250 m. Express this pair in centimeters.,"1 cm for 25,000 cm.",250*100,25000,,,,,,,m6-unit-conversion
 s01-P7-2,1,1.3,7,practice,2,6.RP.A.3d,,Unmarked warm-up,key,Invented for practice. What distance does 4 cm represent at 250 m per centimeter?,"1,000 m.",4*250,1000,,,,,,,m6-unit-conversion
-s01-P12-3,1,1.4,12,practice,3,6.RP.A.3a,,Unmarked warm-up,key,Invented for practice. Which multiplier takes 30 back to 5?,1/6,5/30,1/6,,,,,,2,m6-equivalent-ratios
+s01-P12-3,1,1.4,12,practice,3,6.RP.A.3a,,Unmarked warm-up,key,Invented for practice. Which multiplier takes 10 back to 5? Show both reverse products.,1/2,5/10,1/2,,,"Needed for has it: Show that the same multiplier works on the second entry, 18 × 1/2 = 9.",,,3,m6-equivalent-ratios
 s01-P1-3,1,1.1,1,practice,3,7.G.A.1,,Together,key,Invented for practice. Which larger park loop copies the 4 by 11 loop?,12 by 33. Both factors are 3. The 12 by 11 loop changes only one span.,12/4|33/11,3|3,,,,,,,m7-scale-drawings
 s01-P1-4,1,1.1,1,practice,4,7.G.A.1,,Independent work,key,Invented for practice. Sort the last two park loops against the 1 by 4 loop.,4 by 16 scales both spans by 4. The 4 by 13 loop fails.,4/1|16/4,4|4,,,,,,,m7-scale-drawings
 s01-P2-2,1,1.1,2,practice,2,4.MD.C.6,,Angle refresher,key,Invented for practice. Measure the two openings on Match the bends in order.,"70° and 40°, within two degrees.",180-110|180-140,70|40,,,,,,,m4-protractor
