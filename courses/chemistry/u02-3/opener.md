@@ -16,7 +16,29 @@ Keep the binding discussion on the round pocket. Shape can bring regions togethe
 
 ## Access and return
 
-Read labels aloud. Say “invented for practice” with each constructed record. Use enlarged diagrams or dictated labels. In pairs trade reader and tracer roles after one minute each. With one student the adult takes the second role. Keep public talk optional. Give an absent student eight supervised minutes for a missed exit before feedback. Return slips in private folders. Teach a shared repair above a third of the class. Otherwise meet the group and give other students their own written cues.
+Read labels aloud. Say “invented for practice” with each constructed record. In pairs switch after the first example. With one student the adult takes the second role. Keep public talk optional. Give an absent student eight supervised minutes per missed exit or draft before feedback.
 
+Before the section allow ten minutes to stage covered masters and separate the repair cases from their checks. Allow five more minutes per adapted set. Enlarge drawings and trace existing outlines, bonds, sites and signs with raised tape. Leave gaps open. Dictate positions and caption visible changes on separate strips, for example “e1 now lies to the right of B.” Release captions with the corresponding observation after predictions. Read case text and exit directions aloud at release. Give no interpretation or solution on a solo or exit diagram. Accept dictated labels and reasons.
 
-Use only the current comparison strip from section 2.2 for support. Keep key-support.md at the teacher desk.
+Start a chart on the board on day 25. Use a sample column and one structure and function column divided into feature, permitted movement and observation. Save a paper copy in the class file each day. Everyone keeps dated notebook rows. With no copies stage covered board panels instead of masters.
+
+At 45 minutes with a repair, keep the five minutes below. On day 25 use five minutes for Groups, three with both needs (eight with both at 50). On day 26 use six for Teach and three for Groups. On day 27 use five for Groups. Keep the full solo tasks.
+
+## Five minutes for repair
+
+Return private folders at seats with a one-line cue, the assigned unmarked case, a separate retry and folded checks. Keep all keys at the desk except the assigned covered check. Use the assigned paper extract in Warm-up or with a small group. Skip other repair screens. Show only the question until everyone answers. Choose the most frequent need, ties alphabetically. Move Share once to Warm-up if more than a third of the class missed it, otherwise to the start of On your own. Other needs use written contrasts in parallel. Correct secondary gaps against the written cue during the check. Day 25 has a separate second slot below.
+
+Use two minutes to contrast and mark, one to check, one for a fresh try if needed and one to check and correct. Allow one retry per student. Those already correct change one feature, predict and verify against the original. Those without a miss trace a notebook record to its source for two minutes, label a condition and a limit for two and verify for one. Keep both the question and the answer to a retry sealed until their turns.
+
+- Day 25. Use only the relevant day 25 row of Comparison strips. For pressure use F25-5 before marking any heading. Check external pressure because it can change boiling. Retry F24-11. For the explicit fastest-loss claim use F24-13 and retry F24-14. Use Teacher key for comparison strips. With both needs take two more minutes from Groups before account work, one to mark the other strip and one to check. Others trace and verify another source label.
+- Day 26. Issue only Model strips, one panel at a time. Leave the old day 26 row of Comparison strips in storage. For D use Sites, F26-5. The starred mark stays at site 1 while metal electrons can cross sites. Retry F26-7. For moving cores use Metal, F26-8, then Second metal, F26-9. Keep the core on its letter and follow the electrons right in the first metal and left in the second.
+- Day 27. Use the bend drawing alone from Comparison strips with F27-5 for missing movement limits. For E use Same pull on Model strips with F27-8. B has longer free spans. Connections constrain sliding but cannot guarantee full recovery. Retry either need with F27-9.
+- Day 28 exception. Use one minute for the returned cue and outward arrows between the negative regions on the inset, one to check against the overlay. Repeat unresolved G on day 31.
+
+Keep these fresh questions separate from the checks. All are invented for practice.
+
+| Try | Question | Check after answering |
+|---|---|---|
+| F26-7 | Two solids contain electrons. Only in S can charge travel across the sample. Which could carry a steady current here? Why? | S alone permits charge travel. Presence alone is insufficient. |
+| F26-9 | On Second metal, track core V and both electrons. What carries charge across sites? | V stays put. Both electrons shift left and carry charge. |
+| F27-9 | A new long chain can turn between two joins. Sketch a turn. Must it spring back fully? Why? | Keep both joins. A possible turn does not establish full recovery on release. |

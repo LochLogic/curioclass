@@ -10,19 +10,44 @@ credit: ours
 
 Invented for practice.
 
+## First view
 
+Letters mark sites. Each + is a positive core. Each numbered e is an electron mark.
 
 ~~~
-        Before             Applied influence
-site    A    B    C        A    B    C
-        + e  + e  + e      +  e +  e +  e
-        + e  + e  + e      +  e +  e +  e
-        + core    e mobile electron
-Fixed   [+−] [+−] [+−]     [+−] [+−] [+−]
-Loop    ┌──metal──joint──┐
-        └────source──────┘
+          A      B      C
+          +  e1  +  e2  +  e3
 ~~~
 
-Schematic snapshots of net motion. Align the site marks. Trace a pull and a change of position.
+## Under an applied influence
 
-Same test in a complete loop. Metal block carries current. Fixed sample has no detectable current. Resistance display for the metal reads 12 ohms. A clean joint carries current after reconnection. Cover the joint to model an open gap.
+~~~
+          A      B      C
+          +      + e1   + e2   e3
+~~~
+
+## Loop observations
+
+~~~
+Other sample    [+−] [+−] [+−]    [+−] [+−] [+−]
+Loop            ┌──sample──joint──┐
+                └─────source──────┘
+~~~
+
+Same test in a complete loop. A metal block carries current. The other sample shows no detectable current. Current resumes through the metal after the clean joint is reconnected.
+
+## Metal display
+
+~~~
+┌────────┐
+│  12 Ω  │
+└────────┘
+~~~
+
+## On your own
+
+~~~
+Sites           H        J        K        L
+Before          +   e4   +    e5  +  e6    + e7
+Applied    e4   +     e5 +     e6 +    e7  +
+~~~

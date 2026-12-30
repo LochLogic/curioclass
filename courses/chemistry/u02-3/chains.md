@@ -10,8 +10,6 @@ credit: ours
 
 Invented for practice.
 
-
-
 ~~~
 Linear polyethylene     Branched polyethylene
 o-o-o-o-o-o             o-o-o-o-o
@@ -20,16 +18,32 @@ o-o-o-o-o-o                 o   o
                          o-o-o-o-o
                              |
                              o
-Coils, sparse links      Coils, dense links
-/\/\/\/\                 /\/\/\/\
-    |                    |  |  |
-/\/\/\/\                 /\/\/\/\
 ~~~
 
-A dot marks a close neighboring pull. A vertical line between coils joins chains. Trace a segment that can turn. Mark a link that limits sliding.
-
-At equal size and load the linear strip bends less than the branched strip.
+A dot marks a close neighboring pull. At equal size and load the linear strip bends less than the branched strip.
 
 ## Separate tests
 
-Two equal-volume sheets bend easily. Sheet Birch tears with little further work. Sheet Elm absorbs much more energy before tearing. Which observation distinguishes their toughness?
+Both equal-volume sheets bend easily. In the tear test, Birch has few links between chains. Its chains slip apart after little work. Elm has many loose loops caught around neighboring chains. The loops tighten and pull against neighbors over a long distance before tearing. Elm absorbs much more energy.
+
+Which sheet is tougher? What makes the comparison fair? Explain how chain movement affects the work absorbed and why bending cannot decide this.
+
+## Together
+
+Vertical strokes between coils mark crosslinks.
+
+~~~
+Sparse                Dense
+/\/\/\/\/\/\/\        /\/\/\/\/\/\/\
+ |         |           | | | | | |
+/\/\/\/\/\/\/\        /\/\/\/\/\/\/\
+~~~
+
+## On your own
+
+~~~
+River                 Lake
+/\/\/\/\/\/\/\/\      /\/\/\/\/\/\/\/\
+  |  |  |  |  |         |           |
+/\/\/\/\/\/\/\/\      /\/\/\/\/\/\/\/\
+~~~
