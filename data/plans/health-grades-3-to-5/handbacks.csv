@@ -27,10 +27,10 @@ from_day,to_day,what,where,minutes,error,note
 4,5,s01-E14r,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
 4,5,Marked assessment and cue,Retrieval,1,,Return privately as the opening begins. Keep the retrieval prompt intact.
 5,6,s02-X5,On your own,2,A,Return face down at opening. Connect a plum display to a choice. One shared slot.
-6,7,s02-X6,On your own,2,B,Return face down at opening. Match egg and oats to group jobs. One shared slot.
-6,7,s02-X6,On your own,,F,Return face down at opening. Match egg and oats to group jobs. One shared slot.
-7,8,s02-X7,Partners,1,F,Return at opening. Compare reversed strips together in the last paired minute. Check this group first during independent revision.
-7,8,s02-X7,Partners,,H,Return at opening. Compare reversed strips together in the last paired minute. Check this group first during independent revision.
+6,7,s02-X6,On your own,2,B,Return face down at opening. Match chickpeas and pasta to group jobs. One shared slot.
+6,7,s02-X6,On your own,,F,Return face down at opening. Match chickpeas and pasta to group jobs. One shared slot.
+7,8,s02-X7,Partners,2,F,Return at opening. Compare the new lemonade and smoothie strips in the last two required paired minutes. Check this group first during independent revision.
+7,8,s02-X7,Partners,,H,Return at opening. Compare the new lemonade and smoothie strips in the last two required paired minutes. Check this group first during independent revision.
 8,9,s02-X8,Collection,2,A,"After all checks are in, revise the appeal, nicotine reason or air claim privately. One shared slot."
 8,9,s02-X8,Collection,,D,"After all checks are in, revise the appeal, nicotine reason or air claim privately. One shared slot."
 8,9,s02-X8,Collection,,E,"After all checks are in, revise the appeal, nicotine reason or air claim privately. One shared slot."

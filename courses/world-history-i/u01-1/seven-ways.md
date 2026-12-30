@@ -17,7 +17,7 @@ The examples are made up.
 |---|---|---|---|
 | 1 | **trade** | people swap or sell goods, and both sides agree to it | Two villages swap salt fish for wool. |
 | 2 | **exchange of ideas** | beliefs, skills or styles pass from one people to another | Bakers learn a new kind of bread from visitors. |
-| 3 | **migration** | people move to live in another place | After a flood, families move to live on higher land. |
+| 3 | **migration** | people move to live in another place | Herders leave a cold plain for good and settle by a warm sea. |
 | 4 | **exploration** | people travel to learn about places that are new to them; others often live there already | Two travelers walk up a river to see what is there. |
 | 5 | **alliance** | two groups agree to help one another | Two towns agree to guard one bridge together. |
 | 6 | **colonization** | a power settles its people on land elsewhere and claims it; the people who live there lose land or self-rule | A king settles his farmers in a valley and says that it is his. Other families already lived there. |

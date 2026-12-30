@@ -2,7 +2,7 @@
 piece: blank
 course: social-and-emotional-learning-grades-k-to-2
 unit: 14.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 teacher_note: Use a single copy for the adult reader. Reveal the matching picture as you read each scene. For Paz show the two groups separately. Pause between the two links for Dee.
 ---
@@ -18,15 +18,15 @@ The strip shows what matters, thought, feeling and move. Finish Inez's new thoug
 
 A visiting reader leaves early. Bo smiles goodbye and puts away a book still open at the page Bo hoped to hear.
 
-What might Bo feel behind that smile, judging by the story?
+What might Bo feel behind that smile? Show the story clue that makes you think so.
 
 ## 3. Dee
 
 Dee waits to introduce the play. Dee shows a friend the poster Dee drew and keeps peeking through the curtain at rows of seats.
 
-[[s14-E146p3]]
+Dee holds up the poster and peeks out. Show one feeling with its clue.
 
-[[s14-E146p4]]
+Keep your first mark for Dee. Show a different feeling with a different clue.
 
 ## 4. Paz
 
@@ -34,13 +34,15 @@ Paz guides gardeners to their bed.
 
 At the first drum meeting Paz stays by the door.
 
-Show how Paz feels in each group in these circles.
+Show the same Paz with a different feeling in each group circle.
 
 ## 5. Noa
 
 “My model tipped over just before the exhibit!” Noa pauses. The response includes the other choice’s cost.
 
 What could Noa do to avoid trouble another move might cause?
+
+<div style="break-before:page"></div>
 
 ## 6. Cleanup
 

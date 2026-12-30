@@ -1,7 +1,7 @@
 STATUS: PASS
 RIPPLE: none
 
-Marking minutes now include the 35 minutes of day 49 scoring that day 50 spreads over days 51 and 52.
+Small wording change by the lead: students answer P79-1 with day 78's sources away, the 5.1 opener names errors F and Z, and a few lines were shortened. Meaning unchanged.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:us-history-i:51": {"courses/us-history-i/u04-1/d051.md": "1ae05db63e53812c"}} -->
+<!-- read-hashes {"section:us-history-i:5.1": {"docs/courses/us-history-i/u05-1.md": "4d3e323ac5ae1f45", "courses/us-history-i/u05-1/essay-1-packet.md": "68e3e629282cd1dd", "courses/us-history-i/u05-1/exit-72.md": "26179484c6492cfe", "courses/us-history-i/u05-1/exit-73.md": "1993466109275487", "courses/us-history-i/u05-1/exit-74.md": "cdafeb03aabcd891", "courses/us-history-i/u05-1/exit-74b.md": "d69ac761af14c508", "courses/us-history-i/u05-1/exit-75.md": "f7870de09b726b49", "courses/us-history-i/u05-1/exit-76.md": "c5162ab3da107730", "courses/us-history-i/u05-1/family.md": "000aeb2c3c8f601a", "courses/us-history-i/u05-1/key.md": "54f70faacafe7561", "courses/us-history-i/u05-1/opener.md": "7e2c33c4b3f115d7", "courses/us-history-i/u05-1/readiness.md": "7468f090a5f87c18", "courses/us-history-i/u05-1/repair-72.md": "b861507524ed6b81", "courses/us-history-i/u05-1/repair-73.md": "8b5f98ccb7ae37e2", "courses/us-history-i/u05-1/repair-74.md": "aeace00c45eba860", "courses/us-history-i/u05-1/repair-75.md": "4dd1f470c805ca62", "courses/us-history-i/u05-1/repair-76.md": "316dfeaeb766ecc2", "courses/us-history-i/u05-1/repair-77.md": "628fca85462ee4dc", "courses/us-history-i/u05-1/sources-72.md": "9bf4563c09a6282f", "courses/us-history-i/u05-1/sources-73.md": "2e34bcfb55e58ed7", "courses/us-history-i/u05-1/sources-74.md": "a0ac40f2573f0714", "courses/us-history-i/u05-1/sources-75.md": "efa0ab887487970e"}} -->
