@@ -7,9 +7,9 @@ credit: ours
 ---
 # Private follow-up for court research
 
-During each five-minute repair, mark a continuing gap by letter in the folder. Prioritize double counting (error F) over assumed conduct (error O), and assumed reversal (error J) over treating dissent as binding (error E). Write a short correction for the other gap. On day 89 keep the separate quotation check for missing reasoning (error K).
+During each five-minute repair have writers flag continuing gaps by letter in their folders. Verify flags during rechecks. Prioritize double counting (error F) over assumed conduct (error O), and assumed reversal (error J) over treating dissent as binding (error E). During comparison write a short correction for the other gap. Have the writer copy it during recheck. On day 89 keep the separate quotation check for missing reasoning (error K).
 
-On the named day, including short days, use minutes 6 and 7 of On your own. At home replace the same two minutes of Alone. Display only the assigned invented questions by letter. Give 15 seconds to read one, 80 to answer alone in the notebook and 25 to check and correct after you read the checks aloud. Others continue regular work. Keep answers with the adult.
+On the named day, including short days, use minutes 6 and 7 of On your own. At home replace the first two minutes of the 20-minute Alone block. Display only the assigned invented questions by letter. Give 15 seconds to read one and 65 to answer alone in notebook phrases. Then take 15 seconds to read all assigned checks aloud. Give writers 25 seconds to self-check and correct. Others continue regular work. Keep answers with the adult.
 
 ## Day 87
 
@@ -27,7 +27,7 @@ F • [[s06-P89-8]]
 
 O • [[s06-P89-9]]
 
-After writing, check each assigned answer. F • One. The radio used the log’s count. O • The order requires service. The stub documents one boarding.
+After writing, check each assigned answer. F • One count. The radio used the log. O • The order sets a duty. The stub shows one boarding, leaving other nights unverified.
 
 ## Day 89
 
@@ -37,11 +37,11 @@ J • [[s06-P89-10]]
 
 E • [[s06-P89-11]]
 
-After writing, check each assigned answer. J • No. The setting changed and the court did not reject the outdoor rule. E • Open the gate. The five form the majority.
+After writing, check each assigned answer. J • No. A different setting leaves the outdoor rule intact here. E • Open the gate. Five form the majority.
 
 ## Adult insert for Research index and notes
 
-On day 89 keep these last two prompts with the adult’s copy for both class lengths and home. In minutes six and seven of individual work, give only the flagged question. Use 15 seconds to read, 80 to answer alone and 25 to check afterward. Flag a discarded claim during day 90’s first five minutes of individual work for the day 91 retry.
+On day 89 keep these last two prompts with the adult’s copy for both class lengths and home. Give one flagged question in minutes 6 and 7 of On your own or the first two minutes of Alone at home. Allow 15 seconds to read and 65 to answer alone. Then read the check aloud in 15 seconds and give 25 for self-check and correction. During day 90’s opening work repair or the home Together repair, flag a claim still discarded for day 91.
 
 ## Day 90
 

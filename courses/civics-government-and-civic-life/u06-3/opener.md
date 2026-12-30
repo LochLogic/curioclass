@@ -7,11 +7,17 @@ credit: ours
 ---
 # Which rulings belong together?
 
-Give the report brief for the chosen area on day 85. Back the index with the matching Court readings on day 86. Locate the passages then. Add My opinion grid on day 87 for comparison. Check a reason from the judge’s own words. Read difficult passages aloud. Brown was unanimous. Identify the lower court by name or place. Name persecution without a salute or pledge. Keep private details out of newspaper discussion. Confer with fifteen writers each on days 88 and 89. Save notes and passages.
+Display the guide on day 85. Give the chosen guide and brief during individual work. Back the index with the matching Court readings on day 86. Locate the passages then. Add My opinion grid on day 87 for comparison. Check a reason from the judge’s own words. Read difficult passages aloud. Brown was unanimous. Identify the lower court by name or place. Name persecution without a salute or pledge. Keep private details out of newspaper discussion. Confer with fifteen writers each on days 88 and 89. Save notes and passages.
 
 Say that examples labeled invented for practice are made up. Offer private writing instead of public turns. Ask for evidence from the records only. Read dense text aloud without interpreting. Give a large copy or a scribe as needed. With one learner take the partner turn after independent work.
 
-Give only the matching half slip at the exit. Sort thirty in ten minutes. Return privately with one cue. Give missing slips five supervised minutes before feedback. Meet those needing help during the named repair. If more than a third miss, include everyone.
+Give only the matching half slip at the exit. Sort thirty in ten minutes. Return privately with one cue. Meet those needing help during the named repair. If more than a third miss, include everyone.
+
+## Missing work
+
+Book an in-school study period in this classroom before the return lesson. Supervise five minutes per missing slip. Writers may work independently at the same sitting. Keep cues and solutions private until all finish. Mark at 20 seconds each, return in the opening folders and repair in the first five minutes of On your own.
+
+If the writer returns too late, keep feedback covered. Have that writer begin the independent research during the class repair, away from worked answers. Use the next in-school study period for the same supervised attempt and marking, then one minute per slip for private return. Replay the missed five-minute On your own repair in that study period. If needed, reserve two more minutes for the matching retry in the next supervised work period. Keep the current lesson’s repair and retry free. For missed research reserve another supervised classroom study block matching the missed work time before the next stage. At home the adult follows the same order before resuming.
 
 ## Five freedoms for the adult
 

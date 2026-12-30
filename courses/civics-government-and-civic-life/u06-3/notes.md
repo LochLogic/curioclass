@@ -76,13 +76,13 @@ ____
 
 Brown writer and pages ___________________________________________
 
-**Lower court and its evidence**
+**Lower court • Which finding explains its decision? Why?**
 
 ____
 
 ____
 
-**How Brown’s reasoning differed**
+**Brown • Which finding explains the different reasoning? Why?**
 
 ____
 
