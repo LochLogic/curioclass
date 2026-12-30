@@ -15,7 +15,7 @@ body.student p {margin:.45em 0}
 body.student h2 {break-before:page}
 </style>
 
-N • Truman EO 9981 • 7/26/1948 • Officials and public
+N • Truman EO 9981 • 7/26/1948 • Folder number __________
 
 1. It is hereby declared to be the policy of the President that there shall be equality of treatment and opportunity for all persons in the armed services without regard to race, color, religion or national origin. This policy shall be put into effect as rapidly as possible, having due regard to the time required to effectuate any necessary changes without impairing efficiency or morale.
 
