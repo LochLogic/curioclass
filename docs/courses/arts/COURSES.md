@@ -181,7 +181,7 @@ Each grade assumes the leads and checks of the grade before. The media steps (st
 - **Assumes:** Grade 2 overlap. One shared camera or phone; a card frame is the paper path.
 - **Leaves out:** Shading, perspective lines, ordering photographs into a story, animation.
 - **One child at home:** `ma-g3-ask-first`: Asks a parent or family member, who sometimes says no.
-- **Page limits:** `va-g3-art-of-a-place`: What a community shares with outsiders is its own to decide. The page can introduce a work but cannot give leave to copy it. `ma-g3-ask-first`: The school's photo rule and the family's permission come first. A page cannot give either.
+- **Page limits:** `va-g3-art-of-a-place`: What a community shares with outsiders is its own to decide. The page can introduce a work but cannot give leave to copy it. `ma-g3-ask-first`: The school's photo rule and the family's permission come first. A page cannot give either. `ma-g3-photo-on-purpose`: Each child needs one turn with a real camera; the paper path does not reach holding or focusing one.
 
 ### Visual Art Grade 4
 
@@ -902,7 +902,7 @@ The Portfolio Year is a course of 48 lessons. Sing Together and the companion st
 - **Ends at (lead steps):** none. This course adds no steps and claims none.
 - **Checks:** none.
 - **Fit:** Adds no steps. The student's plan names the second-level steps aimed at; the course claims none in full, because the steps differ by student.
-- **Assumes:** One first course in the art (or Studio 3 in it plus any arts course), a second arts course, and a short look at three pieces of work. The second course in the art is the better door where it is offered.
+- **Assumes:** Two finished high school arts courses, first or second courses. At least one is a first course in the student's art. A Studio 3 graduate in that art may use any two instead; a dancer may not, and always takes Making Dances. The short add-on and the companion strand do not count. Everyone also has a short look at three pieces of work. The second course in the art is the better door where it is offered.
 - **Leaves out:** Taught technique; any claim in full.
 - **Time and people:** Making time outside lessons, by our estimate one to two hours a week. The school keeps a room open, with an adult in it, for every student whose home will not do. One outside adult serves four to seven students.
 - **One child at home:** Works as written. The outside person answers by message, and the showing is to family.

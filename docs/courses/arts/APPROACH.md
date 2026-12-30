@@ -80,8 +80,10 @@ in K to 2 most units hold practice pieces and one project of up to four lessons.
   Understanding. Repeated practice of a taught step is Fluency. Making, rehearsing or revising with a taught step is
   Application. The showing is Check. The second try is Respond. The artistic process "responding to a work" is a teaching
   day, not a Respond day. In a 4-lesson unit, lesson 4 is a Check day that names its respond minutes.
-- **Work made on one day is scored on a later day,** after its critique and revision. A live performance is the
-  exception: it is scored as it is given, after a rehearsal with a note.
+- **Work made on one day is scored on a later day,** after a written note and a revision. The note is one line tied to a
+  look-for, from the teacher or on a classmate's critique slip. In K to 2 the teacher says it and writes it on the watch
+  sheet. A live performance is scored as it is given, but only when it was made on an earlier day and rehearsed again
+  after a note.
 - **Clay dries between weekly lessons.** A clay piece is tested and fixed in the lesson it is made. The second try is a new
   small piece.
 - **Never cut** the critique, the showing or the second try, in any plan or on any late day. Cut making time or a second
@@ -112,9 +114,13 @@ in K to 2 most units hold practice pieces and one project of up to four lessons.
 
 The readiness task names the earlier step each lead rests on and a ten-minute reteach; its timing follows UNIT-PLAN.md.
 The first unit of Studio 1, of a high school first course and of every optional unit assumes no arts teaching, so its
-readiness task asks only for general skills. The baseline look is not a readiness check. The teacher watches the unit's
-main look-for on the first practice day, one watch group at a time. A 4-lesson unit may use the last mark given for the
-same skill.
+readiness task asks only for general skills. The baseline look is not a readiness check. It covers the unit's main
+look-for only, for every student, on the first practice day:
+
+- **Work that is kept:** the first piece is marked after class.
+- **Live work:** the class does one short task in three groups of about ten, about a minute each. The teacher writes the
+  shorter list of names, either those who show it or those who do not yet. This one list does not count toward the 21 marks.
+- **A 4-lesson unit** may use the last mark given for the same skill.
 
 ## Scoring creative work (unit field 5)
 
@@ -292,7 +298,7 @@ field 1.
 |---|---|
 | K to 2 | One small thing a unit. Speaking and pointing count as answers. In kindergarten and grade 1 art, no project runs past four lessons, so each skill comes back in the year |
 | Grades 3 to 5 | One written line where it helps. Grade 4 adds no new rhythm, composing or listening lead, because the instrument is new |
-| Optional sets | One unit, one lead, one or two checks, six lessons. Works from the easier way in for the youngest to the harder for the oldest |
+| Optional sets | One unit of six lessons, with one or two leads and up to two checks (PROGRAM.md, section 2). Works from the easier way in for the youngest to the harder for the oldest |
 | Studios | An opening unit in Studios 2 and 3. A harder task in every unit. Music pieces are written at three part levels |
 | First courses | We set the problem; the student chooses within it. Units 1 to 5 name a harder task for a Studio 3 graduate |
 | Second courses | The student picks among problems and researches one. An outside person responds to the work |
