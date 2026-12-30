@@ -1,6 +1,6 @@
 from_day,to_day,what,where,minutes,error,note
 1,2,s01-X1-1,Warm-up,5,,Start. Build pace before reaching.
-2,3,s01-X2-1 s01-P2-1,Warm-up,2,,Return map. Use Path in Together for five minutes to bend toward room and name the side.
+2,3,s01-X2-1 s01-P2-1,Warm-up,2,,Return map. Use Path in Together for five minutes to bend toward room and name the side. Room and side misses left go to day 4 Weave or day 8 Weave on the 64-session path.
 3,4,s01-X3-1,Warm-up,5,,Order. Build up before brisk travel. If omitted use day 5 Order.
 4,5,s01-X4-1,Warm-up,5,,Bend. Shorten steps into the curve.
 5,6,s01-X5-1,Warm-up,2,,Return cues. On day 6 use five minutes for Entry and two more for halt checks and retries before tag. If omitted use the five-minute Entry replay on day 7 or day 8 on the shortest path.
