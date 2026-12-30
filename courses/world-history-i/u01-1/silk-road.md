@@ -7,7 +7,7 @@ credit: ours
 ---
 # Silk on the road
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { width: 100%; } body.student td, body.student th { vertical-align: top; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { width: 100%; } body.student td, body.student th { vertical-align: top; } body.student td { height: .62in; } body.student th:nth-child(1) { width: 17%; } body.student th:nth-child(3) { width: 36%; } body.student th:nth-child(4) { width: 8%; }</style>
 
 ## Side 1: The road in stages
 

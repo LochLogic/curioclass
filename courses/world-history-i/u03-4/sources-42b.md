@@ -22,8 +22,8 @@ the 300s. It is the earlier comparison. The Swahili towns of about 1000 to 1500,
 Malindi, Kilwa and Sofala, stood along the Indian Ocean coast, each under its own ruler. Swahili is a Bantu language,
 spoken today, with many Arabic words. Ancient DNA shows the coast's people had both African and Asian (mostly
 Persian) ancestors, mixing by about 1000, while their language stayed African. Gold from the interior, where the builders of Great Zimbabwe (about 1100 to
-1450) were ancestors of today's Shona, reached the coast at Sofala and was traded through Kilwa; ivory went out too,
-and some enslaved people, taken from the interior and sold across the Indian Ocean; cloth, glass beads and Chinese
+1450) were ancestors of today's Shona, reached the coast at Sofala and was traded through Kilwa; ivory went out too.
+Traders also took enslaved people from the interior and sold them across the Indian Ocean. Cloth, glass beads and Chinese
 porcelain came in.
 
 Where it lies: Mogadishu in the north; Malindi and Mombasa, on today's Kenyan coast; Kilwa, an island off southern

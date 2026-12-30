@@ -9,13 +9,13 @@ credit: The order is public domain; the notes and questions are ours; rights, ci
 
 Name ______________________ Date __________
 
-This page asks for the same thinking as the exit ticket, without the witness accounts. You may write, or tell your answers to your teacher. First read Side 2 of the day 86 sources. It has no witness accounts. Then put that sheet away.
+This page asks for the same thinking as the exit ticket, without the witness accounts. You may write, or tell your answers to your teacher. First look at Table 1 on Side 2 of the day 86 sources, for the count. Then put that sheet away.
 
 **Note 1. York County, South Carolina, 1871.** The Ku Klux Klan threatened Black voters and leaders. Many families did not feel safe at home.
 
 **Note 2. Colfax, Louisiana, April 1873.** Two sides claimed the same local offices. Armed white men attacked the Black Republicans who were guarding the courthouse. Two officers who came to bury the dead reported 59 bodies.
 
-**Source E. President Hayes, April 20, 1877, about Louisiana.** He ordered the troops at the statehouse moved
+**Source E. President Hayes, April 20, 1877, about Louisiana.** The Republican government of the state was in the statehouse. He ordered the troops there moved
 
 > from their present position to such regular barracks in the vicinity as may be selected for their occupation.
 

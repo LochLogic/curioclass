@@ -5,7 +5,7 @@ unit: 1.1
 stretch: 1
 version: draft 1
 credit: ours
-teacher_note: E2 only. Cut into tiles before use. Mix the choices for the current question. Keep every other set covered. Read labels evenly.
+teacher_note: For E2 or the combined exit. For the combined mat use only place and effect rows with the paired set. Mask names and people. Mask unused tiles or cut apart. Mix current choices and read evenly.
 ---
 
 # Show a place · E2

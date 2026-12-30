@@ -32,9 +32,3 @@ Pond Notes · 2025
 On May 8 the lily bloomed for the first time. A single flower opened.
 
 Seat number ______
-
-______________________________
-
-______________________________
-
-______________________________

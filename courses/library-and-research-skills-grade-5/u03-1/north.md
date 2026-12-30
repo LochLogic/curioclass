@@ -19,7 +19,7 @@ The speaker estimates 920 years and points to a height of 270 feet.
 
 **Grove Survey Notes** | 2024
 
-*North Tree Record* reports a height of 275 feet and an estimated age of 920 years.
+*North Tree Record* reports a height of 275 feet. It estimates the age at 920 years.
 
 ## The lantern
 
@@ -39,8 +39,8 @@ Sketch label. West arch, round handle.
 
 Stage note. The lantern with the green cord lit at dusk.
 
-Search ______ Result ______ Next step ______
+Search __________ Result __________ Next step ______________
 
-My choice and reason ______________________
+My choice and reason ______________________________________
 
 Cross out extra details. File short notes by topic in your notebook. Link each note to its source.

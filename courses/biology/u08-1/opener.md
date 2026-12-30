@@ -10,7 +10,7 @@ credit: ours
 
 ## What the section does
 
-Start with the grains. Keep observation and explanation in separate columns. Teach from evidence. Leave beliefs private.
+Start with the grains. Keep observation and explanation in separate columns. Teach from evidence. Leave beliefs private. Extinction, flood and drought can feel bleak or be close to home. Ask for no personal stories. Let anyone step out without a reason. Make room for worry, then talk about what people can do to slow a loss.
 
 ## How the days run
 

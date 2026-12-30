@@ -58,6 +58,13 @@ men, Frank Baker, Shepard Mallory and James Townsend, had escaped to the fort. B
 he could keep from the enemy; soon Union soldiers called such people "contrabands". We say "people who escaped
 slavery".
 
+**Beside Source D. John Boston to his wife, Elizabeth, Upton Hill, Virginia, January 12, 1862.** Public domain. National
+Archives, Record Group 94; transcribed by the Freedmen and Southern Society Project. A private letter in his own spelling.
+He had escaped slavery in Maryland and reached a New York regiment.
+
+> it is with grate joy I take this time to let you know Whare I am i am now in Safety in the 14th Regiment of
+> Brooklyn this Day i can Adress you thank god as a free man
+
 **Source E (exit ticket). Abraham Lincoln to James C. Conkling, August 26, 1863.** Public domain. A public letter
 for a mass meeting of Union men in Springfield, Illinois, September 3, 1863, read aloud there. Lincoln wrote to
 those among them who disliked the Emancipation Proclamation. The letter's one dash is printed here as a comma.
