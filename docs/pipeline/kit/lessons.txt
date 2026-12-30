@@ -76,6 +76,7 @@ Minutes and marking
 63. Give back at most one retry inside independent work each day, at a named minute, and say how the strip reaches the student. Never stack retries in minutes six, seven and eight. The day's main task keeps at least two thirds of the block. A scan of the room lasts no longer than the class has work to do: give a two-part question before a scan over 60 seconds.
 11. Every collected paper comes back on a named day, before the student is scored on the same skill again. The day that hands it back says so on its own page.
 12. A student who still owes a paper has a named place and time to finish it, and does not see the answers first. The time on the day page matches the plan.
+77. Do not shrink or pad marking to look right. Fifteen seconds is for a one word answer. Copying marks to a cue slip is marking time. If mark_min passes 360, count it again before you write it.
 
 Facts and people
 13. A claim is no stronger than its source, and the source is the page that was opened. If the page does not say it, cut it or say less.
@@ -83,6 +84,8 @@ Facts and people
 15. A faith or people is spoken of as living today, in words its members would accept. Nothing sacred is acted out, copied as a craft or left out of the teacher's hands unread.
 16. A sensitive choice the plan does not settle goes to the lead, with the safer option on the page.
 62. Never tell a child to keep a story, worry, feeling or experience private or to themselves, on a page, in a spoken line or in a family note. Say they do not have to tell it here and can always tell a grown-up they trust. When the teacher stops to hear one child alone, name the work the rest of the class does within sight.
+78. A section on slavery, killing, persecution or conquest has content notes in its opener: warn before the reading, let anyone pause or write later, never look to a student to speak for a people, and stop a slur at once and check privately with anyone it hurt. Name who did the harm, and let the people harmed speak in the sources.
+79. Every PE day says what to do if a child is hurt, dizzy or breathless: stop everyone, stay close, send for the nurse, follow the child's plan. It gives a rolling or seated version for the same marks and a named task for children who wait.
 
 Files
 17. Before using a script from an earlier job, read what it writes. Your last message lists every file you changed, and any outside your job is named first.
