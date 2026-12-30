@@ -9,14 +9,22 @@ credit: ours
 
 Fourteenth Amendment, section 1 (1868). No state may deprive a person of “life, liberty, or property, without due process of law” or deny “the equal protection of the laws”.
 
-Invented for practice. A state takes protected property without offering a hearing. Another state applies different admission rules based on race. Mark the issue in each.
+*US Constitution, public domain. Curio Class summary with excerpts.*
 
-Fair procedure concerns how government acts. Some liberties also receive protection against government interference itself. Equal protection concerns how government treats people under law.
+Invented for practice. A state takes protected property without offering a hearing. Another state applies different admission rules based on race.
 
-The Bill of Rights originally constrained the federal government. Later court decisions applied most protections to states through Fourteenth Amendment due process. This is selective incorporation.
+*Curio Class original cases.*
+
+Fair procedure concerns how government acts. Some liberties receive protection against interference itself. Equal protection concerns how government treats people under law.
+
+*Curio Class paraphrase • Congressional Research Service and Legal Information Institute.*
+
+The Bill of Rights originally constrained the federal government. Later courts applied most protections to states through Fourteenth Amendment due process. This selective incorporation covers speech, peaceful assembly and petition. The federal grand jury requirement remains outside it.
+
+*Curio Class paraphrase • Congressional Research Service, Constitution Annotated.*
 
 Tinker v. Des Moines (1969). Public school officials barred black armbands protesting war. The Court applied speech protection to the officials. No substantial disruption justified this restriction.
 
-Freedom ______ Constitutional route ______ Government actor ______
+*US Supreme Court opinion, public domain. Curio Class summary.*
 
-US Constitution, Constitution Annotated and Supreme Court, Curio Class summaries.
+Freedom ______ Constitutional route ______ Government actor ______
