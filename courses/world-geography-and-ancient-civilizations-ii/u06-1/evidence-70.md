@@ -18,6 +18,6 @@ Sketch maps • north ↑ • arrows show shipping
 | ↓ river to sea | → sea |
 | dry season • low rain | high rainfall |
 
-Field records • Wet Tropics cane mostly grows without irrigation. In the Mekong Delta, canals supply rice fields.
+Field records • Wet Tropics sugarcane mostly grows without irrigation. In the Mekong Delta, canals supply rice fields.
 
 Curio Class sketches and paraphrases only. Ports from Vietnam Seaports Association and Maritime Safety Queensland. Water and crops from Mekong River Commission and Queensland Government.

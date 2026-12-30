@@ -12,7 +12,7 @@ teacher_note: Print for each student. Use the back for longer notes.
 
 Made up. Relief strip ▲ ▲ ≈ ▲. Peaks ▲ and water ≈. Inlet 1 ▲≈▲ becomes 2 ▲≈≈▲.
 
-Torres Strait Regional Authority describes care for islands and sea today. Curio Class paraphrase only.
+Torres Strait Regional Authority describes care for islands and sea today. The strait lies between Australia and Papua New Guinea. Curio Class paraphrase only.
 
 An archipelago is a group of islands. An atoll is a ring of reef around a lagoon.
 
