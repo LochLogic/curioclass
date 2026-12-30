@@ -17,6 +17,12 @@ Label invented examples as made up. Students may pass in public talk. Request no
 
 Pass numbered papers by row. Fifteen pairs work at once with one minute each. Return slips privately in folders next opening after allowing five supervised minutes for missing slips. For each set of thirty slips allow ten minutes to sort and five for written corrections at ten seconds each. Use one contrast with everyone if more than a third miss it. Otherwise coach that group while peers annotate. Give one fresh retry for a persistent priority in the first five minutes of independent work on day 60 for Work or the third repair round on day 62 for Pattern. Use written corrections for other needs.
 
+## Content notes
+
+Days 59 to 61 return to caste exclusion, forced labor and deaths. Day 62 returns to the invasion of Baekje. Day 63 returns to Kalinga. Days 64 and 66 tell of people keeping Dalits from water and seating Dalit students apart. Warn students before they read. Anyone may pause or answer in writing later that day. On days 61, 63 and 64 a student who needs to stop may finish in a separate supervised time.
+
+Never ask or look to a Hindu, Buddhist, Dalit, Indian, Chinese, Korean, Japanese or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Choosing practice after day 61, for adults at school and home
 
 Compare the revised grid with the day 59 keys and both sheets with the day 61 keys. Mark a gap privately. Choose one priority from the work, invite a missing answer without guessing why and write the matching pair label on the feedback. Mask all other pairs on Repair one claim before copying. Use the following guide for the reverse. The numbers beside pair labels locate the questions in the adult index. Keep this guide and the full question and answer list with the adult.
