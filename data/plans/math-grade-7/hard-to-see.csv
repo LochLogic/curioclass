@@ -11,3 +11,13 @@ day,idea,kind,note
 10,A ratio with no printed units still compares counts of the same unit.,hidden,Restore a common unit to both entries before comparing.
 11,The same actual lengths must be recoverable from both drawings.,hidden,Look for the link between measurements only after collection.
 12,One correct side can hide an inconsistent drawing.,hidden,Check both sides against the same scale.
+13,Doubling just one quantity changes the mixture.,hidden,Pair each number of scoops with its own cup count before comparing.
+14,Unequal steps can conceal a common rate.,hidden,"Rebuild each total, then divide to recover the rate."
+15,A gap can stay fixed while a quotient changes.,hidden,Compare the product predicted by the first pair with a later output.
+16,The same length can have different numerical measures.,hidden,Trace one length expressed in two units before pairing distance with time.
+17,A single letter can stand for any allowed input.,hidden,Replace a particular group count with a letter while keeping the group size fixed.
+18,The same row answers two different unit questions.,moves,Read the forward unit pair and scale both quantities to make the other entry one.
+19,The requested quantity determines which equation saves work.,hidden,Start with the requested unit and check the time by combining known groups.
+20,Many possible next rows share the same beginning.,many tries,Compare two possible outputs for the same unobserved input.
+21,The two directions describe the same delivery.,hidden,Follow one delivery from minutes to liters and back when reading the completed record.
+22,The same calculation can be labeled in the wrong direction.,hidden,Follow a unit label back through a product to find the direction of the rule.

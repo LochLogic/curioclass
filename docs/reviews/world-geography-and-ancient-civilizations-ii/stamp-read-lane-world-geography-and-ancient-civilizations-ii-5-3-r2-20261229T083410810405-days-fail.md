@@ -1,0 +1,44 @@
+STATUS: FAIL
+Line: days world-geography-and-ancient-civilizations-ii 62
+
+I read day 62 in full against the section plan, all eleven section pieces, the unit plan, the relevant course rules and ledger rows, and the incoming and outgoing handoffs. The Respond lesson provides meaningful retrieval, individual evidence revision, differentiated practice and a fresh exit. Two FIRM findings remain. The reduced marking schedule leaves a promised return unavailable, and the short lesson can lose the required whole-class assessment repair. The day needs a fix round before Claude's final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d062.md:15,26,32 | FIRM | handoff | The day requires both marked assessment sheets and selects priorities from both. `u05-3.md:165` and `d061.md:68` expressly permit teaching day 62 after marking Side 2 and the revised grid only. That path has 150 of 300 marking minutes completed. Side 1 is still awaiting its 150 minutes. Its reverse also carries W and X, which the encounter and geography repairs use. The receiving page cannot deliver the stated return on that path. | Add a reduced-marking branch to Before class, materials and the opening. Select priorities from marked Side 2 and the grid record. Return those privately with the dossiers and supply clean W and X evidence while Side 1 remains with the teacher. Name the later private return of marked Side 1 and its written corrections. Preserve the ordinary return when both sheets are marked. |
+| d062.md:38–55,97 | FIRM | timing | `s05.md:186` requires whole-class repair above a third. `u05-3.md:77,182–184` requires the deferred Pattern repair and persistent retry. Consider 12 of 30 missing Pattern and still needing its retry, with those same 12 missing scale Z. Both exceed 10. The short path leaves 45 − 5 return − 18 independent − 2 partners − 10 exit = 10 repair minutes. Pattern takes five and the tile retry takes three alone plus two checking. Zero minutes remain for whole-class scale reteaching. A written contrast cannot deliver the required whole-class move. | Add a collision branch. When both Pattern rounds are owed and an unrelated assessment error exceeds a third, retain the full 50 minutes and use the middle five for that assessment error. Specify a separate approved 45-minute allocation for that combination if the full block is unavailable. Preserve the ordinary 45-minute path otherwise. Align the section's drop instruction. |
+| d062.md:40–42 | SOFT | one-adult | “Read evidence aloud in parallel groups” leaves the reader unspecified. The four routes can require different evidence in the same minute. | Assign one reader in each working pair for the selected strip while the teacher reads with the priority group. Permit a written or pointing role and retain the two individual turns and feedback check. |
+| sources-62.md:62; items.csv:550 | SOFT | key | The A/I question asks what rules out island origin, presupposing something does. The key correctly recognizes that an island can have inland locations and the ship might be returning. A student can challenge the premise, but the prompt discourages the intended qualification. | In both copies ask “Does this evidence rule out an island origin? Explain.” Keep the existing key and dated route requirements. |
+| d062.md:73,77 | SOFT | other | The exit asks students to box “the scope word” without identifying whether the mark belongs in their revision or the supplied claim. Boxing “every” on the source alone would give the teacher little evidence during the three-second scan. | Say “Box the words in your revision that show how far the evidence reaches.” During the scan check that boundary against the written revision. |
+
+Counts: 2 FIRM, 3 SOFT. Day 62: 2 FIRM, 3 SOFT.
+
+Data fixes for the lead:
+
+- `materials.csv`, assessment sheets row 143 and a clean W/X evidence provision for day 62. Record the reduced-marking branch and the separate evidence copy when Side 1 is retained.
+- `handbacks.csv:111`, from day 61 to 62. Add the reduced-marking return and identify the later Side 1 return once its timing is settled.
+- `items.csv:550`, `s05-P62-19`. Replace the stem with “Reconstruct the dated route with both modes. Does this evidence rule out an island origin? Explain.” Raise version 2 to 3 if adopted. Retain the answer, steps and samples.
+
+For the layer above:
+
+- `u05-3.md:165,182` and `d061.md:68` need one consistent reduced-marking handoff. Name the private Side 1 return and account for continued access to W and X. The fallback currently delays marking while the receiving instructions require both marked papers.
+- `u05-3.md:182–184` needs the short-path collision rule described in finding 2. Unit field 7 requires whole-class repair above a third.
+- `u05-3.md:176,185` specifies one new print and models folded on the practice sheet. Align the plan with the separate, adult-held answer sheet already recorded in `materials.csv:169` and used by `d062.md:11,16,65`. Set `new_print: 2`. Keeping the models separate protects the independent attempts.
+
+Checked / not checked:
+
+- Read the required kit lessons, engine and lesson rules, applicable unit-plan rules, course defaults, unit and section plans, section pieces and day 62. Checked the relevant days, items, wrong answers, standards parts, errors, materials, sources, ledger and handback rows. All 69 day-62 item IDs have page references.
+- Both verbose `dayshape.py report` runs returned zero off-engine findings. The course shape gives Respond a 13-minute individual-work floor. The reports count teaching days, so I checked Respond separately.
+- The filtered `lesson.py check` stopped because the read-only sandbox provided no usable temporary directory. `frame.py check` returned zero failures. The nonprinting lesson and piece checks returned zero failures in this section, with an informational day-62 question-order note. Printed pagination and slip fit remain unverified.
+- **I1 and I2.** The opening retrieves intended audience from `u02-2/d018.md:39,49`. The cart order is fresh. `d062.md:32–36` gives 40 + 50 + 180 + 30 = 300 seconds, including thirty six-second looks and individual or common cues. The opening performs retrieval within the Respond return.
+- **I3.** Revision and independent case work provide 5 + 3 + 2 + 5 = 15 minutes before answer distribution and verification. The teacher's check requires 30 × 10 seconds plus 180 seconds for movement and support, fitting eight minutes. The assessment priority and deferred Pattern group are identified. The short-path exception is finding 2.
+- **I4.** `s05-X62`, `items.csv:431`, asks for a claim restricted to the documented hall with wider use left open. Source limits are taught in `d058.md:32`, `d060.md:42,48,52` and revisited in `d062.md:45–47,59`. I checked the spoken directions, returned evidence, practice master, pair models, Inventory and home instructions. No earlier material supplies the completed bell inference.
+- **Lamp retry.** `s05-P62-18`, `items.csv:549`, draws on the same source-limit teaching and the evidence-needed exercise at `d062.md:73`. `evidence-62.md:13–17` supplies the shop record after feedback without its answer. The separate household inference is achievable.
+- **Exit timing.** Five independent minutes plus 150 + 30 + 90 + 30 seconds gives ten minutes. Logging takes 30 × 5 + 30 = 180 seconds. The same-day feedback agrees with `handbacks.csv:112`. Day 63 keeps corrected work closed.
+- **Other timing and reading.** Full lesson 50 minutes, ordinary short lesson 45 and home lesson 40. `lesson.words()` gives 750 teacher words and 162 home words. The longest assigned independent pair and its two models total 113 words. Inventory, the ticket and lamp material add 56. The 220-word section allowance depends on reading common directions and group evidence aloud as specified.
+- **Sources and care.** Verified the Hindu summaries against [BAPS, What Is Hinduism?](https://www.baps.org/knoxville/learn/what-is-hinduism) and [Hinduism in a Nutshell](https://www.hinduismtoday.com/educational-insights/educational-insight-hinduism-in-a-nutshell/), and the craving and path correction against [Discourse 56.11](https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html). No compulsory personal disclosure, religious performance or unsafe activity found. I did not independently reopen every historical reference underlying the previously written dossiers.
+- Classroom pacing and the predicted error combinations are analytical estimates, untested with students. No verdict finding rests solely on memory. No files changed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:world-geography-and-ancient-civilizations-ii:62": {"courses/world-geography-and-ancient-civilizations-ii/u05-3/d062.md": "c993864016f3c2b9"}} -->

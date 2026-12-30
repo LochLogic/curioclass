@@ -24,7 +24,9 @@ Trace tips back. Mark when variation appears. Compare a hunch with a prediction 
 
 ## Supplies for the section
 
-Use fish, runners, alignment, stages and layers. Keep the cross for day 101. Provide numbered folders, pencils and loose paper.
+Provide numbered folders, pencils and loose paper. After students compare, confirm a complete marine row and a few lake plates near the front. Save the filled parent table.
+
+**Day 101 only.** With Evidence from the fish cross, show the saved table and add this Cross 1 result. Among descendants with one version from each grandparent at the major region, average plate counts varied more than twofold across genetic groups. Condensed from [Colosimo and colleagues, 2004](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0020109), results and figure 3, [CC BY](https://creativecommons.org/licenses/by/4.0/).
 
 ## A room with nothing
 

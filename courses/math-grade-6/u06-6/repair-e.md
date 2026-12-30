@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Invented for practice. Adding half to a length to get 7 suggests 6.5. Half of 14 is 7. Partition the tape into halves.
+Invented for practice. Half of a length is 7 units. Writing x + 1/2 = 7 gives 6.5, but that adds half a unit. Half of 14 is 7. [[s06-P117-3e]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4e]]
