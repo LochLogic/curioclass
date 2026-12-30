@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Invented for practice. With t chosen in d = 8t, calling d independent reverses roles. Distance depends on time. Follow the arrow from input to output.
+Invented for practice. With t chosen in d = 8t, calling d independent reverses roles. Distance depends on time. [[s06-P117-3p]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4p]]
