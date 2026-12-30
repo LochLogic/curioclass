@@ -18,6 +18,10 @@ Read aloud. “We made up these stories and places for practice. Draw or use sym
 
 **X62** The puppet feels worried before the concert. From left to right, the visitor is singing on stage, a child rehearses in the hall, the teacher is at the classroom door, the counselor is in the office and the gym is empty. Put a person's mark on the matching place. Show where the puppet could ask someone to listen.
 
+## Day 63 / partners
+
+Model “We're at Kite Yard, by the slide.” Before the partners swap, ask aloud once. [[s13-P63-9]] Accept the missing event, yard or spot, or “Nothing” if the message was complete. Hide the exchange before the playground and Pine Garden tasks.
+
 ## Day 63 / field
 
 
