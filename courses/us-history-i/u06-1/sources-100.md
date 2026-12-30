@@ -10,13 +10,13 @@ credit: Curio Class. Sources credited in the text and course source list.
 Congress credited historically Black colleges with expanding educational opportunity for Black Americans.  
 *Curio Class summary of 20 USC 1060(1), public-domain statute only.*
 
-**Fisk University history.** In 1871 students left Nashville to raise money through singing. The Jubilee Singers helped keep Fisk open and paid toward a permanent building.  
+**Fisk University history.** In 1871 Black students left Nashville to raise money through singing. The Jubilee Singers helped keep Fisk open and paid toward a permanent building.  
 *Curio Class paraphrase of Fisk University history.*
 
 A normal school prepares teachers.  
 *Curio Class paraphrase of Buffalo State education history.*
 
-**Paul Laurence Dunbar, “We Wear the Mask,” excerpt**
+**“We Wear the Mask,” excerpt, by the Black poet Paul Laurence Dunbar**
 
 We wear the mask that grins and lies,  
 It hides our cheeks and shades our eyes, […]  
@@ -27,7 +27,7 @@ And mouth with myriad subtleties, […]
 
 Guile means deception. Myriad means many. Subtleties are fine shades of meaning. Trace what “we” lets the world see.
 
-**Charles W. Chesnutt, “The Wife of His Youth” (1898), opening**
+**“The Wife of His Youth” (1898), opening, by the Black writer Charles W. Chesnutt**
 
 Members of a Black social circle face an accusation of favoring lighter skin. Colorism is discrimination by skin shade. The story later turns on whether a man will publicly recognize his wife from the years of slavery.
 
