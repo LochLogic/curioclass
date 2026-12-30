@@ -13,7 +13,7 @@ In 1787 delegates at the Philadelphia Convention drafted a Constitution for stat
 
 **Article I, section 2. Three-fifths clause.** “Representatives and direct Taxes shall be apportioned among the several States which may be included within this Union, according to their respective Numbers, which shall be determined by adding to the whole Number of free Persons, including those bound to Service for a Term of Years, and excluding Indians not taxed, three fifths of all other Persons.”
 
-Apportioned means divided among states. “All other Persons” means people enslavers held in slavery. The count gave them no vote and measures no one’s worth.
+Apportioned means divided among states. “Indians not taxed” means Native people living under their own nations’ governments. The count left them out. “All other Persons” means people enslavers held in slavery. The count gave them no vote and measures no one’s worth.
 
 **Article I, section 9. Slave trade clause.** “The Migration or Importation of such Persons as any of the States now existing shall think proper to admit, shall not be prohibited by the Congress prior to the Year one thousand eight hundred and eight, …”
 

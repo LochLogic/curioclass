@@ -17,6 +17,12 @@ On days 8 and 9 distinguish a duty from a restriction and an organizer from a pa
 
 Use the first eight independent minutes on day 5 for missing drafts. Mark four folders each evening through day 11, eight additional minutes. Keep the private choices covered.
 
+## Content notes
+
+Days 6 and 7 tell of war on Native homelands. Day 9 tells how enslavers took Phillis Wheatley from Africa as a child and how soldiers killed Crispus Attucks. Warn students before they read. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Native or Black student to speak for a people or to react for the class. If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Before class
 
 Set out one reading sheet and half slip per student on teaching days, notebooks, portfolio folders and the private teacher key (key.md). Use the unit record for assessment. For maps add rulers or paper edges. Keep the grid and folded response pages separate. Offer enlarged print, neutral reading or a scribe. Do not ask for personal information or reenactments.

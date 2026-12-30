@@ -7,7 +7,7 @@ credit: ours
 ---
 # What changed after war?
 
-Separate the date of a government’s fall from the armistice. Identify the road and rail decisions as invented. Trace Palestinian and Jewish interests without assigning students identities. Never ask about illness at home. Describe visible marks before inferring change.
+Separate the date of a government’s fall from the armistice. Identify the road and rail decisions as invented. Trace Palestinian and Jewish interests without assigning students identities. Stop any slur or mockery of a people at once, name the rule and go on. Check privately with anyone hurt. Never ask about illness at home. Describe visible marks before inferring change.
 
 Check origin, authority, structure, context and support. Ask whose perspective is missing. Revisit the supporting question after reading. Call invented examples made up. Offer a pass in public discussion, large print, private dictation or a scribe. Never request personal history.
 

@@ -9,11 +9,11 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Trace down from the deck to B. Check its sign.
 
-Point from the reference. Label 19 meters above it.
+[[s07-P121-4]]
 
-_________________________________________________________
+{tall}
 
 What changed?
 
