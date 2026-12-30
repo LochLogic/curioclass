@@ -75,19 +75,21 @@ Uncover both blocks for silent preview. For each task show just its block. Read 
 
 ### Day 123 board
 
-Allow six minutes at the same pace for the following blocks, two for lines and separate covers and two to set out the numbered sets. Keep the first column covered through the opening question. The letter and units stay visible when the group evidence is covered.
+Allow six minutes at the same pace for the following blocks, two for lines and separate covers and two to set out the numbered sets. Keep group evidence and the revision frame under one cover through the opening question. Reveal both after the return. The letter and units stay visible when the group evidence is covered.
 
 **Invented for practice**
 
-| Strip | Group | First | Second |
+| | Group | First | Second |
 |---|---|---|---|
-| A | Coats varied before cold | Inherited claw lengths varied before soil hardened. Longer, more young | Soft soil, equal young |
-| B | Wall, fertile together | Separated. Fertile young within, none in repeated mixed crosses | Separated. Within fertile, mixed untested |
-| C | Roosts 1 2 3. Searched 1 empty. Outline, shade | West gone, east unchecked | Surveys find survivors east |
+| A | Autumn 12 thick/18 thin. Winter frost. Inherited. Thick, more surviving young | Inherited claw lengths varied before hardening. Longer, more young | Soft, equal young |
+| B | Wall, fertile together | Separated. Fertile within, mixed failures | Within fertile, mixed untested |
+| C | Roosts 1–3. Searched 1 empty | West gone, east unchecked | Survivors east |
 | D m/weeks | 42/7 42/21 | 63/9 55/11 | 72/12 64/8 |
-| E | Tunnels loosen sand. Easier digging | Builders raise dry mounds, more nests | Flattened wet, fewer nests |
+| E | Sand (cm), equal effort. Tunneled/loose 6, untouched/firm 2 | Raised dry mounds, more nests | Flattened/wet, fewer nests |
 | F Oxygen released/used | 6/4 | 9/7 | 9/11 |
-| G | Production, buildup, fossils | Million years ago. Fossils 650, production 2700, buildup 2350 | Buildup 2300, fossils 680 |
+| G million years ago | Fossils 600, production 2900, buildup 2400 | Fossils 650, production 2700, buildup 2350 | Buildup 2300, fossils 680 |
+
+I changed ___ because ___.
 
 **Coast.** Kelp reduces waves. Clear water supports growth. Sudden sediment removes most clear habitat before next generation. Less input? Loss rate, two-way model.
 
@@ -99,6 +101,6 @@ Allow six minutes at the same pace for the following blocks, two for lines and s
 
 Leave “Invented for practice” visible. Use the day’s spoken prompts in place of copying directions. For “Repair strips” read down the open column from A through G, naming the letters and including every question. Students follow only their assigned row and may jot details. Use about 120 words a minute.
 
-- Read the group prompt and column in the first minute of each round. The second round repeats the evidence.
-- Cover group evidence. Read the individual prompt and first column in 75 seconds. Repeat the column in the next 75 seconds. After four minutes uncover the second column, leaving the first visible. Read the new column twice, one minute each. Students use the full four minutes per comparison to read, reason and write independently. Leave both columns up for the two-minute defense.
+- In each round’s first minute ask “Which comparison corrects or limits your claim?” Read the group column.
+- Cover group evidence. Read the individual prompt and first column in 75 seconds. Repeat the column in the next 75 seconds. After four minutes uncover the second column, leaving the first visible. Read the new column twice, one minute each. Include G’s interval directions on both passes of each column. Students use the full four minutes per comparison to read, reason and write independently. Leave both columns up for the two-minute defense.
 - Cover repairs. Reveal one check at a time. Use the complete coast question on the day page, then “Panel 1” and “Panel 2” at their own starts. Read each twice in its first minute as students begin. Leave the remaining four minutes for independent answers and the scheduled hand-in.
