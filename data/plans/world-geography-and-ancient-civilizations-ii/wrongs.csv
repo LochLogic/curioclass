@@ -1023,7 +1023,7 @@ s07-P82-6,All sailors chose Greenwich.,,,N,Use the practice contrast before tryi
 s07-P82-7,Stars require zero in England.,,,R,Use the practice contrast before trying again.
 s07-P82-8,The new zero makes one place superior.,,,H,Use the practice contrast before trying again.
 s07-P83-1,Every town must comply.,,,K,Use the practice contrast before trying again.
-s07-P83-2,The catalog date gives the repair date.,,,N,Use the practice contrast before trying again.
+s07-P83-2,The catalog date gives the repair date.,,,x,Separate the 1904 repair from the 1920 catalog entry.
 s07-P83-3,The old mark was fixed by nature.,,,R,Use the practice contrast before trying again.
 s07-P83-4,09:00 at Greenwich.,,,P,Use the practice contrast before trying again.
 s07-P83-5,Two clocks at noon still give the original difference.,,,O,Use the practice contrast before trying again.
@@ -1069,3 +1069,75 @@ s07-P79-11,It is a town where people live.,,,W,"Strike what was already known, t
 s07-P81-11,The boats guarantee unchanged trade.,,,C,Follow the crops from the farm to the waiting boat.
 s07-P81-12,A road guarantees every crop will sell.,,,C,Distinguish getting to market from finding buyers.
 s07-P80-8,The colder site must get more rain.,,,X,Check which conditions the panels actually report for both sites.
+s07-P83-10,Every edge is straight.,,,D,Check the assigned clue against the matching correction.
+s07-P83-11,04:45.,,,G,Check the assigned clue against the matching correction.
+s07-P83-12,All travelers agreed.,,,N,Check the assigned clue against the matching correction.
+s07-P83-13,The observatory decides.,,,K,Check the assigned clue against the matching correction.
+s07-P83-14,The new place outranks the others.,,,H,Check the assigned clue against the matching correction.
+s07-P83-15,Nature chose the old line.,,,R,Check the assigned clue against the matching correction.
+s07-P84-9,Zero changes dates.,,,F,Check the assigned clue against the matching correction.
+s07-P84-10,Local noon suffices.,,,O,Check the assigned clue against the matching correction.
+s07-P84-11,Latitude.,,,E,Check the assigned clue against the matching correction.
+s07-P84-12,Tuesday 00:50.,,,M,Check the assigned clue against the matching correction.
+s07-P83-16,15° east.,,,P,Check the assigned clue against the matching correction.
+s07-P84-13,"Mill, seven hours ahead.",,,G,Check the assigned clue against the matching correction.
+s07-P86-12,Both show water.,,,A,Check the assigned clue against the matching correction.
+s07-P86-13,Size decides.,,,B,Check the assigned clue against the matching correction.
+s07-P86-14,The star is a country.,,,S,Check the assigned clue against the matching correction.
+s07-P86-15,Always east.,,,U,Check the assigned clue against the matching correction.
+s07-P86-16,Pond.,,,V,Check the assigned clue against the matching correction.
+s07-P86-17,8 km.,,,T,Check the assigned clue against the matching correction.
+s07-P86-18,"7° S, 12° E.",,,I,Check the assigned clue against the matching correction.
+s07-P86-19,There is a track.,,,W,Check the assigned clue against the matching correction.
+s07-P86-20,One layer suffices.,,,X,Check the assigned clue against the matching correction.
+s07-P86-21,Heat guarantees jobs.,,,C,Check the assigned clue against the matching correction.
+s07-P86-22,Crowding means more residents.,,,J,Check the assigned clue against the matching correction.
+s07-P86-23,Both same day.,,,M,Check the assigned clue against the matching correction.
+s07-P86-4,Both same day.,,,M,Use only the assigned board case and its changed clue.
+s07-P86-24,30° east.,,,P,Check the assigned clue against the matching correction.
+s07-P86-4,30° east.,,,P,Use only the assigned board case and its changed clue.
+s07-P86-25,Noon alone gives the gap.,,,O,Check the assigned clue against the matching correction.
+s07-P86-4,Noon alone gives the gap.,,,O,Use only the assigned board case and its changed clue.
+s07-P86-26,The meeting came first.,,,x,Check the assigned clue against the matching correction.
+s07-P86-4,The meeting came first.,,,x,Use only the assigned board case and its changed clue.
+s07-P86-27,Latitude sets the shift.,,,E,Check the assigned clue against the matching correction.
+s07-P86-4,Latitude sets the shift.,,,E,Use only the assigned board case and its changed clue.
+s07-P86-28,Pacific zero.,,,F,Check the assigned clue against the matching correction.
+s07-P86-4,Pacific zero.,,,F,Use only the assigned board case and its changed clue.
+s07-P86-29,Tuesday after Monday.,,,L,Check the assigned clue against the matching correction.
+s07-P86-4,Tuesday after Monday.,,,L,Use only the assigned board case and its changed clue.
+s07-P86-30,The edge cannot bend.,,,D,Check the assigned clue against the matching correction.
+s07-P86-4,The edge cannot bend.,,,D,Use only the assigned board case and its changed clue.
+s07-P86-31,One observatory sets modern time.,,,K,Check the assigned clue against the matching correction.
+s07-P86-4,One observatory sets modern time.,,,K,Use only the assigned board case and its changed clue.
+s07-P86-32,Only Greenwich works.,,,R,Check the assigned clue against the matching correction.
+s07-P86-4,Only Greenwich works.,,,R,Use only the assigned board case and its changed clue.
+s07-P86-33,The observatory decides.,,,K,Check the assigned clue against the matching correction.
+s07-P86-4,The observatory decides.,,,K,Use only the assigned board case and its changed clue.
+s07-P86-34,Rank follows zero.,,,H,Check the assigned clue against the matching correction.
+s07-P86-35,Everyone agreed.,,,N,Check the assigned clue against the matching correction.
+s07-P86-3,The more crowded plot has more people.,,,J,Return to the assigned evidence.
+s07-P86-5,The choice ranks cultures.,,,H,Return to the assigned evidence.
+s07-P86-9,Birch reaches noon first.,,,P,Return to the assigned evidence.
+s07-P86-36,North.,,,U,Check the assigned clue against the matching correction.
+s07-P86-37,"9° S, 41° W.",,,I,Check the assigned clue against the matching correction.
+s07-P86-38,Tor country.,,,S,Check the assigned clue against the matching correction.
+s07-P86-39,Water.,,,A,Check the assigned clue against the matching correction.
+s07-P86-40,Fern Pool.,,,V,Check the assigned clue against the matching correction.
+s07-P86-41,11 km.,,,T,Check the assigned clue against the matching correction.
+s07-P86-42,The farm grows rice.,,,X,Check the assigned clue against the matching correction.
+s07-P86-43,All springs guarantee jobs.,,,C,Check the assigned clue against the matching correction.
+s07-P86-44,Second has more people.,,,J,Check the assigned clue against the matching correction.
+s07-P86-45,Local noon suffices.,,,O,Check the assigned clue against the matching correction.
+s07-P86-46,Friday.,,,L,Check the assigned clue against the matching correction.
+s07-P86-47,Monday 22:45.,,,M,Check the assigned clue against the matching correction.
+s07-P86-48,1884 meeting.,,,x,Check the assigned clue against the matching correction.
+s07-P86-49,Edges must be straight.,,,D,Check the assigned clue against the matching correction.
+s07-P86-50,Zero changes dates.,,,F,Check the assigned clue against the matching correction.
+s07-P86-51,Everyone agreed.,,,N,Check the assigned clue against the matching correction.
+s07-P86-52,60° west.,,,P,Check the assigned clue against the matching correction.
+s07-P86-53,Latitude.,,,E,Check the assigned clue against the matching correction.
+s07-P86-54,The bearings swap.,,,U,Check the assigned clue against the matching correction.
+s07-P86-55,Free heat guarantees profit.,,,C,Check the assigned clue against the matching correction.
+s07-P86-56,Sunday 00.,,,M,Check the assigned clue against the matching correction.
+s07-P86-57,Two speak for all.,,,N,Check the assigned clue against the matching correction.

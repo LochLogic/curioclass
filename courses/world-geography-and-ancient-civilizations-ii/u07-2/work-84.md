@@ -16,7 +16,7 @@ Made-up route. Join matching ocean edges. Continue the arrow.
 
 Made-up city strip • April 6, 2026
 
-West Pier, two hours behind | Tower, reference | Lake, three ahead | Mill, seven ahead
+Mill, seven hours ahead | West Pier, two behind | Lake, three ahead | Tower, reference
 
 Lake 18:20   Tower ______   Steps ______
 

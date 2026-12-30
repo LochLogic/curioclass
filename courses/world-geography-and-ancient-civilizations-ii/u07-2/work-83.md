@@ -3,7 +3,7 @@ piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 7.2
 version: draft, not yet taught
-credit: Curio Class
+credit: Curio Class. Greenwich museum watch and navigation accounts, The International Date Line (EU7line) and international time laboratory summary.
 teacher_note: Practice only. Print duplex. Keep separate from the exit.
 ---
 # Keep one clock running
@@ -14,7 +14,7 @@ Made up. Catalog entry 1920. Clock repair 1904. Earlier event ______
 
 Greenwich museum collection note for visitors. Harrison completed his longitude watch in 1759. A chronometer keeps time very accurately.
 
-Museum navigation account. Compare time at a known meridian with local solar noon, when the Sun reaches its highest point. Use corrected readings.
+Greenwich museum navigation account for visitors. Compare time at a known meridian with local solar noon, when the Sun reaches its highest point. Use corrected readings.
 
 International time laboratory, public summary. Laboratories contribute to today’s shared time reference.
 
@@ -26,4 +26,4 @@ Station 45° W at noon. Reference ______   Reset problem ______
 
 Pacific shores beside calendar boundary. Start Tuesday on the east side. Date opposite ______
 
-Slow clock risk ______   Rotation after moving zero ______
+Notebook • source logs, claim, two makers with details, reason, limit. Rotation after moving zero ______

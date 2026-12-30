@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 7.2
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Fold inward before distribution. Put just the assigned prompt outside.
+teacher_note: Fold Fresh evidence and one assigned question inward together beside the response space. Only the name and revision page face out.
 ---
 # Fresh evidence
 
@@ -12,9 +12,9 @@ teacher_note: Fold inward before distribution. Put just the assigned prompt outs
 
 Made up. Open only when assigned.
 
-Orin • border encloses country. Diamond capital, dot other city. Double line ridge. Winding line stream.
+Orin schematic • border encloses country. Diamond capital, dot other city. Double line ridge. Winding line stream.
 
-<svg xmlns="http://www.w3.org/2000/svg" width="570" height="224" viewBox="0 0 570 224" role="img" aria-label="Orin layers"><path d="M8 30H274V175H8ZM67 77l9 -9 9 9 -9 9ZM18 46H260M18 51H260M124 54L142 90 124 125 164 175" stroke="#243c49" stroke-width="2" fill="none" /><circle cx="211" cy="77" r="4"/><text x="18" y="23" font-family="Arial" font-size="17">← N       ↑ E</text><text x="86" y="76" font-family="Arial" font-size="17">Vale</text><text x="213" y="72" font-family="Arial" font-size="17">Pine</text><text x="18" y="114" font-family="Arial" font-size="17">26°S 34°E at ◇</text><text x="176" y="169" font-family="Arial" font-size="17">Reed Bay</text><path d="M292 30H558V175H292ZM302 46H544M302 51H544" stroke="#243c49" stroke-width="2" fill="none" /><path d="M304 62H544V134H304Z" stroke="#444" stroke-width="1" fill="#ddd" /><text x="340" y="94" font-family="Arial" font-size="17">Valley crops</text><text x="300" y="21" font-family="Arial" font-size="17">Crop layer</text><path d="M10 190v12h35v-12M190 190v12h175v-12m-35 0v12m-35 0v-12m-35 0v12m-35 0v-12" stroke="#243c49" stroke-width="2" fill="none" /><text x="52" y="204" font-family="Arial" font-size="17">18 km</text><text x="375" y="206" font-family="Arial" font-size="17">span</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="272" viewBox="0 0 576 272" role="img" aria-label="Orin physical grid and matching crop layer"><g fill="none" stroke="#243c49" stroke-width="2"><path d="M50 53H298V205H50ZM321 53H569V205H321Z"/><path d="M91 48V205M145 48V205M199 48V205M45 78H298M45 127H298M45 176H298" stroke="#70838b" stroke-width="1.2" stroke-dasharray="4 4"/><path d="M58 65H290M58 70H290M177 73Q202 89 181 124T190 168L211 205M136 127l9 -9 9 9 -9 9Z"/><circle cx="244" cy="127" r="4" fill="#243c49"/><path d="M100 20H70l7 -6m-7 6 7 6M155 28V6l-6 7m6 -7 6 7"/><path d="M332 85H555V164H332ZM335 16H360V31H335Z" stroke-width="1" fill="#c7d2d5"/><path d="M51 236v12h35v-12M199 236v12h175v-12m-35 0v12m-35 0v-12m-35 0v12m-35 0v-12"/></g><g font-family="Arial" font-size="16" fill="#132e38"><text x="104" y="25">N</text><text x="167" y="22">E</text><text x="75" y="45">25°S</text><text x="130" y="45">26°S</text><text x="183" y="45">27°S</text><text x="8" y="83">35°E</text><text x="8" y="132">34°E</text><text x="8" y="181">33°E</text><text x="103" y="118">Vale</text><text x="249" y="119">Pine</text><text x="219" y="197">Reed Bay</text><text x="370" y="30">Crops</text><text x="95" y="250">18 km</text><text x="385" y="250">span</text></g></svg>
 
 Same middle latitude. Cool high bench, 85 residents on one square. Warmer plain, 210 across seven equal squares. Canal irrigation, orchards, packing shed.
 
@@ -24,6 +24,6 @@ Pacific westbound ← | date line | ←
 
 Separate instant signal Friday 21:30. Station four hours ahead.
 
-Port committee recommends one ferry clock to coordinate departures. Inland towns object. An island adopts one clock across two ideal strips.
+The port committee recommends one clock for all ferries. Its notice lists missed connections between boats. Inland towns object. An island adopts one clock across two ideal strips.
 
 Response _____________________________
