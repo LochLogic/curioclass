@@ -13,7 +13,7 @@ credit: ours
 
 **Salmon and justice.** Washington OSPI’s Level 1 guide, consulted in 2026, helps high school classes investigate treaty rights. It describes abundant salmon at treaty time. As runs declined, Northwest nations faced the loss of food, livelihoods and ways of life.
 
-**The Puyallup Tribe’s account.** In January 2024 the Tribe’s news staff wrote an editorial for community readers weighing fifty years of the Boldt decision. Generations fished these rivers before the 1854 Medicine Creek Treaty. In it, nations reserved fishing rights at their usual places. Reserved means kept.
+**The Puyallup Tribe’s account.** In January 2024 the Tribe’s news staff wrote an editorial for community readers weighing fifty years of the Boldt decision. Generations fished these rivers before the 1854 Medicine Creek Treaty. In it, nations gave up much of their land and reserved fishing rights at their usual places. Reserved means kept.
 
 During the Fish Wars, officials arrested Tribal fishers off reservations. Fishers held fish-ins to defend treaty rights. In 1970 officers attacked fishers and allies at a Puyallup River camp. The United States sued Washington.
 
