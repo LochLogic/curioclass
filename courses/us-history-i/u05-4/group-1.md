@@ -38,7 +38,7 @@ ______________________________________________________________
 
 ______________________________________________________________
 
-**4. Six minutes.** Read your item 2 again. Write two of its links in a better way.
+**4. Five minutes.** Read your item 2 again. Write two of its links in a better way.
 
 ______________________________________________________________
 
@@ -54,17 +54,15 @@ ______________________________________________________________
 
 Put your other papers away. Work alone, for 15 minutes.
 
-**Senator Salmon P. Chase, Senator Charles Sumner and others in Congress, a public appeal, January 19, 1854.** They were writing about a bill that Congress was about to vote on.
+**Senator John J. Crittenden of Kentucky, a plan to change the Constitution, December 18, 1860.** Lincoln had won the election six weeks before. The plan drew a line across the West. It barred slavery north of the line. Of the land south of it, the plan said,
 
-> We arraign this bill as a gross violation of a sacred pledge
+> slavery of the African race is hereby recognized as existing, and shall not be interfered with by Congress
 
-They warned that it
+Lincoln had told Republicans in Congress to accept no deal that let slavery spread. South Carolina left the Union two days after the plan was offered. The plan failed, and more states left.
 
-> will open all the unorganized territories of the Union to the ingress of slavery
+*Interfered with*, changed or stopped.
 
-*Arraign*, accuse. *Gross*, very bad. *Ingress*, coming in.
-
-Which earlier law do the writers call a sacred pledge? Tell how the bill of 1854 changed it, and what came next. Link three events with *because* or *so*. Then answer a person who says, "Lincoln's election alone caused the war."
+What were leaders of slave states afraid of losing? Use words from the plan. Then link an earlier fight over slavery in the West, the election, and secession with *because* or *so*. Last, answer a person who says, "Lincoln's election alone caused the war."
 
 ______________________________________________________________
 
