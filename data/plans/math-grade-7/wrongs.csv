@@ -209,7 +209,7 @@ s02-P23-4,45 and 90,15*3|30*3,45|90,B,Uses the inverse multiplier.
 s02-P23-5,"All three have fixed numbers, so all work.",,,A,Counts an added amount as a scale factor.
 s02-P23-6,Doubling works because both results include 7.,,,A,Confuses a fixed addition with scaling the entire output.
 s02-P23-7,It works at 5 because the rule still adds 7.,,,A,Looks at the fixed addition instead of both outputs.
-s02-P23-8,21,,,H,Omits centimeters.
+s02-P23-8,28.5,,,H,Omits centimeters.
 s02-P23-9,The second multiplier is 14.,,,B,Reverses the factor.
 s02-P24-1,20 m and 24 m,13+7|17+7,20|24,A,Adds the scale number to each length.
 s02-P24-2,The first row gives 13 so I can skip the second.,,,C,Checks only one quotient.
@@ -230,5 +230,8 @@ s02-P25-6,29 m,13+16,29,A,Adds the scale number.
 s02-P25-7,5324 minutes,242*22,5324,B,Multiplies by the forward rate.
 s02-P25-8,Use t = 22d.,,,B,Uses meters per minute to multiply meters.
 s02-P25-9,34 m for the edge,18+16,34,A,Adds 16 to the drawing length.
-s02-P25-10,3328 cm,208*16,3328,B,Applies the forward scale twice.
+s02-P25-10,4352 cm,272*16,4352,B,Multiplies instead of undoing the scale.
 s02-P25-11,43 m,23+20,43,A,Adds instead of multiplying.
+s02-P23-10,v = t/19,,,B,Reverses the rate.
+s02-P24-11,"Yes, both add 3.",,,A,Mistakes a fixed addition for scaling.
+s02-P25-12,"Yes, the rate is 7 from the first positive time.",,,C,Skips the other quotient.
