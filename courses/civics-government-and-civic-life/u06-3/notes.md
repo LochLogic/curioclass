@@ -7,26 +7,117 @@ credit: ours
 ---
 # My opinion grid
 
-Repeat for each decision.
+<style>
+@media print {
+  body.student:not(.large) { font-size: 12pt; }
+  .student p { margin: .04in 0; line-height: 1.65; }
+  .student hr.write { margin-top: .30in; }
+  .student h2:first-of-type { break-before: page; }
+}
+</style>
 
-Title and date ______ Facts ______ Legal question ______
+**1. Case and date** ______________________________________________
 
-Majority writer and page ______ Holding ______ Reason ______
+Key facts _______________________________________________________
 
-Opposing writer or lower court and page ______ Objection ______
+Legal question __________________________________________________
 
-Shared issue ______ Changed fact or rule ______ Effect on people ______
+Majority writer and page __________________________________________
 
-My claim ______
+**Holding**
 
-| Source and passage | Evidence | Why it supports my claim |
-| --- | --- | --- |
-| ____ | ____ | ____ |
-| ____ | ____ | ____ |
-| ____ | ____ | ____ |
+____
 
-What continued ______ Missing evidence ______
+____
 
-Strongest objection ______ What I concede ______ My reply and source ______
+**Reason**
 
-Transition to my next paragraph ______
+____
+
+____
+
+Dissenting writer and page _________________________________________
+
+**Objection**
+
+____
+
+____
+
+**2. Case and date** ______________________________________________
+
+Key facts _______________________________________________________
+
+Legal question __________________________________________________
+
+Majority writer and page __________________________________________
+
+**Holding**
+
+____
+
+____
+
+**Reason**
+
+____
+
+____
+
+Dissenting writer and page _________________________________________
+
+**Objection**
+
+____
+
+____
+
+## Area B only • Brown
+
+Brown writer and pages ___________________________________________
+
+**Lower court and its evidence**
+
+____
+
+____
+
+**How Brown’s reasoning differed**
+
+____
+
+____
+
+**Plessy compared with Brown**
+
+____
+
+____
+
+## All areas • Compare decisions 1 and 2
+
+Shared issue ____________________________________________________
+
+**Changed fact or rule and why it mattered**
+
+____
+
+____
+
+Effect on people __________________________________________________
+
+What continued __________________________________________________
+
+Missing evidence _________________________________________________
+
+**Transition sentence**
+
+____
+
+____
+
+## Continue on lined paper
+
+**My claim.** Three sources, each with a passage, evidence and reason.
+
+**Strongest objection.** My concession, reply and source.

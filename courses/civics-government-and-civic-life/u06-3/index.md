@@ -23,4 +23,6 @@ Jehovah’s Witnesses, Lillian Gobitas Klose, September 8, 2014, public remembra
 
 Curio Class paraphrases. Choose a relevant account and contrast another.
 
-Invented for practice. Judge Reed, Loan Order, 2010, page 2, signed opinion requiring lending records to prevent mistakes. A 2011 library digest cites that page for its description of the order.
+**Loan Order, 2010, page 2** (invented for practice). To prevent mistakes, the library must record each loan. Signed, Judge Reed.
+
+**Library digest, 2011** (invented for practice). The library must log loans to avoid errors. See Loan Order, page 2.
