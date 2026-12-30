@@ -27,6 +27,10 @@ Preview references to disability, waste, birth and death. Anyone may pause, chan
 
 If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. If day 67’s letter comes up, point to its old term for Onesimus and never say it. If losses in Native nations come up, name the Mandan, Hidatsa and Arikara. They live today as one nation with its own government.
 
-Families differ about vaccines, and some people cannot have one. Say, “We are checking sources, not judging families.” A disabled person is never a warning. Never look to a student to speak for a people, a family or disabled people.
+Families differ about vaccines, and some people cannot have one. Never ask who is vaccinated. Say, “We are checking sources, not judging families.”
+
+A disabled person is never a warning. Say “had polio,” not “victim” or “suffered from.” Many people who had polio are alive today ([Post-Polio Health International](https://post-polio.org/)).
+
+Never let a disease be blamed on people who are ill or poor, on a country or on migrants. Safe water is a human right ([World Health Organization](https://www.who.int/news-room/fact-sheets/detail/drinking-water)). People who lack it are not at fault. Never look to a student to speak for a people, a family or disabled people.
 
 Use dated copies if access fails and leave missing digital searches open.
