@@ -11,6 +11,12 @@ Keep the office and captivity account on a separate face. Warn about forced sale
 
 Offer large print, neutral descriptions, a scribe and a written alternative to talk. Read dense passages aloud. Students may pass in discussion. Never request personal beliefs. Keep each held insert folded until its check. Give absent students equal supervised time before releasing answers.
 
+## Content notes
+
+Day 98 tells of captives sold into slavery. Warn students before they read. Anyone may pause or answer in writing later that day.
+
+Never ask or look to any student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Set out and save
 
 Keep the section 7.1 opener, daily key and Private unit 7 records in the teacher file. Use a board and marker, copier and adult-operated cutter. Each numbered folder needs yesterday's ticket with Observer notes, the Parallel timeline, a pencil, lined paper and notebook. Give each writer Ports and credit backed by Office and coercion. Save the timeline through day 107 and the Venice account for days 99 and 107. Hold Trade links on the folded ticket until the exit.

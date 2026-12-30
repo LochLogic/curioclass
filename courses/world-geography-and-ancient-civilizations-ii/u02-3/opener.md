@@ -13,6 +13,12 @@ On day 24 return day 23 face down for a one-minute process cue. Put all practice
 
 On day 25 return both sheets and private judgments. Assign one folded version per student. Keep key-transfer.md covered. Choose up to four groups by frequency of incomplete components. Hold four five-minute meetings, including one minute for a student explanation each time. Give pairs the matching written moves below in parallel. Have secure students strengthen a reason. Allow five minutes for a second rehearsal. For the day 23 repair, model for one minute, allow three for independent correction and hear one explanation for one minute. Others check revisions alone. Close returned work before ten minutes of independent transfer. Allow eight to write and two to check the link between a detail and a decision. Give 90 seconds for private reflection, three minutes for thirty desk checks with immediate feedback and 30 seconds for final corrections. Students keep their papers. Keep examples hidden through corrections.
 
+## Content notes
+
+Days 23 to 25 return to caste exclusion and to the killing in Kalinga. Warn students before they read. Anyone may pause or answer in writing later that day. On day 24 a student who needs to stop may finish in a separate supervised time.
+
+Never ask or look to a Hindu, Buddhist, Dalit, Indian or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Teaching days
 
 Give feedback on practice as students work. They keep it. During the next opening minute, have everyone check one marked link while taking out the prior slip. On day 24 allow a separate minute for this check. Give no content feedback.

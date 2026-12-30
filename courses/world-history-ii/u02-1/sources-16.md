@@ -17,7 +17,7 @@ House of Lords, Rochester petition. Original summary.
 
 ## Making cloth in Britain
 
-Parliament could permit enclosure. Fences divided open fields. Farms could produce more, yet people who lost shared pasture had fewer ways to make a living. Historians debate how much movement to towns this caused. Investment could also pay for machines. Coal supplied heat for steam engines that drove machinery. Machines helped producers turn out more goods. Enslavers in the United States forced people to grow cotton that supplied British mills. Manufacturers sold cloth in colonial markets including India, where makers had long produced cotton textiles.
+Parliament could permit enclosure. Fences divided open fields. Farms could produce more, yet people who lost shared pasture had fewer ways to make a living. Historians debate how much movement to towns this caused. Investment could also pay for machines. Coal supplied heat for steam engines that drove machinery. Machines helped producers turn out more goods. Enslavers in the United States forced people to grow cotton that supplied British mills. Manufacturers sold cloth in colonial markets including India, where makers had long produced cotton textiles. Many Indian spinners and weavers lost their work.
 
 UK Parliament, University of Manchester, Victoria and Albert Museum and Industrial Revolution reference article. Original synthesis.
 

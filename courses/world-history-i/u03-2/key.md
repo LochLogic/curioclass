@@ -49,6 +49,6 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **Musa's gold: three more sources.** The fair counterclaims are b and d. The others give no reason. If you have time: no, or probably not. Al-Umari heard about it from an official in Cairo. Ibn Battuta tells it with the tomb in Timbuktu and does not say who told him, so nobody can be sure.
 
-**Second try 35.** C: Cloth and bowls came in from across the sea. K: The people of Reth built it, and they got the beads by trade. H: In 1200 the Swahili city-states were strong on the Indian Ocean. Axum was earlier and on the Red Sea. Either reason is enough.
+**Second try 35.** C: Cloth and bowls came in from across the sea. No: the bowls were sold in three ports, so they could pass from hand to hand. K: The people of Reth built it, and they got the beads by trade. H: In 1200 the Swahili city-states were strong on the Indian Ocean. Axum was earlier and on the Red Sea. Either reason is enough.
 
 **Second try 36.** M: One, because both reports come from the driver. F: The writer added that the rain ruined every farm.

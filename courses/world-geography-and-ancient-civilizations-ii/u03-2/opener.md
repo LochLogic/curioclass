@@ -14,3 +14,9 @@ The father and grandfather in the entries had died. Shang kings believed ancesto
 Keep Two proposals, the updated chart, timeline and school account. Add questions about what continued and who learned. Give a fresh chart and equal century marks if needed. Compare formal study with learning at work without assuming every person had the same opportunities.
 
 Give each student a personal copy. Offer large print, oral reading or a scribe. Students may write privately instead of speaking. Say which situations are made up. Keep check evidence out of practice. Give anyone who owes time a private sitting before feedback. Return slips in folders with a cue. Lead one five-minute contrast when more than a third miss. Otherwise meet the group while peers write. With one learner, exchange roles during practice and step back for checks.
+
+## Content notes
+
+Days 30 and 31 speak of royal ancestors who had died. Day 32 tells of conquest. Warn students before they read. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Chinese or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.

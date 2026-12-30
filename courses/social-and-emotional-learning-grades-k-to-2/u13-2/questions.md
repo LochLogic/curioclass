@@ -52,4 +52,4 @@ Stamp pad. Ask about your partner's idea.
 
 ## 24
 
-Stamp pad. Add your different idea with a reason.
+Stamp pad. Say what you heard. Then add your different idea with a reason.

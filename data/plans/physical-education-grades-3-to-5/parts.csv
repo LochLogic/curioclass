@@ -1,0 +1,10 @@
+code,part,verb,text,stretch,unit
+SHAPE.S2.5.1,turn,apply,"Scan, leave room and slow into a balanced turn toward open space.",1,1.1
+SHAPE.S2.5.1,move,apply,Identify the safe move used.,1,1.1
+SHAPE.S3.5.4,entry,demonstrate,Check space before entering independently.,1,1.1
+SHAPE.S3.5.4,gear,demonstrate,Use the start and boundary markers independently as intended.,1,1.1
+SHAPE.S3.5.4,halt,demonstrate,Stop on the shared signal without a reminder.,1,1.1
+SHAPE.S2.5.11,3a,identify,When to warm up.,1,1.1
+SHAPE.S2.5.11,3b,identify,A fitting gradual warm-up.,1,1.1
+SHAPE.S2.5.11,3c,identify,When to cool down.,1,1.1
+SHAPE.S2.5.11,3d,identify,A fitting gradual cool-down.,1,1.1

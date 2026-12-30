@@ -15,4 +15,6 @@ These cases are made up.
 
 **Q.** Another card says, “The mayor paid. There is a mill.” Join the two with so, and say what people in Brock could do then.
 
+**G.** A song says, “Alda made the spring feast for Brock, all by herself.” There was bread and fish for two hundred people. Name two other kinds of worker. Then write a truer line about Alda.
+
 Answer the case your teacher names, on your own paper. Leave this sheet on the table.

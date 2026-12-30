@@ -14,7 +14,7 @@ Separate a response we can observe from an internal condition supplied by a mode
 
 ## How the days run
 
-Agree on a procedure after individual proposals. Teach both displays before collecting observations. Rotate jobs daily. Observe four trios on day 6, three on day 7 and three on day 8. Allow three minutes each during repeats, including 45 seconds per student and 45 seconds for notes.
+Agree on a procedure after individual proposals. Teach both displays before collecting observations. Rotate jobs daily. Before day 6, privately follow any activity limit on file and offer that student a seated job. Anyone who feels dizzy, faint or breathless, or has chest pain, stops, sits or lies down and tells you. Then follow the school’s medical plan. Observe four trios on day 6, three on day 7 and three on day 8. Allow three minutes each during repeats, including 45 seconds per student and 45 seconds for notes.
 
 ## The ideas, at an adult's level
 
