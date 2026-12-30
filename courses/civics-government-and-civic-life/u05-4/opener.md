@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 5.4 • What does a good citizen owe, and to whom?
 
-Rehearse with clean texts and file every model before independent writing. Keep all earlier work out of the assessment. Use the private guide and the two numbered sheets. Confirm marking time with the lead before the sitting. The 240-minute estimate exceeds the two scheduled 90-minute blocks. Give an absent writer the full sitting privately before feedback. Send three separate readiness notes forward.
+Rehearse with clean texts and file every model before independent writing. Keep all earlier work out of the assessment. Use the private guide and the two numbered sheets. Book two 120-minute marking blocks before day 76, fifteen packets in each. Give an absent writer the full sitting privately before feedback. Send three separate readiness notes forward.
 
 Say that fictional records are invented for practice. Students may pass in public talk. If more than a third miss, teach the contrast to everyone. Otherwise meet the largest group and write a short cue for each other miss. One adult can take the partner turn.
 
