@@ -17,13 +17,13 @@ body.student .foot {margin:.4em .18in 0}
 </style>
 
 <div class="back">
-<p>Nahua account in the Florentine Codex, compiled later about 1520 in Mexico. People fell ill. Some died of hunger when nobody could care for them. (Minnesota history collection.)</p>
+<p>Nahua account of the 1520 epidemic in Mexico, recorded decades later in the Florentine Codex. People fell ill. Some died of hunger when nobody could care for them. (Minnesota history collection.)</p>
 <p>Separate tribute list, around 1550. Communities near Mexico City paid tribute including fish and other provisions. (Texas university collections.)</p>
 </div>
 
 # Illness and tribute
 
 <div class="back">
-<p>Nahua account in the Florentine Codex, compiled later about 1520 in Mexico. People fell ill. Some died of hunger when nobody could care for them. (Minnesota history collection.)</p>
+<p>Nahua account of the 1520 epidemic in Mexico, recorded decades later in the Florentine Codex. People fell ill. Some died of hunger when nobody could care for them. (Minnesota history collection.)</p>
 <p>Separate tribute list, around 1550. Communities near Mexico City paid tribute including fish and other provisions. (Texas university collections.)</p>
 </div>
