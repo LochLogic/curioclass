@@ -17,6 +17,12 @@ Pass by row. Fifteen pairs talk one minute each way or exchange notes. Close pra
 
 Use has it for supported answers, nearly for one gap and not yet for missing reasoning. Mark ordinary and late work at twenty seconds each that evening. Return privately next opening. See Who can tell us about a place? for older cases through 74. Retry late or repeated day 73 needs on 75. File late day 74 with the day 75 return on 76. Reserve separate supervised makeup time for Harbor register before all fifty assessment minutes. Return that makeup privately on 77. Protect the harbor repair even with another miss. Bays remains separate, in round one on 77.
 
+## Content notes
+
+Day 73 tells of food places the Crown promised and failed to keep open to Māori. Day 74 studies Te Pokohiwi o Kupe, Wairau Bar, which is also a burial place. Diggers took ancestors from it in the 1940s and 1950s, and they were returned to Rangitāne in 2009. If a student asks, say so plainly and show no pictures. Anyone may pause or answer in writing later that day. On day 76 a student who needs to stop may finish in a separate supervised time.
+
+Never ask or look to a Māori, Pacific Islander, Aboriginal, Torres Strait Islander or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Assessment directions for the teacher
 
 Day 76. Allow one minute for the private cues and one to open and number both sheets. In three minutes read every direction printed on the response sheet aloud once, exactly as printed. Keep sources visible. Add no hints.

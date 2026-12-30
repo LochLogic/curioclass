@@ -1,0 +1,22 @@
+STATUS: PASS
+Line: section computer-science-grade-4 3.1
+
+Contributor read by Claude of the section plan, the pieces and the section's data rows. The cold list was written before the round 4 reports were opened. Every round 4 FIRM in this section was already repaired by the last fix. The new FIRM faults below are fixed, and none is left here.
+
+| file | FIRM or SOFT | kind | what was wrong | the fix |
+|---|---|---|---|---|
+| `chart.md` | FIRM, fixed. Never named before | box size | The totals table printed as a line of broken marks, so pairs had no place for a total per kind. | A blank line before the table. The print was looked at again. |
+| `comparison.md` | FIRM, fixed. Never named before | box size | Why, Person and Group boxes were one short line high and under an inch wide. | Even columns and rows of about three lines. It still fits one side. |
+| `repair.md` | FIRM, fixed. Never named before | box size | The school and park boxes had the same fault. | Even columns and taller rows. |
+| `repair.md` and the day 18 print line | FIRM, fixed. Never named before | reading limit | The short-day checklist sat on every sheet, so a child with every gap read about 420 words. | The checklist is on its own side and is printed only for a delayed case. The sum is now about 347. |
+| `u03-1.md` day 14 | FIRM, fixed. Never named before | clock | Round two gave five minutes to a third count of the same buttons. | Two buttons are added and the chart is extended. |
+| `u03-1.md` day 18 | FIRM, fixed. Never named before | clock | Secure children spent 24 minutes on one chart they had already checked. | A new question on the invented cards, by page count. |
+| `u03-1.md` | SOFT, fixed | promises | The question of which scale shows a difference better had no minutes. | It has the four-minute second example on day 18. |
+| `report.md` | SOFT, fixed | box size | The reader note line was too short for a sentence. | A full line. |
+| `u03-1.md` | SOFT, left | clock | Entry minutes and the 30-minute exits are tight. | Watch in a class trial. |
+
+Needs outside this section: the day 19 plan must hold two practice minutes for the day 18 return and two separate supervised repair slots. The steps for item s02-R7 in section 2.1 still name a beacon while its question names a timer.
+
+Not checked: no class trial and no paper print. Sheets were looked at as built files.
+
+<!-- read-hashes {"section:computer-science-grade-4:3.1": {"docs/courses/computer-science-grade-4/u03-1.md": "b472903da12f9ab0", "courses/computer-science-grade-4/u03-1/boats.md": "4201be8cd77a9215", "courses/computer-science-grade-4/u03-1/books.md": "27437678f68cef1b", "courses/computer-science-grade-4/u03-1/brushes.md": "000f760fb31c3f02", "courses/computer-science-grade-4/u03-1/buttons.md": "afb34d2f69154546", "courses/computer-science-grade-4/u03-1/cases.md": "2de43f1f6a1aff55", "courses/computer-science-grade-4/u03-1/chart.md": "1ec019cf0be61592", "courses/computer-science-grade-4/u03-1/chimes.md": "f295dd0ddc664969", "courses/computer-science-grade-4/u03-1/comparison.md": "3cae5af9e5d6f0ea", "courses/computer-science-grade-4/u03-1/crew.md": "84666e013ddfbb58", "courses/computer-science-grade-4/u03-1/envelopes.md": "521a421387198303", "courses/computer-science-grade-4/u03-1/fair.md": "8eeffe48e250cb84", "courses/computer-science-grade-4/u03-1/family.md": "d5bd6e68e2850f36", "courses/computer-science-grade-4/u03-1/fans.md": "73689d838738ab7c", "courses/computer-science-grade-4/u03-1/key-practice.md": "fcc7734644f05767", "courses/computer-science-grade-4/u03-1/lanterns.md": "af8bce2b2490761d", "courses/computer-science-grade-4/u03-1/models.md": "3065d74d4b704edf", "courses/computer-science-grade-4/u03-1/opener.md": "cfb644e022c26c6b", "courses/computer-science-grade-4/u03-1/pool.md": "c3ae35b32d5bb79b", "courses/computer-science-grade-4/u03-1/rack.md": "3f1048de01a5a12e", "courses/computer-science-grade-4/u03-1/record.md": "9c7a5bafd21d3520", "courses/computer-science-grade-4/u03-1/repair.md": "4195e3eea397f7f2", "courses/computer-science-grade-4/u03-1/report.md": "f7074fd6bb828a67", "courses/computer-science-grade-4/u03-1/rulers.md": "40e6568590d577d9", "courses/computer-science-grade-4/u03-1/stamp.md": "7b7938a4dc6a4756", "courses/computer-science-grade-4/u03-1/strips.md": "e4877c3d5c301380", "courses/computer-science-grade-4/u03-1/tiles.md": "703e1a585b337591", "courses/computer-science-grade-4/u03-1/zippers.md": "f817c52863858cf0"}} -->

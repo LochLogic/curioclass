@@ -15,6 +15,12 @@ On day 13 allow thirty seconds per slip. On both 45-minute routes use six minute
 
 On every route, record both attributions and the supported comparison before students file their work. Check fifteen paragraphs in the last five writing minutes and fifteen during the five-minute check at twenty seconds each. Prompt any missing link in writing. Supervise a separate five-minute revision before day 14. Keep the strips and the revised day 14 chart for day 23.
 
+## Content notes
+
+Days 14 and 15 tell of caste exclusion that harmed Dalits and still happens. Warn students before they read. Say that an ideal in these texts means an order their writers proposed, not a good or fair one. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Hindu, Buddhist, Dalit, Indian or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Teaching days
 
 Give feedback on practice as students work. They keep it. During the next opening minute, have everyone check one marked link while taking out the prior slip.

@@ -13,6 +13,12 @@ Label invented tasks as made up. Use only the printed text about communities. No
 
 Pass papers by row. Fifteen pairs work at once, one minute each way or exchange notes. Close practice before slips. Sort thirty slips in ten minutes at twenty seconds each. Use has it for supported answers, nearly for one missing link and not yet for missing reasoning. Mark one cue for the first broken link. Return privately next opening. Keep both openers with the Oceania evidence record through day 72 and this one through 74. Hold the day 75 retry for Groups on day 77.
 
+## Content notes
+
+Day 71 has a made-up visitor who claims that a community vanished. Say that its members were still there. Day 72 names Mirarr concerns about restoring land at a mine. Speak of Aboriginal and Torres Strait Islander peoples in the present tense. Anyone may pause or answer in writing later that day.
+
+Never ask or look to an Aboriginal, Torres Strait Islander or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Closed folders
 
 On days 71 to 73 put practice outside folders. On 71 fold the library example under. On 72 set out Who speaks here? and folded Two clocks. On 73 set out Crossings and belonging. Put unseen makeup slips at supervised desks. With no makeups release folders in minute one. Otherwise supervise from the bell. Peers work silently for three minutes on the notice, hinge or crossing and show marks for the scan. In minutes four and five start the contrast silently. On 71 mark the street conditions and choices. On 72 match issuers and places on yesterday’s sheet. On 73 separate the crossing from the account and explain what each date covers. Give no feedback yet. On 72 use only the names and yesterday’s marked scope words from the retained sheet and log. In class and at home read shared prompts and credits aloud with each guided text.
