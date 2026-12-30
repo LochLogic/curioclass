@@ -192,7 +192,17 @@ def frame_cases(R):
                      ('the Portfolio Year teaches no step', OWN + r': this course teaches no step of its own, but 1 ')],
                 [(MAIN, 'va-g4-one', 'review')] + PLACED[1:] + [(OWN, 'va-g5-one', 'lead')])
     n += expect({}, [('any other course needs a step', MAIN + r': its rows cell finds no progression row')], PLACED[2:])
-    return n
+    # a second course teaches its first-level openings again and claims none of their ids; a first course claims them
+    import frame as F
+    put(R, good(), [('art-2', 'va-h1-a', 'opening'), ('art-2', 'va-h2-b', 'lead'), ('art-1', 'va-h1-a', 'opening')])
+    one, two = {'va-h1-a': {'grade': '9'}}, {'va-h1-a': {'grade': '9'}, 'va-h2-b': {'grade': '10'}}
+    root, F.ROOT = F.ROOT, str(R)
+    try:
+        assert F.returning('art-2', two) == {'va-h1-a'}, 'a second course claims a first-level opening'
+        assert F.returning('art-1', one) == set(), 'a first course does not claim its openings'
+    finally:
+        F.ROOT = root
+    return n + 2
 
 
 def self_test():

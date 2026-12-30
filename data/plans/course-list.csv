@@ -57,57 +57,57 @@ economics,Economics,social-studies,12,yes,economics,economics,prefix:econ-,sprin
 us-government-and-politics,US Government and Politics,social-studies,12,yes,government,government,prefix:gov-,fall,,,,active,,,
 psychology,Psychology,social-studies,12,,psychology,psychology,prefix:psy-,year,,,,active,,,
 us-history-ii,US History II,social-studies,12,yes,us-hist-hs,us-hist-hs,prefix:us2-,year,,,,active,,,
-music-kindergarten,"Music, Kindergarten",arts,K,,music-k-2,music-k-2,,year,,,,active,mu,,32
-visual-art-kindergarten,"Visual Art, Kindergarten",arts,K,,visual-arts-k-2,visual-arts-k-2|media-arts-k-2,,year,,,,active,va,,32
-music-grade-1,"Music, Grade 1",arts,1,,music-k-2,music-k-2,,year,,,,active,mu,,32
-visual-art-grade-1,"Visual Art, Grade 1",arts,1,,visual-arts-k-2,visual-arts-k-2|media-arts-k-2,,year,,,,active,va,,32
-music-grade-2,"Music, Grade 2",arts,2,,music-k-2,music-k-2,,year,,,,active,mu,,32
-visual-art-grade-2,"Visual Art, Grade 2",arts,2,,visual-arts-k-2,visual-arts-k-2|media-arts-k-2,,year,,,,active,va,,32
-music-grade-3,"Music, Grade 3",arts,3,,music-3-5,music-3-5,,year,,,,active,mu,,32
-visual-art-grade-3,"Visual Art, Grade 3",arts,3,,visual-arts-3-5,visual-arts-3-5|media-arts-3-5,,year,,,,active,va|ma,,32
-music-grade-4,"Music, Grade 4",arts,4,,music-3-5,music-3-5,,year,,,,active,mu,,32
-visual-art-grade-4,"Visual Art, Grade 4",arts,4,,visual-arts-3-5,visual-arts-3-5|media-arts-3-5,,year,,,,active,va|ma,,32
-music-grade-5,"Music, Grade 5",arts,5,,music-3-5,music-3-5,,year,,,,active,mu,,32
-visual-art-grade-5,"Visual Art, Grade 5",arts,5,,visual-arts-3-5,visual-arts-3-5|media-arts-3-5,,year,,,,active,va|ma,,32
-drama-and-dance-grades-k-to-2,"Optional Drama and Dance, K to 2",arts,k-2,,theater-k-2,theater-k-2|dance-k-2,,year,,,,active,th|da,optional,48
-drama-and-dance-grades-3-to-5,"Optional Drama and Dance, 3 to 5",arts,3-5,,theater-3-5,theater-3-5|dance-3-5,,year,,,,active,th|da,optional,48
-music-studio-1,Music Studio 1,arts,6,,music-6-8,music-6-8,,year,8,,,active,mu,,40
-art-studio-1,Art Studio 1,arts,6,,visual-arts-6-8,visual-arts-6-8,,year,8,,,active,va,,40
-theater-studio-1,Theater Studio 1,arts,6,,theater-6-8,theater-6-8,,year,8,,,active,th,,40
-dance-studio-1,Dance Studio 1,arts,6,,dance-6-8,dance-6-8,,year,8,,,active,da,,40
-media-studio-1,Media Studio 1,arts,6,,media-arts-6-8,media-arts-6-8,,year,8,,,active,ma,,40
-music-studio-2,Music Studio 2,arts,7,,music-6-8,music-6-8,,year,8,,,active,mu,,40
-art-studio-2,Art Studio 2,arts,7,,visual-arts-6-8,visual-arts-6-8,,year,8,,,active,va,,40
-theater-studio-2,Theater Studio 2,arts,7,,theater-6-8,theater-6-8,,year,8,,,active,th,,40
-dance-studio-2,Dance Studio 2,arts,7,,dance-6-8,dance-6-8,,year,8,,,active,da,,40
-media-studio-2,Media Studio 2,arts,7,,media-arts-6-8,media-arts-6-8,,year,8,,,active,ma,,40
-music-studio-3,Music Studio 3,arts,8,,music-6-8,music-6-8,,year,8,,,active,mu,,40
-art-studio-3,Art Studio 3,arts,8,,visual-arts-6-8,visual-arts-6-8,,year,8,,,active,va,,40
-theater-studio-3,Theater Studio 3,arts,8,,theater-6-8,theater-6-8,,year,8,,,active,th,,40
-dance-studio-3,Dance Studio 3,arts,8,,dance-6-8,dance-6-8,,year,8,,,active,da,,40
-media-studio-3,Media Studio 3,arts,8,,media-arts-6-8,media-arts-6-8,,year,8,,,active,ma,,40
-art-1,Art 1,arts,9-12,,visual-arts-9-12,visual-arts-9-12,,fall,,,,active,va,,80
-drawing-and-painting,Drawing and Painting,arts,9-12,,visual-arts-9-12,visual-arts-9-12,,fall,,,,active,va,,80
-design,Design,arts,9-12,,visual-arts-9-12,visual-arts-9-12,,fall,,,,active,va,,80
-sculpture-and-mixed-media,Sculpture and Mixed Media,arts,9-12,,visual-arts-9-12,visual-arts-9-12,,fall,,,,active,va,,80
-looking-at-art,Looking at Art,arts,9-12,,visual-arts-9-12,visual-arts-9-12,,fall,,,,active,va,,80
-art-2,Art 2: A Body of Work,arts,9-12,,visual-arts-9-12,visual-arts-9-12,,spring,,,,active,va,,80
-play-an-instrument,"Play an Instrument: Guitar, Ukulele or Keyboard",arts,9-12,,music-9-12,music-9-12,,fall,,,,active,mu,,80
-songwriting,Songwriting,arts,9-12,,music-9-12,music-9-12,,fall,,,,active,mu,,80
-music-production,Music Production,arts,9-12,,music-9-12,music-9-12,,fall,,,,active,mu,,80
-how-music-works,How Music Works,arts,9-12,,music-9-12,music-9-12,,fall,,,,active,mu,,80
-music-2,"Music 2: Arrange, Rehearse, Perform",arts,9-12,,music-9-12,music-9-12,,spring,,,,active,mu,,80
-acting,Acting,arts,9-12,,theater-9-12,theater-9-12,,fall,,,,active,th,,80
-putting-on-a-show,Putting On a Show,arts,9-12,,theater-9-12,theater-9-12,,fall,,,,active,th,,80
-theater-2,Theater 2: Direct and Devise,arts,9-12,,theater-9-12,theater-9-12,,spring,,,,active,th,,80
-making-dances,Making Dances,arts,9-12,,dance-9-12,dance-9-12,,fall,,,,active,da,,80
-choreography,Choreography,arts,9-12,,dance-9-12,dance-9-12,,spring,8,,,active,da,,40
-photography,Photography,arts,9-12,,media-arts-9-12,media-arts-9-12,,fall,,,,active,ma,,80
-short-film,Short Film,arts,9-12,,media-arts-9-12,media-arts-9-12,,fall,,,,active,ma,,80
-animation,Animation,arts,9-12,,media-arts-9-12,media-arts-9-12,,fall,,,,active,ma,,80
-media-2,Media 2: True Stories and Independent Work,arts,9-12,,media-arts-9-12,media-arts-9-12,,spring,,,,active,ma,,80
-sing-together,Sing Together,arts,9-12,,music-9-12,music-9-12,,year,20,,,active,mu,add-on,20
-portfolio-year,Portfolio Year,arts,10-12,,music-9-12,music-9-12|visual-arts-9-12|theater-9-12|dance-9-12|media-arts-9-12,,year,24,,,active,mu|va|th|da|ma,,48
+music-kindergarten,"Music, Kindergarten",arts,K,,music-k-2,music-k-2,placed:music-kindergarten,year,,,,active,mu,,32
+visual-art-kindergarten,"Visual Art, Kindergarten",arts,K,,visual-arts-k-2,visual-arts-k-2|media-arts-k-2,placed:visual-art-kindergarten,year,,,,active,va,,32
+music-grade-1,"Music, Grade 1",arts,1,,music-k-2,music-k-2,placed:music-grade-1,year,,,,active,mu,,32
+visual-art-grade-1,"Visual Art, Grade 1",arts,1,,visual-arts-k-2,visual-arts-k-2|media-arts-k-2,placed:visual-art-grade-1,year,,,,active,va,,32
+music-grade-2,"Music, Grade 2",arts,2,,music-k-2,music-k-2,placed:music-grade-2,year,,,,active,mu,,32
+visual-art-grade-2,"Visual Art, Grade 2",arts,2,,visual-arts-k-2,visual-arts-k-2|media-arts-k-2,placed:visual-art-grade-2,year,,,,active,va,,32
+music-grade-3,"Music, Grade 3",arts,3,,music-3-5,music-3-5,placed:music-grade-3,year,,,,active,mu,,32
+visual-art-grade-3,"Visual Art, Grade 3",arts,3,,visual-arts-3-5,visual-arts-3-5|media-arts-3-5,placed:visual-art-grade-3,year,,,,active,va|ma,,32
+music-grade-4,"Music, Grade 4",arts,4,,music-3-5,music-3-5,placed:music-grade-4,year,,,,active,mu,,32
+visual-art-grade-4,"Visual Art, Grade 4",arts,4,,visual-arts-3-5,visual-arts-3-5|media-arts-3-5,placed:visual-art-grade-4,year,,,,active,va|ma,,32
+music-grade-5,"Music, Grade 5",arts,5,,music-3-5,music-3-5,placed:music-grade-5,year,,,,active,mu,,32
+visual-art-grade-5,"Visual Art, Grade 5",arts,5,,visual-arts-3-5,visual-arts-3-5|media-arts-3-5,placed:visual-art-grade-5,year,,,,active,va|ma,,32
+drama-and-dance-grades-k-to-2,"Optional Drama and Dance, K to 2",arts,k-2,,theater-k-2,theater-k-2|dance-k-2,placed:drama-and-dance-grades-k-to-2,year,,,,active,th|da,optional,48
+drama-and-dance-grades-3-to-5,"Optional Drama and Dance, 3 to 5",arts,3-5,,theater-3-5,theater-3-5|dance-3-5,placed:drama-and-dance-grades-3-to-5,year,,,,active,th|da,optional,48
+music-studio-1,Music Studio 1,arts,6,,music-6-8,music-6-8,placed:music-studio-1,year,8,,,active,mu,,40
+art-studio-1,Art Studio 1,arts,6,,visual-arts-6-8,visual-arts-6-8,placed:art-studio-1,year,8,,,active,va,,40
+theater-studio-1,Theater Studio 1,arts,6,,theater-6-8,theater-6-8,placed:theater-studio-1,year,8,,,active,th,,40
+dance-studio-1,Dance Studio 1,arts,6,,dance-6-8,dance-6-8,placed:dance-studio-1,year,8,,,active,da,,40
+media-studio-1,Media Studio 1,arts,6,,media-arts-6-8,media-arts-6-8,placed:media-studio-1,year,8,,,active,ma,,40
+music-studio-2,Music Studio 2,arts,7,,music-6-8,music-6-8,placed:music-studio-2,year,8,,,active,mu,,40
+art-studio-2,Art Studio 2,arts,7,,visual-arts-6-8,visual-arts-6-8,placed:art-studio-2,year,8,,,active,va,,40
+theater-studio-2,Theater Studio 2,arts,7,,theater-6-8,theater-6-8,placed:theater-studio-2,year,8,,,active,th,,40
+dance-studio-2,Dance Studio 2,arts,7,,dance-6-8,dance-6-8,placed:dance-studio-2,year,8,,,active,da,,40
+media-studio-2,Media Studio 2,arts,7,,media-arts-6-8,media-arts-6-8,placed:media-studio-2,year,8,,,active,ma,,40
+music-studio-3,Music Studio 3,arts,8,,music-6-8,music-6-8,placed:music-studio-3,year,8,,,active,mu,,40
+art-studio-3,Art Studio 3,arts,8,,visual-arts-6-8,visual-arts-6-8,placed:art-studio-3,year,8,,,active,va,,40
+theater-studio-3,Theater Studio 3,arts,8,,theater-6-8,theater-6-8,placed:theater-studio-3,year,8,,,active,th,,40
+dance-studio-3,Dance Studio 3,arts,8,,dance-6-8,dance-6-8,placed:dance-studio-3,year,8,,,active,da,,40
+media-studio-3,Media Studio 3,arts,8,,media-arts-6-8,media-arts-6-8,placed:media-studio-3,year,8,,,active,ma,,40
+art-1,Art 1,arts,9-12,,visual-arts-9-12,visual-arts-9-12,placed:art-1,fall,,,,active,va,,80
+drawing-and-painting,Drawing and Painting,arts,9-12,,visual-arts-9-12,visual-arts-9-12,placed:drawing-and-painting,fall,,,,active,va,,80
+design,Design,arts,9-12,,visual-arts-9-12,visual-arts-9-12,placed:design,fall,,,,active,va,,80
+sculpture-and-mixed-media,Sculpture and Mixed Media,arts,9-12,,visual-arts-9-12,visual-arts-9-12,placed:sculpture-and-mixed-media,fall,,,,active,va,,80
+looking-at-art,Looking at Art,arts,9-12,,visual-arts-9-12,visual-arts-9-12,placed:looking-at-art,fall,,,,active,va,,80
+art-2,Art 2: A Body of Work,arts,9-12,,visual-arts-9-12,visual-arts-9-12,placed:art-2,spring,,,,active,va,,80
+play-an-instrument,"Play an Instrument: Guitar, Ukulele or Keyboard",arts,9-12,,music-9-12,music-9-12,placed:play-an-instrument,fall,,,,active,mu,,80
+songwriting,Songwriting,arts,9-12,,music-9-12,music-9-12,placed:songwriting,fall,,,,active,mu,,80
+music-production,Music Production,arts,9-12,,music-9-12,music-9-12,placed:music-production,fall,,,,active,mu,,80
+how-music-works,How Music Works,arts,9-12,,music-9-12,music-9-12,placed:how-music-works,fall,,,,active,mu,,80
+music-2,"Music 2: Arrange, Rehearse, Perform",arts,9-12,,music-9-12,music-9-12,placed:music-2,spring,,,,active,mu,,80
+acting,Acting,arts,9-12,,theater-9-12,theater-9-12,placed:acting,fall,,,,active,th,,80
+putting-on-a-show,Putting On a Show,arts,9-12,,theater-9-12,theater-9-12,placed:putting-on-a-show,fall,,,,active,th,,80
+theater-2,Theater 2: Direct and Devise,arts,9-12,,theater-9-12,theater-9-12,placed:theater-2,spring,,,,active,th,,80
+making-dances,Making Dances,arts,9-12,,dance-9-12,dance-9-12,placed:making-dances,fall,,,,active,da,,80
+choreography,Choreography,arts,9-12,,dance-9-12,dance-9-12,placed:choreography,spring,8,,,active,da,,40
+photography,Photography,arts,9-12,,media-arts-9-12,media-arts-9-12,placed:photography,fall,,,,active,ma,,80
+short-film,Short Film,arts,9-12,,media-arts-9-12,media-arts-9-12,placed:short-film,fall,,,,active,ma,,80
+animation,Animation,arts,9-12,,media-arts-9-12,media-arts-9-12,placed:animation,fall,,,,active,ma,,80
+media-2,Media 2: True Stories and Independent Work,arts,9-12,,media-arts-9-12,media-arts-9-12,placed:media-2,spring,,,,active,ma,,80
+sing-together,Sing Together,arts,9-12,,music-9-12,music-9-12,placed:sing-together,year,20,,,active,mu,add-on,20
+portfolio-year,Portfolio Year,arts,10-12,,music-9-12,music-9-12|visual-arts-9-12|theater-9-12|dance-9-12|media-arts-9-12,placed:portfolio-year,year,24,,,active,mu|va|th|da|ma,,48
 health-grades-k-to-2,"Health, grades K to 2",health-pe,k-2,yes,health-k-2,health-k-2,file:health&grade:K|1|2,year,28,,,active,,,
 physical-education-grades-k-to-2,"Physical Education, grades K to 2",health-pe,k-2,yes,pe-k-2,pe-k-2,file:physical-education&grade:K|1|2,year,,,,active,,,
 health-grades-3-to-5,"Health, grades 3 to 5",health-pe,3-5,yes,health-3-5,health-3-5,file:health&grade:3|4|5,year,,60:300 75:370,,active,,,

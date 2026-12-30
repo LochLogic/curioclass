@@ -21,8 +21,8 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
 - **Planning is written and read from the top down** in every active subject but the arts: progressions, frames, scopes
   and unit plans. World languages stay shelved.
 - **Arts and Music starts again from a new design** (Lemay, 2026-12-29): 51 shorter courses replace 20 band courses
-  (docs/courses/arts/PROGRAM.md). Progressions and frames are being written.
-- **Lessons: 6,060 of 20,119 written (30 percent),** 40 courses in full, among them every core course from kindergarten
+  (docs/courses/arts/PROGRAM.md). Progressions and all 51 frames are written and read; scopes and unit plans come next.
+- **Lessons: 6,060 of 16,747 written (36 percent; the total fell with the shorter arts program),** 40 courses in full, among them every core course from kindergarten
   to grade 5. Another 18 are part written.
 - **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The Codex
   push that began 2026-12-25 runs daily through 2026-12-31. Claude's final reads are the limit on speed.
@@ -71,7 +71,7 @@ align up (AGENTS.md).
 | ELA | Days K to 6; part of grade 7 | Grade 7, which opens grade 8 and then 9 and 10 |
 | Math | Days K to 5; part of grades 6 and 7 | Grade 6 units 6 to 8, which open grades 7 and 8 and algebra I |
 | Core electives | Unit plans | Sections, after the core courses they build on |
-| Arts and Music | The new program: 51 courses approved 2026-12-29 | Progressions, then frames, then scopes and unit plans, lowest grades first |
+| Arts and Music | The new program: 51 courses approved 2026-12-29; progressions and frames | Scopes, then unit plans, lowest grades first |
 | CS, health, PE, library, SEL, ELD, career | Days: CS K to 3, library K to 4, PE K to 2, career 6 to 12; nearly done: health K to 2; part: SEL and ELD K to 2, CS 4, library 5 | Finish the part-written courses, then the next grade band |
 
 ## The layers

@@ -18,7 +18,7 @@ The Codex pool refills daily at 16:00 MST and should be used up by the next 16:0
 2026-12-29 at 13:00 MST. Claude's final reads are the bottleneck: nearly finished sections, and lessons that open other
 courses, come first.
 
-**Written so far:** 6,060 of 20,119 lessons (30 percent); 4,733 of them in the four core subjects. 40 courses are fully
+**Written so far:** 6,060 of 16,747 lessons (36 percent; the smaller total is the new, shorter arts program); 4,733 of them in the four core subjects. 40 courses are fully
 written: every core course from kindergarten to grade 5, ELA 6, science 6 and 7, World Geography I, computer science K to
 3, library K to 4, PE K to 2, Career Exploration 6 to 8 and Career Pathways 9 to 12. Live counts are on curioclass.org/ops, not here.
 
@@ -84,9 +84,9 @@ spent, account settings.
   at a time (AGENTS.md, "Course chain").
 - **Arts and Music was rebuilt from the top** (Lemay, 2026-12-29): 51 courses replace the 20 band courses. K to 5 is
   music and visual art, 64 lessons a year, with two optional drama and dance sets; grades 6 to 8 have 15 studios; high
-  school has 22 courses. The program and its rules: [courses/arts/PROGRAM.md](courses/arts/PROGRAM.md). Order of work:
-  progressions, frames, scopes, unit plans, sections, lessons, each finished before the next. The lead writes them for
-  now; the Gemini helper has no arts work until an issue is labeled for it. Keep arts out of Codex queues.
+  school has 22 courses. The program and its rules: [courses/arts/PROGRAM.md](courses/arts/PROGRAM.md). The progressions
+  and all 51 frames are written and read. Next: scopes, then unit plans, each finished before the next; the owner sees
+  the first unit plan before any lesson is written. The lead writes them for now; the Gemini helper has no arts work until an issue is labeled for it. Keep arts out of Codex queues.
 - **Old arts plans are scrap** (Lemay, 2026-12-29): kept whole on the git branch
   `archive/arts-20-courses-2026-12-29`, off the live path. Nothing in them counts as done, and anything reused is new
   text that needs a complete new read in its new course.

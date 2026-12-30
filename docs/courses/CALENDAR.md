@@ -89,6 +89,8 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 <!-- gen:calendar -->
 | Grade | Course | Course-level check days (weeks) | Units end (week) |
 |---|---|---|---|
+| K | music-kindergarten | Year-end check week 31 | 30 |
+| K | visual-art-kindergarten | Year-end check week 31 | 30 |
 | K | computer-science-kindergarten | Course-level check, mid- week 12, Course-level check, year week 27 | 32 |
 | K | english-language-arts-kindergarten | Check 1 week 16, Check 2 week 32 | 32 |
 | K | english-language-development-grades-k-to-2 | Kindergarten mid-year (w week 18, Kindergarten year-end (w week 28 | 32 |
@@ -99,6 +101,8 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | K | science-kindergarten | Course-level check, mid- week 14, Course-level check, year week 29 | 28 |
 | K | social-and-emotional-learning-grades-k-to-2 | Kindergarten mid-year ch week 11, Kindergarten year-end ch week 26 | 32 |
 | K | social-studies-kindergarten | 1, mid-year week 15, 2, year-end week 30 | 29 |
+| 1 | music-grade-1 | Year-end check week 31 | 30 |
+| 1 | visual-art-grade-1 | Year-end check week 31 | 30 |
 | 1 | computer-science-grade-1 | Course-level check, mid- week 13, Course-level check, year week 27 | 32 |
 | 1 | english-language-arts-grade-1 | Check 1 week 16, Check 2 week 32 | 32 |
 | 1 | english-language-development-grades-k-to-2 | Grade 1 mid-year (week 1 week 18, Grade 1 year-end (week 2 week 28 | 32 |
@@ -109,6 +113,8 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 1 | science-grade-1 | Course-level check, mid- week 15, Course-level check, year week 29 | 28 |
 | 1 | social-and-emotional-learning-grades-k-to-2 | Grade 1 mid-year check ( week 9, Grade 1 year-end check ( week 26 | 32 |
 | 1 | social-studies-grade-1 | 1, mid-year week 14, 2, year-end week 31 | 31 |
+| 2 | music-grade-2 | Year-end check week 31 | 30 |
+| 2 | visual-art-grade-2 | Year-end check week 31 | 30 |
 | 2 | computer-science-grade-2 | Course-level check, mid- week 11, Course-level check, year week 26 | 32 |
 | 2 | english-language-arts-grade-2 | Check 1 weeks 15 to 16, Check 2 week 32 | 32 |
 | 2 | english-language-development-grades-k-to-2 | Grade 2 mid-year (week 1 week 17, Grade 2 year-end (week 2 week 27 | 32 |
@@ -119,6 +125,8 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 2 | science-grade-2 | Course-level check, mid- week 20, Course-level check, year week 28 | 27 |
 | 2 | social-and-emotional-learning-grades-k-to-2 | Grade 2 mid-year check ( week 10, Grade 2 year-end check ( week 26 | 32 |
 | 2 | social-studies-grade-2 | 1, mid-year (week 14) week 14, 2, year-end week 31 | 30 |
+| 3 | music-grade-3 | Year-end check week 31 | 30 |
+| 3 | visual-art-grade-3 | Year-end check week 31 | 30 |
 | 3 | computer-science-grade-3 | Course-level check, mid- week 11, Course-level check, year week 26 | 32 |
 | 3 | english-language-arts-grade-3 | Check 1 week 16, Check 2 week 32 | 32 |
 | 3 | english-language-development-grades-3-to-5 | Grade 3 mid-year (week 1 week 19, Grade 3 year-end (week 2 week 27 | 32 |
@@ -129,6 +137,8 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 3 | science-grade-3 | Course-level check 1 week 9, Course-level check 2 week 20, Course-level check 3 week 30 | 30 |
 | 3 | social-and-emotional-learning-grades-3-to-5 | Grade 3 mid-year check ( week 10, Grade 3 year-end check ( week 26 | 32 |
 | 3 | social-studies-grade-3 | 1 week 14, 2, mid-year week 25, 3, year-end (week 28, be week 28 | 32 |
+| 4 | music-grade-4 | Year-end check week 31 | 30 |
+| 4 | visual-art-grade-4 | Year-end check week 31 | 30 |
 | 4 | computer-science-grade-4 | Course-level check, mid- week 11, Course-level check, year week 24 | 32 |
 | 4 | english-language-arts-grade-4 | Check 1 week 16, Check 2 week 32 | 32 |
 | 4 | english-language-development-grades-3-to-5 | Grade 4 mid-year (week 1 week 15, Grade 4 year-end (week 2 week 29 | 32 |
@@ -139,6 +149,8 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 4 | science-grade-4 | Course-level check 1 week 10, Course-level check 2 week 19, Course-level check 3 week 30 | 30 |
 | 4 | social-and-emotional-learning-grades-3-to-5 | Grade 4 mid-year check ( week 15, Grade 4 year-end check ( week 26 | 32 |
 | 4 | social-studies-grade-4 | 1 (week 8, after unit 2) week 8, 2, mid-year week 21, 3, year-end (week 27, be week 27 | 32 |
+| 5 | music-grade-5 | Year-end check week 31 | 30 |
+| 5 | visual-art-grade-5 | Year-end check week 31 | 30 |
 | 5 | computer-science-grade-5 | Course-level check, mid- week 18, Course-level check, year week 25 | 32 |
 | 5 | english-language-arts-grade-5 | Check 1 week 17, Check 2 week 32 | 32 |
 | 5 | english-language-development-grades-3-to-5 | Grade 5 mid-year (week 1 week 18, Grade 5 year-end (week 2 week 28 | 32 |
@@ -149,6 +161,11 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 5 | science-grade-5 | Course-level check 1 (we week 10, Course-level check 2 week 21, Course-level check 3 week 30 | 30 |
 | 5 | social-and-emotional-learning-grades-3-to-5 | Grade 5 mid-year check ( week 15, Grade 5 year-end check ( week 26 | 32 |
 | 5 | social-studies-grade-5 | 1, mid-year week 16, 2, year-end week 29 | 32 |
+| 6 | art-studio-1 | End check week 8 | 8 |
+| 6 | dance-studio-1 | End check week 8 | 8 |
+| 6 | media-studio-1 | End check week 8 | 8 |
+| 6 | music-studio-1 | End check week 8 | 8 |
+| 6 | theater-studio-1 | End check week 8 | 8 |
 | 6 | computer-science-grade-6 | Course-level check, mid- week 18, Course-level check, year weeks 31 to 32 | 31 |
 | 6 | english-language-arts-grade-6 | Check 1 week 12, Check 2 week 22, Check 3 week 32 | 32 |
 | 6 | english-language-development-grades-6-to-8 | Grade 6 mid-year (week 1 week 17, Grade 6 year-end (week 3 week 32 | 32 |
@@ -159,6 +176,11 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 6 | science-grade-6 | Course-level check 1, mi week 18, Course-level check 2, ye week 32 | 32 |
 | 6 | social-and-emotional-learning-grades-6-to-8 | Grade 6 mid-year check ( week 15, Grade 6 year-end check ( week 32 | 31 |
 | 6 | world-geography-and-ancient-civilizations-i | 1 (mid-year) week 15, 2 (mid-year) week 23, 3 (year-end) week 32 | 32 |
+| 7 | art-studio-2 | End check week 8 | 8 |
+| 7 | dance-studio-2 | End check week 8 | 8 |
+| 7 | media-studio-2 | End check week 8 | 8 |
+| 7 | music-studio-2 | End check week 8 | 8 |
+| 7 | theater-studio-2 | End check week 8 | 8 |
 | 7 | computer-science-grade-7 | Course-level check, mid- week 16, Course-level check, year weeks 31 to 32 | 31 |
 | 7 | english-language-arts-grade-7 | Check 1 week 12, Check 2 week 22, Check 3 week 32 | 32 |
 | 7 | english-language-development-grades-6-to-8 | Grade 7 mid-year (weeks  weeks 17 to 18, Grade 7 year-end (week 3 week 32 | 32 |
@@ -169,6 +191,11 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 7 | science-grade-7 | Course-level check 1, mi week 14, Course-level check 2, ye week 32 | 32 |
 | 7 | social-and-emotional-learning-grades-6-to-8 | Grade 7 mid-year check ( week 15, Grade 7 year-end check ( week 32 | 31 |
 | 7 | world-geography-and-ancient-civilizations-ii | 1 (mid-year) week 13, 2 (mid-year) week 24, 3 (year-end) week 32 | 32 |
+| 8 | art-studio-3 | End check week 8 | 8 |
+| 8 | dance-studio-3 | End check week 8 | 8 |
+| 8 | media-studio-3 | End check week 8 | 8 |
+| 8 | music-studio-3 | End check week 8 | 8 |
+| 8 | theater-studio-3 | End check week 8 | 8 |
 | 8 | computer-science-grade-8 | Course-level check, mid- weeks 13 to 14, Course-level check, year weeks 31 to 32 | 31 |
 | 8 | career-exploration-grades-6-to-8 | Course-level check 1, mi week 16, Course-level check 2, ye week 32 | 32 |
 | 8 | english-language-arts-grade-8 | Check 1 week 18, Check 2 weeks 25 to 26, Check 3 week 32 | 32 |
@@ -180,6 +207,22 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 8 | science-grade-8 | Course-level check 1, mi week 15, Course-level check 2, ye week 32 | 32 |
 | 8 | social-and-emotional-learning-grades-6-to-8 | Grade 8 mid-year check ( week 16, Grade 8 year-end check ( week 32 | 31 |
 | 8 | civics-government-and-civic-life | 1 (mid-year) week 10, 2 (mid-year) week 20, 3 (year-end) weeks 29 to 30 | 32 |
+| 9 | acting | Mid-course check week 7, End check week 16 | 16 |
+| 9 | animation | Mid-course check week 6, End check week 16 | 16 |
+| 9 | art-1 | Mid-course check week 7, End check week 16 | 16 |
+| 9 | design | Mid-course check week 9, End check week 16 | 16 |
+| 9 | drawing-and-painting | Mid-course check week 7, End check week 16 | 16 |
+| 9 | how-music-works | Mid-course check week 7, End check week 16 | 16 |
+| 9 | looking-at-art | Mid-course check week 7, End check week 16 | 16 |
+| 9 | making-dances | Mid-course check week 8, End check week 16 | 16 |
+| 9 | music-production | Mid-course check week 7, End check week 16 | 16 |
+| 9 | photography | Mid-course check week 6, End check week 16 | 16 |
+| 9 | play-an-instrument | Mid-course check week 9, End check week 16 | 16 |
+| 9 | putting-on-a-show | Mid-course check week 6, End check weeks 15 to 16 | 15 |
+| 9 | sculpture-and-mixed-media | Mid-course check week 7, End check week 16 | 16 |
+| 9 | short-film | Mid-course check week 8, End check week 16 | 16 |
+| 9 | sing-together | End check week 19 | 18 |
+| 9 | songwriting | Mid-course check week 7, End check week 16 | 16 |
 | 9 | computer-science-grade-9 | Course-level check, mid- week 17, Course-level check, year weeks 31 to 32 | 31 |
 | 9 | english-language-arts-grade-9 | Check 1 week 13, Check 2 week 20, Check 3 week 32 | 31 |
 | 9 | english-language-development-grades-9-to-12 | Grade 9 mid-year (week 1 week 17, Grade 9 year-end (week 3 week 32 | 32 |
@@ -190,6 +233,11 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 9 | biology | Course-level check 1 week 9, Course-level check 2, mi week 16, Course-level check 3, ye week 32 | 31 |
 | 9 | social-and-emotional-learning-grades-9-to-12 | Grade 9 mid-year check ( week 15, Grade 9 year-end check ( week 32 | 31 |
 | 9 | world-history-i | 1, course-level check (w week 10, 2, mid-year course-level weeks 18 to 19, 3, year-end course-level week 32 | 31 |
+| 10 | art-2 | Mid-course check week 25, End check week 32 | 32 |
+| 10 | choreography | End check week 24 | 24 |
+| 10 | media-2 | Mid-course check week 23, End check week 32 | 32 |
+| 10 | music-2 | Mid-course check week 24, End check week 32 | 32 |
+| 10 | theater-2 | Mid-course check week 23, End check week 32 | 32 |
 | 10 | computer-science-grade-10 | Course-level check, mid- week 15, Course-level check, year weeks 31 to 32 | 31 |
 | 10 | career-pathways-grades-9-to-12 | Course-level check 1, mi week 15, Course-level check 2, ye week 32 | 32 |
 | 10 | english-language-arts-grade-10 | Check 1 week 9, Check 2 week 18, Check 3 week 32 | 31 |
@@ -224,6 +272,7 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 12 | psychology | 1, mid-year week 17, 2, year-end week 32 | 32 |
 | 12 | us-government-and-politics | 1, midpoint week 8, 2, final week 15 | 16 |
 | 12 | us-history-ii | 1 week 8, 2, mid-year (days 84 and week 17, 3, year-end week 30 | 32 |
+| 10-12 | portfolio-year | Middle check week 12, End check week 24 | 23 |
 
 Stagger rule breaks (K to 5 by week, 6 to 8 by school day before the finals week): none.
 <!-- /gen -->

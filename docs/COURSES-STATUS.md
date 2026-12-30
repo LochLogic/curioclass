@@ -120,57 +120,57 @@ Tool counts here leave out tools that sit on shared topics (last table). "Spec" 
 
 | Course | Core | Rubric file | Approach | Progression | Scope and sequence | Plans | Topics | Tools: spec / built / live |
 |---|---|---|---|---|---|---|---|---|
-| Music, Kindergarten |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Visual Art, Kindergarten |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Music, Grade 1 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Visual Art, Grade 1 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Music, Grade 2 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Visual Art, Grade 2 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Music, Grade 3 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Visual Art, Grade 3 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Music, Grade 4 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Visual Art, Grade 4 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Music, Grade 5 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Visual Art, Grade 5 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Optional Drama and Dance, K to 2 |  | no | shared page only | no | no | no | 6 | 0 / 6 / 0 |
-| Optional Drama and Dance, 3 to 5 |  | no | shared page only | no | no | no | 6 | 0 / 6 / 0 |
-| Music Studio 1 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Art Studio 1 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Theater Studio 1 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Dance Studio 1 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Media Studio 1 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Music Studio 2 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Art Studio 2 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Theater Studio 2 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Dance Studio 2 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Media Studio 2 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Music Studio 3 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Art Studio 3 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Theater Studio 3 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Dance Studio 3 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Media Studio 3 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Art 1 |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Drawing and Painting |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Design |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Sculpture and Mixed Media |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Looking at Art |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Art 2: A Body of Work |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Play an Instrument: Guitar, Ukulele or Keyboard |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Songwriting |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Music Production |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| How Music Works |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Music 2: Arrange, Rehearse, Perform |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Acting |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Putting On a Show |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Theater 2: Direct and Devise |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Making Dances |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Choreography |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Photography |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Short Film |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Animation |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Media 2: True Stories and Independent Work |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Sing Together (add-on) |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
-| Portfolio Year |  | no | shared page only | no | no | no | 0 | 0 / 0 / 0 |
+| Music, Kindergarten |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Visual Art, Kindergarten |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Music, Grade 1 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Visual Art, Grade 1 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Music, Grade 2 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Visual Art, Grade 2 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Music, Grade 3 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Visual Art, Grade 3 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Music, Grade 4 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Visual Art, Grade 4 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Music, Grade 5 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Visual Art, Grade 5 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Optional Drama and Dance, K to 2 |  | no | shared page only | yes | no | no | 6 | 0 / 6 / 0 |
+| Optional Drama and Dance, 3 to 5 |  | no | shared page only | yes | no | no | 6 | 0 / 6 / 0 |
+| Music Studio 1 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Art Studio 1 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Theater Studio 1 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Dance Studio 1 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Media Studio 1 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Music Studio 2 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Art Studio 2 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Theater Studio 2 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Dance Studio 2 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Media Studio 2 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Music Studio 3 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Art Studio 3 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Theater Studio 3 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Dance Studio 3 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Media Studio 3 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Art 1 |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Drawing and Painting |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Design |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Sculpture and Mixed Media |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Looking at Art |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Art 2: A Body of Work |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Play an Instrument: Guitar, Ukulele or Keyboard |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Songwriting |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Music Production |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| How Music Works |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Music 2: Arrange, Rehearse, Perform |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Acting |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Putting On a Show |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Theater 2: Direct and Devise |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Making Dances |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Choreography |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Photography |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Short Film |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Animation |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Media 2: True Stories and Independent Work |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Sing Together (add-on) |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
+| Portfolio Year |  | no | shared page only | yes | no | no | 0 | 0 / 0 / 0 |
 
 Topics and tools that serve several of these courses. They are counted once, in the summary above, not in the course rows.
 

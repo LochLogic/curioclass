@@ -84,6 +84,17 @@ def placed(course):
                          and r['role'] in ('lead', 'check', 'opening'))
 
 
+def returning(course, rows):
+    """The first-level steps a second arts course (grade 10 rows) reopens in its opening units: taught again and checked,
+    but their ids are not claimed there. {} for a first course, whose openings are claimed."""
+    if not any(r['grade'].strip() == '10' for r in rows.values()):
+        return frozenset()
+    p = os.path.join(ROOT, 'data', 'progressions', 'arts-courses.csv')
+    with open(p, encoding='utf-8', newline='') as fh:
+        return frozenset(r['skill_id'] for r in csv.DictReader(fh) if r['course'] == course and r['role'] == 'opening'
+                         and rows.get(r['skill_id'], {}).get('grade', '').strip() == '9')
+
+
 NO_STEPS = {'portfolio-year'}     # courses that teach no step and own no standard (arts STANDARD.md): placed: finds none
 
 
@@ -616,6 +627,8 @@ def check(slug, cal_rows=None):
             if i in seen:
                 fails.append('%s: skill %s in units %s and %s' % (slug, i, seen[i], n))
             seen[i] = n
+            if subject == 'arts' and i in returning(slug, own):
+                continue          # an entry step met again: a second course claims second-level ids only (STANDARD.md)
             owned_codes |= {c for c in split_codes(own[i]['standard']) if not c.startswith('~')}
             contrib |= {c[1:] for c in split_codes(own[i]['standard']) if c.startswith('~')}
         cell = u.get('Owned standards', '').replace('`', '')
