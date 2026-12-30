@@ -11,12 +11,18 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 **Invented entries.** Trader to partner, “Payment received at the port.” Enslaver to overseer, “I ordered another field cleared.”
 
+*Curio Class originals.*
+
 **I.** Atlantic trading connections strengthened some coastal rulers while weakening Kongo's control over trade and people.
 
-**Kongo, West Central Africa.** Afonso I wrote to the Portuguese king in 1526. Two letters survive in the teaching collection.
+*Curio Class interpretation based on Strayer, chapter 14. Paraphrase only.*
+
+**Kongo, West Central Africa.** Afonso I wrote to the Portuguese king in 1526.
 
 **Letter one.** Afonso blamed merchants for disorder and loss of population. He asked Portugal to stop sending traders and to help end the trade out of his kingdom.
 
 **Letter two.** Afonso described kidnappings of free people, including relatives of nobles. He reported a rule requiring officials to investigate whether people facing sale were free.
+
+*Both letters from the Pohlman Pavilion teaching handout, document 3. Paraphrases only. Translation rights unverified.*
 
 Writer __________ Audience __________ Request __________ Independent check __________

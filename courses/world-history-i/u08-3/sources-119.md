@@ -9,14 +9,22 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 <style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot { font-size:12pt; line-height:1.2 } body.student p {margin:.35em 0} body.student svg {display:block; margin:auto}</style>
 
-Olaudah Equiano published his account in 1789 to oppose slavery. It recalls the eighteenth century. Scholars dispute his birthplace. Check remembered events against independent evidence. (The Problem of Identity.)
+Olaudah Equiano published his memoir in 1789 to oppose slavery. It recalls the eighteenth century. Scholars dispute his birthplace.
 
-**Deck.** He recalls being “permitted to stay on the deck for the fresh air.” Permitted means allowed.
+*The Problem of Identity. Paraphrase only.*
 
-**Below deck.** From chapter 2, describing crowding, “each had scarcely room to turn himself”. Scarcely means barely.
+**Deck.** Equiano says “some of us had been permitted to stay on the deck for the fresh air”. Permitted means allowed.
 
-**Independent history.** Strayer describes high mortality during forced Atlantic crossings. A count of deaths cannot identify the cause on one ship.
+**Below deck.** Equiano writes that “each had scarcely room to turn himself”. Scarcely means barely.
 
-**Alternative reading.** Equiano recalls confined space and contrasts it with the open deck. Use this description alongside the historical note.
+*Equiano, Interesting Narrative, chapter 2. Both excerpts are public domain in the US.*
+
+**Independent history.** Mortality was high during forced Atlantic crossings.
+
+*Strayer, chapter 14. Paraphrase only.*
+
+**Alternative reading.** Equiano remembers that people had very little room to turn.
+
+*Curio Class paraphrase of chapter 2.*
 
 Unit dates __________ Experience __________ Publication __________ Phrase __________

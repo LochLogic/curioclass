@@ -287,21 +287,21 @@ from_day,to_day,what,where,minutes,error,note
 113,114,s08-X113,Partners,5,,Return privately at opening. Repair once here only at or below one third on a full day.
 115,116,s08-X115,Warm-up,5,,Return privately at opening. Repair once here only above one third or on a 45-minute day.
 115,116,s08-X115,Partners,5,,Return privately at opening. Repair once here only at or below one third on a full day.
-116,117,s08-X116,Partners,5,,"Return privately at opening. Recheck R4 independently and record closure. Repair E, L and P here only if more than one third missed R4 and hiring takes Warm-up."
-117,118,s08-X117 s08-P117,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
-117,118,s08-X117 s08-P117,Partners,5,,Alternative small group only. Keep repair if talk drops.
-118,119,s08-X118,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
-118,119,s08-X118,Partners,5,,Alternative small group only. Keep repair if talk drops.
-119,120,s08-X119,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
-119,120,s08-X119,Partners,5,,Alternative small group only. Keep repair if talk drops.
-120,121,s08-X120,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
-120,121,s08-X120,Partners,5,,Alternative small group only. Keep repair if talk drops.
+116,117,s08-X116,Partners,5,,"Return privately at opening. Repair E, L and P here only when R4 takes Warm-up and both need repair, even at 45 minutes."
+117,118,s08-X117 s08-P117,Warm-up,5,,"Return Crossing outline and calculation privately at opening. With two needs repair counts, dates and gains here. For one need use this slot above one third or at 45 minutes."
+117,118,s08-X117 s08-P117,Partners,5,,"Return Crossing outline and calculation privately at opening. With two needs restore the route here after count repair, even at 45 minutes. For one need use this slot only at or below one third on a full day."
+118,119,s08-X118,Warm-up,5,,Return privately at opening. Repair here only above one third or on a 45-minute day.
+118,119,s08-X118,Partners,5,,Return privately at opening. Repair here only at or below one third on a full day.
+119,120,s08-X119,Warm-up,5,,Return privately at opening. Repair here only above one third or on a 45-minute day.
+119,120,s08-X119,Partners,5,,Return privately at opening. Repair here only at or below one third on a full day.
+120,121,s08-X120,Warm-up,5,,"Return privately at opening. Repair here only above one third or on a 45-minute day. Before independent work identify one remaining error. In its first two minutes on day 121 retry H, N or O with s08-P121-7, s08-P121-8 or s08-P121-9 respectively. Check while writers continue."
+120,121,s08-X120,Partners,5,,"Return privately at opening. Repair here only at or below one third on a full day. Before independent work identify one remaining error. In its first two minutes on day 121 retry H, N or O with s08-P121-7, s08-P121-8 or s08-P121-9 respectively. Check while writers continue."
 121,122,s08-X121,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
 121,122,s08-X121,Partners,5,,Alternative small group only. Keep repair if talk drops.
 122,123,s08-X122,Warm-up,5,,"Return privately at opening. One combined repair. Above one third use opening, otherwise use Partners instead."
 122,123,s08-X122,Partners,5,,Alternative small group only. Keep repair if talk drops.
 109,113,s08-R3,Warm-up,5,,Recheck independently at opening before showing the account. Repair once here only above one third. E112 takes Partners. Record closure.
-109,117,s08-R4,Warm-up,5,,"Recheck before instruction. Repair above one third, otherwise use Partners and swap prior slip to opening. Record closure."
+109,117,s08-R4,Warm-up,5,,Recheck before instruction and record closure. Use here above one third or for a sole short-day need. With both needs E116 takes Partners.
 122,123,Comparison table draft,Warm-up,0,,Return written comments with E122. Share its five minutes for reading before revision.
 123,125,s08-X123,Groups,0,,Return with booklet after sitting. Use the written move in group 4 as needed.
 123,125,s08-P123,Groups,0,,Students keep the scanned claim on day 123. Return any private note with the slip after the sitting.
@@ -311,7 +311,9 @@ from_day,to_day,what,where,minutes,error,note
 109,113,s08-R3,Partners,5,,Recheck independently at opening before showing the account. Repair once here only at or below one third. E112 takes Warm-up. Record closure.
 114,115,s08-X114,Warm-up,5,,"Return both privately at opening. D, interacting pressures. Only if both needs arise and at least as many as J, or sole need above one third or at 45 minutes."
 114,115,s08-P114,Warm-up,5,,"Return both privately at opening. J, attendance and choice plus cued revision on teaching, community evidence or consent. Only if both needs arise and more than D, or sole need above one third or at 45 minutes."
-116,117,s08-X116,Warm-up,5,,"Return privately at opening. Recheck R4 independently and record closure. Repair E, L and P here only if at most one third missed R4 and hiring takes Partners."
+116,117,s08-X116,Warm-up,5,,"Return privately at opening. Repair E, L and P here when R4 takes Partners or when only the map needs repair."
 114,115,s08-X114,Partners,5,,"Return both privately at opening. D, interacting pressures. Only if the other need takes Warm-up (keep at 45), or sole need at or below one third on a full day."
 114,115,s08-P114,Partners,5,,"Return both privately at opening. J, attendance and choice plus cued revision on teaching, community evidence or consent. Only if the other need takes Warm-up (keep at 45), or sole need at or below one third on a full day."
 116,125,s08-X116,Groups,5,,"Second try in round 3 for E, L or P still missed on day 117. Sketch with day 116 pages covered, then check against Markets at different scales."
+109,117,s08-R4,Partners,5,,Recheck before instruction and record closure. Use here at or below one third on a full day or with both needs at 45 minutes. E116 takes Warm-up.
+118,119,s08-P118-2,On your own,2,,"After day 118 count repair for s08-P117 or s08-X117, assign one retry. Use s08-P119-5 for M first or s08-P119-6 for F. Replace opening marks for two minutes and check as writers continue."

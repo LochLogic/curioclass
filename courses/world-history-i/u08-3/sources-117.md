@@ -9,19 +9,24 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 <style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot { font-size:12pt; line-height:1.2 } body.student p {margin:.35em 0} body.student svg {display:block; margin:auto}</style>
 
-**Route practice.** West Africa · West Central Africa | Atlantic | Caribbean islands. Sketch a forced crossing to the Caribbean. Use this schematic.
+**Route practice.** North is up. Sketch the Caribbean branch in your notebook.
 
-Caribbean islands ← Atlantic ← West Africa
+| Americas | Ocean | Africa |
+|---|---|---|
+| Caribbean islands | Atlantic | West Africa |
+| Brazil | | West Central Africa |
 
-______________________________
+*Curio Class schematic. Geography from Strayer, chapter 14, paraphrase only.*
 
- Name the people who made decisions.
+**Kongo.** Portuguese merchants kidnapped freeborn people. Some nobles were implicated in the unauthorized trade in freeborn people. Afonso I kept people enslaved. He appealed to Portugal about the kidnappings.
 
-**Kongo.** Some nobles participated in seizures. Afonso held people enslaved but opposed unauthorized seizures. Portuguese merchants kidnapped people who were free. (South African History Online.)
+*South African History Online, Kingdom of Kongo. Paraphrase only.*
 
-**Plantations.** Plantation owners used force to produce exports for profit. Expanding estates increased demand for enslaved labor. European traders and some African rulers and merchants organized forced transportation. (Strayer and Slavery and Remembrance.)
+**Plantations.** Caribbean planters expanded sugar cultivation for profit. They forced people to plant and cut cane. European traders bought captives from African rulers and merchants and forced them aboard ships.
 
-**Separate date bands.** Cut apart along the rows.
+*Strayer, chapter 14, and Slavery and Remembrance, Transatlantic Slave Trade. Paraphrases only.*
+
+**Date bands.** Use a separate strip for each row. Keep all three through day 119.
 
 | Account | Begins | Ends |
 |---|---|---|
@@ -29,6 +34,8 @@ ______________________________
 | Estimates | 1525 | 1866 |
 | Later memoir | __________ | __________ |
 
-Across routes, about 12.5 million people were forced aboard. About 10.7 million survived the crossing. (Clemson history notes.)
+Across routes, about 12.5 million people were forced aboard. About 10.7 million survived the crossing.
+
+*Clemson University, Carney lecture. Paraphrase only.*
 
 Missing from the starting count __________________________
