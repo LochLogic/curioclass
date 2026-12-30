@@ -1087,7 +1087,7 @@ s15-X160h,Roll it immediately.,,,J,
 s15-X160i,Repeat first.,,,K,
 s15-X160j,Dots.,,,L,
 s15-P150-1,Only the grin.,,,x,Rehearse the missed step with the pictured case.
-s15-P150-2,Jun finished. Only Jun’s thought.,,,C,Rehearse the missed step with the pictured case.
+s15-P150-2,I finished my tower!,,,C,Rehearse the missed step with the pictured case.
 s15-P150-3,Only listen to Ari.,,,C,Rehearse the missed step with the pictured case.
 s15-P151-1,The smile settles it.,,,x,Rehearse the missed step with the pictured case.
 s15-P152-1,Only the royal entrance.,,,C,Rehearse the missed step with the pictured case.
@@ -1100,3 +1100,9 @@ s15-P156-2,One child alone.,,,x,Rehearse the missed step with the pictured case.
 s15-P157-1,Repeats the first suggestion.,,,x,Rehearse the missed step with the pictured case.
 s15-P158-1,Starts over the first beat.,,,x,Rehearse the missed step with the pictured case.
 s15-P160-1,Interrupts the speaker.,,,x,Rehearse the missed step with the pictured case.
+s15-P150-4,She said “I’m fine.”,,,A,Rehearse the missed step with the pictured case.
+s15-P150-5,A tower.,,,x,Rehearse the missed step with the pictured case.
+s15-P150-6,"Sad, with only the frown.",,,x,Rehearse the missed step with the pictured case.
+s15-P150-7,Only the smiles and frowns.,,,x,Rehearse the missed step with the pictured case.
+s15-P150-8,That finished print is mine!,,,C,Rehearse the missed step with the pictured case.
+s15-P151-2,"No feeling, just the shirt.",,,x,Rehearse the missed step with the pictured case.

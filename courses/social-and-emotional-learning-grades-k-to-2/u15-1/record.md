@@ -2,16 +2,17 @@
 piece: record
 course: social-and-emotional-learning-grades-k-to-2
 unit: 15.1
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 stretch: 15
 rows: 30
+written: s15-P150p1; s15-P151p1; s15-P152p1
 factcols: Heard=150; Talk=158; Retry=160
 exitlooks: 150; 151; 152; 153; 154; 155; 156; 157; 158
 ---
 # Friendship step record
 
-Keep in roster order. Mark each step once as shown, shown with help or not yet seen. Leave unobserved steps blank. Group the last two by first missed step. Keep private. Never rate conduct. Confirm after returning comments on 160. Discard after retries.
+In roster order, use the three written columns for Min’s invitation, Sal’s invitation and Bea’s garden side. Mark both exit columns separately each day. Use shown, shown with help or not yet seen. Leave unseen steps blank. Group the last two by first miss. Keep private. Never rate conduct. Confirm after feedback on 160. Discard after retries.
 
 Day ____ Child ____ Heard ____ Seen ____ Step ____ Help ____ Retry ____
 
