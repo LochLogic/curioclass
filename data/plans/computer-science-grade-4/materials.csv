@@ -1,7 +1,7 @@
 material,made_day,used_days,kept_in,per,note,scored
 pencil,1,1 2 3 4 5 6 19 20 21 22,numbered folder,student,"Include notebook, scrap token, opaque cover and sleeve with blank backing.",no
 numbered folder,1,1 2 3 4 5 6,numbered folder,student,One private folder per child.,no
-class record,1,1 2 3 4 5 6,class cabinet,room,Keep locked with opener and practice key.,no
+class record,1,1 2 3 4 5 6 24,class cabinet,room,Keep locked with opener and practice key.,no
 family note,1,1 6 19,numbered folder,student,Send the first note at launch and again for practice. Send the quiz note on day 19.,no
 show sheet,1,1 2 3 4,numbered folder,student,Hold up a paper response or use a board and marker.,no
 exit slips,1,1 2 3 4 5,numbered folder,student,Half slips X1 to X4. Return in folders next meeting.,no
@@ -14,7 +14,7 @@ laptop strip,4,4 10,numbered folder,student,Cut fifteen spare margins. Back Door
 check pictures,5,5 6,numbered folder,student,Separate covered control sheet for both trials. Adult supplies observations from the private key. Return the completed Picture trials sheet inside its numbered booklet for day 6 revision. Hide both before retries.,no
 repair panels,6,6,numbered folder,student,Back with tone and page controls. Hide repair face during retries. Adult supplies observations.,no
 assessment booklet,5,5 6,numbered folder,student,Fresh responses on day 5. Revise privately on day 6.,no
-retry sheet,6,6 7,numbered folder,student,Return in the final two minutes of day 7 Warm-up. Compare the marked cart or pottery row for a speed miss. Use fresh board data and notebook marks for the later stand test.,no
+retry sheet,6,6 7,numbered folder,student,Fold the large sheet with the prompts facing Fresh cases and the half slip prompt beside the pottery lines. Keep replies private for the day 7 return.,no
 cart map,2,2 3,numbered folder,student,Issue with X2 only. Return with the slip.,no
 monitor picture,4,4 5,numbered folder,student,Issue with X4 only. Return with the slip.,no
 algorithm folder,7,7 8 9 10 11 12,numbered folder,student,"Numbered folder, notebook, pencil, scrap covers, paper boards, sleeve and marker.",no
@@ -49,17 +49,19 @@ check sheets,17,17 18,coded folder,student,Two sides for table and report. Keep 
 repair trail,18,18,coded folder,student,Use the checklist after collection. Each circle assigns a Park repair and the matching Fair desk field. Clear practice before retries.,no
 retry panels,18,18 19,coded folder,student,"Give only assigned features. Use the blank Tile count grid for chart work or the labeled chart without a finding for words alone. Without copies stage all three unkeyed sources together, keeping the finished chart private. Return in day 19 practice.",no
 book repair panel,16,16,display folder,room,"Teacher display of book headings, mixed step cards and claims for the two repair rounds.",no
-quiz folder,19,19 20 21 22 23,quiz folders,student,"30 coded folders with pencil, notebook, reusable board, marker, pause strip and counter.",no
-quiz record,19,19 20 21 22 23,class tray,room,"Private roster, family note on day 19 and separate practice key.",no
-local station,19,19 20 21 22 23,class tray,pair,15 pairs then ten teams. Use printed panels until the editor is available.,no
+quiz folder,19,19 20 21 22 23 24 25,quiz folders,student,"30 coded folders with pencil, notebook, reusable board, marker, pause strip and counter.",no
+quiz record,19,19 20 21 22 23 24 25,class tray,room,"Private roster, family note on day 19 and separate practice key.",no
+local station,19,19 20 21 22 23 25,class tray,pair,15 pairs then ten teams. Use printed panels until the editor is available.,no
 quiz slips,19,19 20 21 22 23,quiz folders,student,30 half slips each day through day 22. File each for return next time.,no
 shape panels,19,19 21,quiz folders,student,Keep both builds and trace grid. Stage cards and answer list for the hook.,no
 printer panels,20,20 21,quiz folders,student,Keep scorer side for the blank test on day 21.,no
 picker panels,21,21 22,quiz folders,student,Cover later cards. Keep repaired event for short opening.,no
-author sheet,22,22 23,quiz folders,student,30 coded parts with dated tests. Give written feedback before revision. Save first rows and new trials.,yes 23
-six-slot shell,22,22 23,class tray,group,Ten reusable mats with labeled picture bank. Lay out coded sheets in order.,no
-reader slip,23,23,quiz folders,student,30 written requests exchanged across teams. Keep with each revision.,no
+author sheet,22,22 23 24 25,quiz folders,student,30 coded parts with dated tests. Give written feedback before revision. Save first rows and new trials.,yes 23
+six-slot shell,22,22 23 25,class tray,group,Ten reusable mats with labeled picture bank. Lay out coded sheets in order.,no
+reader slip,23,23 24 25,quiz folders,student,30 written requests exchanged across teams. Keep with each revision.,no
 stamp panel,22,22,class tray,room,Display both stamps then hide.,no
 spinner record,19,19,sealed tray,student,Issue only with the half slip. Collect both together.,no
 visitor lights,20,20,sealed tray,student,Issue only with the half slip. Collect both together.,no
 two-key record,21,21,sealed tray,student,Issue only with the half slip. Collect both together.,no
+year check,24,24 25,coded folder,student,One sheet with the assigned repair form on the back and a second sheet of three separate slip panels. Use scrap strips and covers.,no
+quiz retries,25,25 26,coded folder,student,Two-sided sheet and separate half slip. Keep the new test rows and reader note for the private return.,no

@@ -17,3 +17,6 @@ E4-PRO-PD-04,solutions,compare,Compare results and readability on shared tests,4
 E4-PRO-TR-08,repair,debug,Test each addition and repeat old and new tests after revision,4,4.1
 E4-PRO-PD-05,build,collaborate,Contribute two working questions to the shared plan,4,4.1
 E4-PRO-RD-07,comment,document,Explain the behavior of the contributed code,4,4.1
+E4-ALG-PS-01,trace,trace,Trace the numbered path and ending for a plain ticket,4,4.1
+E4-DAT-IM-11,effects,investigate,Explain the effect of a seating decision on one visitor and one group,4,4.1
+E4-SYS-NT-14,compare,compare,Choose a trusted connection that covers the whole trip and explain why,4,4.1
