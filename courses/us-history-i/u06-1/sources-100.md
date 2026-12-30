@@ -23,7 +23,7 @@ It hides our cheeks and shades our eyes, […]
 This debt we pay to human guile;  
 With torn and bleeding hearts we smile  
 And mouth with myriad subtleties, […]  
-*Public-domain poem. Modern notes excluded.*
+*Public-domain poem. Modern notes excluded. The first […] marks a dash.*
 
 Guile means deception. Myriad means many. Subtleties are fine shades of meaning. Trace what “we” lets the world see.
 

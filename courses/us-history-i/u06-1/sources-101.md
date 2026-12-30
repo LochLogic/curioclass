@@ -16,14 +16,14 @@ I’d see him standing my watch on top of his’n, ’stead of calling me, so I 
 It was a close place. I took it up, and held it in my hand. I was a-trembling, because I’d got to decide, forever, betwixt two things, and I knowed it. I studied a minute, sort of holding my breath, and then says to myself:
 
 ‘All right, then, I’ll go to hell’ […] and tore it up.”  
-*Public-domain novel. Modern notes excluded.*
+*Public-domain novel. The last […] marks a dash.*
 
 Watch means duty keeping lookout. Betwixt means between.
 
 **Prose alternative.** Huck remembers Jim taking extra duty so Huck could sleep. Huck thinks helping Jim risks eternal punishment. He tears up the letter.  
-*Curio Class summary of the public-domain novel.*
+*Curio Class summary.*
 
-**Reception, or how an audience responds**
+**Reception, how an audience responds**
 
 1885, US publication. The Concord library rejected the novel. Critics objected to its coarseness.  
 *Curio Class paraphrase of the First Amendment Encyclopedia.*
@@ -31,7 +31,7 @@ Watch means duty keeping lookout. Betwixt means between.
 April 4, 1885. A Hartford defense questioned whether the evidence showed libraries everywhere rejecting the book.  
 *Curio Class paraphrase of the Hartford Courant defense.*
 
-2000. A local civil rights group opposed requiring the novel in school while allowing voluntary reading. Objections included harm from racist language.  
+2000. The Pennsylvania chapter of the NAACP, a civil rights group, opposed requiring the novel in school while allowing voluntary reading. Objections included harm from racist language.  
 *Curio Class paraphrase of the Harvard Gazette report.*
 
 Date ___ Speaker ___ Object of criticism ___
