@@ -26,3 +26,7 @@ When a heading takes the place of an idea, ask what changed. Have a partner find
 ## Content notes
 
 Before paragraph 23, explain that families lost farms, children died of dust pneumonia and migrants faced prejudice in California. No reenactment or personal account is needed.
+
+Paragraph 23 mentions an insult without printing it. If someone asks for it or says it, answer, “It was an insult about where people came from. We can see the harm without using it.” Then return to the paragraph. Answer any slur about migrants or their families the same way. Never look to a student to speak for a group.
+
+The feature describes native grasses and never says whose land this was. Read the day 31 lines that name Native nations. Speak of them in the present tense all unit.
