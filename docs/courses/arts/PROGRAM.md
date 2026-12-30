@@ -113,7 +113,8 @@ and art in grade 6, then any two arts through grades 7 and 8.
   for students whose home will not do.
 - **Sing Together** is a short add-on. It is not choir, and it says so.
 - **A full credit** in one art is a first course and the second course, or two first courses. Say "in many places;
-  check yours", and make no claim about what the pair covers.
+  check yours", and make no claim about what the pair covers. Dance is the exception: Making Dances (60 hours) and
+  Choreography (30 hours) make 90 hours, so never call that pair a full credit.
 - **Optional studio days.** Each 80-lesson course lists 20 extra days of making time with no new content, which bring 60
   hours to 75. They are not counted as lessons.
 

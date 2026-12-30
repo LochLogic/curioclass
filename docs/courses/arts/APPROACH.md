@@ -123,7 +123,8 @@ same skill.
 - **Response sheet.** At most four short lines for a unit, on half a page, read after class. In K to 2 a child says it or
   points, and the teacher marks it for the watch group.
 - **The watch group.** In each lesson after the first, the teacher watches six or seven named students for the watched
-  items and marks them. A 4-lesson unit has one watched item and watches nine or ten students a lesson. The plan shows
+  items and marks them. A 6-lesson unit watches eight a lesson, because only four lessons follow the first by the check. A
+  4-lesson unit has one watched item and watches nine or ten students a lesson. The plan shows
   that every student in a class of thirty is marked on every item by the end of the check. More than 21 marks made while
   teaching one lesson is too many: cut an item. Work that can be kept is marked after class and does not count toward
   the 21.
@@ -180,8 +181,9 @@ marked "from memory", as these are until that read checks them:
   agreement, a stop signal, own space, and that anyone may say no.
 - **Dance:** room to move arms out; bare or soft-soled feet on a clean, dry floor; no jumping from heights; each dancer on
   their own weight; touch only by agreement and never required.
-- **Theater:** no weapon props, no stage fights, falls not rehearsed, props checked.
-- **Visual art:** blades used by an adult only, at every grade; high school sculpture uses scissors and guarded cutters;
+- **Theater:** no weapon props, no stage fights, no falls; props checked.
+- **Visual art:** blades used by an adult only, at every grade; in high school sculpture students use
+  scissors and only the adult uses a guarded cutter;
   no heat source below grade 6 and no kiln at any grade; clay is air-dry; no powdered clay or
   dry pigment for children, and ventilation for any dust or dye; hands washed; materials labeled
   non-toxic; nothing shared that touches a face.

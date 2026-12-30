@@ -299,5 +299,5 @@ an earlier one. If the class has not met the skill yet, the unit says what it do
   who hosts an optional dance unit teaches the dance steps in it. Units that sit side by side name each other.
 - **Media arts and computer science.** A media unit teaches the one idea of privacy or copyright it needs and names the
   computer science unit that goes deeper (computer-science:g8-attribution). It does not wait for it.
-- **All arts and social studies.** Works are taught with their time and place (bar criterion 7), using social studies'
-  sourcing habits (social-studies:ss6-paleolithic-neolithic, ss6-silk-roads-exchange).
+- **All arts and social studies.** Works are taught with their time and place (bar criterion 7). In K to 5 the arts
+  lesson gives the time and place itself. From grade 6 it uses social studies' sourcing habits (social-studies:ss6-paleolithic-neolithic, ss6-silk-roads-exchange).
