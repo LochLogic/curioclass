@@ -29,6 +29,8 @@ Water model      O (partial negative)
                H   H  (each partial positive)
 ~~~
 
+Partial means slight. The shared electrons sit closer to oxygen.
+
 Sketch two water molecules from the inset with a possible pull across the gap.
 
 ~~~

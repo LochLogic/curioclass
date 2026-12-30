@@ -43,7 +43,7 @@ from_day,to_day,what,where,minutes,error,note
 16,17,s02-R1,Warm-up,1,,Private folder return. Use unit 2 repair on day 18.
 16,17,s02-R2,Warm-up,1,,Private folder return. Use unit 2 repair on day 18.
 16,17,s01-X16a s01-X16b s01-X16c s01-X16d s01-X16e s01-X16f s01-X16g,Warm-up,1,,Return only the assigned response in the private folder with readiness on the reverse.
-17,18,s02-X17,On your own,5,,Private folder. Trace neighbors and support separately.
+17,18,s02-X17,On your own,5,,Private folder. Trace neighbors and support separately. Rewrite an untestable question.
 18,19,s02-X18a s02-X18b,Share,5,,Private folder. Use parallel molecule and processing cards.
 19,20,s02-X19,Share,5,,Private folder. Mark clock ticks.
 20,21,s02-X20,Share,5,,Private folder. Separate footprint and loss.
