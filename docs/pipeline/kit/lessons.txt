@@ -9,10 +9,14 @@ The shape of the day (where the readers' own checks fail most)
 21. A repair fixes the mistakes the exit can show, in a slot that is free. Two repairs never share one slot. The day before, the receiving day, the plan and handbacks.csv all say the same thing.
 22. When children take turns or the class rotates, multiply it out for the largest class, on every path, with the change time. If it does not fit, change the plan, not the sum.
 23. A fix goes everywhere the old wording stood: day page, student page, home page, key, section plan and ledger rows. Search for the old words, then read the fixed days once more from the top.
+73. A changed number or minute is changed in every layer at once: day, home bullets, prep_min or mark_min and its why, opener, section plan, ledger, key. Then add each total up again. Extensions the plan promises stand on the day with their own minutes.
+74. The 45 minute version cuts blocks, so it also says which steps go. Add the timed steps inside every shortened block and make them fit it. A line drawn before class or copied from the board often saves the two minutes.
+75. A page is for a teacher in a school. Never write "ask the lead" or "confirm with the lead" on a day, opener or plan. Say what to arrange, or settle it in the unit plan first.
 47. Before you move or cut a line, ask what it carried: feedback a child was promised, a repair, a sheet, a check. Give each one a new place with its own minutes, or keep the line. Most new faults in a second read come from an edit that dropped a promise made on another day.
 42. Mend the piece itself. A new direction that works around a faulty sheet, map or question is not a fix.
 24. The short lesson is a real plan. When it gives a part fewer minutes, it says what is left out inside that part and how the minutes that remain are split. "Eight minutes together" with ten minutes of steps still in it is a hard fault. Never cut the check of every child, the time alone or the return of a paper.
 25. When the teacher works with a few, the page gives everyone else a task that lasts the whole time, with nothing new to hand out. "Others match the two pictures" for five minutes is a hard fault. So is a coaching minute at the start of class with no task for the rest.
+70. "Justify your answer", "defend a step" and "explain why it was right" are not a task for students who got it right. Give them a changed case to solve and a way to check it. A timed reread needs a task too: say what to find or mark.
 26. The student word limit in DEFAULTS.md covers everything one student must read alone that day, added together: the student page, every sheet, slip and question. Text the teacher reads aloud to everyone does not count, when the page says so and the minutes hold it. The lesson check counts the student page alone, so do the sum yourself for the longest path, with words() in scripts/lesson.py. Over the limit, first cut directions said twice, then split the day into two lessons. Never raise the limit, and never cut a source, a caution or a scored prompt.
 27. A paper handed back has its own minutes: opening the folder, one short cue the child can use alone (a picture for young children) and time to act on it. "Return the tickets as they get their folders" with no minutes is a hard fault. When the class has thirty, say how the papers reach them, such as already in the folders.
 28. A care note a teacher needs (a loss, a people, a faith, food, money at home) stands on the opener or the day page. A note in a hidden comment, a source file or the plan reaches nobody.
@@ -22,8 +26,10 @@ The shape of the day (where the readers' own checks fail most)
 35. A plan for many misses needs its partner: say what the teacher does when only a few miss it.
 48. Say "more than a third of the class", not a head count, so the plan works for a class of twelve and a class of thirty.
 49. Cutting, folding, tearing and labeling a sheet are finished before the exit starts. The exit's minutes are for thinking and answering.
+71. Before every exit, name what is closed or covered: notebooks, folders, the class chart, the board, the posted procedure. If an open page holds what the ticket asks for, the ticket shows nothing.
 43. Say how the teacher sees every paper, with seconds for each look and time for students to write first. Reading full answers from thirty students in one minute is a hard fault. Ask for one large word or mark to hold up, or walk the rows and look for one thing.
 44. A repair covers every kind of miss the exit can show, in every lettered part. A student who misses the repair too gets a second try on a named day with its own minutes.
+76. When a repair says "if more than a third missed it, stop the class", count nearly and not yet together, and say so on the page. Otherwise a class that is half nearly never gets the repair.
 36. Practice for the whole class at once uses only moves that are safe on every child's spot. A jump, a throw or a mat move needs its own landing, space or mat for each child doing it at that moment, at the exit too.
 37. List every paper and supply the day touches: a sheet from an earlier day, what attaches it, what it goes into. One per child when each child needs it. A paper that changes hands carries its owner's number.
 45. Anything that must be grown, dried, ordered or set out ahead has a line on the day the teacher starts it. A note on the day it is used comes too late.
@@ -60,6 +66,7 @@ Keys
 67. Print a sheet and count its sides before writing the print line. A sheet that spills onto a second side can't be backed with the student page. Shorten it or change the print line. Never let a table split across a fold or panel.
 68. Partners who check each other's work get the right answers at a named minute, on the short day too, and only after both have written. A page calls a sheet by its printed title, never by its file name.
 69. Add up the home bullets in full: reading, making, each separate check and the talk after. Give measuring, tracing, cutting and writing their own minutes, in class and at home. Card making and setup count as prep, not as part of a one-minute step.
+72. Every written answer has room for the answer in the key. Write that answer on the printed line or box at a child's hand size. A one-line space for an "explain" question, or a table cell too narrow for its key, is a hard fault.
 57. In items.csv the steps cell says "Needed for has it:" and lists only what the question asks for. Anything true but unasked goes after "| Extra, never required:". A copy of the model answer is not a key.
 
 Minutes and marking
@@ -69,6 +76,7 @@ Minutes and marking
 63. Give back at most one retry inside independent work each day, at a named minute, and say how the strip reaches the student. Never stack retries in minutes six, seven and eight. The day's main task keeps at least two thirds of the block. A scan of the room lasts no longer than the class has work to do: give a two-part question before a scan over 60 seconds.
 11. Every collected paper comes back on a named day, before the student is scored on the same skill again. The day that hands it back says so on its own page.
 12. A student who still owes a paper has a named place and time to finish it, and does not see the answers first. The time on the day page matches the plan.
+77. Do not shrink or pad marking to look right. Fifteen seconds is for a one word answer. Copying marks to a cue slip is marking time. If mark_min passes 360, count it again before you write it.
 
 Facts and people
 13. A claim is no stronger than its source, and the source is the page that was opened. If the page does not say it, cut it or say less.
@@ -76,6 +84,8 @@ Facts and people
 15. A faith or people is spoken of as living today, in words its members would accept. Nothing sacred is acted out, copied as a craft or left out of the teacher's hands unread.
 16. A sensitive choice the plan does not settle goes to the lead, with the safer option on the page.
 62. Never tell a child to keep a story, worry, feeling or experience private or to themselves, on a page, in a spoken line or in a family note. Say they do not have to tell it here and can always tell a grown-up they trust. When the teacher stops to hear one child alone, name the work the rest of the class does within sight.
+78. A section on slavery, killing, persecution or conquest has content notes in its opener: warn before the reading, let anyone pause or write later, never look to a student to speak for a people, and stop a slur at once and check privately with anyone it hurt. Name who did the harm, and let the people harmed speak in the sources.
+79. Every PE day says what to do if a child is hurt, dizzy or breathless: stop everyone, stay close, send for the nurse, follow the child's plan. It gives a rolling or seated version for the same marks and a named task for children who wait.
 
 Files
 17. Before using a script from an earlier job, read what it writes. Your last message lists every file you changed, and any outside your job is named first.
