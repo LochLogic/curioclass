@@ -7,7 +7,7 @@ credit: Curio Class summaries and credits on sheet
 ---
 # What does each explanation predict?
 
-<style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
+<style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%} .student table {table-layout:fixed} .student td {height:.62in} .student th:nth-child(1) {width:17%} .student th:nth-child(2), .student th:nth-child(3) {width:25%}</style>
 
 **Arguments | Curio Class pairs each explanation with a historical challenge.**
 
@@ -38,4 +38,4 @@ Mark the monetary choice.
 
 **After the mark** | What would you measure before and after Britain left gold? What comparison would strengthen the test, and what other policy might affect the result? Write in your notebook.
 
-Written next step __________________
+Written next step __________________________________________________

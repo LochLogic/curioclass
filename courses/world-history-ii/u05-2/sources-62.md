@@ -30,7 +30,7 @@ Hetzel, 2002, table 2, selected to trace Germany’s downturn. Wholesale prices,
 | Wholesale | 2,785 | 19,385 | 725.7 billion |
 | Cost of living | 1,120 | 7,650 | 657 billion |
 
-Both lines use logarithmic scales. Through June 1922 the left ticks read 1, 10, 100. For 1923 use the right ticks, 1, 1,000, one million, one billion, one trillion.
+On a log scale equal steps multiply by equal factors. To sketch 1923, space ticks evenly at 1, 1,000, one million, one billion and one trillion.
 
 Trace each later trend separately. Which changed direction? __________________
 
