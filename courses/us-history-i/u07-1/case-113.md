@@ -10,11 +10,11 @@ credit: Curio Class. Sources credited in the text and course source list.
 Invented for practice.
 
     Foundry                  Ward office
-    ~ ~ ~                       Fuel
+     ~ ~ ~                       Fuel
       | |                     available
-    __| |____                 ________
-    | Hiring |               |        |
-    ========= Street =================
+    +-+ +-----+              +---------+
+    | Hiring  |              |         |
+    ============= Street ===============
     Household → Household → Household → Household
                                   Room available
 

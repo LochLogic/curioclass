@@ -13,7 +13,7 @@ Lewis Hine for the National Child Labor Committee. Mrs. Palontona and her daught
 
 US public domain photograph. Caption paraphrased.
 
-**Exposure.** US State Department history of Pittsburgh, summarized. Steel mills along the rivers burned coal. The air carried residue beyond the workplace. People could arrive at work with dirty clothing.
+**Exposure.** US State Department history of Pittsburgh, summarized. Steel mills along the rivers burned coal. The air carried soot beyond the workplace. In the 1950s it still dirtied shirts on the way to the office.
 
 **Ward account.** In his book published in 1905, journalist William Riordon described a New York party organizer finding lodging for families displaced by fire. Industrial America also describes corruption and public improvements. A ward is a city district.
 
