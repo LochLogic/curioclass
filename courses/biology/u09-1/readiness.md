@@ -22,4 +22,4 @@ Use your original day 123 work. Keep your two findings separate.
 
 ## Teacher
 
-Give once on day 123, five minutes each. After the day 124 hook return the findings privately. Use River contrasts for five minutes per gap. On day 125 use fresh catches and slopes for unresolved findings. Give one gap five minutes or both 150 seconds each, catches first. Students may need both. Use new records on day 127 for persistent gaps. Do not collect a second attempt.
+Give once on day 123, five minutes each. After the day 124 hook return the findings privately. Use River contrasts for five minutes per gap. Use the last five minutes of Together on day 125 for unresolved findings and again on day 127 for persistent gaps. Use each day’s fresh records. Give one gap five minutes or both 150 seconds each, catches first. Allow 100 seconds per half to compare and 50 to check. Students may need both. Peers annotate their maps. Do not collect a second attempt.
