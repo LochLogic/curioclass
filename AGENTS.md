@@ -171,8 +171,8 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   days.csv), unit plans, sections (plan and pieces), days. `scripts/chain.py status <course>` shows it. `chain.ON`
   names the subjects that run as chains: Arts and Music since 2026-12-02 (the test), and since 2026-12-08 every
   subject outside math, science, ELA and social studies (Lemay: the open issue workflow covers all work outside the
-  core four; world languages stay shelved). An arts course hangs from its band and strand of
-  data/progressions/arts.csv; any other course hangs from its grade's progression node (prog:<subject>:<grade>), or a
+  core four; world languages stay shelved). An arts course hangs from the rows placed in
+  it (data/progressions/arts-courses.csv, from arts.csv; the arts were rebuilt 2026-12-29, docs/courses/arts/PROGRAM.md); any other course hangs from its grade's progression node (prog:<subject>:<grade>), or a
   band node over several grades, green only while every grade in it is. Switching a subject on is the owner's call;
   Claude's final reads on file are then carried as final (`chain.py carry`). A frame or scope
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
@@ -222,8 +222,8 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   whose grade below in its family has not finished it is `chain: queued`. Every layer issue lists its "Files in
   scope". A layer issue carries `outside-ok`, so outside workers may take it (CONTRIBUTING.md), only while it is open,
   the kit is ready for its layer (`scripts/kit.py ready <subject> <layer>`) and the subject's pilot course has
-  finished that layer; otherwise the lead does it. Pilots: Music K to 2 for Arts and Music units (#658; its
-  sections and days pilot on visual arts K to 2, open to outside work, `kit.OUTSIDE_PILOTS`), library and
+  finished that layer; otherwise the lead does it. Pilots: Visual Art grade 1 for Arts and Music (since
+  2026-12-29; no arts layer is open to outside work yet), library and
   research skills K for every generic subject (computer science, health, PE, library, SEL, ELD, CTE).
 - **Kits come from profiles (Lemay, 2026-12-08).** Each subject has one row in data/kits/subjects.csv: its files,
   read slots, skeleton lines, named unitplan.py checks and pilot. `scripts/unit_skeleton.py` and `unitplan.py` read

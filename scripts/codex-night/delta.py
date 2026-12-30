@@ -113,7 +113,11 @@ def plan(line, files, reports, skip_tag=None):
         head = new[0]
         if 'skill_id' not in head or 'grade' not in head:
             return None, 'unexpected columns in %s' % path
-        si, gi = head.index('skill_id'), head.index('grade')
+        col, _, val = grade.rpartition('=')           # x.csv#5 is a grade; arts.csv#strand=mu is a whole strand
+        col, grade = col or 'grade', val
+        if col not in head:
+            return None, 'unexpected columns in %s' % path
+        si, gi = head.index('skill_id'), head.index(col)
         for r in new[1:]:
             if len(r) > si:
                 whole_new[r[si]] = (path, head, r)
@@ -123,8 +127,8 @@ def plan(line, files, reports, skip_tag=None):
                 if len(r) > oh.index('skill_id'):
                     whole_old[r[oh.index('skill_id')]] = (path, oh, r)
         mine = [r for r in new[1:] if len(r) > gi and r[gi].strip() == grade]
-        olds = {r[oh.index('skill_id')]: r for r in old[1:] if 'grade' in oh and len(r) > oh.index('grade')
-                and r[oh.index('grade')].strip() == grade} if old else {}
+        olds = {r[oh.index('skill_id')]: r for r in old[1:] if col in oh and len(r) > oh.index(col)
+                and r[oh.index(col)].strip() == grade} if old else {}
         total += sum(len(_words(r)) for r in mine)
         for r in mine:
             o = olds.pop(r[si], None)
