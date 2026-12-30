@@ -12,7 +12,7 @@ Send the family note on day 17. Place the revised transfer packet, assigned resp
 
 A drop boundary tells us where liquid is visible. A proposed pull is an explanation. Keep both columns on the board. In a closed vessel escape and return can balance while molecules continue moving. Use the same temperature for vapor comparisons and the same pressure for boiling comparisons.
 
-On day 18 use the teacher readiness key, Day 16 folder insert and Intact particle cards. Spend five minutes tracing and restoring the water account, then five on A, B and C. Check every boundary and address splits before releasing the solid comparison. During the vessel scan allow one minute for inset corrections, one for the trial graph alone and 30 seconds for the wall example. Students open their folders for the day 17 cue in the first independent minute. Withhold the solved coin until everyone has marked two pulls and an uncertainty. Use the final five independent minutes to check and retry.
+On day 18 use the teacher readiness key, Day 16 folder insert and Intact particle cards. Spend five minutes tracing and restoring the water account, then five on A, B and C. Check every boundary and address splits before releasing the solid comparison. During the vessel scan allow one minute for inset corrections, one for the trial graph alone and 30 seconds for the wall example. Students open folders for the day 17 cue in minute one of independent work. Withhold the solved coin until everyone marks two pulls and an uncertainty. Check in minute six, then retry or refine for three. In minute ten everyone independently labels evidence for one pull and circles an uncertainty on their model. Tile students first correct labels against the key. Update the class sketch while students file papers.
 
 ## Paper masters
 
@@ -29,11 +29,14 @@ Two intact waters      H(partial +) ··· O(partial −)
                        facing regions attract
 Before                 glucose + oxygen       C6 H12 O18
 After                  carbon dioxide + water C6 H12 O18
+
+Glucose fragment       …C–C…   Other atoms and bonds omitted.
+Carbon dioxide         O=C=O
 ~~~
 
-Point to carbon joined to carbon in glucose and to oxygen in O=C=O. New connections can change how molecules interact. On the trial graph follow trials 1, 2 and 3 to 20, 30 and 20 seconds. The change is visible. Its cause is unknown.
+Point out carbon’s different neighbors. New connections can change how molecules interact. Follow trials 1, 2 and 3 to 20, 30 and 20 seconds. The graph shows variation. Its cause is unknown.
 
-Read the card prompts and check lines aloud at each release. In the last two minutes of Two cuts, show the counts for a minute, then have students correct one comparison or confirm both. Close with the grain example while students check. For home use, send just the board comparisons, including the trial graph extract, with the student's papers. Keep answers with the adult until after each attempt.
+Read the card prompts and check lines aloud at each release. In the last two minutes of Two cuts, show the counts for a minute, then have students correct one comparison or confirm both. Close with the grain example while students check. Send the full board comparison home, including both structures and the trial graph extract. Keep answers with the adult until after each attempt.
 
 ## Access and return
 
