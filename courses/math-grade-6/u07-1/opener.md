@@ -7,11 +7,11 @@ credit: ours
 ---
 # Which side of zero?
 
-Send the family note home. Before mixed practice ask what a number less than zero means. Use the thermometer even if science comes later. Zero sets the reference. Keep units equal. Fold or flip a tracing to match points equally far on opposite sides of zero. Turning clockwise takes up to right. Give everyone paper and a pencil, plus two scraps on day 123. Use folded edges as rulers, thin scrap for tracing, dots for counters and shapes for colors. Offer enlargements or a neutral scribe. Students choose their marks and may pass publicly. No speed scoring.
+Send the family note home. Before mixed practice ask what a number less than zero means. Use the thermometer even if science comes later. Zero sets the reference. Keep units equal. Fold or flip a tracing to match points equally far on opposite sides of zero. Turning clockwise takes up to right. Give everyone paper and a pencil, plus three scraps on day 123. Use folded edges as rulers, thin scrap for tracing, dots for counters and shapes for colors. Offer enlargements or a neutral scribe. Students choose their marks and may pass publicly. No speed scoring.
 
 Show each answer on paper. Scan every thermometer at the hook and every Together response. Recheck corrections. Prefile slips privately. In the first mixed minute give 15 seconds to open folders and act on cues, then 45 to solve. Model and revise for 30 seconds each. For algorithms give 90 seconds to work, 60 to model and 30 to correct against the display. Day 120 splits the model across Warm-up and Teach, then gives each decimal retrieval two minutes including a class check.
 
-In the first five independent minutes coach the largest group, or everyone if more than a third missed. Give one changed try per cue. Other groups follow written cues. Without a cue, finish the first assignment and continue immediately. Verify early finishes in writing with a turned scale or finer partition. Partners get one minute each to speak or write. Drop Partners first. Attach matching inserts and clear practice before the half slips. Allow five supervised minutes for unfinished slips before feedback.
+In the first five independent minutes coach the largest group, or everyone if more than a third missed. Nearly and not yet both count as misses. Give one changed try per cue. Other groups follow written cues. Without a cue, finish the first assignment and continue immediately. Verify early finishes in writing with a turned scale or finer partition. Partners get one minute each to speak or write. Drop Partners first. Attach matching inserts and clear practice before the half slips. Allow five supervised minutes for unfinished slips before feedback.
 
 ## What to look for
 
