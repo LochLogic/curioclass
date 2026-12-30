@@ -1,0 +1,39 @@
+STATUS: PASS
+Line: days math-grade-7 24
+
+I read `d024.md` in full, expanded its questions from the item ledger, followed the incoming and outgoing repairs, and checked the standard, shortened, home and combined-calendar routes. Day 24 teaches students to request missing engineering measurements, distinguish temperature rise from temperature reading, test a proportional model against every recorded row and qualify an unmeasured prediction. Both tank questions have prior instruction and require fresh evidence. The explicit engine operates in substance. I found no FIRM fault.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `courses/math-grade-7/u02-3/d024.md:57` | SOFT | engine | The teacher has a response for both few and many misses, but the Together threshold does not explicitly combine incomplete and incorrect requests. The later repair instruction does specify this convention. | Replace “If more than a third miss” with “If more than a third have incomplete or incorrect requests”. |
+| `courses/math-grade-7/u02-3/d024.md:63-65,81` | SOFT | one-adult | The one-screen instruction permits one prompt at a time. During minute four the repair group needs `s02-P24-11`, which is absent from the student page, while the other students still have their heater task. The existing notebook table and teacher's spoken direction make the work possible, but the display sequence is implicit. | Keep `s02-P24-5` displayed for the class and give the repair group `s02-P24-11` orally or on the reverse of the returned slip. Preserve the minute-five check. |
+| `courses/math-grade-7/u02-3/d024.md:98-100` | SOFT | timing | The shortened independent block leaves little margin for the coached group. On the 40-minute path, 15 minutes less three coached minutes, one retry-check minute and one filing minute leaves 10 potential solo minutes, exactly the short block's floor. The 45-minute route has 11 before its separate written synthesis. Additional whole-class explanation during the table tests could consume that margin. | State that students complete the table, row tests, prediction and path calculation independently before each brief reveal. Give the teacher feedback during the existing comparison intervals. Keep all four tasks and the five-minute repair. |
+| `courses/math-grade-7/u02-3/d024.md:110-112` | SOFT | handoff | Tomorrow names the error letters and useful cues but leaves their observable signs to the key. A teacher sorting slips directly from this page must look elsewhere to distinguish the two errors. | Write “For one-pair evidence (error C), write ‘Seek another time.’ For equal additions treated as proportional (error A), write ‘Circle the start.’” Trim an equivalent number of words elsewhere to stay within the teacher cap. |
+
+Counts: 0 FIRM, 4 SOFT  
+Day 24: 0 FIRM, 4 SOFT
+
+Data fixes for the lead: none
+
+For the layer above: none
+
+Checked / not checked:
+
+- **Goal and engine.** The day matches `days.csv:25`, `s02.md:165,229` and `u02-3.md:96-119`. Application uses the default explicit engine. The role sequence is Warm-up 5, Teach 5, Together 10, On your own 20, Partners 5 and Exit ticket 5.
+- **I1.** Lines 34-38 retrieve previously taught scale relationships. The opening allocates 60 seconds for folder return, 90 for the two products, 90 for reverse checks and scanning 30 responses at three seconds each, and 60 for acting on the cue and filing. Total 300 seconds. The 45-minute route moves the final two minutes into its main block.
+- **I2.** Lines 51-59 use the permitted `Show: jot` before exchange. Everyone writes two requests with reasons. The teacher reads 60 requests × 5 seconds = 300 seconds while students enter known values, mark gaps and plan tests. Two writing minutes, five scanning minutes, one revision minute and two simultaneous exchange minutes total ten. The teacher has individual and whole-class responses.
+- **I3.** Lines 61-67 allocate 5 + 3 + 3 + 4 + 3 + 2 = 20 minutes. The repair group comes from exit 23 and uses a fresh equation. Other students reconstruct and check the heater table. The coached group rejoins for the full row tests. Even excluding three coached minutes and the minute-five check, the standard route has 16 potential independent minutes against the 13-minute floor. The final scale item is genuine unit 1 retrieval despite its current-unit item ID.
+- **I4.** Lines 69-77 close notebooks, folders and envelopes, clear scrap, cover displays and name the folded slips before the exit. The first part takes 30 seconds to start plus 90 seconds for completion and scanning, followed by 180 seconds for the verdict including 30 seconds for collection. Total 300 seconds. Lines 108-112 direct the next day's marking and return.
+- **Incoming handoff.** `d023.md:101-105`, `handbacks.csv:31,85` and `d024.md:36-38,63` agree on the returned rule slip, private cue, five-minute comparison and fresh retry. The retry's two positive quotients are 11 and 9.5.
+- **Outgoing handoff.** `handbacks.csv:32-33,86-87` and `d025.md:36,56` carry both tank parts into one opening and one shared repair. The fresh record uses an initial 8 liters and positive quotients 7 and 6. Both error letters have a repair route.
+- **`s02-X24a`.** Lines 44-49 and 53-59 teach why a baseline, elapsed times and comparable conditions matter. The two heater cards and `s02-P24-3` and `s02-P24-4` require students to identify missing information. I searched the teacher and student pages, cards, opener, earlier unit cases and combined-calendar practice. None supplies the answer to this tank request. `tank.md:24-31,35-42` places the further readings behind the fold. The key accepts other meaningful measurement requests.
+- **`s02-X24b`.** `d017.md:47`, `d023.md:44-46` and `d024.md:63-67` teach the coefficient, the zero-input test and comparisons across positive inputs. The new record fails because 4 liters remain at zero minutes, and independently because 12/3 and 20/6 differ. Either reason earns the verdict. The teacher model, heater record, retry and retained materials do not supply that verdict for this tank. The earlier `(3,12)` pair in exit 20 does not determine either answer.
+- **Combined-calendar practice.** The independent site and cart questions draw on the length and area teaching in `d005.md:51,59`, the scale work in `d006.md:45,63` and the rate and coefficient teaching in `d017.md:41-47`. `opener.md:26-28` uses other values before the practice and reveals the results afterward. The five-minute tank exit remains separate.
+- **Preparation and marking.** Preparation totals 4 + 3 + 3 = 10 minutes. Marking budgets 30 × 20 seconds = 600 seconds including the cue and filing. The combined day adds eight preparation and ten marking minutes. The ordinary marking budget is tight but no arithmetic proves it impossible. The home route totals 5 + 5 + 10 + 15 + 5 = 40 minutes.
+- **Reading and safety.** The lesson checker counted 743 teacher words, 226 student-page words and 132 home words. I also inspected the heater cards, repair prompt and ticket text for the longer reading paths. The combined route reads the additional pair and model directions aloud. Work stays on paper, with no heating, water trials or household disclosure.
+- **Mechanical checks.** Both day-shape reports returned zero engine mismatches. The aggregate earlier-unit-item note is report-only. `frame.py check math-grade-7` returned zero failures.
+- **Sandbox limitation.** The filtered `lesson.py check` stopped because no writable temporary directory was available. Its in-memory `check_day` and `new_day_gates` checks returned no failures for day 24. Physical print pagination, classroom timing and student performance were not tested.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:math-grade-7:24": {"courses/math-grade-7/u02-3/d024.md": "ef62ae2fd9f4f272"}} -->

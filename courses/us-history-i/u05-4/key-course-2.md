@@ -30,7 +30,7 @@ Mark all eight. On day 93 allow about thirty seconds each for one, two and five,
 
 Parliament sought defense revenue. A colonial opponent could reject a tax imposed without elected representatives there, whatever the cost. The Crown could discipline traders by revoking licenses. A colonial trader could enter without a fee. I infer that the Seneca Nation might question who could regulate trade partners on its lands.
 
-Explain the defense purpose and a grounded colonial objection. Connect the license to royal leverage, a trader’s opportunity and a clearly inferred Seneca Nation interest. Accept other grounded inferences.
+Explain that Parliament sought money for war debt or defense costs, and give a grounded colonial objection. Connect the license to royal leverage, a trader’s opportunity and a clearly inferred Seneca Nation interest. Accept other grounded inferences.
 
 If a student writes “The license was free, so the Seneca Nation approved it.” use this cue. Separate the issuing government’s rule from evidence about the nation’s position.
 
@@ -54,7 +54,7 @@ If a student writes “He let every state decide federal tariffs because he back
 
 Cotton demand drove Southern expansion. Enslavers forced people south through domestic sales and held children born into slavery. Cuban sugar and Brazilian coffee demand fueled forced Atlantic crossings. A Northern mill could earn from cloth made with cotton grown by enslaved people. A lending bank could collect interest from an enslaver. Insurers could collect premiums above claims and costs. A map of ports alone hides these ties.
 
-Connect cotton, sugar and coffee to regional demand and coercion. Contrast domestic forced movement with Atlantic trafficking. Explain three routes to gain beyond a landing port. Optional detail, births under hereditary slavery.
+Connect a crop to demand in each place. Cotton, sugar and coffee are taught, and sugar also fits Brazil. Tell how enslavers obtained forced labor: domestic sales or births in the South, Atlantic trafficking to Cuba and Brazil. Explain three routes to gain beyond a landing port.
 
 If a student writes “Only the ports could profit because only they received ships.” use this cue. Follow forced movement separately from the returns on cotton and finance.
 
@@ -84,7 +84,7 @@ If a student writes “The governor wrote all three records. I would ask if he w
 
 ### 8. Critique [[C2-E8]]
 
-Garrison convincingly presents removal as a struggle over governing power. The treaty’s boundary and its rule for intruders give substance to the Cherokee claim, but US protection complicates a claim of complete independence. The constitution asserts jurisdiction, showing Cherokee officials exercised a power they claimed. Together these records help explain why Georgia’s move threatened a government as well as homes. I checked that link against Gilmer, who claimed state laws applied and Cherokee laws had no effect. He shows the challenge, not its acceptance. These passages alone cannot establish how federal troops carried out expulsion.
+Garrison convincingly presents removal as a struggle over governing power. The treaty’s boundary and its rule for intruders give substance to the Cherokee claim, but US protection complicates a claim of complete independence. The constitution asserts jurisdiction, showing that Cherokee delegates wrote the claim into their own law. Together these records help explain why Georgia’s move threatened a government as well as homes. I checked that link against Gilmer, who claimed state laws applied and Cherokee laws had no effect. He shows the challenge, not its acceptance. These passages alone cannot establish how federal troops carried out expulsion.
 
 Judge how the account joins claims and evidence. Explain the contribution of each earlier record and test that reasoning with the additional proclamation, keeping its role distinct. Accept another supported judgment.
 
@@ -132,7 +132,7 @@ Weigh the timing against prior pressure to judge the sole-cause claim. Accept a 
 
 Racial segregation. Legal freedom did not stop the state from separating children by race and limiting access.
 
-Identify segregation and explain the restriction after slavery.
+Identify segregation and explain that the law still separated children by race after slavery ended.
 
 **Community school** [[s06-R2]]
 

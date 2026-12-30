@@ -8,6 +8,8 @@ credit: ours
 
 # Ranked comparison | Invented for practice
 
+Detachable Version log page. Log number ___ . Keep the original ranking and advice on this page.
+
 | Evidence | My first run | Staggered | Longer hold |
 |---|---|---|---|
 | Upkeep included | ___ | ___ | ___ |
