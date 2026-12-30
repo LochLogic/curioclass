@@ -813,7 +813,7 @@ s08-X112,Portugal simply bought Ceuta.,,,R,Mexico to Philippines | Spanish conqu
 s08-X112,Captains alone sought power.,,,S,Mexico to Philippines | Spanish conquest and conversion | Portuguese military seizure and contrasting setting
 s08-X113,Everyone earned more.,,,C,both branches | possible field change linked to markets | limit
 s08-X113,Lines measure the new fields.,,,P,both branches | possible field change linked to markets | limit
-s08-P114,Attendance proves free acceptance.,,,J,imposed teaching | supported response | consent limit
+s08-P114,Attendance proves free acceptance.,,,J,"supported effect of colonial power on teaching, including expansion, control or displacement | supported community response | consent limit"
 s08-X114,Illness explains the entire loss.,,,D,illness and care | war and tribute interacting with scarcity or care to deepen losses
 s08-X115,Native peoples disappeared.,,,K,dated Pueblo action and consequence | present Taíno decision | revised claim
 s08-X115,Both communities had identical histories.,,,G,dated Pueblo action and consequence | present Taíno decision | revised claim
@@ -865,20 +865,20 @@ s08-P112-3,Only the sailors had a stake.,,,S,Westward route and a later American
 s08-P112-4,The capital shows that faith had no role.,,,T,Mexico to the Philippines | rule and conversion supported with both notes | any defensible limit tied to the evidence.
 s08-P113-1,The dots show the volume of trade.,,,P,Western atlantic location and relative spans.
 s08-P113-2,Everyone must have welcomed the mission.,,,J,Royal force and a religious aim without assuming agreement.
-s08-P113-3,Every transfer follows the same arrow.,,,x,Correct directions and a distinct disease symbol.
-s08-P113-4,An ocean line alone shows the number of fields.,,,P,Pasture and planting connected to decisions about land.
-s08-P114-1,The smaller kingdom freely offers a gift.,,,I,Who can impose payment.
+s08-P113-3,Every transfer follows the same arrow.,,,x,"All directions and a separate symbol because smallpox is a disease, unlike crops and livestock."
+s08-P113-4,An ocean line alone shows the number of fields.,,,P,change on each shore | explain pasture with forage | explain planting with space for cassava
+s08-P114-1,Vale controls the tribute because Vale sends it.,,,I,Reed | connects possession of the seal to sole authority over the amount
 s08-P114-2,The canal benefited every user equally.,,,C,A field decision and unequal effects.
-s08-P114-3,Taking turns made the work voluntary.,,,I,Colonial compulsion in both and rotation in the draft.
-s08-P114-4,The two notes are independent eyewitness reports.,,,G,One reconstruction and distinct actors.
-s08-P115-1,The visitor knew every speaker’s motives.,,,G,An observed event bounded by arrival.
-s08-P115-2,Fever alone matters and everyone chose the lessons.,,,D,Two interacting pressures and a limit on consent.
+s08-P114-3,Taking turns made the work voluntary.,,,I,both compulsory relationships | who serves when | why turns do not establish choice
+s08-P114-4,The school and graduate details are independent eyewitness reports.,,,G,one reporter and distinct actors | common source limits corroboration | plant book makers and reach of both sources
+s08-P115-1,The visitor heard the entire discussion.,,,G,vote witnessed | discussion missed
+s08-P115-2,Fever alone matters.,,,D,Trace how the closed road and illness interact.
 s08-P115-3,The museum speaks for all Caribbean peoples.,,,G,A community voice distinguished from museum framing.
 s08-P115-4,Both organizations replaced their languages with Spanish.,,,K,Two attributed choices and the continuity each supports.
 s08-P116-1,Every traveler went the entire distance.,,,x,A genuine gap in route evidence.
-s08-P116-2,It speaks for all councils everywhere.,,,G,A limit by maker and time.
-s08-P116-3,Both places are the same mine in Mexico.,,,E,Andean location and chronological limit.
-s08-P116-4,Every shipment first had to cross Spain.,,,L,Intermediaries and both exchange directions with a cargo limit.
+s08-P116-2,It speaks for all councils everywhere.,,,G,council and recorded March proceedings | defensible limit
+s08-P116-3,Both places are the same mine in Mexico.,,,E,Andean match in Bolivia with reason | chronological limit using both dates
+s08-P116-4,Every shipment first had to cross Spain.,,,L,local supply and merchant links | silver to Asia and Chinese goods back through Manila and Acapulco | limits for one shipment and specific linking evidence
 s08-P117-1,The mine was in Mexico and all trade crossed Spain.,,,E,Distinct locations and a possible field decision with the pacific link.
 s08-P117-2,Both counts end with this unit.,,,F,Extended time span and an exclusion before boarding.
 s08-P117-3,Afonso opposed all enslavement and everyone else freely joined.,,,I,Caribbean branch and organized force tied to demand with distinct kongo roles.
@@ -925,3 +925,8 @@ s08-P111-6,Both writers were addressing the families expelled in 1609.,,,G,Use e
 s08-P111-7,Everyone affected freely chose what the ruler ordered.,,,I,Distinguish the issuing authority’s decision from evidence of consent.
 s08-P110-6,The Taíno account tells us what each trader charged.,,,x,One omission from each sketch | the gap the account helps fill | one thing still unknown.
 s08-P112-6,"The leaders helped, so everyone in Manila agreed.",,,J,One gap in each note about local responses | a record that could help fill one gap.
+s08-P113-5,More sales prove more land was planted.,,,P,market evidence | evidence of land area over time
+s08-P114-5,Vale chose to send a gift.,,,I,original payment | reversed payment | new authority over amount
+s08-P115-5,The visitor could know everyone’s motives.,,,G,original boundary | added discussion | remaining limit
+s08-P116-5,The line proves who traveled and what they carried.,,,P,two gaps | evidence for each | bounded connection
+s08-P115-2,Everyone chose the lessons.,,,J,Distinguish attendance under an order from free choice.
