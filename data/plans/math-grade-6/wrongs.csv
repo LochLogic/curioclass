@@ -1455,7 +1455,7 @@ s07-P127-2,49.612.,,,x,Check the given units and repeat the step independently.
 s07-P127-3,p > 14.5.,,,G,Test one value on each side.
 s07-P127-4,-24.5 units.,,,D,Measure the segment in positive units.
 s07-P127-5,The negative point is nearer because it is smaller.,,,E,Separate order from distance.
-s07-P127-6,It fails because it is left of the boundary.,,,G,Test one value on each side.
+s07-P127-6,Allow 18.5 even though it lies above the limit.,,,G,Test one value on each side.
 s07-P127-7,A filled circle at -8.2.,,,F,Test the boundary for equality.
 s07-P127-8,p < 26.,,,G,Test one value on each side.
 s07-P127-9,Equality satisfies either rule.,,,F,Test the boundary for equality.
@@ -1470,12 +1470,12 @@ s07-P128-7,Keep only the integer dots.,,,H,Find a fractional point in a gap.
 s07-P128-8,Choose -6 as a solution.,,,G,Test one value on each side.
 s07-P128-9,No point fits between consecutive integers.,,,H,Find a fractional point in a gap.
 s07-P128-10,Consecutive integers have no other solution between them.,,,H,Find a fractional point in a gap.
-s07-P129-1,55 to 19.,,,x,Check the given units and repeat the step independently.
+s07-P129-1,55 measures of lime and 19 of water.,,,x,Check the given units and repeat the step independently.
 s07-P129-2,264.,,,x,Check the given units and repeat the step independently.
 s07-P129-3,Begin at 18.,,,R,Check whether equality works.
 s07-P129-4,Include the endpoint.,,,F,Test the boundary for equality.
 s07-P129-5,"No whole number fits, so there is no solution.",,,H,Find a fractional point in a gap.
-s07-P129-6,Allow 17.5 tokens.,,,S,Name the possible quantities first.
+s07-P129-6,Allow 29.5 tiles.,,,S,Name the possible quantities first.
 s07-P129-7,Leave -11.4 open.,,,R,Check whether equality works.
 s07-P129-8,Both graphs need only whole numbers.,,,H,Find a fractional point in a gap.
 s07-P129-9,Both must advance by whole units.,,,S,Name the possible quantities first.
@@ -1510,3 +1510,34 @@ s07-P126-12,Mark -41 dollars.,,,A,Trace the direction from the reference before 
 s07-P125-13,-12.75 units.,,,D,Measure the segment in positive units.
 s07-P126-13,-26.5 units.,,,D,Measure the segment in positive units.
 s07-P126-14,The left point has the shorter span.,,,E,Separate order from distance.
+s07-P127-11,Try only a larger value.,,,F,Substitute the boundary.
+s07-P127-12,Close the point at 4.35.,,,F,Substitute the boundary.
+s07-P128-11,Only whole numbers above 7.35 work.,,,H,Insert a fractional solution.
+s07-P128-12,Use 8.35 for u > 8.35.,,,F,Substitute the boundary.
+s07-P129-10,Allow 24.5 weights.,,,S,Name possible values first.
+s07-P131-31,+35 meters.,,,A,Start at the reference and trace direction.
+s07-P131-32,End at +9.6.,,,B,Trace both reflections.
+s07-P131-33,No point stays fixed.,,,P,Check the point on the crease.
+s07-P131-34,-8.1 is higher.,,,C,Read positions in increasing order.
+s07-P131-35,-5.8 > -5.65.,,,C,Read positions in increasing order.
+s07-P132-31,-38.5 units.,,,D,Count positive lengths from zero.
+s07-P132-32,The -39 balance means more debt.,,,E,Separate position from debt size.
+s07-P132-33,16.2 qualifies.,,,F,Substitute the boundary.
+s07-P132-34,Only -15 works.,,,G,Test one value on each side.
+s07-P132-35,Show only integers.,,,H,Insert a fractional solution.
+s07-P132-36,Shade left from 9.35.,,,G,Test one value on each side.
+s07-P129-11,Fill 18.75.,,,F,Substitute the boundary.
+s07-P129-12,Shade right.,,,G,Test one value on each side.
+s07-P131-41,Include 11.7.,,,F,Substitute the boundary.
+s07-P131-42,Only whole numbers work.,,,H,Insert a fractional solution.
+s07-P132-41,Leave 22.6 open.,,,R,Test equality at the stated limit.
+s07-P132-42,"Yes, since 17.4 is below 18.",,,S,Name possible values first.
+s07-P133-41,+63 meters.,,,A,Start at the reference and trace direction.
+s07-P133-42,Finish at +8.65.,,,B,Trace both reflections.
+s07-P133-43,Neither point stays fixed so there is no fixed point.,,,P,Check the point on the crease.
+s07-P133-44,-7.85 is farther right.,,,C,Read positions in increasing order.
+s07-P134-41,-42.75 units.,,,D,Count positive lengths from zero.
+s07-P134-42,The 47-dollar debt is larger.,,,E,Separate position from debt size.
+s07-P134-43,Close 25.8.,,,F,Substitute the boundary.
+s07-P134-44,Shade right.,,,G,Test one value on each side.
+s07-P134-45,Only integer dots work.,,,H,Insert a fractional solution.
