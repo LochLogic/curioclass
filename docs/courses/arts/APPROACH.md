@@ -128,7 +128,7 @@ look-for only, for every student, in lesson 1 or on the first practice day, befo
 ## Scoring creative work (unit field 5)
 
 - **Watched items.** At most one in a 4-lesson unit, two in 6 lessons and three in 7 to 9. Four only where five or fewer
-  students are watched a lesson. Each names one skill and has its look-fors, scored met, partly or not yet.
+  students are watched a lesson. The safe start, marked by the shorter list of names, is not counted. Each names one skill and has its look-fors, scored met, partly or not yet.
   The item says what is looked at and what the student does.
 - **Response sheet.** At most four short lines for a unit, on half a page, read after class. In K to 2 a child says it or
   points, and the teacher marks it for the watch group.
