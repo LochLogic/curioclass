@@ -188,13 +188,13 @@ s02-X31b,Adding decimal places improves the clock.,,,C,Use only for this claim. 
 s02-X31c,The beads attract.,,,G,Use only for this claim. Note other gaps in words.
 s02-X31c,Nuclei must touch first.,,,H,Use only for this claim. Note other gaps in words.
 s02-X31c,Every solid conducts because it contains electrons.,,,D,Use only for this claim. Note other gaps in words.
-s02-X31d,Natural resin cannot become synthetic.,,,F,Use only for this claim. Note other gaps in words.
+s02-X31d,Foam made from beet sugar cannot be synthetic.,,,F,Use only for this claim. Note other gaps in words.
 s02-X31d,All long chains spring back.,,,E,Use only for this claim. Note other gaps in words.
 s03-R1,Evaporation destroys water.,,,A,Use only for this claim. Note other gaps in words.
 s03-R2,Every rock must melt first.,,,B,Use only for this claim. Note other gaps in words.
 s02-P24,Fastest loss proves strongest attraction.,,,B,Use only for this claim. Note other gaps in words.
 s02-P26,The cores carry current down the wire.,,,x,Record moving cores descriptively. Track the fixed core and shifting electrons against site letters.
-s02-P28o,The cores travel through copper.,,,O,Use only for this claim. Note other gaps in words.
+s02-P28o,The cores travel through copper.,,,x,Record moving cores descriptively. Keep cores at their sites and trace electron travel.
 s02-P28,Matching signs attract.,,,G,Use only for this claim. Note other gaps in words.
 s02-P17-1,The patches push apart.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P17-2,One drying prediction covers all three changes.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
@@ -303,3 +303,23 @@ s02-F26-9,Core V travels to U.,,,x,Check the specific reasoning in this response
 s02-F27-8,Long chains always recover fully.,,,E,Check the specific reasoning in this response.
 s02-F27-9,Any long chain will spring back fully.,,,E,Check the specific reasoning in this response.
 s02-F27-10,The chains slide as before because their length has not changed.,,,x,Check the specific reasoning in this response.
+s02-P28-3,The negative regions attract.,,,G,Check the link in the drawing or record before interpreting a missing word.
+s02-P28-4,The broken loop matches the lit lamp.,,,x,Check the link in the drawing or record before interpreting a missing word.
+s02-P29-1,All long chains must spring back.,,,E,Check the link in the drawing or record before interpreting a missing word.
+s02-P29-2,Positive cores travel along the metal to make current.,,,x,Record the reversal descriptively. Check that cores stay near sites while electrons drift.
+s02-P29-3,Any remaining mark identifies every substance.,,,x,Check the link in the drawing or record before interpreting a missing word.
+s02-P29-4,The fastest disappearance proves the strongest attraction.,,,B,Check the link in the drawing or record before interpreting a missing word.
+s02-P31-1,The appearance of a rim is already an explanation.,,,x,Check the link in the drawing or record before interpreting a missing word.
+s02-P31-2,Matching a performance limit proves the structures are identical.,,,x,Check the link in the drawing or record before interpreting a missing word.
+s02-F31-A,X and Y separate.,,,A,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-B,The fastest loss proves the strongest attraction.,,,B,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-C,More zeros improve precision.,,,C,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-D,Every solid conducts because it has electrons.,,,D,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-E,Every long chain springs back.,,,E,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-F,Natural origin rules out synthetic materials.,,,F,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-G,The negative patches attract.,,,G,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-H,Nuclei must touch first.,,,H,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-I,The melt splits UVW into atoms.,,,I,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-J,Condensation splits RS into atoms.,,,J,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-C29,The higher boiling temperature settles it. We can ignore vapor pressure.,,,x,Ask which inference each matched pattern supports before ranking.
+s02-C31,Both melt at high temperatures so both have the same structure.,,,x,Ask which observation the two drawings would have to explain differently.

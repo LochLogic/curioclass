@@ -5,7 +5,9 @@ unit: 3.3
 version: draft, not yet taught
 credit: ours
 ---
-# The Label Committee | 2
+# 2
+
+No. ________
 
 Use the two references. Wait for your first leaf before the last question.
 
