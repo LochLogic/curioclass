@@ -3167,3 +3167,10 @@ Lemay: "please make any improvements needed for what didnt go so well."
 - **Not decided:** paying for recordings, outside readers and a classroom trial (later.csv L326).
 - Replaces, for the arts only: the band courses, the four high school levels, the pilots (Music K to 2, visual arts K to 2),
   and every earlier answer about an old arts course.
+
+## 2026-12-29: Band, orchestra and choir stay light (Lemay: "i agree to keeping them light")
+
+- **Why:** a page cannot fix a bow hold or a mouth position, tune an instrument, or hear a choir blend.
+- **What they are:** companions, not courses. Band, orchestra and choir students get about 24 practice cards a year beside
+  a director; singers also have Sing Together, 20 lessons. Lighter in scope, never in quality: the same checks apply.
+- **Drama and dance** are full courses from grade 6, and optional sets in K to 5.
