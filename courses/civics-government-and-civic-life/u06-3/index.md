@@ -15,11 +15,11 @@ Dena Lombardo, National Archives, Student Journalists Advocate for Press Freedom
 
 B • Plessy v. Ferguson (1896) 163 US 537. Brown, majority 540, 544 and 551. Harlan, dissent 559. Brown v. Board of Education (1954) 347 US 483. Warren, unanimous 486–488 and 494–495. Obergefell v. Hodges (2015) 576 US 644. Kennedy, majority 675–681. Roberts, dissent 686–688.
 
-National Archives, Brown v. Board of Education, reviewed March 18, 2024, historical introduction for the public. Segregationists resisted. Some critics also challenged the Court’s use of social research. Compare this history of reactions with the judicial text.
+National Archives, Brown v. Board of Education, reviewed March 18, 2024, historical introduction for the public. The ruling encouraged civil rights supporters. Segregationists resisted. Some critics also challenged the Court’s use of social research. Compare this history of reactions with the judicial text.
 
-C • Minersville School District v. Gobitis (1940) 310 US 586. Frankfurter, majority 595. Stone, dissent 606–607. West Virginia State Board of Education v. Barnette (1943) 319 US 624. Jackson, majority 642. Frankfurter, dissent 670.
+C • Minersville School District v. Gobitis (1940) 310 US 586. Frankfurter, majority 595. Stone, dissent 606–607. West Virginia State Board of Education v. Barnette (1943) 319 US 624. Jackson, majority 630 and 642. Frankfurter, dissent 670.
 
-Jehovah’s Witnesses, Lillian Gobitas Klose, September 8, 2014, public remembrance, family history passage. Lillian and her brother faced expulsion for declining the salute because of their faith. Their father sued. The family spelling differs from the case title.
+Jehovah’s Witnesses, Lillian Gobitas Klose, September 8, 2014, public remembrance, family history passage. Lillian and her brother were expelled for declining the salute because of their faith. Their father sued. The family spelling differs from the case title.
 
 Curio Class paraphrases. Choose a relevant account and contrast another.
 
