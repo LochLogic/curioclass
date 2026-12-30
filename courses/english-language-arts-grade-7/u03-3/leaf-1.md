@@ -5,7 +5,7 @@ unit: 3.3
 version: draft, not yet taught
 credit: ours
 ---
-# The Label Committee | 1
+# 1
 
 Use ink. Keep first responses unchanged.
 
