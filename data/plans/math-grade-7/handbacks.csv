@@ -27,10 +27,10 @@ from_day,to_day,what,where,minutes,error,note
 19,20,s02-X19,Warm-up,1,,"Return in preloaded folders with a private cue. Preserve retrieval. If nearly and not yet together exceed a third, replace five repeated minutes in Teach with the largest repair. Compare gap and product or restore strips per minute."
 20,21,s02-X20,Warm-up,1,,"Return face down inside folders. Students turn the slip over, read privately and file it before the check. Defer coaching."
 20,22,s02-X20,repair,5,,Keep five minutes on every path to compare the slip with a worked contrast. For the same need use the shared fresh attempt in the next five. For a different need correct the slip and try s02-P22-10 during the first five minutes of parallel retry instead of extra verification. Check in minute five.
-22,23,s02-X22,Warm-up,5,,"Before opening supervise absent or unfinished students for five minutes away from answers. Collect privately, mark and return before feedback. Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third."
-23,24,s02-X23,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
-24,25,s02-X24a,Warm-up,2,,Return both on one slip. Pool two and three minutes for a single retrieval and repair.
-24,25,s02-X24b,Warm-up,3,,Return both on one slip. Pool two and three minutes for a single retrieval and repair.
+22,23,s02-X22 s02-P22-7,Warm-up,5,,"Supervise unfinished slips five minutes before opening away from answers, mark and return. Open the numbered folder in minute one for both the slip and Rule retry. Use private cues during retrieval. Reserve shared repair for independent work."
+23,24,s02-X23,Warm-up,5,,Return in folders in minute one. Use private cues during retrieval. Reserve shared repair for independent work.
+24,25,s02-X24a,Warm-up,2,,"Return both parts together in minute one. Pool the opening for one return, cue and retrieval. On the combined calendar return both slips at the next meeting. Use private cues during retrieval. Reserve shared repair for independent work."
+24,25,s02-X24b,Warm-up,3,,"Return both parts together in minute one. Pool the opening for one return, cue and retrieval. On the combined calendar return both slips at the next meeting. Use private cues during retrieval. Reserve shared repair for independent work."
 25,26,s02-X25a,Warm-up,2,,Return both on one slip. Pool two and three minutes for a single retrieval and repair.
 25,26,s02-X25a,On your own,3,,Use the split card in minutes 1 to 5. Combine both slots for one need.
 25,26,s02-X25b,Warm-up,3,,Return both on one slip. Pool two and three minutes for a single retrieval and repair.
@@ -81,3 +81,7 @@ from_day,to_day,what,where,minutes,error,note
 18,19,s02-X18,On your own,5,,First five minutes on all paths. Help the largest remaining group start one independent retry. s02-P19-7 for B replaces extra loom tables. Check in minute five.
 19,20,s02-X19,On your own,5,,"Help the largest remaining group start one independent retry. For A or B use s02-P20-9 in place of extra tables. Work on (5,65) in minutes and strips for two minutes, add rows 8 and 11 in two and check in minute five on all paths."
 21,22,s02-P21-1,Warm-up,2,,Return both numbered scraps with Two directions and Private feedback. Trace both doubled sides on the retrieval scrap during the factor check.
+22,23,s02-X22,On your own,5,B,"Minutes 1 to 5, whole class if more than a third miss, otherwise the group. Trace the dispenser unit pair before sorting. Replace extra inputs with s02-P23-10. Check in minute five."
+23,24,s02-X23,On your own,5,A,"Minutes 1 to 5, whole class if more than a third miss, otherwise the group. Compare rule quotients. Replace repeated checks with s02-P24-11. Keep all heater rows. Check in minute five."
+24,25,s02-X24a,On your own,2,C,"Minutes 1 to 5, whole class if more than a third miss, otherwise the group. Request a second timed reading and compare 12/3 with 20/6. Share one retry with the verdict. Pool both parts for one repair and check s02-P25-12 in minute five."
+24,25,s02-X24b,On your own,3,,"Minutes 1 to 5, whole class if more than a third miss, otherwise the group. For A compare the start with zero. For C compare both quotients. For both take C then A. Replace the second pair with s02-P25-12. Pool both parts for one repair and check s02-P25-12 in minute five."
