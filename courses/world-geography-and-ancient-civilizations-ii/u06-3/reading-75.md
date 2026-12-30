@@ -2,9 +2,9 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
-teacher_note: Print for each student. Use the back for longer notes.
+teacher_note: Print for each student. Notes and evidence go in the notebook.
 ---
 # How have land and sea shaped life in Oceania, past and present?
 
@@ -28,6 +28,4 @@ Ngāi Tahu · paraphrase only.
 
 Write two short paragraphs. Show how conditions and practices make two places alike and different. Connect past and present without assuming a single local sequence. Credit one detail from each source. Underline a causal link. Test a rival reason and state an evidence limit.
 
-Notes ____________________________________________________
-
-Evidence ____________________________________________________
+Notes go in your notebook.

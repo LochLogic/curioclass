@@ -2,9 +2,9 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
-teacher_note: Print for each student. Use the back for longer notes.
+teacher_note: Print for each student. Notes and evidence go in the notebook.
 ---
 # Crossings and belonging
 
@@ -21,11 +21,9 @@ Polynesian Voyaging Society · paraphrase only.
 Whānau, extended families, belong to hapū, groups linked by descent from ancestors. An iwi is a wider people. A marae is a community gathering place.<br>
 Rāwiri Taonui and Te Ara · paraphrase only.
 
-At Koukourārata four generations of the Croft family gather cockles, a shellfish. After land sales the Crown failed to keep promised food places accessible.<br>
+At Koukourārata four generations of the Croft family gather cockles, a shellfish. After land sales the Crown, the government of the colony, failed to keep promised food places accessible.<br>
 Ngāi Tahu, The Ninth Tree · paraphrase only.
 
 Optional start. This account helps answer ___ because ___.
 
-Notes ____________________________________________________
-
-Evidence ____________________________________________________
+Notes go in your notebook.
