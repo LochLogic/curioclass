@@ -36,7 +36,7 @@ evidence envelopes,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14,class file,room,Two. One h
 returned Force sheet with Metal sketches and ticket,6,6,folder,student,Return the intact day 5 packet with a private cue. No new printing.,no
 response prompt masters,16,16,class file,room,One reusable covered prompt per assigned branch without copies.,no
 sealing label,14,14,folder,student,Seal the finished sulfur record on day 14. Leave it closed through day 15.,no
-opaque covers,15,15 16,class file,room,Hide the board and any report or prompt not yet released.,no
+opaque covers,15,15 16 17 18 19 20 21 22 23 24 25 26 27,class file,room,Hide the board and any report or prompt not yet released.,no
 investigation account,24,24 25 29 30 31,folder,student,"Include revised plan, repeats and graphs. Written feedback day 25, revision day 29.",yes 30
 conductor draft,26,26 27 28,sealed folder,student,Written cue day 27. Revise orally once on day 28.,yes 30
 communication packet,28,28 29 30 31,folder,student,Written feedback before day 29 revision. Attach oral record unchanged.,yes 30
@@ -92,3 +92,4 @@ response panel 4,31,31 32,folder,student,parallel-4.md. Issue only at the named 
 lake and rock drawings,31,31 32 33,folder,student,readiness.md. Issue only at the named task.,no
 comparison strips,19,19 20 21 22 23 24 25 26 27,folder,student,Issue only assigned strip during repair. Teacher keeps key-support.md separately.,no
 day 16 folder insert,17,17 18,folder,student,readiness.md. Teacher uses key-readiness.md.,no
+day 18 student page,18,18 19,folder,student,Keep the Exit box covered until the second four minutes. Return it with the cooling slip.,no
