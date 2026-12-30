@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Invented for practice. Calling the unknown 20 when the whole is 20 and one part is 8 loses that part. The rest is 12. Cover the known segment.
+Invented for practice. Calling the unknown 20 when the whole is 20 and one part is 8 loses that part. The rest is 12. [[s06-P117-3u]]
 
 ______________________________________________
 
@@ -23,4 +23,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4u]]

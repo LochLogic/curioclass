@@ -530,7 +530,8 @@ def self_test():
     assert lad['cs'][:3] == ['computer-science-kindergarten', 'computer-science-grade-1', 'computer-science-grade-2']
     assert 'personal-finance-grades-9-to-12' not in lad['cte'] and lad['cte'][0] == 'career-exploration-grades-6-to-8'
     assert lad['health'][0] == 'health-grades-k-to-2' and lad['pe'][-1] == 'physical-education-grades-9-to-12'
-    assert all(not any(c.startswith(('music', 'visual', 'theater', 'dance', 'media')) for c in v) for v in lad.values())
+    import subjects
+    assert not subjects.arts_courses() & {c for v in lad.values() for c in v}
     out = 'x\n  Unit plans           open       0 of 4 green\n    unit:a-k:1    open     bare\n    unit:a-k:3  ready  held\n'
     assert layer_line(out, 'Unit plans') == ('open', 0, 4)
     note = NOTE_FILE.read_text(encoding='utf-8')

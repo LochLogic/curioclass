@@ -196,7 +196,7 @@ Four repair routes,95,95 96,private folder,student,"Without copies, redraw the a
 Assigned retry,95,95 96,private folder,student,"One private half slip each from six separate masters. Without copies, use seat-numbered slips with only the assigned expression or Retry 6 quantities and shared board directions. Sort separately.",no
 Raised blank grid,88,88 89 90 91 92 93 94 95,private folder,student,"As needed, including on exits. Leave numbers, place labels and steps off the grid.",no
 Unit 6 pencil,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117,private folder,student,One per student. Use a folded edge for straight lines.,no
-Unit 6 paper,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117,private folder,student,One per student. Use a folded edge for straight lines.,no
+Unit 6 paper,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117,private folder,student,"One working sheet per student. On day 110 prefile two working sheets per student, one for the visible response row and one for drawing and checking the six faces. On day 113 set out a second sheet per student to cover the lower part of Cart grids, then for Partners. Use a folded edge for straight lines.",no
 Unit 6 folder,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117,private folder,student,One per student. Use a folded edge for straight lines.,no
 Unit 6 board,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117,front table,room,Use paper for all displays if needed.,no
 Unit 6 record,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117,teacher file,student,One per student. Keep comments with the initial and revised work.,no
@@ -219,7 +219,7 @@ Grid 114,114,114,private folder,student,"Blank exit face on the reverse of Two r
 Comparison grid,115,115,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Unit 6 short paper,116,116,private folder,student,One per student. For repair and retry give only the assigned letter.,no
 Repair sheet,117,117,private folder,student,One per student. For repair and retry give only the assigned letter.,no
-Retry sheet,117,117,private folder,student,One per student. For repair and retry give only the assigned letter.,no
+Retry sheet,117,117 118 119,private folder,student,"One assigned letter per student. Prefile face down, release privately after the audit and read the cue during day 119 response.",no
 Feedback sheet,104,104 105,private folder,student,Grid on reverse.,no
 diagnostic,103,103 104 105,private folder,student,Collect first sheet before releasing second. Unscored.,no
 comparison record,115,115 116 117,private folder,student,Keep filed on day 116. Written comments before revision. Score once after revision.,yes 117
@@ -232,3 +232,89 @@ contrast,97,97 98 99 100 101 102 104 105 106 107 108 109 110 111 112 113 114,tea
 Short key 103,103,103,teacher file,room,Display only after all attempts are complete and collected.,no
 Paper contrast,110,110 111,private folder,student,Keep the teacher master. Put one matching example on the back of each independent repair student’s returned slip. Use M or N on day 110 and N or O on day 111. Turn it over after an attempt.,no
 day 114 slip with its grid,114,114 117,private folder,student,Original s06-X114 slip and completed Grid 114. File the numbered pair through the assessments. Return both on day 117 for correction without new copies.,no
+Banner audit,118,118 119,private folder,student,Both sides and numbered work stay together. Return privately on day 119.,no
+Banner and repair key,118,118 119,teacher file,room,Keep out of student view. Use the cues for routing.,no
+Repair choices,119,119,private folder,student,Two sides including two uncut cards. Students keep notebook work.,no
+Exit slip 119,119,119 120,private folder,student,Return privately in the next opening.,no
+Exit slip 120,120,120 121,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 121,121,121 122,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 122,122,122 123,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 123,123,123 124,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 124,124,124 125,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 125,125,125 126,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 126,126,126 127,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 127,127,127 128,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 128,128,128 129,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 129,129,129 131,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 131,131,131 132,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 132,132,132 133,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 133,133,133 134,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 134,134,134 135,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 135,135,135 136,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 136,136,136 137,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 137,137,137 138,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Exit slip 138,138,138 141,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
+Courtyard plan,139,139 140 141,private folder,student,"Keep filed on 140. Give written feedback, revise for eight minutes on 141 and score once afterward.",yes 141
+Short responses F1 to F9,140,140 141,private folder,student,Write feedback before return. Revise for 25 minutes including priority repair and score once afterward.,yes 141
+Mid-unit packet,130,130 131 132,private folder,student,One two-sided student page. Return with private cues and reopen for the second response.,no
+Pencil and scrap paper,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,private folder,student,Fold a straight edge for a ruler. Use thin scraps for tracing and labels for colors.,no
+Number cards,123,123,private folder,student,Write two labels on torn scraps.,no
+Private feedback folder,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,private folder,student,File each paper by student number. Fold a sheet around work if needed.,no
+Changed card,141,141 142,private folder,student,Give only the assigned slip. Return with final packets.,no
+Graph sheet,141,141 143,private folder,student,Keep both readiness graphs for the scale rebuild.,no
+Component record,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,teacher file,room,Keep a private copy for each student.,no
+Covered short keys,130,130 140,teacher file,room,Show the matching key only after all work is complete.,no
+Reading a level,120,120,private folder,student,One practice sheet. Put away before the exit.,no
+Folds and equal steps,121,121,private folder,student,One practice sheet. Put away before the exit.,no
+Turn the strip,122,122,private folder,student,One practice sheet. Put away before the exit.,no
+One gap at a time,123,123,private folder,student,One practice sheet. Put away before the exit.,no
+Stall records,124,124,private folder,student,One practice sheet. Put away before the exit.,no
+Game positions,125,125,private folder,student,One practice sheet. Put away before the exit.,no
+Two columns,126,126,private folder,student,One practice sheet. Put away before the exit.,no
+Read the shading,127,127,private folder,student,One practice sheet. Put away before the exit.,no
+Inside a gap,128,128,private folder,student,One practice sheet. Put away before the exit.,no
+Counts and measurements,129,129,private folder,student,One practice sheet. Put away before the exit.,no
+Plaza grid,131,131,private folder,student,One practice sheet. Put away before the exit.,no
+Two folds,132,132,private folder,student,One practice sheet. Put away before the exit.,no
+Stage map,133,133,private folder,student,One practice sheet. Put away before the exit.,no
+Sliding spans,134,134,private folder,student,One practice sheet. Put away before the exit.,no
+Corners and edges,135,135,private folder,student,One practice sheet. Put away before the exit.,no
+Shared widths,136,136,private folder,student,One practice sheet. Put away before the exit.,no
+Matching tracks,137,137,private folder,student,One practice sheet. Put away before the exit.,no
+Rows and repeats,138,138,private folder,student,One practice sheet. Put away before the exit.,no
+Two ways to split the tiles,138,138,teacher file,room,Display during teaching only. Remove before solo work.,no
+Try again 121,121,121,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 122,122,122,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 123,123,123,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 124,124,124,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 125,125,125,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 126,126,126,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 127,127,127,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 128,128,128,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 129,129,129,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 131,131,131,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 132,132,132,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 133,133,133,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 134,134,134,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 135,135,135,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 136,136,136,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 137,137,137,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Try again 138,138,138,private folder,student,Print on the reverse of practice. Mark one route privately.,no
+Opening 131,130,130 131,private folder,student,File the assigned response strip with the diagnostic.,no
+Opening 132,130,130 132,private folder,student,File the assigned response strip with the diagnostic.,no
+My revision record,141,141,private folder,student,Copy the attempted step under a fold before return.,no
+Exit ticket 120 insert,120,120 121,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 121 insert,121,121 122,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 122 insert,122,122 123,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 126 insert,126,126 127,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 127 insert,127,127 128,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 128 insert,128,128 129,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 131 insert,131,131 132,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 132 insert,132,132 133,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 133 insert,133,133 134,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 134 insert,134,134 135,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 135 insert,135,135 136,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Exit ticket 136 insert,136,136 137,private folder,student,Attach to the half slip before class. Use only during the exit.,no
+Unit 7 paper counters,136,136 137 138,private folder,student,Use 18 torn squares or draw dots. Draw larger sets.,no
+Unit 7 blank grid paper,131,131 132 133 134 135 136 139 140 141,private folder,student,Fold paper or use printed squares.,no
+Unit 7 family note,120,120,private folder,student,Send home in both languages.,no
