@@ -1,0 +1,12 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1-1,Warm-up,5,,Start. Build pace before reaching.
+2,3,s01-X2-1 s01-P2-1,Warm-up,2,,Return map. Use Path in Together for five minutes to bend toward room and name the side. Room and side misses left go to day 4 Weave or day 8 Weave on the 64-session path.
+3,4,s01-X3-1,Warm-up,5,,Order. Build up before brisk travel. If omitted use day 5 Order.
+4,5,s01-X4-1,Warm-up,5,,Bend. Shorten steps into the curve.
+5,6,s01-X5-1,Warm-up,2,,Return cues. On day 6 use five minutes for Entry and two more for halt checks and retries before tag. If omitted use the five-minute Entry replay on day 7 or day 8 on the shortest path.
+6,7,s01-X6-1 s01-P6-1,Warm-up,5,,Signal. Choose room and halt together.
+7,8,s01-X7-1 s01-P7-1,Warm-up,2,,"Check all private change responses before day 8. Return cards and maps in Warm-up. Use five minutes in Together for Card, including N in the repair and retry."
+8,9,s01-X8-1,Instant,1,,Read folded cue and walk round a spot. On day 11 keep the priority cue in solo rounds 1 and 3. Use round 2 for remaining space or control misses at Map and repeat from a changed approach.
+9,11,s01-E9-1 s01-E9-2 s01-E9-3 s01-E9-4 s01-E9-5,Return,4,,"Keep independent marks. Combine missed conduct cues in one replay within the visit and prompt a missed name at the end. Before grouping reserve supervised court slots after day 10 only for missing or interrupted evidence and accommodations, ten minutes per five turns. Return all checks together. Route privately to Map, Entry or Routine. At 25 minutes use three for return and finish rechecks in the first warm-up minute."
+10,11,s01-E10-1 s01-E10-2 s01-E10-3 s01-E10-4 s01-E10-5 s01-E10-6,Return,0,,"Same four minutes as day 9 returns, including the split on the shortest path. Prompt missed naming once within the visit after recording independent evidence. Reserve court slots for missing or interrupted evidence and accommodations only. Use separate supervised eight-minute picture slots as needed before grouping. Hand back picture work and retry one priority cue."
+11,11,s01-X11-1,Exit ticket,5,,"Allow 30 seconds to choose, then six 25-second visits for feedback and slip returns. Copy during other visits. Give 90 seconds for independent choices on a different turn, rechecking B first. In 30 seconds children file their skill sheets in their own numbered folders."
