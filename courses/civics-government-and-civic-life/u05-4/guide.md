@@ -68,18 +68,18 @@ Invented for practice except N and its historical context. Use short phrases and
 **7h** Democratic principles in the association  
 **7i** Include which body can enact the rule and how the other can influence it.
 
-Opening of Executive Order 9981 from the National Archives.
+Executive Order 9981.
 
 WHEREAS it is essential that there be maintained in the armed services of the United States the highest standards of democracy, with equality of treatment and opportunity for all those who serve in our country's defense:
 
 NOW THEREFORE, by virtue of the authority vested in me as President of the United States, by the Constitution and the statutes of the United States, and as Commander in Chief of the armed services, it is hereby ordered as follows:
 
-Advisory means giving recommendations. Morale means confidence. Effectuate means carry out. A filibuster can block action by extending debate. Segregation here means forced racial separation.
+Advisory means giving recommendations. Morale means confidence. Effectuate means carry out. A filibuster prolongs debate to block action. Segregation means forced racial separation.
 
 **8a** Name N’s author. Explain his authority from the opening.  
 **8b** Give N’s exact date. Where does it fall relative to the February proposal?  
-**8c** Infer the audience from a direction. Cite the clue.  
-**8d** Infer N’s purpose.
+**8c** Name both audiences, citing a direction showing who must act.  
+**8d** Describe the intended change and how the committee could help.
 
 Judge each act using evidence from its record.  
 **8e** How accountable was L’s mayor?  

@@ -19,20 +19,20 @@ Check the delegate following instructions and the trustee judging independently.
 
 ## Private guide for day 76, both calendars and home
 
-Use the same folder number on all papers. For missing exit card 74, confirm five course-teacher supervised minutes replacing silent study on day 76 before class and feedback. At home use the first five minutes of Return for the original instead, as below. Collect face down. Mark each late card privately at twenty seconds apiece, up to ten minutes between study and class. Give one cue, fold and return in the folder before guided contrast. Without a supervised slot keep the work sealed and defer feedback until completion.
+Use the same folder number on all papers. For missing exit card 74, confirm five course-teacher supervised minutes replacing silent study on day 76 before class and feedback. At home give the missing original its own five supervised makeup minutes before the response lesson. Collect face down. Mark each late card privately at twenty seconds apiece, up to ten minutes between study and class. Give one cue, fold and return in the folder before evidence review. Without a supervised slot keep the work sealed and defer feedback until completion.
 
-Use Find your next move by row. Assign one row privately by error within each group. Use that number again on Try one new record. Keep the transfer face hidden during practice. Keep the record check down until everyone has attempted the guided application. For secure work use a leadership judgment and test its limits.
+Use Find your next move by row. Start with the earliest marked gap in packet order. Mark its number on the repair for both the guided row and Try one new record. Beside it label the next distinct gap with its component and case number if the leaflet slot is free. Hide the transfer face. Leave record backs blank. Keep the separate Guided checks with the adult. For secure work use a leadership judgment and test its limits.
 
 - Citizenship and duties, items 1, 2, 4. A 14, B 15, H 5, I 18, O 22, S 1, T 7.
 - Roles and civic life, items 3, 10. C 2, J 19.
 - Values, items 5, 6, 7, 9. D 3, E 16, K 20, L 21, R 24.
 - Leadership, items 8, 11. F 17, G 6, M 4, P 23.
 
-Use market row 21 for everyone first. Partners propose a test apiece and decide who can act. Solo writers contrast a mistaken claim with a supported correction. Contrast the board’s authority with the vendors’ and buyers’ stakes. A dissent gives another view while the decision governs. For a second pass on 21, answer its authority question and justify both comparisons. Check the chair’s principle and political cost for P, later publication for M and the continuing speech limit for N. Test secure revisions against two details, accepting a justified qualification or a supported rival reading with distinguishing evidence.
+Read market row 21 first. Withhold the board’s role until the attempts. Partners propose a test apiece and decide who can act. Solo writers contrast a mistaken claim with a supported correction. Contrast the board’s authority with the vendors’ and buyers’ stakes. A dissent gives another view while the decision governs. For a second pass on 21, answer its authority question and justify both comparisons. Check the chair’s principle and political cost for P, later publication for M and the continuing speech limit for N. Test secure revisions against two details, accepting a justified qualification or a supported rival reading with distinguishing evidence.
 
 ### Guided cases and private checks
 
-Use the row and only its matching question. Copy the final table alone onto the back of each private record during day 75 setup. Circle the assigned row before day 76 and place it face down. After the second application, turn all records together for 30 seconds of private comparison. File before transfer. For the county use these role distinctions in place of the shorter practice note.
+Use only the matching question. For the recruiter, prompt a check of conditions without stating who qualifies. For the chief, ask how the act enables scrutiny. During day 75 setup copy the final table separately, one per writer. Only after both the market and assigned applications, pass the tables down rows for private comparison. Allow 15 seconds for passing and 30 for checking. File before transfer. For the county use these role distinctions in place of the shorter practice note.
 
 Row 14. [[s05-P76-25]]
 
@@ -58,7 +58,7 @@ Row 16. [[s05-P76-33]]
 
 Row 20. [[s05-P76-34]]
 
-Row 21. [[s05-P76-11]]
+Row 21. A board cuts market days. Vendors report lost customers and buyers report shorter waits. [[s05-P76-11]]
 
 Row 24. [[s05-P76-35]]
 
@@ -72,11 +72,19 @@ Rows 4 and 23. [[s05-P76-12]]
 
 From the [section 5.2 guide](../u05-2/opener.html) copy only the leaflet prompt for persistent L, Q or R and separately its check. From the [section 5.3 guide](../u05-3/opener.html) copy only the representation prompt for persistent G, P or N and separately its check. Mark all assigned parts. Fold and number the prompts. Cover the checks separately. Give no check until after the attempt.
 
-Home with missing exit card 74 only. Use Return for the original. In the first five of Together give one minute for private return and marking the slip while the writer finds the circled step, one for the objection and reply, one for the market comparison and two for checking both claims on the returned slip. Retain five for the assigned row.
+### Day 76 timing and checks
+
+At home use 30 seconds to find the return and 90 for the recount and reply. In Together take two minutes on the market, two to identify both bus interests and supply a test for each, one to compare with the slip cue. Keep the next five for the train as in class. Then take 45 seconds to compare mistake and rule, 90 for the assigned application and 45 to show its check and correct privately.
+
+Train retry for both rooms. Read the case, then keep this guide private until everyone answers. [[s05-P76-38]]
+
+Give 30 seconds to read, three minutes for independent pairs of interests and tests, 30 seconds for this check and one minute to correct or strengthen the comparisons. Riders need punctual travel and neighbors need rest. Compare arrival logs and sleep diaries for similar evenings before and after the train began. Accept other relevant comparisons. Check both interests separately from the two tests.
+
+During revision keep the first five working minutes for the first gap (two at home). In the last three minutes the leaflet takes priority. Without a leaflet take the next distinct flagged problem in packet order. Use two minutes to write its case number and corrected assessment reasoning with a packet detail, then one to compare the rule with that row of Guided checks and correct privately. For example, after 14 for a test score, use 16 for cooperation despite disagreement. Revise the answer about park bookings, using the crowd example only to check the principle. Without another gap develop and check the evidence that could change the judgment. Keep all remaining component numbers for the lead to schedule separately. Never mark a flag repaired just because it was listed.
 
 <h2 style="break-before:page">Guided checks</h2>
 
-| Row | Compare your reason with the circled row. |
+| Row | Compare each assigned number after your attempt. |
 | --- | --- |
 | 14 | An approval and ordinarily the oath still lie ahead. |
 | 15 | No. Due process protects persons, including this resident. |

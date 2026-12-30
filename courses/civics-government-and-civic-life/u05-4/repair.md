@@ -29,16 +29,16 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 
 **1** Only voters pay. → Check the tax rule. A tax covers all stallholders. Does a noncitizen vendor renting a stall owe it? Why?
 
-**7** All noncitizens are barred. → Some permanent residents qualify. Can a recruiter reject every permanent resident solely for lacking citizenship? Explain the general rule.
+**7** All noncitizens are barred. → Check the legal conditions. Can a recruiter reject every permanent resident solely for lacking citizenship? Explain the general rule.
 
 **2** One activity, one purpose. → Purposes may overlap. A rescue group asks lawmakers for shelter funds while caring for animals. Which purposes coexist?
 
 **19** Only elected leaders serve. → Check the public benefit. A county gardener leads unpaid helpers teaching seed saving. Trace both jobs to a public purpose.
 
-**21** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter lines. What records would test both views? Who can change the schedule?
+**21** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
 
 
-Revise a gap or narrow a conclusion. Mark other gaps. Find two details and test your revision against each. Explain what evidence could reverse it. In the last three minutes develop that explanation or do your assigned leaflet parts and correction.
+Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap or develop your reasoning. Check your work.
 
 ## Find your next move • B
 
@@ -51,11 +51,11 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 
 **20** Votes erase rights. → Check minority protections. Most want to stop a few residents from petitioning. What limits that demand?
 
-**21** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter lines. What records would test both views? Who can change the schedule?
+**21** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
 
 **24** Only officials count. → Consider affected people. A city moves a dock. Whose work might change and how?
 
-**17** Rank proves merit. → Check conduct. A chief publishes spending details. What supports accountability?
+**17** Rank proves merit. → Check conduct. A chief publishes spending details. Which action supports accountability, and how does it help others check the chief’s conduct?
 
 **6** Trustees obey polls. → Trustees weigh reasons. A member follows voters despite personal doubts. Which view fits and why?
 
@@ -64,4 +64,4 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 **23** Opposition proves courage. → Seek principle and risk. Use the chair case above.
 
 
-Revise a gap or narrow a conclusion. Mark other gaps. Find two details and test your revision against each. Explain what evidence could reverse it. In the last three minutes develop that explanation or do your assigned leaflet parts and correction.
+Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap or develop your reasoning. Check your work.
