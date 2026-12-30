@@ -561,7 +561,7 @@ s13-P62-1,Points to the hurt ankle alone.,,,x,Indicate a helper able to act on A
 s13-P62-2,"Teacher, come quick!",,,C,"Address a helper, name the hurt and ask for help."
 s13-P62-3,Send Kai away alone.,,,x,Show a way to get adult care for Kai.
 s13-P62-4,Stop asking.,,,x,Keep telling until a trusted adult helps.
-s13-P62-5,The guard checks illness at the clinic.,,,A,Match one school and one nearby worker with their settings and work.
+s13-P62-5,The teacher checks illness at the clinic.,,,A,Match one school and one nearby worker with their settings and work.
 s13-P62-6,Two empty buildings with no helpers.,,,Q,Match a reachable school helper to the scraped knee and a nearby helper to the crossing. Show each place and job with words or symbols. Accept any workable new matches.
 s13-P63-1,Waits in the empty room.,,,Q,Follow the teacher to the playhouse.
 s13-P63-2,Waits alone.,,,x,Keep telling a trusted adult who can help.
@@ -574,7 +574,7 @@ s13-P63-8,Marks the complete reply about trouble breathing.,,,E,Mark the locatio
 s13-P64-1,Points to a hat.,,,x,Choose head protection for the bike ride.
 s13-P64-2,Paz can try one alone.,,,N,Choose a trusted adult while leaving the pills alone.
 s13-P64-3,Starts the car without checking.,,,x,Show the buckle secured in a seat that fits.
-s13-P64-4,Links the helmet only to water trouble.,,,x,"Match the restraint to crash injury, watcher to missed water trouble, helmet to head injury, exit to fire exposure, rolling to burning clothes, distance to burns and both adult checks to illness."
+s13-P64-4,Links the helmet only to water trouble.,,,x,"Match the restraint to crash injury, watcher to spotting water trouble and getting help, helmet to head injury, exit to fire exposure, rolling to burning clothes, distance to burns and both adult checks to illness."
 s13-P64-5,Uses the helmet for both the bike and the medicine packet.,,,x,"Use a helmet on gravel, leave medicine to an adult, wait for a watcher at the dock, keep clear of the burner, have an adult check the buckle in the right seat, get out safely and stay out, stop, drop, cover the face and roll until flames are out, and leave cleaner to an adult. Accept symbols, repeats and other safe matches."
 s13-P65-1,Stays in the rough play.,,,x,Show a route clear of rough play and tell a trusted adult. Going straight to help works.
 s13-P65-2,Stays beside the offer.,,,x,Show movement clear of the offer.
