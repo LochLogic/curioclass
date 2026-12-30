@@ -222,8 +222,8 @@ Repair sheet,117,117,private folder,student,One per student. For repair and retr
 Retry sheet,117,117 118 119,private folder,student,"One assigned letter per student. Prefile face down, release privately after the audit and read the cue during day 119 response.",no
 Feedback sheet,104,104 105,private folder,student,Grid on reverse.,no
 diagnostic,103,103 104 105,private folder,student,Collect first sheet before releasing second. Unscored.,no
-comparison record,115,115 116 117,private folder,student,Keep filed on day 116. Written comments before revision. Score once after revision.,yes 117
-short record,116,116 117,private folder,student,Return with comments and allow revision before scoring.,yes 117
+comparison record,115,115 116 117,private folder,student,Keep filed on day 116. Written comments before revision. Score once after revision. Return with the Retry sheet and revisions on day 118.,yes 117
+short record,116,116 117,private folder,student,Return with comments and allow revision before scoring. Return with the Retry sheet and revisions on day 118.,yes 117
 short key,116,116,private folder,student,Fold individual copies on day 116. Use only after completion.,no
 Unit 6 ruler,113,113 114 115,private folder,student,A straight card edge works.,no
 cold-cup record,112,112,teacher file,room,Optional dated science day 19 record. If absent use the invented Rate table.,no
@@ -318,3 +318,5 @@ Exit ticket 136 insert,136,136 137,private folder,student,Attach to the half sli
 Unit 7 paper counters,136,136 137 138,private folder,student,Use 18 torn squares or draw dots. Draw larger sets.,no
 Unit 7 blank grid paper,131,131 132 133 134 135 136 139 140 141,private folder,student,Fold paper or use printed squares.,no
 Unit 7 family note,120,120,private folder,student,Send home in both languages.,no
+Repair guide A to V,116,116 117,teacher file,room,"One private copy per teaching adult, including at home. Choose matching sheets after complete submission.",no
+Retry sheet and revisions,117,117 118,private folder,student,"One closed bundle per student. File the comparison record and short record, including original work, comments and scored revisions, with the retry. Release privately after audit collection on day 118. No additional score.",no

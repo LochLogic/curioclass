@@ -11,6 +11,6 @@ A. Henry Brown, Narrative, 1851, arrival passage. He heard someone announce Phil
 
 B. Philadelphia letter, March 26, 1849, reproduced in Brown’s Narrative. The recipient describes receiving a man in a box from Richmond on Saturday morning and marvels at his determination.
 
-C. Encyclopedia Virginia, Henry Box Brown. The forced sale of his wife and children preceded Brown’s escape from Virginia in 1849. He helped publish accounts and brought the history to audiences. Compare the moment of arrival with later public storytelling.
+C. Encyclopedia Virginia, Henry Box Brown. In 1848 an enslaver sold Brown’s wife Nancy and their children away. Brown escaped from Virginia in 1849. He helped publish accounts and brought the history to audiences. Compare the moment of arrival with later public storytelling.
 
 A and B are primary records in summary unless quoted. C provides historical context.
