@@ -628,3 +628,51 @@ s05-E4d,The Nazi-Soviet Pact joined identical ideologies.,,,AF,Only for this mis
 s05-E4d,Democratic responses were uniform across places and dates.,,,Q,Only for this misconception. Count a carried error once.
 s05-E2df,All four economists proposed identical remedies.,,,D,Only for this misconception. Count a carried error once.
 s05-E2df,Later economic interpretations directly guided 1930s policy.,,,S,Only for this misconception. Count a carried error once.
+s05-P59h,The same crash chose both leaders.,,,E,Use only for this misconception.
+s05-P59r,The invitation proves a boycott.,,,X,Use only for this misconception.
+s05-P59w,The shortage alone explains that day.,,,x,Other error. Give a private cue.
+s05-P59g,The ministers continued the war.,,,x,Other error. Give a private cue.
+s05-P59a,Lenin removed Nicholas in October.,,,A,Use only for this misconception.
+s05-P59q,Speaking to listeners proves agreement.,,,O,Use only for this misconception.
+s05-P60r,Nicholas was still ruling in October.,,,A,Use only for this misconception.
+s05-P60w,Arrival shows agreement.,,,x,Other error. Give a private cue.
+s05-P60g,A merchant could form a ruling party.,,,B,Use only for this misconception.
+s05-P60a,Union began in October 1917.,,,I,Use only for this misconception.
+s05-P60m,The memorial gave Stalin the office.,,,J,Use only for this misconception.
+s05-P60q,Keeping controls would have created rival parties.,,,B,Use only for this misconception.
+s05-P61r,Death alone settled succession.,,,J,Use only for this misconception.
+s05-P61w,Only wear can explain the timing.,,,x,Other error. Give a private cue.
+s05-P61g,The cash buyer needs the loan.,,,x,Other error. Give a private cue.
+s05-P61a,Costlier credit must increase production.,,,L,Use only for this misconception.
+s05-P61q,Every order was canceled because stocks fell.,,,K,Use only for this misconception.
+s05-P62r,More expensive credit always raises output.,,,L,Use only for this misconception.
+s05-P62w,The fall is 40 percent.,,,x,Other error. Give a private cue.
+s05-P62g,The German unemployed series shows percentages.,,,x,Other error. Give a private cue.
+s05-P62a,All the later prices rose like those of 1923.,,,C,Use only for this misconception.
+s05-P62b,A closed bank must have lost every deposit.,,,x,Other error. Give a private cue.
+s05-P62q,Both figures count thousands.,,,x,Other error. Give a private cue.
+s05-P63r,A deposit is a share.,,,M,Use only for this misconception.
+s05-P63w,The resignation shows a broken bridge.,,,x,Other error. Give a private cue.
+s05-P63g,Cutting benefits was monetary easing.,,,AI,Use only for this misconception.
+s05-P63a,All wanted the same spending policy.,,,D,Use only for this misconception.
+s05-P63b,Recovery proves the policy helped everyone.,,,T,Use only for this misconception.
+s05-P63q,Both explanations mean exactly the same thing.,,,D,Use only for this misconception.
+s05-P64r,Every writer prescribed more loans.,,,D,Use only for this misconception.
+s05-P64w,Everyone agreed with the poster.,,,O,Use only for this misconception.
+s05-P64g,The claim of order establishes agreement.,,,O,Use only for this misconception.
+s05-P64a,The crash put Mussolini in office.,,,E,Use only for this misconception.
+s05-P64q,No one could disagree because the publicity promised order.,,,O,Use only for this misconception.
+s05-P65r,The crash elected him.,,,E,Use only for this misconception.
+s05-P65w,A locked door proves nobody worked.,,,x,Other error. Give a private cue.
+s05-P65g,Hunger alone identifies the actor.,,,x,Other error. Give a private cue.
+s05-P65a,Weather alone caused both famines.,,,U,Use only for this misconception.
+s05-P65q,Every community had the same experience.,,,x,Other error. Give a private cue.
+s05-P66r,Any order proves this search followed it.,,,x,Other error. Give a private cue.
+s05-P66w,The committee has decided the award.,,,x,Other error. Give a private cue.
+s05-P66g,Everyone agreed with the public message.,,,O,Use only for this misconception.
+s05-P66a,Those excluded chose to give up their rights.,,,P,Use only for this misconception.
+s05-P66q,The message proves consent.,,,O,Use only for this misconception.
+s05-P67r,A public appeal proves consent.,,,O,Use only for this misconception.
+s05-P67w,The cut must explain every vote.,,,x,Other error. Give a private cue.
+s05-P67g,The downturn chose the government.,,,N,Use only for this misconception.
+s05-P67q,The crash decided Italy’s earlier appointment.,,,E,Use only for this misconception.
