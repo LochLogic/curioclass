@@ -137,9 +137,9 @@ from_day,to_day,what,where,minutes,error,note
 121,122,s07-X121,On your own,5,,"First five minutes, one correction and changed try. If still missed, two minutes for B, P or L on day 123 in Together (combined calendar, day 124 in Teach)."
 122,123,s07-X122,On your own,5,,"First five minutes, one correction and changed try. If still missed, two minutes for C on day 124 in Teach. Combined calendar, share E123’s day 124 repair, then use day 125 Teach for a persistent miss."
 123,124,s07-X123,On your own,5,,"First five minutes, one correction and changed try. If still missed, two minutes for C on day 125 in Teach. Combined calendar, one shared repair for both slips, E122 first if both missed."
-124,125,s07-X124,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
-125,126,s07-X125,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
-126,127,s07-X126,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
+124,125,s07-X124,On your own,5,,"First five minutes for one correction and changed try. Star another miss privately for C or A on day 126 in Teach, s07-P126-11 or s07-P126-12. Replace repetition with one minute to reconstruct and one to check, even after a successful newer exit."
+125,126,s07-X125,On your own,5,,"First five minutes for one correction and changed try. Star another miss privately for D on day 127 in Teach, s07-P125-13. Replace repetition with one minute to reconstruct and one to check, even after a successful newer exit."
+126,127,s07-X126,On your own,5,,"First five minutes for one correction and changed try. Star another miss privately for D or E on day 128 in Teach, s07-P126-13 or s07-P126-14. Replace repetition with one minute to reconstruct and one to check, even after a successful newer exit."
 127,128,s07-X127,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
 128,129,s07-X128,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
 129,131,s07-X129,On your own,5,,Return here after the separate opening response. Recheck inclusion or possible lengths.
@@ -162,3 +162,6 @@ from_day,to_day,what,where,minutes,error,note
 121,122,s07-X121,Warm-up,1,,"First mixed minute, open the private folder and follow the cue. Mark the point to revisit."
 122,123,s07-X122,Warm-up,1,,"First mixed minute, open the private folder and follow the cue. Trace increasing direction. Combined calendar, return with E123 on day 124."
 123,124,s07-X123,Warm-up,1,,"First mixed minute, open the private folder and follow the cue. Underline the two negative entries. Combined calendar, return both in this same minute."
+124,125,s07-X124,Warm-up,1,,"First mixed minute. Take 15 seconds to open the private folder and box one reference, then 45 to solve."
+125,126,s07-X125,Warm-up,1,,"First mixed minute. Take 15 seconds to open the private folder and point to the number inside the bars, then 45 to solve."
+126,127,s07-X126,Warm-up,1,,"First mixed minute. Take 15 seconds to open the private folder and underline evidence for closeness, then 45 to solve."

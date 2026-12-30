@@ -68,7 +68,7 @@ Howard answered that they were right to want homesteads, but that "Congress must
 > Let us educate: let us make sacrifices to educate ourselves; in this matter let us help those of us who are unable to
 > help themselves.
 
-**Table 1. Some Black officeholders.** From the History Office of the House of Representatives, and W. E. B. Du Bois, 1910.
+**Table 1. Some Black officeholders.** From the History Office of the House of Representatives and, for Gibbs, the Colored Conventions Project.
 
 | Name | State | Before | Office |
 |---|---|---|---|
@@ -77,9 +77,9 @@ Howard answered that they were right to want homesteads, but that "Congress must
 | Benjamin S. Turner | Alabama | enslaved, then a businessman | tax collector; Selma council; House, 1871 |
 | Robert Smalls | South Carolina | enslaved; sailed a ship to freedom in 1862 | wrote the state's 1868 constitution with others; House, 1875 |
 | John R. Lynch | Mississippi | enslaved | House, 1873 |
-| Jonathan C. Gibbs | Florida | college graduate | first head of the state's public schools |
+| Jonathan C. Gibbs | Florida | minister and college graduate | secretary of state, 1868; head of the state's public schools, 1873 |
 
-About 2,000 Black men held local offices between the war and 1900, and 17 were elected to Congress. Almost nowhere did
+About 2,000 Black men held local offices between the war and 1900, and 22 served in Congress from 1870 to 1901. Almost nowhere did
 Black people hold office in proportion to their share of the population.
 
 **Source G. The cost.** A Bureau report from Alabama, 1868: "School-houses have been burned, and those still standing are in danger."
