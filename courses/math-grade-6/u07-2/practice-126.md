@@ -9,7 +9,15 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Negative balances mean money owed. Complete the stall records.
+Use scrap for drawings and reasons. Invented for practice.
+
+**Starred only.** For order use [[s07-P126-11]]
+
+For direction use [[s07-P126-12]]
+
+Invented for practice. Negative balances mean money owed.
+
+The balance is ___ dollars. The amount owed is ___ dollars.
 
 | Balance in dollars | Dollars owed |
 |---|---|
@@ -19,10 +27,20 @@ Invented for practice. Negative balances mean money owed. Complete the stall rec
 | ______ | 38 |
 | -25 | ______ |
 
-Draw lengths to check 38 > 25. Why does a balance farther left among debts have a longer segment?
+**Together.** [[s07-P126-3]]
 
-_________________________________________________________
+**Without repair.** [[s07-P126-5]]
 
-My reason
+**On your own.** [[s07-P126-6]] Which is longer?
 
-_________________________________________________________
+Continue on scrap. [[s07-P126-9]]
+
+[[s07-P126-10]]
+
+**Last five minutes.** Use the original table. [[s07-P126-7]]
+
+______________________________________________________
+
+______________________________________________________
+
+**Partners.** [[s07-P126-8]]
