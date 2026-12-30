@@ -1,0 +1,20 @@
+---
+piece: family
+course: world-history-ii
+unit: 5.1
+version: draft
+credit: ours
+---
+# Why did political choices differ?
+
+## English
+
+We will compare how governments responded to hardship between the world wars. Students will use maps, economic records and personal accounts to test explanations. We will study persecution, famine and mass violence without graphic images or reenactments. Students can write privately and may pass in public discussion. No one needs to share family experiences.
+
+An optional question for a conversation is “How could you check whether a promise was kept?”
+
+## Español
+
+Compararemos cómo respondieron los gobiernos a las dificultades entre las guerras mundiales. El alumnado usará mapas, datos económicos y testimonios para evaluar explicaciones. Estudiaremos la persecución, las hambrunas y la violencia masiva sin imágenes explícitas ni dramatizaciones. Cada estudiante podrá escribir en privado y optar por no hablar ante el grupo. Nadie tendrá que compartir experiencias familiares.
+
+Si desean conversar, pueden preguntar «¿Cómo comprobarías si se cumplió una promesa?»
