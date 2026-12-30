@@ -9,7 +9,7 @@ credit: ours
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-February ended Nicholas II’s rule after wartime mutiny. In October the Bolsheviks displaced the Provisional Government whose ministers had continued fighting.
+February Revolution. Troops refusing to fire showed Nicholas II had lost military obedience. He abdicated March 2, 1917, by Russia’s calendar. October Revolution. Arresting the ministers removed the Provisional Government that had continued the war. Require both outgoing authorities and one supporting link each. The abdication date is optional.
 
 Possible errors
 

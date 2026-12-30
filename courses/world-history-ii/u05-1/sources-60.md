@@ -9,18 +9,24 @@ credit: Curio Class summaries and credits on sheet
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-**Curio Class dossier | Economic and cultural records**
+**Notebook cases for the return** • [[s05-P60s]] Then [[s05-P60t]]
+
+**Curio Class summaries, 2026 | How did power change?** Dates below the source labels refer to events.
+
+**War and trade** • Rankin and Weise’s history (2022), Lenin’s case for exchange (1921) and Peter Roudik’s account of the union treaty (January 8, 2013).
 
 Civil war followed the seizure of power. Bolshevik authorities used force to obtain supplies and suppress rivals. The New Economic Policy allowed limited private trade in 1921. In 1922 the Union of Soviet Socialist Republics formed. The party retained political control.
 
-On a Moscow stage in 1922 a constructivist designer arranged bold geometric structures for actors to use. Experimental theater brought new visual art into performance.
+**Stage design** • Mario Kramp’s undated account of experimental theater.
 
-**Public memory | 1924 chronicle and historical account of Lenin’s body**
+In 1922 Lyubov Popova brought visual art to a Moscow stage with a set of rotating geometric forms.
+
+**Public memory** • A chronicle of Lenin’s life records official decisions (online edition, 2003, transcribed by R. Cymbala, D. Walters and K. Goins). Lillie Carlile explains the preservation of Lenin’s body (December 2009).
 
 Lenin died in 1924. Authorities preserved his body in a mausoleum. Petrograd became Leningrad. A personality cult gives a leader extraordinary status through organized praise.
 
-**Party offices | Historical synthesis from Lenin’s Succession and party records**
+**Party offices** • The party’s April 3, 1922 notice announces appointments. Lewis Siegelbaum’s undated essay *Lenin’s Succession* explains the struggle for leadership.
 
 Stalin could influence appointments as general secretary. He joined rivals against other rivals, then changed alliances. By 1928 he had outmaneuvered major opponents.
 
-Extend yesterday’s line. Put economic permission above it and political control below it. Who could use the memory of Lenin to claim authority? __________________
+**In your notebook.** [[s05-P60m]]

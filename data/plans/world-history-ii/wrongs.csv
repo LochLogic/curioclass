@@ -630,14 +630,14 @@ s05-E2df,All four economists proposed identical remedies.,,,D,Only for this misc
 s05-E2df,Later economic interpretations directly guided 1930s policy.,,,S,Only for this misconception. Count a carried error once.
 s05-P59h,The same crash chose both leaders.,,,E,Use only for this misconception.
 s05-P59r,The invitation proves a boycott.,,,X,Use only for this misconception.
-s05-P59w,The shortage alone explains that day.,,,x,Other error. Give a private cue.
+s05-P59w,Closure was the condition and shortage the trigger.,,,x,Other error. Give a private cue.
 s05-P59g,The ministers continued the war.,,,x,Other error. Give a private cue.
 s05-P59a,Lenin removed Nicholas in October.,,,A,Use only for this misconception.
 s05-P59q,Speaking to listeners proves agreement.,,,O,Use only for this misconception.
 s05-P60r,Nicholas was still ruling in October.,,,A,Use only for this misconception.
 s05-P60w,Arrival shows agreement.,,,x,Other error. Give a private cue.
 s05-P60g,A merchant could form a ruling party.,,,B,Use only for this misconception.
-s05-P60a,Union began in October 1917.,,,I,Use only for this misconception.
+s05-P60a,"A trader could sell goods, so rival parties could govern.",,,B,Use only for this misconception.
 s05-P60m,The memorial gave Stalin the office.,,,J,Use only for this misconception.
 s05-P60q,Keeping controls would have created rival parties.,,,B,Use only for this misconception.
 s05-P61r,Death alone settled succession.,,,J,Use only for this misconception.
@@ -676,3 +676,15 @@ s05-P67r,A public appeal proves consent.,,,O,Use only for this misconception.
 s05-P67w,The cut must explain every vote.,,,x,Other error. Give a private cue.
 s05-P67g,The downturn chose the government.,,,N,Use only for this misconception.
 s05-P67q,The crash decided Italy’s earlier appointment.,,,E,Use only for this misconception.
+s05-P59c,The abdication ended every shortage.,,,x,Other error. Give a private cue.
+s05-P60c,A new city name automatically appointed Stalin.,,,J,Use only for this misconception.
+s05-P59s,Delayed means canceled forever.,,,x,Other error. Give a private cue.
+s05-P59t,Scheduling proves a vote happened.,,,x,Other error. Give a private cue.
+s05-P60s,A claim proves control.,,,x,Other error. Give a private cue.
+s05-P60t,The council halted shipments.,,,x,Other error. Give a private cue.
+s05-P59f,Years of rivalry alone explain Monday.,,,x,Other error. Give a private cue.
+s05-P59b,The old dispute fixes the date.,,,x,Other error. Give a private cue.
+s05-P59d,The invitation approved a boycott.,,,x,Other error. Give a private cue.
+s05-P60b,The 1929 crash caused the revolutions.,,,AB,Use only for this misconception.
+s05-P60d,The request proves fighting stopped.,,,x,Other error. Give a private cue.
+s05-P60e,The 1922 union triggered the 1917 mutiny.,,,x,Other error. Give a private cue.
