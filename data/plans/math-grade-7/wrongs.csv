@@ -45,8 +45,8 @@ s01-P12-8,Kept 13 m per cm,26/2,13,x,Reused the given key instead of choosing an
 s02-X13,"The first pair works, so keep 56.",,,C,Stops after one matching pair.
 s02-X13,The speed is 6/27 meters per second.,F(6;27),2/9,B,Uses the rate in the other direction.
 s02-X13,"4.5, 4.5, 4⅔.",,,H,Leaves quantities or units unnamed.
-s02-X14,Yes because 18/4 works.,,,C,Stops after one matching pair.
-s02-X14,All equal 4.5.,,,H,Leaves quantities or units unnamed.
+s02-X14,Yes because 26/4 works.,,,C,Stops after one matching pair.
+s02-X14,All equal 6.5.,,,H,Leaves quantities or units unnamed.
 s02-X15,"Yes, each output is 6 more.",9-3,6,A,Uses addition instead of a common multiplier.
 s02-X16,8/28 meters per second.,,,B,Uses the rate in the other direction.
 s02-X16,270 and 3.5.,,,H,Leaves quantities or units unnamed.
@@ -122,7 +122,7 @@ s02-E4d,7 and 11.2.,,,H,Leaves quantities or units unnamed.
 s02-P13-1,They both go up by one.,,,A,Matching additions alone do not establish a common rate.
 s02-P13-2,4/10 cups per scoop,,,B,Divides scoops by cups.
 s02-P13-3,Both match because the first two agree.,,,C,Skips the last comparison.
-s02-P13-4,8.5 mm,,,B,Halves instead of doubling.
+s02-P13-4,9.5 mm,,,B,Halves instead of doubling.
 s02-P13-5,Only the first arms.,,,C,Leaves the second pair unchecked.
 s02-P13-6,2 and 2,,,H,Omits the quantities and their connection.
 s02-P14-1,7/2 alone,,,C,Skips two lengths.
@@ -130,7 +130,7 @@ s02-P14-2,28 and 32,,,A,Adds the increase in bunches directly to stems.
 s02-P14-3,Stems,,,B,Reverses the quotient.
 s02-P14-4,59 and 64,,,A,Keeps the gap of 50.
 s02-P14-5,11,,,H,Leaves out what is counted.
-s02-P14-6,8.5 cm,,,B,Uses the reverse factor.
+s02-P14-6,14.5 cm,,,B,Uses the reverse factor.
 s02-P15-1,66/11 alone,,,C,Omits the second pair.
 s02-P15-2,42 with no label,,,H,Drops the tile unit.
 s02-P15-3,"Yes, both add 5.",,,A,Treats a gap as a common ratio.
@@ -177,3 +177,18 @@ s02-P22-4,79 and 82,,,A,Adds the first gap to each input.
 s02-P22-5,r = 17b,,,B,Reverses the rate.
 s02-P22-6,Any two matches are enough.,,,C,Skips the final row.
 s02-P18-7,Multiply by 5/2 again.,,,B,Repeats the forward factor.
+s02-P14-7,"30/2 works, so keep all three.",,,C,Skips later rows.
+s02-P14-7,2/30 meters per second.,,,B,Reverses distance and time.
+s02-P14-7,15.,,,H,Omits the rate meaning.
+s02-P15-8,"Yes, since 60/5 is 12.",,,C,Tests one row only.
+s02-P15-8,12.,,,H,Leaves both quantities unnamed.
+s02-P16-6,"Yes, both outputs are 14 more.",,,A,Confuses a fixed difference with a fixed ratio.
+s02-P16-7,4/38 meters per second.,,,B,Reverses the quotient.
+s02-P16-7,180.,,,H,Omits the units and rate meaning.
+s02-P13-7,The first two pairs double. I chose 12 mm and 24 mm without testing them.,,,C,Skips checking the third pair. It still doubles.
+s02-P15-9,"18, 21 and 25 with no differences.",,,A,Adds 12 instead of using the first multiplier.
+s02-P16-8,An unlabeled column of totals with 51 and 136 circled.,,,H,Leaves the time and distance units off the table.
+s02-P14-8,"90, 135 and 26.",,,H,Leaves meters and seconds off the answers.
+s02-P14-9,91 panels,,,A,Subtracts the 140 gap between tiles and panels instead of dividing by 11.
+s02-P15-10,929.5 minutes for 143 meters,,,B,Multiplies the distance by the rate.
+s02-P16-9,"14 and 26, since each output is 6 more.",,,A,Keeps the fixed gap instead of the multiplier.

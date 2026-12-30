@@ -18,7 +18,7 @@ Print one copy of [What do you remember?](readiness.md) for each student. Notes 
 - **2 and a half minutes.** Read questions 3 and 4 aloud, and then students write.
 - **Half a minute.** Collect every sheet.
 
-You may read a question again. Do not go over the answers. Mark the sheets that evening, in about 12 minutes. The teacher key tells how, and what each miss leads to.
+Do not go over the answers. Mark the sheets that evening, in about 12 minutes. The teacher key tells how, and what each miss leads to.
 
 **If your class did not have day 71,** give the check in the first ten minutes of day 72. On that day leave out Together, the small group and two minutes of On your own. Mark the sheets that evening with the exits, in about 22 minutes. A student who missed question 1 then uses case A of Second try 73 on day 73, and a student who missed question 2 uses case B. Days 78, 83, 85 and 86 use the results as they are written.
 
@@ -26,8 +26,8 @@ You may read a question again. Do not go over the answers. Mark the sheets that 
 
 - Make the section 5.1 pack for each student: the sheets for days 72, 73, 74 and 75, each printed on both sides. Hand out one a day. It stays in the folder.
 - Print the essay 1 packet, both sides, and set aside a folder for each student, for day 76.
-- Print eight copies of each Second try sheet, 72 to 77. Read a case aloud if more than eight need it. Print four copies of [Exit 74, another way](exit-74b.md).
-- Each exit ticket on days 72 to 76 has an exit slip. Print the slip on the back of the ticket.
+- Print eight copies of each Second try sheet, 72 to 77. Print four copies of [Exit 74, another way](exit-74b.md).
+- Each exit ticket on days 72 to 76 has an exit slip. Tickets print two to a sheet. Copy the slip twice on the back, then cut.
 - Print the Unit 5 record sheet, which is with the section 5.2 pages. It has columns for the readiness check and for every exit from day 72 on. An exit in this section takes one mark: a tick for has it, a dot for nearly, or the error letter.
 - Send the family note home on day 72.
 
@@ -53,13 +53,13 @@ Slavery caused the war. For 40 years leaders bargained over whether it would spr
 - **The Scotts.** They lost in court in March 1857, and a new enslaver freed them that May. Dred Scott died the next year.
 - **The parties of 1860** are not today's parties. Say so once.
 - **Lincoln** promised to leave slavery alone where it was. He wanted to stop its spread. Keep the two apart. In 1858 he also said that he did not favor equal rights for Black Americans. The day 74 sheet says so, and you tell it plainly.
-- **Kansas.** About 56 people were killed from 1854 to 1861, by the count of the Kansas Historical Society. Other counts differ. The first person on its list is an African American whose name was not recorded. Say so when you read the day 76 model.
+- **Kansas.** About 56 people were killed from 1854 to 1861, by the count of the Kansas Historical Society. Other counts differ. The first person on its list is an African American whose name was not recorded.
 
 ## Marking, for 28 students
 
-The counts are planned and not yet tried. If you run over, stop, and read the rest the next evening.
+If you run over, stop, and read the rest the next evening.
 
-- **Exits.** Sort them into three piles: has it, nearly, not yet. Put one mark on the record and one error letter on the ticket. They go back the next day.
+- **Exits.** Sort them into three piles: has it, nearly, not yet. Put one mark on the record and one error letter on the ticket. They go back the next day. If more than eight (six on day 77) are nearly or not yet, counted together, that day's page says how the whole class does the card. A second miss gets a conference on day 77.
 - **Draft 1 of essay 1.** Write one line on each of four things: the claim and its support, the counterclaim, the sources that do not fit, and why the claim matters with one limit. All drafts go back on day 81.
 
 | Day | In class, while students write | After class: sheets times seconds | Minutes after class |
@@ -69,7 +69,7 @@ The counts are planned and not yet tried. If you run over, stop, and read the re
 | 73 | none | 28 exits x 20 | 10 |
 | 74 | none | 28 exits x 25 | 12 |
 | 75 | none | 28 exits x 20 | 10 |
-| 76 | 8 explanations, with four ticks each | 28 exits x 20; 20 explanations x 30 | 20 |
+| 76 | 8 explanations, during the exit | 28 exits x 20; 20 explanations x 30 | 20 |
 | 77 | 6 drafts, in conferences | 6 exits x 20; 9 drafts x 150, each with its exit | 25 |
 | 78 | 2 drafts, during the exit | 28 exits x 35; 3 drafts x 150 | 24 |
 | 79 | 2 drafts, during the exit | 28 exits x 30; 4 drafts x 150 | 24 |
