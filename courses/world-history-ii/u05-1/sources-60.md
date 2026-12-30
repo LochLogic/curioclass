@@ -23,7 +23,7 @@ In 1922 Lyubov Popova brought visual art to a Moscow stage with a set of rotatin
 
 **Public memory** • A chronicle of Lenin’s life records official decisions (online edition, 2003, transcribed by R. Cymbala, D. Walters and K. Goins). Lillie Carlile explains the preservation of Lenin’s body (December 2009).
 
-Lenin died in 1924. Authorities preserved his body in a mausoleum. Petrograd became Leningrad. A personality cult gives a leader extraordinary status through organized praise.
+Lenin died in January 1924. That month officials renamed Petrograd Leningrad and placed Lenin’s body in a mausoleum. Authorities preserved his body that year. A personality cult gives a leader extraordinary status through organized praise.
 
 **Party offices** • The party’s April 3, 1922 notice announces appointments. Lewis Siegelbaum’s undated essay *Lenin’s Succession* explains the struggle for leadership.
 
