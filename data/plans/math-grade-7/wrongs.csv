@@ -45,8 +45,8 @@ s01-P12-8,Kept 13 m per cm,26/2,13,x,Reused the given key instead of choosing an
 s02-X13,"The first pair works, so keep 56.",,,C,Stops after one matching pair.
 s02-X13,The speed is 6/27 meters per second.,F(6;27),2/9,B,Uses the rate in the other direction.
 s02-X13,"4.5, 4.5, 4⅔.",,,H,Leaves quantities or units unnamed.
-s02-X14,Yes because 18/4 works.,,,C,Stops after one matching pair.
-s02-X14,All equal 4.5.,,,H,Leaves quantities or units unnamed.
+s02-X14,Yes because 26/4 works.,,,C,Stops after one matching pair.
+s02-X14,All equal 6.5.,,,H,Leaves quantities or units unnamed.
 s02-X15,"Yes, each output is 6 more.",9-3,6,A,Uses addition instead of a common multiplier.
 s02-X16,8/28 meters per second.,,,B,Uses the rate in the other direction.
 s02-X16,270 and 3.5.,,,H,Leaves quantities or units unnamed.
@@ -190,5 +190,5 @@ s02-P15-9,"18, 21 and 25 with no differences.",,,A,Adds 12 instead of using the 
 s02-P16-8,An unlabeled column of totals with 51 and 136 circled.,,,H,Leaves the time and distance units off the table.
 s02-P14-8,"90, 135 and 26.",,,H,Leaves meters and seconds off the answers.
 s02-P14-9,91 panels,,,A,Subtracts the 140 gap between tiles and panels instead of dividing by 11.
-s02-P15-10,445.5 minutes for 99 meters,,,B,Multiplies the distance by the rate.
+s02-P15-10,929.5 minutes for 143 meters,,,B,Multiplies the distance by the rate.
 s02-P16-9,"14 and 26, since each output is 6 more.",,,A,Keeps the fixed gap instead of the multiplier.
