@@ -1,0 +1,12 @@
+---
+piece: blank
+course: english-language-development-grades-k-to-2
+unit: 17.1
+stretch: 17
+version: draft 1, not yet taught
+credit: Curio Class original, CC BY 4.0.
+teacher_note: Read aloud. Show only the named panel.
+---
+# Earlier pictures
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:6in;height:auto" viewBox="0 0 208 258" role="img" aria-label="Earlier pictures" stroke="#18374a" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(0 0)"><path d="M1 1H103V85H1Z" fill="white" stroke-width="1"/><path d="M14 21H90V56H14ZM14 21Q50 2 90 21M15 22Q50 40 89 22" fill="none" stroke-width="2"/><path d="M50 22L82 5M12 11L6 6M35 10V3" fill="none" stroke-width="2"/><text x="52" y="80" text-anchor="middle" font-size="13" font-family="sans-serif" stroke="none" fill="#122c40">tap</text></g><g transform="translate(104 0)"><path d="M1 1H103V85H1Z" fill="white" stroke-width="1"/><path d="M14 21H90V56H14ZM14 21Q50 2 90 21M15 22Q50 40 89 22" fill="none" stroke-width="2"/><path d="M42 5V20H54V5" fill="none" stroke-width="2"/><text x="52" y="80" text-anchor="middle" font-size="13" font-family="sans-serif" stroke="none" fill="#122c40">held</text></g><g transform="translate(0 86)"><path d="M1 1H103V85H1Z" fill="white" stroke-width="1"/><path d="M13 53Q2 3 47 14L73 8L56 26L73 37L47 36L43 55Z" fill="#ffda74" stroke-width="2"/><text x="52" y="80" text-anchor="middle" font-size="13" font-family="sans-serif" stroke="none" fill="#122c40">signal</text></g><g transform="translate(104 86)"><path d="M1 1H103V85H1Z" fill="white" stroke-width="1"/><path d="M92 52Q94 6 61 12L34 26L65 30L66 52Z" fill="#92cf97" stroke-width="2"/><path d="M35 26q-12 10 0 20" fill="none" stroke-width="2"/><text x="52" y="80" text-anchor="middle" font-size="13" font-family="sans-serif" stroke="none" fill="#122c40">response</text></g><g transform="translate(0 172)"><path d="M1 1H103V85H1Z" fill="white" stroke-width="1"/><path d="M21 10H85V59H21ZM53 10V26q17 8 0 16V59M21 36H53M62 36H85" fill="none" stroke-width="2"/><text x="52" y="80" text-anchor="middle" font-size="13" font-family="sans-serif" stroke="none" fill="#122c40">puzzles</text></g><g transform="translate(104 172)"><path d="M1 1H103V85H1Z" fill="white" stroke-width="1"/><path d="M20 36h28v25H20ZM52 36h28v25H52ZM35 9h28v25H35Z" fill="#ffda74" stroke-width="2"/><text x="52" y="80" text-anchor="middle" font-size="13" font-family="sans-serif" stroke="none" fill="#122c40">blocks</text></g></svg></div>
