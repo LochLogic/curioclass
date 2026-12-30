@@ -11,9 +11,9 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 Invented contrasts. Mark a difference, explain it and try the parallel case.
 
-1. A ruler orders departure. A court investigates a charge. Try a ruler imposing baptism.
-2. A port collects fees. Growers lose fields. A machine halves loading time for a shipper. Carriers earn hourly wages. Who could gain or lose, and why?
-3. A channel opens. Growers drain fields for an export crop. Which changes access and which changes land use? Try traders redirecting boats to those fields.
+1. A ruler orders departure. A court investigates a charge. Try a ruler imposing baptism. **Then.** A ruler requires baptism, then orders the newly baptized to leave. Did baptism protect them? Explain from the order of events.
+2. A port collects fees. Growers lose fields. A machine halves loading time for a shipper. Carriers earn hourly wages. Who could gain or lose, and why? **Then.** A fence closes a village well for a soap maker who sells abroad. Who could gain, who could lose, and why?
+3. A channel opens. Growers drain fields for an export crop. Which changes access and which changes land use? Try traders redirecting boats to those fields. **Then.** A harbor chart adds a pier. A farm ledger shows hops where barley grew. Which record shows access and which shows land use?
 4. A clerk records an order. A resident describes enforcement. Try a visitor writing fifty years later.
 
 Extra contrast. A map marks a warehouse. A diary reports that it stood empty.
@@ -42,7 +42,7 @@ Extra contrast. A map marks a warehouse. A diary reports that it stood empty.
 
 **2 Growth.** European merchants traded for captives with African traders (Slavery and Remembrance). ♦ A mill expands. Local brokers seize workers and shipowners transport them. How could orders drive more seizures?
 
-**2 Authority.** Colonial officials imposed rotating mining drafts in the Andes (Bolivia country study). ♦ A governor sets village quotas. Who controls labor allocation, and how?
+**2 Authority.** Spanish colonial officials imposed rotating mining drafts in the Andes (Bolivia country study). ♦ A governor sets village quotas. Who controls labor allocation, and how?
 
 **2 Mortality.** Spanish conquest included the siege of Tenochtitlán. Forced mining and disease hit Caribbean communities (Library of Congress). ♦ Fighting destroys food stores during an epidemic. How could fighting and forced work together make the epidemic more deadly?
 
