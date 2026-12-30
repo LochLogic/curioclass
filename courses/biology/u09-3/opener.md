@@ -14,7 +14,7 @@ A successful trial can depend on flow. Changing the schedule can shift costs to 
 
 ## How the days run
 
-Revise the diagram on day 133. Return ranking advice on day 135. Close independent searches at minute 20 on day 136. Revise rankings and draft on day 137. Give written advice before day 138 editing. Collect both bid leaves and return privately in five supervised minutes before day 139. Remove both.
+Revise the diagram on day 133. Return ranking advice on day 135. Copy both Keep keys before sealing searches at minute 20 on day 136. Revise rankings and draft from those choices on day 137. Give written advice before editing. If combined, correct the closed paragraph separately and retry starting counts in class. On both calendars check the separate bid correction before collection. Return marked papers privately for filing only.
 
 ## The errors, in plain words
 

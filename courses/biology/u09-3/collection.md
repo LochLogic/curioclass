@@ -16,7 +16,7 @@ NOAA Fisheries, Dam Removals on the Elwha River, undated.
 
 **H1** In the early 1900s, two hydroelectric dams were constructed on the Elwha River in Washington State: the 32-m high Elwha Dam and the 64-m high Glines Canyon Dam. For over a century, these dams blocked anadromous fish from accessing over 90% of the watershed. The dams also blocked the natural delivery of sediment and wood to downstream habitats[.]
 
-**H2** After decades of lobbying by the Lower Elwha Klallam Tribe and allies, Congress passed the Elwha River Ecosystem and Restoration Act. Both dams were removed simultaneously over three years from 2011 to 2014[,] re-opening more than 70 miles of pristine salmon habitat. Dam removals of such magnitude had never been undertaken before.
+**H2** After decades of lobbying by the Lower Elwha Klallam Tribe and allies, Congress passed the […] Act. Both dams were removed simultaneously over three years from 2011 to 2014[,] re-opening more than 70 miles of pristine salmon habitat. Dam removals of such magnitude had never been undertaken before.
 
 Gloss. Anadromous fish breed in fresh water after living at sea.
 
@@ -71,6 +71,8 @@ US EPA, Recycling Basics and Benefits, undated.
 Gloss. Extract means take from nature.
 
 ## Source links | Outside search
+
+Editor’s note on H2. The correct title is *Elwha River Ecosystem and Fisheries Restoration Act* ([Public Law 102-495, section 1, October 24, 1992](https://www.govinfo.gov/content/pkg/STATUTE-106/pdf/STATUTE-106-Pg3173.pdf#page=1)).
 
 H, P and F. Courtesy of the National Oceanic and Atmospheric Administration. https://www.fisheries.noaa.gov/west-coast/science-data/dam-removals-elwha-river
 

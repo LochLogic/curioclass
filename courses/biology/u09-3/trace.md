@@ -18,4 +18,4 @@ Changed scope ___ . Revised query ___ . Matches ___ .
 | Keep | ___ | ___ | ___ | ___ |
 | Reject | ___ | ___ | ___ | ___ |
 
-Use the collection keys with agency, title, date and passage. Close this trace before planning.
+Use keys for agency, title, date and passage. Copy both Keep keys onto your outline, then seal the trace.
