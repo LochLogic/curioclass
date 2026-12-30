@@ -107,7 +107,4 @@ No critique, showing or second try is cut in either.
 
 ## For the lead
 
-Two rows of `data/progressions/arts.csv`, which are not this course's to edit:
-
-1. **`mu-g5-chord-changes`:** no finger stays down between F and C7. The middle finger lifts, and the first finger moves over one string at the same fret. The note still tells children to look for a finger that can stay down.
-2. **`mu-g5-write-song`:** the note lets a child write words alone, which leaves the tune part of MU:Cr2.1.5b unmet. The claim rests on every child settling a tune.
+Nothing open.

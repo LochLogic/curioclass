@@ -184,4 +184,3 @@ Neither cuts a critique, showing or second try.
 ## For the lead
 
 1. **Unit 7 has no recording of its lines yet.** By its own teacher's guide, the Country Dance and Song Society video shows a version for one or two dancers. Before the unit is built, find a recording of two facing lines shared with leave, or a guest. Without one, the unit is not offered.
-2. **The step row `da-35-safe-start` still has the jog on every floor.** Its new words are in the read report of 2026-12-30.
