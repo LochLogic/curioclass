@@ -14,7 +14,9 @@ Reference Wednesday, January 15, 2025, 04:00.
 
 City | Offset | Weekday | Time
 ---|---|---|---
-Seoul | 9 hours ahead | ______ | ______
-New York | 5 hours behind | ______ | ______
+Seoul | 9 hours ahead | ____________ | __________
+New York | 5 hours behind | ____________ | __________
 
-One worked move __________________
+One worked move
+
+______________________________________________________________________
