@@ -17,7 +17,7 @@ Complete only your assigned task. Use your notebook for extra space.
 
 **Direction.** Each ring has 17 beads. Write the assigned rule, beads from rings or rings from beads. Label the rate with both units. Show where 153 beads belong. For B, check the reverse factor. For H, show a labeled one-unit pair.
 
-**Challenge.** Design a record that fools someone checking only the first two rows. Explain the trap.
+**Challenge.** Design a three-row record beginning with (3,75) that fools someone checking only the first two rows. Choose two new inputs. Explain the trap.
 
 My work
 

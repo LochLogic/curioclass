@@ -160,7 +160,7 @@ s02-P18-6,"1,620 cm",,,B,Multiplies by the forward rate.
 s02-P19-1,"156 × 12 = 1,872 cm",,,B,Repeats the forward multiplier.
 s02-P19-2,"1,372 minutes",,,B,Multiplies the row count by the forward rate.
 s02-P19-3,"2,156 minutes for 154 rows",,,B,Multiplies rows by 14.
-s02-P19-4,7 + 4 and 7 + 6 with no units,,,H,Leaves off the quantities in the check.
+s02-P19-4,Unlabeled sums with no heading or other indication of what each number measures.,,,H,Use H only when the quantities cannot be identified. Accept shared headings or clear adjoining labels.
 s02-P19-5,23 cm,,,A,Adds the factor.
 s02-P20-1,7 and 77,,,H,Leaves the measures unnamed.
 s02-P20-2,3 works because 3 × 3 = 9.,,,C,Ignores the added row.
