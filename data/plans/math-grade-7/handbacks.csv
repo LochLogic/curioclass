@@ -22,12 +22,12 @@ from_day,to_day,what,where,minutes,error,note
 14,15,s02-X14,Warm-up,5,,"Return in folders and act on one private cue in minute one. Keep retrieval. C test all rows, H finish the unit sentence. Folded day 15 uses the day 13 return instead. Check the rate verdict privately in the last rate minute before Teach."
 15,16,s02-X15,Warm-up,5,,Return in folders and act on one private cue in minute one. Keep retrieval. A compare two quotients and identify the fixed difference.
 16,17,s02-X16,Warm-up,5,,"Return in folders and act on one private cue in minute one. Keep retrieval. B verify a one-second pair, H label the rate and check the decimal conversion."
-17,18,s02-X17,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
-18,19,s02-X18,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
-19,20,s02-X19,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
+17,18,s02-X17,Warm-up,1,,"Return in preloaded folders with a private cue. Preserve retrieval. If nearly and not yet together exceed a third, replace five repeated minutes in Teach with the largest repair. Compare the gap and ratio or check every row."
+18,19,s02-X18,Warm-up,1,,"Return in preloaded folders with a private cue. Preserve retrieval. If nearly and not yet together exceed a third, replace five repeated minutes in Together with the largest repair. Trace the belt rate both ways."
+19,20,s02-X19,Warm-up,1,,"Return in preloaded folders with a private cue. Preserve retrieval. If nearly and not yet together exceed a third, replace five repeated minutes in Teach with the largest repair. Compare gap and product or restore strips per minute."
 20,21,s02-X20,Warm-up,1,,"Return face down inside folders. Students turn the slip over, read privately and file it before the check. Defer coaching."
-20,22,s02-X20,repair,5,,Use the comparison within the same assigned group. Read the flagged feature before testing the repair.
-22,23,s02-X22,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
+20,22,s02-X20,repair,5,,Keep five minutes on every path to compare the slip with a worked contrast. For the same need use the shared fresh attempt in the next five. For a different need correct the slip and try s02-P22-10 during the first five minutes of parallel retry instead of extra verification. Check in minute five.
+22,23,s02-X22,Warm-up,5,,"Before opening supervise absent or unfinished students for five minutes away from answers. Collect privately, mark and return before feedback. Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third."
 23,24,s02-X23,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
 24,25,s02-X24a,Warm-up,2,,Return both on one slip. Pool two and three minutes for a single retrieval and repair.
 24,25,s02-X24b,Warm-up,3,,Return both on one slip. Pool two and three minutes for a single retrieval and repair.
@@ -44,9 +44,9 @@ from_day,to_day,what,where,minutes,error,note
 31,33,s02-X31,repair,4,,Use the comparison within the same assigned group. Read the flagged feature before testing the repair.
 33,34,s02-X33,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
 33,34,s02-X33,On your own,5,,First five minutes. Retry one unresolved representation before continuing.
-21,22,s02-M1a,Warm-up,1,,Return the whole packet in folders at the opening. Read this comment during retrieval.
-21,22,s02-M1b,Warm-up,1,,Return the whole packet in folders at the opening. Read this comment during retrieval.
-21,22,s02-M1c,Warm-up,1,,Return the whole packet in folders at the opening. Read this comment during retrieval.
+21,22,s02-M1a,Warm-up,1,,Return the numbered packet in the first minute. Trace this result and its printed feature cues to the original work.
+21,22,s02-M1b,Warm-up,1,,Return the numbered packet in the first minute. Trace this result and its printed feature cues to the original work.
+21,22,s02-M1c,Warm-up,1,,Return the numbered packet in the first minute. Trace this result and its printed feature cues to the original work.
 21,22,s02-M2a,comparison,1,,Return the whole packet in folders at the opening. Check this result privately during comparison.
 21,22,s02-M2b,comparison,1,,Return the whole packet in folders at the opening. Check this result privately during comparison.
 21,22,s02-M3a,comparison,1,,Return the whole packet in folders at the opening. Check this result privately during comparison.
@@ -77,3 +77,7 @@ from_day,to_day,what,where,minutes,error,note
 14,15,s02-X14,Teach,5,,"If more than a third miss (nearly and not yet together), use the first five minutes for the three-row verdict instead of extra panel drawings. Still missed after the cue or repair? One independent retry from s02-P15-8 in the first five minutes of On your own. Help the largest group."
 15,16,s02-X15,Together,5,,"If more than a third miss (nearly and not yet together), use the first five minutes for the gap comparison instead of repeat conversion tracing. Still missed after the cue or repair? One independent retry from s02-P16-6 in the first five minutes of On your own. Help the largest group."
 16,17,s02-X16,Teach,5,,"If more than a third miss (nearly and not yet together), replace the first five minutes of repeated bead sketches with the conversion and cart repair. After cue or repair check for remaining misses. Give one B or H retry from s02-P16-7 instead of extra wheel sketches in the first five minutes of On your own. Help the largest group and show the key in minute five. Keep on short days."
+17,18,s02-X17,On your own,5,,First five minutes on all paths. Help the largest remaining group start one independent retry. s02-P18-9 for A or C replaces extra point drawings. Check in minute five.
+18,19,s02-X18,On your own,5,,First five minutes on all paths. Help the largest remaining group start one independent retry. s02-P19-7 for B replaces extra loom tables. Check in minute five.
+19,20,s02-X19,On your own,5,,"Help the largest remaining group start one independent retry. For A or B use s02-P20-9 in place of extra tables. Work on (5,65) in minutes and strips for two minutes, add rows 8 and 11 in two and check in minute five on all paths."
+21,22,s02-P21-1,Warm-up,2,,Return both numbered scraps with Two directions and Private feedback. Trace both doubled sides on the retrieval scrap during the factor check.

@@ -164,7 +164,7 @@ s02-P19-4,7 + 4 and 7 + 6 with no units,,,H,Leaves off the quantities in the che
 s02-P19-5,23 cm,,,A,Adds the factor.
 s02-P20-1,7 and 77,,,H,Leaves the measures unnamed.
 s02-P20-2,3 works because 3 × 3 = 9.,,,C,Ignores the added row.
-s02-P20-3,The next output must be 110.,,,F,Extends a sample with certainty.
+s02-P20-3,The three rows prove that the next observation must be 110 even without a stated rule.,,,F,Extends a sample with certainty.
 s02-P20-4,The first three still prove the pattern.,,,C,Ignores the fourth row.
 s02-P20-5,68 and 71,,,A,Adds the same gap to each input.
 s02-P20-6,Only 195 is possible.,,,F,Assumes an unstated rule.
@@ -173,7 +173,7 @@ s02-P21-1,46 by 31 cm,,,J,Changes only the first side.
 s02-P22-1,5 and 5,,,B,Uses the forward factor twice.
 s02-P22-2,Only 48 can follow.,,,F,Treats the observed pattern as guaranteed.
 s02-P22-3,"2,116 borders",,,B,Multiplies dots by dots per border.
-s02-P22-4,79 and 82,,,A,Adds the first gap to each input.
+s02-P22-4,135 and 138,,,A,Adds the first gap to each input.
 s02-P22-5,r = 17b,,,B,Reverses the rate.
 s02-P22-6,Any two matches are enough.,,,C,Skips the final row.
 s02-P18-7,Multiply by 5/2 again.,,,B,Repeats the forward factor.
@@ -192,3 +192,13 @@ s02-P14-8,"90, 135 and 26.",,,H,Leaves meters and seconds off the answers.
 s02-P14-9,91 panels,,,A,Subtracts the 140 gap between tiles and panels instead of dividing by 11.
 s02-P15-10,929.5 minutes for 143 meters,,,B,Multiplies the distance by the rate.
 s02-P16-9,"14 and 26, since each output is 6 more.",,,A,Keeps the fixed gap instead of the multiplier.
+s02-P17-9,All fit because the first two work.,,,C,Skips the last row.
+s02-P18-8,r = 22s.,,,B,Repeats the forward factor.
+s02-P18-9,Add 54 throughout.,,,A,Keeps the first gap.
+s02-P19-6,Multiply rows by 26.,,,B,Uses the forward rate to find time.
+s02-P19-7,t = 23d.,,,B,Repeats the forward factor.
+s02-P20-8,Only 464 can occur.,,,F,Assumes an unstated rule.
+s02-P22-8,The first two matches settle it.,,,C,Skips the break.
+s02-P22-9,27 packs per card.,,,B,Reverses units without changing the factor.
+s02-P22-10,All fit because 138/6 is 23.,,,C,Skips the other rows.
+s02-P20-9,Use 1/13 strip per minute.,,,B,Reverses the stated units.

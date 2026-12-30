@@ -11,11 +11,11 @@ Name ______________________________     Date ______________
 
 Invented for practice.
 
-Complete only your assigned task. Draw on the back if needed.
+Complete only your assigned task. Use your notebook for extra space.
 
-**Table.** A proportional rule includes (7,77). Complete the rows for inputs 9 and 12. Which different output at 12 would break the rule?
+**Table.** A proportional rule includes (7,133). Write the rule and complete the rows for inputs 9 and 12. Give a different output at 12 that breaks it. For A, compare the gaps and quotients. Could adding the first gap work throughout? For C, tick and divide every matching row. For F, explain what your conflicting row shows.
 
-**Direction.** Each ring has 17 beads. Write the rule in the assigned direction, beads from rings or rings from beads. Show where 85 beads belong.
+**Direction.** Each ring has 17 beads. Write the assigned rule, beads from rings or rings from beads. Label the rate with both units. Show where 153 beads belong. For B, check the reverse factor. For H, show a labeled one-unit pair.
 
 **Challenge.** Design a record that fools someone checking only the first two rows. Explain the trap.
 
@@ -29,7 +29,7 @@ ___________________________________________________________
 
 ___________________________________________________________
 
-My check by grouping, plotting or substitution
+My check by grouping or substitution
 
 ___________________________________________________________
 
