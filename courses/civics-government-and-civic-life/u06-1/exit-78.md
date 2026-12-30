@@ -12,7 +12,11 @@ Folder number __________
 
 Invented for practice. An editor reports that delegates demanded protection for enslavers taking people into new territories. They then voted to leave the Union. An unsigned bulletin copies the account.
 
-Use exit card 78. How much independent support does the editor file give for a specific motive behind the vote?
+Use exit card 78. What motive for the vote does the editor’s report support, and how much independent support do the two accounts give for it?
+
+____________________________
+
+____________________________
 
 ____________________________
 

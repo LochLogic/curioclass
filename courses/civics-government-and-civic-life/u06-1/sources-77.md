@@ -19,7 +19,7 @@ In 1860 and 1861 conventions defended slavery. Enslavers feared limits on its sp
 
 *Curio Class paraphrase • South Carolina and Mississippi conventions, National Park Service and Library of Congress.*
 
-Black abolitionists campaigned against slavery. Antislavery societies sent petitions to Congress and held abolition meetings. During the war enslaved people acted to secure freedom.
+Black abolitionists campaigned against slavery. Antislavery societies sent petitions to Congress and held abolition meetings. During the war enslaved people acted to secure freedom, and almost 200,000 Black soldiers and sailors fought for it.
 
 *Curio Class paraphrase • Library of Congress and National Archives.*
 
