@@ -39,12 +39,12 @@ Eastern Mediterranean ⇄ Asia, open
 | Exports, labor and slave trade growth, African and European roles | Political power and control |
 |---|---|
 | _____________________ | _____________________ |
-| **Population, interacting causes** | **Social hierarchy, missions and responses** |
+| **Population. Explain how three pressures combined to increase deaths.** | **Social hierarchy, missions and responses** |
 | _____________________ | _____________________ |
 
 ## Shores
 
-G1. Colonial authorities supported plantations in Brazil and the Caribbean where enslavers forced people to produce sugar. (Slavery and Remembrance.)
+G1. European planters expanded sugar cultivation in Brazil and the Caribbean. They forced enslaved Africans to grow cane on plantations. (Slavery and Remembrance.)
 
 G2. Spanish growers cultivated potatoes brought from Peru in the sixteenth century. Tubers circulated elsewhere in Europe. (Food and Agriculture Organization.)
 
@@ -60,8 +60,8 @@ Land and routes __________ Evidence limit __________
 
 I. Atlantic trading connections strengthened some coastal rulers while weakening Kongo's control over trade and people.
 
-S1. Captain Thomas Phillips, Hannibal voyage, 1693 to 1694, published 1732. He recorded commercial results at Whydah (Ouidah), Bight of Benin, in 1694.
+S1. Captain Thomas Phillips, Hannibal voyage 9714, 1693 to 1695. His journal (published 1732) names 1693 and 1694 in its title. He recorded trade results at Whydah (Ouidah), Bight of Benin, in 1694.
 
 Some imports sold poorly. Local elites offered captives for sale. Prices were settled before the king. Phillips describes guarding captives to prevent escape.
 
-Represented __________ Absent __________ Effect on I __________ Further evidence __________
+Writer and whose actions he reports __________ Absent __________ Effect on I __________ Further evidence __________
