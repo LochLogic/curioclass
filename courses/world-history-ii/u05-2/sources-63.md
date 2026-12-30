@@ -9,15 +9,15 @@ credit: Curio Class summaries and credits on sheet
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-**Arguments | Curio Class summaries of proposals and retrospective analysis**
+**Arguments | Curio Class pairs each explanation with a historical challenge.**
 
-Keynes, 1933 letter • When private demand falters, public spending can restore incomes and orders.
+Keynes, 1933 letter • Borrowing for public works could revive weak demand. In 1932 Hayek and colleagues warned that public borrowing could raise rates for private firms.
 
-Von Mises, 1931 argument • Easy credit can steer funds toward unsound investments. Keeping them afloat can delay adjustment.
+Von Mises, 1931 • Let unsound investments fueled by easy credit adjust. Fisher (1933) warned that forced sales could drive prices down, making debts harder to repay.
 
-Hayek, 1931 lectures, revised 1935 • Cheap credit can distort which stages of production expand. Repeating the expansion risks further distortion.
+Hayek, 1931 lectures, revised 1935 • Renewed cheap credit could again distort which production stages expand. Sraffa (1932) questioned why expansion must unravel when firms could keep new equipment.
 
-Friedman and Schwartz, 1963 study • Bank failures and shrinking money deepened the collapse. Monetary authorities could have prevented severe contraction.
+Friedman and Schwartz, 1963 • Authorities could have limited the slump by stopping bank failures from shrinking the money supply. Critics cited by Bernanke (2004) argued that falling output itself reduced the need for money.
 
 | Author | Problem | Proposed action | Possible objection |
 |---|---|---|---|

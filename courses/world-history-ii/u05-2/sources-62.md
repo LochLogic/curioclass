@@ -23,9 +23,16 @@ Bank of England, 2018 update. Selected historical estimates track UK employment 
 
 Hetzel, 2002, table 2, selected to trace Germany’s downturn. Wholesale prices, 1913 = 100. Consumer prices, 1913/14 = 100 (Statistical Yearbook 1935/36, table 11).
 
-**Earlier German price chart | Brunnermeier and colleagues, 2023, first chart on inflation, summarized**
+**Germany, 1923 | Brunnermeier and colleagues, 2023, first inflation chart. Selected monthly values from Bry, 1960, table A-41.**
 
-In 1923 wholesale and living costs surged. On a logarithmic axis equal steps show equal factors. Trace each later trend separately. Which changed direction? __________________
+| Price index (1913/14 = 1) | January | June | November |
+|---|---|---|---|
+| Wholesale | 2,785 | 19,385 | 725.7 billion |
+| Cost of living | 1,120 | 7,650 | 657 billion |
+
+Both lines use logarithmic scales. Through June 1922 the left ticks read 1, 10, 100. For 1923 use the right ticks, 1, 1,000, one million, one billion, one trillion.
+
+Trace each later trend separately. Which changed direction? __________________
 
 **Roosevelt | Radio address, March 12, 1933, reassurance summarized**
 
