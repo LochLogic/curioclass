@@ -2,80 +2,24 @@
 piece: opener
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft 5, not yet taught
+version: draft 6, not yet taught
 credit: Curio Class
 ---
 # What travels across the sea?
 
-Ask who passes on knowledge and makes decisions today. Separate sites, periods and issuers. Withdraw models on 75 and all aids on 76. Before scheduling, refer both day 75 returns to the lead. Protect separate private claim correction time before assessment. Share is full. Return the slip face down. Face numbered spaces with sources on two folded sheets. Supervise remaining makeup time privately before feedback. Preserve fifty minutes on both calendars for 76 and 77.
+Ask who passes on knowledge and makes decisions today. Separate sites, periods and issuers. Withdraw models on 75 and all aids on 76. On 76 students read one private cue on the day 75 slip and one on the claim in the first minute, then put both away. Every harbor miss is retaught in round one on 77. Lay the response sheet beside the source sheet. Supervise remaining makeup time privately before feedback. Preserve fifty minutes on both calendars for 76 and 77.
 
-Reserve ten 63-minute evening blocks between them, three papers each. Flag insufficient time before scheduling. Check all 69 cells closely, especially causes and limits. Allow 17 minutes 15 seconds plus 3 minutes 45 seconds for cues per paper, 630 minutes total. Keep original marks. On 77 reserve the last five minutes for independent retries behind standing folders, first answers face up outside. Allow 30 × 8 = 240 seconds for visits, 29 between desks and 31 for closing.
+Marking takes twelve 30-minute blocks. Start 77 only when it is done. If it runs late, teach day 78 first. Check all 69 cells closely, especially causes and limits. Allow 12 minutes a paper, 360 minutes total. Keep original marks. On 77 reserve the last five minutes for independent retries behind standing folders, first answers face up outside. Allow 30 × 8 = 240 seconds for visits, 29 between desks and 31 for closing.
 
 Label invented tasks as made up. Use only the printed text about communities. No personal questions, reenactments, restricted knowledge, designs, people pictures or remains. Anyone may pass in public talk. Offer neutral reading, raised lines, large print or a scribe. An adult may question practice at home.
 
-Pass by row. Fifteen pairs talk one minute each way or exchange notes. Close practice before exits. On 73 to 75 stage practice outside folders. Normally release immediately for five contrast minutes. For makeups supervise unseen slips from the bell. Peers silently retrieve for 30 seconds, write a rival and test for 120, then practice the prior skill for 150 (shears, gardeners or yarn respectively). Collect at five. Allow 30 seconds for folder release, cues and late retrieval, then 150 to finish and check. Late writers begin the case then. Scan late marks during independent writing. Lead the largest group. Retry once in Teach if over one third missed, otherwise in the first five of On your own. Preserve thirteen minutes alone.
+Pass by row. Fifteen pairs talk one minute each way or exchange notes. Close practice before exits. On 73 to 75 stage practice outside folders. Normally release immediately for five contrast minutes. For makeups supervise unseen slips from the bell. Peers silently retrieve for 30 seconds, write a rival and test for 120, then practice the prior skill for 150 (shears, gardeners or yarn respectively). Collect at five. Allow 30 seconds for folder release, cues and late retrieval, then 150 to finish and check. Late writers begin the case then. Scan late marks during independent writing. Lead the largest group. Writers with sound work write one claim the slip supports and one it cannot, swap and test both. Missed means nearly or not yet. Retry once in Teach if over one third missed, otherwise in the first five of On your own. Preserve thirteen minutes alone.
 
-Use has it for supported answers, nearly for one gap and not yet for missing reasoning. Mark ordinary and late work at twenty seconds each that evening. Return privately next opening. See Who can tell us about a place? for older cases through 74. Retry late or repeated day 73 needs on 75. File late day 74 with the day 75 return on 76. Reserve separate supervised makeup time for Harbor register before all fifty assessment minutes. Return that makeup privately on 77. Protect the harbor repair even with another miss. Bays remains separate. Next-day teaching needs a small group or ten minutes above one third. No deferral is assumed.
+Use has it for supported answers, nearly for one gap and not yet for missing reasoning. Mark ordinary and late work at twenty seconds each that evening. Return privately next opening. See Who can tell us about a place? for older cases through 74. Retry late or repeated day 73 needs on 75. File late day 74 with the day 75 return on 76. Reserve separate supervised makeup time for Harbor register before all fifty assessment minutes. Return that makeup privately on 77. Protect the harbor repair even with another miss. Bays remains separate, in round one on 77.
 
 ## Assessment directions for the teacher
 
-Day 76. Allow two minutes for returns and opening. Read the goal, headings and cues aloud in three minutes. Combine each cue and direction once. Keep sources visible. Use short phrases. Underline supporting words.
-
-Item 1a Use P’s title to name places 1–7.
-
-Item 1b Use the key to match letters to Coral Sea, Bay of Bengal, South China Sea, Great Victoria Desert and Great Barrier Reef.
-
-Item 1c Use the compass. Which direction is Australia from New Zealand?
-
-Item 1d Distance F to F?
-
-Item 1e Explain a pattern across two panels.
-
-Item 2a–c Q. Which country has both a capital and another marked city? Name the country, capital and other city in order.
-
-Item 2d–e Capital latitude and longitude?
-
-Item 2f Capital from Suva?
-
-Item 2g–h Add two new map facts to Q’s sentence.
-
-Item 3a P/R. In spaces 1 to 7 link location, landform, climate and resources to settlement, population size and work in Australia.
-
-Item 3b Same links for Vietnam.
-
-Item 3c Same links for small Pacific islands.
-
-Item 3d Compare dated totals.
-
-Item 3e Another population influence?
-
-Item 4a. Explain a similarity and difference linking practices and environments. Cite each S card in spaces 3 and 4.
-
-Item 4b Justify rejecting one generalization.
-
-Item 5a1 Infer a social feature per account. What connects the decisions? Cite one detail each.
-
-Item 5a2 Qualify by region and present practice.
-
-Item 5bU1 U observation?
-
-Item 5bU2 Early cultural inference?
-
-Item 5bU3 Limit?
-
-Item 5bU4 Modern author?
-
-Item 5bU5–6 Purpose with underlined words?
-
-Item 5bV1 One observation from V?
-
-Item 5bV2 Infer skill and connection.
-
-Item 5bV3 Vessel or route gap?
-
-Item 5bV4 Modern author?
-
-Item 5bV5–6 Purpose with underlined words?
+Day 76. Allow one minute for the private cues and one to open and number both sheets. In three minutes read every direction printed on the response sheet aloud once, exactly as printed. Keep sources visible. Add no hints.
 
 ## Private day 77 assignments
 

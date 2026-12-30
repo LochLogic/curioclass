@@ -2,11 +2,13 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: Curio Class
-teacher_note: Print for each student. Use the back for longer notes.
+teacher_note: Print for each student. Notes and evidence go in the notebook.
 ---
 # A find and a decision
+
+<style>body.student {font-size:12pt;line-height:1.25} .student p {margin:.3em 0} .student td {height:1.2in} .student th {width:20%} .student .foot {margin-top:.35em}</style>
 
 Made up. An imported brick matches clay from pits A and B. [[s06-P74-1]]<br>Possible pits ___ Carrier ___ Stops ___
 
@@ -36,6 +38,4 @@ Optional start. This account helps answer ___ because ___.
 
 Revise the log. Who can speak about care today?
 
-Notes ____________________________________________________
-
-Evidence ____________________________________________________
+Notes go in your notebook.

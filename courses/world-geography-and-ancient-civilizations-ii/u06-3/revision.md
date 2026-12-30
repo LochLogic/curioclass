@@ -49,11 +49,11 @@ Made up except public reports. Dock expanded 1962, opened 1931. Earlier ___ → 
 
 **Alone.** Diagram and explain. Then test with your student page.
 
-Maps. Square = seat. Dot = town on inlet. [[s06-P77-19]] Then [[s06-P77-15]]
+Maps. Square = seat. Dot = town on inlet. [[s06-P77-19]] Then: [[s06-P77-15]]
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 117" width="100%" role="img" font-family="Arial" font-size="17"><rect width="600" height="117" fill="white"/><path d="M90 35H360V110H90ZM145 35V110M305 35V110M90 57H360M90 92H360" fill="none" stroke="#888" stroke-width="1.4"/><text x="118" y="24" font-family="Arial" font-size="17">132°E</text><text x="277" y="24" font-family="Arial" font-size="17">133°E</text><text x="23" y="63" font-family="Arial" font-size="17">13°S</text><text x="23" y="98" font-family="Arial" font-size="17">14°S</text><circle cx="305" cy="92" r="3" fill="black"/><text x="317" y="86" font-family="Arial" font-size="17">T</text><text x="377" y="48" font-family="Arial" font-size="17">N ↑</text><text x="425" y="23" font-family="Arial" font-size="17">Inlet    N ←</text><text x="445" y="61" font-family="Arial" font-size="17">Seat</text><text x="544" y="61" font-family="Arial" font-size="17">Town</text><path d="M426 49H438V61H426Z" fill="black" stroke="#333" stroke-width="1.4"/><circle cx="533" cy="55" r="5" fill="black"/><path d="M425 83H575M425 76V90M475 76V90M525 76V90M575 76V90" fill="none" stroke="#333" stroke-width="1.4"/><text x="426" y="111" font-family="Arial" font-size="17">40 km per interval</text></svg>
 
-Quarries. Hill, 540 residents. Dry Flats, 260, well. Both counts from 2018. A rail stop opens beside each quarry. [[s06-P77-20]] Then [[s06-P77-16]]
+Quarries. Hill, 540 residents. Dry Flats, 260, well. Both counts from 2018. A rail stop opens beside each quarry. [[s06-P77-20]] Then: [[s06-P77-16]]
 
 Public reports. Rangers and Traditional Owners join scientists to tag turtles at Maizab Kaur.<br>
 Torres Strait Regional Authority · paraphrase only.
@@ -63,7 +63,7 @@ Torres Strait Regional Authority · paraphrase only.
 Rangitāne seeks responsibility for managing more of Te Pokohiwi o Kupe.<br>
 Rangitāne, 2025 meeting update · paraphrase only.
 
-Basket. A museum catalog from 2001 describes an earlier repaired basket. Reeds grow in two valleys. “Please send stitch sketches.” [[s06-P77-22]] Then [[s06-P77-17]]
+Basket. A museum catalog from 2001 describes an earlier repaired basket. Reeds grow in two valleys. “Please send stitch sketches.” [[s06-P77-22]] Then: [[s06-P77-17]]
 
 **Partners only.** Older trace cue [[s06-P77-10]]<br>
 Bay cue [[s06-P77-9]]<br>
