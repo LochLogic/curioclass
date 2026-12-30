@@ -17,6 +17,6 @@ Notice of forced separation, abuse and religious coercion. Read privately. Choos
 
 **Path B. Daily time and memory.** Interior documents children being organized for military drills. The coalition’s interview project makes room for survivors to describe school life in their own accounts. Consider what a timetable alone might leave out.
 
-**Civic record.** The Navajo Nation’s Office of Navajo Government Development publishes proposals for government reform.
+**Civic record.** The Navajo Nation’s Office of Navajo Government Development publishes proposals for government reform. The Nation’s presidential offices are in Window Rock, Arizona. (Navajo Nation Veterans Administration.)
 
 Source ___ Control over daily life ___ Work to preserve memory ___ Limit ___

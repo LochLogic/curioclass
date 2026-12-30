@@ -13,7 +13,9 @@ credit: Adapted from Since Time Immemorial, Washington OSPI, CC BY 4.0; content 
 
 **A nation’s account.** The Nez Perce Tribe describes federal imposition of allotment. A surveyor came to assign individual parcels. The Tribe separately explains that it retained rights to fish at customary stations beyond the reservation. Courts have upheld those treaty rights. (Nez Perce Tribe, History.)
 
-**Comparison.** Reopen yesterday’s quotation set without completed examples. Attribute the expectation to the policy’s supporters. Keep records of a particular nation separate from estimates across many nations.
+The Tribe’s elected executive committee works to protect treaty rights. Tribal headquarters are in Lapwai, Idaho. (Nez Perce Tribe, About.)
+
+**Comparison.** Test yesterday’s benefit and acquisition claims against the results. Distinguish nationwide estimates from the Tribe’s experience.
 
 | Question | Source and date | Detail | Assumption tested |
 |---|---|---|---|

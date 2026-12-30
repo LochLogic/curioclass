@@ -7,38 +7,36 @@ credit: Curio Class. Sources credited in the text and course source list.
 ---
 # Revision and transfer
 
-Invented for practice except the cited naturalization rule. Use one row in your group. Write on lined paper. First distinguish what the records establish. Retry on the second line. Save the last line for fresh application.
+Invented for practice except the credited sources. Mark the key fact in the first record. Explain what it supports and a competing inference it cannot prove. Repeat with the second record and check both against your cue. Save Retry and Fresh until asked.
 
 **School**
 
-A day academy advertised free tuition. Only residents could enroll. A rule expanded admission in May. The register stops in April. Two classes had different laboratory hours.
+**A** (1) A free academy enrolls residents only. (2) A public lab admits seniors only. *Check.* Compare the label with the entry rule.
 
-Retry. A workshop promised weekend access. A dated log records six Saturday visits.
+**Retry A.** [[s06-P109-5]]
 
-Fresh. A course promises a microscope for each pair. Ten pairs are enrolled. The supply log lists four working microscopes.
+**B** (1) A May order expands admission. The register ends in April. (2) A funding decree has no payment record. *Check.* Separate legal change from measured recovery.
+
+**Retry B.** [[s06-P109-6]]
+
+**C** (1) Two classes had unequal laboratory hours. (2) Only one section had tutors. *Check.* Examine preparation before inferring ability.
+
+**Retry C.** [[s06-P109-7]]
+
+**School fresh.** A course promises a microscope for each pair. Ten pairs are enrolled. The supply log lists four working microscopes.
 
 **Evaluation**
 
-An editor opened a letters column. Two papers printed the same reader’s praise. A boast in the featured story belongs to a fictional athlete.
+**D** (1) An editor opened a letters column. (2) A college authorized teaching courses. *Check.* Separate opportunities created from effects measured.
 
-Retry. In a sea story the captain calls his own voyage flawless.
+**Retry D.** [[s06-P109-8]]
 
-Fresh. A theater program lists three performances. A spectator’s letter praises the final scene.
+**E** (1) Two papers reprint one signed letter. (2) Three catalogs quote one review. *Check.* Count independent authors and limit reach.
 
-**Land and nationhood**
+**Retry E.** [[s06-P109-9]]
 
-A town map omits an occupied orchard. County rules require a division. Gardeners choose plots under those rules. The town continues to issue water permits.
+**I** (1) A fictional athlete boasts of winning unfairly. (2) An invented detective praises deceit. *Check.* Separate a character’s speech from an author’s position.
 
-Retry. Town minutes record a vote to retain a public path.
+**Retry I.** [[s06-P109-10]]
 
-Fresh. A parks file contains a proposal to transfer a meadow. The decision page is missing.
-
-**Citizenship**
-
-Return to the three case files. Trace who was born where, which government acted and whose protection was at issue. Separate national membership, state duties and election rules.
-
-Retry. A residence record lists an arrival date but contains no certificate or grant.
-
-Fresh. An adult applicant from France classified as white files a petition in 1895. The racial eligibility rule then included white applicants. (National Archives, Race, Nationality, and Reality.)
-
-Evidence ___ Revised claim ___ Limit ___
+**Evaluation fresh.** A theater program lists three performances. A spectator’s letter praises the final scene.

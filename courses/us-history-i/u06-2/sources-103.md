@@ -7,7 +7,7 @@ credit: Curio Class. Sources credited in the text and course source list.
 ---
 # Plains wars and military violence
 
-Notice of killing and forced displacement. Use the short chronology and either pair of accounts silently.
+Killing and forced displacement. Read either pair silently.
 
 **Chronology**
 
@@ -19,16 +19,18 @@ Notice of killing and forced displacement. Use the short chronology and either p
 
 1890. The US Seventh Cavalry surrounded a Lakota camp at Wounded Knee and killed Lakota people, including noncombatants, in a massacre. (National Museum of the American Indian.)
 
+**Governments today, from their own records.** The Lower Sioux Indian Community, a Dakota community, elects a council near Morton, Minnesota. The Cheyenne and Arapaho Tribes list government offices in Concho, Oklahoma.
+
 **Two perspectives, National Park Service, Wounded Knee nomination, PDF pages 119 and 123**
 
-Lakota survivor Joseph Horn Cloud recalled seeing people captured at a ravine. His account places people away from the center of camp.
+Lakota survivor Joseph Horn Cloud recalled captures at a ravine beyond the camp center.
 
-Army response. General Miles heard about severe losses among noncombatants and doubted early reports. He questioned how the troops had been positioned and whether soldiers had fired across each other’s lines.
+General Miles heard of heavy noncombatant losses. He questioned early reports, troop placement and possible crossfire.
 
 **Brief pair.** Horn Cloud recalled capture near a ravine. Miles questioned early military accounts and the placement of soldiers.
 
 Actor ___ Action ___ Missing viewpoint ___
 
-Use one space per two years from 1862 to 1890. Place odd years halfway.
+Each gap spans two years. Mark 1870, 1880 and 1890. Put odd years halfway.
 
 1862 | ___ | ___ | ___ | ___ | ___ | ___ | ___ | ___ | ___ | ___ | ___ | ___ | ___ | 1890

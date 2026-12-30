@@ -8,17 +8,17 @@ audience: teacher
 ---
 # Section 6.2 key for practice
 
-**P102-1.** The southeastern homeland in Georgia, where the state asserted authority. (F)
+**P102-1.** In the southeastern homeland, enforcing Georgia’s claim in northern Georgia could override Cherokee decisions on their own land. (F)
 
 **P102-2.** H and R overlap between 104° and 103° west. (F)
 
-**P102-3.** The treaty promised undisturbed occupation. Congress took the Hills and the award addressed value with interest without restoring the land. Oglala government at Pine Ridge and Rosebud government at Rosebud continue. (L)
+**P102-3.** Congress took the Hills despite promised undisturbed occupation. The 1980 award with interest addressed monetary loss and left land control unchanged. Only the governments’ own records here locate continuing Oglala government at Pine Ridge and Rosebud government at Rosebud. The award determines neither government’s present powers. (L)
 
 **P103-1.** A route does not identify who lives there. (F)
 
 **P103-2.** US troops attacked a Cheyenne and Arapaho village. (N)
 
-**P103-3.** 1862 Dakota displacement and 1864 Sand Creek preceded the 1868 treaty. Gold pressure in 1874 preceded the 1877 taking. The Seventh Cavalry killed Lakota people in 1890. Horn Cloud recalls capture while Miles questioned troop placement. Neither alone explains the whole campaign. (L)
+**P103-3.** The US-Dakota War (1862) preceded forced exile. Sand Creek (1864) preceded the treaty (1868). Gold incursions after 1874 increased pressure on protected land Congress took in 1877. The Seventh Cavalry massacred Lakota people at Wounded Knee in 1890. Horn Cloud recalls capture while Miles questions troop placement. (L)
 
 **P104-1.** They locate land arrangements and removal, leaving consent, enforcement and continuing powers to other evidence. (F)
 
@@ -26,9 +26,9 @@ audience: teacher
 
 **P104-3.** Section 1 prioritizes presidential judgment about farming and grazing. Section 2 assumes individual selection with assigned substitutes. Together they favor federal ideas about individual agriculture. (K)
 
-**P105-1.** The machines as cause. Hours or staffing might also have changed. (K)
+**P105-1.** Output rose. The claim that machines caused it needs evidence because longer hours could also raise output. (K)
 
-**P105-2.** The Bureau of Indian Affairs reports over 90 million acres lost from Native control. (L)
+**P105-2.** Federal examples include the Bureau of Indian Affairs estimate of over 90 million acres lost from Native control or its report of divided ownership interests. Tribal examples include imposed parcel assignment or continuing treaty rights in the Nez Perce Tribe’s account. Accept one documented result with its source. Exclude predictions. (L)
 
 **P105-3.** Supporters expected farming, yet tools could be unaffordable. Large losses accompanied the policy. The Tribe describes imposed surveys, challenging claims of local direction. Accept another supported evaluation. (K)
 
@@ -42,12 +42,64 @@ audience: teacher
 
 **P107-2.** City officials denied permission to Chinese laundry operators, who could claim equal protection. (G)
 
-**P107-3.** Elk’s birth claim failed on jurisdiction. Wong qualified by birth to settled parents. Yick Wo protected Chinese operators against biased enforcement. Every group has protection against unequal treatment and deprivation without due process, regardless of citizenship. (G, H, J, M, O)
+**P107-3.** Elk’s tribal allegiance at birth failed the Court’s jurisdiction test. Treaty or statute offered other routes compatible with tribal membership. Wong’s US birth to settled nondiplomats conferred citizenship only on him. Unequal permit denials in Yick Wo violated protection for noncitizens. In 1890 the eligible European man could apply, women’s routes could depend on marriage and Chinese immigrant men and women faced the 1882 naturalization bar, separate from entry limits. For all these residents, including Mexican and Native residents, states owe lawful process before deprivation and equal protection. Citizenship alone cannot settle voting. (G, H, J, M, O)
 
 **P109-1.** The three visitors praised the festival. Other opinions are unknown. (E)
 
-**P109-2.** School records show actual workshop use. A fictional captain expresses a character’s opinion. A town vote records action. Residency alone leaves the citizenship grant open. Judge only the assigned line. (A, E, K, H)
+**P109-2.** Use the assigned letter’s key below. Credit its distinction with evidence from that retry only.
+
+**P109-5.** No. The audition restricts entry despite free tuition. (A)
+
+**P109-6.** The legal requirement changed. Actual courses and recovery of lost preparation are unproved. (B)
+
+**P109-7.** Extra practice could explain the difference. Talent alone cannot be inferred. (C)
+
+**P109-8.** Publication gave these writers an audience without proving an end to discrimination. (D)
+
+**P109-9.** One critic. The copies cannot establish wider reader opinion. (E)
+
+**P109-10.** The fictional captain approves. The author could disagree. (I)
+
+**P109-11.** No. The map tracks roads. Permits indicate authorized use, though actual occupancy remains uncertain. (F)
+
+**P109-12.** The town required the move. Site selection gives no evidence of consent to relocation. (K)
+
+**P109-13.** The vote shows continued authority despite loss of land. (L)
+
+**P109-14.** Only four eligible members signed. The witness cannot supply the fifth. (P)
+
+**P109-15.** Residents are persons. Taking shops implicates due process and selective treatment implicates equal protection. (G)
+
+**P109-16.** No. The citizen falls short of the separate residence requirement. (H)
+
+**P109-17.** The birth establishes the child’s status only. Parents needed their own route and faced the bar. (J)
+
+**P109-18.** No. Both memberships can coexist. The nation determines its own citizenship. (M)
+
+**P109-19.** Both have person protections. The French applicant met the racial condition while the Chinese immigrant faced the statutory bar. (N)
+
+**P109-20.** Elk’s birth failed the Court’s jurisdiction test. A treaty or statute could confer citizenship separately. (O)
 
 **P109-3.** Correct the selected link using an accurate detail and limit the inference to what it supports. For example, the comparison of signatures with the treaty requirement establishes a shortfall. (A, B, D, E, K, L, H)
 
-**P109-4.** The log shows short supply, not use by each pupil. The letter shows one response, not general opinion. The proposal lacks a decision. Eligibility permits application without proving admission. Judge one panel only. (A, E, K, H)
+**P109-4.** Four working microscopes for ten pairs would prevent simultaneous use by every pair. Actual use is unknown. Three shows were scheduled, with completion unknown, or one spectator praised a scene without establishing consensus. A transfer was proposed. Approval and execution are unknown. The petitioner met the racial condition, but naturalization is unproved. Accept any supported inference and explicit limit for the assigned panel. (A, E, K, H)
+
+**P103-5.** Miles questioned troop placement. Horn Cloud recalled capture near a ravine. Neither establishes that placement alone explains the killings. Using only Miles misses a survivor’s evidence. (N)
+
+**P104-5.** Cleveland’s “present and future needs” suggests benefits to households. Harrison’s “cession to the United States” points to acquiring Native land. Both motives could coexist. (K)
+
+**P105-4.** No. The school required minutes. The club chose who recorded them within that rule. (K)
+
+**P106-4.** Publishing reform proposals shows the Navajo Nation’s office still conducts government work. The notice leaves adoption unproved. (L)
+
+**P107-4.** Two delegates requested better lighting. The others’ views are unknown. (N)
+
+**P107-5.** VIII protected property and gave nationality options. IX promised incorporation and interim protection pending full rights. Fees in land could erode holdings despite those protections. They reveal no individual’s citizenship date. (N)
+
+**P109-22.** Only the two recorded interviews support the conclusion. Other pupils’ experiences are unknown. (N)
+
+**P109-23.** Both duties apply to persons, including noncitizens. State seizure requires lawful procedure and unequal enforcement raises equal protection. (G)
+
+**P109-24.** No. Citizenship establishes status. The separate registration condition remains unverified. (H)
+
+**P105-5.** Farm costs weaken Cleveland’s household benefit claim. Loss of over 90 million acres from Native control fits Harrison’s acquisition aim. Outcomes alone cannot establish intent. (K)
