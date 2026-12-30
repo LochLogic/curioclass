@@ -85,7 +85,8 @@ spent, account settings.
 - **Arts and Music was rebuilt from the top** (Lemay, 2026-12-29): 51 courses replace the 20 band courses. K to 5 is
   music and visual art, 64 lessons a year, with two optional drama and dance sets; grades 6 to 8 have 15 studios; high
   school has 22 courses. The program and its rules: [courses/arts/PROGRAM.md](courses/arts/PROGRAM.md). The progressions
-  and all 51 frames are written and read. Next: scopes, then unit plans, each finished before the next; the owner sees
+  and all 51 frames are written and read, and so are the 14 K to 5 scopes (2026-12-30; open items in later.csv L332).
+  Next: grades 6 to 12 scopes and the first K to 5 unit plan; the owner sees
   the first unit plan before any lesson is written. The lead writes them for now; the Gemini helper has no arts work until an issue is labeled for it. Keep arts out of Codex queues.
 - **Old arts plans are scrap** (Lemay, 2026-12-29): kept whole on the git branch
   `archive/arts-20-courses-2026-12-29`, off the live path. Nothing in them counts as done, and anything reused is new
