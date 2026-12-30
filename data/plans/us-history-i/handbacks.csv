@@ -188,13 +188,13 @@ from_day,to_day,what,where,minutes,error,note
 96,96,C2-X96,exit,1,,Return each slip during the exit ticket before a different two-minute retry.
 96,97,s06-R1 s06-R2,warm-up,4,,"Return both marks and repair the school gap in the first four warm-up minutes when many missed. For few misses, use independent minutes two through five."
 96,98,s06-R2,warm-up,4,,"Use four warm-up minutes for the library and independent fund response, including overlap with A. Retry with the clinic. Recheck both readiness gaps on 99."
-97,98,s06-X97,On your own,5,A,Return at opening. Independent minutes 1 to 5 for workshop entry and dock retry.
-98,99,s06-X98,Warm-up,5,Q,"Return at opening. Warm-up minutes 4 to 8 for the pattern, council meetings and jury retry."
-99,100,s06-X99,Warm-up,5,B,Return at opening. Warm-up minutes 4 to 8 for decree and enrollment retry.
-99,100,s06-X99,On your own,5,A,"Return at opening. Independent minutes 1 to 5 for A (lab then archive), 6 to 10 for C (hours then tutors). Separate groups even when both are large."
-100,101,s06-X100,Warm-up,5,D,Return at opening. Warm-up minutes 4 to 8 for journal and theater retry.
-100,101,s06-X100,On your own,5,E,Return at opening. Independent minutes 1 to 5 for copied letters and listener retry.
-101,102,s06-X101,On your own,5,I,"Return at opening. Separate independent turns even if both large. Minutes 1 to 5 for I (diary then sailor), 6 to 10 for E (syndicated notice then buyer)."
+97,98,s06-X97,On your own,5,A,"Return at opening. Workshop and dock in minutes 1 to 5. With late slips, mark during reading and drafting, then use minutes 5 to 9."
+98,99,s06-X98,Warm-up,5,Q,"Return at opening. Minutes 4 to 8 for pattern, council and jury. Late writers join independently. Return cues by independent minute 5 for jury review. Meet weak predictions in minutes 9 and 10 instead of 4 and 5 on that route."
+99,100,s06-X99,Warm-up,5,B,Return at opening. Minutes 4 to 8 for decree and enrollment. Late writers join independently. Return cues by independent minute 3 for enrollment review.
+99,100,s06-X99,On your own,5,A,"Return at opening. Separate groups even when both are large. Use minutes 1 to 5 for A (lab then archive), 6 to 10 for C (hours then tutors). With late slips, mark first and use 3 to 7 then 8 to 12."
+100,101,s06-X100,Warm-up,5,D,Return at opening. Minutes 4 to 8 for journal and theater. Late writers join independently. Return cues by independent minute 8 for theater review.
+100,101,s06-X100,On your own,5,E,"Return at opening. Copied letters and listener in minutes 1 to 5. With late slips, mark first and use minutes 9 to 13."
+101,102,s06-X101,On your own,5,I,"Return at opening. Separate turns even if both large. Minutes 1 to 5 for I (P101-11 then P101-9), 6 to 10 for E (P101-12 then P101-10). Read from the section 6.1 practice key."
 102,103,s06-X102,Warm-up,5,P,Return at opening. Witness or delegate.
 103,104,s06-X103,On your own,5,L,Return at opening. Find a current act of government.
 104,105,s06-X104,Warm-up,5,K,Return at opening. Policy versus choice within it.

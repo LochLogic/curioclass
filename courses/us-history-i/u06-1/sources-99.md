@@ -22,6 +22,8 @@ Record under the arrow ___ Inference ___
 
 Condition ___ → preparation ___ → employment ___ → savings ___
 
-Evidence or inference for each link ___ / ___ / ___
+→ next generation’s schooling ___
+
+Evidence or inference for each link ___ / ___ / ___ / ___
 
 Competing explanation ___ Evidence needed ___

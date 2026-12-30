@@ -24,7 +24,7 @@ audience: teacher
 
 **P99-2.** Crowded rooms. Less individual attention is inferred. (C)
 
-**P99-3.** Missing books are documented. Less practice could reduce preparation, narrow employment choices and leave less income to save toward later education. Those links are possibilities. (C)
+**P99-3.** Some pupils lacked books. Less practice could weaken preparation and narrow job choices. Lower pay could leave less to save for a child’s school supplies. Only the shortage is documented. Accept another plausible link to the next generation’s schooling. (C)
 
 **P100-1.** Former pupils gave money to the school fund. (D)
 
@@ -66,6 +66,22 @@ Read only the assigned invented case. Keep P101-9 and P101-10 for the day 102 ha
 
 **P101-8.** One. All three quote one listener. (E)
 
-**P101-9.** The sailor boasts. The author’s attitude is unknown. (I)
+## Day 102 handback
 
-**P101-10.** One buyer supplied all four quotations. (E)
+Read each first case aloud. Give feedback before reading its retry.
+
+**P101-11 (I).** Invented for practice. In a novel told as a diary, the narrator boasts about hiding a rival’s prize. Whose approval does this show? Why is the novelist’s view uncertain?
+
+**Key.** The diarist approves. The novelist created that voice and could disagree.
+
+**P101-9 (I), retry.** Invented for practice. A fictional sailor boasts of cheating. Whose view is clear, and whose remains uncertain?
+
+**Key.** The sailor boasts. The author’s attitude is unknown.
+
+**P101-12 (E).** Invented for practice. Newspapers in three towns print the same signed notice praising a novel. How many independent judgments of the novel does this document? Explain.
+
+**Key.** One. All three papers reprint the same writer’s judgment.
+
+**P101-10 (E), retry.** Invented for practice. Four catalogs quote one buyer’s praise. How many independent buyers praised the work in this evidence? Why?
+
+**Key.** One buyer supplied all four quotations.
