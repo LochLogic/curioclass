@@ -186,15 +186,15 @@ from_day,to_day,what,where,minutes,error,note
 94,96,C2-E6,warm-up,1,,Return the sheet with the plan and argument in the numbered folder. Use the priority cue in Groups.
 95,96,C2-E7 C2-E8,warm-up,1,,"Return the sheet with the questions, notes and critique in the numbered folder. Use the priority cue in Groups."
 96,96,C2-X96,exit,1,,Return each slip during the exit ticket before a different two-minute retry.
-96,97,s06-R1 s06-R2,warm-up,4,,Return both marks and repair the school gap in the first four minutes. For few misses use the first four minutes of independent work instead.
-96,98,s06-R2,warm-up,4,,Repair the achievement and barrier gap. For few misses use the second small group during independent work instead. Recheck both on day 99.
-97,98,s06-X97,On your own,5,A,Return at opening. Public workshop entry. Use the first group before the second readiness repair.
-98,99,s06-X98,Warm-up,5,Q,Return at opening. Connect patterns to conduct. Meet a small group during independent work if few.
-99,100,s06-X99,Warm-up,5,B,Return at opening. Date the ruling and seek outcomes. Route A and C separately during independent work.
-99,100,s06-X99,On your own,5,A,"Return at opening. Lab access first, unequal study hours second for a separate group. If both are widespread take access in Teach."
-100,101,s06-X100,Warm-up,5,D,Return at opening. Publication and change.
-100,101,s06-X100,On your own,5,E,Return at opening. Trace copied letters.
-101,102,s06-X101,On your own,5,I,Return at opening. Diary voice first. Reprints second for a different group. Shift reprints into Teach for concurrent whole-class needs.
+96,97,s06-R1 s06-R2,warm-up,4,,"Return both marks. For many misses, open in minutes 1 to 3 and repair R1 in 4 to 7 including feedback and mill. For few misses, repair in independent minutes 2 to 5."
+96,98,s06-R2,warm-up,4,,"Use four warm-up minutes for the library and independent fund response, including overlap with A. Retry with the clinic. Recheck both readiness gaps on 99."
+97,98,s06-X97,On your own,5,A,"Return at opening. Workshop and dock in minutes 1 to 5. With late slips, mark during reading and drafting, then use minutes 5 to 9."
+98,99,s06-X98,Warm-up,5,Q,"Return at opening. Minutes 4 to 8 for pattern, council and jury. Late writers join independently. Return cues by independent minute 5 for jury review. One priority per student."
+99,100,s06-X99,Warm-up,5,B,Return at opening. Minutes 4 to 8 for decree and enrollment. Late writers join independently. Return cues by independent minute 3 for enrollment review.
+99,100,s06-X99,On your own,10,A,"Return at opening. One priority per student. Separate groups even when both are large. Use minutes 1 to 5 for A (lab then archive), 6 to 10 for C (hours then tutors). With late slips, mark first and use 3 to 7 then 8 to 12."
+100,101,s06-X100,Warm-up,5,D,Return at opening. Minutes 4 to 8 for journal and theater. Late writers join independently. Return cues by independent minute 8 for theater review.
+100,101,s06-X100,On your own,5,E,"Return at opening. Copied letters and listener in minutes 1 to 5. With late slips, mark first and use minutes 9 to 13."
+101,102,s06-X101,On your own,10,I,"Return at opening. One priority per student. Separate turns even if both large. Minutes 1 to 5 for I (P101-11 then P101-9), 6 to 10 for E (P101-12 then P101-10). Read from the section 6.1 practice key. Carry unresolved letters to 103."
 102,103,s06-X102,Warm-up,5,P,Return at opening. Witness or delegate.
 103,104,s06-X103,On your own,5,L,Return at opening. Find a current act of government.
 104,105,s06-X104,Warm-up,5,K,Return at opening. Policy versus choice within it.
@@ -205,3 +205,5 @@ from_day,to_day,what,where,minutes,error,note
 108,109,s06-E1 s06-E2 s06-E3 s06-E4 s06-E5,Groups,10,,Return in first five opening minutes. Repair one priority in parallel. Include outstanding G or H from 107.
 107,109,s06-X107,Warm-up,1,,Assign unresolved voting or protection needs to the citizenship group with the paper.
 71,72,s04-X69 follow-up,Together,1,V,"Requested sentence comparison minute one, separate from AD and results. Return a different marked inquiry detail privately. Explain its effect on the reform link. Check privately during circulation after readiness practice. Receiving page needs alignment."
+97,102,s06-P97-1,Warm-up,5,,"Return Rules and participation with the removal map and marked explanations. If deferred, use the preceding three minutes for retrieval. Check explanations and repair the boundary and governing nation (Cherokee Nation) before the treaty. Keep for 104."
+98,99,s06-X98,On your own,2,,Weak prediction group in minutes 4 to 5 or 9 to 10 with late tickets. Test a further change beyond attendance. Give Q writers only a written prediction cue.

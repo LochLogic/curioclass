@@ -9,7 +9,7 @@ credit: ours
 
 **Law**
 
-At the Revolution’s outset enslavers held people in bondage in all thirteen colonies. A 1662 Virginia rule tied a child’s status as free or enslaved to the mother’s status. A law in one colony documents that jurisdiction.
+At the Revolution’s outset enslavers held people in bondage in all thirteen colonies. A 1662 Virginia rule tied a child’s status as free or enslaved to the mother’s status. A law in one colony documents that jurisdiction. In 1773 Phillis Wheatley, then enslaved in Boston, published a book. One poem in it spoke of her love of freedom.
 
 Curio Class summary of the National Park Service and National Museum of African American History and Culture.
 

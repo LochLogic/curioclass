@@ -492,7 +492,7 @@ s04-P49b,No community survived.,,,T,Only for this misconception. Record a carrie
 s04-P50w,Changing rulers changes every rule.,,,E,Only for this misconception. Record a carried error once.
 s04-P50a,A single treaty ended all empires.,,,E,Only for this misconception. Record a carried error once.
 s04-P50b,The settlement immediately cleared the streets.,,,P,Only for this misconception. Record a carried error once.
-s04-P51w,A boundary fixes every language area.,,,O,Only for this misconception. Record a carried error once.
+s04-P51w,A boundary fixes every vegetation region.,,,O,Only for this misconception. Record a carried error once.
 s04-P51a,The secret plan fixed every border.,,,O,Only for this misconception. Record a carried error once.
 s04-P51b,New lines prove environmental improvement.,,,P,Only for this misconception. Record a carried error once.
 s04-P52w,The governor alone can bind the council.,,,G,Only for this misconception. Record a carried error once.
@@ -529,3 +529,37 @@ s04-W48,The gate stayed locked all week.,,,H,Only for this misconception. Record
 s04-P48q,The paper heard the bell.,,,H,Only for this misconception. Record a carried error once.
 s04-P49q,Recognition alone proves every detail.,,,H,Only for this misconception. Record a carried error once.
 s04-P48k,The notice proves borrowers returned the books.,,,K,Only for this misconception. Record a carried error once.
+s04-P50q,The treaty itself opens the shops.,,,P,Only for this misconception. Record a carried error once.
+s04-P51q,A road guarantees attendance everywhere.,,,P,Only for this misconception. Record a carried error once.
+s04-P52q,The signature enforces the decision.,,,G,Only for this misconception. Record a carried error once.
+s04-P50g,He thought no writers survived.,,,F,Only for this misconception. Record a carried error once.
+s04-P51g,Drawing the road proves it improved the land.,,,P,Only for this misconception. Record a carried error once.
+s04-P56-3a,Signing repaired every factory.,,,P,Only for this misconception. Record a carried error once.
+s04-P56-3b,Nobody of that age survived.,,,F,Only for this misconception. Record a carried error once.
+s04-P56-3c,Versailles ended all three in 1919.,,,E,Only for this misconception. Record a carried error once.
+s04-P56-3d,All reforms came in 1919.,,,V,Only for this misconception. Record a carried error once.
+s04-P56-3d,New letters gave everyone equal rights.,,,W,Only for this misconception. Record a carried error once.
+s04-P56-3e,All territories governed themselves immediately.,,,U,Only for this misconception. Record a carried error once.
+s04-P56-3e,The 1916 proposal fixed every border.,,,O,Only for this misconception. Record a carried error once.
+s04-P56-3f,Descendants share guilt.,,,L,Only for this misconception. Record a carried error once.
+s04-P56-3f,Denial cancels the evidence.,,,D,Only for this misconception. Record a carried error once.
+s04-P56-3f,One witness speaks for every group.,,,H,Only for this misconception. Record a carried error once.
+s04-P56-3f,No Armenian community survived.,,,T,Only for this misconception. Record a carried error once.
+s04-P56-3g,All governments negotiated equally.,,,U,Only for this misconception. Record a carried error once.
+s04-P56-3g,Versailles covered every defeated power.,,,X,Only for this misconception. Record a carried error once.
+s04-P56-3h,Only Spain experienced influenza.,,,N,Only for this misconception. Record a carried error once.
+s04-P56-3h,Illness affected armies alone.,,,J,Only for this misconception. Record a carried error once.
+s04-P56-3i,Versailles created modernism.,,,M,Only for this misconception. Record a carried error once.
+s04-P56-5b,Every original record proves every burden.,,,H,Only for this misconception. Record a carried error once.
+s04-P56-5d,Experts guarantee complete accuracy.,,,H,Only for this misconception. Record a carried error once.
+s04-P54q,Signing the agreement made the wells safe.,,,H,Only for this misconception. Record a carried error once.
+s04-P55q,The historian proved public consent.,,,H,Only for this misconception. Record a carried error once.
+s04-P56q,The treaty made every later decision inevitable.,,,Q,Only for this misconception. Record a carried error once.
+s04-P56w,The document settles everything.,,,H,A record needs a test of its reach.
+s04-P56s,M,,,H,Trace the procedure to article 12. The map shows authority by place.
+s04-P55g,The best caption must be the one in large type.,,,I,Only for this misconception. Record a carried error once.
+s04-P55r,A memory of fear proves the vote caused unrest.,,,H,Only for this misconception. Record a carried error once.
+s04-P58e,Wednesday’s posting proves nobody considered cutting prices earlier.,,,A,Only for this misconception. Record a carried error once.
+s04-P58f,A delivery proves willing support.,,,K,Only for this misconception. Record a carried error once.
+s04-P58g,Permission to rebuild proves every stall was open.,,,P,Only for this misconception. Record a carried error once.
+s04-P58h,One open road confirms the report at noon.,,,H,Only for this misconception. Record a carried error once.

@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 6.3
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Reserved reverse of half slip. Print item once on face. Reveal panels in order.
+teacher_note: Reserved reverse of half slip. Print item once on face.
 ---
 # Harbor register
 

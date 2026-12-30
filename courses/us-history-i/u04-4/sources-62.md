@@ -9,7 +9,7 @@ credit: Curio Class originals and summaries. Historical quotations are public do
 
 Argument invented for practice. Circulate the essay so readers beyond the meeting can challenge its claims. Mark a reason.
 
-Frederick Douglass, Narrative, chapter VII, 1845. Public domain. He recalls childhood in Baltimore. His enslaver’s wife had begun teaching him, then opposed his learning. An ell is a longer measure than an inch.
+Frederick Douglass, Narrative, chapter VII, 1845. Public domain. He recalls childhood in Baltimore. Sophia Auld had begun teaching him. Her husband Hugh Auld, who held him in slavery there, forbade it, and she then opposed his learning too. An ell is a longer measure than an inch.
 
 1. “From this time I was most narrowly watched. If I was in a separate room any considerable length of time, I was sure to be suspected of having a book, and was at once called to give an account of myself. All this, however, was too late. The first step had been taken. Mistress, in teaching me the alphabet, had given me the inch, and no precaution could prevent me from taking the ell.”
 

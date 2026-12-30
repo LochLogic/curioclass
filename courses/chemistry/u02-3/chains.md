@@ -8,9 +8,7 @@ credit: ours
 
 # Chain overlays
 
-Invented for practice.
-
-
+Drawings and test records invented for practice.
 
 ~~~
 Linear polyethylene     Branched polyethylene
@@ -20,16 +18,36 @@ o-o-o-o-o-o                 o   o
                          o-o-o-o-o
                              |
                              o
-Coils, sparse links      Coils, dense links
-/\/\/\/\                 /\/\/\/\
-    |                    |  |  |
-/\/\/\/\                 /\/\/\/\
 ~~~
 
-A dot marks a close neighboring pull. A vertical line between coils joins chains. Trace a segment that can turn. Mark a link that limits sliding.
+Dots mark close pulls between chains.
 
-At equal size and load the linear strip bends less than the branched strip.
+**Published observation.** More branched, low-density polyethylene generally bends more easily than high-density polyethylene with few branches (*Soft Materials*, p. 45).
 
-## Separate tests
+**Bend test, invented for practice.** At equal size and load the linear strip bends less.
 
-Two equal-volume sheets bend easily. Sheet Birch tears with little further work. Sheet Elm absorbs much more energy before tearing. Which observation distinguishes their toughness?
+## Tear tests, invented for practice
+
+Both equal-volume sheets bend easily. Birch has few links between chains. In the tear test, the pull stays low and the chains separate after a short movement. Elm’s loose loops catch around neighboring chains and tighten. The pull stays high over a longer movement before tearing.
+
+Which sheet is tougher? What makes the comparison fair? Explain how chain movement affects the work absorbed and why bending cannot decide this.
+
+## Together
+
+Vertical strokes between coils mark crosslinks.
+
+~~~
+Sparse                Dense
+/\/\/\/\/\/\/\        /\/\/\/\/\/\/\
+ |         |           | | | | | |
+/\/\/\/\/\/\/\        /\/\/\/\/\/\/\
+~~~
+
+## On your own
+
+~~~
+River                 Lake
+/\/\/\/\/\/\/\/\      /\/\/\/\/\/\/\/\
+  |  |  |  |  |         |           |
+/\/\/\/\/\/\/\/\      /\/\/\/\/\/\/\/\
+~~~
