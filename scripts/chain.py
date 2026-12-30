@@ -992,6 +992,13 @@ def _csv_nodes(path, course, base_root):
     return out
 
 
+def _covered(node, filed):
+    """True when node has a filed final read. A joined node (a grade band, or the strands of one arts course) carries no
+    stamp of its own, so every node in it must have one."""
+    ms = members(node)
+    return bool(ms) and all(m in filed for m in ms)
+
+
 def lock(base, head='HEAD'):
     """[(path, node, the first node above it that is not green on the base)] for every change that the lock refuses."""
     names = _git('diff', '--name-only', '%s...%s' % (base, head)).decode().split()
@@ -1018,7 +1025,7 @@ def lock(base, head='HEAD'):
                 base_green = {a for a in base_green if green(a)}
             reset()
             filed = _filed_final(base, head) | _final_on(base)
-            bad = [b for b in bad if not all(green(a) and (a in base_green or a in filed) for a in b[3])]
+            bad = [b for b in bad if not all(green(a) and (a in base_green or _covered(a, filed)) for a in b[3])]
         return [b[:3] for b in bad], len(touched)
     finally:
         _git('worktree', 'remove', '--force', t)
@@ -1544,6 +1551,10 @@ def self_test():
             two = prog_node('demo-extra')          # a course of two strands waits for both
             assert two == 'prog:arts-and-music:va+ma' and is_band(two) and in_chain(two)
             assert members(two) == ['prog:arts-and-music:va', 'prog:arts-and-music:ma']
+            # the lock: a joined node counts as read only when every strand in it has its own filed final read
+            va, ma = members(two)
+            assert _covered(two, {va, ma}) and not _covered(two, {va}) and not _covered(two, {two})
+            assert _covered(va, {va}) and not _covered(va, {ma, two})
             assert not in_chain('prog:arts-and-music:K-2:mu')          # a retired slice node stays history
         (R / 'data' / 'progressions' / 'arts.csv').write_text(
             'strand,grade,skill_id,notes\nmu,K,a,sing\nmu,1,b,clap\nmu,2,d,hum\nva,K,c,draw\n', encoding='utf-8')
