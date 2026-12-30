@@ -10,12 +10,12 @@ credit: Curio Class. Sources credited in the text and course source list.
 **Grade 5 reminder.** Emancipation ended slavery. Jim Crow laws and practices denied equal rights. Segregation means imposed racial separation. A rule can restrict a person who is legally free.  
 *Curio Class summary of public-domain amendments and paraphrase of National Archives voting history.*
 
-**Removal map, 1838 to 1839.** West is left. Schematic, no distance scale.
+**Removal map, 1838 to 1839.** West is left. No scale.
 
 Indian Territory ← Mississippi River ← [Cherokee homeland, Southeast]
 
-Brackets mark the homeland boundary. The Cherokee Nation governed there, including northern Georgia. Georgia asserted state authority there. US troops forced Cherokee people west across the river. Mark the departure boundary. Keep this map for days 102 and 104.  
-*Curio Class map and paraphrase of New Georgia Encyclopedia, Cherokee Removal.*
+Brackets mark where the Cherokee Nation governed. Georgia also claimed authority in northern Georgia. US troops forced Cherokee people west. The Cherokee Nation governs today in northeastern Oklahoma. Mark the departure boundary. Keep for 102 and 104.  
+*Curio Class map and paraphrase of New Georgia Encyclopedia, Cherokee Removal, and Cherokee Nation, Our Government.*
 
 **Two legal records**
 

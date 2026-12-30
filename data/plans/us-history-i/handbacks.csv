@@ -186,7 +186,7 @@ from_day,to_day,what,where,minutes,error,note
 94,96,C2-E6,warm-up,1,,Return the sheet with the plan and argument in the numbered folder. Use the priority cue in Groups.
 95,96,C2-E7 C2-E8,warm-up,1,,"Return the sheet with the questions, notes and critique in the numbered folder. Use the priority cue in Groups."
 96,96,C2-X96,exit,1,,Return each slip during the exit ticket before a different two-minute retry.
-96,97,s06-R1 s06-R2,warm-up,4,,Return both marks and repair the school gap in the first four minutes. For few misses use the first four minutes of independent work instead.
+96,97,s06-R1 s06-R2,warm-up,4,,"Return both marks and repair the school gap in the first four warm-up minutes when many missed. For few misses, use independent minutes two through five."
 96,98,s06-R2,warm-up,4,,"Use four warm-up minutes for the library and independent fund response, including overlap with A. Retry with the clinic. Recheck both readiness gaps on 99."
 97,98,s06-X97,On your own,5,A,Return at opening. Independent minutes 1 to 5 for workshop entry and dock retry.
 98,99,s06-X98,Warm-up,5,Q,"Return at opening. Warm-up minutes 4 to 8 for the pattern, council meetings and jury retry."
