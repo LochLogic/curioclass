@@ -13,7 +13,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 **United Confederation of Taíno People.** Its history identifies the Taíno as Indigenous peoples of the Caribbean.
 
-**Exhibition.** A traveling museum exhibit connects Indigenous heritage with Caribbean identity today. (Grinnell exhibition account.)
+**Exhibition.** The National Museum of the American Indian’s *Taíno: Native Heritage and Identity in the Caribbean* traces a movement to affirm Taíno identity across several islands.
 
 **Huasteca.** Abelardo and Eduardo de la Cruz describe Nahua teaching and research and the language situation in Chicontepec. The language team at IDIEZ describes years of work on a dictionary explaining modern Huastecan Nahuatl in Nahuatl. (Integral Strategies for Language Revitalization.)
 

@@ -1,0 +1,46 @@
+STATUS: FAIL  
+Line: section english-language-arts-grade-7 3.1
+
+I read the complete section plan, all seven pieces, the unit plan, both anchor articles, the relevant course rules and data, and days 61 to 63. The comparison sequence is coherent, the historical treatment is responsible, and the reserved passages support genuine transfer. The section needs another round before final reading. Its allocations depart from the unit plan, its repair instructions disagree about the available groups, and its day 63 exit description differs from the actual assessment.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u03-1.md:95-100 | FIRM | lost | Unit plan s03.md:337 assigns 13 minutes to paired rereading and charting. The section gives six. It moves five minutes into teacher-led Arden marking and two into the opening. The total remains 50, but seven minutes of the specified paired work disappear. | Use six minutes for the opening, including the first two minutes of vocabulary work, four for the remaining vocabulary, eight for the model and Show, fifteen for independent reading, thirteen for paired rereading and charting, and four for E62. Move the Arden marking into the paired work and retain a teacher check. |
+| u03-1.md:115-120 | FIRM | lost | Unit plan s03.md:338 gives three minutes to technical retrieval and 22 to anchor rereading and vocabulary notes. The section gives one minute to retrieval after its five-minute repair and nineteen to independent work. The missing two retrieval minutes and three rereading minutes have been reassigned without identifying how those tasks survive. | Give eight minutes to the opening, with three for technical retrieval and five for a repair using anchor rereading. Count those five within the unit's 22 rereading minutes. Follow with 3 Teach, 10 Together, 17 On your own, 6 Partners and 6 Exit. Identify the five minutes of anchor work for readers without a repair too. |
+| u03-1.md:44,50-51,115-118 | FIRM | handoff | The section promises separate five-minute groups for C and U during independent work. handbacks.csv:113,130 provides one opening and one independent group. Day 63 instead puts both small groups into the same five minutes. This breaks the section's own rule against two repairs sharing a slot. | Assign one priority to the five-minute opening even when neither error exceeds a third, with individual written cues for the others. Assign the other priority to the single five-minute independent group. Give each student only one route. State this consistently in field 4 and the day block. |
+| u03-1.md:34-40 | FIRM | content | The printed section question asks how word choices clarify two accounts, although s03.md:299 and items.csv:332 ask for the meanings and tone of two specific expressions and the practical consequence of a storage term. The section answer also omits a tone effect for the knot image. A reader following this assessment description could omit part of RI.7.4 or require a further comparison. | Use the complete s03-X63 stem from items.csv:332. Include a supported tone effect for the image, such as relief as a complicated dispute is resolved. Preserve the delayed entry, original guess and practical consequence. |
+| u03-1.md:44 | SOFT | other | “More than ten of thirty” works for this class size, but UNIT-PLAN.md:114 defines the threshold proportionally. | Write “more than a third of the class.” |
+| u03-1.md:128-134 | SOFT | other | The supports field says later rereads remain below 400 words per task. DEFAULTS.md:7 and LESSON-DAY.md:21 apply the student reading cap across the day's materials, with a separate allowance for timed long class texts. | State the cumulative rule and identify the separately timed anchors and teacher-read passages. |
+| opener.md:10-26 | SOFT | other | The opener covers reservations and care well but omits the supply summary and the day 63 word-error distinctions that LESSON-DAY.md:32-35 assigns to the opener. | Add the booklet, notebook chart, choice books, reference sets, word notes and delayed entries, followed by one sentence distinguishing literal reading, lost attitude and detached definitions. |
+| u03-1.md:15,128 | SOFT | other | “Earlier grade 7 units are planned only” is stale for the specific handoff from day 60. The written day exists and explicitly returns two papers. | Identify day 60's revision slip and unscored retrieval sheet as the actual incoming records. Preserve any genuinely provisional earlier dependencies individually. |
+
+Counts: 4 FIRM, 4 SOFT.
+
+Data fixes for the lead:
+
+- In `wordlist.csv`, change `text_id` from `g7-u3-02` to `g7-u3-01` for the three unit 3, week 13 rows `context` (106), `immunity` (108) and `eradication` (109). The words occur in Rowan paragraphs 8, 4 and 10 respectively. None occurs in Arden's numbered prose.
+- No item, error or handback row needs changing to implement the four section fixes.
+
+For the layer above:
+
+- Reconcile the day 83 observation instructions before that assessment is used. `s03.md:93` and `record.md:15` assign the teacher one complete group of five and the other 25 recordings. The day 83 `days.csv` note, reproduced at `s03.md:286`, assigns one live observation in each of six groups. Specify one method consistently. The complete-group method supplies five live formal and informal judgments in 20 minutes and leaves 25 × 4 = 100 minutes of recording review, matching `s03.md:224`. This disagreement originates above section 3.1.
+- Resolve the overlap between the five-minute opening handbacks and the four- and three-minute opening allocations in `s03.md:337-338` by explicitly permitting vocabulary or anchor work inside the repair, as detailed above. Preserve the listed instructional work.
+- The distinct actual authorship required by `s03.md:363` remains unverified. Both text files identify Curio Class and describe the bylines as pen names. The section correctly withholds a two-author judgment. Obtain the separate author records before using RI.7.9 results.
+
+For the layers below:
+
+- Carry the corrected day 62 partner allocation and day 63 retrieval, rereading and repair routes into both lesson versions.
+- Repair the day 61 independent-reading allocation and shortened route, and the day 63 read-aloud, makeup and exit timings identified in the days report.
+
+Checked / not checked:
+
+- Checked all eleven section fields, all seven pieces, standards, goals, the four owned later assessment tasks, lettered errors, vocabulary, materials, reservations, neighboring handoffs and relevant ledger rows.
+- Both `dayshape.py report` commands completed. Neither named section 3.1 or days 61 to 63. Findings elsewhere were excluded.
+- `lesson.py check` stopped because the sandbox had no usable temporary directory. `frame.py check english-language-arts-grade-7` returned zero failures. Direct read-only lesson checks found no failures on the seven pieces or three days. Print rendering was not checked.
+- Verified the historical and vocabulary claims against [CDC History of Smallpox](https://www.cdc.gov/smallpox/about/history.html), the [CDC Vaccine Glossary](https://www.cdc.gov/vaccines/glossary/), [WHO History of smallpox vaccination](https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination), [National Park Service history of the Earthlodge Builders](https://www.nps.gov/places/what-happened-to-the-earthlodge-builders.htm), [Boston's historical newsletter, pages 7 to 8](https://www.boston.gov/sites/default/files/file/document_files/2016/12/hbgi_spring_2015_newsletter.pdf), [Montagu's letters](https://www.gutenberg.org/ebooks/17520.html.images), [Jenner's Inquiry](https://www.gutenberg.org/ebooks/29414.html.images) and [Cambridge's refrigeration entry](https://dictionary.cambridge.org/us/dictionary/english/refrigeration).
+- The cited [Wellcome transcript](https://iiif.wellcomecollection.org/annotations/v2/b21017633/b21017633_0014.jp2/line) was inaccessible through the web tool. The [James Lind Library's account and transcription](https://www.jameslindlibrary.org/articles/the-origins-of-inoculation/) independently supports the reported exchange and scar. The exact cited scan remains for browser check.
+- The anticipated errors are explicitly marked from memory in the plans. Timing judgments here use the printed allocations and calculated workload. No classroom trial or independent authorship verification was performed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:english-language-arts-grade-7:3.1": {"courses/english-language-arts-grade-7/u03-1/chart.md": "bd4e9d89832436d8", "courses/english-language-arts-grade-7/u03-1/e63.md": "8a67741abf04f2e6", "courses/english-language-arts-grade-7/u03-1/family.md": "a2de046a6419944e", "courses/english-language-arts-grade-7/u03-1/notes.md": "e8afdcc92cc75596", "courses/english-language-arts-grade-7/u03-1/opener.md": "d1b2fb176e08d756", "courses/english-language-arts-grade-7/u03-1/record.md": "e86c680c861296a1", "courses/english-language-arts-grade-7/u03-1/storage.md": "7d8983e5dc42d3d9", "docs/courses/english-language-arts-grade-7/u03-1.md": "e7810486032562ba"}} -->
