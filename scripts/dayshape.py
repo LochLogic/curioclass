@@ -727,8 +727,13 @@ def self_test():
                                                  'subject': 'physical-education', 'grade': 'k-2'},
                                                 'Understanding') == 'movement')
     t('music defaults to rehearsal, visual arts to studio',
-      default_engine({'course': 'music-grades-3-to-5', 'subject': 'arts', 'grade': '3-5'}, 'Application') == 'rehearsal'
-      and default_engine({'course': 'visual-arts-grades-3-to-5', 'subject': 'arts', 'grade': '3-5'}, 'Fluency') == 'studio')
+      default_engine({'course': 'music-grade-4', 'subject': 'arts', 'grade': '4'}, 'Application') == 'rehearsal'
+      and default_engine({'course': 'visual-art-grade-4', 'subject': 'arts', 'grade': '4'}, 'Fluency') == 'studio')
+    with open(ROOT / 'data' / 'plans' / 'course-list.csv', encoding='utf-8', newline='') as fh:
+        arts = [r for r in csv.DictReader(fh) if r['subject'] == 'arts']
+    wrong = [r['id'] for r in arts if (default_engine({'course': r['id'], 'subject': 'arts', 'grade': r['grade']},
+                                                      'Application') == 'studio') != bool({'va', 'ma'} & set(r['strand'].split('|')))]
+    t('every visual and media arts course defaults to studio, every other arts course to rehearsal %s' % wrong, not wrong)
     t('every engine in the defaults exists', all(r['engine'] in engines() for r in _csv('engine-defaults.csv')))
     t('gate findings are empty outside BINDING', gate_findings(dict(meta), old, 'Understanding') == [])
     t('interleaving finds an earlier-unit item',

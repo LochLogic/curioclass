@@ -72,9 +72,8 @@ def files_of(node):
         import chain                          # a scope and sequence includes its course's days.csv
         return ['docs/courses/%s/scope-and-sequence.md' % p[1]] + \
             ([days_spec(p[1])] if chain.is_chain(p[1]) or (ROOT / ('data/plans/%s/days.csv' % p[1])).exists() else [])
-    if p[0] == 'prog' and len(p) == 4:                  # prog:<subject>:<band>:<strand>, a chain course's slice
-        import chain
-        return chain.slice_files(p[1], p[2], p[3])
+    if p[0] == 'prog' and len(p) == 3 and p[1] == 'arts-and-music':     # prog:arts-and-music:<strand>, all its grades
+        return ['data/progressions/arts.csv#strand=%s' % p[2]]
     if p[0] == 'section' and len(p) == 3:
         import chain
         return chain.section_files(p[1], p[2])
@@ -236,11 +235,11 @@ def prog_grades(subject):
 
 
 def prog_parts(subject):
-    """The nodes a whole subject's progression is read in: its grades, or for arts and music its band and strand slices
-    (backlog B8: the dashboard showed the whole file unread while all 20 slices were held)."""
-    import chain
-    if subject == chain.CHAIN['arts'] and chain.is_chain_subject(subject):
-        return sorted({chain.prog_node(c) for c in chain.chain_courses() if chain._meta()[c]['subject'] == 'arts'})
+    """The nodes a whole subject's progression is read in: its grades, or for arts and music its strands (backlog B8:
+    the dashboard showed the whole file unread while every part was held)."""
+    if subject == 'arts-and-music':
+        import chain
+        return ['prog:%s:%s' % (subject, s) for s in chain.ARTS_STRANDS]
     return ['prog:%s:%s' % (subject, g) for g in prog_grades(subject)]
 
 
@@ -722,6 +721,7 @@ def queue():
     section folder. Line kinds (the Codex runner's plan-reads mode reads them):
         prog <subject> <grade>      data/progressions/<subject>.csv, that grade's rows       stamps prog:<subject>:<grade>
         prog <subject> K,1,2        a band of grades (written by hand, not by queue())       stamps each grade's node
+        prog arts-and-music mu      one arts strand, every grade (written by hand)           stamps that strand's node
         scope <course>              frame.md and scope-and-sequence.md                       stamps frame:, ss:
         unit <course> <n>           unit plan sNN.md (its section plans read for context)    stamps unit:<course>:<n>
         days <course> <a>-<b>       those day files                                          stamps day:<course>:<d> each
@@ -781,15 +781,10 @@ def line_nodes(line):
         return ['prog:%s' % p[1]], 'the %s progression, every row' % p[1]
     if p[0] == 'delta' and len(p) == 2:          # a course chain's small-change read (scripts/chain.py)
         return [p[1]], 'a small-change read of %s' % p[1]
-    if p[0] == 'prog' and len(p) == 4:           # one chain course's slice: prog <subject> K,1,2 <strand>
-        import chain
-        return ['prog:%s:%s:%s' % (p[1], chain.band_of(p[2].split(',')), p[3])], \
-            'the %s progression, grade %s rows of strand %s' % (p[1], p[2].replace(',', ', '), p[3])
     if p[0] == 'prog' and len(p) == 3:           # one grade, or a band "K,1,2": each grade stamps its own node
-        import chain
-        gs = p[2].split(',')                     # a chain subject's band also stamps each course slice in it
-        return ['prog:%s:%s' % (p[1], g) for g in gs] + chain.slices_for_band(p[1], gs), \
-            'the %s progression, grade %s rows' % (p[1], ', '.join(gs))
+        gs = p[2].split(',')                     # arts and music is read by strand: prog arts-and-music mu
+        return ['prog:%s:%s' % (p[1], g) for g in gs], \
+            'the %s progression, %s %s rows' % (p[1], 'strand' if p[1] == 'arts-and-music' else 'grade', ', '.join(gs))
     if p[0] == 'section' and len(p) == 3:
         return ['section:%s:%s' % (p[1], p[2])], 'section %s plan and its pieces, %s' % (p[2], p[1])
     if p[0] == 'frame' and len(p) == 2:          # the frame alone (a course frame read, 2026-12-03)
