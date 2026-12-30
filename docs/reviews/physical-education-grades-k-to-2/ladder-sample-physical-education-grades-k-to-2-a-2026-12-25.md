@@ -89,3 +89,29 @@ The goals remain reachable. Section 10.1 lines 160, 166 and 235 need one consist
 | 162 | 0 | 2 | 0 |
 | 208 | 1 | 1 | 0 |
 | **All** | **2** | **7** | **0** |
+
+## Fixes applied (2026-12-25)
+
+The runner protects written days, their plans and pieces, and limits new work to days 151 to 240. Each day in that range already has a page. Both FIRM findings stand. No course file changed.
+
+- Day 208, FIRM timing, left. Lines 20-21 and 52-58 allow five 17-second turns in 85 seconds. Even with 30 extra seconds per visit, ten feeds at eight seconds plus five ten-second cone removals require 130 seconds before replacements. The one-spot path needs one group reset as on day 210 line 64. Line 94 already specifies separate marks for the short meeting.
+- Day 106, FIRM timing, left outside the run. Lines 13-14, 49-51 and 71 and handback s10-P105-1 leave two seconds per actual hoop toss in one lane. The 15 partner visits already fill 420 seconds. Budget the live tosses and six individual retries separately.
+- Day 162, SOFT rule 4, left. Line 40 and s15-P162-3 permit the support change scored at lines 70-72. Set the initial contacts for retrieval and reserve a new base for the exit ticket.
+- Day 58, SOFT handoff, left outside the run. Lines 23, 39 and 71 allow missed looks. No full makeup precedes the feedback on day 59 lines 27-35.
+- Day 106, SOFT ladder, left outside the run. Lines 37 and 55 need the familiar face clues and first slow reversal when both preceding lessons drop.
+- Day 208, SOFT handoff, left. Lines 32, 42 and 54-58 specify the day 204 cue. Reserve a separate fair-turn cue for the six from day 207 and agree on order before entry.
+- Day 106, SOFT data, left outside the run. Lines 41 and 57 have no practice rows. Only s10-X106 is registered.
+- Day 14, SOFT handoff, left outside the run. Line 34 names the review but gives no landing or turn-sharing retry.
+- Day 162, SOFT source, left. The rows covering day 162 omit the two US help services at line 90. No other work opened sources.csv for editing.
+
+### For the lead: sweep
+
+Check section plans 10.1 lines 160, 166 and 235 for single-lane returns and 19.1 lines 93-95 and 194 for single-spot changes. The day 208 fault also appears in the section fallback. Check section 15.1 for retrieval overlap and 5.1 for whole missed sittings. Check data for day 106 practice rows and day 162 help references. No ledger change or new item read was triggered.
+
+### Key lines
+
+Scanned 238 Markdown pieces across the course, excluding 240 day files and key-* files. No matches for `Key:`, `Answer:` or `Right answer` ignoring case. Zero moved and zero left.
+
+### Course gate counts
+
+Before and after, the verbose course gate reported 0 failing lines and exited 0. No new lines appeared. Both runs recognized an unchanged course and stored its baseline. Of 20 checks, index-reports and plan-links exited nonzero both times. Neither log named this course. Known course debt was 0 fixed and 0 left across all rules.

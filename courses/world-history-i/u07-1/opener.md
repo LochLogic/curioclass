@@ -11,6 +11,12 @@ Send the family note. Begin with the capital inset. Distribute the dated strips 
 
 Offer large print, neutral descriptions, a scribe and a written alternative to talk. Read dense passages aloud. Students may pass in discussion. Never request personal beliefs. Keep each held insert folded until its check. Give absent students equal supervised time before releasing answers.
 
+## Content notes
+
+Day 95 tells of Ottoman officials taking Christian boys from their families and converting them by force. Days 96 and 97 return to it. Warn students before they read. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Muslim, Christian, Sikh, Hindu or Jewish student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## What to show
 
 A map made in 1570 can show a later view of power. It cannot date every conquest. Historians use 1299 for the gradual emergence of Osman's state. Trace the alliance and crossing before Mehmed II's siege. Distinguish Sunni and Shia as living Muslim traditions. Limited community powers changed over time, and millet became their regular official name only in the 1800s. Advancement after forced recruitment does not establish family consent. Give Sikhs' own account of their tradition priority. Separate Guru Nanak's teaching from Babur's later rule.

@@ -1,0 +1,32 @@
+STATUS: PASS
+Line: section civics-government-and-civic-life 6.1
+
+I read the complete section plan, all 14 accompanying pieces, the complete unit plan, the applicable course rules and the relevant ledger rows. The section establishes a coherent sequence from slavery and secession through congressional enforcement and incorporation. Its historical distinctions, assessment boundaries and planned repairs are sound. The section is ready for Claude's final read. Two minor improvements would make the teacher materials easier to use.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| opener.md:10-14 | SOFT | content | LESSON-DAY.md:32-33 calls for an opener that explains the subject at adult level, the model, the error register and supplies. This opener gives useful care instructions but leaves the teacher to reconstruct most of the legal distinctions and repair sequence from individual days. | Add a short paragraph distinguishing the original constitutional protection of slavery, the Reconstruction enforcement grants and later judicial incorporation. Add a compact list of A, F, H, L, Q and M with their repair days and the reusable paper supplies. |
+| record.md:12 | SOFT | other | The scoring directions use identifiers such as E24a, E25b and E26c. With the current header, the generated columns use `End 24 (research)`, `End 25 (research)` and `End 26 (research)` instead. The mapping is recoverable, but the teacher must infer it while marking. | Give the corresponding printed column names beside the three comparison identifiers and identify the first three blank columns as End 1 through End 3. Retain one cell per component. |
+
+Counts: 0 FIRM, 2 SOFT
+
+Data fixes for the lead: none
+
+For the layer above: none
+
+For the layers below: Day 80 has an unlabeled invented exhibit and two promised retry routes that the receiving days do not explicitly carry. See the days report. The section plan and private guide already specify the intended routes.
+
+Checked / not checked:
+
+- Read `lessons.txt` first, then the applicable engine, lesson, section-plan and repository rules. Checked the section against `s06.md`, DEFAULTS.md, the relevant frame and scope lines, and the selected course CSV rows.
+- Checked the readiness sequence, assessment ownership, reserved passages, source independence, error letters, private returns, accommodations, family note, record sheet and the 50-minute and 45-minute paths.
+- Verified the historical texts against the [original Constitution](https://www.archives.gov/founding-docs/constitution-transcript), [Reconstruction amendments](https://www.archives.gov/founding-docs/amendments-11-27), [Bill of Rights](https://www.archives.gov/founding-docs/bill-of-rights-transcript), [South Carolina declaration](https://avalon.law.yale.edu/19th_century/csa_scarsec.asp), [Mississippi declaration](https://avalon.law.yale.edu/19th_century/csa_missec.asp) and [Mississippi convention dates](https://da.mdah.ms.gov/series/generalgov/s0475).
+- Checked historical background against [Civil War causes](https://www.nps.gov/civilwar/causes.htm), [the war years](https://www.nps.gov/liho/learn/historyculture/waryears.htm), [abolition organizing](https://www.loc.gov/exhibits/african-american-odyssey/abolition.html), [emancipation and enslaved people's agency](https://www.archives.gov/milestone-documents/emancipation-proclamation) and [Reconstruction](https://www.loc.gov/exhibits/african-american-odyssey/reconstruction.html).
+- Checked the later examples against [Dred Scott](https://www.archives.gov/milestone-documents/dred-scott-v-sandford), [Fourteenth Amendment history](https://www.archives.gov/milestone-documents/14th-amendment), [Black Codes and forced labor](https://www.merkley.senate.gov/wp-content/uploads/imo/media/doc/abolition_amendment_summary.pdf), [railway segregation](https://www.archives.gov/milestone-documents/plessy-v-ferguson), [voting barriers](https://www.archives.gov/milestone-documents/voting-rights-act), [incorporation](https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf#page=42), [Tinker](https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf), [procedural fairness](https://www.law.cornell.edu/constitution-conan/amendment-14/opportunity-for-meaningful-hearing) and [substantive liberty](https://www.law.cornell.edu/wex/substantive_due_process).
+- Both `dayshape.py report` commands found no fault in section 6.1. The sole reported plan fault concerns unit 10, day 151. The frame check returned zero failures.
+- The full lesson check encountered a traceback. Its read-only retry reported zero failures for the four days but had not completed. The focused `lesson_course.py` check returned zero failures across all four days and 14 pieces, with print rendering disabled.
+- The anticipated student errors are identified as memory-based in the plan. Timing estimates are untested. I did not verify the completion of a separate sensitivity read, inspect rendered print pages or conduct a classroom trial.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:civics-government-and-civic-life:6.1": {"courses/civics-government-and-civic-life/u06-1/exit-77.md": "15cd76fee166870c", "courses/civics-government-and-civic-life/u06-1/exit-78.md": "53a4fcf79a27cfb1", "courses/civics-government-and-civic-life/u06-1/exit-79.md": "836cda516eed1c4f", "courses/civics-government-and-civic-life/u06-1/exit-80.md": "c265510270af4360", "courses/civics-government-and-civic-life/u06-1/family.md": "395c142e7010c3c9", "courses/civics-government-and-civic-life/u06-1/opener.md": "06bf5dc4e16f8000", "courses/civics-government-and-civic-life/u06-1/organizers.md": "3692f4063c8f0d72", "courses/civics-government-and-civic-life/u06-1/readiness.md": "95a7d71674e8ff77", "courses/civics-government-and-civic-life/u06-1/record.md": "5aed79d63f16493f", "courses/civics-government-and-civic-life/u06-1/sources-77.md": "80b6f37607d60ca4", "courses/civics-government-and-civic-life/u06-1/sources-78.md": "aec2f311e34d54c6", "courses/civics-government-and-civic-life/u06-1/sources-79.md": "b8478c9efef5d0ef", "courses/civics-government-and-civic-life/u06-1/sources-80.md": "a5e2f92e3594caca", "courses/civics-government-and-civic-life/u06-1/timeline.md": "c94d36a2bbe1e6ca", "docs/courses/civics-government-and-civic-life/u06-1.md": "741959b5021d0177"}} -->
