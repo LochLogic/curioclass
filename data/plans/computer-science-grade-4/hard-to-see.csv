@@ -23,3 +23,10 @@ day,idea,kind,note
 22,Two right answers leave both hints untested.,many tries,Try two matches and two misses while keeping earlier answers correct.
 24,A second picture can hide an unwanted first picture.,hidden,Save each output in the next empty space before starting a new strip.
 25,A change on one key still leaves two tests to run.,many tries,Compare both rows before the edit with both after it.
+26,A picture can keep its shape while a different label wins.,hidden,Hold the test still and move one counter for each matching tag.
+27,A pattern between features and labels does not explain what a word means.,hidden,Compare a child's question about a towel with a count of supplied labels.
+28,A date can mark the start of work that continued later.,picture is enough,Place the dated event and point separately to the later work.
+29,A design can ease one difficulty and still leave a risk.,hidden,Test the changed design from the position of a user who still needs help.
+30,A familiar task may need a different skill after an update.,hidden,Move a control and compare the original rehearsal with a fresh trial.
+31,What kept running can reveal which work the software preserved.,hidden,Distinguish the observed behavior from the contribution inferred from it.
+32,Repairing a familiar answer and succeeding on a fresh case give different evidence.,many tries,"Keep first work, help and fresh attempts separate for each assigned idea."
