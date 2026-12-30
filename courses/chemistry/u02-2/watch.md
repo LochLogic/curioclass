@@ -10,7 +10,11 @@ credit: ours
 
 Invented for practice.
 
-Separate starts on matching clean coins. Still air at 21 °C, 0.04 mL each. Whole seconds from placement to loss of visible edge. Stop at 420 seconds. V means still visible. Water beads. The 70 percent isopropyl rubbing alcohol and cooking oil spread.
+Water, 70 percent isopropyl rubbing alcohol and cooking oil. Separate starts on matching clean coins. Still air at 21 °C, 0.04 mL each. Whole seconds from placement to loss of visible edge. Stop at 420 seconds.
+
+## Observations
+
+V means still visible at the stop. Water beads. Rubbing alcohol and cooking oil spread.
 
 | Set | Water | Rubbing alcohol | Oil | Change |
 |---|---|---|---|---|
