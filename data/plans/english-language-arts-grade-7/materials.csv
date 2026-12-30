@@ -73,7 +73,7 @@ smallpox timeline,64,64 65,notebook,student,Order dated evidence. Leave held row
 Montagu letter,66,66 67,folder,student,"Use numbered original and reading notes. Reveal only assigned lines. Retain paragraph 1 for the day 67 E66 repair beside Arden 6. For a makeup seal paragraph 4, its two glosses and only Arden 8 sentences 1 and 2 separately.",no
 Mather letter,67,67 68,folder,student,"Use numbered original and reading notes. Reveal only assigned lines. On day 68 seal the complete excerpt, warning, notes and label without Arden 4 for makeup only.",no
 Jenner dedication,68,68 69,folder,student,"Use numbered original and reading notes. Reveal only assigned lines. On day 69 seal paragraph 4 with glosses, caption and either article with reserved lines covered for makeup only.",no
-discussion sheet,68,68 69,folder,student,"Keep this first exchange as practice. Reopen for role and deadline repairs on day 69. Retain in the folder for day 77. When assigning roles, revisit the role, deadline and decision to choose one improvement. Keep separate from the scored research record.",no
+discussion sheet,68,68 69 77,folder,student,"Keep this first exchange as practice. Reopen for role and deadline repairs on day 69. Retain in the folder for day 77. When assigning roles, revisit the role, deadline and decision to choose one improvement. Keep separate from the scored research record.",no
 local reference display,69,69 70 73,classroom,class,Use separate files. Keep unreleased entries closed. Paper leaves digital work pending.,no
 contact entries,69,69 70,teacher file,student,One sheet per reader. After the inked guess release the printed general entry and display the medical entry. Keep the medical reverse sealed until that point and open it only if power fails. Digital work then stays pending. Seal unused sets separately for day 70 makeups on both schedules. Allow two minutes for the inked guess before four for consultation and collection. Withhold the meaning and feedback until collection.,no
 search practice,70,70 71 72,folder,student,Use practice record only. Keep separate from the article log.,no
@@ -86,8 +86,8 @@ route chart,74,74,classroom,class,One displayed row per error letter with a firs
 word repair,74,74,folder,student,One assigned line and cue. Withhold folded entry until needed.,no
 question list,74,74 75,folder,student,Choose one question. Close before the exit.,no
 filtered trios,75,75 76 77 78 79 80 81 82 83 85 86,folder,student,Use only released strips with dates. Keep future lines out of search and previews.,no
-restricted search,75,75,room,pair,Fifteen devices. Switch at three minutes. Retain paper index if offline.,no
-research log,75,75 76 77 78 79 80 81 85 86,folder,student,One leaf per source. Give written cues after day 76. Revise on days 77 and 78.,yes 85
+restricted search,75,75,room,pair,Fifteen devices. Switch at three minutes or after 90 seconds in a 40-minute period. Retain paper index if offline.,no
+research log,75,75 76 77 78 79 80 81 85 86,folder,student,One guide and three numbered source entries. Keep the tentative answer and gap. Give written cues after day 76. Revise on days 77 and 78.,yes 85
 return readings,75,75 76 78 80 81 82 86,folder,student,"Reuse numbered anchors, history and chart. Close before checks.",no
 private book log,76,76 77 81 82 86,folder,student,"Choice book, date, purpose and detail.",no
 research tickets,75,75 76 77 78 79 80 81 82 86,teacher file,student,Release matching extracts only at exit. Separate local copies for publication.,no
@@ -108,3 +108,4 @@ word panels,84,84,teacher file,room,Release general print and medical display af
 publication index,85,85,folder,student,Locate frozen records without editing.,no
 response routes,86,86,folder,student,Issue one cue before the fresh selection.,no
 council card,86,86,folder,student,Release only for final retrieval.,no
+publication flags,76,76,teacher file,class,Use the retained day 60 typed-revision observations for the unscored publication retrieval.,no

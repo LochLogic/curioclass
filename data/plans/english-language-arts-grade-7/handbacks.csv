@@ -147,7 +147,7 @@ from_day,to_day,what,where,minutes,error,note
 81,82,s03-X81,Warm-up,1,,Return privately before discussion of the cue.
 82,83,s03-X82,Set-up,1,,Return the unscored practice cue with the rehearsal record before the formal talk.
 86,87,s03-X86,Warm-up,1,,Keep the day 86 private self-check after the inked response. Return the filed correction with the record after the day 87 hook. No new score.
-75,76,Source group,own,5,,Trace the missing location or narrow the scope during notes.
+75,76,Source group,own,5,,"Source work minutes 6 to 10, separate from the leading repair in minutes 1 to 5. Trace the missing location or narrow the scope during notes."
 76,77,Evidence group,Together,5,,Match a reason to its phrase in pairs.
 78,79,Heading group,own,5,,Reorder under the preview at the keyboard.
 78,79,Link group,own,5,,Second five minutes. Open the cited title.
@@ -157,3 +157,4 @@ from_day,to_day,what,where,minutes,error,note
 81,82,Display group,own,5,,Check labels or source support during reading.
 57,59,sC-A57a sC-A57b sC-A57c sC-A57d sC-A57e sC-A57f,Groups,0,,"Return the story, questions and analysis with the day 58 work. Use one priority and the single five-minute group already counted for both checks."
 74,75,Day 74 written cue for s03-X72,own,5,L M,Minutes 6 to 10 after the word group. Coach a separate group during first source notes. Close and restate or trace the complete credit.
+75,76,Leading research repair,own,5,,Source work minutes 1 to 5. Narrow an overreach or locate support on the first note.

@@ -13,7 +13,7 @@ Ask which detail answers the question and which merely shares its topic. Let wri
 
 ## How the days run
 
-Give each pair one filtered search file and each reader the matching printed trio. Switch controls after three minutes. Keep all other lines out of previews. Give one log leaf per page. Record both quotation and paraphrase across the set. On day 76 show the revision choices and the common source strip. Give each writer a written cue that evening. Return it on day 77 before revision. Keep the first discussion sheet and class comment for day 81.
+Give each pair one filtered search file and each reader the matching printed trio. Switch after three minutes, or ninety seconds in a forty-minute class. Keep all other lines out of previews. Use one log with three numbered entries. Record both quotation and paraphrase across the set. Save a two-page answer for the exit. On day 76 show the revision choices and the common source strip. Give each writer a written cue that evening. Return it on day 77 before revision. Keep the first discussion sheet and class comment for day 81.
 
 ## The ideas and errors
 
