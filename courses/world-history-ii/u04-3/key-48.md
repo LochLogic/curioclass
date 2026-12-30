@@ -9,7 +9,7 @@ credit: ours
 
 Keep off student desks. Accept other supported answers. Give the cue before revision.
 
-**s04-P48w** Underline mechanic. Accept copied, recorded or equivalent for the clerk.
+**s04-P48w** Underline mechanic. The mechanic observed the broken belt. The clerk recorded the report.
 
 **s04-W48** The weaver’s diary and the guard’s independent log agree that the mill gate was locked at noon Monday. Neither gives its reopening time.
 
