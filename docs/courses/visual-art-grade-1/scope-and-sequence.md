@@ -45,7 +45,7 @@ Lessons 8 to 14, weeks 8 to 14. Kindergarten mixed these pairs to see what would
 
 **Critique, showing, second try:** lessons 12, 13 and 14. The note on naming paints is on the recipe card, after lesson 10.
 
-**Candidate: kept,** all from kept work. This section is written on the repaired words under "For the lead", so every plan has all three colors.
+**Candidate: kept,** all from kept work. Every plan has all three colors.
 
 ## Unit 3. Make It Stand
 
@@ -63,7 +63,7 @@ Lessons 15 to 20, weeks 15 to 20. Paper first: a fold works at once, and a fall 
 
 **Critique, showing, second try:** lesson 18 (made, tested and fixed the same day), lesson 19 and lesson 20. A second look at an animal that fell, or at what a child shows, is in lesson 20.
 
-**Candidate: changed.** All look-fors are kept. The tests move to after class, because 28 live tests on top of the telling pass 21.
+**Candidate: kept.** The tests are after class, because 28 live tests on top of the telling would pass 21.
 
 ## Unit 4. Who Made This?
 
@@ -78,11 +78,11 @@ Lessons 21 to 26, weeks 21 to 26. One maker at a time, then two side by side, be
 
 **Tightest, lesson 25:** pictures told to visitors in three rounds of 5, close 3, which is 18 of 27. Ten children and three second looks at a minute each is 13 of the 15.
 
-**Pairs:** the five works make ten pairs. Lesson 22 uses three (hippopotamus and carp, chair and book, chair and beetle). The check uses two new ones a lesson: chair and hippopotamus, book and carp (23); chair and carp, book and beetle (24); book and hippopotamus, beetle and hippopotamus (25). Lesson 26 and the year-end check each use an object nobody has met.
+**Pairs:** the five works make ten pairs. Lesson 22 uses three (hippopotamus and carp, chair and book, chair and beetle). The check uses two new ones a lesson: chair and hippopotamus, book and carp (23); chair and carp, book and beetle (24); book and hippopotamus, beetle and hippopotamus (25). The choice a child points to is one the class has not named. Lesson 26 and the year-end check each use an object nobody has met.
 
 **Critique, showing, second try:** lessons 24, 25 and 26.
 
-**Candidate: changed.** One spoken answer carries every look-for. The child's own picture is told to a visitor and kept, but not marked, because both would make 37 marks in lesson 25.
+**Candidate: kept.** One spoken answer carries every look-for. The child's own picture is told to a visitor and kept, but not marked, because both would make 37 marks in lesson 25.
 
 ## Unit 5. Our Gallery
 
@@ -93,9 +93,9 @@ Lessons 27 to 30, weeks 27 to 30. Sorting by what a work shows is the easy way i
 | 27 | Baseline: names a feeling and points | all, three groups | Shorter list of names |
 | 29 | Own piece hung, with a label telling who, what for and one choice | all | Kept: marked after class |
 | 29 | Places one work in the sort; names a feeling; points to the line, shape or color that gives it | 14 (15) | Live, on the second go |
-| 30 | The same | 14 (15) | Live, and up to 6 second looks |
+| 30 | The same | 14 (15) | Live, and up to 6 second looks, in the second try |
 
-**Tightest, lesson 30:** no look and draw, so 32 working minutes: the gallery 13, the second try 15, close 2, which is 30. Fifteen children at 45 seconds is 11 to 12 of the 13. In lesson 29, hanging is 7, a first go and a partner's note 5 and the second go 12, which is 24 of 27.
+**Tightest, lesson 30:** no look and draw, so 32 working minutes: the gallery 13, the second try 15, close 2, which is 30. Fifteen children at 45 seconds is 11 to 12 of the 13. In lesson 29, hanging is 7, a first go and a partner's note 5 and the second go 13, which is 25 of 27; fifteen children at 45 seconds is 11 to 12 of the 13.
 
 **Pieces:** 28 or more hang, and a child needs at most four that are not their own: two in lesson 29 and two in lesson 30.
 
@@ -126,13 +126,10 @@ VA:Cn11.1.1a is sampled in part: one new object, not two side by side. The drawi
 
 That is 6 + 6 + 6 + 4 + 2 = 24. No id changes state.
 
-**A 30-minute lesson.** Drop look and draw: a dry lesson has 22 working minutes and a wet one 18. In lesson 5, feedback 4, drawing 11, telling 6. In lesson 11, plan 4, fish 2, two colors 12; the third color opens lesson 12 (questions 3, third color 6, new mix 5, marks 3). In lesson 18, shape 9, test 3, fix 5. In lesson 22 the maker card drops to 5. In lesson 29, hang 5, first go 4, second go 12. In lesson 30, gallery 12, second try 10. Run lesson 31 in two sittings that week, drawing and paint in one, the maker card in the other.
+**A 30-minute lesson.** Drop look and draw: a dry lesson has 22 working minutes and a wet one 18. Keep 2 minutes spare. In lesson 5, feedback 4, drawing 10, telling 6, which is 20 of 22, with 8 (9) heard and 20 (21) in lesson 6. In lesson 11, plan 4, fish 2, two colors 10, which is 16 of 18; the third color opens lesson 12 (questions 3, third color 5, new mix 5, marks 3, which is 16). In lesson 18, shape 8, test 3, fix 5, which is 16 of 18: the 7 (9) heard are children whose piece passed, while others fix. The other 21 are heard in lesson 19: fix animals 4, parade 14, close 2, which is 20 of 22. In lesson 22 the maker card drops to 5. In lesson 29, hang 5, first go 4, second go 11, which is 20 of 22, with 12 (13) heard; the other 16 (17) are heard in lesson 30. Run lessons 30 and 31 in two sittings that week: the gallery, then the second try; the drawing and paint, then the maker card.
 
 No critique, showing or second try is cut in either.
 
 ## For the lead
 
-1. **A plan card may leave out a color that is checked.** The look-fors ask for orange, green and violet, but a child may plan any three. In unit 2, lesson 4, replace "a plan card with three mixed colors and the two paints for each" with "a plan card with orange, green and violet and the two paints for each".
-2. **Unit 3's tests pass 21 live marks.** In "Check set adds", replace "Candidate: a product, tested in front of the teacher." with "Candidate: a product. The teacher taps each table after lesson 2 and tests the dry clay before lesson 5; the child shows what makes each one stand in lesson 4, after the fix, or in lesson 5."
-3. **Unit 4's showing asks for about 37 live marks.** Replace "Lesson 5: the showing: the child tells the three things about their own picture. The answer about two works side by side is heard from about ten children a lesson in lessons 3, 4 and 5, at about 45 seconds each." with "Lesson 5: the showing: the child tells a visitor or a partner the three things about their own picture, which is not marked. The one check is the answer about two works side by side, heard from nine or ten children a lesson in lessons 3, 4 and 5, at about a minute each, with a pair the class has not yet put together."
-4. **The year-end toy may not be new.** Unit 1 draws a small toy. In "What it checks", replace "a drawing of a small toy on each table" with "a drawing of a small toy the class has not drawn, one on each table".
+Nothing open.

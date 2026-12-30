@@ -1,6 +1,6 @@
 # Scope and sequence: Visual Art, Grade 5
 
-Course `visual-art-grade-5`, grade 5, draft 2026-12-30. The lessons are in `data/plans/visual-art-grade-5/days.csv`; this page holds the judgment. Where a frame line cannot work as written, it uses the repaired words under "For the lead".
+Course `visual-art-grade-5`, grade 5, draft 2026-12-30. The lessons are in `data/plans/visual-art-grade-5/days.csv`; this page holds the judgment.
 
 ## How this course runs
 
@@ -54,17 +54,19 @@ Lessons 16 to 22, weeks 16 to 22. A child writes alone first, so there are two r
 |---|---|---|---|
 | 16 | Baseline: own reading of the Varo | all | Kept |
 | 17 | Two readings with support: one line from the teacher, no mark | all | Kept |
-| 18 | Two readings with support, on the Muniz; liking apart from judging | all | Kept, marked after class |
+| 18 | Two readings with support, on the Muniz | all | Kept, marked after class |
+| 18 | One sentence of liking, one of judging: one line from the teacher, no mark | all | Kept |
+| 19 | One sentence of liking and one of judging, about the child's own cover | all | Kept, marked after class |
 | 20 | The sentences: one line from the teacher, no mark | all | Kept |
 | 21 | Before and after, the criterion, the change and what it did; three or four sentences with two choices and two art words | all | Kept, marked after class |
 
-**Tightest, lesson 18:** read the teacher's line 2, look near and far 5, own reading 4, tell the partner's back and find support for both 7, agree two criteria 3, two sentences 4. That is 25 of 27.
+**Tightest, lesson 18:** read the teacher's line 2, look near and far 5, own reading 4, tell the partner's back and find support for both 7, agree two criteria 3, two sentences 4. That is 25 of 27. **Lesson 19:** look at the cover 3, hold it to the two criteria and write the two sentences 6, choose one change 4, try it on tracing paper 10, which is 23 of 27.
 
 **Works:** the Varo is for learning and the Muniz for the check. Three more new works are needed, for lessons 22, 31 and 32.
 
 **Critique, showing, second try:** lesson 19 (and 17 for the readings), lesson 21, lesson 22. In lesson 20 the change takes 12 and the sentences 12, which is 24 of 28.
 
-**Candidate: changed.** All look-fors are kept. The two readings are now marked on the Muniz, after a note, and not on the work they were taught on.
+**Candidate: kept.** The two readings are marked on the Muniz, after a note on the Varo. Liking and judging are first tried on the Muniz and marked on the child's own cover, after a note.
 
 ## Unit 4. You Had to Be There
 
@@ -75,14 +77,16 @@ Lessons 23 to 30, weeks 23 to 30. Order first, from somebody else's boxes. Then 
 | 23 | Baseline: four boxes, door to coat hook | all | Kept |
 | 24 | Own box before and after | all | Kept |
 | 27 | A viewer retells the order and names the moment; gives one note | all, 14 (15) pairs | Kept: the viewer's slip |
-| 28 | What a stranger would believe from each of two pictures and from their own; who it is for, what it leaves out, what was decided; what the change should make a viewer notice, and why | all | Kept: half a page, or told aloud |
+| 27 | What the change should make a viewer notice or feel, and why: one line from the teacher, no mark | all | Kept: one line with the new version, or told aloud |
+| 28 | What a stranger would believe from each of two pictures and from their own; who it is for, what it leaves out, what was decided: one line from the teacher, no mark | all | Kept: half a page, or told aloud |
+| 29 | The line on the change and the half page, mended | all | Kept, marked after class |
 | 29 | Five to eight pictures under a minute; one moment stands out; both versions kept | all, by pair | Kept, marked after class |
 
-**Tightest, lesson 27:** agree two points 3, show 1, the viewer tells it back 3, the slip and the note 4, choose and make one change 13. That is 24 of 27. All pairs work at once, each with one viewer, so viewers come from another class or from pairs who have not seen it.
+**Tightest, lesson 27:** agree two points 3, show 1, the viewer tells it back 3, the slip and the note 4, choose and make one change 11, each child's line about it 3. That is 25 of 27. All pairs work at once, each with one viewer, so viewers come from another class or from pairs who have not seen it.
 
-**Lesson 28:** the two pictures 6, talk 5, writing 14, which is 25 of 27. The half page is three boxes for a few words each, one sentence in three parts and one sentence on the change. That is one line over our usual four, so the boxes take words and not sentences.
+**Lesson 28:** the two pictures 6, talk 5, writing 12, which is 23 of 27. The half page has four short lines: one for each yard picture, one for their own sequence, and one sentence in three parts. The line about the change is lesson 27's daily line, so it is not asked here.
 
-**Lesson 29:** a change decided the week before 8; seven pairs (eight) show at once while the rest visit, four visits of 2 minutes, then trade, 16. That is 24 of 27.
+**Lesson 29:** mend a line, or make a change decided the week before 8; seven pairs (eight) show at once while the rest visit, four visits of 2 minutes, then trade, 16. That is 24 of 27.
 
 **Critique, showing, second try:** lessons 24 and 27, lesson 29, lesson 30.
 
@@ -108,21 +112,15 @@ VA:Re7.1.5a is sampled whole. The drawing samples the size check without the gra
 
 - Lesson 3: strip in the look and draw minutes; the bottle and cup 14, a partner names the darkest side 3, mend 5, which is 22 of 27. The grays are marked here.
 - Lesson 4: rough in the page and check two sizes 12, name the page's mood 2, two swatches of three mixed colors 11, which is 25 of 28.
-- Lesson 5: second person 6, mend 4, go over the lines 5, wash from the chosen swatch 12, which is 27 of 28.
-- Lesson 6: a partner lays the swatch on the dry page, and the showing follows.
+- Lesson 5: second person 6, mend 4, wash from the chosen swatch 13, which is 23 of 28.
+- Lesson 6: a partner lays the swatch on the dry page 5, go over the lines and mend 8, the showing 10, which is 23 of 27.
 
 In lesson 19 the guide page comes back instead of the cover. The audience step keeps lesson 28 as it is. No id changes state.
 
-**A 30-minute lesson.** Drop look and draw: a dry lesson has 22 working minutes and a paint lesson 18. In lesson 3 the strip replaces the second look at sizes. In lesson 5 the second person takes 5, mending 4 and grays 13. In lesson 10 make one plan, not two, and swatches of three colors. In lesson 18 hold the two sentences to 3 and the talk to 5. In lesson 20 make the change in 12, begin the sentences, and finish them in lesson 21. In lesson 27 the change takes 11. In lesson 28 the talk takes 2. In lesson 29 each half has three visits. Run lesson 31 in two sittings that week: drawing in one, readings and pictures in the other.
+**A 30-minute lesson.** Drop look and draw: a dry lesson has 22 working minutes and a paint lesson 18. In lesson 3 the strip replaces the second look at sizes. In lesson 5 the second person takes 5, mending 4 and grays 11. In lesson 10 make one plan, not two, and swatches of three colors: mood 2, swatches 10, recipe 2, plan 2. Run lesson 18 in two sittings that week: the two readings, then the criteria and the two sentences. In lesson 19 the tracing takes 7. In lesson 20 make the change in 12, begin the sentences, and finish them in lesson 21. Run lesson 27 in two sittings: the viewer, then the change and its line. In lesson 28 the talk takes 2. In lesson 29 each half has three visits. Run lesson 31 in two sittings that week: drawing in one, readings and pictures in the other.
 
 No critique, showing or second try is cut in either.
 
 ## For the lead
 
-1. **The two readings are checked only on the work they are taught on, with no note first.** In unit 3, replace "Lesson 3: the Muniz, near and far; agree two criteria; one sentence of liking, one of judging, kept apart." with "Lesson 3: the Muniz, near and far; a short reading of your own beside a partner's, with what supports each; agree two criteria; one sentence of liking, one of judging, kept apart."
-2. **The unit 1 second try uses the same thing again.** Replace "a second try from a new side of the thing" with "a second try with a useful thing traded from another table".
-3. **Lids for the mixed colors means about 120 pots.** In "Cost and the free path", replace "the low-cost path is one set for each table and lids for the mixed colors" with "the low-cost path is one set for each table, with a recipe written under each child's chosen swatch so the colors can be mixed again the next week".
-4. **One adult cannot be near fourteen cameras around a school.** In unit 4, replace "Lesson 3: make the pictures, on cards or with a camera." with "Lesson 3: make the pictures, on cards or with a camera; a pair with a camera shows a place in the room or the yard, near the adult, and any other place is drawn."
-5. **The unit 4 second try has nothing new for a child whose answers were not yet.** Replace "a second try at one box. Harder" with "a second try at one box, or at the answers with two new true pictures. Harder". In "For the lead", replace "the same yard, full and empty." with "the same yard, full and empty; and, for lesson 8, the lunchroom, full and empty."
-6. **The year-end check leaves one minute for changing between three tasks.** In "What it checks", replace "with a classmate agreeing on one, 14;" with "with a classmate agreeing on one, 13;", "the one that matters most drawn larger, 8;" with "the one that matters most drawn larger, 7;" and "That is 39 of 40." with "That is 37 of 40, with 3 for changing tasks."
-7. **The year-end second try has no new material.** In "For the lead", replace "four jumbled pictures for the check." with "four jumbled pictures for the check; and, for the respond lesson after it, one more new work with a printed reading and four more pictures."
+Nothing open.

@@ -39,7 +39,7 @@ Lessons 9 to 15, weeks 9 to 15. Card first, since a card join can be tested at o
 | 13 | The main join holds when shaken; tells how it was joined; says why the material and the join suit the toy | 14 (15) | Live, one mark a child |
 | 14 | The same | 14 (15) | Live, and up to 6 second looks |
 
-**Tightest, lesson 13:** partner's questions 5, the added card part 13, tidy the toy 4, which is 22 of 27. Fifteen children at 45 seconds is 11 to 12 minutes, begun after the questions while the others add their part. The main join is a week old and dry, so it can be tested then. In lesson 14 the tests run in tables: 21 children at 45 seconds is 16 of 27.
+**Tightest, lesson 13:** partner's questions 5, the added card part 13, tidy the toy 4, which is 22 of 27. Fifteen children at 45 seconds is 11 to 12 minutes, begun after the questions while the others add their part. The main join is a week old and dry, so it can be tested then. Lesson 9 is as full: baseline 4, the wooden work 3, three joins at 5 each, the test 3, which is 25 of 27. In lesson 14 the tests run in tables: 21 children at 45 seconds is 16 of 27.
 
 **Critique, showing, second try:** lesson 12 for the join (made, lifted and mended the same day) and lesson 13 for the reasons, then lessons 14 and 15.
 
@@ -75,7 +75,7 @@ Lessons 20 to 24, weeks 20 to 24. Patches come before the strip and the strip be
 | 23 | Picks a step and says why it suits the time of day | 14 (15) | Live |
 | 24 | The same | 14 (15) | Live, and up to 6 second looks |
 
-**Tightest, lesson 24:** a paint lesson with 28 working minutes: put the row in order 12, the second try 13, close 2, which is 27. Fifteen children at 20 seconds is 5 of the 12, and the second looks fit in the 13. In lesson 22, glue 5, choose 4 and paint 15 is 24 of 28.
+**Tightest, lesson 24:** a paint lesson with 28 working minutes: put the row in order 11, the second try 13, close 2, which is 26. Fifteen children at 20 seconds is 5 of the 11, and the second looks fit in the 13. In lesson 22, glue 5, choose 4 and paint 15 is 24 of 28.
 
 **Critique, showing, second try:** lesson 21 for the steps (half-closed eyes, then the missing step), lesson 23 for the scene, then lesson 24 for both.
 
@@ -93,13 +93,13 @@ Lessons 25 to 30, weeks 25 to 30. How a thing was made comes first, in fur a chi
 | 28 | The card, hung with its pair in lesson 29 | all | Kept: marked after lesson 29 |
 | 29 | The comparison | 9 (10) | Live, and up to 3 second looks |
 
-**Tightest, lesson 28:** partner compares 5, one change 8, card 10, which is 23 of 27. Ten children and three second looks at a minute each is 13 of those 23. Lesson 29 runs three rounds of visitors at 5 minutes, and the same 13 fit in the 15.
+**Tightest, lesson 28:** partner compares 5, one change 8, card 10, which is 23 of 27. Ten children and three second looks at a minute each is 13 of those 23. Lesson 29 is hanging 5, three rounds of visitors at 5 minutes, and thanks 3, which is 23 of 27; the same 13 fit in the 15.
 
 **Pairs:** the cats and the flowers teach the step. The check uses two pairs met in earlier units but never compared: two rainy nights (Burchfield's church bells, Yoshida's street) and two pictures of little ones with grown-ups (the tigers, the Cassatt print). Lesson 30 and lesson 31 each use a pair nobody has seen. With the rainy nights, nobody is asked what they fear.
 
 **Critique, showing, second try:** lessons 28, 29 and 30.
 
-**Candidate: changed.** The look-fors are kept, but the works are not the two cats or the two flowers, which the whole class has already talked through. This section is written on the repaired words under "For the lead".
+**Candidate: kept.** The works are not the two cats or the two flowers, because the whole class has already talked those through.
 
 ## Course-level check
 
@@ -124,12 +124,10 @@ VA:Re8.1.2a is sampled, with a work the class has not studied. The join samples 
 
 That is 7 + 8 + 7 + 2 = 24. VA:Cr1.1.2a goes to met in part.
 
-**A 30-minute lesson.** Drop look and draw: a dry lesson has 22 working minutes and a wet one 18. In lesson 6, rebuild 3, questions 4, drawing 13. In lesson 12, make 10, lift 3, mend 4. In lesson 13, questions 4, added part 12, and the hearing still fits. In lesson 17, list 3, boxes 7, twins 3, pick and start 8. In lesson 19, wall 9, second try 12. In lesson 22, glue 4, choose 3, paint 11. In lesson 24, row 7, second try 11. In lesson 28, compare 4, change 6, card 10. Run lesson 31 in two sittings that week, drawing and join in one, the two works in the other.
+**A 30-minute lesson.** Drop look and draw: a dry lesson has 22 working minutes and a wet one 18. Keep 2 minutes spare. In lesson 6, rebuild 3, questions 4, drawing 13, which is 20 of 22. In lesson 9, baseline 3, the wooden work 2, joins 4 each, test 3, which is 20 of 22. In lesson 12, make 9, lift 3, mend 4, which is 16 of 18. In lesson 13, questions 4, added part 12, and the hearing still fits. In lesson 17, list 3, boxes 7, twins 3, pick and start 7, which is 20 of 22. In lesson 19, wall 8, second try 12, which is 20 of 22. In lesson 22, glue 4, choose 3, paint 9, which is 16 of 18. In lesson 28, compare 4, change 6, card 10, which is 20 of 22. Run lessons 24 and 31 in two sittings that week: the row, then the second try; the drawing and join, then the two works.
 
 No critique, showing or second try is cut in either.
 
 ## For the lead
 
-1. **Unit 5's check uses works the class has already compared together.** In "Check set adds", replace "a spoken, signed or pointed answer about the two cats or the two flowers" with "a spoken, signed or pointed answer about two works met in earlier units but never compared: the two rainy nights (Burchfield, Yoshida) or the two pictures of little ones with grown-ups (the tigers, In the Omnibus)". No new work is needed.
-2. **Unit 4 has no paint to make the color darker with.** Lesson 1 adds "a dot of dark to the color", but the supplies are one color and white. In "Cost and the free path", replace "Unit 4 needs one dark color, white, and small jars with lids. The low-cost path is one jar of blue and one of white for the class." with "Unit 4 needs one color such as blue, a dark such as black, white, and small jars with lids. The low-cost path is one jar each of blue, black and white for the class."
-3. **A toy about what the child cares about has no invented option.** The arts approach asks for one, marked the same. In unit 2, replace "about something they care about, that other children will handle" with "about something they care about, or something an invented child cares about, that other children will handle".
+Nothing open.

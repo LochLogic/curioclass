@@ -1,6 +1,6 @@
 # Scope and sequence: Music, Grade 5
 
-Course `music-grade-5`, grade 5, draft 2026-12-30. The lessons are in `data/plans/music-grade-5/days.csv`; this page holds the judgment. Where a frame line cannot work as written, it uses the repaired words under "For the lead".
+Course `music-grade-5`, grade 5, draft 2026-12-30. The lessons are in `data/plans/music-grade-5/days.csv`; this page holds the judgment.
 
 ## How this course runs
 
@@ -25,7 +25,7 @@ Lessons 1 to 8, weeks 1 to 8. Grade 4 allowed a pause at the change. Here the st
 
 **Critique, showing, second try:** lessons 6, 7 and 8. All four rows play in lesson 7.
 
-**Candidate: changed.** The look-fors are kept. The frame starts marking in lesson 4, before the partner's note, so all marks now fall in lessons 6 and 7.
+**Candidate: changed.** The look-fors are kept. No mark is given before the partner's note, so all marks fall in lessons 6 and 7.
 
 ## Unit 2. Good, or Just My Favorite?
 
@@ -42,7 +42,7 @@ Lessons 9 to 14, weeks 9 to 14. Children first hear what an opening is for, then
 
 **Critique, showing, second try:** lessons 12, 13 and 14.
 
-**Pieces:** the Monteverdi, Tower and Marquez are studied. Four new ones follow, one each for lessons 13, 14, 31 and 32. The frame has two.
+**Pieces:** the Monteverdi, Tower and Marquez are studied. Four new ones follow, one each for lessons 13, 14, 31 and 32.
 
 **Candidate: kept,** five short lines or the same told aloud, but written about a new piece.
 
@@ -58,7 +58,7 @@ Lessons 15 to 21, weeks 15 to 21. Each song is easy alone before the two meet. B
 | 20 | The chosen song comes through | all | Kept: take two, one mark a group |
 | 20 | Two judgments, one checked with a classmate; the criterion, the change, whether it worked | all | Kept: the half page begun in lesson 18 |
 
-**Tightest, lesson 20:** groups one and two sing take two once, groups three and four twice, so the teacher can stand by each side, 6 to 7 minutes with stepping up; both takes of four groups are heard, 6; writing 7. That is 20 of 21.
+**Tightest, lesson 20:** groups one and two sing take two once, groups three and four twice, so the teacher can stand by each side, 6 to 7 minutes with stepping up; the first verse of both takes, four groups, 4; writing 7. That is 18 of 21. The teacher hears the takes whole after class. Lesson 18: agree the criteria 4; four takes heard once for each, 6; two judgments 5; check one with a classmate 2. That is 17 of 21.
 
 **Critique, showing, second try:** lessons 18, 20 and 21.
 
@@ -80,7 +80,7 @@ Lessons 22 to 30, weeks 22 to 30. Children hear why one song is easy to join, ma
 
 **Critique, showing, second try:** lessons 27, 29 and 30.
 
-**Candidate: changed.** The product is kept. "Another child can sing or play it" has to be heard, so it becomes the one live item. Every page also shows how the tune goes, or MU:Cr2.1.5b is not met in full.
+**Candidate: changed.** The product is kept. "Another child can sing or play it" has to be heard, so it becomes the one live item. MU:Cr2.1.5b asks each child to set down rhythm, tune and two-chord harmony of their own. Words with chord names show no tune, so a child who starts from words also settles how they are sung. The page then has beat marks, the tune in letters or as a rising and falling line, and chord names; a recording shows all three.
 
 ## Course-level check
 
@@ -93,13 +93,13 @@ Lesson 31 (week 31) is the check and lesson 32 (week 32) is its second try.
 | 31 | Plays a new two-chord chart to the end | all | Kept: film of hands, marked after class |
 | 31 | Judges a new piece | all | Kept sheet |
 
-**Minutes, lesson 31:** hand out and tune 3; the chart, two practice runs and four rows, 12; put away 1; the new piece and the judgment 13; partner songs in two groups, twice each, 6. That is 35 of 40. The film shows whether the strum goes on; wrists are looked at in the practice runs. A room that cannot film hears the chart live and leaves the partner songs out.
+**Minutes, lesson 31:** hand out and tune 3; the chart, two practice runs and four rows, 12; put away 1; the new piece and the judgment 13; partner songs in two groups, twice each, 6. That is 35 of 40. The film shows whether the strum goes on; wrists are looked at in the practice runs. A room that cannot film hears the chart live, two rows in lesson 30 on one new chart and two in lesson 31 on the other, and leaves the partner songs out. In lesson 32 each child tries the chart they have not played.
 
 MU:Re9.1.5a is sampled whole. MU:Pr6.1.5a is sampled in part: keeping the song and letting the chosen one through, not how each should feel. MU:Pr5.1.5a, MU:Cr3.1.5a and MU:Cr2.1.5b are not sampled: each needs a first and a second version, which one lesson cannot hold. Their claims rest on units 3 and 4.
 
 ## Shorter path
 
-**24 lessons.** Lessons 1 to 8 go. Lessons 9 to 32 stay: 6 + 7 + 9 + 2 = 24. The chord change is taught in the 9 playing minutes: shapes in lesson 9, the change in 10 (with the baseline look), the late-finger trick in 11 (filmed, for lesson 32), then "Skip to My Lou" every week. It is heard live in lessons 23 and 24, 14 (15) each: two rows, a 45-second go, a line and 90 seconds, 6 of 9 minutes. Neither lesson has another live mark. "Skip to My Lou" takes the openings of lessons 9 to 14, so "The Paw-Paw Patch" moves to the closing songs of 11 to 14, and the staff tune is dropped. No id changes state.
+**24 lessons.** Lessons 1 to 8 go. Lessons 9 to 32 stay: 6 + 7 + 9 + 2 = 24. The chord change is taught in the 9 playing minutes: shapes in lesson 9, the change in 10 (with the baseline look), the late-finger trick in 11 (filmed, for lesson 32), then "Skip to My Lou" every week. It is heard live in lessons 23 and 24, 14 (15) each: two rows, a 45-second go, a line and 90 seconds, 6 of 9 minutes. Neither lesson has another live mark. "Skip to My Lou" takes the openings of lessons 9 to 14, so "The Paw-Paw Patch" moves to the closing songs of 11 to 14, and the staff tune is dropped. "Down in the Valley" is first met in the opening of lesson 22. No id changes state.
 
 **A 30-minute lesson.** Known song 3, ukulele 9 (6 playing), the piece and the work 16, closing song 2. In lessons 13, 20, 28 and 29 leave the ukuleles in their cases, which gives 25 minutes for the work. Lesson 6 has 22 playing minutes and needs 14. Run lesson 31 in two sittings that week: ukuleles and partner songs, then the judgment.
 
@@ -107,14 +107,7 @@ No critique, showing or second try is cut in either.
 
 ## For the lead
 
-1. **The year-end check has 56 live marks in one lesson.** In "What it checks", replace "a new two-chord chart on F and C7, two practice runs, then four rows of seven, 12; put away 1." with "a new two-chord chart on F and C7, two practice runs, then four rows of seven, their hands filmed and marked after class, 12; put away 1." Replace "The two partner songs in groups of 14, seven on a song, each child in the song they did not record, 6." with "The two partner songs in groups of seven, each child in the song they did not record, heard live, half the class in the lesson before and half in this one, 6."
-2. **The reason given for leaving out song writing is not true:** its showing is two lessons before the check. Replace "because it was scored weeks before" with "because it was scored two lessons before, and a first and second version do not fit in one lesson".
-3. **The unit 2 showing judges a piece the class has already discussed.** Replace "Lesson 5: the showing: each child gives a judgment of the piece they would pick for moving-up day, and says if it fits; the class sends its pick to the office." with "Lesson 5: the showing: a new piece is played twice; each child judges it and says if it fits moving-up day, then names a pick from all four; the class sends its pick to the office."
-4. **The unit 2 second try cannot promise a piece each child dislikes.** Replace "a second try on a piece you dislike but judge well made" with "a second try on another new piece, with practice at judging well made something you do not like".
-5. **Two new pieces are not enough; four are needed.** In unit 2, replace "two new pieces of ours, 60 seconds each, for lesson 6 and the year-end check" with "four new pieces, 60 seconds each, ours or from open performances, for lessons 5 and 6, the year-end check and its respond lesson".
-6. **The new chart has no recording listed.** In unit 1, replace "photographs and film of F and C7" with "photographs and film of F and C7; two new songs of ours on F and C7, 60 seconds each, voice with backing, for the year-end check and its respond lesson".
-7. **The respond lesson needs a first recording of the year, and no lesson makes one.** In unit 1, replace "at a speed where the hand never stops. Lesson 4" with "at a speed where the hand never stops, filmed, hands only, as the first recording of the year. Lesson 4".
-8. **There is one adult, not two.** In unit 3, replace "Lesson 2: both together, an adult on each side; finish the consonants." with "Lesson 2: both together, the adult leading one side and the recording, with that song louder, leading the other; finish the consonants."
-9. **Unit 3 uses up the year-end check.** Children who trade songs have already sung "the song they did not record". Replace "a second try in the other song, or with a new change. Harder way in: trade songs at the second verse." with "a second try with new neighbors, or with a new change. Harder way in: one voice to a side."
-10. **MU:Cr2.1.5b asks for rhythm, melody and two-chord harmony, and a page of words with chord names shows no melody.** In unit 4, replace "most write the words, or the tune in letters, with chord names;" with "every page has beat marks and chord names and shows how the tune goes, in letters or as a line that rises and falls over the words;".
-11. **For the owner, in the row `mu-g5-chord-changes`:** between F and C7 no finger stays down. Replace "Look for a finger that can stay down." with "The first finger stays at the first fret and moves over one string."
+Two rows of `data/progressions/arts.csv`, which are not this course's to edit:
+
+1. **`mu-g5-chord-changes`:** no finger stays down between F and C7. The middle finger lifts, and the first finger moves over one string at the same fret. The note still tells children to look for a finger that can stay down.
+2. **`mu-g5-write-song`:** the note lets a child write words alone, which leaves the tune part of MU:Cr2.1.5b unmet. The claim rests on every child settling a tune.

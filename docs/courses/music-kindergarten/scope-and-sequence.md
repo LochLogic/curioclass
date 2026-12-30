@@ -26,9 +26,11 @@ Lessons 1 to 7, weeks 1 to 7. The beat comes first in the knees, then with a sto
 
 **Tightest, lesson 4:** beat and stop, two groups at 2 minutes (45 seconds, a line, 45 seconds) is 4; the two sounds, two groups at 1 minute, is 2. That is 6 of the 7 "use it" minutes. Second looks at the beat are taken from the child's own motion.
 
+**Sounds:** ten, in pairs, one with a beat and one without. The clock and wind teach. A tap and rain are marked in lesson 2, marching and paper in lesson 3, wipers and birds in lesson 4; the jump rope and fire are for lesson 7. Each time the group first answers for a pair it knows and hears one line; the mark is on the new pair, all at once with eyes closed.
+
 **Note, showing, second try:** the note is in lesson 5, the showing in lesson 6, the second try in lesson 7.
 
-**Candidate: changed.** All three items are kept. The frame's spread makes 26 marks in lesson 4, so the beat and the two sounds now finish there and the own way moves to lessons 5 and 6, after the note.
+**Candidate: changed.** All three items are kept. The first spread made 26 marks in lesson 4, so the beat and the two sounds now finish there and the own way moves to lessons 5 and 6, after the note.
 
 ## Unit 2. My Singing Voice
 
@@ -38,9 +40,11 @@ Lessons 8 to 15, weeks 8 to 15. Children first find that singing is a different 
 |---|---|---|---|
 | 8 | Baseline: says a line, then sings it | all, three groups | Shorter list of names |
 | 10, 11, 12 | A singing voice, and an echo after the leader stops | 6 (6) each | Live, in pairs, or alone by choice |
-| 13, 14 | The same | 5 (6) each | Live, and second looks |
+| 13, 14 | The same | 5 (6) each | Live, and second looks; lesson 14 in the opening echoes |
 
-**Tightest, lesson 14:** seven groups of four (eight for thirty) sing for 45 seconds with 20 seconds to change over, 8 to 9 minutes; three pairs echo, 3. That is 12 of the 13 minutes for "again" and "use it" in half B.
+**Tightest, lesson 14:** seven groups of four (eight for thirty) sing for 45 seconds with 20 seconds to change over, 8 to 9 of the 13 minutes for "again" and "use it" in half B. The three pairs are heard before that, in half A's opening echoes: 3 of the 6 minutes.
+
+**Calls:** a call may come back. The mark is for the voice, not for knowing the call.
 
 **Note, showing, second try:** lessons 13, 14 and 15. Pitch is never marked.
 
@@ -55,14 +59,14 @@ Lessons 16 to 23, weeks 16 to 23. One pair of words at a time, then the two pair
 | 16 | Baseline: big and small arms | all, three groups | Shorter list of names |
 | 19 | Shows loud or quiet, fast or slow, and the change | 14 (15) | Live, one mark a child from two clips |
 | 20 | Picks a piece for a moment and shows what suits | 14 (15) | Live |
-| 21 | The same | 14 (15) | Live |
+| 21 | The same | 14 (15) | Live, and up to 6 second looks |
 | 22 | Shows loud or quiet, fast or slow, and the change | 14 (15) | Live, and up to 6 second looks |
 
 **Tightest, lesson 20:** fifteen children at 20 seconds is 5 minutes of the 7 for "use it". In lessons 19 and 22 two groups of seven or eight each meet one loud and quiet clip and one fast and slow clip: four hearings at under a minute, about 4 minutes.
 
-**Note, showing, second try:** the note on the change is given to the whole class in lesson 19, half A, before anyone is marked; the note on the pick is in lesson 21; the showing is lesson 22; the second try is lesson 23.
+**Note, showing, second try:** the note on the change is given to the whole class in lesson 19, half A, before anyone is marked. In lesson 20 each child tells a partner, the class hears one line, and then the watched half tell the teacher; the fuller note on the pick is in lesson 21; the showing is lesson 22; the second try is lesson 23.
 
-**Clips:** two for lesson 19, two for 22, two for 23 and two for the year-end check use all eight. Each pair has one of each kind.
+**Clips:** two for lesson 19, two for 22, two for 23 and two for the year-end check use all eight. Each pair has one of each kind. Lessons 16 to 18, and the first half of 19, teach with the Haydn, the Brahms and the adult's own tapping, never with these clips.
 
 **Candidate: changed.** The change is watched in two lessons, not three: it is first taught in lesson 19, and lessons 20 and 21 are full with the picks. Each child meets both kinds of clip.
 
@@ -77,7 +81,9 @@ Lessons 24 to 30, weeks 24 to 30. One idea to a strip: sound and silence, then l
 | 27 | The same; and finds loud, quiet, high and low places in two songs | 9 (10); 10 (10) | Live, 19 (20) marks |
 | 28, 29 | Finds the places in two songs | 9 (10) each | Live, and up to 11 second looks |
 
-**Tightest, lesson 27:** pointing, two groups at 1.5 minutes, is 3; the places in two songs, two groups of five with their own copies at 3 minutes, is 6. That is 9 of the 13 minutes for "again" and "use it".
+**Tightest, lesson 27:** pointing, two groups at 1.5 minutes, is 3; the places in two songs, two groups of five with their own copies at 3 minutes, is 6. That is 9 of the 13 minutes for "again" and "use it". In lessons 28 and 29 the tables also trade strips in half B, all at once, 5: that makes 11 of 13.
+
+**Strips:** pointing is marked on a fresh strip each lesson. "Hickory Dickory Dock" and "Goodnight, Bear" teach the places in lesson 27. The marks come from strips the class has not met: "Here We Are" and "Star Light" (27), "Sur le pont d'Avignon" and "Los pollitos dicen" (28), "Freeze" and another line of "Star Light" (29). Lesson 30 uses new strips of the two teaching songs, with the loud and high places moved.
 
 **Note, showing, second try:** lesson 28 (the table fixes the box where others got lost), lesson 29 and lesson 30.
 
@@ -85,7 +91,7 @@ Lessons 24 to 30, weeks 24 to 30. One idea to a strip: sound and silence, then l
 
 ## Course-level check
 
-Lesson 31 (week 31) is the check and lesson 32 (week 32) is its second try. This section is written on the repaired words under "For the lead".
+Lesson 31 (week 31) is the check and lesson 32 (week 32) is its second try.
 
 | Lesson | Item | Children, 28 (30) | How |
 |---|---|---|---|
@@ -100,14 +106,12 @@ Singing is not sampled, because it was heard over five weeks. MU:Re7.2.Ka and MU
 
 ## Shorter path
 
-**24 lessons.** Lessons 1 to 7 stay. Lesson 12 goes, which saves 40 minutes: making up a call becomes the harder way in, and its watched children are shared out as seven in each of lessons 10, 11, 13 and 14 (eight, eight, seven and seven for thirty). Lessons 16 to 23 stay, with strips in the "new thing again" minutes of 17 to 20. Lessons 24 to 30 go. Lessons 31 and 32 stay, and the first half of the beat check moves from lesson 30 to lesson 23. That is 7 + 7 + 8 + 2 = 24. MU:Pr4.2.Ka goes to met in part.
+**24 lessons.** Lessons 1 to 7 stay. Lesson 12 goes, which saves 40 minutes: making up a call becomes the harder way in, and its watched children are shared out as seven in each of lessons 10, 11, 13 and 14 (eight, eight, seven and seven for thirty). Lessons 16 to 23 stay, with strips in the "new thing again" minutes of 17 to 20; each child is watched once on an empty-box strip, 10 (12) in lesson 18 and 6 in each of 19 to 21, so second looks at the pick move to lesson 23. Lessons 24 to 30 go. Lessons 31 and 32 stay, and the first half of the beat check moves from lesson 30 to lesson 23. That is 7 + 7 + 8 + 2 = 24. MU:Pr4.2.Ka goes to met in part.
 
-**A 30-minute lesson.** Half A: opening 4, beat game 3, new thing 6, goodbye 1. Half B: songs 3, again 5, use it 7, goodbye 1. The watching still fits: lesson 14 needs all 12 of its minutes. In lesson 31, half B opens without a song.
+**A 30-minute lesson.** Half A: opening 4, beat game 3, new thing 6, goodbye 1. Half B: songs 3, again 5, use it 7, goodbye 1. The watching still fits: lesson 14 needs 9 of the 12 minutes in half B, and lesson 28 or 29 needs 10, with the trade cut to 4. In lesson 31 both halves open without a song: 13 and 12, which is 25 of 30.
 
 No critique, showing or second try is cut in either.
 
 ## For the lead
 
-1. **The year-end check asks for about 84 live marks in one lesson.** Four turns on the beat, half the class on each hearing, and a walk past 28 strips cannot be seen by one adult; the strip alone allows 12 seconds a child. In "What it checks", replace everything from "Half A: a known song" to "That is 35 of 40." with: "The beat is watched live, half the class in the beat game of the lesson before and half in the check lesson, each half at a length of "Freeze" it has not had. Half A: a known song, 3 minutes; two turns of "Freeze", 6; two strips of four boxes sounded, each child ringing the matching strip of two on a sheet, 6; goodbye 2. Half B: a known song, 3; two new clips, each heard twice, each child ringing which way the music changed, 8; the few who point or tell instead, 3; goodbye 2. That is 33 of 40. The sheets are marked after class."
-2. **No length of "Freeze" is left for the check.** Unit 1 uses all three. In unit 1, replace "in three lengths (8, 12 and 16 beats) so the stop is a surprise" with "in five lengths (8, 12 and 16 beats, so the stop is a surprise, and 10 and 14 kept for the year-end check)".
-3. **The short year passes 21 marks.** Ten children on strips in lessons 5 to 7 of unit 3 makes 24 or 25 a lesson. In "Short year", replace "Children are watched on strips in lessons 5 to 7." with "Each child is watched once on a strip with an empty box: ten children (twelve in a class of thirty) in lesson 3, then six in each of lessons 4 to 6."
+Nothing open.

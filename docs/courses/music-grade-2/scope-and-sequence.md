@@ -28,9 +28,9 @@ Lessons 1 to 7, weeks 1 to 7. Two jobs at once come first, on songs that need no
 
 **Note, showing, second try:** lessons 5, 6 and 7. In lesson 4 each pair hears one line about the breath and sings again.
 
-**Songs:** a performed song has to be a known one. Lesson 4 uses "Twinkle" and "Lavender's Blue", lesson 5 "Los pollitos dicen" and "O du lieber Augustin", lesson 6 one of each kind that the group did not have. The two pieces of ours, in twos and threes, are kept for lesson 7. Nobody sings alone unless they choose to.
+**Songs:** a performed song has to be a known one. The beat against the words is taught on "Lucy Locket" (1), marked on "Twinkle" (2) and "Star Light" (3), and tried again on "Here We Are" (7). For the strong beat, lesson 4 uses "Twinkle" and "Lavender's Blue", lesson 5 "Los pollitos dicen" and "O du lieber Augustin", lesson 6 one of each kind that the group did not have. The two pieces of ours, in twos and threes, are kept for lesson 7. Nobody sings alone unless they choose to.
 
-**Candidate: changed.** All three items stay. The frame makes 31 marks in lessons 5 and 6. The beat against the words is now finished in lessons 2 and 3, half the class each, and the strong beat is spread over three lessons.
+**Candidate: changed.** All three items stay. The first plan made 31 marks in lessons 5 and 6. The beat against the words is now finished in lessons 2 and 3, half the class each, and the strong beat is spread over three lessons.
 
 ## Unit 2. Secret Messages in Rhythm
 
@@ -45,7 +45,7 @@ Lessons 8 to 15, weeks 8 to 15. Reading goes before writing, four beats before e
 | 14 | The same | 6 (6) | Live, and up to 12 second looks |
 | 14 | Writes a pattern clapped twice | all | Kept, marked after class |
 
-**Tightest, lesson 14:** the strip 5, messages out and back 11, three pairs at a minute 3. That is 19 of the 20 minutes for "new thing" and "used"; second looks take the singing game's 5.
+**Tightest, lesson 14:** the strip 5, messages out and back 11, three pairs at a minute 3. That is 19 of the 20 minutes for "new thing" and "used". Second looks, up to six pairs at 45 seconds, take the singing game's 5, and there is no short piece: 34 of 40 with the opening and the songs.
 
 **Note, showing, second try:** lessons 13, 14 and 15.
 
@@ -70,7 +70,7 @@ Lessons 16 to 22, weeks 16 to 22. The body notices the return before the map sho
 
 **Pieces:** "Trepak", "Lavender's Blue", "Agolo" and two short pieces of ours are for teaching (16 to 19). The three kept back serve lessons 21, 22 and 31.
 
-**Candidate: changed in one place.** The first half of the class does not answer about "Trepak" or "Agolo", because lesson 20 has just given that answer. They answer about the hauling song from grade 1, whose line comes back so that everyone pulls together. Nobody has yet asked what its return is for.
+**Candidate: changed in one place.** The first half of the class does not answer about "Trepak" or "Agolo", because lesson 20 has just given that answer. They answer about the hauling song from grade 1, sung again in the openings of lessons 18 to 20, whose line comes back so that everyone pulls together. Nobody has yet asked what its return is for. In lesson 21 the adult says the new piece is for a dance, so that its return has a use to name.
 
 ## Unit 4. The Same Way Twice
 
@@ -88,11 +88,11 @@ Lessons 23 to 30, weeks 23 to 30. First what a short piece can be, then sounds, 
 
 **Note, showing, second try:** lessons 28, 29 and 30. The listening group's note and the one change come in half A of lesson 28, before anyone is marked. All seven groups play at the showing: 14 of 20 minutes.
 
-**Candidate: changed.** The frame scores all seven groups in lesson 29, which is 28 (30) marks. Four groups are now marked in lesson 28 after their note. Reasons finish in lesson 27, which leaves lesson 28 for playing.
+**Candidate: changed.** The first plan scored all seven groups in lesson 29, which is 28 (30) marks. Four groups are now marked in lesson 28 after their note. Reasons finish in lesson 27, which leaves lesson 28 for playing.
 
 ## Course-level check
 
-Lesson 31 (week 31) is the check and lesson 32 (week 32) is its second try. It is written on the repaired words under "For the lead".
+Lesson 31 (week 31) is the check and lesson 32 (week 32) is its second try.
 
 | Lesson | Item | Children, 28 (30) | How |
 |---|---|---|---|
@@ -103,7 +103,7 @@ Lesson 31 (week 31) is the check and lesson 32 (week 32) is its second try. It i
 
 **Minutes, lesson 31.** Half A: song 3, beat and words 6, pattern to write 5, row to ring 3, which is 17. Half B: song 3, piece 10, partner talk 3, which is 16. Total 33 of 40.
 
-Both songs are known from grade 1. They come back in the openings of unit 4 as songs only, so their words have never been clapped against the beat. A child who joined this year has eight weeks to learn them.
+Both songs are known from grade 1. They come back in the openings of unit 4 as songs only, so their words have not been clapped against the beat. (In grade 1 the class clapped one line of "Down the Hall", never against the beat.) A child who joined this year has eight weeks to learn them.
 
 MU:Re7.2.2a is sampled in part: the partner talk is not marked. Not sampled: MU:Pr4.2.2a, because beat against words does not show the strong beat; MU:Pr6.1.2a, heard pair by pair in unit 1; MU:Cr2.1.2a and MU:Cr2.1.2b, scored in the weeks just before. Those claims rest on the unit checks.
 
@@ -111,21 +111,17 @@ MU:Re7.2.2a is sampled in part: the partner talk is not marked. Not sampled: MU:
 
 **24 lessons.**
 
-- **Unit 2, eight lessons:** 8 to 15. Beat against words is watched in half A of lessons 8 and 9, 14 (15) each, before any new reading, on "Lucy Locket". Threes live in the openings.
-- **Unit 3, seven lessons:** 16 to 22. The phrase is watched in lessons 18 and 19, 14 (16) and 14 (14), in pairs, on the tune that returns in "Lavender's Blue", learned in the openings. Eight pairs at 40 seconds is under 6 minutes.
+- **Unit 2, eight lessons:** 8 to 15. Beat against words is watched in half A of lessons 8 and 9, 14 (15) each, before any new reading, on "Lucy Locket" and then "Star Light". Threes live in the openings.
+- **Unit 3, seven lessons:** 16 to 22. The phrase is watched in lessons 18 and 19, 14 (16) and 14 (14), in pairs, on the tune that returns in "Lavender's Blue", learned in the openings. Each pair sings, hears a line and sings again: eight pairs at a minute is 8 of 11.
 - **Unit 4, seven lessons:** 23 and 25 to 30. Lesson 24 folds in: its answer game goes to the opening of lesson 23, and the hunt for three sounds and the baseline to lesson 25, which saves 40 minutes.
 - **Lessons 31 and 32** stay.
 
 That is 8 + 7 + 7 + 2 = 24, and lessons 1 to 7 go. No lesson passes 21 marks. MU:Pr4.2.2a and MU:Pr6.1.2a go to met in part.
 
-**A 30-minute lesson.** Half A: opening 4, game 3, new thing 8. Half B: songs 2, piece 4, used 9. The watching fits: 12.5 of 17 in lesson 6, 7.5 of 9 in lesson 28, 14 of 17 in lesson 29. Lesson 14 needs 19, so the game gives up its 3. Lesson 31 opens each half without a song: 27.
+**A 30-minute lesson.** Half A: opening 4, game 3, new thing 8. Half B: songs 2, piece 4, used 9. The watching fits: 12.5 of 17 in lesson 6, 7.5 of 9 in lesson 28, 14 of 17 in lesson 29. Lesson 14 needs 19, with 3 for second looks, so the game and the short piece go: 28 of 30. Lesson 31 opens each half without a song: 27.
 
 No critique, showing or second try is cut in either.
 
 ## For the lead
 
-1. **Lesson 1 needs a song every child knows by heart, and "Twinkle" is not taught before it.** Kindergarten taught only the chicks' part of "Los pollitos dicen", two years earlier. "Lucy Locket" is known from grade 1, in both its full and short years. In unit 1, replace "Lesson 1: "Twinkle": half the room" with "Lesson 1: "Lucy Locket", known by heart from grade 1: half the room". Replace "Lesson 2: the same with "Los pollitos dicen"; pairs try it." with "Lesson 2: the same with "Twinkle", learned in lesson 1's singing game; pairs try it. "Los pollitos dicen" is learned in the openings of lessons 2 to 4." The days are written on these words.
-2. **Unit 1 makes 31 live marks in lessons 5 and 6.** Replace everything from "Candidate: beat against words watched" to "five pairs a lesson, lessons 4 to 6." with: "Candidate: beat against words watched, half the class in lesson 2 and half in lesson 3; the strong beat shown while singing, ten children a lesson, lessons 4 to 6; the phrase in pairs inside the singing game, five pairs a lesson, lessons 4 to 6."
-3. **Unit 3's first half would repeat an answer just taught.** Replace "about "Trepak" or "Agolo", and half in lesson 6" with "about "Haul on the Bowline" from grade 1, and half in lesson 6".
-4. **Unit 4 scores 28 children live in lesson 7.** Replace "a live performance after lesson 6's note, two minutes a group; each child's reason is told at the table while groups work, lessons 4 to 6" with "a live performance after lesson 6's note, two minutes a group, four groups in lesson 6 and three in lesson 7; each child's reason is told at the table while groups work, half the class in lesson 4 and half in lesson 5".
-5. **The year-end check asks for about 56 live marks in one lesson.** In "What it checks", replace everything from "Half A: a known song" to "That is 35 of 40." with: "The beat against the words is watched live, half the class in the lesson before and half in the check lesson, each half on a grade 1 song whose words they have not clapped before. Half A: a known song, 3 minutes; the beat against the words, two groups of seven, 6; write by cards one pattern clapped twice, 5; ring which of three rows matches a clapped pattern, 3. Half B: a known song, 3; a new 50-second piece heard three times, each child laying a map and marking the return, 10; tell a partner what the return helps people do, 3. That is 33 of 40. The sheets are marked after class." To the list to record in unit 1, add "clapped-words tracks for "Down the Hall" and "Good Morning, Neighbor", kept for the year-end check".
+Nothing open.

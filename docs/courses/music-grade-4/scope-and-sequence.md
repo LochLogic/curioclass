@@ -22,11 +22,11 @@ Lessons 1 to 10, weeks 1 to 10. The strumming hand comes first; then the frettin
 | 6, 7 | The same | 4 (5) each | Live |
 | 6 | One-chord song on the beat, hands relaxed | 14 (15), two rows | Live, after the note. 18 (20) marks that day |
 | 7 | The same | 7 (8), one row | Live. 11 (13) marks, and up to 6 second looks |
-| 8 | Changes between two chords, pause allowed, and starts again with the count | 14 (16), seven (eight) pairs | Live, and up to 5 second looks |
+| 8 | Changes between two chords, pause allowed, and starts again with the count | 14 (16), seven (eight) pairs | Live. Second looks wait for lesson 10 |
 | 9 | One-chord song | 7 (7), the last row | Live |
 | 9 | The change | 14 (14), seven pairs | Live. 21 marks that day, and no second looks |
 
-**Tightest, lesson 8:** the new song 6; the change practiced in two timed minutes each, 5; seven pairs at 90 seconds, 10 to 11 (eight pairs, 12). That is 22 (23) of 25. Lesson 9: four rows at 90 seconds with 2 to change over, 8; seven pairs at 90 seconds, 10 to 11. That is 19 of 25.
+**Lesson 6:** tuning 4; partners look and listen 6; four rows have a go and a note 6; two rows again for the mark 3; changing over 2. That is 21 of 25. **Tightest, lesson 8:** the new song 6; the change practiced in two timed minutes each, 5; seven pairs at 90 seconds, 10 to 11 (eight pairs, 12). That is 22 (23) of 25. Lesson 9: four rows at 90 seconds with 2 to change over, 8; seven pairs at 90 seconds, 10 to 11. That is 19 of 25.
 
 **Tuning** needs 4 minutes, not the 2 of hand-out: five children at 40 seconds. The others strum muted strings; a clip tuner feels the string, so noise does not matter.
 
@@ -46,13 +46,13 @@ Lessons 11 to 16, weeks 11 to 16. Children hear each piece before its fact, so t
 | 15 | Who made or keeps it; where it lives now; the fact; one thing in the sound and one in the build that the fact made them notice | all | Kept card, marked after class |
 | 15 | The few who tell instead of writing | few | Live |
 
-**Tightest, lesson 15:** partner's note 4, one change 4, the corner set out and tried 8. That is all 16. The card itself is made in lesson 14: plan in pairs 4, write 10, which is 14 of 16. A card has four short lines: who, where, the fact, and one for the sound and the build.
+**Tightest, lesson 15:** partner's note 4, one change 4, the corner set out and tried 6, each child with one other child's card. That is 14 of 16. The card itself is made in lesson 14. The new piece is that day's short piece: heard, three facts, heard again, 5. Then plan in pairs 4 and write 10, which is 14 of 16. A card has four short lines: who, where, the fact, and one for the sound and the build.
 
 **Critique, showing, second try:** lesson 15 for the first two, on a card made in lesson 14, then lesson 16.
 
-**New means new:** the class has studied both pieces by lesson 13. So the line on the sound and the build must be one that is not on the class chart, and the second try uses a new piece.
+**New means new:** the two pieces of lessons 11 to 13 are for teaching. Four more are kept back: "Arirang" for the card of lessons 14 and 15, "Planxty Irwin" for lesson 16, "O Abre Alas" for lesson 31 and "The Easy Winners" for lesson 32.
 
-**Candidate: changed.** The card and its look-fors are kept, but each child makes one. Three shared lines cannot show that both children know who, where and the fact.
+**Candidate: changed.** The card and its look-fors are kept, but each child makes one. Three shared lines cannot show that both children know who, where and the fact. The card is about a piece the class has not discussed, or it would only show memory of the talk.
 
 ## Unit 3. Round and Round
 
@@ -88,7 +88,7 @@ Lessons 24 to 30, weeks 24 to 30. Chord boxes come before the chart that uses th
 
 **Tightest, lesson 25:** the chart shown and tried 8; four fours at under 2 minutes, 8; all play 4. That is 20 of 25. A watched four borrows four ukuleles. In lesson 26 the last fours take 7 to 8 of 25, and F to C7 rests that day.
 
-**Boxes:** C7 is taught in lesson 24. A7 and C major 7, one finger each, are kept for the marking and given out by turns. The second try uses a one-dot box we make up. The chart of "Morning, Everyone" moves one change in verse 2, so memory cannot do the reading.
+**Boxes:** C7 is taught in lesson 24. A7 and C major 7, one finger each, are kept for the marking in lesson 25 and given out by turns. Three one-dot boxes we make up serve lesson 26 (two) and the second try (one). The chart of "Morning, Everyone" moves one change in verse 2, so memory cannot do the reading.
 
 **Critique, showing, second try:** lessons 28, 29 and 30. With thirty, second looks wait for lesson 30.
 
@@ -96,7 +96,7 @@ Lessons 24 to 30, weeks 24 to 30. Chord boxes come before the chart that uses th
 
 ## Course-level check
 
-Lesson 31 (week 31) is the check and lesson 32 (week 32) its second try. This section is written on the repaired words under "For the lead".
+Lesson 31 (week 31) is the check and lesson 32 (week 32) its second try.
 
 | Lesson | Item | Children, 28 (30) | How |
 |---|---|---|---|
@@ -119,17 +119,11 @@ MU:Re7.2.4a is sampled whole, by the same item as unit 2 on a new piece. MU:Pr6.
 
 MU:Pr4.2.4b goes to met in part.
 
-**A 30-minute lesson.** Song 3, ukulele 9 (6 net), piece 3, work 13, closing 2; units 1 and 4 have 19 playing minutes. In lesson 8 the pairs' 12 minutes leave 7: the new song 5, practice 2. Lesson 25 drops the all-play and takes 16. In lesson 14 planning takes 3, and in lesson 15 the corner takes 5. Lesson 26 gives the fours 7 and the staff tune 12. Lesson 31 is song 2, strum 12, card 14, close 2, with no round.
+**A 30-minute lesson.** Song 3, ukulele 9 (6 net), piece 3, work 13, closing 2; units 1 and 4 have 19 playing minutes. In lessons 6, 8, 9, 15 and 26 the short piece gives way, which adds 3. Lesson 6 gives the partner look 4 and takes 19 of 22. Lesson 8 is the new song 5, practice 2, pairs 12, which is 19 of 22. Lesson 26 gives the fours 7 and the staff tune 12, also 19 of 22. Lesson 15 takes 14 of 16. In lesson 14 the ukuleles stay in their cases: the piece 5, planning 4, writing 10, which is 19 of 25. In lesson 21 the round itself is the closing song, 12 of 15. Lesson 25 drops the all-play and takes 16 of 19. Lesson 31 opens with the new song: strum 12, card 14, close 2, which is 28, with no round.
 
 No critique, showing or second try is cut in either.
 
 ## For the lead
 
-1. **An old step is only retold.** `mu-g1-song-uses` was last taught in grade 1, so the rule asks for a readiness check. In "Seams", replace "Unit 2, lesson 1, retold in one minute" with "Unit 1, lesson 10, a ten-minute readiness check".
-2. **Unit 4 asks for 112 live marks, and lesson 2 alone holds 38.** In unit 4, "Check set adds", replace "the new box set by all at once in lesson 2 while the teacher scans; the chart (lessons 2, 4 and 5) and the tune (lessons 4 to 6) heard in pairs, five pairs a lesson, while the rest play; the turns in groups of seven in lesson 6" with "a new box and then the chart, in one go, heard in fours, sixteen children in lesson 2 and the rest in the ukulele minutes of lesson 3, before the staff page comes out; the tune heard in pairs, eight or nine pairs in lesson 4 and three in each of lessons 5 and 6; the turns in groups of seven, two groups in lesson 5 after a note and two in lesson 6". In "What students learn", replace "set fingers for one more new box (A7, one finger)" with "in fours, set fingers for a box not seen before (A7 or C major 7, one finger each)".
-3. **The year-end check asks for 56 live marks in one lesson.** In "What it checks", replace everything from "Samples units 1, 2 and 3 on new tasks." to "all three units were taught." with: "Samples units 1 and 2 on new tasks. The strum is watched live, two rows of seven in the lesson before and two in the check lesson, each on a one-chord song not played before, on C, words on the wall. Check lesson: a known song, 4 minutes; hand out 2; learn the song by ear in two hearings, 4; two rows play, hear a line and play again, 5; put away 1. A new 50-second piece heard, then three facts read aloud, then heard again: each child writes who made it, where it lives now, the fact, and one thing in the sound and one in how it is built, 14. "Frere Jacques" as a round to close, each child on the part they did not show, not marked, 4. That is 34 of 40. The round is not sampled, because it was scored in unit 3. The short year runs the same check."
-4. **The year-end songs and piece are named nowhere, and unit 2's second try reuses a studied piece.** In unit 1, "Works", replace "the four open strings, 5 seconds each, for tuning" with "two more one-chord songs on C, public domain, 40 seconds each, kept for the year-end check; the four open strings, 5 seconds each, for tuning". In unit 2, "Works", replace "To record: nothing by us; three linked performances of 60 to 90 seconds:" with "To record: 50 seconds each, from open performances, of three pieces kept for lesson 6, the year-end check and its second try: Chiquinha Gonzaga, "O Abre Alas", Brazil, 1899; a harp tune by Turlough O'Carolan, Ireland, about 1700; Scott Joplin, "The Easy Winners", United States, 1901. Three linked performances of 60 to 90 seconds:". In "What students learn", replace "a second try with the other piece" with "a second try with a new piece". Those three names and dates are from memory: open a page for each, and find each one's fact, before the words go in.
-5. **The round's showing is 28 live marks.** In unit 3, "Check set adds", replace "two halves of 14, seven on each side, twice through, 3 minutes each; the teacher stands near one side each time" with "two halves of 14, seven on each side, twice through, 3 minutes each, one half scored in lesson 5 after the note and the other in lesson 6; the teacher stands near one side each time".
-6. **A shared card cannot show what each child knows.** In unit 2, "Check set adds", replace "a product, the card, or the same told aloud; marked after class. A pair shares the card, and each child adds their own line on the sound and on the build." with "a product, each child's own card in four short lines, or the same told aloud; marked after class. Pairs plan it together." In "What students learn", replace "pairs choose one of the two and make a card" with "pairs choose one of the two and plan together, and each child makes a card".
-7. **Tuning does not fit in two hand-out minutes.** In unit 1, "Check set adds", replace "tuning in the hand-out minutes of lessons 2 to 7, five children a lesson" with "tuning in the first four minutes with the ukulele in lessons 2 to 7, five children a lesson, each on a string the adult has loosened a little".
-8. **The short year cannot hear the staff tune.** Nine minutes a week will not teach and hear it beside the turns and the round. In "Short year", replace "the staff tune in 4 and 5, four beats over a chord in 6 to 8." with "four beats over a chord in 4 to 7, and the staff tune tried in 6 and 7, not marked."
+1. **Three one-chord songs have no names yet.** Lessons 30, 31 and 32 each need one that works over a held C, is in the public domain and has not been played in class. The unit 1 plan names them, with a page opened for each.
+2. **Open recordings are still to be found** for "Arirang", "Planxty Irwin" and "The Easy Winners". IMSLP lists a piano recording of "O Abre Alas" under CC BY-SA 4.0. If one of the first three has no open recording, link one, as unit 2 does for "Aloha Oe".
