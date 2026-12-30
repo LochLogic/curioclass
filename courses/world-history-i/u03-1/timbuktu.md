@@ -22,7 +22,7 @@ Your sheet for day 33.
 
 **Al-Sa'di on his own city.** He called Timbuktu his homeland, and wrote its history in the 1600s.
 
-- First, travelers by land and by river met there. They stored goods.
+- First, Tuareg herders camped there. Travelers by land and by river met there and stored goods.
 - Then it became a market. Traders came from Wagadu, and later from every region.
 - Scholars and rich families moved there from many lands, such as Egypt and Morocco.
 

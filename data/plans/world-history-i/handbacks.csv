@@ -13,7 +13,7 @@ from_day,to_day,what,where,minutes,error,note
 46,49,s03-X46-v2,feedback,0,H,"day 46 exit returned on day 49, the respond day after course-level check 1; an H miss joins the timeline group"
 30,31,s03-R1,own,10,B,"readiness check: salt, gold and where ancient Ghana was, with Readiness cards 31"
 30,31,s03-R2,own,0,H,"readiness check: Axum and the Swahili coast, on the same cards"
-31,32,s03-X31,own,5,,a missed word: the Words case on Second try 32
+31,32,s03-X31,own,5,,"dynasty, kingdom or empire missed: case A on Second try 32; hereditary rule or feudal society: the Words case"
 32,33,s03-X32,own,5,I,case I on Second try 33
 32,33,s03-X32b,own,0,J,on the same slip: case J on Second try 33
 33,34,s03-X33,own,5,N,case N on Second try 34
