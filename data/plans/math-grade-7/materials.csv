@@ -8,7 +8,7 @@ fraction strips,4,4,folder,student,Equal wholes.,no
 tile grid,5,5,folder,student,Use pencil cells.,no
 hall plan,6,6,folder,student,Trace the notch.,no
 park map,7,7,folder,student,Trace from gate.,no
-drawing square,8,8,folder,student,Issue only with exit.,no
+drawing square,8,8 9,folder,student,Issue only with the exit. Return attached to X8 on day 9 for the boundary and label check.,no
 workshop plan,9,9 10,folder,student,Save both outlines.,no
 scale slips,10,10,folder,student,Circle groups or precut.,no
 assessment papers,11,11 12,folder,student,Fresh student pages and blank drawing paper. Return privately.,no
@@ -42,3 +42,4 @@ Graph 31,31,31,closed slip,student,Print beside the exit question or attach as i
 Graph 33,33,33,closed slip,student,Print beside the exit question or attach as its graph panel before class. Keep out of practice.,no
 Linked representations,32,32 33,closed folder,student,Two double-sided assessment sheets with displays beside response spaces. Return privately.,no
 Evidence retry,33,33,folder,student,One response sheet with a change record.,no
+handwritten practice for section 1.3,7,7 8 9,folder,student,"Without printing, prepare 30 complete reusable practice sets and 30 separate reusable exit cards per day on five-part carbonless paper. Allow six 35-minute batches per day before first use. Include the park map on day 7 and workshop master on day 9. Use folded numbered response sheets with the card inside. Allow 60 extra minutes on day 8 to rule and check 30 drawing squares on the backs. Pass closed by row just before each exit.",no

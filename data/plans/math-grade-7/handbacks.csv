@@ -67,3 +67,4 @@ from_day,to_day,what,where,minutes,error,note
 32,33,s02-E4b,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
 32,33,s02-E4c,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
 32,33,s02-E4d,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
+9,10,workshop plan and both outlines,On your own,5,,Return in folders. Compare actual long edges using s01-P10-4.
