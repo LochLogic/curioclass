@@ -14,14 +14,14 @@ Invented for practice. When did the lily first bloom, and how many flowers opene
 Pond Log by Inez West  
 Garden Desk · 2025
 
-One flower opened on May 6. The pot was blue.
+The lily first bloomed on May 6. One flower opened that day. The pot was blue.
 
 ## Video
 
 Field Films · 2025  
 Lily Watch by Sol Lee
 
-The speaker shows one open flower and gives May 6 as the first bloom date.
+The speaker reports that the first bloom was May 6. Only one flower opened that day.
 
 ## Web page
 

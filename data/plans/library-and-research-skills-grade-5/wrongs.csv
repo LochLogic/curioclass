@@ -211,7 +211,7 @@ s03-E2a,"Jo Chen, Keeping Tortoise Records, 2021, Stone Gate Press, book. Luis V
 s03-E2a,"Jo Chen, Keeping Tortoise Records, 2021, book. Luis Vega, Reading a Keeper's Log, 2024, Trackside Video, video. No maker listed, Two Tortoise Lives, 2025, Shell Record Bulletin, web page.",,,H,Check maker separately from outlet.
 s03-E2b,Its date proves it.,,,G,Explain that without a name one cannot check who recorded the ages or how they knew. Score this reasoning independently of the entry.
 s03-X20a,"Book May 6, video May 6, page May 8. One flower in each. Blue pot.",,,A,"Keep only the date and flower count by source in brief independent wording. Book May 6, video May 6, page May 8. One flower in each."
-s03-X20a,"One flower opened on May 6. Video May 6, page May 8, one each.",,,B,Restate the book line.
+s03-X20a,"Book. The lily first bloomed on May 6. One flower opened that day. Video May 6, page May 8, one each.",,,B,Restate the book line.
 s03-X20b,"Date: book and video May 6, page May 8. Count: one in each. It looks nice.",,,D,Group reports visibly with a reason tied to the question. Accept other useful arrangements.
 s03-X20c,All dates and counts match.,,,C,"Show the date pair, different page date and shared count. Book May 6, video May 6, page May 8. One flower in each."
 s03-X20d,"Inez West, Pond Log, Garden Desk, book.",,,E,"Require only the selected entry in order. Allow equivalent separators and explicit missing maker wording. Inez West, Pond Log, 2025, Garden Desk, book. Sol Lee, Lily Watch, 2025, Field Films, video. No maker listed, First Bloom, 2025, Pond Notes, web page."
@@ -255,7 +255,7 @@ s03-P17-9,Use prettier lettering.,,,D,Point to a change that helps locate suppor
 s03-P18-2,The duty list verifies both.,,,x,Separate the job assignment from evidence about signals.
 s03-P18-3,Tree color under Bark.,,,A,Point back to what the question asks.
 s03-P18-4,Bark Patterns because it shows the tree.,,,A,Check whether the source can answer a measurement question.
-s03-P18-5,The page alone confirms its maker and measurement.,,,x,Look for outside evidence for each decision.
+s03-P18-5,The page alone confirms its maker and measurement.,,,x,Use the outside role to identify the maker. Check the specified fact separately against an independent source.
 s03-P18-6,The marker shows the age.,,,x,Locate the reading behind the claim.
 s03-P18-7,Done.,,,x,Name a specific step and a change.
 s03-P20-1,The paint sample.,,,A,Match the source to the measurement.
@@ -265,3 +265,7 @@ s03-P20-4,It was definitely 275 feet.,,,I,Check whether the evidence settles the
 s03-P20-5,The year proves the page is reliable.,,,G,Cover the date and look for a maker.
 s03-P15-15,The three heights agree.,,,C,Compare one measurement across all three records.
 s03-P15-16,Open the paint offer.,,,x,Check what the advertiser offers against the question.
+s03-P15-17,The crew wants a prettier lamp.,,,x,Trace the two things the crew compares.
+s03-P15-18,Which lantern is nicest?,,,x,Look for a detail the keeper recorded.
+s03-P16-11,"Mia Day, Lift Test, Stage Desk, log.",,,E,Trace the date.
+s03-P16-12,"Reel Room, Reel Notes, 2018, Hal Wu, booklet.",,,x,Separate maker and outlet.

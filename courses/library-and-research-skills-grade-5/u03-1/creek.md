@@ -9,30 +9,33 @@ credit: Curio Class
 
 Invented for practice. What height and age do the three records report for Creek Tree?
 
-Keep the page folded. Copy the question into your notebook.
+Keep the page folded for the outside check. Write your search and reasons here.
 
 ## Index
 
-Height → 1, 2, 3  
-Age → 1, 2, 3  
+Height → 1, 2, 3, 4  
+Age → 1, 2, 3, 4  
 Bark → 4
 
 Words tried ______ Result ______ Next step ______
 
-Mark three choices. Give each a short reason. Consider fit, date and ease of reading.
+Mark three choices. Link each sample to what you need. Consider fit, date and readability.
 
-1. Creek Tree Survey · 2025 · table with units ______
-2. Measuring Creek Tree · 2025 · spoken readings ______
-3. Creek Tree Record · 2025 · short survey totals ______
-4. Bark Patterns · 2025 · close-up of bark ______
+| Preview | Sample | My reason |
+|---|---|---|
+| 1. Creek Tree Survey · 2025 | Height (ft) &nbsp; 252 | ______________ |
+| 2. Measuring Creek Tree · 2025 | “I read 252 feet.” | ______________ |
+| 3. Creek Tree Record · 2025 | Our age estimate is 900 years. | ______________ |
+| 4. Bark Patterns · 2025 | Photo of deep bark grooves from base to crown | ______________ |
 
 ## Separate survey program
 
-Bo Kim is the volunteer publishing the survey totals.
+Volunteer editor, survey totals · Bo Kim  
+Trail photographs · Ana Bell
 
-Who publishes the totals? ______ Evidence ______
+Who likely prepared Creek Tree Record? ______ Which program role supports your choice? ______
 
-Check the page’s height against the survey after opening. Result ______
+Open the page. Compare its height with the survey. Result ______
 
 ## Book
 

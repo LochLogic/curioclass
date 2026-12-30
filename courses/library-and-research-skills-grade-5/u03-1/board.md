@@ -59,7 +59,9 @@ Which reports cover the same trial?
 
 ## Harbor bell
 
-A listener’s sheet counts signals. A duty list names the bell keeper.
+Listener’s sheet. Noon signal, three rings.
+
+Duty list. Noon bell, assigned to Lee.
 
 Which record identifies the keeper? Which checks a count?
 

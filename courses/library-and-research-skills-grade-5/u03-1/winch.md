@@ -29,6 +29,8 @@ Paint sample. Green.
 
 Lift log. The hook rose 31 inches.
 
+Lift Test | Log | Mia Day | Stage Desk | 2022
+
 Diagram label. The hook rose 33 inches.
 
 Diagram caption. Cord Path. Luz May. Reel Room. 2019.

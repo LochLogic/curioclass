@@ -12,7 +12,7 @@ exitlooks: 15;16;17;18;20
 
 Mark each step met or missed. Leave absences blank. Keep the first error letter beside the mark. Charge a carried error once. Use the daily slips to sort coaching needs separately.
 
-For day 19 read 1a selection and wording and 1c arrangement and reason closely. Verify both comparisons in 1b against the actual notes. Check all three entries in 2a and read the reason in 2b. Keep factual comparison separate from assessing viewpoints. Allow two minutes per packet including one cue. Mark 15 after class and 15 the following school day, 30 minutes each, 60 total.
+For day 19 read 1a selection and wording and 1c arrangement and reason closely. Verify both comparisons in 1b against the actual notes. Check all three entries in 2a and read the reason in 2b. Keep factual comparison separate from assessing viewpoints. Allow two minutes per packet including one cue. Handle 15 packets after day 19 and 15 the next school day. Each day privately match folder and panel numbers for 90 seconds, file for 90 seconds and mark for 30 minutes. Allow 33 minutes each day, 66 total.
 
 Return by seat number. Keep day 18 uncertainty separate from the check. Give the first missed step priority. Revisit other flags in the rounds. Return the fresh try on day 21, or day 22 for a late try.
 
