@@ -38,7 +38,7 @@ Keep source claims distinct from test inferences. Check whether a paraphrase sti
 
 ## Supplies for the section
 
-Version log, Schedule trials, Community accounts, response boards, Offline collection, Search trace and Report checklist. Reserve Crossing notes and Habitat excerpt for their respective exits. Use the River kit. Print and say “Invented for practice” for every hypothetical record. Keep real accounts labeled separately. Use paper records with accessible entry as needed. No field visit or personal disclosure.
+Version log, Ranked comparison, Schedule trials, Community accounts, response boards, Offline collection, Passage index, Search trace and Report checklist. Reserve Crossing notes and Habitat excerpt for their respective exits. Use the River kit. Print and say “Invented for practice” for every hypothetical record. Keep real accounts labeled separately. Use paper records with accessible entry as needed. No field visit or personal disclosure.
 
 ## A room with nothing
 
