@@ -9,7 +9,7 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 <style>body.student, body.student p, body.student table, body.student th, body.student td, body.student .foot { font-size:12pt; line-height:1.2 } body.student p {margin:.35em 0} body.student svg {display:block; margin:auto}</style>
 
-**Indian Pueblo Cultural Center.** In 1680 Pueblo communities coordinated resistance to Spanish rule. Organizing at Taos Pueblo helped bring people together. (Also National Park Service.)
+**Indian Pueblo Cultural Center.** Spanish authorities punished Pueblo religious practice and forced people to work. In 1680 Pueblo communities coordinated resistance to Spanish rule. Po’pay, a Tewa leader, organized from Taos Pueblo. New Mexico’s nineteen Pueblos are sovereign nations today. (Also National Park Service and ICT, a Native news outlet.)
 
 **United Confederation of Taíno People.** Its history identifies the Taíno as Indigenous peoples of the Caribbean.
 
