@@ -35,6 +35,6 @@ For the teacher only. Keep covered. Accept equivalent completed forms. Credit a 
 
 **S1d** 0.8 feet. Number only.  0.96 feet (E). 115.2 feet (F).
 
-**S1e** Multiply, more. Both choices independently of (c). Exactly one per pair.  
+**S1e** Multiply, more. Both choices independently of (c). Exactly one per pair. An underlined or boxed word counts as circled. Crossing out one word chooses the other.  
 
-**S1f** Divide, fewer. Both choices independently of (b). Exactly one per pair.  Multiply with either count choice. (F).
+**S1f** Divide, fewer. Both choices independently of (b). Exactly one per pair. An underlined or boxed word counts as circled. Crossing out one word chooses the other.  Multiply with either count choice. (F).
