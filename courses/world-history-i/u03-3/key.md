@@ -70,7 +70,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-P40-1** Any two of these: missionaries, merchants, pilgrims, rulers' orders, conquest, or families who move.
 
-**s03-P40-2** Ibn Battuta says that he saw the pictures of himself, and he was told why they were made. Accept a note that he may never have reached that city. Polo does not say that he went to Japan, so he heard about the palace. Sauma saw the garden and the crowd, and he may have been told about the grapes. (E)
+**s03-P40-2** Ibn Battuta saw the painters' market, and he was told that the emperor ordered the pictures, or that they were used to find people who broke the law. Accept a note that he may never have reached that city. Polo saw nothing of Japan himself. He was told that the gold is endless, or that few merchants go there. Sauma saw the crowd and the garden, and he was told how the people chose their ruler, or could not know it for himself. (E)
 
 **s03-P40-3** The writer and readers match the table. A change could be things added, cut or made more exciting. For example: Ibn Juzayy added his own remarks, and a later monk cut much of Sauma's book.
 
@@ -86,7 +86,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-P41-1** People who may keep their faith have less reason to rebel, and they may pay taxes and work for the ruler.
 
-**s03-P41-2** Any two words with facts from the sheet. For example: Mali was an empire, because Musa ruled several peoples. It had hereditary rule, because the rulers came from one family. (A)
+**s03-P41-2** Any two words with facts from the sheet about the Mongol Empire or the Yuan. For example: The Yuan was a dynasty, because one family ruled until 1368. It was an empire, because it took all of China by war. (A)
 
 **s03-P41-3** In both, the ruler came from one family. In Mali, Musa says that power was inherited. Among the Mongols, a council had to choose the great khan.
 
@@ -100,7 +100,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **The Mongol conquests.** Izz al-Din and Hulegu are W. Hulegu was there, but he had a reason to boast. Juvaini and Peter Jackson are L. The harms are the people who were enslaved or moved by force, and the ruined farms and canals. The gains are the tax rule for faith leaders, officials from many peoples and the post stations. Beside the gains, students may write faith leaders, the officials, and messengers or the khan. A gain for messengers is not a gain for everyone. If you have time: al-Umari tells of the killing and ruin in Iraq, and Mongolia honors the ruler who united the Mongol people. People in one country do not all think alike.
 
-**Roads in every direction.** Linen goes from Italy to Urgench, and silver from Urgench to China. Furs go from the north to Tana. Horses go by sea from Hormuz to India. If you have time: camels can go far with little water, and donkeys can walk where a wagon cannot. Accept any sensible reason about land or water.
+**Roads in every direction.** Linen goes from Italy to Urgench, and silver from Urgench to China. Furs go from the north to Tana. Porcelain goes from southern China to India, and as far as Morocco. If you have time: camels can go far with little water, and donkeys can walk where a wagon cannot. Accept any sensible reason about land or water.
 
 **Two dynasties and a wide ocean.** The four dates are B, Y, Y and M. If you have time: the stone at Galle wants people of three faiths to feel honored. The stone of 1431 wants readers to see the fleet as strong and obeyed.
 

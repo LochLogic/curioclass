@@ -8,12 +8,14 @@ from_day,to_day,what,where,minutes,error,note
 43,44,s03-X43-v2,read feedback,0,K,"day 43 exit: a miss on K is answered in the map feedback (made here, brought here)"
 44,45,s03-W44,claim revision,5,,"the closing claim with written feedback, marked after day 44; revised before the assessment and scored in A2d (K2)"
 44,45,s03-P44-1 s03-P44-2 s03-P44-3,assessment,0,,"the revised map with its feedback note and discussion detail, kept in the folder by the teacher and scored as A2 after class on day 45 (K2)"
+45,46,s03-P45-1,feedback,0,,"the revised claim returned with the marked assessment that scores it as A2d"
 44,46,s03-X44-v2,feedback,0,P,day 44 exit returned with the assessment; a P miss joins the P response group
 45,46,s03-A1-v2 s03-A2-v2 s03-A2a s03-A2b-v2 s03-A2d s03-A3-v2 s03-A4 s03-A5a s03-A5b s03-A6,feedback,10,,"the marked assessment, by component; the A2a, A2b and A2d key read aloud first; response groups from the marks"
 46,49,s03-X46-v2,feedback,0,H,"day 46 exit returned on day 49, the respond day after course-level check 1; an H miss joins the timeline group"
+46,49,s03-P46-1-v2 s03-P46-2-v2,feedback,0,,"the lined paper with both written tasks, collected with the day 46 exit and returned on day 49"
 30,31,s03-R1,own,10,B,"readiness check: salt, gold and where ancient Ghana was, with Readiness cards 31"
 30,31,s03-R2,own,0,H,"readiness check: Axum and the Swahili coast, on the same cards"
-31,32,s03-X31,own,5,,a missed word: the Words case on Second try 32
+31,32,s03-X31,own,5,,"dynasty, kingdom or empire missed: case A on Second try 32; hereditary rule or feudal society: the Words case"
 32,33,s03-X32,own,5,I,case I on Second try 33
 32,33,s03-X32b,own,0,J,on the same slip: case J on Second try 33
 33,34,s03-X33,own,5,N,case N on Second try 34
@@ -24,6 +26,7 @@ from_day,to_day,what,where,minutes,error,note
 35,36,s03-X35b,own,0,F,on the same slip: what a book adds to a witness
 36,37,s03-X36,own,5,G,section 3.3 writes the repair: turn the name of a source into a question
 36,37,s03-X36b,own,0,P,"on the same slip: name who gained and who paid, with a detail"
+36,37,s03-P36-4,warm-up,0,,"ten paragraphs go back, each with one line about the answer to the counterclaim"
 37,38,s03-X37,own,5,D,Second try 38: a market does not cancel a burned town
 37,38,s03-X37b,own,0,E,on the same slip: a number from a late writer
 38,39,s03-X38,own,5,C,Second try 39: a map with one arrow
@@ -122,7 +125,7 @@ from_day,to_day,what,where,minutes,error,note
 30,34,s02-X30b,papers back,0,Q,"day 30 exit, on the same slip"
 47,49,sC-A47a sC-A47b sC-A47c,warm-up,1,,Return day 47 with the first missed check flagged. Keep the packet closed through day 48.
 48,49,sC-A481 sC-A482 sC-A483 sC-A484 sC-A485 sC-A486 sC-A487,warm-up,1,,Return the displays and knowledge responses with the timeline cue. Route chronology misses to the timeline group.
-49,49,sC-X49,exit ticket,2,S,Return each slip after sorting. Correct the interval and the source limit before readiness. Use piles for the next source check.
+49,49,sC-X49,exit ticket,3,S,Give back each slip for a correction in color against the interval and the source limit. Collect it and sort after class by the first answer. Use piles for the next source check.
 49,50,s04-R1,warm-up,5,,Return day 49 research results after the hook. Contrast commission with household evidence. Unit 4 error B.
 49,50,s04-R1,research repair,1,,Check the marks at the start of the research repair.
 49,50,s04-R1,On your own,4,,Test a fresh household claim independently.
@@ -133,10 +136,10 @@ from_day,to_day,what,where,minutes,error,note
 46,49,s03-P46-1-v2 s03-P46-2-v2,feedback,0,,Return both written tasks with the day 46 exit in the opening packet.
 50,51,s04-X50a s04-X50b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
 51,52,s04-X51a s04-X51b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-52,53,s04-X52a s04-X52b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-53,54,s04-X53a s04-X53b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-54,55,s04-X54a s04-X54b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-55,56,s04-X55,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
+52,53,s04-X52a s04-X52b,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
+53,54,s04-X53a s04-X53b,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
+54,55,s04-X54a s04-X54b,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
+55,56,s04-X55,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
 56,57,s04-X56a s04-X56b,On your own,5,,"Private return and one contrast. Return at opening, repair during individual work."
 57,58,s04-X57a s04-X57b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
 58,59,s04-X58a s04-X58b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
