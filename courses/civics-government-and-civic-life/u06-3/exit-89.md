@@ -14,6 +14,10 @@ Invented for practice. A new law gives excluded applicants a right to appeal. A 
 
 Use exit card 89. How would you answer the critic fairly, accounting for both the remedy and its limits?
 
-____________________________
+____________________________________________________________
 
-____________________________
+____________________________________________________________
+
+____________________________________________________________
+
+Continue on the back if needed.

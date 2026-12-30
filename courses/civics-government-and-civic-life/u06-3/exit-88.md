@@ -14,6 +14,10 @@ Invented for practice. Three towns revoked theater performers’ permits solely 
 
 Use exit card 88. Explain how the decision and permit log together support a claim about the reach of change.
 
-____________________________
+____________________________________________________________
 
-____________________________
+____________________________________________________________
+
+____________________________________________________________
+
+Continue on the back if needed.

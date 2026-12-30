@@ -14,6 +14,10 @@ Invented for practice. Two unsigned summaries copy a court opinion. A historian 
 
 Use exit card 86. Which source trail would distinguish the holding from actual effects? Explain how to check independence and scope.
 
-____________________________
+____________________________________________________________
 
-____________________________
+____________________________________________________________
+
+____________________________________________________________
+
+Continue on the back if needed.

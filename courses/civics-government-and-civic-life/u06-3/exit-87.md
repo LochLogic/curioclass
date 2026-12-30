@@ -14,6 +14,10 @@ Invented for practice. An earlier court protected a street protest. A later majo
 
 Use exit card 87. Why does the controlling reasoning in the building case matter for interpreting the earlier ruling?
 
-____________________________
+____________________________________________________________
 
-____________________________
+____________________________________________________________
+
+____________________________________________________________
+
+Continue on the back if needed.
