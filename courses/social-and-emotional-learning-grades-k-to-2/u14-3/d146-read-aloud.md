@@ -24,9 +24,9 @@ What might Bo feel behind that smile, judging by the story?
 
 Dee waits to introduce the play. Dee shows a friend the poster Dee drew and keeps peeking through the curtain at rows of seats.
 
-Dee holds up the poster and peeks out. Show one feeling with its clue.
+[[s14-E146p3]]
 
-Keep your first mark for Dee. Show a different feeling with its clue.
+[[s14-E146p4]]
 
 ## 4. Paz
 

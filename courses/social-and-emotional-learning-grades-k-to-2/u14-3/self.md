@@ -6,7 +6,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 teacher_note: Read each label aloud. Mark independent steps and one to practice. Child keeps this.
 ---
-# My private next step
+# My next step
 
 | | Alone | Practice |
 |---|---|---|
