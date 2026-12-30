@@ -64,7 +64,7 @@ from_day,to_day,what,where,minutes,error,note
 14,15,s01-A5a,groups,16,R,"checks on a source, with a new made-up sign"
 14,15,s01-A4a,groups,0,D,"keys for a map, with a new made-up island; a second group in the same 16 minutes"
 14,15,s01-A4b,groups,0,K,"lanes on a timeline, with a new made-up pair; a third group in the same 16 minutes"
-15,16,s01-X15,warm-up,3,S,day 15 exit: shared years; a miss is met again in the made-up towns
+15,16,s01-X15,warm-up,4,S,day 15 exit: shared years; a miss is met again in the made-up towns
 15,16,s01-X15b,warm-up,0,S,"day 15 exit: a source that could show a link, inside the X15 repair"
 15,16,s02-R1,own,5,,"readiness check: one founder; with the reference cards, in the small group. Error letter in unit 2: A"
 15,16,s02-R2,own,0,,readiness check: a carrier; in the same five minutes; met again on day 23. Error letter in unit 2: D
@@ -306,7 +306,7 @@ from_day,to_day,what,where,minutes,error,note
 123,125,s08-X123,Groups,0,,"Return with booklet after sitting. In round 4 use the written cue, then check an independent missing voice and limit on the foreman case regardless of assessment group."
 123,125,s08-P123,Groups,0,,Students keep the scanned claim on day 123. Return any private note with the slip after the sitting.
 124,125,s08-A1 s08-A2 s08-A3 s08-A4 s08-A5 s08-A6,Groups,5,,Return with E123 privately. Star one priority for the four rounds.
-125,126,s08-X125,Warm-up,0,,Scan the wool exit during the four-minute audit before the final two-minute checked market attendance retry on day 125. File both attempts. Retrieval only on day 126.
+125,126,s08-X125,Warm-up,0,,Scan the wool exit during the three-minute audit before the final two-minute checked market attendance retry on day 125. File both attempts. Retrieval only on day 126.
 112,113,s08-X112,Warm-up,5,,"Return privately at opening. After the independent exhibit response, use this slot only if R3 uses Partners (at or below one third). One expedition repair only."
 109,113,s08-R3,Partners,5,,Recheck independently at opening before showing the account. Repair once here only at or below one third. E112 takes Warm-up. Record closure.
 114,115,s08-X114,Warm-up,5,,"Return both privately at opening. D, interacting pressures. Only if both needs arise and at least as many as J, or sole need above one third or at 45 minutes."
@@ -317,3 +317,9 @@ from_day,to_day,what,where,minutes,error,note
 116,125,s08-X116,Groups,5,,"Round 3 second try for E, L or P still missed on day 117. Include access versus changed fields for unresolved P in the covered silver sketch. Check against Markets at different scales and the spoken distinction."
 109,117,s08-R4,Partners,5,,Recheck before instruction and record closure. Use Partners only if at most a third missed R4 and either the day is full or both repairs remain at 45 minutes. E116 takes Warm-up.
 118,119,s08-P118-2 s08-P118-6,On your own,2,,"Return count papers privately at opening. After repair for s08-P117 or s08-X117, replace initial marking with one two-minute retry in priority order. Use s08-P119-5 for M, s08-P119-6 for F or s08-P119-7 for individual fate under C. Check as writers continue. Keep shared-gain gaps for day 125."
+118,125,s08-P118-5,Groups,0,,Shared-gain gaps (C) still open after the count repair. Second try inside round 2. No paper comes back. Take the gap from the Unit 8 record.
+119,125,s08-P119-2,Groups,0,,One-voice gaps (G) still open after the repair. Second try inside round 4 on the foreman case. No paper comes back. Take the gap from the Unit 8 record.
+120,125,s08-P120-2,Groups,0,,One-voice (G) and time (U) gaps still open after the repair. Second try inside round 4 on the visitor and foreman cases. No paper comes back. Take the gap from the Unit 8 record.
+121,125,s08-P121-6,Groups,0,,Consent gaps (I) still open after the repair. Second try inside round 2. No paper comes back. Take the gap from the Unit 8 record.
+122,125,s08-P122-2,Groups,0,,One-voice gaps (G) still open after the repair. Second try inside round 4 on the foreman case. No paper comes back. Take the gap from the Unit 8 record.
+123,125,s08-P123-3,Groups,0,,Shared-gain (C) and land-link (P) gaps still open after the flax check. Second try inside rounds 2 and 3. No paper comes back. Take the gap from the Unit 8 record.
