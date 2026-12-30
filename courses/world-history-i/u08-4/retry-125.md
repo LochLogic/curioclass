@@ -22,7 +22,7 @@ Extra contrast. A map marks a warehouse. A diary reports that it stood empty.
 
 **Independent work.** Read only your marked panel. Use the historical note and returned work for your answer. The test after the diamond is invented.
 
-**1 Dates.** Spain expelled Jews in 1492. Portugal ordered departure or baptism in 1496 and forced baptisms in 1497 (Jewish witness, Center for Online Judaic Studies). ♦ An order signed in spring takes effect in winter. Does it prove officials forced a summer departure? Explain.
+**1 Dates.** Spain expelled Jews in 1492 (Jewish witness, 1495). Portugal ordered departure or baptism in 1496 (Vanderbilt, chapter 28) and forced baptisms in 1497 (Center for Online Judaic Studies). ♦ An order signed in spring takes effect in winter. Does it prove officials forced a summer departure? Explain.
 
 **1 Sequence.** Spain compelled Muslim conversions before expelling Moriscos in 1609 to 1614 (Vanderbilt, Valencia decree). ♦ A removal list names people baptized as children. Which happened first? Explain why the acts differ.
 
@@ -60,7 +60,7 @@ Extra contrast. A map marks a warehouse. A diary reports that it stood empty.
 
 **2 Count.** Clemson’s estimates cover forced crossings from 1525 to 1866 (Comparison). ♦ A total covers 150 years. Can it establish first-decade traffic? Explain.
 
-**2 Consent.** Colonizers forced Taíno people to work in Jamaica (Rankin and Weise). ♦ A worker finishes a quota under threat of punishment. Does completion prove agreement? Why?
+**2 Consent.** Colonizers forced Taíno people to work in Jamaica (Robyn Woodward). ♦ A worker finishes a quota under threat of punishment. Does completion prove agreement? Why?
 
 **2 Limits.** Comparison gives crossing estimates (Clemson). ♦ A count of dock arrivals doubles. Can it show how travelers felt? Explain.
 
