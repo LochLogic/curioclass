@@ -47,7 +47,7 @@ station kit,20,20 21,tray,group,Six dry writing places and sinks. Day 21 water o
 protective gear,20,20 21,safety station,student,"Splash goggles, compatible nitrile gloves and nonlatex apron.",no
 cleaning supplies,20,20 21,sink,group,"Soap, towels, surface wipes, goggle cleaner and waste and return trays.",no
 model notebook,17,17 18 19 20 21 22 23 24 25 26 27 28 29 31,folder,student,"Pencil, dated models, paper boards and folded tickets.",no
-class results,20,20 21 22 23 24 29,chart,room,"Preserve group, conditions and origin.",no
+class results,20,20 21 22 23 24 29,chart,room,"Preserve group, conditions, origin, dated change, reason, IDs and flags. Put copies with composition and structure evidence in day 24 folder inserts. Keep a separate private teacher roster with student ID, station and trial ID, one observed action and collection owed by day. Never include the roster in inserts or displays.",no
 coin sequence,17,17 18 29,folder,student,coins.md. Issue only at the named task.,no
 charge and trial axes,17,17 18,folder,student,inset.md. Issue only at the named task.,no
 intact particle cards,18,18 19,folder,student,states.md. Issue only at the named task.,no
@@ -55,13 +55,13 @@ resource cards,18,18 19 26,folder,student,process.md. Issue only at the named ta
 coin overlay,18,18,folder,student,overlay.md. Show only a graph extract during the Together vessel scan. Release individual overlays after both pulls and uncertainty are marked. Remove before the tile attempt.,no
 comparable liquids,18,18 22 23 24 29,folder,student,liquids.md. Issue only at the named task.,no
 station decisions,19,19 20 21,class file,group,choices.md. Issue only at the named task.,no
-station grid,19,19 20 21,class file,group,station.md. Issue only at the named task.,no
+station grid,19,19 20 21,class file,group,station.md. Six water starts including any retry. Retain failures and the dated change.,no
 coin watch,20,20 22 24 29,folder,student,watch.md. Issue only at the named task.,no
 overflow log,21,21 22 24,folder,student,overflow.md. Issue only at the named task.,no
-individual trial log,20,20 21 22 24,folder,student,personal.md. Issue only at the named task.,no
+individual trial log,20,20 21 22 24,folder,student,personal.md. Six water starts including any retry. Retain failures and the dated change.,no
 property cards,22,22 23 24 29,folder,student,properties.md. Issue only at the named task.,no
 trial graphs,22,22 24 29,folder,student,graphs.md. Issue only at the named task.,no
-five solid cards,23,23 24 25,class file,group,solids.md. Issue only at the named task.,no
+five solid cards,23,23 24 25,class file,group,solids.md. Cut six reusable five-card sets with evidence in each cell. One reader per card. Keep the packing model separate and retain the copper card for day 25.,no
 layer frames,23,23 24,folder,student,layers.md. Issue only at the named task.,no
 investigation headings,24,24 25 29 30,folder,student,account.md. Issue only at the named task.,no
 copper frames,25,25 26 27,folder,student,copper.md. Issue only at the named task.,no
@@ -77,7 +77,7 @@ clean consensus model,29,29 30,folder,student,model.md. Issue only at the named 
 repair contrasts,31,31,folder,student,contrasts.md. Issue only at the named task.,no
 cooling panel,18,18,folder,student,panel-18.md. Issue only at the named task.,no
 property grids,22,22,folder,student,panel-22.md. Issue only at the named task.,no
-solids panel,23,23,folder,student,panel-23.md. Issue only at the named task.,no
+solids panel,23,23,folder,student,panel-23.md. Without copies use a reusable master and one translucent folded response sheet per student. Trace both outlines and symbols before class and conceal until release.,no
 wire panel,25,25,folder,student,panel-25.md. Issue only at the named task.,no
 load panel,26,26,folder,student,panel-26.md. Issue only at the named task.,no
 forked pocket,27,27,folder,student,panel-27.md. Issue only at the named task.,no
@@ -90,6 +90,10 @@ response panel 2,31,31 32,folder,student,parallel-2.md. Issue only at the named 
 response panel 3,31,31 32,folder,student,parallel-3.md. Issue only at the named task.,no
 response panel 4,31,31 32,folder,student,parallel-4.md. Issue only at the named task.,no
 lake and rock drawings,31,31 32 33,folder,student,readiness.md. Issue only at the named task.,no
-comparison strips,19,19 20 21 22 23 24 25 26 27,folder,student,Issue only assigned strip during repair. Teacher keeps key-support.md separately.,no
+comparison strips,19,19 20 21 22 23 24 25 26 27,folder,student,"Issue assigned strip and separate covered retry and check extracts. Keep key-support.md private. Include matched vapor cases for explicit B on days 21, 22, 23 and 25.",no
 day 16 folder insert,17,17 18,folder,student,readiness.md. Teacher uses key-readiness.md.,no
 day 18 student page,18,18 19,folder,student,Keep the Exit box covered until the second four minutes. Return it with the cooling slip.,no
+individual investigation plan,19,19 20 21 22 24,folder,student,"Dated notebook plan with agreed choices, original evidence and day 21 change. Attach to the investigation account on day 24. It travels inside that account on days 25, 29 and 30.",no
+blank graph paper,22,22,folder,student,"No-copy alternative. One folded pre-ruled sheet with two blank plotting areas, concealed until the exit.",no
+private seating grid,22,22,class file,room,Rule six rows of five seats in scan order for the private day 22 split flags. Keep for day 23 assignments.,no
+reference insert,24,24,folder,student,"reference.md. Complete the two-sided master with actual conditions, composition, labeled rows, flags, dated changes and reasons. Retain property records, solids, frames and headings. Exclude the private roster.",no

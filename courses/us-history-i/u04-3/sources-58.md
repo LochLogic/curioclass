@@ -22,7 +22,7 @@ Legal map, 1830. Both shaded states permitted slavery. What cannot this boundary
 <text x="432" y="81">Atlantic</text><text x="574" y="23">N ↑</text>
 </svg>
 
-Sarah Byrd’s Georgia interview, Federal Writers’ Project, summarized. Her father was sold away to Tennessee. An enslaver in Georgia bought her mother and the children. Read the map’s arrows as separations imposed by people using violence and law.
+Sarah Byrd’s Georgia interview, Federal Writers’ Project, summarized. An enslaver sold her father, Sam Goodan, away to Tennessee. Dr. Byrd, an enslaver in Georgia, bought her mother, Judy Newman, and the children. Read the map’s arrows as separations imposed by people using violence and law.
 
 Yale University, National Park Service (p. 82) and US History 12.2. Roughly 1790 to 1860, enslavers forced nearly a million people from the Upper South toward the Deep South. This includes people moved by enslavers as well as sales. Under hereditary slavery, children born to enslaved women were also enslaved.
 

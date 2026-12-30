@@ -24,14 +24,14 @@ Display step __________   Cost or risk __________
 
 Teacher release __________
 
-## Overflow rule
+## One drop added per frame
 
 Invented for practice.
 
 ~~~
-  o     o
- (______)       (______)o
- coin edge       coin edge
+    A         B         C         D         E
+  | o |     | oo|     |ooo|     |ooo|o    |ooo|oo
+  +---+     +---+     +---+     +---+     +---+
 ~~~
 
-Mark the first spill. Which drop ends the count?
+The vertical marks show the rim. Read from A through E, starting with a dry coin. In your notebook mark the last counted frame and give the drop count.
