@@ -7,7 +7,7 @@ credit: Curio Class. Sources credited in the text and course source list.
 ---
 # Reading a disputed novel
 
-Mark Twain, Huckleberry Finn, chapter 31. Before the Civil War, Huck writes a letter risking Jim’s recapture into slavery. He recalls their journey.
+Mark Twain, Huckleberry Finn, chapter 31. Before the Civil War, Huck writes a letter risking Jim’s recapture into slavery.
 
 “And got to thinking over our trip down the river; and I see Jim before me all the time: in the day and in the night-time, sometimes moonlight, sometimes storms, and we a-floating along, talking and singing and laughing. But somehow I couldn’t seem to strike no places to harden me against him, but only the other kind.
 
@@ -31,7 +31,7 @@ Watch means duty keeping lookout. Betwixt means between.
 April 4, 1885. A Hartford defense questioned whether the evidence showed libraries everywhere rejecting the book.  
 *Curio Class paraphrase of the Hartford Courant defense.*
 
-2000. The Pennsylvania chapter of the NAACP, a civil rights group, opposed requiring the novel in school while allowing voluntary reading. Objections included harm from racist language.  
+2000. The Pennsylvania chapter of the NAACP, a civil rights group, opposed requiring the novel in school while allowing voluntary reading. Its president said the novel’s racist slur could harm Black children and others.  
 *Curio Class paraphrase of the Harvard Gazette report.*
 
 Date ___ Speaker ___ Object of criticism ___
