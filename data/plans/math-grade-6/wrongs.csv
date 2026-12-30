@@ -1305,3 +1305,85 @@ sC-R118b,Small because $14.34 is less than $20.52.,,,K,Compares the pack prices 
 sC-R118c,Dock 2 with 21 small packs because the pack price is lower.,126/6,21,K,Disregards unit cost and switches to the cheaper pack after correctly comparing the unit costs.
 sC-X119,25.257,F(26043;1000)-F(786;1000),25.257,P,"Aligns final figures, shifting 7.86 to 0.786 (unit 5 error A)."
 sC-X119,21.823,20+1+F(823;1000),21.823,Q,Takes the larger minus the smaller in each column (unit 5 error B).
+s07-X120,B is +12 m.,,,A,Use the matching repair on the first missed step.
+s07-X121,The double opposite is +1.75.,,,B,Use the matching repair on the first missed step.
+s07-X121,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
+s07-X121,Stretch one unit to fit thirds.,,,L,Use the matching repair on the first missed step.
+s07-X122,-3.2 is greater because 3.2 is larger.,,,C,Use the matching repair on the first missed step.
+s07-X123,Put -1.2 before -5/4.,,,C,Use the matching repair on the first missed step.
+s07-X124,-9 is greater than -2.,,,C,Use the matching repair on the first missed step.
+s07-X124,-31 dollars means credit.,,,A,Use the matching repair on the first missed step.
+s07-X125,The marker is -10.5 meters away.,,,D,Use the matching repair on the first missed step.
+s07-X126,A is closest because it is lowest.,,,E,Use the matching repair on the first missed step.
+s07-X126,|-5.5| = -5.5.,,,D,Use the matching repair on the first missed step.
+s07-X127,Closed endpoint.,,,F,Use the matching repair on the first missed step.
+s07-X127,Right ray.,,,G,Use the matching repair on the first missed step.
+s07-X128,Reject -1.25 because it is fractional.,,,H,Use the matching repair on the first missed step.
+s07-X128,Accept -1.5.,,,F,Use the matching repair on the first missed step.
+s07-X129,Reject 7.5.,,,R,Use the matching repair on the first missed step.
+s07-X129,Accept -1 meter.,,,S,Use the matching repair on the first missed step.
+s07-X131,"Plot the first point at (2.5, 1.5).",,,I,Use the matching repair on the first missed step.
+s07-X132,"Horizontal image (2.5, 1.5).",,,J,Use the matching repair on the first missed step.
+s07-X132,Unequal half-unit gaps.,,,L,Use the matching repair on the first missed step.
+s07-X133,"Plot K at (1.5, -2).",,,I,Use the matching repair on the first missed step.
+s07-X134,First distance 2.5 meters.,F(45;10)-2,2.5,K,Use the matching repair on the first missed step.
+s07-X134,Second distance 9 meters.,7+2,9,Q,Use the matching repair on the first missed step.
+s07-X135,Horizontal side 3 meters.,5-2,3,K,Use the matching repair on the first missed step.
+s07-X136,Greatest width 5.,,,M,Use the matching repair on the first missed step.
+s07-X137,First match 48.,6*8,48,N,Use the matching repair on the first missed step.
+s07-X138,At most 8 packets.,,,M,Use the matching repair on the first missed step.
+s07-X138,Stop at 4(10 + 14).,,,M,Use the matching repair on the first missed step.
+s07-M1,+9 m below sea level.,,,A,Use the matching repair on the first missed step.
+s07-M2,Double opposite is +2.5.,,,B,Use the matching repair on the first missed step.
+s07-M2,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
+s07-M3,-1.6 > -0.8.,,,C,Use the matching repair on the first missed step.
+s07-M4,-4.5°C is warmer.,,,C,Use the matching repair on the first missed step.
+s07-M5,The first distance is -13 meters.,,,D,Use the matching repair on the first missed step.
+s07-M6,The lower balance means less owed.,,,E,Use the matching repair on the first missed step.
+s07-M7,Close the strict endpoints.,,,F,Use the matching repair on the first missed step.
+s07-M7,Shade left for the first condition.,,,G,Use the matching repair on the first missed step.
+s07-M7,Plot only integer dots.,,,H,Use the matching repair on the first missed step.
+s07-F1,+11 m below sea level.,,,A,Use the matching repair on the first missed step.
+s07-F2,Double opposite is +4.,,,B,Use the matching repair on the first missed step.
+s07-F2,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
+s07-F3,Use equal gaps between consecutive listed points.,,,L,Use the matching repair on the first missed step.
+s07-F4,-5/6 > -1/3.,,,C,Use the matching repair on the first missed step.
+s07-F5,-6.25°C is warmer.,,,C,Use the matching repair on the first missed step.
+s07-F6,The first distance is -9.5 meters.,,,D,Use the matching repair on the first missed step.
+s07-F7,The lower balance means less owed.,,,E,Use the matching repair on the first missed step.
+s07-F8,Close the strict endpoints.,,,F,Use the matching repair on the first missed step.
+s07-F8,Shade left for the first condition.,,,G,Use the matching repair on the first missed step.
+s07-F8,Plot only integer dots.,,,H,Use the matching repair on the first missed step.
+s07-F9,Greatest common factor 12.,,,M,Use the matching repair on the first missed step.
+s07-F9,Least common multiple 96.,8*12,96,N,Use the matching repair on the first missed step.
+s07-F9,Stop at 6(9 + 15).,,,M,Use the matching repair on the first missed step.
+s07-P1a,"Horizontal reflection gives (3.5, 2).",,,J,Use the matching repair on the first missed step.
+s07-P1a,"Plot A at (2, -3.5).",,,I,Use the matching repair on the first missed step.
+s07-P1a,Uneven unit spacing.,,,L,Use the matching repair on the first missed step.
+s07-P1b,AB measures 1 m.,F(35-25;10),1,K,Use the matching repair on the first missed step.
+s07-P1b,Tree to gate measures 4 m.,3+1,4,Q,Use the matching repair on the first missed step.
+s07-P1c,Edging is 21 square meters.,6*F(7;2),21,O,Use the matching repair on the first missed step.
+s07-X141a,Giving +17 reverses direction,,,A,Use the matching repair on the first missed step.
+s07-X141b,Giving +8.5 stops early,,,B,Use the matching repair on the first missed step.
+s07-X141c,Giving -2.8 > -2.3 follows magnitude,,,C,Use the matching repair on the first missed step.
+s07-X141d,Giving -15.5 makes a length negative,,,D,Use the matching repair on the first missed step.
+s07-X141e,Choosing 37 uses signed order,,,E,Use the matching repair on the first missed step.
+s07-X141f,Accepting it includes the endpoint,,,F,Use the matching repair on the first missed step.
+s07-X141g,Shading right reverses order,,,G,Use the matching repair on the first missed step.
+s07-X141h,Rejecting a noninteger restricts the domain,,,H,Use the matching repair on the first missed step.
+s07-X141i,"Plotting (4.5, -1) swaps entries",,,I,Use the matching repair on the first missed step.
+s07-X141j,"Giving (6, 1) changes the parallel coordinate",,,J,Use the matching repair on the first missed step.
+s07-X141k,Subtraction gives 5,,,K,Use the matching repair on the first missed step.
+s07-X141l,Equal gaps misrepresent distances,,,L,Use the matching repair on the first missed step.
+s07-X141m,Stopping at 7(6 + 10) leaves a shared 2,,,M,Use the matching repair on the first missed step.
+s07-X141n,The product 80 skips it,,,N,Use the matching repair on the first missed step.
+s07-X141o,Giving 28 square meters finds area,,,O,Use the matching repair on the first missed step.
+s07-X141p,Denying an image misses the fixed point,,,P,Use the matching repair on the first missed step.
+s07-X141q,Adding gives 14,,,Q,Use the matching repair on the first missed step.
+s07-X141r,Rejecting it excludes the endpoint,,,R,Use the matching repair on the first missed step.
+s07-X141s,Accepting it from the upper bound alone ignores the domain,,,S,Use the matching repair on the first missed step.
+s07-X141t,Using a factor gives 2 minutes,,,T,Use the matching repair on the first missed step.
+s07-R1,"Draw 8, 12 and 20 symbols with a four-shape key.",,,L,Use the matching repair on the first missed step.
+s07-R2,Use one paper per interval.,,,L,Rebuild groups of four.
+s07-R2a,Count 4 intervals as 4 papers.,7-3,4,L,Use the matching repair on the first missed step.
+s07-R2b,Count 5 intervals as 5 papers.,3+7-5,5,L,Use the matching repair on the first missed step.
