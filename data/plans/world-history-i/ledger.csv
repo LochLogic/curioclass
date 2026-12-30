@@ -44,7 +44,7 @@ world-history-i,u03-3,38,case,38 the road from Tana to Khanbaliq and the sea roa
 world-history-i,u03-3,38,case,"38 Paquette of Metz, captured in Hungary",a named woman moved by force,written,
 world-history-i,u03-3,38,text,"Pegolotti, about 1340, Yule and Cordier 1916",one short line quoted,written,
 world-history-i,u03-3,38,case,E38 horses from the northern grasslands to India,exit only,written,
-world-history-i,u03-3,39,term,tribute (goods or money a weaker people must send a stronger ruler),review; new here: the word can be one side's view,written,no
+world-history-i,u03-3,39,term,tribute (a payment that one ruler or people makes to a stronger ruler),review; new here: the word can be one side's view,written,no
 world-history-i,u03-3,39,case,"39 the Yuan and the early Ming, with four meetings of people from Europe and Asia",error H,written,
 world-history-i,u03-3,39,case,"39 Zheng He's voyages, his stone of 1431 and the stone at Galle",why the fleets stopped is told as a debate at court,written,
 world-history-i,u03-3,39,case,E39 a film scene with Khubilai and Zheng He; Ma Huan's book,exit only,written,
@@ -250,7 +250,7 @@ world-history-i,u04-3,60,routine,"source log with audience, setting and a questi
 world-history-i,u04-3,60,model,"evidence annotations linking a detail to a maker, an independent comparison and a limit","review of world-geography-and-ancient-civilizations-i u11-3, planned only. Day 60. Supply a fresh way to test who shaped the account. No prior use assumed.",written,
 world-history-i,u04-3,57,routine,sort finds into made here and brought here,review of world-history-i u03-1 day 34. Day 57. Use a new find.,written,
 world-history-i,u04-3,57,model,"parallel timeline: one scale, one lane for each place",review of world-history-i u01-1 day 5. Day 57. Separate Classic cities from later empires.,written,
-world-history-i,u04-3,58,term,tribute (goods or money a weaker people must send a stronger ruler),review of world-history-i u03-1 day 32. Day 58. Distinguish an imposed payment from a market exchange.,written,no
+world-history-i,u04-3,58,term,tribute (a payment that one ruler or people makes to a stronger ruler),review of world-history-i u03-1 day 32. Day 58. Distinguish an imposed payment from a market exchange.,written,no
 world-history-i,u04-3,59,model,"two network questions: which regions does it join, and what does our map leave out",review of world-history-i u03-3 day 38. Day 59. Apply to roads.,written,
 world-history-i,u04-3,60,model,trace one line of a modern account back to an old writer and to who told that writer,review of world-history-i u03-2 day 35. Day 60. Trace reports to a single interview.,written,
 world-history-i,u04-3,60,routine,"the maker's check: position, purpose, limits","review of world-history-i u02-2 day 21. Day 60. Use position, purpose and limits.",written,
@@ -461,7 +461,7 @@ world-history-i,u06-2,81,term,manumission: an enslaver legally grants freedom,re
 world-history-i,u06-2,81,term,"occupation: the work someone does, distinct from legal status",review of world-geography-and-ancient-civilizations-i u05-2 day 60. Day 81. Distinguish task from status.; review of world-geography-and-ancient-civilizations-i u05-2 day 60,written,no
 world-history-i,u06-2,81,routine,"the maker's check: position, purpose, limits",review of world-history-i u02-2 day 21. Day 81. Apply to a later memoir.; review of world-history-i u02-2 day 21,written,
 world-history-i,u06-2,81,case,E93 Captivity Caption: Equiano summary and false employment label,review of social-studies-grade-4 u05-4 day 93. Day 81. Recall only. Never use this caption on a check.; review of social-studies-grade-4 u05-4 day 93,written,
-world-history-i,u06-2,82,term,tribute (goods or money a weaker people must send a stronger ruler),review of world-history-i u03-1 day 32. Day 82. Distinguish from enslavement.; review of world-history-i u03-1 day 32,written,no
+world-history-i,u06-2,82,term,tribute (a payment that one ruler or people makes to a stronger ruler),review of world-history-i u03-1 day 32. Day 82. Distinguish from enslavement.; review of world-history-i u03-1 day 32,written,no
 world-history-i,u06-2,82,term,Nahua and Nahuatl: named people and language in attributed living-community accounts,review of social-studies-grade-4 u04-3 day 70. Day 82. Identify the contributors and language.; review of social-studies-grade-4 u04-3 day 70,written,no
 world-history-i,u06-2,82,case,Mexica political setting and tribute obligations,"review of world-history-i u04-3, planned only. Day 82. Provide the context independently.; review of world-history-i u04-3 day 58 for names only. Supply the rules here.",written,
 world-history-i,u06-2,81,term,ransom: payment sought for release,Days 81 and 82. A possible route only.,written,no
@@ -698,7 +698,7 @@ world-history-i,u08-2,113,model,map scale: equal bar lengths represent equal dis
 world-history-i,u08-2,113,term,"exchange: movements between regions, with unequal effects possible",review of social-studies-grade-4 u04-3 day 68. Recall only.,written,no
 world-history-i,u08-2,113,term,maize: corn,review of world-geography-and-ancient-civilizations-i u11-2 day 147. Recall only.,written,no
 world-history-i,u08-2,113,term,"colonization (a power settles its people on land elsewhere and claims it, often where others live)",review of world-history-i u01-1 day 1. Recall only.,written,no
-world-history-i,u08-2,114,term,tribute (goods or money a weaker people must send a stronger ruler),review of world-history-i u03-1 day 32. Recall only.,written,no
+world-history-i,u08-2,114,term,tribute (a payment that one ruler or people makes to a stronger ruler),review of world-history-i u03-1 day 32. Recall only.,written,no
 world-history-i,u08-2,114,term,epidemic: disease spreading through a community,review of social-studies-grade-5 u01-1 day 2. Recall only.,written,no
 world-history-i,u08-2,114,term,forced labor: work people could not refuse,review of social-studies-grade-3 u05-7 day 114. Recall only.,written,no
 world-history-i,u08-2,114,term,missionary (a person sent to teach a faith to others),review of world-history-i u02-3 day 24. Recall only.,written,no
@@ -1157,7 +1157,7 @@ world-history-i,u04-3,60,text,Mendoza 46r and the Cortés market description,rev
 world-history-i,u04-3,60,text,"Inka Road introduction, engineering and levy accounts",review of world-history-i u04-3 day 59,written,
 world-history-i,u04-4,61,case,One speech about a made-up town’s needs,Use one speaker to test a proposed generalization.,written,
 world-history-i,u04-4,61,term,perspective (where a speaker stands),review of world-history-i u04-3 day 60,written,no
-world-history-i,u04-4,61,term,tribute (goods or money a weaker people must send a stronger ruler),review of world-history-i u04-3 day 58,written,no
+world-history-i,u04-4,61,term,tribute (a payment that one ruler or people makes to a stronger ruler),review of world-history-i u04-3 day 58,written,no
 world-history-i,u04-4,63,case,Origin of an unsigned bridge notice in a made-up town,"Retrieve maker, date and place privately.",written,
 world-history-i,u04-4,63,text,"Song examination competition, hall widths, earlier Copan plaza floors, wartime merchant exception and Inca road storage",One new supporting detail per independent revision option.,written,
 world-history-i,u04-4,63,case,"Day 63 assigned retries on Song art and debate, Kamakura government, two invasions, devotion, writing and restoration",Strips 1 to 10. Imagined records for application beside the examination and hall readings.,written,
