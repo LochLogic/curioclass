@@ -1,0 +1,22 @@
+---
+piece: blank
+course: chemistry
+unit: 2.2
+version: draft
+credit: ours
+---
+
+# Coin watch
+
+Invented for practice.
+
+Separate starts on matching clean coins. Still air at 21 °C, 0.04 mL each. Whole seconds from placement to loss of visible edge. Stop at 420 seconds. V means still visible. Water beads. The 70 percent isopropyl rubbing alcohol and cooking oil spread.
+
+| Set | Water | Rubbing alcohol | Oil | Change |
+|---|---|---|---|---|
+| Red | V | 214 | V | none |
+| Blue | 399 | 228 | V | none |
+| Gold | V | 207 | V | none |
+| Gray | 310 | 190 | V | draft at water coin |
+
+Mark matched sets. Keep flagged rows visible.
