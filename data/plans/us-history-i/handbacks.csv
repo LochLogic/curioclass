@@ -187,14 +187,14 @@ from_day,to_day,what,where,minutes,error,note
 95,96,C2-E7 C2-E8,warm-up,1,,"Return the sheet with the questions, notes and critique in the numbered folder. Use the priority cue in Groups."
 96,96,C2-X96,exit,1,,Return each slip during the exit ticket before a different two-minute retry.
 96,97,s06-R1 s06-R2,warm-up,4,,Return both marks and repair the school gap in the first four minutes. For few misses use the first four minutes of independent work instead.
-96,98,s06-R2,warm-up,4,,Repair the achievement and barrier gap. For few misses use the second small group during independent work instead. Recheck both on day 99.
-97,98,s06-X97,On your own,5,A,Return at opening. Public workshop entry. Use the first group before the second readiness repair.
-98,99,s06-X98,Warm-up,5,Q,Return at opening. Connect patterns to conduct. Meet a small group during independent work if few.
-99,100,s06-X99,Warm-up,5,B,Return at opening. Date the ruling and seek outcomes. Route A and C separately during independent work.
-99,100,s06-X99,On your own,5,A,"Return at opening. Lab access first, unequal study hours second for a separate group. If both are widespread take access in Teach."
-100,101,s06-X100,Warm-up,5,D,Return at opening. Publication and change.
-100,101,s06-X100,On your own,5,E,Return at opening. Trace copied letters.
-101,102,s06-X101,On your own,5,I,Return at opening. Diary voice first. Reprints second for a different group. Shift reprints into Teach for concurrent whole-class needs.
+96,98,s06-R2,warm-up,4,,"Use four warm-up minutes for the library and independent fund response, including overlap with A. Retry with the clinic. Recheck both readiness gaps on 99."
+97,98,s06-X97,On your own,5,A,Return at opening. Independent minutes 1 to 5 for workshop entry and dock retry.
+98,99,s06-X98,Warm-up,5,Q,"Return at opening. Warm-up minutes 4 to 8 for the pattern, council meetings and jury retry."
+99,100,s06-X99,Warm-up,5,B,Return at opening. Warm-up minutes 4 to 8 for decree and enrollment retry.
+99,100,s06-X99,On your own,5,A,"Return at opening. Independent minutes 1 to 5 for A (lab then archive), 6 to 10 for C (hours then tutors). Separate groups even when both are large."
+100,101,s06-X100,Warm-up,5,D,Return at opening. Warm-up minutes 4 to 8 for journal and theater retry.
+100,101,s06-X100,On your own,5,E,Return at opening. Independent minutes 1 to 5 for copied letters and listener retry.
+101,102,s06-X101,On your own,5,I,"Return at opening. Separate independent turns even if both large. Minutes 1 to 5 for I (diary then sailor), 6 to 10 for E (syndicated notice then buyer)."
 102,103,s06-X102,Warm-up,5,P,Return at opening. Witness or delegate.
 103,104,s06-X103,On your own,5,L,Return at opening. Find a current act of government.
 104,105,s06-X104,Warm-up,5,K,Return at opening. Policy versus choice within it.
