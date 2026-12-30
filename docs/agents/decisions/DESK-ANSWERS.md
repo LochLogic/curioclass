@@ -3174,3 +3174,8 @@ Lemay: "please make any improvements needed for what didnt go so well."
 - **What they are:** companions, not courses. Band, orchestra and choir students get about 24 practice cards a year beside
   a director; singers also have Sing Together, 20 lessons. Lighter in scope, never in quality: the same checks apply.
 - **Drama and dance** are full courses from grade 6, and optional sets in K to 5.
+
+## 2026-12-29: Sing Together is a companion course (Lemay: "as a companion course is fine")
+
+- Sing Together and the band, orchestra and choir cards are the companion group. The new arts setup is approved overall.
+- **How they show** on the site and the dashboard: a general answer is saved, details later (later.csv L329).
