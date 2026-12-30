@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+prog:arts-and-music:mu,data/progressions/arts.csv#strand=mu,dc8065180dc6fe5f,2026-12-30,docs/reviews/progressions/stamp-read-arts-strands-k5-final-delta.md,Claude final read,pass,delta,data/progressions/arts.csv#strand=mu@37eda182fed81ffc,,,final

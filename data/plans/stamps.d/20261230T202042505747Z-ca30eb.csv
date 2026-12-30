@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:music-grade-1,docs/courses/music-grade-1/frame.md,b3c15330c65de17c,2026-12-30,docs/reviews/music-grade-1/stamp-read-k5-music-grade-1-frame-final.md,Claude final read,pass,delta,docs/courses/music-grade-1/frame.md@5fed909890e8931f,prog:arts-and-music:mu=data/progressions/arts.csv#strand=mu@37eda182fed81ffc,,final
