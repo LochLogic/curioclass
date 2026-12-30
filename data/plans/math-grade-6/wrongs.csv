@@ -1042,7 +1042,7 @@ s06-X117o,216,(30-3)*8,216,O,"After powers, calculates remaining operations left
 s06-X117p,Time depends on distance.,,,P,Reverses the dependent and independent variables after choosing the input.
 s06-X117q,"(26,4)",,,Q,Reverses coordinates on axes with specified quantity labels.
 s06-X117r,"(0,0)",,,R,Forces an additive relationship through the origin.
-s06-X117s,1/3,F(9;27),1/3,S,Reverses dividend and divisor in a fraction-bar expression.
+s06-X117s,5/23,F(90;414),5/23,S,Reverses dividend and divisor in a fraction-bar expression.
 s06-X117t,15x = 6,,,T,Uses a whole-number percent as the multiplier.
 s06-X117u,25 centimeters,,,U,Uses the whole tape length as the unknown part.
 s06-X117v,Both are 81,3*3*3*3,81,V,Adds exponents when adding equal powers.
@@ -1248,3 +1248,236 @@ s06-P111-8,7744 on both sides,(11*8)**2,7744,N,Squares the leading eleven on the
 s06-P112-10,"(16,60) pairs different positions.",,,x,Matches the first new input to the second new output.
 s06-P113-9,The point for 5 seconds goes at 5 meters.,,,x,Counts intervals without their scale.
 s06-P114-10,The upper plot starts at zero.,,,R,Drops the fixed addition at zero.
+s06-P117-4a,"(a) Yes, any input works. (b) All four work in both equations.",,,A,Same error on parts (a) and (b) of independent practice.
+s06-P117-4b,"(a) Yes, equal numbers work. (b) 17 works in both because equality counts.",,,B,Same error on parts (a) and (b) of independent practice.
+s06-P117-4c,(a) Only 5 works. (b) Delete every row except 8 from the table.,,,C,Same error on parts (a) and (b) of independent practice.
+s06-P117-4d,(a) x = 91 (b) x = 92 and y = 207.,,,D,Same error on parts (a) and (b) of independent practice.
+s06-P117-4e,(a) n + 2/3 = 18 (b) x + 3/5 = 39.,,,E,Same error on parts (a) and (b) of independent practice.
+s06-P117-4f,(a) Subtract 43 from h. (b) Subtract 62 from p in the first expression.,,,F,Same error on parts (a) and (b) of independent practice.
+s06-P117-4g,(a) Box only b. (b) Box c alone in both.,,,G,Same error on parts (a) and (b) of independent practice.
+s06-P117-4h,(a) 17 is joined to the digits of g. (b) 13a means attach the digits of a to 13.,,,H,Same error on parts (a) and (b) of independent practice.
+s06-P117-4i,(a) 13 (b) Fill 17 and 14.,13|17|14,13|17|14,I,Same error on parts (a) and (b) of independent practice.
+s06-P117-4j,(a) 39 (b) 12(7m + 60) and 12(8m + 132).,39|60|132,39|60|132,J,Same error on parts (a) and (b) of independent practice.
+s06-P117-4k,"(a) Yes, combine 5 and 19. (b) 43t and 59t.",5+19|8+14+5+16|12+11+9+27,24|43|59,K,Same error on parts (a) and (b) of independent practice.
+s06-P117-4l,(a) They match at 1 so they always match. (b) The match at 1 alone proves equivalence.,,,L,Same error on parts (a) and (b) of independent practice.
+s06-P117-4m,(a) 46 (b) 36 for the first power.,23*2|12*3,46|36,M,Same error on parts (a) and (b) of independent practice.
+s06-P117-4n,(a) 17424 (b) Both expressions give 9216.,(11*12)**2|(8*12)**2,17424|9216,N,Same error on parts (a) and (b) of independent practice.
+s06-P117-4o,(a) 71/6 (b) 516 by adding 37 and 6 first.,F(17+54;6)|(37+6)*12,71/6|516,O,Same error on parts (a) and (b) of independent practice.
+s06-P117-4p,(a) 52 → 4 (b) Draw all arrows toward h.,,,P,Same error on parts (a) and (b) of independent practice.
+s06-P117-4q,"(a) (5,12) (b) (55,5), (77,7), (99,9).",,,Q,Same error on parts (a) and (b) of independent practice.
+s06-P117-4r,(a) 0 (b) Both start at zero.,,,R,Same error on parts (a) and (b) of independent practice.
+s06-P117-4s,(a) 8.25q = 1.5 (b) 9.35q = 1.1 and 14.85q = 1.35.,,,S,Same error on parts (a) and (b) of independent practice.
+s06-P117-4t,(a) 65 (b) 2400 and 5400.,65|32*75|45*120,65|2400|5400,T,Same error on parts (a) and (b) of independent practice.
+s06-P117-4u,(a) b = 47 (b) x = 83 and y = 91.,,,U,Same error on parts (a) and (b) of independent practice.
+s06-P117-4v,(a) 12^6 (b) 15^4 and 14^6.,,,V,Same error on parts (a) and (b) of independent practice.
+s06-P117-3a,All three trials are true.,,,A,Error on the marked contrast.
+s06-P117-3b,The two numbers can be equal.,,,B,Error on the marked contrast.
+s06-P117-3c,"Only n = 2 gets an output, 14.",,,C,Error on the marked contrast.
+s06-P117-3d,Underline only the subtraction on the left.,,,D,Error on the marked contrast.
+s06-P117-3e,Draw parts of 6.5 and 0.5 units.,,,E,Error on the marked contrast.
+s06-P117-3f,Circle w as the starting amount.,,,F,Error on the marked contrast.
+s06-P117-3g,Circle the plus inside the parentheses.,,,G,Error on the marked contrast.
+s06-P117-3h,Write 37 by joining 3 and 7.,,,H,Error on the marked contrast.
+s06-P117-3i,Label the regions 4w and 8.,,,I,Error on the marked contrast.
+s06-P117-3j,Divide 15r by 5 but keep 35 as the other width.,,,J,Error on the marked contrast.
+s06-P117-3k,Label all seven units as variable.,,,K,Error on the marked contrast.
+s06-P117-3l,Mark the match at 1 and use one matching value as proof.,,,L,Error on the marked contrast.
+s06-P117-3m,5 × 3 and 11 × 0 = 0.,5*3|11*0,15|0,M,Error on the marked contrast.
+s06-P117-3n,Circle the whole product 3 × 2.,,,N,Error on the marked contrast.
+s06-P117-3o,Underline 8 + 3.,,,O,Error on the marked contrast.
+s06-P117-3p,Trace from d to t and say t depends on d.,,,P,Error on the marked contrast.
+s06-P117-3q,Move 18 across and 3 up.,,,Q,Error on the marked contrast.
+s06-P117-3r,"Ring (0,0) and give 13 at input 13.",,,R,Error on the marked contrast.
+s06-P117-3s,1.2 × 3 = 0.4.,,,S,Error on the marked contrast.
+s06-P117-3t,"4000/100, using 40 as the multiplier.",F(4000;100),40,T,Error on the marked contrast.
+s06-P117-3u,Label the remaining part 20.,20,20,U,Error on the marked contrast.
+s06-P117-3v,Box all four factors together and write 4^4.,,,V,Error on the marked contrast.
+sC-F118a,2 and 1/15 batches,2+F(1;15),31/15,M,Uses the leftover in liters as a fraction of a batch (unit 4 error D).
+sC-F118b,11/18 m,F(11;12)*F(2;3),11/18,N,Multiplies area by width (unit 4 error C).
+sC-F118c,L = area × width,,,N,Multiplies by the given width without undoing it (unit 4 error C).
+sC-L118,26,2*10+6,26,O,Skips the empty tens place (unit 5 error E).
+sC-D118a,7.127,F(2368;1000)+F(4759;1000),7.127,P,Aligns the rightmost figures instead of matching units (unit 5 error A).
+sC-D118b,46.644,40+6+F(644;1000),46.644,Q,Takes the smaller from the larger in each column (unit 5 error B).
+sC-D118c,55.42,326*17/100,55.42,R,Uses only the larger count of decimal places (unit 5 error C).
+sC-D118d,0.84,F(1932;100)/23,0.84,S,Scales only the divisor (unit 5 error G).
+sC-R118a,Elm at 1/16 m/s beats Oak at 1/17 m/s.,13/208|11/187,1/16|1/17,A,Computes seconds per meter but labels them as meters per second.
+sC-R118b,Small because $14.34 is less than $20.52.,,,K,Compares the pack prices without matching amounts.
+sC-R118c,Dock 2 with 21 small packs because the pack price is lower.,126/6,21,K,Disregards unit cost and switches to the cheaper pack after correctly comparing the unit costs.
+sC-X119,25.257,F(26043;1000)-F(786;1000),25.257,P,"Aligns final figures, shifting 7.86 to 0.786 (unit 5 error A)."
+sC-X119,21.823,20+1+F(823;1000),21.823,Q,Takes the larger minus the smaller in each column (unit 5 error B).
+s07-X120,B is +12 m.,,,A,Use the matching repair on the first missed step.
+s07-X121,The double opposite is +1.75.,,,B,Use the matching repair on the first missed step.
+s07-X121,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
+s07-X121,Stretch one unit to fit thirds.,,,L,Use the matching repair on the first missed step.
+s07-X122,-3.2 is greater because 3.2 is larger.,,,C,Use the matching repair on the first missed step.
+s07-X123,Put -1.2 before -5/4.,,,C,Use the matching repair on the first missed step.
+s07-X124,-9 is greater than -2.,,,C,Use the matching repair on the first missed step.
+s07-X124,-31 dollars means credit.,,,A,Use the matching repair on the first missed step.
+s07-X125,The marker is -10.5 meters away.,,,D,Use the matching repair on the first missed step.
+s07-X126,A is closest because it is lowest.,,,E,Use the matching repair on the first missed step.
+s07-X126,|-5.5| = -5.5.,,,D,Use the matching repair on the first missed step.
+s07-X127,Closed endpoint.,,,F,Use the matching repair on the first missed step.
+s07-X127,Right ray.,,,G,Use the matching repair on the first missed step.
+s07-X128,Reject -1.25 because it is fractional.,,,H,Use the matching repair on the first missed step.
+s07-X128,Accept -1.5.,,,F,Use the matching repair on the first missed step.
+s07-X129,Reject 7.5.,,,R,Use the matching repair on the first missed step.
+s07-X129,Accept -1 meter.,,,S,Use the matching repair on the first missed step.
+s07-X131,"Plot the first point at (2.5, 1.5).",,,I,Use the matching repair on the first missed step.
+s07-X132,"Horizontal image (2.5, 1.5).",,,J,Use the matching repair on the first missed step.
+s07-X132,Unequal half-unit gaps.,,,L,Use the matching repair on the first missed step.
+s07-X133,"Plot K at (1.5, -2).",,,I,Use the matching repair on the first missed step.
+s07-X134,First distance 2.5 meters.,F(45;10)-2,2.5,K,Use the matching repair on the first missed step.
+s07-X134,Second distance 9 meters.,7+2,9,Q,Use the matching repair on the first missed step.
+s07-X135,Horizontal side 3 meters.,5-2,3,K,Use the matching repair on the first missed step.
+s07-X136,Greatest width 5.,,,M,Use the matching repair on the first missed step.
+s07-X137,First match 48.,6*8,48,N,Use the matching repair on the first missed step.
+s07-X138,At most 8 packets.,,,M,Use the matching repair on the first missed step.
+s07-X138,Stop at 4(10 + 14).,,,M,Use the matching repair on the first missed step.
+s07-M1,+9 m below sea level.,,,A,Use the matching repair on the first missed step.
+s07-M2,Double opposite is +2.5.,,,B,Use the matching repair on the first missed step.
+s07-M2,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
+s07-M3,-1.6 > -0.8.,,,C,Use the matching repair on the first missed step.
+s07-M4,-4.5°C is warmer.,,,C,Use the matching repair on the first missed step.
+s07-M5,The first distance is -13 meters.,,,D,Use the matching repair on the first missed step.
+s07-M6,The lower balance means less owed.,,,E,Use the matching repair on the first missed step.
+s07-M7,Close the strict endpoints.,,,F,Use the matching repair on the first missed step.
+s07-M7,Shade left for the first condition.,,,G,Use the matching repair on the first missed step.
+s07-M7,Plot only integer dots.,,,H,Use the matching repair on the first missed step.
+s07-F1,+11 m below sea level.,,,A,Use the matching repair on the first missed step.
+s07-F2,Double opposite is +4.,,,B,Use the matching repair on the first missed step.
+s07-F2,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
+s07-F3,Use equal gaps between consecutive listed points.,,,L,Use the matching repair on the first missed step.
+s07-F4,-5/6 > -1/3.,,,C,Use the matching repair on the first missed step.
+s07-F5,-6.25°C is warmer.,,,C,Use the matching repair on the first missed step.
+s07-F6,The first distance is -9.5 meters.,,,D,Use the matching repair on the first missed step.
+s07-F7,The lower balance means less owed.,,,E,Use the matching repair on the first missed step.
+s07-F8,Close the strict endpoints.,,,F,Use the matching repair on the first missed step.
+s07-F8,Shade left for the first condition.,,,G,Use the matching repair on the first missed step.
+s07-F8,Plot only integer dots.,,,H,Use the matching repair on the first missed step.
+s07-F9,Greatest common factor 12.,,,M,Use the matching repair on the first missed step.
+s07-F9,Least common multiple 96.,8*12,96,N,Use the matching repair on the first missed step.
+s07-F9,Stop at 6(9 + 15).,,,M,Use the matching repair on the first missed step.
+s07-P1a,"Horizontal reflection gives (3.5, 2).",,,J,Use the matching repair on the first missed step.
+s07-P1a,"Plot A at (2, -3.5).",,,I,Use the matching repair on the first missed step.
+s07-P1a,Uneven unit spacing.,,,L,Use the matching repair on the first missed step.
+s07-P1b,AB measures 1 m.,F(35-25;10),1,K,Use the matching repair on the first missed step.
+s07-P1b,Tree to gate measures 4 m.,3+1,4,Q,Use the matching repair on the first missed step.
+s07-P1c,Edging is 21 square meters.,6*F(7;2),21,O,Use the matching repair on the first missed step.
+s07-X141a,Giving +17 reverses direction,,,A,Use the matching repair on the first missed step.
+s07-X141b,Giving +8.5 stops early,,,B,Use the matching repair on the first missed step.
+s07-X141c,Giving -2.8 > -2.3 follows magnitude,,,C,Use the matching repair on the first missed step.
+s07-X141d,Giving -15.5 makes a length negative,,,D,Use the matching repair on the first missed step.
+s07-X141e,Choosing 37 uses signed order,,,E,Use the matching repair on the first missed step.
+s07-X141f,Accepting it includes the endpoint,,,F,Use the matching repair on the first missed step.
+s07-X141g,Shading right reverses order,,,G,Use the matching repair on the first missed step.
+s07-X141h,Rejecting a noninteger restricts the domain,,,H,Use the matching repair on the first missed step.
+s07-X141i,"Plotting (4.5, -1) swaps entries",,,I,Use the matching repair on the first missed step.
+s07-X141j,"Giving (6, 1) changes the parallel coordinate",,,J,Use the matching repair on the first missed step.
+s07-X141k,Subtraction gives 5,,,K,Use the matching repair on the first missed step.
+s07-X141l,Equal gaps misrepresent distances,,,L,Use the matching repair on the first missed step.
+s07-X141m,Stopping at 7(6 + 10) leaves a shared 2,,,M,Use the matching repair on the first missed step.
+s07-X141n,The product 80 skips it,,,N,Use the matching repair on the first missed step.
+s07-X141o,Giving 28 square meters finds area,,,O,Use the matching repair on the first missed step.
+s07-X141p,Denying an image misses the fixed point,,,P,Use the matching repair on the first missed step.
+s07-X141q,Adding gives 14,,,Q,Use the matching repair on the first missed step.
+s07-X141r,Rejecting it excludes the endpoint,,,R,Use the matching repair on the first missed step.
+s07-X141s,Accepting it from the upper bound alone ignores the domain,,,S,Use the matching repair on the first missed step.
+s07-X141t,Using a factor gives 2 minutes,,,T,Use the matching repair on the first missed step.
+s07-R1,"Draw 8, 12 and 20 symbols with a four-shape key.",,,L,Use the matching repair on the first missed step.
+s07-R2,Use one paper per interval.,,,L,Rebuild groups of four.
+s07-R2a,Count 4 intervals as 4 papers.,7-3,4,L,Use the matching repair on the first missed step.
+s07-R2b,Count 5 intervals as 5 papers.,3+7-5,5,L,Use the matching repair on the first missed step.
+s07-P120-1,15 to 17.,,,x,Check the given units and repeat the step independently.
+s07-P120-2,503.,,,x,Check the given units and repeat the step independently.
+s07-P120-3,It always means nothing.,,,A,Trace the direction from the reference before signing.
+s07-P120-4,Both marks above zero.,,,A,Trace the direction from the reference before signing.
+s07-P120-5,0.407 > 0.47.,,,x,Check the given units and repeat the step independently.
+s07-P120-6,6.39.,,,x,Check the given units and repeat the step independently.
+s07-P120-7,Downward arrow.,,,A,Trace the direction from the reference before signing.
+s07-P120-8,7.385.,,,x,Check the given units and repeat the step independently.
+s07-P120-9,Twenty-seven meters above sea level.,,,A,Trace the direction from the reference before signing.
+s07-P120-10,There is no position.,,,A,Trace the direction from the reference before signing.
+s07-P121-1,40.,,,x,Check the given units and repeat the step independently.
+s07-P121-2,3.825.,,,x,Check the given units and repeat the step independently.
+s07-P121-3,-3.05.,,,L,Copy one fixed interval.
+s07-P121-4,-19 meters.,,,A,Trace the direction from the reference before signing.
+s07-P121-5,Use two ticks for the next unit.,,,L,Copy one fixed interval.
+s07-P121-6,Eight fifths to the right.,,,A,Trace the direction from the reference before signing.
+s07-P121-7,1.09.,,,L,Copy one fixed interval.
+s07-P121-8,Finish at +6.5.,,,B,Trace both reflections.
+s07-P121-9,Both must be positive.,,,B,Trace both reflections.
+s07-P122-1,48 tags.,,,x,Check the given units and repeat the step independently.
+s07-P122-2,28.823.,,,x,Check the given units and repeat the step independently.
+s07-P122-3,-2.6°C.,,,C,Read the positions in increasing order.
+s07-P122-4,Stop at -7.4.,,,B,Trace both reflections.
+s07-P122-5,No point stays.,,,P,Follow the crease through zero.
+s07-P122-6,Eight spaces.,,,L,Copy one fixed interval.
+s07-P122-7,Keep the claim because 2.4 is greater.,,,C,Read the positions in increasing order.
+s07-P122-8,One tick right.,,,C,Read the positions in increasing order.
+s07-P122-9,The top becomes the left end.,,,C,Read the positions in increasing order.
+s07-P123-1,22 to 17.,,,x,Check the given units and repeat the step independently.
+s07-P123-2,90.48.,,,x,Check the given units and repeat the step independently.
+s07-P123-3,Put -7/5 on the right.,,,C,Read the positions in increasing order.
+s07-P123-4,+3/5.,,,C,Read the positions in increasing order.
+s07-P123-5,To the right.,,,C,Read the positions in increasing order.
+s07-P123-6,One eighth right of -1.,,,C,Read the positions in increasing order.
+s07-P123-7,Left of 3/2.,,,C,Read the positions in increasing order.
+s07-P123-8,To the left of both.,,,C,Read the positions in increasing order.
+s07-P123-9,Use a different unit at the end.,,,L,Copy one fixed interval.
+s07-P124-1,13 to 85.,,,x,Check the given units and repeat the step independently.
+s07-P124-2,3.06.,,,x,Check the given units and repeat the step independently.
+s07-P124-3,The shallower dot is -26 m.,,,C,Read the positions in increasing order.
+s07-P124-4,-11/5 > -2.1.,,,C,Read the positions in increasing order.
+s07-P124-5,Both decrease.,,,A,Trace the direction from the reference before signing.
+s07-P124-6,The stall has 34 dollars in credit.,,,A,Trace the direction from the reference before signing.
+s07-P124-7,-13.5°C.,,,C,Read the positions in increasing order.
+s07-P124-8,Higher underwater means deeper.,,,C,Read the positions in increasing order.
+s07-P124-9,An increase always means a positive balance.,,,A,Trace the direction from the reference before signing.
+s07-P125-1,64 tags per sheet.,,,x,Check the given units and repeat the step independently.
+s07-P125-2,504.,,,x,Check the given units and repeat the step independently.
+s07-P125-3,7 spaces.,,,L,Copy one fixed interval.
+s07-P125-4,-6.9.,,,C,Read the positions in increasing order.
+s07-P125-5,-29 dollars.,,,A,Trace the direction from the reference before signing.
+s07-P125-6,Put the start at one end.,,,L,Copy one fixed interval.
+s07-P125-7,Only the positive position can be that distance away.,,,D,Measure the segment in positive units.
+s07-P125-8,The length is -14.,,,D,Measure the segment in positive units.
+s07-P125-9,A negative length identifies the left side.,,,D,Measure the segment in positive units.
+s07-P126-1,39 to 27.,,,x,Check the given units and repeat the step independently.
+s07-P126-2,26.461.,,,x,Check the given units and repeat the step independently.
+s07-P126-3,A balance of +33 dollars.,,,A,Trace the direction from the reference before signing.
+s07-P126-4,-11.5 units.,,,D,Measure the segment in positive units.
+s07-P126-5,|-18| = -18.,,,D,Measure the segment in positive units.
+s07-P126-6,The second debt is -25 dollars.,,,D,Measure the segment in positive units.
+s07-P126-7,A lower balance means less owed.,,,E,Separate order from distance.
+s07-P126-8,Zero has no opposite.,,,P,Follow the crease through zero.
+s07-P127-1,The second entry is 68.,,,x,Check the given units and repeat the step independently.
+s07-P127-2,49.612.,,,x,Check the given units and repeat the step independently.
+s07-P127-3,p > 14.5.,,,G,Test one value on each side.
+s07-P127-4,-24.5 units.,,,D,Measure the segment in positive units.
+s07-P127-5,The negative point is nearer because it is smaller.,,,E,Separate order from distance.
+s07-P127-6,It fails because it is left of the boundary.,,,G,Test one value on each side.
+s07-P127-7,A filled circle at -8.2.,,,F,Test the boundary for equality.
+s07-P127-8,p < 26.,,,G,Test one value on each side.
+s07-P127-9,Equality satisfies either rule.,,,F,Test the boundary for equality.
+s07-P127-10,Choose the left side because 27 works.,,,G,Test one value on each side.
+s07-P128-1,88 tags.,,,x,Check the given units and repeat the step independently.
+s07-P128-2,88.92.,,,x,Check the given units and repeat the step independently.
+s07-P128-3,Both candidates work.,,,x,Check the given units and repeat the step independently.
+s07-P128-4,None because there is no integer inside.,,,H,Find a fractional point in a gap.
+s07-P128-5,Include 11.2.,,,F,Test the boundary for equality.
+s07-P128-6,Right toward zero.,,,G,Test one value on each side.
+s07-P128-7,Keep only the integer dots.,,,H,Find a fractional point in a gap.
+s07-P128-8,Choose -6 as a solution.,,,G,Test one value on each side.
+s07-P128-9,No point fits between consecutive integers.,,,H,Find a fractional point in a gap.
+s07-P128-10,Consecutive integers have no other solution between them.,,,H,Find a fractional point in a gap.
+s07-P129-1,55 to 19.,,,x,Check the given units and repeat the step independently.
+s07-P129-2,264.,,,x,Check the given units and repeat the step independently.
+s07-P129-3,Begin at 18.,,,R,Check whether equality works.
+s07-P129-4,Include the endpoint.,,,F,Test the boundary for equality.
+s07-P129-5,"No whole number fits, so there is no solution.",,,H,Find a fractional point in a gap.
+s07-P129-6,Allow 17.5 tokens.,,,S,Name the possible quantities first.
+s07-P129-7,Leave -11.4 open.,,,R,Check whether equality works.
+s07-P129-8,Both graphs need only whole numbers.,,,H,Find a fractional point in a gap.
+s07-P129-9,Both must advance by whole units.,,,S,Name the possible quantities first.
+s07-P130-1,67.,,,x,Check the given units and repeat the step independently.
+s07-P130-2,905.,,,x,Check the given units and repeat the step independently.
