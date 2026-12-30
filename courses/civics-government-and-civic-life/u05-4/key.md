@@ -7,7 +7,7 @@ credit: ours
 ---
 # Private answers • Checks
 
-s05-X64. A score alone cannot confer citizenship. The usual adult needs residence and other qualifications, application approval and an oath. A qualifying child can acquire citizenship at birth.
+s05-X64. A score alone cannot confer citizenship. The usual adult needs permanent residence and good character, then applies, is interviewed, gets approval and takes the oath. A qualifying child can acquire citizenship at birth.
 
 s05-X65. Congress includes the House and Senate. Naming only the House leaves out a chamber. Even a complete answer shows knowledge alone. Residence and other conditions still matter.
 
