@@ -17,4 +17,10 @@ Comparable pure molecular liquids. Cover the last column until you predict the o
 | Cedar | 104 °C | 3 kPa |
 | Pine | 68 °C | 9 kPa |
 
-Trace the fixed condition in each heading. Which result supports your prediction?
+At equilibrium molecules escape and return at equal rates. Their vapor exerts pressure. Boiling begins when that pressure reaches outside pressure.
+
+For comparable pure liquids, stronger pulls generally mean higher boiling at equal outside pressure and lower equilibrium vapor pressure at equal temperature.
+
+Predict the lower vapor pressure. Uncover, compare both readings and fixed conditions, then revise if needed.
+
+In the vessel, neighboring molecules can pull on each other. The wall can also pull on the liquid.

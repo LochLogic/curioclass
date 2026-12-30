@@ -154,7 +154,7 @@ s01-P16-5,Salt forms separate covalent molecules.,,,E,Use only for this reasonin
 s01-P16-6,A trustworthy record holds at every oxygen supply.,,,H,Use only for this reasoning.
 s01-P16-7,A second presence signal alone gives the number.,,,x,Describe this miss without assigning a group.
 s01-P11-8,Nitrogen B disappears when the pair breaks.,,,G,Use only for a lost atom.
-s02-X17,The bead proves stronger pulls inside that liquid.,,,K,Use only for this claim. Note other gaps in words.
+s02-X17,The bead proves stronger pulls inside that liquid.,,,x,Describe the claim in words. On day 18 distinguish a neighbor pull from a pull toward the support.
 s02-X18a,Cooling leaves eight loose atoms.,,,J,Use only for this claim. Note other gaps in words.
 s02-X18b,Natural oil rules out a synthetic coating.,,,F,Use only for this claim. Note other gaps in words.
 s02-X19,Write 15.000 seconds to make the clock more precise.,,,C,Use only for this claim. Note other gaps in words.
@@ -199,7 +199,7 @@ s02-P28,Matching signs attract.,,,G,Use only for this claim. Note other gaps in 
 s02-P17-1,The patches push apart.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P17-2,One drying prediction covers all three changes.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P17-3,Only a bond within one group is marked.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P17-4,Only adding atoms can change a property.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P17-4,A new property requires extra oxygen atoms.,,,x,Check oxygen in both glucose and oxygen gas. Compare equal counts with changed connections.
 s02-P17-5,The plot proves why trial two lasted longer.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P17-6,I saw the strength of the pull.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P17-7,The sketch labels an invisible pull as a measured result.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
@@ -263,3 +263,7 @@ s02-P27-4,The two negatives attract.,,,G,Use this description only for the state
 s02-F27-5,The bend requires a broken join.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P27-6,A single encounter guarantees the same result every time.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P27-7,Name the metal without connecting a feature to a result.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P18-8,Each row on the left forms a separate group.,,,x,Follow the vertical links between rows.
+s02-P18-9,The right pairs are bonded across the row gap too.,,,x,Check for a drawn link across each gap.
+s02-P18-10,Both row cuts break four links.,,,x,Count only links actually drawn across each cut.
+s02-P18-11,I marked two pulls between liquid neighbors.,,,x,Check the endpoints. One interaction must reach the tile.

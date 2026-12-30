@@ -17,3 +17,9 @@ Teacher copy. Use the single response sheet reverse from section 1.3. Allow five
 For s02-R1 look for the same water molecules moving past close neighbors, then moving between collisions farther apart. Flag splitting into atoms as A. For s02-R2 look for human chemical processing and a proposed comparison of composition or properties. Flag rejection solely because cellulose comes from plants as F.
 
 Use ten minutes per repair. Above a third teach everyone. Otherwise invite the group while classmates trace boundaries in the two solid models.
+
+Show each comparison alone after attempts.
+
+- First solids, minute five. On the left all eight atoms connect. Separating the rows breaks four vertical links. On the right each of four pairs ends at a gap. No link crosses between rows.
+- Two cuts, minutes nine and ten. Left, cutting below row one breaks four links, cutting after column two breaks three. Choose the column cut. Right, the row cut breaks zero links and the column cut breaks three. Choose the row cut. Count only drawn links.
+- Tile, last independent minute. One pull connects neighboring liquid molecules. The other acts between the bottom layer and the tile.

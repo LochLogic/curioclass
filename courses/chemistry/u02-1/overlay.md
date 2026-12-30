@@ -25,7 +25,7 @@ Align the surface with your drawing. Trace each kind of pull in a different styl
 
 ## Trial example
 
-An invented second set lasted 20, 30 and 20 seconds.
+An invented second set lasted 20, 30 and 20 seconds. The plot shows variation. Its cause remains unknown.
 
 
 ~~~

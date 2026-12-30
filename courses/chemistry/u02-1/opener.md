@@ -12,7 +12,28 @@ Send the family note on day 17. Place the revised transfer packet, assigned resp
 
 A drop boundary tells us where liquid is visible. A proposed pull is an explanation. Keep both columns on the board. In a closed vessel escape and return can balance while molecules continue moving. Use the same temperature for vapor comparisons and the same pressure for boiling comparisons.
 
-On day 18 use key-readiness.md and the day 16 folder insert and intact cards. Reserve the final five independent minutes for comparing the two kinds of pull. Give the graph support during the reveal.
+On day 18 use the teacher readiness key, Day 16 folder insert and Intact particle cards. Show just the trial graph during Warm-up. Withhold the solved coin until everyone has marked two pulls and an uncertainty. Use the final five independent minutes to check and retry.
+
+## Paper masters
+
+Keep one reusable set per student. Use pencil and keep each set with its owner. Without fresh copies, use the same sets and notebook responses. For board use, allow five extra preparation minutes each day to mount the masters under separate covers. Reveal each part in classroom order. On day 17 include the sentence frame under the drawing prompt. For a missing insert, put the student's name and all four revision lines from the master on a notebook page beside the original responses.
+
+On day 18 mount A through C, the vessel, both solid comparisons, tile, routes and grain drawing. Keep the trial graph separate from the solved coin. Show the full Comparable liquids headings and boiling readings, hiding only the two vapor values. Reveal those after prediction. Keep each student's table, including units and uncertainties, for days 22 to 24 and 29. Save Coin sequence through day 29, both card sheets for day 19 and Resource cards through day 26.
+
+## Day 18 board
+
+Prepare these comparisons beside the inset. Students correct the flagged feature on their original work.
+
+~~~
+Two intact waters      H(partial +) ··· O(partial −)
+                       facing regions attract
+Before                 glucose + oxygen       C6 H12 O18
+After                  carbon dioxide + water C6 H12 O18
+~~~
+
+Point to carbon joined to carbon in glucose and to oxygen in O=C=O. New connections can change how molecules interact. On the trial graph follow trials 1, 2 and 3 to 20, 30 and 20 seconds. The change is visible. Its cause is unknown.
+
+Read the card prompts and check lines aloud at each release. In the last two minutes of Two cuts, show the counts for a minute, then have students correct one comparison or confirm both. Close with the grain example while students check. For home use, send just the board comparisons, including the trial graph extract, with the student's papers. Keep answers with the adult until after each attempt.
 
 ## Access and return
 

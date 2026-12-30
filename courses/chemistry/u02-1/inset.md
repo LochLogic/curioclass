@@ -12,7 +12,13 @@ Name __________________________   Date __________
 
 Trial data invented for practice.
 
-First mark a pull between + and −. Table extract in proton order within each row.
+Draw an arrow on each patch to show the electric force from the other patch.
+
+~~~
+        +                    −
+~~~
+
+Table extract in proton order within each row.
 
 
 ~~~
@@ -23,12 +29,21 @@ Water model      O (partial negative)
                H   H  (each partial positive)
 ~~~
 
-Sketch two molecules. Where could a pull act across the gap? How could rearranging the same atoms in food change a property?
-
-Three trials lasted 40, 60 and 50 seconds in order. Plot each. What varied?
+Sketch two water molecules from the inset with a possible pull across the gap.
 
 ~~~
-seconds
+Before   Food (glucose) C₆H₁₂O₆ + 6 oxygen O₂
+After    6 carbon dioxide CO₂ + 6 water H₂O
+         C ____ H ____ O ____   before
+         C ____ H ____ O ____   after
+~~~
+
+Count each atom kind before and after. How could rearranging the same food atoms change a property?
+
+Three trials lasted 40, 60 and 50 seconds in order. Plot each by trial and add the time unit. Label what varied. Does this plot tell you why the times varied? Explain.
+
+~~~
+________
 60 |   .    .    .
 50 |   .    .    .
 40 |   .    .    .

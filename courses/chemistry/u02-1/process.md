@@ -8,13 +8,22 @@ credit: ours
 
 # Resource cards
 
-Number each route from start to finish. Circle where the connections change.
+Name ______________________
+
+Number each route from start to finish.
 
 | A | B | C |
 |---|---|---|
-| Polyethylene chain …–CH₂–CH₂–… | Ethylene molecules CH₂=CH₂ | Chemical reaction links many units |
-| Grinding | Smaller pieces of wheat in flour | Wheat grains |
+| Polyethylene chain …–CH₂–CH₂–… | Ethylene molecules CH₂=CH₂ | Factory processing |
+| Grinding | Flour | Wheat grains |
 
-What evidence distinguishes the routes?
+~~~
+Before grinding       After grinding
+    _____              . · . · . ·
+   /     \             · . · · . .
+   \_____/             . · . . · ·
+~~~
+
+What changes in the connections shown in the first route? What does the grain picture establish about the second route?
 
 {tall}

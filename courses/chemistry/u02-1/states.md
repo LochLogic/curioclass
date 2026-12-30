@@ -8,6 +8,8 @@ credit: ours
 
 # Intact particle cards
 
+Name ______________________
+
 Invented for practice.
 
 
@@ -35,4 +37,28 @@ o-o-o-o       o-o   o-o
 o-o-o-o       o-o   o-o
 ~~~
 
-Trace a connected region in each. Where does one group end? Show what would have to change to separate a row. Compare your boundaries with a partner.
+Trace each connected group in both solids. Where does each group end?
+
+Mark and count the links that must break to separate the rows in each solid. Explain your counts.
+
+## Two cuts
+
+~~~
+o-o-o-o       o-o-o-o
+| | | |
+o-o-o-o       o-o-o-o
+| | | |
+o-o-o-o       o-o-o-o
+~~~
+
+On each new solid draw a cut below row one and another after column two. Mark and count the links each cut alone breaks. Which cut breaks fewer links in each solid? Justify your choices.
+
+## A drop on a tile
+
+~~~
+       o=o
+    o=o   o=o
+   =========== tile
+~~~
+
+Mark and label two different kinds of pull on the tile drawing.
