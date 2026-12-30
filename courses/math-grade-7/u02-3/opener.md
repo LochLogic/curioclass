@@ -27,7 +27,7 @@ Before the folded Tank ticket, take ten minutes for scale and rate.
 - For five minutes students work alone on Site and cart ticket as practice. Give three minutes to the site and two to the cart.
 - Give 30 seconds to check against the displayed results, 8 m by 20 m, 160 m², 13 meters per minute and d = 13t. Use 30 seconds to turn practice face down, cover results and name the folded Tank ticket. Give the full five-minute tank exit. Collect both slips together.
 
-Allow ten extra minutes to mark practice using day 25’s directions. Return both in one folder at the next opening. Keep coordinate retrieval. Use the first five independent minutes for the largest need, favoring the tank on a tie. Use day 25’s tank comparison and retry or day 26’s Scale and rate repair. Give private cues for other needs.
+Allow 15 extra minutes to mark practice using day 25’s directions. Return both in one folder at the next opening. Keep coordinate retrieval. Use the first five independent minutes for the largest need, favoring the tank on a tie. Use day 25’s tank comparison and retry or day 26’s Scale and rate repair. Give private cues for other needs.
 
 ## Pairs for the next meeting
 
