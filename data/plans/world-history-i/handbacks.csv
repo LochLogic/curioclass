@@ -314,3 +314,4 @@ from_day,to_day,what,where,minutes,error,note
 116,117,s08-X116,Warm-up,5,,"Return privately at opening. Recheck R4 independently and record closure. Repair E, L and P here only if at most one third missed R4 and hiring takes Partners."
 114,115,s08-X114,Partners,5,,"Return both privately at opening. D, interacting pressures. Only if the other need takes Warm-up (keep at 45), or sole need at or below one third on a full day."
 114,115,s08-P114,Partners,5,,"Return both privately at opening. J, attendance and choice plus cued revision on teaching, community evidence or consent. Only if the other need takes Warm-up (keep at 45), or sole need at or below one third on a full day."
+116,125,s08-X116,Groups,5,,"Second try in round 3 for E, L or P still missed on day 117. Sketch with day 116 pages covered, then check against Markets at different scales."
