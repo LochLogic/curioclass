@@ -2,7 +2,7 @@
 piece: blank
 course: math-grade-6
 unit: 7.3
-version: draft 2
+version: draft 3
 credit: ours
 ---
 # Read the shading
@@ -14,6 +14,8 @@ Use blank scrap for drawings, decisions and explanations. Try the second case be
 [[s07-P127-3]]
 
 <svg xmlns="http://www.w3.org/2000/svg" width="478" height="62" viewBox="0 0 478 62"><line x1="25.0" y1="26" x2="445.0" y2="26" stroke="#222" stroke-width="2"/><line x1="25.0" y1="17" x2="25.0" y2="35" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="12.0" y="54">12</text><line x1="77.5" y1="21" x2="77.5" y2="31" stroke="#222" stroke-width="1"/><line x1="130.0" y1="21" x2="130.0" y2="31" stroke="#222" stroke-width="1"/><line x1="182.5" y1="21" x2="182.5" y2="31" stroke="#222" stroke-width="1"/><line x1="235.0" y1="17" x2="235.0" y2="35" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="222.0" y="54">14</text><line x1="287.5" y1="21" x2="287.5" y2="31" stroke="#222" stroke-width="1"/><line x1="340.0" y1="17" x2="340.0" y2="35" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="327.0" y="54">15</text><line x1="392.5" y1="21" x2="392.5" y2="31" stroke="#222" stroke-width="1"/><line x1="445.0" y1="17" x2="445.0" y2="35" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="432.0" y="54">16</text><line x1="25.0" y1="26" x2="287.5" y2="26" stroke="#222" stroke-width="4"/><line x1="25" y1="26" x2="37" y2="18" stroke="#222" stroke-width="3"/><line x1="25" y1="26" x2="37" y2="34" stroke="#222" stroke-width="3"/><circle cx="287.5" cy="26" r="6" fill="white" stroke="black" stroke-width="2"/></svg>
+
+**Next on scrap.** [[s07-P127-13]]
 
 **No repair.** [[s07-P127-6]]
 

@@ -2,7 +2,7 @@
 piece: blank
 course: math-grade-6
 unit: 7.3
-version: draft 2
+version: draft 3
 credit: ours
 ---
 # Counts and measurements
@@ -12,6 +12,8 @@ Name __________________________   Date __________
 Use blank scrap for drawings, decisions and explanations. Try the second case before the last five minutes if time allows.
 
 [[s07-P129-3]]
+
+**Next on scrap.** [[s07-P129-13]]
 
 **No repair.** [[s07-P129-6]]
 
