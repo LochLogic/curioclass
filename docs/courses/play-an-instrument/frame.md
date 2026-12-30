@@ -12,8 +12,8 @@ Course `play-an-instrument`, grades 9 to 12, one semester. Draft frame, 2026-12-
 - **Standard.** National Core Arts Standards, 2014. Checked ids are the only claims.
 - **Standards list.** Checked in full: MU:Pr5.1.C.Ia, MU:Re7.2.C.Ia, MU:Pr5.1.C.Ic. Met in part, not claimed: MU:Pr6.1.C.Ia, MU:Re8.1.C.Ia. Every other id of these grades is listed with its reason in `data/progressions/arts-excluded.csv`.
 - **Four processes.** Creating: eight bars, unit 3. Performing: three songs, units 1 and 5. Responding: the recording studied in unit 4. Connecting: whose songs these are, units 1, 4 and 5.
-- **Unit rhythm and day kinds.** Listen and first step; practice; use it in a song; a take and a change; the showing, which is the check; a respond lesson with the second try. A live performance is scored as given, after a rehearsal with a note; a recording may stand in for it.
-- **Works and rights.** Five songs and pieces to play and four players to hear, from the United States, Mexico, England, France and Mali, before 1700 to the present, with three women, one of them living. Each fact names the page it was checked on, opened 2026-12-29. Every track has a pulse to see and its words on screen; a commercial recording is linked, never copied. Every song is arranged for guitar, ukulele and keyboard at an easy and a fuller level.
+- **Unit rhythm and day kinds.** Listen and first step; practice; use it in a song; a take and a change; the showing, which is the check; a second try. A live performance is scored as given, after a rehearsal with a note; a recording may stand in for it.
+- **Works and rights.** Five songs and pieces to play and four players to hear, from the United States, Mexico, England, France and Mali, before 1700 to the present, with three women, one of them living. Every track has a pulse to see and its words on screen; a commercial recording is linked, never copied. Every song is arranged for guitar, ukulele and keyboard at an easy and a fuller level.
 - **Cost and the free path.** One instrument each, or one between two at the least, with a tuner for every four, spare strings and a click. No free path, and the course page says so first. Two sharing trade every five minutes.
 - **Paper path and devices.** The paper path is charts, photographs of the hands, the log and the week's plan. One device for every four students records takes.
 - **Safety read.** Every unit. Short sittings with breaks; tingling or numbness means stop, and lasting pain means a doctor. Headphones low enough to hear someone speak.
@@ -64,6 +64,6 @@ Units 1 and 4 sit beside United States history.
 
 ## For the lead
 
-- **Unit 5 is over 25 days.** One lead step fills it, and a step may sit in only one unit, so it cannot be split. The frame adds a mid-unit assessment.
+- **Unit 5 is over 25 days.** One lead step fills it, and a step may sit in only one unit, so it cannot be split.
 - **"Cielito Lindo"** is clear in the United States only: Mendoza died in 1957, and Mexican terms are long. "La Golondrina" (Narciso Serradell, 1862; IMSLP, opened 2026-12-29) is the spare for use elsewhere.
 - **Arrangements.** Five pieces, three instruments, two levels: about 30 to make and test before recording.

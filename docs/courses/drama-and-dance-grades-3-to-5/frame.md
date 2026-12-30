@@ -12,10 +12,10 @@ Course `drama-and-dance-grades-3-to-5`, optional units for grades 3 to 5, in tim
 - **Standard.** National Core Arts Standards, 2014, theater and dance, met in part only. These units claim no id as checked.
 - **Standards list.** Checked in full: none. Met in part, not claimed: DA:Cn11.1.5a, DA:Cr2.1.5b, DA:Cr3.1.5a, DA:Pr4.1.5c, DA:Pr5.1.5a, DA:Pr5.1.5b, DA:Pr5.1.5c, DA:Re7.1.5a, DA:Re8.1.5a, TH:Cr1.1.5c, TH:Cr2.1.5a, TH:Cr2.1.5b, TH:Cr3.1.5a, TH:Cr3.1.5b, TH:Pr4.1.5a, TH:Pr4.1.5b, TH:Pr6.1.5a, TH:Re7.1.5a, TH:Re9.1.5a. Every other id of these grades is listed with its reason in `data/progressions/arts-excluded.csv`.
 - **Four processes.** Creating in units 1, 2, 4 and 6; performing in units 1, 3, 5 and 7; responding in units 2, 3 and 8; connecting in unit 7.
-- **Unit rhythm and day kinds.** Six lessons each: a strong work, a first step and the safe start; practice; making; critique and one change; the showing, which is the check; a respond lesson with the second try.
-- **Works and rights.** Nine works and tales, from 1865 to now, from England, West Africa, New Zealand and the United States. Two are by women, and one maker is living. Tales are told in the teacher's own words.
+- **Unit rhythm and day kinds.** Six lessons each: a strong work, a first step and the safe start; practice; making; critique and one change; the showing, which is the check; a second try.
+- **Works and rights.** Nine works and tales, from 1865 to now, from England, West Africa, New Zealand and the United States. Two are by women; one maker is living.
 - **Cost and the free path.** Nothing to buy. A scarf, paper, chalk or tape spots, and a clear floor.
-- **Paper path and devices.** The paper path is the whole set except the recordings, which need one screen for a few minutes. Nothing here needs filming, and nobody is filmed without the family's yes.
+- **Paper path and devices.** The paper path is the whole set except the recordings, which need one screen for a few minutes. Nobody is filmed without the family's yes.
 - **To have ready.** Tales on one page each (units 1 and 4); one short script in large print, audio and symbols, given a day ahead (unit 3); idea cards (units 2 and 6); the recordings and pictures named in the units, with one clip kept back for unit 8's check: under a minute of Companhia Urbana de Dança, Na Pista, Brazil, 2012, at Jacob's Pillow Dance Interactive (opened 2026-12-29).
 - **Safety read.** Every unit. The adult stands where every child can be seen. Anyone may pass or watch without a reason. The floor rule in the page limits holds in every dance unit.
 - **Sensitivity reads.** Every unit gets the fresh-agent read. Each unit's last column names what it studies first.
@@ -59,4 +59,3 @@ The row for `th-35-scene-from-a-page` leans on English language arts, grade 3, R
 ## For the lead
 
 - Unit 7: watch the Galopede video first; its page refused our check. It shows one or two dancers; the guide has the steps for lines.
-- Jacob's Pillow terms (opened 2026-12-29) allow linking, not copying, and do not mention classes.

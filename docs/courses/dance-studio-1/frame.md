@@ -19,7 +19,7 @@ Course `dance-studio-1`, grades 6 to 8, the first dance studio. Draft frame, 202
 - **Safety read.** Every unit. A clear, dry floor; no running or jumping on concrete or tile, or on wood laid over either, where steps and seated movement are fine. Bare feet or non-slip shoes, never socks. No touch is the starting point, and a no needs no reason. Each dancer stays on their own weight: no lifts, leaning, pulling or holding someone up. Effort is warm and tired; sharp, pinching or joint pain means stop, and nobody dances through it. Every move has a low version and a seated version, offered first and never as the lesser one. No drops, tumbling or spinning until dizzy.
 - **Sensitivity reads.** Every unit gets the fresh-agent read. Each unit's last column names what it studies first.
 - **One child at home.** `da-s1-note-and-change`: A parent, or the student watching a private recording, gives the notes. The showing is to family, and a parent dances the partner's part in unit 5.
-- **A student who joins late.** Joins the warm-up the same day beside a steady dancer. In unit 3 the student learns the first eight counts only; in unit 5 they build from their own improvising, which needs no earlier unit. Each step's row gives its common problem and other ways to show it.
+- **A student who joins late.** Joins the warm-up the same day beside a steady dancer. In unit 3 the student learns the first eight counts only; in unit 5 they build from their own improvising, which needs no earlier unit.
 
 ## Seams
 

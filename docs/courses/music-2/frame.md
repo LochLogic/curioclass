@@ -12,14 +12,14 @@ Course `music-2`, grades 9 to 12, a second course in music. Draft frame, 2026-12
 - **Standard.** National Core Arts Standards, 2014, music, composition and theory, the second high school level, with performing ids for the program and the rehearsal. The ensemble strand is not claimed. Checked ids are the only claims.
 - **Standards list.** Checked in full: MU:Cr3.2.C.IIa, MU:Pr6.1.C.IIb, MU:Pr5.1.C.IIa. Met in part, not claimed: MU:Cn11.0.C.IIa, MU:Cr3.2.C.IIb, MU:Pr5.1.C.IIc, MU:Pr6.1.C.IIa, MU:Re7.2.C.IIa, MU:Re8.1.C.Ia. Every other id of these grades is listed with its reason in `data/progressions/arts-excluded.csv`.
 - **Four processes.** Creating: the arrangement, unit 4. Performing: the program or recording, unit 5. Responding: the recording explained in unit 1. Connecting: the influence statement, unit 2, and the closing note on people and place, unit 5.
-- **Unit rhythm and day kinds.** Hear it before it is named; short practice; use it on a real song; a run, a listener and a change; the showing, which is the check; a respond lesson with the second try.
+- **Unit rhythm and day kinds.** Hear it before it is named; short practice; use it on a real song; a run, a listener and a change; the showing, which is the check; a second try.
 - **The second person.** From unit 3 on each group has one outside listener. They answer three questions: what did you hear most, where did you get lost, what would you cut?
-- **Works and rights.** Nine, 1799 to 2004, from the United States, Scotland and Spain; three makers are living. Songs to perform are in the public domain in the United States; others are heard on a lawful service and never copied.
+- **Works and rights.** Nine, 1799 to 2004, from the United States, Scotland and Spain; three makers are living. Songs to perform are in the public domain in the United States; others are heard lawfully and never copied.
 - **Cost and the free path.** What the players have, or a device with free music software and headphones for every two students who arrange in layers.
-- **Paper path and devices.** The paper path covers charts, chord numbers, practice maps, lead sheets, part plans and the program. A player or a device must still sound every lead sheet and arrangement.
+- **Paper path and devices.** The paper path covers charts, chord numbers, practice maps, lead sheets, part plans and the program. Every lead sheet and arrangement must still be sounded.
 - **Safety read.** Every unit. Groups rehearse in the room or just outside its open door, where the adult sees them; any other place has its own adult, and an adult is in the room for every rehearsal. Low headphones; rest. A student's playing, voice or face is recorded only with their own yes and the family's; a software version always serves.
 - **Sensitivity reads.** Every unit gets the fresh-agent read.
-- **One child at home.** For `mu-h2-arrange`, arranges for own recorded layers, or for family who play. For `mu-h2-plan-a-program`, plans a recording, or a small program at home for invited listeners. For `mu-h2-run-rehearsal`, prepares a recorded or software version and decides what is ready and what to cut; running a rehearsal with others is not claimed.
+- **One child at home.** For `mu-h2-arrange`, arranges for own recorded layers, or for family who play. For `mu-h2-plan-a-program`, plans a recording, or a small program at home for invited listeners. For `mu-h2-run-rehearsal`, prepares a recorded or software version and decides what is ready and what to cut; running a rehearsal is not claimed.
 - **A student who joins late.** Chords by number in one key first; arranges one verse for three parts; takes one role in a program team; leads ten minutes of rehearsal.
 
 ## Seams
@@ -66,4 +66,4 @@ None in the rows.
 ## For the lead
 
 - **Supplied list.** Everything under "To record"; for the checks, an eight-bar song, a faulty lead sheet, a verse with four player cards, a one-page piece and a credit list with gaps.
-- **Works.** Listen to "Choro Dancado" and write down who enters when; an adult still reads the words and cover of "Some of These Days".
+- **Works.** Listen to "Choro Dancado" and write down who enters when.

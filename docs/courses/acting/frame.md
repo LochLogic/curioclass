@@ -12,14 +12,14 @@ Course `acting`, grades 9 to 12, a first course in theater. Draft frame, 2026-12
 - **Standard.** National Core Arts Standards, 2014, theater, the first high school level. Checked ids are the only claims.
 - **Standards list.** Checked in full: TH:Pr4.1.Ib, TH:Cr1.1.Ic, TH:Pr4.1.Ia, TH:Re7.1.Ia, TH:Cr3.1.Ib, TH:Pr6.1.Ia. Met in part, not claimed: TH:Re9.1.Ia. Every other id of these grades is listed with its reason in `data/progressions/arts-excluded.csv`.
 - **Four processes.** Creating: the scene in unit 4. Performing: the two-person scene in unit 6. Responding: the audience guide in unit 5. Connecting: one line in the unit 5 guide on what the film could mean to an audience here; marked, no id claimed.
-- **Unit rhythm and day kinds.** Strong work and first step; practice; making; critique and revision; the showing, which is the check; a respond lesson with the second try.
-- **Works and rights.** Eleven works and forms, the 1400s to 2006, from Japan, England, Ireland, Norway and the United States. Four are by women, and one maker is living. Scenes played are public domain or written by students.
+- **Unit rhythm and day kinds.** Strong work and first step; practice; making; critique and revision; the showing, which is the check; a second try.
+- **Works and rights.** Eleven works and forms, the 1400s to 2006, from Japan, England, Ireland, Norway and the United States. Four are by women; one maker is living. Scenes played are public domain or student-written.
 - **Cost and the free path.** Nothing to buy, and no fee for any scene played.
-- **Paper path and devices.** The paper path is the whole course except the film in unit 5 and the camera lessons in unit 7. Without a screen, unit 5 answers a live performance; without a camera, unit 7 plays to one person an arm's length away.
+- **Paper path and devices.** The paper path is the whole course except the film in unit 5 and the camera lessons in unit 7. Without a screen, unit 5 answers a live performance; without a camera, unit 7 plays to one person close by.
 - **To have ready.** The plays' pages, the film and the Weber (unit 7); for the checks, a new one-page scene, a new half page and a two-minute recorded scene.
 - **Safety read.** Every unit. What a script asks for beyond the limits above is told, cut or happens offstage. Voices stop at the first scratch or soreness. The adult can see every group and knows whom to call if a student is upset.
 - **Sensitivity reads.** Every unit gets the fresh-agent read.
-- **One child at home.** `th-h1-safe-rehearsal`: Practices asking, a stop word and leaving the role with an adult. Agreeing limits with other actors is not claimed. `th-h1-sustain-a-character`: Uses a monologue, or a scene with an adult or a recording as the partner. `th-h1-play-the-facts`: An adult reads the other part, or a recording leaves gaps. `th-h1-write-a-scene`: An adult or a computer voice reads the scene aloud. The showing is to family.
+- **One child at home.** `th-h1-safe-rehearsal`: Practices asking, a stop word and leaving the role with an adult. Agreeing limits with other actors is not claimed. `th-h1-sustain-a-character`: Uses a monologue, or a scene with an adult or a recording as the partner. `th-h1-play-the-facts`: An adult reads the other part, or a recording leaves gaps. `th-h1-write-a-scene`: An adult or a computer voice reads the scene aloud.
 - **A student who joins late.** Before unit 6: the agreement on day one, then units 2 and 3 with a partner who reads. Later: a monologue in place of the scene.
 
 ## Seams
@@ -69,4 +69,3 @@ The rows lean on English language arts, grades 9 and 10: `th-h1-play-the-facts` 
 ## For the lead
 
 - Unit 6: the Nawanai page does not mention subtitles.
-- Unit 7: time each monologue aloud.
