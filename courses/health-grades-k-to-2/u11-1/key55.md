@@ -37,7 +37,7 @@ Keep a private roster with one column for each number, plus Heard and Retry. Cop
 
 | Row | Ask aloud | Look for |
 |---|---|---|
-| 9 | [[sC-E55i]] | Any doable goal here involving water, rest, washing, kindness, asking for help, time outside or a screen break. Allow an appropriate later time for sleep. Shown. I will drink water at break. Not yet seen. I will be healthy. |
+| 9 | [[sC-E55i]] | Any doable goal here involving water, rest, washing, kindness, asking for help, time outside or a screen break. Another healthy goal she could do there counts too, such as stretching. Allow an appropriate later time for sleep. Shown. I will drink water at break. Not yet seen. I will be healthy. |
 | 10 | [[sC-E55j]] | A plausible benefit of the actual action. Credit a clear link even with an incomplete frame. Shown. It could ease thirst. Not yet seen. The fountain is silver. |
 | 11 | [[sC-E55k]] | Someone Faye can reach for that goal. Accept a role alone. Shown. The club teacher. Not yet seen. The singer who’s away all week. |
 | 12 | [[sC-E55l]] | A useful contribution to the chosen plan. Do not charge an access miss twice. Shown. Remind Faye at break. Not yet seen. Count the patterns. |
