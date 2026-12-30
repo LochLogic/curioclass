@@ -9,7 +9,7 @@ credit: Curio Class
 
 Ask who passes on knowledge and makes decisions today. Separate sites, periods and issuers. Withdraw models on 75 and all aids on 76. On 76 students read one private cue on the day 75 slip and one on the claim in the first minute, then put both away. Every harbor miss is retaught in round one on 77. Lay the response sheet beside the source sheet. Supervise remaining makeup time privately before feedback. Preserve fifty minutes on both calendars for 76 and 77.
 
-Marking takes ten 63-minute blocks, three papers each. Start 77 only when it is done. Check all 69 cells closely, especially causes and limits. Allow 17 minutes 15 seconds plus 3 minutes 45 seconds for cues per paper, 630 minutes total. Keep original marks. On 77 reserve the last five minutes for independent retries behind standing folders, first answers face up outside. Allow 30 × 8 = 240 seconds for visits, 29 between desks and 31 for closing.
+Marking takes twelve 30-minute blocks. Start 77 only when it is done. If it runs late, teach day 78 first. Check all 69 cells closely, especially causes and limits. Allow 12 minutes a paper, 360 minutes total. Keep original marks. On 77 reserve the last five minutes for independent retries behind standing folders, first answers face up outside. Allow 30 × 8 = 240 seconds for visits, 29 between desks and 31 for closing.
 
 Label invented tasks as made up. Use only the printed text about communities. No personal questions, reenactments, restricted knowledge, designs, people pictures or remains. Anyone may pass in public talk. Offer neutral reading, raised lines, large print or a scribe. An adult may question practice at home.
 
