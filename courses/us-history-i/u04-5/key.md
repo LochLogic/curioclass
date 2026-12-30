@@ -182,7 +182,7 @@ Accept equivalent evidence. Error V shows this response: A biography alone settl
 
 ## Day 71 route marks
 
-On the private return write one move title and its paragraph. Use the saved day 52 grid and shop note, day 53 strikes, day 57 cultivation schematic, day 54 arrivals, day 58 table and timelines, day 59 insurance paragraph or day 62 learning passages as indicated. Read the route numbers as printed order. Use the following guide to check the marked comparison.
+On the private return write one move title and its paragraph. Use the saved day 52 grid and shop note, day 53 strikes, day 57 cultivation schematic, day 54 arrivals, day 58 table and timelines, day 59 insurance paragraph or day 62 learning passages as indicated. Use the following guide to check the marked comparison.
 
 * Industry. A Access, a bypassed shop lacks direct service. AC Input, a missing gear stalls weaving. Z Link, the shop shapes a mill shaft. L Field, people pick before the gin cleans. M Profit, wages confer no right to reinvest profits. W Action, women struck against a proposed wage cut.
 * Regions. C Exception, Haiti broke with slavery. D Purchase, enslaved labor supplied Lowell. I Ban, domestic sales continued after 1808. E Migration, Irish hunger or German political flight. N Policy, the slaveholder held coverage on Charles. Seek beneficiary terms and a separate record of any payment.
