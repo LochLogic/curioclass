@@ -15,4 +15,4 @@ Inspection entry
 
 Newspaper clipping
 
-“Across town a mob smashed the shutters of Chinese shopkeepers and drove them from the street.”
+“A mob singled out shops run by Chinese owners, spared neighboring shops run by others, smashed shutters and drove the Chinese owners away.”
