@@ -9,7 +9,7 @@ credit: ours
 
 Name __________________________   Date __________
 
-**Without a repair.** [[s07-P121-5]] Check by folding, then continue.
+**Without a repair.** [[s07-P121-5]] Fold to check, or trace zero and equal spans on thin scrap. Flip the tracing left to right about zero. Continue.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="478" height="62" viewBox="0 0 478 62"><line x1="25.0" y1="26" x2="445.0" y2="26" stroke="#222" stroke-width="2"/><line x1="25.0" y1="21" x2="25.0" y2="31" stroke="#222" stroke-width="1"/><line x1="95.0" y1="21" x2="95.0" y2="31" stroke="#222" stroke-width="1"/><line x1="165.0" y1="21" x2="165.0" y2="31" stroke="#222" stroke-width="1"/><line x1="235.0" y1="17" x2="235.0" y2="35" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="222.0" y="54">0</text><line x1="305.0" y1="17" x2="305.0" y2="35" stroke="#222" stroke-width="1"/><text font-family="Helvetica" font-size="16" x="292.0" y="54">1</text><line x1="375.0" y1="21" x2="375.0" y2="31" stroke="#222" stroke-width="1"/><line x1="445.0" y1="21" x2="445.0" y2="31" stroke="#222" stroke-width="1"/></svg>
 

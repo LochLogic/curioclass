@@ -15,7 +15,7 @@ Start at +7.4. [[s07-P122-4]]
 
 _________________________________________________________
 
-Mark every integer from -3 to 3 at equal steps on scrap. [[s07-P122-5]]
+Label equal steps from -3 to 3 by ones. For a tracing, copy the marks on thin scrap. [[s07-P122-5]]
 
 _________________________________________________________
 
