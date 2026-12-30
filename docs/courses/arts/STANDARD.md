@@ -216,7 +216,8 @@ course. A cost is never first met inside a lesson.
 | Music, every grade | It needs its recordings, or a person who knows the songs. A room that never has pitch (no recording, singer or pitched instrument) does not teach the melody units, and their steps and ids are not claimed. Rhythm alone is never offered in place of the course |
 | Music grade 3 | Bars, a keyboard, or sung and signed notes with a paper keyboard |
 | Music grades 4 and 5 | One instrument for each child, ukulele by default; one between two at the least. With none, singing, rhythm and composing stand, and playing and chord steps are not claimed |
-| Music Studios, Play an Instrument | An instrument for each student, or one between two. No fallback |
+| Music Studios | An instrument for each student, or one between two. No fallback for a whole class. One student without one can still join, and each frame names the steps that student cannot earn |
+| Play an Instrument | An instrument for each student, or one between two. No fallback |
 | Music Production | Device, software, headphones. No fallback |
 | Media units and media courses | A camera or device for each group. The frame says which steps its paper path reaches and which it does not |
 

@@ -97,10 +97,10 @@ Each grade assumes the leads and checks of the grade before. Singing is in every
 - **Purpose:** Begin one instrument: one chord, then two with a pause allowed. Hold a part in a round. Learn who made a piece and where it lives.
 - **Ends at (lead steps):** `mu-g4-ukulele-start`, `mu-g4-round`, `mu-g4-who-keeps-it`
 - **Checks:** `mu-g4-improvise`, `mu-g4-read-charts`
-- **Fit:** Fits because rhythm adds nothing new. Improvising four beats over one held chord and reading a chord chart are checked inside the instrument minutes. A child in band or strings plays the tune or bass part written for their instrument; that version is in `other_ways`. **The wind and string parts are not written yet.**
+- **Fit:** Fits because rhythm adds nothing new. Improvising four beats over one held chord and reading a chord chart are checked inside the instrument minutes. F and C7, the two chords of grade 5, are practiced a few minutes a week in units 3 and 4 and not checked. A child in band or strings plays the tune or bass part written for their instrument; that version is in `other_ways`. **The wind and string parts are not written yet.**
 - **Short year:** 24 lessons. Leads `mu-g4-ukulele-start`, `mu-g4-round`, `mu-g4-who-keeps-it`; checks `mu-g4-improvise`, `mu-g4-read-charts`. All kept in 24 lessons; the second chord is reached later in the year.
-- **Assumes:** Grade 3 held pattern. One ukulele each, or one between two at the least (bars, recorder or keyboard as swaps).
-- **Leaves out:** New rhythm, syncopation, composing with chords, a third chord, fluent staff reading.
+- **Assumes:** Grade 3 held pattern. One ukulele each, or one between two at the least (bars or keyboard as swaps; a recorder serves only for the staff tune, never for chords).
+- **Leaves out:** New rhythm, syncopation, composing with chords, songs with a third chord, fluent staff reading.
 - **One child at home:** `mu-g4-round`: Sings one part of the round against a recording or a parent. Holding it in a group is not claimed. `mu-g4-improvise`: A recording or a parent holds the chord.
 - **Page limits:** `mu-g4-ukulele-start`: The page and film show the hold. They cannot see a bent wrist or a wrong finger, so a person has to look. `mu-g4-round`: A recording can give each part, but it cannot hear who has drifted from the tune. Someone in the room has to listen.
 
@@ -114,7 +114,7 @@ Each grade assumes the leads and checks of the grade before. Singing is in every
 - **Checks:** `mu-g5-partner-songs`, `mu-g5-one-change`
 - **Fit:** Two chords; a third if ready. If the year runs over, the third chord is the first thing to become a check. Singing does not give way: partner songs are checked, and harmony is not claimed. Critique is checked once: two criteria, one change, before and after.
 - **Short year:** 24 lessons. Leads `mu-g5-write-song`, `mu-g5-judge`; checks `mu-g5-chord-changes`, `mu-g5-partner-songs`, `mu-g5-one-change`. The third chord becomes a check; two chords stay.
-- **Assumes:** Grade 4 two chords. A newcomer starts on one chord and the bass note.
+- **Assumes:** Grade 4 two chords with a pause, and F and C7 met in practice. A newcomer starts on one chord and the bass note.
 - **Leaves out:** Dotted, syncopated and six-eight rhythm; verse and chorus form; a fourth chord; a claimed harmony part; staff notes beyond the five of grade 4.
 - **One child at home:** `mu-g5-partner-songs`: Sings one song while a recording or a parent sings the other.
 - **Page limits:** `mu-g5-chord-changes`: The page and film show the hold. They cannot see a bent wrist or a wrong finger, so a person has to look. `mu-g5-write-song`: A page cannot hear whether a melody and its chords clash. A player or software has to sound them together. `mu-g5-partner-songs`: A recording can give each part, but it cannot hear who has drifted from the tune. Someone in the room has to listen.
@@ -203,7 +203,7 @@ Each grade assumes the leads and checks of the grade before. The media steps (st
 - **Course id:** `visual-art-grade-5`
 - **Stage:** 5. 32 lessons, about 8 of them the media arts unit.
 - **Page test:** Level 2, full course with stated limits. A page can show common errors, but it cannot set this drawing beside its subject and say where it is off; a second person has to look. Likeness is not graded by the page.
-- **Purpose:** Check sizes by comparing parts, plan and keep to a set of colors, tell liking from judging, and plan a short sequence a stranger can follow.
+- **Purpose:** Check sizes by comparing parts and finish in three grays, plan and keep to a set of colors, tell liking from judging, and plan a short sequence a stranger can follow.
 - **Ends at (lead steps):** `va-g5-proportion`, `va-g5-color-plan`, `va-g5-two-readings`, `ma-g5-planned-sequence`, `ma-g5-who-is-it-for`
 - **Checks:** `va-g5-return-and-change`, `ma-g5-one-note-one-change`
 - **Fit:** Fits. Critique is checked once in art and once in media: two criteria, one change, before and after. An expressive route counts equally with a realistic one.
@@ -327,8 +327,8 @@ Studio 1 is the way in and assumes nothing. Outside music, Studios 2 and 3 come 
 - **Ends at (lead steps):** `mu-s1-groove`, `mu-s1-play-a-part`, `mu-s1-build-a-piece`, `mu-s1-map-a-song`
 - **Checks:** `mu-s1-sing-range`, `mu-s1-read-chart`, `mu-s1-improvise`, `mu-s1-rehearse`, `mu-s1-trace-and-credit`
 - **Fit:** Four leads and five checks. Four checks happen inside a lead: plain rhythm notes and the chart (`mu-s1-read-chart`) inside the groove and the group song; improvising (`mu-s1-improvise`) over the class groove; the rehearsal with one change (`mu-s1-rehearse`) inside the group song; tracing a song (`mu-s1-trace-and-credit`) on the song that is mapped. Singing in today's range (`mu-s1-sing-range`) cannot sit inside a lead, because it is done in private or in a small group by choice; it takes two lessons of its own from the layered piece. If the studio runs over, the layered piece (`mu-s1-build-a-piece`) becomes a check.
-- **From grade 5:** A grade 5 graduate takes the harder part (three chords, or the tune) and starts at the three-layer groove and the layered piece, which are new. Reading starts at the chart, not at the note values.
-- **Assumes:** Nothing. An ensemble student may play their own instrument; each wind and string instrument needs its own written part, and a student without one plays the class instrument.
+- **From grade 5:** Grade 5 checks two chords changed without stopping the strum; a third is only for those who were ready. A graduate starts on the two-chord part, adds the third chord if ready, or takes the tune. The three-layer groove and the layered piece are new. Reading starts at the chart, not at the note values.
+- **Assumes:** Nothing. An ensemble student may play their own instrument; each wind and string instrument needs its own written part, and a student without one plays the class instrument. A class needs an instrument for each student, or one between two. One student with none can earn every step but two with voice, body rhythm or a homemade beat; `mu-s1-play-a-part` and `mu-s1-read-chart` also need a free on-screen keyboard on a shared device.
 - **Leaves out:** Wind and bowed tone, band and orchestra technique, harmony singing.
 - **One child at home:** `mu-s1-groove`: Records one layer, then plays the next against it. `mu-s1-play-a-part`: Plays own part with a recording of the other parts. `mu-s1-sing-range`: Sings in private or records it. `mu-s1-improvise`: Improvises over a recorded groove. `mu-s1-rehearse`: Rehearses alone with a recording and gets one outside listener. Working in a group with a job is not claimed.
 - **Page limits:** `mu-s1-play-a-part`: The page and film show the hold. They cannot see a bent wrist or a wrong finger, so a person has to look. We do not teach wind or bowed tone. `mu-s1-sing-range`: A page cannot hear strain. Pain or hoarseness that lasts goes to an adult and a health professional.
@@ -343,7 +343,7 @@ Studio 1 is the way in and assumes nothing. Outside music, Studios 2 and 3 come 
 - **Checks:** `mu-s2-backing-line`
 - **Fit:** Four making leads, the limit. How a style changed takes the listening slot. A sung backing line is the check that keeps singing alive. Sixteenth notes are not here.
 - **New here in grade 7 or 8:** Opening unit: 8 lessons, counted in the 40. It teaches the Studio 1 groove part, one chord or the bass note, and the plain rhythm notes. A newcomer plays the first-year part for the whole course and is credited with the Studio entry steps they show, not with Studio 2 steps that rest on them.
-- **Assumes:** Music Studio 1.
+- **Assumes:** Music Studio 1. A class needs an instrument for each student, or one between two. One student with none cannot earn `mu-s2-strum-and-chord`, and needs a free on-screen keyboard on a shared device for `mu-s2-write-it-down`.
 - **Leaves out:** Music in six, melody over three or four chords, sixteenth notes.
 - **One child at home:** `mu-s2-write-it-down`: A parent, a friend or the software plays what was written. `mu-s2-backing-line`: Sings the backing line with a recorded tune.
 - **Page limits:** `mu-s2-syncopation`: A page cannot hear whether this rhythm was played right. Compare it with the recording, by ear or on a visual track. `mu-s2-strum-and-chord`: The page and film show the hold. They cannot see a bent wrist or a wrong finger, so a person has to look. `mu-s2-backing-line`: A page cannot hear strain or tell whether a changing voice still fits its part. Ask the singer and check again.
@@ -358,7 +358,7 @@ Studio 1 is the way in and assumes nothing. Outside music, Studios 2 and 3 come 
 - **Checks:** `mu-s3-sixteenths`
 - **Fit:** Fits. Sixteenth notes (`mu-s3-sixteenths`) are a check that leans only on the Studio 1 rhythm notes, taught inside the music in six.
 - **New here in grade 7 or 8:** Opening unit: 8 lessons, counted in the 40. As Studio 2, it teaches the groove part, one chord or the bass note and the plain rhythm notes. A newcomer is credited with Studio entry steps, and with `mu-s3-sixteenths` and `mu-s3-back-an-opinion` only once their bases are checked.
-- **Assumes:** Music Studio 2.
+- **Assumes:** Music Studio 2. A class needs an instrument for each student, or one between two. One student with none cannot earn `mu-s3-tune-and-chords` or `mu-s3-write-melody`, which rest on the Studio 2 strum and chord.
 - **Leaves out:** Full songs with a bridge as a claimed step, film scoring, harmony singing.
 - **One child at home:** `mu-s3-tune-and-chords`: Records one part, plays the other with it, then swaps. `mu-s3-write-melody`: Asks two listeners outside the lesson, or listens again after a week.
 - **Page limits:** `mu-s3-tune-and-chords`: The page and film show the hold. They cannot see a bent wrist or a wrong finger, so a person has to look. `mu-s3-write-melody`: A page cannot hear whether a melody and its chords clash. A player or software has to sound them together. `mu-s3-sixteenths`: A page cannot hear whether this rhythm was played right. Compare it with the recording, by ear or on a visual track.
@@ -401,7 +401,7 @@ Studio 1 is the way in and assumes nothing. Outside music, Studios 2 and 3 come 
 - **Purpose:** Combined materials that carry an idea, a question followed through several tries, how art answered a time or place, and a two-layer print.
 - **Ends at (lead steps):** `va-s3-build`, `va-s3-question`, `va-s3-art-answers`
 - **Checks:** `va-s3-print`
-- **Fit:** Fits. Printing is checked once here, inside the design unit. How art answered a time or place takes the looking slot.
+- **Fit:** Fits. Printing is checked once here, inside the unit where students print a reply to their own time. How art answered a time or place takes the looking slot.
 - **New here in grade 7 or 8:** Opening unit: 7 lessons, counted in the 40. No safety step beyond tool rules. It teaches every Studio 1 step these leads rest on: `va-s1-build`, `va-s1-sketchbook`, `va-s1-images-persuade`, `va-s1-look`.
 - **Assumes:** Art Studio 1, or the opening unit.
 - **Leaves out:** Community knowledge that is not ours to teach; blades; kilns.
@@ -508,7 +508,7 @@ Studio 1 is the way in and assumes nothing. Outside music, Studios 2 and 3 come 
 - **Checks:** `ma-s1-finish-by-a-date`, `ma-s1-speed-from-spacing`, `ma-s1-ask-who-knows`, `ma-s1-note-and-change`
 - **Fit:** Full: four making leads, a reading lead and four checks. If it runs over, recorded speech (`ma-s1-clear-layered-sound`) becomes a check; it cannot be dropped. Graphic design has no media step; the design line is led in the Art Studios.
 - **From grade 5:** A grade 5 graduate starts at camera control (`ma-s1-control-the-camera`) and cutting one action (`ma-s1-one-action-many-shots`). On fairness they start at asking someone who knows the subject (`ma-s1-ask-who-knows`). `ma-s1-permission-and-privacy` is taught to everyone, first.
-- **Assumes:** Nothing. One shared device; planning, reading and flip books need none.
+- **Assumes:** Nothing. One device for each group of four; one alone serves a home or about eight students. Planning, reading and flip books need none.
 - **Leaves out:** Graphic design as a claimed step, filming in public, posting, stunts and weapon props.
 - **One child at home:** `ma-s1-ask-who-knows`: Asks a family member or neighbor who knows the subject. `ma-s1-note-and-change`: A family member gives the notes on the two points.
 - **Page limits:** `ma-s1-permission-and-privacy`: The school's own rules and the law where it is decide permission. A page cannot. `ma-s1-control-the-camera`: Steps on a page go out of date for each device. A person must know the school's own cameras. `ma-s1-clear-layered-sound`: Needs real sound examples; a description of echo or wind does not teach it.
@@ -590,7 +590,7 @@ Every first course stands alone for a beginner. Opening steps are entry steps th
 - **Lessons (of 80):** opening and entry steps 28; further or second-level leads 46; showing and second tries 6.
 - **Fit:** One further lead with room to do it twice.
 - **If you have had another course in this art:** After Art 1 or another art course, skip the critique and own-idea lessons (about 12) and take a second brief for a different user, toward `va-h2-self-direct`.
-- **Assumes:** Nothing. Real people to give the brief and try the drafts.
+- **Assumes:** Nothing. Two or three clients for the class each time, and testers. Another class or a written brief can stand in.
 - **Leaves out:** Paid software, motion graphics, coding.
 - **One child at home:** `va-h1-design-end`: Finds two or three testers outside the lesson. `va-h1-design`: Takes the brief from someone at home or a local group. `va-h1-look`: Writes the critique, then compares it with a printed or recorded one.
 - **Page limits:** `va-h1-design-end`: A page cannot be the client or the user. The class has to find real people to give the brief and try the drafts.
@@ -789,7 +789,7 @@ Every first course stands alone for a beginner. Opening steps are entry steps th
 
 ## Grades 9 to 12: second courses, one an art (80 lessons; Choreography 40)
 
-A second course starts where the first courses end. Its door names one first course in the art; in art, music, theater and media a Studio 3 graduate may also enter, and in dance takes Making Dances first. Its opening teaches, with counted lessons, the entry steps a student may lack. Every second course needs an outside person to respond to the work; that person needs no training, so it is a condition of these courses and not the reason for their level. Choreography is 40 lessons; the others are 80. The Portfolio Year aims at these steps.
+A second course starts where the first courses end. Its door names one first course in the art; in art, music and media a Studio 3 graduate may also enter. In theater a Studio 3 graduate takes Acting or Putting On a Show first, and in dance Making Dances. Its opening teaches, with counted lessons, the entry steps a student may lack. Every second course needs an outside person to respond to the work; that person needs no training, so it is a condition of these courses and not the reason for their level. Choreography is 40 lessons; the others are 80. The Portfolio Year aims at these steps.
 
 ### Art 2: A Body of Work
 
@@ -802,7 +802,7 @@ A second course starts where the first courses end. Its door names one first cou
 - **Lessons (of 80):** opening and entry steps 12; further or second-level leads 62; showing and second tries 6.
 - **Fit:** Two making leads and two responding leads in about 62 lessons. Art 1 is the sure way in: it teaches all three opening steps. A student from Drawing and Painting needs own ideas (`va-h1-ideas`); a student from Design, Sculpture or Looking at Art needs steady work on a longer piece (`va-h1-habits`). Those lessons are counted here.
 - **If you have had another course in this art:** After two first courses the opening is skipped, and its 12 lessons go to the body of work.
-- **Assumes:** One first art course, or Art Studio 3.
+- **Assumes:** One first art course, or Art Studio 3. Looking at Art teaches no drawing or painting: a student from it takes Art 1 or Drawing and Painting first, or enters working in collage and drawing at their own level.
 - **Leaves out:** New materials taught from the start; a public sale; a juried show.
 - **One child at home:** `va-h2-self-direct`: Asks one outside person for critique, in person or by message. `va-h2-show-work`: Shows at home or in a local place to invited people. `va-h1-look`: Writes the critique, then compares it with a printed or recorded one.
 - **Page limits:** `va-h2-self-direct`: A page can give the questions, but a second-level student needs a person who sees the work. `va-h2-show-work`: A page cannot judge a wall, a ladder or a heavy piece. An adult on site checks the hanging.
@@ -835,7 +835,7 @@ A second course starts where the first courses end. Its door names one first cou
 - **Lessons (of 80):** opening and entry steps 16; further or second-level leads 58; showing and second tries 6.
 - **Fit:** Three making leads and a meaning lead. The opening is counted at 16 lessons: after Acting, staging a scene and how a play's time shapes it (`th-h1-stage-with-cues`, `th-h1-play-in-its-time`); after Putting On a Show, the short original scene and the facts of a scene (`th-h1-write-a-scene`, `th-h1-play-the-facts`). `th-h1-safe-rehearsal` is re-set with the new group first. `th-h2-one-style` is taught as one style, chosen by the course, with a recorded model. If it runs over, it becomes a check.
 - **If you have had another course in this art:** After both first courses, only the safe-rehearsal reset is kept (2 lessons).
-- **Assumes:** Acting or Putting On a Show, or Theater Studio 3 (who then needs all six opening steps and may not reach all four leads).
+- **Assumes:** Acting or Putting On a Show. A Theater Studio 3 graduate takes one of them first.
 - **Leaves out:** Fights, intimate scenes, rigging, real personal stories without leave.
 - **One child at home:** `th-h2-one-style`: Uses a speech for one person. A chorus is not claimed. `th-h2-lead-a-piece`: Makes a one-person piece. Sharing the lead with others is not claimed. `th-h2-direct-and-design`: Directs and designs a one-person piece or a model. Directing a cast is not claimed. `th-h2-take-a-view`: A one-person piece. The people it concerns can be heard by letter or call, with a parent's knowledge. `th-h1-safe-rehearsal`: Practices asking, a stop word and leaving the role with an adult. Agreeing limits with other actors is not claimed. `th-h1-play-the-facts`: An adult reads the other part, or a recording leaves gaps. `th-h1-write-a-scene`: An adult or a computer voice reads the scene aloud. `th-h1-stage-with-cues`: Stages a one-person scene for family.
 - **Page limits:** `th-h2-one-style`: A page cannot judge whether a style is played well. Work in one style only, and only with a recorded model to compare against. `th-h2-lead-a-piece`: A page cannot see distress in a rehearsal that a student is leading. Course condition, not a limit of the page: one outside person, with no training needed, watches a full run and says what does not come across. `th-h2-direct-and-design`: Ladders, rigging, power tools and wall-power wiring are for trained adults only. `th-h1-safe-rehearsal`: Fights, falls, lifts, weapons and intimate scenes need a qualified person in the room. Leave them out otherwise.
@@ -904,6 +904,7 @@ The Portfolio Year is a course of 48 lessons. Sing Together and the companion st
 - **Fit:** Adds no steps. The student's plan names the second-level steps aimed at; the course claims none in full, because the steps differ by student.
 - **Assumes:** One first course in the art (or Studio 3 in it plus any arts course), a second arts course, and a short look at three pieces of work. The second course in the art is the better door where it is offered.
 - **Leaves out:** Taught technique; any claim in full.
+- **Time and people:** Making time outside lessons, by our estimate one to two hours a week. The school keeps a room open, with an adult in it, for every student whose home will not do. One outside adult serves four to seven students.
 - **One child at home:** Works as written. The outside person answers by message, and the showing is to family.
 - **Page limits:** no single step has one; the page test line above covers the course.
 

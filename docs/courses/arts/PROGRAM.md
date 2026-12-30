@@ -109,7 +109,8 @@ and art in grade 6, then any two arts through grades 7 and 8.
   That person needs no training.
 - **The Portfolio Year** adds no steps. To enter, a student has one first course in the art (or Studio 3 in it and any
   high school arts course), a second high school arts course, and a short look at three pieces of work. A dancer enters
-  through Making Dances.
+  through Making Dances. It needs making time outside lessons, by our estimate one to two hours a week, and an open room
+  for students whose home will not do.
 - **Sing Together** is a short add-on. It is not choir, and it says so.
 - **A full credit** in one art is a first course and the second course, or two first courses. Say "in many places;
   check yours", and make no claim about what the pair covers.
@@ -157,6 +158,8 @@ Do not write a lesson, task, extension or "harder way in" that brings one of the
 
 ## 6. Students in a band, orchestra or choir
 
+- **They get a companion, not a course.** A page cannot fix a bow hold or a mouth position, tune an instrument, or hear a
+  choir blend. Lighter in scope, never in quality. Singers also have Sing Together, 20 lessons.
 - **The companion strand** is about 24 cards a year, used beside a director: reading rhythm, ear work, one practice move
   at a time, listening, improvising and composing for the student's own instrument. It has no lessons, is not in the
   count and claims nothing. A page about it never says it raises playing scores.
@@ -174,8 +177,9 @@ Do not write a lesson, task, extension or "harder way in" that brings one of the
 3. Then the rest of K to 2 art, grades 3 to 5 art, the optional sets, Studio 1 in the arts without sound, high school
    without sound, and Studios 2 and 3.
 4. **No music section or lesson is written before the recordings it uses exist.** This covers Music K to 5, the Music
-   Studios, Play an Instrument, Songwriting, Music Production, How Music Works, Music 2 and Sing Together. Their
-   progressions and frames may be written.
+   Studios, Play an Instrument, Songwriting, Music Production, How Music Works, Music 2 and Sing Together. It also covers
+   Dance Studio 1, unit 3 (`da-s1-learn-and-remember`), which waits until our four-gesture phrase is recorded, seen from
+   behind. Their progressions and frames may be written.
 
 If lessons run over, cut content, never the second try. If a check cannot be marked in the time, shrink the claim, not
 the check.

@@ -13,8 +13,8 @@ Course `music-studio-3`, grades 6 to 8, third of the Music Studios, one quarter.
 - **Standards list.** Checked in full: MU:Cn11.1.8a, MU:Cr2.1.8b, MU:Cr3.1.8b. Met in part, not claimed: MU:Cr1.1.8a, MU:Pr4.2.8b, MU:Pr6.1.8a, MU:Re7.2.8b, MU:Re8.1.8a. Every other id of these grades is listed with its reason in `data/progressions/arts-excluded.csv`.
 - **Four processes.** Creating: the melody, unit 5. Performing: the duet, unit 4. Responding: the opinion, unit 3. Connecting: what a place asks of music, unit 3. Where the rows claim no id for a process, the mark still stands.
 - **Unit rhythm and day kinds.** Listen and first step; practice; make or rehearse; critique and revise; the showing, which is the check; a respond lesson with the second try. A live performance is scored as given, after a rehearsal with a note. First teaching is Understanding, repeated playing is Fluency, duets and writing are Application, the showing is Check, the second try is Respond.
-- **Works and rights.** Four old songs and tunes to play and four pieces to hear or watch, from ships at sea, Ireland and England, Mexico, China, Scotland and the United States, 1759 to 2021, with four women, one of them living. Each fact names the page it was checked on, opened 2026-12-29. Each unit lists the recordings it needs. Every track has a pulse to see and its words on screen; a commercial recording is linked, never copied.
-- **Cost and the free path.** Each student needs an instrument, or one between two. There is no free path and no fallback: a school that cannot meet this should choose another studio, and the course page says so first. One instrument kind is simplest (ukuleles, keyboards or guitars); a low sound (a bass, a keyboard's low end, or low strings) is needed for each group. Two sharing trade every four minutes.
+- **Works and rights.** Four old songs and tunes to play and four pieces to hear or watch, from ships at sea, Ireland and England, Mexico, China, Scotland and the United States, 1759 to 2021, with four women, one of them living. Each fact names the page it was checked on, opened 2026-12-29. Every track has a pulse to see and its words on screen; a commercial recording is linked, never copied.
+- **Cost and the free path.** A class needs an instrument for each student, or one between two. A whole class has no free path: a school that cannot meet this should choose another studio, and the course page says so first. One student without an instrument can still join: body rhythm or a homemade beat earns the groove in six and the sixteenth notes, and listening earns the opinion. `mu-s3-tune-and-chords` and `mu-s3-write-melody` are not earned, because both rest on the Studio 2 strum and chord; that student sings the tune in the duet and writes a melody for practice only. One instrument kind is simplest (ukuleles, keyboards or guitars); a low sound (a bass, a keyboard's low end, or low strings) is needed for each group. Two sharing trade every four minutes.
 - **Paper path and devices.** The paper path reaches the rhythm rows, the opinion and the melody page; it does not reach the playing steps. One device a group records; the class needs one screen for the film scene.
 - **Safety read.** Every unit. Volume agreed, a quiet signal, ears rested; pain or tingling means stop and change the hold; headphones low enough to hear someone speak.
 - **Sensitivity reads.** Every unit gets the fresh-agent read. Unit 4 reads Chinese sources on its song first.
@@ -37,7 +37,7 @@ Handed on
 
 | What this course hands on | Who uses it |
 |---|---|
-| A duet, a melody over chords, a backed opinion | No high school course assumes them; all begin again. A graduate starts at the harder way in, as each course's Routes line says |
+| A duet, a melody over chords, a backed opinion | No high school course assumes them; all begin again. A graduate takes the harder way in |
 
 ## Models carried
 

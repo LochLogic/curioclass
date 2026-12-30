@@ -46,7 +46,7 @@ Every arts frame says these things in this order, in 1,800 to 3,200 words. Anyth
 | **80-lesson course** | 80, five a week, 45 minutes | Counted opening units, then the leads; checks near the middle (1, 1) and at the end, together the block's "showing and second tries" lessons | Routes only if the block has an "If you have had another course" line, and what the returning student does in the same room. The lowest lesson count, and what its end check tests. Dance: warm-up and cool-down minutes, the body rules, a recording for each set phrase |
 | **Choreography** | 40 | The block's 3, 4, 30, 3 split; one check at the end | Safety reset first; whose leave a dancer's image needs |
 | **Sing Together** | 20, one a week | One check at the end (2 lessons, 1 respond) | Says first what it is not: not a choir, no blend or tuning judged. Claims little |
-| **Portfolio Year** | 48 written, two a week | No steps: units are phases (plan, make, middle check, make, choose, show). Skills blank, `IDS()` empty. Checks at the middle and end, 1 and 1 each, leaving 44 | The entry look, the written plan, the outside person, work made between lessons, and limits taken from the second course in the student's art |
+| **Portfolio Year** | 48 written, two a week | No steps: units are phases (plan, make, middle check, make, choose, show). Skills blank, `IDS()` empty. Checks at the middle and end, 1 and 1 each, leaving 44 | The entry look, the written plan, one outside person for four to seven students, work made between lessons with its hours and an open room, and limits taken from the second course in the student's art |
 
 ## Before a frame is called written
 
