@@ -64,7 +64,7 @@ from_day,to_day,what,where,minutes,error,note
 14,15,s01-A5a,groups,16,R,"checks on a source, with a new made-up sign"
 14,15,s01-A4a,groups,0,D,"keys for a map, with a new made-up island; a second group in the same 16 minutes"
 14,15,s01-A4b,groups,0,K,"lanes on a timeline, with a new made-up pair; a third group in the same 16 minutes"
-15,16,s01-X15,warm-up,3,S,day 15 exit: shared years; a miss is met again in the made-up towns
+15,16,s01-X15,warm-up,4,S,day 15 exit: shared years; a miss is met again in the made-up towns
 15,16,s01-X15b,warm-up,0,S,"day 15 exit: a source that could show a link, inside the X15 repair"
 15,16,s02-R1,own,5,,"readiness check: one founder; with the reference cards, in the small group. Error letter in unit 2: A"
 15,16,s02-R2,own,0,,readiness check: a carrier; in the same five minutes; met again on day 23. Error letter in unit 2: D
