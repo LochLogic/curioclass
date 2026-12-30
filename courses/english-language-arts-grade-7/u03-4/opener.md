@@ -13,7 +13,9 @@ Ask which detail answers the question and which merely shares its topic. Let wri
 
 ## How the days run
 
-Give each pair one filtered search file and each reader the matching printed trio. Switch after three minutes, or ninety seconds in a forty-minute class. Keep all other lines out of previews. Use one log with three numbered entries. Record both quotation and paraphrase across the set. Save a two-page answer for the exit. On day 76 show the revision choices and the common source strip. Give each writer a written cue that evening. Return it on day 77 before revision. Keep the first discussion sheet and class comment for day 81.
+Prepare thirty folded trio and log booklets and thirty backed half slips per topic. At each table of five set out five of each booklet. In the opening let each writer confirm or switch topics and take one booklet before marking. Keep slips aside. Match cholera to A6, yellow fever to E5, polio to G6 and measles to L4. Release one slip at the exit.
+
+Give each pair one filtered search file. Switch after three minutes, or ninety seconds in a forty-minute class. Keep all other lines out of previews. Guide reading through the searches. Record both quotation and paraphrase across the three entries. Save a two-page answer for the exit. After absence repeat day 75 in a supervised school research period before checking notes. On day 76 show the revision choices and the common source strip. Give each writer a written cue that evening. Return it on day 77 before revision. Keep the first discussion sheet and class comment for day 81.
 
 ## The ideas and errors
 
