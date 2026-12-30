@@ -12,3 +12,8 @@ E4-SYS-NT-14,compare,compare,"Only if day 6 folds, compare reach and justify a t
 E4-DAT-DC-09,sort,organize,Organize records by attribute and sort whole rows in a table tool,3,3.1
 E4-DAT-DI-10,report,create,"Create a labeled chart and report the question, process and result",3,3.1
 E4-DAT-IM-11,effects,investigate,"Investigate collection, purpose and effects on a person and a group",3,3.1
+E4-PRO-VD-06,flow,trace,Track stored values through inputs and display,4,4.1
+E4-PRO-PD-04,solutions,compare,Compare results and readability on shared tests,4,4.1
+E4-PRO-TR-08,repair,debug,Test each addition and repeat old and new tests after revision,4,4.1
+E4-PRO-PD-05,build,collaborate,Contribute two working questions to the shared plan,4,4.1
+E4-PRO-RD-07,comment,document,Explain the behavior of the contributed code,4,4.1

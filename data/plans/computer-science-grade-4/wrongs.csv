@@ -227,3 +227,38 @@ s03-P18-4,The leading color is the favorite.,,,E,Check the reading first. Use th
 s03-P18-5,People benefit.,,,F,Check the reading first. Use the practice cue and retest the missed step.
 s03-P18-6,The longest bar proves which kind people like.,,,E,Check the reading first. Use the practice cue and retest the missed step.
 s03-P18-7,Both are correct.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s04-X19,"2, 5, 2, window 2.",,,A,Check the input and the first step that differs. Give the matching cue.
+s04-X20,Only B works because its labels are longer.,,,C,Check the input and the first step that differs. Give the matching cue.
+s04-X21,I narrowed the new rule to E and tested only E again.,,,E,Check the input and the first step that differs. Give the matching cue.
+s04-X22,Our team made it.,,,F,Check the input and the first step that differs. Give the matching cue.
+s04-X21,I also removed the first rule when I narrowed the new trigger.,,,D,Trace the paths separately.
+s04-X22,A miss gave both messages even though only the other path ran.,,,B,Trace the paths separately.
+s04-E1,K has a role but both slots are empty.,,,F,Check the input and the first step that differs. Give the matching cue.
+s04-E2,"Always adds a point, even on a miss.",,,G,Check the input and the first step that differs. Give the matching cue.
+s04-E3,Only the original tests are present.,,,E,Check the input and the first step that differs. Give the matching cue.
+s04-E4,"3, 5, 3, 5, display 5.",,,A,Check the input and the first step that differs. Give the matching cue.
+s04-E5,Only B works because it looks shorter.,,,C,Check the input and the first step that differs. Give the matching cue.
+s04-E6,The extra output was removed but only the new key was tested again.,,,E,Check the input and the first step that differs. Give the matching cue.
+s04-P19-1,4 then 4.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P19-2,"1, 2.",,,,Point to the missed instruction and repeat with a changed input.
+s04-P19-3,0.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P19-4,1 and 1.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P19-5,"0, 0, 1.",,,,Point to the missed instruction and repeat with a changed input.
+s04-P19-6,The display stays at 2.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P20-1,"Go, done.",,,,Point to the missed instruction and repeat with a changed input.
+s04-P20-2,One sun.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P20-3,The copied version alone prints three.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P20-4,Both show 1 for blank.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P20-5,It works.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P21-1,Line 1.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P21-2,Change the score start.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P21-3,8.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P21-4,Keep L and change Start.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P21-5,Both match.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P21-6,I checked square only.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P22-1,The wave.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P22-2,Praise.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P22-3,One unnamed team task.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P23-1,"Dot, ring, line.",,,,Point to the missed instruction and repeat with a changed input.
+s04-P23-2,Block 1.,,,,Point to the missed instruction and repeat with a changed input.
+s04-P23-3,Nice job.,,,,Point to the missed instruction and repeat with a changed input.
