@@ -685,12 +685,18 @@ const Folds = (() => {
     'Social and Emotional Learning': 'SEL', 'English Language Development': 'ELD', 'Library and Research Skills': 'Library',
     'Computer Science': 'CS', 'Earth and Space Science': 'Earth', 'Environmental Science': 'Enviro', 'Precalculus': 'Precalc',
     'Statistics': 'Stats', 'Calculus': 'Calc', 'Psychology': 'Psych', 'Bar work owed': 'Bar', 'Continuity pass': 'Continuity',
+    'Play an Instrument: Guitar, Ukulele or Keyboard': 'Instrument', 'How Music Works': 'Theory', 'Looking at Art': 'Look',
+    'Putting On a Show': 'Show', 'Making Dances': 'Dances', 'Music Production': 'Produce', 'Short Film': 'Film',
     'Career Exploration': 'Explore','Career Pathways': 'Pathways', 'Personal Finance': 'Finance'};
   const tagOf = (label, lane) => {
     if (TAG[label]) return TAG[label];
     if (/: expert read$/.test(label)) return 'Read';
+    // arts: two courses share a grade and the studios and second courses are numbered, so the art goes on the label
+    let m = label.match(/^(Music|Visual Art), (?:Grade (\d)|K)/); if (m) return (m[1] === 'Music' ? 'Music ' : 'Art ') + (m[2] || 'K');
+    m = label.match(/^Optional .*, (\w+) to (\w+)$/); if (m) return m[1] + '-' + m[2];
+    m = label.match(/^(\w+)(?: Studio)? (\d)(?::|$)/); if (m) return m[1] + ' ' + m[2];
     if (/, Kindergarten$/.test(label)) return 'K';
-    let m = label.match(/, grade (\w+)$/i); if (m) return m[1];
+    m = label.match(/, grade (\w+)$/i); if (m) return m[1];
     m = label.match(/^(.*), grades (\w+) to (\w+)$/);
     if (m) { const band = m[2] + '-' + m[3]; return lane === m[1] ? band : (TAG[m[1]] || m[1].split(' ')[0]) + ' ' + band; }
     m = label.match(/^(.*), all levels$/); if (m) return TAG[m[1]] || m[1];
