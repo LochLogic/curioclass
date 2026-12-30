@@ -7,14 +7,10 @@ credit: ours
 ---
 # Account chart
 
-Author and location  
-______________________________________________
+In a notebook, use the same two columns. Repeat the last row for more choices.
 
-Selection  
-______________________________________________
-
-Position in the article  
-______________________________________________
-
-Telling words  
-______________________________________________
+| Rowan | Arden |
+|---|---|
+| **Lead selection**<br>________________________________<br>Paragraph ____ Position __________<br>Telling words<br>________________________________ | **Lead selection**<br>________________________________<br>Paragraph ____ Position __________<br>Telling words<br>________________________________ |
+| **Next selection**<br>________________________________<br>Paragraph ____ Position __________<br>Telling words<br>________________________________ | **Next selection**<br>________________________________<br>Paragraph ____ Position __________<br>Telling words<br>________________________________ |
+| **Next selection**<br>________________________________<br>Paragraph ____ Position __________<br>Telling words<br>________________________________ | **Next selection**<br>________________________________<br>Paragraph ____ Position __________<br>Telling words<br>________________________________ |

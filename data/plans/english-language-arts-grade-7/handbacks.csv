@@ -110,7 +110,7 @@ from_day,to_day,what,where,minutes,error,note
 59,60,sC-X59,Groups,5,,Return the edited report claim and apply the cue to the path prediction.
 60,61,sC-X60 sC-P60-4 sC-P60-5 sC-P60-6 sC-P60-7 sC-P60-8 sC-P60-9,Warm-up,1,,"Return the slip and unscored sheet together. Apply the cue to a lead detail. Use the five-minute reading group for follow-up. Keep other notes for days 63, 65, 70, 76 and 82."
 61,62,s03-X61,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
-62,63,s03-X62,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+62,63,s03-X62,Warm-up,5,,Return private cues. Guide the largest C or U group over a third of the class. If neither qualifies the smaller group uses its written contrast here. C goes first on ties.
 63,64,s03-X63,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
 64,65,s03-X64,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
 65,66,s03-X65,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
@@ -127,7 +127,7 @@ from_day,to_day,what,where,minutes,error,note
 84,86,s03-A9 s03-A10 s03-A11 s03-A12 s03-A13 s03-A14 s03-A15 s03-A16 s03-A21,Groups,1,,Return privately. Carry the citation result once.
 85,86,s03-A17 s03-A18 s03-A19 s03-A20 s03-A22 s03-A23 s03-A24 s03-A25 s03-A26 s03-A27 s03-A28 s03-A29 s03-A30,Groups,1,,Return privately. No second performance.
 61,62,Small group 1 from day 61,own,5,,Separate roster for one remaining priority. C
-62,63,Small group 1 from day 62,own,5,,Separate roster for one remaining priority. C U
+62,63,Small group 1 from day 62,own,5,,Guide one C or U group. Take the second priority after an opening group or the larger group if neither qualified. Favor C on ties when both are small.
 63,64,Small group 1 from day 63,own,5,,Separate roster for one remaining priority. A B W
 63,64,Small group 2 from day 63,own,5,,Separate roster for one remaining priority. A B W
 64,65,Small group 1 from day 64,own,5,,Separate roster for one remaining priority. E C
