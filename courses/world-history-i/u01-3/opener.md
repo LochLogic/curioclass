@@ -49,7 +49,7 @@ Few people of the past left words, and most who did had power or a trade. Five q
 
 ## Care for students
 
-- **People who were sold or killed** come first, and are named plainly. They did not choose. Nobody plays them, and nobody weighs their lives against goods.
+- **People who were sold or killed** come first, and are named plainly. They did not choose. Nobody plays them, and nobody weighs their lives against goods. Before days 13, 14 and 15 name them, say that anyone may skip a part or step out.
 - **Living peoples.** Buddhists live in Indonesia, China, India and many other lands. The people of Odisha, Palembang, Afghanistan, China and the coast of East Africa live today. Do not look to one student when a people, a faith or a country is named.
 - **The readiness sheet** asks about six living traditions. Ask no one about their own faith, or whether they have one.
 
@@ -73,7 +73,7 @@ The counts are planned and not yet tried. If you run over, stop until the next e
 | 14 | at the desk: 28 exits of day 13 x 20; 28 of Paper 1 x 35 | 28 of Paper 2 x 49; the group list, 2 minutes | 25 |
 | 15 | about 24 exits x 20, during the readiness sheet | 28 readiness sheets x 25; 28 of A3a to A3c x 25; the last 4 exits x 20 | 25 |
 
-Read A5b and A4c on day 16, and A5c and A6 on day 17. Papers 3 and 4 go back on day 18. If more than a third of the class missed an exit, do the Second try case with everyone, and leave out the part that the day names first under Shorter or longer.
+Read A5b and A4c on day 16, and A5c and A6 on day 17. Papers 3 and 4 go back on day 18. If more than eight students are nearly or not yet, counted together, do the Second try case with everyone in the group’s five minutes. Everyone then does the group’s shorter work.
 
 ## The errors to expect
 
