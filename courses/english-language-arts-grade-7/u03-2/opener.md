@@ -21,6 +21,6 @@ A report can carry someone’s knowledge and the reporter’s judgments at once.
 
 ## Content notes
 
-Warn about scars, deaths, slavery and racist language. No repetition of slurs or acting out. Do not demonstrate medical procedures. Offer a private exchange. Keep digital consultation pending if only paper is available.
+Warn about scars, deaths, slavery and racist language. No repetition of slurs or acting out. The letter on day 67 prints “Negro-man.” Tell students that people today find this old term offensive. Point to it, never say it. If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. Never ask or look to a Black student, or a student of any background, to speak for a people or react for the class. Do not demonstrate medical procedures. Offer a private exchange. Keep digital consultation pending if only paper is available.
 
 Allow a public pass, enlarged text and a scribe. Record assistance affecting independent reading. Keep feedback private.

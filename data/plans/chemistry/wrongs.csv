@@ -158,15 +158,15 @@ s02-X17,The bead proves stronger pulls inside that liquid.,,,,"Record in words b
 s02-X18a,Cooling leaves eight loose atoms.,,,J,Use only for this claim. Note other gaps in words.
 s02-X18b,Natural oil rules out a synthetic coating.,,,F,Use only for this claim. Note other gaps in words.
 s02-X19,Write 15.000 seconds to make the clock more precise.,,,C,Use only for this claim. Note other gaps in words.
-s02-X20,The larger width proves faster drying.,,,L,Use only for this claim. Note other gaps in words.
-s02-X21,The replay counts as a third trial.,,,M,Use only for this claim. Note other gaps in words.
+s02-X20,The larger width proves faster drying.,,,x,Describe this response in words. Use B only for an explicit claim that fastest disappearance proves strongest attraction.
+s02-X21,The replay counts as a third trial.,,,x,Describe this response in words. Use B only for an explicit claim that fastest disappearance proves strongest attraction.
 s02-X22,Fastest disappearance proves the strongest pulls.,,,B,Use only for this claim. Note other gaps in words.
 s02-X23,Like charges pull together.,,,G,Use only for this claim. Note other gaps in words.
 s02-X23,Nuclei touch to stop compression.,,,H,Use only for this claim. Note other gaps in words.
 s02-X23,Melting separates every atom.,,,I,Use only for this claim. Note other gaps in words.
-s02-X24,The second must have stronger attractions regardless of pressure.,,,N,Use only for this claim. Note other gaps in words.
+s02-X24,The second must have stronger attractions regardless of pressure.,,,x,Describe this response in words. Use B only for an explicit claim that fastest disappearance proves strongest attraction.
 s02-X25,All solids conduct because they have electrons.,,,D,Use only for this claim. Note other gaps in words.
-s02-X25,Positive cores travel down the wire.,,,O,Use only for this claim. Note other gaps in words.
+s02-X25,Positive cores travel down the wire.,,,x,Record moving cores descriptively. Track the fixed core and shifting electrons against site letters.
 s02-X26,All long chains spring back.,,,E,Use only for this claim. Note other gaps in words.
 s02-X27,The two positive patches attract.,,,G,Use only for this claim. Note other gaps in words.
 s02-X28,All long chains recover automatically.,,,E,Use only for this claim. Note other gaps in words.
@@ -193,7 +193,7 @@ s02-X31d,All long chains spring back.,,,E,Use only for this claim. Note other ga
 s03-R1,Evaporation destroys water.,,,A,Use only for this claim. Note other gaps in words.
 s03-R2,Every rock must melt first.,,,B,Use only for this claim. Note other gaps in words.
 s02-P24,Fastest loss proves strongest attraction.,,,B,Use only for this claim. Note other gaps in words.
-s02-P26,The cores carry current down the wire.,,,O,Use only for this claim. Note other gaps in words.
+s02-P26,The cores carry current down the wire.,,,x,Record moving cores descriptively. Track the fixed core and shifting electrons against site letters.
 s02-P28o,The cores travel through copper.,,,O,Use only for this claim. Note other gaps in words.
 s02-P28,Matching signs attract.,,,G,Use only for this claim. Note other gaps in words.
 s02-P17-1,The patches push apart.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
@@ -222,26 +222,26 @@ s02-P20-2,Move paper to the edge of the tray.,,,x,Use this description only for 
 s02-P20-3,A broad patch is a finished drying event.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P20-4,Include Gray as a matched pair.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F20-5,Recording 8.700 adds precision.,,,C,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P20-6,Enter the stop time as the actual loss time.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P21-1,Order by sample mass.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P20-6,Both edges disappeared together at 360 s.,,,x,Record only this claim. Describe other gaps separately.
+s02-P21-1,Use 16 neutrons.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P21-2,Vary the height to keep delivery constant.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P21-3,Replace E with the nearest complete count.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F21-4,A broad film tells us the drying time.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P21-5,A count measures surface tension directly.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P22-1,Circle an empty space outside the pair.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P22-2,The loss was exactly halfway between looks.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P22-3,Temperature must match for comparing boiling points.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P22-3,Compare both because the liquids are pure.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P22-4,The pure value applies directly to the mixture.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P22-5,Melting splits molecules into atoms.,,,I,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F22-6,Each observer starts a new trial.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P22-7,Treating the fastest disappearance as proof of strongest attraction settles the comparison.,,,B,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P23-1,The nuclei touch to resist the push.,,,H,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P23-2,Split a connected sheet at every mark.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P23-3,All cards show separate molecules.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P23-3,Argon atoms split when the solid melts.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F23-4,The higher pressure means stronger attraction.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F23-5,Melting separates the atoms.,,,I,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P23-6,The argon melting entry also gives its hardness.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P24-1,The record applies to every support.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P23-6,The squeezed argon sketch proves its thickness fell by half.,,,x,Record only this claim. Describe other gaps separately.
+s02-P24-1,Glass proves it will spread on waxed paper.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P24-2,Any pair of points can be compared without checking the rows.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-F24-3,The same charges pull together.,,,G,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P25-1,The center is the electron.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
@@ -260,8 +260,8 @@ s02-P27-1,Like charges attract.,,,G,Use this description only for the stated res
 s02-P27-2,Every long chain springs back fully.,,,E,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P27-3,A match guarantees attachment.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P27-4,The two negatives attract.,,,G,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-F27-5,The bend requires a broken join.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
-s02-P27-6,A single encounter guarantees the same result every time.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F27-5,The chains slide equally because their lengths match.,,,x,Check the specific reasoning in this response.
+s02-P27-6,The first encounter proves it always stays.,,,x,Check the specific reasoning in this response.
 s02-P27-7,Name the metal without connecting a feature to a result.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
 s02-P18-8,Each row on the left forms a separate group.,,,x,Follow the vertical links between rows.
 s02-P18-9,The right pairs are bonded across the row gap too.,,,x,Check for a drawn link across each gap.
@@ -269,3 +269,37 @@ s02-P18-10,Both row cuts break four links.,,,x,Count only links actually drawn a
 s02-P18-11,I marked two pulls between liquid neighbors.,,,x,Check the endpoints. One interaction must reach the tile.
 s02-P17-8,The oil is strongest.,,,x,Turn the claim into a question tied to the visible mark.
 s02-P18-12,The row cut on the right breaks no links.,,,x,Trace the five vertical links crossing the row cut on the right. The column cut passes between the groups.
+s02-X23,Boiling breaks molecules into atoms.,,,A,Record only this response. Describe other gaps separately.
+s02-P19-8,Write 16.600 to increase precision.,,,C,Record only this response. Describe other gaps separately.
+s02-P19-9,Four losses still leave three.,,,x,Record only this response. Describe other gaps separately.
+s02-P22-8,A draft makes the comparison more reliable.,,,x,Record only this response. Describe other gaps separately.
+s02-P22-9,Repeating makes the clock tick smaller.,,,x,Record only this response. Describe other gaps separately.
+s02-F24-4,The nuclei collide first.,,,H,Record only this response. Describe other gaps separately.
+s02-F24-5,Melting splits t from u.,,,I,Record only this response. Describe other gaps separately.
+s02-F24-6,Boiling breaks v from w.,,,A,Record only this response. Describe other gaps separately.
+s02-F19-10,Each q moves alone.,,,J,Record only this response. Describe other gaps separately.
+s02-F19-11,Plant materials are never synthetic.,,,F,Record only this response. Describe other gaps separately.
+s02-F20-7,37.200 increases precision.,,,C,Record only this response. Describe other gaps separately.
+s02-F21-6,Narrow means gone.,,,x,Record only this response. Describe other gaps separately.
+s02-F22-10,Five observers mean five trials.,,,x,Record only this response. Describe other gaps separately.
+s02-F23-7,The fastest loss proves the strongest pulls.,,,B,Record only this response. Describe other gaps separately.
+s02-F23-8,Each k separates from l.,,,I,Record only this response. Describe other gaps separately.
+s02-F24-7,Positive regions attract.,,,G,Record only this response. Describe other gaps separately.
+s02-F24-8,Nuclei collide first.,,,H,Record only this response. Describe other gaps separately.
+s02-F24-9,The four rings split into separate atoms on melting.,,,I,Record only this claim. Describe other gaps separately.
+s02-F24-10,Six separate atoms form.,,,A,Record only this response. Describe other gaps separately.
+s02-F24-11,Altitude never matters.,,,x,Record only this response. Describe other gaps separately.
+s02-P23-9,The mark proves that graphite melted.,,,x,Ask what evidence shows a change of state. Return to the observation.
+s02-P19-12,Count all five drops through E.,,,x,Record only this claim. Describe other gaps separately.
+s02-F21-7,"The first dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F21-8,"The second dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F22-11,"The second dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F22-12,"The first dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F24-13,"The first dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F24-14,"The second dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F26-7,All solids conduct because they contain electrons.,,,D,Check the specific reasoning in this response.
+s02-F26-8,The cores move right through the sample.,,,x,Check the specific reasoning in this response.
+s02-F26-9,Core V travels to U.,,,x,Check the specific reasoning in this response.
+s02-F27-8,Long chains always recover fully.,,,E,Check the specific reasoning in this response.
+s02-F27-9,Any long chain will spring back fully.,,,E,Check the specific reasoning in this response.
+s02-F27-10,The chains slide as before because their length has not changed.,,,x,Check the specific reasoning in this response.

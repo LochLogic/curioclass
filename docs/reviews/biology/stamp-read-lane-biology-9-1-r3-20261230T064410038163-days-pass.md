@@ -1,0 +1,59 @@
+STATUS: PASS
+Line: days biology 124-127
+
+I read all four days in full and in order, including teacher, student and home instructions, the 34 practice rows, four exit rows, the two incoming readiness items, the associated materials and the handoffs from day 123 through day 128. All four days meet their engine invariants in substance. I found no scored answer supplied for the same question, missing required repair slot, incorrect key or demonstrable classroom timing failure. Four SOFT points would improve execution.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/biology/u09-1/d124.md:13-14,25 | SOFT | other | The family note is listed and must go home, but the print line specifies no new copies. The opener also requires delivery on day 124. The delivery method is left implicit. | Add “Send the bilingual family note through the usual school channel. Use an existing paper copy where needed.” Keep the zero-new-print classroom path. |
+| courses/biology/u09-1/d124.md:41,51-55,75 | SOFT | other | The page and ticket total 266 words. Adding the complete mouth display and both comparison panels would bring the material to 474 words. The day directs the teacher to read panels aloud, which keeps the independent load within the limit, but that instruction sits under Other rooms. | Move “Read each board panel aloud in turn” into the main classroom directions. Apply it explicitly to the mouth and both comparison panels on every path. |
+| courses/biology/u09-1/d125.md:52 | SOFT | other | The two-minute pollution-limit exchange has a teacher look-for, but pairs have no explicit moment to check whether both proposed rules specify a verifiable failure and its consequence. | Within the nine-minute teaching segment, follow the two one-minute turns with a 30-second check. Have both partners underline the observable condition and circle what happens if it fails. |
+| courses/biology/u09-1/d127.md:83-87 | SOFT | timing | The 13-minute home block reserves five minutes for proposals. Both readiness comparisons take another five, leaving three minutes for six arrows and the footbridge retry. Carrying over the classroom's full three-minute retry would leave no arrow time. The home page permits a shorter individual retry but does not say how short. | Use a 14-minute home block, bringing the day to 40 minutes. Allocate five minutes to both comparison panels, one to the footbridge decision, three to six terse arrows and five to proposals and remaining harm. Use unneeded repair minutes for the map. |
+
+**Counts:** 0 FIRM, 4 SOFT.
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 124 | 0 | 2 |
+| 125 | 0 | 1 |
+| 126 | 0 | 0 |
+| 127 | 0 | 1 |
+
+**Data fixes for the lead:** none for these day pages. The day 125 exit-evidence question belongs to the higher-layer decision in the section report.
+
+**For the layer above:** The day 125 goal-to-exit coverage and day 126 conversion example are identified in the section report. No additional higher-layer changes.
+
+**Checked / not checked:**
+
+- **Engines and minutes.** The section blocks agree with their day pages in role order, durations, Show moves and first cuts. Investigation runs on 124, 125 and 127. Explicit runs on 126. The three-minute coaching groups come from preceding exits, with named independent work for the rest of the class.
+
+| Day | Classroom arithmetic | Retrieval and every-student check | Independent work and exit |
+|---|---|---|---|
+| 124 | 8 + 8 + 10 + 12 + 5 + 7 = 50 | `d124:35-37` gives 5 + 0.5 + 1.5 + 1 = 8 minutes. `41-45` gives two minutes to predict and 30 × 2 seconds = 60 seconds to scan arrows, with whole-class or private correction. | `59-63` uses 0.5 + 4 + 0.5 + 3 + 3.5 + 0.5 = 12. The container attempt and map supply individual work while the coast group receives coaching. `69-71,100-102` routes the storm exit to day 125. |
+| 125 | 8 + 6 + 14 + 10 + 5 + 7 = 50 | `d125:34-36` gives 5 + 1.5 + 1.5 = 8. `40-46` gives two minutes for the route and 30 × 2 seconds = 60 seconds to scan, followed by the appropriate correction. | `54-58` gives two readiness panels of 100 + 50 seconds each when needed. Ten checks × 5 seconds fit each check interval. Larger groups self-check. The storm group gets three minutes while peers begin, then everyone has seven. `64-66,95-97` routes the village exit to day 126. |
+| 126 | 8 + 7 + 8 + 14 + 5 + 8 = 50 | `d126:35-37` gives 5 + 1 + 1.5 + 0.5 = 8. `41-47` gives 0.5 + 3 + 1 + 1 + 1.5 = 7. `51-55` gives 4 × (15 + 90) + 30 + 30 = 480 seconds. Each scan allows three seconds per board. | `59-61` gives 3 + 8 + 2.5 + 0.5 = 14, including 13.5 working minutes. The village coaching occurs during row work. `67-69,98-100` routes the refuge exit and written matrix advice to day 127. |
+| 127 | 8 + 6 + 14 + 10 + 5 + 7 = 50 | `d127:35-37` gives 1 + 5 + 0.5 + 1.5 = 8. `41-47` gives two minutes for the prediction and 30 × 2 seconds = 60 seconds for the scan. `51-57` gives 6 + 1 + 2 + 5 = 14. | `61-63` gives 3 + 2 + 5 = 10. The final check costs 10 × 2 mechanisms × 5 seconds = 100 seconds while students complete and check their own proposals. `69-71,101-103` routes the lake exit and maps to day 128. |
+
+- **One adult and shorter paths.** All partner exchanges use 15 simultaneous pairs. Each optional Share or Partners part uses two minutes of turns and three minutes of private follow-up. Removing those parts leaves 45 minutes on each day and preserves the scans, repairs, independent work, product collection and exits. The reserved final two exit minutes cover finishing and row collection. No serial interviews are required.
+- **Marking.** Thirty slips × 20 seconds = ten minutes daily. Day 126 adds 30 × 30 seconds = 15 minutes for matrix feedback, totaling 25, with named close checks and spot checks. Day 127 adds 20 × 2 × 5 seconds = 200 seconds, totaling 13 minutes 20 seconds, rounded to 14. The specified checks fit the stated totals.
+- **Reading.** Using `lesson.words()` and the referenced item stems, student page plus exit totals are 266, 265, 220 and 279 words respectively. The current-day display material adds 208, 97, 152 and 169 words before the directed read-aloud exclusions. The home blocks contain 138, 118, 159 and 132 words and total 40, 38, 38 and 39 minutes respectively. The longest home repair path is addressed above.
+- **Question-by-question teaching and answer search.** I checked the student text, spoken teacher directions, practice stems, displayed records, family note, retained work and home directions. Teacher keys are private. The following table identifies where each check was taught and where I looked for its answer.
+
+| Check | Teaching or prerequisite evidence | Answer exposure and key |
+|---|---|---|
+| `s08-R1`, day 123 | Biology `d063:47` distinguishes richness and abundance. Grade 7 `d121:43-44` teaches ecosystem services. | Day 123 `d123:74` and `panel1.md:11` provide equal water service and the two species counts. The student must justify the choice. The answer is not supplied. Day 124 uses a fresh catch comparison. |
+| `s08-R2`, day 123 | Grade 7 `d154:42,84,114-120,138` teaches sediment monitoring, baseline, a matched comparison and rainfall. Biology `d116:53` reviews controls. | Day 123 `d123:74` and `panel2.md:11` withhold the comparison design. The key accepts equivalent controlled designs. Day 124's worked and repeat slopes come after collection. |
+| `s09-X124` | `d124:41-47` establishes observations and questions. `53-55` teaches runoff, infiltration and sediment transport. `59-63` teaches the design cycle and system arrows. The incoming coast case supplies the clarity-habitat connection. | Checked `mouth.md:11-34`, `contrasts.md:11-31`, the family note and P124-1 through P124-10. None supplies the paved-lot and side-pool explanation with its design question. The key allows plausible alternatives and avoids unsupported certainty. |
+| `s09-X125` | `d125:40-46` teaches fragmentation and breeding access. `50-52` teaches criteria, inspections, limits and reliable delivery. `58-62` develops a threshold and preference on the route. | Checked `contrasts.md:33-48`, P125-1 through P125-8, the preceding river model and the family note. The village's three-test specification is withheld. The quality example supports one need without supplying the combined response. The higher-layer coverage issue is recorded separately. |
+| `s09-P126-5`, retained matrix | `d125:50-58` teaches testable requirements. `d126:41-55` teaches screening, ranking, trade-offs and the three categories of effects. `59-61` requires route evidence, seven rows, a binding limit, sacrifice and unknown. | Checked `matrix.md:9-31`, the covered route, the park example, the pump choices and the class table. The matrix supplies headings and evidence, leaving the student to establish requirements and defend priorities. `s09-P128-6` requires revision with evidence. `s09-E9` scores the saved work once. |
+| `s09-X126` | `d126:41` teaches area conversion. `43-55` teaches constraint screening and effects. `59-61` requires independent application across the categories and an unknown. | Checked `contrasts.md:50-65`, the matrix, the park example and all P126 items. The conversion is covered. The refuge prices, 1.5-hectare area and combined ranking are fresh. The correct area is 15,000 square meters. The 21-credit option breaks the strict 18-credit ceiling. |
+| `s09-X127` | `d124:53-55` teaches diversity measures and a matched comparison. `d125:40-46` teaches spawning access. `d116:91` supplies the fertilizer-nutrient link. `d127:41-55,61-63` teaches reproduction, oxygen loss, harvest and intervention mechanisms. | Checked `contrasts.md:67-93`, P127-1 through P127-10, the returned matrix and earlier maps. The three-pressure lake and its combined intervention test are withheld. The key accepts different supported pairs, requires a diversity measure and fair comparison, and does not require copying the example's particular intervention. |
+
+- **Handoffs.** Checked `d123:103-107`, `d124:35-37,51-61`, the four Tomorrow sections, `d128:35,51,57-59` and `handbacks.csv:178-179,194-195,204-207`. The coast correction, inherited-variation retry, separate readiness findings, C/A/E/B sequence, matrix advice and revision, pressure maps and lake-group work have receiving steps. The day 139 lesson is unwritten in this checkout. The unit plan and `s09-E9` preserve the scoring obligation, but its eventual administration remains unverified.
+- **Safety and sources.** The paper-only activities require no field visit, construction, specimens, chemicals or personal disclosure. The Tribe is presented as a current sovereign nation. The factual sources are linked and assessed in the section report. No empirical classroom timing or student-performance claim rests on this read.
+- **Mechanical checks.** Both verbose dayshape reports produced no scoped finding. The filtered `lesson.py check` reported zero failures for each day and each piece, despite an overall exit code of 1. Its scoped notes concern plan numbers and the unwritten day 139. The 70-mile value is present on `mouth.md:28`. The structural frame check passed. Print rendering and physical slip fit were not tested because the job forbids file creation.
+- No edits, generated files, git operations or earlier review reports were used. Error hypotheses remain marked as from memory. The feasibility judgments above are independent reader estimates.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:biology:124": {"courses/biology/u09-1/d124.md": "5437e41a9abe7ed7"}, "day:biology:125": {"courses/biology/u09-1/d125.md": "d5e8e4483a6be719"}, "day:biology:126": {"courses/biology/u09-1/d126.md": "7dc34bd58c8f1924"}, "day:biology:127": {"courses/biology/u09-1/d127.md": "9715471495e48a98"}} -->

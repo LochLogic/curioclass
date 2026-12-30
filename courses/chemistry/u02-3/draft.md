@@ -18,4 +18,6 @@ How does the supplied copper structure account for current and cohesion? Trace a
 
 Teacher question ___________________________________________
 
-My speaking plan __________________________________________
+My speaking plan
+
+{tall}

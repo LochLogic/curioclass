@@ -8,24 +8,54 @@ teacher_note: Reverse of repair. Reveal only after revision. Assign one number p
 ---
 # Try one new record
 
-Invented for practice. Answer only your assigned case. Underline your reason.
+<style>
+body.student:not(.large) {font-size:12pt;line-height:1.1}
+body.student p {margin:.32em 0}
+body.student h2 {break-before:page}
+</style>
 
-1. A resident receives a valid tax bill but cannot vote federally. Explain how both can hold. Give a reason.
+Folder number __________ • Invented for practice. Answer only your number on numbered paper. Underline the reason.
 
-2. A volunteer translates at a city clinic while asking officials for evening care. How far can this service and advocacy change clinic hours? Give a reason.
+**14** An editor dates citizenship from a civics pass. Approval came later and the required oath followed in June. Use the sequence of events to justify the date citizenship began.
 
-3. A panel gives every entry equal consideration and selects different projects. What does equality require here? Give a reason.
+**15** A permanent resident cannot vote federally. Does that settle whether the resident may criticize Congress peacefully? Explain.
 
-4. A director orders an inventory of missing equipment. What remains unknown? Give a reason.
+**5** A foreign-born child, 13, lives in the US as a lawful permanent resident in one parent’s legal and physical custody. That parent naturalizes in October. All other conditions already hold. Use the facts to justify the month the child automatically acquires citizenship.
 
-5. A child aged 14 already lives in the United States as a permanent resident. In May a citizen parent gains legal and physical custody. All other conditions now hold. When does automatic citizenship take effect? Give a reason.
+**18** A US House winner turns 25 in December between November’s election and January’s oath. Which date controls the age test? Explain whether the winner passes.
 
-6. Most constituents prefer site A. An independent inspection finds it unsafe and the member chooses B on that evidence. Which approach fits? Give a reason.
+**22** A qualified citizen gets a federal jury summons and an invitation to march. Explain which notice requires a response.
 
-7. A lawful permanent resident meets the residency condition for enlistment. What remains undecided? Give a reason.
+**1** Town law taxes owners of occupied rentals. A resident without US citizenship owns a house with tenants. Decide tax and federal voting eligibility. Which fact decides each?
 
-_______________________________
+**7** An enlistment letter confirms lawful permanent residence and requests a fitness exam. Explain whether the letter shows possible eligibility or final acceptance, citing any missing proof.
 
-_______________________________
+**2** A volunteer translates at a city clinic while asking officials for evening care. How far can this service and advocacy change clinic hours? Give a reason.
 
-Next time I will check __________________
+**19** Unpaid volunteers catalog state fossils. What makes that public service even without election?
+
+Note what to check next. Try a rival explanation or a different outcome. Name evidence that would distinguish the two. Revise your reason. At minute six open your folded parts. If you have none, turn over and answer a new row on numbered paper. Check at minute nine.
+
+## Try one new record • B
+
+Folder number __________ • Invented for practice. Answer only your number on numbered paper. Underline the reason.
+
+**3** Published rule: fund every plan with a permit. The panel funds Oak with a permit and rejects Pine without one. Was the rule applied equally? Compare both decisions.
+
+**16** A miner opposes a proposed tunnel but sends the elected sponsor rock samples. Explain whether sharing the samples counts as cooperation.
+
+**20** Most voters want to ban peaceful criticism of city spending. Explain whether majority support alone justifies the ban.
+
+**21** A baker blames new parking meters for fewer orders. Explain how a comparison could test the baker’s claim.
+
+**24** A town wants cheaper streetlights. Explain how one affected group’s interest beyond cost should shape the decision.
+
+**17** A treasurer wins reelection but hides receipts. Judge accountability using the stronger clue. Why?
+
+**6** Most constituents prefer site A. An independent inspection finds it unsafe and the member chooses B on that evidence. Which approach fits? Give a reason.
+
+**4** A director orders an inventory of missing equipment. What remains unknown? Give a reason.
+
+**23** A councilor loses applause for changing a logo. Does that establish courage? Explain what evidence matters.
+
+Note what to check next. Try a rival explanation or a different outcome. Name evidence that would distinguish the two. Revise your reason. At minute six open your folded parts. If you have none, turn over and answer a new row on numbered paper. Check at minute nine.

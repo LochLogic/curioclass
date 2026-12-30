@@ -7,7 +7,7 @@ credit: ours
 ---
 # What can a survivor’s account establish?
 
-Give advance notice of forced removal, mass killing and loss. Offer silent reading, a quieter supervised place or the neutral third-person reading printed on each teacher key. Ask for no reason. Never assign testimony, reenactment or a debate on genocide. No student represents a government. Correct inherited blame immediately. Keep records facedown. Read only the printed extracts.
+Give advance notice of forced removal, mass killing and loss. Offer silent reading, a quieter supervised place or the neutral third-person reading printed on each teacher key. Ask for no reason. Never assign testimony, reenactment or a debate on genocide. Never ask or look to a student of Armenian, Assyrian, Greek, Turkish or any other background to speak or answer for a people, faith or state. Correct inherited blame immediately. If someone says a slur or jokes about the dead, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. Keep records facedown. Read only the printed extracts.
 
 Check origin, authority, structure, context and support. Ask whose perspective is missing. Revisit the supporting question after reading. Call invented examples made up. Offer a pass in public discussion, large print, private dictation or a scribe. Never request personal history.
 

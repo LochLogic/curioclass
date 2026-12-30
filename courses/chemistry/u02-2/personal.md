@@ -20,12 +20,16 @@ Source and conditions __________   Endpoint and units __________
 |     |     |     |     |     |     |
 |     |     |     |     |     |     |
 |     |     |     |     |     |     |
-My job ______  Method change and reason ______
 
-| Water run | My contribution | Count | Reset and limits |
+My job ______  Change date ______  Change and reason ______
+
+| Water run | My contribution | Count | Reset / flag |
 |---|---|---|---|
 |     |     |     |     |
 |     |     |     |     |
 |     |     |     |     |
 |     |     |     |     |
 |     |     |     |     |
+| 6 / ID ___ |     |     |     |
+
+Use row 6 for a fresh retry or supplied sixth start. Keep every failed row.
