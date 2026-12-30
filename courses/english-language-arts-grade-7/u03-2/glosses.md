@@ -13,7 +13,7 @@ credit: ours
 
 ## Day 67 | Mather 1 to 3
 
-**Reading notes.** Read *yᵉ* as “the,” *Dʳ* as “Doctor” and *Com̄unication* as “communication.” *Intimations* are hints or bits of news. *Shew’d* means “showed.” Timonius had also described inoculation.
+**Reading notes.** Read *yᵉ* as “the,” *Dʳ* as “Doctor” and *Com̄unication* as “communication.” *Intimations* are hints or bits of news. *Præserve* is “preserve.” *Shew’d* means “showed.” Timonius had also described inoculation.
 
 ## Day 68 | Jenner 3 and 4
 
