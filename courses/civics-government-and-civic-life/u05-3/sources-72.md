@@ -10,11 +10,11 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 
 Invented for practice.
 
-**Library purchases** • April 6, counts for the elected board in books
+**Library purchases** • April 6, book counts for the elected board
 
-Inventory clerk’s list • A 16, B 23, C 14
+Shelf count posted for residents • A 16, B 23, C 14
 
-Board’s draft count • A 16, C 14
+Board’s draft • A 16, C 14
 
 **Science programs** • April 9, funding notices for residents
 
