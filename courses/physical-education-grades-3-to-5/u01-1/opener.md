@@ -2,7 +2,7 @@
 piece: opener
 course: physical-education-grades-3-to-5
 unit: 1.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Get ready, find room and slow down
@@ -15,7 +15,7 @@ Check shoes, gear, aids and dry footing. Allow an arm’s length all around plus
 
 Review the space bubble. Scan means look around for people and room. A dodge changes direction to get clear. Show the gap needed to finish a turn. Ask “Where is the space, and what is my safe move?” Partners watch one cue, first eyes up, later room to slow.
 
-In freeze tag, call “Tag” when level across separate lanes. In open play only, allow light shoulder or back touch with both players’ consent. No pushing, grabbing or blocking. Freeze off the path. Jump on a suitable surface, step or reach there and rejoin on clearance. Rotate roles without elimination. Stop everyone before moving marks. Offer a quiet lane. If space shrinks, reduce numbers. Trace instead if needed and save the movement watch.
+In freeze tag, call “Tag” when level across separate lanes. In open play only, allow light shoulder or back touch with both players’ consent. No pushing, grabbing or blocking. Freeze off the path. Jump on a suitable surface, step or reach there and rejoin on clearance. Rotate roles without elimination. Stop everyone before moving marks. Keep a quiet lane available. At each game let children choose privately as they join. One finger low means a cooperative court, two a challenge court. Match pace together or try to draw level before the stop at the same safe speed limit. Use the mover’s choice in each lane, switch roles and keep the same cues. No scores. If space shrinks, reduce numbers. Trace instead if needed and save the movement watch.
 
 ## Show the change
 
