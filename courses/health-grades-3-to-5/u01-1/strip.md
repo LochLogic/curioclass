@@ -21,5 +21,3 @@ Reds play while Blues drink. Then Blues play while Reds keep time. Where could y
 1. Show one ray the awning blocks and one that could still reach a gardener.
 
 2. Show how the awning helps both gardeners.
-
-Try a gentle seated or standing move. Or direct the paper player from your seat. Stop if hurt and tell the teacher.
