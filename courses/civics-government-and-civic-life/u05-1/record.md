@@ -12,7 +12,7 @@ rows: 30
 
 Copy for each writer. Name __________
 
-Mark each space 2 complete, 1 partial or 0 absent or incorrect. Leave an unfinished sitting blank. Count a repeated error once and follow the writer’s own premises. Circle the first gap and write a next move. Check every component, especially evidence in 6 to 8 and 11. Allow two 90-minute blocks between classes.
+Mark each space 2 complete, 1 partial or 0 absent or incorrect. Leave an unfinished sitting blank. Count a repeated error once and follow the writer’s own premises. Circle the first gap and write a next move. Check every component, especially evidence in 6 to 8 and 11. Allow two 120-minute blocks between classes.
 
 1. Ohio • Adult • Child • Process • Pending
 

@@ -13,6 +13,12 @@ Before scheduling, arrange school duplication if the room has no copier. Request
 
 Return slips privately in folders. Give anyone owing a slip its full time before feedback. On day 51, students who owe E49 take it first and their assessment priority second. Others start with their assessment priority. In each round lead the largest assigned group while other pairs work their written rows. If more than a third of the class miss, include everyone only if the same contrast fits every assignment. Keep all fourteen independent revision minutes even without Partners.
 
+## Content notes
+
+Days 49 to 51 return to conquest and forced labor. Warn students before they read. Anyone may pause or answer in writing later that day. On day 50 a student who needs to stop may finish in a separate supervised time.
+
+Never ask or look to a Chinese or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Using One revision on day 51
 
 Print one 11 × 17 inch sheet per student at actual size, turning on the long edge. Keep the table outside and the recall fields on the reverse. Keep the reverse of the detachable port strip blank. Cut the strips in batches and fold one inside each sheet. Read the headings aloud. Match the assigned letter on *One revision* to the day 51 teacher table under Words and supports. Use only the first prompt for that move. Keep old answers, labels and summaries covered until an attempt, then check against the sources. The number points to a private second test. At retry, read just that prompt quietly to the assigned group or show it with all other text covered. *Check your row* gives pairs one good answer for each first contrast, after they try. Keep the table and retry answers with the adult at home too. Use the separate general revision prompt for independent work. Have students use blank paper for paths, plots and explanations. For a blank, point to the missing component and have the student complete it and test it against another detail.

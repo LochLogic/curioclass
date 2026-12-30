@@ -29,3 +29,9 @@ Reveal Community for On your own. Use the first two of the nine timeline minutes
 Stack copies by row. Use fifteen seated pairs for thirty students. Unless a turn is timed above, allow one minute each or exchange notes. Anyone may pass in public. Give a personal sheet, enlarged print or a neutral scribe. Read captions and credits aloud. At home an adult takes the partner turn and withdraws for independent work.
 
 Return slips privately in folders. Give anyone owing a slip its full time before feedback. If more than a third miss, lead the contrast for everyone. Otherwise meet that group while peers annotate. On full days use Partners for the same check alone after coaching. In 45 minutes drop Partners and keep five minutes of teacher repair including a retry, then thirteen minutes alone.
+
+## Content notes
+
+Day 44 tells of land taken by force and of outside rule. Warn students before they read. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Chinese, Indian, African, Arab, Buddhist or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.

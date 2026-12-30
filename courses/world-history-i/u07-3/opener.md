@@ -11,6 +11,12 @@ Money could buy a copyist’s time. It took readers and teachers to carry ideas 
 
 An edition might help one scholar compare texts and help a later historian ask about demand. Its significance depends on the audience and the effect. Withdraw this model before independent judgment. Fold the later account away so each writer dates the first audience and records an effect and a limit before a modern judgment can influence the reading.
 
+## Content notes
+
+Day 101 names attacks on women’s abilities. Say that they were unfair before students read. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a girl or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Prepare and hold
 
 Keep the daily key, section 7.2 repair cases and Private unit 7 records in the teacher file. Have a board, marker, copier and adult-operated cutter. Each of 30 numbered folders needs a pencil, lined paper, notebook, saved timeline and private return. Back each source with its student page. Cut separate strips in advance. Keep checks folded apart until called for.

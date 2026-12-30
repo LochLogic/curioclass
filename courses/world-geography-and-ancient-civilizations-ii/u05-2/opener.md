@@ -14,3 +14,9 @@ Name caste discrimination, resistance and compulsory labor plainly. Never assign
 Label invented examples as made up. Students may pass in public talk. Request no personal beliefs or family details. Offer large print, raised lines, neutral reading or a scribe. At home an adult can question a practice claim. Keep independent work unaided.
 
 Pass numbered papers by row. Pairs speak simultaneously for one minute each way. Allow five supervised minutes for owed slips before returning answers. Sort thirty in ten minutes. Allow five more for one-line corrections on other misses, ten seconds per slip. Return privately in folders. Use one five-minute repair for the largest group, with everyone if more than a third miss. Otherwise peers annotate. Allow only the named in-class retry. When the day 58 repair is owed, keep the full day 59 for three minutes in Warm-up and two in Partners.
+
+## Content notes
+
+Day 56 returns to caste exclusion and the war in Kalinga. Day 57 tells of people forced to build roads and walls, and of workers who died. Warn students before they read. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Hindu, Buddhist, Dalit, Indian, Chinese or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
