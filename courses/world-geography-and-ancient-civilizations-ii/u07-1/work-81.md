@@ -18,7 +18,9 @@ Made-up valley windows.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="146" viewBox="0 0 540 146" role="img" aria-label="Relief and land use"><g stroke="#596977" stroke-width="1.5" fill="none"><path d="M24 48h32 M24 68h32 M24 88h32 M72 60h29 M72 80h29 M112 27l12 -17 M140 42l22 -32 M168 42l22 -32 M138 88l22 -32 M168 88l22 -32 M195 88l17 -25"/><path d="M10 4h210v104h-210Z M275 4h210v104h-210Z" stroke="#263846"/><path d="M50 4l76 44 -15 60 M315 4l76 44 -15 60" stroke="#126085" stroke-width="3"/><rect x="290" y="34" width="20" height="16" fill="#ded9b8" stroke="#322e25"/><rect x="322" y="46" width="20" height="16" fill="#ded9b8" stroke="#322e25"/><rect x="294" y="73" width="20" height="16" fill="#ded9b8" stroke="#322e25"/><rect x="342" y="75" width="20" height="16" fill="#ded9b8" stroke="#322e25"/><rect x="424" y="32" width="20" height="16" fill="#ded9b8" stroke="#322e25"/><rect x="374" y="118" width="20" height="16" fill="#ded9b8" stroke="#322e25"/><path d="M66 126h22 M152 135l13 -18"/></g><g font-family="Arial" font-size="16"><text x="8" y="132">Relief</text><text x="94" y="132">level</text><text x="172" y="132">steep</text><text x="275" y="132">Land use</text><text x="405" y="132">field</text></g></svg>
 
-European Environment Agency mountain account, adapted. Accessible slopes as well as valley floors can support pasture.
+**Pasture note.** European Environment Agency, 1999. In some European mountain valleys and on accessible slopes, farmers irrigated more and grazed pastures more heavily.
+
+**Water report.** Permanent Secretariat of the Alpine Convention, 2009. Steep slopes and a harsh climate limit the land suitable for farming in the Alps.
 
 Pattern and exception ______
 

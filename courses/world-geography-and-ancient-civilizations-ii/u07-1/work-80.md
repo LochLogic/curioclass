@@ -10,7 +10,7 @@ teacher_note: Practice only. Print duplex. Keep separate from the exit.
 
 <style>body.student{font-size:12pt;line-height:1.18}.student svg{display:block;max-width:100%}.student p{margin:.22em 0}</style>
 
-European Environment Agency, mountain review for policymakers. Farmers in some accessible valleys used more irrigation and grazed pastures more heavily.
+European Environment Agency, 1999 mountain review for policymakers. Farmers increased irrigation and grazing in some valleys and on accessible slopes.
 
 Rhine commission, 2024 freight report. Water levels can affect how much a vessel carries. Navigable means boats can pass. A pass is a crossing through mountains. A harbor shelters ships.
 
