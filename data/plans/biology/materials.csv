@@ -139,7 +139,7 @@ Stage and layer views,97,97 98 107 108 109 110,covered board,room,Use the indepe
 Selection runs,99,99 100 101 106 108 110,covered board,room,"One covered set for ten trios. Give three scrap copies per trio and reveal one result at a time. Use Nectar and Pods for guided work. Reserve Water, Feeders and Two ponds for independent work on days 99, 100 and 101 respectively.",no
 Translation sheet,102,102 103 108,notebook,student,Copy the seed prose and leaf graph. Retrieve day 102 paired seed displays for the day 108 class model. Stage one copy and clip for the room.,no
 Repeat views,103,103 104 105 106 108 110,covered board,room,Cover results until predictions. Use one printed or drawn view at a time.,no
-Basic calculator,102,102 103 104 105 111,desk,student,Allow manual work.,no
+Basic calculator,102,102 103 104 105 111 122,desk,student,Allow manual work.,no
 Spot graphs,103,103 104 105 111 112,private folder,student,Written feedback day 104. Revise day 105.,yes 111
 Wax account,104,104 105 106 108 111 112,private folder,student,Attach day 104 first thoughts. Written feedback day 106. Revise day 108.,yes 111
 Nectar report,106,106 107,covered board,room,Display the model and blank outline separately.,no
@@ -161,12 +161,12 @@ Generation strips,118,118 119 121,trio folder,group,Enlarge or raise on day 117 
 Sampling window,119,119 120,board,room,Enlarge or raise on day 118 if needed. Slide paper over sample. Retain for day 120.,no
 Individual spoken contribution,120,120 121 122 123,private listening grid,student,"One distinct case per speaker at each table. Retain the case number, actual claim, evidence, reply and limit with the amendment for day 122.",yes 122
 Written amendment,121,121 122 123,private folder,student,Use the written cue. Match the numbered amendment to the student and assigned case on the listening grid.,yes 122
-Clean diagram,121,121 122,folder,student,Second item only. Return in the day 123 folder.,no
+Clean diagram,121,121 122 123,folder,student,Second item only. Return in the day 123 folder.,no
 Transfer packet,122,122 123,secure folder,student,"One duplex packet per student. Score on day 122 after collection. Enter all three subtotals, total, priority and cue on the packet. Return privately in the numbered folder on day 123.",no
 Repair strips,123,123,board,room,"Show all group rows first. Cover them and show all first comparisons, then uncover the second comparisons. Students use assigned letters only.",no
 Readiness panels,123,123 124,covered board,room,Return two findings.,no
 Question board,113,113 114 115 116 117 118 119 120 121,class display,room,"Marker and covers. Revisit unresolved questions about minerals, living causes and species outcomes. Cover for the assessment.",no
-Listening grid,120,120 121 122 123,private teacher folder,room,One block per table. Keep the numbered case with each contribution and amendment. Score the pair once on day 122. Return only the individual row.,yes 122
+Listening grid,120,120 121 122 123,private teacher folder,room,"One block per table. Keep the numbered case with each contribution and amendment. Score the pair once on day 122. After scoring, cut the grid into rows and return only the individual row.",yes 122
 Tunnel and fast-water display,100,100 101,covered board,room,"Keep the original s07-X100 prompt covered after the exit. For the day 101 D repair show and read only the observations from both studies, without answers.",no
 Day 112 retry chart,112,113,covered board,room,Reusable chart (courses/biology/u08-1/retry.md) and separate adult key (courses/biology/u08-1/key-retry.md) for class and home. After the full sitting uncover only assigned rows from s07-P112-5 through s07-P112-12.,no
 Day 112 returns,112,113,Evolution notebook,student,"Two boxes, loose practice, assigned day 112 slip and both maps. Return in numbered folders.",no
