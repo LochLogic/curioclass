@@ -189,11 +189,11 @@ A good answer: “No, each state gets two senators. In the House a big state get
 
 A wrong answer: “Yes, more people means more senators.”
 
-**s05-X90.** The old claim, a correct and more exact claim in the student's own words, and the evidence that changed it. A student whose claim was right makes it more exact in who, when or how far.
+**s05-X90.** The old claim, a correct and more exact claim in the student's own words, and the evidence that changed it. A student whose claim was right makes it more exact in who, when or how far. If the old claim comes from item 1, item 6 or the item the student's group rewrote, ask for a different one while the student writes.
 
 Look for: the old claim; a corrected or more exact claim; the evidence that changed it.
 
-A good answer: “Old: the troops left the South in 1877. New: the troops moved from two statehouses to barracks nearby, and those two governments fell. The entry for April 1877 in Source R2 changed it.”
+A good answer: “Old: the last Republican governments fell because all the troops left the South in 1877. New: in April 1877 the troops moved from two statehouses to barracks nearby, and those two governments fell. Some troops stayed in the South. The entry for April 1877 in Source R2 changed it.”
 
 A wrong answer: “I copied the answer from the board.” (error AG)
 
