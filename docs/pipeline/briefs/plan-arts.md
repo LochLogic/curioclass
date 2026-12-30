@@ -1,6 +1,10 @@
 # Job: write unit {unit} plan of {course} (Arts and Music, outside contributor)
 
-[COURSE] = {course}, one of the 20 Arts and Music courses (data/plans/course-list.csv, subject `arts`). You write the
+**No arts unit plan is open yet (2026-12-29).** The courses were rebuilt, and progressions and frames come first. Use this
+brief only when an issue for {course}'s unit plans is labeled `chain: open`. The old arts plans are scrap: never open,
+copy or fix one, and never count an old read (docs/courses/arts/STANDARD.md, "Old work is scrap").
+
+[COURSE] = {course}, one of the 51 Arts and Music courses (data/plans/course-list.csv, subject `arts`). You write the
 plan for unit {unit}: docs/courses/{course}/s{uu}.md only. You work from a fresh clone, through a pull request, as an
 outside contributor (CONTRIBUTING.md, "Taking an issue" and "Arts and Music chain work"). Your own passing read makes
 the unit ready for its final read; only Claude's final read turns it green.
@@ -13,7 +17,8 @@ the unit ready for its final read; only Claude's final read turns it green.
 - You change only docs/courses/{course}/sNN.md files (and, to file your read, the report under docs/reviews/{course}/
   and data/plans/stamps.csv, both written by `stamp.py accept`, never by hand). Never edit the frame
   (docs/courses/{course}/frame.md), the scope and sequence (scope-and-sequence.md), data/plans/{course}/days.csv,
-  data/progressions/arts.csv, the standards files, scripts, briefs or AGENTS.md. A fault you find above your layer
+  data/progressions/arts.csv, arts-courses.csv or arts-excluded.csv, the standards files, scripts, briefs or AGENTS.md.
+  A fault you find above your layer
   (a wrong fact in the frame, a day that cannot fit, a days.csv row that disagrees with the rules) goes in your pull
   request description and your read report under "For the layer above", with the evidence. Nothing above is edited
   from below (AGENTS.md, "Layers align up").
@@ -45,8 +50,9 @@ table as generated. If a starter already exists, the script keeps it; to start o
 
 AGENTS.md (whole; "Reads and stamps", "Course chain", "Layers align up", "Rules that bind every job"),
 docs/GLOSSARY.md, docs/courses/UNIT-PLAN.md (the fields; the math-only parts do not apply),
-docs/courses/arts/APPROACH.md (what an arts unit carries, field by field), docs/courses/arts/STANDARD.md (ids, the
-band-year rule, high school levels, pacing, the ordinary room), docs/agents/lenses/arts.md (what a reader catches),
+docs/courses/arts/PROGRAM.md (roles, page test, what is left out), the course's block in docs/courses/arts/COURSES.md,
+docs/courses/arts/APPROACH.md (what an arts unit carries, field by field), docs/courses/arts/STANDARD.md (what may be
+claimed, high school levels, lessons, cost and the ordinary room), docs/agents/lenses/arts.md (what a reader catches),
 docs/pipeline/briefs/plan.md and plan-read.md, then the course's frame (unit {unit}'s row, seams, models carried,
 cross-subject leans, "For the lead"), scope-and-sequence.md (unit {unit}'s section) and unit {unit}'s rows of
 days.csv. Where an earlier unit plan of this course exists, read it first, keep its shape and voice, and keep or
@@ -54,38 +60,45 @@ change its carried list.
 
 ## What every arts unit plan carries (APPROACH.md; unitplan.py checks the starred words)
 
-- **Field 2, the ids and their parts:** each id with its parts, one part per action, in our own words, with its
-  limit; whether each is taught as study (an understanding day) or as making (an application day). Use the id and the
-  line of data/standards/ncas-performance-standards-words.txt; never quote the standards, enduring understandings,
-  essential questions or model cornerstone assessments (STANDARD.md 2). Every part has an end-of-unit item.
-- **The three things, each named in field 2:** the **technique*** (one skill in steps that get harder), the **works
-  studied*** (two to four works by other artists) and the **showing*** (what the class makes and shows or performs,
-  to whom, on which day, with a way to take part without performing alone).
-- **Each work on its own line:** work, maker, place, date, purpose and its **rights*** line (public domain, the open
-  license, or "described and linked, not copied", with the page where it was checked). A work that is not public
-  domain or openly licensed is described in our words and linked to the maker's or museum's page, never copied or
-  embedded. Anything students perform for families is public domain, openly licensed, a Curio Class original or
-  written by the students. A living maker gets "As of <month year>: ..." after a check of the last 24 months.
-- **Cn10:** every task that ties art to the student's own life offers an **invented*** or **public*** option beside it
-  (an invented person, a story character, a public figure), marked the same.
-- **Sensitive ground:** a sacred or ceremonial work is studied by looking and listening only, never performed or
-  imitated; a tradition's form is learned from the community's own published teaching or a named practitioner's words;
-  no student plays a character by an accent or a stereotype; a content note to families for a work whose subject
-  includes violence against a person, a killing, sexual violence or drug use; no task about a student's own diet,
-  weight or body.
-- **Discipline words:** three to five taught in depth, with a picture, movement or sound and a sentence frame.
-- **Field 5:** three to five **look-fors*** (met, partly, not yet; never talent, speed, neatness, effort, identity or a
-  comparison), samples at two levels beside them, small-group showings recorded where not watched live, the unseen
-  work for a response item, the baseline look and the same look at the check, the portfolio piece. Write the **Goal
-  map** table the starter asks for (`python -X utf8 scripts/unitplan.py check` reads it): one row per teaching day
-  (goal verb, exit kind produce or recognize, exit shape, a different practice shape).
-- **Field 8, safe use:** for every hands-on or moving day the clear space, surface, equipment and hazard, with the
-  discipline's rules from APPROACH.md "Safe use", each marked "from memory" unless a source page is named. Nothing
-  bought is required: a free or found-material option for each supply. A tool never judges a work or a performance.
-- **Field 9:** the family note in English and **Spanish*** (label them "English:" and "Spanish:"), asking the family's
-  yes for any showing outside class.
-- **Field 10:** each work's source page (url), the community's own sources for any tradition, what the sensitivity
-  and safety reads must study (docs/pipeline/briefs/sensitivity-read.md), and what was not seen.
+APPROACH.md has the full rule for each field. Write field 2 in its order, with its labels.
+
+- **Field 2, steps and ids:** the unit's steps by id and role; then each id the unit checks in full, with its parts, one
+  part per action, in our own words, with its limit; then the ids taught in part and what is missing. Claim only what
+  the unit teaches and one named item shows in every part (STANDARD.md, section 3.1). Use the id and the line of
+  data/standards/ncas-performance-standards-words.txt; never quote the standards, enduring understandings, essential
+  questions or model cornerstone assessments (STANDARD.md, section 2).
+- **Named in field 2:** the **technique***, the **works studied*** (at least one; two or more in a unit of 8 lessons or
+  more), the **showing*** (what, to whom, on which day, and a way to take part without performing alone), and the easier
+  and harder ways in.
+- **Each responding or connecting id** has its work named and the lesson that teaches the step.
+- **Each work on its own line:** work, maker, place, date, purpose, its label (make or perform, or look, listen and
+  learn) and its **rights*** line (public domain, the open license, or "described and linked, not copied", with the
+  page where it was checked). Public domain does not settle permission. A living maker gets "As of <month year>: ..."
+  after a check of the last 24 months.
+- **Cn10:** every task that ties art to the student's own life offers an **invented*** or **public*** option beside it (an
+  invented person, a story character, a public figure), marked the same.
+- **Sensitive ground:** the four rules in APPROACH.md. No student plays a character by an accent or a stereotype, and a
+  sacred or ceremonial work is never performed or imitated.
+- **Words of the art:** three to five taught in depth, with a picture, movement or sound and a sentence frame.
+- **Field 5:** one to four watched items, each with its **look-fors*** (met, partly, not yet; never talent, speed,
+  neatness, effort, identity or a comparison); up to four response lines; the watch group list for each lesson after the
+  first; samples at two levels; the unseen work for a response item; the baseline look and the same look at the check;
+  the kept piece. Write the **Goal map** table the starter asks for (`python -X utf8 scripts/unitplan.py check` reads
+  it): one row per teaching day (goal verb, exit kind produce or recognize, exit shape, a different practice shape).
+- **Day list:** the days in days.csv should follow APPROACH.md, "The shape of a unit", with the critique and its revision,
+  the showing and the second try all there. If one is missing, that is a fault for the layer above.
+- **Field 8, supplies and recordings:** the free or found option beside each supply, or the cost line from STANDARD.md,
+  section 3.4, where there is none. Every recording by name. A tool never judges a work or a performance.
+- **Field 8, safe use:** for every hands-on or moving day the clear space, surface, equipment and hazard, with the rules
+  from APPROACH.md, "Safe use", each marked "from memory" unless a source page is named. The step's page limits and its
+  one-child line, as written.
+- **Section field 9 matter that belongs to the whole unit:** the equal ways, for a deaf student, a blind student, a
+  student who works seated or with one hand, and a student new to English. Written for this unit. None of them only
+  watches or helps.
+- **Field 9:** the family note in English and **Spanish*** (label them "English:" and "Spanish:"), asking the family's yes
+  for any showing outside class and any recording, and saying what it costs.
+- **Field 10:** each work's source page (url), the community's own sources for any tradition, any work labeled leave
+  out and why, what the sensitivity and safety reads must study (docs/pipeline/briefs/sensitivity-read.md), and what was not seen.
 
 ## Settled (apply; do not raise)
 
@@ -96,18 +109,24 @@ change its carried list.
 - Write UTF-8 with LF line endings; a "?" standing for a lost apostrophe or accented letter fails the gate. No em
   dashes; "Curio Class" in full; US spelling; no company or product names in anything a student, teacher or family
   reads; no claim that anything was reviewed, approved or endorsed.
-- Day numbers in prose match days.csv. No day is added beyond the frame's totals. Sessions are 40 minutes in K to 8
-  and 45 minutes in 9 to 12; set-up and clean-up sit inside them. A K to 2 student says the daily line to the teacher
+- Day numbers in prose match days.csv. No day is added beyond the frame's totals. Lessons are 40 minutes in K to 5
+  and 45 minutes in grades 6 to 12; set-up and clean-up sit inside them. A K to 2 student says the daily line to the teacher
   or a partner instead of writing it.
-- 9 to 12 names the level, never a grade: in data/progressions/arts.csv grades 9, 10, 11 and 12 are data keys for
-  Levels 1 to 4 (STANDARD.md 3.2), and the read view prints them as "grade 9" and so on. Write "Level 1".
+- High school names the course and "first course" or "second course", never a grade or a "Level 1 to 4". In arts.csv the
+  grade keys 9 (first) and 10 (second), and 6, 7 and 8 for Studios 1, 2 and 3, are data keys, not the student's grade
+  (STANDARD.md, sections 3.1 and 3.2).
+- An optional drama or dance unit assumes no other unit. Its lesson 1 teaches the safe start, and its first line says
+  "optional".
+- No music unit plan is written before its recordings exist (PROGRAM.md, section 7).
+- Nothing the owner has not decided is written as settled (PROGRAM.md, section 8).
 - Readiness: unit 1's start-of-year check, where there is one, is the last ten minutes of day 1 after the hook; any
   other unit's check is given before it opens (the previous unit's last day). Day 1 opens on the hook. Where the
   skeleton's field 4 says days.csv and rule 2 disagree, plan what the plan can inside existing time and list the
   disagreement in your pull request; never change days.csv.
 - A section the skeleton flags as over 15 days: propose the breaks in your pull request; never change days.csv.
 - Error register: one misconception per letter, with its source or "from memory".
-- From the music K to 2 pilot's final reads (2026-12-09), the faults that failed every unit:
+- Three lists of faults that failed most arts units in final reads (2026-12). The units are retired; the faults are the
+  ones to expect. In music:
   - Safe-use lines list every singing, playing, playback and moving day in the Day list, check and respond days
     included, never a sample. Found sticks and pencils always carry the "never near a face" rule.
   - A wrong answer goes under the error letter whose text describes it; add a new letter rather than reuse a near one.
@@ -123,7 +142,7 @@ change its carried list.
   - An item asks every part its id and the frame's evidence line name: "or" and "if" in a prompt drop a part.
   - "Builds on" comes from the progression's `assumes` and the frame's Seams row; the showing line copies the frame's
     audience and the day days.csv gives it.
-- From the media arts and theater K to 2 final reads (2026-12-10), faults that failed most units again:
+- In media arts and theater:
   - "Browser check" or a home page never meets a frame, scope or days.csv line that says the plan records or checks a
     page: name the item page you opened. If none can be found, write "to be named" and why; never a title no checked
     page shows.
@@ -138,7 +157,7 @@ change its carried list.
     yes. The unseen work in a check is never one the unit studied.
   - A family note dates a work by the work itself, not by the edition used for its rights; a living maker's "As of"
     line says what was found and where.
-- From the dance K to 2 final reads (2026-12-10), new faults on top of the lists above:
+- In dance:
   - Date a work by its first performance, and give an archive item its own title. Read every picture book and film to
     the end, and a double bill's or program's warnings, before writing "no content note"; check a work's age advice
     on its own page. A contest, a festival or a tradition is not a work: name one dance.

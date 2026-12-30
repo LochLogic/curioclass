@@ -3152,3 +3152,30 @@ Lemay: "please make any improvements needed for what didnt go so well."
 - **The daily pool** (Lemay, 2026-12-28): Codex refills at 16:00 MST each day through 2026-12-31, and each day's pool is used
   by then. At the end of a pool, one job at a time, picked by hand for its value.
 - **The reset** (Lemay, 2026-12-29): after a long stretch, run docs/RESET-CHECKLIST.md.
+
+## 2026-12-29: Arts and Music rebuilt from the top (Lemay: "this is now the new firm path")
+
+- **The new program replaces the 20 band courses:** 51 courses (docs/courses/arts/PROGRAM.md). K to 5 is music and visual
+  art. Drama and dance in K to 5 are optional ("Make them optional"), because few elementary schools teach them.
+- **The page test:** where an adult with no arts training cannot teach something well from our pages and recordings, the
+  course is made smaller or left out, and the site says so. The course is downgraded, never the subject.
+- **Partial standards coverage is allowed in the arts and always stated:** each standard of a course's grade is checked,
+  taught in part, or not taught with a reason. This replaces the rule that an arts course teaches every standard of its
+  grade.
+- **Old arts work is scrap.** It is kept on the branch `archive/arts-20-courses-2026-12-29`, off the live path. Anything
+  reused gets a complete new read with the new framing and context; no old sign-off carries over.
+- **Not decided:** paying for recordings, outside readers and a classroom trial (later.csv L326).
+- Replaces, for the arts only: the band courses, the four high school levels, the pilots (Music K to 2, visual arts K to 2),
+  and every earlier answer about an old arts course.
+
+## 2026-12-29: Band, orchestra and choir stay light (Lemay: "i agree to keeping them light")
+
+- **Why:** a page cannot fix a bow hold or a mouth position, tune an instrument, or hear a choir blend.
+- **What they are:** companions, not courses. Band, orchestra and choir students get about 24 practice cards a year beside
+  a director; singers also have Sing Together, 20 lessons. Lighter in scope, never in quality: the same checks apply.
+- **Drama and dance** are full courses from grade 6, and optional sets in K to 5.
+
+## 2026-12-29: Sing Together is a companion course (Lemay: "as a companion course is fine")
+
+- Sing Together and the band, orchestra and choir cards are the companion group. The new arts setup is approved overall.
+- **How they show** on the site and the dashboard: a general answer is saved, details later (later.csv L329).

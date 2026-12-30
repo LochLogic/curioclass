@@ -19,9 +19,10 @@ written and passed. This covers what comes after them. `scripts/kit.py brief` pr
 5. Tell the owner what you did and stop. **A read is always done in a new chat.** Never read what this chat wrote or fixed.
    The chat that filed a failed read may fix it.
 
-**Unit 1 goes first, alone.** Write and read unit 1 of visual arts, grades K to 2. Don't start unit 2 until Claude's
-final read has turned `section:visual-arts-grades-k-to-2:1.1` green in the issue's table. After that, units go in order,
-one pull request each. A pull request for lessons (`day`) holds the whole unit: its data and every day.
+**Nothing is open now (2026-12-29).** The arts were rebuilt as 51 new courses (docs/courses/arts/PROGRAM.md), and the old
+20 are retired. Never continue, copy or fix an old arts plan. New issues get the label when the new unit plans are signed.
+Then the first unit of a course goes first, alone: don't start its second unit until Claude's final read has turned the
+first green in the issue's table. After that, units go in order, one pull request each. A pull request for lessons (`day`) holds the whole unit: its data and every day.
 
 ## Where these rules win over the job below
 

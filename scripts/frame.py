@@ -73,8 +73,35 @@ def course_list():
         return list(csv.DictReader(fh))
 
 
+def placed(course):
+    """The skill ids arts-courses.csv places in a course as lead, check or opening (empty for a course that teaches no
+    step of its own). A row with any other role places nothing, and progression.py fails it."""
+    p = os.path.join(ROOT, 'data', 'progressions', 'arts-courses.csv')
+    if not os.path.exists(p):
+        return frozenset()
+    with open(p, encoding='utf-8', newline='') as fh:
+        return frozenset(r['skill_id'] for r in csv.DictReader(fh) if r['course'] == course
+                         and r['role'] in ('lead', 'check', 'opening'))
+
+
+def returning(course, rows):
+    """The first-level steps a second arts course (grade 10 rows) reopens in its opening units: taught again and checked,
+    but their ids are not claimed there. {} for a first course, whose openings are claimed."""
+    if not any(r['grade'].strip() == '10' for r in rows.values()):
+        return frozenset()
+    p = os.path.join(ROOT, 'data', 'progressions', 'arts-courses.csv')
+    with open(p, encoding='utf-8', newline='') as fh:
+        return frozenset(r['skill_id'] for r in csv.DictReader(fh) if r['course'] == course and r['role'] == 'opening'
+                         and rows.get(r['skill_id'], {}).get('grade', '').strip() == '9')
+
+
+NO_STEPS = {'portfolio-year'}     # courses that teach no step and own no standard (arts STANDARD.md): placed: finds none
+
+
 def selector(sel, subject):
     """(progression file, row test) for a course-list `rows` cell: `grade:K` or `prefix:bio-` (the core courses), or
+    `placed:<course id>` (arts, 2026-12-29: the steps data/progressions/arts-courses.csv places in that course; one step
+    may sit in several courses), or
     parts joined by `&` (the later subjects' band courses, 2026-11-25): `file:<data/progressions name>` when the
     course's subject cell is not the file's name, `grade:K|1|2` (any of these grades), `prefix:da-|va-` (any of these
     skill id prefixes) and `strand:mu` (any of these strands). `|` keeps the cell free of commas."""
@@ -84,6 +111,8 @@ def selector(sel, subject):
         vals = tuple(v.strip() for v in re.split(r'[|,]', val) if v.strip())
         if kind == 'file':
             subject = val.strip()
+        elif kind == 'placed':
+            preds.append(lambda r, ids=placed(val.strip()): r['skill_id'] in ids)
         elif kind == 'grade':
             preds.append(lambda r, vs=vals: r['grade'].strip() in vs)
         elif kind == 'prefix':
@@ -96,6 +125,7 @@ def selector(sel, subject):
 
 
 COURSE_ROWS, COURSE_META, LEGACY, TERM, WEEKS, PINS = {}, {}, {}, {}, {}, {}
+OPTIONAL = set()  # offer = optional: a set a school may add, with no place in the year and no course-level check
 ROWS_GRADE = {}   # a one-year course over a grade range (career exploration 6-8) sits on its `rows` grade's calendar
 for _r in course_list():
     _s, _sel = _r['id'], _r['rows']
@@ -105,6 +135,11 @@ for _r in course_list():
         if len(_g) == 1 and len(re.split(r'[|,]', _g[0])) == 1:
             ROWS_GRADE[_s] = _g[0].strip().upper()
         COURSE_META[_s] = (_r['catalog_id'], _r['grade'])
+        if _sel.startswith('placed:') and _r['grade'] == '9-12':
+            # an arts first course sits on the grade 9 calendar, a second course (its own steps are grade 10) on grade 10
+            ROWS_GRADE[_s] = '10' if any(_i.split('-')[1:2] == ['h2'] for _i in placed(_s)) else '9'
+    if (_r.get('offer') or '') == 'optional':
+        OPTIONAL.add(_s)
     if _r['legacy_plan_id']:
         LEGACY[_r['legacy_plan_id']] = _s       # a plan folder kept under its old name (the math-4 pilot)
     if _r['term'] and _r['term'] != 'year':
@@ -272,8 +307,8 @@ def parse(slug):
 def meeting(slug, f):
     """(weeks the course meets, the school day its year starts after, lessons a week)."""
     days = f['days'] or YEAR_DAYS
-    if slug in TERM:
-        return YEAR_WEEKS // 2, (0 if TERM[slug] == 'fall' else YEAR_DAYS // 2), 5
+    if slug in TERM:                   # a shorter half-year course (Choreography) fills only its `weeks`
+        return WEEKS.get(slug, YEAR_WEEKS // 2), (0 if TERM[slug] == 'fall' else YEAR_DAYS // 2), 5
     years = max(1, len(f.get('years') or []))                   # a band course runs its years one after another
     days = math.ceil(days / years)
     weeks = YEAR_WEEKS
@@ -389,6 +424,8 @@ def calendar_rows():
     (days_calendar), else from its frame's unit days and Course-level checks table, spread evenly."""
     out = []
     for s in found():
+        if s in OPTIONAL:              # a school places an optional set where it likes
+            continue
         f = parse(s)
         cal = days_calendar(s, f)
         if cal is None:
@@ -565,6 +602,10 @@ def check(slug, cal_rows=None):
     if f['units'] is not None and len(tab) != f['units']:
         fails.append('%s: **Units.** says %d, the Units table has %d rows' % (slug, f['units'], len(tab)))
     own = {r['skill_id']: r for r in rows(subject) if test(r)}
+    if not own and slug not in NO_STEPS:
+        fails.append('%s: its rows cell finds no progression row' % slug)
+    if own and slug in NO_STEPS:
+        fails.append('%s: this course teaches no step of its own, but %d are placed in it' % (slug, len(own)))
     parts = lettered(subject)
     seen = {}
     day_sum = 0
@@ -576,6 +617,8 @@ def check(slug, cal_rows=None):
         else:
             fails.append('%s unit %s: Days is not a number' % (slug, n))
         ids = split(u.get('Skills', '').replace('`', ''))
+        if slug in NO_STEPS and [i.lower() for i in ids] == ['none']:
+            ids = []                     # a course that teaches no step says None
         owned_codes, contrib = set(), set()
         for i in ids:
             if i not in own:
@@ -584,6 +627,8 @@ def check(slug, cal_rows=None):
             if i in seen:
                 fails.append('%s: skill %s in units %s and %s' % (slug, i, seen[i], n))
             seen[i] = n
+            if subject == 'arts' and i in returning(slug, own):
+                continue          # an entry step met again: a second course claims second-level ids only (STANDARD.md)
             owned_codes |= {c for c in split_codes(own[i]['standard']) if not c.startswith('~')}
             contrib |= {c[1:] for c in split_codes(own[i]['standard']) if c.startswith('~')}
         cell = u.get('Owned standards', '').replace('`', '')
@@ -639,13 +684,19 @@ def check(slug, cal_rows=None):
     if 'paper path' not in brief.lower():
         fails.append('%s: The course in brief names no paper path (lesson 14)' % slug)
     ch = f['checks']
-    if not ch:
+    if slug in OPTIONAL:
+        # each unit of an optional set stands alone and ends in its own check, so the course has none, and says so
+        if ch or not re.match(r'\W*None\b', section(t, 'Course-level checks').strip(), re.I):
+            fails.append('%s: an optional set has no course-level check; write "None" and why' % slug)
+        if f['days'] is not None and day_sum != f['days']:
+            fails.append('%s: unit days add to %d; the course has %d and no other days' % (slug, day_sum, f['days']))
+    elif not ch:
         fails.append('%s: no course-level check could be read from Course-level checks' % slug)
     for c in ch:
         if not c['review'] and not c['respond']:
             fails.append('%s: course-level check "%s" has no respond day (lesson 1)' % (slug, c['label'][:40]))
     head, _ = table(section(t, 'Course-level checks'))
-    if head != ['Check', 'After unit', 'Check days', 'Respond days', 'What it checks']:
+    if slug not in OPTIONAL and head != ['Check', 'After unit', 'Check days', 'Respond days', 'What it checks']:
         notes.append('%s: Course-level checks is not in the one table shape '
                      '(| Check | After unit | Check days | Respond days | What it checks |)' % slug)
     if f['days'] is not None and ch and calendar(slug) is None:
@@ -738,7 +789,7 @@ def row_of(s):
     return {'course': s, 'catalog_id': cat, 'subject': COURSE_ROWS.get(s, ('',))[0], 'grade': g, 'title': f['title'],
             'units': f['units'] or '', 'days': f['days'] or '', 'minutes_min': f['minutes'][0] or '',
             'minutes_max': f['minutes'][1] or '', 'per_week': f['per_week'] or '',
-            'weeks': weeks if f['days'] else '', 'term': TERM.get(s, 'year'),
+            'weeks': weeks if f['days'] and s not in OPTIONAL else '', 'term': TERM.get(s, 'year'),
             'legacy_plan_id': next((k for k, v in LEGACY.items() if v == s), '')}
 
 
