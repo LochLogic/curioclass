@@ -33,12 +33,12 @@ with fresh horses for the khan's messengers. Limit: written for the khans' own f
 
 **Fact card (ours).** Temujin was proclaimed Chinggis Khan in 1206 and died in 1227; his armies took much of north
 China (the Jin state fell in 1234, after his death) and, after the Khwarazm shah's side killed Mongol envoys sent
-about trade, destroyed the cities of Khwarazm in Central Asia (1219 to 1221). Skilled captives from conquered cities
-were carried off to work for the khans; Rubruck met one, a goldsmith from Paris, at Karakorum. Chinggis's grandson Hulegu sacked Baghdad in 1258. By the
+about trade, destroyed the cities of Khwarazm in Central Asia (1219 to 1221). Mongol armies carried skilled captives
+off from conquered cities to work for the khans; Rubruck met one, a goldsmith from Paris, at Karakorum. Chinggis's grandson Hulegu sacked Baghdad in 1258. By the
 1260s the empire had split into four khanates: the Golden Horde, the Chagatai khanate, the Ilkhanate in Persia, and
 the Yuan in China, where Khubilai Khan ruled from 1260 to 1294, named his dynasty Yuan in 1271 and conquered the Song
 by 1279. In 1287 the Ilkhan sent Rabban Sauma to Europe to seek an alliance against the Mamluks of Egypt. Yuan rule
-ended in 1368, and the Ming dynasty followed.
+ended in 1368, and the Ming dynasty followed. Mongols are a living people, and Mongolia honors Chinggis today.
 
 Where it lies: Karakorum, the first capital, on the Mongolian steppe; Khanbaliq (today's Beijing), Khubilai's
 capital in north China; Samarkand and Bukhara, in Khwarazm's lands of Central Asia; Baghdad, on the Tigris in

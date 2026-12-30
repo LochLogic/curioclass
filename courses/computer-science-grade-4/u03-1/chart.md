@@ -2,7 +2,7 @@
 piece: blank
 course: computer-science-grade-4
 unit: 3.1
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Our library chart
@@ -10,6 +10,7 @@ credit: ours
 Work code __________    Invented for practice.
 
 Our question ______________________________________
+
 | Kind | Book count |
 | --- | --- |
 |    |    |

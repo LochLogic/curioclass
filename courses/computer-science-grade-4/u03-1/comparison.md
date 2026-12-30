@@ -2,18 +2,19 @@
 piece: blank
 course: computer-science-grade-4
 unit: 3.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 ---
 # Compare the choices
 
 Work code __________    Invented for practice.
 
-| Case | Who counts | What | Why | Person | Group |
-| --- | --- | --- | --- | --- | --- |
-| School |  |  |  |  |  |
-| Park |  |  |  |  |  |
-| Shop |  |  |  |  |  |
+<table style="table-layout: fixed">
+<tr><th style="width: 12%">Case</th><th>Who counts</th><th>What</th><th>Why</th><th>Person</th><th>Group</th></tr>
+<tr><td style="height: 0.62in">School</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td style="height: 0.62in">Park</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td style="height: 0.62in">Shop</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Wait evidence ______________________________________
 
