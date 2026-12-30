@@ -7,7 +7,7 @@ credit: ours
 ---
 # Report 5c
 
-How did the Court’s approach to compelled expression affect families across Gobitis and Barnette?
+Compelled expression in Gobitis and Barnette.
 
 Weigh national unity, refusal and evidence of persecution.
 

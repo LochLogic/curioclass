@@ -9,13 +9,17 @@ credit: ours
 
 Background • Dred Scott, 1857, denied national citizenship to Black descendants of enslaved Africans. Date the Fourteenth Amendment separately.
 
-Plessy • 1896 • State law required separate railway cars by race.
+Plessy • 1896 • Louisiana required railroads to separate passengers by race in supposedly equal accommodations.
 
-Brown, majority, 551. The Court upheld separation, treating “social equality” as a matter of voluntary choice rather than a legal duty.
+Brown, majority, 540, 544 and 551. The Court upheld forced separation as consistent with equality before the law. It treated “social equality” as a matter of voluntary choice.
 
 Harlan, dissent, 559. “There is no caste here.” He opposed legal ranks among citizens.
 
-Brown • 1954 • Warren, unanimous, 486–488 and 495. A Kansas court relied on comparable buildings and other resources despite evidence of harm. The Supreme Court held that public school segregation denied equal protection. “Separate educational facilities are inherently unequal.” Inherently means by their nature.
+Brown • 1954 • Warren, unanimous, 486–488 and 494–495.
+
+Findings • The Kansas federal district court found that segregation harmed Black children’s learning. Schools had comparable buildings, transportation, courses and teacher qualifications.
+
+Outcomes • The district court denied the families’ request to end segregation. The Supreme Court found a denial of equal protection. “Separate educational facilities are inherently unequal.” Inherently means by their nature.
 
 Obergefell • 2015 • Couples sought marriage licenses or recognition of lawful out-of-state marriages.
 
