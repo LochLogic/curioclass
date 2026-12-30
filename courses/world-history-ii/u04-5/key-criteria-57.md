@@ -33,9 +33,9 @@ Industrial fighting drew on overseas soldiers and laborers and reached into fact
 
 New governments faced costly rebuilding while families coped with lost income and deaths. Grief fed writers’ doubts about old ideals. Artistic experiments already underway before 1914 cannot have begun with the treaty.
 
-**4** Use both objects in the integrated response. Compare leaders, identify exclusion, evaluate a remedy and institutional limit and defend a view on inevitability.
+**4** Use both objects in the integrated response. Compare what two countries’ leaders wanted, accepting “France” or “Britain” without a leader’s name. Identify exclusion, evaluate a remedy and institutional limit and defend a view on inevitability.
 
-Clemenceau sought compensation for damage like the torn terrain in P4. Wilson favored cooperation through the League. P2 shows both remedies. Excluding Germany risked resistance, yet governments could choose cooperation, so failure was possible without being certain.
+French leaders sought compensation for damage like the torn terrain in P4. Wilson favored cooperation through the League. P2 shows both remedies. Excluding Germany risked resistance, yet governments could choose cooperation, so failure was possible without being certain.
 
 **4a** Connect one domestic stabilizing aim, a Covenant mechanism and constitutional non-ratification to participation.
 
