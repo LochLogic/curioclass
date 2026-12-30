@@ -30,15 +30,18 @@ Clock step ______ seconds   Stop rule ______
 
 ## Water only
 
-Change and reason ______  Height ______   Drop size ______
+Date ______   Change and observation ______  Height ______   Drop size ______
 
 Count through first overflow. Mark incomplete resets.
 
 
-| Run | Dispenser | Timer | Observer | Counter | Recorder | Drops | Reset |
+| Run | Dispenser | Timer | Observer | Counter | Recorder | Drops | Reset / flag |
 |---|---|---|---|---|---|---|---|
 |     |     |     |     |     |     |     |     |
 |     |     |     |     |     |     |     |     |
 |     |     |     |     |     |     |     |     |
 |     |     |     |     |     |     |     |     |
 |     |     |     |     |     |     |     |     |
+| 6 / ID ___ |     |     |     |     |     |     |     |
+
+Use row 6 for a fresh retry or supplied sixth start. Keep every failed row.

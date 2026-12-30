@@ -786,7 +786,7 @@ C2-P96-11,Only the grant mattered.,,,,No course error register. Ask what precede
 s06-R1,Freedom made the schools equally accessible.,,,,No course error register. Separate the end of slavery from school access.
 s06-R2,The school proves equal opportunity.,,,,No course error register. Check political access separately.
 s06-X97,Both schools are public so pupils have the same choices.,,,A,The law shuts Black pupils out of the white school. Biased decisions prevent Black applicants from registering and reduce their political voice.
-s06-X98,A threat cannot affect anyone except its target.,,,Q,"Fear could discourage registration and joint bargaining, reducing political voice and leverage over rent. An independent tenant log could show whether attendance fell. Accept another record tied to a prediction."
+s06-X98,A threat cannot affect anyone except its target.,,,Q,Fear could deter registration and weaken voting power. Avoiding meetings could weaken joint bargaining over rent. I’d expect fewer joint proposals in separate tenant minutes. Require both mechanisms and a further prediction beyond attendance in an independent record.
 s06-X99,The public label guarantees equal access.,,,A,"Despite freedom and teacher training, lost high school preparation could limit jobs and savings for the next generation’s schooling. The ruling supplies no later access or earnings data."
 s06-X99,A ruling erased every earlier loss immediately.,,,B,"Despite freedom and teacher training, lost high school preparation could limit jobs and savings for the next generation’s schooling. The ruling supplies no later access or earnings data."
 s06-X99,Lower attainment proves lower ability.,,,C,"Despite freedom and teacher training, lost high school preparation could limit jobs and savings for the next generation’s schooling. The ruling supplies no later access or earnings data."
@@ -828,13 +828,13 @@ s06-P98-2,All states since 1871.,,,Q,"Twelve Southern states, 1877 to 1950."
 s06-P98-3,Hill proves the full regional count.,,,Q,The study documents regional intimidation. Hill separately reports pressure to abandon public activity. His earlier experience illustrates a mechanism outside the study period and cannot represent every case.
 s06-P99-1,Coming first proves causation.,,,B,Flooding could have blocked deliveries. A sequence alone leaves the cause uncertain.
 s06-P99-2,Individual attention was measured.,,,C,Crowded rooms. Less individual attention is inferred.
-s06-P99-3,Used books prove lower ability.,,,C,"Missing books are documented. Less practice could reduce preparation, narrow employment choices and leave less income to save toward later education. Those links are possibilities."
-s06-P100-1,Only the government acted.,,,D,Former pupils contributed to the school.
-s06-P100-2,The speaker reports every reader’s view.,,,E,The speaker describes smiling while feeling pain.
-s06-P100-3,Everyone shared the club’s explanation.,,,E,"The storyteller reports a social circle’s defense of its membership, exposing disagreement over skin shade. Dunbar’s collective speaker reveals concealed pain from inside the group."
+s06-P99-3,Used books prove lower ability.,,,C,"Some pupils lacked books. Less practice could weaken preparation and narrow job choices. Lower pay could leave less to save for a child’s school supplies. Only the shortage is documented. Start with a shortage or secondhand books. Justify the links through preparation, jobs and savings to the next generation’s schooling. Mark all effects as inferences, including any claim that used books might be outdated."
+s06-P100-1,Only the government acted.,,,D,"Former pupils gave $12 for books, so the school drew on private support beyond official funding. Accept the repair gift too."
+s06-P100-2,The speaker reports every reader’s view.,,,E,The speaker describes smiling while feeling pain. Another contrast is the mask’s grin and its deception.
+s06-P100-3,Everyone shared the club’s explanation.,,,E,"The storyteller reports the club’s defense of its membership rules, exposing disagreement over skin shade. Dunbar’s collective speaker reveals concealed pain from within. Another reading contrasts the distance in “declared” with the direct admission of concealment in “we.”"
 s06-P101-1,Everyone agreed is documented.,,,E,Strike “everyone agreed.” Publication alone cannot document agreement.
 s06-P101-2,The defense was written before the Civil War.,,,E,"April 4, 1885. It disputed the extent of library rejection."
-s06-P101-3,The critics addressed the same question.,,,I,Huck destroys a letter that could betray Jim. Hartford questioned evidence of widespread rejection. In 2000 critics questioned compulsory reading because of harmful language. The story alone cannot settle either debate.
+s06-P101-3,The critics addressed the same question.,,,I,"Huck destroys a letter that could betray Jim. In 1885 Hartford questioned widespread library rejection. In 2000 critics opposed required reading because of harmful language. The story records neither library decisions nor readers’ responses, so it cannot settle either dispute."
 s06-P102-1,Only the land west of the river.,,,F,"The southeastern homeland in Georgia, where the state asserted authority."
 s06-P102-2,The strips show no common space.,,,F,H and R overlap between 104° and 103° west.
 s06-P102-3,The money returned the land.,,,L,The treaty promised undisturbed occupation. Congress took the Hills and the award addressed value with interest without restoring the land. Oglala government at Pine Ridge and Rosebud government at Rosebud continue.
@@ -875,11 +875,11 @@ s06-P109-4,All holders freely accepted a gift.,,,K,"The log shows short supply, 
 s06-P109-4,Every citizen automatically gets a ballot.,,,H,"The log shows short supply, not use by each pupil. The letter shows one response, not general opinion. The proposal lacks a decision. Eligibility permits application without proving admission. Judge one panel only."
 s06-P97-4,Freedom guarantees admission to both.,,,A,The academy blocks schooling. The trade blocks access to training despite legal freedom.
 s06-P98-4,Opening a library gave them access everywhere.,,,A,They made books available while the museum still excluded them.
-s06-P98-5,A fund guarantees a permit.,,,A,They can pool help but lack permission for that meeting.
-s06-P98-6,Public means anyone can enter.,,,A,The trainee lacks the required invitation.
-s06-P99-4,Each threat matters only to the individual targeted.,,,Q,Regional intimidation could restrict public participation. Hill faced demands to abandon preaching and political allegiance in one earlier case.
+s06-P98-5,A fund guarantees a permit.,,,A,They can pool resources to help each other but lack permission to hold the meeting.
+s06-P98-6,Public means anyone can enter.,,,A,No. Without an invitation the trainee fails the workshop’s admission rule.
+s06-P99-4,Only one person at one meeting could be affected.,,,Q,Residents could avoid council meetings. Repeated targeting across towns and official inaction could sustain the threat.
 s06-P100-4,The June decree proves every vacancy was filled.,,,B,Hiring records after June could identify appointees.
-s06-P100-5,The public label guarantees entry.,,,A,The visitor lacks the required permit.
+s06-P100-5,The public label guarantees entry.,,,A,No. Without a permit the visitor fails the laboratory’s admission rule.
 s06-P100-6,A higher score proves more talent regardless of preparation.,,,C,"Unequal study time could affect scores, so the comparison cannot establish greater talent."
 s06-P101-4,The essay ended exclusion everywhere.,,,D,One essay found a route to publication. Other barriers may remain.
 s06-P101-5,Two copies establish two independent reactions.,,,E,One writer supplies one response.
@@ -889,3 +889,18 @@ s06-P100-7,The mask shows what every reader feels.,,,E,The speaker exposes pain 
 s04-P71-9,Getting any wages makes both workers free to quit.,,,B,"The mill worker could quit while an enslaver could compel labor. The binder controls her wages, another distinction from forced surrender. She can still be barred from press work."
 s04-P71-10,Keeping wages guarantees every job is open.,,,X,No. Keeping pay for binding gives no right to another job. The hiring rule bars women from press work.
 s04-P71-11,One record speaks for everyone.,,,H,Identify the maker or subject and a missing perspective. A rule for one binder cannot establish every worker’s experience. An official’s account alone cannot establish participants’ intentions. Accept a supported limit from the chosen file.
+s06-P97-6,Freedom guarantees any job.,,,A,The manager blocks freed workers from operating looms by denying the training required for that job.
+s06-P98-7,The clinic guarantees all services.,,,A,They built a clinic. That does not establish equal access because the town still denies them water service.
+s06-P98-8,Public means open to visitors.,,,A,No. The visitor fails the residency rule.
+s06-P99-5,Only a single juror could be affected.,,,Q,People might avoid jury service. Repeated threats or official tolerance across counties suggest a pattern.
+s06-P100-8,Permission proves enrollment.,,,B,Dated enrollment rolls could show whether women registered after the rule changed. Attendance would require a separate record.
+s06-P100-9,Anyone can enter a public archive.,,,A,No. The walk-in fails the appointment requirement.
+s06-P100-10,Scores measure only talent.,,,C,Extra help could affect scores independently of talent.
+s06-P101-7,Exclusion ended everywhere.,,,D,One production secured a stage. Other theaters may still exclude the writer.
+s06-P101-8,Three bulletins give three opinions.,,,E,One. All three quote one listener.
+s06-P101-9,The author approves of cheating.,,,I,The sailor boasts. The author’s attitude is unknown.
+s06-P101-10,Four buyers praised it.,,,E,One. Both pairs of citations lead to Ada Bell’s May 3 letter.
+s06-P101-11,The novelist approves of hiding the prize.,,,I,The diarist approves. The novelist created that voice and could disagree.
+s06-P101-12,Three towns establish three independent judgments.,,,E,One. All three papers reprint the same writer’s judgment.
+s06-P98-9,Both fit because both events were in the region.,,,Q,1880 falls between 1877 and 1950. The 1960 event came after the study period.
+s06-P99-6,The ruling covered only trains.,,,B,"US Supreme Court, 1954, public schools."

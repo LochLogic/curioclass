@@ -821,8 +821,8 @@ s08-X116,This mine was in Mexico.,,,E,mine location | compulsory draft and plaus
 s08-X116,Every shipment went through Spain.,,,L,mine location | compulsory draft and plausible land mechanism | intermediaries and Pacific exchange
 s08-X116,A route creates farmland.,,,P,mine location | compulsory draft and plausible land mechanism | intermediaries and Pacific exchange
 s08-P117,About 17.6 percent using arrivals.,,,M,15 percent or equivalent
-s08-X117,Both totals stop in 1700.,,,F,regional location and route | differing Kongo roles and traders | dated estimates with meanings | evidence limit
-s08-X117,All port communities shared the profits equally.,,,C,regional location and route | differing Kongo roles and traders | dated estimates with meanings | evidence limit
+s08-X117,Both totals stop in 1700.,,,F,Benguela south of Kongo in West Central Africa and forced route to Brazil | differing Kongo roles and Portuguese traders | dated estimates with meanings | why aggregate counts cannot establish an individual fate
+s08-X117,All port communities shared the profits equally.,,,C,Benguela south of Kongo in West Central Africa and forced route to Brazil | differing Kongo roles and Portuguese traders | dated estimates with meanings | why aggregate counts cannot establish an individual fate
 s08-X118,The gifts prove the whole region gained power.,,,G,coastal inference from supplies | omitted perspective and constraint
 s08-X119,All captives felt relief.,,,G,recognition and relief amid coercion | date-based limit
 s08-X119,He witnessed a crossing in the 1600s.,,,U,recognition and relief amid coercion | date-based limit
@@ -879,17 +879,17 @@ s08-P116-1,Every traveler went the entire distance.,,,x,A genuine gap in route e
 s08-P116-2,It speaks for all councils everywhere.,,,G,council and recorded March proceedings | defensible limit
 s08-P116-3,Both places are the same mine in Mexico.,,,E,Andean match in Bolivia with reason | chronological limit using both dates
 s08-P116-4,Every shipment first had to cross Spain.,,,L,local supply and merchant links | silver to Asia and Chinese goods back through Manila and Acapulco | limits for one shipment and specific linking evidence
-s08-P117-1,The mine was in Mexico and all trade crossed Spain.,,,E,Distinct locations and a possible field decision with the pacific link.
+s08-P117-1,The mine was in Mexico and all trade crossed Spain.,,,E,Mexico distinct from Bolivia with Potosí in Bolivia | plausible planting decision linked to mine demand | Pacific crossing to Manila and exchange with Asian merchants.
 s08-P117-2,Both counts end with this unit.,,,F,Extended time span and an exclusion before boarding.
-s08-P117-3,Afonso opposed all enslavement and everyone else freely joined.,,,I,Caribbean branch and organized force tied to demand with distinct kongo roles.
+s08-P117-3,Afonso opposed all enslavement and everyone else freely joined.,,,I,Caribbean branch and organized force tied to demand with distinct Kongo roles.
 s08-P118-1,The gate’s presence is the interpretation.,,,x,Purpose distinguished from observation.
 s08-P118-2,Start with the 68 that remained.,,,M,Starting population and a limit on gains.
-s08-P118-3,An order proves what everyone did.,,,G,Writer interests linked to audiences.
-s08-P118-4,Two letters prove independently that the king lost all control.,,,G,Complaint and rule weighed against the claim with a common-author limit.
-s08-P119-1,The committee writes for every town resident equally.,,,G,A persuasive purpose tied to the recipient.
+s08-P118-3,"The overseer received the order, so the workers must have cleared the field willingly.",,,G,Link both interests to audiences. Distinguish the reported order from evidence of completion and workers’ experience.
+s08-P118-4,Two letters prove independently that the king lost all control.,,,G,Purpose and reach of each letter. judgment about Kongo’s control. shared authorship limits independent confirmation.
+s08-P119-1,The committee just wants to count classes for the whole town.,,,G,Plausible intended result. detail linked to the treasurer’s role.
 s08-P119-2,The ruler could copy the order twice.,,,G,A separate observer with relevant access.
-s08-P119-3,Publication belongs inside the unit dates.,,,U,The later century and publication distinguished from the unit.
-s08-P119-4,The history proves exactly what happened on his ship.,,,G,An attributed phrase and condition with a reason for an independent check.
+s08-P119-3,He crossed in 1789 because the book came out then.,,,U,"Unit, recalled century and publication placed. why publication cannot date the crossing."
+s08-P119-4,The history proves exactly what happened on his ship.,,,G,Attributed phrase or identified summary and condition | comparison with the history note | claim requiring checking and why independent evidence is needed.
 s08-P120-1,All children automatically inherit it.,,,x,A limit on what the adult rule establishes.
 s08-P120-2,Publication proves everyone shared that memory.,,,G,One writer’s reach and the time between events.
 s08-P120-3,Nature determined the child’s rights.,,,O,Lawmaking linked to enforcement and status.
@@ -897,8 +897,8 @@ s08-P120-4,Dividing the tasks means people chose them.,,,I,A specific imposed ta
 s08-P121-1,The line reveals every traveler’s identity.,,,x,A gap about people behind a route.
 s08-P121-2,Household service means freedom and safety.,,,H,Coercive authority and need for evidence about children.
 s08-P121-3,The mountains alone organized the settlements.,,,x,A human choice and its possible effect.
-s08-P121-4,Every signal described today was used exactly that way in 1650.,,,U,A historical link and a present account with a limit on dating.
-s08-P121-5,Remaining aboard proves that everyone agreed to sail.,,,I,Collective opposition aboard under confinement.
+s08-P121-4,Every signal described today was used exactly that way in 1650.,,,U,Historical trails and present community account distinguished. shared knowledge explains communication. limit on dating a particular signal.
+s08-P121-5,Remaining aboard proves that everyone agreed to sail.,,,I,Specific collective action aboard. explanation of how it challenged control under confinement.
 s08-P110-5,The arrow length gives the exact storage bill.,,,x,One possible cost and why it cannot be read from the sketch.
 s08-P111-5,Everyone who spoke Arabic had the same faith.,,,G,Example linked to a limit on inferring belief.
 s08-P112-5,"Every port was purchased, including Goa on the Atlantic.",,,R,Supported port advantage linked to royal power | route around Africa and aim | Goa on India’s west coast beside the Indian Ocean north of the landing.
@@ -930,3 +930,18 @@ s08-P114-5,Vale chose to send a gift.,,,I,original payment | reversed payment | 
 s08-P115-5,The visitor could know everyone’s motives.,,,G,original boundary | added discussion | remaining limit
 s08-P116-5,The line proves who traveled and what they carried.,,,P,two gaps | evidence for each | bounded connection
 s08-P115-2,Everyone chose the lessons.,,,J,Distinguish attendance under an order from free choice.
+s08-P117-4,Both accepted freely if both worked.,,,I,Safe refusal identified. consequence compared.
+s08-P118-5,Rui’s payment proves everyone gained.,,,C,Named recipient. omitted loss and who bore it.
+s08-P119-5,Use 72 because those boats returned.,,,M,Departure base with reason.
+s08-P119-6,The full estimate stops in 1700.,,,F,Estimate span. overlap beyond unit.
+s08-P121-6,Both are free if they obey.,,,I,Safe refusal. penalty for the other worker.
+s08-P121-7,Indoor work was always gentle.,,,H,Denial of movement defeats a claim of mild treatment.
+s08-P121-8,All earlier children were free.,,,N,Bondage under Justinian through the mother's continuous enslaved status | free birth because Mexica debt bondage did not pass to children | earlier inheritance existed and varied.
+s08-P121-9,Birth alone naturally decided rights.,,,O,Human classification and enforcement distinguished from biology.
+s08-P118-6,"Most arrived, so Mara arrived.",,,C,Arrival uncertain | no personal link in the tally.
+s08-P118-7,"The note says carts, so no other purpose is possible.",,,x,Plausible rival purpose | evidence and how it favors one purpose.
+s08-P119-7,Lina was missing because fewer people landed.,,,C,Missing status uncertain | no identification of those missing.
+s08-P119-8,The treasurer’s title proves the committee needs money.,,,G,Plausible rival purpose | evidence and how it favors one reading.
+s08-P120-5,The rule for adults tells us what every child inherited.,,,N,Two possible rules | evidence and how it distinguishes them.
+s08-P121-10,Two wells prove the water carriers maintained the path.,,,G,Two plausible explanations of upkeep | evidence and how it favors one explanation.
+s08-X117,Everyone leaving Benguela survived because millions arrived.,,,C,Totals do not identify individual survivors. Use the named traveler register.

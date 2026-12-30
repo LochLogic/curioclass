@@ -237,7 +237,7 @@ removal account,95,95 96,numbered folder,student,"Keep the student sheet with th
 mid-year key,93,93 94 95 96,teacher folder,room,Record and cues stay private.
 repair choices,96,96,numbered folder,student,Copy with school access on the reverse.
 school access,96,96 97 98 99,numbered folder,student,Return on day 97. Retain for separate repairs and the recheck.
-Rules and participation,97,97,numbered folder,student,Folded reading and organizer.
+Rules and participation,97,97 102 104,numbered folder,student,Folded reading and organizer. Retain the keyed removal map and marks in numbered folders for days 102 and 104.
 Racial terror and enforcement,98,98 99,numbered folder,student,Day 98 folded reading and organizer. On day 99 the teacher reads the quiet summary from a retained copy.
 Schooling and wealth,99,99,numbered folder,student,Folded reading and organizer.
 Black colleges and writers,100,100,numbered folder,student,Folded reading and organizer.
@@ -251,8 +251,9 @@ Rights and citizenship,107,107,numbered folder,student,Folded reading and organi
 Freedom after 1877,108,108 109,secure assessment file,student,Issue at the named sitting only. Collect both pieces.
 Revision and transfer,109,109,numbered folder,student,One group panel per writer.
 Unit 6 question board,97,97 98 99 100 101 102 103 104 105 106 107,wall,room,Cover for assessment.
-Unit 6 source notes,97,97 98 99 100 101 102 103 104 105 106 107,folder,student,"Timeline, scale, removal key and blank organizers. Keep day 97 marks for 102."
+Unit 6 source notes,97,97 98 99 100 101 102 103 104 105 106 107,folder,student,"Timeline, scale and blank organizers. The removal key stays on Rules and participation."
 Unit 6 writing supplies,97,97 98 99 100 101 102 103 104 105 106 107 108 109,desk,student,Pencil and lined paper.
 Unit 6 tickets,97,97 98 99 100 101 102 103 104 105 106 107 109 110,dated packets,student,Half slips. Return privately next class.
 Unit 6 evidence record,97,97 98 99 100 101 102 103 104 105 106 107 108 109,teacher file,room,"Private keys, groups and record."
 lodging return 4.5,65,65 71,private folder,student,"Retain the numbered day 64 ticket from courses/us-history-i/u04-4/ticket-64.md after an unresolved lodging retry on day 65. Use its log for the written move on day 71, including at home."
+Unit 6 teacher set,97,97 98 99 100 101,teacher file,room,"Board marker, scissors, section opener and family note master. Student folders are numbered, one each."

@@ -10,7 +10,7 @@ credit: ours
 
 Name __________________________   Date __________
 
-Build your investigation account under the four headings using the revised plan, your repeat record and the graphed liquid comparison. Justify an improvement and a limited attraction inference, including resistance to compression.
+Build your account from the revised plan, repeat record and graphed liquid comparison. Use instrument steps and repeat spread to justify precision and data amount. Explain trade-offs among repeats, cost, risk and time. Justify the improvement and a limited attraction inference, including resistance to compression.
 
 Measure, variables and controls
 
