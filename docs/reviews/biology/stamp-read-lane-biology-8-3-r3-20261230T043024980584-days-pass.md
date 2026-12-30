@@ -1,0 +1,52 @@
+STATUS: PASS
+Line: days biology 122-123
+
+I read days 122 and 123 in full, in order, including their student and home routes. I traced the assessment questions to earlier teaching, checked the saved spoken record and amendment, and followed the response assignments into the Unit 9 plan. I found no additional day-level FIRM. The two section-level timing faults also affect these pages and must be resolved before the section proceeds. They are counted once in the section report.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `courses/biology/u08-3/d122.md:79-81` | SOFT | other | The 60-minute marking total agrees with the unit plan, but the page does not name when the full marking and folder preparation happen before day 123. The two minutes per student also cover reading the amended speech, entering four scores, recording the priority and writing the cue. | Name the marking sessions before day 123, for example 30 minutes after day 122 and 30 minutes before day 123. Mark all three components in full. Give a separate preparation allowance for filing the private returns if it falls outside the 60 minutes. |
+| `courses/biology/u08-3/d122.md:58-67` | SOFT | handoff | The home assessment preserves independence, but it leaves the subsequent private cue and assignment to the parent's inference. The next home lesson assumes both exist. | After the home review, tell the adult to retain the packet and amended contribution, identify the first repair and any separate woodland need, and prepare the private cue before the next lesson. Keep scores out of the home directions. |
+| `courses/biology/u08-3/d123.md:46-52` | SOFT | one-adult | Each five-minute round assigns all five minutes to reading, tracing, checking, writing and comparing. The page leaves the movement between different first- and second-round assignments implicit. A class of 30 will seldom divide evenly by error letter. | Keep students in ten seated trios. Give each student the assigned row in the private cue. Specify how students with different assignments work side by side, rotate roles and check their own records without changing seats. |
+| `courses/biology/u08-3/d123.md:48-52` | SOFT | key | Fifth-minute peer checking has a named time. The teacher's correct contrasts are present, but the page does not explicitly release them to the groups the teacher is not guiding. | In the fifth minute of each round, after everyone has written, uncover a short answer column for the active assignments. Have partners check their evidence and amend one unsupported claim. Keep individual comparison columns covered. |
+| `courses/biology/u08-3/d123.md:103-105` | SOFT | handoff | The 20-minute marking total is explicit. The timing of the two marking passes before day 124 is implicit, and the page does not distinguish the closely checked work from practice that stays with students. | Name ten minutes after day 123 for the coast slips and ten before day 124 for the two readiness findings. State that the practice boxes stay in students' folders after in-class checking. |
+
+Counts: 0 FIRM, 5 SOFT  
+Day 122: 0 FIRM, 2 SOFT  
+Day 123: 0 FIRM, 3 SOFT
+
+Data fixes for the lead: none beyond the section report.
+
+For the layer above: the opening and board preparation conflicts are recorded in the section report. No additional change requested.
+
+Checked / not checked:
+
+- **Day 122 engine.** The Check engine explicitly exempts retrieval, `Show:` and a separate exit ticket. Both 20-minute tasks are independent. The three-minute review is silent, collection is by row, and no second speech is collected. The regular parts total 5 + 20 + 20 + 3 + 2 = 50 minutes. The home route totals 48 minutes. The preview conflict and 46-minute shortened sitting are counted above.
+- **Day 123 engine.** The Respond opening retrieves day 100 inheritance through `s08-P123-1`. The teacher scans 30 marks × 2 seconds = 60 seconds and has separate responses for many and few misses. Two minutes opening folders and one minute scanning leave two minutes for retrieval, showing and correction. The 15-minute independent part contains two guided minutes and 3 + 4 + 4 + 2 = 13 genuine solo minutes, meeting the floor. The woodland retry identifies the group needing the teacher and gives peers evidence-location work.
+- **Day 123 timing.** The full route totals 5 + 10 + 15 + 5 + 5 + 10 = 50 minutes. Dropping the second explanation leaves 45 minutes, with the coast slips stacked and boxes filed. The home route totals 4 + 6 + 5 + 10 + 15 = 40 minutes. The closing readiness tasks retain five minutes each.
+- **Reading load.** Using `lesson.words()`, the transfer packet contains 390 words, with 189 on the island portion and 201 on the valley portion. Even counting the separate 38-word day frame gives 428 words against the 450-word limit. Day 123's frame and practice questions contain 153 words before excluding the three prompts explicitly read aloud. The coast stem contains 53 words and the two readiness panels contain 65 combined. Assigned repair rows fit the remaining allowance. Students are not directed to read every repair row independently.
+- **Safety and privacy.** Both days use paper evidence. No specimen, chemical, food, movement hazard or required personal disclosure appeared. Earlier arguments, individual speech records and corrections are handled privately.
+
+**Question-by-question teaching and answer exposure**
+
+| Item | Where the requested reasoning was taught | Where I checked for the answer |
+|---|---|---|
+| `s08-E1` A | `d113.md:45`, `d116.md:43,53-59`, `d118.md:56` teach inherited differences, surviving young, matched comparisons and alternative explanations. | `packet.md:13-29`, the day 121 cue, day 122 directions and prior disturbance and generation records. The packet provides observations. Students must judge the claim, connect reproduction to population growth and supply a limitation. |
+| `s08-E1` B | `d117.md:53,59`, `d118.md:36`, `d119.md:56` distinguish separation from reproductive evidence. | The fish record and prompt, earlier shrimp and breeding comparisons, and the prior exit. The new fish judgment and its limit are not supplied as an answer. |
+| `s08-E1` C | `d118.md:52,56`, `d119.md:44`, `d120.md:51` teach extinction, search boundaries and uncertainty. | The snail record, earlier pool searches and day 118 exit. Students must distinguish whole-known-range evidence from certainty. The unknown refuge is not printed in the question. |
+| `s08-E1` D, E, F | `d118.md:42-48,56`, `d119.md:48-52`, `d121.md:44-48` teach common-unit rates, factor comparisons and generation limits. | The island measurements, earlier timelines, woodland cue and clean diagram. Neither the two calculated rates nor their factor appears in the student record. |
+| `s08-E2` A, B, C | `d114.md:43-59`, `d115.md:49-65`, `d120.md:53-57`, `d121.md:44-58` establish reciprocal models and links between observations and mechanisms. | `packet.md:39-62`, `revision.md:28-32`, earlier models and the clean diagram. The channel result is supplied evidence. Students must integrate it with the field sequence and explain the return effects. |
+| `s08-E2` D | `d115.md:53,65`, `d116.md:53`, `d119.md:48,62` teach matched comparisons, conflicting evidence and rival explanations. | The rainfall and undammed-reach statement and preceding prompts. Students must weigh the rival and identify another possible site difference. |
+| `s08-E2` E, F, G | `d117.md:59`, `d119.md:44,62` and `s08-P119-3` teach evidence limits, further comparisons and consistent natural laws. | The annual sampling statement, channel test, clean model and permitted supports. Seasonal undersampling, a follow-up design and the interpretation of common laws remain for students to supply. |
+| `s08-E3` | `d113.md:63`, `d119.md:62`, `d120.md:43-57` and `d121.md:56-58` teach and collect the claim, evidence, objection, limitation and amendment. | `argument.md`, `listening.md`, `revision.md`, `grid.md` and `d122.md:48,79-81`. The original contribution and amendment supply the evidence. The separate ending is excluded and missing speech stays open. |
+| `s08-X123` | `d115.md:49-65`, `d118.md:56`, `d121.md:44-52`, `d123.md:44-62` teach reciprocal effects, time limits and revision against a second comparison. | The returned packet, repair strips, student page, coast stem and spoken directions. The stem supplies kelp and water observations. It leaves the changed loss rate and resulting kelp and wave forecast for the student. No monitoring design is required. |
+| `s08-R1` | Grade 7 `u05-5/d121.md:36-51` teaches biodiversity and ecosystem services. Grade 7 `s05-P124-4` and `s05-P124-5` require comparing designs against constraints. | `panel1.md:11`, day 123 directions and earlier repair records. The two counts and shared service are given. The choice and justification remain independent. |
+| `s08-R2` | Grade 7 `u06-5/d152.md:41-59` teaches a baseline, an untreated comparison and matched storm evidence. `s06-P152-5` and `s06-P152-6` apply the comparison. | `panel2.md:11`, the earlier coast task, first readiness panel and repair strips. No treated-versus-untreated monitoring design is shown before collection. |
+
+- **Handoffs.** `d121.md:95-97` and `handbacks.csv:176-179` support the private cue, subsequent assessment return and woodland correction. The day 123 directions preserve both woodland errors when a different assessment priority comes first. `s09.md:42-45` and `u09-1.md:80-83` receive the coast work and two readiness findings in separate slots. Day 124's lesson file does not yet exist, so its actual receipt and implementation remain unverified.
+- **Mechanical checks.** Both requested day-shape reports returned no finding on these days or their section. The frame check passed. The filtered lesson check stopped for lack of a writable temporary directory. Direct in-memory `check_day` calls returned notes only for both pages. I did not treat those notes as failures.
+- **Limits.** No printed-page inspection or classroom timing trial was performed. The example judgments and arithmetic above use the supplied records, with the external background checks named in the section report. No additional factual finding rests on memory.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:biology:122": {"courses/biology/u08-3/d122.md": "620ca8db7c9e14e5"}, "day:biology:123": {"courses/biology/u08-3/d123.md": "91498f8f0278a2d9"}} -->

@@ -1,0 +1,17 @@
+---
+piece: blank
+course: civics-government-and-civic-life
+unit: 6.3
+version: draft
+credit: ours
+teacher_note: Half slip. Give only the matching version at the exit.
+---
+# Exit card 85b
+
+Invented for practice. A writer pairs a school speech decision with a contract fee ruling solely for their dates. “How did rights change?” First ruling permits unequal town course admission rules. Later ruling requires equal access to those courses.
+
+Use exit card 85b. Replace the flawed question with one comparing the shared right, facts and possible effects over time in your pair.
+
+____________________________
+
+____________________________

@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Using 40x = 12 for 40% gives 0.3. Use 0.4x = 12 to get 30. Label forty hundredths.
+Using 40x = 12 for 40% gives 0.3. Use 0.4x = 12 to get 30. [[s06-P117-3t]]
 
 ______________________________________________
 
@@ -21,4 +21,6 @@ ______________________________________________
 
 ______________________________________________
 
+**On your own.** Wait for the signal. Use the blank back.
 
+[[s06-P117-4t]]

@@ -8,6 +8,8 @@ teacher_note: Use as the whole half slip. Say the record is invented for practic
 ---
 # Exit card 73
 
+Private folder number __________
+
 Invented for practice. A representative studies evidence and rejects the poll favorite.
 
 Use exit card 73. How far does this support calling the decision courageous trustee representation?
