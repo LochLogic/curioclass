@@ -7,27 +7,44 @@ credit: Curio Class with sources identified in the course source list
 ---
 # Plans and administrations
 
-Name _____________________ • Write longer answers in your notebook.
+<style>body.student {font-size:12pt;line-height:1.16} body.student p {margin:.26em 0} body.student .foot {font-size:12pt;line-height:1.1;margin-top:.36em} body.student td, body.student th {height:auto;padding:.13em .28em} body.student h1 {font-size:14pt;margin-bottom:.2em}</style>
 
-[[s04-P51w]]
+Name ________________________
 
-{tall}
+**Source strips**
 
-**Source strips.** Turkish law, 1928 • A Latin-based alphabet replaced the earlier script for Turkish. Sykes-Picot, 1916 • Britain and France secretly proposed zones of influence. Turkish assembly, 1923 • Atatürk became president of the republic. Balfour, 1917 • Britain supported a Jewish national home in Palestine while stating protection for existing non-Jewish communities’ civil and religious rights.
+Turkish law, 1928 • Turkish switched to a Latin-based alphabet.
 
-**Regional key • League documents, 1922 arrangements.** North up. Outside administration under supervision. Iraq’s relationship with Britain took treaty form. East of the Jordan, separate administration applied.
+Sykes-Picot, 1916 • Britain and France secretly proposed zones of influence.
 
-Mediterranean side | Inland | Farther east
----|---|---
-Lebanon, France | Syria, France | Iraq, Britain
-Palestine, Britain | Transjordan, British oversight | 
+Turkish republic, 1923 • Atatürk became president.
 
-Invented choices • A road joins orchards to schools teaching in the local language. A proposed direct railway crosses pasture on the way to a cultural center. A detour avoids the pasture.
+Balfour, 1917 • Britain supported a Jewish national home in Palestine and safeguards for existing non-Jewish communities’ civil and religious rights. It did not name Palestinian Arabs, the majority.
 
-[[s04-P51a]]
+Curio Class summaries • Sykes-Picot and Balfour (US public domain). Paraphrases • Hacettepe alphabet study, Turkish cultural ministry’s Atatürk biography.
 
-[[s04-P51b]]
+**Keys.** North up. Approximate. Match numbers.
 
-Written cue • Name the maker or date. / Connect a detail to your inference.
+1916 proposal | West | Inland | East
+---|---|---|---
+North | 1 • omitted | 2 • A | 3 • Red
+South | 4 • Brown | 5 • omitted |
 
-Revision _________________________________________________
+A • French influence. Red • British control. Brown • International administration. Selected zones.
+
+1922 authority | West | Inland | East
+---|---|---|---
+North | 1 • Lebanon F | 2 • Syria F | 3 • Iraq T
+South | 4 • Palestine P | 5 • Transjordan J |
+
+F • France. P • Britain. J • Separate administration under British oversight. T • Iraqi government under British influence. Anglo-Iraqi alliance signed in 1922, ratified in 1924.
+
+2 Damascus, 3 Baghdad, 4 Jerusalem. The map shows ___ at this date.
+
+Curio Class keys • Sykes-Picot and mandate notes (US public domain). Paraphrases • *Colonial Mapping*, Anglo-Iraqi treaty.
+
+**Invented.** A mandate administration proposes a road through orchards to another district’s local-language schools. Its railway to another town’s cultural center could cross or bypass village pasture.
+
+---
+
+■ **On return.** ___ O • Compare Jerusalem keys. ___ V • Count years between reforms. ___ W • Identify evidence of voting access. ___ P • Test a proposal against the later field report.

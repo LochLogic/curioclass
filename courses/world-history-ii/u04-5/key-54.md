@@ -11,4 +11,6 @@ Keep off student desks. Accept other supported answers. Give the cue before revi
 
 **s04-P54a** The letter states a reason. The log confirms action but cannot establish the only motive.
 
-**s04-P54b** Competing reports leave exact words uncertain. The Covenant establishes a procedure without measuring whether it prevented wars.
+**s04-P54q** Sending inspectors each spring is the agreed procedure. Check later water tests for safety. The agreement alone measures no result.
+
+**s04-P54b** Accept a justified limit for each reading. For MacMillan, occurrence or wording remains uncertain. For Rankin and Weise, the procedure alone cannot show results.

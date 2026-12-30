@@ -49,7 +49,7 @@ National Archives • Constitution, public domain excerpts with Curio Class glos
 
 For a missing card, cover the matching cue on the board before class. Release it only after the supervised attempt and the first minute of recall. Students compare privately, mark gaps with a dotted line and flag the needed row by number inside the folder. Include their choices when forming the group. Read the original responses after class, 20 seconds each. For 30 late cards allow ten extra minutes after that lesson, separate from the ten for the new exit. Return the marked original with your individual note in the next numbered folder. Return late 64 on day 66, late 65 on day 67 and late 66 on day 68. In class and at home use the first return minute for delivery (30 seconds) and reading the older note and marking the corrected point (30 seconds). Keep the second minute for the current cue. With makeup keep folders closed until recall’s final two minutes. Use 30 seconds then for the older note and 90 for current corrections. Preplace closed folders. Keep these steps private throughout the scan. Compare against both parts of each key.
 
-- After 64 • 1. Check adult conditions, approval and oath. 2. Check for another route, such as qualifying birth abroad.
+- After 64 • 1. Check adult conditions, application, interview, approval and oath. 2. Check for another route, such as qualifying birth abroad.
 - After 65 • 1. Check House and Senate. 2. Even two correct chambers do not prove residence or other requirements.
 - After 66 • 1. Check protection for persons. 2. Check conditional enlistment, without a promise of acceptance.
 
