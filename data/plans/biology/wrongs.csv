@@ -934,8 +934,8 @@ s09-E8,Savings override access.,,,E,"Add to transfer 4 for 2 explained, 1 correc
 s09-E12,Savings excuse unsafe gates.,,,E,"One each for accurate mechanism, relevant evidence, checkable criterion, evidence-linked revision and limitation. Use own records. Keep missing evidence open."
 s09-P124-1,The input cannot change the speed of loss.,,,x,"Link the change to clarity, kelp or waves as assigned."
 s09-P124-2,The need makes toes longer.,,,x,Put variation before selection.
-s09-P124-3,Better survival came first.,,,x,Order the differences before the survival advantage.
-s09-P124-4,All the sediment moves upstream.,,,x,Mark a puzzle and connect a prediction to transport.
+s09-P124-3,Survival made all beaks grow larger.,,,x,Identify inherited variation in beak size already present when selection acted.
+s09-P124-4,All the sediment moves upstream.,,,x,"Mark a puzzle, draw the direction of transport and predict an outline change linked to a plausible deposit location."
 s09-P124-5,Nine fish in each proves equal diversity.,,,B,Distinguish the species measure from the equal totals and service.
 s09-P124-6,Any fall after installation proves the trap caused it.,,,C,Check the cutoff and compare both changes in this setting.
 s09-P124-7,Test the seal without a load.,,,x,Combine the two tested strengths and check both together.
@@ -951,14 +951,14 @@ s09-P126-1,Promise better service.,,,A,Set a checkable cutoff against demand.
 s09-P126-2,Equal counts give equal shares.,,,x,Use each total as its own base.
 s09-P126-3,"The area is 2,500 square meters.",,,x,Show the equivalent area in square meters.
 s09-P126-4,The open view cancels a missed delivery.,,,E,Screen each log before weighing the view.
-s09-P126-5,Ask for healthier habitat without a test.,,,A,"Connect the route to the wider problem. Supply all seven tests or inspections, limits and priorities, a sacrifice and an unknown."
-s09-P126-6,A quieter pump may miss deliveries.,,,E,Change a preference while retaining both deliveries.
+s09-P126-5,Ask for healthier habitat without a test.,,,A,"Link map evidence to the wider problem. Give seven tests or inspections with limits or priorities. Tie a need to its test, name a binding limit, justify the sacrifice and state an unknown."
+s09-P126-6,A quieter pump may miss deliveries.,,,E,Choose a preference and explain why both deliveries remain required. In the extension rank qualifying pumps by evidence or identify missing evidence for the preference.
 s09-P127-1,An excellent view makes up for the missing guard.,,,E,Apply the safety requirement first.
 s09-P127-2,All larvae must disappear.,,,x,Link exposure to possible survival change.
 s09-P127-3,A single empty pool proves extinction.,,,x,Distinguish local loss from loss throughout the range.
 s09-P127-4,More fish downstream must mean more species.,,,B,Connect lost access to reproduction or persistence.
 s09-P127-5,Extra flow below always opens the upstream route.,,,x,Trace one effect at a time with a service consequence.
-s09-P127-6,One large catch settles every biodiversity concern.,,,B,Connect all six pressures to consequences. Match a change to each reach and retain an unresolved harm.
+s09-P127-6,A large catch proves all species are protected.,,,B,Connect all six pressures to consequences. Justify one fitting change per reach and identify a harm that clear passage leaves unresolved. Accept other supported solutions.
 s09-P127-7,Mark the unknown amount as measured.,,,x,Represent an unresolved resource question.
 s09-P128-1,The larger shoal has more species.,,,B,Separate the individual count from richness.
 s09-P128-2,The timing proves the closure worked.,,,C,Name a plausible alternative to trail closure.
@@ -993,3 +993,9 @@ s09-P132-3,All three must rise.,,,x,Include equality in all three directions.
 s09-P132-4,More adults make all other results acceptable.,,,E,Compare the three common readings to the respective limits.
 s09-P132-5,One passing measure makes the version acceptable.,,,E,Keep all failures and use units. Compare the selected results with the saved forecast and justify one priority. Accept a correct forecast with no discrepancy.
 s09-P132-6,One trial settles every season.,,,x,Connect a possible change to a reading.
+s09-P124-10,The shore advanced exactly 50 meters.,,,x,Identify a visible change in the two outlines without assigning a distance.
+s09-P125-7,Matching totals mean equal richness.,,,B,Count species separately from individuals and compare the water service.
+s09-P125-8,Any drop proves the trap worked.,,,C,Check the treated result against the cutoff and compare both changes.
+s09-P127-9,Matching totals mean equal richness.,,,B,Count species separately from individuals and compare the water service.
+s09-P127-10,Any drop proves the trap worked.,,,C,Check the treated result against the cutoff and compare both changes.
+s09-P127-8,Popularity makes up for Sunday closures.,,,E,Apply the daily access requirement before weighing popularity.

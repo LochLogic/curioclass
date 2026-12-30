@@ -1267,7 +1267,7 @@ biology,u09-1,125,term,constraint: a limit that the design must stay within,revi
 biology,u09-1,126,term,decision matrix: a table that judges every design by the same criteria and constraints,review of science-grade-8 u01-4 day 21.,written,no
 biology,u09-1,126,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21.,written,no
 biology,u09-1,126,routine,"ranking rule: cross out designs that break a constraint, check the criterion",review of science-grade-8 u01-4 day 21. Rank remaining benefits by the current brief.,written,
-biology,u09-1,127,term,"population: how many of one kind in one area, not body size",review of science-grade-7 u05-1 day 97.,written,no
+biology,u09-1,127,term,population: members of one species living in the same area at the same time. Population size counts those individuals.,review of science-grade-7 u05-1 day 97.,written,no
 biology,u09-1,124,case,coast correction and separate species and runoff findings,"review of biology u08-3, planned only. Supply a fresh record here.; review of biology u08-3 day 123",written,
 biology,u09-1,124,model,differences in toe length before a change in footing,"review of biology u07-2, planned only. Supply a fresh record here.; review of biology u07-2 day 100",written,
 biology,u09-1,125,model,local and wider survey counts from fresh sites,"review of biology u05-2, planned only. Supply a fresh record here.; review of biology u05-2 day 64",written,
@@ -1813,3 +1813,7 @@ biology,u09-2,131,term,"prototype: a first working version of a design, built to
 biology,u09-2,131,term,margin: the gap between a result and its limit,Compare in like units.,written,no
 biology,u09-2,132,investigation,compare controlled release and capture results with fixed year-one limits,Each student tests one feature against a dated forecast. Invented for practice.,written,
 biology,u09-2,131,case,tank holding 14 liters against a minimum of 12,Invented for practice. Model a two-liter margin separately from the forecast.,written,
+biology,u09-1,125,case,eight fish per catch and 20-gram starting losses on matched slopes,Invented for practice.,written,
+biology,u09-1,127,case,ten fish per catch and 22-gram starting losses on matched slopes,Invented for practice.,written,
+biology,u09-1,127,case,daily footbridge access versus popularity,Invented for practice.,written,
+biology,u09-1,127,case,open overheated spawning tributary and nutrient runoff in the lower reach,Invented for practice.,written,
