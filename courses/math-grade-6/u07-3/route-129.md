@@ -2,23 +2,23 @@
 piece: blank
 course: math-grade-6
 unit: 7.3
-version: draft
+version: draft 2
 credit: ours
 ---
 # Try again 129
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Use the letter on your slip. Try one on scrap and explain the correction.
 
-Test the endpoint for w > -12.4.
+**F.** For y < 11.2, equality fails. Leave 11.2 open. **Try.** [[s07-P129-4]]
 
-_________________________________________________________
+**H.** For x > 2, even 2.7 between 2 and 3 works. Shade the gaps. **Try.** Use x > 6.1. Mark 6.4 and 6.8. [[s07-P129-5]]
 
-Insert a solution between 6.4 and 6.8 for x > 6.1.
+{tall}
 
-_________________________________________________________
+__________________________________________________________
 
-What changed?
+__________________________________________________________
 
-_________________________________________________________
+**Day 129 star only.** F. [[s07-P129-11]] G. [[s07-P129-12]]
