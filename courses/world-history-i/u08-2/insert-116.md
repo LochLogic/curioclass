@@ -11,10 +11,10 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 Key · ◆ mine, ○ port, □ market. Arrows show exchange connections.
 
-| Asia | Pacific | North America |
+| Asia | Pacific | Americas |
 |---|---|---|
-| □ China ⇄ ○ Manila | ⇄ | ○ Acapulco |
+| □ China ⇄ ○ Manila | ⇄ | North America · ○ Acapulco |
 | | | Intermediaries __________ |
-| | | **Andes** ◆ Potosí __________ |
+| | | South America, Andes · ◆ Potosí __________ |
 
 Local land __________ Pacific links __________

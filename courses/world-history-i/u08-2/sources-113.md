@@ -23,10 +23,10 @@ Americas → Africa · cassava
 
 **Cultivation note.** Butzer traces cattle from Spain to Mexico. Grazing requires forage. Nunn and Qian describe American cassava becoming a staple in Africa. Planting it requires space.
 
-**Receiving regions.** Label the inset boxes in your notebook. Use a different mark for disease.
+**Receiving regions.** Label the inset boxes in your notebook.
 
 | American fields | Atlantic | African fields |
 |---|---|---|
 | __________ | ← or → | __________ |
 
-What changed on each shore? __________________________________
+Changes on both shores __________________________________
