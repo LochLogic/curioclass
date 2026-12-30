@@ -8,24 +8,62 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # Find your next move
 
-Invented for practice. Work on your assigned paragraph. Mark what changes between the two explanations. Try the new case. Check the relevant record with your partner.
+<style>
+body.student:not(.large) {font-size:12pt;line-height:1.1}
+body.student p {margin:.32em 0}
+body.student h2 {break-before:page}
+</style>
 
-**Citizenship and duties** • A test measures knowledge. The usual application also needs screening, approval and an oath. Birth abroad can qualify under law. A vote and a tax duty have different conditions. Speech and due process extend to residents without votes. Some permanent residents may enlist. A summons can create an obligation. Office can require more than citizenship.
+Invented for practice. Compare the two claims in your row. Answer on numbered paper. Check your reasoning.
 
-Try a citizen aged nineteen who wants a House seat and also receives a federal jury summons. What does the age rule tell you about the seat? What must the citizen do with the summons?
+**Mistake → Better rule.** Try the case that follows.
+**14** A pass grants citizenship. → Knowledge is one condition. A score report arrives before a decision. What is still needed?
 
-**Roles and civic life** • A private hobby can also help a group. Elected leaders, paid staff and volunteers can all contribute. Look for who benefits and who runs the service.
+**15** Only voters have rights. → Residents share protections. Can a city deny a resident due process solely for lacking citizenship? Why?
 
-A county gardener leads unpaid helpers teaching seed saving. Trace both jobs to a public purpose.
+**5** Only US birth works. → Other legal routes exist. A qualifying adult born abroad completes the usual oath after approval. Which route applies?
 
-**Values** • Equal standing allows different outcomes. Rights limit majorities. A dissent offers an alternative to the decision. Criticism can aid cooperation. An official’s view may omit workers’ costs. A complaint alone cannot establish harm.
+**18** Citizenship suffices. → House members must reach 25. A citizen aged nineteen wants a House seat and receives a federal jury summons. What does the age rule tell you about the seat? What must the citizen do with the summons?
 
-A board cuts market days. Vendors report lost customers and buyers report shorter lines. What records would test both views? Who can change the schedule?
+**22** Everyone must participate. → Look for legal triggers. A citizen gets a campaign request to vote. Must the citizen vote? Why?
 
-**Leadership** • A title supplies no performance evidence. An order supplies no result by itself. Delegates follow constituents. Trustees weigh evidence themselves. Courage takes principle and risk. Risk cannot erase rights.
+**1** Only voters pay. → Check the tax rule. A tax covers all stallholders. Does a noncitizen vendor renting a stall owe it? Why?
 
-A chair risks losing support to defend a critic’s freedom to publish. What supports a courage judgment? What evidence would show that publication continued?
+**7** All noncitizens are barred. → Check the legal conditions. Can a recruiter reject every permanent resident solely for lacking citizenship? Explain the general rule.
 
-**If secure** • Narrow a conclusion by naming evidence that could reverse it.
+**2** One activity, one purpose. → Purposes may overlap. A rescue group asks lawmakers for shelter funds while caring for animals. Which purposes coexist?
 
-Revision ______________________________
+**19** Only elected leaders serve. → Check the public benefit. A county gardener leads unpaid helpers teaching seed saving. Trace both jobs to a public purpose.
+
+**Market, everyone** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
+
+
+Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap. No gap left? Answer a new row. Then check.
+
+## Find your next move • B
+
+Invented for practice. Compare the two claims in your row. Answer on numbered paper. Check your reasoning.
+
+**Mistake → Better rule.** Try the case that follows.
+**3** Everyone must win. → Compare the standards. One race uses the same finish line for all. Do different times prove unequal treatment? Why?
+
+**16** Cooperation requires agreement. → Criticism can help. A critic shares crowd counts with an elected host. How might this help?
+
+**20** Votes erase rights. → Check minority protections. Most want to stop a few residents from petitioning. What limits that demand?
+
+**Market, everyone** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
+
+**21** Reports prove effects. → Seek comparable records. A school serves lunch earlier. Cooks report more leftover food. How could records test the cooks’ report?
+
+**24** Only officials count. → Consider affected people. A city moves a dock. Whose work might change and how?
+
+**17** Rank proves merit. → Check conduct. A chief publishes spending details. Which action supports accountability, and how does it help others check the chief’s conduct?
+
+**6** Trustees obey polls. → Trustees weigh reasons. A member follows voters despite personal doubts. Which view fits and why?
+
+**4** An order proves success. → Seek results. A chair risks losing support to defend a critic’s freedom to publish. What supports a courage judgment? What evidence would show that publication continued?
+
+**23** Opposition proves courage. → Seek principle and risk. Use the chair case above.
+
+
+Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap. No gap left? Answer a new row. Then check.
