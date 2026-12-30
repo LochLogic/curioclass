@@ -14,7 +14,7 @@ Read aloud. “We made up these stories and places for practice. Draw or use sym
 
 ## Day 66 / reasons
 
-Return the six rows face down. Repeat the setups for 12 to 17. “Use the other box for changes.” Collect before starting 1. Once revisions are secure, show the trusted adult from *A trip to the center* separately for 12 and 13. Hide the picture each time.
+Return the six rows face down. While showing the cover say “Check each answer against its picture. Start with any dots. Put changes on the right.” Repeat the setups for 12 to 17. During the two minutes of private review scan covers for 90 seconds and shield exposed work for 30. Collect before starting 1. Once revisions are secure, show the trusted adult from *A trip to the center* separately for 12 and 13. Hide the picture each time.
 
 ## Day 66 / help
 
@@ -75,7 +75,7 @@ Model for one minute. Partners repeat the model for 45 seconds each. Hide it in 
 | M | Even with a cook there, a hot burner can burn you. | A pan on a hot stove has a handle sticking out. Why stay back from that handle? | Name a true way the pan could hurt the child, such as a burn or a hot spill. |
 | N | Leave a dropped pill packet for an adult. Wrong medicine can cause illness. | Two medicine bottles look alike. Why let an adult handle them? | Name any true harm from medicine taken without an adult, such as getting sick from the wrong medicine or too much. |
 | O | Leave a cleaning cart to an adult. Swallowing cleaner can make you sick. | Cleaner spills on a peach. A child leaves it for an adult. How does that protect the child? | Name any true harm from the cleaner, such as getting sick from eating the peach or hurt skin from touching the spill. |
-| P | Even across the lot, the right seat and buckle hold you in a crash. | Before a short ride an adult finds loose straps on the child’s seat. Why fix these straps before the car moves? | Loose straps may fail to hold the child securely in a crash. Accept a drawing showing the extra movement. |
+| P | Even across the lot, the right seat and buckle hold you in a crash. | Before a short ride an adult finds loose straps on the child’s seat. Why fix these straps before the car moves? | Loose straps may fail to hold the child securely in a crash or sudden stop. Accept a drawing of the child moving too far forward. |
 | Q | Move the doctor outside the empty tent. Follow the doctor for care. | The doctor leaves the flower stall for the bread stall. Where can the child get care now? | Locate the doctor at the staffed bread stall. |
 | R | Step back from the hot pan even for a better view. | Hot tea passes a line. There’s room by the fence. Show a safe place to watch. | Mark a spot clear of the moving hot tea. |
 | C, call event | Model the event. “A shopper fell and won’t answer.” | At the bakery a child suddenly cannot breathe. What happened here that the call taker needs to know? | Report the child’s breathing emergency. |

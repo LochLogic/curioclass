@@ -23,7 +23,8 @@ Make one private copy per six children. Put a name above each column. Keep the o
 | Nearby | | | | | | |
 | Heard privately | | | | | | |
 | First group | | | | | | |
-| 23 spot / 23b reason | | | | | | |
+| 23 spot | | | | | | |
+| 23b reason | | | | | | |
 | 26 step / retry result | | | | | | |
 | 27 step / result | | | | | | |
 | 28 step / result | | | | | | |
@@ -33,7 +34,7 @@ Make one private copy per six children. Put a name above each column. Keep the o
 
 ## Practice notes
 
-For each name list missed steps from both units and the check. Keep unit numbers beside error letters. Circle repeated needs once. Attach the outing strip. Record the selected picture and separate component marks, including snack and benefit, call number, event and place, listening detail or a replacement step. For 12 track adult, event and request. For 16 track refusal, leaving and reporting. Write observed responses and prompted retries separately. Mark shown with help for a step seen on some tries or only on a successful prompted retry.
+For each name list missed steps from both units and the check. Keep unit numbers beside error letters. Circle repeated needs once. Attach the numbered strip from *Spring outing teacher key* here. Keep it private when returning the outing sheet, replacement scraps and train ticket on 69. Record the selected ID and separate component marks, including snack and benefit, call number, event and place, listening detail or a replacement step. For 12 track adult, event and request. For 16 track refusal, leaving and reporting. Write observed responses and prompted retries separately. Mark shown with help for a step seen on some tries or only on a successful prompted retry.
 
 Name, date, partial evidence, prompt and next try
 

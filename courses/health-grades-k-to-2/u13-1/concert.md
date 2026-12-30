@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1
 credit: ours
-teacher_note: Cut the directory off above the number line. Keep the number with the map. Read the scene aloud. Use a role mark on the plan.
+teacher_note: Cut above the number line so the number stays with the map. Read the scene. Allow 150 seconds for the role mark. When finished, cover the plan and draw an imaginary audience on the back of the scrap cover until collection.
 ---
 
 # The concert

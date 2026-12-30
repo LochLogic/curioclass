@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1
 credit: ours
-teacher_note: Cut and mix. Name collision, illness, heat, head injury, water trouble, smoke, illness, flames on clothes, splinter and hurt ankle. Reuse freely.
+teacher_note: Cut and mix. Name collision, illness, heat, head injury, water trouble, smoke, illness, flames on clothes, splinter and hurt ankle. Reuse freely. In the canal turn give 30 seconds for both matches. After matching the watcher to water trouble, use 15 seconds for “How could the watching grown-up help?” Check separately for spotting trouble and getting help.
 ---
 
 # What might happen?

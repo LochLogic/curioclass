@@ -5,7 +5,7 @@ unit: 13.1
 stretch: 13
 version: draft 1
 credit: ours
-teacher_note: Cover all but the current row. Read in order. One reason per row. On return, use the right side for revisions.
+teacher_note: Show one row at a time. Read in order. One reason per row. On return everyone privately checks all six originals against their pictures, flagged rows first. Put changes in the right boxes. Scan covers during revision.
 ---
 
 # 12 to 17   No. ______
