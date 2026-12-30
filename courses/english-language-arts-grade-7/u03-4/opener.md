@@ -23,9 +23,9 @@ Separate a reason to trust the writer from a check against another passage. Thre
 
 ## Content notes
 
-Preview references to disability, waste, birth and death. Anyone may pause, change topic, pass aloud or use a private listener. No one has to share health information here, and anyone can always tell a trusted adult.
+Preview references to disability, waste, birth and death. The linked yellow fever causes page also names an infant’s death. Anyone may pause, change topic, pass aloud or use a private listener. No one has to share health information here, and anyone can always tell a trusted adult.
 
-If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. If day 67’s letter comes up, point to its old term for Onesimus and never say it. If losses in Native nations come up, name the Mandan, Hidatsa and Arikara. They live today as one nation with its own government.
+Treat “monkeys” from E2 or E5 as a slur if anyone uses it against a person. If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. If day 67’s letter comes up, point to its old term for Onesimus and never say it. If losses in Native nations come up, name the Mandan, Hidatsa and Arikara. They live today as one nation with its own government.
 
 Families differ about vaccines, and some people cannot have one. Never ask who is vaccinated. Say, “We are checking sources, not judging families.”
 
