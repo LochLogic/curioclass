@@ -52,7 +52,7 @@ Every arts frame says these things in this order, in 1,800 to 3,200 words. Anyth
 
 Taught by the first 51 frames and their readers:
 
-- **Count the lessons, then walk the minutes** of the tightest one with 28 students: wet paint, clay, turns at one camera, spoken answers, showings, changeovers.
+- **Count the lessons, then walk the minutes** of the tightest one with 28 students, and one more round for thirty: wet paint, clay, turns at one camera, spoken answers, showings, changeovers.
 - **No one is marked before the lesson that teaches the item**, and every part of the step's `can_do`, its last sentence included, has a lesson and a look-for.
 - **The adult can watch everyone.** Groups are 7 or 4 in a class of 28, in sight, and not all sounding or filming at once.
 - **Every new clip, picture, song or scene in a check is on a materials or recording list.**

@@ -9,7 +9,7 @@ credit: ours
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-The closed bank blocked access. Failure might cost some or all of the uninsured deposit, but closure proves no permanent loss. No shares were held. Both jobs and prices fell, unlike Germany’s soaring prices in 1923.
+The bank closed before the family could withdraw its uninsured savings. Failure could cost some or all of the deposit. Nobody in the family held shares. Jobs and prices fell, unlike Germany’s soaring prices in 1923. Extra, never required: permanent loss is uncertain.
 
 Possible errors
 

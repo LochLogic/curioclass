@@ -12,7 +12,7 @@ Folder number ______
 
 Invented for practice. An earlier court protected a street protest. A later majority permits a restriction only inside a government building. Its dissent would protect both protests.
 
-Use exit card 87. Why does the controlling reasoning in the building case matter for interpreting the earlier ruling?
+Use exit card 87. How does the building case affect the earlier ruling? Explain using the opinion that controls and the facts of both cases.
 
 ____________________________________________________________
 

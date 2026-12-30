@@ -9,13 +9,10 @@ credit: ours
 
 <div style="height:110mm">
 
-**Card A | Start**
-
-Invented for practice. Keep this panel to yourself until the exchange.
-
-The heater starts at 21 degrees Celsius. The setting stays unchanged throughout the run.
-
-What observations do you need from your partner? Why?
+<p><b>Card A | Start</b></p>
+<p>Invented for practice. Keep this panel to yourself until the exchange.</p>
+<p>The heater starts at 21 degrees Celsius. The setting stays unchanged throughout the run.</p>
+<p>What observations do you need from your partner? Why?</p>
 
 </div>
 

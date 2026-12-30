@@ -31,7 +31,11 @@ docs/ADOPTION-BAR-SUBJECTS.md. The lens is docs/agents/lenses/arts.md.
 - Loaded in data/standards/ncas-performance-standards.txt as ids only, no wording, from the coalition's "at a glance"
   handouts (2021-11; fetched 2026-10-27, the high school music handout 2026-11-21). An id is one lettered statement.
   Format `DIS:<process><anchor>.<standard>.<grade><letter>`, for example `DA:Cr1.1.2a`. High school levels are `.Ia`,
-  `.IIa`, `.IIIa` (media arts cells with one statement carry no letter, as `MA:Re9.1.I`).
+  `.IIa`, `.IIIa` (media arts cells with one statement carry no letter, as `MA:Re9.1.I`). Our ids are tidied: the visual
+  art handout prints `VA:Re.7.1`, and the media arts handout prints `MA:Re9.1.HS.I` and, by a misprint, `MA:Cn110.1`.
+- Media arts connecting ids follow the coalition's corrected handout ("Media Arts at a Glance - new copyright info",
+  opened 2026-12-30). The one-line reminders in ncas-performance-standards-words.txt are an index. Before a step claims an
+  id in full, read the whole statement at its source.
 - Eleven anchor standards in four artistic processes: creating (Cr1 to Cr3), performing, presenting or producing
   (Pr4 to Pr6), responding (Re7 to Re9), connecting (Cn10, Cn11). The bar asks for all four processes in every
   course (criterion 1).
@@ -284,8 +288,9 @@ school. No draft date is given.
 
 ## 6. Leans on the core progressions
 
-An arts unit may lean on a core skill and never reteaches it. Name each lean, with the core row or code, in the
-`cross_subject` column of data/progressions/arts.csv, which scripts/progression.py checks. A lean is to the same grade or
+An arts unit may lean on a core skill and never reteaches it. The list below says where to look. It is not a list of
+leans in use. When a step rests on a core skill, its row in data/progressions/arts.csv names the row or code in the
+`cross_subject` column, which scripts/progression.py checks. When only one unit uses it, the unit plan names it. A lean is to the same grade or
 an earlier one. If the class has not met the skill yet, the unit says what it does instead.
 
 - **Music and math.** Beat and note values lean on fractions (math 3.NF.A.1, 4.NF.A.1, 5.NF.A.1). Before those weeks a
@@ -299,5 +304,5 @@ an earlier one. If the class has not met the skill yet, the unit says what it do
   who hosts an optional dance unit teaches the dance steps in it. Units that sit side by side name each other.
 - **Media arts and computer science.** A media unit teaches the one idea of privacy or copyright it needs and names the
   computer science unit that goes deeper (computer-science:g8-attribution). It does not wait for it.
-- **All arts and social studies.** Works are taught with their time and place (bar criterion 7), using social studies'
-  sourcing habits (social-studies:ss6-paleolithic-neolithic, ss6-silk-roads-exchange).
+- **All arts and social studies.** Works are taught with their time and place (bar criterion 7). In K to 5 the arts
+  lesson gives the time and place itself. From grade 6 it uses social studies' sourcing habits (social-studies:ss6-paleolithic-neolithic, ss6-silk-roads-exchange).

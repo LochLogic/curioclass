@@ -7,7 +7,7 @@ docs/courses/arts/COURSES.md, the claims and time rules are docs/courses/arts/ST
 docs/courses/arts/APPROACH.md. Rebuilt for the new program (Lemay, 2026-12-29). No arts read filed before that date
 counts, whatever it passed.
 
-**Read as this person:** an adult with no arts training, 28 students, one class a week, 15 minutes to prepare. Where they
+**Read as this person:** an adult with no arts training, 28 to 30 students, one class a week, 15 minutes to prepare. Where they
 would stop, the page has failed, even if an arts teacher would know what to do.
 
 ## What good teaching of the arts looks like

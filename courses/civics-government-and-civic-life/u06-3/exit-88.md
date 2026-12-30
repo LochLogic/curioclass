@@ -12,7 +12,7 @@ Folder number ______
 
 Invented for practice. Three towns revoked theater performers’ permits solely for their expression. A decision protects that expression and orders all three towns to restore the permits. The permit log shows two restorations and one town still refusing.
 
-Use exit card 88. Explain how the decision and permit log together support a claim about the reach of change.
+Use exit card 88. Write a claim about how far the change reached. Explain how the decision and the permit log together support it.
 
 ____________________________________________________________
 

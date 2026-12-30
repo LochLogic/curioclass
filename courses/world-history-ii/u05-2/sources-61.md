@@ -21,6 +21,10 @@ Germany’s currency stabilization tied its money to gold. Dependence on outside
 
 At the same price sellers offer 40 bundles of paper. One printer orders 15 with cash. Another needs a loan for 25. The lender raises its rate.
 
-Mark the buyer most likely to reconsider. Where might a postponed purchase matter next? Explain the connection. __________________
+Mark the buyer most likely to reconsider. Where might a postponed purchase matter next? Explain the connection. Write in your notebook.
 
-What can neither reading tell you about these printers? __________________
+Can either national history establish whether a printer actually canceled this order? Explain.
+
+______________________________________________________________________
+
+______________________________________________________________________
