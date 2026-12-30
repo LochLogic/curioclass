@@ -716,13 +716,13 @@ s05-P72-2,Only the paid worker benefits.,,,J,Learners can use the lessons.
 s05-P72-3,Only elected officials can serve.,,,J,Match each role pair to its government using the funded activity. Mark the middle clue and give plausible beneficiaries for all three.
 s05-P72-4,Every supply arrived.,,,M,Distinguish a commitment from documented arrival and qualify completeness.
 s05-P72-5,Volunteers alone are public servants.,,,J,"One suitable career and one volunteer assignment per level, how they support access and a reason access benefits the public. Accept other fitting tasks and benefits."
-s05-P72-6,Nobody else could use the observation.,,,x,Another reader could check the finding against the original observation.
+s05-P72-6,Nobody else could use the observation.,,,x,"Explain one plausible later use of the recorded observation and how it helps someone. Accept verification, comparison over time, planning another investigation or another supported use."
 s05-P73-1,The member should agree with me.,,,E,"Address a suitable recipient and request relevant evidence for a specified period. Accept occupancy registers, bookings or other useful records."
 s05-P73-2,Both must be delegates because they agree.,,,G,The first takes a delegate view. The second acts as a trustee.
 s05-P73-3,Party names establish each act.,,,F,Attribute the signature to Adams and a public defense of criticism or challenge to accusations to Smith.
 s05-P73-4,The critic must first withdraw the objection.,,,E,"Use at least one dated observation with a reason tied to expansion, a cooperative action preserving criticism and three fitting purposes."
 s05-P73-5,Any opposition proves courage.,,,P,Compare each attributed act with free expression and cite evidence or a gap concerning political risk for each.
-s05-P73-6,Any unpopular stand is courageous.,,,P,Look for a principle defended and credible evidence of a political cost. Criticism alone is insufficient.
+s05-P73-6,Any unpopular stand is courageous.,,,P,Use Smith’s account to identify a defended principle and evidence of political risk or a gap in that evidence. Explain why criticism alone is inconclusive. Accept a supported qualified judgment.
 s05-P74-1,Attendance guarantees a win.,,,x,Attendance may inform a participant but cannot guarantee a changed decision.
 s05-P74-2,The dissent has no reason worth considering.,,,x,Petition and Smith support speaking up. The majority calls for evidence. The dissent raises a concern about order that merits a reply. Accept other supported groupings.
 s05-P74-3,Every source has exactly the same purpose.,,,x,Compare the constitutional protection and court reasoning with Smith’s appeal to civic responsibility.
@@ -926,3 +926,5 @@ s06-P84-4,Officials alone decided to act.,,,D,"A racial voting guarantee already
 s06-P84-5,Everyone agreed once the law passed.,,,I,Barriers and the attack document resistance before passage. The law alone cannot establish how widely views changed afterward.
 s06-P84-6,Any claim about public opinion follows from enactment.,,,I,"For example, replace a claim about everyone’s beliefs with the institutional commitment documented by the law. Accept a justified revision or defense."
 s06-P84-7,Dates alone prove the cause.,,,x,Elapsed years establish order. The account links pressure after the attack to action and supplies a stronger explanation.
+s05-P71-10,Popularity alone proves good leadership.,,,F,Explain why popularity alone is insufficient by naming conduct to check against a leadership criterion.
+s05-P73-10,Only people who supported the representative.,,,x,Identify the people represented. Accept an inclusive term such as constituents without requiring a list.

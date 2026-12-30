@@ -30,7 +30,7 @@ Dissent to panel • Friday objection. “Lessons will be interrupted.”
 
 Teacher to panel • Monday class log. Interruptions recorded, 0.
 
-Which decision governs? Separate prediction from record. What can’t the log establish? Give a possible student interest.
+Which badge decision governs? Separate prediction from record. What can’t Monday’s log establish about later lessons? Give a possible student interest.
 
 <div style="page-break-before:always"></div>
 
@@ -47,6 +47,8 @@ Log memo maker, date, audience and purpose. Contrast the observer’s audience a
 A. Which instruction governs? B. Compare predicted and observed handling. C. Name a bidder’s interest and a record to test it.
 
 Judge each act using its update. Compare review and start dates.
+
+The record shows ___ but leaves ___ open.
 
 | Level | Act | Standard | Result | Missing evidence |
 |---|---|---|---|---|

@@ -13,7 +13,7 @@ Say that fictional records are invented for practice. Students may pass in publi
 
 ## Private guide for both calendars and home
 
-Keep with the practice key through day 76 in both rooms. Read current prompts aloud except independent day 71 pins and log and day 76 transfer. Check after attempts. Use row numbers aloud and in writing. Use phrases and numbered overflow paper. Follow these checks for revised tasks.
+Keep with the practice key through day 76. Read current prompts aloud except independent day 71 pins and log and day 76 transfer. Check after attempts. Use row numbers aloud and in writing, phrases and numbered overflow paper.
 
 ### Missing originals
 
@@ -24,9 +24,9 @@ Preplace closed folders and screened seats. Before recall or any feedback superv
 - Day 73 • [[s05-P72-11]]
 - Day 74 • [[s05-P73-9]]
 
-After collection and recall, peers check during justification. On day 73 check while reopening the bulletin. A proposal cannot prove a prediction. Compare traffic, harvests, visits or temperatures before and after under similar conditions.
+After collection and recall, peers check during justification. On day 73 check while reopening the bulletin. On day 74 use the last 15 seconds of strengthening. A proposal cannot prove a prediction. Compare traffic, harvests, visits or temperatures before and after under similar conditions.
 
-Trade Partners for the sitting. At 45 minutes also shorten Teach on days 71 to 73 as detailed below. Day 74 at 45 has no spare block. Confirm five supervised study minutes with the course teacher that day before the lesson, replacing silent study, with the same peer work. Without that slot keep originals sealed, withhold feedback and ask the lead for supervised time before proceeding. Preserve the full repair, writing and exit. At home use 35 plus five on days 71 to 73. On day 74 replace five minutes of adult discussion with the original. Keep five to sort and compare using the guide below.
+Trade Partners for the sitting. At 45 also shorten Teach as below. Day 74 at 45 has no spare block. Confirm five supervised study minutes with the course teacher that day before the lesson, replacing silent study, with the same peer work. Without that slot keep originals sealed, withhold feedback and ask the lead for supervised time before proceeding. Preserve the full repair, writing and exit. At home use 35 plus five on days 71 to 73. On day 74 replace five minutes of adult discussion with the original. Keep five to sort and compare using the guide below.
 
 **Opening returns.** Deliver by row in 30 seconds. Use 30 to act on an older cue, then 60 for yesterday’s. Late writers mark their own gaps privately from the following checks and join the repair. Count them when grouping.
 
@@ -35,7 +35,11 @@ Trade Partners for the sitting. At 45 minutes also shorten Teach on days 71 to 7
 - 72 • Career evidence, useful action and continuing disagreement.
 - 73 • Independent judgment, principle, political cost and rights.
 
-Mark late originals with one cue each at 20 seconds apiece. Follow day 71 for late 70. Late 71 and 72 take up to ten extra minutes after class. Return in the older slot on days 73 and 74 respectively. Day 74 pack late E72, E73 and numbered comparisons together. After the two return minutes give one for retrieval, one to scan and one to revise and file comparisons instead of reopening the board. Read the question from the clean sheet. Mark late 73 during ten silent writing minutes. Return face down by row in minute eleven. Apply cues on the Smith link in minute twelve. Keep eight for writing and scanning. At home mark after collection and return with the current cue.
+Mark late originals with one cue each, 20 seconds apiece. Follow day 71 for late 70. Mark late 71 and 72 after class (ten extra minutes each). Return on days 73 and 74 respectively. At home mark after collection and return with the current cue.
+
+**Day 74 opening, both rooms** • After any makeup give directions and have writers draft and prop a qualification in 60 seconds. Deliver closed folders with late exit card 72, exit card 73 and numbered sources 73 comparisons in 30. Scan for uncertain outcomes, 18 papers during 90 seconds of private corrections and 12 during 60 seconds strengthening qualifications. Give 60 to revise and file comparisons. Read the compelling question from the clean sheet during filing.
+
+In class mark late 73 during ten silent writing minutes. Return face down by row in minute eleven. Apply cues on the Smith link in minute twelve. Keep eight for writing and scanning.
 
 **Short makeup lessons**
 
@@ -45,11 +49,11 @@ Mark late originals with one cue each at 20 seconds apiece. Follow day 71 for la
 
 ### Interrupted bulletin
 
-Seal the original on day 72. Before day 73 feedback confirm ten separate supervised study minutes with the course teacher or ten with the home adult in a separate sitting. Replace free study. Use the original notebook or numbered paper. Finished writers there silently trace each science pair to a consequence for three minutes per branch and verify for one. With no slot, keep sealed, request one from the lead and delay examples for everyone. Once complete, check each sponsor, paid career, volunteer contribution and reason access matters. Residents could check prior decisions.
+Seal the original on day 72. Before day 73 feedback confirm ten separate supervised study minutes with the course teacher or ten with the home adult in a separate sitting. Replace free study. Use the original notebook or numbered paper. Others silently trace consequences for each science pair, three minutes per branch and one to verify. With no slot, keep sealed, request one from the lead and delay examples for everyone. Once complete, check each sponsor, paid career, volunteer contribution and reason access matters. Residents could check prior decisions.
 
 ### One response with assigned parts
 
-Track each gap inside the folder, even after a successful new exit or assessment. Include every flagged part. Use unused time to justify answers. Check privately, circle continuing gaps and keep the guide separate from student papers.
+Keep every flag inside folders despite later success. Include all flagged parts. Justify with spare time. Check privately, circle continuing gaps and keep this guide separate.
 
 **Day 71** • Use section 5.2 for K and R. Guide badges for two minutes. Permission governs. The dissent predicts interruptions. Monday’s log lists none. Later days remain uncertain. Accept plausible interests. Require another stake and test for R. Give two alone on pins. [[s05-P71-7]]
 
