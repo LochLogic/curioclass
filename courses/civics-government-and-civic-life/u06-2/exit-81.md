@@ -14,6 +14,10 @@ Invented for practice. In 1915 a state denied women the vote. In 1965 it exclude
 
 Use exit card 81. How far would the Nineteenth and Twenty-sixth Amendments change access in this register?
 
-____________________________
+____________________________________________________________
 
-____________________________
+____________________________________________________________
+
+____________________________________________________________
+
+Continue on the back if needed.

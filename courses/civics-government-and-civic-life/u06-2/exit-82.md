@@ -14,6 +14,10 @@ Invented for practice. Residents march against racial segregation at a covered m
 
 Use exit card 82. How far does the sequence support linking each campaign to its specific federal protection?
 
-____________________________
+____________________________________________________________
 
-____________________________
+____________________________________________________________
+
+____________________________________________________________
+
+Continue on the back if needed.
