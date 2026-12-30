@@ -120,12 +120,12 @@ from_day,to_day,what,where,minutes,error,note
 66,66,sc1-X66,Exit ticket,7,,After four minutes alone return each slip at desks. Revise with a cue and try the evening notices.
 65,66,sc1-X65 retry,On your own,2,,One conditional retry on the ford order. Use the first two minutes of revision.
 67,68,s06-X67,Warm-up,5,,Return privately. One contrast.
-67,68,s06-X67 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
+67,68,s06-X67 retry,own,5,,"Assign one per student by cue. s06-P68-2 (A or M), s06-P68-8 (J). If widespread do this once in Teach instead. Check against its key."
 68,69,s06-X68,Warm-up,5,,Return privately. One contrast.
-68,69,s06-X68 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
+68,69,s06-X68 retry,own,5,,"Assign one per student by cue. s06-P69-2 (B or G), s06-P69-7 (L). If widespread do this once in Teach instead. Check against its key."
 69,70,s06-X69,Warm-up,5,,Return privately. One contrast.
-69,70,s06-X69 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.
-70,71,s06-X70,Warm-up,5,,Return privately. One contrast.
+69,70,s06-X69 retry,own,5,,"Assign one per student by cue. s06-P70-2 (K), s06-P70-6 (H), s06-P70-7 (C). If widespread do this once in Teach instead. Check against its key."
+70,71,s06-X70,Warm-up,5,,"Return privately. One contrast. For makeups supervise unseen slips at the bell, keep returns closed until minute five and use the day 70 handoff."
 70,71,s06-X70 retry,Teach,5,,One comparison retry.
 71,72,s06-X71,Warm-up,5,,Return privately. One contrast.
 71,72,s06-X71 retry,own,5,,One conditional retry. If widespread do this once in Teach instead.

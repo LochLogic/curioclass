@@ -8,12 +8,16 @@ teacher_note: Reserved reverse of half slip. Print item once on face. Reveal pan
 ---
 # Two coastal routes
 
+<style>body.student {font-size:12pt;line-height:1.22} .student p {margin:.22em 0} .student svg {display:block} .student .foot {margin-top:.35em} .student td {height:auto} .student td:first-child {width:48%}</style>
+
 Sketch maps • north ↑ • arrows show shipping
 
 | Mekong Delta | Queensland Wet Tropics |
 |---|---|
 | channels ≋ Can Tho port | lowlands • Cairns port |
 | ↓ river to sea | → sea |
-| dry months, water diverted to rice fields | heavy rain, mostly rain-fed cane |
+| dry season • low rain | high rainfall |
 
-Mekong River Commission, Vietnam Seaports Association and Queensland reports.
+Field records • Wet Tropics cane mostly grows without irrigation. In the Mekong Delta, canals supply rice fields.
+
+Curio Class sketches and paraphrases only. Ports from Vietnam Seaports Association and Maritime Safety Queensland. Water and crops from Mekong River Commission and Queensland Government.
