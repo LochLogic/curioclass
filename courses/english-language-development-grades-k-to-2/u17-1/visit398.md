@@ -7,7 +7,7 @@ version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
 teacher_note: Teacher station only. Screen the lower grid until the second turn.
 ---
-# Private record
+# Test results 398
 
 | Squares | 1 | 2 |
 |---|---|---|
