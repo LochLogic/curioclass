@@ -30,6 +30,14 @@ Model “We're at Kite Yard, by the slide.” Before the partners swap, ask alou
 
 After all calls are secure, show just the responder at the end of *Two play areas*. “Help has arrived.” Cover the picture.
 
+## Day 64 / Reed Zoo retry
+
+Read only the assigned question after this scene. “Reed Zoo, seal tank. A visitor won’t wake up. You’re safe. No adult can help.”
+
+**E** [[s13-P64-7]] Listen for Reed Zoo and the seal tank. Accept equivalent signs or drawings.
+
+**D** [[s13-P64-6]] Look for an immediate 911 call from safety. Tapping the paper keys in order counts.
+
 ## Day 64 / party
 
 

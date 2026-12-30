@@ -779,3 +779,5 @@ sC-P84-24,Tick before trying.,,,,Mark after an actual try. Leave a skipped turn 
 sC-P84-25,Point only to a tick.,,,,Represent the actual action in a way that matches the observation. A mark alone is insufficient.
 sC-X84,You have to get in line.,,,,"An offer to join that leaves the decision to Beck. Accept an open gesture, picture, sign or words. Clarify an ambiguous drawing without coaching."
 s13-P63-9,Says nothing is missing after the caller gives only the event.,,,E,"Identify the missing event, yard or exact spot in the live exchange. If all three were clear, accept nothing missing."
+s13-P64-6,Wait for someone to come.,,,D,Waiting delays the emergency call when no adult can help.
+s13-P64-7,At the zoo.,,,E,The reply leaves out the zoo name and the specific spot by the seal tank.
