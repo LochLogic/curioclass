@@ -7,6 +7,11 @@ credit: ours
 ---
 # Three paths
 
+<style>
+body.student:not(.large) {font-size:12pt;line-height:1.15}
+body.student p {margin:.35em 0}
+</style>
+
 Fourteenth Amendment, section 1 (1868). No state may deprive a person of “life, liberty, or property, without due process of law” or deny “the equal protection of the laws”.
 
 *US Constitution, public domain. Curio Class summary with excerpts.*
@@ -30,3 +35,5 @@ Tinker v. Des Moines (1969). Public school officials barred black armbands prote
 Freedom ______ Constitutional route ______ Government actor ______
 
 **Badge task • Invented for practice.** A public school principal bans student badges criticizing a bus route. In your notebook diagram the constitutional route for challenging the ban. Check each arrow against the reading. Explain why the principal’s role matters.
+
+**Second case • Invented for practice.** A public park director lets clubs speak on the lawn but stops one club for criticizing the park’s closing time. Diagram the route. Compare it with the badge case.

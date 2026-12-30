@@ -17,3 +17,7 @@ Use exit card 79. Explain the reach of the claimed power using one right it prot
 ____________________________
 
 ____________________________
+
+____________________________
+
+____________________________

@@ -7,11 +7,16 @@ credit: ours
 ---
 # Reconstruction
 
+<style>
+body.student:not(.large) {font-size:12pt;line-height:1.15}
+body.student p {margin:.35em 0}
+</style>
+
 Draw lines between the cards. Keep the sheet together.
 
-In Dred Scott v. Sandford (1857) the Court denied national citizenship to Black people descended from enslaved Africans. After the war Black Codes restricted freedom.
+Dred and Harriet Scott sued for their freedom. In Dred Scott v. Sandford (1857) the Court ruled against them and denied national citizenship to Black people descended from enslaved Africans. After the war Southern lawmakers passed Black Codes to restrict Black people’s freedom. In 1865 a convention of Black South Carolinians wrote, “We simply ask that we shall be recognized as men”.
 
-*Curio Class paraphrase • National Archives, Library of Congress and US Senate abolition summary.*
+*Curio Class paraphrase • National Archives and Mississippi Encyclopedia. Convention address, public domain.*
 
 13 • 1865 • “Congress shall have power to enforce this article by appropriate legislation.” Slavery was abolished except as punishment for crime after due conviction.
 
@@ -25,9 +30,15 @@ In Dred Scott v. Sandford (1857) the Court denied national citizenship to Black 
 
 *US amendment, public domain. Curio Class summary.*
 
+## Who was still left out
+
+Women could still be denied the vote because of sex. In 1884 the Court ruled that birth in a Native nation did not bring US citizenship. An 1882 law barred Chinese immigrants from becoming citizens.
+
+*Curio Class paraphrase • US amendments, Elk v. Wilkins and Chinese Exclusion Act.*
+
 ## Barrier records
 
-A • By 1965 discriminatory registration tests had kept Black citizens from voting.
+A • As late as 1965 Southern states used discriminatory registration tests to keep Black citizens from voting.
 
 *Curio Class paraphrase • National Archives, voting rights history.*
 
