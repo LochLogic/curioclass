@@ -11,9 +11,9 @@ Name ______________________ Date __________
 
 Work with your group, but write your own answers.
 
-You will use the day 86 sources, which name the killings at Colfax. For notes that name no killing, raise your hand and ask for Source M. Then take out your sources. With Source M, write 1875 in place of 1876.
+You will use the day 86 sources, which name the killings at Colfax. For notes that name no killing, raise your hand and ask for Source M. With Source M, write 1875 in place of 1876.
 
-**1. Six minutes.** Fill in the table. If a box stays empty, write why.
+**1. Six minutes.** Fill in the table from memory. Then open your sources for any box that you cannot fill. If a box stays empty, write why.
 
 <style>body.student table { table-layout: fixed; width: 100%; } body.student table th:nth-child(1) { width: 10%; } body.student table th:nth-child(2) { width: 45%; } body.student table th:nth-child(3) { width: 45%; }</style>
 
@@ -23,7 +23,7 @@ You will use the day 86 sources, which name the killings at Colfax. For notes th
 | 1876<br><br><br> | | |
 | 1877<br><br><br> | | |
 
-**2. Five minutes.** Take one box away. Write what might have been different, and why. Then do it again with a box from the other column.
+**2. Four minutes.** Take one box away. Write what might have been different, and why. Then do it again with a box from the other column.
 
 ______________________________________________________________
 
@@ -59,19 +59,15 @@ ______________________________________________________________
 
 Put your other papers away. Work alone, for 15 minutes.
 
-**President Ulysses S. Grant, proclamation about South Carolina, October 12, 1871.** He wrote that
+**President Ulysses S. Grant, proclamation about Louisiana, September 15, 1874.** The day before, the White League, an armed white supremacist group, had attacked the state's Republican government in New Orleans. Grant wrote that these men
 
-> unlawful combinations and conspiracies have long existed and do still exist in the State of South Carolina
+> have combined together with force and arms to overthrow the State government of Louisiana
 
-and that the officials of the state
+He ordered them to go home within five days, and he sent troops. The White League gave up the statehouse before the five days ended. The Republican governor went back to work.
 
-> are unable to protect the people aforesaid in such rights
+*Combined together*, joined as a group. *Overthrow*, remove by force.
 
-He ordered the members to go home within five days and to give up their weapons and disguises. Soon after, he sent troops to arrest them.
-
-*Combinations and conspiracies*, here, secret groups such as the Ku Klux Klan. *The people aforesaid*, the people named earlier, who were being kept from their rights. Most were Black.
-
-What was the violence for, and what did the federal government choose to do in 1871? Compare it with the choice made for the same state in April 1877. Then tell how violence and federal choices worked together. Name one thing that this source cannot show.
+What was the violence for, and what did the federal government choose to do in 1874? Compare it with the choice made for the same state in April 1877. Then tell how violence and federal choices worked together. Name one thing that this source cannot show.
 
 ______________________________________________________________
 

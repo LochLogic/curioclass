@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:biology:6,docs/courses/biology/s06.md,f44b2563d6df1d19,2026-12-30,docs/reviews/biology/stamp-read-biology-u06-u07-sensitivity-contributor-2026-12-30.md,"Claude (sensitivity reader, contributor)",pass,,,"ss:biology=docs/courses/biology/scope-and-sequence.md@e7733508003e8f95; data/plans/biology/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@17cef08b8261beb9",,

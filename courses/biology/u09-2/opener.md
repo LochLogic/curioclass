@@ -22,6 +22,8 @@ Ask what else changed. Follow each arrow to check whether it returns. Compare ea
 
 ## Supplies for the section
 
+On day 127, use two of day 128's four staging minutes to enlarge the reusable Reach plots table on the board or display. Keep all five measures, units and sampled years readable. Cover it until Together.
+
 Reach plots, Federal readings, Maintenance routes, Gate states, response boards, Version log and covered Feature tests. Use the River kit. Print and say “Invented for practice” for every hypothetical record. Keep real accounts labeled separately. Use paper only. No field visit or personal disclosure.
 
 ## A room with nothing

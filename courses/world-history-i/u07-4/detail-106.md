@@ -13,4 +13,4 @@ In 1529 the imperial assembly at Speyer prescribed death for giving or receiving
 
 Paris, 1572. After a Catholic-Protestant royal wedding, the royal council persuaded Charles IX to authorize the killing of Huguenot leaders.
 
-Attacks spread to other Protestants in Paris. Fighting resumed in southern France that year. Protestant Museum.
+Troops and city militia then killed other Protestants in Paris. Fighting resumed in southern France that year. Protestant Museum.

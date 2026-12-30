@@ -11,6 +11,12 @@ Return day 15 before the new teaching. Attribute teachings without asking studen
 
 On day 17 use the locator and earlier timeline. On day 18 restore the source log. On day 19 put both maps on one face and the port record on the other. Keep the four inquiry regions separate from the two accounts. If the map is inaccessible, read the two dated place lists in the sheet note. Keep the log, timeline and map judgments.
 
+## Content notes
+
+Day 17 tells of Ashoka’s forces killing people and driving others from their homes in Kalinga. Day 18 returns to it. Warn students before they read. Anyone may pause or answer in writing later that day.
+
+Never ask or look to a Hindu, Buddhist, Indian or any other student to speak for a people or a faith, or to react for the class. If someone says a slur or makes a cruel joke, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt.
+
 ## Teaching days
 
 Give feedback on practice as students work. They keep it. During the next opening minute, have everyone check one marked link while taking out the prior slip.

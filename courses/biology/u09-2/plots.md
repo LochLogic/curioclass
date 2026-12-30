@@ -16,7 +16,7 @@ Same season each time. Concentrations in milligrams per liter (mg/L).
 | 1 | 72 | 3 | 220 | 5 | 18% |
 | 3 | 96 | 5 | 60 | 4 | 18% |
 
-Copy each axis larger. Leave year 2 unsampled.
+Copy each axis larger. Plot only the observations in the table.
 
     Adults       Species      Sediment     Pollutant    Paved
                               mg/L         mg/L         %
@@ -28,4 +28,4 @@ Copy each axis larger. Leave year 2 unsampled.
        0 1 2 3    0 1 2 3        0 1 2 3     0 1 2 3      0 1 2 3
                          Year on each horizontal axis
 
-“Treatment alone caused the fish recovery. Extend it everywhere.” Timing ___ . Rival cause ___ . Verdict ___ .
+“Treatment alone caused the fish recovery. Extend it everywhere.” Timing ___ . Possible land-use effect ___ . Verdict ___ .
