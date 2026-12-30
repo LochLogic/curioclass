@@ -1246,8 +1246,8 @@ s06-P108-10,18 and 27 dots,9*2|9*3,18|27,M,Multiplies nine by the number of fact
 s06-P109-13,12/7 for (b),F(4;7)*3,12/7,M,Multiplies four sevenths by the factor count.
 s06-P111-8,7744 on both sides,(11*8)**2,7744,N,Squares the leading eleven on the left too.
 s06-P112-10,"(16,60) pairs different positions.",,,x,Matches the first new input to the second new output.
-s06-P113-9,The point for 5 seconds goes at 5 meters.,,,x,Counts intervals without their scale.
-s06-P114-10,The upper plot starts at zero.,,,R,Drops the fixed addition at zero.
+s06-P113-9,The point for 4 seconds goes at 4 meters.,,,x,Counts intervals without their scale.
+s06-P114-10,The second record starts at zero.,,,R,Drops the fixed addition at zero.
 s06-P117-4a,"(a) Yes, any input works. (b) All four work in both equations.",,,A,Same error on parts (a) and (b) of independent practice.
 s06-P117-4b,"(a) Yes, equal numbers work. (b) 17 works in both because equality counts.",,,B,Same error on parts (a) and (b) of independent practice.
 s06-P117-4c,(a) Only 5 works. (b) Delete every row except 8 from the table.,,,C,Same error on parts (a) and (b) of independent practice.
