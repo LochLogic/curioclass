@@ -2,7 +2,7 @@
 piece: opener
 course: physical-education-grades-3-to-5
 unit: 2.1
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # What changes when the target moves?
@@ -15,6 +15,10 @@ Inspect dry footing, aids, gear, fixings and rebound paths. Guard doors and mark
 
 Set pairs privately. Keep feeders offset and out of swings. Toss gently into space beside a still, ready partner. Never aim at people. Watch first solo tries before pairs. Use short rolls indoors on wet days. Follow weather rules with water and shade breaks. Use close paper targets and socks or shadow without objects. Defer bounce, flight, bag and contact evidence until the right equipment and space are available.
 
+## If a child is hurt or unwell
+
+Read health plans with the nurse before day 12 and keep prescribed inhalers within reach. If a child is hurt, dizzy or breathless, stop everyone and seat the others in sight. Stay close and never send the child alone. Send another adult or phone for the nurse and follow the child's plan. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake or has blue lips.
+
 ## From practice to a fresh try
 
 Watch all six groups of five on day 12. Compare each child's start, step and finish with the later check. Move from solo hoop throws to paired feedback and a game with changing targets. Change marks only while stopped. Keep waiting groups moving in view behind the line.
@@ -25,7 +29,7 @@ On days 20 and 21 change with each visit through marching, heel lifts, toe taps,
 
 On short teaching days, count time beyond 25 minutes toward the listed extensions first. Book any balance under supervision before the exit. For each four-minute movement check, model for 30 seconds. Scan six groups of five for 15 seconds each as everyone repeats on the signal. Model the correction for 30 seconds, then check all six again at the same rate. Coach individual misses or reteach everyone if more than a third miss. Keep stepping between tries. If a check still needs work, pause object turns and repeat the correction and scan in two additional supervised minutes before proceeding.
 
-Watch Brook, Hill, Pine, Pond, Reed and Sky in turn on days 12 to 17, Brook on 18 and Hill and Pine on 19. Read all papers. Use the next opening for a private cue and retry. If more than a third show partly or not yet, reteach together. Otherwise coach those children while others repeat. Hide cues before evidence and collect all cards before the day 19 exit.
+Watch Brook, Hill, Pine, Pond, Reed and Sky in turn on days 12 to 17, Brook on 18 and Hill and Pine on 19. Tick each exit cue on the private roster as groups visit. Read all papers. Use the next opening for a private cue and retry. If more than a third show partly or not yet, reteach together. Otherwise coach those children while others repeat. Hide cues before evidence and collect all cards before the day 19 exit.
 
 Allow 15 minutes after days 16 and 18 for papers. After day 20 allow ten for file review. After day 21 allow 15 for both cards together, one for late comparisons and 15 for folded returns. Arrange supervised makeups before feedback. For 25-minute checks use two qualified adults with separate clear lanes or arrange extra supervised time.
 
