@@ -67,7 +67,7 @@ choice reading log,61,61 62 66 67 71 72,folder,student,"Date, title, purpose and
 daily half slips,61,61 62 63 64 65 66 67 68 69 70 71 72 74,private tray,student,Release only the current prompt and matching selections. Keep first responses unchanged.,no
 word notes,63,63 64 65 69 70 71 74,notebook,student,"Record sentence, tentative sense, entry and effect.",no
 reference books,63,63 64 65 69 70 71 74,shelf,pair,"Print dictionary, medical glossary and thesaurus. Restrict lookups to teaching words.",no
-storage entry,63,63,teacher file,student,Release after four minutes only.,no
+storage entry,63,63,teacher file,room,Release after four minutes only.,no
 smallpox numbered history,64,64 65 69,folder,student,Mask B2 and first sentence of B3 until the day 64 slip.,no
 smallpox timeline,64,64 65,notebook,student,Order dated evidence. Leave held rows empty.,no
 Montagu letter,66,66,folder,student,Use numbered original and reading notes. Reveal only assigned lines.,no
