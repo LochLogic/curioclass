@@ -8,6 +8,18 @@ teacher_note: Read hard words neutrally. Say that invented cases are made up. Fi
 ---
 # Who makes the science program possible?
 
+<style>
+body.student table { break-inside: avoid; }
+body.student td { height: auto; line-height: 1.7; }
+body.student:not(.large) table { table-layout: fixed; }
+body.student:not(.large) th:nth-child(1) { width: 8%; }
+body.student:not(.large) th:nth-child(2) { width: 17%; }
+body.student:not(.large) th:nth-child(3) { width: 18%; }
+body.student:not(.large) th:nth-child(4) { width: 19%; }
+body.student:not(.large) th:nth-child(5) { width: 19%; }
+body.student:not(.large) th:nth-child(6) { width: 19%; }
+</style>
+
 Invented for practice.
 
 **Library purchases** • April 6, book counts for the elected board
@@ -28,9 +40,9 @@ For each numbered pair, add the sponsor, funding clue and a beneficiary. Mark th
 
 | Row | Paid career | Volunteer task | Sponsor | Clue | Who benefits? |
 |---|---|---|---|---|---|
-| 1 | Educator | Help demonstrate | ____ | ____ | ____ |
-| 2 | Scientist | Record samples | ____ | ____ | ____ |
-| 3 | Researcher | Enter data | ____ | ____ | ____ |
+| 1 | Educator | Help demonstrate | __________<br>__________ | __________<br>__________ | __________<br>__________ |
+| 2 | Scientist | Record samples | __________<br>__________ | __________<br>__________ | __________<br>__________ |
+| 3 | Researcher | Enter data | __________<br>__________ | __________<br>__________ | __________<br>__________ |
 
 **Supplies** • Director to shelters, March 2. “We will send emergency supplies.” Shelter receipt to director, March 8. “One crate arrived today.”
 
