@@ -2,16 +2,18 @@
 piece: record
 course: computer-science-grade-4
 unit: 3.1
-version: draft 2, not yet taught
+version: draft 3, not yet taught
 credit: ours
 stretch: 3
 rows: 30
 ---
 # Unit 3. Private class record
 
-Use H for has it, N for nearly and Y for not yet. H means all requested evidence, N some and Y none yet. Leave absent work blank. Note paper or device separately for sorting and reporting. Paper earns at most N, part met without a device. A device chart with handwriting counts as paper for the report. Keep the case independent of device access.
+Mark daily exits against their own questions. Use H for has it (all requested evidence), N for nearly (some) and Y for not yet (none). Paper tickets can earn H. Leave absent work blank.
 
-Record exits by day and items by product. Circle missed features on the work. Enter error letters once. Flag test gaps by operation. Date each flag when cleared. Date retries on a second copy and keep both attempts. Carry to day 24 unscored.
+For Sort and Report, enter paper or device under Path. Paper sorts and handwritten reports can earn H for the paper work. The corresponding standard remains part met without a device, even for handwriting beside a device chart. Judge Case independently of device access.
+
+Circle missed features on the work. Enter error letters once. Flag test gaps by operation. Date each flag when cleared. Date retries on a second copy and keep both attempts. Carry to day 24 unscored.
 
 | Code | 13 | 14 | 15 | 16 | Sort | Path | Report | Path | Case | Errors |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
