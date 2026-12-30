@@ -185,3 +185,6 @@ s02-P15-8,12.,,,H,Leaves both quantities unnamed.
 s02-P16-6,"Yes, both outputs are 14 more.",,,A,Confuses a fixed difference with a fixed ratio.
 s02-P16-7,4/38 meters per second.,,,B,Reverses the quotient.
 s02-P16-7,180.,,,H,Omits the units and rate meaning.
+s02-P13-7,The first two pairs double. I chose 12 mm and 24 mm without testing them.,,,C,Skips checking the third pair. It still doubles.
+s02-P15-9,"18, 21 and 25 with no differences.",,,A,Adds 12 instead of using the first multiplier.
+s02-P16-8,An unlabeled column of totals with 51 and 136 circled.,,,H,Leaves the time and distance units off the table.
