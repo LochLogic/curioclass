@@ -34,6 +34,10 @@ On a log scale equal steps multiply by equal factors. To sketch 1923, space tick
 
 Trace each later trend separately. Which changed direction? __________________
 
+**Käthe Kollwitz, artist in working-class Berlin | Diary, November 1923, summarized**
+
+Many around her went hungry. A cousin and a family friend had lost their jobs. Unemployed people crowded the streets.
+
 **Roosevelt | Radio address, March 12, 1933, reassurance summarized**
 
 Banks lend much of the money deposited with them. When crowds demand cash together, a bank with valuable loans may lack enough cash on hand.
