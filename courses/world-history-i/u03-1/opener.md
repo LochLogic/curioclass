@@ -23,11 +23,22 @@ You may read a question again, or say that an oasis is a green place in a desert
 
 **Before days 32 to 34.** Print eight copies of the Second try sheet for the day. Print each exit ticket and keep it out of sight until the exit.
 
+**After an exit.** If more than a third of the class are nearly or not yet, counted together, do the Second try case with everyone in the minutes of Together. The day page says how. If a student misses a Second try case too, go to that student first as you walk the room on day 34. That walk comes after day 34's small group, so it meets a miss there too.
+
+**The evenings, for 28 students.**
+
+| Evening of day | What | Minutes |
+|---|---|---|
+| 31 | exits x 20 seconds, 10; unit 2's Paper 3, last three questions, 12; day 30's exits still unread, up to 3 | 22 to 25 |
+| 32 | exits x 25 seconds, 12; unit 2's Paper 4, 12 | 24 |
+| 33 | exits x 25 seconds, 12; the last look-fors of unit 2's claim, 14 | 26 |
+| 34 | exits x 25 seconds | 12 |
+
 **Dates to keep apart.** Axum was strongest in the 200s to the 500s. Ghana was at its height in the early 1000s. Mali began about 1235, and Songhai took Timbuktu in 1468. The Swahili city-states were strongest in the 900s to the 1400s. Great Zimbabwe was built from the 1000s to the 1400s.
 
 **With care.** Say "enslaved people," and say what was done to them: they were captured, sold, and forced to walk, sail and work. Never list people with goods without saying so. Do not act out a sale, a raid or a march. Do not ask any student to speak for a group. Any student may pass in talk.
 
-**What may come up.** "Africans sold their own people": people then saw themselves as Soninke, Mande or people of Lamlam, not as one people, and rulers and merchants chose to do this. "Which slave trade was worse?": we do not rank them; unit 6 compares how they worked. "Is this about Islam?": people of several faiths bought and sold people, and Muslim scholars such as Ahmad Baba wrote against enslaving free Muslims. If a student is upset, let the student step away, and check in privately.
+**What may come up.** "Africans sold their own people": people then saw themselves as Soninke, Mande or people of Lamlam, not as one people, and rulers and merchants chose to do this. "Which slave trade was worse?": we do not rank them; unit 6 compares how they worked. "Is this about Islam?": people of several faiths bought and sold people, and Muslim scholars such as Ahmad Baba wrote against enslaving free Muslims. If a student is upset, let the student step away, and check in privately. Days 32 and 34 tell the class beforehand that anyone may skip that part.
 
 **Living peoples.** The Soninke, Mande, Songhai, Tuareg, Swahili and Shona peoples live today. So do the peoples of Ethiopia and Eritrea, where Ge'ez is still used in church. So do the families who keep Timbuktu's manuscripts. Use the present tense for them.
 

@@ -903,8 +903,8 @@ s14-X143,A bell because I like it.,,,G,A fitting proposal with a benefit and a d
 s14-X143,A bell reaches people looking down.,,,K,A fitting proposal with a benefit and a drawback.
 s14-X144,Again beside abandoned string.,,,F,Self-talk in words or a child-made symbol with a concrete new attempt.
 s14-X144,Make a bigger knot only.,,,J,Self-talk in words or a child-made symbol with a concrete new attempt.
-s14-E145p1,Keep it. It's my favorite.,,,G,Either decision applying an observed gain and cost to labeling. Adapt to actual events.
-s14-E145p1,Keep it because it saves noise.,,,K,Either decision applying an observed gain and cost to labeling. Adapt to actual events.
+s14-E145p1,Keep it. It's my favorite.,,,G,"Either decision grounded in the actual trial and applying a benefit and a cost to labeling. If an effect was not observed, accept a plausible prediction tied to the new job. Distinguish what happened from what might happen."
+s14-E145p1,Keep it because it saves noise.,,,K,"Either decision grounded in the actual trial and applying a benefit and a cost to labeling. If an effect was not observed, accept a plausible prediction tied to the new job. Distinguish what happened from what might happen."
 s14-E145p2,Again alone.,,,F,Self-talk in words or a child-made symbol with a concrete new attempt. Accept any workable route change. Record a missing attempt once across both judgments.
 s14-E145p2,New branch without a cue.,,,J,Self-talk in words or a child-made symbol with a concrete new attempt. Accept any workable route change. Record a missing attempt once across both judgments.
 s14-E145p3,Line ends at first block.,,,F,Inspect the same trace for a purposeful second attempt alone. Credit even a dead end or a restart without words.
@@ -981,3 +981,5 @@ s14-P142-5,Reach straight for the cup.,,,D,Show a pause before reaching or actin
 s14-P140-7,Reach for the drawing at once.,,,D,Show a pause and a tool that fits at the crowded table.
 s14-P142-6,"Pause, count five and call for help because it is good.",,,E,"Show a pause, a fitting tool and a helpful move. Give a concrete effect of another choice on the book. Accept any fitting contrast."
 s14-P142-7,"Pause, breathe and ask for towels because it is good.",,,E,"Show a pause, a fitting tool and a helpful move. Give a concrete effect of another choice on the class. Accept any fitting contrast."
+s14-X147j,A bell because I like it.,,,G,A fitting proposal with a benefit and a drawback.
+s14-X147j,A bell reaches helpers looking down.,,,K,A fitting proposal with a benefit and a drawback.

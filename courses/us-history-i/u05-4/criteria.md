@@ -33,8 +33,4 @@ In each final essay, answer your own narrowed question in several pages. Make ex
 
 Essay 1 did this in section ______ . In essay 2, I will do it in section ______ .
 
-**The one that I will work on most in essay 2:** ______ , because
-
-______________________________________________________________
-
-______________________________________________________________
+**The one that I will work on most in essay 2:** ______
