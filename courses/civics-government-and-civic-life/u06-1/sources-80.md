@@ -28,3 +28,5 @@ Tinker v. Des Moines (1969). Public school officials barred black armbands prote
 *US Supreme Court opinion, public domain. Curio Class summary.*
 
 Freedom ______ Constitutional route ______ Government actor ______
+
+**Badge task • Invented for practice.** A public school principal bans student badges criticizing a bus route. In your notebook diagram the constitutional route for challenging the ban. Check each arrow against the reading. Explain why the principal’s role matters.

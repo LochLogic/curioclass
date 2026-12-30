@@ -17,7 +17,7 @@ Use the first five solo minutes on day 77 and the second five on days 79 and 82.
 
 ## Day 79 • Second five minutes
 
-Use 60 seconds to distinguish abolition with the lawful punishment exception, citizenship plus due process and equal protection, and voting protection on race, color or previous servitude. Allow 60 to sort the three phrases and 60 for writers to check each match separately against your account. End the self-check minute by reversing direction. Call one protection and have each writer show its amendment number in large type. Inspect one per writer in 90 seconds at three seconds each. Allow 30 for corrections.
+In 60 seconds distinguish abolition with the punishment exception after lawful conviction, citizenship plus due process and equal protection, and voting protection on race, color or previous servitude. Turn Reconstruction and prior answers face down. Give 60 seconds to match the three invented cases on the student page to amendment numbers with brief reasons. Reopen the cards for separate checks of each match and reason. End this 60-second check by reversing direction. Cover the cards, call one protection and have each writer show its amendment number in large type. Inspect one per writer in 90 seconds at three seconds each. Allow 30 for corrections.
 
 ## If an exit repair fails
 

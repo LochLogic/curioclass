@@ -19,4 +19,4 @@ C • Historical account for students, 2026. Slavery was central to the conflict
 
 *Curio Class paraphrase of Causes, National Park Service, 2015.*
 
-Record each grievance and purpose in your notebook. Mark what C supports and what still needs evidence.
+Use the model entry for A. Compare the grievances and purposes in your notebook. Mark what C supports and what still needs evidence.
