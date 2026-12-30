@@ -11,15 +11,15 @@ Name __________________________   Date __________
 
 Invented for practice. Use only the marked prompt.
 
-Trace two flips from +7.4.
+Start at +7.4. [[s07-P122-4]]
 
 _________________________________________________________
 
-Fold upright at zero. Which point stays?
+Mark every integer from -3 to 3 at equal steps on scrap. [[s07-P122-5]]
 
 _________________________________________________________
 
-Eight spaces make one unit. Mark a half.
+[[s07-P122-6]]
 
 _________________________________________________________
 

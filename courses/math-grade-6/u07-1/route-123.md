@@ -11,7 +11,7 @@ Name __________________________   Date __________
 
 Invented for practice. Use only the marked prompt.
 
-Locate -3.9 relative to -3.1.
+Use -3.1 as the reference point. [[s07-P123-5]]
 
 _________________________________________________________
 
