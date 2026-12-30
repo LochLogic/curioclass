@@ -35,9 +35,13 @@ S5. [[s06-S5]]
 
 <div style="height:32px;border-bottom:1px solid #888"></div>
 
-| Sum | Terms | Product | Factors | Coefficient | Quotient |
-|---|---|---|---|---|---|
-| ____ | ____ | ____ | ____ | ____ | ____ |
+| Sum | Terms | Product |
+|---|---|---|
+| ______________ | ______________ | ______________ |
+
+| Factors | Coefficient | Quotient |
+|---|---|---|
+| ______________ | ______________ | ______________ |
 
 <div style="break-before:page"></div>
 

@@ -11,17 +11,17 @@ Name __________________________   Date __________
 
 Invented for practice. Use only the marked prompt.
 
-Trace two flips from +7.4.
+Start at +7.4. [[s07-P122-4]]
 
-_________________________________________________________
+{tall}
 
-Fold upright at zero. Which point stays?
+Label equal steps from -3 to 3 by ones. For a tracing, copy the marks on thin scrap. [[s07-P122-5]]
 
-_________________________________________________________
+{tall}
 
-Eight spaces make one unit. Mark a half.
+[[s07-P122-6]]
 
-_________________________________________________________
+{tall}
 
 What changed?
 

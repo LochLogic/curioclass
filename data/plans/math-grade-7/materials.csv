@@ -11,8 +11,8 @@ park map,7,7,folder,student,Trace from gate.,no
 drawing square,8,8 9,folder,student,Issue only with the exit. Return attached to X8 on day 9 for the boundary and label check.,no
 workshop plan,9,9 10,folder,student,Save both outlines.,no
 scale slips,10,10,folder,student,Circle groups or precut.,no
-assessment papers,11,11 12,folder,student,Fresh student pages and blank drawing paper. Return privately.,no
-repair choices,12,12,folder,student,Cover models before retry.,no
+assessment papers,11,11 12,folder,student,Both papers with numbered scratch work tucked inside. Return privately on day 12.,no
+repair choices,12,12,folder,student,"Check one change, printed on the back of the day 12 student page. It holds the letter rows, one new case for each group and the unlabeled opening for turns. Students cover the rows with scrap before the retry.",no
 readiness,1,1 2,folder,student,Reverse of first slip. Without printing provide both questions on a separate card inside the fold and transfer the unmarked angle to each response sheet.,no
 tiles,5,5,envelope,room,32 reusable squares or teacher-precut paper squares.,no
 paper corners,2,2,folder,student,Four precut square-corner scraps form one full turn.,no
@@ -21,7 +21,7 @@ rate folder,13,13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33,de
 unit slips,13,13 14 15 16 17 18 19 20 22 23 24 25 26 27 28 29 30 31 33,private folder,student,One fresh half slip each teaching or response day. Pre-fold day 24. Keep graph inserts with their slips.,no
 proportions private record,13,13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33,teacher folder,room,Class grid for 30. Use one private component sheet per student for each check.,no
 proportions family note,13,13,take home,student,Send both languages together.,no
-Batches and bends,13,13,folder,student,One copy at actual size. Shield comparison panels until after the prediction.,no
+Batches and bends,13,13,folder,student,One copy at actual size with the first recipe and both paths. Show the comparison panels on the board after the prediction. Goes home with the family note.,no
 straight edge,13,13 26 27 28 29 30 31 32 33,desk,student,Millimeter ruler or checked paper scale. Use a folded edge for tracing straight lines.,no
 Two directions,21,21 22,closed folder,student,One two-sided assessment including the displays. Return with comments.,no
 Rule retry,22,22,folder,student,One response sheet. Keep the original points.,no
@@ -43,3 +43,8 @@ Graph 33,33,33,closed slip,student,Print beside the exit question or attach as i
 Linked representations,32,32 33,closed folder,student,Two double-sided assessment sheets with displays beside response spaces. Return privately.,no
 Evidence retry,33,33,folder,student,One response sheet with a change record.,no
 handwritten practice for section 1.3,7,7 8 9,folder,student,"Without printing, prepare 30 complete reusable practice sets and 30 separate reusable exit cards per day on five-part carbonless paper. Allow six 35-minute batches per day before first use. Include the park map on day 7 and workshop master on day 9. Use folded numbered response sheets with the card inside. Allow 60 extra minutes on day 8 to rule and check 30 drawing squares on the backs. Pass closed by row just before each exit.",no
+retrieval scrap,11,11 12,folder,student,Number before collection. Flag the missed feature and return in the assessment folder.,no
+return panels for turns,12,12,folder,student,Retrieve the saved first angle on Match the bends for G and both angles on Distances and turns for B.,no
+handwritten practice for section 1.4,10,10 12,folder,student,Without printing use five-part carbonless paper for 30 complete practice sets and 30 separate exit cards per day. Allow six batches of 35 minutes on day 10 and 45 on day 12 before first use. Include Check one change with its traced opening. Place complete cards inside folded numbered response sheets before class. Keep the day 12 back blank for drawing.,no
+reflection slip,11,11,closed folder,student,One blank slip for private reflection after all assessment papers and scratch work are collected. Omit on the shortened path.,no
+rate exit cards,13,13 14 15 16,closed folders,student,Without copies prepare reusable sets before the unit. Handwrite each complete exit on five-part carbonless paper. Allow six batches of six minutes to write and check 30 cards per day. Enclose one card in a folded numbered answer sheet per student instead of the printed slip. Open only at the exit.,no

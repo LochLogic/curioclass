@@ -13,5 +13,5 @@ credit: Curio Class originals and summaries. Rights and sources below.
 **Cherokee Nation history.** In 1838 US troops rounded up Cherokee people. People died in camps and along the route.  
 *Cherokee Nation, History. Paraphrase only.*
 
-**Choctaw removals.** Many Choctaw people died in the severe winters during removal from 1831 to 1833.  
+**Choctaw removals.** During removal by the US from 1831 to 1833, many Choctaw people died from winter exposure, disease, neglect and violence.  
 *Choctaw Nation, Choctaw Removals. Paraphrase only.*

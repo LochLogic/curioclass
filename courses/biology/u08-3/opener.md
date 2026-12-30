@@ -10,7 +10,7 @@ credit: ours
 
 ## What the section does
 
-Judge the evidence independently before revisiting any claim. Teach from evidence. Leave beliefs private.
+Judge the evidence independently before revisiting any claim. Teach from evidence. Leave beliefs private. Follow the care note in the section 8.2 opener.
 
 ## How the days run
 

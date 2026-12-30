@@ -9,19 +9,19 @@ from_day,to_day,what,where,minutes,error,note
 8,9,s01-X8,Warm-up,5,,Return privately. Embed one common repair in retrieval.
 9,10,s01-X9,Warm-up,5,,Return privately. Embed one common repair in retrieval.
 10,12,s01-X10,Groups,1,,Return privately. Use the separate repair groups after comparison.
-12,13,s01-X12,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+12,13,s01-X12,Warm-up,5,,Return privately. Embed one common repair in retrieval. Help remaining misses pair sides in the first five measuring minutes of On your own.
 1,2,s01-R1,Together: angle refresher,5,,Return with E1. Pool both slots for the ten-minute refresher. Use all ten for a single need.
 1,2,s01-R2,Together: angle refresher,5,,Return with E1. Pool both slots for the ten-minute refresher. Use all ten for a single need.
-11,12,s01-E1,Groups,1,,Return all components together with private written feedback during the opening.
-11,12,s01-E2,Groups,1,,Return all components together with private written feedback during the opening.
-11,12,s01-E3,Groups,1,,Return all components together with private written feedback during the opening.
+11,12,s01-E1,Groups,1,,Return all components with private written feedback and matching numbered scratch work during the opening.
+11,12,s01-E2,Groups,1,,Return all components with private written feedback and matching numbered scratch work during the opening.
+11,12,s01-E3,Groups,1,,Return all components with private written feedback and matching numbered scratch work during the opening.
 3,4,s01-X3,On your own,1,,"Minute 6 replaces a repeated check if the correction still misses. Use s01-P4-5 for A or D, s01-P4-6 for B. Follow the private cue for one retry. Check during minutes 7 to 9."
 4,5,s01-X4,On your own,1,,Minute 6 replaces a repeated check if the correction still misses. Use s01-P5-5 for F. Follow the private cue for one retry. Check during minutes 7 to 9.
 5,6,s01-X5,On your own,1,,Minute 6 replaces a repeated check if the correction still misses. Use s01-P6-7 for C or H. Follow the private cue for one retry. Check during minutes 7 to 9.
-13,14,s02-X13,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
-14,15,s02-X14,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
-15,16,s02-X15,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
-16,17,s02-X16,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
+13,14,s02-X13,Warm-up,5,,"Return in folders and act on one private cue in minute one. Keep retrieval. C test every row and correct the distance, B verify a one-second pair, H finish the rate sentence. On the folded calendar return on day 15 instead. Use the first five of the ten rate minutes and the same cart retry."
+14,15,s02-X14,Warm-up,5,,"Return in folders and act on one private cue in minute one. Keep retrieval. C test all rows, H finish the unit sentence. Folded day 15 uses the day 13 return instead. Check the rate verdict privately in the last rate minute before Teach."
+15,16,s02-X15,Warm-up,5,,Return in folders and act on one private cue in minute one. Keep retrieval. A compare two quotients and identify the fixed difference.
+16,17,s02-X16,Warm-up,5,,"Return in folders and act on one private cue in minute one. Keep retrieval. B verify a one-second pair, H label the rate and check the decimal conversion."
 17,18,s02-X17,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
 18,19,s02-X18,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
 19,20,s02-X19,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
@@ -71,3 +71,9 @@ from_day,to_day,what,where,minutes,error,note
 6,7,s01-X6,On your own,1,,"Minute 6 replaces retracing if the correction still misses. Use s01-P7-6 for C, E or H. Follow the private cue for one retry. Check during minutes 7 to 9."
 7,8,s01-X7,On your own,1,,"Minute 6 replaces remeasuring if the correction still misses. Use s01-P8-4 for E, F or the travel rate. Follow the private cue for one retry. Check during minutes 7 to 9."
 8,9,s01-X8,On your own,1,,Minute 6 replaces retracing if the correction still misses. Use s01-P9-6 for D or a scale that does not fit. Follow the private cue for one retry. Check during minutes 7 to 9.
+9,10,s01-X9,On your own,1,F,If reversal persists replace a chart recheck in minute 6 with s01-P10-6. Check in minutes 7 to 9.
+11,12,s01-P11-1 s01-P11-2,Groups,1,,Return the numbered retrieval scrap in the assessment folder. Use the flagged feature in opening minute 5.
+13,14,s02-X13,Together,5,,"If more than a third miss (nearly and not yet together), use the first five minutes for the cart rows instead of extra bunch sketches. Still missed after the cue or repair? One independent retry from s02-P14-7 in the first five minutes of On your own. Help the largest group."
+14,15,s02-X14,Teach,5,,"If more than a third miss (nearly and not yet together), use the first five minutes for the three-row verdict instead of extra panel drawings. Still missed after the cue or repair? One independent retry from s02-P15-8 in the first five minutes of On your own. Help the largest group."
+15,16,s02-X15,Together,5,,"If more than a third miss (nearly and not yet together), use the first five minutes for the gap comparison instead of repeat conversion tracing. Still missed after the cue or repair? One independent retry from s02-P16-6 in the first five minutes of On your own. Help the largest group."
+16,17,s02-X16,Teach,5,,"If more than a third miss (nearly and not yet together), replace the first five minutes of repeated bead sketches with the conversion and cart repair. After cue or repair check for remaining misses. Give one B or H retry from s02-P16-7 instead of extra wheel sketches in the first five minutes of On your own. Help the largest group and show the key in minute five. Keep on short days."

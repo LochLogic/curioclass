@@ -215,14 +215,14 @@ math-grade-7,u01-3,,case,School courtyard from 5 to 3 m per cm,Reserve day 11 it
 math-grade-7,u01-3,7,term,equivalent scales,Day 7. Different labels describe the same drawing-to-actual ratio in matching units.,written,yes
 math-grade-7,u01-4,10,material,Scale-sort slips,Day 10. Circle equivalent keys on an uncut strip or group labels in a notebook.,written,
 math-grade-7,u01-4,10,routine,Restore units before sorting scales,"Day 10. Restore equal units, convert and justify each group.",written,
-math-grade-7,u01-4,12,routine,Private component repair and change record,"Day 12. Match one saved need, solve a parallel case and name the evidence for the change.",written,
-math-grade-7,u01-4,10,case,Ratio and rectangle openings on days 10 to 12,"Retrieval. 4 to 7 becomes 20 to 35, 3 to 8 becomes 12 to 32, 5 to 9 becomes 10 to 18.",written,
+math-grade-7,u01-4,12,routine,Private component repair and change record,"Day 12. Use one letter or private feature note. For unlisted needs use models D for shape or correspondence, E for explanation, scale label or length arithmetic, C for area arithmetic. Direction groups also check 4 cm at 1 to 2300 against 92 cm and 92 m. Rebuild the feature, show and verify it in each case, then record numerical evidence. Read both lines after class without rescoring.",written,
+math-grade-7,u01-4,10,case,Ratio and rectangle openings on days 10 to 12,"Retrieval. 4 to 7 becomes 20 to 35, 3 to 8 becomes 12 to 32, 5 to 9 becomes 10 to 18. Return from 10 to 5 by multiplying by 1/2.",written,
 math-grade-7,u01-4,10,case,"Matching labels for 300, 450 and 900","Day 10. Interpret 1 to 300, then group equivalent keys for 1 to 450 and 1 to 900.",written,
 math-grade-7,u01-4,10,case,Shelter at 8 m per cm,Reserved day 10 exit. Supply 1 to 800 and a millimeter equivalent.,written,
-math-grade-7,u01-4,12,case,Parallel edge test on 4 by 9 and 12 by 27,Day 12 correspondence retry. Both factors are 3.,written,
-math-grade-7,u01-4,12,case,Trace an opening of 55 degrees,Day 12 turn retry. Extend the arms and remeasure.,written,
-math-grade-7,u01-4,12,case,Double a five-square strip,Day 12 coverage retry. Two rows of ten.,written,
-math-grade-7,u01-4,12,case,Two paths of 26 and 39 meters,Day 12 direction retry at 13 m per cm. Extend with a second key.,written,
+math-grade-7,u01-4,12,case,Parallel edge test on 4 by 9 and 12 by 27,Day 12 correspondence retry. Both factors are 3. Reject 12 by 25 using the two factors.,written,
+math-grade-7,u01-4,12,case,Trace an opening of 55 degrees,Day 12 turn retry. Extend and remeasure. Also check the turn next to 103 degrees on a line.,written,
+math-grade-7,u01-4,12,case,Double a seven-square strip,Day 12 coverage retry. Two rows of fourteen give 28 square units. Then triple a 2 by 5 rectangle for 90 square units.,written,
+math-grade-7,u01-4,12,case,Two paths of 26 and 39 meters,Day 12 direction retry at 13 m per cm. Then use 51 and 85 m at 17 m per cm. Secure students choose alternate scales.,written,
 math-grade-7,u01-4,12,case,Plaza at 3.5 m per cm,Reserved day 12 exit. Repair a drawing of 24.5 by 17.5 m.,written,
 math-grade-7,u02-1,13,term,ratio,review of math-grade-7 u01-1.,written,no
 math-grade-7,u02-1,13,term,equivalent ratios,review of math-grade-7 u01-1.,written,no
@@ -264,7 +264,7 @@ math-grade-7,u02-1,15,case,Panels of fourteen and a gap of five,"Compare (2,7) a
 math-grade-7,u02-1,15,case,Unequal steps with a fixed gap of six,"Reserve exit 15. Inputs 3, 8, 12 with outputs 9, 14, 18.",written,
 math-grade-7,u02-1,16,case,Centimeter matches and lawn trips,Day 16. Match 1300 and 1900 cm with meters. Use 51 and 136 m at 17 m per minute.,written,
 math-grade-7,u02-1,16,case,Decimal conversion and eight-second cart,Reserve exit 16. Convert 2.7 meters and interpret 28 m in 8 seconds.,written,
-math-grade-7,u02-1,14,case,Scale reminders on days 14 to 16,"Use 17 doubled, 11 and 13 enlarged sixfold, 65 at factor 5, 7 and 12 at 11 m per cm and 12 at 15 m per cm.",written,
+math-grade-7,u02-1,14,case,Scale reminders on days 14 to 16,"Use 29 doubled, 11 and 13 enlarged sixfold, 65 at factor 5, 7 and 12 at 11 m per cm and 12 at 15 m per cm.",written,
 math-grade-7,u02-1,21,case,Matched tables with final outputs 36 and 37,Reserve M2 on day 21. Compare all quotients.,written,
 math-grade-7,u02-1,21,case,Cord price and three bags of counters,Reserve M3 on day 21. Derive 4 dollars per meter from 12 dollars for 3 meters. Read 5 counters per bag separately.,written,
 math-grade-7,u02-2,17,term,equation,review of math-grade-6 u06-5.,written,no
@@ -2046,3 +2046,7 @@ math-grade-7,u02-2,19,skill,Choose an equation for repeated backward questions a
 math-grade-7,u02-2,20,skill,Use a counterexample to limit claims from observed pairs,Compare two possible outputs for the same unobserved input.,written,
 math-grade-7,u02-2,21,none,Mid-unit assessment of proportional equations,Independent evidence only. No new instruction.,written,
 math-grade-7,u02-2,18,case,Undo multiplication by five halves,Multiply by two fifths to restore the original input.,written,
+math-grade-7,u01-4,10,case,Path from 37 to 74 meters per centimeter,Day 10 conditional retry. The same 222 m takes 3 cm instead of 6.,written,
+math-grade-7,u01-4,10,case,Reverse 70 meters at two scales,"Day 10 second sort. Match 1 to 1250 and 1 to 1750. Reject 1 to 275. Compare workshop midpoints at 3 and 4 cm, both 36 m. Only the 8 cm drawing fits 1 to 900. At 6 m per cm the 12 by 9 cm drawing minus a 3 cm square covers 99 square centimeters, 4 and 9/4 times the saved areas. All recover 3564 square meters.",written,
+math-grade-7,u01-4,12,case,New cases on Check one change,"Day 12 repair, minutes 6 to 8. Copy 6 by 7 at factor 3, lengthen a 35 degree turn, scale a 2 by 3 m bed by 4 (96 square meters), read 4 cm at 1 to 2300, and choose two scales for a 90 by 60 m court.",written,
+math-grade-7,u01-4,10,case,A 21 m edge at 1 to 300,"Day 10 Together, on boards. 7 cm, then back to 21 m.",written,

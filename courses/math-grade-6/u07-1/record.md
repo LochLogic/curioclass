@@ -11,7 +11,7 @@ rows: 30
 
 Student _____________________   Date __________
 
-Keep one private record per student. Enter 1 for each component met and 0 for each missing component. Leave interrupted work pending. Record M after day 130. Enter P and F once after revision on day 141. Count a carried mistake once. Use the original drawing and the student’s lengths for later reasoning. Give no separate parent score.
+For 30 students, copy this component form 30 times. Keep one private record per student in the teacher file and one separate class register from the tables that follow. Enter 1 for each component met and 0 for each missing component. Leave interrupted work pending. Record M after day 130. Enter P and F once after revision on day 141. Count a carried mistake once. Use the original drawing and the student’s lengths for later reasoning. Give no separate parent score.
 
 | Evidence | Component marks |
 |---|---|

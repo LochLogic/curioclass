@@ -9,7 +9,9 @@ credit: ours
 
 Name ______________________
 
-Combining 2z + 5 into 7z loses five fixed units. Keep 2z + 5. [[s06-P117-3k]] in 2z + 5.
+Combining 2z + 5 into 7z loses five fixed units. Keep 2z + 5.
+
+[[s06-P117-3k]]
 
 ______________________________________________
 

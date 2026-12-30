@@ -26,7 +26,7 @@ Preplace closed folders and screened seats. Before recall or any feedback superv
 
 After collection and recall, peers check during justification. On day 73 check while reopening the bulletin. On day 74 use the last 15 seconds of strengthening. A proposal cannot prove a prediction. Compare traffic, harvests, visits or temperatures before and after under similar conditions.
 
-Trade Partners for the sitting. At 45 also shorten Teach as below. Day 74 at 45 has no spare block. Confirm five supervised study minutes with the course teacher that day before the lesson, replacing silent study, with the same peer work. Without that slot keep originals sealed, withhold feedback and ask the lead for supervised time before proceeding. Preserve the full repair, writing and exit. At home use 35 plus five on days 71 to 73. On day 74 replace five minutes of adult discussion with the original. Keep five to sort and compare using the guide below.
+Trade Partners for the sitting. At 45 also shorten Teach as below. Day 74 at 45 has no spare block. Confirm five supervised study minutes with the course teacher that day before the lesson, replacing silent study, with the same peer work. Without that slot keep originals sealed, withhold feedback and arrange supervised time before proceeding. Preserve the full repair, writing and exit. At home use 35 plus five on days 71 to 73. On day 74 replace five minutes of adult discussion with the original. Keep five to sort and compare using the guide below.
 
 **Opening returns.** Deliver by row in 30 seconds. Use 30 to act on an older cue, then 60 for yesterday’s. Late writers mark their own gaps privately from the following checks and join the repair. Count them when grouping.
 

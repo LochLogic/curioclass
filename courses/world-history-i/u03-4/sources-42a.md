@@ -23,7 +23,7 @@ Ghana. Its power faded in the 1100s and 1200s.
 Mali rose under Sundiata Keita about 1235; Mansa Musa ruled about 1312 to 1337 and made his pilgrimage to Mecca in
 1324, staying in Cairo on the way. Timbuktu, Djenne, Gao and Walata were its trading and learning towns. Songhai,
 from Gao, took Timbuktu in 1468 under Sunni Ali, grew under Askia Muhammad (ruled 1493 to 1528) and fell to a
-Moroccan army in 1591. Across the desert went gold, and enslaved people forced to make the crossing; salt, copper,
+Moroccan army in 1591. Across the desert went gold, and enslaved people whom traders forced to make the crossing; salt, copper,
 cloth, horses and books came south. These were the empires of Soninke, Mande (Maninka) and Songhai peoples; their
 descendants live in Mali, Mauritania, Senegal, Guinea, Niger and beyond today.
 

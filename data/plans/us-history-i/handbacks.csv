@@ -1,44 +1,45 @@
 from_day,to_day,what,where,minutes,error,note
-71,72,s05-R1,own,5,A,"readiness gap 1: case A on Second try 72 in the small group; for more than eight, the warm-up does it with the class"
-71,73,s05-R2,own,5,B,readiness gap 2: case B on Second try 73 in the small group
-71,78,s05-R1 s05-R2,warm-up,5,C,the ss5-civil-war retrieval task opened at the readiness check
+71,72,s05-R1,own,5,A,"readiness gap 1: case A on Second try 72 in the small group; for more than eight, nearly and not yet together, the warm-up does it with the class"
+71,73,s05-R2,own,5,B,"readiness gap 2: case B on Second try 73 in the small group; for more than eight, nearly and not yet together, the warm-up does it with the class"
+71,78,s05-R1 s05-R2,warm-up,2,C,questions 1 and 2 rechecked for two minutes before s05-P78-1
 71,85,s05-R3,teach,5,F,"readiness gap 3, reasked on day 83: the three amendments in their own words, then Second try 85"
 71,86,s05-R4,own,0,Z,"readiness gap 4, reasked on day 83: case Z on Second try 86, a right and its enforcement"
-78,79,s05-X78,warm-up,5,C,"if more than a third miss the Proclamation's reach, the warm-up and first five minutes repair it"
-78,79,s05-P78-1 s05-P78-2,warm-up,3,J,"students correct their own timelines as the order is read, then keep them in folders for day 89"
-79,80,s05-X79,warm-up,5,D,battle effects and roles; the land question goes to the small group
-79,80,s05-P79-1,warm-up,2,C,answers read aloud and judged in class
+78,79,s05-X78,warm-up,3,C,"a new place, s05-P79-1; if more than a third miss the Proclamation's reach, the gloss list is read first"
+78,79,s05-X78,Alone,4,L,"small group: error L, and error C when the warm-up did not repair it; they may leave out the Gettysburg row"
+78,79,s05-P78-1 s05-P78-2,warm-up,2,J,"students correct their own timelines as the order is read, then keep them in folders for day 89"
+79,80,s05-X79,warm-up,3,D,"errors D, M and N; for a third or fewer, the correction is written on the ticket"
+79,80,s05-X79,Pairs,4,K,"small group once pairs are writing: day 79 Sources E and H"
 79,82,s05-P79-2,warm-up,0,D,"practice: written comments on the organizer, back in the folder with day 80's organizer on day 82, for day 89 study; not scored"
-80,82,s05-X80 s05-P80-2,warm-up,5,O,"day 81 is a writing day, so the day 80 repair (errors O, E or H) and the organizer return wait for day 82's warm-up"
-80,82,s05-X80,warm-up,0,E,women's service left out: students add Cumming's nursing from day 80's Source B in day 82's warm-up
-80,81,s05-P80-1,warm-up,2,N,judged aloud before writing starts
-81,82,s05-P81-1,warm-up,0,I,stays in the essay folder with draft 2
+80,82,s05-X80 s05-P80-1 s05-P80-2,warm-up,5,O,"day 81 is a writing day, so the day 80 repair (errors O, E or H) and the organizer return wait for day 82's warm-up"
+80,82,s05-X80,warm-up,0,E,women's service left out: instead of s05-P82-1 the student rereads day 80 Sources B and C and writes one thing each woman did
+81,84,s05-P81-1,warm-up,0,I,"on the student page, back with draft 2"
 81,84,essay 1 draft 2 and revision note s05-W81 s05-X81,warm-up,2,I,"feedback written during days 82 and 83, 14 drafts a day by the count in the section 5.3 opener, returned in day 84's warm-up"
-82,83,s05-X82,own,5,H,Second try 83 in a small group for errors A and H; the warm-up holds the amendments question
+82,83,s05-X82,own,5,H,"Second try 83 in a small group for errors A and H; the warm-up holds the amendments question; for more than eight, the whole class in the warm-up"
 82,87,s05-X82,teach,0,H,the question-and-investigate move returns for historians' accounts
-88,91,essay 2 draft 1 with written feedback,warm-up,5,I,two school days later; read on days 88 to 90 by the table in s05.md
+88,91,essay 2 draft 1 with written feedback,warm-up,3,I,two school days later; read on days 88 to 90 by the table in s05.md
 89,90,day 89 items,opening,5,,"one letter from items 2, 3 and 7 sets the group; students mark items 1 and 6 with the class key; collected again at the end"
 91,92,"essay 2 draft 2, one-criterion feedback",warm-up,3,I,"written feedback on one criterion, ten drafts read in class and 18 that evening; the final carries over the unchanged parts of draft 2"
 83,84,s05-X83,warm-up,0,AL,"handed back with its letter; the small group waits for day 85, since day 84 is writing time"
-83,85,s05-X83,own,5,AL,Second try 85 in a small group
+83,85,s05-X83,own,5,AL,"Second try 85 in a small group; for more than eight, the whole class in the warm-up"
 83,85,s05-P83-1,own,0,Z,"on the same slip: the three amendments, for students who missed the day 83 warm-up"
-84,85,s05-X84,warm-up,1,AH,handed back with one line to keep for essay 2
-85,86,s05-X85,own,5,F,"Second try 86 in a small group for errors F, AF and Z"
-86,87,s05-X86,own,5,U,"Second try 87 in a small group for errors U, R and W"
-87,88,s05-X87,warm-up,1,H,handed back; the teacher confers first with students marked H
+84,85,s05-X84,warm-up,1,AH,handed back with one line to keep for essay 2; a student marked AH writes who would disagree and their best fact
+85,86,s05-X85,own,5,F,"Second try 86 in a small group for errors F, AF and Z; for more than eight, the whole class in the warm-up"
+86,87,s05-X86,own,5,U,"Second try 87 in a small group for errors U, R and W; for more than eight, the whole class in the warm-up"
+87,88,s05-X87,warm-up,1,H,"handed back; the teacher confers first with students marked H and asks a new case; for more than eight, the whole class in the warm-up"
 84,90,s05-W84,opening,2,I,"the scored final; read on days 84 to 89 by the table in the section 5.3 opener, none on the evening of day 89"
 88,91,s05-W88 s05-X88,warm-up,0,G,"returned with draft 1 and its written feedback, since day 89 is the unit check"
 86,88,"Exit 86, another way",warm-up,0,U,for a student who passed or stepped out on day 86; scored with the look-fors of s05-X86
 89,96,"day 89 items, whole paper",opening,0,,"items 4, 5 and 8 and the rest are scored on days 91 and 92; back with the essay 2 final"
-90,91,s05-X90,own,0,AG,sorted in class on day 91 and handed back in the same part
+90,91,s05-X90,own,2,AG,"sorted in class on day 91 and handed back in the last two minutes of the same part; a miss answers one question on the ticket"
+90,96,day 90 group sheets with the second try,warm-up,0,,kept with the unit check and returned with it
 91,92,s05-X91,warm-up,0,I,read with draft 2
 92,96,s05-X92 s05-W92,opening,0,AD,exits sorted in class on day 93; finals read on days 93 to 95 while students take the mid-year check
-72,73,s05-X72,warm-up,2,A,"slips back with a letter; case A, or case B for error B, on Second try 73 in the small group"
-73,74,s05-X73,warm-up,2,AB,slips back with a letter; Second try 74 in the small group
-74,75,s05-X74,warm-up,2,AC,slips back with a letter; Second try 75 in the small group
-75,76,s05-X75,warm-up,2,B,slips back with a letter; case B or case H on Second try 76 in the small group
-76,77,s05-X76,warm-up,1,AD,slips back with a letter; Second try 77 in the first two conferences
-76,77,s05-W76,warm-up,1,AD,"explanations back with four ticks, kept beside the draft"
+72,73,s05-X72,warm-up,2,A,"slips back with a letter; case A, or case B for error B, on Second try 73 in the small group; for more than eight, the whole class in the warm-up"
+73,74,s05-X73,warm-up,2,AB,"slips back with a letter; Second try 74 in the small group; for more than eight, the whole class in the warm-up"
+74,75,s05-X74,warm-up,2,AC,"slips back with a letter; Second try 75 in the small group; for more than eight, the whole class in the warm-up"
+75,76,s05-X75,warm-up,2,B,"slips back with a letter; case B or case H on Second try 76 in the small group; for more than eight, the whole class in the warm-up"
+76,77,s05-X76,warm-up,1,AD,"slips back with a letter; Second try 77 in the first conferences; for more than six, the whole class in Together"
+76,77,s05-W76,warm-up,1,AD,"explanations back with four ticks, kept beside the draft; a student who missed a card again has a question on it and a conference in On your own"
 77,81,essay 1 draft 1 with written feedback s05-W77 s05-X77,warm-up,5,I,the draft with its exit slip and four one-line comments; written over the evenings of days 77 to 80; read in the warm-up
 1,6,s01-R1,warm-up,5,A,Return all on day 2. Model this gap here. Continue in Teach for five minutes.
 1,2,s01-R2,warm-up,5,B,Return all on day 2. Model this gap here. Continue in Teach for five minutes. For late makeups check and return privately after class. In a separate supervised ten minutes later on day 2 spend five modeling consent and what eligible voters might expect about taxes. Others finish at the bell.
@@ -165,7 +166,7 @@ from_day,to_day,what,where,minutes,error,note
 64,68,resistance draft,On your own,8,,Revise before scoring on day 70.
 69,71,s04-X69,Warm-up,1,V,Return with paper feedback and the check.
 70,71,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6 s04-E7 s04-E8 s04-E9 s04-E10 s04-E11 s04-E12 s04-E13 s04-E14 s04-E15 s04-E16 s04-E17 s04-E18,Groups,15,,Return privately in opening. Run three five-minute rounds in four parallel groups by priority. Paper result pending until final reading.
-71,72,s04-X71,Together,2,AD,Requested sentence comparison minutes two and three. Return the actual correction and evidence with prompt. Cite a detail and justify the correction. Check privately after readiness practice during circulation. Keep hook and cotton retrieval. Receiving page needs alignment.
+71,72,s04-X71,Together,2,AD,Requested sentence comparison minutes two and three. Return the actual correction and evidence with prompt. Cite a detail and justify the correction. Check privately after readiness practice during circulation. Keep hook and cotton retrieval.
 57,58,s04-X57,On your own,5,D,"L or D. Minutes 1 to 5. One changed retry per flagged reader, priority first. L separate planting from cleaning. D explain what a missing shipment costs a mill. Join dated annotations immediately afterward. Compare privately in minute 5."
 58,59,s04-X58,On your own,5,C,"I or C. Minutes 2 to 6. One changed retry per flagged reader, priority first. I test a later sale inside Georgia. C use the other emancipation chronology to challenge universal growth. Join financing and repayment annotations immediately afterward. Compare privately in minute 6. Everyone completes or checks the loan trace in minute 7."
 59,60,s04-X59,On your own,5,D,"N or D. Minutes 1 to 5. One changed retry per flagged reader, priority first. N use certificate 8 in opener 4.3 to distinguish whose life is insured from which holder could collect after a covered death. D trace how a Louisiana crop failure could threaten Northern repayment. End with private comparison."
@@ -180,21 +181,21 @@ from_day,to_day,what,where,minutes,error,note
 67,68,s04-X67,On your own,5,F,Minutes 10 to 14 after revision and collection. F identifies the signed requests as petitions and tests whether they prove shared aims using both demands. One changed retry per flagged writer. Check privately and carry unresolved letters to day 71.
 68,69,s04-X68,On your own,5,B,Minutes 1 to 5 of finishing. B compares quitting with compelled labor or X tests equal opportunity against training exclusion. One changed retry per flagged writer. Check privately and carry unresolved letters to day 71.
 69,71,s04-X69,On your own,5,V,"Paper feedback, minutes 11 to 15, any route. Identify a detail and explain how it changes or supports the reform connection. Check privately."
-71,72,s04-E18 history-only result,Together,1,,History alone. Request minute four of sentence comparison for private reading of the result from the folder. No resubmission. Receiving page needs alignment.
-71,78,s04-E18 paired final comments,Pairs,2,,Paired calendar only. Replace two minutes of paired timeline practice with private reading after three marking evenings following writing day 75. No resubmission. Receiving page needs alignment.
+71,72,s04-E18 history-only result,Together,1,,History alone. Request minute four of sentence comparison for private reading of the result from the folder. No resubmission.
+71,78,s04-E18 paired final comments,Pairs,2,,Paired calendar only. Replace two minutes of paired timeline practice with private reading after three marking evenings following writing day 75. No resubmission.
 93,96,C2-E1 C2-E2 C2-E3 C2-E4 C2-E5,warm-up,1,,Return the sheet with the five short responses in the numbered folder. Use the priority cue in Groups.
 94,96,C2-E6,warm-up,1,,Return the sheet with the plan and argument in the numbered folder. Use the priority cue in Groups.
 95,96,C2-E7 C2-E8,warm-up,1,,"Return the sheet with the questions, notes and critique in the numbered folder. Use the priority cue in Groups."
 96,96,C2-X96,exit,1,,Return each slip during the exit ticket before a different two-minute retry.
-96,97,s06-R1 s06-R2,warm-up,4,,Return both marks and repair the school gap in the first four minutes. For few misses use the first four minutes of independent work instead.
-96,98,s06-R2,warm-up,4,,Repair the achievement and barrier gap. For few misses use the second small group during independent work instead. Recheck both on day 99.
-97,98,s06-X97,On your own,5,A,Return at opening. Public workshop entry. Use the first group before the second readiness repair.
-98,99,s06-X98,Warm-up,5,Q,Return at opening. Connect patterns to conduct. Meet a small group during independent work if few.
-99,100,s06-X99,Warm-up,5,B,Return at opening. Date the ruling and seek outcomes. Route A and C separately during independent work.
-99,100,s06-X99,On your own,5,A,"Return at opening. Lab access first, unequal study hours second for a separate group. If both are widespread take access in Teach."
-100,101,s06-X100,Warm-up,5,D,Return at opening. Publication and change.
-100,101,s06-X100,On your own,5,E,Return at opening. Trace copied letters.
-101,102,s06-X101,On your own,5,I,Return at opening. Diary voice first. Reprints second for a different group. Shift reprints into Teach for concurrent whole-class needs.
+96,97,s06-R1 s06-R2,warm-up,4,,"Return both marks. For many misses, open in minutes 1 to 3 and repair R1 in 4 to 7 including feedback and mill. For few misses, repair in independent minutes 2 to 5."
+96,98,s06-R2,warm-up,4,,"Use four warm-up minutes for the library and independent fund response, including overlap with A. Retry with the clinic. Recheck both readiness gaps on 99."
+97,98,s06-X97,On your own,5,A,"Return at opening. Workshop and dock in minutes 1 to 5. With late slips, mark during reading and drafting, then use minutes 5 to 9."
+98,99,s06-X98,Warm-up,5,Q,"Return at opening. Minutes 4 to 8 for pattern, council and jury. Late writers join independently. Return cues by independent minute 5 for jury review. One priority per student."
+99,100,s06-X99,Warm-up,5,B,Return at opening. Minutes 4 to 8 for decree and enrollment. Late writers join independently. Return cues by independent minute 3 for enrollment review.
+99,100,s06-X99,On your own,10,A,"Return at opening. One priority per student. Separate groups even when both are large. Use minutes 1 to 5 for A (lab then archive), 6 to 10 for C (hours then tutors). With late slips, mark first and use 3 to 7 then 8 to 12."
+100,101,s06-X100,Warm-up,5,D,Return at opening. Minutes 4 to 8 for journal and theater. Late writers join independently. Return cues by independent minute 8 for theater review.
+100,101,s06-X100,On your own,5,E,"Return at opening. Copied letters and listener in minutes 1 to 5. With late slips, mark first and use minutes 9 to 13."
+101,102,s06-X101,On your own,10,I,"Return at opening. One priority per student. Separate turns even if both large. Minutes 1 to 5 for I (P101-11 then P101-9), 6 to 10 for E (P101-12 then P101-10). Read from the section 6.1 practice key. Carry unresolved letters to 103."
 102,103,s06-X102,Warm-up,5,P,Return at opening. Witness or delegate.
 103,104,s06-X103,On your own,5,L,Return at opening. Find a current act of government.
 104,105,s06-X104,Warm-up,5,K,Return at opening. Policy versus choice within it.
@@ -204,4 +205,6 @@ from_day,to_day,what,where,minutes,error,note
 109,110,s06-X109,Warm-up,1,,Return at opening. Return with a private five-minute folder retry on day-school entry for repeat misses. Preserve the opening retrieval.
 108,109,s06-E1 s06-E2 s06-E3 s06-E4 s06-E5,Groups,10,,Return in first five opening minutes. Repair one priority in parallel. Include outstanding G or H from 107.
 107,109,s06-X107,Warm-up,1,,Assign unresolved voting or protection needs to the citizenship group with the paper.
-71,72,s04-X69 follow-up,Together,1,V,"Requested sentence comparison minute one, separate from AD and results. Return a different marked inquiry detail privately. Explain its effect on the reform link. Check privately during circulation after readiness practice. Receiving page needs alignment."
+71,72,s04-X69 follow-up,Together,1,V,"Requested sentence comparison minute one, separate from AD and results. Return a different marked inquiry detail privately. Explain its effect on the reform link. Check privately during circulation after readiness practice."
+97,102,s06-P97-1,Warm-up,5,,"Return Rules and participation with the removal map and marked explanations. If deferred, use the preceding three minutes for retrieval. Check explanations and repair the boundary and governing nation (Cherokee Nation) before the treaty. Keep for 104."
+98,99,s06-X98,On your own,2,,Weak prediction group in minutes 4 to 5 or 9 to 10 with late tickets. Test a further change beyond attendance. Give Q writers only a written prediction cue.

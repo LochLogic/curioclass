@@ -13,9 +13,9 @@ credit: Curio Class. Original sheets and summaries. See unit 8 source register.
 
 *Slavery and Remembrance, Resistance to Slavery. Paraphrase only.*
 
-**Jamaica.** The heritage account of the Blue and John Crow Mountains describes Maroon communities linking refuges and settlements by trails during colonial rule.
+**Jamaica.** The heritage account of the Blue and John Crow Mountains describes Maroon communities linking refuges and settlements by trails during colonial rule. Nanny, whom Moore Town Maroons honor as a founder, led resistance to British forces in the early 1700s.
 
-*UNESCO, Blue and John Crow Mountains. Paraphrase only.*
+*UNESCO, Blue and John Crow Mountains, and Moore Town Maroons. Paraphrases only.*
 
 **Moore Town Maroons.** In their public history today, community members describe how signals carried across mountains and valleys.
 

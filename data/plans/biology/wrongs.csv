@@ -906,7 +906,7 @@ s09-X127,Any rise in total fish proves greater diversity.,,,B,Test a solution li
 s09-X128,The increase after installation proves the screen worked.,,,C,Judge generalization using matched changes and their limits. No specific follow-up required.
 s09-X129,More seaweed alongside falling carbon dioxide proves permanent storage from sinking.,,,C,Explain mechanisms and defend priorities using benefits and uncertain risk. Accept other justified orders.
 s09-X130,A chain ending at habitat loss is already a loop.,,,D,Complete both signed returns and interpret the timed observations without assuming causality. Equivalent arrow conventions count.
-s09-X131,Savings excuse interrupted supply.,,,E,"Screen service first, include maintenance and show conditional margins. Do not require comparing unlike units."
+s09-X131,Savings excuse interrupted supply.,,,E,"Reject removal for interrupted service. Include bypass maintenance, the cost margin and conditional species margins. Accept any order protecting all requirements. Do not compare unlike units."
 s09-X132,A large reduction excuses missing the limit.,,,E,Identify only litter as failed and cite both masses against the limit.
 s09-X133,The increase proves planting was the only cause.,,,C,"Use the change and threshold, possible mechanism and land demand in a defensible next test."
 s09-X134,More individual fish alone prove greater diversity.,,,B,Address seven categories including gaps. Accept A first with supported priorities.
@@ -932,3 +932,72 @@ s09-E11,A single arrow is feedback.,,,D,"One each for accurate mechanism, releva
 s09-E4,The highest fish score excuses lost power.,,,E,"Score four-way screen, priorities, seven categories and sacrifice. A earns 3/2/1/0 for complete/incomplete/unsupported/absent reasoning. Other boxes earn 5/3/1/0 for complete evidence/sound but partial support/relevant assertion/no relevant reasoning. Accept supported alternatives. Carry errors once."
 s09-E8,Savings override access.,,,E,"Add to transfer 4 for 2 explained, 1 correct without support, 0 otherwise."
 s09-E12,Savings excuse unsafe gates.,,,E,"One each for accurate mechanism, relevant evidence, checkable criterion, evidence-linked revision and limitation. Use own records. Keep missing evidence open."
+s09-P124-1,The input cannot change the speed of loss.,,,x,"Link the change to clarity, kelp or waves as assigned."
+s09-P124-2,The need makes toes longer.,,,x,Put variation before selection.
+s09-P124-3,Survival made all beaks grow larger.,,,x,Identify inherited variation in beak size already present when selection acted.
+s09-P124-4,All the sediment moves upstream.,,,x,"Mark a puzzle, draw the direction of transport and predict an outline change linked to a plausible deposit location."
+s09-P124-5,Nine fish in each proves equal diversity.,,,B,Distinguish the species measure from the equal totals and service.
+s09-P124-6,Any fall after installation proves the trap caused it.,,,C,Check the cutoff and compare both changes in this setting.
+s09-P124-7,Test the seal without a load.,,,x,Combine the two tested strengths and check both together.
+s09-P124-8,The outlines prove sediment alone shaped the shore.,,,C,Trace both directions and qualify an inferred link.
+s09-P124-9,The diagram gives exact distances.,,,x,Offer a plausible second influence.
+s09-P125-1,The increase after fencing proves it worked.,,,C,"Use the unfenced result to limit the claim. The second part, without a cue, names a smaller or no rise nearby."
+s09-P125-2,Every ledge gained two.,,,x,Separate the local loss from the combined gain.
+s09-P125-3,The lower beds are blocked.,,,x,Locate the break relative to the starting point.
+s09-P125-4,Require clean power with no test.,,,A,Name an observable limit and the consequence of breaking it.
+s09-P125-5,Make passage nice.,,,A,Identify needs and wants with one test and a plausible consequence.
+s09-P125-6,A good view excuses unsafe access.,,,E,Give a reason for a preference within the limits.
+s09-P126-1,Promise better service.,,,A,"Set a checkable cutoff against demand. The second part, without a cue, applies the check day by day."
+s09-P126-2,Equal counts give equal shares.,,,x,Use each total as its own base.
+s09-P126-3,"The area is 2,500 square meters.",,,x,Show the equivalent area in square meters.
+s09-P126-4,The open view cancels a missed delivery.,,,E,Screen each log before weighing the view.
+s09-P126-5,Ask for healthier habitat without a test.,,,A,"Link map evidence to the wider problem. Give seven tests or inspections with limits or priorities. Tie a need to its test, name a binding limit, justify the sacrifice and state an unknown."
+s09-P126-6,A quieter pump may miss deliveries.,,,E,Choose a preference and explain why both deliveries remain required. In the extension rank qualifying pumps by evidence or identify missing evidence for the preference.
+s09-P127-1,An excellent view makes up for the missing guard.,,,E,"Apply the safety requirement first. The second part, without a cue, lets the guarded design be ranked."
+s09-P127-2,All larvae must disappear.,,,x,Link exposure to possible survival change.
+s09-P127-3,A single empty pool proves extinction.,,,x,Distinguish local loss from loss throughout the range.
+s09-P127-4,More fish downstream must mean more species.,,,B,Connect lost access to reproduction or persistence.
+s09-P127-5,Extra flow below always opens the upstream route.,,,x,Trace one effect at a time with a service consequence.
+s09-P127-6,A large catch proves all species are protected.,,,B,Connect all six pressures to consequences. Justify one fitting change per reach and identify a harm that clear passage leaves unresolved. Accept other supported solutions.
+s09-P127-7,Mark the unknown amount as measured.,,,x,Represent an unresolved resource question.
+s09-P128-1,The larger shoal has more species.,,,B,Separate the individual count from richness.
+s09-P128-2,The timing proves the closure worked.,,,C,Name a plausible alternative to trail closure.
+s09-P128-3,Equal slopes make the predictions equally precise.,,,x,Choose the line with more scatter and explain the larger typical misses at comparable inputs.
+s09-P128-4,The 70 miles measure sediment released.,,,x,Match each measurement and its unit to the correct change.
+s09-P128-5,Each column represents one year.,,,x,Locate the sampled peak and both intervals.
+s09-P128-6,Improve conditions somehow.,,,A,Explain a visible change using the mapped problem.
+s09-P128-7,More returning adults prove the treatment caused recovery.,,,C,"Plot five series with units and actual intervals. Identify first observed changes at years 1 and 3 and uncertainty across unsampled year 2. Distinguish the federal return finding from the invented verdict. Weigh timing, a possible lag, a possible effect of the recorded land-use change as a rival explanation and the missing control."
+s09-P128-8,One later visit will prove the cause.,,,x,Name a change or persistence a new visit could detect.
+s09-P129-1,The timing proves the channel caused the rise.,,,C,Limit the causal claim using the rain record.
+s09-P129-2,The cover kept falling.,,,x,Show the dip and recovery.
+s09-P129-3,All growth guarantees long storage.,,,x,Separate uptake from lasting storage.
+s09-P129-4,Twice the trips must exactly double every cost.,,,x,Distinguish added fuel and part wear from exact doubling. Identify missing cost or quantity evidence.
+s09-P129-5,All routes eliminate every cost.,,,x,"Explain all three routes with waste avoided, one burden and a missing measure each. State a priority and justify the ranking. Accept other supported orders."
+s09-P129-6,Simultaneous growth and falling carbon dioxide prove permanent storage.,,,C,Show a possible path and justify a priority covering storage and feeding effects.
+s09-P129-7,Every return trip is free.,,,x,Identify a possible additional travel burden.
+s09-P130-1,The bloom and sinking together prove the bloom caused permanent storage.,,,C,Link the unequal catches to a plausible return route and give a measurement distinguishing return from lasting storage. Accept other supported routes.
+s09-P130-2,"Reeds trap silt, so the chain already closes.",,,D,"Show reduced trapping, reduced shoot survival and a return that amplifies the decrease."
+s09-P130-3,The sediment necessarily increases all prey.,,,x,Locate the affected prey and connect to feeding.
+s09-P130-4,The gate reopens at 92.,,,x,Keep the previous position between trigger levels.
+s09-P130-5,A chain from nutrients to prey is already a loop.,,,D,"Use both directed returns. Explain interrupted feeding and delayed survival effects, continued closure at 85 and counteraction. Include timed habitat evidence, a limit on attribution, an uncertain link and an observable recovery criterion."
+s09-P130-6,An adult response must be immediate.,,,x,Shift the dependent effect with the delay.
+s09-P131-1,Any sequence of impacts is feedback.,,,D,Check whether an effect returns to an earlier condition.
+s09-P131-2,Grazing must stop first.,,,x,Forecast a decline with grazing held constant.
+s09-P131-3,Dissolved pollutant must settle too.,,,x,Explain how slower particle input could lower the sediment peak and why dissolved material could remain. Accept qualified predictions.
+s09-P131-4,Start the second trial where the first ended.,,,x,"Correct the carryover with the year-zero readings and restore the same season, sampling and checkpoint."
+s09-P131-5,One strong result excuses the other limits.,,,E,"Show one feature and sequence, a protection mechanism, priorities, three forecasts against limits, possible cost and uncertainty. Accept justified alternatives."
+s09-P131-6,The result is already certain.,,,x,Name a relevant unmeasured condition.
+s09-P132-1,An average of ten clears both visits.,,,E,Check the individual minimum before using the average.
+s09-P132-2,One spring visit covers every season.,,,x,Limit the conclusion to the sampled interval.
+s09-P132-3,All three must rise.,,,x,"Mark 5 species, 4 mg/L pollutant and 80 mg/L sediment as passing endpoints. Show species rising and both concentrations falling."
+s09-P132-4,More adults make all other results acceptable.,,,E,Compare the three common readings to the respective limits.
+s09-P132-5,One passing measure makes the version acceptable.,,,E,Keep all failures and use units. Compare the selected results with the saved forecast and justify one priority. Accept a correct forecast with no discrepancy.
+s09-P132-6,One trial settles every season.,,,x,Use a different measure or the assigned fallback. Connect a plausible condition to a direction and explain how to match conditions. Accept other defensible mechanisms.
+s09-P124-10,The shore advanced exactly 50 meters.,,,x,Identify a visible change in the two outlines without assigning a distance.
+s09-P125-7,Matching totals mean equal richness.,,,B,Count species separately from individuals and compare the water service.
+s09-P125-8,Any drop proves the trap worked.,,,C,Check the treated result against the cutoff and compare both changes.
+s09-P127-9,Matching totals mean equal richness.,,,B,Count species separately from individuals and compare the water service.
+s09-P127-10,Any drop proves the trap worked.,,,C,Check the treated result against the cutoff and compare both changes.
+s09-P127-8,Popularity makes up for Sunday closures.,,,E,Apply the daily access requirement before weighing popularity.
+s09-P128-9,Fourteen extra adults mean fourteen extra species.,,,B,Compare both changes and explain why more individuals need not add species.
+s09-P131-7,The change in light makes this chain a loop by itself.,,,D,Trace the open chain and propose a plausible effect back on an earlier variable.
