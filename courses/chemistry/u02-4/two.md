@@ -12,11 +12,13 @@ Name __________________________   Date __________
 
 Invented for practice.
 
-Equal strip sizes, temperature, electrode attachments, applied influence and bending load. A camera can image contacts during bending.
+Equal strip sizes, temperature, electrode attachments, applied influence and bending load. A camera and a resistance meter are available.
 
 
 ~~~
-Electrical interactions    → ← attraction    ← → repulsion
+Electrical interactions, not P or Q
+metal → ← matrix       attraction
+electrons ← → electrons   repulsion when pressed close
 
 | electrode     {e} lobed metal     (e) smooth metal
 e mobile electrons in each particle    space = metal gap

@@ -19,7 +19,7 @@ Invented for practice.
 Inset to correct    −  → ←  −
 ~~~
 
-The first lamp lights. The complete loop lets charge flow through the lamp. With the break the lamp stays dark.
+Each line is a metal wire. Charge can flow through the lamp when it has a complete route through the source and back.
 
 | Loop | Lit lamps out of one |
 |---|---|
