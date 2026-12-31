@@ -30,7 +30,7 @@ Give this cue privately. Point to what helped each toy. Leave out the rest.
 
 Give this cue privately. Replace numbers with labels that tell what belongs together.
 
-**Question 5 • Group 4.** R reports or informs, S entertains or amuses, T sells or urges a purchase. Accept equivalent intended effects, including specific descriptions. For example, “R gives opening hours. S makes us laugh. T sells posters.”
+**Question 5 • Group 4.** R reports or informs, S entertains or amuses, T sells or urges a purchase. Accept equivalent intended effects, including specific descriptions. For example, “R tells how to get there. S makes us laugh. T sells tickets.”
 
 Give this cue privately. Look past the topic to what each writer wants readers to know, feel or do.
 

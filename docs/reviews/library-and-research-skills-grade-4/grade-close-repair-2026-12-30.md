@@ -58,3 +58,29 @@ Left:
 - `days 21 30: lesson_course: 0 failure(s) in 10 day(s), 0 in day files`
 
 No check fails. Every unit, section and day node in the course is held. Paper printing was not checked.
+
+## After the fresh samples
+
+Both fresh samples of 2026-12-30 passed with no FIRM finding. Short SOFT fixes were made after them.
+
+- Day 2: the class finds the page before the index is traced, and the book row is named as the teacher's copy.
+- Day 9: the folder list names day 7's slip.
+- Day 12: question 3 has a second line.
+- Day 15: the copied words no longer come with their marks.
+- Day 16: children have a task during both scans, and the warm-up says when to redirect everyone.
+- Day 17: the warm-up says which job fills the sheet. The note for the wrong answer to s03-X17 names the miss.
+- Day 19: the page and key say that two slips with the same choice are two votes.
+- Day 24: the last drafting minute checks the draft against two rubric lines.
+- Day 26: the mats are scraps of paper. The key for s04-X26 takes a reasoned keep.
+- Day 29: sC-E29-5 has three new pages.
+
+Left, for the layer above or a later round:
+
+- Day 5, 90 seconds a packet looks low beside day 14. The section plan sets that rate.
+- Day 5, a copied label on the desert sheet. The key has passed its blind read, and a new marking rule would reopen it.
+- Day 6, the three minute sort has no slack.
+- Day 6, the order sheet names both missing results. Without them a child could not tell what the tests measured.
+- Days 2 and 17, full warm-ups and one tight group step.
+- Day 4, part of the fox answer is known from day 3. The unit plan sets that.
+
+Items for a blind read: s01-X6h, s04-X26, sC-E29-5 and sC-E29-6. The other items on the changed pages keep their reads. See the three `ctx` reports of this date.
