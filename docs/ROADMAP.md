@@ -16,7 +16,7 @@ would stand up to a state adoption review (FOUNDATION section 1). The courses to
 school teaches from kindergarten to grade 12. Free for good: no paywall, no accounts, no ads, no tracking. Every
 course is finished to the bar; breadth is where the site ends up, not a reason to spread thin.
 
-## Where it stands (2026-12-30)
+## Where it stands (2026-12-31)
 
 - **Planning is written and read from the top down** in every active subject but the arts: progressions, frames, scopes
   and unit plans. World languages stay shelved.
@@ -26,7 +26,7 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
 - **Lessons: 6,384 of 17,047 written (37 percent),** 42 courses in full, among them every core course from kindergarten
   to grade 5. Another 17 are part written.
 - **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The Codex
-  push that began 2026-12-25 paused on 2026-12-30 and goes on at the next Codex reset, expected 2026-12-31. Claude's final reads are the limit on speed.
+  push that began 2026-12-25 paused on 2026-12-30 and goes on at the Codex reset of 2026-12-31 (18:00 MST), core subjects only. Claude's final reads are the limit on speed.
 - **Every subject outside the core four runs as a course chain** built from the kit (AGENTS.md, "Course chain").
 - **Tools are on hold** until Lemay approves a design from the tools study.
 - **Work lands only by pull request** through the gate, one combined request about every three hours during a push;
