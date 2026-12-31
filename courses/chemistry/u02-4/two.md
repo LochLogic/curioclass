@@ -16,9 +16,9 @@ Equal strip sizes, temperature, electrode attachments, applied influence and ben
 
 
 ~~~
-Electrical interactions, not P or Q
-metal → ← matrix       attraction
-electrons ← → electrons   repulsion when pressed close
+Electrical interactions act where metal meets matrix
+and between electrons pressed close.
+Draw → ← for attraction or ← → for repulsion.
 
 | electrode     {e} lobed metal     (e) smooth metal
 e mobile electrons in each particle    space = metal gap
