@@ -120,5 +120,5 @@ Check only the assigned move. Accept equivalent examples, reasons or labeled dra
 | Stayed on the page | 12 | Stop looking and alert an adult for help. |
 | Shared information | 13 | Skip both the phone number and the full name because they tell strangers who the writer is. Skipping only one is nearly there. Refusing the whole form for that reason also works. Ink color is safe to fill in or skip. |
 | Chose the short password | 14 | The first because it is longer or joins four unrelated words. |
-| Shared a password | 15 | Leave it off the note so the helper cannot sign in as the reader. |
+| Shared a password | 15 | Say no so nobody else can sign in as the reader. Telling an adult also works. |
 | Kept control or risked damage | 16 | Give the next reader control on a dry surface to prevent damage. |

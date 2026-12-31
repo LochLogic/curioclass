@@ -37,9 +37,7 @@ Three kinds came up most. I searched all 30 days with a script and judged each h
 
 ## Left for a later pass
 
-- `u04-1/d030.md`, exit job 6: a team asks for passwords, close to day 12 slip H. The lists differ and 18 days pass.
-- `u04-1/d030.md`, exit job 5: a scary picture on a shared screen, close to day 11 item 3.
-- `u04-1/d030.md`, exit job 2, and `u02-1/d014.md`, exit job 3: both compare two separate records, as day 5 does.
+- `u04-1/d030.md`, exit job 2 (now with a reason), and `u02-1/d014.md`, exit job 3: both compare two separate records, as day 5 does.
 - `u04-1/d026.md`, exit: the self-check does not name each team step. The page is at its word limit.
 - `u01-1/d003.md`: the regular route is tight for reading and filing.
 - `u03-1/d016.md`: "air rising" is modeled before the child sorts it. The two misfiled notes are the fresh part.
@@ -55,3 +53,30 @@ The changed items need a new item read before the grade closes.
 ## Checks
 
 `rows.py`, `plan.py`, `kit21.py`, `unitplan.py`, `homes.py` and `lesson_course.py` for days 1 to 30 pass. `keyprep.py` reports three faults that the unedited branch also reports: day 25 s04-P25-4, day 30 sC-P30-5 and sC-P30-6.
+
+## After the two fresh samples
+
+Both samples of 2026-12-30 passed with no FIRM finding. These SOFT findings are fixed.
+
+- Day 30: exit jobs 5 and 6 have new cases. Jobs 2, 7 and 10 now ask for a reason. The repair examples for jobs 4 and 12 no longer have the shape of the exit.
+- Day 29: one more near entry in the index, and two misses added to the day 30 groups.
+- Day 2: the class reteach starts at more than a third, and the envelopes are in the materials.
+- Day 3: children log two or three titles.
+- Day 5: a named statement, a second case for each job, 30 seconds a strip, and the unit plan's minutes match the day.
+- Day 10: 60 seconds a notebook. Day 14: 15 minutes of preparation with the reason, and tables cleared before the exit.
+- Day 16: the drum listing goes on the board. Day 17: what to do when few need help.
+- Day 23: the class fix sits in Set-up, and slips are torn off as cards go out.
+- Day 26: readers visit the desk five on, and the stand-in display no longer needs the modeled request.
+- Day 14, exit job 15: the sample and key now answer the note, as an earlier key read asked.
+
+Left, with reasons:
+
+- Day 5, a second ruled line: there is blank space under the line, and a change would reopen a unit that has passed.
+- Day 7, the map review: it is the day's return to day 1.
+- Day 10, one maker for every pond page: new makers need a new source set. Do it at the next revision.
+- Day 16, the practice note, and day 17, the copying repair: each reteaches a taught line. The exits are new.
+- Day 19, the shared title and the water plant set: the content and answers differ. Do it at the next revision.
+- Day 24, the retelling in Warm-up: the reteaching route for the whole class uses those minutes.
+- Day 29, the order of search places: the key scores that order, so the page has to say it.
+
+Items for a new blind read: s02-X12f, s02-X12g, s03-X18, s04-E7, sC-B14-1 to 16, sC-X14, sC-E29a to k, sC-B30-1 to 12 and sC-X30. Many are listed only because their page changed.
