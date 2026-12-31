@@ -11,7 +11,7 @@ Name __________________________   Date __________
 
 Invented for practice. Use only your marked letter.
 
-**K.** From -5 to 2 crosses zero. Join 5 and 2 for 7 units. **Try.** Join spans from -9 to 4.
+**K.** From -8 to 3 crosses zero. Join 8 and 3 for 11 units. **Try.** Join spans from -9 to 4.
 
 _________________________________________________________
 

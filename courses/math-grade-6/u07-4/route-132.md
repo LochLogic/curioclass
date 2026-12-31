@@ -15,7 +15,7 @@ Invented for practice. Use only your marked letter.
 
 _________________________________________________________
 
-**Second try.** Plot (-8, 3) using horizontal motion first.
+**Second try.** Plot (-8, 2) using horizontal motion first.
 
 _________________________________________________________
 

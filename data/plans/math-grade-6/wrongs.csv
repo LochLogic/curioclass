@@ -1564,12 +1564,12 @@ s07-P132-7,Both change the first coordinate.,,,J,Follow a perpendicular path acr
 s07-P132-8,The last fold cancels the first.,,,J,Follow a perpendicular path across the mirror.
 s07-P132-9,"(1.75, 4).",,,J,Follow a perpendicular path across the mirror.
 s07-P132-10,"First (3.25, -2).",,,J,Follow a perpendicular path across the mirror.
-s07-P132-11,Three right and eight down.,,,I,Trace horizontally first.
+s07-P132-11,Two right and eight down.,,,I,Trace horizontally first.
 s07-P133-1,21 and 16.,,,x,Trace each step against the given quantities.
 s07-P133-2,44.556.,,,x,Trace each step against the given quantities.
 s07-P133-3,"(-4, 8).",,,I,Trace horizontally first.
 s07-P133-4,"(7, 4).",,,J,Follow a perpendicular path across the mirror.
-s07-P133-5,"Mark 0, 1, 2, 3, 4 for quarter steps.",,,L,Repeat one fixed interval.
+s07-P133-5,"Label the three marks 1, 2 and 3.",,,L,Repeat one fixed interval.
 s07-P133-6,Return north and west.,,,x,Trace each step against the given quantities.
 s07-P133-7,"The drum still reads (-5, 2).",,,x,Trace each step against the given quantities.
 s07-P133-8,Move the drum three units too.,,,x,Trace each step against the given quantities.
@@ -1586,7 +1586,7 @@ s07-P134-5,Both second coordinates equal -4.,,,I,Trace horizontally first.
 s07-P134-6,Draw the second strip at x = 1.,,,x,Trace each step against the given quantities.
 s07-P134-7,Add the lengths for 6 units.,,,Q,Cover the shorter shared stretch.
 s07-P134-8,The distance becomes negative.,,,x,Trace each step against the given quantities.
-s07-P134-9,From x = -10 to x = -3.,,,x,Trace each step against the given quantities.
+s07-P134-9,From x = -10 to x = -6.,,,x,Trace each step against the given quantities.
 s07-P134-10,The first strip measures 1 unit.,,,K,Join both distances to zero.
 s07-P134-11,Eight west and three north.,,,I,Trace horizontally first.
 s07-P135-1,44 and 17.,,,x,Trace each step against the given quantities.
