@@ -38,7 +38,7 @@ curioclass.org/ops, not here.
 | ELA 7 | 81 of 160 | days 82 and 83 (section 3.6 and the unit 3 check), then unit 4 |
 | World History II | 67 of 160 | section 5.4 (day 68 on) |
 | Chemistry | 31 of 160 | unit 3 |
-| Math 7, PE 3 to 5, library 5 | 25 of 160, 22 of 240, 27 of 30 | 2.4 (waits for math 6 unit 7's ledger rows); 2.1 second look; days 28 to 30 |
+| Math 7, PE 3 to 5, library 5 | 25 of 160, 22 of 240, 27 of 30 | 2.4 (its gate is open since 2026-12-30: after the lane restarts, run `codex_lane.py done math math-grade-7:023b:gate` there); 2.1 second look; days 28 to 30 |
 | ELD 3 to 5 | 21 days | section 1.1 is written; day 22 opens unit 2 and hands back X21 |
 | Computer science 4, health 3 to 5 | 18 of 32, 4 of 90 | section 4.1; section 2.1 |
 | Algebra II, ELA 11 | 5 each | probe sections only; they wait for earlier courses |
