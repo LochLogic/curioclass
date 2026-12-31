@@ -1,6 +1,6 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2026-12-29 (baseline after the first four days of the Codex push). A
+Where the work stands and what to do next, as of 2026-12-30 (evening; short reset run, work paused). A
 new session starts at "How to start" below. The reasons behind decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so. The page this one replaced is
@@ -10,38 +10,39 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
 How to make a change that reaches past one day: [CHANGES.md](CHANGES.md). How to close out a long stretch of work and
 bring this page up to date: [RESET-CHECKLIST.md](RESET-CHECKLIST.md).
 
-## Restart here (2026-12-29)
+## Restart here (2026-12-30)
 
-**The Codex push is running, every day through 2026-12-31.** Codex writes sections and days, reads and fixes its own
-work; Claude gives each section its final read; the lead publishes one combined pull request about every three hours.
-The Codex pool refills daily at 16:00 MST and should be used up by the next 16:00. Claude's weekly pool reset
-2026-12-29 at 13:00 MST. Claude's final reads are the bottleneck: nearly finished sections, and lessons that open other
-courses, come first.
+**Work is paused at Lemay's word (2026-12-30, evening).** The Codex pool is used up and did not refill on 2026-12-30;
+its regular reset is 2027-01-05 at about 18:40 MST. Claude's weekly pool stood at 24 percent used, next reset 2027-01-05
+at 13:00 MST. Every lane has a STOP file and its work is committed. All signed work is on main (last pull request
+2290) except library 5 section 4.1, which is unsigned and held in the lead branch. First jobs, in order: US History I section
+7.2, chemistry 2.4, then the core sections waiting for a final read (table below).
 
-**Written so far:** 6,060 of 16,747 lessons (36 percent; the smaller total is the new, shorter arts program); 4,733 of them in the four core subjects. 40 courses are fully
-written: every core course from kindergarten to grade 5, ELA 6, science 6 and 7, World Geography I, computer science K to
-3, library K to 4, PE K to 2, Career Exploration 6 to 8 and Career Pathways 9 to 12. Live counts are on curioclass.org/ops, not here.
+**Written so far:** 6,344 of 17,047 lessons (37 percent); 4,940 of them in the four core subjects. 40 courses are fully
+written and read by lesson, plus Health K to 2, whose last two lessons still need their reads. Live counts are on
+curioclass.org/ops, not here.
 
 | Part written | Lessons | Next |
 |---|---|---|
 | Science 8 | 159 of 160 | day 122, the strawberry lab: goggles or the paper version (later.csv L297) |
-| Health K to 2 | 82 of 84 | days 83 and 84 |
-| ELD K to 2 | 378 of 480 | units 17 to 20 |
-| SEL K to 2 | 136 of 192, and 11 unsigned drafts | section 14.2 (day 140); held out of pull requests until 14.2 and 14.3 are signed |
-| Biology | 121 of 160 | section 8.3; days 97 and 98 (7.1); days 124 on |
-| World History I | 121 of 160 | section 8.1 |
-| Math 6 | 117 of 160 | section 6.6, then unit 7, which opens math 7 unit 2 and math 8 |
-| US History I | 92 of 160 | section 4.5 |
-| Civics | 76 of 160 | sections 5.3 and 5.4 |
-| World Geography II | 62 of 160 | unit 6 |
-| World History II | 53 of 160 | section 4.3 |
-| ELA 7 | 30 of 160 here, 68 on lane/ela | day 57 (its story is written), then the reads of days 58 on |
-| Chemistry | 16 of 160 | unit 2 |
-| Math 7, library 5, computer science 4 | 12, 12 and 10 | section 1.2; check days 13 and 14, then 3.1; check days 11 and 12, then 3.1 |
+| Health K to 2 | 84 of 84 | days 83 and 84 are written and need their reads and signatures |
+| ELD K to 2 | 400 of 480 | days 401 and 403, then units 18 to 20 |
+| SEL K to 2 | 147 of 192 | sections 15.1 to 15.3, written on lane/sel and in repair |
+| Biology | 139 of 160 | day 139 (the unit 9 check), then unit 10 |
+| World History I | 133 of 160 | the unwritten days 126, 128, 134 and 136; reads of sections 9.1 to 9.3 |
+| Math 6 | 130 of 160 | sections 7.4 to 7.6, written on lane/math-6; unit 7 opens math 7 section 2.4 and math 8 |
+| US History I | 121 of 160 | section 7.2 (days 116 to 122): second read; day 108 |
+| Civics | 95 of 160 | section 6.4 (days 90 to 95): final read |
+| World Geography II | 85 of 160 | day 85 (the unit 7 check), then unit 8 |
+| ELA 7 | 81 of 160 | section 3.5 (days 78 to 81): final read |
+| World History II | 67 of 160 | section 5.3 (days 64 to 67): final read |
+| Chemistry | 31 of 160 | section 2.4 is being read again on its lane; then unit 3 |
+| Math 7, PE 3 to 5, library 5 | 25 of 160, 22 of 240, 20 of 30 | 2.4 (waits for math 6 unit 7); 2.1 second look; check days 13 and 14, then 4.1 |
+| Computer science 4, health 3 to 5 | 18 of 32, 4 of 90 | check days 11 and 12, then 4.1; section 2.1 |
 | Algebra II, ELA 11 | 5 each | probe sections only; they wait for earlier courses |
 
-**Answer keys:** of 374 written units, 355 have a passed blind read and none has failed; the other 19 are still being
-written or read. `python -X utf8 scripts/keyread.py count` gives the live list, course check questions included.
+**Answer keys:** of 393 written units, 368 have a passed blind read and none has failed; the other 25 are still being
+written or read, changed since their read, or in the grade 4 math pilot. `python -X utf8 scripts/keyread.py count` gives the live list, course check questions included.
 
 **Whole-plan reads (one cold read of a finished course's plans):** PE K to 2, library 4, career 9 to 12 and computer
 science 2 and 3 passed on 2026-12-29. The other finished courses have
@@ -106,8 +107,8 @@ spent, account settings.
 
 ## Next steps, in order
 
-1. **Through 2026-12-31:** keep the push going: final reads as sections clear Codex, a combined pull request about every
-   three hours, each pool used by its reset.
+1. **When work restarts:** final reads of the core sections in the table above, then the started but unfinished pieces
+   Lemay asked to see subject by subject (2026-12-30).
 2. **At the end of the push:** the closeout above, then one result page: lessons written, faults per lesson, what the
    push cost.
 3. **Finish the nearly finished courses:** science 8, health K to 2, SEL and ELD K to 2, then their
