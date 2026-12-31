@@ -61,6 +61,15 @@ Soft findings not taken:
 - Day 16, more for children not flagged: the page already gives them the signal swap.
 - Left for later, since each needs new minutes, a new sheet or word room: day 2 scan minute, day 3 second case and ready-made slip, day 6 and day 12 marking order, day 9 pair setup, day 10 exit at 2 minutes, day 12 ready-made cloud card, day 13 warm-up and third box, day 15 solo sketch, day 16 reteach line, day 17 slip return and laying blocks, day 20 fault trials and task for a child with no misses, day 22 solo count, day 28 sketch time, day 30 label reading.
 
+## After the blind key read
+
+Nine of the ten items read passed. s05-P32-X2c failed because its key took only easier counting or comparison. The key now takes any sound way that keeping the sheets together helps. The item row, wrong-answer row, day key, section plan and unit plan agree. A new reader still has to read it.
+
+Small wording points on items that passed, not changed:
+
+- s04-E6a: the acceptance line could name lasting labels such as markers, pens or crayons, and say that a number alone misses. The day key could carry the same words.
+- s05-P32-X2b: the acceptance line could say that Yes alone earns credit.
+
 ## Left for later
 
 - Home routes with no Packet line: the At home part of days 1, 2, 3, 5 to 11, 13 to 16, 18 to 23 and 25 to 27. Each day's print line already names the sheets.
