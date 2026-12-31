@@ -21,7 +21,7 @@ Fascist publicity presented the movement as a force for national order. In June 
 
 **Border communities | Goriška regional archive, Slovenia, undated history of the region**
 
-Fascist authorities imposed Italian language and identity on Slovenes and Croats. A 1923 reform ended teaching in Slovene schools. Some people organized to resist.
+Fascist authorities imposed Italian language and identity on Slovenes and Croats. A 1923 reform abolished Slovene schools and allowed teaching only in Italian. Some people organized to resist.
 
 **Racial laws, 1938 | Holocaust museum, undated history of Italy, with other histories**
 
