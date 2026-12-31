@@ -11,4 +11,4 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Sensor readings, same time and zone (2025 / 2026): North 28% / 21%, South 24% / 26%. Target year 2026.
+Sensor readings, same time and zone (2025 / 2026): North 28% / 21%, South 24% / 26%. Target year 2026. Write the year with your answer.

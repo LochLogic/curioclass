@@ -11,7 +11,7 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Table of completed surveys by year (2025 / 2026): Hill 86 / 114, Park 92 / 101. Target year 2026.
+Table of completed surveys by year (2025 / 2026): Hill 86 / 114, Park 92 / 101. Target year 2026. Write the year with your answer.
 
 Second field / reading-01. How many more surveys did Hill complete than Park in the target year?  ____________________
 

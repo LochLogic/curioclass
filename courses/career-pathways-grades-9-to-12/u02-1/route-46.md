@@ -28,5 +28,5 @@ Job ______ Duty ______ Course ______ First credential ______ Measure and decisio
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • evening access decision
-- [ ] M [ ] N • fee decrease as a percent of the original fee
+- [ ] M [ ] N • both final prices checked against the cap
 - [ ] M [ ] N • course → training → credential

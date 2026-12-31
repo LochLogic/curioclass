@@ -17,7 +17,7 @@ Curio Class, 2026, invented for practice.
 
 **17** Accept ribbons from 52 through 59 cm. For 52, 57, 61, 55 and 59, only 61 misses. The defect share is one ribbon in five.
 
-**22** Five rows of herbs bring $635. Receipts per row are $635 ÷ 5 = $127. Subtract the $59 cost per row to get $68 profit per row.
+**22** Herbs leave $68 a tray in a dry year and lose $12 in a wet one. Mint leaves $51 and $33. Compare the same season first, then ask how much a bad season costs each grower.
 
 **28** A mural uses five $43 panels and one shared $67 delivery. Materials cost 5 × $43 = $215. Add delivery once. Labor is separate.
 
@@ -39,4 +39,4 @@ Curio Class, 2026, invented for practice.
 
 **deeper-63** At $127 per rehearsal, five rehearsals cost 5 × $127 = $635. Against a $679 budget that leaves $44.
 
-**route-63** At 29 pages weekly, 145 pages take 145 ÷ 29 = 5 weeks. Adding 43 pages brings the load to 145 + 43 = 188 pages.
+**route-63** A reading plan sets 12 pages on each of four days and 17 on a fifth. That is 4 × 12 + 17 = 65 pages a week, inside a 70-page limit. Nine more pages would break it.

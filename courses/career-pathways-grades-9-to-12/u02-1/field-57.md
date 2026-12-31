@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Route invented intake cards by worker scope and training. Use regional workforce data in the decision.
 
-Cards A requests scheduling and B requests professional assessment. Clerk books only. Licensed reviewer assesses. District has two reviewers for nine requests today at four each. Backup regional reviewer can take two.
+Today brings five scheduling cards and nine assessment cards. A clerk only books and can book six. A licensed reviewer assesses. The district has two reviewers at four each. A backup regional reviewer can take two. Plan who takes each type and how many.
 
 Turn 6. Record the final action and its dated support.
 

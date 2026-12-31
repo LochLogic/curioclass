@@ -23,7 +23,7 @@ Curio Class, 2026, invented for practice.
 
 **35** At 1 cm per meter, a 3.7 m walkway takes 3.7 cm on paper. Mark the level part separately so only the sloped part counts toward the required run.
 
-**39** Each guide can lead up to 11 hikers. Five guides can cover 5 × 11 = 55 hikers. A group of 57 would leave two without a guide.
+**39** Each guide can lead up to 11 hikers. Groups of 9, 10 and 14 break the rule at the third guide. Groups of 11, 11 and 11 take the same 33 hikers and pass.
 
 **44** Density for 65 seedlings in 5 m² is 65 ÷ 5 = 13 per m². Unsampled ground may differ.
 
@@ -33,10 +33,10 @@ Curio Class, 2026, invented for practice.
 
 **60** Spread a $215 rental over 43 guests. That adds $215 ÷ 43 = $5 per guest before food. A 29-minute setup for 4:15 starts at 3:46.
 
-**65** The priority stop is the depot. From the park it takes 29 minutes, from the pier 43. The park worker is nearer. Cross that worker off the free list.
+**65** The priority stop is the depot. From the park it takes 29 minutes, from the pier 43. The park worker is nearer. Cross that worker off the free list. For a mean, add then divide by the count. Drafts of 4, 11 and 9 pages total 24, and 24 ÷ 3 = 8 pages a draft. Try 5, 8 and 17 pages.
 
 **70** One shelf holds 89 kg and another 78 kg. The gap is 89 − 78 = 11 kg regardless of which shelf is on the left.
 
 **deeper-65** On a common scale, plot 29 in spring and 43 in fall. Join that series with a solid rising line. Use a separate dashed line for the other series. If that series reads 17 in spring, the spring total is 29 + 17 = 46. Check 46 − 17 = 29.
 
-**route-65** A fall course has 43 reading hours and 29 studio hours. The fall load is 43 + 29 = 72 hours. Keep spring hours separate.
+**route-65** A fall course page lists 101 hours. It counts one 29-hour studio twice. The corrected load is 101 − 29 = 72 hours. Keep spring hours separate.

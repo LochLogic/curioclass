@@ -43,6 +43,8 @@ E3. Marked proof.
 
 E4. Signed log.
 
+E5. The circled misspelling. It shows checking words.
+
 F1. Asked.
 
 F2. Read yesterday.

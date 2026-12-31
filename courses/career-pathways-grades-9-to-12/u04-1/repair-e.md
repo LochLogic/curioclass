@@ -20,3 +20,5 @@ Point to an actual trace.
 3. Marked proof or rumor ______
 
 4. Signed log or promise ______
+
+5. A proof has a smudge, a date and a circled misspelling. The next job checks labels for errors. Which mark shows that skill? ______

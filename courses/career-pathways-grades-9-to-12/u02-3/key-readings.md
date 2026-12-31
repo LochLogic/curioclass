@@ -411,7 +411,7 @@ s02-Q356 / Independent field / reading-14. What is the discounted order total?
 
 s02-Q357 / Independent field / reading-15. What was A's advantage in visits per hundred views?
 
-s02-Q358 / Independent field / reading-16. Complete the bottleneck entry from the target-year column. Slowest station ___. Seconds per piece ___.
+s02-Q358 / Independent field / reading-16. Complete the bottleneck entry from the target-year column. Slowest station ___. Seconds per piece ___. Year ___.
 
 s02-Q359 / Independent field / reading-17. What is the defect percentage?
 

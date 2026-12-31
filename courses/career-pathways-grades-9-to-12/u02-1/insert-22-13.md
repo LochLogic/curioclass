@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Folder number __________
 
-A town budget page (2025 / 2026) lists lighting $2,400 / $2,760 and paving $3,100 / $3,260. Target year 2026.
+A town budget page (2025 / 2026) lists lighting $2,400 / $2,760 and paving $3,100 / $3,260. Target year 2026. Write the year with your answer.
 
 First field / reading-62. How much larger is the target-year paving allocation than lighting?  __________________________
 

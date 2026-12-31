@@ -11,7 +11,7 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Orders by year (2025 / 2026): winter 72 / 96, summer 108 / 123. Target year 2026.
+Orders by year (2025 / 2026): winter 72 / 96, summer 108 / 123. Target year 2026. Write the year with your answer.
 
 Second field / reading-12. How much larger was the summer order than the winter order in the target year?  ____________________
 

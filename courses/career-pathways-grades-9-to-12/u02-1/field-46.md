@@ -13,7 +13,7 @@ District and job card by Curio Class, 2026, invented for practice.
 
 Plan reclamation using soil volume, area, schedule and cost. Read the dated jobs and safety figures.
 
-Restore 420 square meters at 0.25 m depth. Soil $17 per cubic meter. Crew covers 76 square meters daily at $211 daily. Cap $3200. District 2025/2026 jobs 91/87, reported incidents 7/4. Do not infer cause.
+Restore 420 square meters. Choose a soil load. Load A is 88 cubic meters and covers 352 square meters. Load B is 110 cubic meters and covers 440. Soil $17 per cubic meter. Crew covers 76 square meters daily at $211 daily. Cap $3200. District 2025/2026 jobs 91/87, reported incidents 7/4. Do not infer cause.
 
 [[s02-P19-5]]
 
