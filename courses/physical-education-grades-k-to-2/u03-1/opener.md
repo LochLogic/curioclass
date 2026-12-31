@@ -17,6 +17,8 @@ Assign private pairs two steps apart. Face receivers toward senders. Wait for ac
 
 Check allergies privately. Use light latex-free soft balls instead of balloons. Try paper scarves, snug sock balls, upright paper pins, boxes and seams. Reserve a dry indoor lane and tested soft rebound ball for days 26 through 31. If either is missing, move affected sessions intact in order before assessment.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## Watch the change
 
 Watch first tries yourself. Keep six groups of five moving at their own pace. Aim for 15 active minutes with brisk steps or arm drives between turns. Use a side view. A hand that opens high lets the ball drop. Follow a low roll to see whether it needs a straighter path or more push. With a centered feed, watch when hands come out and whether they give on contact. Partners notice one cue quietly through day 29. Hide pictures for exits and remove before the circuit.

@@ -15,6 +15,8 @@ Send the family note at the start. Wait for the sensitivity read before naming g
 
 Set six private groups of five. Inspect a level dry area. Keep clear edges away from doors and walls, an arm’s length free all around each player and the caller beyond lane ends. Check flat marks. Pair a raised palm with “stop.” Stop everyone before resets. Face the start for up to three short steps back. Keep gaps, with no contact or blocking. Use shade and water. Move inside in heat or wet weather. In a cleared room let one five travel while others step on spots. Move to a larger dry space if needed.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## What to watch
 
 Watch first tries alone. Show pictures during practice and hide them for exits. Keep the live turn sign and safety signals. From day 158 through the check clear all reminders. Save the chaser sheet for its own turn. Let partners watch one cue from day 152. Hear one pair during each moving discussion and log names. Allow a pass. Keep the reflection folded between uses. Give a written question by the unclear panel, read it privately and let the child add detail.
