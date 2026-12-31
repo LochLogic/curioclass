@@ -21,7 +21,7 @@ Enterprise ____________________________
 
 ____________________________
 
-**2**
+**2** One causal sentence per letter. Continue on back as needed.
 
 a ___________________________________________
 
@@ -46,6 +46,8 @@ _______________________________________________________
 |Chinese|__________|__________|
 |Korean|__________|__________|
 |Japanese|__________|__________|
+
+Use the back for Lee’s account, the dated railway link, group coverage and personal account limit.
 
  __________________________________
 
