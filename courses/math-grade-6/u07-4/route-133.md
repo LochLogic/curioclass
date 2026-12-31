@@ -15,15 +15,7 @@ Invented for practice. Use only your marked letter.
 
 _________________________________________________________
 
-**Second try.** Reflect (-6, 5) across the vertical axis. Give its new pair.
-
-_________________________________________________________
-
 **L.** Equal gaps get equal changes. Label 0, 1, 2, not 0, 1, 3. **Try.** Mark one full unit from zero in third steps. Label every mark.
-
-_________________________________________________________
-
-**Second try.** Mark two full units from zero in half steps. Label every mark.
 
 _________________________________________________________
 

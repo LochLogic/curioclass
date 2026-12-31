@@ -15,10 +15,6 @@ Invented for practice. Use only your marked letter.
 
 _________________________________________________________
 
-**Second try.** Describe (3, -8) with east and north positive.
-
-_________________________________________________________
-
 What changed?
 
 _________________________________________________________

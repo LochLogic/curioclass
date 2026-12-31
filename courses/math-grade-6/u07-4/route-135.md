@@ -15,15 +15,7 @@ Invented for practice. Use only your marked letter.
 
 _________________________________________________________
 
-**Second try.** Join spans from -6 to 10.
-
-_________________________________________________________
-
 **Q.** From -8 to -3 stays on one side. Cover the shared 3 for 5 units. **Try.** Cover the shared span for -12 and -5. Find the gap.
-
-_________________________________________________________
-
-**Second try.** Cover the shared span for -14 and -6. Find the gap.
 
 _________________________________________________________
 

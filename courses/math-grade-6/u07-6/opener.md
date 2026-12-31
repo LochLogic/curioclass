@@ -33,5 +33,5 @@ Use one route for each letter on day 141. The last column shows where the mistak
 | Coordinates | O | Used area for edging | P1c |
 | Coordinates | Q | Added on one side of zero | P1b |
 | Factors | M | Stopped before the greatest factor | F9, slip 138 |
-| Factors | N | Passed the first shared multiple | F9 |
+| Factors | N | Passed the first shared multiple | F9, star on slip 138 |
 | Factors | T | Used a factor for repeating times | Slip 138 |
