@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Use a fresh sheet for each trial. Accept dictation or a sketch.
+teacher_note: Use a fresh sheet for each solo test story. On day 15 the partner trials are added to the same solo sketch. Accept dictation or a sketch.
 ---
 # Test story
 

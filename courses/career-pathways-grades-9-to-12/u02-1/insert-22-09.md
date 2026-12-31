@@ -29,7 +29,7 @@ First field / reading-43. At this constant saving, how long until savings equal 
 
 Folder number __________
 
-Plot records (2025 / 2026): west 27 / 42 plants in 3 square meters, east 36 / 48 in 6 square meters. Target year 2026.
+Plot records (2025 / 2026): west 27 / 42 plants in 3 square meters, east 36 / 48 in 6 square meters. Target year 2026. Write the year with your answer.
 
 First field / reading-44. What is the west plot's target-year density?  __________________________
 

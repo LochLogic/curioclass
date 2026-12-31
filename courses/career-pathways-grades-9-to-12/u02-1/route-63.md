@@ -24,5 +24,5 @@ Job ______ Duty ______ Course ______ First credential ______ Measure and decisio
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • evening access decision
-- [ ] M [ ] N • weeks from total hours and weekly load
+- [ ] M [ ] N • weekly hours added and checked against the limit
 - [ ] M [ ] N • course → training → credential

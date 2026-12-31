@@ -42,7 +42,7 @@ Mark each cue separately as shown, shown with help or not yet seen. Track each a
 | Rule | Waits back, adult stays if approaching | ____ |
 | Float | Rests face up | ____ |
 | Learned swimming kick | Small alternating actions | ____ |
-| Purpose | Rest, saving energy or steadying breath | ____ |
+| Purpose | One sound way it helps, such as rest, saving energy, steadying breath, face or mouth out of the water or staying up without hard swimming | ____ |
 | Difficulty | Specific movement snag | ____ |
 | Help | Related useful change | ____ |
 | Experience | Particular PE action | ____ |
@@ -50,4 +50,4 @@ Mark each cue separately as shown, shown with help or not yet seen. Track each a
 | Jacket recall | Buckles, zipper and fit check | ____ |
 | Helping recall | Adult first, reach or throw and stay out | ____ |
 
-After the reach ask about jacket words, pause, then helping words. Score both apart from performance. For another float benefit ask privately “How would that help your tired body?” before judging. Pair slips 3 and 4, then 5 and 6. Resolve unclear drawings before feedback. Give fresh credit for a link clarified privately. Compare baseline __________. Send useful adaptations __________ and pending opportunities __________ securely to grades 3 to 5.
+After the reach ask about jacket words, pause, then helping words. Score both apart from performance. For another float benefit ask privately “How would the float help with that?” before judging. Credit any sound way the float helps. Repeating only that they could talk is not enough. Pair slips 3 and 4, then 5 and 6. Resolve unclear drawings before feedback. Give fresh credit for a link clarified privately. Compare baseline __________. Send useful adaptations __________ and pending opportunities __________ securely to grades 3 to 5.

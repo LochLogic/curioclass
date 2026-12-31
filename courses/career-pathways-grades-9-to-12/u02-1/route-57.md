@@ -24,5 +24,5 @@ Job ______ Duty ______ Course ______ First credential ______ Measure and decisio
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • evening access decision
-- [ ] M [ ] N • practicum hours as a percent of all hours
+- [ ] M [ ] N • practicum hours split within both site limits
 - [ ] M [ ] N • course → training → credential

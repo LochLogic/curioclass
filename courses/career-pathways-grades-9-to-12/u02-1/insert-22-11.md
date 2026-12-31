@@ -21,7 +21,7 @@ Of 64 fictional records, 8 fail a code check. Staff correct 5 of those.
 
 First field / reading-53. What fraction of all records still fail?  __________________________
 
-Paper sample log, label corrections made (2025 / 2026): tray D 11 / 7, tray F 6 / 9. Target year 2026.
+Paper sample log, label corrections made (2025 / 2026): tray D 11 / 7, tray F 6 / 9. Target year 2026. Write the year with your answer.
 
 First field / reading-54. How many corrections are recorded for both trays in the target year?  __________________________
 

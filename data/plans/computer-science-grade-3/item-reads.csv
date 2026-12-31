@@ -5,7 +5,7 @@ s01-E3,4fe126ededf14765,2aedc303c846c0cb,computer-science-grade-3-u01-20261226-1
 s01-E4,cc5251ae973f7351,c21e1773384ce9c7,computer-science-grade-3-u01-20261226-1,2026-12-26,courses/computer-science-grade-3/u01-1/check.md=be3b0c44298fc1c14.7b730abf27ff2e5c; courses/computer-science-grade-3/u01-1/d005.md=be3b0c44298fc1c14.8f051701c3954b3b
 s01-E5,528bc8f846ac4763,0925afedf30914f0,computer-science-grade-3-u01-20261226-1,2026-12-26,courses/computer-science-grade-3/u01-1/check.md=be3b0c44298fc1c14.7b730abf27ff2e5c; courses/computer-science-grade-3/u01-1/d005.md=be3b0c44298fc1c14.8f051701c3954b3b
 s01-P1,4b54dcd95a8345a8,c231d95ee23700b9,computer-science-grade-3-u01-20261226-1,2026-12-26,courses/computer-science-grade-3/u01-1/d006.md=be3b0c44298fc1c14.1d7fc5fe846edac3; courses/computer-science-grade-3/u01-1/fresh.md=be3b0c44298fc1c14.cbd62dd43349e0ff
-s01-P2,eaa23bf35c8fc0b2,3d23ff7fc7dc84c6,computer-science-grade-3-u01-20261226-1,2026-12-26,courses/computer-science-grade-3/u01-1/d006.md=be3b0c44298fc1c14.1d7fc5fe846edac3; courses/computer-science-grade-3/u01-1/fresh.md=be3b0c44298fc1c14.cbd62dd43349e0ff
+s01-P2,eaa23bf35c8fc0b2,c46c03331907ab89,computer-science-grade-3-u01-20261230-2,2026-12-30,courses/computer-science-grade-3/u01-1/d006.md=be3b0c44298fc1c14.f7777a19adbf3334; courses/computer-science-grade-3/u01-1/fresh.md=be3b0c44298fc1c14.35b56bdb0157e87f
 s01-P3,3b6ff7c3d26b713e,a02e485b28153c62,computer-science-grade-3-u01-20261226-1,2026-12-26,courses/computer-science-grade-3/u01-1/d006.md=be3b0c44298fc1c14.1d7fc5fe846edac3; courses/computer-science-grade-3/u01-1/fresh.md=be3b0c44298fc1c14.cbd62dd43349e0ff
 s01-P4,93070892a309bb7f,fff84e7bd310e005,computer-science-grade-3-u01-20261226-1,2026-12-26,courses/computer-science-grade-3/u01-1/d006.md=be3b0c44298fc1c14.1d7fc5fe846edac3; courses/computer-science-grade-3/u01-1/fresh.md=be3b0c44298fc1c14.cbd62dd43349e0ff
 s01-P5,8d128184da869b20,9801da1e81ba4d3b,computer-science-grade-3-u01-20261226-1,2026-12-26,courses/computer-science-grade-3/u01-1/fresh.md=be3b0c44298fc1c14.cbd62dd43349e0ff
@@ -34,7 +34,8 @@ s03-P1,c21d3f26440c522f,59a80eabaf35fead,computer-science-grade-3-u03-20261227-1
 s03-P2,074a1fa4a12f02e8,aa84a9e17d92f64c,computer-science-grade-3-u03-20261227-1,2026-12-27,courses/computer-science-grade-3/u03-1/blocks.md=be3b0c44298fc1c14.6697a73d8cb4e2e1; courses/computer-science-grade-3/u03-1/d021.md=be3b0c44298fc1c14.aabe06f51397aa76
 s03-P3,43f3075b20738531,f51f40f10c39831b,computer-science-grade-3-u03-20261227-1,2026-12-27,courses/computer-science-grade-3/u03-1/d021.md=be3b0c44298fc1c14.aabe06f51397aa76
 s03-P4,c918c0061d212351,56deb0f5a4b68aaf,computer-science-grade-3-u03-20261227-1,2026-12-27,courses/computer-science-grade-3/u03-1/d021.md=be3b0c44298fc1c14.aabe06f51397aa76
-s03-P5,f3f31eb4d4121456,ec46d4a282a3dee9,computer-science-grade-3-u03-20261227-1,2026-12-27,courses/computer-science-grade-3/u03-1/d021.md=be3b0c44298fc1c14.aabe06f51397aa76
+s03-P5,85a53a507ad44c69,4ee31ecbf9212147,computer-science-grade-3-u03-20261230-2,2026-12-30,courses/computer-science-grade-3/u03-1/d021.md=be3b0c44298fc1c14.ba6aac0971a1cc45
+s03-P6,f5c13cd8577974ab,45090e2fc8ea81a1,computer-science-grade-3-u03-20261230-2,2026-12-30,courses/computer-science-grade-3/u03-1/d021.md=be3b0c44298fc1c14.ba6aac0971a1cc45
 s03-X13,6602bc057bbbc680,14a56234ccb6e813,computer-science-grade-3-u03-20261227-1,2026-12-27,
 s03-X14,ab45c41e2f869ba5,41b599ed80700e21,computer-science-grade-3-u03-20261227-1,2026-12-27,courses/computer-science-grade-3/u03-1/mat.md=be3b0c44298fc1c14.455769b7a7b4d463; courses/computer-science-grade-3/u03-1/paths.md=be3b0c44298fc1c14.54d2064a40025d39
 s03-X15,7f45860578f49b95,015c669421d69633,computer-science-grade-3-u03-20261227-1,2026-12-27,courses/computer-science-grade-3/u03-1/blocks.md=be3b0c44298fc1c14.6697a73d8cb4e2e1
@@ -57,7 +58,7 @@ s04-P6,ecea82451f2d791f,b3742de5d2f3a25b,computer-science-grade-3-u04-20261228-1
 s04-X22,90bd380bab48c8ae,8486f8f7cf3773da,computer-science-grade-3-u04-20261227-1,2026-12-27,courses/computer-science-grade-3/u04-1/stock.md=be3b0c44298fc1c14.06a5b31641c2fac3
 s04-X23,5aef98df149889f8,22ceb68432f09238,computer-science-grade-3-u04-20261227-1,2026-12-27,courses/computer-science-grade-3/u04-1/spots.md=be3b0c44298fc1c14.bbbe86015a80a88c
 s04-X24,0fb35e7051f01f3f,e35afaa62d431f8f,computer-science-grade-3-u04-20261227-1,2026-12-27,
-s04-X25,3ce8fe28160a63e0,15a853898abe1777,computer-science-grade-3-u04-20261227-1,2026-12-27,
+s04-X25,fe841b15090e864c,621c8aafad092a48,computer-science-grade-3-u04-20261230-1,2026-12-30,
 s05-E1,e682d89fddd32b4c,f60522314bef67ed,computer-science-grade-3-u05-20261228-1,2026-12-28,courses/computer-science-grade-3/u05-1/d031.md=be3b0c44298fc1c14.0eccfaf73dbb4ac7
 s05-E2,ce365d2ebcd43b93,0763ca4b1c4e87ad,computer-science-grade-3-u05-20261228-1,2026-12-28,courses/computer-science-grade-3/u05-1/d031.md=be3b0c44298fc1c14.0eccfaf73dbb4ac7
 s05-E3,ad3795cafa1ca62f,db2642b41c1f21e5,computer-science-grade-3-u05-20261228-1,2026-12-28,courses/computer-science-grade-3/u05-1/d031.md=be3b0c44298fc1c14.0eccfaf73dbb4ac7
@@ -66,4 +67,4 @@ s05-P2,94101cc98745e404,e4133ed8e15388ec,computer-science-grade-3-u05-20261228-1
 s05-P3,1af5c432edb289ea,a7a47e67776ac88f,computer-science-grade-3-u05-20261228-1,2026-12-28,courses/computer-science-grade-3/u05-1/d032.md=be3b0c44298fc1c14.78580cdfe3317bc5
 s05-X28,6ee8256f206a8e74,62794aa67ec597e4,computer-science-grade-3-u05-20261228-1,2026-12-28,courses/computer-science-grade-3/u05-1/rooms.md=be3b0c44298fc1c14.c453f83eea61631d
 s05-X29,cbcfa65a85fe364e,0d56c6f147768e84,computer-science-grade-3-u05-20261228-1,2026-12-28,courses/computer-science-grade-3/u05-1/sales.md=be3b0c44298fc1c14.c57ecfa7ab21dc0a
-s05-X30,2f15a82e7e9fee48,90647ad8a5bdd9c7,computer-science-grade-3-u05-20261228-2,2026-12-28,courses/computer-science-grade-3/u05-1/d030.md=be3b0c44298fc1c14.e5c476476d3f8ba1; courses/computer-science-grade-3/u05-1/scenes.md=be3b0c44298fc1c14.d967c786b1322cd3
+s05-X30,2de6cb1b456e1323,0d487ad71fbc1601,computer-science-grade-3-u05-20261230-2,2026-12-30,courses/computer-science-grade-3/u05-1/scenes.md=be3b0c44298fc1c14.d967c786b1322cd3

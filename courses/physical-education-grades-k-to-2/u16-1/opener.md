@@ -17,6 +17,8 @@ Sweep for go, raise a palm for stop and beckon for fetch. Say each signal too. S
 
 Move indoors for wet ground or unsafe heat. Use water, shade and school weather rules. In tight quarters use one short sock lane with floor landmarks and scrap paper. Rotate six live turns in five minutes. Rehearse on separate spots without release if clearance fails. Arrange extra supervised turns or move to five buffered lanes for full watches. Keep live tasks open until then.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## Watch the movement
 
 Read the overhand card aloud and demonstrate slowly with either hand. Set the free shoulder toward the paper. Take the hand up and back, then forward over the shoulder. A child facing squarely forward can turn before lifting the hand. For matching sides, change hands and find the opposite foot again. For an abrupt stop, trace the rest of the arc. Link the parts and watch every first release. A miss can show the whole movement.
@@ -31,7 +33,7 @@ With the other hand or a prosthesis the three cues stay the same, mirrored if ne
 
 For “Which foot steps?” the child points to the side that takes the weight. Mark a cue not yet agreed as open, with a date to watch. Offer a larger foam ball or a slower beach ball to anyone, and note it for the same choice on 179.
 
-Keep at least fifteen minutes brisk within individual limits. Use spot footwork between turns. Check breathing privately. Slow down after play. Warm up before stretching. Follow specialist, nurse and family guidance for grip, distance, larger targets, seated weight shifts, observation or rest. Stop for symptoms and follow school procedures.
+Keep at least fifteen minutes brisk within individual limits. Use spot footwork between turns. Check breathing privately. Slow down after play. Warm up before stretching. Follow specialist, nurse and family guidance for grip, distance, larger targets, seated weight shifts, observation or rest.
 
 ## Watch the decision
 

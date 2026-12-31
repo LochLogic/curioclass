@@ -27,7 +27,7 @@ I heard thunder at dismissal.
 
 **C | Cloud Steps** • Book by Vic Pine
 
-Warm air rises in a storm. The coach wrote separately about our gym storm. “I heard thunder at dismissal.”
+Warm air rises in a storm. The coach wrote this before seeing Bea’s log. “I heard thunder at the gym at dismissal.”
 
 **T | Gym Letter** by Tia Moon
 

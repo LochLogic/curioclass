@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Scale the batch to 500 units and read holding times from the supplied chart.
 
-For 125 portions list 3 L base and 750 g powder. Holding chart for this paper order: silver batch 39 min, amber 51 min. Pickup after 46 minutes. Identify usable lots.
+The 125-portion recipe uses 3 L base and 750 g powder. Two plans claim to make 500. Plan 1 lists 12 L base and 3 kg powder. Plan 2 lists 12 L base and 2.25 kg powder. Check each ingredient and correct the plan that fails. Holding chart for this paper order: silver batch 39 min, amber 51 min. Pickup after 46 minutes. Identify usable lots.
 
 Turn 5. Name a helpful condition. Try two learning methods on similar steps. Record effects and choose a next use.
 

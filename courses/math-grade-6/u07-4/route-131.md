@@ -9,13 +9,13 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Invented for practice. Use only your marked letter.
 
-Test equality for v ≥ 12.6.
+**R.** For x ≤ 5 the limit 5 fits. Fill its circle. **Try.** Test equality for v ≥ 12.6.
 
 _________________________________________________________
 
-Can a container hold -3 liters? Explain.
+**S.** A rope cannot be -5 meters long. Lengths start at zero. **Try.** Can a container hold -3 liters? Explain.
 
 _________________________________________________________
 

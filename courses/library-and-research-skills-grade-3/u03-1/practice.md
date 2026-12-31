@@ -25,7 +25,7 @@ Use the storm panels. Try only your marked move.
 
 1 • Ari heard it. Mina signed her story to tell what happened.
 
-2 • The clerk listened too. Clocks cannot test taste. Look below the cloud for the banner.
+2 • The clerk heard the storm too and wrote before seeing Ari’s log. Clocks cannot test taste. Look below the cloud for the banner.
 
 3 • Kit tells how warm air rises.
 

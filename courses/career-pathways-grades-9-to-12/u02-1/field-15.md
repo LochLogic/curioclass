@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Compare response rates and check truthfulness before choosing an ad.
 
-A drew 38 replies in 760 views. B drew 52 in 1300. A claims free pickup but charges $2. B lists that fee. Require an accurate offer.
+A drew 38 replies in 760 views, or 38 ÷ 760 × 100 = 5 per hundred. B drew 52 in 1300, or 4 per hundred. A claims free pickup but charges $2. B lists that fee. Require an accurate offer. Weigh the replies against the hidden charge. Choose which ad runs and rewrite any line that must change.
 
 Turn 6. Record the final action and its dated support.
 
@@ -32,5 +32,5 @@ Written cue __________ Correction and result __________
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • ad choice
-- [ ] M [ ] N • rates and claim check
+- [ ] M [ ] N • replies weighed against the claim
 - [ ] M [ ] N • course → training → credential

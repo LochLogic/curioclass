@@ -9,9 +9,9 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Invented for practice. Use only your marked letter.
 
-Plot (6, -3) using horizontal motion first.
+**I.** For (-4, 3) go four left first, then three up. **Try.** Plot (6, -3) using horizontal motion first.
 
 _________________________________________________________
 

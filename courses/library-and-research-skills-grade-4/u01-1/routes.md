@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-4
 unit: 1.1
 version: draft
 credit: Curio Class
-teacher_note: Give only this version. Open inside for searches.
+teacher_note: Give only this version. Fold back at the dashed line. Open it once (a) is written.
 ---
 # Paper wind wheels
 
@@ -20,17 +20,21 @@ Curio Class, 2026. Invented tests and readings.
 
 We tested paper wind wheels. The wheels had different blades and stands.
 
-**Catalog · wheel blades**   Blade Trials, page 7, a test table.
-
-**Results page · wheel blades**   Wheel Film, scene B, a filmed test in print.
-
-**Catalog · wheel stands**   Stand Sizes, page 2, height and loads.
-
 Which blades turned longer?
 
 (a) Write the words you will use for both searches.
 
 ___________________________________________________
+
+Open the fold after you write your words.
+
+## Inside fold
+
+**Catalog · wheel blades**   Blade Trials, page 7, a test table.
+
+**Results page · wheel blades**   Wheel Film, scene B, a filmed test in print.
+
+**Catalog · wheel stands**   Stand Sizes, page 2, height and loads.
 
 (b) Record each kind, title and location.
 
@@ -50,7 +54,7 @@ ___________________________________________________
 
 ___________________________________________________
 
-## Inside fold · Blade Trials · page 7
+**Blade Trials · page 7**
 
 | Blades | Started | Turned |
 | --- | --- | --- |

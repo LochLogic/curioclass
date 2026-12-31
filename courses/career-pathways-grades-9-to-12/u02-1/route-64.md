@@ -24,5 +24,5 @@ Job ______ Duty ______ Course ______ First credential ______ Measure and decisio
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • evening access decision
-- [ ] M [ ] N • unfinished hours as a percent of total hours
+- [ ] M [ ] N • finished hours checked against the percent cutoff
 - [ ] M [ ] N • course → training → credential

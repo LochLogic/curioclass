@@ -341,45 +341,45 @@ s02-X179 / Second field / order-197. Both methods checked the same files. A fals
 
 s02-X180 / Second field / order-198. Both methods checked the same files. A false alarm flags a correct entry. The team allows at most two false alarms and wants the most confirmed catches within that limit. Which method can you defend using both results?
 
-s02-X181 / Second field / order-079. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X181 / Second field / order-079. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X182 / Second field / order-080. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X182 / Second field / order-080. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X183 / Second field / order-081. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X183 / Second field / order-081. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X184 / Second field / order-082. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X184 / Second field / order-082. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X185 / Second field / order-083. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X185 / Second field / order-083. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X186 / Second field / order-084. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X186 / Second field / order-084. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X187 / Second field / order-085. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X187 / Second field / order-085. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X188 / Second field / order-086. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X188 / Second field / order-086. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X189 / Second field / order-087. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X189 / Second field / order-087. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X190 / Second field / order-088. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X190 / Second field / order-088. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X191 / Second field / order-089. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X191 / Second field / order-089. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X192 / Second field / order-090. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X192 / Second field / order-090. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X193 / Second field / order-091. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X193 / Second field / order-091. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X194 / Second field / order-092. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X194 / Second field / order-092. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X195 / Second field / order-093. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X195 / Second field / order-093. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X196 / Second field / order-094. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X196 / Second field / order-094. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X197 / Second field / order-095. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X197 / Second field / order-095. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X198 / Second field / order-096. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X198 / Second field / order-096. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X199 / Second field / order-097. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X199 / Second field / order-097. Which final action fits the remaining constraint? Support it from the order.
 
-s02-X200 / Second field / order-098. Which final action fits the remaining constraint? Support it from the field sheet.
+s02-X200 / Second field / order-098. Which final action fits the remaining constraint? Support it from the order.
 
 s02-Q172 / Second field / reading-01. How many more surveys did Hill complete than Park in the target year?
 
@@ -411,7 +411,7 @@ s02-Q185 / Second field / reading-14. What is the discounted order total?
 
 s02-Q186 / Second field / reading-15. What was A's advantage in visits per hundred views?
 
-s02-Q187 / Second field / reading-16. Complete the bottleneck entry from the target-year column. Slowest station ___. Seconds per piece ___.
+s02-Q187 / Second field / reading-16. Complete the bottleneck entry from the target-year column. Slowest station ___. Seconds per piece ___. Year ___.
 
 s02-Q188 / Second field / reading-17. What is the defect percentage?
 
