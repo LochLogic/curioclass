@@ -9,9 +9,9 @@ credit: Curio Class
 
 Team ____ Panel ____
 
-__________________________________________
+Use the box and lines in any way that helps your reader.
 
-__________________________________________
+{tall}
 
 __________________________________________
 
