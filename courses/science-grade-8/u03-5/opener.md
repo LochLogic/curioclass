@@ -36,31 +36,31 @@ Gravity pulls any two things that have mass toward each other, and it never push
 
 Use the three lanes, carts and block magnets from day 60, with unlike ends facing. The magnets are ceramic bars, about 5 by 2 by 1 centimeters. Take off the front sponges, and tape each block to the table.
 
-1. Make pads of sticky notes, each exactly 1 centimeter thick. Tape one over the end of the fixed magnet. It stays there, so the magnets can never touch.
+1. Make pads of sticky notes, each exactly 1 centimeter thick. Tape one over the end of the fixed magnet. It stays there, so the magnets never touch.
 2. More pads make the gap 2 or 3 centimeters. The gap goes from the end of one magnet to the end of the other. Pads go in while a student holds the cart 20 centimeters away.
 3. Tie 40 centimeters of string from the back of the cart to the force scale. This keeps its steel spring away from the magnets.
 4. Lay two sponges 15 centimeters behind the cart, with the string between them.
 
 Set the scale to zero, lying flat. The cart touches the pad. The puller pulls slowly and level, and the caller says the last number before the cart lets go.
 
-**What it should show.** About 1.5 newtons at 1 centimeter, 0.5 at 2, and 0.25 at 3. Rolling alone needs about 0.05 or less, and it is the same in every pull. These numbers come from a calculation, so try each lane the day before.
+**What it should show.** About 1.5 newtons at 1 centimeter, 0.5 at 2, and 0.25 at 3. Rolling alone needs about 0.05 or less, and it is the same in every pull. These are calculated, so try each lane the day before.
 
 | If | Then |
 |---|---|
 | 1 centimeter needs more than 2 newtons | Every lane uses 2, 3 and 4 centimeters. On day 69 the guess is at 2.5. |
 | 3 centimeters needs less than 0.15 newton | Every lane uses half pads: 0.5, 1 and 1.5 centimeters. On day 69 the guess is at 0.75, with a quarter pad. On day 70 the gap is 1 centimeter. |
 | A lane’s first drop is not the bigger one | The group keeps its numbers and says so. It reads the pattern from the printed force record or another lane. |
-| A pull jerks, or the cart slips early | Pull again, and write both readings. After two tries, use the next lane’s reading, and say so. |
+| A pull jerks, or the cart slips early | Pull again, and write both readings. After two tries, use the next lane’s reading. |
 
 ## The two carts, day 70
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 176" width="470" role="img" aria-label="Two carts. One has one magnet with a small rice bag on it. The other has two magnets, one on top of the other, with card between them and N ends the same way." font-family="Helvetica" font-size="14" fill="#111"><line x1="0" y1="140" x2="620" y2="140" stroke="#111" stroke-width="2"/><rect x="20" y="60" width="130" height="20" fill="#ddd" stroke="#111" stroke-width="1.5"/><text x="32" y="75.0" text-anchor="middle">S</text><text x="138" y="75.0" text-anchor="middle">N</text><rect x="28" y="80" width="114" height="40" fill="#fff" stroke="#111"/><circle cx="50" cy="130" r="10" fill="#fff" stroke="#111"/><circle cx="120" cy="130" r="10" fill="#fff" stroke="#111"/><rect x="50" y="36" width="70" height="24" rx="8" fill="#fff" stroke="#111"/><text x="85" y="53" text-anchor="middle">rice bag</text><rect x="340" y="60" width="130" height="20" fill="#ddd" stroke="#111" stroke-width="1.5"/><text x="352" y="75.0" text-anchor="middle">S</text><text x="458" y="75.0" text-anchor="middle">N</text><rect x="348" y="80" width="114" height="40" fill="#fff" stroke="#111"/><circle cx="370" cy="130" r="10" fill="#fff" stroke="#111"/><circle cx="440" cy="130" r="10" fill="#fff" stroke="#111"/><rect x="340" y="54" width="130" height="6" fill="#fff" stroke="#111"/><rect x="340" y="34" width="130" height="20" fill="#ddd" stroke="#111" stroke-width="1.5"/><text x="352" y="49.0" text-anchor="middle">S</text><text x="458" y="49.0" text-anchor="middle">N</text><text x="85" y="168" text-anchor="middle">one magnet</text><text x="405" y="168" text-anchor="middle">two magnets</text><text x="480" y="50" text-anchor="start">card between them</text><text x="480" y="76" text-anchor="start">magnet level with the</text><text x="480" y="92" text-anchor="start">fixed one</text><line x1="476" y1="57" x2="452" y2="57" stroke="#111" stroke-dasharray="2 2"/></svg>
 
-One cart has one magnet and a rice bag of one magnet’s mass. The other has two, with card between and N ends the same way. They push apart, so only you tape them, right around the cart. The lower magnet stays level with the fixed one. If two magnets need more than 2 newtons at 2 centimeters, set both lanes at 3. This uses five magnets, and one is free.
+One cart has one magnet and a rice bag of one magnet’s mass. The other has two, with card between and N ends the same way. They push apart, so only you tape them, around the cart. The lower magnet stays level with the fixed one. If two magnets need more than 2 newtons at 2 centimeters, set both lanes at 3. This uses five magnets, and one is free.
 
 ## A student who was absent
 
-**On day 66.** On day 67 the student does both assessment items on a clean day 66 page, from the bell, for 20 and 15 minutes. The records and the folder stay with you. Best is the library or another room, before any page goes back. With none, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68, with item 1’s answer sheet. A student who comes back later does the same on that day. That paper goes back the next day, and one from day 72 on day 74.
+**On day 66.** On day 67 the student does both assessment items on a clean day 66 page, from the bell, for 20 and 15 minutes. The records and the folder stay with you. Best is another room, before any page goes back. With none, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68, with item 1’s answer sheet. A student who comes back later does the same that day. That paper goes back the next day, or on day 74 from day 72.
 
 **On days 64 and 65.** On day 67 the student writes boxes 1, 3 and 4 of “My electric test” in ten minutes, from the readings of day 66. Score it that night. A student who missed days 64 to 66 has no readings. The test stays “not finished,” not zero.
 
@@ -75,7 +75,7 @@ One cart has one magnet and a rice bag of one magnet’s mass. The other has two
 
 ## Safety
 
-Read the magnet rule aloud on days 67 to 70: “Magnets stay at least 15 centimeters from any medical device in or on the body, and away from phones and cards.” Never ask who has a medical device. Anyone may use the printed force record at a table two meters away, with no reason given. Lanes stay 1 meter apart. Count six magnets out and in. Everyone wears goggles while magnets are out on days 68 to 70. On day 67 only you do. Books stay over a mat and never go above 40 centimeters.
+Read this aloud on days 67 to 70: “Magnets stay at least 15 centimeters from any medical device in or on the body, and away from phones and cards.” Never ask who has a medical device. Anyone may use the printed force record two meters away, with no reason given. Lanes stay 1 meter apart. Count magnets out and in. Everyone wears goggles while magnets are out on days 68 to 70. On day 67 only you do. For a rice allergy or a missing answer, fill day 70’s small bag with sand, never washers, which magnets pull. Books stay over a mat and never go above 40 centimeters.
 
 ## After class
 
@@ -83,4 +83,4 @@ Mark item 2 on day 67. On days 68, 69, 70 and 72, sort the exit tickets into thr
 
 ## A room with nothing
 
-The printed force record carries days 68 to 70 and day 72’s readings. Its readings are invented, so they are weaker evidence.
+The printed force record carries days 68 to 70 and day 72’s readings. Its readings are invented, so are weaker evidence.

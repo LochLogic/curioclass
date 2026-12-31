@@ -35,7 +35,7 @@ Students will want to know who is right about the phones. Do not settle it in th
 Make six cart kits before the unit starts. Allow about an hour the first time, because the ramps are folded and the bags are filled and taped once for the whole unit. Each kit serves a group of five.
 
 - Two toy carts that roll freely, each with a flat top that holds a rice bag. They can be any matching carts about 10 to 20 centimeters long.
-- Two rice bags. Put 0.5 kilogram of rice in each bag, close it, and tape every edge.
+- Two rice bags. Put 0.5 kilogram of rice in each bag, close it, and tape every edge. Check for a rice allergy first (see Safety).
 - One ramp. Use a strip of stiff cardboard 1.5 meters long, and fold up both long edges so that a cart stays in. Put a tape mark one meter up from the foot.
 - Three matching books, each about 3 centimeters thick.
 - A ruler with 1 millimeter steps, a meter tape, a stopwatch and masking tape.
@@ -56,7 +56,9 @@ Lay the ramp on the floor. Rest its top end on two books, about 6 centimeters hi
 
 Everyone near a lane wears goggles from before the first roll until clean-up is done. One student lets the cart go from the tape mark, and nobody pushes or throws a cart. The other four stay behind the side tape, with hands and faces out of the lane. A group stops at once if a rice bag comes loose, if a cart leaves the lane, or if you say "Stop."
 
-If a cart leaves the lane, the group rolls it once more. If it leaves again, the group uses the printed bump record for that bump. Say aloud that this record is invented for practice.
+**Before any rice bag comes out.** The family note asks about allergies. By the end of day 4, read the answers and check school records privately, with the school nurse if you have one. If any student has a rice allergy, or an answer is still missing, fill every bag with 0.5 kilogram of metal washers in place of rice. If you cannot, the class uses the printed records. Never ask about an allergy in front of others. Keep the answers for units 2 and 3, and ask again about any new student.
+
+If a cart leaves the lane or a bag comes loose, stop. Secure the cart and the bag, and check the wheels, the ramp and that the lane is clear. If all is well, the group rolls once more. If it leaves again, the group uses the printed bump record for that bump. Say aloud that this record is invented for practice.
 
 No student is asked about an accident or a broken phone of their own. If someone starts to tell one, thank them and point back to the two phones in the drawing.
 
