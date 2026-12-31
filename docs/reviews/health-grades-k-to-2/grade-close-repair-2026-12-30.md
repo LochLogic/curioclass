@@ -47,7 +47,16 @@ s07-P36-5, s14-P73-2 and s14-P73-6. sC-P68-23b and sC-P68-27b have a changed pat
 
 ## Left for later
 
-- Day 6, P6-3: the example on the board may be copied. A cure needs a new question.
 - Day 81: the print line is long.
 - Scope or plan notes for the layer above: the unit 17 notice date on the twice-weekly path, and the student-days word cap in DEFAULTS against the one in kit 21.
 - Day 18, "On your own: care": the turn-time check fails, as it did before this repair.
+
+## Second round, after the two fresh samples
+
+**Firm, day 40.** Reading the questions had no time of its own. Each round now has up to four questions, one minute to model and one to read. Sections 6.1 and 7.1 agree. The same split went to day 52 and day 56 and to sections 8.1, 9.1, 10.1 and 11.1. Days 13 and 28 read only the questions for flagged steps.
+
+**Soft, fixed.** Day 6 (new drawing question), day 9 (exit minutes), day 17 (drawing work, seats, three minutes together and seven with partners), days 25, 26, 51 and 52 (hotline number), day 26 (return in the paper routine, retries that week), day 30 (new request to show), day 47 (directions moved to the pairs, marking order), day 49 (marking order, feedback between prompts), day 68 (what to skip), day 70 (loose symbols), day 73 (next child ready), day 78 (sheet named by its title).
+
+**Practice questions changed.** s02-P6-3 and s06-P30-6. No check question, key or student page of a check question changed.
+
+**Left.** Day 78 asks one scored part with the chart open; closing it would change the task. Day 56's review round and exit both use a yard scene. The long print lines on several pages.
