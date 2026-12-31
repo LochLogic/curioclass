@@ -17,6 +17,8 @@ Set five places on secure mats, fixed carpet or dry even grass. Check mats for w
 
 Follow individual, nurse and family plans. Give each child needing support a wall place or stable braced chair. Offer seated shapes, a smaller reach, water or rest. Put a foot down on a wobble. A child resting may watch or signal. Leave the movement blank. Keep groups and feedback private. Describe the action without comparing bodies.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## What to watch
 
 Let the shape settle before counting. “Eyes on a spot, stand tall, hold still.” A steady outline can hide a change in support. Look for a foot returning early (A), a different base or hovering palms (B) and arms drifting (J). Lower the lift or rebuild the base. After release have children trace actual contacts on themselves. A child may notice hands but miss feet (G).

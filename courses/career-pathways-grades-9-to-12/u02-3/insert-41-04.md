@@ -13,9 +13,9 @@ Curio Class, 2026, invented for practice.
 
 Folder number __________
 
-Station times in seconds (2025 / 2026): fold 42 / 34, check 31 / 38. Target year 2026.
+Station times in seconds (2025 / 2026): fold 42 / 34, check 31 / 38. Target year 2026. Write the year with your answer.
 
-Independent field / reading-16. Complete the bottleneck entry from the target-year column. Slowest station ___. Seconds per piece ___.
+Independent field / reading-16. Complete the bottleneck entry from the target-year column. Slowest station ___. Seconds per piece ___. Year ___.
 
 Seven of 56 measured parts fall outside the given tolerance.
 

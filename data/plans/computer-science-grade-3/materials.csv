@@ -7,13 +7,13 @@ teacher screen,2,2,teacher cabinet,room,Optional teacher search.,no
 exit slips,1,1 2 3 4 5,private folder,student,Issue separately on days 1 to 4. Return next meeting.,no
 click panels,1,1,private folder,student,Cover results.,no
 relay panels,2,2,private folder,student,Use scrap for the message.,no
-profile panels,3,3,private folder,student,Paper only.,no
+profile panels,3,3,private folder,student,Paper only. Keep the locked level covered until solo practice. Give immediate private feedback.,no
 view panels,4,4,private folder,student,Cover the worked chart.,no
 assessment,5,5 6,private folder,student,Return before scoring.,no
 check pictures,5,5 6,private folder,student,Keep with original assessment.,no
 sort key,5,5,private folder,student,Withhold until finished.,no
-station sheet,6,6,private folder,student,Fold into four panels.,no
-fresh panels,6,6 7,private folder,student,Return privately in folders.,no
+station sheet,6,6,private folder,student,Fold into four panels. Leave the link instruction blank until the child tries it.,no
+fresh panels,6,6 7,private folder,student,Read the gap direction with the map. Return privately in folders.,no
 desk kit,7,7 8 9 10 11 12,private folder,pair,"Large paper tokens, pencils, blank cards, covers and textured strips.",no
 path slips,7,7 8 9 10 11,private folder,student,Half slips. Return next meeting.,no
 path record,7,7 8 9 10 11 12,teacher cabinet,room,Keep the code list separate.,no
@@ -42,7 +42,7 @@ fault strips,19,19,private folder,student,Include the blank trace grid.,no
 solo sets,20,20 21 22 23 24 25,private folder,student,Selected copies of returned student cards. Keep later sets separate.,no
 program packet,20,20 21,private folder,student,Fresh sitting and saved solo work. Return privately.,no
 repair cards,21,21,desk tray,pair,Practice only. Collect before retry.,no
-retry panels,21,21 22,private folder,student,Issue only the assigned new panel. Return privately.,no
+retry panels,21,21 22,private folder,student,Cut crate and window strips apart. Give only the assigned panel. Return privately.,no
 draft listings,16,16,private folder,pair,Print each saved draft before class. On paper use the joined build.,no
 bean log,22,22 23,private folder,student,Pair Log with Evidence. Use A to D together and retain Log for the separate day 23 checks.,no
 field slips,22,22 23,private folder,student,Print Evidence on the back of Log. Supply E to H observations for independent use. Teacher keeps both day 23 corrections separately.,no
@@ -57,7 +57,7 @@ sorter panels,25,25,private folder,student,Print Sorter and Guesses back to back
 guess strips,25,25,private folder,student,"Back Training set with Same test twice. Mark separate delivery, return and choice tasks. Provide private additions and label covers for both early groups.",no
 day 25 papers,25,25 26 27,private folder,student,Return artifact and exit together next opening. Close before the sitting.,no
 data kit,22,22 23 24 25,desk,student,"Pencil, paper board, counters, covers, private folder, notebook and opaque return pocket. Five table copies of the sorter. Without copies hand-draw separate covered additions and keys for early trials.",no
-check kit,26,26 27,private folder,student,"Pencil, paper board, notebook, scrap sheet, cover, clip and coded folder. Keep the private record apart. On day 27 include eight counters and the old test drawing.",no
+check kit,26,26 27,private folder,student,"Pencil, board, notebook, scrap, covers, clip and coded folder. Keep records separate. On day 27 include eight counters, the old test drawing and any coded build result in its own closed pocket.",no
 year-end sheet,26,26 27,private folder,student,Two sides with six tasks. Return with the source sheet in the same folder.,no
 source sheet,26,26 27,private folder,student,Flag inventory backed by Car runs. Keep coded with the responses.,no
 fresh forms,27,27 28,private folder,student,Both sides of the student page. Use covers and assign only missed tasks. Return the coded paper next opening.,no

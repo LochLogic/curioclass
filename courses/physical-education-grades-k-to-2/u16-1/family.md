@@ -13,8 +13,12 @@ For an optional break, march together in a clear, dry space. Fix paper to a wall
 
 If a child shares a worry, listen and get help from another trusted adult. In the US, call 1-800-422-4453 for guidance about child abuse or 988 for emotional crisis support.
 
+Stop if your child is hurt, dizzy or breathless, and follow your child's health plan. Call 911 or your local emergency number at once if your child struggles to breathe.
+
 ## Español
 
-Si quieren hacer una pausa, marchen juntos en un espacio seco y despejado. Fijen un papel en una pared lejos de vidrios y puertas. Por turnos, lancen suavemente un calcetín enrollado por encima del hombro desde un punto fijo. Los demás esperan detrás de la línea. Desde allí, un adulto espera a que terminen todos los lanzamientos y da la señal para ir caminando a recoger los calcetines. Inviten a su hija o hijo a elegir una meta pequeña y mostrar cómo comprobó si la alcanzó. No hay que entregar nada.
+Para una pausa opcional, marchen juntos en un espacio seco y despejado. Fijen un papel en una pared lejos de vidrios y puertas. Por turnos, lancen suavemente un calcetín enrollado por encima del hombro desde un punto fijo. Los demás esperan detrás de la línea. Desde allí, un adulto da la señal de caminar a recoger los calcetines cuando terminan todos los lanzamientos. Inviten a su hija o hijo a elegir una meta pequeña y mostrar cómo comprobó si la alcanzó. No hay que entregar nada.
 
-Si un menor les cuenta algo que le preocupa, escuchen y busquen ayuda de otro adulto de confianza. En EE. UU., llamen al 1-800-422-4453 para orientación sobre maltrato infantil o al 988 para apoyo en una crisis emocional.
+Si un menor cuenta una preocupación, escuchen y busquen ayuda de otro adulto de confianza. En EE. UU., llamen al 1-800-422-4453 para orientación sobre maltrato infantil o al 988 para apoyo emocional en crisis.
+
+Paren si su niña o niño se lastima, se marea o se queda sin aliento, y sigan su plan de salud. Llamen de inmediato al 911 si le cuesta respirar.

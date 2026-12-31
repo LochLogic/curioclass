@@ -11,7 +11,9 @@ Ask, “What does my heart do when I play hard, and how do my feet and a paddle 
 
 ## Before class
 
-Walk the layout in lanes.md. Prepare six groups of five privately. Watch each first try. Follow specialist, nurse and family limits. Offer seated movement, a sounding ball, a closer start, an adapted grip or rest. Give a tactile tour. Watch postponed actions when cleared. Stop for pain, dizziness or breathing trouble and follow the school response plan.
+Walk the layout in lanes.md. Prepare six groups of five privately. Watch each first try. Follow specialist, nurse and family limits. Offer seated movement, a sounding ball, a closer start, an adapted grip or rest. Give a tactile tour. Watch postponed actions when cleared.
+
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
 
 ## Listen for two different times
 

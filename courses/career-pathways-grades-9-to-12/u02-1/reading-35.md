@@ -11,4 +11,4 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Two site drawings (2025 / 2026) give horizontal run in feet: east 36 / 39, west 42 / 45. The 2026 west entrance rises 3 feet.
+Two site drawings (2025 / 2026) give horizontal run in feet: east 36 / 39, west 42 / 45. The 2026 west entrance rises 3 feet. Write the year with your answer.

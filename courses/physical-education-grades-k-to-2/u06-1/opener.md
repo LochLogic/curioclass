@@ -15,7 +15,9 @@ Check shoes, equipment and dry, level ground. Leave an arm’s length all around
 
 Face all ball lanes the same way. One soft rebound ball per pair. Keep the partner moving beyond the lane. Stop everyone for a stray. Release for collection together. Carry with two hands. Without balls, mime. In a small room change tasks at individual spots or use one short walking lane. Step tap on hard floors. Move if clearance fails.
 
-Stay on dry land. Move indoors for wet grass or unsafe weather. Offer water and shade breaks in warmth. Stop for pain, dizziness or trouble breathing and follow school procedures. Follow nurse and family directions. Shorten travel or use seated arm motion. Offer cue watching during prescribed rest and leave movement evidence open.
+Stay on dry land. Move indoors for wet grass or unsafe weather. Offer water and shade breaks in warmth. Follow nurse and family directions. Shorten travel or use seated arm motion. Offer cue watching during prescribed rest and leave movement evidence open.
+
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
 
 ## What a face can tell us
 

@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Folder number __________
 
-Class check totals (2025 / 2026): before instruction 4 / 7, after instruction 9 / 15 correct. Each year used the same group before and after. Target year 2026.
+Class check totals (2025 / 2026): before instruction 4 / 7, after instruction 9 / 15 correct. Each year used the same group before and after. Target year 2026. Write the year with your answer.
 
 First field / reading-37. How many additional correct responses followed the target-year lesson?  __________________________
 

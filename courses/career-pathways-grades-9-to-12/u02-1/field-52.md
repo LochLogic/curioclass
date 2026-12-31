@@ -13,9 +13,9 @@ Curio Class, 2026, invented for practice.
 
 Schedule invented clinic staff by hourly volume and each role's scope of practice.
 
-Early/late hourly bookings 22/31. Each clerk handles 12 bookings or each aide escorts 16 clients. Everyone needs both. Assign seven workers per hour within role limits.
+Early/late hourly bookings 22/31. Two clerks and two aides cover the early hour. Three clerks and two aides cover the late hour. Three clerks and four aides are on duty. One clerk and two aides each need one hour of training. Choose the hours. Keep both duties covered within role limits.
 
-Model • If one driver takes 6 passengers, 14 riders need 3 drivers since two carry only 12. Now cover two duties separately as demand changes. Cover this example.
+Model • Noon needs two drivers and one o’clock needs one. Two drivers work both hours, so a driver’s break fits only at one. A mechanic cannot drive in that place. Now place the training hours. Cover this example.
 
 Turn 1. Explain why accuracy matters.
 
@@ -34,5 +34,5 @@ Written cue __________ Correction and result __________
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • shift assignments
-- [ ] M [ ] N • role limits and hourly demand
+- [ ] M [ ] N • both roles covered each hour
 - [ ] M [ ] N • course → training → credential

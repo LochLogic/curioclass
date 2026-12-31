@@ -17,7 +17,7 @@ Curio Class, 2026, invented for practice.
 
 **19** A check is due at 917 hours. The meter reads 888, leaving 917 − 888 = 29 hours. A warning flag has its own priority rule.
 
-**25** For 145 servings from a 29-serving recipe, multiply every ingredient by 145 ÷ 29 = 5. A batch with a 43-minute limit is still within it at 41 minutes.
+**25** A plan claims five times a recipe. Flour goes from 29 g to 145 g, and 29 × 5 = 145, so it matches. Salt goes from 11 g to 44 g, only four times. Correct the salt to 55 g. A batch with a 43-minute limit is still within it at 41 minutes.
 
 **31** A 90-second clip opens with 29 seconds of music. That leaves 61 seconds for other shots. A camera note marked “permission pending” gives no permission to show a face.
 
@@ -37,4 +37,4 @@ Curio Class, 2026, invented for practice.
 
 **deeper-66** A morning desk has 29 spaces and 27 bookings. Moving a space to noon leaves 28 morning spaces. Check both windows. The daily total stays fixed.
 
-**route-66** A $493 fee at $29 per paid hour represents $493 ÷ $29 = 17 hours of gross pay. Keep paid hours separate from class time.
+**route-66** Fifteen paid hours at $29 bring 15 × $29 = $435 before deductions. That is $58 short of a $493 fee. Keep paid hours separate from class time.

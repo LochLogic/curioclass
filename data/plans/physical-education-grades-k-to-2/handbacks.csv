@@ -210,7 +210,7 @@ from_day,to_day,what,where,minutes,error,note
 103,104,s10-X103a s10-X103b,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. If 104 drops return on 105 or 106.
 104,105,s10-X104a s10-X104b s10-X104c,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. If 105 drops return on 106.
 105,106,s10-X105,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. The marked sketch waits behind the lane end for On your own.
-105,106,s10-P105-1,On your own,1,,In the first minute each child opens the marked sketch and takes one toss with that change. Skip if 105 drops.
+105,106,s10-P105-1,On your own,1,,"In the first minute each child opens the marked sketch and takes one toss with that change. In one lane rehearse then, and toss in the four story minutes, 16 seconds a pair. Skip if 105 drops."
 106,107,s10-X106,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry in the next practice runs. 
 107,108,s10-X107a s10-X107b,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry across the four runs. If 108 drops return on 109.
 108,109,s10-X108a s10-X108b s10-X108d s10-X108e,Warm-up,5,,One shared priority repair. Everyone retries in one-minute runs. The six noted children get a private cue and watched retry across the four runs. 

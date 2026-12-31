@@ -11,7 +11,7 @@ Name __________________________   Date __________
 
 Invented for practice. Use only the marked prompt.
 
-Measure from -11 to 6.
+How long is a side running from -11 to 6?
 
 _________________________________________________________
 
@@ -19,7 +19,7 @@ Mark (7, -6).
 
 _________________________________________________________
 
-Trace the boundary of a 2 by 9 rectangle. Find its length.
+A rectangle is two units wide and nine units long. How long is its boundary?
 
 _________________________________________________________
 

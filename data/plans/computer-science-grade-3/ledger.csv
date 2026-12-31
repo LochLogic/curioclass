@@ -209,6 +209,7 @@ computer-science-grade-3,u02-1,10,case,garden visitors,Day 10. Only the ramp avo
 computer-science-grade-3,u02-1,10,case,art room doors,E10 only. Compare door count with width for two carriers.,written,
 computer-science-grade-3,u02-1,10,text,station change,Day 10. Original two-sentence read-aloud in unit field 2 about the switch from line to slots.,written,
 computer-science-grade-3,u02-1,8,investigation,two starting hands,Day 8. Change a game move and check both starts against predictions.,written,
+computer-science-grade-3,u02-1,8,case,van boxes,"Day 8 repair. Roll a heavy box or carry a light one, then shut the van.",written,
 computer-science-grade-3,u02-1,9,investigation,coded card exchange,Day 9. Test another design and repair the returned set. Keep it for day 15.,written,
 computer-science-grade-3,u02-1,10,investigation,two-rule charts,"Day 10. Keep the players fixed across two schedules, then trace routes for the same travelers.",written,
 computer-science-grade-3,u03-1,13,term,event,review of computer-science-grade-2 u03-1 [event]. The happening that releases a waiting program.; review of computer-science-grade-2 u03-1,written,yes
@@ -351,7 +352,8 @@ computer-science-grade-3,u03-1,21,case,Done sign,R2 possible suggestion only. Ch
 computer-science-grade-3,u03-1,21,case,seed pump,R3 only. Without switching on the pump the seeds stay dry.,written,
 computer-science-grade-3,u03-1,21,case,gem points,"R4 only. Trace 7, 7, 11 and keep gem apart from gems.",written,
 computer-science-grade-3,u03-1,21,case,crate labels,R5 only. Test for narrow to send wide right and narrow left.,written,
-computer-science-grade-3,u03-1,21,case,extra stamps,R5 only. The third stamp exceeds the target of two.,written,
+computer-science-grade-3,u03-1,21,case,window flashes,R5 only. The fifth flash is the first extra when four are needed.,written,
+computer-science-grade-3,u03-1,21,case,two gates,"Day 21 children with no miss. Test circle then square, then reverse.",written,
 computer-science-grade-3,u04-1,22,term,data,review of computer-science-grade-1 u04-1 [data]. Things we find out and keep for our question. Follow the bean observations.; review of computer-science-grade-1 u04-1,written,yes
 computer-science-grade-3,u04-1,24,term,collect,review of computer-science-grade-1 u04-1 [collect]. Gather clues for a question. Check where the replies came from.; review of computer-science-grade-1 u04-1,written,no
 computer-science-grade-3,u04-1,23,term,record,review of computer-science-grade-1 u04-1 [record]. Save what you found in marks or a picture. Use the weather rows.; review of computer-science-grade-1 u04-1,written,no
@@ -562,7 +564,7 @@ computer-science-grade-3,u05-1,30,case,paper route and route finder,Invented rou
 computer-science-grade-3,u05-1,30,case,spoken request and typing,Preserve another way to ask when speech alone would restrict choice.,written,
 computer-science-grade-3,u05-1,30,case,field games storm,E30 forecast scene only.,written,
 computer-science-grade-3,u05-1,30,case,hall invitation,E30 route scene only.,written,
-computer-science-grade-3,u05-1,30,case,baker with flour on both hands,E30 final claim. Support the hands-free need with the dated account of spoken requests.,written,
+computer-science-grade-3,u05-1,30,case,baker with flour on both hands,E30 final claim. Name the problem and support a voice tool with the dated account of spoken requests.,written,
 computer-science-grade-3,u05-1,31,case,hearing and fair poster,"Day 31 item 1 only. Two worker matches, an explained use and a separately checked backup.",written,
 computer-science-grade-3,u05-1,31,case,library self-service timeline,Day 31 item 2 only. Compare the borrower with the desk worker over three dates.,written,
 computer-science-grade-3,u05-1,31,case,bird feeder camera,Day 31 item 3 only. Infer a need from unattended capture.,written,
@@ -583,6 +585,7 @@ computer-science-grade-3,u01-1,2,case,Replay,Insert the player instruction befor
 computer-science-grade-3,u01-1,2,skill,explain a disputed link,Retrace a link through the router and explain the join.,written,
 computer-science-grade-3,u01-1,3,case,recipe and note,Contrast reading with contacting the cook or calling a friend.,written,
 computer-science-grade-3,u01-1,3,skill,mask identifying clues,Keep a useful tip while protecting other players.,written,
+computer-science-grade-3,u01-1,3,case,locked level,Day 3 solo. Refuse a request for a school name and get adult help.,written,
 computer-science-grade-3,u01-1,4,case,Blue Pier,Cover the face and check the sign and possible readers.,written,
 computer-science-grade-3,u01-1,4,skill,weigh two map views,Connect a protective step to a benefit and a possible harm.,written,
 computer-science-grade-3,u01-1,6,case,tap a link,Separate the glass and browser and restore the missing instruction.,written,
@@ -614,7 +617,9 @@ computer-science-grade-3,u03-1,14,skill,g3-make-improve,Change one block and com
 computer-science-grade-3,u03-1,15,skill,g3-make-improve,Translate a complete student plan and credit both jobs.,written,
 computer-science-grade-3,u03-1,16,skill,g3-make-improve,"Give kind advice, apply a suggestion and test its effect.",written,
 computer-science-grade-3,u03-1,17,skill,g3-read-code,Connect an action to the program goal by tracing without it.,written,
+computer-science-grade-3,u03-1,17,case,bigger sign,"Day 17 repair. Match a request for size, not color.",written,
 computer-science-grade-3,u03-1,18,skill,g3-variable-trace,"Name the variable and trace every value, including unchanged steps.",written,
+computer-science-grade-3,u03-1,18,case,cat at the sliding door,Day 18 repair. Explain how sliding the door helps.,written,
 computer-science-grade-3,u03-1,19,skill,g3-debug-combo,"Locate one fault, change its cause and test both paths.",written,
 computer-science-grade-3,u03-1,20,none,independent assessment for unit 3,No new instruction.,written,
 computer-science-grade-3,u04-1,22,skill,g3-check-data,A filled cell can disagree with the original observation.,written,

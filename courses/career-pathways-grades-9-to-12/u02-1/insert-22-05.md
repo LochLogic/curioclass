@@ -21,7 +21,7 @@ For 4 rows of greens, receipts are $232 and costs $104.
 
 First field / reading-22. What is profit per row?  __________________________
 
-Sensor readings, same time and zone (2025 / 2026): North 28% / 21%, South 24% / 26%. Target year 2026.
+Sensor readings, same time and zone (2025 / 2026): North 28% / 21%, South 24% / 26%. Target year 2026. Write the year with your answer.
 
 First field / reading-23. How far apart are the target-year zone readings in percentage points?  __________________________
 

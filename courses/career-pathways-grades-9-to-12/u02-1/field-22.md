@@ -11,9 +11,9 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Choose which crop to expand using profit per row.
+Choose which crop to expand using profit per row and risk.
 
-Barley brings $561 on three rows with $93 cost per row. Beans bring $949 on five with $109 cost per row. Compare after costs for one additional row.
+Barley brings $561 on three rows, or $187 a row. Less $93 cost, it leaves $94 a row. Beans leave $80 a row. In the wet 2025 season barley lost $41 a row and beans still left $52. There is room for one additional row. Compare both seasons and choose a crop for an owner who cannot afford a loss.
 
 Turn 2. Report what happened, what it means and what to do.
 
@@ -32,5 +32,5 @@ Written cue __________ Correction and result __________
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • expansion choice
-- [ ] M [ ] N • profit per row
+- [ ] M [ ] N • results in both seasons
 - [ ] M [ ] N • course → training → credential

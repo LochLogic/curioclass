@@ -13,7 +13,7 @@ Invented for practice.
 
 A pale, wispy layer appeared where the liquids met.
 
-| Table | Observation at the same time |
+| Table | Observation two minutes after the liquids met |
 | --- | --- |
 | North | Fine pale threads |
 | East | A faint pale band |

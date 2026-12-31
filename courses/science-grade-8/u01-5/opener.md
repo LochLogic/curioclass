@@ -9,7 +9,7 @@ credit: ours
 
 ## How the days run
 
-On day 23 students read a record of four lamp packages and join good parts of two of them in a small mock-up. On day 24 they join two class cushions on paper, and then see how the joined cushions did. Day 25 is the end-of-unit assessment. On day 26 students mend one mistake, improve their design and answer two questions that get you ready for unit 2.
+On day 23 students read a record of four lamp packages and join good parts of two of them in a small mock-up. On day 24 they join two class cushions on paper, and then see how the joined cushions did. Their retest note is collected with the page. Day 25 is the end-of-unit assessment. On day 26 students mend one mistake, improve their design and answer two questions that get you ready for unit 2.
 
 ## What to know before you teach
 
@@ -46,7 +46,7 @@ Every day needs the student page. Add these:
 
 ## Safety
 
-Only the teacher cuts, and only the teacher rolls the cart on day 24. Wear goggles until everything is put away. Students stay seated at least two meters back. Nobody tests a phone, an egg, glass or a part of the body.
+Only the teacher cuts, and only the teacher rolls the cart on day 24. Wear goggles until everything is put away. Students stay seated at least two meters back. If a bag comes loose or the cart leaves the lane, stop, secure both and check that the lane is clear, or go on with the table alone. The bag filling follows the allergy answers from day 4. Nobody tests a phone, an egg, glass or a part of the body.
 
 ## A room with nothing
 

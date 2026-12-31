@@ -13,9 +13,9 @@ Curio Class, 2026, invented for practice.
 
 Back-plan sowing from a sale date. Use tray yield, cost and a dated guide to defend the sale plan.
 
-2026 guide: sow four weeks before sale on October 28. Expect 32 sprouts per tray less three losses. Trays cost $13 each. Supply 111 plants within $55.
+2026 guide: sow four weeks before sale on October 28. Expect 32 sprouts per tray less three losses. Trays cost $13 each. Supply 111 plants within $55. Compare an order of three trays with an order of four.
 
-Model • For a two-week crop due July 29, count back 14 days to July 15. Now include losses and defend the number of trays within budget. Cover this example.
+Model • For a two-week crop due July 29, count back 14 days to July 15. Now include losses, test both orders and defend one. Cover this example.
 
 Turn 1. Explain why accuracy matters.
 

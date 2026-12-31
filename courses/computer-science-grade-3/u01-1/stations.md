@@ -11,11 +11,13 @@ Invented for practice. Fold to show one station at a time.
 
 ## Devices
 
-A finger taps a link on glass. The glass alone cannot open a page.
+Glass is hardware. A player is software.
 
-Glass = hardware. Browser = software. The browser tells the device to display the page.
+Play → The player tells the device to start the sound. → Sound starts.
 
-Cover the middle step. Restore it on scrap. Try another link.
+Tap a link on glass → _______________________ → A page opens.
+
+Restore the missing instruction. Try another link.
 
 ## Networks
 

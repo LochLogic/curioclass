@@ -31,9 +31,10 @@ from_day,to_day,what,where,minutes,error,note
 22,23,s01-P22-3,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
 22,24,s01-E4,Warm-up,6,G,"Each student mends the starred lines and hands the page in. A right ranking is read aloud in the Launch, after the page is collected."
 22,32,s01-E4 score,Warm-up,0,,The day 22 judgment goes back with a score. It was scored after class on day 31.
-23,24,s01-X23,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip. The teacher stops beside each student who kept one design (error H) in the same Warm-up."
-24,25,s01-X24,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip."
+23,24,s01-X23,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip. If more than a third kept one design (error H), everyone writes a feature of the second holder in the first minute of the mending time. If fewer, the teacher stops beside each one, ten at most."
+24,25,s01-X24,Warm-up,1,H,"A right answer is read aloud, with the reason that makes the test fair, and students mend their own slip."
 24,25,s01-E5,Warm-up,4,H,Each student mends the starred lines and hands the page in.
+24,25,s01-P24-1 s01-P24-2 s01-P24-3 s01-P24-4,Warm-up,0,,"The retest note goes back clipped to the joined cushion page, and is collected with it. It is read with part (d) of s01-E5 when that is scored after class on day 31."
 24,25,s01-E1d,Warm-up,4,A,Each student mends the starred lines and hands the page in.
 24,32,s01-E5 score,Warm-up,0,,The day 24 joined cushion goes back with a score. It was scored after class on day 31.
 25,26,s01-E1,On your own,3,A,The paper goes back with one letter and one item number on it. Each student writes a better answer to one item on a new sheet. A right answer is read aloud in Partners.
@@ -229,7 +230,7 @@ from_day,to_day,what,where,minutes,error,note
 92,93,s04-X92 not yet pile,On your own,5,,"They compare the units of each color before and after the tub, and say if the tub added any red."
 92,93,s04-P92-6 idea about the air,On your own,3,,Students mend the idea with the numbers of the tubs.
 93,94,s04-X93,Warm-up,2,D,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
-93,94,s04-X93 not yet pile,On your own,5,D,They draw one arrow for each place that the energy of the red light goes in tub 2.
+93,94,s04-X93 not yet pile,On your own,3,D,They draw one arrow for each place that the energy of the red light goes in tub 2.
 94,95,s04-X94,Warm-up,2,E F,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 94,95,s04-X94 not yet pile,On your own,5,E F,"They lay a finger on two tops of each wave, and say what changes with color and what changes with brightness."
 95,96,s04-X95,Warm-up,2,G H I,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
@@ -281,7 +282,7 @@ from_day,to_day,what,where,minutes,error,note
 108,109,"cards, absent on day 108",Warm-up,0,,"The student reads the muscle table, and copies the two predictions in Launch. The exit case is read with its answer in On your own or at home."
 108,109,s05-P108-1 s05-P108-2 s05-P108-3 s05-P108-4 s05-P108-5 s05-P108-6 s05-P108-7,Warm-up,0,,Practice checked during class. Work stays in the unit folder for the next opening. No separate repair beyond the exit group.
 109,110,s05-X109,Warm-up,0,K,"Checked in class. It lies inside the set of unit 4 papers, and goes into the folder with them."
-109,110,s05-X109 circles,On your own,5,K,"They read the lamb record again: same field, same milk, and still a gap. Then they add the arrow."
+109,110,s05-X109 circles,On your own,5,K,"They read the lamb record again: same field, same milk, and still a gap. Then they add the arrow. With more than a third, everyone does it together in these minutes."
 109,110,"cards, absent on day 109",Share,0,,"The student reads the finished goat table. If the model has no arrows for food and exercise, the teacher helps to add them in On your own. The exit case is read with its answer."
 109,110,s05-P109-1 s05-P109-2 s05-P109-3 s05-P109-4 s05-P109-5 s05-P109-6 s05-P109-7 s05-P109-8,Warm-up,0,,Practice checked during class. Work stays in the unit folder for the next opening. No separate repair beyond the exit group.
 110,111,s05-X110,Warm-up,0,A K,"Checked in class. A right answer is read aloud, and students mend their own. The ticket goes into the folder."
@@ -341,6 +342,7 @@ from_day,to_day,what,where,minutes,error,note
 118,119,s05-P118-1 s05-P118-2 s05-P118-3 s05-P118-4 s05-P118-5 s05-P118-6,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
 119,120,s05-P119-1 s05-P119-2 s05-P119-3 s05-P119-4 s05-P119-5 s05-P119-6,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
 120,122,s05-P120-1 s05-P120-2 s05-P120-3,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
+122,123,s05-P122-1 s05-P122-2 s05-P122-3 s05-P122-4 s05-P122-5 s05-P122-6 s05-P122-7 s05-P122-8 s05-P122-9,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
 123,124,s05-P123-1 s05-P123-2 s05-P123-3 s05-P123-4,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
 124,125,s05-P124-1 s05-P124-2 s05-P124-3 s05-P124-4,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
 125,126,s05-P125-1 s05-P125-2 s05-P125-3 s05-P125-4 s05-P125-5,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
@@ -377,6 +379,7 @@ from_day,to_day,what,where,minutes,error,note
 133,134,s06-P133-1 s06-P133-2 s06-P133-3 s06-P133-4,Warm-up,0,,Mark each in class. Return with the ticket.
 158,159,s06-P158-1 s06-P158-2 s06-P158-3 s06-P158-4 s06-P158-5,Check,0,,Returned and checked in class on day 158. Students keep their work. No separate hand-back or review during the check.
 136,137,s06-P3 written feedback and revision,On your own,10,,Read the private comment and revise the nest and flower argument before scoring.
+137,139,s06-P3 missed revision,Before class,0,,"Outside class time: ten supervised minutes with the draft, unchanged evidence and private comment, before the day 139 scoring. If still absent, the score stays blank until the same ten minutes on return."
 137,139,s06-P3 score,Warm-up,1,,Read the private cue and mark one change.
 143,144,s06-M1 s06-M2 priority note,Warm-up,5,,Read the private cue and mark one change.
 143,145,s06-M1,Warm-up,1,,Read the private cue and mark one change.

@@ -37,4 +37,4 @@ Curio Class, 2026, invented for practice.
 
 **deeper-64** A room has 67 places. The first group uses 29, leaving 38. Of 43 waiting, five must carry over. That is 5 ÷ 43 × 100 ≈ 11.6% of the waiting group.
 
-**route-64** A project has 50 pages. With 29 finished, 50 − 29 = 21 remain. The remaining share is 21 ÷ 50 × 100 = 42%. Adding a ten-page chapter would raise the total to 60.
+**route-64** Review opens once 80% of a 45-page project is done. The cutoff is 0.8 × 45 = 36 pages. With 34 finished, two more are needed. Adding a ten-page chapter would raise the total to 55.
