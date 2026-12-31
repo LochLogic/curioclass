@@ -688,7 +688,7 @@ science-grade-8,u05-3,,case,"X117 to X120: crested siblings, narrow-fin batches,
 science-grade-8,u05-3,120,case,"nursery synthesis, pond animal changes and pond cells with free passage","retained assessment records on days 120, 129 and 130",written,
 science-grade-8,u05-3,121,case,M3: missing moth parent and fourteen offspring,"day 121 only, invented for practice",written,
 science-grade-8,u05-4,,routine,year safety sheet: freeze on the word Stop,review of science-grade-8 u01-1 day 1,planned,
-science-grade-8,u05-4,,routine,observed or idea to test: mark a sentence O or T by whether someone saw or measured it,review of science-grade-8 u01-1 day 3,planned,
+science-grade-8,u05-4,122,routine,observed or idea to test: mark a sentence O or T by whether someone saw or measured it,review of science-grade-8 u01-1 day 3,written,
 science-grade-8,u05-4,123,routine,say which facts were measured and which come from a labeled model record,review of science-grade-8 u03-3 day 61,written,
 science-grade-8,u05-4,124,term,"wavelength: the distance from one top to the next, read from a distance graph",review of science-grade-8 u02-2 day 34,written,no
 science-grade-8,u05-4,125,routine,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,written,
@@ -697,8 +697,8 @@ science-grade-8,u05-4,124,term,pollination as pollen transfer,review of science-
 science-grade-8,u05-4,124,term,fertilization: further inside joining step needed for seed development,review of science-grade-4 u06-3 day 108,written,no
 science-grade-8,u05-4,123,term,"stamen, pistil and ovule",review of science-grade-4 u06-4 day 109,written,no
 science-grade-8,u05-4,126,case,mint pieces from one plant: mean of 15 leaves with little water and 29 with enough,review of science-grade-8 u05-1 day 106,written,
-science-grade-8,u05-4,123,term,extraction: separating material from a sample,day 122; definition supplied with paper observations,written,yes
-science-grade-8,u05-4,,investigation,"strawberry extraction or equivalent supplied observations, with a failed recovery kept",day 122,planned,
+science-grade-8,u05-4,123,term,extraction: separating material from a sample,review of science-grade-8 u05-4 day 122,written,yes
+science-grade-8,u05-4,122,investigation,"strawberry extraction or equivalent supplied observations, with a failed recovery kept","day 122; day 122, supplied paper observations",written,
 science-grade-8,u05-4,,material,"nested fruit bags, cup and filter trays with splash protection",day 122,planned,
 science-grade-8,u05-4,123,term,precipitate: material that comes out of solution,day 123,written,yes
 science-grade-8,u05-4,123,term,anther: the part that releases pollen,day 123,written,yes
@@ -740,7 +740,7 @@ science-grade-8,u05-5,131,case,"readiness: L to N, inland shells, detection coun
 science-grade-8,u05-3,119,term,technology: a way people use knowledge to solve a problem,day 119,written,yes
 science-grade-8,u05-3,118,routine,"predict, draw, reveal the feedback, compare frequencies and check the sampling method",days 118 and 119,written,
 science-grade-8,u05-3,118,case,"uniform pairings before a switch to a mixed parent, and the six-trial comparison","day 118, invented for practice",written,
-science-grade-8,u05-4,,case,"repair cards: scent, instruction, exchange, food use and small chance samples","day 122, invented for practice",planned,
+science-grade-8,u05-4,122,case,"repair cards: scent, instruction, exchange, food use and small chance samples","day 122, invented for practice",written,
 science-grade-8,u05-5,128,case,matched wheat lines plotted against light hours,"day 128, invented for practice",written,
 science-grade-8,u06-1,132,routine,observed or idea to test: mark a sentence O or T by whether someone saw or measured it,review of science-grade-8 u01-1 day 3,written,
 science-grade-8,u06-1,132,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,written,
@@ -1082,3 +1082,6 @@ science-grade-8,u06-6,159,case,"two dome rings, copper, silver and gold pod rele
 science-grade-8,u06-6,160,case,"forked tail socket, southern summer at quarter phase, ball release and shell sealing in grit",Invented for practice. Review the limit on a relationship claim from day 158 and the evidence behind each guide panel.,written,
 science-grade-8,u06-6,160,skill,revise an explanation by linking a selected observation to the claim,"Review claim, evidence and reasoning from day 158. Trace light, isolate each mass or link protein function to an outcome.",written,
 science-grade-8,u06-6,160,case,"grip on dry and wet bark, then gliders feeding in still air and wind",Invented for practice. First record only on the exit. Use the second after the slip comes back.,written,
+science-grade-8,u05-4,122,case,purple fruit strands with a choice of two plant questions,"exit only, invented for practice",written,
+science-grade-8,u05-4,122,term,extraction: separating material from a sample,day 122,written,yes
+science-grade-8,u05-4,122,skill,record a visible layer apart from an idea about its contents,strands made this way are usually a mixture rich in DNA,written,
