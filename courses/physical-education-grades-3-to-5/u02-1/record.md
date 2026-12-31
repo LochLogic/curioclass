@@ -17,7 +17,7 @@ Use met for independent success, partly for incomplete, intermittent or helped r
 | --- | --- | --- | --- |
 | 12 | Step | ____ | __________ |
 | 13 | Give | ____ | __________ |
-| 14 | Release | ____ | __________ |
+| 14 | Release. Pin touched? Yes, no or unseen ____ | ____ | __________ |
 | 15 | Step | ____ | __________ |
 | 16 | Recall | ____ | __________ |
 | 17 | Track | ____ | __________ |

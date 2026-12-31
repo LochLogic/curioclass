@@ -21,3 +21,6 @@ day,idea,kind,note
 20,Many possible next rows share the same beginning.,many tries,Compare two possible outputs for the same unobserved input.
 21,The two directions describe the same delivery.,hidden,Follow one delivery from minutes to liters and back when reading the completed record.
 22,The same calculation can be labeled in the wrong direction.,hidden,Follow a unit label back through a product to find the direction of the rule.
+23,Equal steps in the outputs can hide a starting amount.,hidden,Doubling the input leaves the added amount unchanged.
+24,A thermometer reading includes the starting temperature.,hidden,Subtract the same start from every reading before comparing changes per minute.
+25,The same length multiplier acts on both dimensions.,picture is enough,A square in the drawing represents rows and columns of squares at actual size.

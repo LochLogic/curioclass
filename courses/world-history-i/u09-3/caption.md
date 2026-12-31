@@ -1,0 +1,10 @@
+---
+piece: blank
+course: world-history-i
+unit: 9.3
+version: draft
+credit: Curio Class. Original writing. See unit 9 source register for evidence and image rights.
+---
+# Exhibit claim
+
+Ming and Qing controlled identical territory throughout the century. Every trading post controlled its entire surrounding region.

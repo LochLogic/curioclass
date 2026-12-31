@@ -2,23 +2,28 @@
 piece: blank
 course: math-grade-6
 unit: 7.3
-version: draft
+version: draft 3
 credit: ours
 ---
 # Try again 127
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Use the letter on your slip. Try one on scrap and explain the correction.
 
-Measure the span to -24.5.
+**D.** The point -19.5 is left of zero. Its span measures 19.5 units. **Try.** [[s07-P127-4]]
 
-_________________________________________________________
+**E.** -22 lies left of +17 but is farther from zero since 22 > 17. Complete the distance column. **Try.** [[s07-P127-5]]
 
-Compare distances for -32 and +30.
+| Position | Distance from zero |
+|---|---|
+| -22 | 22 |
+| +17 | 17 |
+| -32 | ______ |
+| +30 | ______ |
 
-_________________________________________________________
+{tall}
 
-What changed?
+__________________________________________________________
 
-_________________________________________________________
+__________________________________________________________

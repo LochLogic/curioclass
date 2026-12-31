@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 94 • Read aloud
 
-Keep all models, reports and notes away. Read only the matching comparison question. Give each cue separately within its block. Students use labeled notebook spaces. Read R in full before 6a. Offer written or signed equivalents without interpretation.
+Keep all models, reports and notes away. Read only the matching comparison question. Give each cue separately within its block. Students label spaces on numbered loose paper. Read R in full before 6a. Offer written or signed equivalents without interpretation.
 
 1 takes ten minutes, 2 seven, 3 nine, 4 five, 6 ten and the comparison four including collection. Use the labels on the response page. Read the glosses on Q. Read legal excerpts aloud as needed. For 1 use three rows, one per amendment. For 2 work from memory.
 
@@ -21,7 +21,7 @@ Keep all models, reports and notes away. Read only the matching comparison quest
 
 2a How did slavery’s protection and expansion bring federal authority and secession into conflict?
 
-2b How did war and Amendments 13 through 15 change power and rights? Include exceptions and retained powers.
+2b How did war and Amendments 13 through 15 change power and rights? Include each right, any exceptions and retained powers.
 
 2c How can a Bill of Rights protection reach a state?
 

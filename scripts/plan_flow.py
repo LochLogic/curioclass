@@ -157,6 +157,17 @@ def grade_closed(c):
     """A grade closes when its sample read is filed (COURSE-RUN stage 6: two fresh readers, 10 days)."""
     return close_state(c) == 'd'
 _CLOSE_FAIL = re.compile(r'\*\*[^*]*\b(?:FAIL|[Hh]old|[Rr]evise|[Rr]evisions needed|need repair)\b|\b(?:[Oo]ne|[Tt]wo|[Tt]hree|[Ff]our|[Ff]ive|[Ss]ix|[Ss]even|[Ee]ight|[1-9]\d*) (?:firm|FIRM) findings?\b')
+def closed_on(k):
+    """The report of a grade close whose two sample readers handed back inside the close itself, not in ladder-sample
+    files (ELA 6, 2026-12-24): it counts only when the close's report and its pass-marks.csv row carry the same date."""
+    with io.open(os.path.join(ROOT, 'data', 'plans', 'pass-marks.csv'), encoding='utf-8') as f_:
+        for r_ in reversed(list(csv.DictReader(f_))):
+            p_ = 'docs/reviews/%s/grade-close-%s.md' % (k, r_['date'])
+            if r_['course'] == k and os.path.exists(os.path.join(ROOT, *p_.split('/'))):
+                return p_
+    return ''
+
+
 def close_state(c):
     """A grade close's cell. A sample read on file is not a pass (2026-12-23: seven core grades showed green on reads that
     said FAIL, revise or firm findings): f while either reader of the latest sample says so in its opening lines, until a pass-marks.csv
@@ -164,6 +175,8 @@ def close_state(c):
     k = fid(c)
     fs = reviews('ladder-sample-%s-[a-z]-*.md' % k, k)
     if not any(re.search(r'-a-\d{4}-\d\d-\d\d\.md$', f) for f in fs):
+        if closed_on(k):
+            return 'd'
         return 'a' if day_files(c) else '.'
     day = lambda f: f[-13:-3]
     last = max(day(f) for f in fs)
@@ -661,6 +674,8 @@ for s_ in CS['subjects']:          # a grade close opens its latest sample read
         _f = sorted(reviews('ladder-sample-%s-a-*.md' % fid(c_), fid(c_)), key=lambda f: f[-13:])
         if _f:
             flinks['close:' + fid(c_)] = ['The sample read', os.path.relpath(_f[-1], ROOT)]
+        elif closed_on(fid(c_)):
+            flinks['close:' + fid(c_)] = ['The grade close', closed_on(fid(c_))]
 _latest = stamp.latest()
 for b_ in bands:
     for n_, s_ in _cell_ids(b_):

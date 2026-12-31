@@ -9,6 +9,14 @@ credit: ours
 
 Invented for practice. The same rule yields a different result after the location changes. What shows reversal? Underline the detail supporting your explanation.
 
-____________________________
+____________________________________________________________
 
-My correction ____________________
+____________________________________________________________
+
+____________________________________________________________
+
+My correction
+
+____________________________________________________________
+
+____________________________________________________________

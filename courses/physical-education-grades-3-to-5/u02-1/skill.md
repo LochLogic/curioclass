@@ -5,7 +5,9 @@ unit: 2.1
 version: draft, not yet taught
 credit: ours
 ---
-# My private skill sheet
+# My skill sheet
+
+I keep my marks private.
 
 My number ______ Group ______ Day ______
 

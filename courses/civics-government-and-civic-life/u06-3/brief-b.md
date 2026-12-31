@@ -7,7 +7,7 @@ credit: ours
 ---
 # Report 5b
 
-How did the scope of equal protection change across rail travel, schools and marriage?
+Equal protection in travel, education and marriage.
 
 Compare Plessy and Obergefell. Place Dred Scott in time. Contrast Plessy with Brown, including lower-court reasoning and resistance. Address liberty, equality, licensing and recognition.
 

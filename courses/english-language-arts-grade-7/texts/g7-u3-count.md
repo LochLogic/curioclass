@@ -14,6 +14,8 @@ days: 84
 Print the title, fiction notice and numbered text only. Keep sources and rights off student copies.
 -->
 
+<!-- reading-text:start -->
+
 # A. Counting What Stayed
 
 **Invented for practice. Both accounts describe the same fictional exhibit trial. Visitor counts, remarks and editorial decisions are fictional.**
@@ -23,6 +25,8 @@ Print the title, fiction notice and numbered text only. Keep sources and rights 
 **2** A short label cannot teach everything. We handed each visitor a copy of our evaluation instrument and a pencil. At the top of the sheet we asked for a date. Below that we asked about epidemiological work. How did workers find out where the disease was spreading and why? We gave the date greater weight because a visitor needs an ending before investigating the details.
 
 **3** Could people ever put an end to smallpox? The date became the hinge of our explanation. Take it away and our opening question hangs in the air. We propose a commanding heading in tall, bold letters, “An Ending Worth Remembering.” We credit the editors’ clear chronology for the strong date recall. The next trial can investigate methods more closely without discarding what these labels achieved.
+
+<!-- reading-text:end -->
 
 ## Sources and rights
 

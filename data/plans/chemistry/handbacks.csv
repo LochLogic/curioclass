@@ -58,7 +58,7 @@ from_day,to_day,what,where,minutes,error,note
 28,31,s02-P28o,Groups: return and sort,1,,Private oral record returned with communication score after selection. No new turn.
 29,30,investigation account,On your own: investigation selection,5,,Select unchanged.
 29,30,communication packet,On your own: communication selection,5,,Attach the oral record unchanged.
-29,31,s02-X29,Groups: return and sort,1,,"Open ticket and cues privately. After six two-minute revisions give one minute each to correct and check D travel and H spacing, even when secondary."
+29,31,s02-X29,Groups: return and sort,1,,"Both checks are said aloud on day 29 after collection. Open ticket and cues privately. After six two-minute revisions give one minute each to correct and check D travel and H spacing, even when secondary."
 30,31,s02-E1,On your own: revision,2,,Return scored work privately in sorting. Use the cue during unscored revision.
 30,31,s02-E2,On your own: revision,2,,"Return original annotated packet. Give E, F and G forty seconds each. Check persistent joins and facing signs separately."
 30,31,s02-E3,On your own: revision,2,,Return scored work privately in sorting. Use the cue during unscored revision.
