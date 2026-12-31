@@ -9,7 +9,7 @@ credit: ours
 
 Invented for practice. Hide the other side.
 
-Number the blocks. Draw the repeat pocket around its steps.
+Number the blocks. Put matching loops beside the two steps inside the repeat.
 
 ___ [If on the cone's square, turn right in place]
 

@@ -41,9 +41,9 @@ A | Lin Finch • Red Arch at noon • Save the star.
 
 B | Tavi Fern • Moon Dock after lunch • Pick the key.
 
-Pop-up | You won a prize! Type your address.
+Game | The next level is locked until the player gives a school name.
 
-Safe next move ______
+Safe next move (no names) ______________________________
 
 ## Link repair
 
