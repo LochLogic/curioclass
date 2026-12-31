@@ -9,7 +9,7 @@ credit: ours
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-Elite appointment during the crisis gave Hitler access to state institutions. After consolidating power the regime could use law to exclude Jews from full citizenship. A slogan could neither impose legal status nor establish agreement.
+Elite appointment during the crisis gave Hitler access to state institutions. After consolidating power the regime could use law to exclude Jews from full citizenship. A slogan could neither impose legal status nor establish agreement. It shows the approved message and not what people believed.
 
 Possible errors
 

@@ -11,4 +11,8 @@ credit: Curio Class. Sources credited in the text and course source list.
 
 Lewis Hine for the National Child Labor Committee. New York kitchen, December 23, 1911.
 
+*Library of Congress 04114. Public domain image, caption summarized.*
+
 Children’s Bureau study of Rhode Island home work in 1918, published in 1922, page 30. Interview summary. A mother recalled her young son learning to put snaps on cards as the household filled orders. Snaps are fasteners.
+
+*Public domain original, summarized.*

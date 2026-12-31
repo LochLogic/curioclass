@@ -15,4 +15,4 @@ Possible errors
 
 E. The 1929 crash elected every dictator.
 
-Accept equivalent reasoning. Give a private cue for a missing link.
+Accept the armed march as the pressure. Accept equivalent reasoning. Give a private cue for a missing link.

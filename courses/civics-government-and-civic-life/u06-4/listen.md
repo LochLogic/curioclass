@@ -7,13 +7,13 @@ credit: ours
 ---
 # Reporting circle
 
-Opening claim and cited effect
+Opening claim
 
 ____________________________________________________________
 
 ____________________________________________________________
 
-Mark each turn. Write one line for each other report. Give name, area and evidence.
+Each report • Name, area, evidence
 
 - □ 1 ___________________________________________________
 - □ 2 ___________________________________________________
