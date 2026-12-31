@@ -91,4 +91,4 @@ All quoted from the last run after the last edit.
 
 ## Reads
 
-A contributor read of the change is filed for each of the 16 changed sections and 32 changed days. Day 58 changed 18 percent, so it was read in full. All 191 section, day and other nodes checked are held. The unit plans for units 1, 2 and 6 also changed and wait for a read. Unit 1 has changed 15 percent since its last full read, so it needs a full one.
+A contributor read of the change is filed for each of the 16 changed sections and 32 changed days. Day 58 changed 18 percent, so it was read in full. All 32 section and 159 day nodes are held. The unit plans for units 1, 2 and 6 also changed and wait for a read. Unit 1 has changed 15 percent since its last full read, so it needs a full one.
