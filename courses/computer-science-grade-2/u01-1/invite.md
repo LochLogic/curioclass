@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 4 ticket. One child was away. Read one question at a time. Each child draws alone in that numbered box, then tells a partner. Score the child’s own pictures.
+teacher_note: Day 4 ticket. One child was away. Read one question at a time. Each child draws alone in that numbered box for 45 seconds. Partners tell only after slips are in. Score the child’s own pictures.
 ---
 # Club notice
 

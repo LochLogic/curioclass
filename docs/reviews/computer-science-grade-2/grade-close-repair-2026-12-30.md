@@ -42,9 +42,24 @@ This page lists what was repaired after the two sample reports of 2026-12-25 (a 
 ## Changed check items
 
 - Unit 1: s01-X4a, s01-X4b and s01-X4c. The question and the accepted ideas are the same. The answer is now drawn, and the key credits the child's own slip or private account.
-- Unit 4: none in the items file. The day key for E3b and the spoken line for E6a changed.
-- Unit 5: s05-P32-X1b keeps its question and answer. Its picture changed, on the sheet it shares with the other retries.
+- Unit 4: s04-E3b, whose key now follows the dot on the child's own sheet, and s04-E6a, whose spoken line changed.
+- Unit 5: s05-P32-X2a has new wording that no longer names the joining step. s05-P32-X1b keeps its question and answer. Its picture changed, on the sheet it shares with the other retries.
 - Units 2 and 3: none.
+
+## After the second samples
+
+Sample a failed two repairs and sample b passed. Both faults were made by this repair and are now mended.
+
+- Day 12, home packet: it named the day 11 sheets. It now names day 12's student sides, Border ticket, Pocket kit and Who starts?, and the spoken lines go with Sound, Play and Game. The other Packet lines (days 4, 17 and 24) were checked against their sheets and are right.
+- Day 4 exit: each drawing had 25 seconds. Each now has 45, and partners tell only at clean-up, after the slips are in. The exit is still 3 minutes: 15 seconds and three times 55. Marking stays 15 minutes: 15 sheets and 30 slips at 20 seconds. The unit plan, section plan and slip note agree.
+
+Soft findings also mended: day 1, day 3, day 9 and day 10 put worked examples away before a scored task. Day 6 says where spare minutes come from. Day 9 prints its marking total. Day 12 and day 32 name a waiting task. Day 15 names the trials. Day 20 says whose sign is read. Day 22 says who writes a told question. Day 24 shortens the partner replay and lists misses before the route is shown. Day 32 no longer tells children to join the marks.
+
+Soft findings not taken:
+
+- Day 26, reading only the plan names: children who cannot read need to hear what each plan does.
+- Day 16, more for children not flagged: the page already gives them the signal swap.
+- Left for later, since each needs new minutes, a new sheet or word room: day 2 scan minute, day 3 second case and ready-made slip, day 6 and day 12 marking order, day 9 pair setup, day 10 exit at 2 minutes, day 12 ready-made cloud card, day 13 warm-up and third box, day 15 solo sketch, day 16 reteach line, day 17 slip return and laying blocks, day 20 fault trials and task for a child with no misses, day 22 solo count, day 28 sketch time, day 30 label reading.
 
 ## Left for later
 
