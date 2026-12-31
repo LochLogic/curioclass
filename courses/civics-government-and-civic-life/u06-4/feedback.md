@@ -9,13 +9,13 @@ credit: ours
 
 Writer ______________
 
-Teacher • Content correction or precision note
+Teacher • Correction or precision
 
 ____________________________________________________________
 
 ____________________________________________________________
 
-Argument comment
+Argument
 
 ____________________________________________________________
 
@@ -23,20 +23,16 @@ ____________________________________________________________
 
 Evidence ____ Reply ____ Strength ____ Limit ____ Credit ____
 
-Peer • Point to the place in a short extract.
+Peer
 
 - Order _________________________________________________
 - Support _______________________________________________
-- Source I can trace ____________________________________
+- Source ________________________________________________
 - Question ______________________________________________
 
-Writer
+Revision
 
-- What the comments mean ________________________________
-- Change and location, content __________________________
-- Change and location, argument _________________________
-- Evidence I checked ____________________________________
-
-Source list • Repeat on lined paper for each borrowing. Author, opinion or account, title, date and page or passage.
-
-____________________________________________________________
+- Meaning _______________________________________________
+- Content change ________________________________________
+- Argument change _______________________________________
+- Evidence checked ______________________________________

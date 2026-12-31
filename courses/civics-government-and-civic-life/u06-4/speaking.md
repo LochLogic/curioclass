@@ -7,14 +7,14 @@ credit: ours
 ---
 # One-page speaking record
 
-Name ______________ Area ______________ Number credits here and continue on lined paper if needed.
+Name ______________ Area ______________
 
 - Claim _________________________________________________
 - Earlier facts and holding _____________________________
-- Reason that decided it ________________________________
+- Reason ________________________________________________
 - Dissent _______________________________________________
 - Later facts and holding _______________________________
-- Reason that decided it ________________________________
+- Reason ________________________________________________
 - Dissent _______________________________________________
 - Area evidence or extra comparison _____________________
 - Independent context ___________________________________
