@@ -9,6 +9,14 @@ credit: ours
 
 Invented for practice. A town claims it lost all authority over local parks after federal enforcement of a voting guarantee. What remains for the town to decide? Underline the detail supporting your explanation.
 
-____________________________
+____________________________________________________________
 
-My correction ____________________
+____________________________________________________________
+
+____________________________________________________________
+
+My correction
+
+____________________________________________________________
+
+____________________________________________________________

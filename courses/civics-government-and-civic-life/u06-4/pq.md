@@ -19,7 +19,7 @@ US Constitution • Public guarantees. Curio Class context.
 
 Congress • public protections as enacted. Curio Class context.
 
-Protests challenged segregation, unequal hiring and blocked registration.
+Black Americans led protests against segregation, unequal hiring and blocked registration.
 
 1964 Civil Rights Act II §201(a) “full and equal enjoyment” of covered public accommodations “without discrimination or segregation on the ground of race”.
 
@@ -29,6 +29,6 @@ VII §703(a)(1) Covered employers cannot “fail or refuse to hire” because of
 
 1973 Rehabilitation Act §504 Disability protection in programs “receiving Federal financial assistance”.
 
-1990 Activists protested inaccessible services. Americans with Disabilities Act findings seek “full participation”. II §202 protects qualified people with disabilities in “services, programs, or activities of a public entity”.
+1990 Disability activists protested inaccessible services. Americans with Disabilities Act findings seek “full participation”. II §202 protects qualified people with disabilities in “services, programs, or activities of a public entity”.
 
 Abridge means reduce. Public entity includes local government. Privileges or immunities are legal protections.

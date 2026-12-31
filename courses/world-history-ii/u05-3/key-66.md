@@ -9,7 +9,11 @@ credit: ours
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-Elite appointment during the crisis gave Hitler access to state institutions. After consolidating power the regime could use law to exclude Jews from full citizenship. A slogan could neither impose legal status nor establish agreement.
+Model answer: During the crisis the president appointed Hitler chancellor, which gave him control of the government. The state could then use law to deny Jews full citizenship, and officials could enforce it. A slogan has no legal force. It shows the message the regime approved and not what people believed.
+
+**Needed.** Say that Hitler was appointed to office, and link this to power over the government or its laws. Say that the state could then use law to deny Jews full citizenship. Say that a slogan cannot make or enforce a law. Say that a slogan shows what the regime wanted people to think and not what they believed.
+
+**Extra, never required.** The bargaining by conservative leaders. The Enabling Act or another step that widened his power.
 
 Possible errors
 

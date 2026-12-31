@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Read the changed exit 80 wording in the plan. It now asks for the page title and one fact checked, which is what the scoring looks for, after a blind key reader showed the old words were vaguer than the key. Nothing else in the section changed.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:english-language-arts-grade-7:3.5": {"docs/courses/english-language-arts-grade-7/u03-5.md": "a0c1698c87e54801", "courses/english-language-arts-grade-7/u03-5/discussion.md": "1005f55f7b2925bb", "courses/english-language-arts-grade-7/u03-5/e78-b6.md": "4436dfeea9ad0f36", "courses/english-language-arts-grade-7/u03-5/e78-f3.md": "5ebaff07f360f163", "courses/english-language-arts-grade-7/u03-5/e78-h4.md": "46ba4c48d154ccc5", "courses/english-language-arts-grade-7/u03-5/e78-l6.md": "f5217d0be59d8811", "courses/english-language-arts-grade-7/u03-5/e79.md": "3f4f6197da009dc7", "courses/english-language-arts-grade-7/u03-5/e80.md": "7c1b7500eae825ea", "courses/english-language-arts-grade-7/u03-5/e81.md": "a5c2a2a6390af8f6", "courses/english-language-arts-grade-7/u03-5/history.md": "83fe8ffcd21ee7d9", "courses/english-language-arts-grade-7/u03-5/index.md": "cc925d017f62a7fc", "courses/english-language-arts-grade-7/u03-5/notes.md": "de61686ee609b9fe", "courses/english-language-arts-grade-7/u03-5/opener.md": "a03bfc23347f479c", "courses/english-language-arts-grade-7/u03-5/outline.md": "0f0996b18717dc02"}} -->

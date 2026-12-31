@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:play-an-instrument,docs/courses/play-an-instrument/frame.md,0becc4a99f34e9fc,2026-12-30,docs/reviews/acting/stamp-read-arts-prework-1230-final-delta.md,Claude final read,pass,delta,docs/courses/play-an-instrument/frame.md@e241045d156d8143,prog:arts-and-music:mu=data/progressions/arts.csv#strand=mu@37eda182fed81ffc,,final
