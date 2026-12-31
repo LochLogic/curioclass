@@ -23,11 +23,10 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
 - **Arts and Music starts again from a new design** (Lemay, 2026-12-29): 51 shorter courses replace 20 band courses
   (docs/courses/arts/PROGRAM.md). Progressions, all 51 frames and the 14 K to 5 scopes are written and read; the first K to 5 unit
   plan and the grades 6 to 12 scopes come next.
-- **Lessons: 6,344 of 17,047 written (37 percent),** 40 courses in full, among them every core course from kindergarten
-  to grade 5. Another 18 are part written, and Health K to 2 needs reads of its last two lessons.
+- **Lessons: 6,384 of 17,047 written (37 percent),** 42 courses in full, among them every core course from kindergarten
+  to grade 5. Another 17 are part written.
 - **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The Codex
-  push that began 2026-12-25 paused on 2026-12-30, when the Codex pool did not refill (next reset
-  2027-01-05). Claude's final reads are the limit on speed.
+  push that began 2026-12-25 paused on 2026-12-30 and goes on at the next Codex reset, expected 2026-12-31. Claude's final reads are the limit on speed.
 - **Every subject outside the core four runs as a course chain** built from the kit (AGENTS.md, "Course chain").
 - **Tools are on hold** until Lemay approves a design from the tools study.
 - **Work lands only by pull request** through the gate, one combined request about every three hours during a push;
