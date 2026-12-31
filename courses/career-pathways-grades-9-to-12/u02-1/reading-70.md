@@ -11,4 +11,4 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Barge records, tons (2025 / 2026): left 32 / 41, right 37 / 44. Target year 2026.
+Barge records, tons (2025 / 2026): left 32 / 41, right 37 / 44. Target year 2026. Write the year with your answer.

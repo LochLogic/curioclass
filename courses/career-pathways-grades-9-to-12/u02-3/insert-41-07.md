@@ -21,7 +21,7 @@ A paper rental quote charges $85 delivery plus $46 per day.
 
 Independent field / reading-34. What is the cost per day averaged over a five-day rental?  ______________________________
 
-Two site drawings (2025 / 2026) give horizontal run in feet: east 36 / 39, west 42 / 45. The 2026 west entrance rises 3 feet.
+Two site drawings (2025 / 2026) give horizontal run in feet: east 36 / 39, west 42 / 45. The 2026 west entrance rises 3 feet. Write the year with your answer.
 
 Independent field / reading-35. What is the run per foot of rise at that entrance?  ______________________________
 

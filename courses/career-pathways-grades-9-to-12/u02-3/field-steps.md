@@ -39,4 +39,4 @@ Curio Class, 2026, invented for practice.
 
 **deeper-63** At $127 per rehearsal, five rehearsals cost 5 × $127 = $635. Against a $679 budget that leaves $44.
 
-**route-63** At 29 pages weekly, 145 pages take 145 ÷ 29 = 5 weeks. Adding 43 pages brings the load to 145 + 43 = 188 pages.
+**route-63** A reading plan sets 12 pages on each of four days and 17 on a fifth. That is 4 × 12 + 17 = 65 pages a week, inside a 70-page limit. Nine more pages would break it.

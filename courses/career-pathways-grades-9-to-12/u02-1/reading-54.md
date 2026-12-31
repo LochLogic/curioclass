@@ -11,4 +11,4 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Paper sample log, label corrections made (2025 / 2026): tray D 11 / 7, tray F 6 / 9. Target year 2026.
+Paper sample log, label corrections made (2025 / 2026): tray D 11 / 7, tray F 6 / 9. Target year 2026. Write the year with your answer.
