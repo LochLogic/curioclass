@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 4 spoken ticket. One child was away. Take turns telling a partner. Show the route, then each reaction in turn.
+teacher_note: Day 4 ticket. One child was away. Read one question at a time. Each child draws alone in that numbered box for 45 seconds. Partners tell only after slips are in. Score the child’s own pictures.
 ---
 # Club notice
 
@@ -17,3 +17,5 @@ How could the absent child see this invitation later?
 What could that invitation change for the drummer?
 
 What could change for the child who posted it?
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 106" width="100%" role="img" aria-label="Three blank picture spaces, numbered 1, 2 and 3"><g stroke="#17364a" stroke-width="2.5" fill="white"><rect x="3" y="3" width="214" height="100" rx="5"/><text x="21" y="28" text-anchor="middle" font-family="Arial" font-size="22" stroke="none" fill="#17364a">1</text><rect x="221" y="3" width="214" height="100" rx="5"/><text x="239" y="28" text-anchor="middle" font-family="Arial" font-size="22" stroke="none" fill="#17364a">2</text><rect x="439" y="3" width="214" height="100" rx="5"/><text x="457" y="28" text-anchor="middle" font-family="Arial" font-size="22" stroke="none" fill="#17364a">3</text></g></svg>
