@@ -44,7 +44,7 @@ On 192 through 198 and 200 replace up to three minutes of optional repetition. M
 - For one feature allow 90 seconds. Direct a changed try for 15. Watch five children for 12 seconds each with a cue and retry, or three for 20 seconds each on long turns. Allow 15 seconds to reset.
 - For pictures, gestures or changed walks already modeled use 15 seconds to direct and five 15-second scans of five. For thirty use three minutes, 30 seconds to model and six 25-second scans. Each repeated miss needs another slot.
 
-Take remaining C on 193, bag work on 195 and strip work on 198 before related help or reassessment. Otherwise use the receiving day only. Keep evidence open and refer excess minutes to the lead.
+Take remaining C on 193, bag work on 195 and strip work on 198 before related help or reassessment. Otherwise use the receiving day only. Keep evidence open and ask your school for the extra minutes.
 
 ## Short periods
 

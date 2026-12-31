@@ -43,7 +43,8 @@ Left:
 
 ## Left for the lead
 
-- The scope notes for 238 and 239 in `days.csv` say six groups at two to three minutes. The section and day give each checked group 5:40.
+- Fixed after the fresh samples: the timing notes for 199, 238 and 239 in the unit plans and `days.csv`, the words "the lead" on teacher pages, and most of the short SOFT notes in both samples.
+- Still open from the samples: the recall minute on day 143, the two practice questions on day 106 and the fastening waves on day 239.
 - The `safety:` header of a day does not print. The stop line was put in Materials for that reason. It prints on the first day of each unit only.
 - The old note from the page check on `u19-1/d209.md` (s19-P209-3 under an exit heading) was there before this repair.
 
