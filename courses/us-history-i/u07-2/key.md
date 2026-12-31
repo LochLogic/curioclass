@@ -42,7 +42,7 @@ Keep this scoring key private. Release only the sealed student review after ever
 
 **s07-E9** Larger plants could bring many workers together and aid organizing. C3 documents a collective wage request but cannot establish how often such requests succeeded.
 
-**s07-E10** G family reunion and child care. R Hall suggests better labor prospects. Weir’s record documents Michigan attendant work. T earnings and shoe shining. P rent hardship and skirt sewing. C wealth and laundry partnership. K winter hunger could encourage departure in recruiter Allen’s view. Lee recalled strict supervision. The archive records Hawaiian cane farming among early arrivals. J education and household dishwashing. For R also accept laborer cited to Hall. On return, note that his excerpt gives a prospect, not a job held.
+**s07-E10** G family reunion and child care. R Hall suggests better labor prospects. Weir’s record documents Michigan attendant work. T earnings and shoe shining. P rent hardship and skirt sewing. C wealth and laundry partnership. K winter hunger could encourage departure in recruiter Allen’s view. Lee recalled strict supervision. The archive records Hawaiian cane farming among early arrivals. J education and household dishwashing. For R also accept laborer cited to Hall. On return, note that his excerpt gives a prospect, not a job held. For J also accept railway work cited to the Immigration Commission.
 
 **s07-E11** Beyond the domestic work in J, Japanese workers maintained western track in summer 1909. This table covers only Japanese workers and leaves all six other groups’ railway roles unknown. One edited story cannot show typical jobs.
 
