@@ -9,8 +9,6 @@ credit: ours
 
 Name ____________________     Invented for practice.
 
-Picture 4 shows a round button, a slot and a sheet.
-
 First fault ________________________________________
 
 Record one paper move. Wait for your result. Mark what you saw.

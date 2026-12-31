@@ -10,7 +10,7 @@ Course `making-dances`, grades 9 to 12, a first course in dance. Draft frame, 20
 - **Routes.** There is no other first dance course, so nobody skips a unit. A Dance Studio 3 graduate takes the harder way in throughout units 1 to 4 and leads a section in unit 7.
 - **Cut short.** The lowest count is 68 lessons: units 1 to 5 and 7 and both checks (38 + 24 + 2 + 4). Unit 6 is left out and not claimed.
 - **Standard.** National Core Arts Standards, 2014, dance, the first high school level. Checked ids are the only claims.
-- **Standards list.** Checked in full: DA:Cr1.1.Ia, DA:Cr2.1.Ib, DA:Cr3.1.Ia, DA:Re7.1.Ia, DA:Cn10.1.Ia, DA:Cr2.1.Ia. Met in part, not claimed: DA:Pr4.1.Ib, DA:Pr5.1.Ia, DA:Pr5.1.Ib, DA:Pr5.1.Ic, DA:Pr6.1.Ia, DA:Re7.1.Ib, DA:Re9.1.Ia. Every other id of these grades is listed with its reason in `data/progressions/arts-excluded.csv`.
+- **Standards list.** Checked (planned): DA:Cr1.1.Ia, DA:Cr2.1.Ib, DA:Cr3.1.Ia, DA:Re7.1.Ia, DA:Cn10.1.Ia, DA:Cr2.1.Ia. Met in part, not claimed: DA:Pr4.1.Ib, DA:Pr5.1.Ia, DA:Pr5.1.Ib, DA:Pr5.1.Ic, DA:Pr6.1.Ia, DA:Re7.1.Ib, DA:Re9.1.Ia. Every other id of these grades is listed with its reason in `data/progressions/arts-excluded.csv`.
 - **Four processes.** Creating: the study in unit 2. Performing: the full piece in unit 7. Responding: the analysis in unit 5. Connecting: a maker's sources, unit 5; context, unit 6.
 - **Unit rhythm and day kinds.** A strong work and a first step; practice; making; critique and revision; the showing, which is the check; a second try.
 - **Works and rights.** Eleven works, 1950 to 2022, from Senegal, Germany, Britain, South Africa and the United States. Five are by women, and most makers are living. Dances under copyright are linked and never copied.

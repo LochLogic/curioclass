@@ -737,3 +737,18 @@ gate3:library-and-research-skills,done,2026-11-26,"Cory approved the scope and s
 gate3:social-and-emotional-learning,done,2026-11-26,"Cory approved the scope and sequence baseline after the 2026-11-26 group reads and fixes (chat: ""Approve all six"")"
 ss-review:english-language-development,done,2026-12-11,"Cross-grade scope read of all four ELD bands (skipped 2026-11-26 while the scopes were held on C11): 2 FIRM, both fixed (9 to 12 levels 5 and 6 frame withdrawal; 3 to 5 carried ids marked ~ with units 9 to 25), filed as delta reads; docs/reviews/scope-group-eld-2026-12-11.md"
 gate3:english-language-development,done,2026-12-11,"Lemay approved the scope and sequence baseline (frames and scopes and sequences of all four ELD bands) after the 2026-12-11 cross-grade read and fixes (docs/reviews/scope-group-eld-2026-12-11.md; open notes later.csv L201, L202)"
+pre:arts-and-music,done,2026-12-30,"Rebuilt for the 51-course program and approved by Lemay (2026-12-29 and 2026-12-30). Planted-fault test: expert half 9 of 10; Codex half had one false alarm too many, so Codex is not used alone for arts. Small repairs made and read twice by fresh Claude readers 2026-12-30 (docs/reviews/arts-prework-read-2026-12-30.md and arts-prework-check-2026-12-30.md). Next: scopes and sequences, youngest grades first."
+ss:music-kindergarten,done,2026-12-30,docs/courses/music-kindergarten/scope-and-sequence.md
+ss:music-grade-1,done,2026-12-30,docs/courses/music-grade-1/scope-and-sequence.md
+ss:music-grade-2,done,2026-12-30,docs/courses/music-grade-2/scope-and-sequence.md
+ss:music-grade-3,done,2026-12-30,docs/courses/music-grade-3/scope-and-sequence.md
+ss:music-grade-4,done,2026-12-30,docs/courses/music-grade-4/scope-and-sequence.md
+ss:music-grade-5,done,2026-12-30,docs/courses/music-grade-5/scope-and-sequence.md
+ss:visual-art-kindergarten,done,2026-12-30,docs/courses/visual-art-kindergarten/scope-and-sequence.md
+ss:visual-art-grade-1,done,2026-12-30,docs/courses/visual-art-grade-1/scope-and-sequence.md
+ss:visual-art-grade-2,done,2026-12-30,docs/courses/visual-art-grade-2/scope-and-sequence.md
+ss:visual-art-grade-3,done,2026-12-30,docs/courses/visual-art-grade-3/scope-and-sequence.md
+ss:visual-art-grade-4,done,2026-12-30,docs/courses/visual-art-grade-4/scope-and-sequence.md
+ss:visual-art-grade-5,done,2026-12-30,docs/courses/visual-art-grade-5/scope-and-sequence.md
+ss:drama-and-dance-grades-k-to-2,done,2026-12-30,docs/courses/drama-and-dance-grades-k-to-2/scope-and-sequence.md
+ss:drama-and-dance-grades-3-to-5,done,2026-12-30,docs/courses/drama-and-dance-grades-3-to-5/scope-and-sequence.md

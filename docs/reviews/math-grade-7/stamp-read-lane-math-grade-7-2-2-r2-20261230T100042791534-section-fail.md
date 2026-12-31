@@ -1,0 +1,33 @@
+STATUS: FAIL
+Line: section math-grade-7 2.2
+
+I read the complete section plan, all four pieces, the unit plan, the applicable course rules and data rows, and the six receiving day pages. The mathematical progression is coherent, the assessment cases are reserved, and the section teaches both directions of a proportional relationship. Two FIRM findings remain. The response procedure contradicts the unit plan, and the common repair procedure leaves students with correct slips without assigned work during a five-minute teaching interval.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u02-2.md:100,141-144,165-168,212-215` | FIRM | one-adult | The plan gives other **misses** private cues during the largest repair but assigns nothing to students whose slips were correct. Days 17, 18 and 20 repeat this gap. With 11 misses in 30, the teacher spends 300 seconds on the repair while 19 students have no correction to make, leaving 19 × 5 = 95 student-minutes unassigned. This breaks lessons.txt 25 and 70. The same five-minute repair remains on the short paths. | During the repair, direct students with correct slips to begin the already supplied extra cases `s02-P17-9`, `s02-P18-8`, `s02-P19-6` or `s02-P20-8`, respectively. Have them test additional inputs until called and keep their work for the later check. Retain this direction on short paths even when the later extra practice is omitted. Alternatively, explicitly make the entire repair a guided class activity with a fresh task for secure students. |
+| `u02-2.md:265-267` | FIRM | handoff | “Assign from records alone” contradicts `s02.md:128`, which requires students to compare short items against the displayed key and signal by item to set groups. The same contradiction appears in `d022.md:41`. The four private comparisons and the discrepancy minute do not provide that signal. The named section 1.4 routine includes a signal checked against the record (`d012.md:42-46`). | Keep the recorded groups provisional. During the four comparison minutes, display the four short results and have students indicate privately which item needs work, or none, with a hand signal facing the teacher. Scan 30 signals at three seconds each during the comparisons. Use the fifth minute to resolve discrepancies and confirm groups. On short paths retain the scan within the four comparisons. Update day 22 to match. |
+| `u02-2.md:291` | SOFT | handoff | The 45-minute plan defers four extra cases to later openings without naming a destination or explaining how students resume them. The following openings are already allocated. | Name the later opening and the early-finisher interval for each deferred case, or identify these as optional unfinished extensions that students may resume after completing a later opening. |
+| `u02-2.md:116,238` | SOFT | other | The no-copy preparation describes the exit cards in detail but leaves the private component record for day 21 without an equivalent preparation procedure. The board can replace the assessment display, but the teacher still needs an individual feedback record for each student. | Specify a handwritten nine-row record on numbered paper, include the cue legend and comment space, and give its additional preparation time. Carry the same instruction into day 21. |
+| `components.md:12,26` | SOFT | other | The sheet returned to students opens with an instruction to enter marks, although day 21 assigns that work to the teacher and day 22 preserves the original score. | Change the opening to explain the recorded marks to the recipient, for example, “1 means shown. 0 means missing on attempted work. A blank means the work was unseen.” Keep the marking instruction on the teacher page. |
+
+**Counts:** 2 FIRM, 3 SOFT.
+
+**Data fixes for the lead:** None required for these findings. The existing practice rows provide the independent cases. The comparison rows in `handbacks.csv:50-53` can retain their one-minute allocations.
+
+**For the layer above:** `s02.md:61,191` reserves a dispenser for M1 and uses a dispenser again for exit 22. The numbers, direction of the question and evidence differ, so there is no copyable answer. However, `UNIT-PLAN.md:98-106` also reserves the story. To remove that conflict, change exit 22 to a steady drain that has removed 63 liters in 7 minutes, with `v` representing liters removed. Retain the erroneous division rule, corrected equation and unit-pair evidence. Coordinate the change with `items.csv` row `s02-X22` and the corresponding ledger case.
+
+**For the layers below:** Carry the two section findings into the affected day procedures. Day 22 also has an independent incorrect home feedback cue, detailed below.
+
+**Checked / not checked:**
+
+- Read `u02-2.md`, `components.md`, `directions.md`, `opener.md` and `rule-retry.md` in full. Checked against `s02.md`, relevant frame and scope lines, DEFAULTS, the engine rules, LESSON-DAY, UNIT-PLAN, AGENTS and the relevant course CSV rows.
+- Both requested day-shape reports returned zero off-engine findings. The earlier-unit interleaving summary is informational. The final scale tasks on days 17–20 do return to earlier work.
+- The full filtered lesson check stopped because the sandbox had no usable temporary directory. `frame.py check math-grade-7` returned zero failures. Direct read-only lesson and piece check functions returned no FAIL findings for this section.
+- Verified the credited preparation narratives and their CC BY 4.0 notices for [lesson 4](https://im.kendallhunt.com/MS/teachers/2/2/4/preparation.html), [lesson 5](https://im.kendallhunt.com/MS/teachers/2/2/5/preparation.html), [lesson 6](https://im.kendallhunt.com/MS/teachers/2/2/6/preparation.html) and [lesson 7](https://im.kendallhunt.com/MS/teachers/2/2/7/preparation.html). The sequence supports the stated equation, reciprocal, application and finite-table work.
+- The skipped-row and missing-unit error hypotheses are marked from memory in the plan and register. I found no independent classroom evidence for their frequency.
+- Checked the bag picture from its SVG geometry. It contains three outlines with five counters each. Print pagination, physical answer space and classroom execution were not tested.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:math-grade-7:2.2": {"courses/math-grade-7/u02-2/components.md": "1d3c631f4662eef7", "courses/math-grade-7/u02-2/directions.md": "31f97da7bbaeaa6f", "courses/math-grade-7/u02-2/opener.md": "198d7c05cecf9c7b", "courses/math-grade-7/u02-2/rule-retry.md": "46eeb302e1661f8f", "docs/courses/math-grade-7/u02-2.md": "59a4cb0e210ce1e7"}} -->

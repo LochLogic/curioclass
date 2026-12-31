@@ -24,3 +24,7 @@ Both ordinary schedules pass gate inspections, maintain daily minimum supply and
 ## Day 135
 
 The same pollutant load enters less water before refinement. After refinement gates, path and daily supply still pass. Night work adds noise near workshops.
+
+## Outlet record | Day 133 return only, invented for practice
+
+A storm outlet trap aims to cut litter from 37 to 11 kilograms weekly. It must leave at most 15 kilograms and drain in at most six hours. Two trials leave 24 and 28 kilograms and drain in five and six hours.

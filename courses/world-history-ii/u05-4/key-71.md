@@ -1,0 +1,42 @@
+---
+piece: blank
+course: world-history-ii
+unit: 5.4
+version: draft
+credit: ours
+---
+# Teacher key | Unit 5
+
+<style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
+
+Hold until appeal clearance. Mark the record component by component. Count common errors once across tasks. Accept supported alternatives.
+
+**1a** Unrest and frustrated reform weakened Nicholas after 1905. War losses and shortages led to mutiny and his February 1917 abdication. Ministers continued fighting. Bolsheviks displaced the Provisional Government in October. Civil war hardened coercive party rule before the Depression.
+
+**1b** 1921 New Economic Policy restored limited private trade. USSR formed in 1922. Experimental theater and art flourished in the early 1920s under continuing party rule. Lenin died in 1924. Preserving his body in a mausoleum and renaming Petrograd as Leningrad let leaders claim his legacy. Appointments and shifting alliances helped Stalin overcome principal rivals by 1928.
+
+**2** Shrinking credit cut spending and jobs. Lost orders or loans spread trouble across borders. Leaving gold enabled easier borrowing and supported recovery but regional hardship continued. Accept other supported judgments.
+
+**2a** Raising rates to protect reserves discouraged borrowing, reducing investment and demand. Firms cut production and jobs.
+
+**2b** American unemployment rose from about 3 to nearly 25 percent while prices fell. Germany’s 1923 price surge reduced purchasing power. Even without owning shares an uninsured saver could lose money the failed bank could not repay.
+
+**2c** German emergency government weakened Parliament and elites chose Hitler. Despite unemployment British parties still competed for parliamentary power in 1931. Pressure left institutional choices open.
+
+**2d** Keynes in 1933 urged spending to revive weak demand. Friedman with Schwartz in 1963 argued against allowing the money supply to collapse. British monetary easing alongside budget restraint differed from a full spending program.
+
+**3a** Fascism demanded extreme national loyalty under a leader in Italy and Germany. Stalinism claimed class revolution and state ownership. All used propaganda and coercion to suppress political competition. Totalitarianism seeks pervasive control of public and private life. Resistance and surviving institutions limited control.
+
+**3b** Postwar conflict and the king’s 1922 appointment enabled Mussolini. Blackshirts attacked unions and the regime barred Jewish students from schools in 1938. Succession conflict and party alliances helped Stalin by 1928. Purges crushed rivals and forced collectivization devastated Kazakh herders. Amid Depression elites enabled Hitler’s 1933 appointment. The Enabling Act bypassed parliament and antisemitic law excluded Jews from public employment. Two rises preceded the crash. Accept other documented methods and harms.
+
+**4** Specified naval limits show narrow agreement. The pact lacked effective enforcement and cannot show later compliance. Italy invaded Ethiopia in 1935 despite limited sanctions. Non-intervention failed to stop outside aid in Spain. Britain shifted from concessions to war over Poland. Accept equivalent supported evidence.
+
+**4a** Ethiopia resisted Italy’s 1935 invasion and appealed to the League as a member. Selassie invoked promised help yet feared abandonment. Limited sanctions failed to stop conquest. An appeal cannot show compliance.
+
+**4b** The 1936 rebellion challenged the Republic. Germany and Italy backed Franco. The Soviet Union and Mexico aided the Republic. Outside aid continued despite non-intervention. Franco won in 1939.
+
+**4c** Japan occupied Manchuria in 1931 and established dependent Manchukuo in 1932 despite ineffective League opposition to expansion. Wider invasion of China and the Nanjing Massacre followed in 1937. Chinese and foreign records document civilian harm despite denial. One witness cannot cover a city. Sanctions did not prevent invasion of the Philippines in December 1941. No toll needed.
+
+**4d** Rhineland remilitarized 1936. Austria annexed March 1938. Munich conceded Sudetenland September 1938. Occupation of Czech lands March 1939 undermined assurances. August 1939 pact secretly divided spheres and reduced immediate Soviet opposition. Germany invaded Poland September 1. Britain honored its commitment on September 3 by declaring war. Soviet forces invaded September 17. The United States initially stayed neutral and later expanded aid.
+
+**2df** Keynes (1933) would boost demand through spending as orders fall. Von Mises (1931) would let misguided routes adjust. Hayek (1931, revised 1935) would question the credit-distorted mix of production and warn against renewed expansion. Friedman with Schwartz (1963, retrospective) would prevent monetary contraction as banks cut credit.

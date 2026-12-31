@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:earth-and-space-science:8,docs/courses/earth-and-space-science/s08.md,cd5bb59ba9148736,2026-12-30,docs/reviews/earth-and-space-science/stamp-read-ess-s08-d1230b.md,Claude contributor read,pass,delta,,"ss:earth-and-space-science=docs/courses/earth-and-space-science/scope-and-sequence.md@d577403c6989aeba; data/plans/earth-and-space-science/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@0a957be263443ede",,
