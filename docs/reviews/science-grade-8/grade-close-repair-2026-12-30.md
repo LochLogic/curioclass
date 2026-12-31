@@ -101,3 +101,14 @@ Both fresh samples (a and b, 2026-12-30) passed with no hard fault. Their small 
 - **Left:** day 24 exit length; day 73 marking pace; day 94 ticket shape, set-up minutes and the seven-minute part; day 104 light case, close to a card; day 127, two tasks that both ask for the missing measurement.
 
 Day 122 has no day page yet, so its ticket has never had a key read.
+
+## After the blind key read
+
+Six of the eight items passed. Two did not, because the question asked for less than the key scores. Both now ask for it, and wait for a new reader: s05-X127 (the question and one scoring line) and s06-X138 (the question; the key now names each bed).
+
+Small wording points in the passed items, left as they are so that their marks hold:
+
+- s01-E5: ask in the question for the comparison of medians that the note needs; name the labels in the scoring line for (c).
+- s01-X24: say in the first scoring line that the sheets of each part are written.
+- s03-T2: end the first sample for (d) with the same words as the answer.
+- s04-X80: a question on how the change within one day differs from month to month is right for (b) too.
