@@ -17,7 +17,7 @@ Mud → sediment
 
 Sediment → Where the Mud Went
 
-Plants → Below the Stems and Plant Notes
+Plants → Below the Stems (web page) and Plant Notes (booklet)
 
 Birds → Bird Count
 
@@ -25,7 +25,7 @@ Birds → Bird Count
 
 Field team · Field-day Program · 2025 · Marsh Desk · program
 
-Plant observer Ora Diaz will explain how roots feed.
+Plant observer Ora Diaz made *Below the Stems* to teach how roots feed.
 
 ## Inside the fold
 

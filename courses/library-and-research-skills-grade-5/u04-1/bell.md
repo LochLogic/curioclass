@@ -23,10 +23,16 @@ Bell keeper · Bea
 
 ## Timed log
 
-First minute · ring
+00:15 · ring
 
-Second minute · ring
+01:15 · ring
 
 ## Drawing
 
 Tower with a bell at the top.
+
+## Claim to test
+
+“The harbor bell rang three times.”
+
+I trust this less because ___.
