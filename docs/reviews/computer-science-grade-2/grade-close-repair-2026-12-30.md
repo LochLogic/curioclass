@@ -63,7 +63,7 @@ Soft findings not taken:
 
 ## After the blind key read
 
-Nine of the ten items read passed. s05-P32-X2c failed because its key took only easier counting or comparison. The key now takes any sound way that keeping the sheets together helps. The item row, wrong-answer row, day key, section plan and unit plan agree. A new reader still has to read it.
+Nine of the ten items read passed. s05-P32-X2c failed because its key took only easier counting or comparison. The key now takes any sound way that keeping the sheets together helps. The item row, wrong-answer row, day key, section plan and unit plan agree. A second reader found that saying the sheets are together also answered the old question. The question now says so first and asks how that helps, and the key asks for more than that. A new reader still has to read it.
 
 Small wording points on items that passed, not changed:
 

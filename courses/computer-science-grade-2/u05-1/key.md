@@ -50,7 +50,7 @@ Keep this copy away during all checks. Read labels aloud. Check for a language b
 
 **s05-P32-X2b** One person answered Yes. Read the marked column. Accept one Yes response shown in words, a picture or a directed mark. A tally definition alone is insufficient.
 
-**s05-P32-X2c** It puts sheets together for easier counting. Explain support for manual work. Accept any sound way that keeping the sheets together helps, such as easier counting, easier comparison, keeping them in order or not losing one. Naming the holder alone is insufficient.
+**s05-P32-X2c** It puts sheets together for easier counting. Explain support for manual work. Accept any sound way that keeping the sheets together helps, such as easier counting, easier comparison, keeping them in order or not losing one. Naming the holder or saying only that the sheets are together is insufficient.
 
 **s05-P32-X3a** Either books or gardening. Choose a badge context privately. No separate mark.
 
