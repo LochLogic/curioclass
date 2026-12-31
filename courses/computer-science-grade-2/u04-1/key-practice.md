@@ -44,7 +44,7 @@ Keep this page away from children.
 
 **E3a.** The plan that asks only one station.
 
-**E3b.** Only the easel got slips, so the puzzle table missed out.
+**E3b.** Check which station has the dot on this child’s sheet. Credit any other station, linked to slips going only to the dot. Dot at the easel: only the easel got slips, so the puzzle table missed out. Dot at puzzles: only the puzzle table got slips, so the easel missed out. Dot at blocks, books, clay or tiles: only that station got slips, so any other station missed out. Naming the station with the dot as left out misses.
 
 **E4a.** The bird on plain paper.
 

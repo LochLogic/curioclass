@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+The 25-minute route now adds up. Read the changed lines beside the section plan and added up the full and 25-minute routes.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"day:computer-science-grade-2:7": {"courses/computer-science-grade-2/u02-1/d007.md": "a35500e18501ced8"}} -->
