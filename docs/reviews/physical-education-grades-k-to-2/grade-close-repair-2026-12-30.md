@@ -52,4 +52,6 @@ Left:
 
 s13-X143, s15-E4, s22-E238-6 and s22-E239-6.
 
-Units 13, 15 and 22 need a fresh key read for these four questions.
+Units 13, 15 and 22 needed a fresh key read for these four questions. On 2026-12-30 s13-X143 and s15-E4 passed. The two unit 22 questions failed because the key closed its list of reasons. The key is now open and a new reader takes them again.
+
+Small wording note, left as it is: the key line of s15-E4 names two benefits and does not say that other sound benefits count. The day page does say so.

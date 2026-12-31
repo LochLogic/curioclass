@@ -1896,3 +1896,6 @@ us-history-i,7,key,2026-12-30,fail,yes,docs/reviews/us-history-i/key-read-u7-202
 us-history-i,7,key,2026-12-30,fail,yes,docs/reviews/us-history-i/key-read-u7-20261230-72c.md,us-history-i-u07-20261230-3,not settled: s07-E9
 us-history-i,7,key,2026-12-30,pass,yes,docs/reviews/us-history-i/key-read-u7-20261230-72d.md,us-history-i-u07-20261230-4,
 world-history-ii,5,key,2026-12-30,incomplete,yes,docs/reviews/world-history-ii/key-read-u5-20261230-53.md,world-history-ii-u05-20261230-1,
+physical-education-grades-k-to-2,13,key,2026-12-30,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u13-20261230-a.md,physical-education-grades-k-to-2-u13-20261230-1,
+physical-education-grades-k-to-2,15,key,2026-12-30,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u15-20261230-a.md,physical-education-grades-k-to-2-u15-20261230-1,
+physical-education-grades-k-to-2,22,key,2026-12-30,fail,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u22-20261230-a.md,physical-education-grades-k-to-2-u22-20261230-1,"not settled: s22-E238-6, s22-E239-6"
