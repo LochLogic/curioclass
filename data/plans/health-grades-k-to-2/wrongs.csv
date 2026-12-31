@@ -238,7 +238,7 @@ s07-P36-1,Picks up the pill to take it to the teacher.,,,x,Notice the choice. Le
 s07-P36-2,Starts across alone.,,,F,Wait for adult help before crossing.
 s07-P36-3,Requires permission for every drink during the open break.,,,G,The class water station is open for free use.
 s07-P36-4,Puts the road in the child pile.,,,F,Seek help crossing and taking medicine. Water during the open break is a free choice.
-s07-P36-5,Says stop once but stays in the game.,,,K,Move away to a trusted helper. A refusal first is optional.
+s07-P36-5,Says stop once but stays in the game and tells no one.,,,K,"Move away to the coach and tell what happened by sign, picture or words. A refusal first is optional."
 s07-P36-6,Indicates the color of the coach's shirt.,,,I,Indicate continued pressure or a risk of harm.
 s07-P37-1,Paz checks by color alone.,,,H,Indicate the trusted caregiver or school adult responsible for medicine.
 s07-P37-2,Shows only the plea.,,,A,Indicate the event after addressing the listener.
@@ -655,11 +655,11 @@ s14-P72-6,I cannot say anything because you like stamping.,,,H,Communicate a cle
 s14-P72-7,Says one more stamp after stop is fine.,,,B,Distinguish immediate stopping from an extra stamp.
 s14-P72-8,I know what I want. That is enough.,,,x,Reflect the shared wish to start on the square.
 s14-P73-1,Points to an empty room.,,,x,Identify the reachable recess teacher.
-s14-P73-2,Keep arguing until someone gives up.,,,F,Address the teacher for support in settling the disagreement.
+s14-P73-2,Keep arguing until someone gives up.,,,F,Ask the teacher for support and tell that taking turns with colors failed.
 s14-P73-3,Decides before hearing the other player.,,,x,Listen after naming what happened.
 s14-P73-4,Only my start matters.,,,x,Reflect the wish to start in the square.
 s14-P73-5,Asks once and gives up.,,,A,"In this safe rehearsal state a limit, repeat stop on continuation, leave and tell a trusted adult. Never delay real help."
-s14-P73-6,Only one has room.,,,x,Show both players with room to start side by side.
+s14-P73-6,Only one player has room to move.,,,x,Show both players starting side by side with a clear path each.
 s14-P73-7,Gives up after one request.,,,A,Use the same four observations as for Kim. Repeat the action only after the first response.
 s14-P74-1,Faces the answer toward a neighbor.,,,x,Shield the work without showing any answers.
 s14-P74-2,Asks once and gives up.,,,A,Use the same four observations as for Pat. Show the repeat after the first response.

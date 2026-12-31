@@ -19,6 +19,6 @@ Teacher only. Read one voice, move the marker, then read the other. Say “We ma
 
 **72** “We both stepped here.” Switch. “I heard you want to start here.” Try a side-by-side start. Shrink the square. Bring the recess teacher into view. At the stamp pad read “Keep stamps off my page.” Compare the page left alone with one extra print.
 
-**73** Leave strips down. “The players still disagree about the mural border.” Show the recess teacher. Repeat the square and borrowed toy lines only.
+**73** Leave strips down. “At the mural border the players tried alternating colors and are still stuck.” After children point to a helper, show the recess teacher. “Teacher, our color plan didn't work. Please help us.” Repeat the square and borrowed toy lines only.
 
 **74** After independent work only, “Water keeps splashing over the edge onto a paper child.” Switch the edge for the retry.
