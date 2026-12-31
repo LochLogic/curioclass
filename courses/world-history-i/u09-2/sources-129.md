@@ -19,9 +19,29 @@ Museo Galileo and Understanding Science, paraphrased.
 
 Trace possible revisions. Start one line with a question and one with a surprise.
 
-Telescope ______ → ______ → ______
+**Telescope**
 
-Microscope ______ → ______ → ______
+____________________________________________
+
+→
+
+____________________________________________
+
+→
+
+____________________________________________
+
+**Microscope**
+
+____________________________________________
+
+→
+
+____________________________________________
+
+→
+
+____________________________________________
 
 Why do new detail and independent checks matter for both?
 

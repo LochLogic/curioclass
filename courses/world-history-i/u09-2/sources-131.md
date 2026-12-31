@@ -9,7 +9,7 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 
 Invented. A copy made in 1660 describes a view recorded in 1620. Date each event.
 
-**Galileo.** Through a telescope Galileo recorded changes in the illuminated portion of Venus. His argument addressed a proposal already made by Copernicus. What could a second observer with a working instrument check?
+**Galileo.** Through a telescope Galileo recorded changes in the illuminated portion of Venus. His argument addressed a proposal already made by Copernicus. How could another observer and a maker help check the telescope report?
 
 Museo Galileo, paraphrased.
 

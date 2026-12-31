@@ -19,7 +19,7 @@ Westfries Museum, 1621 and Exploitation, and Rijksmuseum, Atlantic trade history
 
 Inside Indonesia, 2024, and Banda Journal, paraphrased.
 
-**Living memory.** On Kei, people in Banda Eli speak tur wandan and pass on oral accounts of their ancestors’ displacement.
+**Living memory.** On Kei, people in Banda Eli speak tur wandan and pass on oral accounts of their ancestors’ displacement. Songs also remember how an ancestor chose Kei as a new home.
 
 Westfries Museum, Echo, paraphrased.
 

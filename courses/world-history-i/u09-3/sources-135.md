@@ -7,7 +7,7 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Who controlled encounters?
 
-**K. Kaempfer, The History of Japan, volume II, book V, chapter I, p. 397.** The chief interpreter hired horses and porters for the visitors and their baggage. He had to have everything ready when the commander chose to depart.
+**K. Kaempfer, The History of Japan, volume II, book V, chapter I, p. 397.** The chief interpreter hired horses and porters for the visitors and their baggage. He had to have everything ready when the Japanese commander of the escort chose to depart.
 
 Public domain. Original paraphrase of Scheuchzer’s English translation, London, 1727.
 

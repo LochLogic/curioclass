@@ -27,7 +27,7 @@ Invented chart. Start at each × and head north. Avoid the reef.
 
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two starts with a reef between them" viewBox="0 0 355 92" width="100%" style="max-width:355px;font:16px Arial"><text x="48" y="79">×</text><text x="276" y="79">×</text><text x="120" y="31">▧ reef</text><text x="310" y="22">N ↑</text></svg>
 
-List a problem for each aid. Defend one choice for a crowded channel.
+For each aid, list a problem it helps solve and one it leaves unsolved. Defend one choice for a crowded channel.
 
 ____________________________________________
 
