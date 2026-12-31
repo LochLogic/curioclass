@@ -15,6 +15,19 @@ Allow 15 minutes to inspect grips, foam balls, cone tees, shoes and dry level fo
 
 One player enters on a sweep and “Go” after clearance. Stay well back beside the lane. Nobody pitches, catches or stands in front. Raise a palm and call “Stop” for any intrusion. Keep hold through the finish, then lay the bat down. Collect only on your signal after all bats are down. Check again before restarting. Move the cone out of reach before drops. Watch each first try. Let a poor drop fall. Never rush a reset to finish a round.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
+## One shared mark
+
+On 208 and 209, if the tee and drop cannot have separate marks, skip the three-minute Groups round and give its time to the lane.
+
+- **Tee.** Give five hits of ten seconds each.
+- **Clear.** Park the bat. Take ten seconds to remove the cone and recheck.
+- **Drop.** Give each child the cue, then five drops of ten seconds each.
+- **Reset.** Fetch, put the cone back and rotate, 30 seconds on 208 and 40 on 209.
+
+Six visits take 140 seconds each on 208 and 150 on 209.
+
 ## One cue at a time
 
 Show “side to the target, eyes on the ball, level swing.” Watch the middle. On 207 hide the team-talk strip after guided practice.
@@ -32,6 +45,6 @@ Use pictures for mistakes. Put teaching pictures away before each exit and the s
 
 ## A place for everyone
 
-Use controlled steps indoors in wet weather. Pause for water and shade in heat. Follow school, family and nurse plans, stop for symptoms and offer rest or a watcher role. Adjust the tee or offer a larger foam ball or stable seated space with full clearance. Use a soft noodle with a loose rolled sock where permitted. Without a clear lane or suitable gear, mime with empty hands and leave contact open for a supervised try elsewhere.
+Use controlled steps indoors in wet weather. Pause for water and shade in heat. Follow school, family and nurse plans and offer rest or a watcher role. Adjust the tee or offer a larger foam ball or stable seated space with full clearance. Use a soft noodle with a loose rolled sock where permitted. Without a clear lane or suitable gear, mime with empty hands and leave contact open for a supervised try elsewhere.
 
 Assign mixed groups privately. No touching to correct, rankings or comments on bodies. Offer a reset or the school counselor. If a child shares a worry, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.

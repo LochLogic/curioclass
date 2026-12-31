@@ -15,6 +15,8 @@ Use lanes.md. Check dry footing, shoes, seams, wall, overhead space and covers. 
 
 Plan pairs privately. Keep an arm's length clear all around, with extra room for aids. Stop on voice and raised palm. Wait for a ready partner. Send one way away from faces. Keep hard-floor bounces low. Stop everyone before walking on release to collect a ball. No contact or chasing.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## First tries
 
 Watch before independent practice. Mark the first one-hand attempt before coaching. Give one quiet cue and let the child try again. Practice runs on one signal between visits, set out in lanes.md, so you are free to watch. Follow specialist, nurse and family guidance. Offer a stable seat, a slower ball, a closer spot, a feeding role or rest as directed. Use sound or contrast and preview boundaries by touch. Take missed turns later. Rehearse whole movements without equipment, then borrow both kinds of ball for the watch.

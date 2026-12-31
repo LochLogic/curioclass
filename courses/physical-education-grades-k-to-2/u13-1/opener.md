@@ -15,6 +15,8 @@ Use the space map, a drum or live taps, six private records, a pencil, practice 
 
 Read all print aloud. Say the settings are made up for practice. Keep day 136's baseline separate, six groups of five for 30 seconds each and a minute to retry. After that, set equipment within reach and show each new action alone before its three-minute round. Watch six groups of five for 25 seconds each while others pulse. Within each turn save the first attempt, offer one cue privately and look again. In the final 30 seconds signal everyone, scan, correct, repeat and reset. Build at least fifteen brisk minutes within each child's range, including active watchers. Keep feedback about movement. No comparisons, penalties, public picks or comments on bodies.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## Whose dance?
 
 Before using a cultural name, require a sensitivity read confirming current teaching use with the relevant Danish, Dutch or Mexican sources. Read the place credit aloud. These are short classroom excerpts. Use live sound, no costumes, imitation of a people or sacred or ceremonial material. If unresolved, cover names and credits and practice original circle balance or partner taps. For assessment choose a documented alternative open to teaching with the same movement demands. Teach it first and update its credit and all spoken and printed names together. A voluntary family contribution on day 143 needs the same checks and familiar moves. Otherwise keep the three dances.
@@ -39,6 +41,6 @@ Use adult contrasts. Watch six by name at each closure, three at a time for a mi
 
 ## Access and care
 
-Offer signs, home language, tracing or “I feel the beat when I ___.” Allow a pass in talk. Use a felt pulse, audible steps, shorter strip, wheeled route, steady support or seated changes of level. Set partners privately without gender roles. Offer side-by-side work or a solo turn with the teacher. Follow family, specialist and nurse directions. Stop for discomfort and use the school response plan. Offer rest or cue watching and return to movement when cleared.
+Offer signs, home language, tracing or “I feel the beat when I ___.” Allow a pass in talk. Use a felt pulse, audible steps, shorter strip, wheeled route, steady support or seated changes of level. Set partners privately without gender roles. Offer side-by-side work or a solo turn with the teacher. Follow family, specialist and nurse directions. Offer rest or cue watching and return to movement when cleared.
 
 Allow a private reset. Name the school counselor. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
