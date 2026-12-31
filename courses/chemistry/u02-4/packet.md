@@ -57,4 +57,5 @@ Both outlines fit. J binds eight times in ten trials and K once in ten. Explain 
 |     |     |     |     |
 |     |     |     |     |
 |     |     |     |     |
+
 Write one paragraph per comparison in your notebook. Attach all three. Mark revisions with the date.

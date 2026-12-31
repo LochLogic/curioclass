@@ -31,7 +31,7 @@ Later caption by Lee Moss • A banner above the cloud.
 
 From weather reports • Warm air rises in this storm. Clouds can form as the air rises.
 
-The hall clerk wrote separately about this storm. “First thunder at the hall, 2:20.”
+The hall clerk wrote this before seeing Ari’s log. “I heard the first thunder at the hall at 2:20.”
 
 **5 | Inside the Hall** by Sam Vale
 
@@ -53,4 +53,4 @@ The warm air arrow points up below a cloud.
 
 2 • I moved away from the windows. The next rumble came before the bell. Bells sound nicer.
 
-4 • Clerk’s entry. Bell first, then another rumble.
+4 • The clerk wrote before reading either report. “I heard the bell before the next rumble.”

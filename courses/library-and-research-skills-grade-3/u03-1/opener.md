@@ -9,7 +9,7 @@ credit: Curio Class
 
 ## Two listeners
 
-Open Window Log. Ari heard thunder at 2:10. Would a book with the same time give us another witness? Follow its trail. A writer who copied Ari adds no new listener. A clerk who made a separate entry does. Check that both mean the same event. Leave a disputed time open.
+Open Window Log. Ari heard thunder at 2:10. Would a book with the same time give us another witness? Follow its trail. A writer who copied Ari adds no new listener. A clerk who heard the storm and wrote before seeing Ari’s log does. Check that both mean the same event. Leave a disputed time open.
 
 ## Set out
 
