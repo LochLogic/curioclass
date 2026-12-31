@@ -14,7 +14,7 @@ bring this page up to date: [RESET-CHECKLIST.md](RESET-CHECKLIST.md).
 
 **The writing lanes are paused until the next Codex reset, expected 2026-12-31 (Lemay, 2026-12-30, late evening).** The PC was
 shut down that night, so nothing starts by itself. Every lane has a STOP file, its work is committed, and it already holds the lead's
-signed copies. When the pool is back: `bash /s/CurioClass/_scratch/lane-restart.sh <lane>...`, core subjects first,
+signed copies. When the pool is back: `bash /s/CurioClass/_scratch/lane-restart.sh <lane>...`, core subjects only for the next run (Lemay, 2026-12-31; this replaces "core first, then the rest"),
 then the rest once every core lane that can run is running.
 
 **Every finished course passed its final check on 2026-12-30.** Science 8, Health K to 2, PE K to 2, computer science 2 and 3, career 9 to 12, and
