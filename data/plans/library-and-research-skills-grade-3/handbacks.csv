@@ -1,6 +1,6 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1a,own,5,B,Return in Warm-up. Model for all in Together. Coach during five independent report minutes.
-1,2,s01-X1b,own,0,H,Return in Warm-up. Model for all in Together. Coach during five independent report minutes.
+1,2,s01-X1a,own,5,B,"Return in Warm-up. Model for all in Together. Coach during five independent report minutes. If day 2 is lost, return in day 3’s first three minutes. Check each label against the winner sign or the route and log."
+1,2,s01-X1b,own,0,H,"Return in Warm-up. Model for all in Together. Coach during five independent report minutes. If day 2 is lost, return in day 3’s first three minutes. Check each label against the winner sign or the route and log."
 2,3,s01-X2a,Warm-up,3,G,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
 2,3,s01-X2b,Warm-up,0,G,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
 2,3,s01-X2c,Warm-up,0,E,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.

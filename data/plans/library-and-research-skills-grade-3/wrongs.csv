@@ -68,8 +68,8 @@ s02-X12b,Film seats found nothing. Movie seats.,,,C,Use only for the demonstrate
 s02-X12c,Same catalog again.,,,D,Use only for the demonstrated error.
 s02-X12d,South because of the titles.,,,E,Use only for the demonstrated error.
 s02-X12e,Read the rest.,,,F,Use only for the demonstrated error.
-s02-X12f,Give the school name.,,,G,Use only for the demonstrated error.
-s02-X12g,Sun because it is easy.,,,H,Use only for the demonstrated error.
+s02-X12f,Send the school name with the message.,,,G,Use only for the demonstrated error.
+s02-X12g,Jo is right because fog is short.,,,H,Use only for the demonstrated error.
 s02-X12h,Share it.,,,I,Use only for the demonstrated error.
 s02-X12i,Keep going.,,,J,Use only for the demonstrated error.
 s02-X12i,Throw it.,,,K,Use only for the demonstrated error.
@@ -156,9 +156,9 @@ sC-P14-6,Only the second result is recorded.,,,C,Use the unit 2 meaning for this
 sC-P14-7,Fiction because it starts with P.,,,E,Use the unit 2 meaning for this job.
 sC-P14-8,I keep reading.,,,F,Use the unit 2 meaning for this job.
 sC-P14-9,The gate has shade.,,,A,Use the unit 1 meaning for this job.
-sC-B14-1,What kind of clay did they use?,,,L,Use the unit 1 meaning for this job.
-sC-B14-1,The pot has a rim.,,,A,Use the unit 1 meaning for this job.
-sC-B14-1,Which pot will I like best next year?,,,C,Use the unit 1 meaning for this job.
+sC-B14-1,What color paper did you use?,,,L,Use the unit 1 meaning for this job.
+sC-B14-1,The fan has folds.,,,A,Use the unit 1 meaning for this job.
+sC-B14-1,Which fan will I like best next year?,,,C,Use the unit 1 meaning for this job.
 sC-B14-2,Thick.,,,B,Use the unit 1 meaning for this job.
 sC-B14-3,Thin.,,,H,Use the unit 1 meaning for this job.
 sC-B14-4,A guide because its cover shines.,,,D,Use the unit 1 meaning for this job.
@@ -175,7 +175,7 @@ sC-B14-9,Flute bag found Carry It.,,,C,Use the unit 2 meaning for this job.
 sC-B14-10,Check that catalog again.,,,D,Use the unit 2 meaning for this job.
 sC-B14-11,Right because Van starts with V.,,,E,Use the unit 2 meaning for this job.
 sC-B14-12,Study the scary words.,,,F,Use the unit 2 meaning for this job.
-sC-B14-13,Send the photo for the riddle.,,,G,Use the unit 2 meaning for this job.
+sC-B14-13,Fill in the phone number and full name.,,,G,Use the unit 2 meaning for this job.
 sC-B14-14,Mud because it is short.,,,H,Use the unit 2 meaning for this job.
 sC-B14-15,Write it for the helper.,,,I,Use the unit 2 meaning for this job.
 sC-B14-16,Keep using it alone.,,,J,Use the unit 2 meaning for this job.
@@ -255,6 +255,7 @@ s04-E3,"Roots, pad, with no conclusion.",,,H,Connect a detail to what the eviden
 s04-E4,"Wind Path, Ren Yu, diagram.",,,C,Check each entry against its own cover.
 s04-E5,Change one word.,,,D,"Cover the line, retell and give credit."
 s04-E6,It is about spinners.,,,E,Read one row for a result.
+s04-E7,Great job!,,,F,Praise alone gives the maker no change to make.
 s04-E7,Add the year.,,,F,Look for a useful change. The year is already there.
 s04-P21-1,The park gate.,,,x,Turn a topic into a request for a location.
 s04-P21-2,It always lives there.,,,G,Keep a guess separate from a sighting.
