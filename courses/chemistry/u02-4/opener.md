@@ -52,7 +52,7 @@ After the one-minute front retry, give one minute to trace the water cue and one
 
 ## Day 31 case for open revision turns
 
-Display [[s02-C31]] with the Two solids drawings on Repair contrasts at the start of revision. Keep this check folded until the student has drawn and written.
+Display [[s02-C31]] with Two solids from the start. Fold this check until the student finishes.
 
 R fits Drawing 1. Its charged particles stay at sites in the solid. Melted, they move past one another and carry charge across the sample. S fits Drawing 2. Its linked neutral atoms leave no charge free to travel across it in either state. High melting supports strong attractions or links in both but does not say which kind. Neither solid showed a detectable current under these conditions. That alone cannot name the structure or rule out small local charge motion. The melted test separates these two drawings without ruling out others. Other sound limits count, such as a current too small to detect.
 
