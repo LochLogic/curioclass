@@ -16,9 +16,9 @@ Keep the answer section covered. Read the first picture in the opening. Speak ea
 
 ## Four rotations
 
-Each row takes five minutes. During the first minute point out the pictures and tell what will change the second time. Demonstrate one contrast on a different object, such as a watering hose instead of the sprinkler. When a step is missing for more than a third, model that step for all. Otherwise coach the matching group. Children work on all four rows, with extra help at their own station.
+Each row takes five minutes. During the first minute point out the pictures and tell what will change in the neighbor round. Demonstrate one contrast on a different object, such as a watering hose instead of the sprinkler. When a step is missing for more than a third, model that step for all. Otherwise coach the matching group. Children work on all four rows, with extra help at their own station.
 
-Read the numbered cues for the first round and repeat with the change for the second. Use 18 seconds per cue for five cues. For seven cues use 12 seconds each and six seconds to finish. Read briefly, then pause for silent responses. In the second round partners show simultaneously, compare and try again. Use the last minute for the comparison below and tidying. Give a separate five-minute classroom turn for any step needing longer. Give spoken turns 45 seconds each.
+Take two minutes for the first round and read each numbered cue once. At the fan give cue 2 about 45 seconds and the others about 18 each. At the hand give each cue about 24 seconds. With seven cues allow about 17 seconds each. Read briefly, then pause for silent responses. In the next minute neighbors take 30 seconds each to try one step with the change, the circled step if it is in this row, or else the one you just modeled. The other watches and shows one more way. Coach the matching group during this minute. Use the last minute for the comparison below and covering the row. Give a separate five-minute classroom turn for any step needing longer. Give spoken turns 45 seconds each.
 
 ### Fan
 
@@ -94,7 +94,7 @@ In round two a seed packet spills. Signal with a fist instead. In the solo try a
 
 ## One more try
 
-Name the four solo changes in order. Give only the changed settings, without showing answers. Say “Use your picture. Try your step alone in this new story.” Children can signal, draw on the back or use a private scribe. Use the same look-fors with the changed objects. A child practicing an action uses a blank space for the tick. Give the new signal during the work. For the hand drawing, accept a picture of an opening hand if the child chose that movement. Clarify the meaning before marking. For an extra need, vary a concrete detail again, such as the item getting wet, the source of a sound, the shared tool or the class signal.
+Name the four solo changes in order in 40 seconds. Give only the changed settings, without showing answers. Say “Use your picture. Try your step alone in this new story.” Children can signal, draw on the back or use a private scribe. Use the same look-fors with the changed objects. A child practicing an action uses a blank space for the tick. Give the new signal during the work. For the hand drawing, accept a picture of an opening hand if the child chose that movement. Clarify the meaning before marking. For an extra need, vary a concrete detail again, such as the item getting wet, the source of a sound, the shared tool or the class signal.
 
 ## Exit ticket
 
