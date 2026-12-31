@@ -9,13 +9,13 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Invented for practice. Use only your marked letter.
 
-Reflect (7, -4) across the vertical axis.
+**J.** Folding across the vertical axis keeps the height. (-4, 3) lands on (4, 3). **Try.** A dot lies seven units right and four down from zero. Reflect it across the vertical axis. Give its new pair.
 
 _________________________________________________________
 
-Mark four quarter steps from zero.
+**L.** Equal gaps get equal changes. Label 0, 1, 2, not 0, 1, 3. **Try.** Mark one full unit from zero in third steps. Label every mark.
 
 _________________________________________________________
 

@@ -17,7 +17,7 @@ Compare 2(8 + 20) and 8(2 + 5) with 16 + 40. Check both by multiplying back.
 
 _________________________________________________________
 
-Why does the first product need another step?
+Why does the first product need another step? Explain where to stop.
 
 _________________________________________________________
 
