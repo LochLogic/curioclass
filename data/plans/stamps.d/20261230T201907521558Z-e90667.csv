@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+prog:arts-and-music:da,data/progressions/arts.csv#strand=da,e077595efd11beb5,2026-12-30,docs/reviews/progressions/stamp-read-k5-strands-contrib.md,Claude contributor read,pass,delta,data/progressions/arts.csv#strand=da@da42614cb79582bb,,,

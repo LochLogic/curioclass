@@ -323,3 +323,78 @@ s02-F31-I,The melt splits UVW into atoms.,,,I,Check the corrected front against 
 s02-F31-J,Condensation splits RS into atoms.,,,J,Check the corrected front against the fresh retry in the day 32 return minute.
 s02-C29,The higher boiling temperature settles it. We can ignore vapor pressure.,,,x,Ask which inference each matched pattern supports before ranking.
 s02-C31,Both melt at high temperatures so both have the same structure.,,,x,Ask which observation the two drawings would have to explain differently.
+s03-X32,Dissolved calcium no longer exists.,,,E,Use only for this claim. Ask about omissions.
+s03-X33,Steeper slopes for harder rocks isolate composition.,,,M,Use only for this claim. Ask about omissions.
+s03-X33,Rock must melt to make grains.,,,B,Use only for this claim. Ask about omissions.
+s03-X33,One run proves consistency.,,,O,Use only for this claim. Ask about omissions.
+s03-X34,The film counts as my own bottle measurement.,,,N,Use only for this claim. Ask about omissions.
+s03-X34,A ruler marked in millimeters shows hundredths of a millimeter.,,,P,Use only for this claim. Ask about omissions.
+s03-X35,Moving loose grains is weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-X36,All rocks respond equally in acid.,,,H,Use only for this claim. Ask about omissions.
+s03-X36,One replacement trial will prove consistency.,,,O,Use only for this claim. Ask about omissions.
+s03-X37,Each molecule grew when frozen.,,,F,Use only for this claim. Ask about omissions.
+s03-X37,All rocks dissolve equally.,,,H,Use only for this claim. Ask about omissions.
+s03-X38,Little warming proves no storage.,,,I,Use only for this claim. Ask about omissions.
+s03-X38,Composition differences cannot matter here.,,,M,Use only for this claim. Ask about omissions.
+s03-X38,No light enters water.,,,J,Use only for this claim. Ask about omissions.
+s03-X38,Dissolved particles disappear.,,,E,Use only for this claim. Ask about omissions.
+s03-X38,First melt measures viscosity.,,,L,Use only for this claim. Ask about omissions.
+s03-X39,Magnesium disappears in solution.,,,E,Use only for this claim. Ask about omissions.
+s03-X39,Frozen molecules swell.,,,F,Use only for this claim. Ask about omissions.
+s03-X39,The pool stores no heat.,,,I,Use only for this claim. Ask about omissions.
+s03-X39,All light stops at the surface.,,,J,Use only for this claim. Ask about omissions.
+s03-X39,Easier flow measures melting onset.,,,L,Use only for this claim. Ask about omissions.
+s03-P37,Crossing slope with moisture isolates moisture.,,,M,Use only for this claim. Ask about omissions.
+s03-P37,Copied values count as my readings.,,,N,Use only for this claim. Ask about omissions.
+s03-P37,One trial proves repeatability.,,,O,Use only for this claim. Ask about omissions.
+s03-P37,An unmarked cup reads 0.01 mL.,,,P,Use only for this claim. Ask about omissions.
+s03-P39,Dissolved ions cease to exist.,,,E,Use only for this claim. Ask about omissions.
+s03-P39,Ice molecules enlarge.,,,F,Use only for this claim. Ask about omissions.
+s03-P39,Transport means weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-P39,All rock must melt.,,,B,Use only for this claim. Ask about omissions.
+s03-P39,Water stores no heat.,,,I,Use only for this claim. Ask about omissions.
+s03-P39,Light never enters.,,,J,Use only for this claim. Ask about omissions.
+s03-P39,Rain melts cold cliffs.,,,K,Use only for this claim. Ask about omissions.
+s03-P39,Flow is melting onset.,,,L,Use only for this claim. Ask about omissions.
+s03-E1,Crossing slope with moisture isolates moisture.,,,M,Use only for this claim. Ask about omissions.
+s03-E1,Copied values count as my readings.,,,N,Use only for this claim. Ask about omissions.
+s03-E1,One trial proves repeatability.,,,O,Use only for this claim. Ask about omissions.
+s03-E1,An unmarked cup reads 0.01 mL.,,,P,Use only for this claim. Ask about omissions.
+s03-E2,Dissolved ions cease to exist.,,,E,Use only for this claim. Ask about omissions.
+s03-E2,Ice molecules enlarge.,,,F,Use only for this claim. Ask about omissions.
+s03-E2,Transport means weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-E2,All rock must melt.,,,B,Use only for this claim. Ask about omissions.
+s03-E2,Water stores no heat.,,,I,Use only for this claim. Ask about omissions.
+s03-E2,Light never enters.,,,J,Use only for this claim. Ask about omissions.
+s03-E2,Rain melts cold cliffs.,,,K,Use only for this claim. Ask about omissions.
+s03-E2,Flow is melting onset.,,,L,Use only for this claim. Ask about omissions.
+s03-T1a,Salt ceased to exist.,,,E,Use only for this claim. Ask about omissions.
+s03-T1a,Ice molecules grew.,,,F,Use only for this claim. Ask about omissions.
+s03-T1a,Movement is weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-T1a,Every rock dissolves equally.,,,H,Use only for this claim. Ask about omissions.
+s03-T1b,Unequal contact times isolate material.,,,M,Use only for this claim. Ask about omissions.
+s03-T1b,One run proves consistency.,,,O,Use only for this claim. Ask about omissions.
+s03-T1b,Report extra decimals beyond scale marks.,,,P,Use only for this claim. Ask about omissions.
+s03-T2a,Water cannot store energy.,,,I,Use only for this claim. Ask about omissions.
+s03-T2a,No light enters the water.,,,J,Use only for this claim. Ask about omissions.
+s03-T2b,Pressure need not match.,,,M,Use only for this claim. Ask about omissions.
+s03-T2b,Rain melts cold rock.,,,K,Use only for this claim. Ask about omissions.
+s03-T2b,Viscosity is melting temperature.,,,L,Use only for this claim. Ask about omissions.
+s03-X41a,Evaporation destroys water.,,,A,Use only for this claim. Ask about omissions.
+s03-X41a,Sand must melt first.,,,B,Use only for this claim. Ask about omissions.
+s03-X41b,Negative ends attract.,,,C,Use only for this claim. Ask about omissions.
+s03-X41b,Mantle is entirely liquid.,,,D,Use only for this claim. Ask about omissions.
+s03-X41c,Dissolved crust ceases to exist.,,,E,Use only for this claim. Ask about omissions.
+s03-X41c,Movement is weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-X41c,All crusts dissolve equally.,,,H,Use only for this claim. Ask about omissions.
+s03-X41d,Each molecule grows.,,,F,Use only for this claim. Ask about omissions.
+s03-X41e,Water stores no energy.,,,I,Use only for this claim. Ask about omissions.
+s03-X41e,Light stops at the surface.,,,J,Use only for this claim. Ask about omissions.
+s03-X41f,Water melts the cold ledge.,,,K,Use only for this claim. Ask about omissions.
+s03-X41f,Drain time measures onset.,,,L,Use only for this claim. Ask about omissions.
+s03-X41g,Change both factors again.,,,M,Use only for this claim. Ask about omissions.
+s03-X41g,Copy the partner's row.,,,N,Use only for this claim. Ask about omissions.
+s03-X41g,One run proves consistency.,,,O,Use only for this claim. Ask about omissions.
+s03-X41g,Read hundredths of a centimeter.,,,P,Use only for this claim. Ask about omissions.
+s04-R1,6.2 × 10⁷ particles.,,,H,Use only for this exponent error.
+s04-R2,8 × 10²⁰ particles.,,,I,Use only for this exponent error.

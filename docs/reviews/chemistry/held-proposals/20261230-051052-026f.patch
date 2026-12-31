@@ -1,0 +1,15 @@
+diff --git a/courses/chemistry/u02-3/draft.md b/courses/chemistry/u02-3/draft.md
+index 3febafc0b6..79babbb441 100644
+--- a/courses/chemistry/u02-3/draft.md
++++ b/courses/chemistry/u02-3/draft.md
+@@ -6,7 +6,9 @@ version: draft
+ credit: ours
+ ---
+ 
+-# Private conductor cue
++# Conductor cue
++
++Keep this draft private.
+ 
+ Name __________________________   Date __________
+ 

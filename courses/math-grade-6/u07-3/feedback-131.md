@@ -2,27 +2,29 @@
 piece: blank
 course: math-grade-6
 unit: 7.3
-version: draft
+version: draft 2
 credit: ours
 ---
 # Opening 131
 
 Name __________________________   Date __________
 
-Invented for practice. Complete the marked line. If none is marked, defend an earlier answer.
+Invented for practice. Do only your marked opening on scrap. Compare with the key when shown. Star a missed retry privately.
 
-Sign 35 meters below sea level.
+**A.** From sea level, 9 m down gives -9 m. **Try.** [[s07-P131-31]]
 
-_________________________________________________________
+**B.** Across zero, -2.5 goes to +2.5 and back to -2.5. **Try.** [[s07-P131-32]]
 
-Trace two flips of -9.6.
+**P.** Fold at 4. The point 4 on that crease stays still. **Try.** [[s07-P131-33]]
 
-_________________________________________________________
+**C.** -0.8 is higher than -1.6 on an upright line. **Try.** [[s07-P131-34]]
 
-Fold at zero and mark the fixed point.
+**New case.** [[s07-P131-35]]
 
-_________________________________________________________
+**Day 131 Teach only.** With a star, do just your letter.
 
-Which is higher, -7.8 or -8.1?
+**F.** [[s07-P131-41]] **H.** [[s07-P131-42]]
 
-_________________________________________________________
+**Day 133 Teach only.** With a star, do just your letter.
+
+**A.** [[s07-P133-41]] **B.** [[s07-P133-42]] **P.** [[s07-P133-43]] **C.** [[s07-P133-44]]

@@ -48,3 +48,32 @@ s01-P8-2,Gives the last move instead.,,,x,Review the observed order privately. N
 s01-P8-3,Gives the first move instead.,,,x,Review the observed order privately. No score.
 s01-P5-2,Wait for someone to tell me to stop.,,,F,
 s01-P5-3,I move into another player’s path.,,,B,
+s02-X12-1,Right throw with a right step.,,,A,
+s02-X13-1,Rigid arms knock it away.,,,B,
+s02-X14-1,The ball flies then bounces.,,,D,
+s02-X15-1,Left hand with left step.,,,A,
+s02-X16-1,Just score.,,,F,
+s02-X17-1,Looks at another station before contact.,,,H,
+s02-X18-1,Repeats the first step though neither foot moved on the last try.,,,G,
+s02-X19-1,Drops from the waist.,,,D,
+s02-E20-1,Four hits but steps on the throwing side every time.,,,A,
+s02-E20-2,Secures two middle only as stiff arms deflect the rest.,,,B,
+s02-E20-3,Rolls forward but crosses on release.,,,C,
+s02-E21-4,A waist-high release bounces over the gate.,,,D,
+s02-E21-5,Pushes from the chest.,,,E,
+s02-E21-6,Throw hard and score.,,,F,
+s02-E21-7,Marks the usual left step when both feet stayed still.,,,G,
+s02-X22-1,Chooses only a score.,,,F,
+s02-P12-1,Look only at my shoes.,,,x,Model the contrast and check the next try.
+s02-P12-2,Just get a hit.,,,F,Model the contrast and check the next try.
+s02-P12-3,Keep both arms locked.,,,B,Model the contrast and check the next try.
+s02-P12-4,At the far spot I step on the throwing side.,,,A,Model the contrast and check the next try.
+s02-P13-1,Start with the fastest steps.,,,x,Model the contrast and check the next try.
+s02-P14-1,Stop moving all at once.,,,x,Model the contrast and check the next try.
+s02-P15-1,Raise three fingers for three changes.,,,x,Model the contrast and check the next try.
+s02-P16-1,Run after it.,,,C,Model the contrast and check the next try.
+s02-P16-2,Nice roll.,,,F,Model the contrast and check the next try.
+s02-P17-1,Look only straight ahead.,,,x,Model the contrast and check the next try.
+s02-P18-1,Use the old edge.,,,x,Model the contrast and check the next try.
+s02-P19-1,Reach quickly from the very first step.,,,x,Model the contrast and check the next try.
+s02-P22-1,Begin at full speed.,,,x,Model the contrast and check the next try.

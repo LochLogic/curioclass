@@ -14,6 +14,8 @@ days: 73
 Print the title, fiction notice and numbered text only. Keep sources and rights off student copies.
 -->
 
+<!-- reading-text:start -->
+
 # The Label Committee
 
 **Invented for practice.**
@@ -25,6 +27,8 @@ Print the title, fiction notice and numbered text only. Keep sources and rights 
 **3** The committee placed two notes beside its label. One identified the source of a historical claim. The other explained why a medical term needed checking in a glossary as well as a general dictionary. A familiar word can become more precise in a specialist account. An unfamiliar ending does not make every part of a word mysterious.
 
 **4** The students chose a label that left room for further inquiry. It named a discovery, described organized work, and acknowledged that its short explanation could not contain every contribution. No short label is a panacea for every question a visitor might bring. Their display gave visitors a place to start. The sources were there for anyone who wanted to read further. A visitor could challenge the emphasis by returning to those sources.
+
+<!-- reading-text:end -->
 
 ## Sources and rights
 

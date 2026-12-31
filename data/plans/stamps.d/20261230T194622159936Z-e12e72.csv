@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+prog:arts-and-music:va,data/progressions/arts.csv#strand=va,27308a9a9c2b6dd8,2026-12-30,docs/reviews/progressions/stamp-read-arts-prog-1230-final-delta.md,Claude final read,pass,delta,data/progressions/arts.csv#strand=va@7d65a3d66ed96ca4,,,final

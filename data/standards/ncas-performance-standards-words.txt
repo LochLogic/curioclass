@@ -11,6 +11,8 @@
 # words: composition and theory strand lines added 2026-11-21 in the same form and limits, written from the downloaded strand handout (the source line above); never its wording.
 # words: 2026-11-26: MU:Cr2.1.Kb added and MU:Cr2.1.Ka narrowed to choosing (the two kindergarten Cr2.1 statements, see the id file note); MU:Cr1.1.3b "chosen" corrected to "given" (the national text gives the tonality or meter), from the music frame fix pass (docs/reviews/frame-music-theater-media-arts-fixes-2026-11-26.md); the same pass restored grades 6 to 8 parts the second-model read found dropped (MU:Cr1.1.6a both AB and ABA; expressive intent in MU:Cr1.1.6a to 8a; MU:Pr4.1.6a to 8a as music to perform, with expressive qualities, technical challenges and reasons in 7a and 8a; genre, culture and period in MU:Re8.1.7a and 8a), checked against the music handout by that read; the same pass also restored high school parts (varied forms in MU:Cr2.1.C.IIb and IIIb; function in MU:Pr4.2.C.IIIa and Pr4.3.C.IIIa; form and style in MU:Pr5.1.C.IIIb).
 # words: 2026-11-25: the MA:Cn10.1.* and MA:Cn11.1.* lines swapped back to their meanings (anchor 10 the student's own experience, anchor 11 society, culture and history, as in the other four disciplines), checked at the California standards page for MA:Cn10 grade 3, from the media arts frame fix pass; a words read checks each id's meaning against a source page, not only its wording.
+# words: 2026-12-30: eight grade 3 to 5 lines had dropped part of the statement (MA:Cr2.1.3, Cr3.1.3a, Re8.1.4, Cn10.1.5b, Cn11.1.4b, Cn11.1.5b; VA:Cr3.1.5a, Re7.1.4a). Corrected against the handouts, opened 2026-12-30; media arts from the corrected one (https://www.nationalartsstandards.org/sites/default/files/2021-11/Media%20Arts%20at%20a%20Glance%20-%20new%20copyright%20info.pdf).
+# words: 2026-12-30, second pass: nineteen grade 3 to 5 media arts and visual art lines rewritten so that none drops or adds a required action, after a cold read against the handouts.
 DA:Cr1.1.Ka	Move in response to music, pictures, objects, or other starting points.
 DA:Cr1.1.Kb	Try new ways to travel and stay in place, changing one dance element.
 DA:Cr1.1.1a	Try moves sparked by a starting point and name what inspired them.
@@ -267,7 +269,7 @@ MA:Cr1.1.K	Play with tools to find ideas for a media piece, then tell others.
 MA:Cr1.1.1	Show your media piece ideas by sketching and making models.
 MA:Cr1.1.2	Come up with many media ideas by brainstorming and improvising.
 MA:Cr1.1.3	Develop several media ideas using different tools, methods, or materials.
-MA:Cr1.1.4	Use sketching and mockups to set original goals for your media pieces.
+MA:Cr1.1.4	Set original goals for media pieces using different creative methods, like brainstorming or mockups.
 MA:Cr1.1.5	Imagine new ideas for media pieces from your experiences or others' work.
 MA:Cr1.1.6	Practice chosen creative methods to shape varied aims and fixes for media work.
 MA:Cr1.1.7	Apply chosen inventive processes, like prototyping, to make varied ideas and solutions.
@@ -278,7 +280,7 @@ MA:Cr1.1.III	Pair design principles with idea-making methods to freely produce o
 MA:Cr2.1.K	With help, shape ideas into a simple plan or model for a media project.
 MA:Cr2.1.1	With help, build sketches and mockups from your named ideas for media projects.
 MA:Cr2.1.2	Choose ideas, then create sketches and mockups for your media projects.
-MA:Cr2.1.3	Share and test your plans, sketches, and models before producing a media project.
+MA:Cr2.1.3	Turn ideas into plans and models, share them, and test them before producing media.
 MA:Cr2.1.4	Discuss, test, and combine plans and models while keeping goals and presentation in mind.
 MA:Cr2.1.5	Develop and test proposals and models, presenting them with goals and audience in mind.
 MA:Cr2.1.6	Organize plans, mockups, and production steps, then critique them against your purpose.
@@ -293,12 +295,12 @@ MA:Cr3.1.1a	Make and record media content, assemble it, and spot principles like
 MA:Cr3.1.1b	Try changes to a media piece, notice their effects, and use them to finish.
 MA:Cr3.1.2a	Make and combine content into whole media projects, using principles like positioning and attention.
 MA:Cr3.1.2b	Try changes while finishing media pieces and describe the expressive results.
-MA:Cr3.1.3a	Order varied content into purposeful, unified media projects, applying principles like movement and force.
-MA:Cr3.1.3b	Analyze how stressing certain elements changes effect and purpose while finishing a piece.
-MA:Cr3.1.4a	Arrange varied content to convey purpose, applying principles like balance and contrast.
+MA:Cr3.1.3a	Build and order varied content into one purposeful piece; describe and use chosen principles.
+MA:Cr3.1.3b	Practice and analyze how stressing certain elements changes effect and purpose while finishing pieces.
+MA:Cr3.1.4a	Arrange varied content to convey purpose and meaning, applying principles like balance and contrast.
 MA:Cr3.1.4b	Refine media pieces to produce intended effects by stressing chosen elements.
-MA:Cr3.1.5a	Make content, join its components to express meaning, and apply principles like emphasis.
-MA:Cr3.1.5b	Decide how elements can change for clear communication, then refine media pieces for clarity.
+MA:Cr3.1.5a	Make and join content to express meaning and purpose, using principles like emphasis.
+MA:Cr3.1.5b	Decide how changing elements aids clarity and intended effects; refine for clarity and purpose.
 MA:Cr3.1.6a	Try several approaches to make purposeful content, using principles like point of view.
 MA:Cr3.1.6b	Judge how changing elements could achieve intended effects, then refine pieces for the audience.
 MA:Cr3.1.7a	Coordinate production steps to merge content for meaning, using principles like narrative structure.
@@ -367,9 +369,9 @@ MA:Pr6.1.2a	Tell about presentation conditions and carry out tasks when showing 
 MA:Pr6.1.2b	Describe what presenting media was like and share the results.
 MA:Pr6.1.3a	Describe presentation conditions, then take roles and steps for sharing or distributing media.
 MA:Pr6.1.3b	Describe the experience, share results, and suggest ways to present better.
-MA:Pr6.1.4a	Explain presentation conditions and handle a role and its steps when sharing media publicly.
+MA:Pr6.1.4a	Explain presentation conditions and carry out a role and its steps when sharing media.
 MA:Pr6.1.4b	Explain how a presentation went and what to improve.
-MA:Pr6.1.5a	Weigh what different presentation formats offer, and fulfil a role in presenting media.
+MA:Pr6.1.5a	Compare what presentation formats offer and are for; fulfill a role and its processes.
 MA:Pr6.1.5b	Compare results of presentations and ways to improve.
 MA:Pr6.1.6a	Analyze presentation formats and complete varied tasks in presenting and distributing media.
 MA:Pr6.1.6b	Analyze how a presentation went and what to improve.
@@ -390,11 +392,11 @@ MA:Re7.1.1b	With help, name how different media pieces create different experien
 MA:Re7.1.2a	Name and describe what media pieces contain and the messages they carry.
 MA:Re7.1.2b	Name and describe how media pieces shape different experiences.
 MA:Re7.1.3a	Name and describe how parts of a media piece build its messages.
-MA:Re7.1.3b	Name and describe how techniques and styles steer the audience's experience.
+MA:Re7.1.3b	Name and describe how varied forms, methods and styles steer an audience's experience.
 MA:Re7.1.4a	Name and describe parts of a media piece, then explain how they build messages.
-MA:Re7.1.4b	Name and describe techniques and styles, then explain how they steer the audience's experience.
+MA:Re7.1.4b	Name, describe and explain how varied forms, methods and styles steer an audience's experience.
 MA:Re7.1.5a	Name, describe, and tell apart how parts of a piece build message and meaning.
-MA:Re7.1.5b	Name, describe, and tell apart how techniques and styles steer the audience's experience.
+MA:Re7.1.5b	Name, describe and tell apart how forms, methods and styles steer audience experience.
 MA:Re7.1.6a	Name and describe parts of a piece, then analyze how they build meaning.
 MA:Re7.1.6b	Name and describe techniques and styles, then analyze how they steer the audience's experience.
 MA:Re7.1.7a	Compare and analyze qualities of parts of media pieces and how they relate.
@@ -411,7 +413,7 @@ MA:Re8.1.K	With help, share what you notice about different media pieces.
 MA:Re8.1.1	With help, identify what different media pieces mean.
 MA:Re8.1.2	Decide what media pieces are for and mean, thinking about their context.
 MA:Re8.1.3	Judge what purposes and meanings media pieces carry, and describe the setting around them.
-MA:Re8.1.4	Decide and explain reactions to different media pieces, thinking about purpose and context.
+MA:Re8.1.4	Decide and explain reactions and interpretations of varied media, using purpose and context.
 MA:Re8.1.5	Compare personal and group readings of media pieces, weighing aim and context.
 MA:Re8.1.6	Analyze what different media pieces intend, using criteria given to you.
 MA:Re8.1.7	Analyze what varied media pieces intend and mean, using criteria you developed.
@@ -423,7 +425,7 @@ MA:Re9.1.K	Share what looks appealing in media pieces and what you might change.
 MA:Re9.1.1	Name effective parts of media pieces and possible changes, thinking about viewers.
 MA:Re9.1.2	Discuss how well media pieces work and how to improve them, given context.
 MA:Re9.1.3	Name basic criteria, evaluate media pieces, and consider improvements and context.
-MA:Re9.1.4	Use basic criteria to judge and improve media pieces and production steps in context.
+MA:Re9.1.4	Identify and use basic criteria to judge and improve media and production in context.
 MA:Re9.1.5	Set criteria to evaluate media pieces and production steps in context, with constructive feedback.
 MA:Re9.1.6	Choose criteria to judge media pieces and production processes in context, with constructive feedback.
 MA:Re9.1.7	Build criteria to evaluate media pieces and production processes in context, with constructive feedback.
@@ -438,11 +440,11 @@ MA:Cn10.1.1b	Share meaningful media experiences.
 MA:Cn10.1.2a	Draw on what you know, like, and have read, plus examples, to create media.
 MA:Cn10.1.2b	Discuss media experiences you had and what they meant and were for.
 MA:Cn10.1.3a	Draw on your own interests and outside sources, including examples, to create media.
-MA:Cn10.1.3b	Show how media shapes meanings, situations, or culture, for instance popular media.
+MA:Cn10.1.3b	Identify and show how media shapes meanings, situations or culture, for instance popular media.
 MA:Cn10.1.4a	Look into your interests and research, plus cultural knowledge, to inform media you create.
-MA:Cn10.1.4b	Show how media creates meaning and cultural experiences, for example in online spaces.
+MA:Cn10.1.4b	Examine and show how media creates meanings, situations or cultural experiences, for example online.
 MA:Cn10.1.5a	Gather and use your knowledge, interests, experiences, and outside sources to make media.
-MA:Cn10.1.5b	Show how media shapes cultural experience, for example news coverage and community events.
+MA:Cn10.1.5b	Study and show how media shapes meanings, situations and cultural experience, as news does.
 MA:Cn10.1.6a	Find, judge, and draw on inner and outer resources, including research, to create media.
 MA:Cn10.1.6b	Show media producing new meanings and experiences, for example around historical events.
 MA:Cn10.1.7a	Find, judge, and use varied sources, including strong example works, to guide creating media.
@@ -464,9 +466,9 @@ MA:Cn11.1.2b	Use media tools and spaces appropriately, keeping safety, fair play
 MA:Cn11.1.3a	Name how media touches daily and cultural life, shaping values and online behavior.
 MA:Cn11.1.3b	Examine media tools and spaces, using them appropriately with safety, fair play, and rules.
 MA:Cn11.1.4a	Explain, in words or media, how media ties to culture, like fantasy versus reality.
-MA:Cn11.1.4b	Examine media tools and spaces, using them with ethics and fair play.
-MA:Cn11.1.5a	Investigate how media ties into life and community, including advertising, history, and ethics.
-MA:Cn11.1.5b	Examine and discuss media tools and spaces, using them with ethics and media literacy.
+MA:Cn11.1.4b	Study media tools and spaces, and use them with ethics, fairness and rules.
+MA:Cn11.1.5a	Research and show how media ties to life and community, including commerce, history, ethics.
+MA:Cn11.1.5b	Study, discuss and use media tools and spaces with ethics, rules and media literacy.
 MA:Cn11.1.6a	Investigate how media connects to identity, history, entertainment, and community or cultural situations.
 MA:Cn11.1.6b	Analyze media tools and spaces, using them with fair use, copyright, and ethics.
 MA:Cn11.1.7a	Explore how media connects to different purposes and values, like careers and social media.
@@ -1024,7 +1026,7 @@ VA:Cr1.2.Ka	Work with others to make art that answers an artistic problem.
 VA:Cr1.2.1a	Look closely and research before making an artwork.
 VA:Cr1.2.2a	Explore your own interests and questions by making art or design from varied materials.
 VA:Cr1.2.3a	Use resources, tools, and technology on hand to pursue your ideas while making art.
-VA:Cr1.2.4a	Set goals as a group and make artwork that matters to its makers.
+VA:Cr1.2.4a	Set group goals and make art that has meaning and purpose for its makers.
 VA:Cr1.2.5a	Show and name varied ways of researching art, then pick one to begin.
 VA:Cr1.2.6a	Plan an artistic inquiry into content that matters to you, to make art.
 VA:Cr1.2.7a	Set criteria a work must meet for its aim, and let them steer making.
@@ -1048,7 +1050,7 @@ VA:Cr2.2.Ka	Pick out safe, non-toxic art supplies, tools, and equipment.
 VA:Cr2.2.1a	Show the right, safe way to handle art supplies and tools while working.
 VA:Cr2.2.2a	Show safe ways to use and clean tools, gear, and studio areas.
 VA:Cr2.2.3a	Show you understand safe, skilled handling of supplies and tools across different art processes.
-VA:Cr2.2.4a	Handle art supplies, tools, and equipment with care so no one gets hurt.
+VA:Cr2.2.4a	Use and care for art supplies, tools and equipment so nobody gets hurt.
 VA:Cr2.2.5a	Show fine craft by looking after and using supplies, tools, and equipment well.
 VA:Cr2.2.6a	Explain how saving, caring for, and cleaning up art supplies affects the environment.
 VA:Cr2.2.7a	Show awareness of your duty to self and others when sharing images online.
@@ -1073,7 +1075,7 @@ VA:Cr3.1.1a	Use art words to tell your choices as you make art.
 VA:Cr3.1.2a	Talk with classmates about choices you made while making artwork.
 VA:Cr3.1.3a	Add detail to an artwork to strengthen the meaning that is appearing.
 VA:Cr3.1.4a	Change an artwork in progress using ideas from classmate talk.
-VA:Cr3.1.5a	Write an artist statement that uses art words to explain your choices.
+VA:Cr3.1.5a	Make an artist statement that uses art words to describe your choices.
 VA:Cr3.1.6a	Check if your artwork gets across what you meant, and change it to match.
 VA:Cr3.1.7a	Think about your artwork and explain key points in a statement or another way.
 VA:Cr3.1.8a	Use fitting standards to examine and think over unfinished art, then plan changes.
@@ -1083,7 +1085,7 @@ VA:Cr3.1.IIIa	Revisit and polish art or design with old and new standards and yo
 VA:Pr4.1.Ka	Choose art objects for your own collection and display, and tell why.
 VA:Pr4.1.1a	Explain why people prize certain objects, artifacts, and artworks over others.
 VA:Pr4.1.2a	Group artworks around a shared theme or idea for an exhibit.
-VA:Pr4.1.3a	Discuss what spaces, including online ones, can and cannot do for showing art.
+VA:Pr4.1.3a	Investigate and discuss what spaces, even electronic ones, allow and limit in showing art.
 VA:Pr4.1.4a	Analyze how technology, old and new, has changed keeping and showing art.
 VA:Pr4.1.5a	Define a curator's role and the skills needed to care for and show art.
 VA:Pr4.1.6a	Analyze how keeping and showing flat, 3D, and digital art are alike and different.
@@ -1120,7 +1122,7 @@ VA:Re7.1.Ka	Name the ways art appears in your own surroundings.
 VA:Re7.1.1a	Pick and describe artworks showing everyday life for you and others.
 VA:Re7.1.2a	Notice and describe the look and feel of natural and built surroundings.
 VA:Re7.1.3a	Guess how an artist went about making an artwork.
-VA:Re7.1.4a	Compare your reactions to an artwork before and after making something similar.
+VA:Re7.1.4a	Compare your response to an artwork before and after working in similar media.
 VA:Re7.1.5a	Compare your own reading of an artwork with how others read it.
 VA:Re7.1.6a	Interpret art or design showing how people worldwide live and what matters to them.
 VA:Re7.1.7a	Explain how display method, location, and experience change how artwork is seen and valued.
@@ -1181,7 +1183,7 @@ VA:Cn11.1.1a	Recognize that people in different places and eras made art for man
 VA:Cn11.1.2a	Compare how cultures used artwork across different eras and places.
 VA:Cn11.1.3a	Recognize that reactions to art shift with knowledge of its time and place.
 VA:Cn11.1.4a	Look closely to infer when, where, and in what culture an artwork was made.
-VA:Cn11.1.5a	Describe how art can shift what individuals or societies believe, value, or do.
+VA:Cn11.1.5a	Identify how art informs or changes what individuals or societies believe, value or do.
 VA:Cn11.1.6a	Analyze how art mirrors changing eras, customs, supplies, and cultural uses.
 VA:Cn11.1.7a	Analyze how knowing an artwork's era, place, supplies, and uses shapes reactions to it.
 VA:Cn11.1.8a	Tell apart the ways art stands for, builds, strengthens, and mirrors group identity.

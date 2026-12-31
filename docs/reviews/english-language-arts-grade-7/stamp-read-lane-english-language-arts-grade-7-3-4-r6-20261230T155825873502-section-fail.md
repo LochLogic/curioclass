@@ -1,0 +1,44 @@
+STATUS: FAIL
+Line: section english-language-arts-grade-7 3.4
+
+I read the complete section plan, all 18 non-day pieces, the complete unit plan, the applicable course rules and the supporting data. The three-source investigation has a coherent progression from search to verification to discussion. The four research choices have usable evidence, and the reserved passages support their intended assessments. One opening task lacks the material needed to complete it. The section needs a fix before Claude's final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u03-4.md:94,102; items.csv:438; u03-3/questions.md:12-29 | FIRM | lost | The opening requires every writer to cross out an unsupported extension. The supplied question sheet has four bounded questions and spaces for a relationship and headings. The trios contain no proposed extensions. Day 74 requires students to narrow their question, so a successful student can arrive with nothing to cross out. This loses the second action of s03-P75-1 and the task occupying the 60-second scan on both schedules. | Supply two candidate additions to the question on the board, such as “the route these pages describe” and “the exact number of local cases yesterday.” Have each writer copy the unsupported addition beside the heading and strike it through. Read the additions aloud within the scan minute. Carry the same task into the home route and the item key. |
+| u03-4.md:34; items.csv:375 | SOFT | content | The quoted E76 question differs from the actual printed stem. Both versions test correction and selection, so the assessed demand survives. | Replace the quoted question with the exact s03-X76 stem. Retain the source, invented note and acceptance of the supported food route. |
+| u03-4.md:51,75,122,144 | SOFT | handoff | The plan sorts exits into three categories but never explicitly counts nearly and not yet together when applying the more-than-a-third threshold. Lessons.txt point 76 identifies this ambiguity. | Add one section-wide direction to count both categories as misses for each component. Apply it to the receiving days. |
+| u03-4.md:104 | SOFT | engine | With E74 makeup, the 45-minute route provides 10 + 6 = 16 solo minutes, or 35.6%. The 40-minute route provides 10 + 5 = 15, or 37.5%. Both fall below the writing engine's 40% share. Both are within the five-point SOFT allowance in ENGINES.md:81. | At 45 use the shorter supported-reading arrangement and restore at least two entry minutes. At 40 arrange the uncued E74 sitting separately before the lesson if the full solo share is required. Preserve the reading support and both repair groups. |
+| u03-4.md:55-65,97; errors.csv:72-73 | SOFT | handoff | Field 4 omits L and M even though this section receives both named citation repairs. The day block itself preserves them. | Add rows contrasting copied syntax with independent restatement and an untraceable credit with a dated, retrievable citation. Name day 75 source minutes 6 to 10. |
+| u03-4.md:145-147 | SOFT | engine | The day 77 plan places Partners before On your own without explicitly explaining the exception required by ENGINES.md:72. The dependency is understandable from the work. | State that students need the discussion evidence and feedback before their individual revision. |
+
+Counts: 1 FIRM, 5 SOFT.
+
+Data fixes for the lead:
+
+- `items.csv`, s03-P75-1, update `stem`, `answer`, `steps` and `samples` together to include the supplied extension choice and the reason for rejecting it. Keep the existing ID, heading selection and error I.
+- `materials.csv`, word repair, change `used_days` from `74` to `74 75`. The assigned strip and cue are returned and used again.
+- `sources.csv`, g7-u3-src01, insert `76` into `days` between `74` and `81`. The day explicitly displays the federal campaign paragraph.
+
+For the layer above:
+
+- `s03.md:247,363` limits the cholera prevention reading to the key points and lead sentence and describes the cholera pages as 2025 editions. The [current prevention page](https://www.cdc.gov/cholera/prevention/index.html) is dated December 16, 2026. C3 is the sentence following the lead, while C4 is the lead reserved for day 82. Amend the unit selection to permit C3 for day 75 and preserve C1, C2 and C4 for their specified releases. Update the edition description to match `sources.csv:29-31` and `g7-u3-07.md:64-78`. Removing C3 would deprive the cholera research pair of its assigned prevention evidence.
+- `days.csv:77` and `s03.md:279` require immun and pan in the chosen research source. The numbered research bank contains no occurrence of pan as this word part. G2 supplies immunity and Arden 5 supplies pandemic. Replace “in the chosen research source” with “in the common research selection G2 and the retained anchor Arden 5.” This preserves the three-minute verification and use required by the scope and sequence at line 204.
+
+For the layers below:
+
+- Carry the corrected s03-P75-1 through the day 75 opening, short route and home instructions.
+- Day 76 needs the explicit follow-up-question repair identified in the days report.
+
+Checked / not checked:
+
+- Read sections 1 through 11, all three planned day blocks, opener, research log, discussion sheet, revision sheet, common source strip, four trios and nine reserved passage sheets.
+- Checked the applicable `days`, `items`, `wrongs`, `parts`, `errors`, `materials`, `handbacks`, `ledger`, `hard-to-see`, `wordlist`, `source-map`, `sources` and course text records. Compared all 33 printed passage and editorial-note occurrences against the numbered research bank. They match.
+- Verified the federal selections against the linked originals for cholera [A](https://www.cdc.gov/cholera/about/), [B](https://www.cdc.gov/cholera/causes/index.html), [C](https://www.cdc.gov/cholera/prevention/index.html), yellow fever [D](https://www.cdc.gov/yellow-fever/about/index.html), [E](https://www.cdc.gov/yellow-fever/causes-and-spread/index.html), [F](https://www.cdc.gov/yellow-fever/prevention/index.html), polio [G](https://www.cdc.gov/polio/about/), [H](https://www.cdc.gov/polio/vaccines/index.html), [I](https://www.cdc.gov/polio/factsheet/index.html), measles [J](https://www.cdc.gov/measles/about/index.html), [K](https://www.cdc.gov/measles/causes/index.html), [L](https://www.cdc.gov/measles/vaccines/index.html) and the [smallpox history](https://www.cdc.gov/smallpox/about/history.html).
+- Checked the E75 variants, E76 source and E77 qualifications against the released evidence and the assessment requirements. The E77 plan teaches the cited revision and dated assignment at lines 144-149. The matching A7, D6, I6 and L5 pieces supply evidence without completed answers.
+- Both verbose dayshape reports had no finding in section 3.4. The frame check returned zero failures. The normal lesson check stopped because the sandbox had no writable temporary directory. The nonprinting rerun reported zero failures for all 18 pieces.
+- Print pagination, physical handwriting fit, machine copying speed and classroom performance remain unverified. No independent factual finding rests on memory. The plan itself labels its anticipated errors as memory-based.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:english-language-arts-grade-7:3.4": {"courses/english-language-arts-grade-7/u03-4/common.md": "565fc230d49dcc4e", "courses/english-language-arts-grade-7/u03-4/discussion.md": "8e14ed96708d7ce4", "courses/english-language-arts-grade-7/u03-4/e75-a6.md": "9030db963cdf67bf", "courses/english-language-arts-grade-7/u03-4/e75-e5.md": "443695abf174bda9", "courses/english-language-arts-grade-7/u03-4/e75-g6.md": "095dd981f75bd2e8", "courses/english-language-arts-grade-7/u03-4/e75-l4.md": "1182b7af0517f4dc", "courses/english-language-arts-grade-7/u03-4/e76.md": "9267dff539e030a3", "courses/english-language-arts-grade-7/u03-4/e77-a7.md": "22e9957099641106", "courses/english-language-arts-grade-7/u03-4/e77-d6.md": "ba1f3b481d734380", "courses/english-language-arts-grade-7/u03-4/e77-i6.md": "eb52ae5b4de503ed", "courses/english-language-arts-grade-7/u03-4/e77-l5.md": "e6d12fc319f66edf", "courses/english-language-arts-grade-7/u03-4/log.md": "d2f8aa5b6a7a485b", "courses/english-language-arts-grade-7/u03-4/opener.md": "61d57ddb9a881b5e", "courses/english-language-arts-grade-7/u03-4/trio-a.md": "ccb071e359bd5f7e", "courses/english-language-arts-grade-7/u03-4/trio-d.md": "d223e3bc22da6b4b", "courses/english-language-arts-grade-7/u03-4/trio-g.md": "d3a14975962ace42", "courses/english-language-arts-grade-7/u03-4/trio-j.md": "53cf6071c0a8b652", "courses/english-language-arts-grade-7/u03-4/versions.md": "14663e330f3eaf91", "docs/courses/english-language-arts-grade-7/u03-4.md": "0bcb66c77dac7255"}} -->
