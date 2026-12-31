@@ -9,6 +9,14 @@ credit: ours
 
 Invented for practice. Organizers secure a public counter service rule. A later survey still records refusals. How far did the campaign succeed? Underline the detail supporting your explanation.
 
-____________________________
+____________________________________________________________
 
-My correction ____________________
+____________________________________________________________
+
+____________________________________________________________
+
+My correction
+
+____________________________________________________________
+
+____________________________________________________________
