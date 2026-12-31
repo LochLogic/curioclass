@@ -9,7 +9,11 @@ credit: ours
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-In 1922 the king declined to authorize military action against the march and appointed Mussolini under squad pressure.
+Model answer: In 1922 the king refused to approve the order to use the military against the march. Then he appointed Mussolini to lead the government. The armed march put him under pressure.
+
+**Needed.** Say that the king did not approve or sign the emergency order. Say that he then appointed Mussolini to lead the government. Give the year 1922. Name the armed march or squad violence as the pressure.
+
+**Extra, never required.** His conservative support. That this came years before the 1929 crash.
 
 Possible errors
 
