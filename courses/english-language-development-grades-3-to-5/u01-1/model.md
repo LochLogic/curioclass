@@ -20,7 +20,7 @@ Carriers met in Hindman once a week. They also filled their bags with books.
 
 **On the Route**
 
-Carriers followed routes through the mountains. For example, they reached readers in remote places.
+Carriers followed routes through the mountains. They also reached readers in remote places.
 
 They got the books in town, but they gave them to readers far away.
 

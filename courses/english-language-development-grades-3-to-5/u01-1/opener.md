@@ -14,13 +14,13 @@ Ask “What is the main idea, and how do the parts hold it up?” To inform is t
 
 Trios keep the same seats all section. One child tells, one asks, the teller answers and the third retells the answer. Each turn has 45 seconds, so a round takes three minutes. Roles move one seat after each round. With 28 or 29 students, two trios become pairs and the asker also retells. A pair swap is two turns of 45 seconds and 30 seconds to change over.
 
-A newcomer has a real job in every round. They may tell with a finger on the page, ask with the question card and retell by saying the key word. They may start in a home language with anyone who shares it. Then they say one English word from the bank. Never ask a newcomer to perform for the class. Any child may pass in public and speak to you alone.
+A newcomer has a real job in every round. They may tell with a finger on the page, ask with a question strip and retell by saying the key word. They may start in a home language with anyone who shares it. Then they say one English word from the bank. Never ask a newcomer to perform for the class. Any child may pass in public and speak to you alone.
 
 ## The daily exit
 
-Every child fills in a slip alone, so you see everyone’s answer and not a sample. Take one minute to hand out the slips and read them aloud. Books, pages and boards are closed. The word bank stays for levels 1 and 2 because it helps them write and holds no answers. A child may write, sketch and label, or say the words for a scribe. The scribe writes only what the child says.
+Every child fills in a slip alone, so you see everyone’s answer and not a sample. Take one minute to hand out the slips and read them aloud. Books, pages and boards are closed. On days 12, 15 and 16 students keep their own plan or page out. The word bank stays for levels 1 and 2 because it helps them write and holds no answers. A child may write, sketch and label, or say the words for a scribe. The scribe writes only what the child says.
 
-Sort the slips into has it, nearly and not yet, and write one cue word on each. At 20 seconds a slip, 30 slips take 10 minutes. On day 12 each child has a whole piece, so allow 30 minutes.
+Sort the slips into has it, nearly and not yet, and write one cue word on each. At 20 seconds a slip, 30 slips take 10 minutes. Slips with two questions take 30 seconds each, so allow 15 minutes on days 1, 5 and 15. Allow 13 on day 9 with the maps, 30 on day 12 for the whole pieces and 20 on day 13 with the boat pages.
 
 - **Levels 1 and 2.** A labeled sketch or a short phrase counts when the meaning is clear and the English word asked for is there.
 - **Levels 3 and 4.** Look for whole thoughts.
@@ -55,7 +55,7 @@ A child who misses the new case tries again in the next small group. While you s
 
 ## Care
 
-The two articles speak of distance and of people who needed work. Stay with the work of the carriers. Never ask what books a child owns, where a family lived or if they use a library. Adults translate, never children. If a child tells you about harm, listen and do not promise to keep it secret. Name the next adult and follow the school’s reporting steps. At home in the US, use the national child abuse hotline for abuse concerns and 988 for crisis support.
+The two articles speak of distance and of people who needed work. Stay with the work of the carriers. Never ask what books a child owns, where a family lived or if they use a library. Never ask a child to speak for a country, a language or a people. Adults translate, never children. If a child tells you about harm, listen and do not promise to keep it secret. Name the next adult and follow the school’s reporting steps. At home in the US, use the national child abuse hotline for abuse concerns and 988 for crisis support.
 
 ## Absence and home
 
