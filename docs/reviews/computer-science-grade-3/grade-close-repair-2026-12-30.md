@@ -58,3 +58,15 @@ No assessment item (E) changed.
 ## Checks
 
 One check fails, and it failed before this work: `keyprep.py` says s01-P4-10 on day 4 sits under an exit heading but is not a check item.
+
+## After the second samples
+
+Both second samples passed with no firm finding. Soft findings fixed: days 1, 2 (materials line), 3, 6, 10, 13, 25, 27, 28 (both), 30, and the day 8 and day 18 rows in the return table.
+
+Left:
+
+- `courses/computer-science-grade-3/u01-1/check.md` and `d005.md`. New sorting art and taller answer rows touch the year's first check and need a look at the built page.
+- `courses/computer-science-grade-3/u01-1/museum.md`. Moving the field labels to the drawing side changes the slip itself.
+- `courses/computer-science-grade-3/u02-1/d007.md`. A new sorting set needs new pictures and stops.
+- `courses/computer-science-grade-3/u03-1/d016.md`. The first exit minute also sets the station waves in the unit plan. The four closing minutes give slack.
+- Item s05-E1. The repeated row labels do no harm, and its retry uses the same words.

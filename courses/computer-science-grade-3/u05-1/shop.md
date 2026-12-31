@@ -48,4 +48,4 @@ Feedback trade. Name a strong detail. Suggest a change. Try it. __________
 
 A. A driver checks soil for the first stop. Replace the action. Show the result. ______
 
-F. Cover the screen. Paper list: Leaf → Oak → Pond. Can the rider reach Pond? ______
+F. Cover the screen. Paper list, Leaf route: Oak → Pond. Can the rider reach Pond? ______
