@@ -62,7 +62,7 @@ Every day needs the student page and an exit ticket on paper. Add these:
 
 ## Safety
 
-Days 20 and 22 use rolling carts. Students wear goggles from before the first roll until clean-up ends. One student lets the cart go, and the others stay behind the side tape with hands and faces out of the lane. Only the teacher cuts. Nobody tests a phone, an egg, glass or a part of the body. Stop the group if a rice bag comes loose or a cart leaves its lane.
+Days 20 and 22 use rolling carts. Students wear goggles from before the first roll until clean-up ends. One student lets the cart go, and the others stay behind the side tape with hands and faces out of the lane. Only the teacher cuts. Nobody tests a phone, an egg, glass or a part of the body. Stop the group if a rice bag comes loose or a cart leaves its lane. Secure the cart and the bag, and check that the lane is clear, before one more roll. The bag filling follows the allergy answers from day 4.
 
 ## A room with nothing
 

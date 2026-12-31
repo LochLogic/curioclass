@@ -57,7 +57,7 @@ Write four headings on chart paper: Why does the sunset move? Why does the Moon 
 
 ## Where the numbers come from
 
-The sky records are for Manhattan in New York City, in 2027. They were worked out with a computer model of the real sky, not measured. NASA tells of the same two sunsets a year along Manhattan’s streets, in late May and mid July. People and places in the exit tickets are invented for practice, and their numbers come from the same kind of model.
+The sky records are for Manhattan in New York City, in 2027. They were worked out with a computer model of the real sky, not measured. They are for 40.75 degrees north and 73.98 degrees west, in New York clock time. Heights are for the center of the Sun. A sunset is the moment the top edge meets a flat horizon. On 2026-12-30, the heights and the full Moon dates were checked against the US Naval Observatory, and the sunsets were worked out a second time. NASA tells of the same two sunsets a year along Manhattan’s streets, in late May and mid July. People and places in the exit tickets are invented for practice, and their numbers come from the same kind of model.
 
 ## A student who was absent
 
