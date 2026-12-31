@@ -28,7 +28,7 @@ Keep this scoring key private. Release only the sealed student review after ever
 
 **s07-E2** Label price and quantity. Show unchanged downward demand and supply shifting right with the new intersection at a lower price.
 
-**s07-E3** Sellers with market power could restrict supply. Actual demand could change instead of remaining fixed. Either suffices.
+**s07-E3** Sellers with market power could restrict supply, or actual demand could change instead of remaining fixed. Either suffices.
 
 **s07-E4** Expensive machinery required pooled capital, or large production runs spread fixed costs and encouraged expansion.
 
@@ -38,7 +38,7 @@ Keep this scoring key private. Release only the sealed student review after ever
 
 **s07-E7** Together workers could negotiate for better conditions and interrupt output by withholding labor, increasing pressure on employers.
 
-**s07-E8** Control could suppress competition and raise prices, prompting federal restrictions. Officials still needed to pursue cases and courts could reject them.
+**s07-E8** Control could suppress competition and raise prices, prompting federal restrictions. The act did little unless officials pursued cases. Courts rejecting cases is another limit. Either suffices.
 
 **s07-E9** Larger plants could bring many workers together and aid organizing. C3 documents a collective wage request but cannot establish how often such requests succeeded.
 
