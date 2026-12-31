@@ -899,21 +899,21 @@ s07-P97-11,All four records settle the same fork.,,,x,Give a supported pattern a
 s07-P98-9,A feature shared by all three favors D and H.,,,x,Give a discriminating observation and link it to the pair it favors. Accept either fork with relevant support.
 s07-P98-10,The younger layer gives the exact date of the split.,,,x,Name one observation and one valid limit per layer.
 s07-P96-10,Need created the useful armor.,,,C,Place variation before a possible reproductive advantage and reject the claim that need had to produce it.
-s09-X124,Timing proves paving drove fish away.,,,C,"Connect paving, muddy water and possible habitat change to a design question. Accept plausible alternatives."
+s09-X124,Timing proves paving drove fish away.,,,C,"Sketch the links from paving to muddy water and a possible habitat change, and pose a design question that fits them. Words joined by arrows count as a sketch. Accept plausible alternatives."
 s09-X125,Keep everything healthy.,,,A,Link fragmentation to breeding and give a check for each need.
-s09-X126,Looks earn enough points to offset the price.,,,E,"Label area and use all seven considerations, including unknowns. Accept equivalent priorities protecting limits."
+s09-X126,Looks earn enough points to offset the price.,,,E,"Label the area, rank the options with reasons using all seven considerations, and name one effect the information cannot establish. Accept equivalent priorities protecting limits."
 s09-X127,Any rise in total fish proves greater diversity.,,,B,Test a solution linked to two mechanisms using a diversity measure and fair comparison. Accept fertilizer control to reduce oxygen loss during decay.
 s09-X128,The increase after installation proves the screen worked.,,,C,Judge generalization using matched changes and their limits. No specific follow-up required.
 s09-X129,More seaweed alongside falling carbon dioxide proves permanent storage from sinking.,,,C,Explain mechanisms and defend priorities using benefits and uncertain risk. Accept other justified orders.
-s09-X130,A chain ending at habitat loss is already a loop.,,,D,Complete both signed returns and interpret the timed observations without assuming causality. Equivalent arrow conventions count.
-s09-X131,Savings excuse interrupted supply.,,,E,"Reject removal for interrupted service. Include bypass maintenance, the cost margin and conditional species margins. Accept any order protecting all requirements. Do not compare unlike units."
+s09-X130,A chain ending at habitat loss is already a loop.,,,D,Complete both signed returns and judge the dredge effect from the timed observations. Accept that the clouding or its effect is easing. Do not accept a claim that these readings prove the dredge caused the nest change. Equivalent arrow conventions count.
+s09-X131,Savings excuse interrupted supply.,,,E,"Give an order for the requirements and defend one forecast against all three. For the bypass, include maintenance, the cost margin and conditional species margins. A bypass answer need not mention removal. Removal counts only as a forecast that fails continuous water. Accept any order protecting all requirements. Do not compare unlike units."
 s09-X132,A large reduction excuses missing the limit.,,,E,Identify only litter as failed and cite both masses against the limit.
 s09-X133,The increase proves planting was the only cause.,,,C,"Use the change and threshold, possible mechanism and land demand in a defensible next test."
-s09-X134,More individual fish alone prove greater diversity.,,,B,Address seven categories including gaps. Accept A first with supported priorities.
-s09-X135,Upstream success excuses drying the downstream habitat.,,,E,"Propose a plausible change, matched checks at both sites and a remaining uncertainty."
+s09-X134,More individual fish alone prove greater diversity.,,,B,"Rank the two options with a reason, address all seven categories and mark what the evidence leaves unknown. Accept either order with supported priorities."
+s09-X135,Upstream success excuses drying the downstream habitat.,,,E,"Propose a plausible change aimed at both the refuge depth and the downstream habitat, matched checks at both sites and a remaining uncertainty."
 s09-X136,The downstream increase alone proves passage.,,,C,Identify A and relevant movement to breeding grounds with a test link.
-s09-X137,Two counts prove removal caused the difference.,,,C,"Link the cited access mechanism, species comparison and cost objection to a qualified recommendation. Accept other supported conclusions and consistent citations."
-s09-X138,Savings always excuse breaking an access requirement.,,,E,Use comparable lifetime costs and establish the access condition before ranking.
+s09-X137,Two counts prove removal caused the difference.,,,C,"Link an accurately cited paraphrase of the access mechanism, the species comparison, the cost objection and a causal limit to a qualified recommendation. Accept other supported conclusions and consistent citation formats."
+s09-X138,Savings always excuse breaking an access requirement.,,,E,Count maintenance along with the building price and settle access to fishing places before ranking by cost. Accept access checked first or kept as a requirement. Equal periods or a lifetime comparison is stronger but not required.
 s09-X140,Better is measurable.,,,A,Self-check only the assigned correction. No points.
 s09-X140,More individuals prove diversity.,,,B,Self-check only the assigned correction. No points.
 s09-X140,Timing proves causation.,,,C,Self-check only the assigned correction. No points.
@@ -1001,3 +1001,57 @@ s09-P127-10,Any drop proves the trap worked.,,,C,Check the treated result agains
 s09-P127-8,Popularity makes up for Sunday closures.,,,E,Apply the daily access requirement before weighing popularity.
 s09-P128-9,Fourteen extra adults mean fourteen extra species.,,,B,Compare both changes and explain why more individuals need not add species.
 s09-P131-7,The change in light makes this chain a loop by itself.,,,D,Trace the open chain and propose a plausible effect back on an earlier variable.
+s09-P133-1,The promised reduction excuses excess litter.,,,E,Separate the promise and compare both measured masses and times with their limits.
+s09-P133-2,Several generations pass before the next breeding season.,,,x,Compare the loss with the time needed for several generations.
+s09-P133-3,Release captures dissolved pollutant by settling particles.,,,x,Link the missing feature to its reading and predict a direction before testing.
+s09-P133-4,The joint change proves passage caused all three results.,,,C,Match each calibration result to its limit and suggest a pathway for each.
+s09-P133-5,Two linked effects always form a loop.,,,D,Trace an effect back to an earlier quantity and distinguish evidence from inference. Accept a supported controller repair.
+s09-P133-6,The higher species count proves one control caused the improvement.,,,C,Show both controls and a plausible mechanism. Compare the selected path with the new results and limits. Identify the cost change and a limit on the inference.
+s09-P133-7,The shared change proves the new control alone did it.,,,C,Identify an alternative explanation. Show how a matched test isolates either the alternative or the added control by varying it alone and holding the other fixed. Accept separate matched tests of both.
+s09-P134-1,The gain proves the planting worked even if flow changed.,,,C,Address the cue and match flow while changing planting.
+s09-P134-2,Different addresses establish separate species.,,,x,Identify missing evidence about reproductive isolation.
+s09-P134-3,The city selected a fictional schedule.,,,x,Match all three accounts and respect their limits.
+s09-P134-4,Meeting the daily minimum proves every delivery arrived on time.,,,x,Keep the forecast and distinguish a missed delivery time from total supply.
+s09-P134-5,Saving credits cancels a failed species requirement.,,,E,"Use three sources within their limits and seven categories. Defend a feasible order with a binding condition, trade-off and gap. Connect a shared need to another fragmented river and identify a local evidence need. Accept a supported preference for the longer hold."
+s09-P134-6,One delivery settles future reliability.,,,x,Connect a specific source with a gap in the decision.
+s09-P135-1,Equal fish totals establish equal diversity.,,,B,Separate total individuals from species and address the cue on the slip.
+s09-P135-2,The second is faster because it moved farther.,,,x,Show equal average rates with units.
+s09-P135-3,A lower flow excuses the species shortfall.,,,E,Keep the prediction and identify the three gaps against unchanged requirements.
+s09-P135-4,Both drops prove that extra capture caused all improvement.,,,C,Predict before comparing each feature with its result.
+s09-P135-5,An extra species excuses any pollution excess.,,,E,"Retain a dated design with both pathways, results against limits, shifted costs, a tight margin, uncertainty and a comparable repeat."
+s09-P135-6,Less noise makes a failed water test acceptable.,,,E,Relate a preference to a possible change while preserving requirements.
+s09-P136-1,A wet first marsh excuses drying the next.,,,E,Name the harm moved to the second marsh and a check at both. Repair the gap named in the cue. Accept equivalent checks.
+s09-P136-2,Accurate rainfall proves fish survived.,,,x,Describe a later observation of the tagged fish that tests the claim and explain why rainfall alone cannot. Accept equivalent evidence.
+s09-P136-3,Adding a required word always adds entries.,,,x,Explain how requiring all terms limits the set. Accept either possible outcome with its condition.
+s09-P136-4,A respected agency settles any river question.,,,x,"Record the question, scope change, both searches and matches. Identify two useful authoritative passages and one rejection with distinct reasons and traceable citations."
+s09-P136-5,The two reports prove the local schedule caused recovery.,,,C,"Link findings from both Keep keys to a trial, ranked trade-off and fair objection. Label any supplementary evidence. Distinguish keyed quotations from closed-text paraphrases and a labeled inference. Give a local limit per source."
+s09-P136-6,A stronger title makes the trial conclusive.,,,x,Connect a heading to an emphasis supported by the record.
+s09-P137-1,More departure calls prove more arrivals.,,,C,Separate the measured event from the heading and address the returned cue.
+s09-P137-2,A deeper den is deeper.,,,x,Supply a plausible link between depth and exposure.
+s09-P137-3,The shop proposed combining repairs.,,,x,Identify the inference and distinguish the proposed action from the shop’s statement.
+s09-P137-4,The shoreline image proves the recovery date.,,,x,Locate a fair objection and match each reading to its role.
+s09-P137-5,Lower cost excuses the failed dry result.,,,E,"Retain the cue and original order. Defend a change or decision with a test, threshold, mechanism and limitation."
+s09-P137-6,The two accounts prove our design caused local recovery.,,,C,"Link findings from both independently selected passages to design tests. Explain passage, sediment and delay. Label supplementary readings used to fill gaps and cite all sources consistently. Weigh the failed trial, revisions and counterclaim in a qualified conclusion. Accept either original feature and supported alternatives."
+s09-P137-7,Every forecast is a measured outcome.,,,x,Label a table by the actual type of evidence.
+s09-P138-1,Different final counts prove the entire effect of removal.,,,C,Address the cue and limit the claim using a plausible starting difference.
+s09-P138-2,The dens stayed occupied all year.,,,x,Limit the claim to the sampled time.
+s09-P138-3,Changing one verb makes the sentence entirely original.,,,x,Identify the retained wording and use a genuinely new structure with attribution or an accurate credited quotation.
+s09-P138-4,Reopening a route guarantees immediate recovery.,,,x,"Link habitat, sediment, delayed response and service burden. Preserve uncertainty without examples or numerical results."
+s09-P138-5,The source proves the entire local result.,,,C,"Follow the cue, check borrowed language and anchor a priority in the student’s own evidence."
+s09-P138-6,One good result outweighs every failed requirement.,,,E,Connect a priority to a specific trial and sacrifice.
+s09-P138-7,A bargain excuses a rating below the minimum.,,,E,Reject the undersized support and compare both totals separately.
+s09-P140-1,The rise after installation proves cause.,,,C,Identify a matched comparison without the change.
+s09-P140-2,The strongest fish score excuses the excess cost.,,,E,"Check only the assigned application. For B require two drawn catches of twelve each, with two and five native species circled separately. Explain what the equal totals hide using the drawings. Accept any valid mixtures. For other letters accept a supported test, comparison, return or feasible order."
+s09-P140-3,I kept the highest score even though a service failed.,,,E,"Identify the original link, relevant evidence and justified correction or supported limitation. Accept any assigned focus."
+s09-P138-8,The higher final count proves restoration worked.,,,C,Compare both gains and qualify the claim using the initial difference.
+s09-P135-7,Equal numbers of fish mean equal species richness.,,,B,Count individuals and distinct species in each sample. Identify equal abundance and greater richness in the second.
+s09-P140-6,Protect shade is measurable.,,,A,Give an observable shade target.
+s09-P140-7,More frogs prove greater richness.,,,B,Compare distinct species over time.
+s09-P140-8,The rise proves aeration worked.,,,C,Compare matched changes over time without aeration.
+s09-P140-9,Starting the drain alone closes the loop.,,,D,Return to water level and identify the opposing effect.
+s09-P140-10,Top rank excuses the blocked lane.,,,E,Enforce required access despite rank.
+s09-P140-12,Reduce bare ground is already measurable.,,,A,Accept any measurable limit in range with a deadline before July. Check both trails and their margins against each deadline’s limit.
+s09-P140-13,More J bees prove greater richness.,,,B,"Count distinct species, distinguish J from richness and compare the third survey with each earlier one on both measures."
+s09-P140-14,The rise proves dimming caused the entire gain.,,,C,Compare gains in both versions. Explain how the relative change shifts and why neither comparison proves the claim.
+s09-P140-15,Starting the fan alone completes the loop.,,,D,"Close and classify the working loop. Trace both failures, distinguishing a stopped fan from blocked airflow and identifying the lost return."
+s09-P140-16,The 98 points excuse the excess load.,,,E,Screen before ranking at both loads. Recheck all three against both final limits and rank only eligible gardens.

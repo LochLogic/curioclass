@@ -7,7 +7,7 @@ credit: ours
 ---
 # What helped me move safely or try again?
 
-Say “We made up these pictures and practice stories.” Read pictures aloud. Keep jackets, cards and the student goal hidden through the stream and boat questions. After retrieval show the lake. Ask “What keeps me safe near water?” Pause. “What did I learn in PE that matters to me?”
+Say “We made up these pictures and practice stories.” Read pictures aloud. Keep jackets, cards and the student goal hidden through the stream and boat questions. After retrieval show the lake. Ask “What keeps me safe near water?” “What did I learn in PE that matters to me?”
 
 ## Before entry
 
@@ -15,9 +15,11 @@ Stay on dry land. Inspect dry nonslip mats, gear and paths. Assign jackets priva
 
 Mark six bays of five. Watch first tries. Others step, wheel or move arms in view beyond hearing. Check gaps at changes. Offer water and shade. Move indoors in heat or rain. Without gear sketch and rehearse, then borrow equipment. For a class of thirty, one lane permits rehearsal only on 230, 231, 233 and 237. Require three lanes before scoring there, five throw spaces on 237. One lane is enough on 238 and 239. On 229 and 231 use two jacket sets so three children dress in view while three are watched.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## Choices
 
-Offer a neutral picture or helper role for fear or loss without asking why. Anyone may pass in public talk. Resets are voluntary. Children may always tell a trusted grown-up. Follow family, nurse and adapted plans. Offer tactile boundaries, close targets, seated gestures, signs or extra time. Stop for symptoms and follow school procedures. Use private changing arrangements. Refer distress to the school counselor. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
+Offer a neutral picture or helper role for fear or loss without asking why. Anyone may pass in public talk. Resets are voluntary. Children may always tell a trusted grown-up. Follow family, nurse and adapted plans. Offer tactile boundaries, close targets, seated gestures, signs or extra time. Keep changing private. Refer distress to the school counselor. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
 
 ## Private visits
 
@@ -25,7 +27,7 @@ Withdraw cards before independent work. Reserve assessment scenes. Hold feedback
 
 ## Periods of 20 to 25 minutes
 
-For thirty omit extra practice. Warm up moving for 2 minutes and cool down during closure. Use five clear lanes with long aids for the short rescue waves on 230 and 233. Verify each fit before removal. Keep unmentioned steps. Times are minutes or seconds (s). Fill spare time with brisk steps. Where a row says two meetings, split the day as shown. Do not squeeze it.
+For thirty omit extra practice. Warm up moving for 2 minutes and cool down during closure. Use five clear lanes with long aids for the short rescue waves on 230 and 233. Verify each fit before removal. Keep unmentioned steps. Times are minutes or seconds (s). Where a row says two meetings, split the day as shown.
 
 |Day|20 minutes|25 minutes|
 |---|---|---|
@@ -55,8 +57,8 @@ The 64-session course omits 231 and 233. Keep three six-minute rounds on 237. St
 
 Request 15 supervised minutes per absentee between 239 and feedback. Give the original unaided check. Warm up 2. In the dry lane allow 60s for fastening, fit and removal, 45s for reach, 45s immediately for both recalls marked separately and 30s to move. Keep private knowledge 6, walk 2, two clarifications at 45s and storage 30s.
 
-Add 2 to mark and fold the cue, plus 45s per further clarification. If no time is found before day 240, leave those parts marked not checked in the record that goes to grades 3 to 5. Nothing is owed after day 240.
+Add 2 to mark and fold the cue, plus 45s per further clarification. If no time is found before day 240, leave those parts marked not checked in the record that goes to grades 3 to 5.
 
 ## One scheduled return
 
-Give one contrast to the largest group. Others check folder pictures instead. Retry one priority each, once. Verify six jackets on 230. Use regular turns for thirty on 231 (jackets and throws), 233 (rescues) and 237 (both aids in Together, gear and helpers in rounds). On 236 children supply the missing reason before retrying. Reserve the first 45s of closure for one unaided private completion before 237 feedback. On 240 share one priority across both checks and 237. A second miss gets a written cue, not another session. Look again in the next of these turns that uses it. Whatever stays open after 240 goes into the record as it stands.
+Give one contrast to the largest group. Others check folder pictures. Retry one priority each, once. Verify six jackets on 230. Use regular turns for thirty on 231 (jackets and throws), 233 (rescues) and 237 (both aids in Together, gear and helpers in rounds). On 236 children supply the missing reason before retrying. Reserve the first 45s of closure for one unaided private completion before 237 feedback. On 240 share one priority across both checks and 237. A second miss gets a written cue, not another session. Look again in the next of these turns that uses it. Whatever stays open after 240 goes into the record.

@@ -17,6 +17,8 @@ Use only low jumps and hops on dry resilient gym flooring or dry even grass. On 
 
 Follow individual plans and family and nurse guidance. Offer shorter routes, slower calls or an agreed seated movement. Record that cue separately both times. A resting child may signal or watch a cue. Leave movement evidence open. Form groups privately across genders. Keep changing private. Comment on movement only. Say that practice situations are invented. Allow a pass in public talk. For a disclosure, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## What to show
 
 Print one private record and the teaching pictures. Cut pictures apart and show one at a time. Read each aloud. Use the bubble on day 1, the jump card on day 2 and station pictures on day 3 for the spot, line with dot and wide patch. Model “bend, swing, land soft.” Watch each first try before independent practice. A quiet shoe can hide a stiff knee. Look from the side for a small bend and from the front for feet moving together.

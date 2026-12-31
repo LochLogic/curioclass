@@ -15,6 +15,8 @@ Check shoes, soft balls, secure marks and dry, even footing. Clear doors and pat
 
 Pair privately. Send low in one direction. Wait beside the goal outside all paths. No contact. For a stray call stop and raise a palm. Freeze every lane. Signal collection only after all balls stop. Secure balls before walking around lanes to switch ends. Use gentle short sends on hard floors. Try rolled socks, taped paper and a broad patch in place of a wall.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## Two jobs for the foot
 
 Show the kick card from the side. Look at the target first. Then look at the ball, step beside it, swing through. The support foot gives a steady base while the other foot passes the start. Use the laces or inside of the foot. For small taps, ball close, turn the foot a little. Show how the inside can nudge a ball or meet it softly to slow it.

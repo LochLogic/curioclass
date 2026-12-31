@@ -21,6 +21,6 @@ Regular boxes earn 5 for full evidence, 3 for a sound but partial link, 1 for an
 
 For each saved entry tick mechanism, evidence, testable criterion, supported revision and limit, one point each. Count each miss once. Keep missing entries open.
 
-Total ___ /100. Priority cue ___ . Literacy note separately ___ .
+Total ___ /100. Priority cue ___ . Mill focus ___ . Literacy note separately ___ .
 
-Mark all four decisions closely after day 139. Allow 60 minutes for transfer with short answers and 30 for saved evidence before day 140. Sort report advice separately using the day 137 cues.
+Mark every component. Reserve 120 minutes after school on day 139 and 120 that evening, 15 folders each before day 140. Per student allow 300 seconds for 16 boxes and four short answers, 100 for 20 saved checks, 20 for totals and the private cue with focus, and 60 for separate Report and Search trace advice using day 137 cues. Time the first folders and extend the 240-minute estimate if needed.

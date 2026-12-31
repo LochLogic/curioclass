@@ -14,7 +14,7 @@ credit: ours
 
 ## 2
 
-[Groups one through three only] You are tired after kicking. How could floating on your back help your body?
+[Groups one through three only] You want to talk to your grown-up after a hard swim. How could floating on your back help you?
 
 ## 3
 

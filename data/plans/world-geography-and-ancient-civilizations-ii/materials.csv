@@ -1,7 +1,7 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37,folder,student,Provide blank paper too.,no
-ruler,1,1 2 10 11 26 27 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51,folder,student,Or mark a strip from the scale.,no
-notebook,1,1 2 3 4 5 6 7 8 9 11 67 68 69 70 71 72 73 74 75 77,folder,student,Put away before check.,no
+pencil,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 78 79 80 81 82 83 84,folder,student,Provide blank paper too.,no
+ruler,1,1 2 10 11 26 27 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 78 79 80 81 82 83 84,folder,student,Or mark a strip from the scale.,no
+notebook,1,1 2 3 4 5 6 7 8 9 11 67 68 69 70 71 72 73 74 75 77 78 79 80 81 82 83 84,folder,student,Put away before check.,no
 question board,1,1 3 4 5 8 9 12 14 16 17,wall,room,Keep supporting questions visible during practice.,no
 record sheet,1,1 2 3 4 5 6 7 8 9 10 11,teacher folder,room,Use private notes and a single component scale.,no
 family note,1,1 12 26 38,home,student,English and Spanish.,no
@@ -198,3 +198,25 @@ Late Oceania slip 70,72,72,numbered folder,student,Marked return only. File the 
 Late Oceania slip 71,73,73,numbered folder,student,"Makeup written on 72, private return only. Use the retained section 6.2 opener.",no
 Late Oceania slip 72,74,74,numbered folder,student,"Makeup written on 73, private return only. Use the retained section 6.2 opener.",no
 Oceania section 6.2 opener,73,73 74,private file,room,Retain earlier copy with the record and covered board.,no
+Europe map supplies,78,78 79 80 81 82 83 84 85 86,numbered folder,student,"Ruler, pencils, scrap strips, blank paper, notebook, standing folder and show board or held paper.",no
+Europe question board,78,78 79 80 81 82 83 84,teacher file,room,"Openers, family copies, private record and covered repair prompts. Retain record through 86. Include a marker and the private teacher answer key for each teaching day.",no
+Clock kit,82,82 83 84 85,numbered folder,student,"Paper cylinder, Sun marker, clock and date strips. Retain blank faces only for 85.",no
+Workshop 78,78,78 79 80 81,numbered folder,student,"work-78.md, duplex practice.",no
+Europe slip 78,78,78 79,numbered folder,student,case-78.md on reverse. Exit on face only.,no
+Workshop 79,79,79,numbered folder,student,"work-79.md, duplex practice.",no
+Europe slip 79,79,79 80,numbered folder,student,case-79.md on reverse. Exit on face only.,no
+Workshop 80,80,80,numbered folder,student,"work-80.md, duplex practice.",no
+Europe slip 80,80,80 81,numbered folder,student,case-80.md on reverse. Exit on face only.,no
+Workshop 81,81,81 82,numbered folder,student,"work-81.md, duplex practice. Retain River windows for the Valley 1 review.",no
+Europe slip 81,81,81 82,numbered folder,student,case-81.md on reverse. Exit on face only.,no
+Workshop 82,82,82,numbered folder,student,"work-82.md, duplex practice. Post Matched maps from boards-82.md.",no
+Europe slip 82,82,82 83 84,numbered folder,student,case-82.md on reverse. Exit on face only.,no
+Workshop 83,83,83 84,numbered folder,student,"work-83.md, duplex practice.",no
+Europe slip 83,83,83 84,numbered folder,student,case-83.md on reverse. Exit on face only.,no
+Workshop 84,84,84,numbered folder,student,"work-84.md, duplex practice.",no
+Europe slip 84,84,84 85,numbered folder,student,case-84.md on reverse. Exit on face only.,no
+Europe assessment,85,85 86,numbered folder,student,"Two large duplex sheets, atlas.md and documents.md with student questions. Collect and return both.",no
+Folded transfer,86,86,numbered folder,student,"Fresh evidence and one inward question from Port questions. Numbered revision page outside. Post Start through Retry, Practice maps and covered opener tables and checks. Keep the covered day 83 retry and its separate check inside the numbered assessment folder, away from transfer.",no
+family note,78,78,home,student,Send Maps and clocks in both languages through the usual family channel.,no
+half slips,78,78 79 80 81 82 83 84,numbered folder,student,"Each day use the matching Europe slip, with one prompt and its reverse case. Collect and return by row.",no
+Response recorder,82,82 83 84 86,teacher file,student,For independent oral responses as needed. Set out a ready offline recorder with headset per user. Keep clips private by folder number. Paper dictation also available.,no

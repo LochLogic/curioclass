@@ -7,22 +7,29 @@ credit: ours
 ---
 # One-page speaking record
 
-Name ______ Area ______ Claim ____________________
+Name ______________ Area ______________
 
-Earlier facts and holding ______ Reason ______ Dissent ______
-
-Later facts and holding ______ Reason ______ Dissent ______
-
-Area evidence or extra comparison ____________________
-
-Independent context ______ Whose experience ______
-
-Change ______ Continuity ______ Evidence missing ______
-
-Counterclaim ______ Concession ______ Reply and reason ______
-
-Strength ______ Limit ______
+- Claim _________________________________________________
+- Earlier facts and holding _____________________________
+- Reason ________________________________________________
+- Dissent _______________________________________________
+- Later facts and holding _______________________________
+- Reason ________________________________________________
+- Dissent _______________________________________________
+- Area evidence or extra comparison _____________________
+- Independent context ___________________________________
+- Whose experience ______________________________________
+- Change ________________________________________________
+- Continuity ____________________________________________
+- Evidence missing ______________________________________
+- Counterclaim __________________________________________
+- Concession ____________________________________________
+- Reply and reason ______________________________________
+- Strength ______________________________________________
+- Limit _________________________________________________
 
 Credits including paraphrases • Author, opinion, title, year and page or passage
 
-1 ______ 2 ______ 3 ______ 4 ______ 5 ______ 6 ______
+- 1 _____________________________________________________
+- 2 _____________________________________________________
+- 3 _____________________________________________________
