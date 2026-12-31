@@ -36,7 +36,7 @@ Read each question alone. For printed choices point in order to circle, square, 
 **X9.** “Lou came to a parade. Ten in the morning. Lou stands beside the canopy in the open. Three in the afternoon. Lou is still in that same spot. The sun is shining in both pictures.”
 
 - X9a. “What is Lou doing?”
-- X9b. “Where does that go, helps or hurts?”
+- X9b. “Where does that go, helps or hurts?” One line means helps, two lines mean hurts.
 - X9c. “What could Lou change?”
 - X9d. “Why make that change?”
 
