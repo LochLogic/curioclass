@@ -1,7 +1,7 @@
 # The lead's working tools
 
 Copies of the scripts and briefs the lead runs a push with, kept here so they outlive `_scratch` (cleared after 14 days). They
-run from `S:\CurioClass\_scratch` on the owner's PC and name paths there; copy one back before using it. Copied 2026-12-29.
+run from `S:\CurioClass\_scratch` on the owner's PC and name paths there; copy one back before using it. Copied 2026-12-29 and 2026-12-31.
 
 | File | What it does |
 |---|---|
@@ -14,6 +14,13 @@ run from `S:\CurioClass\_scratch` on the owner's PC and name paths there; copy o
 | lane-handover-4.sh, hand-hashes.py, union-new-rows.py | Give a lane the signed copies and restart it; a pending fix stays unless the section is signed |
 | lane-fill-1228.sh, lib-hand.sh, last-drop-2.sh | Let a lane write skipped days; the library handover; one hand-picked Codex job |
 | push-status.py, push-watch30.sh, wait-last.sh | The Codex pool and every lane; the 30 minute watch; wait for a section to be ready |
+| RUN-CARD.md | Start here: a push step by step |
+| lane-restart.sh, lane-handover-5.sh | Start lanes on the lead's copies; hand one lane signed work (newer than version 4) |
+| batch-all.sh, unread-lane.py | Build the combined batch; list a lane's unread work |
+| pick-section.sh, drop-section.sh, queue-1230.txt | One hand-picked section at a time at the end of a pool |
+| states.py, stale-keys.py, item-days.py, lesson-near.py | A course's read states; keys changed since their read; helpers of the batch check |
+| close.sh, closep.sh | Record a course's grade close, sign it and renew its day stamps |
+| last-hand.py | Recover a finished helper's report (the session folder in it must be changed) |
 | clear-tree.sh | Remove one worktree, only when it is saved, merged and holds no links |
 
 The private words the batch check looks for are in a local file, never in the repository.
