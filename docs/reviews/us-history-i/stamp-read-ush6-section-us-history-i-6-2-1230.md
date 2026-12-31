@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Small changes read: question 3b no longer prints its own answer, both 1885 reviews were read in full and match S5 and S6 so the day 108 hold is gone, day 104 adds the Cherokee Nation's account of allotment, the family note names massacres and child deaths, and a sheet was renamed.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:us-history-i:6.2": {"docs/courses/us-history-i/u06-2.md": "4965260a63e0257e", "courses/us-history-i/u06-2/evidence.md": "6169fc9602399aff", "courses/us-history-i/u06-2/groups-citizenship.md": "66114b13030bba30", "courses/us-history-i/u06-2/groups-followup.md": "57320fa1b5fc8236", "courses/us-history-i/u06-2/groups-land.md": "3b47e81f2135fa1b", "courses/us-history-i/u06-2/groups.md": "34c6b20af92db486", "courses/us-history-i/u06-2/key-practice.md": "4b6cd32a06661597", "courses/us-history-i/u06-2/key.md": "1a67a7553afd92fb", "courses/us-history-i/u06-2/opener.md": "b80c850aef6588d1", "courses/us-history-i/u06-2/questions.md": "e164c5fb7fd64b9a", "courses/us-history-i/u06-2/sources-102.md": "32e7ea1a0a671ff3", "courses/us-history-i/u06-2/sources-103.md": "3351ec296c5b9090", "courses/us-history-i/u06-2/sources-104.md": "9c2fc0c2e278f60d", "courses/us-history-i/u06-2/sources-105.md": "616ab473d59aa8e7", "courses/us-history-i/u06-2/sources-106.md": "ff64fc4656d8a311", "courses/us-history-i/u06-2/sources-107.md": "8edb0b230389cd0d"}} -->

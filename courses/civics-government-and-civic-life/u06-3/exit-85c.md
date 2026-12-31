@@ -8,10 +8,18 @@ teacher_note: Half slip. Give only the matching version at the exit.
 ---
 # Exit card 85c
 
-Invented for practice. A writer pairs a school speech decision with a contract fee ruling solely for their dates. “How did rights change?” First ruling permits forced signing of a town message. Later ruling bars compulsory public reading of one.
+Folder number ______
+
+Invented for practice. A writer pairs a school speech decision with a contract fee ruling solely for their dates. “How did rights change?”
+
+Use this new pair instead. First ruling permits forced signing of a town message. Later ruling bars compulsory public reading of one.
 
 Use exit card 85c. Replace the flawed question with one comparing the shared right, facts and possible effects over time in your pair.
 
-____________________________
+____________________________________________________________
 
-____________________________
+____________________________________________________________
+
+____________________________________________________________
+
+Continue on the back if needed.

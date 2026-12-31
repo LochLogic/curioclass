@@ -103,17 +103,20 @@ and art in grade 6, then any two arts through grades 7 and 8.
 
 **Grades 9 to 12.**
 
-- **First courses** take a beginner. Each ends at one or two further leads. Art 1 is the general course and ends at the
-  entry steps.
+- **First courses** take a beginner. Art 1 is the general course and ends at the entry steps. Every other first course
+  ends at one or two further leads.
 - **Second courses** start where the first courses end. Each needs one person outside the class to respond to the work.
   That person needs no training.
-- **The Portfolio Year** adds no steps. To enter, a student has one first course in the art (or Studio 3 in it and any
-  high school arts course), a second high school arts course, and a short look at three pieces of work. A dancer enters
-  through Making Dances. It needs making time outside lessons, by our estimate one to two hours a week, and an open room
+- **The Portfolio Year** adds no steps. To enter, a student has two finished high school arts courses, first or second
+  courses. At least one is a first course in the student's art. A Studio 3 graduate in that art may use any two instead; a
+  dancer may not, and always takes Making Dances. The short add-on and the companion strand do not count.
+  The first courses by art: visual art (Art 1, Drawing and Painting, Design, Sculpture and Mixed Media, Looking at Art); media (Photography, Short Film, Animation); music (Play an Instrument, Songwriting, Music Production, How Music Works); theater (Acting, Putting On a Show); dance (Making Dances). The teacher and student look at three pieces together in lesson 1. It helps plan the work and never keeps a student out. A student may come back for a second year.
+  The course needs making time outside lessons, by our estimate one to two hours a week, and an open room
   for students whose home will not do.
 - **Sing Together** is a short add-on. It is not choir, and it says so.
 - **A full credit** in one art is a first course and the second course, or two first courses. Say "in many places;
-  check yours", and make no claim about what the pair covers.
+  check yours", and make no claim about what the pair covers. Dance is the exception: Making Dances (60 hours) and
+  Choreography (30 hours) make 90 hours, so never call that pair a full credit.
 - **Optional studio days.** Each 80-lesson course lists 20 extra days of making time with no new content, which bring 60
   hours to 75. They are not counted as lessons.
 

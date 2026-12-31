@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:visual-art-grade-1,docs/courses/visual-art-grade-1/frame.md,b166cac0c9b0e8ce,2026-12-30,docs/reviews/visual-art-grade-1/stamp-read-k5-visual-art-grade-1-frame-final.md,Claude final read,pass,delta,docs/courses/visual-art-grade-1/frame.md@3d7ea2b57dc92d13,prog:arts-and-music:va=data/progressions/arts.csv#strand=va@7d65a3d66ed96ca4,,final

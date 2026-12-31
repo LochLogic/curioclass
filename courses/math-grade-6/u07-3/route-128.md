@@ -2,23 +2,21 @@
 piece: blank
 course: math-grade-6
 unit: 7.3
-version: draft
+version: draft 2
 credit: ours
 ---
 # Try again 128
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Use the letter on your slip. Try one on scrap and explain the correction.
 
-Test equality for y < 11.2.
+**F.** For x > -6.5, equality fails. Leave -6.5 open. **Try.** [[s07-P128-5]]
 
-_________________________________________________________
+**G.** For x > -6.5, -7 fails and -6 works. Shade right. **Try.** Use z < -9.2. [[s07-P128-6]]
 
-Which way does z < -9.2 go?
+{tall}
 
-_________________________________________________________
+__________________________________________________________
 
-What changed?
-
-_________________________________________________________
+__________________________________________________________

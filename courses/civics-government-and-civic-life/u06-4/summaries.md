@@ -9,8 +9,8 @@ credit: ours
 
 A • One dispute concerned armbands worn by students. Another concerned pages selected for a school publication. The source of a message mattered.
 
-B • People challenged forced separation in rail travel and schools. Later couples sought marriage licenses and recognition. The cases raised questions about equality in different settings.
+B • Black passengers and families challenged forced separation in rail travel and schools. Later, same-sex couples sued for marriage licenses and recognition. The cases raised questions about equality in different settings.
 
-C • Jehovah’s Witness students faced school exclusion over a compulsory salute. Judges differed over how far government could go to promote national unity.
+C • Jehovah’s Witness students were expelled over a compulsory salute. Judges differed over how far government could go to promote national unity.
 
 Curio Class summaries from the court readings and Gobitas family history.

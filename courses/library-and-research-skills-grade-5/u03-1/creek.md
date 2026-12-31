@@ -62,8 +62,9 @@ Kai Rao demonstrates the survey method and reads 252 feet. The age estimate is 8
 
 ## Inside the fold
 
-Grove Survey Notes · 2025
+Grove Survey Notes · 2025 · Web page
 
-**Creek Tree Record** by Bo Kim
+**Creek Tree Record**  
+By __________________ (your teacher shows this later)
 
 We estimate 900 years for Creek Tree. At the same survey its height was 252 feet.

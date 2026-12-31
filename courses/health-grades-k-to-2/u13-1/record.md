@@ -20,8 +20,10 @@ Use shown, shown with help or not yet seen per step. Mark shown with help when a
 |---|---|---|
 | 62 request and map | ______ | ______ |
 | 62 listener | ______ | ______ |
+| 63 listener retry | ______ | ______ |
 | 63 number, event, place | ______ | ______ |
 | 64 tip and reason | ______ | ______ |
+| 65 swing reason | ______ | ______ |
 | 65 refusal, distance, report, reason | ______ | ______ |
 | 1 school / 2 nearby | ______ | ______ |
 | 3 adult / 4 message | ______ | ______ |

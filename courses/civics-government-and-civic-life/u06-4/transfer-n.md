@@ -9,6 +9,14 @@ credit: ours
 
 Invented for practice. Which comparison fits a park speech ruling, a later speech case or a same-year tax case? Underline the detail supporting your explanation.
 
-____________________________
+____________________________________________________________
 
-My correction ____________________
+____________________________________________________________
+
+____________________________________________________________
+
+My correction
+
+____________________________________________________________
+
+____________________________________________________________

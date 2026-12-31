@@ -3179,3 +3179,9 @@ Lemay: "please make any improvements needed for what didnt go so well."
 
 - Sing Together and the band, orchestra and choir cards are the companion group. The new arts setup is approved overall.
 - **How they show** on the site and the dashboard: a general answer is saved, details later (later.csv L329).
+
+## 2026-12-30: Arts and music prework marked complete (Lemay: "Yes")
+
+- Small repairs, a fresh Claude re-read, then done. Codex was used up and took no part in the re-read.
+- **Portfolio Year entry** (the lead's wording, shown to Lemay; can still change): two finished high school arts courses, normally one of them a first course in the student's own art. Sing Together and the companion cards do not count. The look at three pieces never keeps a student out.
+- **Claimed less:** MA:Cn10.1.5b in Visual Art grade 5 is met in part, not in full.

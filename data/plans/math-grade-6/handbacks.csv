@@ -140,9 +140,9 @@ from_day,to_day,what,where,minutes,error,note
 124,125,s07-X124,On your own,5,,"First five minutes for one correction and changed try. Star another miss privately for C or A on day 126 in Teach, s07-P126-11 or s07-P126-12. Replace repetition with one minute to reconstruct and one to check, even after a successful newer exit."
 125,126,s07-X125,On your own,5,,"First five minutes for one correction and changed try. Star another miss privately for D on day 127 in Teach, s07-P125-13. Replace repetition with one minute to reconstruct and one to check, even after a successful newer exit."
 126,127,s07-X126,On your own,5,,"First five minutes for one correction and changed try. Star another miss privately for D or E on day 128 in Teach, s07-P126-13 or s07-P126-14. Replace repetition with one minute to reconstruct and one to check, even after a successful newer exit."
-127,128,s07-X127,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
-128,129,s07-X128,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
-129,131,s07-X129,On your own,5,,Return here after the separate opening response. Recheck inclusion or possible lengths.
+127,128,s07-X127,On your own,5,,"First five solo minutes for F or G, s07-P128-5 or s07-P128-6. Star a failed repair privately even if a newer exit passes. Day 129 Teach replaces repeated counter tracing with F s07-P129-11, G s07-P129-12. One minute to reconstruct and one to check and revise in class or at home."
+128,129,s07-X128,On your own,5,,"First five solo minutes for F or H, s07-P129-4 or s07-P129-5. Star a failed repair privately even if a newer exit passes. Day 131 Teach replaces repeated quadrant naming after retrieval with F s07-P131-41, H s07-P131-42. One minute to reconstruct and one to check and revise in class or at home."
+129,131,s07-X129,On your own,5,,"Return separately in the first five solo minutes for R or S on Try again 131. Star a failed repair privately even if a newer exit passes. Day 132 Teach replaces repeated quarter counting with R s07-P132-41, S s07-P132-42. One minute to reconstruct and one to check and revise in class or at home."
 131,132,s07-X131,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
 132,133,s07-X132,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
 133,134,s07-X133,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
@@ -151,8 +151,8 @@ from_day,to_day,what,where,minutes,error,note
 136,137,s07-X136,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
 137,138,s07-X137,On your own,5,,Open private folder during the warm-up. Use first five solo minutes for the assigned correction and changed try.
 138,141,s07-X138,Groups,1,,Use the prefiled slip for one private priority and a changed try during revision.
-130,131,s07-M1 s07-M2 s07-M3 s07-M4,Warm-up,5,,"Return M1 through M7 privately. Choose one sign, opposite or order route."
-130,132,s07-M5 s07-M6 s07-M7,Warm-up,5,,"Reopen for one distance, debt or strict condition route."
+130,131,s07-M1 s07-M2 s07-M3 s07-M4,Warm-up,5,,"Return M1 through M7 privately. Opening 131 uses s07-P131-31 through s07-P131-34 or s07-P131-35 if secure. Star a failed repair privately even if a newer exit passes. Day 133 Teach replaces repeated compass tracing with A s07-P133-41, B s07-P133-42, P s07-P133-43, C s07-P133-44. One minute to reconstruct and one to check and revise in class or at home."
+130,132,s07-M5 s07-M6 s07-M7,Warm-up,5,,"Reopen privately. Opening 132 uses s07-P132-31 through s07-P132-35 or s07-P132-36 if secure. Star a failed repair privately even if a newer exit passes. Day 134 Teach replaces repeated strip tracing with D s07-P134-41, E s07-P134-42, F s07-P134-43, G s07-P134-44, H s07-P134-45. One minute to reconstruct and one to check and revise in class or at home."
 139,141,s07-P1a s07-P1b s07-P1c,Groups,2,,Locate written cues on the original. Revise before scoring once after class.
 140,141,s07-F1 s07-F2 s07-F3 s07-F4 s07-F5 s07-F6 s07-F7 s07-F8 s07-F9,Groups,2,,Locate written cues on the original. Revise before scoring once after class.
 141,142,s07-X141a s07-X141b s07-X141c s07-X141d s07-X141e s07-X141f s07-X141g s07-X141h s07-X141i s07-X141j s07-X141k s07-X141l s07-X141m s07-X141n s07-X141o s07-X141p s07-X141q s07-X141r s07-X141s s07-X141t,Warm-up,1,,"Prefile with both marked packets before class. Read the private cue during setup, keeping the question hook intact."
@@ -165,3 +165,5 @@ from_day,to_day,what,where,minutes,error,note
 124,125,s07-X124,Warm-up,1,,"First mixed minute. Take 15 seconds to open the private folder and box one reference, then 45 to solve."
 125,126,s07-X125,Warm-up,1,,"First mixed minute. Take 15 seconds to open the private folder and point to the number inside the bars, then 45 to solve."
 126,127,s07-X126,Warm-up,1,,"First mixed minute. Take 15 seconds to open the private folder and underline evidence for closeness, then 45 to solve."
+127,128,s07-X127,Warm-up,1,,"First mixed minute. Open the private folder and point to the endpoint in 15 seconds, then take 45 to solve."
+128,129,s07-X128,Warm-up,1,,"First mixed minute. Open the private folder and circle a tested value in 15 seconds, then take 45 to solve."
