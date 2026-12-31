@@ -15,7 +15,7 @@ Curio Class, 2026, invented for practice.
 
 **11** A form lists bay T7. The signed permit says T9. A signature passes the signature check but the identifiers still disagree.
 
-**15** A notice draws 43 replies from 500 readers. The response rate is 43 ÷ 500 × 100 = 8.6%. Check any price claim against the terms separately.
+**15** A notice draws 9 replies per hundred readers. It says open daily, but the terms list Monday as closed. Mark the line the terms contradict. A strong response does not make that line true.
 
 **26** Two groups request 159 and 128 tickets. Only 229 are available. The shortage is 287 − 229 = 58. Sharing it equally cuts each request by 29.
 
