@@ -1344,7 +1344,7 @@ s07-M7,Close the strict endpoints.,,,F,Use the matching repair on the first miss
 s07-M7,Shade left for the first condition.,,,G,Use the matching repair on the first missed step.
 s07-M7,Plot only integer dots.,,,H,Use the matching repair on the first missed step.
 s07-F1,+11 m below sea level.,,,A,Use the matching repair on the first missed step.
-s07-F2,Double opposite is +4.,,,B,Use the matching repair on the first missed step.
+s07-F2,Double opposite is +7.,,,B,Use the matching repair on the first missed step.
 s07-F2,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
 s07-F3,Use equal gaps between consecutive listed points.,,,L,Use the matching repair on the first missed step.
 s07-F4,-5/6 > -1/3.,,,C,Use the matching repair on the first missed step.
@@ -1649,7 +1649,7 @@ s07-P140-2,132.37.,,,x,Trace each step against the given quantities.
 s07-P141-1,2 and 12.,,,x,Trace each step against the given quantities.
 s07-P141-2,The first true equality is enough.,,,M,Check all common factors.
 s07-P141-3,Subtract across the axis.,,,K,Join both distances to zero.
-s07-P141-4,"Both are divisible by 12, so stop.",,,M,Check all common factors.
+s07-P141-4,52 and 78 work because both divide by 13.,,,M,Check all common factors.
 s07-P141-5,Keep +15 meters.,,,A,Trace each step against the given quantities.
 s07-P141-6,Keep +6.5.,,,B,Trace each step against the given quantities.
 s07-P141-7,Keep the downward arrow.,,,C,Trace each step against the given quantities.
@@ -1670,3 +1670,7 @@ s07-P141-21,Keep 11 units.,,,Q,Cover the shorter shared stretch.
 s07-P141-22,Keep 7.,,,M,Check all common factors.
 s07-P141-23,Keep 54.,,,N,Look for the first positive match.
 s07-P141-24,Keep the divisor.,,,T,Compare the repeating times.
+s07-P141-25,Only -17 works.,,,H,Insert a fraction between two values that work.
+s07-P141-26,W and V are 0 units apart because 13 - 13 = 0.,,,K,Join both distances to zero.
+s07-P141-27,The lower balance is always farther from zero.,,,E,Compare positions and distances in two columns.
+s07-P141-28,"A 7 by 3 meter rectangle, because its area also equals 21 square meters.",,,O,Trace the boundary in linear units.
