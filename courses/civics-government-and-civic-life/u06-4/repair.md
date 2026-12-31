@@ -7,7 +7,7 @@ credit: ours
 ---
 # Choose the marked route
 
-Use the marked place on your own work. Follow one route before turning over.
+Follow the marked route.
 
 1 • Locate the missing arrow. Name what someone wanted protected or the particular power involved. Test it against another clause.
 
