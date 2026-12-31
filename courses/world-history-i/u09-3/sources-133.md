@@ -13,7 +13,7 @@ Locate Europe and eastern Asia. Estimate the crossing on this invented local gri
 
 Made up. A 1670 order assigns inspectors to an upstream station. Mark the evidence of authority.
 
-## M133
+## Your two maps
 
 Complete the two dated maps using the location notes. Explain a location link for each empire.
 
@@ -37,14 +37,38 @@ Istanbul, June 7, 2011. Landsat 5, false color. M. Jentoft-Nilsen, NASA Earth Ob
 
 Cover rule, exchange and contact across your notes.
 
-Ottoman _________________________________
+**Ottoman**
 
-Chinese __________________________________
+____________________________________________
 
-Portuguese _______________________________
+____________________________________________
 
-Dutch ____________________________________
+**Chinese**
 
-Spanish __________________________________
+____________________________________________
 
-English __________________________________
+____________________________________________
+
+**Portuguese**
+
+____________________________________________
+
+____________________________________________
+
+**Dutch**
+
+____________________________________________
+
+____________________________________________
+
+**Spanish**
+
+____________________________________________
+
+____________________________________________
+
+**English**
+
+____________________________________________
+
+____________________________________________

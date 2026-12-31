@@ -29,4 +29,8 @@ Portal to the Heritage of Astronomy, paraphrased.
 
 Museo Galileo, paraphrased. Original sketches.
 
-What remains undecided? __________________________
+What remains undecided?
+
+____________________________________________
+
+____________________________________________

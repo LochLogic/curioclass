@@ -23,7 +23,11 @@ Made up. Three owners have equal stakes in a warehouse. Damage destroys one stor
 
 Owner ___ | Owner ___ | Owner ___
 
-Draw separate paths from wealth to art and to investigation. Explain each path and the risk of shared ownership.
+Draw separate paths from wealth to art and to investigation. Explain each path.
+
+Made up. Four equal owners buy a mill. Fire ruins its grain store. Who loses, and how does sharing change the risk?
+
+____________________________________________
 
 ____________________________________________
 
