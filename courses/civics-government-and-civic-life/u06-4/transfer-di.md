@@ -9,6 +9,14 @@ credit: ours
 
 Invented for practice. A council credits organizers for a ramp rule while opponents still object. How far did pressure change views? Underline the detail supporting your explanation.
 
-____________________________
+____________________________________________________________
 
-My correction ____________________
+____________________________________________________________
+
+____________________________________________________________
+
+My correction
+
+____________________________________________________________
+
+____________________________________________________________

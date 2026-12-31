@@ -17,4 +17,7 @@ Use the marked place on your own work. Follow one route before turning over.
 
 4 • Trace a line back to its maker and page. Restore a missing reason, credit or limit. Test another passage.
 
-First correction ______ Evidence ______ Second reading ______
+- First correction ______________________________________
+- Evidence ______________________________________________
+- Second detail _________________________________________
+- Second reading ________________________________________

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 94 • Read aloud
 
-Keep all models, reports and notes away. Read only the matching comparison question. Give each cue separately within its block. Students use labeled notebook spaces. Read R in full before 6a. Offer written or signed equivalents without interpretation.
+Keep all models, reports and notes away. Read only the matching comparison question. Give each cue separately within its block. Students label spaces on numbered loose paper. Read R in full before 6a. Offer written or signed equivalents without interpretation.
 
 1 takes ten minutes, 2 seven, 3 nine, 4 five, 6 ten and the comparison four including collection. Use the labels on the response page. Read the glosses on Q. Read legal excerpts aloud as needed. For 1 use three rows, one per amendment. For 2 work from memory.
 
