@@ -21,7 +21,7 @@ Keep all models, reports and notes away. Read only the matching comparison quest
 
 2a How did slavery’s protection and expansion bring federal authority and secession into conflict?
 
-2b How did war and Amendments 13 through 15 change power and rights? Include exceptions and retained powers.
+2b How did war and Amendments 13 through 15 change power and rights? Include each right, any exceptions and retained powers.
 
 2c How can a Bill of Rights protection reach a state?
 
