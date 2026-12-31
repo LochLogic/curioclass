@@ -92,3 +92,12 @@ All quoted from the last run after the last edit.
 ## Reads
 
 A contributor read of the change is filed for each of the 16 changed sections and 32 changed days. Day 58 changed 18 percent, so it was read in full. All 32 section and 159 day nodes are held. The unit plans for units 1, 2 and 6 also changed and wait for a read. Unit 1 has changed 15 percent since its last full read, so it needs a full one.
+
+## After the fresh samples
+
+Both fresh samples (a and b, 2026-12-30) passed with no hard fault. Their small findings:
+
+- **Fixed:** day 5 and its plan (the rolling cart's energy is already inside the boundary; days 15 and 16 follow), day 16 (the question comes before the sentence), day 31 (both), day 47, day 80 (minutes), day 94 (three minutes for the small group in the plan, the hand-back row and the error row; the bag line; why the box shows no colors), day 104 (three), day 109 (three, with the error row), day 118 (all four), day 127 (the label key), day 133 (both), day 138, day 155 and its plan.
+- **Left:** day 24 exit length; day 73 marking pace; day 94 ticket shape, set-up minutes and the seven-minute part; day 104 light case, close to a card; day 127, two tasks that both ask for the missing measurement.
+
+Day 122 has no day page yet, so its ticket has never had a key read.
