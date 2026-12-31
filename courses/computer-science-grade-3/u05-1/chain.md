@@ -26,9 +26,9 @@ Rider view (2026). Riders ask about stops.
 
 Paper stops and screen, from left to right
 
-Leaf → Oak → Pond
+Leaf route: Oak → Pond
 
-Star → Hill → Mill
+Star route: Hill → Mill
 
 A rider asks, “Do we go to Pond?” Trace the trip.
 
