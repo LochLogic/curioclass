@@ -15,11 +15,11 @@ credit: Curio Class. Sources credited in the text and course source list.
 
 *Public domain.*
 
-Section 3 excepted certain laborers already present on November 17, 1880, or arriving before the initial ninety days expired. Documentation mattered. Section 14 separately restricted naturalization, the legal process of becoming a citizen.
+Section 3 excepted certain laborers already present on November 17, 1880, or arriving before the initial ninety days expired. Documentation mattered. Section 14 separately barred Chinese people from naturalization, the legal process of becoming a citizen.
 
 *Public domain original, summarized.*
 
-**Rock Springs, Wyoming Territory, September 2, 1885.** House Report 2044, summarized. White miners attacked Chinese residents, killed people and drove survivors away.
+**Rock Springs, Wyoming Territory, September 2, 1885.** House Report 2044, summarized. White miners attacked Chinese residents, killed 28 and drove survivors away.
 
 *Public domain original, summarized.*
 

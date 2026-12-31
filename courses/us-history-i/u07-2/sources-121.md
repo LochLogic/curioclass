@@ -48,7 +48,7 @@ Holt (1906), edited for readers. Ellipses mark cuts. Supplements summarized.
 **Hall to mother on immigration, 1889** “… a laborer … as he can do better than he can at home …”  
 *Irish Emigration Database 1308, letter excerpt. Editorial rights retained.*
 
-Michigan attendant Weir to sister, 1886. Offers help, expects pay.  
+Michigan attendant Weir to sister, 1886. Offers help and assures her sister of pay.  
 *Database 3223. Summary only.*
 
 **T Italian, Rocco Corresca** “… Italians went there and made plenty of money … a boot black named Michael … I helped him …”  

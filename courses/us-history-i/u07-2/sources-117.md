@@ -38,4 +38,4 @@ Today the Office of Hawaiian Affairs, a Hawaiʻi state agency governed by electe
 
 Maintenance keeps existing track usable. Construction builds a line.
 
-Make three notebook rows with date, reason, work, place and source. Note one worker decision and one question the station record cannot resolve.
+On loose paper make three rows with date, reason, work, place and source. Note one worker decision and one question the station record cannot resolve.

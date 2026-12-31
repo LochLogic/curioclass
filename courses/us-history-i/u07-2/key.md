@@ -94,7 +94,7 @@ Keep this scoring key private. Release only the sealed student review after ever
 
 **s07-P117-12** Only this cook reports a safety motive.
 
-**s07-P118-6** The offer suggests family support without a pay promise.
+**s07-P118-6** Freedom to worship could be a motive. No pay is mentioned.
 
 **s07-P118-7** Ditch repair on Maui cannot document mainland track building.
 
@@ -120,9 +120,9 @@ Keep this scoring key private. Release only the sealed student review after ever
 
 **s07-P119-11** The witness described the market and the editor shortened the account. Exact wording and omissions need the original.
 
-**s07-P119-12** Bowls and a table remain visible. After school comes from the caption.
+**s07-P119-12** A wall calendar and a cat are visible. After school comes only from the caption.
 
-**s07-P122-6** Dock orders create demand and the lender funds equipment to meet it.
+**s07-P122-6** Orders create demand and borrowed money buys machines to meet it.
 
 **s07-P122-7** Supply shifts right against unchanged demand. The new intersection has a lower price and higher quantity. No demand decline is needed.
 
@@ -146,4 +146,4 @@ Keep this scoring key private. Release only the sealed student review after ever
 
 **s07-P122-16** Two inspectors at one mill on one day establish nothing about other cities.
 
-**s07-P122-3** A Profit is unknown. Credit finances ovens to meet the baker’s demand. B The model cannot fix the size of the fall. Four more units were offered at $3. L A saving alone cannot prove ownership changes. The steam case shows a cost change only. C Household totals are unknown. Bread buyers save but wages do not rise. D Illness rates are unknown. Wind carries ash to homes to the east. E Outcomes are unknown. The crews seek protection from injury. F An inquiry cannot establish a judgment. Receiving the complaint shows no outcome. J Eligibility cannot prove enrollment. The minor fails the adult requirement. G Enrollment is unknown. The offer suggests kin support. H The model gives no admission result. The nurse falls outside the occupation named. K The contract cannot establish earlier track work. The notice documents an offer for inspection only. I The diary cannot establish usual conditions. The witness describes only one night.
+**s07-P122-3** A Profit is unknown. Credit finances ovens to meet the baker’s demand. B The model cannot fix the size of the fall. Four more units were offered at $3. L A saving alone cannot prove ownership changes. The steam case shows a cost change only. C Household totals are unknown. Bread buyers save but wages do not rise. D Illness rates are unknown. Wind carries ash to homes to the east. E Outcomes are unknown. The crews seek protection from injury. F An inquiry cannot establish a judgment. Receiving the complaint shows no outcome. J Eligibility cannot prove enrollment. The minor fails the adult requirement. G Enrollment is unknown. The offer suggests kin support. H The model does not say what anyone caught. The nurse falls outside the occupation named. K The contract cannot establish earlier track work. The notice documents an offer for inspection only. I The diary cannot establish usual conditions. The witness describes only one night.
