@@ -9,13 +9,21 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Invented for practice. Use only your marked letter.
 
-Reflect (7, -4) across the vertical axis.
+**J.** Folding across the vertical axis keeps the height. (-4, 3) lands on (4, 3). **Try.** Reflect (7, -4) across the vertical axis.
 
 _________________________________________________________
 
-Mark four quarter steps from zero.
+**Second try.** Reflect (-6, 5) across the vertical axis. Give its new pair.
+
+_________________________________________________________
+
+**L.** Equal gaps get equal changes. Label 0, 1, 2, not 0, 1, 3. **Try.** Mark four quarter steps from zero.
+
+_________________________________________________________
+
+**Second try.** Mark two full units from zero in half steps. Label every mark.
 
 _________________________________________________________
 

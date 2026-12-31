@@ -9,9 +9,13 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Invented for practice. Use only your marked letter.
 
-Describe (-7, 5) with east and north positive.
+**I.** For (-2, 4) go two west first, then four north. **Try.** Describe (-7, 5) with east and north positive.
+
+_________________________________________________________
+
+**Second try.** Describe (3, -8) with east and north positive.
 
 _________________________________________________________
 
