@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft 1
 credit: ours
-teacher_note: Cut apart. Pear, cucumber, hummus, roll and water. Bottom row for energy and easing hunger. Keep away until after the check for the return.
+teacher_note: Cut apart. Pear, cucumber, hummus, roll and water. Bottom row for energy and easing hunger. Use for Mara on day 44. Collect before Jo's ticket. Keep hidden through the day 45 check, then reuse for Mara's return.
 ---
 
 # Mara
