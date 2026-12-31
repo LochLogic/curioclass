@@ -7,22 +7,36 @@ credit: ours
 ---
 # From draft to revision
 
-Writer ______
+Writer ______________
 
-Teacher • Content correction or precision note ____________________
+Teacher • Content correction or precision note
 
-Argument comment ____________________
+____________________________________________________________
 
-Evidence ______ Reply ______ Strength ______ Limit ______ Credit ______
+____________________________________________________________
+
+Argument comment
+
+____________________________________________________________
+
+____________________________________________________________
+
+Evidence ____ Reply ____ Strength ____ Limit ____ Credit ____
 
 Peer • Point to the place in a short extract.
 
-Order ______ Support ______ Source I can trace ______
+- Order _________________________________________________
+- Support _______________________________________________
+- Source I can trace ____________________________________
+- Question ______________________________________________
 
-Writer • What the comments mean ______
+Writer
 
-Change and location ______ Evidence I checked ______
+- What the comments mean ________________________________
+- Change and location, content __________________________
+- Change and location, argument _________________________
+- Evidence I checked ____________________________________
 
-Source list • Repeat for each borrowing.
+Source list • Repeat on lined paper for each borrowing. Author, opinion or account, title, date and page or passage.
 
-Author ______ Opinion or account ______ Title ______ Date ______ Page or passage ______
+____________________________________________________________

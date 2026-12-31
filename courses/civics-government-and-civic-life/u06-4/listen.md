@@ -7,24 +7,32 @@ credit: ours
 ---
 # Reporting circle
 
-Opening claim and cited effect ____________________
+Opening claim and cited effect
 
-Mark each turn. Write one line for each other report.
+____________________________________________________________
 
-1 □ Name ______ Area ______ Evidence ______
+____________________________________________________________
 
-2 □ Name ______ Area ______ Evidence ______
+Mark each turn. Write one line for each other report. Give name, area and evidence.
 
-3 □ Name ______ Area ______ Evidence ______
-
-4 □ Name ______ Area ______ Evidence ______
-
-5 □ Name ______ Area ______ Evidence ______
-
-Chart revision ______
+- □ 1 ___________________________________________________
+- □ 2 ___________________________________________________
+- □ 3 ___________________________________________________
+- □ 4 ___________________________________________________
+- □ 5 ___________________________________________________
 
 How have Americans widened the rights the Constitution promises?
 
 Link the Fourteenth Amendment, a law, movement pressure and your pair. Explain whose view changed and why. Answer an objection and keep a limit.
 
-____________________________
+____________________________________________________________
+
+____________________________________________________________
+
+____________________________________________________________
+
+____________________________________________________________
+
+____________________________________________________________
+
+____________________________________________________________
