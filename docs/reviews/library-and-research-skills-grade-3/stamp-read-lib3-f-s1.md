@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Day 2 class reteach now starts at more than a third, in the error table and the day block. Day 5 allows 30 seconds a strip and 15 minutes of marking with the reason, and says the day page names a statement and second cases. Looked at both blocks and pages. No check changed.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:library-and-research-skills-grade-3:1.1": {"docs/courses/library-and-research-skills-grade-3/u01-1.md": "7e19d3729b15d7c0", "courses/library-and-research-skills-grade-3/u01-1/background.md": "c2b9aba56cd16f1b", "courses/library-and-research-skills-grade-3/u01-1/camel.md": "643c1d142731602d", "courses/library-and-research-skills-grade-3/u01-1/cycle.md": "6a306b2624990885", "courses/library-and-research-skills-grade-3/u01-1/family.md": "992d48aca31553da", "courses/library-and-research-skills-grade-3/u01-1/opener.md": "4be4b41cf88f3d4b", "courses/library-and-research-skills-grade-3/u01-1/park.md": "fd11f061b7d3024d", "courses/library-and-research-skills-grade-3/u01-1/question.md": "23a18d76d08b1a5b", "courses/library-and-research-skills-grade-3/u01-1/record.md": "6a84fca8a58778e0", "courses/library-and-research-skills-grade-3/u01-1/reflection.md": "dc9014c7972844f6", "courses/library-and-research-skills-grade-3/u01-1/robots.md": "18b4c810342d913f", "courses/library-and-research-skills-grade-3/u01-1/sources.md": "db0ea7a5d08a21d9", "courses/library-and-research-skills-grade-3/u01-1/starters.md": "49ade02830ff19a6", "courses/library-and-research-skills-grade-3/u01-1/tracks.md": "eee5db3e1b7919aa"}} -->
