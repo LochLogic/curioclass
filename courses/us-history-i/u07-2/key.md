@@ -36,13 +36,13 @@ Keep this scoring key private. Release only the sealed student review after ever
 
 **s07-E6** Jobs attracted migrants to cities, increasing demand for rooms in shared rental buildings.
 
-**s07-E7** Together workers could negotiate for better conditions and interrupt output by withholding labor, increasing pressure on employers.
+**s07-E7** Together workers could negotiate for better conditions and interrupt output by withholding labor, increasing pressure on employers. A grievance such as low pay, long hours or unsafe work also suffices.
 
-**s07-E8** Control could suppress competition and raise prices, prompting federal restrictions. The act did little unless officials pursued cases. Courts rejecting cases is another limit. Either suffices.
+**s07-E8** Control could suppress competition and raise prices, prompting federal restrictions. The act did little unless officials pursued cases. Courts rejecting cases and the act’s vague terms are other limits. Any one suffices.
 
 **s07-E9** Larger plants could bring many workers together and aid organizing. C3 documents a collective wage request but cannot establish how often such requests succeeded.
 
-**s07-E10** G family reunion and child care. R Hall suggests better labor prospects. Weir’s record documents Michigan attendant work. T earnings and shoe shining. P rent hardship and skirt sewing. C wealth and laundry partnership. K winter hunger could encourage departure in recruiter Allen’s view. Lee recalled strict supervision. The archive records Hawaiian cane farming among early arrivals. J education and household dishwashing.
+**s07-E10** G family reunion and child care. R Hall suggests better labor prospects. Weir’s record documents Michigan attendant work. T earnings and shoe shining. P rent hardship and skirt sewing. C wealth and laundry partnership. K winter hunger could encourage departure in recruiter Allen’s view. Lee recalled strict supervision. The archive records Hawaiian cane farming among early arrivals. J education and household dishwashing. For R also accept laborer cited to Hall. On return, note that his excerpt gives a prospect, not a job held.
 
 **s07-E11** Beyond the domestic work in J, Japanese workers maintained western track in summer 1909. This table covers only Japanese workers and leaves all six other groups’ railway roles unknown. One edited story cannot show typical jobs.
 
