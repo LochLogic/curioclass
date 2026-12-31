@@ -9,6 +9,14 @@ credit: ours
 
 Invented for practice. A convention demands protection for taking enslaved people into western territories. It votes to leave after a proposed federal ban. What links the decisions? Underline the detail supporting your explanation.
 
-____________________________
+____________________________________________________________
 
-My correction ____________________
+____________________________________________________________
+
+____________________________________________________________
+
+My correction
+
+____________________________________________________________
+
+____________________________________________________________

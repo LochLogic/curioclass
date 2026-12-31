@@ -9,6 +9,14 @@ credit: ours
 
 Invented for practice. A court upholds a noise restriction. A dissent objects. A later majority expressly discards that legal test. Which reasoning governs a matching case now? Underline the detail supporting your explanation.
 
-____________________________
+____________________________________________________________
 
-My correction ____________________
+____________________________________________________________
+
+____________________________________________________________
+
+My correction
+
+____________________________________________________________
+
+____________________________________________________________

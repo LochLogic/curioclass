@@ -7,6 +7,14 @@ credit: ours
 ---
 # D1 D3 E1 E2 F1
 
+<style>
+@media print {
+  body.student { line-height: 1.25; }
+  .student h2 { margin: .35em 0 .15em; }
+  .student p { margin: .25em 0; }
+}
+</style>
+
 Compare the evidence. No one needs to follow instructions or share health information.
 
 Centers for Disease Control and Prevention (CDC). US public domain federal prose. Free on the agency website. Use implies no endorsement by CDC, ATSDR, HHS or the US government.

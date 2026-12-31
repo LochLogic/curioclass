@@ -153,18 +153,18 @@ s02-P17-7,Only 16 × 2 = 32,,,C,Checks one row.
 s02-P17-8,24 cm,,,A,Adds three.
 s02-P18-1,Reverse by 9,,,B,Repeats the forward factor.
 s02-P18-2,1/6 liter is correct.,,,B,Uses the reverse rate.
-s02-P18-3,9 seams per stitch,,,B,Multiplies in both directions.
+s02-P18-3,8 seams per stitch,,,B,Multiplies in both directions.
 s02-P18-4,15 and 1/15,,,H,Omits both units.
 s02-P18-5,r = 15p,,,B,Uses points per round as rounds per point.
 s02-P18-6,"1,620 cm",,,B,Multiplies by the forward rate.
 s02-P19-1,"156 × 12 = 1,872 cm",,,B,Repeats the forward multiplier.
 s02-P19-2,"1,372 minutes",,,B,Multiplies the row count by the forward rate.
 s02-P19-3,"2,156 minutes for 154 rows",,,B,Multiplies rows by 14.
-s02-P19-4,7 + 4 and 7 + 6 with no units,,,H,Leaves off the quantities in the check.
+s02-P19-4,Unlabeled sums with no heading or other indication of what each number measures.,,,H,Use H only when the quantities cannot be identified. Accept shared headings or clear adjoining labels.
 s02-P19-5,23 cm,,,A,Adds the factor.
 s02-P20-1,7 and 77,,,H,Leaves the measures unnamed.
 s02-P20-2,3 works because 3 × 3 = 9.,,,C,Ignores the added row.
-s02-P20-3,The next output must be 110.,,,F,Extends a sample with certainty.
+s02-P20-3,The three rows prove that the next observation must be 110 even without a stated rule.,,,F,Extends a sample with certainty.
 s02-P20-4,The first three still prove the pattern.,,,C,Ignores the fourth row.
 s02-P20-5,68 and 71,,,A,Adds the same gap to each input.
 s02-P20-6,Only 195 is possible.,,,F,Assumes an unstated rule.
@@ -173,7 +173,7 @@ s02-P21-1,46 by 31 cm,,,J,Changes only the first side.
 s02-P22-1,5 and 5,,,B,Uses the forward factor twice.
 s02-P22-2,Only 48 can follow.,,,F,Treats the observed pattern as guaranteed.
 s02-P22-3,"2,116 borders",,,B,Multiplies dots by dots per border.
-s02-P22-4,79 and 82,,,A,Adds the first gap to each input.
+s02-P22-4,135 and 138,,,A,Adds the first gap to each input.
 s02-P22-5,r = 17b,,,B,Reverses the rate.
 s02-P22-6,Any two matches are enough.,,,C,Skips the final row.
 s02-P18-7,Multiply by 5/2 again.,,,B,Repeats the forward factor.
@@ -192,3 +192,46 @@ s02-P14-8,"90, 135 and 26.",,,H,Leaves meters and seconds off the answers.
 s02-P14-9,91 panels,,,A,Subtracts the 140 gap between tiles and panels instead of dividing by 11.
 s02-P15-10,929.5 minutes for 143 meters,,,B,Multiplies the distance by the rate.
 s02-P16-9,"14 and 26, since each output is 6 more.",,,A,Keeps the fixed gap instead of the multiplier.
+s02-P17-9,All fit because the first two work.,,,C,Skips the last row.
+s02-P18-8,r = 22s.,,,B,Repeats the forward factor.
+s02-P18-9,Add 54 throughout.,,,A,Keeps the first gap.
+s02-P19-6,Multiply rows by 26.,,,B,Uses the forward rate to find time.
+s02-P19-7,t = 23d.,,,B,Repeats the forward factor.
+s02-P20-8,Only 464 can occur.,,,F,Assumes an unstated rule.
+s02-P22-8,The first two matches settle it.,,,C,Skips the break.
+s02-P22-9,27 packs per card.,,,B,Reverses units without changing the factor.
+s02-P22-10,All fit because 138/6 is 23.,,,C,Skips the other rows.
+s02-P20-9,Use 1/13 strip per minute.,,,B,Reverses the stated units.
+s02-P23-1,Use 13 both ways.,,,B,Repeats the forward factor.
+s02-P23-2,Keep x = 5y.,,,B,Repeats the multiplier on the way back.
+s02-P23-3,"Yes, the gap is always 11.",,,A,Uses a fixed gap in place of a ratio.
+s02-P23-4,45 and 90,15*3|30*3,45|90,B,Uses the inverse multiplier.
+s02-P23-5,"All three have fixed numbers, so all work.",,,A,Counts an added amount as a scale factor.
+s02-P23-6,Doubling works because both results include 7.,,,A,Confuses a fixed addition with scaling the entire output.
+s02-P23-7,It works at 5 because the rule still adds 7.,,,A,Looks at the fixed addition instead of both outputs.
+s02-P23-8,28.5,,,H,Omits centimeters.
+s02-P23-9,The second multiplier is 14.,,,B,Reverses the factor.
+s02-P24-1,20 m and 24 m,13+7|17+7,20|24,A,Adds the scale number to each length.
+s02-P24-2,The first row gives 13 so I can skip the second.,,,C,Checks only one quotient.
+s02-P24-3,One temperature will prove the rate.,,,C,Treats one observation as enough.
+s02-P24-4,One later reading alone settles it.,,,C,Does not seek a comparison.
+s02-P24-5,"0, 6, 15 with no labels",,,H,Drops the units of change.
+s02-P24-6,6/2 proves the whole record fits.,,,C,Stops after the first positive time.
+s02-P24-7,It must have risen 3 degrees then.,,,F,Extends agreement to an unobserved time.
+s02-P24-8,1536 cm,96*16,1536,B,Uses the conversion in the opposite direction.
+s02-P24-9,The rule must work at every setting.,,,F,Assumes a rate outside the record.
+s02-P24-10,No reading could break the pattern.,,,F,Treats a possible rule as guaranteed.
+s02-P25-1,98 square units,49*2,98,I,Doubles area only once.
+s02-P25-2,30 m²,10*3,30,I,Uses the factor for one dimension only.
+s02-P25-3,Both sides doubled because the first one did.,,,J,Leaves the second side unchanged.
+s02-P25-4,176,,,H,Leaves off meters.
+s02-P25-5,1/22 meter per minute,F(8;176),1/22,B,Divides time by distance.
+s02-P25-6,29 m,13+16,29,A,Adds the scale number.
+s02-P25-7,5324 minutes,242*22,5324,B,Multiplies by the forward rate.
+s02-P25-8,Use t = 22d.,,,B,Uses meters per minute to multiply meters.
+s02-P25-9,34 m for the edge,18+16,34,A,Adds 16 to the drawing length.
+s02-P25-10,4352 cm,272*16,4352,B,Multiplies instead of undoing the scale.
+s02-P25-11,43 m,23+20,43,A,Adds instead of multiplying.
+s02-P23-10,v = t/19,,,B,Reverses the rate.
+s02-P24-11,"Yes, both add 3.",,,A,Mistakes a fixed addition for scaling.
+s02-P25-12,"Yes, the rate is 7 from the first positive time.",,,C,Skips the other quotient.

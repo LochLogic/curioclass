@@ -7,7 +7,7 @@ credit: ours
 ---
 # Choose the marked route
 
-Use the marked place on your own work. Follow one route before turning over.
+Follow the marked route.
 
 1 • Locate the missing arrow. Name what someone wanted protected or the particular power involved. Test it against another clause.
 
@@ -17,4 +17,7 @@ Use the marked place on your own work. Follow one route before turning over.
 
 4 • Trace a line back to its maker and page. Restore a missing reason, credit or limit. Test another passage.
 
-First correction ______ Evidence ______ Second reading ______
+- First correction ______________________________________
+- Evidence ______________________________________________
+- Second detail _________________________________________
+- Second reading ________________________________________

@@ -10,7 +10,7 @@ credit: ours
 
 1. Water demand doubles while supply stays fixed. Justify retesting one affected constraint.
 
-2. An invasive predator arrives. What comparison would test whether controlling it protects native species?
+2. An invasive predator arrives. What comparison would test whether controlling it protects native species? Explain how the comparison helps separate the effect of control from other changes.
 
 3. In a reservoir, more fish share fixed food. Each gets less and survival falls. How does this feedback differ from the vegetation loop?
 

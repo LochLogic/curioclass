@@ -7,8 +7,16 @@ credit: ours
 ---
 # Fresh attempt 13
 
-Invented for practice. A paraphrase uses A. Bell, Hall Access, 2012, page 3. What credit belongs beside it? Underline the detail supporting your explanation.
+Invented for practice. A. Bell published Hall Access in 2012. Page 3 counts six ramps. A writer restates the count in new words and names nobody. What should the writer change, and why? Underline the detail supporting your explanation.
 
-____________________________
+____________________________________________________________
 
-My correction ____________________
+____________________________________________________________
+
+____________________________________________________________
+
+My correction
+
+____________________________________________________________
+
+____________________________________________________________
