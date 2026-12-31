@@ -10,7 +10,9 @@ credit: ours
 Author and draft location  
 _________________________________________________
 
-Feedback and date  
+Feedback and date, days 79 and 80  
+_________________________________________________
+
 _________________________________________________
 
 Passage changed and why this helps my reader  
