@@ -36,7 +36,7 @@ Paths are relative to `courses/computer-science-grade-3/`.
 | 1 | SOFT | other | `d001.md:21`. The student page is printed on the back of the click panels, so the directions and the panels cannot be seen together. Reading aloud and the display cover it. | Print the two on separate sheets, or keep the directions on display. | day | no |
 | 3 | SOFT | timing | `d003.md:64`. A child in neither repair group spends ten minutes on the one line of profile B. | Have them write their own invented profile with two clues in the second five minutes, using no real details. | section plan | no |
 | 6 | SOFT | other | `d006.md:62`. "Others try alternatives alone on scrap" gives a child with few misses up to twelve minutes with no named task. | Name one, such as drawing a town sign app with one help, one risk and a fix. | section plan | no |
-| 13 | SOFT | exit-goal | `d013.md:119`. The goal also says "put the blocks back in order". The slip shows only the prediction. The solo shuffle shows the ordering and stays in the folder. | Look at the shuffle with the slip, or trim the goal line to the prediction. | section plan | no |
+| 13 | SOFT | exit-goal | `d013.md:112`. The goal also says "put the blocks back in order". The slip shows only the prediction. The solo shuffle shows the ordering and stays in the folder. | Look at the shuffle with the slip, or trim the goal line to the prediction. | section plan | no |
 | 25 | SOFT | timing | `d025.md:58`. Children with no ballot repair spend five minutes going over a tally they have just made. | Ask them to trace each of the three misses to its path and mark the path they share. | section plan | no |
 
 ## Did the repairs hold?
