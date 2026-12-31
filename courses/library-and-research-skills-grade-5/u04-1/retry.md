@@ -13,13 +13,15 @@ Invented for practice. Use only the request your teacher marks.
 
 The drum makes 17 turns per lift.
 
-**Page** · Reel Room · No maker listed
+**Web page** · Lift Record · Reel Room · 2018
 
 One lift takes 17 turns.
 
 **Crew drawing** · A red handle beside a drum marked “19 turns per lift.”
 
-Which counts belong under turns? ______________________
+Which count does each source give for turns?
+
+Book __________ Page __________ Drawing __________
 
 Which detail does not answer the turns question? __________
 
