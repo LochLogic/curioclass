@@ -25,7 +25,7 @@ written and read by lesson; Grade 6 math and Biology joined them in this push. L
 |---|---|---|
 | ELD K to 2 | 400 of 480 | days 401 and 403, then units 18 to 20 |
 | SEL K to 2 | 147 of 192 | sections 15.1 to 15.3, written on lane/sel and in repair |
-| US History I | 139 of 160 | section 9.1 (days 140 to 143) goes through its checks; day 146 waits on one browser check |
+| US History I | 139 of 160 | section 9.1 (days 140 to 143) goes through its checks |
 | World History I | 137 of 160 | days 145, 149, 150 and 154, then sections 10.4 to 10.6 |
 | Civics | 99 of 160 | section 7.6, then the unit 7 key read |
 | World Geography II | 101 of 160 | unit 9; its data is in, day 101 is the first to write |

@@ -44,10 +44,10 @@ Most were never named by Codex's own checks. Counts come from each final reader'
 |---|---|---|
 | Civics unit 7 | days 100 to 114 | section 7.6, then the key read |
 | ELA 7 unit 4 | days 87 to 103 | section 4.5, then the key read |
-| World History II unit 6 and course check | days 77 to 92 | section 6.1, then the key read; day 91 also waits on one browser check |
+| World History II unit 6 and course check | days 77 to 92 | section 6.1, then the key read |
 | World History I unit 10 | days 138 to 144 | sections 10.4 to 10.6, then the key read |
 | Grade 7 math unit 4 | days 47 to 50 | the rest of the unit, then the key read |
-| US History I unit 9 | days 144 and 145 | sections 9.1 and 9.3, day 146, then the key read |
+| US History I unit 9 | days 144 to 146 | sections 9.1 and 9.3, then the key read |
 
 ## Waiting: written, no final read yet
 
@@ -64,7 +64,6 @@ Codex ran out partway through its own checks on these. They go on when the pool 
 | Grade 7 math 4.3 | 55 to 58 | no content check yet |
 | US History I 9.1 | 140 to 143 | no content check yet |
 
-US History I day 146 had its final read and failed on one point: the unit plan asks for the Navy's history page on the Maine, which
-needs a person's browser.
+US History I day 146 failed its first final read on one point, an unread source. The source was read on 2027-01-01 and the day passed.
 
 What each of these must hand back or repair: [owed-notes-2026-12-31.md](owed-notes-2026-12-31.md).
