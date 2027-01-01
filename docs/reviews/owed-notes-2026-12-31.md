@@ -199,5 +199,115 @@ Each change below reopens that item for a blind reader, so make them together wh
 
 The December 30 sensitivity reads covered every section written by then. Sections written since need one before their unit is published. The rule is in docs/pipeline/briefs/sensitivity-read.md, "When these reads run".
 
-- **Started 2026-12-31:** World History I unit 9 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 section 3.6 (days 82 to 86). World History I days 129 to 132 were published before theirs, so any fix goes in the next combined pull request.
-- **Still to start:** World History II 5.4 and 6.2, World Geography II 7.2 (new days only), 8.1 and 8.2, US History I 8.1 and 8.2, Civics 7.1, World History I 9.3, ELA 7 section 4.1. Read each with the rest of its unit when that is finished.
+- **Done 2026-12-31, all "pass with fixes", fixes in:** World History I 9.1 and 9.2 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 3.6 (days 82 to 86), World Geography II 8.1 (days 87 to 91), US History I 8.1 (days 123 to 128). Days 129 to 132 of World History I were published before their sensitivity read, and the fixes followed in LochLogic/curioclass#2307.
+- **Done, "pass with fixes", fixes in:** World History II 5.4 (days 68 to 72).
+- **Done 2027-01-01, "pass with fixes", fixes in:** US History I 8.2 (days 129 to 132), Civics 7.1 (days 100 to 102).
+- **Done 2027-01-01, "pass with fixes", fixes in:** World Geography II 8.2 (days 92 to 94). World History II 6.2 (days 77 to 80), US History I day 108. World Geography II 7.2 (days 85 and 86).
+- **Still to start:** World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
+
+Needs these reads leave for other sections:
+
+- **World History I 9.3:** say "Dutch East India Company" wherever the section says "Dutch forces" (ledger.md, the A1 cost card, sources-134, day 137). Where a page says communities live "elsewhere", include Banda today.
+- **Blind key read owed for changed practice keys:** World History I s09-P128; World Geography II s08-P89-4; US History I s08-P128-3, s08-P128-4 and s08-P128-9. Take them with each unit's key read.
+- **Browser checks owed:** the full Williams v. Smith opinion (1921); World History Encyclopedia pages on Athenian Democracy, Polis and Sparta; the Metropolitan Museum essay on Greek colonization; the Acropolis Museum page on the Athena Nike decree (section 8.3); the Empúries museum on the local people and the spelling "Indiketes"; Blackwell's Athenian Democracy overview for day 90.
+
+## World History II 5.4, the final read of 2026-12-31 (days 68 to 72), owed outside the section
+
+- **s05.md:** it promises ten minutes for widespread E70 and E72 misses and the days give five; its marking allowance (eight minutes) is out of date.
+- **u05-1/record.md:** four one-hour marking blocks should be five of 66 minutes.
+- **6.1:** `u06-1.md` still lacks the E72 return, and day 73's home route never uses the cue.
+- **s05-P70q:** the key says "telegram" and the sheet says "appeal".
+- **Key reads, with the unit:** s05-P70tabs, s05-P72bank39, s05-P72bank40, s05-P72bank50, s05-E4a.
+- **Browser checks:** the six pages listed in the section's sensitivity report.
+
+## Chemistry 3.2, the final read (days 34 to 37), owed outside the section
+
+- **s03.md, U6:** it allots days 34 to 37 more practical minutes (32, 30, 30, 32) than the days hold.
+- **Key reads, with the unit:** s03-X34, s03-X36, s03-P36-4, s03-P37 and the day 34 display for s03-P34-2.
+- **Browser checks:** C3S18, C3S23, C3S24 (came back empty), C3S9. Not opened: C3S8, C3S13.
+- No sensitivity read needed: the section has no history or people content.
+
+## US History I 8.2, the final read (days 129 to 132), owed outside the section
+
+- **Key read, with the unit:** s08-P130-4 (new question), s08-P130-5 and s08-P132-5 (keys).
+- **Day 133** takes up s08-X132. **Days 137 and 138** take up the organization investigation.
+
+## Civics 7.1, the final read (days 100 to 102), owed outside the section
+
+- **Key reads, with the unit:** s07-P100-6, s07-P101-3, s07-X102, s07-P102-3.
+- **Unit 6 to 7:** nothing is owed to day 100; day 98 repairs s06-X95, so that note is closed.
+- **Browser checks:** the five pages in the section's sensitivity report, and Public Law 119-21 sections 10105 and 10106 against the law's text (the opener's SNAP figures).
+- **US History I 8.2 browser checks:** loc.gov item 90898298 and the 1948 Harrison v. Laveen opinion.
+
+## Source pages opened in the browser, 2027-01-01 00:15
+
+- **Civics 7.1, match the pages:** Public Law 119-21 sections 10105 and 10106 (states' share of SNAP administration 50 to 75 percent from fiscal year 2027, benefit shares of 0 to 15 percent from fiscal year 2028, delays for some states), Executive Order 14242 in the Federal Register, the Massachusetts page (ratified June 15, 1780) and the Tenth Amendment essay (opening part read).
+- **Civics 7.1, no longer open at the address:** the Library of Congress "Founders and the vote" page now leads to a general overview, and the USDA page moved and showed no text. Neither is the only support for a claim: the law itself was read.
+- **Chemistry, match:** C3S18, C3S23 and C3S24. **Still owed:** C3S9, the National Park Service sedimentary page, which showed the site's own error.
+- **US History I:** loc.gov item 90898298 confirms the title, speaker, date and 1898 printing of Terrell's speech; the petition sentence was not checked in its scans. The Justia page for Harrison v. Laveen asks for a bot check, so it was left.
+- **World History II 5.4:** BlackPast carries the 1936 appeal and agrees with the lesson. The University of Pennsylvania page supports using the emperor's full name. The Yad Vashem address is dead. Not tried: the Wiener library home page, Global Alliance for Ethiopia, the Nanjing memorial.
+
+## World Geography II 8.2 read (days 92 to 94)
+
+- **Key reads, with the unit:** s08-P92, s08-P92-7, s08-P92-11.
+- **Owed to day 95:** return s08-X94, day 94's practice and any late Case 93.
+- **Owed to day 120:** pick up Work 92, both records and the duplicate.
+- handbacks.csv row 183 (day 100) waits for the day to be written. Row 157 was settled in the 7.2 read.
+- Tally add: World Geography II 8.2 had 6 serious faults in 3 days.
+
+## US History I day 108 read
+
+- **Key reads, with unit 6:** s06-E2, s06-E3, s06-E4, and any whose evidence the sensitivity fixes touch. Their stems or keys changed after the unit's last blind key read.
+- **Browser checks:** smithsonianmag.com on birthright citizenship and csmonitor.com on the refusal of the Black Hills money (background).
+- Tally add: US History I day 108 had 4 serious faults in 1 day.
+
+## World History II 6.2 read (days 77 to 80)
+
+- **Key reads, with unit 6:** s06-P77b, P78d, P78r, P79a, P80c, P80d, P80f, X77 (new evidence) and X79 (new stem).
+- **Small, for later:** s06-P77d asks a thin question for a day on Jewish life; u06-1/family.md could name who was murdered; u06-4/sources-86.md line 14 should say that Meed sought weapons as well as hiding places.
+- Tally add: World History II 6.2 had 3 serious faults in 4 days.
+
+## Math 6 8.4 read (days 151 to 154)
+
+- **Owed to 8.5:** day 157 must list the marked Band folder page and return it with slip 154, in the first Groups minute and at home. Add day 157 to that row's used_days in materials.csv.
+- **Owed to 8.5:** day 155's drop_first is "On your own: review", which kit21 rejects.
+- **Key reads, with unit 8:** s08-X151, X152, X154, P151-15, P152-10 and P154-15 (new).
+- Tally add: math 6 8.4 had 4 serious faults in 4 days. Three were never named by Codex.
+
+## World Geography II 7.2 sensitivity read (days 85 and 86)
+
+- **Key reads, with unit 7:** s07-P86-79 (a buoy moves from land to the Atlantic) and s07-E5 (key addition), besides what the final read changes.
+- **Browser checks:** the ICPDR Danube River Basin page, for the 80 million residents on sheet R. It was marked checked 2026-12-31 and refused automated access on 2027-01-01.
+
+## Math 7 3.1 read (days 34 to 37)
+
+- **Settled:** day 34 returns s02-X33 with Graph 33 and keeps the first five minutes alone for its retry.
+- **Owed to 3.2:** day 38 gives its last two scale minutes to s03-P36-10 or s03-P36-11. Day 39 gives the first two minutes of the second disk count to s03-P37-11. Both list the kept 3.1 opener.
+- **Small:** the handbacks.csv row from day 33 to 34 says five minutes and the page uses one.
+- **Key reads, with unit 3:** s03-P35-4 (stem and key), s03-X36 (sheet), s03-P36-2 and s03-P36-4 (layout).
+- Tally add: math 7 3.1 had 4 serious faults in 4 days. Three were made by a Codex fix and one was never named.
+- **Key reads, never blind read:** s07-E1d, s07-E2f, s07-X86g, s07-X86i, s07-X86v.
+- Tally add: World Geography II 7.2 had 5 serious faults in 5 days (none on day 85 itself). Codex had named all five, though its last check passed the section.
+
+## Chemistry 3.3 and World Geography II unit 7 (2027-01-01, 01:40 MST)
+
+- **Chemistry 3.3 (days 38 to 41): final read PASS.** Seven serious faults in four days, all fixed; one was named by the last Codex check. Day 42 returns the strips in its first counter minute and day 45 returns both counts: neither day is written. Browser checks owed: C3S9 and C3S21. Strip F can be answered without showing error K.
+- **Answer keys, all courses.** `scripts/lesson.py` printed the day's unit error names beside a question owned by another unit. It now uses the owning unit's. About 317 days' keys change when they are next built; no course file changes.
+- **World Geography II unit 7: key read PASS** on the third reader. Small points left for the next time question s07-E5 is opened: ask for "P or R" in the question, allow a close paraphrase of S in the note, say what weighing an alternative needs, and rename the "evidence" box in the Claim row of `u07-1/record.md`.
+
+## Civics 7.2, ELA 7 4.1 and chemistry unit 3 (2027-01-01, 01:50 MST)
+
+- **Civics 7.3, day 105:** the home path never repairs s07-E104. Keep *Agreement and accounts*, use s07-P105-3 in the first five minutes of On your own, and retry in minute five.
+- **Civics 5.4 notes that look undone:** the 6.1 line about rows 40 to 57, and the 5.3 opener timing.
+- **Civics unit 7 key read must include:** s07-P103-1, P103-4, P103-5, P103-6, P104-3, P104-4, P104-5, X103.
+- **Civics browser checks:** Puyallup Fisheries report 2020 to 2021, Appendix B; Nisqually Title 14; the page of Puyallup Resolution 101219 that carries its date; the full Tribal Nations Media Guide.
+- **ELA 7 4.2 to 4.5 openers** carry the old short content paragraph. Carry over the 4.1 replacement, shortened, at each final read.
+- **ELA 7 4.1 browser checks:** the Hellenic Parliament democracy booklet and an Acropolis Museum page on Athenian women. The plan asks for two Greek institutions and one was read.
+- **Chemistry unit 3, small:** s03-R2, X34 (b), X36, X41b, X41e and X41g, as listed in key-read-u3-20270101-b.md. The unit's key read has passed.
+
+## What may publish, checked 2027-01-01, 02:05 MST
+
+- **Rule for the next batches:** a section publishes only when its whole unit passes `plan.py check` and `keyread.py status` says pass for that unit. A section with a final read in an unfinished unit waits for the unit. Waiting now: World Geography II 8.1 and 8.2, World History II 6.2, civics 7.1 and 7.2, math 7 3.1, biology 10.1 and 10.2, US History I 8.1 and 8.2.
+- **The batch copy script leaves key read rows behind** when they belong to another section of the unit. Copy the whole unit's rows in `item-reads.csv`, then run `keyread.py status` in the batch itself.
+- **World Geography II 7.2 is open again.** Codex's reread of day 85 found fair faults: s07-E5 says peoples under colonial rule had no delegates of their own, which the 1884 roster does not support (Canada was represented within Great Britain's delegation); its note accepts P or R where the task asks for both; s07-E4a2 scores the observatory's sky work without asking for it; the home assessment leaves the adult no time to check. The same claim stands in day 82, two places. Also s07-E5 has two question marks and fails the one-ask check. Settle all of it after the lane's fix, then give E3, E4a2 and E5 a new blind read.
+- **World History II 6.1 (days 73 to 76) has had no read at all.** Day 75 was never written, and the lane only reads a section once every day exists. Days 71 and 75 both need writing.

@@ -8,6 +8,10 @@ credit: ours
 
 # Cave axes
 
+<style>
+body.student pre {font-size:18pt !important; line-height:1.3}
+</style>
+
 Name ____________________   Date __________
 
 Invented for practice. Widths at 0, 400 and 800 years are 18, 26 and 34 cm.
@@ -28,4 +32,6 @@ Width (cm)
      0      400     800 years
 ~~~
 
-A possible explanation ________________________
+A possible explanation
+
+____________________________________________________________

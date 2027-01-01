@@ -1672,3 +1672,293 @@ s07-P141-25,Only -17 works.,,,H,Insert a fraction between two values that work.
 s07-P141-26,W and V are 0 units apart because 13 - 13 = 0.,,,K,Join both distances to zero.
 s07-P141-27,The lower balance is always farther from zero.,,,E,Compare positions and distances in two columns.
 s07-P141-28,"A 7 by 3 meter rectangle, because its area also equals 21 square meters.",,,O,Trace the boundary in linear units.
+s08-X142,Both plans ask for numbers.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-X143,Only three dots.,,,B,Match one slip to each dot.
+s08-X143,Blue goes at 2 centimeters.,,,C,Sort finishes separately from widths.
+s08-X143,"Equal gaps between 1, 2 and 4.",,,D,Label intervening ticks.
+s08-X143,No unit in caption.,,,P,Restore the ruler label and annotate a fresh reading of 21 centimeters.
+s08-X144,Only 3 centimeters.,,,Q,Compare two equal-center practice plots.
+s08-X145,Count 3 twice.,,,E,Move one slip across a bin edge.
+s08-X145,"Heights 3, 6, 9.",,,F,Stack marks and trace the count axis.
+s08-X146,Only a typical length.,,,Q,Compare two equal-center practice plots.
+s08-X147,2.5 counters from dividing by eight.,F(20;8),2.5,R,Label one share per place.
+s08-X148,The balance point measures spread.,,,H,Trace the point and an arrow separately.
+s08-X148,4.5 counters using distinct sizes.,F(9;2),4.5,G,Outline each original place.
+s08-X149,0 by cancellation.,5+1-3-3,0,I,Align paper spans in one direction.
+s08-X149,3 is the mean length.,,,H,Trace the point and an arrow separately.
+s08-X150,Equal means imply equal spreads.,,,J,Compare original and extended arrows.
+s08-X151,6.5 before sorting.,F(4+9;2),6.5,K,Order five shuffled cards and match ends.
+s08-X151,15 from addition.,6+9,15,L,Fold a marked span.
+s08-X152,Always use the mean.,,,N,Restore the end and compare centers.
+s08-X153,12 from extremes.,14-2,12,M,Trace just the bracket between quartiles.
+s08-X153,"Quartiles 4 and 9, with 6 in both halves.",9-4,5,x,Use the single median once. Split a fresh odd list without it.
+s08-X154,Box from 1 to 9.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-X154,No units in caption.,,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-P1a,How long is the first strip? It asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-P1b,Only a center of 6.,,,Q,Compare two equal-center practice plots.
+s08-P1c,One dot per distinct value.,,,B,Match one slip to each dot.
+s08-P1c,Compress the gap to 24.,,,D,Label intervening ticks.
+s08-P1f,5 distinct lengths.,1+1+1+1+1,5,B,Match one slip to each dot.
+s08-P1g,"Strip length measured with a ruler, without units.",,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-P1h-1,One dot per distinct value preserves every reading.,,,B,Match one slip to each dot.
+s08-P1h-2,Always use the mean regardless of shape.,,,N,Restore the end and compare centers.
+s08-P1e-1,20 centimeters using extremes.,24-4,20,M,Trace just the bracket between quartiles.
+s08-P1e-2,Only a middle of 6 centimeters.,,,Q,Compare two equal-center practice plots.
+s08-P1d,The median measures spread.,,,H,Trace the point and an arrow separately.
+s08-P1h-3,The mean is always best.,,,N,Restore the end and compare centers.
+s08-F1-a,It is statistical just because it asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-F1-b,It is statistical just because it asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-F2,Only a center near 10.,,,Q,Compare two equal-center practice plots.
+s08-F3-a,Count 4 in both adjoining bins.,,,E,Move one slip across a bin edge.
+s08-F3-a,Use endpoints as frequencies.,,,F,Stack marks and trace the count axis.
+s08-F3-b,Box from 2 to 12.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-F3-c,The box spans the full range.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-F4-a,Divide by 9 to get 8/3 centimeters.,F(24;9),8/3,R,Label one share per place.
+s08-F4-b,0 by cancellation.,3+1-1-3,0,I,Align paper spans in one direction.
+s08-F4-c,12 by adding the middle two.,5+7,12,L,Fold a marked span.
+s08-F4-d,6 centimeters from extremes.,9-3,6,M,Trace just the bracket between quartiles.
+s08-F4-e,Mark MAD as a center.,,,H,Trace the point and an arrow separately.
+s08-F4-f,The mean is the width.,,,H,Trace the point and an arrow separately.
+s08-X157a,Any number makes it statistical.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-X157b,Only two dots.,,,B,Match one slip to each dot.
+s08-X157c,Color has a length position.,,,C,Sort finishes separately from widths.
+s08-X157d,Use equal gaps.,,,D,Label intervening ticks.
+s08-X157e,Put both fives in both bins.,,,E,Move one slip across a bin edge.
+s08-X157f,Height 15.,,,F,Stack marks and trace the count axis.
+s08-X157g,6 from dividing by two sizes.,F(12;2),6,G,Outline each original place.
+s08-X157h,8 measures spread.,,,H,Trace the point and an arrow separately.
+s08-X157i,0 from cancellation.,3-3,0,I,Align paper spans in one direction.
+s08-X157j,Equal spreads because means match.,,,J,Compare original and extended arrows.
+s08-X157k,3 before sorting.,,,K,Order five shuffled cards and match ends.
+s08-X157l,16 from adding.,5+11,16,L,Fold a marked span.
+s08-X157m,17 from extremes.,19-2,17,M,Trace just the bracket between quartiles.
+s08-X157n,Mean always works best.,,,N,Restore the end and compare centers.
+s08-X157o,Box from 2 to 17.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-X157p,Leave off centimeters.,,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-X157r,1.875 from dividing by eight.,F(15;8),1.875,R,Label one share per place.
+s08-X157q,Only center 5.,,,Q,Compare two equal-center practice plots.
+s08-P142-1,One strip settles it for all strips.,,,A,Compare more than one strip.
+s08-P142-2,Records inches.,,,P,Check the unit.
+s08-P142-3,Every strip must match.,,,A,Compare the shortest and longest readings.
+s08-P142-4,14 to 18.,,,x,Double both amounts.
+s08-P142-5,35 with 23 left.,,,x,Compare the remainder with the divisor.
+s08-P142-6,All three are needed.,,,A,Trace the word first.
+s08-P142-7,2¼ inches.,F(1;2)+F(3;4)+1,9/4,B,Keep both repeated readings.
+s08-P142-8,At the second step.,,,D,Count forward from 31.
+s08-P142-9,Only one width in each record.,,,A,Retain all three readings.
+s08-P142-10,One reading for every card.,,,A,Find which sheets each question includes.
+s08-P142-11,How long is this edge in inches?,,,A,Change the objects observed.
+s08-P142-12,"25, 28, 31 without units.",,,P,Name the unit.
+s08-P142-13,34.,,,x,Double to check.
+s08-P142-14,All readings together.,,,A,Find the reading labeled third.
+s08-P142-15,"Yes, the readings must differ.",,,A,Consider the expectation before collecting.
+s08-P143-1,48 dots.,52-4,48,x,Multiply the share by four to check.
+s08-P143-2,5.21.,,,x,Regroup ten tenths.
+s08-P143-3,Both give measured positions.,,,C,Point to what a ruler measures.
+s08-P143-4,2 plus 4 gives 6 objects.,,,x,Read each interval as five.
+s08-P143-5,One dot at 21.,,,B,Keep a place for each observation.
+s08-P143-6,"Yes, because length is a number.",,,A,Hold the same edge fixed.
+s08-P143-7,Adjacent stacks.,,,D,Check all the intervening ticks.
+s08-P143-8,Four dots only.,,,B,Check off every slip.
+s08-P143-9,Six band lengths by ruler.,,,P,Include the unit.
+s08-P143-10,61.,,,x,Regroup the ones.
+s08-P143-11,One dot for both.,,,B,Point to both marks.
+s08-P143-12,Five intervals.,,,D,Count spaces from 27.
+s08-P144-1,29 plain strips.,15+21-7,29,x,Use the same multiplier.
+s08-P144-2,7.52.,,,x,Trade one whole before subtracting.
+s08-P144-3,No difference is possible.,,,Q,Look at both outlines.
+s08-P144-4,Both peak at 42.,,,Q,Trace up from each tick.
+s08-P144-5,Two dots total.,,,B,Keep one dot per slip.
+s08-P144-6,Glossy at 23.,,,C,Label the width axis.
+s08-P144-7,No space left for 53.,,,D,Count the missing units.
+s08-P144-8,21 alone.,,,P,Restore the unit.
+s08-P144-9,Only one pattern.,,,Q,Hold the endpoints fixed and move the tallest stack.
+s08-P144-10,Both bunch only at 20.,,,Q,Compare the middle stacks.
+s08-P144-11,A has a smaller range because most dots are near 20.,,,Q,Use the two ends.
+s08-P144-12,33.,,,x,Multiply the share by three.
+s08-P144-13,Both claims follow from the center.,,,Q,Compare the middle with the two ends.
+s08-P144-14,Move the only dot at 22 inward.,,,Q,Keep the extreme positions occupied.
+s08-P145-1,77 markers.,84-7,77,x,Divide into equal groups.
+s08-P145-2,31.2.,24*13/10,156/5,x,Estimate before placing the decimal point.
+s08-P145-3,"2, 4 and 5 papers.",,,x,Count threes per interval.
+s08-P145-4,Every width must equal the height.,,,F,Read widths horizontally.
+s08-P145-5,Both neighboring bins.,,,E,Check the lower edge.
+s08-P145-6,"The center is still near 20, with no other description.",,,Q,Trace the outermost dots.
+s08-P145-7,Heights 39 and 46.,,,F,Use counts for heights.
+s08-P145-8,18 in two bins.,,,E,Cross off each reading once.
+s08-P145-9,"Heights 2, 24 and 30.",,,F,Trace each count up from zero.
+s08-P145-10,Six observations.,3+2+1,6,E,Find a repeated boundary.
+s08-P145-11,46.,92/2,46,x,Halve twice.
+s08-P145-12,18 in both neighboring groups.,,,E,Start the new interval with its boundary.
+s08-P145-13,18 centimeters.,,,E,Stop before the upper edge.
+s08-P146-1,4¼.,F(17;2)/2,17/4,x,Count two halves per whole.
+s08-P146-2,78.,936/12,78,x,Scale both numbers equally.
+s08-P146-3,All heights five.,,,F,Use counts vertically.
+s08-P146-4,Both widths are 2 centimeters.,,,F,Read the horizontal interval.
+s08-P146-5,Both match because the ends coincide.,,,Q,Compare the heights in each pair.
+s08-P146-6,Both readings count twice.,,,E,Move each slip once.
+s08-P146-7,Height 18.,,,F,Count remaining marks.
+s08-P146-8,Two symmetric patterns.,,,F,Change one pair while preserving the total.
+s08-P146-9,C has no gap.,,,Q,Find its missing bar.
+s08-P146-10,It must be 20 centimeters.,,,F,Choose values inside the interval.
+s08-P146-11,It is always occupied.,,,Q,Trace each bar from the same endpoints.
+s08-P146-12,68.,,,x,Regroup the ones.
+s08-P146-13,"Yes, the gap includes 30.",,,E,Check the left edge of the next bin.
+s08-P146-14,"Yes, the inside pair matches.",,,Q,Check both pairs.
+s08-P147-1,33 and 16.,,,x,Use the same factor twice.
+s08-P147-2,45 with 21 left.,,,x,Compare the remainder with 21.
+s08-P147-3,4 meters each.,,,x,Share the total.
+s08-P147-4,Make two piles of six.,(3+3+6)/2,6,G,Retain all original places.
+s08-P147-5,"Seven, the largest count.",,,R,Match each dot to a sharing place.
+s08-P147-6,The whole gap remains.,,,Q,Trace the newly occupied bin.
+s08-P147-7,Two equal piles only.,,,G,Retain three places.
+s08-P147-8,One counter for each different size.,,,G,Count all four original places.
+s08-P147-9,Divide 24 by 8.,24/8,3,R,Count places instead of counters in the largest pile.
+s08-P147-10,All pile sizes stayed fixed.,,,x,Compare the initial and final drawings.
+s08-P147-11,42.,84/2,42,x,Halve twice.
+s08-P147-12,Add a new counter.,,,x,Account for every transfer.
+s08-P147-13,Two counters total.,,,G,Count four places.
+s08-P148-1,17%.,,,x,Scale the whole to 100.
+s08-P148-2,9.23.,,,x,Regroup ten tenths.
+s08-P148-3,Move 18 counters.,,,H,Use the distance to the target.
+s08-P148-4,The totals are 2 and 1.,,,H,Count intervals along arrows.
+s08-P148-5,"Three, counting distinct sizes.",,,G,Keep both threes.
+s08-P148-6,Change the divisor to five.,,,R,Count the places before and after.
+s08-P148-7,Any three counts because there are three places.,,,H,Check both sums.
+s08-P148-8,Shortage two and excess one.,,,H,Trace arrow lengths.
+s08-P148-9,Put it at 21.,,,H,Compare the two totals.
+s08-P148-10,Equal numbers of dots mean equal distances.,,,H,Follow every counter to a place.
+s08-P148-11,74.,,,x,Regroup the ones.
+s08-P148-12,It takes equal numbers on each side.,,,H,Join the shorter arrows.
+s08-P148-13,Both totals increase by one.,,,H,Measure from the new dot to the balance point.
+s08-P149-1,24 quarters.,6*4,24,x,Count the half too.
+s08-P149-2,13.45.,,,x,Trade across the decimal point.
+s08-P149-3,They cancel to zero.,3-3,0,I,Lay strips end to end.
+s08-P149-4,The first and last cancel.,,,I,Count spaces without signs.
+s08-P149-5,Mark 5 and 6 as the starting points.,,,H,Distinguish a place from the length of an arrow.
+s08-P149-6,Serve only one pile of eight.,,,G,Keep two sharing places below ten.
+s08-P149-7,Zero by cancellation.,6-6,0,I,Point both spans the same way.
+s08-P149-8,Share only between two places.,8/2,4,G,Reserve a place for the middle dot.
+s08-P149-9,Average distance 18 centimeters.,,,H,Separate point from span.
+s08-P149-10,Ignore it because it adds nothing.,,,G,Count all the dots.
+s08-P149-11,30.,,,x,Identify the whole.
+s08-P149-12,A half each with nothing left.,,,x,Check the sum of the shares.
+s08-P149-13,All marks at 36.,,,H,Move two marks equally far in opposite directions.
+s08-P150-1,68 stars.,72-4,68,x,Check by multiplying by four.
+s08-P150-2,61.2.,36*17/10,306/5,x,Estimate first.
+s08-P150-3,40 centimeters.,80/2,40,G,Count all four places.
+s08-P150-4,26 centimeters.,,,H,Measure from the mean.
+s08-P150-5,Mean 18 and MAD 3 centimeters.,,,J,Redraw all distances.
+s08-P150-6,Zero because the spans were on opposite sides.,4-4,0,I,Face both strips the same way.
+s08-P150-7,33 centimeters measures the span.,,,H,Count the intervals.
+s08-P150-8,Four dots at 28.,,,J,Keep the equal distances nonzero.
+s08-P150-9,The MAD stays zero.,,,J,Include both nonzero distances.
+s08-P150-10,Nothing changed because the means match.,,,J,Compare distance totals.
+s08-P150-11,54.,,,x,Double to check.
+s08-P150-12,Move just one dot outward.,,,J,Preserve the total.
+s08-P150-13,Use only dots at 40.,,,J,Keep a positive distance total.
+s08-P143-13,One step after 60.,,,D,Count intervals starting at zero steps.
+s08-P143-14,Copies yesterday’s result without checking.,,,x,Use the written cue on the new value.
+s08-P144-15,"Yes, any number can vary.",,,A,Hold one sheet fixed and count once.
+s08-P145-14,Only one dot at 46 centimeters.,,,B,Preserve each mark as its label shifts.
+s08-P145-15,Only a center.,,,Q,Read across every bin.
+s08-P146-15,The span still ends at 25 centimeters.,,,Q,Check both outermost dots.
+s08-P146-16,Width bars also need gaps.,,,x,Trace the shared edge.
+s08-P142-16,"2 and 2, because every note must match.",,,A,Fold two scraps differently and count both.
+s08-P142-17,How many keys are in the drawer?,,,A,Ask about each key instead of the whole drawer.
+s08-P143-15,"One dot each at 24, 26 and 27.",,,B,Check off every reading.
+s08-P144-16,The range is 5 centimeters because five values have dots.,,,Q,Subtract the smallest from the largest.
+s08-P147-5,Four distinct sizes.,,,G,Count both dots at two.
+s08-P147-14,Divide by the biggest pile.,,,R,Check the pile count and retrace the moves.
+s08-P148-14,Restore every hidden dot at the balance point.,,,H,Use the missing span to locate the dot.
+s08-P149-14,The outside distances cancel.,,,I,Align the strips in one direction.
+s08-P150-14,Both spreads are equal because both means are 18.,,,J,Check the distance total for each move.
+s08-P147-15,Put 31 in both adjoining bins.,,,E,Include only the left edge.
+s08-P148-15,No gap remains.,,,Q,Find the bin still empty between occupied bins.
+s08-P149-15,Three distinct sizes.,,,G,Outline each six separately.
+s08-P149-16,Divide by nine.,,,R,Match a place to each pile.
+s08-P150-15,Start at 8.,,,H,Place the point before measuring the span.
+s08-P150-16,Give all four to one pile.,,,G,Match each shortage to a separate transfer.
+s08-P151-1,15.,,,x,Find one tenth and half of that tenth.
+s08-P151-2,1.02.,,,x,Scale both numbers by ten.
+s08-P151-3,16 centimeters.,,,K,Order before choosing.
+s08-P151-4,38.,,,L,Halve the sum.
+s08-P151-5,Zero.,,,I,Both distances count.
+s08-P151-6,Distance 26 centimeters.,,,H,Trace the span separately.
+s08-P151-7,37 centimeters.,,,L,Halve the total.
+s08-P151-8,Both spreads are zero.,,,J,Measure the spans.
+s08-P151-9,24 remains.,,,K,Sort all five first.
+s08-P151-10,13 and 19 remain.,,,x,Stop only at the middle pair.
+s08-P151-11,32 centimeters.,,,L,Use the halfway point.
+s08-P151-12,43.,,,x,Share the last unit too.
+s08-P151-13,The median changes.,,,K,Match outer cards again.
+s08-P151-14,Changing an end always changes the median.,,,K,Check the middle positions.
+s08-P152-1,39 to 17.,,,x,Scale both amounts.
+s08-P152-2,38.,,,x,Check the product against the dividend.
+s08-P152-3,Median 19 centimeters.,,,K,Count positions from both ends.
+s08-P152-4,Equal spreads.,,,J,Trace each distance.
+s08-P152-5,Both move to 28 centimeters.,,,N,Check the third dot.
+s08-P152-6,19 and 23.,,,K,Insert the new card in order.
+s08-P152-7,40.,,,L,Match the endpoints.
+s08-P152-8,The median stays 20.,,,K,Locate the new third dot.
+s08-P152-9,Median 17 centimeters.,,,K,Count to the third reading.
+s08-P152-10,Use the mean regardless of the gap.,,,N,Compare both centers with the cluster.
+s08-P152-11,58.,,,x,Halve twice.
+s08-P152-12,The mean always wins.,,,N,Mark the left tail.
+s08-P152-13,25 centimeters.,,,x,Multiply the increase by the number of places.
+s08-P153-1,104 marks.,,,x,Share instead of subtracting four.
+s08-P153-2,19.25.,,,x,Regroup ten tenths as one whole.
+s08-P153-3,11 and 21 centimeters.,,,M,Match ends within each half.
+s08-P153-4,Both are 10 centimeters.,,,M,Subtract the two inner marks.
+s08-P153-5,Include 16 on both sides.,,,x,Give each observation at most one place.
+s08-P153-6,The mean must be typical.,,,N,Locate the four close readings.
+s08-P153-7,15 to 25 centimeters.,,,M,Track the two inner markers.
+s08-P153-8,The printed groups have two more entries than the original seven readings.,,,x,Compare eight printed entries with seven original readings. Then remove the median from both halves.
+s08-P153-9,24 and 40 centimeters.,,,L,Halve each inner sum.
+s08-P153-10,14 centimeters.,,,M,Subtract the quartiles.
+s08-P153-11,20.,,,x,Use one fifth of the whole.
+s08-P153-12,The bracket grows by two.,,,M,Trace the inner endpoints.
+s08-P153-13,Move the largest up one.,,,M,Move a quartile while keeping the order.
+s08-P154-1,21 thirds.,,,x,Include the two remaining thirds.
+s08-P154-2,14.66.,,,x,Align the decimal points and regroup.
+s08-P154-3,10 centimeters.,,,M,Use the inner marks.
+s08-P154-4,11 centimeters.,,,M,Move only the minimum.
+s08-P154-5,Edges at 11 and 21.,,,O,Label the two quartiles separately.
+s08-P154-6,Box from 14 to 24 centimeters.,,,O,Shift the quartiles.
+s08-P154-7,Extend the box to 22.,,,O,Keep its right edge at the upper quartile.
+s08-P154-8,A whisker must extend left.,,,O,Check the repeated smallest measurement.
+s08-P154-9,Six bands without units.,,,P,Include centimeters.
+s08-P154-10,One per length.,,,B,Trace each stacked dot.
+s08-P154-11,66.,,,x,Double the tens and ones.
+s08-P154-12,There is only one band at 19.,,,B,Trace the stack.
+s08-P154-13,The box grows with every new reading.,,,O,Leave the single middle reading out.
+s08-P155-1,26 to 18.,,,x,Scale both quantities.
+s08-P155-2,44.8.,,,x,Estimate with 3 times 2.
+s08-P156-1,22 halves.,,,x,Include the final half.
+s08-P156-2,1.02.,,,x,Check by multiplication.
+s08-P157-1,16 dots.,,,x,Multiply back by four.
+s08-P157-2,35.,,,x,Check for a remaining group.
+s08-P157-3,Any count varies.,,,A,Name the object that changes.
+s08-P157-4,Draw one mark per size.,,,B,Match every slip.
+s08-P157-5,Glossy goes at 20.,,,C,Keep category names off the length scale.
+s08-P157-6,Put 21.5 at 22.,,,D,Bisect one interval.
+s08-P157-7,Keep 24 in both bins.,,,E,Use each slip once.
+s08-P157-8,The height stays 18.,,,F,Count the marks.
+s08-P157-9,Divide by two.,,,G,"Count places, including repeats."
+s08-P157-10,The center becomes five.,,,H,Separate the point from its arrows.
+s08-P157-11,Zero after each change.,,,I,Lay spans end to end.
+s08-P157-12,Unchanged spread.,,,J,Check arrow lengths.
+s08-P157-13,Keep the card at the printed middle.,,,K,Sort before removing ends.
+s08-P157-14,46 centimeters.,16+30,46,L,Fold endpoint to endpoint.
+s08-P157-15,The inner width grows too.,,,M,Check both quartiles.
+s08-P157-16,The mean always fits.,,,N,Locate the cluster.
+s08-P157-17,Move the box ends instead.,,,O,Keep the inner labels fixed.
+s08-P157-18,Write bare numbers only.,,,P,Check the ruler unit.
+s08-P157-19,Divide by nine.,,,R,Count places.
+s08-P157-20,Only the middle matters.,,,Q,Trace the two stacks.
+s08-P157-21,Keep only the extremes fixed.,,,M,Check each half median.
+s08-P151-15,Change the pair to 15 and 19 and claim the midpoint stayed the same.,,,L,Remove one card from each end twice. Compare the new midpoint to the original.
+s08-P153-14,57 centimeters.,,,L,Sort first and halve the sum of the middle pair.
+s08-P153-15,Mean 32 must be typical.,,,N,Compare both centers with the cluster.
+s08-P154-14,12 centimeters from the extremes.,,,M,Subtract the lower quartile from the changed upper quartile.
+s08-P154-15,Quartiles 43.5 and 48 with 46 in both halves.,,,x,Use the single median once. Take it out before halving each side.
