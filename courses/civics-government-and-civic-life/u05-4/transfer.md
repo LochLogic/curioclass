@@ -14,7 +14,7 @@ body.student p {margin:.32em 0}
 body.student h2 {break-before:page}
 </style>
 
-Folder number __________ • Invented for practice. Answer only your number on numbered paper. Underline the reason.
+Folder number __________ • Invented for practice. Answer your number. Underline your reason.
 
 **14** An editor dates citizenship from a civics pass. Approval came later and the required oath followed in June. Use the sequence of events to justify the date citizenship began.
 
@@ -34,11 +34,11 @@ Folder number __________ • Invented for practice. Answer only your number on n
 
 **19** Unpaid volunteers catalog state fossils. What makes that public service even without election?
 
-Note your next step. Test a rival view against evidence and revise. At minute six do your folded parts, one minute each, or answer your new repair row on numbered paper. Until minute nine, change one transfer fact. Would your conclusion change? Cite the deciding evidence. Then check.
+Note your next step. Test another view and revise. At six minutes do folded parts or an unused row. Until minute nine change one fact. Would your conclusion change? Cite deciding evidence. Then check.
 
 ## Try one new record • B
 
-Folder number __________ • Invented for practice. Answer only your number on numbered paper. Underline the reason.
+Folder number __________ • Invented for practice. Answer your number. Underline your reason.
 
 **3** Published rule: fund every plan with a permit. The panel funds Oak with a permit and rejects Pine without one. Was the rule applied equally? Compare both decisions.
 
@@ -58,4 +58,4 @@ Folder number __________ • Invented for practice. Answer only your number on n
 
 **23** A councilor loses applause for changing a logo. Does that establish courage? Explain what evidence matters.
 
-Note your next step. Test a rival view against evidence and revise. At minute six do your folded parts, one minute each, or answer your new repair row on numbered paper. Until minute nine, change one transfer fact. Would your conclusion change? Cite the deciding evidence. Then check.
+Note your next step. Test another view and revise. At six minutes do folded parts or an unused row. Until minute nine change one fact. Would your conclusion change? Cite deciding evidence. Then check.

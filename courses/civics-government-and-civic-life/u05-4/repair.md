@@ -14,9 +14,7 @@ body.student p {margin:.32em 0}
 body.student h2 {break-before:page}
 </style>
 
-Invented for practice. Compare the two claims in your row. Answer on numbered paper. Check your reasoning.
-
-**Mistake → Better rule.** Try the case that follows.
+Invented for practice. Compare your claims. Answer on numbered paper.
 **14** A pass grants citizenship. → Knowledge is one condition. A score report arrives before a decision. What is still needed?
 
 **15** Only voters have rights. → Residents share protections. Can a city deny a resident due process solely for lacking citizenship? Why?
@@ -38,13 +36,11 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 **Market, everyone** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
 
 
-Use your original question and two details to correct or qualify your answer. Flag gaps. What could change your judgment? Last three minutes, do assigned leaflet parts or number and correct the next gap. Otherwise answer your next assigned row. Open only that check afterward.
+Revise with two details. Then do assigned leaflet parts, a second correction or an unused row. Check afterward.
 
 ## Find your next move • B
 
-Invented for practice. Compare the two claims in your row. Answer on numbered paper. Check your reasoning.
-
-**Mistake → Better rule.** Try the case that follows.
+Invented for practice. Compare your claims. Answer on numbered paper.
 **3** Everyone must win. → Compare the standards. One race uses the same finish line for all. Do different times prove unequal treatment? Why?
 
 **16** Cooperation requires agreement. → Criticism can help. A critic shares crowd counts with an elected host. How might this help?
@@ -66,4 +62,4 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 **23** Opposition proves courage. → Seek principle and risk. Use the chair case above.
 
 
-Use your original question and two details to correct or qualify your answer. Flag gaps. What could change your judgment? Last three minutes, do assigned leaflet parts or number and correct the next gap. Otherwise answer your next assigned row. Open only that check afterward.
+Revise with two details. Then do assigned leaflet parts, a second correction or an unused row. Check afterward.

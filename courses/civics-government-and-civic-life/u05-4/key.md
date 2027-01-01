@@ -53,7 +53,7 @@ s05-E11. A delegate follows constituents toward exclusive use. A trustee weighs 
 
 s05-P76-1. The owner owes the tax because tenants occupy the rental. Without US citizenship the owner cannot vote federally.
 
-s05-P76-2. The volunteer serves and can influence hours by advocating. Officials still decide.
+s05-P76-2. Translating helps patients communicate. Asking officials for evening hours is political advocacy. Both seek better access to care. The volunteer can influence the proposal, but city officials decide the hours. Accept other supported links.
 
 s05-P76-3. Yes. Oak met the permit rule and Pine did not, so both decisions follow the same rule.
 

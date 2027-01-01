@@ -11,9 +11,19 @@ Use these directions in class and at home in place of handing out the table in t
 
 ## Before the return
 
-Use clean copies of [Directions for the reader](guide.html) from the assessment cue set. Mark the original numbered question for each correction, first and second. Include its shared directions, the complete case and any linked cues. For example, include all three activities for 3d and the action in 9b for 9c. Supply clean matching packet excerpts, including panels or grid, P, Q, L, S or N as needed. Include N’s opening, glosses and context for sourcing. Give no solutions. Keep only the assigned passages open. File them with the packet before transfer.
+Mark both assigned questions on clean copies of [Directions for the reader](guide.html). Include shared directions, complete cases, linked cues and matching packet excerpts without answers. Show only assigned text outside live readings. For item 1 give the complete numbered case or process question. For 2 through 6 keep the whole relevant set together, including the seven role panels for 4. For 7 give the common ask, the matched council and association lines and 7i. For 8 give the sourcing questions or the shared judgment direction and all three cues for the assigned leader with that record. Give all of 9, the grid with 10a and the assigned level for 10, or all the linked P or N questions for 11. Share one copy of repeated text. File with the packet before transfer.
 
-Label the matching guided and transfer number first. Mark a second correction by component and case if the leaflet slot is free. Preassign any other applications on the same repair face, one for revision if needed and another for transfer if needed. Skip every assigned or previously used case. Count 4 and 23 as one chair case for practice only. For a second correction on the other face, supply its rule check separately.
+Label the matching guided and transfer number. Without a leaflet, mark the next correction by component and case. Preassign any additional applications on the same face. For unused slots choose from 14, 15, 5, 22 and 1 on the first face or 3, 16, 20 and 24 on the second. Skip every assigned or previously used case. Count 4 and 23 as one chair case for practice only. For a second correction on the other face, supply its rule check separately.
+
+## Read aloud in both rooms
+
+Read neutrally or sign live for everyone. Show each passage as you read it. Writers follow along and locate evidence for their own corrections. Arrange supervised completion before the writer can see or hear any review. Use just the circled component numbers and short move and bus cues (eight words apiece plus two letters). Keep other text covered. Give longer feedback orally during the individual checks.
+
+In class use 70 seconds of the return for the packet heading, P and Q. In the last 70 seconds of guided work read the introductory directions from Directions for the reader, then Executive Order 9981 through the glosses. Continue with all of N on sheet two, including the context, in the first 80 seconds of revision. Writers mark the first change in ten seconds. In the next 30 read the revision question and the leaflet. Keep both original questions and records available until transfer.
+
+At home read the recount, market, bus and train as in the section guide. After the assigned row, read the opening, glosses and all of N in two minutes. In the first two-minute correction spend up to 60 seconds reading the introductory directions, packet heading, revision question and any needed P or Q. In the second spend up to 35 seconds on the leaflet or the other needed record. Use each balance for independent work. Keep the final minute for checking.
+
+At transfer in both rooms file originals, corrections and used checks in ten seconds. Keep later prompts and checks covered. Read the representation prompt aloud in twenty seconds, keeping the folded copy shut until 6:00. For readiness read the heading with the first prompt and each later prompt at its turn, ten seconds within each allocation.
 
 ## Release one check at a time
 
