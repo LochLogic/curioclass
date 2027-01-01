@@ -7,58 +7,35 @@ credit: ours
 ---
 # One repair
 
-One cue, one slip, one answer mended with the new words underlined. Use a different released passage for the independent try.
+Use just your cue. Work together before the arrow and alone after it. Check both against clean sources. The drafts and comments are invented.
 
-Check each change against the source or your partner’s record.
+**A and B.** A names the aim. B brackets the concession and circles the turn.
 
-**A.** Name what the writer wants readers to do.
+“Votes let us compare plans, but draw names to welcome shy neighbors.” → “Lots give newcomers a chance, yet elect members so voters can question candidates.”
 
-**B.** Bracket the rival reason. Circle the turn.
+**C and Y.** C locates support for both parts. Y finds three different details. Test “Pike seeks broader invitations without promising results” (6 and 7) → “Moss wants comparable answers without requiring speeches” (4).
 
-**C.** Locate support for the exact claim.
+**D.** Separate history from invention. Compare Ames 10 with the vote in 54 → Ames 9 with the speaker in 48.
 
-**D.** Separate invention from documented detail.
+**E and Q.** Compare sound with print. E explains emphasis. Q matches words and explains delivery. Hear 15 and 19 together → 49 against 52.
 
-**E.** Connect one technique to a change in emphasis.
+**F.** Cover the edges. Compare print with still 2 (43 to 46) → crop 4 and explain the film’s shift from 4 to 5 (49 to 52) using both shots.
 
-**F.** Compare what stands out in each version.
+**G to L.** Except for I, use Pike 6 and 7 → Moss 4. Defend neighborhood invitations → a common candidate sheet.
 
-**G.** State the alternative fairly.
+- G. Acknowledge elections → drawings fairly (Moss 2 → Pike 5).
+- H. Replace evidence about mud → posters.
+- I. Limit “The Council drawing guarantees fair access here” (Ames 11, Pike 3) → “Voting for officers proves printed answers work” (Kenyon 43, Moss 4).
+- J. Link missed invitations → speech barriers to their remedies.
+- K. Replace “Indoor notices are for fools” → “Only clowns demand speeches.”
+- L. Replace “So paint the shed” → “So hire musicians” with a supported ending.
 
-**H.** Replace a stray detail with relevant support.
+**R.** Test “A longtime foreign resident could vote” (Ames 8) → “Growing up nearby qualified a boy” (Ames 4 and 7).
 
-**I.** Name a limit of the historical comparison.
+**S to V.** Start from “The speaker means quantities” → “Meles wants to leave.” Respond to Jo, “His fist suggests hunger” (46) → Lee, “His head shake rejects going on” (51).
 
-**J.** Check the relationship before picking a link.
+S marks evidence before replying. T sets jobs, rule, goal and deadline, then checks progress. U requests evidence about the point. V weighs the comment and explains whether to change views.
 
-**K.** Replace mockery with a specific concern.
+For language use the pairs on your page.
 
-**L.** Trace the ending to an earlier reason.
-
-**M.** Fill a gap for the intended reader.
-
-**N.** Give the opening action a subject.
-
-**O.** Cut repeated meaning.
-
-**P.** Verify the whole word after using the root.
-
-**Q.** Match the recording to the printed words.
-
-**R.** Separate residence from voting eligibility.
-
-**S.** Mark a citation before speaking.
-
-**T.** Set roles, a rule, a goal and a deadline.
-
-**U.** Ask for evidence about a partner’s point.
-
-**V.** Explain what the new information changes.
-
-**W.** Explain the job of each word group.
-
-**X.** Match sentence structure to the intended emphasis.
-
-**Y.** Find distinct details for the inference.
-
-**Z.** Move only next to its target.
+**Word notes reference.** Release after inference. Position means viewpoint. Distinguish means tell apart. Tone conveys attitude. Context includes surrounding words. A root carries core meaning. To spell is to put letters in order. Verify means check accuracy. Coordinate means organize activities to work together.
