@@ -16,7 +16,7 @@ A polis governed its community and territory. In democratic Athens adult male ci
 
 Curio Class 2026 participation guide. Paraphrase only from World History Encyclopedia, Polis and Athenian Democracy.
 
-Membership rules changed. Cleisthenes reorganized people into new groups. Later, a law under Pericles restricted citizenship by parentage.
+Membership rules changed. Cleisthenes reorganized people into new groups. Later, a law under Pericles required both parents to be of citizen birth.
 
 Athenian Constitution 21 and 26, late fourth century BCE, public domain. Curio Class 2026 history summary.
 

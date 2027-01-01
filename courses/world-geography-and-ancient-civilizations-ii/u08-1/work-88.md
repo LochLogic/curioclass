@@ -21,7 +21,7 @@ Mountains could slow travel. Athens in Attica reached ships at Piraeus. Corinth�
 
 Curio Class 2026 route comparison. Paraphrase only from Western Civilization 3 and World History Encyclopedia, Corinth.
 
-Sparta lay inland in the fertile Eurotas valley. Spartans forced enslaved helots to farm. The valley offered a route through the region.
+Sparta lay inland in the fertile Eurotas valley. Spartans forced enslaved helots to farm. Helots later rose in revolt. The valley offered a route through the region.
 
 Curio Class 2026 farming summary. Paraphrase only from Hellenic Ministry of Culture, World History Encyclopedia, Sparta, and Hodkinson and Hall.
 
@@ -29,9 +29,9 @@ Gythio served as Sparta’s seaport. Mark the farming area and trace the leg bef
 
 Curio Class 2026 port guide. Paraphrase only from Visit Greece, Gythio.
 
-A Greek colony could govern itself away from home. Land shortages drew some settlers. Others sought trade. At Emporion newcomers met earlier inhabitants. Elsewhere encounters included conflict.
+A Greek colony could govern itself away from home. Land shortages drew some settlers. Others sought trade. At Emporion newcomers met earlier inhabitants. Thucydides says the founders of Syracuse drove out the Sicels living there.
 
-Curio Class 2026 settlement summary. Paraphrase only from Museum of Cycladic Art and Museu d’Arqueologia de Catalunya, Empúries.
+Curio Class 2026 settlement summary. Paraphrase only from Museum of Cycladic Art, Museu d’Arqueologia de Catalunya, Empúries, and Thucydides 6.3, public domain.
 
 Grain leaves Sparta for a village farther up the Eurotas valley or an island via Gythio. Which trip can stay on land? Explain using both accounts and the map.
 
