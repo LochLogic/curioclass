@@ -20,7 +20,7 @@ In Athens the assembly heard eligible citizens debate proposals before voting di
 
 Curio Class 2026 voting comparison. Paraphrase only from World History Encyclopedia, Athenian Democracy.
 
-Explain how the visitor could influence the outcome without casting a ballot.
+Explain how the visitor could influence the outcome without casting a ballot. Use the visitor’s reason and the vote count.
 
 Evidence __________________________
 

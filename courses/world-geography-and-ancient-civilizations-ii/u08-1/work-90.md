@@ -28,7 +28,7 @@ Invented governments. In A a commander seizes power alone. In B eligible citizen
 
 Curio Class 2026 comparison. World History Encyclopedia, Ancient Greek Government, paraphrase only.
 
-What does a jury draw reveal about access to power? What did the draw decide, and what did the jurors decide?
+Invented trial. A qualified citizen’s token comes up in a jury draw. Two witnesses disagree about a debt. What does the token settle? Does it prove the debt? Who must weigh the testimony and decide? How does this method affect access to judging?
 
 Evidence __________________________
 

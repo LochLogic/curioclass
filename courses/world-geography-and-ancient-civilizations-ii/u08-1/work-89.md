@@ -22,7 +22,7 @@ Athenian Constitution 21 and 26, late fourth century BCE, public domain. Curio C
 
 Made up. A team elects two captains to choose tournament dates for everyone.
 
-For adult male citizens, women, foreign residents and enslaved people, sort assembly debate, voting and jury service by eligibility. Which activity best tests the speech? Explain.
+Invented residents. A is an enslaved cook. B is a woman from a citizen family. C is a foreign merchant living in Athens without citizenship. D is a grown man registered as an Athenian citizen. For each, mark yes, no or uncertain for assembly debate, voting and jury service. Explain any uncertainty. Which activity best tests the speech? Why?
 
 Evidence __________________________
 
