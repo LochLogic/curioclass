@@ -726,7 +726,7 @@ s04-P73-7,12/13 square unit.,F(12;8+5),12/13,x,Adds the partition counts in the 
 s04-P73-8,It gains a row and more area.,,,x,Ignores the change in columns.
 s04-P73-9,21/2 liters.,3*F(7;2),21/2,K,Names the amount unit.
 s04-P73-10,(4/5) × count = 3/10.,,,B,Swaps the total and the serving size.
-s04-P73-11,27/100 unit.,F(9;20)*F(3;5),27/100,C,Multiplying area by the given side gives 27/100. Test the proposed length by multiplying the two sides instead.
+s04-P73-11,27/100 unit.,F(9;20)*F(3;5),27/100,C,Multiplies the area by the side.
 s04-P73-12,6 square units.,2*3,6,x,Treats each tile as a whole square.
 s04-P74-1,162 square units.,18*9,162,x,Keeps both copies.
 s04-P74-2,729 units.,81*9,729,C,Multiplies area by side.
@@ -1995,8 +1995,3 @@ sC-G159c,1 meter,5-4,1,AC,Subtracts distances from zero when the segment crosses
 sC-A159a,−18.74 meters,-F(1874;100),-18.74,AB,Keeps the negative sign on a distance.
 sC-I159c,No whole number fits.,,,AA,Counts only whole numbers on a solution ray.
 sC-X160,0.33 meter,F(726;100)/22,0.33,S,Scales the divisor alone when making it a whole number.
-s02-P31-7,Both cost $14 for 12 labels.,,,B,Adding six to both entries changes the rate. Double the cost with the count.
-s02-P31-8,They match because both differences are four.,,,J,Match the plain amounts by scaling both counts in each mix.
-s05-P82-17,0.006,,,x,That names six whole thousandths. Each space here is one tenth of a thousandth.
-s08-P147-16,The center tells the whole story.,,,Q,Trace the occupied bins on each side of the empty bin.
-s08-P148-16,Only the center matters.,,,Q,Trace each occupied interval and look for the isolated group.
