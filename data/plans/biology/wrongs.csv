@@ -1000,7 +1000,7 @@ s09-P127-9,Matching totals mean equal richness.,,,B,Count species separately fro
 s09-P127-10,Any drop proves the trap worked.,,,C,Check the treated result against the cutoff and compare both changes.
 s09-P127-8,Popularity makes up for Sunday closures.,,,E,Apply the daily access requirement before weighing popularity.
 s09-P128-9,Fourteen extra adults mean fourteen extra species.,,,B,Compare both changes and explain why more individuals need not add species.
-s09-P131-7,The change in light makes this chain a loop by itself.,,,D,Trace the open chain and propose a plausible effect back on an earlier variable.
+s09-P131-7,The change in fish makes this chain a loop by itself.,,,D,Trace the open chain and propose a plausible effect back on an earlier variable.
 s09-P133-1,The promised reduction excuses excess litter.,,,E,Separate the promise and compare both measured masses and times with their limits.
 s09-P133-2,Several generations pass before the next breeding season.,,,x,Compare the loss with the time needed for several generations.
 s09-P133-3,Release captures dissolved pollutant by settling particles.,,,x,Link the missing feature to its reading and predict a direction before testing.
@@ -1214,7 +1214,7 @@ c3-P160-3,The line fixes flowering.,,,K,Use only for this reasoning. See unit 6.
 c3-P160-4,One living group must have become the other.,,,A,Use only for this reasoning. See unit 7.
 c3-P160-6,Hood can still win under the lower ceiling.,,,E,Use only for this reasoning. See unit 9.
 c3-P160-7,Make the route better.,,,A,Use only for this reasoning. See unit 9.
-c3-P160-8,Loop wins despite the ceiling.,,,E,Use only for this reasoning. See unit 9.
+c3-P160-8,Loop wins on species although it takes seven days.,,,E,Use only for this reasoning. See unit 9.
 c3-P160-9,More individuals of a single species prove a gain in richness.,,,B,Use only for this reasoning. See unit 9.
 c3-P160-9,Any increase after installation proves the change worked.,,,C,Use only for this reasoning. See unit 9.
 c3-X160,Stone wins on species despite costing 97.,,,E,Use only for this reasoning. See unit 9.
