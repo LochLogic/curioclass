@@ -1172,6 +1172,141 @@ s07-P86-68,Latitude.,,,E,Use the matching clue and check.
 s07-P86-69,Both belong at Greenwich.,,,F,Use the matching clue and check.
 s07-P86-70,Wednesday.,,,L,Use the matching clue and check.
 s07-P86-71,Friday 23:10.,,,M,Use the matching clue and check.
+s08-X87,All dots mean one empire at both dates.,,,A,Check the first unsupported link against the evidence.
+s08-X88,The shore had no inhabitants.,,,K,Check the first unsupported link against the evidence.
+s08-X88,A ridge forced everyone to leave.,,,B,Check the first unsupported link against the evidence.
+s08-X89,The polis is only the meeting hall.,,,C,Check the first unsupported link against the evidence.
+s08-X89,Every free resident could vote.,,,D,Check the first unsupported link against the evidence.
+s08-X90,Both bodies did exactly the same job.,,,O,Check the first unsupported link against the evidence.
+s08-X90,Drawing a name decided the policy.,,,E,Check the first unsupported link against the evidence.
+s08-X90,The two men signed one constitution together.,,,F,Check the first unsupported link against the evidence.
+s08-X91,Officeholders may ignore the rule.,,,U,Check the first unsupported link against the evidence.
+s08-X91,Everyone who spoke cast a deciding vote.,,,G,Check the first unsupported link against the evidence.
+s08-X92,Every group uses an identical ballot.,,,W,Check the first unsupported link against the evidence.
+s08-X93,Follow the teacher's preference regardless of evidence.,,,V,Check the first unsupported link against the evidence.
+s08-X93,Every free resident could vote.,,,D,Check the first unsupported link against the evidence.
+s08-X94,Delivery guarantees adoption.,,,J,Check the first unsupported link against the evidence.
+s08-X94,No reply proves refusal.,,,T,Check the first unsupported link against the evidence.
+s08-X95,Every Athenian woman stayed indoors.,,,I,Check the first unsupported link against the evidence.
+s08-X95,Every free resident could vote.,,,D,Check the first unsupported link against the evidence.
+s08-X96,All women in Sparta had identical rights.,,,R,Check the first unsupported link against the evidence.
+s08-X96,Those forced to farm could freely leave.,,,S,Check the first unsupported link against the evidence.
+s08-X97,People born in that city naturally thought alike.,,,H,Check the first unsupported link against the evidence.
+s08-X97,This account gives everyone's view.,,,Q,Check the first unsupported link against the evidence.
+s08-X98,Calling it democracy proves universal participation.,,,M,Check the first unsupported link against the evidence.
+s08-X98,This account gives everyone's view.,,,Q,Check the first unsupported link against the evidence.
+s08-X120,Everyone who spoke cast a deciding vote.,,,G,Ask who voted on the path and whether residents did.
+s08-X120,No reply proves refusal.,,,T,"Find the receipt, then look for a recorded decision."
+s08-X100a,The inland starting point was itself a seaport.,,,L,Check the first unsupported link against the evidence.
+s08-X100a,The grain route proves that one ruler governed both places.,,,A,Check the first unsupported link against the evidence.
+s08-X100b,Drawing a name decided the policy.,,,E,Check the first unsupported link against the evidence.
+s08-X100c,Everyone who spoke cast a deciding vote.,,,G,Check the first unsupported link against the evidence.
+s08-X100d,This account gives everyone's view.,,,Q,Check the first unsupported link against the evidence.
+s08-X100d,Those forced to farm could freely leave.,,,S,Check the first unsupported link against the evidence.
+s08-E1,All dots mean one empire at both dates.,,,A,Check the first unsupported link against the evidence.
+s08-E1,The inland starting point was itself a seaport.,,,L,Check the first unsupported link against the evidence.
+s08-E2,The inland starting point was itself a seaport.,,,L,Check the first unsupported link against the evidence.
+s08-E2,The shore had no inhabitants.,,,K,Check the first unsupported link against the evidence.
+s08-E2,A ridge forced everyone to leave.,,,B,Check the first unsupported link against the evidence.
+s08-E3a,The polis is only the meeting hall.,,,C,Check the first unsupported link against the evidence.
+s08-E3b,Every free resident could vote.,,,D,Check the first unsupported link against the evidence.
+s08-E3c,Both bodies did exactly the same job.,,,O,Check the first unsupported link against the evidence.
+s08-E3c,Drawing a name decided the policy.,,,E,Check the first unsupported link against the evidence.
+s08-E3c,Every office was elected.,,,N,Check the first unsupported link against the evidence.
+s08-E3d,The two men signed one constitution together.,,,F,Check the first unsupported link against the evidence.
+s08-E3d,Writing a rule makes it just.,,,P,Check the first unsupported link against the evidence.
+s08-E3e,Officeholders may ignore the rule.,,,U,Check the first unsupported link against the evidence.
+s08-E3e,Writing a rule makes it just.,,,P,Check the first unsupported link against the evidence.
+s08-E4,Everyone who spoke cast a deciding vote.,,,G,Check the first unsupported link against the evidence.
+s08-E4,Every group uses an identical ballot.,,,W,Check the first unsupported link against the evidence.
+s08-E5,Every Athenian woman stayed indoors.,,,I,Check the first unsupported link against the evidence.
+s08-E5,All women in Sparta had identical rights.,,,R,Check the first unsupported link against the evidence.
+s08-E5,Those forced to farm could freely leave.,,,S,Check the first unsupported link against the evidence.
+s08-E6,People born in that city naturally thought alike.,,,H,Check the first unsupported link against the evidence.
+s08-E6,This account gives everyone's view.,,,Q,Check the first unsupported link against the evidence.
+s08-E3,Calling it democracy proves universal participation.,,,M,Check the first unsupported link against the evidence.
+s08-E3,This account gives everyone's view.,,,Q,Check the first unsupported link against the evidence.
+s08-E3,Everyone who spoke cast a deciding vote.,,,G,Check the first unsupported link against the evidence.
+s08-P87,All dots mean one empire at both dates.,,,A,Check the first unsupported link against the evidence.
+s08-P88,The inland starting point was itself a seaport.,,,L,"The village trip can stay on land through the Eurotas valley. The map links inland Sparta to Gythio, where the island trip needs a ship."
+s08-P89,C can vote after living in Athens.,,,D,"A, B and C lack all three rights. D can debate and vote. His jury eligibility is uncertain because the profile omits further qualifications. Accept any activity with a reason tied to the claim about shared government."
+s08-P90,The token proves the debt.,,,E,The draw puts this citizen on the jury. It proves nothing about the debt. The selected jurors must weigh the conflicting testimony and decide the case. Chance can give different qualified citizens a turn to judge.
+s08-P91,Everyone who spoke cast a deciding vote.,,,G,Check the first unsupported link against the evidence.
+s08-P92,"Public comment, a draft and residence each guarantee a deciding vote.",,,G,"Erie hears the public without debate during comment. The Town Council could schedule business and vote on a motion by majority of those present, including the mayor if present. At Greene a draft alone cannot reach a council vote. A member must introduce it for consideration and majority voting. In Athens the supporter cannot debate or vote in the assembly. Eligible adult male citizens could debate and vote directly. Require each obstacle linked to its rule and an authorized actor. Accept equivalent accurate explanations."
+s08-P95,Every Athenian woman stayed indoors.,,,I,Check the first unsupported link against the evidence.
+s08-P96,Those forced to farm could freely leave.,,,S,Check the first unsupported link against the evidence.
+s08-P97,People born in that city naturally thought alike.,,,H,Ask how praising a shared religious observance might strengthen attachment to Athens during war. Look for a purpose beyond readiness.
+s08-P98,Calling it democracy proves universal participation.,,,M,Check the first unsupported link against the evidence.
+s08-P120,Everyone at Greene who writes a draft votes on it.,,,G,Check who votes at Greene. Separate writing a draft from the council vote.
+s08-P93,Follow the teacher's preference regardless of evidence.,,,V,Check the first unsupported link against the evidence.
+s08-P94,Delivery guarantees adoption.,,,J,Check the first unsupported link against the evidence.
+s08-P100a,A ridge forced everyone to leave.,,,B,Trace both possible paths for the design. What evidence would distinguish them?
+s08-P100b,Officeholders may ignore the rule.,,,U,Which date records the act the judge had to perform? Count from that date to the hearing.
+s08-P100c,Every group uses an identical ballot.,,,W,Compare five with half of nine and then with six. Which rule governs the decision?
+s08-P100d,This account gives everyone's view.,,,Q,Compare the posted schedule with the maker’s deadline account. Whose working conditions remain unknown?
+s08-P87-1,We know every person governed.,,,M,"Check the response against this evidence. A plausible group such as participating citizens, kept as a hypothesis."
+s08-P87-2,Everyone must live at the spring.,,,B,Check the response against this evidence. Water could support gardens or supply drinking water. Accept another plausible use.
+s08-P87-3,It shows the age of every site.,,,x,"Check the response against this evidence. It tells what the marks mean, here a jetty or a boundary."
+s08-P87-4,The ground decides what everyone must do.,,,B,Check the response against this evidence. People might farm there or use the landing. Other choices remain.
+s08-P87-5,Mark the square in Egypt.,,,A,Check the response against this evidence. Mark the filled dot by southern Italy. Accept the Sicily dot with the correct location identified.
+s08-P87-6,The ring marks the border of one lasting empire.,,,A,Check the response against this evidence. Settlements around 750 to 550 BCE reached distant coasts. Around 300 BCE squares show successor kingdoms in Egypt and western Asia. The ring toward the Indus marks cultural connections and does not show political control.
+s08-P87-7,Begin at the eastern ring and call it Greece.,,,x,Check the response against this evidence. Begin at Greece beside the Aegean and trace toward a supported western region such as Spain.
+s08-P88-1,Both docks must have the same ruler.,,,A,"Triangle for a dock, a possible use such as loading and separate territories with no ruler named. Dots show shared speech and the solid line marks the political boundary."
+s08-P88-2,Put the triangle below the hill.,,,x,Check the response against this evidence. Add a triangle to the left of the hill on this north-up sketch.
+s08-P88-3,The squares show one state.,,,A,"Square for landing, a use such as unloading and separate territories with rulers unnamed. Stars show shared speech and the dashed line divides territories. On the river accept rings for stops, crosses for language and a double boundary with the same limits."
+s08-P88-4,Start the boat in Athens itself.,,,x,Check the response against this evidence. Link Athens to nearby Piraeus over land.
+s08-P88-5,The slide proves inland Sparta lost all access to ships forever.,,,L,The slide blocks the marked land route to Gythio. Sparta lies inland in the Eurotas valley and reaching its port requires a land link. The sketch shows only one possible route and cannot rule out other ways to reach ships.
+s08-P88-6,A mountain forced everyone to trade.,,,B,Corinth could reach two gulfs from the isthmus. The dashed sea path from Greece reaches the settlement near Sicily. Accept another supported settlement route. Travelers might exchange pottery or language.
+s08-P89-1,The pass made everyone move away.,,,B,Check the response against this evidence. Travelers could cross or detour. They might learn a weaving pattern from residents.
+s08-P89-2,Only shelter could matter.,,,x,Check the response against this evidence. Potters could load clay there. Accept another plausible competing reason.
+s08-P89-3,There was nobody to meet.,,,K,"Either track with a reason and contact with local makers works. A gentler climb eases carrying loads, or the shorter track saves distance. For L instead, trace land from inland Pine to Bay and mark boarding at Bay."
+s08-P89-4,The speaker represents every voice.,,,Q,"Check the response against this evidence. A group whose own account is absent, such as women, enslaved people or foreign residents. Accept supported alternatives."
+s08-P89-5,All free adults voted.,,,D,B may vote. Underline recognized adult male citizen or the decisive word citizen. The visitor lacks that status.
+s08-P89-6,Every team member picks the dates directly.,,,G,Check the response against this evidence. The captains decide for the team. Eligible citizens themselves decide in the assembly.
+s08-P89-7,What city does the speech praise?,,,x,"Check the response against this evidence. For example, how could a citizen qualify for jury service? Accept any genuine gap."
+s08-P90-1,The polis disappears with its hall.,,,C,The community can govern its territory outside the hall. Recognized adult male citizens had assembly votes. The democratic name did not remove the exclusion of women from that vote.
+s08-P90-2,The report came before the voyage.,,,x,"Check the response against this evidence. Spring voyage first, winter report second."
+s08-P90-3,Everyone on the hill gains a vote.,,,D,Only the meeting location changes. Community and eligibility do not change. For M the democratic label cannot give foreign residents the assembly vote reserved for adult male citizens.
+s08-P90-4,Every account must include every change.,,,Q,Check the response against this evidence. The reorganization of citizen groups might receive less attention. Accept a supported alternative.
+s08-P90-5,The assembly handled both jobs identically.,,,O,Mark B. Special citizen lawmakers handled general laws such as the contract proposal. The assembly votes on A because the honor is a decree.
+s08-P90-6,Every arrangement gives everyone a vote.,,,M,A is tyranny because one commander seizes power. B is democracy because eligible citizens decide. C is oligarchy because a few families control decisions.
+s08-P90-7,A draw approves the stair.,,,E,Check the response against this evidence. The council prepares business before assembly debate and a vote by eligible citizens.
+s08-P91-1,A draw adopted a proposal.,,,E,"Use only the assigned branch. O council prepares and assembly votes. E a draw selects people, a vote decides policy. F Solon issued written laws before Cleisthenes reorganized citizen groups and council. N drawing chooses by chance while voters elect a general. P writing down a ban still denies renters a voice. Purpose compare the filing date with the posted deadline to contest a late filing."
+s08-P91-2,Use an unbroken line for the dotted path.,,,x,Check the response against this evidence. Repeat the dotted line and label it footpath.
+s08-P91-3,The two reformers signed one document.,,,F,Use only the assigned clue. O the council prepares the proposed honor and the assembly takes the final vote. E drawing jurors selects people who judge. F the enlarged council belongs to Cleisthenes after Solon’s laws. N the random token picks the clerk by chance without an election. P the written appeal rule denies nonowners a hearing. Purpose compare the charge with the posted fee to contest the excess.
+s08-P91-4,Publication makes the ban fair.,,,P,Check the response against this evidence. An entrant can check the reasons against the rule. The rule still excludes newcomers regardless of merit.
+s08-P91-5,The largest count always has a majority.,,,x,Check the response against this evidence. No. Four leads but six are needed for more than half of ten.
+s08-P91-6,Visitors appoint the delegates.,,,G,A as district voter chooses delegates. C as elected delegate votes on business. Speaking as a visitor gives B neither role.
+s08-P91-7,Visitors at both meetings decide.,,,G,Check the response against this evidence. Eligible adult male citizens would debate and vote directly rather than elect delegates to decide the issue.
+s08-P91-8,All speakers decide at both stages.,,,G,Check the response against this evidence. Choosing delegates and their later decision are separate. In a direct vote eligible citizens decide the issue themselves.
+s08-P92-1,Only Jo files and the board settles both cases.,,,U,Jo and Sal both file regardless of rank. In A board members decide. In B the officers themselves decide. Visitors only recommend in either case.
+s08-P92-2,All voices are represented.,,,Q,"Check the response against this evidence. Students who use the timetable but did not attend, or another plausible unheard group."
+s08-P92-3,The teacher’s preference alone settles it.,,,V,"Check the response against this evidence. Evidence, an achievable change, someone able to act and a later check."
+s08-P92-4,Lee decides because Lee made the suggestion.,,,G,Lee owes the log as clerk and recommends labels. Guests including Pat decide by ballot.
+s08-P92-5,"A works because the author belongs, even if the presenter does not.",,,G,B works because the presenter belongs to the council. A needs a member to introduce it. Its author qualifies and may do so.
+s08-P92-6,The teacher chooses the question without evidence.,,,V,"Check the response against this evidence. Record a student question, order, decision and tie procedures and a dated observation with conditions."
+s08-P92-7,Try two changes just because the teacher likes them.,,,V,Give two different feasible actions. Link each to the observed need with a reason and name a concern for each. At least one is a classroom trial the class can undo.
+s08-P92-8,Every comment triggers a vote.,,,G,"Check the response against this evidence. For example, public comment may end without a motion. Group feasible actions by what would change and retain concerns."
+s08-P93-1,"Most favor one box, so everyone has agreed.",,,W,Offer a change that keeps the supplies separate or explain why mixing remains a concern. A majority alone cannot settle an objection under agreement.
+s08-P93-2,A landing forces everyone to move.,,,B,Check the response against this evidence. People could load bricks because boats can stop close to the yard. Accept another plausible link.
+s08-P93-3,Guests settle the map rule by majority vote.,,,W,Acceptance by every editor settles the rule. Guests can influence revisions but cannot decide the final wording.
+s08-P93-4,Editors vote and the coordinator sets turns by assigning rooms.,,,V,Editors seek agreement. The class as meeting participants could try written turns because participants arrange turns.
+s08-P93-5,Choose the teacher’s favorite instead of using the agreed rule.,,,V,"Check the response against this evidence. Between you, represent both proposals and reasons fairly. For each, identify wording both accept or a specific concern. Each person records the actual class rule, choice and any remaining concern or notes none."
+s08-P93-6,Replace the decision with an unrelated action.,,,V,Check the response against this evidence. An adjustment answers a concern and keeps the original action and comparable observations possible.
+s08-P94-1,New lettering will help even behind coats.,,,V,Distinct letters could help readers tell I from L. Lettering cannot expose signs behind coats. Accept a justified negative answer.
+s08-P94-2,Use the clock reset at each stop.,,,x,Check the response against this evidence. The square clock keeps the original setting.
+s08-P94-3,The teacher must pick a favorite order without evidence.,,,V,Check the response against this evidence. Pairs can group their notes because they control the order. Grouping might make repeated ideas easier to spot.
+s08-P94-4,We can carry out the predicted improvement just by expecting it.,,,J,"Mark the chosen trial or staff handoff as actionable and the prediction about its effect as needing evidence, in either order."
+s08-P94-5,The plan proves we did it.,,,J,Check the response against this evidence. Document the actual trial under recorded conditions or a witnessed handoff. Credit only steps that took place.
+s08-P94-6,A prediction proves that the event occurred.,,,J,"Check the response against this evidence. Match the event to the date and to a witness, observation or acknowledgment. Preserve uncertainty if records differ."
+s08-P88-7,The ridge leaves only one possible route.,,,B,Trace the land route around the ridge and the water route between landings. A narrow valley can delay carts and a blocked landing can prevent boarding. Accept other limits tied to each route.
+s08-P89-3,Board at Pine.,,,L,Pine is inland. Follow the overland leg to Bay before boarding.
+s08-P90-1,Democracy gave women a vote.,,,M,Test the label against the rule excluding women from assembly votes.
+s08-P90-3,Democracy gave foreign residents a vote.,,,M,Test the label against the rule excluding foreign residents from assembly votes.
+s08-P91-1,The officer won an election.,,,N,Distinguish random selection from voters choosing a candidate.
+s08-P91-1,The rule is fair because it is written.,,,P,The written rule still excludes renters.
+s08-P91-3,The clerk won an election.,,,N,Distinguish random selection from voters choosing a candidate.
+s08-P91-3,The rule is fair because it is written.,,,P,The written rule still excludes nonowners.
 s07-P86-56,Oak reaches noon first.,,,P,Turn north up and trace east on the new parallel.
 s07-P86-72,Turning the page reverses north and south on the map.,,,U,Use the self-check on the revision display.
 s07-P86-73,The old capital becomes a country.,,,S,Use the self-check on the revision display.
@@ -1203,3 +1338,82 @@ s07-P86-97,"No, nature fixes zero.",,,R,Check the changed clue on the assigned r
 s07-P86-98,"Yes, the harbor culture ranks first.",,,H,Check the changed clue on the assigned row.
 s07-P86-99,Snow stops every route.,,,Q,Check the changed clue on the assigned row.
 s07-P86-80,El is a country.,,,S,Check the roles on the assigned row.
+s08-P92-9,Revising requires a winning vote.,,,W,"For example, both accept “Time for Each Turn” after a concern about rushing. Accept another shared revision or unresolved concern. A vote counts preferences without requiring everyone to accept the heading."
+s08-P92-10,Ana decides by recommending replacements.,,,G,Bo counts supplies as a monitor. Ana recommends. Monitors including Bo decide by vote.
+s08-P93-7,Use one box because the teacher likes it.,,,V,"Use the three-minute cleanup, a feasible way to separate supplies, a capable audience and another comparable cleanup test. Accept equivalent supported plans."
+s08-P93-8,Use the teacher’s favorite filing rule without checking search time.,,,V,"Link the two-minute search to a feasible filing change, the pairs who control the folders and a repeat search under similar conditions. Accept equivalent supported rules."
+s08-P93-9,All reporters must agree before the caption can be used.,,,W,"Reporters can influence wording. Two designer votes settle it without unanimous acceptance. Designers vote directly by role, while Athens limited direct assembly voting to eligible adult male citizens."
+s08-P94-7,Change rooms because a teacher prefers it.,,,V,"The team can group rulers in one place because it controls supplies and a common location could reduce searching. Accept another authorized response linked to the delay. For a voting repair, team membership here differs from the recognized adult male citizenship needed for an Athenian assembly vote."
+s08-P94-8,The messenger proves the seeds were supplied.,,,J,The witness establishes delivery. The gardener replied with an offer. Neither proves the seeds were supplied or used.
+s08-P92-11,Everyone who speaks can vote in all three settings.,,,G,"The public can comment at Erie. Motions need more than half the Town Council present, including the mayor when present. Anyone may draft at Greene, but a member introduces the amendment and the council votes by majority. Eligible adult male citizens debated and voted directly in Athens. Accept any accurate linked difference."
+s08-P93-10,Both can win because both received votes.,,,W,No. Without a tie one total is larger and only that title wins. Both totals cannot exceed each other.
+s08-P95-1,Sending means the director agreed.,,,J,Check against the evidence. Refusal is documented only with the reply. Sending alone leaves the decision unknown.
+s08-P95-2,The entire school agreed.,,,x,Check against the evidence. No. A proposal alone records no schoolwide decision.
+s08-P95-3,No reply proves refusal.,,,T,Check against the evidence. Submission is recorded. Neither acceptance nor refusal is documented.
+s08-P95-4,The letter proves that Lesis was free.,,,x,Check against the evidence. No. Either a guardian or an enslaver could have arranged the work. We lack an agreement naming his status. Accept other decisive evidence.
+s08-P95-5,All producers were free.,,,x,Check against the evidence. Identify farmers as citizens and foreign residents as participants. Making pots alone cannot establish freedom. The son describes his mother.
+s08-P95-6,Shop work settles legal status.,,,x,"Check against the evidence. The complaint concerns a shop, yet the study leaves legal status open. Accept another grounded challenge."
+s08-P96-1,Public work qualifies her to vote.,,,D,Check against the evidence. Selling challenges that description. Sales cannot qualify her for an assembly vote.
+s08-P96-2,Both use identical solid lines.,,,x,Check against the evidence. A dotted line labeled footpath works. Accept any distinct labeled mark.
+s08-P96-3,Every woman stayed inside.,,,I,Check against the evidence. Outdoor sales contradict confinement. Free women could not vote in the assembly.
+s08-P96-4,They simply went wherever they were sent.,,,x,Check against the evidence. The rebels held Ithome against a siege or secured terms for safe departure. Require one concrete act.
+s08-P96-5,All women in Sparta had identical rights.,,,R,Check against the evidence. Some Spartiate women held substantial land. Helot women were enslaved. Athenian examples include household management and sales. Accept another grounded contrast.
+s08-P96-6,The rebels’ departure proves ownership.,,,x,Check against the evidence. The status summary describes some Spartiate women. It gives no helot woman’s own account. Accept another missing voice.
+s08-P97-1,All women had equal control of land.,,,R,Check against the evidence. Some Spartiate women held substantial land. A second example cannot establish the same status for enslaved helot women.
+s08-P97-2,The district answered only to itself.,,,x,Check against the evidence. Central government directed regional officials.
+s08-P97-3,The cultivators could freely refuse.,,,S,Check against the evidence. The penalty makes the grain quota compulsory. Delivery cannot show consent.
+s08-P97-4,Naming danger alone proves praise.,,,x,Check against the evidence. Refreshing people through celebrations or readiness despite different preparation casts Athens favorably.
+s08-P97-5,All women shared his purpose.,,,Q,Check against the evidence. Running contests for free women could make Spartan training seem a public investment in stronger future generations. This helps him present unusual rules as beneficial. Accept another supported inference beyond the two details.
+s08-P97-6,Xenophon already reports every woman’s view.,,,Q,Check against the evidence. Landholding is absent. A woman’s own testimony might reveal her assessment. Accept another grounded omission and source.
+s08-P98-1,Every director naturally wants more rehearsal.,,,H,Check against the evidence. Without the concert the pressure to prepare might ease. Accept another supported possibility.
+s08-P98-2,The newest building must explain growth.,,,x,Check against the evidence. Compare the start of growth with both openings. Later openings cannot explain earlier growth.
+s08-P98-3,All sellers must agree.,,,Q,Check against the evidence. Strong sales could make the fair attractive. Other sellers’ results and views are unknown.
+s08-P98-4,Pericles wrote the court defense.,,,x,"Check against the evidence. For example, the participation guide describes assembly debate and the court account describes sales by a woman outside that electorate. Accept equivalent attributions."
+s08-P98-5,The historian and speaker are the same person.,,,x,"Check against the evidence. For example, credit the tribute to Pericles as reconstructed by Thucydides. Accept a supported check of another passage."
+s08-P100-1,Common signs prove a single ruler.,,,A,Check against the evidence. No. Shared writing alone cannot identify the governing authority.
+s08-P100-2,A shared symbol always proves a shared ruler.,,,A,"Check against the evidence. Use the assigned letter key. Cite the initial clue, repair the mistaken link and explain the changed evidence. For example, a state boundary supports common rule while a language area alone does not. For claims check inclusion, final voters or an omitted voice as assigned."
+s08-P120-1,"Yes. The display was finished, so visitors used it.",,,J,Ask what someone saw visitors do. The list shows only that the display was made.
+s08-P120-2,Both may introduce it because both wrote it.,,,G,"Check which writer belongs to the council. Separate drafting, introducing and voting."
+s08-P120-3,Step A is better because the record proves the change will last.,,,J,Ask what one day of results can and cannot show.
+s08-P120-4,The box goes around anyone because drafting decides it.,,,G,Point to the last sentence of the rule. Who votes?
+s08-P95-7,The play was performed.,,,J,Check against the evidence. Acceptance is dated. A performance still needs evidence.
+s08-P96-7,Teaching grants a vote.,,,D,Check against the evidence. Teaching customers away from her own household challenges confinement. Her new work gives no assembly vote.
+s08-P97-7,Both women had equal freedom.,,,R,Check against the evidence. Her enslavement contradicts equal freedom with a free Spartiate landholder.
+s08-P98-6,The date cannot affect anyone.,,,H,Check against the evidence. Less time might increase pressure to rehearse. The singers might disagree.
+s08-P95-8,Making proves use.,,,J,Check against the evidence. Making is recorded. Use would take an observation or other evidence.
+s08-P95-9,The theater refused.,,,T,Check against the evidence. Receipt alone establishes neither approval nor refusal.
+s08-P96-8,She never went out.,,,I,Check against the evidence. Deliveries disprove confinement. She lacks an assembly vote.
+s08-P97-8,Both controlled fields equally.,,,R,Check against the evidence. No. The lease shows a Spartiate owner’s control. A helot woman was enslaved.
+s08-P97-9,All women could transfer orchards.,,,R,Check against the evidence. No. The transfer shows the owner’s power. Helot women were enslaved.
+s08-P97-10,Plowing proves willingness.,,,S,Check against the evidence. Guards prevent stopping. The work is enforced.
+s08-P98-7,All runners agreed.,,,Q,Check against the evidence. Heat might make shade welcome. We lack another runner’s view.
+s08-P100-3,Both rings prove one government.,,,A,Check against the evidence. The first boundary supports common rule. The second shows language alone.
+s08-P100-4,A trail forces migration.,,,B,Check against the evidence. Different responses disprove necessity. Trails allow travel without requiring migration.
+s08-P100-5,Settlers arrived first.,,,K,Check against the evidence. Hearths suggest earlier use. The market supports contact with people already there.
+s08-P100-6,The track makes Sparta a harbor.,,,L,Check against the evidence. The valley requires a land journey. A longer track still reaches a separate port.
+s08-P100-7,The move ends the polis.,,,C,Check against the evidence. People governing territory form the polis. Moving meetings changes no jurisdiction.
+s08-P100-8,Time grants a vote.,,,D,Check against the evidence. He lacks citizen standing. More residence alone changes no voting qualification.
+s08-P100-9,The draw passes the law.,,,E,Check against the evidence. Chance selects jurors or clerks. The vote determines the case or policy.
+s08-P100-10,One charter combined both acts.,,,F,Check against the evidence. Solon’s laws precede Cleisthenes’ council. The reversed caption fails the BCE dates.
+s08-P100-11,The name guarantees inclusion.,,,M,Check against the evidence. Age and registration restrict participation. The property test narrows eligibility further.
+s08-P100-12,Both posts were elected.,,,N,Check against the evidence. A random draw is a lot. Counted preferences elect the captain.
+s08-P100-13,Listing guaranteed approval.,,,O,Check against the evidence. The agenda prepares the proposal. The assembly decides either way.
+s08-P100-14,Written restrictions guarantee justice.,,,P,Check against the evidence. Writing leaves exclusions open to challenge. Renters still lose access under the change.
+s08-P100-15,The chief is exempt.,,,U,Check against the evidence. Rank gives no exemption. Filing supplies evidence of compliance.
+s08-P100-16,Commenters decided both times.,,,G,Check against the evidence. Trustees decide for members first. Members then decide directly.
+s08-P100-17,Every group always voted.,,,W,"Check against the evidence. The team initially required agreement from everyone. Five of eight is a majority, so the team now uses the club’s majority rule without requiring unanimity."
+s08-P100-18,Delivery proves installation.,,,J,Check against the evidence. Receipt documents delivery. Inspection shows the requested change in use.
+s08-P100-19,Silence proves refusal.,,,T,Check against the evidence. Silence leaves it open. Rejection records refusal.
+s08-P100-20,The teacher’s preference settles both cases.,,,V,Check against the evidence. Unreadable bins support the vote for labels. Missing bins call for another remedy regardless of preference.
+s08-P100-21,All residents naturally praise games.,,,H,Check against the evidence. Profit may encourage praise. Loss may weaken it without determining the view.
+s08-P100-22,All women stayed indoors.,,,I,"Check against the evidence. Both examples challenge confinement, through trade and religion respectively."
+s08-P100-23,The speaker represents everyone.,,,Q,Check against the evidence. The speaker gives one view. Dissent defeats unanimity. Identify one perspective absent from both accounts and explain the omission. Accept any supported example.
+s08-P100-24,Both women gained property rights.,,,R,Check against the evidence. Control differs by status. The Spartiate woman controls twice as much land. She remains free and the helot woman remains enslaved. Neither gains an assembly vote.
+s08-P100-25,Both freely chose the work.,,,S,Check against the evidence. Threats rule out free refusal. The hired worker has a choice.
+s08-P100-26,Debate gives everyone a vote.,,,M,Check against the evidence. District membership restricts voting. Wider debate alone does not extend votes.
+s08-P100-27,One opinion proves agreement.,,,Q,Check against the evidence. One opinion cannot establish agreement. Dissent contradicts it. Nonattenders remain unheard. Accept another omitted voice.
+s08-P97-11,Tending the flock proves willingness.,,,S,Check against the evidence. Punishment for stopping prevents free refusal. Tending the flock shows compliance but cannot establish willingness.
+s08-P120-6,"We made the change once, so it lasted.",,,J,"Check whether the change began. If it did, look for a later check under the same conditions."
+s08-P120-7,"The vote was won, so nobody has a concern.",,,x,Look for a written reply to the concern.
+s08-P120-9,It matched because we put up the signs.,,,J,Putting up signs is the action. Compare the expected time with the dated time.
+s08-P120-10,"Do nothing more, because sending the request means it was accepted.",,,J,Separate sending from a recorded reply.

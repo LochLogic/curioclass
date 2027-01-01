@@ -32,3 +32,16 @@ day,idea,kind,note
 31,Distinguishing the total used from the work accomplished,hidden,A water total cannot tell us what was cleaned.
 32,Distinguishing similar evidence across several representations,hidden,Similar-looking records can require different decisions.
 33,A steady change can coexist with a nonzero starting total,hidden,A correct rule for change may fail for the total amount.
+34,A fixed ratio can give different readings.,hidden,Lifting and resetting can move a reading without changing the square.
+35,The turning pencil stays the same distance from the pivot.,moves,Check the original opening at several points of the sweep.
+36,A curved length can be measured straight.,moves,The marked endpoints must stay the same distance apart along the thread.
+37,A straight cut can become part of the outside path.,picture is enough,A finger tracing the boundary follows the cut as well as the curve.
+38,Counting every partial tile as full adds outside space.,hidden,Two different counts trap the area between them.
+39,A longer radius changes coverage in two directions.,hidden,Each tile in a doubled disk grows to cover four original tiles.
+40,The area stays fixed as narrower sectors make a straighter strip.,moves,Each piece appears once and each curved edge carries half the rim.
+41,Keeping part of a disk leaves its radius unchanged.,picture is enough,The full radial edges still reach the original rim.
+42,The requested job determines the unit.,hidden,Lengths follow a path while tiles cover a surface.
+43,A rearrangement preserves area while two dimensions approach known lengths.,hidden,The two views must account for every piece.
+44,A correct rim calculation can conceal a missing area factor.,hidden,The two dimensions explain the difference between length and coverage.
+45,Why changing the scale changes both lengths but leaves the actual lawn fixed,picture is enough,Two outlines labeled with the same actual dimensions show what stays fixed.
+46,One scale operates in opposite directions for missing map and actual lengths,picture is enough,Arrows between matching columns show which amount is given and where the missing length belongs.

@@ -1,0 +1,32 @@
+STATUS: FAIL
+Line: section math-grade-7 3.1
+
+I read the complete section plan, all nine supporting pieces, the unit plan, the relevant course rules and data, and the four lessons that implement the section. The mathematical sequence is coherent, the four exit cases are distinct, and the measured figures have the intended dimensions. One FIRM stands. The day 36 plan does not preserve the unit's required proportional-reasoning minutes when the whole class needs the preceding geometry repair.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `docs/courses/math-grade-7/u03-1.md:75,159-161` | FIRM | timing | `s03.md:180` assigns five opening minutes, five quotient minutes and twenty representation minutes to major work on day 36. `days.csv:37` requires 30 minutes, and `scope-and-sequence.md:140` requires preservation of the named allocation. The plan replaces five of the twenty representation minutes with the previous day's radius repair when more than a third miss. That repair checks two equal reaches and their sum, without testing proportionality or interpreting a measured constant. Even crediting the entire opening gives only 5 + 5 + 15 = 25 minutes. The actual opening also spends 60 seconds on geometry and 30 seconds filing. | Keep the repair and make its five minutes serve both purposes. Have students mark the two radii, enter radius and diameter in a table alongside a second pair, test diameter divided by radius and connect the multiplier to a graph through zero. Use the returned diameter as the first proportional pair during the opening, with the final transition used to verify the multiplier. Preserve the three-minute retrieval on the short path. Update the corresponding practice row and day instructions together. |
+| `docs/courses/math-grade-7/u03-1.md:66` | SOFT | handoff | The plan specifies more than ten of thirty. UNIT-PLAN rule 7 and kit lesson 48 use more than a third of the class. The opener and individual days already use the portable threshold. | Write “Count nearly and not yet together. If more than a third of the class missed the exit, use the contrast with everyone.” |
+| `docs/courses/math-grade-7/u03-1.md:161` | SOFT | content | The plan says to plot three readings. `rims.md:14-17`, `items.csv:389` and `d036.md:52-58` require all four, including the repeat. The extra point is useful evidence for the comparison. | Change the instruction to “Plot the three lid readings and the repeated reading. Label each point by measuring method.” |
+| `docs/courses/math-grade-7/u03-1.md:206` | SOFT | other | The supports field gives access alternatives and a sentence frame but does not state the expected independent reading load, as requested by `UNIT-PLAN.md:277-280`. The actual load fits. | State that the student page, assigned questions, worksheet and ticket together remain below 400 words per day. Retain the offer to read individual prompts aloud. |
+
+Counts: 1 FIRM, 3 SOFT
+
+Data fixes for the lead: In `data/plans/math-grade-7/items.csv`, revise `s03-P36-3` in place and increase its version. Keep the 3.7 cm construction and 7.4 cm check. Add comparison with a radius of 2.6 cm and diameter of 5.2 cm, ask for both diameter-to-radius ratios and the graph's starting point, and key both ratios as 2 with origin `(0,0)`. Extend the corresponding practice-error row and the day 36 ledger case to include the ratio test. Preserve the existing `days.csv` allocation and the exit item.
+
+For the layer above: none. The stated major-work allocation can be preserved within the existing lesson.
+
+For the layers below: Carry the revised day 36 repair into `d036.md`. The receiving pages for the persistent day 36 and 37 errors also need the promised retries, detailed in the days report.
+
+Checked / not checked:
+
+- Read `u03-1.md`, `opener.md`, `family.md`, `record.md`, `squares.md`, `spans.md`, `rims.md` and all three ticket masters. Checked the English and Spanish family messages, materials, record instructions and mathematical labels.
+- Checked the complete unit plan, relevant frame and scope provisions, defaults, engine rules, lesson-day rules, section-plan rules and the specified repository read criteria. Compared the relevant days, items, wrong answers, error register, materials, handbacks, standards parts, source records and ledger entries.
+- Both verbose day-shape reports returned zero off-engine plans. The combined report also returned zero off-engine teaching days. The frame check and Kit 21 check returned zero failures.
+- The full filtered `lesson.py check` stopped because the sandbox had no usable temporary directory. The read-only course-range check with browser printing disabled returned zero failures across the four days and nine pieces.
+- Verified the source narratives for [How Well Can You Measure?](https://im.kendallhunt.com/MS/teachers/2/3/1/preparation.html), [Exploring Circles](https://im.kendallhunt.com/MS/teachers/2/3/2/preparation.html), [Exploring Circumference](https://im.kendallhunt.com/MS/teachers/2/3/3/preparation.html) and [Applying Circumference](https://im.kendallhunt.com/MS/teachers/2/3/4/preparation.html). Their sequence and mathematical purposes support the adaptations. The [Ratio and Proportional Relationships Progression, pages 8-9](https://commoncoretools.files.wordpress.com/2012/02/ccss_progression_rp_67_2011_11_12_corrected.pdf) supports the origin and constant-ratio tests.
+- Errors A, G and I are predictions marked from memory in the unit register. I found no claim that these were observed in this class. Timing judgments are estimates from the written procedures. No classroom trial, physical printing or rendered-page inspection was performed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:math-grade-7:3.1": {"courses/math-grade-7/u03-1/family.md": "b915ef493f77c69b", "courses/math-grade-7/u03-1/opener.md": "fd6e848f676ff20c", "courses/math-grade-7/u03-1/record.md": "71f6f1c106312fcb", "courses/math-grade-7/u03-1/rims.md": "059ba4e3113628f3", "courses/math-grade-7/u03-1/spans.md": "0b5168988b71ef8e", "courses/math-grade-7/u03-1/squares.md": "1d32cdbb428c1687", "courses/math-grade-7/u03-1/ticket-34.md": "489e3c7bd5db8880", "courses/math-grade-7/u03-1/ticket-35.md": "f1eb68a34db9b30e", "courses/math-grade-7/u03-1/ticket-36.md": "0d9227df451cc666", "docs/courses/math-grade-7/u03-1.md": "4de6f21f74898641"}} -->

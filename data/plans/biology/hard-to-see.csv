@@ -146,6 +146,7 @@ day,idea,kind,note
 146,One death total conceals causes that can respond differently to a protection.,hidden,Split the total while keeping the same baseline.
 147,Changing traffic and speed together hides which change affected survival.,many tries,Reset the common baseline before each trial.
 148,A retrieval interval can be absent from a formula despite recorded deaths.,hidden,Line up the old and revised windows with the observer intervals.
+139,A design can pass the initial forecast and fail a later test.,hidden,Compare the same requirements across the forecast and the dry trial.
 149,The same fishing trips can supply more food without changing whale exposure.,moves,Hold the overlap schedule fixed as catch per trip changes.
 150,A permit can limit supply even as demand pushes the fleet into more trips.,many tries,Compare annual shortfalls and trip limits beside each stock change.
 151,Changing a rule and changing fleet capacity can mask each other’s effects.,many tries,Compare two rules within each starting fleet before comparing fleets.
@@ -153,3 +154,8 @@ day,idea,kind,note
 153,A saved forecast may no longer follow from the inputs in its file.,hidden,Trace changes from the input through every affected calculation and date each retest.
 154,A change in prey after harvest can affect recruitment at the next start.,moves,Trace the stock carried from the first close to the second opening.
 155,Knowing the change in one population leaves the total across populations uncertain.,hidden,Keep counts of individuals and counts of distinct names separate.
+156,Passing an old sequence in a new combination differs from transmitting a changed base.,hidden,Track both the sequence and its route into an offspring.
+157,A safer proposal may still block a valued community activity.,picture is enough,"Line up the route, arch and loading lane with each decision."
+158,Different observations can support one fork without being independent tests.,hidden,Follow the gene into the protein before counting sources.
+159,Evidence can support a relationship while leaving a specific cause or ancestor uncertain.,hidden,Contrast a record with what it cannot show.
+160,A promising count can conceal a missed limit or an uncontrolled comparison.,picture is enough,Compare both designs against the same limit and the same survey effort.

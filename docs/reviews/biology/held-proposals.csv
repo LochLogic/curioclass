@@ -1,3 +1,5 @@
 when,course,job,node,file,patch
 2026-12-27 03:19:00,biology,028f,section:biology:3.1,docs/courses/biology/u03-1.md,docs/reviews/biology/held-proposals/20261227-031903-028f.patch
 2026-12-27 03:19:00,biology,028f,day:biology:26,courses/biology/u03-1/d026.md,docs/reviews/biology/held-proposals/20261227-031903-028f.patch
+2026-12-31 18:25:37,biology,058f,section:biology:9.4,courses/biology/u09-4/grid.md,docs/reviews/biology/held-proposals/20261231-182548-058f.patch
+2026-12-31 18:25:38,biology,058f,day:biology:138,courses/biology/u09-3/d138.md,docs/reviews/biology/held-proposals/20261231-182548-058f.patch
