@@ -10,8 +10,8 @@ audience: teacher
 
 Accept supported alternatives. Use the matching option only.
 
-**s08-X133 (H, K)** Both seek Black rights. Washington prioritizes preparation to exercise them. Du Bois presses with other advocates for immediate voting and civic equality. 
+**s08-X133 (H, K)** Both seek Black rights. Washington stresses preparation to exercise them. Du Bois reports critics’ demands for voting and civic equality and himself urges sustained opposition now to discounting the vote. Accept other accurate comparisons. Pressing now need not mean expecting immediate victory.
 
-**s08-X134 (I)** Public pressure and investigation could force accountability for mob killing. Seek an inquiry report, official response or evidence of changed protection. 
+**s08-X134 (I)** Link public protest and investigation to accountability for lynching. Explain how a later record shows action or inaction, such as a completed inquiry, dated response or documented change in protection. Repeating the proposal earns no evidence credit.
 
-**s08-X135 (I)** A job lead suggests wider choices while racist violence continued. An inquiry proves no hiring. The attack cannot establish safety at a different destination.
+**s08-X135 (I)** A job lead suggests wider choices while racist violence continued. Give one supported limit. The inquiry leaves hiring unknown, or the attack cannot establish safety elsewhere.

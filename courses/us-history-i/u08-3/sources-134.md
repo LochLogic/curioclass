@@ -7,35 +7,38 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Three ways to press for rights
 
-Content note. Lynching means mob killing outside lawful trial. Use legal records for a nonviolent route.
+Lynching means mob killing outside lawful trial. You may focus on legal records.
 
-**Niagara**
+G. Library of Congress. The NAACP used publicity and sent Storey to argue in Guinn. There the Supreme Court ruled Oklahoma’s grandfather clause unconstitutional in 1915.  
+*Curio Class paraphrase.*
 
-N1. Niagara Movement, public declaration, 1905, education plank, summary. Organizers sought well-equipped trade schools and support for higher education.
+O. Oklahoma rule, Guinn, pp. 357 to 358. Earlier voting eligibility or ancestry could excuse a voter from a reading test.  
+*Curio Class paraphrase.*
 
-N2. National Park Service, Harpers Ferry history. Du Bois called organizers together in 1905. Members gathered at a school in Harpers Ferry the following year to press demands publicly.
+A1. Moorfield Storey for the NAACP, Guinn, page 353, argument to the Court, 1913. “All discriminations respecting the right to vote on account of color are unconstitutional.”  
+*Public domain, US.*
 
-**NAACP**
+A1 continued. Storey says to judge the rule by “its purpose and effect, and not by its phraseology alone” (wording).  
+*Public domain, US. Curio Class context and gloss.*
 
-A1. Moorfield Storey for the association, Guinn, US Reports page 353, summary. He argued to the Court that racial discrimination in voting violated the Constitution.
+A2. Raymond Gavins, 2016 history. The NAACP’s 1913 legal committee helped plan lawsuits over voting, schooling and housing.  
+*Curio Class paraphrase.*
 
-A2. Library of Congress, founding history. The association challenged Oklahoma’s grandfather clause. Earlier voting eligibility or ancestry could exempt applicants from a test. The Supreme Court struck the clause down in 1915. The association also used publicity against discrimination.
+N1. Niagara Movement, 1905 declaration. “We favor well-equipped trade and technical schools for the training of artisans” (excerpt). Members also urged college funding. Artisans are skilled workers.  
+*Public domain, US. Curio Class summary and gloss.*
 
-**Wells**
+N2. Gavins, 2016. Members sought equal schooling and voting rights, met annually and published newspapers.  
+*Curio Class paraphrase.*
 
-W1. Wells, Southern Horrors, 1892, closing argument to readers, summary. She proposed combining economic boycotts and the press against lynching.
+W1. Ida B. Wells, Southern Horrors, 1892, against lynching. “I have shown how he may employ the boycott, emigration and the press” (excerpt). She urged combining them. Emigration means leaving.  
+*Public domain, US. Curio Class context and gloss.*
 
-W2. National Park Service biography. Wells wrote for Black newspapers and used journalism to lead an anti-lynching campaign.
+W2. Paula Giddings, 2018 interview. Wells used statistics to challenge accounts of lynching in her reporting.  
+*Curio Class paraphrase.*
 
-List one tactic per route ______
+**Objections.** N. Only job training mattered. A. Only voting rules faced challenges. W. Wells used every method she urged.
 
-For yesterday’s question select a primary record and its historical companion.
-
-| Maker | Purpose | Tactic | Reach |
-|---|---|---|---|
-| ______ | ______ | ______ | ______ |
-| ______ | ______ | ______ | ______ |
-
-Test a claim across the pair. Answer an objection by revising the claim.
-
-{work}
+| Record | Maker | Purpose | Tactic | Reach |
+|---|---|---|---|---|
+| 1 | ____ | ____ | ____ | ____ |
+| 2 | ____ | ____ | ____ | ____ |

@@ -7,25 +7,38 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Whose priority?
 
-**Law and practice** National Archives and Library of Congress histories. Jim Crow imposed racial separation and denied equal rights. Intimidation and official obstruction limited voting. Black associations publicized abuses and challenged discrimination.
+**Law and practice.** National Archives and Library of Congress. Jim Crow enforced racial separation. Officials obstructed voting. Black associations exposed abuse and challenged discrimination.  
+*Curio Class paraphrase.*
 
-Made-up town file. An official delays only Black applicants until enrollment closes. Protection ______ Action ______ Possible response ______
+Invented town. Only Black applicants face delays past closing. Protection ____ Obstruction ____ Response ____
 
-**Booker T. Washington, Atlanta address, 1895, public exposition** (excerpt). “Cast it down in agriculture, mechanics, in commerce, in domestic service, and in the professions.” His bucket image suggests finding opportunities among neighbors across racial lines.
+**Booker T. Washington, Atlanta exposition, 1895.** On where to lower a bucket among neighbors. “Cast it down in agriculture, mechanics, in commerce, in domestic service, and in the professions.”  
+*Public domain, US. Curio Class introduction.*
 
-In the address he also urges listeners to “put brains and skill into the common occupations of life” (excerpt). Compare his account of students learning through building wagons at school.
+**Schooling.** Washington’s account describes students learning by building wagons.  
+*Curio Class paraphrase.*
 
-**W. E. B. Du Bois, The Souls of Black Folk, chapter III, 1903, public criticism.** He reads Washington as asking Black people to put aside political power “at least for the present” (excerpt). He argues that even industrial schools depend on “teachers trained in Negro colleges” (historical wording for Black colleges).
+**W. E. B. Du Bois, The Souls of Black Folk, III, 1903.** For readers debating Washington’s program.
 
-| Attribute before ranking | Education | Work | Political participation |
+A. “He advocates common-school and industrial training”.
+
+B. “but neither the Negro common-schools, nor Tuskegee itself, could remain open a day were it not for teachers trained in Negro colleges, or trained by their graduates.” Historical terms for Black schools.  
+*Public domain, US. Curio Class glosses.*
+
+**Read independently**
+
+Washington, Atlanta. He urges people to “put brains and skill into the common occupations of life” and adds, “Nor should we permit our grievances to overshadow our opportunities.”  
+*Public domain, US. Curio Class introduction.*
+
+Du Bois, III. “Mr. Washington distinctly asks that black people give up, at least for the present, three things” including political power. Du Bois calls it impossible for workers and property owners to defend their rights and survive “without the right of suffrage” (voting).  
+*Public domain, US. Curio Class paraphrase between excerpts.*
+
+| Writer | Education | Work | Political participation |
 |---|---|---|---|
-| Washington | ______ | ______ | ______ |
-| Du Bois | ______ | ______ | ______ |
+| Washington | ____ | ____ | ____ |
+| Du Bois | ____ | ____ | ____ |
 
-Defend one priority with the writer’s language.
+**Survey.** Library of Congress and National Park Service. Niagara issued demands. The National Association for the Advancement of Colored People (NAACP) publicized injustice. Ida B. Wells published investigations.  
+*Curio Class paraphrase.*
 
-Survey of strategies, Library of Congress and National Park Service. Niagara made public demands. The National Association for the Advancement of Colored People (NAACP) pursued court cases. Wells published investigations.
-
-My route ______ My question ______
-
-{work}
+Record your route and question on numbered paper.
