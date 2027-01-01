@@ -19,4 +19,4 @@ Give written cues on day 62 without results. Collect revisions on day 63. Record
 
 N1 tracks three quotients, units and transferred width. N2 tracks estimates, bases, totals, decision, savings, error and endpoints. N3 and N4 track each base, intermediate amount and final result. N5 tracks both equations, reversal and evidence in each view. N6 tracks division, remainders, decimal and classification for each. N7 tracks both meanings and total.
 
-Use the last column for one repair cue and the change observed. On days 58 and 68 prioritize assessment misses. Keep the next unit’s two readiness marks separately.
+Keep this full sheet for separate judgments or use Quick record for one mark per exit. Use the separate Repair grid for each student’s cue, first result, continuing need, next attempt and observed change. Reserve the final assessment cells for N7. On days 58 and 68 prioritize assessment misses. Keep the next unit’s two readiness marks separately.
