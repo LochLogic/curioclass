@@ -311,3 +311,85 @@ Needs these reads leave for other sections:
 - **The batch copy script leaves key read rows behind** when they belong to another section of the unit. Copy the whole unit's rows in `item-reads.csv`, then run `keyread.py status` in the batch itself.
 - **World Geography II 7.2 is open again.** Codex's reread of day 85 found fair faults: s07-E5 says peoples under colonial rule had no delegates of their own, which the 1884 roster does not support (Canada was represented within Great Britain's delegation); its note accepts P or R where the task asks for both; s07-E4a2 scores the observatory's sky work without asking for it; the home assessment leaves the adult no time to check. The same claim stands in day 82, two places. Also s07-E5 has two question marks and fails the one-ask check. Settle all of it after the lane's fix, then give E3, E4a2 and E5 a new blind read.
 - **World History II 6.1 (days 73 to 76) has had no read at all.** Day 75 was never written, and the lane only reads a section once every day exists. Days 71 and 75 both need writing.
+
+## Key reads, ELA 7 4.1, World History I 9.3 and biology 10.3 (2027-01-01, 02:20 MST)
+
+- **Key reads passed:** chemistry unit 3, US History I unit 6, math 6 unit 8. Small faults are in data/plans/defects.csv. Fix them when those questions next go to a reader.
+- **Math 6, `retry-o.md`:** the answer grid is 16 squares wide, so a scale from 0 misses 17. Make it 18 with the next edit of the sheet.
+- **US History I day 108, browser check:** twain.lib.virginia.edu/huckfinn/concordcon.html (reviews of Huckleberry Finn).
+- **ELA 7 4.1 (days 87 to 92) passed.** Blind key read owed: s04-X87, X88, P88-2, P92-5, P87-1. Browser checks: page numbers in the Columbia 1881 scan (117, 118, 120), the Hellenic Parliament booklet, Acropolis Museum on Athenian women.
+- **ELA 7 4.2, day 93:** it repairs only errors V and C. Day 92 and handbacks.csv also promise S, T, U and a retry on Ames 11.
+- **ELA 7 4.2 to 4.5 openers:** carry the 4.1 content note, shortened.
+- **ELA 7 `s04.md`:** the invented exit passages for days 87, 88 and 91 are practice only under DEFAULTS. Day 88's wording joins two tasks. `g7-u4-05.md` and the plan disagree on a Kenyon 42 closing sentence and on the Council sentence (day 90 or 91).
+- **World History I 9.3 (days 133 to 137) passed.** Blind key read owed for unit 9: s09-A1, A2b, A3, A3b, A3c, A3d, A4, P128, P133, P134, P134-5, P134-6, X127, X128, X137.
+- **World History I day 138:** it must return s09-X137.
+- **World History I 9.1 and 9.2 openers:** they promise one-minute samples on day 134, and 9.3 gives 30 seconds. The five-minute feedback block before day 136 has no place in the schedule.
+- **Biology 10.3 (days 149 to 153) passed.** Blind key read owed: s10-P149-2.
+- **Biology 10.4, day 155, On your own, add:** "Hand checkers use minutes 5 and 6 for the day 153 label repair prompts from Trial checks." On the combined calendar: "Predictors use minute 5 for the E152 cue and minute 6 for its retry if needed." Add Trial checks to preparation and `leans_on`, and E152 to the combined-calendar returns. Match `u10-4.md` and the home rerun.
+- **Biology frame line 132:** it wants evidence linking fishing effort to species persistence, and unit 10 has no source for it. Check when the course closes.
+
+## World History I unit 9, World History II 6.3, civics assessment set, math 7 3.2 (2027-01-01, 02:50 MST)
+
+- **Key reads passed:** World History I unit 9 (the list above is settled), civics unit 6 and the civics assessment set. Small faults are in data/plans/defects.csv.
+- **After merging main into a lane branch, check the key reads again.** The merge can put old rows of `reads.csv` and `item-reads.csv` below newer ones, and the last row counts. Keep each question's newest row.
+- **`keyread.py status` leaves out course assessment sets** (unit C). Check them one by one. Count on 2027-01-01: 49 sets, 2,554 questions, 44 never read (library skills grade 5, all 19; English language development K to 2, 25 on unwritten days).
+- **World History II 6.3 (days 81 and 82) passed,** with its sensitivity points applied. Blind key read owed in unit 6: s06-X81, P81b, P81c, P81d, P82a, P82s1, P82s2, P82c. Day 83 must return E82 and both readings. Days 75 and 83 to 88 are still to write or read.
+- **World History II 6.1 (days 73 to 76):** first full read owed once day 75 is written. Day 73 should pass back the E72 ticket in the Warm-up and name its retry in On your own.
+- **Civics 6.4 (days 96 to 99) passed.**
+- **Math 7 3.2 (days 38 to 40) passed.** Blind key read owed in unit 3: s03-X40, P38-3, P38-4, P38-6, P38-7, P40-3.
+- **Math 7 3.3, day 41:** in the first two Together minutes, students flagged for X39-C do s03-R39-C, then rejoin. Flag continuing A, E or F in the repair scan. **Day 42:** in the last two Together minutes, flagged students do one of s03-R40-A, R40-E or R40-F. On both days allow 90 seconds alone and 30 to check, and list the 3.2 opener in materials and `leans_on`.
+- **Math 7 handbacks.csv line 45** (day 33 to 34) still says five minutes. The page uses one.
+
+## World History I 10.1, the final read (days 138 and 139), owed outside the section
+
+- **Day 140:** its materials need "Folded exit 139", and that row of `materials.csv` needs used_days `139 140` in the same edit (one alone fails the check). Day 140 already returns s10-X139.
+- **Key read, with the unit:** the sheets behind s10-P138-4, P138-5, P138-6, P139-3, P139-4 and P139-5 changed after they were written. No stem or key changed.
+- **Browser checks:** parliament.uk pages "Invasion and desertion", "Bill of Rights" and "The Convention and Bill of Rights"; Commons Library RP13-14; the two historyireland.com articles; maynoothuniversity.ie on Cromwell; 1641.tcd.ie timeline; blackpast.org on the Royal African Company.
+
+## US History I 8.3, the sensitivity read, browser checks
+
+- nmaahc.si.edu on Washington and the Atlanta Compromise; facinghistory.org on the Red Summer.
+
+## ELA 7 4.2, the final read (days 93 to 95), owed outside the section
+
+- **Day 96 (section 4.3):** return s04-X95 and carry the B and Q repairs (Pike 6 and 7, retry on 8), using the reading script in `u04-2/script.md`.
+- **Days 104, 106 and 108:** each needs its own reading script, drawn frames and access sheet, because no recording or film exists. The plan of 4.5 still limits live reading to practice: change it.
+- **Openers of 4.3 to 4.5:** 4.1's content note, shortened, as in the 4.2 opener.
+- **Key read, with the unit:** s04-P93-1 to P93-4, P94-1 to P94-4, P95-1 to P95-4, X93, X94 and X95.
+- **Before a recording or film is ever made:** the directions on voices, faces and light in the 4.2 sensitivity report (small point 5), and a fresh sensitivity look at the result.
+
+## Math 6, clean-up after the last lane job (job 062)
+
+- Codex's clean-up changed older plan rows without changing their pages. The final reader put back 13 rows that no page supports. Nine firm points from the two ladder samples were still on signed pages and are being mended (days 31, 43, 63, 73, 83, 131, 146 to 148). **When another course closes, check its clean-up job the same way:** compare each changed row with its page, and read `held-proposals/` for faults never mended.
+
+## Grade 6 math, course close (2027-01-01, 03:40 MST)
+
+- All units and the course questions pass the blind key read. Every section and day is signed. The course gate shows 0 failing lines.
+- The first sample (ten days) found ten serious faults, 1.0 a day. The goal is under 1.0, so a second sample of ten other days runs before the close: days 15, 30, 46, 61, 74, 85, 108, 121, 140 and 145.
+- After a good sample: the close report, the pass-marks row, the grade read date on all 160 days, and fresh stamps.
+
+## US History I 8.3, civics 7.3, biology 10.4, ELA 7 4.2, World Geography II day 85 (2027-01-01, 03:40 MST)
+
+- **US History I 8.3 (days 133 to 135) passed**, sensitivity fixes in. Blind key read owed: s08-P133-4, P133-5, P133-7, P134-4, P134-5, P134-6, P135-3, P135-4, X135 and the other questions that use the changed sheets. Browser check: the lecture report on Elaine is no longer used; nmaahc.si.edu and facinghistory.org still are.
+- **US History I 8.4:** the s08-E6 key says Guinn "removed one voting exception". Add "and the reading test tied to it".
+- **Civics 7.3 (days 105 to 107) passed its final read**; sensitivity fixes going in. Blind key read owed: s07-P105-4, P105-5, P106-2, P106-4, P106-5, P106-6, P107-2, P107-4, P107-5, P107-8.
+- **Civics 7.4, day 108:** the home page needs a four-minute E107 correction, then s07-P108-3 alone in minute five, then thirteen minutes for the branches. Add the retry to the student page. 7.4 also needs the clean state contents page saved on day 106.
+- **Civics 7.1 opener line 52, `s07.md` line 196 and sources U7-1, U7-101, U7-104** still cite a 2004 edition of the Washington constitution.
+- **ELA 7 4.2:** access sheets made for deaf and blind students. No such student has tried them. Sections 4.3 to 4.5 need the same kind of sheet wherever they use sound or pictures.
+- **World Geography II day 85** was rebuilt by the lane after its final read. It was read again and passed (below). It has never been on main (days 82, 83, 84 and 86 are), so count it as a new day when it ships.
+
+## Grade 6 math sample, World History II day 71, World Geography II day 85 (2027-01-01, 03:50 MST)
+
+- **Grade 6 math, second sample:** 1 serious fault and 20 small ones in ten days (0.1 a day). Day 74's exit was too long for its time. That fix and a time check of 15 other short exits are under way. New or changed questions there need a blind key read before the close.
+- **World History II 5.4 passed**, day 71 included. Blind key read for unit 5 being prepared.
+- **World History II `s05.md` line 171** gives a widespread miss ten guided minutes. The E70 and E72 returns get five. Settle it at the course close.
+- **World Geography II 7.2 passed again** after the lane rebuilt day 85. Blind key read for unit 7 being prepared (s07-E3, E4a2, E5).
+- **World Geography II `s07.md` line 44** says steep highlands restrict "large continuous fields". Card R says only that they limit farmland. Same point, so no change was made.
+- **Browser check:** alpconv.org RSA2_summary_EN.pdf (moved).
+
+## Biology 10.4 (2027-01-01, 03:55 MST)
+
+- **Biology 10.4 (days 154 and 155) passed.** All of unit 10 is written and read. Its blind key read is being prepared (the whole unit, 21 questions, plus seven practice questions).
+- **Day 160 must return s10-X155** with any rerun gap written on it, and give s10-P160-1. handbacks.csv has the row.
+- **Biology days 139, 140 and 156 to 160** are still to be written. Unit 9's twelve assessment questions and its one returned question wait for days 139 and 140, then need their key read.
+- Still open: frame line 132 (fishing effort and species persistence has no source) and source B10-6.
