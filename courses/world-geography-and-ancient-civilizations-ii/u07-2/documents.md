@@ -44,7 +44,7 @@ French delegate Janssen, October 6 (56–57) • “Our meridian will be neutral
 
 1884 English proceedings. Public domain. Dots omit words.
 
-Initial = starting. Neutral = independent of national observatories. Universal day = shared day count.
+Initial = starting. Neutral = independent of national observatories.
 
 <div class="ask" data-num="5">[[s07-E5]]</div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
 
