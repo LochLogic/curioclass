@@ -11,6 +11,8 @@ Folder number __________   Date __________
 
 
 
+**Practice only.** The cast needs time because the set is large, but the singers need the room.
+
 Before the meeting, reviewers read the requests. Because space was scarce, they agreed to take turns.
 
 How do phrases and clauses differ in structure? Give one job of each in a sentence. What does the opening phrase tell here? What does the because clause explain?
