@@ -159,3 +159,14 @@ Each change below reopens that item for a blind reader, so make them together wh
 
 - **ELA 7 unit 3.** s03-A19: the stem names feedback and a revision reason, but only s03-A26 scores those; the stem should say it is scored from the whole revised article. s03-A6: the scoring note leaves out speaking directly to listeners, which the prompt asks for. s03-A18: the sample answer uses G2 but credits only H1. s03-X64: "this timeline" should be "these dates".
 - **Civics unit 5.** s05-E8: in the sample answer, judge the President's accountability and equal treatment in separate sentences. s05-E5: add the same fee, notice and hearing, and elected board links to the sample answer.
+
+## Math 6 8.3 read (days 147 to 150), owed to section 8.4
+
+- **d151 and d152:** pick up the day 149 and day 150 returned exits and their stars.
+- **Blind key read:** s08-P147-14, s08-P149-8 and s08-P149-10 changed (stem, answer or wrong-answer code), and s08-X147 has new scoring steps.
+- Tight on time, not wrong: s08-P150-10, s08-P150-12 and exit s08-X150.
+- Tally add: Math 6 8.3 had 3 serious faults in 4 days.
+
+## World History II 5.4, the lane's reread of 2026-12-31
+
+- Six must-fix faults on the plan and sheets for days 69 to 72, none in the speech passages. Check each fix in the final read.
