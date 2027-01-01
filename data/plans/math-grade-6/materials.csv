@@ -334,9 +334,9 @@ Sticker cards,142,142,private folder,student,Distribute with the exit only.,no
 Band folder page,143,143 154,private folder,student,Reprint this page to replace a missing record.,no
 Twin plots,144,144 145,private folder,student,Copy on paper or draw on scrap.,no
 Display 144,144,144,private folder,student,Distribute with the exit only.,no
-Grouping grid,145,145,private folder,student,Copy on paper or draw on scrap.,no
-Histogram cards,146,146 147,private folder,student,Copy on paper or draw on scrap.,no
-Display 146,146,146,private folder,student,Distribute with the exit only.,no
+Grouping grid,145,145,private folder,student,Supply axes and guides only on the lower grid. Hold the completed graph in the opener for checking.,no
+Histogram cards,146,146 147,private folder,student,Table for A and printed B and C. Students keep their own sketch of A. Teacher holds the check in the opener. On the combined route show A and C on day 147.,no
+Display 146,146,146,private folder,student,"Exit only. Print the two-graph reverse behind 15 paired fronts, then cut between tickets. Use one half at home.",no
 Sharing places,147,147,private folder,student,Copy on paper or draw on scrap.,no
 Balance arrows,148,148,private folder,student,Copy on paper or draw on scrap.,no
 Distance cards,149,149 150,private folder,student,Copy back to back. Keep the reverse hidden until 150.,no
@@ -353,8 +353,8 @@ Statistics record,142,142 143 144 145 146 147 148 149 150 151 152 153 154 155 15
 Statistics slip 142,142,142 143,private folder,student,Half slip. Prefile for private return.,no
 Statistics slip 143,143,143 144,private folder,student,Half slip. Prefile for private return.,no
 Statistics slip 144,144,144 145,private folder,student,Half slip. Prefile for private return.,no
-Statistics slip 145,145,145 146,private folder,student,Half slip. Prefile for private return.,no
-Statistics slip 146,146,146 147,private folder,student,Half slip. Prefile for private return.,no
+Statistics slip 145,145,145 146,private folder,student,Prefile privately with the written retry. Keep starred practice in the folder for day 147. On the combined route return both slips on day 147.,no
+Statistics slip 146,146,146 147,private folder,student,Prefile privately with the gap cue. Keep starred practice in the folder for day 148.,no
 Statistics slip 147,147,147 148,private folder,student,Half slip. Prefile for private return.,no
 Statistics slip 148,148,148 149,private folder,student,Half slip. Prefile for private return.,no
 Statistics slip 149,149,149 150,private folder,student,Half slip. Prefile for private return.,no
@@ -363,3 +363,4 @@ Statistics slip 151,151,151 152,private folder,student,Half slip. Prefile for pr
 Statistics slip 152,152,152 153,private folder,student,Half slip. Prefile for private return.,no
 Statistics slip 153,153,153 154,private folder,student,Half slip. Prefile for private return.,no
 Statistics slip 154,154,154 157,private folder,student,Half slip. Prefile for private return.,no
+Starred plot copy,145,145 146,private folder,student,Student’s own working copy of Twin plots A with the written cue and attempted change to 25 cm. Save for the separate follow-up during Teach.,no

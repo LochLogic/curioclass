@@ -1859,3 +1859,6 @@ s08-P150-13,Use only dots at 40.,,,J,Keep a positive distance total.
 s08-P143-13,One step after 60.,,,D,Count intervals starting at zero steps.
 s08-P143-14,Copies yesterday’s result without checking.,,,x,Use the written cue on the new value.
 s08-P144-15,"Yes, any number can vary.",,,A,Hold one sheet fixed and count once.
+s08-P145-14,Only one dot at 46 centimeters.,,,B,Preserve each mark as its label shifts.
+s08-P145-15,Only a center.,,,Q,Read across every bin.
+s08-P146-15,The span still ends at 25 centimeters.,,,Q,Check both outermost dots.
