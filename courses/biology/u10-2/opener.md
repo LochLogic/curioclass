@@ -32,7 +32,9 @@ Keep these directions visible beside the current record. Use one row only. Revea
 | 147 | F traces both warning cells at another contact count. | F revises the beacon. |
 | 148 | B tests the patrol claim in A. G screens access in B. | B tests the light. G checks supply runs. |
 
-On days 146 and 148 use two minutes for the assigned contrast, one to scan ten responses, then two for students to correct from cues and start predictions while you inspect the ten editors’ linked cells and notes. On day 148 have editors open their paper explanation beside the file for this check. On day 147 use three minutes after the opening trace, one each to draw, scan and correct. For each two-minute retry give 60 seconds to respond, 50 to scan up to ten boards and ten to signal corrections privately as students switch roles. Use the same times for one learner. No retry replaces a device turn.
+On days 146 and 148 use two minutes for the assigned contrast, one to scan ten responses, then two for students to correct from cues and start predictions while you inspect the ten editors’ linked cells and notes. On day 148 have editors open their paper explanation beside the file for this check. On day 147 use three minutes after the opening trace, one each to draw, scan and correct.
+
+Give 60 seconds to retry, 50 to scan up to ten boards and ten to signal corrections privately. Resume assigned work for the rest of the turn. Switch roles only in the last ten seconds of minute eight on day 146, minute ten on day 147 and minute seven on day 148. Only on day 148 does the signal coincide with the switch. Keep these times even for one learner.
 
 Checkers who finish early repeat the paper check, varying one input at a time. Record each new prediction and check it against the formula or decision rule. Keep results private until all three turns end.
 
