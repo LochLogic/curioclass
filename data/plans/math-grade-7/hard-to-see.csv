@@ -24,3 +24,7 @@ day,idea,kind,note
 23,Equal steps in the outputs can hide a starting amount.,hidden,Doubling the input leaves the added amount unchanged.
 24,A thermometer reading includes the starting temperature.,hidden,Subtract the same start from every reading before comparing changes per minute.
 25,The same length multiplier acts on both dimensions.,picture is enough,A square in the drawing represents rows and columns of squares at actual size.
+26,Separating alignment from the zero start,picture is enough,Passing through zero and being straight are separate tests.
+27,Finding one input across two intervals,hidden,One input unit need not be one grid interval.
+28,Distinguishing speed from distance traveled,hidden,A taller mark may come from a longer trip.
+29,Keeping measurements paired while exchanging coordinates,moves,Coordinates reverse while the measurements stay paired.
