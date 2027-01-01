@@ -8,9 +8,9 @@ credit: ours
 # What authors emphasize
 
 **US park education account**  
-A history lesson asks readers to consider lasting effects of the wartime project. Its background follows the emergence of a nuclear age.  
-*National Park Service lesson, paraphrase only.*  
-What question about the people affected would this technological account leave open? Name another record that could help.
+A history lesson asks whether the bombings were necessary to end the war. Its background says those killed were mostly civilians and that the bombings began a nuclear age.  
+*National Park Service lesson, undated, paraphrase only.*  
+This lesson centers on necessity. What could you still ask about the people affected? Name another record that could help.
 
 **Hiroshima | 2025 peace declaration**  
 The city calls for dialogue to build trust.  
@@ -28,7 +28,7 @@ Soviet forces invaded Manchuria on August 9 in East Asia. Japan’s emperor broa
 *Bradley Hart, National WWII Museum (2025). Paraphrase only.*
 
 **Context**  
-Nihon Hidankyo received the 2024 Nobel Peace Prize for work that included sharing survivors’ testimony.  
+Nihon Hidankyo, a Japanese organization of atomic bomb survivors, received the 2024 Nobel Peace Prize for work that included sharing survivors’ testimony.  
 *Nihon Hidankyo, 2025 international meeting statement. Paraphrase only.*
 
 Disagreement over Poland preceded the bombings. US officials also considered how exclusive nuclear power could affect dealings with Soviet leaders.  
@@ -37,6 +37,6 @@ Disagreement over Poland preceded the bombings. US officials also considered how
 
 |Speaker|Current concern|Emphasis|Independent test|
 |---|---|---|---|
-|US account|____|____|____|
-|City|____|____|____|
-|Campaign|____|____|____|
+|US account|________________<br>________________<br>________________|________________<br>________________<br>________________|________________<br>________________<br>________________|
+|City|________________<br>________________<br>________________|________________<br>________________<br>________________|________________<br>________________<br>________________|
+|Campaign|________________<br>________________<br>________________|________________<br>________________<br>________________|________________<br>________________<br>________________|

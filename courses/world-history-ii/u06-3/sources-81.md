@@ -32,10 +32,10 @@ In 1950 a Nagasaki committee estimated about 74,000 deaths through December 1945
 *Nagasaki prefecture museum record, Japanese paraphrased in English only.*
 
 **Hibakusha | survivors of the atomic bombings**  
-Yoshitomi Yasumi recalled the tunnel going dark when electricity failed during the Nagasaki bombing.  
-*2002 memoir, memorial hall English translation. Copyright, paraphrase only.*
+Yoshitomi Yasumi, 16, worked in a tunnel factory in Nagasaki. He recalled the tunnel going dark when electricity failed during the bombing. Afterward a teacher sent him and other uninjured students to find their classmates.  
+*2002 record of a talk to elementary students, memorial hall English translation. Copyright, paraphrase only.*
 
-Nagaishi Kazuko taught science at a Tokyo elementary school before the bombing. She recalled an unexpected stop in Hiroshima on a train journey.  
-*Life, memorial hall English translation (2025 record). Timing and journey from her daughter’s 2025 Japanese summary of the 1965 memoir. Both copyright, paraphrase only.*
+Nagaishi Kazuko, 23, had taught science in Tokyo. An unexpected stop on a train journey left her in Hiroshima. Injured in the bombing, she ran with a young man she did not know, who offered to treat her wounds. She later spent two days on trains to reach her family, who cared for her.  
+*Life, 1965 memoir shortened by her daughter in 2025, memorial hall English translation. Copyright, paraphrase only.*
 
 Observation __________ Estimate __________ Limit __________
