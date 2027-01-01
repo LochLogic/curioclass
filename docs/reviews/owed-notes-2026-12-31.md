@@ -465,3 +465,11 @@ Needs these reads leave for other sections:
 - **Owed to day 145:** return s10-X144 with the library and meeting retries. Check that u10-4.md has a fallback for a day with no Partners part.
 - **Browser checks:** the Mohegan Tribe's page on Samson Occom (most important), Poetry Foundation on Wheatley, the Teaching Hard History 6 to 12 introduction, Open Book Publishers on Montesquieu, two Dartmouth Occom pages.
 - Tally add: World History I 10.3 had 2 serious faults in 2 days.
+
+## Chemistry 4.2 read (days 45 to 48)
+
+- **Passed.** Three serious faults, all on day 45, all fixed. The line owed to day 45 is in.
+- **Chemistry 4.3 owes:** day 49, in the first two minutes of On your own, gives the repeated-miss retry "How many grams are in 7 mol of ammonia at 17 g/mol?" with 30 seconds to write and 90 to scan. Day 50, on the shorter calendar, brings the Nitrogen records and the private chart and checks the flagged links.
+- **Key reads, with unit 4:** s04-P45-5 (new stem, key and sheet), besides those listed above.
+- Soft: copying the salt grid in 60 seconds on day 45 is tight.
+- Tally add: Chemistry 4.2 had 3 serious faults in 4 days.
