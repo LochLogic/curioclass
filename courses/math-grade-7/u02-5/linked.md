@@ -17,7 +17,7 @@ Name ______________________     Invented for practice.
 
 Distance d in meters after t minutes follows d = 2.8t.
 
-Each outline represents one packet of seeds.
+Each outline represents one packet. Each dot is one seed.
 
 <div><svg xmlns="http://www.w3.org/2000/svg" width="152mm" height="27mm" viewBox="0 0 152 27" role="img" aria-label="Packets of seeds"><g stroke="black" stroke-width=".45" fill="none"><path d="M3 3h32v21h-32Z" /><circle cx="10" cy="9" r="2" fill="black"/><circle cx="19" cy="9" r="2" fill="black"/><circle cx="28" cy="9" r="2" fill="black"/><circle cx="10" cy="18" r="2" fill="black"/><circle cx="19" cy="18" r="2" fill="black"/><circle cx="28" cy="18" r="2" fill="black"/><path d="M40 3h32v21h-32Z" /><circle cx="47" cy="9" r="2" fill="black"/><circle cx="56" cy="9" r="2" fill="black"/><circle cx="65" cy="9" r="2" fill="black"/><circle cx="47" cy="18" r="2" fill="black"/><circle cx="56" cy="18" r="2" fill="black"/><circle cx="65" cy="18" r="2" fill="black"/><path d="M77 3h32v21h-32Z" /><circle cx="84" cy="9" r="2" fill="black"/><circle cx="93" cy="9" r="2" fill="black"/><circle cx="102" cy="9" r="2" fill="black"/><circle cx="84" cy="18" r="2" fill="black"/><circle cx="93" cy="18" r="2" fill="black"/><circle cx="102" cy="18" r="2" fill="black"/><path d="M114 3h32v21h-32Z" /><circle cx="121" cy="9" r="2" fill="black"/><circle cx="130" cy="9" r="2" fill="black"/><circle cx="139" cy="9" r="2" fill="black"/><circle cx="121" cy="18" r="2" fill="black"/><circle cx="130" cy="18" r="2" fill="black"/><circle cx="139" cy="18" r="2" fill="black"/></g></svg></div>
 
