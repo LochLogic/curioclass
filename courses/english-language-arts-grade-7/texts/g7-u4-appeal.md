@@ -6,12 +6,14 @@ year: 2026
 kind: informational
 form: feature and editorial
 word_count: 294
-use: Day 105, end-of-unit assessment 105.1. Compare two writers? purposes and responses to other views.
+use: Day 105, end-of-unit assessment 105.1. Compare two writers’ purposes and responses to other views.
 days: 105
 ---
 
 <!-- Count the six numbered paragraphs only. Print both pieces together with the date, credit, fiction notice and A and B labels. Keep paragraph numbers separate for each piece. Reserve both for day 105. Do not stage the penalty.
 -->
+
+<!-- reading-text:start -->
 
 # Could a Refusal Be Reviewed? and Draw Both Branches
 
@@ -33,8 +35,10 @@ days: 105
 
 **3** Another editor wants only the final citizen list, arguing that the decision process takes too much space. A list can show who was enrolled, but not how a refusal was challenged. Keep both branches even if the diagram needs more room. Visitors should see the choice the court made, not an arrow that silently makes it for them.
 
+<!-- reading-text:end -->
+
 ## Sources and rights
 
 Both pieces are original works by Curio Class, 2026. The museum editors and their proposals are fictional.
 
-- Aristotle, translated by F. G. Kenyon. [The Athenian Constitution, parts 42 and 43](https://classics.mit.edu/Aristotle/athenian_const.2.2.html). Section 42. The basis for the appeal, the five accusers and the two possible rulings, including the state?s sale of the unsuccessful applicant into slavery. checked: 2026-12-25
+- Aristotle, translated by F. G. Kenyon. [The Athenian Constitution, parts 42 and 43](https://classics.mit.edu/Aristotle/athenian_const.2.2.html). Section 42. The basis for the appeal, the five accusers and the two possible rulings, including the state’s sale of the unsuccessful applicant into slavery. checked: 2026-12-25
