@@ -163,3 +163,50 @@ from_day,to_day,what,where,minutes,error,note
 81,82,Discussion evidence,own,5,Z,"Minutes 11 to 15 for the Z group only. Compare the saved exchange with a new qualifying detail and record what changes and why separately. Keep the original for day 85. Others continue reading and logging. Coach at most one of C, S or Z per reader and give written cues for other misses."
 86,87,E86 retry,own,5,C M N G R,"For an unsuccessful correction use the first five reading minutes before membership conferences. On a different released line cite support, restore credit, test a link, verify meaning or choose a finding. Justify and check privately. Separate from civic repair."
 85,86,Pending digital verification,Supervised lab,5,N,"Separate school lab sitting after day 86 release for every pending writer. Five minutes each outside the lesson to test original publication, live links, citations, reciprocal comments and replies. Keep unavailable evidence unfinished."
+87,88,s04-X87,Warm-up,1,,Return privately with one written cue.
+87,88,Priority from E87,own,5,A B,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+88,89,s04-X88,Warm-up,1,,Return privately with one written cue.
+88,89,Priority from E88,own,5,B P,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+89,90,s04-X89,Warm-up,1,,Return privately with one written cue.
+89,90,Priority from E89,own,5,A B,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+90,91,s04-X90,Warm-up,1,,Return privately with one written cue.
+90,91,Priority from E90,own,5,Y C,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+91,92,s04-X91,Warm-up,1,,Return privately with one written cue.
+91,92,Priority from E91,own,5,D C,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+92,93,s04-X92,Warm-up,1,,Return privately with one written cue.
+92,93,Priority from E92,own,5,V C,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+93,94,s04-X93,Warm-up,1,,Return privately with one written cue.
+93,94,Priority from E93,own,5,E F,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+94,95,s04-X94,Warm-up,1,,Return privately with one written cue.
+94,95,Priority from E94,own,5,F E,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+95,96,s04-X95,Warm-up,1,,Return privately with one written cue.
+95,96,Priority from E95,own,5,B Q,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+96,97,s04-X96,Warm-up,1,,Return privately with one written cue.
+96,97,Priority from E96,own,5,C G,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+97,98,s04-X97,Warm-up,1,,Return privately with one written cue.
+97,98,Priority from E97,own,5,G H,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+98,99,s04-X98,Warm-up,1,,Return privately with one written cue.
+98,99,Priority from E98,own,5,J L,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+99,100,s04-X99,Warm-up,1,,Return privately with one written cue.
+99,100,Priority from E99,own,5,I C,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+100,101,s04-X100,Warm-up,1,,Return privately with one written cue.
+100,101,Priority from E100,own,5,H C,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+101,102,s04-X101,Warm-up,1,,Return privately with one written cue.
+101,102,Priority from E101,own,5,L J,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+102,103,s04-X102,Warm-up,1,,Return privately with one written cue.
+102,103,Priority from E102,own,5,M R,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+103,104,s04-X103,Warm-up,1,,Return privately with one written cue.
+103,104,Priority from E103,own,5,N Z P,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+104,108,s04-X104,Groups,1,,Return with individual media cue.
+108,109,s04-X108,reading,0,,Private folder pickup before the check. Take no assessment time.
+105,108,s04-A1 s04-A9,Groups,1,,Return component notes privately. Address one priority across records.
+106,108,s04-A2 s04-A3,Groups,1,,Return component notes privately. Address one priority across records.
+107,108,s04-A4 s04-A5 s04-A6 s04-A7 s04-A8 s04-A10 s04-A11 s04-A12 s04-A13 s04-A14 s04-A15 s04-A16 s04-A17 s04-A18 s04-A19 s04-A20 s04-A21 s04-A22,Groups,1,,Return component notes privately. Address one priority across records.
+87,88,feature note,Warm-up,1,,Return with written feedback before revision or reuse.
+91,92,story note,Warm-up,1,,Return with written feedback before revision or reuse.
+92,93,vote comparison,Warm-up,1,,Return with written feedback before revision or reuse.
+92,96,seminar record,Warm-up,1,,Return with written feedback before revision or reuse.
+96,99,short argument,Warm-up,1,,Return with written feedback before revision or reuse.
+100,101,first draft,Warm-up,1,,Return with written feedback before revision or reuse.
+101,102,completed draft,Warm-up,1,,Return with written feedback before revision or reuse.
+103,104,sentence record,Warm-up,1,,Return with written feedback before revision or reuse.

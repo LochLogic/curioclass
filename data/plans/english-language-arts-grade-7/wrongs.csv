@@ -610,3 +610,72 @@ s03-P86-4,Just tell residents about training.,,,C,An assertion replaces located 
 s03-P86-5,Choose by speeches because the writer mentions them first.,,,C,An assertion replaces located evidence.
 s03-P86-6,I want a council.,,,O,Facts are listed without explanatory organization.
 s03-P86-7,I liked hearing it better.,,,C,An assertion replaces located evidence.
+s04-X87,Debate.,,,A,A topic is given as the author's purpose.
+s04-X87,They disagreed.,,,B,The author's position is named without its contrast to another position.
+s04-X88,Choose by lot.,,,B,The author's position is named without its contrast to another position.
+s04-X88,The root gives the entire definition.,,,P,A root clue is treated as a complete definition.
+s04-X89,Training.,,,A,A topic is given as the author's purpose.
+s04-X89,Athens is great.,,,B,The author's position is named without its contrast to another position.
+s04-X90,"By lot, by lot, by lot.",,,Y,A single fragment is treated as several pieces of evidence.
+s04-X90,That is false.,,,C,An assertion replaces located evidence.
+s04-X91,History says ten.,,,D,Fiction is treated as historical evidence.
+s04-X91,It helps.,,,C,An assertion replaces located evidence.
+s04-X92,Athens is still great. Nothing else matters.,,,V,New information is ignored when a view is reconsidered.
+s04-X92,Some were excluded somehow.,,,C,An assertion replaces located evidence.
+s04-X93,Slow and quiet.,,,E,A technique is named without explaining its effect.
+s04-X93,I like the voice.,,,F,Preference replaces comparison of versions.
+s04-X94,Best shot.,,,F,Preference replaces comparison of versions.
+s04-X94,Cool close-up.,,,E,A technique is named without explaining its effect.
+s04-X95,Explain duties.,,,B,The author's position is named without its contrast to another position.
+s04-X95,The speaker cut the reason.,,,Q,Delivery changes are misreported as changes to words.
+s04-X96,The sources prove it somewhere.,,,C,An assertion replaces located evidence.
+s04-X96,The first sentence is the only claim.,,,G,An argument omits the opposing claim.
+s04-X97,"Drawing alone, no other proposal.",,,G,An argument omits the opposing claim.
+s04-X97,Mud proves training works.,,,H,Evidence does not support the stated reason.
+s04-X98,Although means the election causes wider access.,,,J,A connective misstates the logical relationship.
+s04-X98,The close needs a new construction plan.,,,L,A conclusion introduces an unsupported proposal.
+s04-X99,They used lots so we must.,,,I,Ancient precedent is treated as proof that a modern policy must work.
+s04-X99,My source says otherwise somewhere.,,,C,An assertion replaces located evidence.
+s04-X100,The door color proves everyone is ready.,,,H,Evidence does not support the stated reason.
+s04-X100,Pike agrees somewhere.,,,C,An assertion replaces located evidence.
+s04-X101,Rebuild every road.,,,L,A conclusion introduces an unsupported proposal.
+s04-X101,"Both benefits fail, so adopt it for those benefits.",,,J,A connective misstates the logical relationship.
+s04-X102,Change the typeface only.,,,M,Cosmetic change is treated as revision of meaning.
+s04-X102,Every resident could vote.,,,R,Residence is equated with assembly voting rights.
+s04-X103,"Reading the editorial, the proposal seemed fair.",,,N,An opening modifier lacks its intended actor as the sentence subject.
+s04-X103,The council will only train volunteers.,,,Z,A limiting modifier is placed beside the wrong word.
+s04-X103,Mono- alone defines monarchy.,,,P,A root clue is treated as a complete definition.
+s04-X104,Slow and loud.,,,E,A technique is named without explaining its effect.
+s04-X104,The speaker added a rule.,,,Q,Delivery changes are misreported as changes to words.
+s04-X108,The wind supports the drawing.,,,H,Evidence does not support the stated reason.
+s04-X108,Therefore plant trees.,,,L,A conclusion introduces an unsupported proposal.
+s04-X108,A whisper and louder speech.,,,E,A technique is named without explaining its effect.
+s04-A1,Both are about citizenship.,,,A,A topic is given as the author's purpose.
+s04-A1,B likes diagrams.,,,B,The author's position is named without its contrast to another position.
+s04-A1,Everyone agreed.,,,C,An assertion replaces located evidence.
+s04-A1,One fragment repeated three times.,,,Y,A single fragment is treated as several pieces of evidence.
+s04-A1,Any resident could enroll.,,,R,Residence is equated with assembly voting rights.
+s04-A2,The close-up is best.,,,F,Preference replaces comparison of versions.
+s04-A2,A pause and a wide shot.,,,E,A technique is named without explaining its effect.
+s04-A3,The speaker cut the draft label.,,,Q,Delivery changes are misreported as changes to words.
+s04-A3,I like the voice.,,,F,Preference replaces comparison of versions.
+s04-A4,No other method deserves mention.,,,G,An argument omits the opposing claim.
+s04-A5,Athens did it so we must.,,,I,Ancient precedent is treated as proof that a modern policy must work.
+s04-A5,Mud proves readiness.,,,H,Evidence does not support the stated reason.
+s04-A6,Because elections reveal promises they reveal nothing.,,,J,A connective misstates the logical relationship.
+s04-A7,Opponents are clueless.,,,K,Derision replaces formal style.
+s04-A8,Adopt a new tax never discussed.,,,L,A conclusion introduces an unsupported proposal.
+s04-A9,I repeated one line three times.,,,Y,A single fragment is treated as several pieces of evidence.
+s04-A10,Residence always sufficed.,,,R,Residence is equated with assembly voting rights.
+s04-A11,I finished it.,,,C,An assertion replaces located evidence.
+s04-A12,The speech proves the historical wording.,,,D,Fiction is treated as historical evidence.
+s04-A13,The root alone tells everything.,,,P,A root clue is treated as a complete definition.
+s04-A14,I changed typeface only.,,,M,Cosmetic change is treated as revision of meaning.
+s04-A15,I need no passage.,,,S,Discussion claims are made without preparation.
+s04-A16,We just talked.,,,T,Group discussion is treated as having no shared plan.
+s04-A17,What is for lunch?,,,U,A discussion question does not invite relevant elaboration.
+s04-A18,I ignore your evidence.,,,V,New information is ignored when a view is reconsidered.
+s04-A19,It is a clause.,,,W,A grammatical label replaces an explanation of function.
+s04-A20,I joined everything at random.,,,X,Sentence type is chosen without regard to the relationship among ideas.
+s04-A21,"Checking the schedule, a conflict appeared.",,,N,An opening modifier lacks its intended actor as the sentence subject.
+s04-A22,They combined both lists together.,,,O,Redundancy is treated as added precision.
