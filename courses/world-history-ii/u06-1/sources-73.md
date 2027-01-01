@@ -22,7 +22,7 @@ Britain and the US supported people choosing their government and hoped for peac
 English diplomatic statement, clauses 3 and 6. Public domain, summarized.
 
 **Parallel timeline | Chapter 13, shortened into two theaters**  
-Trace each change on the appropriate grid. For events beyond the frame use a margin arrow. Add the years to both lanes on one scale.
+Use the matching grid, with a margin arrow for events beyond the frame. First mark Poland in 1939, the French coast and an arrow toward Hawaii. Then plot the remaining changes on your own. Add the years to both lanes on one scale.
 
 | Year | Europe | Pacific and Asia |
 |---|---|---|

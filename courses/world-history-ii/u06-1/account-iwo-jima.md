@@ -11,7 +11,7 @@ Japanese forces fortified rough terrain. Marines cleared positions one by one.
 
 **Photograph, February 23.** Joe Rosenthal photographed men raising a US flag on Mount Suribachi.
 
-**Campaign record.** A US bomber landed March 4. The last attack began March 25. The battle ended March 26.
+**Campaign record.** A US bomber landed March 4. Japanese forces launched a final attack overnight from March 25 to 26. The battle ended March 26.
 
 What can the dated flag photograph establish? What does the campaign chronology show that the photograph cannot?
 
