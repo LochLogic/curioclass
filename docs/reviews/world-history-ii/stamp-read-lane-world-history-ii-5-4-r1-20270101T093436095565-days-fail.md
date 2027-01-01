@@ -16,9 +16,9 @@ I read Day 71 in full, its section and unit plans, the assessment sheets, keys, 
 
 **Data fixes for the lead:**
 
-- `materials.csv:210`, `Timeline and folder` — append `71` to `used_days` and specify the numbered folder, pencil and optional reflection notebook.
-- `materials.csv:196`, `P4 response fields` — add the advance tactile-copy provision to `note`.
-- `materials.csv:217`, `Component repair bank` — replace five 66-minute marking sessions with five 90-minute sessions for thirty sets, including freight, record verification and returns.
+- `materials.csv:210`, `Timeline and folder`: append `71` to `used_days` and specify the numbered folder, pencil and optional reflection notebook.
+- `materials.csv:196`, `P4 response fields`: add the advance tactile-copy provision to `note`.
+- `materials.csv:217`, `Component repair bank`: replace five 66-minute marking sessions with five 90-minute sessions for thirty sets, including freight, record verification and returns.
 
 **For the layer above:**
 

@@ -51,12 +51,12 @@ Counts: **6 FIRM, 1 SOFT**
 
 ### Data fixes for the lead
 
-- `items.csv`, `s07-X86i` — correct the average-density wording in `answer`, `steps` and `samples`.
-- `items.csv`, `s07-P83-9` — replace the generic pair with the two western longitudes above. Update the stem, answer, required steps and samples. Change its `wrongs.csv` example to identify the station at 32° W as earlier, retaining error P.
-- `items.csv`, `s07-P84-13` — use the Lake and Mill comparison above. Update the stem, answer, required steps and samples. Replace the corresponding `wrongs.csv` example with “Lake is four hours ahead of Mill,” retaining error G.
-- `items.csv`, `s07-P86-56` — replace only the noon branch with the fresh rotated case. Update its answer, required steps and samples. Add a matching error P example in `wrongs.csv` for identifying Oak as earlier. Retain the calendar branch and error M.
-- `sources.csv` — add `EU7lunar`, reference, [Portrait of Nevil Maskelyne (1732–1811)](https://www.rmg.co.uk/collections/objects/rmgc-object-379043), Royal Museums Greenwich, paraphrase only, day `86`, use `background`, status `checked: 2026-12-31`. Record the lunar-distance evidence in `why`.
-- `sources.csv` — extend `EU7time.days` to `83 85 86`.
+- `items.csv`, `s07-X86i`: correct the average-density wording in `answer`, `steps` and `samples`.
+- `items.csv`, `s07-P83-9`: replace the generic pair with the two western longitudes above. Update the stem, answer, required steps and samples. Change its `wrongs.csv` example to identify the station at 32° W as earlier, retaining error P.
+- `items.csv`, `s07-P84-13`: use the Lake and Mill comparison above. Update the stem, answer, required steps and samples. Replace the corresponding `wrongs.csv` example with “Lake is four hours ahead of Mill,” retaining error G.
+- `items.csv`, `s07-P86-56`: replace only the noon branch with the fresh rotated case. Update its answer, required steps and samples. Add a matching error P example in `wrongs.csv` for identifying Oak as earlier. Retain the calendar branch and error M.
+- `sources.csv`: add `EU7lunar`, reference, [Portrait of Nevil Maskelyne (1732–1811)](https://www.rmg.co.uk/collections/objects/rmgc-object-379043), Royal Museums Greenwich, paraphrase only, day `86`, use `background`, status `checked: 2026-12-31`. Record the lunar-distance evidence in `why`.
+- `sources.csv`: extend `EU7time.days` to `83 85 86`.
 
 ### For the layer above
 
@@ -64,9 +64,9 @@ Counts: **6 FIRM, 1 SOFT**
 
 ### For the layers below
 
-- `d083.md:39,55,125` — use the changed independent station pair for `s07-P83-9`.
-- `d084.md:39,79,115` — synchronize classroom and home directions with the revised Lake and Mill comparison.
-- `d086.md:63,130` — supply the fresh noon strip for the second test in both settings.
+- `d083.md:39,55,125`: use the changed independent station pair for `s07-P83-9`.
+- `d084.md:39,79,115`: synchronize classroom and home directions with the revised Lake and Mill comparison.
+- `d086.md:63,130`: supply the fresh noon strip for the second test in both settings.
 - No `d085.md` was present. The day 85 findings use the assessment pieces, section directions, record and item rows. Check the eventual day page against the corrected assessment arrangements.
 
 ### Checked / not checked

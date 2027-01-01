@@ -16,17 +16,17 @@ Counts: 4 FIRM, 2 SOFT.
 
 Data fixes for the lead:
 
-- `sources.csv` — add `U9-qeng`, kind `reference`, author `Ngoc Dung Tran`, date `2024`, title `The Role of Tonkin and Taiwan in the English East India Company’s East Asian Commercial Strategy in the Late Seventeenth Century`, citation `Asian and African Studies 33(1), pp. 112-113`, [source PDF](https://www.sav.sk/journals/uploads/0530104004_Dung_web.pdf#page=16), rights `CC BY. Original summary.`, difficulty `teacher summary`, why `English indirect trade and the Qing opening of coastal ports`, days `135`, use `teach`, status `checked: 2027-01-01`.
-- `source-map.csv:19` — change `etsu-03-japan` from day `133` to `135`. Replace the explanation about merging Japan into the map day with the actual decision to compare Japanese and Qing trade limits in the account set. Reconcile its base-text attribution with the original summaries actually used.
-- `ledger.csv:1353` — extend the invented cases entry to include the escort's departure record and the traveler's observation.
-- `materials.csv:306` — add the unit 1 Europe outline from `u01-1/readiness.md`, side 2, to the day 133 repair materials.
-- `handbacks.csv:338` — retain the five minutes and the E135/report cue. Replace “Unit scheduling pending” with the approved instructional slot once the scheduling decision is made.
+- `sources.csv`: add `U9-qeng`, kind `reference`, author `Ngoc Dung Tran`, date `2024`, title `The Role of Tonkin and Taiwan in the English East India Company’s East Asian Commercial Strategy in the Late Seventeenth Century`, citation `Asian and African Studies 33(1), pp. 112-113`, [source PDF](https://www.sav.sk/journals/uploads/0530104004_Dung_web.pdf#page=16), rights `CC BY. Original summary.`, difficulty `teacher summary`, why `English indirect trade and the Qing opening of coastal ports`, days `135`, use `teach`, status `checked: 2027-01-01`.
+- `source-map.csv:19`: change `etsu-03-japan` from day `133` to `135`. Replace the explanation about merging Japan into the map day with the actual decision to compare Japanese and Qing trade limits in the account set. Reconcile its base-text attribution with the original summaries actually used.
+- `ledger.csv:1353`: extend the invented cases entry to include the escort's departure record and the traveler's observation.
+- `materials.csv:306`: add the unit 1 Europe outline from `u01-1/readiness.md`, side 2, to the day 133 repair materials.
+- `handbacks.csv:338`: retain the five minutes and the E135/report cue. Replace “Unit scheduling pending” with the approved instructional slot once the scheduling decision is made.
 
 For the layer above:
 
 - `s09.md:83,94,148-150`, `frame.md:8` and `scope-and-sequence.md:187-190` need a decision on the additional five minutes before day 136. The unit supplies 100 minutes across days 135 and 136. The section requires 105. A 45-minute timetable supplies 90 before the existing protection of the assessment. The lead must allocate the extra instructional time or revise the higher-level schedule while retaining the assessment and feedback.
-- `s09.md:99` — strengthen the A2 Meets sample. Its microscopy sentence names compartments without explaining the changed description, while `u09-3.md:57` and `items.csv:1051` require that explanation. Replace it with “Magnification revealed repeating compartments where cork had appeared continuous to the unaided eye.”
-- `s09.md:33` — update the statement that the last unit 8 lesson and Tomorrow line do not exist. Day 125 now exists and supplies the handoff.
+- `s09.md:99`: strengthen the A2 Meets sample. Its microscopy sentence names compartments without explaining the changed description, while `u09-3.md:57` and `items.csv:1051` require that explanation. Replace it with “Magnification revealed repeating compartments where cork had appeared continuous to the unaided eye.”
+- `s09.md:33`: update the statement that the last unit 8 lesson and Tomorrow line do not exist. Day 125 now exists and supplies the handoff.
 
 For the layers below:
 
