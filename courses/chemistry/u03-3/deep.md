@@ -8,6 +8,11 @@ credit: ours
 
 # Coast sheet two
 
+<style>
+body.student .sketch.tall {height:1.35in}
+body.student p {margin:.05in 0}
+</style>
+
 Name ____________________   Date __________
 
 Invented for practice. Morning, afternoon and next morning temperatures in °C are 16, 19, 17 for water and 16, 29, 13 for ground. Surface light remaining is 45% at 4 m and 12% at 12 m.

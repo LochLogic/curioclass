@@ -10,46 +10,62 @@ credit: ours
 
 Name ____________________   Date __________
 
-Open only your assigned strip. Use the back for your explanation.
+<style>
+body.student h2 {margin:.08in 0 .02in; font-size:12pt}
+body.student p, body.student pre {margin:.04in 0; line-height:1.12}
+</style>
+
+Use the blank back. Open only your strip. Do the star task during visits.
 
 ## A
 
-Invented for practice. Mist forms above a drying quarry pool beside a bed of packed sand. Where could each material go next?
+[[s03-X41a]]
 
-___________________________
+★ [[s03-P41-3]]
 
 ## B
 
-Invented for practice. Two negative ends face across a gap above a diagram of a moving plate. What would you change in a drawing showing attraction and a fully liquid mantle?
+[[s03-X41b]]
 
-___________________________
+★ [[s03-P41-4]]
 
 ## C
 
-Invented for practice. A mineral crust shrinks under a drip while loose grit collects in a bend. A second crust stays intact. Explain the contrast and the grit.
+[[s03-X41c]]
 
-___________________________
+★ [[s03-P41-5]]
 
 ## D
 
-Invented for practice. A fixed box just fits the molecules in a liquid water model. Redraw the box and its contents for the same mass of ordinary ice.
+[[s03-X41d]]
 
-___________________________
+~~~
++-------+
+| o o o |  o = one water molecule
+| o o o |
++-------+
+~~~
+
+★ [[s03-P41-6]]
 
 ## E
 
-Invented for practice. A shallow tank warms at its dark bottom in sunlight and later warms the air in darkness. Explain one possible energy path.
+[[s03-X41e]]
 
-___________________________
+★ [[s03-P41-7]]
 
 ## F
 
-Invented for practice. Water enters a cold ledge and separately an already molten pocket. Which change could a shorter drain time in the pocket support under matched conditions?
+[[s03-X41f]]
 
-___________________________
+★ [[s03-P41-8]]
 
 ## G
 
-Invented for practice. A partner's single run changed both bed depth and pour height. The ruler shows whole centimeters. What evidence would you collect yourself instead?
+[[s03-X41g]]
 
-___________________________
+~~~
+cm  0---1---2---3---4---5---6
+~~~
+
+★ [[s03-P41-9]]
