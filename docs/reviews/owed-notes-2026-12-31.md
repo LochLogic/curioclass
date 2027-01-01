@@ -133,3 +133,9 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **Soft:** marking for days 83 to 85 totals 580 minutes before day 86.
 - **Reading:** day 84's two registered cold texts (414 words) sit outside the page cap and are held by their nine reading minutes, as in section 2.3.
 - **Not checked:** the CDC polio vaccines page (H2).
+- **Blind key read:** `s03-A15` and `s03-A8` have changed keys.
+- **Small, sections 3.2 and 3.4 (from the lane's key job, confirmed):** `s03-X64` and `u03-2.md` line 32 should ask for the year vaccination work began, the year the intensified program began and one campaign action. The E69 note in `e69.md` and `u03-2.md` line 54 nearly gives the medical entry; use "The diagram traced possible transmission from one sick person to a contact." `s03-X77`'s polio sample promises a line on testing that the polio lines do not have; use "I will use I6 to qualify our sentence about visible symptoms before planning on day 78."
+
+## Before biology 10.1 is published
+
+- The round 4 section report (`stamp-read-lane-biology-10-1-r4`) uses a first name in its last finding on cost. Change it to "Lemay".
