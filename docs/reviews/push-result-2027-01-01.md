@@ -5,8 +5,7 @@ weekly pool reached its 2 percent floor at 07:47 MST on 2027-01-01. It refills o
 
 ## Lessons
 
-- **Published:** 135 new lessons, from 6,384 to 6,519. Core lessons went from 4,952 to 5,087. (The last 29 are in pull
-  request 2311.)
+- **Published:** 138 new lessons, from 6,384 to 6,522. Core lessons went from 4,952 to 5,090.
 - **Two courses are complete:** Grade 6 math and Biology, 160 lessons each. Both passed their grade close.
 - **Blind key reads:** every published unit passes.
 - **Read and waiting for the rest of their unit:** 61 lessons (listed below). They publish when the unit is whole and its answer key
@@ -63,7 +62,6 @@ Codex ran out partway through its own checks on these. They go on when the pool 
 | Civics 7.6 | 115 to 119 | fix round 1 |
 | Grade 7 math 4.2 | 51 to 54 | fix round 1 |
 | Grade 7 math 4.3 | 55 to 58 | no content check yet |
-| Chemistry course check | 54 to 56 | lanes do not read check days; Claude's first read is under way |
 | US History I 9.1 | 140 to 143 | no content check yet |
 
 US History I day 146 had its final read and failed on one point: the unit plan asks for the Navy's history page on the Maine, which

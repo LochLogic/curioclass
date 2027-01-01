@@ -18,7 +18,7 @@ itself. What the push did, what it cost and every section that waits: [reviews/p
 When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/lead-tools/RUN-CARD.md) has the steps. Core subjects only
 (Lemay, 2026-12-31), until Lemay opens something else.
 
-**Written so far:** 6,519 of 17,047 lessons (38 percent); 5,087 of them in the four core subjects. 44 courses are fully
+**Written so far:** 6,522 of 17,047 lessons (38 percent); 5,090 of them in the four core subjects. 44 courses are fully
 written and read by lesson; Grade 6 math and Biology joined them in this push. Live counts are on curioclass.org/ops, not here.
 
 | Part written | Published | Next |
@@ -31,7 +31,7 @@ written and read by lesson; Grade 6 math and Biology joined them in this push. L
 | World Geography II | 101 of 160 | unit 9; its data is in, day 101 is the first to write |
 | ELA 7 | 86 of 160 | section 4.5, then the unit 4 key read |
 | World History II | 72 of 160 | section 6.1, then the unit 6 key read |
-| Chemistry | 53 of 160 | the course check on days 54 to 56, then unit 5 |
+| Chemistry | 56 of 160 | unit 5; days 57 and 58 hand back c1-X56 and the readiness answers |
 | Math 7 | 46 of 160 | sections 4.2 and 4.3, then the rest of unit 4 |
 | PE 3 to 5, library 5 | 22 of 240, 27 of 30 | 2.1 second look; days 28 to 30 |
 | ELD 3 to 5 | 21 days | section 1.1 is written; day 22 opens unit 2 and hands back X21 |
