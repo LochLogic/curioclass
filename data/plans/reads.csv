@@ -1681,7 +1681,6 @@ social-and-emotional-learning-grades-k-to-2,11,key,2026-12-28,pass,yes,docs/revi
 library-and-research-skills-grade-4,C,key,2026-12-28,pass,yes,docs/reviews/library-and-research-skills-grade-4/key-read-uC-20261228-b.md,library-and-research-skills-grade-4-uc-20261228-1,
 computer-science-grade-3,4,key,2026-12-28,pass,yes,docs/reviews/computer-science-grade-3/key-read-u4-20261228-b.md,computer-science-grade-3-u04-20261228-1,
 biology,6,key,2026-12-28,pass,yes,docs/reviews/biology/key-read-u6-20261228-b.md,biology-u06-20261228-1,
-physical-education-grades-k-to-2,22,key,2026-12-28,incomplete,yes,docs/reviews/physical-education-grades-k-to-2/answer-key-physical-education-grades-k-to-2-u22-2026-12-25.md,physical-education-grades-k-to-2-u22-20261228-1,Days 238 and 239 each require at least 36 minutes 15 seconds for the scheduled assessment and are explicitly on hold in the 30-minute plan.; not solved: s22-X240-1
 civics-government-and-civic-life,4,key,2026-12-28,pass,yes,docs/reviews/civics-government-and-civic-life/answer-key-civics-government-and-civic-life-u04-2026-12-25.md,civics-government-and-civic-life-u04-20261228-1,
 physical-education-grades-k-to-2,C,key,2026-12-28,fail,yes,docs/reviews/physical-education-grades-k-to-2/answer-key-physical-education-grades-k-to-2-uC-2026-12-25.md,physical-education-grades-k-to-2-uc-20261228-1,"not settled: sC-E124-1; not solved: sC-E226-8, sC-E227-8, sC-X125, sC-X150, sC-X203, sC-X228, sC-X45, sC-X70"
 chemistry,1,key,2026-12-29,fail,partial,docs/reviews/chemistry/answer-key-chemistry-u01-2026-12-25.md,chemistry-u01-20261229-1,"not settled: s01-X16a, s01-X16c, s01-X16f; answer seen before reveal: s01-E6, s01-X16f"
@@ -1959,3 +1958,34 @@ us-history-i,6,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-u6-202
 us-history-i,8,key,2027-01-01,incomplete,yes,docs/reviews/us-history-i/answer-key-us-history-i-u08-2026-12-25.md,us-history-i-u08-20270101-1,"not solved: s08-E7, s08-E8, s08-X130"
 us-history-i,8,key,2027-01-01,incomplete,yes,docs/reviews/us-history-i/key-read-u8-20270101-a.md,us-history-i-u08-20270101-1,
 us-history-i,8,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-u8-20270101-b.md,us-history-i-u08-20270101-2,
+math-grade-6,8,key,2027-01-01,fail,yes,docs/reviews/math-grade-6/answer-key-math-grade-6-u08-2026-12-25.md,math-grade-6-u08-20270101-1,"not settled: s08-X157b, s08-X157e, s08-X157f"
+math-grade-6,8,key,2027-01-01,fail,yes,docs/reviews/math-grade-6/key-read-u8-20270101-a.md,math-grade-6-u08-20270101-2,not settled: s08-X146
+math-grade-6,8,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-6/key-read-u8-20270101-b.md,math-grade-6-u08-20270101-1,
+math-grade-6,8,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/key-read-u8-20270101-c.md,math-grade-6-u08-20270101-3,
+math-grade-6,C,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/answer-key-math-grade-6-uC-2026-12-25.md,math-grade-6-uc-20270101-1,
+chemistry,3,key,2027-01-01,fail,partial,docs/reviews/chemistry/key-read-u3-20270101-a.md,chemistry-u03-20270101-1,"The scoring note for day 40 task s03-T2a requires scattering, which its question does not ask for, so a right answer is marked incomplete.; not settled: s03-X34; answer seen before reveal: s03-R1, s03-R2"
+chemistry,3,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-u3-20270101-b.md,chemistry-u03-20270101-2,"The printed coast sheet (u03-3/coast.md) lacks the sentence Show how water faces each ion, which the s03-T1a scoring note requires."
+chemistry,3,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-settle-u3-20270101-a.md,chemistry-u03-20270101-2,
+us-history-i,6,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-u6-20270101-a.md,us-history-i-u06-20270101-1,
+math-grade-6,8,key,2027-01-01,fail,yes,docs/reviews/math-grade-6/key-read-u8-20270101-a.md,math-grade-6-u08-20270101-2,not settled: s08-X146
+math-grade-6,8,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-6/key-read-u8-20270101-b.md,math-grade-6-u08-20270101-1,
+math-grade-6,8,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/key-read-u8-20270101-c.md,math-grade-6-u08-20270101-3,
+world-history-i,9,key,2027-01-01,incomplete,yes,docs/reviews/world-history-i/key-read-u9-20270101-b.md,world-history-i-u09-20270101-2,
+world-history-i,9,key,2027-01-01,pass,yes,docs/reviews/world-history-i/key-read-u9-20270101-a.md,world-history-i-u09-20270101-1,
+civics-government-and-civic-life,6,key,2027-01-01,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-u6-20270101-a.md,civics-government-and-civic-life-u06-20270101-1,
+civics-government-and-civic-life,C,key,2027-01-01,fail,yes,docs/reviews/civics-government-and-civic-life/key-read-uC-20270101-a.md,civics-government-and-civic-life-uc-20270101-1,"not settled: sC-E96-3, sC-X98"
+civics-government-and-civic-life,C,key,2027-01-01,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-uC-20270101-b.md,civics-government-and-civic-life-uc-20270101-2,
+civics-government-and-civic-life,C,key,2027-01-01,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-uC-20270101-c.md,civics-government-and-civic-life-uc-20270101-3,
+world-history-ii,5,key,2026-12-31,fail,yes,docs/reviews/world-history-ii/answer-key-world-history-ii-u05-2026-12-25.md,world-history-ii-u05-20261231-1,"Confirm the separate E70 return before the sitting and the E72 return before mapping as required by the section opener.; not settled: s05-E1a, s05-E3b; not solved: s05-X69"
+world-history-ii,5,key,2027-01-01,incomplete,yes,docs/reviews/world-history-ii/key-read-u5-20270101-a.md,world-history-ii-u05-20270101-1,
+world-history-ii,5,key,2027-01-01,pass,yes,docs/reviews/world-history-ii/key-read-u5-20270101-b.md,world-history-ii-u05-20270101-2,
+world-geography-and-ancient-civilizations-ii,7,key,2026-12-31,fail,partial,docs/reviews/world-geography-and-ancient-civilizations-ii/answer-key-world-geography-and-ancient-civilizations-ii-u07-2026-12-25.md,world-geography-and-ancient-civilizations-ii-u07-20261231-1,"not settled: s07-E1d, s07-E2f, s07-X86g, s07-X86i; answer seen before reveal: s07-E1d"
+world-geography-and-ancient-civilizations-ii,7,key,2027-01-01,fail,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u7-20270101-a.md,world-geography-and-ancient-civilizations-ii-u07-20270101-1,not settled: s07-E5
+world-geography-and-ancient-civilizations-ii,7,key,2027-01-01,fail,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u7-20270101-b.md,world-geography-and-ancient-civilizations-ii-u07-20270101-2,not settled: s07-E5
+world-geography-and-ancient-civilizations-ii,7,key,2027-01-01,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u7-20270101-c.md,world-geography-and-ancient-civilizations-ii-u07-20270101-3,
+world-geography-and-ancient-civilizations-ii,7,key,2027-01-01,incomplete,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u7-20270101-d.md,world-geography-and-ancient-civilizations-ii-u07-20270101-2,
+world-geography-and-ancient-civilizations-ii,7,key,2027-01-01,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u7-20270101-e.md,world-geography-and-ancient-civilizations-ii-u07-20270101-1,
+biology,10,key,2027-01-01,incomplete,yes,docs/reviews/biology/key-read-u10-20270101-a.md,biology-u10-20270101-1,
+biology,10,key,2027-01-01,pass,yes,docs/reviews/biology/key-read-u10-20270101-b.md,biology-u10-20270101-2,
+world-geography-and-ancient-civilizations-ii,7,key,2027-01-01,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u7-20270101-f.md,world-geography-and-ancient-civilizations-ii-u07-20270101-3,
+math-grade-6,2,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/key-read-u2-20270101-a.md,math-grade-6-u02-20270101-1,
