@@ -16,11 +16,11 @@ The original and split agree at 73 and 81. The depleted test gives two zeros. Cu
 
 ## Day 147
 
-Baseline gives 73 and 81. Speed gives 75 and 83 at 31 credits and eight hours. Gear gives 76 and 84 at 39 credits and six hours. Access stays safe. Only speed passes at 37 credits. At 40 both pass and gear leads. Traffic also fell in the separate season. To isolate traffic, vary it at fixed speed, gear and duration under otherwise matched conditions.
+Baseline gives 73 and 81. Speed gives 75 and 83 at 31 credits and eight hours. Gear gives 76 and 84 at 39 credits and six hours. Access stays safe. Baseline and speed pass at 37 credits, so speed is the only eligible protection. At 40 all three pass and gear leads. Traffic also fell in the separate season. To isolate traffic, vary it at fixed speed, gear and duration under otherwise matched conditions.
 
 ### Longer trial only
 
-Gear recovery takes two additional hours. Two more deaths leave 74 survivors and 82 next for gear. Speed now leads. Only speed still passes at 37.
+Gear recovery takes two additional hours. Two more deaths leave 74 survivors and 82 next for gear. Speed now leads. Speed is still the only eligible protection at 37.
 
 ## Day 148
 
