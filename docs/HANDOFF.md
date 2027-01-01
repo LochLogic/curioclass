@@ -113,7 +113,7 @@ spent, account settings.
    goal of 1.0.
 3. **Finish the nearly finished side courses** (after the core run, on Lemay's word): SEL and ELD K to 2, library 5, then their
    whole-plan reads and course finishes (COURSE-RUN.md, stage 7).
-4. **Up through the grades,** lowest first: math 6 and 7, ELA 7, then the high school courses as their gates open.
+4. **Up through the grades,** lowest first: math 7, ELA 7, then the high school courses as their gates open.
 5. **Whole-plan reads** for the other finished courses.
 6. **Tools:** the study is in [pipeline/shared/tools-study-2026-12/STUDY.md](pipeline/shared/tools-study-2026-12/STUDY.md);
    its design question is on the Desk and nothing is built until it is answered.
@@ -191,7 +191,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
   signed work is lost. Main reaches the lanes only through the lead branch.
 - **After a question is added to a day in a closed grade,** renew that day's mark.
 
-- 120 rows in data/plans/course-list.csv: 117 active courses, 2 world languages shelved, 1 folded into Economics; 58 in the four core subjects (52 flagged core plus 6
+- 151 rows in data/plans/course-list.csv: 148 active courses, 2 world languages shelved, 1 folded into Economics; 58 in the four core subjects (52 flagged core plus 6
   electives), and 8 health and PE courses flagged core, so 60 flagged core in all. World languages stay in the course counts as a reminder. Every course is finished to the adoption bar;
   never call that unrealistic.
 - The blind rule: writers and first readers never open a subject's earlier planning (each brief lists the paths),

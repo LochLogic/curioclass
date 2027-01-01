@@ -68,12 +68,12 @@ align up (AGENTS.md).
 | Subject | Done | Next |
 |---|---|---|
 | Social studies | Days K to 5 and World Geography I; part of World Geography II, civics, World History I and II, US History I | Finish the five part-written courses |
-| Science | Days K to 7; grade 8 but for one day; part of biology and chemistry | Grade 8 day 122; biology, chemistry; K to 3 to live (picture art, the owner's word) |
+| Science | Days K to 8 and biology; part of chemistry | Chemistry; K to 3 to live (picture art, the owner's word) |
 | ELA | Days K to 6; part of grade 7 | Grade 7, which opens grade 8 and then 9 and 10 |
-| Math | Days K to 5; part of grades 6 and 7 | Grade 6 units 6 to 8, which open grades 7 and 8 and algebra I |
+| Math | Days K to 6; part of grade 7 | Grade 7, then grade 8 and algebra I as their gates open |
 | Core electives | Unit plans | Sections, after the core courses they build on |
-| Arts and Music | The new program: 51 courses approved 2026-12-29; progressions and frames | Scopes, then unit plans, lowest grades first |
-| CS, health, PE, library, SEL, ELD, career | Days: CS K to 3, library K to 4, PE K to 2, career 6 to 12; nearly done: health K to 2; part: SEL and ELD K to 2, CS 4, library 5 | Finish the part-written courses, then the next grade band |
+| Arts and Music | The new program: 51 courses approved 2026-12-29; progressions, frames, and scopes for K to 5 | Unit plans, lowest grades first, and the later scopes |
+| CS, health, PE, library, SEL, ELD, career | Days: CS K to 3, library K to 4, PE K to 2, health K to 2, career 6 to 12; part: SEL and ELD K to 2, ELD, PE and health 3 to 5, CS 4, library 5 | Finish the part-written courses, then the next grade band |
 
 ## The layers
 
