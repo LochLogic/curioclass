@@ -281,7 +281,7 @@ s02-P31-2,24 and 32,,,H,"Drops the units. For a claim that settings may change, 
 s02-P31-3,"P is (60,10).",,,G,Exchanges the axes.
 s02-P31-4,Less water proves the room is clean.,,,x,Infers an outcome without evidence.
 s02-P31-5,It must still reach 60 liters.,,,F,Extends the rule past a change.
-s02-P31-6,28 m,17+11,28,A,"Adds the rate. If equal length alone is accepted, note separately the missing width, starting soil or common outcome test."
+s02-P31-6,"L = c + 11, so the path is 28 m.",17+11,28,A,"Adds the rate. If equal length alone is accepted, note separately the missing width, starting soil or common outcome test."
 s02-P31-7,Water totals alone settle it.,,,x,Look for a condition linking the work or results.
 s02-P31-8,Run both for four minutes.,,,x,Matches times instead of totals.
 s02-P32-1,65 cm and 19 cm,,,J,Changes one side only.
