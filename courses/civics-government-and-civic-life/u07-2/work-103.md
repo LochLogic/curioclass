@@ -19,11 +19,11 @@ US Census Bureau, Geography Division, *American Indians and Alaska Natives: 2000
 
 **Constitution, Articles III and IV.** The General Council elects seven officers from its members by secret ballot. Together those officers form the Tribal Council.
 
-**Tribal Council page.** Enrolled members ages 18 and older form the General Council. They elect a seven-member Tribal Council.
+**Tribal Council page.** Enrolled members ages 18 and older form the General Council. The elected seven-member Tribal Council comes from that group.
 
 **Independent reading, Tribal Council page.** The seven members conduct the Tribe’s everyday business.
 
-The Puyallup Tribe lists education services. The Squaxin Island Tribe reports meetings open to enrolled members at least twice monthly.
+The Puyallup Tribe lists education programs. The Squaxin Island Tribe opens council meetings to enrolled members at least twice monthly.
 
 Notebook log | Maker | Date | Audience | Purpose
 

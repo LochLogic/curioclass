@@ -19,10 +19,10 @@ Both accounts below were checked December 25, 2026. Their publication dates are 
 
 **Notebook columns.** Source | Date | Terms | Communication | Choice. Use one row each for the treaty, unit account and Puyallup history.
 
-[[s07-P104-5]]
+After correcting dates, start the Article 3 paragraph and separate cooperation entry. Then finish the comparison.
 
 Adapted from Since Time Immemorial, middle school unit 1C, CC BY 4.0. The content is the tribes'.
 
-**Repair, invented for practice.** State legislature, section 8. Towns may adopt charters to operate public markets. **Town notice.** We adopted our market charter under section 8.
+**Repair. Keep covered until minute five.** Invented for practice. State legislature, section 8. Towns may adopt charters to operate public markets. **Town notice.** We adopted our market charter under section 8.
 
-Trace both the charter and the Nisqually election rule back to their sources. What does the Tribe’s constitution organize?
+Use the repair question on the student page. What does the Tribe’s constitution organize?
