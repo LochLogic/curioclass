@@ -13,27 +13,21 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 
 **On cue.** Invented except the calendar.
 
-**D** Same lens, same spot. Which causes fit?
+**D** Same lens, same spot. Which causes fit? **O** Loan list, 1627. Mira borrowed a manual. What follows about access and use?
 
-**O** Loan list, 1627. Mira borrowed a manual. What follows about access and use?
-
-**P** Moon plans. A centers on Earth, one circle. B centers on Earth, two circles. What stayed and changed?
-
-**E** Who helped the 1276 calendar project? How? Give dated credit.
+**P** Moon plans. A centers on Earth, one circle. B centers on Earth, two circles. What stayed and changed? **E** Whose work made the 1276 calendar project possible? How? Give dated credit.
 
 **Second cue only.**
 
-**D** Explain a streak two ways.
+**D** Explain a streak two ways. **O** Shelf list, 1631. Another manual in hall. Assess Mira’s access and use.
 
-**O** Shelf list, 1631. Another manual in hall. Assess Mira’s access and use.
-
-**P** Mars rules for adjusting a table value. A centers on Earth, adding 4°. B centers on Earth, subtracting 4°. What stayed and changed?
-
-**E** In 1624 a workshop assistant ground telescope lenses. Explain the help in a dated credit.
+**P** Mars rules for adjusting a table value. A centers on Earth, adding 4°. B centers on Earth, subtracting 4°. What stayed and changed? **E** In 1624 a workshop assistant ground telescope lenses. Explain the help in a dated credit.
 
 **Galileo.** Hearing of a Dutch spectacle maker’s spyglass, Galileo built his own telescope. He saw Venus’s lit portion change and considered Copernicus’s proposal. How could a maker and another observer check the report?
 
 Museo Galileo and *Astronomy* §2.4, paraphrased.
+
+**The trial.** In 1616 Church officials in Rome suspended Copernicus’s book. In 1633 the Roman Inquisition, a Church court, convicted Galileo for supporting the Sun-centered idea. It made him renounce it and held him under house arrest until he died. (Stanford Encyclopedia of Philosophy, paraphrased.)
 
 ____________________________________________
 
