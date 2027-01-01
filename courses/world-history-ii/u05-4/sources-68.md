@@ -9,6 +9,14 @@ credit: Curio Class summaries and credits on sheet
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
+**Three routes to wider war | Curio Class, 2026. Regional outlines from this account and the next two chronologies.**
+
+| Africa and Spain | East Asia | Central Europe |
+|---|---|---|
+| 1935 Ethiopia invasion → 1936 Spanish rebellion | 1931 Manchuria occupation → 1937 wider war in China | 1936 Rhineland remilitarization → 1939 invasion of Poland |
+
+Arrows show sequence only.
+
 **Ethiopia | Curio Class, 2026. How sanctions worked. Summary from the UN membership register and Cristiano Ristuccia’s sanctions study, both undated.**
 
 Ethiopia joined the League of Nations in 1923. Collective security depended on members acting together against aggression. Italy invaded Ethiopia in 1935. Ethiopian forces resisted. Members imposed economic penalties but omitted oil. Italy completed its conquest.

@@ -7,48 +7,53 @@ credit: ours
 ---
 # Teacher key | Component repair bank
 
-Keep this copy with the marking record. In each of four hour blocks score seven or eight sets at eight minutes each, carrying the half set across the break. Allow six minutes per set for component marks including freight, two to write cues on the numbered return. Log actual time. Give one priority and a brief next move beside each other zero. Copy the two alternatives and the fresh test, without the key, for the priority and one secondary application. Use the student's own evidence for the first test. For a blank supply a dated fact from the item key without assigning an error. If all secure, give a rival reading and a changed test. Vary which alternative comes first.
+Keep this key and the individual evidence record private. Before the unit, make the reusable Choose and test cards. Copy both pages single-sided thirty times (six minutes), cut on the grid in aligned stacks (ten minutes) and file the 35 piles in number order (nine minutes). Without a copier obtain the same reusable set with the assessment packets in advance. Keep the kit between classes. Each number matches the card beside its item below.
 
-On day 72 choose Russia, economics, regimes or aggression by item. Copy only the middle column. Use the last column privately to check rechecks. Use the second cue with another record or one changed fact during the last seven solo minutes. All hypothetical changes are invented.
+Mark in four one-hour blocks between days 71 and 72, resuming the split set after each odd block. Log actual time. Allow six minutes per set including freight. Allow twenty seconds per row for seventeen rows including marks and twenty seconds to check the record. Enter each 0 or 1 once. Circle the corresponding gap on the student work as you score. The written group moves on the day 72 page apply to every circle. Record a letter only for an expressed misconception. If a writer equates deposits with shares, assign 25m in either slot independently of 25. Omission alone never triggers 25m.
+
+Allow two more minutes per return. Take thirty seconds to write the priority number, secondary number if needed, group and fresh record letters on the return. Use A for sequence, F for commemoration, B for financing, E for deposits, C for regimes and D for enforcement. Take thirty to pull and tuck those cards separately into the numbered return, second face down. Use forty seconds for up to ten words of individual evidence, then twenty to check and file. On a blank point to a dated observation from the packet or supply one from the history without solving the card. Do not copy answers. For other gaps leave the circles and group moves for later use.
+
+Use Russia for 1, economics for 2, regimes for 3 and aggression for 4. For repeated leader or economist gaps identify one subject per attempt. When two gaps share a card, use it once. For a second application without another route change a fact. For a secure return assign a rival reading on one card and change an observation. Have writers check their evidence before opening the second card in the final seven solo minutes. All hypothetical changes are invented.
 
 | Item and move | Alternatives and fresh test | Check |
 |---|---|---|
-| 1a governments A | [[s05-P72bank16]] | Provisional Government. |
-| 1a causes AB | [[s05-P72bank17]] | The cause would come later. |
-| 1b formation I | [[s05-P72bank18]] | Before 1922. |
-| 1b continuity B | [[s05-P72bank19]] | Cultural latitude cannot show political competition. |
-| 1b succession J | [[s05-P72bank20]] | Invoke his legacy while appointments and alliances decide power. |
-| 2 cause K | [[s05-P72bank21]] | Lost orders reduce work. |
-| 2 limit T | [[s05-P72bank22]] | Mill workers. |
-| 2a output L | [[s05-P72bank23]] | Less production threatens jobs. |
-| 2b chronology C | [[s05-P72bank24]] | German prices rose. |
-| 2b loss AD | [[s05-P72bank25]] | A final short payment compounds lost wages. |
-| 2c hardship AE | [[s05-P72bank26]] | Participation says nothing about job totals. |
-| 2c institutions N | [[s05-P72bank27]] | Only the latter requires legislative agreement. |
-| 2d and freight D | [[s05-P72bank28]] | Keynes boosts demand. Mises lets mistaken investments adjust. Hayek warns against further credit distortions. Friedman and Schwartz prevent monetary contraction. |
-| 2d dates S | [[s05-P72bank29]] | Publication came later. |
-| 2d Britain AI | [[s05-P72bank30]] | Rates and public spending differ. |
+| 16 · 1a governments A | [[s05-P72bank16]] | Provisional Government. |
+| 17 · 1a causes AB | [[s05-P72bank17]] | The cause would come later. |
+| 18 · 1b formation I | [[s05-P72bank18]] | Before 1922. |
+| 19 · 1b continuity B | [[s05-P72bank19]] | Cultural latitude cannot show political competition. |
+| 20 · 1b succession J | [[s05-P72bank20]] | Appointments built support and shifting alliances isolated rivals. The city name let leaders claim Lenin’s legacy. |
+| 21 · 2 cause K | [[s05-P72bank21]] | Lost orders reduce work. |
+| 22 · 2 limit T | [[s05-P72bank22]] | Mill workers. |
+| 23 · 2a output L | [[s05-P72bank23]] | Less production threatens jobs. |
+| 24 · 2b chronology C | [[s05-P72bank24]] | German prices rose. |
+| 25 · 2b loss AD | [[s05-P72bank25]] | A final short payment compounds lost wages. |
+| 25m · 2b ownership M | [[s05-P72bank25m]] | The bank owed repayment. The unpaid debt cost the saver money without any shares. |
+| 26 · 2c hardship AE | [[s05-P72bank26]] | Participation says nothing about job totals. |
+| 27 · 2c institutions N | [[s05-P72bank27]] | Only the latter requires legislative agreement. |
+| 28 · 2d and freight D | [[s05-P72bank28]] | Keynes boosts demand. Mises lets mistaken investments adjust. Hayek warns against further credit distortions. Friedman and Schwartz prevent monetary contraction. |
+| 29 · 2d dates S | [[s05-P72bank29]] | Publication came later. |
+| 30 · 2d Britain AI | [[s05-P72bank30]] | Rates and public spending differ. |
 
 <div style="break-before:page"></div>
 
 | Item and move | Alternatives and fresh test | Check |
 |---|---|---|
-| 3a ideology F | [[s05-P72bank36]] | Soviet class aims differ from fascist nationalism. |
-| 3a control O | [[s05-P72bank37]] | Disagreement. |
-| 3b rise E | [[s05-P72bank38]] | King in 1922, Stalin’s party allies by 1928, German elites in 1933. |
-| 3b repression P | [[s05-P72bank39]] | Accept Blackshirt violence, Soviet purges or Nazi censorship as appropriate. |
-| 3b persecution P | [[s05-P72bank40]] | Italian or German laws excluded Jews. Soviet coercion devastated Kazakh herders. |
-| 4 critique G | [[s05-P72bank41]] | Need a record of conduct. |
-| 4 failures AG | [[s05-P72bank42]] | Scope versus enforcement. |
-| 4 responses Q | [[s05-P72bank43]] | Britain moved to war. |
-| 4a agency Y | [[s05-P72bank44]] | It challenges the attack. |
-| 4a limits Z | [[s05-P72bank45]] | Oil escaped sanctions. |
-| 4b conflict AG | [[s05-P72bank46]] | Republic aided during 1936 to 1939. |
-| 4b enforcement Z | [[s05-P72bank47]] | Aid would contradict restraint. |
-| 4c sequence AH | [[s05-P72bank48]] | Manchurian occupation in 1931. |
-| 4c control AA | [[s05-P72bank49]] | Outside force can constrain decisions. |
-| 4c evidence H | [[s05-P72bank50]] | Visual evidence with limits of place. |
-| 4c response Q | [[s05-P72bank51]] | Objections differ from trade measures. |
-| 4d expansion AG | [[s05-P72bank52]] | Occupation broke the assurance. |
-| 4d pact AF | [[s05-P72bank53]] | Immediate Soviet opposition. |
-| 4d responses Q | [[s05-P72bank54]] | Britain declared war. US aid could grow during neutrality. |
+| 36 · 3a ideology F | [[s05-P72bank36]] | Soviet class aims differ from fascist nationalism. |
+| 37 · 3a control O | [[s05-P72bank37]] | Disagreement. |
+| 38 · 3b rise E | [[s05-P72bank38]] | King in 1922, Stalin’s party allies by 1928, German elites in 1933. |
+| 39 · 3b repression P | [[s05-P72bank39]] | Accept Blackshirt violence, Soviet purges or Nazi censorship as appropriate. |
+| 40 · 3b persecution P | [[s05-P72bank40]] | Italian or German laws excluded Jews. Soviet coercion devastated Kazakh herders. |
+| 41 · 4 critique G | [[s05-P72bank41]] | Need a record of conduct. |
+| 42 · 4 failures AG | [[s05-P72bank42]] | Oil escaped the sanctions. Arms reached combatants despite non-intervention. |
+| 43 · 4 responses Q | [[s05-P72bank43]] | Britain moved to war. |
+| 44 · 4a agency Y | [[s05-P72bank44]] | It challenges the attack. |
+| 45 · 4a limits Z | [[s05-P72bank45]] | Oil escaped sanctions. |
+| 46 · 4b conflict AG | [[s05-P72bank46]] | Both sides received aid. Mexico backed the Republic after the 1936 rebellion and before Franco won in 1939. |
+| 47 · 4b enforcement Z | [[s05-P72bank47]] | Aid would contradict restraint. |
+| 48 · 4c sequence AH | [[s05-P72bank48]] | Manchurian occupation in 1931. |
+| 49 · 4c control AA | [[s05-P72bank49]] | Outside force can constrain decisions. |
+| 50 · 4c evidence H | [[s05-P72bank50]] | Visual evidence with limits of place. |
+| 51 · 4c response Q | [[s05-P72bank51]] | Objections differ from trade measures. |
+| 52 · 4d expansion AG | [[s05-P72bank52]] | Occupation broke the assurance. |
+| 53 · 4d pact AF | [[s05-P72bank53]] | Immediate Soviet opposition. |
+| 54 · 4d responses Q | [[s05-P72bank54]] | Britain declared war. US aid could grow during neutrality. |

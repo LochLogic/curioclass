@@ -34,13 +34,13 @@ credit: Curio Class with Natural Earth coastlines
 
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:58px"></span><span style="border:1px solid #555;box-sizing:border-box;height:58px"></span><span style="border:1px solid #555;box-sizing:border-box;height:58px"></span><span style="border:1px solid #555;box-sizing:border-box;height:58px"></span></div>
 
-**4a** Explain Ethiopia’s action and protection gap using P5 and sanctions.
+**4a** Identify Ethiopia’s invader/year, membership, response. Explain failed protection using P5 and sanctions.
 
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:62px"></span><span style="border:1px solid #555;box-sizing:border-box;height:62px"></span></div>
 
-**4b** Date Spain’s conflict. Link both sides’ aid to enforcement.
+**4b** Date Spain’s events. Test enforcement using two foreign backers/side.
 
-<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:67px">Rebellion</span><span style="border:1px solid #555;box-sizing:border-box;height:67px">Franco’s victory</span><span style="border:1px solid #555;box-sizing:border-box;height:67px"></span><span style="border:1px solid #555;box-sizing:border-box;height:67px"></span><span style="border:1px solid #555;box-sizing:border-box;height:67px"></span></div>
 
 **4c** Explain dated Asian control, civilian harm, corroboration against denial, witness limits and responses.
 
@@ -48,19 +48,19 @@ credit: Curio Class with Natural Earth coastlines
 
 <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:52px"></span><span style="border:1px solid #555;box-sizing:border-box;height:52px"></span><span style="border:1px solid #555;box-sizing:border-box;height:52px"></span><span style="border:1px solid #555;box-sizing:border-box;height:52px"></span><span style="border:1px solid #555;box-sizing:border-box;height:52px"></span></div>
 
-**4d** Date expansion. Link the pact to both invasions of Poland. Explain British and US policy shifts.
+**4d** Explain Munich’s pledge/breach, Britain’s Polish commitment, policy shifts, pact links to both invasions.
 
-<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr"><b></b><b>Date/action</b><b>Britain</b><b>US</b></div>
+<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr"><b></b><b>Date/action<br>Month/year from 1938</b><b>Britain</b><b>US</b></div>
 
-<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:45px">Rhineland</span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span></div>
+<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:45px">Rhineland</span><span style="border:1px solid #555;box-sizing:border-box;height:45px">____</span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span></div>
 
 <div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:45px">Austria</span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span></div>
 
-<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:45px">Munich</span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span></div>
+<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:60px">Munich</span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span></div>
 
-<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:45px">Czech lands</span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span></div>
+<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:60px">Czech lands</span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span></div>
 
-<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:45px">Pact</span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span></div>
+<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:60px">Pact</span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span></div>
 
-<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:45px">Poland</span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span><span style="border:1px solid #555;box-sizing:border-box;height:45px"></span></div>
+<div style="display:grid;grid-template-columns:1fr 1.55fr 1.55fr 1.55fr;gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:76px">Poland</span><span style="border:1px solid #555;box-sizing:border-box;height:76px">Sept. __ + __ / ____</span><span style="border:1px solid #555;box-sizing:border-box;height:76px">Sept. __ declaration</span><span style="border:1px solid #555;box-sizing:border-box;height:76px"></span></div>
 

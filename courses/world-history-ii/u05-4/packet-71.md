@@ -19,17 +19,19 @@ American monetary contraction worsened the downturn. Defending gold could requir
 | Unemployment | About 3 to nearly 25 percent |
 | General prices | Down |
 
-**P2 | Bernanke, 2013 retrospective lecture and Curio Class context**
+**P2 | Bernanke’s 2013 recovery interpretation**
 
-Britain left gold in September 1931. Sterling’s depreciation and monetary easing accompanied relatively early recovery, with some recovery in exports. The National Government also pursued budget restraint. Unemployment and regional hardship persisted. Germany also experienced hardship amid mass unemployment.
+Britain left gold in September 1931. Sterling’s depreciation and monetary easing accompanied relatively early recovery, including some export gains.
 
-Depreciation means loss of currency value. Restraint limits spending.
+**Curio Class synthesis** | The National Government pursued budget restraint. Unemployment and regional hardship persisted. Germany faced mass unemployment.
+
+Depreciation means falling currency value. Restraint limits spending.
 
 **P3 | Rankin and Weise, 2022, chapter 12, p. 167, condensed under CC BY 4.0**
 
 Postwar naval conferences limited specified classes of warship. The 1928 Kellogg-Briand Pact rejected war as a means of settling disputes, but effective enforcement was lacking.
 
-Invented display claim | Naval limits prevented all later aggression.
+Curio Class, 2026 | Invented display claim | Naval limits prevented all later aggression.
 
 **P5 | Haile Selassie, June 30, 1936 League appeal, English transcript, opening paragraphs 1 and 2, translator uncredited**
 
@@ -39,7 +41,7 @@ Invented display claim | Naval limits prevented all later aggression.
 
 Assistance means help. Abandonment means leaving without support.
 
-**Caption for correction**
+**Caption**
 
 Lenin overthrew Nicholas II in October 1917 because the world Depression had begun.
 
@@ -49,7 +51,7 @@ Lenin overthrew Nicholas II in October 1917 because the world Depression had beg
 
 <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span></div>
 
-**1b** Date trade, union, art, Lenin’s death and Stalin’s rise. Explain change, continuity and memorial authority.
+**1b** Date trade, union, art, Lenin’s death, Stalin’s rise. Explain change, continuity, how Stalin defeated rivals and authority from two commemorations.
 
 <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span></div>
 
@@ -75,3 +77,5 @@ Lenin overthrew Nicholas II in October 1917 because the world Depression had beg
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:80px">Keynes</span><span style="border:1px solid #555;box-sizing:border-box;height:80px">Friedman + Schwartz</span><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span></div>
 
+
+**2df** Scored from revised freight comparison. Write nothing here.

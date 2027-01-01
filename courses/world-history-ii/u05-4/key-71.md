@@ -21,7 +21,7 @@ Hold until appeal clearance. Mark the record component by component. Count commo
 
 **2a** Raising rates to protect reserves discouraged borrowing, reducing investment and demand. Firms cut production and jobs.
 
-**2b** American unemployment rose from about 3 to nearly 25 percent while prices fell. Germany’s 1923 price surge reduced purchasing power. Even without owning shares an uninsured saver could lose money the failed bank could not repay.
+**2b** American unemployment rose from about 3 to nearly 25 percent while prices fell. Germany’s 1923 price surge reduced purchasing power. An uninsured depositor may lose money the failed bank cannot repay. Mentioning share ownership is optional. Route an explicit confusion about shares separately.
 
 **2c** German emergency government weakened Parliament and elites chose Hitler. Despite unemployment British parties still competed for parliamentary power in 1931. Pressure left institutional choices open.
 

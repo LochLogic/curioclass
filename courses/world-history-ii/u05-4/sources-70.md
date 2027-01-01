@@ -23,6 +23,6 @@ Roosevelt warned that a general war would bring suffering even to nations outsid
 
 **Later record | Uncover after discussing the forecast**
 
-In March 1939 Germany occupied Czech lands. Britain pledged support if Poland defended its independence. The August Nazi-Soviet Pact secretly divided Poland into German and Soviet spheres. Under the nonaggression pledge, Germany expected no immediate Soviet opposition when it invaded Poland September 1. Britain declared war September 3. Soviet forces invaded eastern Poland September 17 to seize their agreed share. The United States stayed neutral initially and later increased aid.
+In March 1939 Germany occupied Czech lands. Britain pledged support if Poland defended its independence. The August Nazi-Soviet Pact secretly divided Poland into German and Soviet spheres. The two powers publicly promised not to attack each other. Germany invaded Poland September 1. Britain declared war on Germany September 3. Soviet forces entered eastern Poland September 17. The United States initially stayed out of combat. American aid to the Allies grew before US entry.
 
 Add a paragraph to your argument. How did domestic authority shape one dated international choice? What other course remained possible?
