@@ -51,6 +51,11 @@ def main(argv):
                 stats.append(dict(id=doc, data=json.loads((t / (doc + '.json')).read_text(encoding='utf-8'))))
             except (subprocess.CalledProcessError, OSError, ValueError) as e:   # the plan still shows without it
                 print('ops: %s skipped: %s' % (doc, e))
+    try:                                       # the one count of progress and the scorecard (scripts/progress.py)
+        import progress
+        stats.append(dict(id='progress', data=progress.document(next((s['data'] for s in stats if s['id'] == 'board'), None))))
+    except (Exception, SystemExit) as e:
+        print('::warning::ops: progress skipped: %s' % e)
     sha = subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     snap = dict(at=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M'), sha=sha, ops=True, items=[],
                 stats=stats)

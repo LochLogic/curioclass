@@ -18,12 +18,16 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
 
 ## Where it stands (2027-01-01)
 
+<!-- progress:begin (scripts/progress.py writes this) -->
+**Lessons written: 6,522 of 16,747 (38.9 percent).** Core courses: 5,090 of 7,544 (67.4 percent). Counted 2027-01-01; the live count is on curioclass.org/ops.
+<!-- progress:end -->
+
 - **Planning is written and read from the top down** in every active subject but the arts: progressions, frames, scopes
   and unit plans. World languages stay shelved.
 - **Arts and Music starts again from a new design** (Lemay, 2026-12-29): 51 shorter courses replace 20 band courses
   (docs/courses/arts/PROGRAM.md). Progressions, all 51 frames and the 14 K to 5 scopes are written and read; the first K to 5 unit
   plan and the grades 6 to 12 scopes come next.
-- **Lessons: 6,522 of 17,047 written (38 percent),** 44 courses in full, among them every core course from kindergarten
+- **44 courses are written in full,** among them every core course from kindergarten
   to grade 5. Another 17 are part written.
 - **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The core
   push of 2026-12-31 closed on 2027-01-01 with 138 new lessons; the next one can start when the Codex pool refills on 2027-01-07. Claude's final reads are the limit on speed.

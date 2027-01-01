@@ -18,8 +18,11 @@ itself. What the push did, what it cost and every section that waits: [reviews/p
 When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/lead-tools/RUN-CARD.md) has the steps. Core subjects only
 (Lemay, 2026-12-31), until Lemay opens something else.
 
-**Written so far:** 6,522 of 17,047 lessons (38 percent); 5,090 of them in the four core subjects. 44 courses are fully
-written and read by lesson; Grade 6 math and Biology joined them in this push. Live counts are on curioclass.org/ops, not here.
+<!-- progress:begin (scripts/progress.py writes this) -->
+**Lessons written: 6,522 of 16,747 (38.9 percent).** Core courses: 5,090 of 7,544 (67.4 percent). Counted 2027-01-01; the live count is on curioclass.org/ops.
+<!-- progress:end -->
+
+44 courses are fully written and read by lesson; Grade 6 math and Biology joined them in this push. Live counts are on curioclass.org/ops, not here.
 
 | Part written | Published | Next |
 |---|---|---|

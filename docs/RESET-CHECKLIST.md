@@ -46,7 +46,9 @@ worktree (`S:\CurioClass\_work\claude`), top to bottom. Say "run the reset check
 - [ ] Living pages against each other and against what happened: AGENTS, HANDOFF, ROADMAP, COURSE-RUN, SITE and the
       current push plan. A fresh agent does this well: ask for contradictions, stale lines, dead links and
       decisions that no living page states.
-- [ ] Counts match: the ops board, HANDOFF and the files themselves.
+- [ ] Counts match: `scripts/progress.py record "<why>"` at each push close writes the lesson count into HANDOFF and ROADMAP.
+      Report the number before, the number after and why. Add the push to `data/plans/push-log.csv`, and bring
+      `data/plans/efforts.csv` up to date.
 - [ ] Sample two or three claims of "done" and open the page behind each one.
 - [ ] The other projects on this PC: unsaved or unpushed work. Report it; change nothing there.
 
