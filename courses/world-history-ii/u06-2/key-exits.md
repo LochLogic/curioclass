@@ -11,7 +11,7 @@ credit: ours
 
 Fontheim’s account of his father’s library suggests intellectual life within one family. The early Church history shows how Christian teaching falsely blamed Jews for Jesus’ death. The racial history shows how nineteenth-century racial pseudoscience falsely recast Jews as an inherited threat to national strength. Require the contrast, with no implication of destiny.
 
-**E78** Identify who chose the dated deportation between these sites, distinguish confinement from murder and give the European Jewish toll beyond this record.
+**E78** Identify who chose the dated deportation between these sites, distinguish confinement from murder, give the approximate European Jewish death toll and explain why this transport cannot establish it.
 
 On January 16, 1942 German authorities chose deportation from the Łódź ghetto to Chełmno for murder. This was a separate act. One transport cannot establish the roughly six million Jews murdered across Europe.
 

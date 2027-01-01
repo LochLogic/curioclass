@@ -7,23 +7,38 @@ credit: ours
 ---
 # Actions in Warsaw and beyond
 
-**Warsaw | April 1943**  
-Mordechai Anielewicz wrote on April 23 that hearing a radio report of the fighting encouraged those resisting. Letter summarized from an English translation published in 1981.
+**Warsaw | April 23, 1943**  
+Mordechai Anielewicz wrote that hearing a radio report of the fighting encouraged those resisting.
 
-**Museum history**  
-German SS and police moved to deport the remaining Jews in the Warsaw ghetto. Jewish fighters opposed them with weapons. Many residents refused to assemble and hid in bunkers. Compare what this account and the letter establish independently.
+*Letter summarized from the 1981 English translation, Documents on the Holocaust. Copyright, summary only.*
 
-**Archive introduction | Vladka Meed**  
-Meed served as a courier for the Jewish underground. She looked for hiding places for children and adults.
+**Warsaw ghetto uprising | April 1943**  
+German SS and police moved to deport the remaining Jews. Jewish fighters opposed them with weapons. Many residents refused to assemble and hid in bunkers.
 
-**Meed’s recollection | recorded interview**  
-She remembered feeling that everything had ended. She heard hostile reactions outside the ghetto and cautioned against attributing them to everyone. Those reactions tell us about some listeners. They cannot establish the motives of silent bystanders.
+*US Holocaust Memorial Museum history (2023). Copyright, summary only.*
 
-**Otto Frank | biographical account**  
-At Auschwitz fellow prisoners helped Frank get into the sick barracks for care.
+**Archive introduction | Vladka Meed, Warsaw, 1942**  
+Meed, a Jewish underground courier, sought hiding places for children and adults.
 
-Distinguish resistance, rescue, bystanders and perpetrators. Leave a role uncertain where evidence falls short.
+*US Holocaust Memorial Museum, undated biography. Copyright, summary only.*
+
+**Meed’s interview | Warsaw, after the 1943 uprising**  
+Meed heard some people outside the ghetto make hostile remarks. She stressed that they did not speak for everyone.
+
+*US Holocaust Memorial Museum, English interview irn504647. Recording date absent from excerpt. Copyright, paraphrase only.*
+
+**Otto Frank | Auschwitz, 1944 to 1945**  
+Fellow prisoners helped Frank get into the sick barracks for care.
+
+*Anne Frank House biography, undated. Copyright, summary only.*
+
+**Samuel Rajzman | Treblinka, August 1942**  
+**Context**  
+His friend Galevski spotted him on arrival. The camp needed an interpreter. Rajzman remained a prisoner.
+
+**Printed transcript**  
+“He told me that I should turn back from the street … he managed to obtain permission to liberate me.”
+
+*International Military Tribunal, Nuremberg, February 27, 1946. English record (1947), vol. VIII, p. 328. US public domain. Ellipsis marks omitted words.*
 
 Action __________ Source __________ Role __________ Corroboration __________
-
-Curio Class summaries of the letter, museum history, archived interview and Frank biography. Keep the two Meed labels together.
