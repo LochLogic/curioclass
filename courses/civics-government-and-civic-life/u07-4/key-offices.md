@@ -21,6 +21,8 @@ Score a local set by the middle column. Use the last column for the printed set.
 |Highest court|Its actual title. Say whether it must hear the appeal or may choose.|Supreme Court, which may choose to review.|
 |Local offices (day 110)|The office that does each job, its area and a record. “None” needs a record too.|City manager, City Council, Olympia school board, Thurston County sheriff, state Superior Court|
 
+A Tribal government is its own government, sourced from its own pages. Credit it in the last roster row. If none was added, accept a blank or “not shown.”
+
 Never mark a true local answer wrong because it differs from Washington. Check it against the dated source. Never assume a nearby court belongs to the city. No city council can reverse a judgment.
 
 Montana has no middle court, so District Court appeals go to its Supreme Court, which must decide them. In Massachusetts the Appeals Court ordinarily reviews first and further review needs permission (General Laws chapter 211A §§10 and 11).
@@ -38,7 +40,7 @@ In Boston, chapter 71 §37 gives the school committee selection power. Charter �
 About 90 minutes once. Use official pages only and write the date you checked each one.
 
 1. **Find, 35 minutes.** Start at the [state directory](https://www.usa.gov/state-governments). Open the legislature’s page on how a bill becomes law, the governor’s page, one agency’s page and the judiciary’s guide to an ordinary civil case. Then open the city, school district and county or sheriff pages. Look for the law or page that gives each office its job.
-2. **Enter, 35 minutes.** Add a short panel under “Our state” or “Our roster” with issuer, title and date. Use at most 40 words on day 108 and 15 on day 109. On day 110 replace the Olympia paragraph with at most 60. Change “Washington” on the E108 and E109 sheets, and the trial court on E109. Use an ordinary civil route that allows a first appeal.
+2. **Enter, 35 minutes.** Add a short panel under “Our state” or “Our roster” with issuer, title and date. Use at most 40 words on day 108 and 15 on day 109. On day 110 replace the Olympia paragraph with at most 60, including any Tribal government that serves the community. Change “Washington” on the E108 and E109 sheets, and the trial court on E109. Use an ordinary civil route that allows a first appeal.
 3. **Check, 20 minutes.** Fill the record below. Read each panel against its source, then save a dated paper set for next year or a day when a page fails.
 
 If a record is missing, print “not shown” and teach it as a gap.
@@ -50,4 +52,4 @@ State ___ Community ___ Checked ___ Backup location ___
 - Lawmaking ___ Chamber(s) and member titles ___ Voter initiative ___ Source ___
 - Executive ___ Governor ___ Agency and job ___ Source ___
 - Courts ___ Trial ___ First review ___ Highest ___ Must hear or may choose ___ Source ___
-- Roster ___ Executive ___ Lawmaking ___ Schools ___ Law enforcement ___ Court ___ Sources ___ Gaps ___
+- Roster ___ Executive ___ Lawmaking ___ Schools ___ Law enforcement ___ Court ___ Tribal government ___ Sources ___ Gaps ___

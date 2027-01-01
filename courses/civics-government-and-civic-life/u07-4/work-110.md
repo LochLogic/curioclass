@@ -20,6 +20,7 @@ Curio Class paraphrases state, city and county guides and summarizes public doma
 |Schools|___|___|___|
 |Law enforcement|___|___|___|
 |Court|___|___|___|
+|Tribal government, if added|___|___|___|
 
 ## Repair
 
