@@ -376,4 +376,13 @@ Needs these reads leave for other sections:
 - **Civics 7.4, day 108:** the home page needs a four-minute E107 correction, then s07-P108-3 alone in minute five, then thirteen minutes for the branches. Add the retry to the student page. 7.4 also needs the clean state contents page saved on day 106.
 - **Civics 7.1 opener line 52, `s07.md` line 196 and sources U7-1, U7-101, U7-104** still cite a 2004 edition of the Washington constitution.
 - **ELA 7 4.2:** access sheets made for deaf and blind students. No such student has tried them. Sections 4.3 to 4.5 need the same kind of sheet wherever they use sound or pictures.
-- **World Geography II day 85** was rebuilt by the lane after its final read and is being read again. The published copy is the earlier one.
+- **World Geography II day 85** was rebuilt by the lane after its final read. It was read again and passed (below).
+
+## Grade 6 math sample, World History II day 71, World Geography II day 85 (2027-01-01, 04:20 MST)
+
+- **Grade 6 math, second sample:** 1 serious fault and 20 small ones in ten days (0.1 a day). Day 74's exit was too long for its time. That fix and a time check of 15 other short exits are under way. New or changed questions there need a blind key read before the close.
+- **World History II 5.4 passed**, day 71 included. Blind key read for unit 5 being prepared.
+- **World History II `s05.md` line 171** gives a widespread miss ten guided minutes. The E70 and E72 returns get five. Settle it at the course close.
+- **World Geography II 7.2 passed again** after the lane rebuilt day 85. Blind key read for unit 7 being prepared (s07-E3, E4a2, E5).
+- **World Geography II `s07.md` line 44** says steep highlands restrict "large continuous fields". Card R says only that they limit farmland. Same point, so no change was made.
+- **Browser check:** alpconv.org RSA2_summary_EN.pdf (moved).
