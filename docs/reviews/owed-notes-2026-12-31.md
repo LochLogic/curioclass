@@ -1,7 +1,8 @@
 # Open notes at the 2026-12-31 closeout
 
 What the next writers and readers must pick up. It follows [owed-notes-2026-12-29.md](owed-notes-2026-12-29.md). Check a
-point against the page before acting on it: some may already be settled. Listed in data/plans/later.csv, L323.
+point against the page before acting on it: some may already be settled (World History II day 75 and US History I day 141 are written now; where each
+section stopped is in push-result-2027-01-01.md). Listed in data/plans/later.csv, L323.
 
 ## What the unwritten core days must do
 
@@ -552,3 +553,9 @@ what does not fit.
   History I day 108, social studies grade 4 day 131 and grade 5 day 13, career exploration 6 to 8 days 67 and 83.
 - **Not covered by the rule:** career pathways day 13 is an ordinary day over its word limit, so it is split or cut
   ("Split long days", 2026-12-26).
+
+## Left unsaved in a lane (2027-01-01)
+
+- **ELD K to 2, unit 18:** five prepared error rows (A to E) sit uncommitted in `S:\CurioClass\_work\lanes\sd-eld`, in
+  data/plans/english-language-development-grades-k-to-2/errors.csv. The job stopped on 2026-12-30 before its checks. Keep them;
+  review them when that lane opens again.

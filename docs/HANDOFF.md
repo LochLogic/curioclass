@@ -23,8 +23,8 @@ written and read by lesson; Grade 6 math and Biology joined them in this push. L
 
 | Part written | Published | Next |
 |---|---|---|
-| ELD K to 2 | 400 of 480 | days 401 and 403, then units 18 to 20 |
-| SEL K to 2 | 147 of 192 | sections 15.1 to 15.3, written on lane/sel and in repair |
+| ELD K to 2 | 400 of 480 | days 401 to 403, then units 18 to 20 |
+| SEL K to 2 | 147 of 192 | days 148 and 149, then sections 15.1 to 15.3, written on lane/sel and in repair |
 | US History I | 139 of 160 | section 9.1 (days 140 to 143) goes through its checks |
 | World History I | 137 of 160 | days 145, 149, 150 and 154, then sections 10.4 to 10.6 |
 | Civics | 99 of 160 | section 7.6, then the unit 7 key read |
@@ -35,13 +35,13 @@ written and read by lesson; Grade 6 math and Biology joined them in this push. L
 | Math 7 | 46 of 160 | sections 4.2 and 4.3, then the rest of unit 4 |
 | PE 3 to 5, library 5 | 22 of 240, 27 of 30 | 2.1 second look; days 28 to 30 |
 | ELD 3 to 5 | 21 days | section 1.1 is written; day 22 opens unit 2 and hands back X21 |
-| Computer science 4, health 3 to 5 | 18 of 32, 4 of 90 | section 4.1; section 2.1 |
+| Computer science 4, health 3 to 5 | 18 of 32, 4 of 90 | sections 4.1 (day 23 is not written) and 5.1; section 2.1 |
 | Algebra II, ELA 11 | 5 each | probe sections only; they wait for earlier courses |
 
 **Read and still unpublished:** lessons whose unit is not whole yet stay on their lane and read branches. Main never takes a lane page
 before its final read, and a unit goes in only when its blind key read passes.
 
-**Answer keys:** every published core unit has a passed blind read. `python -X utf8 scripts/keyread.py count` gives the live list, course
+**Answer keys:** every published core unit has a passed blind read, except the Algebra II and ELA 11 probe units. `python -X utf8 scripts/keyread.py count` gives the live list, course
 check questions included. `keyread.py status` does not list a course's check questions (unit C); ask for them by name.
 
 **Whole-plan reads (one cold read of a finished course's plans):** PE K to 2, library 4, career 9 to 12 and computer
@@ -110,7 +110,7 @@ spent, account settings.
    [reviews/push-result-2027-01-01.md](reviews/push-result-2027-01-01.md) first, then the table above. What unwritten days must hand back,
    and the points final readers left: [reviews/owed-notes-2026-12-31.md](reviews/owed-notes-2026-12-31.md).
 2. **Before it starts:** choose one change that lowers serious faults at the final read. The last push had 1.44 a lesson against a
-   goal of 1.0.
+   goal of 1.0. Saved for later rows due first (data/plans/later.csv): L215, L218, L247, L302 (the script half only), L304 and L320.
 3. **Finish the nearly finished side courses** (after the core run, on Lemay's word): SEL and ELD K to 2, library 5, then their
    whole-plan reads and course finishes (COURSE-RUN.md, stage 7).
 4. **Up through the grades,** lowest first: math 7, ELA 7, then the high school courses as their gates open.

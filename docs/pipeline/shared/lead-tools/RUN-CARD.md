@@ -5,7 +5,7 @@ commands. Work from `S:\CurioClass\_work\claude`, the one signing worktree. Set 
 
 ## Start
 
-1. Choose one change that lowers serious faults at the final read.
+1. Have Lemay's word for this run (docs/COURSE-RUN.md). Then choose one change that lowers serious faults at the final read.
 2. Check that the pool is really back: `python -X utf8 /s/CurioClass/_scratch/push-status.py` (its number can be stale until
    one job has run). Never start lanes on a guess.
 3. Start the lanes in the background: `bash /s/CurioClass/_scratch/lane-restart.sh <lane> <lane> ...`. It clears each STOP
