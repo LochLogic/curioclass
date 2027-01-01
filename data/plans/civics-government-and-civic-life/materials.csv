@@ -288,10 +288,10 @@ E104 sheet and half slip,104,104,private folder,student,"Print 15 two-up sheets 
 E105 sheet and half slip,105,105,private folder,student,Print 15 two-up response sheets with matching case backs. Split for 30. Use the reserved local expression extract. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
 E106 sheet and half slip,106,106,private folder,student,"Print 15 two-up response sheets with matching case backs. Split for 30. Use the unused official local leaf with neighbors, dates and federal counterpart. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.",no
 E107 sheet and half slip,107,107,private folder,student,Print 15 two-up response sheets with matching case backs. Split for 30. Use the fictional state provision. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
-E108 sheet and half slip,108,108,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
-E109 sheet and half slip,109,109,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
-E110 sheet and half slip,110,110,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
-E111 sheet and half slip,111,111,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
+E108 sheet and half slip,108,108 109,private folder,student,Print 15 two-up response sheets with matching E108 case backs. Split for 30. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E109 sheet and half slip,109,109 110,private folder,student,Print 15 two-up response sheets with matching E109 case backs. Split for 30. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E110 sheet and half slip,110,110 111,private folder,student,Print 15 two-up response sheets with matching E110 case backs. Split for 30. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E111 sheet and half slip,111,111 112,private folder,student,Print 15 two-up response sheets with matching E111 case backs. Split for 30. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
 E112 sheet and half slip,112,112,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
 E113 sheet and half slip,113,113,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
 E114 sheet and half slip,114,114,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
@@ -308,10 +308,10 @@ work-104.md,104,104 105 111 117,private folder,student,Copy for each reader. Kee
 work-105.md,105,105 106,private folder,student,"Read the routes. Print 30 matched copies backed with student pages. Keep the timeline, Washington summary and grid. Outside Washington add a separate local summary and qualification. Match the fair and E105 to the class state. Save for speech review after the day 106 retry.",no
 work-106.md,106,106 107,private folder,student,"Locate a protection. Print 30 matched copies backed with student pages. Official contents selections, publisher, issue date, current clauses and amendment history. Retain property for the day 107 model.",no
 work-107.md,107,107,private folder,student,Words and interpretation. Print 30 matched copies backed with student pages. Search pair and new class comparison on one face. Washington I.14 and US VIII in Washington. Hold until property is away.,no
-work-108.md,108,108 109,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-109.md,109,109 110,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-110.md,110,110,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-111.md,111,111 117 119,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-108.md,108,108 109,private folder,student,Print 30 matched copies with the legislative directory and executive chart. Back with student pages.,no
+work-109.md,109,109 110,private folder,student,Print 30 matched copies with the civil court guide. Back with student pages.,no
+work-110.md,110,110 112,private folder,student,Print 30 matched copies with the community roster with the local charter panel on the reverse. Back with Boston • Two records.,no
+work-111.md,111,111 112 117 119,private folder,student,Print 30 matched copies with the evidence panel and procedure grid. Back with student pages.,no
 work-112.md,112,112,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-113.md,113,113,private folder,student,Copy for each reader. Keep separate from slips.,no
 record-11.md,113,113,private folder,student,Copy for each reader. Keep separate from slips.,no
@@ -332,10 +332,10 @@ key-practice.md,115,115 116 119,private folder,class,Teacher only. Keep apart fr
 loan-notice.md,115,115,private folder,student,May 6 • Invented for practice. Issue only with the named task.,no
 investment-notice.md,115,115,private folder,student,May 7 • Invented for practice. Issue only with the named task.,no
 repair-routes.md,119,119,private folder,student,Repair one link. Issue only with the named task.,no
-city-charter.md,110,110,private folder,student,Boston • Two records. Issue only with the named task.,no
+city-charter.md,110,110,private folder,student,Boston • Two records. Fill the dated local charter or law panel. Back 30 matching roster sheets.,no
 key-budget.md,114,114,private folder,teacher,Teacher only • Public accounts. Teacher only. Keep separate.,no
 key-state.md,105,105 106 107,private folder,teacher,Teacher only • Washington version. Teacher only. Keep separate.,no
-key-offices.md,108,108 109 110,private folder,teacher,Teacher only • Offices and courts. Teacher only. Keep separate.,no
+key-offices.md,108,108 109 110,private folder,teacher,Teacher only • Offices and courts. Fill dated state and community keys. Keep separate with same-jurisdiction backups.,no
 administration.md,118,118,private folder,teacher,Teacher only • Day 118. Teacher only. Keep separate.,no
 responses-budget.md,118,118 119,private folder,student,"Second response sheet, 9 through 13. Label graphs directly.",no
 day 76 follow-up guide,76,76,teacher file,room,"Adult setup and routing on day 76. Use courses/civics-government-and-civic-life/u05-4/follow-up.md for clean returns, separate checks, the row 17 strip and transfer 2 criteria. Store its new prompt rows with Find your next move and its new check rows with Guided checks.",no
@@ -352,3 +352,13 @@ folded return,107,107 108,numbered folder,student,The same E107 duplex half slip
 class-state rights master,105,105 106 107,private folder,teacher,"One dated official master and backup with full clean contents for day 108, standards link, teaching selections, unused local exits and matching private keys. Prepare once before copying.",no
 room board,105,105 106 107,room,room,One board. Optional projector. Read from paper without a screen. Clear both for exits.,no
 clean state contents,105,105 106 107 108,private folder,teacher,One clean full official contents master kept with the dated backup. Retain through day 108 for the branches diagram.,no
+folded return,108,108 109,numbered folder,student,The same E108 duplex half slip (s07-X108). Fold after marking. Return in the first minute of day 109.,no
+folded return,109,109 110,numbered folder,student,The same E109 duplex half slip (s07-X109). Fold after marking. Return in the first minute of day 110.,no
+folded return,110,110 111,numbered folder,student,The same E110 duplex half slip (s07-X110). Fold after marking. Return in the first minute of day 111.,no
+folded return,111,111 112,numbered folder,student,The same E111 duplex half slip (s07-X111). Fold after marking. Return in the first minute of day 112.,no
+state offices master,108,108,private folder,teacher,Prepare before day 108. Fill both dated panels on Who can change the archive law? from the class legislature and executive. Save dated duplicates with the private key.,no
+civil guide master,108,109 110,private folder,teacher,Prepare before day 108. Fill the dated class route on Where is the testimony? Include eligibility and court titles. Save dated duplicates with the private key.,no
+charter and roster master,108,110,private folder,teacher,Prepare before day 108. Match dated community directory entries to the local law panel on Boston • Two records. Save dated duplicates with the private key.,no
+room board,108,108 109 110 111,room,room,Continue the room board from day 107. Clear it and the optional projector before each exit.,no
+day 100 grid headings,100,111,private folder,student,"Retrieve the saved notebook entry on day 111. Reopen Level, Office, Duty and Shared result for the state and federal comparison.",no
+day 107 rights claim,107,111,private folder,student,Retrieve the saved notebook entry on day 111. Identify evidence and limit. Close before drafting.,no

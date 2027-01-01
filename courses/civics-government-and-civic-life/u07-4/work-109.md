@@ -7,15 +7,22 @@ credit: ours
 ---
 # Where is the testimony?
 
-Court guides, December 2026. Washington Superior Court → Court of Appeals → possible Supreme Court review. Massachusetts Superior Court → Appeals Court → possible Supreme Judicial Court review. These are ordinary civil paths. Some cases follow other routes. Trial courts hear witnesses. Review usually tests legal errors on the record. Under 28 USC §1257 certain federal questions may reach the US Supreme Court.
+Ordinary civil routes, December 2026. Washington Superior Court → Court of Appeals → possible Supreme Court review. Massachusetts Superior Court → Appeals Court → possible Supreme Judicial Court review. Other routes vary. Under 28 USC §1257 some federal questions may reach the US Supreme Court.
 
-Invented for practice. Trial transcript, Washington Superior Court, March 2. A contract witness disputes a delivery date. Appeal docket, April 8. A party challenges the judge’s instruction. Locate the transcript and trace eligible review.
+Curio Class paraphrases Washington Courts and Massachusetts Appeals Court and Supreme Judicial Court guides and summarizes public domain federal law.
+
+**Our state ___** Civil guide, date ___ Case type ___ Trial → review and conditions ___
+
+**Invented for practice.** Contract. Washington Superior Court transcript, March 2. A witness disputes delivery. Appeal docket, April 8. Challenge to jury instructions.
+
+Injury. June 12, Washington Court of Appeals filing on damages. May 6, Washington Superior Court transcript of a witness describing the fall.
 
 |State|First hearing|Review|Highest court|
 |---|---|---|---|
 |Washington|___|___|___|
 |Massachusetts|___|___|___|
+|Our case|___|___|___|
 
 ## Repair
 
-Invented for practice. An agency changes a permit form. A judge rules that notice came too late. Mark implementation and judgment.
+Invented for practice. A permit law authorizes the agency to design forms. The agency changes a form. A judge finds notice late.

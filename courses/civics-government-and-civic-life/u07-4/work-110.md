@@ -7,11 +7,11 @@ credit: ours
 ---
 # Who serves this place?
 
-Massachusetts town finance guide. Town meeting can authorize spending. A select board administers town business. In Boston the council legislates and the mayor issues executive orders. State law gives school committees district policy work (71 §37) and county sheriffs prisoner transport duties (37 §24). State courts sit in communities.
+Massachusetts town finance guide. Town meeting authorizes spending. A select board administers. State law gives school committees district policy work (71 §37) and county sheriffs prisoner transport duties (37 §24). State courts sit in communities.
 
-Boston City Charter, January 2025. Voters elect the mayor at large. The mayor appoints the school committee. Compare the charter with the council and mayor directories checked December 2026.
+Curio Class paraphrases the Massachusetts Department of Revenue guide and state court guides and summarizes public domain laws.
 
-Compare the dated local directory with the charter. Record unknowns. A street address alone cannot establish jurisdiction.
+**Our roster ___** Place, sources, date ___ Offices and reach ___
 
 |Office|Duty|Area|Source|
 |---|---|---|---|
