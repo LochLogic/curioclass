@@ -22,7 +22,7 @@ Curio Class 2026 procedure comparison. Paraphrase only from Blackwell, Athenian 
 
 Draws filled many offices and selected jurors to judge cases. Voters elected generals.
 
-Athenian Constitution 61 and 63, public domain. Curio Class 2026 selection note.
+Athenian Constitution 61-63, public domain. Curio Class 2026 selection note.
 
 Invented governments. In A a commander seizes power alone. In B eligible citizens vote on policy. In C five families decide everything.
 
