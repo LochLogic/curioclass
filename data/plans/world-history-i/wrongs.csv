@@ -990,14 +990,14 @@ s09-X126,The grant means everyone welcomed the deal.,,,J,access and funding |sha
 s09-X127,Talent alone supplied the equipment.,,,C,trace both payments |research use
 s09-X127,The account proves shipping paid every artist.,,,J,trace both payments |research use
 s09-X128,"They rebuilt, so trade benefited all.",,,J,monopoly and three forms of force |contrast gains with displacement and survival
-s09-X129,One view settles it.,,,D,three different sound checks such as instrument limits or repeat specimens or an independent view |a description limited to what was confirmed
-s09-X129,Only one order of tests counts.,,,N,three different sound checks such as instrument limits or repeat specimens or an independent view |a description limited to what was confirmed
-s09-X130,They copied old tables without revision.,,,P,a Maragha fact beyond repeating Ptolemy such as revised planetary mathematics |Chinese observations or instruments |influence uncertain |Ptolemy’s near-side path is out because it could not show so much light and both Copernicus’s and Tycho’s paths still fit |support for a Sun-centered model grows with no claim that the log proves it (saying Tycho’s path still fits is enough)
-s09-X130,Matching ideas prove contact.,,,O,a Maragha fact beyond repeating Ptolemy such as revised planetary mathematics |Chinese observations or instruments |influence uncertain |Ptolemy’s near-side path is out because it could not show so much light and both Copernicus’s and Tycho’s paths still fit |support for a Sun-centered model grows with no claim that the log proves it (saying Tycho’s path still fits is enough)
-s09-X130,The log proves Earth moves.,,,D,a Maragha fact beyond repeating Ptolemy such as revised planetary mathematics |Chinese observations or instruments |influence uncertain |Ptolemy’s near-side path is out because it could not show so much light and both Copernicus’s and Tycho’s paths still fit |support for a Sun-centered model grows with no claim that the log proves it (saying Tycho’s path still fits is enough)
-s09-X131,The lights prove Earth moves.,,,D,telescopic interpretation and one dependency |mathematical revision and one dependency
-s09-X131,Kepler made every observation himself.,,,E,telescopic interpretation and one dependency |mathematical revision and one dependency
-s09-X132,A heading tells us exactly how far west we are.,,,F,"roomier hulls for cargo or supplies |sails for open water or for maneuvering |charts, direction and latitude |longitude limit"
+s09-X129,One view settles it.,,,D,check what the instrument can distinguish | repeat with fresh specimens | seek an independent observation | limit the revision to confirmed results
+s09-X129,Only one order of tests counts.,,,N,check what the instrument can distinguish | repeat with fresh specimens | seek an independent observation | limit the revision to confirmed results
+s09-X130,They copied old tables without revision.,,,P,Maragha revised planetary mathematics with Earth central | Chinese instruments or observations | direct influence uncertain | use angles to explain why the restricted path fails and both paths around the Sun allow the broad view | support for Copernicus without settling Earth’s motion
+s09-X130,Matching ideas prove contact.,,,O,Maragha revised planetary mathematics with Earth central | Chinese instruments or observations | direct influence uncertain | use angles to explain why the restricted path fails and both paths around the Sun allow the broad view | support for Copernicus without settling Earth’s motion
+s09-X130,The log proves Earth moves.,,,D,Maragha revised planetary mathematics with Earth central | Chinese instruments or observations | direct influence uncertain | use angles to explain why the restricted path fails and both paths around the Sun allow the broad view | support for Copernicus without settling Earth’s motion
+s09-X131,The lights prove Earth moves.,,,D,telescopic inference of bodies orbiting Jupiter supported by continued proximity and relative shifts against the star background | one supported dependency for Galileo | compare predicted positions with Tycho’s measurements | link the mismatch to Kepler’s mathematical revision to an ellipse around the Sun
+s09-X131,Kepler made every observation himself.,,,E,telescopic inference of bodies orbiting Jupiter supported by continued proximity and relative shifts against the star background | one supported dependency for Galileo | compare predicted positions with Tycho’s measurements | link the mismatch to Kepler’s mathematical revision to an ellipse around the Sun
+s09-X132,A heading tells us exactly how far west we are.,,,F,"roomier hulls for cargo or supplies | link a sail arrangement to maneuvering | charts for routes or hazards, compass direction and star heights for latitude | longitude limit"
 s09-X133,The post governed both towns.,,,L,something the map does show such as the post or the route or the towns |that it shows neither common rule nor shared culture inland
 s09-X133,Both towns had the same culture because they were nearby.,,,I,something the map does show such as the post or the route or the towns |that it shows neither common rule nor shared culture inland
 s09-X134,One discovery settles it.,,,D,common measure |evidence for both |geographic limit
@@ -1011,8 +1011,8 @@ s09-P126,Faith guaranteed buyers.,,,A,chain and supported link
 s09-P127,Damage costs nobody.,,,B,two support mechanisms |shared exposure
 s09-P128,Every grower chose this trade.,,,J,conquest and forced production |Dutch buying and selling |living memory
 s09-P129,The lenses revealed viruses.,,,K,both views |independent checking and revision
-s09-P130,Earth must move.,,,D,crescent and half-lit views tested on the first two guides |last guide fits too |unresolved motion
-s09-P131,One sighting proves every path circular.,,,D,focus |change in distance
+s09-P130,Earth must move.,,,D,test crescent and half on each guide using sight lines | Tycho retains fixed Earth but permits half like Copernicus | Earth’s motion unsettled
+s09-P131,One sighting proves every path circular.,,,D,both tips correctly labeled | unequal distances compared with equal radii | Sun off center at a focus
 s09-P132,The compass fixes longitude.,,,F,aid and use |a limit for each aid |defensible channel choice
 s09-P133,Both dynasties held identical borders.,,,G,"six placements, both dynasties and keyed connection |six links across rule, contact and trade |both views and limit"
 s09-P134,Sales settled it for everyone.,,,J,criterion |five sources and geography |weighed counterclaim
@@ -1037,24 +1037,24 @@ s09-P127-3,A grant proves agreement.,,,J,"commercial link, seller’s voice stil
 s09-P127-4,No one loses when ownership is divided.,,,B,loss shared across all owners
 s09-P127-5,Every sale pays the venture.,,,x,two different recipients
 s09-P127-6,An artist’s name proves a sale.,,,x,"buyer evidence, specific transaction record"
-s09-P129-2,The broker knows everyone agreed.,,,J,"missing participant, second report has same source"
+s09-P129-2,The broker knows everyone agreed.,,,J,"missing participant | clerk relies on the same source | only on a second J cue, growers’ consent unknown despite higher sales"
 s09-P129-3,The Sun circles the Moon.,,,x,"both paths, gravity and evidence limit"
 s09-P129-4,The covering proves how it survived.,,,D,visible detail distinguished from cause
 s09-P129-5,Both must begin with a formal prediction.,,,N,"two instrument paths, different starts, possible revisions"
 s09-P130-2,Both dates go on one tick.,,,x,"separate lanes, common scale and correct interval"
-s09-P130-3,Two looks settle the number.,,,D,"alternative readings, limit persists"
-s09-P130-4,Both accounts describe copying only.,,,P,"century, two distinct contributions"
-s09-P130-5,The near side gives the broadest view.,,,x,"restricted path excluded, possible far-side location"
-s09-P130-6,Nothing changed.,,,P,"retained feature, revision"
-s09-P131-2,The view was first seen in 1660.,,,x,"two dates, later copying"
-s09-P131-3,An earlier date proves borrowing.,,,O,"plausible record of contact, limit on use"
+s09-P130-3,Two looks settle the number.,,,D,"two readings | unresolved detail after enlargement | judge only the assigned letter, D both readings possible, K unresolved lines or N different start | only if cued again, D two plausible smudge causes, K count still unknown or N arrow to a new question or test"
+s09-P130-4,Both accounts describe copying only.,,,P,common century | retained Earth and revised mathematical model with an example | Chinese contribution and comparison across sites
+s09-P130-5,The white side should face Earth.,,,x,one position below and left of the Sun on each path | correct sight lines and lighting
+s09-P130-6,Nothing changed.,,,P,continued circular motions | straight-line result of the pair
+s09-P131-2,The view was first seen in 1660.,,,x,two dates with copy identified | distinguish reproduction from firsthand observation
+s09-P131-3,An earlier date proves borrowing.,,,O,"access record | two routes with evidence and gaps | two spot readings | receipt and unknown learning route | assigned letter only, D both causes possible, O loan shows access with use unknown, P central Earth and one circle to two, E Guo’s work and 1276 | only if cued again, D two plausible streak causes, O shelf location with personal access and use unproven, P central Earth and addition to subtraction, E 1624 and how the assistant’s lens grinding helped"
 s09-P131-4,Earth moved in the telescope view.,,,D,visible change only
 s09-P131-5,No other observer could help.,,,E,"equipment, independent comparison"
 s09-P131-6,Kepler supplied all the measurements.,,,E,"source of observations, mathematical test"
-s09-P132-2,The navigator learned everything alone.,,,E,"earlier contribution, limit and response to shift"
+s09-P132-2,The navigator learned everything alone.,,,E,"use and limit of past winds | both starts fit north and position remains open | assigned retry only, D east from A and B with position uncertain or E credit Lin’s 1638 wind notes and adjust the 1642 departure for the headwind | only if cued again, D west from A and B with position uncertain or E credit Sora’s 1635 depth report for the 1643 inlet choice and change plans for the sandbar"
 s09-P132-3,The drawing joins two land areas with a bridge only.,,,x,"connected waters, matching coordinates and heading"
 s09-P132-4,A larger hold sets the course.,,,x,"space, maneuvering"
-s09-P132-5,Facing north places both ships together.,,,F,"two northward paths, local knowledge"
+s09-P132-5,Facing north places both ships together.,,,F,two northward paths | local information relevant to the approaches | explain its effect on the choice
 s09-P133-2,The distance proves common rule.,,,I,"regional positions, two intervals, limit"
 s09-P133-3,North fixes the longitude.,,,F,"coordinates and matching arrows, one accurate equipment link"
 s09-P133-4,The river appoints inspectors.,,,I,"order, position and possible oversight"
@@ -1070,3 +1070,9 @@ s09-P137-5,A fort controls every surrounding district.,,,L,"presence versus cont
 s09-P137-6,Everyone involved chose to trade.,,,J,"forced cultivation, continuing community memory"
 s09-P137-7,The usher knows every visitor’s purpose.,,,M,"observed entrance, unknown motive"
 s09-P137-8,My original claim is true because I said it.,,,x,"assigned detail, explicit change or supported defense"
+s09-P130-3,Only a question can start an investigation.,,,N,"two readings | unresolved detail after enlargement | judge only the assigned letter, D both readings possible, K unresolved lines or N different start | only if cued again, D two plausible smudge causes, K count still unknown or N arrow to a new question or test"
+s09-P130-3,A bigger blur separates the lines.,,,K,"two readings | unresolved detail after enlargement | judge only the assigned letter, D both readings possible, K unresolved lines or N different start | only if cued again, D two plausible smudge causes, K count still unknown or N arrow to a new question or test"
+s09-P131-3,The dark spot must be on the disc.,,,D,"access record | two routes with evidence and gaps | two spot readings | receipt and unknown learning route | assigned letter only, D both causes possible, O loan shows access with use unknown, P central Earth and one circle to two, E Guo’s work and 1276 | only if cued again, D two plausible streak causes, O shelf location with personal access and use unproven, P central Earth and addition to subtraction, E 1624 and how the assistant’s lens grinding helped"
+s09-P131-3,Keeping Earth central means every calculation stayed the same.,,,P,"access record | two routes with evidence and gaps | two spot readings | receipt and unknown learning route | assigned letter only, D both causes possible, O loan shows access with use unknown, P central Earth and one circle to two, E Guo’s work and 1276 | only if cued again, D two plausible streak causes, O shelf location with personal access and use unproven, P central Earth and addition to subtraction, E 1624 and how the assistant’s lens grinding helped"
+s09-P131-3,Only the last observer contributed.,,,E,"access record | two routes with evidence and gaps | two spot readings | receipt and unknown learning route | assigned letter only, D both causes possible, O loan shows access with use unknown, P central Earth and one circle to two, E Guo’s work and 1276 | only if cued again, D two plausible streak causes, O shelf location with personal access and use unproven, P central Earth and addition to subtraction, E 1624 and how the assistant’s lens grinding helped"
+s09-P132-2,The heading proves the ship started at A.,,,D,"use and limit of past winds | both starts fit north and position remains open | assigned retry only, D east from A and B with position uncertain or E credit Lin’s 1638 wind notes and adjust the 1642 departure for the headwind | only if cued again, D west from A and B with position uncertain or E credit Sora’s 1635 depth report for the 1643 inlet choice and change plans for the sandbar"
