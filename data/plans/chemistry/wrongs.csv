@@ -435,3 +435,6 @@ s03-P41-2,A copied measurement establishes my personal observation.,,,N,Check th
 s03-P32-3,Like charge regions attract.,,,C,Orient opposite partial-charge regions on day 33.
 s03-P33-6,I faced the two oxygen sides together.,,,C,Check the marked evidence before assigning a cause.
 s03-P33-7,The evaporated water stops existing.,,,A,Check the marked evidence before assigning a cause.
+s03-P35-4,The spare proves moisture alone caused the difference.,,,M,Check for a claim that ignores the slope change.
+s03-P35-4,Count hidden and lost grains as zero.,,,x,A missing view or a loss beyond the scale is not a measured zero.
+s03-P36-5,Pair 1 tests stirring alone even though salt changes to chalk.,,,M,The material changes along with stirring.
