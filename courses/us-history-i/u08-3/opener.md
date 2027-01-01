@@ -7,9 +7,9 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # What changed by 1920?
 
-Warn about racist violence. No graphic detail, reenactment or victim images. Offer court evidence and a pause. Keep source authors visible. Remove argument frames on 135. Share anonymous findings with permission only. Keep attackers responsible for violence.
+Warn about racist violence. No graphic detail, reenactment or victim images. Read Negro only inside a quotation and say Black otherwise. Offer court evidence and a pause. Keep source authors visible. Remove argument frames on 135. Share anonymous findings with permission only. Keep attackers responsible for violence.
 
-Use the section key privately after collection. Offer a reader, large print, a scribe or private recording. Allow a silent exchange or a pass in public talk. Use no personal disclosures. For more than a third nearly or not yet together, model and retry with everyone. Otherwise coach the group during independent work. Close folders and cover models before tickets. Use only the assigned evidence.
+Use the section key privately after collection. Offer a reader, large print, a scribe or private recording. Allow a silent exchange or a pass in public talk. Use no personal disclosures. Never ask or look to a Black student to speak for Black people. For more than a third nearly or not yet together, model and retry with everyone. Otherwise coach the group during independent work. Close folders and cover models before tickets. Use only the assigned evidence.
 
 **Prepare in thirteen minutes each day.** For four minutes position the entire case, title and rights included, once behind each question, centered in the two halves. Test one duplex sheet, cut across the middle and check both backs for alignment and completeness. In six minutes copy the student page and survey back to back, finish the fifteen ticket sheets and stack-cut. Place covered tickets and folders in three minutes.
 
