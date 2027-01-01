@@ -393,3 +393,14 @@ Needs these reads leave for other sections:
 - **Day 160 must return s10-X155** with any rerun gap written on it, and give s10-P160-1. handbacks.csv has the row.
 - **Biology days 139, 140 and 156 to 160** are still to be written. Unit 9's twelve assessment questions and its one returned question wait for days 139 and 140, then need their key read.
 - Still open: frame line 132 (fishing effort and species persistence has no source) and source B10-6.
+
+## Key reads passed, Grade 6 math close, Chemistry 4.1 (2027-01-01, 04:20 MST)
+
+- **Blind key reads passed:** World History II unit 5, World Geography II unit 7, Biology unit 10. Small faults are in defects.csv.
+- **Grade 6 math is read for its grade close:** 11 serious faults in 20 sampled days, no wrong keys (`docs/reviews/math-grade-6/grade-close-2027-01-01.md`). Left for the next pass: days 15, 30, 46, 85, 121 and 145 (small points that need a new item, stem or sheet), the day 108 Warm-up, the day 145 table, and day 140's marking load and home length.
+- **World History II, course close:** day 72 tells students to read a card's "back", but the cards are single-sided. The "Preview" line in sources-69.md gives away most of the P70 tabs order.
+- **Civics:** the lead's new source rows for 7.3 are now U7-131 to U7-137, because the lane had used the same numbers.
+- **Chemistry 4.1 (days 42 to 44) passed.** Five serious faults found, all fixed. Unit 4's blind key read must cover s04-P42-3, P43-3, P43-4, P44-2, P44-11, P44-12, P44-13 and P44-14 with the rest.
+- **Chemistry 4.2 owes:** day 45's On your own and its plan need this line: "A repeated miss does the saved line, [[s04-P44-11]] for error B or [[s04-P44-12]] for error C, in the first two minutes instead of the mass comparison. Allow 30 seconds to mark and 90 to check."
+- **Browser check:** chemistry C4S2 (American Chemical Society reaction page).
+- **Browser checks, World History I 10.2:** ctext.org, worldhistory.org, prlib.ru, Harvard's Imperiia page, the UEA Magna Carta Project.
