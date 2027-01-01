@@ -2,7 +2,7 @@
 piece: opener
 course: math-grade-7
 unit: 2.4
-version: draft 3
+version: draft 4
 credit: ours
 ---
 # Section 2.4 | What do the points say?
@@ -29,7 +29,9 @@ If two needs each exceed a third on days 27 to 29, teach each group together. Gi
 
 ## Day 26
 
-Return Site and cart ticket. Use Drawing for a missed side or area and Cart for a missed rate or rule. For both needs split the five minutes, three then two. If both are widespread run both panels with everyone. For one need use all five on that panel. Keep checks hidden until each attempt. In the split, give 150 seconds to draw and 30 to self-check both dimensions and area. Give 100 seconds for the cart and 20 to self-check rate, rule and substitution. Scan the first 15 large areas during the last 45 seconds of drawing and the other 15 rates during the last 45 seconds of cart work. With just one panel scan one large answer per student across 90 seconds. Students flag any difference. Inspect the remaining features during the next five minutes. Students correct against the revealed checks.
+Return Site and cart ticket. Use Drawing for a missed side or area and Cart for a missed rate or rule. Give one panel five minutes. For both needs split three minutes and two. If both are widespread everyone does both. Give 150 seconds to draw and 30 to self-check both dimensions and area, then 100 for Cart and 20 to self-check rate, rule and substitution. Reveal each check only after attempts.
+
+Scan one large mark per student during work, three seconds each (90 for 30). Scan the area for Drawing, the rate for Cart and the starting value of trace A for everyone outside repair. For students doing both, assign just one mark, dividing them evenly between panels. Use three seconds per assigned mark near the end of its work interval. Scan starts as ready in either interval. Students correct and flag differences. Inspect remaining features during the next five minutes.
 
 On the 150-day calendar return Tank ticket too. Choose the largest need, tank first on a tie. Give private cues for the rest. For the tank route spend two minutes requesting another timed volume at the same setting and comparing 12/3 with 20/6 for error C. Spend one comparing 4 starting liters with zero for error A. Give the day 25 retry (s02-P25-12) alone for one minute. Read it from the day 25 student page. In minute five check the start at 8 liters and ratios 7 and 6. They rule out proportionality.
 
@@ -39,8 +41,8 @@ On the 150-day calendar use day 27's 40-minute route. Add ten minutes before its
 
 - Two minutes to read the common axes, 0 to 6 minutes and 0 to 90 meters. Each small vertical step is two meters.
 - Three minutes to draw one vertical guide at four minutes through rays R and S and label both distances.
-- Three minutes alone to find both speeds from those readings and record the faster robot on the sheet.
-- Two minutes to write how steepness on these scales shows the greater constant. Collect the sheets face down by row in the last 30 seconds. Give the regular five-minute Graph 27 exit.
+- Three minutes alone to compare distances and find both speeds (s02-P28-2 and s02-P28-3).
+- Two minutes for s02-P27-12. Each student names the faster robot and explains the steepness comparison. Collect face down by row in the last 30 seconds. Give the regular five-minute Graph 27 exit.
 
 Mark the two sets separately before day 29, Graph 27 first and Robot paths second, 15 minutes each. Use 30 seconds per comparison including a cue and filing. Record point meanings and comparison as practice beside day 28, leaving the unused exit blank. Look for 36 and 60 meters at four minutes, 9 and 15 meters per minute. The steeper ray for S shows more meters each minute. Return both papers in one folder on day 29. For travel use the returned robot guide and day 29's routes.
 

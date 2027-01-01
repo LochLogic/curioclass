@@ -2,7 +2,7 @@
 piece: blank
 course: math-grade-7
 unit: 2.4
-version: draft 3
+version: draft 4
 credit: ours
 ---
 # Robot paths
@@ -52,7 +52,7 @@ R at 4 minutes ____________   Speed ________________
 
 S at 4 minutes ____________   Speed ________________
 
-Which robot is faster? Explain how steepness shows the greater speed.
+[[s02-P27-12]]
 
 ___________________________________________________________
 
