@@ -503,3 +503,12 @@ Needs these reads leave for other sections:
 - **Forty-minute calendars:** day 102's eight conferences and eight reading minutes need a later slot.
 - Soft: the drafting pace on day 100 (about 12 words a minute) is tight for slow writers, and the u04-3.md row on the water clock doesn't say where it was used.
 - **Math 7 days 45 and 46** (the course check and its response day) had no read at all when 4.1 came up. They are in the same final read as 4.1.
+
+## Math 7 days 45 to 50, World Geography II 8.4 (2027-01-01)
+
+- **Math 7 days 45, 46 and section 4.1 (47 to 50) passed.** Four serious faults in 6 days, all fixed: one on day 45, one on day 46, two on day 48. None was named by Codex's last check.
+- **Blind key read owed, unit C:** every item of days 45 and 46. **Unit 4:** every item, when the unit is complete. Look hardest at s04-P47-12, P48-3, P48-7, P48-8, P48-10, P49-11 to 13, P50-12 and P50-13.
+- **Math 7 4.2 owes:** days 51 and 52 still print the ordinary steps that the 4.1 opener says it replaces. Day 52 must list that opener in `leans_on`. Circle needs still open after day 46 have no later named day.
+- Soft: sC-P46-2's stem says the last output is wrong. Days 47 and 49 spill a few lines onto side two.
+- **World Geography II 8.4 (day 120) passed after a rewrite.** Six serious faults in 1 day. One was named in Codex's last check. Day 121 must hand back s08-X120 and use five of its seven Warm-up minutes for written corrections.
+- **Blind key read owed in unit 8, added by 8.4:** s08-P120, P120-1 to 4, P120-6, P120-7, P120-9, P120-10 and X120. P120-5 and P120-8 are gone.
