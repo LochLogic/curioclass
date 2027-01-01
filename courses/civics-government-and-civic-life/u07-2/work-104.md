@@ -9,6 +9,8 @@ credit: ours
 
 Medicine Creek Treaty, 1854. Article 3 secures fishing at “all usual and accustomed grounds and stations” in common with territorial citizens. The agreement records land cessions and small reserved areas.
 
+Both accounts below were checked December 25, 2026. Their publication dates are not given here.
+
 **Since Time Immemorial, unit 1C, lesson 4.** Officials used a trade language that lacked terms needed to explain the land agreement.
 
 **Puyallup Tribe, history.** Communication was difficult. The account raises doubts about whether some marks were forced or forged.
