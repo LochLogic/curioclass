@@ -23,7 +23,7 @@ Open assigned slips for five independent minutes. During the next five everyone 
 
 Use fifteen simultaneous pairs with one minute each way. Accept writing or a public pass. Close all notes, cases from earlier days and displays before each independent slip. For ordinary slips allow 20 seconds each for 30 students. Combine nearly and not yet. Above one third, use the next teaching opening for one five-minute contrast and five more review minutes to retry. Otherwise coach a group for five minutes while peers annotate. A missed slip comes before feedback. Keep thirteen minutes alone.
 
-Warn before discussing enslavement or exclusion. Allow a pause or private writing later. Never reenact harm or ask anyone to represent a group. Stop slurs immediately and check privately with anyone hurt. Name who imposed force and attend to evidence of resistance.
+Warn before discussing enslavement, violence or exclusion. Allow a pause or private writing later. Never reenact harm, invite a defense of slavery or ask anyone to represent a group. Never ask about a student’s citizenship or immigration status. If a student raises it, thank them, return to the text and talk privately later. If a student says they are being hurt, follow the school’s reporting rule. Stop slurs immediately and check privately with anyone hurt. Name who imposed force and attend to evidence of resistance.
 
 ## Paper preparation without a printer
 

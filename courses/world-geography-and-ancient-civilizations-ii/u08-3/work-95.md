@@ -8,7 +8,7 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 ---
 # A complaint and a sale
 
-Lesis asks his mother and Xenokles to intervene over mistreatment in a metalworking shop. Perhaps a guardian arranged his apprenticeship. Perhaps an enslaver placed him there.
+Lesis, a boy, says he is whipped and tied up in a metalworking shop. He asks his mother and Xenokles for a better place. Perhaps a guardian arranged his apprenticeship. Perhaps an enslaver placed him there.
 
 Lesis’s appeal, fourth century BCE. D. Jordan, 2000, interprets the letter. Curio Class 2026 paraphrase for weighing evidence.
 
