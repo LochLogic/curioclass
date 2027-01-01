@@ -471,3 +471,9 @@ s03-P44-20,Use Cr.,,,E,Doubles the base.
 s03-P44-21,It is straight so it is proportional.,,,H,Misses the intercept.
 s03-P44-22,43 around.,,,I,Reverses the axes.
 s03-P41-12,81 cm² is closer.,,,x,Uses the rougher value of π.
+s03-P44-7,Height approaches 20 units.,2*10,20,A,Uses the diameter instead of the radius.
+s03-P44-7,Moving the pieces changes the covered area.,,,x,Loses the one-to-one match of the sectors.
+s03-P44-23,Height approaches 14 units.,2*7,14,A,Uses the diameter.
+s03-P44-24,Moving the wedges changes their total area.,,,x,Confuses rearranging with changing the pieces.
+s03-P41-13,Multiply the total by 2.,8/4,2,G,Divides total arcs by arcs on one edge.
+s03-P42-12,10 cm and 14 cm,,,C,Uses length units for coverage.
