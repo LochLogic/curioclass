@@ -18,10 +18,10 @@ body.student:has(.half) > h1 { display: none; }
 
 <div class="slip half">
 <strong>Crossing log</strong>
-<p>Made up. Residents comment on a crossing. A committee recommends a painted path. Elected councilors vote to mark it. The office records receipt of a separate light request. No decision appears for that request.</p>
+<p>Made up. Residents comment on a street crossing. A committee recommends a painted path. Elected councilors vote to mark it. The office records receipt of a separate light request. No decision appears for that request.</p>
 </div>
 
 <div class="slip half">
 <strong>Crossing log</strong>
-<p>Made up. Residents comment on a crossing. A committee recommends a painted path. Elected councilors vote to mark it. The office records receipt of a separate light request. No decision appears for that request.</p>
+<p>Made up. Residents comment on a street crossing. A committee recommends a painted path. Elected councilors vote to mark it. The office records receipt of a separate light request. No decision appears for that request.</p>
 </div>

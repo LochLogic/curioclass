@@ -24,9 +24,9 @@ ______________________________________________________________
 
 Eligible adult male citizens debated and voted on decisions themselves. Women, enslaved people and foreign residents could not.
 
-**Desk signs (made up). Only if no record exists.**
+**Desk signs (made up). Only without a record.**
 
-How could we reach our tables faster? All 24 students could offer ideas. Then all voted secretly. Large signs won, 15 to 9.
+How could we find seats faster? All 24 students could offer ideas. All voted secretly. Large signs won, 15 to 9.
 
 Finding seats took four minutes. We expected two with signs. On April 3 it took three.
 
@@ -36,7 +36,7 @@ One student asked if signs block the board. No reply is written.
 
 ________________________________________________________________________________
 
-**Finished?** Use your notebook. [[s08-P120-6]]
+**Finished? Notebook.** [[s08-P120-6]]
 
 **Partners.** [[s08-P120-3]]
 

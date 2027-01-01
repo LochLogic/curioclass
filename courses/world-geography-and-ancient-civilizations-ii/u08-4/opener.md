@@ -21,11 +21,11 @@ Day 120 does not need anything from day 119. If day 119 leaves a few students wi
 
 ## Care
 
-The Athens lines name slavery and exclusion. Say so before you read them. Let anyone pause or write later. Never ask a student to speak for a people, and never act out an exclusion. If someone uses a slur, stop it at once and check privately with anyone it hurt. Do not ask who raised a concern or whom the change was for. No one has to share a personal experience.
+The Athens lines name slavery and exclusion. Say so before you read them. Let anyone pause or write later. Never ask a student to speak for a people, and never act out an exclusion. Never ask about a student’s citizenship, immigration status or disability. If a student raises it, thank them, return to the text and talk privately later. If someone uses a slur, stop it at once and check privately with anyone it hurt. Do not ask who raised a concern or whom the change was for. No one has to share a personal experience.
 
 ## The vote
 
-Use the decision rule in your record. For a vote, each student writes A or B on an unsigned scrap. One student in each row counts the row, and you add the rows on the board. For a tie, use the tie plan in the record. If your rule was agreement, read the objections aloud without guessing who wrote them, ask what change would answer them and record whether everyone can accept it. Keep each objection on the class copy, even if only one person wrote it. “No decision yet” is a true result.
+Use the decision rule in your record. For a vote, each student writes A, B or pass on an unsigned scrap and folds it. A blank scrap counts as a pass. A student who needs help marking picks the helper. Mix all the scraps before anyone counts, then deal them to five counters, so no row’s or person’s choice shows. Add the counts for A, B and pass on the board. Never ask who chose, passed or objected. For a tie, use the tie plan in the record. If your rule was agreement, read the objections aloud without guessing who wrote them, ask the whole class what change would answer them and record any objection that remains. Keep each objection on the class copy, even if only one person wrote it. “No decision yet” is a true result.
 
 If the chosen step is a message to staff, you carry it after class. Students do not have to contact anyone.
 
