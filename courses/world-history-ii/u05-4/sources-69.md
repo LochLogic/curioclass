@@ -21,7 +21,7 @@ Natural Earth coastlines. Model with the dot. Read the square.
 
 **A · 1931** Japan occupied Manchuria, in northeastern China. China appealed to the League. **B · 1932** Japan established Manchukuo there under its control. In 1933 the League refused to recognize Manchukuo as a state. Japan’s delegates walked out. The truce left Japanese forces in control.
 
-**C · 1937** Japanese forces widened the war in China. Chinese forces defended Shanghai for three months. **D · 1937** Japanese forces massacred civilians and captured soldiers in Nanjing.
+**C · 1937** Japanese forces widened the war in China. Chinese forces defended Shanghai for three months. **D · 1937** Japanese forces massacred civilians and prisoners of war in Nanjing.
 
 **Nanjing Municipal Archives and fellow custodians, preservation nomination 2014-50, and the Tokyo tribunal judgment (1948). Curio Class summary.**
 
