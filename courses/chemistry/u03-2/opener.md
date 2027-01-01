@@ -15,7 +15,7 @@ Only the teacher moves bottles, dispenses stock vinegar and handles waste. Freez
 Read safety aloud before release. Days 35 and 37 reserve the last minute of the five-minute Launch to check approved conditions and stop decisions at six stations, ten seconds each. Withhold materials for unresolved risks. Rotate these jobs at each turn.
 
 - Day 34 only. Rotate reader, operator, timekeeper, observer and recorder. Read level first and width second. Share both with initials.
-- Day 35. Two pour, two read, one times. Pourers read next. The first timekeeper and a partner read last.
+- Day 35. Two pour, two read, one times. Each pourer tips their own tray into its catch tub. Only the teacher empties tubs. Pourers read next. The first timekeeper and a partner read last.
 - Day 36. Four watch one open cup each. Rotate the fifth student from timing to observing each round.
 - Day 37. All five read directly in turn. The other four check base and band, flag distorted or blurred edges, log reader and step, and signal time respectively. Only the teacher moves bottles.
 
