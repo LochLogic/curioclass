@@ -14,8 +14,7 @@ weekly pool reached its 2 percent floor at 07:47 MST on 2027-01-01. It refills o
 ## Serious faults found by the final reads
 
 - **325 serious faults in 225 lessons read, 1.44 a lesson.** The goal is 1.0 or fewer. The running figure before this push was 1.22.
-  A lesson read twice after new changes counts twice. Sample reads for the grade closes are left out. Every fault is fixed except one
-  (US History I day 146).
+  A lesson read twice after new changes counts twice. Sample reads for the grade closes are left out. Every fault is fixed.
 - Nothing here was published before its final read.
 
 | Course | Serious faults | Lessons read | A lesson |
