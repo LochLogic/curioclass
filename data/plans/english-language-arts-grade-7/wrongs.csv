@@ -599,3 +599,14 @@ s03-P69-5,An oak means the same thing as a tree.,,,H,Related words are assumed t
 s03-P72-5,The best way to keep people safe is through vaccination. This maintains a high level of protection (also called immunity) in the population. [3],,,L,Close the source and rebuild the idea before checking it against G5.
 s03-P70-6,Abundant keeps the shortage.,,,H,Related words are assumed to be synonyms.
 s03-P74-3,Pan tells me the complete meaning.,,,V,One word part is treated as a complete definition.
+s03-P82-1,Every adult everywhere is protected.,,,C,An assertion replaces located evidence.
+s03-P82-2,It was September.,,,R,A presentation has no salient finding.
+s03-P82-3,My border fills the empty space.,,,S,A display decorates without clarifying.
+s03-P82-4,I repeat the same unexplained phrase.,,,T,Speech ignores the audience's knowledge.
+s03-P86-1,The first part gives the entire meaning.,,,V,One word part is treated as a complete definition.
+s03-P86-2,I ignored the new limit.,,,Z,New information is ignored.
+s03-P86-3,I can keep any claim without a source.,,,C,An assertion replaces located evidence.
+s03-P86-4,Just tell residents about training.,,,C,An assertion replaces located evidence.
+s03-P86-5,Choose by speeches because the writer mentions them first.,,,C,An assertion replaces located evidence.
+s03-P86-6,I want a council.,,,O,Facts are listed without explanatory organization.
+s03-P86-7,I liked hearing it better.,,,C,An assertion replaces located evidence.
