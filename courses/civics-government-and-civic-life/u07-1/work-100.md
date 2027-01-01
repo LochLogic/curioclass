@@ -11,17 +11,13 @@ credit: ours
 
 Curio Class summaries of public domain laws. State and Local Government, White House archives, paraphrase only.
 
-|Level|Office|Duty|Shared result|
-|---|---|---|---|
-|___|___|___|___|
+**Notebook grid.** Level, Office, Duty, Shared result.
 
 Government → makes laws ___ / executes laws ___ / decides cases ___.
 
 Invented for practice. State law bars disability discrimination on school buses. The district complies by scheduling buses with lifts. A federal office investigates complaints under federal civil rights law. States administer federal assistance through local desks.
 
-**Agreement.** Fleet enforces brake standards. Dispatch chooses stops but cannot waive inspections.
-
-**Roster.** Fleet reports to the governor, Dispatch to the town manager.
+**Agreement.** Fleet enforces brake standards. Dispatch chooses stops but cannot waive inspections. **Roster.** Fleet reports to the governor, Dispatch to the town manager.
 
 |Office card and action|Branch|Level|
 |---|---|---|
@@ -32,6 +28,4 @@ Invented for practice. State law bars disability discrimination on school buses.
 
 **Patrol orders.** Harbor enforces town ordinances. Ridge investigates statewide for the governor. Eagle investigates crimes for the US government. Change Harbor to statewide enforcement for the governor.
 
-**Calendar.** Only the state board sets minimum school days. Districts choose dates within that limit.
-
-**Attendance.** State rule requires 20 hours weekly. Districts may rearrange hours within each week. Proposal: four four-hour mornings.
+**Calendar.** Only the state board sets minimum school days. Districts choose dates within that limit. **Attendance.** State rule requires 20 hours weekly. Districts may rearrange hours within each week. Proposal: four four-hour mornings.

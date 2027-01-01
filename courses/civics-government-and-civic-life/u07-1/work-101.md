@@ -25,6 +25,6 @@ Curio Class summaries and US excerpt, public domain legal texts. Massachusetts j
 
 **Invented for practice.** One Washington bill takes property without due process. Another abolishes initiatives by ordinary law.
 
-**Repair.** The state funds playground access. A district builds a ramp.
+**Repair.** A state grant buys playground materials. A district crew builds a ramp from them.
 
 **Class proposal, invented for practice.** Confine people without any legal process.
