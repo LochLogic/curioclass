@@ -7,7 +7,9 @@ credit: ours
 ---
 # Why do interpretations differ?
 
-Give notice of civilian injury and death. If chemistry came first, recall what splitting releases before revealing the diagram and reading Fission aloud. Otherwise introduce the nucleus first. Keep both readings for day 83. Ask what each speaker could know. Compare the purpose of the later accounts without a vote on lives or a national verdict.
+Give notice of civilian injury, illness and death. If chemistry came first, recall what splitting releases before revealing the diagram and reading Fission aloud. Otherwise introduce the nucleus first. Keep both readings for day 83. Ask what each speaker could know. Compare the purpose of the later accounts without a vote on lives or a national verdict.
+
+Be ready for hard moments. If asked whether the bombs were necessary, say officials gave reasons and historians still disagree. If someone says people deserved it, stop and say that most of those killed were civilians, including children, Koreans and others. Recall from day 75 that Japan’s forces had killed and enslaved people across Asia. Those victims matter in their own right. Their suffering neither disappears here nor justifies killing civilians. Governments and officials made these choices, and no one today inherits guilt. Radiation illness does not spread from person to person. Studies so far have not found increased genetic effects in survivors’ children, though research continues. Never ask a student of Japanese, Korean, Chinese or any other background to speak for others.
 
 Offer quiet print, a neutral reading, enlarged or raised outlines and a scribe. Students can pause or pass in public without explanation. Use no personal disclosure, graphic material, simulations or collective blame. Label invented cases. Close all practice materials before each ticket. Release the matching E sheet with the half slip. Keep teacher keys separate.
 

@@ -7,6 +7,8 @@ credit: Adapted from John Rankin and Constanze Weise, World History Since 1500 (
 ---
 # Two cities
 
+**This page describes deaths, injuries and illness. You may pause or read later.**
+
 **Fission**  
 A neutron can cause a heavy atomic nucleus to split. The split releases energy and more neutrons. Those neutrons can cause further splits.
 
@@ -14,8 +16,8 @@ A neutron can cause a heavy atomic nucleus to split. The split releases energy a
 *US Department of Energy, paraphrase only. Curio Class diagram.*
 
 **The decision**  
-Allied leaders feared a long, costly invasion of Japan. President Truman authorized atomic bombing. People died both at impact and afterward.  
-*Rankin and Weise, World History Since 1500 (2022), ch. 13, p. 186. CC BY 4.0. Shortened and corrected with the dates and estimates below.*
+Allied leaders feared a long, costly invasion of Japan. President Truman authorized atomic bombing. Heat, blast and radiation killed people at once and for months afterward. Some survivors developed cancers years later.  
+*Rankin and Weise, World History Since 1500 (2022), ch. 13, p. 186. CC BY 4.0. Shortened and corrected with the Hiroshima city record, dates and estimates below.*
 
 **Diplomatic history**  
 US officials sought quick surrender without invasion. Only the United States had nuclear weapons. Soviet leaders could fear US pressure.  
@@ -27,15 +29,13 @@ August 6, US bombing of Hiroshima. August 8, Soviet declaration of war on Japan.
 
 **City estimates | bracket the period counted**  
 Hiroshima estimates about 140,000 deaths through December 1945.  
-*Hiroshima city, paraphrase only.*  
-In 1950 a Nagasaki committee estimated about 74,000 deaths through December 1945. Both totals include civilians. Exact totals remain unknown.  
-*Nagasaki prefecture museum record, Japanese paraphrased in English only.*
+In 1950 a Nagasaki committee estimated about 74,000 deaths through December 1945. Both totals include civilians. Exact totals remain unknown. People from Korea, Taiwan and China and US prisoners of war were also in Hiroshima. Many Koreans had been forced to work in Japan. A Korean survivors’ association estimates that about 50,000 Koreans died in the two cities. No full count of them was made.  
+*Hiroshima city, Nagasaki prefecture museum and a Seoul university journal (2025). Paraphrases only.*
 
 **Hibakusha | survivors of the atomic bombings**  
-Yoshitomi Yasumi, 16, worked in a tunnel factory in Nagasaki. He recalled the tunnel going dark when electricity failed during the bombing. Afterward a teacher sent him and other uninjured students to find their classmates.  
-*2002 record of a talk to elementary students, memorial hall English translation. Copyright, paraphrase only.*
+Yoshitomi Yasumi, 16, was a student sent to work in a Nagasaki tunnel factory. The bombing left the tunnel dark. A teacher sent uninjured students to find classmates. Of 90 students and teachers from Yoshitomi’s class, 12 died immediately and about 30 later. Yoshitomi was often in the hospital.
 
-Nagaishi Kazuko, 23, had taught science in Tokyo. An unexpected stop on a train journey left her in Hiroshima. Injured in the bombing, she ran with a young man she did not know, who offered to treat her wounds. She later spent two days on trains to reach her family, who cared for her.  
-*Life, 1965 memoir shortened by her daughter in 2025, memorial hall English translation. Copyright, paraphrase only.*
+Nagaishi Kazuko, 23, had taught science in Tokyo. An unplanned train stop left her in Hiroshima. The bomb burned her arm and shoulder. A young man she did not know saved her in the river. Her family cared for her. She had nightmares for ten years.  
+*Yoshitomi’s 2002 talk to students. Nagaishi’s 1965 memoir, shortened by her daughter in 2025. Memorial hall English translations. Copyright, paraphrases only.*
 
 Observation __________ Estimate __________ Limit __________
