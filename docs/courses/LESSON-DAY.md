@@ -18,7 +18,7 @@ the rest.
 |---|---|---|---|
 | **Teacher page** | The teacher, the night before | Written, plus a header and tables generated from data | 15 words of prose a minute of the day at most (900 at 60 minutes) on a teaching day, 500 on an assessment day (see "What changes by subject"). Generated tables do not count |
 | **At home view** | A parent teaching one child | Written: the teacher page's At home block. Built as `dNNN-home.html`, each question it names pulled from data with its answer | 170 words at most, counted apart from the teacher prose cap |
-| **Student page** | Each student | Written frame; every question pulled from data | One sheet, both sides of US Letter at most. Words a student reads counts everything one student must read alone that day, added together: page, sheets, slips and questions. Text the teacher reads aloud to everyone does not count, when the page says it is read aloud and the minutes hold it. A novel or other long class text is held by its reading minutes instead ("Reading fits the minutes" in DEFAULTS.md), never by this cap. A day still over the cap becomes two lessons; the cap is never raised for one day (2026-12-26). The cap is set per course in DEFAULTS.md (grade 4 math: 350, ours, untested), and the gate reports frame and questions apart. No sentence over 15 words in grades 3 to 5. 18 point type in kindergarten to grade 2, with a line telling the teacher what to read aloud; 14 point in grades 3 to 5; 12 point from grade 6 |
+| **Student page** | Each student | Written frame; every question pulled from data | One sheet, both sides of US Letter at most. Words a student reads counts everything one student must read alone that day, added together: page, sheets, slips and questions. Text the teacher reads aloud to everyone does not count, when the page says it is read aloud and the minutes hold it. A novel or other long class text is held by its reading minutes instead ("Reading fits the minutes" in DEFAULTS.md), never by this cap. From grade 3, a test or check day, and a new passage at the end of an ELA lesson, are held by time too ("Tests and new passages are held by time", below). A day still over the cap becomes two lessons; the cap is never raised for one day (2026-12-26). The cap is set per course in DEFAULTS.md (grade 4 math: 350, ours, untested), and the gate reports frame and questions apart. No sentence over 15 words in grades 3 to 5. 18 point type in kindergarten to grade 2, with a line telling the teacher what to read aloud; 14 point in grades 3 to 5; 12 point from grade 6 |
 | **Exit ticket** | Each student, then the teacher | Generated from data: the paper path's exit rows | A quarter page, four to a sheet. A multi-part judged exit that cannot fit sets `exit: half` in the header: half a sheet, two to a sheet. A feedback-and-retry day whose exit is one slip matched to each child's need, cut from cutting masters its print line names, sets `exit: master`: no day slip prints. A teaching day that holds unit assessment items itself (a product judged that day) has no exit ticket |
 | **Answer key** | The teacher | Generated from data: every answer on both exit paths, its equation or working, and what each wrong answer means | Usually one side |
 | **Display page** | The class, on the projector | Generated from data, in the order the teacher page runs, part by part. For each worked example, the question with its labeled figure, then the steps one screen at a time; for each wrong answer to fix, their working beside the right working; one screen per **Ask.**; a challenge screen; the answers to a plain sum; a "check your answers" screen only where a part names a partner or self check (a `Check: ...` line in the part gives its sentence); on an assessment day, the answers screen and one screen per group in the respond part; the sentence frames last | No words of its own |
@@ -285,6 +285,31 @@ what to swap; on grade 4 math days 89 to 93 it took 110 to 137 words.
 An assessment day ships a shorter teacher page (the run of the day, the accommodations, how marking and the respond
 half go), the check itself as the student page (generated from data), its key and the record sheet. No exit ticket:
 the check is the evidence.
+
+### Tests and new passages are held by time
+
+Ruled by Lemay on 2027-01-01. It covers two things only, from grade 3 up: a test or check day, in any subject, and a
+passage students have not seen at the end of an ELA lesson. A slow reader must be able to read all of it and still finish
+the questions in the minutes given. What does not fit is shortened or split. Every other page keeps its word limit.
+
+| Grade | Words a minute, slow reader |
+|---|---|
+| 3 | 60 |
+| 4 | 75 |
+| 5 | 85 |
+| 6 | 110 |
+| 7 and up | 120 |
+
+- **The sum:** every word the student must read alone, directions and questions included, divided by the pace, plus the
+  minutes to answer. The total fits the minutes the day gives. Words the teacher reads aloud to everyone take their own
+  minutes instead.
+- **A lesson with a new passage:** the passage and its questions are held by the exit's minutes. The rest of the day's
+  reading keeps the word limit.
+- **Kindergarten to grade 2** keep the word limit, and the teacher reads checks aloud.
+- **Where the paces come from:** ours, untested. Grades 3 to 6 sit at or just under published fall scores for slower
+  readers (the 25th percentile for reading aloud, Hasbrouck and Tindal, 2017). Grade 7 and up keeps the 120 already used
+  for class texts.
+- `scripts/lesson.py` still counts the student page against the word limit on every day (later.csv L302).
 
 ## Rules every day keeps
 
