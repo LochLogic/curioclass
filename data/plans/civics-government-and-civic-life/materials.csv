@@ -62,8 +62,8 @@ repair sheet,30,30,private folder,student,One copy of the repair master per writ
 assessment charts,27,29,teacher file,room,Without copies prepare once by day 27 in six ten-minute unit preparation blocks. Use large paper and dark marker. Store privately under blank covers. Reveal each prompt in turn with all row labels and the complete panels P at question 2 and F and R at question 5. Cover at collection.,no
 repair chart,27,30,teacher file,room,Without copies prepare once by day 27 in three ten-minute unit preparation blocks. Include all cases and the seat table. Store privately under cover. Show from round one through revision and again for assigned follow-up.,no
 transfer chart,27,30,teacher file,room,Without copies prepare all four records once by day 27 in two ten-minute unit preparation blocks. Store privately. Keep covered separately until repairs and revision are put away. Cover after use.,no
-pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95,private folder,student,One per student. Put notes away for checks.,no
-notebook,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51 77 78 79 80 81 82 83 84,private folder,student,One per student. Put notes away for checks.,no
+pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99,private folder,student,One per student. Put notes away for checks.,no
+notebook,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51 77 78 79 80 81 82 83 84 98 99,private folder,student,One per student. Put notes away for checks.,no
 folder,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51,private folder,student,One per student. Put notes away for checks.,no
 unit 3 record,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47,teacher file,room,Class list and private cues.,no
 unit 3 family note,31,31,private folder,student,Send both languages together.,no
@@ -138,7 +138,7 @@ half slip 59,59,59 60,private folder,student,Private return. Keep day 61 sealed 
 half slip 60,60,60 61,private folder,student,Private return. Keep day 61 sealed until day 63.,no
 half slip 61,61,61 62 63,private folder,student,Private return. Keep day 61 sealed until day 63.,no
 pencil and notebook,52,52 53 54 55 56 57 58 59 60 61 62 63,private folder,student,Use blank paper only during the assessment. Store notes away.,no
-numbered folder,52,52 53 54 55 56 57 58 59 60 61 62 63 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95,private folder,student,Private returns. Close before checks.,no
+numbered folder,52,52 53 54 55 56 57 58 59 60 61 62 63 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 98 99,private folder,student,Private returns. Close before checks.,no
 blank branch diagram,52,52 53 54 55 56,private folder,student,"Write three notebook headings on day 52, Congress, President and courts, or reopen section 3.2.",no
 blank claim organizer,61,61,private folder,student,Section 3.4 or the fresh writing sheet.,no
 calculator,59,59 60 62 63,private folder,student,Allow long division.,no
@@ -201,7 +201,7 @@ packet and order,75,75 76,private folder,student,Number both duplex sheets and c
 day 75 reading guide,75,75,private folder,room,Private reading script.,no
 component record,75,75 76,private folder,student,Enter folder number on name line. Mark all 76 spaces. Eight minutes per writer exceeds the unit allowance by two. Confirm the schedule before the sitting. Leave the back blank. Circle each row’s first gap and number the first move.,no
 day 76 repair and transfer sheet,76,76 77 78,private folder,student,"One matching duplex version, first faces for citizenship or roles, second faces for values or leadership. Mark first case and any second correction by component and case number. Hold Guided checks separately until both attempts. File checks before transfer. Keep transfer answers private. File sheet and numbered answers for closed return in the day 77 folder.",no
-readiness sheet,76,76 77 79 82,private folder,student,Print one half sheet per student from u06-1/readiness-76.md. Keep it face down until the last ten minutes of day 76. Return it privately on day 77 with later responses covered.,no
+readiness sheet,76,76 77 79 82,private folder,student,Print one half sheet per student from courses/civics-government-and-civic-life/u05-4/readiness.md. The identical copy at courses/civics-government-and-civic-life/u06-1/readiness-76.md is a spare. Keep it face down until the last ten minutes of day 76. Return it privately on day 77 with later responses covered.,no
 paper window,65,65,teacher file,room,Slide two blank covers on one enlarged teacher guide. Reveal each matching excerpt and gloss only after the response.,no
 transfer sheet,64,64,private folder,student,Day 64 return only. Reopen the retained day 63 sheet with the marked flyer reflection on the back and its private reminder in minute one. No new copy.,no
 participation corrections,64,64,private folder,student,Day 64 opening only. Reopen the corrected day 63 participation work to compare asking with deciding. No new copy.,no
@@ -263,3 +263,12 @@ numbered folder,76,76 77,private folder,student,Day 76 return packet. Place the 
 Guided checks,75,75 76 77 78,teacher file,student,Keep the separate tables with the adult until both applications are complete. Pass by row in 15 seconds. Compare the assigned row privately for 30 seconds. File before transfer.,no
 Rights private retries,82,82 83 84 85 86,teacher folder,room,Use retries.md privately. Give only the assigned prompt and then its check.,no
 Court research retries,86,86 87 88 89,teacher folder,room,Use retries.md to flag gaps and give one fresh prompt. File the final two entries with the adult copy of Research index and notes on day 89.,no
+course check guide,96,96 97 98 99,teacher file,room,One private key for both sittings and both response days.,no
+election sheet,96,96 98,numbered folder,student,Return with marked leaves on day 98.,no
+powers sheet,97,97 99,numbered folder,student,Return with marked leaves on day 99.,no
+kite page,98,98,numbered folder,student,Use on day 98 only.,no
+piano slip,98,98 99,numbered folder,student,Hand back privately with a written cue.,no
+rotation page,99,99,numbered folder,student,Keep with the revised work.,no
+tie slip,99,99,numbered folder,student,Mark and return before filing.,no
+lined leaves,96,96,numbered folder,student,Two leaves per student. Return with the marked assessment.,no
+lined leaves,97,97,numbered folder,student,Two leaves per student. Return with the marked assessment.,no
