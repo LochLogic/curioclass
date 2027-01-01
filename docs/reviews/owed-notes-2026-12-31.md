@@ -238,3 +238,11 @@ Needs these reads leave for other sections:
 - **Unit 6 to 7:** nothing is owed to day 100; day 98 repairs s06-X95, so that note is closed.
 - **Browser checks:** the five pages in the section's sensitivity report, and Public Law 119-21 sections 10105 and 10106 against the law's text (the opener's SNAP figures).
 - **US History I 8.2 browser checks:** loc.gov item 90898298 and the 1948 Harrison v. Laveen opinion.
+
+## Source pages opened in the browser, 2027-01-01 00:15
+
+- **Civics 7.1, match the pages:** Public Law 119-21 sections 10105 and 10106 (states' share of SNAP administration 50 to 75 percent from fiscal year 2027, benefit shares of 0 to 15 percent from fiscal year 2028, delays for some states), Executive Order 14242 in the Federal Register, the Massachusetts page (ratified June 15, 1780) and the Tenth Amendment essay (opening part read).
+- **Civics 7.1, no longer open at the address:** the Library of Congress "Founders and the vote" page now leads to a general overview, and the USDA page moved and showed no text. Neither is the only support for a claim: the law itself was read.
+- **Chemistry, match:** C3S18, C3S23 and C3S24. **Still owed:** C3S9, the National Park Service sedimentary page, which showed the site's own error.
+- **US History I:** loc.gov item 90898298 confirms the title, speaker, date and 1898 printing of Terrell's speech; the petition sentence was not checked in its scans. The Justia page for Harrison v. Laveen asks for a bot check, so it was left.
+- **World History II 5.4:** BlackPast carries the 1936 appeal and agrees with the lesson. The University of Pennsylvania page supports using the emperor's full name. The Yad Vashem address is dead. Not tried: the Wiener library home page, Global Alliance for Ethiopia, the Nanjing memorial.
