@@ -1,0 +1,31 @@
+---
+piece: blank
+course: math-grade-6
+unit: 8.2
+version: draft
+credit: ours
+---
+# Grouping grid
+
+Name _______________________     Date __________
+
+Invented for practice. Papers counted by type.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="144" viewBox="0 0 500 144"><text x="10" y="18" font-family="Helvetica" font-size="16">Count</text><line x1="55" y1="30" x2="55" y2="117" stroke="#222" stroke-width="1.5"/><line x1="55" y1="117" x2="451" y2="117" stroke="#222" stroke-width="1.5"/><text x="26" y="122" font-family="Helvetica" font-size="16">0</text><line x1="51" y1="117" x2="451" y2="117" stroke="#aaa" stroke-width="0.8"/><text x="26" y="105" font-family="Helvetica" font-size="16">3</text><line x1="51" y1="100" x2="451" y2="100" stroke="#aaa" stroke-width="0.8"/><text x="26" y="88" font-family="Helvetica" font-size="16">6</text><line x1="51" y1="83" x2="451" y2="83" stroke="#aaa" stroke-width="0.8"/><text x="26" y="71" font-family="Helvetica" font-size="16">9</text><line x1="51" y1="66" x2="451" y2="66" stroke="#aaa" stroke-width="0.8"/><text x="26" y="54" font-family="Helvetica" font-size="16">12</text><line x1="51" y1="49" x2="451" y2="49" stroke="#aaa" stroke-width="0.8"/><text x="26" y="37" font-family="Helvetica" font-size="16">15</text><line x1="51" y1="32" x2="451" y2="32" stroke="#aaa" stroke-width="0.8"/><text x="85.0" y="137" font-family="Helvetica" font-size="16">Plain</text><rect x="71.0" y="83" width="100.0" height="34" fill="#c5d4de" stroke="#222" stroke-width="1.5"/><text x="217.0" y="137" font-family="Helvetica" font-size="16">Lined</text><rect x="203.0" y="49" width="100.0" height="68" fill="#c5d4de" stroke="#222" stroke-width="1.5"/><text x="349.0" y="137" font-family="Helvetica" font-size="16">Grid</text><rect x="335.0" y="32" width="100.0" height="85" fill="#c5d4de" stroke="#222" stroke-width="1.5"/></svg>
+
+Invented for practice. Paper widths measured by ruler in centimeters. Each bin includes its left edge and stops before its right edge.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="178" viewBox="0 0 500 178"><text x="10" y="18" font-family="Helvetica" font-size="16">Frequency</text><line x1="55" y1="30" x2="55" y2="151" stroke="#222" stroke-width="1.5"/><line x1="55" y1="151" x2="451" y2="151" stroke="#222" stroke-width="1.5"/><text x="26" y="156" font-family="Helvetica" font-size="16">0</text><line x1="51" y1="151" x2="451" y2="151" stroke="#aaa" stroke-width="0.8"/><text x="26" y="139" font-family="Helvetica" font-size="16">1</text><line x1="51" y1="134" x2="451" y2="134" stroke="#aaa" stroke-width="0.8"/><text x="26" y="122" font-family="Helvetica" font-size="16">2</text><line x1="51" y1="117" x2="451" y2="117" stroke="#aaa" stroke-width="0.8"/><text x="26" y="105" font-family="Helvetica" font-size="16">3</text><line x1="51" y1="100" x2="451" y2="100" stroke="#aaa" stroke-width="0.8"/><text x="26" y="88" font-family="Helvetica" font-size="16">4</text><line x1="51" y1="83" x2="451" y2="83" stroke="#aaa" stroke-width="0.8"/><text x="26" y="71" font-family="Helvetica" font-size="16">5</text><line x1="51" y1="66" x2="451" y2="66" stroke="#aaa" stroke-width="0.8"/><text x="26" y="54" font-family="Helvetica" font-size="16">6</text><line x1="51" y1="49" x2="451" y2="49" stroke="#aaa" stroke-width="0.8"/><text x="26" y="37" font-family="Helvetica" font-size="16">7</text><line x1="51" y1="32" x2="451" y2="32" stroke="#aaa" stroke-width="0.8"/><text x="48.0" y="171" font-family="Helvetica" font-size="16">12</text><line x1="55.0" y1="151" x2="55.0" y2="155" stroke="#777" stroke-width="1.5"/><rect x="55.0" y="32" width="132.0" height="119" fill="#c5d4de" stroke="#222" stroke-width="1.5"/><text x="180.0" y="171" font-family="Helvetica" font-size="16">18</text><line x1="187.0" y1="151" x2="187.0" y2="155" stroke="#777" stroke-width="1.5"/><rect x="187.0" y="117" width="132.0" height="34" fill="#c5d4de" stroke="#222" stroke-width="1.5"/><text x="312.0" y="171" font-family="Helvetica" font-size="16">24</text><line x1="319.0" y1="151" x2="319.0" y2="155" stroke="#777" stroke-width="1.5"/><rect x="319.0" y="83" width="132.0" height="68" fill="#c5d4de" stroke="#222" stroke-width="1.5"/><text x="444.0" y="171" font-family="Helvetica" font-size="16">30</text><line x1="451.0" y1="151" x2="451.0" y2="155" stroke="#777" stroke-width="1.5"/></svg>
+
+New width slips in centimeters, measured by ruler.
+
+| 13 | 17 | 18 | 21 | 26 |
+|---|---|---|---|---|
+
+Tallies for the three bins    _______    _______    _______
+
+Use the grid below for all three bars.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="127" viewBox="0 0 500 127"><text x="10" y="18" font-family="Helvetica" font-size="16">Frequency</text><line x1="55" y1="30" x2="55" y2="100" stroke="#222" stroke-width="1.5"/><line x1="55" y1="100" x2="451" y2="100" stroke="#222" stroke-width="1.5"/><text x="26" y="105" font-family="Helvetica" font-size="16">0</text><line x1="51" y1="100" x2="451" y2="100" stroke="#aaa" stroke-width="0.8"/><text x="26" y="88" font-family="Helvetica" font-size="16">1</text><line x1="51" y1="83" x2="451" y2="83" stroke="#aaa" stroke-width="0.8"/><text x="26" y="71" font-family="Helvetica" font-size="16">2</text><line x1="51" y1="66" x2="451" y2="66" stroke="#aaa" stroke-width="0.8"/><text x="26" y="54" font-family="Helvetica" font-size="16">3</text><line x1="51" y1="49" x2="451" y2="49" stroke="#aaa" stroke-width="0.8"/><text x="26" y="37" font-family="Helvetica" font-size="16">4</text><line x1="51" y1="32" x2="451" y2="32" stroke="#aaa" stroke-width="0.8"/><text x="48.0" y="120" font-family="Helvetica" font-size="16">12</text><line x1="55.0" y1="100" x2="55.0" y2="32" stroke="#777" stroke-width="1.5"/><text x="180.0" y="120" font-family="Helvetica" font-size="16">18</text><line x1="187.0" y1="100" x2="187.0" y2="32" stroke="#777" stroke-width="1.5"/><text x="312.0" y="120" font-family="Helvetica" font-size="16">24</text><line x1="319.0" y1="100" x2="319.0" y2="32" stroke="#777" stroke-width="1.5"/><text x="444.0" y="120" font-family="Helvetica" font-size="16">30</text><line x1="451.0" y1="100" x2="451.0" y2="32" stroke="#777" stroke-width="1.5"/></svg>
+
+Check the total ______

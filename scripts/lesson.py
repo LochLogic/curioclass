@@ -2682,9 +2682,12 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
     for r in refs:
         i = byid[r]
         ws, seen = [], set()
+        # a readiness question owned by another unit uses that unit's error letters (chemistry day 41, unit 4 H and I)
+        names = errname if i.get('stretch', row['stretch']) == row['stretch'] else dict(
+            {e['letter']: err_name(e['error']) for e in errors if e['stretch'] == i['stretch']}, x=ERR_X)
         for w in (w for w in wrongs if w['item_id'] == r):
             e = w['error']
-            nm = first_lower(errname.get(e, '')) if e and e not in seen else ''
+            nm = first_lower(names.get(e, '')) if e and e not in seen else ''
             what = ('error %s' % e) + (', ' + nm if nm else '') if e else ''
             seen.add(e)
             # a note the register's name beside it already says is dropped; with no letter the note is the meaning,
