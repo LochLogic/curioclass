@@ -15,4 +15,4 @@ Return the previous slip for private reading before the end-of-unit assessment. 
 
 Keep rulers flat. Supply paper, pencils and folders. Enlarge labels or offer raised marks and a scribe who follows the student’s directions. Read prompts as printed. Everyone may pass in public talk or write instead. Partners take a minute each.
 
-Place slips inside folders before the next opening. On days 30 and 31 reserve the first five independent minutes for repair. Coach everyone if more than a third miss, otherwise the largest group. On day 33 compare cleaning for five minutes and correct for five. Give other students a written cue. Keep checks free of coaching.
+Place slips inside folders before the next opening. On days 30 and 31 reserve the first five independent minutes for repair. Coach everyone if more than a third miss, otherwise the largest group. On day 33 compare cleaning for four minutes, apply the assessment contrast for one and correct cleaning for five. Give other students a written cue. Keep checks free of coaching.
