@@ -132,13 +132,13 @@ E102,102,102,folder,student,Keep sealed. Issue with the half slip only.,no
 E103,103,103,folder,student,Keep sealed. Issue with the half slip only.,no
 E104,104,104 108,folder,student,Keep sealed. Issue with the half slip only. Return privately with the marked response on day 108.,no
 E108,108,108,folder,student,Keep sealed. Issue with the half slip only.,no
-feature note,87,87 88 107,folder,student,Revise on day 88 after written feedback.,yes 107
-story note,91,91 92 107,folder,student,Revise comprehension on day 92 after feedback. Exclude the practice comparison.,yes 107
-vote comparison,92,92 93 107,folder,student,Revise on day 93 after written feedback.,yes 107
-seminar record,92,92 96 104 107,folder,student,Revise after day 92 feedback in the next two discussions. Record actual individual turns.,yes 107
-argument versions,100,100 101 102 103 107,folder,student,Keep both drafts and written responses. Revise on day 102 and freeze the publication on day 103.,yes 107
-sentence record,103,103 104 107 108,folder,student,Give each writer version four unmarked at the top for bracket practice. Exclude practice from scoring. Return the written cue for revision on day 104. Include unresolved day 104 cues in the day 108 priority sort.,yes 107
-word explanation,103,103 104 107 108,folder,student,Revise the marked E103 gloss on day 104. Include unresolved day 104 cues in the day 108 priority sort.,yes 107
+feature note,87,87 88 107 108,folder,student,Revise on day 88 after written feedback.,yes 107
+story note,91,91 92 107 108,folder,student,Revise comprehension on day 92 after feedback. Exclude the practice comparison.,yes 107
+vote comparison,92,92 93 107 108,folder,student,Revise on day 93 after written feedback.,yes 107
+seminar record,92,92 96 104 107 108,folder,student,Revise after day 92 feedback in the next two discussions. Record actual individual turns.,yes 107
+argument versions,100,100 101 102 103 107 108,folder,student,Keep both drafts and written responses. Revise on day 102 and freeze the publication on day 103.,yes 107
+sentence record,103,103 104 107 108,folder,student,Give each writer version four unmarked at the top for bracket practice. Exclude practice from scoring. Return the written cue for revision on day 104. Include unresolved day 104 cues on the Feedback sheet for day 108.,yes 107
+word explanation,103,103 104 107 108,folder,student,Revise the marked E103 gloss on day 104. Include unresolved day 104 cues on the Feedback sheet for day 108.,yes 107
 reading log,87,87 91 92 97 98 101 102 107 108,folder,student,Use with the revised feature and story notes. Log completion alone earns no score.,no
 Ames,87,87 88 89 90 91 92 93 96 97 99 100 102 103 107 108,folder,student,Working text. Reserve separate unmarked copies for E90 and E92. Use the released feature for day 103 eligibility repair. On day 108 use clean copies. Keep earlier answers and marks closed until independent work is complete.,no
 Pike and Moss,88,88 92 95 96 97 98 99 100 101 102 103 104 107 108,folder,student,Mark the gap in Pike 7. Release its final three sentences and the word note after E88. Insert both before day 92. Use released Pike 6 to 8 for the day 96 listening repair. On day 108 use clean copies. Keep earlier answers and marks closed until independent work is complete.,no
@@ -155,15 +155,15 @@ short argument,96,96 99,folder,student,Reference or unscored working copy. Respe
 feedback margins,100,100 101 102 103 107,folder,student,"Issue one numbered Feedback margins sheet per writer on day 100. Retain both written comments, the dated peer question and the explained revision through day 107.",no
 keyboard,102,102 103,room,student,One device per writer. Save the editable revision on day 102. Reopen it on day 103 and freeze a separate dated copy.,no
 appeal pair,105,105 108,folder,student,Reference or unscored working copy. Respect release order. Return with the day 105 response in the private folder on day 108.,no
-model scene,106,106,folder,student,Reference or unscored working copy. Respect release order.,no
-agenda editorial,106,106,folder,student,Reference or unscored working copy. Respect release order.,no
+model scene,106,106 108,folder,student,Reference or unscored working copy. Respect release order. Return with its response side in the private folder on day 108.,no
+agenda editorial,106,106 108,folder,student,Reference or unscored working copy. Respect release order. Return with its response side in the private folder on day 108.,no
 publication index,107,107,folder,student,Reference or unscored working copy. Respect release order.,no
-repair routes,108,108,folder,student,Reference or unscored working copy. Respect release order.,no
+repair routes,108,108,folder,student,"One repair, for readers whose starred row is not a language row. First cases on Side 1, second cases on Side 2, kept face down until called. One individual packet per reader.",no
 partner feedback card,90,90 95 100 104 108,folder,student,Reference or unscored working copy. Respect release order.,no
 family note,87,87,folder,student,Reference or unscored working copy. Respect release order.,no
 word notes,87,87 88 92 93 94 96 97 98 101 103 108,folder,student,Reference or unscored working copy. Respect release order. On day 108 use clean copies. Keep earlier answers and marks closed until independent work is complete.,no
 shared player,93,93 94 95 96 104 106 108,media station,room,Plays the teacher’s own recording of the Reading script. Not needed for a live reading. On day 96 display clean Pike 6 and 7 and play or read 6. Cue clean 8 for a retry. Comparisons with the course film wait for it.,no
-numbered stills,94,94 95 104 108,folder,student,"The speech | Numbered stills, on the back of The speech shot list. Shown in order with the reading until the course film is made. On day 95 display Two Amounts 43 to 44 with still 2 and 49 with still 4 for repair. On day 108 use clean copies. Keep earlier answers and marks closed until independent work is complete.",no
+numbered stills,94,94 95 104 108,folder,student,"The speech | Numbered stills, on the back of The speech shot list. Shown in order with the reading until the course film is made. On day 95 display Two Amounts 43 to 44 with still 2 and 49 with still 4 for repair. On day 108 use clean copies. Keep earlier answers and marks closed until independent work is complete. Use stills 1 to 3 for the day 108 framing row.",no
 reading words,87,87 88 89 90,folder,student,Release only the portion for today.,no
 short models,96,96 97 98,room,room,Show the model for today on the board. A home reader gets a copy.,no
 writing page,96,96 100 101 102 103,folder,student,Release only the portion for today.,no
@@ -176,3 +176,6 @@ clean Kenyon,96,96 99,folder,student,"Keep released sections 42 and 43 intact, i
 clean Pike and Moss,97,97 99 100 108,folder,student,Keep the unmarked pair separate from working texts through E108. Release from separate desk pockets with the slip.,no
 clean repair excerpts,97,97 98 99 100 101 102 103 108,room,room,"Display unmarked excerpts separately, retry only after a miss. Put earlier annotations and responses away. Day 97 Moss 2 then Pike 3, day 98 Moss 5 then 7, day 99 Moss 8 then Pike 6 and 7. Day 100 reread Moss 5, repair on Kenyon 43 then Ames 10. Day 101 show only Pike 6’s last sentence and 7’s first, second and fourth, then the first three sentences each of Moss 4 and 7. Day 102 show only Moss 4’s first two sentences and 8’s last, then Pike 3’s second and third and 9’s first. Day 103 Pike 3 or Ames 4 and 8 then Moss 4 or Ames 6 and 7. On day 108 give unmarked copies of the assigned sources and Week 22 passages. Keep each second case separate until transfer.",no
 clean repair excerpts,97,97 98 99 100 101 102 103,room,room,"Display unmarked excerpts separately, retry only after a miss. Put earlier annotations and responses away. Day 97 Moss 2 then Pike 3, day 98 Moss 5 then 7, day 99 Moss 8 then Pike 6 and 7. Day 100 reread Moss 5, repair on Kenyon 43 then Ames 11’s first sentence. Day 101 show only Pike 6’s last sentence and 7’s first, second and fourth, then the first three sentences each of Moss 4 and 7. Day 102 show only Moss 4’s first two sentences and 8’s last, then Pike 3’s second and third and 9’s first. Day 103 Pike 3 or Ames 4 and 8 then Moss 4 or Ames 6 and 7.",no
+Feedback sheet,104,104 105 106 107 108,teacher folder,student,"Four dated component cues, one line for language cues still open from day 103 and one starred row with its repair sheet. Written during each evening’s marking. Released on top of the closed portfolio on day 108.",no
+Language repair,108,108,folder,student,"Given in place of One repair to readers whose starred row is a language row. First cases on Side 1, second cases on Side 2, kept face down until called.",no
+section 4.5 reading script,104,104 108,teacher folder,room,"Voice marks for day 104, E104, the day 108 repair lines and E108. Live reading is practice only.",no
