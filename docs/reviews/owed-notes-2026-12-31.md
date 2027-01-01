@@ -457,3 +457,11 @@ Needs these reads leave for other sections:
 - **Browser checks:** theacropolismuseum.gr stele with decrees of Athena Nike (priestess's pay); worldhistory.org article 927 (landholding, seclusion, priestesses); and as background, the Acropolis Museum work program, worldhistory.org Helots, Durham repository on Lesis.
 - **Biology is closed.** Gate clean, sample 0.9 a day, report in docs/reviews/biology/grade-close-2027-01-01.md.
 - **Tally adds:** World Geography II 8.3: 5 in 6 days.
+
+## World History I 10.3 read (days 143 and 144)
+
+- **Passed,** with the sensitivity fixes in. Two serious faults, both timing, both fixed. Day 140 had too many very short teacher sentences for the style check; that is fixed too.
+- **Key reads, with unit 10:** s10-P144-4 (new key and sample). The sheets behind P143-4 to P143-6 and P144-3 to P144-7 changed.
+- **Owed to day 145:** return s10-X144 with the library and meeting retries. Check that u10-4.md has a fallback for a day with no Partners part.
+- **Browser checks:** the Mohegan Tribe's page on Samson Occom (most important), Poetry Foundation on Wheatley, the Teaching Hard History 6 to 12 introduction, Open Book Publishers on Montesquieu, two Dartmouth Occom pages.
+- Tally add: World History I 10.3 had 2 serious faults in 2 days.
