@@ -15,7 +15,7 @@ A1. Cleveland historical encyclopedia. Delegates founded the association in Clev
 
 A2. National Park Service timeline. Lucy Stone helped lead the new association with strong New England participation.
 
-A3. Original petition to Congress, 1872, National Archives summary. The association sought voting rights in the District of Columbia and territories.
+A3. **Original** Association petition to Congress, February 6, 1872, National Archives. For Washington, DC, and the territories, “enact a law authorizing women who are citizens of the United States … to vote and hold office upon the same terms and conditions as men.”
 
 **Woman’s Christian Temperance Union**
 
@@ -23,7 +23,7 @@ B1. Library of Congress history. The union formed in 1874 against alcohol use. L
 
 B2. Willard archive history. In Illinois in 1879 Willard organized a petition for voting power over alcohol policy. The legislature rejected it.
 
-B3. Original letter, Anna Howard Shaw to Lucy Stone, 1888, archive summary. Shaw reported advocating suffrage in a temperance lecture.
+B3. **Original** Anna Howard Shaw to Lucy Stone, July 18, 1888, Library of Congress. Shaw recalls a temperance advocate asking at her lecture “if I intended to say that woman suffrage was of more importance than prohibition? I replied yes, a hundred times more.”
 
 **National Association of Colored Women**
 
@@ -31,4 +31,4 @@ C1. First minutes, July 21, 1896, summary. Equal delegations from a national lea
 
 C2. National Park Service history. The new Black women’s association elected Terrell and supported suffrage.
 
-C3. Terrell, 1898 speech to suffragists, summary. The national association sought to organize mothers’ meetings across the country. Its Tuskegee branch directed educational work on four plantations. Which effort belonged to each level?
+C3. **Original** Mary Church Terrell to suffragists, February 18, 1898, Library of Virginia. “Through mothers’ meetings, which are a special feature of the work planned by the Association, much useful information … will be disseminated.” She also reports that the Tuskegee branch directed educational work on four plantations. Which effort belonged to each level?

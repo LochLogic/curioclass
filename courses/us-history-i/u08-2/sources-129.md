@@ -17,7 +17,7 @@ National Park Service, Lowell strike history. Women contested mill pay in 1834. 
 
 **Access** Terrell, Black organizer addressing suffragists in 1898, summary. Racial exclusion confined Black women to a few crowded fields and depressed pay.
 
-**Independent report** The same 1913 survey lists factory earnings separately. First-year weekly pay averaged $4.62 in its sample. Neither average identifies the options open to every applicant.
+**Independent report** The same 1913 survey lists factory earnings separately. First-year weekly pay averaged $4.62 in its sample.
 
 | Perspective | Access | Pay | Conditions or unknowns |
 |---|---|---|---|
