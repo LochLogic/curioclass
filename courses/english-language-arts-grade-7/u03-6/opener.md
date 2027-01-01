@@ -50,7 +50,7 @@ Clip one complete row with its route number, letter and both directions to each 
 | 4 P | Move a definition ahead of your first example. | Say what the reader now understands sooner. |
 | 4 R | Select one finding from your speaking notes. | Cross out a stray fact or mark what must stay. |
 | 4 S | Remove a distraction from your sketch. | Label the link that explains your finding. |
-| 4 T | Find a technical term in your notes. | Replace it with a newcomer’s explanation. |
+| 4 T | Find a technical term in your notes. | Replace it with an explanation for someone new to the topic. |
 | 4 U | Mark a shared trial fact. | Name each writer’s priority before judging disagreement. For One repair, cite both disease sources. Contrast fresh and earlier emphases. Justify changing or keeping your claim. |
 | 4 AB | Name the relationship between two linked sentences in your article. | Replace a listing word with a connector that shows that relationship. |
 | 4 X | Name an owner and deadline for your discussion task. | Mark when to check progress. |
@@ -59,4 +59,14 @@ Clip one complete row with its route number, letter and both directions to each 
 
 ## Content notes
 
-Preview disability, waste, enslavement and deaths. Offer private listeners, accessible orientation and enlarged text. Record reading support. Keep files local. No health disclosures, illness images or demonstrations.
+Tell the class that pages name illness, waste, enslavement, paralysis and death. Never put disability on a list of things to warn about. Anyone may pause, pass aloud, sign, write a reply or use a private listener. Offer accessible orientation and enlarged text and record reading support. Keep files local. No illness images or demonstrations. No one has to share health information here, and anyone can always tell a trusted adult.
+
+Someone in the room may be disabled or love someone who is. A disabled person is never a warning. Say “had polio,” not “victim” or “suffered from.” Many people who had polio are alive today and speak for themselves ([Post-Polio Health International](https://post-polio.org/)).
+
+Families differ about vaccines, and some people cannot have one. Keep the facts as the pages state them. Never ask who is vaccinated. Say, “We are checking sources, not judging families.” Measles spread widely in the United States in 2026, and some people died. A student may know someone who was ill. If a talk says measles is eliminated in this country, correct it. The United States lost that status in 2026 ([CDC](https://www.cdc.gov/measles/data-research/index.html)).
+
+Never let a disease be blamed on people who are ill or poor, on a country or on migrants. People who lack safe water are not at fault. Never look to a student to speak for a people, a family or disabled people.
+
+If someone says a slur, or mocks an ill or disabled person, an accent, a stutter, a poor place or a family’s health choice, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. Treat “monkeys” from E2 or E5 as a slur if anyone uses it against a person.
+
+**Talk notes, day 83.** Tell visitors and their teacher beforehand that talks may name illness, waste, paralysis and death and that they may step out at any time. Accept signing or a speech device. Plan audience and timing with a student who stutters. Never lower a mark for an accent, a stutter or the way a disabled student looks, moves or speaks. Judge whether the chosen listener can follow. Follow school rules on recording. A student who declines performs live for you. Delete the files when the school’s record rules allow.
