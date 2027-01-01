@@ -21,7 +21,7 @@ U.S. Constitution, section 1 of each amendment. National Archives, public domain
 
 *Abridged* means reduced. *Previous condition of servitude* means having been enslaved.
 
-National Park Service, history of Black women’s organizing. Some campaigners supported immediate protection for Black men. Others demanded women’s inclusion at the same time. Stanton and Anthony also made racist arguments about Black men.
+National Park Service, history of Black women’s organizing. Frances Ellen Watkins Harper, a Black suffragist, supported the Fifteenth Amendment. Elizabeth Cady Stanton and Susan B. Anthony objected to Black men voting before white women and made racist arguments about Black men. Harper later said Black women needed the vote even more than white women.
 
 National Archives suffrage history. Opponents of proceeding without women organized a separate association.
 

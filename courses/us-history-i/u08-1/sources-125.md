@@ -7,9 +7,9 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Where did the story start?
 
-Content note. This record discusses racist mob killing without descriptions of injury. You may use the publication history alone.
+Content note. This record discusses the lynching of Black people and an assault accusation, without descriptions of injury. You may use the publication history alone.
 
-Ida B. Wells, Southern Horrors, 1892, preface and reporting, summaries. Wells explains that much of her pamphlet appeared earlier in a newspaper. She challenges published accusations against people killed by mobs. In one case she cites a correspondent reporting that the accused was innocent. A correspondent sends news from a place.
+Ida B. Wells, Southern Horrors, 1892, preface and reporting, summaries. Wells, a Black journalist, investigated lynching, which is mob killing outside the law. Much of her pamphlet appeared earlier in a newspaper. She challenges accusations used to excuse lynching Black people. In one case a correspondent (someone who sends news from a place) reported that the man killed was innocent. Wells adds that the girl involved said her attacker was white.
 
 **Modern transit file, invented**
 
@@ -21,7 +21,7 @@ Dispatcher’s own Monday departure log. First bus out at nine.
 
 **Independent files. Choose one Wells selection.**
 
-Press response. Wells presents one Memphis editorial attacking her paper, then describes a second paper printing that editorial with a hostile comment of its own.
+Press response. Wells presents one Memphis editorial attacking her paper. A second paper copied it and added its own call for violence against the writer. Threats kept Wells from returning to Memphis.
 
 Publication history instead. In her preface Wells says earlier gifts fell short and an October 5 effort made printing possible. Her dedication thanks Black women in New York and Brooklyn for that evening at Lyric Hall.
 
