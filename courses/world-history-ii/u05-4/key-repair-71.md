@@ -42,7 +42,7 @@ Use Russia for 1, economics for 2, regimes for 3 and aggression for 4. For repea
 | 37 · 3a control O | [[s05-P72bank37]] | Disagreement. |
 | 38 · 3b rise E | [[s05-P72bank38]] | King in 1922, Stalin’s party allies by 1928, German elites in 1933. |
 | 39 · 3b repression P | [[s05-P72bank39]] | Accept Blackshirt violence, Soviet purges or Nazi censorship as appropriate. |
-| 40 · 3b persecution P | [[s05-P72bank40]] | Italian or German laws excluded Jews. Soviet coercion devastated Kazakh herders. |
+| 40 · 3b persecution P | [[s05-P72bank40]] | Italian or German laws excluded Jews. Soviet seizures brought famine to Ukrainian farmers and Kazakh herders. |
 | 41 · 4 critique G | [[s05-P72bank41]] | Need a record of conduct. |
 | 42 · 4 failures AG | [[s05-P72bank42]] | Oil escaped the sanctions. Arms reached combatants despite non-intervention. |
 | 43 · 4 responses Q | [[s05-P72bank43]] | Britain moved to war. |
