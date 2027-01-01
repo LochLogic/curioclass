@@ -1,0 +1,105 @@
+STATUS: FAIL
+Line: section chemistry 3.2
+
+## Reader: clock (its own verdict: fail)
+
+I read the complete section plan, all 13 supporting pieces, the unit plan, the applicable course rules and the relevant ledger rows. I traced the practical and paper routes for six groups of five, including preparation, equipment release, individual turns, repairs, cleanup and marking. The section needs changes before the final read. The principal problems are unassigned time during cleanup and measurement turns, and insufficient opening time for widespread errors.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `docs/courses/chemistry/u03-2.md:65` and `courses/chemistry/u03-2/opener.md:17` | FIRM | one-adult | On all four practical days, the common cleanup takes 60 + (5 × 45) + 15 = 300 seconds. The washing itself fits. At each sink the last student has 180 seconds before washing and the first has 180 seconds afterward. Across six sinks, 24 students have no named work during each turn. The simultaneous gear return is already over. The additional two minutes on days 35 and 36 precede this gap. This breaks the two-minute limit for unassigned time and kit lesson 25. | Keep all washing minutes. Assign a five-turn routine using the existing display and dry desks. Before washing, students orally reconstruct the procedure, identify a failed-reading condition and rehearse a measurement limit without touching paper. After washing, they move directly to dry desks and audit their own visible strip entries for observer, step, missing observations and reasons. Give the first and last students work for all four other turns. Print this routine in the opener and refer to it on all four days. |
+| `docs/courses/chemistry/u03-2.md:39–50,88,113,138–141,164` | FIRM | timing | Field 4 promises a five-minute comparison for widespread misses. `s03.md:100` requires five to ten minutes at the next opening. On day 34, master verification and retrieval take 60 + 60 seconds, leaving 180 seconds for a widespread B repair. On day 37, the cue and snapshot likewise leave 180 seconds for H or E. Each is 120 seconds short of the promised 300. Day 36 allocates all 180 opening seconds to return, retrieval and procedures, putting the entire 300-second G repair after the investigation. The 45-minute versions do not recover these opening minutes. | Write a separate widespread-miss opening for each affected day. Protect five minutes for the principal comparison. On days 34 and 37, integrate retrieval into that comparison and move unrelated retrieval or verification into a separately timed part. On day 36 move the G comparison to the opening when widespread, using its five Share minutes. Keep the smaller group and written-cue routes distinct. Recalculate both period lengths and update the receiving handback row. |
+| `docs/courses/chemistry/u03-2.md:166` | FIRM | one-adult | All five students mark the ice boundary before the direct ruler rotation. The rotation then takes 5 × 45 = 225 seconds per bottle. The last reader has 180 seconds before the direct turn and the first has 180 seconds afterward. No continuing task is assigned to the other four during these turns. The generic operator job cannot involve moving the bottle, which is reserved for the teacher. This affects the full and short practical day 37. | Define the other four jobs for every 45-second turn. Have students independently check the base and band against the retained outline, identify a distorted or blurred edge, record the reader and scale step, and signal the interval. Rotate these jobs with the direct reader. Keep all five direct readings and the prohibition on moving the bottle. |
+| `docs/courses/chemistry/u03-2.md:59,115–117` and `courses/chemistry/u03-2/station-35.md:13–25` | FIRM | timing | The day 35 paper route inherits 12 minutes of rounds and seven minutes of replacement cleanup. Its entire data set has six resting positions and one unsuitable spare pair. After spending 720 seconds choosing, reading and flagging the three pairs, students are assigned another 420 seconds to check safety and audit sources. All six readings have the same supplied source. Even allowing 30 seconds per reading for a second audit and 60 seconds for the spare pair uses 240 seconds, leaving 180 seconds without a distinct task. This remains on the short route. | Give the paper route separate timed work. Use its seven replacement minutes for two minutes checking the three pairs against the chosen controls, two marking which claims the unequal spare pair cannot support, and three revising the approved plan to handle obscured grains, lost grains and differing slopes. Put the revision directions on the existing station record or comparison grid. |
+| `docs/courses/chemistry/u03-2.md:67,155–158` | SOFT | timing | The regular marking sums are correct. Thirty notebook entries at 20 seconds take ten minutes. Thirty account comments at 60 seconds plus the notebook sort take 40 minutes. The separate missed-work allowances of eight minutes per panel and fifteen plus ten minutes per account have no identified supervised session. They cannot simply be added to a five-minute opening. | Name the supervised makeup session and the independent work available to everyone else if it occurs during a lesson. Specify how a student owing both products receives the full 8 + 15 minutes before feedback and a separate ten-minute revision. |
+| `docs/courses/chemistry/u03-2.md:106,131,140` | SOFT | timing | Preparation depends on ready stock and a rehearsed route. Day 35 allows 360 seconds for 36 soil portions, including 18 water additions and records. Day 36 allows 360 seconds for 72 reaction chips plus 12 comparison pieces. Six ten-second dispensing stops consume the full first minute of each round before movement. The explicit records and staggered-start fallbacks prevent a definite overrun finding. | State that the rehearsal measures the complete dispensing circuit, including travel. Require pre-sorted, verified kits and measured preparation totals, including covering portions, labeling, folding and equipment cleaning. Retain the records fallback whenever the complete routine exceeds its allowance. |
+
+**Counts:** 4 FIRM, 2 SOFT.
+
+**Data fixes for the lead:** In `data/plans/chemistry/handbacks.csv:87`, change the `35,36,s03-X35` routing to include the five-minute opening repair for widespread G and retain the smaller-group route in the note. Keep the existing five-minute allocation. Expand `materials.csv:104`, `station gear`, to identify the measuring and dispensing equipment, strainers, catch tubs, clocks, rulers and labeling supplies required by the practical routes. The existing row names only part of the station equipment.
+
+**For the layer above:** None. The unit permits the required work when the section redistributes its minutes. The existing 30-student room remains conditional on the local safety and supervision checks.
+
+**For the layers below:** Carry the cleanup rotation through days 34–37, the widespread repair routes through days 34–37, the ruler jobs through day 37 and the paper-route revision through day 35. The separate Launch timing finding appears in the days report.
+
+**Checked / not checked:**
+- Checked the section plan, opener, account, contrasts, reusable strips, station table, four station records and four independent panels against the supplied equipment and timing.
+- Checked the unit's preparation, supervision, cleanup and assessment allocations, the relevant CSV rows, the preceding comparison-grid instructions and dated retry cues.
+- Checked the published [secondary laboratory safety guidance](https://www.acs.org/content/dam/acsorg/chemical-safety/documents/acs-guidelines-chemical-lab-safety-secondary-schools.pdf#page=82) and [laboratory supervision and layout recommendations](https://www.acs.org/education/policies/middle-and-high-school-chemistry/classroom-and-lab-facilities/lab-layout.html). The latter recommends a maximum of 24 students. I used the requested 30 for the timing audit and did not treat that recommendation as a local legal limit.
+- No stock-specific safety sheets, actual room layout, freezer pilot or classroom trial were verified. Timing estimates use the brief's allowances and the printed actions. No finding rests on remembered outside evidence.
+- Mechanical checks, blind solving and general question and handoff review were excluded by the assigned division of work.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: questions (its own verdict: fail)
+
+I read the full section plan, all thirteen supporting pieces, the unit plan and the relevant course and data records. The four notebook exits introduce distinct situations. The section needs changes before final reading because one independent drawing reproduces its model and two scientific claims exceed the support in the cited references.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `docs/courses/chemistry/u03-2.md:167`, `courses/chemistry/u03-2/insets.md:23-32` | FIRM | content | The plan directs students to sketch open ice spacing from the molecular inset. The inset already draws the entire contrast required by `s03-P37-3`, with six equal-size molecules in each arrangement. A student can reproduce the ice portion without reasoning about a new case. This breaks the independent-work rule in `lessons.txt`, point 46. | Keep the inset for teaching, then cover it. Give students a different starting arrangement with eight water molecules and ask them to draw the frozen arrangement, preserving the count and explaining the change in occupied space. Keep the dissolved-material route. Change `s03-P37-3` and its key accordingly. |
+| `docs/courses/chemistry/u03-2.md:13`, `courses/chemistry/u03-2/opener.md:13` | FIRM | content | The plan says vinegar speeds the comparison, and the opener calls the classroom comparison faster. C3S18 establishes the vinegar-carbonate reaction using crushed samples. C3S0 describes natural cave dissolution. Neither establishes a comparative reaction rate for these intact chips, vinegar concentrations and groundwater conditions. This exceeds the cited evidence under `lessons.txt`, point 13. | Replace both claims with “Vinegar supplies a different acid for a classroom comparison. Its bubbles cannot establish a natural cave-growth rate.” Make the same correction on day 36, line 71. |
+| `docs/courses/chemistry/u03-2.md:13`, `data/plans/chemistry/sources.csv:63` | FIRM | content | C3S2 supports polarity and disruption of attractions in salt. Its linked page describes a salt molecule and does not explicitly establish the separate charged particles remaining dispersed in water or define solubility. Those are distinct claims used in the section and day 37 teaching. The ledger records the concepts but the named chemistry reference does not establish all of them. | Add the verified [ACS explanation of salt dissolution](https://www.acs.org/middleschoolchemistry/lessonplans/chapter5/lesson3.html), particularly its discussion of separated ions and solubility. Retain the scientifically correct ionic wording. |
+| `docs/courses/chemistry/u03-2.md:28`, `courses/chemistry/u03-2/panel-34.md:13` | SOFT | key | The panel asks for measurement choices and uses without making clear that the entire baseline record is expected. The key requires six distinct entries. The day practices all six, so there is a route to the answer. | Ask students to annotate a complete starting record for their own bottle, explaining how each entry helps interpret a later comparison. Preserve the six requirements and the separate evidence-limit question. |
+
+Counts: 3 FIRM, 1 SOFT
+
+Data fixes for the lead:
+
+- `sources.csv`, add an unused ID such as `C3S23`, kind `teacher reference`, title `Why Does Water Dissolve Salt?`, author `American Chemical Society`, URL `https://www.acs.org/middleschoolchemistry/lessonplans/chapter5/lesson3.html`, rights `paraphrase only. Facts in original wording.`, difficulty `Teacher background`, why `Water separates sodium and chloride ions that remain dispersed. Solubility describes the amount that can dissolve under stated conditions.`, days `36 37`, use `background`, status `checked: 2026-12-31`, note `Reference only.`
+- `items.csv:342`, `s03-P37-3`, replace the second sentence with “A separate liquid sample contains eight water molecules. Draw that sample after freezing and explain the change in occupied space.” Require eight unchanged molecules in a more open arrangement, alongside the existing dissolved-material route. Update the answer and samples to match.
+- `items.csv:297`, `s03-X34`, if taking the SOFT clarification, change the stem to match the revised panel and section prompt.
+
+For the layer above:
+
+- `docs/courses/chemistry/s03.md:21` also describes vinegar as accelerating the analog. Use the different-acid wording above. [Solution Caves](https://www.nps.gov/subjects/caves/solution-caves.htm) establishes the natural process, and [The Fate of Calcium Carbonate](https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/fate-of-calcium-carbonate.html) establishes the classroom reaction. Neither supplies the matched rate comparison.
+
+For the layers below:
+
+- Carry the independent drawing and source corrections into day 37 and the acid comparison correction into day 36.
+- The days report identifies additional question, key and home-teaching faults.
+
+Checked / not checked:
+
+- Checked all section prompts against unit field 5 and U3, including the evidence reused for R1.
+- Read the drawing source for all four station records, the molecular inset and both illustrated exit panels. The six starting widths are 55, 56, 55, 54, 56 and 55 mm. The corresponding final widths are 57, 57, 58, 56, 58 and 56 mm.
+- Verified [open ice structure and density](https://iapws.org/faqs/faq1), [weathering and ice expansion](https://www.nps.gov/subjects/erosion/weathering.htm), [water polarity](https://www.usgs.gov/water-science-school/science/water-qa-why-water-universal-solvent), [runoff and gravity](https://www.usgs.gov/water-science-school/water-cycle), [sediment and rock formation](https://www.nps.gov/subjects/geology/sedimentary.htm), and the [secondary laboratory safety guidance](https://www.acs.org/content/dam/acsorg/about/governance/committees/chemicalsafety/publications/acs-secondary-safety-guidelines.pdf).
+- The station data are identified as invented. The anticipated errors are marked from memory in the plans. No finding depends on an unverified remembered scientific fact.
+- Mechanical checks, timing, handoffs, physical printing and stock-specific safety verification were outside this reader's assignment.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: promises (its own verdict: fail)
+
+I read the complete section plan, all 13 supporting pieces, the unit plan, the applicable course rules and ledger rows, and the receiving and sending pages. Section 3.2 is not ready for final read. Its investigation order, repair arrangements and station instructions conflict with requirements that teachers need to follow. The four independent panels and the comparison account do preserve their item wording.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u03-2.md:91-92,116-117,141-142` | FIRM | mechanical | Both day-shape reports flag days 34, 35 and 36. Share precedes On your own. `DEFAULTS.md:6` puts Share after individual recording. The same fault appears in the three day files. | Put On your own before Share on all three days and update the corresponding day files. Preserve the assigned repairs when moving the parts. |
+| `u03-2.md:39,43-50,88,113,138-141,164` | FIRM | handoff | `s03.md:100` promises a five-to-ten-minute opening repair when more than a third miss a relationship. The section instead routes the day 35 movement error G to day 36 Share, and gives day 36 only three opening minutes. Its general instruction also sends smaller groups to Share before individual work, contrary to the unit's independent-work conference and `DEFAULTS.md:12`. | Give the widespread G repair five opening minutes on day 36. Integrate the fresh-start retrieval into that comparison and retain the chip prediction before release. Put smaller repair groups in named independent-work intervals. Update the section's routing paragraph, both affected day pages and the handback row together. |
+| `u03-2.md:44,134,141` | FIRM | handoff | The section promises a parallel day 36 Share card for a persistent M error. `insets.md:17-21` supplies only the drop and grain contrasts for day 36. The day instead asks students to box a fixed chip type, and its short version protects G alone. The promised M comparison has no supplied card or protected route. | Add a separate day 36 M row to Station contrasts showing two comparisons, one changing both factors. Give the student a fixed-factor mark to make and check. Name its protected independent-work minute in the plan and day, including the short path. |
+| `u03-2.md:65,115,140` and `opener.md:15` | FIRM | other | The common practical routine assigns one reader, operator, timekeeper, observer and recorder. Day 35 requires two simultaneous pourers and two readers. Day 36 requires four simultaneous observers and a timekeeper. Following the common directions leaves the wrong jobs staffed. | Limit the five general jobs to the bottle setup. Print the day 35 and day 36 assignments and rotations in the common routine and opener. Specify that all five take direct bottle readings on day 37. |
+| `u03-2.md:39` | SOFT | other | “Above ten misses in thirty” gives the intended threshold for the example class but loses the general rule for smaller classes. The day pages use the more useful proportion. | Say “more than a third of the class, counting nearly and not yet together.” |
+| `u03-2.md:189` | SOFT | other | The list of work still to make includes the four sequences, washable grids, cup outlines and account form, all present in the section folder. This obscures the remaining preparation and verification work. | Remove the completed pieces from this list. Retain the outstanding station, stock, pilot and safety checks. |
+
+Counts: 4 FIRM, 2 SOFT.
+
+Data fixes for the lead: Change `handbacks.csv:87`, `s03-X35`, from `where=Share` to `where=Warm-up`, retaining `from_day=35`, `to_day=36` and `minutes=5`. Describe the grain breakdown, travel and settling comparison in the note. Coordinate the receiving part with the section repair above.
+
+For the layer above: None. The unit already specifies the opening repair, independent conference and practical controls needed here.
+
+For the layers below: Apply the investigation-order and repair corrections to `d034.md`, `d035.md` and `d036.md`. The separate day findings below cover the missing preparation, evidence, support and alternative-room handoffs.
+
+Checked / not checked:
+
+- Read the complete section plan and pieces, `s03.md`, the relevant scope, frame and course defaults, the specified engine and lesson rules, and the applicable CSV rows.
+- Traced the day 33 comparison grids, notebook cues, station records, independent panels, written account, subsequent revision and assessment.
+- Both `dayshape.py report` invocations identified the three section-plan order faults. `frame.py check chemistry` reported zero failures.
+- The normal lesson check encountered an unavailable temporary directory. The read-only rerun without browser printing reported zero failures for all 13 pieces and four day files. Printed page fit was not checked.
+- This was the promises and mechanical-check read. Independent timing, blind solving and external scientific verification were outside this reader's assignment. No finding relies on an outside source or an unverified recollection. The unit's anticipated error examples are identified as memory-derived in its own register.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs).
+
+<!-- read-hashes {"section:chemistry:3.2": {"courses/chemistry/u03-2/account.md": "f2c8baf43b26c296", "courses/chemistry/u03-2/insets.md": "45559b942e204885", "courses/chemistry/u03-2/opener.md": "60af60aeee35abb2", "courses/chemistry/u03-2/panel-34.md": "944ff88bccaeaafb", "courses/chemistry/u03-2/panel-35.md": "1c24fc27d6dfaef5", "courses/chemistry/u03-2/panel-36.md": "9817dddc716f808e", "courses/chemistry/u03-2/panel-37.md": "c643cefdbd0eb8af", "courses/chemistry/u03-2/station-34.md": "573e4d5d3c2a9e80", "courses/chemistry/u03-2/station-35.md": "9f300359052ed140", "courses/chemistry/u03-2/station-36.md": "a07106ea8a2e724f", "courses/chemistry/u03-2/station-37.md": "cd9e236ec3bce0c3", "courses/chemistry/u03-2/strips.md": "ba7907b669f60d84", "courses/chemistry/u03-2/table.md": "1871789f34fade27", "docs/courses/chemistry/u03-2.md": "84d9d974ff6198be"}} -->
