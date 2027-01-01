@@ -1000,7 +1000,7 @@ s09-P127-9,Matching totals mean equal richness.,,,B,Count species separately fro
 s09-P127-10,Any drop proves the trap worked.,,,C,Check the treated result against the cutoff and compare both changes.
 s09-P127-8,Popularity makes up for Sunday closures.,,,E,Apply the daily access requirement before weighing popularity.
 s09-P128-9,Fourteen extra adults mean fourteen extra species.,,,B,Compare both changes and explain why more individuals need not add species.
-s09-P131-7,The change in light makes this chain a loop by itself.,,,D,Trace the open chain and propose a plausible effect back on an earlier variable.
+s09-P131-7,The change in fish makes this chain a loop by itself.,,,D,Trace the open chain and propose a plausible effect back on an earlier variable.
 s09-P133-1,The promised reduction excuses excess litter.,,,E,Separate the promise and compare both measured masses and times with their limits.
 s09-P133-2,Several generations pass before the next breeding season.,,,x,Compare the loss with the time needed for several generations.
 s09-P133-3,Release captures dissolved pollutant by settling particles.,,,x,Link the missing feature to its reading and predict a direction before testing.
@@ -1041,7 +1041,7 @@ s09-P138-5,The source proves the entire local result.,,,C,"Follow the cue, check
 s09-P138-6,One good result outweighs every failed requirement.,,,E,Connect a priority to a specific trial and sacrifice.
 s09-P138-7,A bargain excuses a rating below the minimum.,,,E,Reject the undersized support and compare both totals separately.
 s09-P140-1,The rise after installation proves cause.,,,C,Identify a matched comparison without the change.
-s09-P140-2,The strongest fish score excuses the excess cost.,,,E,"Check only the assigned application. For B require two drawn catches of twelve each, with two and five native species circled separately. Explain what the equal totals hide using the drawings. Accept any valid mixtures. For other letters accept a supported test, comparison, return or feasible order."
+s09-P140-2,The strongest fish score excuses the excess cost.,,,E,"Check only the assigned application. For B require two drawn catches of twelve each, with two and five native species circled separately. Explain what the equal totals hide using the drawings. Accept any valid mixtures. For C explain the equal gains, give both differences and interpret each without claiming proof of cause. For other letters accept a supported test, comparison, return or feasible order."
 s09-P140-3,I kept the highest score even though a service failed.,,,E,"Identify the original link, relevant evidence and justified correction or supported limitation. Accept any assigned focus."
 s09-P138-8,The higher final count proves restoration worked.,,,C,Compare both gains and qualify the claim using the initial difference.
 s09-P135-7,Equal numbers of fish mean equal species richness.,,,B,Count individuals and distinct species in each sample. Identify equal abundance and greater richness in the second.
@@ -1055,3 +1055,167 @@ s09-P140-13,More J bees prove greater richness.,,,B,"Count distinct species, dis
 s09-P140-14,The rise proves dimming caused the entire gain.,,,C,Compare gains in both versions. Explain how the relative change shifts and why neither comparison proves the claim.
 s09-P140-15,Starting the fan alone completes the loop.,,,D,"Close and classify the working loop. Trace both failures, distinguishing a stopped fan from blocked airflow and identifying the lost return."
 s09-P140-16,The 98 points excuse the excess load.,,,E,Screen before ranking at both loads. Recheck all three against both final limits and rank only eligible gardens.
+s10-X141,Graph catch alone to describe both systems.,,,E,"Link users, fish and birds with arrows. Use delivery and prey evidence without assuming a cause."
+s10-X142,Only the starting fish belong inside.,,,E,"Name the local system, year, annual demand with units and a justified exclusion."
+s10-X143,Restart from 60 to get 62 twice.,,,A,"Save linked calculations with both hand checks, including attached paper. Accept equivalent formulas. Carry an arithmetic slip once."
+s10-X144,A matching run would prove the rule works.,,,B,Give a plausible change tied to the discrepancy. Flag an explicit claim that agreement proves the rule. Do not require a separate statement about proof.
+s10-X145,Catch alone settles both outcomes.,,,E,Relate unchanged demand and possible supply limits to a separate species risk. Accept qualified alternatives.
+s10-X145,More fish always means greater diversity.,,,D,Relate unchanged demand and possible supply limits to a separate species risk. Accept qualified alternatives.
+s10-X146,Rename losses to repair the rule.,,,F,Save a working update accounting for distinct losses and explain the change from the record.
+s10-X147,Choose speed despite inadequate service.,,,G,A. Choose gear by applying both limits. B. Use the overlap to say neither is shown to save more and name a matched field comparison of survival.
+s10-X147,These trials guarantee field success.,,,B,A. Choose gear by applying both limits. B. Use the overlap to say neither is shown to save more and name a matched field comparison of survival.
+s10-X148,Set the constant to one and call it a new relationship.,,,F,"Retain the original, save a responsive relation justified by all observations and save outputs for both gear settings. Accept equivalent fits."
+s10-X149,Predict only fish left inside.,,,E,Show a plausible path inside the fishery and a linked effect on the other system.
+s10-X150,Pick whichever leaves more fish.,,,E,Justify linked measures against both pressures relative to current practice. Accept other testable designs.
+s10-X151,Compare only final fish totals.,,,E,Specify a plausible improvement and matched comparisons at both starts with linked outcomes.
+s10-X152,The run confirms all three.,,,B,Classify all three and link a suitable field comparison to either unresolved claim.
+s10-X153,Changing the caption changes the modeled loss.,,,F,"Reconcile against evidence, recompute and qualify the claim. Either supported value works."
+s10-X155,Extra fish prove greater diversity.,,,D,"Separate native richness, focal abundance and unknown overall abundance."
+s10-E1,A new color corrects mortality.,,,F,"A 6 for justified implemented update. B 8 for runs linked to prey and mortality. C 6 for matched control and limits of inference. D 6 for supported improvement. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E1,These runs establish field causation.,,,B,"A 6 for justified implemented update. B 8 for runs linked to prey and mortality. C 6 for matched control and limits of inference. D 6 for supported improvement. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E2,Apply growth to the initial stock every year.,,,A,"A 8 for working linked formulas with units. B 8 for both supplies, stock trajectories and ecological benefit. C 6 for explaining both annual percentage bases and why the assumed cutoff can prevent recovery even when harvest stops. D 2 for explaining a supply consequence of cooling failure at unchanged catch. E and F 2 each for a possible price effect and justified choice. Seal dated G for item 3 only. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E2,Only fish matter.,,,E,"A 8 for working linked formulas with units. B 8 for both supplies, stock trajectories and ecological benefit. C 6 for explaining both annual percentage bases and why the assumed cutoff can prevent recovery even when harvest stops. D 2 for explaining a supply consequence of cooling failure at unchanged catch. E and F 2 each for a possible price effect and justified choice. Seal dated G for item 3 only. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E2,More fish guarantee greater biodiversity.,,,D,"A 8 for working linked formulas with units. B 8 for both supplies, stock trajectories and ecological benefit. C 6 for explaining both annual percentage bases and why the assumed cutoff can prevent recovery even when harvest stops. D 2 for explaining a supply consequence of cooling failure at unchanged catch. E and F 2 each for a possible price effect and justified choice. Seal dated G for item 3 only. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E2,Recovery is certain once fishing stops.,,,C,"A 8 for working linked formulas with units. B 8 for both supplies, stock trajectories and ecological benefit. C 6 for explaining both annual percentage bases and why the assumed cutoff can prevent recovery even when harvest stops. D 2 for explaining a supply consequence of cooling failure at unchanged catch. E and F 2 each for a possible price effect and justified choice. Seal dated G for item 3 only. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E3,The bird score excuses overspending.,,,G,"A 8 including dated G once and comparison of within-system and cross-system effects. B 6 for implemented improvement against all five limits. C 6 for changed start and mechanism. D 6 for seven criteria, ranking and uncertainties. Allow tied feasible choices with support. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E3,Model success guarantees field success.,,,B,"A 8 including dated G once and comparison of within-system and cross-system effects. B 6 for implemented improvement against all five limits. C 6 for changed start and mechanism. D 6 for seven criteria, ranking and uncertainties. Allow tied feasible choices with support. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E4,Only rename soaking.,,,F,"Save a functioning phase rule, justify the new interval and explain matched tests. Score implementation, evidence-based revision and explained tests 3/2/2. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E5,Stock alone establishes sustainability.,,,E,"Use working linked stock and demand rows, a dated reason for revision and an explained comparison of human and species outcomes. Score implementation, evidence-based revision and explained tests 3/2/2. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-E6,Only compare fish left.,,,E,"Use linked tests with saved predictions, a justified change and explained matched retests across starts. Score implementation, evidence-based revision and explained tests 2/2/2. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-P141-1,Only a larger stock can increase landings.,,,x,Connect a different influence to catch.
+s10-P141-2,It grows by two.,,,x,Show a decline.
+s10-P141-3,The total is 24 units.,,,x,Use the product to support a possible effect.
+s10-P141-4,Track catch alone.,,,E,Test both features together against a baseline for food and injury outcomes.
+s10-P141-5,Every adult grows a new inherited coat.,,,x,Predict a shift across generations.
+s10-P141-6,Show only catch and renewal.,,,E,Connect a human decision to resource change and whale exposure. Flag uncertain links.
+s10-P142-1,The park should be pleasant.,,,x,Give an access measure and interval.
+s10-P142-2,The gain is ten fish.,,,x,Use the initial count as the percentage base.
+s10-P142-3,Metric tons per resident.,,,x,Cancel residents and keep the time unit.
+s10-P142-4,The catch of 27 settles the supply question.,,,E,Distinguish catch from usable supply.
+s10-P142-5,Report 122 metric tons alone.,,,E,"Keep both user groups, units, crossing flow, starting stock and checked gaps."
+s10-P143-1,"Only the spaces matter, so omit pairs from the account.",,,E,Use pairs and spaces to explain occupancy and justify excluding the outside movement.
+s10-P143-2,Start each season with 72.,,,A,Check the smallest limit and carry each close forward.
+s10-P143-3,Return to 72 for the second season.,,,A,Save linked rows and trace the changed result through later starts.
+s10-P144-1,36 milligrams is the concentration.,,,x,Identify the measure per volume.
+s10-P144-2,The last point must be the outlier.,,,x,Read both coordinates with catch in metric tons.
+s10-P144-3,Keep the start at 47.,,,A,Carry the changed close forward.
+s10-P144-4,The higher catch caused the survey increase.,,,x,Use dated evidence from each series and explain why the comparison cannot establish causation.
+s10-P144-5,A rising run verifies the rule in nature.,,,B,Keep both versions and explain what the observed direction leaves unresolved.
+s10-P145-1,Equal numbers of individuals guarantee equal variety.,,,D,Compare distinct species names.
+s10-P145-2,Predict fish left alone.,,,E,Pair a human measure with a separate species outcome.
+s10-P145-3,Stocks always rise once harvest ends.,,,C,Contrast closure outcomes and name independent evidence.
+s10-P145-4,The stock alone tells whether the fleet meets all needs.,,,E,"Keep separate comparisons for cap, cost, use and yield with both systems and a conditional loss."
+s10-P146-1,Leaving one area means the species is extinct.,,,x,Show a possible movement of the occupied area.
+s10-P146-2,The move immediately creates a new species.,,,x,Link reproductive success to change over generations.
+s10-P146-3,Unknown causes are all strikes.,,,x,Identify the vessel pathway.
+s10-P146-4,Both catches must be equally diverse.,,,D,A. Circle each distinct species once and compare richness at equal abundance. B. Explain how trips could change fleet costs and whale exposure. Require only the assigned box.
+s10-P146-5,Rename the pooled cell without changing references.,,,F,"Save both formulas with baseline agreement, one independent test, the floor test and a reason."
+s10-P147-1,Both measures improve automatically.,,,x,Interpret both records as a noise benefit and a loss of travel opportunities.
+s10-P147-2,A new heading makes the fixed cell respond.,,,F,Trace the input that can change the result.
+s10-P147-3,The 09:00 passage is exposed because the line hangs throughout the wait.,,,x,Match 11:03 to the rising line. Accept equivalent explanations.
+s10-P147-4,Choose gear because survival outweighs the expense ceiling.,,,G,Compare both counts for each trial against baseline. Screen both limits and weigh survival against time and expense.
+s10-P147-5,The speed run proves what caused the field change.,,,B,Identify the traffic change and qualify the causal claim.
+s10-P148-1,A successful watch simulation proves what happened in that season.,,,B,Hold traffic steady and change the schedule.
+s10-P148-2,The best survival score excuses blocked access.,,,G,"As assigned, isolate the route at matched traffic or reject it for blocking required access. Accept equivalent controls."
+s10-P148-3,Rename soaking as all gear losses without changing the calculation.,,,F,Save both rules and relate each of four survivor and next-count pairs to the independent observation and exposure test.
+s10-P142-6,West to East stays internal.,,,x,Reconcile both gaps and show how the crossing changes.
+s10-P143-4,Neither group matters because the stock is unchanged.,,,E,Include local buyers and justify the other exclusion.
+s10-P143-5,The final season starts again at 72.,,,A,Locate the changed reference and carry the revised close forward.
+s10-P144-6,The survey counts individual fish.,,,x,Identify the survey and use the mass units to explain why neither column counts individual fish.
+s10-P145-5,A matching run proves the rule works.,,,B,Reject proof from the fit and choose an independent test that distinguishes the explanations.
+s10-P145-6,Matching gains prove protection worked.,,,B,Reject proof from the match and give an independent comparison.
+s10-P145-7,Four animals in each means equal richness.,,,D,Compare distinct names at equal totals.
+s10-P142-7,East to West stays internal because both docks are in the inlet.,,,E,Trace the new boundary around West alone and identify where each shipment starts.
+s10-P142-8,The percentage still uses 50 after the removal.,,,x,Use the stock present when growth is calculated.
+s10-P142-9,The annual total is one metric ton per year.,,,x,Convert the monthly flow using twelve months per year.
+s10-P143-6,Ten spaces fill because another pair entered.,,,x,Compare the number seeking spaces with the fixed nine-space limit.
+s10-P144-7,Restart at 38.,,,A,Follow the preceding close to the next start.
+s10-P141-7,The Cod record counts fishing trips.,,,x,Read each column heading before matching it to a label.
+s10-P146-6,Replacing the pool with four strikes and five entanglements counts every death twice.,,,x,Identify the pool and a separately subtracted cause already included in it.
+s10-P146-7,The fish count tells us everything we need.,,,E,Link more trips to a human cost and possible whale exposure.
+s10-P146-8,Keep the first cut when reducing the second cause.,,,x,"Change the other cause alone, calculate both outputs and compare with the chosen trial. Accept consistent alternatives."
+s10-P147-6,The delay makes gear cheaper and eligible.,,,x,Show how the added loss reverses survival order and why eligibility stays the same.
+s10-P147-7,Rename the fixed 9 to make it respond.,,,F,Link the count and show both results.
+s10-P147-8,Change both speed and traffic to isolate traffic.,,,x,"Rescreen both protections, rank by survival and vary traffic alone in a matched test."
+s10-P148-4,The simulation proves the light caused the fall.,,,B,Isolate the light while holding fog and other conditions steady.
+s10-P148-5,Red qualifies because it saves more animals.,,,G,Apply the minimum to both choices.
+s10-P148-6,Both rules must change whenever any log count changes.,,,x,Give all four pairs and explain which rule and flag admit the changed loss.
+s10-P148-7,Set the fixed charge to three to revise the relationship.,,,F,Use a changing hours input and give both charges.
+s10-P149-1,The path ends at soil.,,,x,Show how the effect reaches roots again.
+s10-P149-2,Rename four as hours.,,,F,Link the calculation to overlap hours.
+s10-P149-3,Only show fish removed.,,,E,"Identify the activity, possible contact and condition connecting them. Accept equivalent justified arrows."
+s10-P149-4,Fixed catch settles both outcomes.,,,E,Compare gear losses and overtime at fixed catch. Check both survival counts against 70 and both widths against two meters.
+s10-P149-5,More catch alone means twice as many exposures.,,,x,Compare both runs with prior predictions and explain the fixed and changing paths.
+s10-P150-1,Use the old reading.,,,x,Retest clearance against the unchanged requirement.
+s10-P150-2,Only the catch matters.,,,E,Link the longer time in occupied water to possible contact.
+s10-P150-3,Keep using 200 for second-year growth.,,,A,"Predict, compare both complete trajectories and verify one row with units."
+s10-P150-4,Choose booking because it costs less despite the survival limit.,,,G,"Justify both initial proposals. Use predictions, matched costs, supply, survival, other species and access to justify the decision."
+s10-P150-5,Only track fish remaining.,,,E,Connect reliance to a possible harm and explain one modeling choice.
+s10-P150-6,The payroll alone settles total cost.,,,x,Identify a plausible expense linked to the stops.
+s10-P151-1,It exceeds the target by four liters.,,,x,State the gap with units.
+s10-P151-2,The catch score excuses the blocked route.,,,G,Link time to contact or apply the access constraint as assigned.
+s10-P151-3,Switching designs is the only change.,,,x,Identify the changed start and make a linked prediction.
+s10-P151-4,The higher whale count makes the small fleet pass every limit.,,,G,Use evidence to justify a change and compare both matched pairs against supply and ecological limits.
+s10-P151-5,Use 40 for both starts.,,,A,"Link the starts, implement renewal and all harvest limits, and floor the separate loss at zero."
+s10-P151-6,Popularity excuses the access failure.,,,G,Connect noise to a possible effect or enforce walkway access as assigned.
+s10-P152-1,The map alone measures elapsed time.,,,x,Choose the log and identify the time interval.
+s10-P152-2,Use the survey count as the computed survival.,,,x,"Forecast a limit, distinguish both calculated pairs from the survey and identify the closer plan and its gap in whales."
+s10-P152-3,The successful delivery proves recovery in the ocean.,,,B,"Predict, run and check both surge rows, support both positions with evidence, link reasons to a conditional conclusion and specify missing evidence."
+s10-P152-4,The warm result covers every room.,,,x,Name the other start and a matched outcome.
+s10-P153-1,The change in paint alone establishes the flow loss.,,,x,Identify the measured loss and explain its relevance.
+s10-P153-2,Updating the heading updates every prediction.,,,F,Trace dependent outputs and check both new values against the limits.
+s10-P153-3,Saving a new title alone revises all three relationships.,,,F,"Match each revision to evidence, keep both versions, verify linked results and state a condition. Accept supported confirmations when no edit is needed."
+s10-P153-4,The simulation itself proves the effect.,,,B,Identify a measured comparison that varies shade.
+s10-P155-1,Six organisms must mean six species.,,,D,Count each distinct name once.
+s10-P155-2,A popular plan excuses blocked access.,,,G,Explain the assigned contrast or support a direct correction with evidence. For F compare both edits at both counts and explain why only one varies. For D tally individuals and species before and after and explain the unchanged richness.
+s10-P155-3,Use 83 again in step two.,,,A,"Save both trajectories, screen the route and apply the assigned correction or uncertainty test."
+s10-P155-4,A rising simulation proves field recovery.,,,B,"Link a repair to a result, compare it with the prediction and identify evidence that could resolve a remaining limit."
+s10-P152-5,Equal food delivery settles the comparison.,,,E,"Trace the extra trips to a possible effect beyond food delivery, such as exposure or disturbance."
+s10-P153-5,Renaming makes the cell subtract four.,,,F,Distinguish a label from a responsive calculation and give both results.
+s10-P153-6,Label the fixed eleven as a container charge.,,,F,"Link the charge to the container count, keep the fixed fee and test six."
+s10-P149-6,Survival stays fixed when exposure changes.,,,F,"Link survival to exposure, calculate both results and verify the last passing count and the next failure."
+s10-P155-5,Only stock matters to buyers.,,,E,Compare both plans for each assigned order total and verify the gaps.
+s10-P155-6,Start both steps at 79.,,,A,Carry each first close forward and reverse the assigned updates.
+s10-P155-7,A successful run makes field evidence irrelevant.,,,B,Name an observation and explain why it would reverse the recommendation.
+s10-P160-1,Eight more individuals of one species means diversity rose.,,,D,Distinguish the focal gain and richness loss from the unknown total number of individuals.
+s10-P155-9,Repeated starts → change the font.,,,F,Identify evidence from the returned work and a specific change or test that addresses the cue.
+s10-X155r,Both runs prove actual renewal.,,,B,"Check the saved original, corrected update, interaction or claim, both individual rerun outcomes and an evidence limit. Keep this formative."
+c3-E156a,The exchange invented r.,,,D,Use only for this reasoning. See unit 6.
+c3-E156b,The changed copy must have killed the young.,,,E,Use only for this reasoning. See unit 6.
+c3-E156c,"Exposure must explain every change, even one found in a single exposed family.",,,H,Use only for this reasoning. See unit 6.
+c3-E156d,The paler patch proves the cold rewrote the gene.,,,G,Use only for this reasoning. See unit 6.
+c3-E156e,The 24 means the last thread was 24 mm long.,,,J,Use only for this reasoning. See unit 6.
+c3-E156f,Only inherited instructions matter for length.,,,K,Use only for this reasoning. See unit 6.
+c3-E156f,Exactly eight of the next ten Slate animals in sun must spin long threads.,,,I,Use only for this reasoning. See unit 6.
+c3-E156g,A new counter alone proves that shelter placement caused every change.,,,H,Use only for this reasoning. See unit 6.
+c3-E157a,A nearby lamp and fewer visits prove the lamp is the sole cause.,,,C,Use only for this reasoning. See unit 9.
+c3-E157b,Help travelers more is a measurable target.,,,A,Use only for this reasoning. See unit 9.
+c3-E157c,Beacon leads on passages so its price cannot rule it out.,,,E,Use only for this reasoning. See unit 9.
+c3-E157d,The higher passage count proves the light alone caused the difference.,,,C,Use only for this reasoning. See unit 9.
+c3-E157d,Give Beacon first place even though it fails both rules.,,,E,Use only for this reasoning. See unit 9.
+c3-E158a,Vela turned into the living Nox.,,,A,Use only for this reasoning. See unit 7.
+c3-E158b,Common descent is only a guess regardless of the tests.,,,B,Use only for this reasoning. See unit 7.
+c3-E158c,Changing a branch means evolution was just a guess.,,,B,Use only for this reasoning. See unit 7.
+c3-E158d,The matching embryos show one living group gave birth to the other.,,,A,Use only for this reasoning. See unit 7.
+c3-P159-1,The later share is higher because 21 exceeds 16.,,,G,Use only for this reasoning. See unit 7.
+c3-P159-2,Darker hooks prove mutation.,,,G,Use only for this reasoning. See unit 6.
+c3-P159-3,Color must cause the difference.,,,H,Use only for this reasoning. See unit 6.
+c3-P159-4,K must be the direct ancestor of L.,,,A,Use only for this reasoning. See unit 7.
+c3-P159-5,There is no way to test a theory.,,,B,Use only for this reasoning. See unit 7.
+c3-P159-X1,A change anywhere passes through the eggs.,,,F,Use only for this reasoning. See unit 6.
+c3-P159-X2,The clone DNA alone fixes each length.,,,K,Use only for this reasoning. See unit 6.
+c3-P159-X3,The folds show the first living species is the parent.,,,A,Use only for this reasoning. See unit 7.
+c3-X159,The tail change passes through these eggs.,,,F,Use only for this reasoning. See unit 6.
+c3-X159,Only inherited instructions explain the curls.,,,K,Use only for this reasoning. See unit 6.
+c3-X159,One living species must have produced the other.,,,A,Use only for this reasoning. See unit 7.
+c3-P160-1,Welcoming by itself gives a count.,,,A,Use only for this reasoning. See unit 9.
+c3-P160-2,Every body change reaches offspring.,,,F,Use only for this reasoning. See unit 6.
+c3-P160-3,The line fixes flowering.,,,K,Use only for this reasoning. See unit 6.
+c3-P160-4,One living group must have become the other.,,,A,Use only for this reasoning. See unit 7.
+c3-P160-6,Hood can still win under the lower ceiling.,,,E,Use only for this reasoning. See unit 9.
+c3-P160-7,Make the route better.,,,A,Use only for this reasoning. See unit 9.
+c3-P160-8,Loop wins on species although it takes seven days.,,,E,Use only for this reasoning. See unit 9.
+c3-P160-9,More individuals of a single species prove a gain in richness.,,,B,Use only for this reasoning. See unit 9.
+c3-P160-9,Any increase after installation proves the change worked.,,,C,Use only for this reasoning. See unit 9.
+c3-X160,Stone wins on species despite costing 97.,,,E,Use only for this reasoning. See unit 9.
+c3-P160-11,Stone can win even at 93 because more species use it.,,,E,Unit 9. A high benefit cannot excuse a failed constraint.
