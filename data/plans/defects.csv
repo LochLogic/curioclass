@@ -3059,6 +3059,15 @@ date,course,artifact,layer,found_by,kind,summary,status,ref,made_at
 2026-12-27,english-language-arts-grade-7,s01-A9,day,answer-key,scoring,On the 50-minute route a slower reader answers question 4 after the day 28 class model and partner cue. Hold both for that reader until it is in.,open,docs/reviews/english-language-arts-grade-7/key-read-u1-20261227.md,
 2026-12-27,english-language-arts-grade-7,s01-A24,day,answer-key,wording,The sample cites a scene neither scored response would normally use. Pick one from the day 20 passage.,open,docs/reviews/english-language-arts-grade-7/key-read-u1-20261227.md,
 2026-12-27,english-language-arts-grade-7,s01-A10,day,answer-key,wording,The day 20 warm-up model uses a passage the scored analysis may cite. Model on a different passage.,open,docs/reviews/english-language-arts-grade-7/key-read-u1-20261227.md,
+2027-01-01,chemistry,s04-T3,wrongs,answer-key,small,Error J row is true for one substance; it should name reading coefficients as a gram ratio,open,docs/reviews/chemistry/key-read-u4-20270101-b.md,keys
+2027-01-01,chemistry,s04-T3,items,answer-key,small,Scoring notes do not say the two printed masses must be found from moles,open,docs/reviews/chemistry/key-read-u4-20270101-b.md,keys
+2027-01-01,chemistry,s04-T4,items,answer-key,small,Stem says revised boundary model though nothing earlier is there to revise,open,docs/reviews/chemistry/key-read-u4-20270101-b.md,keys
+2027-01-01,chemistry,s04-X50,items,answer-key,small,"Scoring step asks to expand the vented boundary, which the stem does not",open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-X43,wrongs,answer-key,small,Error D row names a gas the stem does not have,open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-X45,wrongs,answer-key,small,Rows for errors H and I are not prompted by the stem,open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-X46,wrongs,answer-key,small,"Error G row expects grams, and the stem gives none",open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-X44,wrongs,answer-key,small,Error B row gives an equation that does not balance,open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-P42-3,items,answer-key,small,"Scores adult handling through opening, which the question does not ask",open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
 2027-01-01,math-grade-6,s08-X142,items,answer-key,small,The note takes 'the count may differ' as a prediction. Ask for a possible count.,open,docs/reviews/math-grade-6/key-read-u8-20270101-a.md,keys
 2027-01-01,math-grade-6,s08-X152,items,answer-key,small,"Move the optional mean and median values to 'Extra, never required'.",open,docs/reviews/math-grade-6/key-read-u8-20270101-a.md,keys
 2027-01-01,math-grade-6,s08-X153,items,answer-key,small,Add: accept that about half the lengths lie in this stretch.,open,docs/reviews/math-grade-6/key-read-u8-20270101-a.md,keys
@@ -3175,15 +3184,6 @@ date,course,artifact,layer,found_by,kind,summary,status,ref,made_at
 2027-01-01,world-geography-and-ancient-civilizations-ii,s08-E6,pages,answer-key,small,Students are never told on day 99 that short notes and labels count,open,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-c.md,keys
 2027-01-01,world-geography-and-ancient-civilizations-ii,s08-X93,items,answer-key,small,Scoring note could also accept a true contrast between what the club vote and the assembly vote settle,open,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-d.md,keys
 2027-01-01,world-geography-and-ancient-civilizations-ii,s08-X93,wrongs,answer-key,small,The error V row names a teacher though the case has none,open,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-d.md,keys
-2027-01-01,chemistry,s04-T3,wrongs,answer-key,small,Error J row is true for one substance; it should name reading coefficients as a gram ratio,open,docs/reviews/chemistry/key-read-u4-20270101-b.md,keys
-2027-01-01,chemistry,s04-T3,items,answer-key,small,Scoring notes do not say the two printed masses must be found from moles,open,docs/reviews/chemistry/key-read-u4-20270101-b.md,keys
-2027-01-01,chemistry,s04-T4,items,answer-key,small,Stem says revised boundary model though nothing earlier is there to revise,open,docs/reviews/chemistry/key-read-u4-20270101-b.md,keys
-2027-01-01,chemistry,s04-X50,items,answer-key,small,"Scoring step asks to expand the vented boundary, which the stem does not",open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
-2027-01-01,chemistry,s04-X43,wrongs,answer-key,small,Error D row names a gas the stem does not have,open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
-2027-01-01,chemistry,s04-X45,wrongs,answer-key,small,Rows for errors H and I are not prompted by the stem,open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
-2027-01-01,chemistry,s04-X46,wrongs,answer-key,small,"Error G row expects grams, and the stem gives none",open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
-2027-01-01,chemistry,s04-X44,wrongs,answer-key,small,Error B row gives an equation that does not balance,open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
-2027-01-01,chemistry,s04-P42-3,items,answer-key,small,"Scores adult handling through opening, which the question does not ask",open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
 2027-01-01,math-grade-7,sC-E45i,items,answer-key,small,"The scoring note needs the radial height, which the question does not ask for. Accept half the circumference times the radius without a drawing.",open,docs/reviews/math-grade-7/key-read-uC-20270101-a.md,keys
 2027-01-01,math-grade-7,sC-P46-2,items,answer-key,small,The question asks for an equation and the note does not. Say to use an equation with the common rate.,open,docs/reviews/math-grade-7/key-read-uC-20270101-b.md,keys
 2027-01-01,math-grade-7,sC-P46-10,items,answer-key,small,The question asks for an equation and the note does not. Say to correct the last with an equation.,open,docs/reviews/math-grade-7/key-read-uC-20270101-b.md,keys
