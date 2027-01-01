@@ -20,13 +20,16 @@ Use records unless an adult checks facilities, working eyewash, materials and a 
 | Separate covered salt and quartz cups, 50 mL water each, matched area and time | __________ |
 | Step, repeats and failed readings | __________ |
 
+Chip surfaces at 30 s with equal chip sizes and liquid volumes  
+Carbonate in water / Quartz in vinegar / Carbonate in vinegar
+
 ~~~
 mL     40 |\   /
        30 |_____
        20 |
 ~~~
 
-Open these columns only at the signal. Invented for practice. Grains pass the last distance mark. Bubbles overlap and cannot be counted. Justify each choice in your notebook.
+Open at the signal. Invented for practice. Grains pass the scale. Bubbles overlap. Keep three fresh rounds per test. Choose how many matched rounds to add from another table, if any. Explain trade-offs in your notebook.
 
 | My choices | Soil moisture | Water or vinegar for each rock |
 |---|---|---|
@@ -34,7 +37,7 @@ Open these columns only at the signal. Invented for practice. Grains pass the la
 | Controls | ________ | ________ |
 | Observation | ________ | ________ |
 | Step or category | ________ | ________ |
-| Trials | ________ | ________ |
+| Trials per condition (own + others) | ________ | ________ |
 | Time, cost or risk | ________ | ________ |
 
 Approval ____________
