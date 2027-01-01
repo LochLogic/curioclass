@@ -9,6 +9,10 @@ credit: Curio Class summaries and credits on sheet
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
+**Speech recheck F | Invented, if assigned**
+
+[[s05-P68f]]
+
 **Three routes to wider war | Curio Class, 2026. Regional outlines from this account and the next two chronologies.**
 
 | Africa and Spain | East Asia | Central Europe |

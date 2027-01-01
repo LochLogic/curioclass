@@ -23,7 +23,7 @@ P5 prints Amharic, French and English. Score from the English. Expect no reading
 
 **2b** American unemployment rose from about 3 to nearly 25 percent while prices fell. Germany’s 1923 price surge reduced purchasing power. An uninsured depositor may lose money the failed bank cannot repay. Mentioning share ownership is optional. Route an explicit confusion about shares separately.
 
-**2c** German emergency government weakened Parliament and elites chose Hitler. Despite unemployment British parties still competed for parliamentary power in 1931. Pressure left institutional choices open.
+**2c** Award the British mark for explaining that despite unemployment, voters still chose among competing parties for parliamentary power in 1931. Award the German mark for explaining the contrasting choice, such as how emergency rule weakened parliamentary control and elites chose Hitler. Copying P2’s hardship statement alone earns neither mark.
 
 **2d** Keynes in 1933 urged spending to revive weak demand. Friedman with Schwartz in 1963 argued against allowing the money supply to collapse. British monetary easing alongside budget restraint differed from a full spending program.
 

@@ -7,22 +7,48 @@ credit: Curio Class summaries and credits on sheet
 ---
 # Which detail changes the explanation?
 
-<style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
+<style>body.student {font-size:12pt;line-height:1.12} .student p {margin:.24em 0} svg {max-width:100%}</style>
 
-**Invented records | Use your assigned entry**
+**Invented records | Use your card number. Test two explanations with one detail.**
 
-A • A club changes its name in May and chooses a chair in August. Did May’s decision settle who would lead? Why?
+**A · Club minutes**
 
-B • A planned purchase lapses when financing expires. Did the buyer lose interest? What competing explanation fits better, and why?
+**16–18** May name vote, June interim board, August chair election, October merger. Who governed in July? Could October cause June’s change? Did merger precede election?
 
-C • A council bans rival leaflets before reporting unanimous approval.
+**19** Plays and trade legalized, rival parties still banned. What changed? What persisted?
 
-D • A border agreement requires inspection but funds no inspectors.
+**F · Memorial · 20** Allies fill posts after a leader dies. Next year they order annual tributes. How might both strengthen authority?
 
-E • The bank closes permanently. Its final payment is 6 on an uninsured deposit of 10. Prices stay level. How much was lost? Distinguish a balance loss from a change in buying power per unit.
+**B · Purchase and policy**
 
-F • A year after a leader dies, officials order an annual ceremony honoring the leader. How might officials use this ceremony to strengthen their claim to lead? Explain why.
+**21/23** Rates rise. A foreign order lapses when financing expires. Lost interest or credit? Trace factory shifts.
 
-For C or D, what can the record explain? For every entry, explain with a detail in your notebook.
+**22/26/27** Jobs grow despite mill layoffs. Two parties compete for office. How did hardship coexist with choice? Compare emergency rule.
 
-Try another missed idea with a different entry or change one observation. What changes in your explanation? __________________
+**28** Cheap loans fund useless machinery. Sales stall. Money shrinks. Apply your author’s diagnosis and remedy.
+
+**29/30** Rates and public spending fall in 2005. Could a 2010 essay guide officials’ choice? Fiscal expansion?
+
+**E · Bank · 24/25/25m** Prices doubled, then stabilized. A laid-off saver owns no shares. The closing bank’s final payment is 6 on an uninsured 10. Separate price, wage and deposit losses. Who owed what?
+
+**C · Leaflets**
+
+**36/37** One council promotes class revolution, the other national supremacy. Both ban opposition leaflets and report unanimity. Shared aims? Proven consent?
+
+**38–40** In June trustees appoint a mayor who bans critics’ leaflets and bars islanders from school. Who enabled power and imposed harm? Could July’s slump explain June?
+
+**D · Border files**
+
+**41/42/45/47** Fuel sales exempt. Arms ban funds no inspectors. Guns cross. How did each rule fall short?
+
+**43/51/54** Both neighbors protest in May. July brings trade cuts and aid from one, combat from another. Compare changes.
+
+**44/49** An “independent” province requests help against troops vetoing its laws. Consent? Autonomy?
+
+**46/48/52** May occupation, October defeat, March pledge against advances, July foreign arms for rebels and government. Order events. Who received aid? Pledge kept?
+
+**50** A nurse saw injured evacuees at one gate. A reporter photographed others injured elsewhere. Test “Nobody was hurt.” Limits?
+
+**53** Rivals agree to dock fleets for a week. Which convoy risk falls? Shared beliefs?
+
+Use another entry or change one observation. Reconsider your claim.
