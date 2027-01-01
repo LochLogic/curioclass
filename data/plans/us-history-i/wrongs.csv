@@ -1131,7 +1131,7 @@ s08-X129,All women gained equally.,,,M,Webber took responsibility for a classroo
 s08-X130,One association represented all women.,,,E,Use a matching detail to test the prior aim and tactic claim. Name a missing voice and explain what it could reveal beyond the statement. Absence alone cannot prove exclusion.
 s08-X131,Only men opposed suffrage.,,,J,She considers indirect influence sufficient representation. A teacher might organize for schools yet lack a direct vote on public decisions.
 s08-X131,An executive alone could ratify the amendment.,,,G,She considers indirect influence sufficient representation. A teacher might organize for schools yet lack a direct vote on public decisions.
-s08-X132,Every woman could vote after 1920.,,,F,Government could not bar her on account of sex. The unpaid poll tax still blocked her.
+s08-X132,Every woman could vote after 1920.,,,F,Name the poll tax. Explain that the ban on sex discrimination in voting left a separate payment requirement that blocked this applicant because she had not paid.
 s08-X133,Washington gave up all rights.,,,H,Both seek Black rights. Washington prioritizes preparation to exercise them. Du Bois presses with other advocates for immediate voting and civic equality.
 s08-X133,Du Bois alone wanted Black rights.,,,K,Both seek Black rights. Washington prioritizes preparation to exercise them. Du Bois presses with other advocates for immediate voting and civic equality.
 s08-X134,One victory ended racial exclusion everywhere.,,,I,"Public pressure and investigation could force accountability for mob killing. Seek an inquiry report, official response or evidence of changed protection."
@@ -1187,11 +1187,11 @@ s08-P128-1,Travelers freely chose the separation.,,,x,In the second record the s
 s08-P128-2,Inspections alone establish improvement.,,,C,The list shows enforcement activity. The survey measures a later condition. The two alone cannot establish causation.
 s08-P128-3,Black employees chose to separate.,,,x,The Wilson administration imposed racial separation. Black employees also faced demotions.
 s08-P128-4,All reformers shared the same commitments.,,,A,Indiana in 1907 or other states authorized forced sterilization. This denied people with disabilities or people in state custody the choice to have children. Davenport advocated state control of reproduction. Wilson’s administration imposed racial separation on Black employees and denied them equal treatment. The association protested. These records cannot assign every action to every reformer.
-s08-P129-1,Only the pay rate matters.,,,x,Identify shorter hours and unchanged weekly pay.
+s08-P129-1,Only the pay rate matters.,,,x,Identify shorter daily hours and unchanged weekly pay.
 s08-P129-2,The rule covers everyone in the shop.,,,A,Only the cashier qualifies. Eligibility alone cannot show whether the cashier took a break.
 s08-P129-3,The notice proves all saleswomen earned $7.,,,M,The 1913 survey gives $4.69. The invented offer is a possible ceiling of $7.
 s08-P129-4,Those averages show every woman could get either job on equal terms.,,,M,Judge postwar opportunity and constraint across both occupations using both perspectives and one supported racial or class distinction.
-s08-P130-1,The writer speaks directly to lawmakers.,,,x,The organizers book halls. “Invite your neighbors” identifies the guests.
+s08-P130-1,The writer speaks directly to lawmakers.,,,x,Identify the organizers by the hall booking words and the neighbors as guests.
 s08-P130-2,The entry proves women first earned wages after 1865.,,,D,The entry precedes 1865. Paid work already existed in this example.
 s08-P130-3,Both admit every beginner.,,,M,Only the second explicitly offers beginners a route in.
 s08-P130-4,The appeal addresses state legislators.,,,x,Members of Congress at the federal level.
@@ -1241,3 +1241,9 @@ s08-P132-6,Donors speak for all members.,,,E,No. Members who did not donate may 
 s08-P132-7,All women opposed suffrage.,,,J,At least six women opposed suffrage.
 s08-P132-8,Presidential support completes passage.,,,G,No. Ratification needs three quarters of the states. Presidential support cannot replace their votes.
 s08-P132-9,The later account is a law granting citizenship.,,,F,The 1924 statute records a federal citizenship grant. The 2021 account looks back at an Arizona registration refusal overturned in 1948.
+s08-P129-7,It already covers everyone at work.,,,A,Recognize that loaders are excluded and explicitly cover both jobs in the revision.
+s08-P131-7,The officers’ unanimous vote proves neighborhood agreement.,,,E,Limit the result to the officers and identify a neighborhood voice missing from the vote.
+s08-P129-8,Any old account proves my comparison.,,,x,Link a relevant detail from a cited work source to the comparison.
+s08-P130-9,Any record with the group’s name proves the claim.,,,x,Connect a detail from a chosen record to the claim about that organization.
+s08-P131-8,Any protest proves a vote changed.,,,x,Connect a cited action to pressure on a specific formal vote.
+s08-P132-10,Any record from that year proves the barrier.,,,x,Link a relevant detail from the cited record to the barrier explained.

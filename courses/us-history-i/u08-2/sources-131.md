@@ -11,9 +11,15 @@ credit: Curio Class. Historical sources credited in the text and course source l
 
 13th | “Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.”
 
+Public domain. US government text only.
+
 14th | “All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside.”
 
+Public domain. US government text only.
+
 15th | “The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude.”
+
+Public domain. US government text only.
 
 **Grade 5 timeline** Adapted from Curio Class, *Dates and scope*, day 132 (CC BY 4.0). National Archives and Sharon Harley, National Park Service.
 
@@ -23,17 +29,16 @@ In 1920, ratification of the 19th Amendment barred governments from denying citi
 
 **Grade 11 timeline extension** National Archives, suffrage history and Article V. In 1869 Stanton and Anthony organized for a federal amendment. Others pursued state laws. Congress proposed the amendment in 1919. This route required two thirds in each house and ratification by three quarters of the states.
 
-**Access chart** Constitutional rule ______ Registration practice ______ Result ______ Why sex protection alone falls short ______
+**Access chart** Rule | Registration practice | Result | Why sex protection falls short
 
-Invented retry. An official imposes a harder reading test only on Black applicants. Which protection is being evaded?
+Invented retry. An official imposes a harder reading test only on Black applicants. Which amendment specifically protects voting against this discrimination?
 
-**Campaign evidence** National Park Service lobbying history. Carrie Chapman Catt coordinated state campaigns and lobbying in Congress. National Archives history. Alice Paul’s party used public demonstrations. National Park Service, Black organizing history. Adella Hunt Logan argued that Black citizens especially needed their own votes to protect their rights. Black women organized despite racism among suffragists. Terrell led national club work. Wells helped organize the Alpha Suffrage Club in Illinois.
+**Club organizing** National Park Service, Black organizing history. Adella Hunt Logan argued that Black citizens especially needed their own votes to protect their rights. Black women organized despite racism among suffragists. Terrell led national club work. Wells helped organize the Alpha Suffrage Club in Illinois.
 
 **Resistance** National Park Service history of opposition. Massachusetts women opponents published a protest digest. Southern congressmen argued that a federal amendment threatened local control, defending white power under Jim Crow. Some suffragists themselves used white supremacist arguments.
 
-| Support | Resistance |
-|---|---|
-| Speaker and argument ______ | Speaker and argument ______ |
-| Tactic ______ | Tactic ______ |
+**Notebook chart** Make columns for support and resistance. In each record the speaker, argument and tactic.
+
+**Independent reading** National Park Service lobbying history. Carrie Chapman Catt coordinated state campaigns and lobbying in Congress. National Archives history. Alice Paul’s party used public demonstrations.
 
 Use your notebook for both charts and the paragraph.

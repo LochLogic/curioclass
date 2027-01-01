@@ -9,15 +9,23 @@ credit: Curio Class. Historical sources credited in the text and course source l
 
 National Park Service, Lowell strike history. Women contested mill pay in 1834. Remember unpaid work too. Work, a wage and control of that wage are separate questions.
 
-**Survey** R. R. Lutz’s 1916 Cleveland study tracks office and sales work. Mary Church Terrell’s 1898 address describes nursing education and women teaching. Addams describes garment finishing at home.
+**Survey** R. R. Lutz’s 1916 Cleveland study tracks office and sales work. Mary Church Terrell’s 1898 address describes nursing education and women teaching. Jane Addams describes home garment finishing in *Twenty Years at Hull-House* (1910), chapter V.
 
-**Invented model** Hospital notice offers nurse training with evening duty. A trainee describes learning a skill while losing study time.
+Lutz and Terrell paraphrased. Addams summarized from public domain text.
+
+**Invented model** Hospital notice offers nurse training with evening duty. A trainee describes learning a skill but losing study time because of evening duty.
 
 **Retail evidence** A 1913 social survey reports that experienced buyers and saleswomen remained as many left. Its New York department store study lists average weekly earnings of $4.69 in year one and $5.28 in year two. Compare an invented hiring notice offering up to $7.
 
+Survey paraphrased by Curio Class.
+
 **Access** Terrell, Black organizer addressing suffragists in 1898, summary. Racial exclusion confined Black women to a few crowded fields and depressed pay.
 
+Address paraphrased by Curio Class.
+
 **Independent report** The same 1913 survey lists factory earnings separately. First-year weekly pay averaged $4.62 in its sample.
+
+Survey paraphrased by Curio Class.
 
 | Perspective | Access | Pay | Conditions or unknowns |
 |---|---|---|---|
