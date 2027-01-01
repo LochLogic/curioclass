@@ -3059,3 +3059,12 @@ date,course,artifact,layer,found_by,kind,summary,status,ref,made_at
 2026-12-27,english-language-arts-grade-7,s01-A9,day,answer-key,scoring,On the 50-minute route a slower reader answers question 4 after the day 28 class model and partner cue. Hold both for that reader until it is in.,open,docs/reviews/english-language-arts-grade-7/key-read-u1-20261227.md,
 2026-12-27,english-language-arts-grade-7,s01-A24,day,answer-key,wording,The sample cites a scene neither scored response would normally use. Pick one from the day 20 passage.,open,docs/reviews/english-language-arts-grade-7/key-read-u1-20261227.md,
 2026-12-27,english-language-arts-grade-7,s01-A10,day,answer-key,wording,The day 20 warm-up model uses a passage the scored analysis may cite. Model on a different passage.,open,docs/reviews/english-language-arts-grade-7/key-read-u1-20261227.md,
+2027-01-01,chemistry,s04-T3,wrongs,answer-key,small,Error J row is true for one substance; it should name reading coefficients as a gram ratio,open,docs/reviews/chemistry/key-read-u4-20270101-b.md,keys
+2027-01-01,chemistry,s04-T3,items,answer-key,small,Scoring notes do not say the two printed masses must be found from moles,open,docs/reviews/chemistry/key-read-u4-20270101-b.md,keys
+2027-01-01,chemistry,s04-T4,items,answer-key,small,Stem says revised boundary model though nothing earlier is there to revise,open,docs/reviews/chemistry/key-read-u4-20270101-b.md,keys
+2027-01-01,chemistry,s04-X50,items,answer-key,small,"Scoring step asks to expand the vented boundary, which the stem does not",open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-X43,wrongs,answer-key,small,Error D row names a gas the stem does not have,open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-X45,wrongs,answer-key,small,Rows for errors H and I are not prompted by the stem,open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-X46,wrongs,answer-key,small,"Error G row expects grams, and the stem gives none",open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-X44,wrongs,answer-key,small,Error B row gives an equation that does not balance,open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
+2027-01-01,chemistry,s04-P42-3,items,answer-key,small,"Scores adult handling through opening, which the question does not ask",open,docs/reviews/chemistry/key-read-u4-20270101-a.md,keys
