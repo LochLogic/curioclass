@@ -1130,3 +1130,4 @@ s10-P142-8,The percentage still uses 50 after the removal.,,,x,Use the stock pre
 s10-P142-9,The annual total is one metric ton per year.,,,x,Convert the monthly flow using twelve months per year.
 s10-P143-6,Ten spaces fill because another pair entered.,,,x,Compare the number seeking spaces with the fixed nine-space limit.
 s10-P144-7,Restart at 38.,,,A,Follow the preceding close to the next start.
+s10-P141-7,The Cod record counts fishing trips.,,,x,Read each column heading before matching it to a label.

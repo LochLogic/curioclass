@@ -8,7 +8,7 @@ credit: ours
 
 # Portfolio index | Invented for practice
 
-Name ___ . Use your own file number. Save the original before editing.
+Name ___ . Copy the headings and one row onto a full loose leaf. Add a row on each listed day. Use your own file number. Save the original before editing.
 
 | Day | File and tab | Earlier rule | Evidence for edit | New version | Retest |
 |---|---|---|---|---|---|
