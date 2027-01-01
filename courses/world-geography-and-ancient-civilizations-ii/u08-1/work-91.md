@@ -22,6 +22,14 @@ Curio Class 2026 voting comparison. Paraphrase only from World History Encyclope
 
 Explain how the visitor could influence the outcome without casting a ballot. Use the visitor’s reason and the vote count.
 
-Evidence __________________________
+Evidence
 
-Reason __________________________
+________________________________________
+
+________________________________________
+
+Reason
+
+________________________________________
+
+________________________________________
