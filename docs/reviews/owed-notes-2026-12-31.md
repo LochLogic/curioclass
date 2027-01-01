@@ -414,7 +414,7 @@ Needs these reads leave for other sections:
 - **Lesson for the batch check:** run `plan.py check` on the reading branch before a key read starts. The two-question stem was found only in the batch.
 - **Tally adds:** World History I 10.2: 4 serious in 3 days. Chemistry 4.1: 5 in 3 days.
 
-## Math 7 3.3 (2027-01-01, 04:55 MST)
+## Math 7 3.3 (2027-01-01)
 
 - **Math 7 3.3 (days 41 to 44) passed.** Six serious faults in 4 days, all fixed. One was made by a Codex fix, and one was named in Codex's last check as soft. Unit 3 is complete, and its blind key read is being prepared for the whole unit.
 - **Day 45** returns X44 privately in the opening minute. **Day 46** needs a fresh retry and recheck for each displaced X42 letter and each X44 letter.
