@@ -84,7 +84,7 @@ Counts: 3 FIRM, 1 SOFT
 
 **For the layer above:**
 
-- `s10.md:170` needs an explicit first-use allowance of 70 sides, $2.10, including ten reusable station copies, with 60 sides, $1.80, for subsequent uses when the grids remain available. The scope's cost figures are provisional (`scope-and-sequence.md:230–232,247`). This is a cost decision for Cory.
+- `s10.md:170` needs an explicit first-use allowance of 70 sides, $2.10, including ten reusable station copies, with 60 sides, $1.80, for subsequent uses when the grids remain available. The scope's cost figures are provisional (`scope-and-sequence.md:230–232,247`). This is a cost decision for Lemay.
 - `s10.md:179` should distinguish the assessment's historical background from the two exact numerical sources if the lead retains the current evidence display. The [2025 stock assessment, Table 2](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41302710.pdf) supplies 4,436 and 10,105 metric tons. The [2017 stock update, page 4](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/40626271.pdf) supplies the survey indices 447,581 and 481,298. The unit's [Research Document 2025/048](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-5/Fs70-5-2025-048-eng.pdf) needs a browser check at its listed URL.
 
 **For the layers below:** Carry the A retry into day 144. Complete the day 145 to 146 richness handoff and register the extra day 143 prediction described in the days report.
