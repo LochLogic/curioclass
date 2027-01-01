@@ -18,7 +18,7 @@ Each course has a daily cap on what one student reads alone. The check in script
 
 Four points matter most.
 
-1. The surely over number is a floor. The true number is higher, and this count cannot say how much higher.
+1. Surely over is a strong sign, not proof. The lead opened US History I day 139 and it is a false hit: its sheet says "Read your row", so each student reads one row and not the 471 words counted. Open a day before calling it over. The list also misses days, and this count cannot say how many.
 2. Maybe over does not mean likely over. The high number adds every route, repair, shared card and earlier sheet. Most students read a small part of it.
 3. Kindergarten to grade 2 has no surely over day, by rule. Any sign that the teacher reads aloud takes that day's print out of the low number. Look at over in hand there.
 4. With the present check's count (page and questions only), no day is over. Every surely over day comes from what is added to the page.
