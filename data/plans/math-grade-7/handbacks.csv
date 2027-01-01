@@ -119,3 +119,16 @@ from_day,to_day,what,where,minutes,error,note
 43,44,s03-E2b,Warm-up,0,,Enclosed in the same packet returned with s03-E1a in minute one.
 43,44,s03-E3a,Warm-up,0,,Enclosed in the same packet returned with s03-E1a in minute one.
 43,44,s03-E3b,Warm-up,0,,Enclosed in the same packet returned with s03-E1a in minute one.
+45,46,sC-E45a,Warm-up,1,,Return both sides and numbered grid together. Read the private cue and flag one connection.
+45,46,sC-E45b,Warm-up,0,,Same Map check and grid returned with sC-E45a.
+45,46,sC-E45c,Warm-up,0,,Same Map check and grid returned with sC-E45a.
+45,46,sC-E45d,Warm-up,0,,Same Map check and grid returned with sC-E45a.
+45,46,sC-E45e,Warm-up,0,,Same Map check and grid returned with sC-E45a.
+45,46,sC-E45f,Warm-up,0,,Same Map check and grid returned with sC-E45a.
+45,46,sC-E45g,Warm-up,0,,Same Map check and grid returned with sC-E45a.
+45,46,sC-E45h,Warm-up,0,,Same Map check and grid returned with sC-E45a.
+45,46,sC-E45i,Warm-up,0,,Same Map check and grid returned with sC-E45a.
+42,46,s03-X42,Circle retries,5,,"Only unresolved evidence. Check boundary, coverage and units separately using the two rim cases. No second paper return."
+44,46,s03-X44,Circle retries,5,,Second five minutes. Use the two edge cases for area and base separately. The slip was returned on day 45.
+46,47,sC-X46,Warm-up,1,,First minute. Return the note in folders and fix one pair of labels before banner retrieval.
+46,47,sC-X46,On your own,5,,First five minutes. Restore corresponding map and actual dimensions on a fresh banner case. Use the whole class for more than a third.
