@@ -7,4 +7,4 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Notice 10
 
-Munch and Munch, 1955 review for legal readers, p. 225, summary. A seller pleaded guilty and was fined $100 for failing to declare a drug quantity. Declare means state how much is present.
+Munch and Munch, 1955 review for legal readers, p. 225, summary. Issued between 1908 and 1911, the notice reports that a seller pleaded guilty and was fined for failing to declare a drug quantity. Declare means state how much is present.

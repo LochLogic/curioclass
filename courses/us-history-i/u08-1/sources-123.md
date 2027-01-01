@@ -25,11 +25,19 @@ Response | ______ | ______ | ______ | Miles from West to East ______
 
 **Alley inquiry** Addams, chapter XIII, summary. With deaths high, residents studied garbage collection. Club members checked alleys. After reports of violations, three inspectors were transferred. Death rates stayed high that winter. Addams bid to collect garbage. The city rejected her bid but the mayor appointed her inspector.
 
-Omaha actor and aim ______ | Later actor and aim ______
+Omaha actor and aim ______________________________________________
 
-Continuity with dated evidence from each ______
+Later actor and aim ______________________________________________
 
-Keep this chain. Harm ______ → inquiry ______ → proposed action ______ → evidence of change ______
+Continuity with dated evidence from each ______________________________
+
+Keep this chain. Harm ______________________________________________
+
+→ inquiry ______________________________________________
+
+→ proposed action ______________________________________________
+
+→ evidence of change ______________________________________________
 
 Leave space for exclusions and unequal results.
 
