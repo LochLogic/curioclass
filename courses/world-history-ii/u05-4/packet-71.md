@@ -5,7 +5,7 @@ unit: 5.4
 version: draft
 credit: Adaptations and selections as identified on sheet
 ---
-# Evidence | 71
+# Evidence | 71      Name __________________
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
@@ -42,3 +42,36 @@ Assistance means help. Abandonment means leaving without support.
 **Caption for correction**
 
 Lenin overthrew Nicholas II in October 1917 because the world Depression had begun.
+
+<div style="break-before:page"></div>
+
+**1a** Correct caption with dated causes, 1905 through civil war.
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span></div>
+
+**1b** Date trade, union, art, Lenin’s death and Stalin’s rise. Explain change, continuity and memorial authority.
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span></div>
+
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:59px"></span><span style="border:1px solid #555;box-sizing:border-box;height:59px"></span><span style="border:1px solid #555;box-sizing:border-box;height:59px"></span></div>
+
+**2** P1/P2. Explain cause, two effects, transmission. Weigh British benefits and limits.
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span></div>
+
+**2a** Trace gold defense through credit, output and jobs.
+
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span></div>
+
+**2b** Contrast P1 jobs and prices with 1923 Germany. Distinguish inflation from deposit loss.
+
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span></div>
+
+**2c** Compare power decisions under P2 hardship.
+
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span></div>
+
+**2d** Date each diagnosis and remedy. Explain Britain’s mixed policy.
+
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:80px">Keynes</span><span style="border:1px solid #555;box-sizing:border-box;height:80px">Friedman + Schwartz</span><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span></div>
+

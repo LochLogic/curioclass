@@ -11,7 +11,7 @@ credit: ours
 
 Hold until appeal clearance. Mark the record component by component. Count common errors once across tasks. Accept supported alternatives.
 
-**1a** Unrest and frustrated reform weakened Nicholas after 1905. War losses and shortages led to mutiny and his February 1917 abdication. Ministers continued fighting. Bolsheviks displaced the Provisional Government in October. Civil war hardened coercive party rule before the Depression.
+**1a** Unrest and frustrated reform weakened Nicholas after 1905. War losses and shortages led to mutiny and his abdication on March 2, 1917, during the February Revolution. Accept March 15 on the Western calendar. Ministers continued fighting. Bolsheviks displaced the Provisional Government in October. Civil war hardened coercive party rule before the Depression.
 
 **1b** 1921 New Economic Policy restored limited private trade. USSR formed in 1922. Experimental theater and art flourished in the early 1920s under continuing party rule. Lenin died in 1924. Preserving his body in a mausoleum and renaming Petrograd as Leningrad let leaders claim his legacy. Appointments and shifting alliances helped Stalin overcome principal rivals by 1928.
 
@@ -29,7 +29,7 @@ Hold until appeal clearance. Mark the record component by component. Count commo
 
 **3b** Postwar conflict and the king’s 1922 appointment enabled Mussolini. Blackshirts attacked unions and the regime barred Jewish students from schools in 1938. Succession conflict and party alliances helped Stalin by 1928. Purges crushed rivals and forced collectivization devastated Kazakh herders. Amid Depression elites enabled Hitler’s 1933 appointment. The Enabling Act bypassed parliament and antisemitic law excluded Jews from public employment. Two rises preceded the crash. Accept other documented methods and harms.
 
-**4** Specified naval limits show narrow agreement. The pact lacked effective enforcement and cannot show later compliance. Italy invaded Ethiopia in 1935 despite limited sanctions. Non-intervention failed to stop outside aid in Spain. Britain shifted from concessions to war over Poland. Accept equivalent supported evidence.
+**4** Specified naval limits show narrow agreement. The pact lacked effective enforcement and cannot show later compliance. Italy invaded Ethiopia in 1935. Subsequent sanctions omitted oil and failed to stop the conquest. Non-intervention failed to stop outside aid in Spain. Britain shifted from concessions to war over Poland. Accept equivalent supported evidence.
 
 **4a** Ethiopia resisted Italy’s 1935 invasion and appealed to the League as a member. Selassie invoked promised help yet feared abandonment. Limited sanctions failed to stop conquest. An appeal cannot show compliance.
 

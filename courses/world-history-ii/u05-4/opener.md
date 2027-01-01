@@ -11,4 +11,17 @@ Return the freight comparison for four minutes of revision and keep both version
 
 Ask who made each source, when and why. Revise a supporting question after reading. Label invented cases as made up. Offer private writing, large print, neutral reading and a scribe. Anyone may pass in public. No personal disclosures, reenactments or graphic detail. Use records to answer denial.
 
-Keep exit evidence sealed and teacher keys separate. Return slips privately. If more than a third miss, compare one error with a correction for five minutes and recheck for five more. Otherwise guide the group during independent work. Convert optional discussion to writing to protect thirteen solo minutes. Finish missing checks privately before releasing feedback.
+Keep exit evidence sealed and teacher keys separate. Return slips privately. If more than a third miss, compare one error with a correction for five minutes and recheck for five more. Otherwise guide the group during independent work. On full days that group replaces discussion with solo writing. On shortened teaching days move those five guided minutes to Teach on 68 and 69 or Together on 70. Preserve thirteen, thirteen and sixteen minutes alone. Finish missing checks privately before releasing feedback.
+
+**Private returns and expectations**
+
+Give one priority per reader. On 69 and 70 use two minutes to write, two to support a choice with evidence and one to check. Guide the largest group while others use their assigned printed test.
+
+- For day 69, check that the usher failed to apply a rule (AG), that asking for protection challenges consent despite defeat (Y), or that a financial measure cannot establish a military rescue (Z).
+- For day 70, check occupation against nominal independence (AA), film against unsupported denial (H), a decade between mainland and island events (AH) or the difference between the occupying forces and later generations (R).
+- Keep a full fifty minutes each for 71 and 72. Secure a contiguous five-minute extension to each short period or reschedule in a full block. Keep the sitting closed until E70 has its own scheduled return. E72 also needs an opening return on day 73.
+- Use Teacher key | Component repair bank during the four day 71 marking blocks. Put a contrast, a fresh test and a second cue on each numbered return, including the revised freight work where relevant. For omissions give the same move without diagnosing an error. Return the work in folders on day 72. Keep every repair minute even when students compare silently.
+
+**Room arrangements**
+
+Without a copier, secure individual exit sets and full assessment packets ahead. Prepare labeled notes in stages and separate drawn outlines for the map days. Use fresh notebook pages. With one projector show only released readings. Blank it and cover notes before individual checks. Never display either E69 pair to a mixed group. Privately offer the alternate before distribution. A reader may pause, skip a hard passage or write later. Stop slurs immediately, check privately with anyone hurt and never ask someone to speak for a people.

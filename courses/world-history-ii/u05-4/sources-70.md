@@ -13,16 +13,16 @@ credit: Curio Class summaries and credits on sheet
 
 Natural Earth coastlines. North up. Cover the later record.
 
-**Diplomatic chronology | Historical summaries**
+**Diplomatic chronology | Curio Class, 2026. Policy changes summarized from the US Holocaust Memorial Museum’s expansion and pact histories (undated and revised 2023) and Britain’s March 31, 1939 parliamentary statement.**
 
-Germany returned troops to the Rhineland in 1936 and annexed Austria in March 1938. At Munich in September, Britain and France accepted German acquisition of the Sudetenland from Czechoslovakia. Appeasement aimed to avoid war by making concessions.
+Germany returned troops to the Rhineland in 1936 and annexed Austria in March 1938. At Munich that September, Britain and France accepted German acquisition of the Sudetenland from Czechoslovakia in exchange for Hitler’s pledge of peace. Such concessions to avert war are called appeasement.
 
-**Roosevelt | September 26, 1938 appeal, opening forecast summarized**
+**Franklin Roosevelt | September 26, 1938 appeal for negotiation, opening forecast summarized**
 
-Roosevelt warned that a general war would bring suffering and consequences even to nations outside the immediate conflict. Mark a risk visible then. __________________
+Roosevelt warned that a general war would bring suffering even to nations outside the dispute. Mark a risk visible then.
 
 **Later record | Uncover after discussing the forecast**
 
-Germany occupied Czech lands in March 1939. The August Nazi-Soviet Pact secretly divided spheres of influence and reduced Germany’s immediate risk of Soviet opposition. Germany invaded Poland on September 1. Britain declared war on September 3. Soviet forces invaded Poland on September 17. The United States initially remained neutral and later increased aid.
+Germany occupied Czech lands in March 1939. That month Britain promised support if Poland resisted a threat to its independence. The August Nazi-Soviet Pact secretly divided spheres of influence and reduced Germany’s immediate risk of Soviet opposition. Germany invaded Poland on September 1. Britain declared war on September 3. Soviet forces invaded Poland on September 17. The United States initially remained neutral and later increased aid.
 
-Add a paragraph to your argument. How did domestic authority shape one dated international choice? What other course remained possible? __________________
+Add a paragraph to your argument. How did domestic authority shape one dated international choice? What other course remained possible?
