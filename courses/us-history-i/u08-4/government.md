@@ -11,9 +11,11 @@ Use this instead of a new action if Government supplied the year’s action. Use
 
 Day 136. Identify the original question and two dated sources. Compare what was known then with what can be checked now.
 
-Original evidence ______ Later record or gap ______
+Original evidence ________________________________________________________
 
-Compare reporting, asking for evidence and waiting. Note a benefit, cost and uncertainty for each.
+Later record or gap ______________________________________________________
+
+Compare reporting, asking for evidence and waiting or not acting. Note a benefit, cost and uncertainty for each.
 
 {work}
 
