@@ -15,12 +15,12 @@ credit: Curio Class. Original writing and summaries. Background from Rankin and 
 
 **4.** Émilie du Châtelet, translator’s preface to The Fable of the Bees, summarized by Elena Muceni. She criticized the exclusion of women from studying philosophy and science. In Foundations of Physics she examined principles of physics (Stanford Encyclopedia of Philosophy).
 
-Phillis Wheatley to Samson Occom, 1774. She welcomes his defense of enslaved people’s rights. She says everyone longs for freedom. She recalls calls for liberty. She asks readers to consider how those speakers use power over people they enslave.
+Phillis Wheatley to Samson Occom, 1774. (1) She welcomes his defense of enslaved people’s rights. (2) She says everyone longs for freedom. (3) She recalls calls for liberty. (4) She asks readers to consider how those speakers use power over people they enslave.
 
-Use one row per numbered selection. In your notebook, use Wheatley’s letter to challenge one gap.
+**Wheatley sentence pairs**   A (1, 2)   B (2, 4)   C (1, 3)   D (3, 4)   E (2, 3)   F (1, 4)
 
 <table style="table-layout:fixed; break-inside:avoid">
-<thead><tr><th scope="col" style="width:.24in">#</th><th scope="col">Argument</th><th scope="col">Which group? What remains open and why?</th></tr></thead>
+<thead><tr><th scope="col" style="width:.24in">#</th><th scope="col">Argument (selections 1 to 4)</th><th scope="col">Which group? What remains open and why?</th></tr></thead>
 <tbody>
 <tr style="height:1.22in"><th scope="row">1</th><td></td><td></td></tr>
 <tr style="height:1.22in"><th scope="row">2</th><td></td><td></td></tr>
