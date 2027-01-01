@@ -111,3 +111,11 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **d148 Teach, add:** "While others replace counters, students with day 147 stars move one mark from the last bin to the third, one minute to try and one to check."
 - **d147 and d148:** give the 8.2 opener's combined-calendar returns a place on both pages.
 - **Blind key read:** `s08-P145-5` and `s08-P146-6` have new numbers, and `s08-P146-16` is new.
+
+## US History I 8.1 read (days 123 to 128), owed to section 8.2
+
+- **d129 On your own, add:** "For a continuing day 128 miss, write for six minutes and use the last two for the reform board case on the Unit 8 evidence record, also at home." (serious)
+- **d129 Warm-up:** replace "everyone instead tests both jobs" with "students who missed test only the first job. Others test both".
+- **d129 materials, add:** "Who could act?"
+- **Blind key read:** `s08-P123-5`, `s08-P128-4` and `s08-P128-9` have new keys.
+- **Reading load, day 126:** about 325 words alone on the longest route. It holds only while the teacher reads the prompts aloud in stages, as the page says.
