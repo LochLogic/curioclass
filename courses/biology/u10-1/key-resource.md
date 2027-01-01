@@ -12,4 +12,15 @@ Invented for practice. Reveal only completed trials. West and east need 10 and 1
 
 Fleet baseline gives 18 caught, 12 trips, 84 credits, 40 left and Q alone. At cap 15, ten trips cost 70, leaving 43 and three unmet. Both persist. A price of five changes expense to 60 alone. Lower use gives 13.5 caught, nine trips, 63 credits and 44.5 left. Better yield gives six trips at 42 credits and 40 left. Both species persist in either trial. Closure gives 55 and 59 with fixed gain, 48 and 58 with conditional gain.
 
-If observed data fail, use these substitutes marked invented for practice. Years I and II have catches 31 and 34 and survey indices 210 and 216. A separate season has three strikes, five entanglement deaths, one unknown death and two serious injuries. Defer actual trends.
+If observed data fail, use these substitutes marked invented for practice. Years I and II have catches 31 and 34 and survey indices 210 and 216. Defer actual trends.
+
+Use this invented Cause table. Show only the table before students compare.
+
+| Season | Strike deaths | Entanglement deaths | Unknown cause deaths | Unexamined deaths | Serious injuries from entanglement |
+|---|---|---|---|---|---|
+| I | 3 | 5 | 1 | 2 | 2 |
+| II | 2 | 3 | 2 | 1 | 4 |
+
+Strike deaths fell by one and entanglement deaths by two. Keep the other three categories separate.
+
+Day 146 follow-up for a missed richness box, invented for practice. During the first two minutes of each paper prediction turn, replace the second protection sketch with a private count. Give [[s10-P145-7]] independently. After one minute check ten boards in 50 seconds. In ten seconds confirm two versus four species despite four individuals each.

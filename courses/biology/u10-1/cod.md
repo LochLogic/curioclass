@@ -17,7 +17,7 @@ Spawning stock fell sharply in the early 1990s. The estimated mass of spawning f
 
 Landings are catch brought ashore. Survey crews sample fish at sea. The index tracks relative mass. Sampling uncertainty makes the exact size of a change uncertain. The index covers more than spawning fish.
 
-Recovery question ___ . Interval ___ . Catch evidence ___ . Survey evidence ___ . What remains uncertain? ___
+Recovery question ___ . Interval ___ . Catch evidence ___ . Survey evidence ___ . Could these records establish that increased fishing caused the change in fish biomass? Explain using both records on a notebook page.
 
 Fisheries and Oceans Canada. [NAFO Divisions 2J3KL Northern Cod (Gadus morhua) Stock Assessment to 2025](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41302710.pdf), Science Advisory Report 2025/043, stock trends and Table 2. Contains information licensed under the [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada).
 

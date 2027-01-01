@@ -14,7 +14,7 @@ Landings measure removals brought ashore. Survey crews sample a population. More
 
 ## How the days run
 
-Send the family note on day 141. Use the Cod record and Cause table before returning day 140 work. Build a personal model from separate strips. Move from boundaries to linked rows, then question renewal and compare fleets. Save days 144 and 145 separately.
+On day 141 send the bilingual Ocean family note electronically or read it by phone. Move the unit 9 ancestry, selection, graph, proportion, argument, plate and design models into each Ocean folder’s reference pocket. Keep them available for modeling and close the pocket for independent evidence. Use the Cod record and Cause table before returning day 140 work. Build a personal model from separate strips. Move from boundaries to linked rows, then question renewal and compare fleets. Save days 144 and 145 separately.
 
 ## What to watch for
 
