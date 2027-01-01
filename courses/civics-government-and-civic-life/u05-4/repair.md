@@ -14,14 +14,12 @@ body.student p {margin:.32em 0}
 body.student h2 {break-before:page}
 </style>
 
-Invented for practice. Compare the two claims in your row. Answer on numbered paper. Check your reasoning.
-
-**Mistake → Better rule.** Try the case that follows.
+Invented for practice. Compare your claims. Answer on numbered paper.
 **14** A pass grants citizenship. → Knowledge is one condition. A score report arrives before a decision. What is still needed?
 
 **15** Only voters have rights. → Residents share protections. Can a city deny a resident due process solely for lacking citizenship? Why?
 
-**5** Only US birth works. → Other legal routes exist. A qualifying adult born abroad completes the usual oath after approval. Which route applies?
+**5** Only US birth works. → Other legal routes exist. An eligible adult born abroad applies for US citizenship and completes the usual adult process. Which route applies?
 
 **18** Citizenship suffices. → House members must reach 25. A citizen aged nineteen wants a House seat and receives a federal jury summons. What does the age rule tell you about the seat? What must the citizen do with the summons?
 
@@ -29,7 +27,7 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 
 **1** Only voters pay. → Check the tax rule. A tax covers all stallholders. Does a noncitizen vendor renting a stall owe it? Why?
 
-**7** All noncitizens are barred. → Check the legal conditions. Can a recruiter reject every permanent resident solely for lacking citizenship? Explain the general rule.
+**7** All noncitizens are barred. → Check the legal conditions. Can a US military recruiter rule out every lawful permanent resident for enlistment solely for lacking citizenship? Explain the general rule and what else must be checked.
 
 **2** One activity, one purpose. → Purposes may overlap. A rescue group asks lawmakers for shelter funds while caring for animals. Which purposes coexist?
 
@@ -38,13 +36,11 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 **Market, everyone** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
 
 
-Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap. No gap left? Answer a new row. Then check.
+Revise with two details. Then do assigned leaflet parts, a second correction or an unused row. Check afterward.
 
 ## Find your next move • B
 
-Invented for practice. Compare the two claims in your row. Answer on numbered paper. Check your reasoning.
-
-**Mistake → Better rule.** Try the case that follows.
+Invented for practice. Compare your claims. Answer on numbered paper.
 **3** Everyone must win. → Compare the standards. One race uses the same finish line for all. Do different times prove unequal treatment? Why?
 
 **16** Cooperation requires agreement. → Criticism can help. A critic shares crowd counts with an elected host. How might this help?
@@ -57,7 +53,7 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 
 **24** Only officials count. → Consider affected people. A city moves a dock. Whose work might change and how?
 
-**17** Rank proves merit. → Check conduct. A chief publishes spending details. Which action supports accountability, and how does it help others check the chief’s conduct?
+**17** Rank proves merit. → Check conduct. A chief publishes an itemized spending record and chairs a staff meeting. Which action provides stronger evidence of accountability? Describe one specific check residents could make using that evidence.
 
 **6** Trustees obey polls. → Trustees weigh reasons. A member follows voters despite personal doubts. Which view fits and why?
 
@@ -66,4 +62,4 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 **23** Opposition proves courage. → Seek principle and risk. Use the chair case above.
 
 
-Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap. No gap left? Answer a new row. Then check.
+Revise with two details. Then do assigned leaflet parts, a second correction or an unused row. Check afterward.
