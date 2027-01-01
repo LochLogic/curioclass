@@ -76,3 +76,12 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 ## World History I 9.2 read (days 129 to 132), owed to section 9.1
 
 - **d128:** collect the exit tickets and the paragraph cues that day 129 hands back.
+
+## Biology 10.1 read (days 141 to 145), owed to sections 10.2 and the unit plan
+
+- **d146 On your own, and u10-2.md, add:** "Continuing D misses answer [[s10-P145-7]] from Resource checks in place of the second protection sketch, on both schedules: 60 seconds alone, 50 to check ten boards, ten to confirm two versus four species."
+- **s10.md field 8, change to:** "Allow $2.10 for 70 printed sides at first use (60 for day 154, ten reusable Quota grids)."
+- **d148:** change "version index" to "Portfolio index", name it in materials, then add 148 to its materials.csv row.
+- **Blind key read:** `s10-P141-7` is new.
+- **Soft:** day 143's 50-second exit turns are tight.
+- **Source B10-6** (background only): the file was too large to open for the reader. Open it in a browser before unit 10 closes.
