@@ -95,3 +95,10 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **Day 73 On your own, add to the five guided minutes:** "Use the matching E72 retry."
 - **Soft:** no day 71 cue uses the P4 map.
 - **Browser check:** Hansard, September 28, 1938, refused the reader (403).
+
+## Math 7 2.4 read (days 26 to 29), owed to section 2.5
+
+- **d030 On your own:** replace "Instead meet yesterday's group" through "reciprocal rate." with: "Instead use Graph 29 with yesterday's group. For three minutes exchange headings (error G) or label the reciprocal (error B). In minute four give [[s02-P29-14]] or [[s02-P29-13]] alone. In minute five check (114,6) or 1/23 minute per liter. In minutes 6 to 7 anyone still missing redoes that Graph 29 feature alone for 30 seconds."
+- **d030 at 40:** replace "spend the first two minutes exchanging headings, then plot" with "keep all five repair minutes, then plot".
+- **d030 materials:** "returned work" becomes "returned Graph 29". Then set that row's `used_days` in materials.csv to `29 30`.
+- **Soft:** day 22's error cue shows exit ticket 29's rates (8 and 1/8).
