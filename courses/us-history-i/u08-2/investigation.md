@@ -11,17 +11,25 @@ Folder number ______ Put it on your claim and every extra leaf.
 
 Choose two sources including an original.
 
-Group ______ Question ______
+Group ______________________________
 
-Source, date if given, purpose and detail ______
+Question ______________________________________________
 
-Second source, purpose and detail ______
+Source, date if given, purpose and detail
 
-Explain formation, aim and tactic. You may start with “The group asked ___ to ___.” Show where the accounts agree or complicate one another. Identify a limit on representation.
+{small}
 
-{work}
+Second source, date if given, purpose and detail
 
-Written feedback ______
+{small}
+
+Explain formation, aim and tactic. You may start with “The group asked ___ to ___.” Show where the accounts agree or complicate one another. Identify a limit on representation. Continue on a numbered leaf.
+
+{tall}
+
+Written feedback
+
+{small}
 
 Day 137. Add or correct a citation. Revise the claim about aims, tactics and reach.
 

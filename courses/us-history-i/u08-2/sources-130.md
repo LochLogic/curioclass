@@ -7,9 +7,11 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # What could a group do?
 
-**Model only** National Archives history. In 1869 Stanton and Anthony formed the National Woman Suffrage Association and pursued federal change. Its 1876 public declaration protests taxation without representation. Mark the intended recipient on this invented appeal. “Members of Congress, propose an amendment.”
+**Model only** National Archives history. In 1869 Stanton and Anthony formed the National Woman Suffrage Association and pursued federal change. Its 1876 public declaration protests taxation without representation.
 
 Declaration paraphrased by Curio Class.
+
+**Invented appeal** “You meet in Albany to write New York’s laws. Change our voting rule.”
 
 **American Woman Suffrage Association**
 
@@ -23,7 +25,7 @@ Public domain in the US. Petition text only.
 
 **Woman’s Christian Temperance Union**
 
-B1. Library of Congress history. The union formed in 1874 against alcohol use. Local groups differed on supporting suffrage.
+B1. Library of Congress history. The union formed in 1874 against alcohol use. Local groups differed on supporting suffrage. Ida B. Wells reported in 1895 that its southern unions admitted no Black women.
 
 B2. Willard archive history. In Illinois in 1879 Willard organized a petition for voting power over alcohol policy. The legislature rejected it.
 
@@ -39,6 +41,6 @@ Minutes paraphrased by Curio Class.
 
 C2. National Park Service history. The new Black women’s association elected Terrell and supported suffrage.
 
-C3. **Original** Mary Church Terrell to suffragists, February 18, 1898, Library of Virginia. “Through mothers’ meetings, which are a special feature of the work planned by the Association, much useful information in everything pertaining to the home will be disseminated.” Terrell credits the Tuskegee branch with directing education on four plantations. Which effort belonged to each level?
+C3. **Original** Mary Church Terrell to suffragists, February 18, 1898, Library of Virginia. “Through mothers’ meetings, which are a special feature of the work planned by the Association, much useful information in everything pertaining to the home will be disseminated.” Terrell credits the Tuskegee branch with directing education on four plantations. She also says Black women in Louisiana and Tennessee petitioned legislators several times to repeal “Jim Crow Car” laws. Which effort belonged to each level?
 
-Public domain in the US. Speech text only. Branch work paraphrased.
+Public domain in the US. Speech text only. Branch work and petitions paraphrased.
