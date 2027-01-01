@@ -5,17 +5,11 @@ unit: 3.6
 version: draft, not yet taught
 credit: ours
 ---
-# One private repair
+# One repair
 
-Mark one route. Meaning / Word learning / Research / Writing and talk
+Folder number ___________________
 
-Assigned component and cue  
-_________________________________________________
-
-Earlier evidence to revisit  
-_________________________________________________
-
-_________________________________________________
+Mark your route. 1 Meaning / 2 Word learning / 3 Research / 4 Writing and talk
 
 Source location  
 _________________________________________________
