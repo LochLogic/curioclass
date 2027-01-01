@@ -1,0 +1,853 @@
+diff --git a/courses/math-grade-6/u02-3/d031.md b/courses/math-grade-6/u02-3/d031.md
+index dcbee2e521..1c713ae8d5 100644
+--- a/courses/math-grade-6/u02-3/d031.md
++++ b/courses/math-grade-6/u02-3/d031.md
+@@ -32,7 +32,7 @@ Put yesterday’s slip and practice sheet together in each numbered folder. Lay
+ 
+ #### 5 min. Warm-up
+ 
+-Allow one minute to open day 30's exit ticket and locate the two prices. Give two minutes for [[s02-P31-1]]. Have everyone show the common count on paper. Scan each for one second. Use two minutes for [[s02-P31-2]]. Review the area product by sketching the base and height.
++Take one minute to open the five-label drawing on Practice sheet 30. Leave day 30's exit ticket underneath. Give 90 seconds for [[s02-P31-1]]. Scan each count for one second. Give two minutes for [[s02-P31-2]], reviewing base times height.
+ 
+ #### 10 min. Teach
+ 
+@@ -50,7 +50,7 @@ Have everyone hold up their work at the same time. Allow three seconds per respo
+ 
+ #### 15 min. On your own
+ 
+-Use the first five minutes with the nearly and not yet groups from day 30’s exit ticket. If more than a third need the same repair, include the class. Have students reopen the drawings from yesterday. For equal addition (error B), repeat the whole label group and compare the cost with the claim. For equal differences (error J), align the striped mixtures at thirty plain. Students mark the common amount and compare the other counts again.
++Count nearly and not yet together. If more than a third missed, guide everyone through the common error. Otherwise coach the largest group. Display both routes for independent use. Take one minute to trace the flagged comparison on day 30’s ticket. Give two minutes for [[s02-P31-7]] for equal addition (error B) or [[s02-P31-8]] for equal differences (error J). Use two to check and correct the ticket. Twelve labels cost $16 versus $14. At 40 plain, compare 72 striped with 60.
+ 
+ The rest of the class spends fifteen minutes on [[s02-P31-4]] and then [[s02-P31-6]]. The group has ten minutes after repair and starts with the first table. Students fill the ties and tags table and show both reverse steps. Check that the rows show (14,26) and (35,65). Dividing both final counts by five should restore (7,13). On the second table look for (60,70) by two routes. Early finishers find a third. The practice sheet stays in the folder.
+ 
+@@ -72,7 +72,7 @@ Without a printer, put the practice records on the board one at a time. Students
+ 
+ **Skip.** Leave out the group repair and the second explanation.
+ 
+-- **5 min. Warm-up.** Return yesterday’s work. Try [[s02-P31-1]] and [[s02-P31-2]].
++- **5 min. Warm-up.** Open the five-label drawing above the returned ticket. Try [[s02-P31-1]] and [[s02-P31-2]].
+ - **10 min. Model.** Draw one batch for [[s02-K31-1]]. Make three, then double. Uncover the table to compare the rows.
+ - **10 min. Alone.** Let your child complete the ties and tags table and reverse the last step.
+ - **5 min. Compare.** Listen to your child’s explanation.
+diff --git a/courses/math-grade-6/u03-1/d043.md b/courses/math-grade-6/u03-1/d043.md
+index 4bedb6f12d..32016fa94f 100644
+--- a/courses/math-grade-6/u03-1/d043.md
++++ b/courses/math-grade-6/u03-1/d043.md
+@@ -14,10 +14,10 @@ look_back: day 5, evaluating a base times a height
+ exit: half
+ engine: explicit
+ tools: ratio-table; double-number-line
+-materials: Pencil and scrap, Rate record, Track sheet, Exit slip 42, Exit slip 43. Give each student a notebook, pencil, blank paper and numbered folder. Keep a private record for each student.
++materials: Pencil and scrap, Rate record, Track sheet with two matching steps and a folded paper edge per missing attempt, Exit slip 42, Exit slip 43. Give each student a notebook, pencil, blank paper and numbered folder. Keep a private record for each student.
+ print: Show the student page one part at a time. Copy only the section slip, two per sheet, one per student.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 6, unit 3, lesson 4, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/math-grade-6/s03.md; docs/courses/math-grade-6/u03-1.md; courses/math-grade-6/u03-1/opener.md; courses/math-grade-6/u03-1/record.md; courses/math-grade-6/u03-1/exit-42.md; courses/math-grade-6/u03-1/exit-43.md
++leans_on: docs/courses/math-grade-6/s03.md; docs/courses/math-grade-6/u03-1.md; courses/math-grade-6/u03-1/opener.md; courses/math-grade-6/u03-1/record.md; courses/math-grade-6/u03-1/exit-42.md; courses/math-grade-6/u03-1/tracks.md; courses/math-grade-6/u03-1/exit-43.md
+ ---
+ # Day 43: How can you check a change of units?
+ 
+@@ -25,13 +25,13 @@ leans_on: docs/courses/math-grade-6/s03.md; docs/courses/math-grade-6/u03-1.md;
+ 
+ ### Before class
+ 
+-Place each day 42 slip and marked track sheet in its owner’s folder. Write one yard equals three feet and one foot equals twelve inches. Keep the daily key and today's slips out of sight.
++Allow four minutes for slips and board, four for folders. File marked day 42 tracks and tickets privately. For each missing attempt reserve an unused day 42 set instead. Check for blank tracks, both detached steps from that copy and the prompt on the back. Add a folded edge. Write one yard equals three feet and one foot equals twelve inches. Hide keys and slips.
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up
+ 
+-Return day 42's exit ticket with its marked tracks privately. Give one minute to trace the fixed endpoint and point to the larger count. Take two minutes for [[s03-P43-1]], reviewing the Loop and knot scale. Take two for [[s03-P43-2]], recalling day 5’s base times height. Scan each large answer for two seconds.
++Return day 42's exit ticket privately. Give one minute to trace the fixed endpoint and point silently to the larger count. Students awaiting tracks start [[s03-P43-1]] instead. Everyone gets one minute to double the knot pattern and one to show it while checking the ratio. Repeat with [[s03-P43-2]], checking perpendicular height. Scan each response for two seconds in each showing minute.
+ 
+ #### 10 min. Teach
+ 
+@@ -47,7 +47,7 @@ Scan each paper for the feet count for two seconds. If more than a third report
+ 
+ #### 15 min. On your own
+ 
+-For five minutes meet students who changed the endpoint or reversed the count on day 42 (error C). Have them bracket the short steps inside one long step and recount their marked tracks. Close any gaps and show why each long step replaces two short ones. If more than a third missed the same step, guide everyone through it instead. Others correct the two notes in [[s03-P43-7]] and [[s03-P43-9]] and verify each with a product. The group skips both.
++For five minutes seat anyone missing E42 apart with the reserved sets. Allow four minutes to measure alone and one to check endpoints and turn in tracks. Withhold comparisons. Meanwhile coach endpoint or count reversals (error C) silently by pointing. Include all with returns if more than a third missed, counting nearly and not yet together. Bracket short steps inside a long step and recount without gaps. Others verify [[s03-P43-7]] and [[s03-P43-9]] by products. Both groups skip the notes. After collection show the match privately as students start tables. Eight short steps reach the same endpoint as four long ones.
+ 
+ Everyone works independently for ten minutes on a ratio table. Spend five minutes following the two changes in [[s03-P43-5]]. Point to the supplied pairs for feedback as students check each factor. Use five more to retry any missed step and verify [[s03-P43-6]] by going back to feet. Practice stays in the folder.
+ 
+@@ -69,7 +69,7 @@ Draw the paired scales on the board or folded paper. Without copies show the exa
+ 
+ **Skip.** Leave out the incorrect note.
+ 
+-- **5 min. Review.** Return the marked tracks and try [[s03-P43-1]] and [[s03-P43-2]].
++- **5 min. Review.** Return marked tracks and try [[s03-P43-1]] and [[s03-P43-2]]. For a missing ticket use the blank set alone instead. Compare counts only after collection.
+ - **10 min. Together.** Match the marks for [[s03-K43-3]]. Let your child make [[s03-P43-4]]. Leave both unit pairs visible.
+   **Say.** “What does each group of twelve make?” Expect one foot.
+ 
+diff --git a/courses/math-grade-6/u04-2/d063.md b/courses/math-grade-6/u04-2/d063.md
+index 4d52feda9b..eb05ff6ff5 100644
+--- a/courses/math-grade-6/u04-2/d063.md
++++ b/courses/math-grade-6/u04-2/d063.md
+@@ -25,13 +25,13 @@ leans_on: docs/courses/math-grade-6/s04.md; docs/courses/math-grade-6/u04-2.md;
+ 
+ ### Before class
+ 
+-Place each day 62 slip in its folder. Stack Matching strips for distribution. Keep one pair of blunt scissors for a demonstration. Use folds and pencil marks instead of cutting student sheets. Keep the daily key and today’s slips hidden. Show only the current prompt. Label stories “Invented for practice.”
++File marked day 62 slips privately. For missing work reserve a blank slip and seat students apart without feedback. Stack Matching strips for distribution. Keep one pair of blunt scissors for a demonstration. Use folds and pencil marks instead of cutting student sheets. Keep the daily key and today’s slips hidden. Show only the current prompt. Label stories “Invented for practice.”
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up
+ 
+-Students open day 62's exit ticket in the first minute. Review Four tags with [[s04-P63-1]]. Check that the amount per one has the right unit. Give two minutes to that task with its scan and two to the next step. If more than a third reversed the division (error B), give [[s04-P63-2]]. Bracket the total before labeling four shares. Show 4 ÷ 12 beside the bracket and ask which number was being shared. Otherwise have everyone point to the total on their slip and in the product.
++Open day 62's exit ticket. Anyone awaiting a blank slip works on tag practice independently throughout. Count nearly and not yet together. If more than a third of the class reversed division (error B), replace tag practice. Take one minute to locate the total, two to bracket and solve [[s04-P63-2]], one to verify 4 × 3 = 12 and one to correct the slip. Otherwise use one minute to open folders, two for [[s04-P63-1]] including a scan of per-tag units and two to match totals to products.
+ 
+ #### 10 min. Teach
+ 
+@@ -47,7 +47,7 @@ Show: boards. Review Show each answer on paper. After students write, scan each
+ 
+ Students work alone and keep their practice in their folders.
+ 
+-Allow four minutes for [[s04-P63-5]], six for [[s04-P63-6]] and five for [[s04-P63-8]]. Have students trace both scales and connect corresponding ends with vertical marks. While others work for fifteen minutes, meet the day 62 group for five. Use [[s04-P63-2]] or check its product and relabel the total on the returned slip. The group then writes both equations and gives a short reason without retracing both scales or trying the last strip. Have students keep the strips in their folders for tomorrow.
++Allow four minutes for [[s04-P63-5]], six for [[s04-P63-6]] and five for [[s04-P63-8]]. Have students trace both scales and connect corresponding ends with vertical marks. Only for a few misses, coach the day 62 group for the first five minutes. Follow the same four repair steps with [[s04-P63-2]]. Anyone missing E62 works apart for those five minutes before feedback. These students and the small group then write both equations and give a short reason without retracing both scales or trying the last strip. Have students keep the strips in their folders for tomorrow.
+ 
+ #### 7 min. Partners
+ 
+@@ -69,7 +69,7 @@ Use the board or one screen. Without copies, reveal the ticket at exit time for
+ 
+ **Skip.** Leave out the sliding game.
+ 
+-- **5 min. Review.** Return the slip and try [[s04-P63-1]].
++- **5 min. Review.** Return the slip. For reversed division use the five-minute bracket and product repair instead of [[s04-P63-1]].
+ - **10 min. Model.** Align both ends for [[s04-K63-3]]. Let your child mark [[s04-P63-4]].
+ - **15 min. Alone.** Give [[s04-P63-5]] and [[s04-P63-6]].
+ - **5 min. Compare.** Point to an eighth.
+diff --git a/courses/math-grade-6/u04-4/d073.md b/courses/math-grade-6/u04-4/d073.md
+index d416c7e137..4876592d61 100644
+--- a/courses/math-grade-6/u04-4/d073.md
++++ b/courses/math-grade-6/u04-4/d073.md
+@@ -15,8 +15,8 @@ look_back: day 35, naming the part that counts as one group
+ engine: explicit
+ exit: master
+ tools: area-model
+-materials: Exit slip 72, Division check, Tile grids, Exit slip 73. Provide grid paper on the sheet and a ruler or folded edge per student. Keep the Division and volume record private. Each student needs a pencil, scrap paper, a notebook and a numbered private folder.
+-print: Copy thirty grid sheets. Print thirty of the half-sheet master Exit ticket 73, one-sided. Display the student page in parts, with the On your own list together.
++materials: Exit slip 72, Division check, Tile grids, one teacher grid, a scrap cover, Exit slip 73. Provide grid paper on the sheet and a ruler or folded edge per student. Keep the Division and volume record private. Each student needs a pencil, scrap paper, a notebook and a numbered private folder.
++print: Copy thirty blank grid sheets and one for yourself. Print thirty of the half-sheet master Exit ticket 73, one-sided. Display the student page in parts, with the On your own list together.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 6, unit 4, lesson 13, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-6/s04.md; docs/courses/math-grade-6/u04-4.md; courses/math-grade-6/u04-4/opener.md; courses/math-grade-6/u04-4/grids.md; courses/math-grade-6/u04-4/exit-73.md; courses/math-grade-6/u04-1/record.md
+ ---
+@@ -26,43 +26,43 @@ leans_on: docs/courses/math-grade-6/s04.md; docs/courses/math-grade-6/u04-4.md;
+ 
+ ### Before class
+ 
+-Put yesterday’s slip and the annotated check in each folder. Stack grid sheets by row and keep the slips separate. Give anyone missing the previous slip five supervised minutes before feedback. Have the private record ready. Set a blank card over the height label on your second grid.
++File yesterday’s slip and annotated check privately. Give missing slips five supervised minutes before feedback. Stack grids by row apart from slips. On your second square outline four columns by three rows. Cover the 3/5-unit height with scrap. Hide the drawing.
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up
+ 
+-Open the day 71 comments and day 72's exit ticket. Review Thirty paper pins from day 35 with [[s04-P73-1]]. Allow thirty seconds to write and one second per paper to scan the unit for one part.
++Open day 71 comments and day 72's exit ticket. Review Thirty paper pins from day 35 with [[s04-P73-1]]. Give 30 seconds to write and scan each unit label for one second.
+ 
+-While the comments are open, spend the next four minutes on the serving revision. If students measured the remainder against the original whole (error D), draw [[s04-P73-2]] together. If they labeled the count with the amount unit (error K), use [[s04-P73-9]]. If they swapped the total and the serving size in the product (error B), use [[s04-P73-10]]. Spend the time on the most common error. After the right move, show its wrong form and question it. For error D, ask what the quarter in 2 1/4 is part of. For error K, ask what one bracket counts in “21/2 liters.” For error B, ask which amount is the total in (4/5) × count = 3/10. Others use the cue on their check. Each student revises the model or underlines the group label that explains it.
++Give four minutes to the common serving error. Other students follow the cues on their papers. Show the right move before questioning the mistake. For error D draw the serving brackets in [[s04-P73-2]]. Show why the leftover quarter fills a third of a serving before testing the wrong label. What is the quarter in 2 1/4 part of? For error K use the portion labels in [[s04-P73-9]]. What does one bracket count in “21/2 liters”? For error B use the total in [[s04-P73-10]]. Which amount is the total in (4/5) × count = 3/10? Revise the model or underline the group label.
+ 
+ #### 10 min. Teach
+ 
+-Pass the grid sheets along each row. Review the area-model on the first square with [[s04-K73-3]]. Students trace one whole square and mark the fifths and sevenths. Review unit-fraction square tiles from grade 5. Here the two scales give rectangular tiles with different side lengths. Trace one tile, then sweep across both rows. Six tiles cover 6/35 square unit. Write (3/5) × (2/7) beside that patch. Match each factor to a different side.
++Pass grids by row and review the area-model with [[s04-K73-3]]. Trace the first square and mark fifths and sevenths. Recall grade 5 unit-fraction square tiles. These unequal sides make rectangular tiles. Trace one tile and then both rows. Match each factor to a side. Six tiles cover (3/5) × (2/7) = 6/35 square unit.
+ 
+ #### 8 min. Together
+ 
+-Use [[s04-P73-4]] on the second square. Have students outline four columns and fit the twelve tiles inside them. Write (4/6) × height = 12/30.
++Have students use the second square for [[s04-P73-4]]. Have students outline four columns and fit the twelve tiles inside them. Write (4/6) × height = 12/30.
+ 
+-Show: boards. Review Show each answer on paper. Give students time to divide, then scan each height for two seconds. If more than a third show only a row count, trace one fifth and count by fifths together. For a few, touch the vertical scale. Check all papers again before uncovering the label.
++Show: boards. Review Show each answer on paper. After division scan heights for two seconds each. If more than a third give row counts, count fifths together. Otherwise point to the scale. Scan again before showing your patch and uncovering its height.
+ 
+ #### 17 min. On your own
+ 
+-Give five minutes to revise or verify the path length and its product on day 71's assessment. If a student is stuck, point to the completed fraction and ask them to mark one fifth before rebuilding the whole. Students keep the original and write beside it. Give four more to complete the serving explanation and check. Seat students with either serving error left from the opening together for those four minutes. Each works the matching prompt from the display, then corrects the check. Look at the label or the total first. As soon as both revisions are done, students go on to [[s04-P73-5]] and [[s04-P73-11]].
++Give five minutes to revise or verify day 71’s path length and product beside the original. If stuck, mark one fifth before rebuilding. Give four minutes to finish the serving explanation and check. Seat remaining serving groups together to try the matching display prompt before correcting. Check labels and totals while early finishers try [[s04-P73-5]] and [[s04-P73-11]]. Display a rectangle labeled 9/20 square unit inside, 3/5 unit below and “5/6 unit?” alongside.
+ 
+-For the next five minutes take the day 72 not yet group and add nearly as needed. Have them undo direct multiplication (error C) by rebuilding the width product. Use [[s04-P73-6]] to distinguish a step count from a length. Others solve it alone and verify both products on yesterday’s slip. If many missed, draw the two unit labels for all before they start.
++For five minutes coach day 72’s not yet group, adding nearly. Rebuild the width product for direct multiplication (error C). Use [[s04-P73-6]] to distinguish count from length. Others solve alone and verify both slip products. For many misses model both unit labels first.
+ 
+-All students spend the last three minutes on [[s04-P73-7]] with a ruler or paper edge. Check the unit on one tile. Collect revised checks by row. Grids stay in folders after use.
++Give three minutes for [[s04-P73-7]] with ruler or paper edge. Check tile units as you collect revisions by row. Grids and other practice stay in folders.
+ 
+ #### 5 min. Partners
+ 
+-Have all fifteen pairs compare their drawings with [[s04-P73-8]]. Each student takes one minute to explain or point while the listener notes what stays fixed. Then each student works [[s04-P73-12]] alone for two minutes. Partners swap and check for one as you show the answer.
++In fifteen pairs give each student one minute to explain or point for [[s04-P73-8]]. Listeners note what stays fixed. Give two minutes alone for [[s04-P73-12]] and one to swap and check against your answer.
+ 
+ Check: Six tiles cover 6/15 or 2/5 square unit.
+ 
+ #### 5 min. Exit ticket
+ 
+-Distribute [[s04-X73]] after grids go away. Students draw independently in the blank box and divide on the lines. Collect slips by row in the last half minute.
++Close folders and notebooks and hide the board before distributing [[s04-X73]]. Students draw independently in the blank box and divide on the lines. Collect slips by row in the last half minute.
+ 
+ ### Other rooms
+ 
+@@ -70,12 +70,12 @@ Project one prompt at a time or draw on the board. Without copies, draw three un
+ 
+ ### At home
+ 
+-**Swap.** Draw the grids on scrap with a folded paper edge. Cover one label with your hand.
++**Swap.** Draw the grids on scrap with a folded paper edge. Privately outline four columns by three rows on a second copy of the sixths grid. Hide the patch and its 3/5-unit height.
+ 
+ **Skip.** Leave out the extra corner, the extra side and the partner turn.
+ 
+ - **5 min. Review.** Try [[s04-P73-1]] and reopen the serving comments.
+-- **10 min. Tiles.** Draw [[s04-K73-3]] and work [[s04-P73-4]] together.
++- **10 min. Tiles.** Draw [[s04-K73-3]] and try [[s04-P73-4]]. Show your patch and uncover the label only after the attempt.
+   **Say.** “What does one row add to the height?” Expect: one fifth of a unit on the second grid.
+ - **17 min. Alone.** Let your child finish the path and serving changes. Revisit yesterday’s width. Try [[s04-P73-7]].
+ - **5 min. Exit ticket.** Give [[s04-X73]] alone on blank paper.
+@@ -90,9 +90,9 @@ Read prompts aloud. Provide enlarged grids, raised boundaries or a scribe withou
+ 
+ ### Tomorrow
+ 
+-Allow one minute per revised paper to mark each component once as meets or needs revision. Use the Division and volume record. Check equal shares, the serving model, reciprocal reason and check, then path length and justification. Carry earlier results through later steps. Leave unfinished work pending.
++Mark 15 revisions tonight and 15 before day 74, 15 minutes each batch. Per paper read the serving model, reciprocal reason and path justification closely for 40 seconds. Check drawing, share, product and length against the key for 15. Use the last five seconds to record all seven marks, meets or needs revision, on the Division and volume record. Carry earlier results forward. Leave unfinished work pending.
+ 
+-Sort thirty slips into has it, nearly and not yet at twenty seconds each. Look for a scaled area drawing and division using that area. Return scored checks and slips on day 74. Repair multiplying to recover a side (error C) in the opening.
++After class sort 30 slips into has it, nearly and not yet in ten minutes, 20 seconds each. Check scaled drawings and division. Total marking takes 40 minutes. Return both papers on day 74. Repair direct multiplication (error C) at opening.
+ 
+ ### Credit
+ 
+@@ -112,7 +112,7 @@ Adapted from Illustrative Mathematics K-12 Math, grade 6, unit 4, lesson 13, CC
+ 
+ **Another patch.** [[s04-P73-5]]
+ 
+-**Other side.** [[s04-P73-11]]
++**Check the posted plan.** [[s04-P73-11]]
+ 
+ **Steps.** [[s04-P73-6]]
+ 
+diff --git a/courses/math-grade-6/u05-1/d082.md b/courses/math-grade-6/u05-1/d082.md
+index f613ede904..0f79fe5fd0 100644
+--- a/courses/math-grade-6/u05-1/d082.md
++++ b/courses/math-grade-6/u05-1/d082.md
+@@ -27,53 +27,53 @@ leans_on: docs/courses/math-grade-6/s05.md; docs/courses/math-grade-6/u05-1.md;
+ 
+ ### Before class
+ 
+-Allow five minutes to copy and stack papers and three to set out returns and send the note. Put the charts in the front row. Keep the answer key private. Place yesterday’s slips face down at desks. Display one prompt at a time.
++Allow five minutes for copies and stacks, three for face-down desk returns and the family note. Put charts up front. Hide keys. Display one prompt at a time.
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up
+ 
+-Post the unit question for students to think about as they work. “Where does the decimal point go, and how do we know?” Read [[s05-P82-1]] aloud as charts pass down rows. Review Lina and Noor from the notebook packs. Use only these invented prices and keep family spending private.
++Post “Where does the decimal point go, and how do we know?” Read [[s05-P82-1]] aloud while passing charts. Review Lina and Noor from the notebook packs. Use only invented prices and keep family spending private.
+ 
+-Review: Round each amount to check a result. Give students two minutes to estimate the total. Everyone raises a large yes or no on paper. Scan each response for two seconds before discussing the estimates. Compare about three dollars plus one with the limit. Wait until Together to check the exact total.
++Review: Round each amount to check a result. Allow two minutes for an estimate. Scan large yes or no responses for two seconds each. Compare about three dollars plus one with the limit. Save the exact cost for Together.
+ 
+ #### 10 min. Teach
+ 
+-Have students turn over the day 81 exit tickets now. This is their written task on finding a whole. Give one minute to read the cue. For four minutes work with nearly and not yet on [[s05-P82-2]]. Review: Align the whole with 100%. Label the given quarter, rebuild the whole and multiply back. Everyone else solves the same problem alone, then [[s05-P82-13]]. In the last twenty seconds show both multiplication checks so everyone can mark their own.
++Return day 81 exit tickets for one minute of cue reading. Coach nearly and not yet for four minutes on [[s05-P82-2]]. Review: Align the whole with 100%. Label the quarter, rebuild and multiply back. Others solve alone, then try [[s05-P82-13]]. Reveal both checks for the final 20 seconds.
+ 
+-For five minutes collect an unmarked attempt in each notebook on [[s05-P82-3]] through [[s05-P82-6]]. Give three minutes to write and one to scan the four entries per sheet for completion. Students keep this record in their notebooks. Read the four answers in the final minute. Students circle any miss for a desk visit in On your own.
++Give three minutes for unmarked notebook attempts on [[s05-P82-3]] through [[s05-P82-6]]. Scan for four entries per student in one minute. Read answers in minute five while students circle misses for coaching.
+ 
+ #### 8 min. Together
+ 
+-For five minutes return to the stall. Review: Name a trade with both place units. A line is worth ten times as much as a dot. Review Squares, lines and dots on the Place chart. A square means one dollar, a line one tenth and a dot one hundredth. Review the Thousandths grid by enlarging one dot into ten equal parts. Each part is a thousandth.
++Review: Name a trade with both place units. In one minute review Squares, lines and dots on the Place chart. A square represents $1, a line one tenth and a dot one hundredth. Review that a line is worth ten times as much as a dot. Recall the Thousandths grid by enlarging a dot into ten equal thousandths. In minute two split one thousandth into ten equal spaces. Name one ten-thousandth and label it 0.0001. Give [[s05-P82-17]] on grid paper and check six spaces labeled 0.0006.
+ 
+-Write the prices vertically beside the drawing as students copy both onto their charts. The decimal point locates the ones. Circle ten of thirteen dots, then ten of eleven lines. Record each new unit above its column. Compare the exact cost of $4.13 with the estimate. **Ask.** [[s05-P82-7]] Take one reason. Then have everyone point to one matching pair of digits on the chart as you scan. Accept any pair worth the same unit.
++Give three minutes to copy stall prices vertically, locating ones by decimal points. Circle ten of thirteen dots, then ten of eleven lines. Record trades above columns and compare $4.13 with estimates. **Ask.** [[s05-P82-7]] Take one reason and scan for fingers pointing to matching units.
+ 
+-Use the remaining three minutes for 6.01 − 2.58. Review: Open a whole when a place is empty. In the first 45 seconds write the subtraction vertically and open one whole into ten lines. Cross out one line and replace it with dots. Students follow on grid paper. Give twenty seconds to write the count for [[s05-P82-8]].
++Use three minutes for 6.01 − 2.58. Review: Open a whole when a place is empty. In 45 seconds write vertically, open a whole into ten lines and exchange one for dots. Students follow on grid paper before taking 20 seconds for [[s05-P82-8]].
+ 
+-Show: boards. Review: Show each answer on paper. Scan the thirty counts for two seconds each. Use twenty seconds to circle the ten new dots again if more than a third miss. Otherwise point to the original dot for a few. Recheck the revised counts for ten seconds. Use the last 25 seconds to record 5 ones, 9 tenths and 11 hundredths above the columns. Subtract to get 3.43.
++Show: boards. Review: Show each answer on paper. Scan 30 counts for two seconds each. Use 20 seconds to circle ten new dots for widespread misses or point privately to the original dot. Recheck changes for ten seconds. Use 25 seconds to record 5 ones, 9 tenths and 11 hundredths and subtract to get 3.43.
+ 
+ #### 17 min. On your own
+ 
+-Display today’s Exchange records. Students work alone from the student page in notebooks. Collect the charts along rows. For the first five minutes students restore the carry in [[s05-P82-9]] and answer [[s05-P82-11]]. At their desks give the day 81 group a second try on [[s05-P82-16]]. That group then does the carry and leaves out [[s05-P82-15]] later.
++Display Exchange records while collecting charts by row. Give five minutes alone in notebooks for the carry in [[s05-P82-9]] and [[s05-P82-11]]. Coach the day 81 group on [[s05-P82-16]] instead. They finish the carry later in place of [[s05-P82-15]].
+ 
+-Allow seven minutes for [[s05-P82-10]]. Students draw the pieces and cross out each unit spent. Meanwhile visit the desks with a circled retrieval miss. If more than a third circled the same one, rebuild it for everyone first. Rebuild a missed place with sixty hundredths, a power of ten with two tenfold moves or a tens row with 36 × 20. Then show the completed columns and the circled carry. If a link is missing, have students circle exactly ten and try again.
++Give seven minutes for [[s05-P82-10]] to draw pieces and cross out spent units. Visit students who circled a miss. If more than a third share one, rebuild together. Use sixty hundredths for place, two tenfold moves for powers or 36 × 20 for tens. Reveal columns and the circled carry, circling ten again for missed links.
+ 
+-Give the last five minutes to [[s05-P82-14]] and [[s05-P82-15]]. Walk the rows and look for both place units in each trade. Show both results in the final half minute for students to check.
++Give five minutes for [[s05-P82-14]] and [[s05-P82-15]]. Scan for both units in each trade. Reveal results for the last 30 seconds.
+ 
+-Students keep all practice work in their notebooks or private folders. Check it in class as they work.
++Checked practice stays in notebooks or folders.
+ 
+ #### 5 min. Partners
+ 
+-Use [[s05-P82-12]] to compare two ways of opening a whole. Give everyone a minute to prepare. In fifteen pairs, give each student one minute to explain or point. Give both partners a minute to write their conclusions. In the last minute show 108 − 39 = 69 beside the shorter trade. Students check and file the work. Anyone may pass and write privately.
++Give one minute to prepare the trade comparison in [[s05-P82-12]]. In fifteen pairs allow one minute each to explain or point, one to write and one to check 108 − 39 = 69 beside the shorter trade. Students may write instead of speaking.
+ 
+ #### 5 min. Exit ticket
+ 
+-Clear the examples before students take the exit. Give [[s05-X82a]] [[s05-X82b]] on one named half slip. Allow counts beside symbols on both drawings. Each student completes the exit independently at their desk. As students work, scan for an attempt at each desk for two seconds. Collect the slips by row in the last half minute.
++Close notebooks and folders and cover examples. Give [[s05-X82a]] [[s05-X82b]] individually on one named half slip. Allow counts beside symbols on both drawings. Scan attempts for two seconds each. Collect by row in the final 30 seconds.
+ 
+ ### Other rooms
+ 
+-Use a board or one projector to show one prompt at a time. Without copies, draw the records on paper and give the exit on blank half sheets.
++Display one prompt at a time. Substitute drawn records and blank half sheets.
+ 
+ ### At home
+ 
+@@ -82,7 +82,7 @@ Use a board or one projector to show one prompt at a time. Without copies, draw
+ **Skip.** Omit the group meeting and partner comparison.
+ 
+ - **5 min. Warm-up.** Read [[s05-P82-1]] and let your child estimate.
+-- **10 min. Teach.** Check [[s05-P82-2]] together. Draw the prices and circle ten dots, then ten lines.
++- **10 min. Teach.** Check [[s05-P82-2]] together. Enlarge one hundredth into ten thousandths. Split one thousandth into ten ten-thousandths. Label one 0.0001. Try [[s05-P82-17]]. Draw the prices and circle ten dots, then ten lines.
+   **Say.** “Why do those dots go together?” Expect each to name one hundredth.
+ - **5 min. Together.** Draw six squares and one dot. Open one square and then one line for [[s05-P82-8]].
+ - **15 min. Alone.** Let your child try [[s05-P82-9]], [[s05-P82-10]] and [[s05-P82-14]]. Check the trades together.
+@@ -90,7 +90,7 @@ Use a board or one projector to show one prompt at a time. Without copies, draw
+ 
+ ### Shorter or longer
+ 
+-For 45 minutes, drop Partners first. File work as students take their slips. With extra time compare both trades in the stall total. Give anyone who missed the exit five supervised minutes in this room before sharing answers.
++At 45 minutes omit Partners. File during slip distribution. With extra time compare stall trades. Supervise missing attempts here for five minutes before feedback.
+ 
+ ### Words and supports
+ 
+@@ -98,7 +98,7 @@ Review sum, difference and exchange. Use “I traded ten ___ for one ___.” Rea
+ 
+ ### Tomorrow
+ 
+-Allow thirty seconds per slip for thirty students, 15 minutes. Sort each slip once. Use “has it” for a reasonable estimate and two accurate drawings with trades. Use “nearly” for a sound method with a slip. Use “not yet” for a missing idea. Mark the first step to revisit. On day 83 return both parts. Rebuild mismatched columns (error A) before missing trades in subtraction (error B). Use the opening for one widespread need and separate five-minute groups in On your own for the rest. Keep unresolved needs for day 95.
++Sort 30 slips at 30 seconds each, 15 minutes. Has it requires a reasonable estimate and two accurate drawings with trades. Use nearly for minor slips and not yet for missing ideas. Cue mismatched columns (error A) before skipped exchanges (error B). Return both on day 83. Move one widespread repair to opening. Give each student one group at most. For both misses add a private exchange cue. Save persistent needs for day 95.
+ 
+ ### Credit
+ 
+@@ -124,7 +124,9 @@ Write in your notebook. Use the chart for trades.
+ 
+ [[s05-P82-6]]
+ 
+-**Together.** [[s05-P82-7]]
++**Together.** [[s05-P82-17]]
++
++[[s05-P82-7]]
+ 
+ [[s05-P82-8]]
+ 
+diff --git a/courses/math-grade-6/u05-1/d083.md b/courses/math-grade-6/u05-1/d083.md
+index 3d4b8f1ad1..87f3055053 100644
+--- a/courses/math-grade-6/u05-1/d083.md
++++ b/courses/math-grade-6/u05-1/d083.md
+@@ -25,49 +25,49 @@ leans_on: docs/courses/math-grade-6/s05.md; docs/courses/math-grade-6/u05-1.md;
+ 
+ ### Before class
+ 
+-Spend four minutes copying and stacking slips and four arranging returns and covering the rows. Keep the addition group separate from the subtraction group. Keep the answer key private. Place yesterday’s slips face down at desks. Display one prompt at a time.
++Allow four minutes for slip copies and stacks, four for face-down desk returns and covering records. For double misses check the private cue to open a whole and cross out each unit passed on. Hide keys. Display one main prompt beside the active repair.
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up
+ 
+-Give students one minute to turn over the day 82 exit tickets and trace the marked step. Students without a mark check a label. If more than a third of the class missed one step, spend the remaining four minutes repairing it. Prioritize alignment if both need attention. Use [[s05-P83-11]] for alignment (error A) or [[s05-P83-12]] for skipped exchanges (error B). Then have everyone correct the marked place.
++Give one minute to open day 82 exit tickets and trace the flagged step or check a label. Count nearly and not yet together. If more than a third missed, use four minutes to repair and correct. Prioritize alignment (error A) with [[s05-P83-11]] over skipped exchanges (error B) with [[s05-P83-12]].
+ 
+-Otherwise, give two minutes for [[s05-P83-1]] to bring back day 31, multiplying both quantities in a ratio. Review equivalent ratios. Look for the same multiplier on both entries. Allow one minute to scan all thirty papers at two seconds each and one to revise.
++Otherwise give two minutes for [[s05-P83-1]]. Review equivalent ratios from day 31. Scan for matching factors on 30 papers at two seconds each. Allow one minute for students to revise.
+ 
+ #### 10 min. Teach
+ 
+-Review the standard algorithms with hand-drawn columns. Students copy each record on scrap. Spend five minutes on addition. Show a finished record that gives 0.83 for 3.7 + 0.46 with the final digits lined up (error A). Have students circle the first pair with unequal units. Rewrite it as 3.70 with seven tenths over four. Trade ten tenths for a whole to make 4.16. **Ask.** [[s05-P83-8]] Give a minute to write, then take two reasons.
++Review the standard algorithms on scrap. For two minutes show 0.83 for 3.7 + 0.46 with ends aligned (error A). Circle the first pair with unequal units. **Ask.** [[s05-P83-8]] Give one minute to predict in writing. In two minutes compare two reasons, then rewrite 3.70 with seven tenths over four. Trade ten tenths for a whole to make 4.16.
+ 
+-Spend five minutes on 8.002 − 3.457. Show a finished record that gives 5.455 from the distance between digits (error B). Have students mark the first missing exchange. Review: Open a whole when a place is empty. Cross out the whole, write ten tenths and pass one on. Leave nine tenths and nine hundredths beside twelve thousandths. Subtract to reach 4.545. **Ask.** [[s05-P83-2]] Have everyone trace the spent unit.
++For one minute show 8.002 − 3.457 with 5.455 from column distances (error B). Stop at the first empty place needing a trade. **Ask.** [[s05-P83-2]] Take one minute for written predictions. In three minutes compare and demonstrate. Review: Open a whole when a place is empty. Cross it out, write ten tenths and pass one on. Trace nine tenths, nine hundredths and twelve thousandths. Subtract to reach 4.545.
+ 
+ #### 5 min. Together
+ 
+-Use the first minute to write only the first row of today’s Exchange records vertically. One ten-thousandth is one of ten equal parts of a thousandth. Read the last place together. Point to the seven and read “seven ten-thousandths.”
++In one minute write the first row of Exchange records vertically. Recall day 82’s ten equal parts of a thousandth. Point to the last place and read “seven ten-thousandths” together.
+ 
+-Show: boards. Review: Show each answer on paper. Give two minutes for [[s05-P83-3]]. Everyone holds up the missing addend with its decimal point aligned. Scan all thirty for two seconds each. If more than a third shift the six, reveal the hundredths heading. Otherwise point privately to misplaced digits. Give one minute to adjust as you recheck those who missed.
++Show: boards. Review: Show each answer on paper. Give two minutes for [[s05-P83-3]]. Scan 30 aligned addends for two seconds each. If more than a third shift the six, reveal hundredths. Otherwise point privately. Give one minute to adjust and recheck.
+ 
+ #### 20 min. On your own
+ 
+-Everyone works alone on the student page in notebooks for twenty minutes. Meet day 82’s nearly and not yet groups at desks. Use the first five minutes for aligning ends (error A) and the next five for skipping exchanges (error B), unless handled earlier. Use [[s05-P83-11]] with the first group and [[s05-P83-12]] with the second. Have students finish by correcting the marked step on the slip.
++During minutes 1 to 5 coach alignment in notebooks with [[s05-P83-11]]. In minutes 6 to 10 coach subtraction with [[s05-P83-12]]. Skip any repair completed during the opening. Students correct their slips and attend at most one group. For both misses prioritize alignment and use the private subtraction cue independently on the first record.
+ 
+-Others spend those ten minutes on [[s05-P83-4]], [[s05-P83-9]] and [[s05-P83-10]]. Review: Check by the opposite. Use vertical subtraction and add back. Anyone who finishes early writes a second set of trades for one difference. Students from one group do only the first of these, and students from both groups do none. Then show the three results so students can mark their own.
++Outside group time start with the missing addend in [[s05-P83-4]]. Review: Check by the opposite. Subtract vertically and add back to check. With ten minutes free also try [[s05-P83-9]] and [[s05-P83-10]]. Early finishers show another sequence of exchanges. By minute ten check both corrections and reveal results. The false difference adds back to 11.38. Exchange 10.370 to 9 ones, 13 tenths, 6 hundredths and 10 thousandths for 5.545. Accept equivalent trades.
+ 
+-In the next five minutes everyone completes [[s05-P83-5]] with its check. Show the result after the attempt. In the final five minutes everyone uses [[s05-P83-6]]. Show 9.003 − 2.186 = 6.817 with its trades in the last half minute.
++Give five minutes for [[s05-P83-5]] with its check. Reveal the result before giving five minutes for [[s05-P83-6]]. Reveal 9.003 − 2.186 = 6.817 with trades in the final 30 seconds.
+ 
+-Students keep all practice work in their notebooks or private folders. Check it in class as they work.
++Check practice in class and keep it in private folders.
+ 
+ #### 5 min. Partners
+ 
+-Write 31.005 − 4.98 = 26.025 vertically. Above the columns show 2 tens, 10 ones, 9 tenths, 10 hundredths and 5 thousandths. Compare using [[s05-P83-7]]. Give everyone a minute to prepare. In fifteen pairs, give each student one minute to explain or point. Give both partners a minute to write their conclusions. In the last minute trace the one into ten tenths and one tenth into ten hundredths. Students check and file the work. Anyone may pass and write privately.
++Write 31.005 − 4.98 = 26.025 vertically with 2 tens, 10 ones, 9 tenths, 10 hundredths and 5 thousandths. For [[s05-P83-7]] give one minute to prepare, one each to explain or point in fifteen pairs, one to write and one to check. Trace one into ten tenths and one tenth into ten hundredths. Allow private writing.
+ 
+ #### 5 min. Exit ticket
+ 
+-Clear the examples before students take the exit. Give [[s05-X83a]] [[s05-X83b]] on one named half slip. Look for an exchange note beside each calculation. Each student completes the exit independently at their desk. As students work, scan for an attempt at each desk for two seconds. Collect the slips by row in the last half minute.
++Close notebooks and folders and cover examples. Give [[s05-X83a]] [[s05-X83b]] individually on one named half slip. Scan attempts for two seconds each. Collect by row in the last 30 seconds.
+ 
+ ### Other rooms
+ 
+-Use a board or one projector to show one prompt at a time. Without copies, draw the records on paper and give the exit on blank half sheets.
++Show the main record beside the active repair. Without copies draw records and use blank half slips.
+ 
+ ### At home
+ 
+@@ -76,7 +76,7 @@ Use a board or one projector to show one prompt at a time. Without copies, draw
+ **Skip.** Leave out the repair rounds and last comparison.
+ 
+ - **5 min. Warm-up.** Try [[s05-P83-1]] and check the multiplier.
+-- **10 min. Teach.** Write 8.002 over 3.457. Open one whole. Trace the trades in [[s05-P83-2]].
++- **10 min. Teach.** Take a prediction for [[s05-P83-8]] before rewriting 3.7 as 3.70. For 8.002 minus 3.457 ask [[s05-P83-2]] before showing the trades.
+   **Say.** “How did that zero become nine?” Expect ten smaller units with one traded away.
+ - **5 min. Together.** Cover the missing number in [[s05-P83-3]] and let your child find it.
+ - **15 min. Alone.** Use [[s05-P83-4]], [[s05-P83-5]] and [[s05-P83-9]]. Let your child reverse each operation to check.
+@@ -84,7 +84,7 @@ Use a board or one projector to show one prompt at a time. Without copies, draw
+ 
+ ### Shorter or longer
+ 
+-For 45 minutes, drop Partners first. File work as students take their slips. With more time trace the same borrowed whole in two ways. Give anyone who missed the exit five supervised minutes in this room before sharing answers.
++At 45 minutes drop Partners. File practice during slip distribution. With extra time trace two ways to trade. Supervise missing attempts here for five minutes before feedback.
+ 
+ ### Words and supports
+ 
+@@ -92,7 +92,7 @@ Review the difference as the gap between amounts. Use “One ___ became ten ___.
+ 
+ ### Tomorrow
+ 
+-Allow twenty seconds per slip for thirty students, 10 minutes. Sort each slip once. Use “has it” for both correct algorithms with an exchange explained in each. Use “nearly” for a sound method with a slip. Use “not yet” for a missing idea. Mark the first step to revisit. Return on day 84. Take mismatched places (error A) before subtraction without regrouping (error B). Move one widespread need to the opening and use separate five-minute groups during On your own for any others.
++Sort 30 slips at 20 seconds each, ten minutes. Has it requires both algorithms with exchanges explained. Use nearly for minor slips and not yet for missing ideas. Cue mismatched places (error A) before skipped exchanges (error B). Return on day 84. Move one widespread need to opening. Use separate five-minute solo groups otherwise.
+ 
+ Note any need that persists after a second try for day 95’s repair group.
+ 
+@@ -106,7 +106,7 @@ Adapted from Illustrative Mathematics K-12 Math, grade 6, unit 5, lesson 4, CC B
+ 
+ **I can add and subtract decimals and explain my exchanges.**
+ 
+-A ten-thousandth is one of ten equal parts of a thousandth. Work in your notebook.
++Recall the ten equal parts of one thousandth from day 82. Work in your notebook.
+ 
+ **Warm-up.** [[s05-P83-1]]
+ 
+diff --git a/courses/math-grade-6/u07-4/d131.md b/courses/math-grade-6/u07-4/d131.md
+index e22e6e82ef..aface0e462 100644
+--- a/courses/math-grade-6/u07-4/d131.md
++++ b/courses/math-grade-6/u07-4/d131.md
+@@ -26,53 +26,53 @@ leans_on: docs/courses/math-grade-6/s07.md; docs/courses/math-grade-6/u07-4.md;
+ 
+ ### Before class
+ 
+-Copy both sides and split the slip stacks in five minutes. In four, set out numbered papers, squared paper, pencils and private returns. Circle one retry prompt per miss. Keep slips face down and keys hidden. Have Opening 131 ready in folders.
++Allow five minutes for copies and cutting, four for numbered papers, grids, pencils and returns. Circle retries on Opening 131. Hide slips and keys.
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up
+ 
+-Return all seven responses from day 130's assessment in private folders. Review direction from a reference level on day 120 with [[s07-P131-10]]. Check for right or up. Allow 30 seconds for that and 30 for students to find their cue on Opening 131. In minute two guide the largest group through its contrast, or the class if more than a third missed. Others follow their marked example. Allow two minutes to retry alone. Secure students use all four minutes for the new plot and reflection.
++Return day 130's assessment privately, all seven responses. Give 30 seconds for [[s07-P131-10]], reviewing day 120. Check for right or up arrows. Secure students continue that line for 210 seconds of plotting and reflection. Others locate cues on Opening 131 for 30 seconds. In minute two guide contrasts for the largest group, everyone above one third. Others follow marked examples. Allow two minutes to retry alone.
+ 
+-In minute five reveal the checks. Below sea level gives -35 meters. Two flips go to +9.6 and back to -9.6. The crease keeps zero fixed during reflection. The higher reading on the upright line is -7.8. On the new line -5.65 lies 0.15 right of -5.8. Its reflection is +5.65. Students revise and star another miss for day 133. Keep the packets in their folders for tomorrow’s opening.
++In minute five reveal checks. Below sea level gives -35 meters. Two flips reach +9.6 then -9.6. Reflection fixes zero and -7.8 is higher. On the new line -5.65 is 0.15 right of -5.8 and reflects to +5.65. Revise, star misses for day 133 and file packets for tomorrow.
+ 
+ #### 10 min. Teach
+ 
+-Review “Trace a row to its point.” Give five unmarked minutes for [[s07-P131-1]] on grid paper. Review the coordinate plane. The perpendicular axes of this coordinate system meet at the origin (0, 0). Trace the ordered pair from there. Go three right along the horizontal x-axis and two up parallel to the vertical y-axis. This point lies in the first quadrant. If reversed, try [[s07-P131-2]], five right then one up.
++Review “Trace a row to its point.” Give five unmarked minutes for [[s07-P131-1]] on grid paper. Review the coordinate plane. Perpendicular axes meet at the origin (0, 0). Trace the ordered pair three right along the horizontal x-axis, then two up parallel to the vertical y-axis. For reversals try [[s07-P131-2]], five right then one up.
+ 
+-Extend both axes left and down, keeping the same scale. Negative x means left and negative y means down. Review the x-coordinate first and the y-coordinate second. A quadrant is one of the four regions between the axes. Write I at upper right and turn counterclockwise through II, III and IV.
++Extend both axes left and down at equal scale. Review the x-coordinate first, then the y-coordinate. Negative x means left and negative y means down. Axes separate four regions called quadrants. Label I at upper right, then II, III and IV counterclockwise.
+ 
+-Repeat the quadrant names for two minutes. Students with day 128 stars instead use their Teach prompt on Opening 131. Give one minute to try and one to revise. Leave 11.7 open or split the gap at 5.85 and again at 5.835.
++Repeat quadrant names for two minutes. Day 128 stars use Opening 131’s Teach prompt instead. Give one minute each to try and revise. Leave 11.7 open or split at 5.85 then 5.835.
+ 
+ #### 5 min. Together
+ 
+-Show: boards. Give [[s07-P131-3]] on paper. Review “Show each answer on paper.” Look for (-4, 3) in II. For a reversal (error I), trace left first. Then show a dot on the vertical axis with x equal to zero.
++Show: boards. Review “Show each answer on paper.” Give [[s07-P131-3]]. Look for (-4, 3) in II. Trace left first for reversals (error I). Show x equal to zero on the vertical axis.
+ 
+-Allow 75 seconds to mark and 90 to scan one large response per student, three seconds each. If more than a third miss, model for all. Otherwise guide just those students who need another try. Allow 45 seconds for that correction and 90 to recheck every change. During the scan everyone starts [[s07-P131-11]] on scrap. Students who are right keep going. As the recheck starts, uncover (-2, -5) in III.
++Give 75 seconds to mark and 90 to scan large responses, three seconds each. Use 45 seconds to model for everyone if more than a third miss, otherwise coach privately. Recheck in 90 seconds. During scans others work [[s07-P131-11]] on scrap. Reveal (-2, -5) in III at recheck.
+ 
+ #### 20 min. On your own
+ 
+-Use the first five minutes for day 129's exit ticket. Guide the largest group, or everyone if more than a third missed, counting nearly and not yet together. Students use just their marked Try again prompt. Give two minutes for the cue and two for the retry on scrap. Return day 129's exit ticket about the corridor separately. For omitted equality (error R) test the limit in [[s07-P131-4]]. For impossible lengths (error S) name the minimum before [[s07-P131-5]]. Include 12.6 or reject the negative fill since zero is least.
++Return day 129's exit ticket separately. Coach everyone if more than a third missed, counting nearly and not yet together. Otherwise coach the largest group. Give two minutes for marked cues and two for one Try again on scrap. For omitted equality (error R) test the limit in [[s07-P131-4]]. For impossible lengths (error S) name the minimum before [[s07-P131-5]].
+ 
+-In minute five, reveal only the answers to the retries. Students revise and privately star a second miss. Save stars for day 132 Teach. Without a cue start [[s07-P131-6]], reverse the path from (0, 6) and continue at once into Plaza grid.
++In minute five reveal 12.6 included or negative fill rejected since zero is least. Revise and star misses privately for day 132 Teach. Without cues start [[s07-P131-6]], reverse from (0, 6) and continue into Plaza grid.
+ 
+-Everyone else starts Plaza grid in minute six. Use [[s07-P131-12]] through minute 14 unless repairs leave too little time. Check (3.5, -0.5) in IV and (-0.5, 3.5) in II. Check the dot at (-3, -6) and the flag at (6, -5) in minute 15. Give everyone five minutes to write and check [[s07-P131-8]]. Look for a zero entry on a boundary outside all four regions.
++All join Plaza grid in minute six. If time permits use [[s07-P131-12]] through minute 14. Check (3.5, -0.5) in IV and (-0.5, 3.5) in II. In minute 15 check dot (-3, -6) and flag (6, -5). Give five minutes for [[s07-P131-8]]. Check zero on a boundary outside all quadrants.
+ 
+ #### 5 min. Partners
+ 
+-All fifteen pairs work at their desks at the same time. Give each partner a minute to explain or write. Use three minutes to draw and check. Review “Describe it so a partner can draw it.” Have partners work through [[s07-P131-9]]. Check the horizontal move first by tracing forward from zero.
++Review “Describe it so a partner can draw it.” For [[s07-P131-9]] give fifteen pairs one minute each way to explain or write, then three to draw and check horizontally first from zero.
+ 
+ #### 5 min. Exit ticket
+ 
+-Clear the board and close folders, today’s pages, notes and models. Have everyone turn over the slip together and complete [[s07-X131]] independently. Use the attached grid for drawings and the slip for words. Collect the slips face down by row.
++Clear boards and close folders, pages, notes and models. Uncover [[s07-X131]] for independent work. Draw on the attached grid and write on the slip. Collect face down by row.
+ 
+ ### Other rooms
+ 
+-Project only the current example or use the board. Without copies, draw the dot three squares left and six down on a centered grid. Show both retry choices and the axis task. Use grid paper with centered axes from -3 to 3, two squares per unit, for the slip. Cover all practice before revealing the exact slip prompt. Students use numbered paper. Allow 20 extra preparation minutes for the opening contrasts, new case and covered follow-up panels from Where does the ray begin? Save them through day 134.
++Without copies draw the dot three left and six down on centered axes. Show both retry choices and axis task. For slips use numbered grids from -3 to 3, two squares per unit. Hide practice first. Allow 20 extra prep minutes for contrasts, new case and covered panels from Where does the ray begin? Save through day 134.
+ 
+-Read only the assigned opening from the list below. Reserve the last problem for students who need no repair. All settings are invented for practice. [[s07-P131-31]] [[s07-P131-32]] [[s07-P131-33]] [[s07-P131-34]] [[s07-P131-35]]
++Assign one opening, the last for secure students. Invented for practice. [[s07-P131-31]] [[s07-P131-32]] [[s07-P131-33]] [[s07-P131-34]] [[s07-P131-35]]
+ 
+-For starred work show only the matching prompt from the dated panel. [[s07-P131-41]] [[s07-P131-42]]
++Show the matching dated prompt for stars. [[s07-P131-41]] [[s07-P131-42]]
+ 
+ ### At home
+ 
+@@ -80,7 +80,7 @@ For starred work show only the matching prompt from the dated panel. [[s07-P131-
+ 
+ **Skip.** Omit Partners and scans.
+ 
+-- **5 min. Warm-up.** Return the packet. Check [[s07-P131-10]]. Give one Opening 131 route or the new case for four minutes including setup. Check for one minute. Star misses for day 133.
++- **5 min. Warm-up.** Return the packet. Give 30 seconds for [[s07-P131-10]]. Continue that line for the new case for 210 seconds. Or find the cue in 30 seconds, compare for one minute and retry for two. Check for one minute. Star misses for day 133.
+ - **10 min. Together.** Draw axes for [[s07-P131-1]]. Trace across first. Extend left and down. Label regions I through IV counterclockwise from upper right. Replace two repetition minutes for day 128 stars with Opening 131’s Teach prompt. Try one minute and check one. Give [[s07-P131-3]].
+   **Say.** “What comes first?” Expect horizontal travel.
+ - **20 min. On your own.** Return day 129 separately. Give five minutes for [[s07-P131-4]] or [[s07-P131-5]] and correction. Star misses for tomorrow. Otherwise give [[s07-P131-6]] and go straight on. Allow ten for [[s07-P131-7]] and five for [[s07-P131-8]]. Check each.
+@@ -88,7 +88,7 @@ For starred work show only the matching prompt from the dated panel. [[s07-P131-
+ 
+ ### Shorter or longer
+ 
+-For 45 minutes drop Partners. With five extra minutes before the exit give four for [[s07-P131-12]] and one to check. Students who finished it write a pair with a half in each entry, trade with a partner and plot. The writer checks both moves.
++At 45 minutes drop Partners. With five extra minutes give four for [[s07-P131-12]] and one to check. Early finishers exchange and plot half-unit pairs. Writers verify both moves.
+ 
+ ### Words and supports
+ 
+@@ -96,7 +96,7 @@ During practice offer “From zero I go ___, then ___.” Read directions aloud.
+ 
+ ### Tomorrow
+ 
+-Keep practice in folders. Give anyone missing a slip five supervised minutes before feedback. Sort 30 slips at 30 seconds each, including a short cue, in 15 minutes. Has it requires all four plots, quadrant labels and both sign rules. Use nearly for one local slip and not yet for missing reasoning. Return privately in day 132’s Warm-up. Use the first five minutes of On your own for one changed try. Trace across first for a reversal (error I). Reopen the packet for distances and rays.
++Practice stays in folders. Supervise missing tickets for five minutes before feedback. Sort and cue 30 slips at 30 seconds each, 15 minutes. Has it requires four plots, quadrant labels and both sign rules. Use nearly for one slip and not yet for missing reasoning. Return privately in day 132’s Warm-up. Reopen packets for distances and rays. Protect five solo minutes for a changed try. Trace across first for reversals (error I).
+ 
+ ### Credit
+ 
+diff --git a/courses/math-grade-6/u08-2/d146.md b/courses/math-grade-6/u08-2/d146.md
+index 4efb41342d..58088404b8 100644
+--- a/courses/math-grade-6/u08-2/d146.md
++++ b/courses/math-grade-6/u08-2/d146.md
+@@ -61,7 +61,7 @@ Keep cards out. Reserve one minute for [[s08-P146-12]] and a private answer chec
+ 
+ #### 5 min. Partners
+ 
+-In 15 seated pairs everyone writes or marks evidence for [[s08-P146-13]] for two minutes. Exchange and compare against the check for two. Take one minute to return papers and file all cards and challenges.
++In 15 pairs give two minutes to mark evidence for [[s08-P146-13]], two to compare against the check and one to return and file cards and challenges.
+ 
+ #### 5 min. Exit ticket
+ 
+@@ -94,7 +94,7 @@ Offer “The bin tells me ___ but hides ___.” Read contexts aloud. Allow enlar
+ 
+ ### Tomorrow
+ 
+-In ten minutes sort 30 slips into has it, nearly or not yet. Use 20 seconds each to check, cue, number one retry and file. Flag center alone (error Q) or missing features. Return privately on day 147. Protect five solo minutes for repair. Practice stays in folders. Keep the opener. During day 147 Teach replace two minutes retracing totals with construction stars, one to retry and one to check. Send gap stars separately to day 148 Teach during counter replacement.
++Sort 30 slips in ten minutes, 20 seconds each including cues, retry numbers and filing. Use has it, nearly or not yet. Circle missing features by name, all four for center alone (error Q). Return privately on day 147. Protect five solo minutes for repair. Practice stays in folders with the opener. Use two minutes retracing totals in day 147 Teach for construction stars. Carry description stars to day 148 during counter replacement.
+ 
+ ### Credit
+ 
+diff --git a/courses/math-grade-6/u08-2/opener.md b/courses/math-grade-6/u08-2/opener.md
+index 74624a9bb1..173bbd61ad 100644
+--- a/courses/math-grade-6/u08-2/opener.md
++++ b/courses/math-grade-6/u08-2/opener.md
+@@ -42,7 +42,7 @@ Show each only after students have finished that drawing. These paper widths in
+ Protect the first five minutes of On your own for yesterday’s exit, including the changed try. Never replace it with a star. Keep these directions with the next teacher page on both schedules. Each star uses one minute with its written cue and one to check against the line you reveal. Other students continue tracing the model.
+ 
+ - Day 147 Teach, during the final two minutes of tracing the conserved total after sharing. Students with stars from day 146 use their saved retry paper. For E shift all edges and both slips up one centimeter. For F start with nine marks and remove one. For separated bars sketch adjacent width bins beside two finish categories and label why the spacing differs. Reveal only after the attempt. The 31 and 37 centimeter slips start bins two and three. Height is eight. Width bins share edges, while matte and glossy are distinct categories.
+-- Day 148 Teach, during the two minutes of replacing counters with dots. Students with stars from day 147 use the saved gap retry. From the original 8, 0, 0, 8 move a mark from the last bin to the third instead. Check for 8, 0, 1, 7 and a remaining gap from 25 to less than 30 centimeters. Use the day 147 check above for any starred construction retry from the combined schedule.
++- Day 148 Teach, during the two minutes of replacing counters with dots. Students use the saved description paper. For a gap alone use the gap retry. From the original 8, 0, 0, 8 move a mark from the last bin to the third instead. Check for 8, 0, 1, 7 and a remaining gap from 25 to less than 30 centimeters. For any other starred features, including mixed misses, use counts 4, 7, 0, 2 instead. Check for an isolated high group, 11 widths from 20 to under 30, a gap from 30 to under 35 and occupied span 20 to under 40 cm. Use the day 147 check above for any starred construction retry from the combined schedule.
+ 
+ ## When day 146 folds into day 145
+ 
+@@ -52,6 +52,6 @@ Use Grouping grid in place of the gallery. Students check their redraw against t
+ 
+ A gap is an empty interval between occupied bins. Give two minutes of synthesis for students to write about shape and gaps using day 144 language and their own bar heights. Look for two bars tied at 2 followed by a drop to 1. All three bins are occupied, so there is no internal gap. Save the full description for E146.
+ 
+-On day 147 return both slips privately in the same folder. Replace Partners with five minutes before Teach for day 145 construction repairs. Use day 146’s written E, F or spacing cue, then show its check after four minutes. Others use Grouping grid for the omitted day 145 partner grouping, then make new records with those same heights. Check for five bars of height one. Reserve the first five solo minutes for day 146 descriptions using A, C and day 147’s gap retry. In either block coach the largest group, demonstrating for more than a third, with other routes working in parallel. A student needing both works on construction first and description later.
++On day 147 return both slips privately in the same folder. Replace Partners with five minutes before Teach for day 145 construction repairs. Use day 146’s written E, F or spacing cue, then show its check after four minutes. Others use Grouping grid for the omitted day 145 partner grouping, then make new records with those same heights. Check for five bars of height one. Reserve the first five solo minutes for day 146 descriptions using A, C with new counts and day 147’s gap retry. In either block coach the largest group, demonstrating for more than a third, with other routes working in parallel. A student needing both works on construction first and description later.
+ 
+-For day 147 allow five minutes for the opening, five for construction repair, ten to teach, five together, twenty alone and five for the exit. At 45 minutes reduce solo work to fifteen. Keep five for description repair, six for the backward sharing sketch instead of ten, two to explain instead of three and two for Look back. Replace two minutes of retracing the shared total in Teach with the shifted Twin plots retry from day 146 for any outstanding day 145 stars. If a construction star remains after day 147, take that star in the first two minutes of day 148 Teach while others lay out counters, then any gap star during replacement. Keep the model visible for both groups.
++For day 147 allow five minutes for the opening, five for construction repair, ten to teach, five together, twenty alone and five for the exit. At 45 minutes reduce solo work to fifteen. Keep five for description repair, six for the backward sharing sketch instead of ten, two to explain instead of three and two for Look back. Replace two minutes of retracing the shared total in Teach with the shifted Twin plots retry from day 146 for any outstanding day 145 stars. If a construction star remains after day 147, take that star in the first two minutes of day 148 Teach while others lay out counters, then any description star during replacement. Keep the model visible for both groups.
+diff --git a/courses/math-grade-6/u08-3/d147.md b/courses/math-grade-6/u08-3/d147.md
+index 6c48765a87..6d1980c6f6 100644
+--- a/courses/math-grade-6/u08-3/d147.md
++++ b/courses/math-grade-6/u08-3/d147.md
+@@ -25,13 +25,13 @@ leans_on: docs/courses/math-grade-6/s08.md; docs/courses/math-grade-6/u08-3.md;
+ 
+ ### Before class
+ 
+-Copy for five minutes. In three set out folders, Histogram cards A and C, saved retries, hidden slips and counters. If combined, use saved prep for posted routes, both returns, Grouping grid and Starred plot copy. While copying prepare tactile dots and covered checks. Keep keys private.
++Copy for five minutes. In three set out folders, Histogram cards A and C, saved retries, hidden slips and counters. Keep a copy of C for each student needing repair. If combined, use saved prep for posted routes, both returns, Grouping grid and Starred plot copy. While copying prepare tactile dots and covered checks. Keep keys private.
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up
+ 
+-Return prefiled day 146 exit tickets in desk folders. Review day 21, scaling both quantities. With answers covered, allow 30 seconds for [[s08-P147-1]]. Scan for 90 as students divide both amounts by 3. Give [[s08-P147-2]] 75 seconds by standard algorithm. After everyone tries it, reveal both answers for comparison during scan two (90 seconds). Each scan, papers up together, three seconds per student for one mark. Correct together for 15 seconds. Revisit unfinished work untimed.
++Return day 146 exit tickets privately. Review day 21 scaling with 30 seconds for [[s08-P147-1]]. Scan for 90 as students divide both amounts by 3. Give [[s08-P147-2]] 75 seconds by standard algorithm. Reveal both answers during scan two. Each scan takes 90 seconds, three per raised mark. Take 15 seconds to correct and revisit unfinished work untimed.
+ 
+ #### 10 min. Teach
+ 
+@@ -49,13 +49,13 @@ Show: boards. Use a fresh paper dot-plot for [[s08-P147-5]]. Allow 90 seconds to
+ 
+ #### 20 min. On your own
+ 
+-Give day 146 five minutes, including 30 seconds for cues. Count nearly and not yet together. If more than a third of the class missed, demonstrate the common repair. Otherwise coach the largest group. Either way, other groups follow written examples and marked retries independently. Ready students start [[s08-P147-7]] now, and returning students skip it. At minute four reveal all checks. Star misses for day 148 Teach.
++Protect five minutes for day 146 on both calendars. Count nearly and not yet together. Above one third model on A. Otherwise coach the largest group while others follow cues. Only ready students start the extra task [[s08-P147-7]].
+ 
+-For center alone (error Q), trace occupied bins on Histogram cards A and C before [[s08-P147-6]]. Check both original centers near 30 and the gap narrowing from 25 to under 35 to 30 to under 35 centimeters.
++Give one minute for [[s08-P147-16]] on Histogram cards C. Use arrows for shape and brackets for flagged intervals. For center alone (error Q) mark all four. Give three minutes for [[s08-P147-6]] with A. Reveal checks for one minute. Changed C has an isolated low group, 13 in 30 to under 40, a gap from 25 to under 30 and occupied bins spanning 20 to under 40 cm. Both original centers are near 30. The gap narrows from 25 to under 35 to 30 to under 35 cm. Star missing features for day 148 Teach.
+ 
+ Everyone does [[s08-P147-8]] [[s08-P147-9]] on Sharing places, then repeats [[s08-P147-14]] through minute 15. Check transfers before division and verify totals. For the new target, 11 sends three to 4, then 11 and 8 each send one to 5. Return to the first sketch for three minutes on [[s08-P147-10]]. Save the counters.
+ 
+-Allow 30 seconds for [[s08-P147-11]]. Scan privately for 90 seconds while students reverse-check. Keep practice in folders.
++Allow 30 seconds for the retrieval in [[s08-P147-11]]. Scan privately for 90 seconds while students reverse-check. Keep practice in folders.
+ 
+ #### 5 min. Partners
+ 
+@@ -86,7 +86,7 @@ Project or draw. Without copies read aloud over notebook grids.
+ 
+ ### Shorter or longer
+ 
+-At 45 minutes omit Partners. If combined, keep construction and cut solo to 15 minutes. Give 5 to descriptions, 6 to piles and repeats, 2 to explain and 2 to Look back. Slide practice under the closed folder. With five more minutes try [[s08-P147-13]] and test the changed target by multiplication. Then return to [[s08-P147-14]]. Before the next class, supervise unfinished tickets at a separate table. Allow unused minutes or five for absence. Withhold feedback until completion.
++At 45 minutes omit Partners. If combined, shorten solo to 15 minutes. Give 5 to descriptions, 6 to piles and repeats, 2 to explain and 2 to Look back. File practice. With five extra minutes test [[s08-P147-13]] by multiplication before [[s08-P147-14]]. Before next class supervise unfinished tickets separately before feedback. Allow unused minutes or five for absence.
+ 
+ ### Words and supports
+ 
+@@ -94,7 +94,7 @@ Offer “Each place gets ___ because ___.” Read contexts aloud. Supply written
+ 
+ ### Tomorrow
+ 
+-Sort 30 slips in ten minutes (20 seconds each including written cues and filing). Use has it, nearly or not yet. Mark the retry for missing places, changed totals or largest divisor (error R). Return privately day 148. Repair in the first five solo minutes. Star misses on saved paper for day 149 Teach per opener.
++Sort 30 slips in ten minutes, 20 seconds each including cues and filing. Use has it, nearly or not yet. Mark missing places, changed totals or largest divisor (error R). Return privately day 148. Repair in five solo minutes. Save stars for day 149 Teach.
+ 
+ ### Credit
+ 
+@@ -131,7 +131,9 @@ A marked tape gave trial lengths of 1.25 and 2.75 meters to the nearest hundredt
+ 
+ **If ready.** [[s08-P147-7]]
+ 
+-**Try again.** [[s08-P147-6]]
++**Try again.** [[s08-P147-16]]
++
++[[s08-P147-6]]
+ 
+ **On your own 1.** [[s08-P147-8]]
+ 
+diff --git a/courses/math-grade-6/u08-3/d148.md b/courses/math-grade-6/u08-3/d148.md
+index 14c4b20973..4a29fac50a 100644
+--- a/courses/math-grade-6/u08-3/d148.md
++++ b/courses/math-grade-6/u08-3/d148.md
+@@ -14,7 +14,7 @@ drop_first: Partners
+ look_back: day 56, finding a percentage
+ exit: half
+ tools: dot-plot
+-materials: Statistics folder, saved gap and combined construction retries, raised scrap dots and creased grid, Pile counters, Balance arrows, Statistics record, Statistics slip 147, Statistics slip 148. Each student needs a pencil, scrap, grid paper and a ruler or folded edge. Use the board. Reuse paper counters or mark dots.
++materials: Statistics folder, saved feature and combined construction retries, raised scrap dots and creased grid, Pile counters, Balance arrows, Statistics record, Statistics slip 147, Statistics slip 148. Each student needs a pencil, scrap, grid paper and a ruler or folded edge. Use the board. Reuse paper counters or mark dots.
+ print: Copy 30 student sheets with Balance arrows on side two. Print each included sheet only once. Copy 15 pairs of half slips and cut the stack. Use the blank back for extra working space.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 6, unit 8, lesson 10, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-6/s08.md; docs/courses/math-grade-6/u08-3.md; courses/math-grade-6/u08-3/opener.md; courses/math-grade-6/u08-2/opener.md; courses/math-grade-6/u08-1/record.md; courses/math-grade-6/u08-3/balance.md
+@@ -25,21 +25,21 @@ leans_on: docs/courses/math-grade-6/s08.md; docs/courses/math-grade-6/u08-3.md;
+ 
+ ### Before class
+ 
+-Copy for five minutes. In three set out folders, saved gap and construction papers, two counter backs each, Balance arrows and covered slips. Substitute pencil dots as needed. While copying prepare tactile dots and covered checks. Keep keys private.
++Copy for five minutes. In three set out folders, saved feature and construction papers, two counter backs each, Balance arrows and covered slips. Substitute pencil dots as needed. While copying prepare tactile dots and covered checks. Keep keys private.
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up
+ 
+-Return prefiled day 147 exit tickets in desk folders. Review day 56, finding a percentage. Keep answers covered. Give [[s08-P148-1]] 30 seconds. Scan for 90 as students double 17 and 50 to check against 100. Give [[s08-P148-2]] 75 seconds by standard algorithm. After everyone tries it, reveal both answers for comparison during scan two (90 seconds). Each scan, papers up together, three seconds per student for one mark. Correct together for 15 seconds. Revisit unfinished work untimed.
++Return prefiled day 147 exit tickets in desk folders. Review day 56, finding a percentage. Keep answers covered. Give [[s08-P148-1]] 30 seconds. Scan for 90 as students double 17 and 50 to check against 100. Give [[s08-P148-2]] 75 seconds by standard algorithm. After everyone tries it, reveal both answers for comparison during scan two (90 seconds). Each scan, papers up together, three seconds per student for one mark. Take 15 seconds to correct and revisit unfinished work untimed.
+ 
+ #### 10 min. Teach
+ 
+ Review yesterday’s mean as an equal share on a paper dot-plot. Give two minutes to place counter backs at the counts in [[s08-P148-3]] on a unit axis from 14 to 22. Give two more to replace counters with dots and put counters away.
+ 
+-On the combined calendar take any saved construction star during setup, posting day 147’s changed step again. On either calendar post [[s08-P148-15]] for the saved gap star during replacement. Keep the model visible during each retry. Allow one minute with the written cue and one to check against the section 8.2 opener.
++If combined, post day 147’s changed step for construction stars during setup. During replacement post [[s08-P148-15]] for gap alone or [[s08-P148-16]] for other or mixed stars. Post the four 5 cm bins from 20 to 40 alongside the model. Give one minute on saved paper and one to check against the section 8.2 opener.
+ 
+-Use three minutes to draw transfer arrows. At 18 the smaller pile needs four counters. The larger has four to spare. Count spaces to show that total distances on either side of the balance point match. The excess exactly fills the shortage, leveling both piles at the mean. Calling 18 a spread (error H) confuses position with distance.
++Draw transfer arrows for three minutes. At 18 one pile needs four and the other has four extra. Count spaces to compare equal total distances across the balance point. The transfer levels both piles at the mean. Calling 18 spread (error H) confuses position with distance.
+ 
+ For three minutes everyone draws both dots on a fresh axis and traces the spans to 17 with you. The smaller pile lies 3 below and the larger 5 above. These totals do not match, so 17 is not the mean. Move the point to 18 and count again.
+ 
+@@ -49,7 +49,7 @@ Show: boards. Allow 90 seconds to mark the first Balance arrows plot and write b
+ 
+ #### 20 min. On your own
+ 
+-Give day 147 five minutes, including 30 seconds for cues. Count nearly and not yet together. If more than a third of the class missed, demonstrate the common repair. Otherwise coach the largest group. Either way, other groups follow written examples and marked retries independently. Ready students start [[s08-P148-7]] now. Returning students skip it. At minute four reveal all checks. Star misses for day 149 Teach.
++Give day 147 five minutes, including 30 seconds for cues. Count nearly and not yet together. If more than a third of the class missed, demonstrate the common repair. Otherwise coach the largest group. Either way, other groups follow written examples and marked retries independently. Only ready students start the extra task [[s08-P148-7]]. At minute four reveal all checks. Star misses for day 149 Teach.
+ 
+ Post both examples. For lost repeats (error G), outline three places for 3, 3, 6 before [[s08-P148-5]]. Check that the added pile gets a fourth place. For largest divisor (error R) or missing reasons, label one place per pile before [[s08-P148-6]]. Check that the same three places share the unchanged total.
+ 
+@@ -86,7 +86,7 @@ Project or draw. Without copies read aloud over notebook grids.
+ 
+ ### Shorter or longer
+ 
+-For 45 minutes omit Partners. Slide practice under the closed folder. With five more minutes try [[s08-P148-13]]. Check the added dot’s distance. Then return to [[s08-P148-14]]. Before the next class, supervise unfinished tickets at a separate table. Allow unused minutes or five for absence. Withhold feedback until completion.
++At 45 minutes omit Partners. File practice. With five extra minutes check the added dot’s distance in [[s08-P148-13]] before [[s08-P148-14]]. Supervise unfinished tickets separately before feedback and the next class. Allow unused minutes or five for absence.
+ 
+ ### Words and supports
+ 
+diff --git a/courses/math-grade-6/u08-3/opener.md b/courses/math-grade-6/u08-3/opener.md
+index aa0d8fa177..70cc5414a9 100644
+--- a/courses/math-grade-6/u08-3/opener.md
++++ b/courses/math-grade-6/u08-3/opener.md
+@@ -21,11 +21,11 @@ Keep slips and any exit displays hidden until collection of practice. Close fold
+ 
+ ## Two calendars
+ 
+-Keep the section 8.2 opener with the folders. On ordinary days use the last two minutes of 147 Teach for starred construction and two minutes of counter replacement on 148 for the starred gap. Use the saved paper and cue, one minute to try and one to check. Others retrace the model.
++Keep the section 8.2 opener with the folders. On ordinary days use the last two minutes of 147 Teach for starred construction and two minutes of counter replacement on 148 for starred descriptions. Use the saved paper and cue, one minute to try and one to check. Others retrace the model.
+ 
+ When 146 folds into 145, use the saved preparation time to post the 146 construction routes and 145 partner grouping under a cover. Return E145 and E146 together on 147. Bring Grouping grid, Starred plot copy and Histogram cards A and C. Give 5 minutes to open, 5 for construction in place of Partners, 10 to teach, 5 together, 20 alone and 5 for the exit. At 45 minutes give 15 alone, with 5 for descriptions, 6 for the missing pile and repeats, 2 to explain and 2 for Look back.
+ 
+-Use the parallel routine twice. Before Teach, use the 146 E, F or spacing example and try. Others regroup the five widths in bins of 3 from 12 to 27 centimeters, then make more records with those heights. Check for five bars of height one. In solo time use A and C for descriptions and the changed gap. Give both repairs to anyone needing both. Use the saved Twin plots change from 25 to 27 during 147’s final two Teach minutes. On 148 take any construction star during the first two minutes of counter setup, then the gap star during replacement.
++Use the parallel routine twice. Before Teach, use the 146 E, F or spacing example and try. Others regroup the five widths in bins of 3 from 12 to 27 centimeters, then make more records with those heights. Check for five bars of height one. In solo time use A and C for descriptions and the changed gap. Give both repairs to anyone needing both. Use the saved Twin plots change from 25 to 27 during 147’s final two Teach minutes. On 148 take any construction star during the first two minutes of counter setup, then the description star during replacement.
+ 
+ ## Separate second attempts
+ 
+diff --git a/docs/courses/math-grade-6/u02-3.md b/docs/courses/math-grade-6/u02-3.md
+index 0dfb157b60..7f466b95af 100644
+--- a/docs/courses/math-grade-6/u02-3.md
++++ b/docs/courses/math-grade-6/u02-3.md
+@@ -89,7 +89,7 @@ Hard to see (hidden). A row can skip batches without changing the multiplier rel
+ - **5 min. Warm-up.** Students show which amount was equal in the price comparison and complete the earlier area product. Return E30.
+ - **10 min. Teach.** Place four loops and eleven knots in two labeled columns. Review a row across and a column down. A ratio table records a pair per row under fixed headings. Write (4,11) beside the first row. Read “four loops, eleven knots.” Point from each entry to its heading. Parentheses hold the row together and the comma separates the first count from the second. Give factors one, three and six. Show 4 with 11, 12 with 33 and 24 with 66. Contrast 12 with 11. Use ratio-table (light) to show why for ten minutes. Halve the last row to recover the middle one.
+ - **8 min. Together.** Students trace both entries from the first row to the sixth batch. Show: boards. Check for the same factor twice. Restore all six copies if a count stays fixed.
+-- **15 min. On your own.** Students make a table of seven ties for thirteen tags. Supply factors two and five. Students enter (14,26) and (35,65), then divide the last pair back by five. A second table of six rings for seven hooks takes factors two, five and ten, with two routes to (60,70). The day 30 group uses five minutes for the matching difference or equal addition repair.
++- **15 min. On your own.** Students make a table of seven ties for thirteen tags. Supply factors two and five. Students enter (14,26) and (35,65), then divide the last pair back by five. A second table of six rings for seven hooks takes factors two, five and ten, with two routes to (60,70). Give the day 30 group one minute to trace the ticket, two for a changed pair and two to check and correct. For error B double six labels at $8 and compare $16 with $14 for twelve. For error J compare 9:5 and 12:8 at 40 plain, giving 72 and 60 striped. These cases are invented for practice.
+ - **7 min. Partners.** Partners decide whether the table needs a row for two batches and explain with factors.
+ - **5 min. Exit ticket.** Collect E31 with both products visible for each row.
+ 
+diff --git a/docs/courses/math-grade-6/u03-1.md b/docs/courses/math-grade-6/u03-1.md
+index 02e7c718b3..7b07e8eaf4 100644
+--- a/docs/courses/math-grade-6/u03-1.md
++++ b/docs/courses/math-grade-6/u03-1.md
+@@ -135,10 +135,10 @@ Credit: Adapted from Illustrative Mathematics K-12 Math, grade 6, unit 3, lesson
+ 
+ Hard to see (hidden). A factor can undo a change of units without changing the length.
+ 
+-- **5 min. Warm-up.** Return E42. Students point to the unchanged endpoint and show both retrievals. Check which count is larger.
++- **5 min. Warm-up.** Return E42 privately for one minute. Missing students start knots without feedback. Give each retrieval one minute to write and one to scan.
+ - **10 min. Teach.** Review the familiar yard and foot marks. Use Check by the opposite from grade 5 section 7.1. Use a double-number-line (light) to practice with feedback for five minutes. Students mark eleven yards at 33 feet and undo the jump. Compare labels before checking the numbers.
+ - **8 min. Together.** Start from 132 inches. Students build their own table for the first step to feet. Show: boards. Look for eleven feet. Trace groups of twelve if the result grew.
+-- **15 min. On your own.** Students draw a ratio-table (light) to practice with feedback for ten minutes. Follow thirteen yards to 39 feet, then to 468 inches. Check each row against the given pairs. In the first five minutes meet the E42 group to regroup the same span. Others first correct the unit on two notes and then work throughout. All use the last five minutes to retry a missed step or check 51 feet back to seventeen yards.
++- **15 min. On your own.** Students draw a ratio-table (light) to practice with feedback for ten minutes. Follow thirteen yards to 39 feet, then to 468 inches. Check each row against the given pairs. In the first five minutes coach the E42 recount silently. Seat missing students separately with unused blank sets, matching steps and folded edges. Collect before showing comparisons. Both groups skip the notes. Others first correct the unit on two notes and then work throughout. All use the last five minutes to retry a missed step or check 51 feet back to seventeen yards.
+ - **7 min. Partners.** Partners compare checking by division with rebuilding the original length by multiplication.
+ - **5 min. Exit ticket.** Collect E43. Send reversed factors to day 44.
+ 
+diff --git a/docs/courses/math-grade-6/u04-2.md b/docs/courses/math-grade-6/u04-2.md
+index c8420a0ef5..02703f5676 100644
+--- a/docs/courses/math-grade-6/u04-2.md
++++ b/docs/courses/math-grade-6/u04-2.md
+@@ -67,10 +67,10 @@ Credit: Adapted from Illustrative Mathematics K-12 Math, grade 6, unit 4, lesson
+ 
+ Hard to see (picture is enough). The same length can have different counts if the measuring part changes.
+ 
+-- **5 min. Warm-up.** Return E62. Students show a labeled per-one value. Scan the order of the division and restore the total above the shares. Question 4 ÷ 12 (error B).
++- **5 min. Warm-up.** Return E62. For widespread error B replace tag practice with five minutes to locate the total, bracket 12 shared among four, verify the product and correct the slip. Otherwise scan the per-one value and compare totals.
+ - **10 min. Teach.** Allow two minutes to pass out the strips, show safe cutting away from fingers and put scissors away. Students fold equal lengths or trace the teacher’s folds. Use a fraction-strip (light) to show why for eight minutes. Line up 3/4 with twelfths. Count nine spaces and write (3/4) ÷ (1/12) = 9.
+ - **8 min. Together.** Students align 2/5 of a whole with twentieths. They mark eight equal spaces. Show: boards. If an endpoint counts as a part, shade just the first interval.
+-- **15 min. On your own.** Students lay eighths along 5/8, then sixteenths along the same length. Record counts of five and ten with division equations. Explain the doubling. Others then count twelfths along 5/6. Others work for fifteen minutes while the teacher spends five with the E62 group labeling totals. The group joins for ten.
++- **15 min. On your own.** Students lay eighths along 5/8, then sixteenths along the same length. Record counts of five and ten with division equations. Explain the doubling. Others then count twelfths along 5/6. Only for a few misses use the first five minutes for the E62 repair. The group joins for ten.
+ - **7 min. Partners.** One partner moves the left end of a strip. The other explains what must line up for a valid count. Each sketches the corrected alignment. Each then sketches 3/4 above eighths and records six.
+ - **5 min. Exit ticket.** File the strips and collect E63 on plain paper.
+ **Shared shape (note, not timed).** Practice: Align supplied strips within one whole. Exit Shape: Draw and encode a count across a whole boundary from bare lengths.
+diff --git a/docs/courses/math-grade-6/u04-4.md b/docs/courses/math-grade-6/u04-4.md
+index 9a8bc597ae..2d5122183c 100644
+--- a/docs/courses/math-grade-6/u04-4.md
++++ b/docs/courses/math-grade-6/u04-4.md
+@@ -98,7 +98,7 @@ Hard to see (picture is enough). A row count and a side length need different la
+ - **5 min. Warm-up.** Return E72 and reopen the day 71 comments. Students show the reference part. Repair the main serving error, B, D or K. Students revise M2 or justify their original group label.
+ - **10 min. Teach.** Students draw a unit square in fifths across and sevenths up. Use an area-model (light) to show why for ten minutes. Highlight three columns and two rows. Each tile covers 1/35 square unit. Compare six shaded tiles with (3/5) × (2/7) = 6/35.
+ - **8 min. Together.** On another grid cover the row label. Four columns of sixths cover 12/30 square unit in tiles of 1/30. Students recover three rows of fifths by dividing by 4/6. Show: boards. If students give only three, point to the scale of one row.
+-- **17 min. On your own.** Use five minutes for M3 revision or verification and four for unfinished M2. The teacher sits with the other serving errors for those four. Students who finish shade a second patch and recover 3/4 unit from area 9/20 and side 3/5. Give five to E72 width repair or independent checking. In the final three minutes all students mark 3/8 by 4/5 on grid paper and label 12/40 square unit. Use a ruler or paper edge. Collect the revised check.
++- **17 min. On your own.** Use five minutes for M3 revision or verification and four for unfinished M2. The teacher sits with the other serving errors for those four. Students who finish shade a second patch and correct a proposed 5/6-unit side on a labeled plan. Verify 3/4 unit by multiplying by 3/5 to recover 9/20 square unit. Give five to E72 width repair or independent checking. In the final three minutes all students mark 3/8 by 4/5 on grid paper and label 12/40 square unit. Use a ruler or paper edge. Collect the revised check.
+ - **5 min. Partners.** Partners take a minute each to compare different orientations of the last grid and explain why exchanging rows and columns preserves area. Each then counts tiles of 1/15 in a 2/3 by 3/5 rectangle.
+ - **5 min. Exit ticket.** Collect E73 on a separate slip. Return the scored mid-unit record with this slip on day 74.
+ **Shared shape (note, not timed).** Practice: Recover a covered label on a partial grid. Exit Shape: From bare dimensions, build a grid across one whole and recover the longer side.
+diff --git a/docs/courses/math-grade-6/u05-1.md b/docs/courses/math-grade-6/u05-1.md
+index f3144fd1b8..a678bcc78a 100644
+--- a/docs/courses/math-grade-6/u05-1.md
++++ b/docs/courses/math-grade-6/u05-1.md
+@@ -76,7 +76,7 @@ Hard to see (moves). A trade changes the number of pieces while preserving the a
+ 
+ - **5 min. Warm-up.** Open with “Where does the decimal point go, and how do we know?” At Lina and Noor’s stall a notebook costs $2.65 and a pencil pack costs $1.48. Is $5 enough for one of each? Review Round each amount to check a result. About $3 plus $1 suggests yes.
+ - **10 min. Teach.** Spend five minutes on mixed practice. Everyone shows the whole from field 8. Use the day 81 retry to revisit the missing factor as needed. Others also find the whole when 30% is 57. In the first five sum minutes everyone records 0.6 + 0.27, the value of 6 in 0.64, 0.64 × 100 and the standard product 36 × 24. Note each attempt without scoring. Expect 0.87, six tenths, 64 and 864 from 720 + 144. Students circle a miss. Rebuild a missed place, two tenfold changes or the tens row at desks during On your own.
+-- **8 min. Together.** Use the place-value-chart (light) to show why for eight minutes. For five minutes label one square as a dollar. Circle ten of thirteen dots, then ten of eleven lines. Record $4.13 vertically and confirm the estimate. For three minutes open one whole in 6.01 − 2.58. Model the written changes above the columns. Show: boards. Everyone shows the count just before subtracting hundredths. If many miss eleven, open one of the ten lines again. Finish at 3.43.
++- **8 min. Together.** Use the place-value-chart (light) to show why for eight minutes. In one minute label the dollar and enlarge one dot into ten thousandths. In the next split one thousandth into ten equal parts. Name a ten-thousandth, label 0.0001 and have everyone mark six and write 0.0006. Give three minutes to prices. Circle ten of thirteen dots, then ten of eleven lines. Record $4.13 vertically and confirm the estimate. For three minutes open one whole in 6.01 − 2.58. Model the written changes above the columns. Show: boards. Everyone shows the count just before subtracting hundredths. If many miss eleven, open one of the ten lines again. Finish at 3.43.
+ - **17 min. On your own.** For five minutes students complete a calculation with the missing carry in 5.97 + 0.8 = 6.77. They link the circled group to the small digit above the column. Meet the day 81 group then for a second try with one fifth equal to 44. For seven minutes everyone completes the crossed-out columns of 9.02 − 4.69 = 4.33 as you visit retrieval misses. For five minutes students fill the missing trade in 7.4 − 3.86 = 3.54 and name both trades in 2.685 + 0.74 = 3.425. The day 81 group leaves out the last one.
+ - **5 min. Partners.** Compare two ways to open the whole in 7.08 − 0.39 = 6.69. Students may trade all the way to hundredths or keep nine tenths. Show both trades in the last minute for a check. Drop this repeated subtraction on the shorter path.
+ - **5 min. Exit ticket.** Give everyone E82 on one slip with space for two quick labeled drawings. Use counts beside symbols to save drawing time.
+@@ -98,9 +98,9 @@ Credit: Adapted from Illustrative Mathematics K-12 Math, grade 6, unit 5, lesson
+ Hard to see (hidden). A whole can pass through two empty columns before a digit can be subtracted.
+ 
+ - **5 min. Warm-up.** Return E82. Without a widespread miss, everyone shows the ratio in field 8. Look for the common multiplier. Use the opening repair in field 4 if needed.
+-- **10 min. Teach.** Tools: None. Compare yesterday’s two kinds of written trade with the contrasts in field 4. Students mark the first unequal units or missing exchange. Ask which written zero leaves the amount unchanged in 3.70 and 3.07. Review the standard algorithms without introducing another method.
+-- **5 min. Together.** Display a vertical sum with the second addend partly covered. The first addend is 15.0937 and the total is 17.9537. Show: boards. Students recover 2.86 and show its positions. If many shift the six, name hundredths and reveal the column labels before another try.
+-- **20 min. On your own.** Meet the E82 groups in separate five-minute rounds as needed. Each round uses the fresh numbers in field 4. The rest work all twenty minutes. For ten minutes they find the gap from 7.683 to 20.04 and check 12.357 by addition. They also test 6.555 for 10.37 − 4.825 and restore two digits in 3.956 + 0.□7 = 4.8□6. Then use five minutes to restore a missing total for 5.8602 and 8.94 and check 14.8002 by subtraction. In the last five, test a gap of 6.817 from 2.186 to 9.003. Students from one group do only the first record of the ten minutes. Students from both groups start with the missing total. Show each result after the attempt.
++- **10 min. Teach.** Tools: None. Compare yesterday’s two kinds of written trade with the contrasts in field 4. Students mark the first unequal units or missing exchange. Take written predictions before rewriting 3.7 or demonstrating the exchange through zero. Review the standard algorithms without introducing another method.
++- **5 min. Together.** Recall day 82’s ten-thousandths. Display a vertical sum with the second addend partly covered. The first addend is 15.0937 and the total is 17.9537. Show: boards. Students recover 2.86 and show its positions. If many shift the six, name hundredths and reveal the column labels before another try.
++- **20 min. On your own.** Meet the E82 groups in separate five-minute rounds as needed. Each round uses the fresh numbers in field 4. The rest work all twenty minutes. For ten minutes they find the gap from 7.683 to 20.04 and check 12.357 by addition. They also test 6.555 for 10.37 − 4.825 by adding back, show exchanged units and correct to 5.545 and restore two digits in 3.956 + 0.□7 = 4.8□6. Then use five minutes to restore a missing total for 5.8602 and 8.94 and check 14.8002 by subtraction. In the last five, test a gap of 6.817 from 2.186 to 9.003. Give each student at most one group and the first record during the other round. For both misses prioritize alignment and cue subtraction privately on the first record. Check both corrections before the missing total. Show each result after the attempt.
+ - **5 min. Partners.** Compare the exchanges in a completed vertical record for 31.005 − 4.98 = 26.025. Both identify where a borrowed whole went. Trace it on the board in the last minute for a check.
+ - **5 min. Exit ticket.** Collect E83 with an exchange note beside each calculation. Route both kinds of miss to day 84.
+ 
+diff --git a/docs/courses/math-grade-6/u08-2.md b/docs/courses/math-grade-6/u08-2.md
+index 3fdcb25e26..ed114d06a2 100644
+--- a/docs/courses/math-grade-6/u08-2.md
++++ b/docs/courses/math-grade-6/u08-2.md
+@@ -88,7 +88,7 @@ look_back: day 63, counting fractional groups
+ - **5 min. Together.** Show: mark the page. Allow 45 seconds to sort A and B across 30 and mark outside pairs. Scan both comparisons for 180 seconds while students mark inside pairs, verify all four and write the mismatch. Use 45 seconds to trace the pairs, folding on many misses. Only then name A symmetric and B skewed left in 30 seconds.
+ - **20 min. On your own.** For fifteen minutes students challenge the claim that the minimum paper width must be 20 centimeters. The first bin allows other readings. Supply a third record with counts 3, 0, 8 and 5 on that scale. Students mark clusters, approximate centers, spans and empty intervals across cards. Look for the third card’s gap from 25 to less than 30 and its peak in the next bin. Pull yesterday’s group for the matching boundary, height or spacing repair. Everyone uses five minutes to explain what changed in the second interval and finish the older item.
+ - **5 min. Partners.** Challenge a second claim about the empty interval. Trade written evidence before filing the cards.
+-- **5 min. Exit ticket.** Collect E146 with one graph per half slip. Send center-only answers to day 147. Protect five solo minutes there for E146. Send starred E145 retries separately for two minutes of retracing in day 147 Teach and subsequent starred gap retries for two minutes of counter replacement in day 148 Teach. Keep the opener’s changed cases and checks with the folders.
++- **5 min. Exit ticket.** Collect E146 with one graph per half slip. Flag each missing feature for day 147, all four for center alone. Protect five solo minutes there for E146. Send starred E145 retries separately for two minutes of retracing in day 147 Teach and subsequent starred description retries for two minutes of counter replacement in day 148 Teach. Keep the opener’s changed cases and checks with the folders.
+ 
+ **Shared shape (note, not timed).** Practice: Sort grouped records by symmetry and challenge an exact minimum. Exit Shape: Write a supported description from one grouped display with two empty bins and an isolated high bin.
+ 
+diff --git a/docs/courses/math-grade-6/u08-3.md b/docs/courses/math-grade-6/u08-3.md
+index 97e2e00feb..5785c20bf7 100644
+--- a/docs/courses/math-grade-6/u08-3.md
++++ b/docs/courses/math-grade-6/u08-3.md
+@@ -60,7 +60,7 @@ Ready students start If ready immediately, then do the main construction and Kee
+ 
+ The five partner minutes are optional. In fifteen seated pairs each student has a minute to explain or write. Use two minutes to compare and one to put materials away. If late, omit this second report. Keep the written synthesis and turn over the work before the exit. On the shorter path slide the sheet under the slip instead of filing it. If a slip is unfinished, reserve the remaining minutes at a supervised table before the next class. Withhold feedback until then. Allow the last part for individual paper evidence and collection.
+ 
+-**When 146 folds into 145.** Use saved preparation time to post the section 8.2 opener’s routes. Prefile E145 and E146 together. Bring Grouping grid, Starred plot copy and Histogram cards A and C. Replace Partners with five minutes before Teach for E145 construction, using the same parallel routine. Ready students regroup by threes and invent records with five heights of one. Reserve solo repair for E146 descriptions. Use the last two Teach minutes for the saved Twin plots star instead of construction. Carry any new construction star to 148’s first two Teach minutes before the separate gap star. Allow 5 opening, 5 construction, 10 Teach, 5 Together, 20 solo and 5 exit. At 45 shorten only solo to 15, with 5 for description repair, 6 for the missing pile and repeats, 2 to explain and 2 for Look back.
++**When 146 folds into 145.** Use saved preparation time to post the section 8.2 opener’s routes. Prefile E145 and E146 together. Bring Grouping grid, Starred plot copy and Histogram cards A and C. Replace Partners with five minutes before Teach for E145 construction, using the same parallel routine. Ready students regroup by threes and invent records with five heights of one. Reserve solo repair for E146 descriptions. Use the last two Teach minutes for the saved Twin plots star instead of construction. Carry any new construction star to 148’s first two Teach minutes before the separate description star. Allow 5 opening, 5 construction, 10 Teach, 5 Together, 20 solo and 5 exit. At 45 shorten only solo to 15, with 5 for description repair, 6 for the missing pile and repeats, 2 to explain and 2 for Look back.
+ 
+ ## Day 147
+ 
+@@ -73,10 +73,10 @@ new_print: 2
+ drop_first: Partners  
+ look_back: day 21, scaling both quantities
+ 
+-- **5 min. Warm-up.** Everyone raises the field 8 results. Scan for a common multiplier and return yesterday’s descriptions. Mark who needs the gap repair.
++- **5 min. Warm-up.** Everyone raises the field 8 results. Scan for a common multiplier and return yesterday’s descriptions. Keep each missing feature marked.
+ - **10 min. Teach.** Review grade 5 sections 7.1 and 7.3. Give a pair of trial lengths in meters, measured to hundredths with a marked tape. Add 1.25 and 2.75 to get 4. Divide equally by 2 for 2 meters. On a miss label hundredths on a place-value chart and share again. Redistribute three counted piles of 3, 3 and 6 paper counters to test a proposed share of four. Review a share from grade 5 section 2.1. Check that each place gets the same amount.
+ - **5 min. Together.** Use a fresh dot-plot (light) for five minutes. Plot counted piles of 2, 2, 4, 6 and 7. Show: boards. Check for divisor five, one per original pile including both twos. If many miss, outline the places against four distinct sizes and the largest count of seven.
+-- **20 min. On your own.** In the first fifteen minutes pull yesterday’s group to compare both original centers and the changed gap. Students supply 5 alongside 4, 7 and 8 for four shares of 6. Sketch transfers before division. Next try 4, ?, 8, 5 for shares of 7. Supply 11, send three to 4 and one each from 11 and 8 to 5. Vary the missing place and feasible target, verifying each move and total until synthesis. Explain what stayed fixed and finish the older item in five minutes.
++- **20 min. On your own.** Protect five minutes for yesterday’s group on either calendar. Give one to mark missing features on C with counts 2, 0, 9, 4, three to compare original centers and the changed gap and one to check. Send starred features to day 148 during counter replacement. Students supply 5 alongside 4, 7 and 8 for four shares of 6. Sketch transfers before division. Next try 4, ?, 8, 5 for shares of 7. Supply 11, send three to 4 and one each from 11 and 8 to 5. Vary the missing place and feasible target, verifying each move and total until synthesis. Explain what stayed fixed and finish the older item in five minutes.
+ - **5 min. Partners.** Trade alternative ways to level the piles without creating counters. Save the counters.
+ - **5 min. Exit ticket.** Collect E147. Flag the divisor used.
+ 

@@ -262,8 +262,10 @@ s02-P31-2,60 square units.,20*3,60,x,Omits division by four.
 s02-K31-1,Three batches have 12 loops and 11 knots.,4*3,12,C,Scales only loops.
 s02-P31-3,Only the loop arrow shows ×6.,,,C,Changes just one quantity.
 s02-P31-4,"Returns to (7,65).",35//5,7,C,Divides only the ties.
-s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
+s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,x,A table can skip batches. Compare factors in the two columns instead of spacing between rows.
 s02-P31-6,Ten batches have 60 rings and 7 hooks.,6*10,60,C,Scales only rings.
+s02-P31-7,Both cost $14 for 12 labels.,,,B,Adding six to both entries changes the rate. Double the cost with the count.
+s02-P31-8,They match because both differences are four.,,,J,Match the plain amounts by scaling both counts in each mix.
 s02-P32-1,Only the tags show ÷9.,,,C,Leaves ties unchanged.
 s02-P32-2,46 units.,2*(18+5),46,x,Finds the perimeter.
 s02-K32-1,6 bins with 100 spools.,24//4,6,C,Divides just the bins.
@@ -736,6 +738,7 @@ s04-P74-5,6 square units.,2*3,6,x,Counts overlaps as whole squares.
 s04-P74-6,9 cubes.,3**2,9,x,Counts only one layer.
 s04-P74-7,8 cubic units.,24*F(1;3),8,H,Multiplies by edge length instead of cube volume.
 s04-P74-8,The top square is the entire cube.,,,x,Leaves out the third direction.
+s04-P74-9,5/12 unit.,F(5;16)*F(4;3),5/12,G,Uses just one triangle’s area.
 s04-P75-1,16 cubic units.,4**2,16,I,Stops at one face.
 s04-P75-2,11/10 units.,F(11;12)*F(6;5),11/10,G,Omits the second copy.
 s04-P75-3,1/5 cubic unit.,F(1;5),1/5,H,Uses the edge length.
@@ -942,7 +945,7 @@ s05-P82-16,8.8,F(44;5),8.8,x,Divides the given part by five again.
 s05-P82-14,4.66,F(400+60+6;100),4.66,B,Takes the distance between digits.
 s05-P82-15,Seven tenths and four tenths made the whole.,,,x,Leaves out the tenth traded from the hundredths.
 s05-P83-8,The zero in 3.07.,,,x,Reads every zero as empty.
-s05-P83-9,6.555 is correct.,F(6555;1000),6.555,B,Accepts the distance between digits.
+s05-P83-9,6.555 is correct.,F(6555;1000),6.555,B,Subtracts the whole parts correctly but takes distances in the fractional columns only. Rename across the decimal point before subtracting.
 s05-P83-10,3.956 + 0.97 = 4.826,F(97;100),0.97,x,Leaves out the traded tenth when finding the missing digit.
 s05-P83-11,0.85,F(48+37;100),0.85,A,Keeps the final digits lined up.
 s05-P83-12,5.564 is correct.,F(5564;1000),5.564,B,Accepts the distance between digits.
@@ -1119,7 +1122,7 @@ s06-P104-5,0.85,F(135-50;100),17/20,E,Subtracts a half.
 s06-P104-6,161,23+23*6,161,x,Treats one ten as one.
 s06-P104-7,96,24+24*3,96,x,Drops the tens shift.
 s06-P104-8,p + 13,,,G,Loses an addend.
-s06-P104-9,30 + t,,,K,Combines coefficients separately from the variable.
+s06-P104-9,30 + t,,,x,Trace the common height on both strips. Multiply the sum of the widths by that height.
 s06-P104-10,The match at 2 proves it.,,,L,Ignores the other input.
 s06-P104-11,The number of rows in each part stays fixed.,,,x,Confuses the whole with the parts.
 s06-P104-12,0.3,12/40,3/10,T,Uses 40 as the multiplier.
@@ -1167,7 +1170,7 @@ s06-P102-8,15x = 27 gives 1.8 menus,F(27;15),1.8,T,Uses 15 as the multiplier.
 s06-P103-3,7.6 × 4.1 = 31.16,F(76*41;100),31.16,x,Puts both large digits in one number.
 s06-P105-10,4j + 180,,,I,Multiplies only the first term.
 s06-P107-9,17n,,,K,Counts seven fixed units as copies of n.
-s06-P104-13,31 + t,,,K,Drops the common height from each area.
+s06-P104-13,31 + t,,,x,Trace the common height on both strips. Multiply the sum of the widths by that height.
 s06-P104-14,A match elsewhere would prove equivalence.,,,L,Treats one match as proof.
 s06-P105-11,50 + 9,,,I,Uses the second width as an area.
 s06-P105-12,28d,,,K,Adds fixed units to the coefficient.
@@ -1795,16 +1798,16 @@ s08-P146-1,4¼.,F(17;2)/2,17/4,x,Count two halves per whole.
 s08-P146-2,78.,936/12,78,x,Scale both numbers equally.
 s08-P146-3,All heights five.,,,F,Use counts vertically.
 s08-P146-4,Both widths are 2 centimeters.,,,F,Read the horizontal interval.
-s08-P146-5,Both match because the ends coincide.,,,Q,Compare the heights in each pair.
+s08-P146-5,Both match because the ends coincide.,,,x,Compare the heights in each pair.
 s08-P146-6,Both readings count twice.,,,E,Move each slip once.
 s08-P146-7,Height 18.,,,F,Count remaining marks.
-s08-P146-8,Two symmetric patterns.,,,F,Change one pair while preserving the total.
-s08-P146-9,C has no gap.,,,Q,Find its missing bar.
-s08-P146-10,It must be 20 centimeters.,,,F,Choose values inside the interval.
-s08-P146-11,It is always occupied.,,,Q,Trace each bar from the same endpoints.
+s08-P146-8,Two symmetric patterns.,,,x,Change one pair while preserving the total.
+s08-P146-9,C has no gap.,,,x,Find its missing bar.
+s08-P146-10,It must be 20 centimeters.,,,x,Choose values inside the interval.
+s08-P146-11,It is always occupied.,,,x,Trace each bar from the same endpoints.
 s08-P146-12,68.,,,x,Regroup the ones.
 s08-P146-13,"Yes, the gap includes 30.",,,E,Check the left edge of the next bin.
-s08-P146-14,"Yes, the inside pair matches.",,,Q,Check both pairs.
+s08-P146-14,"Yes, the inside pair matches.",,,x,Check both pairs.
 s08-P147-1,33 and 16.,,,x,Use the same factor twice.
 s08-P147-2,45 with 21 left.,,,x,Compare the remainder with 21.
 s08-P147-3,4 meters each.,,,x,Share the total.
@@ -1862,7 +1865,7 @@ s08-P143-14,Copies yesterday’s result without checking.,,,x,Use the written cu
 s08-P144-15,"Yes, any number can vary.",,,A,Hold one sheet fixed and count once.
 s08-P145-14,Only one dot at 46 centimeters.,,,B,Preserve each mark as its label shifts.
 s08-P145-15,Only a center.,,,Q,Read across every bin.
-s08-P146-15,The span still ends at 25 centimeters.,,,Q,Check both outermost dots.
+s08-P146-15,The span still ends at 25 centimeters.,,,x,Check both outermost dots.
 s08-P146-16,Width bars also need gaps.,,,x,Trace the shared edge.
 s08-P142-16,"2 and 2, because every note must match.",,,A,Fold two scraps differently and count both.
 s08-P142-17,How many keys are in the drawer?,,,A,Ask about each key instead of the whole drawer.
@@ -1874,7 +1877,9 @@ s08-P148-14,Restore every hidden dot at the balance point.,,,H,Use the missing s
 s08-P149-14,The outside distances cancel.,,,I,Align the strips in one direction.
 s08-P150-14,Both spreads are equal because both means are 18.,,,J,Check the distance total for each move.
 s08-P147-15,Put 31 in both adjoining bins.,,,E,Include only the left edge.
+s08-P147-16,The center is near 25 cm.,,,Q,A center leaves out the circled features. Trace each occupied and empty bin.
 s08-P148-15,No gap remains.,,,Q,Find the bin still empty between occupied bins.
+s08-P148-16,The center is near 35 cm.,,,Q,A center leaves out the starred features. Trace each occupied and empty bin.
 s08-P149-15,Three distinct sizes.,,,G,Outline each six separately.
 s08-P149-16,Divide by nine.,,,R,Match a place to each pile.
 s08-P150-15,Start at 8.,,,H,Place the point before measuring the span.
@@ -1962,3 +1967,36 @@ s08-P153-14,57 centimeters.,,,L,Sort first and halve the sum of the middle pair.
 s08-P153-15,Mean 32 must be typical.,,,N,Compare both centers with the cluster.
 s08-P154-14,12 centimeters from the extremes.,,,M,Subtract the lower quartile from the changed upper quartile.
 s08-P154-15,Quartiles 43.5 and 48 with 46 in both halves.,,,x,Use the single median once. Take it out before halving each side.
+sC-R158a,15 and 19 tabs,11+4|11+8,15|19,B,An equal additive change is taken to preserve a ratio.
+sC-R158b,"(11, 4) first",,,E,Coordinates are reversed on labeled axes.
+sC-R158c,Second design because 19 is below 32.,11+8,19,B,An equal additive change is taken to preserve a ratio.
+sC-R158d,Seven for $10.50,,,K,Chooses a smaller package price without comparing equal amounts.
+sC-R158e,1/29 meter per second,7/203,1/29,A,Gives the reciprocal number with the original rate's units.
+sC-R158f,261 meters per second,203*9/7,261,D,Keeps a rate's time divisor after multiplying by time.
+sC-P158a,35 tails,35,35,F,Treats the percentage number as the measured quantity.
+sC-P158b,25.2 flags,84*30/100,25.2,G,Uses the given part as 100 percent when finding the whole.
+sC-P158c,500/3 percent,95*100/57,500/3,H,Reverses part and whole when finding the percentage.
+sC-F158a,1 and 3/16 sails,1+F(3;16),19/16,M,Names a leftover as a fraction of the original whole rather than of one group.
+sC-F158b,49/90 meter,F(14;15)*F(7;12),49/90,N,Multiplies dividend by divisor instead of dividing.
+sC-F158c,x = (14/15)(7/12),,,N,Multiplies dividend by divisor instead of dividing.
+sC-L158a,22,2*10+2,22,O,Omits a zero quotient digit when the current place has no complete groups.
+sC-L158b,30.6,30+6/10,30.6,T,Writes the last remainder as decimal figures.
+sC-L158c,41.9,41+9/10,41.9,T,Writes the last remainder as decimal figures.
+sC-D158a,3.10,F(47;100)+F(263;100),3.10,P,Aligns final digits instead of equal place values.
+sC-D158b,5.64,5+F(64;100),5.64,Q,Subtracts the smaller digit from the larger digit in every column.
+sC-D158c,90.65,245*37/100,90.65,R,Uses the greater of the two factors' decimal-place counts instead of adding both counts.
+sC-D158d,0.56,F(672;100)/12,0.56,S,Scales the divisor alone when making it a whole number.
+sC-E159a,13n + 29,,,U,Multiplies only the first term by the outside factor.
+sC-E159b,21(2n + 63),,,V,Leaves the second term unchanged after factoring.
+sC-E159c,64n,11+37+16,64,W,Combines unlike terms as counts of the variable.
+sC-E159d,Yes because both give 874 at one.,23*(1+37),874,X,Uses agreement at one input as proof for every input.
+sC-Q159a,w = 14.2,F(142;10),14.2,Y,Undoes the operation on only one side.
+sC-Q159b,s = 25/8,F(25;8),25/8,Y,Undoes the operation on only one side.
+sC-I159a,x ≥ 4.85,,,Z,Includes the boundary in a strict inequality.
+sC-I159b,"Filled circle at 4.85, ray right",,,Z,Includes the boundary in a strict inequality.
+sC-G159a,"A at (4, −7)",,,E,Coordinates are reversed on labeled axes.
+sC-G159b,1 meter,7-6,1,AC,Subtracts distances from zero when the segment crosses zero.
+sC-G159c,1 meter,5-4,1,AC,Subtracts distances from zero when the segment crosses zero.
+sC-A159a,−18.74 meters,-F(1874;100),-18.74,AB,Keeps the negative sign on a distance.
+sC-I159c,No whole number fits.,,,AA,Counts only whole numbers on a solution ray.
+sC-X160,0.33 meter,F(726;100)/22,0.33,S,Scales the divisor alone when making it a whole number.

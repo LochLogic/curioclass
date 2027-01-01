@@ -21,11 +21,11 @@ Keep slips and any exit displays hidden until collection of practice. Close fold
 
 ## Two calendars
 
-Keep the section 8.2 opener with the folders. On ordinary days use the last two minutes of 147 Teach for starred construction and two minutes of counter replacement on 148 for the starred gap. Use the saved paper and cue, one minute to try and one to check. Others retrace the model.
+Keep the section 8.2 opener with the folders. On ordinary days use the last two minutes of 147 Teach for starred construction and two minutes of counter replacement on 148 for starred descriptions. Use the saved paper and cue, one minute to try and one to check. Others retrace the model.
 
 When 146 folds into 145, use the saved preparation time to post the 146 construction routes and 145 partner grouping under a cover. Return E145 and E146 together on 147. Bring Grouping grid, Starred plot copy and Histogram cards A and C. Give 5 minutes to open, 5 for construction in place of Partners, 10 to teach, 5 together, 20 alone and 5 for the exit. At 45 minutes give 15 alone, with 5 for descriptions, 6 for the missing pile and repeats, 2 to explain and 2 for Look back.
 
-Use the parallel routine twice. Before Teach, use the 146 E, F or spacing example and try. Others regroup the five widths in bins of 3 from 12 to 27 centimeters, then make more records with those heights. Check for five bars of height one. In solo time use A and C for descriptions and the changed gap. Give both repairs to anyone needing both. Use the saved Twin plots change from 25 to 27 during 147’s final two Teach minutes. On 148 take any construction star during the first two minutes of counter setup, then the gap star during replacement.
+Use the parallel routine twice. Before Teach, use the 146 E, F or spacing example and try. Others regroup the five widths in bins of 3 from 12 to 27 centimeters, then make more records with those heights. Check for five bars of height one. In solo time use C, then day 147’s two retries, for descriptions and the changed gap. Give both repairs to anyone needing both. Use the saved Twin plots change from 25 to 27 during 147’s final two Teach minutes. On 148 take any construction star during the first two minutes of counter setup, then the description star during replacement.
 
 ## Separate second attempts
 

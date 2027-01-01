@@ -156,3 +156,6 @@ day,idea,kind,note
 155,What a display preserves,hidden,Repeated measurements can disappear in a summary even when its center is correct.
 156,A value on a shared bin edge,picture is enough,The left edge belongs to the bin that starts there. The neighboring bar stops just before it.
 157,Equal centers with different shapes,moves,Moving two observations equally far inward preserves the mean while two peaks merge into one.
+158,"The leftover names a part of one sail, even though the marks measure meters.",picture is enough,One bracket fixes the length that now counts as one.
+159,A short interval can contain infinitely many possible anchor positions.,hidden,Each new midpoint still leaves another gap.
+160,Two quantities can change units together while their quotient stays fixed.,hidden,A common scale change preserves the number of groups.
