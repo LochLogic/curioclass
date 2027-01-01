@@ -225,10 +225,10 @@ Dock table,149,149 150 151 152 153,covered board,room,Reusable display. Reveal o
 Urban plans,150,150,covered board,room,Reusable display. Reveal only the current panel.,no
 Build grid,151,151,covered board,room,Reusable display. Reveal only the current panel.,no
 Change log,152,152 153,covered board,room,Reusable display. Reveal only the current panel.,no
-Repair cards,155,155,covered board,room,Reusable display. Reveal only the current panel.,no
-Inlet trial,155,155,covered board,room,Reusable display. Reveal only the current panel.,no
-Bay packet,154,154 155,numbered folder,student,One duplex sheet. Seal until day 154. Return privately with the written cue.,no
-Component grid,154,154 155,covered board,room,Keep under cover. One class record for 30.,no
+Repair cards,155,155,covered board,room,"One reusable room set. Before board use prepare separate covered group and individual columns, priority jot, count question and concealed group checks. Store in the teacher cabinet.",no
+Inlet trial,155,155,covered board,room,"One reusable room set. Before board use prepare covered trial, paper turns, explanation, frame and separate census exit and check panels. Store in the teacher cabinet.",no
+Bay packet,154,154 155,numbered folder,student,One duplex sheet. Seal until day 154. Return privately with the written cue. For board use prepare one covered room set of both sides and three separate prompts. Store in the teacher cabinet and reuse the sides on day 155.,no
+Component grid,154,154 155,covered board,room,Keep under cover. One class record for 30. Log day 155 rerun evidence separately from points and the census.,no
 Resource rows,144,144 152 153 154 155,numbered folder,student,"Keep edits and reasons. Written feedback day 152, revise day 153. Score only revised work.",yes 154
 Portfolio index,144,144 145 148 150 151 152 153,numbered folder,student,"One displayed master. On day 144 each student copies its headings and first row by hand onto a loose leaf, one minute in the hand-check turn, and adds a row on day 145. Add the day 148 mortality revision during editing. Add days 150 and 151 when their pages name the index. Day 152 only on the combined calendar. No copies printed.",no
 Fleet comparison,145,145 152 153 154 155,numbered folder,student,"Keep edits and reasons. Written feedback day 152, revise day 153. Score only revised work.",yes 154
@@ -239,4 +239,4 @@ Ocean family note,141,141,school distribution,student,Send the bilingual note el
 Feature tests,139,139,covered display,room,Supervised recovery only. Restage the day 132 common and selected feature rows after the dated day 131 forecast.,no
 Schedule trials,139,139,covered display,room,Supervised recovery only. Restage day 133 staggered and both day 135 dry rows after their forecasts. Use day 134 comparisons for a missing ranking.,no
 Trial workbooks,150,150 151 152 153,offline station,group,Extract the digital sheet’s three-file archive once. Copy the trio folder to each numbered station. Keep each student’s original and duplicate it for retests.,no
-Trial checks returns,155,155,covered board,room,Use Trial checks from day 149. Display questions only. Stage the sealed day 152 slip on the combined calendar and day 153 slip on both in numbered folders. Fold separate predictor and hand-check answers on scrap paper at each of ten stations.,no
+Trial checks returns,155,155,covered board,room,"Use Trial checks from day 149. Prepare one covered room set of return questions before board use. Store in the teacher cabinet. Stage the sealed day 152 slip on the combined calendar and day 153 slip on both in numbered folders. Fold separate predictor and hand-check answers on scrap paper at each of ten stations. When scribing, prepare and deliver before class.",no

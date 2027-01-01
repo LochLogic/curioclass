@@ -23,3 +23,5 @@ Learner ___ . Earlier work first. Keep separate totals.
 | 3 | /8 including G | /6 | /6 | /6 |
 
 Saved ___ /20. Transfer ___ /80. Give half for a correct action lacking explanation, zero for unsupported results. Carry earlier errors once. Priority cue ___ .
+
+Day 155, separate from points. Rerun evidence ___ . Flag gaps during Explain. Check the saved original, correction, both results and evidence limit.
