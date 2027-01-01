@@ -19,7 +19,7 @@ Relationship __________ Detail __________
 **European context | US Holocaust Memorial Museum**  
 Antisemitism means hostility toward Jews. For centuries some Christian authorities pressed Jews to convert. This hostility could focus on religious belief. It cannot justify blaming Christians collectively.
 
-*Early Church to 1400, undated English history. Copyright, summary only.*
+*Early Church to 1400 (undated) and Antisemitism (2025), “Official Antisemitic Policies and Restrictions.” Copyright, English summaries only.*
 
 In the nineteenth century, racial theorists falsely claimed that ancestry fixed people’s character. Their pseudoscience dressed prejudice up as science. Exclusionary nationalists used such ideas to deny some neighbors membership in the nation. For believers in inherited racial categories, conversion could not change ancestry. Those categories lack scientific foundation.
 

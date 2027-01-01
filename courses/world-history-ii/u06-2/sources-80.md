@@ -8,9 +8,9 @@ credit: ours
 # Actions in Warsaw and beyond
 
 **Warsaw | April 23, 1943**  
-Mordechai Anielewicz wrote that hearing a radio report of the fighting encouraged those resisting.
+Mordechai Anielewicz commanded Jewish fighters in the ghetto and wrote that he witnessed their battle. He also wrote that hearing a radio report of the fighting encouraged those resisting.
 
-*Letter summarized from the 1981 English translation, Documents on the Holocaust. Copyright, summary only.*
+*Letter summarized from the 1981 English translation, Documents on the Holocaust. His command is from the museum history below. Copyright, summary only.*
 
 **Warsaw ghetto uprising | April 1943**  
 German SS and police moved to deport the remaining Jews. Jewish fighters opposed them with weapons. Many residents refused to assemble and hid in bunkers.
@@ -32,7 +32,7 @@ Fellow prisoners helped Frank get into the sick barracks for care.
 
 *Anne Frank House biography, undated. Copyright, summary only.*
 
-**Samuel Rajzman | Treblinka, August 1942**  
+**Samuel Rajzman | Treblinka killing center, August 1942**  
 **Context**  
 His friend Galevski spotted him on arrival. The camp needed an interpreter. Rajzman remained a prisoner.
 
