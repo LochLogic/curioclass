@@ -2,7 +2,7 @@
 piece: opener
 course: world-geography-and-ancient-civilizations-ii
 unit: 7.2
-version: draft 5, not yet taught
+version: draft 6, not yet taught
 credit: Curio Class
 ---
 # Who chooses a starting line?
@@ -17,9 +17,9 @@ Mark by desk with private cues. Sort complete reasoning, one gap and missing met
 
 Repair maps before rolling the strip. Compare Evans’s possible observatories with French map use. Whose interests does each record? Save Sampson’s testimony for the exit. A map proves neither rank nor consent. Separate sky observations, retained time and law. Remove examples on 84.
 
-Reserve 50 minutes each for 85–86. Supply offline recorders and headsets per user. In five minutes file slips face down, distribute both duplex sheets and read directions. Give 45 alone with sheets, blank clocks and optional recording. Mark 55 decisions at 15 seconds each plus 255 seconds for reasons, cues and probes. Reserve nine hours across evenings. Supervise identical makeups and mark separately before feedback.
+Reserve 50 minutes each for 85–86. Supply offline recorders and headsets per user. Cut 4a2 from S. Issue sheets with 4a2. In T’s last 30 seconds collect all numbered slips before releasing S. Reserve nine evening hours for marking. Supervise and mark identical makeups before feedback.
 
-On 86 probe before grouping. Recheck 83 in Groups unless also holding 84. Then use the folder display before five minutes revising. Otherwise revise for seven. Display revision rows. Test alone for eight minutes then five. Assign s for modern time, t for zero, u for rank, v for passes, p if secure. Keep scores separate.
+Return 4a2 and S inside both sheets on 86. Probe before grouping. Recheck 83 in Groups or, if also holding 84, by folder before revision. Display revision rows. Keep transfer scores separate.
 
 ## Return choices for days 83 and 84
 
@@ -44,9 +44,13 @@ Day and focus | Contrast and retry | Changed case | Covered checks
 
 ## Groups on day 86
 
-Use one row (depot for 84). Allow 30 seconds for directions, 30 to reset after contrast. Contrast, correct, retry. Each round gives 60 seconds each way plus 160 writing including 30 checking. Keep map one for town facts. Reveal new panels only at retry. Keep later clues and checks covered until due.
+Follow day 86’s rounds for one row (depot for 84). Keep map one for town facts. Reveal panels at retry. Cover later clues and checks.
 
-Overlap replaces all rounds. Lead widespread assessment repair together, then depot, then another need or verify both. Allow 30 seconds for directions, 60 contrast, 60 correction, 120 retry, 30 check. At home split five minutes equally. Give 20 seconds each for contrast, correction and check. Retry in the balance before checking. For Q substitute passes for the pump.
+For overlap use day 86’s written sequences. Lead widespread rows together, assessment first. With two rows verify each for two minutes, compare for one.
+
+For four rows split the third sequence. Lead two assessment priorities five minutes each, then G and M separately, 150 seconds each (15 switch, 30 contrast, 30 correct, 60 fresh retry, 15 check). Uncover each retry and check separately. Others write parallel steps on assigned rows (Claims if secure), then solve each current row independently. Stop slurs immediately. Check privately with anyone hurt.
+
+At home split five minutes equally. Give 20 seconds each for contrast, correction and check. Retry in the balance before checking. For Q substitute passes for the pump.
 
 Route | Case and retry | Check
 ---|---|---
