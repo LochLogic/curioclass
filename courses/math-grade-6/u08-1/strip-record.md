@@ -2,7 +2,7 @@
 piece: blank
 course: math-grade-6
 unit: 8.1
-version: draft 2
+version: draft 3
 credit: ours
 ---
 # Strip record
@@ -25,13 +25,13 @@ Invented for practice. Sort by the record needed.
 
 | Card | Question | Record |
 |---|---|---|
-| A | How long is the marked edge of this sheet? | ______ |
-| B | How long is the longest edge on each sheet? | ______ |
-| C | How wide is each sheet in the stack? | ______ |
+| A | How long is the marked edge of this sheet? | ________________________ |
+| B | How long is the longest edge on each sheet? | ________________________ |
+| C | How wide is each sheet in the stack? | ________________________ |
 
 Revised question
 
-____________________________________________________
+________________________________________________________________________________
 
 Possible record
 
