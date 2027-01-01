@@ -725,3 +725,13 @@ s04-P95-3,The speaker adds new questions.,,,Q,Compare the response with the cite
 s04-P95-4,I like the speaker better.,,,F,Compare the response with the cited passage or practice move.
 s04-P91-6,The storm is in the historical record.,,,D,Compare the response with the cited passage or practice move.
 s04-P90-5,An unmarked finished handle.,,,x,Check the chosen moment against the pressure or the three dents in paragraph 26.
+s04-P93-5,I still say everywhere.,,,V,Repeats the claim without weighing the new phrase.
+s04-P93-5,The speech has limits somewhere.,,,C,Names no limiting words or location.
+s04-P93-5,I will look for a line after I speak.,,,S,No supporting citation is ready.
+s04-P93-5,Let us take turns on justice.,,,T,Missing roles and a deadline for testing the claim.
+s04-P93-5,Do you like speeches?,,,U,Does not ask for evidence about the justice claim.
+s04-P93-6,"Every official was chosen by lot, just as I said.",,,V,Ignores the counterexample.
+s04-P93-6,There was an exception somewhere.,,,C,Gives no located evidence for the exception.
+s04-P93-6,I can talk about lots without marking a passage.,,,S,No supporting citation is ready.
+s04-P93-6,I will read and you will check.,,,T,"Roles alone omit a rule, a goal and a deadline."
+s04-P93-6,What did the hill look like?,,,U,Does not ask for evidence about choosing officials.
