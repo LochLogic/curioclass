@@ -283,8 +283,8 @@ component record,118,118 119,private folder,class,One class copy.,no
 E100 sheet and half slip,100,100 101,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
 E101 sheet and half slip,101,101 102,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
 E102 sheet and half slip,102,102,private folder,student,"Print 15 two-up sheets with cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. After marking, file as the folded return for day 103.",no
-E103 sheet and half slip,103,103,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
-E104 sheet and half slip,104,104,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
+E103 sheet and half slip,103,103 104,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
+E104 sheet and half slip,104,104,private folder,student,"Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. After marking, file with a private cue as the folded return for day 105.",no
 E105 sheet and half slip,105,105,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
 E106 sheet and half slip,106,106,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
 E107 sheet and half slip,107,107,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
@@ -303,7 +303,7 @@ work-100.md,100,100 101 108,private folder,student,Copy for each reader. Keep se
 work-101.md,101,101 102 111,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-102.md,102,102 103 111,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-103.md,103,103 104,private folder,student,Copy for each reader. Keep separate from slips.,no
-Washington locator,103,103,private folder,student,Print the full Washington Governor’s Office of Indian Affairs locator from source U7-45. Use the ordered location description on work-103 if unavailable.,no
+Washington locator,103,103,private folder,student,US Census Bureau map detail U7-45 printed on Three governments today. One per student in the 30 copies. Read the ordered description for access.,no
 work-104.md,104,104 105 111 117,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-105.md,105,105 106,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-106.md,106,106 107,private folder,student,Copy for each reader. Keep separate from slips.,no
@@ -344,3 +344,4 @@ class state reading,101,101,private folder,class,"Insert legislative heading, gr
 reserved state summary,101,101,private folder,class,Fresh summary only on E101 backs. Keep separate until exit.,no
 private state master,100,100 101,private folder,class,"Opener. Keep the matching key, official links, standards and dated print backups in the unit folder.",no
 folded return,102,102 103,numbered folder,student,"The marked E102 sheet and half slip (s07-X102), with a private cue. Fold after marking on day 102. Return privately in the first minute of the day 103 Warm-up.",no
+folded return,104,104 105,numbered folder,student,"The marked E104 sheet and half slip (s07-X104), with a private cue. Fold after marking on day 104. Return privately in the first minute of the day 105 Warm-up.",no
