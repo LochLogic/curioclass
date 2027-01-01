@@ -7,20 +7,22 @@ credit: ours
 ---
 # Find the authorizing verb
 
-US Constitution, 1787, Article I §8. Congress can “borrow Money on the credit of the United States”. In McCulloch (1819) the Supreme Court upheld use of a national bank as a means to authorized ends.
+US Constitution (1787), I §8. Congress may “borrow Money” and enact necessary and proper implementing laws. Proposal: national bank. Underline the grant, box the inferred method and link with a reason.
 
-Massachusetts Part II, chapter I, section I, article I sets up the General Court with two chambers. The state’s 1780 ratification established this constitutional framework.
+Massachusetts Part II, chapter I, section I, article I establishes a two-chamber General Court. Ratified in 1780.
 
-Washington Article II §1 places legislative authority in the legislature while reserving initiative and referendum powers to the people. Article I §3 requires due process before government takes life, liberty or property. The constitution’s preamble names the people as its makers. Voters ratified the constitution in 1889. It later gained the voter powers in Amendment 7 (1911).
+Washington II §1 gives legislative power to the legislature. Voters retain initiative and referendum, ways to propose or decide laws. I §3 protects life, liberty and property through due process.
 
-Circle the body and annotate a limit. Write two paragraphs on authority and constraint.
+**History.** In Washington, lawmakers proposed Amendment 7 on voter powers in 1911. Voters approved it in November 1912.
 
-Maker ___ Date ___ Audience ___ Purpose ___
+**Class state (Washington).** Use II §1 and I §3 above.
 
-Evidence __________________________
+**Adoption account.** Washington voters ratified the constitution in 1889.
 
-Claim _____________________________
+Curio Class summaries and US excerpt, public domain legal texts. Massachusetts judicial history and Washington adoption notes, paraphrase only.
 
-## Repair
+**Log.** Maker ___ Date ___ Audience ___ Purpose ___
 
-Invented for practice. The state funds playground access. A district builds a ramp. Trace each contribution to access.
+**Invented for practice.** A Washington bill seizes property without due process. A replacement would abolish initiatives by ordinary law.
+
+**Repair.** The state funds playground access. A district builds a ramp.

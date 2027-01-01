@@ -13,4 +13,14 @@ Use one row per student. Enter 1 for present and supported or 0 for needs repair
 
 Mark all 30 in three blocks of 30 minutes before day 119. Check every cell on ten packets per block. Write the first missing link as a cue. Spot-check corrected practice in class only.
 
-Route 2 to 6b to authority, 1, 1b and 7 to 8b to institutions, 9 to 11 to allocation and 12 to 13 to rates and data. Use the first gap. Above one third on any feature, model it for all. In a tie begin with the earlier feature.
+Use the printed End column first. Each pair below gives End → assessment label. End 9 through 12 share one response to 7 through 7c.
+
+|Route|Printed End → assessment label|
+|---|---|
+|Institutions|1 → 1, 2 → 1b|
+|Authority|3 → 2, 4 → 3, 5 → 4, 6 → 5, 7 → 6, 8 → 6b|
+|Institutions|9 → 7, 10 → 7a, 11 → 7b, 12 → 7c, 13 → 8, 14 → 8b|
+|Allocation|15 → 9, 16 → 10, 17 → 11|
+|Rates and data|18 → 12, 19 → 13|
+
+Use the first gap. Above one third on any feature, model it for all. In a tie begin with the earlier feature.

@@ -7,22 +7,22 @@ credit: ours
 ---
 # What remains?
 
-US Constitution, summaries. Article VII calls for ratification by state conventions. The Tenth Amendment leaves powers neither delegated to the United States nor prohibited to states with states or people. Article VI makes valid federal law supreme. Amendment XIV bars states from denying equal protection.
+**US Constitution.** Article VII calls for state ratifying conventions. Article VI makes valid federal law supreme. Amendment XIV requires states to afford equal protection.
 
-Sort taxation by both levels, state school organization and a state making a treaty.
+**Amendment X.** Powers neither delegated to the United States nor forbidden to states remain with states or people.
+
+**Sort.** US I §8 allows Congress to tax for purposes including defense. Washington VII §1 protects taxing authority and requires public purposes. US I §10 bars state treaties and titles of nobility. §9 bars federal titles of nobility too. Assume no federal grant or state ban on organizing local schools.
+
+Curio Class summaries of public domain constitutions. McCulloch (1819) and White House archives, State and Local Government, paraphrase only.
 
 |Concurrent|Reserved|Prohibited|
 |---|---|---|
 |___|___|___|
 
-Invented for practice. A valid federal shipping instruction requires blue tags. State rules permit only yellow. Separately, a valid federal rail rule requires an audible warning here. A state notice forbids all sound here. Which instructions conflict? Change one condition to let both rail rules operate.
+**Invented for practice.** Local powers. Assume no federal grant or state ban on town boundaries. Change the proposal to granting titles of nobility.
 
-Maker ___ Date ___ Audience ___ Purpose ___
+**Rail.** A valid federal rule requires an audible warning here at noon. A state notice forbids all sound here then.
 
-Evidence __________________________
+**Cargo.** A valid federal rule requires a weight label. A state rule requires a date label. The crate has two empty label spaces.
 
-Claim _____________________________
-
-## Repair
-
-Trace conventions → borrowing → bank → constitutional limit. Locate the first unsupported link.
+**Repair.** Trace ratification → power → method → limit.

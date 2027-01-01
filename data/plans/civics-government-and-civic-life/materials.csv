@@ -280,9 +280,9 @@ section supplies 7.5,112,112 113 114,private folder,student,"Pencils, paper, fol
 section supplies 7.6,115,115 116 117 118 119,private folder,student,"Pencils, paper, folders, spare copies, colored pencils, rulers, counters, graph paper and optional calculators.",no
 federalism family note,100,100,private folder,student,Send once.,no
 component record,118,118 119,private folder,class,One class copy.,no
-E100 sheet and half slip,100,100,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
-E101 sheet and half slip,101,101,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
-E102 sheet and half slip,102,102,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
+E100 sheet and half slip,100,100 101,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
+E101 sheet and half slip,101,101 102,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
+E102 sheet and half slip,102,102,private folder,student,"Print 15 two-up sheets with cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. After marking, file as the folded return for day 103.",no
 E103 sheet and half slip,103,103,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
 E104 sheet and half slip,104,104,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
 E105 sheet and half slip,105,105,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
@@ -339,3 +339,8 @@ key-offices.md,108,108 109 110,private folder,teacher,Teacher only • Offices a
 administration.md,118,118,private folder,teacher,Teacher only • Day 118. Teacher only. Keep separate.,no
 responses-budget.md,118,118 119,private folder,student,"Second response sheet, 9 through 13. Label graphs directly.",no
 day 76 follow-up guide,76,76,teacher file,room,"Adult setup and routing on day 76. Use courses/civics-government-and-civic-life/u05-4/follow-up.md for clean returns, separate checks, the row 17 strip and transfer 2 criteria. Store its new prompt rows with Find your next move and its new check rows with Guided checks.",no
+dated school guide,100,100,private folder,class,Read from the state master. Include the class school duty on the guide.,no
+class state reading,101,101,private folder,class,"Insert legislative heading, grant, limit and separate adoption account in Find the authorizing verb.",no
+reserved state summary,101,101,private folder,class,Fresh summary only on E101 backs. Keep separate until exit.,no
+private state master,100,100 101,private folder,class,"Opener. Keep the matching key, official links, standards and dated print backups in the unit folder.",no
+folded return,102,102 103,numbered folder,student,"The marked E102 sheet and half slip (s07-X102), with a private cue. Fold after marking on day 102. Return privately in the first minute of the day 103 Warm-up.",no

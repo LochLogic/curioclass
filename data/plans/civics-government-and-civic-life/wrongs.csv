@@ -1050,8 +1050,8 @@ sC-X98,The performers speak for everyone.,,,,Underline who benefits. Name what t
 sC-X99,Every vote must now be unanimous.,,,,Link the old problem to the new power. Check which votes qualify.
 s07-X100,All can issue the license.,,,R,Check state and national work. All levels of government have identical powers.
 s07-X100,Only the county provides care.,,,S,Check state and national work. Each public service belongs exclusively to one level.
-s07-X101,Usefulness alone authorizes both.,,,B,Check listed powers and means under different grants. Implied means any desired power.
-s07-X101,A mayor grants both powers.,,,L,Check listed powers and means under different grants. Municipal officials create federal and state constitutional authority.
+s07-X101,Usefulness alone authorizes both.,,,B,"Check the taxing grant, lawful collection means, direct class-state legislative authority over records and a protection applied to each."
+s07-X101,A mayor grants both powers.,,,L,Return to Congress and the legislature named in the class-state constitution. A mayor supplies neither grant.
 s07-X102,Reservation cancels the ban.,,,C,Check powers left to states or people and constitutional limits. States may ignore federal rights.
 s07-X102,Town leaders founded the system.,,,L,Check powers left to states or people and constitutional limits. Municipal officials create federal and state constitutional authority.
 s07-X103,State law created both governments.,,,D,"Check origins, functions and structures of three governments. Tribes are towns."
@@ -1100,22 +1100,22 @@ s07-E12,All existing payments rise.,,,P,"Check rates, borrowing and investment i
 s07-E13,Prices fell.,,,I,Check data to evaluate six economic measures. Lower inflation means falling prices.
 s07-E13,Employment gains force unemployment down.,,,X,Check data to evaluate six economic measures. Employment and the unemployment rate always move in opposite directions.
 s07-E13,Every nonworker is unemployed.,,,Q,Check data to evaluate six economic measures. Everyone without a job counts as unemployed.
-s07-P100-2,The level is executive.,,,A,"State inspectors enforce the standards, so mark state."
+s07-P100-2,The level is executive.,,,A,State. Fleet answers to the governor.
 s07-P100-3,The judge belongs to the court level.,,,A,The judge is state and judicial. The national legislature is federal and legislative.
-s07-P100-4,Only the local patrol has a role.,,,S,"Federal officers investigate federal violations, state officers check highways and local police patrol locally."
+s07-P100-4,Only the town has a policing role.,,,S,Harbor enforces town ordinances locally. Ridge investigates statewide for the governor at state level. Eagle investigates for the US government at federal level. Harbor moves to state enforcement under the governor.
 s07-P100-5,Either office can lower the minimum.,,,R,Only the state board can lower the minimum here. The local office chooses dates within it.
 s07-P100-6,Setting the minimum gives the state every calendar choice.,,,R,The district can choose dates if it still meets the minimum. Check the exception in the local notice.
-s07-P100-1,State is the judge’s branch.,,,A,National defense and state school policy are examples. A state judge belongs in the judicial branch.
+s07-P100-1,State is the judge’s branch.,,,A,"For example, national defense and state school policy. No. A branch has a job within a level. A state judge is judicial."
 s07-P101-1,Any useful business is automatically authorized.,,,B,"It could receive and manage borrowed funds, helping Congress carry out its borrowing power."
-s07-P101-2,The publisher creates the legislature.,,,L,"The state legislature receives legislative authority under Article II, subject to powers voters retain."
+s07-P101-2,The publisher creates the legislature.,,,L,The Washington legislature.
 s07-P101-3,Only the builder contributes.,,,S,The state supplies funds and the district builds the ramp that makes access possible.
-s07-P101-4,A lawmaking grant removes all limits.,,,B,Article I requires due process. Article II reserves voter powers. Each constrains the legislature differently.
-s07-P101-5,A mayor established legislative authority.,,,L,Voters established the constitutional government in 1889. Article II empowers the legislature. Article I requires due process before depriving someone of property. Accept the later voter reservation with its effect.
-s07-P101-6,All the words date to 1889.,,,x,"The note dates those powers to Amendment 7 in 1911, after the original ratification."
+s07-P101-4,A lawmaking grant removes all limits.,,,B,"I §3 protects people against loss of property without due process, so it blocks the first bill. II §1 keeps lawmaking routes for voters, so ordinary legislation cannot abolish initiatives."
+s07-P101-5,A mayor established legislative authority.,,,L,"Use the supplied adoption account, legislature, grant and constraint. Washington example: Voters ratified in 1889. II §1 empowers the legislature subject to voter powers. I §3 requires due process before taking property."
+s07-P101-6,All the words date to 1889.,,,x,Voters approved Amendment 7 in November 1912. The legislature only proposed it in 1911.
 s07-P102-1,A state can always insist on yellow.,,,C,The federal blue tag requirement controls because it is valid and the state permits only yellow.
-s07-P102-2,Sharing it puts the state above federal law.,,,C,Both governments can tax within limits. It is concurrent.
+s07-P102-2,Sharing it puts the state above federal law.,,,C,Both US I §8 and Washington VII §1 support taxation. It is concurrent. Washington taxes must serve public purposes.
 s07-P102-3,A useful bank requires no constitutional power.,,,B,"People ratified through conventions. Congress may borrow, so a bank can help manage borrowed funds subject to limits such as due process. Credit the link repaired."
-s07-P102-4,States alone get everything missing from the federal list.,,,C,School organization generally remains with states. No federal grant or state prohibition here assigns it away. Powers can also remain with the people.
+s07-P102-4,States alone get everything missing from the federal list.,,,C,"Town boundaries here have no federal grant or state ban, so the power remains with states or people. No federal grant to bestow noble titles applies, but I §10 bars states from granting them. That fails the second test."
 s07-P102-5,Silence is a state choice that always wins.,,,C,"Give the required audible warning. Silence forbids that very sound, so the valid federal rule takes priority."
 s07-P102-6,Demand a quieter sound while banning every sound.,,,x,Limit the silence rule to times outside the required warning. Accept any change that removes the conflict.
 s07-P103-1,The court is a fourth level.,,,A,The judicial branch decides the dispute in the state system.
@@ -1191,3 +1191,9 @@ s05-P76-54,"The coach saw improvement, so the claim is proven.",,,L,Use attendan
 s05-P76-55,Both requests compel participation.,,,O,Distinguish voluntary petitioning from the duty to respond to a summons.
 s05-P76-56,Disagreement with allies alone proves courage.,,,P,Link the principle of fair competition in open bidding to the specific risk of losing election support.
 s05-P76-57,Only the city’s savings matter.,,,R,Connect an affected group’s interest to a decision about the stop.
+s07-P100-7,The district can waive four hours.,,,R,"Four times four gives 16 hours, below the state’s 20. The district can redistribute hours, for example four five-hour days."
+s07-P101-7,The clause expressly creates a bank.,,,B,"Underline borrowing, box the national bank and connect them because a bank can manage borrowed funds."
+s07-P101-8,Usefulness makes any method lawful.,,,B,A bank can help Congress borrow by managing loans as a necessary and proper means. Federal action must respect due process.
+s07-P102-7,A valid federal rule always cancels the state rule.,,,C,Attach weight and date labels. Both fit and neither rule forbids the other.
+s07-P102-8,Every unlisted power automatically belongs to states.,,,C,"Check whether the Constitution also bars the state. If it does not, the power remains with states or people."
+s07-P102-9,Either action is allowed just because the state wants it.,,,C,School organization is reserved here because neither a federal grant nor a state ban applies. State treaties are prohibited by US I §10.
