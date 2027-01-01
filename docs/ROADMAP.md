@@ -214,7 +214,8 @@ Each grown from finished courses:
 World languages are shelved (Spanish progression only; ASL waits on later.csv L93, a Deaf ASL reader). Later, a
 Languages section grows in wings: first Native languages of this land, partner-led, one community at a time, nothing
 written or filled in by AI and nothing gathered without permission; then Latin-alphabet and Cyrillic-script
-languages on the same engines. Growing Spanish across the site is L60.
+languages on the same engines. Growing Spanish across the site is L60. The idea
+note, with open questions, is [here](reviews/languages-idea-2026-12-31.md) (L334, parked).
 
 ## Ideas (documented, nothing planned or built)
 
