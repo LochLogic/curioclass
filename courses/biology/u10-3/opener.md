@@ -18,7 +18,7 @@ Predict before opening each run. Separate the two-year development test from one
 
 ## What to watch for
 
-Test a changed input to expose a cosmetic edit (F). Follow trips to expenses and exposure (E). Reject blocked access (G). A field comparison still needs matched conditions (B).
+On days 150 and 151, watch for students restarting from the original stock (A). If more than a third do, have everyone trace the second start to the first close during hand checks. Otherwise correct references privately. Change an input to expose cosmetic edits (F). Trace trip costs and exposure (E). Reject blocked access (G). Match field conditions (B).
 
 ## Supplies for the section
 
