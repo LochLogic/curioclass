@@ -2,7 +2,7 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 8.2
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
 teacher_note: File one reusable copy per student. Fold the bottom panel behind the prompts under an opaque flap. Release only after responses in minute five.
 ---
@@ -23,5 +23,5 @@ Students mistake I for L on visible signs. Elsewhere coats hide the signs. Would
 
 <div class="fold">
 <strong>Minute five · Check your work</strong>
-<p>Check the access problem against the request and the recipient’s powers. Club members vote here. Athens required adult male citizenship for assembly votes. Distinct letters may help readers tell I from L. Coats still hide the words. Accept a different conclusion supported by evidence.</p>
+<p>Check the access problem against the request and the recipient’s powers. Club members vote here. Athens required adult male citizenship for assembly votes. Distinct letters may help readers tell I from L. Coats still hide the words. A different conclusion can work if evidence supports it.</p>
 </div>

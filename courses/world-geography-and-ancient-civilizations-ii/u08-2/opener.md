@@ -15,13 +15,13 @@ Choose between two student questions, reasons or concerns first, and private vot
 
 Keep a reversible class option. Students choose on evidence. A proposal may travel only through willing staff. No names, posting, private disclosures or required contact. Compare dates before inferring results. Keep a nameless duplicate with any reply through 120.
 
-Use fifteen simultaneous pairs. Allow writing or a public pass. Never simulate exclusions. Close all work and cover displays for exits. Sort and cue at twenty seconds each. Combine nearly and not yet. Above one third lead the five-minute repair and retry in five review minutes. Otherwise coach during work. Protect thirteen minutes alone.
+Use fifteen simultaneous pairs. Allow writing or a public pass. Never simulate exclusions. Never ask about a student’s citizenship, immigration status or disability, or whom a change is for. If a student raises it, thank them, return to the text and talk privately later. Stop slurs immediately. Warn before the Athens panel, which names slavery and exclusion. Close all work and cover displays for exits. Sort and cue at twenty seconds each. Combine nearly and not yet. Above one third lead the five-minute repair and retry in five review minutes. Otherwise coach during work. Protect thirteen minutes alone.
 
 ## Counting together
 
 Use five rows of six and agree on tie rules first. For the first ballot allow twelve seconds to mark three choices or passes anonymously and mix scraps. Three counters per row each read one choice across six scraps in eighteen seconds. Hold up row sheets with nine large counts, two options and passes per choice. Nine class totalers each read one column across five sheets in fifteen seconds and add and show their total in fifteen. Others consider objections to “Fast Turns.” All pairs then have sixty seconds to exchange revisions and contrast voting while you settle ties and post results silently.
 
-For later ballots allow twelve seconds to mark, fold and mix, eighteen to tally six, twenty to combine five returns and ten to announce or draw. Give each option and passes separate row counters and class totalers. Vote for one. For shortlisting take one distinct reasoned option per row. Keep two, repeating only for tied places. On 93 use two options. Run off ties, then draw. Preserve minority concerns.
+For later ballots allow twelve seconds to mark, fold and mix, eighteen to tally six, twenty to combine five returns and ten to announce or draw. Give each option and passes separate row counters and class totalers. Vote for one. For shortlisting take one distinct reasoned option per row. Keep two, repeating only for tied places. On 93 use two options. Run off ties, then draw. Preserve minority concerns. Change any plan that shuts a student out before voting.
 
 On both schedules each writer submits two different feasible options together on one unsigned scrap in four minutes after coaching. Each needs an observed reason and concern. Include a reversible trial. In the next two minutes attach the first qualifying pair under cover. Keep it for 93 if Partners is omitted.
 
@@ -29,7 +29,7 @@ On both schedules each writer submits two different feasible options together on
 
 Count agreement errors (error W) and action gaps separately. Lead one cleanup case for either or both widespread needs.
 
-For both gaps use thirty seconds to explain and revise, ninety for the objection and two minutes for the plan. For one, correct first and try the assigned tray task second. Secure writers decide the title election and explain why. Check in minute five.
+For both gaps use thirty seconds to explain and revise, ninety for the objection and two minutes for the plan. For one, correct first and try the assigned tray task second. Secure writers decide the title election, explain why, then plan the cleanup. Check in minute five.
 
 Retry with maps for five minutes. Give two for guest influence and final authority. For widespread action gaps give two to draft the rule from the delay. Otherwise revisit yesterday’s four needs and reserve the delay. In minute five check links. For maps expect delay, pairs’ control, feasible change and repeat timing. After scanning method and actor, confirm guests influence but every editor must accept. For the agreement follow-up each partner has forty seconds to restate a proposal and reason and twenty to revise its heading together or note the unresolved objection.
 
@@ -49,4 +49,4 @@ On 92 cue duty or final vote and use the supply count. On 93 cue agreement or el
 
 Before day 92 retrieve clean Work 92 sets from the unit folder, one per student. Per missing set allow 15 minutes to handwrite all three panels including headings, dates and credits, three to verify. With none saved, schedule ten 54-minute sessions of three sets each, nine hours beyond ordinary preparation. Keep sets unmarked. Annotate notebooks. Store sets through 120 for reuse. Allow ten more minutes once to make reusable board copies of Offers and Obstacles. Keep both covered. Uncover Offers for marking on paper in Together and Obstacles only for solo work.
 
-Use six minutes for covered board prompts and notebook headings, three to stack numbered papers by row. Read cases and questions neutrally only at exit, Route rules on 92, An inspection on 93 and Courtyard shade on 94. Collect and return privately by row. Before each makeup allow ten extra minutes to handwrite and check the separate backed slip.
+Use six minutes for covered board prompts and notebook headings, three to stack numbered papers by row. Read cases and questions neutrally only at exit, Route rules on 92, An inspection on 93 and Courtyard shade on 94. Collect and return privately by row. On 93 students copy the two-by-two method grid with the map rule. Before each makeup allow ten extra minutes to handwrite and check the separate backed slip.
