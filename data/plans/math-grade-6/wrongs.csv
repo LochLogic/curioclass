@@ -738,6 +738,7 @@ s04-P74-5,6 square units.,2*3,6,x,Counts overlaps as whole squares.
 s04-P74-6,9 cubes.,3**2,9,x,Counts only one layer.
 s04-P74-7,8 cubic units.,24*F(1;3),8,H,Multiplies by edge length instead of cube volume.
 s04-P74-8,The top square is the entire cube.,,,x,Leaves out the third direction.
+s04-P74-9,5/12 unit.,F(5;16)*F(4;3),5/12,G,Uses just one triangle’s area.
 s04-P75-1,16 cubic units.,4**2,16,I,Stops at one face.
 s04-P75-2,11/10 units.,F(11;12)*F(6;5),11/10,G,Omits the second copy.
 s04-P75-3,1/5 cubic unit.,F(1;5),1/5,H,Uses the edge length.
