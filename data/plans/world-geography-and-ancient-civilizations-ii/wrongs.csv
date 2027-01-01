@@ -1195,8 +1195,8 @@ s08-X97,People born in that city naturally thought alike.,,,H,Check the first un
 s08-X97,This account gives everyone's view.,,,Q,Check the first unsupported link against the evidence.
 s08-X98,Calling it democracy proves universal participation.,,,M,Check the first unsupported link against the evidence.
 s08-X98,This account gives everyone's view.,,,Q,Check the first unsupported link against the evidence.
-s08-X120,Everyone who spoke cast a deciding vote.,,,G,Check the first unsupported link against the evidence.
-s08-X120,No reply proves refusal.,,,T,Check the first unsupported link against the evidence.
+s08-X120,Everyone who spoke cast a deciding vote.,,,G,Ask who voted on the path and whether residents did.
+s08-X120,No reply proves refusal.,,,T,"Find the receipt, then look for a recorded decision."
 s08-X100a,The inland starting point was itself a seaport.,,,L,Check the first unsupported link against the evidence.
 s08-X100a,The grain route proves that one ruler governed both places.,,,A,Check the first unsupported link against the evidence.
 s08-X100b,Drawing a name decided the policy.,,,E,Check the first unsupported link against the evidence.
@@ -1237,7 +1237,7 @@ s08-P95,Every Athenian woman stayed indoors.,,,I,Check the first unsupported lin
 s08-P96,Those forced to farm could freely leave.,,,S,Check the first unsupported link against the evidence.
 s08-P97,People born in that city naturally thought alike.,,,H,Ask how praising a shared religious observance might strengthen attachment to Athens during war. Look for a purpose beyond readiness.
 s08-P98,Calling it democracy proves universal participation.,,,M,Check the first unsupported link against the evidence.
-s08-P120,Delivery guarantees adoption.,,,J,Check the first unsupported link against the evidence.
+s08-P120,Everyone at Greene who writes a draft votes on it.,,,G,Check who votes at Greene. Separate writing a draft from the council vote.
 s08-P93,Follow the teacher's preference regardless of evidence.,,,V,Check the first unsupported link against the evidence.
 s08-P94,Delivery guarantees adoption.,,,J,Check the first unsupported link against the evidence.
 s08-P100a,A ridge forced everyone to leave.,,,B,Trace both possible paths for the design. What evidence would distinguish them?
@@ -1372,11 +1372,10 @@ s08-P98-4,Pericles wrote the court defense.,,,x,"Check against the evidence. For
 s08-P98-5,The historian and speaker are the same person.,,,x,"Check against the evidence. For example, credit the tribute to Pericles as reconstructed by Thucydides. Accept a supported check of another passage."
 s08-P100-1,Common signs prove a single ruler.,,,A,Check against the evidence. No. Shared writing alone cannot identify the governing authority.
 s08-P100-2,A shared symbol always proves a shared ruler.,,,A,"Check against the evidence. Use the assigned letter key. Cite the initial clue, repair the mistaken link and explain the changed evidence. For example, a state boundary supports common rule while a language area alone does not. For claims check inclusion, final voters or an omitted voice as assigned."
-s08-P120-1,Finishing it proves use.,,,J,Check against the evidence. No. It establishes creation but gives no observation of visitors.
-s08-P120-2,Both writers may introduce it because both wrote it.,,,G,"Check which writer belongs to the council. Separate drafting, introducing and voting. Compare with the class or labeled backup rule."
-s08-P120-3,Delivery shows the change lasted.,,,J,"Check against the evidence. For example, a single observation cannot show that change lasted. Repeating it can test persistence better than copying the original tally. Accept another grounded comparison."
-s08-P120-4,Offering more seats increases demand by itself.,,,x,Separate what buyers can and will buy from what the hall offers for sale at each price.
-s08-P120-5,The blocked door caused the wind.,,,x,"Trace the gust, fall and landing. Show how the tile got in the way of the moving door."
+s08-P120-1,"Yes. The display was finished, so visitors used it.",,,J,Ask what someone saw visitors do. The list shows only that the display was made.
+s08-P120-2,Both may introduce it because both wrote it.,,,G,"Check which writer belongs to the council. Separate drafting, introducing and voting."
+s08-P120-3,Step A is better because the record proves the change will last.,,,J,Ask what one day of results can and cannot show.
+s08-P120-4,The box goes around anyone because drafting decides it.,,,G,Point to the last sentence of the rule. Who votes?
 s08-P95-7,The play was performed.,,,J,Check against the evidence. Acceptance is dated. A performance still needs evidence.
 s08-P96-7,Teaching grants a vote.,,,D,Check against the evidence. Teaching customers away from her own household challenges confinement. Her new work gives no assembly vote.
 s08-P97-7,Both women had equal freedom.,,,R,Check against the evidence. Her enslavement contradicts equal freedom with a free Spartiate landholder.
@@ -1414,6 +1413,7 @@ s08-P100-25,Both freely chose the work.,,,S,Check against the evidence. Threats 
 s08-P100-26,Debate gives everyone a vote.,,,M,Check against the evidence. District membership restricts voting. Wider debate alone does not extend votes.
 s08-P100-27,One opinion proves agreement.,,,Q,Check against the evidence. One opinion cannot establish agreement. Dissent contradicts it. Nonattenders remain unheard. Accept another omitted voice.
 s08-P97-11,Tending the flock proves willingness.,,,S,Check against the evidence. Punishment for stopping prevents free refusal. Tending the flock shows compliance but cannot establish willingness.
-s08-P120-6,Making the change once proves it lasted.,,,J,"Check whether the change began. If it did, look for a later check under comparable conditions."
-s08-P120-7,The vote means nobody has a concern.,,,x,Check the objection and reply entries without naming anyone.
-s08-P120-8,The wet books broke the pipe.,,,x,Trace what traveled from the pipe to the books.
+s08-P120-6,"We made the change once, so it lasted.",,,J,"Check whether the change began. If it did, look for a later check under the same conditions."
+s08-P120-7,"The vote was won, so nobody has a concern.",,,x,Look for a written reply to the concern.
+s08-P120-9,It matched because we put up the signs.,,,J,Putting up signs is the action. Compare the expected time with the dated time.
+s08-P120-10,"Do nothing more, because sending the request means it was accepted.",,,J,Separate sending from a recorded reply.
