@@ -304,3 +304,10 @@ Needs these reads leave for other sections:
 - **ELA 7 4.2 to 4.5 openers** carry the old short content paragraph. Carry over the 4.1 replacement, shortened, at each final read.
 - **ELA 7 4.1 browser checks:** the Hellenic Parliament democracy booklet and an Acropolis Museum page on Athenian women. The plan asks for two Greek institutions and one was read.
 - **Chemistry unit 3, small:** s03-R2, X34 (b), X36, X41b, X41e and X41g, as listed in key-read-u3-20270101-b.md. The unit's key read has passed.
+
+## What may publish, checked 2027-01-01, 02:05 MST
+
+- **Rule for the next batches:** a section publishes only when its whole unit passes `plan.py check` and `keyread.py status` says pass for that unit. A section with a final read in an unfinished unit waits for the unit. Waiting now: World Geography II 8.1 and 8.2, World History II 6.2, civics 7.1 and 7.2, math 7 3.1, biology 10.1 and 10.2, US History I 8.1 and 8.2.
+- **The batch copy script leaves key read rows behind** when they belong to another section of the unit. Copy the whole unit's rows in `item-reads.csv`, then run `keyread.py status` in the batch itself.
+- **World Geography II 7.2 is open again.** Codex's reread of day 85 found fair faults: s07-E5 says peoples under colonial rule had no delegates of their own, which the 1884 roster does not support (Canada was represented within Great Britain's delegation); its note accepts P or R where the task asks for both; s07-E4a2 scores the observatory's sky work without asking for it; the home assessment leaves the adult no time to check. The same claim stands in day 82, two places. Also s07-E5 has two question marks and fails the one-ask check. Settle all of it after the lane's fix, then give E3, E4a2 and E5 a new blind read.
+- **World History II 6.1 (days 73 to 76) has had no read at all.** Day 75 was never written, and the lane only reads a section once every day exists. Days 71 and 75 both need writing.
