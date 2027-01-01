@@ -278,3 +278,11 @@ Needs these reads leave for other sections:
 
 - **Key reads, with unit 7:** s07-P86-79 (a buoy moves from land to the Atlantic) and s07-E5 (key addition), besides what the final read changes.
 - **Browser checks:** the ICPDR Danube River Basin page, for the 80 million residents on sheet R. It was marked checked 2026-12-31 and refused automated access on 2027-01-01.
+
+## Math 7 3.1 read (days 34 to 37)
+
+- **Settled:** day 34 returns s02-X33 with Graph 33 and keeps the first five minutes alone for its retry.
+- **Owed to 3.2:** day 38 gives its last two scale minutes to s03-P36-10 or s03-P36-11. Day 39 gives the first two minutes of the second disk count to s03-P37-11. Both list the kept 3.1 opener.
+- **Small:** the handbacks.csv row from day 33 to 34 says five minutes and the page uses one.
+- **Key reads, with unit 3:** s03-P35-4 (stem and key), s03-X36 (sheet), s03-P36-2 and s03-P36-4 (layout).
+- Tally add: math 7 3.1 had 4 serious faults in 4 days. Three were made by a Codex fix and one was never named.
