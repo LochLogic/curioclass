@@ -7,6 +7,8 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Exhibit claim
 
+<style>body.student, .student .foot { font-size: 12pt; }</style>
+
 Ming and Qing controlled identical territory throughout the century. Every trading post controlled its entire surrounding region.
 
 **5. Dates/borders**

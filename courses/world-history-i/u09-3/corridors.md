@@ -7,6 +7,8 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # G
 
+<style>body.student, .student .foot { font-size: 12pt; }</style>
+
 1600s • schematic
 
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cairo inland between two seas and a separate maritime network" viewBox="0 0 610 104" width="100%" style="max-width:610px;font:16px Arial"><text x="6" y="18">Mediterranean</text><path d="M60 24V48L159 86M286 29L327 87L440 58L570 25" fill="none" stroke="#173347" stroke-width="2"/><circle cx="60" cy="48" r="4" fill="#18344b" stroke="#18344b"/><text x="76" y="53">Cairo</text><text x="146" y="99">Red Sea</text><text x="265" y="20">Lisbon</text><text x="422" y="48">Goa</text><text x="526" y="18">Macau</text><circle cx="286" cy="29" r="4" fill="#18344b" stroke="#18344b"/><circle cx="440" cy="58" r="4" fill="#18344b" stroke="#18344b"/><circle cx="570" cy="25" r="4" fill="#18344b" stroke="#18344b"/></svg>

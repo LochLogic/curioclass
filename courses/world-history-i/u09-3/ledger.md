@@ -7,6 +7,8 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # L
 
+<style>body.student, .student .foot { font-size: 12pt; }</style>
+
 Invented voyage. Six invest 30 guilders apiece. Storm leaves 90. 15 apiece (−15).
 
 Secondary account. Skilled immigrants, shipyards, urban finance, Baltic/overseas trade, painting buyers. Rich merchants bought globes.

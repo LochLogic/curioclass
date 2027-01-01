@@ -7,6 +7,8 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Two kinds of change
 
+<style>body.student, .student .foot { font-size: 12pt; }</style>
+
 Did new ways of knowing or new ways of trading change the 1600s more?
 
 **Wealth.** Merchants connected Baltic shipping to distant markets. Owners could combine resources before ships left port. Buyers also supported painting.

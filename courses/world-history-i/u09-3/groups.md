@@ -7,6 +7,8 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Repair rounds
 
+<style>body.student, .student .foot { font-size: 12pt; } body.student { line-height: 1.2; } .student p { margin: .25em 0; } .student table:first-of-type { table-layout: fixed; } .student table:first-of-type th:first-child { width: 15%; } .student table:first-of-type th:nth-child(2) { width: 45%; } .student table:first-of-type td { height: auto; padding: .1em .25em; } .student table + p { break-before: page; }</style>
+
 Name ______ Priority ______
 
 Read each round’s shared comparison, then your letter or another row in that round. Challenge and reply for one minute each, aloud or silently. Write for three minutes, checking against the evidence and cue in the last minute. Keep both folds shut.
