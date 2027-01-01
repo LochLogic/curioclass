@@ -35,6 +35,9 @@ worktree (`S:\CurioClass\_work\claude`), top to bottom. Say "run the reset check
 - [ ] One combined pull request with everything that is signed. A course chain subject with an unsigned section stays out
       whole.
 - [ ] It merged, main's own run passed, and the site and curioclass.org/ops show the new count.
+- [ ] After a course closes, renew every day's read stamp (`scripts/chain.py regreen day:<course>:<n>`, core courses too): the
+      close adds a date line, and the board shows the days as changed until it is done.
+- [ ] After any late fix, run the whole local check again before pushing. Three gate runs were lost to this on 2026-12-31.
 - [ ] Bring main back into the lead branch.
 - [ ] Hand the signed copies to the lanes, so no lane writes on old wording. Test each merge first.
 
@@ -64,7 +67,7 @@ worktree (`S:\CurioClass\_work\claude`), top to bottom. Say "run the reset check
 Look before removing. Anything that holds work found nowhere else stays, and goes on a list for Lemay.
 
 - [ ] Pull requests: each open one has an owner and a next step; close replaced ones with a link to what replaced them.
-- [ ] Branches fully in main: delete on GitHub and on the PC. Keep `lane/*`, `hold/*`, and any branch that
+- [ ] Branches fully in main: delete on GitHub and on the PC. Keep `lane/*`, `hold/*`, `archive/*`, and any branch that
       `reset_check.py` says to look at until someone has looked.
 - [ ] Worktrees: remove with `git worktree remove`, never with force, and only when nothing is unsaved, its commits are in
       main or the lead branch, and its git-ignored files have been looked at. Copy its `_scratch` out first: git deletes

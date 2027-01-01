@@ -1,25 +1,27 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2026-12-30 (late evening, work paused). A
+Where the work stands and what to do next, as of 2026-12-31 (late afternoon, work paused). A
 new session starts at "How to start" below. The reasons behind decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so. The page this one replaced is
-[reviews/handoff-history-2026-12-29.md](reviews/handoff-history-2026-12-29.md); nothing in it is current.
+[reviews/handoff-history-2026-12-30.md](reviews/handoff-history-2026-12-30.md); nothing in it is current.
 
 Where every kind of file lives and who writes it: [../data/homes.csv](../data/homes.csv) (`scripts/homes.py kind <path>`).
 How to make a change that reaches past one day: [CHANGES.md](CHANGES.md). How to close out a long stretch of work and
 bring this page up to date: [RESET-CHECKLIST.md](RESET-CHECKLIST.md).
 
-## Restart here (2026-12-30)
+## Restart here (2026-12-31)
 
-**The writing lanes are paused until the next Codex reset, expected 2026-12-31 (Lemay, 2026-12-30, late evening).** The PC was
-shut down that night, so nothing starts by itself. Every lane has a STOP file, its work is committed, and it already holds the lead's
-signed copies. When the pool is back: `bash /s/CurioClass/_scratch/lane-restart.sh <lane>...`, core subjects first,
-then the rest once every core lane that can run is running.
+**The writing lanes are paused until the Codex reset, 2026-12-31 at 18:00 MST (17:00 Pacific; Lemay).** A new session runs the
+push; its step by step is [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/lead-tools/RUN-CARD.md). Nothing
+starts by itself: every lane has a STOP file, its work is committed, and it already holds the lead's signed copies.
+When the pool is back: `bash /s/CurioClass/_scratch/lane-restart.sh <lane>...`, **core subjects only** (math, ELA,
+science, social studies) for the whole run (Lemay, 2026-12-31). The other subjects' lanes stay stopped.
 
 **Every finished course passed its final check on 2026-12-30.** Science 8, Health K to 2, PE K to 2, computer science 2 and 3, career 9 to 12, and
 library 3 and 4 had failed on 2026-12-25; each was repaired and passed two new readers. Library 2 passed its first one.
 SEL 3 to 5 plans 1.1 to 2.1 are signed. SEL 3 to 5 plan 2.2 needs the same rebuild as 2.1 before any lessons.
+All of it is published (2026-12-31, 07:37).
 
 **Written so far:** 6,384 of 17,047 lessons (37 percent); 4,952 of them in the four core subjects. 42 courses are fully
 written and read by lesson. Live counts are on
@@ -109,11 +111,11 @@ spent, account settings.
 
 ## Next steps, in order
 
-1. **When work restarts:** final reads of the core sections in the table above, then the started but unfinished pieces
-   Lemay asked to see subject by subject (2026-12-30).
+1. **The core run:** the core courses in the table above, lowest grade first where there is a choice. What unwritten days must
+   hand back, and the points final readers left: [reviews/owed-notes-2026-12-31.md](reviews/owed-notes-2026-12-31.md).
 2. **At the end of the push:** the closeout above, then one result page: lessons written, faults per lesson, what the
    push cost.
-3. **Finish the nearly finished courses:** science 8, health K to 2, SEL and ELD K to 2, then their
+3. **Finish the nearly finished side courses** (after the core run, on Lemay's word): SEL and ELD K to 2, library 5, then their
    whole-plan reads and course finishes (COURSE-RUN.md, stage 7).
 4. **Up through the grades,** lowest first: math 6 and 7, ELA 7, then the high school courses as their gates open.
 5. **Whole-plan reads** for the other finished courses.

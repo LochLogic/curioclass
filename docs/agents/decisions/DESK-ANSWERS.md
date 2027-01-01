@@ -3185,3 +3185,9 @@ Lemay: "please make any improvements needed for what didnt go so well."
 - Small repairs, a fresh Claude re-read, then done. Codex was used up and took no part in the re-read.
 - **Portfolio Year entry** (the lead's wording, shown to Lemay; can still change): two finished high school arts courses, normally one of them a first course in the student's own art. Sing Together and the companion cards do not count. The look at three pieces never keeps a student out.
 - **Claimed less:** MA:Cn10.1.5b in Visual Art grade 5 is met in part, not in full.
+
+## 2026-12-31: The next Codex run is core classes only (Lemay: "please only do the core classes")
+
+- **Math, ELA, science and social studies** for the whole run. The other subjects stay stopped, even if core lanes run out of
+  work; Lemay is asked before anything else opens. This replaces "core first, then the rest" (2026-12-30) for this run.
+- **The run starts in a new session,** after the reset at 17:00 Pacific, and ends with the reset checklist.
