@@ -26,9 +26,13 @@ Fill in the number of H₂ pairs. Circle the coefficient multiplying NH₃.
 
 H₂ + F₂ → ____ HF     Show the product groups.
 
+Start with two H₂ groups and two F₂ groups. Draw the intact HF groups they can form.
+
 {tall}
 
 2H₂O → 2H₂ + O₂     Trace H only.
+
+Four H₂O groups separate into four H₂ groups and two O₂ groups. Trace every hydrogen atom from left to right.
 
 {tall}
 

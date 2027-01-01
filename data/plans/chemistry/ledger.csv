@@ -628,7 +628,7 @@ chemistry,u04-1,42,term,conservation of mass,Matter retained in a closed system 
 chemistry,u04-1,43,term,atom inventory,A count of each kind of atom in the chosen system.,written,yes
 chemistry,u04-1,43,term,coefficient,The number in front that multiplies the whole formula.,written,yes
 chemistry,u04-1,44,term,balanced equation,An equation showing the same count of each element on both sides.,written,yes
-chemistry,u04-1,43,term,air buoyancy,The upward push from the surrounding air.,written,yes
+chemistry,u04-1,43,term,air buoyancy,The upward push from the surrounding air. Model with a sealed air pouch at two volumes. Apply to the reaction bag independently.,written,yes
 chemistry,u04-1,43,notation,element symbol and formula subscript,review of chemistry u01-1. planned only. Read each label and the number attached to it.; review of chemistry u01-1 day 1,written,
 chemistry,u04-1,43,notation,reaction arrow and number before a formula,review of chemistry u01-2. planned only. Read yields and show intact copies again.; review of chemistry u01-2 day 10,written,
 chemistry,u04-1,42,model,particle-model,review of chemistry u03-1. planned only. Provide fresh outlines for a bag and the room.; review of chemistry u03-1 day 32,written,
@@ -647,12 +647,12 @@ chemistry,u04-1,42,case,sealed chambers with an internal valve and a 93.4 g read
 chemistry,u04-1,43,case,three oxygen pairs and the bag carbon paths,Day 43 retrieval and model. Retain water as solvent.,written,
 chemistry,u04-1,43,case,Catch record with a liquid loss and a gas trap gain,Invented readings in grams. Liquid 24.8 to 24.4 gives −0.4 and trap 18.2 to 18.6 gives +0.4. Combined change 0.0 g.,written,
 chemistry,u04-1,43,case,unchanged mass with oxygen replaced by nitrogen in a drawing,Invented E43 only.,written,
-chemistry,u04-1,43,case,vented flask in hood and pouch contents,Invented retries. Keep the dot in the hood. Liquid 7.3 g plus gas 0.6 g gives 7.9 g.,written,
+chemistry,u04-1,43,case,vented flask in hood and pouch contents,Invented retries. A sealed hood surrounds the vented flask in a paper model. Keep the particle outside the flask within the hood after one outward passage. Liquid 7.3 g plus gas 0.6 g gives 7.9 g.,written,
 chemistry,u04-1,44,case,gas boundary and omitted pocket,Invented repair and retry. Jar contents 8.6 g plus 0.5 g give 9.1 g. Pockets 1.4 g and 0.3 g give 1.7 g.,written,
 chemistry,u04-1,44,case,element tracing and intact copies,Paper models. Sort CO and trace H from methane. Save five fluorine pairs and the carbon dioxide split for day 45.,written,
 chemistry,u04-1,44,case,two fluorine pairs and whole molecule outlines,Day 44 retrieval.,written,
 chemistry,u04-1,44,case,ammonia formation with two intact product clusters,Model two carbon dioxide groups first. Use individual notebook counters and coefficient frames. After responses show two N and six H as two ammonia groups. Return the equation in section 4.2.; review of chemistry u01-3 day 11,written,
-chemistry,u04-1,44,case,hydrogen fluoride multiplier and hydrogen paths in water decomposition,Separate paper strips on day 44.,written,
+chemistry,u04-1,44,case,hydrogen fluoride multiplier and hydrogen paths in water decomposition,Separate paper strips on day 44. Double the reactant groups after each original. Check two then four intact HF groups and four then eight H atoms traced into pairs.,written,
 chemistry,u04-1,44,case,nitrogen monoxide and oxygen forming nitrogen dioxide,E44 only. Paper.,written,
 chemistry,u04-1,43,routine,trace one element across intact formula copies,Track each label before removing the counters.,written,
 chemistry,u04-2,45,term,ionic solid,review of chemistry u02-2. planned only. Rebuild the grid before using the ratio.; review of chemistry u02-2 day 23,written,no

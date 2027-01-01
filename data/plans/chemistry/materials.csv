@@ -2,7 +2,7 @@ material,made_day,used_days,kept_in,per,note,scored
 notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 42 43 44 45 46 47 48 49 50 51 53,folder,student,Pencil and dated model sheets. Put away after selection on day 15.,no
 question board,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,wall,room,Keep questions and successive class sketches. Expose only the clean consensus at assessment.,no
 plain table,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,folder,student,Issue folded. Open only assigned rows until day 8. Clean copy for assessment.,no
-paper counters,2,2 6 7 10 11 16 42 53,envelope,pair,Cut from the paper counters sheet on day 2. Kept for the unit.,no
+paper counters,2,2 6 7 10 11 16 42 43 53,envelope,pair,Cut from the paper counters sheet on day 2. On day 42 divide each set evenly. Keep one C and two O per student for day 43.,no
 model sheets,2,2 3 4 5 6 7 8 9 10 11 12 13 14,folder,pair,Two reusable sheets and pencils per pair.,no
 sulfur record,8,8 10 13 14 15 16,folder,student,"Written cue day 10, revise day 13, seal day 14.",yes 15
 transfer packet,15,15 16 17,folder,student,Fresh folded check. Return both transfers with written feedback before revision.,yes 16
@@ -135,7 +135,7 @@ independent panel 39,39,39 41,folder,student,panel-39.md. Hold separately after 
 repair choices,41,41,class file,room,repair.md. One display master or one home copy. Record group beside notebook counts. Cover last table until the second attempt.,no
 particle counts follow-up,45,45,folder,student,courses/chemistry/u04-1/readiness.md. Use with courses/chemistry/u03-3/notation.md.,no
 bag procedure strip,42,42 43 49 50,folder,student,"procedure.md. Day 42 uses one disposable bag grid at the station and one clean notebook table per student. File only the clean copy for days 43, 49 and 50.",no
-bag grid,42,42,class file,student,One disposable station grid matching the Bag procedure strip. Leave at the station.,no
+bag grid,42,42,class file,student,One disposable station grid matching the Bag procedure strip with space to copy the bag inside the room. Leave at the station.,no
 bag a,42,42 43 49 50,class file,room,bag-a.md. Reveal in stages.,no
 catch record,43,43 50,folder,student,catch.md. ,no
 coefficient frames,44,44 45,folder,student,"frames.md. Use notebook counters, two N and six H per student for the completed model. Keep the two retry lines for day 45.",no

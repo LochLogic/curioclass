@@ -10,9 +10,11 @@ credit: ours
 
 Name ____________________   Date __________
 
+**Blank outlines.** Notebook, draw air above a liquid stripe. Station grid, draw a bag inside a room.
+
 Mark the adult actions and the opening point. Watch from your seat with protection on. The teacher alone weighs the separated materials in a closed bag, tips it, weighs again and opens it over a tray for the last reading. Signal a spill, leak or tightening bag immediately. Keep station pens here.
 
-Before fitting protection, mark your predictions in your clean notebook. Leave the first row blank. Mark ↑, ↓ or = for mixing, then for opening. Close the notebook.
+Before protection, leave the first prediction blank. Mark ↑, ↓ or = for mixing and opening in your clean notebook. Close it.
 
 | State | Prediction | Reading in g | Shape or flag |
 |---|---|---|---|
