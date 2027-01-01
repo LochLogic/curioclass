@@ -362,13 +362,13 @@ Needs these reads leave for other sections:
 
 - Codex's clean-up changed older plan rows without changing their pages. The final reader put back 13 rows that no page supports. Nine firm points from the two ladder samples were still on signed pages and are being mended (days 31, 43, 63, 73, 83, 131, 146 to 148). **When another course closes, check its clean-up job the same way:** compare each changed row with its page, and read `held-proposals/` for faults never mended.
 
-## Grade 6 math, course close (2027-01-01, 04:00 MST)
+## Grade 6 math, course close (2027-01-01, 03:40 MST)
 
 - All units and the course questions pass the blind key read. Every section and day is signed. The course gate shows 0 failing lines.
 - The first sample (ten days) found ten serious faults, 1.0 a day. The goal is under 1.0, so a second sample of ten other days runs before the close: days 15, 30, 46, 61, 74, 85, 108, 121, 140 and 145.
 - After a good sample: the close report, the pass-marks row, the grade read date on all 160 days, and fresh stamps.
 
-## US History I 8.3, civics 7.3, biology 10.4, ELA 7 4.2, World Geography II day 85 (2027-01-01, 04:00 MST)
+## US History I 8.3, civics 7.3, biology 10.4, ELA 7 4.2, World Geography II day 85 (2027-01-01, 03:40 MST)
 
 - **US History I 8.3 (days 133 to 135) passed**, sensitivity fixes in. Blind key read owed: s08-P133-4, P133-5, P133-7, P134-4, P134-5, P134-6, P135-3, P135-4, X135 and the other questions that use the changed sheets. Browser check: the lecture report on Elaine is no longer used; nmaahc.si.edu and facinghistory.org still are.
 - **US History I 8.4:** the s08-E6 key says Guinn "removed one voting exception". Add "and the reading test tied to it".
@@ -378,7 +378,7 @@ Needs these reads leave for other sections:
 - **ELA 7 4.2:** access sheets made for deaf and blind students. No such student has tried them. Sections 4.3 to 4.5 need the same kind of sheet wherever they use sound or pictures.
 - **World Geography II day 85** was rebuilt by the lane after its final read. It was read again and passed (below). It has never been on main (days 82, 83, 84 and 86 are), so count it as a new day when it ships.
 
-## Grade 6 math sample, World History II day 71, World Geography II day 85 (2027-01-01, 04:20 MST)
+## Grade 6 math sample, World History II day 71, World Geography II day 85 (2027-01-01, 03:50 MST)
 
 - **Grade 6 math, second sample:** 1 serious fault and 20 small ones in ten days (0.1 a day). Day 74's exit was too long for its time. That fix and a time check of 15 other short exits are under way. New or changed questions there need a blind key read before the close.
 - **World History II 5.4 passed**, day 71 included. Blind key read for unit 5 being prepared.
@@ -386,3 +386,10 @@ Needs these reads leave for other sections:
 - **World Geography II 7.2 passed again** after the lane rebuilt day 85. Blind key read for unit 7 being prepared (s07-E3, E4a2, E5).
 - **World Geography II `s07.md` line 44** says steep highlands restrict "large continuous fields". Card R says only that they limit farmland. Same point, so no change was made.
 - **Browser check:** alpconv.org RSA2_summary_EN.pdf (moved).
+
+## Biology 10.4 (2027-01-01, 03:55 MST)
+
+- **Biology 10.4 (days 154 and 155) passed.** All of unit 10 is written and read. Its blind key read is being prepared (the whole unit, 21 questions, plus seven practice questions).
+- **Day 160 must return s10-X155** with any rerun gap written on it, and give s10-P160-1. handbacks.csv has the row.
+- **Biology days 139, 140 and 156 to 160** are still to be written. Unit 9's twelve assessment questions and its one returned question wait for days 139 and 140, then need their key read.
+- Still open: frame line 132 (fishing effort and species persistence has no source) and source B10-6.
