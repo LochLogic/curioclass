@@ -21,6 +21,6 @@ Look for this evidence. Connect the League vote and distinct British and US acti
 
 Look for this evidence. Weigh what each of the three sets can and cannot establish. Judge occurrence separately from organization. Resolve a specific counterargument. Accept a different supported verdict.
 
-**2. Trust** The archive check lowers my confidence in the opposing unit Niemann identified. It does less to undermine his memory of goals marked with caps. Adams’s point about routine play makes the British officers’ silence weak evidence against a casual game. Their interest in scheduling one still gives me reason to seek more support for organized play. Adams is also the author defending this account, so his explanation of their silence is a hypothesis, not another witness.
+**2. Trust** The archive check lowers my confidence in the opposing unit Niemann identified. It does less to undermine his memory of goals marked with caps. Adams’s point about routine play makes the Argylls officers’ silence weak evidence against a casual game. Their interest in scheduling one still gives me reason to seek more support for organized play. Adams is also the author defending this account, so his explanation of their silence is a hypothesis, not another witness.
 
 Look for this evidence. Use the identification check and interpretation of silence to weigh particular claims, with reasons. Explain one limit of the appraisal itself. Do not require a specific trust level.
