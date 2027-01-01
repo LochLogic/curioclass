@@ -36,6 +36,6 @@ Compare five objects of 11 g each with five of 8 g each. Show both totals. Which
 
 {tall}
 
-Use 6.022 × 10²³ entities per mole. Find the count for 2 mol of molecules. Show the product before moving the decimal. Then write it in scientific notation. Explain why both expressions count the same molecules.
+Use 6.022 × 10²³ entities per mole. Find the count for 2 mol of molecules as a product, then in scientific notation. Explain why both count the same molecules. Divide to return to moles.
 
 {tall}
