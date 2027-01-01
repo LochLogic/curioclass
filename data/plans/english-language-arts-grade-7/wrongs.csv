@@ -748,7 +748,7 @@ s04-P99-1,The speech says so somewhere.,,,C,Check the response against the named
 s04-P99-2,Voters already used the record.,,,I,Check the response against the named evidence or the stated relationship.
 s04-P99-3,No competing method needs a hearing.,,,G,Check the response against the named evidence or the stated relationship.
 s04-P100-1,The instrument a performer plays settles the invitation question.,,,H,Check the response against the named evidence or the stated relationship.
-s04-P100-2,The promise to keep the shed open identifies the problem.,,,H,Check the response against the named evidence or the stated relationship.
+s04-P100-2,"Yes, because any weekly booking saves setup time.",,,H,The claim ignores nightly clearing. The cast must still move scenery each evening.
 s04-P100-3,I need only my side.,,,G,Check the response against the named evidence or the stated relationship.
 s04-P101-1,One candidate’s answer caused the other.,,,J,Check the response against the named evidence or the stated relationship.
 s04-P101-2,Use a result word for every contrast.,,,J,Check the response against the named evidence or the stated relationship.
