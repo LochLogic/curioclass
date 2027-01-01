@@ -32,4 +32,4 @@ Exit notes by day __________ Priority __________ Written feedback __________
 
 Repair __________ Independent retry __________ Follow-up __________
 
-Mark every response closely after day 87. For thirty writers split six minutes each across three one-hour sessions before day 88. Add fifteen minutes to group papers, 195 minutes total.
+Mark every response closely after day 87. For thirty writers allow eight minutes each, ten sets in each of three 80-minute sessions before day 88. Add fifteen minutes to group papers, 255 minutes total.

@@ -16,8 +16,8 @@ In 1946 legislation for England and Wales provided for a health service free of 
 *Legislative history, paraphrase only.*
 
 **Colonial rule | US State Department history**  
-European empires faced the costs of war. Movements in Asia organized for independence. In Indonesia and French Indochina, colonial authorities fought to regain control. Mark who pressed for change.  
-*Decolonization of Asia and Africa, paraphrase only.*
+European empires faced the costs of war. Movements in Asia organized for independence. On August 17, 1945 Sukarno declared Indonesia independent. On September 2 Ho Chi Minh declared Vietnam, in French Indochina, independent. Dutch and French forces fought to regain control. In October a Pan-African Congress in England demanded self-government for colonized peoples. Mark who pressed for change.  
+*With the Canon of the Netherlands and the Vietnamese and Congress declarations. Paraphrases only.*
 
 Decolonization means ending colonial rule. The United Nations Charter called for developing self-government in territories under outside administration.  
 *United Nations, Charter article 73, 1945. Public domain, English summary.*
