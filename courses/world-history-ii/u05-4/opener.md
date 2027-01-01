@@ -22,7 +22,7 @@ Assign one priority. On 68 to 70 allow two minutes to write, two for evidence an
 - On 70 assign one test. For AA the commander’s veto limits the council’s power. For H compare a refuge worker’s report of attacks with Magee’s film of an injured civilian. In the fresh case the film documents care at one site despite denial. It cannot show the whole city. For AH check the decade between advances. For R distinguish occupying forces from descendants.
 - For the day 70 forecast, display certain and uncertain side by side. In the forty seconds for rewriting, writers also mark left or right. Scan only that mark while they write reasons.
 - Protect 50 minutes each for 71 and 72. Extend short periods by five minutes or schedule full blocks. No returns on 71.
-- Prepare reusable Choose and test cards before the unit (25 minutes). Use Teacher key | Component repair bank. Between 71 and 72 allow five 66-minute sessions including freight and returns. Log actual time. Circle gaps for written moves. File assigned cards privately, second face down. Give omissions evidence without diagnosis.
+- Prepare reusable Choose and test cards before the unit (25 minutes). Use Teacher key | Component repair bank. Between 71 and 72 allow six one-hour sessions, five sets each, including freight and returns. Place a weekend or released time there. Log actual time. Circle gaps for written moves. File assigned cards privately, second face down. Give omissions evidence without diagnosis.
 
 **Returns around the sitting**
 
