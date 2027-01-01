@@ -335,7 +335,7 @@ from_day,to_day,what,where,minutes,error,note
 132,133,s09-X132 s09-P132,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
 133,134,s09-X133 s09-P133,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
 134,135,s09-X134 s09-P134,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
-135,136,s09-X135,Feedback and retry,5,,"Requires a separate instructional allocation before the full sitting. Return E135 and report cue, guide, retry and check. Use the interpreter case for a repeated M miss. Unit scheduling pending."
+135,136,s09-X135,Feedback and retry,5,,"Requires a separate instructional allocation before the full sitting. Return E135 and report cue, guide, retry and check. For repeated M use the interpreter case, then a simultaneous private check. Flag gaps for day 137. Unit scheduling pending."
 135,137,s09-P135,Groups,0,,Full draft travels inside the marked booklet. Written cue already returned before day 136.
 136,137,s09-A1 s09-A2 s09-A2b s09-A3 s09-A3b s09-A3c s09-A3d s09-A4,Groups,5,,One private booklet return with report. Mark one priority.
 137,138,s09-X137 s09-P137-8,Warm-up,4,,"Place revision, exit and written cue in folders. After the hook correct independently, check against the detail and recheck any repeated miss."
