@@ -2,7 +2,7 @@
 piece: blank
 course: math-grade-7
 unit: 4.2
-version: draft
+version: draft 2
 credit: ours
 ---
 # Change tapes
@@ -23,8 +23,4 @@ ________________________________________________________
 
 Draw your decrease below.
 
-________________________________________________________
-
-
-
-________________________________________________________
+{tall}

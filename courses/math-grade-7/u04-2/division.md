@@ -2,14 +2,14 @@
 piece: blank
 course: math-grade-7
 unit: 4.2
-version: draft
+version: draft 2
 credit: ours
 ---
 # Division chart
 
 Name ____________________     Invented for practice.
 
-| Ones | Tenths | Hundredths | Thousandths |
+| &nbsp; | &nbsp; | &nbsp; | &nbsp; |
 |---|---|---|---|
 |  | | | |
 |  | | | |
