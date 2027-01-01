@@ -21,4 +21,4 @@ Hooke’s cork, 1665. Smooth surface. Magnified slice • repeating compartments
 
 Chart, compass, latitude sightings. Longitude uncertain.
 
-Galileo Museum/NASA/Hooke/Bodleian/Mariners’ Museum/Greenwich, paraphrased.
+Galileo Museum/NASA/Hooke/Bodleian/Mariners’ Museum/Greenwich.

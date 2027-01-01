@@ -15,7 +15,7 @@ Did new ways of knowing or new ways of trading change the 1600s more?
 
 Maddison and Städel Museum, paraphrased.
 
-**Banda.** Photographer Muhammad Fadli discusses Banda’s past in a modern interview. His project collected stories there. Dutch conquest in 1621 displaced islanders. Oral histories continue in Banda Eli.
+**Banda.** Photographer Muhammad Fadli discusses Banda’s past in a modern interview. His project collected stories there. In 1621 the Dutch East India Company killed, enslaved or expelled most islanders. Oral histories continue in Banda Eli on Kei. Bandanese people live on the islands today.
 
 Inside Indonesia, 2024, Banda Journal and Westfries Museum, paraphrased.
 

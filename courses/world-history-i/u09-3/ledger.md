@@ -13,6 +13,6 @@ Invented voyage. Six invest 30 guilders apiece. Storm leaves 90. 15 apiece (−1
 
 Secondary account. Skilled immigrants, shipyards, urban finance, Baltic/overseas trade, painting buyers. Rich merchants bought globes.
 
-Banda, 1621. Seeking monopoly, Dutch forces killed, enslaved and expelled Bandanese people. Descendant communities persist elsewhere.
+Banda, 1621. Seeking monopoly, the Dutch East India Company killed, enslaved and expelled Bandanese people. Communities live on in Banda and Kei.
 
-Maddison/Cambridge/Westfries/Duke Libraries, paraphrased.
+Maddison/Cambridge/Westfries/Duke.
