@@ -9,7 +9,7 @@ credit: Curio Class. Historical sources credited in the text and course source l
 
 Invented. Read your assigned line only.
 
-**Rights** A school opened in one district.
+**Rights** One county accepted registration applications from residents of two previously excluded precincts.
 
 **Investigation** Two bulletins cite one interview.
 

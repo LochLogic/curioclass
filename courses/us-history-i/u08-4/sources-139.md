@@ -7,50 +7,29 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # A second judgment
 
-Use your assigned row after the opening paragraph. The practice files are invented.
+Read only your assigned letter. Work on numbered paper. H and K summarize historical sources. Other records are invented.
 
-**Rights**
+| Group | Model | Retry | Revise |
+|---|---|---|---|
+| Rights A | Reform covers workshops only. | Seasonal workers excluded. | Apprentices exempt from protection. |
+| N | Visitor saw one session. | Diary covers mornings only. | Inspector interviewed supervisors alone. |
+| H | Washington expects political rights in time. | He stresses building property and knowledge first. | He urges continued voting to learn self-government but expects recognition to come slowly. |
+| K | Du Bois argues voting is essential. | Niagara demands high schools for all. | The NAACP publicly protests federal workplace segregation. |
+| I | Ruling applies in one city. | Order binds two counties. | One railway opens skilled jobs to Black workers. |
+| Reporting and policy B | Vivid anonymous account, undated. | Writer claims morning visit. Guard logged noon entry. | Promoter describes packed balcony. Usher counted five spectators upstairs at opening. |
+| C | Law permits inspections. | Log lists two visits without findings. | Inspector reports defect. Repair column blank. |
+| L | Translation of one circular. | Dispatch copied a letter. | Two broadcasts quote one wire report. |
+| Work D | Woman’s wages, 1840. Job advertisement, 1880. | Seamstress paid in 1852. | Laundress received wages in 1859. |
+| M | Women’s shifts end at noon or midnight. | Two women work six or ten hours for equal daily pay. | Only women on night duty receive weekend bonuses. |
+| E | City residents alone may join. | Only city delegates signed. | Membership register lists teachers only. |
+| Voting F | Eligible voter faces threats. | Clerk serves favored applicants only. | Registrar turns eligible applicant away over unpaid poll tax. |
+| G | President endorses amendment before Congress votes. | Rally, congressional proposal, then state ratifications. | After presidential support and congressional proposal, one legislature rejects it. |
+| J | Civic speakers against suffrage include Mrs. Lane, treasurer. | Mr. Bell chairs a suffrage rally. Ms. Hill chairs a campaign to defeat suffrage. | Mrs. Reed, secretary, urges voters to reject suffrage to preserve family roles. |
 
-A. A rule covers workshops only. Retry with a rule excluding seasonal work.
+H. Washington, Up from Slavery, XIV. K. Du Bois, The Souls of Black Folk, III (1903), Niagara declaration (1905), NAACP letter to Wilson (1913).
 
-N. A visitor saw one session. Limit a claim based on one morning’s diary.
+**Action O**
 
-H. Distinguish a priority from a goal. Interpret Washington’s emphasis on skilled work.
+May 3, intake register, request 41 received. May 10, maintenance book, east latch replaced.
 
-K. Separate a leader from an organization. Add a Niagara education demand to a leader’s claim.
-
-I. A ruling covers one city. Test a new order covering two counties.
-
-**Reporting and policy**
-
-B. A detailed description lacks a date. Check a report of a morning visit against a noon entry.
-
-C. Authorization permits inspections. A log records two visits without findings. Limit the claim.
-
-L. A translation follows a circular. Trace a dispatch copied from a letter.
-
-**Work**
-
-D. Order an 1840 wage record and an 1880 advertisement. Correct a claim about a first job in 1880.
-
-M. One shift ends at noon. Compare a second schedule requiring night duty.
-
-E. A group admits city residents. Check a claim about rural support against city signatures.
-
-**Voting**
-
-F. Separate access from formal rights. A registration desk opens only to favored applicants.
-
-G. Distinguish endorsement from a vote. Sort a campaign rally, congressional proposal and state approvals.
-
-J. Read a new roster. Women chaired both campaign committees, one supporting suffrage and one opposing it.
-
-**Action**
-
-O. Compare a delivery stamp with a later dated record of completed repairs.
-
-Revise using your group’s fresh evidence. A rule excludes apprentices. An inspection finds a defect. Weekend pay varies by shift. A state legislature votes against approval.
-
-Original inference ______ Correction ______ Remaining question ______
-
-{work}
+Retry only. June 6, mail log, lighting complaint delivered. June 12, work log, stair lamp installed.

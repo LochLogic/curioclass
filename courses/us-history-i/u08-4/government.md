@@ -17,6 +17,6 @@ Compare reporting, asking for evidence and waiting. Note a benefit, cost and unc
 
 {work}
 
-Day 137. Use the log to evaluate the earlier choice against those options. Compare it with a Progressive response. Distinguish the decision from any outcome. Record what remains unknown. Take no second action.
+Day 137. Keep the dated Decision and response log for day 160. Use it to evaluate the earlier choice against those options. Compare it with a Progressive response. Distinguish the decision from any outcome. Record what remains unknown. Take no second action.
 
 {work}

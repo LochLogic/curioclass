@@ -252,7 +252,7 @@ from_day,to_day,what,where,minutes,error,note
 130,137,Organization investigation,Warm-up,5,,Revise citation and claim from written feedback. Collect separately.
 137,138,Organization investigation revision,Check,0,,"After class, score only the changed source and claim."
 138,139,s08-E1 s08-E2 s08-E3 s08-E4 s08-E5 s08-E6 s08-E7 s08-E8,Groups,5,,"After independent paragraph, return checks and both revised studies privately."
-139,140,s08-E9 s08-X139,Warm-up,1,,Private folder pickup at opening. Flag remaining gaps.
+139,140,s08-E9 s08-X139,Warm-up,1,,"Private folder pickup only. Route closing claim A and exit I, L, M or G to On your own."
 137,160,Decision and response log,Warm-up,1,,Retrieve dated evidence or note no response.
 123,124,s08-X123,On your own,5,,"Private cue at opening. Use solo if readiness fills opening, otherwise use warm-up."
 124,125,s08-X124,On your own,5,N,"First five if few or if the mill comparison fills Warm-up, even for widespread misses. Otherwise use Warm-up."
@@ -267,9 +267,9 @@ from_day,to_day,what,where,minutes,error,note
 133,134,s08-X133,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
 134,135,s08-X134,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
 135,136,s08-X135,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
-136,137,s08-X136,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
-137,138,s08-X137,Share,1,,Return sealed cue at collection. No discussion until day 139.
-137,139,s08-X137,Groups: action follow-up,5,O,Use first five independent minutes if comparison drops.
+136,137,s08-X136,Warm-up,5,,Minutes 6 to 10 after revision. Deferred or continuing B misses use the first five solo minutes including the usher check.
+137,138,s08-X137,Share,1,,Pick up preloaded sealed cue at collection. Keep closed through the day 139 paragraph.
+137,139,s08-X137,Groups: action follow-up,5,O,Keep the full day for any O miss. May comparison then June retry and check inside these five minutes.
 123,124,s08-X123,Warm-up,1,,Return the petition before choosing the repair path.
 132,133,s08-X132,Warm-up,1,,Return privately before the law and practice contrast.
 124,125,s08-X124,Warm-up,1,,Return One sentence privately before repair.
@@ -294,3 +294,4 @@ from_day,to_day,what,where,minutes,error,note
 131,132,s08-P132-2,Teach,2,J,Continuing J only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P132-7.
 131,132,s08-P132-3,On your own,2,G,Continuing G only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P132-8.
 131,132,s08-P131-2,Teach,2,E,Minutes 3 and 4. Test donor letters with P132-6 after a continuing representation miss.
+139,140,s08-E9 s08-X139,On your own,10,,"Separate from retrieval. Use Section 8.4 answers for A, I, L, M and G. Two minutes on expansion records, three on first cases, one to check, three on fresh rechecks, one to verify."
