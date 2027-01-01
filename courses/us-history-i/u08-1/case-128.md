@@ -7,4 +7,4 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # A letter
 
-Theodore Roosevelt to Charles Davenport, January 1913, summary. He favored preventing people he judged inferior from having children on grounds of supposed inherited worth.
+Theodore Roosevelt to Charles Davenport, January 1913, summary. He favored preventing people he judged inferior from having children based on supposed inherited worth. Inherited means passed from parents to children.

@@ -7,19 +7,19 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Policy study
 
-Day 126. Pose a question. Choose two credited records including an original. Distinguish two sections of one law from independent accounts.
+Day 126. Pose a question. On Powers and problems choose one original (A or B) and one history (C or D).
 
 Question ______
 
-Maker, date, purpose and detail A ______
+Maker, date, purpose and detail from the original ______
 
-Maker, date, purpose and detail B ______
+Maker, date, purpose and detail from the history ______
 
 Test a claim about the target against both.
 
 {work}
 
-On a separate leaf keep a private local question about public information. Avoid accusations or personal details.
+On a private leaf for day 136, name a related local problem today and ask a question public records could answer. Avoid accusations and personal details.
 
 Day 127. Explain the deduction on the pay record ______
 

@@ -7,7 +7,7 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # How long did a change last?
 
-Use the first and thousandth notices in C on *Powers and problems* (Munch and Munch, 1955, pp. 219 to 225). Record their dates and the pattern of enforcement in Use below.
+Use the first and thousandth notices in C on *Powers and problems* (Munch and Munch, 1955, pp. 219 to 225). Record their issue years and the enforcement documented by then in Use below.
 
 Congress, 1912 amendment, summary for traders. False and fraudulent statements about a drug’s curative effects could now count as misbranding. Fraudulent means deliberately deceptive here.
 

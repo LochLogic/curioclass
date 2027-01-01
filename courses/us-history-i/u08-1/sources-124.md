@@ -13,7 +13,7 @@ Jane Addams, Twenty Years at Hull-House, chapter X, 1910. Public memoir.
 
 **Inquiry** “The head of the Bureau adopted this suggestion and engaged Mrs. Kelley to make the investigation.” The suggestion concerned sweatshops. Engaged means hired.
 
-**Lobbying** “I remember that I very much disliked the word and still more the prospect of the lobbying itself” (excerpt). Addams describes joining union members to press for factory legislation at the state capitol.
+**Lobbying** “I remember that I very much disliked the word and still more the prospect of the lobbying itself” (excerpt). The narrator recalls joining union members at the state capitol in support of a factory bill.
 
 **Organizing** “It was certainly impressive when the garment makers themselves in this way finally succeeded in organizing six hundred of the Italian women in our immediate vicinity” (excerpt). Vicinity means neighborhood. These women finished garments at home.
 

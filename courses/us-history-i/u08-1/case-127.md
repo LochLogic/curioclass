@@ -7,4 +7,4 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Notice 10
 
-Munch and Munch, 1955 historical review for readers, page 225, summary of an early drug judgment. A seller pleaded guilty after failing to declare the quantity of a drug and was fined $100.
+Munch and Munch, 1955 review for legal readers, p. 225, summary. A seller pleaded guilty and was fined $100 for failing to declare a drug quantity. Declare means state how much is present.
