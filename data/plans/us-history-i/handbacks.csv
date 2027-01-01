@@ -319,3 +319,4 @@ from_day,to_day,what,where,minutes,error,note
 144,145,s09-X144,On your own,5,,"Alternative group only, minutes 1 to 5. Use the other D or K contrast with s09-P145-2. For continuing misses from either group use s09-P145-7 in minute 18, rainfall for D or coin for K."
 145,146,s09-X145,On your own,5,,"Alternative outside-test group. Bridge and check in minutes 1 and 2, then apply to row one in minutes 3 to 5. Continuing E from either case uses s09-P146-7 in minute 2 instead of further bridge discussion."
 146,147,s09-P146-5,On your own,5,,Writing minutes 6 to 10 only. Finish flagged judgments while other writers develop claims. Keep ten minutes for visuals and twenty for both sections.
+141,142,s09-P141-3 s09-P141-4 s09-P141-5,Warm-up,1,,Return the numbered organizer with its attached paragraph and the ticket in folders.

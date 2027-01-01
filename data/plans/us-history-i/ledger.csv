@@ -1029,7 +1029,7 @@ us-history-i,u08-3,134,text,"Moorfield Storey for the NAACP in Guinn, argument a
 us-history-i,u09-1,140,term,imperialism through political or economic control beyond national borders,review of world-history-ii u03-2. planned only.; review of world-history-ii u03-2 day 29,written,yes
 us-history-i,u09-1,140,term,annexation: adding land to a country's claimed control,review of social-studies-grade-4 u05-3 day 88.; review of social-studies-grade-4 u05-1 day 81,written,yes
 us-history-i,u09-1,142,term,protectorate: a local government subject to limits imposed from outside,review of world-history-ii u03-2. planned only.; review of world-history-ii u03-2 day 28,written,yes
-us-history-i,u09-1,,term,cession: giving up a claim to another government,review of social-studies-grade-4 u05-5 day 97.,planned,yes
+us-history-i,u09-1,141,term,cession: giving up a claim to another government,review of social-studies-grade-4 u05-5 day 97.; review of social-studies-grade-4 u05-5 day 97,written,yes
 us-history-i,u09-1,140,term,sovereignty (a nation's right to govern itself),review of social-studies-grade-3 u04-4 day 84.; review of social-studies-grade-3 u04-4 day 84,written,yes
 us-history-i,u09-1,140,term,petition: a written request to officials,review of social-studies-grade-3 u05-6 day 112.; review of social-studies-grade-3 u05-6 day 112,written,yes
 us-history-i,u09-1,140,term,consent (people agreeing to how decisions are made),review of social-studies-grade-3 u06-1 day 127.; review of social-studies-grade-3 u06-1 day 127,written,yes
@@ -1037,21 +1037,21 @@ us-history-i,u09-1,142,term,military occupation: armed forces exercising authori
 us-history-i,u09-1,142,term,Monroe Doctrine recalled before examining the Caribbean police claim,review of us-history-i u03-2. planned only.; review of us-history-i u03-2 day 41,written,no
 us-history-i,u09-1,140,model,timeline calibrated from 1867 through 1914,review of us-history-i u08-1. planned only.; review of us-history-i u08-1 day 123,written,
 us-history-i,u09-1,140,model,map-scale for a Pacific route with matched bar and outline,review of us-history-i u08-1. planned only.; review of us-history-i u08-1 day 123,written,
-us-history-i,u09-1,,model,source-sourcing on evacuation and cession records,review of us-history-i u08-1. planned only.,planned,
+us-history-i,u09-1,141,model,source-sourcing on evacuation and cession records,review of us-history-i u08-1. planned only.; review of us-history-i u08-1 day 123,written,
 us-history-i,u09-1,140,routine,question board for power and self-government,review of us-history-i u08-1. planned only.; review of us-history-i u08-1 day 123,written,
 us-history-i,u09-1,140,routine,perspective and continuity-change questions about rule,review of us-history-i u08-1. planned only.; review of us-history-i u08-1 day 123,written,
 us-history-i,u09-1,140,case,Asian imperial rule and local resistance as retrieval only,review of world-history-ii u03-3. planned only.; review of world-history-ii u03-3,written,
 us-history-i,u09-1,140,case,1867 Alaska purchase national participants and separate Alaska Native land-advocacy notes,review of social-studies-grade-4 u05-5 day 95.; review of social-studies-grade-4 u05-5 day 95,written,
 us-history-i,u09-1,140,case,1893 Hawaiian Kingdom overthrow and 1898 annexation,review of social-studies-grade-4 u05-5 day 96.; review of social-studies-grade-4 u05-5 day 96,written,
-us-history-i,u09-1,,case,Puerto Rico war/treaty transfer and preceding local-government context,review of social-studies-grade-4 u05-5 day 97.,planned,
+us-history-i,u09-1,141,case,Puerto Rico war/treaty transfer and preceding local-government context,review of social-studies-grade-4 u05-5 day 97.; review of social-studies-grade-4 u05-5 day 97,written,
 us-history-i,u09-1,140,text,Alutiiq Museum history and Kodiak community continuity,Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 140.,written,
 us-history-i,u09-1,140,text,"Hui Aloha ʻĀina petition, congressional annexation resolution and ʻIolani Palace history",Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 140.,written,
 us-history-i,u09-1,140,text,"Alaska treaty, March 1867, without the later payment",Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 140.,written,
 us-history-i,u09-1,140,text,"Noenoe K. Silva, The 1897 Petitions Protesting Annexation, 1998",Unit 9. Use only in the named role. Verify historical sources before printing.; review of social-studies-grade-4 u05-5 day 96,written,
-us-history-i,u09-1,,case,"Spanish-American War, occupation in Cuba and cession of Guam, Puerto Rico and the Philippines",Unit 9. Use only in the named role. Verify historical sources before printing.,planned,
-us-history-i,u09-1,,text,"Guampedia motives, Puerto Rican participation account and treaty evacuation clause",Unit 9. Use only in the named role. Verify historical sources before printing.,planned,
-us-history-i,u09-1,,case,"Philippine-American War, imposed rule, Filipino resistance and deaths of combatants and civilians",Unit 9. Use only in the named role. Verify historical sources before printing.,planned,
-us-history-i,u09-1,,case,Open Door commercial access in China and territorial integrity assurances,Unit 9. Use only in the named role. Verify historical sources before printing.,planned,
+us-history-i,u09-1,141,case,"Spanish-American War, occupation in Cuba and cession of Guam, Puerto Rico and the Philippines",Unit 9. Use only in the named role. Verify historical sources before printing.; Survey decisions by place with occupation separate from cession.,written,
+us-history-i,u09-1,141,text,"Guampedia motives, Puerto Rican participation account and treaty evacuation clause",Unit 9. Use only in the named role. Verify historical sources before printing.; Article V only. Use the participation account for exclusion.,written,
+us-history-i,u09-1,141,case,"Philippine-American War, imposed rule, Filipino resistance and deaths of combatants and civilians",Unit 9. Use only in the named role. Verify historical sources before printing.; US imposition of colonial rule and the cost to people.,written,
+us-history-i,u09-1,141,case,Open Door commercial access in China and territorial integrity assurances,Unit 9. Use only in the named role. Verify historical sources before printing.; Compare the 1899 initiative with the later assurance.,written,
 us-history-i,u09-1,142,case,"Roosevelt Corollary, intervention claim and military pressure",Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 142.,written,
 us-history-i,u09-1,142,case,Platt conditions and separate phases of occupation in Cuba,Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 142.,written,
 us-history-i,u09-1,142,case,"Panama Canal route, support for separation, residents and unequal labor conditions",Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 142.,written,
@@ -1063,7 +1063,7 @@ us-history-i,u09-1,143,investigation,"choose a US expansion decision, test its j
 us-history-i,u09-1,142,model,"nine-case survey of decision, mechanism, community and consequences",Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 142.,written,
 us-history-i,u09-1,143,routine,compare speakers against an omitted voice and narrow a research question,Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 143.,written,
 us-history-i,u09-1,140,case,E140 Hanapepe district caption with hypothetical Pacific track and two-date key,Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 140.,written,
-us-history-i,u09-1,,case,E141 McKinley order of December 1898 on Philippine taxes and invented exclusive commerce dispute,Unit 9. Use only in the named role. Verify historical sources before printing.,planned,
+us-history-i,u09-1,141,case,E141 McKinley order of December 1898 on Philippine taxes and invented exclusive commerce dispute,Unit 9. Use only in the named role. Verify historical sources before printing.; Reserve both cases for the half slip.,written,
 us-history-i,u09-1,142,case,E142 five invented cases from customs oversight to selective arms restrictions,Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 142.,written,
 us-history-i,u09-1,143,case,E143 invented market benefits and inability to amend terms,Unit 9. Use only in the named role. Verify historical sources before printing.; Used on day 143.,written,
 us-history-i,u09-2,144,term,editorial as a publication’s own position,review of us-history-i u02-2. planned only.; review of us-history-i u02-2 day 26,written,yes
@@ -1434,3 +1434,14 @@ us-history-i,u09-2,145,term,credibility for a specific use,review of us-history-
 us-history-i,u09-2,146,case,"invented treasurer histories, coach estimate, attendance sheet and bridge bulletin",A shared speech establishes one cited source with firsthand knowledge uncertain. Compare invented pier headlines about a cracked piling and a possible collision. Continuing E uses copied well notices in minute 2. Return the four numbered judgments before writing.,written,
 us-history-i,u09-2,146,text,nine alternative four-source folios with schematics and chronologies,"Keep the selected credit strip. Veracruz uses U9-tamp, U9-car1914 via Carothers, U9-vi on 1916 and U9-ve for interpretation.",written,
 us-history-i,u09-2,146,investigation,test four origins and purposes against the chosen expansion decision,review of us-history-i u09-1 day 143,written,
+us-history-i,u09-1,141,term,military occupation: armed forces exercising authority over a place,review of us-history-i u03-2 day 43,written,yes
+us-history-i,u09-1,141,term,home rule: local self-government,Muñoz Rivera’s concern about Puerto Rico.,written,yes
+us-history-i,u09-1,141,term,Open Door: proposal for equal trading opportunities in China,John Hay’s notes and later territorial assurance.,written,yes
+us-history-i,u09-1,141,term,sovereignty (a nation’s right to govern itself),review of us-history-i u09-1 day 140,written,yes
+us-history-i,u09-1,141,routine,trace reports to the original in a copied dispatch,review of us-history-i u08-1 day 125,written,
+us-history-i,u09-1,141,case,invented fog bell report copied in a dispatch,Trace the keeper’s report to the copy.,written,
+us-history-i,u09-1,141,case,"invented salt pier, Cape Ash and Port Plum transfers",Review signer evidence and admission language on new cases.,written,
+us-history-i,u09-1,141,model,five-place organizer of authority and affected decisions,Use the west-to-east strips for orientation.,written,
+us-history-i,u09-1,141,text,House account of Luis Muñoz Rivera and Santiago Iglesias and Smithsonian account of excluded commissioners,Different responses and limited participation in negotiations.,written,
+us-history-i,u09-1,141,text,Open Door notes in summary and Boxer account of resistance to foreign railroads,Keep a single Chinese response distinct from the views of a population.,written,
+us-history-i,u09-1,141,skill,distinguish a commercial privilege from government authority,Compare control of an import fee with government of a port.,written,
