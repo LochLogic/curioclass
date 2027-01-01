@@ -26,6 +26,6 @@ Give one wetland side per person with loose paper. Place the two prompts once on
 
 ## A room with nothing
 
-Use a full handwritten master if printing fails. Offer a neutral reading, large type, tactile lines or a verbatim scribe. For an oral model use a separate supervised sitting.
+If printing fails, move the sitting unless everyone has a complete copy. A handwritten copy serves one student working alone. Offer a neutral reading, large type, tactile lines or a verbatim scribe. For an oral model use a separate supervised sitting.
 
 Allow a written turn or a pass in public discussion.
