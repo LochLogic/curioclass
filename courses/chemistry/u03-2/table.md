@@ -9,82 +9,91 @@ credit: ours
 # Station table
 
 <style>
-body.student table { margin: .04in 0; break-inside: avoid; }
-body.student table td, body.student table th { padding: .02in .04in; line-height: 1.1; }
-body.student table td { height: .27in; vertical-align: middle; }
-body.student table td:first-child { width: .52in; }
-body.student p { margin: .09in 0; }
+body.student table { margin: .06in 0; break-inside: avoid; width: 100%; }
+body.student table td, body.student table th { padding: .03in .05in; line-height: 1.1; }
+body.student table td { height: .32in; vertical-align: middle; }
+body.student p { margin: .10in 0; }
 </style>
 
-Initial each reading. Keep through day 39. Use a separate copy for supplied data.
+Station ____   Observed / Supplied   Source and rows ___________________________
 
-**Bottle** · Dates ____________ Step ____ mm. Read width at the same band and height from the base.
+Use separate sets. Initial your readings. Keep all strips through day 39.
 
-| Table | Band (mm) | Level before | Width before | Ice height | Width after | Edge flags |
+**Bottle** · Station ____ Source ______ Dates ______________ Step ____ mm
+
+Read height from the base and width at the same band. On paper use one row per bottle.
+
+| Turn or bottle | Band (mm) | Level before | Width before | Ice height | Width after | Edge flags |
 |---|---|---|---|---|---|---|
-| 1 |   |   |   |   |   |   |
-| 2 |   |   |   |   |   |   |
-| 3 |   |   |   |   |   |   |
-| 4 |   |   |   |   |   |   |
-| 5 |   |   |   |   |   |   |
-| 6 |   |   |   |   |   |   |
+| 1 / A |   |   |   |   |   |   |
+| 2 / B |   |   |   |   |   |   |
+| 3 / C |   |   |   |   |   |   |
+| 4 / D |   |   |   |   |   |   |
+| 5 / E |   |   |   |   |   |   |
+| F |   |   |   |   |   |   |
 
-**Beds** · Date ________ Measure ______________ Unit ______ Step ____ Keep each fresh pair.
+**Bed** · Station ____ Source ______ Date ______ Measure __________ Unit ____ Step ____
 
-| Table | Drier 1 | Wetter 1 | Drier 2 | Wetter 2 | Drier 3 | Wetter 3 |
-|---|---|---|---|---|---|---|
-| 1 |   |   |   |   |   |   |
-| 2 |   |   |   |   |   |   |
-| 3 |   |   |   |   |   |   |
-| 4 |   |   |   |   |   |   |
-| 5 |   |   |   |   |   |   |
-| 6 |   |   |   |   |   |   |
+| Drier bed | Pair 1 | Pair 2 | Pair 3 |
+|---|---|---|---|
+| Reading and initials |   |   |   |
 
-**Covered cups** · Mark solid and water at both times with initials. Define marks on the back.
+**Bed** · Station ____ Source ______ Date ______ Measure __________ Unit ____ Step ____
 
-| Table | Start / read | Elapsed (min) | Salt start | Salt end | Quartz start | Quartz end |
-|---|---|---|---|---|---|---|
-| 1 |   |   |   |   |   |   |
-| 2 |   |   |   |   |   |   |
-| 3 |   |   |   |   |   |   |
-| 4 |   |   |   |   |   |   |
-| 5 |   |   |   |   |   |   |
-| 6 |   |   |   |   |   |   |
+| Wetter bed | Pair 1 | Pair 2 | Pair 3 |
+|---|---|---|---|
+| Reading and initials |   |   |   |
 
-Supplied data only, source and rows _________________________________________________
+**Timing** · Station ____ Source ______ Dates ______________ Clock step ____ s
 
-<h2 style="break-before: page; margin-top: 0">Open cups</h2>
+| Open cups | Round 1 (s) | Round 2 (s) | Round 3 (s) |
+|---|---|---|---|
+| Interval and initials |   |   |   |
 
-Date __________ Clock step ____ s. In each cup cell mark bubbles, surface and observer initials.
-Use short marks and define them below. Keep missed views distinct from quiet cups.
-
-| Table / round | Time (s) | Chalk in water | Chalk in vinegar | Quartz in water | Quartz in vinegar |
+| Covered cups | Start | Target | Actual | Elapsed (min) | Flags |
 |---|---|---|---|---|---|
-| 1 / 1 |   |   |   |   |   |
-| 1 / 2 |   |   |   |   |   |
-| 1 / 3 |   |   |   |   |   |
-| 2 / 1 |   |   |   |   |   |
-| 2 / 2 |   |   |   |   |   |
-| 2 / 3 |   |   |   |   |   |
-| 3 / 1 |   |   |   |   |   |
-| 3 / 2 |   |   |   |   |   |
-| 3 / 3 |   |   |   |   |   |
-| 4 / 1 |   |   |   |   |   |
-| 4 / 2 |   |   |   |   |   |
-| 4 / 3 |   |   |   |   |   |
-| 5 / 1 |   |   |   |   |   |
-| 5 / 2 |   |   |   |   |   |
-| 5 / 3 |   |   |   |   |   |
-| 6 / 1 |   |   |   |   |   |
-| 6 / 2 |   |   |   |   |   |
-| 6 / 3 |   |   |   |   |   |
+| Time and initials |   |   |   |   |   |
 
-Marks ________________________________________________________________________
+Record failures, reasons and differing readings on the back by station and trial.
 
-Supplied data only, source and rows _________________________________________________
+<h2 style="break-before: page; margin-top: 0">Station table · Cup strips</h2>
 
-Failures on either side, table, trial and reason __________________________________________
+Initial each cell. Keep missed observations distinct from quiet cups.
 
-______________________________________________________________________________
+**Chalk in water** · Station ____ Source ______ Date ______
 
-Keep differing readings and any overflow on dated sheets filed by table and trial.
+| Open cup | Round 1 | Round 2 | Round 3 |
+|---|---|---|---|
+| Bubbles / surface |   |   |   |
+
+**Chalk in vinegar** · Station ____ Source ______ Date ______
+
+| Open cup | Round 1 | Round 2 | Round 3 |
+|---|---|---|---|
+| Bubbles / surface |   |   |   |
+
+**Quartz in water** · Station ____ Source ______ Date ______
+
+| Open cup | Round 1 | Round 2 | Round 3 |
+|---|---|---|---|
+| Bubbles / surface |   |   |   |
+
+**Quartz in vinegar** · Station ____ Source ______ Date ______
+
+| Open cup | Round 1 | Round 2 | Round 3 |
+|---|---|---|---|
+| Bubbles / surface |   |   |   |
+
+**Covered salt** · Station ____ Source ______ Dates __________ Dimensions ______ mm
+
+| Solid at start | Water at start | Solid at reading | Water at reading |
+|---|---|---|---|
+|   |   |   |   |
+
+**Covered quartz** · Station ____ Source ______ Dates __________ Dimensions ______ mm
+
+| Solid at start | Water at start | Solid at reading | Water at reading |
+|---|---|---|---|
+|   |   |   |   |
+
+Define marks and explain any missed views on the back by cup and round.
