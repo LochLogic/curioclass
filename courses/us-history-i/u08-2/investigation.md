@@ -7,7 +7,9 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Organization study
 
-Choose one of the three research groups. Pose a question and choose two sources including an original.
+Folder number ______ Put it on your claim and every extra leaf.
+
+Choose two sources including an original.
 
 Group ______ Question ______
 
@@ -15,7 +17,7 @@ Source, date if given, purpose and detail ______
 
 Second source, purpose and detail ______
 
-Explain formation, aim and tactic. Show where the accounts agree or complicate one another. Identify a limit on representation.
+Explain formation, aim and tactic. You may start with “The group asked ___ to ___.” Show where the accounts agree or complicate one another. Identify a limit on representation.
 
 {work}
 

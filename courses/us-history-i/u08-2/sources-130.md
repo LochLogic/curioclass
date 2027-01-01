@@ -31,4 +31,4 @@ C1. First minutes, July 21, 1896, summary. Equal delegations from a national lea
 
 C2. National Park Service history. The new Black women’s association elected Terrell and supported suffrage.
 
-C3. Terrell, 1898 speech to suffragists, summary. Black women’s clubs supported services including education. Check which projects the speaker actually attributes to national officers.
+C3. Terrell, 1898 speech to suffragists, summary. The national association sought to organize mothers’ meetings across the country. Its Tuskegee branch directed educational work on four plantations. Which effort belonged to each level?
