@@ -7,19 +7,32 @@ credit: ours
 ---
 # Teacher only • Washington version
 
-Check the [edition listing](https://www.sos.wa.gov/annual-elections-law-books) against the [legislative text and contents](https://leg.wa.gov/media/bciphbdi/statecon.pdf) and [current state text](https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/). Use the [standards](https://ospi.k12.wa.us/student-success/resources-subject-area/social-studies/social-studies-learning-standards-graduation-requirements) with the master.
+The quotations match the [June 25, 2026 edition](https://www.sos.wa.gov/sites/default/files/2026-06/2026%20Constitution_1.pdf) from the Washington Secretary of State. The [legislature’s page](https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true) shows the same sections. An older PDF on the legislature’s site is a 2004 edition, so don’t copy from it. State [standards](https://ospi.k12.wa.us/student-success/resources-subject-area/social-studies/social-studies-learning-standards-graduation-requirements).
 
-- Day 105. Washington I.5 protects expression independently, with responsibility for abuse. Reserve exact words for E105. Credit writing on any subject alongside federal speech protection applied to the director through Fourteenth Amendment due process.
-- Day 106. Washington Secretary of State, June 25, 2026. The edition gives election officials an official constitutional reference. Article I §§1, 3 and 5 cover popular authority, due process and speech. §16, Amendment 9 approved November 1920, expressly includes damage and prior compensation or deposit. On E106 credit I.10, open justice without unnecessary delay in all state cases, beside the accused’s speedy public criminal trial under US VI, binding federal courts and reaching states by incorporation.
-- Day 107. I.7 names private affairs and authority of law. I.14 says cruel where US VIII says cruel and unusual. Wording alone settles neither application.
+## Key for any state
 
-## Local master and private key
+Credit your state’s wording wherever it fits the description. Never require Washington’s number or words on another state’s set.
 
-Fill before copying. Keep Massachusetts, Washington I.5 on Read the routes, its grid questions and the first Washington search pair. Replace other state entries in place. Match names, tasks, keys, lengths and home directions.
+|Question|What counts in any state|Washington|
+|---|---|---|
+|Fair and E105|The state text protects the speaker or writer by its own force. One true detail from its words.|I.5. Any subject. Responsible for abuse of the right.|
+|Day 106 contents mark|The line for the speech section.|§5|
+|Day 106 log and dates|Publisher, edition, audience, purpose, two clauses with their numbers. Each date tied to what it records. A section never amended has only its adoption date.|Secretary of State, June 25, 2026, reference for election officials. §3 due process, §1 political power. November 1920 is approval of Amendment 9 to §16.|
+|Day 106 property|The state’s own words on when government must pay, one difference from or match with the federal words, and what a court would still decide.|§16. “Taken or damaged.” Paid first, or paid into court.|
+|E106|Right number, one real difference in wording, which cases and people each text covers, which government it binds.|I.10, all cases in state courts, open and without unnecessary delay. US VI, the accused in criminal prosecutions, federal courts, and state courts through incorporation.|
+|Day 107 second pair|A difference or a match, shown from both texts, and one question a court would decide.|I.14 “cruel”. US VIII “cruel and unusual”.|
 
-- State ___ Office ___ Edition ___ Audience ___ Purpose ___ Official URL ___ Standards URL ___ Checked ___ Backup ___
-- Student leaf for each selection. Contents heading ___ Neighbors ___ Article and subdivision as published ___ Current excerpt ___ Amendment and approval date or unchanged history ___ Source and print rights ___
-- Private copy only. Route ___ Operative words ___ Protected person and act ___ Condition ___ Government bound ___ Independent force ___ Federal counterpart and reach with authority ___ Difference or supported overlap ___
-- Day 105. Outside Washington insert a separate summary above the grid on Read the routes. Use up to 25 words including state, citation, expression protection, qualification and source credit with rights. If no express qualification, ask for and key a limit of what the wording establishes. Name the class state beside the fair on both faces and in the adult key. Key its protection and qualification for the fair. Reserve that state’s exact writing protection for E105 and match its credit and key.
-- Day 106. Supply two lookup routes, model entry, speech, property and an amendment trail. Match the date question to an amended clause. For E106 reserve unused open justice and adjacent entries. If unsuitable, change the handbook request to another unused local protection with different scope. Pair a fresh federal passage. Teach its verified reach beforehand on a different case. Require actual locator, wording, coverage and government for each version.
-- Day 107. Use local E106 coverage in correction only. Keep the permit rules and street-vending application unchanged. Pair a fresh local protection with a new federal comparison. Exclude assessment selections throughout. Accept supported differences.
+E107 is the same everywhere. Its state text is made up. A match is a right answer when the two texts really match.
+
+## Your state’s set
+
+Find the constitution through your legislature or secretary of state. The [state directory](https://www.usa.gov/state-governments) lists state offices. Copy exact words from the current edition and credit it.
+
+Write here. State ___ Edition and date ___ Office ___ Web page ___ Standards page ___ Date checked ___
+
+1. **Read the routes, day 105.** Keep Massachusetts and Washington. Above the table add one line on your state’s speech section in 25 words or fewer, with its number, one limit or detail, and a credit. Change the state named beside the fair.
+2. **E105 sheet.** Replace the Washington sentence and credit with your speech section’s exact words.
+3. **Locate a protection, day 106.** Replace the top block with your publisher, edition date, reader and purpose. Replace the contents with five of your section titles, including speech, due process, political power and property. Replace the four excerpts. Add the amendment note for one section, or its adoption date. Keep the federal and Massachusetts texts. If your text has no rule on paying for property, keep Washington’s §16 for that task and say so.
+4. **E106 sheet.** Use a right you haven’t taught, with the section next to it. An open courts clause works well where a state has one. Change the handbook topic if you choose another right, and match the federal text to it. Teach how that federal right reaches states on a different case.
+5. **Words and interpretation, day 107.** Keep Washington §7 and the Fourth Amendment. Replace §14 with your state’s own punishment clause. If it has none, keep §14. The student page then needs no change.
+6. **Key.** Write your words beside each row of the table above. Keep school clauses and every exit text out of the readings. Count again. What one student reads in a day must stay within 400 words, leaving out the task the other group does.

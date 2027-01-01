@@ -7,7 +7,7 @@ credit: ours
 ---
 # Locate a protection
 
-**Washington Secretary of State** · Washington state Constitution · issued June 25, 2026 for election officials.
+**Washington Secretary of State** · Washington state Constitution · issued June 25, 2026 as a reference for election officials.
 
 **Contents** · Article I. Declaration of Rights
 
@@ -25,7 +25,7 @@ credit: ours
 
 §16 history · Amendment 9 approved November 1920.
 
-*Washington Legislature, Constitution. Public domain law. History summarized.*
+*Public domain law. History summarized.*
 
 **US I** “Congress shall make no law ... abridging the freedom of speech”
 

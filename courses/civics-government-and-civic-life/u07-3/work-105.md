@@ -23,11 +23,11 @@ credit: ours
 
 **Washington I.5** protects expression on every subject. Speakers remain responsible for abuse.
 
-*Washington Legislature. Curio Class summary of public domain law.*
+*Washington Secretary of State. Curio Class summary of public domain law.*
 
 |Record|Words or date|Government reached|
 |---|---|---|
-|Federal|___|___|
-|State|___|___|
+|Federal|{tall}|{tall}|
+|State|{tall}|{tall}|
 
-**Washington fair, invented for practice.** Use the Washington summary for the fair on the reverse.
+**State for the fair:** Washington. The fair is invented for practice.

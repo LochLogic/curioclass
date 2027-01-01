@@ -7,16 +7,35 @@ credit: ours
 ---
 # What does a state promise?
 
-The Bill of Rights originally limited federal action. Use the timeline to show how courts later applied most guarantees to states through Fourteenth Amendment due process. A state constitution can bind state officials independently and add protection. Federal guarantees still apply. Pair the texts so students can point to different words and conditions. Missing words alone cannot settle how a court will apply broader language.
+Every state has a constitution, and every state constitution lists rights. The Bill of Rights first limited only the federal government. Later, courts used the due process words of the Fourteenth Amendment to apply most of those rights to the states. A state constitution works by its own force. It binds that state’s officials directly and can protect more than the federal text. It cannot take a federal right away. Put the two texts side by side so students can point to the words that differ. Different words don’t settle how a court would rule.
 
-Before day 105 allow 10 minutes to verify Washington’s set or about 60 to select, verify and key a local set. Find the official constitution and standards through the [state directory](https://www.usa.gov/state-governments). Follow the private guide. Keep Washington’s speech summary alongside any local one. Use the class state for the fair and exits 105 and 106. Save a dated backup from that state and clean contents for day 108. Separate unused exit leaves and reserved school clauses.
+## Choose a state before day 105
 
-Supply each student with a numbered folder, paper, notebook and pencil. Use the board or spare copies. Keep keys private. Each day copy 30 readings backed with student pages. Split 15 two-up response sheets with matching case backs. Send matching versions, folded return and separate adult key home. Include Agreement and accounts for day 105, Read the routes for 106 and Locate a protection for 107. Keep the same readings in class.
+The pages work in any state. The questions stay the same. Only the state text on the readings and exit sheets changes.
 
-Read the timeline aloud in order. Name invented situations. Students may pass and write privately. Offer large print, neutral reading or a scribe. With one learner take the partner turn.
+- **Your own state, about 60 minutes once.** This is the goal of day 106. Follow *Your state’s set* on the private guide, *Teacher only • Washington version*.
+- **Washington State, ready to copy, 10 minutes.** Use the pages as printed when there is no time, no internet, no state law to hand, or you teach in the District of Columbia, which has no state constitution. Tell the class, “Washington is our example state.” Every key matches. Then print your state’s contents page and property section, about 20 minutes, and use them for the fifteen-minute task on day 106 alone. If you can’t, do that task later in the unit when you have the text.
 
-Close practice before giving slips. Allow five supervised minutes for missing work before feedback. Sort thirty in ten minutes. Return privately with a cue next opening. Count nearly and not yet together. Above one third, lead repair for all. Otherwise coach that group while others work alone.
+Use one choice for a whole day, at school and at home. The state beside the fair, the exit sheet and the key must match.
 
-- **M, days 106 and 107.** Similar rights can differ in reach. Trace the official bound on day 106 and the cases covered on day 107.
-- **E, days 106 and 107.** If only the federal text counts for a reader, trace the state clause’s own authority over officials.
-- **Z, day 108.** If missing words seem to rule out protection, separate the words of a broad safeguard from a court’s application to new facts.
+**Names and numbers differ.** The list may be called a declaration of rights or, as in New York, a bill of rights. Massachusetts divides its list into articles instead of sections. Copy your state’s own names and numbers. Never move Washington’s numbers to another state.
+
+**Words in force.** Use your legislature’s or secretary of state’s current text. Check its date. Older copies stay online. Save a dated paper copy, and keep a clean contents page for day 108.
+
+## Copies and supplies
+
+Each student needs a numbered folder, paper, a notebook and a pencil. Keep keys private. Each day copy 30 readings with the student page on the back. Copy 15 sheets that hold two exit slips, with the matching case on the back, and split them. Keep Agreement and accounts for day 105, Read the routes for 106 and Locate a protection for 107. Send home the same readings, the folded return, the slip and a separate adult key. Keep unused exit texts and every school clause out of sight. The unit assessment uses the school clauses.
+
+## Rights in the news
+
+Students may bring up speech, guns, religion, privacy or policing. Ask what the text says and what a court has decided, and leave the rest open. Take no side. Nobody has to share an experience. Students may pass or write privately. Say which cases are made up.
+
+Read the timeline aloud in order. Offer large print, a neutral reader or a scribe. With one learner, take the partner’s turn.
+
+## Exits and repairs
+
+Close practice before giving slips. Allow five supervised minutes for missing work before feedback. Sort thirty slips in ten minutes. Return them privately with a cue at the next opening. Count nearly and not yet together. Above one third of the class, lead the repair for all. Otherwise coach that group while the others work alone.
+
+- **M, days 106 and 107. “All rights texts say the same thing to the same governments.”** Trace which government each text binds on day 106, and which cases it covers on day 107.
+- **E, days 106 and 107. “Only the federal text protects rights.”** Show that the state clause binds state officials by its own force.
+- **Z, day 108. “No matching federal words means no federal right.”** Separate what a broad clause says from how a court applies it to new facts.
