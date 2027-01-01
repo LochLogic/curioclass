@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-Invented for practice. A flexible container holds 180 mL before freezing. Its wall changes shape. A separate volume reading shows the frozen contents occupy more space. (a) Mark six features of your own bottle and contents before freezing. Include measurements and starting conditions. Explain each use. (b) Explain what the recording can and cannot establish about freezing in the filmed container and in your own bottle.
+Invented for practice. In a film, water freezes in a flexible container. Its wall changes shape. A separate volume reading rises above the starting 180 mL. (a) Mark six features of your own bottle and contents before freezing, with units and starting condition. Explain each use. (b) What can and cannot the film show about freezing in each container?
 
 ~~~
 Before             Frozen
