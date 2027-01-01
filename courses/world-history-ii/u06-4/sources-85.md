@@ -31,7 +31,3 @@ Check one further function with a partner. What could limit enforcement? _______
 
 Original summaries of the English Charter and humanitarian treaty commentary.
 
-**At home | Read aloud before practice**  
-In 1945 the United Nations began work for collective security. Its General Assembly adopted the Universal Declaration of Human Rights in 1948 as a common standard. It is no treaty. Putting a standard into effect takes action by people with authority. Human rights rest on equal dignity. Constitutional guarantees rest on a country’s constitution.
-
-The Nuremberg Tribunal tried leading Nazi defendants in 1945 to 1946. The Nuremberg Principles stated individual responsibility under international law in 1950. The expanded Geneva treaties of 1949 protect victims of war. Impartiality means judging without favoritism. Democratic accountability means answering to the public.

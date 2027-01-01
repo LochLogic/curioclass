@@ -7,6 +7,9 @@ credit: ours
 ---
 # Changes in power
 
+**Rebuilding | British Labour Party, 1945 election declaration**  
+The party called for better conditions for people in bombed areas. It proposed planned investment in housing and supported a move toward self-government for India. Summary of *Let Us Face the Future*.
+
 **Social protection | parliamentary history**  
 In 1946 legislation for England and Wales provided for a health service free of charge. Mark the territory covered.
 
