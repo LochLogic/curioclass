@@ -8,23 +8,25 @@ audience: teacher
 ---
 # Teacher guide to the news file
 
-Opening. The garden club promotes the exchange. Check class rosters. Sharing can attract visitors or magnify exaggeration. For the choir invitation and team announcement check only the assigned skill on each. Identify the apparent backer and promotional aim, test the record against older rosters or the sellout against venue sales, or weigh recruitment and timely news against inflated claims.
+Garden notice. (1) A promotion, or ad, from the garden club. (2) Class rosters, or a count of who signed up. (3) Sharing can attract visitors, or spread the exaggeration that every class has joined. Accept other grounded answers.
 
-Day 1. Check only the assigned return. Reporting informs, an editorial presses the paper’s view and the mayor cartoon criticizes through exaggeration. Accept any two distinct park checks, including the rule and independent reporting. Accept any supported democratic benefit and problem, such as wider participation but narrower exposure or disguised ads.
+Return 1. Try. A is a news article that informs readers of the vote count. B is an editorial arguing for a new vote. C is an editorial cartoon suggesting votes are being wiped out. Retry. An editorial, arguing to protect the trail. Require kind and purpose each time.
 
-Return 1. A is a news article reporting the tally. B is an editorial pressing for another vote. C is an editorial cartoon suggesting suppression of a vote. The retry is an editorial advocating trail protection. Require kind and purpose each time. Return 2. Tuesday repairs do not establish permanent closure given Wednesday lessons. A league schedule could show remaining games.
+Return 2. Try. The club post reports Tuesday repairs, and the office lists Wednesday lessons. The pool did not close forever. Retry. A league schedule could show games still to play.
 
-Return 3. Rapid forwarding can warn every block but saved routes can misdirect neighbors. Open posts let overlooked residents speak. Ranking by clicks can hide competing arguments. Require reasons for both effects each time.
+Return 3. Try. Fast forwarding can warn every block, but a saved copy can send neighbors down an old route. Retry. Open posting lets overlooked residents speak. Ranking by past clicks can hide opposing arguments. Require a reason for both effects.
 
-Combined. Check both assigned moves twice. (1) The league and riders’ reports inform about play and fares. The editors press for action or celebration. The lock criticizes lost access and the coin suggests a cost barrier. (2) The town closes East, but the league reporter saw play at West. Transit offers children free rides, but the riders’ reporter saw adults pay. Both posts overstate the notices. (3) Sharing could bring players or families to the vote but mislead them about available fields or adult costs. Accept supported alternatives.
+Coverage. A is a news report that divers found a hole. Naming the divers does not verify the damage. A hole alone cannot show a torpedo, a cause or who did it. B argues that officials should stop the sale of dangerous false reports. Accept a supported reading that targets the offending papers.
 
-Coverage. A reports that government divers found a hole. Naming them cannot verify the damage. A hole alone cannot establish cause or support the paper’s charge against a Spanish individual or government agent. B presses officials to prevent sales of dangerous false reports. Accept a supported reading that targets the offending publications. Gillam’s ship appeal may catch attention first and draw sympathy toward hungry Cubans. Accept either focus with support. The museum describes his work. Department officials confirmed receipt of a message but withheld its contents. Removing the marsh headline loses the recovery angle while the survey crew’s nest comparison remains.
+Cartoon and dispatch. The slogan asks readers to remember the ship and pity hungry Cubans. Accept either focus with support. It leaves out that Cubans were fighting for independence and had their own president. Department officials confirmed a message arrived but withheld its contents. Removing the marsh headline loses the recovery angle while the survey crew’s nest comparison remains.
 
 Report group. Accept either decision on each proposal with a reason and a record that could change it. For example, higher fares could price out riders, so oppose them unless rider surveys show otherwise. Favor a shuttle to reach unserved riders unless route maps show existing service.
 
-Site. Both accounts mention the minister. The request is proposed spending. Adaptation credits leave some lines unattributed. Preservation duties might foreground petitions. The heading links the League with opposition but leaves nonsigners unheard. Overthrow evidence cannot count signatures. Accept any relevant independent test with a reason, including meeting notes for recruitment.
+Day 145 repairs. Fair. The groundskeeper saw a closure but not the reason, which dated inspection findings could supply. D. Compare receipts from similar events, or rainfall records kept by someone else. K. The padlock suggests children are shut out. The coin suggests money outweighs voters.
 
-Inquiry. Both histories cite the treasurer’s May 6 speech. Neither establishes firsthand knowledge. The paper inferred a torpedo from reported damage. The court inferred a mine and identified no culprit, so its finding cannot verify the paper’s accusation. Keep the cause unresolved.
+Site. Both accounts mention the minister. The $414.7 million is a request, not approved or spent money. Adaptation credits leave some lines unattributed. Preservation duties might foreground petitions. The heading links the League with opposition but leaves nonsigners unheard. Overthrow evidence cannot count signatures. Accept any relevant independent test with a reason, including meeting notes for recruitment.
+
+Inquiry. Coach and attendance. The coach made the estimate, and the two writers share one count. Well. Both bulletins repeat the mayor, so a laboratory test would add evidence. Both histories cite the treasurer’s May 6 speech. Neither establishes firsthand knowledge. The paper inferred a torpedo from reported damage. The court inferred a mine and identified no culprit, so its finding cannot verify the paper’s accusation. Later studies split between a mine and an accidental fire. Keep the cause unresolved.
 
 Pier. The first headline emphasizes the inspector’s recorded crack. The second stresses the paper’s proposed collision. An independent examiner could look for impact marks and compare earlier inspection records. Accept other grounded tests.
 

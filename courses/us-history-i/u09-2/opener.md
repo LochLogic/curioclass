@@ -7,8 +7,18 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # What would you check next?
 
-Return questions with a scope cue. The three day 1 skills get a brief diagnostic and parallel repair. Give each reader only the needed card. Check every reader’s purpose mark in the first four minutes of Together before pairs or repairs. On 145 use five minutes before copying to check all six live references and date the printouts. Retain a current petition lesson and label any older supporting panels. Read long addresses and credits aloud. Hold day 146 until the full Naval History and Heritage Command overview of the Maine has been read and recorded or the unit requirement has been formally changed. Once cleared, read the inquiry aloud before removing models. Return Nine decisions, Who could speak for whom? and the Source log. Match each choice with its credited folio. The outside check takes two minutes of the first five, leaving three for that group’s first row. Check four rows at desks. Protect seven minutes for comparison and collect numbered work with the exit. Mark the four ticket decisions afterward. A different source may still repeat the same witness.
+Students sort the 1898 news about the Maine, look behind one website on paper and judge four sources for their report. Ask the section question on day 144 and return to it on 146. A different source may still repeat the same witness.
 
-Keep exit cases covered. Count nearly and not yet together. On 145 give the priority D or K group five opening minutes. On 146 give those minutes to the authority group for E. Model for all if more than a third miss that move, otherwise coach the few in that same slot. Reserve independent minutes 1 to 5 for the other group only. Assign each writer one route. Continuing misses use independent minute 18 on 145 or minute 2 on 146.
+**Content notes.** Warn before the Maine deaths on 144, the overthrow of the Hawaiian Kingdom on 145 and accounts of conquest, racism and war deaths in the sets on 146. Let anyone pause, write privately or finish later. Never ask a student to speak for a people. Stop a slur at once and check privately with anyone it hurt. Cubans, Filipinos and Hawaiians in these sources organized, argued and decided. Name them as you would name presidents.
 
-On 147 return slips, numbered sets, continuations and cues in opening minute 1. Use the guide’s Y, E or J prompts and check in writing minutes 1 to 3, continuing cases in 4 and 5 and unfinished judgments in 6 to 10. Other writers develop claims. Offer private writing throughout. For practice only offer “This source helps with ___ because ___.” Put the frame away for each ticket.
+**Papers, what each is for and who keeps it.**
+
+- Day 144. A quick return to news and the three return cards are practice. They stay in the student’s folder and are not scored. The day 144 exit ticket comes back on 145.
+- Day 145. Across the pages stays in the folder and is used again on 146. The day 145 exit ticket comes back on 146.
+- Day 146. Students take the saved menu, leads and Source log from day 143, one credited set and numbered paper. They keep notes together by clipping the numbered paper to the log. You collect the set, log and notes with the exit and return them in the first minute of day 147. Students keep them through the last draft.
+
+**Before day 146.** Hold day 146 until the full Naval History and Heritage Command overview of the Maine has been read and recorded or the unit requirement has been formally changed.
+
+**After a missed exit.** Days 145 and 146 each open with one five-minute repair. Count nearly and not yet together. If more than a third of the class missed the same move, lead everyone. If fewer did, sit with those students while the others work. Anyone who still misses gets one short second try at the start of On your own.
+
+On 145 allow five minutes before copying to check the six web references. Read long addresses and credits aloud. Keep exit cases covered until the ticket. For practice only offer “This source helps with ___ because ___.” Put the frame away for each ticket.

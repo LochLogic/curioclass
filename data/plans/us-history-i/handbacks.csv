@@ -303,8 +303,8 @@ from_day,to_day,what,where,minutes,error,note
 141,142,s09-X141,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
 142,143,s09-X142,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
 143,144,s09-X143,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
-144,145,s09-X144,Warm-up,5,,Return privately. Give the priority D or K contrast and its retry. One assigned group per writer.
-145,146,s09-X145,Warm-up,5,,"Return privately. Error E, authority group traces coach and retries with the shared attendance record. Assign one route per writer."
+144,145,s09-X144,Warm-up,5,,Return privately. Teacher leads the larger of D and K. The other letter reads its cue and does its own prompt in s09-P145-2.
+145,146,s09-X145,Warm-up,5,,"Return privately. Error E traces the coach, then the shared attendance sheet in s09-P146-2."
 146,147,s09-X146,On your own,5,,"Return in opening. Teacher guide to the news file, writing minutes 1 to 3 for one assigned prompt and check, 4 and 5 for continuing errors. Y hall then hands, E estimate then delivery, J pier then ferry. Others develop a claim."
 147,148,s09-X147,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
 148,149,s09-X148,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
@@ -316,6 +316,6 @@ from_day,to_day,what,where,minutes,error,note
 140,141,s09-P140-4,Warm-up,1,,Return the numbered map with the ticket at folder pickup. Check other work at desks.
 142,143,s09-P142-3 s09-P142-4,Warm-up,1,,Return the marked survey in folders with the ticket before reading the cue.
 146,147,s09-P146-5,Warm-up,1,,"Return the numbered log, clipped continuation, credited folio and cue before drafting."
-144,145,s09-X144,On your own,5,,"Alternative group only, minutes 1 to 5. Use the other D or K contrast with s09-P145-2. For continuing misses from either group use s09-P145-7 in minute 18, rainfall for D or coin for K."
-145,146,s09-X145,On your own,5,,"Alternative outside-test group. Bridge and check in minutes 1 and 2, then apply to row one in minutes 3 to 5. Continuing E from either case uses s09-P146-7 in minute 2 instead of further bridge discussion."
+144,145,s09-X144,On your own,3,,"Only those who still missed the repair, minutes 1 to 3, with s09-P145-7 by letter."
+145,146,s09-X145,On your own,3,,"Only those who still missed the repair, minutes 1 to 3, with the well case in s09-P146-7."
 146,147,s09-P146-5,On your own,5,,Writing minutes 6 to 10 only. Finish flagged judgments while other writers develop claims. Keep ten minutes for visuals and twenty for both sections.
