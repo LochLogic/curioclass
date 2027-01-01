@@ -36,4 +36,14 @@ For the day 89 word retry use “The demographic table lists languages spoken by
 
 ## Content notes
 
-Warn before reading about war deaths, exclusion and enslavement. The state could sell people into slavery. Never reenact harm or ask anyone to represent a people or share a loss. Allow a pause or later writing. Stop slurs immediately and check privately with anyone hurt.
+Tell the class that pages name war deaths, exclusion and enslavement. Anyone may pause, pass or write later. Never ask anyone to represent a people, share a loss or tell a family’s immigration or citizenship story. Nobody speaks or writes as an enslaved person, an enslaver or anyone barred from the vote, even in a quick example. Reading Doro’s printed lines aloud is fine. If someone uses a slur or mocks a people, stop it at once, say that it is not used here and go on. Check privately with anyone hurt.
+
+Name who did the excluding. Athenian citizen men made and kept these rules. Show the people they shut out as people. Women ran households, sold goods, served as priestesses and carried out rites the city counted on. Resident foreigners traded, worked on public buildings, joined festivals and paid a yearly tax, with no vote. Athenians held other people in slavery. Enslaved people raised children, did house and farm work and dug silver. Thucydides (7.27) says more than 20,000 escaped during the war. Few of their own words survive, so never invent their thoughts ([Foundation of the Hellenic World](https://www.ime.gr/chronos/05/en/society/soc_clas_intro.html), [National Archaeological Museum, Athens](https://www.namuseum.gr/en/temporary_exhibition/gynaikon-latreies/)).
+
+The gap between the dates leaves some steps uncertain. It does not put the exclusions in doubt. Section 26 of the same Athenian Constitution says Pericles himself proposed that citizens must have citizen parents on both sides. If a student asks whether women, enslaved people or resident foreigners could vote in his time, say no.
+
+Treat praise as a claim. “Equal justice to all alike” is what the speaker says. A woman needed a man to act for her in court, and the law let owners beat the people they enslaved. Testing “private disputes” shows where his claim applies, not that it was true for everyone.
+
+Athens gave us the word democracy, not the first shared government. Councils and assemblies also gave people a voice in ancient Mesopotamia, in precolonial Africa and in the Americas before European conquest ([Princeton University Press](https://press.princeton.edu/ideas/look-to-the-past-to-see-where-our-democracy-is-headed)). These are ancient laws. Never hold them against Greek people today.
+
+Keep for the teacher until day 105. Section 42 also says that the state sold into slavery a man whose appeal over enrollment failed.
