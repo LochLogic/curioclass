@@ -7,9 +7,9 @@ credit: Curio Class
 ---
 # What happened after our decision?
 
-Retrieve the original Class Decision Record and dated evidence, Work 120, pencils, paper and Case 120. Remove names. Keep the Greene summary separate. Compare who could suggest, discuss and decide. Look for a dated observation under comparable conditions. A handoff and a reply answer different questions.
+Retrieve the original Class Decision Record and dated evidence, Work 120, pencils, paper and Case 120. Remove names. Keep the Greene summary separate. Compare who could suggest, discuss and decide. Look for a dated observation under comparable conditions.
 
-Use a notebook copy only with permission. Model with invented pencil collection times. Save the class prediction for independent work. If both records are missing, borrow two partner minutes for a fresh observation. At 45 minutes replace the opening record review in Together instead. Use the desk signs only to compare procedures. Leave earlier results unknown. A missing entry cannot establish refusal. Preserve unresolved concerns and leave contact to staff.
+Use a notebook copy only with permission. Split the model between invented pencil collection times and a made-up class request for a shelf. Show May 4 delivery with a blank reply field. Only delivery is certain. Add the teacher’s May 6 reply, “No.” Only now is refusal documented. Save the class prediction for independent work. If both records are missing, borrow two partner minutes for a fresh observation. At 45 minutes replace the opening record review in Together instead. Use the desk signs only to compare procedures. Leave earlier results unknown. Preserve unresolved concerns and leave contact to staff.
 
 Keep the opening repair and first five work minutes for day 119 needs. While you coach, peers with lost records follow Return to the record. Allow two minutes to describe the fresh observation, date and conditions, two to explain the gaps in comparing today with the baseline and prediction, then one to verify the entry and mark the temporary rule or disagreement. With records, date the entries, underline the rule and distinguish prediction from observation.
 

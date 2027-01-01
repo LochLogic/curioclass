@@ -18,9 +18,9 @@ Action and date ______ independent observation or response and date ______
 
 Unknown ______ evidence still needed ______ revision ______
 
-Greene Student Council constitution, 2022-2023. A draft may come from outside the council. A member introduces it and the council votes by majority.
+Greene Middle School, Student Council constitution, 2022-2023. Curio Class summary, December 25, 2026. Paraphrase only.
 
-Curio Class summary checked December 25, 2026.
+A draft may come from outside the council. A member introduces it and the council votes by majority.
 
 Backup for procedure only · made up. April 2, partners suggested desk signs in writing. After hearing concerns, students chose by ballot to test large labels. April 3, the class set out signs. Never use these events as your class results.
 
