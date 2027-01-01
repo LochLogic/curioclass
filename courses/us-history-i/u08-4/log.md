@@ -15,13 +15,13 @@ Evidence from each record ______
 
 Decision and reason, including why another option fits less well ______
 
-Waiting counts equally. Give only a separate numbered report or request to a teacher or parent. Government students log the earlier choice and outcome without acting again. Only adults use adult contact details outside class. Keep any invented case inside class.
+Waiting counts equally. Give your teacher or parent a separate numbered report or request. Government students log the earlier choice and outcome without acting again. Only adults use adult contact details outside class. Keep any invented case inside class.
 
 {work}
 
-Responsible adult role or no contact ______
+Teacher or parent and delivery route, or no contact ______
 
-Action taken, pending or deferred ______ Date ______
+Record the adult’s delivery date or mark pending until confirmed. If waiting, write deferred. ______
 
 Expected evidence of a result ______
 

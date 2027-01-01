@@ -7,9 +7,9 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Evidence
 
-Summaries
+**1** Addams, public memoir, 1910 (excerpt). “The Consumers' League seems to afford the best method of approach for the protection of girls in department stores”
 
-**1** Addams, memoir for readers, 1910. She favors the Consumers’ League for protecting department store staff. Workers seeking recreation tell her they work late and sometimes sort stock on Sundays.
+**Summary.** Staff reported late hours and Sunday shifts.
 
 **2** Congress to shippers, 1906, section 2. Sending adulterated or misbranded food or drugs across state lines is prohibited. Supreme Court, Johnson, 1911. The labeling ban covered drug identity but missed false treatment claims. Federal history exhibit for visitors. The 1938 replacement covered medical devices.
 
