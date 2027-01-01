@@ -1082,3 +1082,39 @@ s10-E3,Model success guarantees field success.,,,B,"A 8 including dated G once a
 s10-E4,Only rename soaking.,,,F,"Save a functioning phase rule, justify the new interval and explain matched tests. Score implementation, evidence-based revision and explained tests 3/2/2. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
 s10-E5,Stock alone establishes sustainability.,,,E,"Use working linked stock and demand rows, a dated reason for revision and an explained comparison of human and species outcomes. Score implementation, evidence-based revision and explained tests 3/2/2. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
 s10-E6,Only compare fish left.,,,E,"Use linked tests with saved predictions, a justified change and explained matched retests across starts. Score implementation, evidence-based revision and explained tests 2/2/2. Give full points for supported work, half for a correct action alone and zero for unsupported results. Accept equivalents and carry errors once through later work."
+s10-P141-1,Only a larger stock can increase landings.,,,x,Connect a different influence to catch.
+s10-P141-2,It grows by two.,,,x,Show a decline.
+s10-P141-3,The total is 24 units.,,,x,Use the product to support a possible effect.
+s10-P141-4,Track catch alone.,,,E,Test both features together against a baseline for food and injury outcomes.
+s10-P141-5,Every adult grows a new inherited coat.,,,x,Predict a shift across generations.
+s10-P141-6,Show only catch and renewal.,,,E,Connect a human decision to resource change and whale exposure. Flag uncertain links.
+s10-P142-1,The park should be pleasant.,,,x,Give an access measure and interval.
+s10-P142-2,The gain is ten fish.,,,x,Use the initial count as the percentage base.
+s10-P142-3,Metric tons per resident.,,,x,Cancel residents and keep the time unit.
+s10-P142-4,The catch of 27 settles the supply question.,,,E,Distinguish catch from usable supply.
+s10-P142-5,Report 122 metric tons alone.,,,E,"Keep both user groups, units, crossing flow, starting stock and checked gaps."
+s10-P143-1,"Only the spaces matter, so omit pairs from the account.",,,E,Use both counts to identify the binding condition.
+s10-P143-2,Start each season with 72.,,,A,Check the smallest limit and carry each close forward.
+s10-P143-3,Return to 72 for the second season.,,,A,Save linked rows and trace the changed result through later starts.
+s10-P144-1,36 milligrams is the concentration.,,,x,Identify the measure per volume.
+s10-P144-2,The last point must be the outlier.,,,x,Read both coordinates with catch in metric tons.
+s10-P144-3,Keep the start at 47.,,,A,Carry the changed close forward.
+s10-P144-4,A matching simulation proves the cause of recovery.,,,B,Use dated evidence from each series with a limit.
+s10-P144-5,A rising run verifies the rule in nature.,,,B,Keep both versions and explain what the observed direction leaves unresolved.
+s10-P145-1,Equal numbers of individuals guarantee equal variety.,,,D,Compare distinct species names.
+s10-P145-2,Predict fish left alone.,,,E,Pair a human measure with a separate species outcome.
+s10-P145-3,Stocks always rise once harvest ends.,,,C,Contrast closure outcomes and name independent evidence.
+s10-P145-4,The stock alone tells whether the fleet meets all needs.,,,E,"Keep separate comparisons for cap, cost, use and yield with both systems and a conditional loss."
+s10-P146-1,Leaving one area means the species is extinct.,,,x,Show a possible movement of the occupied area.
+s10-P146-2,The move immediately creates a new species.,,,x,Link reproductive success to change over generations.
+s10-P146-3,Unknown causes are all strikes.,,,x,Identify the vessel pathway.
+s10-P146-4,Both catches must be equally diverse.,,,D,For the assigned box distinguish richness or connect trips to costs and contact.
+s10-P146-5,Rename the pooled cell without changing references.,,,F,"Save both formulas with baseline agreement, one independent test, the floor test and a reason."
+s10-P147-1,Both measures improve automatically.,,,x,Identify the gain and loss.
+s10-P147-2,A new heading makes the fixed cell respond.,,,F,Trace the input that can change the result.
+s10-P147-3,Removing the persistent line prevents every contact.,,,x,Identify a remaining exposure interval.
+s10-P147-4,Choose gear because survival outweighs the expense ceiling.,,,G,Screen both limits and weigh survival against time and expense.
+s10-P147-5,The speed run proves what caused the field change.,,,B,Identify the traffic change and qualify the causal claim.
+s10-P148-1,A successful watch simulation proves what happened in that season.,,,B,Hold traffic steady and change the schedule.
+s10-P148-2,The best survival score excuses blocked access.,,,G,Give a traffic control or apply the access veto as assigned.
+s10-P148-3,Rename soaking as all gear losses without changing the calculation.,,,F,Save both rules and relate the four test results to the independent observation.

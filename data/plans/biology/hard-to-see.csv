@@ -138,3 +138,11 @@ day,idea,kind,note
 137,A measured change on one river can support a mechanism without proving a local forecast.,hidden,Separate the source observation from the inference about the trial.
 138,A shared model can show which links remain uncertain.,picture is enough,Trace the supported pathway and mark the disputed prediction separately.
 140,The number of users and the amount each uses can rise together.,hidden,Separate both changes before interpreting the total withdrawal.
+141,A change in trips can change landings even at the same starting stock.,hidden,Hold the starting stock fixed and trace both paths from trips.
+142,Stock at one instant and annual use have different units.,picture is enough,Show the starting label beside both yearly flows.
+143,One season’s closing stock becomes the next starting stock.,moves,Follow a changed quota through three linked rows.
+144,Different renewal mechanisms can give the same direction of change.,hidden,Compare gains above and below the proposed cutoff.
+145,Changing what a trip costs need not change the number of trips.,many tries,Reset between the price and yield trials.
+146,One death total conceals causes that can respond differently to a protection.,hidden,Split the total while keeping the same baseline.
+147,Changing traffic and speed together hides which change affected survival.,many tries,Reset the common baseline before each trial.
+148,A retrieval interval can be absent from a formula despite recorded deaths.,hidden,Line up the old and revised windows with the observer intervals.
