@@ -29,9 +29,9 @@ Survey paraphrased by Curio Class.
 
 | Perspective | Access | Pay | Conditions or unknowns |
 |---|---|---|---|
-| Organizer | ______ | ______ | ______ |
-| Survey | ______ | ______ | ______ |
+| Organizer | {small} | {small} | {small} |
+| Survey | {small} | {small} | {small} |
 
-Judge change across two occupations with a racial or class distinction.
+Judge change across two occupations with a racial or class distinction. Continue in your notebook.
 
-{work}
+{tall}

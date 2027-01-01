@@ -23,7 +23,7 @@ Public domain. US government text only.
 
 **Grade 5 timeline** Adapted from Curio Class, *Dates and scope*, day 132 (CC BY 4.0). National Archives and Sharon Harley, National Park Service.
 
-By 1912, nine western states had passed women’s suffrage laws. In 1916, women’s clubs appealed to Congress for a suffrage amendment.
+By 1912, nine western states had passed women’s suffrage laws. In 1916, Rhode Island’s Union of Colored Women’s Clubs asked Congress for a suffrage amendment.
 
 In 1920, ratification of the 19th Amendment barred governments from denying citizens the vote because of sex. Black women in the South still faced racist exclusion and violence. Barriers persisted into the 1960s as organizers pressed for federal action.
 

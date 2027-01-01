@@ -9,7 +9,7 @@ credit: Curio Class. Historical sources credited in the text and course source l
 
 National Archives, amendment summary. The 19th Amendment protects citizens against sex discrimination in voting. Trace each other decision separately.
 
-**Registration** Library of Virginia, 2020, drawing on Addie Hunton’s investigation. In Hampton in 1920, a registrar questioned Black teacher Caroline Isham at length while white teachers registered quickly. When she protested, he sent her away. National Archives. Discriminatory literacy tests also blocked Black voters. A poll tax required payment to vote.
+**Registration** Library of Virginia, 2020, drawing on Addie Hunton’s investigation. In Hampton in 1920, a registrar questioned Black teacher Caroline Isham at length while white teachers registered quickly. When she protested, he sent her away. She returned days later and registered. National Archives. Discriminatory literacy tests also blocked Black voters. A poll tax required payment to vote.
 
 **Context for registration** National Park Service and Equal Justice Initiative. Disenfranchisement means depriving people of the vote. In Ocoee, Florida, in 1920, white mobs used threats and violence, including lynching, to deter Black citizens from voting.
 

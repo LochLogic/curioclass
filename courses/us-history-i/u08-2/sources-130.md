@@ -7,9 +7,11 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # What could a group do?
 
-**Model only** National Archives history. In 1869 Stanton and Anthony formed the National Woman Suffrage Association and pursued federal change. Its 1876 public declaration protests taxation without representation. Mark the intended recipient on this invented appeal. “Members of Congress, propose an amendment.”
+**Model only** National Archives history. In 1869 Stanton and Anthony formed the National Woman Suffrage Association and pursued federal change. Its 1876 public declaration protests taxation without representation.
 
 Declaration paraphrased by Curio Class.
+
+**Invented appeal** “You meet in Albany to write New York’s laws. Change our voting rule.”
 
 **American Woman Suffrage Association**
 
