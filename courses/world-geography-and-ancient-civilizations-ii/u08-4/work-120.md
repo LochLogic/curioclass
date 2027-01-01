@@ -2,42 +2,42 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 8.4
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
-teacher_note: Use notebook space for extended responses. Keep practice closed during the slip.
+teacher_note: Print on the back of the student page. Desk signs is made up. Use it only when a class or a student at home has no record.
 ---
 # Return to the record
 
-**Missing your correction or feedback?** Answer in your notebook. [[s08-P120-8]]
+**Greene Middle School student council**
 
-Class Decision Record · leave names off.
+Anyone may draft an amendment. A council member must introduce it. The council decides by majority vote.
 
-Date ______ original rule ______ question ______ objection ______
+[[s08-P120-2]]
 
-Prediction ______ baseline and conditions ______
+First · Second · Both
 
-Action and date ______ independent observation or response and date ______
+Rule ________________________________________________________
 
-Unknown ______ evidence still needed ______ revision ______
+______________________________________________________________
 
-Greene Middle School, Student Council constitution, 2022-2023. Curio Class summary, December 25, 2026. Paraphrase only.
+**Athens, the assembly**
 
-A draft may come from outside the council. A member introduces it and the council votes by majority.
+Eligible adult male citizens debated and voted on decisions themselves. Women, enslaved people and foreign residents could not.
 
-Backup for procedure only · made up. April 2, partners suggested desk signs in writing. After hearing concerns, students chose by ballot to test large labels. April 3, the class set out signs. Never use these events as your class results.
+**Desk signs (made up). Only without a record.**
 
-**Lost both records?** With the teacher? Skip the five minutes below. After repair use Together’s dated count and rule or disagreement. Otherwise work in your notebook.
+How could we find seats faster? All 24 students could offer ideas. All voted secretly. Large signs won, 15 to 9.
 
-Minutes 1-2. Describe today's observation, date and conditions.
+Finding seats took four minutes. We expected two with signs. On April 3 it took three.
 
-Minutes 3-4. Explain why two missing comparisons matter.
+One student asked if signs block the board. No reply is written.
 
-Minute 5. Verify notes. Mark replacement rule or disagreement.
+**4.** [[s08-P120-7]]
 
-Next step ______ reason ______ class decision ______ remaining objection ______
+________________________________________________________________________________
 
-Compare voice, discussion and authority with Greene. Test the prediction using dated evidence and justify a next step.
+**Finished? Notebook.** [[s08-P120-6]]
 
-Evidence __________________________
+**Partners.** [[s08-P120-3]]
 
-Reason __________________________
+Greene constitution, 2022-2023, and World History Encyclopedia, in our own words.
