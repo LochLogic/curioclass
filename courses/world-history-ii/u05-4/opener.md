@@ -30,6 +30,8 @@ Each return has five minutes. Above a third (nearly and not yet combined), unit 
 
 Hold E70 closed through the sitting. On 72 allow 60 seconds for folders with E70 and corrections, 45 for motion and jot, 150 to read 30 words during evidence work, 30 to redirect and 15 to confirm. Use the five-minute second comparison for every E70 miss, even with two cards. Prepare Return prompts 70 in ten advance minutes, or copy the assigned line onto E70 for home. Hide checks. Above a third guide all assigned writers, otherwise the largest group. Others work silently. Compare the cue and correction for two minutes, try one line for two and check for one. Other writers use the meeting room or secure prompt. Keep the last seven solo minutes for a second card or changed observation.
 
+At home on 68 to 70, have someone or a device read the dated records aloud, as the class hears them.
+
 At home with an E70 miss, move two recall and three writing minutes to the retry. Allow three for motion, eight for repair, five for E70, thirteen for entries (eight then five) and ten for correction and exit. Otherwise follow the day.
 
 - Sequence. Compare an inverted pair with its dated order. [[s05-P70seq]]
