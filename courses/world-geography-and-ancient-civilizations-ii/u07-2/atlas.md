@@ -28,7 +28,7 @@ body.student{max-width:10in;font-size:12pt;line-height:1.18}
 
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="30" viewBox="0 0 540 30" role="img" aria-label="Map key"><path d="M8 5H40V25H8Z" fill="#e2eff4" stroke="#627377" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="67" y="21" text-anchor="middle" font-family="Arial" font-size="17" fill="#102832">Sea</text><path d="M124 18q8 -11 17 -4t17 -4" fill="none" stroke="#084e70" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/><text x="191" y="21" text-anchor="middle" font-family="Arial" font-size="17" fill="#102832">River</text><path d="M256 21l6 -10 3 5 4 -8 8 13Z" fill="#563323" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M267 13l2 -3 2 3Z" fill="white" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="323" y="21" text-anchor="middle" font-family="Arial" font-size="17" fill="#102832">Mountains</text><path d="M413 5H445V25H413Z" fill="#c6c7a6" stroke="#777759" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="477" y="21" text-anchor="middle" font-family="Arial" font-size="17" fill="#102832">Plain</text></svg>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="550" height="60" viewBox="0 0 550 60" role="img" aria-label="Schematic practice"><path d="M10 15v20h60v-20M250 15v20h180v-20" stroke="#243c49" stroke-width="2" fill="none" /><text x="78" y="34" font-family="Arial" font-size="17">120 km</text><text x="437" y="34" font-family="Arial" font-size="17">segment</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="60" viewBox="0 0 550 60" role="img" aria-label="Schematic practice"><path d="M10 15v20h60v-20M250 15v20h180v-20" stroke="#243c49" stroke-width="2" fill="none" /><text x="78" y="34" font-family="Arial" font-size="17">120 km</text><text x="340" y="23" text-anchor="middle" font-family="Arial" font-size="17">Schematic practice</text></svg>
 
 A 50.7°N 7.1°E • B 47.05°N 10.75°E
 
@@ -52,6 +52,6 @@ Star capital • dot other city • grid 1°
 
 <div class="ask" data-num="2a">[[s07-E2a]]</div><div class="roles"><div class="line" data-num="2a"></div><div class="line"></div><div class="line" data-num="2b"></div><div class="line"></div><div class="line" data-num="2c"></div><div class="line"></div></div><div class="ask" data-num="2d">[[s07-E2d]]</div><div class="columns2"><div class="line" data-num="2d"></div><div class="line" data-num="2e"></div></div><div class="ask" data-num="2f">[[s07-E2f]]</div><div class="line"></div><div class="line"></div><div class="ask" data-num="2g">[[s07-E2g]]</div><div class="line" data-num="2g"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line" data-num="2h"></div><div class="line"></div><div class="line"></div><div class="line"></div>
 
-P/Q • Adapted public-domain Natural Earth.
+Adapted public-domain Natural Earth.
 
 Adapted <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> • <a href="https://doi.org/10.6084/m9.figshare.21789074.v2">Beck et al. (2023)</a> climate • <a href="https://ec.europa.eu/eurostat/cache/interactive-publications/regions/2025/vis/regl-animation/pop_5000m.csv">Eurostat (2025)</a> 2021 population. Eurostat bears no responsibility.

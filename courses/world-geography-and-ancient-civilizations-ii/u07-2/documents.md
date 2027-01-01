@@ -26,15 +26,15 @@ body.student{max-width:10in;font-size:12pt;line-height:1.18}
 .student .foot{font-size:12pt;line-height:1.2}
 </style>
 
-Danube basin plan (ICPDR, 2021) • ≈80 million residents. Water for farms, drinking, energy, shipping.
+Danube basin plan (ICPDR, 2021) • ≈80 million residents. Water → farms, drinking, energy, shipping.
 
-Central Europe’s Danube → sea. Farmable plains. Steep slopes fragment fields. Cold limits crops.
+Central Europe’s Danube → sea. Farmable plains. Steep slopes limit farmland. Cold limits crops.
 
-Lower Rhine freight report (2024) • Navigable channels connect industry with seaports.
+Lower Rhine freight (2024) • Navigable channels connect industry, seaports.
 
 Curio Class summaries.
 
-Migration, infrastructure, policy?
+Population also reflects migration, infrastructure, policy.
 
 <div class="ask" data-num="3">[[s07-E3]]</div><div class="line" data-num="3.1">Latitude → climate → people</div><div class="line"></div><div class="line" data-num="3.2">Relative position</div><div class="line"></div><div class="line" data-num="3.3">Terrain</div><div class="line"></div><div class="line" data-num="3.4">Climate</div><div class="line"></div><div class="line" data-num="3.5">Resources</div><div class="line"></div><div class="line" data-num="3.6">Settlement</div><div class="line"></div><div class="line" data-num="3.7">Size</div><div class="line"></div><div class="line" data-num="3.8">Economy</div><div class="line"></div><div class="line" data-num="3.9">Two details</div><div class="line" data-num="3.10"></div><div class="line" data-num="3.11">Limit</div><div class="line"></div>
 
