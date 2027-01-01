@@ -10,6 +10,6 @@ credit: ours
 
 Name ____________________   Date __________
 
-Invented for practice. In dilute acid, two chips labeled carbonate bubble and a third stays quiet. Nobody checked the third label. Quartz in acid and all water comparisons remain quiet. Recommend a follow-up on the exception justified by what this pattern supports about caves.
+Invented for practice. In dilute acid, two chips labeled carbonate bubble and a third stays quiet. Nobody checked the third label. Quartz in acid and all water comparisons remain quiet. (a) Explain what this pattern supports about how caves form. (b) Say what should happen to the quiet result and recommend a follow-up to help interpret it.
 
 Use your notebook.
