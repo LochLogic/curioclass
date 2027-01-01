@@ -15,7 +15,7 @@ Städel Museum and Museum of American Finance, paraphrased. Sale invented.
 
 Städel Museum and Bluffton University, paraphrased.
 
-**Lenses.** The Dutch cloth merchant Leeuwenhoek made microscopes. Grinding a lens took materials and time. A patron could provide resources for someone’s work.
+**Lenses.** Dutch cloth merchant Leeuwenhoek made microscopes. Their lenses magnified tiny details, making them look larger. Grinding lenses took time and materials a patron could fund.
 
 Oxford History of Science Museum, paraphrased. Funding example hypothetical.
 
