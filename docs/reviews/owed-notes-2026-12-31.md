@@ -404,3 +404,12 @@ Needs these reads leave for other sections:
 - **Chemistry 4.2 owes:** day 45's On your own and its plan need this line: "A repeated miss does the saved line, [[s04-P44-11]] for error B or [[s04-P44-12]] for error C, in the first two minutes instead of the mass comparison. Allow 30 seconds to mark and 90 to check."
 - **Browser check:** chemistry C4S2 (American Chemical Society reaction page).
 - **Browser checks, World History I 10.2:** ctext.org, worldhistory.org, prlib.ru, Harvard's Imperiia page, the UEA Magna Carta Project.
+
+## World History I 10.2, World Geography II day 85 question, Grade 6 math day 74 (2027-01-01, 04:45 MST)
+
+- **World History I 10.2 (days 140 to 142) passed.** Three serious faults found and fixed, and the sensitivity fixes are in. Unit 10's blind key read must cover s10-X140, P142-3, P142-4, P142-5 and P140-4 (wrong answer changed) with the rest. The sheets for P140-3, P140-5, P140-6, P141-3 to P141-6 and P142-6 also changed.
+- **World History I 10.3 owes, d143.md:** replace the first two sentences of line 60 with "For the first five minutes recheck everyone still missing A or D, including nearly writers. Have them mark who can raise an issue and trace who can decide it. Record the distinction." Add "Folded exit 142" to the materials, the print line and Before class. plan.py shows one failure until then.
+- **World Geography II s07-E5** was worded as two questions. It is one now and passed a new blind key read.
+- **Grade 6 math day 74** was read in full again, because 20 percent had changed. Two serious faults fixed (an answer told before its question, a missing cube volume at home).
+- **Lesson for the batch check:** run `plan.py check` on the reading branch before a key read starts. The two-question stem was found only in the batch.
+- **Tally adds:** World History I 10.2: 4 serious in 3 days. Chemistry 4.1: 5 in 3 days.
