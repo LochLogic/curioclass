@@ -7,26 +7,36 @@ credit: ours
 ---
 # What authors emphasize
 
-**Three purposes | original summaries**
-
 **US park education account**  
-A history lesson asks readers to consider lasting effects of the wartime project. Its background follows the emergence of a nuclear age. What might a reader studying technological change notice first?
+A history lesson asks readers to consider lasting effects of the wartime project. Its background follows the emergence of a nuclear age.  
+*National Park Service lesson, paraphrase only.*  
+What question about the people affected would this technological account leave open? Name another record that could help.
 
 **Hiroshima | 2025 peace declaration**  
-The city calls for dialogue to build trust. Read that appeal beside the August sequence. Which danger does a present concern with dialogue make visible?
+The city calls for dialogue to build trust.  
+*Hiroshima city declaration, paraphrase only.*  
+Which danger does a present concern with dialogue make visible?
 
 **International campaign | 2017 peace prize address**  
-The campaign asks governments to support a ban on nuclear weapons. Consider how a goal of prevention affects the meaning given to the bombings.
+The campaign asks governments to support a ban on nuclear weapons.  
+*International Campaign to Abolish Nuclear Weapons, policy appeal. Copyright, paraphrase only.*
+
+**August check | 1945**  
+On August 8 the Soviet government announced war with Japan effective August 9.  
+*Soviet declaration, English text. Paraphrase only.*  
+Soviet forces invaded Manchuria on August 9 in East Asia. Japan’s emperor broadcast acceptance of surrender terms on August 15.  
+*Bradley Hart, National WWII Museum (2025). Paraphrase only.*
 
 **Context**  
-Nihon Hidankyo received the 2024 Nobel Peace Prize for work that included sharing survivors’ testimony. The organization described this effort at a 2025 international meeting.
+Nihon Hidankyo received the 2024 Nobel Peace Prize for work that included sharing survivors’ testimony.  
+*Nihon Hidankyo, 2025 international meeting statement. Paraphrase only.*
 
-Earlier disagreement over Poland preceded the bombings. US officials also considered how exclusive nuclear power could affect dealings with Soviet leaders. A source can emphasize a later danger without proving why officials acted in 1945.
+Disagreement over Poland preceded the bombings. US officials also considered how exclusive nuclear power could affect dealings with Soviet leaders.  
+*US State Department histories of Potsdam and atomic diplomacy, paraphrases only.*  
+A source can emphasize a later danger without proving why officials acted in 1945.
 
 |Speaker|Current concern|Emphasis|Independent test|
 |---|---|---|---|
 |US account|____|____|____|
 |City|____|____|____|
 |Campaign|____|____|____|
-
-Compare the three interpretations. Where would you need another voice?
