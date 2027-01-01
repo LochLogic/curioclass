@@ -30,7 +30,7 @@ credit: Curio Class with Natural Earth coastlines
 
 <div style="break-before:page"></div>
 
-**4** Test P3 through 1928. Refute with dated aggression, two failures and changed response.
+**4** Test display through 1928 (P3). Refute with dated aggression, two failures, changed response.
 
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:62px"></span><span style="border:1px solid #555;box-sizing:border-box;height:62px"></span><span style="border:1px solid #555;box-sizing:border-box;height:62px"></span><span style="border:1px solid #555;box-sizing:border-box;height:62px"></span></div>
 
