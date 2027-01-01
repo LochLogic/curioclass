@@ -28,3 +28,7 @@ day,idea,kind,note
 27,Finding one input across two intervals,hidden,One input unit need not be one grid interval.
 28,Distinguishing speed from distance traveled,hidden,A taller mark may come from a longer trip.
 29,Keeping measurements paired while exchanging coordinates,moves,Coordinates reverse while the measurements stay paired.
+30,A proposed rule can match just one row,hidden,A matching first pair can hide a wrong equation.
+31,Distinguishing the total used from the work accomplished,hidden,A water total cannot tell us what was cleaned.
+32,Distinguishing similar evidence across several representations,hidden,Similar-looking records can require different decisions.
+33,A steady change can coexist with a nonzero starting total,hidden,A correct rule for change may fail for the total amount.

@@ -11,11 +11,11 @@ Nutmeg connections, 1600s. Schematic, many stops omitted.
 
 Banda → Asian shipping network → Amsterdam ↔ Baltic ports
 
-**A photographer looks back.** In a 2024 interview Muhammad Fadli discusses the history behind his photographs. He and Fatris MF visited Banda repeatedly to document stories there. Whose experience would you seek beyond a photographer’s account?
+**A photographer looks back.** In a 2024 interview Muhammad Fadli discusses the history behind his photographs. He and Fatris MF gathered stories there and in Banda Eli, where descendants of people who left because of the 1621 conquest live today. Whose experience would you seek beyond a photographer’s account?
 
 Inside Indonesia and the Banda Journal project, paraphrased.
 
-**A trading city.** Merchants moving north brought skills and business ties. Amsterdam connected Baltic shipping with distant markets. Dutch shipyards built vessels for carrying cargo. Imagine a merchant placing a larger shipyard order after raising funds from several owners. A share gave part ownership. The company could use pooled funds to equip ships before anything sold. A loan instead required repayment.
+**A trading city.** Merchants moving north brought skills and business ties. Amsterdam linked Baltic shipping with distant markets. In 1602 the Dutch Republic granted the Dutch East India Company exclusive Dutch trading rights in parts of Asia. Investors bought shares in it. Their pooled funds could equip ships before sales. Imagine several owners financing a merchant’s larger order at a Dutch shipyard.
 
 Some Protestant merchants gained wealth outside the hereditary nobility. Catholic, Jewish and Mennonite communities also lived in the republic.
 

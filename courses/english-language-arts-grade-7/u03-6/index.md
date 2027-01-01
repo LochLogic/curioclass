@@ -7,19 +7,10 @@ credit: ours
 ---
 # Folder index
 
-Keep this index with your folder as you save each piece. Open the saved versions without changing them.
+Use this list to find your saved work. Leave the guide blank. Open records without changing them.
 
-Research question and three leaves  
-_________________________________________________
-
-Original draft and feedback  
-_________________________________________________
-
-Revised copy and publication history  
-_________________________________________________
-
-Revised discussion record  
-_________________________________________________
-
-Talk record  
-_________________________________________________
+- Research question and three leaves
+- Original draft and feedback
+- Revised copy and publication history
+- Revised discussion record
+- Talk record location on the group log
