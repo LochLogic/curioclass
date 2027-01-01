@@ -9,7 +9,7 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Paper-strip lengths measured by ruler in centimeters. The outer span includes both tails. The inner bracket measures just the middle half.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. The outer span includes both tails. The inner bracket measures just the middle half. Its width is the interquartile range.
 
 **Start on scrap.** Mark extremes 10 and 24 and quartiles 13 and 21. Trace both widths. Copy both brackets with every mark shifted up 20, then 30, then 40 from the original. On each copy extend the right end by 3. Record both widths before and after. Check that the two tails and middle add to the full width.
 

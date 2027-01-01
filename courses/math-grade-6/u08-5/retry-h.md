@@ -9,7 +9,7 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Use number-line units. A balance mark locates a center. An arrow from it shows distance.
+Invented for practice. Use number-line units. A balance mark locates a center, the mean. An arrow from it shows distance. Mean absolute deviation averages those distances.
 
 **Start on scrap.** Mark 18 between 14 and 22. Sort “balances at 18” and “4 from the balance point” under location or distance. Trace both arrows. Use endpoints 31 and 37, 42 and 52, 53 and 67. For each, write and sort two similar statements and mark the point and both arrows. Fold to check that the arrows match.
 

@@ -9,9 +9,9 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. One square has a fixed edge count. A number alone need not vary.
+Invented for practice. One square has a fixed edge count. A number alone need not vary. A statistical question expects answers that vary.
 
-**Start on scrap.** Draw a square and a pentagon. Predict edge counts for one fixed square and for assorted shapes. Try a triangle with a pentagon, a square with an octagon and a pentagon with an octagon. For each pair list possible answers for the first shape alone and for either shape. Count around each outline to check.
+**Start on scrap.** Draw a square and a pentagon. Predict edge counts for one fixed square and for assorted shapes. Try a triangle with a pentagon, a square with an octagon and a pentagon with an octagon. For each pair list possible answers for the first shape alone and for either shape. Count around each outline to check. Mark which count fits a statistical question.
 
 **First change.** Switch to folded shapes with four and five edges. Use your letter on the student page. Stop at “Then.”
 

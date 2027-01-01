@@ -9,7 +9,7 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Paper-strip lengths measured by ruler in centimeters. Opposite dots can move outward without shifting the balance point. Compare their distance strips.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. Opposite dots can move outward without shifting the balance point. Compare their distance strips. Longer distances mean more spread.
 
 **Start on scrap.** Start with two dots at 20 and show their distances. Mark pairs 31 and 39, 32 and 38, 34 and 36. For each record the mean and both distances. Draw and compare strips from the mean. Check that twice the mean gives the sum and that the strips match within a pair.
 
