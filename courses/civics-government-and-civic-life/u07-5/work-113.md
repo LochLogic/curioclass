@@ -13,9 +13,9 @@ Turnout. Of 90 eligible voters, 54 voted. Mark the base.
 
 Compare street lighting with a reservable tennis court. Can another person use it too? Can users be excluded?
 
-Keep Record 11 folded inside. Fold the right ends of the model drawings back at the dotted line. Trace the left graph first. Unfold for the right graph. Cover the next model until its turn.
+Keep Record 11 closed. Cover smoke. Fold at dots. Trace left, then reveal right. Repeat for smoke.
 
-Vaccination · private at left, outside benefit added at right.
+Vaccination · outside benefit
 
      9 |                       :    9 |
      8 |                       :    8 |
@@ -29,7 +29,7 @@ Vaccination · private at left, outside benefit added at right.
      0 | S     D               :    0 | S     D     +
          0  1  2  3  4  5  6   :        0  1  2  3  4  5  6
 
-Factory smoke · private at left, outside cost added at right.
+Factory smoke · outside cost
 
      9 |                       :    9 |                +
      8 | D                     :    8 | D           +
@@ -45,7 +45,7 @@ Factory smoke · private at left, outside cost added at right.
 
 One more unit affects ___.
 
-Guided. A music lesson benefits listeners outside. Add a benefit curve two units above demand. Mark what stays fixed.
+Music lessons benefit outside listeners. Add a benefit curve two units above demand. Mark what stays fixed.
 
     12 |
     11 |
