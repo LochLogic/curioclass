@@ -652,7 +652,7 @@ s05-E10,Only elected people serve.,,,J,"public importance and three correctly pl
 s05-E11,Trustees must follow the majority.,,,G,"both approaches, reason for fit, rights protection applied to P, ideal linked to N, supported risk judgment using context and one explicit evidentiary limit."
 s05-E11,Unpopularity proves courage.,,,P,"both approaches, reason for fit, rights protection applied to P, ideal linked to N, supported risk judgment using context and one explicit evidentiary limit."
 s05-P76-1,Only voters pay the rental tax.,,,S,connect tax liability to ownership of the occupied rental and federal voting ineligibility to lack of citizenship.
-s05-P76-2,An unpaid helper cannot influence policy.,,,C,both purposes and a limit on authority.
+s05-P76-2,The request ends the volunteer’s civic role.,,,C,"Explain civic help through translation and political advocacy through the request, link both to access to care and distinguish influence from the officials’ decision."
 s05-P76-3,Every entry must win.,,,D,test Oak and Pine against the published permit rule and judge equal application.
 s05-P76-4,Everything is back.,,,M,a result still unverified by the order.
 s05-P76-5,"Even after the parent naturalizes, only US birth counts.",,,H,link October to the parent becoming a citizen after the child already met the residence and custody requirements.
@@ -950,7 +950,7 @@ s05-P76-32,Different times prove unfairness.,,,D,distinguish equal standards fro
 s05-P76-33,A critic cannot help.,,,E,link counts to a useful decision despite disagreement.
 s05-P76-34,A vote cancels petition rights.,,,K,name petition rights despite majority preference.
 s05-P76-35,Only the city matters.,,,R,identify one affected worker and a plausible effect.
-s05-P76-36,The title proves merit.,,,F,relate disclosure to scrutiny.
+s05-P76-36,Chairing the meeting proves accountability because the chief is in charge.,,,F,Choose publication and describe a specific check the record permits. Accept other supported checks.
 s05-P76-37,All trustees must follow voters.,,,G,identify delegate by voter direction.
 s05-P76-38,Both reports prove the effects.,,,L,identify the interest of each group and give a relevant comparison for each report. Accept equivalent supported tests.
 s05-P76-38,Only riders matter.,,,R,identify the interest of each group and give a relevant comparison for each report. Accept equivalent supported tests.
@@ -1173,3 +1173,21 @@ s07-P111-4,Everyone involved can enact a law.,,,F,Members vote on dues. Resident
 s07-P111-5,All four processes give participants the same authority.,,,F,Member voting authorizes group dues. A petition gives residents agenda access while council decides. A referendum lets voters decide the measure. Inquiry gathers evidence without enacting law. Credit reasoned judgments about fit.
 s07-P111-6,All governments can decide everything equally.,,,R,"For example, the council knows local access needs and may decide hours after a petition. Washington II.1 supports state laws subject to voter powers. Congress can regulate interstate commerce under Article I. Local speed cannot displace retained rights. Squaxin Island cooperation supports coordination without giving the town tribal authority. Accept any supported choice with a reasoned reply."
 s07-P111-7,No change in aim ever matters.,,,F,"For example, rotation can share turns fairly but may fail to match performers to roles. Credit a new goal linked to the method."
+s05-P76-40,Noncitizens never pay town taxes.,,,S,Use the time at the dock for tax and citizenship for federal voting.
+s05-P76-41,Delivering meals makes the whole effort private.,,,C,Link civic relief and political advocacy to a shared goal and separate influence from the council vote.
+s05-P76-42,Equal treatment means both must win a grant.,,,D,Contrast the shared requirement with the extra demand.
+s05-P76-43,The directive proves all tests happened.,,,M,Identify evidence covering every school and distinguish the order from results.
+s05-P76-44,Birth abroad prevents automatic acquisition.,,,H,Identify May and the qualifying change in residence and custody.
+s05-P76-45,Trustees must follow the majority.,,,G,Connect the delegate view to following constituents over personal judgment.
+s05-P76-46,Only a citizen may enlist.,,,T,Identify conditional eligibility and the missing test result.
+s05-P76-47,The March score granted citizenship.,,,A,Distinguish the score and approval from the required oath.
+s05-P76-48,Only voters have protected speech.,,,B,Distinguish the resident’s speech protection from federal voting eligibility.
+s05-P76-49,Working together requires first agreeing to close.,,,E,Link joint evidence gathering to the decision while preserving disagreement.
+s05-P76-50,An award proves the mayor acts responsibly.,,,F,Choose disclosure over the award and describe a specific comparison.
+s05-P76-51,Citizenship makes age irrelevant.,,,I,Apply the minimum age of 25 at the oath and identify the delay.
+s05-P76-52,Only elected leaders do public work.,,,J,Connect the volunteers’ counts to a public use without election.
+s05-P76-53,The majority can cancel the right.,,,K,Apply the petition protection despite majority pressure.
+s05-P76-54,"The coach saw improvement, so the claim is proven.",,,L,Use attendance evidence and specify comparable conditions.
+s05-P76-55,Both requests compel participation.,,,O,Distinguish voluntary petitioning from the duty to respond to a summons.
+s05-P76-56,Disapproval alone proves courage.,,,P,Link a protected principle to a specific political risk.
+s05-P76-57,Only the city’s savings matter.,,,R,Connect an affected group’s interest to a decision about the stop.

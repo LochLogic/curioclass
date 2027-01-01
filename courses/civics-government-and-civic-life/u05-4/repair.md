@@ -29,7 +29,7 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 
 **1** Only voters pay. → Check the tax rule. A tax covers all stallholders. Does a noncitizen vendor renting a stall owe it? Why?
 
-**7** All noncitizens are barred. → Check the legal conditions. Can a recruiter reject every permanent resident solely for lacking citizenship? Explain the general rule.
+**7** All noncitizens are barred. → Check the legal conditions. Can a US military recruiter rule out every lawful permanent resident for enlistment solely for lacking citizenship? Explain the general rule and what else must be checked.
 
 **2** One activity, one purpose. → Purposes may overlap. A rescue group asks lawmakers for shelter funds while caring for animals. Which purposes coexist?
 
@@ -38,7 +38,7 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 **Market, everyone** Reports prove effects. → Seek comparable records. A board cuts market days. Vendors report lost customers and buyers report shorter waits. What records would test both views? Who can change the schedule?
 
 
-Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap. No gap left? Answer a new row. Then check.
+Use your original question and two details to correct or qualify your answer. Flag gaps. What could change your judgment? Last three minutes, do assigned leaflet parts or number and correct the next gap. Otherwise answer your next assigned row. Open only that check afterward.
 
 ## Find your next move • B
 
@@ -57,7 +57,7 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 
 **24** Only officials count. → Consider affected people. A city moves a dock. Whose work might change and how?
 
-**17** Rank proves merit. → Check conduct. A chief publishes spending details. Which action supports accountability, and how does it help others check the chief’s conduct?
+**17** Rank proves merit. → Check conduct. A chief publishes an itemized spending record and chairs a staff meeting. Which action provides stronger evidence of accountability? Describe one specific check residents could make using that evidence.
 
 **6** Trustees obey polls. → Trustees weigh reasons. A member follows voters despite personal doubts. Which view fits and why?
 
@@ -66,4 +66,4 @@ Invented for practice. Compare the two claims in your row. Answer on numbered pa
 **23** Opposition proves courage. → Seek principle and risk. Use the chair case above.
 
 
-Correct or qualify your first answer. Test it against two details. Flag other gaps. What could change your judgment? Last three minutes, do assigned leaflet parts first. Otherwise number and correct the next gap. No gap left? Answer a new row. Then check.
+Use your original question and two details to correct or qualify your answer. Flag gaps. What could change your judgment? Last three minutes, do assigned leaflet parts or number and correct the next gap. Otherwise answer your next assigned row. Open only that check afterward.

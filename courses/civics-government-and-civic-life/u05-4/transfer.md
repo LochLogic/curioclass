@@ -30,11 +30,11 @@ Folder number __________ • Invented for practice. Answer only your number on n
 
 **7** An enlistment letter confirms lawful permanent residence and requests a fitness exam. Explain whether the letter shows possible eligibility or final acceptance, citing any missing proof.
 
-**2** A volunteer translates at a city clinic while asking officials for evening care. How far can this service and advocacy change clinic hours? Give a reason.
+**2** A volunteer translates at a city clinic while asking officials for evening care. Explain the volunteer’s role, including each action’s purpose, how the purposes overlap and who can influence or decide clinic hours.
 
 **19** Unpaid volunteers catalog state fossils. What makes that public service even without election?
 
-Note what to check next. Try a rival explanation or a different outcome. Name evidence that would distinguish the two. Revise your reason. At minute six open your folded parts. If you have none, turn over and answer a new row on numbered paper. Check at minute nine.
+Note your next step. Test a rival view against evidence and revise. At minute six do your folded parts, one minute each, or answer your new repair row on numbered paper. Until minute nine, change one transfer fact. Would your conclusion change? Cite the deciding evidence. Then check.
 
 ## Try one new record • B
 
@@ -58,4 +58,4 @@ Folder number __________ • Invented for practice. Answer only your number on n
 
 **23** A councilor loses applause for changing a logo. Does that establish courage? Explain what evidence matters.
 
-Note what to check next. Try a rival explanation or a different outcome. Name evidence that would distinguish the two. Revise your reason. At minute six open your folded parts. If you have none, turn over and answer a new row on numbered paper. Check at minute nine.
+Note your next step. Test a rival view against evidence and revise. At minute six do your folded parts, one minute each, or answer your new repair row on numbered paper. Until minute nine, change one transfer fact. Would your conclusion change? Cite the deciding evidence. Then check.
