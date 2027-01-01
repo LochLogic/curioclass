@@ -12,6 +12,13 @@ Invented for practice. Reveal only completed trials. West and east need 10 and 1
 
 Fleet baseline gives 18 caught, 12 trips, 84 credits, 40 left and Q alone. At cap 15, ten trips cost 70, leaving 43 and three unmet. Both persist. A price of five changes expense to 60 alone. Lower use gives 13.5 caught, nine trips, 63 credits and 44.5 left. Better yield gives six trips at 42 credits and 40 left. Both species persist in either trial. Closure gives 55 and 59 with fixed gain, 48 and 58 with conditional gain.
 
+## Day 141 check
+
+Show after the eight minutes alone.
+
+- Second pond. 17 × 7 = 119 units, 35 more than 84. Less shallow habitat may remain if water is not replaced.
+- Evidence gaps. The Cod record shows catch removed. The Cause table counts entanglement deaths, which suggests rope contact but does not place it within a trip. Neither counts trips or fish joining the stock. Trip logs or surveys of young fish could fill a gap.
+
 ## Day 142 checks
 
 Display each check separately after attempts.

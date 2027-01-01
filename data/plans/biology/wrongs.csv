@@ -1130,6 +1130,7 @@ s10-P142-8,The percentage still uses 50 after the removal.,,,x,Use the stock pre
 s10-P142-9,The annual total is one metric ton per year.,,,x,Convert the monthly flow using twelve months per year.
 s10-P143-6,Ten spaces fill because another pair entered.,,,x,Compare the number seeking spaces with the fixed nine-space limit.
 s10-P144-7,Restart at 38.,,,A,Follow the preceding close to the next start.
+s10-P141-7,The Cod record counts fishing trips.,,,x,Read each column heading before matching it to a label.
 s10-P146-6,Keep the pool and subtract both causes too.,,,x,Identify the pool and a separately subtracted cause already included in it.
 s10-P146-7,The fish count tells us everything we need.,,,E,Link more trips to a human cost and possible whale exposure.
 s10-P146-8,Keep the first cut when reducing the second cause.,,,x,"Change the other cause alone, calculate both outputs and compare with the chosen trial. Accept consistent alternatives."
