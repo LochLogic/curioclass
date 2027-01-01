@@ -11,12 +11,16 @@ days: 106
 ---
 
 <!-- Count and record the scene only. Keep production notes off the student copy. Release only for 106.1. Play the audio and film twice each with the printed scene in view.
-Record every word unchanged. The narrator pauses for two seconds after "Women could not" and slows "Put these together". Gallery murmur falls to silence before the final exchange. Make a 45-second film using the same narrated words: open on a tight, cool, narrowly lit close-up of the label with its lettering in focus; then move the camera back and up, the light warming, to a wide, warm shot of the whole model with both siblings beside it. Keep lettering readable without relying on color alone. No historical reenactment occurs.
+Record every word unchanged. The narrator pauses for two seconds after "Women could not" and slows "Put these together". Gallery murmur falls to silence before the final exchange. Make a 45-second film using the same narrated words: open straight on, at the height of the label, on a tight, cool, narrowly lit close-up of the label with its lettering in focus; then move the camera back and up, the light warming, to a wide, warm shot of the whole model with both siblings beside it. Keep lettering readable without relying on color alone. No historical reenactment occurs.
 -->
+
+<!-- reading-text:start -->
 
 # Beside the Model
 
 Niko stopped beside the museum model of the Athenian assembly. His sister read the label. "Male citizens could vote here. Women could not." He had been admiring the tiny raised hands. Now he noticed the space beyond the meeting. He slid the label closer to the model. "Put these together," he said. His sister stayed beside him.
+
+<!-- reading-text:end -->
 
 ## Sources and rights
 
