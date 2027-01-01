@@ -7,7 +7,7 @@ credit: ours
 ---
 # What made international promises hard to enforce?
 
-Allow four minutes to revise freight and retain both drafts. Cover later dates. Hold the sitting until English appeal reproduction clearance. Never substitute a summary.
+Allow four minutes to revise freight and retain both drafts. Cover later dates. Never substitute a summary for P5.
 
 Ask who made each source, when and why. Revise a supporting question after reading. Label invented cases as made up. Offer private writing, large print, neutral reading and a scribe. Anyone may pass in public. No personal disclosures, reenactments or graphic detail. Use records to answer denial.
 

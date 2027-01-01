@@ -9,7 +9,7 @@ credit: ours
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-Hold until appeal clearance. Mark the record component by component. Count common errors once across tasks. Accept supported alternatives.
+P5 prints Amharic, French and English. Score from the English. Expect no reading of Amharic or French. Mark the record component by component. Count common errors once across tasks. Accept supported alternatives.
 
 **1a** Require dated causal links from 1905 through war, both 1917 changes of government and civil war. Accept the first 1917 revolution for the abdication without a calendar day.
 
