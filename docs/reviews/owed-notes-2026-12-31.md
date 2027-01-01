@@ -94,7 +94,7 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **Day 73 Warm-up, add:** "Pass back E72 in folders with its one-line correction."
 - **Day 73 On your own, add to the five guided minutes:** "Use the matching E72 retry."
 - **Soft:** no day 71 cue uses the P4 map.
-- **Browser check:** Hansard, September 28, 1938, refused the reader (403).
+- **Browser check done by the lead:** Hansard, September 28, 1938, opens in a browser. It sets out three alternatives and says a war there could become a general conflagration, which supports the line on exit ticket 70.
 
 ## Math 7 2.4 read (days 26 to 29), owed to section 2.5
 
@@ -102,3 +102,4 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **d030 at 40:** replace "spend the first two minutes exchanging headings, then plot" with "keep all five repair minutes, then plot".
 - **d030 materials:** "returned work" becomes "returned Graph 29". Then set that row's `used_days` in materials.csv to `29 30`.
 - **Soft:** day 22's error cue shows exit ticket 29's rates (8 and 1/8).
+- **Sources opened by the lead:** the four base lesson pages (lessons 10 to 13) open, and each states Creative Commons Attribution 4.0.
