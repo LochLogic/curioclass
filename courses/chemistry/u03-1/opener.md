@@ -12,6 +12,20 @@ Send the family note on day 32. Place the day 31 front retry and both drawings i
 
 Cover the lower insets until retrieval. Like regions repel. Opposite regions attract. Most mantle rock is solid. A water molecule has no net charge. Unequal sharing and its bent shape leave a slightly negative oxygen side and slightly positive hydrogen ends. Covalent bonds hold each molecule together. A hydrogen bond can link one hydrogen end to another molecule's oxygen side.
 
-On day 33 give the first ten minutes to conserved particles and energy arrows. Use the next ten to arrange the precut rock cards. Show water gaining energy to evaporate and releasing energy as it condenses. Gravity brings rain down. Follow breakdown, movement, settling, burial, compaction and cementation. If more than a third need a link, rebuild together. Otherwise meet that group while others find a missing return or binding step.
+On day 33 first give five minutes to one private return. Trace dispersed marks or check the proposed source and test. Students missing both this and the lake route still take the full next ten minutes on water and ten on rock. At 45 minutes begin water work in Warm-up with the returned cue. Give the first independent minute to the transfer instead. If more than a third need a link, counting nearly and not yet together, rebuild together. Otherwise meet that group while others check a missing return or binding step.
 
-Read the grid aloud. Model a level view at the bottom of the curved water surface. Give five writers one row each before individual choices. Check six grids before issuing equipment. Use records whenever approval is missing. Print and say “Invented for practice” for constructed cases. Close notes and uncover only the assigned panel at each exit.
+Model a level view at the bottom of the curved surface. Read the limits aloud. Five writers propose rows in parallel and the first combines them during the control scan. Start personal planning with separate pair and plate checks before uncovering the individual constraints. Check six grids before issuing equipment. Use records without approval. Print and say “Invented for practice” for constructed cases. Close notes and uncover only the assigned panel at each exit.
+
+## Private follow-up
+
+Flag persistent letters privately. At cleanup students copy the matching dates and short cues from Cycle folder insert into their notebooks. On day 34 use one priority retry at opening. For airflow check equal starting water in matching containers or fresh starts. Check a secondary plan mark in Share or during the first two copying minutes if short. If the grain retry fails, flag the day 35 grain cue in the notebook.
+
+Use the indicated drawing for the second attempt. Replace its generic arrow or label with the specific one below. Keep one priority per student per day, using written feedback for other needs. Check the mark against the indicated evidence before closing the drawing, even without Share.
+
+| Need | Time within the receiving task | Look for |
+|---|---|---|
+| B | Day 35, last two minutes of independent cycle extension | The grain caught in the tray could be buried, compacted and cemented. |
+| E | Day 36, first minute of recording the covered cup starts during independent transfer | Show the salt still present as solid or dispersed in water. Keep the prediction separate from the observation. |
+| C | Day 37, last minute of the five-minute independent comparison | A hydrogen end faces a neighboring oxygen side in the open ice arrangement. |
+| D | Day 38, first minute of the three independent plate minutes | Mostly solid mantle above the sinking plate can melt locally. |
+| A | Day 39, three-minute missed-link review in Warm-up | Follow an intact group through evaporation with energy gain, condensation with energy release and rain returning by gravity. |

@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-Read the limits together. Use only approved plans with splash goggles, apron, suitable gloves and closed shoes. Stop for leaks, fragments or splashes. No glass, heating, tasting or crushing. The teacher handles stock vinegar, waste and freezing.
+Use records unless an adult checks facilities, working eyewash, materials and a successful freezer pilot and approves the plan. Wear splash goggles, nonlatex aprons, suitable nitrile gloves and closed shoes. Stop for leaks, fragments or splashes. No glass, heating, flame, tasting, crushing or raising dust. Keep vinegar away from cleaners. Only the adult handles stock vinegar, waste and freezing. Collect materials, dry surfaces and wash hands.
 
 | Decision | Proposed observation or safeguard |
 |---|---|
@@ -26,7 +26,9 @@ mL     40 |\   /
        20 |
 ~~~
 
-| My choices | Physical | Chemical |
+Open these columns only at the signal. Invented for practice. Grains pass the last distance mark. Bubbles overlap and cannot be counted. Justify each choice in your notebook.
+
+| My choices | Soil moisture | Water or vinegar for each rock |
 |---|---|---|
 | Change | ________ | ________ |
 | Controls | ________ | ________ |
