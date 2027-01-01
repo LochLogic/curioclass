@@ -7,13 +7,13 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Return 1
 
-Invented. Model. Reporting attributes information to a record. Sort by purpose.
+Invented. Use the school models. Name each kind and explain its purpose.
 
 A. Minutes list six votes.
 B. Our editors demand a new vote.
-C. A giant eraser wipes away a ballot.
+C. A sketch shows a giant eraser wiping away a ballot.
 
-Retry. The editors ask readers to protect a trail. What job is the piece doing?
+Retry. “We editors urge you to protect the trail.” What kind of piece is this? What is its purpose?
 
 **Combined task, invented.** Neighbors share each linked post before a vote. Use the school models. Answer your two numbers in phrases.
 

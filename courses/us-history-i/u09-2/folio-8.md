@@ -15,7 +15,7 @@ US lenders ↔ Nicaragua, north of Panama
 
 1. Taft’s message [taft] • In December 1912 Taft presented financing as a way to help Central American states and advance US interests. He also defended sending forces to Nicaragua during upheaval. Examine what his report to Congress tries to justify.
 
-2. Nicaraguan minister [ni] • On November 7, 1911, the minister described legislative approval of a loan. Lenders nominated the collector, the US secretary of state approved and Nicaragua appointed. Trace the points where officials could withhold cooperation.
+2. Nicaraguan minister [ni] • On November 7, 1911, the minister reported approval of the loan contract. Under its terms, lenders would nominate the collector, the US secretary of state would approve the nominee and Nicaragua would make the appointment. Trace the points where officials could withhold cooperation.
 
 3. Managua objections [nopp] • In February 1912 a US diplomat relayed local business complaints about delayed currency reform and pledged revenues. Nicaragua’s president warned about bankruptcy. Business leaders said the government had surrendered customs receipts without receiving any loan money.
 

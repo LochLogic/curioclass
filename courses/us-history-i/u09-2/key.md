@@ -12,19 +12,23 @@ Opening. The garden club promotes the exchange. Check class rosters. Sharing can
 
 Day 1. Check only the assigned return. Reporting informs, an editorial presses the paper’s view and the mayor cartoon criticizes through exaggeration. Accept any two distinct park checks, including the rule and independent reporting. Accept any supported democratic benefit and problem, such as wider participation but narrower exposure or disguised ads.
 
-Return 1. The tally informs, the editors press for a vote and the eraser suggests suppressed votes. Retry advocates protection. Return 2. Tuesday repairs do not establish permanent closure given Wednesday lessons. A league schedule could show remaining games.
+Return 1. A is a news article reporting the tally. B is an editorial pressing for another vote. C is an editorial cartoon suggesting suppression of a vote. The retry is an editorial advocating trail protection. Require kind and purpose each time. Return 2. Tuesday repairs do not establish permanent closure given Wednesday lessons. A league schedule could show remaining games.
 
 Return 3. Rapid forwarding can warn every block but saved routes can misdirect neighbors. Open posts let overlooked residents speak. Ranking by clicks can hide competing arguments. Require reasons for both effects each time.
 
 Combined. Check both assigned moves twice. (1) The league and riders’ reports inform about play and fares. The editors press for action or celebration. The lock criticizes lost access and the coin suggests a cost barrier. (2) The town closes East, but the league reporter saw play at West. Transit offers children free rides, but the riders’ reporter saw adults pay. Both posts overstate the notices. (3) Sharing could bring players or families to the vote but mislead them about available fields or adult costs. Accept supported alternatives.
 
-Coverage. A reports that government divers found a hole. Naming them cannot verify the damage. A hole alone cannot establish cause or support the paper’s charge against a Spanish individual or government agent. B presses officials to stop sales. Gillam’s ship appeal may catch attention first and draw sympathy toward hungry Cubans. Accept either focus with support. The museum describes his work. Department officials confirmed receipt of a message but withheld its contents. Removing the marsh headline loses the recovery angle while the survey crew’s nest comparison remains.
+Coverage. A reports that government divers found a hole. Naming them cannot verify the damage. A hole alone cannot establish cause or support the paper’s charge against a Spanish individual or government agent. B presses officials to prevent sales of dangerous false reports. Accept a supported reading that targets the offending publications. Gillam’s ship appeal may catch attention first and draw sympathy toward hungry Cubans. Accept either focus with support. The museum describes his work. Department officials confirmed receipt of a message but withheld its contents. Removing the marsh headline loses the recovery angle while the survey crew’s nest comparison remains.
 
 Report group. Accept either decision on each proposal with a reason and a record that could change it. For example, higher fares could price out riders, so oppose them unless rider surveys show otherwise. Favor a shuttle to reach unserved riders unless route maps show existing service.
 
 Site. Both accounts mention the minister. The request is proposed spending. Adaptation credits leave some lines unattributed. Preservation duties might foreground petitions. The heading links the League with opposition but leaves nonsigners unheard. Overthrow evidence cannot count signatures. Accept any relevant independent test with a reason, including meeting notes for recruitment.
 
-Inquiry. An examiner could inspect the plate independently. The paper inferred a torpedo from reported damage. The court inferred a mine and identified no culprit, so its finding cannot verify the paper’s accusation. Keep the cause unresolved.
+Inquiry. Both histories cite the treasurer’s May 6 speech. Neither establishes firsthand knowledge. The paper inferred a torpedo from reported damage. The court inferred a mine and identified no culprit, so its finding cannot verify the paper’s accusation. Keep the cause unresolved.
+
+Pier. The first headline emphasizes the inspector’s recorded crack. The second stresses the paper’s proposed collision. An independent examiner could look for impact marks and compare earlier inspection records. Accept other grounded tests.
+
+Open Door. The pamphlet advocates resistance to foreign influence. The history describes attacks on missionaries and converts. Neither establishes rejection of Hay’s specific terms. Look for a response addressing those terms.
 
 ### Day 147, display only these invented prompts
 

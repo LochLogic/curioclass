@@ -13,6 +13,8 @@ Summaries. February 17, 1898, New York Evening Journal, Library of Congress. The
 
 March 28, presidential message to Congress. The naval court concluded that a mine caused the explosion. It found no evidence identifying a responsible person.
 
-Compare two headline choices, invented. “Divers report damage” and “Paper suggests a torpedo caused the damage.” Trace each to its basis and explain the shift in emphasis. What could an independent inspection check?
+**Invented pier case.** An inspector’s log records a crack in a wooden piling under a pier. A local paper suggests a boat struck the pier overnight.
+
+Compare “Split in pier support” and “Boat strike suspected.” Trace each headline to its basis. How does the emphasis shift? Propose an independent inspection.
 
 ________________________________________________
