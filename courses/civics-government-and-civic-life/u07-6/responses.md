@@ -33,35 +33,38 @@ Explain origin differences. Tribal phrase → action ______________________
 |MA|___|___|Class ___|
 |Class|___|___|US ___|
 
-<h2 style="break-before:page;margin-top:0">7 to 7c • Shared sequence</h2>
+<h2 style="break-before:page;margin-top:0">7 to 7c • Our state</h2>
 
-|Record / branch / link|MA|Class|
+|7 Record|Branch|Leads to the next by|
 |---|---|---|
 |___|___|___|
 |___|___|___|
 |___|___|___|
+
+7a Leader __________ Agency’s job ______________________________
+
+7b Chambers, members ______________________ Work _______________
+
+|7c Court|___|___|___|
+|---|---|---|---|
+|Job|___|___|___|
+
+Limits. State review ________________ Federal review ________________
 
 8 • Duties and jurisdiction
 
-|City office|Duty|MA town match|
-|---|---|---|
-|Mayor|___|___|
-|Council|___|___|
-|School board|___|___|
-
-|Office|Level|Duty|
-|---|---|---|
-|Sheriff|___|___|
-|Nearby court|___|___|
+|Office|Level|Duty|MA town match|
+|---|---|---|---|
+|Mayor|City|___|___|
+|Council|City|___|___|
+|School board|City|___|___|
+|Sheriff|___|___||
+|Nearby court|___|___||
 
 8b • Purposes
 
-|Class|School|Association|
+|Class ___|School ___|Association ___|
 |---|---|---|
-|___|___|___|
-
-|City|State|National|
-|---|---|---|
-|___|___|___|
+|City ___|State ___|National ___|
 
 Hearing judgment and reason _____________________________________

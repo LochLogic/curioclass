@@ -19,7 +19,7 @@ Tab P, S and both forms. Give 20 seconds to number all four alike. Say “Number
 
 “Petition government. State equal protection. Massachusetts equality regardless of sex, race, color, creed or national origin. Washington equal terms for citizen privileges. Massachusetts legislators and magistrates support public schools. New York maintains free common schools. Washington ample education provision for resident children.
 
-“A. Residents sue in state court over payment. B. Legislators appropriate repair funds. C. Governor’s agency pays from that appropriation. State law. Council appropriates, mayor administers, school board sets policy. County sheriff, nearby state court.
+“A. Residents sue in state court over payment. B. Legislators appropriate repair funds. C. A state agency pays from that appropriation. State law. Council appropriates, mayor administers, school board sets policy. County sheriff, nearby state court.
 
 “Class consensus, principal safety ruling, association member vote, supporters-only city hearing before council vote, state committee hearing, congressional recorded vote.
 

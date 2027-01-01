@@ -15,7 +15,7 @@ A. Residents sue in state court over the payment.
 
 B. Legislators appropriate repair funds.
 
-C. Governor’s agency pays from that appropriation.
+C. A state agency pays from that appropriation.
 
 State law assigns city appropriations to council, administration to mayor, school policy to school board. County sheriff, nearby state court.
 
