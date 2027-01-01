@@ -58,4 +58,4 @@ Read or display cases only. Ask students to correct the overstatement on their r
 | Rights I, universal gain | One transit line ends segregation. | Two unions drop racial bars. | Limit to that line, then those unions. |
 | Investigation L, independent confirmation | Two maps trace one survey. | Two articles translate one telegram. | One survey, then one telegram. Neither pair independently corroborates. |
 | Work M, equal eligibility | Training requires union membership. | Only permanent staff qualify for leave. | Nonmembers, then temporary workers, are left out. |
-| Voting G, approval complete | President backs an amendment. Congress has yet to vote. | Congress proposes an amendment. Only half the states ratify. | No proposal yet in the first. The second lacks three-fourths of states. |
+| Voting G, approval complete | President backs an amendment. Congress has yet to vote. | Congress proposes an amendment. So far 35 of 48 states have ratified it. Has it taken effect? Show why. | First, Congress has yet to propose it. Second, it has not taken effect. Three quarters of 48 is 36, so one more state must ratify. |
