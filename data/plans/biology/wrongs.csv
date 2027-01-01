@@ -1144,7 +1144,7 @@ s10-P148-7,Set the fixed charge to three to revise the relationship.,,,F,Use a c
 s10-P149-1,The path ends at soil.,,,x,Show how the effect reaches roots again.
 s10-P149-2,Rename four as hours.,,,F,Link the calculation to overlap hours.
 s10-P149-3,Only show fish removed.,,,E,"Identify the activity, possible contact and condition connecting them. Accept equivalent justified arrows."
-s10-P149-4,Fixed catch settles both outcomes.,,,E,Compare both effects at fixed catch.
+s10-P149-4,Fixed catch settles both outcomes.,,,E,Compare gear losses and overtime at fixed catch. Check both survival counts against 70 and both widths against two meters.
 s10-P149-5,More catch alone means twice as many exposures.,,,x,Compare both runs with prior predictions and explain the fixed and changing paths.
 s10-P150-1,Use the old reading.,,,x,Retest clearance against the unchanged requirement.
 s10-P150-2,Only the catch matters.,,,E,Link the longer time in occupied water to possible contact.
@@ -1159,7 +1159,7 @@ s10-P151-4,The higher whale count makes the small fleet pass every limit.,,,G,Us
 s10-P151-5,Use 40 for both starts.,,,A,"Link the starts, implement renewal and all harvest limits, and floor the separate loss at zero."
 s10-P151-6,Popularity excuses the access failure.,,,G,Connect noise to a possible effect or enforce walkway access as assigned.
 s10-P152-1,The map alone measures elapsed time.,,,x,Choose the log and identify the time interval.
-s10-P152-2,Use the survey count as the computed survival.,,,x,Record a forecast and distinguish both calculated pairs from the survey.
+s10-P152-2,Use the survey count as the computed survival.,,,x,"Forecast a limit, distinguish both calculated pairs from the survey and identify the closer plan and its gap in whales."
 s10-P152-3,The successful delivery proves recovery in the ocean.,,,B,"Predict, run and check both surge rows, support both positions with evidence, link reasons to a conditional conclusion and specify missing evidence."
 s10-P152-4,The warm result covers every room.,,,x,Name the other start and a matched outcome.
 s10-P153-1,The change in paint alone establishes the flow loss.,,,x,Identify the measured loss and explain its relevance.
@@ -1173,3 +1173,4 @@ s10-P155-4,A rising simulation proves field recovery.,,,B,Connect a corrected ru
 s10-P152-5,Equal food delivery settles the comparison.,,,E,"Trace the extra trips to a possible effect beyond food delivery, such as exposure or disturbance."
 s10-P153-5,Renaming makes the cell subtract four.,,,F,Distinguish a label from a responsive calculation and give both results.
 s10-P153-6,Label the fixed eleven as a container charge.,,,F,"Link the charge to the container count, keep the fixed fee and test six."
+s10-P149-6,Survival stays fixed when exposure changes.,,,F,"Link survival to exposure, calculate both results and verify the last passing count and the next failure."

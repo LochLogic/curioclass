@@ -22,7 +22,7 @@ On days 150 and 151, watch for students restarting from the original stock (A). 
 
 ## Supplies for the section
 
-Dock table, Urban plans, Build grid and Change log. Use Trial checks only after predictions and tests. Use numbered Ocean folders, pencils, loose leaves and reusable boards. From day 142 secure cords at ten offline stations for thirty students. Give each student a separate copy. Read procedures aloud. Print and say “Invented for practice” for hypothetical records. Close notebooks, displays and practice tabs before each exit. Allow enlarged print, neutral reading and a student-directed scribe. Public talk is optional.
+Dock table, Urban plans, Build grid and Change log. Use Trial checks only after predictions and tests. Use numbered Ocean folders, pencils, loose leaves and reusable boards. From day 142 secure cords at ten offline stations for thirty students. On day 150 allow six extra minutes to unpack Trial workbooks and distribute three numbered files per station. For retests allow five extra minutes to duplicate private files before opening them, plus one more on day 152 for the class grid. Read procedures aloud. Print and say “Invented for practice” for hypothetical records. Close notebooks, displays and practice tabs before each exit. Allow enlarged print, neutral reading and a student-directed scribe. Public talk is optional.
 
 ## A room with nothing
 

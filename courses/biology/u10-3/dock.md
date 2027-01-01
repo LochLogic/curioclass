@@ -12,7 +12,7 @@ North Atlantic right whales filter tiny animals called copepods from the water. 
 
 ## Invented for practice
 
-Start each season with 100 metric tons of fish and 86 whales. Catch supplies food and reduces stock. Seven strikes and one gear death per exposed soaking trip reduce survivors. Other phases add zero. Floor both counts at zero. Two other species persist up to 10 and 15 trips respectively. Keep emergency access open.
+Start each season with 100 metric tons of fish and 86 whales. Catch supplies food and reduces stock. Strikes kill seven whales per season. Each exposed soaking trip kills one additional whale. Other phases add zero. Floor both counts at zero. Two other species persist up to 10 and 15 trips respectively. Keep emergency access open.
 
 ## Docks
 
