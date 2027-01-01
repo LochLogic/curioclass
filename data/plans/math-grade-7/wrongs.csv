@@ -551,3 +551,11 @@ s04-N5d,2/3 m²/m,2/3,2/3,A,Reverse the requested rate.
 s04-N5e,2/3 m²/m,2/3,2/3,A,Reverse the requested rate.
 s04-N6b,Exactly 0.833,833/1000,0.833,F,Treat a truncated repeating decimal as exact.
 s04-N7,$1.50 total,25*6/100,1.5,B,Give the change alone as the final amount.
+s04-P47-9,33 cm,,,x,Stops at the scale instead of finding the drawn length.
+s04-P49-8,3 per one,,,A,Puts the total area above the blue area.
+s04-P50-6,2/3 m per minute,,,A,Divides time by distance for distance per minute.
+s04-P51-8,1/9 of the start,,,B,Reports only the added part.
+s04-P54-9,27%,,,x,Uses the length of the gap as a percent.
+s04-P56-7,18 as the final entry,,,B,Reports only the change.
+s04-P47-10,Same share and same shaded area,,,x,Uses equal whole areas too.
+s04-P53-9,Equal gains must give equal percents,,,x,Does not compare the two different starting amounts.

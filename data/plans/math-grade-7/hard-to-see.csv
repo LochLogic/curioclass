@@ -45,3 +45,15 @@ day,idea,kind,note
 44,A correct rim calculation can conceal a missing area factor.,hidden,The two dimensions explain the difference between length and coverage.
 45,Why changing the scale changes both lengths but leaves the actual lawn fixed,picture is enough,Two outlines labeled with the same actual dimensions show what stays fixed.
 46,One scale operates in opposite directions for missing map and actual lengths,picture is enough,Arrows between matching columns show which amount is given and where the missing length belongs.
+47,An enlarged design can keep its shaded share while the shaded area grows,moves,Enlarge every band together and follow the edge of the whole.
+48,Different counts of equal pieces can describe the same shaded share,picture is enough,Compare the same outline before and after each band is split into four.
+49,One pair of measurements gives two different rates,hidden,The unit after per selects the divisor even when both values are fractions.
+50,Area per meter gives a single width only when the width stays fixed,picture is enough,The height of a one-meter section shows the common width.
+51,Removing a piece moves the endpoint while the original bracket stays fixed,moves,Slide the end back and follow the span that still counts as one.
+52,The same nonzero remainder recreates the next quotient place,hidden,Bringing down another zero repeats an earlier division step.
+53,An added part lies outside the span used to measure its percent,picture is enough,Keep the original bracket over the same sections while reading the longer tape.
+54,The known endpoint of a change may represent more or less than the whole,hidden,A final amount needs its percent label before the start can be recovered.
+55,The original amount remains inside the combined factor,hidden,Removing the shared starting amount from both terms leaves a one for the original.
+56,A mark between zero and one percent belongs between zero and one hundredth,picture is enough,A close view of the first interval shows how small the share must be.
+57,A final price close to the start can still be more than one whole,hidden,A small increase changes the role of the known amount.
+58,Correct arithmetic can describe the wrong direction or the wrong whole,hidden,The label on the divisor or the starting amount determines which question the calculation answers.
