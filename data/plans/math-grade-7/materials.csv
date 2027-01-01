@@ -29,14 +29,14 @@ Heater readings,24,24,pair envelope,pair,Fifteen sets. Teacher cuts each sheet a
 Scale and rate repair,26,26,folder,student,"One split prompt, assigned side or both.",no
 Starts and traces,26,26,folder,student,One fresh grid sheet. Fold to show one view at a time. Use notebook grids if needed.,no
 Wire and copies,27,27,folder,student,One fresh grid sheet. Fold to show one view at a time. Use notebook grids if needed.,no
-Robot paths,28,28,folder,student,One fresh grid sheet. Fold to show one view at a time. Use notebook grids if needed.,no
+Robot paths,27,27 28 29,folder,student,"Normally prepare on day 28. On the 150-day calendar issue on day 27 instead, six extra minutes for copies or 90 by hand. Collect the comparison and return with Graph 27 on day 29.",no
 Turn the axes,29,29,folder,student,One fresh grid sheet. Fold to show one view at a time. Use notebook grids if needed.,no
 Bands and travel,30,30,folder,student,One fresh grid sheet. Fold to show one view at a time. Use notebook grids if needed.,no
 School cleaning plans,31,31,folder,student,One fresh grid sheet. Fold to show one view at a time. Use notebook grids if needed.,no
-Graph 26,26,26,closed slip,student,Print beside the exit question or attach as its graph panel before class. Keep out of practice.,no
-Graph 27,27,27,closed slip,student,Print beside the exit question or attach as its graph panel before class. Keep out of practice.,no
-Graph 28,28,28,closed slip,student,Print beside the exit question or attach as its graph panel before class. Keep out of practice.,no
-Graph 29,29,29,closed slip,student,Print beside the exit question or attach as its graph panel before class. Keep out of practice.,no
+Graph 26,26,26 27,closed slip,student,Issue only at exit. Keep attached to the unit slip for return and repair on day 27.,no
+Graph 27,27,27 28 29,closed slip,student,Issue only at exit. Keep attached to the unit slip for return and repair on day 28. Writable annotation ray. Return on day 29 with Robot paths on the combined calendar.,no
+Graph 28,28,28 29,closed slip,student,Issue only at exit. Keep attached to the unit slip for return and repair on day 29. Retain both marked graphs. On the combined calendar substitute Robot paths from day 27.,no
+Graph 29,29,29,closed slip,student,Issue only at exit. Keep attached to the unit slip for return and repair on day 30. Day 30 receives it inside the returned unit slips.,no
 Graph 30,30,30,closed slip,student,Print beside the exit question or attach as its graph panel before class. Keep out of practice.,no
 Graph 31,31,31,closed slip,student,Print beside the exit question or attach as its graph panel before class. Keep out of practice.,no
 Graph 33,33,33,closed slip,student,Print beside the exit question or attach as its graph panel before class. Keep out of practice.,no
@@ -52,3 +52,4 @@ rule exit cards,17,17 18 19 20 22 23 24 25,closed folders,student,"Without copie
 Tank ticket,24,24,folder,student,tank.md printed two per sheet. Fold readings behind request.,no
 Site and cart ticket,24,24 25,folder,student,site-cart.md printed two per sheet. Prepare on day 24 only on the combined calendar for independent practice. Otherwise prepare for day 25.,no
 labeled pairs,25,25 26,notebook,student,"Save (13 cm, 208 m) and (11 min, 242 m) for separate axes in the counts and lengths comparison.",no
+graph exit cards,26,26 27 28 29,closed numbered folders,student,"Without printing prepare 30 complete handwritten prompts with writable graph panels per day before class. Use the numbered masters on six five-part carbonless sets at 15 minutes each including checks and separation, 90 extra minutes. Include the labeled grid, writable marked ray, both travel graphs or original ray and reverse grid respectively. Issue folded. Open only at exit. Return intact with each slip.",no

@@ -2,7 +2,7 @@
 piece: opener
 course: math-grade-7
 unit: 2.4
-version: draft
+version: draft 2
 credit: ours
 ---
 # Section 2.4 | What do the points say?
@@ -15,4 +15,35 @@ Use Scale and rate repair in the first five minutes of independent work on day 2
 
 Keep rulers flat. Supply paper, pencils and folders. Enlarge labels or offer raised marks and a scribe who follows the student’s directions. Read prompts as printed. Everyone may pass in public talk or write instead. Partners take a minute each.
 
-Place slips inside folders before the next opening. If more than a third miss, use one shared repair. Otherwise meet the group during the first five minutes of independent work. Give other students a written cue. Keep checks free of coaching.
+File slips with their graphs in numbered folders before the next opening. Give one minute to open, one to act on a private cue and three for retrieval including the scan. Keep the exit free of coaching. Without printing, prepare the complete folded graph exit cards in advance as directed in each print line.
+
+## Repair and practice
+
+Count nearly and not yet together. Coach the largest need in independent minutes 1 to 5, the whole class if more than a third missed, otherwise the group. Give private cues for other needs. Day 26 uses the split below. On days 27 to 29 post the day's routes with only the prompts showing. Work on the returned graph for three minutes, then give one new individual attempt in minute four. In minute five reveal the check, let students compare and cover it again for a correction from the axes. If still uncertain, mark the trouble spot for the teacher to check during the next plot. Do not assign another retry.
+
+If two needs each exceed a third on days 27 to 29, teach each group together. Give each student one group, the larger need first in an overlap. Coach the first in minutes 1 to 5 and the second in 6 to 10. Students in the other group do the five-minute practice below while waiting or returning. Students needing neither keep the full practice. Drop the extra redraw, table or reverse check for anyone in a group. Keep this rotation at 45 and 40 minutes.
+
+- Day 27. Mark the zero and unit rows directly from the rule on the copy graph. Check the tick at one. Use minutes 11 to 15 for verification, or at 40 for the rate and scale synthesis.
+- Day 28. Plot the four labeled products directly on matching grids. Check after both groups finish. Keep at least one guide, the comparison and scale check.
+- Day 29. Finish both rays and mark the new piece. Keep the explanation and scale check. On the combined calendar count needs from both records. Give point meanings priority on a tie, then reversed division, then unequal times. Use the point repair below for a point miss.
+
+## Day 26
+
+Return Site and cart ticket. Use Drawing for a missed side or area and Cart for a missed rate or rule. For both needs split the five minutes, three then two. If both are widespread run both panels with everyone. For one need use all five on that panel. Keep checks hidden until each attempt. In the split, give 150 seconds to draw and 30 to self-check both dimensions and area. Give 100 seconds for the cart and 20 to self-check rate, rule and substitution. Scan the first 15 large areas during the last 45 seconds of drawing and the other 15 rates during the last 45 seconds of cart work. With just one panel scan one large answer per student across 90 seconds. Students flag any difference. Inspect the remaining features during the next five minutes. Students correct against the revealed checks.
+
+On the 150-day calendar return Tank ticket too. Choose the largest need, tank first on a tie. Give private cues for the rest. For the tank route spend two minutes requesting another timed volume at the same setting and comparing 12/3 with 20/6 for error C. Spend one comparing 4 starting liters with zero for error A. Give the day 25 retry (s02-P25-12) alone for one minute. Read it from the day 25 student page. In minute five check the start at 8 liters and ratios 7 and 6. They rule out proportionality.
+
+## Days 27 and 28 in one meeting
+
+On the 150-day calendar use day 27's 40-minute route. Add ten minutes before its exit. Supply 30 Robot paths sheets (six extra minutes to copy or 90 to duplicate by hand with all small ticks). No separate day 28 meeting or Graph 28 slip.
+
+- Two minutes to compare matching minute and meter scales. Read the small steps as two meters each.
+- Three minutes to place four-minute guides on both graphs and label both distances.
+- Three minutes alone to find both speeds from the guides and record the faster robot with both readings on the sheet. Use day 28's two Together questions.
+- Two minutes to write how steepness on these scales shows the greater constant. Collect the sheets face down by row in the last 30 seconds. Give the regular five-minute Graph 27 exit.
+
+Mark the two sets separately before day 29, Graph 27 first and Robot paths second, 15 minutes each. Use 30 seconds per comparison including a cue and filing. Record point meanings and comparison as practice beside day 28, leaving the unused exit blank. Look for 36 and 60 meters at four minutes, 9 and 15 meters per minute. The steeper ray for S shows more meters each minute. Return both papers in one folder on day 29. For a point miss trace the Graph 27 headings or label the unit point, then use day 28's corresponding retry and check. For travel use the returned robot guides and day 29's routes.
+
+## Day 30 handoff
+
+Keep Graph 29 attached. Use day 29's Tomorrow prompts for the first five independent minutes on every route. Trace the exchanged headings and coordinates for error G or label the new input, equation and reciprocal units for error B. Give one new attempt in minute four and check in minute five.

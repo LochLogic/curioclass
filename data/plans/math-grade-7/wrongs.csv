@@ -236,7 +236,7 @@ s02-P23-10,v = t/19,,,B,Reverses the rate.
 s02-P24-11,"Yes, both add 3.",,,A,Mistakes a fixed addition for scaling.
 s02-P25-12,"Yes, the rate is 7 from the first positive time.",,,C,Skips the other quotient.
 s02-P26-1,Move 2 across.,,,G,Reverses coordinate order.
-s02-P26-2,31 cm,29+2,31,A,Adds the factor.
+s02-P26-2,39 cm,37+2,39,A,Adds the factor.
 s02-P26-3,y = x + 6,,,A,Extends the first positive gap.
 s02-P26-4,Join all the dots.,,,x,Treats counts as continuous.
 s02-P26-5,Both fit because both are straight.,,,D,Ignores the nonzero start.
@@ -295,3 +295,16 @@ s02-P33-6,"A ray from zero through (1,15).",,,D,Ignores the requested failure at
 s02-P33-7,It fits since it starts at zero.,,,E,Overlooks the bend.
 s02-P33-8,Three matches force a fourth.,,,F,Extends a sample to all pairs.
 s02-P33-9,I changed my mind.,,,x,Check the stated change against the new evidence in class. Do not score again.
+s02-P26-13,Both give 4.,,,D,Ignores the starting amount.
+s02-P27-8,"Yes, it is straight.",,,D,Ignores the start.
+s02-P27-9,"Yes, it starts at zero.",,,E,Ignores the bend.
+s02-P27-10,9 liters in 63 minutes.,,,G,Exchanges labels.
+s02-P27-11,One step reaches half a centimeter.,,,,Keeps the old spacing.
+s02-P28-8,9 meters after 117 seconds.,,,G,Reads in reverse.
+s02-P28-9,"(1,17) without labels.",,,H,Drops both units.
+s02-P29-9,1/17 meter per second.,,,B,Divides in reverse.
+s02-P29-10,8 centimeters after 56 seconds.,,,G,Exchanges the headings.
+s02-P29-11,The second wins because 45 exceeds 32.,,,,Compares heights at different times.
+s02-P29-12,Seven intervals across.,,,,Keeps the old spacing.
+s02-P29-13,23 minutes per liter.,,,B,Keeps the old rate.
+s02-P29-14,"(6,114) with liters first.",,,G,Keeps the old order.
