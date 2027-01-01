@@ -28,6 +28,6 @@ All examples are invented for practice.
 - K. On 151, 23, 16, 19 has middle 19 after ordering. The printed center 16 is smallest. On 152 order cards, then insert 22 and locate the middle pair.
 - L. On 151, middle values 16 and 22 have midpoint 19. Their sum 38 lies outside. On 152 fold the interval, then find the midpoint of 16 and 24.
 - N. On 152, replacing 22 by 62 moves the mean of 18, 19, 20, 21, 22 from 20 to 28. The unchanged median 20 still fits the cluster. Insisting on 28 ignores the gap. On 153 restore the old end, then replace it by 42 and compare centers.
-- M. On 153, the ordered values 11, 13, 15, 17, 19, 21 have quartiles 13 and 19. The middle width is 6. Using 10 takes the full span. On 154 use 12 in place of 13 to bracket the middle half. Restore 13 before moving the smallest value down one.
+- M. On 153, the ordered values 11, 13, 15, 17, 19, 21 have quartiles 13 and 19. The middle width is 6. Using 10 takes the full span. On 154 use 12 in place of 13 to bracket the middle half. Restore 13 before moving the smallest value down one. For a median kept in both halves, split a fresh odd list during the day 154 scans.
 - O. On 154, landmarks 11, 13, 16, 19, 21 give box edges 13 and 19. A box from 11 to 21 swallows the whiskers. On 157 attach labels to five points, then move one end.
 - P. On 154, “width 16” lacks the unit in “width 16 centimeters.” On 157 restore the unit from the method and label a second reading.
