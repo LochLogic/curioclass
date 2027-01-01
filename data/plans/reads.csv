@@ -1966,3 +1966,7 @@ biology,10,key,2027-01-01,pass,yes,docs/reviews/biology/answer-key-biology-u10-2
 biology,10,key,2027-01-01,incomplete,yes,docs/reviews/biology/key-read-u10-20270101-a.md,biology-u10-20270101-1,
 biology,10,key,2027-01-01,pass,yes,docs/reviews/biology/key-read-u10-20270101-b.md,biology-u10-20270101-2,
 biology,C,key,2027-01-01,fail,yes,docs/reviews/biology/answer-key-biology-uC-2026-12-25.md,biology-uc-20270101-1,"not settled: c1-R1, c3-P159-X2, c3-X159"
+biology,C,key,2027-01-01,fail,yes,docs/reviews/biology/key-read-uC-20270101-a.md,biology-uc-20270101-1,not settled: c3-E156b
+biology,C,key,2027-01-01,incomplete,yes,docs/reviews/biology/key-read-uC-20270101-b.md,biology-uc-20270101-2,
+biology,9,key,2027-01-01,incomplete,yes,docs/reviews/biology/key-read-u9-20270101-b.md,biology-u09-20270101-2,
+biology,9,key,2027-01-01,pass,yes,docs/reviews/biology/key-read-u9-20270101-a.md,biology-u09-20270101-1,
