@@ -1,0 +1,47 @@
+---
+piece: blank
+course: us-history-i
+unit: 9.4
+version: draft
+credit: Curio Class. Original summaries and diagrams. See course source list.
+audience: teacher
+---
+# Teacher assessment guide
+
+Before class keep this key separate. Use the full federal caption as the accessible replacement for image 533548, War Department RG 165. It identifies the regiment returning from France. No scan or inferred date. A-a uses warrant 301667. A-b uses House RG 233. A-c uses articles I to III with World Bank capital locations. A-j uses the last sentence before the signature, 862.20212/69. A-k uses CDC estimates and the Census Chicago entry. D uses 40 Stat. 219 section 3. E uses Point II, article 10 and the Senate rejection list.
+
+Record content, warranted evidence and reasoning separately. Use one for present and zero for absent. Accept supported alternatives. Judge C independently of B’s format labels. Carry R once. Mark all responses in two sittings of fifteen before 155, about 90 minutes total. Do not release answers before makeups.
+
+**s09-E1** Judge one surveyed decision accurately using four evaluated sources including an official document, community account, opposition and scholarship. Require a credited map and timeline advancing the reasoning, answered counterclaims throughout, source limits and substantive revision.
+
+**s09-E2** Payment in 1868 followed the 1867 purchase agreement with Russia. It cannot show that Alaska Native peoples consented.
+
+**s09-E3** Commercial interests gained power before the 1893 overthrow and congressional annexation in 1898. The Queen’s objection contradicts universal approval.
+
+**s09-E4** Cuba came under US occupation then constrained independence. The US claimed rule over Puerto Rico, Guam and the Philippines. Filipino resistance to imposed rule in pursuit of independence led to war. Combatants died and civilians died from violence, hunger and disease.
+
+**s09-E5** The US sought equal trading access in foreign spheres in China and declared respect for territorial integrity.
+
+**s09-E6** A warning against European intervention became a US claim to police neighbors backed by military force.
+
+**s09-E7** Platt intervention and naval base provisions limited Cuban sovereignty. The renewed US occupation of 1906 to 1909 shows that intervention power in use.
+
+**s09-E8** A shorter Atlantic-Pacific route mattered for shipping. US backing for Panama’s separation from Colombia and control over the zone enabled construction by workers from multiple countries under unequal conditions.
+
+**s09-E9** Loans or investments extended commercial and political leverage, sometimes backed by armed force.
+
+**s09-E10** The US occupied Veracruz in 1914 and pursued Villa in 1916. Neither annexed Mexico. Mexican factions pursued independent aims, such as Carranza’s struggle against Villa.
+
+**s09-E11** The Lusitania sinking heightened tensions in 1915. Renewed unrestricted submarine warfare threatened shipping and the Zimmermann offer to Mexico raised fears of attack. Wilson appealed to democracy and Congress declared war in 1917. Connect the forecast to submarine pressure. Recall at least three factors independently.
+
+**s09-E12** Wartime travel helped spread influenza worldwide. Estimates of at least 50 million deaths globally and about 675,000 in the US include civilians. Chicago shows illness persisted beyond the armistice into 1920. Incomplete counts and no evidence of a single national origin limit conclusions.
+
+**s09-E13** The article reports the fire and unknown cause. The editorial presses the editors’ demand for payment. The cartoon argues visually for punishment. The op-ed gives a guest’s call for investigation. Each needs checking.
+
+**s09-E14** Blame is asserted. Compare independent inspection records against the findings. The burned vessel is evidence. Coal dust and sparks are inferred causes. Even agreement on ignition would not establish responsibility.
+
+**s09-E15** The returning segregated 369th fought with French forces in 1918. The caption alone identifies return. Penalties for encouraging military refusal could restrict dissent. Supplies, shipping or credit also sustained allies.
+
+**s09-E16** Wilson proposed peace aims including freer seas. Negotiations produced compromises including a League to resist aggression. Some senators sought conditions to preserve national decisions. Others rejected any pact. Wilson resisted compromise and votes fell short. The League operated without US membership.
+
+**s09-E17** Support both judgments from the chosen research, Wilson and the League. Answer a fair objection and bound the evidence. For example, oppose annexation over organized dissent despite strategic gain, yet favor mutual protection as a deterrent under Wilson’s association. One case cannot settle every expansion choice.

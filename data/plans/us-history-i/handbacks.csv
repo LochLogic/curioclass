@@ -295,3 +295,21 @@ from_day,to_day,what,where,minutes,error,note
 131,132,s08-P132-3,On your own,2,G,Continuing G only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P132-8.
 131,132,s08-P131-2,Teach,2,E,Minutes 3 and 4. Test donor letters with P132-6 after a continuing representation miss.
 139,140,s08-E9 s08-X139,On your own,10,,"Apart from retrieval use Section 8.4 answers with both papers and A second judgment. Narrow on expansion records 2 minutes, first cases 3, check 1, fresh rechecks 3, verify 1. Prioritize paragraph A and exit I/L/M/G, then other letters using unused Retry then Revise. Each round give 90 seconds per need for up to two or 60 each for three."
+147,150,Draft one,Warm-up,1,,Return written grid with next move.
+150,153,Draft two,Warm-up,1,,Return written grid with next move.
+153,155,s09-X153 s09-E1,Groups,1,,After closing claim only. Return report and sealed slip privately.
+155,156,s09-E17 s09-X155,Check,0,,Private folder before class. Keep closed throughout check. No repair time taken.
+140,141,s09-X140,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+141,142,s09-X141,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+142,143,s09-X142,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+143,144,s09-X143,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+144,145,s09-X144,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+145,146,s09-X145,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+146,147,s09-X146,On your own,5,,Return in opening. One priority contrast and fresh retry. Include evaluated set before writing.
+147,148,s09-X147,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+148,149,s09-X148,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+149,150,s09-X149,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+150,151,s09-X150,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+151,152,s09-X151,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+152,153,s09-X152,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
+154,155,s09-E2 s09-E3 s09-E4 s09-E5 s09-E6 s09-E7 s09-E8 s09-E9 s09-E10 s09-E11 s09-E12 s09-E13 s09-E14 s09-E15 s09-E16,Groups,4,,Return check record privately. Select one move after the report return.

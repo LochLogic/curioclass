@@ -1,0 +1,37 @@
+---
+piece: blank
+course: us-history-i
+unit: 9.1
+version: draft
+credit: Curio Class. Original summaries and diagrams. See course source list.
+---
+# A coast and an island chain
+
+Summaries from National Archives records.
+
+In 1897 Native Hawaiians organized a petition asking officials to reject annexation. Congress adopted a joint resolution for annexation in 1898. Mark the body that acted.
+
+Sugar producers gained political influence through trade with the US. In 1893 the Committee of Safety overthrew the monarchy with support from the American minister. Compare ʻIolani Palace, History.
+
+In 1867 Russia and the United States agreed to transfer Alaska. Article III treated residents differently under the new rule. Underline the governments that made the agreement.
+
+A Kodiak Alutiiq community history describes Alutiiq ancestors settling the island and Alutiiq life continuing today. How far does the agreement describe their choices?
+
+________________________________________________
+
+Pacific plotting grid. North up. Columns span about 10 degrees of longitude. Measure eastward spacing in degrees only. Use the bar to compare two gaps.
+
+         180    170W   160W   150W   140W   130W   120W
+    60N  ·      ·      ·      A      ·      ·      ·
+    40N  ·      ·      ·      ·      ·      ·      C
+    20N  ·      ·      H      ·      ·      ·      ·
+         |------| 10 degrees
+
+A Alaska, H Hawaiʻi, C California. Approximate Census population centers for location only. Mark both actions, then date them below.
+
+    1867      1877      1887      1897      1907   1914
+    |---------|---------|---------|---------|------|
+
+Original strip from National Archives dates. Which voices would a boundary leave out?
+
+________________________________________________

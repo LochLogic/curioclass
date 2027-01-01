@@ -1,0 +1,40 @@
+---
+piece: blank
+course: us-history-i
+unit: 9.1
+version: draft
+credit: Curio Class. Original summaries and diagrams. See course source list.
+---
+# Decisions under pressure
+
+Summaries from National Archives, Office of the Historian and Library of Congress.
+
+1. Monroe warned European governments against new colonization. Roosevelt claimed a US regional police role backed by military power. In 1905 Dominican officials negotiated over who would manage customs revenue.
+2. US occupation preceded Cuban independence in 1902. Platt conditions allowed intervention and sites for naval bases. A protectorate has local government subject to outside limits. Another US occupation lasted from 1906 to 1909.
+3. A canal could shorten voyages between oceans. The US backed Panama’s separation from Colombia and controlled a zone across Panama. The 1904 to 1914 project affected existing communities. Workers from several countries faced separate pay rolls and unequal housing.
+4. Taft favored investment abroad. In Nicaragua lenders sought a say in revenue collection. US forces also intervened there.
+5. The US occupied Veracruz in 1914 while opposing Huerta. In 1916 US forces pursued Villa after a raid. Carranza wanted his rival Villa captured but publicly objected to foreign involvement.
+
+    Caribbean region, north up
+    Mexico       Cuba      Dominican Republic
+            Nicaragua
+                     Panama
+                         Colombia
+
+Schematic from World Bank locations. Mark the canal region. For each policy name an affected group and a decision it faced.
+
+| Policy | Group | Decision |
+|---|---|---|
+| Corollary | __________ | __________________ |
+| Platt | __________ | __________________ |
+| Canal | __________ | __________________ |
+| Dollar Diplomacy | __________ | __________________ |
+| Mexico | __________ | __________________ |
+
+Defend a Mexican leader’s own aim with a detail.
+
+________________________________________________
+
+What is missing from a caption crediting only officials?
+
+________________________________________________
