@@ -9,7 +9,7 @@ credit: ours
 
 <style>body.student { line-height: 1.16; } .student p { margin: .18em 0; }</style>
 
-Use only assigned lines. Give an actor, evidence and a link or limit.
+**These records mention persecution and atomic bombing. You may pause.** Use only assigned lines. Give an actor, evidence and a link or limit.
 
 **War.** Fictional allies order joint defense. One seeks a buffer, one open trade. They take an island. An enemy fleet remains offshore. How did their aims differ despite the joint order? What did taking the island achieve? What could the fleet still prevent?
 
@@ -24,16 +24,16 @@ Did President Truman initiate the San Francisco plans? Compare the invitation pl
 Otto Frank asked four employees for help if his family hid. All agreed. How did this enable hiding? What later acts remain unproven?  
 *Anne Frank House, Otto Frank biography, wartime Amsterdam. Paraphrase only.*
 
-Medieval authorities imposed religious restrictions. Nazi rules classified Jews by descent in 1935. Medical officials later selected institutionalized patients for murder. Compare grounds and decisions. Which continuity claim goes too far?  
+Medieval authorities restricted Jews over religion. Nazi rules classified Jews by descent in 1935. Medical officials later selected disabled patients for murder. Compare grounds and decisions. Which continuity claim goes too far?  
 *US Holocaust Memorial Museum, antisemitism and T4 histories. Paraphrase only.*
 
 **Bombings.** Moscow said joining the war could shorten it.  
 *Soviet declaration against Japan, August 8, 1945. Paraphrase only.*  
-Nihon Hidankyo sought compensation for victims.  
+Nihon Hidankyo, an organization of atomic bomb survivors, sought compensation for victims.  
 *Survivors’ statement to the nuclear ban treaty meeting, March 2025. Paraphrase only.*  
 Which purpose could shift emphasis? Explain a pressure or source of distrust.
 
-Sumiteru Taniguchi recalled being thrown off his bicycle in Nagasaki in 1945. What harm could follow? What can’t one memory prove?  
+Sumiteru Taniguchi was 16 when the atomic bomb threw him off his bicycle in Nagasaki. It severely burned his back. He spent almost four years recovering and later campaigned against nuclear weapons. What lasting harm does this show? What can’t one life prove?  
 *Survivor account via the International Campaign to Abolish Nuclear Weapons. Paraphrase only.*
 
 **Consequences.** Fictional court. It cannot enforce judgments. What would have to happen after a ruling for relief to reach the claimant? A commissioner owns the disputed building. Justify a safeguard.
@@ -41,7 +41,7 @@ Sumiteru Taniguchi recalled being thrown off his bicycle in Nagasaki in 1945. Wh
 Fictional workshop. Power fails and work stops. Trace another cost.
 
 Administering powers should consider peoples’ political aspirations. Explain a pressure for change.  
-*United Nations Charter, article 73(b), June 1945. Public domain, English summary.*
+*United Nations Charter, article 73(b). Public domain, English summary.*
 
 After the Soviet explosion Truman urged enforceable international atomic controls. How might these affect competition?  
 *US presidential statement, September 23, 1949. Public domain, English summary.*

@@ -42,6 +42,8 @@ Detachment = freedom from bias. Posterity = future generations. English public-d
 **Curio Class categories**  
 Civic virtues include impartiality. Democratic principles include accountability. Constitutional rights have constitutional guarantees. Human rights protect universal dignity.
 
+<div style="break-before:page"></div>
+
 **4a | Fictional bomb damage**
 
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="99" viewBox="0 0 660 99" role="img" aria-label="Fictional bomb damage. Broken roofs, interrupted railway and damaged factory." style="max-width:100%;height:auto"><title>Fictional bomb damage. Broken roofs, interrupted railway and damaged factory.</title><rect width="660" height="99" fill="white"/><path d="M12 62V30L36 8L44 18 M54 23L70 30V62H12 M90 62V31L102 17 M118 11L145 32V62H90 M180 32H291L298 18 M180 46H280L294 56 M340 18L350 32H445 M338 56L350 46H445 M486 62V19L514 34V19L540 36 M556 31L586 43V8H601V62H486 M190 26v26 M210 26v26 M230 26v26 M250 26v26 M270 26v26 M360 26v26 M380 26v26 M400 26v26 M420 26v26 M440 26v26" fill="none" stroke="#172f41" stroke-width="2"/><text x="30" y="86" font-size="15" font-family="sans-serif" fill="#13283a">Housing</text><text x="281" y="86" font-size="15" font-family="sans-serif" fill="#13283a">Railway</text><text x="525" y="86" font-size="15" font-family="sans-serif" fill="#13283a">Factory</text></svg>
