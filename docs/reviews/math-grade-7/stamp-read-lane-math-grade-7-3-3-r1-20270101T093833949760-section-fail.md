@@ -16,8 +16,8 @@ Counts: 2 FIRM, 2 SOFT.
 
 Data fixes for the lead:
 
-- `materials.csv`, `folded paper straightedges` — change `used_days` from `40` to `40 41 44`. Retain two per pair and specify one available to each student for the later comparisons.
-- `materials.csv`, `circle slips` — change `used_days` to `34 35 36 37 38 39 40 41 42 43 44`. Add that day 43 returns the day 42 slip and issues no new scored slip.
+- `materials.csv`, `folded paper straightedges`, change `used_days` from `40` to `40 41 44`. Retain two per pair and specify one available to each student for the later comparisons.
+- `materials.csv`, `circle slips`, change `used_days` to `34 35 36 37 38 39 40 41 42 43 44`. Add that day 43 returns the day 42 slip and issues no new scored slip.
 - Add `circle desk supplies,41,41 42 43 44,desk,student,"Pencil, notebook, numbered folder, scrap for showing work and optional calculator after estimation. Number the assessment scrap and return it with both sheets on day 44.",no`.
 - Add any new practice questions and their checks used to fill the short repair routes to `items.csv` and `wrongs.csv`, retaining the existing assessed items and their IDs.
 
