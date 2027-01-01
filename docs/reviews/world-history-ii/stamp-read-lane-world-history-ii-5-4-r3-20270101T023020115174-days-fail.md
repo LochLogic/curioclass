@@ -1,0 +1,61 @@
+STATUS: FAIL  
+Line: days world-history-ii 68-70,72
+
+I read days 68, 69, 70 and 72 in full and in order, including the referenced item text, alternative routes, home lessons, surrounding handoffs and supporting materials. The four days meet their mechanical engine shapes and have substantive checks of every student. Days 69 and 70 lose specific teaching or source commitments. The two unallocated returns and incorrect coordinate placement are counted in the section report only.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d069.md:44`, `sources-69.md:18` | FIRM | lost | `u05-4.md:180` explicitly requires an explanation of **why** League condemnation failed to reverse occupation. Both the teacher and reading state that objections failed. Neither explains the distinction between refusing recognition and compelling withdrawal. This is the mechanism students need for the section inquiry and item 4c. | Within the existing five-minute teaching segment, explain that the League refused to recognize Manchukuo, Japan's delegation walked out, and the settlement left Japanese forces in control. Ask students to distinguish the diplomatic objection from an action that would compel withdrawal. Use the existing [Manchurian crisis source](https://history.state.gov/milestones/1921-1936/mukden-incident). |
+| `d070.md:42-50,98-100`, `sources-70.md:16-26` | FIRM | lost | `days.csv:71`, `source-map.csv:41`, `ledger.csv:830` and `u05-4.md:270` retain the unreserved chapter 12 disarmament context for day 70. The actual reading uses museum histories, the British statement and Roosevelt. No identified unreserved chapter 12 context reaches the lesson. The historical goal is otherwise present. | Restore one verified, credited unreserved chapter 12 detail to the opening chronology and use it to frame the change from restraint to German expansion. Replace existing introductory wording within the 135 seconds. Keep the naval-conference evidence and the reserved P3 passage sealed. |
+| `d068.md:35-41` | SOFT | handoff | The fresh parliamentary vote is useful for N. Students assigned F or AE receive a relevant contrast, but the next test for those particular mistakes is less explicit than the vote test. The group and revision slot exist. | Give F a fresh example of similar censorship serving different political aims. Give AE a separate unemployment observation beside an election record. Assign one per student during the existing recheck. |
+| `d069.md:52,92`, `opener.md:18-20` | SOFT | handoff | The AG, Y and Z rechecks have a final checking minute, but readers working away from the teacher are not explicitly told how they receive the check. Day 70 supplies that direction for its four groups. | In the last minute, read the three brief checks from the opener after everyone has committed an answer. Have each reader correct only the assigned comparison. |
+| `d070.md:40-42,54-56` | SOFT | timing | On a 50-minute day with few misses, the five-minute retry moves into independent work. The remaining timed Together steps total 135 + 45 + 30 + 90 + 30 + 30 + 120 = 480 seconds, or eight minutes. The diary and film comparison can fill the other five, but the direction is attached to the conditional retry branch. | Explicitly assign the opening five minutes of Together to everyone for the diary and film comparison when the retry moves later. Preserve the eight-minute historical sequence. |
+| `d070.md:56,116` | SOFT | content | The day asks students to refine the collective-security question individually. `s05.md:20` also calls for co-writing it on day 70. The inquiry is present, but the shared formulation is implicit. | Use part of the existing question-revision minute to agree on the class wording, then let each student narrow it using one dated action. |
+| `d072.md:50-52,115-117` | SOFT | content | The response sheet links records to four broad groups. A student with an institutional-choice or diplomatic-perspective gap gets less direction for transferring the precise missed idea than a student working on deposit loss or memorial authority. The individual bank cue still provides a route. | Write the assigned record letter and the exact reasoning link on the priority cue. For a poor fit, specify the changed observation for the secondary application before students begin. |
+
+**Counts: 2 FIRM, 5 SOFT.**
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 68 | 0 | 1 |
+| 69 | 1 | 1 |
+| 70 | 1 | 2 |
+| 72 | 0 | 1 |
+| **Total** | **2** | **5** |
+
+**Data fixes for the lead:** No new day-ledger changes beyond the section report. Existing source rows U5S50 and U5S31 cover the proposed teaching corrections. Record the exact unreserved chapter 12 selection when verified. Add item rows for any new questions introduced by the fixes.
+
+**For the layer above:** Resolve the E70 and E72 scheduling conflicts and correct the latitude on the teaching map as specified in the section report. The day pages should preserve the full assessment and response allocations.
+
+**Checked / not checked**
+
+- Both verbose engine reports were clear for these days. The scoped lesson check with printing disabled found zero failures. Its notes concern unwritten receiving days and numbers present in accompanying materials. The frame check passed. The standard print-dependent check could not complete in the read-only sandbox.
+- Verified the three `sources` days and the `respond` day against the four invariants, including the small-group substitutions, 45-minute alternatives, home routes and teacher moves after each show.
+
+| Day | Opening and visible retrieval | Every-student check | Independent work and close |
+|---|---|---|---|
+| 68 | `33-37`. Row distribution 20 seconds, freight revision 240, collection 20, E67 repair 300, library retrieval 80. Total 660 seconds. | `47-51`. 150 + 60 + 30 × 3 + 30 + 30 = 360 seconds. Teacher redirects and rechecks. | `55-65`. Thirteen minutes, with the coached group recovering five solo minutes during Partners. At 45 minutes guidance moves into Teach. All answer E68. |
+| 69 | `34-36`. Five-minute return and three-minute independent-observer retrieval. Thirty two-second scans use 60 of the latter 180 seconds. | `48-52`. 180 + 30 + 30 × 3 + 30 + 30 = 360 seconds. Teacher traces the maker and rechecks. | `56-68`. Five map minutes, six evidence minutes and two preview minutes. The coached group recovers the map task during Partners. The short path moves guidance into Teach. Both E69 variants retain the same demands. |
+| 70 | `34-36`. Five-minute correction and three-minute forecast retrieval. Students distinguish possibility from certainty. | `40-50`. Five-minute opening plus 480 seconds of guided history, marking, scanning and response gives thirteen minutes. Clarify the few-miss branch as above. | `54-64`. Five-minute comparison and eleven-minute judgment and argument. The coached group recovers the comparison during Partners. The short path gives all sixteen minutes. E70 requires the outstanding return. |
+| 72 | `32-36`. 60 seconds opening folders, 60 recalling and writing, 30 × 3 scanning, 30 redirecting and 60 confirming. Total 300 seconds. | `34-42`. Jot, inspect every response, redirect and use the privately assigned priority. At most four repair groups. | `48-58`. Five guided minutes leave fifteen genuinely independent minutes, eight plus seven. Five correction minutes precede the separate five-minute E72. The short calendar explicitly requires a five-minute extension. |
+
+- Verified the full-day sums of 11 + 9 + 6 + 13 + 5 + 6, 8 + 10 + 6 + 13 + 5 + 8, 8 + 13 + 16 + 5 + 8 and 5 + 10 + 5 + 20 + 10. Each totals 50. The first three short versions remove five Partners minutes. Home totals are 38, 38, 38 and 39 minutes.
+- Checked concurrent work during scans and coaching. The independent scans require 30 × 10 = 300 seconds on days 68, 70 and 72, and 30 × 5 = 150 seconds on day 69. These fit the specified writing periods. Fifteen simultaneous pairs can complete the assigned exchanges without individual teacher hearings.
+- Preparation is recorded as six copying minutes plus four filing minutes per day. Marking totals for 30 students are 30 × 20 seconds = 10 minutes, 30 × 40 = 20, 30 × 50 = 25 and 30 × 20 = 10. The longer days divide the work across two sessions. These are planning estimates, not classroom measurements.
+- Counted combined student text with `lesson.words()`. Day 68 has 319 words before oral exclusions. Day 69 has 439 or 444 depending on the reverse. Day 70 has 522 before excluding the explicitly read opening chronology, forecast and later account, which together remove more than the 72 words required to meet the cap. Day 72 has 434 before oral exclusions and individual cue selection. The assigned-record directions and neutral reading keep the required reading within the course limit.
+- Checked each exit against its teaching and everything students retain or hear.
+
+| Exit | Where taught | Where the answer was sought |
+|---|---|---|
+| `s05-X68` | `d068.md:37,43,47-61`, `sources-68.md:14-26`. The conduct test, omitted oil and outside aid establish the distinctions. Earlier evidence limits appear in `d060.md:39` and `d065.md:36`. | Checked the library case, E67 return, historical readings, notebook tasks and `e68.md:12-16`. The invented shipment records require a fresh comparison. No delivered quantity for B is supplied. |
+| `s05-X69` | `d069.md:36,42-60`, `sources-69.md:12-30`. Dates, locations, dependent control, archival corroboration and the limit of one observation are taught. | Checked the labeled map, inventory, preview, `e69-front.md:14-16` and both reverses at `12-22`. The diary pairs supply new evidence. Neither reverse supplies the dated spatial sequence, the complete rebuttal or its justified limit. |
+| `s05-X70` | `d070.md:36,42-56`, `sources-70.md:18-28`. Chronology, contemporary risk, pact strategy and changing policy are taught. | Checked the covered chronology, Roosevelt forecast, argument addition, retries and `e70.md:12-20`. The two September arguments are fresh. The student still has to reconstruct the sequence and qualify the judgment. |
+| `s05-X72` | `d061.md:46-62`, `d063.md:52-60`, `sources-63.md:35-39`, `d072.md:40-56`. Borrowing costs, demand, competing explanations and the limits of a policy comparison are taught. | Checked returned assessment evidence, bank cues, six invented records, meeting-room comparison and `e72.md:12`. The northern borrowing and contrary southern total form a new case. The page supplies neither the corrected causal judgment nor its limit. |
+
+- Verified the diplomatic extracts against [Roosevelt's September 26 appeal](https://history.state.gov/historicaldocuments/frus1938v01/d631), [Chamberlain's September 28 statement](https://hansard.parliament.uk/Commons/1938-09-28/debates/ec00580d-b1e6-40ae-9b33-cc82757c6760/PrimeMinisterSStatement) and [Carr's September 20 telegram](https://history.state.gov/historicaldocuments/frus1938v01/d602). Checked the chronology against [German prewar expansion](https://encyclopedia.ushmm.org/content/en/article/german-prewar-expansion), [the German-Soviet Pact](https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact), [Britain's March 31 statement](https://api.parliament.uk/historic-hansard/commons/1939/mar/31/european-situation-1) and [US aid to the Allies](https://history.state.gov/milestones/1937-1945/lend-lease).
+- Checked private return, the alternate diary route, neutral reading, passing, later writing, disclosure protections and the prohibition on reenactment and inherited blame. No additional safety fault found.
+- Physical printing, handwriting fit and classroom execution remain untested. No previous reports, repository history or memory-based project judgments were used. No files were changed.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:world-history-ii:68": {"courses/world-history-ii/u05-4/d068.md": "777aa2f930c7d9dd"}, "day:world-history-ii:69": {"courses/world-history-ii/u05-4/d069.md": "780f022e1a9f2058"}, "day:world-history-ii:70": {"courses/world-history-ii/u05-4/d070.md": "8e6a5d3af1260c3c"}, "day:world-history-ii:72": {"courses/world-history-ii/u05-4/d072.md": "71e7ba0c50fa6883"}} -->

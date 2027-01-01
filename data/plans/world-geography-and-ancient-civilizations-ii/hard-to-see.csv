@@ -84,3 +84,4 @@ day,idea,kind,note
 83,The same moment can fall on different dates across a line,moves,Travel across the calendar boundary changes the day label even before a clock advances.
 84,The same hour appears on successive dates,many tries,Counting back to the original instant checks both the weekday and the time.
 86,One wrong time can come from two different decisions,hidden,A reversed offset and a missed midnight need different repairs.
+85,What a map and a decision record can each explain,hidden,The map shows where features lie. The conference record gives reasons for choosing a shared reference.

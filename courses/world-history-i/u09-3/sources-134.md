@@ -7,13 +7,15 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Two kinds of change
 
+<style>body.student, .student .foot { font-size: 12pt; }</style>
+
 Did new ways of knowing or new ways of trading change the 1600s more?
 
 **Wealth.** Merchants connected Baltic shipping to distant markets. Owners could combine resources before ships left port. Buyers also supported painting.
 
 Maddison and Städel Museum, paraphrased.
 
-**Banda.** Photographer Muhammad Fadli discusses Banda’s past in a modern interview. His project collected stories through repeated visits. Dutch conquest in 1621 displaced islanders. Oral histories continue in Banda Eli.
+**Banda.** Photographer Muhammad Fadli discusses Banda’s past in a modern interview. His project collected stories there. In 1621 the Dutch East India Company killed, enslaved or expelled most islanders. Oral histories continue in Banda Eli on Kei. Bandanese people live on the islands today.
 
 Inside Indonesia, 2024, Banda Journal and Westfries Museum, paraphrased.
 
@@ -25,7 +27,7 @@ Museo Galileo, paraphrased.
 
 NASA, paraphrased.
 
-Use your own dated map from Passages and power. Define what counts as change. Defend your answer using the wealth account, Fadli interview, Galileo and Kepler histories and empire map. Include a location link. Answer a fair counterclaim.
+Use your dated map from Passages and power and the marked Fieldwork and Living memory lines in Banda and Kei. Define what counts as change. Defend your answer using the wealth account, Fadli interview, Galileo and Kepler histories and empire map. Include a location link. Answer a fair counterclaim.
 
 Measure __________ Evidence and reasons __________
 
