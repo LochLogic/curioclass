@@ -288,3 +288,9 @@ Needs these reads leave for other sections:
 - Tally add: math 7 3.1 had 4 serious faults in 4 days. Three were made by a Codex fix and one was never named.
 - **Key reads, never blind read:** s07-E1d, s07-E2f, s07-X86g, s07-X86i, s07-X86v.
 - Tally add: World Geography II 7.2 had 5 serious faults in 5 days (none on day 85 itself). Codex had named all five, though its last check passed the section.
+
+## Chemistry 3.3 and World Geography II unit 7 (2027-01-01, 01:40 MST)
+
+- **Chemistry 3.3 (days 38 to 41): final read PASS.** Seven serious faults in four days, all fixed; one was named by the last Codex check. Day 42 returns the strips in its first counter minute and day 45 returns both counts: neither day is written. Browser checks owed: C3S9 and C3S21. Strip F can be answered without showing error K.
+- **Answer keys, all courses.** `scripts/lesson.py` printed the day's unit error names beside a question owned by another unit. It now uses the owning unit's. About 317 days' keys change when they are next built; no course file changes.
+- **World Geography II unit 7: key read PASS** on the third reader. Small points left for the next time question s07-E5 is opened: ask for "P or R" in the question, allow a close paraphrase of S in the note, say what weighing an alternative needs, and rename the "evidence" box in the Claim row of `u07-1/record.md`.
