@@ -448,3 +448,12 @@ Needs these reads leave for other sections:
 - **Civics unit 7 key read adds:** s07-P108-3, P108-5, X108, P109-4, P109-5, P109-6, X109, P110-4, P110-5, P111-2, P111-4, P111-5, P111-6.
 - **Civics citations:** replace the 2004 constitution PDF with the Secretary of State's 2026 edition (U7-95) in U7-1, U7-101, U7-104, the 7.1 opener and s07.md line 196. For ratification history cite leg.wa.gov's constitution page.
 - **Tally adds:** Biology sample 9 in 10 days. ELA 7 4.3: 10 in 4 days. Civics 7.4: 9 in 4 days.
+
+## World Geography II 8.3, Biology close (2027-01-01)
+
+- **World Geography II 8.3 (days 95 to 100) passed.** Five serious faults in 6 days, all fixed. One was made by Codex's last fix. The sensitivity fixes are in.
+- **Owed to day 101:** return s08-P100a to P100d, P100-1 and P100-2.
+- Soft, 8.3: cutting time on day 100 is tight, and day 98 has no single recall mark. Left from the sensitivity read: the tax and trades of free foreign residents (no room on day 95), the stem of s08-P97-10, and the Ithome return terms.
+- **Browser checks:** theacropolismuseum.gr stele with decrees of Athena Nike (priestess's pay); worldhistory.org article 927 (landholding, seclusion, priestesses); and as background, the Acropolis Museum work program, worldhistory.org Helots, Durham repository on Lesis.
+- **Biology is closed.** Gate clean, sample 0.9 a day, report in docs/reviews/biology/grade-close-2027-01-01.md.
+- **Tally adds:** World Geography II 8.3: 5 in 6 days.
