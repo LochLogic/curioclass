@@ -1960,3 +1960,10 @@ math-grade-6,8,key,2027-01-01,fail,yes,docs/reviews/math-grade-6/key-read-u8-202
 math-grade-6,8,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-6/key-read-u8-20270101-b.md,math-grade-6-u08-20270101-1,
 math-grade-6,8,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/key-read-u8-20270101-c.md,math-grade-6-u08-20270101-3,
 math-grade-6,C,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/answer-key-math-grade-6-uC-2026-12-25.md,math-grade-6-uc-20270101-1,
+chemistry,3,key,2027-01-01,fail,partial,docs/reviews/chemistry/key-read-u3-20270101-a.md,chemistry-u03-20270101-1,"The scoring note for day 40 task s03-T2a requires scattering, which its question does not ask for, so a right answer is marked incomplete.; not settled: s03-X34; answer seen before reveal: s03-R1, s03-R2"
+chemistry,3,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-u3-20270101-b.md,chemistry-u03-20270101-2,"The printed coast sheet (u03-3/coast.md) lacks the sentence Show how water faces each ion, which the s03-T1a scoring note requires."
+chemistry,3,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-settle-u3-20270101-a.md,chemistry-u03-20270101-2,
+us-history-i,6,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-u6-20270101-a.md,us-history-i-u06-20270101-1,
+math-grade-6,8,key,2027-01-01,fail,yes,docs/reviews/math-grade-6/key-read-u8-20270101-a.md,math-grade-6-u08-20270101-2,not settled: s08-X146
+math-grade-6,8,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-6/key-read-u8-20270101-b.md,math-grade-6-u08-20270101-1,
+math-grade-6,8,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/key-read-u8-20270101-c.md,math-grade-6-u08-20270101-3,
