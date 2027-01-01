@@ -512,3 +512,9 @@ Needs these reads leave for other sections:
 - Soft: sC-P46-2's stem says the last output is wrong. Days 47 and 49 spill a few lines onto side two.
 - **World Geography II 8.4 (day 120) passed after a rewrite.** Six serious faults in 1 day. One was named in Codex's last check. Day 121 must hand back s08-X120 and use five of its seven Warm-up minutes for written corrections.
 - **Blind key read owed in unit 8, added by 8.4:** s08-P120, P120-1 to 4, P120-6, P120-7, P120-9, P120-10 and X120. P120-5 and P120-8 are gone.
+
+## Added 2027-01-01, 07:45
+
+- Math 7 course checks (unit C): the blind key read passed on 10 of 10 items, and five small faults are logged. Days 45 and 46 can go in a batch.
+- Civics 7.5 (days 112 to 114): final read and sensitivity read passed, 10 serious faults in 3 days. For 7.6: day 115 returns E114 with repair for errors J and V; days 117 and 119 return the shoreline drafts; day 119 gives error R its Institutions route; the same routes for no internet and for DC, territories and Tribal Nations are needed. Key read list for unit 7 adds s07-X112, X113b, X114, P112-5, P112-7, P112-8, P113-2, P113-6, P113-7, P114-4 to P114-8.
+- US History I 9.2 sensitivity read: pass with nine fixes. Open question for 9.1: the nine report choices on day 143 include neither Puerto Rico nor Guam. Also 9.1 references.md line 23 should follow the Veracruz wording.
