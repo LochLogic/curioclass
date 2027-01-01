@@ -15,7 +15,7 @@ s01-X6,91941ff9d834b3e8,0f4c94120ae7f984,math-grade-7-u01-20261230-1,2026-12-30,
 s01-X7,0af9e7670bc0380a,1f7a9696a2133986,math-grade-7-u01-20261229-1,2026-12-29,
 s01-X8,569d8b36efd2396d,fdeb6b6f14c72b9c,math-grade-7-u01-20261229-1,2026-12-29,courses/math-grade-7/u01-1/measuring-kit.md=be3b0c44298fc1c14.3b26ca0cccc9230f; courses/math-grade-7/u01-3/drawing-square.md=be3b0c44298fc1c14.52985705174d4e2b
 s01-X9,f4d27b11d4e87239,7a342d3a7adadc27,math-grade-7-u01-20261229-1,2026-12-29,courses/math-grade-7/u01-1/measuring-kit.md=be3b0c44298fc1c14.3b26ca0cccc9230f
-s02-E1a,081e0ed759f03398,454b51d2b5141d94,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.2a1251c7321caa5f
+s02-E1a,081e0ed759f03398,baf5d40621753f3a,math-grade-7-u02-20261231-2,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E1b,c57b801966f5fc18,5314eba6710db67d,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E1c,9ba60099813f8668,d538b262f1e518d9,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E1d,ca97e241a3eef134,863b758ee68e6e66,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
@@ -23,11 +23,12 @@ s02-E1e,85024e25677cc0a3,353d9d8c25447e21,math-grade-7-u02-20261231-1,2026-12-31
 s02-E2a,55dcc87cb7e6bf63,d03cb1a9c33101bb,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E2b,53bd216aac30c95e,fab6afbad8742279,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E2c,70e9eb5576f5f9a9,3f550449af5b755c,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
+s02-E2d,192251d6a415cf20,78ff33c166a7c706,math-grade-7-u02-20261231-2,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E2e,6d322a148e0510d7,edeb55ecfc186707,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E3a,820c2233bf68fa49,5df0b54ab12b0c2f,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
-s02-E3b,c109425e3f1042d3,bcc544ac1f28a29c,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
+s02-E3b,c109425e3f1042d3,bcc544ac1f28a29c,math-grade-7-u02-20261231-2,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E4a,faddf385ecbe31c0,93a29227616207eb,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
-s02-E4b,a3859df481332eb5,980585d3b5d7f48c,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.2a1251c7321caa5f
+s02-E4b,71fb333ea87518e1,980585d3b5d7f48c,math-grade-7-u02-20261231-2,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E4c,4a6227e3e3b9ef10,0cc99b58b75e3d14,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-E4d,17794f216c74ed5c,e26ed9b718d91266,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/d032.md=be3b0c44298fc1c14.9b058615ea19861d; courses/math-grade-7/u02-5/linked.md=be3b0c44298fc1c14.cd20024c0aaa6a86
 s02-M1a,e175647620503016,3adb00f88aa90e28,math-grade-7-u02-20261230-3,2026-12-30,courses/math-grade-7/u02-2/d021.md=be3b0c44298fc1c14.cb1cb1e6b4d7124b; courses/math-grade-7/u02-2/directions.md=be3b0c44298fc1c14.ce6cc32a32179f6b
@@ -51,8 +52,10 @@ s02-X24a,2a8fa50835d27302,45d414ec333dc1af,math-grade-7-u02-20261230-3,2026-12-3
 s02-X24b,27b3840f5fa78dfb,f7ad27168798cf08,math-grade-7-u02-20261230-2,2026-12-30,courses/math-grade-7/u02-3/tank.md=be3b0c44298fc1c14.1b66e1fa7a6caa93
 s02-X25a,7b8ff327b9be6bc0,b9e2c84d4e3b76f6,math-grade-7-u02-20261230-2,2026-12-30,courses/math-grade-7/u02-3/site-cart.md=be3b0c44298fc1c14.05de670b463385df
 s02-X25b,e30380066dc97fa4,fb711526a71be9d2,math-grade-7-u02-20261230-2,2026-12-30,courses/math-grade-7/u02-3/site-cart.md=be3b0c44298fc1c14.05de670b463385df
-s02-X27,1d07eff5eec0b150,3df11fc9817b00ea,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-4/graph-27.md=be3b0c44298fc1c14.f2671bc2f3dde673
+s02-X26,cf83bb14f93a6dc1,261197630c4c1ca9,math-grade-7-u02-20261231-2,2026-12-31,courses/math-grade-7/u02-4/graph-26.md=be3b0c44298fc1c14.9221a01f99f72df8
+s02-X27,070a99b8b83cdc8f,3df11fc9817b00ea,math-grade-7-u02-20261231-2,2026-12-31,courses/math-grade-7/u02-4/graph-27.md=be3b0c44298fc1c14.f2671bc2f3dde673
 s02-X28,d335afb61e8e92d3,34e43f293daec9c7,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-4/graph-28.md=be3b0c44298fc1c14.9df7fb2b2975fc32
 s02-X29,024ac5c61e96527f,c98b51ddf70730ff,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-4/graph-29.md=be3b0c44298fc1c14.b49912a38c068eeb
 s02-X30,c9723fdc4d9c1ad2,1c458fb936828bf3,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/graph-30.md=be3b0c44298fc1c14.324ddebbc4a8505e
+s02-X31,e4e25bdcf3aaa554,4066fa6b094f0d5e,math-grade-7-u02-20261231-2,2026-12-31,courses/math-grade-7/u02-5/graph-31.md=be3b0c44298fc1c14.d10b32eff25744c1
 s02-X33,70d055be172928c9,55143874cbe14c3a,math-grade-7-u02-20261231-1,2026-12-31,courses/math-grade-7/u02-5/graph-33.md=be3b0c44298fc1c14.1c4dd5bffd1925a9
