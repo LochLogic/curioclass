@@ -9,13 +9,13 @@ credit: Curio Class. Historical sources credited in the text and course source l
 
 Keep this log for day 160. Use roles only. Include no personal details.
 
-Date ______ Question ______
+Date ______ Question ______ Sources ______
 
 Evidence from each record ______
 
 Decision and reason, including why another option fits less well ______
 
-Waiting counts equally. Give your teacher or parent a separate numbered report or request. Government students log the earlier choice and outcome without acting again. Only adults use adult contact details outside class. Keep any invented case inside class.
+Waiting counts equally. On numbered paper explain delay or draft a report or request for your teacher or parent. For Government file Earlier action review instead. Only adults use adult details outside. Keep inventions in class.
 
 {work}
 

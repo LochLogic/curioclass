@@ -13,6 +13,6 @@ Invented. Read your assigned line only.
 
 **Investigation** Two bulletins cite one interview.
 
-**Work** A hiring rule admits only experienced clerks.
+**Work** A clerk vacancy requires 12 months of clerical experience. Lee has 6. Who is excluded? Explain why and narrow the claim.
 
 **Voting** Governors endorse a proposal before legislatures vote.

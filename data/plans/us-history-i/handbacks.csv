@@ -248,9 +248,9 @@ from_day,to_day,what,where,minutes,error,note
 127,128,Policy dossier,Warm-up,3,,"Written comments on both periods, sources and limit. Return the exit at the same time."
 130,131,Organization investigation,Warm-up,3,,"Written comments on aims, tactics, exclusions and sources. Return the exit at the same time."
 127,136,Policy dossier,Warm-up,5,,Revise citation and claim from written feedback. Collect separately.
-136,138,Policy dossier revision,Check,0,,"After class, score only the changed source and claim."
+136,138,Policy dossier revision,Check,0,,"Before the full sitting and release of assessment feedback, supervise five separate minutes per missing study with original comments and sources. Collect each and leave pending until complete. After class score only the changed source and claim."
 130,137,Organization investigation,Warm-up,5,,Revise citation and claim from written feedback. Collect separately.
-137,138,Organization investigation revision,Check,0,,"After class, score only the changed source and claim."
+137,138,Organization investigation revision,Check,0,,"Before the full sitting and release of assessment feedback, supervise five separate minutes per missing study with original comments and sources. Collect each and leave pending until complete. After class score only the changed source and claim."
 138,139,s08-E1 s08-E2 s08-E3 s08-E4 s08-E5 s08-E6 s08-E7 s08-E8,Groups,5,,"After independent paragraph, return checks and both revised studies privately."
 139,140,s08-E9 s08-X139,Warm-up,1,,"Private folder pickup only. Route closing claim A and exit I, L, M or G to On your own."
 137,160,Decision and response log,Warm-up,1,,Retrieve dated evidence or note no response.
@@ -294,4 +294,4 @@ from_day,to_day,what,where,minutes,error,note
 131,132,s08-P132-2,Teach,2,J,Continuing J only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P132-7.
 131,132,s08-P132-3,On your own,2,G,Continuing G only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P132-8.
 131,132,s08-P131-2,Teach,2,E,Minutes 3 and 4. Test donor letters with P132-6 after a continuing representation miss.
-139,140,s08-E9 s08-X139,On your own,10,,"Separate from retrieval. Use Section 8.4 answers for A, I, L, M and G. Two minutes on expansion records, three on first cases, one to check, three on fresh rechecks, one to verify."
+139,140,s08-E9 s08-X139,On your own,10,,"Apart from retrieval use Section 8.4 answers with both papers and A second judgment. Narrow on expansion records 2 minutes, first cases 3, check 1, fresh rechecks 3, verify 1. Prioritize paragraph A and exit I/L/M/G, then other letters using unused Retry then Revise. Each round give 90 seconds per need for up to two or 60 each for three."
