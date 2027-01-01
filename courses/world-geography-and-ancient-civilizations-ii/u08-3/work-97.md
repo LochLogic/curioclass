@@ -8,21 +8,19 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 ---
 # What did the writer select?
 
-A later author describes earlier Athenian conflict over debt and concentrated wealth. The writer looks back across generations to explain political changes.
+A later writer looks back across generations at Athenian conflict over debt and concentrated wealth to explain political changes.
 
-Athenian Constitution 2, late fourth century BCE, public domain. Curio Class 2026 summary.
+Aristotelian school, Athenian Constitution 2, late fourth century BCE, public domain. Curio Class 2026 summary for comparing dates.
 
-In a wartime tribute Pericles praises frequent public celebrations for refreshing people. He also contrasts Athenian readiness for danger with strict preparation elsewhere. Mark language favoring his city.
+In a wartime tribute Pericles praises frequent celebrations for refreshing people. He contrasts Athenian readiness for danger with strict preparation elsewhere.
 
-Thucydides 2.38–39, fifth century BCE, reconstructed speech, public domain. Curio Class 2026 summary.
+Thucydides 2.38–39, fifth century BCE, reconstructed civic tribute, public domain. Curio Class 2026 summary for studying praise.
 
-Xenophon commends physical training for free Spartan women. He links this arrangement to hopes for strong children. That is his argument. The passage gives no testimony from the women.
+Spartan rules required physical training for free women, including running contests.
 
-Xenophon, Spartan Polity 1, fourth century BCE, public domain. Curio Class 2026 summary.
+Elsewhere in the passage Xenophon questions whether girls raised sitting at wool work would have strong children.
 
-Recall Qin government. Central officials directed regional administration.
-
-Metropolitan Museum, Qin Dynasty. Curio Class 2026 summary.
+Xenophon, Spartan Polity 1, fourth century BCE, account of institutions, public domain. Curio Class 2026 summary for examining selection.
 
 Test the idea that military needs alone explain the wartime praise.
 

@@ -12,9 +12,9 @@ Claim sheet · use clean readings. Keep completed answers away.
 
 Speech · speaker ______ recorder ______ occasion ______ detail ______
 
-Constitution · maker or school ______ date ______ detail ______
+Governing source (large initials) ______ · maker or school ______ date ______ detail ______
 
-Life comparison · Athens ______ Sparta ______ missing voice ______
+Life source initials ______ · Athens ______ Sparta ______ missing voice ______
 
 Context affecting a source ______
 

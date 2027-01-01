@@ -1350,20 +1350,20 @@ s08-P93-10,Both can win because both received votes.,,,W,No. Without a tie one t
 s08-P95-1,Sending means the director agreed.,,,J,Check against the evidence. Refusal is documented only with the reply. Sending alone leaves the decision unknown.
 s08-P95-2,The entire school agreed.,,,x,Check against the evidence. No. A proposal alone records no schoolwide decision.
 s08-P95-3,No reply proves refusal.,,,T,Check against the evidence. Submission is recorded. Neither acceptance nor refusal is documented.
-s08-P95-4,The letter proves that Lesis was free.,,,x,Check against the evidence. His legal status remains disputed.
+s08-P95-4,The letter proves that Lesis was free.,,,x,Check against the evidence. No. Either a guardian or an enslaver could have arranged the work. We lack an agreement naming his status. Accept other decisive evidence.
 s08-P95-5,All producers were free.,,,x,Check against the evidence. Identify farmers as citizens and foreign residents as participants. Making pots alone cannot establish freedom. The son describes his mother.
 s08-P95-6,Shop work settles legal status.,,,x,"Check against the evidence. The complaint concerns a shop, yet the study leaves legal status open. Accept another grounded challenge."
 s08-P96-1,Public work qualifies her to vote.,,,D,Check against the evidence. Selling challenges that description. Sales cannot qualify her for an assembly vote.
 s08-P96-2,Both use identical solid lines.,,,x,Check against the evidence. A dotted line labeled footpath works. Accept any distinct labeled mark.
 s08-P96-3,Every woman stayed inside.,,,I,Check against the evidence. Outdoor sales contradict confinement. Free women could not vote in the assembly.
-s08-P96-4,They simply went wherever they were sent.,,,x,Check against the evidence. The rebels resisted and negotiated terms to leave. Accept either supported action.
+s08-P96-4,They simply went wherever they were sent.,,,x,Check against the evidence. The rebels held Ithome against a siege or secured terms for safe departure. Require one concrete act.
 s08-P96-5,All women in Sparta had identical rights.,,,R,Check against the evidence. Some Spartiate women held substantial land. Helot women were enslaved. Athenian examples include household management and sales. Accept another grounded contrast.
 s08-P96-6,The rebels’ departure proves ownership.,,,x,Check against the evidence. The status summary describes some Spartiate women. It gives no helot woman’s own account. Accept another missing voice.
 s08-P97-1,All women had equal control of land.,,,R,Check against the evidence. Some Spartiate women held substantial land. A second example cannot establish the same status for enslaved helot women.
 s08-P97-2,The district answered only to itself.,,,x,Check against the evidence. Central government directed regional officials.
-s08-P97-3,The cultivators could freely refuse.,,,S,Check against the evidence. Spartans forced helots to farm. Providing food did not imply consent.
+s08-P97-3,The cultivators could freely refuse.,,,S,Check against the evidence. The penalty makes the grain quota compulsory. Delivery cannot show consent.
 s08-P97-4,Naming danger alone proves praise.,,,x,Check against the evidence. Refreshing people through celebrations or readiness despite different preparation casts Athens favorably.
-s08-P97-5,All women shared his purpose.,,,Q,Check against the evidence. He selects women’s physical training and connects it to his hopes for strong children.
+s08-P97-5,All women shared his purpose.,,,Q,Check against the evidence. Running contests for free women could make Spartan training seem a public investment in stronger future generations. This helps him present unusual rules as beneficial. Accept another supported inference beyond the two details.
 s08-P97-6,Xenophon already reports every woman’s view.,,,Q,Check against the evidence. Landholding is absent. A woman’s own testimony might reveal her assessment. Accept another grounded omission and source.
 s08-P98-1,Every director naturally wants more rehearsal.,,,H,Check against the evidence. Without the concert the pressure to prepare might ease. Accept another supported possibility.
 s08-P98-2,The newest building must explain growth.,,,x,Check against the evidence. Compare the start of growth with both openings. Later openings cannot explain earlier growth.
@@ -1371,9 +1371,45 @@ s08-P98-3,All sellers must agree.,,,Q,Check against the evidence. Strong sales c
 s08-P98-4,Pericles wrote the court defense.,,,x,"Check against the evidence. For example, the participation guide describes assembly debate and the court account describes sales by a woman outside that electorate. Accept equivalent attributions."
 s08-P98-5,The historian and speaker are the same person.,,,x,"Check against the evidence. For example, credit the tribute to Pericles as reconstructed by Thucydides. Accept a supported check of another passage."
 s08-P100-1,Common signs prove a single ruler.,,,A,Check against the evidence. No. Shared writing alone cannot identify the governing authority.
-s08-P100-2,A shared symbol always proves a shared ruler.,,,A,Check against the evidence. Maps need a boundary to infer rule from the symbol. A duty needs evidence of performance. Advisers may lack decision power. One speaker cannot establish another’s view. Accept an appropriate correction for the assigned route.
+s08-P100-2,A shared symbol always proves a shared ruler.,,,A,"Check against the evidence. Use the assigned letter key. Cite the initial clue, repair the mistaken link and explain the changed evidence. For example, a state boundary supports common rule while a language area alone does not. For claims check inclusion, final voters or an omitted voice as assigned."
 s08-P120-1,Finishing it proves use.,,,J,Check against the evidence. No. It establishes creation but gives no observation of visitors.
 s08-P120-2,Everyone who drafted a change could introduce it.,,,G,Check against the evidence. A council member must introduce it. Use the recorded class rule for who could contribute. Accept a labeled backup comparison.
 s08-P120-3,Delivery shows the change lasted.,,,J,"Check against the evidence. For example, a single observation cannot show that change lasted. Repeating it can test persistence better than copying the original tally. Accept another grounded comparison."
 s08-P120-4,Adding chairs increases demand by itself.,,,x,Check against the evidence. More buyers wanting seats describes increased demand. More available seats increase supply.
 s08-P120-5,The blocked door caused the wind.,,,x,"Check against the evidence. Wind loosens the tile, allowing it to fall into the doorway and obstruct it."
+s08-P95-7,The play was performed.,,,J,Check against the evidence. Acceptance is dated. A performance still needs evidence.
+s08-P96-7,Teaching grants a vote.,,,D,Check against the evidence. Teaching outside challenges confinement. Her new work gives no assembly vote.
+s08-P97-7,Both women had equal freedom.,,,R,Check against the evidence. Her enslavement contradicts equal freedom with a free Spartiate landholder.
+s08-P98-6,The date cannot affect anyone.,,,H,Check against the evidence. Less time might increase pressure to rehearse. The singers might disagree.
+s08-P95-8,Making proves use.,,,J,Check against the evidence. Making is recorded. Use would take an observation or other evidence.
+s08-P95-9,The theater refused.,,,T,Check against the evidence. Receipt alone establishes neither approval nor refusal.
+s08-P96-8,She never went out.,,,I,Check against the evidence. Deliveries disprove confinement. She lacks an assembly vote.
+s08-P97-8,Both controlled fields equally.,,,R,Check against the evidence. No. The lease shows a Spartiate owner’s control. A helot woman was enslaved.
+s08-P97-9,All women could transfer orchards.,,,R,Check against the evidence. No. The transfer shows the owner’s power. Helot women were enslaved.
+s08-P97-10,Plowing proves willingness.,,,S,Check against the evidence. Guards prevent stopping. The work is enforced.
+s08-P98-7,All runners agreed.,,,Q,Check against the evidence. Heat might make shade welcome. We lack another runner’s view.
+s08-P100-3,Both rings prove one government.,,,A,Check against the evidence. The first boundary supports common rule. The second shows language alone.
+s08-P100-4,A trail forces migration.,,,B,Check against the evidence. Different responses disprove necessity. Trails allow travel without requiring migration.
+s08-P100-5,Settlers arrived first.,,,K,Check against the evidence. Hearths suggest earlier use. The market supports contact with people already there.
+s08-P100-6,The track makes Sparta a harbor.,,,L,Check against the evidence. The valley requires a land journey. A longer track still reaches a separate port.
+s08-P100-7,The move ends the polis.,,,C,Check against the evidence. People governing territory form the polis. Moving meetings changes no jurisdiction.
+s08-P100-8,Time grants a vote.,,,D,Check against the evidence. He lacks citizen standing. More residence alone changes no voting qualification.
+s08-P100-9,The draw passes the law.,,,E,Check against the evidence. Chance selects jurors or clerks. The vote determines the case or policy.
+s08-P100-10,One charter combined both acts.,,,F,Check against the evidence. Solon’s laws precede Cleisthenes’ council. The reversed caption fails the BCE dates.
+s08-P100-11,The name guarantees inclusion.,,,M,Check against the evidence. Age and registration restrict participation. The property test narrows eligibility further.
+s08-P100-12,Both posts were elected.,,,N,Check against the evidence. A random draw is a lot. Counted preferences elect the captain.
+s08-P100-13,Listing guaranteed approval.,,,O,Check against the evidence. The agenda prepares the proposal. The assembly decides either way.
+s08-P100-14,Written restrictions guarantee justice.,,,P,Check against the evidence. Writing leaves exclusions open to challenge. Renters still lose access under the change.
+s08-P100-15,The chief is exempt.,,,U,Check against the evidence. Rank gives no exemption. Filing supplies evidence of compliance.
+s08-P100-16,Commenters decided both times.,,,G,Check against the evidence. Trustees decide for members first. Members then decide directly.
+s08-P100-17,Every group always voted.,,,W,Check against the evidence. Voting differs from agreement. Both now count majority votes.
+s08-P100-18,Delivery proves installation.,,,J,Check against the evidence. Receipt documents delivery. Inspection shows the requested change in use.
+s08-P100-19,Silence proves refusal.,,,T,Check against the evidence. Silence leaves it open. Rejection records refusal.
+s08-P100-20,The teacher’s preference settles both cases.,,,V,Check against the evidence. Unreadable bins support the vote for labels. Missing bins call for another remedy regardless of preference.
+s08-P100-21,All residents naturally praise games.,,,H,Check against the evidence. Profit may encourage praise. Loss may weaken it without determining the view.
+s08-P100-22,All women stayed indoors.,,,I,"Check against the evidence. Both examples challenge confinement, through trade and religion respectively."
+s08-P100-23,The speaker represents everyone.,,,Q,Check against the evidence. The speaker gives one view. Dissent defeats unanimity. Enslaved residents remain unheard.
+s08-P100-24,Both women gained property rights.,,,R,Check against the evidence. Control differs by status. More vines change neither the other woman’s freedom nor assembly rights.
+s08-P100-25,Both freely chose the work.,,,S,Check against the evidence. Threats rule out free refusal. The hired worker has a choice.
+s08-P100-26,Debate gives everyone a vote.,,,M,Check against the evidence. District membership restricts voting. Wider debate alone does not extend votes.
+s08-P100-27,One opinion proves agreement.,,,Q,Check against the evidence. One opinion cannot establish agreement. Dissent contradicts it. Nonattenders remain unheard. Accept another omitted voice.

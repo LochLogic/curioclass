@@ -8,17 +8,17 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 ---
 # A complaint and a sale
 
-Lesis asks for help over treatment in a metalworking shop. Scholars debate whether he was legally free. A request for help tells us about his predicament even when the legal category remains uncertain.
+Lesis asks his mother and Xenokles to intervene over mistreatment in a metalworking shop. Perhaps a guardian arranged his apprenticeship. Perhaps an enslaver placed him there.
 
-Lesis letter and Hesperia study. Curio Class 2026 summary of testimony and interpretation.
+Lesis’s appeal, fourth century BCE. D. Jordan, 2000, interprets the letter. Curio Class 2026 paraphrase for weighing evidence.
 
-Some prosperous households treated women’s work inside the home as an ideal. Women also took public religious roles. In a courtroom defense a speaker describes family need and answers a claim about his mother selling ribbons. Whose account of her work survives?
+Some wealthy households valued women staying home. Women also held public religious roles. Defending his citizenship in court, a speaker cites family need when discussing his mother’s ribbon sales.
 
-Against Eubulides 31–35, fourth century BCE, and Women in Ancient Greece. Curio Class 2026 summaries.
+Demosthenic defense, Against Eubulides 31–35, fourth century BCE. M. Cartwright, 2016, social history. Curio Class 2026 paraphrase for comparing roles.
 
-Citizen farmers grew crops. Potters made vessels. Foreign residents took part in economic life. Athenian enslavers forced people to labor in households, workshops and silver mines. An occupation alone cannot settle someone’s freedom.
+Citizen farmers grew crops. Potters made vessels. Foreign residents traded. Athenian enslavers forced people to labor in households, workshops and silver mines.
 
-Western Civilization 3, social history. Curio Class 2026 summary.
+Western Civilization authors, 2021, chapter 3, social history. Curio Class 2026 paraphrase for sorting work.
 
 Sort details under work, legal standing or unresolved question. Mark where two categories overlap.
 

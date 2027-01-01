@@ -8,17 +8,17 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 ---
 # Reading a departure
 
-After prolonged resistance at Ithome, rebels including helots agreed to leave the Peloponnese under terms. Athens helped resettle them at Naupactus. Mark evidence that people acted against their subjection.
+Rebels including helots held Ithome through a long siege. They secured safe passage out of the Peloponnese on condition they never return. Athens helped them settle at Naupactus.
 
-Thucydides 1.103, fifth century BCE, public domain. Curio Class 2026 narrative summary.
+Thucydides 1.101–103, fifth century BCE, war history, public domain. Curio Class 2026 summary for tracing actions.
 
-Spartans enslaved helots and forced them to produce food for citizen households. That production helped sustain a system with extensive military training for male citizens. Surviving outside accounts leave many voices unheard.
+Spartans enslaved helots and forced them to produce food for citizen households. This sustained a system of extensive military training for male citizens. Outside accounts leave many voices unheard.
 
-Hodkinson and Hall on helotage and World History Encyclopedia, Sparta. Curio Class 2026 scholarship summary.
+Hodkinson and Hall, 2011, study helotage. M. Cartwright, 2013, describes Sparta. Curio Class 2026 paraphrase for examining labor.
 
-Spartiate means belonging to the Spartan citizen group and its families. Some Spartiate women controlled substantial land. Political decisions in the assembly belonged to male citizens. Property evidence from these families cannot describe helot women’s lives.
+Some Spartiate women controlled substantial land. Assembly decisions belonged to male citizens. We have no account here from a helot woman.
 
-World History Encyclopedia, Sparta and Women in Ancient Greece. Curio Class 2026 status summary.
+M. Cartwright on Sparta and women, 2013 and 2016, social history. Curio Class 2026 paraphrase for comparing status.
 
 Compare what the departure report and the labor study reveal about freedom.
 
