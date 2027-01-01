@@ -80,14 +80,6 @@ M · [[s08-P100-26]]
 
 Q · [[s08-P100-27]]
 
-Revise one response alone. Test the change below.
+## Independent practice
 
-Maps · A pass reaches a neighboring village. What could move along it? __________________
-
-Institutions · A judge posts every required hearing notice. How can a reader check compliance? __________________
-
-Procedure · Nine members vote on meeting sites. Five choose the garden. Does it have a majority? __________________
-
-Life and perspective · A workshop visitor praises neat benches. A maker reports rushed breaks. What might the visit miss? __________________
-
-Correction ______ evidence ______ new reasoning ______
+Turn to your assigned new case on the student page. Work alone in your notebook.

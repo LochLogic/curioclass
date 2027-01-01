@@ -12,7 +12,7 @@ A later writer looks back across generations at Athenian conflict over debt and 
 
 Aristotelian school, Athenian Constitution 2, late fourth century BCE, public domain. Curio Class 2026 summary for comparing dates.
 
-In a wartime tribute Pericles praises frequent celebrations for refreshing people. He contrasts Athenian readiness for danger with strict preparation elsewhere.
+In a wartime tribute Pericles praises public games and religious sacrifices throughout the year for refreshing people. He contrasts Athenian readiness for danger with strict preparation elsewhere.
 
 Thucydides 2.38–39, fifth century BCE, reconstructed civic tribute, public domain. Curio Class 2026 summary for studying praise.
 
@@ -22,7 +22,7 @@ Elsewhere in the passage Xenophon questions whether girls raised sitting at wool
 
 Xenophon, Spartan Polity 1, fourth century BCE, account of institutions, public domain. Curio Class 2026 summary for examining selection.
 
-Test the idea that military needs alone explain the wartime praise.
+How could praising shared games and religious sacrifices serve the speaker’s wartime purpose? Use this in your written response.
 
 Evidence __________________________
 
