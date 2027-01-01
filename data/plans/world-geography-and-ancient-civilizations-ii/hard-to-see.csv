@@ -84,3 +84,11 @@ day,idea,kind,note
 83,The same moment can fall on different dates across a line,moves,Travel across the calendar boundary changes the day label even before a clock advances.
 84,The same hour appears on successive dates,many tries,Counting back to the original instant checks both the weekday and the time.
 86,One wrong time can come from two different decisions,hidden,A reversed offset and a missed midnight need different repairs.
+87,Language and political borders,hidden,A shared language can connect communities under separate governments.
+88,A journey from valley to harbor,moves,A traveler can reach ships by first crossing land.
+89,Membership and voting rights,hidden,The same government can make decisions affecting people with unequal rights to participate.
+90,Choosing someone and deciding an issue,moves,A draw can select jurors who then hear evidence and reach a verdict.
+91,Influence without a vote,hidden,Someone can supply the reason for a change while others hold the deciding votes.
+92,Access to discussion and decision power,hidden,The author of a change might need someone else to introduce it.
+93,Authority to make a change,hidden,A promising plan needs someone able to carry it out under the stated conditions.
+94,A first observation and a lasting change,hidden,A step can be verified today even when its later effect is unknown.
