@@ -125,3 +125,11 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **Owed to section 7.6, d141 Tomorrow:** change "Keep both graphs for five minutes of day 143 Teach." to "Keep both graphs for five minutes of day 143 Together." Renew that day's read record after the change.
 - **Blind key read:** `s08-P142-16`, `s08-P142-17`, `s08-P143-15` and `s08-P144-16` are new, and `s08-P143-5` is reworded.
 - **Soft:** day 142 has 395 words against a limit of 400.
+
+## ELA 7 3.6 read (days 82 to 86)
+
+- **Owed to section 4.1, d087 (plan `u04-1.md` and the page), On your own:** add "In minutes 1 to 5, readers with a nearly or not yet E86 repair correct one fresh line by route C, M, N, G or R and check it privately. Start membership conferences after."
+- **Before use:** day 84's two-author mark (A9) can't be recorded until both accounts name distinct writers.
+- **Soft:** marking for days 83 to 85 totals 580 minutes before day 86.
+- **Reading:** day 84's two registered cold texts (414 words) sit outside the page cap and are held by their nine reading minutes, as in section 2.3.
+- **Not checked:** the CDC polio vaccines page (H2).
