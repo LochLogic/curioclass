@@ -47,7 +47,7 @@ Hide Compare. Draw and explain your row. Show another way, then work backward. U
 |---|---|---|
 | A lengths | Mark the radius on a diameter of 34 cm. | A 47 cm diameter gives a 47 cm radius. |
 | G | Label the ratio around per unit across for 29 cm across and 29π cm around. | For 41 across and 41π around, the rate is 1/π around per unit across. |
-| B or C | Find the area of a disk of radius 13 cm. Label one tile. For estimate practice use 3.14 for π. | A radius of 11 cm gives area 22π cm² or 121π cm. Correct your assigned error. |
+| B or C | Find the area of a disk of radius 13 cm. Label one tile. For estimate practice use 3.14 for π. | B. Radius 11 cm gives area 22π cm².<br>C. Radius 20 cm gives area 400π cm. |
 | D | Find one lap around a circular path of diameter 31 m. | A lap at radius 14 m takes 196π m. |
 | E | Show how a rim of 46π cm divides between the two long edges. | One edge takes all 37π cm of a new rim. |
 | F arcs | Compare the edges made by twelve and twenty-four equal wedges. | “60 equal wedges make a rectangle.” Correct this. Compare straightedge gaps for 60 and 24 equal wedges of the same disk. |
@@ -62,6 +62,8 @@ A lengths. Double the radius on a number line. H. Graph your table and read the 
 
 **During the scan.** Mark where methods differ or explain agreement. Make two new cases for your row using 50 to 59, or 4 and 6 for wedge counts. Solve each forward and backward. Invent an error. At the signal, revise or explain how your drawings disprove your error.
 
-My old step or claim __________________________
+My old step or claim _________________________________________________________
 
-My new evidence _____________________________
+My new evidence ______________________________________________________________
+
+__________________________________________________________________________

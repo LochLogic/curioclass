@@ -15,7 +15,7 @@ Mark the pieces that support your area rule.
 
 Use a separate sketch for each new disk. Record the area beside each sketch.
 
-<div><svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="117mm" viewBox="0 0 160 117"><g fill="none" stroke="black" stroke-width=".4"><rect x="2" y="1" width="156" height="55"/><rect x="2" y="60" width="156" height="55"/></g></svg></div>
+<div><svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="100mm" viewBox="0 0 160 100"><g fill="none" stroke="black" stroke-width=".4"><rect x="2" y="1" width="156" height="47"/><rect x="2" y="51" width="156" height="47"/></g></svg></div>
 
 
 
