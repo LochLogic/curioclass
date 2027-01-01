@@ -473,3 +473,7 @@ Needs these reads leave for other sections:
 - **Key reads, with unit 4:** s04-P45-5 (new stem, key and sheet), besides those listed above.
 - Soft: copying the salt grid in 60 seconds on day 45 is tight.
 - Tally add: Chemistry 4.2 had 3 serious faults in 4 days.
+
+## World History II day 75
+
+- **Still to write.** Its source problem is settled, but the lane marks job 044 (sections 6.1 to 6.3) as done, so it never goes back for the day. Reopen job 044 in the lane's done list while the lane is stopped for the 6.4 hand-over. It then writes only the missing day. Section 6.1 gets its first full read after that, and then unit 6 its blind key read.
