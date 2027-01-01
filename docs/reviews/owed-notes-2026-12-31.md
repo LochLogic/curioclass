@@ -64,3 +64,72 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - Watch in a first class: 15 talks in 15 minutes on days 19 and 20 (about 70 seconds each with changeover).
 - Day 22 (unwritten) must hand back X21. Spanish read of family.md. Browser check: splcenter.org guide (403).
 - ELD 3-5 1.1 key softs (blind read passed 2026-12-30): W key add "Any piece that is true to the page and does each thing on the writing page's list is right too. Headings such as 'At the Depot' and 'At the Square' fit."; W and X12 scoring note "Judge each part on its own"; I2 "Judge the facts against the page's main idea, even if the first answer missed it."
+
+## Chemistry 3.1 read (days 32 and 33), owed to sections 3.2 and 3.3
+
+- **d034 Warm-up, add:** "Return the six numbered masters too. Everyone records table number, decision and correction, then checks a neighbor's entry against the master."
+- **d034 at 45, add:** "In the first two copying minutes check the cued airflow mark, matched or fresh starts. Check the fixed reference during viewpoint work."
+- **d034 home Plan, add:** "Verify the decision and cued airflow mark."
+- **d035, d036 and d037 On your own, d038 On your own, d039 Warm-up, add:** "Students with today's dated cue make that second try in the minute it names. Check it."
+- **Source C3S9** (National Park Service, Sedimentary Rocks): the page gave a site error in a browser on 2026-12-31. Open it again before unit 3 closes.
+
+## World History I 9.2 read (days 129 to 132), owed to section 9.1
+
+- **d128:** collect the exit tickets and the paragraph cues that day 129 hands back.
+
+## Biology 10.1 read (days 141 to 145), owed to sections 10.2 and the unit plan
+
+- **d146 On your own, and u10-2.md, add:** "Continuing D misses answer [[s10-P145-7]] from Resource checks in place of the second protection sketch, on both schedules: 60 seconds alone, 50 to check ten boards, ten to confirm two versus four species."
+- **s10.md field 8, change to:** "Allow $2.10 for 70 printed sides at first use (60 for day 154, ten reusable Quota grids)."
+- **d148:** change "version index" to "Portfolio index", name it in materials, then add 148 to its materials.csv row.
+- **Blind key read:** `s10-P141-7` is new.
+- **Soft:** day 143's 50-second exit turns are tight.
+- **Source B10-6** (background only): the file was too large to open for the reader. Open it in a browser before unit 10 closes.
+
+## World History II 5.4 read (days 68 to 72), owed to section 6.1
+
+- **Decided by the lead:** exit ticket 70 stays closed through the day 71 sitting and returns on day 72, as unit 4 does with exit ticket 56.
+- **u06-1.md line 19:** replace "Section 5.4 closes its retry before day 73." with "Day 73 returns E72 from section 5.4."
+- **u06-1.md line 63:** replace "Day 73 receives no pending paper." with "Day 73 returns E72."
+- **Day 73 Warm-up, add:** "Pass back E72 in folders with its one-line correction."
+- **Day 73 On your own, add to the five guided minutes:** "Use the matching E72 retry."
+- **Soft:** no day 71 cue uses the P4 map.
+- **Browser check done by the lead:** Hansard, September 28, 1938, opens in a browser. It sets out three alternatives and says a war there could become a general conflagration, which supports the line on exit ticket 70.
+
+## Math 7 2.4 read (days 26 to 29), owed to section 2.5
+
+- **d030 On your own:** replace "Instead meet yesterday's group" through "reciprocal rate." with: "Instead use Graph 29 with yesterday's group. For three minutes exchange headings (error G) or label the reciprocal (error B). In minute four give [[s02-P29-14]] or [[s02-P29-13]] alone. In minute five check (114,6) or 1/23 minute per liter. In minutes 6 to 7 anyone still missing redoes that Graph 29 feature alone for 30 seconds."
+- **d030 at 40:** replace "spend the first two minutes exchanging headings, then plot" with "keep all five repair minutes, then plot".
+- **d030 materials:** "returned work" becomes "returned Graph 29". Then set that row's `used_days` in materials.csv to `29 30`.
+- **Soft:** day 22's error cue shows exit ticket 29's rates (8 and 1/8).
+- **Sources opened by the lead:** the four base lesson pages (lessons 10 to 13) open, and each states Creative Commons Attribution 4.0.
+
+## Math 6 8.2 read (days 145 and 146), owed to section 8.3
+
+- **d147 and d148:** replace "If a previous retry still needs work, change one value on that task and use it instead." with "Keep these minutes for the newest exit."
+- **d147 Teach, add:** "During the last two minutes of tracing the total, students with day 146 stars redo their construction retry from the section 8.2 opener, one minute to try and one to check."
+- **d148 Teach, add:** "While others replace counters, students with day 147 stars move one mark from the last bin to the third, one minute to try and one to check."
+- **d147 and d148:** give the 8.2 opener's combined-calendar returns a place on both pages.
+- **Blind key read:** `s08-P145-5` and `s08-P146-6` have new numbers, and `s08-P146-16` is new.
+
+## US History I 8.1 read (days 123 to 128), owed to section 8.2
+
+- **d129 On your own, add:** "For a continuing day 128 miss, write for six minutes and use the last two for the reform board case on the Unit 8 evidence record, also at home." (serious)
+- **d129 Warm-up:** replace "everyone instead tests both jobs" with "students who missed test only the first job. Others test both".
+- **d129 materials, add:** "Who could act?"
+- **Blind key read:** `s08-P123-5`, `s08-P128-4` and `s08-P128-9` have new keys.
+- **Reading load, day 126:** about 325 words alone on the longest route. It holds only while the teacher reads the prompts aloud in stages, as the page says.
+
+## Math 6 8.1 read (days 142 to 144)
+
+- **Owed to section 7.6, d141 Tomorrow:** change "Keep both graphs for five minutes of day 143 Teach." to "Keep both graphs for five minutes of day 143 Together." Renew that day's read record after the change.
+- **Blind key read:** `s08-P142-16`, `s08-P142-17`, `s08-P143-15` and `s08-P144-16` are new, and `s08-P143-5` is reworded.
+- **Soft:** day 142 has 395 words against a limit of 400.
+
+## ELA 7 3.6 read (days 82 to 86)
+
+- **Owed to section 4.1, d087 (plan `u04-1.md` and the page), On your own:** add "In minutes 1 to 5, readers with a nearly or not yet E86 repair correct one fresh line by route C, M, N, G or R and check it privately. Start membership conferences after."
+- **Before use:** day 84's two-author mark (A9) can't be recorded until both accounts name distinct writers.
+- **Soft:** marking for days 83 to 85 totals 580 minutes before day 86.
+- **Reading:** day 84's two registered cold texts (414 words) sit outside the page cap and are held by their nine reading minutes, as in section 2.3.
+- **Not checked:** the CDC polio vaccines page (H2).

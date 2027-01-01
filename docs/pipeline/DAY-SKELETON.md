@@ -27,7 +27,8 @@ already decides, and leaves marked holes for the rest.
   once), and which task forms the last two weeks already gave.
 - **Carried scored work:** materials.csv names the work with `scored`. Use `yes` for all later assessment uses
   or `yes` followed by the specific score days. The skeleton checks for a handbacks.csv return in the feedback
-  window and flags work dated to the first day a sampled code is taught (UNIT-PLAN field 5). Handbacks.csv names
+  window and flags work dated to the first day a code it is scored on is taught (UNIT-PLAN field 5). Assessment
+  items that say "Scored from" and name the work give its codes; if none does, every code of the day counts. Handbacks.csv names
   items or tasks, so check the plan to confirm the return covers that work. Hand-offs into the assessment
   do not count as feedback returns. Blank and invalid marks stop later assessment uses of that row. Older
   tables without the column still use the old name and copy-count rule.

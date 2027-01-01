@@ -9,15 +9,17 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 
 **A magnified world.** In Hooke’s enlarged view a flea looks covered in armor. Is that a description or an explanation of its survival?
 
-**Another observer.** Leeuwenhoek made his own lenses. Hooke tried to reproduce his observations, but details of lens making were hard to learn. Enlarging a blur does not separate its parts. Instruments then could not distinguish viruses.
+**Another observer.** Leeuwenhoek made lenses. Hooke tried to repeat his observations, but lens making details were hard to learn. Enlarging a blur need not separate its parts. These early microscopes could not resolve most individual viruses.
 
-Oxford History of Science Museum and Biology 2e §21.1, paraphrased.
+Oxford History of Science Museum, Cocquyt and colleagues and Biology 2e §21.1, paraphrased.
 
 **Sky record.** A telescope revealed changes in the lit part of Venus. A drawing records an appearance. A hypothesis proposes an explanation that evidence could test.
 
 Museo Galileo and Understanding Science, paraphrased.
 
-Trace possible revisions. Start one line with a question and one with a surprise.
+**Invented example.** A second look confirms tiny hairs on one leaf. Examining other leaves of the same kind helps show how common the hairs are.
+
+Trace revisions from a question on one path and a surprise on the other. On the microscope path, show how examining one specimen or several affects your claim.
 
 **Telescope**
 
