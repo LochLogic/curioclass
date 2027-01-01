@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-Invented for practice. A number before a formula multiplies the whole group. Rebuild the formation record starting with 112 g N₂. Draw one labeled group per mole on the back. Complete the equation and table.
+Invented for practice. A number before a formula multiplies the whole group. Rebuild the formation record starting with 112 g N₂. Draw one labeled group per mole. Complete the equation and table.
 
 {tall}
 
