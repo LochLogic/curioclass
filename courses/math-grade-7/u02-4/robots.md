@@ -2,7 +2,7 @@
 piece: blank
 course: math-grade-7
 unit: 2.4
-version: draft 2
+version: draft 3
 credit: ours
 ---
 # Robot paths
@@ -18,3 +18,42 @@ Place a guide at the same time on each graph. Each small vertical step is 2 mete
 Use matching scales for your own travel graphs.
 
 <div><svg xmlns="http://www.w3.org/2000/svg" width="78mm" height="86mm" viewBox="0 0 78 86" role="img" aria-label="   grid"><g stroke="black" stroke-width=".45" fill="none"><text x="4" y="5" font-size="4" font-family="sans-serif" text-anchor="start" stroke="none" fill="black">   </text><text x="42.5" y="85" font-size="3.8" font-family="sans-serif" text-anchor="middle" stroke="none" fill="black"></text><path d="M13.0 9V75" stroke="#999" stroke-width=".22"/><path d="M17.917 9V75" stroke="#999" stroke-width=".22"/><path d="M22.833 9V75" stroke="#999" stroke-width=".22"/><path d="M27.75 9V75" stroke="#999" stroke-width=".22"/><path d="M32.667 9V75" stroke="#999" stroke-width=".22"/><path d="M37.583 9V75" stroke="#999" stroke-width=".22"/><path d="M42.5 9V75" stroke="#999" stroke-width=".22"/><path d="M47.417 9V75" stroke="#999" stroke-width=".22"/><path d="M52.333 9V75" stroke="#999" stroke-width=".22"/><path d="M57.25 9V75" stroke="#999" stroke-width=".22"/><path d="M62.167 9V75" stroke="#999" stroke-width=".22"/><path d="M67.083 9V75" stroke="#999" stroke-width=".22"/><path d="M72.0 9V75" stroke="#999" stroke-width=".22"/><path d="M12 74.0H72" stroke="#999" stroke-width=".22"/><path d="M12 68.583H72" stroke="#999" stroke-width=".22"/><path d="M12 63.167H72" stroke="#999" stroke-width=".22"/><path d="M12 57.75H72" stroke="#999" stroke-width=".22"/><path d="M12 52.333H72" stroke="#999" stroke-width=".22"/><path d="M12 46.917H72" stroke="#999" stroke-width=".22"/><path d="M12 41.5H72" stroke="#999" stroke-width=".22"/><path d="M12 36.083H72" stroke="#999" stroke-width=".22"/><path d="M12 30.667H72" stroke="#999" stroke-width=".22"/><path d="M12 25.25H72" stroke="#999" stroke-width=".22"/><path d="M12 19.833H72" stroke="#999" stroke-width=".22"/><path d="M12 14.417H72" stroke="#999" stroke-width=".22"/><path d="M12 9.0H72" stroke="#999" stroke-width=".22"/><path d="M13 9V74H72" /></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="78mm" height="86mm" viewBox="0 0 78 86" role="img" aria-label="   grid"><g stroke="black" stroke-width=".45" fill="none"><text x="4" y="5" font-size="4" font-family="sans-serif" text-anchor="start" stroke="none" fill="black">   </text><text x="42.5" y="85" font-size="3.8" font-family="sans-serif" text-anchor="middle" stroke="none" fill="black"></text><path d="M13.0 9V75" stroke="#999" stroke-width=".22"/><path d="M17.917 9V75" stroke="#999" stroke-width=".22"/><path d="M22.833 9V75" stroke="#999" stroke-width=".22"/><path d="M27.75 9V75" stroke="#999" stroke-width=".22"/><path d="M32.667 9V75" stroke="#999" stroke-width=".22"/><path d="M37.583 9V75" stroke="#999" stroke-width=".22"/><path d="M42.5 9V75" stroke="#999" stroke-width=".22"/><path d="M47.417 9V75" stroke="#999" stroke-width=".22"/><path d="M52.333 9V75" stroke="#999" stroke-width=".22"/><path d="M57.25 9V75" stroke="#999" stroke-width=".22"/><path d="M62.167 9V75" stroke="#999" stroke-width=".22"/><path d="M67.083 9V75" stroke="#999" stroke-width=".22"/><path d="M72.0 9V75" stroke="#999" stroke-width=".22"/><path d="M12 74.0H72" stroke="#999" stroke-width=".22"/><path d="M12 68.583H72" stroke="#999" stroke-width=".22"/><path d="M12 63.167H72" stroke="#999" stroke-width=".22"/><path d="M12 57.75H72" stroke="#999" stroke-width=".22"/><path d="M12 52.333H72" stroke="#999" stroke-width=".22"/><path d="M12 46.917H72" stroke="#999" stroke-width=".22"/><path d="M12 41.5H72" stroke="#999" stroke-width=".22"/><path d="M12 36.083H72" stroke="#999" stroke-width=".22"/><path d="M12 30.667H72" stroke="#999" stroke-width=".22"/><path d="M12 25.25H72" stroke="#999" stroke-width=".22"/><path d="M12 19.833H72" stroke="#999" stroke-width=".22"/><path d="M12 14.417H72" stroke="#999" stroke-width=".22"/><path d="M12 9.0H72" stroke="#999" stroke-width=".22"/><path d="M13 9V74H72" /></g></svg></div>
+
+<h1 style="page-break-before:always">Robot paths on common axes</h1>
+
+Name ______________________________
+
+Invented for practice.
+
+Draw one vertical guide at 4 minutes through both rays. Each small vertical step is 2 meters.
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="154mm" height="114mm" viewBox="0 0 154 114" role="img" aria-label="Robot paths R and S on the same axes, minutes across and meters up">
+<g stroke="#aaa" stroke-width=".25" fill="none">
+<path d="M36 10V100 M56 10V100 M76 10V100 M96 10V100 M116 10V100 M136 10V100"/>
+<path d="M16 10H136 M16 20H136 M16 30H136 M16 40H136 M16 50H136 M16 60H136 M16 70H136 M16 80H136 M16 90H136"/>
+</g>
+<g stroke="black" fill="none">
+<path stroke-width=".32" d="M14 98h2 M14 96h2 M14 94h2 M14 92h2 M14 88h2 M14 86h2 M14 84h2 M14 82h2 M14 78h2 M14 76h2 M14 74h2 M14 72h2 M14 68h2 M14 66h2 M14 64h2 M14 62h2 M14 58h2 M14 56h2 M14 54h2 M14 52h2 M14 48h2 M14 46h2 M14 44h2 M14 42h2 M14 38h2 M14 36h2 M14 34h2 M14 32h2 M14 28h2 M14 26h2 M14 24h2 M14 22h2 M14 18h2 M14 16h2 M14 14h2 M14 12h2"/>
+<path stroke-width=".5" d="M16 10V100H136"/>
+<path stroke-width=".85" d="M16 100L136 46"/>
+<path stroke-width=".85" d="M16 100L136 10"/>
+</g>
+<polygon points="136,46 131.7,46.2 133,49.1" fill="black"/>
+<polygon points="136,10 131.8,11.1 133.8,13.7" fill="black"/>
+<g fill="black" font-family="sans-serif" font-size="4">
+<text x="5" y="5">meters</text>
+<text x="76" y="112" text-anchor="middle">minutes</text>
+<g text-anchor="middle"><text x="16" y="105">0</text><text x="36" y="105">1</text><text x="56" y="105">2</text><text x="76" y="105">3</text><text x="96" y="105">4</text><text x="116" y="105">5</text><text x="136" y="105">6</text></g>
+<g text-anchor="end"><text x="12" y="101.4">0</text><text x="12" y="91.4">10</text><text x="12" y="81.4">20</text><text x="12" y="71.4">30</text><text x="12" y="61.4">40</text><text x="12" y="51.4">50</text><text x="12" y="41.4">60</text><text x="12" y="31.4">70</text><text x="12" y="21.4">80</text><text x="12" y="11.4">90</text></g>
+<g font-size="5" font-weight="bold"><text x="139" y="47.5">R</text><text x="139" y="11.5">S</text></g>
+</g></svg></div>
+
+R at 4 minutes ____________   Speed ________________
+
+S at 4 minutes ____________   Speed ________________
+
+Which robot is faster? Explain how steepness shows the greater speed.
+
+___________________________________________________________
+
+___________________________________________________________

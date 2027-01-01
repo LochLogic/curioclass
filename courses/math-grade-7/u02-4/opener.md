@@ -2,7 +2,7 @@
 piece: opener
 course: math-grade-7
 unit: 2.4
-version: draft 2
+version: draft 3
 credit: ours
 ---
 # Section 2.4 | What do the points say?
@@ -35,14 +35,19 @@ On the 150-day calendar return Tank ticket too. Choose the largest need, tank fi
 
 ## Days 27 and 28 in one meeting
 
-On the 150-day calendar use day 27's 40-minute route. Add ten minutes before its exit. Supply 30 Robot paths sheets (six extra minutes to copy or 90 to duplicate by hand with all small ticks). No separate day 28 meeting or Graph 28 slip.
+On the 150-day calendar use day 27's 40-minute route. Add ten minutes before its exit. Supply 30 copies of Robot paths page 2 only (six extra minutes to copy or 90 to duplicate by hand with all small ticks). No separate day 28 meeting or Graph 28 slip.
 
-- Two minutes to compare matching minute and meter scales. Read the small steps as two meters each.
-- Three minutes to place four-minute guides on both graphs and label both distances.
-- Three minutes alone to find both speeds from the guides and record the faster robot with both readings on the sheet. Use day 28's two Together questions.
+- Two minutes to read the common axes, 0 to 6 minutes and 0 to 90 meters. Each small vertical step is two meters.
+- Three minutes to draw one vertical guide at four minutes through rays R and S and label both distances.
+- Three minutes alone to find both speeds from those readings and record the faster robot on the sheet.
 - Two minutes to write how steepness on these scales shows the greater constant. Collect the sheets face down by row in the last 30 seconds. Give the regular five-minute Graph 27 exit.
 
-Mark the two sets separately before day 29, Graph 27 first and Robot paths second, 15 minutes each. Use 30 seconds per comparison including a cue and filing. Record point meanings and comparison as practice beside day 28, leaving the unused exit blank. Look for 36 and 60 meters at four minutes, 9 and 15 meters per minute. The steeper ray for S shows more meters each minute. Return both papers in one folder on day 29. For a point miss trace the Graph 27 headings or label the unit point, then use day 28's corresponding retry and check. For travel use the returned robot guides and day 29's routes.
+Mark the two sets separately before day 29, Graph 27 first and Robot paths second, 15 minutes each. Use 30 seconds per comparison including a cue and filing. Record point meanings and comparison as practice beside day 28, leaving the unused exit blank. Look for 36 and 60 meters at four minutes, 9 and 15 meters per minute. The steeper ray for S shows more meters each minute. Return both papers in one folder on day 29. For travel use the returned robot guide and day 29's routes.
+
+For a Graph 27 miss use one of these day 28 retries instead. Spend three minutes on the correction. Show only the assigned prompt in minute four. Reveal its check in minute five.
+
+- Exchanged coordinates (G). Trace both labels. [[s02-P28-8]] Check for 117 meters after 9 seconds.
+- Missing units (H) or misplaced unit point. Label both axes and locate one input. [[s02-P28-9]] Check for 17 meters after 1 second.
 
 ## Day 30 handoff
 
