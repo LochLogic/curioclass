@@ -282,7 +282,7 @@ s02-P31-3,"P is (60,10).",,,G,Exchanges the axes.
 s02-P31-4,Less water proves the room is clean.,,,x,Infers an outcome without evidence.
 s02-P31-5,It must still reach 60 liters.,,,F,Extends the rule past a change.
 s02-P31-6,"L = c + 11, so the path is 28 m.",17+11,28,A,"Adds the rate. If equal length alone is accepted, note separately the missing width, starting soil or common outcome test."
-s02-P31-7,Water totals alone settle it.,,,x,Look for a condition linking the work or results.
+s02-P31-7,Water totals alone settle it.,,,x,The response gives no way to control the difference in surfaces.
 s02-P31-8,Run both for four minutes.,,,x,Matches times instead of totals.
 s02-P32-1,65 cm and 19 cm,,,J,Changes one side only.
 s02-P32-2,I finished.,,,x,Listen only for a decision if volunteered. No score.
@@ -318,3 +318,4 @@ s02-P33-11,9 and 129.,,,H,Omits both units.
 s02-P33-12,Use equal water totals.,,,x,Misses the unequal starting conditions.
 s02-P33-13,1/41 mark per strip.,F(5;205),1/41,B,Reverses the units.
 s02-P33-14,8 centimeters after 183 seconds.,,,G,Exchanges quantities.
+s02-P31-12,24 and 32 liters,,,x,Reuses the four-minute totals instead of evaluating at seven minutes.
