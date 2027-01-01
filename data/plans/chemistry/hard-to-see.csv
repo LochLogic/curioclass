@@ -40,3 +40,15 @@ day,idea,kind,note
 39,Rock and water follow connected routes over very different times,moves,Separate observations over one interval from possible longer paths.
 40,Ions already entering a site can also appear at the outlet,hidden,Separate incoming material from what the rock could contribute.
 41,Equal groups can change a count while leaving the unit of place value intact,hidden,Check normalization separately from combining equal groups.
+42,The air around the bag can receive particles.,hidden,Follow a mark past the edge of the weighing surface.
+43,A lighter display can accompany a complete atom inventory.,hidden,Distinguish displaced air from a change in the matter enclosed.
+44,A copy changes several atom counts at once.,moves,Move intact groups and keep labels fixed.
+45,Equal counts need not weigh alike.,hidden,Separate the entity label from the mass tag.
+46,The same sample can carry different numbers and units.,hidden,Follow a fixed sample as the unit changes.
+47,The molecule count changes as atoms regroup.,hidden,Match each atom label across four starting groups and two products.
+48,A small drawing can stand for different amounts in one ratio.,picture is enough,Match a drawn group to a mole row before reading grams.
+49,A repeated display change can have a cause outside the reaction.,many tries,Compare a range of changes with one display step.
+50,Gas escape and a smaller upward push can offset one another.,hidden,Keep the particle path separate from the force arrow.
+51,A multiplier links a drawn group count with a mole amount.,picture is enough,Read across the drawing and down the quantity column.
+52,A solid can gain matter within a closed system of constant mass.,hidden,Track which part of the apparatus each reading describes.
+53,Changing one amount affects several linked representations.,hidden,Check the same link from the other direction.

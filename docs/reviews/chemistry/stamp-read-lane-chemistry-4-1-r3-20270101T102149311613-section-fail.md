@@ -1,0 +1,36 @@
+STATUS: FAIL  
+Line: section chemistry 4.1
+
+I read the complete section plan, all eight supporting pieces, the unit plan, the relevant course rules and ledger rows, and the three daily lessons. The chemistry is sound, the assessment cases are kept separate from instruction, and the paper investigation preserves the central reasoning. Three FIRM findings prevent advancement to the final read. The opening and one guided repair exceed their available minutes, and the investigation lacks its assigned independent-work group.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `docs/courses/chemistry/u04-1.md:69` | FIRM | timing | The eight-minute opening specifies 60 + 75 + 90 + 45 + 45 + 75 + 180 = 570 seconds, or 9½ minutes. The allowance is 480 seconds. The 45-minute version at line 82 retains this opening. Unit plan `s04.md:184` reserves eight minutes for it. | Make the 45 seconds of tracing and 45 seconds of prediction writing explicitly concurrent with the 90-second inspection. Keep the original drawings visible throughout. The resulting sequence is 60 + 75 + 90 + 75 + 180 = 480 seconds. Make the same change in `d042.md:38`. |
+| `docs/courses/chemistry/u04-1.md:123` | FIRM | timing | The three frame rounds and remaining actions consume 3 × (25 + 90) + 30 + 15 + 15 + 45 + 30 = 480 seconds. With widespread D, everyone undertakes the jar repair. The individual outline inspection receives 15 seconds, enough for five marks at line 52's three seconds each. Thirty require 90 seconds. The complete path takes 555 seconds, or 9¼ minutes, on both schedules. | Use a single large response on each frame and explicitly allow two seconds per board for those three rounds. Allocate 90 seconds to the jar outlines and retain 15 seconds for transitions. Keep both rechecks, the finger signal, the rebuild and the full eight-minute tool equivalent. Update `d044.md:50–54` and distinguish these scans from the general three-second rule. |
+| `docs/courses/chemistry/u04-1.md:72` | FIRM | engine | `ENGINES.md:35,70–71` requires a flexible group selected from the preceding exit during On your own. The day 42 plan assigns ticket placement, silent arrow checking and question grouping, with no selection or coaching of that group. The opening retrieval does not supply this independent-work visit. | During minutes 3–4 visit students whose returned day 41 strips still show missing matter, prioritizing the unresolved water-model responses. Have them trace each retained or escaped particle on their own new drawing. Everyone else continues the comparison and question. Preserve all ten independent minutes and leave the notation groups for day 45. Mirror this in `d042.md:60`. |
+| `docs/courses/chemistry/u04-1.md:62,78–84` | SOFT | timing | The ten-minute advance allowance includes the trial through disposal, equipment checks and setup. The classroom demonstration alone budgets nine minutes, with another minute for securing waste and wiping. A faster adult-only trial is plausible, but its allowance is unspecified. | Give the adult-only trial its own time breakdown. If it takes the classroom nine minutes, increase advance preparation to include the checks, tray preparation, disposal and personal cleanup. Reconcile `prep_min`, `prep_why` and `d041.md:94`. |
+| `courses/chemistry/u04-1/catch.md:32–34` | SOFT | other | The single revision line cannot hold the carbon paths, two mass records, buoyancy explanation and opening qualification. Day 43 supplies notebook space, so this does not prevent the task. | Replace the revision line with an instruction to write the revision beneath the original claim in the notebook, or provide a tall writing area. |
+| `docs/courses/chemistry/u04-1.md:148` | SOFT | other | The outstanding-work list still asks for the procedure, Bag A, Catch and frames, although all four pieces exist. | Remove the completed production tasks and retain the outstanding local checks and any genuinely unfinished verification. |
+
+**Counts:** 3 FIRM, 3 SOFT.
+
+**Data fixes for the lead:** none. The required scheduling and group changes fit the existing day totals and handback rows.
+
+**For the layer above:** none.
+
+**For the layers below:** Carry the three section findings into days 42 and 44. The separate days report covers additional reading-load, wording and receiving-page findings.
+
+**Checked / not checked:**
+
+- Checked all eleven section fields, the eight pieces, `s04.md` in full, the applicable frame and scope lines, course defaults, engine requirements, section-plan rules, lesson-day rules and the specified repository read rules.
+- Checked the section's day, item, wrong-answer, error, standard-part, handback, materials, ledger, source, source-map and hard-to-see rows. The requested instrument is listed as asked. Its paper substitute preserves whole-formula multiplication.
+- Confirmed the earlier grade 5 six-trial comparison and grade 7 atom account against their written days. The original cases and the reserved magnesium assessment remain distinct.
+- Verified the reaction products and general precautions against [ACS Lesson 6.2](https://www.acs.org/middleschoolchemistry/lessonplans/chapter6/lesson2.html), the displacement explanation against [NIST's air buoyancy procedure](https://www.nist.gov/system/files/documents/2019/05/13/sop-2-applying-air-buoyancy-20190506.pdf), and equipment readiness against the [ACS secondary-school safety guidelines](https://www.acs.org/content/dam/acsorg/about/governance/committees/chemicalsafety/publications/acs-secondary-safety-guidelines.pdf).
+- Verified coefficient and subscript treatment against [Writing and Balancing Chemical Equations](https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations) and the intended mathematical evidence against [HS-PS1-7 evidence statements](https://www.nextgenscience.org/sites/default/files/evidence_statement/black_white/HS-PS1-7%20Evidence%20Statements%20June%202015%20asterisks.pdf).
+- Both requested day-shape reports ran. Neither flags this section or these days. Eight other section-plan days have order findings. The chemistry frame check returned zero failures.
+- The full filtered lesson check stopped because the sandbox had no usable temporary directory. The course-specific lesson check with rendering disabled returned zero failures across all eight pieces and three days. Printed fit remains unchecked.
+- No physical trial, stock-specific safety-sheet verification, classroom observation or rendered-image review. Anticipated error patterns are identified as from memory in the plan. Timing judgments use the written allocations.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:chemistry:4.1": {"courses/chemistry/u04-1/bag-a.md": "d9b33b34c7d5d3eb", "courses/chemistry/u04-1/catch.md": "507345dab2f6766e", "courses/chemistry/u04-1/family.md": "3e36c36c53face84", "courses/chemistry/u04-1/frames.md": "b45aeb3601839921", "courses/chemistry/u04-1/opener.md": "cad56ac36cb278c5", "courses/chemistry/u04-1/procedure.md": "6e94ea28b08b8db7", "courses/chemistry/u04-1/readiness.md": "6f79af5955ddee0d", "courses/chemistry/u04-1/record.md": "a701f207594d4bd7", "docs/courses/chemistry/u04-1.md": "75d76108bad4a107"}} -->
