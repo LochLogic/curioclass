@@ -349,3 +349,15 @@ Needs these reads leave for other sections:
 ## US History I 8.3, the sensitivity read, browser checks
 
 - nmaahc.si.edu on Washington and the Atlanta Compromise; facinghistory.org on the Red Summer.
+
+## ELA 7 4.2, the final read (days 93 to 95), owed outside the section
+
+- **Day 96 (section 4.3):** return s04-X95 and carry the B and Q repairs (Pike 6 and 7, retry on 8), using the reading script in `u04-2/script.md`.
+- **Days 104, 106 and 108:** each needs its own reading script, drawn frames and access sheet, because no recording or film exists. The plan of 4.5 still limits live reading to practice: change it.
+- **Openers of 4.3 to 4.5:** 4.1's content note, shortened, as in the 4.2 opener.
+- **Key read, with the unit:** s04-P93-1 to P93-4, P94-1 to P94-4, P95-1 to P95-4, X93, X94 and X95.
+- **Before a recording or film is ever made:** the directions on voices, faces and light in the 4.2 sensitivity report (small point 5), and a fresh sensitivity look at the result.
+
+## Math 6, clean-up after the last lane job (job 062)
+
+- Codex's clean-up changed older plan rows without changing their pages. The final reader put back 13 rows that no page supports. Nine firm points from the two ladder samples were still on signed pages and are being mended (days 31, 43, 63, 73, 83, 131, 146 to 148). **When another course closes, check its clean-up job the same way:** compare each changed row with its page, and read `held-proposals/` for faults never mended.
