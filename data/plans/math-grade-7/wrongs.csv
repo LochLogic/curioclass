@@ -502,3 +502,52 @@ sC-E45h,54π m²,4*13.5,54,B,Substitute circumference for area.
 sC-E45i,Use the whole circumference for one edge.,,,E,Put both arc sets on one base.
 sC-X46,Keep 10 cm.,,,C,Accept a single pair without testing the second.
 sC-X46,16641 cm,387*43,16641,G,Multiply meters by meters per centimeter instead of reversing the conversion.
+s04-X47,5/2 L per liter,(7/10)/(7/25),5/2,A,Reverse the requested rate.
+s04-X48,2 per one,(3/5)/(3/10),2,A,Reverse the requested rate.
+s04-X49,6/5 km/h,(2/3)/(5/9),6/5,A,Reverse the requested rate.
+s04-X50,First rate 2/3,(1/4)/(3/8),2/3,A,Reverse the requested rate.
+s04-X51,x/4 as final length,,,B,Give the change alone as the final amount.
+s04-X52,1.166 exactly,1166/1000,1.166,F,Treat a truncated repeating decimal as exact.
+s04-X52,x/6 as final amount,,,B,Give the change alone as the final amount.
+s04-X53,18 L total,45*40/100,18,B,Give the change alone as the final amount.
+s04-X54,$81.90,63*130/100,81.9,C,Use the final amount as the original whole in a reverse-percent problem.
+s04-X55,$6.30,35*18/100,6.3,B,Give the change alone as the final amount.
+s04-X56,480 mL,640*75/100,480,E,Use a percent numeral directly as a decimal multiplier.
+s04-X56,120 m,48*25/10,120,E,Use a percent numeral directly as a decimal multiplier.
+s04-X58,(4/9)/(2/3) = 2/3 m²/L,(4/9)/(2/3),2/3,A,Reverse the requested rate.
+s04-X58,84 L as 100%,84,84,C,Use the final amount as the original whole in a reverse-percent problem.
+s04-X59,$12.96 tip on $81,81*16/100,12.96,I,Apply a charge to a base other than the one stated.
+s04-X60,$16.66 on $476,476*35/1000,16.66,I,Apply a charge to a base other than the one stated.
+s04-X61,$108 from subtracting rates,120*90/100,108,D,Add successive percent-change rates to obtain the net rate.
+s04-X61,Use $184.50 as next base,180*1025/1000,184.5,G,Calculate simple interest on an accumulating balance.
+s04-X62,Use $498 in year two,480+18,498,G,Calculate simple interest on an accumulating balance.
+s04-X63,3/27 = 1/9,3/27,1/9,H,Divide measurement error by the measured value.
+s04-X64,6/54 = 1/9,6/54,1/9,H,Divide measurement error by the measured value.
+s04-X65,246 mm only,240+6,246,J,Give only the upper bound of an error interval.
+s04-X66,4 units on 200,200*2/100,4,I,Apply a charge to a base other than the one stated.
+s04-M1a,12/25,(3/10)/(5/8),12/25,A,Reverse the requested rate.
+s04-M1b,4/7 m²/L,(1/3)/(7/12),4/7,A,Reverse the requested rate.
+s04-M1c,4/5 m²/L,(1/2)/(5/8),4/5,A,Reverse the requested rate.
+s04-M2a,8 m final,64/8,8,B,Give the change alone as the final amount.
+s04-M2b,19 m final,76/4,19,B,Give the change alone as the final amount.
+s04-M2c,$199.995 before rounding from subtracting 0.5% of $201,201*995/1000,199.995,C,Use the final amount as the original whole in a reverse-percent problem.
+s04-M2c,$134,201*2/3,134,E,Use a percent numeral directly as a decimal multiplier.
+s04-S1,8/15 m²/L,(2/5)/(3/4),8/15,A,Reverse the requested rate.
+s04-S2,Use $256 as next base,250+6,256,G,Calculate simple interest on an accumulating balance.
+s04-N1a,2/5,(1/3)/(5/6),2/5,A,Reverse the requested rate.
+s04-N1b,Width 2/3 m,(4/9)/(2/3),2/3,A,Reverse the requested rate.
+s04-N1c,4/7 km/h,(1/3)/(7/12),4/7,A,Reverse the requested rate.
+s04-N2a,A costs $16 using only discount and fee,80*15/100+4,16,B,Give the change alone as the final amount.
+s04-N2b,1/19 on estimate,360/6840,1/19,H,Divide measurement error by the measured value.
+s04-N2b,$75.60 only,72*105/100,75.6,J,Give only the upper bound of an error interval.
+s04-N3,Gratuity base $38.70,36*1075/1000,38.7,I,Apply a charge to a base other than the one stated.
+s04-N3,$270 tax,36*75/10,270,E,Use a percent numeral directly as a decimal multiplier.
+s04-N4a,10% gain,30-20,10,D,Add successive percent-change rates to obtain the net rate.
+s04-N4b,$347 base,350-3,347,I,Apply a charge to a base other than the one stated.
+s04-N5a,y = (2/3)x,2/3,2/3,A,Reverse the requested rate.
+s04-N5b,2/3 m²/m,2/3,2/3,A,Reverse the requested rate.
+s04-N5c,2/3 m²/m,2/3,2/3,A,Reverse the requested rate.
+s04-N5d,2/3 m²/m,2/3,2/3,A,Reverse the requested rate.
+s04-N5e,2/3 m²/m,2/3,2/3,A,Reverse the requested rate.
+s04-N6b,Exactly 0.833,833/1000,0.833,F,Treat a truncated repeating decimal as exact.
+s04-N7,$1.50 total,25*6/100,1.5,B,Give the change alone as the final amount.

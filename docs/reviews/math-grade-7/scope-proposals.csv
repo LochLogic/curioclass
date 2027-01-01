@@ -32,3 +32,32 @@ when,course,day,column,scope_value,proposed
 2026-12-31 22:55:57,math-grade-7,42,retrieves,,m7-proportional-equations
 2026-12-31 22:55:57,math-grade-7,43,retrieves,,m7-scale-drawings
 2026-12-31 22:55:57,math-grade-7,44,retrieves,,m7-proportional-graphs
+2027-01-01 05:17:17,math-grade-7,47,skills,m7-unit-rate-fractions; m7-percent-problems; m6-percent; m6-ratio-parts-problems,m7-unit-rate-fractions; m7-percent-problems; m6-percent; m6-ratio-parts-problems; m6-divide-fractions; m7-scale-drawings
+2027-01-01 05:17:17,math-grade-7,47,retrieves,,m6-percent; m6-ratio-parts-problems; m6-ratio-language; m6-equivalent-ratios; m6-divide-fractions
+2027-01-01 05:17:17,math-grade-7,48,skills,m7-unit-rate-fractions; m7-percent-problems; m7-proportional-tables,m7-unit-rate-fractions; m7-percent-problems; m7-proportional-tables; m7-scale-drawings
+2027-01-01 05:17:17,math-grade-7,49,skills,m7-unit-rate-fractions; m6-unit-rate; m6-unit-conversion; m6-divide-fractions,m7-unit-rate-fractions; m6-unit-rate; m6-unit-conversion; m6-divide-fractions; m7-proportional-tables
+2027-01-01 05:17:17,math-grade-7,49,retrieves,,m6-unit-rate; m6-unit-conversion; m6-divide-fractions
+2027-01-01 05:17:17,math-grade-7,50,skills,m7-unit-rate-fractions; m7-proportional-tables,m7-unit-rate-fractions; m7-proportional-tables; m6-dependent-variables; m7-circles
+2027-01-01 05:17:17,math-grade-7,50,retrieves,,m6-dependent-variables
+2027-01-01 05:17:17,math-grade-7,51,skills,m7-percent-problems,m7-percent-problems; m7-proportional-equations; m6-equivalent-expressions; m7-circles; m7-unit-rate-fractions
+2027-01-01 05:17:17,math-grade-7,51,retrieves,,m6-equivalent-expressions
+2027-01-01 05:17:17,math-grade-7,52,skills,m7-percent-problems; m7-decimal-expansion; m6-long-division; m7-linear-expressions; m6-equivalent-expressions,m7-percent-problems; m7-decimal-expansion; m6-long-division; m7-linear-expressions; m6-equivalent-expressions; m6-unit-conversion; m7-scale-drawings
+2027-01-01 05:17:17,math-grade-7,52,retrieves,,m6-long-division; m6-equivalent-expressions
+2027-01-01 05:17:17,math-grade-7,53,skills,m7-percent-problems,m7-percent-problems; m7-scale-drawings; m7-proportional-equations; m7-decimal-expansion
+2027-01-01 05:17:17,math-grade-7,54,skills,m7-percent-problems,m7-percent-problems; m7-proportional-graphs; m7-circles
+2027-01-01 05:17:17,math-grade-7,55,skills,m7-percent-problems; m7-proportional-equations; m7-linear-expressions; m6-gcf-lcm,m7-percent-problems; m7-proportional-equations; m7-linear-expressions; m6-gcf-lcm; m7-circles
+2027-01-01 05:17:17,math-grade-7,55,retrieves,,m6-gcf-lcm
+2027-01-01 05:17:17,math-grade-7,56,skills,m7-percent-problems,m7-percent-problems; m7-scale-drawings; m7-proportional-graphs
+2027-01-01 05:17:17,math-grade-7,57,skills,m7-unit-rate-fractions; m7-percent-problems,m7-unit-rate-fractions; m7-percent-problems; m7-scale-drawings
+2027-01-01 05:17:17,math-grade-7,58,skills,m7-unit-rate-fractions; m7-percent-problems,m7-unit-rate-fractions; m7-percent-problems; m7-proportional-graphs; m7-decimal-expansion; m7-scale-drawings
+2027-01-01 05:17:17,math-grade-7,59,skills,m7-percent-problems,m7-percent-problems; m7-proportional-equations; m7-circles; m7-unit-rate-fractions
+2027-01-01 05:17:17,math-grade-7,60,skills,m7-percent-problems,m7-percent-problems; m7-proportional-tables; m7-scale-drawings
+2027-01-01 05:17:17,math-grade-7,61,skills,m7-percent-problems,m7-percent-problems; m7-scale-drawings; m7-proportional-graphs
+2027-01-01 05:17:17,math-grade-7,62,skills,m7-percent-problems; m7-unit-rate-fractions,m7-percent-problems; m7-unit-rate-fractions; m7-circles
+2027-01-01 05:17:17,math-grade-7,62,assess,,observe
+2027-01-01 05:17:17,math-grade-7,63,skills,m7-percent-problems,m7-percent-problems; m7-circles; m7-proportional-equations
+2027-01-01 05:17:17,math-grade-7,64,skills,m7-percent-problems,m7-percent-problems; m7-proportional-equations; m7-scale-drawings
+2027-01-01 05:17:17,math-grade-7,65,skills,m7-percent-problems,m7-percent-problems; m7-proportional-graphs; m7-circles
+2027-01-01 05:17:17,math-grade-7,66,skills,m7-percent-problems,m7-percent-problems; m7-proportional-equations; m7-circles
+2027-01-01 05:17:17,math-grade-7,67,skills,m7-unit-rate-fractions; m7-percent-problems,m7-unit-rate-fractions; m7-percent-problems; m7-proportional-equations; m7-proportional-tables; m7-decimal-expansion; m7-linear-expressions
+2027-01-01 05:17:17,math-grade-7,68,skills,m7-unit-rate-fractions; m7-percent-problems; m5-add-sub-unlike; m5-fraction-add-sub-problems,m7-unit-rate-fractions; m7-percent-problems; m5-add-sub-unlike; m5-fraction-add-sub-problems; m7-proportional-equations; m7-decimal-expansion; m7-scale-drawings
