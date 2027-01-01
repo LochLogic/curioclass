@@ -11,6 +11,16 @@ Send the family note. Start with the bus crossing, then separate a level of gove
 
 Identify invented cases. Students may pass and write privately. Read difficult wording aloud. Offer neutral reading and large print. Prepare accessible masters before copying. Give the branch and levels grids, grant comparison and powers sort as large-print lists, repeating the headings for each entry. Supply talk questions in writing at the same point as the spoken prompt. Keep spare copies. With one learner take the second turn. Wait for a written or dictated reason before helping.
 
+## Care note
+
+Never ask who receives food aid, has a family member working for government, has been detained or belongs to a tribal nation. If a story comes up, listen, ask nothing further and return to the printed case. Stop slurs and check privately with anyone hurt.
+
+On day 100 say, “Tribal nations govern too, by their own sovereignty. We study them on day 103.”
+
+If students debate the school or SNAP examples, give both sides and take none. Supporters of closing the department want states and communities to decide. Opponents say only Congress can close it. Supporters of the SNAP law say it cuts waste. Critics say some states may cut food aid.
+
+On day 101 the confinement bill is about liberty, not a real group. On day 102 school organization is reserved because the exercise assumes it. That settles nothing about federal school funding or civil rights enforcement. If “states’ rights” comes up, say people have used it to defend segregation and to contest federal power on many other questions. States must still give equal protection.
+
 ## One teacher as scribe
 
 Sit beside the learner for writing. Record only the learner’s words or indicated marks. In openings use the class writing time for initial dictation. During scans the learner rehearses the reason. Use the separate seconds on each day to record it. In Teach pause for dictation while others annotate. In Together record each choice during marking. Reserve the first five seconds after scanning for the rehearsed clue, leaving 15 for the cue and fresh prompt. Record the retry in its writing interval. Use a common model and self-check after the retry if scribing prevents a rescan. During paired turns record the learner’s own words. If dictating a correction, let others check against the model while you record it.

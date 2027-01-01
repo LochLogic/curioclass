@@ -11,7 +11,7 @@ credit: ours
 
 **Amendment X.** Powers neither delegated to the United States nor forbidden to states remain with states or people.
 
-**Sort.** US I §8 lets Congress tax for defense. Washington VII §1 protects taxation for public purposes only. US I §10 bars states from making treaties or granting noble titles. §9 bars federal grants of noble titles. Assume no federal grant or state ban on school organization.
+**Sort.** US I §8 lets Congress tax for defense and general welfare. Washington VII §1 protects taxation for public purposes only. US I §10 bars states from making treaties or granting noble titles. §9 bars federal grants of noble titles. Assume no federal grant or state ban on school organization.
 
 Curio Class summaries of public domain constitutions. McCulloch (1819) and White House archives, State and Local Government, paraphrase only.
 
