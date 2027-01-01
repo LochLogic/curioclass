@@ -30,4 +30,4 @@ credit: ours
 |Federal|___|___|
 |State|___|___|
 
-**State fair, invented for practice.** Explain both protections for a speaker at a state-run fair. Use the timeline in one paragraph and the state summary with one qualification in another. Leave the outcome open.
+**Washington fair, invented for practice.** Use the Washington summary for the fair on the reverse.

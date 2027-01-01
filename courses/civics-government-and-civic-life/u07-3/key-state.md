@@ -15,11 +15,11 @@ Check the [edition listing](https://www.sos.wa.gov/annual-elections-law-books) a
 
 ## Local master and private key
 
-Fill before copying. Replace state entries in place, including names, task topics, answers and home directions. Match lengths. Keep Massachusetts and the first Washington search comparison.
+Fill before copying. Keep Massachusetts, Washington I.5 on Read the routes, its grid questions and the first Washington search pair. Replace other state entries in place. Match names, tasks, keys, lengths and home directions.
 
 - State ___ Office ___ Edition ___ Audience ___ Purpose ___ Official URL ___ Standards URL ___ Checked ___ Backup ___
 - Student leaf for each selection. Contents heading ___ Neighbors ___ Article and subdivision as published ___ Current excerpt ___ Amendment and approval date or unchanged history ___ Source and print rights ___
 - Private copy only. Route ___ Operative words ___ Protected person and act ___ Condition ___ Government bound ___ Independent force ___ Federal counterpart and reach with authority ___ Difference or supported overlap ___
-- Day 105. Summarize local expression and a qualification. Reserve exact writing protection for E105. If no express qualification, ask for and key a boundary of what the wording establishes.
+- Day 105. Outside Washington insert a separate summary above the grid on Read the routes. Use up to 25 words including state, citation, expression protection, qualification and source credit with rights. If no express qualification, ask for and key a limit of what the wording establishes. Name the class state beside the fair on both faces and in the adult key. Key its protection and qualification for the fair. Reserve that state’s exact writing protection for E105 and match its credit and key.
 - Day 106. Supply two lookup routes, model entry, speech, property and an amendment trail. Match the date question to an amended clause. For E106 reserve unused open justice and adjacent entries. If unsuitable, change the handbook request to another unused local protection with different scope. Pair a fresh federal passage. Teach its verified reach beforehand on a different case. Require actual locator, wording, coverage and government for each version.
-- Day 107. Match the permit retry’s second question and key to the scope difference on the returned local E106. Pair a fresh local protection with a new federal comparison. Exclude assessment selections throughout. Accept supported differences.
+- Day 107. Use local E106 coverage in correction only. Keep the permit rules and street-vending application unchanged. Pair a fresh local protection with a new federal comparison. Exclude assessment selections throughout. Accept supported differences.
