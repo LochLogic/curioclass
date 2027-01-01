@@ -15,7 +15,11 @@ Natural Earth coastlines. North up.
 
 **Diplomatic chronology | Curio Class, 2026. Versailles adapted from Rankin and Weise (2022), chapter 12, p. 156, CC BY 4.0. Policies from US Holocaust Memorial Museum expansion and pact histories (undated and revised 2023) and Britain’s March 31, 1939 parliamentary statement.**
 
-The 1919 Treaty of Versailles required Germany to shrink its military. In 1936 Germany sent troops back into the restricted Rhineland. It annexed Austria in March 1938. At Munich that September, Britain and France accepted Germany’s takeover of Czechoslovakia’s Sudetenland for Hitler’s peace pledge. This was appeasement.
+The 1919 Treaty of Versailles required Germany to shrink its military.
+
+**Dated tabs** · [[s05-P70tabs]]
+
+**A · March 1938** Germany annexed Austria. **B · September 1938** At Munich, Britain and France accepted Germany’s takeover of Czechoslovakia’s Sudetenland for Hitler’s peace pledge. This was appeasement. **C · 1936** Germany returned troops to the restricted Rhineland.
 
 **Franklin Roosevelt | September 26, 1938 appeal for negotiation, forecast summarized**
 
@@ -23,6 +27,8 @@ Roosevelt warned that a general war would bring suffering even to nations outsid
 
 **Later record | Cover first**
 
-In March 1939 Germany occupied Czech lands. Britain pledged support if Poland defended its independence. The August Nazi-Soviet Pact secretly divided Poland into German and Soviet spheres. The two powers publicly promised not to attack each other. Germany invaded Poland September 1. Britain declared war on Germany September 3. Soviet forces entered eastern Poland September 17. The United States initially stayed out of combat. American aid to the Allies grew before US entry.
+**D · August 1939** The Nazi-Soviet Pact secretly divided Poland into German and Soviet spheres. Publicly both promised not to attack each other. **E · March 1939** Germany occupied Czech lands. Britain pledged support if Poland defended its independence.
+
+**F · September 1939** Germany invaded Poland September 1. Britain declared war on Germany September 3. Soviet forces entered eastern Poland September 17. The United States initially stayed out of combat but increased aid to the Allies before entry.
 
 How did domestic authority shape one dated international choice? What other course remained possible?

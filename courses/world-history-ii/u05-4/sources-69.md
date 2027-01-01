@@ -13,9 +13,13 @@ credit: Curio Class summaries and credits on sheet
 
 Natural Earth coastlines. Model with the dot. Read the square.
 
+**Dated tabs** · [[s05-P69tabs]]
+
 **Expansion | Rankin and Weise, chapter 12 (2022), abridged, CC BY 4.0. League response summarized from the US State Department’s undated history of the Manchurian crisis.**
 
-Japan occupied Manchuria in 1931 and set up Manchukuo under Japanese control in 1932. In 1933 the League refused to recognize Manchukuo as a state. Japan’s delegates walked out. The truce left Japanese forces in control. In 1937 Japanese forces widened the war in China and massacred civilians in Nanjing.
+**A · 1931** Japan occupied Manchuria. **B · 1932** Japan established Manchukuo there under its control. In 1933 the League refused to recognize Manchukuo as a state. Japan’s delegates walked out. The truce left Japanese forces in control.
+
+**C · 1937** Japanese forces widened the war in China. **D · 1937** They massacred civilians in Nanjing.
 
 **Nanjing Municipal Archives and fellow custodians, preservation nomination 2014-50. Curio Class summary.**
 
@@ -25,7 +29,7 @@ A Chinese refuge worker’s diary describes attacks. American John Magee’s fil
 
 1940 to 1941 • The United States tightened supply restrictions on Japan.
 
-December 1941 • Japan invaded the Philippines.
+**E · December 1941** Japan invaded the Philippines.
 
 What could a camera at one location fail to show about the rest of the city?
 

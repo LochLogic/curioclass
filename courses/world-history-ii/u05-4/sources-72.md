@@ -21,11 +21,11 @@ credit: Curio Class summaries and credits on sheet
 
 **B · Purchase and policy**
 
-**21/23** Rates rise. A foreign order lapses when financing expires. Lost interest or credit? Trace factory shifts.
+**21/23** Rates rise after a foreign buyer prepays. Must the factory cut shifts? Explain.
 
 **22/26/27** Jobs grow despite mill layoffs. Two parties compete for office. How did hardship coexist with choice? Compare emergency rule.
 
-**28** Cheap loans fund useless machinery. Sales stall. Money shrinks. Apply your author’s diagnosis and remedy.
+**28** Cheap loans fund useless machinery. Sales stall. Money shrinks. Sales then recover as money keeps shrinking. How does that affect the case for your author’s remedy?
 
 **29/30** Rates and public spending fall in 2005. Could a 2010 essay guide officials’ choice? Fiscal expansion?
 
@@ -45,10 +45,10 @@ credit: Curio Class summaries and credits on sheet
 
 **44/49** An “independent” province requests help against troops vetoing its laws. Consent? Autonomy?
 
-**46/48/52** May occupation, October defeat, March pledge against advances, July foreign arms for rebels and government. Order events. Who received aid? Pledge kept?
+**46/48/52** May occupation by A, October defeat, March pledge by A against further advances, July foreign arms for rebels and government. Order events. Who received aid? Did A keep its pledge?
 
 **50** A nurse saw injured evacuees at one gate. A reporter photographed others injured elsewhere. Test “Nobody was hurt.” Limits?
 
-**53** Rivals agree to dock fleets for a week. Which convoy risk falls? Shared beliefs?
+**53** Rivals agree to dock their fleets. Harbor logs show both stayed in port a week. Which convoy risk fell that week? Do the logs prove shared beliefs?
 
 Use another entry or change one observation. Reconsider your claim.
