@@ -39,7 +39,7 @@ Round | First comparison | Then test your reason
 3 I | Compare a strait with a toll order. | Who chose what?
 3 L | Interpret the dot alone. | What would establish wider rule?
 3 M | Match each writer to a detail. | Identify a missing voice.
-4 J | Compare forced cultivation with choice in Banda and Kei. | Contrast Kei memories with a merchant’s view.
+4 J | Who forced people to grow nutmeg in Banda? | Contrast Kei memories with a merchant’s view.
 
 Use notebook space as needed.
 
