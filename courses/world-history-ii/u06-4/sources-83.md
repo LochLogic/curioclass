@@ -14,7 +14,7 @@ Historians estimate 70 to 85 million military and civilian deaths worldwide. Thi
 On May 10 and 11, 1941 German bombing left more than 155,000 families without gas, water or electricity. Fires lasted for days. Consider which jobs required a working water supply. How could a service interruption affect care?
 
 **Displacement | museum history**  
-Jewish survivors in displaced persons camps organized schools. A school record can show the rebuilding of community life even while people lacked permanent homes.
+Children attended schools in displaced persons camps after the war. What can schooling alone tell us about whether families later found permanent homes?
 
 **Different losses**  
 Troops from British India served overseas. In Southeast Asia, civilians forced to build a railway died alongside captured servicemen. Nazi authorities also targeted political opponents. A person’s status and the reason for persecution could overlap.

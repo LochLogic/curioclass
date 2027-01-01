@@ -8,7 +8,7 @@ credit: ours
 # Changes in power
 
 **Social protection | parliamentary history**  
-In 1946 legislation for England and Wales provided for a health service free of charge. Consider why wartime disruption could strengthen support for shared protection. Does a law tell us how every voter thought?
+In 1946 legislation for England and Wales provided for a health service free of charge. Mark the territory covered.
 
 **Colonial rule | diplomatic history**  
 European empires faced the costs of war. Movements in Asia organized for independence. In Indonesia and French Indochina, colonial authorities fought to regain control. Decolonization means ending colonial rule. The 1945 United Nations Charter called for developing self-government in territories under outside administration. Mark who pressed for change.
@@ -20,7 +20,7 @@ The United States supplied other countries with equipment during the war. Consid
 Soviet forces advanced across Eastern Europe after immense losses in the Soviet Union. Locate a source of military influence. A superpower can affect events far beyond its borders.
 
 **Security | diplomatic history**  
-Soviet leaders had reason to fear an American advantage. Soviet scientists tested an atomic bomb in 1949. Mark how a search for protection might spur weapons development.
+The United States already had atomic weapons when the Soviet Union successfully tested an atomic bomb in 1949.
 
 Change in Europe __________ Evidence __________ Qualification __________
 

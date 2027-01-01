@@ -23,8 +23,8 @@ The founding powers could focus on defeated Nazi leaders and spare their own con
 
 Equal dignity supports using documented need rather than political loyalty. Sending grain first to the district without a store could prevent hunger. Accept other supported rules protecting equal standing and addressing the shortage.
 
-**E88** Weigh the formal change against actual access on this route that month.
+**E88** Distinguish the announcement from actual access that month. Use both records and bound the claim.
 
-The rule removed a formal barrier, but the unavailable boat prevented this route from serving returnees that month. Other routes remain unknown. Accept a bounded judgment with both details.
+The authority announced free passage. That alone cannot establish legal authorization or a rule change. The only ferry was out all month, so this service was unavailable. Other routes remain unknown.
 
 Accept equivalent supported responses. Diagnose only the reasoning shown.

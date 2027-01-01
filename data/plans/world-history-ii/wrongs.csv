@@ -897,14 +897,14 @@ s06-P83a,All deaths were European military deaths.,,,Q,Use only for this reasoni
 s06-P83b,The London figure counts deaths.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P83c,The schools prove everyone had permanent housing.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P83d,Displacement means that all the pupils died.,,,R,Use only for this reasoning. Accept equivalent supported responses.
-s06-P83s,The cutoff establishes the exact immediate toll.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P83s,The publication month determines the last injury counted.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P84w,The claim was the underlying weakness.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P84r,Every patient who moved died.,,,R,Use only for this reasoning. Accept equivalent supported responses.
-s06-P84q,Only European soldiers died.,,,Q,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84q,All three were European soldiers.,,,Q,Use only for this reasoning. Accept equivalent supported responses.
 s06-P84a,Both powers escaped physical losses.,,,W,Use only for this reasoning. Accept equivalent supported responses.
 s06-P84b,The law proves unanimous support.,,,x,Use only for this reasoning. Accept equivalent supported responses.
-s06-P84c,The second power ended rivalry automatically.,,,S,Use only for this reasoning. Accept equivalent supported responses.
-s06-P84d,Europe freely gave up every colony.,,,L,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84c,"Once both had weapons, competition had to stop.",,,S,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84d,European governments immediately handed over power everywhere.,,,L,Use only for this reasoning. Accept equivalent supported responses.
 s06-P85w,Every vehicle is covered if inspectors stay away.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P85r,Two armed rivals cannot compete.,,,S,Use only for this reasoning. Accept equivalent supported responses.
 s06-P85a,An order always cancels responsibility.,,,x,Use only for this reasoning. Accept equivalent supported responses.
@@ -919,7 +919,7 @@ s06-P86r,Sponsors deserve immunity because they control the inquiry.,,,M,Use onl
 s06-P86c,A court’s existence proves everyone was safe.,,,H,Use only for this reasoning. Accept equivalent supported responses.
 s06-P86p,I supplied the missing historical fact.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P86t,The director’s position justifies excluding critics.,,,M,Use only for this reasoning. Accept equivalent supported responses.
-s06-P88w,The edit proves every worker agreed.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88w,Higher production proves every worker agreed.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P88a,A different conclusion needs no supporting record.,,,F,Use only for this reasoning. Accept equivalent supported responses.
 s06-P88b,A map proves every consequence.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P88c,The allies had identical goals.,,,B,Use only for this reasoning. Accept equivalent supported responses.
@@ -933,3 +933,14 @@ s06-P88t,All care returned immediately.,,,G,Use only for this reasoning. Accept 
 s06-P85z,The Declaration was adopted in 1945.,,,Z,Use only for this reasoning. Accept equivalent supported responses.
 s06-P85z,Adoption guarantees enforcement.,,,H,Use only if a writer says that adoption by itself guarantees action.
 s06-P84r,Civilian services suffered no damage.,,,V,The clinic lost power. Use for a claim that only military targets were affected.
+s06-P84v,Only military equipment suffered.,,,V,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84m,All twelve died because they moved.,,,R,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85l,The rulers alone initiated change.,,,L,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85w2,Overseas forces prove the homeland was untouched.,,,W,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86h,The pledge remedies the harm automatically.,,,H,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86x,The rights text tries defendants.,,,X,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86z,The Declaration was adopted in 1945.,,,Z,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86s,I put my completed response in the question.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86l,All leadership fields mean the same thing.,,,B,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88u,The timetable proves every pupil could ride again.,,,G,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88n,The figures prove approval and explain all changes.,,,x,Use only for this reasoning. Accept equivalent supported responses.

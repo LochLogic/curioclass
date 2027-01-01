@@ -38,7 +38,7 @@ __________________________________________________
 
 **4f | Reuse allowed. One spare per bank.**
 
-Match each to its date and function. Explain one limit.
+Match each to its date and function. Explain one limit on enforcement.
 
 A 1949 / B 1947 / C 1945 / D 1950 / E 1948 / F 1945 to 1946
 
@@ -52,14 +52,14 @@ Limit ______________________________________
 
 A postwar town council faces a security crisis. Its leader has a relative accused of aiding the enemy. The leader proposes to close council meetings to avoid criticism and deny the relative notice of the charge and a hearing to avoid delay. The town's constitution guarantees notice and a hearing. Its council is publicly accountable.
 
-What limits should be placed on the leader’s interests? Complete the table with one row for democratic accountability and one for constitutional due process. In each row, show the risk and a safeguard you can justify.
+What limits should constrain the leader? For democratic accountability and constitutional due process, give each risk and justify a safeguard. Explain how the family relationship should affect who decides the case.
 
 | Principle | Risk | Safeguard and reason |
 |---|---|---|
 |________|________|________________|
 |________|________|________________|
 
-Partner’s written question __________________________
+Share only a numbered slip with the item and criterion. Keep answers hidden.
 
 Individual revision | Item ___ Change __________________________
 
