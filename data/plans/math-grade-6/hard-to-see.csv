@@ -149,3 +149,10 @@ day,idea,kind,note
 148,Several shortages can balance one excess,moves,Joining the shorter arrows compares their total distance with the long arrow.
 149,Opposite directions and positive distances,moves,Turning one strip preserves its length so the two contributions add.
 150,Equal means with different variability,moves,Paired outward moves keep the total fixed while increasing the distance sum.
+151,Rank and distance at the middle,moves,Removing one value at either end preserves the central positions. A midpoint need not be a reading.
+152,One extreme reading shifts the mean,moves,An end can move far enough to change every equal share without crossing the middle position.
+153,Quartile positions when the count changes,moves,Adding one value at each end moves the two half medians between readings.
+154,A whisker with no visible length,hidden,A repeated minimum can also be the lower quartile. Two landmarks then occupy one position.
+155,What a display preserves,hidden,Repeated measurements can disappear in a summary even when its center is correct.
+156,A value on a shared bin edge,picture is enough,The left edge belongs to the bin that starts there. The neighboring bar stops just before it.
+157,Equal centers with different shapes,moves,Moving two observations equally far inward preserves the mean while two peaks merge into one.
