@@ -692,3 +692,85 @@ s05-P61b,Private selling ended one-party rule.,,,B,Use only for this misconcepti
 s05-P61i,The union already existed because it formed in 1917.,,,I,Use only for this misconception.
 s05-P62t,The decline proves people stopped buying.,,,x,Other error. Give a private cue.
 s05-P63ad,Falling prices mean nobody lost income.,,,AD,Use only for this misconception.
+s05-P68r,A slump always ends representative government.,,,N,Use the matching contrast. Leave omissions undiagnosed.
+s05-P68w,The pledge proves people entered.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P68g,The rebellion was an action by an outside government.,,,AG,Use the matching contrast. Leave omissions undiagnosed.
+s05-P68a,The League ended the invasion by force.,,,Z,Use the matching contrast. Leave omissions undiagnosed.
+s05-P68q,The eventual outcome proves officials had no choices.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69r,Every crossing breaks this order.,,,AG,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69w,Two bulletins mean two witnesses.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69t,Visitors were outside the rule.,,,AG,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69g,An unnamed observer made every record.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69a,Denial makes the documented harm uncertain.,,,H,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69q,One camera covered every location.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70r,The caption provides a second independent witness.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70w,Failure is certain because someone left.,,,W,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70g,He could report the results of the later occupation.,,,W,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70a,The following March proved what every leader knew in September.,,,W,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70b,The pact shows that the partners believed the same things.,,,AF,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70q,Roosevelt described the next spring’s events as facts.,,,W,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70t,A pact makes the rivals’ beliefs identical.,,,AF,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72w,The vote was postponed.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72g,I copied the correction without giving a reason.,,,X,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72q,The promise proves people could enter.,,,G,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72a,The inspection agreement proves that inspectors acted.,,,G,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72b,I changed the entry but repeated my first answer without testing it.,,,X,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72c,A copied sentence without an explanation is enough.,,,X,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72t,The announcement alone proves the whole plan worked.,,,X,Use the matching contrast. Leave omissions undiagnosed.
+s05-P68c,The sanctions stopped every supply.,,,AG,Use the matching contrast. Leave omissions undiagnosed.
+s05-P68d,Victory proves nobody considered other options.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69m,The city moved between maps.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69y,The town consented because it fell.,,,Y,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69z,An account freeze proves troops intervened.,,,Z,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70h,Both places were invaded in 1931.,,,AH,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70r2,Descendants share the guilt.,,,R,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70p,Both governments immediately declared war.,,,Q,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72t2,All shifts gained because the total rose.,,,T,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank16,Lenin overthrew Nicholas II in October 1917.,,,A,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank17,The 1929 Depression caused the Russian revolutions of 1917.,,,AB,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank18,The Soviet Union formed immediately in 1917.,,,I,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank19,The New Economic Policy ended one-party rule.,,,B,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank20,Stalin automatically inherited Lenin's power.,,,J,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank21,A stock crash alone caused every Depression loss.,,,K,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank22,Recovery benefited every group equally.,,,T,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank23,Tighter credit during contraction necessarily raises output.,,,L,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank24,The Depression was the same event as German hyperinflation.,,,C,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank25,Falling prices mean nobody lost income.,,,AD,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank26,Britain escaped economic hardship.,,,AE,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank27,Economic crisis inevitably produces dictatorship.,,,N,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank28,All four economists proposed identical remedies.,,,D,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank29,Later economic interpretations directly guided 1930s policy.,,,S,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank30,Britain adopted a wholly Keynesian spending program.,,,AI,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank36,Every dictatorship was fascist.,,,F,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank37,Propaganda proves consent.,,,O,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank38,The 1929 crash elected every dictator.,,,E,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank39,Victims caused their own persecution.,,,P,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank40,Victims caused their own persecution.,,,P,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank41,International promises guaranteed peace.,,,G,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank42,Aggression was identical across places and dates.,,,AG,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank43,Democratic responses were uniform across places and dates.,,,Q,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank44,Ethiopia freely accepted Italian conquest.,,,Y,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank45,The League successfully enforced peace through military intervention.,,,Z,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank46,Aggression was identical across places and dates.,,,AG,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank47,The League successfully enforced peace through military intervention.,,,Z,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank48,Japan invaded the Philippines in 1931.,,,AH,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank49,Manchukuo was a freely independent state.,,,AA,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank50,Denial makes atrocities uncertain.,,,H,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank51,Democratic responses were uniform across places and dates.,,,Q,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank52,Aggression was identical across places and dates.,,,AG,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank53,The Nazi-Soviet Pact joined identical ideologies.,,,AF,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank54,Democratic responses were uniform across places and dates.,,,Q,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70aa,The title proves the council governs freely.,,,AA,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70den,The denial makes even the filmed care uncertain.,,,H,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69l,The League forced Japanese troops out by refusing recognition.,,,G,Compare the League decision with control under the truce. Leave omissions undiagnosed.
+s05-P68ae,A competitive election proves British employment was secure.,,,AE,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70archive,A denial cancels both records.,,,H,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72bank25m,Lost bank deposits are necessarily lost share investments.,,,M,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70seq,The withdrawal came before the protest.,,,AG,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70policy,Both states kept the same policy.,,,Q,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70risk,In June everyone knew the port would close.,,,W,Use the matching contrast. Leave omissions undiagnosed.
+s05-P70secure,Matching policies prove matching motives.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P72secure,West gained ten jobs for certain.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s05-P68f,"Both banned broadcasts, so both were fascist.",,,F,Use the matching contrast. Leave omissions undiagnosed.
+s05-P69tabs,The 1931 occupation belongs at the Philippines.,,,AH,Trace the dated tab back to the account. Leave omissions undiagnosed.
+s05-P70tabs,The August pact preceded the March occupation.,,,x,Trace the dated tab back to the account. Leave omissions undiagnosed.

@@ -7,10 +7,12 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # L
 
-Invented voyage, guilders. Six invest 30 apiece. Storm leaves 90. Each recovers 15, loses 15.
+<style>body.student, .student .foot { font-size: 12pt; }</style>
 
-Secondary account. Skilled newcomers, shipyards, urban finance, Baltic and overseas commerce, painting and instrument buyers.
+Invented voyage. Six invest 30 guilders apiece. Storm leaves 90. 15 apiece (−15).
 
-Banda, 1621. Seeking monopoly, Dutch forces killed, enslaved and expelled Bandanese people. Descendants sustain communities elsewhere.
+Secondary account. Skilled immigrants, shipyards, urban finance, Baltic/overseas trade, painting buyers. Rich merchants bought globes.
 
-Maddison, Cambridge, Westfries, paraphrased.
+Banda, 1621. Seeking monopoly, the Dutch East India Company killed, enslaved and expelled Bandanese people. Communities live on in Banda and Kei.
+
+Maddison/Cambridge/Westfries/Duke.
