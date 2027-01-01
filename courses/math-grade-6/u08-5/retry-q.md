@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. A middle near 20 alone hides the difference between one peak and two. Compare two equal-center practice plots. Sketch widths 18, 20, 20, 20, 22 above widths 18, 18, 20, 22, 22. Move one outer dot inward. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper widths measured by ruler in centimeters. A middle near 20 alone hides the difference between one peak and two.
+
+**Start on scrap.** Plot widths 18, 20, 20, 20, 22 above 18, 18, 20, 22, 22. Compare center, spread and shape. Make two new pairs of plots by adding 20 and then 30 to all original widths. Compare all three features for each pair. Check the middle by matching ends, the span by subtracting extremes and the stacks by counting back.
+
+**First change.** Move one outer dot to 20 on the lower starting plot. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Repeat both moves around the middle of the last extra pair. Check both spans.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

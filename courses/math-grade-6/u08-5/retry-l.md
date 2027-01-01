@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. The midpoint of 16 and 22 is 19. Their sum 38 is outside. Fold a marked span. Fold from 16 to 22, then from 16 to 24. Compare the two creases. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. The midpoint of 16 and 22 is 19. Their sum 38 falls outside.
+
+**Start on scrap.** Fold the span from 16 to 22 and mark the crease. Mark and fold spans from 31 to 39, 42 to 54 and 53 to 69. Label each crease. Count steps to each endpoint and double the crease number to check the endpoint sum.
+
+**First change.** Fold from 16 to 28. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Fold spans from 33 to 47 and 44 to 62. Check both sides.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

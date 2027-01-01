@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. The edge count of one square is fixed. Asking for a number alone does not imply variation. Predict answers for one sheet and for assorted shapes. Compare a square with a mix of squares and pentagons. Switch to folded paper shapes. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. One square has a fixed edge count. A number alone need not vary.
+
+**Start on scrap.** Draw a square and a pentagon. Predict edge counts for one fixed square and for assorted shapes. Try a triangle with a pentagon, a square with an octagon and a pentagon with an octagon. For each pair list possible answers for the first shape alone and for either shape. Count around each outline to check.
+
+**First change.** Switch to folded shapes with four and five edges. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Repeat with a square and a nine-sided shape.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. An outer span of 14 includes both tails. An inner bracket of 8 measures only the middle width. Trace just the bracket between quartiles. Mark extremes 10 and 24 and quartiles 13 and 21. Move just the maximum to 25. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. The outer span includes both tails. The inner bracket measures just the middle half.
+
+**Start on scrap.** Mark extremes 10 and 24 and quartiles 13 and 21. Trace both widths. Copy both brackets with every mark shifted up 20, then 30, then 40 from the original. On each copy extend the right end by 3. Record both widths before and after. Check that the two tails and middle add to the full width.
+
+**First change.** Move just the starting maximum to 25. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. On the last extra copy move the lower quartile up two and check both widths.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

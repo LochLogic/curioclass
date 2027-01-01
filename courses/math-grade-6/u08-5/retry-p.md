@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. A width of 16 centimeters carries a unit. A bare 16 lacks it. Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters. Label 16 and 12 on a width axis. Add a reading of 14. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper widths measured by ruler in centimeters. A width of 16 centimeters carries a unit. A bare 16 lacks it.
+
+**Start on scrap.** Restore a missing label on a width axis for 16. Make labeled scales for widths 31, 33, 36 and 42, 44, 49 and 53, 57, 61. Write a measurement label for one reading per scale giving the attribute, method and unit. Cover each axis and rebuild it from the labels to check.
+
+**First change.** Label a second reading of 12 and add 14 to the starting axis. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Make another labeled scale for 62, 64, 67, 69. Check the labels.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

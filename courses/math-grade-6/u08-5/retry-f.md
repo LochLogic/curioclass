@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. Seven slips under an upper edge of 18 give height 7. Height 18 copies the edge. Stack marks and trace the count axis. Stack seven marks. Remove one, then add three. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. Seven slips below an upper edge of 18 give height 7. Height 18 copies the edge.
+
+**Start on scrap.** Stack seven marks and trace the count axis. Stack one mark per reading in bins 30 to under 35 and 35 to under 40. Use 31, 32, 35, 36, 37 and then 32, 33, 34, 36, 38, 39. Repeat for 30, 35, 36, 37, 39. Label heights and check by pairing each mark with a reading.
+
+**First change.** Remove one starting mark, then add three. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Build new stacks for 31, 32, 33, 34, 35, 39.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

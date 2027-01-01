@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. Two distances of four total eight. Canceling them gives a false zero. Align paper spans in one direction. Slide both four-unit strips together. Extend each by one unit. Compare the new total. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. Two distances of four total eight. Opposite directions cannot cancel lengths.
+
+**Start on scrap.** Align two four-unit spans in one direction. Total the distances and divide by the observation count. Use distances 3, 3, 7, 7 and 2, 2, 4, 4, 6, 6 and 5, 5, 9, 9. For each set draw spans end to end. Total and average. Check by multiplying the average by the number of spans.
+
+**First change.** Extend both starting spans by one unit. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Line up and average distances 4, 4, 6, 6, 8, 8.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Four places with two sizes still need divisor four. Two omits repeats. Outline each original place. Lay out counted piles of 3, 3, 6, 6 counters. Split one pile between two new places. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Four places with two sizes need four shares. Two shares omit repeats.
+
+**Start on scrap.** Outline one place per pile of 3, 3, 6, 6 counters. Sketch piles of 5, 5, 7, 7 and 4, 4, 4, 8, 10 and 6, 6, 8, 8, 12. Mark each place and share each set equally. Multiply back to check each total.
+
+**First change.** Split one starting pile between two new places, removing its old place. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Share 7, 7, 9, 9, 13 equally. Check the total.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

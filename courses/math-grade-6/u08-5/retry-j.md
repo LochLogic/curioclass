@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. Moving opposite dots outward preserves balance. It increases spread despite the unchanged mean. Compare original and extended arrows. Start with two dots at 20. Slide them apart by five steps each, then by six. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. Opposite dots can move outward without shifting the balance point. Compare their distance strips.
+
+**Start on scrap.** Start with two dots at 20 and show their distances. Mark pairs 31 and 39, 32 and 38, 34 and 36. For each record the mean and both distances. Draw and compare strips from the mean. Check that twice the mean gives the sum and that the strips match within a pair.
+
+**First change.** From 20 move five each way. Restart at 20 and move six each way. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Compare 42 and 54 with 46 and 50 the same way.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

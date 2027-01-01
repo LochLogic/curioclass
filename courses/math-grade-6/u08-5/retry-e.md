@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. The boundary 18 starts the next bin. Including it below 18 counts it twice. Move one slip across a bin edge. Use bins starting at 12, 18 and 24. Move 17 to 18, then 23 to 24. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. A boundary of 18 starts the next bin. Counting it below 18 too repeats it.
+
+**Start on scrap.** Place 17 and 23 in bins starting at 12, 18 and 24 and ending before the next boundary or 30. Use three bins of width 4 starting at 30, 34 and 38. Sort 31, 34, 35, 38, 40. Repeat with 30, 33, 34, 37, 38 and with 32, 34, 36, 37, 41. Check each slip once against both edges and total the tallies.
+
+**First change.** Move 17 to 18, then 23 to 24. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Sort 30, 34, 35, 37, 38, 41 into the extra bins.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

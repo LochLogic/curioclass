@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. From 16 to 18 takes two unit steps. One step of size one falls short. Label intervening ticks. Fill the blank ticks from 16 through 20. Extend to 23. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. From 16 to 18 takes two unit steps. A single step of one falls short.
+
+**Start on scrap.** Fill in every tick from 16 through 20. Make three more equal-step scales, 31 through 39, 42 through 51 and 53 through 64. Label even ticks first and fill the rest. Walk back by ones. Use a folded unit to test every gap.
+
+**First change.** Extend the starting scale to 23. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Mark half steps after every even number below 64 on the last extra scale. Check by folding.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 

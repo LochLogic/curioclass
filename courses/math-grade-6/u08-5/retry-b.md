@@ -9,11 +9,17 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Ruler readings in centimeters. Two slips labeled 16 require two marks. One loses a reading. Match one slip to each dot. Use 16, 16 and 19. Add another 19 and match again. Sketch the change on scrap. Mark your evidence. Try a second change if asked.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. Two slips marked 16 need two dots. One dot loses a reading.
+
+**Start on scrap.** Match slips 16, 16, 19 to dots. Make separate plots for 31, 32, 32, 34, 34 and 41, 41, 43, 44, 44 and 51, 52, 52, 54, 55. Cross off one matching slip per dot. Read each plot back in order.
+
+**First change.** Add another 19 to the starting set. Use your letter on the student page. Stop at “Then.”
+
+**Second look.** Do the “Then” step. Replot the last extra list with one 52 changed to 55.
 
 ____________________________________________________
 
-Fold the sheet in half with the question inside. Open only after revision.
+Keep the question folded inside until revision ends.
 
 <div style="page-break-before:always"></div>
 
