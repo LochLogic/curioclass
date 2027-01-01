@@ -491,3 +491,14 @@ s03-P44-34,The circumference is 6.,,,I,Reverses the axis meanings.
 s03-P44-35,The tile count doubles.,2*1,2,x,Scales just one dimension.
 s03-P44-36,The top chain takes 26π units.,26,26,E,Counts both chains on one edge.
 s03-P44-37,Repeats the same case without checking it.,,,x,No independent test of the proposed error.
+sC-E45a,Both work from their first pair.,,,C,Check only one pair.
+sC-E45b,Both rays work because they are straight.,,,H,Ignore the start above zero.
+sC-E45c,y = (1/22)x,1/22,1/22,G,Use the reverse rate as the multiplier.
+sC-E45d,26.5 m,4.5+22,26.5,A,Add 22 to 4.5.
+sC-E45e,247.5 m²,4.5*2.5*22,247.5,I,Scale only once.
+sC-E45f,2.25 cm by 1.25 cm,4.5/2|2.5/2,2.25|1.25,F,Reverse the redraw factor.
+sC-E45g,729π m,(4*13.5/2)**2,729,D,Use area for the boundary.
+sC-E45h,54π m²,4*13.5,54,B,Substitute circumference for area.
+sC-E45i,Use the whole circumference for one edge.,,,E,Put both arc sets on one base.
+sC-X46,Keep 10 cm.,,,C,Accept a single pair without testing the second.
+sC-X46,16641 cm,387*43,16641,G,Multiply meters by meters per centimeter instead of reversing the conversion.
