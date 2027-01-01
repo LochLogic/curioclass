@@ -15,6 +15,8 @@ Earlier ___ → ___ → ___ → ___ → ___ → ___ Later
 
 Catherine II to Russia’s law commission, Instruction §§9, 13 (1767). Russia’s size requires undivided authority, she argues. Monarchy should guide conduct toward the common good while preserving natural liberty.
 
+**Context from Russia, A Country Study and Hartley’s Legislative Commission.** Landlords could compel serfs to work. Serfs had no commission delegates.
+
 ## S3
 
 Locke to readers, Second Treatise §98 (1690 edition). Forming a political community means accepting majority decisions.
