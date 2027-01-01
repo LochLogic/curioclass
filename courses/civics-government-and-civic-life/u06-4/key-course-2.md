@@ -97,7 +97,7 @@ The objection treats silence as a ban. In McCulloch the Court explains why the C
 
 **Look for.** One specific revision supported by a relevant detail from the selected answer. **Cue.** Underline where the detail affects the claim.
 
-**Exit ticket.** Performers want votes, but the neighbors disprove unanimous support. Freedom to play conflicts with shared quiet.
+**Exit ticket.** Performers gain from more hours, so they have a reason to overstate support. The neighbors’ objection shows that not everyone agrees. Freedom fits the performers, who want to choose when to play. The common good fits the neighbors, who want quiet so everyone can rest.
 
 **Look for.** Use sponsor interest and contrary evidence to judge the claim. Connect a value on each side to the situation. **Cue.** Underline who benefits. Name what the other side could lose.
 
