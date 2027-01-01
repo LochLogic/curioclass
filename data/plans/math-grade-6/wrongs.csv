@@ -262,7 +262,7 @@ s02-P31-2,60 square units.,20*3,60,x,Omits division by four.
 s02-K31-1,Three batches have 12 loops and 11 knots.,4*3,12,C,Scales only loops.
 s02-P31-3,Only the loop arrow shows ×6.,,,C,Changes just one quantity.
 s02-P31-4,"Returns to (7,65).",35//5,7,C,Divides only the ties.
-s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
+s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,x,A table can skip batches. Compare factors in the two columns instead of spacing between rows.
 s02-P31-6,Ten batches have 60 rings and 7 hooks.,6*10,60,C,Scales only rings.
 s02-P32-1,Only the tags show ÷9.,,,C,Leaves ties unchanged.
 s02-P32-2,46 units.,2*(18+5),46,x,Finds the perimeter.
@@ -726,7 +726,7 @@ s04-P73-7,12/13 square unit.,F(12;8+5),12/13,x,Adds the partition counts in the 
 s04-P73-8,It gains a row and more area.,,,x,Ignores the change in columns.
 s04-P73-9,21/2 liters.,3*F(7;2),21/2,K,Names the amount unit.
 s04-P73-10,(4/5) × count = 3/10.,,,B,Swaps the total and the serving size.
-s04-P73-11,27/100 unit.,F(9;20)*F(3;5),27/100,C,Multiplies the area by the side.
+s04-P73-11,27/100 unit.,F(9;20)*F(3;5),27/100,C,Multiplying area by the given side gives 27/100. Test the proposed length by multiplying the two sides instead.
 s04-P73-12,6 square units.,2*3,6,x,Treats each tile as a whole square.
 s04-P74-1,162 square units.,18*9,162,x,Keeps both copies.
 s04-P74-2,729 units.,81*9,729,C,Multiplies area by side.
@@ -942,7 +942,7 @@ s05-P82-16,8.8,F(44;5),8.8,x,Divides the given part by five again.
 s05-P82-14,4.66,F(400+60+6;100),4.66,B,Takes the distance between digits.
 s05-P82-15,Seven tenths and four tenths made the whole.,,,x,Leaves out the tenth traded from the hundredths.
 s05-P83-8,The zero in 3.07.,,,x,Reads every zero as empty.
-s05-P83-9,6.555 is correct.,F(6555;1000),6.555,B,Accepts the distance between digits.
+s05-P83-9,6.555 is correct.,F(6555;1000),6.555,B,Subtracts the whole parts correctly but takes distances in the fractional columns only. Rename across the decimal point before subtracting.
 s05-P83-10,3.956 + 0.97 = 4.826,F(97;100),0.97,x,Leaves out the traded tenth when finding the missing digit.
 s05-P83-11,0.85,F(48+37;100),0.85,A,Keeps the final digits lined up.
 s05-P83-12,5.564 is correct.,F(5564;1000),5.564,B,Accepts the distance between digits.
@@ -1119,7 +1119,7 @@ s06-P104-5,0.85,F(135-50;100),17/20,E,Subtracts a half.
 s06-P104-6,161,23+23*6,161,x,Treats one ten as one.
 s06-P104-7,96,24+24*3,96,x,Drops the tens shift.
 s06-P104-8,p + 13,,,G,Loses an addend.
-s06-P104-9,30 + t,,,K,Combines coefficients separately from the variable.
+s06-P104-9,30 + t,,,x,Trace the common height on both strips. Multiply the sum of the widths by that height.
 s06-P104-10,The match at 2 proves it.,,,L,Ignores the other input.
 s06-P104-11,The number of rows in each part stays fixed.,,,x,Confuses the whole with the parts.
 s06-P104-12,0.3,12/40,3/10,T,Uses 40 as the multiplier.
@@ -1167,7 +1167,7 @@ s06-P102-8,15x = 27 gives 1.8 menus,F(27;15),1.8,T,Uses 15 as the multiplier.
 s06-P103-3,7.6 × 4.1 = 31.16,F(76*41;100),31.16,x,Puts both large digits in one number.
 s06-P105-10,4j + 180,,,I,Multiplies only the first term.
 s06-P107-9,17n,,,K,Counts seven fixed units as copies of n.
-s06-P104-13,31 + t,,,K,Drops the common height from each area.
+s06-P104-13,31 + t,,,x,Trace the common height on both strips. Multiply the sum of the widths by that height.
 s06-P104-14,A match elsewhere would prove equivalence.,,,L,Treats one match as proof.
 s06-P105-11,50 + 9,,,I,Uses the second width as an area.
 s06-P105-12,28d,,,K,Adds fixed units to the coefficient.
@@ -1795,16 +1795,16 @@ s08-P146-1,4¼.,F(17;2)/2,17/4,x,Count two halves per whole.
 s08-P146-2,78.,936/12,78,x,Scale both numbers equally.
 s08-P146-3,All heights five.,,,F,Use counts vertically.
 s08-P146-4,Both widths are 2 centimeters.,,,F,Read the horizontal interval.
-s08-P146-5,Both match because the ends coincide.,,,Q,Compare the heights in each pair.
+s08-P146-5,Both match because the ends coincide.,,,x,Compare the heights in each pair.
 s08-P146-6,Both readings count twice.,,,E,Move each slip once.
 s08-P146-7,Height 18.,,,F,Count remaining marks.
-s08-P146-8,Two symmetric patterns.,,,F,Change one pair while preserving the total.
-s08-P146-9,C has no gap.,,,Q,Find its missing bar.
-s08-P146-10,It must be 20 centimeters.,,,F,Choose values inside the interval.
-s08-P146-11,It is always occupied.,,,Q,Trace each bar from the same endpoints.
+s08-P146-8,Two symmetric patterns.,,,x,Change one pair while preserving the total.
+s08-P146-9,C has no gap.,,,x,Find its missing bar.
+s08-P146-10,It must be 20 centimeters.,,,x,Choose values inside the interval.
+s08-P146-11,It is always occupied.,,,x,Trace each bar from the same endpoints.
 s08-P146-12,68.,,,x,Regroup the ones.
 s08-P146-13,"Yes, the gap includes 30.",,,E,Check the left edge of the next bin.
-s08-P146-14,"Yes, the inside pair matches.",,,Q,Check both pairs.
+s08-P146-14,"Yes, the inside pair matches.",,,x,Check both pairs.
 s08-P147-1,33 and 16.,,,x,Use the same factor twice.
 s08-P147-2,45 with 21 left.,,,x,Compare the remainder with 21.
 s08-P147-3,4 meters each.,,,x,Share the total.
@@ -1862,7 +1862,7 @@ s08-P143-14,Copies yesterday’s result without checking.,,,x,Use the written cu
 s08-P144-15,"Yes, any number can vary.",,,A,Hold one sheet fixed and count once.
 s08-P145-14,Only one dot at 46 centimeters.,,,B,Preserve each mark as its label shifts.
 s08-P145-15,Only a center.,,,Q,Read across every bin.
-s08-P146-15,The span still ends at 25 centimeters.,,,Q,Check both outermost dots.
+s08-P146-15,The span still ends at 25 centimeters.,,,x,Check both outermost dots.
 s08-P146-16,Width bars also need gaps.,,,x,Trace the shared edge.
 s08-P142-16,"2 and 2, because every note must match.",,,A,Fold two scraps differently and count both.
 s08-P142-17,How many keys are in the drawer?,,,A,Ask about each key instead of the whole drawer.
@@ -1995,3 +1995,8 @@ sC-G159c,1 meter,5-4,1,AC,Subtracts distances from zero when the segment crosses
 sC-A159a,−18.74 meters,-F(1874;100),-18.74,AB,Keeps the negative sign on a distance.
 sC-I159c,No whole number fits.,,,AA,Counts only whole numbers on a solution ray.
 sC-X160,0.33 meter,F(726;100)/22,0.33,S,Scales the divisor alone when making it a whole number.
+s02-P31-7,Both cost $14 for 12 labels.,,,B,Adding six to both entries changes the rate. Double the cost with the count.
+s02-P31-8,They match because both differences are four.,,,J,Match the plain amounts by scaling both counts in each mix.
+s05-P82-17,0.006,,,x,That names six whole thousandths. Each space here is one tenth of a thousandth.
+s08-P147-16,The center tells the whole story.,,,Q,Trace the occupied bins on each side of the empty bin.
+s08-P148-16,Only the center matters.,,,Q,Trace each occupied interval and look for the isolated group.

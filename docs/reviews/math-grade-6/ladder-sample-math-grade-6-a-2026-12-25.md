@@ -75,3 +75,35 @@ I checked the adaptation credits and source rows 11A/B, 43A, 73A, 104A and 131A 
 | 104 | 0 | 3 | 0 |
 | 131 | 1 | 1 | 0 |
 | **All** | **4** | **8** | **0** |
+
+
+## Fixes applied (2026-12-25)
+
+- Day 43 FIRM handoff, applied. Reserved unused complete track sets, kept feedback private and gave missing students four minutes to measure and one to check and submit before comparisons. The recount and makeups replace both notes.
+- Day 73 FIRM content, applied. Added a private four-column, three-row model, covered height and delayed reveal in class and at home. Student grids stay blank.
+- Day 131 FIRM timing, applied. The positive arrow starts the secure student's plot. Both paths use 240 seconds including setup, then 60 to check.
+- Day 43 FIRM timing, applied. Return takes 60 seconds. Each retrieval gets 60 seconds to write and 60 to scan thirty responses.
+- Day 73 SOFT rule 4, applied. P73-11 now tests a proposed 5/6-unit side on a labeled plan. That product gives 1/2 square unit. The corrected side of 3/4 unit restores 9/20 square unit. The proposed side differs from the partner rectangle.
+- Day 104 SOFT rule 4, left. The unit reserves both E104 and S8. Changing the paired argument needs a unit decision and new assessment review.
+- Day 11 SOFT rule 4, left. A pyramid change would span the model, board, practice and key outside the edited lessons.
+- Day 104 SOFT handoff, left. The two-verdict retry and equality cue need coordinated sending and receiving lesson changes outside this pass.
+- Day 131 SOFT handoff, left. Adding quadrant names and sign evidence requires new instructions and keys on days 132 and 135.
+- Day 73 SOFT timing, applied. Mark slips for ten minutes after class. Read 15 revisions that evening and 15 before day 74, 40 minutes overall. The page identifies close reads and shorter checks.
+- Day 104 SOFT key, applied. P104-9 and P104-13 use ungrouped x and a common-height cue. K remains for unlike terms.
+- Day 11 SOFT identification, left. The separate master and setup both need numbering changes outside the edited files.
+
+### For the lead: sweep
+
+Day-stage issues were missing equipment for late attempts, feedback before completion, scans outside timed tasks, duplicate setup time and reveals without a prepared model. Check section plans for practice that duplicates a reserved assessment, especially section 4.4. Check unit 6 for conflicting E104 and S8 reservations. In data, check uses of K for lost common factors.
+
+### For the lead: read again
+
+Day 73 practice s04-P73-11 v2 has a new prompt and key. Recheck the day 104 practice diagnostics s06-P104-9 and s06-P104-13. No scored question in sample A changed. Revisit the edited days 43, 73 and 131. The existing scored items on those days remain unchanged.
+
+### Key lines in pieces
+
+The course scan covered 374 Markdown pieces, excluding day files and key files. No piece matched “Key:”, “Answer:” or “Right answer” in any case. No student keys moved and no teacher-only matches remained.
+
+### Course gate
+
+The unchanged verbose run had 0 failing lines. The final course gate exited 0 with 0 failing lines, 0 new orphans and 14 new informational lines. There was no baselined debt by rule. The 12 lesson notes cover days 31, 43, 63, 73, 82, 83, 131, 146, 147 and 148 and the two statistics openers. Each day totals 50 minutes. The other two notes cover plan validation of 2,021 items and 2,001 wrong answers and skill validation of 2,021 items. The sandbox could not check printed page counts for days 73, 82, 83 and 147. Shared index-reports and plan-links exited nonzero on both runs without a math-grade-6 failure.

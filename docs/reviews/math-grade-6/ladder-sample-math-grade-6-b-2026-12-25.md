@@ -92,3 +92,45 @@ I checked the mathematics directly. On 31 the area is 15 square units, the model
 | 115 | 0 | 0 | 0 |
 | 146 | 1 | 2 | 0 |
 | **All** | **6** | **8** | **0** |
+
+
+## Fixes applied (2026-12-25)
+
+- Day 83 FIRM ladder, applied. Section 5.1 now builds one ten-thousandth from a thousandth on day 82. P82-17 checks six parts as 0.0006. Day 83 recalls that place before fluency. Ledger action remains with the lead.
+- Day 83 FIRM teaching questions, applied. Collect written predictions for P83-8 and P83-2 before rewriting or demonstrating the trade. The home sequence follows the same order.
+- Day 83 FIRM key, applied. P83-9 requires the 11.38 add-back, valid exchanges and 5.545. The wrong example subtracts whole parts correctly and takes distances only in fractional columns.
+- Day 63 FIRM timing, applied. Widespread reversals replace tag practice for the full five minutes. Otherwise use the first five solo minutes for a few. Use the repair once.
+- Day 31 FIRM handoff, applied. Section 2.3 and P31-7 and P31-8 replace completed examples with $16 versus $14 at 12 labels and 72 versus 60 striped at 40 plain. Trace, retry and correct in 1 + 2 + 2 minutes.
+- Day 146 FIRM handoff, applied. Circle every absent feature. Both calendars use changed C, the center and gap comparison, then both checks in 1 + 3 + 1 minutes. Carry unresolved features to changed bins on day 148.
+- Day 83 SOFT timing, applied. Each student joins at most one coached round. Double misses use a private exchange cue on P83-4. Check both corrections before P83-5.
+- Day 63 SOFT handoff, left. Changing the eighths comparison needs a separate day 64 routine and key plus a revision of the contrast shared with later repairs.
+- Day 31 SOFT rule 4, left. The repeated reversed pairs remain. Replacing the reserved numbers requires coordinated unit, section, assessment and ledger changes.
+- Day 63 SOFT rule 4, left. The thirds case remains in the unit and section reservations. A new crossing needs a coordinated exit and key change.
+- Day 31 SOFT words, applied. Open the five-label drawing on Practice sheet 30 with the ticket underneath. Use the ticket for correction.
+- Day 146 SOFT key, applied. P146-5, 8, 9, 10, 11, 14 and 15 now use ungrouped x with specific feedback. Keep Q for center alone and F for axis confusion.
+- Day 146 SOFT content, applied. P146-12 retains 13 × 6 = 78 under 4.NBT.B.5 and m4-multiply-multidigit. The decimal skill stays on P146-2.
+- Day 31 SOFT record, applied. P31-5 is Partners with an ungrouped row-spacing cue. X31 now specifies labeled columns, all three rows and matched factors in its scoring criteria.
+
+### For the lead: sweep
+
+- Section plans 5.1 and 2.3 introduced a place during fluency and reused completed cases for repair. Check unused pieces for new prerequisites and retries with answers already in hand. Section 5.1 also assigned two coaching rounds to one student.
+- Data for P83-9 omitted a requested trade and described the wrong subtraction process. Check worked keys against required steps and recalculate diagnostic examples. Check error letters and retrieval skill tags.
+- Day routines gave away predictions, counted a repair twice and dropped features from follow-up work. Check the unit reservations for E31 and E63 before revising those cases.
+
+### For the lead: read again
+
+The day 31 goal is “Build equivalent-ratio tables and connect entries to multiplication.” Section 2.3 requires “Construct alternating gaps with a multiplication record for every row.” The unchanged question and revised scoring criteria preserve both requirements. Re-solve s02-X31 v2, the sole scored item on that slip. No other scored key or check changed.
+
+Check new practice s02-P31-7, s02-P31-8 and s05-P82-17 v1, changed s02-P31-5 and s05-P83-9 v2, new s08-P147-16 and s08-P148-16 v2, and the corrected tag on s08-P146-12 v3. Recheck the seven practice error codes listed above. Revisit edited days 31, 63, 82, 83 and 146 through 148.
+
+### Ledger for the lead
+
+Move first teaching of the term ten-thousandth from day 83 to 82 and record day 83 as review. Include the changed comparison pairs on 31 and new histogram retry counts on 147 and 148 in the practice case records. No ledger writes were made.
+
+### Key lines in pieces
+
+The course scan covered 374 Markdown pieces, excluding day files and key files. No piece matched “Key:”, “Answer:” or “Right answer” in any case. No student keys moved and no teacher-only matches remained.
+
+### Course gate
+
+The unchanged verbose run had 0 failing lines. The final course gate exited 0 with 0 failing lines, 0 new orphans and 14 new informational lines. There was no baselined debt by rule. The 12 lesson notes cover days 31, 43, 63, 73, 82, 83, 131, 146, 147 and 148 and the two statistics openers. Each day totals 50 minutes. The other two notes cover plan validation of 2,021 items and 2,001 wrong answers and skill validation of 2,021 items. The sandbox could not check printed page counts for days 73, 82, 83 and 147. Shared index-reports and plan-links exited nonzero on both runs without a math-grade-6 failure.
