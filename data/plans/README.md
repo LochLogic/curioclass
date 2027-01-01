@@ -18,6 +18,11 @@ Column names lag the words (docs/GLOSSARY.md): `stretch` holds the unit number, 
 | `errors.csv` | one lettered error of a unit | `source`, `example`, `day`, `if_many` |
 | `words.csv` | one word rule: a pattern no question stem may match | `pattern`, `use` (what to say instead), `reason`, `unit` (optional: `1` or `1; 2`; blank is the whole course; a unit the course lacks fails; course-level rows stay under every rule) |
 
+**Progress has one count** (Lemay, 2027-01-01): `scripts/progress.py`. Its words (planned, written, core, needs a re-check,
+live) are defined at the top of that file. `data/plans/progress-log.csv` holds each change of the headline number and why;
+`data/plans/efforts.csv` the scorecard's targets and next steps; `data/plans/push-log.csv` one row per Codex push. Never type
+a lesson total or percent by hand: `gate.py` runs `progress.py check`, which fails when a page or the plan disagrees.
+
 `data/plans/defects.csv` is the defect ledger for all courses: what was found, by which reader, at which layer.
 
 `data/plans/reads.csv` holds what each plan read and answer-key read found (pass, fail or incomplete). Only

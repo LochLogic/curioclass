@@ -144,3 +144,6 @@ today's section, "stretch" is today's unit, "spine" is scope and sequence).
 | **Review Desk** (the Desk) | Cory's queue of cards | Teacher Desk (that is a shelf) |
 | **gate** | A script check that fails the build | |
 | **piece** | Generic: any one built thing. Never a category on screen | |
+| **lessons written** | The headline number: day files on main out of lessons planned, every active course. Counted only by `scripts/progress.py` | pieces done; days done |
+| **core courses** | The 52 core courses of math, English language arts, science and social studies | |
+| **needs a re-check** | A written lesson whose read does not hold on today's text. It still counts as written | not done |
