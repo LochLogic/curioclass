@@ -1,0 +1,110 @@
+STATUS: FAIL
+Line: days biology 139-140
+
+## Reader: clock (its own verdict: fail)
+
+I read both day pages in full, the section plan and all nine supporting pieces, the unit plan, and the relevant course rules and ledger rows. I walked the classroom and home schedules, including the shortened and combined calendars, with one adult and 30 students. Day 139 can run with advance preparation and its protected 47-minute minimum. Day 140 has two blocking problems on both classroom schedules. The opening leaves no time to move between written responses, and the shortest group repair leaves students without enough work during the application scan.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/biology/u09-4/d140.md:37-41 | FIRM | one-adult | The five-minute opening spends 15 + 45 + 45 + (30 × 5) + 45 = 300 seconds. Five seconds is already the minimum for reading a written answer. `ENGINES.md:59` defines jot as a written line read on the walk. Even one second between successive papers adds 29 seconds, bringing the opening to 329 seconds. The overrun occurs whether many or few miss, on both schedules. | Give 15 seconds to open folders, 30 to read the prepositioned cue and close folders, 45 to jot, 180 to circulate and read all 30 responses, and 30 to model or confirm the comparison and release groups. Seat students by assigned letter beforehand. Total 300 seconds. |
+| courses/biology/u09-4/d140.md:47-53 and courses/biology/u09-4/repair.md:27-32 | FIRM | one-adult | During the four-minute application, an unmatched student repairing C can work alone. The entire task is one comparison of identical gains. Allow 20 seconds to read, 30 to compare, 40 to write the eight-word keyed correction and 20 to check it. That is 110 seconds, leaving 130 seconds without a named task. Only secure students change an assumption. The teacher is occupied for 30 × 7 = 210 seconds, and the application question comes in the following minute. This breaks the coverage rule in `lessons.txt:27,88` on both schedules. | Extend the changed-assumption task to every C student. After comparing the equal gains, have students hold the restored gain at three and retest with untreated gains of one and five. Require both differences and a statement about what each comparison supports. Give two minutes to the original correction and two to the retests. Keep the final minute for the existing group check or whole-class correction. |
+| courses/biology/u09-4/d139.md:15-26 | SOFT | timing | The three staging minutes allow 180 ÷ 30 = 6 seconds per seat for six loose sheets, a front-up packet and separate masking of the reverse questions, before staging the shared displays. This is possible with assembled stacks, but the page does not say when to assemble them. The combined calendar has the same constraint. | During the seven-minute copying interval, collate the loose paper and prepare the cover sets while copies run. Reserve the three staging minutes for placing assembled sets and securing the shared display. |
+| courses/biology/u09-4/d139.md:89-91 | SOFT | timing | The marking breakdown uses all 480 seconds per folder. The 20 saved checks alone take 20 × 5 = 100 seconds at the minimum written-response rate. Removing reusable indexes, matching loose answers and filing the separate literacy papers need to fit inside the remaining passes. Just ten additional handling seconds per folder adds five minutes to the 240-minute estimate. The explicit extension provision makes this feasible. | Time the first three complete folders including sorting, index removal, cue writing and filing. Use their average to reserve the remaining marking time. State that the literacy minute includes filing and that the transfer pass includes matching numbered sheets. |
+| courses/biology/u09-4/d140.md:49 and courses/biology/u09-4/repair.md:20-25 | SOFT | timing | The application scan consumes 30 × 7 = 210 of 240 seconds. The first completed application must therefore be available after 30 seconds, even if movement fits inside each seven-second stop. B requires 24 drawn fish, seven species circles and an explanation. Starting with a shorter application can work, but a class concentrated in B has very little margin. | Give everyone 60 seconds to begin. Then use 30 × 6 seconds, including movement, to check the first completed applications. Start with shorter responses and check the two drawings and explanation together for B. Keep the separate final correction minute. |
+| courses/biology/u09-4/d140.md:67-69 | SOFT | one-adult | The full schedule allows 30 × 6 = 180 seconds for private checks. The underlined reason is on the front of the half sheet, the cue is on the back, and the student is writing beneath the retry. Five seconds to read leaves just one second per student for access and movement. The short schedule drops this entire block. | Have students put the cue letter beside the underlined reason before turning the sheet. During Share, write the evidence and possible failure on notebook paper with the reason face up for the teacher. Keep the three-minute scan. |
+
+Counts: 2 FIRM, 4 SOFT.  
+Day 139: 0 FIRM, 2 SOFT.  
+Day 140: 2 FIRM, 2 SOFT.
+
+Data fixes for the lead: In `data/plans/biology/items.csv`, row `s09-P140-2`, retain the existing C comparison and add the two changed untreated gains to the C answer and look-fors. The corresponding key is “With an untreated gain of one, the restored reach gains two more. With an untreated gain of five, it gains two fewer. Neither comparison alone proves restoration caused the change.” Add both comparisons to the student-facing C strip. No change to the day totals or handback minutes.
+
+For the layer above: In `docs/courses/biology/u09-4.md:150`, replace the opening allocation with 15, 30, 45, 180 and 30 seconds in the existing order. At lines 104 and 151, include the two C retests for everyone assigned C. At line 151, allow the recommended 60-second application start followed by 180 seconds of checks. These changes preserve the unit plan's five-minute return and ten-minute repair.
+
+Checked / not checked:
+
+- Day 139 classroom totals are 7 + 9 + 7 + 7 + 15 + 5 = 50 minutes. Removing the private check leaves 47 minutes, including two for collection. The page explicitly requires a longer sitting for a strict 45-minute period.
+- Day 140 classroom totals are 5 + 10 + 15 + 5 + 5 + 10 = 50 minutes. Dropping Share gives 45. The Mill retry, readiness collection and private returns remain on both paths.
+- Checked the many-miss and few-miss branches, unmatched students, secure students, independent revision, simultaneous partner turns, paper handling, marking, separate absence sittings and missing portfolio stages.
+- Home totals are 48 minutes on day 139 and 40 on day 140. The course specifies five meetings a week. No separate once-a-week path is named.
+- Checked the supplied pages and carried student work against the materials records. Both days use paper only. No unsafe activity found.
+- Ran the course shape lookup. Mechanical reports, lesson checks, question validity and cross-page promise review were left to the other readers as assigned.
+- Timing estimates are desk estimates using the brief's minimum rates, not observed classroom timings. No outside source or memory-based factual claim was needed for this assigned read.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: questions (its own verdict: fail)
+
+I read both days in order, the section plan and all its pieces, the unit plan, the relevant course records and earlier instruction. I independently solved the assessment, practice, repair, retry and readiness questions, including every assigned variant and the home versions. Day 139 passes the question review. Day 140 needs one key alignment fix before the final read. The bee survey requires a distinction that its question does not explicitly request.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| data/plans/biology/items.csv:992, wrongs.csv:1054, courses/biology/u09-4/changed.md:15 | FIRM | key | `s09-P140-13` asks whether richness rose and requests comparisons with both earlier surveys. The key additionally requires students to distinguish species J's abundance from richness. A complete answer can say that richness fell from three species to two, then reached four, with four fewer bees and one more species than the first survey and fourteen fewer bees and two more species than the second. That answers every question without discussing J's individual count. The mandatory J requirement breaks lessons.txt rules 41 and 57. | Replace “Did richness rise? Explain.” with “Did richness rise? Explain how the change in the number of J bees differs from the change in species richness.” Keep the existing comparisons, answer and scoring requirements. |
+| courses/biology/u09-4/front.md:32, short.md:17 | SOFT | content | The access requirement matters directly to `s09-E4` and `s09-E8`. “Mandatory flood setbacks and documented fishing-place access” leaves some uncertainty about whether mandatory applies to both. The unit plan at s09.md:73 explicitly makes both non-negotiable. | Write “All preserve flood setbacks and documented fishing-place access. Both are required.” Keep the contractor's offer and its decision undisclosed until the short prompt. |
+| courses/biology/u09-4/d140.md:69,93 | SOFT | key | The written Share follow-up asks for evidence that would test the corrected claim and one way it could fail. The extension asks for the next measurement that would change a decision. Neither has its own item and answer guidance. `s09-P140-3` covers the original revision and changed assumption. LESSON-DAY.md:54-56 calls for a row for every student question. These follow-ups are unscored and the earlier practice teaches the reasoning. | Add practice rows for both follow-ups and reference them at the existing locations. Accept evidence specific to the student's assigned correction, a plausible failure condition, and a measurement whose result could change the decision. |
+
+**Counts:** 1 FIRM, 2 SOFT.  
+Day 139: 0 FIRM, 1 SOFT.  
+Day 140: 1 FIRM, 1 SOFT.
+
+**Data fixes for the lead:**
+
+- `items.csv`, `s09-P140-13`, `stem`: replace the two sentences specified above. Retain its `steps`, `answer`, `samples` and matching `wrongs.csv` row.
+- `items.csv`, add `s09-P140-17`, unit 9.4, day 140, practice 17, teacher judged. Stem “What evidence would test your corrected claim? Explain one way the claim could still fail.” Require relevant evidence and one plausible limitation. For example, inspect the mill route throughout cleaning because a brief inspection could miss a closure.
+- `items.csv`, add `s09-P140-18`, unit 9.4, day 140, practice 18, teacher judged. Stem “What would you measure next, and what result would change your decision?” Require a relevant measure and a result that changes the decision. For example, another dry trial with 94 treated-water days per 100 would disqualify the revision under the stated requirement.
+
+**For the layer above:** none.
+
+**Checked / not checked:**
+
+- Checked all 12 day 139 records, including the four saved portfolio products against their original tasks and revision evidence. Recomputed the screening decisions, trial comparisons, costs, margins and scoring distribution.
+- Checked all 16 day 140 practice rows, all five Mill corrections, all five retries, the readiness probe, the additional spoken and written questions, and the home paths.
+- Traced instruction to days 124 to 138, including the matched comparison, species counts, feedback directions, screening and margins. Checked the earlier day 66 causal reasoning and grade 7 day 144 population calculation.
+- Checked answer exposure in both packet sides, staged panels, strips, comparison key, personal model directions and student pages. No additional same-question answer giveaway established. The day 139 observations supply relationships for students to represent and classify. They do not supply the feedback classification.
+- Checked the source and ledger records. The fictional values are original practice records. External checks support [worldwide dam fragmentation](https://pubmed.ncbi.nlm.nih.gov/32015125/), [salmon and aquatic food webs](https://www.fisheries.noaa.gov/west-coast/science-data/dam-removals-elwha-river), [water clarity and suspended material](https://www.usgs.gov/water-science-school/science/turbidity-and-water) and [possible habitat effects of water withdrawals](https://www.epa.gov/sites/default/files/2016-12/documents/wc_best_practices_to_avoid_supply_expansion_2016_508.pdf#page=10). Error hypotheses are marked from memory in the unit records. No finding depends on an unverified memory claim.
+- Checked the supplied tables and drawing instructions. No separate rendered figure or drawing code accompanies these questions.
+- Mechanical gates, timing and hand-off judgments were left to the other readers as assigned. No safety issue surfaced in the question review.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: promises (its own verdict: fail)
+
+I read both days in order, the complete section plan and its nine supporting pieces, the unit plan, the relevant course rules and CSV records, and the adjoining days. I traced the assessment papers, feedback, repairs, alternate versions and readiness handoff. Four FIRM findings remain on day 139 and one on day 140. The section also inherits a conflict over the assigned error A repair. The days need a fix round before Claude's final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `courses/biology/u09-4/d139.md:56,91`, `d140.md:25,37`, `handbacks.csv:202` | FIRM | handoff | Day 139 collects each student's Clean diagram. Day 138:49,55 explicitly made it a personal model kept apart from the evidence folder. The day 140 return inventory omits it, as does the handback row. No subsequent line returns this collected paper. | Have students put their own Clean diagram into their closed notebook at the end of transfer and retain it. Remove diagrams from the collection instruction at line 56. Keep the diagram closed during short responses. This preserves the existing handback and materials rows. |
+| `courses/biology/u09-4/d139.md:16,60`, `d140.md:25,57,77` | FIRM | handoff | Section plan `u09-4.md:110,174` promises an accessible transcript if copies fail, continuing access to released source data and a packet for original revision. The board route supplies sequential panels only. Day 140 then assumes a River packet exists in every folder. A student on the failed-copy route has no specified source record for revising a comparison against the original numbers. | Name the retained accessible master on day 139. Keep all released data available during the assessment. On day 140, when individual packets were unavailable, redisplay the original front and dry-trial records alongside the relevant short prompt for the original-revision interval. Cover them before Changed cases. Specify the individual paper record for the one-projector route. |
+| `courses/biology/u09-4/d139.md:15,18,79-81` | FIRM | lost | The missing-portfolio route promises a replay of the forecast, test and two refinements. Section plan `u09-4.md:133` requires the original conditions and comparisons. The listed Version log is a blank recording sheet. The actual results needed for the replay are in `u09-2/tests.md:13-19` and `u09-3/trials.md:13-26`. Neither appears in the day's materials or dependencies. The student cannot recover the specified evidence from the log alone. | Add Feature tests and Schedule trials to the conditional recovery materials and `leans_on`. Direct the teacher to use the original day 131 forecast, day 132 selected test, day 133 staggered trial and day 135 dry rows in their original release order. For other missing products, name the original task and its evidence sheets by day. Preserve the existing supervised intervals and keep the score open until recovery. |
+| `courses/biology/u09-4/d139.md:64-75`, `d140.md:81` | FIRM | handoff | The home instructions end day 139 with a science cue and Mill letter only. Day 140 expects marked transfer and short answers plus separate Report and Search trace advice. Section plan `u09-4.md:82,174` expressly requires that separate feedback and its return. The parent receives no instruction to produce the literacy advice or prepare its separate pocket. | Replace the parent-only closing directions with instructions to check the transfer, short answers and saved products, write one science cue and Mill letter, then give separate written advice on the Report and Search trace and file those two papers separately for tomorrow. Retain the 170-word home limit. |
+| `courses/biology/u09-4/d140.md:93`, `items.csv:980` | FIRM | lost | Section plan `u09-4.md:170` promises an extension identifying the next monitoring result that would change a ranking. The day instead asks for a measurement that would change the student's assigned decision in `s09-P140-3`. That item expressly accepts any assigned focus. A student repairing a feedback loop or causal claim can complete the extension without considering a ranking. | Specify the extension on the returned ranking itself. Ask students to identify a future monitoring result that would change the order of eligible river designs and explain why. Give the extension its extra minutes and a corresponding practice row if posed as a separate question. |
+| `courses/biology/u09-4/d139.md:91`, `materials.csv:208` | SOFT | handoff | The day and section opener explicitly remove and store the reusable Passage index set during day 139 marking. Its `used_days` ends on day 138, and the day 139 materials list omits it. The papers are already in the folders, so the ordinary assessment can still run. | Include Passage index in the day 139 materials inventory as a teacher recovery item. Add day 139 to its `used_days` and specify removal for reuse. |
+| `courses/biology/u09-4/d140.md:45-49,115-122` | SOFT | handoff | Section plan `u09-4.md:166` and `ledger.csv:1406` identify the grade 8 repair-card routine as prior learning. The group and individual boxes implement it, but the day never explicitly recalls the familiar routine. | In the first contrast minute, say, “Remember the repair cards. Use one letter, one group box and one box alone.” |
+
+**Counts:** 5 FIRM, 2 SOFT. Day 139 has 4 FIRM and 1 SOFT. Day 140 has 1 FIRM and 1 SOFT.
+
+**Data fixes for the lead:**
+
+- `materials.csv:193,194` and `days.csv:140` need conditional day 139 recovery coverage for Feature tests and Schedule trials. Append `139` to both materials' `used_days` and add both names to day 139 supplies. Identify them as supervised recovery materials only.
+- `materials.csv:208` change Passage index `used_days` from `136 137 138` to `136 137 138 139`. Add passage-index recovery to the note and day 139 supplies.
+- Add `s09-P140-17` as a day 140 extension practice row for HS-ETS1-3, part `rank`, with the prompt “What future monitoring result would change your ranking of the river designs? Explain which requirement or priority it changes.” Accept a defensible change supported by a specified observation while retaining every binding constraint. Reserve the task for extra time.
+- No change to `handbacks.csv:202-203` is needed if students retain their Clean diagrams as recommended.
+
+**For the layer above:** Unit plan `s09.md:166` assigns error A the fresh task of making “restore habitat” testable. Section plan `u09-4.md:102` substitutes beach litter, carried into `repair.md:18` and `items.csv:979`. The day follows its section plan, so I have not counted this inherited discrepancy again against the day. Align the section plan, strip and `s09-P140-2` answer and samples upward to the habitat task. For example, require a stated minimum area of usable habitat by a survey date. Preserve the aspiration-versus-threshold contrast, independent Mill case and creek-shade retry.
+
+**Checked / not checked:**
+
+- Traced all twelve assessment rows, the four saved products and their feedback histories, the separate literacy record, the staged releases, the shortened sitting and both incoming calendars.
+- Traced errors A through E from `errors.csv` and `wrongs.csv` through the assigned contrasts, original revision, Changed cases, Mill comparison and distinct same-letter retries. The ordinary repair paths and the retained short-day retries are present.
+- Verified the day 140 readiness item against Unit 10 field 4. Day 141's opening two minutes of comparison and three minutes of multiplication complete the first five-minute allocation. The five-minute habitat response follows. `handbacks.csv:203` agrees with that arrangement.
+- Both verbose day-shape reports returned no finding naming this section or either day. The scoped lesson check reported zero failures for both days and all nine pieces.
+- The repository-wide `lesson.py check` stopped because the sandbox had no usable temporary directory. `frame.py check biology` returned zero failures. Printed page counts were not verified.
+- Checked the assessment panel wording against the item rows. Expanded front, reverse and Short panel counts were 202, 132 and 85 words, respectively, within their promised limits.
+- This read covered promises between pages and mechanical checks. Independent timing feasibility and question quality belong to the other readers. No unsafe procedure surfaced. No outside-source verification was required for these handoff findings. The error hypotheses are labeled from memory in the unit plan and error register.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs).
+
+<!-- read-hashes {"day:biology:139": {"courses/biology/u09-4/d139.md": "cd6fe1a6beb471df"}, "day:biology:140": {"courses/biology/u09-4/d140.md": "b73cf33bfecd0f0f"}} -->

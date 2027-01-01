@@ -29,6 +29,6 @@ Keep one copy beside you. Write marks on the score strip at the top of each stud
 | 5 Energy route | ___ /1 |
 | 6 Contrast and limit | ___ /1 |
 
-Total ___ /20   Repair card: B budgets, D destinations, M matter, S solar capture
+Total ___ /20   Repair card (write the full name): budgets, destinations, matter, solar capture
 
 Apply the item key to the student's own earlier values. Count a carried mistake once. Leave the original total in place after repair.
