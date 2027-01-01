@@ -17,6 +17,9 @@ National Park Service, history of Black women’s organizing. Some campaigners s
 
 National Archives suffrage history. Opponents of proceeding without women organized a separate association.
 
-Match each claim with a protection or gap. A state treats two residents unequally under its laws. A citizen faces a racial voting ban. A convention delegate accepts the racial protection but demands a further amendment for sex discrimination. Explain the last position.
+Match each case to its amendment.
+
+1. A state treats two residents unequally under its laws.
+2. A citizen faces a racial voting ban.
 
 {work}
