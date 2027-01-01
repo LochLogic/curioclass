@@ -147,3 +147,8 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **Blind key read:** `s05-E3` (stem), `s05-E8` and `s05-P76-24` (keys).
 - **Soft:** assessment item 8 asks for 13 answers in seven minutes.
 - **Not opened by the reader:** House precedents, CFR, jury, tax and NPS pages.
+
+## World History II day 71 (Lemay, 2026-12-31)
+
+- Approved for print: two short passages of the 1936 League appeal, in Amharic, French and our English. The speech keeps its own credit and is marked as not CC BY; the rest of the sheet is ours.
+- Section 5.4 needs a fresh full read and a blind key read once the lane has written day 71.
