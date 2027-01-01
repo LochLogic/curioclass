@@ -319,3 +319,186 @@ s02-P33-12,Use equal water totals.,,,x,Misses the unequal starting conditions.
 s02-P33-13,1/41 mark per strip.,F(5;205),1/41,B,Reverses the units.
 s02-P33-14,8 centimeters after 183 seconds.,,,G,Exchanges quantities.
 s02-P31-12,24 and 32 liters,,,x,Reuses the four-minute totals instead of evaluating at seven minutes.
+s03-X34,Both fit because any straight line works.,,,H,Accept any straight-line graph as proportional.
+s03-X34,At 4 cm the mass is 1 g.,,,I,Reverse the meanings of an ordered pair.
+s03-X35,The diameter is 2.3 cm.,F(23;10),2.3,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-X36,About 0.32 cm around per cm across.,,,G,Reverse the ordered unit rate.
+s03-X36,"Plot (26.4,8.4).",,,I,Reverse the meanings of an ordered pair.
+s03-X37,The diameter is 5.5 m so the border is 2.75π + 5.5 m.,5.5/2,2.75,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-X38,The L covers 26 units.,7*6-4*4,26,C,Label an area with linear units.
+s03-X39,The second area is 36.3 linear units.,F(363;10),36.3,C,Label an area with linear units.
+s03-X40,The top alone gives C.,,,E,Use the whole circumference as the rearranged base.
+s03-X40,The mark is a diameter.,,,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-X40,The strip already forms an exact rectangle.,,,F,Claim a finite sector arrangement is an exact rectangle.
+s03-X41,Whole area is 25π cm².,2*12.5,25.0,B,Use the circumference formula to find area.
+s03-X41,Half area is 78.125π cm.,12.5**2/2,78.125,C,Label an area with linear units.
+s03-X42,Keep 110.25π m for the lap.,10.5**2,110.25,D,Choose area when asked for a boundary length.
+s03-X42,Keep 21π m² for coverage.,2*10.5,21.0,B,Use the circumference formula to find area.
+s03-X42,Surface is 110.25π m.,10.5**2,110.25,C,Label an area with linear units.
+s03-X44,Keep 32π cm².,2*16,32,B,Use the circumference formula to find area.
+s03-X44,The base approaches 32π cm.,2*16,32,E,Use the whole circumference as the rearranged base.
+s03-E1a,C = πr.,,,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E1b,A = 2πr.,,,B,Use the circumference formula to find area.
+s03-E1c,6.5 cm.,6.5,6.5,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E1d,6.5π cm.,6.5,6.5,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E1e,13π cm².,2*6.5,13.0,B,Use the circumference formula to find area.
+s03-E1e,42.25π cm.,6.5**2,42.25,C,Label an area with linear units.
+s03-E2a,Use area for the cord.,,,D,Choose area when asked for a boundary length.
+s03-E2a,30π m from radius 15 m.,2*15,30,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E2b,225π m² from radius 15 m.,15**2,225,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E2b,15π m² for covering.,2*7.5,15.0,B,Use the circumference formula to find area.
+s03-E2b,56.25π m.,7.5**2,56.25,C,Label an area with linear units.
+s03-E3a,Base approaches 17π units.,2*8.5,17.0,E,Use the whole circumference as the rearranged base.
+s03-E3a,Height approaches 17 units.,2*8.5,17.0,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E3b,"Use the entire rim as base, so A = Cr.",,,E,Use the whole circumference as the rearranged base.
+s03-E3b,The first strip is already an exact rectangle.,,,F,Claim a finite sector arrangement is an exact rectangle.
+s03-P34-1,16 cm,12+4,16,x,Adds the side change once.
+s03-P34-2,Diagonal divided by perimeter.,,,G,Reverses the rate.
+s03-P34-3,Both are straight so both work.,,,H,Ignores the origin.
+s03-P34-4,It is straight so it works.,,,H,Omits the starting point.
+s03-P34-5,The first coordinate is perimeter.,,,I,Swaps axes.
+s03-P34-6,Both rates stay fixed.,,,x,Scales area in only one direction.
+s03-P34-7,29.16 cm,F(27;5)**2,29.16,C,Uses length units for area.
+s03-P35-1,y = x/8,,,G,Reverses the quotient.
+s03-P35-2,All points fit.,,,x,Does not test the longer direction.
+s03-P35-3,The pivot moves.,,,x,Changes the center.
+s03-P35-4,Both work because the line is straight.,,,H,Ignores the offset.
+s03-P35-5,56 original centimeters.,,,I,Swaps axes.
+s03-P35-6,No because the readings differ.,,,x,Omits the two possible errors.
+s03-P35-7,The circles have different centers.,,,x,Shifts the pivot.
+s03-P35-8,d = r,,,A,Counts one half.
+s03-P35-9,Both ends touch so it works.,,,x,Ignores the center.
+s03-P36-1,1/9 cm,6/54,1/9,G,Reverses the rate.
+s03-P36-2,Across divided by around.,,,G,Reverses the quotient.
+s03-P36-3,"3.7 cm across, so the first ratio is 1 and the second is 2.",F(37;10)|37/37|52/26,3.7|1|2,A,Uses one radius for the diameter and gets unequal ratios.
+s03-P36-4,Across goes up the vertical axis.,,,I,Reverses the axes.
+s03-P36-5,Three centimeters around gives 3π centimeters across.,,,I,Exchanges quantities.
+s03-P36-6,Both products are exact values of 7π.,,,x,Confuses an estimate with the exact value.
+s03-P37-1,1521 cm,117*13,1521,G,Multiplies in the reverse direction.
+s03-P37-2,11π units,,,A,Uses one radius across.
+s03-P37-3,Only the arc.,,,x,Leaves the path open.
+s03-P37-4,7.1/22.3,,,G,Reverses division.
+s03-P37-5,34π m,,,A,Doubles the diameter.
+s03-P37-6,38 m,38,38,A,Reports the full diameter.
+s03-P37-7,21.98 m,7*F(157;50),21.98,x,Counts only the arc.
+s03-P37-8,The estimates match.,,,x,Leaves out straight edges.
+s03-P38-1,30 units,36-6,30,C,Loses the square unit.
+s03-P38-2,6/17 m,,,G,Reverses the rate.
+s03-P38-3,81 units,13*9-6*6,81,C,Labels area as length.
+s03-P38-4,Eight full.,,,x,Counts a partly covered cell as whole.
+s03-P38-5,A quarter of 10π plus two radii.,,,A,Treats the radius as the diameter.
+s03-P38-6,48.5 units,41+15/2,48.5,C,Uses length units.
+s03-P38-7,56 square units exactly.,,,x,Fills every partial cell.
+s03-P39-1,The output per input is 1/11.,,,G,Reverses both fractions.
+s03-P39-2,110 units,4*(22+11/2),110,C,Reports area in length units.
+s03-P39-3,Use the diameter for the side.,,,A,Doubles the intended length.
+s03-P39-4,37 units,25+12,37,C,Omits square units.
+s03-P39-5,Four full tiles.,,,x,Counts touched tiles in full.
+s03-P39-6,Divide radius by area.,,,G,Reverses the requested rate.
+s03-P39-7,The area doubles.,,,x,Changes only one dimension.
+s03-P39-8,Yes because all the points rise.,,,x,Confuses growth with constant rate.
+s03-P40-1,It grows by six.,,,x,Adds the input change.
+s03-P40-2,The finer strip is already a rectangle.,,,F,Ignores the arcs.
+s03-P40-3,100 units,10**2,100,C,Omits square units.
+s03-P40-4,At most 0.05.,,,x,Does not double the allowance.
+s03-P40-5,The base approaches C.,,,E,Combines both edges.
+s03-P40-6,It is an exact rectangle now.,,,F,Ignores curvature and does not justify preservation.
+s03-P40-7,The entire rim moves to one edge.,,,E,Counts both chains.
+s03-P40-8,18π square units,,,B,Uses circumference for coverage.
+s03-P41-1,1/13,,,G,Inverts the rate.
+s03-P41-2,7π square units,,,B,Uses the rim formula.
+s03-P41-3,49π cm²,,,A,Uses the diameter as the radius before quartering.
+s03-P41-4,26π units,,,E,Counts both edges.
+s03-P41-5,18 cm,18,18,A,Reports a diameter.
+s03-P41-6,The finer edge is perfectly straight.,,,F,Ignores the remaining curvature.
+s03-P41-7,90.25π cm,,,C,Uses linear units.
+s03-P41-8,Three quarters of 12π cm²,,,B,Uses circumference for coverage.
+s03-P41-9,83.27,,,x,Truncates.
+s03-P41-10,48π cm,,,C,Uses linear units.
+s03-P42-1,9/19 m,,,G,Uses the reciprocal rate.
+s03-P42-2,81π m²,,,D,Finds coverage for a boundary.
+s03-P42-3,8π cm²,,,B,Uses the rim rule.
+s03-P42-4,6.25π square units,,,x,Halves the radius.
+s03-P42-5,19.62,,,x,Drops the last place without rounding.
+s03-P42-6,576π m²,,,A,Uses the full diameter as radius.
+s03-P42-7,Square the radius and multiply by π.,,,D,Chooses area for a length.
+s03-P42-8,Meters tile the floor.,,,C,Uses a linear unit for coverage.
+s03-P42-9,Shade the stage.,,,D,Chooses the interior.
+s03-P43-1,25 cm,18+7,25,x,Adds the scale factor.
+s03-P43-2,No evidence identified.,,,x,Leave the reflection private and unscored.
+s03-P44-1,8 meters after 236 seconds.,,,I,Reverses the coordinates.
+s03-P44-2,34 cm,34,34,A,Uses the diameter.
+s03-P44-3,1/π,,,G,Reverses the quotient.
+s03-P44-4,26π cm²,,,B,Uses circumference.
+s03-P44-5,Find the area of the disk.,,,D,Chooses coverage.
+s03-P44-6,46π cm on one edge,,,E,Counts both chains on one side.
+s03-P44-7,The finer strip is a rectangle.,,,F,Overlooks curvature.
+s03-P44-8,It is proportional because it is straight.,,,H,Ignores the nonzero start.
+s03-P44-9,27 units around.,,,I,Switches the axes.
+s03-P44-10,A claim without a test.,,,x,Gives no counterexample.
+s03-P44-11,I fixed it.,,,x,Omits the evidence.
+s03-P35-10,The two reaches are equal.,,,x,Confuses the two openings.
+s03-P36-7,"Yes, it is straight.",,,H,Ignores the offset.
+s03-P36-8,21 original cm.,,,I,Reverses coordinates.
+s03-P36-9,It must be a large diameter.,,,x,Misses the direction of the discrepancy.
+s03-P36-10,8.2/25.8,,,G,Reverses the quotient.
+s03-P36-11,16.7 cm across.,,,I,Reverses coordinates.
+s03-P37-4,22.3 cm across and 7.1 cm around.,,,I,Reverses coordinates.
+s03-P37-9,4.5π m,,,x,Omits straight edges.
+s03-P37-10,4.8 cm across.,,,A,Counts only one radius.
+s03-P37-11,13π cm,,,A,Uses the radius as diameter.
+s03-P38-8,92 linear units.,,,C,Uses length units for coverage.
+s03-P40-9,The 32-sector strip is already an exact rectangle.,,,F,Overlooks remaining curvature.
+s03-P40-10,33 cm.,,,C,Uses a length for coverage.
+s03-R39-C,68 cm.,,,C,Loses the square unit after scaling.
+s03-R40-A,31 cm.,,,A,Uses the entire diameter.
+s03-R40-E,38 cm.,,,E,Counts both chains.
+s03-R40-F,Yes. The edges are straight.,,,F,Treats a close approximation as exact.
+s03-P42-3,16π cm,,,C,Drops the square unit from the total.
+s03-P41-11,The radius drops to three quarters.,,,x,Scales the radius instead of taking a share.
+s03-P42-10,Use square meters along the path.,,,D,Chooses coverage for the rim.
+s03-P42-11,Equal perimeters give equal areas.,,,x,Equates lengths with coverage.
+s03-P44-12,The base approaches πd.,,,E,Counts both arc chains by taking πd instead of πd/2.
+s03-P44-13,Both are straight so both are proportional.,,,H,Ignores the start and changing ratio.
+s03-P44-14,47 cm,,,A,Uses the diameter.
+s03-P44-15,1/π,,,G,Reverses the quotient.
+s03-P44-16,22π cm²,,,B,Uses circumference.
+s03-P44-16,400π cm,,,C,Uses length units.
+s03-P44-17,196π m,,,D,Uses area for the lap.
+s03-P44-18,37π cm,,,E,Counts both chains.
+s03-P44-19,Sixty is enough to make straight edges.,,,F,Loses the arcs.
+s03-P44-20,Use Cr.,,,E,Doubles the base.
+s03-P44-21,It is straight so it is proportional.,,,H,Misses the intercept.
+s03-P44-22,43 around.,,,I,Reverses the axes.
+s03-P41-12,81 cm² is closer.,,,x,Uses the rougher value of π.
+s03-P41-14,121.5π cm²,3*18**2/8,121.5,x,Gives the part cut away instead of the part left.
+s03-P44-7,Height approaches 20 units.,2*10,20,A,Uses the diameter instead of the radius.
+s03-P44-7,Moving the pieces changes the covered area.,,,x,Loses the one-to-one match of the sectors.
+s03-P44-23,Height approaches 14 units.,2*7,14,A,Uses the diameter.
+s03-P44-24,Moving the wedges changes their total area.,,,x,Confuses rearranging with changing the pieces.
+s03-P41-13,Multiply the total by 2.,14/7,2,G,Divides total arcs by arcs on one edge.
+s03-P42-12,10 cm and 14 cm,,,C,Uses length units for coverage.
+s03-P44-25,One radius is 14.,14,14,A,Labels half the diameter with its full length.
+s03-P44-26,The rate is 1/π around per unit across.,,,G,Divides diameter by circumference.
+s03-P44-27,The area is 7π square units.,2*F(7;2),7,B,Uses circumference for area.
+s03-P44-28,The covering is 19 units.,19*1,19,C,Drops the square unit.
+s03-P44-29,The lap takes 81π square units.,9**2,81,D,Chooses coverage for a path.
+s03-P44-30,Finer wedges make a perfectly straight edge.,,,F,Ignores the remaining arcs.
+s03-P44-31,Height approaches the diameter.,,,A,Confuses the radial side with a diameter.
+s03-P44-32,The same area remains with one wedge missing.,,,x,Loses a sector in the rearrangement.
+s03-P44-33,The base approaches C.,,,E,Combines the two arc chains.
+s03-P44-34,The circumference is 6.,,,I,Reverses the axis meanings.
+s03-P44-35,The tile count doubles.,2*1,2,x,Scales just one dimension.
+s03-P44-36,The top chain takes 26π units.,26,26,E,Counts both chains on one edge.
+s03-P44-37,Repeats the same case without checking it.,,,x,No independent test of the proposed error.
+sC-E45a,Both work from their first pair.,,,C,Check only one pair.
+sC-E45b,Both rays work because they are straight.,,,H,Ignore the start above zero.
+sC-E45c,y = (1/22)x,1/22,1/22,G,Use the reverse rate as the multiplier.
+sC-E45d,26.5 m,4.5+22,26.5,A,Add 22 to 4.5.
+sC-E45e,247.5 m²,4.5*2.5*22,247.5,I,Scale only once.
+sC-E45f,2.25 cm by 1.25 cm,4.5/2|2.5/2,2.25|1.25,F,Reverse the redraw factor.
+sC-E45g,729π m,(4*13.5/2)**2,729,D,Use area for the boundary.
+sC-E45h,54π m²,4*13.5,54,B,Substitute circumference for area.
+sC-E45i,Use the whole circumference for one edge.,,,E,Put both arc sets on one base.
+sC-X46,Keep 10 cm.,,,C,Accept a single pair without testing the second.
+sC-X46,16641 cm,387*43,16641,G,Multiply meters by meters per centimeter instead of reversing the conversion.

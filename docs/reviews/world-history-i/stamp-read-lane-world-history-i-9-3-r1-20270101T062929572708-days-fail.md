@@ -1,0 +1,115 @@
+STATUS: FAIL
+Line: days world-history-i 134,136
+
+## Reader: clock (its own verdict: fail)
+
+I read both assigned days in full, including their classroom, home, shortened, absence and support directions. Day 134 exceeds its available minutes in four places. Day 136's regular assessment can run with preplaced materials and separately scheduled feedback. Its shortened collection fault is counted once in the section report. The home routes total 40 and 50 minutes respectively, within the applicable teaching and assessment ranges.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/world-history-i/u09-3/d134.md:30-34 | FIRM | timing | The eight-minute warm-up gives one minute for return, one for writing, one for scanning and five for repair. An underlined reason is a written answer. At the brief's five-second minimum, 30 × 5 = 150 seconds. The total is 60 + 60 + 150 + 300 = 570 seconds against 480. This also breaks the short path. | Give the warm-up ten minutes. Reserve 60 seconds for return, 60 for writing, 150 for inspection, 30 for the counterclaim review and 300 for the repair. Keep the parallel hill annotations for students outside the group. |
+| courses/world-history-i/u09-3/d134.md:36-44 | FIRM | timing | The first repair uses 120 + 60 + 90 + 30 = 300 seconds. The timeline then requires 120 seconds for reading and marking, 30 × 2 × 3 = 180 seconds to inspect the two source labels, and 30 seconds for correction. That is 630 seconds against 540. Rechecking ten mistaken dates adds another 30 seconds. The current three seconds per reader pays for one mark. | Give Together eleven minutes. Keep the first five for repair. Use two for reading and marking, three for inspecting both labels, thirty seconds for correction and thirty seconds for the affected students' recheck. |
+| courses/world-history-i/u09-3/d134.md:58-60 | FIRM | one-adult | After the protected reading minute and two challenge minutes, replies have only 120 seconds. Checking every written reply requires at least 30 × 5 = 150 seconds, even if all replies were available at the start of writing. The teacher cannot complete the check in that interval. | Keep the five-minute part. Have both partners write their replies simultaneously for 90 seconds and exchange them for a 30-second check against the stated measure. Specify that partners perform this check. The teacher samples replies and retains the earlier individual counterclaim check. |
+| courses/world-history-i/u09-3/d134.md:62-64,86 | FIRM | timing | Four minutes of individual work plus one minute of collection uses all 300 seconds. Filing the claim, closing five kinds of materials, covering the board and opening the folded inset precede that work. Even 15 seconds for these concurrent transitions gives 315 seconds. On the short path, sealing the envelopes and retrieving the filed claims also precede the protected reading minute. | Reserve 15 seconds to close materials and open the inset, 210 seconds to answer, 15 seconds to close and seal slips, and 60 seconds for collection. On the short path have partners retrieve and read their claims during that final minute. Keep claims immediately accessible under opaque covers. |
+| courses/world-history-i/u09-3/d134.md:15-16,26 | SOFT | timing | The preparation allowance leaves 120 seconds to cut and fold 30 slips, then 120 seconds to place 30 folders with the correct maps, feedback and covered examples. Each operation has at most four seconds per student, with the stack cut also required. | Prepare feedback folders and covers during the preceding day's sorting, use a stack cut, and time the first full set. Increase `prep_min` and the section allowance if the measured preparation exceeds eight minutes. |
+| courses/world-history-i/u09-3/d134.md:15,34,86; d136.md:14,69 | SOFT | other | The day headers provide the notebook, cutter and collection envelopes, but `materials.csv:311-312` omits them. The short routes depend on the envelopes being available. | Add the missing supplies to the two existing materials rows as specified below. |
+| courses/world-history-i/u09-3/d136.md:14-15,25 | SOFT | timing | The seven-minute automatic run requires at least 30 × 8 = 240 printed booklet sides plus 30 scoring grids, or about 39 printed sides per minute before interleaved response paper and reserve copies. The remaining three minutes allow six seconds per placed booklet. This is possible with suitable equipment, but the required throughput is unstated. | State the copier throughput assumption, verify both images on a master before the run and prepare the numbered response stock in advance. Give a longer preparation allowance where automatic collation cannot achieve that rate. |
+| courses/world-history-i/u09-3/d136.md:31 | SOFT | other | During the two-minute small-group repair, other students are told to test their conclusions while their full report drafts remain with the teacher. They hold the exit and report cue, so a purposeful task is possible, but the page does not specify the available text to use. | Have these students underline the observation on their returned exit and write one claim the observation cannot support. Read the dawn-landing prompt aloud for the individual retry. |
+
+Counts: 4 FIRM, 4 SOFT
+
+- Day 134: 4 FIRM, 2 SOFT.
+- Day 136: 0 additional FIRM, 2 SOFT. The shared materials finding is counted on day 134. The shortened assessment fault is counted in the section report.
+
+Data fixes for the lead: `data/plans/world-history-i/materials.csv:311`, append `Notebook.` to the `note` field of `Unit 9 writing supplies`. At line 312 append `Stack cutter and row collection envelopes.` to the `note` field of `Unit 9 room supplies`. No assessment-item or scoring changes are needed for these timing fixes.
+
+For the layer above: Revise the day 134 block in `u09-3.md:158-163` together with the day page. One workable full allocation is 10 minutes Warm-up, 11 Together, 4 Together discussion, 15 On your own, 5 Partners and 5 Exit ticket, totaling 50. Give each speaker 30 seconds for each of the three discussion turns, leaving one minute to note the opposing reason. Prewrite the question and sample one speaker per turn, recording observations during the final minute. Update `opener.md:12` to match. On the 45-minute path omit the separate Partners block and retain private reading during collection as described above. Keep day 136's full assessment period as specified in the section report.
+
+Checked / not checked:
+
+- Walked every assigned classroom block and both home routes, including early finishers, the last student checked, short paths, absence arrangements and the large- and small-group repair branches.
+- Checked the 134 counterclaim round at 30 × 10 = 300 seconds and exit sorting at 30 × 20 = 600 seconds. Both match their stated allowances if the cue is included.
+- Checked day 136's independent assessment allocation of 8 + 12 + 17 + 8 = 45 minutes, its separate supervised retry and the 30 × 8 = 240 minutes of marking. The four marking allocations total eight minutes per booklet.
+- Checked the named materials, reusable organizers, records, map layers, source selections, slips and booklet pieces against their files and relevant CSV rows.
+- Mechanical checks and independent question, key and historical-source reads were outside this reader's assignment. No external sources or memory-derived factual judgments were used.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: questions (its own verdict: fail)
+
+I solved the day 134 retrieval, repair, timeline, discussion, independent claim, partner, exit and home questions, followed by the day 136 preliminary retry and all eight assessment prompts. I compared each with the student-held materials, earlier teaching, item rows, wrong answers and scoring criteria. Day 134 has two question faults. Day 136 gives away a scored chronology distinction. The faults originating in the section pieces are counted only in the section report.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d134.md:34,108`, `items.csv:1150` | FIRM | key | `s09-P134-3` asks who shaped language use. Before students answer, the teacher directs them to explain “the council's choice.” The stem itself says that a council orders bilingual signs. The key requires the council decision and the dated expansion. For the human-choice part, a student can simply repeat the supplied sentence. This breaks the same-question rule in `lessons.txt:1,29,55` under “Answers given away.” | Keep the evidence about the signs. Replace the last instruction with “Mark the boundary change. Why can the road alone not explain the languages on the signs?” Have the teacher ask students to explain the language evidence without naming the council. Require the contrast between physical access and an explicit human decision. |
+| `d134.md:68`, `sources-134.md:28` | FIRM | content | The alternate direction substitutes the photographer paragraph, Conquest and Living memory for “a missing selection.” Those passages cannot replace a missing Galileo, Kepler or wealth selection. A student on that version cannot satisfy the five-source requirement in `s09-P134`, `u09-3.md:33` and `s09.md:22`. This breaks `lessons.txt` rule 5 on every version being answerable. | Limit the Banda substitution to the Banda selection. For missing wealth use `sources-126.md:18-20`. For Galileo use `sources-131.md:26` with `sources-130.md:22`. For Kepler use `sources-131.md:36-40` including its diagram. Supply a clean copy or read the matching passage aloud and retain accessible evidence during writing. |
+| `d136.md:97,99`, `items.csv:1053-1054` | FIRM | key | A3 prints “Chinese (Ming then Qing)” before students assign the dynasties to the two ordered dates and correct the dynasty caption. That supplies the sequence scored in A3's dates criterion and repeated as the entire dynasty correction in the passing sample at `s09.md:102`. The student can transfer the printed order directly to the two layers. | Replace the A3 stem with “Map Ottoman, Chinese, Portuguese, Dutch, Spanish and English holdings across Layers 1600 and 1680. Label one example each. Place both Chinese dynasties, Qing and Ming, on their correct layers. Distinguish territories, posts and a route.” Ask A3b for the dated correction and what the placements establish about borders. Retain both scoring distinctions. |
+| `d134.md:42-44,112`, `items.csv:1152`, `sources-134.md:24` | SOFT | key | The timeline key proposes continued use of another observer's measurements as the continuity. The short Kepler extract gives one instance of that use. The earlier practice supplies context, but the extract alone makes the persistence of a practice difficult to demonstrate. Other defensible answers remain acceptable. | Give the Kepler extract a brief earlier and later comparison, such as “Tycho recorded positions. Kepler continued to use measured positions while changing the proposed paths.” Leave the selection of continuity and change to students. |
+| `d136.md:103`, `items.csv:1056` | SOFT | key | A3d directs students to cite the maker, dates, audience, purpose and mediation. The key separately awards a traceable citation to U. The distinction between reporting metadata and providing a passage locator is clearer in `s09.md:101` and `scoring.md:18` than in the student prompt. U supplies the information, so the task is answerable. | Change the opening directions to “Write an 80 to 100 word report on U. Identify maker, dates, audience, purpose and mediation. Cite the edition and passage.” Keep the remaining directions and accept an equivalent traceable citation. |
+
+Counts: 3 FIRM, 2 SOFT.  
+Day 134: 2 FIRM, 1 SOFT.  
+Day 136: 1 FIRM, 1 SOFT.
+
+**Data fixes for the lead:**
+
+- `items.csv`, `s09-P134-3`: replace the final sentence with “Mark the boundary change. Why can the road alone not explain the languages on the signs?” In `answer` and the passing sample use “Rule extended uphill by 1672. A road permits travel, but the council's order explains why the signs used two languages.” Set `steps` to `Needed for has it: dated expansion | distinguishes road access from the council's language decision`. Update the matching `wrongs.csv` note.
+- `items.csv`, `s09-A3`: use the revised stem in the finding. Keep the existing answer, alternative placements and scoring criteria.
+- `items.csv`, `s09-A3b`: set `stem` to `Exhibit claim. Which dynasty belongs on each date? What can those placements establish about the borders?` Keep the existing answer and criteria.
+- `items.csv`, `s09-A3d`: replace `Cite maker, dates, audience, purpose and mediation.` with `Identify maker, dates, audience, purpose and mediation. Cite the edition and passage.` Keep the existing answer and seven criteria.
+- If the alternate source passages are supplied from retained earlier papers, add day `134` to `used_days` for `Unit 9 papers 130` and `Unit 9 papers 131` in `materials.csv`.
+
+**For the layer above:** `s09.md:102` accepts the dynasty sequence alone in its passing sample, while `s09-A3b` requires a dated correction and rejection of an assumed fixed extent. Replace the dynasty sentence in that sample with “Ming ruled Beijing in 1600 and Qing in 1680. Those placements do not establish identical borders.” The section's requirement to name both dynasties can be met without disclosing their order.
+
+**Checked / not checked:**
+
+- Day 134 checked `s09-P134-2` through `s09-P134-6`, `s09-P134`, `s09-X134`, the oral challenges, replies, extension and home variations. Traced counterclaim instruction to `d036.md:48,72`, map inference to `d133.md:42-54`, timeline work to `d130.md:32,60` and judgment practice to `d134.md:48-56`.
+- Day 136 checked `s09-P135-5`, A1, A2, A2b, A3, A3b, A3c, A3d and A4, including each of the 31 scoring criteria. Traced trade and patronage to days 126-128, scientific checking and astronomy to days 129-131, ships to day 132, geographic reasoning to day 133 and report sourcing to day 135. Both report samples contain 83 words.
+- Checked the reserved evidence, paired images, student-side questions, teacher directions, home directions, private scoring grid and the materials students retain from earlier work. E134 introduces a fresh case and requires a matched evidence search that the preceding discussion does not supply.
+- Additional external checks included [the Dutch economic history](https://www.stat.berkeley.edu/users/aldous/157/Papers/world_economy.pdf), [Cambridge's Dutch history introduction](https://assets.cambridge.org/97811071/72265/excerpt/9781107172265_excerpt.pdf), [Städel's Amsterdam history](https://amsterdam.staedelmuseum.de/en), [the share-market history](https://www.moaf.org/exhibits/actien-handel), [Magdalen's Nieuhof account](https://www.magd.ox.ac.uk/blog/from-two-chinas-to-the-emperors-presents-reading-nieuhofs-travelogue/), [Columbia's dynasty timeline](https://afe.easia.columbia.edu/timelines/china_timeline.htm), [Cape settlement history](https://www.sahistory.org.za/article/dutch-settlement), [Pacific trade history](https://whfua.history.ucla.edu/units/six/landscape/06_landscape2.pdf), [Surat](https://southasia.ucla.edu/history-politics/british-india/east-india-company/), [Istanbul](https://whc.unesco.org/en/list/356/) and [Cairo](https://whc.unesco.org/en/list/89/).
+- No factual finding rests on memory. Mechanical gates, timing and handoffs were left to the assigned readers. No files changed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+
+## Reader: promises (its own verdict: fail)
+
+I read days 134 and 136 in full and traced their promised activities, materials, private feedback, shortened routes and home versions against the section plan, unit plan, item rows and receiving pages. Day 134 preserves the principal five-source judgment and exit, but its alternative routes lose required work. Day 136 carries all eight assessment items and the 31-point allocation, but its response materials and home directions do not fulfill the plan. The lesson check also reports a mechanical failure.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d134.md:42,54,68`, `u09-1.md:16,98` | FIRM | handoff | Section 9.1 sends both marked Banda accounts to the day 134 discussion. `d128.md:82,94` explicitly saves them. Day 134 lists the papers but uses them only as fallback reading. Worse, the instruction for any missing selection substitutes Banda passages even if the missing selection is Galileo, Kepler or the wealth account. That cannot deliver the five sources required by `u09-3.md:33,161`. | Bring the saved Fieldwork and Living memory passages into the discussion, with earlier answers covered. Limit the Banda substitution to the corresponding account. Supply reserve copies of Two kinds of change for other missing selections, or name the matching saved wealth and astronomy passages and list their materials. |
+| `d134.md:68` | FIRM | lost | The absence route provides only fifteen writing minutes and five exit minutes. `u09-3.md:129,160-162` promises the full missed task. The `days.csv:135` goal is structured discussion, and `s09.md:22` requires sharing the judgment. Neither occurs on this route. | Give an absentee the source comparison, an eight-minute private or written discussion with an adult, fifteen independent minutes, the protected private reading and the separate five-minute exit before feedback. |
+| `d134.md:70-82` | FIRM | lost | The home directions require a timeline check without naming Working copies or explaining how to draw its two lanes. They name only the exit item by ID. The generated home view consequently supplies no answers for the bridge, hill, retry, timeline or discussion questions. The adult reads the claim but never challenges it as `u09-3.md:238` requires. | Name Working copies or give a two-lane notebook substitute. Reference `s09-P134-2` through `s09-P134-6` in their corresponding home parts. Give the adult a private challenge during the existing discussion and retain the claim reading and independent exit. |
+| `d134.md:54`, `u09-3.md:112,159` | SOFT | handoff | A repeated map miss gets a point to the date or key. This is a reasonable cue for G or L, but gives little help to a student whose I error is treating geography as a sufficient explanation. A repair slot does exist. | In the same planning visit, have an I writer identify the actor and decision behind the chosen map link. |
+| `d136.md:79`, `d137.md:31` | FIRM | mechanical | `lesson.py check` reports that items 1 through 8 are judged after class but day 137 never hands back “day 136's assessment.” The return is present in substance. Its curly apostrophe fails the literal pattern in `scripts/lesson.py:547`. | Change the receiving sentence to `Return day 136's assessment and the day 135 report privately with Repair rounds.` Use the straight apostrophe. Keep the nine return IDs and the existing five-minute shared return. |
+| `d136.md:15,89-105` | FIRM | lost | `u09-3.md:51,53,57,63,75` promises short labeled response spaces for the assessment criteria. The actual print directions supply numbered lined paper, and the student page supplies eight continuous prompts. There are no labeled response spaces for A1's four links, A2's six components, A3's report elements or A4's three relationships and limit. | Supply numbered response masters with the promised short labels beside the relevant source. Retain the two blank maps and the single full-page report. Move existing prompt cues into the labels to stay within the reading budget. |
+| `d136.md:49`, `s09.md:150`, `u09-3.md:199` | FIRM | lost | The unit and section require a reread against the unit look-fors. The spoken checklist asks students to locate work but omits such required checks as coercion and survival, the two investigators, source mediation and the historical limit of the modern views. A teacher following it cannot provide the promised criterion check. | Provide a complete answer-free checklist organized by the four assessment tasks, using the existing criteria in `scoring.md:12-22`. Reveal it only after answers close. Keep scoring private and provide the full promised reread. |
+| `d136.md:55-65` | FIRM | handoff | The home route assumes a complete closed booklet, a separate retry and a checklist. The generated home print line names only the student page. It supplies the eight assessment questions and answers but no source masters, no dawn-landing retry and no checklist text. The parent cannot assemble or run the specified sitting from that view. | Name L, S, Layer 1600, Layer 1680, Exhibit claim, U, G, lined response pages and the adult-only scoring grid. Supply the preceding access retry and the answer-free checklist in the adult instructions. Preserve all eight items and keep the answers away until completion. |
+
+**Counts: 6 FIRM, 1 SOFT.**
+
+- Day 134: 3 FIRM, 1 SOFT.
+- Day 136: 3 FIRM plus 1 mechanical FIRM, 0 SOFT.
+- Combined corrected total: **7 FIRM, 1 SOFT.**
+
+**Data fixes for the lead:**
+
+- If the day 134 fallback uses the saved day 131 astronomy sheet, add `134` to `materials.csv:304` and name Unit 9 papers 131 in the day header and dependencies. Reserve copies of Two kinds of change avoid this additional dependency.
+- Reflect the assessment response masters and adult checklist in `materials.csv:309`. Keep the scoring grid separate from the student booklet.
+- The assessment return IDs and five-minute allocation in `handbacks.csv:340` are already correct. The mechanical failure requires a prose correction only.
+
+**For the layer above:** The day 136 feedback allocation, shorter-calendar conflict, six-empire explanation discrepancy and day 134 goal trace are reported once in the section report.
+
+**Checked / not checked:**
+
+- Checked the day 134 part sequence of 8, 9, 8, 15, 5 and 5 minutes, its observation sample, private sharing, `drop_first`, map retry, five-source claim and E134 return.
+- Checked day 136's 8, 12, 17 and 8 assessment minutes, the map-caption-report subdivision, all eight item references, the 31 criteria, four marking blocks, private return and four response groups.
+- Checked generated student and home text in memory without writing files. Both day-shape reports were clean for these days. The filtered lesson check returned zero failures on 134 and one on 136. The frame check passed.
+- Browser print measurements were unavailable in the read-only sandbox. Independent question solving and full instructional pacing were outside this reader's assignment.
+- No files were changed. No findings rest on memory.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs).
+
+<!-- read-hashes {"day:world-history-i:134": {"courses/world-history-i/u09-3/d134.md": "8abdc7281394de94"}, "day:world-history-i:136": {"courses/world-history-i/u09-3/d136.md": "33e65e4c1f1ec91b"}} -->

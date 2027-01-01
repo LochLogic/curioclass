@@ -201,7 +201,7 @@ from_day,to_day,what,where,minutes,error,note
 104,105,s06-X104,Warm-up,5,K,Return at opening. Policy versus choice within it.
 105,106,s06-X105,Warm-up,5,L,Return at opening. Locate a fresh civic decision.
 106,107,s06-X106,Warm-up,5,N,Return at opening. Narrow a generalization.
-107,108,s06-X107,Set-up,1,,"Return at opening. Return a private process cue, then put away. Defer teaching until 109."
+107,108,s06-X107,Set-up,1,,"Return both face down in the numbered folder at opening. Keep any late s06-X106 completed on day 107 covered under s06-X107. Read only the private process cue on s06-X107, then put the folder away. Defer teaching and the separate scope correction until 109."
 109,110,s06-X109,Warm-up,1,,Return at opening. Preserve retrieval. Attach s06-P109-21 for the first five independent minutes after a repeated access miss. Use the workshop only in the next five for many misses.
 108,109,s06-E1 s06-E2 s06-E3 s06-E4 s06-E5,Groups,6,,Return all three papers privately at opening. Assign one letter by lowest component. Move for one minute and contrast records for five. School writers start with s06-P109-25.
 107,109,s06-X107 s06-P107-10 s06-P107-11,Share,4,,"Return privately. Carry unresolved practice even after a correct X107. One correction per distinction. For protection or voting outside the primary letter use Share minutes 2 to 5 for a private correction and fresh retry, two minutes each if both."
@@ -242,6 +242,56 @@ from_day,to_day,what,where,minutes,error,note
 120,122,s07-P120-1 s07-X120,Groups,2,,Written feedback on draft and a follow-up question on scope. One return within the five-minute sort.
 121,122,s07-E1 s07-E2 s07-E3 s07-E4 s07-E5 s07-E6 s07-E7 s07-E8 s07-E9 s07-E10 s07-E11,Groups,3,,Return assessment and choose one priority. The next two Groups blocks hold a common ten-minute repair.
 122,123,s07-E12 s07-P122-1 s08-R1 s08-R2,Warm-up,2,,"Return revised claim, transfer comment and both readiness cues privately."
-122,124,s08-R1,On your own,10,,Unit 8 error F. Use a fresh contrast between written protection and actual access. On your own for few misses only. For more than a third instead use five minutes of Warm-up and the first five of Teach.
+122,124,s08-R1,On your own,10,,"Unit 8 error F. For few misses move five minutes from Teach to On your own and use the first ten there. For more than a third use five in Warm-up and five in Teach. Teach for three, match independently for two, analyze a new convention statement alone for three and check for two."
 122,131,s08-R2,On your own,10,,Unit 8 error F. Use a fresh contrast between written protection and actual access. On your own for few misses only. For more than a third instead use the first ten minutes of Teach.
 120,122,s07-P120-5,Groups: model,1,I,Only if marked S for the unfinished day 119 source repair. Minute five of the model group replaces annotation with workshop case s07-P122-5 and check. Separate from ticket and assessment.
+127,128,Policy dossier,Warm-up,3,,"Written comments on both periods, sources and limit. Return the exit at the same time."
+130,131,Organization investigation,Warm-up,3,,"Written comments on aims, tactics, exclusions and sources. Return the exit at the same time."
+127,136,Policy dossier,Warm-up,5,,Revise citation and claim from written feedback. Collect separately.
+136,138,Policy dossier revision,Check,0,,"Before the full sitting and release of assessment feedback, supervise five separate minutes per missing study with original comments and sources. Collect each and leave pending until complete. After class score only the changed source and claim."
+130,137,Organization investigation,Warm-up,5,,Revise citation and claim from written feedback. Collect separately.
+137,138,Organization investigation revision,Check,0,,"Before the full sitting and release of assessment feedback, supervise five separate minutes per missing study with original comments and sources. Collect each and leave pending until complete. After class score only the changed source and claim."
+138,139,s08-E1 s08-E2 s08-E3 s08-E4 s08-E5 s08-E6 s08-E7 s08-E8,Groups,5,,"After independent paragraph, return checks and both revised studies privately."
+139,140,s08-E9 s08-X139,Warm-up,1,,"Private folder pickup only. Route closing claim A and exit I, L, M or G to On your own."
+137,160,Decision and response log,Warm-up,1,,Retrieve dated evidence or note no response.
+123,124,s08-X123,On your own,5,,"Private cue at opening. Use solo if readiness fills opening, otherwise use warm-up."
+124,125,s08-X124,On your own,5,N,"First five if few or if the mill comparison fills Warm-up, even for widespread misses. Otherwise use Warm-up."
+125,126,s08-X125,Warm-up,5,,"Lead the larger group. If few, move single misses to the first five solo minutes. Double misses take the weaker letter now and the remaining one in that solo slot."
+126,127,s08-X126,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+127,128,s08-X127,Warm-up,5,C,"Private cue at opening. If few need repair, guide during independent work instead."
+128,129,s08-X128,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+129,130,s08-X129,Warm-up,5,,Priority letter for double misses even if few. For single misses coach few in solo instead. Use the other letter in the first five solo minutes for double misses.
+130,131,s08-X130,Warm-up,5,E,Private cue at opening. Use warm-up if readiness group meets during solo.
+131,132,s08-X131,Warm-up,5,,Priority letter for double misses even if few. For single misses coach few in solo instead. Use the other letter in the first five solo minutes for double misses.
+132,133,s08-X132,On your own,5,F,First five solo minutes even for many. Compare discriminatory delay with a new rejection reason for continuing misses. Preserve Jim Crow retrieval.
+133,134,s08-X133,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+134,135,s08-X134,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+135,136,s08-X135,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+136,137,s08-X136,Warm-up,5,,Minutes 6 to 10 after revision. Deferred or continuing B misses use the first five solo minutes including the usher check.
+137,138,s08-X137,Share,1,,Pick up preloaded sealed cue at collection. Keep closed through the day 139 paragraph.
+137,139,s08-X137,Groups: action follow-up,5,O,Keep all 50 minutes for everyone. Open the sealed cue and compare May records. Retry and check June if needed. Others seek causal evidence.
+123,124,s08-X123,Warm-up,1,,Return the petition before choosing the repair path.
+132,133,s08-X132,Warm-up,1,,Return privately before the law and practice contrast.
+124,125,s08-X124,Warm-up,1,,Return One sentence privately before repair.
+125,126,s08-X125,Warm-up,1,,Return Warehouse privately before repair.
+126,127,s08-X126,Warm-up,1,,Return Shipment privately before repair.
+128,129,s08-X128,Warm-up,1,,Return A letter privately before repair.
+123,125,s08-P123-1,Warm-up,5,,Only for more than a third missing the mill comparison. Use Networks of reform and the ideas chart.
+125,126,s08-P126-8 s08-P126-3,On your own,5,,Alternate letter only for double misses on Warehouse. For others this is deferred coaching or source comparison.
+124,125,s08-P124-2,Teach,2,A,"If first repair missed. Public lighting and limits on benefit, P125-5."
+125,126,s08-P125-2,Teach,2,N,"If first repair missed. Evening meetings, purpose and evidence, P126-10."
+126,127,s08-P126-8,Teach,2,B,"If first repair missed. Score report, access and verification, P127-8."
+126,127,s08-P126-3,Teach,2,L,"If first repair missed. Survey and interviews, P127-9, minutes three and four."
+127,128,s08-P127-2,Teach,2,C,"If first repair missed. Weights audit and actual use, P128-6."
+127,128,s08-P128-2,On your own,2,C,"If first repair missed. Last two solo minutes after seasonal records. Pump log, P128-7."
+128,129,s08-P128-8,On your own,2,A,If first repair missed. Unit 8 evidence record. After coverage on 129 use final two solo minutes for the board proposal and workplace connection.
+129,130,s08-X129,Warm-up,1,,Return Two jobs privately before choosing the repair path.
+129,130,s08-P130-2 s08-P130-3,On your own,5,,Second letter only for double misses. Otherwise deferred first coaching or source work.
+129,130,s08-P130-2,Teach,2,D,Continuing D only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P130-6.
+129,130,s08-P130-3,On your own,2,M,Continuing M only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P130-7.
+131,132,s08-X131,Warm-up,1,,Return Influence privately before choosing the repair path.
+131,132,s08-P132-2 s08-P132-3,On your own,5,,Second letter only for double misses. Otherwise deferred first coaching or source work.
+131,132,s08-P132-2,Teach,2,J,Continuing J only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P132-7.
+131,132,s08-P132-3,On your own,2,G,Continuing G only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P132-8.
+131,132,s08-P131-2,Teach,2,E,Minutes 3 and 4. Test donor letters with P132-6 after a continuing representation miss.
+139,140,s08-E9 s08-X139,On your own,10,,"Apart from retrieval use Section 8.4 answers with both papers and A second judgment. Narrow on expansion records 2 minutes, first cases 3, check 1, fresh rechecks 3, verify 1. Prioritize paragraph A and exit I/L/M/G, then other letters using unused Retry then Revise. Each round give 90 seconds per need for up to two or 60 each for three."
