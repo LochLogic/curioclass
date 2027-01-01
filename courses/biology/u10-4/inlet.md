@@ -18,3 +18,14 @@ Prediction ___ . Correction ___ .
 | Nine | ___ | ___ | ___ | ___ |
 
 Changed result and reason ___ . Remaining limit ___ .
+
+## Paper turns
+
+Use loose leaves. Check each extra case after writing, then cover its check.
+
+| Turn | Minutes 1 to 4 | Minutes 5 and 6 unless assigned a return |
+|---|---|---|
+| Predictor | For each plan under each rule, tabulate access, both closing stocks and supply per step. Flag any violation. | [[s10-P155-5]] |
+| Hand checker | Rebuild both open runs. Show each start, addition, harvest, close and buyer gap. Check by working backward. | [[s10-P155-6]] |
+
+For a return, follow your cue instead. If you pass minute 5, do only the second extra case in minute 6.
