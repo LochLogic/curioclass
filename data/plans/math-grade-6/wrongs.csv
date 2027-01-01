@@ -1691,6 +1691,7 @@ s08-X151,6.5 before sorting.,F(4+9;2),6.5,K,Order five shuffled cards and match 
 s08-X151,15 from addition.,6+9,15,L,Fold a marked span.
 s08-X152,Always use the mean.,,,N,Restore the end and compare centers.
 s08-X153,12 from extremes.,14-2,12,M,Trace just the bracket between quartiles.
+s08-X153,"Quartiles 4 and 9, with 6 in both halves.",9-4,5,x,Use the single median once. Split a fresh odd list without it.
 s08-X154,Box from 1 to 9.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
 s08-X154,No units in caption.,,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
 s08-P1a,How long is the first strip? It asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
@@ -1960,3 +1961,4 @@ s08-P151-15,Change the pair to 15 and 19 and claim the midpoint stayed the same.
 s08-P153-14,57 centimeters.,,,L,Sort first and halve the sum of the middle pair.
 s08-P153-15,Mean 32 must be typical.,,,N,Compare both centers with the cluster.
 s08-P154-14,12 centimeters from the extremes.,,,M,Subtract the lower quartile from the changed upper quartile.
+s08-P154-15,Quartiles 43.5 and 48 with 46 in both halves.,,,x,Use the single median once. Take it out before halving each side.
