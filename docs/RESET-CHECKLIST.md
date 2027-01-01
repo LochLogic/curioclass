@@ -71,10 +71,12 @@ Look before removing. Anything that holds work found nowhere else stays, and goe
       `reset_check.py` says to look at until someone has looked.
 - [ ] Worktrees: remove with `git worktree remove`, never with force, and only when nothing is unsaved, its commits are in
       main or the lead branch, and its git-ignored files have been looked at. Copy its `_scratch` out first: git deletes
-      ignored files without a word.
+      ignored files without a word. Show Lemay the list and get a yes first, and check every folder for links that lead
+      out of it (`lead-tools/clear-trees.py` does the checks for a listed set).
 - [ ] Main checkout: brought up to date with GitHub.
 - [ ] Disk: at least 10 percent free.
 - [ ] Scratch files older than 14 days. First copy any script or brief still in use to `docs/pipeline/shared/lead-tools/`.
+- [ ] Sessions started for the work: each has handed over its loose ends and is archived on Lemay's yes.
 - [ ] Browser tabs, background programs and wake-up timers started during the work. Settings changed for a push are put
       back.
 
