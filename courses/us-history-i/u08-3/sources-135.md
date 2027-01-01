@@ -29,8 +29,6 @@ Great Migration history from the National Archives links movement with work oppo
 1918 | 8,592 · 1919 | 9,881 · 1920 | 10,587  
 *Curio Class compilation of Table XXIII data.*
 
-What can these employment counts establish about migration?
-
 **Red Summer, 1919** Library of Congress, founding history. White servicemen attacked Black pedestrians in Washington, DC. James Weldon Johnson investigated. A witness provided a sworn account. You may focus on the public record of the inquiry.  
 *Curio Class paraphrase.*
 
