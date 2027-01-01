@@ -13,9 +13,25 @@ Sharing conserves both the total and the number of original places. At balance, 
 
 Pencils, private folders, scrap and grid paper. A folded edge replaces a straightedge. Use only supplied paper data. Bring Histogram cards, Sharing places, Balance arrows, scrap counters, Distance cards and strips cut from scrap. Turn the cards over only on day 150.
 
+For touch, use the copying run to fold scrap into removable raised dots. Crease grid paper at equal unit steps, leaving wide spaces. Set one dot above each supplied position, with a finger space between dots in a stack. Name the first tick and unit aloud. Supply a fresh blank strip for independent plotting or the exit. Let the student direct every placement and dictate exactly, without hints.
+
 ## Feedback
 
-Keep slips and any exit displays hidden until collection of practice. Close folders and cover all charts. Sort slips privately in ten minutes for thirty students. Count nearly and not yet together. If more than a third miss, lead the first repair for everyone. Otherwise pull a group while others work independently. Use five minutes of solo work, except on day 154 when the repair opens Teach. Drop Partners if short.
+Keep slips and any exit displays hidden until collection of practice. Close folders and cover all charts. Sort slips privately in ten minutes for thirty students. Prefile returns. Protect the first five solo minutes for yesterday’s exit. Use 30 seconds for the written cue. Count nearly and not yet together. If more than a third miss, demonstrate the most common repair. Otherwise coach that group. Either way, students with other needs use their marked written example and changed try in parallel. Reveal each route’s check at minute four. Ready students go straight from If ready to the main construction and Keep going. Returning students skip If ready. Drop Partners if short.
+
+## Two calendars
+
+Keep the section 8.2 opener with the folders. On ordinary days use the last two minutes of 147 Teach for starred construction and two minutes of counter replacement on 148 for the starred gap. Use the saved paper and cue, one minute to try and one to check. Others retrace the model.
+
+When 146 folds into 145, use the saved preparation time to post the 146 construction routes and 145 partner grouping under a cover. Return E145 and E146 together on 147. Bring Grouping grid, Starred plot copy and Histogram cards A and C. Give 5 minutes to open, 5 for construction in place of Partners, 10 to teach, 5 together, 20 alone and 5 for the exit. At 45 minutes give 15 alone, with 5 for descriptions, 6 for the missing pile and repeats, 3 to explain and 1 for Look back.
+
+Use the parallel routine twice. Before Teach, use the 146 E, F or spacing example and try. Others regroup the five widths in bins of 3 from 12 to 27 centimeters, then make more records with those heights. Check for five bars of height one. In solo time use A and C for descriptions and the changed gap. Give both repairs to anyone needing both. Use the saved Twin plots change from 25 to 27 during 147’s final two Teach minutes. On 148 take any construction star during the first two minutes of counter setup, then the gap star during replacement.
+
+## Separate second attempts
+
+Star missed work beside the written cue and keep it in the private folder. During repeated tracing after the model, allow one minute for the changed step and one to reveal and check it. Preserve the current five-minute repair. On 149 use the saved sharing work from 148. On 150 use the saved balance work from 149.
+
+Send these directions with the folders. Use the last two Teach minutes on 151 for E149 while others retrace midpoints. For cancellation lengthen both saved 4-centimeter spans by two and average again. Check for 6 centimeters. For a role reversal mark a point at 35 centimeters and a span of 9 to its left. Check for endpoint 26 and distance 9 centimeters. On 152 use the last two Teach minutes for E150 while others retrace the changed plot. Compare two widths of 20 with 17 and 23 centimeters after moving both ends inward again. Both means are 20 centimeters. The separated widths increase MAD from 0 to 3 centimeters.
 
 ## Errors and repairs
 

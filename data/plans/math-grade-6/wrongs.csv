@@ -1808,7 +1808,7 @@ s08-P147-1,33 and 16.,,,x,Use the same factor twice.
 s08-P147-2,45 with 21 left.,,,x,Compare the remainder with 21.
 s08-P147-3,4 meters each.,,,x,Share the total.
 s08-P147-4,Make two piles of six.,(3+3+6)/2,6,G,Retain all original places.
-s08-P147-5,"Six, the largest count.",,,R,Match each dot to a sharing place.
+s08-P147-5,"Seven, the largest count.",,,R,Match each dot to a sharing place.
 s08-P147-6,The whole gap remains.,,,Q,Trace the newly occupied bin.
 s08-P147-7,Two equal piles only.,,,G,Retain three places.
 s08-P147-8,One counter for each different size.,,,G,Count all four original places.
@@ -1862,3 +1862,14 @@ s08-P144-15,"Yes, any number can vary.",,,A,Hold one sheet fixed and count once.
 s08-P145-14,Only one dot at 46 centimeters.,,,B,Preserve each mark as its label shifts.
 s08-P145-15,Only a center.,,,Q,Read across every bin.
 s08-P146-15,The span still ends at 25 centimeters.,,,Q,Check both outermost dots.
+s08-P147-5,Four distinct sizes.,,,G,Count both dots at two.
+s08-P147-14,Divide by the biggest pile.,,,R,Check the pile count and retrace the moves.
+s08-P148-14,Restore every hidden dot at the balance point.,,,H,Use the missing span to locate the dot.
+s08-P149-14,The outside distances cancel.,,,I,Align the strips in one direction.
+s08-P150-14,Both spreads are equal because both means are 18.,,,J,Check the distance total for each move.
+s08-P147-15,Put 19 in both adjoining bins.,,,E,Include only the left edge.
+s08-P148-15,No gap remains.,,,Q,Find the bin still empty between occupied bins.
+s08-P149-15,Three distinct sizes.,,,G,Outline each six separately.
+s08-P149-16,Divide by nine.,,,R,Match a place to each pile.
+s08-P150-15,Start at 8.,,,H,Place the point before measuring the span.
+s08-P150-16,Give all four to one pile.,,,G,Match each shortage to a separate transfer.
