@@ -51,7 +51,7 @@ Clip one complete row with its route number, letter and both directions to each 
 | 4 R | Select one finding from your speaking notes. | Cross out a stray fact or mark what must stay. |
 | 4 S | Remove a distraction from your sketch. | Label the link that explains your finding. |
 | 4 T | Find a technical term in your notes. | Replace it with a newcomer’s explanation. |
-| 4 U | Mark one fact both trial accounts report. | Name each writer’s priority before judging disagreement. |
+| 4 U | Mark a shared trial fact. | Name each writer’s priority before judging disagreement. For One repair, cite both disease sources. Contrast fresh and earlier emphases. Justify changing or keeping your claim. |
 | 4 AB | Name the relationship between two linked sentences in your article. | Replace a listing word with a connector that shows that relationship. |
 | 4 X | Name an owner and deadline for your discussion task. | Mark when to check progress. |
 | 4 Y | Turn a yes-or-no question from your topic into a request for an example. | Check that the reply addresses it. |

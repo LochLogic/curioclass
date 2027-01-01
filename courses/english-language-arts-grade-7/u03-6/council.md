@@ -13,10 +13,14 @@ Invented for practice. Curio Class, 2026.
 
 Some residents want the youth council chosen by speeches. I propose drawing names from volunteers because quiet residents deserve a chance too. Everyone selected would receive training.
 
-Purpose  
+Purpose and action sought  
 _________________________________________________
 
-Proposal and support  
+_________________________________________________
+
+Proposal and how it helps  
+_________________________________________________
+
 _________________________________________________
 
 Argument outline in brief phrases  
