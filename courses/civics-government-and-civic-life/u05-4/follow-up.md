@@ -39,7 +39,7 @@ After the folded parts or unused row, use any time left until 9:00 to change one
 
 ## Matching the next attempt
 
-Use the new rows as a supplement to Find your next move. Keep their checks with the other Guided checks. Keep the pocket’s original letter and sheet number. Circle that pair as the scan cue if unresolved. Keep it separate from readiness. Use the matching unused row below in both rooms. For example, a circled A 14 gets row 47. Keep the original work closed. Reserve the first five solo minutes on day 77, or the same slot on day 78 for the war group. If that slot is also needed for another repair, keep the retry pending for a separate five minutes. A written correction alone leaves the retry open.
+Use the new rows as a supplement to Find your next move. Keep their checks with the other Guided checks. Keep the pocket’s original letter and sheet number. Circle that pair as the scan cue if unresolved. Keep it separate from readiness. Use the matching unused row below in both rooms. For example, a circled A 14 gets row 47. Keep the original work closed. Reserve the first five solo minutes on day 77, or the same slot on day 78 for the war group. If an exit repair also needs that slot, repair the exit and write a one-line correction for the row. That closes it. No writer takes more than one retry a day.
 
 Give only the assigned prompt. Allow one minute to read, three to answer alone in the notebook and one to compare with the separate check and revise. Accept equivalent supported reasoning.
 
