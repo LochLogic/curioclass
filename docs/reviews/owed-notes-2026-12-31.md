@@ -339,3 +339,13 @@ Needs these reads leave for other sections:
 - **Math 7 3.2 (days 38 to 40) passed.** Blind key read owed in unit 3: s03-X40, P38-3, P38-4, P38-6, P38-7, P40-3.
 - **Math 7 3.3, day 41:** in the first two Together minutes, students flagged for X39-C do s03-R39-C, then rejoin. Flag continuing A, E or F in the repair scan. **Day 42:** in the last two Together minutes, flagged students do one of s03-R40-A, R40-E or R40-F. On both days allow 90 seconds alone and 30 to check, and list the 3.2 opener in materials and `leans_on`.
 - **Math 7 handbacks.csv line 45** (day 33 to 34) still says five minutes. The page uses one.
+
+## World History I 10.1, the final read (days 138 and 139), owed outside the section
+
+- **Day 140:** its materials need "Folded exit 139", and that row of `materials.csv` needs used_days `139 140` in the same edit (one alone fails the check). Day 140 already returns s10-X139.
+- **Key read, with the unit:** the sheets behind s10-P138-4, P138-5, P138-6, P139-3, P139-4 and P139-5 changed after they were written. No stem or key changed.
+- **Browser checks:** parliament.uk pages "Invasion and desertion", "Bill of Rights" and "The Convention and Bill of Rights"; Commons Library RP13-14; the two historyireland.com articles; maynoothuniversity.ie on Cromwell; 1641.tcd.ie timeline; blackpast.org on the Royal African Company.
+
+## US History I 8.3, the sensitivity read, browser checks
+
+- nmaahc.si.edu on Washington and the Atlanta Compromise; facinghistory.org on the Red Summer.
