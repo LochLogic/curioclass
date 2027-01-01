@@ -10,7 +10,7 @@ teacher_note: Sheet two. Large duplex. Keep R with 3 and S and T accessible for 
 
 <style>body.student{font-size:12pt;line-height:1.18}.student svg{display:block;max-width:100%}.student p{margin:.22em 0}</style>
 
-Danube basin plan (2021) • About 80 million residents. Water for farms, drinking, energy, shipping.
+Danube River Basin commission (read 2026) • About 80 million residents. Water for farms, drinking, energy, shipping.
 
 Danube route • Central Europe to Black Sea. Plains offer farmland. Steep slopes limit continuous fields. Cold restricts crops.
 
