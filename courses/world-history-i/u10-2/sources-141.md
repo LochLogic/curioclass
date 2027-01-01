@@ -19,7 +19,7 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 
 **Brooks, The Enlightenment.** Catherine drew on Enlightenment ideas.
 
-**National Archives, Magna Carta, 1215.** The king owed free people legal process before imprisonment.
+**National Archives, Magna Carta, 1215.** The king owed free people legal process before imprisonment. The barons who wrote it gave little thought to ordinary people.
 
 *Original summary. Paraphrase only.*
 
