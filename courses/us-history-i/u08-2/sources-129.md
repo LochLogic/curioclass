@@ -7,7 +7,7 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # What did a wage change?
 
-National Park Service, Lowell strike history. Women contested mill pay in 1834. Remember unpaid work too. Work, a wage and control of that wage are separate questions.
+National Park Service, Lowell strike history. Women contested mill pay in 1834. College of Charleston history. Before 1865 enslaved women were also forced to work without pay. Work, a wage and control of that wage are separate questions.
 
 **Survey** R. R. Lutz’s 1916 Cleveland study tracks office and sales work. Mary Church Terrell’s 1898 address describes nursing education and women teaching. Jane Addams describes home garment finishing in *Twenty Years at Hull-House* (1910), chapter V.
 

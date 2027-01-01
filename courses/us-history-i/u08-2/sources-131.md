@@ -33,7 +33,7 @@ In 1920, ratification of the 19th Amendment barred governments from denying citi
 
 Invented retry. An official imposes a harder reading test only on Black applicants. Which amendment specifically protects voting against this discrimination?
 
-**Club organizing** National Park Service, Black organizing history. Adella Hunt Logan argued that Black citizens especially needed their own votes to protect their rights. Black women organized despite racism among suffragists. Terrell led national club work. Wells helped organize the Alpha Suffrage Club in Illinois.
+**Club organizing** National Park Service, Black organizing history. Adella Hunt Logan, a Black suffragist, argued that Black citizens especially needed their own votes to protect their rights. Black women organized despite racism among suffragists. Terrell led national club work. Wells helped organize the Alpha Suffrage Club in Illinois.
 
 **Resistance** National Park Service history of opposition. Massachusetts women opponents published a protest digest. Southern congressmen argued that a federal amendment threatened local control, defending white power under Jim Crow. Some suffragists themselves used white supremacist arguments.
 
