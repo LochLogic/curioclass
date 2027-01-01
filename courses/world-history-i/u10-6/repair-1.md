@@ -21,7 +21,7 @@ Use your marked row. Cases are invented. In your notebook explain each decision.
 
 **M.** Date and order Bill of Rights ratification, constitutional signing and constitutional ratification. Test two labels. “Signing completed ratification.” “The amendments came first.”
 
-## Independent retry on the reverse
+<h2 style="break-before: page; page-break-before: always">Independent retry on the reverse</h2>
 
 Explain all three decisions in your row. Underline the deciding evidence and correct one false reading.
 
@@ -37,4 +37,4 @@ Explain all three decisions in your row. Underline the deciding evidence and cor
 
 **M.** A catalog dates signing to 1791, amendment ratification to 1788 and constitutional ratification to 1787. Rebuild the sequence. Explain both transitions and test whether a 1789 reader could report each event as complete.
 
-Earlier inquiry ___ Development ___ Evidence ___ Rival explanation ___
+Year review. Update your timeline, then use your notebook for the earlier inquiry.

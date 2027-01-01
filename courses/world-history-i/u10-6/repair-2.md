@@ -15,7 +15,7 @@ Made-up cases. Work your marked row. Explain each judgment in your notebook. Che
 
 **Councils.** Delegates speak in one town and may reject budgets in another. Compare deliberation and accountability. What if only the ruler may speak and decide?
 
-## Independent retry on the reverse
+<h2 style="break-before: page; page-break-before: always">Independent retry on the reverse</h2>
 
 Give evidence for each decision. Underline what could reverse it.
 
@@ -25,4 +25,4 @@ Give evidence for each decision. Underline what could reverse it.
 
 **Councils.** Residents debate without voting. Elsewhere elected delegates can block plans. A third district allows residents to veto plans without discussion. Judge deliberation and accountability in each.
 
-Earlier inquiry ___ Development ___ Evidence ___ Rival explanation ___
+Year review. Update your timeline, then use your notebook for the earlier inquiry.

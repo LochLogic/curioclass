@@ -23,7 +23,7 @@ Made-up cases. Use the marked row. Explain the idea and purpose in your notebook
 
 **Unlisted liberties.** Use Amendment IX. Test three claims about omission. It cancels a liberty, guarantees every demand or leaves the question open.
 
-## Independent retry on the reverse
+<h2 style="break-before: page; page-break-before: always">Independent retry on the reverse</h2>
 
 Explain three judgments on your row. Underline the decisive differences. Test whether limiting office to guild members changes who benefits.
 
@@ -41,4 +41,4 @@ Explain three judgments on your row. Underline the decisive differences. Test wh
 
 **Unlisted liberties.** A court rejects a liberty solely because it is absent from a list. Compare examining other evidence and automatically granting it.
 
-Earlier inquiry ___ Development ___ Evidence ___ Rival explanation ___
+Year review. Update your timeline, then use your notebook for the earlier inquiry.

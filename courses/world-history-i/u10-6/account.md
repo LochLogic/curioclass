@@ -7,18 +7,19 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 ---
 # A note for a reader
 
-Account ___ Maker ___ Date made or date consulted ___ Audience and purpose ___
+In your notebook list the account, maker, date made or consulted, readers, purpose, claim and both record locators. How are the records independent? What agrees or differs?
 
-Claim ___ First record and locator ___ Second record and locator ___
+On separate paper prepare a 150 to 200 word annotated account or proposal. Include those details. Test the claim against both records. Defend correction, context or confirmation against a fair alternative. Give references and a limit.
 
-How are the records independent? ___ What agrees or differs? ___
+Privately note audience and contact choice on another page.
 
-On separate paper prepare a 150 to 200 word annotated account or proposal. Give the origin, date, audience and purpose. Test the claim using both independent records. Defend correction, context or confirmation against a fair alternative. Include references and a limit.
+Only adults handle optional contact. Omit personal details. Sharing privately with your teacher or home adult suffices.
 
-Private audience choice ___ Outside contact wanted, if any ___
+After feedback revise your draft.
 
-Use only an adult for optional contact. Omit personal details. Private sharing with your teacher or an adult at home is enough.
+On fresh paper add your folder number and explain each answer.
 
-After written feedback revise one point ___
-
-After sharing record the route ___ What can your reader learn? ___ Strength ___ Remaining weakness ___
+1. How did you share?
+2. What can your reader learn?
+3. What works well?
+4. What weakness remains?
