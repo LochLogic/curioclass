@@ -165,7 +165,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
 | docs/ADOPTION-BAR.md, ADOPTION-BAR-SUBJECTS.md | The adoption bar and each subject's standing against it |
 | docs/RUBRIC-*.md | The rubrics the reads score against |
 | docs/GLOSSARY.md | Our words for our things |
-| docs/agents/decisions/BASELINE.md, DESK-ANSWERS.md | Cory's standing calls; the append-only decision log |
+| docs/agents/decisions/BASELINE.md, DESK-ANSWERS.md | Lemay's standing calls; the append-only decision log |
 | docs/COURSES-STATUS.md | Generated course status (course_status.py); never edit by hand |
 | docs/BUILD-BOARD.md | Generated board of the retired tool waves (board.py): a record until tool work resumes |
 | docs/SITE.md, docs/SITE-DESIGN.md | How today's site is built; where the site design is going |
@@ -185,7 +185,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
 
 ## Standing facts
 
-- **Work kept off main on purpose:** `hold/eld-3-to-5-uncut-2026-12-22` (later.csv L267), `hold/ela-uncut-2026-12-21` and
+- **Work kept off main on purpose:** `hold/eld-3-to-5-uncut-2026-12-22` (the old draft; the rewrite is on main), `hold/ela-uncut-2026-12-21` and
   `hold/math-uncut-2026-12-21` (L223), and `lane/statistics` (days 1 to 17, a one-time size test, L319).
 - **A subject held out of a combined pull request** is restored from the lead's own copy after main is merged back, or its
   signed work is lost. Main reaches the lanes only through the lead branch.
@@ -202,9 +202,9 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
   teacher, and the source search, the bar drafts and the standards check rest on agent reports.
 - Codex runs by script, with no clicks: the read runner night_reads.py (docs/pipeline/shared/curriculum/codex-night/), the lanes
   (codex_lane.py). Usage runs out at times; every runner stops softly and resumes where it left off.
-- Questions for Cory go on the Review Desk (address in docs/agents/RUNBOOK.md) as question cards with a pick, and
-  are said in chat too. A card's status goes from `question` to `answered`; Cory answers in a comment. Sara's
-  session cannot open the Desk, so the main session places her cards. Cory wants pushback and welcomes questions
+- Questions for Lemay go on the Review Desk (address in docs/agents/RUNBOOK.md) as question cards with a pick, and
+  are said in chat too. A card's status goes from `question` to `answered`; Lemay answers in a comment. A session
+  on the other account cannot open the Desk, so the main session places its cards. Lemay wants pushback and welcomes questions
   about earlier decisions.
 - After changes, refresh the Desk: `python -X utf8 scripts/course_status.py <out.json>` (doc `stats/courses`) and
   `python -X utf8 scripts/plan_flow.py <out.json>` (docs `stats/plan-c0`, `plan-c1`, ... from <out.json>.parts/, sent together in one ArtifactData batch; the Desk joins them, so the plan has no size cap; node states in data/plans/flow-status.csv).
@@ -213,7 +213,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
   with `files: {"snap.json": "<that folder>/snap.json"}`. Viewers who are not signed in see only this copy (no
   comments, no live updates), so skipping it leaves the shared link showing old data.
   When a review step closes, add its result to data/plans/flow-results.csv (node, then two or three sentences:
-  findings per reader, main fixes, what went to Cory).
+  findings per reader, main fixes, what went to Lemay).
 - Parked work gets a row in data/plans/later.csv; mark a row done rather than deleting it, and act on any row whose
   trigger has passed.
 - Stale notes are expected often. A note that waits on other work starts `Pending(<file>, <file>#<text> or <plan
