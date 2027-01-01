@@ -31,7 +31,7 @@ In 1935 Germany expanded Paragraph 175. It criminalized sexual conduct that auth
 
 *US Holocaust Memorial Museum, Paragraph 175 (2021) and targeted groups (2024). Copyright, summaries only.*
 
-Police raided lesbian gathering places and disrupted social networks. Historian Laurie Marhoefer describes police action against transgender people over clothing. A police label cannot establish a person’s identity.
+Police raided lesbian gathering places and disrupted social networks. Historian Laurie Marhoefer describes police action against transgender people over clothing.
 
 *US Holocaust Memorial Museum, lesbian history (2021), and Marhoefer, University of Washington lecture abstract (2019). Copyright, summaries only.*
 

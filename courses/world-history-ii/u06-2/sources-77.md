@@ -23,8 +23,6 @@ Antisemitism means hostility toward Jews. For centuries some Christian authoriti
 
 In the nineteenth century, racial theorists falsely claimed that ancestry fixed people’s character. Their pseudoscience dressed prejudice up as science. Exclusionary nationalists used such ideas to deny some neighbors membership in the nation. For believers in inherited racial categories, conversion could not change ancestry. Those categories lack scientific foundation.
 
-*Racial Antisemitism, 1875 to 1945, undated English history. Copyright, summary only.*
+*Racial Antisemitism, 1875 to 1945 (undated) and Antisemitism (2025), “Nationalist Antisemitism.” Copyright, English summaries only.*
 
-Sort the ideas by what their advocates believed could change. Neither history made later decisions inevitable.
-
-Belief __________ Ancestry __________ National belonging __________
+Neither history made later decisions inevitable. Use these notes to check your reasons for A, B and C on the other side.
