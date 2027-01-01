@@ -1963,6 +1963,7 @@ math-grade-6,8,key,2027-01-01,fail,yes,docs/reviews/math-grade-6/key-read-u8-202
 math-grade-6,8,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-6/key-read-u8-20270101-b.md,math-grade-6-u08-20270101-1,
 math-grade-6,8,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/key-read-u8-20270101-c.md,math-grade-6-u08-20270101-3,
 math-grade-6,C,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/answer-key-math-grade-6-uC-2026-12-25.md,math-grade-6-uc-20270101-1,
+chemistry,3,key,2027-01-01,fail,yes,docs/reviews/chemistry/answer-key-chemistry-u03-2026-12-25.md,chemistry-u03-20270101-1,"not settled: s03-E2, s03-X38"
 chemistry,3,key,2027-01-01,fail,partial,docs/reviews/chemistry/key-read-u3-20270101-a.md,chemistry-u03-20270101-1,"The scoring note for day 40 task s03-T2a requires scattering, which its question does not ask for, so a right answer is marked incomplete.; not settled: s03-X34; answer seen before reveal: s03-R1, s03-R2"
 chemistry,3,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-u3-20270101-b.md,chemistry-u03-20270101-2,"The printed coast sheet (u03-3/coast.md) lacks the sentence Show how water faces each ion, which the s03-T1a scoring note requires."
 chemistry,3,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-settle-u3-20270101-a.md,chemistry-u03-20270101-2,
@@ -1985,3 +1986,22 @@ biology,10,key,2027-01-01,incomplete,yes,docs/reviews/biology/key-read-u10-20270
 biology,10,key,2027-01-01,pass,yes,docs/reviews/biology/key-read-u10-20270101-b.md,biology-u10-20270101-2,
 world-geography-and-ancient-civilizations-ii,7,key,2027-01-01,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u7-20270101-f.md,world-geography-and-ancient-civilizations-ii-u07-20270101-3,
 math-grade-6,2,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/key-read-u2-20270101-a.md,math-grade-6-u02-20270101-1,
+math-grade-7,3,key,2027-01-01,pass,yes,docs/reviews/math-grade-7/answer-key-math-grade-7-u03-2026-12-25.md,math-grade-7-u03-20270101-1,
+math-grade-7,3,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-7/key-read-u3-20270101-a.md,math-grade-7-u03-20270101-1,
+math-grade-7,3,key,2027-01-01,pass,yes,docs/reviews/math-grade-7/key-read-u3-20270101-b.md,math-grade-7-u03-20270101-2,
+biology,10,key,2027-01-01,pass,yes,docs/reviews/biology/answer-key-biology-u10-2026-12-25.md,biology-u10-20270101-1,
+biology,C,key,2027-01-01,fail,yes,docs/reviews/biology/answer-key-biology-uC-2026-12-25.md,biology-uc-20270101-1,"not settled: c1-R1, c3-P159-X2, c3-X159"
+biology,C,key,2027-01-01,fail,yes,docs/reviews/biology/key-read-uC-20270101-a.md,biology-uc-20270101-1,not settled: c3-E156b
+biology,C,key,2027-01-01,incomplete,yes,docs/reviews/biology/key-read-uC-20270101-b.md,biology-uc-20270101-2,
+biology,9,key,2027-01-01,incomplete,yes,docs/reviews/biology/key-read-u9-20270101-b.md,biology-u09-20270101-2,
+biology,9,key,2027-01-01,pass,yes,docs/reviews/biology/key-read-u9-20270101-a.md,biology-u09-20270101-1,
+biology,C,key,2027-01-01,pass,yes,docs/reviews/biology/key-read-uC-20270101-c.md,biology-uc-20270101-3,
+world-geography-and-ancient-civilizations-ii,8,key,2027-01-01,fail,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/answer-key-world-geography-and-ancient-civilizations-ii-u08-2026-12-25.md,world-geography-and-ancient-civilizations-ii-u08-20270101-1,"not settled: s08-E3d, s08-X100b"
+world-geography-and-ancient-civilizations-ii,8,key,2027-01-01,fail,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-a.md,world-geography-and-ancient-civilizations-ii-u08-20270101-1,not settled: s08-X93
+world-geography-and-ancient-civilizations-ii,8,key,2027-01-01,incomplete,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-c.md,world-geography-and-ancient-civilizations-ii-u08-20270101-2,
+world-geography-and-ancient-civilizations-ii,8,key,2027-01-01,incomplete,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-b.md,world-geography-and-ancient-civilizations-ii-u08-20270101-3,
+world-geography-and-ancient-civilizations-ii,8,key,2027-01-01,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-d.md,world-geography-and-ancient-civilizations-ii-u08-20270101-4,
+chemistry,4,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-u4-20270101-b.md,chemistry-u04-20270101-1,
+chemistry,4,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-read-u4-20270101-a.md,chemistry-u04-20270101-2,
+math-grade-7,C,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-7/key-read-uC-20270101-b.md,math-grade-7-uc-20270101-2,
+math-grade-7,C,key,2027-01-01,pass,yes,docs/reviews/math-grade-7/key-read-uC-20270101-a.md,math-grade-7-uc-20270101-1,
