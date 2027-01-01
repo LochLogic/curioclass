@@ -119,3 +119,9 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **d129 materials, add:** "Who could act?"
 - **Blind key read:** `s08-P123-5`, `s08-P128-4` and `s08-P128-9` have new keys.
 - **Reading load, day 126:** about 325 words alone on the longest route. It holds only while the teacher reads the prompts aloud in stages, as the page says.
+
+## Math 6 8.1 read (days 142 to 144)
+
+- **Owed to section 7.6, d141 Tomorrow:** change "Keep both graphs for five minutes of day 143 Teach." to "Keep both graphs for five minutes of day 143 Together." Renew that day's read record after the change.
+- **Blind key read:** `s08-P142-16`, `s08-P142-17`, `s08-P143-15` and `s08-P144-16` are new, and `s08-P143-5` is reworded.
+- **Soft:** day 142 has 395 words against a limit of 400.
