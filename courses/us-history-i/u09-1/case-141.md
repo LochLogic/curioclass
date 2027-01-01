@@ -7,6 +7,6 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Two claims
 
-A. Worcester collection 58B004, caption summary. Manila, 1899. A newly arrived regiment passes the Luneta.
+A. President McKinley’s order, summary. Washington, December 1898. Philippine taxes now go to US authorities.
 
 B. Invented. A power with a special zone in China demands exclusive access for its merchants.
