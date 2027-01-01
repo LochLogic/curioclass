@@ -25,7 +25,7 @@ Museo Galileo, paraphrased.
 
 NASA, paraphrased.
 
-Use your own dated map from Passages and power. Define what counts as change. Defend your answer using the wealth account, Fadli interview, Galileo and Kepler histories and empire map. Include a location link. Answer a fair counterclaim.
+Use your dated map from Passages and power and the marked Fieldwork and Living memory lines in Banda and Kei. Define what counts as change. Defend your answer using the wealth account, Fadli interview, Galileo and Kepler histories and empire map. Include a location link. Answer a fair counterclaim.
 
 Measure __________ Evidence and reasons __________
 
