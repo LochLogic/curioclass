@@ -12,11 +12,11 @@ teacher_note: Practice only. Print duplex. Keep separate from the exit.
 
 Made up. Catalog entry 1920. Clock repair 1904. Earlier event ____________________
 
-**Watch note for visitors.** Harrison completed his longitude watch in 1759. Today’s reference time combines many countries’ clock readings.
+**Greenwich museum watch note**, for visitors. Harrison completed his longitude watch in 1759.
 
-Greenwich museum collection (watch) • International time laboratory (reference time)
+**Greenwich museum navigation account**, for visitors. A chronometer keeps time very accurately. Compare a known meridian’s time with local solar noon, when the Sun is highest. Use corrected readings.
 
-Greenwich museum navigation account for visitors. A chronometer keeps time very accurately. Compare a known meridian’s time with local solar noon, when the Sun is highest. Use corrected readings.
+**International time laboratory.** Today’s reference time combines many countries’ clock readings.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="550" height="134" viewBox="0 0 550 134" role="img" aria-label="Blank clocks and date strip"><circle cx="60" cy="60" r="54" fill="none" stroke="black"/><text x="50" y="25" font-family="Arial" font-size="17">12</text><text x="97" y="65" font-family="Arial" font-size="17">3</text><text x="55" y="106" font-family="Arial" font-size="17">6</text><text x="14" y="65" font-family="Arial" font-size="17">9</text><circle cx="60" cy="60" r="4"/><circle cx="192" cy="60" r="54" fill="none" stroke="black"/><text x="182" y="25" font-family="Arial" font-size="17">12</text><text x="229" y="65" font-family="Arial" font-size="17">3</text><text x="187" y="106" font-family="Arial" font-size="17">6</text><text x="146" y="65" font-family="Arial" font-size="17">9</text><circle cx="192" cy="60" r="4"/><text x="264" y="33" font-family="Arial" font-size="17">Date ________  |  ________</text><text x="264" y="73" font-family="Arial" font-size="17">W  ←   −   −   0   +   +   →  E</text><text x="264" y="110" font-family="Arial" font-size="17">Earlier ______ Later ______</text></svg>
 
