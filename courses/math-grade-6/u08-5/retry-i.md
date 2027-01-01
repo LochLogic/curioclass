@@ -9,7 +9,7 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Paper-strip lengths measured by ruler in centimeters. Two distances of four total eight. Opposite directions cannot cancel lengths.
+Invented for practice. Paper-strip lengths measured by ruler in centimeters. Two distances of four total eight. Opposite directions cannot cancel lengths. Mean absolute deviation is the average distance from the mean.
 
 **Start on scrap.** Align two four-unit spans in one direction. Total the distances and divide by the observation count. Use distances 3, 3, 7, 7 and 2, 2, 4, 4, 6, 6 and 5, 5, 9, 9. For each set draw spans end to end. Total and average. Check by multiplying the average by the number of spans.
 

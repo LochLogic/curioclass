@@ -9,7 +9,7 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Four places with largest pile 11 need four shares. Dividing by 11 counts size.
+Invented for practice. Four places with largest pile 11 need four shares. Dividing by 11 counts size. The mean is one equal share.
 
 **Start on scrap.** Label one share per pile of 4, 6, 7 and 11 counters. Sketch piles of 3, 7, 9, 13 and 5, 6, 8, 9, 12 and 4, 8, 11, 13. Move one counter from largest to smallest in each set. Give the divisor and reason before and after. Check that each starting place still has one share.
 

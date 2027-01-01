@@ -9,7 +9,7 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Four places with two sizes need four shares. Two shares omit repeats.
+Invented for practice. Four places with two sizes need four shares. Two shares omit repeats. The mean is one equal share.
 
 **Start on scrap.** Outline one place per pile of 3, 3, 6, 6 counters. Sketch piles of 5, 5, 7, 7 and 4, 4, 4, 8, 10 and 6, 6, 8, 8, 12. Mark each place and share each set equally. Multiply back to check each total.
 

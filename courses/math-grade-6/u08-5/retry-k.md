@@ -9,9 +9,9 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. The middle card can change when sorted. Match ends only after ordering.
+Invented for practice. The middle card can change when sorted. The median is the middle card after ordering. Match ends only then.
 
-**Start on scrap.** Sort 23, 16, 19, 21, 15. Match ends and mark the survivor. Order 37, 32, 35, 31, 33 and 48, 41, 47, 43, 49 and 54, 59, 52, 56, 51. Cross out matched ends in pairs. Check each survivor against the original by tallying smaller and larger cards.
+**Start on scrap.** Sort 23, 16, 21, 19, 15. Match ends and mark the survivor. Order 37, 32, 35, 31, 33 and 48, 41, 43, 47, 49 and 54, 59, 52, 56, 51. Cross out matched ends in pairs. Check each survivor against the original by tallying smaller and larger cards.
 
 **First change.** Replace the starting 23 with 14 and reorder. Use your letter on the student page. Stop at “Then.”
 
