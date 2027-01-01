@@ -201,8 +201,9 @@ The December 30 sensitivity reads covered every section written by then. Section
 
 - **Done 2026-12-31, all "pass with fixes", fixes in:** World History I 9.1 and 9.2 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 3.6 (days 82 to 86), World Geography II 8.1 (days 87 to 91), US History I 8.1 (days 123 to 128). Days 129 to 132 of World History I were published before their sensitivity read, and the fixes followed in LochLogic/curioclass#2307.
 - **Done, "pass with fixes", fixes in:** World History II 5.4 (days 68 to 72).
-- **Report in, fixes to follow the final read:** US History I 8.2 (days 129 to 132).
-- **Still to start:** World History II 6.2, World Geography II 7.2 (new days only) and 8.2, Civics 7.1, World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
+- **Done 2027-01-01, "pass with fixes", fixes in:** US History I 8.2 (days 129 to 132), Civics 7.1 (days 100 to 102).
+- **Running:** World Geography II 8.2 (days 92 to 94).
+- **Still to start:** World History II 6.2, World Geography II 7.2 (new days only), World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
 
 Needs these reads leave for other sections:
 
@@ -230,3 +231,10 @@ Needs these reads leave for other sections:
 
 - **Key read, with the unit:** s08-P130-4 (new question), s08-P130-5 and s08-P132-5 (keys).
 - **Day 133** takes up s08-X132. **Days 137 and 138** take up the organization investigation.
+
+## Civics 7.1, the final read (days 100 to 102), owed outside the section
+
+- **Key reads, with the unit:** s07-P100-6, s07-P101-3, s07-X102, s07-P102-3.
+- **Unit 6 to 7:** nothing is owed to day 100; day 98 repairs s06-X95, so that note is closed.
+- **Browser checks:** the five pages in the section's sensitivity report, and Public Law 119-21 sections 10105 and 10106 against the law's text (the opener's SNAP figures).
+- **US History I 8.2 browser checks:** loc.gov item 90898298 and the 1948 Harrison v. Laveen opinion.
