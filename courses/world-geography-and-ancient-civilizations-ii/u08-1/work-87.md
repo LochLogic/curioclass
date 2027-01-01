@@ -22,9 +22,9 @@ After Alexander’s conquests, successor kingdoms ruled parts of Egypt and weste
 
 Curio Class 2026 reach summary. Paraphrase only from Metropolitan Museum, Hellenistic art history.
 
-Pericles presents Athens as governed for the many. Thucydides reconstructs this public tribute to the war dead in the fifth century BCE.
+Pericles says that many people share in governing Athens. Thucydides reconstructs his fifth-century BCE tribute to the war dead.
 
-Curio Class 2026 tribute for discussion. Thucydides 2.37, public domain.
+Curio Class 2026 summary for discussion. Thucydides 2.37, Jowett translation, public domain.
 
 Trace one link and explain why its date matters.
 

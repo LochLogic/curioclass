@@ -8,9 +8,9 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 ---
 # Testing the speech
 
-In a wartime tribute, Pericles praises the many who share in public affairs. Whose participation would test that praise?
+Pericles says that many people share in governing Athens. Whose participation would test that praise?
 
-Thucydides 2.37, fifth century BCE, reconstructed speech, public domain. Curio Class 2026 summary for testing participation.
+Thucydides 2.37, reconstructed fifth-century BCE tribute, Jowett translation, public domain. Curio Class 2026 summary for testing participation.
 
 A polis governed its community and territory. In democratic Athens adult male citizens could debate and vote in the assembly. Jury service required additional qualifications. Women, even in citizen families, foreign residents and enslaved people had neither assembly rights nor jury service.
 
