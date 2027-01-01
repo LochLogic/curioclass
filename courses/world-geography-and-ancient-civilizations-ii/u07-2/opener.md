@@ -17,7 +17,7 @@ Mark by desk with private cues. Sort complete reasoning, one gap and missing met
 
 Repair maps before rolling the strip. Compare Evans’s possible observatories with French map use. Whose interests does each record? Save Sampson’s testimony for the exit. A map proves neither rank nor consent. Separate sky observations, retained time and law. Remove examples on 84.
 
-Reserve 50 minutes each for 85–86. Supply offline recorders and headsets per user. Cut 4a2 from S. Issue sheets with 4a2. In T’s last 30 seconds collect all numbered slips before releasing S. Reserve nine evening hours for marking. Supervise and mark identical makeups before feedback.
+Reserve 50 minutes each for 85–86. Supply offline recorders and headsets per user. Cut 4a2 from S. Issue sheets with 4a2. Writers answer it first in T. Lift finished slips as you walk. Take the rest before releasing S. Reserve nine evening hours for marking. Supervise and mark identical makeups before feedback.
 
 Return 4a2 and S inside both sheets on 86. Probe before grouping. Recheck 83 in Groups or, if also holding 84, by folder before revision. Display revision rows. Keep transfer scores separate.
 
@@ -48,7 +48,7 @@ Follow day 86’s rounds for one row (depot for 84). Keep map one for town facts
 
 For overlap use day 86’s written sequences. Lead widespread rows together, assessment first. With two rows verify each for two minutes, compare for one.
 
-For four rows split the third sequence. Lead two assessment priorities five minutes each, then G and M separately, 150 seconds each (15 switch, 30 contrast, 30 correct, 60 fresh retry, 15 check). Uncover each retry and check separately. Others write parallel steps on assigned rows (Claims if secure), then solve each current row independently. Stop slurs immediately. Check privately with anyone hurt.
+For four rows split the third sequence. Lead two assessment rows five minutes each, then G and M 150 seconds each (15 switch, 30 contrast, 30 correct, 60 fresh retry, 15 check). Uncover each retry and check separately. Others work their own row the same way (Claims if secure), then try the displayed row. Stop slurs immediately. Check privately with anyone hurt.
 
 At home split five minutes equally. Give 20 seconds each for contrast, correction and check. Retry in the balance before checking. For Q substitute passes for the pump.
 
