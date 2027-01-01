@@ -319,3 +319,36 @@ s02-P33-12,Use equal water totals.,,,x,Misses the unequal starting conditions.
 s02-P33-13,1/41 mark per strip.,F(5;205),1/41,B,Reverses the units.
 s02-P33-14,8 centimeters after 183 seconds.,,,G,Exchanges quantities.
 s02-P31-12,24 and 32 liters,,,x,Reuses the four-minute totals instead of evaluating at seven minutes.
+s03-X34,Both fit because any straight line works.,,,H,Accept any straight-line graph as proportional.
+s03-X34,At 4 cm the mass is 1 g.,,,I,Reverse the meanings of an ordered pair.
+s03-X35,The diameter is 2.3 cm.,F(23;10),2.3,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-X36,About 0.32 cm around per cm across.,,,G,Reverse the ordered unit rate.
+s03-X36,"Plot (26.4,8.4).",,,I,Reverse the meanings of an ordered pair.
+s03-X37,The diameter is 5.5 m so the border is 2.75π + 5.5 m.,5.5/2,2.75,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-X38,The L covers 26 units.,7*6-4*4,26,C,Label an area with linear units.
+s03-X39,The second area is 36.3 linear units.,F(363;10),36.3,C,Label an area with linear units.
+s03-X40,The top alone gives C.,,,E,Use the whole circumference as the rearranged base.
+s03-X40,The mark is a diameter.,,,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-X40,The strip already forms an exact rectangle.,,,F,Claim a finite sector arrangement is an exact rectangle.
+s03-X41,Whole area is 25π cm².,2*12.5,25.0,B,Use the circumference formula to find area.
+s03-X41,Half area is 78.125π cm.,12.5**2/2,78.125,C,Label an area with linear units.
+s03-X42,Keep 110.25π m for the lap.,10.5**2,110.25,D,Choose area when asked for a boundary length.
+s03-X42,Keep 21π m² for coverage.,2*10.5,21.0,B,Use the circumference formula to find area.
+s03-X42,Surface is 110.25π m.,10.5**2,110.25,C,Label an area with linear units.
+s03-X44,Keep 32π cm².,2*16,32,B,Use the circumference formula to find area.
+s03-X44,The base approaches 32π cm.,2*16,32,E,Use the whole circumference as the rearranged base.
+s03-E1a,C = πr.,,,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E1b,A = 2πr.,,,B,Use the circumference formula to find area.
+s03-E1c,6.5 cm.,6.5,6.5,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E1d,6.5π cm.,6.5,6.5,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E1e,13π cm².,2*6.5,13.0,B,Use the circumference formula to find area.
+s03-E1e,42.25π cm.,6.5**2,42.25,C,Label an area with linear units.
+s03-E2a,Use area for the cord.,,,D,Choose area when asked for a boundary length.
+s03-E2a,30π m from radius 15 m.,2*15,30,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E2b,225π m² from radius 15 m.,15**2,225,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E2b,15π m² for covering.,2*7.5,15.0,B,Use the circumference formula to find area.
+s03-E2b,56.25π m.,7.5**2,56.25,C,Label an area with linear units.
+s03-E3a,Base approaches 17π units.,2*8.5,17.0,E,Use the whole circumference as the rearranged base.
+s03-E3a,Height approaches 17 units.,2*8.5,17.0,A,"Treat a diameter as a radius, or a radius as a diameter."
+s03-E3b,"Use the entire rim as base, so A = Cr.",,,E,Use the whole circumference as the rearranged base.
+s03-E3b,The first strip is already an exact rectangle.,,,F,Claim a finite sector arrangement is an exact rectangle.
