@@ -34,4 +34,4 @@ Teacher only. Enter 1 for supported or 0 for missing in each space. Count a carr
 
 Priority ______   Repair ______   Independent retry ______
 
-Allow four one-hour blocks between days 71 and 72 for thirty papers. Include both parts of 2d and read each component closely. Actual minutes ______
+Allow six one-hour sessions, five sets each, between days 71 and 72 for thirty papers. Include both parts of 2d and read each component closely. Actual minutes ______
