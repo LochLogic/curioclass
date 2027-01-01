@@ -139,3 +139,11 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 ## Before biology 10.1 is published
 
 - The round 4 section report (`stamp-read-lane-biology-10-1-r4`) uses a first name in its last finding on cost. Change it to "Lemay".
+
+## Civics 5.4 read (days 74 to 76)
+
+- **Owed to 6.1 (`d077.md`, `d078.md`, `readiness.md`):** add "Use the matching row 40 to 57 and its check from Returns and separate checks in section 5.4." Add the retry to both home routes. Day 77 also returns one-line corrections in the transfer pocket.
+- **Owed to 5.3 `opener.md`, Day 74 paragraph:** replace "Give 90 seconds per part and 30 to check" with "Take 15 seconds to read each part aloud, then 75 alone and 30 to check."
+- **Blind key read:** `s05-E3` (stem), `s05-E8` and `s05-P76-24` (keys).
+- **Soft:** assessment item 8 asks for 13 answers in seven minutes.
+- **Not opened by the reader:** House precedents, CFR, jury, tax and NPS pages.
