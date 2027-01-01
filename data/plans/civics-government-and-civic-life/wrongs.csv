@@ -1101,20 +1101,20 @@ s07-E13,Prices fell.,,,I,Check data to evaluate six economic measures. Lower inf
 s07-E13,Employment gains force unemployment down.,,,X,Check data to evaluate six economic measures. Employment and the unemployment rate always move in opposite directions.
 s07-E13,Every nonworker is unemployed.,,,Q,Check data to evaluate six economic measures. Everyone without a job counts as unemployed.
 s07-P100-2,The level is executive.,,,A,State. Fleet answers to the governor.
-s07-P100-3,The judge belongs to the court level.,,,A,The judge is state and judicial. The national legislature is federal and legislative.
+s07-P100-3,Executive is the agency’s level and federal is its branch.,,,A,A is federal because it names a federal agency and executive because it carries out a law. B is state because it names a state legislature and legislative because it votes on a law.
 s07-P100-4,Only the town has a policing role.,,,S,Harbor enforces town ordinances locally. Ridge investigates statewide for the governor at state level. Eagle investigates for the US government at federal level. Harbor moves to state enforcement under the governor.
-s07-P100-5,Either office can lower the minimum.,,,R,Only the state board can lower the minimum here. The local office chooses dates within it.
+s07-P100-5,The district can cancel both days because it chooses dates.,,,R,"Only the state board sets the minimum, so only it can lower it here. The district chooses dates within that limit. It could move both days to two open dates that school year, keeping the total."
 s07-P100-6,Setting the minimum gives the state every calendar choice.,,,R,The district can choose dates if it still meets the minimum. Check the exception in the local notice.
 s07-P100-1,State is the judge’s branch.,,,A,"For example, national defense and state school policy. No. A branch has a job within a level. A state judge is judicial."
 s07-P101-1,Any useful business is automatically authorized.,,,B,"It could receive and manage borrowed funds, helping Congress carry out its borrowing power."
 s07-P101-2,The publisher creates the legislature.,,,L,The Washington legislature.
 s07-P101-3,Only the builder contributes.,,,S,The state supplies funds and the district builds the ramp that makes access possible.
 s07-P101-4,A lawmaking grant removes all limits.,,,B,"I §3 protects people against loss of property without due process, so it blocks the first bill. II §1 keeps lawmaking routes for voters, so ordinary legislation cannot abolish initiatives."
-s07-P101-5,A mayor established legislative authority.,,,L,"Use the supplied adoption account, legislature, grant and constraint. Washington example: Voters ratified in 1889. II §1 empowers the legislature subject to voter powers. I §3 requires due process before taking property."
-s07-P101-6,All the words date to 1889.,,,x,Voters approved Amendment 7 in November 1912. The legislature only proposed it in 1911.
+s07-P101-5,A mayor can authorize the bill regardless of the constitution.,,,L,"Use the local key. In Washington voters ratified the constitution in 1889. II §1 gives the legislature lawmaking power subject to voter powers. Confinement takes liberty, so I §3 bars this bill unless it provides due process."
+s07-P101-6,The legislature established the powers by proposing them in 1911.,,,x,November 1912. The 1911 proposal put the change before voters but could not establish these powers without voter approval.
 s07-P102-1,A state can always insist on yellow.,,,C,The federal blue tag requirement controls because it is valid and the state permits only yellow.
 s07-P102-2,Sharing it puts the state above federal law.,,,C,Both US I §8 and Washington VII §1 support taxation. It is concurrent. Washington taxes must serve public purposes.
-s07-P102-3,A useful bank requires no constitutional power.,,,B,"People ratified through conventions. Congress may borrow, so a bank can help manage borrowed funds subject to limits such as due process. Credit the link repaired."
+s07-P102-3,"Sorting would help, so Congress needs no grant.",,,B,"Credit the assigned link only. Founding: the people ratified through state conventions, giving Congress postal authority. Grant: establishing post offices under I §8 supports sorting mail. Method: sorting routes letters to the right offices. Limit: officials cannot take land for the center without due process."
 s07-P102-4,States alone get everything missing from the federal list.,,,C,"Town boundaries here have no federal grant or state ban, so the power remains with states or people. No federal grant to bestow noble titles applies, but I §10 bars states from granting them. That fails the second test."
 s07-P102-5,Silence is a state choice that always wins.,,,C,"Give the required audible warning. Silence forbids that very sound, so the valid federal rule takes priority."
 s07-P102-6,Demand a quieter sound while banning every sound.,,,x,Limit the silence rule to times outside the required warning. Accept any change that removes the conflict.
@@ -1200,3 +1200,5 @@ s07-P102-9,Either action is allowed just because the state wants it.,,,C,School 
 s07-P100-8,Executive is the level.,,,A,"The officer works for the state, so the level is state. Enforcing traffic rules carries out the law, an executive branch job."
 s07-P100-9,The court is a separate level.,,,A,"Congress is federal and legislative. The state court is state and judicial. Congress could set fare rules for interstate buses, and the state court could settle a dispute about a fare on that service."
 s07-P100-10,"State, because Fleet sets brake standards.",,,R,Local. Dispatch chooses stops and reports to the town manager.
+s07-P101-9,The clerk can enact ordinances because the clerk publishes them.,,,B,The council. “May enact ordinances” gives it lawmaking power. Publishing an ordinance does not enact it.
+s07-P102-10,Reserved because states may maintain parks.,,,C,Concurrent. Congress and the states each have authority to maintain parks.

@@ -15,9 +15,9 @@ Curio Class summaries of public domain laws. State and Local Government, White H
 |---|---|---|---|
 |___|___|___|___|
 
-Government → makes laws ___ / carries out laws ___ / decides cases ___.
+Government → makes laws ___ / executes laws ___ / decides cases ___.
 
-Invented for practice. State law bars disability discrimination on school buses. To comply, the district schedules buses with lifts for riders who need them. A federal office investigates complaints under federal civil rights law. States administer federal assistance through local desks.
+Invented for practice. State law bars disability discrimination on school buses. The district complies by scheduling buses with lifts. A federal office investigates complaints under federal civil rights law. States administer federal assistance through local desks.
 
 **Agreement.** Fleet enforces brake standards. Dispatch chooses stops but cannot waive inspections.
 
@@ -27,11 +27,11 @@ Invented for practice. State law bars disability discrimination on school buses.
 |---|---|---|
 |Together A. Congress passes a transport law|___|___|
 |Together B. State court settles a fare dispute|___|___|
-|Repair A. State judge decides a case|___|___|
-|Repair B. National legislature debates defense|___|___|
+|Repair A. Federal agency carries out a transport law|___|___|
+|Repair B. State legislature votes on a school law|___|___|
 
-**Patrol orders.** Harbor enforces town ordinances. Ridge investigates violations for the governor statewide. Eagle investigates crimes for the US government. Change Harbor to statewide enforcement for the governor.
+**Patrol orders.** Harbor enforces town ordinances. Ridge investigates statewide for the governor. Eagle investigates crimes for the US government. Change Harbor to statewide enforcement for the governor.
 
-**Calendar.** State board alone sets the school year minimum. Local office chooses dates unless the minimum would be missed.
+**Calendar.** Only the state board sets minimum school days. Districts choose dates within that limit.
 
-**Attendance.** State rule requires 20 hours weekly. Districts may redistribute hours within the week. One proposes four mornings of four hours each.
+**Attendance.** State rule requires 20 hours weekly. Districts may rearrange hours within each week. Proposal: four four-hour mornings.

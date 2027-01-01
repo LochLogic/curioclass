@@ -11,7 +11,7 @@ credit: ours
 
 **Amendment X.** Powers neither delegated to the United States nor forbidden to states remain with states or people.
 
-**Sort.** US I §8 allows Congress to tax for purposes including defense. Washington VII §1 protects taxing authority and requires public purposes. US I §10 bars state treaties and titles of nobility. §9 bars federal titles of nobility too. Assume no federal grant or state ban on organizing local schools.
+**Sort.** US I §8 lets Congress tax for defense. Washington VII §1 protects taxation for public purposes only. US I §10 bars states from making treaties or granting noble titles. §9 bars federal grants of noble titles. Assume no federal grant or state ban on school organization.
 
 Curio Class summaries of public domain constitutions. McCulloch (1819) and White House archives, State and Local Government, paraphrase only.
 
@@ -19,10 +19,10 @@ Curio Class summaries of public domain constitutions. McCulloch (1819) and White
 |---|---|---|
 |___|___|___|
 
-**Invented for practice.** Local powers. Assume no federal grant or state ban on town boundaries. Change the proposal to granting titles of nobility.
+**Invented for practice.** Assume no federal grant or state ban on town boundaries. Then test granting noble titles.
 
-**Rail.** A valid federal rule requires an audible warning here at noon. A state notice forbids all sound here then.
+**Rail.** Valid federal rule: sound a warning here at noon. State rule: silence here then.
 
-**Cargo.** A valid federal rule requires a weight label. A state rule requires a date label. The crate has two empty label spaces.
+**Cargo.** Valid federal rule: label weight. State rule: label date. Two label spaces remain.
 
-**Repair.** Trace ratification → power → method → limit.
+**Repair.** Founding → power → method → limit.
