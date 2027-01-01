@@ -15,12 +15,12 @@ C. A giant eraser wipes away a ballot.
 
 Retry. The editors ask readers to protect a trail. What job is the piece doing?
 
-Combined task, invented. Do the two assigned moves for both cases.
+**Combined task, invented.** Neighbors share each linked post before a vote. Use the school models. Answer your two numbers in phrases.
 
-A transit club posts “Demand a later bus! All shifts end at six.” Riders forward it before a vote.
+**Fields.** A. League site. Our reporter saw teams play at West Field today. B. Our editors demand action! All fields closed today! Link → Town notice. East Field closed today. C. A giant lock crushes a soccer ball in a sketch.
 
-Retry. A park group posts “Reject the plan! Every tree will go.” Neighbors share it before a hearing.
+**Bus retry.** A. A giant coin blocks a bus door in a sketch. B. Riders’ site. Our reporter saw adults pay today. C. Our editors say celebrate! Everyone rides free today! Link → Transit notice. Children ride free today.
 
-1. Identify kind, backer and purpose.
-2. Trace the claim to its maker. Name a separate record and explain how to check it.
+1. Name each kind and purpose. Who backs the post?
+2. Trace the post to its notice. Compare both with the other site. What holds up?
 3. Explain one benefit and one risk of sharing for public decisions.

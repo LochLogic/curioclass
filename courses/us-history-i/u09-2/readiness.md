@@ -9,7 +9,9 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 Invented. The school garden club paid for this notice. “Visit our new seed exchange. Every class has already joined!” Identify the kind and backer. Suggest a separate check. Mark one benefit and one risk of rapid sharing.
 
-________________________________________________
+After writing, mark all three when asked.
+
+**1** Kind and backer ____   **2** Check ____   **3** Benefit and risk ____
 
 Optional returns from day 1. Use only your assigned prompt.
 

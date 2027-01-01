@@ -16,7 +16,7 @@ Return 1. The tally informs, the editors press for a vote and the eraser suggest
 
 Return 3. Rapid forwarding can warn every block but saved routes can misdirect neighbors. Open posts let overlooked residents speak. Ranking by clicks can hide competing arguments. Require reasons for both effects each time.
 
-Combined. Check the two assigned moves on both. The transit club advocates a later bus and the park group opposes the plan. Compare each group’s claim with shift rosters or the tree plan. Sharing may mobilize riders or neighbors before decisions but exaggerated losses or hours could distort testimony.
+Combined. Check both assigned moves twice. (1) The league and riders’ reports inform about play and fares. The editors press for action or celebration. The lock criticizes lost access and the coin suggests a cost barrier. (2) The town closes East, but the league reporter saw play at West. Transit offers children free rides, but the riders’ reporter saw adults pay. Both posts overstate the notices. (3) Sharing could bring players or families to the vote but mislead them about available fields or adult costs. Accept supported alternatives.
 
 Coverage. A reports that government divers found a hole. Naming them cannot verify the damage. A hole alone cannot establish cause or support the paper’s charge against a Spanish individual or government agent. B presses officials to stop sales. Gillam’s ship appeal may catch attention first and draw sympathy toward hungry Cubans. Accept either focus with support. The museum describes his work. Department officials confirmed receipt of a message but withheld its contents. Removing the marsh headline loses the recovery angle while the survey crew’s nest comparison remains.
 
