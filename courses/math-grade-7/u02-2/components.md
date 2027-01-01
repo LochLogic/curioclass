@@ -5,9 +5,9 @@ unit: 2.2
 version: draft
 credit: ours
 ---
-# Day 21 | Private feedback
+# Day 21 | Two directions
 
-Name ______________________
+Private feedback for ______________________
 
 Enter 1 for shown or 0 for missing on attempted work. Leave unseen work blank.
 
