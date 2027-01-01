@@ -266,3 +266,10 @@ Needs these reads leave for other sections:
 - **Key reads, with unit 6:** s06-P77b, P78d, P78r, P79a, P80c, P80d, P80f, X77 (new evidence) and X79 (new stem).
 - **Small, for later:** s06-P77d asks a thin question for a day on Jewish life; u06-1/family.md could name who was murdered; u06-4/sources-86.md line 14 should say that Meed sought weapons as well as hiding places.
 - Tally add: World History II 6.2 had 3 serious faults in 4 days.
+
+## Math 6 8.4 read (days 151 to 154)
+
+- **Owed to 8.5:** day 157 must list the marked Band folder page and return it with slip 154, in the first Groups minute and at home. Add day 157 to that row's used_days in materials.csv.
+- **Owed to 8.5:** day 155's drop_first is "On your own: review", which kit21 rejects.
+- **Key reads, with unit 8:** s08-X151, X152, X154, P151-15, P152-10 and P154-15 (new).
+- Tally add: math 6 8.4 had 4 serious faults in 4 days. Three were never named by Codex.
