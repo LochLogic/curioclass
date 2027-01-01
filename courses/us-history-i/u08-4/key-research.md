@@ -8,7 +8,7 @@ audience: teacher
 ---
 # Research alternatives
 
-For 4 and 8 accept any supported route. In the 1870s the temperance union connected limiting alcohol with political influence. A petition for voting power and Shaw’s lecture show distinct tactics. Membership did not imply agreement. The 1896 minutes document the League and Federation meeting on union. Terrell describes club services and the public history links the association to suffrage. Avoid assigning every club project to national officers.
+Citations come from memory. Accept a maker, title or short description that identifies each source. For 4 and 8 accept any supported route. In the 1870s the temperance union connected limiting alcohol with political influence. A petition for voting power and Shaw’s lecture show distinct tactics. Membership did not imply agreement. The 1896 minutes document the League and Federation meeting on union. Terrell describes club services and the public history links the association to suffrage. Avoid assigning every club project to national officers.
 
 For 5 many Native people already held US citizenship by treaty, allotment or service. The 1924 grant reached remaining covered people. States still obstructed access. Separate tribal citizenship from US status. Apply section 14 only to the specified naturalization case.
 

@@ -9,24 +9,30 @@ credit: Curio Class. Historical sources credited in the text and course source l
 
 Keep this log for day 160. Use roles only. Include no personal details.
 
-Date ______ Question ______ Sources ______
+Date ______________ Question ____________________________________
 
-Evidence from each record ______
+Sources ________________________________________________________________
 
-Decision and reason, including why another option fits less well ______
+Evidence from each record
+
+{small}
+
+Decision and reason, including why another option fits less well
+
+{small}
 
 Waiting counts equally. On numbered paper explain delay or draft a report or request for your teacher or parent. For Government file Earlier action review instead. Only adults use adult details outside. Keep inventions in class.
 
 {work}
 
-Teacher or parent and delivery route, or no contact ______
+Teacher or parent and delivery route, or no contact ______________________________
 
-Record the adult’s delivery date or mark pending until confirmed. If waiting, write deferred. ______
+Record the adult’s delivery date or mark pending until confirmed. If waiting, write deferred. ____________________
 
-Expected evidence of a result ______
+Expected evidence of a result ____________________________________________
 
-Day 160. Response and date, or no response ______
+Day 160. Response and date, or no response ________________________________________
 
-What can the evidence now establish? ______
+What can the evidence now establish? ________________________________________
 
-Neutral partner sample, invented. “A teacher requested the current version on Friday.” What date information is missing? ______
+Neutral partner sample, invented. “A teacher requested the current version on Friday.” What date information is missing? ________________
