@@ -8,6 +8,12 @@ credit: ours
 
 # Basin model
 
+<style>
+body.student .sketch.tall {height:2.6in; break-inside:avoid}
+body.student p {margin:.06in 0}
+body.student pre {margin:.04in 0}
+</style>
+
 Name ____________________   Date __________
 
 Invented for practice. Gypsum contains calcium and sulfate. A concentration in mg/L gives milligrams per liter.
@@ -26,7 +32,15 @@ Same rock and pressure. Melting begins at a lower temperature with water. At mat
              \        mantle
 ~~~
 
-Annotate a basin model with evidence for the changes and a limit on the crack inference. The legend links molecular structure, freezing, dissolution, transport and deposition to water, rock and plate routes. Energy labels cover absorption, storage, release, air and water motion, light and both deep tests. Mark one changed or extended link after feedback.
+Annotate the basin. For each of the sixteen links, cite an observation and explain how or why. Use short arrows and labels. Mark one changed or extended link after feedback.
+
+(a) Explain dissolution, freezing expansion, grain transport and deposition. Show how molecular structure matters.
+
+(b) Explain absorption and storage, later release, linked air and water motion, and how light could heat water at depth.
+
+(c) Explain water’s effect on melting onset, where and under what conditions it applies, its effect on viscosity and how it changes motion within a melt.
+
+(d) Connect water’s return to the inlet beyond this interval, fan sediment becoming rock and the source of water at depth. Explain the limit on the fracture claim.
 
 Keep the first links visible. Use a separate margin for cues. E = evidence, M = mechanism, C = connection, L = limit, + = visible, ? = finish.
 
@@ -34,7 +48,7 @@ Surface ____________________  Cue [ E M C L + ? ]
 
 {tall}
 
-Energy and light ____________  Cue [ E M C L + ? ]
+<p style="break-before:page">Energy and light ____________  Cue [ E M C L + ? ]</p>
 
 {tall}
 

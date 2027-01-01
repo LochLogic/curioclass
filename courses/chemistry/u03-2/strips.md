@@ -8,6 +8,14 @@ credit: ours
 
 # Washable strips
 
+<style>
+body.student table { margin: .05in 0; width: 100%; break-inside: avoid; }
+body.student table td, body.student table th { padding: .02in .05in; }
+body.student p { margin: .06in 0; }
+body.student h2 { margin: .08in 0 .03in; }
+body.student .sketch.tall { height: 1.2in; }
+</style>
+
 Name ____________________   Date __________
 
 Observer ______ Table ____ Time ____ Role ____ Source ____
@@ -44,7 +52,9 @@ Interval ____ s. Mark bubbles and surface separately. Initial each direct readin
 
 ## Covered cups
 
-Starting dimensions in mm ____   Start ____ Read ____ Elapsed ____ min
+Matched dimensions ____ mm   Start ____   Target ____ min into next session
+
+Actual reading time ____   Contact ____ min   Timing differences ____________
 
 | Sample | Start | Remaining solid | Water |
 |---|---|---|---|
