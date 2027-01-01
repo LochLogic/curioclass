@@ -85,7 +85,7 @@ s05-P76-10. The gardener organizes instruction. Volunteers teach. Residents gain
 
 s05-P76-14. Use the June oath. The pass shows knowledge and approval still preceded the required oath.
 
-s05-P76-15. No. Speech protection extends to this resident despite the federal voting restriction.
+s05-P76-15. The First Amendment protects the resident’s peaceful criticism of Congress. The resident cannot vote in the federal election because federal voting requires US citizenship.
 
 s05-P76-16. Yes. Samples can help the sponsor assess rock conditions despite opposition.
 

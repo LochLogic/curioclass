@@ -18,7 +18,7 @@ Folder number __________ • Invented for practice. Answer your number. Underlin
 
 **14** An editor dates citizenship from a civics pass. Approval came later and the required oath followed in June. Use the sequence of events to justify the date citizenship began.
 
-**15** A permanent resident cannot vote federally. Does that settle whether the resident may criticize Congress peacefully? Explain.
+**15** A permanent resident without US citizenship plans to publish a letter criticizing Congress and vote in a federal election. An editor calls both acts forbidden. Correct the report. Explain each conclusion.
 
 **5** A foreign-born child, 13, lives in the US as a lawful permanent resident in one parent’s legal and physical custody. That parent naturalizes in October. All other conditions already hold. Use the facts to justify the month the child automatically acquires citizenship.
 

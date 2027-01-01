@@ -93,7 +93,7 @@ Invented for practice. Use your assigned number.
 | G 6 | 45 | A delegate follows constituents’ wishes despite personal doubts. |
 | T 7 | 46 | Still open. Permanent residence can qualify, but fitness cannot establish the missing aptitude result. |
 | A 14 | 47 | No. Neither the test nor approval completes this route. Citizenship begins with the required oath. |
-| B 15 | 48 | No. A resident has speech protection even without federal voting rights. |
+| B 15 | 48 | No. The resident may speak publicly, but protected speech does not establish citizenship. Without US citizenship the resident cannot vote for President. |
 | E 16 | 49 | Mapping damage together could inform repair costs while leaving the closure disputed. |
 | F 17 | 50 | The log lets residents match charges to dated invoices. An award alone offers no such check. |
 | I 18 | 51 | No. The winner must be 25 when sworn in and reaches that age a month later. |
@@ -101,5 +101,5 @@ Invented for practice. Use your assigned number.
 | K 20 | 53 | No. The right to petition Congress still protects opponents despite the vote. |
 | L 21 | 54 | Compare attendance for the same team on similar practice days indoors and outdoors, keeping times alike. |
 | O 22 | 55 | Signing is voluntary. The summons carries a legal duty to respond. |
-| P 23 | 56 | Defending expression upholds a principle at the concrete risk of losing a position. |
+| P 23 | 56 | The councilor defends fair competition through open bidding despite the threat of losing allies’ election support. |
 | R 24 | 57 | Riders with limited mobility may struggle uphill. Compare accessible routes before moving the stop. |
