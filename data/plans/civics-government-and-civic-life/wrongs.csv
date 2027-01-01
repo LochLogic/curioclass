@@ -1210,3 +1210,63 @@ s07-P107-8,The heading is part of the constitutional sentence.,,,x,"Says no, and
 s07-P109-2,The Court of Appeals heard the witness on March 2.,,,T,The transcript belongs to Washington Superior Court.
 s07-P111-3,The town runs the court next to the market.,,,T,Use the state judiciary roster to identify the court’s system.
 s07-P109-1,The town can review the ruling because the courthouse is there.,,,T,Location does not confer legal authority to review a ruling.
+s07-P112-1,Field Campaign gave $15.,,,x,Hill Club gave $15.
+s07-P112-2,School supplies.,,,x,Military pay.
+s07-P112-3,Buy both because both are useful.,,,J,The available money cannot cover both.
+s07-P112-4,$701.,,,x,"$579, since $640 less $61 is $579."
+s07-P112-5,Parks must rely on gifts.,,,N,The state general fund supplies money that can include several kinds of revenue.
+s07-P112-6,The building name proves donations pay for it.,,,N,A dedicated share of state sales tax goes to the Massachusetts School Building Authority.
+s07-P112-7,Both methods must give everyone equal turns.,,,F,Rotation shares leadership opportunities. Appointment assigns someone responsibility for safety.
+s07-P112-8,Public health has only gifts.,,,N,State sales tax supports school facilities through the building authority. Other support is unspecified there. Property tax and other revenues enter Boston’s operating pool for services including public health. Washington’s general fund combines sales and use taxes with other sources for uses including parks. Accept equivalent distinctions of dedicated and pooled money.
+s07-P112-9,The pool must be for a single program.,,,x,"Another city operation, such as public schools, could share it. Accept plausible alternatives."
+s07-P113-1,54 voters.,,,x,90 eligible voters.
+s07-P113-2,Five at $2.,,,x,The crossing is three kites at $4 each.
+s07-P113-3,Both must be pure public goods because the town pays.,,,G,One walker using the light leaves as much for others and passersby are hard to exclude. A reservation can exclude others and use can fill the court.
+s07-P113-4,There is no added benefit outside the sale.,,,O,Supply stays fixed. The outside gain changes the benefit side.
+s07-P113-5,The wage deduction goes to the city.,,,W,The withholding goes toward federal tax. State fuel tax supports the transit fund. The parking fee is separate.
+s07-P113-6,The buyer alone bears the cost.,,,O,Show a social marginal cost curve above private supply with demand unchanged. Noise burdens neighbors.
+s07-P113-7,Increase both quantities.,,,U,"Composting benefits neighbors, so support could raise purchases from 3 toward 4. Freight noise burdens neighbors, so a noise charge could reduce deliveries from 3 toward 2. Accept other mechanisms in these directions."
+s07-P114-1,The voters sponsor it.,,,x,Trail Circle wants voters to support recreation.
+s07-P114-2,The recommendation proves the amount paid.,,,V,The adopted FY26 budget column gives authorized amounts.
+s07-P114-3,There cannot be any forgone use.,,,J,"For example, residents who would have used an alternative service. Accept plausible groups whose next-best alternative is unknown."
+s07-P114-4,"If tax money pays, neither use can run out.",,,G,Additional listeners can hear the open broadcast without using it up. A rented bike is unavailable to another renter. Higher social benefit crosses unchanged supply farther right.
+s07-P114-5,Everything can increase under the same ceiling.,,,J,"For FY26 Boston budgets $145,073,120 for public health in operations supported partly by property tax. Washington authorizes $32,851,000 for parks from state general funds supported partly by sales and use taxes. At a fixed city total, increased health funding could leave less for school users. Accept other cited uses and conditional trade-offs."
+s07-P114-6,Everyone necessarily has the same priority.,,,x,"For example, people using health programs might value greater access while families using schools might prefer school funding. Accept a supported alternative."
+s07-P115-1,72 voters.,,,x,120 eligible voters.
+s07-P115-2,$125.,,,x,$20.
+s07-P115-3,The government receives $27.,,,H,The $27 interest payment. The $900 returned was lent earlier.
+s07-P115-4,The issuer receives $24.,,,H,The investor receives $24.
+s07-P115-5,35 units have been paid.,,,V,15 units remain. A proposal by itself authorizes no payment and shows none.
+s07-P115-6,The investor pays interest.,,,H,The investor lends $200. The issuer returns $200 and pays $10 interest after one year.
+s07-P115-7,All investments automatically earn more.,,,P,The town pays $240 or $420. The saver receives $32 or $56. A higher cost may discourage borrowing while higher offered interest may encourage comparable new investment. Existing fixed promises stay unchanged. Accept another relevant condition.
+s07-P116-1,Inflation is 105%.,,,I,The starting index is 100. A rise of 5 divided by 100 gives 5%.
+s07-P116-2,Use everyone without a job as the base.,,,Q,"3,824,146 people in the labor force. Output uses millions of chained 2017 dollars."
+s07-P116-3,Prices fell by 4.12%.,,,I,"Employment rose 48,168 people. Unemployment fell about 0.17 percentage point. US prices rose 4.12%, slower than 8%. Real output grew $5,316.1 million while growth slowed from 2.23% to 0.87%. Real income rose $2,659 per person. Dollar changes use chained 2017 dollars."
+s07-P116-4,The payment rises in June.,,,P,May 1 sets $15 from issuer to investor. $15 divided by $250 gives 6%. The new offer does not reset it.
+s07-P116-5,Growth is the entire later output.,,,x,"State real output rises from 610,098.9 to 615,415.0 million chained 2017 dollars. The increase divided by the earlier amount is about 0.87%."
+s07-P116-6,More employment guarantees less unemployment.,,,X,"Employment rose 73,661 but the labor force grew 96,358, raising the jobless rate about 0.49 percentage point. US inflation slowed from 4.12% to 2.95%. Real output rose $16,928.6 million as growth rose from 0.87% to 2.75%. Real income rose $2,409 per person in chained 2017 dollars. Receipts and aid needs could both rise. Neither follows for certain. Allow rounding and supported alternatives."
+s07-P117-1,The councilor follows most speakers.,,,x,The councilor uses independent judgment in the trustee view. Keeping just the existing room loses that councilor’s support.
+s07-P117-2,The town can do both because it owns both places.,,,J,One crew’s season can cover only one plan.
+s07-P117-3,Count everyone without work.,,,Q,"5 of 50 is 10% and 8 of 50 is 16%. Exclude, for example, someone unavailable who stopped looking and is not awaiting recall."
+s07-P117-4,Prices fell.,,,I,"Prices rose 4%, more slowly than before."
+s07-P117-5,Only gifts support the facilities.,,,N,A dedicated share of state sales tax helps fund school facilities through the building authority. Property tax supports Boston operations including public health alongside other revenues.
+s07-P117-6,The crew can accomplish both in the same season.,,,J,Taxpayers support either. Evening hours help shift workers but risk path closures. Path work protects access but costs evening readers a chance to visit. Accept either choice with its forgone benefit and a town consequence.
+s07-P117-7,Weekend use cannot matter to any user.,,,x,It could make avoiding closures more important to more people. Accept a supported defense of either plan.
+s07-P117-8,The cheapest government gains every needed power.,,,B,A town council can consider staffing costs when it sets hours after the agenda petition. Cost alone cannot confer power. Keep the two constitutional grants and the limit on town authority supported by the Tribe’s account and treaty. Accept supported alternatives.
+s07-P117-9,Eight covers both.,,,J,"Both together need nine. Either alone fits either ceiling. At six, scenery leaves one and costumes leave two."
+s07-P119-1,The plan is bad.,,,x,"For example, where could people still sit quietly? Accept a specific objection grounded in the change."
+s07-P119-2,The city may suspend any federal guarantee.,,,C,Authority over hours cannot suspend federal guarantees.
+s07-P119-3,State law created both governments.,,,D,The Nisqually Tribal Council exercises the nation’s preexisting authority under its constitution. The planning commission’s municipal duties derive from a state-authorized charter.
+s07-P119-4,It binds the council.,,,F,It recommends dates. Only the council can adopt them.
+s07-P119-5,The neighborhood committee rules.,,,T,The state trial court hears the contract suit under the docket. The neighborhood committee cannot decide it.
+s07-P119-6,Both fit.,,,J,"Both would cost 74. Either alone fits. Swimming benefits swimmers but gardeners lose the program, or conversely. Accept either supported choice with the community loss."
+s07-P119-7,Only beekeepers gain.,,,O,Three. A subsidy could raise beekeeping from one toward three because nearby orchards benefit without paying.
+s07-P119-8,The issuer pays less.,,,H,Annual interest rises from $9 to $18. The extra cost may discourage borrowing.
+s07-P119-9,Prices fall.,,,I,Prices rise 5% after rising 9%. Inflation slows but the index still rises.
+s07-P119-10,Every administrative power is unlimited.,,,B,A log can help administer the permit grant. The state supplies authority. The grant does not authorize unrelated powers. Accept a reasoned narrower reading.
+s07-P119-11,The two rules cover identical groups expressly.,,,M,Visitors have both protections. Staff are expressly named only in the state rule. Silence alone cannot settle other coverage.
+s07-P119-12,Only the state has a role.,,,S,State funding supports city implementation. Payment alone does not establish who directs crews.
+s07-P119-13,Only fees pay ushers.,,,N,Sales tax contributes through the fund but other revenue also enters it. No exact dollar can be traced.
+s07-P119-14,Count the unavailable person as unemployed.,,,Q,"Three of sixty are unemployed, or 5%. The unavailable nonseeker is outside that labor force. Accept an explanation of membership without calculation."
+s07-P119-15,Anyone paying decides alone.,,,F,"For example, staffing costs could reduce available hours but cannot transfer the council’s vote or the Tribe’s authority. Accept a grounded correction with evidence, an answered alternative and a group bearing a cost."
+s07-P119-16,The request changed the hours.,,,F,The board decided against the request. No extension followed from these records.
