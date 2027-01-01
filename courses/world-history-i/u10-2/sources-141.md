@@ -15,11 +15,11 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 
 *Original summary. Paraphrase only.*
 
-**Rankin and Weise, chapters 3 and 8, and Russia, A Country Study.** Peter built a navy for the state. Catherine summoned delegates to draft laws but kept final authority. The commission produced no code. Landlords could still force serfs to serve.
+**Rankin and Weise, chapters 3 and 8, and Russia, A Country Study.** Peter built a navy for the state. Serfs were made to work in industries that supplied his forces. Catherine summoned delegates to draft laws but kept final authority. The commission produced no code. Landlords could still force serfs to serve.
 
 **Brooks, The Enlightenment.** Catherine drew on Enlightenment ideas.
 
-**National Archives, Magna Carta, 1215.** The king owed free people legal process before imprisonment.
+**National Archives, Magna Carta, 1215.** The king owed free people legal process before imprisonment. Peasants who were not free were left out of this promise.
 
 *Original summary. Paraphrase only.*
 
