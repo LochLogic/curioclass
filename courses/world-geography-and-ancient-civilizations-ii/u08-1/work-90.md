@@ -8,6 +8,11 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 ---
 # Choosing people, considering business
 
+<style>
+body.student:not(.large) { font-size: 12pt; line-height: 1.25; }
+body.student:not(.large) p { margin: .3em 0; }
+</style>
+
 Solon’s laws were displayed on wooden stands in the sixth century BCE. A public record could help someone challenge a violation.
 
 Athenian Constitution 7, late fourth century BCE, public domain. Curio Class 2026 reform note.
@@ -30,6 +35,14 @@ Curio Class 2026 comparison. World History Encyclopedia, Ancient Greek Governmen
 
 Invented trial. A qualified citizen’s token comes up in a jury draw. Two witnesses disagree about a debt. What does the token settle? Does it prove the debt? Who must weigh the testimony and decide? How does this method affect access to judging?
 
-Evidence __________________________
+Evidence
 
-Reason __________________________
+________________________________________
+
+________________________________________
+
+Reason
+
+________________________________________
+
+________________________________________

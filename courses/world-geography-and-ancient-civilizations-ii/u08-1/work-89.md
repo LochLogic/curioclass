@@ -24,6 +24,14 @@ Made up. A team elects two captains to choose tournament dates for everyone.
 
 Invented residents. A is an enslaved cook. B is a woman from a citizen family. C is a foreign merchant living in Athens without citizenship. D is a grown man registered as an Athenian citizen. For each, mark yes, no or uncertain for assembly debate, voting and jury service. Explain any uncertainty. Which activity best tests the speech? Why?
 
-Evidence __________________________
+Evidence
 
-Reason __________________________
+________________________________________
+
+________________________________________
+
+Reason
+
+________________________________________
+
+________________________________________
