@@ -528,3 +528,11 @@ Needs these reads leave for other sections:
 - **US History I 9.2:** days 144 and 145 passed. Ten serious faults in 3 days, nine fixed. Day 146 waits on one browser check: the Navy history page on the Maine (row U9-naval), which refuses automated requests. Blind key read owed: s09-P144-1, P144-3, P144-4, P144-6, X144, P145-2 to P145-5, X145, P146-8.
 - **US History I 9.1 owes:** the Source log says "Continue on the back", where the leads are printed. It should say "Continue on separate numbered paper. Clip it to this log."
 - **US History I 9.3 owes:** day 147 returns slips, sets, logs and cues in minute 1, then keeps writing minutes 1 to 5 for repairs and 6 to 10 for flagged log rows.
+
+## Added 2027-01-01, 08:20 (the lanes are stopped)
+
+- **Where each section stopped:** [push-result-2027-01-01.md](push-result-2027-01-01.md). Every lane has a STOP file, and its reading branch is fully handed over.
+- **Civics 7.6 (days 115 to 119):** Codex's first check failed. Fix round 1 of 3 was under way when the pool ran out.
+- **US History I unit 9 key read:** add s09-P146-3 and s09-P146-5 to the list above, with the sheet line A behind X141. P144-2, P144-8 and P146-6 no longer exist.
+- **Chemistry unit 5:** job 037 could not start. It left pre-filled rows in the lane's `errors.csv`, unsaved. The next run writes them again.
+- **Course check days** (World History II 89 to 92, Chemistry 54 to 56) are having their first read by Claude. Lanes never read those.
