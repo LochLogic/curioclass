@@ -33,7 +33,7 @@ Nihon Hidankyo received the 2024 Nobel Peace Prize for work that included sharin
 
 Disagreement over Poland preceded the bombings. US officials also considered how exclusive nuclear power could affect dealings with Soviet leaders.  
 *US State Department histories of Potsdam and atomic diplomacy, paraphrases only.*  
-A source can emphasize a later danger without proving why officials acted in 1945.
+**Invented reader comment.** “The campaign spoke in 2017. Its appeal establishes why US officials acted in 1945.”
 
 |Speaker|Current concern|Emphasis|Independent test|
 |---|---|---|---|
