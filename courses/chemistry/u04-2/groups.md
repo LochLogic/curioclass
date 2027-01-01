@@ -20,9 +20,9 @@ Copy one cluster twice ________________________
 
 ## Fold below the grid
 
-Each A represents 7 g.     A A A A A A A A     Total ______
+Two identical A objects together weigh 14 g.     A A A A A A A A     Total ______
 
-Each B represents 9 g.     B B B B B B B B     Total ______
+Two identical B objects together weigh 18 g.     B B B B B B B B     Total ______
 
 What does one mark stand for? Name its object and mass. Which row has greater mass? Explain what the totals show about equal counts.
 

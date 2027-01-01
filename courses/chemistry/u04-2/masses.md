@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-Invented for practice. Paper only. Predict which reactant contributes more mass. Then show both contributions and both side totals.
+Invented for practice. Paper only. Exactly 1 mol of methane reacts with just enough oxygen. Predict which reactant contributes more mass. Then show both contributions and both side totals.
 
 Methane ______ g     Oxygen ______ g
 

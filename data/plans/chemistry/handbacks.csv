@@ -117,3 +117,4 @@ from_day,to_day,what,where,minutes,error,note
 45,46,s04-X45,On your own,2,,"After a repeated miss assign one fresh retry (F, H or I) instead of labeling samples in the first two minutes. Check the new mark during the visit."
 46,47,s04-X46,On your own,2,,After a repeated miss assign one fresh retry (E or G) instead of outlining the reverse calculation in the first two minutes. Check the new mark during the visit.
 47,48,s04-X47,On your own,2,,After a repeated miss assign one fresh retry (J) instead of setting up the new table in the first two minutes. Check the new mark during the visit.
+48,49,s04-X48,On your own,2,J,After a repeated miss replace two minutes of copying with the mass of 7 mol ammonia at 17 g/mol. Check the new mark and use all six posted rows directly.
