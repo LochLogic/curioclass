@@ -71,7 +71,7 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **d034 at 45, add:** "In the first two copying minutes check the cued airflow mark, matched or fresh starts. Check the fixed reference during viewpoint work."
 - **d034 home Plan, add:** "Verify the decision and cued airflow mark."
 - **d035, d036 and d037 On your own, d038 On your own, d039 Warm-up, add:** "Students with today's dated cue make that second try in the minute it names. Check it."
-- **Source C3S9** (National Park Service, Sedimentary Rocks): the page gave a site error in a browser on 2026-12-31. Open it again before unit 3 closes.
+- **Source C3S9** (National Park Service, Sedimentary Rocks): the page gave a site error in a browser twice on 2026-12-31. Open it again before unit 3 closes.
 
 ## World History I 9.2 read (days 129 to 132), owed to section 9.1
 
@@ -180,5 +180,17 @@ Each change below reopens that item for a blind reader, so make them together wh
 ## World Geography II 8.1 read (days 87 to 91)
 
 - **Blind key read:** s08-P87-6, s08-P88-1, s08-P88-3, s08-P90-1 and s08-P91 changed.
-- **Browser checks still open** (pages that refused automated access): worldhistory.org/Athenian_Democracy/ and /Polis/ (who could vote, debate and serve on juries), metmuseum.org/essays/mycenaean-civilization (centers around 1200 BCE), metmuseum.org/essays/art-of-the-hellenistic-age-and-the-hellenistic-tradition (ties east toward the Indus by about 300 BCE), culture.gr/DocLib/en_route.pdf (Sparta inland in the Eurotas valley).
+- **Browser checks done by the lead, 2026-12-31:** the Athenian democracy, polis and Sparta pages, both Met Museum essays and the En route booklet all open and support their sentences. The booklet moved to www.culture.gov.gr/DocLib/en_route.pdf. Printed page 51 says Sparta used the Eurotas valley as its main route to the rest of the Peloponnese.
 - Tally add: World Geography II 8.1 had 9 serious faults in 5 days.
+
+## Browser checks done by the lead, 2026-12-31
+
+- **ELA 7:** the CDC page Polio Vaccination matches extracts H1, H2 and H4.
+- **Civics 5.4:** the Air Force museum transcript opens. Page 21 covers the 477th's protest at Freeman Field: 101 arrested, later exonerated.
+
+## Biology 10.2 read (days 146 to 148), owed to section 10.3 and the unit plan
+
+- **u10-3.md, day 149 On your own, add:** "Continuing F misses from E148 answer [[s10-P148-7]] from Loss checks in paper prediction minutes 1 and 2, even for one learner."
+- **s10.md:** the day 147 row keeps the old exit wording. Field 8 still needs the $2.10 line above.
+- **Blind key read:** s10-X147, s10-P146-2, s10-P147-2 and s10-P148-2 changed.
+- Tally add: Biology 10.2 had 2 serious faults in 3 days.
