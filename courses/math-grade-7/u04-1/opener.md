@@ -22,16 +22,20 @@ Keep this page with the Repair grid. On both schedules replace two minutes of pa
 
 ## Keep with day 50’s returned work for days 51 and 52
 
-Prepare the prompts below on covered board panels in place of repeated examples. Show only the assigned prompt, with its answer hidden.
+Keep this page on the Repair grid through day 52. On both schedules use these directions in place of the corresponding steps on the day pages. During board setup put the day's prompts on covered panels. Reveal only the assigned prompt. Keep answers covered until the check.
 
-**Day 51, last two minutes of Together.** Students still missing a travel rate replace the second scaling of the ratio table. Others verify the unit pair in that table. [[s04-P50-9]]
+**Day 51, last four minutes of Together.** Use two minutes for everyone to enter 3 beside 4 and scale to 1 beside 4/3. In the last two minutes classmates verify both columns independently by multiplying the unit pair by three and matching the strip. Students still missing a travel rate use those two minutes for the runner instead. [[s04-P50-9]]
 
 Put the unit after “per” below the bar. Expect 7/5 km in one hour and 5/7 hour for one kilometer.
 
-**Day 51, first five minutes of On your own.** Use this full prompt for the strip retry. Keep the first calculation and replace its repeated multiplication check with the comparison. [[s04-P50-10]]
+**Day 51, first five minutes of On your own.** Use this prompt in place of the printed retry. Keep its first rate and use the multiplication check time for the second width. Outside the group, check the table labels and test both ninths choices with equal marks. [[s04-P50-10]]
 
 Label length under area for one minute. Allow three minutes alone and one to check. Areas are 7/15, 14/15 and 21/10 m². Compare at one meter. The first is wider since 21/10 exceeds 8/5 m² per meter. Flag any continuing miss.
 
-**Day 52, last two minutes of the 9 divided by 20 example in Teach.** After the model, replace the second pass through the calculation for students still missing a strip comparison. Others multiply back to check the decimal and locate it between two tenths. [[s04-P50-11]]
+While students work alone, log the strip results in minutes 6 to 10, then check the tile flags in minutes 11 to 13 and runner corrections in minutes 14 to 16. Enter each change on its own grid.
 
-Align both lengths at one meter. Areas are 1/10, 1/5 and 4/5 m². The second is wider since 1 exceeds 4/5 m² per meter.
+**Day 52, Teach.** Keep five minutes for 9 ÷ 4. Use two for the prediction and first model of 9 ÷ 20. Start 1 ÷ 3 in one minute by writing zero ones and carrying into tenths. Continue in Together.
+
+**Day 52, On your own.** Keep the first five minutes for day 51’s group. Log first results in minutes 6 to 9 and 11, pausing for the explanation in minute 10. In minutes 11 to 13 everyone scales 1.6 per hundred to one and finds the share of 125. In minutes 14 and 15 peers check their table by scaling back to 100. Students still missing a width comparison replace that verification with this case. [[s04-P50-11]]
+
+Align both lengths at one meter. Areas are 1/10, 1/5 and 4/5 m². The second is wider since 1 exceeds 4/5 m² per meter. In minutes 16 to 18 log the corrections on the grid while students check the small share and find the copy factor.
