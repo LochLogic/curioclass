@@ -15,6 +15,8 @@ Walk each route. Check dry footing, shoes and equipment. Keep flat marks away fr
 
 Pair go with a hand sweep, stop with a raised palm and change with a circling hand. Check access to all three. Watch each first try. Follow individual guidance and offer a seated cue watcher role during rest.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## What to keep
 
 On day 81 watch six groups of five before feedback. Keep the tally private. On day 87 put away the cards and save one adjustment for each child. Remove the class map before the exit. Watch the next day’s first change before reminding anyone.

@@ -23,4 +23,4 @@ Say which records are invented. Use paper. Only the adult may show a results pag
 
 File one short next move in each folder. Finish missing work privately in the next supervised library period with the original working time before showing feedback. Keep the record and examples out of sight. Allow large print, reading aloud or a scribe preserving the child’s choices. On day 6 copy one retry with the demonstration on its back. Keep both sides hidden in turn.
 
-If day 6 is lost, return the marked packet privately before the next use. Use day 7’s return minute for the first missed step. Keep the packet, original flags and assigned retry for day 15. Confirm regrouping and separate retry time with the course-check writer before scheduling.
+If day 6 is lost, return the marked packet privately before the next use. Use day 7’s return minute for the first missed step. Keep the packet, original flags and unopened retry for day 15. The day 15 teacher key gives the minutes.

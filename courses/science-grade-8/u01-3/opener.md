@@ -42,7 +42,7 @@ Every day needs the student page and an exit ticket on paper. Add these:
 
 ## Safety
 
-Only day 13 uses moving equipment. The teacher rolls the cart alone, in goggles, and students stay seated at least two meters from the lane. The launcher on day 14 is a drawing, and nobody builds one. On day 15, pick up the dropped paper so that nobody slips.
+Only day 13 uses moving equipment. The teacher rolls the cart alone, in goggles, and students stay seated at least two meters from the lane. The bag filling follows the allergy answers from day 4. The launcher on day 14 is a drawing, and nobody builds one. On day 15, pick up the dropped paper so that nobody slips.
 
 ## A room with nothing
 

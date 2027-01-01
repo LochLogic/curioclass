@@ -21,7 +21,7 @@ A price sheet lists $32 in materials and 3.5 hours of work valued at $18 per hou
 
 First field / reading-28. What price covers those two costs?  __________________________
 
-Paper cue table, watts used (2025 / 2026): speech 390 / 415, music 520 / 495. Target year 2026.
+Paper cue table, watts used (2025 / 2026): speech 390 / 415, music 520 / 495. Target year 2026. Write the year with your answer.
 
 First field / reading-29. How much more power than speech does the target-year music cue use?  __________________________
 

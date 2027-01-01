@@ -11,4 +11,4 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Paper cue table, watts used (2025 / 2026): speech 390 / 415, music 520 / 495. Target year 2026.
+Paper cue table, watts used (2025 / 2026): speech 390 / 415, music 520 / 495. Target year 2026. Write the year with your answer.

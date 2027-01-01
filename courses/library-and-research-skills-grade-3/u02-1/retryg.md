@@ -8,9 +8,11 @@ teacher_note: Give only the assigned slip.
 ---
 # One more try
 
-Made up for practice.
+Pretend passwords, never for real use.
 
-A doll can use “sun” or “drumleafwindowpear.” Explain which would be harder to guess.
+Jo says fog is harder to guess than drumleafwindowpear.
+
+Is Jo right? Explain using the word parts.
 
 ____________________________________
 

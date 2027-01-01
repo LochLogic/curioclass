@@ -19,7 +19,7 @@ Keep this copy private. Accept equivalent answers, labels and exact dictation. U
 
 **s04-X25** Give one kind, doable improvement tied to it. For Drum Cover accept cloth and a request to show where it fits. Example: Folding helped in your test. Could you add counts beside the shapes?
 
-**s04-X26** Specify how to make the gate clear as the start. Allow any workable decision consistent with the path. Example: I will mark the gate as the start.
+**s04-X26** Specify how to make the gate clear as the start. Allow any workable decision consistent with the path. Accept keeping the line for a reason, such as that it already says the path goes from the gate. Example: I will mark the gate as the start.
 
 **s04-E1** Check choice including documented changes, then a supported answer to that question for the reader. Verify listed evidence. Accept labels. Example: Which held more? Folded held eight and flat held two in our test. Fold Test, bridge testing pair, 2026, trial log.
 

@@ -7,7 +7,7 @@ credit: Adapted from OpenSciEd Unit 8.1, lessons 4 and 5, https://openscied.org/
 ---
 # A printed record of the cart tests
 
-**Invented for practice.** Use the part you need if your cart jams, or if you have no carts or scales.
+**Invented for practice.** Use the part you need if your cart jams, if time runs out, or if you have no carts or scales. Write "P" beside each time you copy.
 
 ## Day 8: trying the tools
 

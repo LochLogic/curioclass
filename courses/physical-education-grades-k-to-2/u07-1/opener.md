@@ -15,6 +15,8 @@ Read every label aloud. Set six areas of five separate spots in sight. Inspect s
 
 Jump from floor level only on dry soft ground or dry grass. Set props outside paths first. On hard floors keep feet down and balance. Move for a real landing watch. Move indoors in wet weather. Offer water and shade in heat. In tight rooms alternate one active group with small seated rhythms. Relocate if still crowded. Follow nurse, specialist and family guidance. Offer a cue watcher role during rest. Keep restricted observations open.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## From copying to choosing
 
 Use cues.md through day 74. Show the current job on stations.md from day 72. Watch each first try. On day 73 revisit the private effort faces from unit 6. Easy, medium and hard tell how much work a move takes. They cannot tell us the dancer's feelings. Hum a slow tune, pause, then hum a faster one. Show the beat too. Offer one scarf or paper strip per pair. One partner traces empty-handed. Trade on stop. Without supplies both trace. Carry with both hands and put back on stop.

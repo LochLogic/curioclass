@@ -21,7 +21,7 @@ s01-P1,The drawing app is hardware.,,,A,Check meaning before coding. Do not infe
 s01-P1,The browser only plays the music player's saved song.,,,B,Check meaning before coding. Do not infer a belief from a blank.
 s01-P1,The click alone erases the stripe.,,,C,Check meaning before coding. Do not infer a belief from a blank.
 s01-P2,One central computer is the internet.,,,D,Check meaning before coding. Do not infer a belief from a blank.
-s01-P2,Skip the box.,,,E,Check meaning before coding. Do not infer a belief from a blank.
+s01-P2,Send the note straight to the laptop without the box.,,,E,Accept equivalent connected symbols. Check the intended route before coding a missing helper.
 s01-P2,Read a poster to send a reply.,,,F,Check meaning before coding. Do not infer a belief from a blank.
 s01-P3,Keep the tag because no face shows.,,,G,Check meaning before coding. Do not infer a belief from a blank.
 s01-P3,Only friends can see it.,,,H,Check meaning before coding. Do not infer a belief from a blank.
@@ -53,7 +53,7 @@ s01-P3-6,Skip the router.,,,E,Check against the pictured case during practice.
 s01-P3-6,One machine is the whole internet.,,,D,Check against the pictured case during practice.
 s01-P3-7,The cook hears from me when I read the recipe.,,,F,Check against the pictured case during practice.
 s01-P3-8,Keep the meeting place because no face shows.,,,G,Check against the pictured case during practice.
-s01-P3-9,Enter an address to collect the prize.,,,x,Check against the pictured case during practice.
+s01-P3-9,Give the school name to unlock the level.,,,x,Check for an unanswered request and adult help. No personal details.
 s01-P3-10,No picture of a face means nobody can find the player.,,,G,Check against the pictured case during practice.
 s01-P4-1,"If they have fun, nothing can go wrong.",,,I,Check against the pictured case during practice.
 s01-P4-2,Just opening a page to read.,,,F,Check against the pictured case during practice.
@@ -104,7 +104,7 @@ s02-P8-2,Pass the ball and move to the cone in one run.,,,A,Check the observed m
 s02-P8-3,Both players stay still.,,,x,Check the observed move against the case during practice.
 s02-P8-4,Empty hands have no move.,,,C,Check the observed move against the case during practice.
 s02-P8-5,Right of the dot again.,,,x,Check the observed move against the case during practice.
-s02-P8-6,Take both items before going outside.,,,A,Check the observed move against the case during practice.
+s02-P8-6,"Roll it, carry it and shut the van.",,,A,Look for one way to move each box and the shared last step.
 s02-P8-7,Drop the move for empty hands.,,,C,Check the observed move against the case during practice.
 s02-P8-8,Test just the first start.,,,x,Check the observed move against the case during practice.
 s02-P9-1,The sender has no link to the router.,,,x,Check the observed move against the case during practice.
@@ -164,9 +164,8 @@ s03-P2,They wanted a visible ending. I made the first move longer.,,,F,Match the
 s03-P3,It turns on the pump.,,,D,Link lost pumping to dry seeds.
 s03-P4,"I got 7, 7, 4.",,,E,"Check exact name, meaning, gain, row, values and reason for distinct boxes."
 s03-P4,gem and gems share one box.,,,K,"Check exact name, meaning, gain, row, values and reason for distinct boxes."
-s03-P5,Keep wide as the left test.,,,C,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action.
-s03-P5,Remove the stamp block.,,,B,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action.
-s03-P5,Send a wide crate both ways.,,,A,Check first fault and repair on each assigned run. Follow the proposed question for both retests. Accept equivalent tests on the two inputs. Preserve the repeated action.
+s03-P5,Keep wide as the left test.,,,C,Check the first wrong action and both results against the proposed question. Accept equivalent tests.
+s03-P5,Send a wide crate both ways.,,,A,Check the first wrong action and both results against the proposed question. Accept equivalent tests.
 s03-P13-1,One blink.,,,x,Count one blink per trip through the repeat.
 s03-P13-2,The player steps onto the cone.,,,x,Check the occupied square before each move. The cone blocks entry.
 s03-P13-3,Turn and move on the first pass.,,,A,Choose just one action each time through the pocket.
@@ -190,14 +189,14 @@ s03-P16-6,I tested a path that skips the change.,,,x,Use the condition for the a
 s03-P17-1,I made a game.,,,x,Accept two actual steps in order.
 s03-P17-2,It opens.,,,D,Connect opening to the route out.
 s03-P17-3,The brush paints in the air.,,,x,Watch for contact during the sideways move.
-s03-P17-4,I changed the picture and kept one beat.,,,F,Match the requested time to the longer pause.
+s03-P17-4,The new color matches because it is a change.,,,F,Match the requested size to the larger number.
 s03-P17-5,The second move leaves a gap without Lift.,,,x,Check the brush height at the next move.
 s03-P17-6,The tap put paint on the paper.,,,x,Distinguish the event from the first contact.
 s03-P18-1,The diamond changed too.,,,x,Compare each row before and after the click.
 s03-P18-2,One goes in.,,,E,Add one to the old nine.
 s03-P18-3,Use the same cup for both labels.,,,K,Read the complete name on each cup.
 s03-P18-4,One and one.,,,E,Start with eight and add one on each pass.
-s03-P18-5,Open opens the roof.,,,D,Follow the balloon beyond the roof.
+s03-P18-5,It slides the door.,,,D,"Follow the cat to the shut door, then to the way out."
 s03-P18-6,"First run 3, 5, 5, 1.",,,E,Carry the previous value through the pause and add to it on a gain.
 s03-P18-7,"3, 5, 5, 1.",,,E,Change only the last step. Take one away from the eight the box holds.
 s03-P19-1,Remove the drawing action.,,,B,Use one side per pass.
@@ -226,7 +225,7 @@ s04-X23,Open soil always stays dry.,,,C,Stay within the records.
 s04-X24,Ask just the fastest group.,,,D,Trace every invitation.
 s04-X24,Sign the slip.,,,E,Remove identifying marks.
 s04-X24,Everyone must pick a symbol.,,,J,Allow a private pass.
-s04-X25,Every small tile will be right now.,,,F,Check what the test actually shows.
+s04-X25,Every small tile will be right now.,,,F,"A guarantee is F. A list of events alone needs an explanation, without assigning F."
 s04-E1,L must have blue stripes too.,,,A,Leave unknown entries open.
 s04-E1,Keep 32 because it is a number.,,,I,Check both fields.
 s04-E2,One run on felt went far and two on tile went far.,,,B,Pair counters under each picture.
@@ -280,7 +279,7 @@ s04-P2,Each kind went far once.,,,B,Each picture counts two flights.
 s04-P3,Only the cutters need a say.,,,D,Check who receives the offer.
 s04-P3,Sign each slip.,,,E,A signature links a person to a vote.
 s04-P3,Everyone must choose a shape.,,,J,Check the way to decline privately.
-s04-P4,Now every curled leaf will be right.,,,F,The test still has misses.
+s04-P4,Now every curled leaf will be right.,,,F,The same test still has misses. Look for the gain and change in training.
 s04-P5,"7, 12, 5, 11.",,,G,The last two changes restart at seven.
 s04-P6,Repeat once.,,,H,On gold the lamp still turns off.
 s04-P27-1,Eight dots.,,,x,Trace one pass before counting dots.
@@ -294,7 +293,7 @@ s04-P27-5,Sign the pass.,,,E,A signature can identify the voter.
 s04-P27-5,A blank slip must go back to the voter.,,,J,Keep declines private.
 s04-P27-6,More examples fixed every guess.,,,F,Compare the new guess with the insect label.
 s04-P27-7,Five.,,,G,The starting three was replaced by six.
-s04-P27-8,Try only once.,,,H,Recheck the question on both paths.
+s04-P27-8,Repeat once instead.,,,H,Changing the number of trials leaves the reversed condition in place.
 s04-P27-9,Draw one loop. Stop.,,,x,Look for the repeated pair.
 s04-P27-10,Four right means it always works.,,,F,Compare the drawing with its guess.
 s05-X28,Draw the picture to find the room.,,,A,Trace how the action finds a room.
@@ -302,7 +301,7 @@ s05-X28,Without the list it is lost forever.,,,F,Try a paper record.
 s05-X29,"2, 3, 1",,,C,Compare both later dates.
 s05-X29,They see different paintings.,,,D,Trace the paying hand.
 s05-X29,Nobody can pay cash anymore.,,,G,Check the scope of the evidence.
-s05-X30,It answers questions.,,,E,Name the difficulty and the evidence.
+s05-X30,It answers questions.,,,E,Check the account detail separately.
 s05-E1,Reporter uses a route map.,,,A,Test the pair against the task.
 s05-E1,It uses a computer.,,,B,Point to the result.
 s05-E1,The designer could never make the poster.,,,F,Test a paper way.
@@ -358,3 +357,5 @@ s05-P32-12,The caller needs hands-free help because of the books.,,,E,"Redo the 
 s05-P32-13,Use a drawing program and leave the picture on the screen.,,,A,Trace the play to the other team and check for a reply.
 s05-P32-14,The website ended chalkboards.,,,G,A dated use does not show that anyone stopped using a board.
 s05-P32-15,The letters grow.,,,E,Ask how the bigger letters might help the reader.
+s03-P21-7,Open both gates for circles.,,,C,Test the second gate separately with each shape.
+s03-P6,Remove the flash block.,,,B,Keep Flash and change only the count. Check where the first extra flash occurs.

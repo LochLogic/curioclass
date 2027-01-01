@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Plan a play activity using the given staffing ratio and safety check.
 
-Plan paper play for 17 children. One adult per five children or fewer. Choose cues and a station layout. Keep a 2 m strip clear in a 6 by 4 m room. Use paper tokens only.
+Plan paper play for 17 children. One adult leads a group of five or fewer. Test two layouts. Layout 1 has groups of 5, 5 and 7. Layout 2 has groups of 4, 4, 4 and 5. Choose cues and a station layout. Keep a 2 m strip clear in a 6 by 4 m room. Use paper tokens only.
 
 Turn 4. Sketch three ideas. Join two. Record your test and compare with the limit.
 

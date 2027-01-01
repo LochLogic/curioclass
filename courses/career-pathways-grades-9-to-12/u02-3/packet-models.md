@@ -78,6 +78,23 @@ Lower    ●        ●           |                 ●
 
 **Under the flap** • [[s02-P37-3]]
 
+## Day 37 • Both checks worked
+
+Curio Class, 2026, invented for practice. Use only when neither of your own checks failed.
+
+The goal is to find copied rows that differ from the source.
+
+<pre>
+          Source   Copy
+Lamps       17      17
+Chairs      29      43
+Desks       43      29
+Stools      12      12
+Total      101     101
+</pre>
+
+First compare the two totals. Then tick each copied row against its source row. Write what each check found. Say which check you would replace for this goal and why.
+
 ## Day 38 • Keyboard access
 
 Curio Class, 2026, invented for practice.

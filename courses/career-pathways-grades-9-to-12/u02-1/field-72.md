@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Order paper diagnostic checks by cost and estimate parts and labor.
 
-Paper checks: visual $23, history $16, bench $67. History must precede bench. Use ascending cost. Parts $116 plus two hours at $37. Show total if all checks needed.
+Paper checks: visual $23, history $16, bench $67. History must precede bench. The brief needs the bench result. Compare three plans: history then bench, visual then history then bench, bench then history. Drop any plan that breaks the rule. Total the others and rank them by cost. Repair parts $116 plus two hours at $37.
 
 Turn 6. Record the final action and its dated support.
 

@@ -415,6 +415,7 @@ s02-X184,The worker’s background decides the assignment,,,D,Use the matching p
 s02-X185,The worker’s background decides the assignment,,,D,Use the matching private contrast.
 s02-X186,The worker’s background decides the assignment,,,D,Use the matching private contrast.
 s02-X187,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X187,Ignore the slack and move handover by 13 days,,,G,Subtract the nine spare days once. Recover or move the four left.
 s02-X188,The worker’s background decides the assignment,,,D,Use the matching private contrast.
 s02-X189,The worker’s background decides the assignment,,,D,Use the matching private contrast.
 s02-X190,The worker’s background decides the assignment,,,D,Use the matching private contrast.
@@ -965,12 +966,12 @@ s02-P14-10,235 is the base.,,,E,250 is the starting count and represents the who
 s02-P16-3,196 is the base.,,,E,175 is the starting count and represents the whole.
 s02-P19-6,330 is the base.,,,E,375 is the starting count and represents the whole.
 s02-P19-7,28 is the base.,,,E,32 is the starting count and represents the whole.
-s02-P15-5,11 weeks.,,,E,143 ÷ 11 = 13 weeks.
-s02-P16-4,75% remains.,,,E,18 hours remain. 18 ÷ 72 × 100 = 25%.
-s02-P17-4,48 hours.,,,A,34 + 19 = 53 hours in 2026.
-s02-P18-3,23 hours.,,,E,391 ÷ 23 = 17 paid hours.
-s02-P19-8,78% is practicum.,,,E,33 ÷ 150 × 100 = 22%.
-s02-P19-9,87% decrease.,,,E,The drop is $65. 65 ÷ 500 × 100 = 13%.
+s02-P15-5,"B, because its sessions are shorter.",,,E,"Schedule A. It takes 4 + 5 = 9 hours. B takes 3 × 3 + 2 = 11, one hour too many."
+s02-P16-4,"Yes, 54 is more than half.",,,E,"Not yet. 70% of 80 is 56 hours, so the trainee is 2 hours short."
+s02-P17-4,72 + 19 = 91 hours.,,,E,72 − 19 = 53 hours.
+s02-P18-3,"Yes, 16 hours is two full days of pay.",,,E,"No. 16 × $23 = $368, which is $23 short."
+s02-P19-8,14 at the clinic and 21 at the archive.,,,E,One split is 14 at the clinic and 19 at the archive. Accept 12 to 14 at the clinic with the rest at the archive.
+s02-P19-9,"The $90 offer, because $90 is more than 15.",,,E,"15% of $620 is $93, so the first price is $527 and fits. The second is $530 and does not."
 s02-P14-11,"Circle 2, triangle 1.",,,F,"Circle 1, triangle 2. Record the actual response even if blank or incorrect."
 s02-P14-12,"Square 1, circle 0.",,,F,"Square 0, circle 1. Record the actual response even if blank or incorrect."
 s02-P15-6,"Moon 2, star 0.",,,F,"Moon 0, star 2. Record the actual response even if blank or incorrect."
@@ -1135,7 +1136,9 @@ s04-X5,South meets the deadline because it's cheaper.,,,M,Test the binding condi
 s04-X6,Fully ready because Sol enjoys drawing.,,,E,Locate a trace for the claim.
 s04-X7,A lower fee always makes the plan work.,,,M,Test the binding condition.
 s04-X8,Join the closed intake.,,,K,Test the barrier again.
+s04-X8,Try the evening course because it has room.,,,E,Match the flagged part to the course task.
 s04-X9,Apply for a records job instead of the program.,,,I,Locate what is studied.
+s04-X9,"Take data class, then finish the records program for the certificate.",,,E,Link the interest to one class task.
 s04-X10,I can still count on 18 places.,,,J,Find what actually changed.
 s04-X11,My search really helped.,,,J,Find what actually changed.
 s04-B1,250%,,,L,Identify the starting whole.
@@ -1496,6 +1499,46 @@ s06-Panel38,We have a folder.,,,E,Explain how a larger audience changes the deci
 s06-Panel39,We have a folder.,,,E,Explain how a later pickup changes the decision or why it can stand. Judge supporting evidence with the follow-up.
 s06-Panel40,We have a folder.,,,E,Explain how a new reporting requirement changes the decision or why it can stand. Judge supporting evidence with the follow-up.
 s06-PanelFollow,All our papers.,,,E,Identify the exhibit supporting the preceding answer. Accept a clear reference to that record.
+s06-PanelFollow1,All our papers.,,,E,Point to the one mark that shows how much space your plan uses.
+s06-PanelFollow2,All our papers.,,,E,Point to the one mark that shows which helper does each task.
+s06-PanelFollow3,All our papers.,,,E,Point to the one mark that shows when the choice was made and what it was due for.
+s06-PanelFollow4,All our papers.,,,E,Point to the one mark that shows the size of the display and what had to fit.
+s06-PanelFollow5,All our papers.,,,E,Point to the one mark that shows how much paper the work used.
+s06-PanelFollow6,All our papers.,,,E,Point to the one mark that shows a term you explained for a reader.
+s06-PanelFollow7,All our papers.,,,E,Point to the one mark that shows how far the work or worker travels.
+s06-PanelFollow8,All our papers.,,,E,Point to the one mark that shows what the review found and when.
+s06-PanelFollow9,All our papers.,,,E,Point to the one mark that shows when the work started and what waited on it.
+s06-PanelFollow10,All our papers.,,,E,Point to the one mark that shows where the work is delivered.
+s06-PanelFollow11,All our papers.,,,E,Point to the one mark that shows how much demand you planned for.
+s06-PanelFollow12,All our papers.,,,E,Point to the one mark that shows which tasks need a desk.
+s06-PanelFollow13,All our papers.,,,E,Point to the one mark that shows how long the trial ran.
+s06-PanelFollow14,All our papers.,,,E,Point to the one mark that shows which input the choice depends on.
+s06-PanelFollow15,All our papers.,,,E,Point to the one mark that shows what the receiving team asked for.
+s06-PanelFollow16,All our papers.,,,E,Point to the one mark that shows what was inspected.
+s06-PanelFollow17,All our papers.,,,E,Point to the one mark that shows where materials are kept.
+s06-PanelFollow18,All our papers.,,,E,Point to the one mark that shows the handoff and its date.
+s06-PanelFollow19,All our papers.,,,E,Point to the one mark that shows who the work is for.
+s06-PanelFollow20,All our papers.,,,E,Point to the one mark that shows what the choice costs.
+s06-PanelFollow21,All our papers.,,,E,Point to the one mark that shows what waits on the shipment.
+s06-PanelFollow22,All our papers.,,,E,Point to the one mark that shows the width or size you measured.
+s06-PanelFollow23,All our papers.,,,E,Point to the one mark that shows what the setup needs from a room.
+s06-PanelFollow24,All our papers.,,,E,Point to the one mark that shows how the work is shared across shifts.
+s06-PanelFollow25,All our papers.,,,E,Point to the one mark that shows what fills the display now.
+s06-PanelFollow26,All our papers.,,,E,Point to the one mark that shows how long setup took.
+s06-PanelFollow27,All our papers.,,,E,Point to the one mark that shows what each site would need.
+s06-PanelFollow28,All our papers.,,,E,Point to the one mark that shows the steps a trainee would follow.
+s06-PanelFollow29,All our papers.,,,E,Point to the one mark that shows how much spare time you kept.
+s06-PanelFollow30,All our papers.,,,E,Point to the one mark that shows the rule the work was checked against.
+s06-PanelFollow31,All our papers.,,,E,Point to the one mark that shows the words a reader must understand.
+s06-PanelFollow32,All our papers.,,,E,Point to the one mark that shows when the day’s last task ends.
+s06-PanelFollow33,All our papers.,,,E,Point to the one mark that shows how many items the plan needs.
+s06-PanelFollow34,All our papers.,,,E,Point to the one mark that shows what a partner would take on.
+s06-PanelFollow35,All our papers.,,,E,Point to the one mark that shows who approves the work and when.
+s06-PanelFollow36,All our papers.,,,E,Point to the one mark that shows how long one batch takes.
+s06-PanelFollow37,All our papers.,,,E,Point to the one mark that shows when cleanup happens.
+s06-PanelFollow38,All our papers.,,,E,Point to the one mark that shows how many people the work can serve.
+s06-PanelFollow39,All our papers.,,,E,Point to the one mark that shows when the work must be ready.
+s06-PanelFollow40,All our papers.,,,E,Point to the one mark that shows what you recorded for the team.
 s06-Repair1,Trust the two notices.,,,C,"20%, observed in 2024. Receiving counted the same ten separately and found two changes. The repeated three comes from one report. Width is missing."
 s06-Repair1,Two percent.,,,A,"20%, observed in 2024. Receiving counted the same ten separately and found two changes. The repeated three comes from one report. Width is missing."
 s06-Repair1,2026.,,,B,"20%, observed in 2024. Receiving counted the same ten separately and found two changes. The repeated three comes from one report. Width is missing."

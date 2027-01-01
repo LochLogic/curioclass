@@ -1,0 +1,66 @@
+# Open notes at the 2026-12-31 closeout
+
+What the next writers and readers must pick up. It follows [owed-notes-2026-12-29.md](owed-notes-2026-12-29.md). Check a
+point against the page before acting on it: some may already be settled. Listed in data/plans/later.csv, L323.
+
+## What the unwritten core days must do
+
+- **Math 6:** days 142 and 143 return the changed cards, both packets and the graphs.
+- **Math 7:** day 26 returns exit 25 with the Scale and rate repair, plots the saved pairs and returns both slips. The gate
+  for days 26 to 33 is open.
+- **ELA 7:** day 82 returns X81 and meets the display group. Exits 78 and 80 are tight; day 80 says "Tomorrow".
+- **US History I:** day 108 returns X107 privately with its cue, then files it; both assessment pieces are kept; component
+  scores come before day 109; absent students get an equal sitting; allow 50 minutes. In 7.2 a second miss of E or J on day
+  115 has no retry until day 122.
+- **World History I:** day 126 takes up s08-X125, collects X126 and P126, and gives out the family note, record and
+  organizers. Day 128 returns X127 and P127, collects X128 and P128, keeps `sources-128`, and says people live in Banda
+  today too. Day 134 returns X133 and P133 and collects X134 and P134. Day 136 returns X135, gives five supervised minutes
+  for the report and collects A1 to A4. Day 138 returns X137. Sections 4.3 and 4.4 are older and have not had this pass.
+- **World History II:** day 68 returns E67, the arguments and the freight drafts, takes up repairs N, F and AE, and covers
+  poison gas in Ethiopia. Day 69 needs a content notice and a way to answer E69 from the Vautrin note alone. The 5.4 opener
+  needs a care note.
+- **Civics:** day 96 returns s06-X95 and the marked attempt; a later day repairs X95 misses. Day 91 has no slack.
+- **Biology:** day 139 (the unit 9 check) and its items still need a first read, as do chemistry unit 3's.
+- **Chemistry:** a shorter calendar that folds day 29 into 28 cannot work. The section 2.1 score sheet says 40, day 30
+  says 39. Days 32 and 33 owe the retry, the drawing cues and the cycle repairs. The unit 3 plan says day 31 does not exist.
+  2.2 needs its support rows; s02.md field 8 needs asthma and bleach; materials.csv rows 69 and 74 carry old slip names.
+
+## Side subjects (not in the core run)
+
+- SEL 3 to 5 plan 2.2 needs the same rebuild as 2.1 before lessons. SEL K to 2 days 148 and 149 pick up the calm column.
+- ELD 3 to 5 day 22 returns X21. The `eld` lane has not had the lead's copies: save its unsaved errors.csv rows first.
+- Part written on lanes: SEL K to 2 15.1 to 15.3, PE 3 to 5 2.1, health 3 to 5 2.1, computer science 4 4.1 and 5.1,
+  library 5 4.1, ELD K to 2 days 401 to 403.
+- PE 3 to 5 units 3 to 8, 10 to 16, 18 and 20 to 24 lack the hurt, dizzy or breathless step.
+
+## Still to check in a browser
+
+Core history: Rankin and Weise, Pirjevec, the Harvard famine page, Yad Vashem 5773, jwa.org/node/3528, the Seventeen Moments
+decree page, Wehner, Polish Peasant 387 and 388, House Report 2044, the Densho terminology page, Encyclopaedia Iranica on
+Tusi, the Jakarta Post essay on Wandan, the IAFOR paper on Wanar dance, Goss, Learning for Justice. ELA 7: BlackPast on
+Onesimus and seven CDC pages. Side: the splcenter.org guide.
+
+## The measure
+
+Serious faults per lesson on last-fix sections: 773 in 633 lessons, 1.22. The goal is 1.0 or fewer.
+
+## Small wording points, by course
+
+12-30 night, red courses: CS3 small key wording left alone (s05-X30 "voice helper does count as the tool"; s01-P2 "accept router, modem or wifi box"; s03-P6 error B note "any repair that gives exactly four flashes"). Lib 3 key wording: B14-1 "accept why that color", B14-13 any privacy or safety reason, B14-16 drying the desk first counts. Lib 4 s01-X6h "extra words from the question or the page".
+PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 2 of the student page.'; 'another real benefit' -> 'an unclear benefit'. s15-E4 accept any sound benefit.
+
+### Softs from the "all the written work" pass, 2026-12-30 night
+- CS2: s04-E6a accept any lasting name; s05-P32-X2b "Yes alone earns credit"; day 4 marking three drawings in 20 s quick; day 12 paper returns tight.
+- Science 8: s05.md:164 says students extract strands (lab version only); day 122 two minutes tight for folding 30 tags; X122 add minimal sound answers; P122-2 strip E wording; P122-6 accept any fair-comparison reason; P122-7 accept line; X127 step 2 "both are copies of plant A, or the same inherited information, and different air", step 3 add "or 2 millimeters thicker"; X138 accept any other true limit, "in one bed" to "from the upper bed", stem "mixed fossil labels"; s01-E5, s01-X24, s03-T2, s04-X80.
+- Library 5 4.1: E1e key add "or say the records do not cover it"; pool.md "Add one neutral display question that only our classmates can answer."; day 28 needs class counts; day 29 returns E1-E3; day 21 bell headings; day 25 revision tight.
+- Library 2: day 3 class check and exit both "where"; handbacks.csv lacks a day 6 to 7 row; s01.md:82 pass papers at seats day 6; day 6 materials omit know/wonder sheet and day 4 slips; day 8 Partners tight and repair reuses 560 VAL; day 22 one picture sheet for 30; day 5 marking time/writing lines; day 12 packing; day 19 print check; day 25 step 1 and poster in view; day 29 wonders note.
+- Career: X185, X194, X193 wording; X182/184/187/189/192/195-200 omit support; X190, X200 verbs; writer's notes in steps column (Q328-341, Q499-512, Q187, Q358); 27 plan items' sample names no job; s05-X10 sample opens with the rule; sC-B4 accept line; teacher keys for field turns 2-5; names for values/early choice sheet; choice.md wording; job lines on compare-01..14; day 41 read-aloud; day 93 timing. Browser checks: U2BASIC, U2PLAN, U5S10, U5S11.
+- SEL 3-5: 2.2 (days 16-19) has 2.1's old engine faults and needs the same rebuild; 1.3 opener incomplete; s01 field 7 day 10 marking 30 min too short; day 11 task 3 five parts tight; day 13 choice card shows step 4; three unused old ledger rows.
+- Math 6 u7: X132 key should say which coordinates change; X135 steps; P131-10 key "Zero is marked."; P133-5, P135-43 "gaps, with marks labeled"; P135-41 axes crossing at zero; F8 steps accept either argument; R2 steps accept upright or sideways; P138-5 key omits 12 tiles and 35 minutes; P138-12 row counts "a check and not needed"; P132-8. Days 142 and 143 must return changed cards, both packets, graphs. DEFAULTS.md line 5 out of date vs checker's 24.
+- Tally add: Math 6 7.4 28 then 1 in 5, 7.5 15 in 3, 7.6 8 in 3; Library 5 4.1 5 in 7.
+
+### ELD 3-5 section 1.1 (2026-12-30, read in full by the lead, sound)
+- Softs: P3-2 asks for link jobs just told; P8-1 reuses a report; X11 key silent on two unlinked facts; I1 and I2 one minute each; word bank lacks bus, boat, computer pictures; a child returning alone needs a partner for the day 11 and 17 exits; "library bus" vs the article's "mobile library"; name who designs the Bangladesh boats and say what Kentucky does today.
+- Watch in a first class: 15 talks in 15 minutes on days 19 and 20 (about 70 seconds each with changeover).
+- Day 22 (unwritten) must hand back X21. Spanish read of family.md. Browser check: splcenter.org guide (403).
+- ELD 3-5 1.1 key softs (blind read passed 2026-12-30): W key add "Any piece that is true to the page and does each thing on the writing page's list is right too. Headings such as 'At the Depot' and 'At the Square' fit."; W and X12 scoring note "Judge each part on its own"; I2 "Judge the facts against the page's main idea, even if the first answer missed it."

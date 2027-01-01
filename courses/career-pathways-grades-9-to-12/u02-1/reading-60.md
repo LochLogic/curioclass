@@ -11,4 +11,4 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Banquet records (2025 / 2026): reservations 92 / 115, reservations filled 84 / 108. Target year 2026.
+Banquet records (2025 / 2026): reservations 92 / 115, reservations filled 84 / 108. Target year 2026. Write the year with your answer.

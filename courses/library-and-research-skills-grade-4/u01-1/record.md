@@ -14,4 +14,4 @@ Use H for has it, N for nearly and Y for not yet. Leave missing work blank. Mark
 
 End 1 to 3 track focus, questions and guess. End 4 to 7 track known, needs, order and jobs. End 8 to 11 track terms, locations, findings and uses. Charge the first break once. Follow the child's own choices afterward.
 
-Keep original marks. Write one next action on the packet. Group by first need. Note any second need for the last four minutes of day 6 groups. Use the separate day 6 columns for the assigned retry only, a to c for focus, d to g for planning or h to k for searches. Confirm after revision. Keep the final judgment in the folder.
+Keep original marks. Write one next action on the packet. Group by first need. Mark any second need for the last four minutes of day 6 revision. List everyone with a G or H need for the record exchange. Use the separate day 6 columns for the assigned retry only, a to c for focus, d to g for planning or h to k for searches. Confirm after revision. Keep the final judgment in the folder.

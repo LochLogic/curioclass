@@ -9,13 +9,13 @@ credit: ours
 
 Name __________________________   Date __________
 
-Invented for practice. Use only the marked prompt.
+Invented for practice. Use only your marked letter.
 
-Join spans from -9 to 4.
+**K.** From -8 to 3 crosses zero. Join 8 and 3 for 11 units. **Try.** Join spans from -9 to 4.
 
 _________________________________________________________
 
-Cover the shared span for -12 and -5. Find the gap.
+**Q.** From -8 to -3 stays on one side. Cover the shared 3 for 5 units. **Try.** Cover the shared span for -12 and -5. Find the gap.
 
 _________________________________________________________
 

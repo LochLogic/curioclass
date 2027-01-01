@@ -13,7 +13,9 @@ Panel ____ Team ____
 
 Draft one answer for our visitors with a source for each finding.
 
-__________________________________________
+Use the box and lines in any way that helps your reader.
+
+{tall}
 
 __________________________________________
 

@@ -1898,3 +1898,52 @@ us-history-i,7,key,2026-12-30,pass,yes,docs/reviews/us-history-i/key-read-u7-202
 world-history-ii,5,key,2026-12-30,incomplete,yes,docs/reviews/world-history-ii/key-read-u5-20261230-53.md,world-history-ii-u05-20261230-1,
 chemistry,2,key,2026-12-30,fail,yes,docs/reviews/chemistry/key-read-u2-20261230-d.md,chemistry-u02-20261230-1,not settled: s02-E6
 chemistry,2,key,2026-12-30,pass,yes,docs/reviews/chemistry/key-read-u2-20261230-e.md,chemistry-u02-20261230-2,
+library-and-research-skills-grade-4,1,key,2026-12-30,incomplete,no,docs/reviews/library-and-research-skills-grade-4/key-read-u1-20261230-b.md,library-and-research-skills-grade-4-u01-20261230-1,answer seen before reveal: s01-X6h
+library-and-research-skills-grade-4,4,key,2026-12-30,fail,yes,docs/reviews/library-and-research-skills-grade-4/key-read-u4-20261230-a.md,library-and-research-skills-grade-4-u04-20261230-1,not settled: s04-X26
+library-and-research-skills-grade-4,C,key,2026-12-30,pass,yes,docs/reviews/library-and-research-skills-grade-4/key-read-uC-20261230-b.md,library-and-research-skills-grade-4-uc-20261230-1,
+library-and-research-skills-grade-4,1,key,2026-12-30,pass,yes,docs/reviews/library-and-research-skills-grade-4/key-read-u1-20261230-c.md,library-and-research-skills-grade-4-u01-20261230-2,
+library-and-research-skills-grade-4,4,key,2026-12-30,pass,yes,docs/reviews/library-and-research-skills-grade-4/key-read-u4-20261230-b.md,library-and-research-skills-grade-4-u04-20261230-3,
+library-and-research-skills-grade-3,C,key,2026-12-30,incomplete,yes,docs/reviews/library-and-research-skills-grade-3/key-read-uC-20261230-b.md,library-and-research-skills-grade-3-uc-20261230-1,
+library-and-research-skills-grade-3,2,key,2026-12-30,pass,yes,docs/reviews/library-and-research-skills-grade-3/key-read-u2-20261230-a.md,library-and-research-skills-grade-3-u02-20261230-1,
+library-and-research-skills-grade-3,3,key,2026-12-30,pass,yes,docs/reviews/library-and-research-skills-grade-3/key-read-u3-20261230-a.md,library-and-research-skills-grade-3-u03-20261230-1,
+library-and-research-skills-grade-3,4,key,2026-12-30,pass,yes,docs/reviews/library-and-research-skills-grade-3/key-read-u4-20261230-a.md,library-and-research-skills-grade-3-u04-20261230-1,
+library-and-research-skills-grade-3,C,key,2026-12-30,fail,yes,docs/reviews/library-and-research-skills-grade-3/key-read-uC-20261230-a.md,library-and-research-skills-grade-3-uc-20261230-2,not settled: sC-B14-16
+library-and-research-skills-grade-3,C,key,2026-12-30,incomplete,yes,docs/reviews/library-and-research-skills-grade-3/key-read-uC-20261230-c.md,library-and-research-skills-grade-3-uc-20261230-3,not solved: sC-X14
+library-and-research-skills-grade-3,C,key,2026-12-30,pass,yes,docs/reviews/library-and-research-skills-grade-3/key-read-uC-20261230-d.md,library-and-research-skills-grade-3-uc-20261230-4,
+computer-science-grade-3,1,key,2026-12-30,pass,yes,docs/reviews/computer-science-grade-3/key-read-u1-20261230-a.md,computer-science-grade-3-u01-20261230-1,
+computer-science-grade-3,3,key,2026-12-30,pass,yes,docs/reviews/computer-science-grade-3/key-read-u3-20261230-a.md,computer-science-grade-3-u03-20261230-1,
+computer-science-grade-3,4,key,2026-12-30,pass,yes,docs/reviews/computer-science-grade-3/key-read-u4-20261230-a.md,computer-science-grade-3-u04-20261230-1,
+computer-science-grade-3,5,key,2026-12-30,fail,yes,docs/reviews/computer-science-grade-3/key-read-u5-20261230-a.md,computer-science-grade-3-u05-20261230-1,not settled: s05-X30
+computer-science-grade-3,5,key,2026-12-30,pass,yes,docs/reviews/computer-science-grade-3/key-read-u5-20261230-b.md,computer-science-grade-3-u05-20261230-2,
+computer-science-grade-3,1,key,2026-12-30,pass,yes,docs/reviews/computer-science-grade-3/key-read-u1-20261230-b.md,computer-science-grade-3-u01-20261230-2,
+computer-science-grade-3,3,key,2026-12-30,pass,yes,docs/reviews/computer-science-grade-3/key-read-u3-20261230-b.md,computer-science-grade-3-u03-20261230-2,
+physical-education-grades-k-to-2,13,key,2026-12-30,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u13-20261230-a.md,physical-education-grades-k-to-2-u13-20261230-1,
+physical-education-grades-k-to-2,15,key,2026-12-30,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u15-20261230-a.md,physical-education-grades-k-to-2-u15-20261230-1,
+physical-education-grades-k-to-2,22,key,2026-12-30,fail,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u22-20261230-a.md,physical-education-grades-k-to-2-u22-20261230-1,"not settled: s22-E238-6, s22-E239-6"
+physical-education-grades-k-to-2,22,key,2026-12-30,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u22-20261230-b.md,physical-education-grades-k-to-2-u22-20261230-2,
+computer-science-grade-2,1,key,2026-12-30,pass,yes,docs/reviews/computer-science-grade-2/key-read-u1-20261230-a.md,computer-science-grade-2-u01-20261230-1,
+computer-science-grade-2,4,key,2026-12-30,pass,yes,docs/reviews/computer-science-grade-2/key-read-u4-20261230-a.md,computer-science-grade-2-u04-20261230-1,
+computer-science-grade-2,5,key,2026-12-30,fail,yes,docs/reviews/computer-science-grade-2/key-read-u5-20261230-a.md,computer-science-grade-2-u05-20261230-1,not settled: s05-P32-X2c
+computer-science-grade-2,5,key,2026-12-30,fail,yes,docs/reviews/computer-science-grade-2/key-read-u5-20261230-b.md,computer-science-grade-2-u05-20261230-2,not settled: s05-P32-X2c
+computer-science-grade-2,5,key,2026-12-30,pass,yes,docs/reviews/computer-science-grade-2/key-read-u5-20261230-c.md,computer-science-grade-2-u05-20261230-3,
+career-pathways-grades-9-to-12,2,key,2026-12-30,incomplete,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u2-20261230-b.md,career-pathways-grades-9-to-12-u02-20261230-1,
+career-pathways-grades-9-to-12,2,key,2026-12-30,pass,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u2-20261230-a.md,career-pathways-grades-9-to-12-u02-20261230-2,
+career-pathways-grades-9-to-12,4,key,2026-12-30,pass,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u4-20261230-a.md,career-pathways-grades-9-to-12-u04-20261230-1,
+career-pathways-grades-9-to-12,5,key,2026-12-30,pass,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u5-20261230-a.md,career-pathways-grades-9-to-12-u05-20261230-1,
+career-pathways-grades-9-to-12,6,key,2026-12-30,pass,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-u6-20261230-a.md,career-pathways-grades-9-to-12-u06-20261230-1,
+career-pathways-grades-9-to-12,C,key,2026-12-30,pass,yes,docs/reviews/career-pathways-grades-9-to-12/key-read-uC-20261230-a.md,career-pathways-grades-9-to-12-uc-20261230-1,
+library-and-research-skills-grade-5,4,key,2026-12-30,fail,yes,docs/reviews/library-and-research-skills-grade-5/key-read-u4-20261230-a.md,library-and-research-skills-grade-5-u04-20261230-1,"not settled: s04-E1e, s04-E1g"
+library-and-research-skills-grade-5,4,key,2026-12-30,pass,yes,docs/reviews/library-and-research-skills-grade-5/key-read-u4-20261230-b.md,library-and-research-skills-grade-5-u04-20261230-2,
+science-grade-8,1,key,2026-12-30,pass,yes,docs/reviews/science-grade-8/key-read-u1-20261230-a.md,science-grade-8-u01-20261230-1,
+science-grade-8,3,key,2026-12-30,pass,yes,docs/reviews/science-grade-8/key-read-u3-20261230-a.md,science-grade-8-u03-20261230-1,
+science-grade-8,4,key,2026-12-30,pass,yes,docs/reviews/science-grade-8/key-read-u4-20261230-a.md,science-grade-8-u04-20261230-1,
+science-grade-8,5,key,2026-12-30,fail,yes,docs/reviews/science-grade-8/key-read-u5-20261230-a.md,science-grade-8-u05-20261230-1,not settled: s05-X127
+science-grade-8,6,key,2026-12-30,fail,yes,docs/reviews/science-grade-8/key-read-u6-20261230-a.md,science-grade-8-u06-20261230-1,not settled: s06-X138
+science-grade-8,5,key,2026-12-30,incomplete,yes,docs/reviews/science-grade-8/key-read-u5-20261230-b.md,science-grade-8-u05-20261230-2,
+science-grade-8,6,key,2026-12-30,pass,yes,docs/reviews/science-grade-8/key-read-u6-20261230-b.md,science-grade-8-u06-20261230-2,
+science-grade-8,5,key,2026-12-30,pass,yes,docs/reviews/science-grade-8/key-read-u5-20261230-c.md,science-grade-8-u05-20261230-3,
+math-grade-6,7,key,2026-12-30,incomplete,yes,docs/reviews/math-grade-6/key-read-u7-20261230-c.md,math-grade-6-u07-20261230-1,
+math-grade-6,7,key,2026-12-30,pass,yes,docs/reviews/math-grade-6/key-read-u7-20261230-b.md,math-grade-6-u07-20261230-2,
+english-language-development-grades-3-to-5,1,key,2026-12-30,fail,yes,docs/reviews/english-language-development-grades-3-to-5/key-read-u1-20261230-a.md,english-language-development-grades-3-to-5-u01-20261230-2,"not settled: s01-X13b, s01-X8"
+english-language-development-grades-3-to-5,1,key,2026-12-30,incomplete,partial,docs/reviews/english-language-development-grades-3-to-5/key-read-u1-20261230-b.md,english-language-development-grades-3-to-5-u01-20261230-1,answer seen before reveal: s01-T3
+english-language-development-grades-3-to-5,1,key,2026-12-30,pass,yes,docs/reviews/english-language-development-grades-3-to-5/key-read-u1-20261230-c.md,english-language-development-grades-3-to-5-u01-20261230-3,

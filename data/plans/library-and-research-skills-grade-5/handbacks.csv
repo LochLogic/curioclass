@@ -69,5 +69,6 @@ from_day,to_day,what,where,minutes,error,note
 23,24,s04-X23,On your own,5,,"Follow one written cue. Revise links, the survey question or the reader route in parallel."
 24,25,s04-X24a s04-X24b,On your own,5,,Act on the written request as the panel and entries are revised.
 25,26,s04-X25,Set-up,2,,Read the private written cue and fix or verify the flagged change before display.
-26,29,s04-E1a s04-E1b s04-E1c s04-E1d s04-E1e s04-E1f s04-E1g,Groups,4,,"Return the revised work, log and team sheet privately in the first station round. Trace one missed step alongside day 27."
-27,29,s04-E2a s04-E2b s04-E3,Groups,4,,Return the paper in the same first round as the performance. Group by first miss across both records. Use three four-minute rounds.
+26,29,s04-E1a s04-E1b s04-E1c s04-E1d s04-E1e s04-E1f s04-E1g,Groups,4,,"Return the revised work, log and team sheet privately in the first station round. Trace one missed step alongside day 27. In a shortened year use the first three-minute visit."
+27,29,s04-E2a s04-E2b s04-E3,Groups,4,,Return the paper in the same first round as the performance. Group by first miss across both records. Use three four-minute rounds. In a shortened year use the first three-minute visit.
+24,25,s04-X23,On your own,2,,"Only where a link or display question is still circled after day 24. Repair it on the Team sheet at the start of the question list, before it is scored."

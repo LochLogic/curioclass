@@ -24,5 +24,5 @@ Job ______ Duty ______ Course ______ First credential ______ Measure and decisio
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • evening access decision
-- [ ] M [ ] N • class and lab hours from the correct year
+- [ ] M [ ] N • total corrected for the repeated lab
 - [ ] M [ ] N • course → training → credential

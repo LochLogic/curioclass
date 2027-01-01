@@ -675,7 +675,7 @@ s13-X141,Repeats one side.,,,J,Record the observed feature once. Keep interrupte
 s13-X142,Keeps directing both turns.,,,G,Record the observed feature once. Keep interrupted turns open.
 s13-X142,Repeats one heel.,,,J,Record the observed feature once. Keep interrupted turns open.
 s13-X143,One rate throughout.,,,B,Record the observed feature once. Keep interrupted turns open.
-s13-X143,No change of height anywhere.,,,C,Record the observed feature once. Keep interrupted turns open.
+s13-X143,Same height through both switches.,,,C,Record the observed feature once. Keep interrupted turns open.
 s13-X144,Rushes at each switch.,,,A,Record the observed feature once. Keep interrupted turns open.
 s13-E1,Rushes at the join.,,,A,Record the observed feature once. Keep interrupted turns open.
 s13-E1,Stays rooted throughout.,,,D,Record the observed feature once. Keep interrupted turns open.
@@ -803,7 +803,7 @@ s15-E1,Crosses a lane edge into the next lane.,,,A,Walk between fresh edges.
 s15-E2,Lands with rigid knees.,,,B,Try a smaller jump with knees bending.
 s15-E2,Walks on without jumping.,,,G,Restore the middle move. Leave landing quality open.
 s15-E3,Steps away on landing.,,,C,Count two together and fade the count.
-s15-E4,The game ended.,,,D,Connect the reach to its effect.
+s15-E4,The bus is coming.,,,D,Connect the reach to its effect.
 s15-E5,Starts entering an occupied mat.,,,F,Stop at the boundary and wait for a reply and space.
 s15-X170,Chooses landing and repeats a rigid landing.,,,B,Try a smaller jump with knees bending.
 s15-P161-1,Repeats the same walk.,,,x,Model the task again and invite a retry.
@@ -1229,7 +1229,7 @@ s22-E238-2,Moves across the tape.,,,J,Locate the dry side and retry farther back
 s22-E238-3,Goes down to the water alone.,,,D,Point to a place well back and name who must stay.
 s22-E238-4,Kicks throughout without resting.,,,L,Settle face up with quiet legs. Show a resting shape again at a new facing.
 s22-E238-5,Keeps both legs still for the kick.,,,L,Alternate small foot movements and recall the leg action alone.
-s22-E238-6,Only to go fast.,,,E,Compare a quiet face-up float with alternating kicks. Indicate which allows rest or steadying breath.
+s22-E238-6,Only to go fast.,,,E,"Compare a quiet face-up float with alternating kicks. Indicate which allows rest, steadying breath or staying up without hard swimming."
 s22-E238-7,Names only the equipment.,,,F,Show the part of the movement that went wrong.
 s22-E238-8,Names only the ball with no helpful step.,,,F,"Show the step that helped with the named difficulty, then try it on a fresh movement."
 s22-E238-9,Says only PE without an event.,,,G,Name or show one particular PE movement before linking it to a reason.
@@ -1243,7 +1243,7 @@ s22-E239-2,Moves across the tape.,,,J,Locate the dry side and retry farther back
 s22-E239-3,Goes down to the water alone.,,,D,Point to a place well back and name who must stay.
 s22-E239-4,Kicks throughout without resting.,,,L,Settle face up with quiet legs. Show a resting shape again at a new facing.
 s22-E239-5,Keeps both legs still for the kick.,,,L,Alternate small foot movements and recall the leg action alone.
-s22-E239-6,Only to go fast.,,,E,Compare a quiet face-up float with alternating kicks. Indicate which allows rest or steadying breath.
+s22-E239-6,Only to go fast.,,,E,"Compare a quiet face-up float with alternating kicks. Indicate which allows rest, steadying breath or staying up without hard swimming."
 s22-E239-7,Names only the equipment.,,,F,Show the part of the movement that went wrong.
 s22-E239-8,Names only the ball with no helpful step.,,,F,"Show the step that helped with the named difficulty, then try it on a fresh movement."
 s22-E239-9,Says only PE without an event.,,,G,Name or show one particular PE movement before linking it to a reason.

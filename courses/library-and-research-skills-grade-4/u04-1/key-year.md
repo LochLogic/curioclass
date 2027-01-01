@@ -30,13 +30,13 @@ Give this cue privately. Point to what helped each toy. Leave out the rest.
 
 Give this cue privately. Replace numbers with labels that tell what belongs together.
 
-**Question 5 • Group 4.** R reports or informs, S entertains or amuses, T sells or urges a purchase. Accept equivalent intended effects, including specific descriptions. For example, “R gives opening hours. S makes us laugh. T sells posters.”
+**Question 5 • Group 4.** R reports or informs, S entertains or amuses, T sells or urges a purchase. Accept equivalent intended effects, including specific descriptions. For example, “R tells how to get there. S makes us laugh. T sells tickets.”
 
 Give this cue privately. Look past the topic to what each writer wants readers to know, feel or do.
 
-**Question 6 • Group 5.** Credit Rin for the original map without claiming it as one’s own. Explain that the drawing or design belongs to Rin. Accept a line distinguishing the copy from its source. For example, “Map by Rin. I only copied what Rin drew.”
+**Question 6 • Group 5.** Credit Rin for the words and Uma for the claps. Do not claim to have made the rhyme. Give a fair reason, such as that they made it up or that performing it is not creating it. Accept a line that also names the performer. A line naming just one maker is nearly. For example, “Words by Rin, claps by Uma. I only performed what they made up.”
 
-Give this cue privately. Distinguish the person who made the design from the person who traced it.
+Give this cue privately. Ask who made each part. Separate making a rhyme from performing it.
 
 **Question 7 • Group 6.** Three different, neutral invitations to share ideas about building the sandcastle. Accept short questions with clear context. Count ideas even without conventional punctuation. For example, “What shape would you make? How would you build the walls? What would you add?”
 

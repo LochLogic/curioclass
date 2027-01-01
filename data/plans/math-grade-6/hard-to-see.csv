@@ -129,3 +129,14 @@ day,idea,kind,note
 128,Splitting a gap again always gives another point.,many tries,Every new gap has room for another rational solution even after the ticks crowd together.
 129,The same comparison can allow a continuous stretch or only separate dots.,picture is enough,Equal signs admit an endpoint but the quantity determines whether points between ticks qualify.
 130,A correct graph can conceal an incorrect reason for the endpoint.,hidden,A correct arrow can accompany a mistaken decision about equality. Check the trials independently.
+131,Each sign describes travel along a different line.,hidden,Trace horizontal and vertical travel separately before reading the pair.
+132,Only the direction across the mirror reverses.,moves,Follow one perpendicular line across the crease. Compare its two distances to the crease.
+133,Changing the origin changes the labels on a fixed map.,moves,Keep the drum fixed and count again from the mat.
+134,Two distances to zero may include the same stretch.,hidden,The portion between zero and the nearer endpoint belongs to both strips.
+135,The final side returns to the starting vertex.,picture is enough,Follow the join from the last listed corner to the first before tracing the boundary.
+136,A turned rectangle may reveal a larger width without giving a new factor pair.,many tries,A turn exchanges the two possible widths. Recording both avoids missing the larger one.
+137,The two tracks may meet before reaching the product.,many tries,Keep the starts aligned and compare each landing before the product.
+138,An equality can hold even when a larger shared factor remains inside.,hidden,Multiplication checks equality. Compare the remaining factors separately to check completeness.
+139,A single misplaced vertex can affect several later lengths.,hidden,Compare the first plotted point with the given pair before judging reasoning from the drawing.
+140,A correct comparison of balances can hide a mistaken comparison of debt sizes.,hidden,Check which row compares positions and which compares distances from zero.
+141,A successful correction can depend on a cue that is absent on a fresh case.,hidden,Close the corrected work before asking for the same decision on a different case.

@@ -27,7 +27,7 @@ Day 8. Kim made the primary log. Bo used it for a secondary account. Ari Bell he
 
 Day 9. Small Seeds, L. Paz, 2021, book. Tall Stems, J. Lee, 2024, book. Gate Count, Luz, 2017, log. Bench View, Teo, 2017, sketch. The model ends the borrowing at “glove.” Cards 1 and 3 work. On 2 enclose “Leaves danced in a circle.” On 4 replace the false witness claim with “Rae got muddy boots.” A needs marks around “Mist hugged the hill.” B credits Rae or the log for the duck landing beside reeds. Lines on Sal and Gil name the maker each time and mark exact words.
 
-Day 10. Tray full, wet edge at noon. Val informs, Lou persuades, Nat sells and Lin entertains. Mark Nat’s roll offer. Enclose “a squeak between each word” and credit Lin or Hiccups for the noisy pencil. File bowls and brushes under Tables, maps and charts under Walls. Leave out the clock. Clay joins Tables and the poster joins Walls, or each fits the child’s own rule. A second sort might use “for making” and “for looking.”
+Day 10. Tray full, wet edge at noon. Val informs, Lou persuades, Nat sells and Lin entertains. Mark Nat’s roll offer. Enclose “a squeak between each word” and credit Lin or Hiccups for the noisy pencil. File bowls and brushes under Tables, maps and charts under Walls. Leave out the clock. Clay joins Tables and the poster joins Walls, or each fits the child’s own rule. One second sort puts bowls, brushes and clay under “for making” and maps, charts and the poster under “for looking.”
 
 Day 11. Accept a log plus either indexed route. Rae records a flooded trail on Thursday. Jun explains slowing and widening, Mina explains rising water. A dam can leave water over nearby ground. Check each chosen title, maker, year and kind. Accept corresponding evidence from the alternate inquiry.
 

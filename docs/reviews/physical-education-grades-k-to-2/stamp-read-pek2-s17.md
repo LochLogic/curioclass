@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Added the hurt, dizzy or breathless steps to the opener and a stop line to the family note in both languages. Looked at the changed pages whole, the word limits and the days that lean on them.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:physical-education-grades-k-to-2:17.1": {"docs/courses/physical-education-grades-k-to-2/u17-1.md": "485fe3d1e631b556", "courses/physical-education-grades-k-to-2/u17-1/baskets.md": "c7831e90dc225d18", "courses/physical-education-grades-k-to-2/u17-1/contrasts.md": "6f9540d050affbfb", "courses/physical-education-grades-k-to-2/u17-1/cues.md": "e8f5d9e0d0d95fc0", "courses/physical-education-grades-k-to-2/u17-1/family.md": "b27834d1659143ba", "courses/physical-education-grades-k-to-2/u17-1/opener.md": "6c02bade22a086b2", "courses/physical-education-grades-k-to-2/u17-1/paths.md": "f2e54d6b9b8efc8b", "courses/physical-education-grades-k-to-2/u17-1/puppets.md": "b854107f15de0549", "courses/physical-education-grades-k-to-2/u17-1/record.md": "a00d3e2847520431", "courses/physical-education-grades-k-to-2/u17-1/reminder.md": "40ea6ba5c5f37283", "courses/physical-education-grades-k-to-2/u17-1/route.md": "c1814bb9b6591bfb", "courses/physical-education-grades-k-to-2/u17-1/signs.md": "1d7c3e950f9cd5b9", "courses/physical-education-grades-k-to-2/u17-1/slips.md": "ed79f330c5e0a6c8", "courses/physical-education-grades-k-to-2/u17-1/talk.md": "ead73b4f63c1386d", "courses/physical-education-grades-k-to-2/u17-1/transfer.md": "a674af9a4d9b53a3"}} -->
