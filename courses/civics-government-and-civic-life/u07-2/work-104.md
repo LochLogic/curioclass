@@ -13,7 +13,7 @@ Both accounts below were checked December 25, 2026. Their publication dates are 
 
 **Since Time Immemorial, unit 1C, lesson 4.** Officials used a trade language that lacked terms needed to explain the land agreement.
 
-**Puyallup Tribe, history.** Communication was difficult. The account raises doubts about whether some marks were forced or forged.
+**Puyallup Tribe, history.** Communication was poor. The Tribe reports a lasting belief that many signature marks were forced or even forged.
 
 **Squaxin Island Tribe, Natural Resources.** Checked December 25, 2026. Publication date not supplied here. The department works with federal, state and county agencies to protect resources.
 
