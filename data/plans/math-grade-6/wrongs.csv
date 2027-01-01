@@ -1912,7 +1912,7 @@ s08-P153-4,Both are 10 centimeters.,,,M,Subtract the two inner marks.
 s08-P153-5,Include 16 on both sides.,,,x,Give each observation at most one place.
 s08-P153-6,The mean must be typical.,,,N,Locate the four close readings.
 s08-P153-7,15 to 25 centimeters.,,,M,Track the two inner markers.
-s08-P153-8,Two extra places.,,,x,Compare the printed count with seven observations.
+s08-P153-8,The printed groups have two more entries than the original seven readings.,,,x,Compare eight printed entries with seven original readings. Then remove the median from both halves.
 s08-P153-9,24 and 40 centimeters.,,,L,Halve each inner sum.
 s08-P153-10,14 centimeters.,,,M,Subtract the quartiles.
 s08-P153-11,20.,,,x,Use one fifth of the whole.

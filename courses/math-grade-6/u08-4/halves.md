@@ -9,11 +9,11 @@ credit: ours
 
 Name _______________________     Date __________
 
-Invented for practice. Strip lengths measured by ruler in centimeters. Seven readings were 10, 12, 14, 16, 18, 20, 22. Check this split.
+Invented for practice. A ruler gave these seven strip lengths in centimeters, 10, 12, 14, 16, 18, 20, 22.
 
 10   12   14   16     /     16   18   20   22
 
-Extra entries ____     Correct halves
+Extra copies compared with the original list ____     Correct halves
 
 ____________________________________________________
 

@@ -7,7 +7,7 @@ credit: ours
 ---
 # The middle of a list and the middle half
 
-Removing matched ends preserves rank. If two values remain, the midpoint gives equal distance to each. For an odd count leave the single median out before splitting. The two half medians locate the edges of the box. Check the original readings for repeats or gaps the box hides.
+In an ordered list, remove one observation from each end until one or two remain. The middle observation or pair stays the same because both sides lose equally. The midpoint of a pair is equally far from both values. For an odd count leave the single median out before splitting. The two half medians locate the edges of the box. Check the original readings for repeats or gaps the box hides.
 
 ## Set out
 
@@ -15,7 +15,7 @@ Pencils, private folders, scrap and grid paper. A folded edge replaces a straigh
 
 ## Feedback
 
-Keep slips and exit displays hidden until students have filed or covered all practice and closed their folders. Cover charts. Collect only the exit slips. Allow ten minutes to sort thirty slips on days 151 to 153. On 154 spot-check measurement fields in class. After class allow 30 minutes in two batches of 15, at 30 seconds per paper including handling. Turn each slip and check scale, five positions, measurement description and defense. Cue and file it with written corrections for any box or unit error, even if another repair takes priority on 157. Read each Band folder page for measurement details, measures, pattern and reasoning. Return both privately after the assessments.
+Keep slips and exit displays hidden until students have filed or covered all practice and closed their folders. Cover charts. Collect only the exit slips. Allow ten minutes to sort thirty slips on days 151 to 153. On 154 spot-check measurement fields in class. After class allow 30 minutes in two batches of 15, at 30 seconds per paper including handling. Turn each slip and check scale, five positions, measurement description and defense. Cue and file it with written corrections for any box or unit error, even if another repair takes priority on 157. Read each Band folder page for measurement details, measures, pattern and reasoning. File it under the slip with feedback visible. Return both privately in day 157 Groups.
 
 Keep starred work and cues in folders. Revisit sorting or midpoint in day 153 Teach, center choice in day 153 synthesis and middle width during day 154 outline work.
 
