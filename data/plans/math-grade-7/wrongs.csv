@@ -370,7 +370,7 @@ s03-P35-8,d = r,,,A,Counts one half.
 s03-P35-9,Both ends touch so it works.,,,x,Ignores the center.
 s03-P36-1,1/9 cm,6/54,1/9,G,Reverses the rate.
 s03-P36-2,Across divided by around.,,,G,Reverses the quotient.
-s03-P36-3,3.7 cm across,F(37;10),3.7,A,Uses one radius.
+s03-P36-3,"3.7 cm across, so the first ratio is 1 and the second is 2.",F(37;10)|37/37|52/26,3.7|1|2,A,Uses one radius for the diameter and gets unequal ratios.
 s03-P36-4,Across goes up the vertical axis.,,,I,Reverses the axes.
 s03-P36-5,Three centimeters around gives 3π centimeters across.,,,I,Exchanges quantities.
 s03-P36-6,Both products are exact values of 7π.,,,x,Confuses an estimate with the exact value.
