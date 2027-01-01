@@ -26,6 +26,3 @@ Eligible adult male citizens could debate and vote directly.
 
 World History Encyclopedia, Athenian Democracy. Original Curio Class summary explaining participation. 2026. Paraphrase only.
 
-**Together.** Made up. A. A council member writes and a nonmember offers to present. B. A nonmember writes and a council member offers. Which offer works at Greene? What does the other draft need? Circle A or B. Explain in your notebook.
-
-**Alone.** Invented obstacles. Erie hears a park request that never reaches an agenda. At Greene a nonmember’s draft finds no sponsor. In Athens only a noncitizen resident backs a proposal. For each, where does it stall, who could advance it and why? Trace voice, discussion and final authority. Use separate numbered paper.

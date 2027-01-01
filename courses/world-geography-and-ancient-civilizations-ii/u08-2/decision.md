@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 8.2
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Keep a second copy and record dated replies. Use the reverse for reasons.
+teacher_note: On the class copy keep the shared prediction and conditions through day 120. Date replies. Use the reverse for reasons.
 ---
 # Class Decision Record
 
@@ -26,7 +26,9 @@ Defend the choice with a dated observation, capable audience, feasible trial and
 
 Evidence ______ audience ______ action tomorrow ______
 
-Classroom alternative ______ prediction ______ test ______ uncertainty ______
+Classroom alternative ______ prediction (class on duplicate, yours on your page) ______
+
+Test and conditions ______ uncertainty ______
 
 ## 94 · Date ______ actual step ______
 
