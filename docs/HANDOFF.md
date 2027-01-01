@@ -1,52 +1,48 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2026-12-31 (late afternoon, work paused). A
+Where the work stands and what to do next, as of 2027-01-01 (morning, the core push closed). A
 new session starts at "How to start" below. The reasons behind decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so. The page this one replaced is
-[reviews/handoff-history-2026-12-30.md](reviews/handoff-history-2026-12-30.md); nothing in it is current.
+[reviews/handoff-history-2026-12-31.md](reviews/handoff-history-2026-12-31.md); nothing in it is current.
 
 Where every kind of file lives and who writes it: [../data/homes.csv](../data/homes.csv) (`scripts/homes.py kind <path>`).
 How to make a change that reaches past one day: [CHANGES.md](CHANGES.md). How to close out a long stretch of work and
 bring this page up to date: [RESET-CHECKLIST.md](RESET-CHECKLIST.md).
 
-## Restart here (2026-12-31)
+## Restart here (2027-01-01)
 
-**The writing lanes are paused until the Codex reset, 2026-12-31 at 18:00 MST (17:00 Pacific; Lemay).** A new session runs the
-push; its step by step is [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/lead-tools/RUN-CARD.md). Nothing
-starts by itself: every lane has a STOP file, its work is committed, and it already holds the lead's signed copies.
-When the pool is back: `bash /s/CurioClass/_scratch/lane-restart.sh <lane>...`, **core subjects only** (math, ELA,
-science, social studies) for the whole run (Lemay, 2026-12-31). The other subjects' lanes stay stopped.
+**The core push is over and the writing lanes are stopped.** Codex used its whole weekly pool; it refills on 2027-01-07 at about
+18:11 MST. Every lane has a STOP file, its work is committed, and it holds the lead's signed copies. Nothing starts by
+itself. What the push did, what it cost and every section that waits: [reviews/push-result-2027-01-01.md](reviews/push-result-2027-01-01.md).
+When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/lead-tools/RUN-CARD.md) has the steps. Core subjects only
+(Lemay, 2026-12-31), until Lemay opens something else.
 
-**Every finished course passed its final check on 2026-12-30.** Science 8, Health K to 2, PE K to 2, computer science 2 and 3, career 9 to 12, and
-library 3 and 4 had failed on 2026-12-25; each was repaired and passed two new readers. Library 2 passed its first one.
-SEL 3 to 5 plans 1.1 to 2.1 are signed. SEL 3 to 5 plan 2.2 needs the same rebuild as 2.1 before any lessons.
-All of it is published (2026-12-31, 07:37).
+**Written so far:** 6,522 of 17,047 lessons (38 percent); 5,090 of them in the four core subjects. 44 courses are fully
+written and read by lesson; Grade 6 math and Biology joined them in this push. Live counts are on curioclass.org/ops, not here.
 
-**Written so far:** 6,384 of 17,047 lessons (37 percent); 4,952 of them in the four core subjects. 42 courses are fully
-written and read by lesson. Live counts are on
-curioclass.org/ops, not here.
-
-| Part written | Lessons | Next |
+| Part written | Published | Next |
 |---|---|---|
 | ELD K to 2 | 400 of 480 | days 401 and 403, then units 18 to 20 |
 | SEL K to 2 | 147 of 192 | sections 15.1 to 15.3, written on lane/sel and in repair |
-| Biology | 139 of 160 | day 139 (the unit 9 check), then unit 10 |
-| World History I | 133 of 160 | the unwritten days 126, 128, 134 and 136, then reads of sections 9.1 to 9.3 whole |
-| Math 6 | 141 of 160 | days 142 and 143 (the unit 7 check), then unit 8; unit 7 opens math 7 section 2.4 and math 8 |
-| US History I | 121 of 160 | day 108, then unit 8 |
-| Civics | 95 of 160 | days 96 and 97 (the unit 6 check), then unit 7 |
-| World Geography II | 85 of 160 | day 85 (the unit 7 check), then unit 8 |
-| ELA 7 | 81 of 160 | days 82 and 83 (section 3.6 and the unit 3 check), then unit 4 |
-| World History II | 67 of 160 | section 5.4 (day 68 on) |
-| Chemistry | 31 of 160 | unit 3 |
-| Math 7, PE 3 to 5, library 5 | 25 of 160, 22 of 240, 27 of 30 | 2.4 (its gate is open since 2026-12-30: after the lane restarts, run `codex_lane.py done math math-grade-7:023b:gate` there); 2.1 second look; days 28 to 30 |
+| US History I | 139 of 160 | section 9.1 (days 140 to 143) goes through its checks; day 146 waits on one browser check |
+| World History I | 137 of 160 | days 145, 149, 150 and 154, then sections 10.4 to 10.6 |
+| Civics | 99 of 160 | section 7.6, then the unit 7 key read |
+| World Geography II | 101 of 160 | unit 9; its data is in, day 101 is the first to write |
+| ELA 7 | 86 of 160 | section 4.5, then the unit 4 key read |
+| World History II | 72 of 160 | section 6.1, then the unit 6 key read |
+| Chemistry | 56 of 160 | unit 5; days 57 and 58 hand back c1-X56 and the readiness answers |
+| Math 7 | 46 of 160 | sections 4.2 and 4.3, then the rest of unit 4 |
+| PE 3 to 5, library 5 | 22 of 240, 27 of 30 | 2.1 second look; days 28 to 30 |
 | ELD 3 to 5 | 21 days | section 1.1 is written; day 22 opens unit 2 and hands back X21 |
 | Computer science 4, health 3 to 5 | 18 of 32, 4 of 90 | section 4.1; section 2.1 |
 | Algebra II, ELA 11 | 5 each | probe sections only; they wait for earlier courses |
 
-**Answer keys:** of the written units nearly all have a passed blind read and none has failed; the rest are still being
-written or read, changed since their read, or in the grade 4 math pilot. `python -X utf8 scripts/keyread.py count` gives the live list, course check questions included.
+**Read and still unpublished:** lessons whose unit is not whole yet stay on their lane and read branches. Main never takes a lane page
+before its final read, and a unit goes in only when its blind key read passes.
+
+**Answer keys:** every published core unit has a passed blind read. `python -X utf8 scripts/keyread.py count` gives the live list, course
+check questions included. `keyread.py status` does not list a course's check questions (unit C); ask for them by name.
 
 **Whole-plan reads (one cold read of a finished course's plans):** PE K to 2, library 4, career 9 to 12 and computer
 science 2 and 3 passed on 2026-12-29. The other finished courses have
@@ -58,9 +54,6 @@ one. ELA 8 also waits for ELA 7 unit 1's ledger rows to be confirmed lesson by l
 
 **Still closed until Lemay's word:** tool building (needs an approved design), public course release, anything sent or
 spent, account settings.
-
-**When the push ends:** make the reading-load check of later.csv L302; close out with
-[RESET-CHECKLIST.md](RESET-CHECKLIST.md).
 
 ## How the work runs now
 
@@ -76,6 +69,8 @@ spent, account settings.
   coming back go into [pipeline/kit/lessons.txt](pipeline/kit/lessons.txt), which every lane reads. If fewer than half of
   a lane's first four sections pass the final read, that lane stops until its instructions are mended.
 - **Lanes do not read course check days**, so the lead gives each of those its first read.
+- **History, people and ELA sections also get a sensitivity read** by a fresh agent beside the final read; its fixes go in before the
+  section is signed.
 - **Marking** (Lemay, 2026-12-28): keep the student work; teachers mark only the key questions closely, sort or
   spot-check the rest, spread it over named days, and the page prints honest minutes. End-of-unit questions are marked in
   full. Older heavy days: later.csv L317.
@@ -111,10 +106,11 @@ spent, account settings.
 
 ## Next steps, in order
 
-1. **The core run:** the core courses in the table above, lowest grade first where there is a choice. What unwritten days must
-   hand back, and the points final readers left: [reviews/owed-notes-2026-12-31.md](reviews/owed-notes-2026-12-31.md).
-2. **At the end of the push:** the closeout above, then one result page: lessons written, faults per lesson, what the
-   push cost.
+1. **The next core run** (from 2027-01-07): finish the waiting sections in
+   [reviews/push-result-2027-01-01.md](reviews/push-result-2027-01-01.md) first, then the table above. What unwritten days must hand back,
+   and the points final readers left: [reviews/owed-notes-2026-12-31.md](reviews/owed-notes-2026-12-31.md).
+2. **Before it starts:** choose one change that lowers serious faults at the final read. The last push had 1.44 a lesson against a
+   goal of 1.0.
 3. **Finish the nearly finished side courses** (after the core run, on Lemay's word): SEL and ELD K to 2, library 5, then their
    whole-plan reads and course finishes (COURSE-RUN.md, stage 7).
 4. **Up through the grades,** lowest first: math 6 and 7, ELA 7, then the high school courses as their gates open.
@@ -169,7 +165,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
 | docs/ADOPTION-BAR.md, ADOPTION-BAR-SUBJECTS.md | The adoption bar and each subject's standing against it |
 | docs/RUBRIC-*.md | The rubrics the reads score against |
 | docs/GLOSSARY.md | Our words for our things |
-| docs/agents/decisions/BASELINE.md, DESK-ANSWERS.md | Cory's standing calls; the append-only decision log |
+| docs/agents/decisions/BASELINE.md, DESK-ANSWERS.md | Lemay's standing calls; the append-only decision log |
 | docs/COURSES-STATUS.md | Generated course status (course_status.py); never edit by hand |
 | docs/BUILD-BOARD.md | Generated board of the retired tool waves (board.py): a record until tool work resumes |
 | docs/SITE.md, docs/SITE-DESIGN.md | How today's site is built; where the site design is going |
@@ -189,7 +185,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
 
 ## Standing facts
 
-- **Work kept off main on purpose:** `hold/eld-3-to-5-uncut-2026-12-22` (later.csv L267), `hold/ela-uncut-2026-12-21` and
+- **Work kept off main on purpose:** `hold/eld-3-to-5-uncut-2026-12-22` (the old draft; the rewrite is on main), `hold/ela-uncut-2026-12-21` and
   `hold/math-uncut-2026-12-21` (L223), and `lane/statistics` (days 1 to 17, a one-time size test, L319).
 - **A subject held out of a combined pull request** is restored from the lead's own copy after main is merged back, or its
   signed work is lost. Main reaches the lanes only through the lead branch.
@@ -206,9 +202,9 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
   teacher, and the source search, the bar drafts and the standards check rest on agent reports.
 - Codex runs by script, with no clicks: the read runner night_reads.py (docs/pipeline/shared/curriculum/codex-night/), the lanes
   (codex_lane.py). Usage runs out at times; every runner stops softly and resumes where it left off.
-- Questions for Cory go on the Review Desk (address in docs/agents/RUNBOOK.md) as question cards with a pick, and
-  are said in chat too. A card's status goes from `question` to `answered`; Cory answers in a comment. Sara's
-  session cannot open the Desk, so the main session places her cards. Cory wants pushback and welcomes questions
+- Questions for Lemay go on the Review Desk (address in docs/agents/RUNBOOK.md) as question cards with a pick, and
+  are said in chat too. A card's status goes from `question` to `answered`; Lemay answers in a comment. A session
+  on the other account cannot open the Desk, so the main session places its cards. Lemay wants pushback and welcomes questions
   about earlier decisions.
 - After changes, refresh the Desk: `python -X utf8 scripts/course_status.py <out.json>` (doc `stats/courses`) and
   `python -X utf8 scripts/plan_flow.py <out.json>` (docs `stats/plan-c0`, `plan-c1`, ... from <out.json>.parts/, sent together in one ArtifactData batch; the Desk joins them, so the plan has no size cap; node states in data/plans/flow-status.csv).
@@ -217,7 +213,7 @@ PRODUCTION-PATH and the pre-lane pipeline notes; BUILD-BOARD and PRODUCTION-PATH
   with `files: {"snap.json": "<that folder>/snap.json"}`. Viewers who are not signed in see only this copy (no
   comments, no live updates), so skipping it leaves the shared link showing old data.
   When a review step closes, add its result to data/plans/flow-results.csv (node, then two or three sentences:
-  findings per reader, main fixes, what went to Cory).
+  findings per reader, main fixes, what went to Lemay).
 - Parked work gets a row in data/plans/later.csv; mark a row done rather than deleting it, and act on any row whose
   trigger has passed.
 - Stale notes are expected often. A note that waits on other work starts `Pending(<file>, <file>#<text> or <plan

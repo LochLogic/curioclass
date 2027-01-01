@@ -3198,3 +3198,8 @@ Lemay: "please make any improvements needed for what didnt go so well."
   standard of the assessment started. It now counts the standards of the items that score the work, and every standard when
   the items do not settle it. Lemay approved this for biology day 139, on the condition that real early cases still stop. Over
   69 courses, 10 stops went, and the lead judged each of them false. The approval covers this one check.
+
+## 2026-12-31: Two passages of the 1936 League appeal are printed (Lemay: "mark it approved to go in with our CC BY")
+
+- World History II day 71 prints two short passages in Amharic, French and our English. The speech keeps its own credit and the
+  sheet says it is not CC BY; the rest of the sheet is ours.
