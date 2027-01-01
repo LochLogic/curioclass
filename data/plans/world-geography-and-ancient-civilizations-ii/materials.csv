@@ -1,7 +1,7 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 78 79 80 81 82 83 84,folder,student,Provide blank paper too.,no
-ruler,1,1 2 10 11 26 27 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 78 79 80 81 82 83 84,folder,student,Or mark a strip from the scale.,no
-notebook,1,1 2 3 4 5 6 7 8 9 11 67 68 69 70 71 72 73 74 75 77 78 79 80 81 82 83 84,folder,student,Put away before check.,no
+pencil,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 78 79 80 81 82 83 84 85,folder,student,Provide blank paper too.,no
+ruler,1,1 2 10 11 26 27 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 78 79 80 81 82 83 84 85,folder,student,Or mark a strip from the scale.,no
+notebook,1,1 2 3 4 5 6 7 8 9 11 67 68 69 70 71 72 73 74 75 77 78 79 80 81 82 83 84 87 88 89 90 91 92 93 94 95 96 97 98 100 120,folder,student,Put away before check.,no
 question board,1,1 3 4 5 8 9 12 14 16 17,wall,room,Keep supporting questions visible during practice.,no
 record sheet,1,1 2 3 4 5 6 7 8 9 10 11,teacher folder,room,Use private notes and a single component scale.,no
 family note,1,1 12 26 38,home,student,English and Spanish.,no
@@ -24,7 +24,7 @@ sources-8.md,8,8 9,folder,student,One-sided source sheet. Keep for listed days.,
 evidence-8.md,8,8,folder,student,Cover until exit. Pair with half slip.,no
 sources-9.md,9,9,folder,student,One-sided source sheet. Keep for listed days.,no
 evidence-9.md,9,9 10,folder,student,Print Room inventory on the reverse of the day 9 half slip (s01-X9). Cover until the exit. Return privately on day 10. Keep in the folder as returned work for day 11.,no
-half slip,1,1 2 3 4 5 6 7 8 9 10 26 27 28 29 30 31 32 33 34 35 37 38 39 40 41 42 43 44 45 46 47 48 49 51,teacher folder,student,Fresh copies on exit days. Return privately. On day 10 return the marked day 9 slip (s01-X9) and keep it as returned work for day 11.,no
+half slip,1,1 2 3 4 5 6 7 8 9 10 26 27 28 29 30 31 32 33 34 35 37 38 39 40 41 42 43 44 45 46 47 48 49 51 87 88 89 90 91 92 93 94 95 96 97 98 120,teacher folder,student,Fresh copies on exit days. Return privately. On day 10 return the marked day 9 slip (s01-X9) and keep it as returned work for day 11.,no
 packet.md,10,10 11,teacher folder,student,"Folded assessment evidence. Collect, then return privately.",no
 response sheet,10,10 11,teacher folder,student,Numbered check and room for grid responses.,no
 key-map.md,10,10 11,teacher folder,room,Defer if work is owed.,no
@@ -199,7 +199,7 @@ Late Oceania slip 71,73,73,numbered folder,student,"Makeup written on 72, privat
 Late Oceania slip 72,74,74,numbered folder,student,"Makeup written on 73, private return only. Use the retained section 6.2 opener.",no
 Oceania section 6.2 opener,73,73 74,private file,room,Retain earlier copy with the record and covered board.,no
 Europe map supplies,78,78 79 80 81 82 83 84 85 86,numbered folder,student,"Ruler, pencils, scrap strips, blank paper, notebook, standing folder and show board or held paper.",no
-Europe question board,78,78 79 80 81 82 83 84,teacher file,room,"Openers, family copies, private record and covered repair prompts. Retain record through 86. Include a marker and the private teacher answer key for each teaching day.",no
+Europe question board,78,78 79 80 81 82 83 84,teacher file,room,"Openers, family copies, private record and covered repair prompts. On 85 and 86 keep the section 7.2 opener, private record and assessment key at the desk. Include a marker and the private teacher answer key for each teaching day.",no
 Clock kit,82,82 83 84 85,numbered folder,student,"Paper cylinder, Sun marker, clock and date strips. Retain blank faces only for 85.",no
 Workshop 78,78,78 79 80 81,numbered folder,student,"work-78.md, duplex practice.",no
 Europe slip 78,78,78 79,numbered folder,student,case-78.md on reverse. Exit on face only.,no
@@ -215,8 +215,50 @@ Workshop 83,83,83 84,numbered folder,student,"work-83.md, duplex practice.",no
 Europe slip 83,83,83 84,numbered folder,student,case-83.md on reverse. Exit on face only.,no
 Workshop 84,84,84,numbered folder,student,"work-84.md, duplex practice.",no
 Europe slip 84,84,84 85,numbered folder,student,case-84.md on reverse. Exit on face only.,no
-Europe assessment,85,85 86,numbered folder,student,"Two large duplex sheets, atlas.md and documents.md with student questions. Collect and return both.",no
-Folded transfer,86,86,numbered folder,student,"Fresh evidence and one inward question from Port questions. Numbered revision page outside. Post Start through Retry, Practice maps and covered opener tables and checks. Keep the covered day 83 retry and its separate check inside the numbered assessment folder, away from transfer.",no
+Europe assessment,85,85 86,numbered folder,student,"Two large duplex sheets with P, Q, R and T. Before class use a stack cutter to separate the 4a2 response slip and S card. Collect all numbered 4a2 slips before issuing S. Collect both sheets and S. Return them with the marked slips.",no
+Folded transfer,86,86,numbered folder,student,"Fresh evidence with one assigned slip from Port questions inside. Numbered revision page outside. Post Start through Retry, Practice maps and covered opener tables. Assign the day 83 row privately by folder number. Reuse separate covered prompt and check displays in class and at home.",no
 family note,78,78,home,student,Send Maps and clocks in both languages through the usual family channel.,no
 half slips,78,78 79 80 81 82 83 84,numbered folder,student,"Each day use the matching Europe slip, with one prompt and its reverse case. Collect and return by row.",no
-Response recorder,82,82 83 84 86,teacher file,student,For independent oral responses as needed. Set out a ready offline recorder with headset per user. Keep clips private by folder number. Paper dictation also available.,no
+Response recorder,82,82 83 84 85 86,teacher file,student,For independent oral responses as needed. Set out a ready offline recorder with headset per user. Keep clips private by folder number. Paper dictation also available.,no
+Unit 8 paper and pencils,87,87 88 89 90 91 92 93 94 95 96 97 98 99 100 120,Unit 8 folder,student,"Notebook, writing tools, large or raised copies as needed. On day 120 include one blank voting scrap per student.",no
+Question board,87,87 88 89 90 91 92 93 94 95 96 97 98 120,Unit 8 folder,room,"Keep student suggestions anonymous. Includes marker and covers, and on day 120 the four posted lines of the class record.",no
+Unit 8 folder,87,87 88 89 90 91 92 93 94 95 96 97 98 99 100 120,Unit 8 folder,student,File slips privately and keep originals through the return.,no
+Private recorder,87,87 88 89 90 91 92 93 94 95 96 97 98 99 100 120,Unit 8 folder,student,Optional independent recording or neutral scribe.,no
+Class Decision Record,92,92 93 94 95 100 120,Unit 8 folder,student,"Keep the dated original and a nameless duplicate, including replies. Collect the day 93 choice and day 94 observation entries as practice with their exits. Return privately on days 94 and 95 respectively. On 93 enter the chosen step, conditions and shared prediction on the duplicate for 94 and 120. Keep individual predictions separate. On 100 reopen the private 94 observation for J or T or the 93 choice for V. Keep the original and anonymous duplicate for 120.",no
+Family note,87,87,Unit 8 folder,student,English and Spanish.,no
+Unit 8 record,87,87 92 98 99 100 120,Unit 8 folder,student,Separate dated observations from assessment ratings.,no
+Assessment packet,99,99 100,Unit 8 folder,student,Two large duplex sheets. Seal P through U until 99.,no
+Folded routes,100,100,Unit 8 folder,student,"Fold assigned upper practice separately. Cut, number and seal the matching lower transfer. Stage by row during the three writing minutes of Groups round three. Open at the exit signal. Cut four copies of the letter key by route and fold each section for pairs to check in the last minute of round three.",no
+Case 87,87,87 88,Unit 8 folder,student,"Print behind the matching half slip. Retain an unused backed slip for anyone owing the exit, before feedback.",no
+Work 87,87,87 88 89 98,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
+Case 88,88,88 89,Unit 8 folder,student,"Print behind the matching half slip. Retain an unused backed slip for anyone owing the exit, before feedback.",no
+Work 88,88,88 89,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
+Case 89,89,89 90,Unit 8 folder,student,"Print behind the matching half slip. Retain an unused backed slip for anyone owing the exit, before feedback.",no
+Work 89,89,89 90 92 98,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
+Case 90,90,90 91,Unit 8 folder,student,"Print behind the matching half slip. Retain an unused backed slip for anyone owing the exit, before feedback.",no
+Work 90,90,90 91 98,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
+Case 91,91,91,Unit 8 folder,student,Print Road office behind the matching half slip. Save unused backed slips for makeups. Include the marked or blank slip in Day 91 practice and slips for day 92.,no
+Work 91,91,91,Unit 8 folder,student,Keep reading panels separate from completed responses. Include this sheet in Day 91 practice and slips for day 92.,no
+Case 92,92,92 93 94,Unit 8 folder,student,Print behind the matching half slip. Reserve an unused backed slip for each missing response. Return the marked slip privately with the practice on the next teaching day. Use Route rules alone for makeups. Return completed makeups privately on day 94.,no
+Work 92,92,92 93 120,Unit 8 folder,student,"Collect with Case 92 and return privately on day 93. Keep reading panels separate from completed responses. Save the Greene comparison for day 120. Without a printer, retrieve one clean set of three credited panels per student before day 92. Allow 15 minutes to handwrite and three to verify each missing set, nine extra hours for 30. Annotate in notebooks. Retain panels in the unit folder through 120 for reuse.",no
+Case 93,93,93 94 95,Unit 8 folder,student,Print behind the matching half slip. Reserve an unused backed slip for each missing response. Return the marked slip privately with the practice on the next teaching day. Use An inspection alone for makeups. Return completed makeups privately on day 95.,no
+Case 94,94,94 95 96,Unit 8 folder,student,Print behind the matching half slip. Reserve an unused backed slip for each missing response. Return the marked slip privately with the practice on the next teaching day. Use Courtyard shade alone for makeups. Return completed makeups privately on day 96.,no
+Case 95,95,95 96,Unit 8 folder,student,Print behind the matching half slip.,no
+Work 95,95,95 96 98,Unit 8 folder,student,Keep reading panels separate from completed responses. Copy the reading twice per student on 95. File the second clean for 98.,no
+Case 96,96,96 97,Unit 8 folder,student,Print behind the matching half slip.,no
+Work 96,96,96 97 98,Unit 8 folder,student,Keep reading panels separate from completed responses. Copy the reading twice per student on 96. File the second clean for 98.,no
+Case 97,97,97 98,Unit 8 folder,student,Print behind the matching half slip.,no
+Work 97,97,97 98,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
+Case 98,98,98 99 100,Unit 8 folder,student,Print behind the matching half slip. Reopen One workshop privately with its held cue in the separate day 100 correction.,no
+Work 98,98,98 99,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
+Case 120,120,120 121,Unit 8 folder,student,Crossing log behind the half slip. File marked slips by folder number for private return on 121. Save one unused backed slip for each absent student. Without copies see the section 8.4 opener.,no
+Work 120,120,120,Unit 8 folder,student,"Return to the record, printed on the back of the student page. Holds the Greene and Athens summaries and the made-up Desk signs record. Stays in the folder after 120 in place of the day 120 line on the Unit 8 record.",no
+Day 91 practice and slips,91,91 92,Numbered Unit 8 folder,student,"Collect Work 91 (Who changed the meeting day?, work-91.md) and the exit backed with Case 91 (Road office, case-91.md). Return both privately on day 92. If the exit is missing, give only the unused backed slip from atop the closed folder. Allow five silent minutes alone before releasing feedback.",no
+Earlier water-action record,92,92,Unit 8 folder,class,Retrieve the grade 6 record if available. Show only the issue before recall. Otherwise use the invented bin labels.,no
+Case 90 late return,92,92,Numbered Unit 8 folder,student,File the completed One strip makeup privately on 92 after the ordinary Case 90 return on 91.,no
+Case 91 return,92,92 93,Numbered Unit 8 folder,student,On 92 give back marked Road office with practice or supply just the unused backed slip for a makeup. On 93 privately return the completed makeup only.,no
+Day 91 practice and slips late return,93,93,Numbered Unit 8 folder,student,The ordinary bundle returns on 92. File only the completed Case 91 makeup privately on 93.,no
+Private repair 92,92,92,Numbered Unit 8 folder,student,"Officers and ballots (repair-92.md). One reusable folded sheet per student. Stock before 92, three minutes to copy and six to fold and file per set of thirty. Without printing allow twenty minutes per copy to write and verify before folding. Keep checks behind a separate fold under an opaque flap until minute five.",no
+Private repair 93,93,93,Numbered Unit 8 folder,student,"Trays and titles (repair-93.md). One reusable folded sheet per student. Stock before 92, three minutes to copy and six to fold and file per set of thirty. Without printing allow twenty minutes per copy to write and verify before folding. Keep checks behind a separate fold under an opaque flap until minute five.",no
+Private repair 94,94,94,Numbered Unit 8 folder,student,"Two sets of signs (repair-94.md). One reusable folded sheet per student. Stock before 92, three minutes to copy and six to fold and file per set of thirty. Without printing allow twenty minutes per copy to write and verify before folding. Keep checks behind a separate fold under an opaque flap until minute five.",no
+One new try letter key,100,100,teacher file,room,Teacher only. Use the assigned letter for Groups and the separate held M or Q row before the lesson. Keep off student copies.,no

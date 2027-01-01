@@ -2,28 +2,28 @@
 piece: opener
 course: world-geography-and-ancient-civilizations-ii
 unit: 7.2
-version: draft 5, not yet taught
+version: draft 6, not yet taught
 credit: Curio Class
 ---
 # Who chooses a starting line?
 
-Read directions aloud neutrally, including exits. Identify invented models and cases. No personal histories or national spokespeople. Offer raised lines, enlargement, neutral reading and the day’s recording or dictation route. Fifteen pairs speak simultaneously for a minute each way or exchange notes. Log maker, date, audience and purpose. Curio Class made these 2026 models for students. Post supporting questions with answer days.
+Read directions and exits neutrally aloud. Identify made-up cases. No personal histories or national spokespeople. Offer raised lines, enlargement, recording or dictation. Fifteen simultaneous pairs exchange notes or speak one minute each way. Log maker, date, audience and purpose. Curio Class models for students, 2026. Post questions with answer days.
 
-Stack slips by row, question front, case back. On days 82–84 return privately and contrast one error in five minutes. Above one third missing (nearly plus not yet), retry in Teach’s first five minutes. Otherwise meet during the first five minutes of On your own while peers annotate. Use written contrasts for other misses.
+Stack slips by row, question front, case back. On 82–84 return privately and contrast one error in five minutes. Above one third missing (nearly plus not yet), retry in Teach’s first five minutes. Otherwise meet in On your own’s first five while peers annotate. Write other contrasts.
 
-Owed slips take five opening minutes behind folders. Hide feedback through retrieval. During silent retries, these writers annotate workshops facing away, retries and checks screened. Cover the board before they rejoin. Give a private contrast, unseen retry and check in the first five On your own minutes. Keep thirteen alone. Recheck persistent errors during annotation or Groups. Supervise owed day 84 slips separately before assessment directions for five minutes.
+Owed slips get five opening minutes behind folders. Hide feedback. Screen retries and checks while these writers annotate facing away. Cover boards before reentry. Give a private contrast, fresh retry and check in On your own’s first five. Preserve thirteen alone. Recheck persistent errors during annotation or Groups. Supervise owed 84 separately for five minutes before directions.
 
-Mark in desk order. Sort complete reasoning, one gap and missing methods into has it, nearly and not yet. Include a private cue. Allow 40 seconds per slip on 82 (20 minutes), 30 on 83 and 84 (15 minutes each). Spot-check practice.
+Mark by desk with private cues. Sort complete reasoning, one gap and missing methods into has it, nearly and not yet. Allow 40 seconds each on 82 (20 minutes), 30 on 83–84 (15 each). Spot-check practice.
 
 Repair maps before rolling the strip. Compare Evans’s possible observatories with French map use. Whose interests does each record? Save Sampson’s testimony for the exit. A map proves neither rank nor consent. Separate sky observations, retained time and law. Remove examples on 84.
 
-Reserve 50 minutes each for 85 and 86. In Share file day 84 slips face down, issue both large duplex sheets and read directions in five minutes. Allow 45 alone with blank clocks, recorded answers and free access to both sheets. Put responses beside P, Q, R, S and T. Mark 55 decisions at 15 seconds each plus 255 seconds for reasons and cues including omission probes. Reserve nine one-hour evenings (540 minutes for thirty). Give absentees the same supervised sitting and extra marking time before releasing feedback.
+Reserve 50 minutes each for 85–86. Supply offline recorders and headsets per user. Cut 4a2 from S. Issue sheets with 4a2. Writers answer it first in T. Lift finished slips as you walk. Take the rest before releasing S. Reserve nine evening hours for marking. Supervise and mark identical makeups before feedback.
 
-On 86 probe before grouping. Allow 30 seconds for directions and 30 to reset after contrast. For contrast, correction and retry give 60 seconds each way and 160 writing including 30 checking. Keep held day 84 errors on their matched depot row throughout. Recheck day 83 in Groups unless both persist. Then open the folder retry for 90 seconds and its separate check for 30 before five minutes of assessment revision. Otherwise revise for seven. Test alone for eight then five. Use s for modern time, t for agreed zero, u for rank, p if secure. Close exits after five minutes alone. During five minutes of marking, record revisions, retry by letter and check. Keep scores separate.
+Return 4a2 and S inside both sheets on 86. Probe before grouping. Recheck 83 in Groups or, if also holding 84, by folder before revision. Display revision rows. Keep transfer scores separate.
 
 ## Return choices for days 83 and 84
 
-Separate first attempts, retries and checks. Screen makeup writers. For widespread misses give two minutes per retry case including a written comparison, then one to check both silently.
+Separate attempts, retries and checks. For widespread misses allow two minutes per retry including written comparison, one to check both silently.
 
 Day and focus | Contrast and retry | Changed case | Covered checks
 ---|---|---|---
@@ -44,9 +44,13 @@ Day and focus | Contrast and retry | Changed case | Covered checks
 
 ## Groups on day 86
 
-Contrast then correct. Hide retries until round three. Reveal only completed checks.
+Follow day 86’s rounds for one row (depot for 84). Keep map one for town facts. Reveal panels at retry. Cover later clues and checks.
 
-Use Practice maps. Keep map one for town facts. Reveal the new key, rotated map, channel and grid only for the retry.
+For overlap use day 86’s written sequences. Lead widespread rows together, assessment first. With two rows verify each for two minutes, compare for one.
+
+For four rows split the third sequence. Lead two assessment rows five minutes each, then G and M 150 seconds each (15 switch, 30 contrast, 30 correct, 60 fresh retry, 15 check). Uncover each retry and check separately. Others work their own row the same way (Claims if secure), then try the displayed row. Stop slurs immediately. Check privately with anyone hurt.
+
+At home split five minutes equally. Give 20 seconds each for contrast, correction and check. Retry in the balance before checking. For Q substitute passes for the pump.
 
 Route | Case and retry | Check
 ---|---|---
@@ -61,6 +65,7 @@ W | [[s07-P86-19]] | Track to spring. Noncapital town east of capital. Accept ac
 X | [[s07-P86-20]] | Match meadow to hay, then meadow to beans.
 C | [[s07-P86-21]] | Water can support crops, food and jobs. Failure may reduce supply. Other water sources could help.
 J | [[s07-P86-22]] | Equal totals each time. First arrangement more concentrated both times.
+Q | [[s07-P86-76]] | Via North Pass, then South. Extra time or fuel.
 Behind (error G) | [[s07-P86-58]] | Count back to 13:48, then 10:05.
 Midnight (error M) | [[s07-P86-23]] | Advance through midnight to Tuesday 01:25, then Friday 00:35.
 P | [[s07-P86-24]] | Earlier noon east. Here noon is two hours later, 30° west.
@@ -76,9 +81,9 @@ K | [[s07-P86-33]] | Governments choose civil rules in both cases.
 H | [[s07-P86-34]] | Both choices coordinate labels. Neither ranks cultures.
 N | [[s07-P86-35]] | Runners want longer hours. Refusal shows a decision, neither shows public consensus.
 
-## Folder retry for two misses
+## Folder retry display for two misses
 
-Separate the two columns. Cover each independently.
+Assign privately by folder number. Uncover prompts 90 seconds, checks 30, including at home. Re-cover.
 
 Prompt | Check
 ---|---
@@ -91,19 +96,21 @@ Midnight • [[s07-P86-71]] | Thursday 23:10. Back across midnight.
 
 ## Independent checks and second tests
 
-First clock display • Monday 23 → gap → Tuesday 01. Or south up, north ↓, Alder left and Birch right on one parallel. Log claims Birch first.
+Clock • Monday 23 → gap → Tuesday 01. Or north ↓, Alder left, Birch right on one parallel. Log claims Birch first.
 
-Show test two after eight minutes. Hide its checks until writing ends.
+After eight minutes reveal test two. Use strip backs. Hide checks.
 
 Route | First test continuation | First check | Second test | Check
 ---|---|---|---|---
 Maps | Turn canal 1 | Northeast out, southwest back both ways. | [[s07-P86-54]] | Northwest out, southeast back. Compass turns too.
 Settlement | [[s07-P86-65]] | Heating costs can exceed sales. Lost buyer threatens earnings. | [[s07-P86-55]] | Free heat leaves demand uncertain.
 Hours | [[s07-P86-62]] | Tuesday 00 starts Tuesday. Wednesday 23 precedes midnight. | [[s07-P86-56]] | Monday 00 starts Monday.
-Noon | [[s07-P86-63]] | Alder left, Fir right. Both east, first by eastward rotation. | [[s07-P86-56]] | Alder now right, still east and first.
+Noon | [[s07-P86-63]] | Alder left, Fir right. Both east, first by eastward rotation. | [[s07-P86-56]] | Spruce right of Oak, east and first by rotation.
 Claims | [[s07-P86-64]] | Respondents only. Other streets and day vendors unheard. | [[s07-P86-57]] | Other streets remain unheard.
 
 ## After the independent response
+
+Close after five minutes. Class and home use 60 seconds to record, 120 to try, 30 to check, 60 for the matching Practice maps retry, 30 to check and file. Uncover separately.
 
 Letter | Cue and new case | Check
 ---|---|---
@@ -128,3 +135,4 @@ r | [[s07-P86-53]] | Longitude.
 s | [[s07-P86-59]] | Many countries’ clocks contribute.
 t | [[s07-P86-60]] | Agree on lighthouse zero and relabel.
 u | [[s07-P86-61]] | A useful origin conveys no rank.
+v | [[s07-P86-77]] | Oak Gap to camp costs extra walking time.
