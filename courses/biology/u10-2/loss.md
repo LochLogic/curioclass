@@ -8,7 +8,7 @@ credit: ours
 
 # Loss trials | Invented for practice
 
-Name ___ . Start with 86 whales and 13 pooled deaths. Eight recruits join after losses. Replace the pool with separate causes. Keep counts at or above zero. Save both formulas. Test two starters with three losses and no recruits. Reset.
+Name ___ . Start with 86 whales and 13 pooled deaths. Eight recruits join after losses. Replace the pool with separate causes. For your change, reduce one cause by one or five. Keep counts at or above zero. Save both formulas. Test two starters with three losses and no recruits. Reset.
 
 | Trial | Strikes | Entanglements | Survivors | Next count |
 |---|---|---|---|---|
@@ -18,6 +18,8 @@ Name ___ . Start with 86 whales and 13 pooled deaths. Eight recruits join after 
 ## Day 146 paper check
 
 [[s10-P146-8]]
+
+For repeats, start from baseline each time. Cut one cause by one, four or five only.
 
 ## Matched trials
 

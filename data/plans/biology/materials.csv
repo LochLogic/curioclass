@@ -219,7 +219,7 @@ Inlet map,142,142,covered board,room,Reusable display. Reveal only the current p
 Quota grid,143,143 144 145,offline station,group,Print one reusable step table per trio from the section 10.1 Quota grid (ten sides for 30 students). Keep Next comparison covered until day 144. Each student checks all three rows in a notebook before entry.,no
 Fleet trials,145,145,covered board,room,Reusable display. Reveal only the current panel.,no
 Gear account,146,146 147 148 149 150,covered board,room,Reusable display. Reveal only the current panel.,no
-Loss trials,146,146 147,covered board,room,Reusable display. Reveal only the current panel.,no
+Loss trials,146,146 147 148,covered board,room,Reusable display. Reveal only the current panel. Retain the completed Matched trials table from day 147 for day 148 Teach.,no
 Observer log,148,148,covered board,room,Reusable display. Reveal only the current panel.,no
 Dock table,149,149 150 151 152 153,covered board,room,Reusable display. Reveal only the current panel.,no
 Urban plans,150,150,covered board,room,Reusable display. Reveal only the current panel.,no
@@ -230,7 +230,7 @@ Inlet trial,155,155,covered board,room,Reusable display. Reveal only the current
 Bay packet,154,154 155,numbered folder,student,One duplex sheet. Seal until day 154. Return privately with the written cue.,no
 Component grid,154,154 155,covered board,room,Keep under cover. One class record for 30.,no
 Resource rows,144,144 152 153 154 155,numbered folder,student,"Keep edits and reasons. Written feedback day 152, revise day 153. Score only revised work.",yes 154
-Portfolio index,144,144 145,numbered folder,student,"One displayed master. On day 144 each student copies its headings and first row by hand onto a loose leaf, one minute in the hand-check turn, and adds a row on day 145. Days 148, 150 and 151 add theirs once their pages name it. No copies printed.",no
+Portfolio index,144,144 145 148,numbered folder,student,"One displayed master. On day 144 each student copies its headings and first row by hand onto a loose leaf, one minute in the hand-check turn, and adds a row on day 145. Add the day 148 mortality revision during editing. Add days 150 and 151 when their pages name the index. No copies printed.",no
 Fleet comparison,145,145 152 153 154 155,numbered folder,student,"Keep edits and reasons. Written feedback day 152, revise day 153. Score only revised work.",yes 154
 Mortality revision,148,148 152 153 154 155,numbered folder,student,"Keep edits and reasons. Written feedback day 152, revise day 153. Score only revised work.",yes 154
 Urban and auction runs,150,150 152 153 154 155,numbered folder,student,"Keep edits and reasons. Written feedback day 152, revise day 153. Score only revised work.",yes 154

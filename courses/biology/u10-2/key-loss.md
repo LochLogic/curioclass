@@ -12,7 +12,7 @@ Invented for practice. Show only the current check after everyone has saved the 
 
 ## Day 146
 
-The original and split agree at 73 and 81. The depleted test gives two zeros. Each death prevented raises both counts by one in the ordinary trials. From baseline, cutting either cause by two gives 75 and 83. Compare that gain of two with the student's chosen gain or loss.
+The original and split agree at 73 and 81. The depleted test gives two zeros. Cutting one cause by one gives 74 and 82, or by five gives 78 and 86. From baseline, cutting the other cause by four gives 77 and 85. Both counts are three higher than for a cut of one or one lower than for a cut of five.
 
 ## Day 147
 
@@ -20,7 +20,7 @@ Baseline gives 73 and 81. Speed gives 75 and 83 at 31 credits and eight hours. G
 
 ### Longer trial only
 
-Two more deaths leave 74 and 82 for gear after eight hours. Speed now leads. Only speed still passes at 37.
+Gear recovery takes two additional hours. Two more deaths leave 74 survivors and 82 next for gear. Speed now leads. Only speed still passes at 37.
 
 ## Day 148
 

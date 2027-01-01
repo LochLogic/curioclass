@@ -1108,7 +1108,7 @@ s10-P145-4,The stock alone tells whether the fleet meets all needs.,,,E,"Keep se
 s10-P146-1,Leaving one area means the species is extinct.,,,x,Show a possible movement of the occupied area.
 s10-P146-2,The move immediately creates a new species.,,,x,Link reproductive success to change over generations.
 s10-P146-3,Unknown causes are all strikes.,,,x,Identify the vessel pathway.
-s10-P146-4,Both catches must be equally diverse.,,,D,For the assigned box distinguish richness or connect trips to costs and contact.
+s10-P146-4,Both catches must be equally diverse.,,,D,A. Circle each distinct species once and compare richness at equal abundance. B. Explain how trips could change fleet costs and whale exposure. Require only the assigned box.
 s10-P146-5,Rename the pooled cell without changing references.,,,F,"Save both formulas with baseline agreement, one independent test, the floor test and a reason."
 s10-P147-1,Both measures improve automatically.,,,x,Interpret both records as a noise benefit and a loss of travel opportunities.
 s10-P147-2,A new heading makes the fixed cell respond.,,,F,Trace the input that can change the result.
@@ -1131,7 +1131,7 @@ s10-P142-9,The annual total is one metric ton per year.,,,x,Convert the monthly 
 s10-P143-6,Ten spaces fill because another pair entered.,,,x,Compare the number seeking spaces with the fixed nine-space limit.
 s10-P144-7,Restart at 38.,,,A,Follow the preceding close to the next start.
 s10-P141-7,The Cod record counts fishing trips.,,,x,Read each column heading before matching it to a label.
-s10-P146-6,Keep the pool and subtract both causes too.,,,x,Identify the pool and a separately subtracted cause already included in it.
+s10-P146-6,Replacing the pool with four strikes and five entanglements counts every death twice.,,,x,Identify the pool and a separately subtracted cause already included in it.
 s10-P146-7,The fish count tells us everything we need.,,,E,Link more trips to a human cost and possible whale exposure.
 s10-P146-8,Keep the first cut when reducing the second cause.,,,x,"Change the other cause alone, calculate both outputs and compare with the chosen trial. Accept consistent alternatives."
 s10-P147-6,The delay makes gear cheaper and eligible.,,,x,Show how the added loss reverses survival order and why eligibility stays the same.
