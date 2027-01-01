@@ -7,16 +7,20 @@ credit: ours
 ---
 # Records
 
-**Atlantic Charter | clauses 3 and 6, August 1941**  
-Britain and the US supported people choosing their government and hoped for safety after Nazi defeat. 
+**Atlantic Charter | clauses 3 and 6, August 14, 1941**  
+Britain and the US backed political choice and safety after Nazi defeat.  
+*Public domain, English summary.*
 
-**Archive introduction | Meed**  
-An underground courier sought hiding places.
+**Archive biography | Warsaw, 1942**  
+Jewish underground courier Vladka Meed sought hiding places.  
+*US Holocaust Memorial Museum, undated. Copyright, paraphrase only.*
 
-**Vladka Meed | Warsaw recollection**  
-She remembered despair and some hostile reactions outside the ghetto. She distinguished those voices from others.
+**Meed’s interview | Warsaw, 1943**  
+Meed recalled despair and hostility from some, not all, outside the burning ghetto.  
+*US Holocaust Memorial Museum, English interview irn504647. Recording date unstated. Copyright, paraphrase only.*
 
-**Nuremberg Charter | articles 7 and 8, 1945**  
-High office did not remove responsibility. An order alone could not excuse conduct.
+**Nuremberg Charter | articles 7 and 8, August 8, 1945**  
+High office did not remove responsibility. An order alone could not excuse conduct.  
+*Public domain, English summary.*
 
-Judge fulfillment through 1950. Use all three, answer a counterclaim and distinguish later hopes.
+Use all three. Judge fulfillment through 1950, answer a counterclaim and distinguish later hopes.
