@@ -1211,26 +1211,26 @@ s07-P111-3,The town runs the court next to the market.,,,T,Use the state judicia
 s07-P109-1,The town can review the ruling because the courthouse is there.,,,T,Location does not confer legal authority to review a ruling.
 s07-P111-4,Visitors who answer the survey choose the route.,,,,"No. Garden members approve projects. The treasurer only pays approved bills. No. The survey gives visitors a voice, but the park manager chooses the route."
 s07-P112-1,Field Campaign gave $15.,,,x,Hill Club gave $15.
-s07-P112-2,School supplies.,,,x,Military pay.
-s07-P112-3,Buy both because both are useful.,,,J,The available money cannot cover both.
+s07-P112-2,Rome collected a tax for these school supplies.,,,x,Livy describes a general tax contribution for soldiers’ pay. Accept another supported Roman tax and use.
+s07-P112-3,Buy both because both are useful.,,,J,"$7 remains after paper, below $11 for paint. Paint first leaves $9, below $13 for paper."
 s07-P112-4,$701.,,,x,"$579, since $640 less $61 is $579."
-s07-P112-5,Parks must rely on gifts.,,,N,The state general fund supplies money that can include several kinds of revenue.
-s07-P112-6,The building name proves donations pay for it.,,,N,A dedicated share of state sales tax goes to the Massachusetts School Building Authority.
+s07-P112-5,Only gifts support the hatchery.,,,N,The state pools income tax and permit fees in R. It authorizes hatchery operations without tracing any particular dollar.
+s07-P112-6,The playground name proves donations pay for it.,,,N,The Community Preservation Fund receives a 1% property tax surcharge.
 s07-P112-7,Both methods must give everyone equal turns.,,,F,Rotation shares leadership opportunities. Appointment assigns someone responsibility for safety.
-s07-P112-8,Public health has only gifts.,,,N,State sales tax supports school facilities through the building authority. Other support is unspecified there. Property tax and other revenues enter Boston’s operating pool for services including public health. Washington’s general fund combines sales and use taxes with other sources for uses including parks. Accept equivalent distinctions of dedicated and pooled money.
+s07-P112-8,Public health has only gifts.,,,N,"M directs a state sales tax share to the Massachusetts School Building Authority for school facilities. Other support is unspecified. Boston pools property taxes with aid and other revenue in B for operations including public health. Washington pools retail sales and use taxes with other receipts in W for state parks. Separately, Olympia’s school board oversees schools whose technology the district links to a voter-approved levy. Accept documented class replacements."
 s07-P112-9,The pool must be for a single program.,,,x,"Another city operation, such as public schools, could share it. Accept plausible alternatives."
 s07-P113-1,54 voters.,,,x,90 eligible voters.
 s07-P113-2,Five at $2.,,,x,The crossing is three kites at $4 each.
 s07-P113-3,Both must be pure public goods because the town pays.,,,G,One walker using the light leaves as much for others and passersby are hard to exclude. A reservation can exclude others and use can fill the court.
 s07-P113-4,There is no added benefit outside the sale.,,,O,Supply stays fixed. The outside gain changes the benefit side.
-s07-P113-5,The wage deduction goes to the city.,,,W,The withholding goes toward federal tax. State fuel tax supports the transit fund. The parking fee is separate.
+s07-P113-5,The wage deduction goes to the city.,,,W,"H goes to the federal government. State fuel tax enters L for transit. T is a city fee for signs, neither a tax nor the transit account."
 s07-P113-6,The buyer alone bears the cost.,,,O,Show a social marginal cost curve above private supply with demand unchanged. Noise burdens neighbors.
 s07-P113-7,Increase both quantities.,,,U,"Composting benefits neighbors, so support could raise purchases from 3 toward 4. Freight noise burdens neighbors, so a noise charge could reduce deliveries from 3 toward 2. Accept other mechanisms in these directions."
-s07-P114-1,The voters sponsor it.,,,x,Trail Circle wants voters to support recreation.
+s07-P114-1,The voters sponsor it.,,,x,Trail Circle paid. It asks voters to vote yes for weekend recreation center hours.
 s07-P114-2,The recommendation proves the amount paid.,,,V,The adopted FY26 budget column gives authorized amounts.
 s07-P114-3,There cannot be any forgone use.,,,J,"For example, residents who would have used an alternative service. Accept plausible groups whose next-best alternative is unknown."
 s07-P114-4,"If tax money pays, neither use can run out.",,,G,Additional listeners can hear the open broadcast without using it up. A rented bike is unavailable to another renter. Higher social benefit crosses unchanged supply farther right.
-s07-P114-5,Everything can increase under the same ceiling.,,,J,"For FY26 Boston budgets $145,073,120 for public health in operations supported partly by property tax. Washington authorizes $32,851,000 for parks from state general funds supported partly by sales and use taxes. At a fixed city total, increased health funding could leave less for school users. Accept other cited uses and conditional trade-offs."
+s07-P114-5,Everything can increase under the same ceiling.,,,J,"FY26 Boston city general operations budgeted $145,073,120 for public health with property tax support. Washington’s state general fund, supported by sales and use taxes, authorized $33,196,000 for parks. More city clinic hours could displace school programs for students if the total holds. Neighbors could catch fewer infections but face extra traffic from clinic visits. Accept other supported comparisons including the prepared local version."
 s07-P114-6,Everyone necessarily has the same priority.,,,x,"For example, people using health programs might value greater access while families using schools might prefer school funding. Accept a supported alternative."
 s07-P115-1,72 voters.,,,x,120 eligible voters.
 s07-P115-2,$125.,,,x,$20.
@@ -1270,3 +1270,6 @@ s07-P119-13,Only fees pay ushers.,,,N,Sales tax contributes through the fund but
 s07-P119-14,Count the unavailable person as unemployed.,,,Q,"Three of sixty are unemployed, or 5%. The unavailable nonseeker is outside that labor force. Accept an explanation of membership without calculation."
 s07-P119-15,Anyone paying decides alone.,,,F,"For example, staffing costs could reduce available hours but cannot transfer the council’s vote or the Tribe’s authority. Accept a grounded correction with evidence, an answered alternative and a group bearing a cost."
 s07-P119-16,The request changed the hours.,,,F,The board decided against the request. No extension followed from these records.
+s07-P113-8,Only the buyer and seller bear costs.,,,O,Neighbors bear harm from factory smoke without compensation.
+s07-P114-7,Raise output for both spillovers.,,,U,Dust harms neighbors. Higher social marginal cost meets unchanged demand left of the private crossing. A dust charge can reduce output toward that lower quantity.
+s07-P114-8,The changes prove payments.,,,V,"Washington parks down $291,000. Boston schools up $11,797,813 and public health up $4,868,536. These budget changes compare authorizations, not payments."
