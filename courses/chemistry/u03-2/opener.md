@@ -12,7 +12,7 @@ Use records unless local approval, budget, supervision, cleaning capacity, stock
 
 Only the teacher moves bottles, dispenses stock vinegar and handles waste. Freeze sound flexible bottles upright in secondary containment with generous air space. Never seek rupture. Read intact bottles without squeezing. Thaw fully before opening. Keep reaction cups open. Cover only the separate salt and quartz comparison. Vinegar can react with verified calcium carbonate to release carbon dioxide. Bubbles alone cannot identify gas. Weak carbonic acid in groundwater can remove limestone. Vinegar supplies a different acid for a classroom comparison. Its bubbles cannot establish a natural cave-growth rate.
 
-Read safety aloud before release. Rotate these jobs at each turn.
+Read safety aloud before release. Days 35 and 37 reserve the last minute of the five-minute Launch to check approved conditions and stop decisions at six stations, ten seconds each. Withhold materials for unresolved risks. Rotate these jobs at each turn.
 
 - Day 34 only. Rotate reader, operator, timekeeper, observer and recorder. Read level first and width second. Share both with initials.
 - Day 35. Two pour, two read, one times. Pourers read next. The first timekeeper and a partner read last.
@@ -25,4 +25,12 @@ On days 35 and 36 spend two minutes separating waste for collection and drying s
 
 **Five sink turns.** Display the procedure. While waiting, touch nothing and quietly rehearse one task per turn in order. Reconstruct setup, replay the reading sequence, identify a failed reading and its cause, then explain a measurement limit. After washing go straight to a dry desk. Read your visible strip without touching it. Use each remaining turn for one audit in order. Check observers, scale steps or categories, missing observations, then reasons for gaps. Finish cleaning and reset strips after transfer during equipment checks. Use records if the routine cannot fit.
 
-Record shared rows separately on the Station table during independent transfer. Keep the earlier rows for day 37. For each missed panel give eight supervised minutes before feedback. Sort exits into has it, nearly and not yet. Return notebook cues next opening. On day 37 spend ten minutes sorting exits and thirty writing private account cues before day 38. Check controls, personal repeats, conclusions and one improvement. Revise on day 39.
+Record shared rows separately on the Station table during independent work. Keep earlier rows, including covered starts, for day 37. Keep the dated tray label and each verified grid when resetting day 36 strips.
+
+**Day 37.** On paper the next session begins at 11:45 a.m. in class or 11:50 a.m. at home. Compare the supplied noon reading the next day with the chosen target. Retain the actual interval even if the target differs.
+
+At each station leave the initialed height and width marks together. At the signal two readers each mark one covered cup's solid and water, and the timekeeper logs the reading time and contact interval. Flag any departure from plan. Display the labeled strips directly within sight of dry desks.
+
+During independent minutes 1 and 2 confer with the smaller group. In minutes 3 and 4, while students draw, copy the six prepared entries onto the Station table. Allow 20 seconds per station including movement. Use short marks with initials for frozen readings, cup changes, times and flags. Display the completed table before drafting. Reserve minute 5 for the dated charge cue. Keep strips until both transfers are verified.
+
+For each missed panel give eight supervised minutes before feedback. Sort exits into has it, nearly and not yet. Return notebook cues next opening. On day 37 spend ten minutes sorting exits and thirty writing private account cues before day 38. Check controls, personal repeats, conclusions and one improvement. Revise on day 39.

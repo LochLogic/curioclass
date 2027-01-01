@@ -44,7 +44,9 @@ Interval ____ s. Mark bubbles and surface separately. Initial each direct readin
 
 ## Covered cups
 
-Starting dimensions in mm ____   Start ____ Read ____ Elapsed ____ min
+Matched dimensions ____ mm   Start ____   Target ____ min into next session
+
+Actual reading time ____   Contact ____ min   Timing differences ____________
 
 | Sample | Start | Remaining solid | Water |
 |---|---|---|---|
