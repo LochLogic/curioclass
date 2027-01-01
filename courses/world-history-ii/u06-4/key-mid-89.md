@@ -11,7 +11,7 @@ Use only the student page and blank writing paper. Put away notes, models, defin
 
 **1. Liberty** The 1789 declaration protected liberty even as it allowed necessary arrest. The Convention had Louis XVI executed in January 1793. By 1793 refusal alone could put someone in custody. That endangered freedom even though suspicion was not conviction.
 
-Look for this evidence. Order declaration, execution of the king and detention law. Weigh the necessity standard against detention for refusal and judge liberty for that person.
+Look for this evidence. Order declaration, execution of the king and detention law. Weigh a 1789 protection (arrest only when necessary, or innocence until a finding of guilt) against detention for refusal and judge liberty for that person. Either 1789 protection earns the link.
 
 **2. Production** Parliament could authorize enclosure, which could increase food for a growing workforce. A deposit could finance the drive belt. Hiring a fitter could put it to use so the mill could fill more orders. No farm departure was certain.
 
