@@ -224,7 +224,7 @@ Unit 8 paper and pencils,87,87 88 89 90 91 92 93 94 95 96 97 98 99 100 120,Unit 
 Question board,87,87 88 89 90 91 92 93 94 95 96 97 98 120,Unit 8 folder,room,Keep student suggestions anonymous.,no
 Unit 8 folder,87,87 88 89 90 91 92 93 94 95 96 97 98 99 100 120,Unit 8 folder,student,File slips privately and keep originals through the return.,no
 Private recorder,87,87 88 89 90 91 92 93 94 95 96 97 98 99 100 120,Unit 8 folder,student,Optional independent recording or neutral scribe.,no
-Class Decision Record,92,92 93 94 120,Unit 8 folder,student,"Keep the dated original and a nameless duplicate, including replies.",no
+Class Decision Record,92,92 93 94 95 120,Unit 8 folder,student,"Keep the dated original and a nameless duplicate, including replies. Collect the day 93 choice and day 94 observation entries as practice with their exits. Return privately on days 94 and 95 respectively.",no
 Family note,87,87,Unit 8 folder,student,English and Spanish.,no
 Unit 8 record,87,87 92 98 99 100 120,Unit 8 folder,student,Separate dated observations from assessment ratings.,no
 Assessment packet,99,99 100,Unit 8 folder,student,Two large duplex sheets. Seal P through U until 99.,no
@@ -239,10 +239,10 @@ Case 90,90,90 91,Unit 8 folder,student,"Print behind the matching half slip. Ret
 Work 90,90,90 91 98,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
 Case 91,91,91,Unit 8 folder,student,Print Road office behind the matching half slip. Save unused backed slips for makeups. Include the marked or blank slip in Day 91 practice and slips for day 92.,no
 Work 91,91,91,Unit 8 folder,student,Keep reading panels separate from completed responses. Include this sheet in Day 91 practice and slips for day 92.,no
-Case 92,92,92,Unit 8 folder,student,Print behind the matching half slip.,no
-Work 92,92,92 120,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
-Case 93,93,93,Unit 8 folder,student,Print behind the matching half slip.,no
-Case 94,94,94,Unit 8 folder,student,Print behind the matching half slip.,no
+Case 92,92,92 93,Unit 8 folder,student,Print behind the matching half slip. Reserve an unused backed slip for each missing response. Return the marked slip privately with the practice on the next teaching day. Use Route rules alone for makeups.,no
+Work 92,92,92 93 120,Unit 8 folder,student,Collect with Case 92 and return privately on day 93. Keep reading panels separate from completed responses. Save the Greene comparison for day 120.,no
+Case 93,93,93 94,Unit 8 folder,student,Print behind the matching half slip. Reserve an unused backed slip for each missing response. Return the marked slip privately with the practice on the next teaching day. Use An inspection alone for makeups.,no
+Case 94,94,94 95,Unit 8 folder,student,Print behind the matching half slip. Reserve an unused backed slip for each missing response. Return the marked slip privately with the practice on the next teaching day. Use Courtyard shade alone for makeups.,no
 Case 95,95,95,Unit 8 folder,student,Print behind the matching half slip.,no
 Work 95,95,95 96 98,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
 Case 96,96,96,Unit 8 folder,student,Print behind the matching half slip.,no
@@ -254,3 +254,4 @@ Work 98,98,98,Unit 8 folder,student,Keep reading panels separate from completed 
 Case 120,120,120,Unit 8 folder,student,Print behind the matching half slip.,no
 Work 120,120,120,Unit 8 folder,student,Keep reading panels separate from completed responses.,no
 Day 91 practice and slips,91,91 92,Numbered Unit 8 folder,student,"Collect Work 91 (Who changed the meeting day?, work-91.md) and the exit backed with Case 91 (Road office, case-91.md). Return both privately on day 92. If the exit is missing, give only the unused backed slip from atop the closed folder. Allow five silent minutes alone before releasing feedback.",no
+Earlier water-action record,92,92,Unit 8 folder,class,Retrieve the grade 6 record if available. Show only the issue before recall. Otherwise use the invented bin labels.,no

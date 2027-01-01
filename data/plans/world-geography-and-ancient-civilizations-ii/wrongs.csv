@@ -1232,7 +1232,7 @@ s08-P88,The inland starting point was itself a seaport.,,,L,"The village trip ca
 s08-P89,C can vote after living in Athens.,,,D,"A, B and C lack all three rights. D can debate and vote. His jury eligibility is uncertain because the profile omits further qualifications. Accept any activity with a reason tied to the claim about shared government."
 s08-P90,The token proves the debt.,,,E,The draw puts this citizen on the jury. It proves nothing about the debt. The selected jurors must weigh the conflicting testimony and decide the case. Chance can give different qualified citizens a turn to judge.
 s08-P91,Everyone who spoke cast a deciding vote.,,,G,Check the first unsupported link against the evidence.
-s08-P92,Every group uses an identical ballot.,,,W,Check the first unsupported link against the evidence.
+s08-P92,"Public comment, a draft and residence each guarantee a deciding vote.",,,W,"Erie hears the resident without debate during comment. The Town Council could schedule business and vote on a motion by majority of those present, including the mayor if present. At Greene a draft alone cannot reach a council vote. A member must introduce it for consideration and majority voting. In Athens the supporter cannot debate or vote in the assembly. Eligible adult male citizens could debate and vote directly. Require each obstacle linked to its rule and an authorized actor. Accept equivalent accurate explanations."
 s08-P95,Every Athenian woman stayed indoors.,,,I,Check the first unsupported link against the evidence.
 s08-P96,Those forced to farm could freely leave.,,,S,Check the first unsupported link against the evidence.
 s08-P97,People born in that city naturally thought alike.,,,H,Check the first unsupported link against the evidence.
@@ -1279,24 +1279,24 @@ s08-P91-5,The largest count always has a majority.,,,x,Check the response agains
 s08-P91-6,Visitors appoint the delegates.,,,G,A as district voter chooses delegates. C as elected delegate votes on business. Speaking as a visitor gives B neither role.
 s08-P91-7,Visitors at both meetings decide.,,,G,Check the response against this evidence. Eligible adult male citizens would debate and vote directly rather than elect delegates to decide the issue.
 s08-P91-8,All speakers decide at both stages.,,,G,Check the response against this evidence. Choosing delegates and their later decision are separate. In a direct vote eligible citizens decide the issue themselves.
-s08-P92-1,Senior officers can skip filing.,,,U,Check the response against this evidence. Both senior and junior officers must file. Board members decide.
+s08-P92-1,Only Jo files and the board settles both cases.,,,U,Jo and Sal both file regardless of rank. In A board members decide. In B the officers themselves decide. Visitors only recommend in either case.
 s08-P92-2,All voices are represented.,,,Q,"Check the response against this evidence. Students who use the timetable but did not attend, or another plausible unheard group."
 s08-P92-3,The teacher’s preference alone settles it.,,,V,"Check the response against this evidence. Evidence, an achievable change, someone able to act and a later check."
-s08-P92-4,Guests decide because they spoke.,,,G,Check the response against this evidence. All monitors must log supplies. Monitors decide by voting.
-s08-P92-5,Any writer can introduce it.,,,G,Check the response against this evidence. The council member can introduce it. A drafter who is a member also qualifies.
+s08-P92-4,Lee decides because Lee made the suggestion.,,,G,Lee owes the log as clerk and recommends labels. Guests including Pat decide by ballot.
+s08-P92-5,"A works because the author belongs, even if the presenter does not.",,,G,B works because the presenter belongs to the council. A needs a member to introduce it. Its author qualifies and may do so.
 s08-P92-6,The teacher chooses the question without evidence.,,,V,"Check the response against this evidence. Record a student question, order, decision and tie procedures and a dated observation with conditions."
-s08-P92-7,Do whatever the teacher prefers.,,,V,Check the response against this evidence. Give two achievable changes linked to the class observation and a relevant concern. Keep an indoor alternative.
+s08-P92-7,Try two changes just because the teacher likes them.,,,V,Give two feasible actions with a reason linking each to the observed need. Include at least one reversible classroom trial and a relevant concern.
 s08-P92-8,Every comment triggers a vote.,,,G,"Check the response against this evidence. For example, public comment may end without a motion. Group feasible actions by what would change and retain concerns."
 s08-P93-1,A vote is the only possible ending.,,,W,Check the response against this evidence. Record an acceptable shared title or a specific unresolved concern. No vote is required.
 s08-P93-2,A landing forces everyone to move.,,,B,Check the response against this evidence. People could load bricks because boats can stop close to the yard. Accept another plausible link.
-s08-P93-3,The guests decide by majority.,,,W,Check the response against this evidence. The editors seek agreement by revision. Guests can influence the wording.
-s08-P93-4,Only a distant audience can act.,,,V,Check the response against this evidence. The class can try it under its own rules.
+s08-P93-3,Guests settle the wording by majority vote.,,,W,Every editor must accept the wording. Guests can influence revisions but cannot settle the final wording.
+s08-P93-4,Editors vote and the coordinator sets turns by assigning rooms.,,,V,Editors seek agreement. The class as meeting participants could try written turns because participants arrange turns.
 s08-P93-5,Choose the teacher’s favorite instead of using the agreed rule.,,,V,"Check the response against this evidence. Represent each proposal fairly. Name the actual rule, choice and a concern or note that none was raised."
 s08-P93-6,Replace the decision with an unrelated action.,,,V,Check the response against this evidence. An adjustment answers a concern and keeps the original action and comparable observations possible.
-s08-P94-1,Use it only because a teacher likes it.,,,V,Check the response against this evidence. Confusion about signs gives a reason to test readability. A teacher’s preference alone is insufficient.
+s08-P94-1,New lettering will help even behind coats.,,,V,Distinct letters could help readers tell I from L. Lettering cannot expose signs behind coats. Accept a justified negative answer.
 s08-P94-2,Use the clock reset at each stop.,,,x,Check the response against this evidence. The square clock keeps the original setting.
 s08-P94-3,The teacher must pick a favorite order without evidence.,,,V,Check the response against this evidence. Pairs can group their notes because they control the order. Grouping might make repeated ideas easier to spot.
-s08-P94-4,Mark only what we hope will happen.,,,J,"Check the response against this evidence. Mark the concrete trial or handoff that was actually chosen, apart from its prediction."
+s08-P94-4,We can carry out the predicted improvement just by expecting it.,,,J,"Mark the chosen trial or staff handoff as actionable and the prediction about its effect as needing evidence, in either order."
 s08-P94-5,The plan proves we did it.,,,J,Check the response against this evidence. Document the actual trial under recorded conditions or a witnessed handoff. Credit only steps that took place.
 s08-P94-6,A prediction proves that the event occurred.,,,J,"Check the response against this evidence. Match the event to the date and to a witness, observation or acknowledgment. Preserve uncertainty if records differ."
 s08-P88-7,The ridge leaves only one possible route.,,,B,Trace the land route around the ridge and the water route between landings. A narrow valley can delay carts and a blocked landing can prevent boarding. Accept other limits tied to each route.
@@ -1338,3 +1338,10 @@ s07-P86-97,"No, nature fixes zero.",,,R,Check the changed clue on the assigned r
 s07-P86-98,"Yes, the harbor culture ranks first.",,,H,Check the changed clue on the assigned row.
 s07-P86-99,Snow stops every route.,,,Q,Check the changed clue on the assigned row.
 s07-P86-80,El is a country.,,,S,Check the roles on the assigned row.
+s08-P92-9,Revising requires a winning vote.,,,W,"For example, both accept “Time for Each Turn” after a concern about rushing. Accept another shared revision or unresolved concern. A vote counts preferences without requiring everyone to accept the heading."
+s08-P92-10,Ana decides by recommending replacements.,,,G,Bo counts supplies as a monitor. Ana recommends. Monitors including Bo decide by vote.
+s08-P93-7,A wish for tidiness is enough.,,,V,"For example, use the three-minute cleanup time, ask the class to try sorting its trays and time cleanup again under matching conditions. Accept other supported steps with a capable audience and a later check."
+s08-P93-8,The teacher likes maps so no check is needed.,,,V,Use the two-minute delay. Ask pairs to move maps to the front and compare search times on a similar task. Accept equivalent supported plans with all four parts.
+s08-P93-9,All reporters must agree before the caption can be used.,,,W,"Reporters can influence wording. Two designer votes settle it without unanimous acceptance. Designers vote directly by role, while Athens limited direct assembly voting to eligible adult male citizens."
+s08-P94-7,Change rooms because a teacher prefers it.,,,V,"The team can group rulers in one place because it controls supplies and a common location could reduce searching. Accept another authorized response linked to the delay. For a voting repair, team membership here differs from the recognized adult male citizenship needed for an Athenian assembly vote."
+s08-P94-8,The messenger proves the seeds were supplied.,,,J,The witness establishes delivery. The gardener replied with an offer. Neither proves the seeds were supplied or used.

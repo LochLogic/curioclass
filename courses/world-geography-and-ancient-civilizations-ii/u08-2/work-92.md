@@ -8,28 +8,24 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 ---
 # Where could a suggestion stop?
 
-Erie Town Council · public comment
+**Erie Town Council · public comment**
 
-Residents may raise a topic outside a designated hearing. Council members listen without discussing it during this period. A topic may reach a later agenda. A motion needs support from a majority of council members present.
+Residents may raise topics without designated hearings. The council listens without debate and may schedule later discussion. A motion needs affirmative votes from more than half the Town Council present, including the mayor when present.
 
-Erie public comment rules and charter 4.02. Curio Class procedure summary, December 25, 2026.
+Town of Erie, Public Comment and Public Hearings and Home Rule Charter 2.01, 2.02 and 4.02. Original Curio Class summary explaining comment and motions. December 25, 2026. Paraphrase only.
 
-Greene Middle School · constitution
+**Greene Middle School · constitution**
 
-Anyone may draft an amendment. A student council member must introduce it. Council members vote on the change. It needs a majority.
+Anyone may draft an amendment. A student council member must introduce it. The council decides by majority vote.
 
-Greene Student Council constitution. Curio Class amendment summary, December 25, 2026.
+Greene Student Council constitution. Original Curio Class summary explaining amendments. December 25, 2026. Paraphrase only.
 
-Athens · assembly
+**Athens · assembly**
 
 Eligible adult male citizens could debate and vote directly.
 
-World History Encyclopedia, Athenian Democracy. Curio Class 2026 summary.
+World History Encyclopedia, Athenian Democracy. Original Curio Class summary explaining participation. 2026. Paraphrase only.
 
-Made up. A nonmember drafts a change. A member offers to present it. Circle the person who can introduce it. Use the Class Decision Record for your own question.
+**Together.** Made up. A. A council member writes and a nonmember offers to present. B. A nonmember writes and a council member offers. Which offer works at Greene? What does the other draft need? Circle A or B. Explain in your notebook.
 
-Where could a suggestion stall in each setting? Follow voice, discussion and final authority.
-
-Evidence __________________________
-
-Reason __________________________
+**Alone.** Invented obstacles. Erie hears a park request that never reaches an agenda. At Greene a nonmember’s draft finds no sponsor. In Athens only a noncitizen resident backs a proposal. For each, where does it stall, who could advance it and why? Trace voice, discussion and final authority. Use separate numbered paper.
