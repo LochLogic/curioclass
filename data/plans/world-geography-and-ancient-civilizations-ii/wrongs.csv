@@ -1312,3 +1312,29 @@ s07-P86-72,Turning the page reverses north and south on the map.,,,U,Use the sel
 s07-P86-73,The old capital becomes a country.,,,S,Use the self-check on the revision display.
 s07-P86-74,Midnight keeps the old date.,,,M,Use the self-check on the revision display.
 s07-P86-75,More pumps always mean bigger harvests.,,,C,Use the self-check on the revision display.
+s07-P86-76,The mill is unreachable.,,,Q,Check the changed clue on the assigned row.
+s07-X86v,The port is cut off.,,,Q,
+s07-P86-77,No one can reach camp.,,,Q,Check the changed clue on the assigned row.
+s07-P86-78,West.,,,U,Check the changed clue on the assigned row.
+s07-P86-79,"22° N, 8° E.",,,I,Check the changed clue on the assigned row.
+s07-P86-80,Ib is the capital.,,,B,Check the changed clue on the assigned row.
+s07-P86-81,Two wells.,,,A,Check the changed clue on the assigned row.
+s07-P86-82,Lake.,,,V,Check the changed clue on the assigned row.
+s07-P86-83,14 km.,,,T,Check the changed clue on the assigned row.
+s07-P86-84,There are vines.,,,X,Check the changed clue on the assigned row.
+s07-P86-85,Every bay guarantees jobs.,,,C,Check the changed clue on the assigned row.
+s07-P86-86,First because 48 exceeds 28.,,,J,Check the changed clue on the assigned row.
+s07-P86-87,Compare the two local clocks.,,,O,Check the changed clue on the assigned row.
+s07-P86-88,Saturday.,,,L,Check the changed clue on the assigned row.
+s07-P86-89,Saturday 02:40.,,,M,Check the changed clue on the assigned row.
+s07-P86-90,A watch reset to local noon daily.,,,O,Check the changed clue on the assigned row.
+s07-P86-91,Rotation forces two clocks.,,,D,Check the changed clue on the assigned row.
+s07-P86-92,"Yes, the date line runs through Greenwich.",,,F,Check the changed clue on the assigned row.
+s07-P86-93,The whole town agrees.,,,N,Check the changed clue on the assigned row.
+s07-P86-94,45° west.,,,P,Check the changed clue on the assigned row.
+s07-P86-95,Latitude.,,,E,Check the changed clue on the assigned row.
+s07-P86-96,Only that city supplies it.,,,K,Check the changed clue on the assigned row.
+s07-P86-97,"No, nature fixes zero.",,,R,Check the changed clue on the assigned row.
+s07-P86-98,"Yes, the harbor culture ranks first.",,,H,Check the changed clue on the assigned row.
+s07-P86-99,Snow stops every route.,,,Q,Check the changed clue on the assigned row.
+s07-P86-80,El is a country.,,,S,Check the roles on the assigned row.

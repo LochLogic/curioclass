@@ -4,11 +4,11 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 7.2
 version: draft 1, not yet taught
 credit: Curio Class
-teacher_note: Enlarge for display. Show the first pair for Groups, the second set only for Retry. Display revision rows during revision only. Cover canal 2 until the second test and the creek until follow-up e. Copy the assigned canal with its compass onto scrap paper to turn it.
+teacher_note: Enlarge for display. Show the first pair for Groups, the second set only for Retry. Display revision rows during revision only. Cover canal 2 until the second test and the creek until follow-up e. Keep the last table off student copies. Cover its two columns separately until the second follow-up and its check. Copy the assigned canal with its compass onto scrap paper to turn it.
 ---
 # Practice maps
 
-<style>body.student{font-size:12pt;line-height:1.18}.student svg{display:block;max-width:100%}.student p{margin:.22em 0}</style>
+<style>@page{size:11in 17in;margin:.5in}body.student{max-width:10in;font-size:12pt;line-height:1.18}.student svg{display:block;max-width:100%}.student p{margin:.22em 0}</style>
 
 Made-up maps • Groups
 
@@ -35,3 +35,34 @@ Independent tests • show one canal at a time
 After transfer • creek
 
 <svg xmlns="http://www.w3.org/2000/svg" width="576" height="66" viewBox="0 0 576 66" role="img" aria-label="Creek with flow arrows"><g font-family="Arial" font-size="16" fill="#183641"><path d="M11 12h112l-9 22 11 21H11Z" fill="#c3d4da" stroke="#183641"/><text x="28" y="39">Ash Inlet</text><path d="M310 27q41 -28 93 -8l16 23 -56 13 -44 -2Z" fill="#c3d4da" stroke="#183641"/><text x="326" y="39">Fern Pool</text><path d="M562 24Q540 44 518 44H492Q452 44 411 33M317 40Q270 63 230 32Q212 18 196 18H172Q150 18 113 34M512 37l-14 7 14 7M190 11l-14 7 14 7" stroke="#183641" fill="none" stroke-width="2" /></g></svg>
+
+<style>.student table{break-inside:avoid}.student tr{break-inside:avoid}.student td{height:auto;padding:.08in}.student th:last-child{width:35%}</style>
+
+<div style="break-before:page"></div>
+
+## Second follow-up
+
+Letter | Changed clue | Check after writing
+---|---|---
+a | [[s07-P86-78]] | East.
+b | [[s07-P86-79]] | 8° N, 22° E.
+c | [[s07-P86-80]] | Mora country, El capital, Ib other town.
+d | [[s07-P86-81]] | A hill by a well.
+e | [[s07-P86-82]] | Green Sea via Moss Cove.
+f | [[s07-P86-83]] | 35 km.
+g | [[s07-P86-84]] | Vines grow on a slope.
+h | [[s07-P86-85]] | Shelter may help fishing boats dock, supporting jobs and homes.
+i | [[s07-P86-86]] | Second, 14 versus 12 per plot.
+j | [[s07-P86-87]] | Local noon against the simultaneous time at a known meridian.
+k | [[s07-P86-88]] | Monday.
+l | [[s07-P86-89]] | Sunday 02:40.
+m | [[s07-P86-90]] | An accurate marine clock to compare port time with local noon.
+n | [[s07-P86-91]] | A common clock could simplify school schedules.
+o | [[s07-P86-92]] | No. The date line runs near 180° in the Pacific.
+p | [[s07-P86-93]] | Transport after work. It cannot prove everyone agrees or service will start.
+q | [[s07-P86-94]] | Three hours ahead, 45° east.
+r | [[s07-P86-95]] | Longitude.
+s | [[s07-P86-96]] | The system combines clocks from many countries.
+t | [[s07-P86-97]] | Yes, by agreeing to measure longitude from it.
+u | [[s07-P86-98]] | No. Convenience shows no cultural rank.
+v | [[s07-P86-99]] | Via Low Gap to the lodge, adding travel time.

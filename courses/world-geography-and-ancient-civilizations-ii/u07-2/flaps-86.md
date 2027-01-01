@@ -8,7 +8,7 @@ teacher_note: Separate columns and cut rows in stacks. Put only the assigned que
 ---
 # Port questions
 
-<style>body.student{font-size:12pt;line-height:1.18}.student svg{display:block;max-width:100%}.student p{margin:.22em 0}</style>
+<style>@page{size:11in 17in;margin:.5in}body.student{max-width:10in;font-size:12pt;line-height:1.18}.student svg{display:block;max-width:100%}.student p{margin:.22em 0}</style>
 
 <style>.student table{width:100%;border-collapse:collapse;table-layout:fixed}.student tr{break-inside:avoid;height:.75in}.student td{border:1px dashed #445;padding:.04in .08in;vertical-align:middle}</style>
 
@@ -24,4 +24,4 @@ g • [[s07-X86g]] | r • [[s07-X86r]]
 h • [[s07-X86h]] | s • [[s07-X86s]]
 i • [[s07-X86i]] | t • [[s07-X86t]]
 j • [[s07-X86j]] | u • [[s07-X86u]]
-k • [[s07-X86k]] |
+k • [[s07-X86k]] | v • [[s07-X86v]]
