@@ -23,4 +23,4 @@ Curio Class paraphrases the Massachusetts Department of Revenue guide and state 
 
 ## Repair
 
-Invented for practice. A federal judge sits downtown. A district decides on textbooks. Identify each system.
+Invented for practice. Massachusetts Superior Court decides a civil case in a town courthouse. The town clerk offers review. Name the system and ordinary reviewing court. Why reject the clerk?

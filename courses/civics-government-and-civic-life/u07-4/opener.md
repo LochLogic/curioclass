@@ -15,7 +15,12 @@ Replace the blank “Our” lines on the paper masters with short factual summar
 - Where is the testimony? Add the state judiciary’s ordinary civil path, including any direct or discretionary step. In Massachusetts supply a second civil case type. Keep the guide for day 110.
 - Who serves this place? Fill the roster from municipal, district, county and judiciary directories. On Boston • Two records fill the separate local charter or governing statute panel. Choose a service beyond the model with a duty and a limit that need both records. Keep an unsupported office unknown. Use the Boston investigation if the local pair leaves the service open.
 
-If a site fails use the same jurisdiction’s saved set or dated official paper records. Match each panel to its private key. Send one matching packet and folded return home with the adult key separate. Bring back the branch diagram. Use the fresh authority and treaty summaries on Who should decide? Keep the reserved Tribal passage out of practice. Keep drafts private through day 119.
+Use Washington as the worked master in Offices and courts. Before copying, fill both case backs for school and home from the same dated panels. Keep the questions and disputes unchanged.
+
+- E108 sheet. Enter only the class state. Key its actual chamber or chambers and executive from the directory and chart.
+- E109 sheet. Enter the class state and the verified trial court for the fence dispute. Choose an ordinary civil route with review available on a point of law. Key that route, including any direct or conditional review. Leave the council offer for students to judge.
+
+If a site fails use the same jurisdiction’s saved set or dated official paper records. Match panels and case backs to the private keys. Send copies of the same materials home with the folded return. Keep the matching adult key separate. Bring back the branch diagram. Use the fresh authority and treaty summaries on Who should decide? Keep the reserved Tribal passage out of practice. Keep drafts private through day 119.
 
 Say which situations are made up. Students may pass in discussion and write privately. Offer large print, neutral reading or a scribe. With one learner, take the partner turn. Keep spare copies.
 

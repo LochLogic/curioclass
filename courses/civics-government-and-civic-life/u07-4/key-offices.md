@@ -13,6 +13,13 @@ For the ordinary Superior Court civil route, Washington’s Court of Appeals rev
 
 For another state mark the trial forum, ordinary reviewing court and state court of last resort on the dated official guide. Retain real variations, including direct routes. Never assume a nearby court belongs to the city.
 
+## Exit keys for school and home
+
+Washington is the worked master. Before copying, replace its entries below with those from the dated class records. Check both sets of case backs against this key. Keep all answers private.
+
+- E108 sheet. State ___ (Washington). Lawmakers ___ (House of Representatives and Senate) enact the label law. Executive leader ___ (governor). The agency implements the law by setting type size. The judicial branch decides the challenge. Accept the actual single chamber where applicable.
+- E109 sheet. State ___ (Washington). Trial court ___ (Superior Court) takes testimony and establishes facts. Ordinary review ___ (Court of Appeals) checks the record for legal error. Highest court and conditions ___ (Washington Supreme Court may grant further review). If review goes straight to the highest court, enter it as the first reviewer. A city council vote cannot reverse the judgment.
+
 ## Private record for each class set
 
 State ___ Community ___ Checked ___ Backup location ___
