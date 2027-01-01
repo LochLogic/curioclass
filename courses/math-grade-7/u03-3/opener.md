@@ -23,7 +23,7 @@ Keep the checks below the fold. Show only Compare in minute five of repair, then
 |---|---|---|
 | A lengths | 7 + 7 = 14 | 17 cm. Half of 47 is 23.5 cm. |
 | G | π around per unit across. Reversing gives 1/π. | π. For 41 across, divide 41π by 41. |
-| B or C | 12.25π square units inside, 7π around. The tiles cover 19 square units. | 169π cm², one tile 1 cm², about 530.66 cm² total. Squaring 11 gives 121. The area is 121π cm². |
+| B or C | 12.25π square units inside, 7π around. The tiles cover 19 square units. | 169π cm², one tile 1 cm², about 530.66 cm² total. B. Squaring 11 gives 121, so the area is 121π cm². C. Square tiles fill it, so the area is 400π cm². |
 | D | Trace 18π units. Shade 81π square units. | 31π m. Twice 14 times π gives 28π m. |
 | E | 13π per chain | 23π cm each. Half of 37π cm is 18.5π cm. |
 | F arcs | Arcs remain. | Gaps shrink at 24. Both 24 and 60 retain arcs on the same disk, with smaller straightedge gaps at 60. |
