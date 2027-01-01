@@ -897,7 +897,7 @@ s06-P83a,All deaths were European military deaths.,,,Q,Use only for this reasoni
 s06-P83b,The London figure counts deaths.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P83c,The schools prove everyone had permanent housing.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P83d,Displacement means that all the pupils died.,,,R,Use only for this reasoning. Accept equivalent supported responses.
-s06-P83s,The publication month determines the last injury counted.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P83s,All deaths in Hiroshima’s estimate occurred at impact.,,,F,Use F only when the writer explicitly disregards the dated evidence. Accept equivalent supported responses.
 s06-P84w,The claim was the underlying weakness.,,,x,Use only for this reasoning. Accept equivalent supported responses.
 s06-P84r,Every patient who moved died.,,,R,Use only for this reasoning. Accept equivalent supported responses.
 s06-P84q,All three were European soldiers.,,,Q,Use only for this reasoning. Accept equivalent supported responses.
@@ -944,3 +944,4 @@ s06-P86s,I put my completed response in the question.,,,x,Use only for this reas
 s06-P86l,All leadership fields mean the same thing.,,,B,Use only for this reasoning. Accept equivalent supported responses.
 s06-P88u,The timetable proves every pupil could ride again.,,,G,Use only for this reasoning. Accept equivalent supported responses.
 s06-P88n,The figures prove approval and explain all changes.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88d,Persecution was the whole of Jewish life.,,,T,Use only for erasing Jewish life beyond persecution. Accept other supported responses.

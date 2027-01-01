@@ -15,6 +15,8 @@ Fictional allies order joint defense. One wants a buffer, the other open trade. 
 Tehran declaration on Iran, December 1943. Roosevelt, Churchill and Stalin recognized Iran’s transport contribution and supported assistance. Contrast a common pledge with one leader’s strategy. Which later conference preceded the US presidential change?
 
 **Persecution**  
+Jewish life. In 1997 Ernest Fontheim recalled yearly family vacations and summers at Jewish camps. What does each detail add to a history limited to persecution? What can’t one family show?
+
 The Frank biography says Otto asked four employees to help if his family went into hiding. All agreed. How did these choices make hiding possible? What later actions remain unproven?
 
 Museum histories. Medieval authorities imposed religious restrictions. Nazi rules classified Jews by descent in 1935. Medical officials later selected institutionalized patients for murder. Compare grounds and decisions. Which continuity claim goes too far?
