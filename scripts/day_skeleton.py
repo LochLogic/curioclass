@@ -28,7 +28,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dayshape  # noqa: E402
 import unit_skeleton as u   # noqa: E402
-from plan import MATERIAL_SCORE_CHECKS, material_score_days  # noqa: E402
+from plan import MATERIAL_SCORE_CHECKS, material_score_days, names_material  # noqa: E402
 
 DAY_DIR = 'day-skeletons'
 # Supply names skipped by the old rule for tables without a scored column.
@@ -134,6 +134,36 @@ def scored_day_check(course, allrows, unit):
                                   '(end items are on day %s)' % (path, d, unit, ', '.join(map(str, sorted(ends)))))
 
 
+def scored_codes(name, others, items, day, codes):
+    """The day's codes this piece of work is scored on, or every code when items.csv does not settle it.
+
+    Only an assessment item that says "Scored from ..." and names the work narrows the list. Codes of other items that
+    name the work count too, and so does any "Scored from" item that names none of the day's scored work, since it may
+    mean this piece, and so does an item whose key sends the scorer to one of those ("Use P4a"). An item code the day
+    does not list keeps every code: when in doubt the check stays wide."""
+    plain = {c.lstrip('~'): c for c in codes}
+    found, named, used = set(), False, []
+    items = [i for i in items if i.get('check') in MATERIAL_SCORE_CHECKS and i.get('day', '').strip() == str(day)]
+    for i in items:
+        text = '%s %s' % (i.get('stem', ''), i.get('practice', ''))
+        saved = i.get('stem', '').strip().lower().startswith('scored from')
+        mine = names_material(name, text)
+        if not mine and not (saved and not any(names_material(o, text) for o in others)):
+            continue
+        used.append(i)
+        named = named or (saved and mine)
+    marks = {i.get('n', '').strip() for i in used}
+    marks = {n for n in marks if re.search('[A-Za-z]', n)}
+    used += [i for i in items if i not in used
+             and marks & set(re.findall(r'\w+', '%s %s' % (i.get('answer', ''), i.get('steps', ''))))]
+    for i in used:
+        for c in u.split_list(i.get('code', '')) or ['']:
+            if c.lstrip('~') not in plain:
+                return set(codes)
+            found.add(plain[c.lstrip('~')])
+    return found if named else set(codes)
+
+
 def scored_work(course, allrows, r, day):
     """Lines and stops for work made on earlier days and scored today (both probes; the unit loop's known-fault test):
     the day it was made and the days of its written feedback, from materials.csv and handbacks.csv."""
@@ -141,12 +171,20 @@ def scored_work(course, allrows, r, day):
     check_day = r['assess'] in MATERIAL_SCORE_CHECKS
     check_days = {int(row['day']) for row in allrows if row['assess'] in MATERIAL_SCORE_CHECKS}
     hand = plan_csv(course, 'handbacks')
-    first = {}
+    first, items = {}, plan_csv(course, 'items')
+    materials = plan_csv(course, 'materials')
     for c in u.split_list(r['codes']):
         t = u.taught_before(allrows, c.lstrip('~'), day)
         if t:
             first[c] = min(t)
-    for m in plan_csv(course, 'materials'):
+    marked = []
+    for m in materials:
+        try:
+            if day in (material_score_days(m, check_days) or ()):
+                marked.append(m['material'])
+        except ValueError:
+            pass
+    for m in materials:
         legacy = 'scored' not in m
         if legacy and not check_day:
             continue
@@ -175,7 +213,7 @@ def scored_work(course, allrows, r, day):
             # A revision is scored and its draft has its own unscored row of the same name: written feedback on that
             # draft, named for it and handed back by the day the revision is made, is the feedback before scoring.
             name = m['material'].strip().lower()
-            drafts = [nums(x.get('made_day'))[0] for x in plan_csv(course, 'materials')
+            drafts = [nums(x.get('made_day'))[0] for x in materials
                       if x['material'].strip().lower() == name and nums(x.get('made_day'))
                       and nums(x['made_day'])[0] < md and x.get('scored', '').strip().lower() == 'no']
             fb = [h for h in hand if drafts and h.get('what', '').strip().lower() == name
@@ -186,8 +224,9 @@ def scored_work(course, allrows, r, day):
         lines.append('- Scored work: %s, made on day %d; written feedback handed back on %s (handbacks.csv)' % (
             m['material'], md, ('day ' if len(back) == 1 else 'days ') + ', '.join(map(str, back)) if back
             else 'NO day between the day it was made and today'))
+        own = set(first) if legacy else scored_codes(m['material'], marked, items, day, set(first))
         for c, f in first.items():
-            if md == f:
+            if c in own and md == f:
                 stops.append('%s is made on day %d, the first day %s is taught; scored work comes after teaching '
                              '(UNIT-PLAN field 5)' % (m['material'], md, c))
         if not fb:
@@ -728,6 +767,36 @@ def self_test():
             check('feedback after the revision is made does not count', revised('1,4,portfolio,Revision,5,,\n'))
             check('a draft handed on for scoring is not feedback', revised('1,3,portfolio,assessment,0,,\n'))
             check('only a draft marked not scored counts', revised('1,3,portfolio,Revision,5,,\n', 'yes 3'))
+            # Work is dated against the codes it is scored on (biology days 128 and 139, 2026-12-31): code A is taught
+            # from day 1 and code B from day 3, and day 5 assesses both.
+            plan_days = [{'day': str(n), 'kind': 'Check' if n == 5 else 'Application', 'assess': 'end' if n == 5 else '', 'codes': c} for n, c in
+                         ((1, 'A'), (2, 'A'), (3, 'B'), (4, 'A; B'), (5, 'A; B'))]
+
+            def early(rows, made=3, scored=',scored', mark=',yes 5'):
+                material.write_text(header + scored + '\nmatrix,%d,%d 5,folder,student,%s\nlog,1,1 5,folder,student,%s\n'
+                                    % (made, made, mark, mark), encoding='utf-8')
+                handbacks.write_text(hand_header + '3,4,matrix,Revision,5,,\n1,2,matrix,Revision,5,,\n', encoding='utf-8')
+                (data / 'items.csv').write_text('item_id,day,check,n,code,stem,practice,answer\n' + ''.join(
+                    'i%d,5,end,P%d,%s,%s,,%s\n' % (k, k, c, s, ''.join(key)) for k, (c, s, *key) in enumerate(rows)), encoding='utf-8')
+                return [s.split(', the first day ')[1].split(' ')[0] for s in
+                        scored_work(course, plan_days, plan_days[4], 5)[1] if s.startswith('matrix is made on')]
+            a, b, other = ('A', 'Scored from day 3 Matrix.'), ('B', 'Scored from day 3 Matrix.'), ('B', 'Explain.')
+            check('work made the day another code starts passes when it is scored only on a code taught before',
+                  early([a, other]) == [])
+            check('work made the first day its own scored code is taught stops', early([b, ('A', 'Explain.')]) == ['B'])
+            check('work scored on two codes stops for the one just taught', early([a, b]) == ['B'])
+            check('a first-day draft scored on the first code stops', early([a, other], made=1) == ['A'])
+            check('work no item names is dated against every code', early([other]) == ['B'])
+            check('a plain question that names the work does not narrow the check by itself',
+                  early([('A', 'Use your matrix.')]) == ['B'])
+            check('a plain question that names the work adds its code', early([a, ('B', 'Use your matrix.')]) == ['B'])
+            check('a saved-work item that names no scored work counts for every piece',
+                  early([a, ('B', 'Scored from day 3.')]) == ['B'])
+            check('an item whose key uses the saved-work item adds its code',
+                  early([a, ('B', 'Scored from the log.', 'Use P0 arithmetic once.')]) == ['B'])
+            check('a saved-work item for another piece does not count', early([a, ('B', 'Scored from the log.')]) == [])
+            check('an item code the day does not list keeps every code', early([a, ('C', 'Scored from day 3 Matrix.')]) == ['B'])
+            check('a table without marks keeps every code', early([a, other], scored='', mark='') == ['B'])
         finally:
             u.set_data_dir(None)
     s116 = build('science-grade-4', 116)
