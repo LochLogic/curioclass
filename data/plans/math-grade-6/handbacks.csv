@@ -29,7 +29,7 @@ from_day,to_day,what,where,minutes,error,note
 27,29,s02-X27,Warm-up,1,,Return with E26. Mark the time unit. Use Groups for a rate miss.
 28,29,s02-M1a s02-M1b s02-M2 s02-M3,Share,5,,Compare M1 only. Give M2 and M3 comments in Return before revision.
 29,30,s02-X29,On your own,5,,Return privately in Warm-up. Use five solo minutes for the previous slip group.
-30,31,s02-X30,On your own,5,,Return privately in Warm-up. Use five solo minutes for the previous slip group.
+30,31,s02-X30,On your own,5,,Keep under Practice sheet 30 in Warm-up. In the first five solo minutes trace the marked pair then use s02-P31-7 (error B) or s02-P31-8 (error J) and correct the slip.
 31,32,s02-X31,On your own,5,,Return privately in Warm-up. In the first five solo minutes trace both factor arrows for a missing product or unchanged entry.
 32,33,s02-X32,On your own,5,,Return privately in Warm-up. Use five solo minutes for the previous slip group.
 33,34,s02-X33,On your own,5,,Return privately in Warm-up. Use five solo minutes for the previous slip group.
@@ -43,7 +43,7 @@ from_day,to_day,what,where,minutes,error,note
 39,40,Revised ratio papers from day 39,Warm-up,1,,Return annotated originals privately with the separate retry.
 40,41,s03-X40,On your own,5,,Return in the opening. Meet the group during solo work.
 41,42,s03-X41,On your own,5,,Return in the opening. Meet the group during solo work.
-42,43,s03-X42,On your own,5,,Return in the opening. Meet the group during solo work.
+42,43,s03-X42,On your own,5,,Return in the opening. Meet the group during solo work. Seat anyone who missed the slip apart with the unused set for the same five minutes and collect it before any counts are shown.
 43,44,s03-X43,On your own,5,,Return in the opening. Meet the group during solo work.
 44,45,s03-X44,On your own,5,,Return in the opening. Meet the group during solo work.
 45,46,s03-X45,On your own,5,,Return in the opening. Meet the group during solo work.
@@ -66,7 +66,7 @@ from_day,to_day,what,where,minutes,error,note
 59,60,Revised paint and short papers,Warm-up,1,,File privately with the returned slip.
 60,61,s04-X60,On your own,5,,Return at opening. Use the solo group for targeted repair.
 61,62,s04-X61,On your own,5,,Return at opening. Use the solo group for targeted repair.
-62,63,s04-X62,On your own,5,,Return at opening. Use the solo group for targeted repair.
+62,63,s04-X62,On your own,5,,Return at opening. A widespread error B takes the last four Warm-up minutes with s04-P63-2. Otherwise use the solo group for targeted repair.
 63,64,s04-X63,On your own,5,,Return at opening. Use the solo group for targeted repair.
 64,65,s04-X64,On your own,5,,Return at opening. Use the solo group for targeted repair.
 65,66,s04-X65,On your own,5,,Return at opening. Use the solo group for targeted repair.
@@ -171,7 +171,7 @@ from_day,to_day,what,where,minutes,error,note
 143,144,s08-X143,On your own,5,,Read the prefiled cue during the opening. Repair the first missed step and try a changed case. Recheck a starred day 143 question repair in the last two minutes of day 144 Teach with s08-P144-15 in place of repeated endpoint tracing.
 144,145,s08-X144,On your own,5,,Return privately at opening. Protect five solo minutes for E144 and parallel written retries. Send older day 144 stars separately to day 145 Together in place of repeated axis tracing. One minute to redo the marked step with each reading ten centimeters higher and one to check.
 145,146,s08-X145,On your own,5,,"Return privately at opening. Protect five solo minutes for E145. Older X144 stars use day 146 Teach separately, one minute on the saved Twin plots copy moving 25 to 27 cm and one to check the extended tail. Send unresolved E145 work on its own paper to day 147 Teach for one changed minute and one check during retracing. See the section 8.2 opener. When combined, use five minutes before day 147 Teach for E145 and move the Twin plots star to that Teach."
-146,147,s08-X146,On your own,5,,"Return privately at opening. Protect five solo minutes on day 147 for E146, including the changed gap. Use day 147 Teach for older stars as in the section 8.2 opener. Send unresolved gap work on its retry paper to day 148 Teach during counter replacement. Move a mark from the opposite end for one minute and check the narrowed gap for one."
+146,147,s08-X146,On your own,5,,"Return privately at opening. Protect five solo minutes on day 147 for E146, first the circled features with s08-P147-16 and then the changed gap with s08-P147-6. Use day 147 Teach for older stars as in the section 8.2 opener. Send unresolved work on its retry paper to day 148 Teach during counter replacement. Use s08-P148-15 for the gap alone or s08-P148-16 for any other feature. Try for one minute and check for one."
 147,148,s08-X147,On your own,5,,"Return privately at opening. Repair the first missed step and change one feature for a retry. Reserve day 149 Teach separately for starred work on saved retry paper, one minute with the written cue for a changed step and one to check. During strip retracing use the added pile or the changed transfer. See the section 8.3 opener. Protect the first five solo minutes for the current exit."
 148,149,s08-X148,On your own,5,,"Return privately at opening. Repair the first missed step and change one feature for a retry. Reserve day 150 Teach separately for starred work on saved retry paper, one minute with the written cue for a changed step and one to check. During span retracing use the changed location or the two equal shortages. See the section 8.3 opener. Protect the first five solo minutes for the current exit."
 149,150,s08-X149,On your own,5,,"Return privately at opening. Repair the first missed step and change one feature for a retry. Reserve day 151 Teach separately for starred work on saved retry paper, one minute with the written cue for a changed step and one to check. During midpoint retracing use the lengthened spans or changed location. See the section 8.3 opener. Protect the first five solo minutes for the current exit."
