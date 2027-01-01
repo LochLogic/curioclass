@@ -9,6 +9,8 @@ credit: Curio Class summaries and credits on sheet
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
+**This page names war and poison gas. You may pause or read later.**
+
 **Speech recheck F | Invented, if assigned**
 
 [[s05-P68f]]
@@ -21,9 +23,9 @@ credit: Curio Class summaries and credits on sheet
 
 Arrows show sequence only.
 
-**Ethiopia | Curio Class, 2026. How sanctions worked. Summary from the UN membership register and Cristiano Ristuccia’s sanctions study, both undated.**
+**Ethiopia | Curio Class, 2026. How sanctions worked. Summary from the UN membership register and Cristiano Ristuccia’s sanctions study, both undated, Lina Grip and John Hart on poison gas (2009) and Aregawi Berhe’s abstract on resistance (2003).**
 
-Ethiopia joined the League of Nations in 1923. Collective security depended on members acting together against aggression. Italy invaded Ethiopia in 1935. Ethiopian forces resisted. Members imposed economic penalties but omitted oil. Italy completed its conquest.
+Ethiopia joined the League of Nations in 1923. Collective security depended on members acting together against aggression. Italy invaded Ethiopia in 1935. Ethiopian forces resisted. Italian aircraft dropped poison gas. Members imposed economic penalties but omitted oil. Italy took the capital in 1936. Ethiopian patriots fought the occupation, which ended in 1941.
 
 **Spain | Rankin and Weise, 2022, chapter 12, CC BY 4.0. Shortened to explain intervention.**
 

@@ -13,13 +13,13 @@ credit: Curio Class summaries and credits on sheet
 
 Natural Earth. North up.
 
-**Diplomatic chronology | Curio Class, 2026. Versailles adapted from Rankin and Weise (2022), chapter 12, p. 156, CC BY 4.0. Policies from US Holocaust Memorial Museum expansion and pact histories (undated and revised 2023) and Britain’s March 31, 1939 parliamentary statement.**
+**Diplomatic chronology | Curio Class, 2026. Versailles adapted from Rankin and Weise (2022), chapter 12, p. 156, CC BY 4.0. Policies from US Holocaust Memorial Museum Austria, expansion and pact histories (undated and revised 2023), Britain’s March 31, 1939 parliamentary statement and Radio Prague’s account of Munich (2008).**
 
 The 1919 Treaty of Versailles required Germany to shrink its military.
 
 **Dated tabs** · [[s05-P70tabs]]
 
-**A · March 1938** Germany annexed Austria. **B · September 1938** At Munich, Britain and France accepted Germany’s takeover of Czechoslovakia’s Sudetenland for Hitler’s peace pledge. This was appeasement. **C · 1936** Germany returned troops to the restricted Rhineland.
+**A · March 1938** Germany annexed Austria. Violence against Jews followed at once. **B · September 1938** At Munich, Britain and France accepted Germany’s takeover of Czechoslovakia’s Sudetenland for Hitler’s peace pledge. Czechoslovakia was not invited. This was appeasement. **C · 1936** Germany returned troops to the restricted Rhineland.
 
 **Franklin Roosevelt | September 26, 1938 appeal for negotiation, summarized**
 

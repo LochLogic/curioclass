@@ -35,7 +35,7 @@ P5 prints Amharic, French and English. Score from the English. Expect no reading
 
 **4a** Credit either resistance or appeal as Ethiopia’s response to Italy’s 1935 invasion. Require League membership, the gap between promised help and threatened abandonment in P5, and the failure of limited sanctions to stop conquest.
 
-*Example* Ethiopia resisted Italy’s 1935 invasion and appealed to the League as a member. Selassie invoked promised help yet feared abandonment. Limited sanctions failed to stop conquest. An appeal cannot show compliance.
+*Example* Ethiopia resisted Italy’s 1935 invasion and appealed to the League as a member. Haile Selassie claimed the promised help and warned of abandonment. Limited sanctions failed to stop conquest. An appeal cannot show compliance.
 
 **4b** The 1936 rebellion challenged the Republic. Germany and Italy backed Franco. The Soviet Union and Mexico aided the Republic. Outside aid continued despite non-intervention. Franco won in 1939.
 
