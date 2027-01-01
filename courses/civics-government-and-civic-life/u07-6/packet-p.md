@@ -5,12 +5,16 @@ unit: 7.6
 version: draft
 credit: ours
 ---
-# P • Invented for practice
+# P • Folder number ___
 
-Flood closes school and road near treaty fishing. Proposals for interstate inspection office and Massachusetts licensing registry.
+Curio Class 1/1/27 • Students comparing authority • Constitutional summaries
 
-US Constitution 1787 to 1789 and amendments. I.8 spending, interstate commerce, necessary and proper means. VI valid federal supremacy. X undelegated, unprohibited powers. XIV state equal protection.
+Flood invented for practice. School and town road closed near treaty fishing. Proposals for interstate inspection office and Massachusetts licensing registry.
+
+US 1787–1789. I.8 spending, interstate commerce, necessary and proper means. VI valid federal supremacy. X undelegated, unprohibited powers. XIV state equal protection.
 
 Massachusetts 1780 II.I.I.IV General Court, reasonable laws within constitution. Washington II.1 legislature.
 
-Squaxin Island Tribe, Government ¶2, checked 12/25/26. Tribal Council “establishes all laws, rules and regulations governing the Squaxin Island Reservation.”
+Context from Squaxin Island Tribe, *Greeting from Our Chairman*, and Bureau of Indian Affairs, *FAQs* (1/1/27). Squaxin Island self-government predates the United States.
+
+Squaxin Island Tribe, *Government* ¶2, checked 12/25/26, explaining government to the public. Tribal Council “establishes all laws, rules and regulations governing the Squaxin Island Reservation.”

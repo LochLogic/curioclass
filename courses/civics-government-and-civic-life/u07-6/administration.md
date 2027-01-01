@@ -7,10 +7,24 @@ credit: ours
 ---
 # Teacher only • Day 118
 
-Keep separate. Withhold packet P until documented print permission covers its quotation. Give each student both response sheets in order, responses.md through 8b and responses-budget.md from 9 onward. In three minutes pass stacked packets, read P, Q and R neutrally and say the following.
+Complete the state master first. File its key privately. Hold for documented classroom and home print permission for both the Government paragraph and a second unused lawmaking passage. Record grantor, exact text, scope, date, locator and supporting document for each. Article III §1(h) of the Squaxin Island Tribe’s Constitution, amended 11/20/98, is only a candidate. Verify the current text with the Tribe. If authorized and used, replace passage and key together. Require an exact phrase linking the Council to making ordinances governing members. Never print a substitute summary.
 
-“For the invented flood case use the Curio Class summaries prepared in December 2026 for students comparing public authority. They are not testimony. Use brief labels and reasons. Numbers refer to your boxes. For 7 through 7c use one chain. Use Washington and Massachusetts. Cite the federal division of power and state branch in 2. Explain the governing action your quote supports. Match city duties to Massachusetts town counterparts and locate the sheriff and court. Compare each procedure with its purpose. Include feasibility and both costs in 10. Label private and efficient quantities in 11. Use both rates for both transactions in 12. Graphs show money per unit up and quantity right. Upward triangles mark supply, downward triangles demand, plus the social curve, circles crossings. For trees the extra curve shows benefit. For pesticide it shows cost. Include users, neighbors, taxpayers and town in 10. Explain the different labor trends and give units for changes in 13. For 6b compare against the Bill of Rights. For 5 use a phrase from the Squaxin Island Tribe.”
+Tab P, S and both forms. Give 20 seconds to number all four alike. Say “Number extra sheets. Give brief reasons. Flood, procedures and S are invented.” Read neutrally with class lines and exact quotation. Keep locators visible.
 
-For linear access, quantity runs from zero to six by ones. Read values in that order. Tree supply 0 through 6, demand 4 down to 0 then off scale, social benefit 6 down to 0. Pesticide demand 8 down to 2, supply 0 through 6, social cost 2 through 8. Where symbols meet, read both values. Offer large type or a scribe.
+“Flood closes school and town road near treaty fishing. Proposals for interstate inspection office and Massachusetts licensing registry.
 
-Allow ten, eight, six and twenty-three minutes for the four blocks. Close all notes. Collect at the bell. Mark every component, including separate 7 cells. Allow three 30-minute blocks after day 118 and before day 119 for thirty packets. Use the private record and one written move per packet. Hold feedback for incomplete sittings.
+“Federal spending, interstate commerce, necessary and proper means. Valid federal supremacy. Undelegated, unprohibited powers. State equal protection. Massachusetts General Court, reasonable laws within constitution. Washington legislature.
+
+“Squaxin Island self-government predates the United States. The Tribe says its Council [quotation]
+
+“Petition government. State equal protection. Massachusetts equality regardless of sex, race, color, creed or national origin. Washington equal terms for citizen privileges. Massachusetts legislators and magistrates support public schools. New York maintains free common schools. Washington ample education provision for resident children.
+
+“Legislators appropriate. Governor’s agency pays. Residents sue in state court. State law assigns city appropriations to council, administration to mayor, school policy to school board. County sheriff, nearby state court.
+
+“Class consensus, principal safety ruling, association member vote, supporters-only city hearing before council vote, state committee hearing, congressional recorded vote.
+
+“Money per unit up, quantity right. Triangles show supply and demand, circles mark crossings. Plus marks social benefit for trees and cost for pesticide.”
+
+For linear S replace the legend reading with “Quantity, money per unit, crosses off scale. Trees, shade. Supply, demand, social benefit. Pesticide, drift. Demand, supply, social cost.” Rehearse turns. Allow eight seconds for pauses within the reading. Extend supervised access as needed. Keep 47 independent minutes and one for collection.
+
+Replace the record’s old estimate. Time all 19 judgments, recording and cue on a complete sample. Reserve four 60-minute blocks for thirty at eight minutes each before day 119. Extend as measured. No feedback until all sittings are complete.

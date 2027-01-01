@@ -279,7 +279,7 @@ section supplies 7.4,108,108 109 110 111,private folder,student,"Pencils, paper,
 section supplies 7.5,112,112 113 114,private folder,student,"Pencils, paper, folders, spare copies, colored pencils, rulers, counters, graph paper and optional calculators.",no
 section supplies 7.6,115,115 116 117 118 119,private folder,student,"Pencils, paper, folders, spare copies, colored pencils, rulers, counters, graph paper and optional calculators.",no
 federalism family note,100,100,private folder,student,Send once.,no
-component record,118,118 119,private folder,class,One class copy.,no
+component record,118,118 119,private folder,class,"One private class copy. Use the administration guide’s four 60-minute marking blocks, adjusted after a timed sample.",no
 E100 sheet and half slip,100,100 101,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
 E101 sheet and half slip,101,101 102,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
 E102 sheet and half slip,102,102,private folder,student,"Print 15 two-up sheets with cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. After marking, file as the folded return for day 103.",no
@@ -320,7 +320,7 @@ work-115.md,115,115,private folder,student,Use the model first. Keep the two ind
 record-12.md,115,115,private folder,student,Copy for each reader. Keep separate from slips.,no
 record-13.md,116,116,private folder,student,Print both sides. Place a blank cover over the final year until independent practice.,no
 work-117.md,117,117 119,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-119.md,119,119,private folder,student,Inside the folded repair packet. Read only the assigned route.,no
+work-119.md,119,119,private folder,student,Inside the folded repair packet for cases 2 through 9. Read only the assigned number.,no
 packet-p.md,118,118 119,private folder,student,Copy for each reader. Keep separate from slips.,no
 packet-q.md,118,118 119,private folder,student,Copy for each reader. Keep separate from slips.,no
 packet-r.md,118,118 119,private folder,student,Copy for each reader. Keep separate from slips.,no
@@ -331,7 +331,7 @@ key-11.md,113,113,private folder,class,Teacher only. Keep apart from student cop
 key-practice.md,115,115 116 119,private folder,class,Teacher only. Keep apart from student copies.,no
 loan-notice.md,115,115,private folder,student,May 6 • Invented for practice. Issue only with the named task.,no
 investment-notice.md,115,115,private folder,student,May 7 • Invented for practice. Issue only with the named task.,no
-repair-routes.md,119,119,private folder,student,Outside of the folded packet. Open for transfer only.,no
+repair-routes.md,119,119,private folder,student,Outside of folded packet. Earlier evidence retries 24 to 28. Conceal inner face through verification.,no
 key-budget.md,112,112 114,private folder,teacher,"Private Public accounts key. Complete local office, funding links, matching amounts and source log before copying. Keep apart from students.",no
 key-state.md,105,105 106 107,private folder,teacher,Teacher only • Washington version. Teacher only. Keep separate.,no
 key-offices.md,108,108 109 110,private folder,teacher,"Teacher only • Offices and courts. Any-state scoring table, printed Washington keys, steps for a local set and the private record.",no
@@ -360,9 +360,15 @@ civil guide master,108,109 110,private folder,teacher,"Washington, Massachusetts
 room board,108,108 109 110 111 112,room,room,Continue the room board from day 107. Clear it and the optional projector before each exit.,no
 day 100 grid headings,100,111,private folder,student,"Retrieve the saved notebook entry on day 111. Reopen Level, Office, Duty and Shared result for the state and federal comparison.",no
 day 107 rights claim,107,111,private folder,student,Retrieve the saved notebook entry on day 111. Identify evidence and limit. Close before drafting.,no
-day 104 treaty evidence notes,104,111,private folder,student,Check the dated Article 3 paragraph and separate Squaxin Island cooperation entry from s07-P104-5 against the day 111 evidence panel. Use one verified detail in the shoreline argument.,no
+day 104 treaty evidence notes,104,111 117,private folder,student,Check the dated Article 3 paragraph and separate Squaxin Island cooperation entry from s07-P104-5 against the day 111 evidence panel. Use one verified detail in the shoreline argument. Retain these notes separately through day 117 revision.,no
 day 105 fair speech claim,105,111,private folder,student,Retrieve the separate state protection in s07-P105-5 during the opening. Close the claim before drafting.,no
 roster master,108,110,private folder,teacher,"Olympia is printed on Who serves this place? For another community, replace that paragraph before day 108 with a dated roster of at most 60 words and fill the private record. Save a dated backup.",no
 blank budget,112,112 114,numbered folder,student,Headings on day 112 Side 1. Use again on day 114 for a possible shift.,no
-assessment packet,118,118 119,numbered folder,student,One source packet with prompts and one response set. Hold until print permission covers the quotation. Return privately with numbered continuations.,no
+assessment packet,118,118 119,numbered folder,student,"Hold for documented print rights on both selections. Use one folder number on P, S, both forms and every continuation. Collect and return together.",no
 city-charter.md,110,110,private folder,student,Boston • Two records. Back 30 roster sheets. The superintendent question works in every room.,no
+state-master.md,118,118 119,private folder,teacher,Private dated substitution master and matching key. Check both against the class version before copying.,no
+ordered.md,118,118 119,private folder,student,Linear graph face of S in place of diagrams. Keep data above diagrams. Return with S.,no
+records-119.md,119,119,private folder,student,"June records for 10 to 14, 17 to 21 and 29 to 30. Inside the folded repair packet. Supply only the assigned face.",no
+panel-119.md,119,119,private folder,student,June 3 graph and panel for 22 and 23. Inside the folded repair packet. Supply only the assigned face.,no
+earlier exit evidence,119,119,private folder,student,"Private folder list and matched E104, E107, E112, E114 and E117 evidence for Y, Z, W, V and J. Supply case copies if originals are missing.",no
+route reference,118,118,private folder,teacher,Teacher copy of Repair one link for assigning numbered variants. Keep with the component record.,no

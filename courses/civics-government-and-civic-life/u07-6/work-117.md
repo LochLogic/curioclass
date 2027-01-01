@@ -11,9 +11,11 @@ Invented for practice. Most speakers oppose a second rehearsal room. A councilor
 
 A tax-funded crew can staff evening library hours or maintain park paths. Either takes the full season. Some shift workers miss daytime hours. Paths may close without upkeep.
 
-Massachusetts School Building Authority receives a dedicated share of state sales tax for school facilities. Boston FY26 property taxes help fund city operations including public health. Other revenues enter the same city budget.
+Receipts. Boston FY26 operations pool property taxes with other revenue. The Massachusetts School Building Authority receives a dedicated state sales tax share.
 
-Cite both tax examples. Compare the choices. Defend one with its opportunity cost.
+Uses. The Authority supports school facilities. Boston operations include public health.
+
+If working outside the repair group, map both links. Test whether losing each tax must end its service. Mark what is certain and name missing budget evidence.
 
 |Plan|Readers|Path users|Taxpayers|Town|
 |---|---|---|---|---|
@@ -26,4 +28,4 @@ Revision ____________________
 
 ## Repair
 
-Invented for practice. Last year, 45 of 50 labor force members worked. This year, 42 of 50 work. Compare rates and identify someone outside the base.
+Invented for practice. Last year, 54 of 60 labor force members worked. This year, 60 of 75 work. Compare both labor forces and jobless rates. Explain how employment and the rate can rise together. Give an exclusion.

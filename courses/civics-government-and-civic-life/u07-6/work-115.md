@@ -9,7 +9,7 @@ credit: ours
 
 Invented for practice. Opening. Of 120 eligible voters, 72 voted. Mark the base.
 
-New one-year bonds. Principal returns at maturity. A government issues $900 at 3%. Trace the original advance and the $27 interest payment separately. Next use $400 at 6%. Mark who receives interest.
+New one-year bonds. Principal returns at maturity. A government issues $900 at 3%. Which part of the $900 bond’s maturity payment is lender income? How much, and why is the rest different? Trace both directions. Next use $400 at 6%. Mark who receives interest.
 
 Alone, trace $200 at 5% from purchase to repayment.
 

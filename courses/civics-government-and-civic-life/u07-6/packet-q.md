@@ -5,7 +5,9 @@ unit: 7.6
 version: draft
 credit: ours
 ---
-# Q • Invented for practice
+# Q • Constitutional summaries
+
+Curio Class 1/1/27 • Students comparing rights
 
 First Amendment petition government. XIV.1 state equal protection. Massachusetts I (106) equality regardless of sex/race/color/creed/national origin. Washington I.12 equal terms for citizen privileges.
 

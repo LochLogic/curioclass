@@ -7,17 +7,58 @@ credit: ours
 ---
 # Repair one link
 
-Use your marked packet. Work on the first missing distinction. If your reasoning holds, test a changed condition.
+Mark your route and read your line. Check the link after the arrow. Keep the numbered case folded until you work alone.
 
-1. Authority. Box the maker. Mark the power, protection or boundary. Check a government’s origin separately from the date of its document.
-2. Institutions. Separate the decision maker from the funder. Trace the act to the office or procedure that can authorize it.
-3. Allocation. Follow the revenue to the service. Count the cost once. On a graph identify an affected outsider.
-4. Rates and data. Label who pays and the period. Check the base, units and direction before drawing a conclusion.
+**Authority**<br>
+**L** Founding act → ratification before local grant • 19<br>
+**B** Grant and means → limit • 10<br>
+**C** Reserved power → federal boundary • 2<br>
+**D** Council and charter → origin and function • 3<br>
+**M** Different words → who is bound • 11<br>
+**E** Added protection → independent reach • 29
 
-Demonstration, five minutes. Mark the move on your own source.
+**Institutions**<br>
+**R** Different powers → which grant applies • 30<br>
+**S** Shared service → funder and operator • 12<br>
+**K** Branch roles → law, action and challenge • 20<br>
+**T** Local offices and court → jurisdiction • 5<br>
+**F** Six procedures → each purpose and authority • 4
 
-Correction, five minutes. Rewrite one link _____________________
+**Allocation**<br>
+**N** Tax and use → fund • 13<br>
+**J** Move counters → ceiling, gains and losses • 6<br>
+**O** Outsider → benefit crossing • 7<br>
+**G** Capacity → effect on another user • 21<br>
+**U** Cost crossing → policy direction • 22
 
-Verification, five minutes. Explain for one minute each. Use three minutes to check the source and revise privately.
+**Rates and data**<br>
+**H** Payment arrow → borrowing incentive • 8<br>
+**P** Agreement dates → fixed terms • 17<br>
+**I** Six measures → price level versus rate • 9<br>
+**Q** Job status → labor force test • 14<br>
+**X** Both counts → changing bases • 18<br>
+**Other indicator gap** Units and direction → level, growth and budget • 23
 
-Evidence __________________________
+<h2 style="break-before:page;margin-top:0">Repair and verify</h2>
+
+During the model use one minute each to find your source, mark the disputed link, change one condition and name evidence that could settle it. Rewrite for five minutes. Explain one minute each. Verify and revise for three.
+
+## Earlier slips • June 3 • Invented for practice
+
+Match the earlier evidence. Mark what it shows. Try the new case before checking.
+
+**J 24.** A club has 12 tokens. Printing costs seven and badges six. Can both fit? Show the gap.
+
+**V 25.** A March draft lists $16 for seeds. An April vote approves $14. What spending is proved?
+
+**W 26.** Pay statement, state income tax withheld $19. Can a city book $19 of property tax from this? Why?
+
+**Y 27.** A display cites only an old agreement reserving access. Does it prove a visit this year? What else would help?
+
+**Z 28.** A state protection names tablets. A broader national search rule omits devices. Is every tablet search outside that rule? Explain.
+
+## Repair panel • Invented for practice
+
+**31.** Label six directions. Explain prices and check both jobless bases.
+
+Annual employment/labor force 46/50 then 54/60 people. Jobless rate 8% then 10%. Inflation 7% then 3%. Real output $80 then $84 million. Growth 6% then 5%. Real income/person $21,000 then $21,300.

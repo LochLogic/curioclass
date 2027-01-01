@@ -7,6 +7,10 @@ credit: ours
 ---
 # R • Invented for practice
 
-State lawmakers fund repairs. Agency pays. Residents sue. MA/WA. City council funds repairs, mayor administers, school board sets policy. County sheriff, nearby state court.
+Curio Class 1/1/27 • Students comparing procedures • Illustrations
 
-Class consensus, principal safety ruling, association member vote, supporters-only city hearing before vote, state committee hearing, congressional recorded vote.
+MA/WA. Legislators appropriate. Governor’s agency pays. Residents sue in state court.
+
+State law assigns city appropriations to council, administration to mayor, school policy to school board. County sheriff, nearby state court.
+
+Class consensus, principal safety ruling, association member vote, supporters-only city hearing before council vote, state committee hearing, congressional recorded vote.

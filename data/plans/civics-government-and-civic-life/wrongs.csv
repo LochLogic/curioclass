@@ -1243,21 +1243,21 @@ s07-P116-1,Inflation is 105%.,,,I,The starting index is 100. A rise of 5 divided
 s07-P116-2,Use everyone without a job as the base.,,,Q,"3,824,146 people in the labor force. Output uses millions of chained 2017 dollars."
 s07-P116-3,Prices fell by 4.12%.,,,I,"Employment rose 48,168 people. Unemployment fell about 0.17 percentage point. US prices rose 4.12%, slower than 8%. Real output grew $5,316.1 million while growth slowed from 2.23% to 0.87%. Real income rose $2,659 per person. Dollar changes use chained 2017 dollars."
 s07-P116-4,The payment rises in June.,,,P,May 1 sets $15 from issuer to investor. $15 divided by $250 gives 6%. The new offer does not reset it.
-s07-P116-5,Growth is the entire later output.,,,x,"State real output rises from 610,098.9 to 615,415.0 million chained 2017 dollars. The increase divided by the earlier amount is about 0.87%."
+s07-P116-5,Growth is the entire later output.,,,x,"The base is $400 million. The $20 million gain divided by $400 million gives 5% growth. Output is a level in dollars, growth a rate."
 s07-P116-6,More employment guarantees less unemployment.,,,X,"Employment rose 73,661 but the labor force grew 96,358, raising the jobless rate about 0.49 percentage point. US inflation slowed from 4.12% to 2.95%. Real output rose $16,928.6 million as growth rose from 0.87% to 2.75%. Real income rose $2,409 per person in chained 2017 dollars. Receipts and aid needs could both rise. Neither follows for certain. Allow rounding and supported alternatives."
 s07-P117-1,The councilor follows most speakers.,,,x,The councilor uses independent judgment in the trustee view. Keeping just the existing room loses that councilor’s support.
 s07-P117-2,The town can do both because it owns both places.,,,J,One crew’s season can cover only one plan.
-s07-P117-3,Count everyone without work.,,,Q,"5 of 50 is 10% and 8 of 50 is 16%. Exclude, for example, someone unavailable who stopped looking and is not awaiting recall."
+s07-P117-3,Count everyone without work.,,,Q,6 of 60 is 10% and 15 of 75 is 20%. Employment rises from 54 to 60 but the labor force grows proportionally faster. Exclude an unavailable nonseeker outside recall.
 s07-P117-4,Prices fell.,,,I,"Prices rose 4%, more slowly than before."
-s07-P117-5,Only gifts support the facilities.,,,N,A dedicated share of state sales tax helps fund school facilities through the building authority. Property tax supports Boston operations including public health alongside other revenues.
+s07-P117-5,Only gifts support the facilities.,,,N,"A dedicated state sales tax share goes to the building authority for school facilities, without specifying which project. Boston property tax joins other operating revenues supporting public health, so no specific dollar is traced to health. The state dedication narrows the use more."
 s07-P117-6,The crew can accomplish both in the same season.,,,J,Taxpayers support either. Evening hours help shift workers but risk path closures. Path work protects access but costs evening readers a chance to visit. Accept either choice with its forgone benefit and a town consequence.
 s07-P117-7,Weekend use cannot matter to any user.,,,x,It could make avoiding closures more important to more people. Accept a supported defense of either plan.
 s07-P117-8,The cheapest government gains every needed power.,,,B,A town council can consider staffing costs when it sets hours after the agenda petition. Cost alone cannot confer power. Keep the two constitutional grants and the limit on town authority supported by the Tribe’s account and treaty. Accept supported alternatives.
-s07-P117-9,Eight covers both.,,,J,"Both together need nine. Either alone fits either ceiling. At six, scenery leaves one and costumes leave two."
+s07-P117-9,Eight covers both.,,,J,"Together they need nine. Either alone fits both ceilings. Scenery and costumes respectively leave three and four at eight, one and two at six."
 s07-P119-1,The plan is bad.,,,x,"For example, where could people still sit quietly? Accept a specific objection grounded in the change."
 s07-P119-2,The city may suspend any federal guarantee.,,,C,Authority over hours cannot suspend federal guarantees.
-s07-P119-3,State law created both governments.,,,D,The Nisqually Tribal Council exercises the nation’s preexisting authority under its constitution. The planning commission’s municipal duties derive from a state-authorized charter.
-s07-P119-4,It binds the council.,,,F,It recommends dates. Only the council can adopt them.
+s07-P119-3,State law created both governments.,,,D,"The Nisqually Tribal Council negotiates with other governments under its constitution, exercising the nation’s preexisting sovereignty. The municipal commission reviews site plans under a state-authorized city charter."
+s07-P119-4,It binds the council.,,,F,No. Even unanimous recommendation only proposes a date. The charter requires the council to adopt it.
 s07-P119-5,The neighborhood committee rules.,,,T,The state trial court hears the contract suit under the docket. The neighborhood committee cannot decide it.
 s07-P119-6,Both fit.,,,J,"Both would cost 74. Either alone fits. Swimming benefits swimmers but gardeners lose the program, or conversely. Accept either supported choice with the community loss."
 s07-P119-7,Only beekeepers gain.,,,O,Three. A subsidy could raise beekeeping from one toward three because nearby orchards benefit without paying.
@@ -1273,3 +1273,29 @@ s07-P119-16,The request changed the hours.,,,F,The board decided against the req
 s07-P113-8,Only the buyer and seller bear costs.,,,O,People living nearby bear the cost of cleaning smoky yards without compensation.
 s07-P114-7,Raise output for both spillovers.,,,U,Dust harms neighbors. Higher social marginal cost meets unchanged demand left of the private crossing. A dust charge can reduce output toward that lower quantity.
 s07-P114-8,The changes prove payments.,,,V,"Washington parks down $291,000. Boston schools up $11,797,813 and public health up $4,868,536. These budget changes compare authorizations, not payments."
+s07-P115-8,Seven remain.,,,J,Six remain. The proposal proves no payment.
+s07-P115-8,Eleven were paid.,,,V,A proposal proves no payment.
+s07-P116-7,Prices rose 9%.,,,I,"9 divided by 150 gives 6%. Adding 6% of 150 restores 159. The gain is $628 per person. Adding it to $31,400 restores $32,028."
+s07-P116-8,All 25 adults.,,,Q,The 18 employed plus two unemployed make a labor force of 20.
+s07-P116-9,The old bond pays $10.,,,P,The issuer still pays the holder $7. The new issuer cost rises $3.
+s07-P116-9,New borrowing costs $3 less.,,,H,The issuer pays $3 more on new terms.
+s07-P117-3,Employment rose so the rate fell.,,,X,6 of 60 is 10% and 15 of 75 is 20%. Employment rises from 54 to 60 but the labor force grows proportionally faster. Exclude an unavailable nonseeker outside recall.
+s07-P117-10,Losing the tax proves the service ends.,,,N,Both would lose that source. Neither record rules out replacement funds. Check other receipts and revised service appropriations.
+s07-P117-11,It falls as employment rises.,,,X,It rises from 10% to 20% because the labor force grows faster.
+s07-P117-12,Exclude everyone without a job.,,,Q,Yes. The person is available and actively seeking work.
+s07-P117-13,Prices fall.,,,I,Prices rise more slowly.
+s07-P119-17,Both pay $20.80.,,,P,The January promise stays $13. Only a new $260 investment at 8% pays $20.80 annually.
+s07-P119-18,Joblessness must fall.,,,X,8/80 is 10% and 15/100 is 15%. Employment rises but the labor force grows proportionally faster.
+s07-P119-19,The mayor created both powers.,,,L,No. Ratification established the legislature. Later state law granted the mayor permit authority.
+s07-P119-20,The agency can decide the suit.,,,K,"No. Lawmakers authorize, the governor directs agency payment and a court decides the challenge."
+s07-P119-21,Taxes make the seat a pure public good.,,,G,No. One rider taking the seat leaves none for the other. Funding cannot remove rivalry.
+s07-P119-22,Every correction increases output.,,,U,Private output is four and efficient output two. A charge makes producers face the dust cost and can reduce output toward two.
+s07-P119-23,Lower inflation means lower prices.,,,I,"Employment rises 25 people. Joblessness falls two percentage points. Prices rise 3% after 6%. Real output rises $2 million, growth slows one percentage point and real income rises $100 per person. Receipts might rise but collections are unknown."
+s07-P119-24,Both fit.,,,J,"No. Thirteen needed, one short."
+s07-P119-25,The vote proves $14 spent.,,,V,Neither record proves payment. Check actual expenses.
+s07-P119-26,The city received $19.,,,W,No. State income withholding gives no city property tax receipt.
+s07-P119-27,The right proves the visit.,,,Y,No. A right alone cannot establish use. Seek a dated account of a visit.
+s07-P119-28,Omission rules out protection.,,,Z,No such conclusion follows. Broader words may apply through interpretation.
+s07-P119-29,Only the national rule supplies protection.,,,E,Entry under the national rule and an independent interpreter guarantee at state hearings under the state rule.
+s07-P119-30,All levels may issue licenses.,,,R,No licensing power is shown for the national grant office. National grant conditions and state licensing are distinct.
+s07-P119-31,Slower inflation means falling prices.,,,I,Employment rises. The labor force grows from 50 to 60. Four then six unemployed give 8% then 10%. Prices rise more slowly. Real output and real income rise while growth slows.
