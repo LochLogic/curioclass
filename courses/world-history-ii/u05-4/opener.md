@@ -19,30 +19,26 @@ Assign one priority. On 69 and 70 allow two minutes to write, two for evidence a
 
 - For day 69, check that the usher failed to apply a rule (AG), that asking for protection challenges consent despite defeat (Y), or that a financial measure cannot establish a military rescue (Z).
 - On 70 assign one test. For AA the commander’s veto limits the council’s power. For H compare a refuge worker’s report of attacks with Magee’s film of an injured civilian. In the fresh case the film documents care at one site despite denial. It cannot show the whole city. For AH check the decade between advances. For R distinguish occupying forces from descendants.
-- Protect fifty minutes each for 71 and 72. Extend each short period by five scheduled instructional minutes or move to a full block. Neither period includes an extra return.
+- Protect fifty minutes each for 71 and 72. Extend each short period by five scheduled instructional minutes or move to a full block. Day 71 hands nothing back.
 - Prepare reusable Choose and test cards before the unit (25 minutes). Follow Teacher key | Component repair bank for four hours of marking between 71 and 72 including freight. Circle gaps for written moves. File assigned cards privately, second face down. Give omissions evidence without diagnosis.
 
-**Separate instructional openings needed**
+**Returns around the sitting**
 
-Keep the sitting sealed and defer mapping until their respective openings are scheduled and completed. Neither is confirmed. Prepare covered prompts without checks (ten minutes per board ahead). File slips by number with one private cue during marking. Count nearly and not yet together.
-
-Pass and open folders in thirty seconds. Compare one error with its correction for three minutes and retry for two. If more than a third miss, use six and four. Guide the largest group. Others use their written contrast and one notebook retry. Secure writers compare policies or districts throughout, then test a second explanation. On the longer path include an alternative and the evidence needed to decide. Read checks in the last thirty seconds of retry. Collect by row in thirty seconds.
-
-Before 71 return E70. Assign one.
+E70 waits closed through day 71 and goes back in the day 72 folder with a one-line correction. Any writer may read it during the sixty-second opening. In the last seven minutes alone, a second Choose and test card comes first. A writer with no second card and a cue on E70 answers that one line below. Show the lines without checks on the Return prompts 70 board, prepared in ten advance minutes. Read the checks in the last half minute. Copy the line onto E70 for home.
 
 - Sequence. Compare an inverted pair with its dated order. [[s05-P70seq]]
 - Unchanging responses (error Q). Compare earlier and later policies. [[s05-P70policy]]
 - Shared ideology (error AF). Separate strategic benefit from political aims. [[s05-P70t]]
 - Hindsight (error W). Cover outcomes and weigh an earlier risk. [[s05-P70risk]]
-- Secure. [[s05-P70secure]]
+- Secure, by choice. [[s05-P70secure]]
 
 Check for crossing before protest before withdrawal without proof of cause, one changed supplier, temporary cooperation without proof of shared aims, or a threatened closure still open to negotiation. Secure writers should distinguish a continuing ban from a new one without inferring motives.
 
-Before mapping return E72. Never give a readiness check.
+E72 goes back in the day 73 Warm-up folders with a one-line correction. In the first five minutes of On your own that day, guide the largest group. Compare its error with the correction for three minutes and retry for two. Others align years on their maps. Prepare the Return prompts 72 board in ten advance minutes. Never give a readiness check.
 
 - Repetition (error X). Compare a headline with an inference from its evidence. [[s05-P72t]]
 - Equal gains (error T). Compare district totals against the overall claim. [[s05-P72t2]]
-- Secure. [[s05-P72secure]]
+- Secure, by choice. [[s05-P72secure]]
 
 Check for a documented hire without proof of overall success, fewer night hours despite a total gain, or a net gain of six in the east and unknown departures in the west.
 
