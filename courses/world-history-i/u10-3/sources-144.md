@@ -7,14 +7,24 @@ credit: Curio Class. Original writing and summaries. Background from Rankin and 
 ---
 # Arguments and open questions
 
-Rousseau, The Social Contract II.1. The people hold sovereignty together. The general will looks to the common interest.
+**1.** Rousseau, The Social Contract II.1. The people hold sovereignty together. The general will looks to the common interest.
 
-Voltaire, Treatise on Tolerance XXII. He urges people of different faiths to recognize one another as fellow humans.
+**2.** Voltaire, Treatise on Tolerance XXII. He urges people of different faiths to recognize one another as fellow humans.
 
-Wollstonecraft, A Vindication of the Rights of Woman, opening. Training women mainly to please others sacrifices development of their minds.
+**3.** Wollstonecraft, A Vindication of the Rights of Woman, opening. Training women mainly to please others sacrifices development of their minds.
 
-Émilie du Châtelet, translator’s preface to The Fable of the Bees, summarized by Elena Muceni. She criticized the exclusion of women from studying philosophy and science. In Foundations of Physics she examined principles of physics (Stanford Encyclopedia of Philosophy).
+**4.** Émilie du Châtelet, translator’s preface to The Fable of the Bees, summarized by Elena Muceni. She criticized the exclusion of women from studying philosophy and science. In Foundations of Physics she examined principles of physics (Stanford Encyclopedia of Philosophy).
 
 Phillis Wheatley to Samson Occom, 1774. She welcomes his defense of enslaved people’s rights. She says everyone longs for freedom. She recalls calls for liberty. She asks readers to consider how those speakers use power over people they enslave.
 
-Beside each of the first four selections, record the argument and an open question. Use the letter to challenge one gap in your notebook.
+Use one row per numbered selection. In your notebook, use Wheatley’s letter to challenge one gap.
+
+<table style="table-layout:fixed; break-inside:avoid">
+<thead><tr><th scope="col" style="width:.24in">#</th><th scope="col">Argument</th><th scope="col">Which group? What remains open and why?</th></tr></thead>
+<tbody>
+<tr style="height:1.22in"><th scope="row">1</th><td></td><td></td></tr>
+<tr style="height:1.22in"><th scope="row">2</th><td></td><td></td></tr>
+<tr style="height:1.22in"><th scope="row">3</th><td></td><td></td></tr>
+<tr style="height:1.22in"><th scope="row">4</th><td></td><td></td></tr>
+</tbody>
+</table>
