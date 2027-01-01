@@ -1,0 +1,16 @@
+---
+piece: blank
+course: world-history-i
+unit: 10.3
+version: draft
+credit: Curio Class. Original writing and summaries. Background from Rankin and Weise, World History Since 1500, chapter 5.
+---
+# Testing authority
+
+Stanford Encyclopedia of Philosophy, Enlightenment, and Brooks, The Enlightenment. Scientific inquiry encouraged people to test inherited ideas. Religious conflict raised questions about tolerance. Cheap print carried debate beyond small circles. Reason tests ideas against evidence. Progress means possible improvement through learning.
+
+John Locke, Second Treatise §§95 and 123. Free people must agree to join a political community. They seek protection for their lives, liberty and possessions. Natural rights belong to people simply because they are human.
+
+Montesquieu, The Spirit of the Laws XI.6, via the Stanford Encyclopedia of Philosophy. Liberty is at risk when the same power makes laws, enforces them and judges cases.
+
+Ideal ___ Example ___ Source ___ Origin ___

@@ -1,0 +1,20 @@
+---
+piece: blank
+course: world-history-i
+unit: 10.1
+version: draft
+credit: Curio Class. Original writing and summaries. See unit 10 source register.
+---
+# From invitation to law
+
+Parliament, Invasion and desertion. Some opponents of James II feared for Protestantism and questioned the succession. They invited William of Orange. In 1688 he invaded and James fled to France.
+
+Parliament, The Convention and Bill of Rights. William and Mary received the crown before the declaration became law in December 1689.
+
+English Bill of Rights, grant and speech provisions. Royal taxation must follow the terms Parliament grants. Debate in Parliament has protection against challenges outside it.
+
+House of Commons, History of the Parliamentary Franchise. County voting depended on property. Borough rules varied.
+
+National Army Museum, Nine Years War. Supporters of William and James fought in Scotland and Ireland. Consider whose viewpoint the label Glorious Revolution serves.
+
+Cause ___ → reason ___ → effect ___
