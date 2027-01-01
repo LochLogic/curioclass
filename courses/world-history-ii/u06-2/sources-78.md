@@ -14,9 +14,9 @@ Concentration camps held prisoners under brutal conditions, often for forced lab
 
 *Adapted from Rankin and Weise, World History Since 1500 (2022), chapter 13, pp. 175 to 176. CC BY 4.0. Shortened, camp functions and chronology corrected.*
 
-After invading Poland in 1939, German authorities confined Jews in segregated districts called ghettos. From June 1941 they also established ghettos in newly occupied parts of eastern Europe.
+After invading Poland in 1939, German authorities confined Jews in segregated districts called ghettos. From summer 1941 into 1942 they established more ghettos in newly occupied eastern Europe.
 
-*US Holocaust Memorial Museum, Introduction to the Holocaust (2024). Copyright, English summary only.*
+*US Holocaust Memorial Museum, Ghettos (2026). Copyright, English summary only.*
 
 **Second record | Museum chronology**  
 After Germany invaded the Soviet Union in June 1941, German units and collaborators carried out mass shootings of Jews. By August 1941 German units were murdering entire Jewish communities. On January 20, 1942, senior officials at Wannsee coordinated participation in mass murder already underway. Hitler was absent.
