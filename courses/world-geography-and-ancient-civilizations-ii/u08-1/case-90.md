@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 8.1
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Print behind the half slip. Read neutrally. Give writing space on the face.
+teacher_note: Print behind the half slip. Enlarge the strip across the reverse. Read neutrally. Students write short labels on the strip only.
 ---
 # One strip
 

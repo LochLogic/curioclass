@@ -8,7 +8,7 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 ---
 # Who changed the meeting day?
 
-Curio Class 2026 · made-up documents for comparison.
+Curio Class 2026 · original fictional documents for comparison.
 
 Notice. District voters elect delegates. Visitors may address them before business starts.
 
@@ -18,7 +18,7 @@ Contest code. Judges must give written reasons. A judge publishes reasons citing
 
 In Athens the assembly heard eligible citizens debate proposals before voting directly.
 
-World History Encyclopedia, Athenian Democracy. Curio Class 2026 summary.
+Curio Class 2026 voting comparison. Paraphrase only from World History Encyclopedia, Athenian Democracy.
 
 Explain how the visitor could influence the outcome without casting a ballot.
 

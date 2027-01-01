@@ -1228,9 +1228,9 @@ s08-E3,Calling it democracy proves universal participation.,,,M,Check the first 
 s08-E3,This account gives everyone's view.,,,Q,Check the first unsupported link against the evidence.
 s08-E3,Everyone who spoke cast a deciding vote.,,,G,Check the first unsupported link against the evidence.
 s08-P87,All dots mean one empire at both dates.,,,A,Check the first unsupported link against the evidence.
-s08-P88,The inland starting point was itself a seaport.,,,L,Check the first unsupported link against the evidence.
-s08-P89,Every free resident could vote.,,,D,Check the first unsupported link against the evidence.
-s08-P90,Drawing a name decided the policy.,,,E,Check the first unsupported link against the evidence.
+s08-P88,The inland starting point was itself a seaport.,,,L,"The village trip can stay on land through the Eurotas valley. The map links inland Sparta to Gythio, where the island trip needs a ship."
+s08-P89,Every free resident could vote.,,,D,"Adult male citizens could debate and vote in the assembly and needed further qualifications for juries. Women, foreign residents and enslaved people lacked all three rights. Voting tests who actually decides. Accept another supported judgment."
+s08-P90,Drawing a name decided the policy.,,,E,Chance could give different qualified citizens a turn to judge. The draw selected jurors. They decided the verdict.
 s08-P91,Everyone who spoke cast a deciding vote.,,,G,Check the first unsupported link against the evidence.
 s08-P92,Every group uses an identical ballot.,,,W,Check the first unsupported link against the evidence.
 s08-P95,Every Athenian woman stayed indoors.,,,I,Check the first unsupported link against the evidence.
@@ -1251,32 +1251,32 @@ s08-P87-4,The ground decides what everyone must do.,,,B,Check the response again
 s08-P87-5,Mark the square in Egypt.,,,A,Check the response against this evidence. Mark the filled dot by southern Italy. Accept the Sicily dot with the correct location identified.
 s08-P87-6,The ring marks the border of one lasting empire.,,,A,Check the response against this evidence. Settlements around 750 to 550 BCE reached distant coasts. Around 300 BCE squares show successor kingdoms in Egypt and western Asia. The ring toward the Indus marks cultural connections.
 s08-P87-7,Begin at the eastern ring and call it Greece.,,,x,Check the response against this evidence. Begin at Greece beside the Aegean and trace toward a supported western region such as Spain.
-s08-P88-1,Both docks must have the same ruler.,,,A,"Check the response against this evidence. Mark a triangle, a use such as loading boats and no evidence of a ruler."
+s08-P88-1,Both docks must have the same ruler.,,,A,"Triangle for a dock, a possible use such as loading and separate territories with no ruler named. For A dots show shared speech and the solid line marks the political boundary."
 s08-P88-2,Put the triangle below the hill.,,,x,Check the response against this evidence. Add a triangle to the left of the hill on this north-up sketch.
-s08-P88-3,The squares show one state.,,,A,Check the response against this evidence. Mark a square. People could unload supplies. The key leaves authority unknown.
+s08-P88-3,The squares show one state.,,,A,"Square for landing, a use such as unloading and separate territories with rulers unnamed. For A stars show shared speech and the dashed line divides territories. On the river accept rings for stops, crosses for language and a double boundary with the same limits."
 s08-P88-4,Start the boat in Athens itself.,,,x,Check the response against this evidence. Link Athens to nearby Piraeus over land.
 s08-P88-5,Sparta was the port.,,,L,Check the response against this evidence. Sparta lay inland in the Eurotas valley. People could travel overland to Gythio before boarding.
-s08-P88-6,A mountain forced everyone to trade.,,,B,Check the response against this evidence. Harbors toward two gulfs gave sea access. People could carry pottery or their language.
+s08-P88-6,A mountain forced everyone to trade.,,,B,Corinth could reach two gulfs from the isthmus. The dashed sea path from Greece reaches the settlement near Sicily. Accept another supported settlement route. Travelers might exchange pottery or language.
 s08-P89-1,The pass made everyone move away.,,,B,Check the response against this evidence. Travelers could cross or detour. They might learn a weaving pattern from residents.
 s08-P89-2,Only shelter could matter.,,,x,Check the response against this evidence. Potters could load clay there. Accept another plausible competing reason.
-s08-P89-3,There was nobody to meet.,,,K,Check the response against this evidence. A traveler could choose the gentler path and meet local makers to share techniques.
+s08-P89-3,There was nobody to meet.,,,K,"Either track with a reason and contact with local makers works. A gentler climb eases carrying loads, or the shorter track saves distance. For L instead, trace land from inland Pine to Bay and mark boarding at Bay."
 s08-P89-4,The speaker represents every voice.,,,Q,"Check the response against this evidence. A group whose own account is absent, such as women or foreign residents. Accept supported alternatives."
-s08-P89-5,All free adults voted.,,,D,Check the response against this evidence. Identify recognized adult male citizens.
+s08-P89-5,All free adults voted.,,,D,B may vote. Underline recognized adult male citizen or the decisive word citizen. The visitor lacks that status.
 s08-P89-6,Every team member picks the dates directly.,,,G,Check the response against this evidence. The captains decide for the team. Eligible citizens themselves decide in the assembly.
 s08-P89-7,What city does the speech praise?,,,x,"Check the response against this evidence. For example, how could a citizen qualify for jury service? Accept any genuine gap."
-s08-P90-1,The polis disappears with its hall.,,,C,Check the response against this evidence. A political community can still govern its territory. Recognized adult male citizens had the assembly vote.
+s08-P90-1,The polis disappears with its hall.,,,C,The community can govern its territory outside the hall. Recognized adult male citizens had assembly votes. For M the democratic name did not remove the exclusion of women from that vote.
 s08-P90-2,The report came before the voyage.,,,x,"Check the response against this evidence. Spring voyage first, winter report second."
-s08-P90-3,Everyone on the hill gains a vote.,,,D,Check the response against this evidence. Only the meeting location changes. No change in the community or eligibility follows.
+s08-P90-3,Everyone on the hill gains a vote.,,,D,Only the meeting location changes. Community and eligibility do not change. For M the democratic label cannot give foreign residents the assembly vote reserved for adult male citizens.
 s08-P90-4,Every account must include every change.,,,Q,Check the response against this evidence. The reorganization of citizen groups might receive less attention. Accept a supported alternative.
-s08-P90-5,The assembly handled both jobs identically.,,,O,Check the response against this evidence. Special citizen lawmakers handled laws.
-s08-P90-6,Every arrangement gives everyone a vote.,,,M,"Check the response against this evidence. In democracy eligible citizens share decisions, in oligarchy a few rule and in tyranny one person seizes control."
+s08-P90-5,The assembly handled both jobs identically.,,,O,Mark B. Special citizen lawmakers handled general laws such as the contract proposal. The assembly votes on A because the honor is a decree.
+s08-P90-6,Every arrangement gives everyone a vote.,,,M,A is tyranny because one commander seizes power. B is democracy because eligible citizens decide. C is oligarchy because a few families control decisions.
 s08-P90-7,A draw approves the stair.,,,E,Check the response against this evidence. The council prepares business before assembly debate and a vote by eligible citizens.
-s08-P91-1,A draw adopted a proposal.,,,E,"Check the response against this evidence. Separate the reforms, preparation from decision, people from policy, or access to the record from justice, as assigned."
+s08-P91-1,A draw adopted a proposal.,,,E,"Use only the assigned branch. O council prepares and assembly votes. E a draw selects people, a vote decides policy. F Solon issued written laws before Cleisthenes reorganized citizen groups and council. N drawing chooses by chance while voters elect a general. P writing down a ban still denies renters a voice. Purpose compare the filing date with the posted deadline to contest a late filing."
 s08-P91-2,Use an unbroken line for the dotted path.,,,x,Check the response against this evidence. Repeat the dotted line and label it footpath.
-s08-P91-3,The two reformers signed one document.,,,F,"Check the response against this evidence. A decree points to the assembly, a juror draw selects a person, a changed council points to Cleisthenes, or a public copy allows comparison."
+s08-P91-3,The two reformers signed one document.,,,F,Use only the assigned clue. O the assembly votes on a decree after council preparation. E drawing jurors selects people who judge. F the enlarged council belongs to Cleisthenes after Solon’s laws. N the random token picks the clerk by chance without an election. P the written appeal rule denies nonowners a hearing. Purpose compare the charge with the posted fee to contest the excess.
 s08-P91-4,Publication makes the ban fair.,,,P,Check the response against this evidence. An entrant can check the reasons against the rule. The rule still excludes newcomers regardless of merit.
 s08-P91-5,The largest count always has a majority.,,,x,Check the response against this evidence. No. Four leads but six are needed for more than half of ten.
-s08-P91-6,Visitors appoint the delegates.,,,G,Check the response against this evidence. District voters elect delegates.
+s08-P91-6,Visitors appoint the delegates.,,,G,A as district voter chooses delegates. C as elected delegate votes on business. Speaking as a visitor gives B neither role.
 s08-P91-7,Visitors at both meetings decide.,,,G,Check the response against this evidence. Eligible adult male citizens would debate and vote directly rather than elect delegates to decide the issue.
 s08-P91-8,All speakers decide at both stages.,,,G,Check the response against this evidence. Choosing delegates and their later decision are separate. In a direct vote eligible citizens decide the issue themselves.
 s08-P92-1,Senior officers can skip filing.,,,U,Check the response against this evidence. Both senior and junior officers must file. Board members decide.
@@ -1299,3 +1299,11 @@ s08-P94-3,The teacher must pick a favorite order without evidence.,,,V,Check the
 s08-P94-4,Mark only what we hope will happen.,,,J,"Check the response against this evidence. Mark the concrete trial or handoff that was actually chosen, apart from its prediction."
 s08-P94-5,The plan proves we did it.,,,J,Check the response against this evidence. Document the actual trial under recorded conditions or a witnessed handoff. Credit only steps that took place.
 s08-P94-6,A prediction proves that the event occurred.,,,J,"Check the response against this evidence. Match the event to the date and to a witness, observation or acknowledgment. Preserve uncertainty if records differ."
+s08-P88-7,The ridge leaves only one possible route.,,,B,Trace the land route around the ridge and the water route between landings. A narrow valley can delay carts and a blocked landing can prevent boarding. Accept other limits tied to each route.
+s08-P89-3,Board at Pine.,,,L,Pine is inland. Follow the overland leg to Bay before boarding.
+s08-P90-1,Democracy gave women a vote.,,,M,Test the label against the rule excluding women from assembly votes.
+s08-P90-3,Democracy gave foreign residents a vote.,,,M,Test the label against the rule excluding foreign residents from assembly votes.
+s08-P91-1,The officer won an election.,,,N,Distinguish random selection from voters choosing a candidate.
+s08-P91-1,The rule is fair because it is written.,,,P,The written rule still excludes renters.
+s08-P91-3,The clerk won an election.,,,N,Distinguish random selection from voters choosing a candidate.
+s08-P91-3,The rule is fair because it is written.,,,P,The written rule still excludes nonowners.

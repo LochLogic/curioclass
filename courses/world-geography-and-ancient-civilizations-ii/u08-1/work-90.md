@@ -16,19 +16,19 @@ Later Cleisthenes changed the groups organizing citizenship and enlarged the cou
 
 Athenian Constitution 21, late fourth century BCE, public domain. Curio Class 2026 reform note.
 
-In fifth-century Athens the council prepared business before eligible citizens debated and voted in the assembly. In the fourth century special citizen lawmakers handled laws. The assembly still voted on decrees, decisions on public business.
+In fifth-century Athens the council prepared business for assembly debate and voting by eligible citizens. In the fourth century special citizen lawmakers handled laws. The assembly voted on decrees.
 
-Blackwell, Athenian Democracy. Curio Class 2026 procedural summary.
+Curio Class 2026 procedure comparison. Paraphrase only from Blackwell, Athenian Democracy.
 
-A draw filled many offices and assigned jurors to hear cases and judge them. Elections filled some positions, including generalships.
+Draws filled many offices and selected jurors to judge cases. Voters elected generals.
 
 Athenian Constitution 61 and 63, public domain. Curio Class 2026 selection note.
 
-Compare democracy among citizens, oligarchy under a few and tyranny under one person taking power outside established rules.
+Invented governments. In A a commander seizes power alone. In B eligible citizens vote on policy. In C five families decide everything.
 
-World History Encyclopedia, Ancient Greek Government. Curio Class 2026 comparison.
+Curio Class 2026 comparison. World History Encyclopedia, Ancient Greek Government, paraphrase only.
 
-What could a draw for jury service reveal about access to power?
+What does a jury draw reveal about access to power? What did the draw decide, and what did the jurors decide?
 
 Evidence __________________________
 

@@ -8,8 +8,8 @@ teacher_note: Print behind the half slip. Read neutrally. Give writing space on 
 ---
 # Who belongs?
 
-A · Athens makes its own decisions for streets in town and outlying farms.
+A · Invented cases. Athenian officials settle disputes over a town street and a path between outlying farms. Neither ruling needs another state’s permission.
 
-B · A free foreign resident repairs carts on one of those farms. Made-up resident.
+B · A free foreign resident repairs carts there.
 
 Explain who governs town and farms. Include the repairer’s vote and two activities for eligible citizens. Curio Class 2026 after Athenian Constitution and Western Civilization, chapter 3.

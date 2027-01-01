@@ -16,15 +16,15 @@ Natural Earth public-domain coasts. Curio Class 2026 sketch for tracing. Greece 
 
 Around 1200 BCE, Mycenaean centers included Athens and Mycenae. Around 750 to 550 BCE, Greek settlers established communities from Sicily and southern Italy to Spain, North Africa and the Black Sea. People already living in these regions traded with newcomers or resisted them.
 
-Metropolitan Museum and Museum of Cycladic Art, settlement histories. Curio Class 2026 summary.
+Curio Class 2026 settlement comparison. Paraphrase only from Metropolitan Museum and Museum of Cycladic Art histories.
 
 After Alexander’s conquests, successor kingdoms ruled parts of Egypt and western Asia. By about 300 BCE Greek cultural connections reached east toward the Indus.
 
-Metropolitan Museum, Hellenistic art history. Curio Class 2026 summary.
+Curio Class 2026 reach summary. Paraphrase only from Metropolitan Museum, Hellenistic art history.
 
 Pericles presents Athens as governed for the many. Thucydides reconstructs this public tribute to the war dead in the fifth century BCE.
 
-Thucydides 2.37, public domain. Curio Class 2026 summary.
+Curio Class 2026 tribute for discussion. Thucydides 2.37, public domain.
 
 Trace one link and explain why its date matters.
 

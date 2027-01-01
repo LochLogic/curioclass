@@ -10,11 +10,11 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 
 In a wartime tribute, Pericles praises the many who share in public affairs. Whose participation would test that praise?
 
-Thucydides 2.37, fifth century BCE, reconstructed speech, public domain. Curio Class 2026 summary.
+Thucydides 2.37, fifth century BCE, reconstructed speech, public domain. Curio Class 2026 summary for testing participation.
 
-A polis was a political community with its own government and territory. In democratic Athens, adult male citizens could speak and vote directly in the assembly. Qualified citizens could also serve on juries. Women could belong to citizen families without that vote. Enslaved people and foreign residents also lacked it.
+A polis governed its community and territory. In democratic Athens adult male citizens could debate and vote in the assembly. Jury service required additional qualifications. Women, even in citizen families, foreign residents and enslaved people had neither assembly rights nor jury service.
 
-World History Encyclopedia, Polis and Athenian Democracy. Curio Class 2026 participation summary.
+Curio Class 2026 participation guide. Paraphrase only from World History Encyclopedia, Polis and Athenian Democracy.
 
 Membership rules changed. Cleisthenes reorganized people into new groups. Later, a law under Pericles restricted citizenship by parentage.
 
@@ -22,7 +22,7 @@ Athenian Constitution 21 and 26, late fourth century BCE, public domain. Curio C
 
 Made up. A team elects two captains to choose tournament dates for everyone.
 
-Sort debate, voting and jury service by eligibility. Which best tests the speech?
+For adult male citizens, women, foreign residents and enslaved people, sort assembly debate, voting and jury service by eligibility. Which activity best tests the speech? Explain.
 
 Evidence __________________________
 
