@@ -29,14 +29,14 @@ Use five warm-up minutes and the first five teaching minutes. During Teach spend
 
 | Day | First try | Second try and what to check |
 |---|---|---|
-| 129 J | Trace the clerk’s claim to its source. | Invented ledger. Sales rose. Only merchants signed. Whose consent remains unknown? Check for growers. |
+| 129 J | Trace the clerk’s claim to its source. | Invented ledger. Sales rose. Only merchants signed. Whose consent remains unknown? Check for growers. Then say that in Banda the record shows force. |
 | 130 D | Can both line counts fit a larger blur? | Check for a second possible cause of the smudge. |
 | 130 K | Does enlargement separate the lines? | Check that the enlarged blot still leaves the count unknown. These lenses could not resolve most individual viruses. |
 | 130 N | Change the starting point of an investigation. | Start a new path from a failed repeat. Check the first arrow leads to another question or test. |
 | 131 D | The same spot recurs through the same glass. Mark both possible causes. | A streak appears in one view. Check for a second plausible cause, such as a lens scratch or a stripe on the object. |
 | 131 O | After the signed entry, check that the 1627 loan shows access but leaves use open. | The shelf list locates another book. Check that it establishes neither personal access nor use. |
 | 131 P | Compare Moon plans for center and method before explaining Maragha. | Compare Mars rules. Check for Earth in both and a switch from adding to subtracting. |
-| 131 E | Ask who helped the 1276 project and how before recalling Guo. | Use the invented workshop entry. Check for 1624 and how the assistant’s lens grinding helped the observer. |
+| 131 E | Ask whose work made the 1276 project possible and how before recalling Guo. | Use the invented workshop entry. Check for 1624 and how the assistant’s lens grinding helped the observer. |
 | 132 D | Check for east from both starts and uncertainty. | Check for west from both starts with position still open. |
 | 132 E | Check credit for Lin’s 1638 winds and a changed 1642 departure under a headwind. | Check that Sora’s 1635 depth report explains the 1643 choice and the new sandbar prompts a safe change. |
 | 133 F | Compare matching headings at both ports. | On the spare grid mark 40° N at 30° E and 32° E. Draw east from each. What can’t the heading settle? Check for both starts and unknown longitude. |

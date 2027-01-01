@@ -7,26 +7,29 @@ credit: ours
 ---
 # Audience change | rehearsal
 
-Speaker and listener  
-_________________________________________________
+Speaker’s folder number ________    Listener’s number ________
 
 Phrase to adjust and why  
 _________________________________________________
 
-Sketch space  
 _________________________________________________
 
-_________________________________________________
+Sketch space
 
-_________________________________________________
+{tall}
 
 Clip location and playback check  
 _________________________________________________
 
-Orientation, volume and clear words  
+Rehearsal note on orientation, volume and clear words  
 _________________________________________________
 
-Listener note  
+**Exit listener.** Mark Y or N as you listen. Leave unseen or unheard parts blank.
+
+Formal talk: one supported finding ___   Oriented to listener ___  
+Audible ___   Clear words ___   Visual clarifies finding ___   Clip clarifies finding ___
+
+Informed partner: note the changed phrase or write “same.”  
 _________________________________________________
 
 Teacher focus  
