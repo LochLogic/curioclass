@@ -3,9 +3,11 @@ piece: blank
 course: world-history-ii
 unit: 6.1
 version: draft
-credit: ours
+credit: Adapted from John Rankin and Constanze Weise, World History Since 1500, ETSU, CC BY 4.0. Chapter 13, pp. 177 to 178, 181 to 182, 185. https://dc.etsu.edu/etsu-oer/13/
 ---
 # Two theaters
+
+<style>body.student {font-size:12pt;line-height:1.1} .student p {margin:.25em 0} .student td,.student th {padding:2px 4px} .student svg {max-width:100%;height:auto}</style>
 
 **August 1941 | Occupation**  
 German forces controlled much of France, including its northern coast. Shade that coast. Military occupation means control by an outside army.
@@ -14,15 +16,17 @@ German forces controlled much of France, including its northern coast. Shade tha
 
 Grid steps are ten degrees. Read latitude north first. Longitude increases eastward from zero on these grids. Bars apply only at the stated latitudes. Dots enlarge small islands. Coastlines are approximate.
 
-**Atlantic Charter | August 14, 1941, English, clauses 3 and 6**  
+**Atlantic Charter | Roosevelt and Churchill, August 14, 1941**  
 Britain and the US supported people choosing their government and hoped for peace in safety after Nazi defeat. Whose freedom could that protect?
 
-**Museum chronology | parallel timeline**  
+English diplomatic statement, clauses 3 and 6. Public domain, summarized.
+
+**Parallel timeline | Chapter 13, shortened into two theaters**  
 Trace each change on the appropriate grid. For events beyond the frame use a margin arrow. Add the years to both lanes on one scale.
 
 | Year | Europe | Pacific and Asia |
 |---|---|---|
-|1939|Germany invades Poland from the west. Soviet forces enter from the east.|War continues in China.|
+|1939|Germany invades Poland September 1. Soviet troops enter from the east September 17.|War continues in China.|
 |1940|German forces enter France. Britain faces air attacks.|Japan moves into northern French Indochina.|
 |1941|Germany invades the Soviet Union. Soviet forces fight alongside Britain.|Japan attacks Hawaii beyond the eastern edge. The US enters the war.|
 |1942|German forces reach the Volga near 49°N, 44°E.|US forces halt a Japanese advance near Midway beyond this grid.|
@@ -34,4 +38,6 @@ Germany, Italy and Japan formed the main Axis partnership. Italy left it in 1943
 
 Reversal __________ Evidence __________ Uncertainty __________
 
-Curio Class summaries from the Charter and museum war timelines. Present coasts simplified from public-domain map data.
+US Holocaust Memorial Museum, Key Dates and Axis Powers, paraphrases only. Northern Indochina from US diplomatic history, Japan, vol. II, document 237. Surrender from the National Archives. Both public domain, summarized. Modern coasts simplified from public-domain data.
+
+Adapted from John Rankin and Constanze Weise, World History Since 1500, ETSU, CC BY 4.0. Chapter 13, pp. 177 to 178, 181 to 182, 185. https://dc.etsu.edu/etsu-oer/13/

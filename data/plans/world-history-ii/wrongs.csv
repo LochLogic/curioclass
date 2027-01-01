@@ -825,7 +825,7 @@ s06-P73h,A promise by itself proves success.,,,x,Check the evidence for this rea
 s06-P74w,Sixteen must be available today.,,,x,Check the evidence for this reasoning. Accept other supported responses.
 s06-P74a,Which year came first?,,,x,Check the evidence for this reasoning. Accept other supported responses.
 s06-P74b,A later surrender was the German aim.,,,x,Check the evidence for this reasoning. Accept other supported responses.
-s06-P74r,The European margin.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74r,Use the eastern margin because the longitude is east.,,,x,Check the evidence for this reasoning. Accept other supported responses.
 s06-P74c,Both sources must report every loss in numbers.,,,x,Check the evidence for this reasoning. Accept other supported responses.
 s06-P74s1,The month alone explains the change.,,,x,Check the evidence for this reasoning. Accept other supported responses.
 s06-P74s2,Damage meant every field closed.,,,x,Check the evidence for this reasoning. Accept other supported responses.
@@ -972,3 +972,6 @@ s06-P75a,Japanese forces took Singapore from Britain in 1942.,,,,Practice only. 
 s06-P75r,"Taking the hilltop ended the war, so the trucks were safe.",,,A,Use only for a claim of immediate total victory.
 s06-P75b,The railway builders chose the project because they wanted supplies. The women and girls could leave freely.,,,,Practice only. This misreading has no separate group in the unit register.
 s06-P75d,Both are prisoners of war because they carry timber under force.,,,,Practice only. This misreading has no separate group in the unit register.
+s06-P74aa,June 9 belongs in the Atlantic and June 8 in the Pacific.,,,AA,Use only for this reasoning. Accept other supported answers.
+s06-P76u,The song lessons prove all children supported the occupation.,,,U,Use only for this reasoning. Accept other supported answers.
+s06-P76e,A single victory made every later agreement unnecessary.,,,x,Use only for this reasoning. Accept other supported answers.

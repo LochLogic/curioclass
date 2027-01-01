@@ -5,8 +5,14 @@ unit: 6.1
 version: draft
 credit: ours
 ---
-# Iwo Jima | Second account
+# Iwo Jima | Second account, February to March 1945
 
-Pacific war museum campaign account. Japanese forces used the island’s rugged landscape to build protected firing positions. Marines had to clear positions one at a time. The raising of a flag came while combat continued. In March a US bomber landed on the island. The battle lasted into late March. Compare a photograph of one captured position with the full campaign chronology.
+Japanese forces fortified rough terrain. Marines cleared positions one by one.
 
-Curio Class summary. Record a limit on the survey. __________
+**Photograph, February 23.** Joe Rosenthal photographed men raising a US flag on Mount Suribachi.
+
+**Campaign record.** A US bomber landed March 4. The last attack began March 25. The battle ended March 26.
+
+What can the dated flag photograph establish? What does the campaign chronology show that the photograph cannot?
+
+National Museum of the Pacific War, Battle of Iwo Jima. Photo described only. Historical summary, paraphrase only. Record a limit on the survey. __________
