@@ -8,6 +8,12 @@ credit: ours
 
 # Basin model
 
+<style>
+body.student .sketch.tall {height:2.6in; break-inside:avoid}
+body.student p {margin:.06in 0}
+body.student pre {margin:.04in 0}
+</style>
+
 Name ____________________   Date __________
 
 Invented for practice. Gypsum contains calcium and sulfate. A concentration in mg/L gives milligrams per liter.
@@ -42,7 +48,7 @@ Surface ____________________  Cue [ E M C L + ? ]
 
 {tall}
 
-Energy and light ____________  Cue [ E M C L + ? ]
+<p style="break-before:page">Energy and light ____________  Cue [ E M C L + ? ]</p>
 
 {tall}
 
