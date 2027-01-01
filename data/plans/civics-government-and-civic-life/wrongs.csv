@@ -1048,3 +1048,55 @@ sC-E97-3,Congress may do anything useful.,,,,Link the lab’s job to the grant a
 sC-E97-4,A bank ruling settles every lab proposal.,,,,Distinguish a directly named power from a comparison across cases.
 sC-X98,The performers speak for everyone.,,,,Underline who benefits. Name what the other side could lose.
 sC-X99,Every vote must now be unanimous.,,,,Link the old problem to the new power. Check which votes qualify.
+s07-X100,All can issue the license.,,,R,Check state and national work. All levels of government have identical powers.
+s07-X100,Only the county provides care.,,,S,Check state and national work. Each public service belongs exclusively to one level.
+s07-X101,Usefulness alone authorizes both.,,,B,Check listed powers and means under different grants. Implied means any desired power.
+s07-X101,A mayor grants both powers.,,,L,Check listed powers and means under different grants. Municipal officials create federal and state constitutional authority.
+s07-X102,Reservation cancels the ban.,,,C,Check powers left to states or people and constitutional limits. States may ignore federal rights.
+s07-X102,Town leaders founded the system.,,,L,Check powers left to states or people and constitutional limits. Municipal officials create federal and state constitutional authority.
+s07-X103,State law created both governments.,,,D,"Check origins, functions and structures of three governments. Tribes are towns."
+s07-X104,The treaty proves fishing happens today.,,,Y,"Check origins, functions and structures of three governments. A treaty text alone proves a right is exercised today."
+s07-X105,All three directly say the same thing.,,,M,Check rights texts and governmental reach. All rights texts have identical wording and governmental reach.
+s07-X105,The state text adds no protection.,,,E,Check rights texts and governmental reach. Only federal texts protect rights.
+s07-X106,Both cover exactly the same cases.,,,M,Check additional express state protections. All rights texts have identical wording and governmental reach.
+s07-X107,Different wording rules out federal protection.,,,Z,Check additional express state protections. No express federal words means no federal protection.
+s07-X108,The governor decides the lawsuit.,,,K,"Check state leadership and branch jobs. Legislative, executive and judicial functions are interchangeable."
+s07-X109,City council can reverse this judgment.,,,T,Check lower and highest courts and review. Every locally situated public institution is part of town government.
+s07-X110,The mayor alone votes funds.,,,K,"Check local bodies and jurisdiction. Legislative, executive and judicial functions are interchangeable."
+s07-X110,The town runs the court.,,,T,Check local bodies and jurisdiction. Every locally situated public institution is part of town government.
+s07-X111,A fair draw works for either.,,,F,Check procedures by civic purpose in six settings. Any decision procedure serves any purpose.
+s07-X112,The $17 pays town property tax.,,,W,Check examples of tax-supported facilities and services. A pay-stub tax entry establishes town property-tax revenue.
+s07-X112,Fire crews rely only on gifts.,,,N,Check examples of tax-supported facilities and services. Public services rely only on voluntary gifts.
+s07-X113,Tax money makes it pure.,,,G,Check external benefits and costs in markets. Every public service is a pure public good.
+s07-X113b,Only the shop benefits.,,,O,Check external benefits and costs in markets. Only a transaction payer experiences its benefits or costs.
+s07-X114,Both can rise without cuts.,,,J,Check examples of tax-supported facilities and services. Every good proposal fits within a finite budget.
+s07-X114,The town already spent 18.,,,V,Check examples of tax-supported facilities and services. A recommended budget amount is actual expenditure.
+s07-X115,The printer pays less.,,,H,"Check rates, borrowing and investment incentives. Higher rates help borrowers by lowering their costs."
+s07-X115,The old payment rises.,,,P,"Check rates, borrowing and investment incentives. Higher rates raise every investment return automatically."
+s07-X116,More employed people force the rate down.,,,X,Check data to evaluate six economic measures. Employment and the unemployment rate always move in opposite directions.
+s07-X116b,Count all nonworkers.,,,Q,Check data to evaluate six economic measures. Everyone without a job counts as unemployed.
+s07-X117,All three fit.,,,J,Check group and community costs and benefits. Every good proposal fits within a finite budget.
+s07-X119,Signatures automatically change the hours.,,,F,Check procedures by civic purpose in six settings. Any decision procedure serves any purpose.
+s07-E1,Both have identical powers.,,,R,Check state and national work. All levels of government have identical powers.
+s07-E1b,Each service belongs to just one level.,,,S,"Check responsibilities for rights, policing, assistance and schools. Each public service belongs exclusively to one level."
+s07-E2,A mayor creates both governments.,,,L,Check federal and state constitutional authority. Municipal officials create federal and state constitutional authority.
+s07-E3,Useful means need no authority.,,,B,Check listed powers and means under different grants. Implied means any desired power.
+s07-E4,States may ignore federal rights.,,,C,Check powers left to states or people and constitutional limits. States may ignore federal rights.
+s07-E5,The Tribe is a town.,,,D,"Check origins, functions and structures of three governments. Tribes are towns."
+s07-E6,All four have identical reach.,,,M,Check rights texts and governmental reach. All rights texts have identical wording and governmental reach.
+s07-E6b,Only federal text supplies school protections.,,,E,Check additional express state protections. Only federal texts protect rights.
+s07-E7,Judges enact the appropriation.,,,K,"Check state leadership and branch jobs. Legislative, executive and judicial functions are interchangeable."
+s07-E7a,Agency makes the appropriation.,,,K,"Check governor and agency implementation. Legislative, executive and judicial functions are interchangeable."
+s07-E7b,Senators decide the lawsuit.,,,K,"Check members and work of legislative chambers. Legislative, executive and judicial functions are interchangeable."
+s07-E7c,Mayor can reverse a state judgment.,,,T,Check lower and highest courts and review. Every locally situated public institution is part of town government.
+s07-E8,All are town departments.,,,T,Check local bodies and jurisdiction. Every locally situated public institution is part of town government.
+s07-E8b,Any procedure works everywhere.,,,F,Check procedures by civic purpose in six settings. Any decision procedure serves any purpose.
+s07-E9,Only gifts fund these services.,,,N,Check examples of tax-supported facilities and services. Public services rely only on voluntary gifts.
+s07-E10,Both fit and nobody loses.,,,J,Check group and community costs and benefits. Every good proposal fits within a finite budget.
+s07-E11,Only buyers benefit.,,,O,Check external benefits and costs in markets. Only a transaction payer experiences its benefits or costs.
+s07-E11,Both policies should raise quantity.,,,U,Check external benefits and costs in markets. A spillover policy must increase every market quantity.
+s07-E12,Higher rates lower borrowing costs.,,,H,"Check rates, borrowing and investment incentives. Higher rates help borrowers by lowering their costs."
+s07-E12,All existing payments rise.,,,P,"Check rates, borrowing and investment incentives. Higher rates raise every investment return automatically."
+s07-E13,Prices fell.,,,I,Check data to evaluate six economic measures. Lower inflation means falling prices.
+s07-E13,Employment gains force unemployment down.,,,X,Check data to evaluate six economic measures. Employment and the unemployment rate always move in opposite directions.
+s07-E13,Every nonworker is unemployed.,,,Q,Check data to evaluate six economic measures. Everyone without a job counts as unemployed.
