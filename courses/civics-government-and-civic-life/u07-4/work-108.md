@@ -7,13 +7,19 @@ credit: ours
 ---
 # Who can change the archive law?
 
-Constitutional directory, December 2026. Massachusetts Part II chapters I and II. General Court → Senate (senators) and House of Representatives (representatives). Governor leads the executive branch.
+December 2026. Massachusetts Part II chapters I and II. General Court → Senate (senators) and House of Representatives (representatives). Governor leads the executive.
 
-Washington Articles II and III. Legislature → House of Representatives and Senate. Representatives sit in the House and senators in the Senate. Executive → governor and agencies. Nebraska instead uses one legislative chamber.
+Washington Articles II and III. Legislature → House of Representatives and Senate. Representatives sit in the House, senators in the Senate. Executive → governor and agencies. Nebraska uses one chamber.
 
-Invented for practice. Fishing notice. Section 2 of the fishing law authorizes our agency to issue licenses. Signed, licensing director. Underline the source of permission.
+Curio Class summarizes public domain constitutions and paraphrases Nebraska Legislature, On unicameralism.
 
-A state law requires an archive to open weekly. Staff want monthly openings. Compare the chamber roster with the executive chain. Defend who can change the law.
+**Our state ___** Legislative directory, date ___ Chambers and members ___
+
+Executive chart, date ___ Leader ___ Agency and duty ___
+
+**Invented for practice.** Fishing notice. Section 2 of the fishing law authorizes our agency to issue licenses. Signed, licensing director.
+
+A state law requires weekly archive openings. Staff want monthly openings.
 
 |Branch|Office|Power|
 |---|---|---|

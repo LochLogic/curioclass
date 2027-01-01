@@ -1151,25 +1151,25 @@ s07-P107-6,Conditions cannot change coverage.,,,x,"For example, omitting the aut
 s07-P108-1,Lawmakers must run every service they create.,,,K,The executive branch implements the law. At state level the governor leads the executive branch.
 s07-P108-2,The licensing director’s signature creates the authority.,,,K,Section 2 of the fishing law authorizes the agency.
 s07-P108-3,The missing word settles the case.,,,Z,A court would need to apply the broad protection to the facts of the search. Silence about lockers alone cannot resolve it.
-s07-P108-4,Each chamber belongs to a different branch.,,,K,Washington and Massachusetts each have a House with representatives and a Senate with senators. The governor leads the executive. Nebraska has one chamber.
+s07-P108-4,The governor leads a second Nebraska chamber.,,,K,The senator belongs in the Washington Senate and the representative in the Massachusetts House of Representatives. Nebraska has one chamber. The governor leads the executive branch.
 s07-P108-5,Staff can change the statute by revising the calendar.,,,K,Washington representatives and senators can change it by legislation. The governor leads execution. Staff may choose opening details within the law but cannot switch to monthly access. Accept a documented local equivalent.
 s07-P108-6,Its name proves all its powers.,,,K,"Use its authorizing law, as in the licensing example. A chart can locate an office without listing all its powers."
 s07-P109-1,Late notice is the ruling.,,,x,Box cancellation of the fine and underline the late notice.
-s07-P109-2,The witness spoke on April 8.,,,x,March 2 is the trial transcript date.
+s07-P109-2,The witness spoke on April 8 in the Court of Appeals.,,,x,Washington Superior Court heard the contract witness on March 2.
 s07-P109-3,The judge implements the form change.,,,K,The agency changes the form under the permit law. The judge decides the notice issue separately.
 s07-P109-4,The first review belongs to the nearest town.,,,T,Both start with Superior Court. Washington lists Court of Appeals and Massachusetts lists Appeals Court. Possible marks conditional further review.
-s07-P109-5,The appeal docket contains the first witness testimony.,,,x,"Washington Superior Court heard the March 2 witness. The Court of Appeals reviews and the state Supreme Court may grant review. Massachusetts uses Superior Court, Appeals Court and possible Supreme Judicial Court review. Accept an accurate local comparison."
+s07-P109-5,The June 12 filing puts testimony in the Court of Appeals.,,,x,"The May 6 injury transcript places testimony in Washington Superior Court. The Court of Appeals reviews and the Washington Supreme Court may grant further review. Massachusetts uses Superior Court, Appeals Court and possible Supreme Judicial Court review. Compare the dated class route, including any direct review."
 s07-P109-6,Every request guarantees another hearing.,,,x,The guide describes possible review. The highest court need not take every request on this route.
 s07-P110-1,The judge belongs to town government.,,,T,Judicial is the branch. Federal is the level.
 s07-P110-2,The mayor’s address establishes school authority.,,,T,"Massachusetts General Laws chapter 71, section 37 gives the committee district policy work."
 s07-P110-3,The town reviews it because the courthouse is nearby.,,,T,Superior Court belongs to Washington’s state system. Its ordinary civil reviewer here is the Court of Appeals.
 s07-P110-4,The mayor’s election proves the mayor alone makes laws.,,,K,Boston’s charter explains mayoral election and school committee appointment. The council directory names the legislative body. Accept documented local differences.
-s07-P110-5,A local listing proves the town controls every service.,,,T,"For example, the Boston charter establishes who appoints the school committee. Chapter 71 establishes district policy authority. The charter alone cannot show both. Accept supported local findings and explicit unknowns."
+s07-P110-5,The mayor appoints committee members so the mayor hires the superintendent.,,,T,"Massachusetts chapter 71 §37 gives the school committee power to select the superintendent. It omits the Boston voting threshold. Charter §72 requires a majority of the full committee. Neither summary identifies the person chosen. Accept a different documented local service with a supported duty, distinct contributions from two cited records and an explicit unknown."
 s07-P110-6,Check only the street address.,,,T,"Identify a specific gap and an appropriate authority, such as a state court directory for a courthouse. Accept a relevant local source."
 s07-P111-1,Speed always makes the best decision.,,,F,Hearing affected people may reveal needs that a quick decision misses. Accept a specific benefit.
 s07-P111-2,Every visitor has that power.,,,F,Voting association members have that power under this rule.
-s07-P111-3,The advisers set the hours.,,,K,The committee advises. The council sets the hours that bind vendors.
-s07-P111-4,Everyone involved can enact a law.,,,F,Members vote on dues. Residents place a matter on the agenda and council decides. State voters decide a measure. A congressional committee investigates without enacting law.
+s07-P111-3,The mayor’s office votes the funds.,,,K,The council authorizes spending. The mayor’s office hires builders to carry it out. The state runs the court according to its roster.
+s07-P111-4,A petition sets the hours and a committee report becomes law.,,,F,"No, members decide dues by vote. No, petitioners secure agenda time and the council votes on hours. Yes, the state voters decide the measure. No, the committee investigates and reports to lawmakers. It cannot pass a law alone."
 s07-P111-5,All four processes give participants the same authority.,,,F,Member voting authorizes group dues. A petition gives residents agenda access while council decides. A referendum lets voters decide the measure. Inquiry gathers evidence without enacting law. Credit reasoned judgments about fit.
 s07-P111-6,All governments can decide everything equally.,,,R,"For example, the council knows local access needs and may decide hours after a petition. Washington II.1 supports state laws subject to voter powers. Congress can regulate interstate commerce under Article I. Local speed cannot displace retained rights. Squaxin Island cooperation supports coordination without giving the town tribal authority. Accept any supported choice with a reasoned reply."
 s07-P111-7,No change in aim ever matters.,,,F,"For example, rotation can share turns fairly but may fail to match performers to roles. Credit a new goal linked to the method."
@@ -1207,3 +1207,5 @@ s07-P106-7,The state clause needs incorporation too.,,,E,Give the federal incorp
 s07-P107-7,Only a federal clause could protect records seekers.,,,E,Identify independent state constitutional force against the town and protection for records seekers.
 s07-X106,The state wording has no legal force of its own.,,,E,A state constitutional protection can bind independently. Identify the added wording and whom it protects.
 s07-P107-8,The heading is part of the constitutional sentence.,,,x,"Says no, and explains that the rule is in the section’s sentence and the heading only names the topic."
+s07-P109-2,The Court of Appeals heard the witness on March 2.,,,T,The transcript belongs to Washington Superior Court.
+s07-P111-3,The town runs the court next to the market.,,,T,Use the state judiciary roster to identify the court’s system.

@@ -7,10 +7,14 @@ credit: ours
 ---
 # Boston • Two records
 
-City charter, January 2025, summarized for residents. The city elects a mayor at large. The mayor appoints the school committee. City legislative powers rest with its legislative body.
+Boston City Charter, January 2025. The citywide elected mayor appoints the school committee.
 
-Boston City Council directory, December 2026. The council is the legislative body. The Mayor’s Office separately lists executive orders.
+Boston directories, December 2026. City Council legislates. The Mayor’s Office lists executive orders.
 
-Massachusetts chapter 71 §37 gives the school committee responsibility for district education policy.
+Massachusetts chapter 71 §37 gives school committees district policy duties.
 
-Which source supports the duty? __________________________
+**Investigation.** Under §37 school committees also select superintendents. Boston charter §72 requires votes from a majority of the full committee to hire one.
+
+Curio Class summarizes public domain law and charter provisions and paraphrases Boston’s council and mayoral directories.
+
+**Our charter or law ___** Section, date ___ Service and authority ___
