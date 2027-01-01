@@ -20,3 +20,5 @@ Havana ··· Guantánamo Bay, Cuba
 3. Juan Gualberto Gómez [gomez] • Historian Kyle Doherty, 2011, page 85, describes a Cuban leader who had supported earlier US intervention yet opposed the amendment. His change of position separates help during a war from continuing authority in peace.
 
 4. Cuban independence [cuban] • State Department historians trace the end of initial US military government and recognition of the new republic. Recognition came after conditions on the relationship. In 1934 the two governments replaced their earlier treaty [copp] while retaining base arrangements.
+
+**Source credits.** [pl] US Congress, Platt Amendment, 1901. [lease] Cuba and US, July 1903 naval lease, Foreign Relations, document 332. [gomez] Gómez via Doherty, Afro-Cuban Intellectuals and the Doctrine of Martí, 2011. [cuban] State Department historians, Cuba recognition history, undated here. [copp] US and Cuba, Treaty of Relations, 1934.

@@ -303,9 +303,9 @@ from_day,to_day,what,where,minutes,error,note
 141,142,s09-X141,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
 142,143,s09-X142,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
 143,144,s09-X143,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
-144,145,s09-X144,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
-145,146,s09-X145,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
-146,147,s09-X146,On your own,5,,Return in opening. One priority contrast and fresh retry. Include evaluated set before writing.
+144,145,s09-X144,Warm-up,5,,Return privately. Give the priority D or K contrast and its retry. One assigned group per writer.
+145,146,s09-X145,Warm-up,5,,"Return privately. Error E, authority group traces coach and retries with the shared attendance record. Assign one route per writer."
+146,147,s09-X146,On your own,5,,"Return in opening. Teacher guide to the news file, writing minutes 1 to 3 for one assigned prompt and check, 4 and 5 for continuing errors. Y hall then hands, E estimate then delivery, J pier then ferry. Others develop a claim."
 147,148,s09-X147,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
 148,149,s09-X148,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
 149,150,s09-X149,On your own,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
@@ -315,4 +315,7 @@ from_day,to_day,what,where,minutes,error,note
 154,155,s09-E2 s09-E3 s09-E4 s09-E5 s09-E6 s09-E7 s09-E8 s09-E9 s09-E10 s09-E11 s09-E12 s09-E13 s09-E14 s09-E15 s09-E16,Groups,4,,Return check record privately. Select one move after the report return.
 140,141,s09-P140-4,Warm-up,1,,Return the numbered map with the ticket at folder pickup. Check other work at desks.
 142,143,s09-P142-3 s09-P142-4,Warm-up,1,,Return the marked survey in folders with the ticket before reading the cue.
-146,147,s09-P146-5,Warm-up,1,,Return the set and log with the written cue before drafting. Use the exit repair time for any missing row.
+146,147,s09-P146-5,Warm-up,1,,"Return the numbered log, clipped continuation, credited folio and cue before drafting."
+144,145,s09-X144,On your own,5,,"Alternative group only, minutes 1 to 5. Use the other D or K contrast with s09-P145-2. For continuing misses from either group use s09-P145-7 in minute 18, rainfall for D or coin for K."
+145,146,s09-X145,On your own,5,,"Alternative outside-test group. Bridge and check in minutes 1 and 2, then apply to row one in minutes 3 to 5. Continuing E from either case uses s09-P146-7 in minute 2 instead of further bridge discussion."
+146,147,s09-P146-5,On your own,5,,Writing minutes 6 to 10 only. Finish flagged judgments while other writers develop claims. Keep ten minutes for visuals and twenty for both sections.

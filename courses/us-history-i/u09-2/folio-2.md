@@ -20,3 +20,5 @@ Asia ··· Hawaiʻi ··· California
 3. Petition [hi] • Native Hawaiian signers asked US officials to reject adding Hawaiʻi to the United States. Organizers circulated sheets across islands. Their method made many individual objections visible in a form that could travel to Congress.
 
 4. Noenoe K. Silva [sil] • The 1897 Petitions Protesting Annexation, 1998. Silva reconstructs organizing by Hawaiian associations and the journey to Washington. The campaign addressed senators deciding on a treaty. Congress later used a different procedure.
+
+**Source credits.** [haw] US Congress, Joint Resolution for Annexing the Hawaiian Islands, 1898. [pal] ʻIolani Palace, History, Queen’s Imprisonment, undated here. [hi] Hui Aloha ʻĀina, Petition Against Annexation, 1897, via National Archives. [sil] Silva’s 1998 study above, University of Hawaiʻi.

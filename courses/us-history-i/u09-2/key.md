@@ -8,14 +8,30 @@ audience: teacher
 ---
 # Teacher guide to the news file
 
-Opening. A promotional notice backed by the garden club could spread useful news quickly or magnify an exaggeration. Check class rosters. For a fresh model use an invented choir invitation claiming record membership. Check enrollment. Retry on a team announcement claiming every seat sold. Check the venue ledger.
+Opening. The garden club promotes the exchange. Check class rosters. Sharing can attract visitors or magnify exaggeration. For the choir invitation and team announcement check only the assigned skill on each. Identify the apparent backer and promotional aim, test the record against older rosters or the sellout against venue sales, or weigh recruitment and timely news against inflated claims.
 
-Day 1 prompts. Reporting informs, an editorial advances a publication’s view and a cartoon argues through visual exaggeration. Check a post’s maker and the original rule independently. Wider access can bring new participants while errors spread quickly.
+Day 1. Check only the assigned return. Reporting informs, an editorial presses the paper’s view and the mayor cartoon criticizes through exaggeration. Accept any two distinct park checks, including the rule and independent reporting. Accept any supported democratic benefit and problem, such as wider participation but narrower exposure or disguised ads.
 
-Card 1. A reports a tally, B presses the editors’ position and C argues visually about erasure. Retry advocates protection. Card 2. A repair day cannot establish permanent closure. Check a league schedule for remaining games. Card 3. Speed can help or mislead. Retry opens participation while narrowing exposure.
+Return 1. The tally informs, the editors press for a vote and the eraser suggests suppressed votes. Retry advocates protection. Return 2. Tuesday repairs do not establish permanent closure given Wednesday lessons. A league schedule could show remaining games.
 
-Coverage. The question headline narrows possible explanations. Attribution identifies a source without settling accuracy. The editorial presses action. The cartoon juxtaposition invites sympathy. A guest speaks independently. Accept reasoned alternatives.
+Return 3. Rapid forwarding can warn every block but saved routes can misdirect neighbors. Open posts let overlooked residents speak. Ranking by clicks can hide competing arguments. Require reasons for both effects each time.
 
-Site. The minister appears in both accounts. A request is proposed spending. Adaptation credits do not assign every line. The petition confirms organized resistance. The Palace account alone cannot verify the signature count. Check sheets independently. Do not assume a domain guarantees completeness.
+Combined. Check the two assigned moves on both. The transit club advocates a later bus and the park group opposes the plan. Compare each group’s claim with shift rosters or the tree plan. Sharing may mobilize riders or neighbors before decisions but exaggerated losses or hours could distort testimony.
 
-Inquiry. A reported hole differs from an explanation of its cause. A court conclusion does not supply a culprit. Compare observations and method. Keep the cause unresolved.
+Coverage. A reports a discovery attributed to divers. Attribution alone cannot confirm damage or cause. B presses officials to stop sales. Gillam’s ship appeal may catch attention first and draw sympathy toward hungry Cubans. Accept either focus with support. The museum describes his work. Department officials confirmed receipt of a message but withheld its contents. Removing the marsh headline loses the recovery angle while the survey crew’s nest comparison remains.
+
+Site. Both accounts mention the minister. The request is proposed spending. Adaptation credits leave some lines unattributed. Preservation duties might foreground petitions. The heading links the League with opposition but leaves nonsigners unheard. Overthrow evidence cannot count signatures. Accept any relevant independent test with a reason, including meeting notes for recruitment.
+
+Inquiry. A reported hole differs from an inferred cause. An examiner could inspect the plate independently. The court identified no culprit. Keep the cause unresolved.
+
+### Day 147, display only these invented prompts
+
+Choose your letter. Write the first answer, then try the second.
+
+- Y. A photo shows people leaving a hall. Does it show anger? Try a photo of raised hands. Does it show agreement? Give the visible detail and one possible explanation each time.
+- E. A town report repeats a builder’s cost estimate. Name a separate check. Try two newsletters repeating a supplier’s delivery claim. Trace the claim and test it.
+- J. A map shows one road to a pier. Explain how that could restrict access. Try a ferry schedule with no evening trips. Explain a limit on travel and what the schedule cannot tell you.
+
+### Keep private
+
+Use writing minutes 1 and 2 for the first case and minute 3 to check. Guide the largest group. Y permits leaving for another appointment, E needs separate costs such as audited bills, J connects one route to vulnerability if blocked. For continuing misses use minutes 4 and 5 for the second case and check after writing. Y allows hands raised to ask questions. E traces one supplier and compares a recipient’s log. J limits scheduled evening travel but leaves other routes unknown. Others develop their opening claim. Save minutes 6 through 10 for unfinished log judgments while others strengthen claims.

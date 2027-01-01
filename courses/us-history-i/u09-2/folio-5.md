@@ -20,3 +20,5 @@ Cuba ··· Dominican Republic ··· Puerto Rico
 3. Finance minister [dr] • Dawson’s report of talks, page 363. The Dominican finance minister argued that executive action alone could not undo appointment laws. He preferred limiting outside officials’ functions and had suggested an international commission. This account comes through the US negotiator.
 
 4. Corollary history [ro] • State Department historians follow the policy beyond the speech. They describe US interventions in several Caribbean countries. The possibility of European collection pressure helps explain the argument for acting first. Compare that aim with the reach of the precedent.
+
+**Source credits.** [cr] Theodore Roosevelt, annual message to Congress, 1904. Foreign Relations 1905, document 334 contains [dr] President Morales’s translated customs decree and [dr] US envoy T. C. Dawson’s separate negotiation report, page 363. [ro] State Department historians, Roosevelt Corollary to the Monroe Doctrine, undated here.

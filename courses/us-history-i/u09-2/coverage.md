@@ -7,17 +7,16 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Headlines and appeals
 
-Summaries. The Maine exploded in Havana harbor in February 1898. The cause remains disputed.
+Summaries, 1898. The Maine exploded in Havana harbor. Its cause remains disputed.
 
-- A February 17 headline asks whether a bomb or torpedo caused the blast. Another account attributes a discovery to divers.
-- A March 1 editorial condemns the conduct of rival papers and urges action against them.
-- Victor Gillam’s May cartoon caption puts an appeal to remember the ship beside a plea for hungry Cubans. Consider whose suffering the pairing highlights.
-- Modern comparison, invented guest writer. As a harbor pilot, I favor publishing inspection records.
+- February 17, The World. Bomb or torpedo?
+- A. February 17, New York Evening Journal. After inspecting the hull, government divers found a hole in a plate, the paper says.
+- B. March 1, New York Times. Authorities would neglect their duty if they let rival papers sell such dangerous falsehoods.
 
-Library of Congress, Yellow Press. National Museum of American Diplomacy, cartoon gallery.
+Alone. Victor Gillam’s May cartoon pairs a call to remember the ship with a plea for hungry Cubans. In a separate February 17 dispatch in the Journal, Navy Department officials acknowledged receiving a message from Captain Sigsbee but withheld its contents.
 
-Mark where the source of a claim appears. Compare the appeal in the image caption with the grounds for the report. What would removing a headline change?
+Library of Congress, February 17 front page and Malea Walker’s press history. National Museum of American Diplomacy, cartoon description.
 
-________________________________________________
+Modern guest, invented. As a harbor pilot, I favor publishing inspection records.
 
-________________________________________________
+Partners, invented. “Marsh gets a second chance.” A survey crew counted nests in three restored ponds. Last year the same crew found nests in one. What emphasis disappears without the headline? What evidence remains?

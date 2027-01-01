@@ -7,10 +7,10 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # What did the inquiry establish?
 
-Summaries. February 17, 1898, front page, Library of Congress. A paper attributed a hole in a plate to a discovery by divers. The report treated it as evidence of a torpedo.
+Summaries. February 17, 1898, New York Evening Journal, Library of Congress. The paper attributed a hole in a plate to a discovery by divers. The report treated it as evidence of a torpedo.
 
 March 28, presidential message to Congress. The naval court concluded that a mine caused the explosion. It found no evidence identifying a responsible person.
 
-Compare two headline choices, invented. “Divers report damage” and “Torpedo theory spreads.” Trace each to what someone reported. What could a second investigation check?
+Compare two headline choices, invented. “Divers report damage” and “Paper suggests a torpedo caused the damage.” Trace each to its basis and explain the shift in emphasis. What could an independent inspection check?
 
 ________________________________________________

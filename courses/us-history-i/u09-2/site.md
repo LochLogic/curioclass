@@ -9,7 +9,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 December 25, 2026 reference edition. Summaries. Read across panels.
 
-National Archives, 1897 petition lesson. US minister John Stevens backed the overthrow. Parts adapt a 1999 article by Wynell and Charles E. Schamel.
+National Archives, 1897 petition lesson. US minister John Stevens backed the overthrow. The Hawaiian Patriotic League helped organize a petition drive asking Congress to oppose annexation. The lesson reports 21,269 signatures on the League petition. Parts adapt a 1999 article by Wynell and Charles E. Schamel.
 
 https://www.archives.gov/education/lessons/hawaii-petition
 
@@ -25,11 +25,11 @@ https://www.archives.gov/files/about/plans-reports/performance-budget/2026-nara-
 
 https://www.iolanipalace.org/history/
 
-Petition heading, 1897, National Archives record. Native Hawaiian signers oppose annexation. Compare the heading with the lesson narrative.
+Record heading, “Petition Against Annexation.” Hui Aloha ʻĀina (Hawaiian Patriotic League), 1897. National Archives, petition sheet.
 
-https://www.archives.gov/education/lessons/hawaii-petition
+https://www.archives.gov/files/education/images/hawaiipetition.jpg
 
-Underline the actor both accounts name. What could institutional purpose and authorship change about emphasis? Which claim can the petition test? Which voice is missing? Pick an outside record that might change your judgment.
+Underline the actor both overthrow accounts name. For your paragraph, compare the lesson with the heading. Which part does it support? What still needs checking? Use the questions on your student page.
 
 ________________________________________________
 

@@ -7,8 +7,8 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Return 3
 
-Invented. Volunteers circulate a flood update quickly. An outdated version keeps spreading too. List a benefit and risk.
+Invented. Residents forward a flood alert to every block. Some forward a saved copy after the evacuation route changes. How could each action affect neighbors’ decisions? Explain why.
 
-Retry. A student forum invites new voices but shows readers only familiar views. What democratic gain and cost follow?
+Retry. Any resident may post to a town forum. It ranks posts by similarity to each reader’s past clicks. How could these rules change who joins a debate and what voters learn? Explain one gain and one risk.
 
-________________________________________________
+Two needs. Use the combined task on Return 1 instead if assigned.

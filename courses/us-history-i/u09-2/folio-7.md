@@ -20,3 +20,5 @@ Atlantic side, Colón ↔ Pacific side, Panama City (ocean links only)
 3. Foreign ministry [pan] • The July 28 protest argued that opening ports exceeded a proper reading of the agreement. It appealed to the relationship between the two governments. Distinguish that formal objection from the envoy’s earlier report.
 
 4. Canal labor history [pay] • A National Archives study traces the gold and silver payrolls. Assignment shaped where workers could live, travel and use libraries and schools. Workers from the Caribbean and the United States experienced the system differently.
+
+**Source credits.** [can2] Panama and US, 1903 treaty via House historical account, Panama Canal Presidential Message (1906). Foreign Relations 1904 includes [pana] John Barrett’s July 25 report, document 556, and [pan] Tomás Arias’s translated July 28 protest, document 560, enclosure 1. [pay] Patrice C. Brown, The Panama Canal, Prologue, summer 1997.

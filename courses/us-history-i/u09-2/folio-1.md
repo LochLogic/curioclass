@@ -20,3 +20,5 @@ North Pacific • Kodiak Island ··· Southeast Alaska
 3. Tlingit clan leaders [seal] • In 1869 leaders lodged a complaint with the US Treasury over a sale made without their agreement. Sealaska Heritage Institute traces later legal efforts to this objection. These leaders spoke from Southeast Alaska.
 
 4. Pacific strategy [alaska] • State Department historians place the agreement in a longer contest for influence. Russia wanted to sell while the US gained a position on the northern Pacific. A diplomatic account follows the choices made by governments.
+
+**Source credits.** [ak] US and Russia, Alaska cession treaty, 1867. [ko] Kodiak Alutiiq community, History and Culture, undated here. [seal] Tlingit leaders’ 1869 complaint via Sealaska Heritage Institute, Treaty of Cession. [alaska] State Department historians, Purchase of Alaska, 1867, publication date unknown here.
