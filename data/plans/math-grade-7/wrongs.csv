@@ -235,3 +235,63 @@ s02-P25-11,43 m,23+20,43,A,Adds instead of multiplying.
 s02-P23-10,v = t/19,,,B,Reverses the rate.
 s02-P24-11,"Yes, both add 3.",,,A,Mistakes a fixed addition for scaling.
 s02-P25-12,"Yes, the rate is 7 from the first positive time.",,,C,Skips the other quotient.
+s02-P26-1,Move 2 across.,,,G,Reverses coordinate order.
+s02-P26-2,31 cm,29+2,31,A,Adds the factor.
+s02-P26-3,y = x + 6,,,A,Extends the first positive gap.
+s02-P26-4,Join all the dots.,,,x,Treats counts as continuous.
+s02-P26-5,Both fit because both are straight.,,,D,Ignores the nonzero start.
+s02-P26-6,105 m²,3*7*5,105,I,Scales area once.
+s02-P26-7,1/11 meter per minute,F(4;44),1/11,B,Reverses the quotient.
+s02-P26-8,Meters across on both.,,,G,Exchanges axes.
+s02-P26-9,Both fit because both start at zero.,,,E,Ignores curvature.
+s02-P26-10,7 tiles,7+0,7,A,Adds seven.
+s02-P26-11,24 m,15+9,24,A,Adds the rate.
+s02-P26-12,Both must be whole.,,,x,Treats length as a count.
+s02-P27-1,1/19 minute per meter,F(5;95),1/19,B,Finds the reverse rate.
+s02-P27-2,6 meters in 42 minutes,,,G,Swaps the quantities.
+s02-P27-3,68 centimeters weigh 8 grams.,,,G,Switches axes.
+s02-P27-4,The first tick gives the unit point.,,,x,Counts a half step as one.
+s02-P27-5,3.8,19/5,3.8,H,Omits the units.
+s02-P27-6,22 cm,19+3,22,A,Adds the factor.
+s02-P27-7,Use one step on both.,,,x,Ignores the scale.
+s02-P28-1,y = x/16,,,B,Inverts the multiplier.
+s02-P28-2,R takes 36 minutes.,,,G,Reads height as time.
+s02-P28-3,1/9 meter per minute for R,F(4;36),1/9,B,Reverses the rate.
+s02-P28-4,13 meters after 2 minutes for the first robot,11+2,13,A,Adds speed and time.
+s02-P28-5,The first wins because 77 exceeds 28.,,,x,Uses unequal times.
+s02-P28-6,1805 cm,95*19,1805,B,Multiplies in the reverse direction.
+s02-P28-7,The second robot slows down.,,,x,Treats a scale change as a rate change.
+s02-P29-1,11 both ways,,,B,Keeps the forward rate.
+s02-P29-2,14 grams for 2 centimeters,12+2,14,A,Adds the rate.
+s02-P29-3,Use m = 12c to get centimeters from grams.,,,B,Selects the reverse direction.
+s02-P29-4,"Keep (2,24) on both plots.",,,G,Does not exchange coordinates.
+s02-P29-5,"Place (7,84) on both rays.",,,G,Forgets to reverse the coordinates.
+s02-P29-6,12 centimeters per gram,,,B,Uses the original rate.
+s02-P29-7,16,,,H,Drops the units.
+s02-P29-8,Both show one centimeter.,,,G,Uses the first heading twice.
+s02-P30-1,12 cm per meter,,,B,Repeats the forward rate.
+s02-P30-2,"It works at one, so keep it.",,,C,Stops at one pair.
+s02-P30-3,18 stitches at 5 bands,5+13,18,A,Adds a fixed gap.
+s02-P30-4,5 meters in 13 seconds,,,G,Swaps the labels.
+s02-P30-5,19 stitches at six bands,6+13,19,A,Adds the first gap.
+s02-P30-6,300 beats 4.,,,H,Drops the units before comparing.
+s02-P30-7,All points on the line represent complete bands.,,,x,Ignores whole counts.
+s02-P31-1,30,23+7,30,A,Adds instead of multiplying.
+s02-P31-2,24 and 32,,,H,Drops the units.
+s02-P31-3,"P is (60,10).",,,G,Exchanges the axes.
+s02-P31-4,Less water proves the room is clean.,,,x,Infers an outcome without evidence.
+s02-P31-5,It must still reach 60 liters.,,,F,Extends the rule past a change.
+s02-P31-6,28 m,17+11,28,A,Adds the rate.
+s02-P31-7,Water totals alone settle it.,,,x,Look for a condition linking the work or results.
+s02-P31-8,Run both for four minutes.,,,x,Matches times instead of totals.
+s02-P32-1,65 cm and 19 cm,,,J,Changes one side only.
+s02-P32-2,I finished.,,,x,Listen only for a decision if volunteered. No score.
+s02-P33-1,Every later pair must fit.,,,F,Extends finite evidence.
+s02-P33-2,Every row works because the first quotient is 21.,,,C,Skips later tests.
+s02-P33-3,122 from adding three,119+3,122,A,Adds the same change as the input.
+s02-P33-4,1/19 mark per strip,F(5;95),1/19,B,Reverses the labels.
+s02-P33-5,7 centimeters after 91 seconds,,,G,Reads axes backward.
+s02-P33-6,"A ray from zero through (1,15).",,,D,Ignores the requested failure at zero.
+s02-P33-7,It fits since it starts at zero.,,,E,Overlooks the bend.
+s02-P33-8,Three matches force a fourth.,,,F,Extends a sample to all pairs.
+s02-P33-9,I changed my mind.,,,x,Check the stated change against the new evidence in class. Do not score again.

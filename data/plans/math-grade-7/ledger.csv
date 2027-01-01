@@ -295,7 +295,7 @@ math-grade-7,u02-2,21,case,Dispenser delivering 21 liters in six minutes,Reserve
 math-grade-7,u02-2,22,case,Nineteenfold continuation and seventeen beads per ring,"At 9 and 12 get 171 and 228. Contrast 229. Use 153 beads for nine rings. Challenge starts at (3,75) with two new inputs, one match and one break. Extra traps use 31 and reversed packs use 27. For a distinct exit 20 need test a factor of 23.",written,
 math-grade-7,u02-2,22,case,Reversed ninth in a dispenser equation,Reserve exit 22. Correct the rule for 63 liters in seven minutes.,written,
 math-grade-7,u02-2,17,case,Scale and route retrieval on days 17 to 22,"Triple 16 and 21. Reverse 9. Use 5 cm at 18 m per cm and 13 at 12. Enlarge 17 sixfold. Restore 1 to 700, 104 m at 8 m per cm, doubled 23 and 31, and 16 to 80. Days 17 to 20 connect 7.G.A.1 to 7.RP.A.2c through y = 3x, c = m/18, y = 6x and c = m/8 respectively.",written,
-math-grade-7,u02-2,,case,Pump delivering 26 liters in eight minutes,Reserve E3 on day 32. Predict 45.5 liters.,planned,
+math-grade-7,u02-2,32,case,Pump delivering 26 liters in eight minutes,Reserve E3 on day 32. Predict 45.5 liters.,written,
 math-grade-7,u02-3,25,term,scale drawing,"review of math-grade-7 u01-2 (scale drawing), planned only. Day 25. Rebuild the represented dimensions from the key.; review of math-grade-7 u01-2",written,no
 math-grade-7,u02-3,25,term,actual length,"review of math-grade-7 u01-2 (actual length), planned only. Day 25. Rebuild the represented dimensions from the key.; review of math-grade-7 u01-2",written,no
 math-grade-7,u02-3,25,term,area,"review of math-grade-7 u01-2 (area), planned only. Day 25. Rebuild the represented dimensions from the key.; review of math-grade-7 u01-2",written,no
@@ -315,52 +315,52 @@ math-grade-7,u02-3,24,case,Tank reading of twelve liters at three minutes,"Reser
 math-grade-7,u02-3,25,case,Single workshop edges and equal travel distances,Day 25. Compare 16 m per cm with 22 m per minute. Repair 10 square centimeters at scale 3 and doubling a 4 by 6 rectangle.,written,
 math-grade-7,u02-3,25,case,Rectangle at four meters per centimeter and cart,Reserve exit 25. Use 2 by 5 cm and 39 m in 3 minutes.,written,
 math-grade-7,u02-3,23,case,Scale reminders on days 23 to 25,Reverse 13. Enlarge 19 by 1.5. Use 13 and 17 at 7 m per cm. Restore 96 m at 16 m per cm. Double a square of side 7. Recover 17 cm from 272 m at 16 m per cm.,written,
-math-grade-7,u02-4,,term,origin,review of math-grade-5 u10-1 [origin]. Day 26. Reconstruct signed directions before using nonnegative quantities.,planned,no
-math-grade-7,u02-4,,term,ordered pair,review of math-grade-5 u10-1 [ordered pair]. Day 26. Reconstruct signed directions before using nonnegative quantities.,planned,no
-math-grade-7,u02-4,,term,x-coordinate,review of math-grade-5 u10-1 [x-coordinate]. Day 26. Reconstruct signed directions before using nonnegative quantities.,planned,no
-math-grade-7,u02-4,,term,y-coordinate,review of math-grade-5 u10-1 [y-coordinate]. Day 26. Reconstruct signed directions before using nonnegative quantities.,planned,no
-math-grade-7,u02-4,,term,quadrant,"review of math-grade-6 s07 unit 7 (quadrant), planned only. Day 26. Reconstruct signed directions before using nonnegative quantities.",planned,no
-math-grade-7,u02-4,,term,graph,"review of math-grade-6 s06 unit 6 (graph), planned only. Day 26. Make a fresh plot from panel counts.",planned,no
-math-grade-7,u02-4,,term,axis,"review of math-grade-5 s10 unit 10 (axis), planned only. Day 26. Label both directions on a blank grid.",planned,no
-math-grade-7,u02-4,,term,point,review of math-grade-4 u09-1 day 128 (point). Day 26. Use a labeled dot for one exact place and a ray for a continuing amount.,planned,no
-math-grade-7,u02-4,,term,ray,review of math-grade-4 u09-1 day 128 (ray). Day 26. Use a labeled dot for one exact place and a ray for a continuing amount.,planned,no
-math-grade-7,u02-4,,model,coordinate-plane,"review of math-grade-6 s06 unit 6 (coordinate-plane), planned only. Day 26. Label both axes from the two columns and plot the zero pair.",planned,
-math-grade-7,u02-4,,model,function-table,"review of math-grade-6 s06 unit 6 (function-table), planned only. Day 26. Label both axes from the two columns and plot the zero pair.",planned,
-math-grade-7,u02-4,,term,straight line,Day 26. A straight edge lines up with every point on the trace.,planned,yes
-math-grade-7,u02-4,,term,discrete,"Day 26. Only separate values are allowed, as with whole panels.",planned,yes
-math-grade-7,u02-4,,term,continuous,Day 26. All intermediate values are possible in the modeled interval.,planned,yes
-math-grade-7,u02-4,,term,steepness,Day 28. Compare how far graphs rise over the same run on matching scales.,planned,yes
-math-grade-7,u02-4,,notation,"(0,0) and (1,k)",Days 26 and 27. Explain the start and output for one input without dividing at zero.,planned,
-math-grade-7,u02-4,,routine,Trace both coordinates to labeled axes,Day 27. Recover both quantities before giving a meaning.,planned,
-math-grade-7,u02-4,,routine,Compare at a common time,Day 28. Align one vertical guide on matching distance graphs.,planned,
-math-grade-7,u02-4,,routine,Reverse the axes,"Day 29. Exchange headings and coordinates, then check the reciprocal units.",planned,
-math-grade-7,u02-4,,case,Signed pair retrieval and seven tiles per panel,"Day 26. Plot (3,2) and (-3,2). Show separate counts for 0, 1, 3 and 5 panels.",planned,
-math-grade-7,u02-4,,case,Offset by three and square curve,Day 26. Test straightness and the zero point separately.,planned,
-math-grade-7,u02-4,,case,Flow at two and six minutes,Reserve exit 26. Plot 5 and 15 liters and the start.,planned,
-math-grade-7,u02-4,,case,Wire mass and missing copy point,"Day 27. Read (8,68) and (4,34). Rebuild a copy at factor 3.8. Contrast swapped units at (3,12).",planned,
-math-grade-7,u02-4,,case,Travel ray at 2.4 meters per minute,"Reserve exit 27. Interpret the general pair, (5,12), zero and one.",planned,
-math-grade-7,u02-4,,case,Robots at a common four minutes,"Day 28. Compare 36 and 60 m, then make rays at 11 and 14 m per minute.",planned,
-math-grade-7,u02-4,,case,Travel marks at three and five minutes,Reserve exit 28. Compare 16.5 and 25 m.,planned,
-math-grade-7,u02-4,,case,Wire at twelve grams per centimeter,"Day 29. Exchange the axes for lengths 0, 2 and 5.",planned,
-math-grade-7,u02-4,,case,Eight liters per minute with axes reversed,"Reserve exit 29. Reverse (3,24).",planned,
-math-grade-7,u02-4,,case,Earlier scales and products on days 26 to 29,"Double 23. Use 9 at 15 m per cm, 95 m in 5 minutes, 19 tripled, factor 16, 95 m at 19 m per cm, reverse 11 and restore 1 to 1600.",planned,
-math-grade-7,u02-4,,case,Five classifications with two rays and a curve,Reserve E1 on day 32. Final table values 49.5 and 50.,planned,
-math-grade-7,u02-4,,case,Five separate rates from mass to ribbon price,Reserve E2 on day 32. Include packets with six seeds each and ribbon at 7 dollars for 4 meters.,planned,
-math-grade-7,u02-4,,case,Disputed annotations on the seven-second ray,Reserve E4 on day 32. Use 11.2 meters after 7 seconds.,planned,
-math-grade-7,u02-5,,routine,Restore units before sorting scales,"review of math-grade-7 u01-4 (Restore units before sorting scales), planned only. Day 30. Convert to like units before comparing a table with a graph.",planned,
-math-grade-7,u02-5,,routine,Private component repair and change record,"review of math-grade-7 u01-4 (Private component repair and change record), planned only. Day 33. Return the record and retry one need privately.",planned,
-math-grade-7,u02-5,,model,coordinate-plane,"review of math-grade-6 s06 unit 6 (coordinate-plane), planned only. Day 30. Students construct both representations on blank paper.",planned,
-math-grade-7,u02-5,,model,function-table,"review of math-grade-6 s06 unit 6 (function-table), planned only. Day 30. Students construct both representations on blank paper.",planned,
-math-grade-7,u02-5,,term,cumulative,Day 31. The total so far.,planned,yes
-math-grade-7,u02-5,,investigation,School cleaning comparison,Day 31. Compare supplied rates and specify conditions for fair conclusions.,planned,
-math-grade-7,u02-5,,routine,Separate water totals from cleaning outcomes,Day 31. Hold the task and setting fixed and request outcome evidence.,planned,
-math-grade-7,u02-5,,case,Fourteen stitches per band and two travel records,Day 30. Test a gap of 13. Compare 150 cm per second with 2 m per second.,planned,
-math-grade-7,u02-5,,case,Ribbon feeder at 9.5 meters per minute,Reserve exit 30. Repair the equation using the table and unit point.,planned,
-math-grade-7,u02-5,,case,Steady school cleaning plans,Day 31. Compare 6 and 8 liters per minute at 4 and 10 minutes.,planned,
-math-grade-7,u02-5,,case,"Two cleaning records at minutes zero, three and six",Reserve exit 31. Compare totals 30 and 33 and the two fits.,planned,
-math-grade-7,u02-5,,case,"Targeted table, strip and graph retries","Day 33. Choose a continuation for factor 17, marks at 19 per strip, (7,91), the start at 13 or curvature through (3,45).",planned,
-math-grade-7,u02-5,,case,Tank starting with six liters,Reserve exit 33. Challenge a proportional claim for v = 3t + 6.,planned,
-math-grade-7,u02-5,,case,Earlier scales and rules on days 30 to 33,"Restore 1 to 1200, multiply 23 by 7 and 17 by 11, scale 13 and 19 by 5 and test two pairs at 19.",planned,
+math-grade-7,u02-4,26,term,origin,review of math-grade-5 u10-1 [origin]. Day 26. Reconstruct signed directions before using nonnegative quantities.,written,no
+math-grade-7,u02-4,26,term,ordered pair,review of math-grade-5 u10-1 [ordered pair]. Day 26. Reconstruct signed directions before using nonnegative quantities.,written,no
+math-grade-7,u02-4,26,term,x-coordinate,review of math-grade-5 u10-1 [x-coordinate]. Day 26. Reconstruct signed directions before using nonnegative quantities.,written,no
+math-grade-7,u02-4,26,term,y-coordinate,review of math-grade-5 u10-1 [y-coordinate]. Day 26. Reconstruct signed directions before using nonnegative quantities.,written,no
+math-grade-7,u02-4,26,term,quadrant,"review of math-grade-6 s07 unit 7 (quadrant), planned only. Day 26. Reconstruct signed directions before using nonnegative quantities.; review of math-grade-6 u07-4",written,no
+math-grade-7,u02-4,26,term,graph,"review of math-grade-6 s06 unit 6 (graph), planned only. Day 26. Make a fresh plot from panel counts.; review of math-grade-6 u06-5",written,no
+math-grade-7,u02-4,26,term,axis,"review of math-grade-5 s10 unit 10 (axis), planned only. Day 26. Label both directions on a blank grid.; review of math-grade-6 u07-4",written,no
+math-grade-7,u02-4,26,term,point,review of math-grade-4 u09-1 day 128 (point). Day 26. Use a labeled dot for one exact place and a ray for a continuing amount.,written,no
+math-grade-7,u02-4,26,term,ray,review of math-grade-4 u09-1 day 128 (ray). Day 26. Use a labeled dot for one exact place and a ray for a continuing amount.,written,no
+math-grade-7,u02-4,26,model,coordinate-plane,"review of math-grade-6 s06 unit 6 (coordinate-plane), planned only. Day 26. Label both axes from the two columns and plot the zero pair.; review of math-grade-6 u07-4",written,
+math-grade-7,u02-4,26,model,function-table,"review of math-grade-6 s06 unit 6 (function-table), planned only. Day 26. Label both axes from the two columns and plot the zero pair.; review of math-grade-7 u02-2",written,
+math-grade-7,u02-4,26,term,straight line,Day 26. A straight edge lines up with every point on the trace.,written,yes
+math-grade-7,u02-4,26,term,discrete,"Day 26. Only separate values are allowed, as with whole panels.",written,yes
+math-grade-7,u02-4,26,term,continuous,Day 26. All intermediate values are possible in the modeled interval.,written,yes
+math-grade-7,u02-4,28,term,steepness,Day 28. Compare how far graphs rise over the same run on matching scales.,written,yes
+math-grade-7,u02-4,27,notation,"(0,0) and (1,k)",Days 26 and 27. Explain the start and output for one input without dividing at zero.,written,
+math-grade-7,u02-4,27,routine,Trace both coordinates to labeled axes,Day 27. Recover both quantities before giving a meaning.,written,
+math-grade-7,u02-4,28,routine,Compare at a common time,Day 28. Align one vertical guide on matching distance graphs.,written,
+math-grade-7,u02-4,29,routine,Reverse the axes,"Day 29. Exchange headings and coordinates, then check the reciprocal units.",written,
+math-grade-7,u02-4,26,case,Signed pair retrieval and seven tiles per panel,"Day 26. Plot (3,2) and (-3,2). Show separate counts for 0, 1, 3 and 5 panels.",written,
+math-grade-7,u02-4,26,case,Offset by three and square curve,Day 26. Test straightness and the zero point separately.,written,
+math-grade-7,u02-4,26,case,Flow at two and six minutes,Reserve exit 26. Plot 5 and 15 liters and the start.,written,
+math-grade-7,u02-4,27,case,Wire mass and missing copy point,"Day 27. Read (8,68) and (4,34). Rebuild a copy at factor 3.8. Contrast swapped units at (3,12).",written,
+math-grade-7,u02-4,27,case,Travel ray at 2.4 meters per minute,"Reserve exit 27. Interpret the general pair, (5,12), zero and one.",written,
+math-grade-7,u02-4,28,case,Robots at a common four minutes,"Day 28. Compare 36 and 60 m, then make rays at 11 and 14 m per minute.",written,
+math-grade-7,u02-4,28,case,Travel marks at three and five minutes,Reserve exit 28. Compare 16.5 and 25 m.,written,
+math-grade-7,u02-4,29,case,Wire at twelve grams per centimeter,"Day 29. Exchange the axes for lengths 0, 2 and 5.",written,
+math-grade-7,u02-4,29,case,Eight liters per minute with axes reversed,"Reserve exit 29. Reverse (3,24).",written,
+math-grade-7,u02-4,26,case,Earlier scales and products on days 26 to 29,"Double 23. Use 9 at 15 m per cm, 95 m in 5 minutes, 19 tripled, factor 16, 95 m at 19 m per cm, reverse 11 and restore 1 to 1600.; Day 26 uses 29 cm instead of the planned 23 cm because day 21 already doubled 23 cm. Days 27 through 29 use the remaining cases as listed.",written,
+math-grade-7,u02-4,32,case,Five classifications with two rays and a curve,Reserve E1 on day 32. Final table values 49.5 and 50.,written,
+math-grade-7,u02-4,32,case,Five separate rates from mass to ribbon price,Reserve E2 on day 32. Include packets with six seeds each and ribbon at 7 dollars for 4 meters.,written,
+math-grade-7,u02-4,32,case,Disputed annotations on the seven-second ray,Reserve E4 on day 32. Use 11.2 meters after 7 seconds.,written,
+math-grade-7,u02-5,30,routine,Restore units before sorting scales,"review of math-grade-7 u01-4 (Restore units before sorting scales), planned only. Day 30. Convert to like units before comparing a table with a graph.; review of math-grade-7 u01-4",written,
+math-grade-7,u02-5,33,routine,Private component repair and change record,"review of math-grade-7 u01-4 (Private component repair and change record), planned only. Day 33. Return the record and retry one need privately.; review of math-grade-7 u01-4",written,
+math-grade-7,u02-5,30,model,coordinate-plane,"review of math-grade-6 s06 unit 6 (coordinate-plane), planned only. Day 30. Students construct both representations on blank paper.; review of math-grade-6 u07-4",written,
+math-grade-7,u02-5,30,model,function-table,"review of math-grade-6 s06 unit 6 (function-table), planned only. Day 30. Students construct both representations on blank paper.; review of math-grade-7 u02-2",written,
+math-grade-7,u02-5,31,term,cumulative,Day 31. The total so far.,written,yes
+math-grade-7,u02-5,31,investigation,School cleaning comparison,Day 31. Compare supplied rates and specify conditions for fair conclusions.,written,
+math-grade-7,u02-5,31,routine,Separate water totals from cleaning outcomes,Day 31. Hold the task and setting fixed and request outcome evidence.,written,
+math-grade-7,u02-5,30,case,Fourteen stitches per band and two travel records,Day 30. Test a gap of 13. Compare 150 cm per second with 2 m per second.,written,
+math-grade-7,u02-5,30,case,Ribbon feeder at 9.5 meters per minute,Reserve exit 30. Repair the equation using the table and unit point.,written,
+math-grade-7,u02-5,31,case,Steady school cleaning plans,Day 31. Compare 6 and 8 liters per minute at 4 and 10 minutes.,written,
+math-grade-7,u02-5,31,case,"Two cleaning records at minutes zero, three and six",Reserve exit 31. Compare totals 30 and 33 and the two fits.,written,
+math-grade-7,u02-5,33,case,"Targeted table, strip and graph retries","Day 33. Choose a continuation for factor 17, marks at 19 per strip, (7,91), the start at 13 or curvature through (3,45).",written,
+math-grade-7,u02-5,33,case,Tank starting with six liters,Reserve exit 33. Challenge a proportional claim for v = 3t + 6.,written,
+math-grade-7,u02-5,33,case,Earlier scales and rules on days 30 to 33,"Restore 1 to 1200, multiply 23 by 7 and 17 by 11, scale 13 and 19 by 5 and test two pairs at 19.",written,
 math-grade-7,u03-1,,routine,Warm-up and repair,"review of math-grade-7 u01-1 (Warm-up and repair), planned only. Return a slip and show a fresh solution. Allow a minute per partner.",planned,
 math-grade-7,u03-1,,routine,Partner turns,"review of math-grade-7 u01-1 (Partner turns), planned only. Return a slip and show a fresh solution. Allow a minute per partner.",planned,
 math-grade-7,u03-1,,model,area-model,"review of math-grade-7 u01-2 (area-model), planned only. Draw the boundary of a divided region and identify its inside.",planned,
@@ -2058,3 +2058,19 @@ math-grade-7,u02-3,23,case,Fixed dots and reverse groups,Trace five dots back to
 math-grade-7,u02-3,24,skill,Distinguish a measured change from a prediction between readings,Compare rise per minute for every positive time and identify a missing observation.,written,
 math-grade-7,u02-3,24,notation,r = 3t,Rise in degrees Celsius equals three times the elapsed minutes in this model.,written,
 math-grade-7,u02-3,25,none,Fluency review of scale and rate methods,"Review only. Reconstruct a model, check units and work backward.",written,
+math-grade-7,u02-4,26,case,Panel gaps and labeled pairs,"Use a 29 cm edge, separate saved plots and a 9 cm segment.",written,
+math-grade-7,u02-4,26,case,Drawing and cart correction,Recover both dimensions and the cart multiplier.,written,
+math-grade-7,u02-4,26,skill,Test alignment and start,Use the product at zero and test a positive input.,written,
+math-grade-7,u02-4,27,skill,Locate the unit point on a scaled axis,Distinguish an interval from an input unit.,written,
+math-grade-7,u02-4,27,case,Five-minute route and tripled edge,Recover 19 meters per minute and scale 19 cm by three.,written,
+math-grade-7,u02-4,28,skill,Compare speeds using matching graph scales,Use common times and meters per minute.,written,
+math-grade-7,u02-4,28,case,Factor sixteen and a 95 meter path,Build the rule and reverse a length conversion.,written,
+math-grade-7,u02-4,29,case,Eleven and its reciprocal and a scale of one to 1600,Check the product and convert the scale.,written,
+math-grade-7,u02-4,29,skill,Match exchanged columns to reciprocal equations,Keep a length paired with its mass.,written,
+math-grade-7,u02-5,30,skill,Compare a table and graph in matching units,Convert centimeters and meters at common times.,written,
+math-grade-7,u02-5,31,case,Multiplier 23 and path scaled by eleven,Predict 161 and convert a 17 cm path.,written,
+math-grade-7,u02-5,31,skill,Make a conditional water recommendation,Compare predicted totals while holding outcomes to a common test.,written,
+math-grade-7,u02-5,32,case,Unmarked enlargement by five,Multiply lengths of 13 and 19 centimeters.,written,
+math-grade-7,u02-5,32,routine,Independent linked representation record,One assessment with 17 features. Return on day 33.,written,
+math-grade-7,u02-5,33,case,Single-feature table and wire-free graph contrasts,"Contrast a bad row, a reversed strip rate, a nonzero start and a bend.",written,
+math-grade-7,u02-5,33,skill,Justify a representation correction,Connect the changed feature to evidence without scoring again.,written,
