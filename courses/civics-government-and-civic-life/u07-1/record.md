@@ -11,7 +11,7 @@ rows: 30
 
 Use one row per student. Enter 1 for present and supported or 0 for needs repair in each numbered cell. Leave missing sittings blank. Share one response for 7 through 7c. Mark each feature once. Follow a student’s earlier premise when judging later reasoning. Accept supported alternatives.
 
-Mark all 30 in three blocks of 30 minutes before day 119. Check every cell on ten packets per block. Write the first missing link as a cue. Spot-check corrected practice in class only.
+Mark all 30 in four blocks of 60 minutes before day 119. Check every cell, about eight minutes a packet. Write the first missing link as a cue. Spot-check corrected practice in class only.
 
 Use the printed End column first. Each pair below gives End → assessment label. End 9 through 12 share one response to 7 through 7c.
 
