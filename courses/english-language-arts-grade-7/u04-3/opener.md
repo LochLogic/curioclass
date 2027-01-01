@@ -13,7 +13,13 @@ Return discussion cues for four turns per pair. Turn the reader’s map into a c
 
 ## How the days run
 
-Use the guide and numbered folder. Assign 450 to 600 words for Bellwick readers on day 97. Ask whether to use a volunteer drawing. Accept either side. Plan on day 99 with both opinions, Ames and Kenyon. Offer point, located words, explanation within an opening, two sections and a related ending. Fade by day 100.
+Use the guide and numbered folder. Assign 450 to 600 words for Bellwick readers on day 97. Ask whether to use a volunteer drawing. Accept either side. The model on day 97 comes from the case for an election and the exit tickets on days 97 and 98 from the case for a drawing. Say so if a student asks which answer you want. Plan on day 99 with both opinions, Ames and Kenyon. Offer point, located words, explanation within an opening, two sections and a related ending. Fade by day 100.
+
+Mark the 30 short arguments over three evenings, ten each on days 96, 97 and 98, at a minute apiece. Read the claim and one reason closely and write one cue.
+
+Show the Short models, Argument guide and Argument map on the board on days 96 to 98. Students write in notebooks. On day 99 each writer gets the Argument map and Source log on the two sides of one sheet.
+
+Every reader does the whole lesson. Only the short repair on day 96 uses sound. Deaf and hard of hearing readers work it from paragraphs 6 and 8 of the day 95 part of the Access sheet, words. No page here uses a picture. Blind and low vision readers need their own large print or braille copy of whatever goes on the board, or your voice. Where a task asks for marks, numbers or arrows, a reader may say or type the sentence number, the label and the link. Ask each reader privately what works best and note it on the unit record.
 
 Give each student a numbered folder, pencil and released print. Keep fresh sheets sealed until the corresponding half slip. Close other materials except named sources. At home an adult takes the partner role. Permit a written turn or a public pass. Leave unheard performance open.
 
@@ -25,4 +31,6 @@ Count nearly and not yet together. Above a third, model the priority for everyon
 
 ## Content notes
 
-Warn before reading about war deaths, exclusion and enslavement. The state could sell people into slavery. Never reenact harm or ask anyone to represent a people or share a loss. Allow a pause or later writing. Stop slurs immediately and check privately with anyone hurt.
+Tell the class that the speech honors people killed in war and that the pages touch on who was shut out. Athens also held people in slavery. Anyone may pause, pass or write later. Never ask anyone to represent a people, share a loss or tell a family’s citizenship story. Nobody speaks or writes as an enslaved person, an enslaver or anyone barred from the vote. If someone uses a slur or mocks a people, stop it at once, say that it is not used here and go on. Check privately with anyone hurt.
+
+Name who did the excluding. Athenian citizen men made and kept the rules that shut out women, resident foreigners and the people they enslaved. Treat praise as a claim. The section 4.1 opener has the full note and its sources.
