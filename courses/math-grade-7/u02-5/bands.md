@@ -7,6 +7,8 @@ credit: ours
 ---
 # Bands and travel
 
+<style>body.student {line-height:1.2} .student p {margin:.3em 0}</style>
+
 Name ______________________________
 
 Invented for practice.

@@ -28,7 +28,7 @@ Margaret Chase Smith • Declaration of Conscience • Senate, June 1, 1950
 
 “The right to criticize.”
 
-The Republican senator challenged unsupported accusations after requests for evidence went unanswered. Senators feared offending a powerful colleague. Smith received both praise and criticism.
+Smith, a Republican, challenged unsupported accusations by Senator Joseph McCarthy, also a Republican, after requests for evidence went unanswered. Senators feared offending him. Smith received both praise and criticism.
 
 US Senate • Speech selections and summarized Senate history. Federal text, public domain.
 
