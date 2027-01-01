@@ -2,7 +2,7 @@
 piece: opener
 course: math-grade-7
 unit: 4.1
-version: draft
+version: draft 2
 credit: ours
 ---
 # Section 4.1 | What counts as one whole?
@@ -17,7 +17,7 @@ Return slips in the opening minute. Count nearly and not yet together. Above one
 
 Keep this page with the Repair grid. On both schedules replace two minutes of parallel practice on the dates below. Keep the five minutes for yesterday’s group intact. Students work alone in notebooks for 90 seconds, then check for 30 seconds against the answer you uncover. Students mark changes in their notebooks. After logging first attempts, use the next three minutes of independent work to check the older corrections against the grid, five seconds per flag. If a student needs both, the older case is separate from today’s coached retry.
 
-- On day 49 use the ink question at synthesis for another try after Mixture. Circle the inclusive total. Expect 1/4 L per liter and 25% of all 4/5 L.
+- On day 49 use the ink question at synthesis for another try after Mixture. Check for 1/4 L per liter and 25% of all 4/5 L. The 3/5 L divisor would compare ink to the rest alone.
 - On day 50 use the tile question at synthesis after the area retry. Label both areas before dividing. Expect 3/5 and 60 per hundred of 5/8 m² with square units canceled.
 
 ## Keep with day 50’s returned work for days 51 and 52
