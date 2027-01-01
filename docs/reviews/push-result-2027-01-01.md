@@ -7,8 +7,8 @@ weekly pool reached its 2 percent floor at 07:47 MST on 2027-01-01. It refills o
 
 - **Published:** 138 new lessons, from 6,384 to 6,522. Core lessons went from 4,952 to 5,090.
 - **Two courses are complete:** Grade 6 math and Biology, 160 lessons each. Both passed their grade close.
-- **Blind key reads:** every published unit passes.
-- **Read and waiting for the rest of their unit:** 61 lessons (listed below). They publish when the unit is whole and its answer key
+- **Blind key reads:** every unit published in this push passes.
+- **Read and waiting for the rest of their unit:** 62 lessons (listed below). They publish when the unit is whole and its answer key
   has had a blind read.
 
 ## Serious faults found by the final reads
