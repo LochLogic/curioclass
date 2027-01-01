@@ -294,3 +294,13 @@ Needs these reads leave for other sections:
 - **Chemistry 3.3 (days 38 to 41): final read PASS.** Seven serious faults in four days, all fixed; one was named by the last Codex check. Day 42 returns the strips in its first counter minute and day 45 returns both counts: neither day is written. Browser checks owed: C3S9 and C3S21. Strip F can be answered without showing error K.
 - **Answer keys, all courses.** `scripts/lesson.py` printed the day's unit error names beside a question owned by another unit. It now uses the owning unit's. About 317 days' keys change when they are next built; no course file changes.
 - **World Geography II unit 7: key read PASS** on the third reader. Small points left for the next time question s07-E5 is opened: ask for "P or R" in the question, allow a close paraphrase of S in the note, say what weighing an alternative needs, and rename the "evidence" box in the Claim row of `u07-1/record.md`.
+
+## Civics 7.2, ELA 7 4.1 and chemistry unit 3 (2027-01-01, 01:50 MST)
+
+- **Civics 7.3, day 105:** the home path never repairs s07-E104. Keep *Agreement and accounts*, use s07-P105-3 in the first five minutes of On your own, and retry in minute five.
+- **Civics 5.4 notes that look undone:** the 6.1 line about rows 40 to 57, and the 5.3 opener timing.
+- **Civics unit 7 key read must include:** s07-P103-1, P103-4, P103-5, P103-6, P104-3, P104-4, P104-5, X103.
+- **Civics browser checks:** Puyallup Fisheries report 2020 to 2021, Appendix B; Nisqually Title 14; the page of Puyallup Resolution 101219 that carries its date; the full Tribal Nations Media Guide.
+- **ELA 7 4.2 to 4.5 openers** carry the old short content paragraph. Carry over the 4.1 replacement, shortened, at each final read.
+- **ELA 7 4.1 browser checks:** the Hellenic Parliament democracy booklet and an Acropolis Museum page on Athenian women. The plan asks for two Greek institutions and one was read.
+- **Chemistry unit 3, small:** s03-R2, X34 (b), X36, X41b, X41e and X41g, as listed in key-read-u3-20270101-b.md. The unit's key read has passed.
