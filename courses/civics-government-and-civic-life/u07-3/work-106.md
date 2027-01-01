@@ -25,14 +25,14 @@ credit: ours
 
 §16 history · Amendment 9 approved November 1920.
 
-*Public domain law. History summarized.*
+*History summarized.*
 
 **US I** “Congress shall make no law ... abridging the freedom of speech”
 
 **US V** “nor shall private property be taken for public use, without just compensation.”
 
-*National Archives. Public domain law.*
+*National Archives.*
 
 **Massachusetts Amendment Article 97** (1972) “The people shall have the right to clean air and water ...”
 
-*Massachusetts General Court. Public domain law.*
+*Massachusetts General Court. All texts public domain law.*
