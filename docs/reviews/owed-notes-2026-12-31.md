@@ -477,3 +477,11 @@ Needs these reads leave for other sections:
 ## World History II day 75
 
 - **Still to write.** Its source problem is settled, but the lane marks job 044 (sections 6.1 to 6.3) as done, so it never goes back for the day. Reopen job 044 in the lane's done list while the lane is stopped for the 6.4 hand-over. It then writes only the missing day. Section 6.1 gets its first full read after that, and then unit 6 its blind key read.
+
+## World History II 6.4 read (days 83 to 88)
+
+- **Passed.** Five serious faults in six days as first found, then eight sensitivity fixes.
+- **Blind key read:** `s06-E2`, `P85a`, `P85d`, `P88j` (stem or key), `E3a`, `E4b`, `P86c`, `P88d`, `P88e` (key), and the sheets behind `P83b`, `P84` items, `P85b`, `P85c`, `P85z`, `P86a`, `P88f`, `P88g`, `P88h`, `X83`, `E4a`.
+- **Owed forward:** day 89 must receive `s06-X88`. Day 83 returns E82 and both readings.
+- **Still thin:** `s06-P77d` (6.2) has two short demands, and its key never says where the interview stops.
+- **Browser checks:** two un.org pages, iwm.org.uk, coe.int, the USHMM Meed page (502), parliament.uk health page, Truman's September 23, 1949 statement.
