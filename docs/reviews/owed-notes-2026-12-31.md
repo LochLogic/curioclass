@@ -85,3 +85,13 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **Blind key read:** `s10-P141-7` is new.
 - **Soft:** day 143's 50-second exit turns are tight.
 - **Source B10-6** (background only): the file was too large to open for the reader. Open it in a browser before unit 10 closes.
+
+## World History II 5.4 read (days 68 to 72), owed to section 6.1
+
+- **Decided by the lead:** exit ticket 70 stays closed through the day 71 sitting and returns on day 72, as unit 4 does with exit ticket 56.
+- **u06-1.md line 19:** replace "Section 5.4 closes its retry before day 73." with "Day 73 returns E72 from section 5.4."
+- **u06-1.md line 63:** replace "Day 73 receives no pending paper." with "Day 73 returns E72."
+- **Day 73 Warm-up, add:** "Pass back E72 in folders with its one-line correction."
+- **Day 73 On your own, add to the five guided minutes:** "Use the matching E72 retry."
+- **Soft:** no day 71 cue uses the P4 map.
+- **Browser check:** Hansard, September 28, 1938, refused the reader (403).
