@@ -1,0 +1,42 @@
+STATUS: FAIL
+Line: section us-history-i 8.3
+
+I read the complete section plan, all eight non-day pieces, the unit plan, applicable course rules and supporting ledger rows. The progression from comparing leaders to investigating tactics to judging results is sound, and the historical evidence supports the three exits. Two FIRM findings remain. The section omits a modeling step expressly required by the unit plan, and the employment sheet introduces a question without its required item record.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u08-3.md:59-61 | FIRM | lost | `s08.md:22` requires the teacher to model competing civil rights strategies on 133. The section models attribution, checks reported speech and then assigns students the strategic comparison. No teacher model demonstrates how to compare the strategies. The day repeats this omission. | In the existing eight-minute Teach, replace part of the audience discussion with a worked comparison of Washington's occupational appeal and Du Bois's case for college-trained teachers. Demonstrate how to distinguish priorities from ultimate goals. Keep the legal-privileges passage and voting demands reserved for E133. Carry the model into d133. |
+| sources-135.md:32 | FIRM | mechanical | The printed question asking what the employment counts establish about migration has no corresponding item. `LESSON-DAY.md:54-56,291` requires every student question to have an item row. P135-3 asks about the arrows and scale. P135-4's sample mentions employment, but neither its stem nor its required look-fors asks students to interpret those counts. | Incorporate this question into `s08-P135-3`, with the additional required reasoning specified below. Remove the independently typed question from the source sheet and use the item reference on the student page. |
+| u08-3.md:100 | SOFT | content | The contingency asks the teacher to cover employment totals after 1920. The series ends in 1920. The later number visible to students is the report's publication year, 1922. | Replace the contingency with masking the publication date and distinguishing it from the measured years, as d135:56 already does. |
+| u08-3.md:135 and sources-133.md:18-19 | SOFT | content | The wagon example is accurate, but the cited chapter XIV covers the Atlanta address. Washington describes the student-built wagons in chapter X of [Up from Slavery](https://www.gutenberg.org/files/2376/2376-h/2376-h.htm). The source ledger also identifies only the address selections. | Credit chapter X beside the wagon paraphrase and add its selection to U8-17's citation. Keep chapter XIV for the address. |
+| opener.md:10-12 | SOFT | safety | The opener permits pauses and prohibits disclosure, but leaves the response to slurs and the instruction against treating a student as a spokesperson to the individual days or implication. These are specifically called out in kit lesson 78. | Add a sentence directing the teacher to stop a slur immediately, check privately with anyone harmed, offer later writing and never ask a student to represent a people. |
+| u08-3.md:21,25 | SOFT | other | The quoted E133 and E135 prompts omit the opening source directions present in `items.csv:1043,1045`. The surrounding prose identifies the sources, so the tasks remain equivalent. | Begin the quoted prompts with “Use Two voices.” and “Use Two places.” respectively. |
+
+**Counts: 2 FIRM, 4 SOFT.**
+
+**Data fixes for the lead:**
+
+- `items.csv`, `s08-P135-3`. Retain the complete existing stem and append “What can the employment counts establish about migration?” Add to `answer` and the required portion of `steps` that employment increased in the selected plants, but the counts do not identify migrants or establish their number. Extend the successful sample accordingly. Preserve the existing map, direction, scale and interval requirements.
+- `wrongs.csv`, `s08-P135-3`. Synchronize the `note` with the expanded answer. Retain the existing wrong example and error designation.
+- `sources.csv`, `U8-17`. Add chapter X, the paragraph beginning “The same principle of industrial education”, covering student construction of wagons, carts and buggies, to `citation`. Identify the passage as paraphrased for guided work on 133.
+
+**For the layer above:** none.
+
+**For the layers below:** Carry the missing strategic comparison into day 133 and the employment interpretation into day 135. The separate days report identifies the independent-work timing and guided-question issues.
+
+**Checked / not checked:**
+
+- Read `lessons.txt` first, then the section, every piece, all three days, the full unit plan, the specified frame and scope lines, DEFAULTS, ENGINES, LESSON-DAY, the specified UNIT-PLAN and AGENTS rules, and relevant course CSV rows.
+- Both day-shape reports completed. Their reported exceptions were confined to unit 5. The course frame check returned zero failures.
+- The ordinary lesson check could not obtain a writable temporary directory. The read-only rerun with browser printing disabled returned zero failures for all eight pieces and all three days, with unrelated failures elsewhere in the repository.
+- Verified the original Washington and [Du Bois chapter III](https://www.gutenberg.org/files/408/408-h/408-h.htm) passages, including the distinction between reported demands and Du Bois's own concluding position.
+- Verified Wells's advocacy in [Southern Horrors](https://www.gutenberg.org/cache/epub/14975/pg14975-images.html) and the protest recommendation and proposed congressional investigation in [A Red Record](https://www.gutenberg.org/cache/epub/14977/pg14977-images.html).
+- Checked the [Niagara declaration](https://macmillan.yale.edu/glc/niagaras-declaration-principles-1905), [Niagara organizing history](https://www.nps.gov/hafe/learn/historyculture/the-niagara-movement.htm), [Wells biography](https://www.nps.gov/people/idabwells.htm), [Fifteenth Amendment history](https://www.archives.gov/milestone-documents/15th-amendment) and [segregation history](https://www.loc.gov/exhibits/civil-rights-act/segregation-era.html).
+- Checked the scholarly comparisons against Gavins on [Niagara](https://www.cambridge.org/core/books/abs/cambridge-guide-to-african-american-history/niagara-movement/4DC4F5285CD2982C2F086450B0522B6C) and the [NAACP](https://www.cambridge.org/core/books/abs/cambridge-guide-to-african-american-history/national-association-for-the-advancement-of-colored-people-naacp/65912592AA706AFBD0861793BE7F5E9B), and [Giddings on Wells's investigation](https://www.history.com/articles/ida-b-wells-lynching-memphis-chicago).
+- Checked Storey's argument, Oklahoma's exemption and the ruling in [Guinn, 238 U.S. 347](https://www.govinfo.gov/content/pkg/USREPORTS-238/pdf/USREPORTS-238-347.pdf). Checked the Washington investigation against the [Library of Congress account](https://www.loc.gov/exhibits/naacp/founding-and-early-years.html).
+- Verified the six employment figures and recruitment origins against the [Chicago Commission report, Table XXIII](https://www.gutenberg.org/files/57343/57343-h/57343-h.htm), the migration context against the [National Archives](https://www.archives.gov/research/african-americans/migrations/great-migration), and the exit evidence against [migration letter 5](https://history.hanover.edu/courses/excerpts/260GMigration.html), the [Red Summer record](https://www.archives.gov/research/african-americans/wwi/red-summer) and [Brian Mitchell's account of Elaine](https://blogs.umsl.edu/news/2023/03/24/brian-mitchell-delivers-primm-lecture-on-elaine-massacre/).
+- No historical finding rests solely on memory. Classroom pacing remains an untested estimate. Physical printing, duplex alignment and handwriting fit were not verified. No sensitivity pass or blind key pass is claimed.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:us-history-i:8.3": {"courses/us-history-i/u08-3/case-133.md": "458371894c2699b2", "courses/us-history-i/u08-3/case-134.md": "a9a6872656d1a7e3", "courses/us-history-i/u08-3/case-135.md": "edbd0d08764569e3", "courses/us-history-i/u08-3/key.md": "7a4c599f871d8890", "courses/us-history-i/u08-3/opener.md": "201a06e436e23b74", "courses/us-history-i/u08-3/sources-133.md": "5f11c261b42d517b", "courses/us-history-i/u08-3/sources-134.md": "2d41ba829483f1d9", "courses/us-history-i/u08-3/sources-135.md": "e2bce4d2acc9d234", "docs/courses/us-history-i/u08-3.md": "8c13e1165ae12c20"}} -->

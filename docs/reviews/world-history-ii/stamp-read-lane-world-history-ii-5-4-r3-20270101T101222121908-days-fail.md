@@ -1,0 +1,64 @@
+STATUS: FAIL
+Line: days world-history-ii 71
+
+Read Day 71 in full against the section plan, all 20 non-day pieces in section 5.4, the unit plan, applicable course rules, ledger rows and earlier teaching. The assessment preserves all fifteen scored items, including the revised freight comparison, and follows the Check engine. Two FIRM findings prevent a pass. The marking instructions give three incompatible workloads, and the receiving day fails the mechanical handback check despite providing the actual return.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `courses/world-history-ii/u05-4/d071.md:9-10,87-93` | FIRM | timing | The day and `materials.csv:217` require 450 marking minutes. `u05-4.md:216-217`, `opener.md:25` and `key-repair-71.md:12-14` require 330. `s05.md:178` and `u05-1/record.md:37` allow 240. This breaks the requirement that marking minutes agree across the day, section and unit. The day's calculation is internally correct. Reading takes 40 × 3 + 58 × 5 = 410 seconds, marking 160, verification 138, handling 72 and returns 120. That is 900 seconds per writer, or 450 minutes for thirty. The unit allowance is short by 210 minutes. Even reading and marking alone take 285 minutes. | Retain full component marking. Reconcile the workload with the lead before release. If the detailed estimate stands, put 450 minutes, five 90-minute sessions of six sets, in the unit allocation, section header and explanation, opener, repair bank and individual record. Keep the existing Day 71 calculation and actual-time log. Confirm that the timetable provides those sessions before Day 72. |
+| `courses/world-history-ii/u05-4/d071.md:93` and `d072.md:32` | FIRM | mechanical | The scoped lesson check reports that all fifteen teacher-judged items lack the required named handback. `LESSON-DAY.md:357-360` requires the receiving page to name Day 71's assessment or items. Day 72 says “the day 71 sitting.” Both sheets, freight and feedback actually have a return slot, so this is one mechanical failure, with no additional lost handoff. | In `d072.md:32`, replace “the day 71 sitting” with “both sheets of day 71's assessment”. Keep the existing sixty seconds, freight, E70 and priority cue. This wording matches the check in `scripts/lesson.py:547`. |
+| `courses/world-history-ii/u05-4/d071.md:50-52,72` | SOFT | timing | The last two tasks have little margin for a slower writer. Item 4c has eleven response fields in 120 seconds, averaging 10.9 seconds each. Item 4d has eighteen writable cells in 180 seconds, averaging ten seconds if students attempt every cell. The key's prose runs to 70 and 104 words respectively. Short labels and arrows are allowed, so the full prose is not a defensible minimum and these figures alone do not establish impossibility. | Explicitly allow compact labels and arrows for both 4c and 4d, including at home. Tell writers to enter policy changes where supported and leave other policy cells blank. Trial the two tasks together in five minutes with a slower writer, preserving every required inference and date. |
+
+**Counts:** 2 FIRM, 1 SOFT. Day 71: 2 FIRM, 1 SOFT.
+
+**Data fixes for the lead:** None required if the detailed 450-minute estimate stands. `materials.csv:217` already records it. Preserve `days.csv:72` and `handbacks.csv:100-101`, including all fifteen assessment items and the separate E70 comparison.
+
+**For the layer above:**
+
+- Resolve the marking allocation in `s05.md:178` and `u05-4.md:216-217` as described in the first finding. The section's 330-minute calculation budgets 88 checks and twenty seconds to verify a record. The day counts 98 responses including freight and verifies 46 marks individually. The record has 46 spaces across seventeen rows. The unit's existing eight minutes per writer cannot accommodate even the day's reading and marking steps.
+- Clarify the reading instruction in `u05-4.md:226,266`. The sitting permits silent reading, while field 9 and `s05.md:208` require short primary passages to be read aloud. Specify that the teacher reads both English P5 extracts neutrally within the four evidence minutes, with silent reading permitted for the remaining evidence. Carry that clarification into `d071.md:34,68`. The two English extracts total sixteen words. The current day follows the sitting's explicit alternative, so this ambiguity is referred upward without a separate day failure.
+
+**Checked / not checked:**
+
+- Both requested `dayshape.py report` commands completed. Neither named Day 71 or section 5.4 as off its engine. Eight other plan findings were outside this read.
+- The full filtered `lesson.py check` stopped because the sandbox had no usable temporary directory. `frame.py check world-history-ii` returned zero failures. The scoped `lesson_course.py world-history-ii 68 72` check with browser printing disabled returned the single FIRM above. All twenty section pieces returned zero failures.
+- `ENGINES.md:107` exempts Check days from retrieval, `Show:` and a separate exit ticket. The assessment itself supplies the individual evidence. Set-up, four independent blocks and collection match the section and `days.csv`. No teaching-day small group is due.
+- Class and home both total 5 + 8 + 10 + 11 + 11 + 5 = 50 minutes. Opening distribution, labeling and reading total 20 + 40 + 240 = 300 seconds. Russia takes 4 + 4, economics 5 × 2, regimes 4 + 7 and aggression 4 × 2 + 3 minutes. Collection and reflection take 1 + 4. The short calendar explicitly protects another five consecutive minutes. One adult can supervise the simultaneous written work. Separate oral sittings require advance scheduling.
+- Preparation claims six minutes for at least 150 printed sides before the teacher keys, requiring at least 25 sides per minute, plus four minutes for stacking and covering displays. Copier throughput was not tested. The reusable cards have separate advance preparation.
+- `lesson.words()` counted 299 words on Evidence and 126 on P4, totaling 425 against the 450-word cap. Counting numerals and printed navigation gives 226 + 95 + 129 = 450 as planned. The locator is expressly excluded from distribution. Teacher prose counted 749 words and home prose 166.
+- Checked the numbered folders, closed notes and displays, private keys, standardized packets, pause option, alternative access, absence arrangements, no personal disclosures, preservation of freight drafts and deferred E70 return. Day 72 provides the repair groups, priority and secondary cards, and individual transfer work.
+- Inspected the source text, map labels and response-field dimensions. Actual printed pagination, handwriting fit and the visual quality of the embedded images were not tested.
+
+**Scored questions, teaching and answer exposure**
+
+For each item I checked the relevant `items.csv` stem, look-fors, answer and wrong rows against the teacher directions, home directions, both assessment sheets, earlier teaching and retained work. The teacher keys, repair cards and prior work remain private during the sitting.
+
+| Item | Where taught | Where the answer was checked |
+|---|---|---|
+| 1a | `d059.md:53-65`, `sources-59.md:24-28`, `d060.md:47-55`, `sources-60.md:18-22` | `packet-71.md:42-50`, `d071.md:38,69`. The false caption requires correction. The directions do not supply the replacement governments or causal links. |
+| 1b | `d060.md:51-59`, `sources-60.md:22-34` | `packet-71.md:52-56`. The five headings give subjects, leaving dates, continuity, commemorations and succession mechanisms to the writer. |
+| 2 | `d061.md:46-62`, `d063.md:52-60` | `packet-71.md:12-26,58-60`. P1 and P2 supply evidence. A supported causal explanation and policy judgment still require synthesis. |
+| 2a | `d061.md:46,56,62`, `sources-61.md:14-24` | `packet-71.md:14-20,62-64`. P1 identifies higher rates and falling output. The borrowing, demand and employment mechanism remains to be explained. |
+| 2b | `d062.md:48-58`, `sources-62.md:14-31,41-47` | `packet-71.md:16-20,66-68`. The American figures are supplied evidence. German hyperinflation and the distinction between purchasing power and unpaid deposits are absent from the packet. |
+| 2c | `d063.md:52-56`, `d066.md:44`, `d067.md:53-55`, `d068.md:35-41` | `packet-71.md:22-26,70-72`, `d071.md:42,70`. The hardship evidence does not supply the institutional choices. The key explicitly rejects copying P2 alone. |
+| 2d | `d063.md:46-60`, `sources-63.md:14-20,31-35` | `packet-71.md:22-26,74-76`. The authors are named. Their dates, mechanisms, remedies and the policy comparison remain independent. |
+| 2df | `d063.md:46-60`, `d067.md:43-51,63`, `d068.md:33` | `packet-71.md:79`, `d071.md:26,42,87-89`. The revised freight product is scored separately. The original comparison followed closure of the corrected grid. Feedback and both revision stages are provided. |
+| 3a | `d064.md:44-54`, `d065.md:44-46`, `d066.md:48-54` | `fields-71.md:15-19`. The country labels do not supply definitions, ideological differences, shared methods or limits. |
+| 3b | `sources-64.md:16-28`, `sources-65.md:16-24`, `sources-66.md:16-24`, `d067.md:55` | `fields-71.md:21-29`. Leader names are supplied. Dates, enabling choices, repression, harmed groups and the rebuttal remain independent. |
+| 4 | `d068.md:37,43-57`, `d070.md:42-56` | `packet-71.md:28-32`, `fields-71.md:33-35`. P3 gives limited naval coverage and the enforcement problem. The source's reach, later counterexample, distinct failures and changed response require judgment. |
+| 4a | `d068.md:37,43`, `sources-68.md:26-28` | `packet-71.md:34-40`, `fields-71.md:37-39`. The appeal provides the two statements being interpreted. Membership, invasion chronology, sanctions and the protection inference are not supplied as a completed answer. |
+| 4b | `d068.md:47-57`, `sources-68.md:30-36` | `fields-71.md:41-43`. Event labels leave both dates, both sets of interveners and enforcement reasoning to the writer. |
+| 4c | `d069.md:44-58,64`, `sources-69.md:22-36` | `fields-71.md:45-49`. The place headings and response categories supply no dates, witness details or conclusions. E69 and the teaching inventory are closed. |
+| 4d | `d070.md:42,50-56`, `sources-70.md:22,30-32` | `fields-71.md:51-65`, `d071.md:52,83`. The grid supplies event headings and September blanks. The dates, commitments, strategic links and policy shifts remain independent. E70 is withheld. |
+
+**Outside source checks**
+
+- The [2004 monetary lecture](https://www.federalreserve.gov/boarddocs/speeches/2004/200403022/default.htm) supports the P1 estimates and contraction account. The [2013 lecture](https://www.federalreserve.gov/newsevents/speech/bernanke20130325a.htm) supports the British depreciation, recovery and export interpretation.
+- The [Washington Naval Conference history](https://history.state.gov/milestones/1921-1936/naval-conference) and [Kellogg-Briand Pact history](https://history.state.gov/milestones/1921-1936/kellogg) support P3's historical distinctions. The [textbook record](https://dc.etsu.edu/etsu-oer/13/) opened, but its linked PDF was inaccessible. Printed page 167 remains a browser check.
+- The [Swiss National Museum account](https://blog.nationalmuseum.ch/fr/2026/06/haile-selassie-devant-la-societe-des-nations/) corroborates the appeal, its date and promised assistance. [Ristuccia's sanctions study](https://www.nuffield.ox.ac.uk/economics/history/paper14/14paper.pdf) supports the omitted oil restriction. The [Library of Congress scan](https://www.loc.gov/item/2021667904/) did not open. Exact image selection and original-language correspondence remain a browser check. The packet's English wording agrees with `s05.md:49,108` and source row U5S11. I did not independently verify the Amharic.
+- The [1938 chronology](https://encyclopedia.ushmm.org/content/en/article/1938-key-dates) confirms the Italian school exclusion and Munich concession. The [German-Soviet Pact account](https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact) confirms the strategic effect, secret division and September dates. The [Chinese archival nomination](https://media.unesco.org/sites/default/files/webform/mow001/china_nanjing_en.pdf) identifies Tsen's diary and Magee's film. The [Mexican historical study](https://dimensionantropologica.inah.gob.mx/wp-content/uploads/03Dimension74.pdf#page=2) supports assistance to the Spanish Republic.
+- Remaining historical comparisons were checked against the supplied course sources and ledger. Their independent historical plausibility rests on general knowledge from memory. I did not reopen every underlying historical reference or conduct a separate sensitivity or blind key read. No FIRM rests on memory.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:world-history-ii:71": {"courses/world-history-ii/u05-4/d071.md": "af7f2e435a52b173"}} -->
