@@ -19,7 +19,7 @@ Invented for practice. Compare your claims. Answer on numbered paper.
 
 **15** Only voters have rights. → Residents share protections. Can a city deny a resident due process solely for lacking citizenship? Why?
 
-**5** Only US birth works. → Other legal routes exist. A qualifying adult born abroad completes the usual oath after approval. Which route applies?
+**5** Only US birth works. → Other legal routes exist. An eligible adult born abroad applies for US citizenship and completes the usual adult process. Which route applies?
 
 **18** Citizenship suffices. → House members must reach 25. A citizen aged nineteen wants a House seat and receives a federal jury summons. What does the age rule tell you about the seat? What must the citizen do with the summons?
 

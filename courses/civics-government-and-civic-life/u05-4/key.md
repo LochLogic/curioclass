@@ -37,7 +37,7 @@ s05-E3. The journal is private, volunteer coaching civic and the hearing politic
 
 s05-E4. Voters choose senators, trial jurors weigh evidence, taxpayers support services, military members defend under lawful authority, petitioners request action, protesters express demands and officials exercise granted powers. Taxes, petitions and peaceful protest can involve non-citizens. Some permanent residents can enlist. Voting and enlistment are voluntary.
 
-s05-E5. Liberty means freedom of choice, including speaking. Common good means shared benefit, as with safe water. Justice means fair treatment or remedy, as in fee review. Equality means equal standing. Due process means fair government procedures before deprivation. Popular sovereignty means authority comes from the people.
+s05-E5. Liberty means freedom of choice, including speaking. Common good means shared benefit, as with safe water. Justice means fair treatment or remedy, as in fee review. Equality means equal standing. Due process requires fair legal procedures when government deprives someone of life, liberty or property. The procedures and their timing depend on the circumstances. Popular sovereignty means authority comes from the people.
 
 s05-E6. Amplification freedom strains public authority over noise. Late expression can cost neighbors rest. Majority demand for exclusive slots threatens minority access. Rotate slots to protect both groups and base sound limits on documented disturbance to preserve expression and rest, subject to legal review.
 

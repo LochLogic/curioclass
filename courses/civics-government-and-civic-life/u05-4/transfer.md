@@ -40,7 +40,7 @@ Note your next step. Test another view and revise. At six minutes do folded part
 
 Folder number __________ • Invented for practice. Answer your number. Underline your reason.
 
-**3** Published rule: fund every plan with a permit. The panel funds Oak with a permit and rejects Pine without one. Was the rule applied equally? Compare both decisions.
+**3** Published rule: Fund every plan with a permit. Fund no plan without one. The panel funds Oak (permit) and rejects Pine (no permit). Was the rule applied equally? Compare both decisions.
 
 **16** A miner opposes a proposed tunnel but sends the elected sponsor rock samples. Explain whether sharing the samples counts as cooperation.
 

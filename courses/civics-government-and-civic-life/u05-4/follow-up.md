@@ -7,17 +7,19 @@ credit: ours
 ---
 # Day 76 • Returns and separate checks
 
-Use these directions in class and at home in place of handing out the table in the [section guide](opener.html). Keep that guide for grouping, missing work, the market, bus and train, and earlier retries.
+Use the [section guide](opener.html) for grouping, returns and earlier retries. Never distribute the check table.
 
 ## Before the return
 
-Mark both assigned questions on clean copies of [Directions for the reader](guide.html). Include shared directions, complete cases, linked cues and matching packet excerpts without answers. Show only assigned text outside live readings. For item 1 give the complete numbered case or process question. For 2 through 6 keep the whole relevant set together, including the seven role panels for 4. For 7 give the common ask, the matched council and association lines and 7i. For 8 give the sourcing questions or the shared judgment direction and all three cues for the assigned leader with that record. Give all of 9, the grid with 10a and the assigned level for 10, or all the linked P or N questions for 11. Share one copy of repeated text. File with the packet before transfer.
+For 30 writers allow 15 minutes. Copy for five and stack-cut for two. Fold earlier prompts and checks separately in stacks of five, up to 24 folds in two minutes. Use six minutes in seating order. Per folder allow three seconds per earlier flag set to tick its column slot and insert folded materials if needed, six for the group’s duplex sheet, clean set and placement.
 
-Label the matching guided and transfer number. Without a leaflet, mark the next correction by component and case. Preassign any additional applications on the same face. For unused slots choose from 14, 15, 5, 22 and 1 on the first face or 3, 16, 20 and 24 on the second. Skip every assigned or previously used case. Count 4 and 23 as one chair case for practice only. For a second correction on the other face, supply its rule check separately.
+Use identical clean numbered [directions](guide.html) and records without answers. Locate the circled and underlined components by number. Use notebook paper to mask other lines while locating each question. Include shared directions, cases and linked evidence. For 1 use the numbered case or process question. For 2 through 6 use the relevant set, including all seven panels for 4. For 7 include both matched lines, common question and 7i. For 8 use sourcing or the judgment direction and three cues with that leader’s record. Use all of 9, the grid with 10a and assigned level for 10, or linked P or N questions for 11. File before transfer.
+
+Tick the left slot for a leaflet and the right for representation. In each ticked slot put blank scrap paper in the check stack to preserve seat order. Use the earlier retry with its own check instead. Otherwise use the second case for revision when marked. Fill unused slots in order from 15, 5, 22 and 1 on the first face or 3, 16, 20 and 24 on the second. Skip assigned and used cases. Count 4 and 23 as one application. Supply cross-face second checks separately.
 
 ## Read aloud in both rooms
 
-Read neutrally or sign live for everyone. Show each passage as you read it. Writers follow along and locate evidence for their own corrections. Arrange supervised completion before the writer can see or hear any review. Use just the circled component numbers and short move and bus cues (eight words apiece plus two letters). Keep other text covered. Give longer feedback orally during the individual checks.
+Read neutrally or sign live for everyone. Show each passage as you read it. Writers follow along and locate evidence for their own corrections. Arrange supervised completion before the writer can see or hear any review. Use just the circled component numbers and short move and bus cues (eight words apiece plus two letters). Keep other text covered. Give longer feedback orally during scans.
 
 In class use 70 seconds of the return for the packet heading, P and Q. In the last 70 seconds of guided work read the introductory directions from Directions for the reader, then Executive Order 9981 through the glosses. Continue with all of N on sheet two, including the context, in the first 80 seconds of revision. Writers mark the first change in ten seconds. In the next 30 read the revision question and the leaflet. Keep both original questions and records available until transfer.
 
@@ -27,7 +29,7 @@ At transfer in both rooms file originals, corrections and used checks in ten sec
 
 ## Release one check at a time
 
-Stack the copies of Guided checks from day 75 and cut across rows in one batch. Substitute the strip below for row 17. Keep unused checks. Pass only Market and the first assigned check after both attempts. Keep later slips separate from the questions under opaque covers marked by stage in each folder. Writers uncover just the matching slip after answering, in the last revision minute or at 9:00 of transfer. At home hand over one check at a time on the same schedule.
+Stack-cut day 75 checks by row. Substitute 17 below. During evidence review sort by seat as timed on day 76. Pass only Market and first checks after both attempts. Fold later answers inside opaque slips numbered outside. Open the left slip in the last revision minute and the right at 9:00 of transfer. At home supply only each assigned check after its attempt.
 
 **Guided check 17** • Publishing the record lets residents compare listed purchases with the approved budget. Chairing a meeting alone reveals no spending details. Accept other specific checks.
 
@@ -37,7 +39,7 @@ After the folded parts or unused row, use any time left until 9:00 to change one
 
 ## Matching the next attempt
 
-Use the new rows as a supplement to Find your next move. Keep their checks with the other Guided checks. Label the pocket with the original letter and sheet number when assigning the transfer. Circle that pair as the scan cue if unresolved. Keep it separate from readiness. Use the matching unused row below in both rooms. For example, a circled A 14 gets row 47. Keep the original work closed. Reserve the first five solo minutes on day 77, or the same slot on day 78 for the war group. If that slot is also needed for another repair, keep the retry pending for a separate five minutes. A written correction alone leaves the retry open.
+Use the new rows as a supplement to Find your next move. Keep their checks with the other Guided checks. Keep the pocket’s original letter and sheet number. Circle that pair as the scan cue if unresolved. Keep it separate from readiness. Use the matching unused row below in both rooms. For example, a circled A 14 gets row 47. Keep the original work closed. Reserve the first five solo minutes on day 77, or the same slot on day 78 for the war group. If that slot is also needed for another repair, keep the retry pending for a separate five minutes. A written correction alone leaves the retry open.
 
 Give only the assigned prompt. Allow one minute to read, three to answer alone in the notebook and one to compare with the separate check and revise. Accept equivalent supported reasoning.
 
