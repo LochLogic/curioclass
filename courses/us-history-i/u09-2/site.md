@@ -9,7 +9,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 December 25, 2026 reference edition. Summaries. Read across panels.
 
-National Archives, 1897 petition lesson. US minister John Stevens backed the overthrow. The Hawaiian Patriotic League helped organize a petition drive asking Congress to oppose annexation. The lesson reports 21,269 signatures on the League petition. Parts adapt a 1999 article by Wynell and Charles E. Schamel.
+National Archives, 1897 petition lesson. In 1893 US minister John Stevens backed the overthrow of Queen Liliʻuokalani. In 1897 Native Hawaiian organizations, including the Hawaiian Patriotic League, ran a petition drive against annexation. Four delegates took the protest to Washington, and the annexation treaty was blocked. The lesson reports 21,269 signatures on the League petition, more than half of the Native Hawaiians counted that year. Parts adapt a 1999 article by Wynell and Charles E. Schamel.
 
 https://www.archives.gov/education/lessons/hawaii-petition
 
@@ -17,7 +17,7 @@ About. The National Archives and Records Administration preserves US government 
 
 https://www.archives.gov/about
 
-National Archives, FY 2026 Congressional Justification, May 30, 2025. The summary requests federal funding from Congress.
+National Archives, FY 2026 Congressional Justification, May 30, 2025. The agency requests $414.7 million from Congress for fiscal year 2026.
 
 https://www.archives.gov/files/about/plans-reports/performance-budget/2026-nara-congressional-justification.pdf
 
