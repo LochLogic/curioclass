@@ -1,0 +1,29 @@
+diff --git a/courses/biology/u09-3/d138.md b/courses/biology/u09-3/d138.md
+index c365ee96a2..4350072712 100644
+--- a/courses/biology/u09-3/d138.md
++++ b/courses/biology/u09-3/d138.md
+@@ -60,7 +60,11 @@ In 15 simultaneous pairs repeat [[s09-P138-6]] for one minute each. Exchange wri
+ 
+ #### 11 min. Exit ticket
+ 
+-Take 15 seconds to close folders, cover displays and reveal [[s09-X138]]. Write alone for 345 seconds. Return each slip in place for correction. Take 15 seconds to turn originals down and reveal [[s09-P138-7]]. Give 195 seconds on the second leaf. In 30 seconds show the failed minimum and both totals. Writers check and amend only that leaf. Collect separate row stacks in 60 seconds.
++Take 15 seconds to close folders, cover displays and reveal [[s09-X138]]. Write alone for 345 seconds. Return each slip in place for correction.
++
++##### Correction practice on a separate leaf (last 5 minutes)
++
++Take 15 seconds to turn originals down and reveal [[s09-P138-7]]. Give 195 seconds on the second leaf. In 30 seconds show the failed minimum and both totals. Writers check and amend only that leaf. Collect separate row stacks in 60 seconds.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/biology/u09-4/grid.md b/courses/biology/u09-4/grid.md
+index eb3bcd6066..6750bdd4d6 100644
+--- a/courses/biology/u09-4/grid.md
++++ b/courses/biology/u09-4/grid.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: blank
++audience: teacher
+ course: biology
+ unit: 9.4
+ version: draft
+warning: in the working copy of 'courses/biology/u09-4/grid.md', LF will be replaced by CRLF the next time Git touches it

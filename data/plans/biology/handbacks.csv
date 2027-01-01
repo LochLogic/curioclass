@@ -171,7 +171,7 @@ from_day,to_day,what,where,minutes,error,note
 116,117,Guided contrast F,On your own,5,F,"One priority only. Guide equal flows for two minutes, retry the night balance alone for one if needed and check for two."
 118,119,Guided contrast C,Teach,5,C,"Check the marked search boundary at the end of Teach on both routes. Allow 90 seconds for 30 or 30 seconds for ten, then correct."
 118,119,Guided contrast B,Partners,5,B,"One priority. Guide divide versus breeding results for two minutes, retry alone on storm wall for one and verify for two. On the short route move all five to the start of On your own. Mark the arguments and timeline during the next ten."
-119,120,Guided contrast C,Together,5,C,"Keep Together before listening on both proposed routes. Guide for two minutes, mark the fresh six-site survey alone for one, scan for 90 seconds during justifications and correct for 30. Schedules await the lead."
+119,120,Guided contrast C,Together,5,C,"Keep Together before listening on the full and 45-minute routes. Guide for two minutes, mark the fresh six-site survey alone for one, scan for 90 seconds during justifications and correct for 30."
 120,121,Guided contrast D,Together,5,D,Compare equal losses.
 121,122,s08-X121,Together,1,,Private written cue before preview. Close folders before distributing packets. Repair persistent gaps on day 123.
 122,123,s08-E1 s08-E2 s08-E3,Groups,5,,"Use private packet scores and cues. Reopen flagged records. Assign the assessment priority first and a distinct woodland gap second. If both persist after round one, take D second and check E in supported revision. Require separate corrections. Keep both independent comparisons on the assessment priority."
@@ -237,3 +237,9 @@ from_day,to_day,what,where,minutes,error,note
 155,160,s10-X155 s10-X155r,handoff,1,D,Return the original and cue privately with any rerun gap written on the slip. Students with only a rerun gap mend that line in the 40 seconds. For continuing confusion use 40 seconds for s10-P160-1 alone and 20 to check and file. Formative only.
 154,155,s10-E1 s10-E2 s10-E3 s10-E4 s10-E5 s10-E6,Groups,4,,"Return saved entries, Bay packet and component feedback privately. Choose one repair."
 151,152,s10-X151 and Fleet retests,Warm-up,1,,Read both written cues on one folder insert. Revise the retests on day 153.
+156,159,c3-E156a c3-E156b c3-E156c c3-E156d c3-E156e c3-E156f c3-E156g,Groups,2,,Return the numbered work with a private cue. Trace the marked evidence before revising.
+157,160,c3-E157a c3-E157b c3-E157c c3-E157d,Groups,2,,Return the numbered work with a private cue. Trace the marked evidence before revising.
+158,159,c3-E158a c3-E158b c3-E158c c3-E158d,Groups,2,,Return the numbered work with a private cue. Trace the marked evidence before revising.
+159,159,c3-X159 c3-P159-X1 c3-P159-X2 c3-P159-X3,Exit ticket,8,,Return each slip immediately with a private cue. Revise under the original.
+159,160,Day 159 evidence retry,Warm-up,5,,Use one new matching record for each unfinished relation. Check privately.
+160,160,c3-X160,Exit ticket,8,,Return each slip immediately. Point to missing evidence and file the corrected comparison with the Chemistry handoff.
