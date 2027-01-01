@@ -11,7 +11,7 @@ Nutmeg connections, 1600s. Schematic, many stops omitted.
 
 Banda → Asian shipping network → Amsterdam ↔ Baltic ports
 
-**A photographer looks back.** In a 2024 interview Muhammad Fadli discusses the history behind his photographs. He and Fatris MF visited Banda repeatedly to document stories there. Whose experience would you seek beyond a photographer’s account?
+**A photographer looks back.** In a 2024 interview Muhammad Fadli discusses the history behind his photographs. He and Fatris MF gathered stories there and in Banda Eli, where families who fled the 1621 conquest settled. Whose experience would you seek beyond a photographer’s account?
 
 Inside Indonesia and the Banda Journal project, paraphrased.
 
