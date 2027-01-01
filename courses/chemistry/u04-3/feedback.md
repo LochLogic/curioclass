@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-Keep originals visible. Use your assigned letter on your own paper. Rebuild for six minutes. Reverse and check for four. For a separate five-minute J repair use three and two. Use only the assigned row. All cases are invented for practice.
+Use only your letter on blank paper. Keep completed records closed until comparison. Rebuild for six minutes. Reverse and check for four. For a separate five-minute J repair use three and two. Cancel units on conversions. All cases are invented for practice.
 
 ## 1. Groups and boundaries
 
@@ -21,14 +21,14 @@ Keep originals visible. Use your assigned letter on your own paper. Rebuild for 
 
 ## 2. Amount and notation
 
-- E. Compare the equal rows on Counted strips. Use Conversion frames to label one mole of N₂ in grams. Divide back to moles.
-- G. Try both 1 kg / 1,000 g and its inverse on 1,500 g. Cancel units. Convert 4.8 g C to moles on Conversion frames. Reverse both conversions.
-- H. Write 80,000 in scientific notation. Mark each decimal shift and reverse it.
-- I. Double 10⁴ by addition. Halve the answer to check.
+- E. Draw six A and six B objects. Two A weigh 16 g and two B weigh 22 g. Compare row masses. Label 1 mol O₂ at 32 g/mol in grams. Divide back to pairs and moles.
+- G. Try both 1 kg / 1,000 g and its inverse on 2,400 g. Which gives kilograms? Convert 7.2 g C to moles at 12 g/mol. Reverse both conversions.
+- H. Take two minutes each to write 80,000, 630,000 and 4,500,000 in scientific notation. Mark every decimal shift. Use two minutes to reverse the first and last. Then take two to explain and correct 630,000 = 6.3 × 10⁴.
+- I. Take two minutes per sum. Write the equal terms and put each sum in scientific notation. Double 10⁴, triple 2 × 10⁵, then take four groups of 3 × 10⁶. Show the last sum before regrouping. Take two minutes to halve the first and divide the last by four. Then take two to explain and correct the middle result 6 × 10¹⁵.
 
 ## 3. Ratios
 
-- F. Use Conversion frames. Explain the masses of 1 mol C and 1 mol N₂. Divide each mass back to moles.
+- F. Compare 0.75 mol C at 12 g/mol with 0.75 mol N₂ at 28 g/mol. Calculate both masses and explain the difference. Divide each back to moles.
 - J. Use only the equation and g/mol on Reacting masses. For 2.5 mol N₂, 7.5 mol H₂ and 5 mol NH₃ show each multiplication, cancel units and compare totals. Divide back to recover the mole ratio.
 
 ## 4. Evidence
