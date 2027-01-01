@@ -538,3 +538,17 @@ Needs these reads leave for other sections:
 - **World History II days 89 to 92** (course check) passed their first read and sensitivity read: 11 serious faults in 4 days, all fixed. None of their 20 questions has had a blind key read: sC-E89a to f, E90a, E90b, E91a, E91b, sC-P92w, g, h, t, r, s, o, n, u, and sC-X92. Day 93 must return X92 with the Runway retry (P92u). Marking runs to 120, 90 and 105 minutes on three days in a row.
 - **World History II day 91** rests on the Adams truce study, behind a bot wall. Compare the day's sentences on Klemm, Niemann, Collier, Hyslop, Liddell and Hutchison, and both paragraphs of Side 2, with it in a browser before day 91 is published.
 - **Chemistry days 54 to 56** (course check) passed their first read: 4 serious faults in 3 days, all fixed. Days 57 and 58 must return c1-X56 and the readiness answers. Blind key read passed, 13 items. Small wording left for the next edit: c1-E54c should ask how the ions are arranged and held together; c1-E54g should end "and an account of every atom" and say "any other product"; c1-E55c's note should accept a full calculation from 54 g.
+
+## Reading by time: checks owed (ruled 2027-01-01, not started)
+
+The rule: docs/courses/LESSON-DAY.md, "Tests and new passages are held by time". Do not start this round of edits without
+Lemay's word. For each day, time a slow reader at the grade's pace, add the minutes to answer, and shorten or split only
+what does not fit.
+
+- **World History I:** days 14 and 29, both unit checks.
+- **ELA grade 4 (13 days):** 2, 3, 5, 6, 7, 9, 18, 24, 29, 32, 33, 37, 75. Most carry an unseen passage of about 200 words at the exit.
+- **ELA grade 5 (5 days):** 38, 41, 80, 137, 157.
+- **Other check days the word count flagged:** science grade 6 day 155, World Geography I day 130, ELA grade 6 day 59, World
+  History I day 108, social studies grade 4 day 131 and grade 5 day 13, career exploration 6 to 8 days 67 and 83.
+- **Not covered by the rule:** career pathways day 13 is an ordinary day over its word limit, so it is split or cut
+  ("Split long days", 2026-12-26).

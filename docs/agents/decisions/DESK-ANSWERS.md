@@ -3203,3 +3203,16 @@ Lemay: "please make any improvements needed for what didnt go so well."
 
 - World History II day 71 prints two short passages in Amharic, French and our English. The speech keeps its own credit and the
   sheet says it is not CC BY; the rest of the sheet is ours.
+
+## 2027-01-01: Reading on test days and in new ELA passages is counted by time (Lemay: "Count them by time")
+
+Asked how reading should be counted on test days, and for the new passage at the end of an ELA lesson. The option chosen:
+"Treat tests and new ELA passages like novels: a slow reader must be able to read them and still finish the questions in
+the minutes given. Any that don't fit get shortened or split. Ordinary pages keep the word limit."
+
+- **It covers** test and check days, and ELA passages students have not seen. Nothing else. "Split long days" (2026-12-26)
+  still holds for every ordinary day, career pathways day 13 included.
+- **The paces are the lead's,** ours and untested: 60 words a minute in grade 3, 75 in grade 4, 85 in grade 5, 110 in grade
+  6, 120 from grade 7. Kindergarten to grade 2 keep the word limit, because the teacher reads checks aloud.
+- **Not started:** the time checks of written days it opens. They are listed in docs/reviews/owed-notes-2026-12-31.md.
+- **Homes:** LESSON-DAY.md, "Tests and new passages are held by time"; each course's DEFAULTS.md; L302.
