@@ -7,18 +7,28 @@ credit: ours
 ---
 # Words and interpretation
 
-Washington I.7 (1889). Heading “Invasion of private affairs or home prohibited.” Text. “No person shall be disturbed in his private affairs, or his home invaded, without authority of law.”
+**Washington I.7 (1889)**
 
-US IV (1791) protects people, houses, papers and effects against unreasonable searches and seizures.
+Invasion of private affairs or home prohibited.
 
-Compare the wording independently. Apply the method again to the property passages from day 106. Separate quoted words, your gloss and any judicial interpretation. What question remains?
+“No person shall be disturbed in his private affairs, or his home invaded, without authority of law.”
 
-Maker ___ Date ___ Audience ___ Purpose ___
+*Washington Legislature. Public domain law.*
 
-Evidence __________________________
+**US IV (1791)** protects persons, houses, papers and effects against unreasonable searches and seizures.
 
-Claim _____________________________
+*National Archives. Curio Class summary of public domain law.*
 
-## Repair
+**Washington I.14** “... nor cruel punishment inflicted.”
 
-Compare “all permits” with “construction permits” in two invented rules. Mark the difference in scope.
+*Washington Legislature. Public domain law.*
+
+**US VIII** “... nor cruel and unusual punishments inflicted.”
+
+*National Archives. Public domain law.*
+
+Both punishment clauses list things government may not do.
+
+**Source log** · Maker | Date | Audience | Purpose
+
+**Repair, invented for practice.** One rule covers all permits. Another covers construction permits.

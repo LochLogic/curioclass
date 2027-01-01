@@ -285,9 +285,9 @@ E101 sheet and half slip,101,101 102,private folder,student,Print 15 two-up shee
 E102 sheet and half slip,102,102,private folder,student,"Print 15 two-up sheets with cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. After marking, file as the folded return for day 103.",no
 E103 sheet and half slip,103,103 104,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
 E104 sheet and half slip,104,104,private folder,student,"Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. After marking, file with a private cue as the folded return for day 105.",no
-E105 sheet and half slip,105,105,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
-E106 sheet and half slip,106,106,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
-E107 sheet and half slip,107,107,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
+E105 sheet and half slip,105,105,private folder,student,Print 15 two-up response sheets with matching case backs. Split for 30. Use the reserved local expression extract. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E106 sheet and half slip,106,106,private folder,student,"Print 15 two-up response sheets with matching case backs. Split for 30. Use the unused official local leaf with neighbors, dates and federal counterpart. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.",no
+E107 sheet and half slip,107,107,private folder,student,Print 15 two-up response sheets with matching case backs. Split for 30. Use the fictional state provision. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
 E108 sheet and half slip,108,108,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
 E109 sheet and half slip,109,109,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
 E110 sheet and half slip,110,110,private folder,student,Hold both until exit. Give the case separately from the response slip.,no
@@ -305,9 +305,9 @@ work-102.md,102,102 103 111,private folder,student,Copy for each reader. Keep se
 work-103.md,103,103 104,private folder,student,Copy for each reader. Keep separate from slips.,no
 Washington locator,103,103,private folder,student,US Census Bureau map detail U7-45 printed on Three governments today. One per student in the 30 copies. Read the ordered description for access.,no
 work-104.md,104,104 105 111 117,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-105.md,105,105 106,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-106.md,106,106 107,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-107.md,107,107,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-105.md,105,105 106,private folder,student,"Read the routes. Print 30 matched copies backed with student pages. Timeline, state summary and grid. Save for speech review after the day 106 retry.",no
+work-106.md,106,106 107,private folder,student,"Locate a protection. Print 30 matched copies backed with student pages. Official contents selections, publisher, issue date, current clauses and amendment history. Retain property for the day 107 model.",no
+work-107.md,107,107,private folder,student,Words and interpretation. Print 30 matched copies backed with student pages. Search pair and new class comparison on one face. Washington I.14 and US VIII in Washington. Hold until property is away.,no
 work-108.md,108,108 109,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-109.md,109,109 110,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-110.md,110,110,private folder,student,Copy for each reader. Keep separate from slips.,no
@@ -346,3 +346,9 @@ private state master,100,100 101,private folder,class,"Opener. Keep the matching
 folded return,102,102 103,numbered folder,student,"The marked E102 sheet and half slip (s07-X102), with a private cue. Fold after marking on day 102. Return privately in the first minute of the day 103 Warm-up.",no
 folded return,104,104 105,numbered folder,student,"The marked E104 sheet and half slip (s07-X104), with a private cue. Fold after marking on day 104. Return privately in the first minute of the day 105 Warm-up.",no
 Backup Washington locator,103,103,private folder,student,"US Census Bureau 2020 detail U7-107 in the section opener. Cover the 2000 map and credit on a spare paper master of Three governments today with the credited strip. If needed, use this master for the 30 copies instead. Read the ordered clues aloud or enlarge the map.",no
+folded return,105,105 106,numbered folder,student,The same E105 duplex half slip (s07-X105). Fold after marking. Return in the first minute of day 106.,no
+folded return,106,106 107,numbered folder,student,The same E106 duplex half slip (s07-X106). Fold after marking. Return in the first minute of day 107.,no
+folded return,107,107 108,numbered folder,student,The same E107 duplex half slip (s07-X107). Fold after marking. Return in the first minute of day 108.,no
+class-state rights master,105,105 106 107,private folder,teacher,"One dated official master and backup with full clean contents for day 108, standards link, teaching selections, unused local exits and matching private keys. Prepare once before copying.",no
+room board,105,105 106 107,room,room,One board. Optional projector. Read from paper without a screen. Clear both for exits.,no
+clean state contents,105,105 106 107 108,private folder,teacher,One clean full official contents master kept with the dated backup. Retain through day 108 for the branches diagram.,no

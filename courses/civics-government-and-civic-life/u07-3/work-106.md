@@ -7,22 +7,32 @@ credit: ours
 ---
 # Locate a protection
 
-Contents. Massachusetts amendments → 97 (1972). Washington declaration → Article I §§3, 5 (freedom of speech), 16. Use the current 2026 election book text. Follow amendment notes back to the operative provision. US amendments → V.
+**Washington Secretary of State** · Washington state Constitution · issued June 25, 2026 for election officials.
 
-Massachusetts 97 expressly protects clean air and water. The federal Constitution lacks that same express guarantee. A statute is a law enacted under constitutional authority.
+**Contents** · Article I. Declaration of Rights
 
-Washington I.3 protects due process. I.16, Amendment 9, includes property “taken or damaged” and requires just compensation first made or paid into court for the owner.
+1 Political power. 2 Supreme law of the land. 3 Personal rights. 5 Freedom of speech. 16 Eminent domain.
 
-US V bars taking private property for public use without just compensation.
+**Current excerpts**
 
-Mark a condition. Explain the importance of the state words.
+§1 “All political power is inherent in the people ...”
 
-Maker ___ Date ___ Audience ___ Purpose ___
+§3 “No person shall be deprived of life, liberty, or property, without due process of law.”
 
-Evidence __________________________
+§5 “Every person may freely speak, write and publish on all subjects ...”
 
-Claim _____________________________
+§16 “No private property shall be taken or damaged for public or private use without just compensation having been first made, or paid into court for the owner ...”
 
-## Repair
+§16 history · Amendment 9 approved November 1920.
 
-Read the speech guarantee against Congress beside Washington’s state guarantee. Which route needs incorporation?
+*Washington Legislature, Constitution. Public domain law. History summarized.*
+
+**US I** “Congress shall make no law ... abridging the freedom of speech”
+
+**US V** “nor shall private property be taken for public use, without just compensation.”
+
+*National Archives. Public domain law.*
+
+**Massachusetts Amendment Article 97** (1972) “The people shall have the right to clean air and water ...”
+
+*Massachusetts General Court. Public domain law.*

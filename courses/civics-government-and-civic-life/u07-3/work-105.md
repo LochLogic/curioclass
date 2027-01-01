@@ -7,17 +7,27 @@ credit: ours
 ---
 # Read the routes
 
-Federal timeline, summaries. 1791 Bill of Rights → restriction on federal action. First Amendment “Congress shall make no law” → speech protection → 1868 Fourteenth Amendment due process → later court decisions applying the speech guarantee to states. This application is incorporation.
+**Federal timeline**
 
-Massachusetts Declaration of Rights I, Amendment 106 (1976), opens “All people are born free and equal”. Washington I.5 protects expression and addresses abuse of that freedom.
+1791 Bill of Rights, First Amendment. “Congress shall make no law ... abridging the freedom of speech” → 1868 Fourteenth Amendment §1. States owe due process.
 
-Invented for practice. A speaker at a state fair challenges a speech rule. Write one paragraph using the sequence and another using state language. Leave the outcome open.
+*National Archives. Public domain law. Curio Class summary.*
+
+**Later decisions** → Courts applied speech protection to states through Fourteenth Amendment due process. This is incorporation.
+
+*Cornell Legal Information Institute, Incorporation Doctrine. Paraphrased.*
+
+**Massachusetts Declaration of Rights, Article I** → Amendment Article 106 (1976). “All people are born free and equal ...”
+
+*Massachusetts General Court. Public domain law.*
+
+**Washington I.5** protects expression on every subject. Speakers remain responsible for abuse.
+
+*Washington Legislature. Curio Class summary of public domain law.*
 
 |Record|Words or date|Government reached|
 |---|---|---|
 |Federal|___|___|
 |State|___|___|
 
-## Repair
-
-Compare the date of the treaty with the December 2026 resource account. Which source documents cooperation?
+**State fair, invented for practice.** Explain both protections for a speaker at a state-run fair. Use the timeline in one paragraph and the state summary with one qualification in another. Leave the outcome open.
