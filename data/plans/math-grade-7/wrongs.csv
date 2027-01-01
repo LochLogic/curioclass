@@ -113,7 +113,7 @@ s02-E2e,4/7 dollars per meter.,F(4;7),4/7,B,Uses the rate in the other direction
 s02-E2e,1.75 alone.,,,H,Leaves quantities or units unnamed.
 s02-E3a,v = t + 18.,26-8,18,A,Uses addition instead of a common multiplier.
 s02-E3a,v = (8/26)t.,,,B,Uses the rate in the other direction.
-s02-E3b,56/13 liters by multiplying by the reverse rate.,F(14*8;26),56/13,B,Uses the rate in the other direction.
+s02-E3b,56/13 liters by multiplying by the reverse rate when the student’s own rule is not reversed.,F(14*8;26),56/13,B,Uses the rate in the other direction.
 s02-E4a,Keep s meters after d seconds.,,,G,Interchanges the axis meanings.
 s02-E4b,Just two zeros.,,,H,Leaves quantities or units unnamed.
 s02-E4c,Keep one meter after 1.6 seconds.,,,G,Interchanges the axis meanings.
