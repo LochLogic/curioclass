@@ -1672,3 +1672,67 @@ s07-P141-25,Only -17 works.,,,H,Insert a fraction between two values that work.
 s07-P141-26,W and V are 0 units apart because 13 - 13 = 0.,,,K,Join both distances to zero.
 s07-P141-27,The lower balance is always farther from zero.,,,E,Compare positions and distances in two columns.
 s07-P141-28,"A 7 by 3 meter rectangle, because its area also equals 21 square meters.",,,O,Trace the boundary in linear units.
+s08-X142,Both plans ask for numbers.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-X143,Only three dots.,,,B,Match one slip to each dot.
+s08-X143,Blue goes at 2 centimeters.,,,C,Sort finishes separately from widths.
+s08-X143,"Equal gaps between 1, 2 and 4.",,,D,Label intervening ticks.
+s08-X143,No unit in caption.,,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-X144,Only 3 centimeters.,,,Q,Compare two equal-center practice plots.
+s08-X145,Count 3 twice.,,,E,Move one slip across a bin edge.
+s08-X145,"Heights 3, 6, 9.",,,F,Stack marks and trace the count axis.
+s08-X146,Only a typical length.,,,Q,Compare two equal-center practice plots.
+s08-X147,2.5 counters from dividing by eight.,F(20;8),2.5,R,Label one share per place.
+s08-X148,The balance point measures spread.,,,H,Trace the point and an arrow separately.
+s08-X148,4.5 counters using distinct sizes.,F(9;2),4.5,G,Outline each original place.
+s08-X149,0 by cancellation.,5+1-3-3,0,I,Align paper spans in one direction.
+s08-X149,3 is the mean length.,,,H,Trace the point and an arrow separately.
+s08-X150,Equal means imply equal spreads.,,,J,Compare original and extended arrows.
+s08-X151,6.5 before sorting.,F(4+9;2),6.5,K,Order five shuffled cards and match ends.
+s08-X151,15 from addition.,6+9,15,L,Fold a marked span.
+s08-X152,Always use the mean.,,,N,Restore the end and compare centers.
+s08-X153,12 from extremes.,14-2,12,M,Trace just the bracket between quartiles.
+s08-X154,Box from 1 to 9.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-X154,No units in caption.,,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-P1a,How long is the first strip? It asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-P1b,Only a center of 6.,,,Q,Compare two equal-center practice plots.
+s08-P1c,One dot per distinct value.,,,B,Match one slip to each dot.
+s08-P1c,Compress the gap to 24.,,,D,Label intervening ticks.
+s08-P1f,5 distinct lengths.,1+1+1+1+1,5,B,Match one slip to each dot.
+s08-P1g,"Strip length measured with a ruler, without units.",,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-P1h-1,One dot per distinct value preserves every reading.,,,B,Match one slip to each dot.
+s08-P1h-2,Always use the mean regardless of shape.,,,N,Restore the end and compare centers.
+s08-P1e-1,20 centimeters using extremes.,24-4,20,M,Trace just the bracket between quartiles.
+s08-P1e-2,Only a middle of 6 centimeters.,,,Q,Compare two equal-center practice plots.
+s08-P1d,The median measures spread.,,,H,Trace the point and an arrow separately.
+s08-P1h-3,The mean is always best.,,,N,Restore the end and compare centers.
+s08-F1-a,It is statistical just because it asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-F1-b,It is statistical just because it asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-F2,Only a center near 10.,,,Q,Compare two equal-center practice plots.
+s08-F3-a,Count 4 in both adjoining bins.,,,E,Move one slip across a bin edge.
+s08-F3-a,Use endpoints as frequencies.,,,F,Stack marks and trace the count axis.
+s08-F3-b,Box from 2 to 12.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-F3-c,The box spans the full range.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-F4-a,Divide by 9 to get 8/3 centimeters.,F(24;9),8/3,R,Label one share per place.
+s08-F4-b,0 by cancellation.,3+1-1-3,0,I,Align paper spans in one direction.
+s08-F4-c,12 by adding the middle two.,5+7,12,L,Fold a marked span.
+s08-F4-d,6 centimeters from extremes.,9-3,6,M,Trace just the bracket between quartiles.
+s08-F4-e,Mark MAD as a center.,,,H,Trace the point and an arrow separately.
+s08-F4-f,The mean is the width.,,,H,Trace the point and an arrow separately.
+s08-X157a,Any number makes it statistical.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-X157b,Only two dots.,,,B,Match one slip to each dot.
+s08-X157c,Color has a length position.,,,C,Sort finishes separately from widths.
+s08-X157d,Use equal gaps.,,,D,Label intervening ticks.
+s08-X157e,Put both fives in both bins.,,,E,Move one slip across a bin edge.
+s08-X157f,Height 15.,,,F,Stack marks and trace the count axis.
+s08-X157g,6 from dividing by two sizes.,F(12;2),6,G,Outline each original place.
+s08-X157h,8 measures spread.,,,H,Trace the point and an arrow separately.
+s08-X157i,0 from cancellation.,3-3,0,I,Align paper spans in one direction.
+s08-X157j,Equal spreads because means match.,,,J,Compare original and extended arrows.
+s08-X157k,3 before sorting.,,,K,Order five shuffled cards and match ends.
+s08-X157l,16 from adding.,5+11,16,L,Fold a marked span.
+s08-X157m,17 from extremes.,19-2,17,M,Trace just the bracket between quartiles.
+s08-X157n,Mean always works best.,,,N,Restore the end and compare centers.
+s08-X157o,Box from 2 to 17.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-X157p,Leave off centimeters.,,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-X157r,1.875 from dividing by eight.,F(15;8),1.875,R,Label one share per place.
+s08-X157q,Only center 5.,,,Q,Compare two equal-center practice plots.
