@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Return discussion cues for two paired rounds. Turn the reader’s map into a composing map. Write 180 to 250 words about Pericles on day 96. Collect before the audit. Return a written cue by day 99.
+Return discussion cues for four turns per pair. Turn the reader’s map into a composing map. Write 180 to 250 words about Pericles on day 96. Collect before the audit. Return a written cue by day 99.
 
 ## How the days run
 
