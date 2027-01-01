@@ -11,7 +11,7 @@ credit: Adaptations and selections as identified on sheet
 
 **P1 | Bernanke, 2004 lecture, retrospective estimates**
 
-American monetary contraction worsened the downturn. Defending gold could mean higher interest rates when economies needed relief. Bank failures cut money and credit. Falling spending and prices made repayment harder. Trade and finance spread disruption abroad.
+Monetary contraction deepened the Depression. Defending gold could raise rates. Bank failures cut money and credit. Falling spending and prices hindered repayment. Trade and finance spread disruption abroad.
 
 | US changes | 1929 to 1933 |
 |---|---|
@@ -21,15 +21,15 @@ American monetary contraction worsened the downturn. Defending gold could mean h
 
 **P2 | Bernanke’s 2013 recovery interpretation**
 
-Britain left gold in September 1931. A cheaper pound and easier credit accompanied relatively early recovery and some export gains.
+Britain left gold in September 1931. Sterling depreciation and easier credit accompanied relatively early recovery and export gains.
 
 **Curio Class synthesis** | The National Government limited spending. Unemployment and regional hardship persisted. Germany faced mass unemployment.
 
-**P3 | Rankin and Weise, 2022, chapter 12, p. 167, condensed under CC BY 4.0**
+**P3 | Rankin & Weise, 2022, chapter 12, p. 167, condensed, CC BY 4.0**
 
-Postwar naval conferences limited specified warship classes. The 1928 Kellogg-Briand Pact rejected war to settle disputes but lacked effective enforcement.
+Naval conferences limited certain warship classes. The 1928 Kellogg-Briand Pact rejected war to settle disputes but lacked effective enforcement.
 
-Curio Class, 2026 | Invented display claim | Naval limits prevented all later aggression.
+Curio Class, 2026 | Invented display | Naval limits prevented all later aggression.
 
 **P5 | Haile Selassie’s appeal to the League, June 30, 1936**
 
