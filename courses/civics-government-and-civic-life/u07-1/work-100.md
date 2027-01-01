@@ -17,7 +17,7 @@ Curio Class summaries of public domain laws. State and Local Government, White H
 
 Government → makes laws ___ / carries out laws ___ / decides cases ___.
 
-Invented for practice. States set bus rules. Districts schedule drivers. A national office investigates rights complaints. States administer federal assistance through local desks.
+Invented for practice. State law bars disability discrimination on school buses. To comply, the district schedules buses with lifts for riders who need them. A federal office investigates complaints under federal civil rights law. States administer federal assistance through local desks.
 
 **Agreement.** Fleet enforces brake standards. Dispatch chooses stops but cannot waive inspections.
 

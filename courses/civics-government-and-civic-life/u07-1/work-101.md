@@ -11,7 +11,7 @@ US Constitution (1787), I §8. Congress may “borrow Money” and enact necessa
 
 Massachusetts Part II, chapter I, section I, article I establishes a two-chamber General Court. Ratified in 1780.
 
-Washington II §1 gives legislative power to the legislature. Voters retain initiative and referendum, ways to propose or decide laws. I §3 protects life, liberty and property through due process.
+Under Washington II §1, the legislature holds legislative power. Voters retain initiative and referendum, ways to propose or decide laws. I §3 protects life, liberty and property through due process.
 
 **History.** In Washington, lawmakers proposed Amendment 7 on voter powers in 1911. Voters approved it in November 1912.
 
