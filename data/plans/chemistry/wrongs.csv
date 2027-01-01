@@ -450,7 +450,7 @@ s04-X45,Two groups of 3.011 × 10²³ give 6.022 × 10⁴⁶.,,,I,Use only for t
 s04-X46,0.250 mol must be 0.250 g.,,,E,Use only for this reasoning. Count a carried error once.
 s04-X46,Grams times g/mol give moles.,,,G,Use only for this reasoning. Count a carried error once.
 s04-X47,"The masses are 2 g, 1 g and 2 g because those are the coefficients.",,,J,Use only for this reasoning. Count a carried error once.
-s04-X48,Reject it because all four coefficients require equal gram amounts.,,,J,Use only for this reasoning. Count a carried error once.
+s04-X48,Reject it because all three coefficients require equal gram amounts.,,,J,Use only for this reasoning. Count a carried error once.
 s04-X49,The falling display proves atoms disappeared.,,,A,Use only for this reasoning. Count a carried error once.
 s04-X50,Matter disappeared.,,,A,Use only for this reasoning. Count a carried error once.
 s04-X50,Gas adds no mass.,,,D,Use only for this reasoning. Count a carried error once.
@@ -541,7 +541,7 @@ s04-P45-9,9 × 10¹² particles.,,,I,Use only for the reasoning shown. Practice 
 s04-P46-7,Equal counts mean equal mass.,,,F,Use only for the reasoning shown. Practice stays in the folder.
 s04-P46-8,3,,,H,Use only for the reasoning shown. Practice stays in the folder.
 s04-P46-9,12,,,I,Use only for the reasoning shown. Practice stays in the folder.
-s04-P47-5,One mole must weigh 1 g.,,,E,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-5,Two moles must weigh 2 g.,,,E,Use only for the reasoning shown. Practice stays in the folder.
 s04-P47-6,A gives moles when I multiply grams by g/mol.,,,G,Use only for the reasoning shown. Practice stays in the folder.
 s04-P48-5,The four groups mean 4 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
 s04-P48-6,I added 56 and 9 to get 65 g ammonia.,,,x,Use only for the reasoning shown. Practice stays in the folder.

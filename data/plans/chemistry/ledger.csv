@@ -683,10 +683,10 @@ chemistry,u04-2,46,case,carbon and nitrogen equal mole frames and separate weigh
 chemistry,u04-2,46,case,helium count to amount and mass,Invented E46 only.,written,
 chemistry,u04-2,47,case,two paired hydrogen groups incorporated into larger clusters,Day 47 retrieval.,written,
 chemistry,u04-2,47,case,methane combustion mass equality and ammonia half row,Day 47 paper practice in different directions.,written,
-chemistry,u04-2,,case,hydrogen and oxygen forming water at supplied molar masses,Invented E47 only. Three mass terms.,planned,
+chemistry,u04-2,47,case,hydrogen and oxygen forming water at supplied molar masses,Invented E47 only. Three mass terms.,written,
 chemistry,u04-2,48,case,gas identity from a bubbling vial,Day 48 retrieval. Identity stays unresolved.,written,
 chemistry,u04-2,48,case,double nitrogen row with matching hydrogen and ammonia clusters,Invented practice for day 48. Keep for day 51.,written,
-chemistry,u04-2,,case,"carbon with exactly reacting oxygen in a 9 g, 24 g, 33 g report",Invented E48 only. No excess oxygen.,planned,
+chemistry,u04-2,48,case,"carbon with exactly reacting oxygen in a 9 g, 24 g, 33 g report",Invented E48 only. No excess oxygen.,written,
 chemistry,u04-2,48,routine,choose a drawing or table first and reconcile the other,Keep one individual evidence chart through day 51.,written,
 chemistry,u04-3,49,term,fair test,review of science-grade-6 u05-2 day 120. Match conditions across groups.,written,no
 chemistry,u04-3,49,term,control,review of science-grade-7 u02-1 day 27. Keep the chosen condition fixed.,written,no
@@ -1789,9 +1789,7 @@ chemistry,u04-1,44,skill,balance simple equations using whole formula coefficien
 chemistry,u04-2,45,skill,convert specified entity counts to moles,Divide by the supplied count per mole.,written,
 chemistry,u04-2,45,text,Particle counts follow-up,Use each returned question separately.,written,
 chemistry,u04-2,46,skill,"relate grams, moles and number of specified particles",Use a conversion factor for each pair of units.,written,
-chemistry,u04-2,47,case,sulfur dioxide and oxygen forming sulfur trioxide with mass ratios,Invented day 47 exit only.,written,
 chemistry,u04-2,47,skill,scale back from a known product mass,Multiply each mass by the fraction of the full product row.,written,
-chemistry,u04-2,48,case,carbon monoxide and water yielding carbon dioxide and hydrogen in a complete mass report,Invented day 48 exit only.,written,
 chemistry,u04-2,48,skill,test consistency with both an atom inventory and proportional masses,Require evidence from both representations.,written,
 chemistry,u04-3,49,text,Trial grid,Use separate station and clean records.,written,
 chemistry,u04-3,49,skill,compare the range of closed changes to the display step,Preserve failed readings and compare repeat controls.,written,
