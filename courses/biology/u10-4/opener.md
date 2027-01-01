@@ -10,7 +10,7 @@ credit: ours
 
 ## What the section does
 
-A comparison can change several features. A matched control isolates one modeled effect. Keep earlier files, notes and displays away during transfer.
+A comparison can change several features. A matched control isolates one modeled effect. This year’s closing stock sets next year’s recruitment. The cutoffs belong to this simulation, not to real seas. A plan must meet every limit, including unscored access and safety. Keep earlier files, notes and displays away during transfer.
 
 ## How the days run
 
@@ -26,14 +26,14 @@ Day 155 preparation takes 13 minutes for stations and two for sorted folders. Du
 
 Check after attempts. Color leaves three losses both times. Two per contact gives two then six. Two more reeds raise seven individuals to nine, still four species because reed already occurs. Hide individual boxes until the trial. Keep keys and Component grid private.
 
-During private repairs make ten pairs of checks. Copy the two returns per role onto opposite ends of one scrap. Fold ends separately (15 seconds per scrap). In trial minute six deliver pairs face down, six seconds per station. Use the inverse checks on Inlet trial for extra cases. When scribing move both jobs before class, five minutes to prepare and one to deliver (21 total). Students uncover only their return after writing and refold.
+During private repairs make ten pairs of checks. Copy the two returns per role onto opposite ends of one scrap. Fold ends separately (15 seconds per scrap). In the sixth of the 20 trial minutes deliver pairs face down, six seconds per station, before the first return is due. Use the inverse checks on Inlet trial for extra cases. When scribing move both jobs before class, five minutes to prepare and one to deliver (21 total). Students uncover only their return after writing and refold.
 
 | Role | Extra 1 | Extra 2 | Return 1 | Return 2 |
 |---|---|---|---|---|
 | Predictor | 13, 6 | 16, 9 | run vs survey | water loss ± shade, same time |
 | Hand checker | 72, 65 | 81, 83 | label 2, link 4 | 5 + 2 × 6 = 17 |
 
-Use the paper panel on Inlet trial. Predictor checks give unmet orders for blocked then open access. Hand checks give both closes. For returns show only the questions from Trial checks. Preserve the first four minutes of both roles on both lesson lengths. Keep the assessment repair separate.
+Use the paper panel on Inlet trial. Predictor checks give unmet orders for blocked then open access. Hand checks give both closes. In minutes one to four, blocked Plan P supplies none and closes at 83 twice without renewal or 92 then 101 with nine. For returns show only the questions from Trial checks. Preserve the first four minutes of both roles on both lesson lengths. Keep the assessment repair separate.
 
 - Combined calendar only, predictor minute five returns E152 with its cue. Mark a claim needing observation and contrast run with survey. If still treating prediction as proof, use s10-P153-4 in minute six.
 - Both calendars, return E153 in the opening minute. For label edits use hand-check minute five for s10-P153-5 and minute six for s10-P153-6 if still missed. In either role a first pass frees minute six for the second extra case.
@@ -48,7 +48,7 @@ Day 154 normally takes 15 minutes before class. Use 13 for files and equipment. 
 
 Reserve one minute to rehearse just the handoffs at one station. Time opening each window, saving and clearing a neutral run label, saving again and hiding the file. Allow 15 seconds per position and 15 to post first and last editors' remaining seconds from 165 and 160. Flag overruns for replacement time.
 
-Preserve the full missed interval for interrupted runs. Score all six records closely after day 154, two minutes per learner for earlier work and three for transfer including the cue. Finish all 150 minutes before day 155. On day 155 read the rerun prompt with the inlet conditions. In Explain flag each link on the private Component grid. Keep originals, repairs, both results and explanations in numbered classroom folders. After class allow ten minutes to check census responses and file cues. Tonight spend 15 minutes checking the saved rerun records against the flags, 25 minutes total. Neither check changes points. Return E155 privately on day 160. Use its handoff minute for persistent count confusion, 40 seconds alone on the following question and 20 to check and file.
+Preserve the full missed interval for interrupted runs. Score all six records closely after day 154, two minutes per learner for earlier work and three for transfer including the cue. Finish before day 155. On day 155 read the rerun prompt with the inlet conditions. In Explain flag each link on the private Component grid. Keep originals, repairs, both results and explanations in numbered classroom folders. After class allow ten minutes to check census responses and file cues. Tonight spend 15 minutes checking the saved rerun records against the flags, 25 minutes total. Neither check changes points. Write any rerun gap on the census slip. On day 160 return E155 privately. In the handoff minute give persistent count confusion 40 seconds alone on the following question and 20 to check and file. Students with only a rerun gap mend it then.
 
 **Hold until day 160.** [[s10-P160-1]]
 
@@ -58,8 +58,8 @@ For continuous dictation supervise separately before answers. Add five adult min
 
 ## A room with nothing
 
-Without projection prepare one reusable set of large paper panels per day. Store covered in the teacher cabinet. Budget 20 words per minute plus five minutes each day to mount and cover. On either schedule add 30 minutes on day 154 (up to 500 words, 45 minutes total). Copy both Bay sides and the three day prompts. Uncover both sides at the signal and leave them up. Change only the prompt beside them.
+Without projection prepare one reusable set of large paper panels per day. Store covered in the teacher cabinet. Budget 20 words per minute plus five minutes each day to mount and cover. On either schedule add 30 minutes on day 154 (up to 500 words, 45 minutes total). Copy both Bay sides and the three day prompts. Uncover both sides at the signal and change only the prompt beside them.
 
 On day 155 add 65 minutes (up to 1,200 words, 80 total or 86 with checks staged for scribing). Reuse the Bay panels for feedback if needed. Copy the priority jot, Repair cards in separate columns, the count question, group checks, Inlet trial including paper turns, Trial checks return questions, explanation and frame, census ticket and its check. Include the day’s group and solo directions. Use the day questions and key. Keep return answers on folded scraps only. Uncover just the current panels. Hide checks until answers close. Cover all work before the ticket.
 
-Rotate editing, independent paper predictions and hand checks. For a failed load record the gap and reopen a clean copy. Paper tables preserve reasoning. Replace the missed turn under supervision before crediting implementation. Keep individual changes and results separate.
+Rotate editing, independent paper predictions and hand checks. For a failed load record the gap and reopen a clean copy. Paper tables preserve reasoning. Replace the missed turn under supervision before crediting implementation. 

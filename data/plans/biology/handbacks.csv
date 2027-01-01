@@ -234,6 +234,6 @@ from_day,to_day,what,where,minutes,error,note
 150,151,s10-X150,Warm-up,1,,Read private cue. Keep closed until return.
 152,153,s10-X152,Warm-up,1,,"Read private cue. Combined only, seal through assessment and return on day 155 in the last two paper predictor minutes instead. Use one minute for the cue and model versus observation contrast and one for s10-P153-4 from Trial checks if needed."
 153,155,s10-X153,Groups,1,,"Keep sealed through assessment. Read private cue and mark an assumption. Apart from assessment priority use the last two hand-check minutes for s10-P153-5 and, on a miss, s10-P153-6 from Trial checks."
-155,160,s10-X155,handoff,1,D,Return the original and cue privately. For continuing confusion use 40 seconds for s10-P160-1 alone and 20 to check and file. Formative only.
+155,160,s10-X155 s10-X155r,handoff,1,D,Return the original and cue privately with any rerun gap written on the slip. Students with only a rerun gap mend that line in the 40 seconds. For continuing confusion use 40 seconds for s10-P160-1 alone and 20 to check and file. Formative only.
 154,155,s10-E1 s10-E2 s10-E3 s10-E4 s10-E5 s10-E6,Groups,4,,"Return saved entries, Bay packet and component feedback privately. Choose one repair."
 151,152,s10-X151 and Fleet retests,Warm-up,1,,Read both written cues on one folder insert. Revise the retests on day 153.
