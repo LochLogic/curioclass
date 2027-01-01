@@ -51,7 +51,7 @@ Hide Compare. Use only your assigned row. Draw and explain. Show another way and
 | F arcs | Compare the edges made by twelve and twenty-four equal wedges. | Sixty wedges make a perfect rectangle. |
 | F height | Draw a strip of 24 alternating sectors from a circle of radius 10 units. Mark a radial side and label the height the strip approaches. | At radius 7, height approaches 14. |
 | F area | Match 12 equal sectors in a circle to their places in an alternating strip. Explain why coverage stays fixed. | Moving 18 wedges changes their total area. |
-| Rule | For any radius r, derive the area from both strip dimensions as cuts get finer. | A strip with height approaching r has area Cr. |
+| Rule | A circle has diameter d and rim πd. As cuts narrow, what base and height does the strip approach in terms of d? Multiply, then substitute d = 2r. Why is area preserved? | A strip with height approaching r has area Cr. |
 | H | Test y = 9x + 7 at zero for proportionality. | The straight line y = 5x + 3 is proportional. |
 | I | Label (27,27π) with diameter horizontal and circumference vertical. | On those axes (43,43π) means 43 around. |
 | Extension | Invent a misleading circle claim and disprove it. | Test your claim again with new values. |

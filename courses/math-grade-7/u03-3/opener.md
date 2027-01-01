@@ -29,7 +29,7 @@ Keep the checks below the fold. Show only Compare in minute five of repair, then
 | F arcs | Arcs remain. | Smaller gaps at 24. Even 60 leave arcs. |
 | F height | Height approaches the radius. | The marked radial side shows height approaching 10 units. At radius 7 it approaches 7. |
 | F area | Match each piece once. | All 12 pieces occur once without gaps or overlaps. Moving all 18 the same way also preserves area. |
-| Rule | Base approaches half the rim. Height approaches the radius. | For any radius, area stays (C/2)r = πr². Cr counts both chains. |
+| Rule | Base approaches half the rim. Height approaches the radius. | Base approaches πd/2, height d/2. All pieces fit once, so A = πd²/4 = πr² for d = 2r. Cr counts both chains. |
 | H | Starts 0 and 2. Compare 4 and 4 with 26/6 and 38/9. | Starts at 7. The other starts at 3. Neither passes through zero. |
 | I | 6 across, 6π around | 27 across, 27π around. The new point gives 43 across, 43π around. |
 | Extension | Four times as many tiles | One counterexample defeats the claim. Check a second size. |

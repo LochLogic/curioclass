@@ -458,7 +458,7 @@ s03-P42-3,16π cm,,,C,Drops the square unit from the total.
 s03-P41-11,The radius drops to three quarters.,,,x,Scales the radius instead of taking a share.
 s03-P42-10,Use square meters along the path.,,,D,Chooses coverage for the rim.
 s03-P42-11,Equal perimeters give equal areas.,,,x,Equates lengths with coverage.
-s03-P44-12,The base is C.,,,E,Counts both edges.
+s03-P44-12,The base approaches πd.,,,E,Counts both arc chains by taking πd instead of πd/2.
 s03-P44-13,Both are straight so both are proportional.,,,H,Ignores the start and changing ratio.
 s03-P44-14,47 cm,,,A,Uses the diameter.
 s03-P44-15,1/π,,,G,Reverses the quotient.
@@ -477,3 +477,15 @@ s03-P44-23,Height approaches 14 units.,2*7,14,A,Uses the diameter.
 s03-P44-24,Moving the wedges changes their total area.,,,x,Confuses rearranging with changing the pieces.
 s03-P41-13,Multiply the total by 2.,8/4,2,G,Divides total arcs by arcs on one edge.
 s03-P42-12,10 cm and 14 cm,,,C,Uses length units for coverage.
+s03-P44-25,One radius is 14.,14,14,A,Labels half the diameter with its full length.
+s03-P44-26,The rate is 1/π around per unit across.,,,G,Divides diameter by circumference.
+s03-P44-27,The area is 7π square units.,2*F(7;2),7,B,Uses circumference for area.
+s03-P44-28,The covering is 19 units.,19*1,19,C,Drops the square unit.
+s03-P44-29,The lap takes 81π square units.,9**2,81,D,Chooses coverage for a path.
+s03-P44-30,Finer wedges make a perfectly straight edge.,,,F,Ignores the remaining arcs.
+s03-P44-31,Height approaches the diameter.,,,A,Confuses the radial side with a diameter.
+s03-P44-32,The same area remains with one wedge missing.,,,x,Loses a sector in the rearrangement.
+s03-P44-33,The base approaches C.,,,E,Combines the two arc chains.
+s03-P44-34,The circumference is 6.,,,I,Reverses the axis meanings.
+s03-P44-35,The tile count doubles.,2*1,2,x,Scales just one dimension.
+s03-P44-36,The top chain takes 26π units.,26,26,E,Counts both chains on one edge.
