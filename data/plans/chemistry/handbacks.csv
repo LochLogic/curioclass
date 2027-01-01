@@ -84,11 +84,11 @@ from_day,to_day,what,where,minutes,error,note
 32,33,s03-X32,Warm-up,5,,Return cue privately. Track four inlet marks at the outlet or connect source to test. One priority retry. Use 50 minutes if this five-minute repair and both ten-minute cycle repairs are needed. At 45 keep every required repair. With a retry shorten only a secure cycle without widespread C (water) or D (rock). Otherwise start the lake route in Warm-up. Count atoms as intact water groups spread apart.
 33,34,s03-X33,Warm-up,5,,"Return privately with six numbered masters. In minute one verify decision and any correction on each original against its master. Use records if unresolved. One priority retry. Reconnect grains, match containers and starting water under two airflows or mark fresh starts. Written cues for other needs. Verify a secondary airflow control or independent starts in Share, in the first two copying minutes if short, or during Plan at home."
 34,35,s03-X34,Warm-up,5,,Return privately. Sort by observer and ruler step. One priority retry. Use written cues for other needs.
-35,36,s03-X35,Share,5,,Return privately. Trace a loose grain before and after movement. One priority retry. Use written cues for other needs.
-36,37,s03-X36,Warm-up,5,,Return privately. Verify identity against a water control. One priority retry. Use written cues for other needs.
+35,36,s03-X35,Warm-up,5,,"Return privately. For widespread G compare breakdown, travel and settling for five opening minutes. For a smaller group confer during On your own minutes 6 and 7. One priority retry. Written cues for other needs."
+36,37,s03-X36,Warm-up,5,,"Return privately. One priority retry on identity and controls, dissolved particles or repeats. For O mark fresh starts in the rows and explain what one trial cannot establish. Confer with the smaller group in On your own minutes 1 and 2. Written cues for other needs."
 37,38,s03-X37,Warm-up,5,,Return privately. Compare spacing and material responses. One priority retry. Use written cues for other needs.
 38,39,s03-X38,Warm-up,5,,Return privately. Separate storage from warming and flow from onset. One priority retry. Use written cues for other needs.
-39,41,s03-X39,Groups: return and repair,5,,Return privately. Trace the two branches against a measurement. One priority retry. Use written cues for other needs.
+39,41,s03-X39,On your own: revision,2,,Return privately at sorting. Use the first two minutes of the final five for the valley branch measurement retry. Check a separate written coast cue against the original sheets in the remaining three.
 37,38,comparison account s03-P37,On your own,3,,Read written comments privately. Revise day 39.
 39,40,s03-P39,On your own: synthesis selection,5,,Give written cues in place and revise on day 39. Collect the revision and return unchanged for selection only.
 40,41,s03-E1,On your own: revision,5,,Return in private folders at sorting. Apply feedback here.
@@ -96,4 +96,5 @@ from_day,to_day,what,where,minutes,error,note
 40,41,s03-E2,On your own: revision,5,,Return in private folders at sorting. Apply feedback here.
 41,45,s04-R2,Launch,10,,Return in Warm-up. Use the separate notation interval.
 40,41,s03-T1a s03-T1b s03-T2a s03-T2b,Groups: return and sort,3,,Return both unscored sheets with the folder.
-41,42,s03-X41a s03-X41b s03-X41c s03-X41d s03-X41e s03-X41f s03-X41g,Warm-up,1,,Give immediate feedback on day 41 and file the corrected strip before notation. Return privately in the first minute of the five-minute counter trace on day 42. Use the drying stripe drawing to revisit missing matter.
+41,42,s03-X41a s03-X41b s03-X41c s03-X41d s03-X41e s03-X41f s03-X41g,Warm-up,1,,"On day 41 give one cue, two minutes to correct and a separate final minute for the matching new case on Repair choices before notation. Check both attempts and flag remaining letters. Return privately in the first minute of the day 42 counter trace. Revisit missing matter with the drying stripe."
+39,40,revised comparison account s03-E1,On your own: investigation selection,5,,Return the sealed revised account with its verified unscored Comparison grid and dated originals. Select unchanged and collect before basin work.

@@ -19,9 +19,9 @@ S5 Springfield (1885) backs rejecting Huckleberry Finn as morally harmful.
 
 S6 Saturday Review (1885) praises humor and Huck’s struggle over betraying Jim.
 
-W1 Fort Laramie XII (1868). Cession (land transfer) needs signatures of “at least three fourths” of adult men occupying or interested in reservation land.
+W1 Fort Laramie XII (1868). Cession (land transfer) needs signatures of “at least three fourths” of adult Native men occupying or interested in reservation land.
 
-W2 Sioux Nation (1980). Black Hills agreement (1876). “It was signed by only 10% of the adult male Sioux population.” Congress took the Hills (1877). “That taking implied an obligation … [of] just compensation … [which], including … interest, must … be paid.”
+W2 Sioux Nation (1980). Black Hills agreement (1876), “signed by only 10% of the adult male Sioux population.” Congress took the Hills (1877). The Court upheld “just compensation” for “[t]hat taking.” Lakota nations have refused payment.
 
 W3 Dawes §5 (1887). After allotment, negotiated sales of remaining land require tribal agreement and congressional approval. Farmland for “homes to actual settlers”.
 
@@ -33,6 +33,6 @@ Wong (1898). “[W]hether a child born in the United States, of parents of Chine
 
 C3 Yick Wo (1886). Unequal enforcement denied Chinese noncitizens protection due “to all other persons”.
 
-C4. White applicants eligible. 1870 added “African nativity” and descent. Chinese immigrants barred (1882). Eligible woman married to citizen “shall be deemed and taken to be a citizen” (1855).
+C4. Naturalization: white applicants eligible. 1870 added “African nativity” and descent. Chinese immigrants barred (1882). Eligible woman married to citizen “shall be deemed and taken to be a citizen” (1855).
 
 C5 Minor (1875). Constitution “does not confer the right of suffrage” (voting).

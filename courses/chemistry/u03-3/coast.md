@@ -18,7 +18,7 @@ Invented for practice. A volcanic coast has grooves in halite (rock salt), frost
        |       _\____ fan =======
 ~~~
 
-Revise the coastal model to explain the grooves, loose fragments and fans using molecular structure and the flow evidence.
+Revise the coastal model to explain the grooves, loose fragments and fans using molecular structure and the flow evidence. Show how water faces each ion.
 
 {tall}
 

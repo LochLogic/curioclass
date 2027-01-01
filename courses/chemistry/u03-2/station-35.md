@@ -24,3 +24,5 @@ W3   .......*
 ~~~
 
 D means drier. W means wetter. Keep all six positions. A spare pair had unequal slopes. Flag it separately.
+
+On paper use two minutes to check all three pairs against your controls. Spend two marking which claims the spare pair cannot support and why. In three minutes add a response to your plan for each problem. What if grains are hidden, leave the tray or travel on different slopes?
