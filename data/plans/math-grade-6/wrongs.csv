@@ -1837,9 +1837,9 @@ s08-P149-4,The first and last cancel.,,,I,Count spaces without signs.
 s08-P149-5,Mark 5 and 6 as the starting points.,,,H,Distinguish a place from the length of an arrow.
 s08-P149-6,Serve only one pile of eight.,,,G,Keep two sharing places below ten.
 s08-P149-7,Zero by cancellation.,6-6,0,I,Point both spans the same way.
-s08-P149-8,Share only between two places.,8/2,4,H,Reserve a place for the middle dot.
+s08-P149-8,Share only between two places.,8/2,4,G,Reserve a place for the middle dot.
 s08-P149-9,Average distance 18 centimeters.,,,H,Separate point from span.
-s08-P149-10,Ignore it because it adds nothing.,,,H,Count all the dots.
+s08-P149-10,Ignore it because it adds nothing.,,,G,Count all the dots.
 s08-P149-11,30.,,,x,Identify the whole.
 s08-P149-12,A half each with nothing left.,,,x,Check the sum of the shares.
 s08-P149-13,All marks at 36.,,,H,Move two marks equally far in opposite directions.
