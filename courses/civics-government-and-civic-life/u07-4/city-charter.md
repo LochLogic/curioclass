@@ -16,5 +16,3 @@ Massachusetts chapter 71 §37 gives school committees district policy duties.
 **Investigation.** Under §37 school committees also select superintendents. Boston charter §72 requires votes from a majority of the full committee to hire one.
 
 Curio Class summarizes public domain laws and charter and paraphrases Boston’s directories.
-
-**Our charter or law ___** Section, date ___ Service and authority ___
