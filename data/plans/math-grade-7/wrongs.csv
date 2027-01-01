@@ -393,11 +393,11 @@ s03-P39-1,The output per input is 1/11.,,,G,Reverses both fractions.
 s03-P39-2,110 units,4*(22+11/2),110,C,Reports area in length units.
 s03-P39-3,Use the diameter for the side.,,,A,Doubles the intended length.
 s03-P39-4,37 units,25+12,37,C,Omits square units.
-s03-P39-5,Six full tiles.,,,x,Counts touched tiles in full.
+s03-P39-5,Four full tiles.,,,x,Counts touched tiles in full.
 s03-P39-6,Divide radius by area.,,,G,Reverses the requested rate.
 s03-P39-7,The area doubles.,,,x,Changes only one dimension.
 s03-P39-8,Yes because all the points rise.,,,x,Confuses growth with constant rate.
-s03-P40-1,It grows by seven.,,,x,Adds the input change.
+s03-P40-1,It grows by six.,,,x,Adds the input change.
 s03-P40-2,The finer strip is already a rectangle.,,,F,Ignores the arcs.
 s03-P40-3,100 units,10**2,100,C,Omits square units.
 s03-P40-4,At most 0.05.,,,x,Does not double the allowance.
@@ -447,3 +447,10 @@ s03-P37-4,22.3 cm across and 7.1 cm around.,,,I,Reverses coordinates.
 s03-P37-9,4.5π m,,,x,Omits straight edges.
 s03-P37-10,4.8 cm across.,,,A,Counts only one radius.
 s03-P37-11,13π cm,,,A,Uses the radius as diameter.
+s03-P38-8,92 linear units.,,,C,Uses length units for coverage.
+s03-P40-9,The 32-sector strip is already an exact rectangle.,,,F,Overlooks remaining curvature.
+s03-P40-10,33 cm.,,,C,Uses a length for coverage.
+s03-R39-C,68 cm.,,,C,Loses the square unit after scaling.
+s03-R40-A,31 cm.,,,A,Uses the entire diameter.
+s03-R40-E,38 cm.,,,E,Counts both chains.
+s03-R40-F,Yes. The edges are straight.,,,F,Treats a close approximation as exact.
