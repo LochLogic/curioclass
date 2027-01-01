@@ -152,3 +152,10 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 
 - Approved for print: two short passages of the 1936 League appeal, in Amharic, French and our English. The speech keeps its own credit and is marked as not CC BY; the rest of the sheet is ours.
 - Section 5.4 needs a fresh full read and a blind key read once the lane has written day 71.
+
+## Small key faults from tonight's blind reads (both units passed)
+
+Each change below reopens that item for a blind reader, so make them together when the unit is next edited.
+
+- **ELA 7 unit 3.** s03-A19: the stem names feedback and a revision reason, but only s03-A26 scores those; the stem should say it is scored from the whole revised article. s03-A6: the scoring note leaves out speaking directly to listeners, which the prompt asks for. s03-A18: the sample answer uses G2 but credits only H1. s03-X64: "this timeline" should be "these dates".
+- **Civics unit 5.** s05-E8: in the sample answer, judge the President's accountability and equal treatment in separate sentences. s05-E5: add the same fee, notice and hearing, and elected board links to the sample answer.
