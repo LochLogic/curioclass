@@ -24,9 +24,9 @@ body.student{max-width:10in;font-size:12pt;line-height:1.18}
 
 Danube basin plan (ICPDR, 2021) • ≈80 million residents. Water for farms, drinking, energy, shipping.
 
-Central Europe’s Danube → sea. Plains offer farmland. Steep slopes fragment fields. Cold limits crops.
+Central Europe’s Danube → sea. Farmable plains. Steep slopes fragment fields. Cold limits crops.
 
-Lower Rhine freight report (2024) • Navigable channels link industry to sea routes.
+Lower Rhine freight report (2024) • Navigable channels connect industry with seaports.
 
 Curio Class summaries.
 
@@ -38,11 +38,11 @@ S • Government delegates, International Meridian Conference, Washington.
 
 Final Act II (199) • “the adoption of the meridian ... at the Observatory of Greenwich as the initial meridian for longitude.”
 
-IV (201) • “shall not interfere with the use of local or other standard time where desirable.”
+IV (201) • Universal day (shared day count) “shall not interfere with the use of local or other standard time where desirable.”
 
 French delegate Janssen, October 6 (56–57) • “Our meridian will be neutral if ... we choose a meridian based only upon geographical considerations”
 
-1884 English proceedings. Public domain. Dots omit words.
+1884 public-domain English proceedings. … = omissions.
 
 Initial = starting. Neutral = independent of national observatories.
 
