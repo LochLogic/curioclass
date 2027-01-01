@@ -3072,3 +3072,4 @@ date,course,artifact,layer,found_by,kind,summary,status,ref,made_at
 2027-01-01,math-grade-6,s08-X157q,items,answer-key,small,"Also accept range 2, interquartile range 1 or mean absolute deviation 0.5 centimeters.",open,docs/reviews/math-grade-6/key-read-u8-20270101-b.md,keys
 2027-01-01,math-grade-6,s08-X157o,items,answer-key,small,"The grid on retry-o.md is 16 squares wide, so a scale from 0 misses 17. Make it 18.",open,docs/reviews/math-grade-6/key-read-u8-20270101-b.md,keys
 2027-01-01,math-grade-6,s08-X146,items,answer-key,small,"Name two more true wordings, and drop the line on the student's own values, which has nothing to act on.",open,docs/reviews/math-grade-6/key-read-u8-20270101-c.md,keys
+2027-01-01,math-grade-6,s02-X31,items,answer-key,small,"The note says show products, but day 31 teaches factor marks on arrows. Say: accept equivalent products or the same factor marked on both arrows.",open,docs/reviews/math-grade-6/key-read-u2-20270101-a.md,keys
