@@ -11,7 +11,7 @@ credit: ours
 
 <style>h2:nth-of-type(4) { break-before: page; }</style>
 
-Use one block per table. Rows 1 to 5 match the cases on One objection. Record actual words, give a private written cue and attach the numbered amendment to that row.
+Use one block per table. Rows 1 to 5 match the cases on One objection. Record actual words, write the private cue on the back of the student’s numbered ending, log that number under Written cue and attach the numbered amendment to that row.
 
 Follow “Supervised sittings” in the section opener for dictation (30 minutes), missed day 120 work (46 including amendment) or day 121 after speech (20). Count the amendment once. Never repeat speech.
 
