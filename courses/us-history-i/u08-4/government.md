@@ -15,7 +15,7 @@ Original evidence ________________________________________________________
 
 Later record or gap ______________________________________________________
 
-Compare reporting, asking for evidence and waiting. Note a benefit, cost and uncertainty for each.
+Compare reporting, asking for evidence and waiting or not acting. Note a benefit, cost and uncertainty for each.
 
 {work}
 

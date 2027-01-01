@@ -7,7 +7,7 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # A second judgment
 
-Use numbered paper. Read your row, then Action O on the back when asked. For omissions mark the gap and test the first column’s claim. H and K summarize historical sources. Other records are invented.
+Use numbered paper. Read your row, then Action O on the back when asked. For omissions mark the gap and test the first column’s claim. H, K and the History line in D summarize historical sources. Other records are invented.
 
 | Group | Model | Retry | Revise |
 |---|---|---|---|
@@ -20,13 +20,13 @@ Use numbered paper. Read your row, then Action O on the back when asked. For omi
 | **C** Passing a law guarantees results. | Law permits inspections. | Log lists two visits without findings. | Inspector reports defect. Repair column blank. |
 | **L** Copies confirm independently. | Translation of one circular. | Dispatch copied a letter. | Two broadcasts quote one wire report. |
 
-H. Washington, Up from Slavery, XIV. K. Du Bois, The Souls of Black Folk, III (1903), Niagara declaration (1905), NAACP letter to Wilson (1913).
+H. Washington, Up from Slavery, XIV. K. Du Bois, The Souls of Black Folk, III (1903), Niagara declaration (1905), NAACP letter to Wilson (1913). D. College of Charleston history, as on day 129.
 
 <div style="page-break-before:always"></div>
 
 | Group | Model | Retry | Revise |
 |---|---|---|---|
-| **Work D** Women first worked after 1865. | Woman’s wages, 1840. Job advertisement, 1880. | Seamstress paid in 1852. | Laundress received wages in 1859. |
+| **Work D** Women first worked after 1865. | History. Before 1865 enslaved women were forced to work without pay. Invented. Woman’s wages, 1840. Job advertisement, 1880. | Seamstress paid in 1852. | Laundress received wages in 1859. |
 | **M** All women gained equally. | Women’s shifts end at noon or midnight. | Two women work six or ten hours for equal daily pay. | Only women on night duty receive weekend bonuses. |
 | **E** One group speaks for all women. | City residents alone may join. | Only city delegates signed. | Membership register lists teachers only. |
 | **Voting F** The 19th Amendment removed all barriers. | Eligible voter faces threats. | Clerk serves favored applicants only. | Register in person only, Tuesday noon to 1. An otherwise eligible applicant must work that entire hour. |
