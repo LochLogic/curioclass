@@ -11,6 +11,8 @@ Rehearse with clean texts. File models before writing. Clear prior work before a
 
 Say that fictional records are invented for practice. Students may pass in public talk. If more than a third miss, teach the contrast to everyone. Otherwise meet the largest group and write a short cue for each other miss. One adult can take the partner turn.
 
+Before day 74 read the [care notes](care.html).
+
 ## Day 74 rehearsal at home
 
 [[s05-P74-4]]
