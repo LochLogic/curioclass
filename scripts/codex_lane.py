@@ -245,7 +245,7 @@ AHEAD_DAYS = os.environ.get('CURIO_AHEAD_DAYS', '').strip() not in ('', '0')   #
 # the same text at once, each on one kind of fault with its own working table (lane-reads/FOCUS.md: the clock, the questions, the promises
 # between pages); their reports are joined, PASS only when all three pass. The reads after a fix stay one general reader, but the read
 # after the last round is the three again (2026-12-28): Claude's reads kept finding faults the fixes had made, and the last fix
-# should work from the fullest list.
+# should work from the fullest list. Since 2027-01-01 the lanes run one fix round, so both Codex reads are the three readers.
 # Why: in the push of 2026-12-26 one general reader passed 12 of 80 sections in up to six rounds, and Claude still found
 # faults. On World Geography II 2.2, passed in round 5, the three found 7 of the 8 faults Claude's read had found.
 NARROW_READS = os.environ.get('CURIO_NARROW_READS', '').strip()
@@ -1188,9 +1188,9 @@ class Lane:
             sn, days = section_nodes(course, sec)
             # one round (the default): the re-read covers the nodes the fix changed. More rounds: every node an in-lane
             # read failed too, changed or not, so a day a days report failed with no FIRM of its own gets its own
-            # verdict and the FIRM count compares whole re-reads (a Claude FAIL on unchanged text is never re-read)
+            # verdict and the FIRM count compares whole re-reads; the narrow readers re-read them too (a Claude FAIL on unchanged text is never re-read)
             want = [n for n in [sn] + [x for _, x, w in days if w] if n and (node_state(n) == 'none' or (
-                most > 1 and node_state(n) == 'fail' and lane_fail(n)))]
+                (most > 1 or switch_on(NARROW_READS, self.subj)) and node_state(n) == 'fail' and lane_fail(n)))]
             if not want:
                 self.drop_fix(key)
                 return 'ok'

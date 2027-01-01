@@ -52,3 +52,6 @@ day,idea,kind,note
 51,A multiplier links a drawn group count with a mole amount.,picture is enough,Read across the drawing and down the quantity column.
 52,A solid can gain matter within a closed system of constant mass.,hidden,Track which part of the apparatus each reading describes.
 53,Changing one amount affects several linked representations.,hidden,Check the same link from the other direction.
+54,How the outer regions of many particles resist compression at a tile edge.,hidden,Link forces between neighboring particles to the force on the whole tile.
+55,"Counting the same reaction in molecules, moles and grams.",hidden,A common multiplier scales each mole amount but each material has its own mass per mole.
+56,Two samples can have the same average particle motion while storing different totals.,hidden,Changing the amount changes the number of particles contributing to the total.

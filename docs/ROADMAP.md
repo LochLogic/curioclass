@@ -16,17 +16,17 @@ would stand up to a state adoption review (FOUNDATION section 1). The courses to
 school teaches from kindergarten to grade 12. Free for good: no paywall, no accounts, no ads, no tracking. Every
 course is finished to the bar; breadth is where the site ends up, not a reason to spread thin.
 
-## Where it stands (2026-12-31)
+## Where it stands (2027-01-01)
 
 - **Planning is written and read from the top down** in every active subject but the arts: progressions, frames, scopes
   and unit plans. World languages stay shelved.
 - **Arts and Music starts again from a new design** (Lemay, 2026-12-29): 51 shorter courses replace 20 band courses
   (docs/courses/arts/PROGRAM.md). Progressions, all 51 frames and the 14 K to 5 scopes are written and read; the first K to 5 unit
   plan and the grades 6 to 12 scopes come next.
-- **Lessons: 6,384 of 17,047 written (37 percent),** 42 courses in full, among them every core course from kindergarten
+- **Lessons: 6,522 of 17,047 written (38 percent),** 44 courses in full, among them every core course from kindergarten
   to grade 5. Another 17 are part written.
-- **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The Codex
-  push that began 2026-12-25 paused on 2026-12-30 and goes on at the Codex reset of 2026-12-31 (18:00 MST), core subjects only. Claude's final reads are the limit on speed.
+- **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The core
+  push of 2026-12-31 closed on 2027-01-01 with 138 new lessons; the next one can start when the Codex pool refills on 2027-01-07. Claude's final reads are the limit on speed.
 - **Every subject outside the core four runs as a course chain** built from the kit (AGENTS.md, "Course chain").
 - **Tools are on hold** until Lemay approves a design from the tools study.
 - **Work lands only by pull request** through the gate, one combined request about every three hours during a push;
@@ -57,8 +57,8 @@ Every course runs by docs/COURSE-RUN.md. Layer work goes serially up through the
 align up (AGENTS.md).
 
 1. **Core subjects first** (math, ELA, science, social studies), then the 6 core electives, then the other subjects.
-   This sets the priority, not the scope: where Codex has room, lanes for the electives and the other subjects run
-   beside the core, but when the pool is short the core four's days come first (the non-core day hold, 2026-12-12).
+   This sets the priority, not the scope: only the four core subjects run until Lemay opens something
+   else (2026-12-31), even when a core lane runs dry.
 2. **Section plans and days, a grade at a time**, with the key loop from the start (COURSE-RUN stages 5 and 6).
 3. **Each course's finish** (stage 7): one assessment plan, a coherence pass, art and voice, the tools its sections
    name, the final reads, the owner's sign-off. Before any course goes live: later.csv L101.
@@ -68,12 +68,12 @@ align up (AGENTS.md).
 | Subject | Done | Next |
 |---|---|---|
 | Social studies | Days K to 5 and World Geography I; part of World Geography II, civics, World History I and II, US History I | Finish the five part-written courses |
-| Science | Days K to 7; grade 8 but for one day; part of biology and chemistry | Grade 8 day 122; biology, chemistry; K to 3 to live (picture art, the owner's word) |
+| Science | Days K to 8 and biology; part of chemistry | Chemistry; K to 3 to live (picture art, the owner's word) |
 | ELA | Days K to 6; part of grade 7 | Grade 7, which opens grade 8 and then 9 and 10 |
-| Math | Days K to 5; part of grades 6 and 7 | Grade 6 units 6 to 8, which open grades 7 and 8 and algebra I |
+| Math | Days K to 6; part of grade 7 | Grade 7, then grade 8 and algebra I as their gates open |
 | Core electives | Unit plans | Sections, after the core courses they build on |
-| Arts and Music | The new program: 51 courses approved 2026-12-29; progressions and frames | Scopes, then unit plans, lowest grades first |
-| CS, health, PE, library, SEL, ELD, career | Days: CS K to 3, library K to 4, PE K to 2, career 6 to 12; nearly done: health K to 2; part: SEL and ELD K to 2, CS 4, library 5 | Finish the part-written courses, then the next grade band |
+| Arts and Music | The new program: 51 courses approved 2026-12-29; progressions, frames, and scopes for K to 5 | Unit plans, lowest grades first, and the later scopes |
+| CS, health, PE, library, SEL, ELD, career | Days: CS K to 3, library K to 4, PE K to 2, health K to 2, career 6 to 12; part: SEL and ELD K to 2, ELD, PE and health 3 to 5, CS 4, library 5 | Finish the part-written courses, then the next grade band |
 
 ## The layers
 
@@ -158,7 +158,7 @@ order when it resumes: the Word Wall diagram pass on grades 9 to 12; anchor char
 links, part 2; the topic kit and Sub Day lite; Break Box open items; worksheets open items (docs/WORKSHEETS-PLAN.md,
 later.csv L8); Teacher Desk next pieces; Learning Supports (how Curio Class serves students with disabilities is
 later.csv L54); the teaching map. Still owed any time: a real-printer test of every print format, the Spanish read
-(L48), family game play-tests.
+(L253), family game play-tests.
 
 ## Track 3: Reading Room
 

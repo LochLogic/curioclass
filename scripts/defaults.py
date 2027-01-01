@@ -44,6 +44,23 @@ def band(g):
 STUDENT_CAP = {'K': 60, '1': 100, '2': 150}   # words a student reads; grades 3 to 5 350 (LESSON-DAY), then below
 BAND_CAP = {'35': 350, '68': 400, 'HS': 450}
 
+# Words a minute a slow reader manages, for test days and new ELA passages (ruled 2027-01-01 as "Count them by time";
+# LESSON-DAY.md, "Tests and new passages are held by time"). Kindergarten to grade 2 keep the word limit.
+SLOW_PACE = {3: 60, 4: 75, 5: 85, 6: 110}   # grade 7 and up 120; ours, untested
+
+
+def time_line(r):
+    """The line that holds test days, and new ELA passages, by time; None for kindergarten to grade 2."""
+    g = r['grade'].split('-')[0].strip().upper()
+    if g == 'K' or int(g) < 3:
+        return None
+    return ('**%s by time,** not by the word limit: a slow reader, at %d words a minute, reads everything and still '
+            'finishes the questions in the minutes given. What does not fit is shortened or split (docs/courses/'
+            'LESSON-DAY.md, "Tests and new passages are held by time").' % (
+                'Test and check days, and a new passage at the end of a lesson, are held' if r['subject'] == 'ela'
+                else 'Test and check days are held', SLOW_PACE.get(int(g), 120)))
+
+
 BAND = {
     'K2': [
         '**Children read little or not at all.** The student page is pictures, boxes to draw in and short labels; a '
@@ -224,6 +241,8 @@ def text(r):
          '- ' + shape_line(r),
          '- **Student page:** at most %d words a student reads, everything printed included (ours, untested)%s' % (
              student, '.' if b == 'K2' else '; ' + BAND[b][0])]
+    if time_line(r):
+        L.append('- ' + time_line(r))
     common = [ELA_EXIT if x.startswith('**Exits ask') and r['subject'] == 'ela' else x for x in COMMON]
     L += ['- ' + x for x in (BAND[b] if b == 'K2' else BAND[b][1:]) + SUBJ[r['subject']] + common]
     return '\n'.join(L).replace('#  ', '# ').replace('  :', ':') + '\n'
