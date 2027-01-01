@@ -23,7 +23,7 @@ Invented for practice except N and its historical context. Use short phrases and
 **2e** Speech  
 **2f** Due process
 
-**3** Classify each activity by purpose. One person does all three.  
+**3** Classify each activity as private, civic or political by its purpose. One person does all three.  
 **3a** Keeps a journal for personal reflection  
 **3b** Volunteers to coach youth soccer  
 **3c** Speaks at a county hearing about field funding  

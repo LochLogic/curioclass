@@ -13,7 +13,7 @@ Invented observatories opened in 1260 and 1290. Align their dates.
 
 **D** Give two causes for a smudge. **K** A blot grows larger but stays fuzzy. Can you count its parts? **N** A repeat fails. Draw your next step.
 
-**Maragha.** Like Ptolemy, Tusi put Earth at the center. His 1261 work offered new calculations for lunar and planetary motion. Mercury still puzzled him. (Encyclopaedia Iranica and Küçük, PDF p. 73)
+**Maragha.** At Maragha in Iran, the Muslim scholar Nasir al-Din al-Tusi kept Earth at the center, like Ptolemy. His 1261 work offered new calculations for lunar and planetary motion. (Iranica, MacTutor and Küçük, PDF p. 73)
 
 **China.** For calendar reform begun in 1276, Guo Shoujing designed shadow instruments and set up 26 stations across latitudes outside the capital. (Heritage of Astronomy)
 
@@ -29,7 +29,7 @@ Mark continuity and change. What could the stations help compare?
 
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tycho, Sun orbits Earth Earth at left, Sun at right" viewBox="0 4 490 82" width="100%" style="max-width:490px;font:16px Arial"><text x="6" y="18">Tycho, Sun orbits Earth</text><circle cx="65" cy="49" r="9" fill="#18344b" stroke="#18344b"/><text x="44" y="82">Earth</text><circle cx="320" cy="49" r="14" fill="#ffd571" stroke="#18344b"/><text x="341" y="53">Sun</text><ellipse cx="320" cy="49" rx="107" ry="32" fill="none" stroke="#153448" stroke-width="2"/></svg>
 
-Original sketches. Accounts paraphrased from the sources above, Museo Galileo, NASA and Colorado Astronomy Info.
+Original sketches. Accounts paraphrased, also from Museo Galileo, NASA and Colorado Astronomy Info.
 
 What remains undecided? This view rules out ___ because ___.
 

@@ -652,7 +652,7 @@ s05-E10,Only elected people serve.,,,J,"public importance and three correctly pl
 s05-E11,Trustees must follow the majority.,,,G,"both approaches, reason for fit, rights protection applied to P, ideal linked to N, supported risk judgment using context and one explicit evidentiary limit."
 s05-E11,Unpopularity proves courage.,,,P,"both approaches, reason for fit, rights protection applied to P, ideal linked to N, supported risk judgment using context and one explicit evidentiary limit."
 s05-P76-1,Only voters pay the rental tax.,,,S,connect tax liability to ownership of the occupied rental and federal voting ineligibility to lack of citizenship.
-s05-P76-2,An unpaid helper cannot influence policy.,,,C,both purposes and a limit on authority.
+s05-P76-2,The request ends the volunteer’s civic role.,,,C,"Explain civic help through translation and political advocacy through the request, link both to access to care and distinguish influence from the officials’ decision."
 s05-P76-3,Every entry must win.,,,D,test Oak and Pine against the published permit rule and judge equal application.
 s05-P76-4,Everything is back.,,,M,a result still unverified by the order.
 s05-P76-5,"Even after the parent naturalizes, only US birth counts.",,,H,link October to the parent becoming a citizen after the child already met the residence and custody requirements.
@@ -929,7 +929,7 @@ s06-P84-7,Dates alone prove the cause.,,,x,Elapsed years establish order. The ac
 s05-P71-10,Popularity alone proves good leadership.,,,F,Explain why popularity alone is insufficient by naming conduct to check against a leadership criterion.
 s05-P73-10,Only people who supported the representative.,,,x,Identify the people represented. Accept an inclusive term such as constituents without requiring a list.
 s05-P76-14,Use the test date.,,,A,correct the date to June using the required oath and explain why the test is insufficient.
-s05-P76-15,Only a voter may criticize Congress.,,,B,apply shared speech protection despite the voting restriction.
+s05-P76-15,The resident cannot criticize Congress or vote because both require citizenship.,,,B,Explain why speech protection covers the resident’s letter and why the citizenship requirement bars the resident from voting in the federal election.
 s05-P76-16,Opponents cannot cooperate.,,,E,connect useful evidence to working together while disagreeing.
 s05-P76-17,Victory proves accountability.,,,F,judge concealment against accountability and distinguish popularity.
 s05-P76-18,Citizenship settles eligibility regardless of age at the oath.,,,I,apply the House minimum of 25 at the January oath and explain why the December birthday qualifies the winner despite the November election age.
@@ -938,7 +938,7 @@ s05-P76-20,The vote alone permits a ban.,,,K,apply the speech protection to this
 s05-P76-21,The baker’s view proves the loss.,,,L,identify comparable evidence that tests the claimed loss beyond opinion.
 s05-P76-22,Both are compulsory.,,,O,contrast the summons duty and the voluntary march.
 s05-P76-23,Any unpopular decision proves courage.,,,P,distinguish disapproval from defense of a principle at political risk.
-s05-P76-24,Only officials’ savings matter.,,,R,connect an affected person’s stake to the lighting decision.
+s05-P76-24,Only officials’ savings matter.,,,R,connect an affected person’s stake to the lighting decision and say how it should shape the choice.
 s05-P76-25,The score is enough.,,,A,identify approval and the ordinary oath beyond a test result.
 s05-P76-26,Voters alone have due process.,,,B,apply due process regardless of citizenship.
 s05-P76-27,Birth abroad bars citizenship.,,,H,identify adult naturalization.
@@ -950,7 +950,7 @@ s05-P76-32,Different times prove unfairness.,,,D,distinguish equal standards fro
 s05-P76-33,A critic cannot help.,,,E,link counts to a useful decision despite disagreement.
 s05-P76-34,A vote cancels petition rights.,,,K,name petition rights despite majority preference.
 s05-P76-35,Only the city matters.,,,R,identify one affected worker and a plausible effect.
-s05-P76-36,The title proves merit.,,,F,relate disclosure to scrutiny.
+s05-P76-36,Chairing the meeting proves accountability because the chief is in charge.,,,F,Choose publication and describe a specific check the record permits. Accept other supported checks.
 s05-P76-37,All trustees must follow voters.,,,G,identify delegate by voter direction.
 s05-P76-38,Both reports prove the effects.,,,L,identify the interest of each group and give a relevant comparison for each report. Accept equivalent supported tests.
 s05-P76-38,Only riders matter.,,,R,identify the interest of each group and give a relevant comparison for each report. Accept equivalent supported tests.
@@ -1036,3 +1036,21 @@ s06-P89-10,The later ruling erased the earlier one.,,,J,No. The setting changed 
 s06-P89-11,Flood concerns keep the gate shut.,,,E,Open the gate. The five form the majority.
 s06-P89-12,Every weekly visit happened.,,,O,The order alone shows no visits. The log confirms one visit only.
 s06-P89-13,We should discard the entire list.,,,G,"We cannot locate the borrowers by neighborhood, but the list records twelve borrowers."
+s05-P76-40,Noncitizens never pay town taxes.,,,S,Use the time at the dock for tax and citizenship for federal voting.
+s05-P76-41,Delivering meals makes the whole effort private.,,,C,Link civic relief and political advocacy to a shared goal and separate influence from the council vote.
+s05-P76-42,Equal treatment means both must win a grant.,,,D,Contrast the shared requirement with the extra demand.
+s05-P76-43,The directive proves all tests happened.,,,M,Identify evidence covering every school and distinguish the order from results.
+s05-P76-44,Birth abroad prevents automatic acquisition.,,,H,Identify May and the qualifying change in residence and custody.
+s05-P76-45,Trustees must follow the majority.,,,G,Connect the delegate view to following constituents over personal judgment.
+s05-P76-46,Only a citizen may enlist.,,,T,Identify conditional eligibility and the missing test result.
+s05-P76-47,The March score granted citizenship.,,,A,Distinguish the score and approval from the required oath.
+s05-P76-48,Anyone permitted to speak publicly may vote for President.,,,B,Reject the inference from protected speech to voting eligibility. Explain why the resident may speak but lacks the citizenship required to vote for President.
+s05-P76-49,Working together requires first agreeing to close.,,,E,Link joint evidence gathering to the decision while preserving disagreement.
+s05-P76-50,An award proves the mayor acts responsibly.,,,F,Choose disclosure over the award and describe a specific comparison.
+s05-P76-51,Citizenship makes age irrelevant.,,,I,Apply the minimum age of 25 at the oath and identify the delay.
+s05-P76-52,Only elected leaders do public work.,,,J,Connect the volunteers’ counts to a public use without election.
+s05-P76-53,The majority can cancel the right.,,,K,Apply the petition protection despite majority pressure.
+s05-P76-54,"The coach saw improvement, so the claim is proven.",,,L,Use attendance evidence and specify comparable conditions.
+s05-P76-55,Both requests compel participation.,,,O,Distinguish voluntary petitioning from the duty to respond to a summons.
+s05-P76-56,Disagreement with allies alone proves courage.,,,P,Link the principle of fair competition in open bidding to the specific risk of losing election support.
+s05-P76-57,Only the city’s savings matter.,,,R,Connect an affected group’s interest to a decision about the stop.
