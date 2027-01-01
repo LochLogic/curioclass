@@ -18,7 +18,20 @@ Urban plans take 15 and 20 yearly. Thirty trips retain four species and meet dem
 | 33, 17 | Retrieval | 33 | 11 | 6 | 30 | 73 | 1 |
 | 42, 17 | Booking | 39 | 13 | 13 | 30 | 66 | 1 |
 | 42, 17 | Retrieval | 42 | 14 | 7 | 36 | 72 | 1 |
+| 30, 17 | Booking | 30 | 10 | 10 | 24 | 69 | 2 |
+| 30, 17 | Retrieval | 30 | 10 | 5 | 28 | 74 | 2 |
 | 48, 17 | Booking | 39 | 13 | 13 | 30 | 66 | 1 |
 | 48, 17 | Retrieval | 48 | 16 | 8 | 40 | 71 | 0 |
+| 36, 17 | Retrieval | 36 | 12 | 6 | 32 | 73 | 1 |
 
 With 17 boats use the first pair of outputs for 42 orders, leaving nine unmet. With 26 boats use full capacity. Different traffic prevents a matched field comparison. Build catches are eight and 7.4, closes 37 and 29.6. Floor test gives zero.
+
+Keep the 30 and 48 orders separate. Their surveys report 76 and 69 respectively. Release the 36 row only after the day 153 decisions. It leaves 64 metric tons of fish and no shortfall.
+
+## Private returns after assessment only
+
+On day 155 keep the assessment priority. Use minutes five and six of the indicated paper turn instead of retracing completed work. Give one minute per prompt, with the check concealed until the response. Students who pass the first check return to their paper task.
+
+**Combined calendar only, predictor.** Read the day 152 cue. Mark which claim still needs observation and distinguish the prediction from a field measurement. If the run itself still counts as proof, give [[s10-P153-4]]. Check for measured water loss with and without shade over the same interval under otherwise matched conditions.
+
+**Both calendars, hand checker.** After the day 153 return in Groups, give [[s10-P153-5]] for a label edit. Check for two versus four and a link to contact. If the distinction is still missing, give [[s10-P153-6]]. Check for five plus twice the container count, giving 17 credits.

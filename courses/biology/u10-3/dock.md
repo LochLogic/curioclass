@@ -22,16 +22,22 @@ Keep 28 trips, seven exposed, at fixed places and times. Compare one and two met
 
 Electric ordering raises demand from 33 to 42 metric tons. Take the least of orders, permit and fleet capacity. Allow three metric tons per trip and 17 trips. Divide catch by three for trips. Each trip costs two credits.
 
+Meet all orders within 38 credits. Retain 70 or more whales and at least one other species.
+
+### Trial packages
+
 | Plan | Permit in metric tons | Trips exposed | Added credits |
 |---|---|---|---|
 | Booking | 39 | All | 4 |
 | Retrieval | 51 | Half rounded up | 8 |
 
-Meet all orders within 38 credits. Retain 70 or more whales and at least one other species.
-
 ## Fleet retest
 
 Keep orders at 42. Allow two trips per three boats, rounding capacity down. Test both plans with 17 and 26 boats. Reset stock and whales each time.
+
+## Practice order
+
+With 26 boats test an order of 30 metric tons. A separate survey records 76 survivors.
 
 ## Surge
 
