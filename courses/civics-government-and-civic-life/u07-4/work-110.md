@@ -7,9 +7,9 @@ credit: ours
 ---
 # Who serves this place?
 
-Massachusetts town finance guide. Town meeting authorizes spending. A select board administers. State law gives school committees district policy work (71 §37) and county sheriffs prisoner transport duties (37 §24). State courts sit in communities.
+Massachusetts town finance guide. Town meeting authorizes spending. A select board administers. County sheriffs transport prisoners (chapter 37 §24). State courts sit locally.
 
-Curio Class paraphrases the Massachusetts Department of Revenue guide and state court guides and summarizes public domain laws.
+Curio Class paraphrases state finance and court guides and summarizes public domain law.
 
 **Our roster ___** Place, sources, date ___ Offices and reach ___
 

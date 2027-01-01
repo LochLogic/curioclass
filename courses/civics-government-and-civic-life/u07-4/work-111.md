@@ -9,7 +9,7 @@ credit: ours
 
 Invented for practice. Classroom chores rotate. A school panel scores auditions. Cycling visitors propose dues. Officers announce the result. Only members’ ballots count toward the required majority.
 
-Residents petition to put shoreline access on the town agenda for a council vote on hours. State referendum results depend on the statewide vote. A congressional committee has authority only to investigate and report to lawmakers.
+A valid residents’ petition puts shoreline access on the town agenda. The council votes on hours. Statewide votes decide a referendum. A congressional committee may only investigate and report to lawmakers.
 
 |Setting|Aim|Participants|Binding reach|Fit|
 |---|---|---|---|---|
@@ -24,4 +24,4 @@ Evidence, summarized. US Article I §8 covers interstate commerce. Washington II
 
 Curio Class summarizes public domain constitutions and treaty and paraphrases the Squaxin Island Tribe’s Natural Resources account. No passage reproduced.
 
-Who should decide shoreline access, the nation, the state or the town? Draft two paragraphs with a constitutional basis, distinct federal and state roles, the agenda rule and a limit from the Squaxin Island Tribe’s resource account. Answer a counterclaim.
+Who should decide shoreline access, nation, state or town? In two paragraphs use both constitutional grants for distinct jobs, the agenda rule and a limit from the Tribe’s account. Answer a counterclaim.

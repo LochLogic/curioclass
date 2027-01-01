@@ -9,7 +9,7 @@ credit: ours
 
 Washington’s House of Representatives and Senate can change the archive law through legislation. Staff cannot change it by scheduling alone. Massachusetts uses the General Court. The governor leads the executive. In a one-chamber state use the actual chamber.
 
-For the ordinary Superior Court civil route, Washington’s Court of Appeals reviews legal issues and further review may reach its Supreme Court. In Massachusetts use Appeals Court then possible Supreme Judicial Court review. Neither city council can reverse a judgment.
+For the ordinary Superior Court civil route, Washington’s Court of Appeals reviews legal issues and further review may reach its Supreme Court. In Massachusetts use Appeals Court then possible Supreme Judicial Court review (General Laws chapter 211A §§10 and 11). Neither city council can reverse a judgment.
 
 For another state mark the trial forum, ordinary reviewing court and state court of last resort on the dated official guide. Retain real variations, including direct routes. Never assume a nearby court belongs to the city.
 
@@ -31,4 +31,4 @@ For each panel enter the official issuer, title, section, link, date, rights and
 - Civil guide ___ Case type ___ Trial and testimony ___ First review ___ Highest state court ___ Permission needed where ___
 - Roster ___ Offices and reach for municipal, school, sheriff and court rows ___ Charter or law ___ Service ___ What the roster establishes ___ What the law adds ___ Unknowns ___
 
-Accept a direct path where documented. Require a source for absence. In Boston, chapter 71 §37 gives the school committee selection power. Charter §72 adds a majority of the entire committee. Neither excerpt names the successful candidate.
+Accept a direct path where documented. Require a source for absence. In Boston, chapter 71 §37 gives the school committee selection power. Charter §72 adds a majority of the entire committee. Accept any relevant unknown from these summaries, such as the winner, actual tally or selection date.

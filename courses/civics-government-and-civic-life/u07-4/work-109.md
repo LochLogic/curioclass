@@ -9,7 +9,7 @@ credit: ours
 
 Ordinary civil routes, December 2026. Washington Superior Court → Court of Appeals → possible Supreme Court review. Massachusetts Superior Court → Appeals Court → possible Supreme Judicial Court review. Other routes vary. Under 28 USC §1257 some federal questions may reach the US Supreme Court.
 
-Curio Class paraphrases Washington Courts and Massachusetts Appeals Court and Supreme Judicial Court guides and summarizes public domain federal law.
+Curio Class paraphrases Washington and Massachusetts court guides and summarizes public domain laws (Massachusetts General Laws chapter 211A §§10 and 11 and 28 USC §1257).
 
 **Our state ___** Civil guide, date ___ Case type ___ Trial → review and conditions ___
 
