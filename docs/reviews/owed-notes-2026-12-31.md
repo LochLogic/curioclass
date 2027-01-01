@@ -494,3 +494,12 @@ Needs these reads leave for other sections:
 - **World History II 75 (6.1):** source settled, job 044 reopened at the 6.4 hand-over.
 - **Settled 2027-01-01:** both sources are replaced. `U10-moh` and `U9-pic` name no days now. The Mohegan Tribe's page is still worth a look in a browser.
 - **Before reopening a finished writing job**, trim the lane's list of missing days (`<course>.fill`) to the days with no page. It is made once at the start, so it still names days written since, and the job would be told to write them again. Trimmed for US History I and World History I.
+
+## ELA 7 4.4 (2027-01-01)
+
+- **ELA 7 4.4 (days 100 to 103) passed.** Ten serious faults in 4 days, all fixed. One was made by an earlier fix, and one was named in Codex's last check. Its sensitivity fixes are in.
+- **Blind key read owed in unit 4, added by 4.4:** s04-X100, X101, X102, X103, P100-4, P100-5, P102-4, P102-5, P103-1, P103-2, P103-3, P103-6, P103-8, P103-9.
+- **ELA 7 4.5 owes:** the opener takes 4.1's content note, shortened; days 104, 106 and 108 need a reading script, sentence frames and access directions; day 107 adds election samples beside the drawing ones; u04-5.md says the water clock was used in law courts; day 104 returns X103 and the Sentence record.
+- **Forty-minute calendars:** day 102's eight conferences and eight reading minutes need a later slot.
+- Soft: the drafting pace on day 100 (about 12 words a minute) is tight for slow writers, and the u04-3.md row on the water clock doesn't say where it was used.
+- **Math 7 days 45 and 46** (the course check and its response day) had no read at all when 4.1 came up. They are in the same final read as 4.1.
