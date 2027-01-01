@@ -679,3 +679,47 @@ s04-A19,It is a clause.,,,W,A grammatical label replaces an explanation of funct
 s04-A20,I joined everything at random.,,,X,Sentence type is chosen without regard to the relationship among ideas.
 s04-A21,"Checking the schedule, a conflict appeared.",,,N,An opening modifier lacks its intended actor as the sentence subject.
 s04-A22,They combined both lists together.,,,O,Redundancy is treated as added precision.
+s04-P87-1,Everyone living nearby voted.,,,R,Compare the response with the cited passage or practice move.
+s04-P87-2,The neighbor who knew all the details.,,,x,Compare the response with the cited passage or practice move.
+s04-P87-3,The aim is a council.,,,A,Compare the response with the cited passage or practice move.
+s04-P87-4,A long stay earned a vote.,,,R,Compare the response with the cited passage or practice move.
+s04-P87-5,Every listener in Athens.,,,R,Compare the response with the cited passage or practice move.
+s04-P87-6,I found a line somewhere.,,,C,Compare the response with the cited passage or practice move.
+s04-P87-7,Her status meant she voted.,,,R,Compare the response with the cited passage or practice move.
+s04-P88-1,Each part defines its whole word.,,,P,Compare the response with the cited passage or practice move.
+s04-P88-2,Moss only wants an election.,,,B,Compare the response with the cited passage or practice move.
+s04-P88-3,The topic is invitations.,,,A,Compare the response with the cited passage or practice move.
+s04-P88-4,Both just want a council.,,,B,Compare the response with the cited passage or practice move.
+s04-P88-5,They write for different people somewhere.,,,C,Compare the response with the cited passage or practice move.
+s04-P89-1,Institutions enter.,,,x,Compare the response with the cited passage or practice move.
+s04-P89-2,It turns somewhere near the start.,,,C,Compare the response with the cited passage or practice move.
+s04-P89-3,Poverty keeps him from helping.,,,x,Compare the response with the cited passage or practice move.
+s04-P89-4,The feature is shorter.,,,C,Compare the response with the cited passage or practice move.
+s04-P90-1,An old book.,,,C,Compare the response with the cited passage or practice move.
+s04-P90-2,The candidates vote on their own ages.,,,x,Compare the response with the cited passage or practice move.
+s04-P90-3,The many must include every resident.,,,R,Compare the response with the cited passage or practice move.
+s04-P90-4,She talks about business.,,,C,Compare the response with the cited passage or practice move.
+s04-P91-1,The order is a public record.,,,D,Compare the response with the cited passage or practice move.
+s04-P91-2,It proves every candidate had sore shoulders.,,,D,Compare the response with the cited passage or practice move.
+s04-P91-3,Ames says every young man wanted to give orders.,,,D,Compare the response with the cited passage or practice move.
+s04-P91-4,He changes his mind somewhere.,,,C,Compare the response with the cited passage or practice move.
+s04-P91-5,He just seems nervous.,,,C,Compare the response with the cited passage or practice move.
+s04-P92-1,The part tells me the full meaning.,,,P,Compare the response with the cited passage or practice move.
+s04-P92-2,What was for lunch?,,,U,Compare the response with the cited passage or practice move.
+s04-P92-3,The feature records this vote on grain.,,,D,Compare the response with the cited passage or practice move.
+s04-P92-4,It helps.,,,C,Compare the response with the cited passage or practice move.
+s04-P92-5,I think so.,,,S,Compare the response with the cited passage or practice move.
+s04-P92-6,We talked without a plan.,,,T,Compare the response with the cited passage or practice move.
+s04-P92-7,I still think so.,,,V,Compare the response with the cited passage or practice move.
+s04-P93-1,Ames recorded the family conversation.,,,D,Compare the response with the cited passage or practice move.
+s04-P93-2,The speech is a surviving record.,,,D,Compare the response with the cited passage or practice move.
+s04-P93-3,He adds a sentence about the crowd.,,,Q,Compare the response with the cited passage or practice move.
+s04-P93-4,He slows down.,,,E,Compare the response with the cited passage or practice move.
+s04-P94-1,The printed line says the camera moves overhead.,,,x,Check what the words specify separately from what the image shows.
+s04-P94-2,The stranger moves to keep Meles shaded.,,,x,Compare the response with the cited passage or practice move.
+s04-P94-3,A sharp object means the camera is high.,,,x,Distinguish angle from sharpness.
+s04-P94-4,The film is my favorite.,,,F,Compare the response with the cited passage or practice move.
+s04-P95-1,The joke is somewhere in the text.,,,C,Compare the response with the cited passage or practice move.
+s04-P95-2,She only wants a drawing.,,,B,Compare the response with the cited passage or practice move.
+s04-P95-3,The speaker adds new questions.,,,Q,Compare the response with the cited passage or practice move.
+s04-P95-4,I like the speaker better.,,,F,Compare the response with the cited passage or practice move.
