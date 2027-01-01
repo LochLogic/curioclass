@@ -170,3 +170,15 @@ Each change below reopens that item for a blind reader, so make them together wh
 ## World History II 5.4, the lane's reread of 2026-12-31
 
 - Six must-fix faults on the plan and sheets for days 69 to 72, none in the speech passages. Check each fix in the final read.
+
+## Math 7 2.5 read (days 30 to 33), owed to section 3.1
+
+- **d034:** return s02-X33 with Graph 33 in the opening. Keep the first five minutes of independent work for its retry.
+- **Blind key read:** s02-X31 (stem and steps) and s02-P33-8 (stem and answer) changed.
+- Tally add: Math 7 2.5 had 2 serious faults in 4 days.
+
+## World Geography II 8.1 read (days 87 to 91)
+
+- **Blind key read:** s08-P87-6, s08-P88-1, s08-P88-3, s08-P90-1 and s08-P91 changed.
+- **Browser checks still open** (pages that refused automated access): worldhistory.org/Athenian_Democracy/ and /Polis/ (who could vote, debate and serve on juries), metmuseum.org/essays/mycenaean-civilization (centers around 1200 BCE), metmuseum.org/essays/art-of-the-hellenistic-age-and-the-hellenistic-tradition (ties east toward the Indus by about 300 BCE), culture.gr/DocLib/en_route.pdf (Sparta inland in the Eurotas valley).
+- Tally add: World Geography II 8.1 had 9 serious faults in 5 days.
