@@ -41,17 +41,17 @@ Read only your row. Use the same cue. Underline your change. Check a clean sourc
 
 **C and Y.** “Moss wants comparable answers without requiring speeches” (Moss 4).
 
-**D.** Compare Ames 7 on two years of service with the trodden hand in story 28.
+**D.** Compare two years of service (Ames 7, first sentence) with the trodden hand (story 28, last sentence).
 
 **E and Q.** Hear 49, then 52.
 
 **F.** Compare still 2 with 41. Compare still 3 with the first two sentences of 49. What changes between the frames, and what does each leave out?
 
-**G to L.** Except for I, defend a common candidate sheet with Moss 4. **G.** Grant one fair point to drawings (Pike 5) first. **H.** Replace evidence about posters. **I.** Limit “Voting for officers proves printed answers work” (Kenyon 43, Moss 4). **J.** Link the speech barrier to its remedy. **K.** Replace “Only clowns demand speeches.” **L.** Replace “So hire musicians” with a supported ending.
+**G to L.** Except for I, defend a common candidate sheet with Moss 4. **G.** Grant one fair point to drawings (Pike 5, first sentence) first. **H.** Replace evidence about posters. **I.** Limit “Voting for officers proves printed answers work” (Kenyon 43, end of paragraph 3, and Moss 4). **J.** Link the speech barrier to its remedy. **K.** Replace “Only clowns demand speeches.” **L.** Replace “So hire musicians” with a supported ending.
 
-**M.** Explain “Consult the public record” (Moss 7) for a newcomer. Cite the source.
+**M.** Explain “Consult the public record” (Moss 7, first three sentences) for a newcomer. Cite the source.
 
-**R.** “A local citizen woman could vote on food because she needed it” (Ames 4 and 8).
+**R.** “A local citizen woman could vote on food because she needed it” (Ames 4, last sentence, and 8, last two).
 
 **S to V.** Start from “Meles wants to leave.” Lee says “His head shake rejects going on” (51). Write your next turn or plan.
 

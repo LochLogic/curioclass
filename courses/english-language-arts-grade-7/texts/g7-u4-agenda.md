@@ -20,4 +20,4 @@ Some residents want the council to announce proposals only at the meeting, so un
 
 ## Sources and rights
 
-Original editorial by Curio Class, 2026. The council and the debate are invented. The proposed schedule is the writer?s recommendation.
+Original editorial by Curio Class, 2026. The council and the debate are invented. The proposed schedule is the writer’s recommendation.

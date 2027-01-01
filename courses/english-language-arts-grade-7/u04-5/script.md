@@ -4,9 +4,9 @@ course: english-language-arts-grade-7
 unit: 4.5
 version: draft, not yet taught
 credit: ours
-teacher_note: For the adult who reads aloud. Keep it from students until the day 108 slips are in. Live reading is for practice only. E104 and E108 need a recording made from these marks.
+teacher_note: For the adult who reads aloud. Keep it from students until the day 108 slips are in. Live reading is for practice only. E104, E108 and the day 106 editorial need a recording made from these marks. Any phone will do.
 ---
-# Reading script | Days 104 and 108
+# Reading script | Days 104, 106 and 108
 
 Say every printed word and add none. A short stop is one second. A long stop is three, counted silently. Lean on words in **bold**. Use your own voice and give nobody an accent to mark class, origin or foolishness.
 
@@ -22,6 +22,12 @@ Say every printed word and add none. A short stop is one second. A long stop is 
 
 1. “Dara unfolded the notice.” Easy pace. “She read it twice,” slowly.
 2. “A volunteer drawing deserves consideration, **provided** the duties are clear.”
+
+## Day 106
+
+Record “Publish the Agenda Early” whole and play it twice. Lean on “**draft**.” Stop for two seconds after “not final decisions.” Read the last sentence slowly. Keep the rest at a steady talking pace, with no music or applause.
+
+“Beside the Model” waits for its film. No reading stands in for it.
 
 ## Day 108
 
