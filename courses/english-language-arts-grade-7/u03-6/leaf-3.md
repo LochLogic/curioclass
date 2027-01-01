@@ -19,7 +19,13 @@ _________________________________________________
 
 _________________________________________________
 
+_________________________________________________
+
 **7.** How does the relationship between cautious and reckless in B2 differ from the one in “report is to evidence as needle is to ___”? Include both attitudes toward judging the trial, the missing category and how each analogy pair fits.  
+_________________________________________________
+
+_________________________________________________
+
 _________________________________________________
 
 _________________________________________________
