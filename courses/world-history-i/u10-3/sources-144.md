@@ -13,8 +13,8 @@ Voltaire, Treatise on Tolerance XXII. He urges people of different faiths to rec
 
 Wollstonecraft, A Vindication of the Rights of Woman, opening. Training women mainly to please others sacrifices development of their minds.
 
-Émilie du Châtelet, Foundations of Physics, via the Stanford Encyclopedia of Philosophy. She used a work of instruction to examine the principles behind physics. Her authorship shows a woman shaping scientific debate. Salons were gatherings for discussion.
+Émilie du Châtelet, translator’s preface to The Fable of the Bees, summarized by Elena Muceni. She criticized the exclusion of women from studying philosophy and science. In Foundations of Physics she examined principles of physics (Stanford Encyclopedia of Philosophy).
 
-Phillis Wheatley to Samson Occom, 1774. Wheatley challenges those who demand liberty while oppressing others. Occom, a Mohegan minister, opposed ministers who enslaved people. Wheatley agreed.
+Phillis Wheatley to Samson Occom, 1774. She welcomes his defense of enslaved people’s rights. She says everyone longs for freedom. She recalls calls for liberty. She asks readers to consider how those speakers use power over people they enslave.
 
-Beside each selection record the argument or action ___ and an open question ___.
+Beside each of the first four selections, record the argument and an open question. Use the letter to challenge one gap in your notebook.

@@ -315,8 +315,8 @@ Folded exit 139,139,139 140,closed tray,student,Collect privately. Return in the
 Folded exit 140,140,140 141,closed tray,student,Collect privately. Return in the numbered folder on day 141.,no
 Folded exit 141,141,141 142,closed tray,student,Collect privately. Return in the numbered folder on day 142.,no
 Folded exit 142,142,142 143,closed tray,student,Collect privately. Return in the numbered folder on day 143.,no
-Folded exit 143,143,143,closed tray,student,Collect privately.,no
-Folded exit 144,144,144,closed tray,student,Collect privately.,no
+Folded exit 143,143,143 144,closed tray,student,Collect privately. Return in the numbered folder on day 144.,no
+Folded exit 144,144,144 145,closed tray,student,Collect privately. Return in the numbered folder on day 145.,no
 Folded exit 145,145,145,closed tray,student,Collect privately.,no
 Folded exit 146,146,146,closed tray,student,Collect privately.,no
 Folded exit 147,147,147,closed tray,student,Collect privately.,no
@@ -340,7 +340,7 @@ Testing authority,143,143,folder,student,Collect privately.,no
 Arguments and open questions,144,144,folder,student,Collect privately.,no
 Offices and authority,145,145,folder,student,Collect privately.,no
 Paper and folders,138,138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155,desk,student,"Notebook, pencil, blank maps, timelines and comparison frames. Keep models closed for checks.",no
-Classroom masters,138,138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155,cabinet,room,"Board, markers, covers, optional display, blank unit 9 frames and private records. For copies on days 138 to 142, supply a copier and the teacher's paper cutter.",no
+Classroom masters,138,138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155,cabinet,room,"Board, markers, covers, optional display, blank unit 9 frames and private records. For copies on days 138 to 144, supply a copier and the teacher's paper cutter.",no
 Public accounts,138,138 151 152 153,closed folder,student,Show folder only on 138. Use bank on 151 if evidence is missing.,no
 Question display and city reading,146,146,board,room,Collect privately.,no
 Argument organizer and draft,146,146 147 148 149 150,folder,student,Collect privately.,no

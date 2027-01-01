@@ -7,7 +7,7 @@ credit: Curio Class. Original writing and summaries. Background from Rankin and 
 ---
 # Testing authority
 
-Stanford Encyclopedia of Philosophy, Enlightenment, and Brooks, The Enlightenment. Scientific inquiry encouraged people to test inherited ideas. Religious conflict raised questions about tolerance. Cheap print carried debate beyond small circles. Reason tests ideas against evidence. Progress means possible improvement through learning.
+Background from the Stanford Encyclopedia of Philosophy, Enlightenment, and Brooks, The Enlightenment. Scientists tested claims about nature. European Christians fought wars over religion. Cheap print reached readers outside salons. Artisans traded copies of writers’ works. Reason tests ideas against evidence. Learning can bring progress.
 
 John Locke, Second Treatise §§95 and 123. Free people must agree to join a political community. They seek protection for their lives, liberty and possessions. Natural rights belong to people simply because they are human.
 
