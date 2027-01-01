@@ -1,0 +1,28 @@
+---
+piece: blank
+course: us-history-i
+unit: 8.1
+version: draft
+credit: Curio Class. Historical sources credited in the text and course source list.
+---
+# Who could act?
+
+Jane Addams, Twenty Years at Hull-House, chapter X (1910), summary for a public audience. Florence Kelley proposed investigating Chicago sweatshops and child labor. The state labor bureau hired her to investigate.
+
+**Timeline** 1892 | 1897 | 1902 | 1907 | 1912 | 1917
+
+Mark these dates between ticks. The Populists’ Omaha Platform in 1892 demanded a graduated income tax. Higher rates would apply at higher levels. In 1906 Congress regulated food and drugs. In 1913 the 16th Amendment addressed federal power to tax income. A 1916 law targeted child labor through shipment restrictions. Sources include the platform and congressional records in the National Archives.
+
+National Archives, election of 1912, summary. Reformers disagreed on how to respond to industrial and political changes. Progressivism included organized efforts to change public rules.
+
+**Ideas chart** Recall the unit 4 reform survey. A campaign can change conditions in a privately owned mill. A socialist might instead propose shared control of production. Compare collective ownership in Twentieth Century Socialism.
+
+Omaha actor and aim ______ | Later actor and aim ______
+
+Continuity with dated evidence from each ______
+
+Keep this chain. Harm ______ → inquiry ______ → proposed action ______ → evidence of change ______
+
+Leave space for exclusions and unequal results.
+
+{work}

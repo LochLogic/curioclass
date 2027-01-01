@@ -1032,7 +1032,7 @@ s07-P113-4,The photograph proves who polluted the river.,,,I,"Owners can ease co
 s07-P114-1,They struck for higher wages.,,,E,Workers could ask the manager to announce a regular pay schedule.
 s07-P114-2,Workers locked themselves out.,,,x,Management locked workers out. “After talks failed” places failed negotiations first. Reversing the order would put the exclusion before talks broke down.
 s07-P114-3,The residents still produce the same smoke.,,,D,Burning fuel produces smoke regardless of residents’ origins. That furnace stops emitting once cold even with residents present. Restarting coal fires can restore emissions.
-s07-P114-4,All three accounts directly record every worker’s view.,,,I,"Carnegie objected to pressure over urgent contracts. A omits resistance to pay cuts and defense of the union in the chronology. In B a reporter says workers sought a dollar more and the partners refused to employ men seeking union protection. B omits contract pressure."
+s07-P114-4,All three accounts directly record every worker’s view.,,,I,Carnegie objected to pressure over urgent contracts. A omits resistance to pay cuts and defense of the union in the chronology. In B a reporter says workers sought a dollar more and the partners refused to employ men seeking union protection. B omits contract pressure.
 s07-P114-5,All four events were identical pay strikes.,,,E,Pay cuts linked all three strikes. In 1877 rail workers stopped work over a cut. At Homestead in 1892 management locked workers out. Workers struck and picketed to defend pay and their union. In 1894 Pullman workers struck over cuts while rents held steady. Other crews added a boycott by refusing cars. The 1886 Haymarket rally protested police killings during the eight-hour campaign. Gathering to protest differed from withholding labor.
 s07-P114-6,The record proves all exits worked.,,,x,Accept a question about ensuring that workers can leave safely.
 s07-P115-1,One event always causes the next.,,,x,"A depot may need extra lines for loading trains, creating orders for track."
@@ -1119,3 +1119,43 @@ s07-P122-13,All employees belong.,,,J,The one-year worker is ineligible. Six yea
 s07-P122-14,The invitation proves a paid job.,,,G,Learning sculpture is a possible incentive. No wage or final choice is documented.
 s07-P122-15,The rule barred both.,,,H,The laborer predates the rule and the scholar falls outside its category. Neither actual decision follows.
 s07-P122-16,All cities held inspections.,,,I,Two inspectors at one mill on one day establish nothing about other cities.
+s08-X123,The Progressive label guarantees equal benefits.,,,A,Residents organize for public investigation of industrial harm. The label cannot establish results or who benefited.
+s08-X124,The author speaks for every worker.,,,N,She wants comparable laws because enforcement in isolated places leaves gaps. Compare inspection records across cities or worker accounts under different rules.
+s08-X125,Vivid detail alone proves the report.,,,B,"Establish identity and vantage, check an independent witness or record and qualify or withhold uncertain details."
+s08-X125,A copy is independent confirmation.,,,L,"Establish identity and vantage, check an independent witness or record and qualify or withhold uncertain details."
+s08-X126,Passing the law guaranteed lasting safety.,,,C,Seizure could remove falsely labeled food from sale. The power alone proves neither actual removal nor improved health.
+s08-X127,Passing the law guaranteed lasting safety.,,,C,"One penalty shows early enforcement. It cannot establish continued compliance, general safety or the effects of later changes."
+s08-X128,The Progressive label guarantees equal benefits.,,,A,Eugenics used false heredity claims to justify coercive control of reproduction. Federal office segregation also denied equal treatment by imposing racial separation.
+s08-X129,Women first worked after 1865.,,,D,Webber took responsibility for a classroom. Lemlich reports wages tied to long hours. Accept other supported contrasts drawing on both.
+s08-X129,All women gained equally.,,,M,Webber took responsibility for a classroom. Lemlich reports wages tied to long hours. Accept other supported contrasts drawing on both.
+s08-X130,One association represented all women.,,,E,Use the matching detail to test the student’s own aim and tactic claim. Name a relevant missing voice. Absence alone cannot prove exclusion.
+s08-X131,Only men opposed suffrage.,,,J,She considers indirect influence sufficient representation. A teacher might organize for schools yet lack a direct vote on public decisions.
+s08-X131,An executive alone could ratify the amendment.,,,G,She considers indirect influence sufficient representation. A teacher might organize for schools yet lack a direct vote on public decisions.
+s08-X132,Every woman could vote after 1920.,,,F,Government could not bar her on account of sex. The unpaid poll tax still blocked her.
+s08-X133,Washington gave up all rights.,,,H,Both seek Black rights. Washington prioritizes preparation to exercise them. Du Bois presses with other advocates for immediate voting and civic equality.
+s08-X133,Du Bois alone wanted Black rights.,,,K,Both seek Black rights. Washington prioritizes preparation to exercise them. Du Bois presses with other advocates for immediate voting and civic equality.
+s08-X134,One victory ended racial exclusion everywhere.,,,I,"Public pressure and investigation could force accountability for mob killing. Seek an inquiry report, official response or evidence of changed protection."
+s08-X135,One victory ended racial exclusion everywhere.,,,I,A job lead suggests wider choices while racist violence continued. An inquiry proves no hiring. The attack cannot establish safety at a different destination.
+s08-X136,Vivid detail alone proves the report.,,,B,An adult request for booth lists takes time but reduces the risk of a misleading public warning. Matching times and locations might justify a report instead. Waiting can also be supported.
+s08-X137,A reply proves the problem was fixed.,,,O,"Wait because delivery is known and another message could duplicate work, or explain a follow-up through an adult. A dated corrected menu would show change."
+s08-E1,The Progressive label guarantees equal benefits.,,,A,"Movement, remedy linked to hours, advocacy purpose and evidence limit."
+s08-E1,The author speaks for every worker.,,,N,"Movement, remedy linked to hours, advocacy purpose and evidence limit."
+s08-E2,Passing the law guaranteed lasting safety.,,,C,"Question, two relevant source citations, target and both judgments responding to new evidence. A justified reaffirmation counts."
+s08-E3,Vivid detail alone proves the report.,,,B,"One checkable claim, gathering and comparison, provenance, response to disagreement and modern parallel. Give no independence credit for repetition."
+s08-E3,A copy is independent confirmation.,,,L,"One checkable claim, gathering and comparison, provenance, response to disagreement and modern parallel. Give no independence credit for repetition."
+s08-E4,Women first worked after 1865.,,,D,"Evaluate uneven effects with both records and two recalled occupations. Cite evidence of formation, purpose and tactics for the chosen group."
+s08-E4,All women gained equally.,,,M,"Evaluate uneven effects with both records and two recalled occupations. Cite evidence of formation, purpose and tactics for the chosen group."
+s08-E4,One association represented all women.,,,E,"Evaluate uneven effects with both records and two recalled occupations. Cite evidence of formation, purpose and tactics for the chosen group."
+s08-E5,Every woman could vote after 1920.,,,F,"Explain both sides, organizing by named leaders and groups, congressional proposal, state ratification and each barrier separately."
+s08-E5,An executive alone could ratify the amendment.,,,G,"Explain both sides, organizing by named leaders and groups, congressional proposal, state ratification and each barrier separately."
+s08-E5,Only men opposed suffrage.,,,J,"Explain both sides, organizing by named leaders and groups, congressional proposal, state ratification and each barrier separately."
+s08-E6,Washington gave up all rights.,,,H,"Compare priorities, explain one strategy and justify a degree of success with a gain and a continuing barrier from 6."
+s08-E6,One victory ended racial exclusion everywhere.,,,I,"Compare priorities, explain one strategy and justify a degree of success with a gain and a continuing barrier from 6."
+s08-E6,Du Bois alone wanted Black rights.,,,K,"Compare priorities, explain one strategy and justify a degree of success with a gain and a continuing barrier from 6."
+s08-E7,Passing the law guaranteed lasting safety.,,,C,Score only an added or corrected citation and revised judgment covering both periods.
+s08-E8,One association represented all women.,,,E,"Score only an added or corrected citation and revised claim covering aim, tactic and reach for the chosen organization."
+s08-E9,The Progressive label guarantees equal benefits.,,,A,"Qualified answer for whom, three connected sources, fair counterclaim answered with exclusion and coercion, specific limit."
+s08-X139,The school opening proves nationwide equality.,,,I,Explain only the assigned change in scope or support.
+s08-X139,Two bulletins prove independent confirmation.,,,L,Explain only the assigned change in scope or support.
+s08-X139,Every applicant has equal access.,,,M,Explain only the assigned change in scope or support.
+s08-X139,The governors ratified the measure.,,,G,Explain only the assigned change in scope or support.

@@ -8,7 +8,7 @@ from_day,to_day,what,where,minutes,error,note
 78,79,s05-X78,Alone,4,L,"small group: error L, and error C when the warm-up did not repair it; they may leave out the Gettysburg row"
 78,79,s05-P78-1 s05-P78-2,warm-up,2,J,"students correct their own timelines as the order is read, then keep them in folders for day 89"
 79,80,s05-X79,warm-up,3,D,"errors D, M and N; for a third or fewer, the correction is written on the ticket"
-79,80,s05-X79,Pairs,4,K,"small group once pairs are writing: day 79 Sources E and H"
+79,80,s05-X79,Pairs,4,K,small group once pairs are writing: day 79 Sources E and H
 79,82,s05-P79-2,warm-up,0,D,"practice: written comments on the organizer, back in the folder with day 80's organizer on day 82, for day 89 study; not scored"
 80,82,s05-X80 s05-P80-1 s05-P80-2,warm-up,5,O,"day 81 is a writing day, so the day 80 repair (errors O, E or H) and the organizer return wait for day 82's warm-up"
 80,82,s05-X80,warm-up,0,E,women's service left out: instead of s05-P82-1 the student rereads day 80 Sources B and C and writes one thing each woman did
@@ -30,7 +30,7 @@ from_day,to_day,what,where,minutes,error,note
 88,91,s05-W88 s05-X88,warm-up,0,G,"returned with draft 1 and its written feedback, since day 89 is the unit check"
 86,88,"Exit 86, another way",warm-up,0,U,for a student who passed or stepped out on day 86; scored with the look-fors of s05-X86
 89,96,"day 89 items, whole paper",opening,0,,"items 4, 5 and 8 and the rest are scored on days 91 and 92; back with the essay 2 final"
-90,91,s05-X90,own,2,AG,"sorted in class on day 91 and handed back in the last two minutes of the same part; a miss answers one question on the ticket"
+90,91,s05-X90,own,2,AG,sorted in class on day 91 and handed back in the last two minutes of the same part; a miss answers one question on the ticket
 90,96,day 90 group sheets with the second try,warm-up,0,,kept with the unit check and returned with it
 91,92,s05-X91,warm-up,0,I,read with draft 2
 92,96,s05-X92 s05-W92,opening,0,AD,exits sorted in class on day 93; finals read on days 93 to 95 while students take the mid-year check
@@ -245,3 +245,30 @@ from_day,to_day,what,where,minutes,error,note
 122,124,s08-R1,On your own,10,,Unit 8 error F. Use a fresh contrast between written protection and actual access. On your own for few misses only. For more than a third instead use five minutes of Warm-up and the first five of Teach.
 122,131,s08-R2,On your own,10,,Unit 8 error F. Use a fresh contrast between written protection and actual access. On your own for few misses only. For more than a third instead use the first ten minutes of Teach.
 120,122,s07-P120-5,Groups: model,1,I,Only if marked S for the unfinished day 119 source repair. Minute five of the model group replaces annotation with workshop case s07-P122-5 and check. Separate from ticket and assessment.
+127,128,Policy dossier,Warm-up,3,,"Written comments on both periods, sources and limit. Return the exit at the same time."
+130,131,Organization investigation,Warm-up,3,,"Written comments on aims, tactics, exclusions and sources. Return the exit at the same time."
+127,136,Policy dossier,Warm-up,5,,Revise citation and claim from written feedback. Collect separately.
+136,138,Policy dossier revision,Check,0,,"After class, score only the changed source and claim."
+130,137,Organization investigation,Warm-up,5,,Revise citation and claim from written feedback. Collect separately.
+137,138,Organization investigation revision,Check,0,,"After class, score only the changed source and claim."
+138,139,s08-E1 s08-E2 s08-E3 s08-E4 s08-E5 s08-E6 s08-E7 s08-E8,Groups,5,,"After independent paragraph, return checks and both revised studies privately."
+139,140,s08-E9 s08-X139,Warm-up,1,,Private folder pickup at opening. Flag remaining gaps.
+137,160,Decision and response log,Warm-up,1,,Retrieve dated evidence or note no response.
+123,124,s08-X123,On your own,5,,"Private cue at opening. Use solo if readiness fills opening, otherwise use warm-up."
+124,125,s08-X124,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+125,126,s08-X125,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+126,127,s08-X126,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+127,128,s08-X127,Warm-up,5,C,"Private cue at opening. If few need repair, guide during independent work instead."
+128,129,s08-X128,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+129,130,s08-X129,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+130,131,s08-X130,Warm-up,5,E,Private cue at opening. Use warm-up if readiness group meets during solo.
+131,132,s08-X131,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+132,133,s08-X132,On your own,5,,Private cue at opening. Separate from Jim Crow retrieval.
+133,134,s08-X133,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+134,135,s08-X134,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+135,136,s08-X135,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+136,137,s08-X136,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+137,138,s08-X137,Share,1,,Return sealed cue at collection. No discussion until day 139.
+137,139,s08-X137,Groups: action follow-up,5,O,Use first five independent minutes if comparison drops.
+123,124,s08-X123,Warm-up,1,,Return the petition before choosing the repair path.
+132,133,s08-X132,Warm-up,1,,Return privately before the law and practice contrast.
