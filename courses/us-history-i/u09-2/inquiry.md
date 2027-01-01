@@ -13,7 +13,7 @@ Summaries. February 17, 1898, New York Evening Journal, Library of Congress. The
 
 March 28, 1898, presidential message to Congress. The naval court concluded that a submarine mine destroyed the ship. It found no evidence fixing responsibility on any person.
 
-Later studies. In 1911 investigators of the raised wreck again concluded that a mine was the cause. In the 1970s a review led by Admiral Hyman Rickover judged an accidental coal bunker fire most likely. A 1998 computer analysis found some signs of a mine but called the evidence inconclusive.
+Later studies. In 1911 investigators of the exposed wreck again concluded that a mine was the cause. In the 1970s a review led by Admiral Hyman Rickover judged an accidental coal bunker fire most likely. A 1998 computer analysis found some signs of a mine but called the evidence inconclusive.
 
 James M. Lindsay, Council on Foreign Relations, 2012.
 

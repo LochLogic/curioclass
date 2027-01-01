@@ -17,8 +17,6 @@ Students sort the 1898 news about the Maine, look behind one website on paper an
 - Day 145. Across the pages stays in the folder and is used again on 146. The day 145 exit ticket comes back on 146.
 - Day 146. Students take the saved menu, leads and Source log from day 143, one credited set and numbered paper. They keep notes together by clipping the numbered paper to the log. You collect the set, log and notes with the exit and return them in the first minute of day 147. Students keep them through the last draft.
 
-**Before day 146.** Hold day 146 until the full Naval History and Heritage Command overview of the Maine has been read and recorded or the unit requirement has been formally changed.
-
 **After a missed exit.** Days 145 and 146 each open with one five-minute repair. Count nearly and not yet together. If more than a third of the class missed the same move, lead everyone. If fewer did, sit with those students while the others work. Anyone who still misses gets one short second try at the start of On your own.
 
 On 145 allow five minutes before copying to check the six web references. Read long addresses and credits aloud. Keep exit cases covered until the ticket. For practice only offer “This source helps with ___ because ___.” Put the frame away for each ticket.
