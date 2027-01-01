@@ -1,0 +1,16 @@
+diff --git a/courses/math-grade-7/u02-2/components.md b/courses/math-grade-7/u02-2/components.md
+index 0d20f447b6..999f318345 100644
+--- a/courses/math-grade-7/u02-2/components.md
++++ b/courses/math-grade-7/u02-2/components.md
+@@ -5,9 +5,9 @@ unit: 2.2
+ version: draft
+ credit: ours
+ ---
+-# Day 21 | Private feedback
++# Day 21 | Two directions
+ 
+-Name ______________________
++Private feedback for ______________________
+ 
+ Enter 1 for shown or 0 for missing on attempted work. Leave unseen work blank.
+ 

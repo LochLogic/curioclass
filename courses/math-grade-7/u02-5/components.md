@@ -5,9 +5,9 @@ unit: 2.5
 version: draft
 credit: ours
 ---
-# Day 32 | Private feedback
+# Day 32 | Linked representations
 
-Name ______________________
+Private feedback for ______________________
 
 Enter 1 for shown or 0 for missing on attempted work. Leave unseen work blank.
 
