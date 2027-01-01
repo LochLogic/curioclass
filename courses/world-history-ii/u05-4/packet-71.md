@@ -49,33 +49,33 @@ Lenin overthrew Nicholas II in October 1917 because the world Depression had beg
 
 **1a** Correct caption with dated causes, 1905 through civil war.
 
-<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span><span style="border:1px solid #555;box-sizing:border-box;height:72px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:100px"></span><span style="border:1px solid #555;box-sizing:border-box;height:100px"></span><span style="border:1px solid #555;box-sizing:border-box;height:100px"></span><span style="border:1px solid #555;box-sizing:border-box;height:100px"></span><span style="border:1px solid #555;box-sizing:border-box;height:100px"></span></div>
 
 **1b** Date trade, union, art, Lenin’s death, Stalin’s rise. Explain change, continuity, how Stalin defeated rivals and authority from two commemorations.
 
-<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span><span style="border:1px solid #555;box-sizing:border-box;height:60px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:76px"></span><span style="border:1px solid #555;box-sizing:border-box;height:76px"></span><span style="border:1px solid #555;box-sizing:border-box;height:76px"></span><span style="border:1px solid #555;box-sizing:border-box;height:76px"></span><span style="border:1px solid #555;box-sizing:border-box;height:76px"></span></div>
 
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:59px"></span><span style="border:1px solid #555;box-sizing:border-box;height:59px"></span><span style="border:1px solid #555;box-sizing:border-box;height:59px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span></div>
 
 **2** P1/P2. Explain cause, two effects, transmission. Weigh British benefits and limits.
 
-<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span></div>
 
 **2a** Trace gold defense through credit, output and jobs.
 
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:66px"></span><span style="border:1px solid #555;box-sizing:border-box;height:66px"></span><span style="border:1px solid #555;box-sizing:border-box;height:66px"></span></div>
 
 **2b** Contrast P1 jobs and prices with 1923 Germany. Distinguish inflation from deposit loss.
 
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:66px"></span><span style="border:1px solid #555;box-sizing:border-box;height:66px"></span><span style="border:1px solid #555;box-sizing:border-box;height:66px"></span></div>
 
 **2c** Compare power decisions under P2 hardship.
 
-<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span><span style="border:1px solid #555;box-sizing:border-box;height:55px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:66px"></span><span style="border:1px solid #555;box-sizing:border-box;height:66px"></span></div>
 
 **2d** Date each diagnosis and remedy. Explain Britain’s mixed policy.
 
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:80px">Keynes</span><span style="border:1px solid #555;box-sizing:border-box;height:80px">Friedman + Schwartz</span><span style="border:1px solid #555;box-sizing:border-box;height:80px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0;break-inside:avoid"><span style="border:1px solid #555;box-sizing:border-box;height:104px">Keynes</span><span style="border:1px solid #555;box-sizing:border-box;height:104px">Friedman + Schwartz</span><span style="border:1px solid #555;box-sizing:border-box;height:104px"></span></div>
 
 
 **2df** Scored from revised freight comparison. Write nothing here.
