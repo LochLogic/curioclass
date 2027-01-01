@@ -2,7 +2,7 @@ Lessons from the final reads. Read this file at the start of every job: it chang
 
 What it is: the faults Claude's final reads keep finding, newest run first. Writers rule each one out before they stop. Contributor readers look here first. The lead adds a line when the same fault turns up in two sections, and lanes get it when they pull main. It is the one part of the kit that may change within a grade. It adds no new rule of its own: where it seems to differ from ENGINES.md, LESSON-DAY.md or voice.txt, follow those and say so in your last message.
 
-Do these seven last, on every job (most faults the final reads found on 2026-12-29 and 30 were one of these, already ruled out below and still on the page). For each day, find the line that answers it. If you cannot point to the line, the fault is there.
+Do these eight last, on every job (most faults the final reads found on 2026-12-29 and 30 were one of these, already ruled out below and still on the page). For each day, find the line that answers it. If you cannot point to the line, the fault is there.
 a. Opening. List each action in the first five minutes with its seconds. Does the sum fit, on the short version too? (34, 24)
 b. Everyone else. While the teacher coaches a few, hears one child or scans the room, what does every other student do, minute by minute, and can they see it? (25, 59, 62)
 c. Second tries. Put the retry, the pair task, the solo task and the exit side by side. Is each a different case? (39, 46, 61)
@@ -10,6 +10,7 @@ d. More than a third. Does the page count nearly and not yet together, and say w
 e. Exit. Which papers, models, notebooks and boards are still open? Name each one that closes. (71)
 f. Marking and preparation. Seconds for each student times 30, with writing the cue and checking the repair slips. Does that match mark_min and prep_min, the plan and the unit plan? (10, 73, 77)
 g. Space. Write the key's answer on the printed line or cell at a student's hand size. (72)
+h. Promises. List every paper, second try and repair that an earlier day, the section plan or handbacks.csv says this day gives back. Is each one on the page with its own minutes, on the short version too? Then list what this day promises, and check that the day named can hold it. (21, 27, 47)
 
 The shape of the day (where the readers' own checks fail most)
 18. Before the children work alone, the teacher checks one try from every child, and the page says what the teacher does if many miss it. Walk each day through ENGINES.md for its kind and point to the line that meets each part.
