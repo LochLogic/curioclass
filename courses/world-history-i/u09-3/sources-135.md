@@ -11,15 +11,15 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 
 Public domain. Original paraphrase of Scheuchzer’s English translation, London, 1727.
 
-**Biographical context.** Kaempfer, a physician in Dutch service, stayed in Japan from 1690 to 1692. He accompanied two journeys to Edo and gathered information with an interpreter’s help. He died in 1716. His account reached English readers after his death.
+**Biographical context.** In Japan from 1690 to 1692, Kaempfer, a physician in Dutch service, traveled twice to Edo and consulted an interpreter. He died in 1716, before English publication. (National Diet Library, Kaempfer entry, and edition catalog, paraphrased.)
 
-National Diet Library, Kaempfer entry, and edition catalog, paraphrased.
+**J. National Diet Library, Japan-Netherlands Exchange, part 1, section 2.** Tokugawa authorities expelled Portuguese traders in 1639. Dutch traders could continue trading in Japan under restrictions if they agreed to avoid missionary work.
 
-**J. National Diet Library, Japan-Netherlands Exchange, part 1, section 2.** In Tokugawa Japan the authorities expelled Portuguese traders in 1639. Dutch traders who agreed to refrain from missionary activity could continue trading under restrictions.
+**Q. Tai and colleagues, Maritime bans, abstract.** The authors studied ceramics found in Sumatra to trace trade during China’s Qing maritime ban (1654 to 1684).
 
-**Q. Tai and colleagues, Maritime bans, abstract.** In China a Qing ban restricted maritime trade from 1654 to 1684. The authors examined ceramics found in Sumatra to investigate trade during restrictions.
+**Q continued. Ngoc Dung Tran, The Role of Tonkin and Taiwan, pp. 112-113.** English merchants obtained Chinese goods through intermediaries. In 1684 the Qing opened coastal ports to more direct trade.
 
-J and Q paraphrased independently of K. Compare the three passages. Which can confirm a policy relevant to the journey?
+J and Q are independent summaries. Compare Dutch trading conditions in Japan with the change for English merchants in China. Which passage helps check K?
 
 Write a report of 150 to 200 words about Kaempfer’s experience in Japan. Use lined paper.
 

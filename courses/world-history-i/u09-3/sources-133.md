@@ -7,7 +7,7 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Passages and power
 
-Locate Europe and eastern Asia. Estimate the crossing on this invented local grid. Each gap represents about 85 km at 40° N. Both ports lie on that parallel.
+Locate Europe and eastern Asia on the 1600 world outline. Estimate the crossing on this separate invented grid. Both ports lie at 40° N. Each gap represents about 85 km.
 
 40° N: A (26° E) |______|______| B (28° E)
 
