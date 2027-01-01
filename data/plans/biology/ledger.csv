@@ -1509,55 +1509,55 @@ biology,u10-2,148,investigation,compare original and corrected survival with and
 biology,u10-2,146,case,E146 seal count after unmodeled rope deaths,Withhold for exit. Invented for practice.,written,
 biology,u10-2,147,case,E147 matched bay protections with a service floor and overlapping survival ranges,Withhold for exit. Invented for practice.,written,
 biology,u10-2,148,case,E148 gear-specific mortality from three trip totals,Withhold for exit. Invented for practice.,written,
-biology,u10-3,,term,food web: linked feeding routes from food to eater,review of science-grade-7 u03-4 day 58,planned,no
-biology,u10-3,,term,prey: an animal hunted for food by a predator,review of science-grade-7 u05-4 day 115,planned,no
-biology,u10-3,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21,planned,no
-biology,u10-3,,term,constraint: a limit that the design must stay within,review of science-grade-7 u05-2 day 107,planned,no
-biology,u10-3,,term,criterion: a way to check the need is met,review of science-grade-6 u02-1 day 18,planned,no
-biology,u10-3,,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,planned,
-biology,u10-3,,model,distinguish a feeding path from an environmental input,"review of biology u04-1, planned only. Draw the diet link.",planned,
-biology,u10-3,,model,return from stable soil to root growth,"review of biology u09-2, planned only. Give the marsh mechanism.",planned,
-biology,u10-3,,routine,repeat a clearance test when conditions change,"review of biology u09-3, planned only. Give the new route.",planned,
-biology,u10-3,,routine,screen a trial against a fixed minimum,"review of biology u09-2, planned only. Supply the pump record.",planned,
-biology,u10-3,,routine,select records that address a particular question,"review of biology u09-3, planned only. Provide a travel log.",planned,
-biology,u10-3,,term,counterclaim,"review of biology u09-3, planned only. Rebuild from class data.",planned,no
-biology,u10-3,,model,trace a failure through a changed design and a retest,"review of biology u09-3, planned only. Use a new intake record.",planned,
-biology,u10-3,,term,species persistence,Day 149. Species still present at the end.,planned,yes
-biology,u10-3,,term,compliance,Day 149. Following a rule.,planned,yes
-biology,u10-3,,term,copepods,Day 149. Diet link from the unit feeding record.,planned,no
-biology,u10-3,,text,North Atlantic right whale feeding account,"Day 149. Unit field 10, source to check.",planned,
-biology,u10-3,,case,marsh roots and changing catch per trip on a fixed 28-trip schedule,Day 149. Invented for practice.,planned,
-biology,u10-3,,model,"separate feeding and overlap paths linking fleet effort, pay and whale survival",Day 149. No cod predation by whales.,planned,
-biology,u10-3,,investigation,test trip timing at fixed catch against overtime and whale exposure,Day 149. Trace interactions across systems.,planned,
-biology,u10-3,,routine,preserve a prediction before running each package,Days 149 to 152. Compare the result to that prediction.,planned,
-biology,u10-3,,case,"route clearance, coastal housing for 500 or 800 and an electric auction",Day 150. Invented for practice.,planned,
-biology,u10-3,,model,development plans with identical catch efficiency and five species limits,"Day 150. Track annual unmet demand, cod stock and species retained.",planned,
-biology,u10-3,,investigation,compare booking limits and retrieval schedules with the same auction baseline,Day 150. Include power dependence and an unintended effect.,planned,
-biology,u10-3,,case,pump shortfall and a fleet expanding from 17 to 26 boats,Day 151. Invented for practice.,planned,
-biology,u10-3,,investigation,cross original and improved packages with two fleet sizes,Day 151. Preserve four runs and the improvement rationale.,planned,
-biology,u10-3,,case,travel time log and seasonal order surge,Day 152. Invented for practice.,planned,
-biology,u10-3,,routine,write a qualified argument weighing a counterclaim against field and model evidence,Day 152. Separate observed from computed values.,planned,
-biology,u10-3,,case,flow log for a worn intake screen,Day 153. Invented for practice.,planned,
-biology,u10-3,,model,"consensus on coupled assumptions, editable rules and conditional consequences",Day 153. Close before independent transfer.,planned,
-biology,u10-3,,routine,reconcile personal versions and retest after written advice,Day 153. Keep existing records only.,planned,
-biology,u10-3,,case,E149 closure displacing gear into seabird habitat,Withhold for exit. Invented for practice.,planned,
-biology,u10-3,,case,E150 town growth and cheaper gear,Withhold for exit. Invented for practice.,planned,
-biology,u10-3,,case,E151 protection delayed by a season of zero compliance,Withhold for exit. Invented for practice.,planned,
-biology,u10-3,,case,E152 three claims against a falling seabird survey,Withhold for exit. Invented for practice.,planned,
-biology,u10-3,,case,E153 six saved deaths against three reported,Withhold for exit. Invented for practice.,planned,
-biology,u10-4,,routine,"repair cards: one letter, one box with a group and one box alone",review of science-grade-8 u02-4 day 46,planned,
-biology,u10-4,,term,"ecosystem service: pollination, soil and water benefits people get from ecosystems",review of science-grade-7 u05-5 day 121,planned,no
-biology,u10-4,,routine,distinguish how many kinds from how many organisms,"review of biology u05-2, planned only. Supply a complete census.",planned,
-biology,u10-4,,routine,apply a hard limit before comparing eligible proposals,"review of biology u09-1, planned only. State the priorities in the packet.",planned,
-biology,u10-4,,term,reliability,"review of biology u09-1, planned only. Supply the two delivery records.",planned,no
-biology,u10-4,,text,"transfer bay rules, encounter report and changed budget",Day 154. Sealed packet invented for practice.,planned,
-biology,u10-4,,case,item 1 diving bird recruitment and two loss terms with no-gear control,Day 154 only. Invented for practice.,planned,
-biology,u10-4,,case,"item 2 growth switch, 600 residents and refrigerated transport",Day 154 only. Invented for practice.,planned,
-biology,u10-4,,case,item 3 corridor choice under 11 credits and low-stock retest,Day 154 only. Invented for practice.,planned,
-biology,u10-4,,routine,independent private transfer files and first scoring of three revised entries,Day 154. Separate earlier points from transfer.,planned,
-biology,u10-4,,case,"inlet shellfish, nursery route and buyer orders",Day 155. Invented for practice.,planned,
-biology,u10-4,,model,alternate renewal rules for a fresh shellfish supply,Day 155. Recheck one corrected relation.,planned,
-biology,u10-4,,case,E155 a focal gain of 15 fish and a net loss of two native species,Withhold for response exit. Invented for practice.,planned,
+biology,u10-3,149,term,food web: linked feeding routes from food to eater,review of science-grade-7 u03-4 day 58,written,no
+biology,u10-3,149,term,prey: an animal hunted for food by a predator,review of science-grade-7 u05-4 day 115,written,no
+biology,u10-3,150,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21,written,no
+biology,u10-3,151,term,constraint: a limit that the design must stay within,review of science-grade-7 u05-2 day 107,written,no
+biology,u10-3,151,term,criterion: a way to check the need is met,review of science-grade-6 u02-1 day 18,written,no
+biology,u10-3,152,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,written,
+biology,u10-3,149,model,distinguish a feeding path from an environmental input,"review of biology u04-1, planned only. Draw the diet link.; review of biology u04-1 day 47",written,
+biology,u10-3,149,model,return from stable soil to root growth,"review of biology u09-2, planned only. Give the marsh mechanism.; review of biology u09-2 day 130",written,
+biology,u10-3,150,routine,repeat a clearance test when conditions change,"review of biology u09-3, planned only. Give the new route.; review of biology u09-3 day 135",written,
+biology,u10-3,151,routine,screen a trial against a fixed minimum,"review of biology u09-2, planned only. Supply the pump record.; review of biology u09-2 day 132",written,
+biology,u10-3,152,routine,select records that address a particular question,"review of biology u09-3, planned only. Provide a travel log.; review of biology u09-3 day 136",written,
+biology,u10-3,152,term,counterclaim,"review of biology u09-3, planned only. Rebuild from class data.; review of biology u09-3 day 137",written,no
+biology,u10-3,153,model,trace a failure through a changed design and a retest,"review of biology u09-3, planned only. Use a new intake record.; review of biology u09-3 day 133",written,
+biology,u10-3,149,term,species persistence,Day 149. Species still present at the end.,written,yes
+biology,u10-3,149,term,compliance,Day 149. Following a rule.,written,yes
+biology,u10-3,149,term,copepods,Day 149. Diet link from the unit feeding record.,written,yes
+biology,u10-3,149,text,North Atlantic right whale feeding account,"Day 149. Unit field 10, source to check.; Use the checked feeding account on the Dock table.",written,
+biology,u10-3,149,case,marsh roots and changing catch per trip on a fixed 28-trip schedule,Day 149. Invented for practice.,written,
+biology,u10-3,149,model,"separate feeding and overlap paths linking fleet effort, pay and whale survival",Day 149. No cod predation by whales.,written,
+biology,u10-3,149,investigation,test trip timing at fixed catch against overtime and whale exposure,Day 149. Trace interactions across systems.,written,
+biology,u10-3,149,routine,preserve a prediction before running each package,Days 149 to 152. Compare the result to that prediction.,written,
+biology,u10-3,150,case,"route clearance, coastal housing for 500 or 800 and an electric auction",Day 150. Invented for practice.,written,
+biology,u10-3,150,model,development plans with identical catch efficiency and five species limits,"Day 150. Track annual unmet demand, cod stock and species retained.",written,
+biology,u10-3,150,investigation,compare booking limits and retrieval schedules with the same auction baseline,Day 150. Include power dependence and an unintended effect.,written,
+biology,u10-3,151,case,pump shortfall and a fleet expanding from 17 to 26 boats,Day 151. Invented for practice.,written,
+biology,u10-3,151,investigation,cross original and improved packages with two fleet sizes,Day 151. Preserve four runs and the improvement rationale.,written,
+biology,u10-3,152,case,travel time log and seasonal order surge,Day 152. Invented for practice.,written,
+biology,u10-3,152,routine,write a qualified argument weighing a counterclaim against field and model evidence,Day 152. Separate observed from computed values.,written,
+biology,u10-3,153,case,flow log for a worn intake screen,Day 153. Invented for practice.,written,
+biology,u10-3,153,model,"consensus on coupled assumptions, editable rules and conditional consequences",Day 153. Close before independent transfer.,written,
+biology,u10-3,153,routine,reconcile personal versions and retest after written advice,Day 153. Keep existing records only.,written,
+biology,u10-3,149,case,E149 closure displacing gear into seabird habitat,Withhold for exit. Invented for practice.,written,
+biology,u10-3,150,case,E150 town growth and cheaper gear,Withhold for exit. Invented for practice.,written,
+biology,u10-3,151,case,E151 protection delayed by a season of zero compliance,Withhold for exit. Invented for practice.,written,
+biology,u10-3,152,case,E152 three claims against a falling seabird survey,Withhold for exit. Invented for practice.,written,
+biology,u10-3,153,case,E153 six saved deaths against three reported,Withhold for exit. Invented for practice.,written,
+biology,u10-4,155,routine,"repair cards: one letter, one box with a group and one box alone",review of science-grade-8 u02-4 day 46,written,
+biology,u10-4,154,term,"ecosystem service: pollination, soil and water benefits people get from ecosystems",review of science-grade-7 u05-5 day 121,written,no
+biology,u10-4,155,routine,distinguish how many kinds from how many organisms,"review of biology u05-2, planned only. Supply a complete census.; review of biology u05-2 day 63",written,
+biology,u10-4,154,routine,apply a hard limit before comparing eligible proposals,"review of biology u09-1, planned only. State the priorities in the packet.; review of biology u09-1 day 126",written,
+biology,u10-4,154,term,reliability,"review of biology u09-1, planned only. Supply the two delivery records.; review of biology u09-1 day 125",written,no
+biology,u10-4,154,text,"transfer bay rules, encounter report and changed budget",Day 154. Sealed packet invented for practice.,written,
+biology,u10-4,154,case,item 1 diving bird recruitment and two loss terms with no-gear control,Day 154 only. Invented for practice.,written,
+biology,u10-4,154,case,"item 2 growth switch, 600 residents and refrigerated transport",Day 154 only. Invented for practice.,written,
+biology,u10-4,154,case,item 3 corridor choice under 11 credits and low-stock retest,Day 154 only. Invented for practice.,written,
+biology,u10-4,154,routine,independent private transfer files and first scoring of three revised entries,Day 154. Separate earlier points from transfer.,written,
+biology,u10-4,155,case,"inlet shellfish, nursery route and buyer orders",Day 155. Invented for practice.,written,
+biology,u10-4,155,model,alternate renewal rules for a fresh shellfish supply,Day 155. Recheck one corrected relation.,written,
+biology,u10-4,155,case,E155 a focal gain of 15 fish and a net loss of two native species,Withhold for response exit. Invented for practice.,written,
 biology,u01-1,3,model,system pathways for material and information,Water and nutrients travel in blood. Nerves carry signals.,written,
 biology,u01-2,6,routine,six parallel washing stations after observations,review of science-grade-5 u01-2 day 6,written,
 biology,u01-2,7,investigation,seated comparison and matched field repeats,Compare within each condition.,written,
@@ -1841,3 +1841,16 @@ biology,u10-2,147,model,replace a pooled whale loss with strike and rope terms,r
 biology,u10-2,148,text,gear mechanism and retrieval interval,review of biology u10-2 day 146,written,
 biology,u10-2,148,text,"right whale record with known causes, injuries and unknowns",review of biology u10-1 day 141,written,
 biology,u10-2,147,routine,compare possible outcomes by checking the ends of each interval,Day 147. Compare delivery times before screening survival predictions.,written,
+biology,u10-3,149,investigation,vary catch per trip with trip timing and overlap fixed,Save both dock runs and compare to predictions.,written,
+biology,u10-3,149,text,gear mechanism and retrieval interval,review of biology u10-2 day 146,written,
+biology,u10-3,149,model,"coupled fish renewal, fleet effort, human supply and whale exposure diagram",review of biology u10-1 day 141,written,
+biology,u10-3,150,model,"linked resource rows with demand, permit and availability",review of biology u10-1 day 143,written,
+biology,u10-3,150,term,baseline: a starting record for comparison,review of biology u10-2 day 147,written,no
+biology,u10-3,151,model,"two linked stock updates with conditional renewal, three harvest limits and a zero floor",Independent Build grid. Invented for practice.,written,
+biology,u10-3,151,routine,test an approach rating against a criterion using a matching measure and units,review of biology u09-2 day 132,written,
+biology,u10-3,152,routine,match a measured outcome to a new question,review of biology u09-3 day 136,written,
+biology,u10-3,152,investigation,test both auction policies during a surge and compare to a separate survey,Track the binding limits at 48 metric tons. Invented for practice.,written,
+biology,u10-3,153,routine,"retain original assumption, supported change, test and uncertainty",review of biology u10-1 day 144,written,
+biology,u10-4,155,term,species richness,review of biology u05-2 day 63,written,no
+biology,u10-4,155,term,abundance,review of biology u05-2 day 63,written,no
+biology,u10-4,155,case,complete repeated-name census and repair contrasts,Invented for practice. Use one route before the inlet trial.,written,
