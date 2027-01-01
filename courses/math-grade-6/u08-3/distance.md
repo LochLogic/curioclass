@@ -17,7 +17,7 @@ Distance strips in centimeters    _____    _____    _____
 
 Location ______    Average distance ______
 
-Find the first two distances and fit the third strip. Show equal sharing on scrap. Explain how you chose your divisor using the middle dot.
+Find the mean, then the first two distances from it. Fit the third strip. Show equal sharing on scrap. Explain how you chose your divisor using the middle dot.
 
 ____________________________________________________
 
