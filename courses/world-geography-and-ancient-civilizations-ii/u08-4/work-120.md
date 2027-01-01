@@ -18,13 +18,19 @@ Action and date ______ independent observation or response and date ______
 
 Unknown ______ evidence still needed ______ revision ______
 
-Greene Student Council constitution, December 25, 2026. A draft may come from outside the council. A member introduces it and the council votes by majority.
+Greene Student Council constitution, 2022-2023. A draft may come from outside the council. A member introduces it and the council votes by majority.
 
-Curio Class procedure summary.
+Curio Class summary checked December 25, 2026.
 
 Backup for procedure only · made up. April 2, partners suggested desk signs in writing. After hearing concerns, students chose by ballot to test large labels. April 3, the class set out signs. Never use these events as your class results.
 
-If the record is lost, enter only a fresh observation with its date. Preserve earlier gaps.
+Lost both records? Use your notebook.
+
+Minutes 1-2. Describe today's observation, date and conditions.
+
+Minutes 3-4. Explain why two missing comparisons matter.
+
+Minute 5. Verify notes. Mark replacement rule or disagreement.
 
 Next step ______ reason ______ class decision ______ remaining objection ______
 
