@@ -41,7 +41,7 @@ Sumiteru Taniguchi recalled being thrown off his bicycle in Nagasaki in 1945. Wh
 Fictional workshop. Power fails and work stops. Trace another cost.
 
 Administering powers should consider peoples’ political aspirations. Explain a pressure for change.  
-*United Nations Charter, article 73(b), June 1945. Public domain, English summary.*
+*United Nations Charter, article 73(b). Public domain, English summary.*
 
 After the Soviet explosion Truman urged enforceable international atomic controls. How might these affect competition?  
 *US presidential statement, September 23, 1949. Public domain, English summary.*

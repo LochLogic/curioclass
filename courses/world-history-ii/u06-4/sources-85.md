@@ -8,12 +8,8 @@ credit: ours
 # A court’s authority
 
 **Authority | Nuremberg Charter, 1945, articles 7 and 8**  
-Holding high office did not free defendants from responsibility. Following orders did not automatically excuse an act, although judges could consider orders when deciding punishment. Underline who could decide. Jurisdiction means legal authority.  
+Holding high office did not free defendants from responsibility. Following orders did not excuse an act, although judges could consider orders when deciding punishment. Underline who could decide. Jurisdiction means legal authority.  
 *International Military Tribunal Charter, August 8. Public domain, English summary.*
-
-**Protection | Wartime medical care and civilian safety**  
-The agreements protect people who do not take part in fighting, including civilians, and wounded troops who can no longer fight. Who would need to act for a rule to protect someone?  
-*International Committee of the Red Cross, commentary on the 1949 treaties. Paraphrase only.*
 
 **Review board | fictional**  
 A sponsor pressures a reviewer to favor its witnesses. Elsewhere officials block a public inquiry into the board. Take one incident. Identify a threatened principle and explain how the pressure works.

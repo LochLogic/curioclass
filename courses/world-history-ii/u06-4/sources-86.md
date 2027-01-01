@@ -12,7 +12,7 @@ Britain and the US backed political choice and safety after Nazi defeat.
 *Public domain, English summary.*
 
 **Archive biography | Warsaw, 1942**  
-Jewish underground courier Vladka Meed sought hiding places.  
+Jewish underground courier Vladka Meed sought weapons and hiding places.  
 *US Holocaust Memorial Museum, undated. Copyright, paraphrase only.*
 
 **Meed’s interview | Warsaw, 1943**  
@@ -20,7 +20,7 @@ Meed recalled despair and hostility from some, not all, outside the burning ghet
 *US Holocaust Memorial Museum, English interview irn504647. Recording date unstated. Copyright, paraphrase only.*
 
 **Nuremberg Charter | articles 7 and 8, August 8, 1945**  
-High office did not remove responsibility. An order alone could not excuse conduct.  
+High office did not remove responsibility. An order could not excuse conduct.  
 *Public domain, English summary.*
 
-Use all three. Judge fulfillment through 1950, answer a counterclaim and distinguish later hopes.
+The three records are the Atlantic Charter, Meed and the Nuremberg Charter. Judge fulfillment through 1950, answer a counterclaim and distinguish later hopes.
