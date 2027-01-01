@@ -34,7 +34,7 @@ Visible features ____________   Possible causes ____________
  ========= ========                         \   ?
 ~~~
 
-Mark the pull. Extend the sinking plate and label the material above it.
+Use your dated notebook. (a) Draw an arrow on each marked region showing the electrical force you predict. Then draw two positive regions with their arrows. (b) Extend the sinking plate. Label the material above it and describe its usual physical state.
 
 ## Water pair
 
