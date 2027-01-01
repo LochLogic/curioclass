@@ -27,15 +27,15 @@ P Mediterranean BCE
 
 Dots=settlements Dashes=possible-route Squares=kingdoms Ring=influence. Natural Earth public-domain sketch. Curio Class 2026 originals (P/Q/T).
 
-Q Athens near Piraeus harbor. Corinth between gulfs. Sparta inland above Gythio harbor, Eurotas valley. Scarce land. Settlers met locals. Pottery traded for grain. Shared language, customs.
+Q Athens near Piraeus harbor. Corinth between gulfs. Inland Sparta, Eurotas valley above Gythio harbor. Scarce land. Settlers met locals. Pottery traded for grain. Shared language, religious festivals.
 
-<p style="break-before: page">R Aristotelian Constitution (late 4th BCE, public domain)</p>
+<p style="break-before: page">R Aristotelian Constitution (late 4th BCE, public-domain)</p>
 
-42 Districts check sons at 18 for freedom and two citizen parents. 43 Council rotation, assembly agenda.
+42 Districts check 18-year-olds: free sons, two citizen parents. 43 Council rotation, assembly agenda.
 
 21 Cleisthenes (≈508 BCE) reorganized districts, enlarged council. 7 Solon (≈594 BCE) posted laws.
 
-Blackwell paraphrase · 4th-century BCE citizen lawmakers alongside assembly decrees.
+Blackwell paraphrase · 4th-century BCE citizen lawmakers, assembly decrees.
 
 S Curio Class 2026 paraphrase
 
@@ -43,10 +43,10 @@ Group | Athens | Sparta | Standing
 ---|---|---|---
 Free women | Households, sales, priesthood | Spartiate landholding | Unequal property
 Citizen men | Farming, crafts, assembly | Military training | Citizens
-Foreign residents | Commerce | Unspecified | Noncitizens
-Enslaved people | Homes, workshops, mines | Helots forced to farm | Helot women enslaved
+Foreign residents | Trade (Lanni) | Unspecified | Noncitizens
+Enslaved people | Homes, workshops, mines | Helots: forced farming | Helot women enslaved
 
-Thucydides 7.27 (5th BCE) reports enslaved people fled Attica.
+Thucydides 7.27 (5th BCE) reports enslaved people escaped enslavers in occupied Attica.
 
 T (invented). Library members discuss, revise until unanimous. Town residents comment, elected councilors debate, majority decides.
 

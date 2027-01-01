@@ -16,9 +16,9 @@ Some wealthy households valued women staying home. Women also held public religi
 
 Demosthenic defense, Against Eubulides 31–35, fourth century BCE. M. Cartwright, 2016, social history. Curio Class 2026 paraphrase for comparing roles.
 
-Citizen farmers grew crops. Potters made vessels. Foreign residents traded. Athenian enslavers forced people to labor in households, workshops and silver mines.
+Citizen farmers grew crops. Potters made vessels. Some free foreign residents traded. Athenian enslavers forced people to labor in households, workshops and silver mines.
 
-Western Civilization authors, 2021, chapter 3, social history. Curio Class 2026 paraphrase for sorting work.
+Western Civilization authors, 2021, chapter 3, social history. A. Lanni, Law and Order in Ancient Athens, 2016, p. 7, on trade. Curio Class 2026 paraphrase for sorting work.
 
 Sort details under work, legal standing or unresolved question. Mark where two categories overlap.
 

@@ -16,7 +16,7 @@ Spartans enslaved helots and forced them to produce food for citizen households.
 
 Hodkinson and Hall, 2011, study helotage. M. Cartwright, 2013, describes Sparta. Curio Class 2026 paraphrase for examining labor.
 
-Some Spartiate women controlled substantial land. Assembly decisions belonged to male citizens. We have no account here from a helot woman.
+Some Spartiate women controlled substantial land. Assembly decisions belonged to male citizens.
 
 M. Cartwright on Sparta and women, 2013 and 2016, social history. Curio Class 2026 paraphrase for comparing status.
 

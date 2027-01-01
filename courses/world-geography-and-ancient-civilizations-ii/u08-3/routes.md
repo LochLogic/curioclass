@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 8.3
 version: draft, not yet taught
 credit: Curio Class
-teacher_note: Fold and mask other routes. Put only the assigned E100 question on the detachable reverse half. Stage sealed slips during revision.
+teacher_note: Fold and mask other routes. Put only the assigned E100 question on the detachable reverse half. Stage sealed lower halves by row during the three writing minutes of Groups round three. Open only at the exit signal.
 ---
 # One new try
 

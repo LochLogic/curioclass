@@ -1378,7 +1378,7 @@ s08-P120-3,Delivery shows the change lasted.,,,J,"Check against the evidence. Fo
 s08-P120-4,Adding chairs increases demand by itself.,,,x,Check against the evidence. More buyers wanting seats describes increased demand. More available seats increase supply.
 s08-P120-5,The blocked door caused the wind.,,,x,"Check against the evidence. Wind loosens the tile, allowing it to fall into the doorway and obstruct it."
 s08-P95-7,The play was performed.,,,J,Check against the evidence. Acceptance is dated. A performance still needs evidence.
-s08-P96-7,Teaching grants a vote.,,,D,Check against the evidence. Teaching outside challenges confinement. Her new work gives no assembly vote.
+s08-P96-7,Teaching grants a vote.,,,D,Check against the evidence. Teaching customers away from her own household challenges confinement. Her new work gives no assembly vote.
 s08-P97-7,Both women had equal freedom.,,,R,Check against the evidence. Her enslavement contradicts equal freedom with a free Spartiate landholder.
 s08-P98-6,The date cannot affect anyone.,,,H,Check against the evidence. Less time might increase pressure to rehearse. The singers might disagree.
 s08-P95-8,Making proves use.,,,J,Check against the evidence. Making is recorded. Use would take an observation or other evidence.
@@ -1402,14 +1402,15 @@ s08-P100-13,Listing guaranteed approval.,,,O,Check against the evidence. The age
 s08-P100-14,Written restrictions guarantee justice.,,,P,Check against the evidence. Writing leaves exclusions open to challenge. Renters still lose access under the change.
 s08-P100-15,The chief is exempt.,,,U,Check against the evidence. Rank gives no exemption. Filing supplies evidence of compliance.
 s08-P100-16,Commenters decided both times.,,,G,Check against the evidence. Trustees decide for members first. Members then decide directly.
-s08-P100-17,Every group always voted.,,,W,Check against the evidence. Voting differs from agreement. Both now count majority votes.
+s08-P100-17,Every group always voted.,,,W,"Check against the evidence. The team initially required agreement from everyone. Five of eight is a majority, so the team now uses the club’s majority rule without requiring unanimity."
 s08-P100-18,Delivery proves installation.,,,J,Check against the evidence. Receipt documents delivery. Inspection shows the requested change in use.
 s08-P100-19,Silence proves refusal.,,,T,Check against the evidence. Silence leaves it open. Rejection records refusal.
 s08-P100-20,The teacher’s preference settles both cases.,,,V,Check against the evidence. Unreadable bins support the vote for labels. Missing bins call for another remedy regardless of preference.
 s08-P100-21,All residents naturally praise games.,,,H,Check against the evidence. Profit may encourage praise. Loss may weaken it without determining the view.
 s08-P100-22,All women stayed indoors.,,,I,"Check against the evidence. Both examples challenge confinement, through trade and religion respectively."
-s08-P100-23,The speaker represents everyone.,,,Q,Check against the evidence. The speaker gives one view. Dissent defeats unanimity. Enslaved residents remain unheard.
-s08-P100-24,Both women gained property rights.,,,R,Check against the evidence. Control differs by status. More vines change neither the other woman’s freedom nor assembly rights.
+s08-P100-23,The speaker represents everyone.,,,Q,Check against the evidence. The speaker gives one view. Dissent defeats unanimity. Identify one perspective absent from both accounts and explain the omission. Accept any supported example.
+s08-P100-24,Both women gained property rights.,,,R,Check against the evidence. Control differs by status. The Spartiate woman controls twice as much land. She remains free and the helot woman remains enslaved. Neither gains an assembly vote.
 s08-P100-25,Both freely chose the work.,,,S,Check against the evidence. Threats rule out free refusal. The hired worker has a choice.
 s08-P100-26,Debate gives everyone a vote.,,,M,Check against the evidence. District membership restricts voting. Wider debate alone does not extend votes.
 s08-P100-27,One opinion proves agreement.,,,Q,Check against the evidence. One opinion cannot establish agreement. Dissent contradicts it. Nonattenders remain unheard. Accept another omitted voice.
+s08-P97-11,Tending the flock proves willingness.,,,S,Check against the evidence. Punishment for stopping prevents free refusal. Tending the flock shows compliance but cannot establish willingness.
