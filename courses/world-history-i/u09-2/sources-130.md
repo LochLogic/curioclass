@@ -9,13 +9,19 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 
 Invented observatories opened in 1260 and 1290. Align their dates.
 
-**Second try if cued.** D Give two causes for a smudge. K Count parts in a larger blur if possible. N Continue from a failed repeat.
+**Second try only on cue.**
 
-**Maragha.** Like Ptolemy, Tusi put Earth at the center. His 1261 work offered new calculations for lunar and planetary motion. Mercury still puzzled him. (Encyclopaedia Iranica)
+**D** Give two causes for a smudge.
+
+**K** A blot grows larger but stays fuzzy. Can you count its parts?
+
+**N** A repeat fails. Draw your next step.
+
+**Maragha.** Like Ptolemy, Tusi put Earth at the center. His 1261 work offered new calculations for lunar and planetary motion. Mercury still puzzled him. (Encyclopaedia Iranica and Küçük, PDF p. 73)
 
 **China.** For calendar reform begun in 1276, Guo Shoujing designed shadow instruments and set up 26 stations across latitudes outside the capital. (Heritage of Astronomy)
 
-Mark continuity and change at Maragha on your timeline. What could the stations help compare?
+Mark continuity and change. What could the stations help compare?
 
 **Phase record.** Galileo saw Venus crescent and half lit. Turn white toward the Sun. From Venus draw lines to Earth and Sun. Compare their angle with a paper corner. Equal means half lit, narrower more, wider less. Guides without scale.
 
@@ -35,4 +41,12 @@ ____________________________________________
 
 ____________________________________________
 
-**Partners.** In Tusi’s lunar work two circles turn in opposite directions. A point travels along a diameter from top through center to bottom and back (Encyclopaedia Iranica). Compare the motions.
+**Partners.** Tusi’s Moon model, after Encyclopaedia Iranica. Read left to right. Trace the large dot’s path on one view. Compare it with the two turns.
+
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five views. The small wheel’s center goes from right through bottom to left. Its marked rim turns the other way. Relative to the large center, the dot is 36 right, 25 right, centered, 25 left, 36 left, each at center height." viewBox="0 0 490 86" width="100%" style="max-width:490px">
+<g transform="translate(49 43)" stroke="#18344b" fill="none" stroke-width="1.8"><circle r="36"/><circle cx="18" cy="0" r="18" fill="#e3eef6"/><path d="M0 0L18 0" stroke-dasharray="3 2"/><path d="M18 0L36 0"/><circle cx="18" cy="0" r="1.7" fill="#18344b"/><circle cx="36" cy="0" r="4" fill="#18344b"/></g>
+<g transform="translate(147 43)" stroke="#18344b" fill="none" stroke-width="1.8"><circle r="36"/><circle cx="12.73" cy="12.73" r="18" fill="#e3eef6"/><path d="M0 0L12.73 12.73" stroke-dasharray="3 2"/><path d="M12.73 12.73L25.46 0"/><circle cx="12.73" cy="12.73" r="1.7" fill="#18344b"/><circle cx="25.46" cy="0" r="4" fill="#18344b"/></g>
+<g transform="translate(245 43)" stroke="#18344b" fill="none" stroke-width="1.8"><circle r="36"/><circle cx="0" cy="18" r="18" fill="#e3eef6"/><path d="M0 0L0 18" stroke-dasharray="3 2"/><path d="M0 18L0 0"/><circle cx="0" cy="18" r="1.7" fill="#18344b"/><circle cx="0" cy="0" r="4" fill="#18344b"/></g>
+<g transform="translate(343 43)" stroke="#18344b" fill="none" stroke-width="1.8"><circle r="36"/><circle cx="-12.73" cy="12.73" r="18" fill="#e3eef6"/><path d="M0 0L-12.73 12.73" stroke-dasharray="3 2"/><path d="M-12.73 12.73L-25.46 0"/><circle cx="-12.73" cy="12.73" r="1.7" fill="#18344b"/><circle cx="-25.46" cy="0" r="4" fill="#18344b"/></g>
+<g transform="translate(441 43)" stroke="#18344b" fill="none" stroke-width="1.8"><circle r="36"/><circle cx="-18" cy="0" r="18" fill="#e3eef6"/><path d="M0 0L-18 0" stroke-dasharray="3 2"/><path d="M-18 0L-36 0"/><circle cx="-18" cy="0" r="1.7" fill="#18344b"/><circle cx="-36" cy="0" r="4" fill="#18344b"/></g>
+</svg>

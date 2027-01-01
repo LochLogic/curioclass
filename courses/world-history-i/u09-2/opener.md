@@ -17,35 +17,36 @@ Keep this explanation for yourself until students finish their predictions. The 
 
 ## Together on both schedules
 
-Use this clock in place of six full hearings. Introduce and mark in 30 seconds, with an extra minute first for tracing on 130 or reading on 131. While students label and explain their marks, scan two marks per student in three minutes. Check the visible detail and its label, two light positions, the two ends of the observation bracket or both headings. Cue corrections for 15 seconds. In one minute recheck up to ten pages or, after a class reset, one decisive mark per student at two seconds each.
+Replace six full hearings. Introduce and mark in 30 seconds, with an extra minute first for tracing on 130 or reading on 131. While students label and explain their marks, scan two marks per student in three minutes. Check the visible detail and its label, two light positions, the two ends of the observation bracket or both headings. Cue corrections for 15 seconds. Recheck at three seconds per mark before releasing pairs.
 
-Only after the recheck, have all pairs take simultaneous turns, one minute each way. Hear three speakers per minute for 15 seconds each, using five seconds each to record and switch. Rotate six names daily. Close in 15 seconds. On day 134 sample six pairs for one minute each instead.
+For up to ten misses recheck both marks in 60 seconds. Give each partner 60 seconds. After a class reset instead, recheck one decisive mark on every page in 90 seconds. Give each partner 45 seconds. All pairs speak simultaneously. Sample three speakers per turn, hearing each for 15 seconds on long turns or ten on short ones, plus five to record and switch. Rotate six names daily. Close in 15 seconds. On 134 sample six pairs for one minute each instead.
 
 ## One repair per student
 
 Return feedback privately. Combine nearly and not yet. Above a third, guide everyone. Otherwise guide that group while others work through the same paper independently. Replace missing papers and allow full supervised time before feedback.
 
-Use five warm-up minutes and the first five teaching minutes. During Teach spend two minutes modeling, one on individual marks, 90 seconds checking one highlighted feature per page while students explain in notes and 30 seconds checking answers together. Give one letter per student and written cues for other misses. For a repeat miss, replace the opening draft in On your own with the second try below. Allow 30 seconds to mark independently and 90 seconds to check the indicated feature while students continue their work.
+Use five warm-up minutes and the first five teaching minutes. During Teach spend two minutes modeling, one on individual marks, 90 seconds checking one highlighted feature per page while students explain in notes and 30 seconds checking answers together. Assign one letter and give written cues for other misses. Keep retry rows covered through the common task. Uncover only the assigned case on cue. Only for another miss, substitute the second case below for the first draft in On your own on the day shown. Point to J on the student page or give F once to the group. Allow 30 seconds for one independent mark and 90 to scan it while students finish explaining and resume work. For the inlet check the changed action, then have writers verify the dated credit.
 
 | Day | First try | Second try and what to check |
 |---|---|---|
-| 130 D | Can both line counts fit a larger blur? | Sketch a smudge. Mark two possible causes. Check for a rival. |
-| 130 K | Does enlargement separate the lines? | Enlarge a blot with no edges inside. Check that the count stays unknown. These lenses could not resolve most individual viruses. |
+| 129 J | Trace the clerk’s claim to its source. | Invented ledger. Sales rose. Only merchants signed. Whose consent remains unknown? Check for growers. |
+| 130 D | Can both line counts fit a larger blur? | Check for a second possible cause of the smudge. |
+| 130 K | Does enlargement separate the lines? | Check that the enlarged blot still leaves the count unknown. These lenses could not resolve most individual viruses. |
 | 130 N | Change the starting point of an investigation. | Start a new path from a failed repeat. Check the first arrow leads to another question or test. |
-| 131 D | The same spot recurs through the same glass. Mark both possible causes. | A streak appears in one view. Check for both lens and object explanations. |
-| 131 O | Mark what receipt leaves open. | A book appears on a shelf. Check that access leaves use uncertain. |
-| 131 P | Compare invented plans. Both put Earth at the center. One uses a single circle for the Moon, the other combines two. Mark kept and changed. | Try a revised Mars calculation with Earth fixed. Check that a new calculation can retain the center. |
-| 131 E | Credit an earlier contributor to the calendar project begun in 1276. | Use the invented workshop entry. Check for 1624 and how the assistant’s lens grinding helped the observer. |
-| 132 D | Try an eastward arrow at both starts. | Draw a westward heading twice. Check for distinct possible positions. |
-| 132 E | Credit the earlier observer in the dated plan. A headwind now opposes departure. Revise the plan. | A 1643 route uses the 1638 notes. Check for Lin and the earlier date. |
-| 133 F | A heading gives direction. Draw it at two longitudes. | Check that the positions differ despite matching headings. |
+| 131 D | The same spot recurs through the same glass. Mark both possible causes. | A streak appears in one view. Check for a second plausible cause, such as a lens scratch or a stripe on the object. |
+| 131 O | After the signed entry, check that the 1627 loan shows access but leaves use open. | The shelf list locates another book. Check that it establishes neither personal access nor use. |
+| 131 P | Compare Moon plans for center and method before explaining Maragha. | Compare Mars rules. Check for Earth in both and a switch from adding to subtracting. |
+| 131 E | Ask who helped the 1276 project and how before recalling Guo. | Use the invented workshop entry. Check for 1624 and how the assistant’s lens grinding helped the observer. |
+| 132 D | Check for east from both starts and uncertainty. | Check for west from both starts with position still open. |
+| 132 E | Check credit for Lin’s 1638 winds and a changed 1642 departure under a headwind. | Check that Sora’s 1635 depth report explains the 1643 choice and the new sandbar prompts a safe change. |
+| 133 F | Compare matching headings at both ports. | On the spare grid mark 40° N at 30° E and 32° E. Draw east from each. What can’t the heading settle? Check for both starts and unknown longitude. |
 
 ## Release order in class and at home
 
-- **129, From a view to a question.** In class or at home, read the invented leaf example aloud during the microscope explanation in Teach. Keep the other notes covered. Leave the paths out for Partners. Collect folders with the sentence and completed slip in the last exit minute only.
+- **129, From a view to a question.** In class or at home, read the invented leaf example aloud during the microscope explanation in Teach. Keep the other notes covered. Leave the paths out for Partners. Collect folders with sentence and slip only in the last exit minute. Before day 130 allow 18 minutes for 30 sets. Read three checks and a qualification in 20 seconds. Use five more for the sentence and ten to record, cue and sort.
 - **130, Predictions on paper.** Read the accounts without interpreting them. Keep the timeline comparison even without Partners. In Together ask where light comes from above right. Use a paper corner at Venus. Hold the broad view and verdict until the exit. Check the mathematical comparison after responses. For marking, the top of either Sun-centered loop gives a broad view. A right angle occurs slightly to its left. Accept other points that pass the angle test.
 - **131, Two investigations.** Allow 30 seconds for folders, 45 to date both events, 90 to scan boxed dates while writers consider firsthand knowledge and 15 to compare both dates. Use two minutes for the notebook routes, two for evidence and gaps and one for two spot readings. Signal a check for a record on each route and a gap in each. Only now read, “The observer signed for the notebook.” Ask what this shows and what remains uncertain. At home give this entry after the first response.
 
-In the four Galileo minutes use two for the crescent and two for this invented example. Against fixed stars, a planet passes marks 2, 6, 10. A speck passes 1, 7, 9. A star stays at 6. Trace how the speck stays close but switches sides. That supports an orbiting companion. One alignment would not. Leave the Sun’s location for students. In the final five independent minutes allow 45 seconds for marks, three minutes to inspect both per student, 45 seconds for corrections and 30 to finish writing. Keep Two research records inside the exit slip.
+In the four Galileo minutes use two for the spyglass and crescent and two for this invented example. Against fixed stars, a planet passes marks 2, 6, 10. A speck passes 1, 7, 9. A star stays at 6. Trace how the speck stays close but switches sides. That supports an orbiting companion. One alignment would not. Leave the Sun’s location for students. In the final five independent minutes allow 45 seconds for marks, three minutes to inspect both per student, 15 seconds to cue corrections and 30 to recheck one corrected endpoint on up to ten pages (sample ten after a class reset). In the last 30 seconds students check the other endpoint and finish the comparison. Keep Two research records inside the exit slip.
 
 - **132, One problem at a time and Crossing grid.** Ask how the pilot’s information changes the deep ship’s approach while scanning arrows. Give seasonal winds as an example only after answers.

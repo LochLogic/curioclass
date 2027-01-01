@@ -9,9 +9,17 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 
 **Invented coast**   A ×     B ×   A lookout drew only ↑ for a northbound ship. Which starts fit? What can’t the sketch settle?
 
-On cue, try your letter in your notebook. D Test a new heading at both starts. E Credit the observer on the dated plan and respond to the new report.
+**On cue, use your notebook.**
 
-**Second try if cued.** D Show two possible positions for a westbound ship. E Credit the source on a 1643 route using the same notes.
+**D** Draw east from both starts. What remains uncertain?
+
+**E** A headwind opposes departure. Credit the wind record in the dated plan and revise your decision.
+
+**Second try only on cue.**
+
+**D** Draw west from both starts. What remains uncertain?
+
+**E** Invented. Sora recorded deep water at the east inlet in 1635. In 1643 a ship plans to enter there. Credit the observation that could explain the choice. A new sandbar blocks entry. What should change?
 
 Sketch a strait on Crossing grid. Mark a crossing.
 
