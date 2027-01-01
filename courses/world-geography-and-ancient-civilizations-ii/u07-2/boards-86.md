@@ -45,7 +45,7 @@ After transfer • creek
 Letter | Changed clue | Check after writing
 ---|---|---
 a | [[s07-P86-78]] | East.
-b | [[s07-P86-79]] | 8° N, 22° E.
+b | [[s07-P86-79]] | 8° N, 22° W.
 c | [[s07-P86-80]] | Mora country, El capital, Ib other town.
 d | [[s07-P86-81]] | A hill by a well.
 e | [[s07-P86-82]] | Green Sea via Moss Cove.
