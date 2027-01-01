@@ -14,7 +14,6 @@ Invented for practice. Paid for by Trail Circle. Vote yes to keep the recreation
 |Plan|Period|Rounded dollars|
 |---|---|---|
 |Operating|FY26|4.8 billion|
-|Capital|FY26 to FY30|4.5 billion|
 
 **Mayor’s letter, June 9, 2025.** Amended FY26 budget approved.
 
