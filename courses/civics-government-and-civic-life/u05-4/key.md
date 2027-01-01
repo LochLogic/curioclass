@@ -37,13 +37,13 @@ s05-E3. The journal is private, volunteer coaching civic and the hearing politic
 
 s05-E4. Voters choose senators, trial jurors weigh evidence, taxpayers support services, military members defend under lawful authority, petitioners request action, protesters express demands and officials exercise granted powers. Taxes, petitions and peaceful protest can involve non-citizens. Some permanent residents can enlist. Voting and enlistment are voluntary.
 
-s05-E5. Liberty means freedom of choice, including speaking. Common good means shared benefit, as with safe water. Justice means fair treatment or remedy, as in fee review. Equality means equal standing. Due process means fair government procedures before deprivation. Popular sovereignty means authority comes from the people.
+s05-E5. Liberty means freedom of choice, including speaking. Common good means shared benefit, as with safe water. Justice means fair treatment or remedy, as in fee review. Equality means equal standing. Due process requires fair legal procedures when government deprives someone of life, liberty or property. The procedures and their timing depend on the circumstances. Popular sovereignty means authority comes from the people.
 
 s05-E6. Amplification freedom strains public authority over noise. Late expression can cost neighbors rest. Majority demand for exclusive slots threatens minority access. Rotate slots to protect both groups and base sound limits on documented disturbance to preserve expression and rest, subject to legal review.
 
 s05-E7. The council needs interests to identify costs, perspectives to uncover overlooked uses, honest listening to test evidence and equal voice to avoid exclusion. The association needs interests to set priorities, perspectives to see competing needs, honest listening to check claims and equal voice to include smaller groups. It can petition while the council sets policy.
 
-s05-E8. Truman invokes presidential authority as Commander in Chief over the services. July 26, 1948 follows his February proposals. The call for rapid implementation addresses military officials. The declaration also announces policy to the public. Committee recommendations could guide officials in changing military practices to give everyone equal treatment and opportunity. L admits error and opens a hearing, but the hearing gives no later allocations to compare. S withholds scrutiny despite the promise, so access is unverified and the audit gives no reason for withholding. N publicly commits to equality and creates an advisory committee, but a directive without day-one records cannot establish immediate compliance.
+s05-E8. Truman invokes presidential authority as Commander in Chief over the services. July 26, 1948 follows his February proposals. The call for rapid implementation addresses military officials. The declaration also announces policy to the public. Committee recommendations could guide officials in changing military practices to give everyone equal treatment and opportunity. L admits error and opens a hearing. Publishing the waiting list lets every resident check the same order, which supports fair treatment, but no later allocations show equal results. S withholds scrutiny despite the promise, so access is unverified and the audit gives no reason for withholding. N publicly commits to equality and creates an advisory committee, but a directive without day-one records cannot establish immediate compliance.
 
 s05-E9. Residents can improve decisions and hold the member accountable. Submit unmet requests to document demand and seek reasons for the allocation. This cannot guarantee a vote.
 
@@ -53,7 +53,7 @@ s05-E11. A delegate follows constituents toward exclusive use. A trustee weighs 
 
 s05-P76-1. The owner owes the tax because tenants occupy the rental. Without US citizenship the owner cannot vote federally.
 
-s05-P76-2. The volunteer serves and can influence hours by advocating. Officials still decide.
+s05-P76-2. Translating helps patients communicate. Asking officials for evening hours is political advocacy. Both seek better access to care. The volunteer can influence the proposal, but city officials decide the hours. Accept other supported links.
 
 s05-P76-3. Yes. Oak met the permit rule and Pine did not, so both decisions follow the same rule.
 
@@ -85,7 +85,7 @@ s05-P76-10. The gardener organizes instruction. Volunteers teach. Residents gain
 
 s05-P76-14. Use the June oath. The pass shows knowledge and approval still preceded the required oath.
 
-s05-P76-15. No. Speech protection extends to this resident despite the federal voting restriction.
+s05-P76-15. The First Amendment protects the resident’s peaceful criticism of Congress. The resident cannot vote in the federal election because federal voting requires US citizenship.
 
 s05-P76-16. Yes. Samples can help the sponsor assess rock conditions despite opposition.
 
@@ -103,4 +103,4 @@ s05-P76-22. The summons triggers a legal duty to respond. A protest invitation l
 
 s05-P76-23. No. Disapproval alone shows neither a principle defended nor a concrete political risk.
 
-s05-P76-24. Night workers need visibility because dimmer lighting could affect their walk home.
+s05-P76-24. Night workers need visibility because dimmer lighting could affect their walk home. The town should compare brightness before choosing cheaper lights.
