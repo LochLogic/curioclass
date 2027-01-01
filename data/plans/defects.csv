@@ -3085,3 +3085,8 @@ date,course,artifact,layer,found_by,kind,summary,status,ref,made_at
 2027-01-01,math-grade-7,s03-E2b,items,answer-key,small,"No rounding place is named. Accept any correct rounding such as 177, 176.6 or 176.63.",open,docs/reviews/math-grade-7/key-read-u3-20270101-b.md,keys
 2027-01-01,math-grade-7,s03-E3a,items,answer-key,small,"Note says other even counts, a condition never asked. Accept any count of equal sectors, all used in the strip, and suitable estimates.",open,docs/reviews/math-grade-7/key-read-u3-20270101-b.md,keys
 2027-01-01,math-grade-7,s03-X44,items,answer-key,small,Accept another sound account of 32 pi that uses both dimensions.,open,docs/reviews/math-grade-7/key-read-u3-20270101-b.md,keys
+2027-01-01,math-grade-7,sC-E45i,items,answer-key,small,"The scoring note needs the radial height, which the question does not ask for. Accept half the circumference times the radius without a drawing.",open,docs/reviews/math-grade-7/key-read-uC-20270101-a.md,keys
+2027-01-01,math-grade-7,sC-P46-2,items,answer-key,small,The question asks for an equation and the note does not. Say to use an equation with the common rate.,open,docs/reviews/math-grade-7/key-read-uC-20270101-b.md,keys
+2027-01-01,math-grade-7,sC-P46-10,items,answer-key,small,The question asks for an equation and the note does not. Say to correct the last with an equation.,open,docs/reviews/math-grade-7/key-read-uC-20270101-b.md,keys
+2027-01-01,math-grade-7,sC-P46-4,items,answer-key,small,Exact answers are not asked for. Accept labeled decimals.,open,docs/reviews/math-grade-7/key-read-uC-20270101-b.md,keys
+2027-01-01,math-grade-7,sC-P46-13,items,answer-key,small,A new map can mean one the student makes up. Accept that too.,open,docs/reviews/math-grade-7/key-read-uC-20270101-b.md,keys
