@@ -109,12 +109,15 @@ from_day,to_day,what,where,minutes,error,note
 47,48,s04-X47,Groups,5,,Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five minutes of teaching before group work.
 48,49,s04-X48,Warm-up,5,,Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five station minutes in the waiting wave.
 49,50,s04-X49,Together,5,,Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five minutes of teaching before group work.
-50,51,s04-X50,Together,5,,Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five minutes of teaching before group work.
-51,53,s04-X51,Groups: return and repair,10,,Return privately at sorting. Apply the same assigned repair to both records.
+50,51,s04-X50,Together,5,,Return in Warm-up. Use five minutes each of Teach and Together. When folded return privately before day 52 outside the sitting. Retain day 51 if repair is needed.
+51,53,s04-X51,Groups: return and repair,10,,Return at sorting. Use the ten-minute J repair when it matches the first draft gap or no draft gap exists. Otherwise use the separate five-minute written slot instead. Omit both on the calendar without E51.
 52,53,reaction drafts s04-T1 s04-T2 s04-T3 s04-T4,Groups: return and sort,4,,Return both sheets with written feedback. Revise privately in Groups and Exit ticket before scoring.
 53,54,s04-P53-1 s04-P53-2 s04-P53-3 s04-P53-4,opening,0,,Read in place and give a written cue on day 53. File and return with reflection before the day 54 sitting.
-53,54,s04-X53,opening,0,,Return with scored folder privately before the sitting. Keep closed during checks.
+53,54,s04-X53,opening,0,,Use s04-P53-8 during the last minute of day 53 for a limit check and immediate second try for persistent K. Return privately with scored folder before the sitting. Keep closed during checks.
 45,46,s04-X45,On your own,2,,"After a repeated miss assign one fresh retry (F, H or I) instead of labeling samples in the first two minutes. Check the new mark during the visit."
 46,47,s04-X46,On your own,2,,After a repeated miss assign one fresh retry (E or G) instead of outlining the reverse calculation in the first two minutes. Check the new mark during the visit.
 47,48,s04-X47,On your own,2,,After a repeated miss assign one fresh retry (J) instead of setting up the new table in the first two minutes. Check the new mark during the visit.
 48,49,s04-X48,On your own,2,J,After a repeated miss replace two minutes of copying with the mass of 7 mol ammonia at 17 g/mol. Check the new mark and use all six posted rows directly.
+49,50,s04-X49,On your own,2,A,After a repeated miss replace two setup minutes with s04-P50-7. Scan for possible shift.
+50,51,s04-X50,On your own,2,,"After another miss replace two setup minutes with one of s04-P51-4 through s04-P51-6 for A, D or K. Check for possible drift, 65 g or a limited prediction respectively."
+51,53,s04-X51,Groups: return and repair,5,J,"Only when another draft gap takes priority. Replace five initial revision minutes with written J on Feedback strips, three to multiply and two to divide back. Finish drafts in the final eight minutes."

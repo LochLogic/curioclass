@@ -16,9 +16,9 @@ Use a clean grid. Label the source of the rows. Draw a horizontal trial axis and
 
 Compare the spread with the step _____________________
 
-Use the reverse for your closed and open drawings. Trace each carbon and show how gas movement and air displacement could affect the readings.
+Use the reverse for your closed and open drawings. Model three reaction sets. Trace every carbon before and after. Link one identified reading comparison to gas movement and air displacement. Include the other material inside the boundary.
 
-Where does the mass go, and how can chemists count atoms they cannot see?
+Where does the mass go, and how can chemists count atoms they cannot see? Show how mass leads to an atom count. State one limit.
 
 {tall}
 
