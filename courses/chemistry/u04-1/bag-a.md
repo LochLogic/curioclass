@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-Invented for practice. Paper only. The display step is 0.1 g. Predict before uncovering each row.
+Invented for practice. Paper only. The display step is 0.1 g. Uncover the first row. Predict the change before uncovering each later row.
 
 Separate, closed     28.7 g     Sketch ____________
 
