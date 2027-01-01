@@ -98,11 +98,11 @@ Counts: 7 FIRM, 3 SOFT. Day 42 has 4 FIRM and 1 SOFT. Day 43 has 1 FIRM and 2 SO
 
 Data fixes for the lead:
 
-- `materials.csv:39`, Add `43 44` to `used_days` for the room covers.
-- `materials.csv:156`, Include one personal opaque cover or its folded-paper substitute in the model-folder note.
-- `materials.csv:5`, Clarify that the retained set supplies six H marks but requires two supplemental N marks on day 44 if the paired route remains.
-- `items.csv`, Add practice rows for the missing planned oral questions and day 44's specific gas-mass repair. Use new IDs such as `s04-P42-5`, `s04-P42-6`, `s04-P44-5`, `s04-P44-6` and `s04-P44-7`, with corresponding responses and applicable `wrongs.csv` rows. Retain the existing exit IDs and stems.
-- `handbacks.csv:99,101-103`, No correction to the current return dates or first repair allocations. Add the retry routing identified in the section report.
+- `materials.csv:39` — Add `43 44` to `used_days` for the room covers.
+- `materials.csv:156` — Include one personal opaque cover or its folded-paper substitute in the model-folder note.
+- `materials.csv:5` — Clarify that the retained set supplies six H marks but requires two supplemental N marks on day 44 if the paired route remains.
+- `items.csv` — Add practice rows for the missing planned oral questions and day 44's specific gas-mass repair. Use new IDs such as `s04-P42-5`, `s04-P42-6`, `s04-P44-5`, `s04-P44-6` and `s04-P44-7`, with corresponding responses and applicable `wrongs.csv` rows. Retain the existing exit IDs and stems.
+- `handbacks.csv:99,101-103` — No correction to the current return dates or first repair allocations. Add the retry routing identified in the section report.
 
 For the layer above: none. The existing plans support the corrections without reducing the goals or changing the exit cases.
 
