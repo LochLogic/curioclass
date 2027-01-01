@@ -7,7 +7,7 @@ credit: ours
 ---
 # Where does the money go?
 
-Invented for practice. Hill Club gave $15 to the Field Campaign. Mark the giver and amount.
+Invented for practice. Hill Club gave $15 to the Field Campaign. Mark giver and amount.
 
 Supply fund $20. Paper $13. Paint $11.
 
@@ -15,7 +15,7 @@ Wage statement. Gross $640. Federal income tax withheld $61. Take-home $____. Em
 
 Model, invented for practice. State fund R receives income taxes and permit fees. R authorizes fish hatchery operations.
 
-**Together.** Boston City Council, May 4, 2026. Community Preservation Fund projects include playground improvements. Receipts include state funds and a 1% surcharge on property tax bills.
+**Together.** Boston City Council, May 4, 2026. Community Preservation Fund · playground improvements. Receipts · state funds and a 1% property tax surcharge. Label sources and recipient. Write a claim and a limit.
 
 **Match accounts.** Massachusetts School Building Authority (M), checked December 25, 2026. Boston operating fund (B), FY26.
 
@@ -34,7 +34,7 @@ Map clue · Olympia School District, 2026–27 budget FAQ. Voters approved a sep
 |State|___|___|___|
 |City|___|___|___|
 
-Use notebook rows for full answers.
+Use notebooks.
 
 ## Repair
 

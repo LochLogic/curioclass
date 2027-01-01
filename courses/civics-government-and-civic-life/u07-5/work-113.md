@@ -9,11 +9,11 @@ credit: ours
 
 Invented for practice. Money/unit up, quantity right. S supply, D demand, + social curve, o crossing.
 
-Turnout. Of 90 eligible voters, 54 voted. Mark the base.
+Turnout · 54 voted, 90 eligible. Mark the base.
 
-Compare street lighting with a reservable tennis court. Can another person use it too? Can users be excluded?
+Street lighting or reservable tennis court. Can others share use? Can anyone be excluded?
 
-Keep Record 11 closed. Cover smoke. Fold at dots. Trace left, then reveal right. Repeat for smoke.
+Close Record 11. Cover smoke. Fold at dots. Trace left, reveal right. Repeat.
 
 Vaccination · outside benefit
 
@@ -29,7 +29,7 @@ Vaccination · outside benefit
      0 | S     D               :    0 | S     D     +
          0  1  2  3  4  5  6   :        0  1  2  3  4  5  6
 
-Factory smoke · outside cost
+Factory smoke coats nearby yards. The factory pays only production bills.
 
      9 |                       :    9 |                +
      8 | D                     :    8 | D           +
@@ -45,7 +45,7 @@ Factory smoke · outside cost
 
 One more unit affects ___.
 
-Music lessons benefit outside listeners. Add a benefit curve two units above demand. Mark what stays fixed.
+Music benefits outside listeners. Add a curve two units above demand. [[s07-P113-4]]
 
     12 |
     11 |
@@ -66,10 +66,10 @@ Alone. A concert disturbs neighbors. [[s07-P113-6]]
 
 ## Repair
 
-Invented for practice. Wage statement · income tax withheld to account H.
+Invented for practice. Income tax withheld · H.
 
-Receipts · state fuel tax to L, city parking fee to T.
+Receipts · L state fuel tax, T city parking fee.
 
-Accounts · T pays for parking signs, H goes to the national treasury, L funds transit.
+Accounts · T parking signs, H national treasury, L transit.
 
 [[s07-P113-5]]

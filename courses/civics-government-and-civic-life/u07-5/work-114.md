@@ -17,14 +17,14 @@ Invented for practice. Paid for by Trail Circle. Vote yes to keep the recreation
 
 **Mayor’s letter, June 9, 2025.** Amended FY26 budget approved.
 
-**Boston adopted FY26 operating budget ($).** Property taxes support general operations.
+**Boston city · adopted FY26 general fund operating budget ($).** Property taxes contribute.
 
 |Line|FY24 actual|FY25 budget|FY26 budget|
 |---|---|---|---|
 |Public Health Commission|131,564,694|140,204,584|145,073,120|
 |Public Schools|1,445,846,054|1,568,263,664|1,580,061,477|
 
-Boston FY27 adopted · Public health $148,424,838. Property taxes contribute.
+Boston city · FY27 adopted general fund. Public Health Commission $148,424,838. Property taxes contribute.
 
 **Washington Legislature, April 1, 2026 amendment, §304.** State general fund for parks, dollars. FY26 $33,196,000. FY27 $32,905,000. Retail sales and use taxes contribute.
 

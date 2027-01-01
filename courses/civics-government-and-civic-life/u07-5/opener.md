@@ -11,6 +11,8 @@ Use only invented wages and public budget records. Never ask about family taxes,
 
 Say which situations are made up. Students may pass in discussion and write privately. Offer large print, neutral reading or a scribe. With one learner, take the partner turn. Keep spare copies.
 
+On days 112 and 114 with one projector, enlarge one column at a time. Everyone marks their own complete printed table. Clear the projection before the exit.
+
 Give the half slip after closing practice. Allow five supervised minutes for missing work before feedback. Sort thirty collected slips in ten minutes. Return privately with a cue in the next opening. Count nearly and not yet together. Above one third, lead the repair for all. Otherwise coach those who need it while others continue.
 
 ## Prepare the two class panels before copying

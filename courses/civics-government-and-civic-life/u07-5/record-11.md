@@ -9,7 +9,7 @@ credit: ours
 
 Invented for practice. Money/unit up, quantity right. S supply, D demand, + social curve, o crossing.
 
-Composting improves neighboring soil. Social benefit marked +.
+Compost improves neighboring soil. + social benefit.
 
     9 | 
     8 | +
@@ -23,7 +23,7 @@ Composting improves neighboring soil. Social benefit marked +.
     0 | S                 D
         0  1  2  3  4  5  6
 
-Freight noise disturbs others. Social cost marked +.
+Freight noise disturbs others. + social cost.
 
     9 | 
     8 |                   +
@@ -37,9 +37,10 @@ Freight noise disturbs others. Social cost marked +.
     0 | S                 D
         0  1  2  3  4  5  6
 
-Label private and efficient quantities. Explain both gaps and suggest a policy for each.
+Label private and efficient quantities. Explain gaps and propose policies in notebooks.
 
-|Market|Gap|Policy|
-|---|---|---|
-|Compost|___|___|
-|Freight|___|___|
+Original policy arrows · Compost ___ Freight ___
+
+|Folder # _____ |Matching code _____ (compost first)|
+|---|---|
+|A ↑↑   B ↓↑|C ↑↓   D ↓↓|
