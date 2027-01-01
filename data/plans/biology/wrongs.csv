@@ -1058,7 +1058,7 @@ s09-P140-16,The 98 points excuse the excess load.,,,E,Screen before ranking at b
 s10-X141,Graph catch alone to describe both systems.,,,E,"Link users, fish and birds with arrows. Use delivery and prey evidence without assuming a cause."
 s10-X142,Only the starting fish belong inside.,,,E,"Name the local system, year, annual demand with units and a justified exclusion."
 s10-X143,Restart from 60 to get 62 twice.,,,A,"Save linked calculations with both hand checks, including attached paper. Accept equivalent formulas. Carry an arithmetic slip once."
-s10-X144,A matching run would prove the rule works.,,,B,Give a plausible change tied to the discrepancy. A fit alone cannot establish cause.
+s10-X144,A matching run would prove the rule works.,,,B,Give a plausible change tied to the discrepancy. Flag an explicit claim that agreement proves the rule. Do not require a separate statement about proof.
 s10-X145,Catch alone settles both outcomes.,,,E,Relate unchanged demand and possible supply limits to a separate species risk. Accept qualified alternatives.
 s10-X145,More fish always means greater diversity.,,,D,Relate unchanged demand and possible supply limits to a separate species risk. Accept qualified alternatives.
 s10-X146,Rename losses to repair the rule.,,,F,Save a working update accounting for distinct losses and explain the change from the record.
@@ -1121,7 +1121,12 @@ s10-P148-3,Rename soaking as all gear losses without changing the calculation.,,
 s10-P142-6,West to East stays internal.,,,x,Reconcile both gaps and show how the crossing changes.
 s10-P143-4,Neither group matters because the stock is unchanged.,,,E,Include local buyers and justify the other exclusion.
 s10-P143-5,The final season starts again at 72.,,,A,Locate the changed reference and carry the revised close forward.
-s10-P144-6,The survey counts individual fish.,,,x,Identify the survey and distinguish mass from an individual count.
+s10-P144-6,The survey counts individual fish.,,,x,Identify the survey and use the mass units to explain why neither column counts individual fish.
 s10-P145-5,A matching run proves the rule works.,,,B,Reject proof from the fit and choose an independent test that distinguishes the explanations.
 s10-P145-6,Matching gains prove protection worked.,,,B,Reject proof from the match and give an independent comparison.
 s10-P145-7,Four animals in each means equal richness.,,,D,Compare distinct names at equal totals.
+s10-P142-7,East to West stays internal because both docks are in the inlet.,,,E,Trace the new boundary around West alone and identify where each shipment starts.
+s10-P142-8,The percentage still uses 50 after the removal.,,,x,Use the stock present when growth is calculated.
+s10-P142-9,The annual total is one metric ton per year.,,,x,Convert the monthly flow using twelve months per year.
+s10-P143-6,Ten spaces fill because another pair entered.,,,x,Compare the number seeking spaces with the fixed nine-space limit.
+s10-P144-7,Restart at 38.,,,A,Follow the preceding close to the next start.
