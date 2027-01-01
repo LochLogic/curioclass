@@ -30,7 +30,7 @@ Use just your cue. Work together before the arrow and alone after it. Check both
 - K. Replace “Indoor notices are for fools” → “Only clowns demand speeches.”
 - L. Replace “So paint the shed” → “So hire musicians” with a supported ending.
 
-**R.** Test “A longtime foreign resident could vote” (Ames 8) → “Growing up nearby qualified a boy” (Ames 4 and 7).
+**R.** Test each claim. Cite the voting rule. “Living by the hill gave an enslaved resident a vote” (Ames 8) → “A local citizen woman could vote on food because she needed it” (Ames 4 and 8).
 
 **S to V.** Start from “The speaker means quantities” → “Meles wants to leave.” Respond to Jo, “His fist suggests hunger” (46) → Lee, “His head shake rejects going on” (51).
 
