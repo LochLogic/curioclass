@@ -202,7 +202,7 @@ The December 30 sensitivity reads covered every section written by then. Section
 - **Done 2026-12-31, all "pass with fixes", fixes in:** World History I 9.1 and 9.2 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 3.6 (days 82 to 86), World Geography II 8.1 (days 87 to 91), US History I 8.1 (days 123 to 128). Days 129 to 132 of World History I were published before their sensitivity read, and the fixes followed in LochLogic/curioclass#2307.
 - **Done, "pass with fixes", fixes in:** World History II 5.4 (days 68 to 72).
 - **Done 2027-01-01, "pass with fixes", fixes in:** US History I 8.2 (days 129 to 132), Civics 7.1 (days 100 to 102).
-- **Done 2027-01-01, "pass with fixes", fixes in:** World Geography II 8.2 (days 92 to 94). World History II 6.2 (days 77 to 80), US History I day 108. **Read done, fixes waiting for the final read:** World Geography II 7.2 (days 85 and 86).
+- **Done 2027-01-01, "pass with fixes", fixes in:** World Geography II 8.2 (days 92 to 94). World History II 6.2 (days 77 to 80), US History I day 108. World Geography II 7.2 (days 85 and 86).
 - **Still to start:** World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
 
 Needs these reads leave for other sections:
@@ -252,7 +252,7 @@ Needs these reads leave for other sections:
 - **Key reads, with the unit:** s08-P92, s08-P92-7, s08-P92-11.
 - **Owed to day 95:** return s08-X94, day 94's practice and any late Case 93.
 - **Owed to day 120:** pick up Work 92, both records and the duplicate.
-- **With section 7.2:** handbacks.csv row 157 fails because day 86's page never says the slip of s07-X86v is returned. Settle it in that final read. Row 183 (day 100) waits for the day to be written.
+- handbacks.csv row 183 (day 100) waits for the day to be written. Row 157 was settled in the 7.2 read.
 - Tally add: World Geography II 8.2 had 6 serious faults in 3 days.
 
 ## US History I day 108 read
@@ -286,3 +286,5 @@ Needs these reads leave for other sections:
 - **Small:** the handbacks.csv row from day 33 to 34 says five minutes and the page uses one.
 - **Key reads, with unit 3:** s03-P35-4 (stem and key), s03-X36 (sheet), s03-P36-2 and s03-P36-4 (layout).
 - Tally add: math 7 3.1 had 4 serious faults in 4 days. Three were made by a Codex fix and one was never named.
+- **Key reads, never blind read:** s07-E1d, s07-E2f, s07-X86g, s07-X86i, s07-X86v.
+- Tally add: World Geography II 7.2 had 5 serious faults in 5 days (none on day 85 itself). Codex had named all five, though its last check passed the section.
