@@ -12,6 +12,8 @@ Say every printed word and add none. Practice a cut once, then record it or read
 
 A short stop is one second. A long stop is three, counted silently. Lean on words in **bold**.
 
+Use your own voice. Give nobody an accent to mark class, origin or foolishness, Doro, the man who calls out and Pike’s stranger included.
+
 ## Day 93 | Two Amounts
 
 | Paragraphs | How to read |
