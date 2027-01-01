@@ -7,11 +7,19 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Which protection?
 
-National Archives amendment texts, summaries.
+U.S. Constitution, section 1 of each amendment. National Archives, public domain. Brackets mark an omission.
 
-1868 | Fourteenth | Citizenship for people born or naturalized in the United States and subject to its jurisdiction. States must provide equal protection of the laws to persons.
+**Fourteenth Amendment, 1868**
 
-1870 | Fifteenth | Governments cannot deny citizens voting rights because of race, color or previous condition of servitude.
+> All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall [...] deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.
+
+*Naturalized* means made a citizen by law. *Jurisdiction* means legal authority. *Reside* means live. *Due process* means fair legal steps.
+
+**Fifteenth Amendment, 1870**
+
+> The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude.
+
+*Abridged* means reduced. *Previous condition of servitude* means having been enslaved.
 
 National Park Service, history of Black women’s organizing. Some campaigners supported immediate protection for Black men. Others demanded women’s inclusion at the same time. Stanton and Anthony also made racist arguments about Black men.
 

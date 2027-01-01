@@ -7,23 +7,27 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Who had power over whom?
 
-Content note. Forced sterilization permanently prevents someone from having children without consent. You may pause or use the public policy lines only. No personal example or defense of coercion is needed.
+**Content note.** Racism and reproductive coercion. You may pause and finish privately later. Choose Indiana law or Disability. Skip the other paragraph. No personal account or defense of coercion is required.
 
 National Archives, 1912 election history. Two Progressive reformers ran for president in different parties. Theodore Roosevelt ran for the Progressive Party. Democrat Woodrow Wilson called for prosecuting unfair business practices.
 
-Federal genetics history. Eugenics rested on false claims about inherited human worth. Its advocates sought to control reproduction. Disability history at the University of Washington documents state authorization of forced sterilization targeting people with disabilities.
+**Policy.** Federal genetics history. Eugenics rested on false claims about inherited human worth. Its advocates sought to control reproduction.
 
-Arizona State University, Charles Davenport biography. Davenport directed the Eugenics Record Office and advocated state control of reproduction. His scientific position did not establish that his claims were true.
+**Advocacy.** Arizona State University, Charles Davenport biography. Davenport directed the Eugenics Record Office and advocated state control of reproduction. His scientific position did not establish that his claims were true.
 
-Library of Congress, federal employment history. In 1913 the Wilson administration imposed racial separation in offices and other spaces. Black employees also suffered demotions.
+**Indiana law.** On March 9, 1907, Governor Hanly approved an Indiana eugenics law authorizing compulsory sterilization for certain people in state custody, including people with intellectual disabilities. Under this law, officials could permanently prevent people from having children without their consent. Summary from the Indiana Historical Bureau, *1907 Indiana Eugenics Law*, note 3.
 
-National Association for the Advancement of Colored People, 1913 open letter, summarized by the Library of Congress. The association publicly protested federal race discrimination to President Wilson after private efforts failed.
+**Disability.** University of Washington disability history. States authorized forced sterilization targeting people with disabilities. Forced sterilization permanently prevents someone from having children without their consent.
+
+**Employment.** Library of Congress, federal employment history. In 1913 the Wilson administration imposed racial separation in offices and other spaces. Black employees also suffered demotions.
+
+**Protest.** National Association for the Advancement of Colored People, 1913 open letter, summarized by the Library of Congress. The association publicly protested federal race discrimination to President Wilson after private efforts failed.
 
 | Record | Actor | Power used | Whose choices narrowed? |
 |---|---|---|---|
-| Disability | ______ | ______ | ______ |
+| Indiana law or Disability | ______ | ______ | ______ |
 | Employment | ______ | ______ | ______ |
 
-Add an exclusion branch to your chain. Limit responsibility to actors the evidence identifies.
+Use your chosen state record and Employment. Add an exclusion branch to your chain. Explain which rights each policy restricted. Use Advocacy and Protest to distinguish who urged action, who exercised power and who objected. Limit responsibility to what each source shows.
 
 {work}
