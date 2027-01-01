@@ -276,7 +276,7 @@ s02-P30-4,5 meters in 13 seconds,,,G,Swaps the labels.
 s02-P30-5,19 stitches at six bands,6+13,19,A,Adds the first gap.
 s02-P30-6,300 beats 4.,,,H,Drops the units before comparing.
 s02-P30-7,All points on the line represent complete bands.,,,x,Ignores whole counts.
-s02-P31-1,30,23+7,30,A,Adds instead of multiplying.
+s02-P31-1,35,23+12,35,A,Adds instead of multiplying.
 s02-P31-2,24 and 32,,,H,Drops the units.
 s02-P31-3,"P is (60,10).",,,G,Exchanges the axes.
 s02-P31-4,Less water proves the room is clean.,,,x,Infers an outcome without evidence.
@@ -289,7 +289,7 @@ s02-P32-2,I finished.,,,x,Listen only for a decision if volunteered. No score.
 s02-P33-1,Every later pair must fit.,,,F,Extends finite evidence.
 s02-P33-2,Every row works because the first quotient is 21.,,,C,Skips later tests.
 s02-P33-3,122 from adding three,119+3,122,A,Adds the same change as the input.
-s02-P33-4,1/19 mark per strip,F(5;95),1/19,B,Reverses the labels.
+s02-P33-4,1/29 mark per strip,F(5;145),1/29,B,Reverses the labels.
 s02-P33-5,7 centimeters after 91 seconds,,,G,Reads axes backward.
 s02-P33-6,"A ray from zero through (1,15).",,,D,Ignores the requested failure at zero.
 s02-P33-7,It fits since it starts at zero.,,,E,Overlooks the bend.
@@ -309,3 +309,12 @@ s02-P29-12,Seven intervals across.,,,,Keeps the old spacing.
 s02-P29-13,23 minutes per liter.,,,B,Keeps the old rate.
 s02-P29-14,"(6,114) with liters first.",,,G,Keeps the old order.
 s02-P27-12,R is faster because its height at 6 minutes exceeds S at 3 minutes.,,,x,Compares heights at unequal times. Align the times on one vertical guide.
+s02-P31-9,Keep l = r + 40.,,,A,Keeps an additive rule.
+s02-P31-10,It fits because 82 is twice 41.,,,C,Skips the last row.
+s02-P31-11,9 meters after 137 minutes.,,,G,Swaps coordinates.
+s02-P33-10,Yes because the first rate is 37.,,,C,Skips the last product.
+s02-P33-11,9 liters after 129 minutes.,,,G,Exchanges the axes.
+s02-P33-11,9 and 129.,,,H,Omits both units.
+s02-P33-12,Use equal water totals.,,,x,Misses the unequal starting conditions.
+s02-P33-13,1/41 mark per strip.,F(5;205),1/41,B,Reverses the units.
+s02-P33-14,8 centimeters after 183 seconds.,,,G,Exchanges quantities.

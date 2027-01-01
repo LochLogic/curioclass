@@ -39,10 +39,10 @@ from_day,to_day,what,where,minutes,error,note
 27,28,s02-X27,Warm-up,5,,"Return attached Graph 27 in minute one. Act on one private cue in minute two. Keep three minutes for retrieval. On the 150-day calendar return Graph 27 and Robot paths on day 29 instead of separate returns. One opening and one repair rotation, largest need first, point meanings first on ties. Leave X28 blank."
 28,29,s02-X28,Warm-up,5,,"Return attached Graph 28 in minute one. Act on one private cue in minute two. Keep three minutes for retrieval. On the 150-day calendar return Graph 27 and Robot paths on day 29 instead of separate returns. One opening and one repair rotation, largest need first, point meanings first on ties. Leave X28 blank."
 29,30,s02-X29,Warm-up,5,,Return attached Graph 29 in minute one. Act on one private cue in minute two. Keep three minutes for retrieval.
-30,31,s02-X30,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
+30,31,s02-X30,Warm-up,5,,Return Graph 30 in minute one. Act on a cue in minute two. Keep three minutes for retrieval.
 31,32,s02-X31,Warm-up,1,,"Return face down inside folders. Students turn the slip over, read privately and file it before the check. Defer coaching."
-31,33,s02-X31,repair,4,,Use the comparison within the same assigned group. Read the flagged feature before testing the repair.
-33,34,s02-X33,Warm-up,5,,Open folders in minute one. Act on the private cue within retrieval. Use one common repair for more than a third.
+31,33,s02-X31,repair,10,,Reopen Graph 31. Compare for five minutes and correct for five including a separate fresh check for persistent misses in minute nine. Check and file in ten.
+33,34,s02-X33,Warm-up,5,,Return Graph 33 attached to the numbered tank slip in minute one. Act on the cue within retrieval. Keep the panel for independent repair.
 33,34,s02-X33,On your own,5,,First five minutes. Retry one unresolved representation before continuing.
 21,22,s02-M1a,Warm-up,1,,Return the numbered packet in the first minute. Trace this result and its printed feature cues to the original work.
 21,22,s02-M1b,Warm-up,1,,Return the numbered packet in the first minute. Trace this result and its printed feature cues to the original work.
@@ -56,17 +56,17 @@ from_day,to_day,what,where,minutes,error,note
 32,33,s02-E1c,Warm-up,1,,Return the whole packet in folders at the opening. Read this comment during retrieval.
 32,33,s02-E1d,Warm-up,1,,Return the whole packet in folders at the opening. Read this comment during retrieval.
 32,33,s02-E1e,Warm-up,1,,Return the whole packet in folders at the opening. Read this comment during retrieval.
-32,33,s02-E2a,comparison,1,,Return the whole packet in folders at the opening. Check this result privately during comparison.
-32,33,s02-E2b,comparison,1,,Return the whole packet in folders at the opening. Check this result privately during comparison.
-32,33,s02-E2c,comparison,1,,Return the whole packet in folders at the opening. Check this result privately during comparison.
-32,33,s02-E2d,comparison,1,,Return the whole packet in folders at the opening. Check this result privately during comparison.
-32,33,s02-E2e,comparison,1,,Return the whole packet in folders at the opening. Check this result privately during comparison.
-32,33,s02-E3a,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
-32,33,s02-E3b,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
-32,33,s02-E4a,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
-32,33,s02-E4b,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
-32,33,s02-E4c,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
-32,33,s02-E4d,repair,1,,Return the whole packet in folders at the opening. Use this cue in the assigned group or verify it independently.
+32,33,s02-E2a,comparison,1,,"Rate 1 of five. Allow 25 seconds per comparison, 150 seconds for one private strip scan and 25 seconds for assignments in this shared five-minute block. Short routes compare during the last two verification minutes."
+32,33,s02-E2b,comparison,1,,"Rate 2 of five. Allow 25 seconds per comparison, 150 seconds for one private strip scan and 25 seconds for assignments in this shared five-minute block. Short routes compare during the last two verification minutes."
+32,33,s02-E2c,comparison,1,,"Rate 3 of five. Allow 25 seconds per comparison, 150 seconds for one private strip scan and 25 seconds for assignments in this shared five-minute block. Short routes compare during the last two verification minutes."
+32,33,s02-E2d,comparison,1,,"Rate 4 of five. Allow 25 seconds per comparison, 150 seconds for one private strip scan and 25 seconds for assignments in this shared five-minute block. Short routes compare during the last two verification minutes."
+32,33,s02-E2e,comparison,1,,"Rate 5 of five. Allow 25 seconds per comparison, 150 seconds for one private strip scan and 25 seconds for assignments in this shared five-minute block. Short routes compare during the last two verification minutes."
+32,33,s02-E3a,On your own,1,,Reopen after the independent attempt. Verification minute 3. Check pump rule and rate. At 40 minutes use 30 seconds each in verification minutes 3 to 5.
+32,33,s02-E3b,On your own,1,,Reopen after the independent attempt. Verification minute 4. Check prediction with own rule. At 40 minutes use 30 seconds each in verification minutes 3 to 5.
+32,33,s02-E4a,On your own,1,,Reopen after the independent attempt. Verification minute 5. Check general note. At 40 minutes use 30 seconds each in verification minutes 3 to 5.
+32,33,s02-E4b,On your own,1,,Reopen after the independent attempt. Verification minute 6. Check origin note. At 40 minutes use 30 seconds each in verification minutes 3 to 5.
+32,33,s02-E4c,On your own,1,,Reopen after the independent attempt. Verification minute 7. Check unit note. At 40 minutes use 30 seconds each in verification minutes 3 to 5.
+32,33,s02-E4d,On your own,1,,Reopen after the independent attempt. Verification minute 8. Check marked point. At 40 minutes use 30 seconds each in verification minutes 3 to 5.
 9,10,workshop plan and both outlines,On your own,5,,Return in folders. Compare actual long edges using s01-P10-4.
 6,7,s01-X6,On your own,1,,"Minute 6 replaces retracing if the correction still misses. Use s01-P7-6 for C, E or H. Follow the private cue for one retry. Check during minutes 7 to 9."
 7,8,s01-X7,On your own,1,,"Minute 6 replaces remeasuring if the correction still misses. Use s01-P8-4 for E, F or the travel rate. Follow the private cue for one retry. Check during minutes 7 to 9."
@@ -90,3 +90,5 @@ from_day,to_day,what,where,minutes,error,note
 28,29,s02-X28,On your own,5,,"Minutes 1 to 5 for the largest group, everyone above a third. G trace labels, B divide distance by time, otherwise align unmatched times. Use s02-P29-10, 9 or 11. Correct for three minutes, retry alone in minute four and check in five. For two widespread needs rotate another group in minutes 6 to 10 instead of parallel practice. One attempt per student. On the 150-day calendar return Graph 27 and Robot paths on day 29 instead of separate returns. One opening and one repair rotation, largest need first, point meanings first on ties. Leave X28 blank. Day 29 independent minutes 11 to 12. Check the horizontal unit (G), speed unit (B) or shared guide for unmatched times on Graph 28 or Robot paths. Persistent misses cover corrections and redo that feature alone for 30 seconds replacing review. Scan one mark each during the next 90 seconds of practice."
 29,30,s02-X29,On your own,5,,"Minutes 1 to 5 for the largest group, everyone above a third. B label reciprocal, G exchange coordinates. Use s02-P29-13 or 14 from day 29 Tomorrow. Correct for three minutes, retry alone in minute four and check in five. Preserve all five minutes on short routes. Day 30 independent minutes 6 to 7. Check Graph 29's reciprocal (B) or reversed first coordinate (G). Persistent misses cover corrections and redo that feature alone for 30 seconds replacing repeated band work. Scan one mark each during the next 90 seconds of practice."
 27,29,s02-P27-12,Warm-up,0,,"Only on the 150-day calendar. Zero additional minutes. In the same five-minute opening replace the Graph 28 return with one folder containing Graph 27 and Robot paths. Use minute one for both papers, minute two for one cue and three minutes for retrieval. Keep the robot practice separate and leave s02-X28 blank. Use the shared repair rotation, point meanings first on ties."
+30,31,s02-X30,On your own,5,,"Coach the largest group, everyone above a third. Test addition (A), every row (C) or both coordinates (G) for three minutes. Retry s02-P31-9, 10 or 11 alone in four and check in five. In minutes 6 to 7 cover and redo persistent misses for 30 seconds and scan during plotting for 90."
+32,33,s02-P32-1,Warm-up,0,,Return numbered retrieval scrap with the packet. Restore both products within the existing 40 seconds of opening minute two.
