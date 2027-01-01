@@ -18,11 +18,13 @@ Return 3. Rapid forwarding can warn every block but saved routes can misdirect n
 
 Combined. Check the two assigned moves on both. The transit club advocates a later bus and the park group opposes the plan. Compare each group’s claim with shift rosters or the tree plan. Sharing may mobilize riders or neighbors before decisions but exaggerated losses or hours could distort testimony.
 
-Coverage. A reports a discovery attributed to divers. Attribution alone cannot confirm damage or cause. B presses officials to stop sales. Gillam’s ship appeal may catch attention first and draw sympathy toward hungry Cubans. Accept either focus with support. The museum describes his work. Department officials confirmed receipt of a message but withheld its contents. Removing the marsh headline loses the recovery angle while the survey crew’s nest comparison remains.
+Coverage. A reports that government divers found a hole. Naming them cannot verify the damage. A hole alone cannot establish cause or support the paper’s charge against a Spanish individual or government agent. B presses officials to stop sales. Gillam’s ship appeal may catch attention first and draw sympathy toward hungry Cubans. Accept either focus with support. The museum describes his work. Department officials confirmed receipt of a message but withheld its contents. Removing the marsh headline loses the recovery angle while the survey crew’s nest comparison remains.
+
+Report group. Accept either decision on each proposal with a reason and a record that could change it. For example, higher fares could price out riders, so oppose them unless rider surveys show otherwise. Favor a shuttle to reach unserved riders unless route maps show existing service.
 
 Site. Both accounts mention the minister. The request is proposed spending. Adaptation credits leave some lines unattributed. Preservation duties might foreground petitions. The heading links the League with opposition but leaves nonsigners unheard. Overthrow evidence cannot count signatures. Accept any relevant independent test with a reason, including meeting notes for recruitment.
 
-Inquiry. A reported hole differs from an inferred cause. An examiner could inspect the plate independently. The court identified no culprit. Keep the cause unresolved.
+Inquiry. An examiner could inspect the plate independently. The paper inferred a torpedo from reported damage. The court inferred a mine and identified no culprit, so its finding cannot verify the paper’s accusation. Keep the cause unresolved.
 
 ### Day 147, display only these invented prompts
 

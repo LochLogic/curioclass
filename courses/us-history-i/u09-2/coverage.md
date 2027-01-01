@@ -10,7 +10,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 Summaries, 1898. The Maine exploded in Havana harbor. Its cause remains disputed.
 
 - February 17, The World. Bomb or torpedo?
-- A. February 17, New York Evening Journal. After inspecting the hull, government divers found a hole in a plate, the paper says.
+- A. February 17, New York Evening Journal. The paper says government divers found a hole in a hull plate. It blames a Spanish individual or an agent of Spain’s government for the explosion.
 - B. March 1, New York Times. Authorities would neglect their duty if they let rival papers sell such dangerous falsehoods.
 
 Alone. Victor Gillam’s May cartoon pairs a call to remember the ship with a plea for hungry Cubans. In a separate February 17 dispatch in the Journal, Navy Department officials acknowledged receiving a message from Captain Sigsbee but withheld its contents.

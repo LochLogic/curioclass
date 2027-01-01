@@ -7,7 +7,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # What did the inquiry establish?
 
-Summaries. February 17, 1898, New York Evening Journal, Library of Congress. The paper attributed a hole in a plate to a discovery by divers. The report treated it as evidence of a torpedo.
+Summaries. February 17, 1898, New York Evening Journal, Library of Congress. The paper said divers found a hole in a plate. It inferred a torpedo and blamed a Spanish individual or government agent.
 
 March 28, presidential message to Congress. The naval court concluded that a mine caused the explosion. It found no evidence identifying a responsible person.
 
