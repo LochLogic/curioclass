@@ -10,13 +10,13 @@ credit: ours
 
 Invented for practice. Release one row after that trial. Docks supply and pay 28 then 56, leaving 72 then 44 fish by mass. Both retain 72 whales and neither other species.
 
-Extra schedule only, after both tests. Both lanes meet the two-meter minimum, the later one exactly. Seven then five gear losses leave 72 then 74 survivors, both at least 70. Overtime rises by two hours.
+Extra schedule only, once students have checked both schedules on paper. Both lanes meet the two-meter minimum, the later one exactly. Seven then five gear losses leave 72 then 74 survivors, both at least 70. Overtime rises by two hours.
 
 Hand check only, after all turns. Eight exposed trips leave 71 whales. Nine leave 70, the last passing count. Ten leave 69.
 
 Urban plans take 15 and 20 yearly. Thirty trips retain four species and meet demand. Stocks reach 201 then 202.08. Forty trips retain three and miss four yearly. Stocks reach 196 then 191.68.
 
-| Orders and capacity | Plan | Supply | Trips | Exposure | Cost | Whales | Other species |
+| Orders, trips allowed | Plan | Supply | Trips | Exposure | Cost | Whales | Other species |
 |---|---|---|---|---|---|---|---|
 | 33, 17 | Booking | 33 | 11 | 11 | 26 | 68 | 1 |
 | 33, 17 | Retrieval | 33 | 11 | 6 | 30 | 73 | 1 |
@@ -28,7 +28,7 @@ Urban plans take 15 and 20 yearly. Thirty trips retain four species and meet dem
 | 48, 17 | Retrieval | 48 | 16 | 8 | 40 | 71 | 0 |
 | 36, 17 | Retrieval | 36 | 12 | 6 | 32 | 73 | 1 |
 
-With 17 boats use the first pair of outputs for 42 orders, leaving nine unmet. With 26 boats use full capacity. Different traffic prevents a matched field comparison. Build catches are eight and 7.4, closes 37 and 29.6. Floor test gives zero.
+The second number in the first column is trips, not boats. On day 151, 17 boats allow 11 trips, so 42 orders give the same outputs as the two 33 rows, with nine unmet. 26 boats allow 17 trips, so use the two 42 rows. Different traffic prevents a matched field comparison. Build catches are eight and 7.4, closes 37 and 29.6. Floor test gives zero.
 
 After the 30-metric-ton trial, retrieval is closer to the survey of 76, two below versus seven below for booking.
 

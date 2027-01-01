@@ -8,7 +8,7 @@ credit: ours
 
 # Change log | Invented for practice
 
-Name ___ . Copy one block per trial. Predict before opening results.
+Name ___ . Copy one block per trial. Predict before opening results. Leave a box blank if the trial gives no rule for it.
 
 Design ___ . Starting conditions ___ . What stays fixed ___ .
 
