@@ -1081,7 +1081,7 @@ s10-X139,Royal orders alone renew taxes,,,B,Needed for has it: settlement and gr
 s10-X139,Every buyer now votes,,,A,Needed for has it: settlement and grant | restricted participation
 s10-X140,The heir cannot lose the Mandate,,,C,Needed for has it: conduct versus divine authority | election inference
 s10-X140,Challenging a ruler means everyone votes,,,A,Needed for has it: conduct versus divine authority | election inference
-s10-X141,Training engineers gives the people control of the crown,,,D,Needed for has it: two Russian examples | binding English test
+s10-X141,Training engineers gives the people control of the crown,,,D,Needed for has it: distinct reforms under Peter and Catherine | correction of the school claim using a specific binding English limit
 s10-X142,Reform guarantees accountability,,,D,Needed for has it: first debate and control | second debate and control
 s10-X142,Every resident is represented if a council can refuse,,,A,Needed for has it: first debate and control | second debate and control
 s10-X143,They had the same solution because everyone already enjoyed equal freedom,,,E,Needed for has it: inquiry and Locke | inquiry and Montesquieu
@@ -1161,21 +1161,21 @@ s10-P139-2,How large was the building?,,,x,question about participation
 s10-P139-3,Every speaker everywhere has that protection.,,,A,protected parliamentary proceeding distinguished from a town meeting
 s10-P139-4,After James fled all residents decided taxes directly.,,,A,"supported transitions, grant marked at settlement, debate and participants"
 s10-P139-5,The later law drove James out.,,,x,invasion linked to flight
-s10-P140-1,The crown grants its own taxes.,,,B,grant maker and a limit on representation
-s10-P140-2,Inheriting makes her rule just forever.,,,C,inheritance distinguished from acceptance
-s10-P140-3,Zhou’s family alone settles his right.,,,C,conduct and attribution
-s10-P140-4,The palace proves every subject welcomed persecution.,,,A,conduct and judgment in each source with a bounded palace claim
+s10-P140-1,The crown grants its own taxes.,,,B,grant authority and why signatures cannot establish who selected lawmakers
+s10-P140-2,Inheriting makes her rule just forever.,,,C,method of succession and uncertainty about acceptance
+s10-P140-3,The king’s family alone settles his right.,,,C,response about dismissal and inference from the judge to the king
+s10-P140-4,The palace proves every subject welcomed persecution.,,,A,"duty, judgment, treatment and grounds for authority in both accounts plus a supported palace claim and limit"
 s10-P140-5,Both are divine commands.,,,x,verbs distinguish claim and act
-s10-P141-1,The heir must be worthy whatever happens.,,,C,"separate office, conduct and scope of complaint"
-s10-P141-2,The entire kingdom agrees.,,,A,poet’s expressed judgment
-s10-P141-3,Catherine proves every citizen was safe.,,,D,proposal and audience
-s10-P141-4,Every reform made subjects the final decision makers.,,,D,three evidence rows and a bounded gap
-s10-P141-5,The commission enacted Catherine’s plan.,,,D,result distinguished from proposal
+s10-P141-1,The heir must be worthy whatever happens.,,,C,"completed succession, subsequent conduct and scope of one complaint"
+s10-P141-2,The entire kingdom agrees.,,,A,attribution of public praise and a limit on inferring subjects’ views
+s10-P141-3,Catherine proves every citizen was safe.,,,D,"proposal, audience and why the instruction cannot establish implementation"
+s10-P141-4,Every reform made subjects the final decision makers.,,,D,"three changes with beneficiaries and limits, both English stages and a bounded judgment using the commission result and forced service"
+s10-P141-5,The commission enacted Catherine’s plan.,,,D,"corrected verb, documented outcome and limit on inferring protection"
 s10-P142-1,A better road gives travelers control.,,,D,actor and enforceable restraint
 s10-P142-2,He speaks for everyone who visits.,,,A,position and missing voice
-s10-P142-3,One delegate proves equal access.,,,A,identified participants in both settings
-s10-P142-4,Inviting people to speak made both rulers equally accountable.,,,D,"four grounded ratings and two judgments tied to participants, powers and the reason for the difference"
-s10-P142-5,Everyone served on the commission.,,,A,named groups and a limit
+s10-P142-3,One delegate proves equal access.,,,A,participants and an evidence-based access judgment in each setting
+s10-P142-4,Inviting people to speak made both rulers equally accountable.,,,D,"four ratings tied to treatment and grounds for rule | separate judgments about debate and accountability in both countries with participants, decision arrows and evidence explaining the difference"
+s10-P142-5,Everyone served on the commission.,,,A,named groups and why the account cannot establish universal participation
 s10-P143-1,Every apprentice controls the result.,,,A,speakers distinguished from decision maker
 s10-P143-2,Her defense proves all readers agree.,,,x,position and scope of evidence
 s10-P143-3,Both mean a ruler promises to be fair.,,,E,a purpose and an institutional safeguard
@@ -1189,3 +1189,6 @@ s10-P144-4,All four guarantee the same rights to everyone.,,,E,four distinct pos
 s10-P144-5,Writing a book opened every school to women.,,,E,authorship distinguished from wider access
 s10-P138-7,The observer knows every judge’s thoughts.,,,x,verdict identified and private reasons beyond the observer’s reach
 s10-P138-8,Asking for money authorizes collection.,,,x,"request from crown to Parliament, effect of refusal and grant distinguished from request"
+s10-P140-6,Inheritance guarantees the right forever.,,,C,link between conduct and standing
+s10-P141-6,The commission could force Catherine to adopt its proposals.,,,D,parliamentary leverage contrasted with advisory power
+s10-P142-6,Everyone who could speak had equal decision power.,,,D,who could withhold revenue and who could only advise

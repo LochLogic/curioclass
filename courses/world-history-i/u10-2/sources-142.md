@@ -7,15 +7,27 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 ---
 # Whose reasons counted?
 
-Mencius 1B.8. Zhou’s mistreatment undermined his standing. Worthy rule could be questioned.
+**Mencius 1B.8.** The Mandate requires humane rule. Mencius describes Zhou’s cruelty and denies him the title of ruler.
 
-Versailles, Louis XIV. The monarch claimed divine authority. Protestants faced persecution.
+*Original summary. James Legge’s 1861 translation is public domain. Background from the Internet Encyclopedia of Philosophy.*
 
-English Bill of Rights and parliamentary histories. After conflict over royal authority, members could debate under legal protection and withhold a tax grant. Restricted voting limited who chose them.
+**Versailles.** Louis XIV claimed divine right and pledged to defend Catholicism. He persecuted Protestants to enforce religious unity.
 
-Catherine’s Instruction §33 and Russia, A Country Study. Catherine urged safety through law. Commission members including nobles and townspeople could discuss a code. The commission did not enact one. Catherine retained final authority. Serfdom continued.
+**English Bill of Rights, 1689.** After conflict, lawful monarchy required parliamentary consent for taxation. The law protected members’ debate and barred collections beyond a grant’s term.
 
-Public deliberation means weighing reasons together. Accountability concerns who can require an answer or a change. Sovereignty is final power to decide.
+*Original summary. Paraphrase only.*
+
+**House of Commons history.** Voting restrictions limited who chose members of the Commons.
+
+**Catherine II, Instruction §§33 and 252, 1767.** Catherine argued that rulers owed subjects better living conditions and should seek safety through law.
+
+*Original summary. Paraphrase only.*
+
+**Russia, A Country Study.** Nobles and townspeople were among delegates discussing laws. Under autocracy Catherine kept final authority.
+
+**Senate decree, 1767.** Serfs risked punishment for petitioning Catherine personally against landlords.
+
+*Original summary. Paraphrase only.*
 
 Promise ___ Treatment ___ Ground for rule ___
 

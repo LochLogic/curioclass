@@ -7,12 +7,26 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 ---
 # A proposal and a constraint
 
-Rankin and Weise, chapters 3 and 8, and Russia, A Country Study. Peter built a navy to strengthen the state. Under Catherine II nobles and townspeople were among those called to work on a law code. The commission produced no new code. In serfdom, peasants bound to land could be forced by landlords to serve.
+**Together. Catherine II, Instruction §33, 1767.** To the law commission, Catherine wrote that laws should protect each citizen’s safety as far as possible.
 
-Catherine II, Instruction §33 to the commission. Laws should protect each citizen’s safety as far as possible.
+*Original summary. Paraphrase only.*
 
-Brooks, The Enlightenment. Catherine drew on Enlightenment ideas. Enlightened absolutism joins selective reform with final power in the ruler.
+**On your own. Instruction §§269 to 270.** Catherine urged a law regulating landlords’ charges so peasants could stay with their families.
 
-National Archives, Magna Carta. The charter placed legal limits on what a king could do to free people. Parliament later controlled grants of taxation. In constitutional monarchy the ruler is bound by law.
+*Original summary. Paraphrase only.*
 
-Actor ___ Change ___ Who benefits ___ Constraint ___
+**Rankin and Weise, chapters 3 and 8, and Russia, A Country Study.** Peter built a navy for the state. Catherine summoned delegates to draft laws but kept final authority. The commission produced no code. Landlords could still force serfs to serve.
+
+**Brooks, The Enlightenment.** Catherine drew on Enlightenment ideas.
+
+**National Archives, Magna Carta, 1215.** The king owed free people legal process before imprisonment.
+
+*Original summary. Paraphrase only.*
+
+**English Bill of Rights, 1689.** Royal taxation required Parliament’s grant.
+
+*Original summary. Paraphrase only.*
+
+In a constitutional monarchy, law binds the monarch.
+
+Actor ___ Change ___ Beneficiary ___ Constraint ___

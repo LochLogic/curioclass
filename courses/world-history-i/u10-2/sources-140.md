@@ -7,10 +7,20 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 ---
 # Grounds for rule
 
-Parliament’s grant authorizes royal taxation in England. Grant maker ___ People represented ___
+**Check after writing.** English Bill of Rights, 1689. Parliament’s grant authorizes royal taxation. Grant maker ___ People represented ___
 
-Mencius 1B.8, via the Internet Encyclopedia of Philosophy. In discussing Zhou, Mencius treats cruelty as grounds for losing the standing of ruler. Under the Chinese Mandate of Heaven, worthy conduct matters to the right to govern.
+*Original summary. Paraphrase only.*
 
-Palace of Versailles, Louis XIV. Louis claimed divine right and concentrated decisions in his hands. He persecuted Protestants. Divine right presents power as coming from God.
+**Together. Mencius 1B.6.** A king says he would dismiss a chief judge who cannot manage his officers. When Mencius asks about a poorly governed kingdom, the king changes the subject.
+
+*Original summary. James Legge’s 1861 translation is public domain.*
+
+**On your own. Mencius 1B.8.** Asked about killing a ruler, Mencius describes someone who violates kindness and justice. He calls the dead Zhou an ordinary man.
+
+*Original summary. James Legge’s 1861 translation is public domain.*
+
+Background from the Internet Encyclopedia of Philosophy. The Chinese Mandate of Heaven requires worthy rule.
+
+**Palace of Versailles, Louis XIV.** Louis claimed he answered only to God and directed government himself. He swore to defend Catholicism and persecuted Protestants.
 
 Source ___ Duty ___ Judge ___ Treatment ___
