@@ -26,13 +26,13 @@ Use the matching grid, with a margin arrow for events beyond the frame. First ma
 
 | Year | Europe | Pacific and Asia |
 |---|---|---|
-|1939|Germany invades Poland September 1. Soviet troops enter from the east September 17.|War continues in China.|
-|1940|German forces enter France. Britain faces air attacks.|Japan moves into northern French Indochina.|
+|1939|Germany invades Poland September 1. Soviet troops enter from the east September 17.|War continues in China, west of Japan.|
+|1940|German forces enter France. Britain faces air attacks.|Japan moves into northern French Indochina near 21°N, 106°E.|
 |1941|Germany invades the Soviet Union. Soviet forces fight alongside Britain.|Japan attacks Hawaii beyond the eastern edge. The US enters the war.|
 |1942|German forces reach the Volga near 49°N, 44°E.|US forces halt a Japanese advance near Midway beyond this grid.|
-|1943|German forces surrender at Stalingrad.|Allied forces advance in the Pacific.|
-|1944|Soviet forces push west into Poland.|Allied advances continue toward Japan.|
-|1945|Germany surrenders in May.|Japan signs surrender in September.|
+|1943|German forces surrender at Stalingrad on the Volga.|Allied forces advance in the Pacific.|
+|1944|Soviet forces push west into Poland.|Allied advances continue north and west toward Japan.|
+|1945|Germany, west of Poland, surrenders in May.|Japan signs surrender in September.|
 
 Germany, Italy and Japan formed the main Axis partnership. Italy left it in 1943. Track one reversal. Which military change could explain it? What did the Charter leave uncertain?
 

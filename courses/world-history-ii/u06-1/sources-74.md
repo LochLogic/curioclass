@@ -7,6 +7,8 @@ credit: Adapted from John Rankin and Constanze Weise, World History Since 1500, 
 ---
 # One battle
 
+<style>.student table {table-layout:fixed;width:100%} .student tbody td {height:.95in}</style>
+
 **Read all five surveys, then one second account.**
 
 **Britain, 1940.** Germany needed air control for invasion. British and other pilots defended airfields and cities. Raids damaged fields. Both sides lost pilots and aircraft. British fighters kept flying.

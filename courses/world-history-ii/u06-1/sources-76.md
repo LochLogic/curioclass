@@ -7,6 +7,8 @@ credit: Adapted from John Rankin and Constanze Weise, World History Since 1500, 
 ---
 # Conference comparison
 
+<style>.student table {table-layout:fixed;width:100%} .student tbody td {height:.58in}</style>
+
 **Allied conferences | Chapter 13, condensed**  
 Churchill, Roosevelt and Stalin discussed a Channel invasion at Tehran in November 1943. At Yalta in February 1945 they considered both war plans and Poland’s future.
 
@@ -36,7 +38,9 @@ Use the open notes to compare the three leaders across the four columns. Circle 
 
 Explain how a difference over Poland could encourage rivalry. Use the election pledge. Name a government, its commitment, what helped or hindered delivery and a consequence.
 
-Written feedback __________ Change __________
+Written feedback ________________________________________
+
+Change ________________________________________
 
 Later histories of the wartime alliance and Tehran by Dave Roos and Greg Daugherty (2020), US diplomatic histories of Lend-Lease, Yalta and UN origins. Paraphrases only.
 
