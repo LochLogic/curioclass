@@ -1030,7 +1030,7 @@ s07-P83-5,Two clocks at noon still give the original difference.,,,O,Use the pra
 s07-P83-6,Drift changes estimated latitude here.,,,E,Use the practice contrast before trying again.
 s07-P83-7,Monday on the western side.,,,L,Use the practice contrast before trying again.
 s07-P83-8,Zero controls the turn.,,,R,Use the practice contrast before trying again.
-s07-P83-9,The western one goes first.,,,P,Use the practice contrast before trying again.
+s07-P83-9,Ash at 32° W reaches noon first.,,,P,Use the practice contrast before trying again.
 s07-P84-1,The eastern station measures latitude by clock.,,,E,Use the practice contrast before trying again.
 s07-P84-2,Turn back at the edge.,,,U,Use the practice contrast before trying again.
 s07-P84-3,17:00.,,,P,Use the practice contrast before trying again.
@@ -1080,7 +1080,7 @@ s07-P84-10,Local noon suffices.,,,O,Check the assigned clue against the matching
 s07-P84-11,Latitude.,,,E,Check the assigned clue against the matching correction.
 s07-P84-12,Tuesday 00:50.,,,M,Check the assigned clue against the matching correction.
 s07-P83-16,15° east.,,,P,Check the assigned clue against the matching correction.
-s07-P84-13,"Lake, three hours behind.",,,G,Check the assigned clue against the matching correction.
+s07-P84-13,Lake is three hours behind Tower.,,,G,Check the assigned clue against the matching correction.
 s07-P86-12,Both show water.,,,A,Check the assigned clue against the matching correction.
 s07-P86-13,Size decides.,,,B,Check the assigned clue against the matching correction.
 s07-P86-14,The star is a country.,,,S,Check the assigned clue against the matching correction.
@@ -1307,3 +1307,8 @@ s08-P91-1,The officer won an election.,,,N,Distinguish random selection from vot
 s08-P91-1,The rule is fair because it is written.,,,P,The written rule still excludes renters.
 s08-P91-3,The clerk won an election.,,,N,Distinguish random selection from voters choosing a candidate.
 s08-P91-3,The rule is fair because it is written.,,,P,The written rule still excludes nonowners.
+s07-P86-56,Oak reaches noon first.,,,P,Turn north up and trace east on the new parallel.
+s07-P86-72,Turning the page reverses north and south on the map.,,,U,Use the self-check on the revision display.
+s07-P86-73,The old capital becomes a country.,,,S,Use the self-check on the revision display.
+s07-P86-74,Midnight keeps the old date.,,,M,Use the self-check on the revision display.
+s07-P86-75,More pumps always mean bigger harvests.,,,C,Use the self-check on the revision display.

@@ -30,8 +30,12 @@ Ferry chart • One line at 90° E labeled “Greenwich meridian and Internation
 
 Response
 
-______________________________
+____________________________________________________________
 
-______________________________
+____________________________________________________________
 
-______________________________
+____________________________________________________________
+
+After answering • Unscored. Sketch your evidence. Change one clue. Predict, check and explain the result. Repeat.
+
+{tall}

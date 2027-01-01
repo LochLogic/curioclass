@@ -10,13 +10,13 @@ teacher_note: Sheet two. Large duplex. Keep R with 3 and S and T accessible for 
 
 <style>body.student{font-size:12pt;line-height:1.18}.student svg{display:block;max-width:100%}.student p{margin:.22em 0}</style>
 
-Danube River Basin commission (read 2026) • About 80 million residents. Water for farms, drinking, energy, shipping.
+Danube basin plan (ICPDR, 2021) • About 80 million residents. Water for farms, drinking, energy, shipping.
 
-Danube route • Central Europe to Black Sea. Plains offer farmland. Steep slopes limit continuous fields. Cold restricts crops.
+Trace the Danube from central Europe to sea on P. Plains offer farmland. Steep slopes limit continuous fields. Cold restricts crops.
 
 Lower Rhine freight report (2024) • Navigable channels connect industry to sea routes.
 
-Original Curio Class summaries. No wording copied.
+Curio Class summaries.
 
 Consider migration, infrastructure, policy.
 

@@ -4,7 +4,7 @@ course: world-geography-and-ancient-civilizations-ii
 unit: 7.2
 version: draft 1, not yet taught
 credit: Curio Class
-teacher_note: Enlarge for display. Show the first pair for Groups, the second set only for Retry. Cover canal 2 until the second test and the creek until follow-up e. Copy the assigned canal with its compass onto scrap paper to turn it.
+teacher_note: Enlarge for display. Show the first pair for Groups, the second set only for Retry. Display revision rows during revision only. Cover canal 2 until the second test and the creek until follow-up e. Copy the assigned canal with its compass onto scrap paper to turn it.
 ---
 # Practice maps
 
@@ -17,6 +17,16 @@ Made-up maps • Groups
 Retry • separate sketches
 
 <svg xmlns="http://www.w3.org/2000/svg" width="576" height="172" viewBox="0 0 576 172" role="img" aria-label="Route, turned map, grid and channel"><g font-family="Arial" font-size="16" fill="#183641"><text x="7" y="22">Route</text><path d="M69 17h34l-7 -5m7 5 -7 5" stroke="#183641" fill="none" stroke-width="2" /><path d="M110 8l6 8m4 5 6 8m4 5 6 8m4 5 10 12 9 -5m5 -3 9 -4m6 -3 9 -5m5 -3 9 -4m6 -3 9 -5m5 -3 9 -4" stroke="#183641" fill="none" stroke-width="2"/><path d="M12 79h10m6 0h10m6 0h10" stroke="#183641" fill="none" stroke-width="2"/><text x="68" y="84">Trail</text><path d="M126 79q12 -15 24 0t24 0" stroke="#183641" fill="none" stroke-width="2" /><text x="181" y="84">Stream</text><path d="M251 4H365V109H251Z" stroke="#183641" fill="none" stroke-width="2" /><path d="M276 74l3 8h9l-7 5 3 9-8-6-8 6 3-9-7-5h9Z"/><circle cx="276" cy="23" r="6"/><path d="M300 52h38l-9 -6m9 6 -9 6" stroke="#183641" fill="none" stroke-width="2" /><text x="342" y="58">N</text><path d="M436 23v90M411 37h160M491 23v90M411 68h160M546 23v90M411 99h160" stroke="#788890" fill="none" stroke-dasharray="4 3"/><text x="422" y="18">6°E</text><text x="367" y="42">11°S</text><text x="477" y="18">7°E</text><text x="367" y="73">12°S</text><text x="532" y="18">8°E</text><text x="367" y="104">13°S</text><path d="M491 57l3 8h9l-7 5 3 9-8-6-8 6 3-9-7-5h9Z"/><path d="M211 140q8 -22 40 -10l15 14 -27 13 -24 -3Z" fill="#c3d4da" stroke="#183641"/><path d="M445 132l19 6 20 -12h81v38H445Z" fill="#c3d4da" stroke="#183641"/><path d="M15 139Q50 164 96 139Q116 127 145 127H167Q192 127 212 141M260 143Q300 127 346 145Q368 154 389 154H407Q425 154 445 143M152 121l12 6 -12 6M392 148l12 6 -12 6" stroke="#183641" fill="none" stroke-width="2" /><text x="219" y="148">Pond</text><text x="497" y="151">Gulf</text></g></svg>
+
+After revising • Repeat your row alone on scrap paper. Unscored.
+
+Maps • [[s07-P86-72]]
+
+City roles • [[s07-P86-73]]
+
+Clocks • [[s07-P86-74]]
+
+Settlement or claims • [[s07-P86-75]]
 
 Independent tests • show one canal at a time
 

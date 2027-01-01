@@ -17,9 +17,9 @@ Mark in desk order. Sort complete reasoning, one gap and missing methods into ha
 
 Repair maps before rolling the strip. Compare Evans’s possible observatories with French map use. Whose interests does each record? Save Sampson’s testimony for the exit. A map proves neither rank nor consent. Separate sky observations, retained time and law. Remove examples on 84.
 
-Reserve 50 minutes each for 85 and 86. In Share file day 84 slips face down, issue both large duplex sheets and read directions in five minutes. Allow 45 alone with blank clocks, recorded answers and free access to both sheets. Put responses beside P, Q, R, S and T. Mark 55 decisions at 15 seconds each plus 255 seconds for reasons and cues including omission probes. Reserve nine one-hour evenings (540 minutes for thirty). Give absentees the same supervised sitting and extra marking time before releasing feedback.
+Reserve 50 minutes each for 85 and 86. Prepare an offline recorder and headset per user. In five minutes file day 84 slips face down, issue both large duplex sheets and read directions. Allow 45 alone with both sheets, blank clocks and optional recording. Keep responses beside sources. Mark 55 decisions at 15 seconds each plus 255 seconds for reasons, cues and probes. Reserve nine hours across evenings. Before feedback supervise identical makeups and allow extra marking time.
 
-On 86 probe before grouping. Allow 30 seconds for directions and 30 to reset after contrast. For contrast, correction and retry give 60 seconds each way and 160 writing including 30 checking. Keep held day 84 errors on their matched depot row throughout. Recheck day 83 in Groups unless both persist. Then open the folder retry for 90 seconds and its separate check for 30 before five minutes of assessment revision. Otherwise revise for seven. Test alone for eight then five. Use s for modern time, t for agreed zero, u for rank, p if secure. Close exits after five minutes alone. During five minutes of marking, record revisions, retry by letter and check. Keep scores separate.
+On 86 probe before grouping. Give 30 seconds for directions, 30 to reset after contrast. Each round takes 60 seconds each way and 160 writing including 30 checking. Stay on the assigned depot row for day 84 errors. Recheck day 83 in Groups unless both persist. Then use the display below before five minutes of revision. Otherwise revise for seven. Display the Practice maps revision rows. Test alone for eight minutes then five. Use s for modern time, t for agreed zero, u for rank, p if secure. Close exits after five minutes alone. During marking, record revisions, retry by letter and check in five minutes. Keep scores separate.
 
 ## Return choices for days 83 and 84
 
@@ -76,9 +76,9 @@ K | [[s07-P86-33]] | Governments choose civil rules in both cases.
 H | [[s07-P86-34]] | Both choices coordinate labels. Neither ranks cultures.
 N | [[s07-P86-35]] | Runners want longer hours. Refusal shows a decision, neither shows public consensus.
 
-## Folder retry for two misses
+## Folder retry display for two misses
 
-Separate the two columns. Cover each independently.
+Assign privately by folder number. Here and at home uncover prompts for 90 seconds, checks for 30. Re-cover.
 
 Prompt | Check
 ---|---
@@ -91,16 +91,16 @@ Midnight • [[s07-P86-71]] | Thursday 23:10. Back across midnight.
 
 ## Independent checks and second tests
 
-First clock display • Monday 23 → gap → Tuesday 01. Or south up, north ↓, Alder left and Birch right on one parallel. Log claims Birch first.
+Clock • Monday 23 → gap → Tuesday 01. Or north ↓, Alder left, Birch right on one parallel. Log claims Birch first.
 
-Show test two after eight minutes. Hide its checks until writing ends.
+After eight minutes show test two. Use the strip’s blank back. Hide checks.
 
 Route | First test continuation | First check | Second test | Check
 ---|---|---|---|---
 Maps | Turn canal 1 | Northeast out, southwest back both ways. | [[s07-P86-54]] | Northwest out, southeast back. Compass turns too.
 Settlement | [[s07-P86-65]] | Heating costs can exceed sales. Lost buyer threatens earnings. | [[s07-P86-55]] | Free heat leaves demand uncertain.
 Hours | [[s07-P86-62]] | Tuesday 00 starts Tuesday. Wednesday 23 precedes midnight. | [[s07-P86-56]] | Monday 00 starts Monday.
-Noon | [[s07-P86-63]] | Alder left, Fir right. Both east, first by eastward rotation. | [[s07-P86-56]] | Alder now right, still east and first.
+Noon | [[s07-P86-63]] | Alder left, Fir right. Both east, first by eastward rotation. | [[s07-P86-56]] | Spruce right of Oak, east and first by rotation.
 Claims | [[s07-P86-64]] | Respondents only. Other streets and day vendors unheard. | [[s07-P86-57]] | Other streets remain unheard.
 
 ## After the independent response
