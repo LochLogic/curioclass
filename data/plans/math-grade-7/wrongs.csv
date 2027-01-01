@@ -475,7 +475,7 @@ s03-P44-7,Height approaches 20 units.,2*10,20,A,Uses the diameter instead of the
 s03-P44-7,Moving the pieces changes the covered area.,,,x,Loses the one-to-one match of the sectors.
 s03-P44-23,Height approaches 14 units.,2*7,14,A,Uses the diameter.
 s03-P44-24,Moving the wedges changes their total area.,,,x,Confuses rearranging with changing the pieces.
-s03-P41-13,Multiply the total by 2.,8/4,2,G,Divides total arcs by arcs on one edge.
+s03-P41-13,Multiply the total by 2.,14/7,2,G,Divides total arcs by arcs on one edge.
 s03-P42-12,10 cm and 14 cm,,,C,Uses length units for coverage.
 s03-P44-25,One radius is 14.,14,14,A,Labels half the diameter with its full length.
 s03-P44-26,The rate is 1/π around per unit across.,,,G,Divides diameter by circumference.
@@ -489,3 +489,4 @@ s03-P44-33,The base approaches C.,,,E,Combines the two arc chains.
 s03-P44-34,The circumference is 6.,,,I,Reverses the axis meanings.
 s03-P44-35,The tile count doubles.,2*1,2,x,Scales just one dimension.
 s03-P44-36,The top chain takes 26π units.,26,26,E,Counts both chains on one edge.
+s03-P44-37,Repeats the same case without checking it.,,,x,No independent test of the proposed error.
