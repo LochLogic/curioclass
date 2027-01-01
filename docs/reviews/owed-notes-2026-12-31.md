@@ -71,7 +71,7 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **d034 at 45, add:** "In the first two copying minutes check the cued airflow mark, matched or fresh starts. Check the fixed reference during viewpoint work."
 - **d034 home Plan, add:** "Verify the decision and cued airflow mark."
 - **d035, d036 and d037 On your own, d038 On your own, d039 Warm-up, add:** "Students with today's dated cue make that second try in the minute it names. Check it."
-- **Source C3S9** (National Park Service, Sedimentary Rocks): the page gave a site error in a browser on 2026-12-31. Open it again before unit 3 closes.
+- **Source C3S9** (National Park Service, Sedimentary Rocks): the page gave a site error in a browser twice on 2026-12-31. Open it again before unit 3 closes.
 
 ## World History I 9.2 read (days 129 to 132), owed to section 9.1
 
@@ -133,3 +133,71 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **Soft:** marking for days 83 to 85 totals 580 minutes before day 86.
 - **Reading:** day 84's two registered cold texts (414 words) sit outside the page cap and are held by their nine reading minutes, as in section 2.3.
 - **Not checked:** the CDC polio vaccines page (H2).
+- **Blind key read:** `s03-A15` and `s03-A8` have changed keys.
+- **Small, sections 3.2 and 3.4 (from the lane's key job, confirmed):** `s03-X64` and `u03-2.md` line 32 should ask for the year vaccination work began, the year the intensified program began and one campaign action. The E69 note in `e69.md` and `u03-2.md` line 54 nearly gives the medical entry; use "The diagram traced possible transmission from one sick person to a contact." `s03-X77`'s polio sample promises a line on testing that the polio lines do not have; use "I will use I6 to qualify our sentence about visible symptoms before planning on day 78."
+
+## Before biology 10.1 is published
+
+- The round 4 section report (`stamp-read-lane-biology-10-1-r4`) uses a first name in its last finding on cost. Change it to "Lemay".
+
+## Civics 5.4 read (days 74 to 76)
+
+- **Owed to 6.1 (`d077.md`, `d078.md`, `readiness.md`):** add "Use the matching row 40 to 57 and its check from Returns and separate checks in section 5.4." Add the retry to both home routes. Day 77 also returns one-line corrections in the transfer pocket.
+- **Owed to 5.3 `opener.md`, Day 74 paragraph:** replace "Give 90 seconds per part and 30 to check" with "Take 15 seconds to read each part aloud, then 75 alone and 30 to check."
+- **Blind key read:** `s05-E3` (stem), `s05-E8` and `s05-P76-24` (keys).
+- **Soft:** assessment item 8 asks for 13 answers in seven minutes.
+- **Not opened by the reader:** House precedents, CFR, jury, tax and NPS pages.
+
+## World History II day 71 (Lemay, 2026-12-31)
+
+- Approved for print: two short passages of the 1936 League appeal, in Amharic, French and our English. The speech keeps its own credit and is marked as not CC BY; the rest of the sheet is ours.
+- Section 5.4 needs a fresh full read and a blind key read once the lane has written day 71.
+
+## Small key faults from tonight's blind reads (both units passed)
+
+Each change below reopens that item for a blind reader, so make them together when the unit is next edited.
+
+- **ELA 7 unit 3.** s03-A19: the stem names feedback and a revision reason, but only s03-A26 scores those; the stem should say it is scored from the whole revised article. s03-A6: the scoring note leaves out speaking directly to listeners, which the prompt asks for. s03-A18: the sample answer uses G2 but credits only H1. s03-X64: "this timeline" should be "these dates".
+- **Civics unit 5.** s05-E8: in the sample answer, judge the President's accountability and equal treatment in separate sentences. s05-E5: add the same fee, notice and hearing, and elected board links to the sample answer.
+
+## Math 6 8.3 read (days 147 to 150), owed to section 8.4
+
+- **d151 and d152:** pick up the day 149 and day 150 returned exits and their stars.
+- **Blind key read:** s08-P147-14, s08-P149-8 and s08-P149-10 changed (stem, answer or wrong-answer code), and s08-X147 has new scoring steps.
+- Tight on time, not wrong: s08-P150-10, s08-P150-12 and exit s08-X150.
+- Tally add: Math 6 8.3 had 3 serious faults in 4 days.
+
+## World History II 5.4, the lane's reread of 2026-12-31
+
+- Six must-fix faults on the plan and sheets for days 69 to 72, none in the speech passages. Check each fix in the final read.
+
+## Math 7 2.5 read (days 30 to 33), owed to section 3.1
+
+- **d034:** return s02-X33 with Graph 33 in the opening. Keep the first five minutes of independent work for its retry.
+- **Blind key read:** s02-X31 (stem and steps) and s02-P33-8 (stem and answer) changed.
+- Tally add: Math 7 2.5 had 2 serious faults in 4 days.
+
+## World Geography II 8.1 read (days 87 to 91)
+
+- **Blind key read:** s08-P87-6, s08-P88-1, s08-P88-3, s08-P90-1 and s08-P91 changed.
+- **Browser checks done by the lead, 2026-12-31:** the Athenian democracy, polis and Sparta pages, both Met Museum essays and the En route booklet all open and support their sentences. The booklet moved to www.culture.gov.gr/DocLib/en_route.pdf. Printed page 51 says Sparta used the Eurotas valley as its main route to the rest of the Peloponnese.
+- Tally add: World Geography II 8.1 had 9 serious faults in 5 days.
+
+## Browser checks done by the lead, 2026-12-31
+
+- **ELA 7:** the CDC page Polio Vaccination matches extracts H1, H2 and H4.
+- **Civics 5.4:** the Air Force museum transcript opens. Page 21 covers the 477th's protest at Freeman Field: 101 arrested, later exonerated.
+
+## Biology 10.2 read (days 146 to 148), owed to section 10.3 and the unit plan
+
+- **u10-3.md, day 149 On your own, add:** "Continuing F misses from E148 answer [[s10-P148-7]] from Loss checks in paper prediction minutes 1 and 2, even for one learner."
+- **s10.md:** the day 147 row keeps the old exit wording. Field 8 still needs the $2.10 line above.
+- **Blind key read:** s10-X147, s10-P146-2, s10-P147-2 and s10-P148-2 changed.
+- Tally add: Biology 10.2 had 2 serious faults in 3 days.
+
+## Sensitivity reads owed for sections written after December 30
+
+The December 30 sensitivity reads covered every section written by then. Sections written since need one before their unit is published. The rule is in docs/pipeline/briefs/sensitivity-read.md, "When these reads run".
+
+- **Started 2026-12-31:** World History I unit 9 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 section 3.6 (days 82 to 86). World History I days 129 to 132 were published before theirs, so any fix goes in the next combined pull request.
+- **Still to start:** World History II 5.4 and 6.2, World Geography II 7.2 (new days only), 8.1 and 8.2, US History I 8.1 and 8.2, Civics 7.1, World History I 9.3, ELA 7 section 4.1. Read each with the rest of its unit when that is finished.
