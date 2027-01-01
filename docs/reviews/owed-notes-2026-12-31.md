@@ -194,3 +194,10 @@ Each change below reopens that item for a blind reader, so make them together wh
 - **s10.md:** the day 147 row keeps the old exit wording. Field 8 still needs the $2.10 line above.
 - **Blind key read:** s10-X147, s10-P146-2, s10-P147-2 and s10-P148-2 changed.
 - Tally add: Biology 10.2 had 2 serious faults in 3 days.
+
+## Sensitivity reads owed for sections written after December 30
+
+The December 30 sensitivity reads covered every section written by then. Sections written since need one before their unit is published. The rule is in docs/pipeline/briefs/sensitivity-read.md, "When these reads run".
+
+- **Started 2026-12-31:** World History I unit 9 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 section 3.6 (days 82 to 86). World History I days 129 to 132 were published before theirs, so any fix goes in the next combined pull request.
+- **Still to start:** World History II 5.4 and 6.2, World Geography II 7.2 (new days only), 8.1 and 8.2, US History I 8.1 and 8.2, Civics 7.1, World History I 9.3, ELA 7 section 4.1. Read each with the rest of its unit when that is finished.
