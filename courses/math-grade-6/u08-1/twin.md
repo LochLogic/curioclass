@@ -2,14 +2,14 @@
 piece: blank
 course: math-grade-6
 unit: 8.1
-version: draft
+version: draft 2
 credit: ours
 ---
 # Twin plots
 
 Name _______________________     Date __________
 
-Invented for practice. Paper widths measured by ruler in centimeters. Mark a peak or gap on each.
+Invented for practice. Paper widths measured by ruler in centimeters.
 
 A
 

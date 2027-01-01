@@ -254,8 +254,8 @@ Exit slip 135,135,135 136,private folder,student,Number the half slip and keep i
 Exit slip 136,136,136 137,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
 Exit slip 137,137,137 138,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
 Exit slip 138,138,138 141,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
-Courtyard plan,139,139 140 141,private folder,student,"Keep filed on 140. Give written feedback, revise for eight minutes on 141 and score once afterward.",yes 141
-Short responses F1 to F9,140,140 141,private folder,student,Write feedback before return. Revise for 25 minutes including priority repair and score once afterward.,yes 141
+Courtyard plan,139,139 140 141 142,private folder,student,"Keep filed on 140. Give written feedback, revise for eight minutes on 141 and score once afterward.",yes 141
+Short responses F1 to F9,140,140 141 142,private folder,student,Write feedback before return. Revise for 25 minutes including priority repair and score once afterward.,yes 141
 Mid-unit packet,130,130 131 132,private folder,student,One two-sided student page. Return with private cues and reopen for the second response.,no
 Pencil and scrap paper,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,private folder,student,Fold a straight edge for a ruler. Use thin scraps for tracing and labels for colors.,no
 Number cards,123,123,private folder,student,Write three labels on torn scraps.,no

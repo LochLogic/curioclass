@@ -1676,7 +1676,7 @@ s08-X142,Both plans ask for numbers.,,,A,Predict answers for one sheet and for a
 s08-X143,Only three dots.,,,B,Match one slip to each dot.
 s08-X143,Blue goes at 2 centimeters.,,,C,Sort finishes separately from widths.
 s08-X143,"Equal gaps between 1, 2 and 4.",,,D,Label intervening ticks.
-s08-X143,No unit in caption.,,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-X143,No unit in caption.,,,P,Restore the ruler label and annotate a fresh reading of 21 centimeters.
 s08-X144,Only 3 centimeters.,,,Q,Compare two equal-center practice plots.
 s08-X145,Count 3 twice.,,,E,Move one slip across a bin edge.
 s08-X145,"Heights 3, 6, 9.",,,F,Stack marks and trace the count axis.
@@ -1738,7 +1738,7 @@ s08-X157r,1.875 from dividing by eight.,F(15;8),1.875,R,Label one share per plac
 s08-X157q,Only center 5.,,,Q,Compare two equal-center practice plots.
 s08-P142-1,One strip settles it for all strips.,,,A,Compare more than one strip.
 s08-P142-2,Records inches.,,,P,Check the unit.
-s08-P142-3,Every strip must match.,,,A,Look at the ends.
+s08-P142-3,Every strip must match.,,,A,Compare the shortest and longest readings.
 s08-P142-4,14 to 18.,,,x,Double both amounts.
 s08-P142-5,35 with 23 left.,,,x,Compare the remainder with the divisor.
 s08-P142-6,All three are needed.,,,A,Trace the word first.
@@ -1749,7 +1749,7 @@ s08-P142-10,One reading for every card.,,,A,Find which sheets each question incl
 s08-P142-11,How long is this edge in inches?,,,A,Change the objects observed.
 s08-P142-12,"25, 28, 31 without units.",,,P,Name the unit.
 s08-P142-13,34.,,,x,Double to check.
-s08-P142-14,All readings together.,,,A,Identify the named sheet.
+s08-P142-14,All readings together.,,,A,Find the reading labeled third.
 s08-P142-15,"Yes, the readings must differ.",,,A,Consider the expectation before collecting.
 s08-P143-1,48 dots.,52-4,48,x,Multiply the share by four to check.
 s08-P143-2,5.21.,,,x,Regroup ten tenths.
@@ -1766,10 +1766,10 @@ s08-P143-12,Five intervals.,,,D,Count spaces from 27.
 s08-P144-1,29 plain strips.,15+21-7,29,x,Use the same multiplier.
 s08-P144-2,7.52.,,,x,Trade one whole before subtracting.
 s08-P144-3,No difference is possible.,,,Q,Look at both outlines.
-s08-P144-4,Both peak at 20.,,,Q,Trace up from each tick.
+s08-P144-4,Both peak at 42.,,,Q,Trace up from each tick.
 s08-P144-5,Two dots total.,,,B,Keep one dot per slip.
 s08-P144-6,Glossy at 23.,,,C,Label the width axis.
-s08-P144-7,No space left for 18.,,,D,Count the missing units.
+s08-P144-7,No space left for 53.,,,D,Count the missing units.
 s08-P144-8,21 alone.,,,P,Restore the unit.
 s08-P144-9,Only one pattern.,,,Q,Hold the endpoints fixed and move the tallest stack.
 s08-P144-10,Both bunch only at 20.,,,Q,Compare the middle stacks.
@@ -1856,3 +1856,6 @@ s08-P150-10,Nothing changed because the means match.,,,J,Compare distance totals
 s08-P150-11,54.,,,x,Double to check.
 s08-P150-12,Move just one dot outward.,,,J,Preserve the total.
 s08-P150-13,Use only dots at 40.,,,J,Keep a positive distance total.
+s08-P143-13,One step after 60.,,,D,Count intervals starting at zero steps.
+s08-P143-14,Copies yesterday’s result without checking.,,,x,Use the written cue on the new value.
+s08-P144-15,"Yes, any number can vary.",,,A,Hold one sheet fixed and count once.
