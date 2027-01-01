@@ -9,11 +9,11 @@ credit: ours
 
 ## What the section does
 
-Revise the vote comparison first. Compare print with the jar count and speech excerpts, then the filmed speech and Pike’s complete recording. Leave the wheel exchange and close for day 104.
+Revise the vote comparison first. Compare print with the jar count and speech excerpts read aloud, then with the speech shown in five stills, then with Pike’s whole speech read aloud. Leave the story’s last conversation and Pike’s last line for day 104.
 
 ## How the days run
 
-Cue a shared player, captions, transcripts and numbered stills from the actual shots. Keep each short exit clip separate. Give print first and replay twice in all. A live reading or paper still supports practice only. Leave missing comparisons open.
+The course recording and film are not made yet. You can teach all three days without them. The Reading script marks every pause, stress and sound. Record it on any phone or read it live, the same way each time. The numbered stills, read with the script, stand in for the film. Give print first and play everything twice. Note “live,” “recorded” or “stills” on the unit record. What moves between shots stays open until there is a film. Keep the script away from students, since it shows what they listen for.
 
 Give each student a numbered folder, pencil and released print. Keep fresh sheets sealed until the corresponding half slip. Close other materials except named sources. At home an adult takes the partner role. Permit a written turn or a public pass. Leave unheard performance open.
 
@@ -25,4 +25,6 @@ Count nearly and not yet together. Above a third, model the priority for everyon
 
 ## Content notes
 
-Warn before reading about war deaths, exclusion and enslavement. The state could sell people into slavery. Never reenact harm or ask anyone to represent a people or share a loss. Allow a pause or later writing. Stop slurs immediately and check privately with anyone hurt.
+Tell the class that the pages touch on exclusion, and that the Pericles speech honors people killed in war. Athens also held people in slavery. Anyone may pause, pass or write later. Never ask anyone to represent a people, share a loss or tell a family’s citizenship story. Nobody speaks or writes as an enslaved person, an enslaver or anyone barred from the vote. Reading Doro’s printed lines aloud is fine. Don’t have students act out the laughter at the speaker. If someone uses a slur or mocks a people, stop it at once, say that it is not used here and go on. Check privately with anyone hurt.
+
+Name who did the excluding. Athenian citizen men made and kept the rules that shut out women, resident foreigners and the people they enslaved. Doro runs the family’s orders and asks the question that matters, and she has no vote. Treat praise as a claim. Testing “private disputes” on day 93 shows where the speaker’s claim applies, not that it was true for everyone. The story’s note says many households held enslaved people and this story shows none. Say so if students ask who is missing. The section 4.1 opener has the full note and its sources.
