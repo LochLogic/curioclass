@@ -1959,3 +1959,5 @@ chemistry,3,key,2027-01-01,fail,yes,docs/reviews/chemistry/answer-key-chemistry-
 chemistry,3,key,2027-01-01,fail,partial,docs/reviews/chemistry/key-read-u3-20270101-a.md,chemistry-u03-20270101-1,"The scoring note for day 40 task s03-T2a requires scattering, which its question does not ask for, so a right answer is marked incomplete.; not settled: s03-X34; answer seen before reveal: s03-R1, s03-R2"
 chemistry,3,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-u3-20270101-b.md,chemistry-u03-20270101-2,"The printed coast sheet (u03-3/coast.md) lacks the sentence Show how water faces each ion, which the s03-T1a scoring note requires."
 chemistry,3,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-settle-u3-20270101-a.md,chemistry-u03-20270101-2,
+chemistry,4,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-u4-20270101-b.md,chemistry-u04-20270101-1,
+chemistry,4,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-read-u4-20270101-a.md,chemistry-u04-20270101-2,
