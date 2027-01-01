@@ -15,7 +15,7 @@ B. According to the clerk’s morning list, the workshop has three panes of glas
 
 **Conquest.** Bandanese traders dealt with many buyers. In 1621 Dutch forces pursuing a nutmeg monopoly killed, enslaved and expelled Bandanese people. Some survivors tried to retake their homes.
 
-**Plantations.** Dutch officials assigned enslaved people to plantations. Managers forced them to cultivate nutmeg. Dutch traders also bought enslaved people in Africa and forced them across the Atlantic for sale in the Americas. These were distinct routes of coercion.
+**Plantations.** Dutch officials assigned enslaved people to Banda’s plantations. Managers forced them to grow nutmeg and could also buy enslaved people for private work. Separately, Dutch traders bought enslaved people in Africa and forced them across the Atlantic for sale in the Americas.
 
 Peter V. Lape (2000), p. 139, Westfries Museum, 1621 and Exploitation, and Rijksmuseum, Atlantic trade history, paraphrased.
 
@@ -27,7 +27,7 @@ Inside Indonesia, 2024, and Banda Journal, paraphrased.
 
 Westfries Museum, Echo, paraphrased.
 
-A museum draft makes Banda’s plantations and the Atlantic crossing one journey. It says conquest ended Bandanese community life. Correct both claims. Explain how conquest let the Dutch control nutmeg production by force. Distinguish Dutch buying and selling of enslaved people across the Atlantic. Use one detail from Banda Eli.
+A museum draft joins Banda’s plantations and the Atlantic crossing in one journey. It says conquest ended Bandanese community life. Correct both claims. Explain how conquest enabled forced nutmeg cultivation, who could buy enslaved people there and for what work. Distinguish Dutch buying and selling of enslaved people across the Atlantic. Use one Banda Eli detail.
 
 ____________________________________________
 
