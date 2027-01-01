@@ -1,0 +1,46 @@
+STATUS: FAIL
+Line: section math-grade-7 2.4
+
+I read the section plan in full, all ten non-day pieces, the unit plan, the applicable course rules and the relevant ledger rows. The mathematical sequence is coherent, the graph coordinates agree with the intended relationships, and the four exits preserve the unit plan's principal demands. Three faults remain in the repair instructions, instructional-minute accounting and combined-calendar evidence. The section needs a fix round before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `opener.md:22,32` and `u02-4.md:107` | FIRM | one-adult | The prescribed scan assumes 15 students have calculated an area and another 15 have calculated a cart rate. The same opener assigns only the largest group to repair when few miss, with the others working on Starts and traces. For example, with six students needing Drawing, the other 24 have no repair answer to show. The prescribed 30 × 3 = 90 seconds of scanning cannot produce 30 repair observations. This also contradicts the one-mark-per-student direction in `handbacks.csv:35,37`. | Scan the assigned repair response for each student receiving repair and the starting value of trace A for everyone working independently. Allocate three seconds per student, 90 seconds total, distributed across the available work intervals according to actual group sizes. Keep the 150 + 30 and 100 + 20 second split when both panels are needed. Update the plan and day 26 together. |
+| `u02-4.md:87,107,131,154,178` | FIRM | content | The four days reserve two core minutes each for scale questions coded solely `7.G.A.1` in `items.csv:278,285,292,300`. The four `days.csv` rows allocate 45 major minutes apiece, excluding the opening. `frame.md:19` requires an explicit grade 7 major-code activity and its time before connected geometry qualifies. The section currently establishes at most 4 × (45 − 2) = 172 of its claimed 180 major minutes even before considering repairs. | Preserve the scale questions. Make those two minutes explicitly connect scale and proportionality by having students identify the output-per-input constant, write or use its proportional equation and check units. State the applicable `7.RP.A.2b` or `7.RP.A.2c` activity in each day block and corresponding item. If those minutes remain geometry alone, send the allocation discrepancy up for correction. |
+| `robots.md:51-59`, `opener.md:38-45`, `u02-4.md:204` | FIRM | lost | The combined-calendar comparison is collected, individually marked and used to select repairs. Its question asking which robot is faster and how steepness establishes this has no corresponding item row. `s02-P28-2` and `s02-P28-3` cover distances and speeds. `s02-P28-5` concerns the different 11 and 14 meter-per-minute robots. `LESSON-DAY.md:54-56,291-294` and `DEFAULTS.md:10` require a row and key for every student question. | Add a combined-calendar practice item for the faster-robot decision and steepness explanation, using the existing common-axis graph. Reference it on page 2 and in the combined route. Keep the two existing distance and speed items and the separate practice record. |
+| `u02-4.md:5-7` | SOFT | other | The header links the unit but leaves the section's day range, kind counts and plan designation to the facts link. `UNIT-PLAN.md:238-239` names these header fields. | Add the course, days 26 to 29, three Understanding days, one Application day and “A plan, not a lesson.” Use the generated facts mechanism where applicable. |
+| `u02-4.md:196` | SOFT | other | The access provisions cover enlarged and tactile graphs, reading and a scribe. The reading-load statement gives no approximate quantity and leaves the alternative to folding implicit. | State the approximate longest independent reading load and offer separate covered graph panels for students who cannot fold a sheet. |
+
+Counts: 3 FIRM, 2 SOFT.
+
+**Data fixes for the lead**
+
+- `handbacks.csv:35,37`, rows `25 → 26`, `s02-X25a` and `s02-X25b`, `On your own`. Replace “Scan one mark per student” with “Scan one assigned repair mark per returning student and the starting value of trace A for each other student.”
+- `items.csv`, preserve the IDs and geometry retrieval in `s02-P26-11`, `s02-P27-6`, `s02-P28-6` and `s02-P29-7`. Add the proportional equation or labeled constant to each stem and answer, respectively `L = 15c`, `y = 3x`, `95 = 19c` and `L = 16c` with meters and drawing centimeters identified. Retain the existing numerical computations and raise each item version. Record the corresponding proportional-reasoning connection in the section ledger.
+- Add `items.csv` row `s02-P27-12`, stretch `2`, unit `2.4`, day `27`, check `practice`, number `12`, code `7.RP.A.2b`, practice `Combined-calendar comparison`, judged `teacher`, skill `m7-proportional-graphs`. Stem “Which robot is faster? Explain how steepness shows the greater speed.” Answer “S travels 15 meters per minute against R's 9. On the same axes S rises farther in equal time.” Require the correct decision and an equal-time explanation on the shared scales. Accept equivalent reasoning. Give a nonmeeting sample that relies on height at unequal times. Add its corresponding `wrongs.csv` row with error `x` for comparing unequal times. Keep `s02-X28` blank on this calendar.
+
+**For the layer above**
+
+- `s02.md:26`, `days.csv:27-30`, `scope-and-sequence.md:140` and `frame.md:19` require reconciliation if the eight scale minutes remain geometry alone. The unit plan already deducts three geometry minutes from its original 765. Deducting another eight would give at most 754 major minutes out of 850 in this unit. Preserve the existing allocation if the section makes the qualifying proportional activity explicit.
+
+**For the layers below**
+
+- Carry the revised repair scan into `d026.md:57` and the proportional connections into all four independent blocks.
+- Carry the new combined-calendar item into `d027.md:91,99`.
+- The receiving page for the Graph 29 retry loses part of its promised handoff. Counted once in the days report.
+
+**Checked / not checked**
+
+- Read `lessons.txt` first, then the section, opener, Starts and traces, Scale and rate repair, Wire and copies, Robot paths, Turn the axes and Graphs 26 through 29.
+- Checked the four `days.csv` rows in all columns, associated items, wrong answers, standard parts, errors, materials, handbacks, hard-to-see entries, ledger, source map and source records. Checked the adjacent handoff instructions and private record.
+- Checked all four exit stems against their item rows. The section's exit wording agrees after the common practice label. The day headings, minutes, kit settings, preparation, marking, print counts and drop-first settings agree.
+- Checked the SVG coordinates, tick increments, labeled points and available grid ranges from source. The four traces, both wire views, both robot layouts and four exit graphs agree mathematically with the intended values.
+- Checked the reserved assessment work. E1's table tests are taught in `d020.md:45-57` and its graph distinctions in `d026.md:51-65`. E2's table, equation, diagram and verbal rate work appears in `d013.md:43-45`, `d014.md:43-57`, `d017.md:45-59` and `d027.md:43-61`. E4's point meanings are taught in `d026.md:43-65` and `d027.md:43-61`. I found no earlier copy of the reserved assessment cases in this section.
+- Verified the open preparation narratives for [lesson 10](https://im.kendallhunt.com/MS/teachers/2/2/10/preparation.html), [lesson 11](https://im.kendallhunt.com/MS/teachers/2/2/11/preparation.html), [lesson 12](https://im.kendallhunt.com/MS/teachers/2/2/12/preparation.html) and [lesson 13](https://im.kendallhunt.com/MS/teachers/2/2/13/preparation.html). They support the sequence and principal mathematical ideas. Errors E and H are identified as memory-based hypotheses in the unit register. I did not independently establish their frequency.
+- Both required day-shape reports returned zero off-engine days or plans. `frame.py check math-grade-7` returned zero failures.
+- The full filtered `lesson.py check` stopped because the sandbox had no usable temporary directory. The supplemental `lesson_course.py math-grade-7 26 29` check with printing disabled returned zero failures for the four days and ten pieces.
+- Printed pagination, physical handwriting space and classroom execution were not tested. No gated assessment sources, earlier reviews or build outputs were opened.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:math-grade-7:2.4": {"courses/math-grade-7/u02-4/axes.md": "611400b4c0f55450", "courses/math-grade-7/u02-4/graph-26.md": "b293eb3018c0a670", "courses/math-grade-7/u02-4/graph-27.md": "c5da7a34ad483cff", "courses/math-grade-7/u02-4/graph-28.md": "37025b80b4db913f", "courses/math-grade-7/u02-4/graph-29.md": "9417f042c2928fe8", "courses/math-grade-7/u02-4/opener.md": "27c832d7d6bdc5c6", "courses/math-grade-7/u02-4/robots.md": "e919164e62b93a96", "courses/math-grade-7/u02-4/split.md": "1f28e3ec45ac24e2", "courses/math-grade-7/u02-4/starts.md": "77bf5697e26ab5b5", "courses/math-grade-7/u02-4/wire.md": "da0efd5392e124c5", "docs/courses/math-grade-7/u02-4.md": "145da0a8754f2046"}} -->
