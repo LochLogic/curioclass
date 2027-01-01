@@ -998,8 +998,8 @@ s09-X130,The log proves Earth moves.,,,D,Maragha revised planetary mathematics w
 s09-X131,The lights prove Earth moves.,,,D,telescopic inference of bodies orbiting Jupiter supported by continued proximity and relative shifts against the star background | one supported dependency for Galileo | compare predicted positions with Tycho’s measurements | link the mismatch to Kepler’s mathematical revision to an ellipse around the Sun
 s09-X131,Kepler made every observation himself.,,,E,telescopic inference of bodies orbiting Jupiter supported by continued proximity and relative shifts against the star background | one supported dependency for Galileo | compare predicted positions with Tycho’s measurements | link the mismatch to Kepler’s mathematical revision to an ellipse around the Sun
 s09-X132,A heading tells us exactly how far west we are.,,,F,"roomier hulls for cargo or supplies | link a sail arrangement to maneuvering | charts for routes or hazards, compass direction and star heights for latitude | longitude limit"
-s09-X133,The post governed both towns.,,,L,something the map does show such as the post or the route or the towns |that it shows neither common rule nor shared culture inland
-s09-X133,Both towns had the same culture because they were nearby.,,,I,something the map does show such as the post or the route or the towns |that it shows neither common rule nor shared culture inland
+s09-X133,The post governed both towns.,,,L,"accurate inference from the 1674 key (post, route or equivalent) | no evidence of common inland rule | no evidence of shared inland culture"
+s09-X133,Both towns had the same culture because they were nearby.,,,I,"accurate inference from the 1674 key (post, route or equivalent) | no evidence of common inland rule | no evidence of shared inland culture"
 s09-X134,One discovery settles it.,,,D,common measure |evidence for both |geographic limit
 s09-X134,All residents gained.,,,J,common measure |evidence for both |geographic limit
 s09-X134,The channel alone caused growth.,,,I,common measure |evidence for both |geographic limit
@@ -1021,10 +1021,10 @@ s09-A1,Belief explains commercial success.,,,A,"migration, shipping and commerce
 s09-A1,Shares remove loss.,,,B,"migration, shipping and commerce |global trade and shared remaining loss |both painters and microscopy supported materially |gains contrasted with force and survival"
 s09-A1,Culture needs no resources.,,,C,"migration, shipping and commerce |global trade and shared remaining loss |both painters and microscopy supported materially |gains contrasted with force and survival"
 s09-A1,Everyone prospered.,,,J,"migration, shipping and commerce |global trade and shared remaining loss |both painters and microscopy supported materially |gains contrasted with force and survival"
-s09-A2,One view proves everything.,,,D,checks and revision |telescope prediction with two surviving rivals |microscopy and changed description |distinct contributions
-s09-A2,Galileo began all science.,,,E,checks and revision |telescope prediction with two surviving rivals |microscopy and changed description |distinct contributions
-s09-A2,The cork revealed viruses.,,,K,checks and revision |telescope prediction with two surviving rivals |microscopy and changed description |distinct contributions
-s09-A2b,They knew exact longitude.,,,F,both design effects |navigation use and limit
+s09-A2,One view proves everything.,,,D,checks and revision | telescope prediction with two surviving rivals | explains how magnification resolves structure hidden by apparent continuity or equivalent reasoning | contrasts Galileo testing models with Kepler fitting paths around the Sun
+s09-A2,Galileo began all science.,,,E,checks and revision | telescope prediction with two surviving rivals | explains how magnification resolves structure hidden by apparent continuity or equivalent reasoning | contrasts Galileo testing models with Kepler fitting paths around the Sun
+s09-A2,The cork revealed viruses.,,,K,checks and revision | telescope prediction with two surviving rivals | explains how magnification resolves structure hidden by apparent continuity or equivalent reasoning | contrasts Galileo testing models with Kepler fitting paths around the Sun
+s09-A2b,They knew exact longitude.,,,F,both design effects | navigation use and why the aids could not fix longitude
 s09-A3,Ming both dates.,,,G,"one location per empire (six) |correct dates including both dynasties |keyed territory, post and route"
 s09-A3,Shade all southern Africa for the Dutch post.,,,L,"one location per empire (six) |correct dates including both dynasties |keyed territory, post and route"
 s09-A3b,One dynasty and boundary fit both dates.,,,G,dated dynasties and rejection of fixed extent
@@ -1059,7 +1059,7 @@ s09-P133-2,The distance proves common rule.,,,I,"regional positions, two interva
 s09-P133-3,North fixes the longitude.,,,F,"coordinates and matching arrows, one accurate equipment link"
 s09-P133-4,The river appoints inspectors.,,,I,"order, position and possible oversight"
 s09-P133-5,The photograph proves past control.,,,I,"visible features, need for historical evidence"
-s09-P135-2,The canal guarantees everyone heard.,,,I,"access to vote, independent receipt evidence for each district"
+s09-P135-2,The canal guarantees everyone heard.,,,I,"access to the vote | independent evidence of receipt | only when assigned error D, independent receipt evidence from the second district"
 s09-P135-3,It documents every Japanese visit.,,,x,distinct setting limits inference
 s09-P135-4,Restrictions ended all visits.,,,H,"relevant Japan passage, condition and permitted contact"
 s09-P135-5,Every boat arrived at dawn.,,,M,"observed activity, time limit"
@@ -1086,7 +1086,19 @@ s09-P128-3,Neither owner loses because the kiln is shared.,,,B,shared loss and o
 s09-P128-4,Every printer received an advance and agreed freely.,,,J,"one assigned inference about loss, supplies or who benefited |explain why freedom to refuse remains unknown"
 s09-P128-5,The interview is a descendant’s own account.,,,x,correct source label and one detail from each |distinguish the photographer’s research and museum summary from community members’ own accounts
 s09-P128-6,Both accounts tell us exactly what every descendant remembers.,,,x,an additional detail and an open question
+s09-P134-2,Bridges are bad.,,,x,objection with a reason
+s09-P134-3,The road made everyone speak two languages.,,,I,dated expansion | distinguishes road access from the council’s language decision
+s09-P134-4,The triangle marks the entire valley as governed territory.,,,L,one assigned symbol or decision explained with evidence
+s09-P134-5,The interview date dates the conquest.,,,x,sourced change and continuity with defensible timing
+s09-P134-6,Higher sales describe everyone’s experience.,,,J,affected people and a fair opposing reason
 s09-P126-7,Fewer buyers always raise prices.,,,x,lower demand and uncertain price
 s09-P128-7,Sharing cancels the loss.,,,B,both owners still lose a share because each had a stake
 s09-P128-8,Interest alone supplies everything.,,,C,identify a material the payment could cover and its use
 s09-P128-9,Both must have earned money.,,,J,identify Lia and explain why Jo’s payment cannot establish Lia’s earnings
+s09-P133-6,East fixes longitude.,,,F,both starts and east arrows | longitude unknown from heading
+s09-P135-6,Every reader gained orders.,,,J,evidence of outcomes for others beyond receipt
+s09-P135-7,The canal chose the ward.,,,I,actor and decision beyond location
+s09-P135-8,The print run proves arrival.,,,D,independent evidence at destination
+s09-P135-9,Profits prove workers gained.,,,J,separate evidence of worker outcomes
+s09-P135-10,The road decides where to stop.,,,I,actor and decision beyond location
+s09-P135-11,Every guest agreed.,,,M,one mediated reply | other voices unknown

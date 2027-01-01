@@ -9,7 +9,7 @@ credit: ours
 
 <style>body.student {font-size:12pt;line-height:1.16} .student p {margin:.32em 0} svg {max-width:100%}</style>
 
-The north reopened after rates fell but southern layoffs defeat the claim about every district. Timing alone cannot prove cause. Accept any supported correction explaining why the detail matters.
+Cheaper borrowing could help the northern firm afford reopening and hiring. Northern employment rose, but the southern decline rules out gains everywhere. The timing cannot isolate the effect of rates from other causes. Require the borrowing link, the contrary total and a limit on causal certainty.
 
 Possible errors
 

@@ -7,6 +7,8 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Revision
 
+<style>body.student, .student .foot { font-size: 12pt; }</style>
+
 Invented details. Use your letter only.
 
 A. New road
