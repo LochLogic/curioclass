@@ -10,9 +10,14 @@ credit: ours
 
 Name ____________________   Date __________
 
-Invented for practice. A liquid loses 0.4 g while a linked gas trap gains 0.4 g. Each display changes in steps of 0.1 g.
+Invented for practice. A gas trap collects gas from a liquid. Display step 0.1 g.
 
-Draw a small boundary and a larger one. Label the change for each.
+| Part | Before | After |
+|---|---|---|
+| Liquid | 24.8 g | 24.4 g |
+| Trap | 18.2 g | 18.6 g |
+
+Draw boundaries around the liquid and around both parts together. Calculate and label the changes for the liquid, the trap and both together.
 
 {tall}
 

@@ -18,4 +18,8 @@ Mark the adult actions and the opening point. Watch from your seat with protecti
 | Mixed and closed | ______ | ______ | __________ |
 | Open | ______ | ______ | __________ |
 
-Copy the posted readings onto clean paper after washing.
+After washing, leave the bag grid behind. Copy the table from the display into your clean notebook. File this clean copy in your model folder.
+
+## Grade 7 atom account
+
+The same atoms regroup. Count gas inside a closed boundary. If atoms escape, locate them beyond the boundary and keep them in the total.

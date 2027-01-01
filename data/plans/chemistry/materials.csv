@@ -2,7 +2,7 @@ material,made_day,used_days,kept_in,per,note,scored
 notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 42 43 44 45 46 47 48 49 50 51 53,folder,student,Pencil and dated model sheets. Put away after selection on day 15.,no
 question board,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,wall,room,Keep questions and successive class sketches. Expose only the clean consensus at assessment.,no
 plain table,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,folder,student,Issue folded. Open only assigned rows until day 8. Clean copy for assessment.,no
-paper counters,2,2 6 7 10 11 16 42 44 53,envelope,pair,Cut from the paper counters sheet on day 2. Kept for the unit.,no
+paper counters,2,2 6 7 10 11 16 42 53,envelope,pair,Cut from the paper counters sheet on day 2. Kept for the unit.,no
 model sheets,2,2 3 4 5 6 7 8 9 10 11 12 13 14,folder,pair,Two reusable sheets and pencils per pair.,no
 sulfur record,8,8 10 13 14 15 16,folder,student,"Written cue day 10, revise day 13, seal day 14.",yes 15
 transfer packet,15,15 16 17,folder,student,Fresh folded check. Return both transfers with written feedback before revision.,yes 16
@@ -36,7 +36,7 @@ evidence envelopes,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14,class file,room,Two. One h
 returned Force sheet with Metal sketches and ticket,6,6,folder,student,Return the intact day 5 packet with a private cue. No new printing.,no
 response prompt masters,16,16,class file,room,One reusable covered prompt per assigned branch without copies.,no
 sealing label,14,14,folder,student,Seal the finished sulfur record on day 14. Leave it closed through day 15.,no
-opaque covers,15,15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 52,class file,room,Hide the board and any report or prompt not yet released.,no
+opaque covers,15,15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 52,class file,room,Hide the board and any report or prompt not yet released.,no
 investigation account,24,24 25 29 30 31,folder,student,"Include revised plan, repeats and graphs. Written feedback day 25, revision day 29.",yes 30
 conductor draft,26,26 27 28,sealed folder,student,Unscored preparation. Return with a written cue day 27. Score only the day 28 spoken revision unchanged in the day 30 communication packet. The teacher keeps private notes.,no
 communication packet,28,28 29 30 31,folder,student,Written feedback before day 29 revision. Attach oral record unchanged.,yes 30
@@ -134,10 +134,11 @@ independent panel 38,38,38,folder,student,panel-38.md. Release only the assigned
 independent panel 39,39,39 41,folder,student,panel-39.md. Hold separately after day 39 and return privately on day 41 for the branch measurement retry.,no
 repair choices,41,41,class file,room,repair.md. One display master or one home copy. Record group beside notebook counts. Cover last table until the second attempt.,no
 particle counts follow-up,45,45,folder,student,courses/chemistry/u04-1/readiness.md. Use with courses/chemistry/u03-3/notation.md.,no
-bag procedure strip,42,42 43 49 50,folder,student,procedure.md. Keep only the clean copy.,no
+bag procedure strip,42,42 43 49 50,folder,student,"procedure.md. Day 42 uses one disposable bag grid at the station and one clean notebook table per student. File only the clean copy for days 43, 49 and 50.",no
+bag grid,42,42,class file,student,One disposable station grid matching the Bag procedure strip. Leave at the station.,no
 bag a,42,42 43 49 50,class file,room,bag-a.md. Reveal in stages.,no
 catch record,43,43 50,folder,student,catch.md. ,no
-coefficient frames,44,44 45,folder,student,frames.md. ,no
+coefficient frames,44,44 45,folder,student,"frames.md. Use notebook counters, two N and six H per student for the completed model. Keep the two retry lines for day 45.",no
 counted strips,45,45 46 53,folder,student,groups.md. ,no
 conversion frames,46,46 47 53,folder,student,conversion.md. ,no
 reacting masses,47,47 48 50 51 53,folder,student,masses.md. ,no
@@ -152,8 +153,8 @@ separation puzzle,53,53,folder,student,puzzle.md. Display the shared givens and 
 reaction drafts,52,52 53,folder,student,Two student sheets. Written feedback after day 52 and private revision before scoring after day 53.,yes 53
 fresh assessment packet,52,52,folder,student,"Print report with T1 and T2, then T3 and T4 on sheet two. Leave drawing space and an empty two-row table.",no
 bag kit,42,42 49,class file,room,"Twelve slack 1 L zip bags including trials and spares. Per run use 0.5 g baking soda, 10 mL household vinegar at most 5 percent acidity, internal cup and tray. Three 0.1 g balances, check objects, measuring spoons and marked measures.",no
-protection and cleanup,42,42 49,class file,room,"Stock sheets, eyewash, splash goggles, nonlatex aprons and nitrile gloves for all plus replacements. Station pens, waste containers, soap, towels and approved goggle cleaner.",no
-model folder,42,42 43 44 45 46 47 48 49 50 51 53,folder,student,"Dated drawings, tables, paper counters, blank boards, paper and pencil.",no
+protection and cleanup,42,42 49,class file,room,"Stock sheets, eyewash, splash goggles, nonlatex aprons and nitrile gloves for all plus replacements. Station pens, waste containers, soap, towels and approved goggle cleaner. Day 42 needs station grids, ten student washing stations and a separate adult sink.",no
+model folder,42,42 43 44 45 46 47 48 49 50 51 53,folder,student,"Dated drawings, tables, paper counters, blank boards, paper and pencil. One opaque cover per student on days 42 to 44. Day 44 uses individual notebook circles for counters.",no
 question board and class table,42,42 43 44 45 46 47 48 49 50 51 53,class file,room,Cover for independent checks.,no
 calculator,45,45 46 47 48 49 50 51 52 53,folder,student,Clear stored work.,no
 link chart,48,48 51,class file,room,Use seating order. Mark one missing link on day 48 and newly resolved gaps on day 51.,no
