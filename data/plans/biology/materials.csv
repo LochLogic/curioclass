@@ -215,7 +215,7 @@ Offline station,142,142 143 144 145 146 147 148 149 150 151 152 153 154 155,devi
 Cod record,141,141 144,covered board,room,Reusable display. Reveal only the current panel.,no
 Cause table,141,141 146 148,covered board,room,Reusable display. Reveal only the current panel.,no
 Inlet map,142,142,covered board,room,Reusable display. Reveal only the current panel.,no
-Quota grid,143,143 144 145,covered board,room,Reusable display. Reveal only the current panel.,no
+Quota grid,143,143 144 145,offline station,group,Print one reusable step table per trio from the section 10.1 Quota grid (ten sides for 30 students). Keep Next comparison covered until day 144. Each student checks all three rows in a notebook before entry.,no
 Fleet trials,145,145,covered board,room,Reusable display. Reveal only the current panel.,no
 Gear account,146,146 147 148 149 150,covered board,room,Reusable display. Reveal only the current panel.,no
 Loss trials,146,146 147,covered board,room,Reusable display. Reveal only the current panel.,no

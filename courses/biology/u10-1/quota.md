@@ -8,7 +8,7 @@ credit: ours
 
 # Quota grid | Invented for practice
 
-Name ___ . Work in metric tons. Each season take the smallest of demand, quota and starting stock. Add seven to starting stock unless it is zero. Subtract catch. Carry the close forward.
+Keep this station copy blank. Record each row and answer in your notebook. Work in metric tons. Each season take the smallest of demand, quota and starting stock. Add seven to starting stock unless it is zero. Subtract catch. Carry the close forward.
 
 | Start | Gain | Demand | Quota | Catch | Close | Hand check |
 |---|---|---|---|---|---|---|

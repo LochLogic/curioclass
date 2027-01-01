@@ -16,4 +16,6 @@ check: readiness
 
 ## Teacher
 
-Use the original day 140 leaf once. Return it after the day 141 hook. Sort the product and the habitat pathway separately. Count nearly and not yet together. Above one third teach everyone. Otherwise meet the affected group while others begin their personal models. Spend five minutes contrasting sums and products, then five tracing the effect of withdrawal on habitat.
+Sort the day 140 product and habitat findings separately. After the day 141 hook, begin the five-minute total-use comparison with Show: jot. Give everyone 15 seconds to link trips and catch with an arrow. Scan every arrow in 90 seconds while students reopen the original leaf and compare totals. Correct omissions or reversals in 15 seconds, modeling the direction for all if more than a third missed.
+
+Count nearly and not yet together. If more than a third missed either readiness finding, teach everyone. Otherwise meet the affected students while others develop personal models for eight minutes. Finish the comparison with three minutes on sums versus products. Spend five minutes tracing withdrawal to habitat loss. Do not collect again.

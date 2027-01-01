@@ -23,4 +23,8 @@ Use this invented Cause table. Show only the table before students compare.
 
 Strike deaths fell by one and entanglement deaths by two. Keep the other three categories separate.
 
-Day 146 follow-up for a missed richness box, invented for practice. During the first two minutes of each paper prediction turn, replace the second protection sketch with a private count. Give [[s10-P145-7]] independently. After one minute check ten boards in 50 seconds. In ten seconds confirm two versus four species despite four individuals each.
+## Day 146 follow-up
+
+On both schedules, show only the prompt below to students who still miss the richness box. Replace their second protection sketch in each eight-minute paper prediction turn. Allow 60 seconds for independent responses, 50 to check ten boards and ten to confirm privately that four individuals represent two species versus four. Keep six minutes for the remaining predictions.
+
+**Display only this prompt.** Invented for practice. [[s10-P145-7]]
