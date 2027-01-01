@@ -103,7 +103,7 @@ The objection treats silence as a ban. In McCulloch the Court explains why the C
 
 ## Day 99
 
-**Practice 1.** The club favors longer shows. A contrary visitor defeats its claim about everyone.
+**Practice 1.** The claim about everyone fails. The club gains from longer shows and some visitors want shorter ones.
 
 **Look for.** Interested source and contrary evidence linked to a judgment. **Cue.** Look for one exception.
 
@@ -131,7 +131,7 @@ The objection treats silence as a ban. In McCulloch the Court explains why the C
 
 **Look for.** Reason from both credited sources to the new proposal with a specific strength and limitation. **Cue.** Identify the granted end, then test the connection.
 
-**Practice 8.** I would replace an eight-year service cap with a limit on elections. North’s prior 31 months trigger the tighter rule.
+**Practice 8.** I would replace an eight-year service cap with a limit on elections. Lake could serve 21 months of another term and still win twice.
 
 **Look for.** One specific correction or refinement justified by a relevant detail for the chosen answer. **Cue.** Point from the detail to the revision.
 
