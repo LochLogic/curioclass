@@ -438,3 +438,40 @@ s03-P33-7,The evaporated water stops existing.,,,A,Check the marked evidence bef
 s03-P35-4,The spare proves moisture alone caused the difference.,,,M,Check for a claim that ignores the slope change.
 s03-P35-4,Count hidden and lost grains as zero.,,,x,A missing view or a loss beyond the scale is not a measured zero.
 s03-P36-5,Pair 1 tests stirring alone even though salt changes to chalk.,,,M,The material changes along with stirring.
+s04-X42,Atoms disappear on leaving the first chamber.,,,A,Use only for this reasoning. Count a carried error once.
+s04-X42,Gas has no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-X43,Oxygen turned into nitrogen.,,,C,Use only for this reasoning. Count a carried error once.
+s04-X43,Leave out gas because it weighs nothing.,,,D,Use only for this reasoning. Count a carried error once.
+s04-X44,Change NO to NO₂ to balance.,,,B,Use only for this reasoning. Count a carried error once.
+s04-X44,Convert spare O atoms into N.,,,C,Use only for this reasoning. Count a carried error once.
+s04-X45,Equal counts always weigh the same.,,,F,Use only for this reasoning. Count a carried error once.
+s04-X45,3.011 × 10²³ becomes 30.11 × 10²¹ by one shift.,,,H,Use only for this reasoning. Count a carried error once.
+s04-X45,Two groups of 3.011 × 10²³ give 6.022 × 10⁴⁶.,,,I,Use only for this reasoning. Count a carried error once.
+s04-X46,0.250 mol must be 0.250 g.,,,E,Use only for this reasoning. Count a carried error once.
+s04-X46,Grams times g/mol give moles.,,,G,Use only for this reasoning. Count a carried error once.
+s04-X47,"The masses are 2 g, 1 g and 2 g because those are the coefficients.",,,J,Use only for this reasoning. Count a carried error once.
+s04-X48,Reject it because all four coefficients require equal gram amounts.,,,J,Use only for this reasoning. Count a carried error once.
+s04-X49,The falling display proves atoms disappeared.,,,A,Use only for this reasoning. Count a carried error once.
+s04-X50,Matter disappeared.,,,A,Use only for this reasoning. Count a carried error once.
+s04-X50,Gas adds no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-X50,One match proves all reactions conserve mass.,,,K,Use only for this reasoning. Count a carried error once.
+s04-X51,Two grams split into one gram of each product because of the coefficients.,,,J,Use only for this reasoning. Count a carried error once.
+s04-T1,Change the product to MgO₂.,,,B,Use only for this reasoning. Count a carried error once.
+s04-T1,O becomes Mg.,,,C,Use only for this reasoning. Count a carried error once.
+s04-T1,Oxygen gas has no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-T2,One mole always weighs one gram.,,,E,Use only for this reasoning. Count a carried error once.
+s04-T2,Multiply 4.86 g by 24.3 g/mol to get moles.,,,G,Use only for this reasoning. Count a carried error once.
+s04-T3,Twice as many moles means twice as many grams.,,,J,Use only for this reasoning. Count a carried error once.
+s04-T3,Equal moles must weigh equally.,,,F,Use only for this reasoning. Count a carried error once.
+s04-T4,The difference proves atoms were destroyed.,,,A,Use only for this reasoning. Count a carried error once.
+s04-T4,One run proves the law everywhere.,,,K,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Y disappears.,,,A,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Change Y₂ to Y.,,,B,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Y becomes X.,,,C,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Y₂ has no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-P53-2,15.6 g always gives 15.6 mol.,,,E,Use only for this reasoning. Count a carried error once.
+s04-P53-2,Multiply grams by g/mol to get mol.,,,G,Use only for this reasoning. Count a carried error once.
+s04-P53-3,Equal moles of X₂ and X₂Y must weigh equally.,,,F,Use only for this reasoning. Count a carried error once.
+s04-P53-3,Two X₂ per Y₂ means two grams per gram.,,,J,Use only for this reasoning. Count a carried error once.
+s04-P53-4,One run proves all others.,,,K,Use only for this reasoning. Count a carried error once.
+s04-X53,One reading settles every case.,,,K,Use only for this reasoning. Count a carried error once.
