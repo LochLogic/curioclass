@@ -140,3 +140,12 @@ day,idea,kind,note
 139,A single misplaced vertex can affect several later lengths.,hidden,Compare the first plotted point with the given pair before judging reasoning from the drawing.
 140,A correct comparison of balances can hide a mistaken comparison of debt sizes.,hidden,Check which row compares positions and which compares distances from zero.
 141,A successful correction can depend on a cue that is absent on a fresh case.,hidden,Close the corrected work before asking for the same decision on a different case.
+142,Expected differences before measuring,hidden,Matching observations can occur even when the question allows variation.
+143,Identical measurements from different objects,picture is enough,A vertical stack preserves the count and the measured position.
+144,Equal ranges with different concentrations,picture is enough,The same endpoints can enclose a peak or a gap.
+145,An edge shared by two bars counts once,picture is enough,The lower endpoint rule places a boundary reading in exactly one interval.
+146,Exact readings hidden inside one interval,hidden,Different minimum widths can occupy the same first bin.
+147,The total stays fixed while each pile changes,moves,Following each transfer distinguishes the count of places from the size of a pile.
+148,Several shortages can balance one excess,moves,Joining the shorter arrows compares their total distance with the long arrow.
+149,Opposite directions and positive distances,moves,Turning one strip preserves its length so the two contributions add.
+150,Equal means with different variability,moves,Paired outward moves keep the total fixed while increasing the distance sum.
