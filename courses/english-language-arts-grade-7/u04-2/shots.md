@@ -9,7 +9,7 @@ credit: ours
 
 Folder number __________   Date __________
 
-Match each still to the film. Mark light, color, frame edges, sharp detail and direction of view beside the words.
+Match each still to its paragraphs. Mark light, color, frame edges, sharp detail and direction of view beside the words.
 
 1. The approach, paragraph 38
 
