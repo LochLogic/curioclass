@@ -148,7 +148,7 @@ Two Amounts,90,90 91 92 93 94 104 108,folder,student,Reference or unscored worki
 argument map,96,96 97 99 100 101 102 103 107,folder,student,Reference or unscored working copy. Respect release order.,no
 argument guide,96,96 97 98 99 100 101 102 103 107,folder,student,Reference or unscored working copy. Respect release order.,no
 source log,99,99 100 101 102 103 107,folder,student,Reference or unscored working copy. Respect release order.,no
-shot list,94,94 104 108,folder,student,Reference or unscored working copy. Respect release order.,no
+shot list,94,94 95 104 108,folder,student,One duplex sheet with numbered stills. Keep for day 95 repair.,no
 media notes,93,93 94 95 104 108,folder,student,Reference or unscored working copy. Respect release order.,no
 dictionary,88,88 89 92 96 103 108,folder,student,Reference or unscored working copy. Respect release order.,no
 short argument,96,96 99,folder,student,Reference or unscored working copy. Respect release order.,no
@@ -163,7 +163,7 @@ partner feedback card,90,90 95 100 104 108,folder,student,Reference or unscored 
 family note,87,87,folder,student,Reference or unscored working copy. Respect release order.,no
 word notes,87,87 88 92 93 94 96 97 98 101 103 108,folder,student,Reference or unscored working copy. Respect release order.,no
 shared player,93,93 94 95 104 106 108,media station,room,"Test recordings, captions, films and replay. Defer missing comparisons.",no
-numbered stills,94,94 104 108,folder,student,Capture from actual film before use.,no
+numbered stills,94,94 95 104 108,folder,student,Copy all five film stills on the back of The speech shot list. On day 95 display Two Amounts 43 to 44 with still 2 and 49 with still 4 for repair.,no
 reading words,87,87 88 89 90,folder,student,Release only the portion for today.,no
 short models,96,96 97 98,folder,student,Release only the portion for today.,no
 writing page,96,96 100 101 102 103,folder,student,Release only the portion for today.,no
