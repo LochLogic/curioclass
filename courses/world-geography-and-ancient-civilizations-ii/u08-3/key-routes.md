@@ -7,7 +7,7 @@ credit: Curio Class
 ---
 # One new try letter key
 
-Teacher only. Keep off student copies. Use the assigned letter for all three rounds. Check the original inference against the student's own evidence, then check the changed case. For J and T use the dated observation, for V the reasoned choice. Accept equivalent supported explanations.
+Cut by route and fold shut. Keep the held section with the teacher. Pairs open their route in the last minute of round three and read only their letter. Check the original inference against the student's own evidence, then check the changed case. For J and T use the dated observation, for V the reasoned choice. Accept equivalent supported explanations.
 
 ## Maps
 
