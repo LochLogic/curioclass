@@ -438,3 +438,130 @@ s03-P33-7,The evaporated water stops existing.,,,A,Check the marked evidence bef
 s03-P35-4,The spare proves moisture alone caused the difference.,,,M,Check for a claim that ignores the slope change.
 s03-P35-4,Count hidden and lost grains as zero.,,,x,A missing view or a loss beyond the scale is not a measured zero.
 s03-P36-5,Pair 1 tests stirring alone even though salt changes to chalk.,,,M,The material changes along with stirring.
+s04-X42,Atoms disappear on leaving the first chamber.,,,A,Use only for this reasoning. Count a carried error once.
+s04-X42,Gas has no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-X43,Oxygen turned into nitrogen.,,,C,Use only for this reasoning. Count a carried error once.
+s04-X43,Leave out gas because it weighs nothing.,,,D,Use only for this reasoning. Count a carried error once.
+s04-X44,Change NO to NO₂ to balance.,,,B,Use only for this reasoning. Count a carried error once.
+s04-X44,Convert spare O atoms into N.,,,C,Use only for this reasoning. Count a carried error once.
+s04-X45,Equal counts always weigh the same.,,,F,Use only for this reasoning. Count a carried error once.
+s04-X45,3.011 × 10²³ becomes 30.11 × 10²¹ by one shift.,,,H,Use only for this reasoning. Count a carried error once.
+s04-X45,Two groups of 3.011 × 10²³ give 6.022 × 10⁴⁶.,,,I,Use only for this reasoning. Count a carried error once.
+s04-X46,0.250 mol must be 0.250 g.,,,E,Use only for this reasoning. Count a carried error once.
+s04-X46,Grams times g/mol give moles.,,,G,Use only for this reasoning. Count a carried error once.
+s04-X47,"The masses are 2 g, 1 g and 2 g because those are the coefficients.",,,J,Use only for this reasoning. Count a carried error once.
+s04-X48,Reject it because all three coefficients require equal gram amounts.,,,J,Use only for this reasoning. Count a carried error once.
+s04-X49,The falling display proves atoms disappeared.,,,A,Use only for this reasoning. Count a carried error once.
+s04-X50,Matter disappeared.,,,A,Use only for this reasoning. Count a carried error once.
+s04-X50,Gas adds no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-X50,One match proves all reactions conserve mass.,,,K,Use only for this reasoning. Count a carried error once.
+s04-X51,Two grams split into one gram of each product because of the coefficients.,,,J,Use only for this reasoning. Count a carried error once.
+s04-T1,Change the product to MgO₂.,,,B,Use only for this reasoning. Count a carried error once.
+s04-T1,O becomes Mg.,,,C,Use only for this reasoning. Count a carried error once.
+s04-T1,Oxygen gas has no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-T2,One mole always weighs one gram.,,,E,Use only for this reasoning. Count a carried error once.
+s04-T2,Multiply 4.86 g by 24.3 g/mol to get moles.,,,G,Use only for this reasoning. Count a carried error once.
+s04-T3,Twice as many moles means twice as many grams.,,,J,Use only for this reasoning. Count a carried error once.
+s04-T3,Equal moles must weigh equally.,,,F,Use only for this reasoning. Count a carried error once.
+s04-T4,The difference proves atoms were destroyed.,,,A,Use only for this reasoning. Count a carried error once.
+s04-T4,One run proves the law everywhere.,,,K,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Y disappears.,,,A,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Change Y₂ to Y.,,,B,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Y becomes X.,,,C,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Y₂ has no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-P53-2,15.6 g always gives 15.6 mol.,,,E,Use only for this reasoning. Count a carried error once.
+s04-P53-2,Multiply grams by g/mol to get mol.,,,G,Use only for this reasoning. Count a carried error once.
+s04-P53-3,Equal moles of X₂ and X₂Y must weigh equally.,,,F,Use only for this reasoning. Count a carried error once.
+s04-P53-3,Two X₂ per Y₂ means two grams per gram.,,,J,Use only for this reasoning. Count a carried error once.
+s04-P53-4,One run proves all others.,,,K,Use only for this reasoning. Count a carried error once.
+s04-X53,One reading settles every case.,,,K,Use only for this reasoning. Count a carried error once.
+s04-P42-1,The water atoms disappear.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-2,The particles cease to exist.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-3,I left the gas out because it has no mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-4,A lower reading proves atoms vanished.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-5,The mass is destroyed when gas appears.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-6,A drop proves atoms disappeared.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-1,Three pairs contain three atoms.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-2,I changed a subscript to add another copy.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-3,The gas contributes nothing to the combined mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-4,Carbon atoms disappear when the reading falls.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-5,The dot vanishes at the flask wall.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-6,7.3 g because gas has no mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-1,I circled the bond alone.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-2,Replace NH₃ with NH₆.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-3,One H₂F₂ replaces two HF groups.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-4,Two hydrogen atoms become oxygen.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-5,Replace one element with another to keep the total.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-6,Extra hydrogen turns into nitrogen.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-7,Only 8.6 g counts because gas is weightless.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-8,The O turns into C.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-9,Hydrogen turns into carbon.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-10,Neither pocket counts because gases have no mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-11,F₁₀ replaces the five pairs.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-12,The remaining oxygen turns into carbon.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-1,Two copies give NH₆.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-2,I counted seven shifts.,,,H,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-3,The exponent becomes twenty.,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-4,Both rows weigh the same because each has eight objects.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-5,I doubled the exponent to 46.,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-1,It reads 5.61 g.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-2,"It is 1,500,000 kg.",,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-3,Multiply 6 g by 12 g/mol to get moles.,,,G,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-4,The exponent becomes 69.,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-5,The masses must match.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-6,One mole weighs one gram so 42 g gives 42 mol.,,,E,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-1,Two H atoms turn into another element.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-2,The coefficient two makes the oxygen mass 2 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-3,Three H₂ groups mean 3 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-4,One mole of ammonia and one mole of nitrogen both weigh 17 g.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-1,The bubbles prove the same reaction occurs in every vial.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-2,The factor is one half going from 28 g to 56 g.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-3,Four product groups mean 4 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-4,Nine groups alone establish 9 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-1,The equation ratio gives 0.50 g ammonia directly.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-2,Change drop volume too.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-3,The gas adds no mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-4,The ratio gives 12 g of ammonia because it gives 12 mol.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-5,A display drop proves destruction.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-1,They are exactly equal.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-2,The range is the number of bags.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-3,The gas carbon vanishes.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-4,One agreement proves all reactions conserve mass.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-1,Five pairs contain five atoms.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-2,Two product groups give 2 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-3,Eight ammonia groups mean 8 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-5,Some X atoms change into another element.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-6,A matching repeat proves all reactions conserve mass.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-13,One H₄F₄ group replaces the HF groups.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-14,I traced only four H atoms.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-6,One A stands for all 56 g.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-7,Five of each means equal masses.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-8,7.3 × 10⁶ particles.,,,H,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-9,9 × 10¹² particles.,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-7,Equal counts mean equal mass.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-8,3,,,H,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-9,12,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-5,Two moles must weigh 2 g.,,,E,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-6,A gives moles when I multiply grams by g/mol.,,,G,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-5,The four groups mean 4 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-6,I added 140 and 24 to get 164 g ammonia.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-6,Seven moles in the equation give 7 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-5,Gas atoms disappear so mass must fall.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-6,It proves every case.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-7,The lower reading proves atoms vanished.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-4,The jar lost atoms for certain.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-5,Only 63 g counts because the gas weighs nothing.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-6,One matching dye test proves every reaction.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-7,The new drop proves atoms disappeared.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-8,One result guarantees every reading.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-7,A negative change means atoms vanished.,,,A,Oral comparison only. No paper to collect.
+s04-P53-10,"Five groups leave, so ten atoms disappear.",,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-11,H₆O balances the same way as three waters.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-12,One C can change to H during regrouping.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-13,The trap stays at 9.6 g because gas weighs nothing.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-14,One mole of hydrogen always weighs one gram.,,,E,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-15,Equal mole amounts must both weigh 2.5 g.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-16,Multiply 9.6 g by 32 g/mol to get moles.,,,G,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-17,The gram ratio is 1 to 3 to 2.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-18,Two matching trials prove every reaction conserves mass.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-9,3.5 mol means 3.5 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
