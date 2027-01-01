@@ -39,7 +39,7 @@ ___________________________________________________
 
 Reviewers read the requests from musicians with a lamp.
 
-Make it clear the readers used the lamp.
+Make it clear that the reviewers used the lamp.
 
 ___________________________________________________
 

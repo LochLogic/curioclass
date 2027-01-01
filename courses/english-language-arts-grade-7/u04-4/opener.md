@@ -9,13 +9,21 @@ credit: ours
 
 ## What the section does
 
-Keep the map and sources beside both handwritten drafts. Comment on order or reasoning after day 100 and on links, voice or closure after day 101. Save the dated peer question.
+Students turn day 99’s map into a 450 to 600 word recommendation for Bellwick. They draft on day 100, finish on day 101, revise from two readers’ comments on day 102 and edit sentences on day 103. The finished piece is frozen for scoring on day 107.
+
+Keep the map and sources beside both handwritten drafts. Comment on claim, order and reasoning after day 100 and on links, voice and ending after day 101. Save the dated peer question.
+
+Either answer can earn full credit, a drawing or an election. Day 101’s exit ticket finishes another writer’s argument, and that writer likes a drawing. Tell the class it is not a hint about theirs.
 
 ## How the days run
 
-Use one keyboard per writer for all 22 minutes on day 102. Revise the weak section first. Keep paper portions in order. Without a keyboard revise by hand and leave typing open. On day 103 reopen the revision on the same device. Save a separate dated publication and keep it unchanged. Return the separate language sheet and gloss with written cues on day 104.
+Use one keyboard per writer for all 22 minutes on day 102. Revise the weak section first. Keep paper portions in order. Without a keyboard revise by hand and leave typing open. On day 103 reopen the revision on the same device. Save a separate dated publication and keep it unchanged. Return the Sentence record and the day 103 exit ticket with written cues on day 104.
 
-Give each student a numbered folder, pencil and released print. Keep fresh sheets sealed until the corresponding half slip. Close other materials except named sources. At home an adult takes the partner role. Permit a written turn or a public pass. Leave unheard performance open.
+Give each student a numbered folder, pencil and released print. Keep fresh sheets sealed until the corresponding half slip. Close other materials except named sources. At home an adult takes the partner role. Permit a written turn or a public pass.
+
+Partner turns also work without a partner. In a group of three, two students read together or each takes forty seconds. A student alone rereads the draft as a newcomer and writes the question that reader would ask, or trades papers with you. The dated question still goes on the Feedback margins.
+
+These days use no recording and no picture. Anything you read aloud is also on a page or the board, so point to it for deaf and hard of hearing readers. Blind and low vision readers need their own large print or braille copy of whatever goes on the board, or your voice. Where a task asks for a mark, an arrow or a bracket, a reader may say or type the word, the label or the sentence number. Partner reading may be signed or done as written phrasing notes. Reading aloud is a choice, and an accent or stammer is never an error.
 
 ## The ideas and errors
 
@@ -25,4 +33,8 @@ Count nearly and not yet together. Above a third, model the priority for everyon
 
 ## Content notes
 
-Warn before reading about war deaths, exclusion and enslavement. The state could sell people into slavery. Never reenact harm or ask anyone to represent a people or share a loss. Allow a pause or later writing. Stop slurs immediately and check privately with anyone hurt.
+Tell the class that Ames and the constitution touch on who was shut out of public life in Athens, and that Athens also held people in slavery. Anyone may pause, pass or write later. Never ask anyone to represent a people or tell a family’s service, immigration or citizenship story. Nobody speaks or writes as an enslaved person, an enslaver or anyone barred from the vote. If someone uses a slur or mocks a people, a voice or an accent, stop it at once, say that it is not used here and go on. Check privately with anyone hurt.
+
+Name who did the excluding. Athenian citizen men made and kept the rules that shut out women, resident foreigners and the people they enslaved. A Bellwick argument may compare methods of choosing. It is never a case that shutting people out was right. The section 4.1 opener has the full note and its sources.
+
+Bellwick is invented. If talk turns to a real election, voting rule or neighborhood, return to the two editorials. Don’t ask how a student’s family votes or what it can afford.
