@@ -25,7 +25,7 @@ Do your assigned task on the back. Save the new check for verification.
 
 **Bend.** A curve starts at zero and passes through (1,5) and (3,45). Test it using the two positive inputs.
 
-**Challenge.** Make three matching rows at 23 per input. Add a fourth row that breaks the pattern.
+**Challenge.** Make three matching rows at 23 per input. Add a fourth row that breaks the pattern. Then choose a fractional rate. Make a table, equation and graph for it, changing one so they disagree.
 
 **New check.** Units only. Five equal strips share 205 marks equally. Give both labeled rates.
 
