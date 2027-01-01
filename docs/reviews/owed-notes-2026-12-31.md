@@ -485,3 +485,10 @@ Needs these reads leave for other sections:
 - **Owed forward:** day 89 must receive `s06-X88`. Day 83 returns E82 and both readings.
 - **Still thin:** `s06-P77d` (6.2) has two short demands, and its key never says where the interview stops.
 - **Browser checks:** two un.org pages, iwm.org.uk, coe.int, the USHMM Meed page (502), parliament.uk health page, Truman's September 23, 1949 statement.
+
+## Lessons skipped by the lanes over a source that would not open
+
+- **How it happens:** the writing job leaves out any day named by a source row marked "browser check", and the lane then counts the job as done. A section with a skipped day never reaches the contributor read by itself. After each writing job, compare the days on disk with the day list.
+- **World History I 145 (10.4), 149, 150 (10.5), 154 (10.6):** row `U10-moh`. Being replaced by Occom's own writing. Then reopen jobs 064 and 065.
+- **US History I 141 (9.1):** row `U9-pic`. Being replaced by another 1898 to 1902 record. Then reopen job 058. The 9.1 read needs day 141.
+- **World History II 75 (6.1):** source settled, job 044 reopened at the 6.4 hand-over.
