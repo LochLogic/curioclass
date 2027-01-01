@@ -15,13 +15,13 @@ credit: Curio Class. Historical sources credited in the text and course source l
 
 15th | “The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude.”
 
-**Grade 5 timeline revisited** National Archives and National Park Service, summaries.
+**Grade 5 timeline** Adapted from Curio Class, *Dates and scope*, day 132 (CC BY 4.0). National Archives and Sharon Harley, National Park Service.
 
-1869 | Stanton and Anthony organized for a federal amendment. Other campaigners focused on states.
+By 1912, nine western states had passed women’s suffrage laws. In 1916, women’s clubs appealed to Congress for a suffrage amendment.
 
-1919 | Congress proposed the amendment. Under Article V this route requires two thirds in each house and ratification by three quarters of the states.
+In 1920, ratification of the 19th Amendment barred governments from denying citizens the vote because of sex. Black women in the South still faced racist exclusion and violence. Barriers persisted into the 1960s as organizers pressed for federal action.
 
-1920 | State ratification completed formal approval. Governments could no longer deny citizens the vote because of sex.
+**Grade 11 timeline extension** National Archives, suffrage history and Article V. In 1869 Stanton and Anthony organized for a federal amendment. Others pursued state laws. Congress proposed the amendment in 1919. This route required two thirds in each house and ratification by three quarters of the states.
 
 **Access chart** Constitutional rule ______ Registration practice ______ Result ______ Why sex protection alone falls short ______
 

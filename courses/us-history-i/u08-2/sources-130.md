@@ -15,7 +15,7 @@ A1. Cleveland historical encyclopedia. Delegates founded the association in Clev
 
 A2. National Park Service timeline. Lucy Stone helped lead the new association with strong New England participation.
 
-A3. **Original** Association petition to Congress, February 6, 1872, National Archives. For Washington, DC, and the territories, “enact a law authorizing women who are citizens of the United States … to vote and hold office upon the same terms and conditions as men.”
+A3. **Original** Association petition to Congress, February 6, 1872, National Archives. For DC and territorial residents, “enact a law authorizing women who are citizens of the United States [...], to vote and hold office upon the same terms and conditions as men.”
 
 **Woman’s Christian Temperance Union**
 
@@ -31,4 +31,4 @@ C1. First minutes, July 21, 1896, summary. Equal delegations from a national lea
 
 C2. National Park Service history. The new Black women’s association elected Terrell and supported suffrage.
 
-C3. **Original** Mary Church Terrell to suffragists, February 18, 1898, Library of Virginia. “Through mothers’ meetings, which are a special feature of the work planned by the Association, much useful information … will be disseminated.” She also reports that the Tuskegee branch directed educational work on four plantations. Which effort belonged to each level?
+C3. **Original** Mary Church Terrell to suffragists, February 18, 1898, Library of Virginia. “Through mothers’ meetings, which are a special feature of the work planned by the Association, much useful information in everything pertaining to the home will be disseminated.” Terrell credits the Tuskegee branch with directing education on four plantations. Which effort belonged to each level?
