@@ -1862,6 +1862,10 @@ s08-P144-15,"Yes, any number can vary.",,,A,Hold one sheet fixed and count once.
 s08-P145-14,Only one dot at 46 centimeters.,,,B,Preserve each mark as its label shifts.
 s08-P145-15,Only a center.,,,Q,Read across every bin.
 s08-P146-15,The span still ends at 25 centimeters.,,,Q,Check both outermost dots.
+s08-P142-16,"2 and 2, because every note must match.",,,A,Fold two scraps differently and count both.
+s08-P142-17,How many keys are in the drawer?,,,A,Ask about each key instead of the whole drawer.
+s08-P143-15,"One dot each at 24, 26 and 27.",,,B,Check off every reading.
+s08-P144-16,The range is 5 centimeters because five values have dots.,,,Q,Subtract the smallest from the largest.
 s08-P147-5,Four distinct sizes.,,,G,Count both dots at two.
 s08-P147-14,Divide by the biggest pile.,,,R,Check the pile count and retrace the moves.
 s08-P148-14,Restore every hidden dot at the balance point.,,,H,Use the missing span to locate the dot.
