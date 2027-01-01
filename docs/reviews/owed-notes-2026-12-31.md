@@ -376,7 +376,7 @@ Needs these reads leave for other sections:
 - **Civics 7.4, day 108:** the home page needs a four-minute E107 correction, then s07-P108-3 alone in minute five, then thirteen minutes for the branches. Add the retry to the student page. 7.4 also needs the clean state contents page saved on day 106.
 - **Civics 7.1 opener line 52, `s07.md` line 196 and sources U7-1, U7-101, U7-104** still cite a 2004 edition of the Washington constitution.
 - **ELA 7 4.2:** access sheets made for deaf and blind students. No such student has tried them. Sections 4.3 to 4.5 need the same kind of sheet wherever they use sound or pictures.
-- **World Geography II day 85** was rebuilt by the lane after its final read. It was read again and passed (below).
+- **World Geography II day 85** was rebuilt by the lane after its final read. It was read again and passed (below). It has never been on main (days 82, 83, 84 and 86 are), so count it as a new day when it ships.
 
 ## Grade 6 math sample, World History II day 71, World Geography II day 85 (2027-01-01, 04:20 MST)
 
