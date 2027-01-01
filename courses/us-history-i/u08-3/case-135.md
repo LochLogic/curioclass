@@ -7,8 +7,8 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Two places
 
-New Orleans job seeker to a correspondent, April 23, 1917. After seeing an advertisement for Detroit workers the writer asks for help finding northern work.  
+New Orleans job seeker to a correspondent, April 23, 1917. A Detroit job ad prompts a request for help finding northern work.  
 *Curio Class paraphrase.*
 
-National Archives history and historian Brian Mitchell. White mobs attacked Black residents in Elaine, Arkansas, in 1919.  
+National Archives history and Steve Walentik’s report on Brian Mitchell’s lecture. White mobs attacked Black residents in Elaine, Arkansas, in 1919.  
 *Curio Class paraphrase.*

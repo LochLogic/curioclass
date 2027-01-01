@@ -27,12 +27,13 @@ Chicago Commission on Race Relations, 1922, migration and industrial work chapte
 Great Migration history from the National Archives links movement with work opportunities and escape from racist violence.  
 *Curio Class paraphrase.*
 
-**Chicago employment series** Black employees in 62 selected plants, commission report.
-
-1915 | 1,346 · 1916 | 3,380 · 1917 | 6,291
-
+**Chicago employment series** Black employees in 62 selected plants, commission report.  
+1915 | 1,346 · 1916 | 3,380 · 1917 | 6,291  
 1918 | 8,592 · 1919 | 9,881 · 1920 | 10,587  
 *Curio Class compilation of Table XXIII data.*
+
+**Timeline** One year per gap.  
+`1910 |---|---|---|---|---|---|---|---|---|---| 1920`
 
 **Red Summer, 1919** Library of Congress, founding history. White servicemen attacked Black pedestrians in Washington, DC. James Weldon Johnson investigated. A witness provided a sworn account. You may focus on the public record of the inquiry.  
 *Curio Class paraphrase.*
