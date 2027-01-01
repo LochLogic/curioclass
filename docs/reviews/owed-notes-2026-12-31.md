@@ -419,3 +419,17 @@ Needs these reads leave for other sections:
 - **Math 7 3.3 (days 41 to 44) passed.** Six serious faults in 4 days, all fixed. One was made by a Codex fix, and one was named in Codex's last check as soft. Unit 3 is complete, and its blind key read is being prepared for the whole unit.
 - **Day 45** returns X44 privately in the opening minute. **Day 46** needs a fresh retry and recheck for each displaced X42 letter and each X44 letter.
 - Soft: day 43's second page needs copier masks, day 41's 40-second table and exit are tight, and drawing 24 sectors on day 44 is slow.
+
+## US History I 8.4, Math 7 unit 3 key read, Biology's last days (2027-01-01)
+
+- **Math 7 unit 3 blind key read passed** (19 questions). Ten small faults are logged in defects.csv.
+- **US History I 8.4 (days 136 to 139) passed.** Seven serious faults in 4 days, none named by Codex, all fixed. The sensitivity fixes are in. Unit 8 is complete, and its blind key read is being prepared.
+- **Day 140 (9.1)** returns s08-E9 and s08-X139 privately in minute one and runs the ten-minute repair with "Section 8.4 answers" and "A second judgment". **Day 160** collects the log.
+- Soft, 8.4: items 5 and 6 are tight, and so is the minute for finding a lettered check. Day 126 could tell the teacher to note question topics for day 136. Not applied: Native nation citizenship wording on the day 138 packet, and asking the student before a parent draft goes home.
+- **Small, unit 8 key read by Codex:** the unit plan's field 5 P2 still expects the federal exhibit to supply Johnson, though the sheet and key use the Court.
+- **Biology 9.4 (days 139 and 140) passed.** One serious fault, fixed (question 2 part B could be read two ways). Soft: question 4 is tight at seven minutes.
+- **Biology days 156 to 160 passed.** Eight serious faults in 5 days (156: 2, 159: 2, 160: 4), all fixed.
+- **Lead's change:** the day 131 practice chain (s09-P131-7) now uses a stream food chain, because the old case ran close to unit question 3. It joins the unit 9 key read.
+- **Biology has 94 held proposals** (92 scope cells, 2 page patches). They wait for the pass after the run: `scripts/proposals.py list biology`.
+- **Browser check:** pubmed.ncbi.nlm.nih.gov/32015125 (background to s09-E1).
+- **Tally adds:** US History I 8.4: 7 serious in 4 days. Biology 9.4: 1 in 2 days. Biology days 156 to 160: 8 in 5 days.
