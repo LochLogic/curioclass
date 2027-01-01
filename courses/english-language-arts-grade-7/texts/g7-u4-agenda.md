@@ -14,9 +14,13 @@ days: 106
 Record the same words with stress on "draft", a two-second pause after "not final decisions", and a slower final sentence. No added music or audience applause supplies a different claim.
 -->
 
+<!-- reading-text:start -->
+
 # Publish the Agenda Early
 
 Some residents want the council to announce proposals only at the meeting, so unfinished ideas will not be mistaken for promises. That concern deserves an answer. Publish the agenda a week ahead, with each proposal marked draft. These are questions for discussion, not final decisions. Residents need time to examine what is proposed. Early notice should invite questions before the council decides.
+
+<!-- reading-text:end -->
 
 ## Sources and rights
 

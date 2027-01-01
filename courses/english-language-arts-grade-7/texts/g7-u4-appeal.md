@@ -13,6 +13,8 @@ days: 105
 <!-- Count the six numbered paragraphs only. Print both pieces together with the date, credit, fiction notice and A and B labels. Keep paragraph numbers separate for each piece. Reserve both for day 105. Do not stage the penalty.
 -->
 
+<!-- reading-text:start -->
+
 # Could a Refusal Be Reviewed? and Draw Both Branches
 
 *Both texts by Curio Class, 2026. The museum and its proposed diagram are invented for practice.*
@@ -32,6 +34,8 @@ days: 105
 **2** Draw a decision point at the court, with one branch for admission and another for an upheld refusal. Show the deme's five accusers beside the hearing. That detail explains why an appeal was a contested proceeding rather than an automatic correction.
 
 **3** Another editor wants only the final citizen list, arguing that the decision process takes too much space. A list can show who was enrolled, but not how a refusal was challenged. Keep both branches even if the diagram needs more room. Visitors should see the choice the court made, not an arrow that silently makes it for them.
+
+<!-- reading-text:end -->
 
 ## Sources and rights
 
