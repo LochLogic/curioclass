@@ -7,7 +7,7 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 ---
 # An office in dispute
 
-National Army Museum, British Civil Wars, modern account for visitors. In 1649 a court tried Charles I. It found him responsible for war against Parliament and the people. He was executed.
+National Army Museum, British Civil Wars, modern account for visitors. In 1649 a court set up by a reduced Parliament tried Charles I. He denied its authority. It found him responsible for war against Parliament and the people. He was executed.
 
 Parliament, English Bill of Rights, 1689. The crown needs Parliament’s grant to collect taxes.
 
