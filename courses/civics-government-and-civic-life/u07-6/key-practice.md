@@ -39,6 +39,10 @@ Day 119. Check only after the attempt. Accept equivalent evidence. For 9, prices
 
 **14.** Three of sixty are unemployed, or 5%. The unavailable nonseeker is outside that labor force. Accept an explanation of membership without calculation.
 
+**15.** Look for a corrected distinction, evidence, a reply, a named group bearing a cost and a limit. For example, if staffing funds run out, evening visitors lose access. Low cost still cannot transfer the council’s vote or the Tribe’s authority.
+
+**16.** The authorized board refused the request. No extension followed.
+
 **17.** The January promise stays $13. Only a new $260 investment at 8% pays $20.80 annually.
 
 **18.** 8/80 is 10% and 15/100 is 15%. Employment rises but the labor force grows proportionally faster.
@@ -49,13 +53,13 @@ Day 119. Check only after the attempt. Accept equivalent evidence. For 9, prices
 
 **21.** No. One rider taking the seat leaves none for the other. Funding cannot remove rivalry.
 
-**22.** Private output is four and efficient output two. A charge makes producers face the dust cost and can reduce output toward two.
+**22.** Private output is five and efficient output three. A charge makes producers face the cleanup cost and can reduce output toward three.
 
 **23.** Employment rises 25 people. Joblessness falls two percentage points. Prices rise 3% after 6%. Real output rises $2 million, growth slows one percentage point and real income rises $100 per person. Receipts might rise but collections are unknown.
 
 **24.** No. Thirteen needed, one short.
 
-**25.** Neither record proves payment. Check actual expenses.
+**25.** Neither record proves payment. An expenditure report, receipt or other payment record would establish it.
 
 **26.** No. State income withholding gives no city property tax receipt.
 
@@ -63,7 +67,7 @@ Day 119. Check only after the attempt. Accept equivalent evidence. For 9, prices
 
 **28.** No such conclusion follows. Broader words may apply through interpretation.
 
-**29.** Entry under the national rule and an independent interpreter guarantee at state hearings under the state rule.
+**29.** The clerk met the national entry duty. The state interpreter duty remains. Each rule binds separately, so following one cannot excuse breaking the other.
 
 **30.** No licensing power is shown for the national grant office. National grant conditions and state licensing are distinct.
 

@@ -11,7 +11,11 @@ Curio Class 1/1/27 • Students comparing authority • Constitutional summaries
 
 Flood invented for practice. School and town road closed near treaty fishing. Proposals for interstate inspection office and Massachusetts licensing registry.
 
-US 1787–1789. I.8 spending, interstate commerce, necessary and proper means. VI valid federal supremacy. X undelegated, unprohibited powers. XIV state equal protection.
+US Constitution, 1787, effective 1789. I.8 spending, interstate commerce, necessary and proper means. VI valid federal supremacy.
+
+Amendment X, 1791. Undelegated, unprohibited powers.
+
+Amendment XIV, 1868. State equal protection.
 
 Massachusetts 1780 II.I.I.IV General Court, reasonable laws within constitution. Washington II.1 legislature.
 

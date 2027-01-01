@@ -7,7 +7,7 @@ credit: ours
 ---
 # Repair one link
 
-Mark your route and read your line. Check the link after the arrow. Keep the numbered case folded until you work alone.
+Mark your route. Check the link after the arrow. Keep the numbered case folded until you work alone.
 
 **Authority**<br>
 **L** Founding act → ratification before local grant • 19<br>
@@ -39,6 +39,8 @@ Mark your route and read your line. Check the link after the arrow. Keep the num
 **X** Both counts → changing bases • 18<br>
 **Other indicator gap** Units and direction → level, growth and budget • 23
 
+**After the exit.** Correct one distinction in your shoreline claim. Use evidence, answer an objection, name a group that bears a cost and explain a limit on cost or authority. Partner, check or circle. Who decides ___ Evidence ___ Reply ___ Group and cost ___ Limit ___
+
 <h2 style="break-before:page;margin-top:0">Repair and verify</h2>
 
 During the model use one minute each to find your source, mark the disputed link, change one condition and name evidence that could settle it. Rewrite for five minutes. Explain one minute each. Verify and revise for three.
@@ -49,7 +51,7 @@ Match the earlier evidence. Mark what it shows. Try the new case before checking
 
 **J 24.** A club has 12 tokens. Printing costs seven and badges six. Can both fit? Show the gap.
 
-**V 25.** A March draft lists $16 for seeds. An April vote approves $14. What spending is proved?
+**V 25.** Seed budget. March draft $16, April approval $14. What spending is proved? Which record would establish payment?
 
 **W 26.** Pay statement, state income tax withheld $19. Can a city book $19 of property tax from this? Why?
 

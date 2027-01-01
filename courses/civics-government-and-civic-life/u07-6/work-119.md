@@ -19,7 +19,7 @@ June 1. Invented for practice except the Nisqually source. Use one route. Choose
 
 **6.** A fund of 63 can buy evening swim sessions for 41 or a garden program for 33. Defend a feasible choice for two groups.
 
-**7.** Beekeeping benefits nearby orchards without payment. Mark the efficient quantity and suggest an incentive. Money/unit up, quantity right. S supply, D demand, + social curve, o crossing.
+**7.** Beekeeping benefits nearby orchards without payment. Mark the efficient quantity of beekeeping and suggest an incentive. Money/unit up, beekeeping services right. S supply, D demand, + social curve, o crossing.
 
     9 | 
     8 | 
@@ -32,6 +32,8 @@ June 1. Invented for practice except the Nisqually source. Use one route. Choose
     1 |    o           +
     0 | S     D           +
         0  1  2  3  4  5  6
+
+Linear option, quantities 0 to 6 in order. Supply 0, 1, 2, 3, 4, 5, 6. Demand 2, 1, 0, then below scale. Social benefit 6, 5, 4, 3, 2, 1, 0.
 
 **8.** A new one-year $300 note offers 6% instead of 3%. How does the issuer’s annual interest change, and how might that affect borrowing?
 

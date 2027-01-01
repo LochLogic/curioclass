@@ -23,7 +23,7 @@ Use only the number on your cue. Give evidence.
 
 ## June 3
 
-**17.** January bond promises $13 fixed annually on $260. A comparable new offer pays 8%. What does each pay now and why?
+**17.** January bond promises $13 fixed annually on $260. A new $260 bond with otherwise identical terms offers 8% annually. What does each pay now and why?
 
 **18.** Employment rises from 72 of 80 labor force members to 85 of 100. Find both jobless rates and explain their movement.
 
@@ -33,6 +33,6 @@ Use only the number on your cue. Give evidence.
 
 **21.** Two riders want the last place on a tax-funded ferry. Is a seat a pure public good? Explain.
 
-**29.** A national rule protects entry to hearings. A state rule separately guarantees interpreters at state hearings. What can a state attendee claim under each?
+**29.** A national rule protects entry to hearings. A state rule guarantees interpreters at state hearings. A clerk admits a visitor to a state hearing but denies an interpreter because the national rule mentions only entry. Which duty is met, which remains and why?
 
 **30.** Congress sets conditions on national grants. A state licenses camps. Can the grant office issue a camp license on this evidence? Explain both roles.

@@ -7,9 +7,13 @@ credit: ours
 ---
 # 9–13 • Folder ___
 
-9 MA/Boston/class ___________________________
+|9|Tax|Fund|Service|
+|---|---|---|---|
+|MA|___|___|___|
+|Boston|___|___|___|
+|Class|___|___|___|
 
-___________________________
+Tracing limit _____________________________________
 
 10 Costs/fit, users/neighbors/taxpayers/town __________________________
 

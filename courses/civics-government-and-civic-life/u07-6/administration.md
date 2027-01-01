@@ -9,7 +9,7 @@ credit: ours
 
 Complete the state master first. File its key privately. Hold for documented classroom and home print permission for both the Government paragraph and a second unused lawmaking passage. Record grantor, exact text, scope, date, locator and supporting document for each. Article III §1(h) of the Squaxin Island Tribe’s Constitution, amended 11/20/98, is only a candidate. Verify the current text with the Tribe. If authorized and used, replace passage and key together. Require an exact phrase linking the Council to making ordinances governing members. Never print a substitute summary.
 
-Tab P, S and both forms. Give 20 seconds to number all four alike. Say “Number extra sheets. Give brief reasons. Flood, procedures and S are invented.” Read neutrally with class lines and exact quotation. Keep locators visible.
+Tab P, S and both forms. Give 20 seconds to number all four alike. Say “Number extras. Brief reasons. Flood, procedures and S invented.” Read neutrally with class lines and exact quotation. Keep locators visible.
 
 “Flood closes school and town road near treaty fishing. Proposals for interstate inspection office and Massachusetts licensing registry.
 
@@ -19,7 +19,7 @@ Tab P, S and both forms. Give 20 seconds to number all four alike. Say “Number
 
 “Petition government. State equal protection. Massachusetts equality regardless of sex, race, color, creed or national origin. Washington equal terms for citizen privileges. Massachusetts legislators and magistrates support public schools. New York maintains free common schools. Washington ample education provision for resident children.
 
-“Legislators appropriate. Governor’s agency pays. Residents sue in state court. State law assigns city appropriations to council, administration to mayor, school policy to school board. County sheriff, nearby state court.
+“A. Residents sue in state court over payment. B. Legislators appropriate repair funds. C. Governor’s agency pays from that appropriation. State law. Council appropriates, mayor administers, school board sets policy. County sheriff, nearby state court.
 
 “Class consensus, principal safety ruling, association member vote, supporters-only city hearing before council vote, state committee hearing, congressional recorded vote.
 
@@ -27,4 +27,4 @@ Tab P, S and both forms. Give 20 seconds to number all four alike. Say “Number
 
 For linear S replace the legend reading with “Quantity, money per unit, crosses off scale. Trees, shade. Supply, demand, social benefit. Pesticide, drift. Demand, supply, social cost.” Rehearse turns. Allow eight seconds for pauses within the reading. Extend supervised access as needed. Keep 47 independent minutes and one for collection.
 
-Replace the record’s old estimate. Time all 19 judgments, recording and cue on a complete sample. Reserve four 60-minute blocks for thirty at eight minutes each before day 119. Extend as measured. No feedback until all sittings are complete.
+Use this schedule in place of the record’s older estimate. Time all 19 judgments, recording and cue on a complete sample. Reserve four 60-minute blocks for thirty at eight minutes each before day 119. Extend as measured. No feedback until all sittings are complete.

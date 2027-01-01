@@ -9,7 +9,7 @@ credit: ours
 
 **Receipts**
 
-Boston FY25 operations revenue list. Pooled department fees/property-tax/state-aid.
+Boston FY25 operations revenue list. Pooled department revenue, property tax and state aid.
 
 WA Official Statement 10/29/26 PDF p.67. General fund retail sales tax.
 

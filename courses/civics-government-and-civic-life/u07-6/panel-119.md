@@ -7,23 +7,34 @@ credit: ours
 ---
 # June 3 • Invented for practice
 
-**22.** Read the quarry graph. Dust harms neighbors. Mark both crossings and explain how a charge could correct the quantity.
+**22.** Dye production leaves downstream users paying for cleanup. Label the private and efficient quantities at the crossings. How could a charge correct output?
 
-Quarry. Money per load up, loads right. S supply, D demand, + social cost, o crossing.
+Money per batch up, dye batches right. S supply, D demand, + social cost, o crossing.
 
-    9 |                +
-    8 | D           +           S
-    7 |    D     +           S
-    6 |       o           S
-    5 |    +     D     S
-    4 | +           o
-    3 |          S     D
-    2 |       S           D
-    1 |    S                 D
-    0 | S                       D
-        0  1  2  3  4  5  6  7  8
+    14 |                               +
+    13 |                            +
+    12 |                         +
+    11 |                      +
+    10 | D                 +           S
+     9 |    D           +           S
+     8 |       D     +           S
+     7 |          o           S
+     6 |       +     D     S
+     5 |    +           o
+     4 | +           S     D
+     3 |          S           D
+     2 |       S                 D
+     1 |    S                       D
+     0 | S                             D
+         0  1  2  3  4  5  6  7  8  9  10
 
-Linear values for quantities zero through eight. Supply rises from zero through eight. Demand falls from eight through zero. Social cost rises from four through twelve.
+Linear values for batches 0 through 10 in order.
+
+Supply 0 1 2 3 4 5 6 7 8 9 10
+
+Demand 10 9 8 7 6 5 4 3 2 1 0
+
+Social cost 4 5 6 7 8 9 10 11 12 13 14
 
 **23.** Use the county panel. Label six changes with units and give a cautious budget implication.
 

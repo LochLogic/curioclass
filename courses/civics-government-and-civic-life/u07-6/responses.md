@@ -33,16 +33,35 @@ Explain origin differences. Tribal phrase → action ______________________
 |MA|___|___|Class ___|
 |Class|___|___|US ___|
 
-|7 to 7c|MA|Class|
+<h2 style="break-before:page;margin-top:0">7 to 7c • Shared sequence</h2>
+
+|Record / branch / link|MA|Class|
 |---|---|---|
-|Law|___|___|
-|Executive|___|___|
-|Courts|___|___|
+|___|___|___|
+|___|___|___|
+|___|___|___|
 
-8 City/MA-town, sheriff/court __________________________
+8 • Duties and jurisdiction
 
-___________________________
+|City office|Duty|MA town match|
+|---|---|---|
+|Mayor|___|___|
+|Council|___|___|
+|School board|___|___|
 
-8b Purpose/hearing __________________________
+|Office|Level|Duty|
+|---|---|---|
+|Sheriff|___|___|
+|Nearby court|___|___|
 
-___________________________
+8b • Purposes
+
+|Class|School|Association|
+|---|---|---|
+|___|___|___|
+
+|City|State|National|
+|---|---|---|
+|___|___|___|
+
+Hearing judgment and reason _____________________________________
