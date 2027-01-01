@@ -413,3 +413,9 @@ Needs these reads leave for other sections:
 - **Grade 6 math day 74** was read in full again, because 20 percent had changed. Two serious faults fixed (an answer told before its question, a missing cube volume at home).
 - **Lesson for the batch check:** run `plan.py check` on the reading branch before a key read starts. The two-question stem was found only in the batch.
 - **Tally adds:** World History I 10.2: 4 serious in 3 days. Chemistry 4.1: 5 in 3 days.
+
+## Math 7 3.3 (2027-01-01, 04:55 MST)
+
+- **Math 7 3.3 (days 41 to 44) passed.** Six serious faults in 4 days, all fixed. One was made by a Codex fix, and one was named in Codex's last check as soft. Unit 3 is complete, and its blind key read is being prepared for the whole unit.
+- **Day 45** returns X44 privately in the opening minute. **Day 46** needs a fresh retry and recheck for each displaced X42 letter and each X44 letter.
+- Soft: day 43's second page needs copier masks, day 41's 40-second table and exit are tight, and drawing 24 sectors on day 44 is slow.
