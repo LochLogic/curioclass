@@ -11,6 +11,8 @@ Folder number ___________________
 
 Mark your route. 1 Meaning / 2 Word learning / 3 Research / 4 Writing and talk
 
+**Routes 1 and 2.** Test a paragraph word with your move. Explain how this improves your marked answer.
+
 Source location(s)  
 _________________________________________________
 

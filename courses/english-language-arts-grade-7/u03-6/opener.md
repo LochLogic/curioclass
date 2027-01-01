@@ -13,9 +13,9 @@ Ask what one listener should remember. Rehearse privately at fifteen paired stat
 
 ## How the days run
 
-For day 83 arrange six groups of five, each with an additional novice listener from another class for the talks. Keep visitors outside camera range and away from records. Observe one whole group. Review the other 25 four-minute records in sessions of 65 and 60 minutes before day 85. Log missing sound or unseen features as unfinished. Arrange a separate sitting for a missing whole talk.
+For day 83 arrange six groups of five, each with an additional novice listener from another class for the talks. Keep visitors outside camera range and away from records. Observe one whole group. Review the other 25 four-minute records and write thirty cues in two sessions of 65 minutes before day 85. Log missing sound or unseen features as unfinished. Arrange a separate sitting for a missing whole talk.
 
-On day 84 issue both registered accounts with their fiction notice. Use the comparison leaf and the first decisions leaf. After 31 minutes allow one minute each for the two first meanings. Lock them in ink before issuing the last leaf, general panel and medical display. Keep the first responses visible. Reserve three 70-minute marking sessions. Confirm different authors before scoring the two-author comparison.
+On day 84 issue both registered accounts with their fiction notice. Use the comparison leaf and the first decisions leaf. After 31 minutes (25 on a short day) allow one minute each for the two first meanings. Lock them in ink before issuing the last leaf, general panel and medical display. Keep the first responses visible. Reserve three 70-minute marking sessions. Confirm different authors before scoring the two-author comparison.
 
 On day 85 inspect frozen files only. Allow ten two-minute conferences for isolated gaps. Mark in four 60-minute sessions before day 86, starting from frozen copies if necessary. Return all three checks privately. Keep the council card closed until the last ten minutes.
 

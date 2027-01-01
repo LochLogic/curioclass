@@ -12,6 +12,8 @@ Speaker’s folder number ________    Listener’s number ________
 Phrase to adjust and why  
 _________________________________________________
 
+_________________________________________________
+
 Sketch space
 
 {tall}
