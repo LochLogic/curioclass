@@ -10,7 +10,9 @@ credit: ours
 
 Name ____________________   Date __________
 
-Invented for practice. Paper only. Compare the reactant contributions.
+Invented for practice. Paper only. Predict which reactant contributes more mass. Then show both contributions and both side totals.
+
+Methane ______ g     Oxygen ______ g
 
 CH₄ + 2O₂ → CO₂ + 2H₂O
 
@@ -27,8 +29,19 @@ N₂ + 3H₂ → 2NH₃
 | g/mol | 28 | 2 | 17 |
 | Full row in mol | _____ | _____ | _____ |
 | Full row in g | _____ | _____ | _____ |
+
+Draw the reacting groups for the full row. Match each group to its mole and mass entries. Check each atom kind.
+
+{tall}
+
+## Keep folded until you work alone
+
+| Mass | N₂ | H₂ | NH₃ |
+|---|---|---|---|
 | Smaller row in g | _____ | _____ | 17 |
 
-Show how you worked backward. Compare molecule counts with atom counts.
+Show how you worked backward. In a full set, could the two H atoms of one H₂ end up in different NH₃ molecules? Draw and track both. Explain how molecule count could change while atom kinds, atom counts and mass stay the same.
+
+{tall}
 
 {tall}

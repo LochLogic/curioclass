@@ -114,3 +114,6 @@ from_day,to_day,what,where,minutes,error,note
 52,53,reaction drafts s04-T1 s04-T2 s04-T3 s04-T4,Groups: return and sort,4,,Return both sheets with written feedback. Revise privately in Groups and Exit ticket before scoring.
 53,54,s04-P53-1 s04-P53-2 s04-P53-3 s04-P53-4,opening,0,,Read in place and give a written cue on day 53. File and return with reflection before the day 54 sitting.
 53,54,s04-X53,opening,0,,Return with scored folder privately before the sitting. Keep closed during checks.
+45,46,s04-X45,On your own,2,,"After a repeated miss assign one fresh retry (F, H or I) instead of labeling samples in the first two minutes. Check the new mark during the visit."
+46,47,s04-X46,On your own,2,,After a repeated miss assign one fresh retry (E or G) instead of outlining the reverse calculation in the first two minutes. Check the new mark during the visit.
+47,48,s04-X47,On your own,2,,After a repeated miss assign one fresh retry (J) instead of setting up the new table in the first two minutes. Check the new mark during the visit.

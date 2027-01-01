@@ -24,8 +24,18 @@ Each A represents 7 g.     A A A A A A A A     Total ______
 
 Each B represents 9 g.     B B B B B B B B     Total ______
 
-Compare the two rows __________________________
+What does one mark stand for? Name its object and mass. Which row has greater mass? Explain what the totals show about equal counts.
 
-Use 6.022 × 10²³ entities per mole. Explain two ways to write the molecule count for 2 mol of molecules.
+I counted __, so the unit I need is __.
+
+{tall}
+
+## On your own
+
+Compare five objects of 11 g each with five of 8 g each. Show both totals. Which group is heavier? Why can’t equal counts settle it?
+
+{tall}
+
+Use 6.022 × 10²³ entities per mole. Find the count for 2 mol of molecules. Show the product before moving the decimal. Then write it in scientific notation. Explain why both expressions count the same molecules.
 
 {tall}
