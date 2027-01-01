@@ -11,10 +11,11 @@ National Army Museum, British Civil Wars, modern account for visitors. In 1649 a
 
 Parliament, English Bill of Rights, 1689. The crown needs Parliament’s grant to collect taxes.
 
-Royal history of Charles I and museum chronology. In 1642 disputes over authority, religion and how to raise revenue led to war. Charles had tried to raise money without parliamentary grants. In 1649 the Commonwealth replaced monarchy. Later Oliver Cromwell governed as Lord Protector. Charles II became king in 1660.
+Royal history of Charles I and museum chronology. Charles believed God gave him royal authority. Parliament claimed the right to authorize taxes. Charles sought revenue without parliamentary grants. Disputes over power, money and religion led to war in 1642. In 1649 the Commonwealth replaced monarchy. Later Oliver Cromwell governed as Lord Protector. Charles II became king in 1660.
 
 Crown means royal government. Revenue means incoming funds. Consent means agreement.
 
-Date ___ Office ___ Source detail ___
+In your notebook, use these headings for 1642, 1649, the Protectorate and 1660.
 
-1642 ___   1649 ___   Protectorate ___   1660 ___
+| Date or period | Office | Source detail | Evidence of participation |
+|---|---|---|---|

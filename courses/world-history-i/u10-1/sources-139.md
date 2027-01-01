@@ -7,7 +7,7 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 ---
 # From invitation to law
 
-Parliament, Invasion and desertion. Some opponents of James II feared for Protestantism and questioned the succession. They invited William of Orange. In 1688 he invaded and James fled to France.
+Parliament, Invasion and desertion. Some opponents of James II feared for Protestantism and questioned the succession. They invited William of Orange. He invaded in 1688. As he advanced, many of James’s officers joined William. James fled to France.
 
 Parliament, The Convention and Bill of Rights. William and Mary received the crown before the declaration became law in December 1689.
 
@@ -17,4 +17,8 @@ House of Commons, History of the Parliamentary Franchise. County voting depended
 
 National Army Museum, Nine Years War. Supporters of William and James fought in Scotland and Ireland. Consider whose viewpoint the label Glorious Revolution serves.
 
-Cause ___ → reason ___ → effect ___
+Draw this chain in your notebook.
+
+| | First reason | | Second reason | |
+|---|---|---|---|---|
+| Event ___ | → | Event ___ | → | Event ___ |
