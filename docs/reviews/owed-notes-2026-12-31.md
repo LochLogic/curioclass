@@ -361,3 +361,19 @@ Needs these reads leave for other sections:
 ## Math 6, clean-up after the last lane job (job 062)
 
 - Codex's clean-up changed older plan rows without changing their pages. The final reader put back 13 rows that no page supports. Nine firm points from the two ladder samples were still on signed pages and are being mended (days 31, 43, 63, 73, 83, 131, 146 to 148). **When another course closes, check its clean-up job the same way:** compare each changed row with its page, and read `held-proposals/` for faults never mended.
+
+## Grade 6 math, course close (2027-01-01, 04:00 MST)
+
+- All units and the course questions pass the blind key read. Every section and day is signed. The course gate shows 0 failing lines.
+- The first sample (ten days) found ten serious faults, 1.0 a day. The goal is under 1.0, so a second sample of ten other days runs before the close: days 15, 30, 46, 61, 74, 85, 108, 121, 140 and 145.
+- After a good sample: the close report, the pass-marks row, the grade read date on all 160 days, and fresh stamps.
+
+## US History I 8.3, civics 7.3, biology 10.4, ELA 7 4.2, World Geography II day 85 (2027-01-01, 04:00 MST)
+
+- **US History I 8.3 (days 133 to 135) passed**, sensitivity fixes in. Blind key read owed: s08-P133-4, P133-5, P133-7, P134-4, P134-5, P134-6, P135-3, P135-4, X135 and the other questions that use the changed sheets. Browser check: the lecture report on Elaine is no longer used; nmaahc.si.edu and facinghistory.org still are.
+- **US History I 8.4:** the s08-E6 key says Guinn "removed one voting exception". Add "and the reading test tied to it".
+- **Civics 7.3 (days 105 to 107) passed its final read**; sensitivity fixes going in. Blind key read owed: s07-P105-4, P105-5, P106-2, P106-4, P106-5, P106-6, P107-2, P107-4, P107-5, P107-8.
+- **Civics 7.4, day 108:** the home page needs a four-minute E107 correction, then s07-P108-3 alone in minute five, then thirteen minutes for the branches. Add the retry to the student page. 7.4 also needs the clean state contents page saved on day 106.
+- **Civics 7.1 opener line 52, `s07.md` line 196 and sources U7-1, U7-101, U7-104** still cite a 2004 edition of the Washington constitution.
+- **ELA 7 4.2:** access sheets made for deaf and blind students. No such student has tried them. Sections 4.3 to 4.5 need the same kind of sheet wherever they use sound or pictures.
+- **World Geography II day 85** was rebuilt by the lane after its final read and is being read again. The published copy is the earlier one.
