@@ -26,4 +26,4 @@ On day 40 allow five minutes per selection, fifteen per coast sheet and ten for 
 | D | F three unchanged symbols farther apart in ice. |
 | E | I release of stored energy or J light reaching the sensor. |
 | F | K hot rock at depth or L lower viscosity. |
-| G | M fixed flow, N personal readings, O fresh repeats or P readings in 5 cm steps. |
+| G | M fixed flow or another condition held the same as slope changes, N personal readings, O fresh repeats or P readings in 5 cm steps. |

@@ -30,7 +30,9 @@ Invented for practice. Predict before unfolding each result.
 
 Trace air and energy paths. For R and S complete “The sample began as __, so this test measures __.”
 
-R ________   S ________
+R ____________________________________________________________
+
+S ____________________________________________________________
 
 **Independent records.** Invented for practice. Keep covered until you work alone.
 
