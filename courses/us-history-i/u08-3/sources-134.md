@@ -12,7 +12,10 @@ Lynching means mob killing outside lawful trial. You may focus on legal records.
 G. Library of Congress. The NAACP used publicity and sent Storey to argue in Guinn. There the Supreme Court ruled Oklahoma’s grandfather clause unconstitutional in 1915.  
 *Curio Class paraphrase.*
 
-O. Oklahoma rule, Guinn, pp. 357 to 358. Earlier voting eligibility or ancestry could excuse a voter from a reading test.  
+O. Oklahoma’s rule, Guinn, pp. 357 to 358. Registering required a reading test. People who could vote by January 1, 1866, and their descendants could skip it. Slavery had kept many Black families from voting then.  
+*Curio Class paraphrase.*
+
+D. Decision, Guinn, page 367. The linked reading test fell too.  
 *Curio Class paraphrase.*
 
 A1. Moorfield Storey for the NAACP, Guinn, page 353, argument to the Court, 1913. “All discriminations respecting the right to vote on account of color are unconstitutional.”  
@@ -40,5 +43,5 @@ W2. Paula Giddings, 2018 interview. Wells used statistics to challenge accounts 
 
 | Record | Maker | Purpose | Tactic | Reach |
 |---|---|---|---|---|
-| 1 | ____ | ____ | ____ | ____ |
-| 2 | ____ | ____ | ____ | ____ |
+| 1 | <br><br><br> | <br><br><br> | <br><br><br> | <br><br><br> |
+| 2 | <br><br><br> | <br><br><br> | <br><br><br> | <br><br><br> |

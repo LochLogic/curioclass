@@ -15,7 +15,7 @@ Invented town. Only Black applicants face delays past closing. Protection ____ O
 **Booker T. Washington, Atlanta exposition, 1895.** On where to lower a bucket among neighbors. “Cast it down in agriculture, mechanics, in commerce, in domestic service, and in the professions.”  
 *Public domain, US. Curio Class introduction.*
 
-**Schooling.** Washington’s account describes students learning by building wagons.  
+**Schooling.** Washington, Up from Slavery, chapter X, describes students learning by building wagons.  
 *Curio Class paraphrase.*
 
 **W. E. B. Du Bois, The Souls of Black Folk, III, 1903.** For readers debating Washington’s program.
@@ -35,8 +35,8 @@ Du Bois, III. “Mr. Washington distinctly asks that black people give up, at le
 
 | Writer | Education | Work | Political participation |
 |---|---|---|---|
-| Washington | ____ | ____ | ____ |
-| Du Bois | ____ | ____ | ____ |
+| Washington | <br><br><br> | <br><br><br> | <br><br><br> |
+| Du Bois | <br><br><br> | <br><br><br> | <br><br><br> |
 
 **Survey.** Library of Congress and National Park Service. Niagara issued demands. The National Association for the Advancement of Colored People (NAACP) publicized injustice. Ida B. Wells published investigations.  
 *Curio Class paraphrase.*

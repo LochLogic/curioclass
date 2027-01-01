@@ -35,7 +35,7 @@ Great Migration history from the National Archives links movement with work oppo
 **Timeline** One year per gap.  
 `1910 |---|---|---|---|---|---|---|---|---|---| 1920`
 
-**Red Summer, 1919** Library of Congress, founding history. White servicemen attacked Black pedestrians in Washington, DC. James Weldon Johnson investigated. A witness provided a sworn account. You may focus on the public record of the inquiry.  
+**Red Summer, 1919** Library of Congress, founding history. White servicemen attacked Black pedestrians in Washington, DC. James Weldon Johnson investigated. James E. Scott, attacked on a streetcar, gave a sworn account. You may focus on the public record of the inquiry.  
 *Curio Class paraphrase.*
 
 If another route is unavailable, compare an archive finding. The Library of Congress documents an association court victory over a voting restriction.  
@@ -46,8 +46,8 @@ National Park Service history records Niagara organizing through meetings.
 
 | Goal | Dated outcome | Continuing barrier or unknown |
 |---|---|---|
-| Voting | ______ | ______ |
-| Work | ______ | ______ |
-| Safety | ______ | ______ |
+| Voting | <br><br> | <br><br> |
+| Work | <br><br> | <br><br> |
+| Safety | <br><br> | <br><br> |
 
 Use numbered paper for the paragraph and chain if needed.
