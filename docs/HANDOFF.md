@@ -109,7 +109,7 @@ spent, account settings.
 1. **The next core run** (from 2027-01-07): finish the waiting sections in
    [reviews/push-result-2027-01-01.md](reviews/push-result-2027-01-01.md) first, then the table above. What unwritten days must hand back,
    and the points final readers left: [reviews/owed-notes-2026-12-31.md](reviews/owed-notes-2026-12-31.md).
-2. **Before it starts:** choose one change that lowers serious faults at the final read. The last push had 1.42 a lesson against a
+2. **Before it starts:** choose one change that lowers serious faults at the final read. The last push had 1.44 a lesson against a
    goal of 1.0.
 3. **Finish the nearly finished side courses** (after the core run, on Lemay's word): SEL and ELD K to 2, library 5, then their
    whole-plan reads and course finishes (COURSE-RUN.md, stage 7).

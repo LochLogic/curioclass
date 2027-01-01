@@ -535,4 +535,6 @@ Needs these reads leave for other sections:
 - **Civics 7.6 (days 115 to 119):** Codex's first check failed. Fix round 1 of 3 was under way when the pool ran out.
 - **US History I unit 9 key read:** add s09-P146-3 and s09-P146-5 to the list above, with the sheet line A behind X141. P144-2, P144-8 and P146-6 no longer exist.
 - **Chemistry unit 5:** job 037 could not start. It left pre-filled rows in the lane's `errors.csv`, unsaved. The next run writes them again.
-- **Course check days** (World History II 89 to 92, Chemistry 54 to 56) are having their first read by Claude. Lanes never read those.
+- **World History II days 89 to 92** (course check) passed their first read and sensitivity read: 11 serious faults in 4 days, all fixed. None of their 20 questions has had a blind key read: sC-E89a to f, E90a, E90b, E91a, E91b, sC-P92w, g, h, t, r, s, o, n, u, and sC-X92. Day 93 must return X92 with the Runway retry (P92u). Marking runs to 120, 90 and 105 minutes on three days in a row.
+- **World History II day 91** rests on the Adams truce study, behind a bot wall. Compare the day's sentences on Klemm, Niemann, Collier, Hyslop, Liddell and Hutchison, and both paragraphs of Side 2, with it in a browser before day 91 is published.
+- **Chemistry days 54 to 56** (course check) passed their first read: 4 serious faults in 3 days, all fixed. Days 57 and 58 must return c1-X56 and the readiness answers.
