@@ -12,7 +12,7 @@ Name ____________________   Date __________
 
 Invented for practice. In a model, X and Y are invented elements. X₂Y separates into X₂ and Y₂. Their molar masses in order are 26, 20 and 12 g/mol. The starting mass is 15.6 g X₂Y. Use 6.022 × 10²³ molecules per mole.
 
-Open only your assigned line. Work on the blank back. Answer first in five minutes. Then test your answer in four steps of three, three, two and two minutes.
+Open only your assigned line. Work on the blank back. In class, allow 5 minutes to solve, then 3, 3, 2 and 2 minutes for the four tests. At home, allow 2 minutes to solve and 2 per test.
 
 1. Draw the smallest complete batch and locate the products if only Y₂ leaves the container.
 
