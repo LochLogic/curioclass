@@ -106,3 +106,21 @@ The gap is mainly in combining familiar ideas after time away. Grade 7 day 62:42
 | 120 | 1 | 1 | 0 |
 | 145 | 0 | 1 | 0 |
 | **All** | **5** | **7** | **0** |
+
+## What was done (2027-01-01)
+
+All five FIRM findings were checked on the pages and were right. Every change was filed as a small-change contributor read. No stem or scored point changed.
+
+| Day | Finding | What changed |
+|---|---|---|
+| 120 | Overlapping schedule | The unit plan's order could not fit 50 minutes with the two checks and the ending. Speech and writing now overlap by decision in the unit plan, scope and sequence, days.csv and section plan. Share became five minutes of revising evidence links, so each learner has 22 minutes to write, eight to revise and a separate ending. The 45-minute route keeps three of the eight |
+| 94 | Opening seconds | Groups sit together from the start. The two minutes are 35 seconds to mark, 30 to scan, 25 to correct and 30 for roles and rows |
+| 94 | Correction space | The correction goes on loose paper attached to the grid |
+| 56 | Printer failure | The whole sitting moves unless every student has a complete copy. A handwritten copy serves one student working alone |
+| 31 | Both repairs | Carbon help runs during the carbon drawing, everyone draws both bars, and daylight help opens the lit plant task |
+
+The unit 8 scoring example for the day 120 talk, listed under "For the layer above", now agrees with the plot record.
+
+**SOFT, fixed.** Day 56, repair card names in full with error letters in the class record (one word on day 57 as well), and the 50-minute home sitting. Day 120, the speech cue goes on the back of the numbered ending. Day 31, the advance checks for day 32.
+
+**SOFT, left.** Days 31 and 94, practice close to the exit (each needs a new practice task). Day 145 (page not otherwise changed).

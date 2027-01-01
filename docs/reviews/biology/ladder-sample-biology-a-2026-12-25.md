@@ -124,3 +124,20 @@ The following are checks of claims on opened pages. Source IDs refer to `data/pl
 | **All** | **4** | **9** | **0** |
 
 The runner owns the baseline and post-read gate. Only this report was written.
+
+## What was done (2027-01-01)
+
+All four FIRM findings were checked on the pages and were right. Every change was filed as a small-change contributor read. No stem or scored point changed.
+
+| Day | Finding | What changed |
+|---|---|---|
+| 12 | Untaught link | Day 3 Teach now spends its last two minutes on two invented gel sheets, and its home route carries the same record. Day 11 recalls it in one sentence. The plans for 1.1, 1.3 and unit 1 say so. The assessment case stays unseen |
+| 12 | Drawing space | The model goes on a full loose sheet. The four captions stay on side 1 |
+| 105 | Counts not at hand | The count table on Shell spots is uncovered for the five graph minutes and at home, then covered |
+| 80 | Nine minutes in eight | The six minutes are now three to trace and show, one to scan, one to retry and one to sharpen the question, then two for the contrast |
+
+**SOFT, fixed.** Day 12, the closed birth loop in the marking note and the 45-minute route. Day 80, the meaning of society and, from the wording row, the one-third count and what to cover. Day 105, the same two wording points.
+
+**SOFT, left.** Day 105, overlap of the wax record with the ticket (unit owner). Day 42, both rows, and day 133 (pages not otherwise changed). Days 80 and 105, page length (within the 24 words a minute the check enforces).
+
+**Browser check still owed.** B1-7, https://pubmed.ncbi.nlm.nih.gov/1925184/. The page answered with a cookie notice only, so the claim is not confirmed.
