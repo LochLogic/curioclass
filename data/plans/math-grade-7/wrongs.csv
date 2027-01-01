@@ -235,3 +235,51 @@ s02-P25-11,43 m,23+20,43,A,Adds instead of multiplying.
 s02-P23-10,v = t/19,,,B,Reverses the rate.
 s02-P24-11,"Yes, both add 3.",,,A,Mistakes a fixed addition for scaling.
 s02-P25-12,"Yes, the rate is 7 from the first positive time.",,,C,Skips the other quotient.
+s02-P26-1,Move 2 across.,,,G,Reverses coordinate order.
+s02-P26-2,39 cm,37+2,39,A,Adds the factor.
+s02-P26-3,y = x + 6,,,A,Extends the first positive gap.
+s02-P26-4,Join all the dots.,,,x,Treats counts as continuous.
+s02-P26-5,Both fit because both are straight.,,,D,Ignores the nonzero start.
+s02-P26-6,105 m²,3*7*5,105,I,Scales area once.
+s02-P26-7,1/11 meter per minute,F(4;44),1/11,B,Reverses the quotient.
+s02-P26-8,Meters across on both.,,,G,Exchanges axes.
+s02-P26-9,Both fit because both start at zero.,,,E,Ignores curvature.
+s02-P26-10,7 tiles,7+0,7,A,Adds seven.
+s02-P26-11,24 m,15+9,24,A,Adds the rate.
+s02-P26-12,Both must be whole.,,,x,Treats length as a count.
+s02-P27-1,1/19 minute per meter,F(5;95),1/19,B,Finds the reverse rate.
+s02-P27-2,6 meters in 42 minutes,,,G,Swaps the quantities.
+s02-P27-3,68 centimeters weigh 8 grams.,,,G,Switches axes.
+s02-P27-4,The first tick gives the unit point.,,,x,Counts a half step as one.
+s02-P27-5,3.8,19/5,3.8,H,Omits the units.
+s02-P27-6,22 cm,19+3,22,A,Adds the factor.
+s02-P27-7,Use one step on both.,,,x,Ignores the scale.
+s02-P28-1,y = x/16,,,B,Inverts the multiplier.
+s02-P28-2,R takes 36 minutes.,,,G,Reads height as time.
+s02-P28-3,1/9 meter per minute for R,F(4;36),1/9,B,Reverses the rate.
+s02-P28-4,13 meters after 2 minutes for the first robot,11+2,13,A,Adds speed and time.
+s02-P28-5,The first wins because 77 exceeds 28.,,,x,Uses unequal times.
+s02-P28-6,1805 cm,95*19,1805,B,Multiplies in the reverse direction.
+s02-P28-7,The second robot slows down.,,,x,Treats a scale change as a rate change.
+s02-P29-1,11 both ways,,,B,Keeps the forward rate.
+s02-P29-2,14 grams for 2 centimeters,12+2,14,A,Adds the rate.
+s02-P29-3,Use m = 12c to get centimeters from grams.,,,B,Selects the reverse direction.
+s02-P29-4,"Keep (2,24) on both plots.",,,G,Does not exchange coordinates.
+s02-P29-5,"Place (7,70) on both rays.",,,G,Forgets to reverse the coordinates.
+s02-P29-6,10 centimeters per gram,,,B,Uses the original rate.
+s02-P29-7,16,,,H,Drops the units.
+s02-P29-8,Both show one centimeter.,,,G,Uses the first heading twice.
+s02-P26-13,Both give 4.,,,D,Ignores the starting amount.
+s02-P27-8,"Yes, it is straight.",,,D,Ignores the start.
+s02-P27-9,"Yes, it starts at zero.",,,E,Ignores the bend.
+s02-P27-10,9 liters in 63 minutes.,,,G,Exchanges labels.
+s02-P27-11,One step reaches half a centimeter.,,,,Keeps the old spacing.
+s02-P28-8,9 meters after 117 seconds.,,,G,Reads in reverse.
+s02-P28-9,"(1,17) without labels.",,,H,Drops both units.
+s02-P29-9,1/17 meter per second.,,,B,Divides in reverse.
+s02-P29-10,8 centimeters after 56 seconds.,,,G,Exchanges the headings.
+s02-P29-11,The second wins because 45 exceeds 32.,,,,Compares heights at different times.
+s02-P29-12,Seven intervals across.,,,,Keeps the old spacing.
+s02-P29-13,23 minutes per liter.,,,B,Keeps the old rate.
+s02-P29-14,"(6,114) with liters first.",,,G,Keeps the old order.
+s02-P27-12,R is faster because its height at 6 minutes exceeds S at 3 minutes.,,,x,Compares heights at unequal times. Align the times on one vertical guide.
