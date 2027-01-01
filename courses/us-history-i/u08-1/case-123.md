@@ -7,4 +7,6 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Petition
 
-Made up. Residents ask officials to investigate factory hazards.
+Invented petition, May 4, 1909. Mill district residents to the town council. A petition is a formal request.
+
+Residents ask officials to investigate factory hazards.

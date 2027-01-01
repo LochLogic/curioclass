@@ -255,8 +255,8 @@ from_day,to_day,what,where,minutes,error,note
 139,140,s08-E9 s08-X139,Warm-up,1,,Private folder pickup at opening. Flag remaining gaps.
 137,160,Decision and response log,Warm-up,1,,Retrieve dated evidence or note no response.
 123,124,s08-X123,On your own,5,,"Private cue at opening. Use solo if readiness fills opening, otherwise use warm-up."
-124,125,s08-X124,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
-125,126,s08-X125,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
+124,125,s08-X124,On your own,5,N,"First five if few or if the mill comparison fills Warm-up, even for widespread misses. Otherwise use Warm-up."
+125,126,s08-X125,Warm-up,5,,"Lead the larger group. If few, move single misses to the first five solo minutes. Double misses take the weaker letter now and the remaining one in that solo slot."
 126,127,s08-X126,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
 127,128,s08-X127,Warm-up,5,C,"Private cue at opening. If few need repair, guide during independent work instead."
 128,129,s08-X128,Warm-up,5,,"Private cue at opening. If few need repair, guide during independent work instead."
@@ -272,3 +272,16 @@ from_day,to_day,what,where,minutes,error,note
 137,139,s08-X137,Groups: action follow-up,5,O,Use first five independent minutes if comparison drops.
 123,124,s08-X123,Warm-up,1,,Return the petition before choosing the repair path.
 132,133,s08-X132,Warm-up,1,,Return privately before the law and practice contrast.
+124,125,s08-X124,Warm-up,1,,Return One sentence privately before repair.
+125,126,s08-X125,Warm-up,1,,Return Warehouse privately before repair.
+126,127,s08-X126,Warm-up,1,,Return Shipment privately before repair.
+128,129,s08-X128,Warm-up,1,,Return A letter privately before repair.
+123,125,s08-P123-1,Warm-up,5,,Only for more than a third missing the mill comparison. Use Networks of reform and the ideas chart.
+125,126,s08-P126-8 s08-P126-3,On your own,5,,Alternate letter only for double misses on Warehouse. For others this is deferred coaching or source comparison.
+124,125,s08-P124-2,Teach,2,A,"If first repair missed. Public lighting and limits on benefit, P125-5."
+125,126,s08-P125-2,Teach,2,N,"If first repair missed. Evening meetings, purpose and evidence, P126-10."
+126,127,s08-P126-8,Teach,2,B,"If first repair missed. Score report, access and verification, P127-8."
+126,127,s08-P126-3,Teach,2,L,"If first repair missed. Survey and interviews, P127-9, minutes three and four."
+127,128,s08-P127-2,Teach,2,C,"If first repair missed. Weights audit and actual use, P128-6."
+127,128,s08-P128-2,On your own,2,C,"If first repair missed. Last two solo minutes after seasonal records. Pump log, P128-7."
+128,129,s08-P128-8,On your own,2,A,If first repair missed. Unit 8 evidence record. After coverage on 129 use final two solo minutes for the board proposal and workplace connection.

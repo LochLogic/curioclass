@@ -13,9 +13,11 @@ Oregon Historical Society, reform history. Initiative lets voters propose a meas
 
 **Choose evidence**
 
+A and B include original words from the public domain statute (34 Stat. 770). C and D are summaries.
+
 A. Congress, Food and Drugs Act, 1906, section 7, food clause, excerpt. “If any substance has been substituted wholly or in part for the article.” This is one ground for adulteration. Substituted means put in its place.
 
-B. Same law, section 8, summary for traders. False or misleading package statements about the article or its ingredients could count as misbranding.
+B. Congress, same law, section 8, excerpt for traders. A package statement about goods or ingredients could constitute misbranding if “false or misleading in any particular” (in any respect).
 
 C. Munch and Munch, historical study for legal readers, 1955. The first published judgment in 1908 concerned cider misbranding. Notice 1000 in 1911 concerned adulteration.
 

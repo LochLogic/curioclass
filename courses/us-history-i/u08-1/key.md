@@ -16,8 +16,8 @@ Accept supported alternatives. Use the matching option only.
 
 **s08-X125 (B, L)** Establish identity and vantage, check an independent witness or record and qualify or withhold uncertain details. 
 
-**s08-X126 (C)** Seizure could remove falsely labeled food from sale. The power alone proves neither actual removal nor improved health. 
+**s08-X126 (C)** Seizure could remove falsely labeled food from sale. Credit one unsupported result, such as actual removal or improved health. 
 
 **s08-X127 (C)** One penalty shows early enforcement. It cannot establish continued compliance, general safety or the effects of later changes. 
 
-**s08-X128 (A)** Eugenics used false heredity claims to justify coercive control of reproduction. Federal office segregation also denied equal treatment by imposing racial separation.
+**s08-X128 (A)** Accept equivalent descriptions of the idea. Eugenics used false heredity claims to justify coercive control of reproduction. Federal office segregation also denied equal treatment by imposing racial separation.

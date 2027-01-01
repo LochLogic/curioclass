@@ -11,7 +11,7 @@ Content note. Forced sterilization permanently prevents someone from having chil
 
 Federal genetics history. Eugenics rested on false claims about inherited human worth. Its advocates sought to control reproduction. Disability history at the University of Washington documents state authorization of forced sterilization targeting people with disabilities.
 
-Arizona State University, Charles Davenport biography. Davenport helped direct organized eugenics research through a records office. A scientific title gave his movement visibility. It could not make its premises sound.
+Arizona State University, Charles Davenport biography. Davenport directed the Eugenics Record Office and advocated state control of reproduction. His scientific position did not establish that his claims were true.
 
 Library of Congress, federal employment history. In 1913 the Wilson administration imposed racial separation in offices and other spaces. Black employees also suffered demotions.
 

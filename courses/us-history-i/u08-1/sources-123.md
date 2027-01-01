@@ -17,6 +17,14 @@ National Archives, election of 1912, summary. Reformers disagreed on how to resp
 
 **Ideas chart** Recall the unit 4 reform survey. A campaign can change conditions in a privately owned mill. A socialist might instead propose shared control of production. Compare collective ownership in Twentieth Century Socialism.
 
+**Invented river region** A region shares a feature. These towns share a river. Map scale gives real distance per step. One gap equals two miles on both lines. Only West reported unsafe machinery.
+
+Source | West | Bend | East |
+
+Response | ______ | ______ | ______ | Miles from West to East ______
+
+**Alley inquiry** Addams, chapter XIII, summary. With deaths high, residents studied garbage collection. Club members checked alleys. After reports of violations, three inspectors were transferred. Death rates stayed high that winter. Addams bid to collect garbage. The city rejected her bid but the mayor appointed her inspector.
+
 Omaha actor and aim ______ | Later actor and aim ______
 
 Continuity with dated evidence from each ______

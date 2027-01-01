@@ -11,6 +11,8 @@ rows: 30
 
 Use one row per student. Mark each component 1 for supported and accurate or 0 for missing or contradicted after an attempt. Leave pending work blank. Record readiness separately. For each item keep accuracy, evidence and reasoning separate. Record each required part in key order on a continuation leaf. Score only the two changes on each revision. Record each ticket by day on the reverse with error, cue and retry date.
 
+**Day 129, after the job rule.** For a continuing day 128 miss, replace the last two minutes of paragraph writing with this independent check. Keep six minutes to write the paragraph after the chart. Others finish the paragraph. Read aloud only after the first repair, including at home. Allow 90 seconds for notes and 30 for checking. “A reform board links ancestry to worth and demands control of parenthood. Identify the idea and connect the harm to federal office policy.” Check for the false heredity claim, loss of choice and imposed workplace segregation. Record the date separately.
+
 | Seat | R1 R2 | 1 2 3 | 4 5 6 | Revisions | Claim | Error and retry |
 |---|---|---|---|---|---|---|
 | 1 | __ __ | ___ ___ ___ | ___ ___ ___ | __ __ | ______ | ______ |

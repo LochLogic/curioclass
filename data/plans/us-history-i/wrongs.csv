@@ -1123,7 +1123,7 @@ s08-X123,The Progressive label guarantees equal benefits.,,,A,Residents organize
 s08-X124,The author speaks for every worker.,,,N,She wants comparable laws because enforcement in isolated places leaves gaps. Compare inspection records across cities or worker accounts under different rules.
 s08-X125,Vivid detail alone proves the report.,,,B,"Establish identity and vantage, check an independent witness or record and qualify or withhold uncertain details."
 s08-X125,A copy is independent confirmation.,,,L,"Establish identity and vantage, check an independent witness or record and qualify or withhold uncertain details."
-s08-X126,Passing the law guaranteed lasting safety.,,,C,Seizure could remove falsely labeled food from sale. The power alone proves neither actual removal nor improved health.
+s08-X126,Passing the law guaranteed lasting safety.,,,C,"Seizure could remove falsely labeled food from sale. Name one result the power alone cannot establish, such as actual removal or improved health."
 s08-X127,Passing the law guaranteed lasting safety.,,,C,"One penalty shows early enforcement. It cannot establish continued compliance, general safety or the effects of later changes."
 s08-X128,The Progressive label guarantees equal benefits.,,,A,Eugenics used false heredity claims to justify coercive control of reproduction. Federal office segregation also denied equal treatment by imposing racial separation.
 s08-X129,Women first worked after 1865.,,,D,Webber took responsibility for a classroom. Lemlich reports wages tied to long hours. Accept other supported contrasts drawing on both.
@@ -1163,7 +1163,7 @@ s08-P123-1,Every change requires new owners.,,,x,One could seek shorter hours un
 s08-P123-2,Both mills changed owners.,,,x,The spinners in the second mill gain control through ownership.
 s08-P123-3,Congress wrote the Omaha demand.,,,x,The Populists made the demand. Congress acted in 1906.
 s08-P123-4,The same group enacted its whole program in 1913.,,,A,The Populists sought a graduated income tax in 1892. Federal tax authority in 1913 continued attention to taxing income without proving identical rates.
-s08-P123-5,Hiring an investigator ended the harm.,,,A,Sweatshop conditions prompted Kelley to suggest an inquiry. The bureau hired her. The account here gives no measured improvement.
+s08-P123-5,A new inspector immediately reduced deaths.,,,A,Concern about high death rates prompted garbage and alley studies. Addams proposed collecting garbage. Her bid failed but she became inspector. The account stops before any health effect of her appointment can be judged.
 s08-P124-1,The Fifteenth addresses every unequal law.,,,x,The Fourteenth Amendment requires states to provide equal protection.
 s08-P124-2,Both must have received breaks.,,,A,"The packer falls outside the stated rule. The operator is covered, though actual breaks need evidence."
 s08-P124-3,All women could already vote under the Fifteenth.,,,F,The Fourteenth addresses unequal protection. The Fifteenth bars race-based voting bans. The delegate can welcome that ban and seek another protection against sex exclusion.
@@ -1172,10 +1172,10 @@ s08-P124-5,All six hundred women described the event as impressive.,,,N,Addams c
 s08-P125-1,The manager already speaks for every employee.,,,N,An employee could describe work from the shop floor.
 s08-P125-2,The guide’s praise establishes everyone’s reaction.,,,N,The observer reports praise by the guide. Visitors’ reactions remain unknown.
 s08-P125-3,The rider confirms the bulletin independently.,,,L,The rider copies the route office. The dispatcher keeps a separate log. Check whether the office itself used that log.
-s08-P125-4,Three mentions of nine establish three independent observations.,,,L,"Wells traces accusations and cites a contrary report. Check the correspondent’s basis. With publication history alone, trace the pamphlet to the newspaper and seek separate testimony. The rider repeats the bulletin. Trace the office’s source before counting agreement with the log twice. Qualify unsupported claims."
+s08-P125-4,The radio and forecast confirm the final count.,,,L,"Wells distinguishes a copied attack from a second editor’s own comment. Compare originals before counting two independent claims. Alternatively, the preface and dedication credit one effort but share an author. Seek separate event records. The radio turns a forecast into attendance. The morning count cannot verify a full day. Seek an independent all-day tally and qualify the total."
 s08-P126-1,A complaint alone establishes guilt.,,,x,They could examine contracts for restrictions on competition.
 s08-P126-2,The precise minute proves the arrival.,,,B,Seek a dated arrival log made by an observer.
-s08-P126-3,The calendars are independent confirmation.,,,L,The calendars share the notice. The caretaker supplies a different record to investigate.
+s08-P126-3,Three listings show three witnesses.,,,L,"A and C lead to one notice. B records a direct observation of opening at noon, separate from the announcement."
 s08-P126-4,Only the printed words changed.,,,x,"Water replaced part of the juice, an example of adulteration."
 s08-P126-5,The history and statute prove every product was safe.,,,C,Could false food descriptions be challenged? Congress defines misleading labels in section 8. The historians document a cider misbranding judgment. Together they support a labeling target.
 s08-P126-6,A missing list proves misconduct.,,,x,Where can readers find the contents of refreshments listed for a public event?
@@ -1206,3 +1206,27 @@ s08-P132-2,Only men could oppose suffrage.,,,J,The woman chair shows that women 
 s08-P132-3,An endorsement by the president was enough.,,,G,Congress proposed the amendment. States ratified it.
 s08-P132-4,The federal act decided tribal membership.,,,x,Congress enacted the federal law. A Native nation determines its own membership.
 s08-P132-5,Every woman could register once the amendment passed.,,,F,Black women faced unequal registration. States still obstructed Native voting after 1924. Federal law barred Chinese immigrants from naturalization. Sex protection did not remove separate citizenship restrictions.
+s08-P123-6,All three towns reported hazards.,,,x,"West, Bend, East span two gaps or four miles. Only West reports a hazard. A shared river cannot establish conditions in the other towns."
+s08-P123-7,Noticing a problem solved it.,,,C,Inquiry can prompt action. A new rule or inquiry still needs evidence of changed conditions.
+s08-P124-6,The lawmakers chose to join the union.,,,N,Addams chose to join union members in pressing for legislation.
+s08-P124-7,Kelley investigated the Triangle fire.,,,x,A blocked exit could prevent escape at Triangle in New York. Kelley investigated earlier Chicago sweatshops. Accept other supported safety questions.
+s08-P124-8,Including both proves both took breaks.,,,A,A packers-only rule excludes press operators. A rule covering both includes both. Break logs could show use.
+s08-P124-9,Three passages give three independent narrators.,,,N,"Both histories show disagreement over exclusion. Neither speaks for all. Addams reports hiring without Kelley’s reaction, recalls her own lobbying without a vote count and praises organizing without individual members’ views."
+s08-P124-10,The inquiry enacted a law.,,,N,"The bureau head engaged Kelley to investigate. Addams describes lobbying with union members. Findings might support calls for laws, though sequence alone cannot prove influence."
+s08-P125-5,All streets now have lights.,,,A,The club seeks public action. Delivery and gains elsewhere remain unknown.
+s08-P125-6,Both changes transfer ownership.,,,x,Buying the second bakery transfers control to its workers. Shorter shifts alone need no change in ownership.
+s08-P125-7,The donors speak for all visitors.,,,N,The curator reports donors’ praise to listeners. Ask visitors what they thought.
+s08-P126-7,Submitting a new bill is recall.,,,x,Proposing the bill is initiative. Deciding the referred law is referendum. Voting on removal is recall.
+s08-P126-8,An exact minute proves when music began.,,,B,Ask an attendee who heard the first note or check a recording. Call it the advertised time only.
+s08-P126-9,The blog is a second count.,,,L,The blog repeats the forecast. A count at one door could miss other entrances. Compare an independent full entry record.
+s08-P126-10,The organizer knows every worker can come.,,,N,The organizer wants workers to attend after shifts. Compare work schedules and ask workers about access.
+s08-P127-5,Posting signs proves nobody got lost.,,,C,April records the order and June records installation. A survey might count visitors who reached the destination without help.
+s08-P127-6,Counting inspections measures illnesses prevented.,,,C,Count inspections or documented actions. Compare illness rates over time in comparable populations.
+s08-P127-7,The grant eliminated crashes.,,,C,Installation shows early action. Later funding expands plans but does not show installation or safer travel. Compare night crash rates.
+s08-P127-8,The exact score proves access.,,,B,Check the caller’s identity and access and compare an independent scorebook. Withhold the score pending verification.
+s08-P127-9,There are three independent paths.,,,L,Two. The review and poster share a survey. The critic collected separate interviews.
+s08-P128-5,Hours alone explain the increase.,,,C,Extra hours are action. Visits are a later result. Summer vacation might matter. Compare a similar library with unchanged hours.
+s08-P128-6,Permission means every weight was checked.,,,C,Audits could uncover short weights. A completed audit log could show use.
+s08-P128-7,That pump never failed again.,,,C,One repair is documented. Continued operation needs later service records.
+s08-P128-8,Reform guaranteed everyone equal treatment.,,,A,Eugenics falsely ranked inherited worth to deny reproductive choice. Racial separation imposed in federal workplaces also denied equal rights.
+s08-P128-9,The protest proves officials reversed policy.,,,A,The employment history dates separation to 1913. The 1913 letter protests discrimination. Neither measures every office. The advocacy and disability summaries give no dates here.

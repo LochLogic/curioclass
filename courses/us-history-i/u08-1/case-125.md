@@ -7,4 +7,6 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Warehouse
 
-Made up. An unsigned witness account describes the exact sounds and colors of a warehouse collapse.
+Invented letter, June 8, 1912. Unidentified writer to a newspaper editor. A witness claims firsthand knowledge.
+
+An unsigned witness account describes the exact sounds and colors of a warehouse collapse.
