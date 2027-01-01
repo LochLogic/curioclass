@@ -64,3 +64,15 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - Watch in a first class: 15 talks in 15 minutes on days 19 and 20 (about 70 seconds each with changeover).
 - Day 22 (unwritten) must hand back X21. Spanish read of family.md. Browser check: splcenter.org guide (403).
 - ELD 3-5 1.1 key softs (blind read passed 2026-12-30): W key add "Any piece that is true to the page and does each thing on the writing page's list is right too. Headings such as 'At the Depot' and 'At the Square' fit."; W and X12 scoring note "Judge each part on its own"; I2 "Judge the facts against the page's main idea, even if the first answer missed it."
+
+## Chemistry 3.1 read (days 32 and 33), owed to sections 3.2 and 3.3
+
+- **d034 Warm-up, add:** "Return the six numbered masters too. Everyone records table number, decision and correction, then checks a neighbor's entry against the master."
+- **d034 at 45, add:** "In the first two copying minutes check the cued airflow mark, matched or fresh starts. Check the fixed reference during viewpoint work."
+- **d034 home Plan, add:** "Verify the decision and cued airflow mark."
+- **d035, d036 and d037 On your own, d038 On your own, d039 Warm-up, add:** "Students with today's dated cue make that second try in the minute it names. Check it."
+- **Source C3S9** (National Park Service, Sedimentary Rocks): the page gave a site error in a browser on 2026-12-31. Open it again before unit 3 closes.
+
+## World History I 9.2 read (days 129 to 132), owed to section 9.1
+
+- **d128:** collect the exit tickets and the paragraph cues that day 129 hands back.
