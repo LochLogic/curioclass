@@ -17,9 +17,9 @@ Keep this explanation for yourself until students finish their predictions. The 
 
 ## Together on both schedules
 
-Use this clock in place of six full hearings. Introduce and mark in 30 seconds, with an extra minute first for tracing on 130 or reading on 131. All pairs take one minute each way. Hear three speakers per minute for 15 seconds each, using five seconds each to record and switch. Rotate six names daily. On day 134 sample six pairs for one minute each instead.
+Use this clock in place of six full hearings. Introduce and mark in 30 seconds, with an extra minute first for tracing on 130 or reading on 131. While students label and explain their marks, scan two marks per student in three minutes. Check the visible detail and its label, two light positions, the two ends of the observation bracket or both headings. Cue corrections for 15 seconds. In one minute recheck up to ten pages or, after a class reset, one decisive mark per student at two seconds each.
 
-While students sketch and label, scan two marks per student in three minutes. Check the visible detail and its label, two light positions, the two ends of the observation bracket or both headings. Cue for 15 seconds. In one minute recheck up to ten pages or, after a class reset, one decisive mark per student at two seconds each. Close in 15 seconds.
+Only after the recheck, have all pairs take simultaneous turns, one minute each way. Hear three speakers per minute for 15 seconds each, using five seconds each to record and switch. Rotate six names daily. Close in 15 seconds. On day 134 sample six pairs for one minute each instead.
 
 ## One repair per student
 
