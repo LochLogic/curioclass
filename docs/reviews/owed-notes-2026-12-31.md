@@ -103,3 +103,11 @@ PE K-2 s22-E238-6/E239-6 steps wording: 'Give response.md 2.' -> 'Uncover panel 
 - **d030 materials:** "returned work" becomes "returned Graph 29". Then set that row's `used_days` in materials.csv to `29 30`.
 - **Soft:** day 22's error cue shows exit ticket 29's rates (8 and 1/8).
 - **Sources opened by the lead:** the four base lesson pages (lessons 10 to 13) open, and each states Creative Commons Attribution 4.0.
+
+## Math 6 8.2 read (days 145 and 146), owed to section 8.3
+
+- **d147 and d148:** replace "If a previous retry still needs work, change one value on that task and use it instead." with "Keep these minutes for the newest exit."
+- **d147 Teach, add:** "During the last two minutes of tracing the total, students with day 146 stars redo their construction retry from the section 8.2 opener, one minute to try and one to check."
+- **d148 Teach, add:** "While others replace counters, students with day 147 stars move one mark from the last bin to the third, one minute to try and one to check."
+- **d147 and d148:** give the 8.2 opener's combined-calendar returns a place on both pages.
+- **Blind key read:** `s08-P145-5` and `s08-P146-6` have new numbers, and `s08-P146-16` is new.
