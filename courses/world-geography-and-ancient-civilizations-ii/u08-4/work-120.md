@@ -8,6 +8,8 @@ teacher_note: Use notebook space for extended responses. Keep practice closed du
 ---
 # Return to the record
 
+**Missing your correction or feedback?** Answer in your notebook. [[s08-P120-8]]
+
 Class Decision Record · leave names off.
 
 Date ______ original rule ______ question ______ objection ______
@@ -24,7 +26,7 @@ A draft may come from outside the council. A member introduces it and the counci
 
 Backup for procedure only · made up. April 2, partners suggested desk signs in writing. After hearing concerns, students chose by ballot to test large labels. April 3, the class set out signs. Never use these events as your class results.
 
-Lost both records? Use your notebook.
+**Lost both records?** With the teacher? Skip the five minutes below. After repair use Together’s dated count and rule or disagreement. Otherwise work in your notebook.
 
 Minutes 1-2. Describe today's observation, date and conditions.
 
