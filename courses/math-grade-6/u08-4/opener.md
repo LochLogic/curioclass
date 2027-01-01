@@ -15,7 +15,11 @@ Pencils, private folders, scrap and grid paper. A folded edge replaces a straigh
 
 ## Feedback
 
-Keep slips and any exit displays hidden until collection of practice. Close folders and cover all charts. Sort slips privately in ten minutes for thirty students. Count nearly and not yet together. If more than a third miss, lead the first repair for everyone. Otherwise pull a group while others work independently. Use five minutes of solo work, except on day 154 when the repair opens Teach. Drop Partners if short.
+Keep slips and exit displays hidden until students have filed or covered all practice and closed their folders. Cover charts. Collect only the exit slips. Allow ten minutes to sort thirty slips on days 151 to 153. On 154 spot-check measurement fields in class. After class allow 30 minutes in two batches of 15, at 30 seconds per paper including handling. Turn each slip and check scale, five positions, measurement description and defense. Cue and file it with written corrections for any box or unit error, even if another repair takes priority on 157. Read each Band folder page for measurement details, measures, pattern and reasoning. Return both privately after the assessments.
+
+Keep starred work and cues in folders. Revisit sorting or midpoint in day 153 Teach, center choice in day 153 synthesis and middle width during day 154 outline work.
+
+Count nearly and not yet together. If more than a third miss, lead the first repair for everyone. Otherwise pull a group while others work independently. Use five minutes of solo work, except on day 154 when the repair opens Teach. Drop Partners if short.
 
 ## Errors and repairs
 

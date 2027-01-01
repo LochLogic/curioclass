@@ -1912,7 +1912,7 @@ s08-P153-4,Both are 10 centimeters.,,,M,Subtract the two inner marks.
 s08-P153-5,Include 16 on both sides.,,,x,Give each observation at most one place.
 s08-P153-6,The mean must be typical.,,,N,Locate the four close readings.
 s08-P153-7,15 to 25 centimeters.,,,M,Track the two inner markers.
-s08-P153-8,Two extra places.,,,x,Compare the printed count with the number of original cards.
+s08-P153-8,Two extra places.,,,x,Compare the printed count with seven observations.
 s08-P153-9,24 and 40 centimeters.,,,L,Halve each inner sum.
 s08-P153-10,14 centimeters.,,,M,Subtract the quartiles.
 s08-P153-11,20.,,,x,Use one fifth of the whole.
@@ -1924,7 +1924,7 @@ s08-P154-3,10 centimeters.,,,M,Use the inner marks.
 s08-P154-4,11 centimeters.,,,M,Move only the minimum.
 s08-P154-5,Edges at 11 and 21.,,,O,Label the two quartiles separately.
 s08-P154-6,Box from 14 to 24 centimeters.,,,O,Shift the quartiles.
-s08-P154-7,Extend the box to 21.,,,O,Keep its right edge at the upper quartile.
+s08-P154-7,Extend the box to 22.,,,O,Keep its right edge at the upper quartile.
 s08-P154-8,A whisker must extend left.,,,O,Check the repeated smallest measurement.
 s08-P154-9,Six bands without units.,,,P,Include centimeters.
 s08-P154-10,One per length.,,,B,Trace each stacked dot.
@@ -1956,3 +1956,7 @@ s08-P157-18,Write bare numbers only.,,,P,Check the ruler unit.
 s08-P157-19,Divide by nine.,,,R,Count places.
 s08-P157-20,Only the middle matters.,,,Q,Trace the two stacks.
 s08-P157-21,Keep only the extremes fixed.,,,M,Check each half median.
+s08-P151-15,Change the pair to 15 and 19 and claim the midpoint stayed the same.,,,L,Remove one card from each end twice. Compare the new midpoint to the original.
+s08-P153-14,57 centimeters.,,,L,Sort first and halve the sum of the middle pair.
+s08-P153-15,Mean 32 must be typical.,,,N,Compare both centers with the cluster.
+s08-P154-14,12 centimeters from the extremes.,,,M,Subtract the lower quartile from the changed upper quartile.
