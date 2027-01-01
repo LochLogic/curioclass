@@ -1100,3 +1100,76 @@ s07-E12,All existing payments rise.,,,P,"Check rates, borrowing and investment i
 s07-E13,Prices fell.,,,I,Check data to evaluate six economic measures. Lower inflation means falling prices.
 s07-E13,Employment gains force unemployment down.,,,X,Check data to evaluate six economic measures. Employment and the unemployment rate always move in opposite directions.
 s07-E13,Every nonworker is unemployed.,,,Q,Check data to evaluate six economic measures. Everyone without a job counts as unemployed.
+s07-P100-2,The level is executive.,,,A,"State inspectors enforce the standards, so mark state."
+s07-P100-3,The judge belongs to the court level.,,,A,The judge is state and judicial. The national legislature is federal and legislative.
+s07-P100-4,Only the local patrol has a role.,,,S,"Federal officers investigate federal violations, state officers check highways and local police patrol locally."
+s07-P100-5,Either office can lower the minimum.,,,R,Only the state board can lower the minimum here. The local office chooses dates within it.
+s07-P100-6,Setting the minimum gives the state every calendar choice.,,,R,The district can choose dates if it still meets the minimum. Check the exception in the local notice.
+s07-P100-1,State is the judge’s branch.,,,A,National defense and state school policy are examples. A state judge belongs in the judicial branch.
+s07-P101-1,Any useful business is automatically authorized.,,,B,"It could receive and manage borrowed funds, helping Congress carry out its borrowing power."
+s07-P101-2,The publisher creates the legislature.,,,L,"The state legislature receives legislative authority under Article II, subject to powers voters retain."
+s07-P101-3,Only the builder contributes.,,,S,The state supplies funds and the district builds the ramp that makes access possible.
+s07-P101-4,A lawmaking grant removes all limits.,,,B,Article I requires due process. Article II reserves voter powers. Each constrains the legislature differently.
+s07-P101-5,A mayor established legislative authority.,,,L,Voters established the constitutional government in 1889. Article II empowers the legislature. Article I requires due process before depriving someone of property. Accept the later voter reservation with its effect.
+s07-P101-6,All the words date to 1889.,,,x,"The note dates those powers to Amendment 7 in 1911, after the original ratification."
+s07-P102-1,A state can always insist on yellow.,,,C,The federal blue tag requirement controls because it is valid and the state permits only yellow.
+s07-P102-2,Sharing it puts the state above federal law.,,,C,Both governments can tax within limits. It is concurrent.
+s07-P102-3,A useful bank requires no constitutional power.,,,B,"People ratified through conventions. Congress may borrow, so a bank can help manage borrowed funds subject to limits such as due process. Credit the link repaired."
+s07-P102-4,States alone get everything missing from the federal list.,,,C,School organization generally remains with states. No federal grant or state prohibition here assigns it away. Powers can also remain with the people.
+s07-P102-5,Silence is a state choice that always wins.,,,C,"Give the required audible warning. Silence forbids that very sound, so the valid federal rule takes priority."
+s07-P102-6,Demand a quieter sound while banning every sound.,,,x,Limit the silence rule to times outside the required warning. Accept any change that removes the conflict.
+s07-P103-1,The court is a fourth level.,,,A,The judicial branch decides the dispute in the state system.
+s07-P103-2,Town voters elect it.,,,D,"The General Council, made up of enrolled members at least eighteen years old, elects it."
+s07-P103-3,Reservation overrides the conflict.,,,C,The people ratified through state conventions. Reserved powers remain subject to the Constitution. Valid federal law prevails in a conflict.
+s07-P103-4,The check date tells when the nation began.,,,x,The Tribe’s constitution sets election rules. Its public page explains government to readers. December 2026 dates the check.
+s07-P103-5,A state officer chooses the Tribal Council.,,,D,The General Council elects the Tribal Council under the constitution. The council page assigns daily work to the elected body. The court enforces codes separately. Puyallup services include education. Squaxin Island meetings welcome enrolled members.
+s07-P103-6,The state charter supplies the voters.,,,D,The constitutional summary identifies General Council voters and the council account describes their election of the governing body.
+s07-P104-1,The historian is a third party to the agreement.,,,x,The two governments make the agreement. The historian describes it.
+s07-P104-2,Article 3 questions the marks.,,,x,The Puyallup Tribe’s history raises that concern.
+s07-P104-3,Both rest on town law.,,,D,State law authorizes the town charter. The Nisqually constitution organizes elections under the Tribe’s own sovereignty.
+s07-P104-4,All sources were written in 1854.,,,x,The treaty dates to 1854. The unit and Puyallup accounts were checked in December 2026. Their publication dates are unstated here.
+s07-P104-5,The treaty establishes free agreement and current practice.,,,Y,Article 3 secures fishing at usual and accustomed places in common with territorial citizens. The unit describes translation limits. Puyallup history questions choice and possible forgery. The terms cannot settle consent. Squaxin Island works with other agencies on resources.
+s07-P104-6,Similar details prove a single witness.,,,x,No witness is identified in both summaries. Shared concerns alone cannot establish the source relationship.
+s07-P105-1,The First Amendment always named state officials directly.,,,M,The Fourteenth Amendment supplies the connection through due process.
+s07-P105-2,All protections go in the federal row.,,,M,The state row matches Washington’s heading.
+s07-P105-3,The original treaty proves all later work.,,,Y,The Squaxin Island Tribe’s resource account checked in December 2026 describes cooperation. The 1854 terms alone cannot show this later work.
+s07-P105-4,Both were adopted in 1976.,,,x,Massachusetts Article I was replaced in 1976 by Amendment Article 106. The summary gives no date for Washington I.5.
+s07-P105-5,Only the federal text matters.,,,E,The timeline places application to states after federal protection and Fourteenth Amendment due process. Washington separately protects expression and addresses abuse. Neither source settles the outcome.
+s07-P105-6,The 1791 date establishes direct application to states.,,,M,"For example, 1868 dates the Fourteenth Amendment. Later decisions applied speech protection. Accept another correctly matched date."
+s07-P106-1,Every proposed constitutional change belongs to the original ten.,,,x,No. The Bill of Rights consists of the first ten amendments approved in 1791.
+s07-P106-2,"Article I, section 3 is the speech provision.",,,x,"The current edition lists Article I, section 5 for speech."
+s07-P106-3,The state clause gets all its force from the federal route.,,,E,The federal guarantee against Congress needs incorporation. The state guarantee supplies its own basis.
+s07-P106-4,The date of the publication is the section number.,,,x,"The Washington election book for 2026 presents the current constitution to readers. Article I, section 3 matches due process. Accept an accurate local route."
+s07-P106-5,Both excerpts use the same conditions.,,,M,Washington I.16 expressly includes damage or specifies advance compensation or deposit in court. The supplied federal taking language lacks the matching detail. Credit a supported local comparison.
+s07-P106-6,A large article number shows the newest edition.,,,x,The Washington contents identify the 2026 election book. Check the publisher and relevant amendment note. Accept the class edition’s evidence.
+s07-P107-1,The rule itself lists scooters.,,,x,The judge relies on motor power. The written rule only mentions vehicles.
+s07-P107-2,The heading starts with No person.,,,x,The heading begins with Invasion. The legal sentence starts with No person.
+s07-P107-3,All permits and construction permits cover identical groups.,,,M,Construction limits the second rule to a subset of all permits. Apply this distinction to the reach of the returned texts.
+s07-P107-4,Both passages are exact quotations.,,,x,Washington I.7 dates to 1889. US Amendment IV dates to 1791. Washington names private affairs and home. The federal list is summarized.
+s07-P107-5,Only the clause naming private affairs can protect privacy.,,,Z,Washington expressly protects private affairs against disturbance without authority of law. The federal text addresses unreasonable searches and seizures. Particular coverage needs interpretation. The property clause expressly adds damage or timing. Accept a supported local comparison.
+s07-P107-6,Conditions cannot change coverage.,,,x,"For example, omitting the authority of law condition would make the Washington protection appear unconditional. Accept a supported change."
+s07-P108-1,Lawmakers must run every service they create.,,,K,The executive branch implements the law. At state level the governor leads the executive branch.
+s07-P108-2,The licensing director’s signature creates the authority.,,,K,Section 2 of the fishing law authorizes the agency.
+s07-P108-3,The missing word settles the case.,,,Z,A court would need to apply the broad protection to the facts of the search. Silence about lockers alone cannot resolve it.
+s07-P108-4,Each chamber belongs to a different branch.,,,K,Washington and Massachusetts each have a House with representatives and a Senate with senators. The governor leads the executive. Nebraska has one chamber.
+s07-P108-5,Staff can change the statute by revising the calendar.,,,K,Washington representatives and senators can change it by legislation. The governor leads execution. Staff may choose opening details within the law but cannot switch to monthly access. Accept a documented local equivalent.
+s07-P108-6,Its name proves all its powers.,,,K,"Use its authorizing law, as in the licensing example. A chart can locate an office without listing all its powers."
+s07-P109-1,Late notice is the ruling.,,,x,Box cancellation of the fine and underline the late notice.
+s07-P109-2,The witness spoke on April 8.,,,x,March 2 is the trial transcript date.
+s07-P109-3,The judge implements the form change.,,,K,The agency changes the form under the permit law. The judge decides the notice issue separately.
+s07-P109-4,The first review belongs to the nearest town.,,,T,Both start with Superior Court. Washington lists Court of Appeals and Massachusetts lists Appeals Court. Possible marks conditional further review.
+s07-P109-5,The appeal docket contains the first witness testimony.,,,x,"Washington Superior Court heard the March 2 witness. The Court of Appeals reviews and the state Supreme Court may grant review. Massachusetts uses Superior Court, Appeals Court and possible Supreme Judicial Court review. Accept an accurate local comparison."
+s07-P109-6,Every request guarantees another hearing.,,,x,The guide describes possible review. The highest court need not take every request on this route.
+s07-P110-1,The judge belongs to town government.,,,T,Judicial is the branch. Federal is the level.
+s07-P110-2,The mayor’s address establishes school authority.,,,T,"Massachusetts General Laws chapter 71, section 37 gives the committee district policy work."
+s07-P110-3,The town reviews it because the courthouse is nearby.,,,T,Superior Court belongs to Washington’s state system. Its ordinary civil reviewer here is the Court of Appeals.
+s07-P110-4,The mayor’s election proves the mayor alone makes laws.,,,K,Boston’s charter explains mayoral election and school committee appointment. The council directory names the legislative body. Accept documented local differences.
+s07-P110-5,A local listing proves the town controls every service.,,,T,"For example, the Boston charter establishes who appoints the school committee. Chapter 71 establishes district policy authority. The charter alone cannot show both. Accept supported local findings and explicit unknowns."
+s07-P110-6,Check only the street address.,,,T,"Identify a specific gap and an appropriate authority, such as a state court directory for a courthouse. Accept a relevant local source."
+s07-P111-1,Speed always makes the best decision.,,,F,Hearing affected people may reveal needs that a quick decision misses. Accept a specific benefit.
+s07-P111-2,Every visitor has that power.,,,F,Voting association members have that power under this rule.
+s07-P111-3,The advisers set the hours.,,,K,The committee advises. The council sets the hours that bind vendors.
+s07-P111-4,Everyone involved can enact a law.,,,F,Members vote on dues. Residents place a matter on the agenda and council decides. State voters decide a measure. A congressional committee investigates without enacting law.
+s07-P111-5,All four processes give participants the same authority.,,,F,Member voting authorizes group dues. A petition gives residents agenda access while council decides. A referendum lets voters decide the measure. Inquiry gathers evidence without enacting law. Credit reasoned judgments about fit.
+s07-P111-6,All governments can decide everything equally.,,,R,"For example, the council knows local access needs and may decide hours after a petition. Washington II.1 supports state laws subject to voter powers. Congress can regulate interstate commerce under Article I. Local speed cannot displace retained rights. Squaxin Island cooperation supports coordination without giving the town tribal authority. Accept any supported choice with a reasoned reply."
+s07-P111-7,No change in aim ever matters.,,,F,"For example, rotation can share turns fairly but may fail to match performers to roles. Credit a new goal linked to the method."

@@ -62,8 +62,8 @@ repair sheet,30,30,private folder,student,One copy of the repair master per writ
 assessment charts,27,29,teacher file,room,Without copies prepare once by day 27 in six ten-minute unit preparation blocks. Use large paper and dark marker. Store privately under blank covers. Reveal each prompt in turn with all row labels and the complete panels P at question 2 and F and R at question 5. Cover at collection.,no
 repair chart,27,30,teacher file,room,Without copies prepare once by day 27 in three ten-minute unit preparation blocks. Include all cases and the seat table. Store privately under cover. Show from round one through revision and again for assigned follow-up.,no
 transfer chart,27,30,teacher file,room,Without copies prepare all four records once by day 27 in two ten-minute unit preparation blocks. Store privately. Keep covered separately until repairs and revision are put away. Cover after use.,no
-pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99,private folder,student,One per student. Put notes away for checks.,no
-notebook,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51 77 78 79 80 81 82 83 84 98 99,private folder,student,One per student. Put notes away for checks.,no
+pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111,private folder,student,One per student. Put notes away for checks.,no
+notebook,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51 77 78 79 80 81 82 83 84 98 99 100 101 102 103 104 105 106 107 108 109 110 111,private folder,student,One per student. Put notes away for checks.,no
 folder,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51,private folder,student,One per student. Put notes away for checks.,no
 unit 3 record,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47,teacher file,room,Class list and private cues.,no
 unit 3 family note,31,31,private folder,student,Send both languages together.,no
@@ -138,7 +138,7 @@ half slip 59,59,59 60,private folder,student,Private return. Keep day 61 sealed 
 half slip 60,60,60 61,private folder,student,Private return. Keep day 61 sealed until day 63.,no
 half slip 61,61,61 62 63,private folder,student,Private return. Keep day 61 sealed until day 63.,no
 pencil and notebook,52,52 53 54 55 56 57 58 59 60 61 62 63,private folder,student,Use blank paper only during the assessment. Store notes away.,no
-numbered folder,52,52 53 54 55 56 57 58 59 60 61 62 63 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 98 99,private folder,student,Private returns. Close before checks.,no
+numbered folder,52,52 53 54 55 56 57 58 59 60 61 62 63 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 98 99 100 101 102 103 104 105 106 107 108 109 110 111,private folder,student,Private returns. Close before checks.,no
 blank branch diagram,52,52 53 54 55 56,private folder,student,"Write three notebook headings on day 52, Congress, President and courts, or reopen section 3.2.",no
 blank claim organizer,61,61,private folder,student,Section 3.4 or the fresh writing sheet.,no
 calculator,59,59 60 62 63,private folder,student,Allow long division.,no
@@ -305,11 +305,11 @@ work-102.md,102,102 103 111,private folder,student,Copy for each reader. Keep se
 work-103.md,103,103 104,private folder,student,Copy for each reader. Keep separate from slips.,no
 Washington locator,103,103,private folder,student,Print the full Washington Governor’s Office of Indian Affairs locator from source U7-45. Use the ordered location description on work-103 if unavailable.,no
 work-104.md,104,104 105 111 117,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-105.md,105,105,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-105.md,105,105 106,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-106.md,106,106 107,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-107.md,107,107,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-108.md,108,108,private folder,student,Copy for each reader. Keep separate from slips.,no
-work-109.md,109,109,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-108.md,108,108 109,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-109.md,109,109 110,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-110.md,110,110,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-111.md,111,111 117 119,private folder,student,Copy for each reader. Keep separate from slips.,no
 work-112.md,112,112,private folder,student,Copy for each reader. Keep separate from slips.,no
