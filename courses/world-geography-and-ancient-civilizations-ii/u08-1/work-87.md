@@ -19,7 +19,7 @@ Mediterranean links · approximate, modern shores. Dots mark selected centers or
 
 Natural Earth public-domain coasts. Curio Class 2026 sketch for tracing. Greece lies west of the Aegean. The Peloponnese is its southern peninsula.
 
-Around 1200 BCE, Mycenaean centers included Athens and Mycenae. Around 750 to 550 BCE, Greek settlers established communities from Sicily and southern Italy to Spain, North Africa and the Black Sea. People already living in these regions traded with newcomers or resisted them.
+Around 1200 BCE, Mycenaean centers included Athens and Mycenae. Around 750 to 550 BCE, Greek settlers established communities from Sicily and southern Italy to Spain, North Africa and the Black Sea. People already living in these regions traded with newcomers or resisted them. Some were driven out.
 
 Curio Class 2026 settlement comparison. Paraphrase only from Metropolitan Museum and Museum of Cycladic Art histories.
 
