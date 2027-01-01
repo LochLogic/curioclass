@@ -7,6 +7,11 @@ credit: Curio Class. Historical sources credited in the text and course source l
 ---
 # Where did opportunities open?
 
+**Invented distance inset**  
+Source `A---B---C---D` 20 miles per gap  
+Response `A---B---C---D` 20 miles per gap. A to D ______ miles.  
+*Curio Class practice map.* Write your reason on numbered paper.
+
 **Route map in words, north above south.**
 
 North and Midwest | Pennsylvania industries | Midwestern cities
