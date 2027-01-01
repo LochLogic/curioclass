@@ -202,8 +202,8 @@ The December 30 sensitivity reads covered every section written by then. Section
 - **Done 2026-12-31, all "pass with fixes", fixes in:** World History I 9.1 and 9.2 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 3.6 (days 82 to 86), World Geography II 8.1 (days 87 to 91), US History I 8.1 (days 123 to 128). Days 129 to 132 of World History I were published before their sensitivity read, and the fixes followed in LochLogic/curioclass#2307.
 - **Done, "pass with fixes", fixes in:** World History II 5.4 (days 68 to 72).
 - **Done 2027-01-01, "pass with fixes", fixes in:** US History I 8.2 (days 129 to 132), Civics 7.1 (days 100 to 102).
-- **Done 2027-01-01, "pass with fixes", fixes in:** World Geography II 8.2 (days 92 to 94). **Fixes going in:** World History II 6.2 (days 77 to 80), US History I day 108.
-- **Still to start:** World Geography II 7.2 (new days only), World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
+- **Done 2027-01-01, "pass with fixes", fixes in:** World Geography II 8.2 (days 92 to 94). World History II 6.2 (days 77 to 80), US History I day 108. **Read done, fixes waiting for the final read:** World Geography II 7.2 (days 85 and 86).
+- **Still to start:** World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
 
 Needs these reads leave for other sections:
 
@@ -273,3 +273,8 @@ Needs these reads leave for other sections:
 - **Owed to 8.5:** day 155's drop_first is "On your own: review", which kit21 rejects.
 - **Key reads, with unit 8:** s08-X151, X152, X154, P151-15, P152-10 and P154-15 (new).
 - Tally add: math 6 8.4 had 4 serious faults in 4 days. Three were never named by Codex.
+
+## World Geography II 7.2 sensitivity read (days 85 and 86)
+
+- **Key reads, with unit 7:** s07-P86-79 (a buoy moves from land to the Atlantic) and s07-E5 (key addition), besides what the final read changes.
+- **Browser checks:** the ICPDR Danube River Basin page, for the 80 million residents on sheet R. It was marked checked 2026-12-31 and refused automated access on 2027-01-01.
