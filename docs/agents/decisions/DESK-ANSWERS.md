@@ -3191,3 +3191,10 @@ Lemay: "please make any improvements needed for what didnt go so well."
 - **Math, ELA, science and social studies** for the whole run. The other subjects stay stopped, even if core lanes run out of
   work; Lemay is asked before anything else opens. This replaces "core first, then the rest" (2026-12-30) for this run.
 - **The run starts in a new session,** after the reset at 17:00 Pacific, and ends with the reset checklist.
+
+## 2026-12-31, the early-work check (Lemay, in the app)
+
+- **Carried work is dated against the standards it is scored on.** The day skeleton stopped scored work made on the day any
+  standard of the assessment started. It now counts the standards of the items that score the work, and every standard when
+  the items do not settle it. Lemay approved this for biology day 139, on the condition that real early cases still stop. Over
+  69 courses, 10 stops went, and the lead judged each of them false. The approval covers this one check.
