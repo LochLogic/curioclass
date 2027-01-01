@@ -1872,7 +1872,7 @@ s08-P147-14,Divide by the biggest pile.,,,R,Check the pile count and retrace the
 s08-P148-14,Restore every hidden dot at the balance point.,,,H,Use the missing span to locate the dot.
 s08-P149-14,The outside distances cancel.,,,I,Align the strips in one direction.
 s08-P150-14,Both spreads are equal because both means are 18.,,,J,Check the distance total for each move.
-s08-P147-15,Put 19 in both adjoining bins.,,,E,Include only the left edge.
+s08-P147-15,Put 31 in both adjoining bins.,,,E,Include only the left edge.
 s08-P148-15,No gap remains.,,,Q,Find the bin still empty between occupied bins.
 s08-P149-15,Three distinct sizes.,,,G,Outline each six separately.
 s08-P149-16,Divide by nine.,,,R,Match a place to each pile.
