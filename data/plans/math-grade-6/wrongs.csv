@@ -1962,3 +1962,36 @@ s08-P153-14,57 centimeters.,,,L,Sort first and halve the sum of the middle pair.
 s08-P153-15,Mean 32 must be typical.,,,N,Compare both centers with the cluster.
 s08-P154-14,12 centimeters from the extremes.,,,M,Subtract the lower quartile from the changed upper quartile.
 s08-P154-15,Quartiles 43.5 and 48 with 46 in both halves.,,,x,Use the single median once. Take it out before halving each side.
+sC-R158a,15 and 19 tabs,11+4|11+8,15|19,B,An equal additive change is taken to preserve a ratio.
+sC-R158b,"(11, 4) first",,,E,Coordinates are reversed on labeled axes.
+sC-R158c,Second design because 19 is below 32.,11+8,19,B,An equal additive change is taken to preserve a ratio.
+sC-R158d,Seven for $10.50,,,K,Chooses a smaller package price without comparing equal amounts.
+sC-R158e,1/29 meter per second,7/203,1/29,A,Gives the reciprocal number with the original rate's units.
+sC-R158f,261 meters per second,203*9/7,261,D,Keeps a rate's time divisor after multiplying by time.
+sC-P158a,35 tails,35,35,F,Treats the percentage number as the measured quantity.
+sC-P158b,25.2 flags,84*30/100,25.2,G,Uses the given part as 100 percent when finding the whole.
+sC-P158c,500/3 percent,95*100/57,500/3,H,Reverses part and whole when finding the percentage.
+sC-F158a,1 and 3/16 sails,1+F(3;16),19/16,M,Names a leftover as a fraction of the original whole rather than of one group.
+sC-F158b,49/90 meter,F(14;15)*F(7;12),49/90,N,Multiplies dividend by divisor instead of dividing.
+sC-F158c,x = (14/15)(7/12),,,N,Multiplies dividend by divisor instead of dividing.
+sC-L158a,22,2*10+2,22,O,Omits a zero quotient digit when the current place has no complete groups.
+sC-L158b,30.6,30+6/10,30.6,T,Writes the last remainder as decimal figures.
+sC-L158c,41.9,41+9/10,41.9,T,Writes the last remainder as decimal figures.
+sC-D158a,3.10,F(47;100)+F(263;100),3.10,P,Aligns final digits instead of equal place values.
+sC-D158b,5.64,5+F(64;100),5.64,Q,Subtracts the smaller digit from the larger digit in every column.
+sC-D158c,90.65,245*37/100,90.65,R,Uses the greater of the two factors' decimal-place counts instead of adding both counts.
+sC-D158d,0.56,F(672;100)/12,0.56,S,Scales the divisor alone when making it a whole number.
+sC-E159a,13n + 29,,,U,Multiplies only the first term by the outside factor.
+sC-E159b,21(2n + 63),,,V,Leaves the second term unchanged after factoring.
+sC-E159c,64n,11+37+16,64,W,Combines unlike terms as counts of the variable.
+sC-E159d,Yes because both give 874 at one.,23*(1+37),874,X,Uses agreement at one input as proof for every input.
+sC-Q159a,w = 14.2,F(142;10),14.2,Y,Undoes the operation on only one side.
+sC-Q159b,s = 25/8,F(25;8),25/8,Y,Undoes the operation on only one side.
+sC-I159a,x ≥ 4.85,,,Z,Includes the boundary in a strict inequality.
+sC-I159b,"Filled circle at 4.85, ray right",,,Z,Includes the boundary in a strict inequality.
+sC-G159a,"A at (4, −7)",,,E,Coordinates are reversed on labeled axes.
+sC-G159b,1 meter,7-6,1,AC,Subtracts distances from zero when the segment crosses zero.
+sC-G159c,1 meter,5-4,1,AC,Subtracts distances from zero when the segment crosses zero.
+sC-A159a,−18.74 meters,-F(1874;100),-18.74,AB,Keeps the negative sign on a distance.
+sC-I159c,No whole number fits.,,,AA,Counts only whole numbers on a solution ray.
+sC-X160,0.33 meter,F(726;100)/22,0.33,S,Scales the divisor alone when making it a whole number.
