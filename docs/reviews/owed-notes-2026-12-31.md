@@ -1,7 +1,8 @@
 # Open notes at the 2026-12-31 closeout
 
 What the next writers and readers must pick up. It follows [owed-notes-2026-12-29.md](owed-notes-2026-12-29.md). Check a
-point against the page before acting on it: some may already be settled. Listed in data/plans/later.csv, L323.
+point against the page before acting on it: some may already be settled (World History II day 75 and US History I day 141 are written now; where each
+section stopped is in push-result-2027-01-01.md). Listed in data/plans/later.csv, L323.
 
 ## What the unwritten core days must do
 
@@ -203,7 +204,7 @@ The December 30 sensitivity reads covered every section written by then. Section
 - **Done, "pass with fixes", fixes in:** World History II 5.4 (days 68 to 72).
 - **Done 2027-01-01, "pass with fixes", fixes in:** US History I 8.2 (days 129 to 132), Civics 7.1 (days 100 to 102).
 - **Done 2027-01-01, "pass with fixes", fixes in:** World Geography II 8.2 (days 92 to 94). World History II 6.2 (days 77 to 80), US History I day 108. World Geography II 7.2 (days 85 and 86).
-- **Still to start:** World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
+- **Still to start:** the history in Chemistry or Biology sections if a section has any.
 
 Needs these reads leave for other sections:
 
@@ -518,3 +519,43 @@ Needs these reads leave for other sections:
 - Math 7 course checks (unit C): the blind key read passed on 10 of 10 items, and five small faults are logged. Days 45 and 46 can go in a batch.
 - Civics 7.5 (days 112 to 114): final read and sensitivity read passed, 10 serious faults in 3 days. For 7.6: day 115 returns E114 with repair for errors J and V; days 117 and 119 return the shoreline drafts; day 119 gives error R its Institutions route; the same routes for no internet and for DC, territories and Tribal Nations are needed. Key read list for unit 7 adds s07-X112, X113b, X114, P112-5, P112-7, P112-8, P113-2, P113-6, P113-7, P114-4 to P114-8.
 - US History I 9.2 sensitivity read: pass with nine fixes. Open question for 9.1: the nine report choices on day 143 include neither Puerto Rico nor Guam. Also 9.1 references.md line 23 should follow the Veracruz wording.
+
+## Added 2027-01-01, 08:05
+
+- **World Geography II unit 8:** blind key read passed, 28 items, 14 small faults logged. Day 101 returns s08-P100a to P100d, P100-1 and P100-2. Day 121 hands back s08-X120.
+- **World Geography II unit 9 data:** `handbacks.csv` has a row whose return day is day 115 itself. `plan.py check` fails on it until day 115 is written. It is kept out of every batch.
+- **Chemistry 4.3 (days 49 to 53) passed.** Four serious faults in 5 days. Unit 4's blind key read passed, 17 items, nine small faults logged.
+- **Chemistry day 54 owes:** both attempts, the puzzle and s04-X53 come back in closed folders, outside check time. Days 45 to 51 never say whether calculators stay out for exits.
+- **US History I 9.2:** days 144 and 145 passed. Ten serious faults in 3 days, all fixed. Day 146 passed on 2027-01-01, after the Navy history page on the Maine was read in a browser (row U9-naval). Blind key read owed: s09-P144-1, P144-3, P144-4, P144-6, X144, P145-2 to P145-5, X145, P146-8.
+- **US History I 9.1 owes:** the Source log says "Continue on the back", where the leads are printed. It should say "Continue on separate numbered paper. Clip it to this log."
+- **US History I 9.3 owes:** day 147 returns slips, sets, logs and cues in minute 1, then keeps writing minutes 1 to 5 for repairs and 6 to 10 for flagged log rows.
+
+## Added 2027-01-01, 08:20 (the lanes are stopped)
+
+- **Where each section stopped:** [push-result-2027-01-01.md](push-result-2027-01-01.md). Every lane has a STOP file, and its reading branch is fully handed over.
+- **Civics 7.6 (days 115 to 119):** Codex's first check failed. Fix round 1 of 3 was under way when the pool ran out.
+- **US History I unit 9 key read:** add s09-P146-3 and s09-P146-5 to the list above, with the sheet line A behind X141. P144-2, P144-8 and P146-6 no longer exist.
+- **Chemistry unit 5:** job 037 could not start. It left pre-filled rows in the lane's `errors.csv`, unsaved. The next run writes them again.
+- **World History II days 89 to 92** (course check) passed their first read and sensitivity read: 11 serious faults in 4 days, all fixed. None of their 20 questions has had a blind key read: sC-E89a to f, E90a, E90b, E91a, E91b, sC-P92w, g, h, t, r, s, o, n, u, and sC-X92. Day 93 must return X92 with the Runway retry (P92u). Marking runs to 120, 90 and 105 minutes on three days in a row.
+- **World History II day 91** was compared with the Adams truce study in a browser on 2027-01-01 (row CM91a). One sentence was too broad and now names the Argylls officers, with its key. The blind key read of day 91 uses the corrected page.
+- **Chemistry days 54 to 56** (course check) passed their first read: 4 serious faults in 3 days, all fixed. Days 57 and 58 must return c1-X56 and the readiness answers. Blind key read passed, 13 items. Small wording left for the next edit: c1-E54c should ask how the ions are arranged and held together; c1-E54g should end "and an account of every atom" and say "any other product"; c1-E55c's note should accept a full calculation from 54 g.
+
+## Reading by time: checks owed (ruled 2027-01-01, not started)
+
+The rule: docs/courses/LESSON-DAY.md, "Tests and new passages are held by time". Do not start this round of edits without
+Lemay's word. For each day, time a slow reader at the grade's pace, add the minutes to answer, and shorten or split only
+what does not fit.
+
+- **World History I:** days 14 and 29, both unit checks.
+- **ELA grade 4 (13 days):** 2, 3, 5, 6, 7, 9, 18, 24, 29, 32, 33, 37, 75. Most carry an unseen passage of about 200 words at the exit.
+- **ELA grade 5 (5 days):** 38, 41, 80, 137, 157.
+- **Other check days the word count flagged:** science grade 6 day 155, World Geography I day 130, ELA grade 6 day 59, World
+  History I day 108, social studies grade 4 day 131 and grade 5 day 13, career exploration 6 to 8 days 67 and 83.
+- **Not covered by the rule:** career pathways day 13 is an ordinary day over its word limit, so it is split or cut
+  ("Split long days", 2026-12-26).
+
+## Left unsaved in a lane (2027-01-01)
+
+- **ELD K to 2, unit 18:** five prepared error rows (A to E) sit uncommitted in `S:\CurioClass\_work\lanes\sd-eld`, in
+  data/plans/english-language-development-grades-k-to-2/errors.csv. The job stopped on 2026-12-30 before its checks. Keep them;
+  review them when that lane opens again.

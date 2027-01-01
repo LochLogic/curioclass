@@ -75,9 +75,8 @@ way:
   Codex fix rounds, each followed by a cold re-read (a fresh Codex session on the same brief, no earlier report). The
   loop stops at the first clean re-read, a fix round that changes no file, a round whose FIRM count does not drop, or
   round N; the FAIL then waits for Claude. Contributor reads are never final and never turn a core node green.
-  The push that began 2026-12-25 runs three rounds, then one last Codex fix from the final report with no Codex check
-  after it (`CURIO_LAST_FIX`, on by default; Lemay, 2026-12-27). `CURIO_NARROW_READS` makes the first read three readers
-  with one narrow job each. The mark at Claude's read is at most 1.0 serious fault a lesson. Writing a section's plan
+  Codex pushes run one round (Lemay, 2027-01-01; three before): three narrow readers (`CURIO_NARROW_READS`), a fix, the
+  three readers again, then one last Codex fix with no Codex check after it (`CURIO_LAST_FIX`, on by default). The mark at Claude's read is at most 1.0 serious fault a lesson. Writing a section's plan
   and days in one combined job was tried 2026-12-26, missed its marks and stays off.
 - A reads-only lane runs from a `build/lanes/<lane>/READS_ONLY` file (or `CURIO_READS_ONLY`, same values as
   `CURIO_LANE_READS`; Lemay 2026-12-20). It runs no queue job, only the contributor read and fix loop over every
@@ -194,7 +193,7 @@ way:
 - **Retool:** after the probe only; then the kit is frozen for the grade.
 - **Keys after days** (Lemay, 2026-12-11; kit 18): a unit's key read runs after its days, on the printed day pages,
   after the KEYPREP step. A unit's own days do not wait for its key pass, but the next unit does
-  (Lemay, 2026-12-22; AGENTS.md, "Keys before new units", with its exception for the push); a Codex key read is a contributor read, and Claude's key
+  (Lemay, 2026-12-22; AGENTS.md, "Keys before new units", with its exception for the pushes); a Codex key read is a contributor read, and Claude's key
   loop turns the unit green. Queues made before kit 18 keep the old order (key read first; days wait for its pass).
 - **Gate:** the plan read has passed, and `python -X utf8 scripts/keyread.py status <course>` shows a pass for every
   unit. A passing unit has every check item marked read as it now stands, and nothing open. Passes recorded before

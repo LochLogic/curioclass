@@ -3198,3 +3198,32 @@ Lemay: "please make any improvements needed for what didnt go so well."
   standard of the assessment started. It now counts the standards of the items that score the work, and every standard when
   the items do not settle it. Lemay approved this for biology day 139, on the condition that real early cases still stop. Over
   69 courses, 10 stops went, and the lead judged each of them false. The approval covers this one check.
+
+## 2026-12-31: Two passages of the 1936 League appeal are printed (Lemay: "mark it approved to go in with our CC BY")
+
+- World History II day 71 prints two short passages in Amharic, French and our English. The speech keeps its own credit and the
+  sheet says it is not CC BY; the rest of the sheet is ours.
+
+## 2027-01-01: Reading on test days and in new ELA passages is counted by time (Lemay: "Count them by time")
+
+Asked how reading should be counted on test days, and for the new passage at the end of an ELA lesson. The option chosen:
+"Treat tests and new ELA passages like novels: a slow reader must be able to read them and still finish the questions in
+the minutes given. Any that don't fit get shortened or split. Ordinary pages keep the word limit."
+
+- **It covers** test and check days, and ELA passages students have not seen. Nothing else. "Split long days" (2026-12-26)
+  still holds for every ordinary day, career pathways day 13 included.
+- **The paces are the lead's,** ours and untested: 60 words a minute in grade 3, 75 in grade 4, 85 in grade 5, 110 in grade
+  6, 120 from grade 7. Kindergarten to grade 2 keep the word limit, because the teacher reads checks aloud.
+- **Not started:** the time checks of written days it opens. They are listed in docs/reviews/owed-notes-2026-12-31.md.
+- **Homes:** LESSON-DAY.md, "Tests and new passages are held by time"; each course's DEFAULTS.md; L302.
+
+## 2027-01-01: One Codex fix round in place of three (Lemay: "this seems pretty straight forward that its a better process")
+
+- **What the run showed.** Over about 60 core sections, the first check by three narrow readers found 11.2 serious faults a
+  section. The two middle checks by one general reader found 2.1 and 1.5, then the three narrow readers found 6.5 in the
+  same sections. The middle checks and their fixes took about 29 percent of the Codex pool.
+- **The change.** Three narrow readers, a fix, the three narrow readers again, the last fix, then Claude's full final read.
+  The two middle rounds are gone. This replaces "Three fix rounds stay" (2026-12-27).
+- **No half-and-half test,** on Lemay's word. The lead still counts serious faults a lesson at the final read, 1.44 in this run,
+  and says so if it rises.
+- **Where.** `CURIO_FIX_ROUNDS=1` in the lane launchers; docs/COURSE-RUN.md.

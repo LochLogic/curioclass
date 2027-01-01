@@ -1,5 +1,5 @@
 # batch-check.sh : every pre-push check on the current batch worktree, in parallel groups; prints only what matters
-export PYTHONUTF8=1; cd /s/CurioClass/_work/batch; O=/s/CurioClass/_scratch/bc; mkdir -p $O; rm -f $O/*
+export PYTHONUTF8=1; cd /s/CurioClass/_work/batch; O=/s/CurioClass/_scratch/bc; mkdir -p $O; find $O -maxdepth 1 -type f -delete
 git diff --name-only origin/main...HEAD > $O/paths.txt
 ( python scripts/rows.py check | tail -1; python scripts/homes.py check 2>&1 | tail -1 ) > $O/a-rows.txt 2>&1 &
 ( for s in kit gate chain stamp codex_lane lane_batch day_skeleton lesson; do echo "$s: $(python scripts/$s.py --self-test 2>&1 | tail -1 | cut -c1-120)"; done; f=$(ls scripts/test_keygate.py tests/test_keygate.py 2>/dev/null | head -1); [ -n "$f" ] && python $f 2>&1 | tail -1 ) > $O/b-self.txt 2>&1 &
