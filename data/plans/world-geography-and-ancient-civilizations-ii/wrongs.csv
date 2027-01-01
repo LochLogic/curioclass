@@ -1316,7 +1316,7 @@ s07-P86-76,The mill is unreachable.,,,Q,Check the changed clue on the assigned r
 s07-X86v,The port is cut off.,,,Q,
 s07-P86-77,No one can reach camp.,,,Q,Check the changed clue on the assigned row.
 s07-P86-78,West.,,,U,Check the changed clue on the assigned row.
-s07-P86-79,"22° N, 8° E.",,,I,Check the changed clue on the assigned row.
+s07-P86-79,"22° N, 8° W.",,,I,Check the changed clue on the assigned row.
 s07-P86-80,Ib is the capital.,,,B,Check the changed clue on the assigned row.
 s07-P86-81,Two wells.,,,A,Check the changed clue on the assigned row.
 s07-P86-82,Lake.,,,V,Check the changed clue on the assigned row.
