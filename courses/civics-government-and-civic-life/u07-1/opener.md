@@ -13,6 +13,16 @@ Say which situations are made up. Students may pass in discussion and write priv
 
 Give the half slip after closing practice. Allow five supervised minutes for missing work before feedback. Sort thirty collected slips in ten minutes. Return privately with a cue in the next opening. Count nearly and not yet together. Above one third, lead the repair for all. Otherwise coach those who need it while others continue.
 
+## Day 100 teacher note for November 2026
+
+Read each example with its grid row. Leave later developments out.
+
+**Schools.** The March 20, 2025 executive order directed lawful steps toward closing the US Department of Education. It did not close the department. On July 14, 2025, the Supreme Court temporarily paused a lower court order by a 6 to 3 vote. Layoffs could proceed during appeal. The Court did not decide their legality.
+
+**Welfare.** The July 4, 2025 law raised states’ share of SNAP food assistance administration costs from 50% to 75% starting in October 2026. The federal share fell to 25%. For benefits, the law set state shares of 0% to 15% based on payment error rates starting in October 2027, with delays for some states.
+
+Curio Class paraphrases of Executive Order 14242 §2 and the stay in McMahon v. New York. Public Law 119-21 §§10105–10106, public domain, summarized.
+
 ## Private state master for school and home
 
 Before the unit, prepare one dated set per state. Keep Massachusetts and Washington for comparison. Find the official constitution, history, school law and education department through https://www.usa.gov/state-governments. Record the issuing office, URL, article or section, date checked and print rights beside each entry below. Save the official pages and both clean masters on paper for outages. Use original summaries with a rights line. Keep later assessment selections out.
