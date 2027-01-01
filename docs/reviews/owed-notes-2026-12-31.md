@@ -393,3 +393,75 @@ Needs these reads leave for other sections:
 - **Day 160 must return s10-X155** with any rerun gap written on it, and give s10-P160-1. handbacks.csv has the row.
 - **Biology days 139, 140 and 156 to 160** are still to be written. Unit 9's twelve assessment questions and its one returned question wait for days 139 and 140, then need their key read.
 - Still open: frame line 132 (fishing effort and species persistence has no source) and source B10-6.
+
+## Key reads passed, Grade 6 math close, Chemistry 4.1 (2027-01-01, 04:20 MST)
+
+- **Blind key reads passed:** World History II unit 5, World Geography II unit 7, Biology unit 10. Small faults are in defects.csv.
+- **Grade 6 math is read for its grade close:** 11 serious faults in 20 sampled days, no wrong keys (`docs/reviews/math-grade-6/grade-close-2027-01-01.md`). Left for the next pass: days 15, 30, 46, 85, 121 and 145 (small points that need a new item, stem or sheet), the day 108 Warm-up, the day 145 table, and day 140's marking load and home length.
+- **World History II, course close:** day 72 tells students to read a card's "back", but the cards are single-sided. The "Preview" line in sources-69.md gives away most of the P70 tabs order.
+- **Civics:** the lead's new source rows for 7.3 are now U7-131 to U7-137, because the lane had used the same numbers.
+- **Chemistry 4.1 (days 42 to 44) passed.** Five serious faults found, all fixed. Unit 4's blind key read must cover s04-P42-3, P43-3, P43-4, P44-2, P44-11, P44-12, P44-13 and P44-14 with the rest.
+- **Chemistry 4.2 owes:** day 45's On your own and its plan need this line: "A repeated miss does the saved line, [[s04-P44-11]] for error B or [[s04-P44-12]] for error C, in the first two minutes instead of the mass comparison. Allow 30 seconds to mark and 90 to check."
+- **Browser check:** chemistry C4S2 (American Chemical Society reaction page).
+- **Browser checks, World History I 10.2:** ctext.org, worldhistory.org, prlib.ru, Harvard's Imperiia page, the UEA Magna Carta Project.
+
+## World History I 10.2, World Geography II day 85 question, Grade 6 math day 74 (2027-01-01, 04:45 MST)
+
+- **World History I 10.2 (days 140 to 142) passed.** Three serious faults found and fixed, and the sensitivity fixes are in. Unit 10's blind key read must cover s10-X140, P142-3, P142-4, P142-5 and P140-4 (wrong answer changed) with the rest. The sheets for P140-3, P140-5, P140-6, P141-3 to P141-6 and P142-6 also changed.
+- **World History I 10.3 owes, d143.md:** replace the first two sentences of line 60 with "For the first five minutes recheck everyone still missing A or D, including nearly writers. Have them mark who can raise an issue and trace who can decide it. Record the distinction." Add "Folded exit 142" to the materials, the print line and Before class. plan.py shows one failure until then.
+- **World Geography II s07-E5** was worded as two questions. It is one now and passed a new blind key read.
+- **Grade 6 math day 74** was read in full again, because 20 percent had changed. Two serious faults fixed (an answer told before its question, a missing cube volume at home).
+- **Lesson for the batch check:** run `plan.py check` on the reading branch before a key read starts. The two-question stem was found only in the batch.
+- **Tally adds:** World History I 10.2: 4 serious in 3 days. Chemistry 4.1: 5 in 3 days.
+
+## Math 7 3.3 (2027-01-01)
+
+- **Math 7 3.3 (days 41 to 44) passed.** Six serious faults in 4 days, all fixed. One was made by a Codex fix, and one was named in Codex's last check as soft. Unit 3 is complete, and its blind key read is being prepared for the whole unit.
+- **Day 45** returns X44 privately in the opening minute. **Day 46** needs a fresh retry and recheck for each displaced X42 letter and each X44 letter.
+- Soft: day 43's second page needs copier masks, day 41's 40-second table and exit are tight, and drawing 24 sectors on day 44 is slow.
+
+## US History I 8.4, Math 7 unit 3 key read, Biology's last days (2027-01-01)
+
+- **Math 7 unit 3 blind key read passed** (19 questions). Ten small faults are logged in defects.csv.
+- **US History I 8.4 (days 136 to 139) passed.** Seven serious faults in 4 days, none named by Codex, all fixed. The sensitivity fixes are in. Unit 8 is complete, and its blind key read is being prepared.
+- **Day 140 (9.1)** returns s08-E9 and s08-X139 privately in minute one and runs the ten-minute repair with "Section 8.4 answers" and "A second judgment". **Day 160** collects the log.
+- Soft, 8.4: items 5 and 6 are tight, and so is the minute for finding a lettered check. Day 126 could tell the teacher to note question topics for day 136. Not applied: Native nation citizenship wording on the day 138 packet, and asking the student before a parent draft goes home.
+- **Small, unit 8 key read by Codex:** the unit plan's field 5 P2 still expects the federal exhibit to supply Johnson, though the sheet and key use the Court.
+- **Biology 9.4 (days 139 and 140) passed.** One serious fault, fixed (question 2 part B could be read two ways). Soft: question 4 is tight at seven minutes.
+- **Biology days 156 to 160 passed.** Eight serious faults in 5 days (156: 2, 159: 2, 160: 4), all fixed.
+- **Lead's change:** the day 131 practice chain (s09-P131-7) now uses a stream food chain, because the old case ran close to unit question 3. It joins the unit 9 key read.
+- **Biology has 94 held proposals** (92 scope cells, 2 page patches). They wait for the pass after the run: `scripts/proposals.py list biology`.
+- **Browser check:** pubmed.ncbi.nlm.nih.gov/32015125 (background to s09-E1).
+- **Tally adds:** US History I 8.4: 7 serious in 4 days. Biology 9.4: 1 in 2 days. Biology days 156 to 160: 8 in 5 days.
+
+## US History I unit 8, Biology key reads and sample, ELA 7 4.3, Civics 7.4 (2027-01-01)
+
+- **US History I unit 8 blind key read passed** (two readers, and a page check after two sheets changed). Twelve small points are logged in defects.csv.
+- **Biology blind key reads passed for every unit and the year-end assessment.** Twelve small points are logged.
+- **Biology sample reads:** 9 serious faults in 10 days (0.9 a day), no wrong keys. All are repaired: days 3, 11, 12, 31, 56, 57, 80, 94, 105 and 120. A new reader checked the questions around the changed pages.
+- Soft, Biology: practice close to the exit on days 31, 94 and 105; two points on day 42; days 133 and 145; page length on days 80 and 105; day 158's briefings have no slack; s01-E4 is tight. Day 156's marking note gives error J no repair and error H no letter.
+- **ELA 7 4.3 (days 96 to 99) passed.** Ten serious faults in 4 days, all fixed. Two were made by a Codex fix; none was named by Codex's last check and left. Its sensitivity fixes are being put in.
+- **ELA 7, owed to 4.4 and 4.5:** both openers still carry the old content note; days 104, 106 and 108 need a reading script, frames and an access sheet; the water clock contrast should say law courts. Day 100 returns X99, and its retry on Ames 9 reuses a passage day 96's model now discusses. E101, X101 and the day 107 samples all favor a drawing.
+- **ELA 7 unit 4 key read adds:** s04-X96, X99, P96-1, P97-2, P98-2.
+- **Civics 7.4 (days 108 to 111) passed.** Nine serious faults in 4 days, all fixed. One was made by a Codex fix. Every sheet now prints Washington and Olympia, and key-offices.md scores any state. Its sensitivity fixes are being put in.
+- **Civics, owed to 7.5 on:** day 112 returns X111, repairs the grid and receives the map (now Olympia or local, by job); days 117 and 119 return the shoreline drafts; day 119 gives error R the Institutions route.
+- **Civics unit 7 key read adds:** s07-P108-3, P108-5, X108, P109-4, P109-5, P109-6, X109, P110-4, P110-5, P111-2, P111-4, P111-5, P111-6.
+- **Civics citations:** replace the 2004 constitution PDF with the Secretary of State's 2026 edition (U7-95) in U7-1, U7-101, U7-104, the 7.1 opener and s07.md line 196. For ratification history cite leg.wa.gov's constitution page.
+- **Tally adds:** Biology sample 9 in 10 days. ELA 7 4.3: 10 in 4 days. Civics 7.4: 9 in 4 days.
+
+## World Geography II 8.3, Biology close (2027-01-01)
+
+- **World Geography II 8.3 (days 95 to 100) passed.** Five serious faults in 6 days, all fixed. One was made by Codex's last fix. The sensitivity fixes are in.
+- **Owed to day 101:** return s08-P100a to P100d, P100-1 and P100-2.
+- Soft, 8.3: cutting time on day 100 is tight, and day 98 has no single recall mark. Left from the sensitivity read: the tax and trades of free foreign residents (no room on day 95), the stem of s08-P97-10, and the Ithome return terms.
+- **Browser checks:** theacropolismuseum.gr stele with decrees of Athena Nike (priestess's pay); worldhistory.org article 927 (landholding, seclusion, priestesses); and as background, the Acropolis Museum work program, worldhistory.org Helots, Durham repository on Lesis.
+- **Biology is closed.** Gate clean, sample 0.9 a day, report in docs/reviews/biology/grade-close-2027-01-01.md.
+- **Tally adds:** World Geography II 8.3: 5 in 6 days.
+
+## World History I 10.3 read (days 143 and 144)
+
+- **Passed,** with the sensitivity fixes in. Two serious faults, both timing, both fixed. Day 140 had too many very short teacher sentences for the style check; that is fixed too.
+- **Key reads, with unit 10:** s10-P144-4 (new key and sample). The sheets behind P143-4 to P143-6 and P144-3 to P144-7 changed.
+- **Owed to day 145:** return s10-X144 with the library and meeting retries. Check that u10-4.md has a fallback for a day with no Partners part.
+- **Browser checks:** the Mohegan Tribe's page on Samson Occom (most important), Poetry Foundation on Wheatley, the Teaching Hard History 6 to 12 introduction, Open Book Publishers on Montesquieu, two Dartmouth Occom pages.
+- Tally add: World History I 10.3 had 2 serious faults in 2 days.

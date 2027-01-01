@@ -17,6 +17,10 @@ All 160 days are written. Every section and day has had a final read, and the an
 
 785 returns to earlier words, with a median gap of 27 days. 24 of the 135 words the course introduces are never reviewed by a later row.
 
+## Math across the grades
+
+`ledger.py recheck math` read 13,873 citations: 10,430 point to written days, 3,443 to days still planned, none unmatched and none flagged. The course gate shows 0 failing lines (data/plans/debt.csv). No source is waiting for a browser check.
+
 ## Left for the next pass
 
 - Days 15, 30, 46, 85, 121 and 145 each have a small point that needs a new question, stem or printed sheet.
