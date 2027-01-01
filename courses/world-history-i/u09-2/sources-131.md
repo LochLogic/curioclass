@@ -13,7 +13,7 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 
 **On cue.** O Mark the entry’s limit. P Mark what stayed and changed in the new model. E Credit an earlier observer on a dated line. D Test both readings against the next view.
 
-**Second try if cued.** O Does a book on a shelf prove use? P Compare a new Mars calculation with Earth fixed. E Credit a maker in a dated telescope record. D Explain a streak two ways.
+**Second try if cued.** O Does a shelved book prove use? P Compare a revised Mars calculation with Earth fixed. E Invented, 1624. A workshop assistant ground the lenses for an observer’s telescope. Add a dated credit explaining how this helped. D Explain a streak two ways.
 
 **Galileo.** Through a telescope Galileo recorded changes in the illuminated portion of Venus. His argument addressed a proposal already made by Copernicus. How could another observer and a maker help check the telescope report?
 

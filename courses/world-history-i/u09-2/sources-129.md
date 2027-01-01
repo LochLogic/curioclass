@@ -17,7 +17,9 @@ Oxford History of Science Museum, Cocquyt and colleagues and Biology 2e §21.1, 
 
 Museo Galileo and Understanding Science, paraphrased.
 
-Trace possible revisions. Start one line with a question and one with a surprise.
+**Invented example.** A second look confirms tiny hairs on one leaf. Examining other leaves of the same kind helps show how common the hairs are.
+
+Trace revisions from a question on one path and a surprise on the other. On the microscope path, show how examining one specimen or several affects your claim.
 
 **Telescope**
 

@@ -35,14 +35,14 @@ Use five warm-up minutes and the first five teaching minutes. During Teach spend
 | 131 D | The same spot recurs through the same glass. Mark both possible causes. | A streak appears in one view. Check for both lens and object explanations. |
 | 131 O | Mark what receipt leaves open. | A book appears on a shelf. Check that access leaves use uncertain. |
 | 131 P | Compare invented plans. Both put Earth at the center. One uses a single circle for the Moon, the other combines two. Mark kept and changed. | Try a revised Mars calculation with Earth fixed. Check that a new calculation can retain the center. |
-| 131 E | Credit an earlier contributor to the calendar project begun in 1276. | Add a maker to a dated telescope entry. Check the contribution. |
+| 131 E | Credit an earlier contributor to the calendar project begun in 1276. | Use the invented workshop entry. Check for 1624 and how the assistant’s lens grinding helped the observer. |
 | 132 D | Try an eastward arrow at both starts. | Draw a westward heading twice. Check for distinct possible positions. |
 | 132 E | Credit the earlier observer in the dated plan. A headwind now opposes departure. Revise the plan. | A 1643 route uses the 1638 notes. Check for Lin and the earlier date. |
 | 133 F | A heading gives direction. Draw it at two longitudes. | Check that the positions differ despite matching headings. |
 
 ## Release order in class and at home
 
-- **129, From a view to a question.** Leave the paths out for Partners. Collect folders with the sentence and completed slip in the last exit minute only.
+- **129, From a view to a question.** In class or at home, read the invented leaf example aloud during the microscope explanation in Teach. Keep the other notes covered. Leave the paths out for Partners. Collect folders with the sentence and completed slip in the last exit minute only.
 - **130, Predictions on paper.** Read the accounts without interpreting them. Keep the timeline comparison even without Partners. In Together ask where light comes from above right. Use a paper corner at Venus. Hold the broad view and verdict until the exit. Check the mathematical comparison after responses. For marking, the top of either Sun-centered loop gives a broad view. A right angle occurs slightly to its left. Accept other points that pass the angle test.
 - **131, Two investigations.** Allow 30 seconds for folders, 45 to date both events, 90 to scan boxed dates while writers consider firsthand knowledge and 15 to compare both dates. Use two minutes for the notebook routes, two for evidence and gaps and one for two spot readings. Signal a check for a record on each route and a gap in each. Only now read, “The observer signed for the notebook.” Ask what this shows and what remains uncertain. At home give this entry after the first response.
 
