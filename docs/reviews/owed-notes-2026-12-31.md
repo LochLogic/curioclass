@@ -327,3 +327,15 @@ Needs these reads leave for other sections:
 - **Biology 10.3 (days 149 to 153) passed.** Blind key read owed: s10-P149-2.
 - **Biology 10.4, day 155, On your own, add:** "Hand checkers use minutes 5 and 6 for the day 153 label repair prompts from Trial checks." On the combined calendar: "Predictors use minute 5 for the E152 cue and minute 6 for its retry if needed." Add Trial checks to preparation and `leans_on`, and E152 to the combined-calendar returns. Match `u10-4.md` and the home rerun.
 - **Biology frame line 132:** it wants evidence linking fishing effort to species persistence, and unit 10 has no source for it. Check when the course closes.
+
+## World History I unit 9, World History II 6.3, civics assessment set, math 7 3.2 (2027-01-01, 02:50 MST)
+
+- **Key reads passed:** World History I unit 9 (the list above is settled), civics unit 6 and the civics assessment set. Small faults are in data/plans/defects.csv.
+- **After merging main into a lane branch, check the key reads again.** The merge can put old rows of `reads.csv` and `item-reads.csv` below newer ones, and the last row counts. Keep each question's newest row.
+- **`keyread.py status` leaves out course assessment sets** (unit C). Check them one by one. Count on 2027-01-01: 49 sets, 2,554 questions, 44 never read (library skills grade 5, all 19; English language development K to 2, 25 on unwritten days).
+- **World History II 6.3 (days 81 and 82) passed,** with its sensitivity points applied. Blind key read owed in unit 6: s06-X81, P81b, P81c, P81d, P82a, P82s1, P82s2, P82c. Day 83 must return E82 and both readings. Days 75 and 83 to 88 are still to write or read.
+- **World History II 6.1 (days 73 to 76):** first full read owed once day 75 is written. Day 73 should pass back the E72 ticket in the Warm-up and name its retry in On your own.
+- **Civics 6.4 (days 96 to 99) passed.**
+- **Math 7 3.2 (days 38 to 40) passed.** Blind key read owed in unit 3: s03-X40, P38-3, P38-4, P38-6, P38-7, P40-3.
+- **Math 7 3.3, day 41:** in the first two Together minutes, students flagged for X39-C do s03-R39-C, then rejoin. Flag continuing A, E or F in the repair scan. **Day 42:** in the last two Together minutes, flagged students do one of s03-R40-A, R40-E or R40-F. On both days allow 90 seconds alone and 30 to check, and list the 3.2 opener in materials and `leans_on`.
+- **Math 7 handbacks.csv line 45** (day 33 to 34) still says five minutes. The page uses one.
