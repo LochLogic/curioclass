@@ -7,22 +7,22 @@ credit: ours
 ---
 # Agreement and accounts
 
-Medicine Creek Treaty, 1854. Article 3 secures fishing at “all usual and accustomed grounds and stations” in common with territorial citizens. The agreement records land cessions and small reserved areas.
+Medicine Creek Treaty, 1854. An agreement between the United States and the Nisqually, Puyallup, Squaxin and other nations. In Article 3 the nations keep their right to fish at “all usual and accustomed grounds and stations” in common with territorial citizens. The treaty records land cessions and small reserved areas.
 
-Both accounts below were checked December 25, 2026. Their publication dates are not given here.
+The three accounts below were checked December 25, 2026. Their publication dates are not given.
 
-**Since Time Immemorial, unit 1C, lesson 4.** Officials used a trade language that lacked terms needed to explain the land agreement.
+**Since Time Immemorial, unit 1C, lesson 4.** Governor Isaac Stevens brought a finished treaty and did not bargain. The trade language lacked terms needed to explain it.
 
-**Puyallup Tribe, history.** Communication was difficult. The account raises doubts about whether some marks were forced or forged.
+**Puyallup Tribe, history.** Communication was poor. The Tribe reports a lasting belief that many signature marks were forced or even forged.
 
-**Squaxin Island Tribe, Natural Resources.** Checked December 25, 2026. Publication date not supplied here. The department works with federal, state and county agencies to protect resources.
+**Squaxin Island Tribe, Natural Resources.** The department works with federal, state and county agencies to protect resources.
 
-**Notebook columns.** Source | Date | Terms | Communication | Choice. Use one row each for the treaty, unit account and Puyallup history.
+**Columns.** Source | Date | Terms | Communication | Choice. Use one row each for the treaty, unit account and Puyallup history.
 
-After correcting dates, start the Article 3 paragraph and separate cooperation entry. Then finish the comparison.
+After correcting dates, start the Article 3 paragraph and cooperation entry. Then finish comparing.
 
 Adapted from Since Time Immemorial, middle school unit 1C, CC BY 4.0. The content is the tribes'.
 
 **Repair. Keep covered until minute five.** Invented for practice. State legislature, section 8. Towns may adopt charters to operate public markets. **Town notice.** We adopted our market charter under section 8.
 
-Use the repair question on the student page. What does the Tribe’s constitution organize?
+What does the Tribe’s constitution organize?
