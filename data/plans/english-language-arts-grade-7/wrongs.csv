@@ -682,14 +682,14 @@ s04-A22,They combined both lists together.,,,O,Redundancy is treated as added pr
 s04-P87-1,Everyone living nearby voted.,,,R,Compare the response with the cited passage or practice move.
 s04-P87-2,The neighbor who knew all the details.,,,x,Compare the response with the cited passage or practice move.
 s04-P87-3,The aim is a council.,,,A,Compare the response with the cited passage or practice move.
-s04-P87-4,A long stay earned a vote.,,,R,Compare the response with the cited passage or practice move.
+s04-P87-4,"A long stay earned a vote, so Ames just celebrates popular power.",,,R,Compare the response with the cited passage or practice move.
 s04-P87-5,Every listener in Athens.,,,R,Compare the response with the cited passage or practice move.
 s04-P87-6,I found a line somewhere.,,,C,Compare the response with the cited passage or practice move.
 s04-P87-7,Her status meant she voted.,,,R,Compare the response with the cited passage or practice move.
 s04-P88-1,Each part defines its whole word.,,,P,Compare the response with the cited passage or practice move.
 s04-P88-2,Moss only wants an election.,,,B,Compare the response with the cited passage or practice move.
 s04-P88-3,The topic is invitations.,,,A,Compare the response with the cited passage or practice move.
-s04-P88-4,Both just want a council.,,,B,Compare the response with the cited passage or practice move.
+s04-P88-4,Pike wants lots and Moss wants votes. Neither considers another view.,,,B,Compare the response with the cited passage or practice move.
 s04-P88-5,They write for different people somewhere.,,,C,Compare the response with the cited passage or practice move.
 s04-P89-1,Institutions enter.,,,x,Compare the response with the cited passage or practice move.
 s04-P89-2,It turns somewhere near the start.,,,C,Compare the response with the cited passage or practice move.
@@ -723,3 +723,4 @@ s04-P95-1,The joke is somewhere in the text.,,,C,Compare the response with the c
 s04-P95-2,She only wants a drawing.,,,B,Compare the response with the cited passage or practice move.
 s04-P95-3,The speaker adds new questions.,,,Q,Compare the response with the cited passage or practice move.
 s04-P95-4,I like the speaker better.,,,F,Compare the response with the cited passage or practice move.
+s04-P91-6,The storm is in the historical record.,,,D,Compare the response with the cited passage or practice move.

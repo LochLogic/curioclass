@@ -85,26 +85,26 @@ sealed word check,73,73 74,teacher file,student,"Passage, two response leaves an
 route chart,74,74,classroom,class,One displayed row per error letter with a first contrast and a parallel trial. Take down before the repair strips.,no
 word repair,74,74 75,folder,student,One assigned line and cue. Withhold folded entry until needed.,no
 question list,74,74 75,folder,student,Choose one question. Close before the exit.,no
-filtered trios,75,75 76 77 78 79 80 81 82 83 85 86,folder,student,Thirty folded booklets per topic. At each table of five stock five per topic. Confirm or switch at the table before marking. Issue one booklet with its trio outside right and the log inside. Use only released strips with dates. Keep future lines out of search and previews.,no
+filtered trios,75,75 76 77 78 79 80 81 82 83 85 86 87,folder,student,Thirty folded booklets per topic. At each table of five stock five per topic. Confirm or switch at the table before marking. Issue one booklet with its trio outside right and the log inside. Use only released strips with dates. Keep future lines out of search and previews.,no
 restricted search,75,75,room,pair,Fifteen devices. Switch at three minutes or after 90 seconds in a 40-minute period. Retain paper index if offline.,no
-research log,75,75 76 77 78 79 80 81 85 86,folder,student,One guide and three numbered source entries. Log the day 75 page count against the three-page pledge and recheck it on day 77. Keep the tentative answer and focused question from two pages. File the returned E75 revision and follow-up with the dated log through day 85. Give written cues after day 76. Revise on days 77 and 78.,yes 85
-return readings,75,75 76 78 79 80 81 82 86,folder,student,"Reuse numbered anchors, history and chart. Close before checks.",no
+research log,75,75 76 77 78 79 80 81 85 86 87,folder,student,One guide and three numbered source entries. Log the day 75 page count against the three-page pledge and recheck it on day 77. Keep the tentative answer and focused question from two pages. File the returned E75 revision and follow-up with the dated log through day 85. Give written cues after day 76. Revise on days 77 and 78.,yes 85
+return readings,75,75 76 78 79 80 81 82 86 87,folder,student,"Reuse numbered anchors, history and chart. Close before checks.",no
 private book log,76,76 77 81 82 86,folder,student,"Choice book, date, purpose and detail.",no
 research tickets,75,75 76 77 78 79 80 81 82 86,teacher file,student,"For day 75 stock thirty backed slips per topic. Match the final booklet to A6 for cholera, E5 for yellow fever, G6 for polio or L4 for measles. Release matching extracts only at exit. Separate local copies for publication.",no
 revision choices,76,76,folder,student,Two versions and one reader note. Use with the word and source strips.,no
-word references,76,76 81 86,shelf,pair,Use the print dictionary and glossary for released words only.,no
+word references,76,76 81 86 87,shelf,pair,Use the print dictionary and glossary for released words only.,no
 discussion drafts,77,77 78 81,folder,student,Keep each marked request and reply with the first exchange and class cue for day 78 repair and day 81 revision.,no
 article outline,78,78 79 80 81,folder,student,Keep the plan unjudged. Save the audience decision.,no
-publication stations,78,78 79 80 81 85 86,room,student,Individual local editor and restricted reader. Flag unavailable functions.,no
-article versions,79,79 80 81 82 83 85 86,private file,student,"Keep the original, written comments, revised publication, replies, reason and tested links.",yes 85
-revised discussion,81,81 85 86,folder,student,Use day 77 feedback and retain only the revised exchange for scoring.,yes 85
-speaker notes,81,81 82 83 86,folder,student,"Keep the finding, example and proposed relationship for rehearsal. Return the original notes for R and T repairs on day 86.",no
+publication stations,78,78 79 80 81 85 86 87,room,student,Individual local editor and restricted reader. Flag unavailable functions.,no
+article versions,79,79 80 81 82 83 85 86 87,private file,student,"Keep the original, written comments, revised publication, replies, reason and tested links.",yes 85
+revised discussion,81,81 85 86 87,folder,student,Use day 77 feedback and retain only the revised exchange for scoring.,yes 85
+speaker notes,81,81 82 83 86 87,folder,student,"Keep the finding, example and proposed relationship for rehearsal. Return the original notes for R and T repairs on day 86.",no
 audience sheet,82,82 83 86,folder,student,"Return rehearsal cue before performance. Keep individual exit observations on focus, delivery, visual and clip connections and changed wording for feedback only. Retain each rehearsal sketch for S repair on day 86.",no
 playback stations,82,82 83,room,room,Fifteen paired stations then six group recorders with separate clip playback.,no
 presentation media,82,82 83,folder,student,Sketch and original clip. Judge use during the actual talk only.,no
 performance log,83,83 85,teacher file,group,Use the group log for both segment times. Keep recordings private. Use live notes when recording fails.,no
-talk record,83,83 86,teacher file,student,After the talk sheet. Collected on day 83 for written marks and one cue. Returned on day 86 with a blank back for the discussion decision.,no
-trial accounts,84,84 86,teacher file,student,Issue both numbered accounts with fiction notice. Collect and return privately with the marked booklet nested inside.,no
+talk record,83,83 86 87,teacher file,student,After the talk sheet. Collected on day 83 for written marks and one cue. Returned on day 86 with a blank back for the discussion decision.,no
+trial accounts,84,84 86 87,teacher file,student,Issue both numbered accounts with fiction notice. Collect and return privately with the marked booklet nested inside.,no
 word panels,84,84,teacher file,room,Release general print and medical display after both inked decisions.,no
 publication index,85,85,room,room,Display Folder index as a blank navigation guide only. Collect existing work without the guide.,no
 response routes,86,86 87,folder,student,Attach one written contrast to the talk record. Issue One repair with its matching selection separately. Return the numbered correction privately on day 87.,no
@@ -140,9 +140,9 @@ argument versions,100,100 101 102 103 107,folder,student,Keep both drafts and wr
 sentence record,103,103 104 107,folder,student,Return written cue before revision on day 104.,yes 107
 word explanation,103,103 104 107,folder,student,Revise the marked E103 gloss on day 104.,yes 107
 reading log,87,87 91 92 97 98 101 102 107 108,folder,student,Use with the revised feature and story notes. Log completion alone earns no score.,no
-Ames,87,87 88 89 90 91 92 93 96 97 99 100 102 107 108,folder,student,Reference or unscored working copy. Respect release order.,no
-Pike and Moss,88,88 92 95 97 98 99 100 101 102 103 104 107 108,folder,student,Reference or unscored working copy. Respect release order.,no
-Jowett,89,89 90 92 93 96,folder,student,Reference or unscored working copy. Respect release order.,no
+Ames,87,87 88 89 90 91 92 93 96 97 99 100 102 107 108,folder,student,Working text. Reserve separate unmarked copies for E90 and E92.,no
+Pike and Moss,88,88 92 95 97 98 99 100 101 102 103 104 107 108,folder,student,Mark the gap in Pike 7. Release its final three sentences and the word note after E88. Insert both before day 92.,no
+Jowett,89,89 90 92 93 96,folder,student,Give 2.37 with vocabulary only. Reveal the turn note after marking. Insert released 2.39 before day 90. Reserve clean 2.37 for E90. Hold 2.41 for E92.,no
 Kenyon,90,90 91 96 99 100 107,folder,student,Reference or unscored working copy. Respect release order.,no
 Two Amounts,90,90 91 92 93 94 104 108,folder,student,Reference or unscored working copy. Respect release order.,no
 argument map,96,96 97 99 100 101 102 103 107,folder,student,Reference or unscored working copy. Respect release order.,no
@@ -150,7 +150,7 @@ argument guide,96,96 97 98 99 100 101 102 103 107,folder,student,Reference or un
 source log,99,99 100 101 102 103 107,folder,student,Reference or unscored working copy. Respect release order.,no
 shot list,94,94 104 108,folder,student,Reference or unscored working copy. Respect release order.,no
 media notes,93,93 94 95 104 108,folder,student,Reference or unscored working copy. Respect release order.,no
-dictionary,88,88 92 96 103 108,folder,student,Reference or unscored working copy. Respect release order.,no
+dictionary,88,88 89 92 96 103 108,folder,student,Reference or unscored working copy. Respect release order.,no
 short argument,96,96 99,folder,student,Reference or unscored working copy. Respect release order.,no
 feedback margins,100,100 101 102 103 107,folder,student,Reference or unscored working copy. Respect release order.,no
 keyboard,102,102,folder,student,Reference or unscored working copy. Respect release order.,no
@@ -159,7 +159,6 @@ model scene,106,106,folder,student,Reference or unscored working copy. Respect r
 agenda editorial,106,106,folder,student,Reference or unscored working copy. Respect release order.,no
 publication index,107,107,folder,student,Reference or unscored working copy. Respect release order.,no
 repair routes,108,108,folder,student,Reference or unscored working copy. Respect release order.,no
-youth council card,87,87,folder,student,Reference or unscored working copy. Respect release order.,no
 partner feedback card,90,90 95 100 104 108,folder,student,Reference or unscored working copy. Respect release order.,no
 family note,87,87,folder,student,Reference or unscored working copy. Respect release order.,no
 word notes,87,87 88 92 93 94 96 97 98 101 103 108,folder,student,Reference or unscored working copy. Respect release order.,no
@@ -169,3 +168,4 @@ reading words,87,87 88 89 90,folder,student,Release only the portion for today.,
 short models,96,96 97 98,folder,student,Release only the portion for today.,no
 writing page,96,96 100 101 102 103,folder,student,Release only the portion for today.,no
 unit 4 choice book,87,87 91 92 97 98 101 102 107 108,folder,student,Independent reading.,no
+clean Ames,90,90 92,folder,student,Reserve unmarked exit reference apart from working text. Reuse on day 92.,no
