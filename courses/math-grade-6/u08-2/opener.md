@@ -46,7 +46,11 @@ Protect the first five minutes of On your own for yesterday’s exit, including 
 
 ## When day 146 folds into day 145
 
-Set out both sets of covered exit slips. Use the paired reverse of Display 146 for the second set. For day 147 use the saved day 146 preparation time to post its repair directions and the day 145 partner task on the board under a cover. Keep the teacher copy of A and the supplied C for the gap group. On the combined day use Grouping grid instead of the gallery. A cluster is a bunch of readings. A gap is an empty interval between occupied bins. Use day 144 language for the written description. Leave the shape and gap unmarked on the drawing check. Look for two equally high bars followed by a lower bar, four widths from 12 to under 24, no internal gap and occupied bins spanning 12 to under 30 centimeters.
+Set out both sets of covered exit slips. Use the paired reverse of Display 146 for the second set. For day 147 use the saved day 146 preparation time to post its repair directions and the day 145 partner task on the board under a cover. Keep the teacher copy of A and the supplied C for the gap group.
+
+Use Grouping grid in place of the gallery. Students check their redraw against the guided grid by bracketing the occupied span and circling the cluster, a bunch of readings. Look for a span from 12 to under 30 centimeters and four widths clustered from 12 to under 24. Leave the drawing check unmarked.
+
+A gap is an empty interval between occupied bins. Give two minutes of synthesis for students to write about shape and gaps using day 144 language and their own bar heights. Look for two bars tied at 2 followed by a drop to 1. All three bins are occupied, so there is no internal gap. Save the full description for E146.
 
 On day 147 return both slips privately in the same folder. Replace Partners with five minutes before Teach for day 145 construction repairs. Use day 146’s written E, F or spacing cue, then show its check after four minutes. Others use Grouping grid for the omitted day 145 partner grouping, then make new records with those same heights. Check for five bars of height one. Reserve the first five solo minutes for day 146 descriptions using A, C and day 147’s gap retry. In either block coach the largest group, demonstrating for more than a third, with other routes working in parallel. A student needing both works on construction first and description later.
 
