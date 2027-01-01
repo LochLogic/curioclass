@@ -199,5 +199,12 @@ Each change below reopens that item for a blind reader, so make them together wh
 
 The December 30 sensitivity reads covered every section written by then. Sections written since need one before their unit is published. The rule is in docs/pipeline/briefs/sensitivity-read.md, "When these reads run".
 
-- **Started 2026-12-31:** World History I unit 9 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 section 3.6 (days 82 to 86). World History I days 129 to 132 were published before theirs, so any fix goes in the next combined pull request.
-- **Still to start:** World History II 5.4 and 6.2, World Geography II 7.2 (new days only), 8.1 and 8.2, US History I 8.1 and 8.2, Civics 7.1, World History I 9.3, ELA 7 section 4.1. Read each with the rest of its unit when that is finished.
+- **Done 2026-12-31, all "pass with fixes", fixes in:** World History I 9.1 and 9.2 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 3.6 (days 82 to 86), World Geography II 8.1 (days 87 to 91), US History I 8.1 (days 123 to 128). Days 129 to 132 of World History I were published before their sensitivity read, and the fixes followed in LochLogic/curioclass#2307.
+- **Running:** World History II 5.4 (days 68 to 72).
+- **Still to start:** World History II 6.2, World Geography II 7.2 (new days only) and 8.2, US History I 8.2, Civics 7.1, World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
+
+Needs these reads leave for other sections:
+
+- **World History I 9.3:** say "Dutch East India Company" wherever the section says "Dutch forces" (ledger.md, the A1 cost card, sources-134, day 137). Where a page says communities live "elsewhere", include Banda today.
+- **Blind key read owed for changed practice keys:** World History I s09-P128; World Geography II s08-P89-4; US History I s08-P128-3, s08-P128-4 and s08-P128-9. Take them with each unit's key read.
+- **Browser checks owed:** the full Williams v. Smith opinion (1921); World History Encyclopedia pages on Athenian Democracy, Polis and Sparta; the Metropolitan Museum essay on Greek colonization; the Acropolis Museum page on the Athena Nike decree (section 8.3); the Empúries museum on the local people and the spelling "Indiketes"; Blackwell's Athenian Democracy overview for day 90.
