@@ -15,12 +15,12 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 
 *Original summary. James Legge’s 1861 translation is public domain.*
 
-**On your own. Mencius 1B.8.** Asked about killing a ruler, Mencius describes someone who violates kindness and justice. He calls the dead Zhou an ordinary man. This Zhou was the last Shang king. The Zhou dynasty replaced him.
+**On your own. Mencius 1B.8.** Asked about killing a ruler, Mencius describes someone who violates kindness and justice. He calls Zhou an ordinary man. This Zhou was the last Shang king. The Zhou dynasty replaced him.
 
 *Original summary. James Legge’s 1861 translation is public domain.*
 
-Background from the Internet Encyclopedia of Philosophy. The Chinese Mandate of Heaven requires worthy rule.
+Background from the Internet Encyclopedia of Philosophy. Chinese thinkers long debated the Mandate of Heaven, which requires worthy rule.
 
-**Palace of Versailles, Louis XIV, king of France 1643 to 1715.** Louis claimed he answered only to God and directed government himself. He swore to defend Catholicism and persecuted Protestants, called Huguenots. In 1685 he ended the law that had tolerated them.
+**Palace of Versailles, Louis XIV, king of France 1643 to 1715.** Louis claimed he answered only to God and directed government himself. He swore to defend Catholicism and persecuted Protestants, called Huguenots. In 1685 he ended the law that had tolerated them. Many were forced to convert.
 
 Source ___ Duty ___ Judge ___ Treatment ___
