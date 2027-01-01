@@ -202,8 +202,8 @@ The December 30 sensitivity reads covered every section written by then. Section
 - **Done 2026-12-31, all "pass with fixes", fixes in:** World History I 9.1 and 9.2 (days 126 to 132), Civics 5.4 (days 74 to 76), ELA 7 3.6 (days 82 to 86), World Geography II 8.1 (days 87 to 91), US History I 8.1 (days 123 to 128). Days 129 to 132 of World History I were published before their sensitivity read, and the fixes followed in LochLogic/curioclass#2307.
 - **Done, "pass with fixes", fixes in:** World History II 5.4 (days 68 to 72).
 - **Done 2027-01-01, "pass with fixes", fixes in:** US History I 8.2 (days 129 to 132), Civics 7.1 (days 100 to 102).
-- **Running:** World Geography II 8.2 (days 92 to 94).
-- **Still to start:** World History II 6.2, World Geography II 7.2 (new days only), World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
+- **Done 2027-01-01, "pass with fixes", fixes in:** World Geography II 8.2 (days 92 to 94). **Fixes going in:** World History II 6.2 (days 77 to 80), US History I day 108.
+- **Still to start:** World Geography II 7.2 (new days only), World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
 
 Needs these reads leave for other sections:
 
@@ -246,3 +246,23 @@ Needs these reads leave for other sections:
 - **Chemistry, match:** C3S18, C3S23 and C3S24. **Still owed:** C3S9, the National Park Service sedimentary page, which showed the site's own error.
 - **US History I:** loc.gov item 90898298 confirms the title, speaker, date and 1898 printing of Terrell's speech; the petition sentence was not checked in its scans. The Justia page for Harrison v. Laveen asks for a bot check, so it was left.
 - **World History II 5.4:** BlackPast carries the 1936 appeal and agrees with the lesson. The University of Pennsylvania page supports using the emperor's full name. The Yad Vashem address is dead. Not tried: the Wiener library home page, Global Alliance for Ethiopia, the Nanjing memorial.
+
+## World Geography II 8.2 read (days 92 to 94)
+
+- **Key reads, with the unit:** s08-P92, s08-P92-7, s08-P92-11.
+- **Owed to day 95:** return s08-X94, day 94's practice and any late Case 93.
+- **Owed to day 120:** pick up Work 92, both records and the duplicate.
+- **With section 7.2:** handbacks.csv row 157 fails because day 86's page never says the slip of s07-X86v is returned. Settle it in that final read. Row 183 (day 100) waits for the day to be written.
+- Tally add: World Geography II 8.2 had 6 serious faults in 3 days.
+
+## US History I day 108 read
+
+- **Key reads, with unit 6:** s06-E2, s06-E3, s06-E4, and any whose evidence the sensitivity fixes touch. Their stems or keys changed after the unit's last blind key read.
+- **Browser checks:** smithsonianmag.com on birthright citizenship and csmonitor.com on the refusal of the Black Hills money (background).
+- Tally add: US History I day 108 had 4 serious faults in 1 day.
+
+## World History II 6.2 read (days 77 to 80)
+
+- **Key reads, with unit 6:** s06-P77b, P78d, P78r, P79a, P80c, P80d, P80f, X77 (new evidence) and X79 (new stem).
+- **Small, for later:** s06-P77d asks a thin question for a day on Jewish life; u06-1/family.md could name who was murdered; u06-4/sources-86.md line 14 should say that Meed sought weapons as well as hiding places.
+- Tally add: World History II 6.2 had 3 serious faults in 4 days.
