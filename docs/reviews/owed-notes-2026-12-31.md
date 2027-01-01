@@ -218,3 +218,15 @@ Needs these reads leave for other sections:
 - **s05-P70q:** the key says "telegram" and the sheet says "appeal".
 - **Key reads, with the unit:** s05-P70tabs, s05-P72bank39, s05-P72bank40, s05-P72bank50, s05-E4a.
 - **Browser checks:** the six pages listed in the section's sensitivity report.
+
+## Chemistry 3.2, the final read (days 34 to 37), owed outside the section
+
+- **s03.md, U6:** it allots days 34 to 37 more practical minutes (32, 30, 30, 32) than the days hold.
+- **Key reads, with the unit:** s03-X34, s03-X36, s03-P36-4, s03-P37 and the day 34 display for s03-P34-2.
+- **Browser checks:** C3S18, C3S23, C3S24 (came back empty), C3S9. Not opened: C3S8, C3S13.
+- No sensitivity read needed: the section has no history or people content.
+
+## US History I 8.2, the final read (days 129 to 132), owed outside the section
+
+- **Key read, with the unit:** s08-P130-4 (new question), s08-P130-5 and s08-P132-5 (keys).
+- **Day 133** takes up s08-X132. **Days 137 and 138** take up the organization investigation.
