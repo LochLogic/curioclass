@@ -7,7 +7,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Headlines and appeals
 
-The Maine exploded in Havana harbor on February 15, 1898, killing 266 sailors. The cause remains disputed. Cubans had been fighting Spain for independence since 1895. In April 1898 Bartolomé Masó was president of their Republic in Arms.
+The US battleship Maine exploded in Havana harbor on February 15, 1898, killing 266 sailors. The cause remains disputed. Cubans had been fighting Spain for independence since 1895. In April 1898 Bartolomé Masó was president of their Republic in Arms.
 
 Headlines are quoted. The rest is summary.
 

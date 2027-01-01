@@ -9,7 +9,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 Students sort the 1898 news about the Maine, look behind one website on paper and judge four sources for their report. Ask the section question on day 144 and return to it on 146. A different source may still repeat the same witness.
 
-**Content notes.** Warn before the Maine deaths on 144, the overthrow of the Hawaiian Kingdom on 145 and accounts of conquest, racism and war deaths in the sets on 146. Let anyone pause, write privately or finish later. Never ask a student to speak for a people. Stop a slur at once and check privately with anyone it hurt. Cubans, Filipinos and Hawaiians in these sources organized, argued and decided. Name them as you would name presidents.
+**Content notes.** Warn before the Maine deaths on 144, the overthrow of the Hawaiian Kingdom on 145 and accounts of conquest, racism and war deaths in the sets on 146. Let anyone pause, write privately or finish later. Never ask a student to speak for a people. Stop a slur at once and check privately with anyone it hurt. Cubans, Filipinos and Hawaiians in these sources organized, argued and decided. Name them as you would name presidents. Students may have ties to the Navy, Cuba, Hawaiʻi, Guam, Puerto Rico or the Philippines. US citizens living in Guam and Puerto Rico still cannot vote for president. Test claims, never a family’s news source or a party. Preview every outside page, and show no racist 1898 image without naming the racism.
 
 **Papers, what each is for and who keeps it.**
 

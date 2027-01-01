@@ -15,7 +15,7 @@ China coast ··· Japan ··· Pacific
 
 1. Hay’s note [hay2] • Addressing other powers, the US sought common rules within areas where particular governments enjoyed special privileges. The plan covered navigation and commercial treatment. A trader might face different barriers at a port and along a railway.
 
-2. Chinese resistance [china] • A Boxer text in the Visualizing Cultures collection celebrates tearing up railroads and attacking steamships. It portrays foreign powers as a common danger. Hostile language omitted.
+2. Chinese resistance [china] • A Boxer text in the Visualizing Cultures collection celebrates tearing up railroads and attacking steamships. It portrays foreign powers as a common danger. Hostile language omitted. Boxers did not speak for all Chinese people.
 
 3. Boxer opposition in context [box2] • Foreign law applied in some parts of China. Boxers attacked missionaries and Chinese converts. What forms of resistance does each account describe? What evidence would you need to conclude that the Boxers rejected Hay’s particular proposal?
 
