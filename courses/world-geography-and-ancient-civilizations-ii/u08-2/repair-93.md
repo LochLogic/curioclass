@@ -2,7 +2,7 @@
 piece: blank
 course: world-geography-and-ancient-civilizations-ii
 unit: 8.2
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: Curio Class
 teacher_note: File one reusable copy per student. Fold the bottom panel behind the prompts under an opaque flap. Release only after responses in minute five.
 ---
@@ -15,7 +15,7 @@ body.student { font-size: 12pt; line-height: 1.3; }
 
 Write in your notebook. Leave the fold closed until the signal.
 
-Use two minutes per turn. Explain why your first mistaken claim went beyond the evidence and revise. Then try Objection for agreement or Plan for action. For both, use thirty seconds to correct, ninety for Objection and two minutes for Plan. If secure, decide the election, then explain.
+Use two minutes per turn. Explain why your first mistaken claim went beyond the evidence and revise. Then try Objection for agreement or Plan for action. For both, use thirty seconds to correct, ninety for Objection and two minutes for Plan. If secure, solve Election, then Plan.
 
 **Objection.** The class wants agreement on clearing trays faster. Most favor one box. A classmate objects that pencils will mix with paints. Revise the plan to address the objection or explain what remains unresolved.
 
