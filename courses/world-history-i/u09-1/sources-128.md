@@ -27,7 +27,7 @@ Conquest sources include Yuwono and ter Braake (2025), Peter V. Lape (2000), p. 
 
 Inside Indonesia, 2024, and Banda Journal, paraphrased.
 
-**Living memory.** On Kei, people in Banda Eli speak tur wandan and pass on oral accounts of their ancestors’ displacement. Songs also remember how an ancestor chose Kei as a new home.
+**Living memory.** On Kei, people in Banda Eli speak tur wandan and pass on oral accounts of their ancestors’ displacement. Songs also remember how an ancestor chose Kei as a new home. Bandanese people also live on the Banda Islands today. Many have ancestors whom the Dutch enslaved and shipped there.
 
 Westfries Museum, Echo, paraphrased.
 
