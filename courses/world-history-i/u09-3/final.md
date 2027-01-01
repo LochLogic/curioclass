@@ -7,6 +7,8 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Final fold
 
+<style>body.student, .student .foot { font-size: 12pt; } body.student { line-height: 1.15; } .student p { margin: 0; } .student .foot { margin-top: .4em; }</style>
+
 Invented details. Use your letter only.
 
 A. New harbor

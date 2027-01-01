@@ -254,8 +254,8 @@ Exit slip 135,135,135 136,private folder,student,Number the half slip and keep i
 Exit slip 136,136,136 137,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
 Exit slip 137,137,137 138,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
 Exit slip 138,138,138 141,private folder,student,Number the half slip and keep its attached drawing with it. Return privately.,no
-Courtyard plan,139,139 140 141,private folder,student,"Keep filed on 140. Give written feedback, revise for eight minutes on 141 and score once afterward.",yes 141
-Short responses F1 to F9,140,140 141,private folder,student,Write feedback before return. Revise for 25 minutes including priority repair and score once afterward.,yes 141
+Courtyard plan,139,139 140 141 142,private folder,student,"Keep filed on 140. Give written feedback, revise for eight minutes on 141 and score once afterward.",yes 141
+Short responses F1 to F9,140,140 141 142,private folder,student,Write feedback before return. Revise for 25 minutes including priority repair and score once afterward.,yes 141
 Mid-unit packet,130,130 131 132,private folder,student,One two-sided student page. Return with private cues and reopen for the second response.,no
 Pencil and scrap paper,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,private folder,student,Fold a straight edge for a ruler. Use thin scraps for tracing and labels for colors.,no
 Number cards,123,123,private folder,student,Write three labels on torn scraps.,no
@@ -325,3 +325,48 @@ Unit 7 family note,120,120,private folder,student,Send home in both languages.,n
 Repair guide A to V,116,116 117,teacher file,room,"One private copy per teaching adult, including at home. Choose matching sheets after complete submission.",no
 Retry sheet and revisions,117,117 118,private folder,student,"One closed bundle per student. File the comparison record and short record, including original work, comments and scored revisions, with the retry. Release privately after audit collection on day 118. No additional score.",no
 Combined return with Exit slip 122 and Exit ticket 122 insert,124,124,private folder,student,"Combined calendar only. Keep the attached thermometer behind Exit slip 123. Return both together in the first mixed minute and use one order cue, thermometer first if both missed. No new copies.",no
+Statistics folder,142,142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 160,private folder,student,"Pencil, scrap, grid paper and ruler or folded edge. Include all returned slips privately. For 147 to 150 include raised scrap dots and a creased unit grid as needed. On 147 retain the starred construction paper or combined Twin plots copy. On 148 retain the gap paper and any combined construction star. Keep later starred practice with its cue until the separate Teach check.",no
+Paper offcuts,142,142,unit envelope,room,Assorted strips and a checked ruler. Use the fallback record without a ruler.,no
+Pile counters,143,143 147 148,private folder,student,Use scrap squares or pencil marks. Save the backs for dots.,no
+Distance strips,149,149 150 151,private folder,student,Fold scrap edges to match spans.,no
+Strip record,142,142,private folder,student,Copy on paper or draw on scrap.,no
+Sticker cards,142,142,private folder,student,Distribute with the exit only.,no
+Band folder page,143,143 154,private folder,student,Reprint this page to replace a missing record.,no
+Twin plots,144,144 145,private folder,student,Copy on paper or draw on scrap.,no
+Display 144,144,144,private folder,student,Distribute with the exit only.,no
+Grouping grid,145,145 147,private folder,student,Supply axes and guides only on the lower grid. Hold the completed graph in the opener for checking. Reuse on combined day 147 for the regrouping task.,no
+Histogram cards,146,146 147,private folder,student,Table for A and printed B and C. Students keep their own sketch of A. Teacher holds the check in the opener. On the combined route show A and C on day 147.,no
+Display 146,146,146,private folder,student,"Exit only. Print the two-graph reverse behind 15 paired fronts, then cut between tickets. Use one half at home.",no
+Sharing places,147,147,private folder,student,Copy on paper or draw on scrap.,no
+Balance arrows,148,148,private folder,student,Copy on paper or draw on scrap.,no
+Distance cards,149,149 150,private folder,student,Copy back to back. Keep the reverse hidden until 150.,no
+Number panels,151,151 153 154,private folder,student,Copy on paper or draw on scrap.,no
+Moving ends,152,152,private folder,student,Copy on paper or draw on scrap.,no
+Half brackets,153,153,private folder,student,Copy on paper or draw on scrap.,no
+Box outlines,154,154,private folder,student,Copy on paper or draw on scrap.,no
+Paper-strip report,155,155 156 157 158 159,private folder,student,Write feedback after day 155. Keep closed on 156. Revise on 157 before one score. Carry to 159 without rescoring.,yes 157
+Statistics short paper,156,156 157 158,private folder,student,Write feedback after day 156. Revise on 157 before one score.,yes 157
+Folded retry,157,157 158 160,private folder,student,Pre-fold the assigned question inside. Collect separately. Return privately on day 158 and retain unresolved letters for day 160 handoff.,no
+Feedback form,157,157 158,private folder,student,"Collect with both revised originals. Read the evidence and question, then return with originals and retry in a private folder.",no
+Statistics panels,155,155 156,private folder,student,Attach each blank panel to its own student page. Keep the second set hidden until day 156.,no
+Statistics record,142,142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 159 160,private folder,student,One private record per student. Transfer remaining needs without another score.,no
+Statistics slip 142,142,142 143,private folder,student,Half slip. Prefile for private return.,no
+Statistics slip 143,143,143 144,private folder,student,Half slip. Prefile for private return.,no
+Statistics slip 144,144,144 145,private folder,student,Half slip. Prefile for private return.,no
+Statistics slip 145,145,145 146 147,private folder,student,Prefile privately with the written retry. Keep starred practice in the folder for day 147. On the combined route return both slips on day 147.,no
+Statistics slip 146,146,146 147,private folder,student,Prefile privately with the gap cue. Keep starred practice in the folder for day 148.,no
+Statistics slip 147,147,147 148,private folder,student,Half slip. Prefile for private return. Keep unresolved retry work and its written cue in the private folder for day 149 Teach.,no
+Statistics slip 148,148,148 149,private folder,student,Half slip. Prefile for private return. Keep unresolved retry work and its written cue in the private folder for day 150 Teach.,no
+Statistics slip 149,149,149 150,private folder,student,Half slip. Prefile for private return. Keep unresolved retry work and its written cue in the private folder for day 151 Teach.,no
+Statistics slip 150,150,150 151,private folder,student,Half slip. Prefile for private return. Keep unresolved retry work and its written cue in the private folder for day 152 Teach.,no
+Statistics slip 151,151,151 152,private folder,student,Half slip. Prefile for private return. Keep the starred sorting or midpoint retry and cue in the private folder for day 153 Teach.,no
+Statistics slip 152,152,152 153,private folder,student,Half slip. Prefile for private return. Keep starred comparison paper and tail cue for the later written check on day 153.,no
+Statistics slip 153,153,153 154,private folder,student,Half slip. Prefile for private return. Keep starred width work and inner bracket cue for the outline check on day 154.,no
+Statistics slip 154,154,154 157,private folder,student,"Half slip. Prefile with written corrections above the marked Band folder page, leaving its feedback visible. Return both privately in day 157 Groups. Neither is revised or scored.",no
+Starred plot copy,145,145 146 147,private folder,student,Student’s own working copy of Twin plots A with the written cue and attempted change to 25 cm. Save for the separate follow-up during Teach on 146 or on 147 if combined.,no
+Band folder page return,157,157,private folder,student,Use the existing marked Band folder page from day 143 beneath Statistics slip 154. Locate both and read slip corrections in minute one of Groups. Neither is revised or scored.,no
+Year-end key,158,158 159 160,teacher file,room,One teacher copy with private record and change cues.,no
+Kite workshop,158,158 159 160,private folder,student,"File the named work together, keep closed on day 159 and return on day 160.",no
+Site plan,159,159 160,private folder,student,Return both sides and all written work privately on day 160.,no
+Change sheet,160,160,private folder,student,Use the assigned rows on each side. Keep the independent work with its record.,no
+Exit slip 160,160,160,private folder,student,Return privately with final school papers.,no
