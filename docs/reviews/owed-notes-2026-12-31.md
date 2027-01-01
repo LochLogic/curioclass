@@ -492,3 +492,5 @@ Needs these reads leave for other sections:
 - **World History I 145 (10.4), 149, 150 (10.5), 154 (10.6):** row `U10-moh`. Being replaced by Occom's own writing. Then reopen jobs 064 and 065.
 - **US History I 141 (9.1):** row `U9-pic`. Being replaced by another 1898 to 1902 record. Then reopen job 058. The 9.1 read needs day 141.
 - **World History II 75 (6.1):** source settled, job 044 reopened at the 6.4 hand-over.
+- **Settled 2027-01-01:** both sources are replaced. `U10-moh` and `U9-pic` name no days now. The Mohegan Tribe's page is still worth a look in a browser.
+- **Before reopening a finished writing job**, trim the lane's list of missing days (`<course>.fill`) to the days with no page. It is made once at the start, so it still names days written since, and the job would be told to write them again. Trimmed for US History I and World History I.
