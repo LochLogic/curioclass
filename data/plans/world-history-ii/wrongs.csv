@@ -814,3 +814,74 @@ s06-E4f,A declaration guarantees enforcement.,,,H,Use only for this reasoning. L
 s06-E3b,Present perspectives make all interpretations equally factual.,,,F,Use only for this reasoning. Leave missing evidence unclassified.
 s06-E5,Power alone justifies denying equal treatment.,,,M,Use only for this reasoning. Leave missing evidence unclassified.
 s06-E5,Constitutional rights and human rights are identical.,,,N,Use only for this reasoning. Leave missing evidence unclassified.
+s06-P73w,The long rivalry is the trigger.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73a,Signing the Charter proves people were safe.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73b,The pact guaranteed safety in Poland.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73c,Europe.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73s1,Only the authors could benefit.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73s2,Two events in the same year must have caused each other.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73d,What color is the paper?,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73h,A promise by itself proves success.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74w,Sixteen must be available today.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74a,Which year came first?,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74b,A later surrender was the German aim.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74r,The European margin.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74c,Both sources must report every loss in numbers.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s1,The month alone explains the change.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s2,Damage meant every field closed.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s3,No carriers were lost at any time.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s4,Only fighting within streets mattered.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s5,A landing reports the campaign’s entire course.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s6,The image proves fighting ended.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74d,One image explains the entire campaign.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76w,Two crossings were agreed.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76r,The account proves no road remained open.,,,U,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76a,Their signatures establish that elections were free.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76b,All three leaders sought identical influence everywhere.,,,B,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76c,Signing removed any possibility of disagreement.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76d,A promise alone settled the date of victory.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77w,Only the rail office staff.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77r,Each wanted the same government in every neighboring country.,,,B,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77h,Truman attended Yalta.,,,I,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77a,They thought conversion changed ancestry.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77b,These claims all began in 1942.,,,C,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77c,The account contains no Jewish life before persecution.,,,T,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77d,The marriage must have caused the store opening.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78w,Mistrust was the immediate event.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78r,The account records only persecution.,,,T,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78h,The claim was a scientific discovery.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78a,The conference was the first act of mass murder.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78b,Each new measure ended every earlier measure.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78c,No one made decisions because genocide was inevitable.,,,J,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78d,Every ghetto had closed before killing began.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79w,The earlier arrest.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79r,An earlier law automatically caused the shootings.,,,J,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79a,The archive wrote the request.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79b,The statute covered every relationship between women.,,,K,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79c,The same statute authorized every action.,,,K,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79d,Everyone faced one identical law.,,,K,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79e,All members of every group faced identical treatment.,,,K,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80w,Everyone on the list agreed.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80r,Both actions were prosecutions under one statute.,,,K,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80a,Which source is the longest?,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80b,The later museum history reports how the broadcast felt.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80c,Hearing a broadcast is identical to seeing every action.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80d,Only armed fighting counts as resistance.,,,D,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80e,Everyone who heard news had the same motive.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80f,Two records about the same event prove all details independently.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81w,The prediction proves fighting stopped.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81r,Without weapons it could not be resistance.,,,D,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81a,Both totals count deaths only on the bombing dates.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81b,The sequence proves the bombs alone determined surrender.,,,E,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81c,A survivor’s later career shows no civilians died.,,,O,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81d,The recollections prove what officials privately intended.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82w,The two sizes prove who held power.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82r,The Soviet Union stayed out of the war against Japan.,,,P,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82h,Only deaths on August 9 could count.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82a,What month was it?,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82b,The date of the prize establishes a wartime motive.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82s1,Only the date of a speech matters.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82s2,An appeal to talk proves everyone agreed.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82c,Any story is factual if it serves a purpose.,,,F,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82d,The bombings caused every earlier disagreement.,,,Y,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82e,One speaker represents every person in a country.,,,x,Check the evidence for this reasoning. Accept other supported responses.
