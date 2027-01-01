@@ -21,7 +21,7 @@ Keep slips and any exit displays hidden until collection of practice. Close fold
 
 All examples are invented for practice.
 
-- E. On 145, 18 belongs in 18 to less than 24. Putting it also in 12 to less than 18 counts it twice. On 146 place each slip once. Try 24 with the next bin added.
+- E. On 145, 18 belongs in 18 to less than 24. Putting it also in 12 to less than 18 counts it twice. On 146 place each slip once. Try 36 with the next bin added.
 - F. On 145, seven readings between 12 inclusive and 18 exclusive need height 7. Height 18 copies the edge. On 146 stack one mark per reading. Remove one and relabel the height.
 - Q. On 146, “near 30” misses a gap below 30. Naming the empty interval and both occupied sides restores the pattern. On 147 mark two equal-center displays and trace the different occupied bins. Move one mark and reconsider the gap.
 
@@ -41,12 +41,12 @@ Show each only after students have finished that drawing. These paper widths in 
 
 Protect the first five minutes of On your own for yesterday’s exit, including the changed try. Never replace it with a star. Keep these directions with the next teacher page on both schedules. Each star uses one minute with its written cue and one to check against the line you reveal. Other students continue tracing the model.
 
-- Day 147 Teach, during the final two minutes of tracing the conserved total after sharing. Students with stars from day 146 use their saved retry paper. For E shift all edges and both slips up one centimeter. For F start with nine marks and remove one. For separated bars sketch adjacent width bins beside two finish categories and label why the spacing differs. Reveal only after the attempt. The 19 and 25 centimeter slips start bins two and three. Height is eight. Width bins share edges, while matte and glossy are distinct categories.
+- Day 147 Teach, during the final two minutes of tracing the conserved total after sharing. Students with stars from day 146 use their saved retry paper. For E shift all edges and both slips up one centimeter. For F start with nine marks and remove one. For separated bars sketch adjacent width bins beside two finish categories and label why the spacing differs. Reveal only after the attempt. The 31 and 37 centimeter slips start bins two and three. Height is eight. Width bins share edges, while matte and glossy are distinct categories.
 - Day 148 Teach, during the two minutes of replacing counters with dots. Students with stars from day 147 use the saved gap retry. From the original 8, 0, 0, 8 move a mark from the last bin to the third instead. Check for 8, 0, 1, 7 and a remaining gap from 25 to less than 30 centimeters. Use the day 147 check above for any starred construction retry from the combined schedule.
 
 ## When day 146 folds into day 145
 
-Set out both sets of covered exit slips. Use the paired reverse of Display 146 for the second set. For day 147 use the saved day 146 preparation time to post its repair directions and the day 145 partner task on the board under a cover. Keep the teacher copy of A and the supplied C for the gap group.
+Set out both sets of covered exit slips. Marking both takes 20 minutes. Use the paired reverse of Display 146 for the second set. For day 147 use the saved day 146 preparation time to post its repair directions and the day 145 partner task on the board under a cover. Keep the teacher copy of A and the supplied C for the gap group.
 
 Use Grouping grid in place of the gallery. Students check their redraw against the guided grid by bracketing the occupied span and circling the cluster, a bunch of readings. Look for a span from 12 to under 30 centimeters and four widths clustered from 12 to under 24. Leave the drawing check unmarked.
 

@@ -1862,3 +1862,4 @@ s08-P144-15,"Yes, any number can vary.",,,A,Hold one sheet fixed and count once.
 s08-P145-14,Only one dot at 46 centimeters.,,,B,Preserve each mark as its label shifts.
 s08-P145-15,Only a center.,,,Q,Read across every bin.
 s08-P146-15,The span still ends at 25 centimeters.,,,Q,Check both outermost dots.
+s08-P146-16,Width bars also need gaps.,,,x,Trace the shared edge.
