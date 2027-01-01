@@ -329,7 +329,7 @@ math-grade-7,u02-4,26,model,function-table,"review of math-grade-6 s06 unit 6 (f
 math-grade-7,u02-4,26,term,straight line,Day 26. A straight edge lines up with every point on the trace.,written,yes
 math-grade-7,u02-4,26,term,discrete,"Day 26. Only separate values are allowed, as with whole panels.",written,yes
 math-grade-7,u02-4,26,term,continuous,Day 26. All intermediate values are possible in the modeled interval.,written,yes
-math-grade-7,u02-4,28,term,steepness,Day 28. Compare how far graphs rise over the same run on matching scales.,written,yes
+math-grade-7,u02-4,28,term,steepness,"Day 28, or day 27 when combined. Compare rises over equal time on matching scales. Model on separate rays before the combined robot comparison.",written,yes
 math-grade-7,u02-4,27,notation,"(0,0) and (1,k)",Days 26 and 27. Explain the start and output for one input without dividing at zero.,written,
 math-grade-7,u02-4,27,routine,Trace both coordinates to labeled axes,Day 27. Recover both quantities before giving a meaning.,written,
 math-grade-7,u02-4,28,routine,Compare at a common time,Day 28. Align one vertical guide on matching distance graphs.,written,
@@ -341,7 +341,7 @@ math-grade-7,u02-4,27,case,Wire mass and missing copy point,"Day 27. Read (8,68)
 math-grade-7,u02-4,27,case,Travel ray at 2.4 meters per minute,"Reserve exit 27. Interpret the general pair, (5,12), zero and one.",written,
 math-grade-7,u02-4,28,case,Robots at a common four minutes,"Day 28. Compare 36 and 60 m, then make rays at 11 and 14 m per minute.",written,
 math-grade-7,u02-4,28,case,Travel marks at three and five minutes,Reserve exit 28. Compare 16.5 and 25 m.,written,
-math-grade-7,u02-4,29,case,Wire at twelve grams per centimeter,"Day 29. Exchange the axes for lengths 0, 2 and 5. Partners compare unit points for a different wire at 6 grams per centimeter.",written,
+math-grade-7,u02-4,29,case,Wire at twelve grams per centimeter,"Day 29. Exchange axes for 0, 2 and 5 cm of the guided 12 g/cm wire. Independently use 9 cm weighing 90 g (10 g/cm) to plot 7 cm and explain 4 cm both ways. Partners compare unit points against one piece of a third wire at 6 g/cm.",written,
 math-grade-7,u02-4,29,case,Eight liters per minute with axes reversed,"Reserve exit 29. Reverse (3,24).",written,
 math-grade-7,u02-4,26,case,Earlier scales and products on days 26 to 29,"Double 37 cm to 74 cm. Days 14 and 21 already used the other doubling cases. Keep 95 m in 5 minutes, factor 16 and reverse 11. Each final two-minute scale check pairs 7.G.A.1 with a labeled rate and equation. Day 26 (7.RP.A.2c) L = 15c gives 135 m for 9 drawing cm. Day 27 (7.RP.A.2b) y = 3x gives 57 copy cm for 19 original cm. Day 28 (7.RP.A.2b) 95 = 19c gives 5 drawing cm at 19 m per cm. Day 29 (7.RP.A.2c) 1 to 1600 gives L = 16c at 16 m per drawing cm.",written,
 math-grade-7,u02-4,32,case,Five classifications with two rays and a curve,Reserve E1 on day 32. Final table values 49.5 and 50.,written,

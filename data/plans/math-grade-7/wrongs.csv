@@ -265,8 +265,8 @@ s02-P29-1,11 both ways,,,B,Keeps the forward rate.
 s02-P29-2,14 grams for 2 centimeters,12+2,14,A,Adds the rate.
 s02-P29-3,Use m = 12c to get centimeters from grams.,,,B,Selects the reverse direction.
 s02-P29-4,"Keep (2,24) on both plots.",,,G,Does not exchange coordinates.
-s02-P29-5,"Place (7,84) on both rays.",,,G,Forgets to reverse the coordinates.
-s02-P29-6,12 centimeters per gram,,,B,Uses the original rate.
+s02-P29-5,"Place (7,70) on both rays.",,,G,Forgets to reverse the coordinates.
+s02-P29-6,10 centimeters per gram,,,B,Uses the original rate.
 s02-P29-7,16,,,H,Drops the units.
 s02-P29-8,Both show one centimeter.,,,G,Uses the first heading twice.
 s02-P30-1,12 cm per meter,,,B,Repeats the forward rate.
