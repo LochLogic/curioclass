@@ -311,3 +311,19 @@ Needs these reads leave for other sections:
 - **The batch copy script leaves key read rows behind** when they belong to another section of the unit. Copy the whole unit's rows in `item-reads.csv`, then run `keyread.py status` in the batch itself.
 - **World Geography II 7.2 is open again.** Codex's reread of day 85 found fair faults: s07-E5 says peoples under colonial rule had no delegates of their own, which the 1884 roster does not support (Canada was represented within Great Britain's delegation); its note accepts P or R where the task asks for both; s07-E4a2 scores the observatory's sky work without asking for it; the home assessment leaves the adult no time to check. The same claim stands in day 82, two places. Also s07-E5 has two question marks and fails the one-ask check. Settle all of it after the lane's fix, then give E3, E4a2 and E5 a new blind read.
 - **World History II 6.1 (days 73 to 76) has had no read at all.** Day 75 was never written, and the lane only reads a section once every day exists. Days 71 and 75 both need writing.
+
+## Key reads, ELA 7 4.1, World History I 9.3 and biology 10.3 (2027-01-01, 02:20 MST)
+
+- **Key reads passed:** chemistry unit 3, US History I unit 6, math 6 unit 8. Small faults are in data/plans/defects.csv. Fix them when those questions next go to a reader.
+- **Math 6, `retry-o.md`:** the answer grid is 16 squares wide, so a scale from 0 misses 17. Make it 18 with the next edit of the sheet.
+- **US History I day 108, browser check:** twain.lib.virginia.edu/huckfinn/concordcon.html (reviews of Huckleberry Finn).
+- **ELA 7 4.1 (days 87 to 92) passed.** Blind key read owed: s04-X87, X88, P88-2, P92-5, P87-1. Browser checks: page numbers in the Columbia 1881 scan (117, 118, 120), the Hellenic Parliament booklet, Acropolis Museum on Athenian women.
+- **ELA 7 4.2, day 93:** it repairs only errors V and C. Day 92 and handbacks.csv also promise S, T, U and a retry on Ames 11.
+- **ELA 7 4.2 to 4.5 openers:** carry the 4.1 content note, shortened.
+- **ELA 7 `s04.md`:** the invented exit passages for days 87, 88 and 91 are practice only under DEFAULTS. Day 88's wording joins two tasks. `g7-u4-05.md` and the plan disagree on a Kenyon 42 closing sentence and on the Council sentence (day 90 or 91).
+- **World History I 9.3 (days 133 to 137) passed.** Blind key read owed for unit 9: s09-A1, A2b, A3, A3b, A3c, A3d, A4, P128, P133, P134, P134-5, P134-6, X127, X128, X137.
+- **World History I day 138:** it must return s09-X137.
+- **World History I 9.1 and 9.2 openers:** they promise one-minute samples on day 134, and 9.3 gives 30 seconds. The five-minute feedback block before day 136 has no place in the schedule.
+- **Biology 10.3 (days 149 to 153) passed.** Blind key read owed: s10-P149-2.
+- **Biology 10.4, day 155, On your own, add:** "Hand checkers use minutes 5 and 6 for the day 153 label repair prompts from Trial checks." On the combined calendar: "Predictors use minute 5 for the E152 cue and minute 6 for its retry if needed." Add Trial checks to preparation and `leans_on`, and E152 to the combined-calendar returns. Match `u10-4.md` and the home rerun.
+- **Biology frame line 132:** it wants evidence linking fishing effort to species persistence, and unit 10 has no source for it. Check when the course closes.
