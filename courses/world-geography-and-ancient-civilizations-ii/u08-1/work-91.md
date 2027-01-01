@@ -1,0 +1,27 @@
+---
+piece: blank
+course: world-geography-and-ancient-civilizations-ii
+unit: 8.1
+version: draft, not yet taught
+credit: Curio Class
+teacher_note: Use notebook space for extended responses. Keep practice closed during the slip.
+---
+# Who changed the meeting day?
+
+Curio Class 2026 · made-up documents for comparison.
+
+Notice. District voters elect delegates. Visitors may address them before business starts.
+
+Minutes. A visitor explained why Tuesday conflicted with rehearsals. The delegates debated moving the meeting. Six of ten delegates voted to switch to Thursday. Four voted to stay. A majority means more than half of those counted.
+
+Contest code. Judges must give written reasons. A judge publishes reasons citing the ban on newcomers. Consider whether the rule itself treats entrants fairly.
+
+In Athens the assembly heard eligible citizens debate proposals before voting directly.
+
+World History Encyclopedia, Athenian Democracy. Curio Class 2026 summary.
+
+Explain how the visitor could influence the outcome without casting a ballot.
+
+Evidence __________________________
+
+Reason __________________________
