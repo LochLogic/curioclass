@@ -7,13 +7,17 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Banda and Kei
 
-Made-up notices. A says the workshop needs glass. B says it copies A. Underline the dependent notice.
+Made-up workshop notices
+
+A. The clerk counted three panes of glass this morning.
+
+B. According to the clerk’s morning list, the workshop has three panes of glass.
 
 **Conquest.** Bandanese traders dealt with many buyers. In 1621 Dutch forces pursuing a nutmeg monopoly killed, enslaved and expelled Bandanese people. Some survivors tried to retake their homes.
 
 **Plantations.** Dutch officials assigned enslaved people to plantations. Managers forced them to cultivate nutmeg. Dutch traders also bought enslaved people in Africa and forced them across the Atlantic for sale in the Americas. These were distinct routes of coercion.
 
-Westfries Museum, 1621 and Exploitation, and Rijksmuseum, Atlantic trade history, paraphrased.
+Peter V. Lape (2000), p. 139, Westfries Museum, 1621 and Exploitation, and Rijksmuseum, Atlantic trade history, paraphrased.
 
 **Fieldwork.** Photographer Muhammad Fadli describes researching Banda’s history. His project with Fatris MF gathered stories on visits to the islands.
 
@@ -23,7 +27,7 @@ Inside Indonesia, 2024, and Banda Journal, paraphrased.
 
 Westfries Museum, Echo, paraphrased.
 
-Link conquest, forced cultivation and Dutch trading in enslaved people. Include one way a community sustains memory.
+A museum draft makes Banda’s plantations and the Atlantic crossing one journey. It says conquest ended Bandanese community life. Correct both claims. Explain how conquest let the Dutch control nutmeg production by force. Distinguish Dutch buying and selling of enslaved people across the Atlantic. Use one detail from Banda Eli.
 
 ____________________________________________
 
