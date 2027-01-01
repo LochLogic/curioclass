@@ -352,3 +352,88 @@ s03-E3a,Base approaches 17π units.,2*8.5,17.0,E,Use the whole circumference as 
 s03-E3a,Height approaches 17 units.,2*8.5,17.0,A,"Treat a diameter as a radius, or a radius as a diameter."
 s03-E3b,"Use the entire rim as base, so A = Cr.",,,E,Use the whole circumference as the rearranged base.
 s03-E3b,The first strip is already an exact rectangle.,,,F,Claim a finite sector arrangement is an exact rectangle.
+s03-P34-1,17 cm,12+5,17,x,Adds the side change once.
+s03-P34-2,Diagonal divided by perimeter.,,,G,Reverses the rate.
+s03-P34-3,Both are straight so both work.,,,H,Ignores the origin.
+s03-P34-4,It is straight so it works.,,,H,Omits the starting point.
+s03-P34-5,The first coordinate is perimeter.,,,I,Swaps axes.
+s03-P34-6,Both rates stay fixed.,,,x,Scales area in only one direction.
+s03-P34-7,29.16 cm,F(27;5)**2,29.16,C,Uses length units for area.
+s03-P35-1,y = x/8,,,G,Reverses the quotient.
+s03-P35-2,All points fit.,,,x,Does not test the longer direction.
+s03-P35-3,The pivot moves.,,,x,Changes the center.
+s03-P35-4,Both work because the line is straight.,,,H,Ignores the offset.
+s03-P35-5,56 original centimeters.,,,I,Swaps axes.
+s03-P35-6,No because the readings differ.,,,x,Omits the two possible errors.
+s03-P35-7,The circles have different centers.,,,x,Shifts the pivot.
+s03-P35-8,d = r,,,A,Counts one half.
+s03-P35-9,Both ends touch so it works.,,,x,Ignores the center.
+s03-P36-1,1/9 cm,6/54,1/9,G,Reverses the rate.
+s03-P36-2,Across divided by around.,,,G,Reverses the quotient.
+s03-P36-3,3.7 cm across,F(37;10),3.7,A,Uses one radius.
+s03-P36-4,Across goes up the vertical axis.,,,I,Reverses the axes.
+s03-P36-5,One centimeter around gives π across.,,,I,Exchanges quantities.
+s03-P36-6,Both products are exact values of 7π.,,,x,Confuses an estimate with the exact value.
+s03-P37-1,1521 cm,117*13,1521,G,Multiplies in the reverse direction.
+s03-P37-2,11π units,,,A,Uses one radius across.
+s03-P37-3,Only the arc.,,,x,Leaves the path open.
+s03-P37-4,7.1/22.3,,,G,Reverses division.
+s03-P37-5,34π m,,,A,Doubles the diameter.
+s03-P37-6,38 m,38,38,A,Reports the full diameter.
+s03-P37-7,21.98 m,7*F(157;50),21.98,x,Counts only the arc.
+s03-P37-8,The estimates match.,,,x,Leaves out straight edges.
+s03-P38-1,30 units,36-6,30,C,Loses the square unit.
+s03-P38-2,6/17 m,,,G,Reverses the rate.
+s03-P38-3,81 units,13*9-6*6,81,C,Labels area as length.
+s03-P38-4,Eight full.,,,x,Counts a partly covered cell as whole.
+s03-P38-5,A quarter of 10π plus two radii.,,,A,Treats the radius as the diameter.
+s03-P38-6,48.5 units,41+15/2,48.5,C,Uses length units.
+s03-P38-7,56 square units exactly.,,,x,Fills every partial cell.
+s03-P39-1,The output per input is 1/11.,,,G,Reverses both fractions.
+s03-P39-2,110 units,4*(22+11/2),110,C,Reports area in length units.
+s03-P39-3,Use the diameter for the side.,,,A,Doubles the intended length.
+s03-P39-4,37 units,25+12,37,C,Omits square units.
+s03-P39-5,Six full tiles.,,,x,Counts touched tiles in full.
+s03-P39-6,Divide radius by area.,,,G,Reverses the requested rate.
+s03-P39-7,The area doubles.,,,x,Changes only one dimension.
+s03-P39-8,Yes because all the points rise.,,,x,Confuses growth with constant rate.
+s03-P40-1,It grows by seven.,,,x,Adds the input change.
+s03-P40-2,The finer strip is already a rectangle.,,,F,Ignores the arcs.
+s03-P40-3,100 units,10**2,100,C,Omits square units.
+s03-P40-4,At most 0.05.,,,x,Does not double the allowance.
+s03-P40-5,The base approaches C.,,,E,Combines both edges.
+s03-P40-6,It is an exact rectangle now.,,,F,Ignores curvature and does not justify preservation.
+s03-P40-7,The entire rim moves to one edge.,,,E,Counts both chains.
+s03-P40-8,18π square units,,,B,Uses circumference for coverage.
+s03-P41-1,1/13,,,G,Inverts the rate.
+s03-P41-2,7π square units,,,B,Uses the rim formula.
+s03-P41-3,49π cm²,,,A,Uses the diameter as the radius before quartering.
+s03-P41-4,26π units,,,E,Counts both edges.
+s03-P41-5,18 cm,18,18,A,Reports a diameter.
+s03-P41-6,The finer edge is perfectly straight.,,,F,Ignores the remaining curvature.
+s03-P41-7,90.25π cm,,,C,Uses linear units.
+s03-P41-8,Three quarters of 12π cm²,,,B,Uses circumference for coverage.
+s03-P41-9,83.27,,,x,Truncates.
+s03-P41-10,48π cm,,,C,Uses linear units.
+s03-P42-1,9/19 m,,,G,Uses the reciprocal rate.
+s03-P42-2,81π m²,,,D,Finds coverage for a boundary.
+s03-P42-3,8π cm²,,,B,Uses the rim rule.
+s03-P42-4,6.25π square units,,,x,Halves the radius.
+s03-P42-5,19.62,,,x,Drops the last place without rounding.
+s03-P42-6,576π m²,,,A,Uses the full diameter as radius.
+s03-P42-7,Square the radius and multiply by π.,,,D,Chooses area for a length.
+s03-P42-8,Meters tile the floor.,,,C,Uses a linear unit for coverage.
+s03-P42-9,Shade the stage.,,,D,Chooses the interior.
+s03-P43-1,25 cm,18+7,25,x,Adds the scale factor.
+s03-P43-2,No evidence identified.,,,x,Leave the reflection private and unscored.
+s03-P44-1,8 meters after 236 seconds.,,,I,Reverses the coordinates.
+s03-P44-2,34 cm,34,34,A,Uses the diameter.
+s03-P44-3,1/π,,,G,Reverses the quotient.
+s03-P44-4,26π cm²,,,B,Uses circumference.
+s03-P44-5,Find the area of the disk.,,,D,Chooses coverage.
+s03-P44-6,46π cm on one edge,,,E,Counts both chains on one side.
+s03-P44-7,The finer strip is a rectangle.,,,F,Overlooks curvature.
+s03-P44-8,It is proportional because it is straight.,,,H,Ignores the nonzero start.
+s03-P44-9,27 units around.,,,I,Switches the axes.
+s03-P44-10,A claim without a test.,,,x,Gives no counterexample.
+s03-P44-11,I fixed it.,,,x,Omits the evidence.
