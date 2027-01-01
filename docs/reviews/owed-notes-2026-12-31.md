@@ -203,7 +203,7 @@ The December 30 sensitivity reads covered every section written by then. Section
 - **Done, "pass with fixes", fixes in:** World History II 5.4 (days 68 to 72).
 - **Done 2027-01-01, "pass with fixes", fixes in:** US History I 8.2 (days 129 to 132), Civics 7.1 (days 100 to 102).
 - **Done 2027-01-01, "pass with fixes", fixes in:** World Geography II 8.2 (days 92 to 94). World History II 6.2 (days 77 to 80), US History I day 108. World Geography II 7.2 (days 85 and 86).
-- **Still to start:** World History I 9.3, ELA 7 section 4.1, and the history in Chemistry or Biology sections if a section has any.
+- **Still to start:** the history in Chemistry or Biology sections if a section has any.
 
 Needs these reads leave for other sections:
 
@@ -525,7 +525,7 @@ Needs these reads leave for other sections:
 - **World Geography II unit 9 data:** `handbacks.csv` has a row whose return day is day 115 itself. `plan.py check` fails on it until day 115 is written. It is kept out of every batch.
 - **Chemistry 4.3 (days 49 to 53) passed.** Four serious faults in 5 days. Unit 4's blind key read passed, 17 items, nine small faults logged.
 - **Chemistry day 54 owes:** both attempts, the puzzle and s04-X53 come back in closed folders, outside check time. Days 45 to 51 never say whether calculators stay out for exits.
-- **US History I 9.2:** days 144 and 145 passed. Ten serious faults in 3 days, nine fixed. Day 146 waits on one browser check: the Navy history page on the Maine (row U9-naval), which refuses automated requests. Blind key read owed: s09-P144-1, P144-3, P144-4, P144-6, X144, P145-2 to P145-5, X145, P146-8.
+- **US History I 9.2:** days 144 and 145 passed. Ten serious faults in 3 days, all fixed. Day 146 passed on 2027-01-01, after the Navy history page on the Maine was read in a browser (row U9-naval). Blind key read owed: s09-P144-1, P144-3, P144-4, P144-6, X144, P145-2 to P145-5, X145, P146-8.
 - **US History I 9.1 owes:** the Source log says "Continue on the back", where the leads are printed. It should say "Continue on separate numbered paper. Clip it to this log."
 - **US History I 9.3 owes:** day 147 returns slips, sets, logs and cues in minute 1, then keeps writing minutes 1 to 5 for repairs and 6 to 10 for flagged log rows.
 
@@ -536,7 +536,7 @@ Needs these reads leave for other sections:
 - **US History I unit 9 key read:** add s09-P146-3 and s09-P146-5 to the list above, with the sheet line A behind X141. P144-2, P144-8 and P146-6 no longer exist.
 - **Chemistry unit 5:** job 037 could not start. It left pre-filled rows in the lane's `errors.csv`, unsaved. The next run writes them again.
 - **World History II days 89 to 92** (course check) passed their first read and sensitivity read: 11 serious faults in 4 days, all fixed. None of their 20 questions has had a blind key read: sC-E89a to f, E90a, E90b, E91a, E91b, sC-P92w, g, h, t, r, s, o, n, u, and sC-X92. Day 93 must return X92 with the Runway retry (P92u). Marking runs to 120, 90 and 105 minutes on three days in a row.
-- **World History II day 91** rests on the Adams truce study, behind a bot wall. Compare the day's sentences on Klemm, Niemann, Collier, Hyslop, Liddell and Hutchison, and both paragraphs of Side 2, with it in a browser before day 91 is published.
+- **World History II day 91** was compared with the Adams truce study in a browser on 2027-01-01 (row CM91a). One sentence was too broad and now names the Argylls officers, with its key. The blind key read of day 91 uses the corrected page.
 - **Chemistry days 54 to 56** (course check) passed their first read: 4 serious faults in 3 days, all fixed. Days 57 and 58 must return c1-X56 and the readiness answers. Blind key read passed, 13 items. Small wording left for the next edit: c1-E54c should ask how the ions are arranged and held together; c1-E54g should end "and an account of every atom" and say "any other product"; c1-E55c's note should accept a full calculation from 54 g.
 
 ## Reading by time: checks owed (ruled 2027-01-01, not started)

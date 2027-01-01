@@ -139,7 +139,8 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   units to a key pass before it starts another. A unit is started once it has a day page, or a writer on one.
   `scripts/keyread.py count` lists the written units by key status. A grade may land with keys still open, but nobody
   calls a unit, grade or course done or finished until its keys pass; the pull request names the ones that do not.
-  Exception: in the push that began 2026-12-25 lanes write ahead and the keys follow (docs/HANDOFF.md).
+  Exception, in the Codex pushes of 2026-12-25 and 2026-12-31: lanes write ahead and the keys follow, but no unit is
+  published before its key read passes.
 - **Before a train opens** (the lead, 2026-12-22): a key fix is finished only when each page it edited has its small-change
   read filed, and every written day in the train has its own read on file (a section's read does not count for its days).
   Rewording a question also makes its day's read mark out of date: check that the picture notes still match the question, have
