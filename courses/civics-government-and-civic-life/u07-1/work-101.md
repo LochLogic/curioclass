@@ -17,7 +17,7 @@ Under Washington II §1, the legislature holds legislative power. Voters retain 
 
 **Class state (Washington).** See II §1 and I §3 above.
 
-**Adoption account.** Washington voters ratified the constitution in 1889.
+**Adoption account.** Washington voters ratified the constitution in 1889. Only men could vote on it.
 
 Curio Class summaries and US excerpt, public domain legal texts. Massachusetts judicial history and Washington adoption notes, paraphrase only.
 
