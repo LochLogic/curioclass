@@ -7,8 +7,8 @@ credit: Curio Class. Original writing. See unit 9 source register for evidence a
 ---
 # Two research records
 
-In January 1610 lights close to Jupiter shifted relative to one another over several nights in Galileo’s records.
+**Galileo, January 1610.** Over several nights, small lights stayed near Jupiter as it moved against the background stars. The lights changed places relative to one another.
 
-Tycho supplied the measurements Kepler used to study Mars. Circular paths did not fit the observations well.
+**Mars.** Tycho recorded positions on different nights. Predictions for a circular orbit missed those positions.
 
 NASA, Galileo’s Jupiter observations and Orbits and Kepler’s Laws, paraphrased.
