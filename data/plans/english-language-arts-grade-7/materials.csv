@@ -140,7 +140,7 @@ argument versions,100,100 101 102 103 107,folder,student,Keep both drafts and wr
 sentence record,103,103 104 107,folder,student,Return written cue before revision on day 104.,yes 107
 word explanation,103,103 104 107,folder,student,Revise the marked E103 gloss on day 104.,yes 107
 reading log,87,87 91 92 97 98 101 102 107 108,folder,student,Use with the revised feature and story notes. Log completion alone earns no score.,no
-Ames,87,87 88 89 90 91 92 93 96 97 99 100 102 107 108,folder,student,Working text. Reserve separate unmarked copies for E90 and E92.,no
+Ames,87,87 88 89 90 91 92 93 96 97 99 100 102 103 107 108,folder,student,Working text. Reserve separate unmarked copies for E90 and E92. Use the released feature for day 103 eligibility repair.,no
 Pike and Moss,88,88 92 95 96 97 98 99 100 101 102 103 104 107 108,folder,student,Mark the gap in Pike 7. Release its final three sentences and the word note after E88. Insert both before day 92. Use released Pike 6 to 8 for the day 96 listening repair.,no
 Jowett,89,89 90 92 93 96 99,folder,student,Give 2.37 with vocabulary only. Reveal the turn note after marking. Insert released 2.39 before day 90. Reserve clean 2.37 for E90. Hold 2.41 for E92. Return all released passages with the sitting for day 99 verification only.,no
 Kenyon,90,90 91 96 99 100 107,folder,student,Reference or unscored working copy. Respect release order.,no
@@ -153,7 +153,7 @@ media notes,93,93 94 95 104 108,folder,student,Reference or unscored working cop
 dictionary,88,88 89 92 96 103 108,folder,student,Reference or unscored working copy. Respect release order.,no
 short argument,96,96 99,folder,student,Reference or unscored working copy. Respect release order.,no
 feedback margins,100,100 101 102 103 107,folder,student,Reference or unscored working copy. Respect release order.,no
-keyboard,102,102,folder,student,Reference or unscored working copy. Respect release order.,no
+keyboard,102,102 103,room,student,One device per writer. Save the editable revision on day 102. Reopen it on day 103 and freeze a separate dated copy.,no
 appeal pair,105,105,folder,student,Reference or unscored working copy. Respect release order.,no
 model scene,106,106,folder,student,Reference or unscored working copy. Respect release order.,no
 agenda editorial,106,106,folder,student,Reference or unscored working copy. Respect release order.,no
@@ -168,10 +168,10 @@ reading words,87,87 88 89 90,folder,student,Release only the portion for today.,
 short models,96,96 97 98,room,room,Show the model for today on the board. A home reader gets a copy.,no
 writing page,96,96 100 101 102 103,folder,student,Release only the portion for today.,no
 unit 4 choice book,87,87 91 92 97 98 101 102 107 108,folder,student,Independent reading.,no
-clean Ames,90,90 92 96 99,folder,student,"Keep apart from working texts. Reuse unmarked for the exits on days 92, 96 and 99.",no
+clean Ames,90,90 92 96 99 102,folder,student,"Keep apart from working texts. Reuse unmarked for the exits on days 92, 96, 99 and 102.",no
 Reading script,93,93 94 95 96,teacher file,room,Record it or read it live the same way each time. Keep from students until the day 95 slips are in. Day 96 uses Pike 6 and 8.,no
 ceramic bowl,93,93,room,room,Any clay or ceramic bowl. Set it on bare wood once in the second E93 reading. Keep out of sight.,no
 Access sheet,93,93 94 95 96,teacher file,room,"For readers who need the sounds in writing (Access sheet, words) or the pictures in words (Access sheet, pictures). Cut into six parts, one given at a time. Exit parts stay sealed with the slips. Day 96 uses the Pike 6 and 8 part.",no
 clean Kenyon,96,96 99,folder,student,"Keep released sections 42 and 43 intact, including all released lines of 43. Reserve for exits.",no
-clean Pike and Moss,97,97 99,folder,student,"Keep both released opinions together unmarked for the exits, apart from working texts.",no
-clean repair excerpts,97,97 98 99,room,room,"Display unmarked editorial excerpts separately, retry only after a miss. Put earlier annotations and responses away. Day 97 Moss 2 then Pike 3, day 98 Moss 5 then 7, day 99 Moss 8 then Pike 6 and 7.",no
+clean Pike and Moss,97,97 99 100,folder,student,Keep the unmarked pair separate from working texts through E100.,no
+clean repair excerpts,97,97 98 99 100 101 102 103,room,room,"Display unmarked excerpts separately, retry only after a miss. Put earlier annotations and responses away. Day 97 Moss 2 then Pike 3, day 98 Moss 5 then 7, day 99 Moss 8 then Pike 6 and 7. Day 100 reread Moss 5, repair on Kenyon 43 then Ames 10. Day 101 Pike 7 then Moss 4 and 7. Day 102 Moss 4 and 8 then Pike 3 and 9. Day 103 Pike 3 or Ames 4 and 8 then Moss 4 or Ames 6 and 7.",no

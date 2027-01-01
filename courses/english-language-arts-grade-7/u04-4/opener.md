@@ -13,7 +13,7 @@ Keep the map and sources beside both handwritten drafts. Comment on order or rea
 
 ## How the days run
 
-Use one keyboard per writer for all 22 minutes on day 102. Revise the weak section first. Keep paper portions in order. Without a keyboard revise by hand and leave typing open. Save the local publication unchanged after day 103. Return the separate language sheet and gloss with written cues on day 104.
+Use one keyboard per writer for all 22 minutes on day 102. Revise the weak section first. Keep paper portions in order. Without a keyboard revise by hand and leave typing open. On day 103 reopen the revision on the same device. Save a separate dated publication and keep it unchanged. Return the separate language sheet and gloss with written cues on day 104.
 
 Give each student a numbered folder, pencil and released print. Keep fresh sheets sealed until the corresponding half slip. Close other materials except named sources. At home an adult takes the partner role. Permit a written turn or a public pass. Leave unheard performance open.
 

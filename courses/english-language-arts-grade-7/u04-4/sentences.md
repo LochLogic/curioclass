@@ -13,7 +13,11 @@ Folder number __________   Date __________
 
 Before the meeting, reviewers read the requests. Because space was scarce, they agreed to take turns.
 
-Explain what phrases and clauses generally do. Explain the opening phrase and the because clause here.
+How do phrases and clauses differ in structure? Give one job of each in a sentence. What does the opening phrase tell here? What does the because clause explain?
+
+___________________________________________________
+
+___________________________________________________
 
 ___________________________________________________
 
@@ -54,10 +58,6 @@ ___________________________________________________
 They combined both lists together.
 
 Cut the needless word.
-
-___________________________________________________
-
-___________________________________________________
 
 ___________________________________________________
 

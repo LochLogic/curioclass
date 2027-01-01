@@ -643,7 +643,7 @@ s04-X101,"Both benefits fail, so adopt it for those benefits.",,,J,A connective 
 s04-X102,Change the typeface only.,,,M,Cosmetic change is treated as revision of meaning.
 s04-X102,Every resident could vote.,,,R,Residence is equated with assembly voting rights.
 s04-X103,"Reading the editorial, the proposal seemed fair.",,,N,An opening modifier lacks its intended actor as the sentence subject.
-s04-X103,The council will only train volunteers.,,,Z,A limiting modifier is placed beside the wrong word.
+s04-X103,The council will only train volunteers.,,,Z,The unchanged position leaves the requested restriction on recipients unclear.
 s04-X103,Mono- alone defines monarchy.,,,P,A root clue is treated as a complete definition.
 s04-X104,Slow and loud.,,,E,A technique is named without explaining its effect.
 s04-X104,The speaker added a rule.,,,Q,Delivery changes are misreported as changes to words.
@@ -774,3 +774,22 @@ s04-P108-3,I have a better idea somewhere.,,,C,Check the response against the na
 s04-P108-4,My new answer has no location or connection.,,,C,Check the response against the named evidence or the stated relationship.
 s04-X98,Only fools would choose elections.,,,K,Derision replaces a precise account of the competing position.
 s04-P98-6,"Candidates need to check their answers, so print them immediately.",,,J,The result link calls for immediate printing when the check requires time before printing.
+s04-P100-4,The Council used lots somewhere in the book.,,,C,Missing location.
+s04-P100-4,That Council proves a drawing would prepare us.,,,I,The precedent cannot guarantee preparation.
+s04-P100-5,A book mentions hands.,,,C,Missing location and specific support.
+s04-P100-5,"One silent voter always decided the outcome, so Bellwick must vote.",,,I,Possible influence cannot establish certain results or a modern rule.
+s04-P101-4,The door swings out.,,,H,This does not explain outreach.
+s04-P101-4,Someone compares ages.,,,C,Missing location.
+s04-P101-4,Athenian lots prove a perfect mix here.,,,I,No precedent guarantees a particular mix.
+s04-P101-5,Photographs show popularity.,,,H,Misses the written record.
+s04-P101-5,The editorial mentions the sheet somewhere.,,,C,Missing locations.
+s04-P102-4,End by demanding a bigger hall.,,,L,No earlier support.
+s04-P102-4,Contrast. Keep yet.,,,J,The second idea follows from the first.
+s04-P102-4,The sheet is stupid.,,,K,Give a specific objection.
+s04-P102-5,The box calls for new buildings.,,,L,No connection to the proposal.
+s04-P102-5,Declining causes the one-entry rule.,,,J,The order does not establish that cause.
+s04-P102-5,Only fools decline.,,,K,An insult obscures the choice.
+s04-P103-8,Bold the word entry.,,,M,Appearance leaves the entry terms unexplained.
+s04-P103-8,A settled foreigner votes after several years.,,,R,Residence alone confers no assembly vote.
+s04-P103-9,Underline clerk.,,,M,The role is still unexplained.
+s04-P103-9,Every local eighteen-year-old voted.,,,R,Proximity and age do not meet the stated conditions.
