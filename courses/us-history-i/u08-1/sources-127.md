@@ -13,7 +13,13 @@ Congress, 1912 amendment, summary for traders. False and fraudulent statements a
 
 Supreme Court, Seven Cases, 1916, summary for litigants. The Court upheld congressional power to adopt that change. Compare the statute and review of its authority.
 
-Authority ______ Use ______ Later change ______ Missing result ______
+Authority ____________________________________________________________
+
+Use ____________________________________________________________
+
+Later change ____________________________________________________________
+
+Missing result ____________________________________________________________
 
 **Present-day pay stub, invented**
 
