@@ -13,9 +13,9 @@ credit: Curio Class summaries and credits on sheet
 
 Natural Earth coastlines. North up. Cover the later record.
 
-**Diplomatic chronology | Curio Class, 2026. Policy changes summarized from the US Holocaust Memorial Museum’s expansion and pact histories (undated and revised 2023) and Britain’s March 31, 1939 parliamentary statement.**
+**Diplomatic chronology | Curio Class, 2026. Versailles adapted from Rankin and Weise (2022), chapter 12, p. 156, CC BY 4.0. Policy summaries from US Holocaust Memorial Museum expansion and pact histories (undated and revised 2023) and Britain’s March 31, 1939 parliamentary statement.**
 
-Germany returned troops to the Rhineland in 1936 and annexed Austria in March 1938. At Munich that September, Britain and France accepted German acquisition of the Sudetenland from Czechoslovakia in exchange for Hitler’s pledge of peace. Such concessions to avert war are called appeasement.
+The 1919 Treaty of Versailles required Germany to shrink its military. In 1936 Germany sent troops back into the restricted Rhineland. It annexed Austria in March 1938. At Munich that September, Britain and France accepted Germany’s takeover of Czechoslovakia’s Sudetenland for Hitler’s peace pledge. Such concessions to avert war are called appeasement.
 
 **Franklin Roosevelt | September 26, 1938 appeal for negotiation, opening forecast summarized**
 

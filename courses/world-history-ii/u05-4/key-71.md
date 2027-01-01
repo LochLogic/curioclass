@@ -11,7 +11,9 @@ credit: ours
 
 Hold until appeal clearance. Mark the record component by component. Count common errors once across tasks. Accept supported alternatives.
 
-**1a** Unrest and frustrated reform weakened Nicholas after 1905. War losses and shortages led to mutiny and his abdication on March 2, 1917, during the February Revolution. Accept March 15 on the Western calendar. Ministers continued fighting. Bolsheviks displaced the Provisional Government in October. Civil war hardened coercive party rule before the Depression.
+**1a** Require dated causal links from 1905 through war, both 1917 changes of government and civil war. Accept the first 1917 revolution for the abdication without a calendar day.
+
+*Example* Unrest and frustrated reform weakened Nicholas after 1905. War losses and shortages led to mutiny and his abdication on March 2, 1917, during the February Revolution. Accept March 15 on the Western calendar. Ministers continued fighting. Bolsheviks displaced the Provisional Government in October. Civil war hardened coercive party rule before the Depression.
 
 **1b** 1921 New Economic Policy restored limited private trade. USSR formed in 1922. Experimental theater and art flourished in the early 1920s under continuing party rule. Lenin died in 1924. Preserving his body in a mausoleum and renaming Petrograd as Leningrad let leaders claim his legacy. Appointments and shifting alliances helped Stalin overcome principal rivals by 1928.
 
@@ -31,7 +33,9 @@ Hold until appeal clearance. Mark the record component by component. Count commo
 
 **4** Specified naval limits show narrow agreement. The pact lacked effective enforcement and cannot show later compliance. Italy invaded Ethiopia in 1935. Subsequent sanctions omitted oil and failed to stop the conquest. Non-intervention failed to stop outside aid in Spain. Britain shifted from concessions to war over Poland. Accept equivalent supported evidence.
 
-**4a** Ethiopia resisted Italy’s 1935 invasion and appealed to the League as a member. Selassie invoked promised help yet feared abandonment. Limited sanctions failed to stop conquest. An appeal cannot show compliance.
+**4a** Credit either resistance or appeal as Ethiopia’s response to Italy’s 1935 invasion. Require League membership, the gap between promised help and threatened abandonment in P5, and the failure of limited sanctions to stop conquest.
+
+*Example* Ethiopia resisted Italy’s 1935 invasion and appealed to the League as a member. Selassie invoked promised help yet feared abandonment. Limited sanctions failed to stop conquest. An appeal cannot show compliance.
 
 **4b** The 1936 rebellion challenged the Republic. Germany and Italy backed Franco. The Soviet Union and Mexico aided the Republic. Outside aid continued despite non-intervention. Franco won in 1939.
 
