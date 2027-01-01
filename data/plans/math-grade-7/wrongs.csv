@@ -352,7 +352,7 @@ s03-E3a,Base approaches 17π units.,2*8.5,17.0,E,Use the whole circumference as 
 s03-E3a,Height approaches 17 units.,2*8.5,17.0,A,"Treat a diameter as a radius, or a radius as a diameter."
 s03-E3b,"Use the entire rim as base, so A = Cr.",,,E,Use the whole circumference as the rearranged base.
 s03-E3b,The first strip is already an exact rectangle.,,,F,Claim a finite sector arrangement is an exact rectangle.
-s03-P34-1,17 cm,12+5,17,x,Adds the side change once.
+s03-P34-1,16 cm,12+4,16,x,Adds the side change once.
 s03-P34-2,Diagonal divided by perimeter.,,,G,Reverses the rate.
 s03-P34-3,Both are straight so both work.,,,H,Ignores the origin.
 s03-P34-4,It is straight so it works.,,,H,Omits the starting point.
@@ -372,7 +372,7 @@ s03-P36-1,1/9 cm,6/54,1/9,G,Reverses the rate.
 s03-P36-2,Across divided by around.,,,G,Reverses the quotient.
 s03-P36-3,3.7 cm across,F(37;10),3.7,A,Uses one radius.
 s03-P36-4,Across goes up the vertical axis.,,,I,Reverses the axes.
-s03-P36-5,One centimeter around gives π across.,,,I,Exchanges quantities.
+s03-P36-5,Three centimeters around gives 3π centimeters across.,,,I,Exchanges quantities.
 s03-P36-6,Both products are exact values of 7π.,,,x,Confuses an estimate with the exact value.
 s03-P37-1,1521 cm,117*13,1521,G,Multiplies in the reverse direction.
 s03-P37-2,11π units,,,A,Uses one radius across.
@@ -437,3 +437,13 @@ s03-P44-8,It is proportional because it is straight.,,,H,Ignores the nonzero sta
 s03-P44-9,27 units around.,,,I,Switches the axes.
 s03-P44-10,A claim without a test.,,,x,Gives no counterexample.
 s03-P44-11,I fixed it.,,,x,Omits the evidence.
+s03-P35-10,The two reaches are equal.,,,x,Confuses the two openings.
+s03-P36-7,"Yes, it is straight.",,,H,Ignores the offset.
+s03-P36-8,21 original cm.,,,I,Reverses coordinates.
+s03-P36-9,It must be a large diameter.,,,x,Misses the direction of the discrepancy.
+s03-P36-10,8.2/25.8,,,G,Reverses the quotient.
+s03-P36-11,16.7 cm across.,,,I,Reverses coordinates.
+s03-P37-4,22.3 cm across and 7.1 cm around.,,,I,Reverses coordinates.
+s03-P37-9,4.5π m,,,x,Omits straight edges.
+s03-P37-10,4.8 cm across.,,,A,Counts only one radius.
+s03-P37-11,13π cm,,,A,Uses the radius as diameter.

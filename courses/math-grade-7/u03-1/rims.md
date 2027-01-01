@@ -9,14 +9,14 @@ credit: ours
 
 Name ____________________     Invented for practice.
 
-| Rim | Across (cm) | Around (cm) | Around ÷ across |
+| Rim and tool | Across (cm) | Around (cm) | Around ÷ across |
 |---|---|---|---|
 | A | | | |
 | B | | | |
 | C | | | |
 | Repeat | | | |
 
-My tool fits because ______________________________
+How did you follow the rim and measure the transfer? What could distort it? Write in your notebook.
 
 I would repeat ______ because ____________________
 
