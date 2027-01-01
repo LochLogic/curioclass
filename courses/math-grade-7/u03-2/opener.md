@@ -15,7 +15,9 @@ Allow an extra hour before first use to cut 15 matching pairs of wedge sets. Pas
 
 Return papers privately in the opening minute. Give anyone missing a slip five supervised minutes before its return with answers covered. Count nearly and not yet together. Above one third, replace five minutes of parallel work for everyone. Otherwise coach the group in the first five independent minutes. Give each student one comparison and a fresh try. Accept a written partner turn. Close examples and notebooks before each exit ticket.
 
-Keep this page with the circle record through day 42. On both calendars flag continuing errors by folder number and letter in each repair scan. Protect the first five independent minutes for yesterday’s exit. During the review below display only the assigned problem under “Invented for practice.” Give 90 seconds alone and 30 to show the check and correct. Use one row per child.
+Keep this page with the private circle record through day 42. Use folder order and the target letters recorded at marking. On both calendars reserve the first five independent minutes for yesterday’s exit. Give 45 seconds for the contrast, 90 for one fresh try and 15 to reveal the check. Take 120 seconds in folder order, three seconds each to inspect one large revised feature and one to tick a continuing miss beside its letter. Students check the rest. Close in 30 seconds, using that time on day 40 for the rim prompt.
+
+For the later retries below display only the assigned problem under “Invented for practice.” Give 90 seconds alone and 30 to show the check and correct on either calendar. Use one row per child.
 
 - Day 40, first two Teach minutes in place of tracing the radii and arc. For X38-C (s03-P40-10) draw an 11 cm by 3 cm rectangle. Label one tile and the total area. Check 1 cm² and 33 cm².
 - Day 41, first two Together minutes in place of marking the arc sets. For X39-C (s03-R39-C) a disk covers 17 cm². Double its radius and label the new area. Check 4 × 17 = 68 cm². Rejoin the chain sketch and product. During the day 41 strip repair scan flag continuing A, E or F.
