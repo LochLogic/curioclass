@@ -3,10 +3,13 @@ piece: blank
 course: chemistry
 unit: 3.1
 version: draft
+teacher_note: Day 34, number each master and mark the decision and any brief correction before class. Return in folders. In minute one have everyone copy the entry and verify a neighbor's against the master. Use records if unresolved. In Share check the cued airflow mark on Station contrasts, matched conditions or independent starts. At 45 minutes use the first two copying minutes for that check and move the fixed reference to viewpoint work. At home verify the decision and cued mark in Plan. Days 35 to 37, follow dated notebook cues during cycle extension, covered starts and ice drawing, even without Share. Attach each verified original to its day 37 account.
 credit: ours
 ---
 
 # Comparison grid
+
+<style>body.student td { height: 1.65em; padding: .12em .4em; } body.student p { margin: .25em 0; }</style>
 
 Name ____________________   Date __________
 
@@ -40,4 +43,8 @@ Open at the signal. Invented for practice. Grains pass the scale. Bubbles overla
 | Trials per condition (own + others) | ________ | ________ |
 | Time, cost or risk | ________ | ________ |
 
-Approval ____________
+Day 34. Keep originals. Copy and verify with a neighbor against the master before release.
+
+Table ____   Approved / Records   Correction _______________________________
+
+Check a second airflow mark (match or starts) in Share, the first two copying minutes if short, or Plan at home. File with your day 37 account.

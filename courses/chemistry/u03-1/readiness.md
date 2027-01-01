@@ -12,16 +12,14 @@ Name ____________________   Date __________
 
 Attach both original lake and rock drawings from day 31. Keep your first marks visible.
 
-Water route to revisit ___________________
+Water route to revisit ___________________   Rock route to revisit ____________________
 
-Rock route to revisit ____________________
-
-At day 33 cleanup copy the dates and bold cues you need into your notebook. Use them during the drawings even without Share.
+Copy needed dates and bold cues beside your notebook drawings. Check against earlier drawings after trying, even without Share.
 
 | Day | Your second try |
 |---|---|
-| 35 | **Settled grain to rock.** Continue the route without melting. |
-| 36 | **Track salt.** Show where it might be if its edges fade. |
-| 37 | **Ice facing signs.** Turn the neighbors. |
-| 38 | **Plate material and state.** Label the wedge first. |
-| 39 | **Puddle molecule round trip.** Trace the air route. |
+| 35 | **Grain to rock.** Last two cycle minutes. Continue the tray grain's route without melting. |
+| 36 | **Track salt.** First minute recording covered starts. Predict separately where salt goes if edges fade. |
+| 37 | **Ice signs.** Last comparison minute. Turn the neighbors in ice. |
+| 38 | **Wedge material/state.** First plate minute. Label both and mark possible melt. |
+| 39 | **Min 2. Puddle / air / cloud / rain. Group, energy, driver.** During rain recall track one group, draw energy arrows and label the rain driver. |
