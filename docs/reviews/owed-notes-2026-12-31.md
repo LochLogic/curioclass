@@ -433,3 +433,18 @@ Needs these reads leave for other sections:
 - **Biology has 94 held proposals** (92 scope cells, 2 page patches). They wait for the pass after the run: `scripts/proposals.py list biology`.
 - **Browser check:** pubmed.ncbi.nlm.nih.gov/32015125 (background to s09-E1).
 - **Tally adds:** US History I 8.4: 7 serious in 4 days. Biology 9.4: 1 in 2 days. Biology days 156 to 160: 8 in 5 days.
+
+## US History I unit 8, Biology key reads and sample, ELA 7 4.3, Civics 7.4 (2027-01-01)
+
+- **US History I unit 8 blind key read passed** (two readers, and a page check after two sheets changed). Twelve small points are logged in defects.csv.
+- **Biology blind key reads passed for every unit and the year-end assessment.** Twelve small points are logged.
+- **Biology sample reads:** 9 serious faults in 10 days (0.9 a day), no wrong keys. All are repaired: days 3, 11, 12, 31, 56, 57, 80, 94, 105 and 120. A new reader checked the questions around the changed pages.
+- Soft, Biology: practice close to the exit on days 31, 94 and 105; two points on day 42; days 133 and 145; page length on days 80 and 105; day 158's briefings have no slack; s01-E4 is tight. Day 156's marking note gives error J no repair and error H no letter.
+- **ELA 7 4.3 (days 96 to 99) passed.** Ten serious faults in 4 days, all fixed. Two were made by a Codex fix; none was named by Codex's last check and left. Its sensitivity fixes are being put in.
+- **ELA 7, owed to 4.4 and 4.5:** both openers still carry the old content note; days 104, 106 and 108 need a reading script, frames and an access sheet; the water clock contrast should say law courts. Day 100 returns X99, and its retry on Ames 9 reuses a passage day 96's model now discusses. E101, X101 and the day 107 samples all favor a drawing.
+- **ELA 7 unit 4 key read adds:** s04-X96, X99, P96-1, P97-2, P98-2.
+- **Civics 7.4 (days 108 to 111) passed.** Nine serious faults in 4 days, all fixed. One was made by a Codex fix. Every sheet now prints Washington and Olympia, and key-offices.md scores any state. Its sensitivity fixes are being put in.
+- **Civics, owed to 7.5 on:** day 112 returns X111, repairs the grid and receives the map (now Olympia or local, by job); days 117 and 119 return the shoreline drafts; day 119 gives error R the Institutions route.
+- **Civics unit 7 key read adds:** s07-P108-3, P108-5, X108, P109-4, P109-5, P109-6, X109, P110-4, P110-5, P111-2, P111-4, P111-5, P111-6.
+- **Civics citations:** replace the 2004 constitution PDF with the Secretary of State's 2026 edition (U7-95) in U7-1, U7-101, U7-104, the 7.1 opener and s07.md line 196. For ratification history cite leg.wa.gov's constitution page.
+- **Tally adds:** Biology sample 9 in 10 days. ELA 7 4.3: 10 in 4 days. Civics 7.4: 9 in 4 days.
