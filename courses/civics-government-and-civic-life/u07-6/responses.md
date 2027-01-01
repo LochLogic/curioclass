@@ -35,7 +35,7 @@ Explain origin differences. Tribal phrase → action ______________________
 
 <h2 style="break-before:page;margin-top:0">7 to 7c • Our state</h2>
 
-|7 Record|Branch|Leads to the next by|
+|7 Record|Branch|What it leads to|
 |---|---|---|
 |___|___|___|
 |___|___|___|

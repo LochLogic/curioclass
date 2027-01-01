@@ -13,7 +13,7 @@ Complete before scheduling. Keep the Washington set as the example and dated bac
 
 State ___ Version/date ___
 
-Replace Washington in P, Q, R, T and the spoken reading. In R put the actual state name in the heading. In Massachusetts use a single state record and cross-reference the two columns.
+Replace Washington in P, Q, R, T and the spoken reading. In R put only the class state’s name in the heading. Questions 7 to 7c ask about that state alone.
 
 For each line record official issuer, title, date, URL, locator, audience, purpose, print terms and date checked on a separate source log. Verify current numbering and amendments. Use fresh selections and short attributed summaries. Print the source and date on each replacement. Keep the original audience and purpose labels where applicable.
 
@@ -21,13 +21,13 @@ P. Constitution ___ article/section ___ legislative grant ___
 
 Q. Rights article/section ___ protection ___ education article/section ___ duty and limits ___
 
-R. Massachusetts and ___ . Keep the invented city separate. Check the example against the state’s executive and judiciary guides.
+R. Our state ___ . Keep the invented city separate. Check the example against the state’s executive and judiciary guides.
 
 T. Revenue document ___ year/page ___ tax ___ account ___
 
 T. Separate appropriation ___ year/section ___ account ___ service ___
 
-Responses. 6 fourth row ___ 6b third entry ___ 7 second state ___ 9 third link ___
+Responses. 6 fourth row ___ 6b third entry ___ 9 third link ___
 
 ## Matching key • keep apart
 

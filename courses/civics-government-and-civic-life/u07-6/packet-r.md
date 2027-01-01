@@ -9,7 +9,7 @@ credit: ours
 
 Curio Class 1/1/27 • Students comparing procedures • Illustrations
 
-MA/WA. State records
+Our state: Washington. State records
 
 A. Residents sue in state court over the payment.
 
