@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:chemistry:8,docs/courses/chemistry/s08.md,81c0857d43b4768a,2027-01-02,docs/reviews/chemistry/stamp-read-u8-plan-delta.md,Claude contributor read,pass,delta,,"ss:chemistry=docs/courses/chemistry/scope-and-sequence.md@1896faaf9f0de106; data/plans/chemistry/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@067f6c958d565d72",,
