@@ -203,7 +203,7 @@ Needed for has it: a claim that says how far, with two facts as evidence.
 
 Needed for has it: two facts, each with a reason that links it to the claim. Two facts from one bullet count.
 
-**Lake villages, 3.** The duke took part of every catch and could close the lake. This is strong because it shows a power the villages could not refuse. It is limited because he closed the lake only once in forty years.
+**Lake villages, 3.** The duke took part of every catch and could close the lake. This is strong because it shows a power the villages could not refuse. It is limited because he closed the lake only once.
 
 Needed for has it: an opposing case from the duke’s share of the catch or his closing of the lake, with a strength and a limit.
 

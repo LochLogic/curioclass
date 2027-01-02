@@ -83,3 +83,15 @@ Yes, all five. A asks who ends up in control. I asks for a cause about power and
 - Most weak samples are the same line, "It proves the whole claim." It fits few of these questions and would not help a scorer.
 - sC-P160b recalls astronomy but carries a source-evaluation code and skill.
 - The repairs key says the speech "was given to win praise". The sheet says only that it praises the hall. "New hall" may also puzzle students, since the question is about repairs.
+
+## Second solve, 2027-01-01
+
+Result: sC-P159i, sC-P159j, sC-P160b, sC-P160e and sC-P160h were solved again by a fresh reader, and the answers were saved before the key was opened. All five match the key and earn full credit. 0 bad.
+
+- sC-P159i: **soft**. The key says the duke closed the lake "only once in forty years". The sheet gives forty years for the elected headwoman, not for the duke's record. Say "only once". Another true limit, such as the elected headwoman settling disputes, should also earn credit.
+- sC-P159j: **pass**. The missing villagers' view must now be named as the gap. The line printed in the case still makes it easy to find, as noted above.
+- sC-P160b: **pass**. The question now asks what moves around what, and the key scores that.
+- sC-P160e: **pass**. Both choices are now asked for and scored.
+- sC-P160h: **pass**. The comparison is now asked for and scored. Any fair pair of records works.
+
+Small, for all five: the weak sample is still a stock line. "It proves the whole claim" does not fit sC-P160e or sC-P160h, which ask for a choice and a new question.
