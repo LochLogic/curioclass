@@ -14,3 +14,10 @@ Claim and supporting detail __________________
 Alternative __________________
 
 Limit __________________
+
+## Made-up pottery records
+
+1. Foreman’s log. We opened a second kiln. Firing goes faster.
+2. Packer’s list. Orders are still waiting.
+3. Potter’s letter. Many pots come out broken.
+4. Later account. New molds made firing faster.

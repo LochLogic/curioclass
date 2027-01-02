@@ -16,7 +16,7 @@ Use a retained teaching source from your chosen unit. If yours is unavailable, r
 5. Did institutional rules widen opportunities to learn?
 6. How much leverage did scarce labor give survivors of plague?
 7. Was Luther chiefly challenging a teaching or how it was communicated?
-8. How far could official complaints challenge forced enslavement?
+8. How far could official complaints challenge enslavement?
 9. How far could official travel reveal conditions in East Asia?
 10. Could equal laws protect people with little wealth under Catherine?
 

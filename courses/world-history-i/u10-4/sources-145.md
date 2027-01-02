@@ -7,20 +7,12 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 ---
 # Offices and authority
 
-Fill before unfolding. Branch ___ Job ___ Check ___
+**1.** Articles of Confederation VIII and XIII. State legislatures levied taxes for common costs. Changes needed Congress and every state legislature.
 
-Branch ___ Job ___ Check ___
+**2.** U.S. Constitution I to III and V. Congress makes laws and can collect taxes. The President executes laws. Federal courts decide cases. The Senate must agree to Supreme Court appointments. Two thirds of each chamber can override a veto. Amendments generally need three fourths of states.
 
-Branch ___ Job ___ Check ___
+**3.** Amendments I and X. Congress faces limits on restricting speech and the press. Powers neither given to the nation nor denied to states stay with states or people.
 
-Articles of Confederation VIII and XIII. State legislatures levied taxes for common costs. Changes needed Congress and every state legislature.
+**4.** Constitution I, National Archives, Library of Congress. State rules affected who could vote for the House. Some women could vote in early New Jersey. Part of the enslaved population counted toward a state’s House seats without gaining the vote. The count left out some Native people.
 
-U.S. Constitution I to III and V. Congress makes laws and can collect taxes. The President executes laws. Federal courts decide cases. The Senate must agree to Supreme Court appointments. Two thirds of each chamber can override a veto. Constitutional amendments generally need approval by three fourths of states after proposal.
-
-Amendments I and X. Congress faces limits on restricting speech and the press. Powers neither delegated nationally nor denied to states remain with states or people.
-
-National Archives and Library of Congress. State rules affected House voting. Some women could vote in early New Jersey. Including part of the enslaved population increased slaveholding states’ representation without enfranchising enslaved people. The original tax category left some Native people outside the count. Congress has separate commerce powers concerning states and tribal nations.
-
-The Mohegan Tribe and Mashpee Wampanoag Tribe have distinct political histories. Federal counts cannot decide their membership.
-
-Power ___ Approval ___ Participation ___
+**5.** The Mohegan Tribe and Mashpee Wampanoag Tribe are separate nations today. Samson Occom, a Mohegan minister, opposed ministers who enslaved people. The Mashpee Wampanoag Tribe protested guardians imposed by a colony in 1746. In 1760 it sent delegates to the king.
