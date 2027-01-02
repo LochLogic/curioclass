@@ -18,13 +18,13 @@ D. Consult final tally.
 
 E. One origin.
 
-F. Negotiations intervened.
+F. Not shown. Look for events between.
 
 G. Service with exclusion.
 
 H. Fever after truce.
 
-I. Others still meet.
+I. No. It kept one country out.
 
 J. Missing towns weaken claim.
 
@@ -36,7 +36,7 @@ M. Both enable delivery.
 
 N. Civilian workforce.
 
-O. Council acts for access.
+O. The council ended it to protect fishing.
 
 P. Earlier use documented.
 
@@ -50,12 +50,12 @@ T. Crew did the digging.
 
 U. Security order only.
 
-V. Bases constrained.
+V. No. Bases constrained.
 
 W. Local action added.
 
-X. Permission and labor.
+X. Permission and labor, for example.
 
 Y. Anger inferred.
 
-First trials. Only delegate votes count. Renewal pressures budget decisions. Seek an independent original. The convoy came before the troops. Extra, never required: neither date shows combat. Give feedback after the attempt. Compare the new reasoning with the original without erasing it.
+First trials. Only delegate votes count. Renewal pressures budget decisions. Seek an independent original. No, the diary shows only that the convoy came before the troops. Give feedback after the attempt. Compare the new reasoning with the original without erasing it.

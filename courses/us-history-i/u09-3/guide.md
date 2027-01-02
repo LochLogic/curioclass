@@ -10,7 +10,7 @@ audience: teacher
 
 Use each note only on its day.
 
-**148.** Zimmermann’s message proposed an alliance. Mexico had not accepted one. Congress declared war on April 6, 1917. Lusitania sank in 1915, about two years earlier.
+**148.** Zimmermann’s message proposed an alliance. Mexico had not accepted one, and its government later rejected the offer. Congress declared war on April 6, 1917. Lusitania sank in 1915, about two years earlier.
 
 **149.** Tons of food in one year and soldiers over the whole war measure different things. Do not turn them into a ratio. The 1917 act covered obstructing recruiting. The Sedition amendments came in May 1918, after the August 1917 leaflets. Schenck was decided in March 1919. Keep the Allied share of the food and the lookout story for the exit.
 
@@ -30,5 +30,5 @@ Reading a draft means three jobs. Read for the claim and reply in each section. 
 
 - Draft one. Read ten a night on days 147, 148 and 149. That is thirty minutes a night beside the ten for exit tickets.
 - Draft two. Read only the colored changes and the two replies. Read ten on each of three evenings or weekend days before day 153.
-- Final report. Read and score it once, after day 155, at five minutes each. Read for about three and a half minutes and fill the grid in the rest. Judge the revision row from the colored changes only. Read ten on each of three evenings or weekend days. Return report and grid on day 159.
+- Final report. Read and score each one once, at five minutes, 150 minutes in all. Read for about three and a half minutes and fill the grid in the rest. Judge the revision row from the colored changes only. The readings are spread from the evening of day 155 to the evening before day 159, as the marking table in Year-end key lays out. Return report and grid on day 159.
 - Day 153 exit ticket. Write one cue on any miss that same evening. Return the ticket on day 155.

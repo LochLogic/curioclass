@@ -9,7 +9,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 Day 154 is the end-of-unit assessment on records students have not seen. Day 155 opens with an independent closing claim, returns the work and mends one weak link. Unit 9 ends there. The year-end check begins on day 156 and draws on units 1 to 8.
 
-**Content notes.** The records mention war deaths, an illness that killed many people and a law that punished dissent. Warn before students turn the page. The ship fire, the people in that story and the findings about it are invented. Say so aloud. Let anyone pause, write privately or take a second sitting.
+**Content notes.** The records mention lands taken or ruled without people’s consent, segregation, war deaths, an illness that killed many people and a law that punished dissent. Warn before students turn the page. The ship fire, the people in that story and the findings about it are invented. Say so aloud. Never ask a student to speak for a people. Let anyone pause, write privately or take a second sitting.
 
 **Papers, what each is for and who keeps it.**
 

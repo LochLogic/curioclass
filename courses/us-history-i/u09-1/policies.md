@@ -13,7 +13,7 @@ Summaries from National Archives, Office of the Historian and Library of Congres
 2. US occupation preceded Cuban independence in 1902. To end it, Cuba had to accept Platt conditions allowing US intervention and naval bases. A protectorate has local government subject to outside limits. Another US occupation lasted from 1906 to 1909.
 3. A canal could shorten voyages between oceans. The US backed Panama’s separation from Colombia and controlled a zone across Panama. The 1904 to 1914 project relied on Black West Indian workers. A separate payroll gave them less pay and worse housing. From 1912 US officials forced thousands of residents out (Marixa Lasso).
 4. Taft favored investment abroad. In Nicaragua lenders sought a say in revenue collection. US forces also intervened there.
-5. During the Mexican Revolution, rival leaders including Huerta, Carranza and Villa fought for power. The US opposed Huerta and in 1914 invaded and occupied Veracruz. A newspaper reported 150 Mexicans killed. In 1916 US forces pursued Villa after a raid. Carranza wanted his rival Villa captured but publicly objected to foreign involvement.
+5. During the Mexican Revolution, rival leaders including Huerta, Carranza and Villa fought for power. The US opposed Huerta and in 1914 invaded and occupied Veracruz. A newspaper reported 150 Mexicans killed. US forces left in November. In 1916 US forces pursued Villa after a raid and left in February 1917. Carranza wanted his rival Villa captured but publicly objected to foreign involvement.
 
     Caribbean region, north up
     Mexico       Cuba      Dominican Republic
@@ -21,7 +21,7 @@ Summaries from National Archives, Office of the Historian and Library of Congres
                      Panama
                          Colombia
 
-Schematic from World Bank locations. Mark the canal region. For each policy name an affected group and a decision it faced.
+Schematic from World Bank locations. For each policy name an affected group and a decision it faced.
 
 | Policy | Group | Decision |
 |---|---|---|
@@ -31,7 +31,7 @@ Schematic from World Bank locations. Mark the canal region. For each policy name
 | Dollar Diplomacy | __________ | __________________ |
 | Mexico | __________ | __________________ |
 
-Explain a Mexican leader’s own aim with a detail.
+One Mexican leader’s aim.
 
 ________________________________________________
 

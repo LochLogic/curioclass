@@ -9,13 +9,13 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 Invented retries. Read only your letter. Explain the contrast, solve the new case and check it against the line your teacher shows. Then mend your own answer.
 
-F Separate loss from entry. A ship is lost in May, talks fail in June and war is declared in July. What came between loss and war?
+F Separate loss from entry. A ship is lost in May and war is declared in July. Did the loss alone bring war? What would you look for?
 
 G A uniform cannot show access. A pilot with medals cannot enter the officers’ club. What changed, and what did not?
 
 H Keep two timelines. A truce comes in March. A clinic reports fever in April. Did the truce end the illness?
 
-I Votes bind their own side. One country rejects a pact and the others still meet. Who is bound?
+I Votes bind their own side. One country rejects a pact and the others still meet. Did the vote end the pact? Say why.
 
 L Conditions matter. One member would accept a changed plan. Another refuses every version. Who could bargain?
 
@@ -31,6 +31,6 @@ S Count consent. Eight of fifteen approve under a two-thirds rule. Does it pass?
 
 My corrected link _____________________________________
 
-Independent trial. A diary puts troop arrival after a supply convoy. Which events can you date relative to each other?
+Independent trial. A diary puts troop arrival after a supply convoy. Does it show when fighting began? What does it show?
 
 _______________________________________________________

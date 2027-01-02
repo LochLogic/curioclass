@@ -11,7 +11,7 @@ Summaries except caption. Fire and findings invented for practice.
 
 **A-a** US Treasury, August 1, 1868. Canceled Alaska payment.
 
-**A-b** Liliʻuokalani to House, December 19, 1898. She contests US ownership without due process or fair compensation.
+**A-b** Queen Liliʻuokalani, December 19, 1898. She contests US taking Crown lands without due process or compensation.
 
 **A-c** US-Spain treaty, December 1898. North up. R Spain relinquishes its claim. C Spain transfers its claim to US.
 

@@ -13,7 +13,7 @@ A Signers speak for themselves. Three captains sign for a fleet. What do the cre
 
 B Leaving differs from transferring. An army leaves a fort. A deed gives a harbor to another owner. Which place changed hands?
 
-O Restore local aims. To keep its fishing rights, a council rejects a foreign plan. Who acted, and why?
+O Restore local aims. A headline says a foreign envoy ended a pier plan. Minutes show the town council voted no to protect its fishing. Correct the headline.
 
 P Look before building. An earlier plan marks a school beside a proposed canal cut. Was the land empty?
 
@@ -21,9 +21,9 @@ T Credits hide work. A plaque names a governor. Crew logs record digging. Who bu
 
 U Admission needs evidence. An order sends guards to a pier. Does it make the port a state?
 
-V Trace retained powers. A new government needs another country’s approval for bases. What can it not decide alone?
+V Trace retained powers. A new government runs its courts and taxes. Another country must approve its bases. Is it fully independent? Say why.
 
-X Test what else mattered. A bridge has a design but no land and no crew. What else does it need?
+X Test what else mattered. A bridge has a finished design. Work has not begun. Name two things besides design it may need.
 
 My corrected link _____________________________________
 
