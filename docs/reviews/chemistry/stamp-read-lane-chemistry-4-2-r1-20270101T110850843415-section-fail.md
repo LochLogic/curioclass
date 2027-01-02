@@ -85,11 +85,11 @@ I read the complete section plan, all five pieces, the unit plan, the relevant c
 
 **Data fixes for the lead:**
 
-- `items.csv`, `s04-X47`, restore 2H₂ + O₂ → 2H₂O, with 2, 32 and 18 g/mol. Key the ordered ratio 4 g to 32 g to 36 g or an equivalent ratio, with the coefficient explanation. Update `answer`, `steps` and `samples` together.
-- `items.csv`, `s04-X48`, restore C + O₂ → CO₂, with 12, 32 and 44 g/mol and the 9 g, 24 g, 33 g report. Key one C and two O atoms on each side, 0.75 mol in each position and the supporting mass equality. Update `answer`, `steps` and `samples` together.
-- `wrongs.csv:453`, `s04-X48`, change “all four coefficients” to “all three coefficients” and retain J. The existing X47 J example still fits the restored coefficient pattern.
-- `ledger.csv:1792,1794`, reconcile the written cases with the reserved cases at 686 and 689 through the ledger script. Remove the conflicting exit-only designations. Recheck the day-use designations for `sources.csv` C4S10 and C4S11 after restoring the cases.
-- `items.csv:420`, `s04-P45-3`, add the four labeled groups to the stem, answer, required evidence and meeting sample.
+- `items.csv`, `s04-X47` — restore 2H₂ + O₂ → 2H₂O, with 2, 32 and 18 g/mol. Key the ordered ratio 4 g to 32 g to 36 g or an equivalent ratio, with the coefficient explanation. Update `answer`, `steps` and `samples` together.
+- `items.csv`, `s04-X48` — restore C + O₂ → CO₂, with 12, 32 and 44 g/mol and the 9 g, 24 g, 33 g report. Key one C and two O atoms on each side, 0.75 mol in each position and the supporting mass equality. Update `answer`, `steps` and `samples` together.
+- `wrongs.csv:453`, `s04-X48` — change “all four coefficients” to “all three coefficients” and retain J. The existing X47 J example still fits the restored coefficient pattern.
+- `ledger.csv:1792,1794` — reconcile the written cases with the reserved cases at 686 and 689 through the ledger script. Remove the conflicting exit-only designations. Recheck the day-use designations for `sources.csv` C4S10 and C4S11 after restoring the cases.
+- `items.csv:420`, `s04-P45-3` — add the four labeled groups to the stem, answer, required evidence and meeting sample.
 
 **For the layer above:** `s04.md:40,187` and `handbacks.csv:95,97,105-106` leave no five-minute dispensable activity on day 45 under the current allocation. The two notation passes take 20 minutes, E44 takes ten guided minutes outside them, independent work takes ten and the exit takes ten. If those allocations must all remain, specify a full-period exception for day 45 or authorize a revised allocation that preserves the readiness and return commitments.
 

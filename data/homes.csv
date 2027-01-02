@@ -36,6 +36,9 @@ docs/COURSE-RUN.pdf,generated-committed,docs/COURSE-RUN.md,,print copy of COURSE
 data/plans/course-list.csv,source,lead,rows.py check,which courses exist
 data/plans/retired-courses.csv,source,lead,retired.py check,course ids never used again and the branch that keeps their work
 data/plans/later.csv,source,lead,rows.py check,parked work; the Desk Dashboard reads it
+data/plans/progress-log.csv,source,scripts/progress.py record,progress.py check,"every change of the headline lesson count: before, after and why; HANDOFF, ROADMAP and the Dashboard read it"
+data/plans/efforts.csv,source,lead,,"the scorecard's target, cost and next step per effort; scripts/progress.py counts the stages"
+data/plans/push-log.csv,source,lead,,"one row per Codex push: lessons written, published, faults a lesson, share of the pool spent on checks"
 data/plans/flow-status.csv,source,lead,index.py --status,"only what no file can show; the done rows stay: plan_flow reads them as done to the stage 4 bar, which the plan file alone does not show"
 data/plans/debt.csv,source,gate.py --course <course> --record,rows.py check,known failing lines per course at each grade close (4.L)
 data/plans/pass-marks.csv,source,scripts/pass_marks.py add,rows.py check,reader pass marks per course at each grade close (review change 3)

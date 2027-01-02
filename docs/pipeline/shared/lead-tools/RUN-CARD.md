@@ -5,13 +5,13 @@ commands. Work from `S:\CurioClass\_work\claude`, the one signing worktree. Set 
 
 ## Start
 
-1. Check that the pool is really back: `python -X utf8 /s/CurioClass/_scratch/push-status.py` (its number can be stale until
+1. Have Lemay's word for this run (docs/COURSE-RUN.md). Then choose one change that lowers serious faults at the final read.
+2. Check that the pool is really back: `python -X utf8 /s/CurioClass/_scratch/push-status.py` (its number can be stale until
    one job has run). Never start lanes on a guess.
-2. Start the lanes in the background: `bash /s/CurioClass/_scratch/lane-restart.sh <lane> <lane> ...`. It clears each STOP
+3. Start the lanes in the background: `bash /s/CurioClass/_scratch/lane-restart.sh <lane> <lane> ...`. It clears each STOP
    file, merges `lead/lane-batches` into the lane and starts its task `CurioSD-<lane>`.
-3. Core lanes with work: `math-6 math-7 ela biology chemistry social-studies` (World History I)
+4. Core lanes with work: `math-7 ela chemistry social-studies` (World History I)
    `civics us-history-i world-history-ii world-geography-ii`.
-4. After math-7 restarts, in `_work/lanes/sd-math-7`: `python -X utf8 scripts/codex_lane.py done math math-grade-7:023b:gate`.
 5. Core lanes behind a shut gate: `math-8 algebra-i geometry math` (Algebra II) `physics science` (Earth and Space Science)
    `ela-8 ela-9 ela-10`. Open one only when `scripts/ledger.py gate` passes. Never waive a gate.
 6. Watch the processor, the S: drive and memory for the first half hour; ten lanes was the usual load.

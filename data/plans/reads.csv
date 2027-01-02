@@ -1965,7 +1965,14 @@ chemistry,3,key,2027-01-01,fail,yes,docs/reviews/chemistry/answer-key-chemistry-
 chemistry,3,key,2027-01-01,fail,partial,docs/reviews/chemistry/key-read-u3-20270101-a.md,chemistry-u03-20270101-1,"The scoring note for day 40 task s03-T2a requires scattering, which its question does not ask for, so a right answer is marked incomplete.; not settled: s03-X34; answer seen before reveal: s03-R1, s03-R2"
 chemistry,3,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-u3-20270101-b.md,chemistry-u03-20270101-2,"The printed coast sheet (u03-3/coast.md) lacks the sentence Show how water faces each ion, which the s03-T1a scoring note requires."
 chemistry,3,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-settle-u3-20270101-a.md,chemistry-u03-20270101-2,
+chemistry,4,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-u4-20270101-b.md,chemistry-u04-20270101-1,
+chemistry,4,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-read-u4-20270101-a.md,chemistry-u04-20270101-2,
+chemistry,C,key,2027-01-01,fail,yes,docs/reviews/chemistry/key-read-uC-20270101-a.md,chemistry-uc-20270101-1,not settled: c1-E54a
+chemistry,C,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-uC-20270101-b.md,chemistry-uc-20270101-2,
+chemistry,C,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-read-uC-20270101-c.md,chemistry-uc-20270101-3,
 us-history-i,6,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-u6-20270101-a.md,us-history-i-u06-20270101-1,
+world-history-i,9,key,2027-01-01,incomplete,yes,docs/reviews/world-history-i/key-read-u9-20270101-b.md,world-history-i-u09-20270101-2,
+world-history-i,9,key,2027-01-01,pass,yes,docs/reviews/world-history-i/key-read-u9-20270101-a.md,world-history-i-u09-20270101-1,
 civics-government-and-civic-life,6,key,2027-01-01,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-u6-20270101-a.md,civics-government-and-civic-life-u06-20270101-1,
 civics-government-and-civic-life,C,key,2027-01-01,fail,yes,docs/reviews/civics-government-and-civic-life/key-read-uC-20270101-a.md,civics-government-and-civic-life-uc-20270101-1,"not settled: sC-E96-3, sC-X98"
 civics-government-and-civic-life,C,key,2027-01-01,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-uC-20270101-b.md,civics-government-and-civic-life-uc-20270101-2,
@@ -2001,7 +2008,10 @@ world-geography-and-ancient-civilizations-ii,8,key,2027-01-01,fail,yes,docs/revi
 world-geography-and-ancient-civilizations-ii,8,key,2027-01-01,incomplete,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-c.md,world-geography-and-ancient-civilizations-ii-u08-20270101-2,
 world-geography-and-ancient-civilizations-ii,8,key,2027-01-01,incomplete,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-b.md,world-geography-and-ancient-civilizations-ii-u08-20270101-3,
 world-geography-and-ancient-civilizations-ii,8,key,2027-01-01,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-ii/key-read-u8-20270101-d.md,world-geography-and-ancient-civilizations-ii-u08-20270101-4,
-chemistry,4,key,2027-01-01,incomplete,yes,docs/reviews/chemistry/key-read-u4-20270101-b.md,chemistry-u04-20270101-1,
-chemistry,4,key,2027-01-01,pass,yes,docs/reviews/chemistry/key-read-u4-20270101-a.md,chemistry-u04-20270101-2,
 math-grade-7,C,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-7/key-read-uC-20270101-b.md,math-grade-7-uc-20270101-2,
 math-grade-7,C,key,2027-01-01,pass,yes,docs/reviews/math-grade-7/key-read-uC-20270101-a.md,math-grade-7-uc-20270101-1,
+library-and-research-skills-grade-5,C,key,2027-01-01,fail,yes,docs/reviews/library-and-research-skills-grade-5/key-read-uC-20270101-a.md,library-and-research-skills-grade-5-uc-20270101-1,"not settled: c14-X5b, c14-X9"
+library-and-research-skills-grade-5,C,key,2027-01-01,pass,yes,docs/reviews/library-and-research-skills-grade-5/key-read-uC-20270101-b.md,library-and-research-skills-grade-5-uc-20270101-2,
+english-language-arts-grade-7,4,key,2027-01-01,fail,yes,docs/reviews/english-language-arts-grade-7/key-read-u4-20270101-a.md,english-language-arts-grade-7-u04-20270101-1,not settled: s04-X96
+english-language-arts-grade-7,4,key,2027-01-01,fail,yes,docs/reviews/english-language-arts-grade-7/key-read-u4-20270101-b.md,english-language-arts-grade-7-u04-20270101-2,not settled: s04-A13
+english-language-arts-grade-7,4,key,2027-01-01,pass,yes,docs/reviews/english-language-arts-grade-7/key-read-u4-20270101-c.md,english-language-arts-grade-7-u04-20270101-3,

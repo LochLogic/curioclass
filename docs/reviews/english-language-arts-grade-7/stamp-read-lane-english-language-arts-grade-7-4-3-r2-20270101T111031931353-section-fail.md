@@ -1,0 +1,42 @@
+STATUS: FAIL
+Line: section english-language-arts-grade-7 4.3
+
+I read the complete section plan, all ten pieces, the unit plan, the relevant course rules, source texts and ledger rows. The progression from evaluating arguments to planning one is coherent, and the five assessment components have identifiable preparation. The shortened writing route and the timing of the checks before partner work need correction before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u04-3.md:102–104, 183 | FIRM | timing | The day 96 short route cannot guarantee the assigned sitting for a slower writer needing the listening retry. The binding 21 composing minutes lose 5 to repair, 2 to retry and 1 to guide inspection, leaving 13. At the unit's slower planning rate of 12 words per minute (`s04.md:298`), that yields 156 words before rereading, against the minimum 180. Even 180 words require 15 minutes. Offering dictation does not establish how one adult serves multiple writers simultaneously. | Protect at least 15 actual composing minutes plus source consultation and inspection. Reconcile the seven-minute listening route with the binding short budget through the lead. Give the resulting allocation explicitly in the plan, classroom and home paths. Preserve the 180-word minimum and the retry. |
+| u04-3.md:100, 123, 144, 167 | FIRM | engine | All four Together blocks release students to substantial paired work before the first individual check. Day 96 gives six 45-second turns, day 97 two two-minute turns, day 98 two one-minute turns, and day 99 two two-minute verification turns before `Show:`. `ENGINES.md:53` requires the check before release to pairs or solo work. The later scans have genuine teacher moves, but their placement misses I2. | Check an individual starting judgment before the exchange. Use a prepared citation and tentative interpretation on 96, an unsupported inference on 97, an ending choice with its reason on 98 and the hypothetical signal on 99. Move the existing scan and redirect ahead of the paired turns, retaining the later discussion record and reconsideration. Mirror the order on all four days. |
+| u04-3.md:60, 71, 168 | FIRM | handoff | The section identifies error K, but its day 99 repair offers only link and ending routes. `errors.csv:104` expressly assigns day 99 the replacement of mockery with a specific concern. Day 98 promises a tone cue, and neither day 99 practice item gives the corresponding student a tone task. | Include K as a selectable alternative within the same five-minute repair. Have the writer replace a dismissive sentence about Moss's proposal with a precise concern about name recognition, then retry on Pike's outreach proposal if necessary. Keep one assignment per writer. |
+| u04-3.md:84, 122, 143 | SOFT | content | The unit specifies inference, verification and application for each weekly word note (`s04.md:268`). The section directs students to check a weekly word and later locate the list, leaving the distribution of the eight complete notes unclear. | Assign four named words to each of days 97 and 98. Specify the clue, checked meaning and brief contextual use for each, using the existing Word notes sheet. |
+| u04-3.md:123–125, 144–146 | SOFT | timing | Both fourteen-minute model-study allocations contain eight Together minutes, one individual minute and five paired minutes. The ninth minute is described as independent work while the unit calls day 97's fourteen minutes paired marking. | Describe day 97's ninth minute as an individual mark within the guided comparison, or give it its own explicit allocation and identify which paired minute it replaces. |
+
+Counts: 3 FIRM, 2 SOFT
+
+Data fixes for the lead:
+
+- `handbacks.csv:189`, from day 98 to 99, priority from E98. Change `error` from `J L` to `J K L`. Add the specific-concern route to `note`, retaining five minutes.
+- `items.csv:613–614`, `s04-P99-4` and `s04-P99-5`. Add the tone option, corresponding look-for and sample responses to the existing alternatives. Retain the existing IDs.
+- `wrongs.csv`, add a row for `s04-X98` with `shown` = `Only fools would choose elections.`, `error` = `K`, `note` = `Derision replaces a precise account of the competing position.` Leave compute and value empty.
+
+For the layer above:
+
+- `days.csv:97`, `scope-and-sequence.md:72`, `s04.md:293` and `handbacks.csv:183` jointly require the short sitting and the competing listening repair. The 40-minute schedule has no unallocated minutes. Resolve the short-path collision explicitly. A writer receiving the full repair needs at least 23 minutes for repair, retry, 180 words at 12 words per minute and inspection, even before rereading. Preserve the existing assessment demand.
+- `DEFAULTS.md:13` prohibits invented exit cards, while `s04.md:244,257–260` expressly supplies four original cards. E98 is entirely card-based and has `needs_text=no`. Clarify the course rule to permit the unit's reserved original argument-writing stimuli, or commission replacement evidence at the unit layer. The section follows the unit's actual assignments here.
+
+For the layers below:
+
+- Apply the three section findings to the corresponding day pages. The days report lists additional faults separately.
+
+Checked / not checked:
+
+- Read `lessons.txt` first, then the named section, pieces, unit, course rules, engine requirements, relevant CSV records and supporting texts. Checked the five day 107 locators against `s04-A4` through `s04-A8`.
+- Both verbose day-shape reports returned no finding for section 4.3 or days 96–99. The frame check returned zero failures. Other reported engine findings concern different sections.
+- The normal lesson check stopped because the sandbox provided no writable temporary directory. The print-disabled run reported zero failures on all four days. Direct read-only piece checks and additional piece gates returned no failures for all ten pieces. The repository-wide rerun had not finished at the time of reporting.
+- Verified the citizenship and appointment distinctions against [Aristotle, The Athenian Constitution, sections 42–43](https://classics.mit.edu/Aristotle/athenian_const.2.2.html), and political participation and the possibility of being shouted down against [Blackwell, Athenian Democracy, an Overview](https://generales.uprrp.edu/humanidades/wp-content/uploads/sites/5/2018/09/AthenianDemocracy.ABriefOverview.pdf).
+- The cited 1881 Jowett scans on [page 117](https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_7914460_001/pages/ldpd_7914460_001_000001141.html), [page 118](https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_7914460_001/pages/ldpd_7914460_001_000001142.html) and [page 120](https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_7914460_001/pages/ldpd_7914460_001_000001144.html) need a browser check. A [Jowett second-edition selection](https://pohlmanpavilion.weebly.com/uploads/2/1/2/6/21268594/considering_the_evidence_political_authority_in_classical_civilizations.pdf#page=2) corroborates the relevant democracy and private-dispute wording. Exact correspondence to the 1881 printing remains unchecked.
+- Timing judgments use the supplied planning rates. No classroom trial, rendered-page inspection or actual recording review was performed. The anticipated errors are marked from memory in the plan. No finding depends on remembered outside facts.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:english-language-arts-grade-7:4.3": {"courses/english-language-arts-grade-7/u04-3/e96.md": "5eaeb603654931a8", "courses/english-language-arts-grade-7/u04-3/e97.md": "1c454c68e581f450", "courses/english-language-arts-grade-7/u04-3/e98.md": "2a60610a5c76d3d7", "courses/english-language-arts-grade-7/u04-3/e99.md": "c5b1c60fe0f9e635", "courses/english-language-arts-grade-7/u04-3/guide.md": "75e9c72a125d97f2", "courses/english-language-arts-grade-7/u04-3/map.md": "e57161062021442a", "courses/english-language-arts-grade-7/u04-3/models.md": "b4885bcbace29fb4", "courses/english-language-arts-grade-7/u04-3/opener.md": "2c522a29ef7cd3c1", "courses/english-language-arts-grade-7/u04-3/sources.md": "e49695036f2e872c", "courses/english-language-arts-grade-7/u04-3/writing.md": "8e05c585b8c6fee7", "docs/courses/english-language-arts-grade-7/u04-3.md": "a5307d8d7471cba7"}} -->

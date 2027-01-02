@@ -116,6 +116,7 @@ def course_gates(c):
 
 def shared():
     return [('frame', ['scripts/frame.py', 'check']), ('index-reports', ['scripts/index.py', '--reports']),
+            ('progress', ['scripts/progress.py', 'check']),               # pages, record and files give one count
             ('rows-check', ['scripts/rows.py', 'check']), ('skel-guard', ['scripts/skel_strip.py', '--guard']),
             ('ids-check', ['scripts/ids.py', 'check']),
             ('retired-check', ['scripts/retired.py', 'check']),          # a retired course id is never used again
