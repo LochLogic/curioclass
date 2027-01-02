@@ -1,0 +1,57 @@
+STATUS: FAIL  
+Line: days civics-government-and-civic-life 100-102
+
+I read all three day files in order, including the home versions, against the section and unit plans, their item and source rows, and the neighboring handoffs. The full and short schedules preserve the independent-work floor. All three exit tickets ask for fresh applications. The days need two additional corrections involving missing practice records and an incorrect source direction. The three faults originating in the section report are counted there only.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d100.md:35,47,53` | FIRM | lost | LESSON-DAY.md:54-57 and 291-294 require a keyed data row for every question students answer. The fresh traffic-officer sort, the two Together cards with their shared-result explanation and the Dispatch retry have no corresponding item rows. `s07-P100-2` asks only about Fleet. `s07-P100-3` covers the separate Repair cards. Consequently the generated key cannot supply the expected answers for these assigned responses. | Add three practice rows for the opening sort, the two Together cards and the Dispatch retry. Reference them at the respective steps and include the answers specified below. Leave the existing practice and exit ids intact. |
+| `d100.md:77-83`, `d101.md:75,81` | SOFT | handoff | The home version of day 101 asks for yesterday's grid. Day 100 names the sheet and notebook but never explicitly tells the parent to have the learner construct and save that grid. The blank headings on the sheet provide a fallback. | In day 100's home Together block, have the learner enter the actors and duties in the notebook grid and save it for tomorrow. |
+| `d101.md:63` | FIRM | content | The Partners direction says to check the two dates against the adoption account. `work-101.md:20` gives Washington's 1889 ratification and is replaced for another class state. It cannot establish Washington's 1911 proposal or November 1912 approval. The required evidence for `s07-P101-6` is in the fixed History paragraph at line 16. This contradicts `u07-1.md:102` and the localization instructions in `opener.md:22`. | Replace the final sentence with “Spend three minutes checking the proposal and approval dates against Washington's amendment history. Explain which event established the voter powers.” Keep `s07-P101-6` and its key. |
+| `d101.md:39,55`, `d102.md:25,55` | SOFT | handoff | Day 102 sends the repair group back to the borrowing passage that students marked and explained on day 101. An annotated copy may already show the very bank link they are supposed to restore. The five-minute repair slot exists, and the independent rail and cargo cases remain fresh. | Use the unmarked borrowing passage for the reconstruction. Have students cover yesterday's annotations and check their rebuilt chain against them only after the minute-five attempt. |
+| `d102.md:79-82` | SOFT | ladder | The home route explicitly restores ratification through conventions only for a learner needing the previous exit repair. Everyone is nevertheless expected to explain the founding act on E102. The source sheet supplies Article VII and earlier course work covers it, so this is a weaker review route rather than a missing prerequisite. | In the home Together block, have every learner identify who ratified through conventions before sorting the powers. Keep the mint case withheld. |
+
+**Counts: 2 FIRM, 3 SOFT.**
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 100 | 1 | 1 |
+| 101 | 1 | 1 |
+| 102 | 0 | 1 |
+
+The day 101 to 102 repair finding is counted on day 101, where the annotated passage originates. The section-level engine correction still applies to days 100 and 102.
+
+**Data fixes for the lead:**
+
+Add the following `items.csv` rows using the next unused practice numbers, with `stretch=7`, `unit=7.1`, `day=100`, `check=practice`, `part=functions`, `judged=teacher`, `version=1` and the existing unscored practice convention. Leave unused computation, figure and exit-path fields empty.
+
+| Item | Stem | Needed for has it | Likely wrong answer and error |
+|---|---|---|---|
+| `s07-P100-8` | An invented state officer enforces traffic rules. Which level and branch does that job belong to? Explain each choice. | State level and executive branch. The officer carries out state rules. | “Executive is the level.” A |
+| `s07-P100-9` | Sort Together A and B by branch and level. How could the two actions contribute to a shared transportation service? | Congress is federal and legislative. The state court is state and judicial. Accept a supported connection between making a transport rule and resolving a dispute about transportation. | “The court is a separate level.” A |
+| `s07-P100-10` | Use the agreement and roster. Mark the level that chooses stops and identify the clue. | Local. Dispatch chooses stops and reports to the town manager. | “State, because Fleet sets brake standards.” R |
+
+Give each row a complete supported example and its contrasting answer in `samples`. Add the matching `wrongs.csv` rows. The three new items should be referenced from the teacher steps. Keep the opening sort and retry spoken or teacher-led to preserve the student reading allowance.
+
+**For the layer above:** None beyond the section findings already recorded.
+
+**Checked / not checked:**
+
+- **Day 100.** Retrieval is visible at lines 31-35. The state judge and branch distinction are supported by day 32's branch sort, `d032.md:37`. The guided check has an individual mark, a teacher scan and a correction at lines 49-53, subject to the ordering finding above. The repair group comes from the opening evidence because day 99 completed its own corrections (`d099.md:94`). The remainder of the class has the patrol evidence table and changed jurisdiction.
+- **Day 101.** Lines 31-33 return E100 and retrieve the bank case. `d042.md:35` and `sources-42.md:13,19` support the prior teaching. Lines 45-51 provide an individual mark, scan and conditional reteaching. The playground repair takes the previous exit's two lower piles while others complete the Washington bills table.
+- **Day 102.** Lines 31-33 return E101 and retrieve supremacy. `sources-33.md:23,25` supports the earlier priority and founding work. The taxation mark, scan and correction are at lines 47-51, subject to the ordering finding above. The repair is drawn from E101. The remaining students work on town boundaries and titles.
+- **Timing, all paths.** Each classroom day totals 5 + 10 + 5 + 20 + 5 + 5 = 50 minutes. Dropping Partners leaves 45. Each home version totals 5 + 10 + 18 + 5 = 38 minutes. The classroom repair path retains 15 independent minutes against the 13-minute floor. The home repair path retains 13.
+- **Openings.** Day 100 uses 60 + 60 + (30 × 3) + 90 = 300 seconds. Day 101 uses 60 + 30 + 45 + (30 × 5) + 15 = 300. Day 102 uses 60 + 30 + 30 + (30 × 5) + 30 = 300. The parallel writing tasks are named. These are tight estimates with no separate transition allowance.
+- **Other parts.** Each Together block uses 120 + 20 + 90 + 20 + 20 + 30 = 300 seconds. Fifteen seated pairs work simultaneously. Each independent block has five repair or alternate-work minutes and 15 common minutes. The final desk check uses 30 × 10 + 60 = 360 seconds while writing continues. Partners uses two one-minute turns and three checking minutes. Each exit uses 30 + 210 + 60 = 300 seconds. Preparation is five plus three minutes. Marking is 30 × 20 seconds = 10 minutes, including cues and folding. Actual classroom throughput and copying speed were not tested.
+- **Reading load.** Using `lesson.words()` with expanded student-page items, the work sheet and both exit faces gives 365, 359 and 390 words respectively for the supplied versions. Subtracting the specifically assigned read-aloud passages gives approximately 276, 245 and 278 independently read words. The supplied versions fit both stated limits. Localized replacement text must retain the opener's limits.
+- **E100, `items.csv:1034`.** Lines 39-43 teach levels, duties and shared service arrangements. Lines 47 and 57-59 practice linking actions to jurisdiction. I checked `work-100.md`, the spoken examples, the student page and `e100.md:12`. The hospital case supplies the incident facts but leaves the three-level mapping and explanatory connection to the student. No completed hospital response appears in practice.
+- **E101, `items.csv:1035`.** Lines 37-41 teach express authority, an inferred method, constitutional limits and broad state lawmaking authority. Lines 45-57 apply legislative grants and restrictions. I checked `work-101.md`, the returned E100, the bank explanation, both bills, the student page and `e101.md:10-20`. The tax bureau and agency-record proposals are fresh. The unpaired constitutional notes leave both applications to the student. The [constitutional grants](https://www.archives.gov/founding-docs/constitution-transcript), [Fifth Amendment](https://www.archives.gov/founding-docs/bill-of-rights-transcript), [Fourteenth Amendment](https://www.archives.gov/founding-docs/amendments-11-27) and [Washington grant](https://leg.wa.gov/media/bciphbdi/statecon.pdf) support the keyed distinctions.
+- **E102, `items.csv:1036`.** Lines 37-41 teach ratification, both reservation conditions and state prohibitions. Lines 45-57 apply them to separate powers and conflicts. I checked the prior bank passage, returned E101, `work-102.md`, shipping and tax codes, the oral examples and `e102.md:12`. The supplied coinage clauses are evidence selected alongside neighboring powers. The student still has to connect them to reservation and the founding act. The [Constitution, Articles I and VII](https://www.archives.gov/founding-docs/constitution-transcript) and [Tenth Amendment](https://www.archives.gov/founding-docs/bill-of-rights-transcript) support the key.
+- **Handoffs.** `handbacks.csv:154-156` agrees with the one-minute returns and five-minute repairs. Day 103 actually receives E102 at `d103.md:31,53` and `s07-P103-3` reconnects ratification, reservation and federal priority. The separate `materials.csv:346` folded-return row covers day 103.
+- **Safety and access.** No required family, financial or personal disclosure. The three exits close notebooks, readings, returns, folders, boards, charts and screens. The days allow alternative communication and reading support. No substantive picture contradiction was found.
+- **Mechanical checks.** Both verbose shape reports have no in-scope findings. The full filtered lesson check stopped on the sandbox's temporary-directory restriction. The scoped non-print check returned zero failures for the three days and nine pieces, with informational notes about the kit number 21. The frame check returned zero failures. Physical page fit and handwriting space were not verified from rendered pages.
+- No files were changed. No earlier reviews, git history or prohibited work folders were consulted.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:civics-government-and-civic-life:100": {"courses/civics-government-and-civic-life/u07-1/d100.md": "74bcd99e1fa41148"}, "day:civics-government-and-civic-life:101": {"courses/civics-government-and-civic-life/u07-1/d101.md": "ffed4fcc06eac56c"}, "day:civics-government-and-civic-life:102": {"courses/civics-government-and-civic-life/u07-1/d102.md": "3d9962b24b8c567b"}} -->

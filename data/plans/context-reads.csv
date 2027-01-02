@@ -1337,6 +1337,15 @@ us-history-i,1,courses/us-history-i/u01-3/sources-12.md,2026-12-31,s01-E14,,docs
 us-history-i,2,courses/us-history-i/u02-1/sources-23.md,2026-12-31,s02-X23 s02-X32 s02-E2 s02-P34-2 s02-P34-15 s02-P34-30 s02-P34-34,,docs/reviews/us-history-i/ctx-u2-20261231-a.md
 us-history-i,2,courses/us-history-i/u02-1/sources-25.md,2026-12-31,s02-X25 s02-E5 s02-P34-2 s02-P34-16,,docs/reviews/us-history-i/ctx-u2-20261231-a.md
 us-history-i,3,courses/us-history-i/u03-1/ticket-38.md,2026-12-31,s03-X38,,docs/reviews/us-history-i/ctx-u3-20261231-a.md
+world-history-i,9,courses/world-history-i/u09-1/sources-126.md,2027-01-01,s09-X126,,docs/reviews/world-history-i/key-delta-u9-20270101.md
+world-history-i,9,courses/world-history-i/u09-2/sources-130.md,2027-01-01,s09-X130,,docs/reviews/world-history-i/key-delta-u9-20270101.md
+world-history-i,9,courses/world-history-i/u09-2/sources-131.md,2027-01-01,s09-X131,,docs/reviews/world-history-i/key-delta-u9-20270101.md
+world-history-i,9,courses/world-history-i/u09-2/sources-132.md,2027-01-01,s09-X132,,docs/reviews/world-history-i/key-delta-u9-20270101.md
+world-history-i,9,courses/world-history-i/u09-3/alternate.md,2027-01-01,s09-X135,,docs/reviews/world-history-i/key-delta-u9-20270101.md
+world-history-i,9,courses/world-history-i/u09-3/channel.md,2027-01-01,s09-X134,,docs/reviews/world-history-i/key-delta-u9-20270101.md
+world-history-i,9,courses/world-history-i/u09-3/roads.md,2027-01-01,s09-X135,,docs/reviews/world-history-i/key-delta-u9-20270101.md
+world-history-i,9,courses/world-history-i/u09-3/sources-134.md,2027-01-01,s09-X134,,docs/reviews/world-history-i/key-delta-u9-20270101.md
+world-history-i,9,courses/world-history-i/u09-3/sources-135.md,2027-01-01,s09-X135,,docs/reviews/world-history-i/key-delta-u9-20270101.md
 math-grade-7,2,courses/math-grade-7/u02-5/linked.md,2026-12-31,s02-E1b s02-E1c s02-E1d s02-E1e s02-E2a s02-E2b s02-E2c s02-E2e s02-E3a s02-E3b s02-E4a s02-E4c s02-E4d,s02-E2d,docs/reviews/math-grade-7/key-read-u2-page-settle-20261231-f.md
 english-language-arts-grade-7,3,courses/english-language-arts-grade-7/u03-6/audience.md,2026-12-31,s03-X82,,docs/reviews/english-language-arts-grade-7/ctx-u3-20261231-a.md
 english-language-arts-grade-7,3,courses/english-language-arts-grade-7/u03-6/leaf-3.md,2026-12-31,s03-A16,,docs/reviews/english-language-arts-grade-7/ctx-u3-20261231-a.md
@@ -1347,6 +1356,8 @@ civics-government-and-civic-life,5,courses/civics-government-and-civic-life/u05-
 civics-government-and-civic-life,5,courses/civics-government-and-civic-life/u05-4/order.md,2026-12-31,s05-E8 s05-E9 s05-E10 s05-E11,,docs/reviews/civics-government-and-civic-life/key-read-u5-page-settle-20261231-sens.md
 us-history-i,8,courses/us-history-i/u08-4/sources-138.md,2027-01-01,s08-E2 s08-E3,,docs/reviews/us-history-i/key-delta-u8-20270101.md
 us-history-i,8,courses/us-history-i/u08-4/government.md,2027-01-01,s08-X139,,docs/reviews/us-history-i/key-delta-u8-20270101.md
+world-history-ii,5,courses/world-history-ii/u05-4/packet-71.md,2027-01-01,s05-E1b s05-E2a s05-E2b s05-E2d s05-E2df,,docs/reviews/world-history-ii/key-read-u5-delta-20270101.md
+world-history-ii,5,courses/world-history-ii/u05-4/fields-71.md,2027-01-01,s05-E3a s05-E4b,,docs/reviews/world-history-ii/key-read-u5-delta-20270101.md
 world-history-i,9,courses/world-history-i/u09-1/sources-126.md,2027-01-01,s09-X126,,docs/reviews/world-history-i/key-delta-u9-20270101.md
 world-history-i,9,courses/world-history-i/u09-2/sources-130.md,2027-01-01,s09-X130,,docs/reviews/world-history-i/key-delta-u9-20270101.md
 world-history-i,9,courses/world-history-i/u09-2/sources-131.md,2027-01-01,s09-X131,,docs/reviews/world-history-i/key-delta-u9-20270101.md
@@ -1367,3 +1378,9 @@ us-history-i,8,courses/us-history-i/u08-4/sources-138.md,2027-01-01,s08-E2 s08-E
 us-history-i,8,courses/us-history-i/u08-4/government.md,2027-01-01,s08-X139,,docs/reviews/us-history-i/key-delta-u8-20270101.md
 biology,C,courses/biology/u10-4/d156.md,2027-01-01,c3-E156c c3-E156d c3-E156e c3-E156f c3-E156g,,docs/reviews/biology/key-delta-uC-20270101.md
 biology,1,courses/biology/u01-3/d012.md,2027-01-01,s01-E1 s01-E2 s01-E3,,docs/reviews/biology/key-delta-repairs-20270101.md
+civics-government-and-civic-life,7,courses/civics-government-and-civic-life/u07-6/packet-r.md,2027-01-01,s07-E7 s07-E7a s07-E7b s07-E7c s07-E8 s07-E8b,,docs/reviews/civics-government-and-civic-life/key-read-u7-delta-20270101.md
+civics-government-and-civic-life,7,courses/civics-government-and-civic-life/u07-6/responses.md,2027-01-01,s07-E1 s07-E1b s07-E2 s07-E3 s07-E4 s07-E5 s07-E6 s07-E6b s07-E7 s07-E7a s07-E7b s07-E7c s07-E8 s07-E8b,,docs/reviews/civics-government-and-civic-life/key-read-u7-delta-20270101.md
+world-history-ii,6,courses/world-history-ii/u06-1/e76.md,2027-01-01,s06-X76,,docs/reviews/world-history-ii/key-read-u6-delta-20270101.md
+world-history-ii,6,courses/world-history-ii/u06-4/e83.md,2027-01-01,s06-X83,,docs/reviews/world-history-ii/key-read-u6-delta-20270101.md
+world-history-ii,6,courses/world-history-ii/u06-4/packet-87.md,2027-01-01,s06-E1a s06-E1b s06-E3b s06-E4a s06-E4c s06-E4d s06-E4e s06-E4f s06-E4 s06-E5,,docs/reviews/world-history-ii/key-read-u6-delta-20270101.md
+world-history-i,10,courses/world-history-i/u10-6/d154.md,2027-01-01,s10-W s10-Wb s10-Wc s10-P,,docs/reviews/world-history-i/key-read-u10-context-2027-01-01.md

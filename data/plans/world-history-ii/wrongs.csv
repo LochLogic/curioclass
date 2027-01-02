@@ -771,6 +771,208 @@ s05-P70policy,Both states kept the same policy.,,,Q,Use the matching contrast. L
 s05-P70risk,In June everyone knew the port would close.,,,W,Use the matching contrast. Leave omissions undiagnosed.
 s05-P70secure,Matching policies prove matching motives.,,,x,Use the matching contrast. Leave omissions undiagnosed.
 s05-P72secure,West gained ten jobs for certain.,,,x,Use the matching contrast. Leave omissions undiagnosed.
+s06-X73,"June 15, 1944, on the coast of Europe for Saipan.",,,AA,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X74,One battle ended the entire war immediately.,,,A,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X75,One occupation account speaks for every occupied people.,,,U,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X76,The Big Three had identical aims.,,,B,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X77,Jewish history begins with persecution.,,,T,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X77,Antisemitism began in 1942.,,,C,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X78,Genocide was inevitable.,,,J,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X79,Every targeted group faced identical policies.,,,K,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X80,Only armed fighting counts as resistance.,,,D,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X81,Atomic bombing caused no civilian deaths.,,,O,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X81,Atomic bombs alone determined surrender.,,,E,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X82,Atomic bombs alone determined later Soviet relations.,,,Y,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X82,Present perspectives make all interpretations equally factual.,,,F,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X83,Every displaced person died.,,,R,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X83,Bombing damaged only military equipment.,,,V,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X84,A second nuclear power automatically ended rivalry.,,,S,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X85,Power alone justifies denying equal treatment.,,,M,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X86,Power alone justifies denying equal treatment.,,,M,Use only for this reasoning. Leave missing evidence unclassified.
+s06-X88,Victory immediately restored every society.,,,G,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E1a,One battle ended the entire war immediately.,,,A,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E1b,The Big Three had identical aims.,,,B,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E1b,Truman attended Yalta.,,,I,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E2,Antisemitism began in 1942.,,,C,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E2,Genocide was inevitable.,,,J,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E2,Every targeted group faced identical policies.,,,K,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E2,Only armed fighting counts as resistance.,,,D,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E3a,Atomic bombs alone determined surrender.,,,E,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E3a,Atomic bombing caused no civilian deaths.,,,O,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E3a,The Soviet Union did not enter the war against Japan.,,,P,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E3a,Atomic bombs alone determined later Soviet relations.,,,Y,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4,Victory immediately restored every society.,,,G,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4a,Bombing damaged only military equipment.,,,V,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4b,Only European soldiers suffered wartime deaths.,,,Q,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4b,Every displaced person died.,,,R,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4c,Europe freely gave colonies independence.,,,L,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4d,Both superpowers escaped physical destruction.,,,W,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4e,A second nuclear power automatically ended rivalry.,,,S,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4f,The Universal Declaration was adopted in 1945.,,,Z,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4f,The Universal Declaration was a criminal court.,,,X,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E4f,A declaration guarantees enforcement.,,,H,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E3b,Present perspectives make all interpretations equally factual.,,,F,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E5,Power alone justifies denying equal treatment.,,,M,Use only for this reasoning. Leave missing evidence unclassified.
+s06-E5,Constitutional rights and human rights are identical.,,,N,Use only for this reasoning. Leave missing evidence unclassified.
+s06-P73w,The long rivalry is the trigger.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73a,Signing the Charter proves people were safe.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73b,The pact guaranteed safety in Poland.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73c,Europe.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73s1,Only the authors could benefit.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73s2,Two events in the same year must have caused each other.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73d,What color is the paper?,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P73h,A promise by itself proves success.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74w,Sixteen must be available today.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74a,Which year came first?,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74b,A later surrender was the German aim.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74r,Use the eastern margin because the longitude is east.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74c,Both sources must report every loss in numbers.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s1,The month alone explains the change.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s2,Damage meant every field closed.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s3,No carriers were lost at any time.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s4,Only fighting within streets mattered.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s5,A landing reports the campaign’s entire course.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74s6,The image proves fighting ended.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P74d,One image explains the entire campaign.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76w,Two crossings were agreed.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76r,The account proves no road remained open.,,,U,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76a,Their signatures establish that elections were free.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76b,All three leaders sought identical influence everywhere.,,,B,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76c,Signing removed any possibility of disagreement.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P76d,A promise alone settled the date of victory.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77w,Only the rail office staff.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77r,Signing together proves that both wanted the same postwar arrangement.,,,B,Compare what each ally wants after the agreement. A shared action does not establish identical aims.
+s06-P77h,Roosevelt was still president at Potsdam in July 1945.,,,I,Compare the date the presidency changed hands with the date of the conference.
+s06-P77a,They thought conversion changed ancestry.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77b,These claims all began in 1942.,,,C,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77c,The account contains no Jewish life before persecution.,,,T,Check the evidence for this reasoning. Accept other supported responses.
+s06-P77d,The marriage must have caused the store opening.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78w,Mistrust was the immediate event.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78r,The account records only persecution.,,,T,Look for what she did at school and with whom.
+s06-P78h,Both ideas began in 1942. Conversion would change ancestry under the racial theory.,,,C,Place both roots before Nazi rule. Distinguish a change of belief from the false claim that ancestry fixes character.
+s06-P78a,The conference was the first act of mass murder.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78b,Each new measure ended every earlier measure.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78c,No one made decisions because genocide was inevitable.,,,J,Check the evidence for this reasoning. Accept other supported responses.
+s06-P78d,Every ghetto had closed before killing began.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79w,The earlier arrest.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79r,Sealing the ghetto automatically sent people to Treblinka.,,,J,Distinguish the decision to seal a district from the later choice to organize transports.
+s06-P79a,The archive wrote the request.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79b,The arrest proves the person identified as a man.,,,x,The writer takes an official accusation as evidence of personal identity. Ask whose view the arrest records.
+s06-P79c,The same statute authorized every action.,,,K,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79d,Everyone faced one identical law.,,,K,Check the evidence for this reasoning. Accept other supported responses.
+s06-P79e,All members of every group faced identical treatment.,,,K,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80w,Everyone on the list agreed.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80r,Both the bar and the patients were selected for prosecution under Paragraph 175.,,,K,Contrast how officials targeted a gathering place with how medical reviewers used patient forms.
+s06-P80a,Which source is the longest?,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80b,The later museum history reports how the broadcast felt.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80c,Hearing a broadcast is identical to seeing every action.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80d,Only armed fighting counts as resistance.,,,D,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80e,Everyone who heard news had the same motive.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P80f,Two records about the same event prove all details independently.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81w,The prediction proves fighting stopped.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81r,Cooking could not help anyone resist without weapons.,,,D,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81a,Both totals count deaths only on the bombing dates.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81b,The dates prove invasion was inevitable.,,,E,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81c,"One person survived the bombing, so no civilians died.",,,O,Check the evidence for this reasoning. Accept other supported responses.
+s06-P81d,The recollections prove what officials privately intended.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82w,The two sizes prove who held power.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82r,The Soviet Union stayed out of the war against Japan.,,,P,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82h,Only deaths on August 9 could count.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82a,What year was the bombing?,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82b,The campaign’s demand proves that US officials shared its purpose in 1945.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82s1,When did the nuclear age begin? I would reread the park account.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82s2,An appeal to talk proves everyone agreed.,,,x,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82c,Any story is factual if it serves a purpose.,,,F,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82d,The bombings caused every earlier disagreement.,,,Y,Check the evidence for this reasoning. Accept other supported responses.
+s06-P82e,One speaker represents every person in a country.,,,x,Check the evidence for this reasoning. Accept other supported responses.
 s05-P68f,"Both banned broadcasts, so both were fascist.",,,F,Use the matching contrast. Leave omissions undiagnosed.
 s05-P69tabs,The 1931 occupation belongs at the Philippines.,,,AH,Trace the dated tab back to the account. Leave omissions undiagnosed.
 s05-P70tabs,The August pact preceded the March occupation.,,,x,Trace the dated tab back to the account. Leave omissions undiagnosed.
+s06-P81r,A cooking place proves everyone escaped.,,,x,Separate the evidence limit from denial of resistance.
+s06-P82h,One survivor’s later life proves no civilians died.,,,O,Contrast individual survival with deaths in the dated Nagasaki estimate.
+s06-P83w,The resignation broke a structure.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P83y,All disagreement began with the bombings.,,,Y,Use only for this reasoning. Accept equivalent supported responses.
+s06-P83f,Every opinion about the period is equally factual.,,,F,Use only for this reasoning. Accept equivalent supported responses.
+s06-P83a,All deaths were European military deaths.,,,Q,Use only for this reasoning. Accept equivalent supported responses.
+s06-P83b,The London figure counts deaths.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P83c,The schools prove everyone had permanent housing.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P83d,Displacement means that all the pupils died.,,,R,Use only for this reasoning. Accept equivalent supported responses.
+s06-P83s,All deaths in Hiroshima’s estimate occurred at impact.,,,F,Use F only when the writer explicitly disregards the dated evidence. Accept equivalent supported responses.
+s06-P84w,The claim was the underlying weakness.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84r,Every patient who moved died.,,,R,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84q,All three were European soldiers.,,,Q,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84a,Both powers escaped physical losses.,,,W,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84b,The law proves unanimous support.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84c,"Once both had weapons, competition had to stop.",,,S,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84d,European governments immediately handed over power everywhere.,,,L,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85w,Every vehicle is covered if inspectors stay away.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85r,Two armed rivals cannot compete.,,,S,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85a,An order always cancels responsibility.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85b,The strongest party deserves favorable treatment.,,,M,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85c,The Declaration was a criminal court.,,,X,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85d,Writing a standard guarantees compliance.,,,H,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85e,All institutions have the same powers.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86w,The promise proves full enforcement.,,,H,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86a,The title alone states a promise.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86b,They stress the same concern.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86r,Sponsors deserve immunity because they control the inquiry.,,,M,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86c,A court’s existence proves everyone was safe.,,,H,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86p,I supplied the missing historical fact.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86t,The director’s position justifies excluding critics.,,,M,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88w,Higher production proves every worker agreed.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88a,A different conclusion needs no supporting record.,,,F,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88b,A map proves every consequence.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88c,The allies had identical goals.,,,B,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88d,Persecution was identical for everyone.,,,K,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88e,A later appeal proves all wartime motives.,,,F,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88f,Judgment guarantees relief.,,,H,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88g,The Declaration was adopted in 1945.,,,Z,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88h,A recruiting appeal proves people enlisted.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88j,Repeating a conclusion is enough.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88t,All care returned immediately.,,,G,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85z,The Declaration was adopted in 1945.,,,Z,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85z,Adoption guarantees enforcement.,,,H,Use only if a writer says that adoption by itself guarantees action.
+s06-P84r,Civilian services suffered no damage.,,,V,The clinic lost power. Use for a claim that only military targets were affected.
+s06-P84v,Only military equipment suffered.,,,V,Use only for this reasoning. Accept equivalent supported responses.
+s06-P84m,All twelve died because they moved.,,,R,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85l,The rulers alone initiated change.,,,L,Use only for this reasoning. Accept equivalent supported responses.
+s06-P85w2,Overseas forces prove the homeland was untouched.,,,W,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86h,The pledge remedies the harm automatically.,,,H,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86x,The rights text tries defendants.,,,X,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86z,The Declaration was adopted in 1945.,,,Z,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86s,I put my completed response in the question.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P86l,All leadership fields mean the same thing.,,,B,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88u,The timetable proves every pupil could ride again.,,,G,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88n,The figures prove approval and explain all changes.,,,x,Use only for this reasoning. Accept equivalent supported responses.
+s06-P88d,Persecution was the whole of Jewish life.,,,T,Use only for erasing Jewish life beyond persecution. Accept other supported responses.
+s06-P86m,Owning shares entitles the inspector to favor the firm.,,,M,Use for treating a personal interest as permission for favoritism.
+sC-E89a,The declaration alone proves that nobody lost liberty.,,,A,"Use for this reasoning only. Order declaration, execution of the king and detention law. Weigh the necessity standard against detention for refusal and judge liberty for that person."
+sC-E89b,"The order came first, so it explains all growth.",,,K,Use for this reasoning only. Connect legal change and agricultural productivity to supporting workers. Link the order to finance and hiring to machine output. Accept other supported chains.
+sC-E89c,The pay figure would speak for every rebel.,,,A,Use for this reasoning only. Relate pay to soldiers’ resistance. Trace the tax pressure through farming choices to a distinct reason for resistance and judge the account’s reach.
+sC-E89d,The dates alone prove every seller lost money.,,,K,"Use for this reasoning only. Identify the imperial breakup and connect the changed border to a plausible conditional economic effect."
+sC-E89e,A dictator’s title settles the ideology of all three.,,,A,Use for this reasoning only. Distinguish Italian and German fascist nationalism from Stalin’s socialist aims. Relate each example to the reach of control and judge the heading.
+sC-E89f,"Both editors write today, so their stories must agree.",,,A,Use for this reasoning only. Show two distinct paths from current priorities through provisions of the Austrian settlement to interpretations. Do not require agreement with either editor.
+sC-E90a,The timing proves an attack by China caused every move.,,,K,Use for this reasoning only. Defend a relative judgment on timing and reach. Explain a long-term mechanism and the immediate occasion with A and B. Weigh a rival explanation. Say who made the accusation about the track.
+sC-E90b,The withdrawal date on paper proves the occupation ended.,,,A,Use for this reasoning only. Connect the League vote and distinct British and US actions to their practical limits. Judge restraint from both reports including the mixed November evidence. Do not assume the deadline had passed.
+sC-E91a,"All three mention soccer, so all three verify the same score.",,,A,Use for this reasoning only. Weigh what each of the three sets can and cannot establish. Judge occurrence separately from organization. Resolve a specific counterargument. Accept a different supported verdict.
+sC-E91b,"A specialist mentioned him, so every detail is certain.",,,A,"Use for this reasoning only. Use the identification check and interpretation of silence to weigh particular claims, with reasons. Explain one limit of the appraisal itself. Do not require a specific trust level."
+sC-P92w,Typical designs because a club recorded them.,,,A,Use for this reasoning only. Select winning designs and explain the selection limit.
+sC-P92g,A date proves everything.,,,A,Use for this reasoning only. Connect a particular record to the repaired claim or address a plausible objection with evidence. Use the corresponding sitting key.
+sC-P92h,The heading proves it.,,,A,"Use for this reasoning only. For the assigned proposal, use accurate historical evidence and explain a relevant omission or limit. Accept other supported examples."
+sC-P92t,Time alone proves rust did everything.,,,K,Use for this reasoning only. Explain both roles and defend their relative weight.
+sC-P92r,An archivist proves the streets were safer.,,,A,Use for this reasoning only. Apply the expert’s reason to distinguish a supported step from the untested result.
+sC-P92s,The later event has to be the cause.,,,K,Use for this reasoning only. Name a discriminating record and explain how contrasting results would change the judgment.
+sC-P92o,Two copies mean two witnesses.,,,A,Use for this reasoning only. Trace the dependence and its effect on support.
+sC-P92n,A signature proves popularity.,,,A,Use for this reasoning only. State the limit and design a relevant comparison.
+sC-X92,The order alone proves that the sales claim is true.,,,K,Use for this reasoning only. Use the sequence to explain a possible immediate cause and judge the notice’s reach for the long-term claim. Accept qualified alternatives.
+sC-P92u,The latest event proves the whole cause.,,,K,Use for this reasoning only. Link timing to a possible decision and bound the inference about the older dispute.
+s06-P75f,Taking the pier ended all fighting.,,,A,Use only for a claim of immediate total victory.
+s06-P75w,The editor saw the closure.,,,,Practice only. This misreading has no separate group in the unit register.
+s06-P75a,Japanese forces took Singapore from Britain in 1942.,,,,Practice only. This misreading has no separate group in the unit register.
+s06-P75r,"Taking the hilltop ended the war, so the trucks were safe.",,,A,Use only for a claim of immediate total victory.
+s06-P75b,The railway builders chose the project because they wanted supplies. The women and girls could leave freely.,,,,Practice only. This misreading has no separate group in the unit register.
+s06-P75d,Both are prisoners of war because they carry timber under force.,,,,Practice only. This misreading has no separate group in the unit register.
+s06-P74aa,June 9 belongs in the Atlantic and June 8 in the Pacific.,,,AA,Use only for this reasoning. Accept other supported answers.
+s06-P76u,The song lessons prove all children supported the occupation.,,,U,Use only for this reasoning. Accept other supported answers.
+s06-P76e,A single victory made every later agreement unnecessary.,,,x,Use only for this reasoning. Accept other supported answers.
+s06-P74m,The earlier change must have caused the battle because it came first.,,,x,Check the evidence for this reasoning. Accept other supported responses.
