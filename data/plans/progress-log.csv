@@ -1,0 +1,6 @@
+date,ref,written,planned,core_written,core_planned,why
+2026-12-29,b225722df7,6060,20119,4733,7544,First row; counted again from git on 2027-01-01
+2026-12-29,0bed515705,6060,16747,4733,7544,The new arts program: 51 shorter courses replace 20 band courses (3372 fewer planned lessons)
+2026-12-30,c511f39087,6344,16747,4940,7544,Finished sections published
+2026-12-31,add4f93c91,6384,16747,4952,7544,Before the core push. Pages from 2026-12-30 to 2027-01-01 gave the total as 17047: that counted 300 lessons of two shelved courses (Spanish and American Sign Language)
+2027-01-01,251d4f0085,6522,16747,5090,7544,The core push: 138 lessons

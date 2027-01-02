@@ -1,6 +1,6 @@
 # The lesson day: what one teaching day ships as
 
-This page sets the shape of every lesson day, about 15,000 of them (approved by Cory, settled 2026-11-12, see
+This page sets the shape of every lesson day, about 17,000 of them (approved by Cory, settled 2026-11-12, see
 DESK-ANSWERS). BASELINE rule 27 points here. The worked case is day 90 of grade 4 math, at the end. The expert's
 cold read of the first draft is docs/reviews/lesson-day-2026-11-12.md. Every day carries an At home block for a
 parent teaching one child (settled 2026-11-12, see DESK-ANSWERS, "homeschool parents and the site's shape"). The
@@ -16,9 +16,9 @@ the rest.
 
 | Piece | Who reads it | Made how | Size |
 |---|---|---|---|
-| **Teacher page** | The teacher, the night before | Written, plus a header and tables generated from data | 15 words of prose a minute of the day at most (900 at 60 minutes) on a teaching day, 500 on an assessment day (see "What changes by subject"). Generated tables do not count |
+| **Teacher page** | The teacher, the night before | Written, plus a header and tables generated from data | 15 words of prose a minute of the day at most (900 at 60 minutes) on a teaching day, or 24 a minute under kit 21, 500 on an assessment day (see "What changes by subject"). Generated tables do not count |
 | **At home view** | A parent teaching one child | Written: the teacher page's At home block. Built as `dNNN-home.html`, each question it names pulled from data with its answer | 170 words at most, counted apart from the teacher prose cap |
-| **Student page** | Each student | Written frame; every question pulled from data | One sheet, both sides of US Letter at most. Words a student reads counts everything one student must read alone that day, added together: page, sheets, slips and questions. Text the teacher reads aloud to everyone does not count, when the page says it is read aloud and the minutes hold it. A novel or other long class text is held by its reading minutes instead ("Reading fits the minutes" in DEFAULTS.md), never by this cap. A day still over the cap becomes two lessons; the cap is never raised for one day (2026-12-26). The cap is set per course in DEFAULTS.md (grade 4 math: 350, ours, untested), and the gate reports frame and questions apart. No sentence over 15 words in grades 3 to 5. 18 point type in kindergarten to grade 2, with a line telling the teacher what to read aloud; 14 point in grades 3 to 5; 12 point from grade 6 |
+| **Student page** | Each student | Written frame; every question pulled from data | One sheet, both sides of US Letter at most. Words a student reads counts everything one student must read alone that day, added together: page, sheets, slips and questions. Text the teacher reads aloud to everyone does not count, when the page says it is read aloud and the minutes hold it. A novel or other long class text is held by its reading minutes instead ("Reading fits the minutes" in DEFAULTS.md), never by this cap. From grade 3, a test or check day, and a new passage at the end of an ELA lesson, are held by time too ("Tests and new passages are held by time", below). A day still over the cap becomes two lessons; the cap is never raised for one day (2026-12-26). The cap is set per course in DEFAULTS.md (grade 4 math: 350, ours, untested), and the gate reports frame and questions apart. No sentence over 15 words in grades 3 to 5. 18 point type in kindergarten to grade 2, with a line telling the teacher what to read aloud; 14 point in grades 3 to 5; 12 point from grade 6 |
 | **Exit ticket** | Each student, then the teacher | Generated from data: the paper path's exit rows | A quarter page, four to a sheet. A multi-part judged exit that cannot fit sets `exit: half` in the header: half a sheet, two to a sheet. A feedback-and-retry day whose exit is one slip matched to each child's need, cut from cutting masters its print line names, sets `exit: master`: no day slip prints. A teaching day that holds unit assessment items itself (a product judged that day) has no exit ticket |
 | **Answer key** | The teacher | Generated from data: every answer on both exit paths, its equation or working, and what each wrong answer means | Usually one side |
 | **Display page** | The class, on the projector | Generated from data, in the order the teacher page runs, part by part. For each worked example, the question with its labeled figure, then the steps one screen at a time; for each wrong answer to fix, their working beside the right working; one screen per **Ask.**; a challenge screen; the answers to a plain sum; a "check your answers" screen only where a part names a partner or self check (a `Check: ...` line in the part gives its sentence); on an assessment day, the answers screen and one screen per group in the respond part; the sentence frames last | No words of its own |
@@ -41,7 +41,7 @@ are generated from data wherever they can be.
 
 **The arithmetic, so the size is seen.** A teaching day is at most about 1,420 words a person reads (900
 teacher, 170 at home, 350 student, questions included), of which only the teacher prose, the At home block and the
-student frame are written free: day 90 has about 1,100 such words. At about 150 days a course and the 105 active courses that is about 16 to 20
+student frame are written free: day 90 has about 1,100 such words. Over about 17,000 lessons that is about 16 to 20
 million words, before checks and section openers. The cost is in the reading as much as the writing (see "How days
 are read"). The caps hold it down; real counts (first from grade 4 math, docs/pilots/COST.md) are measured again at the probe.
 
@@ -196,8 +196,8 @@ block, so a 30-minute block and a 50-minute high school day keep the same shape.
   days) are the one named exception to teaching first.
 - **Checks.** `scripts/dayshape.py report` lists teaching days and section plan days off their engine, per block;
   `--triage` proposes a retrofit class for days written before the engines (ENGINES.md). A course in
-  `dayshape.BINDING` fails a finding of a `proven` engine in unitplan.py and lesson.py; everything else reports. Math
-  binds from grade 1 once grade 1's first unit passes; other courses as their section plans are written under the
+  `dayshape.BINDING` fails a finding of a `proven` engine in unitplan.py and lesson.py; everything else reports. No course
+  binds yet; each one does as their section plans are written under the
   engines, after the reassessment gates in ENGINES.md. Math kindergarten (green on the old shape) is re-timed later,
   in one pass.
 
@@ -286,6 +286,31 @@ An assessment day ships a shorter teacher page (the run of the day, the accommod
 half go), the check itself as the student page (generated from data), its key and the record sheet. No exit ticket:
 the check is the evidence.
 
+### Tests and new passages are held by time
+
+Ruled by Lemay on 2027-01-01. It covers two things only, from grade 3 up: a test or check day, in any subject, and a
+passage students have not seen at the end of an ELA lesson. A slow reader must be able to read all of it and still finish
+the questions in the minutes given. What does not fit is shortened or split. Every other page keeps its word limit.
+
+| Grade | Words a minute, slow reader |
+|---|---|
+| 3 | 60 |
+| 4 | 75 |
+| 5 | 85 |
+| 6 | 110 |
+| 7 and up | 120 |
+
+- **The sum:** every word the student must read alone, directions and questions included, divided by the pace, plus the
+  minutes to answer. The total fits the minutes the day gives. Words the teacher reads aloud to everyone take their own
+  minutes instead.
+- **A lesson with a new passage:** the passage and its questions are held by the exit's minutes. The rest of the day's
+  reading keeps the word limit.
+- **Kindergarten to grade 2** keep the word limit, and the teacher reads checks aloud.
+- **Where the paces come from:** ours, untested. Grades 3 to 6 sit at or just under published fall scores for slower
+  readers (the 25th percentile for reading aloud, Hasbrouck and Tindal, 2017). Grade 7 and up keeps the 120 already used
+  for class texts.
+- `scripts/lesson.py` still counts the student page against the word limit on every day (later.csv L302).
+
 ## Rules every day keeps
 
 1. **Facts in data.** Every question is a row with a computed key (rule 27). A key the script cannot reproduce
@@ -324,7 +349,7 @@ the check is the evidence.
 
 A day names each shelf item it uses (Word Wall card, chart, worksheet row, generator preset, game) by id, and the
 gate fails on an id that does not exist (settled 2026-11-12, see DESK-ANSWERS, card `q-shelves-in-courses`). Not
-built into `lesson.py` yet; it comes with the section 11.1 shelf pieces (later.csv L13). A course has one sub-ready day per unit, written with the unit (docs/SITE-DESIGN.md);
+built into `lesson.py` yet. A course has one sub-ready day per unit, written with the unit (docs/SITE-DESIGN.md);
 the per-tool Sub Day packets stay on the shelf. The Reading Room is not where course texts come from below the
 higher grades: K-8 anchors on newer texts, mostly our own (settled 2026-11-12, see DESK-ANSWERS, card
 `q-course-texts`).
@@ -407,7 +432,7 @@ the smallest. The key's opening line is the equal-forms note only on a day with 
 day of estimates, and the feature and reason rule on a 4.OA.C.5 day. A line or strip figure on a check piece prints
 under its item, with an answer line in place of the work box.
 
-**How days are read.** Every day by the gates; a sample of days per section by the expert; the whole of the first
+**How days are read.** Every day by the gates; every section by Claude before it is published (docs/pipeline/FINAL-READS.md); the whole of the first
 section in each course by a teacher, in a taught run.
 
 **Known gaps in the gates** (expert finding 8, for the taught run): a compute cell that only restates its answer;
@@ -429,7 +454,7 @@ slides) holds everywhere. Known now to differ:
   sample answers instead of a computed key, and a note telling a language gap from a content gap.
 - **New on a check.** Rule 3 is, in general, "nothing on a check is a taught item": new numbers in math, a cold
   text in ELA, a new situation in science, an unseen source in social studies.
-- **Caps run per minute.** 15 words of teacher prose a minute of the day (900 at 60 minutes, 750 at 50, 1,350 for
+- **Caps run per minute.** 15 words of teacher prose a minute of the day, or 24 under kit 21 (at 15: 900 at 60 minutes, 750 at 50, 1,350 for
   a 90-minute literacy block); `lesson.py check` reads the day's length from the course's frame. An assessment day
   keeps 500 unless it carries a revision part or scores a product made on earlier days (a handbacks.csv row with
   `where` = `assessment` into it); then it takes the teaching cap. "Before class" and the student reading cap are set
@@ -460,8 +485,7 @@ slides) holds everywhere. Known now to differ:
 
 ## Not decided here
 
-- Spanish student pages (ROADMAP, finished course item 14: Cory's in or not-now).
-- An accessibility conformance level for print (item 10: Cory's).
+Nothing open. Spanish student pages wait (later.csv L60); print follows WCAG 2.2 AA (ROADMAP, finished course item 10).
 
 ## The worked case: day 90
 

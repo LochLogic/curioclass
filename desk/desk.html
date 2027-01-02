@@ -66,6 +66,7 @@ td.you{color:var(--accent);font-weight:700}
 td.you.z{color:var(--line);font-weight:500}
 tr.mid td{font-weight:700;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 #p-dash .stats{width:100%}
+.ptbl{overflow-x:auto}.ptbl td{vertical-align:top;white-space:normal;padding:7px 10px 7px 0;text-align:left;border-top:1px solid var(--line)}.ptbl th{text-align:left;padding:4px 10px 4px 0}.ptbl td:last-child{min-width:180px}.ptbl td:nth-child(-n+2){min-width:76px}
 tfoot td{font-weight:700;border-top:2px solid var(--ink);padding-top:7px}
 tr.grp td{font:700 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:12px}
 .strip{display:flex;flex-direction:column;gap:6px;margin:4px 0 2px}
@@ -434,6 +435,9 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
     <div class="shead"><div><h2>Curio Class, built so far</h2><p class="sub" id="ssub">Loading the plan…</p></div>
       <div class="seg" role="group" aria-label="Count" id="sscope"><button data-sc="all" aria-pressed="true">Every course</button><button data-sc="core" aria-pressed="false">The 52 core courses</button></div></div>
     <div class="hero"><div class="ring" id="sring"></div><div class="lad" id="slad"></div></div>
+    <div><h3 class="sh3" id="smoveh" hidden>What moved the number</h3><div class="tbl ptbl" id="smove" hidden></div></div>
+    <div><h3 class="sh3" id="scardh" hidden>Scorecard <span>every effort in the same stages</span></h3><div class="tbl ptbl" id="scard" hidden></div></div>
+    <div><h3 class="sh3" id="spushh" hidden>Codex pushes</h3><div class="tbl ptbl" id="spush" hidden></div></div>
     <div><h3 class="sh3">Pace <span id="spsub"></span></h3><div class="pace" id="space"></div></div>
   </section>
   <section class="site" id="cmap" aria-label="Every course, top to bottom">
@@ -806,6 +810,16 @@ const Folds = (() => {
   // every course is the default (2026-12-10, Lemay: the top is the whole site's status); a new key so an old pick of core resets
   let scope = 'all', cmSub = 'core', openK = null;
   try { scope = localStorage.getItem('rd-scope2') || 'all'; cmSub = localStorage.getItem('rd-cmsub') || 'core'; } catch {}
+  // the one count of progress (scripts/progress.py, 2027-01-01): lessons written out of lessons planned. Every percent of lessons
+  // on this page comes from here; with no such document, the same count is made from the day cells
+  let prog = null;
+  const cut = (a, b) => { const t = b ? Math.floor(1000 * a / b) : 0; return Math.floor(t / 10) + '.' + t % 10 + '%'; };
+  const lessonsOf = (ix, core) => {
+    if (prog) return core ? prog.core : prog.all;
+    const t = {written: 0, planned: 0, recheck: 0};
+    for (const r of ix.days) if (!core || !r.faint) for (const s of unrle(r.rle)) { t.planned++; if (s !== '.' && s !== 'e') { t.written++; if ('cwf'.includes(s)) t.recheck++; } }
+    return t;
+  };
   const C0 = () => ({n: 0, d: 0, a: 0, e: 0, w: 0, f: 0, c: 0});
   const addS = addState;
   const pctS = (a, b) => { const p = b ? 100 * a / b : 0; return p <= 0 ? '0%' : p < 1 ? '<1%' : p < 10 ? p.toFixed(1).replace(/\.0$/, '') + '%' : Math.round(p) + '%'; };
@@ -817,14 +831,17 @@ const Folds = (() => {
   const countOf = rle => { const c = C0(); for (const s of unrle(rle)) addS(c, s); return c; };
   function siteIndex(d) {
     const lab = {}, nodes = {}, faintN = {}, units = {}, secs = {}, days = [], tools = [];
+    // a shelved course (data/plans/course-list.csv) counts nowhere, as in scripts/progress.py
+    const shut = new Set((prog && prog.shelved) || []);
     for (const b of d.bands || []) {
       if (b.type === 'milestone') continue;
       for (const l of b.lanes || []) {
         const f = !!(b.faint || l.faint);
-        for (const nd of l.nodes || []) { nodes[nd[0]] = nd[2]; faintN[nd[0]] = f; lab[nd[0]] = l.title.replace(/^Gate: /, '') + ', ' + nd[1]; }
-        for (const r of l.rows || []) if (b.id === 'units' && r.k) units[r.k] = Object.assign({}, r, {faint: f || !!r.faint});
+        for (const nd of l.nodes || []) { if (shut.has(nd[0].split(':')[1])) continue; nodes[nd[0]] = nd[2]; faintN[nd[0]] = f; lab[nd[0]] = l.title.replace(/^Gate: /, '') + ', ' + nd[1]; }
+        for (const r of l.rows || []) if (b.id === 'units' && r.k && !shut.has(r.k)) units[r.k] = Object.assign({}, r, {faint: f || !!r.faint});
       }
       for (const r of b.rows || []) {
+        if (shut.has(r.k)) continue;
         const f = !!(b.faint || r.faint);
         if (b.dots) tools.push(r);
         else if (b.id === 'sections') secs[r.k] = Object.assign({}, r, {faint: f});
@@ -842,7 +859,7 @@ const Folds = (() => {
     byPre('ss:', 'Scopes and sequences', 'the units in order');
     byRows(Object.values(ix.units), 'Unit plans', 'one per unit');
     byRows(Object.values(ix.secs), 'Section plans', 'with plan data and keys');
-    byRows(ix.days, 'Days', 'every lesson, written');
+    byRows(ix.days, 'Lessons', 'written, after a final read'); L[L.length - 1].les = lessonsOf(ix, core);
     byPre('close:', 'Grade close', 'a grade read end to end');
     byPre('finish:', 'Course finish', 'ready to teach');
     byRows(ix.tools, 'Tools live', 'built, checked, signed off');
@@ -855,37 +872,68 @@ const Folds = (() => {
     const L = layersOf(ix, core), T = C0();
     for (const x of L) for (const k of ['n', 'd', 'a', 'e', 'w', 'f', 't', 'p', 'r', 'c', 'h', 'q']) T[k] += x.c[k] || 0;
     const nC = ix.days.filter(r => !core || !r.faint).length;
-    // the ring: share of every piece done (green) with work under way behind it (amber)
+    // the ring: lessons written out of lessons planned, the one headline number
+    const les = lessonsOf(ix, core);
     const R = 52, CIRC = 2 * Math.PI * R, ring = $('sring'); ring.replaceChildren();
     const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', '0 0 120 120'); svg.setAttribute('aria-hidden', 'true');
     const circ = cls => { const c = document.createElementNS(ns, 'circle'); c.setAttribute('cx', 60); c.setAttribute('cy', 60); c.setAttribute('r', R); c.setAttribute('class', cls); c.style.strokeDasharray = `0 ${CIRC}`; svg.append(c); return c; };
     circ('r0').style.strokeDasharray = 'none';
-    const ca = circ('ra'), cd = circ('rd'), fd = T.d / Math.max(T.n, 1), fa = (T.d + T.a) / Math.max(T.n, 1);
+    const ca = circ('ra'), cd = circ('rd'), fd = les.written / Math.max(les.planned, 1), fa = fd;
     requestAnimationFrame(() => requestAnimationFrame(() => {
-      ca.style.strokeDasharray = `${(fa * CIRC).toFixed(1)} ${CIRC}`; cd.style.strokeDasharray = `${T.d ? Math.max(1.5, fd * CIRC).toFixed(1) : 0} ${CIRC}`;
+      ca.style.strokeDasharray = `${(fa * CIRC).toFixed(1)} ${CIRC}`; cd.style.strokeDasharray = `${les.written ? Math.max(1.5, fd * CIRC).toFixed(1) : 0} ${CIRC}`;
     }));
-    const rv = el('div', 'rv'); rv.append(el('b', null, pctS(T.d, T.n)), el('span', null, `of every piece, ${core ? 'the 52 core courses' : 'all ' + nC + ' courses'}`));
-    ring.setAttribute('role', 'img'); ring.setAttribute('aria-label', `${pctS(T.d, T.n)} done: ${nf(T.d)} of ${nf(T.n)} pieces, ${nf(T.a)} under way`);
+    const rv = el('div', 'rv'); rv.append(el('b', null, cut(les.written, les.planned)), el('span', null, `of lessons written, ${core ? 'the 52 core courses' : 'all ' + nC + ' courses'}`));
+    ring.setAttribute('role', 'img'); ring.setAttribute('aria-label', `${cut(les.written, les.planned)}: ${nf(les.written)} of ${nf(les.planned)} lessons written`);
     ring.append(svg, rv);
     const lad = $('slad'); lad.replaceChildren();
     for (const x of L) {
       const c = x.c, r = el('div', 'lrow' + (c.n && c.d === c.n ? ' full' : c.d + c.a ? ' on' : ''));
       const ln = el('div', 'ln'); ln.append(el('b', null, x.label), el('small', null, x.sub));
       const bar = stack(c, 'lb' + (x.est ? ' est' : '')); bar.setAttribute('role', 'img');
-      const lc = el('div', 'lc'); lc.append(el('b', null, pctS(c.d, c.n)), `${nf(c.d)} of ${x.est ? 'about ' : ''}${nf(c.n)}`);
+      const lc = el('div', 'lc'); if (x.les) lc.append(el('b', null, cut(x.les.written, x.les.planned)), `${nf(x.les.written)} of ${nf(x.les.planned)}`);
+      else lc.append(el('b', null, pctS(c.d, c.n)), `${nf(c.d)} of ${x.est ? 'about ' : ''}${nf(c.n)}`);
       bar.setAttribute('aria-label', `${x.label}: ${nf(c.d)} of ${x.est ? 'about ' : ''}${nf(c.n)} done${c.a ? ', ' + nf(c.a) + ' under way' : ''}${c.e ? ', ' + nf(c.e) + ' on file' : ''}`);
       r.append(ln, bar, lc); lad.append(r);
     }
     const one = {'Scopes and sequences': 'scope and sequence', 'Grade close': 'grade close'}, many = {'Grade close': 'grade closes', 'Course finish': 'course finishes'};
     const live = L.filter(x => x.c.a).map(x => `${nf(x.c.a)} ${x.c.a === 1 ? one[x.label] || x.label.toLowerCase().replace(/s$/, '') : many[x.label] || x.label.toLowerCase()}`);
     const gate = Object.keys(ix.nodes).filter(id => /^gate/.test(id) && !ix.faintN[id]).find(id => ix.nodes[id] !== 'd');
-    $('ssub').textContent = `${nf(T.d)} of ${nf(T.n)} pieces done across ${core ? 'the 52 core courses (math, English language arts, science and social studies)' : 'all ' + nC + ' courses (counts marked about are estimates until a course sets them)'}. `
+    $('ssub').textContent = `${nf(les.written)} of ${nf(les.planned)} lessons written across ${core ? 'the 52 core courses (math, English language arts, science and social studies)' : 'all ' + nC + ' courses'}. `
+      + (les.recheck ? `${nf(les.recheck)} of them need a re-check; they still count as written. ` : 'None needs a re-check. ')
       + (live.length ? 'Under way now: ' + live.join(', ') + '. ' : '') + (gate ? 'Next gate: ' + ix.lab[gate] + '.' : '');
+    moveRender(); cardRender();
     paceRender(d.history || []);
     cmapRender(ix);
     healthRender(d.health || {}, d.later || []);
   }
   document.querySelectorAll('[data-sc]').forEach(b => b.onclick = () => { scope = b.dataset.sc; try { localStorage.setItem('rd-scope2', scope); } catch {} siteRender(); });
+  // what moved the headline: one line per row of data/plans/progress-log.csv, newest first, then live against the newest row
+  function moveRender() {
+    const box = $('smove'); $('smoveh').hidden = box.hidden = !prog; if (!prog) return;
+    box.replaceChildren();
+    const num = r => ({date: r.date, w: +r.written, p: +r.planned, cw: +r.core_written, cp: +r.core_planned, why: r.why});
+    const rs = prog.log.map(num), last = rs[rs.length - 1], a = prog.all, k = prog.core;
+    if (last && (a.written !== last.w || a.planned !== last.p)) rs.push({date: 'Since then', w: a.written, p: a.planned, cw: k.written, cp: k.planned, why: 'Not written down yet'});
+    const sg = v => (v > 0 ? '+' : v < 0 ? '\u2212' : '') + nf(Math.abs(v)), core = scope === 'core';
+    const W = r => core ? r.cw : r.w, N = r => core ? r.cp : r.p;
+    const t = el('table'), h = el('tr'); for (const x of ['Date', 'Before', 'After', 'Lessons', 'Total planned', 'Why']) h.append(el('th', null, x));
+    const th = el('thead'), tb = el('tbody'); th.append(h); t.append(th, tb);
+    for (let i = rs.length - 1; i > 0 && i > rs.length - 9; i--) {
+      const b = rs[i - 1], r = rs[i], tr = el('tr');
+      for (const x of [r.date, cut(W(b), N(b)), cut(W(r), N(r)), sg(W(r) - W(b)), N(r) === N(b) ? 'No change' : sg(N(r) - N(b)), r.why]) tr.append(el('td', null, x));
+      tb.append(tr);
+    }
+    box.append(t);
+  }
+  // the scorecard: every effort in the same stages (data/plans/efforts.csv), and the last pushes (push-log.csv)
+  function cardRender() {
+    const box = $('scard'); $('scardh').hidden = box.hidden = !prog; if (!prog) return;
+    box.replaceChildren();
+    const table = (heads, rows) => { const t = el('table'), th = el('thead'), h = el('tr'), tb = el('tbody'); for (const x of heads) h.append(el('th', null, x)); th.append(h); for (const r of rows) { const tr = el('tr'); for (const x of r) tr.append(el('td', null, x)); tb.append(tr); } t.append(th, tb); return t; };
+    box.append(table(['Effort', 'Planned', 'Written', 'Checked', 'Live', 'Target', 'Cost', 'Next'], prog.efforts.map(e => [e.effort, nf(e.planned), nf(e.written), nf(e.checked), nf(e.live), e.target, e.cost, e.next])));
+    const b2 = $('spush'); $('spushh').hidden = b2.hidden = !prog.pushes.length; b2.replaceChildren();
+    b2.append(table(['Push', 'Dates', 'Lessons written', 'Published', 'Serious faults a lesson', 'Pool spent on Codex checks', 'Note'], prog.pushes.slice(-6).reverse().map(p => [p.push, `${p.start} to ${p.end}`, p.written, p.published || 'Not counted', p.faults_a_lesson || 'Not counted', p.checks_pct + '%', p.note])));
+  }
   // pace: how many unit plans, section plans and days have been added, from the date each file first came into git
   function paceRender(h) {
     const box = $('space'); box.replaceChildren(); if (!h.length) { $('spsub').textContent = ''; return; }
@@ -1100,13 +1148,13 @@ const Folds = (() => {
       }));
       x.append(tA, tD);
       if (c.a) for (let i = 0; i < 3; i++) { const bb = el('i', 'bb'); bb.style.left = (18 + i * 27 + (label.length * 7) % 19) + '%'; bb.style.animationDelay = (i * 1.2) + 's'; x.append(bb); }
-      const top = el('div', 'kt'); top.append(el('span', 'kl', label), el('span', 'pc', pctTxt(p))); x.append(top);
+      const top = el('div', 'kt'); top.append(el('span', 'kl', label)); if (!opt.nopct) top.append(el('span', 'pc', pctTxt(p))); x.append(top);
       if (opt.body) x.append(opt.body);
       else x.append(el('b', null, `${c.d.toLocaleString()} of ${opt.est ? 'about ' : ''}${c.n.toLocaleString()}`));
       x.append(el('small', null, opt.note || (c.a ? `${c.a.toLocaleString()} under way` : c.d ? 'filling up' : 'not started')));
       k.append(x);
     };
-    tile('All pieces', {n: all, d: done, a: under}, {cls: 'lead', note: under ? `${under.toLocaleString()} under way` : 'every piece of the path'});
+    tile('Every step', {n: all, d: done, a: under}, {cls: 'lead', nopct: true, note: under ? `${under.toLocaleString()} under way` : 'every piece of the path'});
     tile('Planning steps', kp.plan);
     const dbox = el('div', 'dias'); for (const m of dias) { const i = el('i', m.s === 'd' ? 'on' : null); i.title = m.title; dbox.append(i); }
     tile('Gates', kp.miles, {body: dbox, note: (dias.find(m => m.s !== 'd') ? 'next: ' + dias.find(m => m.s !== 'd').title : 'all passed')});
@@ -1116,13 +1164,13 @@ const Folds = (() => {
     tile('Course finish', kp.finish);
     tile('Tools', kp.tools, {note: kp.tools.e ? `${kp.tools.e} live, to re-check` : null});
     tile('After the core', kp.after, {est: true, cls: 'faint', note: 'other subjects, estimated'});
-    $('fsub').textContent = `The seven stages of the course run, the same for every subject: pre-work, progression, frames and scopes, unit plans, section plans with data and keys, days, and course finish. The 52 core courses are bright; the core electives and the other subjects are faint, estimated until each frame is written. ${done.toLocaleString()} of about ${all.toLocaleString()} pieces done. Each lights up as it is finished.`;
+    $('fsub').textContent = `The seven stages of the course run, the same for every subject: pre-work, progression, frames and scopes, unit plans, section plans with data and keys, days, and course finish. The 52 core courses are bright; the core electives and the other subjects are faint, estimated until each frame is written. ${done.toLocaleString()} of about ${all.toLocaleString()} steps done, plans and checks included. Each lights up as it is finished.`;
     const fp = $('fprog'); fp.replaceChildren();
     let pinAt = 0, run = 0; const vis = segs.filter(([b]) => !b.faint), tot = vis.reduce((a, [, c]) => a + Math.max(c.n, 1), 0);
     for (const [b, c] of vis) { const i = el('i'); i.style.flex = `${Math.max(c.n, 1)} 1 0`; const f = el('b'); f.style.width = (100 * c.d / Math.max(c.n, 1)).toFixed(1) + '%'; i.append(f); fp.append(i); if (c.d) pinAt = run + c.d; run += Math.max(c.n, 1); }
-    // the pin rides the furthest lit point of the bar and shows the share of all pieces done
-    const pin = $('fpin'), pct = all ? 100 * done / all : 0;
-    pin.textContent = (pct > 0 && pct < 10 ? pct.toFixed(1) : Math.round(pct)) + '%';
+    // the pin rides the furthest lit point of the bar; a count, not a percent: the one headline percent is the lessons'
+    const pin = $('fpin');
+    pin.textContent = nf(done) + ' steps';
     pinFrac = pinAt / Math.max(tot, 1); pin.hidden = false; placePin();
     const lg = $('flegend'); lg.replaceChildren();
     for (const s of FORDER) { const sp = el('span'), i = el('i', 'n s-' + s); i.style.width = i.style.height = '11px'; sp.append(i, FSTATE[s]); lg.append(sp); }
@@ -1324,7 +1372,7 @@ const Folds = (() => {
   document.addEventListener('focusout', () => setTimeout(() => { if (pending && !(document.activeElement && document.activeElement.tagName === 'TEXTAREA')) { pending = false; render(); } }, 0));
 
   (async () => {
-    const statsApply = docs => { const d = docs.find(x => x.id === 'board'); if (d) { stats = d.data(); statsRender(); } const r = docs.find(x => x.id === 'roadmap'); if (r) roadRender(r.data()); const c = docs.find(x => x.id === 'courses'); if (c) { courses = c.data(); coursesRender(); statsRender(); } const pl = docs.find(x => x.id === 'plan'), whole = planParts(docs); if (whole) planRender(whole); else if (pl) planRender(pl.data()); };
+    const statsApply = docs => { const d = docs.find(x => x.id === 'board'); if (d) { stats = d.data(); statsRender(); } const r = docs.find(x => x.id === 'roadmap'); if (r) roadRender(r.data()); const c = docs.find(x => x.id === 'courses'); if (c) { courses = c.data(); coursesRender(); statsRender(); } const pg = docs.find(x => x.id === 'progress'); if (pg) prog = pg.data(); const pl = docs.find(x => x.id === 'plan'), whole = planParts(docs); if (whole) planRender(whole); else if (pl) planRender(pl.data()); };
     // a signed-out viewer has no database: show the copy baked into the page when it was last published
     const fromSnap = async () => {
       let snap = null; try { const r = await fetch('snap.json', {cache: 'no-store'}); if (r.ok) snap = await r.json(); } catch (e) { console.error(e); }
