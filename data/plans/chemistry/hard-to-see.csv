@@ -55,3 +55,21 @@ day,idea,kind,note
 54,How the outer regions of many particles resist compression at a tile edge.,hidden,Link forces between neighboring particles to the force on the whole tile.
 55,"Counting the same reaction in molecules, moles and grams.",hidden,A common multiplier scales each mole amount but each material has its own mass per mole.
 56,Two samples can have the same average particle motion while storing different totals.,hidden,Changing the amount changes the number of particles contributing to the total.
+57,Matter and energy can follow different paths,hidden,Keep an atom inventory apart from the energy arrows.
+58,Single particles change speed in collisions even when the average settles,moves,Draw many speeds on both sides of one average.
+59,A probe reads the material around the reacting particles,hidden,Draw the reacting particles apart from the solvent and the pouch surface.
+60,"Separated atoms are a reference for comparing, not the path every collision takes",hidden,Use the marker to compare energies only.
+61,Gaps between levels show relative energy changes,picture is enough,Compare arrow lengths without numbers.
+62,Particles can change neighbors without changing identity,moves,Keep lines inside molecules and trace the pulls between them.
+63,Repeated looks and independent repeats answer different questions,many tries,A new pour is a repeat. A second look is not.
+64,Uneven regions of water move toward one temperature,moves,Two probe positions show the gap closing.
+65,A change in probe placement can change the apparent gap,many tries,Hold depth and position the same across trials.
+66,One transfer changes two temperatures by different amounts,hidden,Multiply each change by its heat capacity before comparing.
+67,Energy can persist after a useful temperature difference fades,hidden,"Trace where it went, then compare the gaps."
+68,"One path can be internal or external, depending on the boundary",hidden,Redraw the line and sort the arrows again.
+69,A fixed answer can look right in a single row,many tries,Change one input and watch the result.
+70,A cup can store part of a donor’s loss,hidden,Give the cup its own term.
+71,A model can fit a range without giving the exact reading,many tries,Compare two runs with their ranges.
+72,One observed warming can have different mechanisms,hidden,Use identity evidence before naming the change.
+73,A loss to the room and transfers inside can happen together,hidden,Keep internal arrows apart from the one that crosses the line.
+74,Changing the boundary changes which flows are counted,hidden,Redraw the line before counting again.
