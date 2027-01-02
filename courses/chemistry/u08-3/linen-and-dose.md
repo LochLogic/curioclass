@@ -20,15 +20,15 @@ Invented for practice. Researchers dig up a linen cloth. They measure two thread
 
 The half-life of carbon-14 is 5,730 years. Carbon has 6 protons. Nitrogen has 7. Two ages are proposed for the cloth, 28,650 years and 11,460 years.
 
-[[s08-T3a]]
+Choose the age that the evidence supports, and name the thread you used. Show in a model how many half-lives pass and how they give that age.
 
 {work}
 
-[[s08-T3b]]
+Explain why the other thread gives a misleading age. Say what its glue does to the ratio, and whether the thread seems too old or too young.
 
 {small}
 
-[[s08-T3c]]
+Draw the change in one carbon-14 nucleus as it decays. Name the new nucleus and the kind of decay. Show that the total of protons and neutrons stays the same.
 
 {work}
 
@@ -48,14 +48,14 @@ Two identical detectors watch one steady radiation source at the same time. They
 | 1 | no | 8 dose units |
 | 2 | yes | 2 dose units |
 
-[[s08-T4a]]
+Draw what changes inside the atoms of each fuel. Say what happens to the nuclei in fission and in burning.
 
 {work}
 
-[[s08-T4b]]
+Draw the path of energy from each fuel to the outside circuit. Then say which fuel released more energy. Use the masses and the generators to explain how you know.
 
 {work}
 
-[[s08-T4c]]
+Someone predicts, “One source gives both detectors the same dose, because its output is the same.” Use the detector records to judge this prediction.
 
 {small}

@@ -283,7 +283,7 @@ exit back 105,105,105,class file,student,exit-105.md. Print behind the day 105 h
 emission frames,106,106 107 110,class file,room,emission-frames.md. Paper path for the decay display.,no
 decay sheet,106,106 110,folder,student,decay-sheet.md. Print on both sides.,no
 exit back 106,106,106,class file,student,"exit-106.md. One to a page, behind the day 106 ticket. Keep covered until the exit.",no
-repair strips,107,107,folder,student,repair-strips.md. Mark one strip for each student.,no
+repair strips,107,107,class file,room,repair-strips.md. Displayed. Each student copies the one strip named on the day 106 ticket onto blank paper.,no
 dice trays,107,107,class file,group,"Six trays with high sides and sixty ordinary dice, ten for each group of five. One die in each tray in a different color, if you have them. Inspect trays and dice the day before.",no
 washing stations,107,107,class file,room,"Six places with soap, water and towels, five students at each.",no
 dice record,107,107 108 110,folder,student,"dice-record.md. Print on both sides. Two runs, the class table and fractions. Write owed and a date beside a run that could not be done.",no
@@ -301,3 +301,4 @@ nuclear drafts,111,111 112,folder,student,"Student answers on both check sheets.
 repair routes,112,112,class file,group,repair-routes.md. Cover before the fresh cases.,no
 fresh cases,112,112,folder,student,fresh-cases.md. Print one side only and cut apart. One folded strip for each student.,no
 looking ahead sheet,112,112 114 115,class file,student,readiness.md. Kept apart from nuclear work. Answers 1 to 3 go back on day 114 and answers 4 and 5 on day 115.,no
+unit eight question board,103,103 104 110 111,class file,room,Cover for exits and the check.,no
