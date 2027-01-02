@@ -7,13 +7,20 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # One decision in world affairs
 
-Should the United States have taken your chosen expansion step?
+My question, copied from my day 143 slip
 
-Write one several-page argument, about 800 to 1,000 words by the final version. Give a bounded judgment. Develop sections on aims and consequences. Answer a serious counterclaim in each. Evaluate four sources through their origins, purposes, details and limits. Include an official period document, an affected community, opposition and historical scholarship. Credit the original maker and the account that carried each detail.
+Should the United States have ______________________________________?
 
-Make a map and timeline. Credit each and use both to explain your reasoning. Mark substantive revisions after each written review. Submit only one final report with drafts attached.
+Write one argument. Plan about 400 words in draft one and 800 to 1,000 in the final.
 
-Map title _______________________    Key _______________________
+- Section one weighs aims. Section two weighs consequences.
+- In each section make a claim, use evidence from a source you judged, state a serious objection and answer it.
+- Use all four kinds of source. They are an official period document, an affected community, an opposing argument and historical scholarship.
+- Say who made each source, why, and where its evidence stops.
+- Use the map and the timeline in your reasoning. Credit both.
+- End with a judgment that has a limit.
+
+Map title _______________________    Credit _______________________
 
 | North ↑ | West | Center | East |
 |---|---|---|---|
@@ -23,4 +30,6 @@ Map title _______________________    Key _______________________
 
 Earlier __________ → __________ → __________ Later
 
-Sources and significance ______________________________________
+What the map helps explain _____________________________________
+
+What the order of events helps explain _____________________________

@@ -7,17 +7,15 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Whose decision to act?
 
-Position summaries from Senate records, Library of Congress and Office of the Historian.
+Summaries from Senate records, the Library of Congress and the Office of the Historian. Your number in the trio is your position.
 
-Wilson favored joining to prevent future wars. He resisted conditions that would weaken the pact.
+**1. Join as written.** Wilson wanted members to prevent future wars together and resisted conditions. Senator Hitchcock, in August 1919, pointed to millions of war deaths and said governments had to find a way to end war.
 
-Lodge argued that national independence mattered to the world. He sought safeguards for US authority over commitments.
+**2. Join with reservations.** A reservation is a condition placed on consent. Senator Lodge, in August 1919, said US independence mattered to the whole world. He wanted safeguards for US control over its commitments.
 
-Irreconcilables rejected membership on any terms. A shared vote could conceal different aims.
+**3. Refuse any pact.** The Irreconcilables rejected membership on any terms. Some critics said the promise to defend members would hand Congress’s war powers to the League’s Council.
 
-Shared security could require a joint response to attack. Senators disputed the effect on Congress’s power. Consent needed two thirds of senators present. Neither version secured enough votes. The League went ahead abroad.
-
-State a historical position in third person. Give evidence. In a trio write the order and track each turn.
+**What happened.** Consent needed two thirds of the senators present. The treaty failed with reservations and without them. Wilson would not compromise. The League went ahead without the United States.
 
 | Speaker | Main reason | Objection heard | Reply |
 |---|---|---|---|
@@ -25,7 +23,9 @@ State a historical position in third person. Give evidence. In a trio write the 
 | 2 | ______ | ______ | ______ |
 | 3 | ______ | ______ | ______ |
 
-Restate a peer’s reason before challenging it. Revise your explanation of safeguards, failed compromise and the outcome abroad.
+My explanation
+
+_________________________________________________________
 
 _________________________________________________________
 

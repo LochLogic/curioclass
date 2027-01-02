@@ -7,6 +7,18 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # How far does the evidence reach?
 
-Set out Treaty and war records face down with blank answer paper. Say that the fire, names in the story and investigations are invented. Keep previous work, charts and models away. Allow linked phrases. Use the private strip only after answers are fixed. Give absent students a full supervised sitting before feedback. A reader can read verbatim and a scribe can record independent answers.
+Day 154 is the end-of-unit assessment on records students have not seen. Day 155 opens with an independent closing claim, returns the work and mends one weak link. Unit 9 ends there. The year-end check begins on day 156 and draws on units 1 to 8.
 
-On 155 issue one clean chosen folio and the peace brief. Collect the independent paragraph before all returns. Give only the assigned repair row and group path. Lead the largest need when nearly and not yet exceed a third. Otherwise coach a few. Everyone else uses the printed contrast. Keep revision beside the original. Mark closing claims closely in two batches of fifteen after 155 and sort transfers in ten minutes, forty minutes total before 156. File privately before the next check without opening folders during it.
+**Content notes.** The records mention war deaths, an illness that killed many people and a law that punished dissent. Warn before students turn the page. The ship fire, the people in that story and both inquiries are invented. Say so aloud. Let anyone pause, write privately or take a second sitting.
+
+**Papers, what each is for and who keeps it.**
+
+- Day 154. You collect the packet, the answers and the After collection slip together. The answers are scored and come back on day 155.
+- Day 155, first. You collect the closing claim before anything is returned. It is scored.
+- Day 155, next. Students get the scored answers and the day 153 exit ticket, which carries one priority for the report. Practice on the group sheet stays in the folder.
+- Day 155, last. You collect the exit ticket. The claim and ticket go into closed folders for day 156, and students read them after that day’s check papers are in.
+- Day 159. The scored final report and grid come back.
+
+**Help during the check.** Read a record or question aloud word for word if asked. Do not explain what it tests. Use large print, a scribe or a private recording where it helps. An absent student sits the whole check before seeing feedback.
+
+**After the check.** Give each student one priority and one group sheet. If more than a third of the class shares a priority, teach that row to all who need it. Otherwise sit with the group that has the most to fix. Everyone else works from the printed contrast. Put the new answer beside the old one and leave the first score as it was.

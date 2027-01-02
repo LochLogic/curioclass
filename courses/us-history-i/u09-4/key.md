@@ -10,7 +10,7 @@ audience: teacher
 
 Before class keep this key separate. Use the full federal caption as the accessible replacement for image 533548, War Department RG 165. It identifies the regiment returning from France. No scan or inferred date. A-a uses warrant 301667. A-b uses House RG 233. A-c uses articles I to III with World Bank capital locations. A-j uses the last sentence before the signature, 862.20212/69. A-k uses CDC estimates and the Census Chicago entry. D uses 40 Stat. 219 section 3. E uses Point II, article 10 and the Senate rejection list.
 
-Record content, warranted evidence and reasoning separately. Use one for present and zero for absent. Accept supported alternatives. Judge C independently of B’s format labels. Carry R once. Mark all responses in two sittings of fifteen before 155, about 90 minutes total. Do not release answers before makeups.
+Record content, warranted evidence and reasoning separately. Use one for present and zero for absent. Accept supported alternatives. Judge C independently of B’s format labels. Score the report once, under s09-E1, when its second reading is finished after day 155. Mark the other responses in two sittings of fifteen before 155, four minutes a paper and 120 minutes in all. Do not release answers before makeups.
 
 **s09-E1** Judge one surveyed decision accurately using four evaluated sources including an official document, community account, opposition and scholarship. Require a credited map and timeline advancing the reasoning, answered counterclaims throughout, source limits and substantive revision.
 

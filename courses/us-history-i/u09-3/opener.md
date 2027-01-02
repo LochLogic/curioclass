@@ -7,8 +7,20 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # What changed the decision?
 
-Return checked logs before drafting. Give the feedback grid privately on 150 and 153 before revision. Keep the three forty-minute blocks intact. With five minutes less, keep a quick guided mark during the opening and omit the optional comparison. Give a writer needing more time supervised completion before sharing answers.
+Students write the report on days 147, 150 and 153. Between those days they study how the United States entered the war, what sustained the Allies, the influenza pandemic and the argument over the League. Ask the section question on day 148 and return to it on 152. A pressure can build for years before someone decides.
 
-Warn before discussing deaths, censorship and segregation. Offer the policy records, a pause and written participation. No personal health histories or acting out harm. Teach Schenck as a historical ruling. In Brandenburg the Court later distinguished advocacy directed to producing imminent lawless action and likely to produce it. Read legal summaries aloud. For debate use ten trios, or let one student exchange written objections with an adult. Check accurate listening and evidence.
+**Content notes.** Warn before deaths at sea on 148, segregation, war deaths and punished speech on 149, the influenza deaths on 151 and colonial rule on 151. Let anyone pause, write privately or finish later. Never ask about a family’s health or military history, and never ask a student to speak for a people. Stop a slur at once and check privately with anyone it hurt. Nobody acts out fighting. The men of the 369th Infantry, Choctaw soldiers, Puerto Rican soldiers and Nguyen Ai Quoc made choices and arguments of their own. Name them as you would name presidents. Students who debate on 152 explain a position in the third person and may pass or write.
 
-For more than a third nearly or not yet, give the largest group five minutes on the missed distinction. Otherwise target individuals. On writing days use the first writing minutes for an actual correction. Close charts, packets and notebooks before slips except the writer’s own work on draft days. Seal final work through the check.
+**Teach Schenck as history.** The 1919 ruling upheld convictions over leaflets against the draft. In Brandenburg in 1969 the Court protected much more speech. It allowed punishment only for advocacy directed to producing imminent lawless action and likely to produce it. Give no legal advice.
+
+**Papers, what each is for and who keeps it.**
+
+- Day 147. Students keep the log, continuation and credited set from day 146 in their folders until day 153. You collect draft one, the report sheet and the day 143 question slip, clipped together. All three come back on day 150 with the feedback grid.
+- Days 148, 149, 151 and 152. The day’s sheet is practice. It stays in the folder and is not scored.
+- Day 150. You collect draft two with the sheet, question slip and grid. Everything comes back on day 153.
+- Day 153. You collect the final report with both drafts, the report sheet, grid, question slip and log clipped behind it. Collect the credited sets in a separate pile, because each writer needs a clean one on day 155. Only the final report is scored. The exit ticket comes back on day 155 with one priority for the conclusion. The scored report comes back on day 159, because thirty full readings do not fit before day 155.
+- Exit tickets from 147, 148, 149, 150, 151 and 152 come back the next school day.
+
+**After a missed exit.** Each day gives one five-minute repair. Count nearly and not yet together. If more than a third of the class missed the same move, lead everyone on 149 and 151, where the repair opens the day. If fewer did, sit with those students while the others work. On 147, 148, 150, 152 and 153 the repair runs in On your own, so you sit with that group while the others write. Anyone who still misses gets one short second try.
+
+Keep the three forty-minute writing blocks whole. Give a writer who needs more time a supervised finish before you share answers.

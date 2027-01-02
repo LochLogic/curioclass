@@ -7,24 +7,28 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Overlapping dates
 
-CDC chronology, 1918. Schematic, west at left. Dots mark reported illness, arrows troop travel.
+CDC chronology, 1918. Sketch, west at left. Dots mark reported illness, arrows troop travel.
 
     March • Kansas      September • Boston
              US → Atlantic → Europe
                       May deployments
 
-Cases also appeared in Europe. New York City required reporting in September. Crowding and movement helped spread illness. Reports missed cases. A pandemic reaches many parts of the world. Civilians and soldiers died. Losses reached tens of millions worldwide. Illness continued into 1920.
-
-Mark overlaps. How would starting with a different report affect your view?
+Cases also appeared in Europe. New York City required reporting in September. Crowding and movement helped spread illness. Reports missed cases. Civilians and soldiers died, tens of millions worldwide. A third wave came in early 1919.
 
 _________________________________________________
 
-Peace guide. The November 1918 armistice stopped fighting. Earlier that year Wilson offered fourteen peace proposals. Point XIV called for an association protecting the political independence and territory of large and small states.
+# Peace guide
 
-In Paris leaders bargained over territory and security. The Versailles treaty limited Germany’s armed forces and included a League of Nations. Its Covenant set rules for collective security, a shared commitment against aggression. Signing still left the US Senate to decide whether to consent to ratification, formal acceptance.
+The armistice of November 11, 1918 stopped the fighting. In January 1918 Wilson had offered fourteen points for peace. Point XIV called for an association protecting the independence and territory of large and small states.
 
-Compare Wilson’s aim with the negotiated terms. Which decisions remained open?
+In Paris the victors bargained. Germany and its allies were kept out. The Versailles treaty limited Germany’s armed forces, took its overseas colonies and created a League of Nations. The League’s Covenant, its rules, set up collective security, a shared promise to resist attacks on members.
+
+In June 1919 Nguyen Ai Quoc, later known as Ho Chi Minh, asked the US secretary of state to support rights for Vietnamese people under French rule. A note said Wilson would see the petition. No further answer came.
+
+Signing did not finish the matter. The US Senate still had to consent before ratification, the formal acceptance of a treaty.
+
+Summaries from the National Archives, Office of the Historian and Versailles treaty.
 
 _________________________________________________
 
-Summaries from National Archives, Versailles Part V and Office of the Historian.
+_________________________________________________

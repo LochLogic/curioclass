@@ -7,9 +7,11 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Empire draft feedback
 
-Teacher copy per writer. Return the first two columns before revision. Mark only the final version for credit. Use 1 for present and 0 for missing in each final column. A is accuracy, E warranted evidence and R reasoning.
+Writer ______________________    Question ______________________
 
-| Criterion | Draft 1 cue | Draft 2 cue | Final A E R |
+Teacher fills this in. On drafts 1 and 2 a check means it is working and a circle means work here next. On the final report write 1 for present and 0 for missing under accuracy (A), evidence that fits (E) and reasoning (R).
+
+| Criterion | Draft 1 | Draft 2 | Final A E R |
 |---|---|---|---|
 | Historical accuracy | ______ | ______ | __ __ __ |
 | Four source evaluations | ______ | ______ | __ __ __ |
@@ -18,10 +20,8 @@ Teacher copy per writer. Return the first two columns before revision. Mark only
 | Reply in each section | ______ | ______ | __ __ __ |
 | Source limits | ______ | ______ | __ __ __ |
 | Bounded judgment | ______ | ______ | __ __ __ |
-| Reasoning revised | ______ | ______ | __ __ __ |
+| Reasoning revised | not yet | ______ | __ __ __ |
 
-First next move ____________________________
+Next move for draft 2 ____________________________
 
-Second next move ___________________________
-
-Final priority ______________________________
+Next move for the final ___________________________
