@@ -362,10 +362,11 @@ from_day,to_day,what,where,minutes,error,note
 152,153,contract responses s11-T2a s11-T2b s11-T2c s11-T2d s11-T2e s11-T2f s11-T2g s11-T2h s11-T2i s11-T2j,Warm-up,1,,Return with one written question beside each gap. No points yet.
 152,153,contract responses s11-T2a s11-T2b s11-T2c s11-T2d s11-T2e s11-T2f s11-T2g s11-T2h s11-T2i s11-T2j revision,On your own,15,,Students change their own answers. Collect them before the exit.
 153,154,s11-X153,opening,0,,Return face down and privately before class. Put it away with no talk.
-153,155,s11-X153,Groups: return and repair,1,,Use the same strip if this ticket shows the same gap.
+153,155,s11-X153,Groups: return and repair,1,E,Use the same strip if this ticket shows the same gap.
 154,155,scores for s11-T2a s11-T2b s11-T2c s11-T2d s11-T2e s11-T2f s11-T2g s11-T2h s11-T2i s11-T2j,Groups: return and sort,0,,Return the scored contract answers privately. The score does not change.
 154,155,Harbor Ridge responses s11-T1a s11-T1b s11-T1c s11-T1d s11-T1e s11-T1f s11-P154-1,Groups: return and sort,1,,Return with a letter and a question beside the first gap. Give no points yet.
 154,155,Harbor Ridge responses s11-T1a s11-T1b s11-T1c s11-T1d s11-T1e s11-T1f s11-P154-1 repair,Groups: return and repair,5,,The letter sets the strip. The teacher leads the largest group.
 154,155,Harbor Ridge responses s11-T1a s11-T1b s11-T1c s11-T1d s11-T1e s11-T1f revision,On your own: revision,15,,Mend each gap beside the first answer. Collect before the port case opens. Score once after class.
 155,156,scores for s11-T1a s11-T1b s11-T1c s11-T1d s11-T1e s11-T1f,opening,0,,Return the scored responses privately before class.
 155,156,s11-X155,opening,0,,Return privately before class with a next step for any gap. No points.
+153,155,s11-X153 support,Groups: return and repair,1,G,"Strip G, in the same minute, for a price-only answer."

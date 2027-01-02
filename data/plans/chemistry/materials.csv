@@ -370,13 +370,13 @@ exit back 139,139,139,class file,student,exit-139.md. Print behind the day 139 h
 exit back 140,140,140,class file,student,"exit-140.md. One to a page, behind the day 140 ticket. Keep covered until the exit.",no
 sheet one,142,142 143,folder,student,"one-year-and-a-shore.md. Both sides. Hand out after the selection, with the one-year side up. Nobody turns it over before item 2. Item 1 and the facts for item 2.",no
 sheet two,142,142 143,folder,student,shore-responses.md. Both sides. Issue face down after the carbon accounts are collected. Item 2.,no
-carbon papers,142,142 143,folder,student,"Student answers on sheet one and sheet two. Cues after day 142, scored after the day 143 revision.",yes 143
+carbon papers,142,142 143 144,folder,student,"Student answers on sheet one and sheet two. Cues after day 142, scored after the day 143 revision, and returned in the folder on day 144.",yes 143
 repair routes,143,143,class file,group,"repair-routes.md. One for every two students, and two spare. Collect before the fresh cases.",no
 fresh cases,143,143,folder,student,"fresh-cases-1-2.md, fresh-cases-3-4.md, fresh-cases-5-6.md and fresh-cases-7-8.md. Print one side only, one case to a page. One case for each student, chosen by the first cue number.",no
 looking ahead sheet for unit 11,143,143 145,class file,student,readiness.md. Kept apart from carbon work. Returned at the day 145 repair.,no
 class table of stores,132,132 133,class file,room,"The process table from stores-and-moves.md on large paper, with answers. Cover it for the exits. Put it away after day 133.",no
-three deltas sheet,144,144 145 146 147 148,folder,student,three-deltas.md. Print on both sides. The first model is on side two.,no
-rivers and rocks sheet,145,145,folder,student,rivers-and-rocks.md. Print on both sides. Each student does one part on each side.,no
+three deltas sheet,144,144 145 146 147 148 149 153,folder,student,three-deltas.md. Print on both sides. The first model is on side two.,no
+rivers and rocks sheet,145,145 146,folder,student,rivers-and-rocks.md. Print on both sides. Each student does one part on each side.,no
 places and records sheet,146,146,folder,student,places-and-records.md. Print on both sides.,no
 six records sheet,147,147,folder,student,six-records.md. Print on both sides.,no
 canal farms sheet,148,148,folder,student,canal-farms.md. Print on both sides.,no
@@ -385,7 +385,7 @@ fair comparison sheet,149,149,folder,student,fair-quantities.md. Print on both s
 farms and mines record,150,150,folder,student,comparison-record.md. Print on both sides. No points.,no
 heat and metal record,151,151,folder,student,recovery-record.md. Print on both sides. No points.,no
 Harbor Ridge contract sheet,152,152 153,class file,student,harbor-ridge-contract.md. Print on both sides. Collect it on both days.,no
-contract responses,152,152 153 154,class file,student,"contract-responses.md and contract-responses-two.md. Two sheets, both sides. Questions after day 152, changes on day 153, eighteen points after day 154.",yes 154
+contract responses,152,152 153 154 155,class file,student,"contract-responses.md and contract-responses-two.md. Two sheets (sheet one and sheet two), both sides. Questions after day 152, changes on day 153, eighteen points after day 154. Returned unchanged on day 155.",yes 154
 our explanation sheet,153,153,folder,student,our-explanation.md. Print on both sides. Keep Harbor Ridge off it.,no
 Harbor Ridge records,154,154 155,class file,student,harbor-ridge-records.md. Print on both sides. Sealed until minute 10 of day 154.,no
 Harbor Ridge responses,154,154 155,class file,student,"harbor-ridge-responses.md. Print on both sides. Questions after day 154, changes on day 155, twelve points after day 155.",yes 155
@@ -403,3 +403,8 @@ exit back 151,151,151,class file,student,"exit-151.md. Two to a page, behind the
 exit back 152,152,152,class file,student,"exit-152.md. One to a page, behind the full-page ticket. Keep covered until the exit.",no
 exit back 153,153,153,class file,student,"exit-153.md. Two to a page, behind the half-page tickets. Keep covered until the exit.",no
 cover strips,150,150 151,class file,room,Blank paper over the answers on the board.,no
+unit eleven question board,144,144 145 146 147 148 149 151 152 154,class file,room,Scraps from day 144. Rehang it on each day to day 151. Cover it for exits. It is down on day 152 and turned to the wall on day 154.,no
+class table of deltas,144,144 145 146 153,class file,room,"Three rows for delta, resource and hazard. Cover it for exits and for the contract work.",no
+list of what matters,149,149 150 151 152 153,class file,room,Our list of what matters. It stays up for the day 149 exit only. It is down on day 152.,no
+sheet one,152,152,class file,student,"contract-responses.md. Part of the contract responses, parts (a) to (e).",yes 154
+sheet two,152,152,class file,student,"contract-responses-two.md. Part of the contract responses, parts (f) to (j).",yes 154

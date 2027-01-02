@@ -13,11 +13,11 @@ Name ____________________   Date __________
 
 Use the Harbor Ridge records and our class model. Short notes and drawings are fine.
 
-**(a)** [[s11-T1a]]
+**(a)** Invented for practice. Explain how fresh water, soil, iron and gas each supported farming or other work in Harbor Ridge. Say how people or goods were moved. Then use one change in the count of people as evidence.
 
 {tall}
 
-**(b)** [[s11-T1b]]
+**(b)** Fill in the table for the six events. Say how events like these could lead some people to move. Then name one thing that the address records do not tell us.
 
 | Event | What was hard to do or to reach |
 |---|---|
@@ -30,13 +30,13 @@ Use the Harbor Ridge records and our class model. Short notes and drawings are f
 
 {work}
 
-**(c)** [[s11-T1c]]
+**(c)** Explain how the change in rain and the change in water level could have changed fresh water and crops from year 20 to year 40. Use one number for the rain and one for the water level.
 
 {tall}
 
 <div style="break-before:page"></div>
 
-**(d)** [[s11-T1d]]
+**(d)** Fill in the table for the count of people, the water gauge and the address record. Write one thing that each record shows and one thing that it cannot tell us.
 
 | Record | It shows&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | It cannot tell us&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|
@@ -44,11 +44,11 @@ Use the Harbor Ridge records and our class model. Short notes and drawings are f
 | water gauge | <br><br> | |
 | address record | <br><br> | |
 
-**(e)** [[s11-T1e]]
+**(e)** A reader says, “On the map most homes are beside the water, so water is the reason for every move.” Explain what is wrong with this. Then name one cause that the records support better, and say which record supports it.
 
 {tall}
 
-**(f)** [[s11-T1f]]
+**(f)** Choose one process in nature that worked the same way in year 0 and in year 40. Describe what it did. Then show how a technology or a choice changed what happened to people.
 
 {tall}
 
